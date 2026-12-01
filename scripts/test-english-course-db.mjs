@@ -17,6 +17,13 @@ const submit = async ({ phase = 'baseline', week = 1, id = request(), user = lea
     [user, version, week, phase, id, JSON.stringify(response), JSON.stringify(result), share])).value;
 const rate = async (user, id) => (await one('select public.english_course_rate($1, $2, $3, 2::smallint, 2::smallint) as value',
   [user, version, id])).value;
+const language = '94bd2391-aa8c-4b73-b5b7-f6caeae1896b';
+const item = '33d889f4-d578-49fb-94fb-51019e0fa217';
+const marks = { scores: { task_completion: 2, organization: 1, register: 2, accuracy: 2 },
+  quote: 'meet me by Room 7', note: 'Put the confirmed time after the room so the reader can act.' };
+const calibrate = async (user, id, feedback = marks) => (await one(
+  'select public.english_course_rate_calibrated($1,$2,$3,$4) as value', [user, version, id, JSON.stringify(feedback)],
+)).value;
 
 try {
   await db.exec(`
@@ -24,6 +31,8 @@ try {
     create role authenticated;
     create role service_role bypassrls;
     create table public.users(id uuid primary key, closed boolean not null default false);
+    create table public.learning_attempts(user_id uuid, language_id uuid, content_item_id uuid, status text);
+    grant select on public.learning_attempts to service_role;
     create function public.account_personal_erasure_tables() returns text[] language sql immutable as $$select array['example']$$;
     create function public.guard_closed_personal_record() returns trigger language plpgsql security definer as $$
       begin
@@ -33,13 +42,17 @@ try {
     $$;
   `);
   await db.exec(await readFile(new URL('../supabase/migrations/20261201140000_english_guided_course.sql', import.meta.url), 'utf-8'));
+  await db.exec(await readFile(new URL('../supabase/migrations/20261201180000_english_guided_pathway_progress.sql', import.meta.url), 'utf-8'));
   for (const user of [learner, other, reviewer, second]) await db.query('insert into public.users values ($1, false)', [user]);
+  await db.query("insert into public.learning_attempts values ($1,$2,$3,'submitted'),($1,$2,$3,'failed'),($4,$2,$3,'started')", [learner, language, item, other]);
   assert.deepEqual((await one('select public.account_personal_erasure_tables() as tables')).tables, ['example', 'english_course_attempts']);
 
   await db.exec('set role authenticated');
   await assert.rejects(db.query('select * from public.english_course_attempts'), /permission denied/);
   await assert.rejects(submit(), /permission denied/);
   await assert.rejects(db.query('select * from public.english_course_samples($1, $2)', [reviewer, version]), /permission denied/);
+  await assert.rejects(db.query('select * from public.english_guided_completed_activities($1,$2,$3)', [learner, language, [item]]), /permission denied/);
+  await assert.rejects(db.query('select * from public.english_course_writing_feedback($1,$2)', [learner, version]), /permission denied/);
   await db.exec('set role service_role');
 
   const id = request();
@@ -54,6 +67,8 @@ try {
   assert.ok((await submit({ phase: 'revision', share: false })).receipt);
   assert.ok((await submit({ phase: 'transfer', share: false })).receipt);
   assert.equal((await submit({ phase: 'week' })).code, 'not_due');
+  assert.deepEqual((await db.query('select * from public.english_guided_completed_activities($1,$2,$3)', [learner, language, [item]])).rows, [{ content_item_id: item }]);
+  assert.equal(await one('select * from public.english_guided_completed_activities($1,$2,$3)', [other, language, [item]]), undefined);
 
   const sample = await one('select * from public.english_course_samples($1, $2)', [reviewer, version]);
   assert.deepEqual(sample, { id: baseline.receipt, week: 1, phase: 'baseline', writing: input.writing });
@@ -67,9 +82,21 @@ try {
   const transfer = await one("select * from public.english_course_quality($1) where week = 1 and phase = 'transfer'", [version]);
   assert.equal(Number(transfer.paired_baselines), 1);
   assert.equal(Number(transfer.reading_improved), 0);
+  assert.equal(await calibrate(learner, baseline.receipt), 'not_found');
+  assert.equal(await calibrate(reviewer, baseline.receipt, { ...marks, quote: 'This text is absent.' }), 'invalid_feedback');
+  assert.equal(await calibrate(reviewer, baseline.receipt), 'rated');
+  assert.equal(await calibrate(reviewer, baseline.receipt), 'already_rated');
+  assert.equal(await one('select * from public.english_course_writing_feedback($1,$2)', [learner, version]), undefined);
+  assert.equal(await calibrate(second, baseline.receipt, { ...marks, scores: { ...marks.scores, organization: 2 } }), 'rated');
+  assert.equal((await one('select * from public.english_course_writing_feedback($1,$2)', [learner, version])).feedback.length, 2);
+  assert.equal(await one('select * from public.english_course_writing_feedback($1,$2)', [other, version]), undefined);
+  assert.equal(Number((await one("select agreed from public.english_course_calibration_summary($1) where criterion = 'organization'", [version])).agreed), 0);
+  assert.equal(Number((await one("select agreed from public.english_course_calibration_summary($1) where criterion = 'register'", [version])).agreed), 1);
   await db.query('update public.english_course_attempts set share_for_review = false where id = $1', [baseline.receipt]);
   assert.equal(await rate(reviewer, baseline.receipt), 'not_found');
   assert.equal(await one('select * from public.english_course_samples($1, $2)', [reviewer, version]), undefined);
+  assert.equal(await one('select * from public.english_course_calibration_samples($1, $2)', [reviewer, version]), undefined);
+  assert.equal(await one('select * from public.english_course_writing_feedback($1,$2)', [learner, version]), undefined);
 
   await db.exec('reset role');
   await db.query("update public.english_course_attempts set submitted_at = now() - interval '29 days' where user_id = $1", [learner]);

@@ -1,30 +1,34 @@
 {
   "schemaVersion": 1,
-  "releaseId": "english-hub-b1-existing-endpoint",
+  "releaseId": "english-hub-guided-pathways",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": ["english-hub"],
-  "migrations": [],
+  "migrations": ["20261201180000_english_guided_pathway_progress.sql"],
   "edgeFunctions": ["english-mastery"],
+  "sharedEdgeConsumers": ["english-mastery", "immersion-missions", "hub"],
   "workers": [],
   "requiredSecrets": ["ENGLISH_COURSE_RECORDINGS"],
   "rolloutOrder": [
     "pages",
+    "migration:20261201180000_english_guided_pathway_progress.sql",
     "secret:ENGLISH_COURSE_RECORDINGS",
+    "function:immersion-missions",
+    "function:hub",
     "function:english-mastery",
     "verify:english-hub-guided-course"
   ],
   "manualFollowUps": [
-    "Verify the guided course migration from PR 358 is already installed. This release has no database changes.",
+    "After the tracked English Hub Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261201180000_english_guided_pathway_progress.sql.",
     "The live project already has an empty recordings map. For initial provisioning, use supabase secrets set ENGLISH_COURSE_RECORDINGS='{}'.",
-    "Run supabase functions deploy english-mastery after the tracked English Hub Pages release. Confirm the existing mastery routes respond as before."
+    "After the migration, run supabase functions deploy immersion-missions and supabase functions deploy hub for the additive project definitions. Then run supabase functions deploy english-mastery to activate the guided pathways on the existing endpoint."
   ],
   "verification": [
     "Verify the existing mastery catalogue and transfer paths still work.",
-    "Verify the paid B1 path through Today, the starting check, revision, saved evidence and the new situation. Check unpaid access, reviewer access, future checks and Listening Coming soon."
+    "Verify paid learners can open A2, B1 and B2 study plans, finish a fresh checkpoint and revision, and reach a scheduled recheck. Test skill-level adaptation, project access, reviewer boundaries, and Listening Coming soon."
   ],
   "rollback": {
-    "frontend": "Roll English Hub Pages back to 7e788bff while a fix is prepared.",
-    "backend": "Restore the prior english-mastery deployment while retaining B1 evidence in the database."
+    "frontend": "Roll English Hub Pages back to b0070b6a while a fix is prepared.",
+    "backend": "Restore the previous English function versions if required. Keep the additive migration and learner evidence."
   }
 }

@@ -3,9 +3,12 @@ import { requireEnglishSuiteAccess } from '../_shared/english-access.ts';
 import { authUser, corsHeaders, extractRoute, getEnv, json, parseBody, resolveEnglishProducts } from '../_shared/english-learning.ts';
 import { isServicePaused, loadEnglishSettings } from '../_shared/english-settings.ts';
 import { handleGuidedCourse } from './course.ts';
+import { handleGuidedPathway } from './pathway.ts';
+import type { IntensiveLevel } from '../_shared/english-intensive.ts';
 
 const functionPath = '/english-mastery';
-const coursePath = '/course/b1';
+const coursePath = /^\/course\/(a1|a2|b1|b2|c1|c2)(\/.*)?$/;
+const pathwayPath = /^\/course\/pathway\/(a1|a2|b1|b2|c1|c2)$/;
 const phases = ['diagnostic', 'transfer', 'retention'];
 const slugPath = /^\/([a-z0-9]+(?:-[a-z0-9]+)*)$/;
 const productionPath = /^\/transfer\/([a-z0-9]+(?:-[a-z0-9]+)*)$/;
@@ -20,9 +23,11 @@ const reply = (status: number, body: Record<string, unknown>) => {
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response(null, { headers: corsHeaders });
   const path = extractRoute(new URL(req.url), functionPath);
-  if (path === coursePath || path.startsWith(`${coursePath}/`)) {
-    return handleGuidedCourse(req, path.slice(coursePath.length) || '/');
-  }
+  const course = coursePath.exec(path);
+  if (course) return handleGuidedCourse(req, course[2] || '/', course[1].toUpperCase() as IntensiveLevel);
+  const pathway = pathwayPath.exec(path);
+  if (pathway) return handleGuidedPathway(req, pathway[1].toUpperCase() as IntensiveLevel);
+  if (path === '/course/coverage') return handleGuidedPathway(req, 'coverage');
   if (req.method !== 'GET' && req.method !== 'POST') return reply(405, { error: 'Method not allowed' });
   const slug = slugPath.exec(path)?.[1] ?? null;
   const transfer = productionPath.exec(path)?.[1] ?? null;

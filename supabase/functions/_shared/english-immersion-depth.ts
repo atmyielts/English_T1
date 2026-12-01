@@ -13,6 +13,7 @@
 //
 import { curriculumProjects } from "./english-curriculum-projects.ts";
 import { scenarioProjects } from "./english-curriculum-scenarios.ts";
+import { pathwayProjects } from "./english-pathway-projects.ts";
 
 // ---------------------------------------------------------------------------
 // Personal targets
@@ -290,6 +291,7 @@ export const PROJECTS: readonly ProjectDef[] = [
   },
   ...curriculumProjects,
   ...scenarioProjects,
+  ...pathwayProjects,
 ];
 
 export const projectByKey = (key: string): ProjectDef | null => PROJECTS.find((project) => project.key === key) ?? null;

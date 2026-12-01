@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
+import { guidedDialogues, resolveDialogue } from '../../../../../supabase/functions/_shared/english-guided-dialogues';
 import { useT } from '../../i18n';
+import type { CefrLevel } from '../../lib/skills';
 import { Panel } from '../../ui/kit';
 
 export function ReplayRecorder() {
@@ -110,4 +112,32 @@ export function CourseConversation({ lines, notes }: { lines: string[]; notes: s
       </div>
     </Panel>
   );
+}
+
+export function BranchingConversation({ level, complete }: { level: CefrLevel; complete: (path: number[] | undefined) => void }) {
+  const t = useT();
+  const scenario = guidedDialogues[level];
+  const [path, setPath] = useState<number[]>([]);
+  const [exchange, setExchange] = useState<{ said: string; reply: string } | null>(null);
+  const current = resolveDialogue(level, path)!;
+  return <Panel title={scenario.title}>
+    <p className="hint" lang="en">{scenario.goal}</p>
+    <div aria-live="polite">
+      {exchange && <p lang="en"><strong>{t('pathway.youSaid')}</strong> {exchange.said}</p>}
+      {exchange && exchange.reply !== current.line && <p lang="en">{exchange.reply}</p>}
+      <p className="en-passage" lang="en">{current.line}</p>
+    </div>
+    {current.finish ? <p role="status">{t('pathway.dialogueComplete')}</p> :
+      <div className="course-dialogue-choices">{path.length < 12 && current.choices.map((choice, index) =>
+        <button className="en-button-quiet" key={choice.label} type="button" lang="en" onClick={() => {
+          const next = [...path, index];
+          setExchange({ said: choice.label, reply: choice.response });
+          setPath(next);
+          if (resolveDialogue(level, next)?.finish) complete(next);
+        }}>{choice.label}</button>,
+      )}</div>}
+    {path.length > 0 && <button className="en-button-quiet" type="button" onClick={() => {
+      setPath([]); setExchange(null); complete(undefined);
+    }}>{t('course.restart')}</button>}
+  </Panel>;
 }
