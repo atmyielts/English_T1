@@ -3,7 +3,11 @@
   "releaseId": "english-hub-guided-course",
   "status": "code_ready",
   "backwardCompatible": true,
-  "frontends": ["english-hub"],
+  "frontends": [
+    "academy", "english-hub", "ielts-playbook", "ielts-practice", "ielts-simulator",
+    "itep-simulator", "platform", "sat-playbook", "sat-practice", "sat-simulator",
+    "toefl-ibt-simulator", "toefl-playbook"
+  ],
   "migrations": ["20261201140000_english_guided_course.sql"],
   "edgeFunctions": [
     "english-course"
