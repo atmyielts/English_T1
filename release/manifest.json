@@ -1,28 +1,39 @@
 {
   "schemaVersion": 1,
-  "releaseId": "ielts-practice-library-catalog-pagination",
+  "releaseId": "english-hub-guided-course",
   "status": "code_ready",
   "backwardCompatible": true,
-  "frontends": [],
-  "migrations": [],
-  "edgeFunctions": [
-    "ielts-practice"
+  "frontends": [
+    "academy", "english-hub", "ielts-playbook", "ielts-practice", "ielts-simulator",
+    "itep-simulator", "platform", "sat-playbook", "sat-practice", "sat-simulator",
+    "toefl-ibt-simulator", "toefl-playbook"
   ],
-  "sharedEdgeConsumers": [],
+  "migrations": ["20261201140000_english_guided_course.sql"],
+  "edgeFunctions": [
+    "english-course"
+  ],
+  "sharedEdgeConsumers": ["english-course"],
   "workers": [],
-  "requiredSecrets": [],
+  "requiredSecrets": ["ENGLISH_COURSE_RECORDINGS"],
   "rolloutOrder": [
-    "function:ielts-practice",
-    "verify:ielts-library-catalog"
+    "pages",
+    "migration:20261201140000_english_guided_course.sql",
+    "secret:ENGLISH_COURSE_RECORDINGS",
+    "function:english-course",
+    "verify:english-hub-guided-course"
   ],
   "manualFollowUps": [
-    "Use supabase functions deploy ielts-practice for the linked Schood production project after merge."
+    "After the English Hub Pages deployment, apply the additive migration with supabase db push --linked.",
+    "Use supabase secrets set ENGLISH_COURSE_RECORDINGS='{}' for the first rollout. Add asset URLs after Schood's Google Cloud recordings pass content and playback checks.",
+    "Use supabase functions deploy english-course for the linked Schood production project."
   ],
   "verification": [
-    "Sign in with IELTS Practice access and check the published library beyond its first 200 sets.",
-    "Confirm the catalogue retains saved review progress and excludes answer keys, and confirm a fresh set opens through its normal library link."
+    "With an entitled English Hub learner, finish a starting check, reopen the saved response and submit its revision. Confirm the transfer task uses a new brief and the delayed checks stay locked until due.",
+    "Verify an unentitled learner and a learner without reviewer access receive the expected gates.",
+    "Confirm Listening shows Coming soon and the ordinary practice library and Today plan remain available."
   ],
   "rollback": {
-    "backend": "Restore the prior IELTS Practice Edge Function version if the catalogue cannot load. Keep published content and learner progress records."
+    "frontend": "Roll English Hub Pages back to the deployment from a5ad2de9.",
+    "backend": "Keep the additive course evidence tables for learner history. Remove the course entry from the frontend to pause enrollment while repairing the Edge Function."
   }
 }

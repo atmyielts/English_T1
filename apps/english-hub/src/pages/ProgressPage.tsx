@@ -94,6 +94,7 @@ export const ProgressPage = () => {
       </section>
 
       <GoalPlanPanel />
+      <Panel title={t('course.evidence')}><Link to="/course?level=B1#evidence">{t('course.evidenceLink')}</Link></Panel>
 
       <SkillRatingsPanel reloadKey={moved ? `${moved.skill}:${moved.level}` : ''} />
 
