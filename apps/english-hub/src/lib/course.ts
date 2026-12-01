@@ -34,13 +34,14 @@ type QualityCount = {
 export type QualitySample = { id: string; week: number; phase: CoursePhase; brief: Brief; writing: string };
 export type Quality = { summary: QualityCount[]; samples: QualitySample[] };
 
-const service = 'english-course';
-export const getCourse = (signal: AbortSignal) => edge<CourseData>(service, '', { signal });
-export const getCourseNext = (signal: AbortSignal) => edge<CourseNext>(service, '/next', { signal });
+const service = 'english-mastery';
+const coursePath = '/course/b1';
+export const getCourse = (signal: AbortSignal) => edge<CourseData>(service, coursePath, { signal });
+export const getCourseNext = (signal: AbortSignal) => edge<CourseNext>(service, `${coursePath}/next`, { signal });
 export const submitCourse = (body: ResponseInput & {
   week: number; phase: CoursePhase; request_id: string; share: boolean;
-}) => edge<CourseData>(service, '', { body });
-export const withdrawCourseSharing = () => edge<{ sharing: false }>(service, '/sharing', { method: 'DELETE' });
-export const getCourseQuality = (signal: AbortSignal) => edge<Quality>(service, '/quality', { signal });
+}) => edge<CourseData>(service, coursePath, { body });
+export const withdrawCourseSharing = () => edge<{ sharing: false }>(service, `${coursePath}/sharing`, { method: 'DELETE' });
+export const getCourseQuality = (signal: AbortSignal) => edge<Quality>(service, `${coursePath}/quality`, { signal });
 export const rateCourseSample = (body: { id: string; task_completion: number; clarity: number }) =>
-  edge<{ rated: true }>(service, '/quality/ratings', { body });
+  edge<{ rated: true }>(service, `${coursePath}/quality/ratings`, { body });
