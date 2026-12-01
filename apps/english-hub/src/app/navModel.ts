@@ -23,6 +23,7 @@ export type NavEntry = {
 /** Daily-loop pages, in sidebar order. */
 export const DAY_ENTRIES: NavEntry[] = [
   { to: '/today', labelKey: 'nav.today', group: 'day', keywords: 'home plan daily' },
+  { to: '/course', labelKey: 'course.title', group: 'day', keywords: 'curriculum learning path guided course progression' },
   { to: '/review', labelKey: 'nav.review', group: 'day', keywords: 'flashcards words mistakes spaced' },
   { to: '/stories', labelKey: 'depth.nav.stories', group: 'day', keywords: 'daily story reading new text level listen' },
   { to: '/tutor', labelKey: 'nav.tutor', group: 'day', keywords: 'ai chat coach conversation voice' },

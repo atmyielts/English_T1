@@ -21,6 +21,7 @@ import { ComebackCard, StreakFreezes } from '../components/StreakGuard';
 import { getStreak } from '../lib/engine';
 import { ClassAssignmentsCard } from '../components/ClassAssignmentsCard';
 import { ShareCardButton } from '../components/ShareCardButton';
+import { CourseToday } from './course/CourseToday';
 
 /** Streak lengths worth a share card on the day they are reached. */
 const STREAK_MILESTONES = [7, 30, 100];
@@ -125,6 +126,7 @@ export const TodayPage = () => {
       </div>
 
       <ContinueCard />
+      <CourseToday />
 
       <NewBadges />
 

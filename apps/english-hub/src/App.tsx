@@ -18,6 +18,8 @@ const IntensiveWorkspace = lazy(() => import('./pages/intensive/Workspace').then
 const PracticePage = lazy(() => import('./pages/PracticePage').then((m) => ({ default: m.PracticePage })));
 const ReviewPage = lazy(() => import('./pages/ReviewPage').then((m) => ({ default: m.ReviewPage })));
 const ProgressPage = lazy(() => import('./pages/ProgressPage').then((m) => ({ default: m.ProgressPage })));
+const CoursePage = lazy(() => import('./pages/course/CoursePage').then((m) => ({ default: m.CoursePage })));
+const CourseQualityPage = lazy(() => import('./pages/course/CourseQualityPage').then((m) => ({ default: m.CourseQualityPage })));
 const MasteryPage = lazy(() => import('./pages/MasteryPage').then((m) => ({ default: m.MasteryPage })));
 const TransferPage = lazy(() => import('./pages/TransferPage').then((m) => ({ default: m.TransferPage })));
 const TutorPage = lazy(() => import('./pages/TutorPage').then((m) => ({ default: m.TutorPage })));
@@ -135,6 +137,8 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Navigate to="/today" replace />} />
         <Route path="/today" element={<HubFrame><TodayPage /></HubFrame>} />
+        <Route path="/course" element={hub(<CoursePage />)} />
+        <Route path="/course/quality" element={hub(<CourseQualityPage />)} />
         <Route path="/practice" element={hub(<PracticePage />)} />
         <Route path="/intensive" element={hub(<IntensiveLibrary />)} />
         <Route path="/intensive/:slug/:skill" element={hub(<IntensiveWorkspace />)} />
