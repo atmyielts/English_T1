@@ -2,8 +2,10 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 import { requireEnglishSuiteAccess } from '../_shared/english-access.ts';
 import { authUser, corsHeaders, extractRoute, getEnv, json, parseBody, resolveEnglishProducts } from '../_shared/english-learning.ts';
 import { isServicePaused, loadEnglishSettings } from '../_shared/english-settings.ts';
+import { handleGuidedCourse } from './course.ts';
 
 const functionPath = '/english-mastery';
+const coursePath = '/course/b1';
 const phases = ['diagnostic', 'transfer', 'retention'];
 const slugPath = /^\/([a-z0-9]+(?:-[a-z0-9]+)*)$/;
 const productionPath = /^\/transfer\/([a-z0-9]+(?:-[a-z0-9]+)*)$/;
@@ -17,8 +19,11 @@ const reply = (status: number, body: Record<string, unknown>) => {
 
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response(null, { headers: corsHeaders });
-  if (req.method !== 'GET' && req.method !== 'POST') return reply(405, { error: 'Method not allowed' });
   const path = extractRoute(new URL(req.url), functionPath);
+  if (path === coursePath || path.startsWith(`${coursePath}/`)) {
+    return handleGuidedCourse(req, path.slice(coursePath.length) || '/');
+  }
+  if (req.method !== 'GET' && req.method !== 'POST') return reply(405, { error: 'Method not allowed' });
   const slug = slugPath.exec(path)?.[1] ?? null;
   const transfer = productionPath.exec(path)?.[1] ?? null;
   const catalog = req.method === 'GET' && (path === '' || path === '/');

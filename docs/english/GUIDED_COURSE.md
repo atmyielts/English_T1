@@ -22,4 +22,4 @@ For the first cohort, record the number of enrolled learners and the period cove
 
 ## Release order
 
-The frontend can deploy before the additive migration and the new `english-course` Edge Function. Until the function and database are ready, the B1 page shows its preparation state and the optional Today panel stays hidden. After deployment, verify an entitled learner, an unentitled learner, the reviewer boundary, and resumption of a saved course response. Leave Listening in its pending state until its release assets pass playback and content review.
+The B1 API runs at `/english-mastery/course/b1` on the existing Edge Function. The frontend can deploy before the additive migration and the updated function. Until both are ready, the B1 page shows its preparation state and the optional Today panel stays hidden. After deployment, verify an entitled learner, an unentitled learner, the reviewer boundary, and resumption of a saved course response. Leave Listening in its pending state until its release assets pass playback and content review.

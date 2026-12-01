@@ -1,6 +1,6 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 import { requireEnglishSuiteAccess } from '../_shared/english-access.ts';
-import { authUser, corsHeaders, extractRoute, getEnv, json, parseBody, resolveEnglishProducts } from '../_shared/english-learning.ts';
+import { authUser, getEnv, json, parseBody, resolveEnglishProducts } from '../_shared/english-learning.ts';
 import { isServicePaused, loadEnglishSettings } from '../_shared/english-settings.ts';
 import { hasRecordedListening } from '../_shared/english-recorded-listening.ts';
 import {
@@ -30,9 +30,7 @@ const recordings = () => {
   }
 };
 
-Deno.serve(async (req) => {
-  if (req.method === 'OPTIONS') return new Response(null, { headers: corsHeaders });
-  const route = extractRoute(new URL(req.url), '/english-course') || '/';
+export async function handleGuidedCourse(req: Request, route: string): Promise<Response> {
   try {
     const sb = createClient(getEnv('SUPABASE_URL'), getEnv('SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false } });
     const user = await authUser(sb, req);
@@ -169,4 +167,4 @@ Deno.serve(async (req) => {
     console.error('English guided course request failed', code ?? 'internal');
     return respond(500, { error: 'Could not open the guided course' });
   }
-});
+}

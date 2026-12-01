@@ -316,9 +316,6 @@ verify_jwt = false
 [functions.english-mastery]
 verify_jwt = false
 
-[functions.english-course]
-verify_jwt = false
-
 [functions.content-registry]
 verify_jwt = false
 

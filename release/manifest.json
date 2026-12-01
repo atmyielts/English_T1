@@ -1,39 +1,30 @@
 {
   "schemaVersion": 1,
-  "releaseId": "english-hub-guided-course",
+  "releaseId": "english-hub-b1-existing-endpoint",
   "status": "code_ready",
   "backwardCompatible": true,
-  "frontends": [
-    "academy", "english-hub", "ielts-playbook", "ielts-practice", "ielts-simulator",
-    "itep-simulator", "platform", "sat-playbook", "sat-practice", "sat-simulator",
-    "toefl-ibt-simulator", "toefl-playbook"
-  ],
-  "migrations": ["20261201140000_english_guided_course.sql"],
-  "edgeFunctions": [
-    "english-course"
-  ],
-  "sharedEdgeConsumers": ["english-course"],
+  "frontends": ["english-hub"],
+  "migrations": [],
+  "edgeFunctions": ["english-mastery"],
   "workers": [],
   "requiredSecrets": ["ENGLISH_COURSE_RECORDINGS"],
   "rolloutOrder": [
     "pages",
-    "migration:20261201140000_english_guided_course.sql",
     "secret:ENGLISH_COURSE_RECORDINGS",
-    "function:english-course",
+    "function:english-mastery",
     "verify:english-hub-guided-course"
   ],
   "manualFollowUps": [
-    "After the English Hub Pages deployment, apply the additive migration with supabase db push --linked.",
-    "Use supabase secrets set ENGLISH_COURSE_RECORDINGS='{}' for the first rollout. Add asset URLs after Schood's Google Cloud recordings pass content and playback checks.",
-    "Use supabase functions deploy english-course for the linked Schood production project."
+    "Verify the guided course migration from PR 358 is already installed. This release has no database changes.",
+    "The live project already has an empty recordings map. For initial provisioning, use supabase secrets set ENGLISH_COURSE_RECORDINGS='{}'.",
+    "Run supabase functions deploy english-mastery after the tracked English Hub Pages release. Confirm the existing mastery routes respond as before."
   ],
   "verification": [
-    "With an entitled English Hub learner, finish a starting check, reopen the saved response and submit its revision. Confirm the transfer task uses a new brief and the delayed checks stay locked until due.",
-    "Verify an unentitled learner and a learner without reviewer access receive the expected gates.",
-    "Confirm Listening shows Coming soon and the ordinary practice library and Today plan remain available."
+    "Verify the existing mastery catalogue and transfer paths still work.",
+    "Verify the paid B1 path through Today, the starting check, revision, saved evidence and the new situation. Check unpaid access, reviewer access, future checks and Listening Coming soon."
   ],
   "rollback": {
-    "frontend": "Roll English Hub Pages back to the deployment from a5ad2de9.",
-    "backend": "Keep the additive course evidence tables for learner history. Remove the course entry from the frontend to pause enrollment while repairing the Edge Function."
+    "frontend": "Roll English Hub Pages back to 7e788bff while a fix is prepared.",
+    "backend": "Restore the prior english-mastery deployment while retaining B1 evidence in the database."
   }
 }
