@@ -39,3 +39,16 @@
 .course-compare blockquote { margin-inline: 0; overflow-wrap: anywhere; }
 .course-listening audio { width: min(100%, 26rem); }
 .course-listening fieldset { border: 0; padding: .5rem 0; margin: 0; }
+.course-assignment-list { list-style: none; padding: 0; margin-block: .5rem; }
+.course-assignment-list > li, .course-project-row { display: flex; flex-wrap: wrap; gap: .65rem 1rem; align-items: center; justify-content: space-between; border-top: 1px solid var(--en-border, #dcded8); padding: .75rem 0; }
+.course-assignment-name { display: grid; gap: .2rem; overflow-wrap: anywhere; }
+.course-assignment-name b { font-size: .85em; }
+.course-syllabus-week { border-top: 1px solid var(--en-border, #dcded8); padding: .8rem 0; }
+.course-syllabus-week > summary { cursor: pointer; line-height: 1.8; }
+.course-syllabus-week > summary > * { margin-inline-end: .8rem; }
+.course-syllabus-week > summary > strong { overflow-wrap: anywhere; }
+.course-syllabus-week > p { white-space: pre-line; }
+.course-project-row > span:last-child { margin-inline-start: auto; }
+.course-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.course-dialogue-choices { display: grid; justify-items: start; gap: .55rem; margin-block: .65rem; }
+.course-dialogue-choices button { text-align: start; white-space: normal; }

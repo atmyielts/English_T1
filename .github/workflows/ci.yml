@@ -90,6 +90,12 @@ jobs:
       - name: English mass-readiness contracts
         run: npm run --if-present test:english:mass-readiness
 
+      - name: Guided English coursework checks
+        run: |
+          deno check --no-lock supabase/functions/english-mastery/index.ts supabase/functions/immersion-missions/index.ts
+          deno test --no-lock --allow-read=supabase/content/english/intensive supabase/functions/_shared/english-course.test.ts
+          node scripts/test-english-course-db.mjs
+
       - name: Academy Edge typecheck
         run: deno check --import-map=scripts/deno-deploy-import-map.json supabase/functions/academy/index.ts
 

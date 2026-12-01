@@ -4,7 +4,7 @@ export type CoursePhase = typeof phases[number];
 export type Focus = 'reading' | 'writing';
 
 // Each later check changes the setting and facts while exercising the same communicative outcome.
-type Brief = {
+export type Brief = {
   title: string;
   notice: string;
   question: string;
@@ -16,7 +16,7 @@ type Brief = {
   speaking: string;
 };
 
-type Week = {
+export type Week = {
   title: string;
   outcome: string;
   practiceUnit: string;
@@ -286,8 +286,8 @@ export const course: Week[] = [
   },
 ];
 
-export function briefFor(week: number, phase: CoursePhase): Brief {
-  const brief = course[week - 1]?.briefs[phase === 'revision' ? 0 : Math.max(0, phases.indexOf(phase) - 1)];
+export function briefFor(week: number, phase: CoursePhase, weeks: readonly Week[] = course): Brief {
+  const brief = weeks[week - 1]?.briefs[phase === 'revision' ? 0 : Math.max(0, phases.indexOf(phase) - 1)];
   if (!brief) throw new RangeError('Unknown English course brief');
   return brief;
 }
@@ -298,7 +298,7 @@ export const listeningExercise = ({ script: _script, ...exercise }: Week['listen
 
 export const publicBrief = ({ correct: _correct, explanation: _explanation, detail: _detail, ...learner }: Brief) => learner;
 
-export type ResponseInput = { choice: number; writing: string; speaking: string };
+export type ResponseInput = { choice: number; writing: string; speaking: string; interaction?: number[] };
 export type CourseResult = {
   reading: boolean;
   readingFeedback: string;
@@ -338,10 +338,10 @@ export const phaseDelay = { baseline: 0, revision: 0, transfer: 0, week: 7, mont
 const dayMs = 86_400_000;
 export type NextTask = { week: number; phase: CoursePhase; dueAt: string | null };
 
-export function nextTask(attempts: CourseAttempt[], now: number): NextTask | null {
+export function nextTask(attempts: CourseAttempt[], now: number, weekCount = course.length): NextTask | null {
   const path: NextTask[] = [];
   const start = attempts.find((row) => row.week === 1 && row.phase === 'baseline')?.submitted_at;
-  for (let week = 1; week <= course.length; week++) {
+  for (let week = 1; week <= weekCount; week++) {
     const rows = attempts.filter((row) => row.week === week);
     const phase = phases.find((stage) => !rows.some((row) => row.phase === stage));
     if (!phase) continue;
@@ -357,5 +357,26 @@ export function nextTask(attempts: CourseAttempt[], now: number): NextTask | nul
     ?? path.sort((left, right) => Date.parse(left.dueAt ?? '') - Date.parse(right.dueAt ?? ''))[0] ?? null;
 }
 
-export const focusFor = (attempt: CourseAttempt | undefined): Focus | null =>
+export const focusFor = (attempt: Pick<CourseAttempt, 'result'> | null | undefined): Focus | null =>
   attempt ? !attempt.result.reading ? 'reading' : !attempt.result.writingDetail ? 'writing' : null : null;
+
+export type CourseReview = { week: number; skill: Focus; title: string; practiceUnit: string; misses: number; dueAt: string | null };
+
+export function courseReviews(attempts: readonly CourseAttempt[], weeks: readonly Week[]): CourseReview[] {
+  const review: CourseReview[] = [];
+  weeks.forEach((week, index) => {
+    const independent = attempts.filter((item) => item.week === index + 1 && item.phase !== 'revision');
+    const latest = independent.at(-1);
+    if (!latest) return;
+    const transfer = independent.find((item) => item.phase === 'transfer');
+    const delay = latest.phase === 'transfer' ? phaseDelay.week : latest.phase === 'week' ? phaseDelay.month : null;
+    const dueAt = transfer && delay ? new Date(Date.parse(transfer.submitted_at) + delay * dayMs).toISOString() : null;
+    for (const skill of ['reading', 'writing'] as const) {
+      const passed = (item: CourseAttempt) => skill === 'reading' ? item.result.reading : item.result.writingDetail;
+      if (passed(latest)) continue;
+      const misses = independent.filter((item) => !passed(item)).length;
+      review.push({ week: index + 1, skill, title: week.title, practiceUnit: week.practiceUnit, misses, dueAt });
+    }
+  });
+  return review.sort((a, b) => b.misses - a.misses || a.week - b.week);
+}

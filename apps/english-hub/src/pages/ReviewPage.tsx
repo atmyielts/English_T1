@@ -12,6 +12,7 @@ import { getNotebook } from '../lib/notebook';
 import { WordReview } from '../components/WordReview';
 import { useResource } from '../lib/useResource';
 import { EmptyState, ErrorState, Loading, PageHeader, Panel, SkillDot } from '../ui/kit';
+import { ReviewCourseQueue } from './course/GuidedPathway';
 
 export const ReviewPage = () => {
   const t = useT();
@@ -30,6 +31,7 @@ export const ReviewPage = () => {
   return (
     <>
       <PageHeader eyebrow={t('review.eyebrow')} title={t('review.title')} lead={t('review.lead')} />
+      <ReviewCourseQueue />
       <div className="en-grid-2">
         <div className="en-stack">
         <Panel
