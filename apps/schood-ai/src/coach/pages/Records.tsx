@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Award, Copy, ShieldCheck, Trash2, UserMinus } from 'lucide-react';
-import { ApiError, ApiErrorState, Badge, Button, Card, EmptyState, Field, LoadingState, PageHeader, TextInput, useI18n, useLocation, useSession, useT } from '../../core/index.ts';
+import { ApiError, ApiErrorState, Badge, Button, Card, EmptyState, ErrorState, Field, LoadingState, PageHeader, TextInput, useI18n, useLocation, useSession, useT } from '../../core/index.ts';
 import { coachApi, type TeamBoard } from '../api.ts';
 import { dateText, Loaded, useLoad } from '../ui.tsx';
 import { SignedOut } from './common.tsx';
@@ -62,6 +62,12 @@ export function CoachTeam() {
   </div>;
 }
 
+/** Why a code was refused, in the team's words; anything else as usual. */
+function JoinError({ error }: { error: unknown }) {
+  const t = useT(), key = error instanceof ApiError ? `coach.team.refused.${error.code}` : '', text = key && t(key);
+  return text && text !== key ? <ErrorState lead={text}/> : <ApiErrorState error={error}/>;
+}
+
 function JoinTeam({ initial }: { initial: string }) {
   const t = useT();
   const [code, setCode] = useState(initial);
@@ -72,7 +78,7 @@ function JoinTeam({ initial }: { initial: string }) {
     <Field label={t('coach.team.code')}>{(id) => <TextInput id={id} value={code} maxLength={10} autoComplete="off" onChange={(event) => setCode(event.target.value.trim())}/>}</Field>
     <div><Button disabled={!/^[A-Za-z0-9]{10}$/.test(code)} onClick={async () => { try { const result = await coachApi.joinTeam(code); setState({ joined: result.team.name, error: null }); } catch (error) { setState({ joined: null, error }); } }}>{t('coach.team.joinButton')}</Button></div>
     {state.joined && <p role="status" className="m-0 text-sm">{t('coach.team.joined', { name: state.joined })}</p>}
-    {state.error !== null && <ApiErrorState error={state.error}/>}
+    {state.error !== null && <JoinError error={state.error}/>}
   </Card>;
 }
 

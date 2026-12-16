@@ -5,6 +5,9 @@ import { api } from '../api.ts';
 // as ApiError (admin_required / forbidden / mfa_required).
 
 export interface ServiceSettings { ai_enabled: boolean; features: Record<string, boolean>; global_daily_calls: number; user_daily_calls: number; workspace_daily_calls: number; global_daily_usd: number | null }
+/** `launched`: the owner's launch switch; `readOnly`: switches this console shows but never saves. A function from before them sends neither. */
+export interface ServiceView extends ServiceSettings { launched: boolean | null; readOnly: string[] }
+export interface SettingsAnswer { settings: ServiceSettings; launched?: boolean; read_only_features?: string[] }
 export interface ProviderView { key: string; adapter: string; display_name: string; base_url: string; api_key_env: string; extra_headers: Record<string, string>; config: Record<string, string>; enabled: boolean; key_configured: boolean }
 export interface ModelView {
   key: string; provider_key: string; model_id: string; display_name: string; capabilities: string[]; context_window: number | null; max_output: number | null;
@@ -17,9 +20,11 @@ export interface AdminWorkspace { id: string; kind: 'personal' | 'centre'; name:
 export interface ReportView { id: string; reason: string; note: string | null; excerpt: string | null; status: 'open' | 'reviewed' | 'dismissed'; workspace_id: string | null; created_at: string }
 export interface AuditView { id: number; workspace_id: string | null; actor_id: string | null; event: string; target_type: string | null; target_id: string | null; details: Record<string, unknown>; created_at: string }
 
+const serviceView = (answer: SettingsAnswer): ServiceView => ({ ...answer.settings, launched: answer.launched ?? null, readOnly: answer.read_only_features ?? [] });
+
 export const adminApi = {
-  settings: () => api<{ settings: ServiceSettings }>('admin/settings').then((r) => r.settings),
-  saveSettings: (patch: Partial<ServiceSettings>) => api<{ settings: ServiceSettings }>('admin/settings', { method: 'PATCH', body: patch }).then((r) => r.settings),
+  settings: () => api<SettingsAnswer>('admin/settings').then(serviceView),
+  saveSettings: (patch: Partial<ServiceSettings>) => api<SettingsAnswer>('admin/settings', { method: 'PATCH', body: patch }).then(serviceView),
   providers: () => api<{ providers: ProviderView[] }>('admin/providers').then((r) => r.providers),
   saveProvider: (provider: Omit<ProviderView, 'key_configured'>) => api<{ provider: ProviderView }>('admin/providers', { method: 'POST', body: provider }).then((r) => r.provider),
   models: () => api<{ models: ModelView[] }>('admin/models').then((r) => r.models),

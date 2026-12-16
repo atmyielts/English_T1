@@ -349,6 +349,7 @@ export const uz: Record<CoreKey, string> = {
   'admin.service.switchesLead': 'Ro‘yxatda yo‘q narsa yoqilgan. Butun bo‘limni (tutor) yoki bitta funksiyani (tutor.reply) o‘chiring; eng aniq yozuv ustun.',
   'admin.service.addSwitch': 'O‘chirgich kaliti',
   'admin.service.remove': 'Olib tashlash',
+  'admin.service.fixed': 'Buni faqat ma’lumotlar bazasi egasi o‘zgartiradi.',
   'admin.models.providers': 'Provayderlar',
   'admin.models.models': 'Modellar',
   'admin.models.routes': 'Yo‘naltirishlar',

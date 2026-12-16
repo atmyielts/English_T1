@@ -129,7 +129,8 @@ export interface SavedScript {
   updatedAt: string;
 }
 export interface Team { id: string; name: string; managerId: string | null; packs: string[]; seats: number; status: 'active' | 'suspended' | 'ended'; validUntil: string; source: string; createdAt: string }
-export const JOIN_REFUSALS = ['invite_not_found', 'invite_expired', 'team_inactive', 'team_full', 'team_rotation_limit'];
+/** Each has its text in coach-packs copy.ts (team.refused.*) and in the app (coach.team.refused.*). */
+export const JOIN_REFUSALS = ['invite_not_found', 'invite_expired', 'team_inactive', 'team_full', 'team_rotation_limit'] as const;
 export interface TeamMember { teamId: string; userId: string; role: 'manager' | 'member'; status: 'active' | 'removed'; /** The first time; coming back does not change it. */ joinedAt: string; removedAt: string | null }
 
 export interface CoachStore {

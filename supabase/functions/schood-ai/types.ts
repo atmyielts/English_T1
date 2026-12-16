@@ -375,7 +375,7 @@ export interface SchoodAIRepository {
   adminPermissions(userId: string, role: string): Promise<string[]>;
   /**
    * The products a person holds now and their periods, from the rows access-effective reads, without
-   * what never counts for Schood AI's products: free trials and an academy's manual grants.
+   * what never counts for Schood AI's products: free trials and whatever an academy granted or sold.
    */
   productsHeldBy(userId: string): Promise<HeldProducts>;
 

@@ -104,6 +104,7 @@ export const en = {
   'learner.error.invite_own_invite': 'This is your own invite. Your child enters it in their account.',
   'learner.error.invite_already_linked': 'You are already linked to this parent.',
   'learner.error.invite_limit': 'This family already has 3 children.',
+  'learner.error.invite_rotation_limit': 'Too many different children have joined this family in the last 30 days. Try again later.',
   'learner.error.invite_not_member': 'This invite is for a student of that centre.',
   'learner.error.centre_parent_off': 'Your centre has not switched on parent features.',
   'learner.error.telegram_not_linked': 'Link Telegram in your Schood account first.',

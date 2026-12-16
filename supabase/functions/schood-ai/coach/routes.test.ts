@@ -120,6 +120,9 @@ Deno.test('coach routes: Coach Team seats, the manager board and privacy', async
   // Joining from the bot with /start team_<code> works too (tok-plus, chat 700100).
   await s.user.text('ielts', '700100', `/start team_${invite.body.code}`);
   ok(s.texts(s.fresh()).some((text) => text.includes('You joined <b>Sales floor</b>')), 'joined in Telegram');
+  await s.user.text('ielts', '700100', '/start team_AAAAAAAAAA');
+  const refused = s.texts(s.fresh());
+  ok(refused.some((text) => text.includes('This invite link is not valid')) && !refused.some((text) => /invite.not.found/.test(text)), 'a refused link says why, without a code');
   const board = await s.f.json('GET', 'coach/team', { token: 'tok-student', query: { id: teamId } });
   equal([board.status, board.body.team.used, board.body.leaderboard.length], [200, 3, 3], 'manager board');
   ok(!JSON.stringify(board.body).includes('content'), 'no messages or answers on the board');

@@ -74,7 +74,7 @@ with seed(slug, name, type, description, metadata) as (values
    jsonb_build_object('hidden', true, 'sale_kind', 'credits', 'grant', 'checkout', 'consumable', true)),
   ('schood-ai-gift', 'Schood AI gift', 'tool', 'Schood AI Plus or credits as a gift: you get a code to share, and the person who redeems it gets the gift.',
    jsonb_build_object('hidden', true, 'sale_kind', 'gift', 'grant', 'checkout', 'consumable', true)),
-  ('schood-skill-certificate', 'Schood Skill Certificate exam', 'exam', 'One proctored Skill Certificate exam for a coach level, verifiable by QR.',
+  ('schood-skill-certificate', 'Schood Skill Certificate exam', 'exam', 'One proctored exam of your choice: English Speaking B1, English Speaking B2, Sales Level 1 or Sales Level 2. It gives a Schood certificate, verifiable by QR; it is not an official exam result.',
    jsonb_build_object('hidden', true, 'sale_kind', 'certificate', 'grant', 'checkout', 'consumable', true)),
   ('schood-ai-centre-addons', 'Schood AI Centre add-ons', 'tool', 'Extra teacher seats and student places for a Schood AI centre. Granted by Schood support.',
    jsonb_build_object('hidden', true, 'sale_kind', 'centre_addon', 'grant', 'manual'))
@@ -139,7 +139,9 @@ seed(slug, product, name, amount, days, metadata) as (values
   ('schood-ai-gift-plus-365', 'schood-ai-gift', 'Gift: Schood AI Plus, 1 year', 399000, null, jsonb_build_object('display_order', 3, 'ai', jsonb_build_object('gift_plan', 'plus', 'gift_days', 365))),
   ('schood-ai-gift-credits-1000', 'schood-ai-gift', 'Gift: 1,000 Schood AI credits', 29000, null, jsonb_build_object('display_order', 4, 'ai', jsonb_build_object('gift_credits', 1000))),
   ('schood-ai-gift-credits-10000', 'schood-ai-gift', 'Gift: 10,000 Schood AI credits', 149000, null, jsonb_build_object('display_order', 5, 'ai', jsonb_build_object('gift_credits', 10000))),
-  ('schood-skill-certificate-sitting', 'schood-skill-certificate', 'Skill Certificate exam, one sitting', 79000, null, jsonb_build_object('display_order', 1, 'ai', jsonb_build_object('sittings', 1))),
+  ('schood-skill-certificate-sitting', 'schood-skill-certificate', 'Skill Certificate exam, one sitting', 79000, null,
+   jsonb_build_object('display_order', 1, 'tagline', 'A Schood certificate, not an official exam result', 'description', 'One sitting of one exam: English Speaking B1, English Speaking B2, Sales Level 1 or Sales Level 2. A Schood certificate, not an official exam result.',
+     'features', jsonb_build_array('English Speaking B1 or B2, or Sales Level 1 or 2', 'Proctored and checked by a person', 'Certificate verifiable by QR'), 'ai', jsonb_build_object('sittings', 1))),
   ('schood-ai-centre-teacher-seat-30', 'schood-ai-centre-addons', 'Extra teacher seat', 79000, 30, jsonb_build_object('display_order', 1, 'grant', 'manual', 'ai', jsonb_build_object('teacher_seats', 1))),
   ('schood-ai-centre-students-100-30', 'schood-ai-centre-addons', '100 more students', 59000, 30, jsonb_build_object('display_order', 2, 'grant', 'manual', 'ai', jsonb_build_object('students', 100)))
 )

@@ -112,16 +112,14 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
     },
     adminPermissions: (userId, role) => resolvePermissions(db, userId, role),
     async productsHeldBy(userId) {
-      // The rows access-effective reads. A free trial (entitlements.source 'trial') and an academy's
-      // own manual grant (academy_entitlements.source 'manual') cost nothing: anyone could give
-      // themselves Schood AI with one, so they do not count here. Purchases, gifts, bundles and
-      // Schood support's grants do.
+      // Schood's own rows only. Every sale of a Schood AI product (checkout, gift, voucher, seat pack,
+      // bundle) and every support grant writes `entitlements`. academy_entitlements, which
+      // access-effective also reads, holds only what an academy gave or sold at its own price (a
+      // manual grant, or an offer it marked paid or sold through Click), so anyone could give
+      // themselves Schood AI there: it never counts here. Nor does a free trial (source 'trial').
       const membership = check<Row[]>(await db.from('tenant_memberships').select('tenant_id').eq('user_id', userId).eq('status', 'active').order('created_at', { ascending: true }).limit(1));
       const tenant = membership[0]?.tenant_id;
-      const [personal, sponsored] = await Promise.all([
-        tenant ? db.from('entitlements').select('resource_id,starts_at,ends_at,source').eq('tenant_id', tenant).eq('is_active', true).eq('resource_type', 'product') : { data: [], error: null },
-        db.from('academy_entitlements').select('resource_id,starts_at,expires_at,source').eq('user_id', userId).eq('status', 'active').eq('grant_type', 'product_access').eq('resource_type', 'product'),
-      ]);
+      const rows = tenant ? check<Row[]>(await db.from('entitlements').select('resource_id,starts_at,ends_at,source').eq('tenant_id', tenant).eq('is_active', true).eq('resource_type', 'product')) : [];
       const held: HeldProducts = {}, now = Date.now();
       const keep = (id: string | null, start: string | null, end: string | null) => {
         if (!id || (start && Date.parse(start) > now) || (end && Date.parse(end) <= now)) return;
@@ -129,8 +127,7 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
         // Several rows for one product: the earliest start and the latest end.
         held[id] = !other ? { start, end } : { start: !start || !other.start ? null : start < other.start ? start : other.start, end: !end || !other.end ? null : end > other.end ? end : other.end };
       };
-      for (const row of check<Row[]>(personal)) if (row.source !== 'trial') keep(str(row.resource_id), iso(row.starts_at), iso(row.ends_at));
-      for (const row of check<Row[]>(sponsored)) if (row.source !== 'manual') keep(str(row.resource_id), iso(row.starts_at), iso(row.expires_at));
+      for (const row of rows) if (row.source !== 'trial') keep(str(row.resource_id), iso(row.starts_at), iso(row.ends_at));
       return held;
     },
 

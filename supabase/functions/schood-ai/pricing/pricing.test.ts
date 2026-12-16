@@ -19,9 +19,9 @@ const U = {
 type Person = keyof typeof U;
 const MINUTE = 60_000;
 
-function pricingFixture(options: { launched?: boolean } = {}) {
+function pricingFixture(options: { launched?: boolean; env?: Record<string, string> } = {}) {
   const users: Record<string, MemoryUser & { products: string[]; productStarts: Record<string, string> }> = Object.fromEntries((Object.keys(U) as Person[]).map((key) => [`tok-${key}`, { id: U[key], email: `${key}@example.com`, name: key, products: [] as string[], productStarts: {} as Record<string, string> }]));
-  const f = fixture({ users, productIds: planProductIds(), launchSwitch: true, settings: options.launched ? { features: { 'pricing.launch': true } } : undefined });
+  const f = fixture({ users, productIds: planProductIds(), launchSwitch: true, env: options.env, settings: options.launched ? { features: { 'pricing.launch': true } } : undefined });
   const byId = new Map(Object.values(users).map((user) => [user.id, user]));
   const twin = createMemoryPricingStore({
     now: f.now,
@@ -98,6 +98,18 @@ Deno.test('pricing: after launch a free user buys Plus at checkout and uses AI, 
   await launch(false);
   equal((await chat('tok-buyer')).status, 402);
   await f.settle();
+});
+
+Deno.test('pricing: the catalogue states the coach credits the function really grants', async () => {
+  for (const [env, expected] of [[undefined, 1200], [{ SCHOOD_AI_COACH_FAIR_USE_CREDITS: '900' }, 900]] as const) {
+    const { f, twin, me } = pricingFixture({ launched: true, env });
+    const plans = (await f.json('GET', 'pricing/catalog', { token: null })).body.plans as { slug: string; kind: string; monthly_credits: number | null }[];
+    equal([...new Set(plans.filter((plan) => plan.kind === 'coach_pass' || plan.kind === 'coach_team').map((plan) => plan.monthly_credits))], [expected]);
+    equal(plans.filter((plan) => ['schood-ai-plus-30', 'schood-ai-credits-1000'].includes(plan.slug)).map((plan) => plan.monthly_credits), [1500, null]);
+    twin.pay({ userId: U.coachee, plan: 'schood-coach-sales-pass-30' });
+    f.advance(MINUTE);
+    equal((await me('tok-coachee')).plan.grant, expected, 'a pass grants it');
+  }
 });
 
 Deno.test('pricing: a Plus Family holder\'s child gets Plus', async () => {

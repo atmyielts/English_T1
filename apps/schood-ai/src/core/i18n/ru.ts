@@ -349,6 +349,7 @@ export const ru: Record<CoreKey, string> = {
   'admin.service.switchesLead': 'Всё, чего нет в списке, включено. Выключите раздел (tutor) или одну функцию (tutor.reply); побеждает самая точная запись.',
   'admin.service.addSwitch': 'Ключ переключателя',
   'admin.service.remove': 'Убрать',
+  'admin.service.fixed': 'Этот переключатель меняет только владелец базы данных.',
   'admin.models.providers': 'Провайдеры',
   'admin.models.models': 'Модели',
   'admin.models.routes': 'Маршруты',

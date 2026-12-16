@@ -1,10 +1,16 @@
 /// <reference lib="deno.ns" />
 import { AI_PLANS, COACH_FEATURES, COACH_PASS_PRODUCT_IDS, planBySlug } from '../../../packages/ai-core/src/catalog.ts';
 import { format, type Locale } from '../../../packages/service-i18n/src/format.ts';
+import { JOIN_REFUSALS } from '../../../supabase/functions/schood-ai/coach/store.ts';
+import { COPY } from '../../../packages/coach-packs/src/copy.ts';
+import { en as coachEn } from '../src/coach/i18n/en.ts';
+import { ru as coachRu } from '../src/coach/i18n/ru.ts';
+import { uz as coachUz } from '../src/coach/i18n/uz.ts';
+import { splitSwitches } from '../src/core/admin/switches.ts';
 import { COACH_FAIR_USE_CREDITS } from '../../../packages/ai-core/src/plans.ts';
 import { PACK_SOURCES } from '../../../packages/coach-packs/src/registry.ts';
 import { formatDate } from '../src/core/dates.ts';
-import { FAIR_USE_CREDITS } from '../../../supabase/functions/schood-ai/coach/runtime.ts';
+import { configFromEnv } from '../../../supabase/functions/schood-ai/coach/runtime.ts';
 import { CERT_EXAMS } from '../../../supabase/functions/schood-ai/engage/content/certificates.ts';
 import { creditTermLines, sourceNameKey, type CreditSourceView } from '../src/core/terms.ts';
 import { en } from '../src/core/i18n/en.ts';
@@ -167,8 +173,25 @@ Deno.test('plans page: without the catalogue, every plan shows with its price an
 });
 
 Deno.test('plans page: a pass, a team seat and the family parent state the credits the code grants', () => {
-  equal(COACH_FAIR_USE_CREDITS, FAIR_USE_CREDITS, 'the coach area grants what the page says');
+  equal(configFromEnv(() => undefined).fairUseCredits, COACH_FAIR_USE_CREDITS, 'the coach area grants what the page says without the catalogue; with it the page shows the function\'s own value');
+  const coaches = fallbackCatalog().plans.filter((plan) => plan.kind === 'coach_pass' || plan.kind === 'coach_team');
+  ok(coaches.length >= 7 && coaches.every((plan) => plan.monthly_credits === COACH_FAIR_USE_CREDITS), 'every pass and team');
   for (const locale of LOCALES) for (const key of ['pricing.coach.credits', 'pricing.f.team.credits', 'pricing.f.family.parent', 'pricing.f.family.1']) ok(pages[locale][key].includes('{count}'), `${locale} ${key}: the number comes from the code`);
+});
+
+Deno.test('team invites: every refusal has its own text in three languages, on the web and in Telegram', () => {
+  const coach = { en: coachEn as Record<string, string>, ru: coachRu as Record<string, string>, uz: coachUz as Record<string, string> };
+  for (const reason of JOIN_REFUSALS) {
+    const web = LOCALES.map((locale) => coach[locale][`coach.team.refused.${reason}`]), bot = Object.values(COPY[`team.refused.${reason}`]);
+    for (const texts of [web, bot]) ok(texts.length === 3 && texts.every(Boolean) && new Set(texts).size === 3, reason);
+  }
+});
+
+Deno.test('admin console: the launch switch is shown from `launched` and never saved', () => {
+  const features = { tutor: false, 'pricing.launch': true };
+  equal(splitSwitches({ features, readOnly: ['pricing.launch'], launched: true }), { editable: { tutor: false }, fixed: { 'pricing.launch': true } });
+  equal(splitSwitches({ features: { tutor: true }, readOnly: ['pricing.launch'], launched: false }), { editable: { tutor: true }, fixed: { 'pricing.launch': false } }, 'shown while it is off too');
+  equal(splitSwitches({ features, readOnly: [], launched: null }), { editable: features, fixed: {} }, 'a function from before read-only switches');
 });
 
 Deno.test('pricing text: every refusal of the team form and the gift page is translated', () => {

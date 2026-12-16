@@ -9,7 +9,7 @@ import type { CreditSource, HeldProducts, PlanState, RequestUser, Role, SchoodAI
 //     product ids configured, beta testers are the only people with access.
 // Products are read through access-effective (like admission/access.ts) with the person's own
 // token, and count only when the entitlement rows agree (repository.productsHeldBy, which leaves
-// out free trials and an academy's manual grants). Without a token (the Telegram worker) or for a
+// out free trials and whatever an academy granted or sold). Without a token (the Telegram worker) or for a
 // centre owner, the rows alone decide.
 // Credits are kept per source (PlanState.sources): each plan, pass, seat and family place has its
 // own start, end and 30-day cycle, so one starting or ending never refills the others.

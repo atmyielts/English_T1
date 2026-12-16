@@ -73,7 +73,7 @@ async function onCommand(bot: Bot, command: string, args: string) {
 }
 
 async function joinTeam(bot: Bot, code: string) {
-  if (!/^[A-Za-z0-9]{10}$/.test(code)) { bot.text(bot.t('team.failed', { reason: 'invite_not_found' })); return; }
+  if (!/^[A-Za-z0-9]{10}$/.test(code)) { bot.text(bot.t('team.refused.invite_not_found')); return; }
   try {
     const member = await bot.store.joinTeam(code, bot.enrollment.userId, bot.ctx.now().toISOString());
     forgetTeamSeats(bot.enrollment.userId);
@@ -82,8 +82,9 @@ async function joinTeam(bot: Bot, code: string) {
     bot.text(bot.t('team.joined', { name: team?.name ?? '' }));
     welcome(bot, bot.request?.firstName ?? null);
   } catch (cause) {
-    const reason = cause instanceof Error && JOIN_REFUSALS.includes(cause.message) ? cause.message : 'error';
-    bot.text(bot.t('team.failed', { reason: reason.replace(/_/g, ' ') }));
+    const reason = cause instanceof Error ? JOIN_REFUSALS.find((known) => known === cause.message) : undefined;
+    if (!reason) console.error(JSON.stringify({ event: 'schood_coach_team_join_failed', error: String(cause).slice(0, 200) }));
+    bot.text(bot.t(reason ? `team.refused.${reason}` : 'team.failed'));
   }
 }
 

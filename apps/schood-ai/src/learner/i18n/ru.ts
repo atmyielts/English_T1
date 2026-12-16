@@ -105,6 +105,7 @@ export const ru: Record<LearnerKey, string> = {
   'learner.error.invite_own_invite': 'Это ваше приглашение. Ребёнок вводит его в своём аккаунте.',
   'learner.error.invite_already_linked': 'Вы уже привязаны к этому родителю.',
   'learner.error.invite_limit': 'В этой семье уже 3 ребёнка.',
+  'learner.error.invite_rotation_limit': 'За последние 30 дней к этой семье присоединилось слишком много разных детей. Попробуйте позже.',
   'learner.error.invite_not_member': 'Это приглашение для ученика того центра.',
   'learner.error.centre_parent_off': 'Ваш центр не включил функции для родителей.',
   'learner.error.telegram_not_linked': 'Сначала привяжите Telegram в аккаунте Schood.',

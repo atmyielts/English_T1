@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { ArrowUpRight, BadgeCheck, Building2, Check, Coins, GraduationCap, HeartHandshake, Info, Lock, MessagesSquare, PenTool, Sparkles } from 'lucide-react';
 import { COACH_FEATURES, type CoachFeature } from '../../../../../packages/ai-core/src/catalog.ts';
-import { COACH_FAIR_USE_CREDITS, MONTHLY_CREDITS } from '../../../../../packages/ai-core/src/plans.ts';
+import { MONTHLY_CREDITS } from '../../../../../packages/ai-core/src/plans.ts';
 import { ApiError, Badge, Button, ButtonLink, Card, CreditTerms, Eyebrow, Link, LoadingState, PageHeader, signInUrl, useI18n, useLocation, useSession, useT, useWorkspace } from '../../core/index.ts';
 import { checkoutUrl, CONTACT_URL, count, getCatalog, getMine, money, type CatalogPlanView, type CatalogView, type MineView } from '../api.ts';
 import { fallbackCatalog } from '../catalog.ts';
@@ -98,10 +98,10 @@ export function PricingPage() {
       {pick((plan) => plan.plan === 'family').map((plan) => card(plan, t('pricing.name.family'), [...lines('family'), t('pricing.f.family.parent', { count: credits(plan.monthly_credits) })]))}
     </Block>
     <Block id="coaches" lead={t('pricing.section.coaches.lead')}>
-      {pick((plan) => plan.kind === 'coach_pass').map((plan) => card(plan, t('pricing.coach.title', { coach: coachName(plan.coach!, locale) }), [t('pricing.coach.pass'), t('pricing.coach.credits', { count: credits(plan.monthly_credits ?? COACH_FAIR_USE_CREDITS) })]))}
+      {pick((plan) => plan.kind === 'coach_pass').map((plan) => card(plan, t('pricing.coach.title', { coach: coachName(plan.coach!, locale) }), [t('pricing.coach.pass'), t('pricing.coach.credits', { count: credits(plan.monthly_credits) })]))}
     </Block>
     <Block id="teams" lead={t('pricing.section.teams.lead', { price: teams.length ? money(teams[0].amount / (teams[0].seats || 1), locale) : '' })}>
-      {teams.map((plan) => card(plan, t('pricing.seats', { count: plan.seats ?? 0 }), [t('pricing.perSeat', { price: money(plan.amount / (plan.seats || 1), locale) }), t('pricing.f.team.credits', { count: credits(plan.monthly_credits ?? COACH_FAIR_USE_CREDITS) }), ...lines('team')]))}
+      {teams.map((plan) => card(plan, t('pricing.seats', { count: plan.seats ?? 0 }), [t('pricing.perSeat', { price: money(plan.amount / (plan.seats || 1), locale) }), t('pricing.f.team.credits', { count: credits(plan.monthly_credits) }), ...lines('team')]))}
     </Block>
     <Block id="teachers" lead={t('pricing.section.teachers.lead')}>
       {pick((plan) => plan.plan === 'teacher' || plan.plan === 'teacher_pro').map((plan) => card(plan, t(`pricing.name.${plan.plan}`), [t('pricing.monthlyCredits', { count: credits(plan.monthly_credits) }), ...lines(String(plan.plan))]))}

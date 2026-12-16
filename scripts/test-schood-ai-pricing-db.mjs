@@ -3,7 +3,8 @@
 // throwaway databases (never a linked project) and runs its integration test:
 //   1. PGlite (PostgreSQL 17 in WASM): always. The pricing migration applies twice, and
 //      once more after launch to show a re-run never closes or re-prices what is on sale.
-//      Then the same test in production's order: the coach migrations first.
+//      Then the same test in production's order: the coach migrations first, without and with
+//      20261217090000 (credits per source) after it.
 //   2. A Docker postgres:16 container with no host port: the same test, then real
 //      concurrent sessions racing to fulfil one credit-pack payment, to redeem one gift, to
 //      redeem two gifts for one new recipient, and to set Coach Team orders up.
@@ -22,6 +23,8 @@ const core = all.filter((name) => /^202610301\d{5}_.*\.sql$/.test(name)).map((na
 const pricingFiles = all.filter((name) => /^202610305\d{5}_.*\.sql$/.test(name));
 const pricing = pricingFiles.map((name) => read(`supabase/migrations/${name}`)).join('\n');
 const coach = all.filter((name) => /^20261030[67]\d{5}_.*\.sql$/.test(name)).map((name) => read(`supabase/migrations/${name}`)).join('\n');
+// Credits per source: applied after pricing, as in the release, and changes none of its results.
+const sources = read('supabase/migrations/20261217090000_schood_ai_credit_sources.sql');
 const integration = read('supabase/tests/schood-ai-pricing.integration.sql');
 assert.ok(pricingFiles.length >= 1, 'the pricing migration is present');
 const PLUS_30 = `md5('schood-plan:schood-ai-plus-30')::uuid`;
@@ -37,6 +40,7 @@ async function integrate(order) {
 {
   // Production has the coach migrations already: the pricing migration is applied after them.
   await (await integrate([fixture, core, coach, pricing, pricing])).close();
+  await (await integrate([fixture, core, coach, pricing, sources, sources])).close();
   const db = await integrate([fixture, core, pricing, pricing, coach]);
   try {
     // After launch, and after the owner changes a price and withdraws a plan, re-running the
@@ -50,7 +54,7 @@ async function integrate(order) {
     assert.deepEqual(after.rows[0], { is_active: true, amount: 45000 }, 'a re-run keeps what is on sale and its price');
     const product = await db.query(`select status from public.products where id = md5('schood-product:schood-ai-plus')::uuid`);
     assert.equal(product.rows[0].status, 'active');
-    console.log(`PGlite (PostgreSQL 17): ${pricingFiles.length} pricing migration(s) apply twice; 17 products and 28 plans seeded inactive at the doc's prices, bundles, RLS and grants, credit packs once per payment, refusals, no seat packs or vouchers of fulfilled-once plans and no other payment touched, the per-person and scheduled syncs, gift codes (once, expiry, two for one person, extension of running access, the coach passes), certificate sittings, Coach Team setup, its offered choices and value kept in seat-days, the pause while the launch is off, the launch switch on and off with withdrawn plans and trials, and account closure through auth.users passed, before and after the coach migrations; a re-run after launch keeps prices and sale state.`);
+    console.log(`PGlite (PostgreSQL 17): ${pricingFiles.length} pricing migration(s) apply twice; 17 products and 28 plans seeded inactive at the doc's prices, bundles, RLS and grants, credit packs once per payment, refusals, no seat packs or vouchers of fulfilled-once plans and no other payment touched, the per-person and scheduled syncs, gift codes (once, expiry, two for one person, extension of running access, the coach passes), certificate sittings, Coach Team setup, its offered choices and value kept in seat-days, the pause while the launch is off, the launch switch on and off with withdrawn plans and trials, and account closure through auth.users passed, before and after the coach migrations and with credits per source (20261217090000) on top; a re-run after launch keeps prices and sale state.`);
   } finally {
     await db.close();
   }
@@ -96,6 +100,7 @@ try {
   psql(pricing);
   psql(pricing);
   psql(coach);
+  psql(sources);
   const output = psql(integration);
   assert.ok(output.includes('schood ai pricing: ok'), 'integration test');
 

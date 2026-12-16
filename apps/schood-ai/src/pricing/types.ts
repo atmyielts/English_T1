@@ -6,6 +6,7 @@ import type { CreditTermsView } from '../core/terms.ts';
 export interface CatalogPlanView {
   slug: string; id: string; product: string; product_id: string; kind: SaleKind; channel: SaleChannel;
   plan: string | null; coach: CoachFeature | null; pack: string | null; amount: number; currency: string; days: number | null;
+  /** Credits every 30 days: a plan's, a pass's, or a team seat's for each coach of the team. */
   monthly_credits: number | null; credits: number | null; gift: GiftTerms | null; seats: number | null;
   add_on: { teacherSeats?: number; students?: number } | null; order: number; recommended: boolean; on_sale: boolean;
 }

@@ -2,6 +2,7 @@ import { AI_PLANS, COACH_PACK_OF, GIFT_VALID_DAYS, isLaunched, productOfPlan, SI
 import { MONTHLY_CREDITS } from '../../../../packages/ai-core/src/mod.ts';
 import { requireAdult } from '../age.ts';
 import { forgetTeamSeats } from '../coach/access.ts';
+import { coachServices } from '../coach/runtime.ts';
 import { creditTermsJson } from '../core/views.ts';
 import { oneOf, optionalUuid, record, uuid } from '../input.ts';
 import { SchoodAIError, type RequestContext, type RouteHandler, type SchoodAIRepository } from '../types.ts';
@@ -36,7 +37,8 @@ export async function launchState(ctx: RequestContext): Promise<boolean> {
 export const onSale = (plan: CatalogPlan, row: CatalogRow | undefined, launched: boolean) =>
   launched && plan.channel === 'checkout' && !!row?.planActive && row.productStatus === 'active';
 
-export function catalogView(rows: CatalogRow[], launched: boolean) {
+/** `coachCredits`: what a pass, and each coach of a team seat, brings every 30 days (the coach area's own setting). */
+export function catalogView(rows: CatalogRow[], launched: boolean, coachCredits: number) {
   const byId = new Map(rows.map((row) => [row.planId, row]));
   return AI_PLANS.map((plan) => {
     const row = byId.get(plan.id), product = productOfPlan(plan);
@@ -45,7 +47,7 @@ export function catalogView(rows: CatalogRow[], launched: boolean) {
       plan: plan.plan ?? null, coach: plan.coach ?? null, pack: plan.coach ? COACH_PACK_OF[plan.coach] : null,
       // The catalogue's amount wins: it is what checkout charges.
       amount: row?.amount ?? plan.amount, currency: row?.currency ?? plan.currency, days: row ? row.days : plan.days,
-      monthly_credits: plan.plan ? MONTHLY_CREDITS[plan.plan] : null, credits: plan.credits ?? null,
+      monthly_credits: plan.plan ? MONTHLY_CREDITS[plan.plan] : plan.kind === 'coach_pass' || plan.kind === 'coach_team' ? coachCredits : null, credits: plan.credits ?? null,
       gift: plan.gift ?? null, seats: plan.seats ?? null, add_on: plan.addOn ?? null,
       order: plan.order, recommended: plan.recommended === true, on_sale: onSale(plan, row, launched),
     };
@@ -54,7 +56,7 @@ export function catalogView(rows: CatalogRow[], launched: boolean) {
 
 async function catalog(ctx: RequestContext) {
   const [rows, launched] = await Promise.all([store(ctx).catalog().catch(() => [] as CatalogRow[]), launchState(ctx)]);
-  return { launched, plans: catalogView(rows, launched), gift_valid_days: GIFT_VALID_DAYS, sitting_valid_days: SITTING_VALID_DAYS };
+  return { launched, plans: catalogView(rows, launched, ctx.store(coachServices).config.fairUseCredits), gift_valid_days: GIFT_VALID_DAYS, sitting_valid_days: SITTING_VALID_DAYS };
 }
 
 // --- The signed-in person's purchases ------------------------------------------------------

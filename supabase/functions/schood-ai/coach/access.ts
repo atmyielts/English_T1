@@ -10,7 +10,8 @@ import { runtimeOf, type CoachRuntime } from './runtime.ts';
 // own 30-day cycle (`coach-pass:<product id>`, `coach-team:<team id>`): leaving a team and
 // joining it again, or another pass starting or ending, never starts a new one. A coach from
 // two teams counts once. None when Plus or Family already covers the coaches.
-// The amount (SCHOOD_AI_COACH_FAIR_USE_CREDITS a coach, default 1200) is an assumption.
+// The amount a coach (SCHOOD_AI_COACH_FAIR_USE_CREDITS, else COACH_FAIR_USE_CREDITS in ai-core) is an
+// assumption; pricing/catalog states the same value.
 
 let registered = false;
 const teamCache = new Map<string, { at: number; rows: Awaited<ReturnType<CoachRuntime['store']['teamsOf']>> }>();

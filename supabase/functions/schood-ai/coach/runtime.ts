@@ -36,7 +36,6 @@ export interface CoachRuntime extends CoachServices {
 
 /** Telegram's production key for validating Mini App data without the bot token (core.telegram.org/bots/webapps). */
 export const TELEGRAM_PRODUCTION_KEY = 'e7bf03a2fa4602af4580703d88dda5bb59f32ed8b02a56c187fe7d34caed242d';
-export const FAIR_USE_CREDITS = COACH_FAIR_USE_CREDITS;
 
 /** `ielts:123456789:SchoodIeltsCoachBot,speaking:987654321:SchoodSpeakingBot` (SCHOOD_AI_COACH_BOTS). */
 export function parseBots(value: string | undefined): Record<string, CoachBot> {
@@ -70,7 +69,7 @@ export function configFromEnv(read: (name: string) => string | undefined): Coach
     appUrl: /^https:\/\/[a-z0-9.-]+$/i.test(appUrl) || /^http:\/\/localhost(:\d+)?$/.test(appUrl) ? appUrl : 'https://ai.schood.online',
     bots: parseBots(read('SCHOOD_AI_COACH_BOTS')),
     passProducts: parsePasses(read('SCHOOD_AI_COACH_PASS_PRODUCT_IDS')),
-    fairUseCredits: Number.isInteger(fairUse) && fairUse > 0 && fairUse <= 100000 ? fairUse : FAIR_USE_CREDITS,
+    fairUseCredits: Number.isInteger(fairUse) && fairUse > 0 && fairUse <= 100000 ? fairUse : COACH_FAIR_USE_CREDITS,
     telegramPublicKey: TELEGRAM_PRODUCTION_KEY,
   };
 }

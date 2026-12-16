@@ -29,7 +29,7 @@ const quiet = async <T>(run: () => Promise<T>) => { const log = console.error; c
 
 Deno.test('plans: a product counts only when an entitlement row backs the access-effective answer', async () => {
   const r = await resolver();
-  // A trial or an academy's manual grant: access-effective lists the product, productsHeldBy does not.
+  // A trial or an academy's grant: access-effective lists the product, productsHeldBy does not.
   r.state.effective = [PRODUCT.plus, PRODUCT.teacher];
   r.state.rows = { [PRODUCT.teacher]: { start: iso(-5), end: iso(25) } };
   const plan = await r.resolve();
@@ -75,22 +75,22 @@ Deno.test('plans: one source per entitlement, with its start and end; plan_ends_
   equal((await r.resolve()).sources[1], { key: 'beta', monthly: 500, start: null, end: null }, 'the beta allowance is a floor');
 });
 
-Deno.test('repository: trials and an academy’s manual grants do not count; purchases, gifts, support and bundles do', async () => {
+Deno.test('repository: trials and whatever an academy gave or sold do not count; purchases, gifts, support and bundles do', async () => {
   const soon = new Date(Date.now() + DAY).toISOString(), past = new Date(Date.now() - DAY).toISOString(), later = new Date(Date.now() + 9 * DAY).toISOString();
   const tables: Record<string, Record<string, unknown>[]> = {
     tenant_memberships: [{ tenant_id: 'tenant' }],
     entitlements: [
       { resource_id: 'trial', source: 'trial', starts_at: past, ends_at: soon }, { resource_id: 'bought', source: 'click', starts_at: past, ends_at: soon }, { resource_id: 'bought', source: 'gift', starts_at: past, ends_at: later },
-      { resource_id: 'support', source: 'admin', starts_at: past, ends_at: null }, { resource_id: 'old', source: 'click', starts_at: past, ends_at: past }, { resource_id: 'mixed', source: 'trial', starts_at: past, ends_at: later },
+      { resource_id: 'support', source: 'admin', starts_at: past, ends_at: null }, { resource_id: 'old', source: 'click', starts_at: past, ends_at: past }, { resource_id: 'mixed', source: 'trial', starts_at: past, ends_at: later }, { resource_id: 'mixed', source: 'voucher', starts_at: past, ends_at: soon },
     ],
-    academy_entitlements: [{ resource_id: 'free-grant', source: 'manual', starts_at: past, expires_at: null }, { resource_id: 'sponsored', source: 'payment', starts_at: past, expires_at: later }, { resource_id: 'mixed', source: 'offer', starts_at: past, expires_at: soon }],
+    academy_entitlements: [{ resource_id: 'free-grant', source: 'manual', starts_at: past, expires_at: null }, { resource_id: 'sponsored', source: 'payment', starts_at: past, expires_at: later }, { resource_id: 'bought', source: 'offer', starts_at: past, expires_at: null }],
   };
   // deno-lint-ignore no-explicit-any
   const query = (rows: Record<string, unknown>[]): any => new Proxy({}, { get: (_target, name) => (name === 'then' ? (done: (value: unknown) => void) => done({ data: rows, error: null }) : () => query(rows)) });
   const repo = createSchoodAIRepository(() => Promise.resolve(null), { from: (table) => query(tables[table]), rpc: () => Promise.resolve({ data: null, error: null }) });
   const held = await repo.productsHeldBy(ID.plus);
-  equal(Object.keys(held).sort(), ['bought', 'mixed', 'sponsored', 'support']);
-  equal([held.bought.end, held.support.end, held.mixed.end], [later, null, soon], 'the latest end, and never a trial’s');
+  equal(Object.keys(held).sort(), ['bought', 'mixed', 'support']);
+  equal([held.bought.end, held.support.end, held.mixed.end], [later, null, soon], 'the latest end, and never a trial’s or an academy’s');
 });
 
 Deno.test('core/me and core/credits: credit_sources and plan_ends_at beside the old fields', async () => {

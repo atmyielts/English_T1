@@ -563,8 +563,8 @@ export function coachRoutes(): Record<string, RouteHandler> {
           const team = await rt.store.team(member.teamId);
           return { team: { id: member.teamId, name: team?.name ?? '', packs: team?.packs ?? [] } };
         } catch (cause) {
-          const reason = cause instanceof Error ? cause.message : '';
-          if (JOIN_REFUSALS.includes(reason)) throw new SchoodAIError(reason, reason === 'team_rotation_limit' ? 'Too many different people have joined this team in the last 30 days. Try again later.' : 'That invite cannot be used.', 409);
+          const reason = JOIN_REFUSALS.find((known) => cause instanceof Error && cause.message === known);
+          if (reason) throw new SchoodAIError(reason, reason === 'team_rotation_limit' ? 'Too many different people have joined this team in the last 30 days. Try again later.' : 'That invite cannot be used.', 409);
           throw cause;
         }
       },

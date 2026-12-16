@@ -349,6 +349,7 @@ export const en = {
   'admin.service.switchesLead': 'Everything not listed is on. Switch off an area (tutor) or one feature (tutor.reply); the most specific entry wins.',
   'admin.service.addSwitch': 'Switch key',
   'admin.service.remove': 'Remove',
+  'admin.service.fixed': 'Only the database owner changes this one.',
   'admin.models.providers': 'Providers',
   'admin.models.models': 'Models',
   'admin.models.routes': 'Routes',

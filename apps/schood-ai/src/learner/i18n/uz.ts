@@ -105,6 +105,7 @@ export const uz: Record<LearnerKey, string> = {
   'learner.error.invite_own_invite': 'Bu sizning taklifingiz. Uni farzandingiz o‘z hisobida kiritadi.',
   'learner.error.invite_already_linked': 'Siz bu ota-onaga allaqachon bog‘langansiz.',
   'learner.error.invite_limit': 'Bu oilada allaqachon 3 ta farzand bor.',
+  'learner.error.invite_rotation_limit': 'So‘nggi 30 kunda bu oilaga juda ko‘p turli farzandlar qo‘shildi. Keyinroq qayta urinib ko‘ring.',
   'learner.error.invite_not_member': 'Bu taklif shu markaz o‘quvchisi uchun.',
   'learner.error.centre_parent_off': 'Markazingiz ota-onalar funksiyalarini yoqmagan.',
   'learner.error.telegram_not_linked': 'Avval Schood hisobingizda Telegramni bog‘lang.',
