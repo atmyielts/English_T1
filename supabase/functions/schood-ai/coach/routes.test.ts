@@ -33,7 +33,7 @@ Deno.test('coach routes: access by plan, pass and nothing; pass credits from the
   equal(s.f.memory.ledger.filter((row) => row.kind === 'adjust').length, 0, 'no top-ups by the coach area any more');
   const plusOnly = await s.f.json('GET', 'core/credits', { token: 'tok-plus' });
   const both = await s.f.json('GET', 'core/credits', { token: 'tok-both' });
-  equal(both.body.grant, plusOnly.body.grant, 'no pass credits on top of Plus, which already covers the coaches');
+  equal([plusOnly.body.grant, both.body.grant], [1500, 2700], 'a pass bought next to Plus adds its credits');
   equal((await s.f.json('GET', 'coach/dashboard', { token: 'tok-both', query: { pack: 'speaking' } })).body.access.kind, 'plan', 'and Plus is how they have it');
 
   const costs = await s.f.json('GET', 'coach/costs', { token: 'tok-free', query: { pack: 'ielts' } });

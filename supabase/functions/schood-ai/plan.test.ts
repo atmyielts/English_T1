@@ -4,7 +4,7 @@ import { createMemoryLearnerStore } from './learner/store.ts';
 import { createMemoryRepository } from './memory-repository.ts';
 import { createPlanResolver } from './plan.ts';
 import { createSchoodAIRepository } from './repository.ts';
-import type { HeldProducts } from './types.ts';
+import { GRANTING_SOURCES, type HeldProducts } from './types.ts';
 
 // Which entitlements count, what each grants and until when: the resolver over the access-effective
 // answer and the entitlement rows, the Postgres repository's filter, and what the routes return.
@@ -75,13 +75,17 @@ Deno.test('plans: one source per entitlement, with its start and end; plan_ends_
   equal((await r.resolve()).sources[1], { key: 'beta', monthly: 500, start: null, end: null }, 'the beta allowance is a floor');
 });
 
-Deno.test('repository: trials and whatever an academy gave or sold do not count; purchases, gifts, support and bundles do', async () => {
+Deno.test('repository: only what Schood sold, gave or granted counts; never a trial, a tenant\'s voucher or seat, or an academy\'s grant', async () => {
   const soon = new Date(Date.now() + DAY).toISOString(), past = new Date(Date.now() - DAY).toISOString(), later = new Date(Date.now() + 9 * DAY).toISOString();
   const tables: Record<string, Record<string, unknown>[]> = {
     tenant_memberships: [{ tenant_id: 'tenant' }],
     entitlements: [
       { resource_id: 'trial', source: 'trial', starts_at: past, ends_at: soon }, { resource_id: 'bought', source: 'click', starts_at: past, ends_at: soon }, { resource_id: 'bought', source: 'gift', starts_at: past, ends_at: later },
-      { resource_id: 'support', source: 'admin', starts_at: past, ends_at: null }, { resource_id: 'old', source: 'click', starts_at: past, ends_at: past }, { resource_id: 'mixed', source: 'trial', starts_at: past, ends_at: later }, { resource_id: 'mixed', source: 'voucher', starts_at: past, ends_at: soon },
+      { resource_id: 'support', source: 'admin', starts_at: past, ends_at: null }, { resource_id: 'old', source: 'click', starts_at: past, ends_at: past }, { resource_id: 'mixed', source: 'trial', starts_at: past, ends_at: later }, { resource_id: 'mixed', source: 'click', starts_at: past, ends_at: soon },
+      { resource_id: 'credit-order', source: 'platform_credit', starts_at: past, ends_at: soon }, { resource_id: 'gifted', source: 'gift', starts_at: past, ends_at: soon },
+      // A tenant owner can make these without paying, for any plan and any length.
+      ...['partner_voucher', 'seat', 'company', 'admin_revoke', 'system', 'payment', 'CLICK', null].map((source) => ({ resource_id: `not-${source}`, source, starts_at: past, ends_at: later })),
+      { resource_id: 'bought', source: 'partner_voucher', starts_at: past, ends_at: null },
     ],
     academy_entitlements: [{ resource_id: 'free-grant', source: 'manual', starts_at: past, expires_at: null }, { resource_id: 'sponsored', source: 'payment', starts_at: past, expires_at: later }, { resource_id: 'bought', source: 'offer', starts_at: past, expires_at: null }],
   };
@@ -89,8 +93,21 @@ Deno.test('repository: trials and whatever an academy gave or sold do not count;
   const query = (rows: Record<string, unknown>[]): any => new Proxy({}, { get: (_target, name) => (name === 'then' ? (done: (value: unknown) => void) => done({ data: rows, error: null }) : () => query(rows)) });
   const repo = createSchoodAIRepository(() => Promise.resolve(null), { from: (table) => query(tables[table]), rpc: () => Promise.resolve({ data: null, error: null }) });
   const held = await repo.productsHeldBy(ID.plus);
-  equal(Object.keys(held).sort(), ['bought', 'mixed', 'support']);
-  equal([held.bought.end, held.support.end, held.mixed.end], [later, null, soon], 'the latest end, and never a trial’s or an academy’s');
+  equal(Object.keys(held).sort(), ['bought', 'credit-order', 'gifted', 'mixed', 'support']);
+  equal([...GRANTING_SOURCES].sort(), ['admin', 'click', 'gift', 'platform_credit'], 'the same list as ai_pricing_source_counts');
+  equal([held.bought.end, held.support.end, held.mixed.end], [later, null, soon], 'the latest end, and never a trial’s, a voucher’s or an academy’s');
+});
+
+Deno.test('plans: a voucher or seat for Schood AI opens nothing on the web, in Telegram or for a centre', async () => {
+  const id = (n: number) => `00000000-0000-4000-8000-0000000000e${n}`;
+  const held = (n: number, product: string, source: string) => ({ id: id(n), email: `e${n}@example.com`, products: [product], productSources: { [product]: source }, telegramChatId: `72000${n}` });
+  const f = fixture({ users: { 'tok-voucher': held(1, PRODUCT.plus, 'partner_voucher'), 'tok-seat': held(2, PRODUCT.plus, 'seat'), 'tok-support': held(3, PRODUCT.plus, 'admin'), 'tok-voucher-owner': held(4, PRODUCT.centre_pro, 'partner_voucher') } });
+  const plansOf = async (token: string) => (await f.json('GET', 'core/me', { token })).body.plan.plans;
+  equal([await plansOf('tok-voucher'), await plansOf('tok-seat'), await plansOf('tok-support')], [[], [], ['plus']]);
+  const bot = async (n: number) => (await (await f.worker('core/me', 'GET', id(n), `72000${n}`)).json()).plan?.plans;
+  equal([await bot(1), await bot(3)], [[], ['plus']], 'the bots');
+  const centre = f.memory.seed.centre({ name: 'Voucher Centre', ownerId: id(4) });
+  equal((await f.json('GET', 'core/me', { token: 'tok-voucher-owner', query: { workspace_id: centre.id } })).body.plan.plans, [], 'a centre');
 });
 
 Deno.test('core/me and core/credits: credit_sources and plan_ends_at beside the old fields', async () => {

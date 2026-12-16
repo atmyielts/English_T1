@@ -65,6 +65,18 @@ export interface AuthUser { id: string; email: string | null }
 export interface UserProfile { id: string; role: string; isActive: boolean; telegramChatId: string | null; name: string | null }
 /** Product id → when the person's hold on it started and ends (null: unknown start, no end). */
 export type HeldProducts = Record<string, { start: string | null; end: string | null }>;
+/**
+ * The entitlement sources that give Schood AI: rows only Schood itself can write.
+ *   click            a sale through checkout, also one paid in full with platform credit (the click function);
+ *   platform_credit  the same sale when support retries its grant (admin-payments writes the payment's provider);
+ *   admin            granted by Schood staff (admin-users; revoking writes admin_revoke and ends the row);
+ *   gift             a redeemed Schood AI gift (ai_pricing_redeem).
+ * Not `partner_voucher` or `seat`: whoever owns a tenant, so anyone who signed up, can make those
+ * for any plan without paying. Not `trial` (there is no free AI) or `company` (an English product),
+ * and not the column's default `system`, so a writer that names no source gives nothing: a grant
+ * made by hand in SQL must say `admin`. ai_pricing_source_counts holds the same list.
+ */
+export const GRANTING_SOURCES: ReadonlySet<string> = new Set(['click', 'platform_credit', 'admin', 'gift']);
 export interface RequestUser {
   id: string;
   email: string | null;
@@ -130,8 +142,11 @@ export interface PlanState {
  * `coach-team:<team id>`, `family:plus`, `beta`. Each has its own 30-day cycle, kept by its key
  * (ai_credit_sources), so the key must stay the same when a place is left and taken again.
  * `start` and `end` are the entitlement's own (null: unknown start, no end).
+ * `prorate` (Coach Teams, whose orders buy seat-days of any length): each cycle earns the share of
+ * `monthly` the entitlement covers of its 30 days, rounded up, and the difference when the end
+ * moves. `start` is then the start of the paid period.
  */
-export interface CreditSource { key: string; monthly: number; start: string | null; end: string | null }
+export interface CreditSource { key: string; monthly: number; start: string | null; end: string | null; prorate?: boolean }
 export interface SourceBalance { key: string; grant: number; balance: number; cycleEndsAt: string | null; endsAt: string | null; /** Still held after this cycle. */ renews: boolean }
 /** `plan`, `planGrant` and `cycleEndsAt` (the soonest) add up the sources in force. */
 export interface Balance { plan: number; planGrant: number; pack: number; total: number; cycleEndsAt: string | null; sources: SourceBalance[] }
@@ -378,6 +393,8 @@ export interface SchoodAIRepository {
    * what never counts for Schood AI's products: free trials and whatever an academy granted or sold.
    */
   productsHeldBy(userId: string): Promise<HeldProducts>;
+  /** The one centre an owner's Centre or Centre Pro product serves: their earliest active centre workspace. */
+  centreServedBy(ownerId: string): Promise<string | null>;
 
   ensurePersonalWorkspace(userId: string, name: string): Promise<Workspace>;
   workspace(id: string): Promise<Workspace | null>;

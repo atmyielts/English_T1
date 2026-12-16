@@ -29,7 +29,7 @@ function PlanSummary({ me }: { me: Me }) {
       {me.plan.beta && <Badge tone="sky">{t('home.plan.beta')}</Badge>}
       {me.plan.plans.map((plan) => <Badge key={plan} tone="lime">{t(`plans.${plan}.name`)}</Badge>)}
     </div>
-    <CreditTerms view={me} cycle={me.credits.cycle_ends_at}/>
+    <CreditTerms view={me} cycle={me.credits.cycle_ends_at} workspace={me.workspace}/>
     {me.credits.budget && <p className="m-0 text-sm text-gray-700">{t('home.credits.budget', { left: me.credits.budget.left, limit: me.credits.budget.limit })}</p>}
   </Card>;
 }

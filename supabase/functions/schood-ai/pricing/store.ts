@@ -126,7 +126,7 @@ export function createPostgresPricingStore(db: ServiceDb): PricingStore {
 }
 
 // --- Memory twin ------------------------------------------------------------------------
-export interface MemoryPayment { id: string; userId: string | null; planId: string; productId: string; status: string; purchaseType: string; createdAt: string }
+export interface MemoryPayment { id: string; userId: string | null; planId: string; productId: string; status: string; purchaseType: string; /** Platform credit used, and whether it is reserved yet (checkout marks the order paid first). */ creditAmount: number; creditReserved: boolean; createdAt: string }
 export interface MemoryPricingWorld {
   /** Core's repository: personal workspaces and pack credits (ai_credit_grant's twin). */
   repo?: Pick<SchoodAIRepository, 'ensurePersonalWorkspace' | 'grantCredits'>;
@@ -134,11 +134,12 @@ export interface MemoryPricingWorld {
   grantProducts?(userId: string, productIds: string[], days: number | null, source: 'click' | 'gift'): void;
   /** The coach engine's teams (Coach Team setup). */
   coach?: { createTeam(input: { name: string; managerId: string; packs: string[]; seats: number; validUntil: string; source: string; createdBy: string }): Promise<{ id: string; validUntil: string }>; addTeamMember(teamId: string, userId: string, role: 'manager'): Promise<void>; teamsOf(userId: string): Promise<{ team: Team }[]> };
+  /** Closed accounts: nothing is fulfilled for them or redeemed by them. */
   inactiveUsers?: Set<string>;
 }
 export interface MemoryPricingStore extends PricingStore {
   /** A payment marked paid, as the Click webhook leaves it (plan purchases also get their entitlement, as fulfilment does). */
-  pay(input: { userId: string; plan: string; status?: string; id?: string; purchaseType?: string }): MemoryPayment;
+  pay(input: { userId: string; plan: string; status?: string; id?: string; purchaseType?: string; creditAmount?: number; creditReserved?: boolean }): MemoryPayment;
   /** ai_pricing_launch's part here: self-serve plans on or off sale, and gifts and team orders open or paused. */
   setOnSale(on: boolean): void;
   /** A team as this area sees it (the coach twin has no update): support suspends or ends it, time runs out. */
@@ -146,6 +147,8 @@ export interface MemoryPricingStore extends PricingStore {
   payments: MemoryPayment[];
 }
 const PAID = new Set(['paid', 'success', 'completed']);
+/** ai_pricing_credit_settled: an order that used platform credit is final once the credit is reserved. */
+const creditSettled = (payment: MemoryPayment) => payment.creditAmount <= 0 || payment.creditReserved;
 const MAX_TEAM_SEATS = 10_000;
 
 /** ai_pricing_team_terms: value kept in seat-days. Null when the team would be larger than a team can be. */
@@ -164,9 +167,9 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
   const gifts = new Map<string, Gift>();
   const sale = new Map<string, boolean>(AI_PLANS.map((plan) => [plan.id, false]));
   let productsOn = false;
-  const teamPatches = new Map<string, Partial<Pick<Team, 'seats' | 'status' | 'validUntil'>>>();
+  const teamPatches = new Map<string, Partial<Pick<Team, 'seats' | 'status' | 'paidFrom' | 'validUntil'>>>();
   const managedTeams = async (userId: string): Promise<Team[]> => (await world.coach?.teamsOf(userId) ?? []).map(({ team }) => ({ ...team, ...teamPatches.get(team.id) })).filter((team) => team.managerId === userId);
-  const patchTeam = (teamId: string, patch: Partial<Pick<Team, 'seats' | 'status' | 'validUntil'>>) => { teamPatches.set(teamId, { ...teamPatches.get(teamId), ...patch }); };
+  const patchTeam = (teamId: string, patch: Partial<Pick<Team, 'seats' | 'status' | 'paidFrom' | 'validUntil'>>) => { teamPatches.set(teamId, { ...teamPatches.get(teamId), ...patch }); };
   const orderOf = (row: Fulfilment) => ({ seats: Number(row.outcome.seats ?? 5), days: Number(row.outcome.days ?? 30) });
   const clone = <T>(value: T): T => structuredClone(value);
   const iso = () => now().toISOString();
@@ -176,11 +179,13 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
     const plan = planById(payment.planId);
     if (!plan || !(FULFILLED_KINDS as readonly string[]).includes(plan.kind)) return { ok: false, code: 'not_fulfilled_here' };
     const existing = fulfilments.get(payment.id);
+    if (!creditSettled(payment)) return { ok: false, code: 'credit_not_reserved', payment_id: payment.id };
     if (existing) return { ok: existing.state !== 'refused', replayed: true, payment_id: payment.id, kind: existing.kind, state: existing.state, outcome: clone(existing.outcome) };
     const kind = plan.kind as FulfilKind;
-    const row: Fulfilment = { paymentId: payment.id, userId: payment.userId, planId: plan.id, kind, state: 'done', outcome: {}, createdAt: iso(), appliedAt: null };
+    const closed = !!payment.userId && world.inactiveUsers?.has(payment.userId) === true;
+    const row: Fulfilment = { paymentId: payment.id, userId: closed ? null : payment.userId, planId: plan.id, kind, state: 'done', outcome: {}, createdAt: iso(), appliedAt: null };
     fulfilments.set(payment.id, row);
-    const refusal = !payment.userId ? 'no_buyer' : payment.productId !== productOfPlan(plan).id ? 'product_mismatch' : !['plan', 'subscription'].includes(payment.purchaseType) ? 'not_a_plan_purchase' : null;
+    const refusal = !payment.userId ? 'no_buyer' : closed ? 'account_closed' : payment.productId !== productOfPlan(plan).id ? 'product_mismatch' : !['plan', 'subscription'].includes(payment.purchaseType) ? 'not_a_plan_purchase' : null;
     if (!payment.userId || refusal) {
       row.state = 'refused';
       row.outcome = { code: refusal, purchase_type: payment.purchaseType };
@@ -210,20 +215,21 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
     return { ok: true, replayed: false, payment_id: payment.id, kind, state: row.state, outcome: clone(row.outcome) };
   }
   const pending = (userId?: string) => payments
-    .filter((payment) => PAID.has(payment.status) && (!userId || payment.userId === userId) && !fulfilments.has(payment.id) && !!planById(payment.planId) && (FULFILLED_KINDS as readonly string[]).includes(planById(payment.planId)!.kind))
+    .filter((payment) => PAID.has(payment.status) && (!userId || payment.userId === userId) && creditSettled(payment) && !fulfilments.has(payment.id) && !!planById(payment.planId) && (FULFILLED_KINDS as readonly string[]).includes(planById(payment.planId)!.kind))
     .sort((a, b) => a.createdAt.localeCompare(b.createdAt));
 
   return {
     payments,
     patchTeam,
-    pay({ userId, plan: slug, status = 'paid', id = crypto.randomUUID(), purchaseType = 'plan' }) {
+    pay({ userId, plan: slug, status = 'paid', id = crypto.randomUUID(), purchaseType = 'plan', creditAmount = 0, creditReserved = true }) {
       const plan = AI_PLANS.find((entry) => entry.slug === slug);
       if (!plan) throw new Error(`unknown plan ${slug}`);
       const product = productOfPlan(plan);
-      const payment: MemoryPayment = { id, userId, planId: plan.id, productId: product.id, status, purchaseType, createdAt: iso() };
+      const payment: MemoryPayment = { id, userId, planId: plan.id, productId: product.id, status, purchaseType, creditAmount, creditReserved, createdAt: iso() };
       payments.push(payment);
-      // Payment fulfilment (Click → entitlements) grants the product and the bundle's members.
-      if (PAID.has(status)) world.grantProducts?.(userId, [product.id, ...(product.bundle ?? [])], plan.days, 'click');
+      // Payment fulfilment (Click → entitlements) grants the plan's own product; a plan covers the
+      // coaches by itself and brings no passes.
+      if (PAID.has(status)) world.grantProducts?.(userId, [product.id], plan.days, 'click');
       return payment;
     },
     setOnSale(on) {
@@ -273,8 +279,7 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
         await world.repo.grantCredits({ workspaceId: ws.id, amount: row.grantCredits, kind: 'pack', reference: `gift:${row.id}`, userId });
         row.redemption = { kind: 'credits', credits: row.grantCredits };
       } else {
-        const plus = AI_PRODUCTS.find((product) => product.id === PLAN_PRODUCT_IDS.plus)!;
-        world.grantProducts?.(userId, [plus.id, ...(plus.bundle ?? [])], row.grantDays, 'gift');
+        world.grantProducts?.(userId, [PLAN_PRODUCT_IDS.plus!], row.grantDays, 'gift');
         row.redemption = { kind: 'plus', days: row.grantDays, ends_at: new Date(at.getTime() + (row.grantDays ?? 0) * 86_400_000).toISOString() };
       }
       return { ok: true, replayed: false, gift_id: row.id, redemption: clone(row.redemption) };
@@ -305,7 +310,9 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
         if (team.status === 'suspended') return { ok: false, code: 'team_suspended' };
         const terms = teamTerms(team, orderOf(row), mode, at);
         if (!terms) return { ok: false, code: 'invalid_mode' };
-        patchTeam(team.id, { seats: terms.seats, status: 'active', validUntil: terms.validUntil });
+        // Renewed after running out: a new paid period (see Team.paidFrom).
+        const fresh = team.status === 'ended' || Date.parse(team.validUntil) <= at.getTime();
+        patchTeam(team.id, { seats: terms.seats, status: 'active', validUntil: terms.validUntil, ...(fresh ? { paidFrom: at.toISOString() } : {}) });
         row.state = 'done';
         row.outcome = { ...row.outcome, team_id: team.id, team_seats: terms.seats, valid_until: terms.validUntil };
         row.appliedAt = at.toISOString();

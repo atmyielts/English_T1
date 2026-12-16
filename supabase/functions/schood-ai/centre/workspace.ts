@@ -1,6 +1,6 @@
 import { isRole, tashkentMonth } from '../../../../packages/ai-core/src/mod.ts';
 import { balanceView } from '../ai.ts';
-import { brandingView } from '../core/views.ts';
+import { accessStart, brandingView } from '../core/views.ts';
 import { bool, integer, oneOf, optionalText, record, text, uuid } from '../input.ts';
 import { SchoodAIError, type RequestContext, type Role } from '../types.ts';
 import { academySnapshot, centreAcademy, myAcademies } from './academy.ts';
@@ -47,9 +47,21 @@ export async function academies(ctx: RequestContext) {
 }
 
 /**
+ * A Centre or Centre Pro product serves one centre, its owner's earliest active one (plan.ts), so a
+ * further centre would have no plan. Support can give it a contract, or suspend the first centre.
+ */
+async function requireFreePlan(ctx: RequestContext, ownerId: string): Promise<void> {
+  if (await ctx.repo.centreServedBy(ownerId)) {
+    throw new SchoodAIError('centre_plan_in_use', 'One Centre plan serves one centre, and this owner already has one. Ask Schood support for a contract for another centre.', 409);
+  }
+}
+
+/**
  * POST centre/create
  *   { academy_id }                        link an Academy tenant the caller owns or runs (checked through Academy's API);
  *   { name, owner_user_id, contract_until? } a Schood admin creates one (Enterprise when contract_until is given).
+ * 409 centre_plan_in_use when the owner already has an active centre, except with a contract.
+ * An admin's reply says when access starts (`access`, see accessStart): before launch, not yet.
  */
 export async function create(ctx: RequestContext) {
   const body = record(await ctx.body());
@@ -59,6 +71,7 @@ export async function create(ctx: RequestContext) {
     const academyId = uuid(body.academy_id, 'academy_id');
     const found = (await myAcademies(ctx)).find((row) => row.id === academyId);
     if (!found || !['owner', 'admin'].includes(found.role) || !found.manageAcademy) throw new SchoodAIError('academy_role_required', 'Only an owner or admin of this Academy can connect it.', 403);
+    if (!await deps.store.workspaceIdByTenant(academyId)) await requireFreePlan(ctx, ctx.user.id);
     created = await deps.store.createCentre({
       name: found.name || 'Centre', ownerId: ctx.user.id, academyTenantId: academyId, contractPlan: null, contractUntil: null, via: 'academy', createdBy: ctx.user.id, publicKey: randomToken(18),
     });
@@ -73,14 +86,19 @@ export async function create(ctx: RequestContext) {
     if (!profile || !profile.isActive) throw new SchoodAIError('owner_not_found', 'That owner account does not exist.', 404);
     const until = body.contract_until === undefined || body.contract_until === null ? null : text(body.contract_until, 'contract_until', { max: 40 });
     if (until !== null && (!Number.isFinite(Date.parse(until)) || Date.parse(until) <= ctx.now().getTime())) throw new SchoodAIError('invalid_request', 'contract_until must be a future date.', 400, { field: 'contract_until' });
+    const name = text(body.name, 'name', { max: 120 });
+    if (!until) await requireFreePlan(ctx, owner);
     created = await deps.store.createCentre({
-      name: text(body.name, 'name', { max: 120 }), ownerId: owner, academyTenantId: null, contractPlan: until ? 'enterprise' : null, contractUntil: until ? new Date(until).toISOString() : null,
+      name, ownerId: owner, academyTenantId: null, contractPlan: until ? 'enterprise' : null, contractUntil: until ? new Date(until).toISOString() : null,
       via: 'admin', createdBy: ctx.user.id, publicKey: randomToken(18),
     });
   }
   const workspace = (await ctx.repo.workspace(created.workspaceId))!;
   if (created.created) await ctx.repo.audit({ workspaceId: workspace.id, actorId: ctx.user.id, event: 'centre.created', targetType: 'workspace', targetId: workspace.id, details: { via: body.academy_id !== undefined ? 'academy' : 'admin' } });
-  return { workspace: { id: workspace.id, name: workspace.name, kind: workspace.kind, academy_linked: !!workspace.academyTenantId }, created: created.created };
+  return {
+    workspace: { id: workspace.id, name: workspace.name, kind: workspace.kind, academy_linked: !!workspace.academyTenantId }, created: created.created,
+    ...(body.academy_id === undefined ? { access: await accessStart(ctx, workspace.contractUntil) } : {}),
+  };
 }
 
 /** GET centre/overview: the owner's dashboard. Refreshes the Academy snapshot after the response when it is old. */

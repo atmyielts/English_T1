@@ -101,7 +101,7 @@ export const homeCards: HomeCard[] = [
 
 ## Core screens you can link to
 
-- `/pricing` (the pricing area; `/plans` opens the same page): every plan with its catalogue price. Link `/pricing?coach=B4` to highlight a coach pass, `/pricing?plan=<slug>` for one plan, `#credits` for credit packs. Nothing shows as buyable until `me.plan.launched` is true; core's paywall says so.
+- `/pricing` (the pricing area; `/plans` opens the same page): every plan with its catalogue price. Link `/pricing?coach=B4` to highlight a coach pass, `/pricing?plan=<slug>` for one plan, `#credits` for credit packs. Nothing shows as buyable until `me.plan.launched` is true; core's paywall says so. The platform's checkout returns every Schood AI buyer to `/pricing/done?plan=<slug of the plan bought>`, whatever `returnTo` said. That page never calls a plan paid for without proof: with no earlier end date to compare with, it says when the plan ends and goes on checking.
 
 - `/settings/assistants`: owners and admins tailor the assistants of the workspace (your specialists appear there automatically).
 - `/admin`: the Schood AI console, shown in the sidebar only to Schood admins.

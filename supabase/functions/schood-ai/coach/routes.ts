@@ -4,6 +4,7 @@ import {
   levelLabel, LOCALES, MIN_COHORT, overallScale, pick, type CoachPack, type InEvent, type Locale, type UpdateRequest,
 } from '../../../../packages/coach-packs/src/mod.ts';
 import { packFor } from '../../../../packages/coach-packs/src/registry.ts';
+import { accessStart } from '../core/views.ts';
 import { integer, isUuid, oneOf, record, text, uuid } from '../input.ts';
 import { SchoodAIError, type RequestContext, type RouteHandler } from '../types.ts';
 import { accessKind, forgetTeamSeats } from './access.ts';
@@ -29,8 +30,8 @@ import { goalOf, planView, progressView, todayPlan, weekView } from './views.ts'
 //   - anyone with a certificate link (`anonymous`, rate-limited): verify;
 //   - the Mini App and the web (the person's session): home, dashboard, report,
 //     session, plan, goal, settings, certificates, erase, link, samples, team…;
-//   - Schood admins: team-create (Coach Team seats are granted by support until
-//     checkout sells them).
+//   - Schood admins: team-create (Coach Team seats granted by support; checkout sells the
+//     rest). Its reply says when access starts: before launch, not yet.
 
 const MB = 1024 * 1024;
 
@@ -520,7 +521,7 @@ export function coachRoutes(): Record<string, RouteHandler> {
         await rt.store.addTeamMember(team.id, manager, 'manager');
         forgetTeamSeats(manager);
         await ctx.audit('coach.team_created', { packs, seats, days }, { type: 'coach_team', id: team.id });
-        return { team };
+        return { team, access: await accessStart(ctx, team.validUntil) };
       },
     },
     'team-invite': {

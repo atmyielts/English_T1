@@ -27,16 +27,24 @@ export const isSchoodAiOneOff = (item: WithMetadata): boolean => {
     || ONE_OFF_PLAN_TERMS.some((term) => ai[term] != null);
 };
 
-/** Where Click sends a Schood AI buyer after paying, from the already sanitized returnTo; null for any other checkout. */
-export const schoodAiRedirectUrl = (plan: WithMetadata, returnTo: string): string | null => {
+/**
+ * Where Click sends a Schood AI buyer after paying; null for any other checkout. Built from the plan being
+ * bought, never from returnTo: that can name another plan (Back, then a different choice) or none at all.
+ * Without a slug (the migration writes one on every plan) it is the page that lists the person's purchases.
+ */
+export const schoodAiRedirectUrl = (plan: WithMetadata): string | null => {
   if (!isSchoodAi(plan)) return null;
-  try {
-    const url = new URL(returnTo);
-    return url.protocol === 'https:' && url.hostname.endsWith('.schood.online') ? url.toString() : null;
-  } catch {
-    return null;
-  }
+  const slug = record(plan?.metadata).slug;
+  return typeof slug === 'string' && slug ? `${SCHOOD_AI_PURCHASES_URL}/done?plan=${encodeURIComponent(slug)}` : SCHOOD_AI_PURCHASES_URL;
 };
+
+/**
+ * The plans a teacher, a partner or a centre can buy as seats or hand out as vouchers. Every Schood AI plan is
+ * left out: they are bought one at a time on ai.schood.online/pricing, and a seat or voucher for one is refused.
+ * teacher-office sends only the product's name, so the plan's own metadata decides; the product's is a second sign.
+ */
+export const withoutSchoodAiPlans = <T extends { metadata?: unknown; products?: unknown }>(plans: T[] | null | undefined): T[] =>
+  (plans ?? []).filter((plan) => !isSchoodAi(plan) && !isSchoodAi(record(plan.products)));
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 

@@ -9,6 +9,8 @@
 //      concurrent sessions racing to fulfil one credit-pack payment, to redeem one gift, to
 //      redeem two gifts for one new recipient, and to set Coach Team orders up.
 //      Skipped when Docker is not available, unless SCHOOD_AI_DB_REQUIRE_DOCKER=1 (CI).
+//   Then what months of orders really pay out in credits: Coach Teams renewed with smaller and with
+//   equal orders, and passes bought next to Plus.
 // Same pattern as scripts/test-schood-ai-db.mjs.
 import { PGlite } from '@electric-sql/pglite';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -29,6 +31,84 @@ const integration = read('supabase/tests/schood-ai-pricing.integration.sql');
 assert.ok(pricingFiles.length >= 1, 'the pricing migration is present');
 const PLUS_30 = `md5('schood-plan:schood-ai-plus-30')::uuid`;
 
+// --- What orders pay out in credits, through the real SQL ------------------------------
+const T0 = Date.parse('2027-01-01T00:00:00Z'), at = (day) => new Date(T0 + day * 86_400_000).toISOString();
+const SEAT_MONTH = 6 * 1200; // six coaches at COACH_FAIR_USE_CREDITS
+async function payouts(db) {
+  const value = async (sql, params) => Object.values((await db.query(sql, params)).rows[0])[0];
+  const person = async () => {
+    const id = randomUUID(), tenant = randomUUID();
+    await db.query('insert into public.users (id) values ($1)', [id]);
+    await db.query('insert into public.tenants (id) values ($1)', [tenant]);
+    await db.query('insert into public.tenant_memberships (tenant_id, user_id) values ($1, $2)', [tenant, id]);
+    return { id, tenant, ws: await value(`select (public.ai_ensure_personal_workspace($1, 'Payout')).id`, [id]) };
+  };
+  const granted = async (people) => Number(await value(`select coalesce(sum(delta), 0) from public.ai_credit_ledger where kind = 'grant' and bucket = 'plan' and workspace_id = any($1)`, [people.map(({ ws }) => ws)]));
+
+  /** Twenty people in a 20-seat team with all six coaches; `orders` are [day, seats]. Everybody opens the app every day. */
+  async function team(orders, days) {
+    const people = [];
+    for (let n = 0; n < 20; n++) people.push(await person());
+    const [boss] = people;
+    let teamId = null;
+    const paid = [];
+    for (let day = 0; day <= days; day++) {
+      for (const [, seats] of orders.filter((order) => order[0] === day)) {
+        const pay = await value(`insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values ($1, $2, md5('schood-product:schood-coach-team')::uuid, md5('schood-plan:schood-coach-team-' || $3 || '-30')::uuid, 'paid') returning id`, [boss.id, boss.tenant, String(seats)]);
+        await db.query('select public.ai_pricing_fulfil($1)', [pay]);
+        const reply = teamId ? await value('select public.ai_pricing_team_setup($1, $2, null, null, $3, $4, $5, true)', [pay, boss.id, teamId, at(day), 'extend'])
+          : await value(`select public.ai_pricing_team_setup($1, $2, 'Floor', array['ielts','speaking','maths','sales','career','speech'], null, $3, 'extend', true)`, [pay, boss.id, at(day)]);
+        assert.equal(reply.ok, true, JSON.stringify(reply));
+        if (!teamId) {
+          teamId = reply.outcome.team_id;
+          for (const { id } of people.slice(1)) await db.query('insert into public.coach_team_members (team_id, user_id) values ($1, $2)', [teamId, id]);
+          await db.query('update public.coach_team_members set joined_at = $2 where team_id = $1', [teamId, at(0)]);
+        }
+      }
+      // As coach/access.ts makes the source: from the later of joining and the paid period's start.
+      const sources = await value(`select coalesce(jsonb_agg(jsonb_build_object('key', 'coach-team:' || t.id, 'monthly', $3::int, 'prorate', true,
+          'start', to_char(greatest(t.paid_from, $4::timestamptz) at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.MS"Z"'), 'end', to_char(t.valid_until at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.MS"Z"'))), '[]')
+        from public.coach_teams t where t.id = $1 and t.status = 'active' and t.valid_until > $2::timestamptz`, [teamId, at(day), SEAT_MONTH, at(0)]);
+      for (const { ws } of people) await db.query('select public.ai_credit_source_balance($1, $2, $3)', [ws, JSON.stringify(sources), at(day)]);
+      if (orders.some((order) => order[0] === day)) paid.push(await granted(people));
+    }
+    return { total: await granted(people), paid };
+  }
+  const month = 20 * SEAT_MONTH, quarter = month / 4;
+  assert.equal(month, 144_000);
+  // Renewed on the day it ends, then every month, with the 5-seat order: 7.5 days each time.
+  const monthly = [[0, 20], [30, 5], [60, 5], [90, 5], [120, 5]];
+  assert.deepEqual(await team(monthly, 130), { total: month + 4 * quarter, paid: [1, 1.25, 1.5, 1.75, 2].map((n) => n * month) }, 'a quarter of the price, a quarter of the credits');
+  // The same orders one after another, each before the last one runs out: day 30 + 4 x 7.5 = 60.
+  assert.equal((await team([[0, 20], [29, 5], [37, 5], [44, 5], [52, 5]], 70)).total, month + 4 * quarter, 'nor does the timing help');
+  assert.equal((await team([[0, 20], [10, 5], [10, 5], [10, 5], [10, 5]], 70)).total, 2 * month, 'four quarters at once are a month');
+  // Honest renewals, early, on the day and after a gap: a full month each time.
+  assert.equal((await team([[0, 20], [29, 20], [59, 20], [89, 20]], 125)).total, 4 * month, 'renewing 20 seats with 20');
+  assert.equal((await team([[0, 20], [30, 20], [64, 20]], 100)).total, 3 * month, 'also on the day and after a gap');
+
+  // Pass, Plus, pass, Plus with the rule of the click function (one row per product: starts now,
+  // ends 30 days after the running end). One entitlement per purchase, and its own credits.
+  const buyer = await person();
+  const buy = async (slug, day) => {
+    const plan = await db.query(`select product_id, duration_days, coalesce(metadata->'included_product_ids', '[]') as included from public.plans where id = md5('schood-plan:' || $1)::uuid`, [slug]);
+    const { product_id, duration_days, included } = plan.rows[0];
+    for (const product of [product_id, ...included]) await db.query(`insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, starts_at, ends_at, source) values ($1, $2, 'product', $3, $4::timestamptz, $4::timestamptz + make_interval(days => $5), 'click')
+      on conflict (tenant_id, resource_type, resource_id) do update set starts_at = excluded.starts_at, ends_at = greatest(public.entitlements.ends_at, excluded.starts_at) + make_interval(days => $5), source = 'click'`, [buyer.id, buyer.tenant, product, at(day), duration_days]);
+  };
+  const bought = { 0: 'schood-coach-sales-pass-30', 5: 'schood-ai-plus-30', 10: 'schood-coach-sales-pass-30', 15: 'schood-ai-plus-30' };
+  for (let day = 0; day <= 80; day++) {
+    if (bought[day]) await buy(bought[day], day);
+    const sources = await value(`select coalesce(jsonb_agg(jsonb_build_object('key', case when e.resource_id = md5('schood-product:schood-ai-plus')::uuid then 'plan:plus' else 'coach-pass:' || e.resource_id end,
+        'monthly', case when e.resource_id = md5('schood-product:schood-ai-plus')::uuid then 1500 else 1200 end, 'start', to_char(e.starts_at at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS"Z"'), 'end', to_char(e.ends_at at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS"Z"'))), '[]')
+      from public.entitlements e where e.tenant_id = $1 and e.ends_at > $2::timestamptz`, [buyer.tenant, at(day)]);
+    await db.query('select public.ai_credit_source_balance($1, $2, $3)', [buyer.ws, JSON.stringify(sources), at(day)]);
+  }
+  const rows = (await db.query(`select resource_id = md5('schood-product:schood-ai-plus')::uuid as plus, extract(epoch from ends_at - $2::timestamptz)::int / 86400 as days from public.entitlements where tenant_id = $1 order by 1`, [buyer.tenant, at(0)])).rows;
+  assert.deepEqual(rows, [{ plus: false, days: 60 }, { plus: true, days: 65 }], 'Plus gives no pass time, and a pass no Plus time');
+  assert.equal(await granted([buyer]), 2 * 1200 + 2 * 1500, 'each purchase pays out its own credits once');
+  console.log(`Credits paid out (real SQL, everyone active every day): 20 seats x 6 coaches bought once 144,000; then four 5-seat orders over four months 36,000 each (288,000 in all, as each order is a quarter of the price), the same when placed back to back, and 144,000 for four at once; 20 seats renewed with 20 pay 144,000 a month; pass, Plus, pass, Plus pays 5,400 and ends on days 60 and 65.`);
+}
+
 // --- 1. PGlite ---------------------------------------------------------------------
 async function integrate(order) {
   const db = new PGlite();
@@ -40,7 +120,8 @@ async function integrate(order) {
 {
   // Production has the coach migrations already: the pricing migration is applied after them.
   await (await integrate([fixture, core, coach, pricing, pricing])).close();
-  await (await integrate([fixture, core, coach, pricing, sources, sources])).close();
+  const full = await integrate([fixture, core, coach, pricing, sources, sources]);
+  try { await payouts(full); } finally { await full.close(); }
   const db = await integrate([fixture, core, pricing, pricing, coach]);
   try {
     // After launch, and after the owner changes a price and withdraws a plan, re-running the
@@ -54,7 +135,7 @@ async function integrate(order) {
     assert.deepEqual(after.rows[0], { is_active: true, amount: 45000 }, 'a re-run keeps what is on sale and its price');
     const product = await db.query(`select status from public.products where id = md5('schood-product:schood-ai-plus')::uuid`);
     assert.equal(product.rows[0].status, 'active');
-    console.log(`PGlite (PostgreSQL 17): ${pricingFiles.length} pricing migration(s) apply twice; 17 products and 28 plans seeded inactive at the doc's prices, bundles, RLS and grants, credit packs once per payment, refusals, no seat packs or vouchers of fulfilled-once plans and no other payment touched, the per-person and scheduled syncs, gift codes (once, expiry, two for one person, extension of running access, the coach passes), certificate sittings, Coach Team setup, its offered choices and value kept in seat-days, the pause while the launch is off, the launch switch on and off with withdrawn plans and trials, and account closure through auth.users passed, before and after the coach migrations and with credits per source (20261217090000) on top; a re-run after launch keeps prices and sale state.`);
+    console.log(`PGlite (PostgreSQL 17): ${pricingFiles.length} pricing migration(s) apply twice; 17 products and 28 plans seeded inactive at the doc's prices, no plan granting another product, RLS and grants, credit packs once per payment, orders paid with platform credit only once it is reserved, refusals, no seat packs, vouchers or seats of any of the 28 plans and nothing of other services touched, the per-person and scheduled syncs, gift codes (once, expiry, two for one person, extension of access that counts, no coach passes), certificate sittings, Coach Team setup, its offered choices and value kept in seat-days, the pause while the launch is off, the launch switch on and off with withdrawn plans and trials, and account closure through auth.users with nothing delivered afterwards passed, before and after the coach migrations and with credits per source (20261217090000) on top; a re-run after launch keeps prices and sale state.`);
   } finally {
     await db.close();
   }
@@ -144,7 +225,22 @@ try {
   psql(giftPays.map((id, i) => `select public.ai_pricing_gift_set_hash(((public.ai_pricing_fulfil('${id}'))->'outcome'->>'gift_id')::uuid, '${codes[i]}');`).join('\n'));
   const pairs = await race(16, (i) => `begin; select (public.ai_pricing_redeem('${codes[i]}', '${user(12 + (i >> 1))}'))->>'ok'; select pg_sleep(0.5); commit;`);
   assert.equal(pairs.every((line) => line.split('\n').includes('true')), true, 'all sixteen gifts are redeemed');
-  assert.deepEqual(psql(`select distinct round(extract(epoch from e.ends_at - now()) / 86400) from public.entitlements e where e.user_id in (${Array.from({ length: 8 }, (_, n) => `'${user(12 + n)}'`).join(', ')});`).trim().split('\n'), ['60'], '30 + 30 days of Plus and of every coach pass, for everyone');
+  assert.deepEqual(psql(`select distinct round(extract(epoch from e.ends_at - now()) / 86400) from public.entitlements e where e.user_id in (${Array.from({ length: 8 }, (_, n) => `'${user(12 + n)}'`).join(', ')});`).trim().split('\n'), ['60'], '30 + 30 days of Plus, for everyone');
+  assert.equal(psql(`select count(*) from public.entitlements e where e.user_id in (${Array.from({ length: 8 }, (_, n) => `'${user(12 + n)}'`).join(', ')});`).trim(), '8', 'and nothing but Plus');
+
+  // An account being closed while its paid order is fulfilled: whoever comes second sees the other.
+  for (const [n, first] of [[0, 'closure'], [1, 'fulfilment']]) {
+    const who = `00000000-0000-4000-8000-${String(400 + n).padStart(12, '0')}`, home = `00000000-0000-4000-8000-${String(410 + n).padStart(12, '0')}`;
+    const order = psql(`insert into public.users (id) values ('${who}'); insert into auth.users (id) values ('${who}') on conflict do nothing; insert into public.tenants (id) values ('${home}'); insert into public.tenant_memberships (tenant_id, user_id) values ('${home}', '${who}');
+      insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values ('${who}', '${home}', md5('schood-product:schood-ai-credits')::uuid, md5('schood-plan:schood-ai-credits-1000')::uuid, 'paid') returning 'id:' || id;`).split('\n').find((line) => line.startsWith('id:')).slice(3).trim();
+    const close = `begin; update auth.users set deleted_at = now() where id = '${who}'; select pg_sleep(1); commit;`, deliver = `begin; select 'reply:' || public.ai_pricing_fulfil('${order}')::text; select pg_sleep(1); commit;`;
+    const running = session(first === 'closure' ? close : deliver);
+    await new Promise((resolve) => setTimeout(resolve, 500));
+    const [one, two] = await Promise.all([running, session(first === 'closure' ? deliver : close)]);
+    const reply = JSON.parse((first === 'closure' ? two : one).split('\n').find((line) => line.startsWith('reply:')).slice(6));
+    assert.equal(reply.code ?? 'delivered', first === 'closure' ? 'account_closed' : 'delivered', `${first} first`);
+    assert.equal(psql(`select count(*) from public.ai_workspaces where owner_id = '${who}';`).trim(), '0', `${first} first: nothing is left of the account`);
+  }
 
   // Coach Team setup from 6 tabs at once: one team.
   const teamPay = psql(`insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values ('${user(10)}', '${tenant(10)}', md5('schood-product:schood-coach-team')::uuid, md5('schood-plan:schood-coach-team-5-30')::uuid, 'paid') returning id;`).trim().split('\n')[0];
@@ -158,7 +254,7 @@ try {
   psql(`select public.ai_pricing_sync('${user(10)}');`);
   await race(6, (i) => `begin; select public.ai_pricing_team_setup('${morePays[i % 4]}', '${user(10)}', null, null, '${team}', now(), 'extend'); select pg_sleep(0.1); commit;`);
   assert.equal(psql(`select seats || ' ' || round(extract(epoch from valid_until - now()) / 86400) from public.coach_teams where id = '${team}';`).trim(), '5 150', '5 x 30 days');
-  console.log('Docker postgres:16: the pricing migration applies twice after the core; the integration test passed; 12 concurrent fulfilments of one credit-pack payment granted it once; 10 people racing for one gift code left exactly one recipient; 8 tabs redeeming one credit gift granted it once; 8 new people redeeming two gifts each at the same moment got 60 days each; 6 tabs setting up one Coach Team order made one team; 4 orders added to it at once (2 of them twice) gave 4 x 30 days.');
+  console.log('Docker postgres:16: the pricing migration applies twice after the core; the integration test passed; 12 concurrent fulfilments of one credit-pack payment granted it once; 10 people racing for one gift code left exactly one recipient; 8 tabs redeeming one credit gift granted it once; 8 new people redeeming two gifts each at the same moment got 60 days of Plus each and nothing else; an account closed while its order was being fulfilled kept no workspace, whichever came first; 6 tabs setting up one Coach Team order made one team; 4 orders added to it at once (2 of them twice) gave 4 x 30 days.');
 } finally {
   spawnSync('docker', ['rm', '--force', container], { encoding: 'utf8' });
 }

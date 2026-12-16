@@ -1,5 +1,5 @@
-import { tashkentMonth } from '../../../../packages/ai-core/src/mod.ts';
-import type { ActionView, Balance, GenerationRow, Member, Message, PlanState, Thread, Workspace, WorkspaceAccess } from '../types.ts';
+import { MANAGER_ROLES, tashkentMonth } from '../../../../packages/ai-core/src/mod.ts';
+import type { ActionView, Balance, GenerationRow, Member, Message, PlanState, RequestContext, Thread, Workspace, WorkspaceAccess } from '../types.ts';
 
 // What the API returns. Branding is cleaned on the way out so a stored value can
 // never inject markup or a script URL into the app or a printout.
@@ -17,12 +17,26 @@ export const workspaceView = (workspace: Workspace, role: string) => ({
 export const balanceJson = (balance: Balance) => ({ plan: balance.plan, plan_grant: balance.planGrant, pack: balance.pack, total: balance.total, cycle_ends_at: balance.cycleEndsAt });
 /**
  * credit_sources and plan_ends_at, as core/me, core/credits and pricing/me return them: what each
- * source granted, what is left and when its cycle and the entitlement behind it end.
+ * source granted, what is left and when its cycle and the entitlement behind it end. In a centre
+ * they are the centre's own subscription, so only its managers get them; everyone else gets an
+ * empty list and null.
  */
-export const creditTermsJson = (balance: Balance, plan: PlanState) => ({
+export const creditTermsJson = (access: WorkspaceAccess, balance: Balance, plan: PlanState) => (access.workspace.kind === 'centre' && !MANAGER_ROLES.includes(access.role) ? { credit_sources: [], plan_ends_at: null } : {
   credit_sources: balance.sources.map((source) => ({ key: source.key, grant: source.grant, balance: source.balance, cycle_ends_at: source.cycleEndsAt, ends_at: source.endsAt, renews: source.renews })),
   plan_ends_at: plan.endsAt,
 });
+/**
+ * What an admin who gives a centre a contract or makes a Coach Team by hand is told: access follows
+ * the launch switch. Before launch only beta testers and Schood admins have AI, whatever anyone was
+ * given, while the end date given already counts down.
+ */
+export async function accessStart(ctx: RequestContext, until: string | null): Promise<{ starts: 'now' | 'at_launch'; until: string | null; note: string | null }> {
+  if ((await ctx.plan()).launched !== false) return { starts: 'now', until, note: null };
+  return {
+    starts: 'at_launch', until,
+    note: `Schood AI has not launched yet. This gives access from launch; until then only beta testers and Schood admins can use AI.${until ? ` The end date does not move: ${until.slice(0, 10)}.` : ''}`,
+  };
+}
 /** A centre member's monthly budget, or null when unlimited or personal. */
 export function budgetJson(access: WorkspaceAccess, now: Date) {
   const member: Member = access.member;

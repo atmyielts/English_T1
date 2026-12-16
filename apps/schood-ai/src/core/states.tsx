@@ -5,6 +5,7 @@ import { ApiError } from './api.ts';
 import { useI18n, useT } from './i18n/index.ts';
 import { Link, useLocation } from './router.tsx';
 import { creditTermLines, sourceNameKey, type CreditTermsView } from './terms.ts';
+import type { Me } from './types.ts';
 import { Button, Card } from './ui.tsx';
 import { useWorkspace } from './workspace.tsx';
 
@@ -107,7 +108,7 @@ export function ApiErrorState({ error, onRetry }: { error: unknown; onRetry?: ()
 function CreditWays() {
   const t = useT(), { me } = useWorkspace();
   return <>
-    <CreditTerms view={me} cycle={me?.credits.cycle_ends_at}/>
+    <CreditTerms view={me} cycle={me?.credits.cycle_ends_at} workspace={me?.workspace}/>
     <div className="flex flex-wrap gap-4 text-sm font-semibold">
       <Link to="/credits" className="text-gray-900 underline underline-offset-2">{t('nav.credits')}</Link>
       {me?.plan.launched === true && <Link to="/pricing#credits" className="text-gray-900 underline underline-offset-2">{t('nav.plans')}</Link>}
@@ -115,10 +116,10 @@ function CreditWays() {
   </>;
 }
 
-/** "Active until", "renew on" or "end on", from the plans and passes held (terms.ts). */
-export function CreditTerms({ view, cycle = null, className = 'text-sm text-gray-700' }: { view: CreditTermsView | null | undefined; cycle?: string | null; className?: string }) {
+/** "Active until", "renew on" or "end on", from the plans and passes held (terms.ts). Pass the workspace wherever it can be a centre's. */
+export function CreditTerms({ view, cycle = null, workspace, className = 'text-sm text-gray-700' }: { view: CreditTermsView | null | undefined; cycle?: string | null; workspace?: Me['workspace'] | null; className?: string }) {
   const t = useT(), { date } = useI18n();
-  return <>{creditTermLines(view, cycle).map((line, index) => <span key={index} className={`block ${className}`}>
+  return <>{creditTermLines(view, cycle, workspace).map((line, index) => <span key={index} className={`block ${className}`}>
     {t(line.key, { date: date(line.date, { dateStyle: 'long' }), ...(line.source ? { name: t(sourceNameKey(line.source)) } : {}) })}</span>)}</>;
 }
 

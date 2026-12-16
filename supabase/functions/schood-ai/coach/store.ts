@@ -128,7 +128,7 @@ export interface SavedScript {
   createdAt: string;
   updatedAt: string;
 }
-export interface Team { id: string; name: string; managerId: string | null; packs: string[]; seats: number; status: 'active' | 'suspended' | 'ended'; validUntil: string; source: string; createdAt: string }
+export interface Team { id: string; name: string; managerId: string | null; packs: string[]; seats: number; status: 'active' | 'suspended' | 'ended'; /** The start of the paid period it is in: its first day, or the day it was renewed after running out. */ paidFrom: string; validUntil: string; source: string; createdAt: string }
 /** Each has its text in coach-packs copy.ts (team.refused.*) and in the app (coach.team.refused.*). */
 export const JOIN_REFUSALS = ['invite_not_found', 'invite_expired', 'team_inactive', 'team_full', 'team_rotation_limit'] as const;
 export interface TeamMember { teamId: string; userId: string; role: 'manager' | 'member'; status: 'active' | 'removed'; /** The first time; coming back does not change it. */ joinedAt: string; removedAt: string | null }
@@ -199,7 +199,7 @@ export interface CoachStore {
   teamsOf(userId: string): Promise<{ team: Team; member: TeamMember }[]>;
   team(id: string): Promise<Team | null>;
   teamMembers(teamId: string): Promise<TeamMember[]>;
-  createTeam(input: Omit<Team, 'id' | 'createdAt' | 'status'> & { createdBy: string }): Promise<Team>;
+  createTeam(input: Omit<Team, 'id' | 'createdAt' | 'paidFrom' | 'status'> & { createdBy: string }): Promise<Team>;
   addTeamMember(teamId: string, userId: string, role: TeamMember['role']): Promise<void>;
   removeTeamMember(teamId: string, userId: string): Promise<boolean>;
   createInvite(input: { code: string; teamId: string; createdBy: string; expiresAt: string; maxUses: number }): Promise<void>;

@@ -53,7 +53,7 @@ const certificate = (row: Row): Certificate => ({
 });
 const team = (row: Row): Team => ({
   id: String(row.id), name: String(row.name), managerId: str(row.manager_id), packs: Array.isArray(row.packs) ? row.packs.map(String) : [], seats: Number(row.seats),
-  status: row.status as Team['status'], validUntil: String(row.valid_until), source: String(row.source), createdAt: String(row.created_at),
+  status: row.status as Team['status'], paidFrom: String(row.paid_from ?? row.created_at), validUntil: String(row.valid_until), source: String(row.source), createdAt: String(row.created_at),
 });
 const savedScript = (row: Row): SavedScript => ({
   id: String(row.id), userId: String(row.user_id), pack: String(row.pack), title: String(row.title ?? ''), input: obj(row.input) as Record<string, string>, script: obj(row.script),

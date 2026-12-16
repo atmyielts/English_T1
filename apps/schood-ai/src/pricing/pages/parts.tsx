@@ -34,6 +34,7 @@ export function GiftCard({ gift }: { gift: GiftView }) {
       </div>
       <p className="m-0 text-xs leading-5 text-gray-600">{t('pricing.giftCard.private')}</p>
     </> : <p className="m-0 text-sm text-gray-700">{t('pricing.giftCard.noCode')}</p>)}
+    {gift.status !== 'issued' && <p className="m-0 text-sm text-gray-700">{t('pricing.mine.bought', { date: date(gift.bought_at, { dateStyle: 'long' }) })}</p>}
   </Card>;
 }
 

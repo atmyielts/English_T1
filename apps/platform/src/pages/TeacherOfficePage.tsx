@@ -16,6 +16,7 @@ import {
   type TeacherOfficeSeat,
   type TeacherOfficeToken,
 } from '../lib/platformClient';
+import { withoutSchoodAiPlans } from '../lib/schoodAi';
 import { useI18n } from '../i18n';
 import { LanguageSwitcher } from '../components/layout/LanguageSwitcher';
 
@@ -100,13 +101,14 @@ export const TeacherOfficePage: React.FC = () => {
       setExperiences(expRes.experiences || []);
       setTokens(tokenRes.tokens || []);
       setResults(resultRes.results || []);
-      setPlans(planRes.plans || []);
+      const seatPlans = withoutSchoodAiPlans(planRes.plans);
+      setPlans(seatPlans);
       setSeats(seatRes.seats || []);
       if (!experienceId && expRes.experiences?.length) {
         setExperienceId(expRes.experiences[0].id);
       }
-      if (!seatPlanId && planRes.plans?.length) {
-        setSeatPlanId(planRes.plans[0].id);
+      if (!seatPlanId && seatPlans.length) {
+        setSeatPlanId(seatPlans[0].id);
       }
     } catch (err) {
       setError(toUserMessage(err, t('teacher.error.load')));

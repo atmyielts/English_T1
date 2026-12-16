@@ -25,7 +25,8 @@ begin
     '[{"key": "plan:plus", "monthly": 1.5}]', '[{"key": "plan:plus", "monthly": 99999999}]', '[{"key": "Plan Plus", "monthly": 1}]', '[{"key": "", "monthly": 1}]', '[{"key": 5, "monthly": 1}]',
     '[{"key": "plan:plus", "monthly": 1}, {"key": "plan:plus", "monthly": 1}]', '[{"key": "plan:plus", "monthly": 1, "balance": 9}]', '[{"key": "plan:plus", "monthly": 1, "start": "now"}]',
     '[{"key": "plan:plus", "monthly": 1, "end": "infinity"}]', '[{"key": "plan:plus", "monthly": 1, "start": "2027-13-01T00:00:00Z"}]', '[{"key": "plan:plus", "monthly": 1, "end": 5}]',
-    '[{"key": "plan:plus", "monthly": 1, "start": "2027-03-02T00:00:00Z", "end": "2027-03-01T00:00:00Z"}]'
+    '[{"key": "plan:plus", "monthly": 1, "start": "2027-03-02T00:00:00Z", "end": "2027-03-01T00:00:00Z"}]',
+    '[{"key": "plan:plus", "monthly": 1, "prorate": "true"}]', '[{"key": "plan:plus", "monthly": 1, "prorate": 1}]', '[{"key": "plan:plus", "monthly": 1, "prorate": null}]'
   ] loop
     raised := false;
     begin perform public.ai_credit_source_balance(ws, bad::jsonb, t0); exception when invalid_parameter_value then raised := sqlerrm = 'invalid_sources'; end;

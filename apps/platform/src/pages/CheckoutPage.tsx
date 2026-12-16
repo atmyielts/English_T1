@@ -20,7 +20,7 @@ import {
   storeReferral,
 } from '../lib/referralContext';
 import { isExternalUrl, sanitizeReturnTo } from '../lib/returnTo';
-import { isSchoodAiOneOff, schoodAiRedirectUrl, withPaymentReference } from '../lib/schoodAi';
+import { isSchoodAi, isSchoodAiOneOff, SCHOOD_AI_PURCHASES_URL, schoodAiRedirectUrl, withPaymentReference } from '../lib/schoodAi';
 import { useI18n } from '../i18n';
 import { LanguageSwitcher } from '../components/layout/LanguageSwitcher';
 
@@ -249,8 +249,8 @@ export const CheckoutPage: React.FC = () => {
     navigate(target, { replace: true });
   };
 
-  // Schood AI only: Click sends the buyer back there, so its return page can show the gift, team or sitting.
-  const redirectUrl = schoodAiRedirectUrl(selectedPlan, returnTo);
+  // Schood AI only: Click sends the buyer back there, to the return page of the plan bought here.
+  const redirectUrl = schoodAiRedirectUrl(selectedPlan);
   const finish = (paidTransactionId: string) =>
     continueTo(redirectUrl ? withPaymentReference(redirectUrl, paidTransactionId) : returnTo);
 
@@ -443,6 +443,12 @@ export const CheckoutPage: React.FC = () => {
   const backQuery = new URLSearchParams();
   if (productParam) backQuery.set('product', productParam);
   backQuery.set('returnTo', returnTo);
+  // Schood AI plans are chosen on their own page. The list here has only one of them, and would keep this returnTo.
+  const goBack = () => {
+    // A plan that is no longer sold is not in the list, but the link still says where the buyer came from.
+    if (isSchoodAi(selectedPlan) || (!selectedPlan && returnTo.startsWith(SCHOOD_AI_PURCHASES_URL))) window.location.replace(SCHOOD_AI_PURCHASES_URL);
+    else navigate(`/pricing?${backQuery.toString()}`, { replace: true });
+  };
 
   return (
     <div className="min-h-screen bg-gray-50 flex items-center justify-center p-6">
@@ -456,7 +462,7 @@ export const CheckoutPage: React.FC = () => {
 
           <div className="flex flex-col sm:flex-row gap-2 w-full sm:w-auto sm:justify-end">
             <button
-              onClick={() => navigate(`/pricing?${backQuery.toString()}`, { replace: true })}
+              onClick={goBack}
               className="w-full sm:w-auto px-3 py-2 text-sm font-medium rounded-xl border border-gray-200 hover:bg-gray-50"
             >
               {t('common.back')}

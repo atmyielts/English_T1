@@ -4,7 +4,7 @@ import type {
   ActionRow, AuditRow, AuthUser, Balance, LearningEventRow, NotifyPrefs, SystemRunRow, CallRecord, ChargeOutcome, GenerationRow, LearningEvent, LedgerRow, Member, Message, NotifyDecision, PageQuery, PageRevisionRow, PageRow, ReportRow,
   HeldProducts, SchoodAIRepository, ServiceSettings, SpecialistRow, Thread, UsageRow, UserProfile, Workspace,
 } from './types.ts';
-import { DEFAULT_NOTIFY_PREFS } from './types.ts';
+import { DEFAULT_NOTIFY_PREFS, GRANTING_SOURCES } from './types.ts';
 
 // The Postgres repository, through the service role. Credits, caps and notifications
 // go through the SECURITY DEFINER functions of 20261030100000_schood_ai_core.sql;
@@ -112,11 +112,10 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
     },
     adminPermissions: (userId, role) => resolvePermissions(db, userId, role),
     async productsHeldBy(userId) {
-      // Schood's own rows only. Every sale of a Schood AI product (checkout, gift, voucher, seat pack,
-      // bundle) and every support grant writes `entitlements`. academy_entitlements, which
+      // Schood's own rows only, and only from GRANTING_SOURCES. academy_entitlements, which
       // access-effective also reads, holds only what an academy gave or sold at its own price (a
       // manual grant, or an offer it marked paid or sold through Click), so anyone could give
-      // themselves Schood AI there: it never counts here. Nor does a free trial (source 'trial').
+      // themselves Schood AI there: it never counts here.
       const membership = check<Row[]>(await db.from('tenant_memberships').select('tenant_id').eq('user_id', userId).eq('status', 'active').order('created_at', { ascending: true }).limit(1));
       const tenant = membership[0]?.tenant_id;
       const rows = tenant ? check<Row[]>(await db.from('entitlements').select('resource_id,starts_at,ends_at,source').eq('tenant_id', tenant).eq('is_active', true).eq('resource_type', 'product')) : [];
@@ -127,7 +126,7 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
         // Several rows for one product: the earliest start and the latest end.
         held[id] = !other ? { start, end } : { start: !start || !other.start ? null : start < other.start ? start : other.start, end: !end || !other.end ? null : end > other.end ? end : other.end };
       };
-      for (const row of rows) if (row.source !== 'trial') keep(str(row.resource_id), iso(row.starts_at), iso(row.ends_at));
+      for (const row of rows) if (GRANTING_SOURCES.has(String(row.source))) keep(str(row.resource_id), iso(row.starts_at), iso(row.ends_at));
       return held;
     },
 
@@ -135,6 +134,10 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
     async workspace(id) {
       const row = check<Row | null>(await db.from('ai_workspaces').select('*').eq('id', id).maybeSingle());
       return row ? workspace(row) : null;
+    },
+    async centreServedBy(ownerId) {
+      const rows = check<Row[]>(await db.from('ai_workspaces').select('id').eq('owner_id', ownerId).eq('kind', 'centre').eq('status', 'active').order('created_at', { ascending: true }).order('id', { ascending: true }).limit(1));
+      return rows[0] ? String(rows[0].id) : null;
     },
     async membership(workspaceId, userId) {
       const row = check<Row | null>(await db.from('ai_workspace_members').select('*').eq('workspace_id', workspaceId).eq('user_id', userId).maybeSingle());

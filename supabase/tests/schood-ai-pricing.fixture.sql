@@ -63,9 +63,24 @@ create table public.payments (
   currency text not null default 'UZS',
   -- 'plan', 'seat_pack', 'token_pack', ... (20260501120000); checkout repeats it in metadata.
   purchase_type text,
+  -- Platform credit the order uses (20260501120000).
+  credit_amount integer not null default 0 check (credit_amount >= 0),
   metadata jsonb default '{}'::jsonb,
   created_at timestamptz not null default now()
 );
+-- Credit of an account, and what checkout reserved and consumed of it (20260501120000).
+create table public.platform_credit_ledger (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references public.users(id) on delete cascade,
+  tenant_id uuid references public.tenants(id) on delete set null,
+  entry_kind text not null check (entry_kind in ('grant', 'reserve', 'reversal')),
+  status text not null default 'posted' check (status in ('posted', 'reserved', 'consumed', 'released', 'void')),
+  amount integer not null check (amount > 0),
+  currency text not null default 'UZS',
+  payment_id uuid references public.payments(id) on delete set null,
+  created_at timestamptz not null default now()
+);
+create unique index platform_credit_ledger_payment_reserve_unique on public.platform_credit_ledger (payment_id) where entry_kind = 'reserve' and payment_id is not null;
 -- Voucher batches a centre issues from its wallet (20260507120000).
 create table public.partner_voucher_batches (
   id uuid primary key default gen_random_uuid(),
@@ -75,6 +90,24 @@ create table public.partner_voucher_batches (
   product_id uuid references public.products(id) on delete set null,
   plan_id uuid references public.plans(id) on delete set null,
   quantity integer not null check (quantity > 0),
+  expires_at timestamptz not null
+);
+-- The vouchers themselves, and seats (20260210193000): a tenant's owner writes all three directly (RLS).
+create table public.partner_vouchers (
+  id uuid primary key default gen_random_uuid(),
+  tenant_id uuid not null references public.tenants(id) on delete cascade,
+  code text not null unique,
+  access_kind text not null check (access_kind in ('mock_exam', 'subscription', 'seat')),
+  plan_id uuid references public.plans(id) on delete set null,
+  status text not null default 'unused',
+  expires_at timestamptz not null
+);
+create table public.seat_licenses (
+  id uuid primary key default gen_random_uuid(),
+  tenant_id uuid not null references public.tenants(id) on delete cascade,
+  plan_id uuid not null references public.plans(id) on delete cascade,
+  product_id uuid not null references public.products(id) on delete cascade,
+  status text not null default 'unassigned',
   expires_at timestamptz not null
 );
 -- Free trials: the platform's switch and its per-product overrides (20260226190000).

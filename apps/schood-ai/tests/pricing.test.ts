@@ -12,7 +12,7 @@ import { PACK_SOURCES } from '../../../packages/coach-packs/src/registry.ts';
 import { formatDate } from '../src/core/dates.ts';
 import { configFromEnv } from '../../../supabase/functions/schood-ai/coach/runtime.ts';
 import { CERT_EXAMS } from '../../../supabase/functions/schood-ai/engage/content/certificates.ts';
-import { creditTermLines, sourceNameKey, type CreditSourceView } from '../src/core/terms.ts';
+import { creditTermLines, seesCreditTerms, sourceNameKey, type CreditSourceView } from '../src/core/terms.ts';
 import { en } from '../src/core/i18n/en.ts';
 import { ru } from '../src/core/i18n/ru.ts';
 import { uz } from '../src/core/i18n/uz.ts';
@@ -21,7 +21,7 @@ import { coachName } from '../src/pricing/coaches.ts';
 import { pagesEn } from '../src/pricing/i18n/pages.en.ts';
 import { pagesRu } from '../src/pricing/i18n/pages.ru.ts';
 import { pagesUz } from '../src/pricing/i18n/pages.uz.ts';
-import { baselineOf, doneView, setUpPath, type ReturnFrom } from '../src/pricing/purchase.ts';
+import { baselineOf, buyAction, doneView, keepsChecking, ownPurchases, setUpPath, type ReturnFrom } from '../src/pricing/purchase.ts';
 import type { GiftView, MineView, PurchaseView } from '../src/pricing/types.ts';
 
 const equal = (actual: unknown, expected: unknown, label = '') => {
@@ -109,18 +109,49 @@ Deno.test('return page: plans and passes show their end, and a renewal waits unt
   equal(doneView(plus('2027-01-16T00:00:00Z'), from('schood-ai-plus-30', { baseline })).state, 'waiting', 'same end: not confirmed yet');
   equal(doneView(plus('2027-02-15T00:00:00Z'), from('schood-ai-plus-30', { baseline })).endsAt, '2027-02-15T00:00:00Z');
   // A pass is found by its product id or slug.
+  const nothing = baselineOf('schood-coach-ielts-pass-30', mineOf({ credit_sources: [] }));
   for (const key of [COACH_PASS_PRODUCT_IDS.B1, 'schood-coach-ielts-pass']) {
-    equal(doneView(mineOf({ credit_sources: [source(`coach-pass:${key}`, '2027-01-16T00:00:00Z')] }, [], ['B1']), from('schood-coach-ielts-pass-30')).endsAt, '2027-01-16T00:00:00Z', key);
+    const pass = doneView(mineOf({ credit_sources: [source(`coach-pass:${key}`, '2027-01-16T00:00:00Z')] }, [], ['B1']), from('schood-coach-ielts-pass-30', { baseline: nothing }));
+    equal([pass.state, pass.endsAt], ['ready', '2027-01-16T00:00:00Z'], key);
   }
-  // Plus opens every coach, so it is no proof that a pass just bought has arrived, and the function lists no pass beside it.
+  // Plus opens every coach, so it is no proof that a pass just bought has arrived: the page goes on checking until the pass is listed.
   equal(doneView(mineOf({ credit_sources: [source('plan:plus', '2027-01-16T00:00:00Z')] }, ['plus'], ['B1']), from('schood-coach-ielts-pass-30')).state, 'included', 'a pass on top of Plus');
+  equal((['waiting', 'unsure', 'included', 'ready', 'unknown'] as const).map(keepsChecking), [true, true, true, false, false]);
+  const onPlus = mineOf({ credit_sources: [source('plan:plus', '2027-01-16T00:00:00Z')] }, ['plus'], []), passToo = mineOf({ credit_sources: [source('plan:plus', '2027-01-16T00:00:00Z'), source(`coach-pass:${COACH_PASS_PRODUCT_IDS.B1}`, '2027-01-20T00:00:00Z')] }, ['plus'], ['B1']);
+  const bought = doneView(passToo, from('schood-coach-ielts-pass-30', { baseline: baselineOf('schood-coach-ielts-pass-30', onPlus) }));
+  equal([bought.state, bought.endsAt], ['ready', '2027-01-20T00:00:00Z'], 'the pass beside Plus arrived');
   equal(doneView(mineOf({ credit_sources: [source('plan:teacher_pro', '2027-01-16T00:00:00Z')] }, ['teacher', 'teacher_pro']), from('schood-ai-teacher-30')).state, 'included', 'Teacher under Teacher Pro');
   // Held another way, the purchase itself is still to come.
   equal(doneView(mineOf({ credit_sources: [source('coach-team:t1', '2027-01-16T00:00:00Z')] }, [], ['B1']), from('schood-coach-ielts-pass-30')).state, 'waiting', 'a team seat with the same coach');
   equal(doneView(mineOf({ credit_sources: [source('family:plus', '2027-01-16T00:00:00Z')] }, ['plus']), from('schood-ai-plus-30')).state, 'waiting', 'a place in a family');
-  // A function that does not send the new fields yet.
-  const older = doneView(mineOf({}, ['plus']), from('schood-ai-plus-30', { baseline: baselineOf('schood-ai-plus-30', mineOf({}, ['plus'])) }));
-  equal([older.state, older.endsAt], ['ready', null]);
+  // A function that does not send the new fields yet: a first purchase shows, a renewal cannot be told.
+  const older = (before: string[]) => { const view = doneView(mineOf({}, ['plus']), from('schood-ai-plus-30', { baseline: baselineOf('schood-ai-plus-30', mineOf({}, before)) })); return [view.state, view.endsAt]; };
+  equal([older([]), older(['plus'])], [['ready', null], ['unsure', null]]);
+});
+
+Deno.test('return page: a plan or pass that was already open is never proof of a payment nobody has confirmed', () => {
+  const OLD_END = '2027-01-05T00:00:00Z', NEW_END = '2027-02-04T00:00:00Z';
+  const plus = (end: string | null) => mineOf({ credit_sources: [source('plan:plus', end)] }, ['plus']);
+  const pass = (end: string | null) => mineOf({ credit_sources: [source(`coach-pass:${COACH_PASS_PRODUCT_IDS.B1}`, end)] }, [], ['B1']);
+  for (const [slug, held] of [['schood-ai-plus-30', plus], ['schood-coach-ielts-pass-30', pass]] as const) {
+    const link = { payment: '0b3c9d5e-1111-4222-8333-444455556666', provider: 'click' };
+    const state = (mine: MineView, over: Partial<ReturnFrom> = {}) => { const view = doneView(mine, from(slug, { ...link, ...over })); return [view.state, view.endsAt]; };
+    // Another browser (no baseline), Buy before pricing/me answered, or a baseline from another checkout.
+    for (const baseline of [null, baselineOf(slug, null), baselineOf('schood-ai-credits-1000', held(OLD_END))]) {
+      equal(state(held(OLD_END), { baseline }), ['unsure', OLD_END], `${slug}: no earlier end to compare with`);
+      equal(state(held(OLD_END), { baseline, seen: baselineOf(slug, held(OLD_END)) }), ['unsure', OLD_END], `${slug}: nothing changed during the visit`);
+      equal(state(held(NEW_END), { baseline, seen: baselineOf(slug, held(OLD_END)) }), ['ready', NEW_END], `${slug}: the end moved during the visit`);
+      equal(state(held(OLD_END), { baseline, seen: baselineOf(slug, mineOf({ credit_sources: [] })) }), ['ready', OLD_END], `${slug}: it opened during the visit`);
+    }
+    // Without an end date a purchase moves nothing that could be seen.
+    equal(state(held(null), { baseline: baselineOf(slug, held(null)) }), ['unsure', null], `${slug}: no end date`);
+    // A known earlier end still decides by itself.
+    equal(state(held(OLD_END), { baseline: baselineOf(slug, held(OLD_END)) }), ['waiting', null], `${slug}: known, not moved`);
+    equal(state(held(NEW_END), { baseline: baselineOf(slug, held(OLD_END)) }), ['ready', NEW_END], `${slug}: known, moved`);
+  }
+  // A place in a family opened Plus before; the person's own plan is new.
+  const family = baselineOf('schood-ai-plus-30', mineOf({ credit_sources: [source('family:plus', OLD_END)] }, ['plus']));
+  equal(doneView(plus(NEW_END), from('schood-ai-plus-30', { baseline: family })).state, 'ready');
 });
 
 // --- when access and credits end --------------------------------------------------------------
@@ -137,6 +168,13 @@ Deno.test('credit terms: "renew on" only for a source still held after its cycle
   // An older function: no claim about renewing.
   equal(keys({}, cycle), [['credits.term.cycle', cycle]]);
   equal(keys(null), []);
+  // A centre's dates are its managers' business: nobody else sees them, whatever the function sends or leaves out.
+  const sent = { credit_sources: [source('plan:centre', cycle)], plan_ends_at: cycle };
+  for (const role of ['teacher', 'student', 'parent'] as const) {
+    ok(!seesCreditTerms({ kind: 'centre', role }), role);
+    for (const view of [sent, {}, { credit_sources: null, plan_ends_at: null }, { credit_sources: [], plan_ends_at: end }]) equal(creditTermLines(view, cycle, { kind: 'centre', role }), [], role);
+  }
+  for (const workspace of [{ kind: 'centre', role: 'owner' }, { kind: 'centre', role: 'admin' }, { kind: 'personal', role: 'owner' }, null, undefined] as const) equal(creditTermLines(sent, cycle, workspace).length, 1);
   // Sources that differ are named.
   const two = creditTermLines({ credit_sources: [source('plan:teacher', end, cycle, true), source('coach-pass:x', cycle)] });
   equal(two.map((line) => [line.key, line.source]), [['credits.source.until', 'plan:teacher'], ['credits.source.renews', 'plan:teacher'], ['credits.source.ends', 'coach-pass:x']]);
@@ -170,6 +208,27 @@ Deno.test('plans page: without the catalogue, every plan shows with its price an
     equal([shown.amount, shown.days, shown.id, shown.seats], [plan.amount, plan.days, plan.id, plan.seats ?? null], plan.slug);
   }
   equal(catalog.plans.find((plan) => plan.slug === 'schood-ai-family-30')!.monthly_credits, 300, 'the parent\'s own credits');
+});
+
+Deno.test('plans page: Buy waits until the purchases are known, and opens when they cannot be read', () => {
+  const plan = { channel: 'checkout', on_sale: true } as const, now = { signedIn: true, stale: false };
+  equal((['checking', 'known', 'unknown'] as const).map((purchases) => buyAction(plan, { ...now, purchases })), ['checking', 'buy', 'buy']);
+  equal(buyAction(plan, { ...now, signedIn: false, purchases: 'checking' }), 'signIn', 'nobody to ask about');
+  equal(buyAction({ ...plan, on_sale: false }, { ...now, purchases: 'checking' }), 'soon');
+  equal(buyAction({ ...plan, on_sale: false }, { ...now, stale: true, purchases: 'checking' }), 'unavailable');
+  equal(buyAction({ channel: 'request', on_sale: false }, { ...now, purchases: 'checking' }), 'request');
+});
+
+Deno.test('plans page: "Your purchases" shows credits, sittings, teams and used gifts, not only plans', () => {
+  equal(ownPurchases(mineOf()), null, 'nothing bought, nothing shown');
+  const ids = (mine: MineView) => { const own = ownPurchases(mine); return own && [own.once.map((row) => row.payment_id), own.gifts.map((row) => row.id)]; };
+  equal(ids(mineOf({ purchases: [purchase('credits', 'schood-ai-credits-1000')] })), [['credits'], []], 'only credits');
+  equal(ids(mineOf({ purchases: [purchase('sitting', 'schood-skill-certificate-sitting')] })), [['sitting'], []], 'only a sitting');
+  // The gift's own row says what it is and whether it was used; the team order to set up has its own card.
+  equal(ids(mineOf({ purchases: [purchase('g', 'schood-ai-gift-plus-30')], gifts: [gift('used', OLD, 'redeemed')] })), [[], ['used']], 'only a redeemed gift');
+  const all = mineOf({ purchases: [purchase('team', 'schood-coach-team-5-30', { state: 'done' }), purchase('order', 'schood-coach-team-5-30'), purchase('g', 'schood-ai-gift-plus-30')], gifts: [gift('used', NEW, 'redeemed'), gift('new', OLD)] });
+  equal(ids(all), [['team'], ['new', 'used']], 'unused gifts first');
+  for (const locale of LOCALES) ok(pages[locale]['pricing.mine.bought'].includes('{date}'), locale);
 });
 
 Deno.test('plans page: a pass, a team seat and the family parent state the credits the code grants', () => {

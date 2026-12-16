@@ -178,7 +178,7 @@ export function createMemoryCoachStore(options: { now?: () => Date; chatIdOf?: (
     async team(teamId) { const row = teams.get(teamId); return row ? clone(row) : null; },
     async teamMembers(teamId) { return [...members.values()].filter((row) => row.teamId === teamId).map(clone); },
     async createTeam(input) {
-      const row: Team = { id: id(), name: input.name, managerId: input.managerId, packs: [...input.packs], seats: input.seats, status: 'active', validUntil: input.validUntil, source: input.source, createdAt: iso() };
+      const row: Team = { id: id(), name: input.name, managerId: input.managerId, packs: [...input.packs], seats: input.seats, status: 'active', paidFrom: iso(), validUntil: input.validUntil, source: input.source, createdAt: iso() };
       teams.set(row.id, row);
       return clone(row);
     },
@@ -211,5 +211,5 @@ export function createMemoryCoachStore(options: { now?: () => Date; chatIdOf?: (
       });
     },
   };
-  return { store, inspect: { enrollments, sessions, turns, scores, schedules, deliveries, certificates, polls, members, scripts } };
+  return { store, inspect: { enrollments, sessions, turns, scores, schedules, deliveries, certificates, polls, teams, members, scripts } };
 }

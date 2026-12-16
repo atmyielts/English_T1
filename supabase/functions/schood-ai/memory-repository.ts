@@ -4,7 +4,7 @@ import type {
   ActionRow, AuditRow, Balance, CallRecord, ChargeOutcome, CreditSource, GenerationRow, LearningEvent, LearningEventRow, Member, NotifyPrefs, SystemRunRow, Message, NotifyDecision, PageRevisionRow, PageRow, ReportRow,
   SchoodAIRepository, ServiceSettings, SpecialistRow, Thread, UserProfile, Workspace,
 } from './types.ts';
-import { DEFAULT_NOTIFY_PREFS } from './types.ts';
+import { DEFAULT_NOTIFY_PREFS, GRANTING_SOURCES } from './types.ts';
 
 // In-memory repository for tests and local development. Never used by the deployed
 // function. Mirrors the migrations' behaviour: a 30-day credit cycle per source (the rules of
@@ -24,7 +24,7 @@ export const SEED_REGISTRY: Registry = {
 interface StoredSource { start: number; end: number; granted: number; balance: number; paidThrough: number | null }
 interface Account { pack: number; sources: Map<string, StoredSource> }
 interface LedgerEntry { id: number; workspaceId: string; userId: string | null; kind: string; bucket: 'plan' | 'pack'; delta: number; balanceAfter: number; creditKey: string | null; chargeId: string | null; reference: string | null; sourceKey: string | null; sourceCycle: number | null; createdAt: string }
-export interface MemoryUser { id: string; email?: string; role?: string; isActive?: boolean; telegramChatId?: string | null; name?: string | null; products?: string[]; productStarts?: Record<string, string>; productEnds?: Record<string, string | null>; permissions?: string[]; timeZone?: string }
+export interface MemoryUser { id: string; email?: string; role?: string; isActive?: boolean; telegramChatId?: string | null; name?: string | null; products?: string[]; /** By product id; a sale (`click`) when absent. */ productSources?: Record<string, string>; productStarts?: Record<string, string>; productEnds?: Record<string, string | null>; permissions?: string[]; timeZone?: string }
 
 export function createMemoryRepository(options: { users: Record<string, MemoryUser>; now?: () => Date; registry?: Registry; settings?: Partial<ServiceSettings>; systemSecret?: string | null }) {
   const now = options.now ?? (() => new Date());
@@ -64,6 +64,8 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
     if (!a) { a = { pack: 0, sources: new Map() }; accounts.set(workspaceId, a); }
     return a;
   };
+  /** ai_credit_source_amount: the monthly amount, or with `prorate` the share the entitlement covers, rounded up. */
+  const amountOf = (source: CreditSource, from: number) => (source.prorate && source.end ? Math.min(source.monthly, Math.ceil(source.monthly * (Date.parse(source.end) - from) / CYCLE_MS)) : source.monthly);
   function sync(workspaceId: string, sources: CreditSource[]): Account {
     const a = account(workspaceId), t = now().getTime();
     for (const source of [...sources].sort((x, y) => (x.key < y.key ? -1 : 1))) {
@@ -71,30 +73,32 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
       const base = { workspaceId, userId: null, bucket: 'plan' as const, creditKey: null, chargeId: null, sourceKey: source.key };
       const stored = a.sources.get(source.key), start = source.start ? Date.parse(source.start) : null, end = source.end ? Date.parse(source.end) : null;
       const granted = (reference: string) => ledger.some((row) => row.workspaceId === workspaceId && row.kind === 'grant' && row.reference === reference);
+      // d) Prorated and paid for again after running out: a new cycle from the new period's start.
+      const restarted = !!stored && source.prorate === true && start !== null && stored.paidThrough !== null && start >= stored.paidThrough;
       // a) Running: whatever the start says now, the cycle stands; a higher amount adds the difference once.
-      if (stored && t < stored.end) {
-        const more = source.monthly - stored.granted, reference = `grant:${source.key}:${Math.round(stored.start / 1000)}:to:${source.monthly}`;
+      if (stored && !restarted && t < stored.end) {
+        const amount = amountOf(source, stored.start), more = amount - stored.granted, reference = `grant:${source.key}:${Math.round(stored.start / 1000)}:to:${amount}`;
         if (more > 0 && !granted(reference)) {
           stored.balance += more;
-          stored.granted = source.monthly;
+          stored.granted = amount;
           write({ ...base, kind: 'grant', delta: more, balanceAfter: stored.balance, reference, sourceCycle: stored.start });
         }
         stored.paidThrough = end;
         continue;
       }
       let next: number;
-      if (stored && ((stored.paidThrough !== null && stored.paidThrough > stored.end && stored.paidThrough >= t) || (stored.paidThrough === null && end === null))) {
+      if (stored && !restarted && ((stored.paidThrough !== null && stored.paidThrough > stored.end && stored.paidThrough >= t) || (stored.paidThrough === null && end === null))) {
         // b) Known to be held without a break: whole steps from the last cycle.
         next = stored.end + Math.floor((t - stored.end) / CYCLE_MS) * CYCLE_MS;
       } else {
         // c) The first cycle, or a gap: back from the known end, else forward from the start, else now.
         next = end !== null ? Math.max(start ?? -Infinity, end - Math.ceil((end - t) / CYCLE_MS) * CYCLE_MS) : start !== null ? start + Math.max(0, Math.floor((t - start) / CYCLE_MS)) * CYCLE_MS : t;
-        next = Math.min(Math.max(next, stored?.end ?? -Infinity), t);
+        next = Math.min(Math.max(next, restarted ? -Infinity : stored?.end ?? -Infinity), t);
       }
       if (stored && stored.balance > 0) write({ ...base, kind: 'expire', delta: -stored.balance, balanceAfter: 0, reference: `expire:${source.key}:${Math.round(stored.start / 1000)}`, sourceCycle: stored.start });
-      const reference = `grant:${source.key}:${Math.round(next / 1000)}`, fresh = !granted(reference);
-      if (fresh) write({ ...base, kind: 'grant', delta: source.monthly, balanceAfter: source.monthly, reference, sourceCycle: next });
-      a.sources.set(source.key, { start: next, end: next + CYCLE_MS, granted: source.monthly, balance: fresh ? source.monthly : 0, paidThrough: end });
+      const amount = amountOf(source, next), reference = `grant:${source.key}:${Math.round(next / 1000)}`, fresh = !granted(reference);
+      if (fresh) write({ ...base, kind: 'grant', delta: amount, balanceAfter: amount, reference, sourceCycle: next });
+      a.sources.set(source.key, { start: next, end: next + CYCLE_MS, granted: amount, balance: fresh ? amount : 0, paidThrough: end });
     }
     return a;
   }
@@ -121,7 +125,7 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
     adminPermissions: (userId) => Promise.resolve(byId.get(userId)?.permissions ?? []),
     productsHeldBy: (userId) => {
       const user = byId.get(userId);
-      return Promise.resolve(Object.fromEntries((user?.products ?? []).map((id) => [id, { start: user!.productStarts?.[id] ?? null, end: user!.productEnds?.[id] ?? null }]).filter(([, period]) => !(period as { end: string | null }).end || Date.parse((period as { end: string }).end) > now().getTime())));
+      return Promise.resolve(Object.fromEntries((user?.products ?? []).filter((id) => GRANTING_SOURCES.has(user!.productSources?.[id] ?? 'click')).map((id) => [id, { start: user!.productStarts?.[id] ?? null, end: user!.productEnds?.[id] ?? null }]).filter(([, period]) => !(period as { end: string | null }).end || Date.parse((period as { end: string }).end) > now().getTime())));
     },
 
     ensurePersonalWorkspace(userId, name) {
@@ -134,6 +138,8 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
       return Promise.resolve(structuredClone(found));
     },
     workspace: (id) => Promise.resolve(workspaces.has(id) ? structuredClone(workspaces.get(id)!) : null),
+    // In the order they were made, as created_at.
+    centreServedBy: (ownerId) => Promise.resolve([...workspaces.values()].find((ws) => ws.kind === 'centre' && ws.ownerId === ownerId && ws.status === 'active')?.id ?? null),
     membership: (workspaceId, userId) => Promise.resolve(members.has(memberKey(workspaceId, userId)) ? { ...members.get(memberKey(workspaceId, userId))! } : null),
     memberships: (userId) => Promise.resolve([...members.values()].filter((m) => m.userId === userId).map((m) => ({ member: { ...m }, workspace: structuredClone(workspaces.get(m.workspaceId)!) }))),
     updateWorkspace(id, patch) {

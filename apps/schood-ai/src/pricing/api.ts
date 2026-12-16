@@ -23,7 +23,7 @@ export function refusalText(t: Translate, prefix: string, cause: unknown): strin
 }
 
 const PLATFORM = String(import.meta.env.VITE_PLATFORM_URL || 'https://schood.online').replace(/\/+$/, '');
-/** The platform's checkout for one plan; it returns here, where the purchase is fulfilled. */
+/** The platform's checkout for one plan; it returns here, where the purchase is fulfilled. (The checkout builds the same link itself from the plan's slug, so a stale returnTo cannot name another plan.) */
 export function checkoutUrl(plan: Pick<CatalogPlanView, 'id' | 'product_id' | 'slug'>): string {
   const returnTo = `${location.origin}/pricing/done?plan=${encodeURIComponent(plan.slug)}`;
   return `${PLATFORM}/checkout?${new URLSearchParams({ plan_id: plan.id, product_id: plan.product_id, returnTo })}`;

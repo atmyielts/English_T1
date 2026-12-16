@@ -35,7 +35,7 @@ function Overview() {
     return <>
       <PageHeader title={data.workspace.name} lead={t('centre.overview.lead')} actions={<>{data.plan.plans.map((plan) => <Badge key={plan} tone="lime">{t(`plans.${plan}.name`)}</Badge>)}{data.plan.beta && <Badge tone="sky">{t('centre.overview.beta')}</Badge>}</>}/>
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <Stat label={t('centre.overview.pool')} value={f.number(data.credits.total)} hint={data.credits.cycle_ends_at ? <CreditTerms view={me} cycle={data.credits.cycle_ends_at} className=""/> : t('centre.overview.grant', { count: data.plan.grant })}/>
+        <Stat label={t('centre.overview.pool')} value={f.number(data.credits.total)} hint={data.credits.cycle_ends_at ? <CreditTerms view={me} cycle={data.credits.cycle_ends_at} workspace={me?.workspace} className=""/> : t('centre.overview.grant', { count: data.plan.grant })}/>
         <Stat label={t('centre.overview.teachers')} value={seats(data.seats.teachers.used, data.seats.teachers.limit)} tone={data.seats.teachers.limit !== null && data.seats.teachers.used >= data.seats.teachers.limit ? 'warn' : 'plain'}/>
         <Stat label={t('centre.overview.students')} value={seats(data.seats.students.used, data.seats.students.limit)} tone={data.seats.students.limit !== null && data.seats.students.used >= data.seats.students.limit ? 'warn' : 'plain'}/>
         <Stat label={t('centre.overview.approvals')} value={f.number(data.approvals)} hint={<Link to="/approvals" className="font-semibold text-gray-900 underline">{t('nav.approvals')}</Link>} tone={data.approvals ? 'warn' : 'plain'}/>

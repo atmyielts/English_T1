@@ -8,8 +8,8 @@ import { codeHash, deriveCode, normaliseCode } from './codes.ts';
 import { createMemoryPricingStore, pricingStore } from './store.ts';
 
 // Selling Schood AI end to end, over the real handler and the memory repository, with a
-// fake checkout: `twin.pay()` leaves a payment paid and grants the product (and a bundle's
-// members) exactly as payment fulfilment does, then the pricing routes do the rest.
+// fake checkout: `twin.pay()` leaves a payment paid and grants the product exactly as payment
+// fulfilment does (a renewal starts now and adds its days to the end), then the pricing routes do the rest.
 
 const U = {
   buyer: '00000000-0000-4000-8000-0000000005b1', friend: '00000000-0000-4000-8000-0000000005b2', parent: '00000000-0000-4000-8000-0000000005b3',
@@ -20,19 +20,23 @@ type Person = keyof typeof U;
 const MINUTE = 60_000;
 
 function pricingFixture(options: { launched?: boolean; env?: Record<string, string> } = {}) {
-  const users: Record<string, MemoryUser & { products: string[]; productStarts: Record<string, string> }> = Object.fromEntries((Object.keys(U) as Person[]).map((key) => [`tok-${key}`, { id: U[key], email: `${key}@example.com`, name: key, products: [] as string[], productStarts: {} as Record<string, string> }]));
+  type Buyer = MemoryUser & { products: string[]; productStarts: Record<string, string>; productEnds: Record<string, string | null> };
+  const users: Record<string, Buyer> = Object.fromEntries((Object.keys(U) as Person[]).map((key) => [`tok-${key}`, { id: U[key], email: `${key}@example.com`, name: key, products: [] as string[], productStarts: {}, productEnds: {} }]));
+  const closed = new Set<string>();
   const f = fixture({ users, productIds: planProductIds(), launchSwitch: true, env: options.env, settings: options.launched ? { features: { 'pricing.launch': true } } : undefined });
   const byId = new Map(Object.values(users).map((user) => [user.id, user]));
   const twin = createMemoryPricingStore({
     now: f.now,
     world: {
       repo: f.memory.repository,
-      grantProducts(userId, productIds) {
+      inactiveUsers: closed,
+      grantProducts(userId, productIds, days) {
         const user = byId.get(userId);
         if (!user) return; // the shared fixture's own people (tok-beta)
         for (const id of productIds) {
           if (!user.products.includes(id)) user.products.push(id);
-          user.productStarts[id] ??= f.now().toISOString();
+          user.productStarts[id] = f.now().toISOString();
+          user.productEnds[id] = new Date(Math.max(f.now().getTime(), Date.parse(user.productEnds[id] ?? '') || 0) + (days ?? 0) * 86_400_000).toISOString();
         }
       },
       coach: f.stores.get(coachStore),
@@ -48,7 +52,7 @@ function pricingFixture(options: { launched?: boolean; env?: Record<string, stri
   };
   const chat = (token: string) => f.call('POST', 'core/chat', { token, body: { client_message_id: crypto.randomUUID(), message: 'Salom, yordam bering.' } });
   const me = async (token: string) => (await f.json('GET', 'core/me', { token })).body;
-  return { f, twin, users, launch, chat, me };
+  return { f, twin, users, closed, launch, chat, me };
 }
 
 Deno.test('pricing: a visitor sees every plan at the doc\'s prices, none on sale before launch', async () => {
@@ -92,7 +96,9 @@ Deno.test('pricing: after launch a free user buys Plus at checkout and uses AI, 
   const view = await me('tok-buyer');
   equal(view.plan.plans, ['plus']);
   equal(view.plan.grant, 1500, 'Plus credits, and no extra coach credits on top');
-  equal([...view.plan.features].sort(), ['B1', 'B2', 'B3', 'B4', 'B5', 'B6'], 'the bundle\'s coach passes came with it');
+  equal(view.plan.features, [], 'no coach pass came with it: Plus opens the coaches');
+  const coaches = (await f.json('GET', 'coach/home', { token: 'tok-buyer' })).body.coaches;
+  equal(coaches.map((coach: { allowed: boolean }) => coach.allowed), [true, true, true, true, true, true], 'all six');
   equal((await chat('tok-buyer')).status, 200);
   // Withdrawing the launch withdraws access too.
   await launch(false);
@@ -340,13 +346,67 @@ Deno.test('pricing: pricing/me says when each plan and pass ends, like core/me',
   equal([free.credit_sources, free.plan_ends_at], [[], null], 'nothing held');
   twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
   const end = new Date(f.now().getTime() + 30 * 86_400_000).toISOString();
-  users['tok-buyer'].productEnds = Object.fromEntries(users['tok-buyer'].products.map((id) => [id, end]));
+  equal(users['tok-buyer'].productEnds, { [PLAN_PRODUCT_IDS.plus!]: end }, 'the plan alone, no passes');
   f.advance(MINUTE);
   const mine = (await f.json('GET', 'pricing/me', { token: 'tok-buyer' })).body;
   equal(mine.credit_sources, [{ key: 'plan:plus', grant: 1500, balance: 1500, cycle_ends_at: end, ends_at: end, renews: false }], 'no new credits at the end of a plan that ends then');
   equal(mine.plan_ends_at, end);
   const core = await me('tok-buyer');
   equal([core.credit_sources, core.plan_ends_at], [mine.credit_sources, mine.plan_ends_at]);
+});
+
+Deno.test('pricing: pass, Plus, pass, Plus: every purchase adds its own time and credits', async () => {
+  const { f, twin, users, me } = pricingFixture({ launched: true });
+  const DAY = 86_400_000, start = f.now().getTime(), day = (at: string | null) => at && Math.round((Date.parse(at) - start) / DAY);
+  const ends = () => [PLAN_PRODUCT_IDS.plus!, COACH_PASS_PRODUCT_IDS.B4].map((id) => day(users['tok-buyer'].productEnds[id] ?? null));
+  const buy = async (plan: string) => { twin.pay({ userId: U.buyer, plan }); f.advance(MINUTE); return (await me('tok-buyer')).plan.grant; };
+  equal(await buy('schood-coach-sales-pass-30'), 1200);
+  f.advance(5 * DAY);
+  equal([await buy('schood-ai-plus-30'), ends()], [2700, [35, 30]], 'Plus adds to the pass, and does not extend it');
+  f.advance(5 * DAY);
+  equal([await buy('schood-coach-sales-pass-30'), ends()], [2700, [35, 60]], 'the pass goes on by the 30 days paid for');
+  f.advance(5 * DAY);
+  equal([await buy('schood-ai-plus-30'), ends()], [2700, [65, 60]], 'and so does Plus');
+  const granted = () => f.memory.ledger.filter((row) => row.bucket === 'plan' && row.kind === 'grant').reduce((sum, row) => sum + row.delta, 0);
+  for (let n = 0; n < 12; n++) { f.advance(5 * DAY); await me('tok-buyer'); }
+  equal([(await me('tok-buyer')).plan.grant, granted()], [0, 2 * 1200 + 2 * 1500], 'two passes and two months of Plus were sold, and exactly their credits were given');
+});
+
+Deno.test('pricing: after launch a failed price query says so; before it, the known prices are a true answer', async () => {
+  for (const launched of [true, false]) {
+    const { f, twin } = pricingFixture({ launched });
+    const read = twin.catalog, log = console.error;
+    twin.catalog = () => Promise.reject(new Error('db down'));
+    console.error = () => {};
+    const reply = await f.json('GET', 'pricing/catalog', { token: null }).finally(() => { console.error = log; });
+    if (launched) equal([reply.status, reply.body.code, reply.body.plans], [503, 'catalog_unavailable', undefined], 'never "not on sale"');
+    else equal([reply.status, reply.body.launched, reply.body.plans.length, reply.body.plans.some((plan: { on_sale: boolean }) => plan.on_sale)], [200, false, AI_PLANS.length, false]);
+    twin.catalog = read;
+    equal((await f.json('GET', 'pricing/catalog', { token: null })).body.plans.some((plan: { on_sale: boolean }) => plan.on_sale), launched, 'and the next try works');
+  }
+});
+
+Deno.test('pricing: an order paid with platform credit is delivered once the credit is reserved', async () => {
+  const { f, twin, me } = pricingFixture({ launched: true });
+  // As checkout writes it: the order is marked paid, then its credit is reserved.
+  const order = twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000', creditAmount: 29000, creditReserved: false });
+  const sync = async () => (await f.json('POST', 'pricing/sync', { token: 'tok-buyer' })).body.arrived.length;
+  equal([await sync(), await twin.syncDue(100), (await twin.fulfilments(U.buyer, 10)).length, (await me('tok-buyer')).credits.pack], [0, { fulfilled: 0, failed: 0 }, 0, 0], 'nothing is claimed or given');
+  order.creditReserved = true;
+  equal([await sync(), await sync(), (await me('tok-buyer')).credits.pack], [1, 0, 1000], 'the next check delivers it, once');
+  // The reservation failed: the order becomes failed and never counts.
+  const lost = twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000', creditAmount: 29000, creditReserved: false });
+  lost.status = 'failed';
+  equal([await sync(), (await me('tok-buyer')).credits.pack], [0, 1000]);
+});
+
+Deno.test('pricing: nothing is delivered for a closed account; the order waits for support', async () => {
+  const { f, twin, closed } = pricingFixture({ launched: true });
+  const order = twin.pay({ userId: U.other, plan: 'schood-ai-credits-1000' });
+  closed.add(U.other);
+  equal([await twin.syncDue(100), await twin.syncDue(100)], [{ fulfilled: 0, failed: 1 }, { fulfilled: 0, failed: 0 }], 'tried once');
+  equal((await twin.fulfilments(U.other, 10)).length, 0, 'the row for support does not name them');
+  equal([f.memory.workspaces.size, f.memory.ledger.length], [0, 0], 'no workspace, no credits');
 });
 
 Deno.test('pricing: the annual offer is honest and only shown while it can be bought', async () => {

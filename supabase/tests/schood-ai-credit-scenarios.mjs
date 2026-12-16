@@ -10,6 +10,8 @@ export const at = (day) => new Date(T0 + day * 86_400_000).toISOString();
 const dayOf = (value) => (value === null ? null : (Date.parse(value) - T0) / 86_400_000);
 /** A source held from day `start` to day `end` (null: unknown start, no end). */
 export const source = (key, monthly, start, end) => ({ key, monthly, start: start === null ? null : at(start), end: end === null ? null : at(end) });
+/** A Coach Team seat: earns only the days paid for. */
+const seat = (monthly, start, end) => ({ ...source(TEAM, monthly, start, end), prorate: true });
 /** A balance in days, the same for both implementations. */
 export const plain = (balance) => ({
   plan: balance.plan, grant: balance.planGrant, pack: balance.pack, total: balance.total, ends: dayOf(balance.cycleEndsAt),
@@ -94,6 +96,54 @@ export const scenarios = {
     equal((await d.balance(4, [plus])).sources.map((row) => row[0]), ['plan:plus'], 'Plus covers the coach');
     equal((await d.balance(7, [pass])).plan, 1000, 'Plus revoked: the rest of the pass, no error');
     equal(await grants(d), [1200, 1500]);
+  },
+  'a team extended by 7.5 days earns a quarter of a month, and the difference when extended again': async (d, equal) => {
+    equal((await d.balance(0, [seat(1200, 0, 30)])).plan, 1200, 'a full month paid, a full month given');
+    equal((await d.balance(29, [seat(1200, 0, 37.5)])).plan, 1200, 'renewed early: nothing new inside a full cycle');
+    equal((await d.balance(30, [seat(1200, 0, 37.5)])).sources, [[TEAM, 300, 300, 60, 37.5, false]], 'the next cycle has 7.5 paid days');
+    equal((await d.charge(31, 250, 'a', [seat(1200, 0, 37.5)])).ok, true);
+    equal([(await d.balance(37, [seat(1200, 0, 45)])).plan, (await d.balance(38, [seat(1200, 0, 45)])).plan], [350, 350], 'the end moved: 300 more, once');
+    equal((await d.balance(44, [seat(1200, 0, 75)])).plan, 950, 'now the whole cycle is paid for');
+    equal((await d.balance(60, [seat(1200, 0, 75)])).plan, 600, 'and half of the next');
+    equal(await grants(d), [1200, 300, 300, 600, 600]);
+  },
+  'a team paid for again after a gap earns nothing for the gap': async (d, equal) => {
+    await d.balance(0, [seat(1200, 0, 30)]);
+    await d.balance(30, [seat(1200, 0, 37.5)]);
+    equal((await d.balance(40, [])).plan, 0, 'lapsed');
+    equal((await d.balance(50, [seat(1200, 50, 57.5)])).sources, [[TEAM, 300, 300, 80, 57.5, false]], 'a new cycle from the new period, inside the old one');
+    equal((await d.balance(58, [seat(1200, 0, 57.5)])).sources, [], 'over');
+    equal((await d.balance(70, [seat(1200, 70, 100)])).plan, 1200, 'a full month again');
+    equal(await grants(d), [1200, 300, 300, 1200]);
+    equal((await d.ledger()).filter((row) => row.kind === 'expire').map((row) => row.delta), [-1200, -300, -300], 'what was left does not add up');
+  },
+  'joining a team late earns the days left; a shorter end takes nothing away': async (d, equal) => {
+    equal((await d.balance(20, [seat(1200, 20, 30)])).plan, 400, 'ten days');
+    equal((await d.balance(21, [seat(1200, 20, 25)])).plan, 400);
+    equal((await d.balance(22, [seat(1200, 20, 60)])).plan, 1200);
+    equal((await d.balance(22, [seat(1201, 20, 43.1)])).plan, 1200, 'never less, and only ever what is covered');
+    equal(await grants(d), [400, 800]);
+  },
+  'pass, Plus, pass, Plus: each is bought twice and pays out twice': async (d, equal) => {
+    // Checkout's rule for a renewal: starts now, ends 30 days after the running end.
+    const held = {};
+    const ends = {}, purchase = (key, monthly, day) => { ends[key] = Math.max(day, ends[key] ?? 0) + 30; held[key] = source(key, monthly, day, ends[key]); };
+    const now = (day) => Object.values(held).filter((row) => Date.parse(row.end) > Date.parse(at(day)));
+    purchase(PASS, 1200, 0);
+    equal((await d.balance(0, now(0))).plan, 1200);
+    purchase('plan:plus', 1500, 5);
+    equal((await d.balance(5, now(5))).plan, 2700, 'buying Plus never lowers the total');
+    purchase(PASS, 1200, 10);
+    equal((await d.balance(10, now(10))).plan, 2700);
+    purchase('plan:plus', 1500, 15);
+    for (let day = 15; day < 70; day++) await d.balance(day, now(day));
+    equal((await grants(d)).sort(), [1200, 1200, 1500, 1500]);
+    equal((await d.balance(70, now(70))).total, 0);
+  },
+  'a team seat next to Family adds its own credits and cycle': async (d, equal) => {
+    const family = source('plan:family', 300, 0, 60);
+    equal((await d.balance(3, [family, seat(2400, 3, 33)])).sources.map((row) => [row[0], row[2]]), [['plan:family', 300], [TEAM, 2400]]);
+    equal((await d.balance(34, [family])).plan, 300, 'the team ended: Family goes on');
   },
   'a higher amount adds the difference once; a lower one takes nothing away': async (d, equal) => {
     const team = (monthly) => source(TEAM, monthly, 0, 30);

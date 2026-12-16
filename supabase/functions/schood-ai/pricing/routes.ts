@@ -55,7 +55,17 @@ export function catalogView(rows: CatalogRow[], launched: boolean, coachCredits:
 }
 
 async function catalog(ctx: RequestContext) {
-  const [rows, launched] = await Promise.all([store(ctx).catalog().catch(() => [] as CatalogRow[]), launchState(ctx)]);
+  const [read, launched] = await Promise.all([
+    store(ctx).catalog().catch((cause) => {
+      console.error(JSON.stringify({ event: 'schood_ai_pricing_catalog_failed', error: String(cause).slice(0, 200) }));
+      return null;
+    }),
+    launchState(ctx),
+  ]);
+  // Before launch nothing is on sale, so the known prices are a true answer. After it, an empty
+  // answer would say "not on sale" about plans that are: the page shows its own "try again" instead.
+  if (!read && launched) throw new SchoodAIError('catalog_unavailable', 'Prices cannot be loaded right now. Try again in a moment.', 503);
+  const rows = read ?? [];
   return { launched, plans: catalogView(rows, launched, ctx.store(coachServices).config.fairUseCredits), gift_valid_days: GIFT_VALID_DAYS, sitting_valid_days: SITTING_VALID_DAYS };
 }
 
@@ -109,7 +119,7 @@ async function mine(ctx: RequestContext) {
   return {
     launched: plan.launched !== false,
     plan: { plans: plan.plans, features: plan.features, beta: plan.beta, grant: plan.grant },
-    ...creditTermsJson(balance, plan),
+    ...creditTermsJson(access, balance, plan),
     // Just fulfilled by this call (the return page shows them).
     arrived: synced.filter((reply) => reply.ok && !reply.replayed).map((reply) => ({ payment_id: reply.payment_id, kind: reply.kind, state: reply.state })),
     purchases: purchases.filter((row) => row.state !== 'refused').map(purchaseView),

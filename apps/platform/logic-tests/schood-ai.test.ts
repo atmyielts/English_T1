@@ -1,5 +1,5 @@
 import { assertEquals } from 'jsr:@std/assert@1';
-import { isSchoodAi, isSchoodAiOneOff, schoodAiRedirectUrl, withPaymentReference } from '../src/lib/schoodAi.ts';
+import { isSchoodAi, isSchoodAiOneOff, schoodAiRedirectUrl, withoutSchoodAiPlans, withPaymentReference } from '../src/lib/schoodAi.ts';
 
 const ai = (metadata: Record<string, unknown>) => ({ metadata: { service: 'schood-ai', ...metadata } });
 const DONE = 'https://ai.schood.online/pricing/done?plan=schood-ai-gift-plus-30';
@@ -24,16 +24,27 @@ Deno.test('nothing outside Schood AI is touched', () => {
   for (const item of [null, undefined, {}, { metadata: null }, { metadata: [] }, { metadata: { slug: 'ielts-complete' } }, { metadata: { service: 'ielts', consumable: true, ai: { credits: 5 } } }]) {
     assertEquals(isSchoodAi(item), false);
     assertEquals(isSchoodAiOneOff(item), false);
-    assertEquals(schoodAiRedirectUrl(item, DONE), null);
+    assertEquals(schoodAiRedirectUrl(item), null);
   }
 });
 
-Deno.test('only an external https *.schood.online address is sent to Click', () => {
-  const plan = ai({ ai: { gift_plan: 'plus' } });
-  assertEquals(schoodAiRedirectUrl(plan, DONE), DONE);
-  for (const target of ['/account', '/start/result', 'http://ai.schood.online/pricing/done', 'https://schood.online/account', 'https://evilschood.online/', 'https://ai.schood.online.evil.test/', 'http://127.0.0.1:4178/', '']) {
-    assertEquals(schoodAiRedirectUrl(plan, target), null, target);
-  }
+Deno.test('a Schood AI buyer returns to the page of the plan being bought', () => {
+  assertEquals(schoodAiRedirectUrl(ai({ slug: 'schood-ai-gift-plus-30', ai: { gift_plan: 'plus' } })), DONE);
+  assertEquals(schoodAiRedirectUrl(ai({ slug: 'schood-ai-plus-30', ai: { plan: 'plus' } })), 'https://ai.schood.online/pricing/done?plan=schood-ai-plus-30');
+  assertEquals(schoodAiRedirectUrl(ai({ slug: 'a&b=c' })), 'https://ai.schood.online/pricing/done?plan=a%26b%3Dc');
+  // No slug to name the plan with: the page that lists what the person bought.
+  for (const slug of [undefined, null, '', 5]) assertEquals(schoodAiRedirectUrl(ai({ slug })), 'https://ai.schood.online/pricing', String(slug));
+});
+
+Deno.test('seat and voucher lists leave out every Schood AI plan, from what each office function sends', () => {
+  const ielts = { id: 'ielts', metadata: { features: [] }, products: { name: 'IELTS Complete' } }, bare = { id: 'bare', metadata: null, products: null };
+  // teacher-office: products ( name ).
+  const credits = { id: 'credits', metadata: { service: 'schood-ai', ai: { credits: 1000 } }, products: { name: 'Schood AI credits' } };
+  const plus = { id: 'plus', metadata: { service: 'schood-ai', ai: { plan: 'plus' } }, products: { name: 'Schood AI Plus' } };
+  // partner-office: products ( name, metadata ); here only the product says whose plan it is.
+  const byProduct = { id: 'product', metadata: {}, products: { name: 'Schood AI Teacher', metadata: { service: 'schood-ai' } } };
+  assertEquals(withoutSchoodAiPlans([credits, ielts, plus, byProduct, bare]).map((plan) => plan.id), ['ielts', 'bare']);
+  assertEquals(withoutSchoodAiPlans(undefined), []);
 });
 
 Deno.test('a buyer who finishes here carries the parameters the click function adds', () => {

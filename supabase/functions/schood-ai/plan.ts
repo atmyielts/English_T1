@@ -4,12 +4,13 @@ import type { CreditSource, HeldProducts, PlanState, RequestUser, Role, SchoodAI
 
 // Which plans are in force for a request. There is no free AI:
 //   - personal workspace: the person's own Schood AI products (Plus, Family, Teacher, Teacher Pro);
-//   - centre workspace: the owner's Centre or Centre Pro product, or an Enterprise contract;
+//   - centre workspace: the owner's Centre or Centre Pro product, or an Enterprise contract. The
+//     products serve one centre, the owner's earliest active one; a contract is per workspace;
 //   - beta: Schood admins and SCHOOD_AI_BETA_USER_IDS, with a beta credit grant. With no
 //     product ids configured, beta testers are the only people with access.
 // Products are read through access-effective (like admission/access.ts) with the person's own
-// token, and count only when the entitlement rows agree (repository.productsHeldBy, which leaves
-// out free trials and whatever an academy granted or sold). Without a token (the Telegram worker) or for a
+// token, and count only when the entitlement rows agree (repository.productsHeldBy: only
+// what Schood sold, gave or granted itself). Without a token (the Telegram worker) or for a
 // centre owner, the rows alone decide.
 // Credits are kept per source (PlanState.sources): each plan, pass, seat and family place has its
 // own start, end and 30-day cycle, so one starting or ending never refills the others.
@@ -35,8 +36,8 @@ export interface PlanSourceInput {
  * What a source adds. `plans` bring their own monthly credits, kept under `period.key` for the
  * entitlement's `period` (a plan the person also holds themselves counts once, as their own).
  * `credits` (personal workspaces only) are further credit sources (see CreditSource in types.ts):
- * one per entitlement, with a key that stays the same when it is left and taken again. Return
- * them only when the person needs them, for example not when Plus already covers the coach.
+ * one per entitlement, with a key that stays the same when it is left and taken again. They add to
+ * the plans' credits, so whatever someone buys next to a plan raises their total.
  * `ends` are the ends of passes held, for plan_ends_at.
  */
 export interface PlanSourceResult { plans?: PlanCode[]; period?: Omit<CreditSource, 'monthly'>; features?: string[]; credits?: CreditSource[]; ends?: (string | null)[] }
@@ -131,6 +132,8 @@ export function createPlanResolver(config: PlanConfig) {
         const owner = workspace.ownerId === user.id;
         held = owner ? await products(user.id, user.token) : await config.repo.productsHeldBy(workspace.ownerId);
         plans = plansFrom(held, 'workspace', now);
+        // One product, one centre: the owner's other centres need their own contract.
+        if (plans.length && await config.repo.centreServedBy(workspace.ownerId) !== workspace.id) plans = [];
         if (workspace.contractPlan === 'enterprise' && (!workspace.contractUntil || Date.parse(workspace.contractUntil) > now.getTime())) plans.push('enterprise');
       }
       const own = new Set(plans), features: string[] = [];
@@ -180,14 +183,14 @@ const SOURCE_KEY = /^[a-z][a-z0-9-]*(:[A-Za-z0-9._:-]+)?$/;
 /** Only what ai_credit_source_balance accepts, so one bad source never stops a person's AI. */
 function creditSources(rows: CreditSource[], now: Date): CreditSource[] {
   const out = new Map<string, CreditSource>();
-  for (const { key, monthly, start, end } of rows) {
+  for (const { key, monthly, start, end, prorate } of rows) {
     const bad = (at: string | null) => at !== null && (typeof at !== 'string' || Number.isNaN(Date.parse(at)));
     if (typeof key !== 'string' || key.length > 100 || !SOURCE_KEY.test(key) || out.has(key) || out.size >= 39 || !Number.isInteger(monthly) || monthly < 0 || monthly > 100_000 || bad(start) || bad(end)) {
       console.error(JSON.stringify({ event: 'schood_ai_credit_source_invalid', key: String(key).slice(0, 100) }));
       continue;
     }
     if (monthly === 0 || (end && Date.parse(end) <= now.getTime())) continue;
-    out.set(key, { key, monthly, start: start && (!end || Date.parse(start) < Date.parse(end)) ? new Date(start).toISOString() : null, end: end && new Date(end).toISOString() });
+    out.set(key, { key, monthly, start: start && (!end || Date.parse(start) < Date.parse(end)) ? new Date(start).toISOString() : null, end: end && new Date(end).toISOString(), ...(prorate === true ? { prorate } : {}) });
   }
   return [...out.values()];
 }

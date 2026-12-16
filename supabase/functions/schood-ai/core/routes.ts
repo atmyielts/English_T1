@@ -29,7 +29,7 @@ export async function me(ctx: RequestContext) {
     // launched: the owner's switch (pricing.launch); before it, only beta testers have AI.
     plan: { plans: plan.plans, features: plan.features, beta: plan.beta, grant: plan.grant, launched: plan.launched !== false },
     credits: { ...balanceJson(balance), budget: budgetJson(access, ctx.now()) },
-    ...creditTermsJson(balance, plan),
+    ...creditTermsJson(access, balance, plan),
     ai: { enabled: settings.aiEnabled, switches: { ...settings.features, ...(switchesOf(access) ?? {}) } },
     specialists: listSpecialists(access.workspace, access.role, overrides).map((specialist) => ({
       key: specialist.key, name: specialist.name[ctx.locale], description: specialist.description[ctx.locale], credit_key: specialist.creditKey,
@@ -98,7 +98,7 @@ export const credits = {
     const manager = MANAGER_ROLES.includes(access.role);
     const rows = await ctx.repo.ledger(access.workspace.id, { userId: manager ? undefined : ctx.user.id, limit: 100 });
     return {
-      balance: balanceJson(balance), budget: budgetJson(access, ctx.now()), grant: plan.grant, ...creditTermsJson(balance, plan),
+      balance: balanceJson(balance), budget: budgetJson(access, ctx.now()), grant: plan.grant, ...creditTermsJson(access, balance, plan),
       ledger: rows.map((row) => ({ id: row.id, kind: row.kind, bucket: row.bucket, delta: row.delta, credit_key: row.creditKey, mine: row.userId === ctx.user.id, created_at: row.createdAt })),
     };
   },

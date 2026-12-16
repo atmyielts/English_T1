@@ -45,7 +45,10 @@ export interface CatalogProduct {
   coach?: CoachFeature;
   /** Hidden from the platform's service list and pricing page (sold from ai.schood.online/pricing). */
   hidden: boolean;
-  /** Coach passes a bundle product includes (bundle_product_ids). */
+  /**
+   * The coaches a plan covers, as their pass products (bundle_product_ids), for display. Buying the
+   * plan grants no pass: the plan matrix opens the coaches, and a pass held is always one bought.
+   */
   bundle?: readonly string[];
 }
 

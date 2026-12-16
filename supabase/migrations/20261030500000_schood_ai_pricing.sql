@@ -10,15 +10,18 @@
 --    plans md5('schood-plan:<slug>')::uuid (packages/ai-core/src/catalog.ts holds the same ids).
 --    Re-running never reopens, re-prices or re-closes a row: status, is_active and amount
 --    are only written on the first insert, and the launch marks (section 5) are kept.
--- 2. Bundles: Plus and Plus Family include the six coach passes (bundle_product_ids on the
---    bundle, included_in_bundles on each pass, included_product_ids on the bundle plans,
---    so payment fulfilment grants the passes with the plan, as for the exam bundles).
+-- 2. Plus and Plus Family open all six coaches through the plan itself (the plan matrix in
+--    packages/ai-core), so buying or redeeming them writes one entitlement, to the plan's own
+--    product: the plans carry no included_product_ids. A coach pass entitlement therefore
+--    always means a pass someone bought, with its own time and credits. bundle_product_ids and
+--    included_in_bundles on the products only say what is included, for display.
 -- 3. What Schood AI fulfils itself after a payment is marked paid (the existing Click →
 --    payments → entitlements path is not changed): credit packs (pack credits through
 --    ai_credit_grant), gift codes (L18), certificate sittings (E12) and Coach Team seats.
 --    Each paid payment is fulfilled exactly once (ai_pricing_fulfilments.payment_id is the
---    primary key, claimed in the same transaction as the effect). These plans cannot be
---    bought as seat packs or issued as vouchers, which would deliver nothing (section 3c).
+--    primary key, claimed in the same transaction as the effect). An order paid with platform
+--    credit waits until the credit is reserved, and nothing is delivered to a closed account.
+--    No Schood AI plan can be bought as a seat pack or issued as a seat or voucher (section 3c).
 -- 4. Gift redemption: once, under a row lock, with an expiry; not while the launch is off.
 -- 5. The launch switch (ai_settings.features['pricing.launch']) and ai_pricing_launch().
 -- 6. Account closure: the buyer and the recipient are unlinked from these financial rows.
@@ -90,10 +93,7 @@ set name = excluded.name,
     metadata = coalesce(public.products.metadata, '{}'::jsonb) || excluded.metadata;
 
 -- --- 1b. Plans (inactive) ----------------------------------------------------------------
-with passes(ids) as (values (jsonb_build_array(
-  md5('schood-product:schood-coach-ielts-pass')::uuid, md5('schood-product:schood-coach-speaking-pass')::uuid, md5('schood-product:schood-coach-maths-pass')::uuid,
-  md5('schood-product:schood-coach-sales-pass')::uuid, md5('schood-product:schood-coach-career-pass')::uuid, md5('schood-product:schood-coach-speech-pass')::uuid))),
-seed(slug, product, name, amount, days, metadata) as (values
+with seed(slug, product, name, amount, days, metadata) as (values
   ('schood-ai-plus-30', 'schood-ai-plus', 'Schood AI Plus', 49000, 30,
    jsonb_build_object('display_order', 1, 'tagline', 'One month of Schood AI', 'description', '1,500 credits a month, every learner feature and all six Telegram coaches.',
      'features', jsonb_build_array('1,500 credits a month', 'Every learner feature', 'All six Telegram coaches'), 'ai', jsonb_build_object('plan', 'plus', 'monthly_credits', 1500))),
@@ -150,12 +150,12 @@ select md5('schood-plan:' || seed.slug)::uuid, md5('schood-product:' || seed.pro
   seed.metadata
     || jsonb_build_object('slug', seed.slug, 'service', 'schood-ai', 'seeded_by', '20261030500000_schood_ai_pricing')
     || case when seed.metadata ? 'grant' then '{}'::jsonb else jsonb_build_object('grant', 'checkout') end
-    || case when seed.product in ('schood-ai-plus', 'schood-ai-family') then jsonb_build_object('included_product_ids', passes.ids) else '{}'::jsonb end
-from seed cross join passes
+from seed
 on conflict (id) do update
 set name = excluded.name,
     duration_days = excluded.duration_days,
-    metadata = coalesce(public.plans.metadata, '{}'::jsonb) || excluded.metadata;
+    -- No Schood AI plan grants another product (see 2 above).
+    metadata = (coalesce(public.plans.metadata, '{}'::jsonb) - 'included_product_ids') || excluded.metadata;
 
 -- --- 2. What a plan id means to Schood AI (immutable: never read from editable metadata) ----
 create or replace function public.ai_pricing_terms(p_plan uuid) returns jsonb
@@ -183,6 +183,25 @@ language sql immutable set search_path = pg_catalog, public as $$
     md5('schood-plan:schood-ai-gift-credits-1000')::uuid, md5('schood-plan:schood-ai-gift-credits-10000')::uuid,
     md5('schood-plan:schood-skill-certificate-sitting')::uuid,
     md5('schood-plan:schood-coach-team-5-30')::uuid, md5('schood-plan:schood-coach-team-10-30')::uuid, md5('schood-plan:schood-coach-team-20-30')::uuid]
+$$;
+
+-- Every Schood AI plan id, for the triggers of section 3c.
+create or replace function public.ai_pricing_plan_ids() returns uuid[]
+language sql immutable set search_path = pg_catalog, public as $$
+  select array_agg(md5('schood-plan:' || slug)::uuid order by slug) from unnest(array[
+    'schood-ai-plus-30', 'schood-ai-plus-90', 'schood-ai-plus-365', 'schood-ai-family-30', 'schood-ai-family-365', 'schood-ai-teacher-30', 'schood-ai-teacher-pro-30',
+    'schood-ai-centre-30', 'schood-ai-centre-pro-30', 'schood-ai-centre-teacher-seat-30', 'schood-ai-centre-students-100-30',
+    'schood-coach-ielts-pass-30', 'schood-coach-speaking-pass-30', 'schood-coach-maths-pass-30', 'schood-coach-sales-pass-30', 'schood-coach-career-pass-30', 'schood-coach-speech-pass-30',
+    'schood-coach-team-5-30', 'schood-coach-team-10-30', 'schood-coach-team-20-30', 'schood-ai-credits-1000', 'schood-ai-credits-10000',
+    'schood-ai-gift-plus-30', 'schood-ai-gift-plus-90', 'schood-ai-gift-plus-365', 'schood-ai-gift-credits-1000', 'schood-ai-gift-credits-10000',
+    'schood-skill-certificate-sitting']) slug
+$$;
+-- Entitlement sources that give Schood AI (the same list as GRANTING_SOURCES in the function's
+-- types.ts): a Schood sale (click; platform_credit when support retries one paid with
+-- credit), a grant by Schood staff (admin) and a Schood AI gift.
+create or replace function public.ai_pricing_source_counts(p_source text) returns boolean
+language sql immutable set search_path = pg_catalog, public as $$
+  select coalesce(p_source in ('click', 'platform_credit', 'admin', 'gift'), false)
 $$;
 
 -- --- 3. Tables (service role only; RLS on, no browser policies) ------------------------------
@@ -241,10 +260,21 @@ language sql stable security definer set search_path = pg_catalog, public as $$
   select coalesce((select features->'pricing.launch' = 'true'::jsonb from public.ai_settings where id = 1), false)
 $$;
 
+-- Whether the platform credit an order used is really set aside. Checkout marks an order that
+-- credit covers in full `paid` first, then reserves the credit, then marks it `failed` when there
+-- is not enough: until the reservation exists, `paid` is not final. Orders without credit are.
+create or replace function public.ai_pricing_credit_settled(p_payment uuid, p_user uuid, p_credit numeric) returns boolean
+language sql stable security definer set search_path = public, pg_temp as $$
+  select coalesce(p_credit, 0) <= 0 or exists (
+    select 1 from public.platform_credit_ledger l
+    where l.payment_id = p_payment and l.entry_kind = 'reserve' and l.status in ('reserved', 'consumed') and l.user_id = p_user and l.amount >= p_credit)
+$$;
+
 -- --- 3a. Fulfilment: exactly once per paid payment -----------------------------------------
 -- Claims the payment in ai_pricing_fulfilments and applies its effect in the same
 -- transaction: a concurrent call waits on the claim, then returns the first outcome.
 -- The payment row is only read, never locked or written. Never raises for a refusal.
+-- An order whose credit is not reserved yet is not claimed: the next sync looks again.
 create or replace function public.ai_pricing_fulfil(p_payment uuid)
 returns jsonb
 language plpgsql security definer set search_path = public, pg_temp as $$
@@ -257,16 +287,23 @@ declare
   result jsonb := '{}'::jsonb;
   claimed integer;
   refusal text;
+  closed boolean := false;
 begin
-  select id, user_id, plan_id, product_id, status, created_at, public.ai_pricing_purchase_type(purchase_type, metadata) as purchase_type
+  select id, user_id, plan_id, product_id, status, credit_amount, created_at, public.ai_pricing_purchase_type(purchase_type, metadata) as purchase_type
     into p from public.payments where id = p_payment;
   if not found then return jsonb_build_object('ok', false, 'code', 'not_found'); end if;
   if p.status not in ('paid', 'success', 'completed') then return jsonb_build_object('ok', false, 'code', 'not_paid'); end if;
   t := public.ai_pricing_terms(p.plan_id);
   if t is null then return jsonb_build_object('ok', false, 'code', 'not_fulfilled_here'); end if;
+  if not public.ai_pricing_credit_settled(p.id, p.user_id, p.credit_amount) then return jsonb_build_object('ok', false, 'code', 'credit_not_reserved', 'payment_id', p.id); end if;
+  -- Account closure locks the users row first, so it has either finished here or not begun.
+  if p.user_id is not null then
+    perform 1 from public.users where id = p.user_id and is_active for share;
+    closed := not found;
+  end if;
 
   insert into public.ai_pricing_fulfilments (payment_id, user_id, plan_id, kind, state)
-    values (p.id, p.user_id, p.plan_id, t->>'kind', 'done')
+    values (p.id, case when not closed then p.user_id end, p.plan_id, t->>'kind', 'done')
     on conflict (payment_id) do nothing;
   get diagnostics claimed = row_count;
   if claimed = 0 then
@@ -274,10 +311,12 @@ begin
     return jsonb_build_object('ok', f.state <> 'refused', 'replayed', true, 'payment_id', p.id, 'kind', f.kind, 'state', f.state, 'outcome', f.outcome);
   end if;
 
-  -- A paid row without a buyer, whose product is not its plan's, or that bought several of the
-  -- plan (a seat pack: one delivery would short-change the buyer) is left for support.
+  -- A paid row without a buyer, whose buyer closed their account (nothing personal comes back
+  -- after erasure), whose product is not its plan's, or that bought several of the plan (a seat
+  -- pack: one delivery would short-change the buyer) is left for support.
   refusal := case
     when p.user_id is null then 'no_buyer'
+    when closed then 'account_closed'
     when p.product_id is distinct from (t->>'product')::uuid then 'product_mismatch'
     when p.purchase_type not in ('plan', 'subscription') then 'not_a_plan_purchase' end;
   if refusal is not null then
@@ -322,6 +361,7 @@ begin
     select pay.id from public.payments pay
     where pay.user_id = p_user and pay.status in ('paid', 'success', 'completed')
       and pay.plan_id = any(public.ai_pricing_fulfilled_plans())
+      and public.ai_pricing_credit_settled(pay.id, pay.user_id, pay.credit_amount)
       and not exists (select 1 from public.ai_pricing_fulfilments f where f.payment_id = pay.id)
     order by pay.created_at, pay.id
     limit greatest(1, least(coalesce(p_limit, 20), 50))
@@ -350,6 +390,7 @@ begin
     where pay.status in ('paid', 'success', 'completed')
       and pay.plan_id = any(public.ai_pricing_fulfilled_plans())
       and pay.created_at > now() - interval '60 days'
+      and public.ai_pricing_credit_settled(pay.id, pay.user_id, pay.credit_amount)
       and not exists (select 1 from public.ai_pricing_fulfilments f where f.payment_id = pay.id)
     order by pay.created_at, pay.id
     limit greatest(1, least(coalesce(p_limit, 100), 500))
@@ -376,9 +417,10 @@ end $$;
 
 -- --- 4. Redeeming a gift: once, before it expires -------------------------------------------
 -- The gift row is locked, so concurrent redemptions of one code serialise and only the
--- first applies. Plus becomes (or extends) the recipient's entitlement to the Plus product
--- and its six coach passes, the same rows a purchase writes; credits are pack credits in the
--- recipient's personal workspace. Never raises for a refusal.
+-- first applies. Plus becomes (or extends) the recipient's entitlement to the Plus product,
+-- the same row a purchase writes (the coaches come with the plan; passes the recipient bought
+-- keep their own time); credits are pack credits in the recipient's personal workspace. Never
+-- raises for a refusal.
 -- While the launch is off a gift would run out unused, so nothing is redeemed (`pricing_paused`)
 -- unless the function says this person can use AI anyway (p_allow_paused: beta testers, admins).
 create or replace function public.ai_pricing_redeem(p_hash text, p_user uuid, p_now timestamptz default now(), p_allow_paused boolean default false)
@@ -388,13 +430,11 @@ declare
   g public.ai_pricing_gifts;
   ws public.ai_workspaces;
   tenant uuid;
-  product uuid;
+  plus constant uuid := md5('schood-product:schood-ai-plus')::uuid;
   previous_end timestamptz;
-  previous_active boolean;
-  previous_found boolean;
+  running boolean;
   expires timestamptz;
   plan_for_days uuid;
-  latest timestamptz;
   result jsonb;
 begin
   if not coalesce(p_allow_paused, false) and not public.ai_pricing_launched() then return jsonb_build_object('ok', false, 'code', 'pricing_paused'); end if;
@@ -407,7 +447,8 @@ begin
   end if;
   if g.status = 'revoked' then return jsonb_build_object('ok', false, 'code', 'gift_revoked'); end if;
   if g.expires_at <= p_now then return jsonb_build_object('ok', false, 'code', 'gift_expired', 'expired_at', g.expires_at); end if;
-  if not exists (select 1 from public.users where id = p_user and is_active) then return jsonb_build_object('ok', false, 'code', 'account_inactive'); end if;
+  perform 1 from public.users where id = p_user and is_active for share;
+  if not found then return jsonb_build_object('ok', false, 'code', 'account_inactive'); end if;
 
   if g.grant_credits is not null then
     ws := public.ai_ensure_personal_workspace(p_user, 'My workspace');
@@ -420,26 +461,21 @@ begin
     -- two gifts redeemed at once by a new recipient add up instead of overwriting each other.
     perform 1 from public.tenants where id = tenant for update;
     plan_for_days := case g.grant_days when 30 then md5('schood-plan:schood-ai-plus-30')::uuid when 90 then md5('schood-plan:schood-ai-plus-90')::uuid else md5('schood-plan:schood-ai-plus-365')::uuid end;
-    for product in select unnest(array[md5('schood-product:schood-ai-plus')::uuid,
-        md5('schood-product:schood-coach-ielts-pass')::uuid, md5('schood-product:schood-coach-speaking-pass')::uuid, md5('schood-product:schood-coach-maths-pass')::uuid,
-        md5('schood-product:schood-coach-sales-pass')::uuid, md5('schood-product:schood-coach-career-pass')::uuid, md5('schood-product:schood-coach-speech-pass')::uuid]) loop
-      -- A free trial is not a Schood AI plan (the function ignores it), so a gift never extends one.
-      select e.ends_at, e.is_active and e.source is distinct from 'trial' into previous_end, previous_active from public.entitlements e
-        where e.tenant_id = tenant and e.resource_type = 'product' and e.resource_id = product for update;
-      previous_found := found;
-      -- The same extension rule as payment fulfilment: from the later of now and a running end.
-      expires := case when previous_found and previous_active and previous_end is null then null
-        else greatest(p_now, case when previous_active then coalesce(previous_end, p_now) else p_now end) + make_interval(days => g.grant_days) end;
-      insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, is_active, starts_at, ends_at, source, value)
-        values (p_user, tenant, 'product', product, true, p_now, expires, 'gift', jsonb_build_object('plan_id', plan_for_days, 'gift_id', g.id))
-        on conflict (tenant_id, resource_type, resource_id) do update
-        set is_active = true, ends_at = excluded.ends_at,
-            starts_at = case when public.entitlements.is_active and public.entitlements.source is distinct from 'trial' and (public.entitlements.ends_at is null or public.entitlements.ends_at > p_now) then public.entitlements.starts_at else excluded.starts_at end,
-            source = case when public.entitlements.is_active and public.entitlements.source is distinct from 'trial' and (public.entitlements.ends_at is null or public.entitlements.ends_at > p_now) then public.entitlements.source else excluded.source end,
-            value = case when public.entitlements.is_active and public.entitlements.source is distinct from 'trial' and (public.entitlements.ends_at is null or public.entitlements.ends_at > p_now) then public.entitlements.value else excluded.value end;
-      if product = md5('schood-product:schood-ai-plus')::uuid then latest := expires; end if;
-    end loop;
-    result := jsonb_build_object('kind', 'plus', 'days', g.grant_days, 'ends_at', latest);
+    -- Only access that counts is extended: a free trial or a voucher gives no Schood AI (the
+    -- function ignores them), so the gift replaces such a row and starts now.
+    select e.ends_at, e.is_active and public.ai_pricing_source_counts(e.source) and (e.ends_at is null or e.ends_at > p_now) into previous_end, running from public.entitlements e
+      where e.tenant_id = tenant and e.resource_type = 'product' and e.resource_id = plus for update;
+    running := coalesce(running, false);
+    -- The same extension rule as payment fulfilment: from the later of now and a running end.
+    expires := case when running and previous_end is null then null else case when running then previous_end else p_now end + make_interval(days => g.grant_days) end;
+    insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, is_active, starts_at, ends_at, source, value)
+      values (p_user, tenant, 'product', plus, true, p_now, expires, 'gift', jsonb_build_object('plan_id', plan_for_days, 'gift_id', g.id))
+      on conflict (tenant_id, resource_type, resource_id) do update
+      set is_active = true, ends_at = excluded.ends_at,
+          starts_at = case when running then public.entitlements.starts_at else excluded.starts_at end,
+          source = case when running then public.entitlements.source else excluded.source end,
+          value = case when running then public.entitlements.value else excluded.value end;
+    result := jsonb_build_object('kind', 'plus', 'days', g.grant_days, 'ends_at', expires);
   end if;
   update public.ai_pricing_gifts set status = 'redeemed', redeemed_by = p_user, redeemed_at = p_now, redemption = result where id = g.id;
   return jsonb_build_object('ok', true, 'replayed', false, 'gift_id', g.id, 'redemption', result);
@@ -492,6 +528,7 @@ declare
   -- coach_teams comes from a later migration (20261030600000): a record, not its row type.
   team record;
   terms record;
+  fresh boolean := true;
   v_seats integer;
   v_days integer;
   v_team uuid;
@@ -511,6 +548,7 @@ begin
     if team.status = 'suspended' then return jsonb_build_object('ok', false, 'code', 'team_suspended'); end if;
     select r.seats, r.valid_until into terms from public.ai_pricing_team_terms(team.seats, team.valid_until, team.status, v_seats, v_days, coalesce(p_mode, 'extend'), p_now) r;
     if not found then return jsonb_build_object('ok', false, 'code', 'invalid_mode'); end if;
+    fresh := team.status = 'ended' or team.valid_until <= p_now;
     update public.coach_teams t
       set seats = terms.seats, status = 'active', valid_until = terms.valid_until, updated_at = now()
       where t.id = team.id
@@ -523,37 +561,46 @@ begin
       returning id, valid_until into v_team, v_until;
     insert into public.coach_team_members (team_id, user_id, role) values (v_team, p_user, 'manager') on conflict (team_id, user_id) do nothing;
   end if;
+  -- A new period without a break from the last one starts here: seats earn credits for the days
+  -- paid for, not for the gap before them. The column comes with 20261217090000.
+  if fresh and exists (select 1 from pg_attribute where attrelid = to_regclass('public.coach_teams') and attname = 'paid_from' and not attisdropped) then
+    update public.coach_teams t set paid_from = p_now where t.id = v_team;
+  end if;
   -- outcome.seats stays what was bought; team_seats is the team's size after the setup.
   result := f.outcome || jsonb_build_object('team_id', v_team, 'team_seats', v_seats, 'valid_until', v_until);
   update public.ai_pricing_fulfilments set state = 'done', applied_at = p_now, outcome = result where payment_id = p_payment;
   return jsonb_build_object('ok', true, 'replayed', false, 'outcome', result);
 end $$;
 
--- --- 3c. Plans Schood AI fulfils itself are bought one at a time ------------------------------
--- A credit pack, gift, certificate sitting or Coach Team bought as a seat pack or issued as a
--- voucher only gives an entitlement to a product that unlocks nothing. Checkout (click) and the
--- voucher office accept any active plan, so the database refuses these two. Both triggers are
--- decided by their WHEN clause alone, built from constants and built-in functions that
--- cannot fail: no other payment or voucher batch ever reaches the function. Both fire before
--- any money moves (a checkout order is inserted before the buyer is sent to Click or credit is
--- reserved; a voucher batch before the wallet is debited).
+-- --- 3c. No Schood AI plan is sold or given as a seat or a voucher ------------------------------
+-- Schood AI counts only what Schood sold, gave or granted itself (ai_pricing_source_counts), so a
+-- seat or a voucher for any of its 28 plans would give nobody anything. Anyone who owns a tenant
+-- can make voucher batches, vouchers and seats (through the offices, or directly: RLS allows it),
+-- and checkout sells seat packs of any active plan, so the database refuses all four. Each
+-- trigger is decided by its WHEN clause alone, built from constants and built-in functions that
+-- cannot fail: no other payment, batch, voucher or seat ever reaches the function. They fire
+-- before any money moves (a checkout order is inserted before the buyer is sent to Click or
+-- credit is reserved; a voucher batch before the wallet is debited).
 create or replace function public.ai_pricing_refuse_bulk() returns trigger
 language plpgsql set search_path = pg_catalog as $$
 begin
-  raise exception using errcode = '22023', message = 'This Schood AI product is bought one at a time on ai.schood.online/pricing, not as a seat pack or voucher.';
+  raise exception using errcode = '22023', message = 'Schood AI plans are bought one at a time on ai.schood.online/pricing, not as seat packs, seats or vouchers.';
 end $$;
 revoke all on function public.ai_pricing_refuse_bulk() from public, anon, authenticated, service_role;
 do $$
+declare bulk text;
 begin
   execute format($sql$
     create or replace trigger payments_refuse_ai_seat_packs before insert on public.payments
     for each row when (new.plan_id = any(%1$L::uuid[])
       and coalesce(nullif(lower(btrim(new.purchase_type)), ''), lower(btrim(new.metadata->>'purchase_type'))) = 'seat_pack')
-    execute function public.ai_pricing_refuse_bulk()$sql$, public.ai_pricing_fulfilled_plans());
-  execute format($sql$
-    create or replace trigger partner_voucher_batches_refuse_ai before insert on public.partner_voucher_batches
-    for each row when (new.plan_id = any(%1$L::uuid[]))
-    execute function public.ai_pricing_refuse_bulk()$sql$, public.ai_pricing_fulfilled_plans());
+    execute function public.ai_pricing_refuse_bulk()$sql$, public.ai_pricing_plan_ids());
+  foreach bulk in array array['partner_voucher_batches', 'partner_vouchers', 'seat_licenses'] loop
+    execute format($sql$
+      create or replace trigger %1$I before insert or update of plan_id on public.%2$I
+      for each row when (new.plan_id = any(%3$L::uuid[]))
+      execute function public.ai_pricing_refuse_bulk()$sql$, bulk || '_refuse_ai', bulk, public.ai_pricing_plan_ids());
+  end loop;
 end $$;
 
 -- --- 5. The launch switch ---------------------------------------------------------------
@@ -634,6 +681,9 @@ end $$;
 
 revoke all on function public.ai_pricing_terms(uuid) from public, anon, authenticated;
 revoke all on function public.ai_pricing_fulfilled_plans() from public, anon, authenticated;
+revoke all on function public.ai_pricing_plan_ids() from public, anon, authenticated;
+revoke all on function public.ai_pricing_source_counts(text) from public, anon, authenticated;
+revoke all on function public.ai_pricing_credit_settled(uuid, uuid, numeric) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_fulfil(uuid) from public, anon, authenticated;
 revoke all on function public.ai_pricing_sync(uuid, integer) from public, anon, authenticated;
 revoke all on function public.ai_pricing_sync_due(integer) from public, anon, authenticated;
