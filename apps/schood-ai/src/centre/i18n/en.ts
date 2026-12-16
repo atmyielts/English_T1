@@ -40,7 +40,7 @@ export const en = {
 
   // Overview
   'centre.overview.lead': 'Your centre at a glance.', 'centre.overview.beta': 'Beta access', 'centre.overview.pool': 'Pooled credits',
-  'centre.overview.renews': 'Renews {date}', 'centre.overview.grant': '{count|one:# credit|other:# credits} a month', 'centre.overview.teachers': 'Teacher seats', 'centre.overview.students': 'Student places',
+  'centre.overview.grant': '{count|one:# credit|other:# credits} a month', 'centre.overview.teachers': 'Teacher seats', 'centre.overview.students': 'Student places',
   'centre.overview.seatsOf': '{used} of {limit}', 'centre.overview.seatsUnlimited': '{used} (no limit)', 'centre.overview.approvals': 'Waiting for approval',
   'centre.overview.setup': 'Setup', 'centre.overview.step.invites': 'Invite teachers and students', 'centre.overview.step.budgets': 'Set monthly credit budgets', 'centre.overview.step.groups': 'Create groups and assistant rules',
   'centre.overview.step.admissions': 'Switch on the admissions agent', 'centre.overview.step.brief': 'Get the Monday brief', 'centre.overview.step.results': 'Add verified results for marketing',

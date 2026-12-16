@@ -42,6 +42,15 @@ begin
   return new;
 end $$;
 create trigger plans_enforce_active_product before insert or update of product_id, is_active on public.plans for each row execute procedure public.enforce_plan_active_product();
+-- And its counterpart: a product that stops being active takes its plans off sale.
+create or replace function public.sync_product_status_to_plans() returns trigger language plpgsql as $$
+begin
+  if new.status is distinct from old.status and new.status <> 'active' then
+    update public.plans set is_active = false, metadata = coalesce(metadata, '{}'::jsonb) || jsonb_build_object('auto_deactivated_reason', format('product_status_%s', new.status)) where product_id = new.id and is_active;
+  end if;
+  return new;
+end $$;
+create trigger products_sync_plan_activity after update of status on public.products for each row execute procedure public.sync_product_status_to_plans();
 create table public.payments (
   id uuid primary key default gen_random_uuid(),
   user_id uuid references public.users(id),
@@ -52,8 +61,32 @@ create table public.payments (
   status text not null default 'pending',
   amount numeric not null default 0,
   currency text not null default 'UZS',
+  -- 'plan', 'seat_pack', 'token_pack', ... (20260501120000); checkout repeats it in metadata.
+  purchase_type text,
+  metadata jsonb default '{}'::jsonb,
   created_at timestamptz not null default now()
 );
+-- Voucher batches a centre issues from its wallet (20260507120000).
+create table public.partner_voucher_batches (
+  id uuid primary key default gen_random_uuid(),
+  tenant_id uuid not null references public.tenants(id) on delete cascade,
+  batch_code text not null,
+  access_kind text not null check (access_kind in ('mock_exam', 'subscription', 'seat')),
+  product_id uuid references public.products(id) on delete set null,
+  plan_id uuid references public.plans(id) on delete set null,
+  quantity integer not null check (quantity > 0),
+  expires_at timestamptz not null
+);
+-- Free trials: the platform's switch and its per-product overrides (20260226190000).
+create table public.platform_settings (
+  id integer primary key default 1 check (id = 1),
+  trial_enabled boolean not null default false,
+  trial_days integer not null default 15,
+  trial_product_overrides jsonb not null default '{}'::jsonb check (jsonb_typeof(trial_product_overrides) = 'object')
+);
+insert into public.platform_settings (id, trial_enabled, trial_product_overrides) values (1, true, jsonb_build_object(
+  '00000000-0000-4000-8000-00000000c001', '{"trial_enabled": true, "trial_days": 7}'::jsonb,
+  md5('schood-product:schood-ai-plus')::uuid::text, '{"trial_enabled": true, "trial_days": 3}'::jsonb));
 create table public.entitlements (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null references public.users(id) on delete cascade,

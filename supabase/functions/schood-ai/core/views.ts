@@ -1,5 +1,5 @@
 import { tashkentMonth } from '../../../../packages/ai-core/src/mod.ts';
-import type { ActionView, Balance, GenerationRow, Member, Message, Thread, Workspace, WorkspaceAccess } from '../types.ts';
+import type { ActionView, Balance, GenerationRow, Member, Message, PlanState, Thread, Workspace, WorkspaceAccess } from '../types.ts';
 
 // What the API returns. Branding is cleaned on the way out so a stored value can
 // never inject markup or a script URL into the app or a printout.
@@ -15,6 +15,14 @@ export const workspaceView = (workspace: Workspace, role: string) => ({
   id: workspace.id, kind: workspace.kind, name: workspace.name, role, status: workspace.status, branding: brandingView(workspace.branding),
 });
 export const balanceJson = (balance: Balance) => ({ plan: balance.plan, plan_grant: balance.planGrant, pack: balance.pack, total: balance.total, cycle_ends_at: balance.cycleEndsAt });
+/**
+ * credit_sources and plan_ends_at, as core/me, core/credits and pricing/me return them: what each
+ * source granted, what is left and when its cycle and the entitlement behind it end.
+ */
+export const creditTermsJson = (balance: Balance, plan: PlanState) => ({
+  credit_sources: balance.sources.map((source) => ({ key: source.key, grant: source.grant, balance: source.balance, cycle_ends_at: source.cycleEndsAt, ends_at: source.endsAt, renews: source.renews })),
+  plan_ends_at: plan.endsAt,
+});
 /** A centre member's monthly budget, or null when unlimited or personal. */
 export function budgetJson(access: WorkspaceAccess, now: Date) {
   const member: Member = access.member;

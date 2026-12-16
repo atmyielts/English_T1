@@ -129,7 +129,8 @@ export interface SavedScript {
   updatedAt: string;
 }
 export interface Team { id: string; name: string; managerId: string | null; packs: string[]; seats: number; status: 'active' | 'suspended' | 'ended'; validUntil: string; source: string; createdAt: string }
-export interface TeamMember { teamId: string; userId: string; role: 'manager' | 'member'; status: 'active' | 'removed'; joinedAt: string }
+export const JOIN_REFUSALS = ['invite_not_found', 'invite_expired', 'team_inactive', 'team_full', 'team_rotation_limit'];
+export interface TeamMember { teamId: string; userId: string; role: 'manager' | 'member'; status: 'active' | 'removed'; /** The first time; coming back does not change it. */ joinedAt: string; removedAt: string | null }
 
 export interface CoachStore {
   enrollment(userId: string, pack: string): Promise<Enrollment | null>;
@@ -201,7 +202,10 @@ export interface CoachStore {
   addTeamMember(teamId: string, userId: string, role: TeamMember['role']): Promise<void>;
   removeTeamMember(teamId: string, userId: string): Promise<boolean>;
   createInvite(input: { code: string; teamId: string; createdBy: string; expiresAt: string; maxUses: number }): Promise<void>;
-  /** Joins within the team's seats; throws Error('invite_not_found' | 'invite_expired' | 'team_inactive' | 'team_full'). */
+  /**
+   * Joins within the team's seats, and at most twice as many different people in any 30 days;
+   * throws Error with one of JOIN_REFUSALS.
+   */
   joinTeam(code: string, userId: string, now: string): Promise<TeamMember>;
   /** Verified practice per member since a time, for the leaderboard: minutes, scored results, active days. */
   teamActivity(userIds: string[], packs: string[], since: string): Promise<{ userId: string; minutes: number; results: number; activeDays: number; best: Record<string, number | null> }[]>;

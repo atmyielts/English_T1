@@ -1,9 +1,8 @@
 import { cleanSwitches, isCapability, type Registry, type RegistryModel, type RegistryProvider, type RegistryRoute } from '../../../packages/ai-core/src/mod.ts';
 import { resolvePermissions } from '../_shared/admin-access.ts';
-import { computeEffectiveAccess, type EntitlementRow, type SponsoredRow } from '../access-effective/logic.ts';
 import type {
   ActionRow, AuditRow, AuthUser, Balance, LearningEventRow, NotifyPrefs, SystemRunRow, CallRecord, ChargeOutcome, GenerationRow, LearningEvent, LedgerRow, Member, Message, NotifyDecision, PageQuery, PageRevisionRow, PageRow, ReportRow,
-  SchoodAIRepository, ServiceSettings, SpecialistRow, Thread, UsageRow, UserProfile, Workspace,
+  HeldProducts, SchoodAIRepository, ServiceSettings, SpecialistRow, Thread, UsageRow, UserProfile, Workspace,
 } from './types.ts';
 import { DEFAULT_NOTIFY_PREFS } from './types.ts';
 
@@ -26,6 +25,7 @@ function check<T>(result: Result<T>): T {
   return result.data as T;
 }
 const str = (value: unknown) => (value === null || value === undefined ? null : String(value));
+const iso = (value: unknown) => (value ? new Date(String(value)).toISOString() : null);
 const num = (value: unknown) => (value === null || value === undefined ? null : Number(value));
 const obj = (value: unknown): Record<string, unknown> => (value && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {});
 
@@ -40,7 +40,10 @@ const member = (row: Row): Member => ({
 });
 const balance = (value: unknown): Balance => {
   const row = obj(value);
-  return { plan: Number(row.plan ?? 0), planGrant: Number(row.plan_grant ?? 0), pack: Number(row.pack ?? 0), total: Number(row.total ?? 0), cycleEndsAt: str(row.cycle_ends_at) };
+  const sources = (Array.isArray(row.sources) ? row.sources : []).map(obj).map((source) => ({
+    key: String(source.key), grant: Number(source.grant ?? 0), balance: Number(source.balance ?? 0), cycleEndsAt: iso(source.cycle_ends_at), endsAt: iso(source.ends_at), renews: source.renews === true,
+  }));
+  return { plan: Number(row.plan ?? 0), planGrant: Number(row.plan_grant ?? 0), pack: Number(row.pack ?? 0), total: Number(row.total ?? 0), cycleEndsAt: iso(row.cycle_ends_at), sources };
 };
 const thread = (row: Row): Thread => ({
   id: String(row.id), workspaceId: String(row.workspace_id), userId: String(row.user_id), specialistKey: String(row.specialist_key), pageId: str(row.page_id),
@@ -109,26 +112,26 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
     },
     adminPermissions: (userId, role) => resolvePermissions(db, userId, role),
     async productsHeldBy(userId) {
-      // The same rows and logic as access-effective, for a person who is not the caller.
+      // The rows access-effective reads. A free trial (entitlements.source 'trial') and an academy's
+      // own manual grant (academy_entitlements.source 'manual') cost nothing: anyone could give
+      // themselves Schood AI with one, so they do not count here. Purchases, gifts, bundles and
+      // Schood support's grants do.
       const membership = check<Row[]>(await db.from('tenant_memberships').select('tenant_id').eq('user_id', userId).eq('status', 'active').order('created_at', { ascending: true }).limit(1));
       const tenant = membership[0]?.tenant_id;
-      const personal = tenant ? check<EntitlementRow[]>(await db.from('entitlements').select('resource_type,resource_id,starts_at,ends_at').eq('tenant_id', tenant).eq('is_active', true).eq('resource_type', 'product')) : [];
-      const sponsored = check<SponsoredRow[]>(await db.from('academy_entitlements').select('grant_type,resource_type,resource_id,starts_at,expires_at,status').eq('user_id', userId).eq('status', 'active'));
-      return computeEffectiveAccess(personal, sponsored, null).effective_product_ids;
-    },
-    async productStarts(userId) {
-      const membership = check<Row[]>(await db.from('tenant_memberships').select('tenant_id').eq('user_id', userId).eq('status', 'active').order('created_at', { ascending: true }).limit(1));
-      const tenant = membership[0]?.tenant_id;
-      const personal = tenant ? check<EntitlementRow[]>(await db.from('entitlements').select('resource_type,resource_id,starts_at,ends_at').eq('tenant_id', tenant).eq('is_active', true).eq('resource_type', 'product')) : [];
-      const sponsored = check<SponsoredRow[]>(await db.from('academy_entitlements').select('grant_type,resource_type,resource_id,starts_at,expires_at,status').eq('user_id', userId).eq('status', 'active'));
-      const now = Date.now(), starts: Record<string, string> = {};
+      const [personal, sponsored] = await Promise.all([
+        tenant ? db.from('entitlements').select('resource_id,starts_at,ends_at,source').eq('tenant_id', tenant).eq('is_active', true).eq('resource_type', 'product') : { data: [], error: null },
+        db.from('academy_entitlements').select('resource_id,starts_at,expires_at,source').eq('user_id', userId).eq('status', 'active').eq('grant_type', 'product_access').eq('resource_type', 'product'),
+      ]);
+      const held: HeldProducts = {}, now = Date.now();
       const keep = (id: string | null, start: string | null, end: string | null) => {
-        if (!id || !start || Date.parse(start) > now || (end && Date.parse(end) < now)) return;
-        if (!starts[id] || start < starts[id]) starts[id] = new Date(start).toISOString();
+        if (!id || (start && Date.parse(start) > now) || (end && Date.parse(end) <= now)) return;
+        const other = held[id];
+        // Several rows for one product: the earliest start and the latest end.
+        held[id] = !other ? { start, end } : { start: !start || !other.start ? null : start < other.start ? start : other.start, end: !end || !other.end ? null : end > other.end ? end : other.end };
       };
-      for (const row of personal) keep(row.resource_id, row.starts_at, row.ends_at);
-      for (const row of sponsored) if (row.grant_type === 'product_access') keep(row.resource_id, row.starts_at, row.expires_at);
-      return starts;
+      for (const row of check<Row[]>(personal)) if (row.source !== 'trial') keep(str(row.resource_id), iso(row.starts_at), iso(row.ends_at));
+      for (const row of check<Row[]>(sponsored)) if (row.source !== 'manual') keep(str(row.resource_id), iso(row.starts_at), iso(row.expires_at));
+      return held;
     },
 
     async ensurePersonalWorkspace(userId, name) { return workspace(obj(await rpc('ai_ensure_personal_workspace', { p_user: userId, p_name: name }))); },
@@ -159,6 +162,7 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
     async updateSettings(patch, actor) {
       return settings(check<Row>(await db.from('ai_settings').update({ ...toSnake(patch), updated_by: actor }).eq('id', 1).select('*').single()));
     },
+    async saveSettings(patch, actor) { return settings(obj(await rpc('ai_settings_save', { p_patch: toSnake(patch), p_actor: actor }))); },
     async registry(): Promise<Registry> {
       const [providers, models, routes] = await Promise.all([db.from('ai_providers').select('*'), db.from('ai_models').select('*'), db.from('ai_model_routes').select('*')]);
       return { providers: check<Row[]>(providers).map(provider), models: check<Row[]>(models).map(model), routes: check<Row[]>(routes).map(route) };
@@ -190,9 +194,9 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
       return rows.map((row): UsageRow => ({ feature: String(row.feature), modelKey: str(row.model_key), status: row.status as UsageRow['status'], calls: 1, costUsd: Number(row.cost_usd ?? 0), latencyMs: num(row.latency_ms) }));
     },
 
-    async creditBalance(workspaceId, grant, anchor) { return balance(await rpc('ai_credit_balance', { p_workspace: workspaceId, p_grant: grant, p_anchor: anchor })); },
+    async creditBalance(workspaceId, sources) { return balance(await rpc('ai_credit_source_balance', { p_workspace: workspaceId, p_sources: sources })); },
     async charge(input): Promise<ChargeOutcome> {
-      const result = obj(await rpc('ai_credit_charge', { p_workspace: input.workspaceId, p_user: input.userId, p_cost: input.cost, p_credit_key: input.creditKey, p_reference: input.reference, p_grant: input.grant, p_anchor: input.anchor }));
+      const result = obj(await rpc('ai_credit_source_charge', { p_workspace: input.workspaceId, p_user: input.userId, p_cost: input.cost, p_credit_key: input.creditKey, p_reference: input.reference, p_sources: input.sources }));
       if (result.ok === true) return { ok: true, chargeId: String(result.charge_id), cost: Number(result.cost), replayed: result.replayed === true, balance: balance(result.balance) };
       return { ok: false, code: result.code as 'insufficient_credits', cost: num(result.cost) ?? undefined, available: num(result.available) ?? undefined, budget: num(result.budget) ?? undefined, used: num(result.used) ?? undefined, balance: result.balance ? balance(result.balance) : undefined };
     },
@@ -202,7 +206,11 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
     },
     async grantCredits(input) {
       const result = obj(await rpc('ai_credit_grant', { p_workspace: input.workspaceId, p_amount: input.amount, p_kind: input.kind, p_reference: input.reference, p_user: input.userId }));
-      return balance(result.balance);
+      // The account holds packs only: add the sources whose cycle and entitlement still run.
+      const now = new Date().toISOString(), view = balance(result.balance);
+      const rows = check<Row[]>(await db.from('ai_credit_sources').select('balance,paid_through').eq('workspace_id', input.workspaceId).gt('cycle_end', now));
+      const plan = rows.filter((row) => !row.paid_through || iso(row.paid_through)! > now).reduce((sum, row) => sum + Number(row.balance), 0);
+      return { ...view, plan, total: plan + view.pack };
     },
     async ledger(workspaceId, options) {
       let query = db.from('ai_credit_ledger').select('id,user_id,kind,bucket,delta,balance_after,credit_key,reference,created_at').eq('workspace_id', workspaceId);

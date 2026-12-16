@@ -34,15 +34,22 @@ const normaliseCode = (value: unknown) => (typeof value === 'string' ? value.toU
 
 /** Children of a Plus Family holder get Plus in their own personal workspace. */
 export function registerFamilyPlanSource(): void {
-  registerPlanSource('learner.family', async ({ user, workspace, repo, store: storeOf, plansOf }) => {
-    if (workspace.kind !== 'personal') return null;
+  registerPlanSource('learner.family', async ({ user, workspace, repo, store: storeOf, productIds, now }) => {
+    if (workspace.kind !== 'personal' || !productIds.family) return null;
+    // One Plus per child, with one credit cycle (`family:plus`) whoever of their parents holds the
+    // plan and however often they are linked; it runs as long as the longest plan.
+    let best: { start: string | null; end: string | null } | null = null;
     const links = await storeOf(learnerStore).familyLinks({ childId: user.id, statuses: ['active'] });
     for (const link of links) {
       const home = await repo.workspace(link.workspaceId);
       if (!home || home.kind !== 'personal' || home.ownerId !== link.parentId) continue;
-      if ((await plansOf(link.parentId)).includes('family')) return { plans: ['plus'] };
+      const held = (await repo.productsHeldBy(link.parentId))[productIds.family];
+      if (!held || (held.end && Date.parse(held.end) <= now.getTime())) continue;
+      // A child linked later has their first cycle from then.
+      const start = [held.start, link.acceptedAt].filter((at): at is string => !!at).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1) ?? null;
+      if (!best || (best.end && (!held.end || Date.parse(held.end) > Date.parse(best.end)))) best = { start, end: held.end };
     }
-    return null;
+    return best && { plans: ['plus'], period: { key: 'family:plus', ...best } };
   });
 }
 
@@ -109,7 +116,7 @@ export async function familyAccept(ctx: RequestContext) {
   if (!/^[A-HJ-NP-Z2-9]{10}$/.test(code)) throw new SchoodAIError('invite_not_found', 'This code is not valid.', 404);
   const hash = await sha256(code);
   const result = await store(ctx).familyAccept(hash, ctx.user.id, ctx.now().toISOString(), FAMILY_LIMIT);
-  if (!result.ok) throw new SchoodAIError(result.code === 'not_found' ? 'invite_not_found' : `invite_${result.code}`, 'This invite cannot be used.', result.code === 'not_found' ? 404 : 409);
+  if (!result.ok) throw new SchoodAIError(result.code === 'not_found' ? 'invite_not_found' : `invite_${result.code}`, result.code === 'rotation_limit' ? 'Too many different children in 30 days. Try again later.' : 'This invite cannot be used.', result.code === 'not_found' ? 404 : 409);
   const home = await ctx.repo.workspace(result.workspaceId);
   if (home?.kind === 'centre') {
     const member = await ctx.repo.membership(home.id, ctx.user.id);

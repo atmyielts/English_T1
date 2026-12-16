@@ -1,22 +1,25 @@
 import { useCallback, useEffect, useState } from 'react';
 import { CheckCircle2, Coins, RefreshCw, Sparkles } from 'lucide-react';
-import { planBySlug } from '../../../../../packages/ai-core/src/catalog.ts';
-import { ApiErrorState, Button, Card, Eyebrow, Link, PageHeader, Thinking, useI18n, useLocation, useT, useWorkspace } from '../../core/index.ts';
-import { count, syncMine, type MineView } from '../api.ts';
+import { ApiErrorState, Button, ButtonLink, Card, Eyebrow, Link, PageHeader, Thinking, useI18n, useLocation, useT, useWorkspace } from '../../core/index.ts';
+import { CONTACT_URL, count, syncMine, type MineView } from '../api.ts';
+import { doneView, readCheckout, type DoneView } from '../purchase.ts';
 import { GiftCard, TeamReady, TeamSetup } from './parts.tsx';
 
-// /pricing/done?plan=<slug>: where the platform's checkout returns. It asks the function to
-// fulfil what was paid for (credit packs, gift codes, sittings, team orders; plans and
-// passes are entitlements already) and shows the result. Payment confirmation can lag the
+// /pricing/done?plan=<slug>[&payment=<id>&kind=…&provider=click]: where the platform's
+// checkout returns. It asks the function to fulfil what was paid for (credit packs, gift
+// codes, sittings, team orders; plans and passes are entitlements already) and shows the
+// result of this purchase, never of an older one (purchase.ts). A paid Coach Team order
+// that still needs its team always shows its form. Payment confirmation can lag the
 // return, so it checks again on its own for a while.
 
 const EVERY_MS = 5_000, TRIES = 24;
 
 export function DonePage() {
-  const t = useT(), { locale } = useI18n(), workspace = useWorkspace(), { query } = useLocation();
-  const slug = query.get('plan') ?? '';
-  const plan = planBySlug(slug);
+  const t = useT(), workspace = useWorkspace(), { query } = useLocation();
+  const [baseline] = useState(readCheckout);
   const [mine, setMine] = useState<MineView | null>(null);
+  const [arrived, setArrived] = useState<ReadonlySet<string>>(new Set());
+  const [setUp, setSetUp] = useState(false);
   const [error, setError] = useState<unknown>(null);
   const [tries, setTries] = useState(0);
 
@@ -25,48 +28,43 @@ export function DonePage() {
       const next = await syncMine();
       setMine(next);
       setError(null);
-      if (next.arrived.length) void workspace.refresh();
+      if (next.arrived.length) {
+        setArrived((known) => new Set([...known, ...next.arrived.map((row) => row.payment_id)]));
+        void workspace.refresh();
+      }
     } catch (cause) { setError(cause); }
     setTries((count) => count + 1);
   }, [workspace]);
   useEffect(() => { void check(); }, []);
 
-  const ready = mine ? isReady(mine, slug) : false;
+  const view = mine ? doneView(mine, { slug: query.get('plan') ?? '', payment: query.get('payment'), provider: query.get('provider'), baseline, arrived }) : null;
+  const waiting = view?.state === 'waiting';
   useEffect(() => {
-    if (!mine || ready || tries >= TRIES) return;
+    if (!waiting || tries >= TRIES) return;
     const timer = setTimeout(() => void check(), EVERY_MS);
     return () => clearTimeout(timer);
-  }, [mine, ready, tries]);
-  useEffect(() => { if (ready && plan && (plan.kind === 'plan' || plan.kind === 'coach_pass')) void workspace.refresh(); }, [ready]);
+  }, [waiting, tries]);
+  const entitled = view?.state === 'ready' && (view.plan?.kind === 'plan' || view.plan?.kind === 'coach_pass');
+  useEffect(() => { if (entitled) void workspace.refresh(); }, [entitled]);
 
   const header = <PageHeader eyebrow={<Eyebrow icon={<Sparkles size={14} aria-hidden="true"/>}>{t('pricing.eyebrow')}</Eyebrow>} title={t('pricing.done.title')} lead={t('pricing.done.lead')}/>;
   if (error && !mine) return <>{header}<ApiErrorState error={error} onRetry={() => void check()}/></>;
-  if (!mine) return <>{header}<Thinking label={t('pricing.done.checking')}/></>;
+  if (!mine || !view) return <>{header}<Thinking label={t('pricing.done.checking')}/></>;
 
-  const kind = plan?.kind ?? null;
-  const gifts = mine.gifts.filter((gift) => gift.plan === slug && gift.status === 'issued');
-  const teams = mine.teams_to_set_up;
-  let body: React.ReactNode = null;
-  if (!ready) {
-    body = <Card className="flex flex-col gap-3">
-      {tries < TRIES ? <Thinking label={t('pricing.done.checking')}/> : null}
-      <p className="m-0 text-sm leading-6 text-gray-800">{kind === 'plan' || kind === 'coach_pass' ? t('pricing.done.planNotYet') : t('pricing.done.notYet')}</p>
-      <div><Button variant="secondary" size="sm" icon={<RefreshCw size={14} aria-hidden="true"/>} onClick={() => { setTries(0); void check(); }}>{t('pricing.done.again')}</Button></div>
-    </Card>;
-  } else if (kind === 'gift') {
-    body = <div className="flex flex-col gap-4"><Success text={t('pricing.done.gift')}/><div className="grid gap-4 sm:grid-cols-2">{gifts.map((gift) => <GiftCard key={gift.id} gift={gift}/>)}</div></div>;
-  } else if (kind === 'credits') {
-    body = <Success icon={<Coins size={20} aria-hidden="true"/>} text={t('pricing.done.credits', { count: count(plan?.credits ?? 0, locale) })}/>;
-  } else if (kind === 'certificate') {
-    body = <Success text={t('pricing.done.sitting')} action={<Link to="/certificates" className="inline-flex min-h-11 items-center rounded-full bg-navy px-4 text-sm font-semibold text-white no-underline">{t('pricing.done.sitting.open')}</Link>}/>;
-  } else if (kind === 'coach_team') {
-    body = teams.length ? <div className="flex flex-col gap-4">{teams.map((order) => <TeamSetup key={order.payment_id} order={order} onDone={() => void check()}/>)}</div> : <TeamReady/>;
-  } else {
-    body = <Success text={t('pricing.done.plan')}/>;
-  }
+  const teams = mine.teams_to_set_up, late = tries >= TRIES;
   return <>
     {header}
-    {body}
+    <div className="flex flex-col gap-4">
+      {waiting ? <Card className="flex flex-col gap-3">
+        {!late && <Thinking label={t('pricing.done.checking')}/>}
+        <p className="m-0 text-sm leading-6 text-gray-800">{t(late ? 'pricing.done.late' : entitlementOf(view) ? 'pricing.done.planNotYet' : 'pricing.done.notYet')}</p>
+        <div className="flex flex-wrap gap-2">
+          <Button variant="secondary" size="sm" icon={<RefreshCw size={14} aria-hidden="true"/>} onClick={() => { setTries(0); void check(); }}>{t('pricing.done.again')}</Button>
+          {late && <ButtonLink variant="secondary" href={CONTACT_URL}>{t('pricing.done.support')}</ButtonLink>}
+        </div>
+      </Card> : <Result view={view} teams={teams.length} setUp={setUp}/>}
+      {teams.map((order) => <TeamSetup key={order.payment_id} order={order} onDone={() => { setSetUp(true); void check(); }}/>)}
+    </div>
     <div className="mt-6 flex flex-wrap gap-2">
       <Link to="/" className="inline-flex min-h-11 items-center rounded-full bg-navy px-4 text-sm font-semibold text-white no-underline">{t('pricing.done.open')}</Link>
       <Link to="/pricing" className="inline-flex min-h-11 items-center rounded-full border border-navy-line bg-white px-4 text-sm font-semibold text-gray-900 no-underline">{t('pricing.done.pricing')}</Link>
@@ -74,18 +72,24 @@ export function DonePage() {
   </>;
 }
 
-/** Whether what this checkout sold has arrived. */
-function isReady(mine: MineView, slug: string): boolean {
-  const plan = planBySlug(slug);
-  if (!plan) return true;
-  switch (plan.kind) {
-    case 'plan': return !!plan.plan && mine.plan.plans.includes(plan.plan);
-    case 'coach_pass': return !!plan.coach && (mine.plan.features.includes(plan.coach) || mine.plan.plans.includes('plus') || mine.plan.plans.includes('family'));
-    case 'gift': return mine.gifts.some((gift) => gift.plan === slug && gift.status === 'issued');
-    case 'credits': return mine.arrived.some((row) => row.kind === 'credits') || mine.purchases.some((row) => row.kind === 'credits' && row.plan === slug);
-    case 'certificate': return mine.purchases.some((row) => row.kind === 'certificate');
-    case 'coach_team': return mine.purchases.some((row) => row.kind === 'coach_team');
-    default: return true;
+const entitlementOf = (view: DoneView) => view.plan?.kind === 'plan' || view.plan?.kind === 'coach_pass';
+
+/** What arrived. A Coach Team order has nothing to say until its team is set up: its form is below. */
+function Result({ view, teams, setUp }: { view: DoneView; teams: number; setUp: boolean }) {
+  const t = useT(), { date, locale } = useI18n();
+  if (view.state === 'unknown') return setUp ? <TeamReady/> : teams ? null : <Card><p className="m-0 text-sm leading-6 text-gray-800">{t('pricing.done.unknown')}</p></Card>;
+  if (view.state === 'included') return <Success text={t('pricing.done.included')}/>;
+  const until = view.endsAt ? date(view.endsAt, { dateStyle: 'long' }) : null;
+  switch (view.plan?.kind) {
+    case 'gift': return <>
+      {view.gifts.some((gift) => gift.status === 'issued') && <Success text={t('pricing.done.gift')}/>}
+      <div className="grid gap-4 sm:grid-cols-2">{view.gifts.map((gift) => <GiftCard key={gift.id} gift={gift}/>)}</div>
+    </>;
+    case 'credits': return <Success icon={<Coins size={20} aria-hidden="true"/>} text={t('pricing.done.credits', { count: count(view.purchase?.credits ?? view.plan.credits ?? 0, locale) })}/>;
+    case 'certificate': return <Success text={t('pricing.done.sitting')} action={<Link to="/certificates" className="inline-flex min-h-11 items-center rounded-full bg-navy px-4 text-sm font-semibold text-white no-underline">{t('pricing.done.sitting.open')}</Link>}/>;
+    case 'coach_team': return setUp || view.purchase?.state === 'done' ? <TeamReady/> : null;
+    case 'coach_pass': return <Success text={until ? t('pricing.done.passUntil', { date: until }) : t('pricing.done.pass')}/>;
+    default: return <Success text={until ? t('pricing.done.planUntil', { date: until }) : t('pricing.done.plan')}/>;
   }
 }
 

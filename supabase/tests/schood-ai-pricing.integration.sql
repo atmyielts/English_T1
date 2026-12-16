@@ -22,6 +22,8 @@ declare
   ends timestamptz;
   team uuid;
   raised boolean;
+  option jsonb;
+  anchor constant timestamptz := date_trunc('second', now());
 begin
   -- 1. The catalogue: everything inactive, the doc's prices, deterministic ids.
   assert (select count(*) from public.products where metadata->>'service' = 'schood-ai') = 17, '17 Schood AI products';
@@ -62,7 +64,14 @@ begin
   end loop;
   assert not has_function_privilege('authenticated', 'public.ai_pricing_fulfil(uuid)', 'execute'), 'browsers cannot fulfil';
   assert not has_function_privilege('service_role', 'public.ai_pricing_launch(boolean)', 'execute'), 'only the database owner launches';
-  assert has_function_privilege('service_role', 'public.ai_pricing_redeem(text, uuid, timestamptz)', 'execute'), 'the function redeems';
+  assert has_function_privilege('service_role', 'public.ai_pricing_redeem(text, uuid, timestamptz, boolean)', 'execute'), 'the function redeems';
+  assert not has_function_privilege('authenticated', 'public.ai_pricing_redeem(text, uuid, timestamptz, boolean)', 'execute'), 'browsers cannot redeem past the pause';
+  assert not has_function_privilege('authenticated', 'public.ai_pricing_team_setup(uuid, uuid, text, text[], uuid, timestamptz, text, boolean)', 'execute'), 'or set a team up';
+  assert not has_function_privilege('anon', 'public.ai_pricing_team_options(uuid, timestamptz)', 'execute'), 'or read team options';
+
+  -- Teacher Pro is sold on what exists: selling materials is not open yet.
+  assert (select description from public.products where id = md5('schood-product:schood-ai-teacher-pro')::uuid) !~* 'sell', 'the Teacher Pro product promises no selling';
+  assert (select metadata::text from public.plans where id = md5('schood-plan:schood-ai-teacher-pro-30')::uuid) !~* 'sell', 'nor does its plan';
 
   -- 3. A credit pack: granted once per payment, as pack credits.
   insert into public.payments (user_id, tenant_id, product_id, plan_id, status, amount) values (u1, t1, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'pending', 29000) returning id into pay;
@@ -85,6 +94,48 @@ begin
   assert (select state from public.ai_pricing_fulfilments where payment_id = pay2) = 'refused', 'and recorded for support';
   assert (select pack_balance from public.ai_credit_accounts where workspace_id = ws) = 1000, 'nothing granted for it';
 
+  -- 3c. Nothing fulfilled once can be bought as a seat pack or issued as vouchers. Every other
+  -- payment and batch passes, whatever its type, plan and metadata look like.
+  foreach t in array array['schood-ai-credits-1000', 'schood-ai-credits-10000', 'schood-ai-gift-plus-30', 'schood-ai-gift-plus-90', 'schood-ai-gift-plus-365',
+      'schood-ai-gift-credits-1000', 'schood-ai-gift-credits-10000', 'schood-skill-certificate-sitting', 'schood-coach-team-5-30', 'schood-coach-team-10-30', 'schood-coach-team-20-30'] loop
+    foreach raised in array array[true, false] loop -- marked in the column, or only in the metadata
+      begin
+        insert into public.payments (user_id, tenant_id, product_id, plan_id, status, purchase_type, metadata)
+          values (u1, t1, (select product_id from public.plans where id = md5('schood-plan:' || t)::uuid), md5('schood-plan:' || t)::uuid, 'pending', case when raised then ' Seat_Pack ' end, '{"purchase_type": "seat_pack", "seat_count": 5}');
+        assert false, format('%s was sold as a seat pack', t);
+      exception when sqlstate '22023' then null;
+      end;
+    end loop;
+    begin
+      insert into public.partner_voucher_batches (tenant_id, batch_code, access_kind, product_id, plan_id, quantity, expires_at)
+        values (t1, t, 'subscription', null, md5('schood-plan:' || t)::uuid, 5, now() + interval '30 days');
+      assert false, format('%s was issued as vouchers', t);
+    exception when sqlstate '22023' then null;
+    end;
+  end loop;
+  assert not exists (select 1 from public.payments where purchase_type ilike '%seat%' or metadata->>'purchase_type' = 'seat_pack'), 'no refused order was recorded';
+  -- A seat pack of a timed plan (Plus), other services, and odd rows: all recorded as before.
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, status, purchase_type, metadata) values
+    (u3, t1, plus_product, md5('schood-plan:schood-ai-plus-30')::uuid, 'pending', 'seat_pack', '{"purchase_type": "seat_pack", "seat_count": 5}'),
+    (u3, t1, '00000000-0000-4000-8000-00000000c001', '00000000-0000-4000-8000-00000000c002', 'pending', 'seat_pack', '{"seat_count": 5}'),
+    (u3, t1, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'pending', 'plan', '{}'),
+    (u3, t1, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'pending', null, null),
+    (u3, t1, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'pending', '', '"text"'),
+    (u3, t1, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'pending', null, '[1, 2]'),
+    (null, null, null, null, 'pending', 'center_wallet_topup', '{"purchase_type": {"a": 1}}'),
+    (null, null, null, null, 'pending', 'seat_pack', 'null');
+  insert into public.partner_voucher_batches (tenant_id, batch_code, access_kind, product_id, plan_id, quantity, expires_at) values
+    (t1, 'PLUS', 'subscription', plus_product, md5('schood-plan:schood-ai-plus-30')::uuid, 5, now() + interval '30 days'),
+    (t1, 'IELTS', 'subscription', null, '00000000-0000-4000-8000-00000000c002', 5, now() + interval '30 days'),
+    (t1, 'MOCK', 'mock_exam', null, null, 5, now() + interval '30 days');
+  delete from public.payments where status = 'pending' and (user_id = u3 or user_id is null);
+  -- A paid one that got in some other way is left for support, not delivered once.
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, status, purchase_type) values (u1, t1, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'paid', 'plan') returning id into pay2;
+  update public.payments set purchase_type = 'seat_pack' where id = pay2;
+  assert public.ai_pricing_fulfil(pay2)->>'code' = 'not_a_plan_purchase', 'a paid seat pack is refused';
+  assert (select state || ' ' || (outcome->>'purchase_type') from public.ai_pricing_fulfilments where payment_id = pay2) = 'refused seat_pack', 'and recorded for support';
+  assert (select pack_balance from public.ai_credit_accounts where workspace_id = ws) = 1000, 'not delivered as one';
+
   -- 4. The sync fulfils a person's paid payments once, and skips refused ones.
   insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values (u1, t1, credits_product, md5('schood-plan:schood-ai-credits-10000')::uuid, 'success');
   insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values (u1, t1, md5('schood-product:schood-skill-certificate')::uuid, md5('schood-plan:schood-skill-certificate-sitting')::uuid, 'completed');
@@ -100,9 +151,16 @@ begin
   gift := (reply->'outcome'->>'gift_id')::uuid;
   assert gift is not null, 'a gift is issued';
   assert (select expires_at > now() + interval '364 days' from public.ai_pricing_gifts where id = gift), 'it can be redeemed for a year';
-  assert public.ai_pricing_redeem(hash, u2)->>'code' = 'gift_not_found', 'no code yet';
+  assert public.ai_pricing_redeem(hash, u2, now(), true)->>'code' = 'gift_not_found', 'no code yet';
   assert public.ai_pricing_gift_set_hash(gift, hash), 'the hash is set';
   assert not public.ai_pricing_gift_set_hash(gift, repeat('cd', 32)), 'and only once';
+  -- While the launch is off a gift is safe: nothing is redeemed, unless the caller may use AI anyway.
+  assert public.ai_pricing_redeem(hash, u2)->>'code' = 'pricing_paused', 'paused before launch';
+  assert (select status from public.ai_pricing_gifts where id = gift) = 'issued' and not exists (select 1 from public.entitlements where tenant_id = t2), 'and nothing changed';
+  assert public.ai_pricing_redeem(repeat('00', 32), u2, now(), true)->>'code' = 'gift_not_found', 'a tester gets past the pause';
+  update public.ai_settings set features = features || '{"pricing.launch": "true"}' where id = 1;
+  assert public.ai_pricing_redeem(hash, u2)->>'code' = 'pricing_paused', 'only true itself is on';
+  update public.ai_settings set features = features || '{"pricing.launch": true}' where id = 1;
   -- The recipient already has 10 days of Plus left: the gift adds 30 days to them.
   insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, starts_at, ends_at, source) values (u2, t2, 'product', plus_product, now() - interval '20 days', now() + interval '10 days', 'click');
   reply := public.ai_pricing_redeem(hash, u2);
@@ -127,6 +185,16 @@ begin
   perform public.ai_pricing_gift_set_hash(gift, repeat('12', 32));
   assert public.ai_pricing_redeem(repeat('12', 32), u4, now() + interval '366 days')->>'code' = 'gift_expired', 'an expired gift is refused';
   assert (select status from public.ai_pricing_gifts where id = gift) = 'issued', 'and stays unredeemed';
+  -- Two different gifts for one person add up.
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, status) select u2, t2, gift_product, md5('schood-plan:schood-ai-gift-plus-30')::uuid, 'paid' from generate_series(1, 2);
+  perform public.ai_pricing_sync(u2);
+  perform public.ai_pricing_gift_set_hash(g.id, repeat('3' || g.n::text, 32)) from (select id, row_number() over () as n from public.ai_pricing_gifts where buyer_id = u2) g;
+  -- (A running free trial gives no AI, so the gift replaces it instead of extending it.)
+  insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, is_active, starts_at, ends_at, source)
+    select u4, m.tenant_id, 'product', plus_product, true, now() - interval '1 day', now() + interval '6 days', 'trial' from public.tenant_memberships m where m.user_id = u4 limit 1;
+  perform public.ai_pricing_redeem(repeat('31', 32), u4), public.ai_pricing_redeem(repeat('32', 32), u4);
+  assert (select source = 'gift' and starts_at >= now() from public.entitlements where user_id = u4 and resource_id = plus_product), 'held by the gift, not by the trial';
+  assert (select ends_at from public.entitlements where user_id = u4 and resource_id = plus_product) between now() + interval '59 days 23 hours' and now() + interval '60 days 1 hour', '30 + 30 days';
 
   -- 6. Coach Team: paid, then named and set up once.
   insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values (u4, '00000000-0000-4000-8000-0000000001a4', md5('schood-product:schood-coach-team')::uuid, md5('schood-plan:schood-coach-team-5-30')::uuid, 'paid') returning id into pay;
@@ -134,18 +202,55 @@ begin
   assert reply->>'state' = 'awaiting_setup', 'waits for the buyer to set it up';
   assert public.ai_pricing_team_setup(pay, u3, 'Not mine', array['sales'])->>'code' = 'not_found', 'only the buyer sets it up';
   assert public.ai_pricing_team_setup(pay, u4, 'Sales floor', array[]::text[])->>'code' = 'invalid_packs', 'at least one coach';
+  assert public.ai_pricing_team_setup(pay, u4, 'S', array['sales'])->>'code' = 'invalid_name', 'and a name';
+  assert public.ai_pricing_team_options(u4) = '{}'::jsonb, 'no team to add it to yet';
+  update public.ai_settings set features = features - 'pricing.launch' where id = 1;
+  assert public.ai_pricing_team_setup(pay, u4, 'Sales floor', array['sales', 'speech'])->>'code' = 'pricing_paused', 'no setup while the launch is off';
+  assert (select state from public.ai_pricing_fulfilments where payment_id = pay) = 'awaiting_setup' and not exists (select 1 from public.coach_teams), 'the order waits';
+  update public.ai_settings set features = features || '{"pricing.launch": true}' where id = 1;
   reply := public.ai_pricing_team_setup(pay, u4, 'Sales floor', array['sales', 'speech']);
   team := (reply->'outcome'->>'team_id')::uuid;
   assert (select seats from public.coach_teams where id = team) = 5 and (select source from public.coach_teams where id = team) = 'order', 'a 5-seat team from an order';
   assert (select role from public.coach_team_members where team_id = team and user_id = u4) = 'manager', 'the buyer manages it';
   assert public.ai_pricing_team_setup(pay, u4, 'Again', array['sales'])->>'replayed' = 'true', 'set up once';
   assert (select count(*) from public.coach_teams where manager_id = u4) = 1, 'one team';
-  -- A renewal with 10 seats extends it.
+  -- Adding an order keeps its value in seat-days: 30 days x 5 seats left + 30 days x 10 seats bought.
   insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values (u4, '00000000-0000-4000-8000-0000000001a4', md5('schood-product:schood-coach-team')::uuid, md5('schood-plan:schood-coach-team-10-30')::uuid, 'paid') returning id into pay;
   perform public.ai_pricing_fulfil(pay);
-  reply := public.ai_pricing_team_setup(pay, u4, null, null, team);
-  assert (select seats from public.coach_teams where id = team) = 10, 'more seats';
-  assert (select valid_until from public.coach_teams where id = team) > now() + interval '59 days', 'another 30 days';
+  update public.coach_teams set valid_until = anchor + interval '30 days' where id = team;
+  reply := public.ai_pricing_team_options(u4, anchor)->(pay::text);
+  assert jsonb_array_length(reply) = 2 and reply->0->>'mode' = 'extend' and reply->1->>'mode' = 'add_seats' and reply->0->>'team_id' = team::text and reply->0->>'name' = 'Sales floor', 'both choices for the buyer''s team';
+  assert (reply->0->>'seats')::int = 10 and (reply->0->>'valid_until')::timestamptz = anchor + interval '45 days', 'extend: 10 seats for 450 seat-days';
+  assert (reply->1->>'seats')::int = 15 and (reply->1->>'valid_until')::timestamptz = anchor + interval '30 days', 'add seats: 15 seats for 450 seat-days';
+  assert public.ai_pricing_team_options(u3, anchor) = '{}'::jsonb, 'nobody else sees it';
+  assert public.ai_pricing_team_setup(pay, u4, null, null, gen_random_uuid())->>'code' = 'team_not_found', 'a team that does not exist';
+  assert public.ai_pricing_team_setup(pay, u4, null, null, team, anchor, 'free')->>'code' = 'invalid_mode', 'a mode that does not exist';
+  update public.coach_teams set manager_id = u3 where id = team;
+  assert public.ai_pricing_team_setup(pay, u4, null, null, team)->>'code' = 'team_not_found', 'or that someone else manages';
+  -- A suspended team stays suspended, and the order waits.
+  update public.coach_teams set manager_id = u4, status = 'suspended' where id = team;
+  assert public.ai_pricing_team_options(u4, anchor) = '{}'::jsonb, 'a suspended team is not offered';
+  assert public.ai_pricing_team_setup(pay, u4, null, null, team)->>'code' = 'team_suspended', 'nor extended';
+  assert (select status || seats from public.coach_teams where id = team) = 'suspended5' and (select state from public.ai_pricing_fulfilments where payment_id = pay) = 'awaiting_setup', 'nothing changed';
+  update public.coach_teams set status = 'active' where id = team;
+  update public.ai_settings set features = features - 'pricing.launch' where id = 1;
+  assert public.ai_pricing_team_setup(pay, u4, null, null, team)->>'code' = 'pricing_paused', 'nor while the launch is off';
+  option := public.ai_pricing_team_options(u4, anchor)->(pay::text)->0;
+  reply := public.ai_pricing_team_setup(pay, u4, null, null, team, anchor, 'extend', true);
+  update public.ai_settings set features = features || '{"pricing.launch": true}' where id = 1;
+  assert reply->>'ok' = 'true' and (reply->'outcome'->>'seats')::int = 10 and reply->'outcome'->>'team_seats' = option->>'seats' and reply->'outcome'->'valid_until' = option->'valid_until', 'a tester''s setup gives exactly what was offered';
+  assert (select seats from public.coach_teams where id = team) = 10 and (select valid_until from public.coach_teams where id = team) = anchor + interval '45 days', 'and the team has it';
+  assert public.ai_pricing_team_options(u4, anchor) = '{}'::jsonb, 'nothing left to set up';
+
+  -- A small order cannot renew a large team at its own price, a large one cannot stretch a small team's time.
+  assert (select seats || ' ' || round(extract(epoch from valid_until - anchor) / 86400, 2) from public.ai_pricing_team_terms(20, anchor + interval '30 days', 'active', 5, 30, 'extend', anchor)) = '20 37.50', 'a 5-seat order gives a 20-seat team 7.5 days, not 30';
+  assert (select seats || ' ' || round(extract(epoch from valid_until - anchor) / 86400, 2) from public.ai_pricing_team_terms(5, anchor + interval '180 days', 'active', 20, 30, 'extend', anchor)) = '20 75.00', '180 days of 5 seats are 45 days of 20';
+  assert (select seats || ' ' || round(extract(epoch from valid_until - anchor) / 86400, 2) from public.ai_pricing_team_terms(5, anchor + interval '30 days', 'active', 5, 30, 'extend', anchor)) = '5 60.00', 'the same size: 30 days more';
+  assert (select seats || ' ' || round(extract(epoch from valid_until - anchor) / 86400, 2) from public.ai_pricing_team_terms(5, anchor + interval '30 days', 'active', 5, 30, 'add_seats', anchor)) = '10 30.00', 'or twice the seats until the same day';
+  assert (select seats || ' ' || round(extract(epoch from valid_until - anchor) / 86400, 2) from public.ai_pricing_team_terms(20, anchor - interval '9 days', 'active', 5, 30, 'extend', anchor)) = '20 7.50', 'an expired team has no days left to count, and owes none';
+  assert (select seats || ' ' || round(extract(epoch from valid_until - anchor) / 86400, 2) from public.ai_pricing_team_terms(5, anchor + interval '90 days', 'ended', 5, 30, 'extend', anchor)) = '5 30.00', 'nor has a team support ended';
+  assert not exists (select 1 from public.ai_pricing_team_terms(9990, anchor, 'active', 20, 30, 'add_seats', anchor)), 'no more seats than a team can have';
+  update public.ai_settings set features = features - 'pricing.launch' where id = 1;
 
   -- 7. The scheduled sync picks up what nobody opened.
   insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values (u2, t2, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'paid');
@@ -167,6 +272,26 @@ begin
   assert not exists (select 1 from public.products where metadata->>'service' = 'schood-ai' and status = 'active'), 'and out of the catalogue';
   assert not ((select features from public.ai_settings where id = 1) ? 'pricing.launch'), 'the switch is cleared';
   assert (select is_active from public.plans where id = '00000000-0000-4000-8000-00000000c002'), 'other plans are untouched';
+  -- There is no free AI: the launch leaves no trial on for these products, and every other override alone.
+  assert (select trial_product_overrides->(plus_product::text) from public.platform_settings) = '{"trial_days": 3, "trial_enabled": false}'::jsonb, 'no trial of Plus';
+  assert not exists (select 1 from public.products p, public.platform_settings s where p.metadata->>'service' = 'schood-ai' and s.trial_product_overrides->(p.id::text)->'trial_enabled' is distinct from 'false'::jsonb), 'nor of the rest';
+  assert (select trial_product_overrides->'00000000-0000-4000-8000-00000000c001' from public.platform_settings) = '{"trial_days": 7, "trial_enabled": true}'::jsonb and (select trial_enabled from public.platform_settings), 'other trials are untouched';
+  -- What support withdrew stays withdrawn, across a second ON and an OFF and ON; the rest comes back.
+  perform public.ai_pricing_launch(true);
+  assert (select count(*) from public.plans where metadata->>'service' = 'schood-ai' and is_active) = 24, 'everything is back';
+  update public.plans set is_active = false where id = md5('schood-plan:schood-ai-plus-365')::uuid;
+  update public.products set status = 'draft' where id = md5('schood-product:schood-skill-certificate')::uuid;
+  perform public.ai_pricing_launch(true);
+  assert not (select is_active from public.plans where id = md5('schood-plan:schood-ai-plus-365')::uuid), 'a second ON does not sell a withdrawn plan';
+  perform public.ai_pricing_launch(false);
+  -- Archived while off: turning on must not fail on its plans.
+  update public.products set status = 'archived' where id = md5('schood-product:schood-ai-teacher')::uuid;
+  perform public.ai_pricing_launch(true);
+  assert not (select is_active from public.plans where id = md5('schood-plan:schood-ai-plus-365')::uuid), 'nor do OFF and ON';
+  assert (select status from public.products where id = md5('schood-product:schood-skill-certificate')::uuid) = 'draft' and (select status from public.products where id = md5('schood-product:schood-ai-teacher')::uuid) = 'archived', 'nor a withdrawn product';
+  assert (select count(*) from public.plans where metadata->>'service' = 'schood-ai' and is_active) = 21, 'the other 21 plans are on sale';
+  assert not exists (select 1 from public.plans where metadata ? 'launch_paused') and not exists (select 1 from public.products where metadata ? 'launch_paused'), 'no pause mark is left behind';
+  perform public.ai_pricing_launch(false);
 
   -- 9. Account closure: the buyer is unlinked from their fulfilments and gifts; the rows stay.
   assert 'ai_pricing_erase_account' = any(public.account_erasure_service_hooks()), 'the hook is registered';
@@ -175,9 +300,11 @@ begin
   assert not exists (select 1 from public.ai_pricing_fulfilments where user_id = u1), 'fulfilments unlinked';
   assert not exists (select 1 from public.ai_pricing_gifts where buyer_id = u1), 'gifts unlinked';
   assert (select count(*) from public.ai_pricing_gifts where buyer_id is null) = 3, 'the gifts stay';
+  update public.ai_settings set features = features || '{"pricing.launch": true}' where id = 1;
   assert (select status from public.ai_pricing_gifts where id = gift) = 'issued', 'an unredeemed gift stays redeemable';
   assert (public.ai_pricing_erase_account(u1)->>'fulfilments')::int = 0, 'idempotent';
   -- A closed account cannot redeem.
   assert public.ai_pricing_redeem(repeat('12', 32), u1)->>'code' = 'account_inactive', 'closed accounts cannot redeem';
+  update public.ai_settings set features = features - 'pricing.launch' where id = 1;
 end $$;
 select 'schood ai pricing: ok';

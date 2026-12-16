@@ -16,7 +16,7 @@ import { openMistakes, percentileOf, pollSent, spokenScript } from './flows/quiz
 import { buildScript } from './flows/script.ts';
 import { setReminders } from './flows/onboard.ts';
 import { runtimeOf, type CoachRuntime } from './runtime.ts';
-import type { Enrollment } from './store.ts';
+import { JOIN_REFUSALS, type Enrollment } from './store.ts';
 import { verifyMiniAppData } from './telegram-auth.ts';
 import { localParts, parseDate, validReminder, validTimeZone } from './time.ts';
 import { goalOf, planView, progressView, todayPlan, weekView } from './views.ts';
@@ -564,7 +564,7 @@ export function coachRoutes(): Record<string, RouteHandler> {
           return { team: { id: member.teamId, name: team?.name ?? '', packs: team?.packs ?? [] } };
         } catch (cause) {
           const reason = cause instanceof Error ? cause.message : '';
-          if (['invite_not_found', 'invite_expired', 'team_inactive', 'team_full'].includes(reason)) throw new SchoodAIError(reason, 'That invite cannot be used.', 409);
+          if (JOIN_REFUSALS.includes(reason)) throw new SchoodAIError(reason, reason === 'team_rotation_limit' ? 'Too many different people have joined this team in the last 30 days. Try again later.' : 'That invite cannot be used.', 409);
           throw cause;
         }
       },

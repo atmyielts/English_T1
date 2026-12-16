@@ -13,6 +13,7 @@ import { finishScript, onScriptText, startScript } from './flows/script.ts';
 import { chooseSpeaking, finishMock, finishPractice, onSpeakingAnswer, speakingExams, speakingNext, speakingRerecord, startSpeaking } from './flows/speaking.ts';
 import { chooseWriting, confirmWriting, onWritingPhoto, onWritingText, startWriting, writingLadder, writingRewrite } from './flows/writing.ts';
 import type { CoachRuntime } from './runtime.ts';
+import { JOIN_REFUSALS } from './store.ts';
 
 // The coach conversation: one Telegram event in, messages out. The worker sends
 // events here (coach/update); this routes them by command, button or the flow in
@@ -81,7 +82,7 @@ async function joinTeam(bot: Bot, code: string) {
     bot.text(bot.t('team.joined', { name: team?.name ?? '' }));
     welcome(bot, bot.request?.firstName ?? null);
   } catch (cause) {
-    const reason = cause instanceof Error && /^(invite_not_found|invite_expired|team_inactive|team_full)$/.test(cause.message) ? cause.message : 'error';
+    const reason = cause instanceof Error && JOIN_REFUSALS.includes(cause.message) ? cause.message : 'error';
     bot.text(bot.t('team.failed', { reason: reason.replace(/_/g, ' ') }));
   }
 }

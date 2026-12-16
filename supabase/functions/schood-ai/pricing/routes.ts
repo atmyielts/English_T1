@@ -2,17 +2,21 @@ import { AI_PLANS, COACH_PACK_OF, GIFT_VALID_DAYS, isLaunched, productOfPlan, SI
 import { MONTHLY_CREDITS } from '../../../../packages/ai-core/src/mod.ts';
 import { requireAdult } from '../age.ts';
 import { forgetTeamSeats } from '../coach/access.ts';
-import { optionalUuid, record, text, uuid } from '../input.ts';
+import { creditTermsJson } from '../core/views.ts';
+import { oneOf, optionalUuid, record, uuid } from '../input.ts';
 import { SchoodAIError, type RequestContext, type RouteHandler, type SchoodAIRepository } from '../types.ts';
 import { codeHash, deriveCode, normaliseCode } from './codes.ts';
-import { pricingStore, TEAM_PACKS, type CatalogRow, type FulfilReply, type Fulfilment, type Gift, type PricingStore } from './store.ts';
+import { pricingStore, TEAM_PACKS, type CatalogRow, type FulfilReply, type Fulfilment, type Gift, type PricingStore, type TeamOption } from './store.ts';
 
 // pricing/* routes (docs/product/44_SCHOOD_AI.md, "Plans"; L18 gifts; Coach Team):
 //   catalog      anyone (anonymous): every plan with its price now and whether it is on sale;
 //   me / sync    the signed-in person: fulfils what they paid for (credits, gift codes, sittings,
 //                team orders), then lists their purchases, gifts and teams to set up;
 //   gift-redeem  the signed-in recipient, once per code, before it expires;
-//   team-setup   the buyer of a Coach Team names it and picks its coaches, or extends a team.
+//   team-setup   the buyer of a Coach Team names it and picks its coaches, or adds the order to a
+//                team they manage (pricing/me lists the exact result of each choice).
+// While the launch is off, redeeming and setting up answer 409 pricing_paused and change nothing
+// (the days would run out unused), except for beta testers and Schood admins.
 // Buying itself is the platform's checkout (schood.online/checkout); nothing here takes money.
 
 export const APP_URL = 'https://ai.schood.online';
@@ -88,21 +92,45 @@ async function mine(ctx: RequestContext) {
   for (const reply of synced.filter((entry) => entry.ok && !entry.replayed)) {
     await ctx.audit('pricing.fulfilled', { kind: reply.kind, state: reply.state }, { type: 'payment', id: String(reply.payment_id) });
   }
-  const [plan, purchases, gifts, secret] = await Promise.all([ctx.plan(), store(ctx).fulfilments(userId, 100), store(ctx).gifts(userId, 100), ctx.repo.systemSecret().catch(() => null)]);
+  const teamOptions = async (): Promise<Record<string, TeamOption[]>> => {
+    try {
+      return await store(ctx).teamOptions(userId, ctx.now());
+    } catch (cause) {
+      // The order can still become a new team.
+      console.error(JSON.stringify({ event: 'schood_ai_pricing_team_options_failed', error: String(cause).slice(0, 200) }));
+      return {};
+    }
+  };
+  const [access, plan, purchases, gifts, secret] = await Promise.all([ctx.workspace(), ctx.plan(), store(ctx).fulfilments(userId, 100), store(ctx).gifts(userId, 100), ctx.repo.systemSecret().catch(() => null)]);
+  const toSetUp = purchases.filter((row) => row.kind === 'coach_team' && row.state === 'awaiting_setup');
+  const [balance, options] = await Promise.all([ctx.repo.creditBalance(access.workspace.id, plan.sources), toSetUp.length ? teamOptions() : {} as Record<string, TeamOption[]>]);
   return {
     launched: plan.launched !== false,
     plan: { plans: plan.plans, features: plan.features, beta: plan.beta, grant: plan.grant },
+    ...creditTermsJson(balance, plan),
     // Just fulfilled by this call (the return page shows them).
     arrived: synced.filter((reply) => reply.ok && !reply.replayed).map((reply) => ({ payment_id: reply.payment_id, kind: reply.kind, state: reply.state })),
     purchases: purchases.filter((row) => row.state !== 'refused').map(purchaseView),
     gifts: await Promise.all(gifts.map((gift) => giftView(ctx, gift, secret))),
     gift_codes_available: !!secret,
-    teams_to_set_up: purchases.filter((row) => row.kind === 'coach_team' && row.state === 'awaiting_setup').map(purchaseView),
+    teams_to_set_up: toSetUp.map((row) => ({ ...purchaseView(row), options: options[row.paymentId] ?? [] })),
   };
 }
 
+// --- The pause ---------------------------------------------------------------------------
+/** Throws while the launch is off, except for beta testers and admins; says whether this person is one (SQL checks the switch again). */
+async function allowPaused(ctx: RequestContext, message: string): Promise<boolean> {
+  const plan = await ctx.plan();
+  // In a centre's workspace `beta` is about its owner, not about this person.
+  const exempt = (plan.beta && plan.workspaceKind === 'personal') || await ctx.isSchoodAdmin();
+  if (plan.launched === false && !exempt) throw new SchoodAIError('pricing_paused', message, 409);
+  return exempt;
+}
+
 // --- Gifts ---------------------------------------------------------------------------
+const GIFT_PAUSED = 'Schood AI plans are paused now. Your gift is safe: redeem it later.';
 const REDEEM_REFUSALS: Record<string, [number, string]> = {
+  pricing_paused: [409, GIFT_PAUSED],
   gift_not_found: [404, 'This gift code is not valid.'],
   gift_used: [409, 'This gift has already been redeemed.'],
   gift_revoked: [410, 'This gift was withdrawn.'],
@@ -112,13 +140,14 @@ const REDEEM_REFUSALS: Record<string, [number, string]> = {
 };
 async function redeem(ctx: RequestContext) {
   const userId = ctx.user.id;
+  const exempt = await allowPaused(ctx, GIFT_PAUSED);
   // Codes are 80 bits, so guessing is hopeless; this keeps it so.
   const rate = await ctx.repo.takeRate(`pricing.redeem:${userId}`, 10, 3600);
   if (!rate.ok) throw new SchoodAIError('rate_limited', 'Too many tries. Try again later.', 429, { retry_after: rate.retryAt });
   const body = record(await ctx.body());
   const code = normaliseCode(body.code);
   if (!code) throw new SchoodAIError('gift_not_found', REDEEM_REFUSALS.gift_not_found[1], 404);
-  const reply = await store(ctx).redeem(await codeHash(code), userId, ctx.now());
+  const reply = await store(ctx).redeem(await codeHash(code), userId, ctx.now(), exempt);
   if (!reply.ok) {
     const [status, message] = REDEEM_REFUSALS[reply.code] ?? [400, 'This gift cannot be redeemed.'];
     throw new SchoodAIError(reply.code, message, status, reply.expired_at ? { expired_at: reply.expired_at } : {});
@@ -132,23 +161,36 @@ async function redeem(ctx: RequestContext) {
 }
 
 // --- Coach Team ------------------------------------------------------------------------
+const TEAM_PAUSED = 'Schood AI plans are paused now. Your team order is safe: set it up later.';
+const TEAM_REFUSALS: Record<string, [number, string, Record<string, unknown>?]> = {
+  pricing_paused: [409, TEAM_PAUSED],
+  not_found: [404, 'This team order cannot be found.'],
+  team_not_found: [404, 'You do not manage this team.'],
+  team_suspended: [409, 'This team is suspended. Contact Schood support; your order is safe.'],
+  invalid_packs: [400, 'Choose between one and six coaches.', { field: 'packs' }],
+  invalid_name: [400, 'The team name must have 2 to 80 characters.', { field: 'name' }],
+};
+const teamRefusal = (code: string) => {
+  const [status, message, extra] = TEAM_REFUSALS[code] ?? [400, 'This team order cannot be set up this way.', { field: 'mode' }];
+  return new SchoodAIError(code in TEAM_REFUSALS ? code : 'invalid_request', message, status, extra ?? {});
+};
 async function teamSetup(ctx: RequestContext) {
+  const exempt = await allowPaused(ctx, TEAM_PAUSED);
   const body = record(await ctx.body());
   const paymentId = uuid(body.payment_id, 'payment_id');
   const teamId = optionalUuid(body.team_id, 'team_id');
+  const mode = body.mode === undefined || body.mode === null ? 'extend' : oneOf(body.mode, 'mode', ['extend', 'add_seats'] as const);
   let name: string | null = null, packs: string[] | null = null;
   if (!teamId) {
-    name = text(body.name, 'name', { min: 2, max: 80 });
+    name = typeof body.name === 'string' ? body.name.trim() : '';
+    if (name.length < 2 || name.length > 80) throw teamRefusal('invalid_name');
     packs = Array.isArray(body.packs) ? [...new Set(body.packs.map(String))] : [];
-    if (!packs.length || packs.length > 6 || packs.some((pack) => !TEAM_PACKS.includes(pack))) throw new SchoodAIError('invalid_request', 'packs must name coaches.', 400, { field: 'packs' });
+    if (!packs.length || packs.length > 6 || packs.some((pack) => !TEAM_PACKS.includes(pack))) throw teamRefusal('invalid_packs');
   }
-  const reply = await store(ctx).teamSetup({ paymentId, userId: ctx.user.id, name, packs, teamId, now: ctx.now() });
-  if (!reply.ok) {
-    const status = reply.code === 'invalid_packs' || reply.code === 'invalid_name' ? 400 : 404;
-    throw new SchoodAIError(reply.code === 'invalid_packs' || reply.code === 'invalid_name' ? 'invalid_request' : reply.code, 'This team order cannot be set up.', status);
-  }
+  const reply = await store(ctx).teamSetup({ paymentId, userId: ctx.user.id, name, packs, teamId, mode, now: ctx.now(), allowPaused: exempt });
+  if (!reply.ok) throw teamRefusal(reply.code);
   forgetTeamSeats(ctx.user.id);
-  if (!reply.replayed) await ctx.audit('pricing.team_setup', { extended: !!teamId }, { type: 'coach_team', id: String(reply.outcome.team_id ?? '') });
+  if (!reply.replayed) await ctx.audit('pricing.team_setup', { extended: !!teamId, ...(teamId ? { mode } : {}) }, { type: 'coach_team', id: String(reply.outcome.team_id ?? '') });
   return { team: reply.outcome, replayed: reply.replayed };
 }
 

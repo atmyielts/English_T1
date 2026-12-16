@@ -99,7 +99,6 @@ export const ru: Record<CentreKey, string> = {
   'centre.overview.lead': 'Главное о вашем центре.',
   'centre.overview.beta': 'Бета-доступ',
   'centre.overview.pool': 'Общие кредиты',
-  'centre.overview.renews': 'Обновятся {date}',
   'centre.overview.grant': '{count|one:# кредит|few:# кредита|many:# кредитов|other:# кредита} в месяц',
   'centre.overview.teachers': 'Места преподавателей',
   'centre.overview.students': 'Места учеников',

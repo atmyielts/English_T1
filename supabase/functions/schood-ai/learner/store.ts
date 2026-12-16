@@ -36,7 +36,7 @@ export interface FamilyLink {
   acceptedAt: string | null;
   endedAt: string | null;
 }
-export type FamilyAcceptFailure = 'not_found' | 'expired' | 'own_invite' | 'already_linked' | 'limit';
+export type FamilyAcceptFailure = 'not_found' | 'expired' | 'own_invite' | 'already_linked' | 'limit' | 'rotation_limit';
 
 export interface ActivityInput {
   userId: string;
@@ -110,6 +110,7 @@ export interface LearnerStore {
   saveConsent(row: ConsentRow): Promise<ConsentRow>;
 
   familyInvite(input: { workspaceId: string; parentId: string; label: string; hash: string; hint: string; expiresAt: string; consentVersion: string; now: string; limit: number }): Promise<{ ok: true; id: string } | { ok: false; code: 'limit' }>;
+  /** At most `limit` children at once, and twice as many different ones in any 30 days (rotation_limit). */
   familyAccept(hash: string, childId: string, now: string, limit: number): Promise<{ ok: true; id: string; workspaceId: string; parentId: string } | { ok: false; code: FamilyAcceptFailure }>;
   familyLinks(filter: { workspaceId?: string; parentId?: string; childId?: string; statuses?: FamilyStatus[] }): Promise<FamilyLink[]>;
   familyLink(id: string): Promise<FamilyLink | null>;
@@ -212,6 +213,10 @@ export function createMemoryLearnerStore(seed: MemoryLearnerSeed = {}, now: () =
       const siblings = [...links.values()].filter((entry) => entry.workspaceId === link.workspaceId && entry.parentId === link.parentId && entry.status === 'active');
       if (siblings.some((entry) => entry.childId === childId)) { Object.assign(link, { status: 'expired', hash: null }); return Promise.resolve({ ok: false as const, code: 'already_linked' as const }); }
       if (siblings.length >= limit) return Promise.resolve({ ok: false as const, code: 'limit' as const });
+      const recent = new Date(Date.parse(now) - 30 * 86_400_000).toISOString();
+      const people = new Set([...links.values()].filter((entry) => entry.workspaceId === link.workspaceId && entry.parentId === link.parentId && entry.childId
+        && (entry.status === 'active' || (entry.status === 'unlinked' && entry.endedAt! > recent))).map((entry) => entry.childId));
+      if (!people.has(childId) && people.size >= limit * 2) return Promise.resolve({ ok: false as const, code: 'rotation_limit' as const });
       Object.assign(link, { status: 'active', childId, acceptedAt: now, hash: null, inviteHint: null });
       return Promise.resolve({ ok: true as const, id: link.id, workspaceId: link.workspaceId, parentId: link.parentId });
     },
@@ -411,7 +416,7 @@ export function createPostgresLearnerStore(client: ServiceDb): LearnerStore {
       const out = obj(check(await db.rpc('ai_learner_family_accept', { p_hash: hash, p_child: childId, p_now: now, p_limit: limit })));
       if (out.ok === true) return { ok: true, id: String(out.id), workspaceId: String(out.workspace_id), parentId: String(out.parent_id) };
       const code = String(out.code);
-      return { ok: false, code: (['expired', 'own_invite', 'already_linked', 'limit'].includes(code) ? code : 'not_found') as 'not_found' };
+      return { ok: false, code: (['expired', 'own_invite', 'already_linked', 'limit', 'rotation_limit'].includes(code) ? code : 'not_found') as 'not_found' };
     },
     async familyLinks(filter) {
       let query = db.from('ai_learner_family_links').select(LINK_COLUMNS).order('created_at', { ascending: true }).limit(50);

@@ -93,7 +93,7 @@ export async function overview(ctx: RequestContext) {
     deps.store.table('snapshots').list({ workspace_id: ws.id }, { order: 'captured_at', desc: true, limit: 1 }), ctx.actions.list({ statuses: ['pending'] }),
     deps.store.table('results').list({ workspace_id: ws.id, verified: true }, { limit: 1 }),
   ]);
-  const balance = await ctx.repo.creditBalance(ws.id, plan.grant, plan.anchor);
+  const balance = await ctx.repo.creditBalance(ws.id, plan.sources);
   const latest: SnapshotRow | undefined = snapshot[0];
   const stale = !latest || ctx.now().getTime() - Date.parse(latest.captured_at) > SNAPSHOT_MAX_AGE_MS;
   if (stale && ws.academyTenantId && ctx.user.token && isManager(access.role)) ctx.after(() => captureSnapshot(ctx, centre));

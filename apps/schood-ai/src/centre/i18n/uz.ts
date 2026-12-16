@@ -103,7 +103,6 @@ export const uz: Record<CentreKey, string> = {
   'centre.overview.lead': 'Markazingiz haqida qisqacha.',
   'centre.overview.beta': 'Beta rejimi',
   'centre.overview.pool': 'Umumiy kreditlar',
-  'centre.overview.renews': '{date} kuni yangilanadi',
   'centre.overview.grant': 'Oyiga {count|one:# kredit|other:# kredit}',
   'centre.overview.teachers': 'O‘qituvchi o‘rinlari',
   'centre.overview.students': 'O‘quvchi o‘rinlari',

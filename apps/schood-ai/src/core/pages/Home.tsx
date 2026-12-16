@@ -3,9 +3,9 @@ import { ArrowRight, CircleCheck, MessageSquareText, Sparkles, UserRound } from 
 import { api } from '../api.ts';
 import type { HomeCard } from '../areas.ts';
 import { HomeCardView } from '../lazy.tsx';
-import { useI18n, useT } from '../i18n/index.ts';
+import { useT } from '../i18n/index.ts';
 import { navigate } from '../router.tsx';
-import { CreditBalance, Paywall } from '../states.tsx';
+import { CreditBalance, CreditTerms, Paywall } from '../states.tsx';
 import type { ActionView, ContextBlockView, Me } from '../types.ts';
 import { Badge, BrandMark, Button, Card, Eyebrow, SparkMark } from '../ui.tsx';
 import { useWorkspace } from '../workspace.tsx';
@@ -20,7 +20,7 @@ export const takePendingPrompt = () => { const value = pendingPrompt; pendingPro
 export function askAssistant(prompt = '') { pendingPrompt = prompt; navigate('/assistant'); }
 
 function PlanSummary({ me }: { me: Me }) {
-  const t = useT(), { date } = useI18n();
+  const t = useT();
   const none = !me.plan.plans.length && !me.plan.beta && !me.plan.features.length;
   if (none) return <div className="md:col-span-2"><Paywall plans={[]}/></div>;
   return <Card className="flex flex-col gap-2">
@@ -29,7 +29,7 @@ function PlanSummary({ me }: { me: Me }) {
       {me.plan.beta && <Badge tone="sky">{t('home.plan.beta')}</Badge>}
       {me.plan.plans.map((plan) => <Badge key={plan} tone="lime">{t(`plans.${plan}.name`)}</Badge>)}
     </div>
-    {me.credits.cycle_ends_at && <p className="m-0 text-sm text-gray-700">{t('home.credits.renews', { date: date(me.credits.cycle_ends_at, { dateStyle: 'long' }) })}</p>}
+    <CreditTerms view={me} cycle={me.credits.cycle_ends_at}/>
     {me.credits.budget && <p className="m-0 text-sm text-gray-700">{t('home.credits.budget', { left: me.credits.budget.left, limit: me.credits.budget.limit })}</p>}
   </Card>;
 }

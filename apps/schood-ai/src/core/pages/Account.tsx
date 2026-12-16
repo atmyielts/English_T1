@@ -5,8 +5,8 @@ import { ApproveRunCard } from '../cards.tsx';
 import { NotificationsCard } from './NotificationsCard.tsx';
 import { useI18n, useT } from '../i18n/index.ts';
 import { Link, navigate } from '../router.tsx';
-import { ApiErrorState, EmptyState, LoadingState } from '../states.tsx';
-import type { ActionView, BalanceView, BudgetView, LedgerView, ThreadView } from '../types.ts';
+import { ApiErrorState, CreditTerms, EmptyState, LoadingState } from '../states.tsx';
+import type { ActionView, BalanceView, BudgetView, CreditTermsView, LedgerView, ThreadView } from '../types.ts';
 import { Button, Card, Dialog, Field, PageHeader, TextInput } from '../ui.tsx';
 import { useWorkspace } from '../workspace.tsx';
 
@@ -51,14 +51,14 @@ export function HistoryPage() {
 
 export function CreditsPage() {
   const t = useT(), workspace = useWorkspace(), { date, number } = useI18n();
-  const { data, error, loading, reload } = useLoad(() => api<{ balance: BalanceView; budget: BudgetView | null; grant: number; ledger: LedgerView[] }>('core/credits', { workspaceId: workspace.workspaceId }), [workspace.workspaceId]);
+  const { data, error, loading, reload } = useLoad(() => api<{ balance: BalanceView; budget: BudgetView | null; grant: number; ledger: LedgerView[] } & CreditTermsView>('core/credits', { workspaceId: workspace.workspaceId }), [workspace.workspaceId]);
   return <>
     <PageHeader title={t('credits.title')} lead={t('credits.lead')}/>
     {loading ? <LoadingState/> : error || !data ? <ApiErrorState error={error} onRetry={reload}/> : <>
       <div className="grid gap-4 md:grid-cols-3">
         <Card><p className="m-0 text-xs font-semibold uppercase tracking-wider text-gray-600">{t('credits.total')}</p><p className="m-0 mt-1 font-display text-3xl font-bold">{number(data.balance.total)}</p></Card>
         <Card><p className="m-0 text-xs font-semibold uppercase tracking-wider text-gray-600">{t('credits.plan')}</p><p className="m-0 mt-1 font-display text-3xl font-bold">{number(data.balance.plan)}</p>
-          <p className="m-0 mt-2 text-xs text-gray-600">{data.balance.cycle_ends_at ? t('credits.renews', { date: date(data.balance.cycle_ends_at, { dateStyle: 'long' }) }) : t('credits.noPlan')}</p></Card>
+          <div className="mt-2 flex flex-col gap-1 text-xs text-gray-600">{data.balance.cycle_ends_at ? <><CreditTerms view={data} cycle={data.balance.cycle_ends_at} className=""/><p className="m-0">{t('credits.unused')}</p></> : <p className="m-0">{t('credits.noPlan')}</p>}</div></Card>
         <Card><p className="m-0 text-xs font-semibold uppercase tracking-wider text-gray-600">{t('credits.pack')}</p><p className="m-0 mt-1 font-display text-3xl font-bold">{number(data.balance.pack)}</p></Card>
       </div>
       {data.budget && <Card className="mt-4"><p className="m-0 text-sm font-semibold text-gray-900">{t('credits.budget')}</p><p className="m-0 mt-1 text-sm text-gray-700">{t('home.credits.budget', { left: data.budget.left, limit: data.budget.limit })}</p></Card>}

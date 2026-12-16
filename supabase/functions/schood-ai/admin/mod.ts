@@ -2,8 +2,9 @@ import {
   CAPABILITIES, cleanSwitches, isCapability, modelProblems, providerProblems, routeProblems,
   type AdapterKind, type Capability, type RegistryModel, type RegistryProvider, type RegistryRoute,
 } from '../../../../packages/ai-core/src/mod.ts';
+import { isLaunched, LAUNCH_SWITCH } from '../../../../packages/ai-core/src/catalog.ts';
 import { bool, integer, isUuid, jsonObject, oneOf, optionalText, record, stringList, text, uuid } from '../input.ts';
-import { SchoodAIError, type FeatureModule, type RequestContext, type UsageRow, type Workspace } from '../types.ts';
+import { SchoodAIError, type FeatureModule, type RequestContext, type ServiceSettings, type UsageRow, type Workspace } from '../types.ts';
 
 // Schood admin routes for the model registry, the test console, usage and cost,
 // service switches and caps, the report queue and credit grants. Every route needs
@@ -103,6 +104,15 @@ export function summarise(rows: UsageRow[], by: (row: UsageRow) => string | null
   })).sort((a, b) => b.calls - a.calls);
 }
 
+/**
+ * `launched` and `read_only_features`: the launch switch is shown but never saved here; only the
+ * database owner changes it (ai_pricing_launch, with the products on sale).
+ */
+const settingsJson = (settings: ServiceSettings) => ({
+  settings: { ai_enabled: settings.aiEnabled, features: settings.features, global_daily_calls: settings.globalDailyCalls, user_daily_calls: settings.userDailyCalls, workspace_daily_calls: settings.workspaceDailyCalls, global_daily_usd: settings.globalDailyUsd },
+  launched: isLaunched(settings.features), read_only_features: [LAUNCH_SWITCH],
+});
+
 export const adminModule: FeatureModule = {
   area: 'admin',
   routes: {
@@ -110,7 +120,7 @@ export const adminModule: FeatureModule = {
       adminPermission: SETTINGS,
       async GET(ctx) {
         const settings = await ctx.repo.settings();
-        return { settings: { ai_enabled: settings.aiEnabled, features: settings.features, global_daily_calls: settings.globalDailyCalls, user_daily_calls: settings.userDailyCalls, workspace_daily_calls: settings.workspaceDailyCalls, global_daily_usd: settings.globalDailyUsd } };
+        return settingsJson(settings);
       },
       async PATCH(ctx) {
         const body = record(await ctx.body());
@@ -122,9 +132,9 @@ export const adminModule: FeatureModule = {
           ...(body.workspace_daily_calls !== undefined ? { workspaceDailyCalls: integer(body.workspace_daily_calls, 'workspace_daily_calls', 0, 10_000_000) } : {}),
           ...(body.global_daily_usd !== undefined ? { globalDailyUsd: body.global_daily_usd === null ? null : (typeof body.global_daily_usd === 'number' && body.global_daily_usd >= 0 && body.global_daily_usd <= 100_000 ? body.global_daily_usd : (() => { throw invalid(['global_daily_usd']); })()) } : {}),
         };
-        const settings = await ctx.repo.updateSettings(patch, ctx.user.id);
+        const settings = await ctx.repo.saveSettings(patch, ctx.user.id);
         await ctx.audit('admin.settings', { fields: Object.keys(patch) });
-        return { settings: { ai_enabled: settings.aiEnabled, features: settings.features, global_daily_calls: settings.globalDailyCalls, user_daily_calls: settings.userDailyCalls, workspace_daily_calls: settings.workspaceDailyCalls, global_daily_usd: settings.globalDailyUsd } };
+        return settingsJson(settings);
       },
     },
     providers: {

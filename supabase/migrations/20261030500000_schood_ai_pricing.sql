@@ -9,7 +9,7 @@
 --    Ids are deterministic, like the exam bundles: products md5('schood-product:<slug>')::uuid,
 --    plans md5('schood-plan:<slug>')::uuid (packages/ai-core/src/catalog.ts holds the same ids).
 --    Re-running never reopens, re-prices or re-closes a row: status, is_active and amount
---    are only written on the first insert.
+--    are only written on the first insert, and the launch marks (section 5) are kept.
 -- 2. Bundles: Plus and Plus Family include the six coach passes (bundle_product_ids on the
 --    bundle, included_in_bundles on each pass, included_product_ids on the bundle plans,
 --    so payment fulfilment grants the passes with the plan, as for the exam bundles).
@@ -17,8 +17,9 @@
 --    payments → entitlements path is not changed): credit packs (pack credits through
 --    ai_credit_grant), gift codes (L18), certificate sittings (E12) and Coach Team seats.
 --    Each paid payment is fulfilled exactly once (ai_pricing_fulfilments.payment_id is the
---    primary key, claimed in the same transaction as the effect).
--- 4. Gift redemption: once, under a row lock, with an expiry.
+--    primary key, claimed in the same transaction as the effect). These plans cannot be
+--    bought as seat packs or issued as vouchers, which would deliver nothing (section 3c).
+-- 4. Gift redemption: once, under a row lock, with an expiry; not while the launch is off.
 -- 5. The launch switch (ai_settings.features['pricing.launch']) and ai_pricing_launch().
 -- 6. Account closure: the buyer and the recipient are unlinked from these financial rows.
 -- Codex's pending #220 payment migrations (20261010162000-174000) are not touched.
@@ -47,7 +48,7 @@ with seed(slug, name, type, description, metadata) as (values
    'Materials Studio with checked answer keys, marking, feedback, lesson planning, the library, Live Quiz and speaking marking for independent teachers.',
    jsonb_build_object('sort_order', 47, 'hidden', true, 'ai_plan', 'teacher', 'sale_kind', 'plan', 'grant', 'checkout')),
   ('schood-ai-teacher-pro', 'Schood AI Teacher Pro', 'tool',
-   'Everything in Teacher plus the Telegram channel autopilot, selling in the materials marketplace and the tutor brand kit.',
+   'Everything in Teacher plus the Telegram channel autopilot, the tutor brand kit and free listings in the materials marketplace.',
    jsonb_build_object('sort_order', 48, 'hidden', true, 'ai_plan', 'teacher_pro', 'sale_kind', 'plan', 'grant', 'checkout')),
   ('schood-ai-centre', 'Schood AI Centre', 'tool',
    'A centre workspace: 5 teacher seats, the Student Assistant for up to 100 students and 10,000 pooled credits a month. Granted by Schood support.',
@@ -112,7 +113,7 @@ seed(slug, product, name, amount, days, metadata) as (values
    jsonb_build_object('display_order', 1, 'tagline', 'For independent teachers', 'description', '3,000 credits a month: Materials Studio with checked keys, marking, feedback, planning, the library and Live Quiz.',
      'features', jsonb_build_array('3,000 credits a month', 'Materials Studio with checked keys', 'Marking, feedback and planning'), 'ai', jsonb_build_object('plan', 'teacher', 'monthly_credits', 3000))),
   ('schood-ai-teacher-pro-30', 'schood-ai-teacher-pro', 'Schood AI Teacher Pro', 199000, 30,
-   jsonb_build_object('display_order', 1, 'tagline', 'For teachers who publish and sell', 'description', '8,000 credits a month: everything in Teacher, the Telegram channel autopilot, marketplace selling and the tutor brand kit.',
+   jsonb_build_object('display_order', 1, 'tagline', 'For teachers who publish', 'description', '8,000 credits a month: everything in Teacher, the Telegram channel autopilot, the tutor brand kit and free listings in the materials marketplace.',
      'features', jsonb_build_array('8,000 credits a month', 'Everything in Teacher', 'Channel autopilot and brand kit'), 'ai', jsonb_build_object('plan', 'teacher_pro', 'monthly_credits', 8000))),
   ('schood-ai-centre-30', 'schood-ai-centre', 'Schood AI Centre', 490000, 30,
    jsonb_build_object('display_order', 1, 'grant', 'manual', 'tagline', 'Granted by Schood support', 'description', '5 teacher seats, the Student Assistant for up to 100 students and 10,000 pooled credits a month.',
@@ -226,6 +227,18 @@ alter table public.ai_pricing_gifts enable row level security;
 revoke all on public.ai_pricing_fulfilments, public.ai_pricing_gifts from public, anon, authenticated, service_role;
 grant select on public.ai_pricing_fulfilments, public.ai_pricing_gifts to service_role;
 
+-- How checkout marked what was bought (the payments column, else its metadata): 'plan' when unmarked.
+create or replace function public.ai_pricing_purchase_type(p_column text, p_metadata jsonb) returns text
+language sql immutable set search_path = pg_catalog, public as $$
+  select coalesce(nullif(lower(btrim(p_column)), ''), nullif(lower(btrim(p_metadata->>'purchase_type')), ''), 'plan')
+$$;
+
+-- Whether the launch switch is on (section 5; the same exact key the function reads).
+create or replace function public.ai_pricing_launched() returns boolean
+language sql stable security definer set search_path = pg_catalog, public as $$
+  select coalesce((select features->'pricing.launch' = 'true'::jsonb from public.ai_settings where id = 1), false)
+$$;
+
 -- --- 3a. Fulfilment: exactly once per paid payment -----------------------------------------
 -- Claims the payment in ai_pricing_fulfilments and applies its effect in the same
 -- transaction: a concurrent call waits on the claim, then returns the first outcome.
@@ -241,8 +254,10 @@ declare
   gift_id uuid;
   result jsonb := '{}'::jsonb;
   claimed integer;
+  refusal text;
 begin
-  select id, user_id, plan_id, product_id, status, created_at into p from public.payments where id = p_payment;
+  select id, user_id, plan_id, product_id, status, created_at, public.ai_pricing_purchase_type(purchase_type, metadata) as purchase_type
+    into p from public.payments where id = p_payment;
   if not found then return jsonb_build_object('ok', false, 'code', 'not_found'); end if;
   if p.status not in ('paid', 'success', 'completed') then return jsonb_build_object('ok', false, 'code', 'not_paid'); end if;
   t := public.ai_pricing_terms(p.plan_id);
@@ -257,11 +272,16 @@ begin
     return jsonb_build_object('ok', f.state <> 'refused', 'replayed', true, 'payment_id', p.id, 'kind', f.kind, 'state', f.state, 'outcome', f.outcome);
   end if;
 
-  -- A paid row whose product is not its plan's, or without a buyer, is left for support.
-  if p.user_id is null or p.product_id is distinct from (t->>'product')::uuid then
-    update public.ai_pricing_fulfilments set state = 'refused', outcome = jsonb_build_object('code', case when p.user_id is null then 'no_buyer' else 'product_mismatch' end)
+  -- A paid row without a buyer, whose product is not its plan's, or that bought several of the
+  -- plan (a seat pack: one delivery would short-change the buyer) is left for support.
+  refusal := case
+    when p.user_id is null then 'no_buyer'
+    when p.product_id is distinct from (t->>'product')::uuid then 'product_mismatch'
+    when p.purchase_type not in ('plan', 'subscription') then 'not_a_plan_purchase' end;
+  if refusal is not null then
+    update public.ai_pricing_fulfilments set state = 'refused', outcome = jsonb_build_object('code', refusal, 'purchase_type', left(p.purchase_type, 60))
       where payment_id = p.id;
-    return jsonb_build_object('ok', false, 'code', case when p.user_id is null then 'no_buyer' else 'product_mismatch' end, 'payment_id', p.id);
+    return jsonb_build_object('ok', false, 'code', refusal, 'payment_id', p.id);
   end if;
 
   if t->>'kind' = 'credits' then
@@ -357,7 +377,9 @@ end $$;
 -- first applies. Plus becomes (or extends) the recipient's entitlement to the Plus product
 -- and its six coach passes, the same rows a purchase writes; credits are pack credits in the
 -- recipient's personal workspace. Never raises for a refusal.
-create or replace function public.ai_pricing_redeem(p_hash text, p_user uuid, p_now timestamptz default now())
+-- While the launch is off a gift would run out unused, so nothing is redeemed (`pricing_paused`)
+-- unless the function says this person can use AI anyway (p_allow_paused: beta testers, admins).
+create or replace function public.ai_pricing_redeem(p_hash text, p_user uuid, p_now timestamptz default now(), p_allow_paused boolean default false)
 returns jsonb
 language plpgsql security definer set search_path = public, pg_temp as $$
 declare
@@ -373,6 +395,7 @@ declare
   latest timestamptz;
   result jsonb;
 begin
+  if not coalesce(p_allow_paused, false) and not public.ai_pricing_launched() then return jsonb_build_object('ok', false, 'code', 'pricing_paused'); end if;
   if p_hash is null or p_hash !~ '^[0-9a-f]{64}$' then return jsonb_build_object('ok', false, 'code', 'gift_not_found'); end if;
   select * into g from public.ai_pricing_gifts where code_hash = p_hash for update;
   if not found then return jsonb_build_object('ok', false, 'code', 'gift_not_found'); end if;
@@ -391,11 +414,15 @@ begin
   else
     select m.tenant_id into tenant from public.tenant_memberships m where m.user_id = p_user and m.status = 'active' order by m.created_at limit 1;
     if tenant is null then return jsonb_build_object('ok', false, 'code', 'no_account_tenant'); end if;
+    -- The tenant is the lock for entitlements that do not exist yet (as in payment fulfilment):
+    -- two gifts redeemed at once by a new recipient add up instead of overwriting each other.
+    perform 1 from public.tenants where id = tenant for update;
     plan_for_days := case g.grant_days when 30 then md5('schood-plan:schood-ai-plus-30')::uuid when 90 then md5('schood-plan:schood-ai-plus-90')::uuid else md5('schood-plan:schood-ai-plus-365')::uuid end;
     for product in select unnest(array[md5('schood-product:schood-ai-plus')::uuid,
         md5('schood-product:schood-coach-ielts-pass')::uuid, md5('schood-product:schood-coach-speaking-pass')::uuid, md5('schood-product:schood-coach-maths-pass')::uuid,
         md5('schood-product:schood-coach-sales-pass')::uuid, md5('schood-product:schood-coach-career-pass')::uuid, md5('schood-product:schood-coach-speech-pass')::uuid]) loop
-      select e.ends_at, e.is_active into previous_end, previous_active from public.entitlements e
+      -- A free trial is not a Schood AI plan (the function ignores it), so a gift never extends one.
+      select e.ends_at, e.is_active and e.source is distinct from 'trial' into previous_end, previous_active from public.entitlements e
         where e.tenant_id = tenant and e.resource_type = 'product' and e.resource_id = product for update;
       previous_found := found;
       -- The same extension rule as payment fulfilment: from the later of now and a running end.
@@ -405,9 +432,9 @@ begin
         values (p_user, tenant, 'product', product, true, p_now, expires, 'gift', jsonb_build_object('plan_id', plan_for_days, 'gift_id', g.id))
         on conflict (tenant_id, resource_type, resource_id) do update
         set is_active = true, ends_at = excluded.ends_at,
-            starts_at = case when public.entitlements.is_active and (public.entitlements.ends_at is null or public.entitlements.ends_at > p_now) then public.entitlements.starts_at else excluded.starts_at end,
-            source = case when public.entitlements.is_active and (public.entitlements.ends_at is null or public.entitlements.ends_at > p_now) then public.entitlements.source else excluded.source end,
-            value = case when public.entitlements.is_active and (public.entitlements.ends_at is null or public.entitlements.ends_at > p_now) then public.entitlements.value else excluded.value end;
+            starts_at = case when public.entitlements.is_active and public.entitlements.source is distinct from 'trial' and (public.entitlements.ends_at is null or public.entitlements.ends_at > p_now) then public.entitlements.starts_at else excluded.starts_at end,
+            source = case when public.entitlements.is_active and public.entitlements.source is distinct from 'trial' and (public.entitlements.ends_at is null or public.entitlements.ends_at > p_now) then public.entitlements.source else excluded.source end,
+            value = case when public.entitlements.is_active and public.entitlements.source is distinct from 'trial' and (public.entitlements.ends_at is null or public.entitlements.ends_at > p_now) then public.entitlements.value else excluded.value end;
       if product = md5('schood-product:schood-ai-plus')::uuid then latest := expires; end if;
     end loop;
     result := jsonb_build_object('kind', 'plus', 'days', g.grant_days, 'ends_at', latest);
@@ -417,19 +444,59 @@ begin
 end $$;
 
 -- --- 3b. Coach Team: the buyer names the team and picks the coaches after paying --------
--- (or extends a team they manage). Locks the fulfilment, so it is applied once.
-create or replace function public.ai_pricing_team_setup(p_payment uuid, p_user uuid, p_name text, p_packs text[], p_team uuid default null, p_now timestamptz default now())
+-- (or adds the order to a team they manage). Value is kept in seat-days: what is left of the
+-- team (days x seats) plus what was bought (days x seats), spread over the new number of seats.
+-- 'extend' keeps the larger of the two sizes, 'add_seats' adds them up. One function computes
+-- the result for the preview and for the setup, so they cannot differ. A team that support
+-- ended has no time left. No row when the size is outside coach_teams' limit.
+create or replace function public.ai_pricing_team_terms(p_seats integer, p_valid_until timestamptz, p_status text, p_order_seats integer, p_order_days integer, p_mode text, p_now timestamptz)
+returns table (seats integer, valid_until timestamptz)
+language sql stable set search_path = pg_catalog, public as $$
+  select size.seats, p_now + make_interval(secs => ((
+      case when p_status = 'ended' then 0 else greatest(0, extract(epoch from p_valid_until - p_now)) end * p_seats
+      + p_order_days::numeric * 86400 * p_order_seats) / size.seats)::double precision)
+  from (select case p_mode when 'extend' then greatest(p_seats, p_order_seats) when 'add_seats' then p_seats + p_order_seats end as seats) size
+  where size.seats between 5 and 10000
+$$;
+
+-- The exact result of each choice, per team order waiting for its buyer:
+-- { payment id: [{ team_id, name, mode, seats, valid_until }] }, for teams they manage that are not suspended.
+create or replace function public.ai_pricing_team_options(p_user uuid, p_now timestamptz default now())
+returns jsonb
+language plpgsql stable security definer set search_path = public, pg_temp as $$
+begin
+  -- coach_teams comes from a later migration (20261030600000).
+  if to_regclass('public.coach_teams') is null then return '{}'::jsonb; end if;
+  return coalesce((
+    select jsonb_object_agg(orders.payment_id, orders.options) from (
+      select f.payment_id, jsonb_agg(jsonb_build_object('team_id', t.id, 'name', t.name, 'mode', m.mode, 'seats', r.seats, 'valid_until', r.valid_until)
+          order by t.created_at, t.id, m.position) as options
+      from public.ai_pricing_fulfilments f
+      join public.coach_teams t on t.manager_id = p_user and t.status <> 'suspended'
+      cross join (values ('extend', 1), ('add_seats', 2)) m(mode, position)
+      cross join lateral public.ai_pricing_team_terms(t.seats, t.valid_until, t.status, (f.outcome->>'seats')::integer, (f.outcome->>'days')::integer, m.mode, p_now) r
+      where f.user_id = p_user and f.kind = 'coach_team' and f.state = 'awaiting_setup'
+      group by f.payment_id) orders), '{}'::jsonb);
+end $$;
+
+-- Locks the fulfilment, then the team, so an order is applied once. A suspended team is refused
+-- and the order waits; so does every setup while the launch is off (see ai_pricing_redeem).
+create or replace function public.ai_pricing_team_setup(p_payment uuid, p_user uuid, p_name text, p_packs text[], p_team uuid default null, p_now timestamptz default now(),
+  p_mode text default 'extend', p_allow_paused boolean default false)
 returns jsonb
 language plpgsql security definer set search_path = public, pg_temp as $$
 declare
   f public.ai_pricing_fulfilments;
   -- coach_teams comes from a later migration (20261030600000): a record, not its row type.
   team record;
+  terms record;
   v_seats integer;
   v_days integer;
   v_team uuid;
   v_until timestamptz;
+  result jsonb;
 begin
+  if not coalesce(p_allow_paused, false) and not public.ai_pricing_launched() then return jsonb_build_object('ok', false, 'code', 'pricing_paused'); end if;
   select * into f from public.ai_pricing_fulfilments where payment_id = p_payment for update;
   if not found or f.kind <> 'coach_team' or f.user_id is distinct from p_user then return jsonb_build_object('ok', false, 'code', 'not_found'); end if;
   if f.state = 'done' then return jsonb_build_object('ok', true, 'replayed', true, 'outcome', f.outcome); end if;
@@ -437,13 +504,15 @@ begin
   v_seats := (f.outcome->>'seats')::integer;
   v_days := (f.outcome->>'days')::integer;
   if p_team is not null then
-    select t.id, t.manager_id, t.seats, t.valid_until into team from public.coach_teams t where t.id = p_team for update;
+    select t.id, t.manager_id, t.seats, t.status, t.valid_until into team from public.coach_teams t where t.id = p_team for update;
     if not found or team.manager_id is distinct from p_user then return jsonb_build_object('ok', false, 'code', 'team_not_found'); end if;
+    if team.status = 'suspended' then return jsonb_build_object('ok', false, 'code', 'team_suspended'); end if;
+    select r.seats, r.valid_until into terms from public.ai_pricing_team_terms(team.seats, team.valid_until, team.status, v_seats, v_days, coalesce(p_mode, 'extend'), p_now) r;
+    if not found then return jsonb_build_object('ok', false, 'code', 'invalid_mode'); end if;
     update public.coach_teams t
-      set seats = greatest(team.seats, v_seats), status = 'active',
-          valid_until = greatest(p_now, team.valid_until) + make_interval(days => v_days), updated_at = now()
+      set seats = terms.seats, status = 'active', valid_until = terms.valid_until, updated_at = now()
       where t.id = team.id
-      returning t.id, t.valid_until into v_team, v_until;
+      returning t.id, t.seats, t.valid_until into v_team, v_seats, v_until;
   else
     if p_packs is null or cardinality(p_packs) not between 1 and 6 then return jsonb_build_object('ok', false, 'code', 'invalid_packs'); end if;
     if p_name is null or char_length(btrim(p_name)) not between 2 and 80 then return jsonb_build_object('ok', false, 'code', 'invalid_name'); end if;
@@ -452,10 +521,37 @@ begin
       returning id, valid_until into v_team, v_until;
     insert into public.coach_team_members (team_id, user_id, role) values (v_team, p_user, 'manager') on conflict (team_id, user_id) do nothing;
   end if;
-  update public.ai_pricing_fulfilments
-    set state = 'done', applied_at = p_now, outcome = f.outcome || jsonb_build_object('team_id', v_team, 'valid_until', v_until)
-    where payment_id = p_payment;
-  return jsonb_build_object('ok', true, 'replayed', false, 'outcome', f.outcome || jsonb_build_object('team_id', v_team, 'valid_until', v_until));
+  -- outcome.seats stays what was bought; team_seats is the team's size after the setup.
+  result := f.outcome || jsonb_build_object('team_id', v_team, 'team_seats', v_seats, 'valid_until', v_until);
+  update public.ai_pricing_fulfilments set state = 'done', applied_at = p_now, outcome = result where payment_id = p_payment;
+  return jsonb_build_object('ok', true, 'replayed', false, 'outcome', result);
+end $$;
+
+-- --- 3c. Plans Schood AI fulfils itself are bought one at a time ------------------------------
+-- A credit pack, gift, certificate sitting or Coach Team bought as a seat pack or issued as a
+-- voucher only gives an entitlement to a product that unlocks nothing. Checkout (click) and the
+-- voucher office accept any active plan, so the database refuses these two. Both triggers are
+-- decided by their WHEN clause alone, built from constants and built-in functions that
+-- cannot fail: no other payment or voucher batch ever reaches the function. Both fire before
+-- any money moves (a checkout order is inserted before the buyer is sent to Click or credit is
+-- reserved; a voucher batch before the wallet is debited).
+create or replace function public.ai_pricing_refuse_bulk() returns trigger
+language plpgsql set search_path = pg_catalog as $$
+begin
+  raise exception using errcode = '22023', message = 'This Schood AI product is bought one at a time on ai.schood.online/pricing, not as a seat pack or voucher.';
+end $$;
+revoke all on function public.ai_pricing_refuse_bulk() from public, anon, authenticated, service_role;
+do $$
+begin
+  execute format($sql$
+    create or replace trigger payments_refuse_ai_seat_packs before insert on public.payments
+    for each row when (new.plan_id = any(%1$L::uuid[])
+      and coalesce(nullif(lower(btrim(new.purchase_type)), ''), lower(btrim(new.metadata->>'purchase_type'))) = 'seat_pack')
+    execute function public.ai_pricing_refuse_bulk()$sql$, public.ai_pricing_fulfilled_plans());
+  execute format($sql$
+    create or replace trigger partner_voucher_batches_refuse_ai before insert on public.partner_voucher_batches
+    for each row when (new.plan_id = any(%1$L::uuid[]))
+    execute function public.ai_pricing_refuse_bulk()$sql$, public.ai_pricing_fulfilled_plans());
 end $$;
 
 -- --- 5. The launch switch ---------------------------------------------------------------
@@ -466,6 +562,11 @@ end $$;
 -- add-ons stay off sale (granted by support). ai_pricing_launch(false) takes them all off
 -- sale again and clears the switch. Run as the database owner (SQL editor); the function
 -- cannot call it.
+-- A plan or product support withdrew on its own stays withdrawn: turning on only opens what
+-- was never launched (no `launch_seen` mark in its metadata) and what turning off closed
+-- (`launch_paused`).
+-- Turning on also switches free trials off for these products (there is no free AI) in
+-- platform_settings.trial_product_overrides; every other override is left as it is.
 create or replace function public.ai_pricing_launch(p_on boolean)
 returns jsonb
 language plpgsql security definer set search_path = public, pg_temp as $$
@@ -484,14 +585,25 @@ begin
     set features = case when p_on then features || jsonb_build_object('pricing.launch', true) else features - 'pricing.launch' end, updated_at = now()
     where id = 1;
   if p_on then
-    update public.products set status = 'active' where id = any(self_serve) and status = 'draft';
+    update public.products p set status = 'active'
+      where p.status = 'draft' and p.id = any(every_product)
+        and (coalesce(p.metadata, '{}'::jsonb) ? 'launch_paused' or (p.id = any(self_serve) and not coalesce(p.metadata, '{}'::jsonb) ? 'launch_seen'));
     get diagnostics products_changed = row_count;
-    update public.plans set is_active = true where product_id = any(self_serve) and is_active = false and coalesce(metadata->>'grant', 'checkout') = 'checkout';
+    update public.plans pl set is_active = true from public.products p
+      where p.id = pl.product_id and p.status = 'active' and not pl.is_active and p.id = any(every_product)
+        and (coalesce(pl.metadata, '{}'::jsonb) ? 'launch_paused'
+          or (p.id = any(self_serve) and not coalesce(pl.metadata, '{}'::jsonb) ? 'launch_seen' and coalesce(pl.metadata->>'grant', 'checkout') = 'checkout'));
     get diagnostics plans_changed = row_count;
+    update public.products set metadata = (coalesce(metadata, '{}'::jsonb) - 'launch_paused') || '{"launch_seen": true}'::jsonb where id = any(every_product);
+    update public.plans set metadata = (coalesce(metadata, '{}'::jsonb) - 'launch_paused') || '{"launch_seen": true}'::jsonb where product_id = any(every_product);
+    update public.platform_settings ps set trial_product_overrides = ps.trial_product_overrides || (
+        select jsonb_object_agg(product::text, case when jsonb_typeof(ps.trial_product_overrides->product::text) = 'object' then ps.trial_product_overrides->product::text else '{}'::jsonb end || '{"trial_enabled": false}'::jsonb)
+        from unnest(every_product) product)
+      where ps.id = 1;
   else
-    update public.plans set is_active = false where product_id = any(every_product) and is_active;
+    update public.plans set is_active = false, metadata = coalesce(metadata, '{}'::jsonb) || '{"launch_paused": true}'::jsonb where product_id = any(every_product) and is_active;
     get diagnostics plans_changed = row_count;
-    update public.products set status = 'draft' where id = any(every_product) and status = 'active';
+    update public.products set status = 'draft', metadata = coalesce(metadata, '{}'::jsonb) || '{"launch_paused": true}'::jsonb where id = any(every_product) and status = 'active';
     get diagnostics products_changed = row_count;
   end if;
   insert into public.ai_audit_events (event, target_type, target_id, details)
@@ -524,8 +636,12 @@ revoke all on function public.ai_pricing_fulfil(uuid) from public, anon, authent
 revoke all on function public.ai_pricing_sync(uuid, integer) from public, anon, authenticated;
 revoke all on function public.ai_pricing_sync_due(integer) from public, anon, authenticated;
 revoke all on function public.ai_pricing_gift_set_hash(uuid, text) from public, anon, authenticated;
-revoke all on function public.ai_pricing_redeem(text, uuid, timestamptz) from public, anon, authenticated;
-revoke all on function public.ai_pricing_team_setup(uuid, uuid, text, text[], uuid, timestamptz) from public, anon, authenticated;
+revoke all on function public.ai_pricing_purchase_type(text, jsonb) from public, anon, authenticated;
+revoke all on function public.ai_pricing_launched() from public, anon, authenticated;
+revoke all on function public.ai_pricing_redeem(text, uuid, timestamptz, boolean) from public, anon, authenticated;
+revoke all on function public.ai_pricing_team_terms(integer, timestamptz, text, integer, integer, text, timestamptz) from public, anon, authenticated;
+revoke all on function public.ai_pricing_team_options(uuid, timestamptz) from public, anon, authenticated;
+revoke all on function public.ai_pricing_team_setup(uuid, uuid, text, text[], uuid, timestamptz, text, boolean) from public, anon, authenticated;
 revoke all on function public.ai_pricing_launch(boolean) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_erase_account(uuid) from public, anon, authenticated, service_role;
 grant execute on function public.ai_pricing_terms(uuid) to service_role;
@@ -533,8 +649,9 @@ grant execute on function public.ai_pricing_fulfil(uuid) to service_role;
 grant execute on function public.ai_pricing_sync(uuid, integer) to service_role;
 grant execute on function public.ai_pricing_sync_due(integer) to service_role;
 grant execute on function public.ai_pricing_gift_set_hash(uuid, text) to service_role;
-grant execute on function public.ai_pricing_redeem(text, uuid, timestamptz) to service_role;
-grant execute on function public.ai_pricing_team_setup(uuid, uuid, text, text[], uuid, timestamptz) to service_role;
+grant execute on function public.ai_pricing_redeem(text, uuid, timestamptz, boolean) to service_role;
+grant execute on function public.ai_pricing_team_options(uuid, timestamptz) to service_role;
+grant execute on function public.ai_pricing_team_setup(uuid, uuid, text, text[], uuid, timestamptz, text, boolean) to service_role;
 
 do $$
 declare

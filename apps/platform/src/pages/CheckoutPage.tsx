@@ -20,6 +20,7 @@ import {
   storeReferral,
 } from '../lib/referralContext';
 import { isExternalUrl, sanitizeReturnTo } from '../lib/returnTo';
+import { isSchoodAiOneOff, schoodAiRedirectUrl, withPaymentReference } from '../lib/schoodAi';
 import { useI18n } from '../i18n';
 import { LanguageSwitcher } from '../components/layout/LanguageSwitcher';
 
@@ -248,6 +249,18 @@ export const CheckoutPage: React.FC = () => {
     navigate(target, { replace: true });
   };
 
+  // Schood AI only: Click sends the buyer back there, so its return page can show the gift, team or sitting.
+  const redirectUrl = schoodAiRedirectUrl(selectedPlan, returnTo);
+  const finish = (paidTransactionId: string) =>
+    continueTo(redirectUrl ? withPaymentReference(redirectUrl, paidTransactionId) : returnTo);
+
+  const signInAgain = () => {
+    const qs = new URLSearchParams({ plan_id: planId ?? '', returnTo });
+    if (productParam) qs.set('product', productParam);
+    if (productIdParam) qs.set('product_id', productIdParam);
+    navigate(`/auth?returnTo=${encodeURIComponent(`/checkout?${qs.toString()}`)}`, { replace: true });
+  };
+
   const createCheckout = async () => {
     if (!planId) return;
 
@@ -258,9 +271,7 @@ export const CheckoutPage: React.FC = () => {
     try {
       const { data } = await supabase.auth.getSession();
       if (!data.session) {
-        const qs = new URLSearchParams({ plan_id: planId, returnTo });
-        if (productParam) qs.set('product', productParam);
-        navigate(`/auth?returnTo=${encodeURIComponent(`/checkout?${qs.toString()}`)}`, { replace: true });
+        signInAgain();
         return;
       }
 
@@ -274,6 +285,7 @@ export const CheckoutPage: React.FC = () => {
         apply_credit: applyCredit,
         referral_code: referralCode.trim() || null,
         idempotency_key: checkoutAttemptKey.current,
+        ...(redirectUrl ? { redirect_url: redirectUrl } : {}),
       });
 
       setTransactionId(res.transaction_id);
@@ -296,7 +308,7 @@ export const CheckoutPage: React.FC = () => {
         setStatus(res.status ?? 'paid');
         const ok = await loadEntitlement(data.session.access_token, resolvedProductId ?? null, true);
         if (ok) {
-          continueTo(returnTo);
+          finish(res.transaction_id);
         }
         return;
       }
@@ -323,9 +335,7 @@ export const CheckoutPage: React.FC = () => {
     try {
       const { data } = await supabase.auth.getSession();
       if (!data.session) {
-        const qs = new URLSearchParams({ plan_id: planId ?? '', returnTo });
-        if (productParam) qs.set('product', productParam);
-        navigate(`/auth?returnTo=${encodeURIComponent(`/checkout?${qs.toString()}`)}`, { replace: true });
+        signInAgain();
         return;
       }
 
@@ -335,7 +345,7 @@ export const CheckoutPage: React.FC = () => {
       if (isSuccessStatus(res.status)) {
         const ok = await loadEntitlement(data.session.access_token, resolvedProductId ?? null, true);
         if (ok) {
-          continueTo(returnTo);
+          finish(transactionId);
         }
       }
     } catch (err) {
@@ -397,7 +407,7 @@ export const CheckoutPage: React.FC = () => {
         if (isSuccessStatus(res.status)) {
           const ok = await loadEntitlement(data.session.access_token, resolvedProductId ?? null, true);
           if (ok) {
-            continueTo(returnTo);
+            finish(transactionId);
           }
         }
       } catch {
@@ -538,7 +548,7 @@ export const CheckoutPage: React.FC = () => {
           </div>
         )}
 
-        {entitled === true ? (
+        {entitled === true && !isSchoodAiOneOff(selectedPlan) ? (
           <div className="mb-6 bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-emerald-900">
             <div className="font-semibold">{t('checkout.accessActiveTitle')}</div>
             <div className="text-sm opacity-80 mt-1">{t('checkout.accessActiveHint')}</div>

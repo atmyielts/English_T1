@@ -1,4 +1,5 @@
 import { COACH_PASS_PRODUCT_IDS } from '../../../../packages/ai-core/src/catalog.ts';
+import { COACH_FAIR_USE_CREDITS } from '../../../../packages/ai-core/src/plans.ts';
 import type { CoachPack } from '../../../../packages/coach-packs/src/mod.ts';
 import { loadPacks } from '../../../../packages/coach-packs/src/registry.ts';
 import { defineStore, type StoreHandle } from '../stores.ts';
@@ -35,7 +36,7 @@ export interface CoachRuntime extends CoachServices {
 
 /** Telegram's production key for validating Mini App data without the bot token (core.telegram.org/bots/webapps). */
 export const TELEGRAM_PRODUCTION_KEY = 'e7bf03a2fa4602af4580703d88dda5bb59f32ed8b02a56c187fe7d34caed242d';
-export const FAIR_USE_CREDITS = 1200;
+export const FAIR_USE_CREDITS = COACH_FAIR_USE_CREDITS;
 
 /** `ielts:123456789:SchoodIeltsCoachBot,speaking:987654321:SchoodSpeakingBot` (SCHOOD_AI_COACH_BOTS). */
 export function parseBots(value: string | undefined): Record<string, CoachBot> {

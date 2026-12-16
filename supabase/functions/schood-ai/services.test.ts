@@ -269,7 +269,7 @@ registerPlanSource('zz_test.credit_pass', ({ user }) => Promise.resolve(creditsF
 Deno.test('plan sources that grant credits: counted into the plan grant, once per cycle from their own start', async () => {
   const f = fixture({ modules });
   try {
-    creditsFor = { user: ID.free, result: { features: ['B1'], credits: { monthly: 1200, anchor: '2026-10-20T00:00:00Z' } } };
+    creditsFor = { user: ID.free, result: { features: ['B1'], credits: [{ key: 'coach-pass:zz', monthly: 1200, start: '2026-10-20T00:00:00Z', end: null }] } };
     const me = (await f.json('GET', 'core/me', { token: 'tok-free' })).body;
     equal([me.plan.grant, me.credits.plan, me.credits.total, me.credits.cycle_ends_at], [1200, 1200, 1200, '2026-11-19T00:00:00.000Z'], 'the pass\'s credits, cycles from the pass start');
     await f.json('GET', 'core/me', { token: 'tok-free' });
@@ -280,12 +280,12 @@ Deno.test('plan sources that grant credits: counted into the plan grant, once pe
     equal([next.credits.plan, next.credits.cycle_ends_at], [1200, '2026-12-19T00:00:00.000Z'], 'a new cycle: a fresh 1200');
     equal(f.memory.ledger.filter((row) => row.workspaceId === ws && row.kind === 'grant').length, 2);
 
-    creditsFor = { user: ID.plus, result: { credits: { monthly: 300, anchor: null } } };
+    creditsFor = { user: ID.plus, result: { credits: [{ key: 'zz-extra', monthly: 300, start: null, end: null }] } };
     equal((await f.json('GET', 'core/me', { token: 'tok-plus' })).body.plan.grant, 1800, 'added to a plan\'s own grant');
-    creditsFor = { user: ID.owner, result: { credits: { monthly: 300, anchor: null } } };
+    creditsFor = { user: ID.owner, result: { credits: [{ key: 'zz-extra', monthly: 300, start: null, end: null }] } };
     const centre = f.memory.seed.centre({ name: 'Registan', ownerId: ID.owner });
     equal((await f.json('GET', 'core/me', { token: 'tok-owner', query: { workspace_id: centre.id } })).body.plan.grant, 10000, 'never into a centre\'s pool');
-    creditsFor = { user: ID.free, result: { credits: { monthly: -5, anchor: 'soon' } } };
+    creditsFor = { user: ID.free, result: { credits: [{ key: 'zz-a', monthly: -5, start: null, end: null }, { key: 'zz-b', monthly: 5, start: 'soon', end: null }, { key: 'Bad key', monthly: 5, start: null, end: null }] } };
     equal((await f.json('GET', 'core/me', { token: 'tok-free' })).body.plan.grant, 0, 'invalid credits are ignored');
   } finally {
     creditsFor = null;

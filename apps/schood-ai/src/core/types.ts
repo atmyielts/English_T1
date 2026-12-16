@@ -1,3 +1,4 @@
+import type { CreditTermsView } from './terms.ts';
 import type { AccessDecision, PlanCode, Role, WorkspaceKind } from '../../../../packages/ai-core/src/mod.ts';
 
 // JSON shapes of the schood-ai function (snake_case, as sent).
@@ -7,7 +8,8 @@ export interface WorkspaceView { id: string; kind: WorkspaceKind; name: string; 
 export interface BalanceView { plan: number; plan_grant: number; pack: number; total: number; cycle_ends_at: string | null }
 export interface BudgetView { limit: number; used: number; left: number }
 export interface SpecialistView { key: string; name: string; description: string; credit_key: string; credits: number; available: boolean; suggestions: string[]; custom: boolean }
-export interface Me {
+/** credit_sources and plan_ends_at: when each plan or pass held here ends. */
+export interface Me extends CreditTermsView {
   user: { id: string; email: string | null; name: string | null; is_schood_admin: boolean };
   workspace: WorkspaceView;
   workspaces: WorkspaceView[];
@@ -33,4 +35,5 @@ export interface GenerationView {
 }
 export interface LedgerView { id: number; kind: string; bucket: 'plan' | 'pack'; delta: number; credit_key: string | null; mine: boolean; created_at: string }
 export interface ContextBlockView { kind: string; title: string; data: unknown }
+export type { CreditSourceView, CreditTermsView } from './terms.ts';
 export type { AccessDecision, PlanCode, Role };

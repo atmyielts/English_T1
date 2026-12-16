@@ -1,0 +1,228 @@
+/// <reference lib="deno.ns" />
+import { AI_PLANS, COACH_FEATURES, COACH_PASS_PRODUCT_IDS, planBySlug } from '../../../packages/ai-core/src/catalog.ts';
+import { format, type Locale } from '../../../packages/service-i18n/src/format.ts';
+import { COACH_FAIR_USE_CREDITS } from '../../../packages/ai-core/src/plans.ts';
+import { PACK_SOURCES } from '../../../packages/coach-packs/src/registry.ts';
+import { formatDate } from '../src/core/dates.ts';
+import { FAIR_USE_CREDITS } from '../../../supabase/functions/schood-ai/coach/runtime.ts';
+import { CERT_EXAMS } from '../../../supabase/functions/schood-ai/engage/content/certificates.ts';
+import { creditTermLines, sourceNameKey, type CreditSourceView } from '../src/core/terms.ts';
+import { en } from '../src/core/i18n/en.ts';
+import { ru } from '../src/core/i18n/ru.ts';
+import { uz } from '../src/core/i18n/uz.ts';
+import { fallbackCatalog } from '../src/pricing/catalog.ts';
+import { coachName } from '../src/pricing/coaches.ts';
+import { pagesEn } from '../src/pricing/i18n/pages.en.ts';
+import { pagesRu } from '../src/pricing/i18n/pages.ru.ts';
+import { pagesUz } from '../src/pricing/i18n/pages.uz.ts';
+import { baselineOf, doneView, setUpPath, type ReturnFrom } from '../src/pricing/purchase.ts';
+import type { GiftView, MineView, PurchaseView } from '../src/pricing/types.ts';
+
+const equal = (actual: unknown, expected: unknown, label = '') => {
+  if (JSON.stringify(actual) !== JSON.stringify(expected)) throw new Error(`${label} expected ${JSON.stringify(expected)}, got ${JSON.stringify(actual)}`);
+};
+const ok = (value: unknown, label: string) => { if (!value) throw new Error(label); };
+const pages = { en: pagesEn as Record<string, string>, ru: pagesRu as Record<string, string>, uz: pagesUz as Record<string, string> };
+const core = { en: en as Record<string, string>, ru: ru as Record<string, string>, uz: uz as Record<string, string> };
+const LOCALES: Locale[] = ['en', 'ru', 'uz'];
+
+const OLD = '2026-12-01T10:00:00Z', NEW = '2026-12-17T10:00:00Z';
+const purchase = (id: string, plan: string, over: Partial<PurchaseView> = {}): PurchaseView => {
+  const kind = planBySlug(plan)!.kind as PurchaseView['kind'];
+  return { payment_id: id, plan, kind, state: kind === 'coach_team' ? 'awaiting_setup' : 'done', credits: null, seats: null, team_id: null, created_at: NEW, ...over };
+};
+const gift = (id: string, at: string, status: GiftView['status'] = 'issued'): GiftView =>
+  ({ id, plan: 'schood-ai-gift-plus-30', kind: 'plus', days: 30, credits: null, status, expires_at: '2027-12-17T10:00:00Z', redeemed_at: null, bought_at: at, code: 'AAAA-BBBB-CCCC-DDDD', link: null });
+const mineOf = (over: Partial<MineView> = {}, plans: string[] = [], features: string[] = []): MineView => {
+  const purchases = over.purchases ?? [];
+  return { launched: true, plan: { plans, features, beta: false, grant: 0 }, arrived: [], gifts: [], gift_codes_available: true, teams_to_set_up: purchases.filter((row) => row.state === 'awaiting_setup'), ...over, purchases };
+};
+const from = (slug: string, over: Partial<ReturnFrom> = {}): ReturnFrom => ({ slug, payment: null, provider: null, baseline: null, arrived: new Set(), ...over });
+const source = (key: string, ends_at: string | null, cycle_ends_at: string | null = ends_at, renews = false): CreditSourceView => ({ key, grant: 1500, balance: 1500, cycle_ends_at, ends_at, renews });
+
+// --- the checkout return page -------------------------------------------------------------
+
+Deno.test('return page: the link to a waiting Coach Team order opens its form, never "your plan is active"', () => {
+  const order = purchase('pay-team', 'schood-coach-team-5-30', { seats: 5 });
+  const link = new URL(setUpPath(order), 'https://ai.schood.online');
+  equal(link.searchParams.get('plan'), 'schood-coach-team-5-30', 'the order\'s own plan slug');
+  ok(planBySlug(link.searchParams.get('plan')!), 'which the catalogue knows');
+  const view = doneView(mineOf({ purchases: [order] }), from(link.searchParams.get('plan')!, { payment: link.searchParams.get('payment') }));
+  equal([view.state, view.plan?.kind, view.purchase?.payment_id], ['ready', 'coach_team', 'pay-team']);
+  // The slug alone (no payment in the link) does not wait for a payment either.
+  equal(doneView(mineOf({ purchases: [order] }), from('schood-coach-team-5-30')).state, 'ready');
+  // An order without a plan still has a page that can find it.
+  equal(doneView(mineOf({ purchases: [order] }), from('', { payment: 'PAY-TEAM' })).plan?.slug, 'schood-coach-team-5-30');
+});
+
+Deno.test('return page: an unknown slug claims nothing', () => {
+  for (const slug of ['', 'schood-coach-team', 'nonsense']) equal(doneView(mineOf({}, ['plus']), from(slug)).state, 'unknown', slug);
+  equal(doneView(mineOf(), from('nonsense', { payment: 'p1' })).state, 'waiting', 'a named payment may still arrive');
+});
+
+Deno.test('return page: an older purchase of the same thing is never the new one', () => {
+  for (const slug of ['schood-ai-credits-1000', 'schood-skill-certificate-sitting', 'schood-coach-team-5-30', 'schood-ai-gift-plus-30']) {
+    const older = purchase('old', slug, { created_at: OLD, state: 'done' }), newer = purchase('new', slug);
+    const before = mineOf({ purchases: [older], gifts: [gift('g-old', OLD)] }), after = mineOf({ purchases: [newer, older], gifts: [gift('g-new', NEW), gift('g-old', OLD)] });
+    const baseline = baselineOf(slug, before);
+    // The return link names the payment.
+    equal(doneView(before, from(slug, { payment: 'new', provider: 'click' })).state, 'waiting', `${slug} by payment, before`);
+    equal(doneView(after, from(slug, { payment: 'new', provider: 'click' })).purchase?.payment_id, 'new', `${slug} by payment`);
+    // No payment in the link: compared with what was there at checkout.
+    equal(doneView(before, from(slug, { baseline })).state, 'waiting', `${slug} by baseline, before`);
+    equal(doneView(after, from(slug, { baseline })).purchase?.payment_id, 'new', `${slug} by baseline`);
+    // Nothing to compare with: an older purchase does not count; one fulfilled by this visit does.
+    equal(doneView(before, from(slug)).state, 'waiting', `${slug} without a baseline`);
+    equal(doneView(after, from(slug, { arrived: new Set(['new']) })).purchase?.payment_id, 'new', `${slug} just fulfilled`);
+    // A baseline from another checkout, or taken before the purchases were known, proves nothing.
+    equal(doneView(before, from(slug, { baseline: baselineOf('schood-ai-plus-30', mineOf()) })).state, 'waiting', `${slug} another baseline`);
+    equal(doneView(before, from(slug, { baseline: baselineOf(slug, null) })).state, 'waiting', `${slug} unknown baseline`);
+  }
+});
+
+Deno.test('return page: a renewed team order waits for its own payment, even with an older order done', () => {
+  const done = purchase('old', 'schood-coach-team-10-30', { state: 'done', team_id: 'team', created_at: OLD });
+  const baseline = baselineOf('schood-coach-team-5-30', mineOf({ purchases: [done] }));
+  equal(doneView(mineOf({ purchases: [done] }), from('schood-coach-team-5-30', { baseline })).state, 'waiting');
+});
+
+Deno.test('return page: only the new gift is shown', () => {
+  const slug = 'schood-ai-gift-plus-30';
+  const before = mineOf({ purchases: [purchase('old', slug, { created_at: OLD })], gifts: [gift('g-old', OLD)] });
+  const after = mineOf({ purchases: [purchase('new', slug), purchase('old', slug, { created_at: OLD })], gifts: [gift('g-new', NEW), gift('g-old', OLD)] });
+  equal(doneView(after, from(slug, { payment: 'new', provider: 'click' })).gifts.map((row) => row.id), ['g-new'], 'by payment');
+  equal(doneView(after, from(slug, { baseline: baselineOf(slug, before) })).gifts.map((row) => row.id), ['g-new'], 'by baseline');
+});
+
+Deno.test('return page: plans and passes show their end, and a renewal waits until the end moves', () => {
+  const plus = (end: string) => mineOf({ credit_sources: [source('plan:plus', end)] }, ['plus'], []);
+  equal(doneView(mineOf(), from('schood-ai-plus-30')).state, 'waiting');
+  const first = doneView(plus('2027-01-16T00:00:00Z'), from('schood-ai-plus-30', { baseline: baselineOf('schood-ai-plus-30', mineOf({ credit_sources: [] })) }));
+  equal([first.state, first.endsAt], ['ready', '2027-01-16T00:00:00Z']);
+  const baseline = baselineOf('schood-ai-plus-30', plus('2027-01-16T00:00:00Z'));
+  equal(doneView(plus('2027-01-16T00:00:00Z'), from('schood-ai-plus-30', { baseline })).state, 'waiting', 'same end: not confirmed yet');
+  equal(doneView(plus('2027-02-15T00:00:00Z'), from('schood-ai-plus-30', { baseline })).endsAt, '2027-02-15T00:00:00Z');
+  // A pass is found by its product id or slug.
+  for (const key of [COACH_PASS_PRODUCT_IDS.B1, 'schood-coach-ielts-pass']) {
+    equal(doneView(mineOf({ credit_sources: [source(`coach-pass:${key}`, '2027-01-16T00:00:00Z')] }, [], ['B1']), from('schood-coach-ielts-pass-30')).endsAt, '2027-01-16T00:00:00Z', key);
+  }
+  // Plus opens every coach, so it is no proof that a pass just bought has arrived, and the function lists no pass beside it.
+  equal(doneView(mineOf({ credit_sources: [source('plan:plus', '2027-01-16T00:00:00Z')] }, ['plus'], ['B1']), from('schood-coach-ielts-pass-30')).state, 'included', 'a pass on top of Plus');
+  equal(doneView(mineOf({ credit_sources: [source('plan:teacher_pro', '2027-01-16T00:00:00Z')] }, ['teacher', 'teacher_pro']), from('schood-ai-teacher-30')).state, 'included', 'Teacher under Teacher Pro');
+  // Held another way, the purchase itself is still to come.
+  equal(doneView(mineOf({ credit_sources: [source('coach-team:t1', '2027-01-16T00:00:00Z')] }, [], ['B1']), from('schood-coach-ielts-pass-30')).state, 'waiting', 'a team seat with the same coach');
+  equal(doneView(mineOf({ credit_sources: [source('family:plus', '2027-01-16T00:00:00Z')] }, ['plus']), from('schood-ai-plus-30')).state, 'waiting', 'a place in a family');
+  // A function that does not send the new fields yet.
+  const older = doneView(mineOf({}, ['plus']), from('schood-ai-plus-30', { baseline: baselineOf('schood-ai-plus-30', mineOf({}, ['plus'])) }));
+  equal([older.state, older.endsAt], ['ready', null]);
+});
+
+// --- when access and credits end --------------------------------------------------------------
+
+Deno.test('credit terms: "renew on" only for a source still held after its cycle', () => {
+  const cycle = '2027-01-16T00:00:00Z', end = '2027-03-16T00:00:00Z';
+  const keys = (view: Parameters<typeof creditTermLines>[0], at: string | null = null) => creditTermLines(view, at).map((line) => [line.key, line.date]);
+  equal(keys({ credit_sources: [source('plan:plus', cycle)], plan_ends_at: cycle }, cycle), [['credits.term.ends', cycle]], 'a 30-day purchase ends');
+  equal(keys({ credit_sources: [source('plan:plus', end, cycle, true)], plan_ends_at: end }, cycle), [['credits.term.until', end], ['credits.term.renews', cycle]], 'a 90-day plan renews');
+  equal(keys({ credit_sources: [source('beta', null, cycle, true)], plan_ends_at: null }, cycle), [['credits.term.renews', cycle]], 'test access has no end');
+  equal(keys({ credit_sources: [source('plan:plus', '2027-01-05T00:00:00Z', cycle)] }, cycle), [['credits.term.ends', '2027-01-05T00:00:00Z']], 'the last, shorter cycle ends with the plan');
+  equal(keys({ credit_sources: [], plan_ends_at: end }), [['credits.term.until', end]], 'a plan without credits');
+  equal(keys({ credit_sources: [], plan_ends_at: null }), [], 'nothing held');
+  // An older function: no claim about renewing.
+  equal(keys({}, cycle), [['credits.term.cycle', cycle]]);
+  equal(keys(null), []);
+  // Sources that differ are named.
+  const two = creditTermLines({ credit_sources: [source('plan:teacher', end, cycle, true), source('coach-pass:x', cycle)] });
+  equal(two.map((line) => [line.key, line.source]), [['credits.source.until', 'plan:teacher'], ['credits.source.renews', 'plan:teacher'], ['credits.source.ends', 'coach-pass:x']]);
+});
+
+Deno.test('credit terms: every line and source has its text in three languages, and the paywall promises no renewal', () => {
+  const keys = ['term.until', 'term.renews', 'term.ends', 'term.cycle', 'source.until', 'source.renews', 'source.ends'].map((key) => `credits.${key}`);
+  for (const locale of LOCALES) {
+    for (const key of keys) ok(core[locale][key]?.includes('{date}'), `${locale} ${key}`);
+    for (const key of ['plan:plus', 'plan:teacher_pro', 'family:plus', 'coach-pass:x', 'coach-team:y', 'beta', 'other']) ok(core[locale][sourceNameKey(key)], `${locale} ${key}`);
+    ok(!/30/.test(core[locale]['state.credits.lead']), `${locale}: the paywall does not tell pass holders to wait for a renewal`);
+  }
+});
+
+Deno.test('credit terms and end dates: no doubled full stop after the Russian date', () => {
+  for (const locale of LOCALES) {
+    const date = formatDate(locale, '2027-01-16T07:00:00Z', { dateStyle: 'long' });
+    for (const [key, text] of [...Object.entries(core[locale]).filter(([key]) => /^credits\.(term|source)\./.test(key)), ...Object.entries(pages[locale]).filter(([key]) => /^pricing\.(done|redeem|team)\./.test(key))]) {
+      ok(!text.replace('{date}', date).includes('..'), `${locale} ${key}: ${text.replace('{date}', date)}`);
+    }
+  }
+});
+
+// --- the plans page ---------------------------------------------------------------------------
+
+Deno.test('plans page: without the catalogue, every plan shows with its price and nothing is on sale', () => {
+  const catalog = fallbackCatalog();
+  equal([catalog.launched, catalog.plans.length, catalog.plans.some((plan) => plan.on_sale)], [false, AI_PLANS.length, false]);
+  for (const plan of AI_PLANS) {
+    const shown = catalog.plans.find((row) => row.slug === plan.slug)!;
+    equal([shown.amount, shown.days, shown.id, shown.seats], [plan.amount, plan.days, plan.id, plan.seats ?? null], plan.slug);
+  }
+  equal(catalog.plans.find((plan) => plan.slug === 'schood-ai-family-30')!.monthly_credits, 300, 'the parent\'s own credits');
+});
+
+Deno.test('plans page: a pass, a team seat and the family parent state the credits the code grants', () => {
+  equal(COACH_FAIR_USE_CREDITS, FAIR_USE_CREDITS, 'the coach area grants what the page says');
+  for (const locale of LOCALES) for (const key of ['pricing.coach.credits', 'pricing.f.team.credits', 'pricing.f.family.parent', 'pricing.f.family.1']) ok(pages[locale][key].includes('{count}'), `${locale} ${key}: the number comes from the code`);
+});
+
+Deno.test('pricing text: every refusal of the team form and the gift page is translated', () => {
+  const codes = { 'pricing.team.error': ['pricing_paused', 'team_suspended', 'team_not_found', 'invalid_packs', 'invalid_name', 'not_found', 'other'],
+    'pricing.redeem.error': ['pricing_paused', 'not_found', 'gift_not_found', 'gift_used', 'gift_expired', 'gift_revoked', 'rate_limited', 'account_inactive', 'no_account_tenant', 'other'] };
+  for (const [prefix, list] of Object.entries(codes)) for (const code of list) {
+    const texts = LOCALES.map((locale) => pages[locale][`${prefix}.${code}`]);
+    ok(texts.every(Boolean) && new Set(texts).size === 3, `${prefix}.${code} in three languages`);
+  }
+});
+
+Deno.test('pricing text: placeholders match in every language', () => {
+  const names = (text: string) => [...new Set([...text.matchAll(/\{(\w+)/g)].map((match) => match[1]))].sort();
+  for (const catalog of [pages, core]) for (const key of Object.keys(catalog.en)) for (const locale of ['ru', 'uz'] as const) equal(names(catalog[locale][key]), names(catalog.en[key]), `${locale} ${key}`);
+});
+
+Deno.test('pricing text: the team result is grammatical for any seat count', () => {
+  const text = (locale: Locale, count: number) => format(pages, locale, 'pricing.team.result', { count, date: 'D' });
+  equal([1, 3, 5, 21].map((count) => text('ru', count)), ['1 место до D', '3 места до D', '5 мест до D', '21 место до D']);
+  equal(text('en', 1), '1 seat until D');
+  equal(text('uz', 15), 'D gacha 15 o‘rin');
+});
+
+Deno.test('certificates: the page names exactly the exams that exist and says what a certificate is not', () => {
+  for (const locale of LOCALES) {
+    const named = Object.keys(pages[locale]).filter((key) => key.startsWith('pricing.f.certificate.')).map((key) => [key.slice('pricing.f.certificate.'.length), pages[locale][key]]);
+    equal(Object.fromEntries(named), Object.fromEntries(CERT_EXAMS.map((exam) => [exam.key, exam.title[locale]])), locale);
+  }
+  ok(pagesEn['pricing.section.certificate.lead'].includes('A Schood certificate, not an official exam result.'), 'en');
+  ok(pagesRu['pricing.section.certificate.lead'].includes('Это сертификат Schood, а не результат официального экзамена.'), 'ru');
+  ok(pagesUz['pricing.section.certificate.lead'].includes('Bu Schood sertifikati, rasmiy imtihon natijasi emas.'), 'uz');
+});
+
+Deno.test('Teacher Pro: no text sells selling while paid listings are off', () => {
+  for (const locale of LOCALES) {
+    for (const text of [pages[locale]['pricing.f.teacher_pro.3'], core[locale]['plans.teacher_pro.for'], core[locale]['plans.teacher_pro.desc']]) ok(!/\bsell|прода[жюё]|sot(ish|adi)/i.test(text), `${locale}: ${text}`);
+  }
+});
+
+// --- the glossary (docs/product/ai-content-glossary.md) -----------------------------------------
+
+Deno.test('glossary: coach names are the packs\' own, and no catalogue keeps a second list', () => {
+  equal(PACK_SOURCES.map((pack) => pack.manifest.feature).sort(), [...COACH_FEATURES]);
+  for (const { manifest } of PACK_SOURCES) for (const locale of LOCALES) equal(coachName(manifest.feature, locale), manifest.name[locale], `${manifest.id} ${locale}`);
+  for (const locale of LOCALES) ok(!Object.keys(pages[locale]).some((key) => /^pricing\.coach\.B\d$/.test(key)), locale);
+});
+
+Deno.test('glossary: pass, tutor, teacher, parent brief, feedback and account in the pricing pages', () => {
+  const none = (locale: Locale, pattern: RegExp) => { for (const [key, text] of Object.entries(pages[locale])) ok(!pattern.test(text), `${locale} ${key}: ${text}`); };
+  none('ru', /пропуск|учител|отзыв(?!ан)|отчёт|на ваш сч[её]т/i);
+  none('uz', /ruxsatnoma|hisobot|hisob(ingiz(ga|\b(?!ni))|\b)/i);
+  equal([pagesRu['pricing.coach.title'], pagesUz['pricing.coach.title']], ['Абонемент «{coach}»', '{coach} abonementi']);
+  // The tutor (L1) is repetitor; murabbiy is a Telegram coach.
+  ok(pagesUz['pricing.how.credits'].includes('repetitor javobi') && !pagesUz['pricing.how.credits'].includes('murabbiy'), 'one credit is one tutor reply');
+  ok(pagesUz['pricing.f.plus.1'].startsWith('Shaxsiy repetitor'), 'the personal tutor');
+  ok(pagesUz['pricing.section.learners.lead'].includes('biladigan repetitor'), 'the tutor that knows your results');
+});

@@ -21,6 +21,14 @@ Deno.test('E12: a sitting needs a purchase or beta access; consent first', async
   equal([refused.status, refused.body.code, refused.body.product], [402, 'sitting_required', 'certificate_exam']);
 });
 
+Deno.test('E12: nothing is on sale while the launch switch is off', async () => {
+  const f = engageFixture({ launchSwitch: true });
+  equal((await f.get('certificates')).body.available.for_sale, false);
+  equal((await f.get('certificates', 'tok-beta')).body.available.for_sale, false, 'for a beta tester too');
+  await f.memory.repository.updateSettings({ features: { 'pricing.launch': true } }, ID.admin);
+  equal((await f.get('certificates')).body.available.for_sale, true);
+});
+
 Deno.test('E12: one purchased sitting is one sitting', async () => {
   resetSittingSource();
   registerSittingSource((_ctx, userId) => Promise.resolve(userId === ID.plus ? [{ ref: 'order-0001', examKey: 'sales_l1', expiresAt: null }] : []));

@@ -63,6 +63,8 @@ export interface FeatureModule {
 
 export interface AuthUser { id: string; email: string | null }
 export interface UserProfile { id: string; role: string; isActive: boolean; telegramChatId: string | null; name: string | null }
+/** Product id → when the person's hold on it started and ends (null: unknown start, no end). */
+export type HeldProducts = Record<string, { start: string | null; end: string | null }>;
 export interface RequestUser {
   id: string;
   email: string | null;
@@ -107,10 +109,12 @@ export interface PlanState {
   features: string[];
   /** Schood admin or allowlisted tester (for a centre: its owner is). */
   beta: boolean;
-  /** Credits per 30-day cycle for this workspace's account. */
+  /** Credits per 30 days from everything in force here: the sum of `sources`. */
   grant: number;
-  /** Start of the entitlement that grants them, so cycles follow the purchase; null for beta and contracts. */
-  anchor: string | null;
+  /** What grants them, each with its own 30-day cycle (repo.creditBalance and repo.charge take this list). */
+  sources: CreditSource[];
+  /** The latest end of a plan or pass held now; null when nothing is held or one has no end. */
+  endsAt: string | null;
   /**
    * The owner's launch switch (`pricing.launch`). While it is off, plans and plan sources give
    * nothing and only beta testers have AI; `plans`, `features` and `grant` are then empty for
@@ -121,7 +125,16 @@ export interface PlanState {
 
 // --- Credits ---------------------------------------------------------------------------
 
-export interface Balance { plan: number; planGrant: number; pack: number; total: number; cycleEndsAt: string | null }
+/**
+ * One source of plan credits in force now: `plan:plus`, `coach-pass:<product id>`,
+ * `coach-team:<team id>`, `family:plus`, `beta`. Each has its own 30-day cycle, kept by its key
+ * (ai_credit_sources), so the key must stay the same when a place is left and taken again.
+ * `start` and `end` are the entitlement's own (null: unknown start, no end).
+ */
+export interface CreditSource { key: string; monthly: number; start: string | null; end: string | null }
+export interface SourceBalance { key: string; grant: number; balance: number; cycleEndsAt: string | null; endsAt: string | null; /** Still held after this cycle. */ renews: boolean }
+/** `plan`, `planGrant` and `cycleEndsAt` (the soonest) add up the sources in force. */
+export interface Balance { plan: number; planGrant: number; pack: number; total: number; cycleEndsAt: string | null; sources: SourceBalance[] }
 export type ChargeOutcome =
   | { ok: true; chargeId: string; cost: number; replayed: boolean; balance: Balance }
   | { ok: false; code: 'insufficient_credits' | 'budget_exhausted' | 'not_member' | 'reference_refunded'; cost?: number; available?: number; budget?: number; used?: number; balance?: Balance };
@@ -360,10 +373,11 @@ export interface SchoodAIRepository {
   profile(userId: string): Promise<UserProfile | null>;
   /** The existing admin RBAC permissions of a person (admin-access.ts). */
   adminPermissions(userId: string, role: string): Promise<string[]>;
-  /** Effective Schood product ids of a person, with access-effective's own logic (for owners and worker calls). */
-  productsHeldBy(userId: string): Promise<string[]>;
-  /** Earliest start of each product the person holds now (product id → ISO time). */
-  productStarts(userId: string): Promise<Record<string, string>>;
+  /**
+   * The products a person holds now and their periods, from the rows access-effective reads, without
+   * what never counts for Schood AI's products: free trials and an academy's manual grants.
+   */
+  productsHeldBy(userId: string): Promise<HeldProducts>;
 
   ensurePersonalWorkspace(userId: string, name: string): Promise<Workspace>;
   workspace(id: string): Promise<Workspace | null>;
@@ -374,7 +388,10 @@ export interface SchoodAIRepository {
   searchWorkspaces(query: string, limit: number): Promise<Workspace[]>;
 
   settings(): Promise<ServiceSettings>;
+  /** A raw write, for tests and dev stacks. The console uses saveSettings. */
   updateSettings(patch: Partial<ServiceSettings>, actor: string): Promise<ServiceSettings>;
+  /** The admin console's save: the launch switch (pricing.launch) always keeps its stored value. */
+  saveSettings(patch: Partial<ServiceSettings>, actor: string): Promise<ServiceSettings>;
   registry(): Promise<Registry>;
   saveProvider(provider: RegistryProvider, actor: string): Promise<void>;
   saveModel(model: RegistryModel, actor: string): Promise<void>;
@@ -384,8 +401,9 @@ export interface SchoodAIRepository {
   recordCalls(rows: CallRecord[]): Promise<void>;
   usage(since: Date): Promise<UsageRow[]>;
 
-  creditBalance(workspaceId: string, grant: number, anchor: string | null): Promise<Balance>;
-  charge(input: { workspaceId: string; userId: string | null; cost: number; creditKey: string; reference: string; grant: number; anchor: string | null }): Promise<ChargeOutcome>;
+  creditBalance(workspaceId: string, sources: CreditSource[]): Promise<Balance>;
+  charge(input: { workspaceId: string; userId: string | null; cost: number; creditKey: string; reference: string; sources: CreditSource[] }): Promise<ChargeOutcome>;
+  /** Back to the source and cycle it came from; `refunded` leaves out credits whose cycle is over. */
   refund(chargeId: string): Promise<{ refunded: number }>;
   grantCredits(input: { workspaceId: string; amount: number; kind: 'pack' | 'adjust'; reference: string; userId: string | null }): Promise<Balance>;
   ledger(workspaceId: string, options: { userId?: string; limit: number }): Promise<LedgerRow[]>;

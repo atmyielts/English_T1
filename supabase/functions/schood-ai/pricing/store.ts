@@ -1,6 +1,7 @@
 import { AI_PLANS, AI_PRODUCTS, COACH_PACK_OF, FULFILLED_KINDS, GIFT_VALID_DAYS, PLAN_PRODUCT_IDS, planById, productOfPlan, SITTING_VALID_DAYS, type CoachFeature } from '../../../../packages/ai-core/src/catalog.ts';
 import { defineStore, type ServiceDb } from '../stores.ts';
 import type { SchoodAIRepository } from '../types.ts';
+import type { Team } from '../coach/store.ts';
 
 // The pricing area's data (migration 20261030500000_schood_ai_pricing.sql). Every write
 // is one SQL function call, so each paid payment is fulfilled once and each gift redeemed
@@ -39,10 +40,14 @@ export interface CatalogRow { planId: string; productId: string; amount: number;
 export interface FulfilReply { ok: boolean; replayed?: boolean; code?: string; payment_id?: string; kind?: FulfilKind; state?: Fulfilment['state']; outcome?: Record<string, unknown> }
 export type RedeemReply =
   | { ok: true; replayed: boolean; gift_id: string; redemption: Record<string, unknown> }
-  | { ok: false; code: 'gift_not_found' | 'gift_used' | 'gift_revoked' | 'gift_expired' | 'account_inactive' | 'no_account_tenant'; expired_at?: string };
+  | { ok: false; code: 'pricing_paused' | 'gift_not_found' | 'gift_used' | 'gift_revoked' | 'gift_expired' | 'account_inactive' | 'no_account_tenant'; expired_at?: string };
 export type TeamSetupReply =
   | { ok: true; replayed: boolean; outcome: Record<string, unknown> }
-  | { ok: false; code: 'not_found' | 'team_not_found' | 'invalid_packs' | 'invalid_name' };
+  | { ok: false; code: 'pricing_paused' | 'not_found' | 'team_not_found' | 'team_suspended' | 'invalid_mode' | 'invalid_packs' | 'invalid_name' };
+/** How an order joins an existing team: 'extend' keeps the larger size, 'add_seats' adds them up. */
+export type TeamMode = 'extend' | 'add_seats';
+/** What one choice would give, exactly: the team's size and end after the setup. */
+export interface TeamOption { team_id: string; name: string; mode: TeamMode; seats: number; valid_until: string }
 
 export interface PricingStore {
   /** The Schood AI plans as the catalogue holds them now (amount, active, product status). */
@@ -56,8 +61,12 @@ export interface PricingStore {
   gift(id: string): Promise<Gift | null>;
   /** Sets a gift's code hash once; true when the stored hash is this one. */
   setGiftHash(giftId: string, hash: string): Promise<boolean>;
-  redeem(hash: string, userId: string, now: Date): Promise<RedeemReply>;
-  teamSetup(input: { paymentId: string; userId: string; name: string | null; packs: string[] | null; teamId: string | null; now: Date }): Promise<TeamSetupReply>;
+  /** Refused with `pricing_paused` while the launch is off, unless `allowPaused` (beta testers and admins). */
+  redeem(hash: string, userId: string, now: Date, allowPaused: boolean): Promise<RedeemReply>;
+  /** Per order waiting for this buyer (payment id): what adding it to each of their teams would give. */
+  teamOptions(userId: string, now: Date): Promise<Record<string, TeamOption[]>>;
+  /** Paused like `redeem`. With `teamId` the order is added to that team (`mode`), else a new team is made. */
+  teamSetup(input: { paymentId: string; userId: string; name: string | null; packs: string[] | null; teamId: string | null; mode: TeamMode; now: Date; allowPaused: boolean }): Promise<TeamSetupReply>;
 }
 
 // --- Postgres ---------------------------------------------------------------------------
@@ -108,32 +117,44 @@ export function createPostgresPricingStore(db: ServiceDb): PricingStore {
       return row ? gift(row) : null;
     },
     async setGiftHash(giftId, hash) { return (await rpc<boolean>('ai_pricing_gift_set_hash', { p_gift: giftId, p_hash: hash })) === true; },
-    async redeem(hash, userId, now) { return await rpc<RedeemReply>('ai_pricing_redeem', { p_hash: hash, p_user: userId, p_now: now.toISOString() }); },
+    async redeem(hash, userId, now, allowPaused) { return await rpc<RedeemReply>('ai_pricing_redeem', { p_hash: hash, p_user: userId, p_now: now.toISOString(), p_allow_paused: allowPaused }); },
+    async teamOptions(userId, now) { return (await rpc<Record<string, TeamOption[]> | null>('ai_pricing_team_options', { p_user: userId, p_now: now.toISOString() })) ?? {}; },
     async teamSetup(input) {
-      return await rpc<TeamSetupReply>('ai_pricing_team_setup', { p_payment: input.paymentId, p_user: input.userId, p_name: input.name, p_packs: input.packs, p_team: input.teamId, p_now: input.now.toISOString() });
+      return await rpc<TeamSetupReply>('ai_pricing_team_setup', { p_payment: input.paymentId, p_user: input.userId, p_name: input.name, p_packs: input.packs, p_team: input.teamId, p_now: input.now.toISOString(), p_mode: input.mode, p_allow_paused: input.allowPaused });
     },
   };
 }
 
 // --- Memory twin ------------------------------------------------------------------------
-export interface MemoryPayment { id: string; userId: string | null; planId: string; productId: string; status: string; createdAt: string }
+export interface MemoryPayment { id: string; userId: string | null; planId: string; productId: string; status: string; purchaseType: string; createdAt: string }
 export interface MemoryPricingWorld {
   /** Core's repository: personal workspaces and pack credits (ai_credit_grant's twin). */
   repo?: Pick<SchoodAIRepository, 'ensurePersonalWorkspace' | 'grantCredits'>;
   /** What payment fulfilment and a Plus gift write: an entitlement to these products for N days (null: no end). */
   grantProducts?(userId: string, productIds: string[], days: number | null, source: 'click' | 'gift'): void;
   /** The coach engine's teams (Coach Team setup). */
-  coach?: { createTeam(input: { name: string; managerId: string; packs: string[]; seats: number; validUntil: string; source: string; createdBy: string }): Promise<{ id: string; validUntil: string }>; addTeamMember(teamId: string, userId: string, role: 'manager'): Promise<void> };
+  coach?: { createTeam(input: { name: string; managerId: string; packs: string[]; seats: number; validUntil: string; source: string; createdBy: string }): Promise<{ id: string; validUntil: string }>; addTeamMember(teamId: string, userId: string, role: 'manager'): Promise<void>; teamsOf(userId: string): Promise<{ team: Team }[]> };
   inactiveUsers?: Set<string>;
 }
 export interface MemoryPricingStore extends PricingStore {
   /** A payment marked paid, as the Click webhook leaves it (plan purchases also get their entitlement, as fulfilment does). */
-  pay(input: { userId: string; plan: string; status?: string; id?: string }): MemoryPayment;
-  /** The catalogue part of ai_pricing_launch: self-serve plans on or off sale. */
+  pay(input: { userId: string; plan: string; status?: string; id?: string; purchaseType?: string }): MemoryPayment;
+  /** ai_pricing_launch's part here: self-serve plans on or off sale, and gifts and team orders open or paused. */
   setOnSale(on: boolean): void;
+  /** A team as this area sees it (the coach twin has no update): support suspends or ends it, time runs out. */
+  patchTeam(teamId: string, patch: Partial<Pick<Team, 'seats' | 'status' | 'validUntil'>>): void;
   payments: MemoryPayment[];
 }
 const PAID = new Set(['paid', 'success', 'completed']);
+const MAX_TEAM_SEATS = 10_000;
+
+/** ai_pricing_team_terms: value kept in seat-days. Null when the team would be larger than a team can be. */
+function teamTerms(team: Pick<Team, 'seats' | 'status' | 'validUntil'>, order: { seats: number; days: number }, mode: TeamMode, at: Date): { seats: number; validUntil: string } | null {
+  const seats = mode === 'add_seats' ? team.seats + order.seats : Math.max(team.seats, order.seats);
+  if (seats > MAX_TEAM_SEATS) return null;
+  const left = team.status === 'ended' ? 0 : Math.max(0, Date.parse(team.validUntil) - at.getTime());
+  return { seats, validUntil: new Date(at.getTime() + (left * team.seats + order.days * 86_400_000 * order.seats) / seats).toISOString() };
+}
 
 export function createMemoryPricingStore(options: { now?: () => Date; world?: MemoryPricingWorld } = {}): MemoryPricingStore {
   const now = options.now ?? (() => new Date());
@@ -143,6 +164,10 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
   const gifts = new Map<string, Gift>();
   const sale = new Map<string, boolean>(AI_PLANS.map((plan) => [plan.id, false]));
   let productsOn = false;
+  const teamPatches = new Map<string, Partial<Pick<Team, 'seats' | 'status' | 'validUntil'>>>();
+  const managedTeams = async (userId: string): Promise<Team[]> => (await world.coach?.teamsOf(userId) ?? []).map(({ team }) => ({ ...team, ...teamPatches.get(team.id) })).filter((team) => team.managerId === userId);
+  const patchTeam = (teamId: string, patch: Partial<Pick<Team, 'seats' | 'status' | 'validUntil'>>) => { teamPatches.set(teamId, { ...teamPatches.get(teamId), ...patch }); };
+  const orderOf = (row: Fulfilment) => ({ seats: Number(row.outcome.seats ?? 5), days: Number(row.outcome.days ?? 30) });
   const clone = <T>(value: T): T => structuredClone(value);
   const iso = () => now().toISOString();
 
@@ -155,9 +180,10 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
     const kind = plan.kind as FulfilKind;
     const row: Fulfilment = { paymentId: payment.id, userId: payment.userId, planId: plan.id, kind, state: 'done', outcome: {}, createdAt: iso(), appliedAt: null };
     fulfilments.set(payment.id, row);
-    if (!payment.userId || payment.productId !== productOfPlan(plan).id) {
+    const refusal = !payment.userId ? 'no_buyer' : payment.productId !== productOfPlan(plan).id ? 'product_mismatch' : !['plan', 'subscription'].includes(payment.purchaseType) ? 'not_a_plan_purchase' : null;
+    if (!payment.userId || refusal) {
       row.state = 'refused';
-      row.outcome = { code: payment.userId ? 'product_mismatch' : 'no_buyer' };
+      row.outcome = { code: refusal, purchase_type: payment.purchaseType };
       return { ok: false, code: String(row.outcome.code), payment_id: payment.id };
     }
     if (kind === 'credits') {
@@ -189,11 +215,12 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
 
   return {
     payments,
-    pay({ userId, plan: slug, status = 'paid', id = crypto.randomUUID() }) {
+    patchTeam,
+    pay({ userId, plan: slug, status = 'paid', id = crypto.randomUUID(), purchaseType = 'plan' }) {
       const plan = AI_PLANS.find((entry) => entry.slug === slug);
       if (!plan) throw new Error(`unknown plan ${slug}`);
       const product = productOfPlan(plan);
-      const payment: MemoryPayment = { id, userId, planId: plan.id, productId: product.id, status, createdAt: iso() };
+      const payment: MemoryPayment = { id, userId, planId: plan.id, productId: product.id, status, purchaseType, createdAt: iso() };
       payments.push(payment);
       // Payment fulfilment (Click → entitlements) grants the product and the bundle's members.
       if (PAID.has(status)) world.grantProducts?.(userId, [product.id, ...(product.bundle ?? [])], plan.days, 'click');
@@ -230,7 +257,8 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
       if (!row.codeHash && ![...gifts.values()].some((other) => other.codeHash === hash)) row.codeHash = hash;
       return row.codeHash === hash;
     },
-    async redeem(hash, userId, at) {
+    async redeem(hash, userId, at, allowPaused) {
+      if (!productsOn && !allowPaused) return { ok: false, code: 'pricing_paused' };
       const row = [...gifts.values()].find((entry) => entry.codeHash === hash);
       if (!row) return { ok: false, code: 'gift_not_found' };
       if (row.status === 'redeemed') return row.redeemedBy === userId ? { ok: true, replayed: true, gift_id: row.id, redemption: clone(row.redemption) } : { ok: false, code: 'gift_used' };
@@ -251,20 +279,46 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
       }
       return { ok: true, replayed: false, gift_id: row.id, redemption: clone(row.redemption) };
     },
-    async teamSetup({ paymentId, userId, name, packs, teamId, now: at }) {
+    async teamOptions(userId, at) {
+      const teams = (await managedTeams(userId)).filter((team) => team.status !== 'suspended').sort((a, b) => a.createdAt.localeCompare(b.createdAt));
+      const out: Record<string, TeamOption[]> = {};
+      for (const row of fulfilments.values()) {
+        if (row.userId !== userId || row.kind !== 'coach_team' || row.state !== 'awaiting_setup') continue;
+        const options = teams.flatMap((team) => (['extend', 'add_seats'] as const).flatMap((mode) => {
+          const terms = teamTerms(team, orderOf(row), mode, at);
+          return terms ? [{ team_id: team.id, name: team.name, mode, seats: terms.seats, valid_until: terms.validUntil }] : [];
+        }));
+        if (options.length) out[row.paymentId] = options;
+      }
+      return out;
+    },
+    async teamSetup({ paymentId, userId, name, packs, teamId, mode, now: at, allowPaused }) {
+      if (!productsOn && !allowPaused) return { ok: false, code: 'pricing_paused' };
       const row = fulfilments.get(paymentId);
       if (!row || row.kind !== 'coach_team' || row.userId !== userId) return { ok: false, code: 'not_found' };
       if (row.state === 'done') return { ok: true, replayed: true, outcome: clone(row.outcome) };
       if (row.state !== 'awaiting_setup') return { ok: false, code: 'not_found' };
-      if (teamId) return { ok: false, code: 'team_not_found' };
+      if (teamId) {
+        const team = (await managedTeams(userId)).find((entry) => entry.id === teamId);
+        if (row.state !== 'awaiting_setup') return { ok: true, replayed: true, outcome: clone(row.outcome) }; // another tab, meanwhile
+        if (!team) return { ok: false, code: 'team_not_found' };
+        if (team.status === 'suspended') return { ok: false, code: 'team_suspended' };
+        const terms = teamTerms(team, orderOf(row), mode, at);
+        if (!terms) return { ok: false, code: 'invalid_mode' };
+        patchTeam(team.id, { seats: terms.seats, status: 'active', validUntil: terms.validUntil });
+        row.state = 'done';
+        row.outcome = { ...row.outcome, team_id: team.id, team_seats: terms.seats, valid_until: terms.validUntil };
+        row.appliedAt = at.toISOString();
+        return { ok: true, replayed: false, outcome: clone(row.outcome) };
+      }
       if (!packs?.length || packs.length > 6) return { ok: false, code: 'invalid_packs' };
       if (!name || name.trim().length < 2 || name.trim().length > 80) return { ok: false, code: 'invalid_name' };
       if (!world.coach) throw new Error('memory pricing store: no coach store for teams');
       row.state = 'done';
-      const days = Number(row.outcome.days ?? 30), seats = Number(row.outcome.seats ?? 5);
+      const { days, seats } = orderOf(row);
       const team = await world.coach.createTeam({ name: name.trim(), managerId: userId, packs, seats, validUntil: new Date(at.getTime() + days * 86_400_000).toISOString(), source: 'order', createdBy: userId });
       await world.coach.addTeamMember(team.id, userId, 'manager');
-      row.outcome = { ...row.outcome, team_id: team.id, valid_until: team.validUntil };
+      row.outcome = { ...row.outcome, team_id: team.id, team_seats: seats, valid_until: team.validUntil };
       row.appliedAt = at.toISOString();
       return { ok: true, replayed: false, outcome: clone(row.outcome) };
     },

@@ -5,6 +5,7 @@ import { supabase } from '../lib/supabase';
 import { getMe, trialClaim, trialStatus, type BillingPlan, type TrialStatusResponse } from '../lib/platformClient';
 import { filterVisibleProducts, isArchivedProduct, isArchivedProductSlug, productSlug } from '../lib/productVisibility';
 import { isExternalUrl, sanitizeReturnTo } from '../lib/returnTo';
+import { isSchoodAi } from '../lib/schoodAi';
 import { SiteHeader, type SiteHeaderAction } from '../components/layout/SiteHeader';
 import { SeoHead, createBreadcrumbSchema, createOrganizationSchema, createWebPageSchema } from '../components/seo/SeoHead';
 import { useI18n } from '../i18n';
@@ -332,6 +333,7 @@ export const PricingPage: React.FC = () => {
     [plansByProduct, selectedProduct],
   );
   const selectedIsBundle = selectedProduct ? isBundleProduct(selectedProduct) : false;
+  const selectedIsSchoodAi = isSchoodAi(selectedProduct);
 
   useEffect(() => {
     if (!sessionChecked) return;
@@ -366,7 +368,7 @@ export const PricingPage: React.FC = () => {
       } catch {
         if (!cancelled) setEntitled(false);
       }
-      if (isBundleProduct(selectedProduct)) return;
+      if (isBundleProduct(selectedProduct) || isSchoodAi(selectedProduct)) return;
       try {
         setTrialLoading(true);
         const info = await trialStatus(session.accessToken, selectedProduct.id);
@@ -529,6 +531,8 @@ export const PricingPage: React.FC = () => {
     const limits = getPlanLimits(p, t);
     const included = getPlanIncludedProducts(p, productMap, product.id);
     const recommended = isRecommended(p);
+    // Schood AI marks its cheapest plan per month, not its best seller.
+    const badge = t(isSchoodAi(product) ? 'pricing.plan.lowestPerMonth' : 'pricing.plan.popular');
     const desc = getPlanDescription(p);
     const separately = included.length > 0 ? separatePrice(includedIdsOf(p), plansByProduct, p.duration_days, p.currency) : null;
     const Icon = recommended ? Crown : Check;
@@ -557,7 +561,7 @@ export const PricingPage: React.FC = () => {
             <div className="shrink-0 flex items-center gap-2">
               {recommended ? (
                 <span className="inline-flex items-center text-xs font-bold bg-emerald-600 text-white rounded-full px-3 py-1">
-                  {t('pricing.plan.popular')}
+                  {badge}
                 </span>
               ) : null}
               <div
@@ -565,7 +569,7 @@ export const PricingPage: React.FC = () => {
                   'w-9 h-9 rounded-2xl flex items-center justify-center text-white',
                   recommended ? 'bg-emerald-600' : 'bg-gray-900',
                 ].join(' ')}
-                title={recommended ? t('pricing.plan.popular') : t('plans.choosePlan')}
+                title={recommended ? badge : t('plans.choosePlan')}
               >
                 <Icon size={18} />
               </div>
@@ -749,13 +753,13 @@ export const PricingPage: React.FC = () => {
           </div>
         ) : null}
 
-        {selectedProduct && selectedIsBundle ? (
+        {selectedProduct && (selectedIsBundle || selectedIsSchoodAi) ? (
           <div className="mt-6 bg-white/80 border border-gray-900/15 rounded-2xl p-4 text-sm text-gray-700">
-            {t('pricing.bundle.noTrial')}
+            {t(selectedIsSchoodAi ? 'pricing.schoodAi.noTrial' : 'pricing.bundle.noTrial')}
           </div>
         ) : null}
 
-        {selectedProduct && !selectedIsBundle ? (
+        {selectedProduct && !selectedIsBundle && !selectedIsSchoodAi ? (
           <div className="mt-6 bg-blue-50/80 border border-blue-200 rounded-2xl p-4 text-blue-900" data-testid="trial-box">
             <div className="font-semibold">{t('pricing.trial.title')}</div>
             {!session ? (

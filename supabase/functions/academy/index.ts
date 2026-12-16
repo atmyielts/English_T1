@@ -29,6 +29,7 @@ import {
 } from "../_shared/academy-teacher-flow.ts";
 import * as academyAccessPolicy from "./access.ts";
 import {validateAcademyMutationBranches} from "./mutation-branches.ts";
+import {refuseServiceProduct} from "./service-products.ts";
 import {resolveAcademyContactSaveTarget,academyContactSavePayload,ContactSaveTargetError} from "./contact-save.ts";
 import {readAcademyScopedDirectory,ScopedDirectoryError} from "./scoped-directory.ts";
 import {runAcademyStaffCommand,readAcademyStaffDirectory,staffAccessActions,StaffAccessError} from "./staff-access.ts";
@@ -10141,6 +10142,8 @@ const handleAcademyRequestCore = async (req: Request, setBoundaryCheck: (check: 
           const validClassroomIds = await loadValidAcademyClassroomIds(sb, academyId, [resourceId]);
           if (!validClassroomIds.has(resourceId)) return json(404, { error: "Classroom not found" });
         }
+        const serviceRefusal = await refuseServiceProduct(makeOfficeClient({}), userId, resourceType, resourceId);
+        if (serviceRefusal) return json(serviceRefusal.status, { error: serviceRefusal.error, error_code: serviceRefusal.error_code });
 
         const payload = {
           academy_id: academyId,
@@ -10258,6 +10261,8 @@ const handleAcademyRequestCore = async (req: Request, setBoundaryCheck: (check: 
 
         if (!contactRow?.id) return json(404, { error: "Contact not found" });
         await ensureContactInAccessScope(sb, academyId, access, contactId);
+        const serviceRefusal = await refuseServiceProduct(makeOfficeClient({}), userId, resourceType, resourceId);
+        if (serviceRefusal) return json(serviceRefusal.status, { error: serviceRefusal.error, error_code: serviceRefusal.error_code });
 
         const durationDays = positiveIntOrNull(body?.duration_days);
         const startsAt = new Date();

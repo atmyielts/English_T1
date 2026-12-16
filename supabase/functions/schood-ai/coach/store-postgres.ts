@@ -1,5 +1,6 @@
 import type { MasteryState } from '../../../../packages/coach-packs/src/mod.ts';
 import type { CardState, Certificate, Claimed, CoachStore, Enrollment, SavedScript, Schedule, ScoreRow, Session, Team, TeamMember, Turn } from './store.ts';
+import { JOIN_REFUSALS } from './store.ts';
 
 // The coach tables through the service role (supabase-js query builder). The
 // schood-ai function has already authorised every call; atomic steps (claiming due
@@ -58,7 +59,7 @@ const savedScript = (row: Row): SavedScript => ({
   id: String(row.id), userId: String(row.user_id), pack: String(row.pack), title: String(row.title ?? ''), input: obj(row.input) as Record<string, string>, script: obj(row.script),
   createdAt: String(row.created_at), updatedAt: String(row.updated_at ?? row.created_at),
 });
-const member = (row: Row): TeamMember => ({ teamId: String(row.team_id), userId: String(row.user_id), role: row.role as TeamMember['role'], status: row.status as TeamMember['status'], joinedAt: String(row.joined_at) });
+const member = (row: Row): TeamMember => ({ teamId: String(row.team_id), userId: String(row.user_id), role: row.role as TeamMember['role'], status: row.status as TeamMember['status'], joinedAt: String(row.joined_at), removedAt: row.removed_at ? String(row.removed_at) : null });
 const card = (row: Row): CardState => ({ cardId: String(row.card_id), srs: obj(row.srs), dueAt: String(row.due_at), reps: Number(row.reps ?? 0), lapses: Number(row.lapses ?? 0) });
 const masteryRow = (row: Row): MasteryState => ({
   node: String(row.node), level: num(row.level), mastery: Number(row.mastery ?? 0), evidence: Number(row.evidence ?? 0), lastScore: num(row.last_score), lastAt: str(row.last_at),
@@ -280,7 +281,7 @@ export function createPostgresCoachStore(db: CoachDatabase): CoachStore {
     async joinTeam(code, userId, at) {
       const result = await db.rpc('coach_team_join', { p_code: code, p_user: userId, p_now: at });
       if (result.error) {
-        const known = ['invite_not_found', 'invite_expired', 'team_inactive', 'team_full'].find((reason) => result.error!.message.includes(reason));
+        const known = JOIN_REFUSALS.find((reason) => result.error!.message.includes(reason));
         throw new Error(known ?? `db: ${result.error.message}`);
       }
       return member(obj(result.data));
