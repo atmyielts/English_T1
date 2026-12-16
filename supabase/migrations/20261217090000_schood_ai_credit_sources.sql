@@ -22,6 +22,9 @@
 --    its balance is neither shown nor spendable meanwhile. Charges use the sources whose cycle
 --    ends first, then packs. A refund goes back to the source and cycle it came from; when that
 --    cycle is over, the returned credits have expired with it.
+--    A refunded payment (20261030500000, ai_pricing_refund) ends or shortens a source. The function
+--    remembers plans for about a minute, so for three minutes an end later than the one the refund
+--    left is not believed: it neither starts a cycle nor adds credits.
 -- 2. The account's old plan balance (ai_credit_accounts.plan_balance, closed test accounts only)
 --    is expired in the ledger the first time the account is read by sources, and every source held
 --    then starts its own cycle. Packs stay on the account and are not touched.
@@ -46,10 +49,13 @@ create table if not exists public.ai_credit_sources (
   balance integer not null check (balance >= 0),
   -- The end of the entitlement when it was last seen; null when it has none.
   paid_through timestamptz,
+  -- When a refund last ended or shortened it.
+  refunded_at timestamptz,
   updated_at timestamptz not null default now(),
   primary key (workspace_id, source_key),
   check (cycle_end > cycle_start)
 );
+alter table public.ai_credit_sources add column if not exists refunded_at timestamptz;
 alter table public.ai_credit_sources enable row level security;
 revoke all on public.ai_credit_sources from anon, authenticated;
 revoke insert, update, delete, truncate on public.ai_credit_sources from service_role;
@@ -144,6 +150,8 @@ begin
     select * into s from public.ai_credit_sources c where c.workspace_id = p_workspace and c.source_key = src.source_key for update;
     held := found;
     granted_row := null;
+    -- Read before its refund.
+    continue when held and s.refunded_at > p_now - interval '3 minutes' and coalesce(src.ends_at > s.paid_through + interval '1 second', src.ends_at is null);
     -- d) Paid for again after running out.
     restarted := held and src.prorate and coalesce(src.starts_at >= s.paid_through, false);
     if held and not restarted and p_now < s.cycle_end then

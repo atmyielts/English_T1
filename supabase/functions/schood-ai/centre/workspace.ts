@@ -47,11 +47,12 @@ export async function academies(ctx: RequestContext) {
 }
 
 /**
- * A Centre or Centre Pro product serves one centre, its owner's earliest active one (plan.ts), so a
- * further centre would have no plan. Support can give it a contract, or suspend the first centre.
+ * A Centre or Centre Pro product serves one centre, its owner's earliest active one without a running
+ * contract (plan.ts), so a further centre would have no plan. Support can give it a contract, or
+ * suspend the first centre. A centre with a contract does not use the product, so it is in nobody's way.
  */
 async function requireFreePlan(ctx: RequestContext, ownerId: string): Promise<void> {
-  if (await ctx.repo.centreServedBy(ownerId)) {
+  if (await ctx.repo.centreServedBy(ownerId, ctx.now())) {
     throw new SchoodAIError('centre_plan_in_use', 'One Centre plan serves one centre, and this owner already has one. Ask Schood support for a contract for another centre.', 409);
   }
 }
@@ -60,7 +61,7 @@ async function requireFreePlan(ctx: RequestContext, ownerId: string): Promise<vo
  * POST centre/create
  *   { academy_id }                        link an Academy tenant the caller owns or runs (checked through Academy's API);
  *   { name, owner_user_id, contract_until? } a Schood admin creates one (Enterprise when contract_until is given).
- * 409 centre_plan_in_use when the owner already has an active centre, except with a contract.
+ * 409 centre_plan_in_use when the owner already has an active centre without a contract, unless this one gets a contract.
  * An admin's reply says when access starts (`access`, see accessStart): before launch, not yet.
  */
 export async function create(ctx: RequestContext) {

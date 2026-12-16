@@ -4,7 +4,7 @@ import type {
   ActionRow, AuditRow, AuthUser, Balance, LearningEventRow, NotifyPrefs, SystemRunRow, CallRecord, ChargeOutcome, GenerationRow, LearningEvent, LedgerRow, Member, Message, NotifyDecision, PageQuery, PageRevisionRow, PageRow, ReportRow,
   HeldProducts, SchoodAIRepository, ServiceSettings, SpecialistRow, Thread, UsageRow, UserProfile, Workspace,
 } from './types.ts';
-import { DEFAULT_NOTIFY_PREFS, GRANTING_SOURCES } from './types.ts';
+import { contractRuns, DEFAULT_NOTIFY_PREFS, GRANTING_SOURCES } from './types.ts';
 
 // The Postgres repository, through the service role. Credits, caps and notifications
 // go through the SECURITY DEFINER functions of 20261030100000_schood_ai_core.sql;
@@ -135,9 +135,9 @@ export function createSchoodAIRepository(user: (token: string) => Promise<AuthUs
       const row = check<Row | null>(await db.from('ai_workspaces').select('*').eq('id', id).maybeSingle());
       return row ? workspace(row) : null;
     },
-    async centreServedBy(ownerId) {
-      const rows = check<Row[]>(await db.from('ai_workspaces').select('id').eq('owner_id', ownerId).eq('kind', 'centre').eq('status', 'active').order('created_at', { ascending: true }).order('id', { ascending: true }).limit(1));
-      return rows[0] ? String(rows[0].id) : null;
+    async centreServedBy(ownerId, now) {
+      const rows = check<Row[]>(await db.from('ai_workspaces').select('*').eq('owner_id', ownerId).eq('kind', 'centre').eq('status', 'active').order('created_at', { ascending: true }).order('id', { ascending: true }).limit(200));
+      return rows.map(workspace).find((row) => !contractRuns(row, now))?.id ?? null;
     },
     async membership(workspaceId, userId) {
       const row = check<Row | null>(await db.from('ai_workspace_members').select('*').eq('workspace_id', workspaceId).eq('user_id', userId).maybeSingle());

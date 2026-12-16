@@ -4,7 +4,7 @@ import type {
   ActionRow, AuditRow, Balance, CallRecord, ChargeOutcome, CreditSource, GenerationRow, LearningEvent, LearningEventRow, Member, NotifyPrefs, SystemRunRow, Message, NotifyDecision, PageRevisionRow, PageRow, ReportRow,
   SchoodAIRepository, ServiceSettings, SpecialistRow, Thread, UserProfile, Workspace,
 } from './types.ts';
-import { DEFAULT_NOTIFY_PREFS, GRANTING_SOURCES } from './types.ts';
+import { contractRuns, DEFAULT_NOTIFY_PREFS, GRANTING_SOURCES } from './types.ts';
 
 // In-memory repository for tests and local development. Never used by the deployed
 // function. Mirrors the migrations' behaviour: a 30-day credit cycle per source (the rules of
@@ -21,7 +21,7 @@ export const SEED_REGISTRY: Registry = {
   routes: [{ key: 'default', modelKeys: ['openrouter/google/gemma-4-31b-it:free'], requiredCapabilities: [], requireNoTraining: false, maxOutputTokens: null, temperature: null, enabled: true }],
 };
 
-interface StoredSource { start: number; end: number; granted: number; balance: number; paidThrough: number | null }
+interface StoredSource { start: number; end: number; granted: number; balance: number; paidThrough: number | null; /** When a refund last ended or shortened it. */ refundedAt?: number }
 interface Account { pack: number; sources: Map<string, StoredSource> }
 interface LedgerEntry { id: number; workspaceId: string; userId: string | null; kind: string; bucket: 'plan' | 'pack'; delta: number; balanceAfter: number; creditKey: string | null; chargeId: string | null; reference: string | null; sourceKey: string | null; sourceCycle: number | null; createdAt: string }
 export interface MemoryUser { id: string; email?: string; role?: string; isActive?: boolean; telegramChatId?: string | null; name?: string | null; products?: string[]; /** By product id; a sale (`click`) when absent. */ productSources?: Record<string, string>; productStarts?: Record<string, string>; productEnds?: Record<string, string | null>; permissions?: string[]; timeZone?: string }
@@ -73,6 +73,8 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
       const base = { workspaceId, userId: null, bucket: 'plan' as const, creditKey: null, chargeId: null, sourceKey: source.key };
       const stored = a.sources.get(source.key), start = source.start ? Date.parse(source.start) : null, end = source.end ? Date.parse(source.end) : null;
       const granted = (reference: string) => ledger.some((row) => row.workspaceId === workspaceId && row.kind === 'grant' && row.reference === reference);
+      // Read before its refund: an end later than the one the refund left is not believed for three minutes.
+      if (stored?.refundedAt !== undefined && stored.refundedAt > t - 3 * 60_000 && stored.paidThrough !== null && (end === null || end > stored.paidThrough + 1000)) continue;
       // d) Prorated and paid for again after running out: a new cycle from the new period's start.
       const restarted = !!stored && source.prorate === true && start !== null && stored.paidThrough !== null && start >= stored.paidThrough;
       // a) Running: whatever the start says now, the cycle stands; a higher amount adds the difference once.
@@ -102,6 +104,54 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
     }
     return a;
   }
+  // What a refunded payment does to credits (ai_pricing_refund in 20261030500000).
+  const refunds = {
+    /** ai_pricing_pack_left: the pack's unspent credits, oldest pack spent first. */
+    packLeft(workspaceId: string, reference: string): number {
+      const rows = ledger.filter((row) => row.workspaceId === workspaceId && row.bucket === 'pack');
+      const spent = -rows.filter((row) => row.kind === 'charge' || row.kind === 'refund').reduce((sum, row) => sum + row.delta, 0);
+      let before = 0;
+      for (const row of rows.filter((entry) => entry.kind === 'pack' || entry.kind === 'adjust')) {
+        const size = row.delta + rows.filter((entry) => entry.kind === 'expire' && entry.reference?.startsWith(`refund:${row.reference}:`)).reduce((sum, entry) => sum + entry.delta, 0);
+        before += size;
+        if (row.kind === 'pack' && row.reference === reference) return Math.max(0, Math.min(size, before - spent));
+      }
+      return 0;
+    },
+    /** ai_pricing_take_credits: takes them and says how many. */
+    takePack(workspaceId: string, reference: string): number {
+      const a = account(workspaceId), taken = Math.min(a.pack, refunds.packLeft(workspaceId, reference));
+      if (taken <= 0) return 0;
+      a.pack -= taken;
+      const n = ledger.filter((row) => row.workspaceId === workspaceId && row.kind === 'expire' && row.reference?.startsWith(`refund:${reference}:`)).length + 1;
+      write({ workspaceId, userId: null, kind: 'expire', bucket: 'pack', delta: -taken, balanceAfter: a.pack, creditKey: null, chargeId: null, reference: `refund:${reference}:${n}` });
+      return taken;
+    },
+    /** ai_pricing_stop_credits: the credits of a plan, pass, family place or team seat whose days were taken back. */
+    stopSource(input: { paymentId: string; ownerIds: string[]; key: string; until: number; close: boolean; prorate: boolean }) {
+      const t = now().getTime();
+      for (const ws of [...workspaces.values()].filter((entry) => input.ownerIds.includes(entry.ownerId ?? '') && (entry.kind === 'personal' || input.key.startsWith('plan:centre')))) {
+        const a = account(ws.id), stored = a.sources.get(input.key);
+        if (!stored) {
+          if (input.close) a.sources.set(input.key, { start: t - 1000, end: t, granted: 0, balance: 0, paidThrough: input.until, refundedAt: t });
+          continue;
+        }
+        let back = 0;
+        if (stored.end > t && input.close) {
+          back = stored.balance;
+          stored.end = Math.max(t, stored.start + 1000);
+        } else if (stored.end > t && input.prorate && stored.paidThrough !== null && input.until < stored.paidThrough) {
+          const share = (to: number) => Math.max(0, Math.min(1, (to - stored.start) / CYCLE_MS)), covered = share(stored.paidThrough);
+          const granted = covered > 0 ? Math.ceil(stored.granted * share(input.until) / covered) : stored.granted;
+          if (granted < stored.granted) { back = Math.min(stored.balance, stored.granted - granted); stored.granted = granted; }
+        }
+        stored.balance -= back;
+        if (back) write({ workspaceId: ws.id, userId: null, kind: 'expire', bucket: 'plan', delta: -back, balanceAfter: stored.balance, creditKey: null, chargeId: null, reference: `expire:${input.key}:${Math.round(stored.start / 1000)}:refunded:${input.paymentId}`, sourceKey: input.key, sourceCycle: stored.start });
+        stored.paidThrough = stored.paidThrough === null ? input.until : Math.min(stored.paidThrough, input.until);
+        stored.refundedAt = t;
+      }
+    },
+  };
   function localParts(timeZone: string, at: Date = now()) {
     const parts = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(at).map((part) => [part.type, part.value]));
     return { day: `${parts.year}-${parts.month}-${parts.day}`, hour: Number(parts.hour), minute: Number(parts.minute) };
@@ -139,7 +189,7 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
     },
     workspace: (id) => Promise.resolve(workspaces.has(id) ? structuredClone(workspaces.get(id)!) : null),
     // In the order they were made, as created_at.
-    centreServedBy: (ownerId) => Promise.resolve([...workspaces.values()].find((ws) => ws.kind === 'centre' && ws.ownerId === ownerId && ws.status === 'active')?.id ?? null),
+    centreServedBy: (ownerId, now) => Promise.resolve([...workspaces.values()].find((ws) => ws.kind === 'centre' && ws.ownerId === ownerId && ws.status === 'active' && !contractRuns(ws, now))?.id ?? null),
     membership: (workspaceId, userId) => Promise.resolve(members.has(memberKey(workspaceId, userId)) ? { ...members.get(memberKey(workspaceId, userId))! } : null),
     memberships: (userId) => Promise.resolve([...members.values()].filter((m) => m.userId === userId).map((m) => ({ member: { ...m }, workspace: structuredClone(workspaces.get(m.workspaceId)!) }))),
     updateWorkspace(id, patch) {
@@ -455,5 +505,5 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
     },
     specialist(workspaceId: string, row: SpecialistRow) { specialists.set(workspaceId, [...(specialists.get(workspaceId) ?? []), row]); },
   };
-  return { repository, seed, ledger, calls, audit, learning, workspaces, members, threads, messages, actions, generations, reports, accounts, pages, revisions };
+  return { repository, refunds, seed, ledger, calls, audit, learning, workspaces, members, threads, messages, actions, generations, reports, accounts, pages, revisions };
 }

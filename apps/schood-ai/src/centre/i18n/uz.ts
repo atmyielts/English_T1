@@ -915,6 +915,7 @@ export const uz: Record<CentreKey, string> = {
   'error.academy_unavailable': 'Academy hozir javob bermayapti. Birozdan so‘ng qayta urinib ko‘ring.',
   'error.academy_role_required': 'Bu Academy’ni faqat uning egasi yoki administratori ulay oladi.',
   'error.academy_already_linked': 'Bu Academy’da allaqachon Schood AI markazi bor. Uning egasidan taklifnoma so‘rang.',
+  'error.centre_plan_in_use': 'Bitta markaz tarifi bitta markazga xizmat qiladi, bu egada esa markaz allaqachon bor. Yana bir markazni Schood qo‘llab-quvvatlash xizmati ochib berishi mumkin.',
   'error.admin_required': 'Buni faqat Schood administratorlari bajara oladi.',
   'error.owner_not_found': 'Bunday ega akkaunti mavjud emas.',
   'error.owner_protected': 'Egani bu yerda o‘zgartirib bo‘lmaydi.',

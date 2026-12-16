@@ -288,6 +288,7 @@ export const en = {
   'error.centre_required': 'Open your centre’s workspace for this.', 'error.academy_not_linked': 'This centre is not connected to Academy.', 'error.academy_forbidden': 'Your Academy role does not allow this.',
   'error.academy_not_found': 'Academy could not find that.', 'error.academy_conflict': 'Academy refused this change.', 'error.academy_unavailable': 'Academy is not answering right now. Try again soon.',
   'error.academy_role_required': 'Only an owner or admin of this Academy can connect it.', 'error.academy_already_linked': 'This Academy already has a Schood AI centre. Ask its owner for an invite.',
+  'error.centre_plan_in_use': 'One Centre plan serves one centre, and this owner already has one. Schood support can set up another centre.',
   'error.admin_required': 'Only Schood admins can do this.', 'error.owner_not_found': 'That owner account does not exist.', 'error.owner_protected': 'The owner cannot be changed here.',
   'error.invite_invalid': 'This invite code is not valid.', 'error.invite_revoked': 'This invite was withdrawn.', 'error.invite_expired': 'This invite has expired.', 'error.invite_used_up': 'This invite has been used up.',
   'error.seats_full': 'All teacher seats are taken. Ask Schood for more seats.', 'error.students_full': 'All student places are taken. Ask Schood for more places.',

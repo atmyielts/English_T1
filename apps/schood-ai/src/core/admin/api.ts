@@ -1,4 +1,6 @@
 import { api } from '../api.ts';
+import type { AccessView } from './access.ts';
+import type { RefundAnswer, RefundPaymentView } from './refund.ts';
 
 // The admin console's calls (supabase/functions/schood-ai/admin/mod.ts). Every
 // call needs the existing admin permission and its MFA policy; refusals come back
@@ -38,6 +40,12 @@ export const adminApi = {
     api<{ workspace: AdminWorkspace }>('admin/workspaces', { method: 'PATCH', body: { id, ...patch } }).then((r) => r.workspace),
   grant: (workspaceId: string, amount: number, reference: string, note: string) =>
     api<{ balance: { plan: number; pack: number; total: number } }>('admin/credits', { method: 'POST', body: { workspace_id: workspaceId, amount, reference, note: note || undefined } }).then((r) => r.balance),
+  refundPreview: (payment: string) => api<{ payment: RefundPaymentView; refund: RefundAnswer }>('admin/refund', { query: { payment } }),
+  refund: (paymentId: string, reason: string) => api<{ refund: RefundAnswer }>('admin/refund', { method: 'POST', body: { payment_id: paymentId, reason, confirm: true } }).then((r) => r.refund),
+  createCentre: (body: { name: string; owner_user_id: string; contract_until?: string }) =>
+    api<{ workspace: { id: string; name: string }; created: boolean; access?: AccessView }>('centre/create', { method: 'POST', body }),
+  createTeam: (body: { name: string; manager_id: string; packs: string[]; seats: number; days: number }) =>
+    api<{ team: { id: string; name: string }; access?: AccessView }>('coach/team-create', { method: 'POST', body }),
   reports: (status: ReportView['status']) => api<{ reports: ReportView[] }>('admin/reports', { query: { status } }).then((r) => r.reports),
   reviewReport: (id: string, status: 'reviewed' | 'dismissed') => api('admin/reports', { method: 'PATCH', body: { id, status } }),
   audit: (filter: { event?: string; workspace_id?: string; before?: number }) =>

@@ -12,7 +12,8 @@ import { pricingStore } from './store.ts';
 // seams/pricing-engage.ts. See docs/product/44_SCHOOD_AI.md and the two CONTRACT.md files.
 
 // Paid payments nobody came back for (a closed tab after paying) are fulfilled within
-// five minutes; the person's own return to /pricing/done does it at once. Idempotent.
+// five minutes; the person's own return to /pricing/done does it at once. The same job stops what
+// a payment marked `refunded` gave. Idempotent.
 registerSystemJob('pricing.sync', {
   area: 'pricing',
   schedule: { everyMinutes: 5 },

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { ArrowUpRight, BadgeCheck, Building2, Check, Coins, GraduationCap, HeartHandshake, Info, Lock, MessagesSquare, PenTool, Sparkles } from 'lucide-react';
-import { COACH_FEATURES, planBySlug, type CoachFeature } from '../../../../../packages/ai-core/src/catalog.ts';
+import { COACH_FEATURES, planBySlug, type CoachFeature, type GiftTerms } from '../../../../../packages/ai-core/src/catalog.ts';
 import { MONTHLY_CREDITS } from '../../../../../packages/ai-core/src/plans.ts';
 import { ApiError, Badge, Button, ButtonLink, Card, CreditTerms, Eyebrow, Link, LoadingState, PageHeader, signInUrl, useI18n, useLocation, useSession, useT, useWorkspace } from '../../core/index.ts';
 import { checkoutUrl, CONTACT_URL, count, getCatalog, getMine, money, type CatalogPlanView, type CatalogView, type MineView, type PurchaseView } from '../api.ts';
@@ -112,7 +112,7 @@ export function PricingPage() {
       {pick((plan) => plan.kind === 'coach_pass').map((plan) => card(plan, t('pricing.coach.title', { coach: coachName(plan.coach!, locale) }), [t('pricing.coach.pass'), t('pricing.coach.credits', { count: credits(plan.monthly_credits) })]))}
     </Block>
     <Block id="teams" lead={t('pricing.section.teams.lead', { price: teams.length ? money(teams[0].amount / (teams[0].seats || 1), locale) : '' })}>
-      {teams.map((plan) => card(plan, t('pricing.seats', { count: plan.seats ?? 0 }), [t('pricing.perSeat', { price: money(plan.amount / (plan.seats || 1), locale) }), t('pricing.f.team.credits', { count: credits(plan.monthly_credits) }), ...lines('team')]))}
+      {teams.map((plan) => card(plan, t('pricing.seats', { count: plan.seats ?? 0 }), [t('pricing.perSeat', { price: money(plan.amount / (plan.seats || 1), locale) }), t('pricing.f.team.credits', { count: credits(plan.monthly_credits) }), t('pricing.f.team.creditsDays'), ...lines('team')]))}
     </Block>
     <Block id="teachers" lead={t('pricing.section.teachers.lead')}>
       {pick((plan) => plan.plan === 'teacher' || plan.plan === 'teacher_pro').map((plan) => card(plan, t(`pricing.name.${plan.plan}`), [t('pricing.monthlyCredits', { count: credits(plan.monthly_credits) }), ...lines(String(plan.plan))]))}
@@ -135,7 +135,7 @@ export function PricingPage() {
     <Card className="mt-2 flex flex-col gap-3">
       <h2 className="m-0 inline-flex items-center gap-2 font-display text-lg font-bold"><Info size={18} aria-hidden="true"/>{t('pricing.how.title')}</h2>
       <ul className="m-0 grid list-none gap-2 p-0 text-sm leading-6 text-gray-800 md:grid-cols-2">
-        {(['once', 'credits', 'expire', 'free'] as const).map((key) => <li key={key} className="flex gap-2"><Check size={16} className="mt-1 shrink-0" aria-hidden="true"/>{t(`pricing.how.${key}`)}</li>)}
+        {(['once', 'credits', 'expire', 'refund', 'free'] as const).map((key) => <li key={key} className="flex gap-2"><Check size={16} className="mt-1 shrink-0" aria-hidden="true"/>{t(`pricing.how.${key}`)}</li>)}
       </ul>
     </Card>
   </>;
@@ -225,15 +225,22 @@ function Mine({ mine }: { mine: MineView }) {
   </section>;
 }
 
-/** A credit pack, an exam sitting or a team that is set up, with the page where it is used. */
+/** What a gift purchase is called; the gift itself has its own card. */
+const giftName = (t: ReturnType<typeof useT>, gift: GiftTerms | undefined, locale: string) =>
+  !gift ? t('pricing.section.gifts') : 'credits' in gift ? t('pricing.gift.credits', { count: count(gift.credits, locale) }) : t('pricing.gift.plus', { count: gift.days });
+
+/** A credit pack, an exam sitting or a team that is set up, with the page where it is used; or a purchase that needs support, or was refunded. */
 function Once({ row }: { row: PurchaseView }) {
   const t = useT(), { date, locale } = useI18n();
   const plan = planBySlug(row.plan ?? ''), credits = row.credits ?? plan?.credits, seats = row.seats ?? plan?.seats;
   const [title, to, open] = row.kind === 'credits' ? [credits ? t('pricing.credits', { count: count(credits, locale) }) : t('pricing.name.credits'), '/credits', 'pricing.mine.openCredits']
+    : row.kind === 'gift' ? [giftName(t, plan?.gift, locale), '/pricing#gifts', 'pricing.section.gifts']
     : row.kind === 'certificate' ? [t('pricing.name.sitting'), '/certificates', 'pricing.done.sitting.open']
     : [seats ? `${t('pricing.name.team')} · ${t('pricing.team.seats', { count: seats })}` : t('pricing.name.team'), '/coach/team', 'pricing.team.open'];
   return <Card as="li" className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-    <div><p className="m-0 text-sm font-semibold text-gray-900">{title}</p><p className="m-0 text-sm text-gray-700">{t('pricing.mine.bought', { date: date(row.created_at, { dateStyle: 'long' }) })}</p></div>
-    <Link to={to} className="text-sm font-semibold text-gray-900 underline underline-offset-2">{t(open)}</Link>
+    <div><p className="m-0 text-sm font-semibold text-gray-900">{title}</p><p className="m-0 text-sm text-gray-700">{t('pricing.mine.bought', { date: date(row.created_at, { dateStyle: 'long' }) })}</p>
+      {row.state === 'refused' && <p className="m-0 mt-1 text-sm font-semibold text-amber-900">{t('pricing.mine.refused')}</p>}
+      {row.state === 'refunded' && <p className="m-0 mt-1 text-sm text-gray-700">{t('pricing.mine.refunded')}</p>}</div>
+    {row.state === 'refunded' ? null : row.state === 'refused' ? <a href={CONTACT_URL} className="text-sm font-semibold text-gray-900 underline underline-offset-2">{t('pricing.done.support')}</a> : <Link to={to} className="text-sm font-semibold text-gray-900 underline underline-offset-2">{t(open)}</Link>}
   </Card>;
 }

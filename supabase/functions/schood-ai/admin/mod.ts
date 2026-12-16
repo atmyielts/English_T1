@@ -4,10 +4,11 @@ import {
 } from '../../../../packages/ai-core/src/mod.ts';
 import { isLaunched, LAUNCH_SWITCH } from '../../../../packages/ai-core/src/catalog.ts';
 import { bool, integer, isUuid, jsonObject, oneOf, optionalText, record, stringList, text, uuid } from '../input.ts';
+import { pricingStore, type RefundReply } from '../pricing/store.ts';
 import { SchoodAIError, type FeatureModule, type RequestContext, type ServiceSettings, type UsageRow, type Workspace } from '../types.ts';
 
 // Schood admin routes for the model registry, the test console, usage and cost,
-// service switches and caps, the report queue and credit grants. Every route needs
+// service switches and caps, the report queue, credit grants and payment refunds. Every route needs
 // the repo's existing admin RBAC permission (admin-access.ts, with its MFA policy,
 // rate limits and audit log). The console is the app's /admin screen.
 
@@ -112,6 +113,18 @@ const settingsJson = (settings: ServiceSettings) => ({
   settings: { ai_enabled: settings.aiEnabled, features: settings.features, global_daily_calls: settings.globalDailyCalls, user_daily_calls: settings.userDailyCalls, workspace_daily_calls: settings.workspaceDailyCalls, global_daily_usd: settings.globalDailyUsd },
   launched: isLaunched(settings.features), read_only_features: [LAUNCH_SWITCH],
 });
+
+const REFUND_REFUSALS: Record<Extract<RefundReply, { ok: false }>['code'], [number, string]> = {
+  not_found: [404, 'Payment not found.'],
+  not_schood_ai: [409, 'This payment is not for a Schood AI plan.'],
+  not_paid: [409, 'This payment was never paid, so there is nothing to stop.'],
+  invalid_reason: [400, 'Write a reason of 3 to 300 characters.'],
+};
+function refundAnswer(reply: RefundReply) {
+  if (reply.ok) return { payment_id: reply.payment_id, kind: reply.kind, state: reply.state, already: reply.replayed, outcome: reply.outcome };
+  const [status, message] = REFUND_REFUSALS[reply.code] ?? [409, 'This payment cannot be refunded here.'];
+  throw new SchoodAIError(reply.code, message, status);
+}
 
 export const adminModule: FeatureModule = {
   area: 'admin',
@@ -256,6 +269,32 @@ export const adminModule: FeatureModule = {
         const balance = await ctx.repo.grantCredits({ workspaceId, amount, kind: 'adjust', reference, userId: ctx.user.id });
         await ctx.audit('admin.credits.granted', { amount, reference, note: optionalText(body.note, 'note', { max: 300 }) }, { type: 'workspace', id: workspaceId });
         return { balance: { plan: balance.plan, pack: balance.pack, total: balance.total } };
+      },
+    },
+    /**
+     * A Schood AI payment whose money a person has returned in the Click cabinet. GET `payment`: what
+     * would stop, exactly, changing nothing. POST with `confirm: true`: stops it, once. Moves no money.
+     * (A paid Click row can never become `refunded`, so Schood staff record it here.)
+     */
+    refund: {
+      adminPermission: BILLING,
+      maxBody: 4 * 1024,
+      async GET(ctx) {
+        const id = uuid(ctx.query.get('payment'), 'payment'), store = ctx.store(pricingStore);
+        const payment = await store.refundPayment(id);
+        if (!payment) throw new SchoodAIError('not_found', REFUND_REFUSALS.not_found[1], 404);
+        return {
+          payment: { id: payment.id, plan: payment.plan, status: payment.status, amount: payment.amount, currency: payment.currency, credit_amount: payment.creditAmount, created_at: payment.createdAt },
+          refund: refundAnswer(await store.refundPreview(id)),
+        };
+      },
+      async POST(ctx) {
+        const body = record(await ctx.body());
+        const id = uuid(body.payment_id, 'payment_id'), reason = text(body.reason, 'reason', { min: 3, max: 300 });
+        if (body.confirm !== true) throw new SchoodAIError('confirm_required', 'Confirm that the money was returned in Click and that this access must stop.', 400, { field: 'confirm' });
+        const answer = refundAnswer(await ctx.store(pricingStore).refund(id, reason));
+        if (!answer.already) await ctx.audit('admin.pricing.refunded', { kind: answer.kind, state: answer.state, reason }, { type: 'payment', id });
+        return { refund: answer };
       },
     },
   },

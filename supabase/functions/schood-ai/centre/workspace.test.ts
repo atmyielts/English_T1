@@ -55,6 +55,23 @@ Deno.test('one Centre plan serves one centre: a further academy is refused, and 
   equal((await plan(branch))[0], ['centre_pro']);
 });
 
+Deno.test('a Centre plan bought for a second centre reaches it while the first has an Enterprise contract', async () => {
+  const f = await centreFixture();
+  const until = new Date(f.now().getTime() + 60 * 86_400_000).toISOString();
+  const create = (body: Record<string, unknown>, token = 'tok-schood-admin') => f.json('POST', 'centre/create', { token, body });
+  const first = (await create({ name: 'Contract centre', owner_user_id: ID.owner, contract_until: until })).body.workspace.id;
+  // The owner holds Centre Pro too, and links their Academy for it.
+  const second = await create({ academy_id: ACADEMY }, 'tok-owner');
+  equal([second.status, second.body.created], [200, true], 'the contract does not use up the plan');
+  const plan = async (workspace: string) => (await f.json('GET', 'core/me', { token: 'tok-owner', workspace })).body.plan.plans;
+  const ws = second.body.workspace.id;
+  equal([await plan(first), await plan(ws)], [['enterprise'], ['centre_pro']]);
+  equal((await create({ name: 'Third', owner_user_id: ID.owner })).body.code, 'centre_plan_in_use', 'the plan now has its centre');
+  // The contract has ended: the earliest active centre is the first one again.
+  f.advance(61 * 86_400_000);
+  equal([await plan(first), await plan(ws)], [['centre_pro'], []]);
+});
+
 Deno.test('a contract made before launch: the reply says access starts at launch, and so it does', async () => {
   let launched = false;
   const f = await centreFixture({ launched: () => launched });

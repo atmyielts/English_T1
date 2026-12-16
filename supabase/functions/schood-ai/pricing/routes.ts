@@ -4,7 +4,7 @@ import { requireAdult } from '../age.ts';
 import { forgetTeamSeats } from '../coach/access.ts';
 import { coachServices } from '../coach/runtime.ts';
 import { creditTermsJson } from '../core/views.ts';
-import { oneOf, optionalUuid, record, uuid } from '../input.ts';
+import { isUuid, oneOf, optionalUuid, record, uuid } from '../input.ts';
 import { SchoodAIError, type RequestContext, type RouteHandler, type SchoodAIRepository } from '../types.ts';
 import { codeHash, deriveCode, normaliseCode } from './codes.ts';
 import { pricingStore, TEAM_PACKS, type CatalogRow, type FulfilReply, type Fulfilment, type Gift, type PricingStore, type TeamOption } from './store.ts';
@@ -12,13 +12,16 @@ import { pricingStore, TEAM_PACKS, type CatalogRow, type FulfilReply, type Fulfi
 // pricing/* routes (docs/product/44_SCHOOD_AI.md, "Plans"; L18 gifts; Coach Team):
 //   catalog      anyone (anonymous): every plan with its price now and whether it is on sale;
 //   me / sync    the signed-in person: fulfils what they paid for (credits, gift codes, sittings,
-//                team orders), then lists their purchases, gifts and teams to set up;
+//                team orders), then lists their purchases (`refused`: paid, but left for support;
+//                `refunded`: what it gave has stopped), gifts and teams to set up. With ?payment=<uuid> also that payment's plan and
+//                status, when it is theirs (the checkout return link names it);
 //   gift-redeem  the signed-in recipient, once per code, before it expires;
 //   team-setup   the buyer of a Coach Team names it and picks its coaches, or adds the order to a
 //                team they manage (pricing/me lists the exact result of each choice).
 // While the launch is off, redeeming and setting up answer 409 pricing_paused and change nothing
 // (the days would run out unused), except for beta testers and Schood admins.
-// Buying itself is the platform's checkout (schood.online/checkout); nothing here takes money.
+// Buying itself is the platform's checkout (schood.online/checkout); nothing here takes money or
+// returns it. A refund is recorded by a Schood admin (admin/refund) or found by the sync.
 
 export const APP_URL = 'https://ai.schood.online';
 const store = (ctx: RequestContext): PricingStore => ctx.store(pricingStore);
@@ -70,7 +73,7 @@ async function catalog(ctx: RequestContext) {
 }
 
 // --- The signed-in person's purchases ------------------------------------------------------
-async function giftView(ctx: RequestContext, gift: Gift, secret: string | null) {
+async function giftView(ctx: RequestContext, gift: Gift, secret: string | null, refunded: boolean) {
   let code: string | null = null;
   if (secret && gift.status === 'issued' && Date.parse(gift.expiresAt) > ctx.now().getTime()) {
     const derived = await deriveCode(secret, gift.id), hash = await codeHash(derived);
@@ -79,7 +82,7 @@ async function giftView(ctx: RequestContext, gift: Gift, secret: string | null) 
   }
   return {
     id: gift.id, plan: gift.planSlug, kind: gift.grantCredits ? 'credits' : 'plus', days: gift.grantDays, credits: gift.grantCredits,
-    status: gift.status === 'issued' && Date.parse(gift.expiresAt) <= ctx.now().getTime() ? 'expired' : gift.status,
+    status: refunded ? 'revoked' : gift.status === 'issued' && Date.parse(gift.expiresAt) <= ctx.now().getTime() ? 'expired' : gift.status,
     expires_at: gift.expiresAt, redeemed_at: gift.redeemedAt, bought_at: gift.createdAt,
     code, link: code ? `${APP_URL}/gift#${code}` : null,
   };
@@ -104,6 +107,17 @@ async function mine(ctx: RequestContext) {
   for (const reply of synced.filter((entry) => entry.ok && !entry.replayed)) {
     await ctx.audit('pricing.fulfilled', { kind: reply.kind, state: reply.state }, { type: 'payment', id: String(reply.payment_id) });
   }
+  const asked = ctx.query.get('payment');
+  // Someone else's payment, a mistyped id and no id all answer the same: without `payment`.
+  const named = async () => {
+    if (!isUuid(asked)) return null;
+    try {
+      return await store(ctx).payment(asked.toLowerCase(), userId);
+    } catch (cause) {
+      console.error(JSON.stringify({ event: 'schood_ai_pricing_payment_failed', error: String(cause).slice(0, 200) }));
+      return null;
+    }
+  };
   const teamOptions = async (): Promise<Record<string, TeamOption[]>> => {
     try {
       return await store(ctx).teamOptions(userId, ctx.now());
@@ -113,7 +127,7 @@ async function mine(ctx: RequestContext) {
       return {};
     }
   };
-  const [access, plan, purchases, gifts, secret] = await Promise.all([ctx.workspace(), ctx.plan(), store(ctx).fulfilments(userId, 100), store(ctx).gifts(userId, 100), ctx.repo.systemSecret().catch(() => null)]);
+  const [access, plan, payment, purchases, gifts, secret] = await Promise.all([ctx.workspace(), ctx.plan(), named(), store(ctx).fulfilments(userId, 100), store(ctx).gifts(userId, 100), ctx.repo.systemSecret().catch(() => null)]);
   const toSetUp = purchases.filter((row) => row.kind === 'coach_team' && row.state === 'awaiting_setup');
   const [balance, options] = await Promise.all([ctx.repo.creditBalance(access.workspace.id, plan.sources), toSetUp.length ? teamOptions() : {} as Record<string, TeamOption[]>]);
   return {
@@ -122,8 +136,10 @@ async function mine(ctx: RequestContext) {
     ...creditTermsJson(access, balance, plan),
     // Just fulfilled by this call (the return page shows them).
     arrived: synced.filter((reply) => reply.ok && !reply.replayed).map((reply) => ({ payment_id: reply.payment_id, kind: reply.kind, state: reply.state })),
-    purchases: purchases.filter((row) => row.state !== 'refused').map(purchaseView),
-    gifts: await Promise.all(gifts.map((gift) => giftView(ctx, gift, secret))),
+    ...(payment ? { payment } : {}),
+    // A refused one too: it was paid for, and only support can put it right.
+    purchases: purchases.map(purchaseView),
+    gifts: await Promise.all(gifts.map((gift) => giftView(ctx, gift, secret, purchases.some((row) => row.paymentId === gift.paymentId && row.state === 'refunded')))),
     gift_codes_available: !!secret,
     teams_to_set_up: toSetUp.map((row) => ({ ...purchaseView(row), options: options[row.paymentId] ?? [] })),
   };

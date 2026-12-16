@@ -86,6 +86,10 @@ export interface RequestUser {
   telegramChatId: string | null;
 }
 
+/** Whether a centre's own Enterprise contract is in force. */
+export const contractRuns = (workspace: Pick<Workspace, 'contractPlan' | 'contractUntil'>, now: Date): boolean =>
+  workspace.contractPlan === 'enterprise' && (!workspace.contractUntil || Date.parse(workspace.contractUntil) > now.getTime());
+
 export interface Workspace {
   id: string;
   kind: WorkspaceKind;
@@ -393,8 +397,8 @@ export interface SchoodAIRepository {
    * what never counts for Schood AI's products: free trials and whatever an academy granted or sold.
    */
   productsHeldBy(userId: string): Promise<HeldProducts>;
-  /** The one centre an owner's Centre or Centre Pro product serves: their earliest active centre workspace. */
-  centreServedBy(ownerId: string): Promise<string | null>;
+  /** The one centre an owner's Centre or Centre Pro product serves: their earliest active centre workspace without a running contract (contractRuns), which has its plan already. */
+  centreServedBy(ownerId: string, now: Date): Promise<string | null>;
 
   ensurePersonalWorkspace(userId: string, name: string): Promise<Workspace>;
   workspace(id: string): Promise<Workspace | null>;

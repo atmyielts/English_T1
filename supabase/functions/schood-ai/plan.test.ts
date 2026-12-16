@@ -98,6 +98,23 @@ Deno.test('repository: only what Schood sold, gave or granted counts; never a tr
   equal([held.bought.end, held.support.end, held.mixed.end], [later, null, soon], 'the latest end, and never a trial’s, a voucher’s or an academy’s');
 });
 
+Deno.test('plans: the centre a Centre product serves is the earliest one without a running contract', async () => {
+  const now = new Date('2026-12-17T09:00:00Z');
+  const centre = (id: string, contract_plan: string | null, contract_until: string | null) => ({ id, kind: 'centre', name: id, owner_id: ID.plus, academy_tenant_id: null, contract_plan, contract_until, status: 'active' });
+  const served = (rows: Record<string, unknown>[]) => {
+    const asked: string[] = [];
+    // deno-lint-ignore no-explicit-any
+    const query = (): any => new Proxy({}, { get: (_target, name) => (name === 'then' ? (done: (value: unknown) => void) => done({ data: rows, error: null }) : (...args: unknown[]) => { asked.push([name, ...args.map((arg) => typeof arg === 'object' ? JSON.stringify(arg) : arg)].join(' ')); return query(); }) });
+    return createSchoodAIRepository(() => Promise.resolve(null), { from: () => query(), rpc: () => Promise.resolve({ data: null, error: null }) }).centreServedBy(ID.plus, now).then((id) => [id, asked] as const);
+  };
+  const [id, asked] = await served([centre('open-ended', 'enterprise', null), centre('running', 'enterprise', '2027-10-01T00:00:00+00:00'), centre('second', null, null), centre('third', null, null)]);
+  equal(id, 'second');
+  ok([`eq owner_id ${ID.plus}`, 'eq kind centre', 'eq status active', 'order created_at {"ascending":true}', 'order id {"ascending":true}'].every((step) => asked.includes(step)), asked.join('; '));
+  equal((await served([centre('ended', 'enterprise', '2026-12-17T08:59:59+00:00'), centre('second', null, null)]))[0], 'ended', 'a contract that is over');
+  equal((await served([centre('running', 'enterprise', '2027-10-01T00:00:00+00:00')]))[0], null);
+  equal((await served([]))[0], null);
+});
+
 Deno.test('plans: a voucher or seat for Schood AI opens nothing on the web, in Telegram or for a centre', async () => {
   const id = (n: number) => `00000000-0000-4000-8000-0000000000e${n}`;
   const held = (n: number, product: string, source: string) => ({ id: id(n), email: `e${n}@example.com`, products: [product], productSources: { [product]: source }, telegramChatId: `72000${n}` });

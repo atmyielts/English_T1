@@ -8,8 +8,9 @@ import type { CatalogPlanView, GiftView, MineView, PurchaseView } from './types.
 // function adds payment, kind and provider to it), or one that was not there when the person
 // pressed Buy (kept in this tab), or one this visit has just fulfilled. A plan or a pass has no
 // purchase row, so only its end proves the payment: without an earlier end to compare with, the
-// page says what is open and claims nothing. Pure, so the tests cover every branch; the storage
-// helpers at the end are the only browser calls.
+// page says what is open and claims nothing. When the link names a payment, the function says
+// which plan it is for and whether it is paid (`mine.payment`), and that wins over the link's plan.
+// Pure, so the tests cover every branch; the storage helpers at the end are the only browser calls.
 
 /** Whether the plan or the coach is open, however it is held. */
 const isHeld = ({ plans, features }: MineView['plan'], plan: CatalogPlan): boolean => plan.kind === 'plan' ? !!plan.plan && plans.includes(plan.plan)
@@ -39,8 +40,11 @@ export interface DoneView {
    * unsure: the plan or pass is open, but nothing here tells this payment from an earlier one.
    * included: a plan held already covers it and no source of its own is listed. A pass beside Plus
    * gets one when its payment arrives; Teacher under Teacher Pro never does.
+   * refused: paid, but it could not be added, so support has to. failed: the payment itself did not go through, or was refunded.
    */
-  state: 'waiting' | 'ready' | 'unsure' | 'included' | 'unknown';
+  state: 'waiting' | 'ready' | 'unsure' | 'included' | 'unknown' | 'refused' | 'failed';
+  /** The payment the link names is confirmed, whether or not what it bought is here yet. */
+  paid: boolean;
   purchase: PurchaseView | null;
   gifts: GiftView[];
   /** End of the plan or pass this purchase put in force, when the function says. */
@@ -68,11 +72,18 @@ function newPurchase(mine: MineView, plan: CatalogPlan, from: ReturnFrom): Purch
 /** Whether a later check can still say more, so the page goes on checking by itself. */
 export const keepsChecking = (state: DoneView['state']): boolean => state === 'waiting' || state === 'unsure' || state === 'included';
 
+const PAID = ['paid', 'success', 'completed'], FAILED = ['failed', 'failure', 'canceled', 'cancelled', 'expired', 'rejected', 'refunded'];
+
 export function doneView(mine: MineView, from: ReturnFrom): DoneView {
   const paid = mine.purchases.find((row) => same(row.payment_id, from.payment)) ?? null;
-  const plan = (paid?.plan ? planBySlug(paid.plan) : null) ?? planBySlug(from.slug);
-  const view = (state: DoneView['state'], rest: Partial<DoneView> = {}): DoneView => ({ plan, state, purchase: null, gifts: [], endsAt: null, ...rest });
-  if (!plan) return view(from.payment && !paid ? 'waiting' : 'unknown');
+  // A payment for another Schood service says nothing about this page.
+  const payment = mine.payment?.plan && same(mine.payment.id, from.payment) ? mine.payment : null;
+  const plan = (paid?.plan ? planBySlug(paid.plan) : null) ?? (payment ? planBySlug(payment.plan!) : null) ?? planBySlug(from.slug);
+  const view = (state: DoneView['state'], rest: Partial<DoneView> = {}): DoneView => ({ plan, state, paid: !!payment && PAID.includes(payment.status), purchase: null, gifts: [], endsAt: null, ...rest });
+  if (paid?.state === 'refunded') return view('failed', { purchase: paid, paid: false });
+  if (!plan) return view(paid?.state === 'refused' ? 'refused' : from.payment && !paid ? 'waiting' : 'unknown', { purchase: paid });
+  // Not paid: whatever is open already, this payment has not added to it.
+  if (!paid && payment && !PAID.includes(payment.status)) return view(FAILED.includes(payment.status) ? 'failed' : 'waiting');
   const before = from.baseline?.plan === plan.slug ? from.baseline : null;
 
   if (plan.kind === 'plan' || plan.kind === 'coach_pass') {
@@ -104,6 +115,7 @@ export function doneView(mine: MineView, from: ReturnFrom): DoneView {
     const checkout = !!from.payment || !!before?.payments;
     return view(plan.kind === 'coach_team' && mine.teams_to_set_up.length && !checkout ? 'ready' : 'waiting');
   }
+  if (purchase.state === 'refused') return view('refused', { purchase });
   if (plan.kind !== 'gift') return view('ready', { purchase });
   const bought = Date.parse(purchase.created_at);
   // The gift is written with its purchase; a list from before the checkout rules the older ones out.
@@ -127,23 +139,36 @@ export function buyAction(plan: Pick<CatalogPlanView, 'channel' | 'on_sale'>, no
   return now.purchases === 'checking' ? 'checking' : 'buy';
 }
 
-/** The "Your purchases" block: gifts still to give first, then the used ones; everything else bought once, newest first. Null: nothing to show. */
+/** The "Your purchases" block: gifts still to give first, then the used ones; everything else bought once, newest first, with anything refunded or that only support can put right. Null: nothing to show. */
 export function ownPurchases(mine: MineView): { gifts: GiftView[]; once: PurchaseView[] } | null {
   const gifts = [...mine.gifts.filter((gift) => gift.status === 'issued'), ...mine.gifts.filter((gift) => gift.status !== 'issued')];
   // A team order that waits for its team has its own card.
-  const once = mine.purchases.filter((row) => row.kind !== 'gift' && row.state === 'done');
+  const once = mine.purchases.filter((row) => row.state === 'refused' || (row.kind !== 'gift' && (row.state === 'done' || row.state === 'refunded')));
   const { plans, features, beta } = mine.plan, coach = COACH_FEATURES.some((feature) => features.includes(feature));
   return gifts.length || once.length || plans.length || coach || beta || mine.teams_to_set_up.length ? { gifts, once } : null;
 }
 
+// The record of one checkout, in this tab. It answers "what was there before this purchase", so it
+// must never speak for another one: it goes when its purchase is settled, and an hour later it counts
+// for nothing (a purchase made since then, elsewhere, would look new).
 const KEY = 'schood-ai.checkout';
+export const CHECKOUT_MS = 60 * 60_000;
 /** Called as Buy is pressed. Unknown purchases replace what an earlier checkout left. */
-export function rememberCheckout(slug: string, mine: MineView | null): void {
-  try { sessionStorage.setItem(KEY, JSON.stringify(baselineOf(slug, mine))); } catch { /* the payment in the return link still tells */ }
+export function rememberCheckout(slug: string, mine: MineView | null, now = Date.now()): void {
+  try { sessionStorage.setItem(KEY, JSON.stringify({ ...baselineOf(slug, mine), at: now })); } catch { /* the payment in the return link still tells */ }
 }
-export function readCheckout(): CheckoutBaseline | null {
+export function readCheckout(now = Date.now()): CheckoutBaseline | null {
   try {
     const value = JSON.parse(sessionStorage.getItem(KEY) ?? 'null');
-    return value && typeof value.plan === 'string' ? value : null;
+    if (!value || typeof value.plan !== 'string' || typeof value.at !== 'number' || !(now >= value.at && now - value.at <= CHECKOUT_MS)) return null;
+    const { at: _at, ...baseline } = value;
+    return baseline;
   } catch { return null; }
+}
+/** Called once the return page has nothing more to find out. A record of another plan, or one made after this purchase was already there, is about a purchase still to come and stays. */
+export function forgetCheckout(view: Pick<DoneView, 'state' | 'plan' | 'purchase'>, now = Date.now()): void {
+  if (keepsChecking(view.state)) return;
+  const kept = readCheckout(now);
+  if (kept && (kept.plan !== view.plan?.slug || (view.purchase && kept.payments?.includes(view.purchase.payment_id)))) return;
+  try { sessionStorage.removeItem(KEY); } catch { /* no storage, nothing kept */ }
 }

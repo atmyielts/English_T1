@@ -15,11 +15,15 @@
 import { PGlite } from '@electric-sql/pglite';
 import { readdirSync, readFileSync } from 'node:fs';
 import { spawn, spawnSync } from 'node:child_process';
-import { randomUUID } from 'node:crypto';
+import { createHash, randomUUID } from 'node:crypto';
 import assert from 'node:assert/strict';
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
-const fixture = `${read('supabase/tests/schood-ai-core.fixture.sql')}\n${read('supabase/tests/schood-ai-pricing.fixture.sql')}`;
+// The platform's own credit functions, as its migration defines them.
+const platform = read('supabase/migrations/20260501120000_partner_referrals_and_credits.sql');
+const creditFunctions = platform.slice(platform.indexOf('create or replace function public.platform_credit_available('), platform.indexOf('create or replace function public.consume_platform_credit('));
+assert.ok(creditFunctions.includes('function public.reserve_platform_credit('), 'reserve_platform_credit is in its migration');
+const fixture = `${read('supabase/tests/schood-ai-core.fixture.sql')}\n${read('supabase/tests/schood-ai-pricing.fixture.sql')}\n${creditFunctions}`;
 const all = readdirSync(new URL('../supabase/migrations/', import.meta.url)).sort();
 const core = all.filter((name) => /^202610301\d{5}_.*\.sql$/.test(name)).map((name) => read(`supabase/migrations/${name}`)).join('\n');
 const pricingFiles = all.filter((name) => /^202610305\d{5}_.*\.sql$/.test(name));
@@ -28,6 +32,8 @@ const coach = all.filter((name) => /^20261030[67]\d{5}_.*\.sql$/.test(name)).map
 // Credits per source: applied after pricing, as in the release, and changes none of its results.
 const sources = read('supabase/migrations/20261217090000_schood_ai_credit_sources.sql');
 const integration = read('supabase/tests/schood-ai-pricing.integration.sql');
+// Refunds: after it, with people of its own.
+const refunds = read('supabase/tests/schood-ai-pricing-refunds.integration.sql');
 assert.ok(pricingFiles.length >= 1, 'the pricing migration is present');
 const PLUS_30 = `md5('schood-plan:schood-ai-plus-30')::uuid`;
 
@@ -113,8 +119,10 @@ async function payouts(db) {
 async function integrate(order) {
   const db = new PGlite();
   for (const sql of order) await db.exec(sql);
-  const results = await db.exec(integration).catch((cause) => { throw new Error(`${cause.message} (${cause.where ?? 'no location'})`); });
-  assert.equal(results.at(-1).rows[0]?.['?column?'], 'schood ai pricing: ok');
+  for (const [test, answer] of [[integration, 'schood ai pricing: ok'], [refunds, 'schood ai refunds: ok']]) {
+    const results = await db.exec(test).catch((cause) => { throw new Error(`${cause.message} (${cause.where ?? 'no location'})`); });
+    assert.equal(results.at(-1).rows[0]?.['?column?'], answer);
+  }
   return db;
 }
 {
@@ -135,7 +143,7 @@ async function integrate(order) {
     assert.deepEqual(after.rows[0], { is_active: true, amount: 45000 }, 'a re-run keeps what is on sale and its price');
     const product = await db.query(`select status from public.products where id = md5('schood-product:schood-ai-plus')::uuid`);
     assert.equal(product.rows[0].status, 'active');
-    console.log(`PGlite (PostgreSQL 17): ${pricingFiles.length} pricing migration(s) apply twice; 17 products and 28 plans seeded inactive at the doc's prices, no plan granting another product, RLS and grants, credit packs once per payment, orders paid with platform credit only once it is reserved, refusals, no seat packs, vouchers or seats of any of the 28 plans and nothing of other services touched, the per-person and scheduled syncs, gift codes (once, expiry, two for one person, extension of access that counts, no coach passes), certificate sittings, Coach Team setup, its offered choices and value kept in seat-days, the pause while the launch is off, the launch switch on and off with withdrawn plans and trials, and account closure through auth.users with nothing delivered afterwards passed, before and after the coach migrations and with credits per source (20261217090000) on top; a re-run after launch keeps prices and sale state.`);
+    console.log(`PGlite (PostgreSQL 17): ${pricingFiles.length} pricing migration(s) apply twice; 17 products and 28 plans seeded inactive at the doc's prices, no plan granting another product, RLS and grants, credit packs once per payment, orders paid with platform credit only once it is reserved, cash orders with missing credit delivered or refused, refusals, no seat packs, vouchers or seats of any of the 28 plans and nothing of other services touched, the per-person and scheduled syncs, gift codes (once, expiry, two for one person, extension of access that counts, no coach passes), certificate sittings, Coach Team setup, its offered choices and value kept in seat-days, the pause while the launch is off, the launch switch on and off with withdrawn plans and trials, and account closure through auth.users with nothing delivered afterwards passed, before and after the coach migrations and with credits per source (20261217090000) on top; a re-run after launch keeps prices and sale state.`);
   } finally {
     await db.close();
   }
@@ -169,7 +177,8 @@ const user = (n) => `00000000-0000-4000-8000-${String(200 + n).padStart(12, '0')
 const tenant = (n) => `00000000-0000-4000-8000-${String(300 + n).padStart(12, '0')}`;
 
 try {
-  docker(['run', '--detach', '--rm', '--name', container, '--env', 'POSTGRES_HOST_AUTH_METHOD=trust', 'postgres:16-alpine']);
+  // The data lives in memory, so a run leaves nothing on the disk.
+  docker(['run', '--detach', '--rm', '--name', container, '--tmpfs', '/var/lib/postgresql/data', '--env', 'POSTGRES_HOST_AUTH_METHOD=trust', 'postgres:16-alpine']);
   let ready = false;
   for (let i = 0; i < 60 && !ready; i++) {
     ready = spawnSync('docker', ['exec', container, 'pg_isready', '-h', '127.0.0.1', '-U', 'postgres']).status === 0;
@@ -184,6 +193,7 @@ try {
   psql(sources);
   const output = psql(integration);
   assert.ok(output.includes('schood ai pricing: ok'), 'integration test');
+  assert.ok(psql(refunds).includes('schood ai refunds: ok'), 'refunds test');
 
   // People for the races, each with a personal tenant; the launch is on (gifts and teams wait otherwise).
   psql(`select public.ai_pricing_launch(true);`);
@@ -199,6 +209,19 @@ try {
   assert.equal(psql(`select count(*) from public.ai_pricing_fulfilments where payment_id = '${pay}';`).trim(), '1', 'one claim');
   assert.equal(psql(`select a.pack_balance from public.ai_credit_accounts a join public.ai_workspaces w on w.id = a.workspace_id where w.owner_id = '${user(0)}' and w.kind = 'personal';`).trim(), '1000', 'credits granted once');
   assert.equal(psql(`select count(*) from public.ai_credit_ledger where reference = 'payment:${pay}';`).trim(), '1', 'one ledger row');
+
+  // Two cash orders, each using the same 10,000 of credit, fulfilled by 10 sessions at once: the
+  // credit pays for one of them, and the other is left for support.
+  psql(`insert into public.platform_credit_ledger (user_id, entry_kind, amount) values ('${user(1)}', 'grant', 10000);`);
+  const mixed = psql(Array.from({ length: 2 }, () => `insert into public.payments (user_id, tenant_id, product_id, plan_id, provider, status, amount, credit_amount) values ('${user(1)}', '${tenant(1)}', md5('schood-product:schood-ai-credits')::uuid, md5('schood-plan:schood-ai-credits-1000')::uuid, 'click', 'paid', 19000, 10000) returning 'id:' || id;`).join('\n')).split('\n').filter((line) => line.startsWith('id:')).map((line) => line.slice(3).trim());
+  // First the order of events that would deadlock if an order were claimed before its buyer is locked.
+  await Promise.all([
+    session(`begin; select public.ai_pricing_fulfil('${mixed[0]}'); select pg_sleep(2); select public.ai_pricing_fulfil('${mixed[1]}'); commit;`),
+    session(`select pg_sleep(0.8); select public.ai_pricing_fulfil('${mixed[1]}');`),
+  ]);
+  await race(10, (i) => (i % 5 === 0 ? `begin; select public.ai_pricing_sync('${user(1)}'); select pg_sleep(0.15); commit;` : `begin; select public.ai_pricing_fulfil('${mixed[i % 2]}'); select pg_sleep(0.15); commit;`));
+  assert.deepEqual(psql(`select state || ' ' || coalesce(outcome->>'code', '-') from public.ai_pricing_fulfilments where payment_id in ('${mixed[0]}', '${mixed[1]}') order by 1;`).trim().split('\n'), ['done -', 'refused credit_not_reserved'], 'one delivered, one for support');
+  assert.equal(psql(`select public.platform_credit_available('${user(1)}') || ' ' || count(*) from public.platform_credit_ledger where user_id = '${user(1)}' and entry_kind = 'reserve';`).trim(), '0 1', 'the credit is used once');
 
   // A gift: 10 different people redeem the same code at once. Exactly one gets it.
   const giftPay = psql(`insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values ('${user(0)}', '${tenant(0)}', md5('schood-product:schood-ai-gift')::uuid, md5('schood-plan:schood-ai-gift-plus-30')::uuid, 'paid') returning id;`).trim().split('\n')[0];
@@ -254,7 +277,66 @@ try {
   psql(`select public.ai_pricing_sync('${user(10)}');`);
   await race(6, (i) => `begin; select public.ai_pricing_team_setup('${morePays[i % 4]}', '${user(10)}', null, null, '${team}', now(), 'extend'); select pg_sleep(0.1); commit;`);
   assert.equal(psql(`select seats || ' ' || round(extract(epoch from valid_until - now()) / 86400) from public.coach_teams where id = '${team}';`).trim(), '5 150', '5 x 30 days');
-  console.log('Docker postgres:16: the pricing migration applies twice after the core; the integration test passed; 12 concurrent fulfilments of one credit-pack payment granted it once; 10 people racing for one gift code left exactly one recipient; 8 tabs redeeming one credit gift granted it once; 8 new people redeeming two gifts each at the same moment got 60 days of Plus each and nothing else; an account closed while its order was being fulfilled kept no workspace, whichever came first; 6 tabs setting up one Coach Team order made one team; 4 orders added to it at once (2 of them twice) gave 4 x 30 days.');
+
+  // Refunds against what may happen at the same moment. Each person below is new.
+  let next = 0;
+  const person = () => {
+    const id = `00000000-0000-4000-8000-${String(500 + next).padStart(12, '0')}`, home = `00000000-0000-4000-8000-${String(600 + next++).padStart(12, '0')}`;
+    psql(`insert into public.users (id) values ('${id}'); insert into public.tenants (id) values ('${home}'); insert into public.tenant_memberships (tenant_id, user_id) values ('${home}', '${id}');`);
+    return { id, home };
+  };
+  const tagged = (out) => out.split('\n').filter((line) => line.startsWith('reply:')).map((line) => JSON.parse(line.slice(6)));
+  const order = (who, product, plan, fulfil = true) => {
+    const id = psql(`insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values ('${who.id}', '${who.home}', md5('schood-product:${product}')::uuid, md5('schood-plan:${plan}')::uuid, 'paid') returning 'id:' || id;`).split('\n').find((line) => line.startsWith('id:')).slice(3).trim();
+    if (fulfil) psql(`select public.ai_pricing_fulfil('${id}');`);
+    return id;
+  };
+  const refund = (id) => `select 'reply:' || public.ai_pricing_refund('${id}', 'Returned in Click')::text;`;
+  const buyer = person();
+  const packOf = (who) => psql(`select coalesce((select a.pack_balance from public.ai_credit_accounts a join public.ai_workspaces w on w.id = a.workspace_id where w.owner_id = '${who.id}' and w.kind = 'personal'), 0);`).trim();
+
+  // Redeeming a gift and refunding it: the first waits for nobody, the second sees what the first did,
+  // and either way nothing is left. First in each fixed order, then eight pairs at the same moment.
+  const giftRace = async (first, plan = 'schood-ai-gift-plus-30') => {
+    const who = person(), pay = order(buyer, 'schood-ai-gift', plan), code = createHash('sha256').update(pay).digest('hex');
+    psql(`select public.ai_pricing_gift_set_hash(id, '${code}') from public.ai_pricing_gifts where payment_id = '${pay}';`);
+    const redeem = `begin; select 'reply:' || public.ai_pricing_redeem('${code}', '${who.id}')::text; select pg_sleep(${first ? 1 : 0.1}); commit;`, back = `begin; ${refund(pay)} select pg_sleep(${first ? 1 : 0.1}); commit;`;
+    const running = session(first === 'refund' ? back : redeem);
+    if (first) await new Promise((resolve) => setTimeout(resolve, 500));
+    const outs = await Promise.all([running, session(first === 'refund' ? redeem : back)]);
+    const [redeemed, refunded] = (first === 'refund' ? outs.reverse() : outs).map((out) => tagged(out)[0]);
+    assert.equal(refunded.ok, true, JSON.stringify(refunded));
+    assert.equal(redeemed.ok ? 'redeemed' : redeemed.code, refunded.outcome.gift === 'withdrawn' ? 'gift_revoked' : 'redeemed', 'both saw the same order of events');
+    if (first) assert.equal(refunded.outcome.gift, first === 'refund' ? 'withdrawn' : 'redeemed', `${first} first`);
+    assert.equal(psql(`select count(*) from public.entitlements where user_id = '${who.id}' and is_active and ends_at > now();`).trim() + packOf(who), '00', 'nothing of the gift is left');
+    return refunded.outcome.gift;
+  };
+  for (const plan of ['schood-ai-gift-plus-30', 'schood-ai-gift-credits-1000']) { await giftRace('redeem', plan); await giftRace('refund', plan); }
+  const together = await Promise.all(Array.from({ length: 8 }, (_, i) => giftRace(null, i % 2 ? 'schood-ai-gift-plus-30' : 'schood-ai-gift-credits-1000')));
+
+  // Spending a pack from ten sessions while three refund it: what is spent plus what is taken is the pack.
+  for (let round = 0; round < 3; round++) {
+    const who = person(), pay = order(who, 'schood-ai-credits', 'schood-ai-credits-1000');
+    const ws = psql(`select id from public.ai_workspaces where owner_id = '${who.id}' and kind = 'personal';`).trim();
+    const outs = await race(13, (i) => (i % 5 === 2
+      ? `begin; ${refund(pay)} select pg_sleep(0.1); commit;`
+      : `begin; select 'reply:' || public.ai_credit_charge('${ws}', '${who.id}', 150, 'tutor.chat', 'race-${i}', 0, null)::text; select pg_sleep(0.1); commit;`));
+    const replies = outs.flatMap(tagged), refunds = replies.filter((reply) => reply.kind === 'credits'), charges = replies.filter((reply) => reply.kind !== 'credits');
+    const spent = charges.filter((reply) => reply.ok).length * 150;
+    assert.equal(refunds.filter((reply) => !reply.replayed).length, 1, 'refunded once');
+    assert.equal(spent + refunds[0].outcome.credits_removed, 1000, `${spent} spent`);
+    assert.equal(packOf(who), '0', 'and nothing is left');
+    assert.equal(psql(`select min(balance_after) from public.ai_credit_ledger where workspace_id = '${ws}';`).trim(), '0', 'never below zero');
+  }
+
+  // Delivering an order and refunding it: never delivered, or delivered and taken back.
+  for (let round = 0; round < 3; round++) {
+    const who = person(), pay = order(who, 'schood-ai-credits', 'schood-ai-credits-1000', false);
+    await race(6, (i) => `begin; ${i % 2 ? refund(pay) : `select public.ai_pricing_fulfil('${pay}');`} select pg_sleep(0.1); commit;`);
+    assert.equal(packOf(who) + psql(`select state from public.ai_pricing_fulfilments where payment_id = '${pay}';`).trim(), '0refunded', 'no credits');
+  }
+  console.log(`Docker postgres:16, refunds: a gift redeemed and refunded at the same moment left nothing with its recipient in both fixed orders and in 8 free races (${together.filter((gift) => gift === 'redeemed').length} redeemed first); 10 sessions spending a 1,000-credit pack while 3 refunded it: one refund, spent plus taken back is 1,000, never below zero, 3 times over; an order delivered and refunded at once left no credits.`);
+  console.log('Docker postgres:16: the pricing migration applies twice after the core; the integration test passed; 12 concurrent fulfilments of one credit-pack payment granted it once; two cash orders sharing one credit balance gave one delivery and one refusal, without a deadlock; 10 people racing for one gift code left exactly one recipient; 8 tabs redeeming one credit gift granted it once; 8 new people redeeming two gifts each at the same moment got 60 days of Plus each and nothing else; an account closed while its order was being fulfilled kept no workspace, whichever came first; 6 tabs setting up one Coach Team order made one team; 4 orders added to it at once (2 of them twice) gave 4 x 30 days.');
 } finally {
   spawnSync('docker', ['rm', '--force', container], { encoding: 'utf8' });
 }

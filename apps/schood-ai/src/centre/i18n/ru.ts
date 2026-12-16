@@ -897,6 +897,7 @@ export const ru: Record<CentreKey, string> = {
   'error.academy_unavailable': 'Academy сейчас не отвечает. Попробуйте чуть позже.',
   'error.academy_role_required': 'Подключить эту Academy может только её владелец или администратор.',
   'error.academy_already_linked': 'У этой Academy уже есть центр в Schood AI. Попросите приглашение у его владельца.',
+  'error.centre_plan_in_use': 'Один тариф центра действует для одного центра, и у этого владельца он уже есть. Ещё один центр может подключить поддержка Schood.',
   'error.admin_required': 'Это могут сделать только администраторы Schood.',
   'error.owner_not_found': 'Такого аккаунта владельца нет.',
   'error.owner_protected': 'Владельца здесь изменить нельзя.',

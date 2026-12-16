@@ -8,7 +8,8 @@ export type { CatalogPlanView, CatalogView, GiftView, MineView, PurchaseView, Re
 
 export const getCatalog = () => api<CatalogView>('pricing/catalog', { anonymous: true });
 export const getMine = () => api<MineView>('pricing/me');
-export const syncMine = () => api<MineView>('pricing/sync', { method: 'POST' });
+/** `payment`: the one the checkout return link names; the answer says its plan and status when it is this person's. */
+export const syncMine = (payment?: string | null) => api<MineView>('pricing/sync', { method: 'POST', query: { payment: payment || undefined } });
 export const redeemGift = (code: string) => api<RedeemView>('pricing/gift-redeem', { method: 'POST', body: { code } });
 export const setUpTeam = (body: { payment_id: string } & ({ name: string; packs: string[] } | Pick<TeamOption, 'team_id' | 'mode'>)) =>
   api<{ team: Record<string, unknown>; replayed: boolean }>('pricing/team-setup', { method: 'POST', body });

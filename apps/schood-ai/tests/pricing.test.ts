@@ -6,7 +6,12 @@ import { COPY } from '../../../packages/coach-packs/src/copy.ts';
 import { en as coachEn } from '../src/coach/i18n/en.ts';
 import { ru as coachRu } from '../src/coach/i18n/ru.ts';
 import { uz as coachUz } from '../src/coach/i18n/uz.ts';
+import { accessLines, endOfDay } from '../src/core/admin/access.ts';
+import { refundLines, type RefundAnswer } from '../src/core/admin/refund.ts';
 import { splitSwitches } from '../src/core/admin/switches.ts';
+import { en as centreEn } from '../src/centre/i18n/en.ts';
+import { ru as centreRu } from '../src/centre/i18n/ru.ts';
+import { uz as centreUz } from '../src/centre/i18n/uz.ts';
 import { COACH_FAIR_USE_CREDITS } from '../../../packages/ai-core/src/plans.ts';
 import { PACK_SOURCES } from '../../../packages/coach-packs/src/registry.ts';
 import { formatDate } from '../src/core/dates.ts';
@@ -21,7 +26,7 @@ import { coachName } from '../src/pricing/coaches.ts';
 import { pagesEn } from '../src/pricing/i18n/pages.en.ts';
 import { pagesRu } from '../src/pricing/i18n/pages.ru.ts';
 import { pagesUz } from '../src/pricing/i18n/pages.uz.ts';
-import { baselineOf, buyAction, doneView, keepsChecking, ownPurchases, setUpPath, type ReturnFrom } from '../src/pricing/purchase.ts';
+import { baselineOf, buyAction, CHECKOUT_MS, doneView, forgetCheckout, keepsChecking, ownPurchases, readCheckout, rememberCheckout, setUpPath, type ReturnFrom } from '../src/pricing/purchase.ts';
 import type { GiftView, MineView, PurchaseView } from '../src/pricing/types.ts';
 
 const equal = (actual: unknown, expected: unknown, label = '') => {
@@ -116,7 +121,7 @@ Deno.test('return page: plans and passes show their end, and a renewal waits unt
   }
   // Plus opens every coach, so it is no proof that a pass just bought has arrived: the page goes on checking until the pass is listed.
   equal(doneView(mineOf({ credit_sources: [source('plan:plus', '2027-01-16T00:00:00Z')] }, ['plus'], ['B1']), from('schood-coach-ielts-pass-30')).state, 'included', 'a pass on top of Plus');
-  equal((['waiting', 'unsure', 'included', 'ready', 'unknown'] as const).map(keepsChecking), [true, true, true, false, false]);
+  equal((['waiting', 'unsure', 'included', 'ready', 'unknown', 'refused', 'failed'] as const).map(keepsChecking), [true, true, true, false, false, false, false]);
   const onPlus = mineOf({ credit_sources: [source('plan:plus', '2027-01-16T00:00:00Z')] }, ['plus'], []), passToo = mineOf({ credit_sources: [source('plan:plus', '2027-01-16T00:00:00Z'), source(`coach-pass:${COACH_PASS_PRODUCT_IDS.B1}`, '2027-01-20T00:00:00Z')] }, ['plus'], ['B1']);
   const bought = doneView(passToo, from('schood-coach-ielts-pass-30', { baseline: baselineOf('schood-coach-ielts-pass-30', onPlus) }));
   equal([bought.state, bought.endsAt], ['ready', '2027-01-20T00:00:00Z'], 'the pass beside Plus arrived');
@@ -152,6 +157,70 @@ Deno.test('return page: a plan or pass that was already open is never proof of a
   // A place in a family opened Plus before; the person's own plan is new.
   const family = baselineOf('schood-ai-plus-30', mineOf({ credit_sources: [source('family:plus', OLD_END)] }, ['plus']));
   equal(doneView(plus(NEW_END), from('schood-ai-plus-30', { baseline: family })).state, 'ready');
+});
+
+Deno.test('return page: a paid order that was refused asks for support, it does not wait', () => {
+  for (const slug of ['schood-ai-credits-1000', 'schood-skill-certificate-sitting', 'schood-coach-team-5-30', 'schood-ai-gift-plus-30']) {
+    const mine = mineOf({ purchases: [purchase('new', slug, { state: 'refused' })] });
+    for (const over of [{ payment: 'new', provider: 'click' }, { baseline: baselineOf(slug, mineOf()) }]) {
+      const view = doneView(mine, from(slug, over));
+      equal([view.state, view.purchase?.payment_id, keepsChecking(view.state)], ['refused', 'new', false], slug);
+    }
+    equal(doneView(mine, from(slug, { baseline: baselineOf(slug, mine) })).state, 'waiting', `${slug}: refused before this checkout`);
+  }
+  equal(doneView(mineOf({ purchases: [purchase('new', 'schood-ai-credits-1000', { state: 'refused', plan: null })] }), from('', { payment: 'new' })).state, 'refused', 'a plan this page does not know');
+  for (const locale of LOCALES) for (const key of ['pricing.done.refused', 'pricing.mine.refused']) ok(/support|поддержк|qo‘llab-quvvatlash/i.test(pages[locale][key]), `${locale} ${key}`);
+});
+
+Deno.test('return page: the payment the link names says which plan and whether it is paid', () => {
+  const end = '2027-01-16T00:00:00Z', id = '0b3c9d5e-1111-4222-8333-444455556666';
+  const held = (status: string | null, plan: string | null = 'schood-ai-plus-30') => mineOf({ credit_sources: [source('plan:plus', end)], ...(status ? { payment: { id, plan, status } } : {}) }, ['plus']);
+  const state = (mine: MineView, over: Partial<ReturnFrom> = {}) => { const view = doneView(mine, from('schood-ai-plus-30', { payment: id, provider: 'click', ...over })); return [view.state, view.paid]; };
+  equal(state(held(null)), ['unsure', false], 'without it, as before');
+  equal(state(held('pending')), ['waiting', false], 'Plus is open, but not because of this payment');
+  equal(state(held('paid')), ['unsure', true]);
+  equal(state(held('paid'), { baseline: baselineOf('schood-ai-plus-30', mineOf({ credit_sources: [] })) }), ['ready', true]);
+  for (const status of ['failed', 'canceled', 'expired', 'refunded']) equal(state(held(status)), ['failed', false], status);
+  // Its plan wins over the one in the link; another service's payment, or another payment, says nothing.
+  const other = doneView(mineOf({ payment: { id, plan: 'schood-ai-credits-1000', status: 'pending' } }), from('schood-ai-plus-30', { payment: id.toUpperCase() }));
+  equal([other.state, other.plan?.slug], ['waiting', 'schood-ai-credits-1000']);
+  equal(state(held('failed', null)), ['unsure', false], 'not a Schood AI payment');
+  equal(state(held('failed'), { payment: crypto.randomUUID() }), ['unsure', false], 'not the payment in the link');
+  // Delivered already: the purchase itself decides.
+  const done = mineOf({ purchases: [purchase(id, 'schood-ai-credits-1000')], payment: { id, plan: 'schood-ai-credits-1000', status: 'refunded' } });
+  equal(doneView(done, from('', { payment: id })).state, 'ready');
+  for (const locale of LOCALES) for (const key of ['paid', 'paidLate', 'failed']) ok(pages[locale][`pricing.done.${key}`], `${locale} ${key}`);
+});
+
+Deno.test('return page and purchases: a refunded purchase is never shown as ready', () => {
+  for (const slug of ['schood-ai-credits-1000', 'schood-ai-gift-plus-30', 'schood-skill-certificate-sitting', 'schood-coach-team-5-30']) {
+    const mine = mineOf({ purchases: [purchase('r', slug, { state: 'refunded' })], payment: { id: 'r', plan: slug, status: 'refunded' } });
+    const view = doneView(mine, from(slug, { payment: 'r', provider: 'click' }));
+    equal([view.state, view.paid, keepsChecking(view.state)], ['failed', false, false], slug);
+  }
+  const listed = ownPurchases(mineOf({ purchases: [purchase('c', 'schood-ai-credits-1000', { state: 'refunded' }), purchase('t', 'schood-coach-team-5-30', { state: 'refunded' }), purchase('g', 'schood-ai-gift-plus-30', { state: 'refunded' })] }));
+  equal(listed?.once.map((row) => row.payment_id), ['c', 't'], 'listed as refunded; a gift has its own card, shown as withdrawn');
+});
+
+Deno.test('return page: the saved checkout belongs to one purchase, for an hour', () => {
+  const at = Date.parse(NEW), slug = 'schood-ai-credits-1000', older = purchase('old', slug, { created_at: OLD }), before = mineOf({ purchases: [older] });
+  sessionStorage.clear();
+  equal(readCheckout(at), null, 'nothing saved');
+  rememberCheckout(slug, before, at);
+  equal(readCheckout(at + CHECKOUT_MS), baselineOf(slug, before), 'an hour, to the minute');
+  equal([readCheckout(at + CHECKOUT_MS + 1), readCheckout(at - 1)], [null, null], 'older than that, or from a clock that moved');
+  // A purchase made elsewhere hours later is not taken for this one.
+  equal(doneView(mineOf({ purchases: [purchase('later', slug), older] }), from(slug, { baseline: readCheckout(at + 2 * CHECKOUT_MS) })).state, 'waiting');
+  sessionStorage.setItem('schood-ai.checkout', JSON.stringify(baselineOf(slug, before)));
+  equal(readCheckout(at), null, 'a record without its time');
+  // Kept while the page still checks, gone once the purchase is settled.
+  const view = (mine: MineView, plan = slug) => doneView(mine, from(plan, { baseline: baselineOf(slug, before) }));
+  const kept = (done: ReturnType<typeof view>) => { rememberCheckout(slug, before, at); forgetCheckout(done, at); return readCheckout(at) !== null; };
+  equal([kept(view(before)), kept(view(mineOf({ purchases: [purchase('new', slug), older] }))), kept(view(mineOf({ purchases: [purchase('new', slug, { state: 'refused' }), older] })))], [true, false, false], 'waiting, ready, refused');
+  // Another plan's page, or one opened again for an older order, leaves it for its own purchase.
+  equal(kept(doneView(mineOf({ purchases: [purchase('team', 'schood-coach-team-5-30')] }), from('schood-coach-team-5-30', { payment: 'team' }))), true, 'another plan');
+  equal(kept(doneView(before, from(slug, { payment: 'old' }))), true, 'an older order of the same plan');
+  sessionStorage.clear();
 });
 
 // --- when access and credits end --------------------------------------------------------------
@@ -229,11 +298,14 @@ Deno.test('plans page: "Your purchases" shows credits, sittings, teams and used 
   const all = mineOf({ purchases: [purchase('team', 'schood-coach-team-5-30', { state: 'done' }), purchase('order', 'schood-coach-team-5-30'), purchase('g', 'schood-ai-gift-plus-30')], gifts: [gift('used', NEW, 'redeemed'), gift('new', OLD)] });
   equal(ids(all), [['team'], ['new', 'used']], 'unused gifts first');
   for (const locale of LOCALES) ok(pages[locale]['pricing.mine.bought'].includes('{date}'), locale);
+  // Paid but refused, a gift too: shown, so the buyer knows to write to support.
+  equal(ids(mineOf({ purchases: [purchase('r', 'schood-ai-credits-1000', { state: 'refused' }), purchase('rg', 'schood-ai-gift-plus-30', { state: 'refused' })] })), [['r', 'rg'], []], 'refused');
 });
 
 Deno.test('plans page: a pass, a team seat and the family parent state the credits the code grants', () => {
   equal(configFromEnv(() => undefined).fairUseCredits, COACH_FAIR_USE_CREDITS, 'the coach area grants what the page says without the catalogue; with it the page shows the function\'s own value');
   const coaches = fallbackCatalog().plans.filter((plan) => plan.kind === 'coach_pass' || plan.kind === 'coach_team');
+  for (const locale of LOCALES) ok(pages[locale]['pricing.f.team.creditsDays'], `${locale}: a seat's credits follow its paid and held days`);
   ok(coaches.length >= 7 && coaches.every((plan) => plan.monthly_credits === COACH_FAIR_USE_CREDITS), 'every pass and team');
   for (const locale of LOCALES) for (const key of ['pricing.coach.credits', 'pricing.f.team.credits', 'pricing.f.family.parent', 'pricing.f.family.1']) ok(pages[locale][key].includes('{count}'), `${locale} ${key}: the number comes from the code`);
 });
@@ -251,6 +323,57 @@ Deno.test('admin console: the launch switch is shown from `launched` and never s
   equal(splitSwitches({ features, readOnly: ['pricing.launch'], launched: true }), { editable: { tutor: false }, fixed: { 'pricing.launch': true } });
   equal(splitSwitches({ features: { tutor: true }, readOnly: ['pricing.launch'], launched: false }), { editable: { tutor: true }, fixed: { 'pricing.launch': false } }, 'shown while it is off too');
   equal(splitSwitches({ features, readOnly: [], launched: null }), { editable: features, fixed: {} }, 'a function from before read-only switches');
+});
+
+Deno.test('admin console: after making a centre or a team it says when access really starts', () => {
+  const until = '2027-10-01T18:59:59.000Z', keys = (...args: Parameters<typeof accessLines>) => accessLines(...args).map((line) => [line.key, line.date]);
+  equal(keys({ starts: 'at_launch', until, note: 'x' }), [['admin.access.atLaunch', null], ['admin.access.fixedEnd', until]]);
+  equal(keys({ starts: 'now', until, note: null }), [['admin.access.now', null], ['admin.access.until', until]]);
+  // Without a contract a centre is only as open as its owner's plan: never "open now".
+  equal(keys({ starts: 'now', until: null, note: null }, false), [['admin.access.ownerPlan', null]]);
+  equal(keys({ starts: 'at_launch', until: null, note: 'x' }, false), [['admin.access.atLaunch', null], ['admin.access.ownerPlan', null]]);
+  equal(keys(undefined), [], 'a function from before this');
+  for (const locale of LOCALES) {
+    for (const key of ['now', 'atLaunch', 'ownerPlan']) ok(core[locale][`admin.access.${key}`], `${locale} ${key}`);
+    for (const key of ['until', 'fixedEnd']) ok(!core[locale][`admin.access.${key}`].replace('{date}', formatDate(locale, until, { dateStyle: 'long' })).includes('..'), `${locale} ${key}`);
+  }
+  equal([new Date(endOfDay('2027-10-01')!).toISOString(), endOfDay('')], ['2027-10-01T18:59:59.000Z', null]);
+});
+
+Deno.test('admin console: a refund says exactly what stops, in three languages', () => {
+  const keys = (kind: RefundAnswer['kind'], outcome: RefundAnswer['outcome'], state: RefundAnswer['state'] = 'done') => refundLines({ kind, state, outcome }).map((line) => [line.key.slice('admin.refund.'.length), ...Object.values(line.params ?? {}), ...(line.date ? [line.date] : [])]);
+  const until = '2027-01-10T10:00:00Z';
+  equal(keys('plan', { delivered: true, removed_seconds: 20 * 86_400, ends_at: until, ended: false }), [['days', 20], ['until', until]]);
+  equal(keys('plan', { delivered: true, removed_seconds: 86_400 * 12.34, ends_at: until, ended: true }), [['days', 12.3], ['ended']]);
+  equal(keys('plan', { delivered: true, removed_seconds: 0, ends_at: until, ended: false }), [['used']], 'an earlier month, used up');
+  equal(keys('plan', { delivered: false }, 'waiting'), [['waiting']]);
+  equal(keys('credits', { delivered: true, credits: 1000, credits_removed: 700 }), [['credits', 700, 1000]]);
+  equal(keys('gift', { delivered: true, gift: 'withdrawn' }), [['gift.withdrawn']]);
+  equal(keys('gift', { delivered: true, gift: 'redeemed', credits: 1000, credits_removed: 0 }), [['gift.redeemed'], ['credits', 0, 1000]]);
+  equal(keys('certificate', { delivered: true, sitting: 'used' }), [['sitting.used']]);
+  equal(keys('coach_team', { delivered: true, removed_seconds: 86_400, ends_at: until, ended: false, seats: 5 }), [['days', 1], ['until', until], ['seats', 5]]);
+  equal(keys('coach_team', { delivered: false }), [['notDelivered']]);
+  const all = Object.keys(core.en).filter((key) => key.startsWith('admin.refund.') || ['error.not_schood_ai', 'error.not_paid', 'error.confirm_required'].includes(key));
+  equal(all.length, 26);
+  for (const key of all) ok(new Set(LOCALES.map((locale) => core[locale][key])).size === 3, `${key} in three languages`);
+  for (const locale of LOCALES) ok(!core[locale]['admin.refund.until'].replace('{date}', formatDate(locale, until, { dateStyle: 'long' })).includes('..'), locale);
+});
+
+Deno.test('pricing text: a refund ends the plan and its unused credits, and no refund is promised', () => {
+  const words = { en: /refunded.*unused credits end/, ru: /возвращён.*неиспользованные кредиты сразу/, uz: /qaytarilsa.*ishlatilmagan kreditlari darhol/ };
+  for (const locale of LOCALES) {
+    const text = pages[locale]['pricing.how.refund'];
+    ok(words[locale as 'en'].test(text), `${locale}: ${text}`);
+    equal(text.split('.').length, 2, 'one sentence');
+    ok(!/\d|you can|we will|вы можете|вернём|qaytaramiz|olishingiz mumkin/i.test(text), `${locale} promises nothing`);
+  }
+});
+
+Deno.test('errors: a Centre plan in use and prices that cannot be loaded have their own text', () => {
+  const centre = { en: centreEn as Record<string, string>, ru: centreRu as Record<string, string>, uz: centreUz as Record<string, string> };
+  const texts = [LOCALES.map((locale) => centre[locale]['error.centre_plan_in_use']), LOCALES.map((locale) => core[locale]['error.catalog_unavailable'])];
+  for (const list of texts) ok(list.every(Boolean) && new Set(list).size === 3, list.join(' | '));
+  ok(/support/.test(texts[0][0]) && /поддержка Schood/.test(texts[0][1]) && /qo‘llab-quvvatlash/.test(texts[0][2]), 'and says who can set up another centre');
 });
 
 Deno.test('pricing text: every refusal of the team form and the gift page is translated', () => {

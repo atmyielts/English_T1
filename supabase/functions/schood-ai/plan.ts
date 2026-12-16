@@ -1,11 +1,13 @@
 import { BETA_CREDITS, expandPlans, isPlanCode, MONTHLY_CREDITS, PLAN_CODES, PLAN_INCLUDES, PLAN_SCOPE, type PlanCode } from '../../../packages/ai-core/src/mod.ts';
 import { createStores, type StoreHandle, type Stores } from './stores.ts';
+import { contractRuns } from './types.ts';
 import type { CreditSource, HeldProducts, PlanState, RequestUser, Role, SchoodAIRepository, Workspace } from './types.ts';
 
 // Which plans are in force for a request. There is no free AI:
 //   - personal workspace: the person's own Schood AI products (Plus, Family, Teacher, Teacher Pro);
 //   - centre workspace: the owner's Centre or Centre Pro product, or an Enterprise contract. The
-//     products serve one centre, the owner's earliest active one; a contract is per workspace;
+//     products serve one centre, the owner's earliest active one without a running contract; a
+//     contract is per workspace;
 //   - beta: Schood admins and SCHOOD_AI_BETA_USER_IDS, with a beta credit grant. With no
 //     product ids configured, beta testers are the only people with access.
 // Products are read through access-effective (like admission/access.ts) with the person's own
@@ -133,8 +135,8 @@ export function createPlanResolver(config: PlanConfig) {
         held = owner ? await products(user.id, user.token) : await config.repo.productsHeldBy(workspace.ownerId);
         plans = plansFrom(held, 'workspace', now);
         // One product, one centre: the owner's other centres need their own contract.
-        if (plans.length && await config.repo.centreServedBy(workspace.ownerId) !== workspace.id) plans = [];
-        if (workspace.contractPlan === 'enterprise' && (!workspace.contractUntil || Date.parse(workspace.contractUntil) > now.getTime())) plans.push('enterprise');
+        if (plans.length && await config.repo.centreServedBy(workspace.ownerId, now) !== workspace.id) plans = [];
+        if (contractRuns(workspace, now)) plans.push('enterprise');
       }
       const own = new Set(plans), features: string[] = [];
       const credits: CreditSource[] = [], ends: (string | null)[] = [];

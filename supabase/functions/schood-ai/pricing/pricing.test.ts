@@ -1,11 +1,15 @@
 import { AI_PLANS, COACH_PASS_PRODUCT_IDS, PLAN_PRODUCT_IDS, planBySlug, planProductIds } from '../../../../packages/ai-core/src/catalog.ts';
+import { adminModule } from '../admin/mod.ts';
 import { coachStore } from '../coach/runtime.ts';
+import { memoryFor } from '../engage/binding.ts';
 import { equal, fixture, ID, ok, ORIGIN } from '../fixture.test.ts';
+import { learnerStore } from '../learner/store.ts';
 import type { MemoryUser } from '../memory-repository.ts';
 import { annualOffer, pricingSittings } from '../seams/pricing-engage.ts';
 import type { RequestContext } from '../types.ts';
 import { codeHash, deriveCode, normaliseCode } from './codes.ts';
-import { createMemoryPricingStore, pricingStore } from './store.ts';
+import type { ServiceDb } from '../stores.ts';
+import { createMemoryPricingStore, createPostgresPricingStore, pricingStore } from './store.ts';
 
 // Selling Schood AI end to end, over the real handler and the memory repository, with a
 // fake checkout: `twin.pay()` leaves a payment paid and grants the product exactly as payment
@@ -22,13 +26,14 @@ const MINUTE = 60_000;
 function pricingFixture(options: { launched?: boolean; env?: Record<string, string> } = {}) {
   type Buyer = MemoryUser & { products: string[]; productStarts: Record<string, string>; productEnds: Record<string, string | null> };
   const users: Record<string, Buyer> = Object.fromEntries((Object.keys(U) as Person[]).map((key) => [`tok-${key}`, { id: U[key], email: `${key}@example.com`, name: key, products: [] as string[], productStarts: {}, productEnds: {} }]));
-  const closed = new Set<string>();
+  const closed = new Set<string>(), credit = new Map<string, number>();
   const f = fixture({ users, productIds: planProductIds(), launchSwitch: true, env: options.env, settings: options.launched ? { features: { 'pricing.launch': true } } : undefined });
   const byId = new Map(Object.values(users).map((user) => [user.id, user]));
   const twin = createMemoryPricingStore({
     now: f.now,
     world: {
       repo: f.memory.repository,
+      credit,
       inactiveUsers: closed,
       grantProducts(userId, productIds, days) {
         const user = byId.get(userId);
@@ -40,6 +45,15 @@ function pricingFixture(options: { launched?: boolean; env?: Record<string, stri
         }
       },
       coach: f.stores.get(coachStore),
+      refunds: f.memory.refunds,
+      productEnd: (userId, id) => (byId.get(userId)?.products.includes(id) ? byId.get(userId)!.productEnds[id] ?? null : undefined),
+      endProduct(userId, id, end) {
+        const user = byId.get(userId)!;
+        user.productEnds[id] = end;
+        if (Date.parse(end) <= f.now().getTime()) user.products.splice(user.products.indexOf(id), 1);
+      },
+      familyChildren: async (parentId) => (await f.stores.get(learnerStore).familyLinks({ parentId })).flatMap((link) => link.childId ?? []),
+      sittingUsed: async (ref, userId) => (await memoryFor(f.memory.repository, f.now).repo.usedEntitlements(userId)).includes(ref),
     },
   });
   if (options.launched) twin.setOnSale(true);
@@ -52,7 +66,7 @@ function pricingFixture(options: { launched?: boolean; env?: Record<string, stri
   };
   const chat = (token: string) => f.call('POST', 'core/chat', { token, body: { client_message_id: crypto.randomUUID(), message: 'Salom, yordam bering.' } });
   const me = async (token: string) => (await f.json('GET', 'core/me', { token })).body;
-  return { f, twin, users, closed, launch, chat, me };
+  return { f, twin, users, closed, credit, launch, chat, me };
 }
 
 Deno.test('pricing: a visitor sees every plan at the doc\'s prices, none on sale before launch', async () => {
@@ -146,8 +160,8 @@ Deno.test('pricing: a credit pack grants its credits once, however often and how
   equal(ledger.length, 1, 'one ledger row, referenced by the payment');
   // The scheduled job does the same for people who never came back.
   twin.pay({ userId: U.friend, plan: 'schood-ai-credits-10000' });
-  equal(await twin.syncDue(100), { fulfilled: 1, failed: 0 });
-  equal(await twin.syncDue(100), { fulfilled: 0, failed: 0 });
+  equal(await twin.syncDue(100), { fulfilled: 1, failed: 0, refunded: 0 });
+  equal(await twin.syncDue(100), { fulfilled: 0, failed: 0, refunded: 0 });
 });
 
 Deno.test('pricing: a coach pass unlocks one coach, with its credits', async () => {
@@ -335,7 +349,7 @@ Deno.test('pricing: a paid seat pack of something fulfilled once is left for sup
   const { f, twin, me } = pricingFixture({ launched: true });
   twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000', purchaseType: 'seat_pack' });
   const mine = (await f.json('GET', 'pricing/me', { token: 'tok-buyer' })).body;
-  equal([mine.arrived, mine.purchases], [[], []]);
+  equal([mine.arrived, mine.purchases.map((row: { plan: string; state: string }) => [row.plan, row.state])], [[], [['schood-ai-credits-1000', 'refused']]], 'the buyer sees that it needs support');
   equal((await me('tok-buyer')).credits.pack, 0);
   equal((await twin.fulfilments(U.buyer, 10)).map((row) => [row.state, row.outcome.code]), [['refused', 'not_a_plan_purchase']]);
 });
@@ -391,7 +405,7 @@ Deno.test('pricing: an order paid with platform credit is delivered once the cre
   // As checkout writes it: the order is marked paid, then its credit is reserved.
   const order = twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000', creditAmount: 29000, creditReserved: false });
   const sync = async () => (await f.json('POST', 'pricing/sync', { token: 'tok-buyer' })).body.arrived.length;
-  equal([await sync(), await twin.syncDue(100), (await twin.fulfilments(U.buyer, 10)).length, (await me('tok-buyer')).credits.pack], [0, { fulfilled: 0, failed: 0 }, 0, 0], 'nothing is claimed or given');
+  equal([await sync(), await twin.syncDue(100), (await twin.fulfilments(U.buyer, 10)).length, (await me('tok-buyer')).credits.pack], [0, { fulfilled: 0, failed: 0, refunded: 0 }, 0, 0], 'nothing is claimed or given');
   order.creditReserved = true;
   equal([await sync(), await sync(), (await me('tok-buyer')).credits.pack], [1, 0, 1000], 'the next check delivers it, once');
   // The reservation failed: the order becomes failed and never counts.
@@ -400,11 +414,71 @@ Deno.test('pricing: an order paid with platform credit is delivered once the cre
   equal([await sync(), (await me('tok-buyer')).credits.pack], [0, 1000]);
 });
 
+Deno.test('pricing: an order paid in cash with some credit is delivered or left for support, never left waiting', async () => {
+  const { f, twin, credit, me } = pricingFixture({ launched: true });
+  const mine = async () => (await f.json('POST', 'pricing/sync', { token: 'tok-buyer' })).body;
+  const states = (body: { purchases: { payment_id: string; state: string }[] }) => Object.fromEntries(body.purchases.map((row) => [row.payment_id, row.state]));
+  credit.set(U.buyer, 12000);
+  // Click took 19,000; the reservation of the other 10,000 is gone. There is credit: it is reserved now.
+  const order = twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000', creditAmount: 10000, creditReserved: false });
+  equal(states(await mine()), { [order.id]: 'done' });
+  equal([credit.get(U.buyer), order.creditReserved, (await me('tok-buyer')).credits.pack], [2000, true, 1000]);
+  await mine();
+  equal(credit.get(U.buyer), 2000, 'once per payment');
+  // Too little credit left, and a reservation that was released: both are for support, and the buyer sees it.
+  const short = twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000', creditAmount: 10000, creditReserved: false });
+  const released = twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000', creditAmount: 1000, creditReleased: true });
+  equal([await twin.syncDue(100), await twin.syncDue(100)], [{ fulfilled: 0, failed: 2, refunded: 0 }, { fulfilled: 0, failed: 0, refunded: 0 }], 'the scheduled sync takes both, once');
+  equal((await twin.fulfilments(U.buyer, 10)).filter((row) => row.state === 'refused').map((row) => row.outcome.code), ['credit_not_reserved', 'credit_not_reserved']);
+  equal(states(await mine()), { [order.id]: 'done', [short.id]: 'refused', [released.id]: 'refused' });
+  equal([credit.get(U.buyer), (await me('tok-buyer')).credits.pack], [2000, 1000], 'nothing is taken or given for them');
+});
+
+Deno.test('pricing: ?payment= says the plan and status of the person\'s own payment, and nothing about anyone else\'s', async () => {
+  const { f, twin } = pricingFixture({ launched: true });
+  const pending = twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-90', status: 'pending' });
+  const paid = twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000' });
+  const foreign = twin.pay({ userId: U.other, plan: 'schood-ai-plus-30' });
+  const ask = async (method: 'GET' | 'POST', payment?: string) => {
+    const reply = await f.json(method, method === 'GET' ? 'pricing/me' : 'pricing/sync', { token: 'tok-buyer', query: payment === undefined ? {} : { payment } });
+    equal(reply.status, 200, `${method} ${payment}`);
+    return 'payment' in reply.body ? reply.body.payment : 'absent';
+  };
+  for (const method of ['GET', 'POST'] as const) {
+    equal(await ask(method, pending.id), { id: pending.id, plan: 'schood-ai-plus-90', status: 'pending' });
+    equal(await ask(method, paid.id.toUpperCase()), { id: paid.id, plan: 'schood-ai-credits-1000', status: 'paid' });
+    for (const nothing of [foreign.id, crypto.randomUUID(), 'not-an-id', '', undefined]) equal(await ask(method, nothing), 'absent', `${method} ${nothing}`);
+  }
+  // Reading it fails: the rest of the answer still comes.
+  const log = console.error;
+  twin.payment = () => Promise.reject(new Error('db down'));
+  console.error = () => {};
+  equal(await ask('GET', paid.id).finally(() => { console.error = log; }), 'absent');
+});
+
+Deno.test('pricing: the Postgres store reads a payment only together with its owner', async () => {
+  const asked: unknown[][] = [];
+  let row: Record<string, unknown> | null = { id: 'p1', plan_id: planBySlug('schood-ai-plus-30')!.id, status: 'paid' };
+  const query: Record<string, unknown> = {};
+  let refunded: Record<string, unknown> | null = null, from = '';
+  for (const name of ['select', 'eq']) query[name] = (...args: unknown[]) => { asked.push([name, ...args]); return query; };
+  query.maybeSingle = () => Promise.resolve({ data: from === 'payments' ? row : refunded, error: null });
+  const store = createPostgresPricingStore({ from: (table: string) => { from = table; asked.push(['from', table]); return query; } } as unknown as ServiceDb);
+  equal(await store.payment('p1', U.buyer), { id: 'p1', plan: 'schood-ai-plus-30', status: 'paid' });
+  equal(asked.slice(0, 4), [['from', 'payments'], ['select', 'id,plan_id,status'], ['eq', 'id', 'p1'], ['eq', 'user_id', U.buyer]]);
+  refunded = { payment_id: 'p1' };
+  equal((await store.payment('p1', U.buyer))?.status, 'refunded', 'a paid Click row keeps its status; our own record says it');
+  row = { id: 'p1', plan_id: crypto.randomUUID(), status: 'paid' };
+  equal((await store.payment('p1', U.buyer))?.plan, null, 'another service\'s plan');
+  row = null;
+  equal(await store.payment('p1', U.other), null);
+});
+
 Deno.test('pricing: nothing is delivered for a closed account; the order waits for support', async () => {
   const { f, twin, closed } = pricingFixture({ launched: true });
   const order = twin.pay({ userId: U.other, plan: 'schood-ai-credits-1000' });
   closed.add(U.other);
-  equal([await twin.syncDue(100), await twin.syncDue(100)], [{ fulfilled: 0, failed: 1 }, { fulfilled: 0, failed: 0 }], 'tried once');
+  equal([await twin.syncDue(100), await twin.syncDue(100)], [{ fulfilled: 0, failed: 1, refunded: 0 }, { fulfilled: 0, failed: 0, refunded: 0 }], 'tried once');
   equal((await twin.fulfilments(U.other, 10)).length, 0, 'the row for support does not name them');
   equal([f.memory.workspaces.size, f.memory.ledger.length], [0, 0], 'no workspace, no credits');
 });
@@ -427,4 +501,186 @@ Deno.test('pricing: the annual offer is honest and only shown while it can be bo
 Deno.test('pricing: plan products are the migration\'s deterministic ids', () => {
   equal(planProductIds().plus, PLAN_PRODUCT_IDS.plus);
   equal(planProductIds({ plus: 'ABCDEF00-0000-4000-8000-000000000001' }).plus, 'abcdef00-0000-4000-8000-000000000001', 'a setting still overrides one');
+});
+
+// --- Refunds: what a refunded payment gave stops at once, and nothing another payment gave ---------
+const DAY = 86_400_000;
+type Fixture = ReturnType<typeof pricingFixture>['f'];
+const refundAs = (f: Fixture, token: string | null, body: Record<string, unknown>) => f.json('POST', 'admin/refund', { token, body });
+const refund = async (f: Fixture, paymentId: string) => {
+  const preview = await f.json('GET', 'admin/refund', { token: 'tok-admin', query: { payment: paymentId } });
+  const reply = await refundAs(f, 'tok-admin', { payment_id: paymentId, confirm: true, reason: 'Returned in Click' });
+  equal([preview.status, reply.status], [200, 200], JSON.stringify([preview.body, reply.body]));
+  equal({ ...reply.body.refund, outcome: { ...reply.body.refund.outcome, ends_at: null } }, { ...preview.body.refund, outcome: { ...preview.body.refund.outcome, ends_at: null } }, 'the preview says exactly what stops');
+  return reply.body.refund;
+};
+
+Deno.test('refunds: only a Schood admin with the billing permission, with a confirmation, and the preview changes nothing', async () => {
+  const { f, twin, me } = pricingFixture({ launched: true });
+  const order = twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+  f.advance(MINUTE);
+  equal(adminModule.routes.refund.adminPermission, 'admin.billing.manage');
+  for (const token of [null, 'tok-buyer', 'tok-manager', 'tok-beta']) {
+    const status = token ? 403 : 401;
+    equal((await f.json('GET', 'admin/refund', { token, query: { payment: order.id } })).status, status, `${token} sees nothing`);
+    equal((await refundAs(f, token, { payment_id: order.id, confirm: true, reason: 'I want it back' })).status, status, `${token} stops nothing`);
+  }
+  const answer = async (body: Record<string, unknown>) => { const reply = await refundAs(f, 'tok-admin', body); return [reply.status, reply.body.code]; };
+  equal(await answer({ payment_id: order.id, reason: 'Returned in Click' }), [400, 'confirm_required']);
+  equal(await answer({ payment_id: order.id, reason: 'Returned in Click', confirm: 'true' }), [400, 'confirm_required'], 'true itself, not a word');
+  equal(await answer({ payment_id: order.id, confirm: true }), [400, 'invalid_request'], 'with a reason');
+  equal(await answer({ payment_id: crypto.randomUUID(), confirm: true, reason: 'Returned in Click' }), [404, 'not_found']);
+  const unpaid = twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30', status: 'pending' });
+  equal(await answer({ payment_id: unpaid.id, confirm: true, reason: 'Returned in Click' }), [409, 'not_paid']);
+  const preview = await f.json('GET', 'admin/refund', { token: 'tok-admin', query: { payment: order.id } });
+  equal([preview.body.payment.plan, preview.body.payment.status, preview.body.payment.amount, preview.body.refund.kind, preview.body.refund.already, preview.body.refund.outcome.ended], ['schood-ai-plus-30', 'paid', 49000, 'plan', false, true]);
+  ok(!JSON.stringify(preview.body).includes(U.buyer) && !JSON.stringify(preview.body).includes('@'), 'it names nobody');
+  equal((await me('tok-buyer')).plan.plans, ['plus'], 'nothing stopped yet');
+  const named = async () => (await f.json('GET', 'pricing/me', { token: 'tok-buyer', query: { payment: order.id } })).body.payment.status;
+  equal(await named(), 'paid');
+  const done = await refund(f, order.id);
+  equal(done.already, false);
+  equal(await named(), 'refunded', 'the return page is told too');
+  f.advance(MINUTE);
+  equal([(await me('tok-buyer')).plan.plans, (await me('tok-buyer')).credits.total], [[], 0], 'now it has');
+  equal((await refundAs(f, 'tok-admin', { payment_id: order.id, confirm: true, reason: 'Again' })).body.refund.already, true, 'once');
+  const audited = f.memory.audit.filter((row) => row.event === 'admin.pricing.refunded');
+  equal(audited.map((row) => [row.actorId, row.targetId, (row.details as { reason?: string }).reason]), [[ID.admin, order.id, 'Returned in Click']], 'who, what and why, once');
+});
+
+Deno.test('refunds: a plan loses exactly its own unused days and their credits', async () => {
+  const { f, twin, users, me, chat } = pricingFixture({ launched: true });
+  const first = twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+  twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000' });
+  await f.json('POST', 'pricing/sync', { token: 'tok-buyer' });
+  f.advance(MINUTE);
+  equal((await chat('tok-buyer')).status, 200);
+  await f.settle();
+  f.advance(10 * DAY - MINUTE);
+  const second = twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+  const left = () => Math.round((Date.parse(users['tok-buyer'].productEnds[PLAN_PRODUCT_IDS.plus!]!) - f.now().getTime()) / DAY);
+  equal(left(), 50);
+  equal((await refund(f, first.id)).outcome.removed_seconds, 20 * 86_400, 'its 20 unused days');
+  equal(left(), 30, 'the second month is whole');
+  f.advance(5 * MINUTE);
+  const now = (await me('tok-buyer')).credits;
+  equal([now.plan, now.pack], [1500, 1000], 'the second month brings its own credits, once, and the pack was never touched');
+  await refund(f, second.id);
+  // A plan remembered from before the refund (the resolver keeps it for a minute) brings no new month of credits.
+  equal((await me('tok-buyer')).credits.plan, 0);
+  f.advance(MINUTE);
+  equal([(await me('tok-buyer')).plan.plans, (await me('tok-buyer')).credits.plan, (await me('tok-buyer')).credits.pack], [[], 0, 1000]);
+  equal((await chat('tok-buyer')).status, 402, 'no plan, no AI');
+  // Bought again later: a month and one month's credits.
+  f.advance(DAY);
+  twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+  f.advance(MINUTE);
+  equal([left(), (await me('tok-buyer')).credits.plan], [30, 1500]);
+});
+
+Deno.test('refunds: a credit pack loses what is left of it, also when a call fails afterwards', async () => {
+  const { f, twin, me } = pricingFixture({ launched: true });
+  const pack = twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000' });
+  await f.json('POST', 'pricing/sync', { token: 'tok-buyer' });
+  f.advance(DAY);
+  const second = twin.pay({ userId: U.buyer, plan: 'schood-ai-credits-1000' });
+  await f.json('POST', 'pricing/sync', { token: 'tok-buyer' });
+  const ws = [...f.memory.workspaces.values()].find((entry) => entry.ownerId === U.buyer)!.id;
+  const charge = await f.memory.repository.charge({ workspaceId: ws, userId: U.buyer, cost: 300, creditKey: 'tutor.chat', reference: 'r1', sources: [] });
+  const stopped = await refund(f, pack.id);
+  equal([stopped.outcome.credits, stopped.outcome.credits_removed], [1000, 700]);
+  equal((await me('tok-buyer')).credits.pack, 1000, 'the other pack stays whole');
+  if (charge.ok) await f.memory.repository.refund(charge.chargeId);
+  equal((await me('tok-buyer')).credits.pack, 1300, 'the failed call gave its credits back');
+  equal([(await twin.syncDue(10)).refunded, (await me('tok-buyer')).credits.pack, (await twin.syncDue(10)).refunded], [1, 1000, 0], 'and the sync takes them');
+  equal((await f.json('GET', 'pricing/me', { token: 'tok-buyer' })).body.purchases.map((row: { payment_id: string; state: string }) => [row.payment_id, row.state]), [[second.id, 'done'], [pack.id, 'refunded']], 'the buyer sees it');
+});
+
+Deno.test('refunds: a gift is withdrawn, or its own days and credits end for whoever redeemed it', async () => {
+  const { f, twin, users, me } = pricingFixture({ launched: true });
+  const buy = async (plan: string) => {
+    const payment = twin.pay({ userId: U.buyer, plan });
+    f.advance(1000);
+    return { payment, gift: (await f.json('GET', 'pricing/me', { token: 'tok-buyer' })).body.gifts[0] };
+  };
+  const redeem = async (code: string) => { const reply = await f.json('POST', 'pricing/gift-redeem', { token: 'tok-friend', body: { code } }); return [reply.status, reply.body.code ?? 'ok']; };
+  const unused = await buy('schood-ai-gift-plus-30');
+  equal((await refund(f, unused.payment.id)).outcome, { delivered: true, gift: 'withdrawn' });
+  equal(await redeem(unused.gift.code), [410, 'gift_revoked']);
+  const used = await buy('schood-ai-gift-plus-30'), credits = await buy('schood-ai-gift-credits-1000');
+  equal([await redeem(used.gift.code), await redeem(credits.gift.code)], [[200, 'ok'], [200, 'ok']]);
+  f.advance(10 * DAY);
+  twin.pay({ userId: U.friend, plan: 'schood-ai-plus-30' });
+  equal((await refund(f, used.payment.id)).outcome.removed_seconds, 20 * 86_400);
+  equal(Math.round((Date.parse(users['tok-friend'].productEnds[PLAN_PRODUCT_IDS.plus!]!) - f.now().getTime()) / DAY), 30, 'the month they paid for themselves stays');
+  equal((await refund(f, credits.payment.id)).outcome.credits_removed, 1000);
+  equal([(await me('tok-friend')).credits.pack, await redeem(used.gift.code)], [0, [410, 'gift_revoked']]);
+  equal((await f.json('GET', 'pricing/me', { token: 'tok-buyer' })).body.gifts.map((gift: { status: string; code: string | null }) => [gift.status, gift.code]), [['revoked', null], ['revoked', null], ['revoked', null]]);
+});
+
+Deno.test('refunds: sittings, teams, families, and orders not delivered yet', async () => {
+  const { f, twin, me } = pricingFixture({ launched: true });
+  // An exam sitting that was not started is gone; a started one stands.
+  const sitting = twin.pay({ userId: U.sitter, plan: 'schood-skill-certificate-sitting' });
+  await f.json('GET', 'pricing/me', { token: 'tok-sitter' });
+  equal((await refund(f, sitting.id)).outcome.sitting, 'withdrawn');
+  equal((await f.json('GET', 'engage/certificates', { token: 'tok-sitter' })).body.available.sittings, 0);
+  const start = { exam: 'sales_l1', consent: true, display_name: 'Sitter Example' };
+  equal((await f.json('POST', 'engage/sitting-start', { token: 'tok-sitter', body: start })).body.code, 'sitting_required');
+  const taken = twin.pay({ userId: U.sitter, plan: 'schood-skill-certificate-sitting' });
+  equal((await f.json('POST', 'engage/sitting-start', { token: 'tok-sitter', body: start })).status, 200);
+  equal((await refund(f, taken.id)).outcome.sitting, 'used');
+  // A team order that was not set up can no longer be; a set-up one gives back its own seat-days.
+  const setUp = (body: Record<string, unknown>) => f.json('POST', 'pricing/team-setup', { token: 'tok-manager', body });
+  const unset = twin.pay({ userId: U.manager, plan: 'schood-coach-team-5-30' }), first = twin.pay({ userId: U.manager, plan: 'schood-coach-team-5-30' });
+  await f.json('GET', 'pricing/me', { token: 'tok-manager' });
+  await refund(f, unset.id);
+  equal((await setUp({ payment_id: unset.id, name: 'Late', packs: ['sales'] })).body.code, 'not_found');
+  const team = (await setUp({ payment_id: first.id, name: 'Sales floor', packs: ['sales'] })).body.team.team_id;
+  f.advance(10 * DAY);
+  const more = twin.pay({ userId: U.manager, plan: 'schood-coach-team-20-30' });
+  await f.json('GET', 'pricing/me', { token: 'tok-manager' });
+  equal((await setUp({ payment_id: more.id, team_id: team, mode: 'add_seats' })).body.team.team_seats, 25);
+  const back = await refund(f, more.id);
+  equal([back.outcome.seats, back.outcome.ended, Math.round((Date.parse(back.outcome.ends_at) - f.now().getTime()) / DAY)], [5, false, 20], 'five seats and 20 days, as before that order');
+  equal((await refund(f, first.id)).outcome.ended, true);
+  // A Family: the child's Plus and its credits end with the parent's plan.
+  const family = twin.pay({ userId: U.parent, plan: 'schood-ai-family-30' });
+  const invite = await f.json('POST', 'learner/family-invite', { token: 'tok-parent', body: { child_label: 'Aziz', consent: true } });
+  equal((await f.json('POST', 'learner/family-accept', { token: 'tok-child', body: { code: invite.body.invite.code } })).status, 200);
+  equal((await me('tok-child')).credits.plan, 1500);
+  await refund(f, family.id);
+  equal((await me('tok-child')).credits.plan, 0, 'at once, also while the plan is still remembered');
+  f.advance(2 * MINUTE);
+  equal((await me('tok-child')).plan.plans, []);
+  // Marked refunded by another provider's row, and paid but granted only after the refund: the sync does it.
+  const marked = twin.pay({ userId: U.other, plan: 'schood-ai-plus-30' });
+  marked.status = 'refunded';
+  equal([(await twin.syncDue(10)).refunded, (await twin.syncDue(10)).refunded], [1, 0]);
+  const late = twin.pay({ userId: U.other, plan: 'schood-ai-plus-30', granted: false });
+  equal((await refund(f, late.id)).state, 'waiting');
+  equal((await twin.syncDue(10)).refunded, 0);
+  twin.grant(late);
+  equal((await twin.syncDue(10)).refunded, 1);
+  f.advance(MINUTE);
+  equal((await me('tok-other')).plan.plans, []);
+  // Refunded before anyone came back for it: never delivered.
+  const pack = twin.pay({ userId: U.other, plan: 'schood-ai-credits-1000' });
+  equal((await refund(f, pack.id)).outcome, { delivered: false });
+  await f.json('POST', 'pricing/sync', { token: 'tok-other' });
+  equal((await me('tok-other')).credits.pack, 0);
+});
+
+Deno.test('refunds: the Postgres store asks the database, and reads no personal data of the payment', async () => {
+  const asked: unknown[][] = [];
+  const query: Record<string, unknown> = {};
+  for (const name of ['select', 'eq']) query[name] = (...args: unknown[]) => { asked.push([name, ...args]); return query; };
+  query.maybeSingle = () => Promise.resolve({ data: { id: 'p1', plan_id: planBySlug('schood-ai-plus-30')!.id, status: 'paid', amount: 49000, currency: 'UZS', credit_amount: null, created_at: '2026-12-01' }, error: null });
+  const answer = { ok: true, replayed: false, payment_id: 'p1', kind: 'plan', state: 'done', outcome: {} };
+  const store = createPostgresPricingStore({ from: () => query, rpc: (name: string, args: unknown) => { asked.push([name, args]); return Promise.resolve({ data: name === 'ai_pricing_sync_due' ? { fulfilled: 1, failed: 0, refunded: 2 } : answer, error: null }); } } as unknown as ServiceDb);
+  equal(await store.refundPayment('p1'), { id: 'p1', plan: 'schood-ai-plus-30', status: 'paid', amount: 49000, currency: 'UZS', creditAmount: 0, createdAt: '2026-12-01' });
+  equal(asked.splice(0), [['select', 'id,plan_id,status,amount,currency,credit_amount,created_at'], ['eq', 'id', 'p1']]);
+  equal([await store.refundPreview('p1'), await store.refund('p1', 'Returned in Click')], [answer, answer] as never);
+  equal(await store.syncDue(5), { fulfilled: 1, failed: 0, refunded: 2 });
+  equal(asked, [['ai_pricing_refund_preview', { p_payment: 'p1' }], ['ai_pricing_refund', { p_payment: 'p1', p_reason: 'Returned in Click' }], ['ai_pricing_sync_due', { p_limit: 5 }]]);
 });

@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
-import { CheckCircle2, Coins, RefreshCw, Sparkles } from 'lucide-react';
+import { CheckCircle2, Coins, LifeBuoy, RefreshCw, Sparkles } from 'lucide-react';
 import { ApiErrorState, Button, ButtonLink, Card, Eyebrow, Link, PageHeader, Thinking, useI18n, useLocation, useT, useWorkspace } from '../../core/index.ts';
 import { CONTACT_URL, count, syncMine, type MineView } from '../api.ts';
-import { baselineOf, doneView, keepsChecking, readCheckout, type CheckoutBaseline, type DoneView } from '../purchase.ts';
+import { baselineOf, doneView, forgetCheckout, keepsChecking, readCheckout, type CheckoutBaseline, type DoneView } from '../purchase.ts';
 import { GiftCard, TeamReady, TeamSetup } from './parts.tsx';
 
 // /pricing/done?plan=<slug>[&payment=<id>&kind=…&provider=click]: where the platform's
@@ -10,15 +10,15 @@ import { GiftCard, TeamReady, TeamSetup } from './parts.tsx';
 // codes, sittings, team orders; plans and passes are entitlements already) and shows the
 // result of this purchase, never of an older one (purchase.ts). A plan that was already open
 // is never called paid for without proof. A paid Coach Team order that still needs its team
-// always shows its form. Payment confirmation can lag the return, so it checks again on its
-// own for a while.
+// always shows its form. A purchase that was paid for but refused asks for support, never for
+// patience. Payment confirmation can lag the return, so it checks again on its own for a while.
 
 const EVERY_MS = 5_000, TRIES = 24;
 
 export function DonePage() {
   const t = useT(), workspace = useWorkspace(), { query } = useLocation();
-  const slug = query.get('plan') ?? '';
-  const [baseline] = useState(readCheckout);
+  const slug = query.get('plan') ?? '', payment = query.get('payment');
+  const [baseline] = useState(() => readCheckout());
   const [seen, setSeen] = useState<CheckoutBaseline | null>(null);
   const [mine, setMine] = useState<MineView | null>(null);
   const [arrived, setArrived] = useState<ReadonlySet<string>>(new Set());
@@ -28,9 +28,9 @@ export function DonePage() {
 
   const check = useCallback(async () => {
     try {
-      const next = await syncMine();
+      const next = await syncMine(payment);
       setMine(next);
-      setSeen((first) => first ?? baselineOf(slug, next));
+      setSeen((first) => first ?? baselineOf(next.payment?.plan ?? slug, next));
       setError(null);
       if (next.arrived.length) {
         setArrived((known) => new Set([...known, ...next.arrived.map((row) => row.payment_id)]));
@@ -38,16 +38,17 @@ export function DonePage() {
       }
     } catch (cause) { setError(cause); }
     setTries((count) => count + 1);
-  }, [workspace, slug]);
+  }, [workspace, slug, payment]);
   useEffect(() => { void check(); }, []);
 
-  const view = mine ? doneView(mine, { slug, payment: query.get('payment'), provider: query.get('provider'), baseline, arrived, seen }) : null;
+  const view = mine ? doneView(mine, { slug, payment, provider: query.get('provider'), baseline, arrived, seen }) : null;
   const waiting = view?.state === 'waiting' || view?.state === 'unsure', checking = !!view && keepsChecking(view.state);
   useEffect(() => {
     if (!checking || tries >= TRIES) return;
     const timer = setTimeout(() => void check(), EVERY_MS);
     return () => clearTimeout(timer);
   }, [checking, tries]);
+  useEffect(() => { if (view) forgetCheckout(view); }, [view?.state]);
   const entitled = view?.state === 'ready' && (view.plan?.kind === 'plan' || view.plan?.kind === 'coach_pass');
   useEffect(() => { if (entitled) void workspace.refresh(); }, [entitled]);
 
@@ -62,7 +63,7 @@ export function DonePage() {
       {waiting ? <Card className="flex flex-col gap-3">
         {!late && <Thinking label={t('pricing.done.checking')}/>}
         {view.state === 'unsure' ? <Unsure view={view}/>
-          : <p className="m-0 text-sm leading-6 text-gray-800">{t(late ? 'pricing.done.late' : entitlementOf(view) ? 'pricing.done.planNotYet' : 'pricing.done.notYet')}</p>}
+          : <p className="m-0 text-sm leading-6 text-gray-800">{t(view.paid ? (late ? 'pricing.done.paidLate' : 'pricing.done.paid') : late ? 'pricing.done.late' : entitlementOf(view) ? 'pricing.done.planNotYet' : 'pricing.done.notYet')}</p>}
         <div className="flex flex-wrap gap-2">
           <Button variant="secondary" size="sm" icon={<RefreshCw size={14} aria-hidden="true"/>} onClick={() => { setTries(0); void check(); }}>{t('pricing.done.again')}</Button>
           {late && <ButtonLink variant="secondary" href={CONTACT_URL}>{t('pricing.done.support')}</ButtonLink>}
@@ -92,6 +93,10 @@ function Result({ view, teams, setUp }: { view: DoneView; teams: number; setUp: 
   const t = useT(), { date, locale } = useI18n();
   if (view.state === 'unknown') return setUp ? <TeamReady/> : teams ? null : <Card><p className="m-0 text-sm leading-6 text-gray-800">{t('pricing.done.unknown')}</p></Card>;
   if (view.state === 'included') return <Success text={t('pricing.done.included')}/>;
+  if (view.state === 'refused' || view.state === 'failed') return <Card className="flex flex-col gap-3 border-amber-300 bg-amber-50">
+    <p role="alert" className="m-0 inline-flex items-start gap-2 text-base font-semibold leading-7 text-amber-950"><LifeBuoy size={20} className="mt-1 shrink-0" aria-hidden="true"/>{t(`pricing.done.${view.state}`)}</p>
+    <div><ButtonLink variant="secondary" href={CONTACT_URL}>{t('pricing.done.support')}</ButtonLink></div>
+  </Card>;
   const until = view.endsAt ? date(view.endsAt, { dateStyle: 'long' }) : null;
   switch (view.plan?.kind) {
     case 'gift': return <>

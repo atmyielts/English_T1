@@ -13,10 +13,12 @@
 //   http://localhost:54361/dev/launch?on=0   withdraw it
 // "Buy" on /pricing opens the fake checkout, which marks a payment paid and grants the
 // product exactly as payment fulfilment does, then returns to /pricing/done.
+// Refunds: sign in as Schood Admin and open /admin?tab=workspaces (payment ids: GET /dev/payments).
 import { AI_PLANS, isLaunched, planById, planProductIds, productOfPlan } from '../packages/ai-core/src/catalog.ts';
 import { coachStore } from '../supabase/functions/schood-ai/coach/runtime.ts';
 import { CircuitBreaker, createGateway } from '../supabase/functions/schood-ai/gateway.ts';
 import { createSchoodAIHandler } from '../supabase/functions/schood-ai/handler.ts';
+import { learnerStore } from '../supabase/functions/schood-ai/learner/store.ts';
 import { createMemoryRepository, type MemoryUser } from '../supabase/functions/schood-ai/memory-repository.ts';
 import { createPlanResolver } from '../supabase/functions/schood-ai/plan.ts';
 import { createMemoryPricingStore, pricingStore } from '../supabase/functions/schood-ai/pricing/store.ts';
@@ -25,7 +27,7 @@ import { createStores } from '../supabase/functions/schood-ai/stores.ts';
 const PORT = Number(Deno.env.get('SCHOOD_AI_DEV_PORT') ?? '54361');
 const APP = Deno.env.get('SCHOOD_AI_DEV_APP') ?? 'http://localhost:5221';
 const ORIGINS = [APP];
-const person = (id: string, email: string, name: string): MemoryUser & { products: string[]; productStarts: Record<string, string> } => ({ id, email, name, products: [], productStarts: {} });
+const person = (id: string, email: string, name: string): MemoryUser & { products: string[]; productStarts: Record<string, string>; productEnds: Record<string, string | null> } => ({ id, email, name, products: [], productStarts: {}, productEnds: {} });
 const users = {
   'dev-free': person('00000000-0000-4000-8000-0000000006a1', 'free@example.com', 'Free Learner'),
   'dev-friend': person('00000000-0000-4000-8000-0000000006a2', 'friend@example.com', 'Gift Friend'),
@@ -42,12 +44,25 @@ const stores = createStores({ kind: 'memory' }, { now: () => new Date(), env: ()
 const twin = createMemoryPricingStore({
   world: {
     repo: memory.repository,
-    grantProducts(userId, productIds) {
+    grantProducts(userId, productIds, days) {
       const user = byId.get(userId);
       if (!user) return;
-      for (const id of productIds) { if (!user.products.includes(id)) user.products.push(id); user.productStarts[id] ??= new Date().toISOString(); }
+      for (const id of productIds) {
+        if (!user.products.includes(id)) user.products.push(id);
+        user.productStarts[id] = new Date().toISOString();
+        user.productEnds[id] = new Date(Math.max(Date.now(), Date.parse(user.productEnds[id] ?? '') || 0) + (days ?? 0) * 86_400_000).toISOString();
+      }
     },
     coach: stores.get(coachStore),
+    refunds: memory.refunds,
+    productEnd: (userId, id) => (byId.get(userId)?.products.includes(id) ? byId.get(userId)!.productEnds[id] ?? null : undefined),
+    endProduct(userId, id, end) {
+      const user = byId.get(userId);
+      if (!user) return;
+      user.productEnds[id] = end;
+      if (Date.parse(end) <= Date.now()) user.products = user.products.filter((held) => held !== id);
+    },
+    familyChildren: async (parentId) => (await stores.get(learnerStore).familyLinks({ parentId })).flatMap((link) => link.childId ?? []),
   },
 });
 stores.use(pricingStore, twin);
@@ -104,6 +119,7 @@ if (import.meta.main) {
     const url = new URL(request.url);
     if (url.pathname.startsWith('/functions/v1/schood-ai/')) return handle(request);
     if (url.pathname === '/dev/cookie') return new Response(sessionCookie((url.searchParams.get('token') ?? 'dev-free') as Token), { headers: { 'Access-Control-Allow-Origin': '*' } });
+    if (url.pathname === '/dev/payments') return new Response(JSON.stringify(twin.payments.map((row) => ({ id: row.id, plan: planById(row.planId)?.slug, user: byId.get(row.userId ?? '')?.name, status: row.status })), null, 2), { headers: { 'Content-Type': 'application/json' } });
     if (url.pathname === '/dev/launch') {
       await launch(url.searchParams.get('on') !== '0');
       return page('Launch', `<h1>Launch switch ${url.searchParams.get('on') !== '0' ? 'on' : 'off'}</h1><a href="${APP}/pricing">Open /pricing</a>`);

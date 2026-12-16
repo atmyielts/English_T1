@@ -171,7 +171,7 @@ begin
   -- 4b. An order paid with platform credit: checkout marks it paid, then reserves the credit.
   insert into public.payments (user_id, tenant_id, product_id, plan_id, provider, status, credit_amount) values (u2, t2, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'platform_credit', 'paid', 29000) returning id into pay;
   assert public.ai_pricing_fulfil(pay) = jsonb_build_object('ok', false, 'code', 'credit_not_reserved', 'payment_id', pay), 'paid, but its credit is not set aside yet';
-  assert jsonb_array_length(public.ai_pricing_sync(u2)) = 0 and public.ai_pricing_sync_due(50) = '{"failed": 0, "fulfilled": 0}'::jsonb, 'neither sync takes it';
+  assert jsonb_array_length(public.ai_pricing_sync(u2)) = 0 and public.ai_pricing_sync_due(50) = '{"failed": 0, "fulfilled": 0, "refunded": 0}'::jsonb, 'neither sync takes it';
   assert not exists (select 1 from public.ai_pricing_fulfilments where payment_id = pay), 'and it is not claimed';
   -- A grant, a released reservation or one for less is not the order's price set aside.
   insert into public.platform_credit_ledger (user_id, payment_id, entry_kind, status, amount) values (u2, pay, 'grant', 'posted', 29000), (u2, null, 'reserve', 'reserved', 29000), (u2, pay, 'reserve', 'released', 29000);
@@ -194,6 +194,43 @@ begin
   insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values (u2, t2, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'paid');
   assert jsonb_array_length(public.ai_pricing_sync(u2, 1)) = 1, 'the order behind them is delivered';
   delete from public.payments where user_id = u2 and provider = 'platform_credit' and id not in (select payment_id from public.ai_pricing_fulfilments);
+
+  -- 4c. An order paid in cash on Click with some credit never waits: without a live reservation the
+  -- credit is reserved now and the order delivered, or it is refused, once, for support.
+  delete from public.platform_credit_ledger where user_id = u2;
+  insert into public.platform_credit_ledger (user_id, entry_kind, amount) values (u2, 'grant', 12000);
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, provider, status, amount, credit_amount, created_at) values (u2, t2, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'click', 'paid', 19000, 10000, now() - interval '3 minutes') returning id into pay;
+  reply := public.ai_pricing_sync(u2);
+  assert jsonb_array_length(reply) = 1 and reply->0->>'ok' = 'true' and reply->0->>'payment_id' = pay::text, 'the sync takes it and delivers it';
+  assert (select string_agg(user_id || ' ' || tenant_id || ' ' || status || ' ' || amount || ' ' || currency, ',') from public.platform_credit_ledger where payment_id = pay) = format('%s %s reserved 10000 UZS', u2, t2), 'its credit is set aside, once';
+  assert public.platform_credit_available(u2) = 2000, 'and taken from what the buyer has';
+  assert public.ai_pricing_fulfil(pay)->>'replayed' = 'true' and public.platform_credit_available(u2) = 2000, 'a replay takes nothing more';
+  -- Too little credit left; then a reservation that checkout released, with credit enough.
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, provider, status, amount, credit_amount) values (u2, t2, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'click', 'paid', 19000, 10000) returning id into pay;
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, provider, status, amount, credit_amount) values (u2, t2, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'click', 'paid', 28000, 1000) returning id into pay2;
+  insert into public.platform_credit_ledger (user_id, payment_id, entry_kind, status, amount) values (u2, pay2, 'reserve', 'released', 1000);
+  assert public.ai_pricing_sync_due(50) = '{"failed": 2, "fulfilled": 0, "refunded": 0}'::jsonb and public.ai_pricing_sync_due(50) = '{"failed": 0, "fulfilled": 0, "refunded": 0}'::jsonb, 'the scheduled sync takes both, once';
+  assert (select count(*) from public.ai_pricing_fulfilments where payment_id in (pay, pay2) and state = 'refused' and outcome->>'code' = 'credit_not_reserved' and user_id = u2) = 2, 'recorded for support, with the buyer';
+  assert public.platform_credit_available(u2) = 2000 and not exists (select 1 from public.platform_credit_ledger where payment_id in (pay, pay2) and status <> 'released'), 'no credit is taken for them';
+  -- Support grants the missing credit and deletes the row: the next sync delivers it.
+  insert into public.platform_credit_ledger (user_id, entry_kind, amount) values (u2, 'grant', 8000);
+  delete from public.ai_pricing_fulfilments where payment_id = pay;
+  assert public.ai_pricing_sync(u2)->0->>'ok' = 'true', 'delivered after support put it right';
+  assert public.platform_credit_available(u2) = 0, 'and its credit is used';
+  -- A busy database is no refusal: nothing is claimed, and the next sync delivers the order.
+  insert into public.platform_credit_ledger (user_id, entry_kind, amount) values (u2, 'grant', 10000);
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, provider, status, amount, credit_amount) values (u2, t2, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'click', 'paid', 19000, 10000) returning id into pay;
+  changed := pg_get_functiondef('public.reserve_platform_credit(uuid,uuid,integer,text,uuid,jsonb)'::regprocedure);
+  create or replace function public.reserve_platform_credit(p_user_id uuid, p_tenant_id uuid, p_amount integer, p_currency text, p_payment_id uuid, p_metadata jsonb default '{}'::jsonb) returns jsonb
+    language plpgsql as $busy$ begin raise exception 'canceling statement due to lock timeout' using errcode = '55P03'; end $busy$;
+  assert public.ai_pricing_sync(u2)->0->>'code' = 'failed' and not exists (select 1 from public.ai_pricing_fulfilments where payment_id = pay), 'not claimed';
+  execute changed;
+  assert public.ai_pricing_sync(u2)->0->>'ok' = 'true', 'delivered by the next sync';
+  assert public.platform_credit_available(u2) = 0, 'and its credit is used';
+  -- Refused for another reason: no credit is touched.
+  insert into public.platform_credit_ledger (user_id, entry_kind, amount) values (u2, 'grant', 10000);
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, provider, status, amount, credit_amount) values (u2, t2, plus_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'click', 'paid', 19000, 10000) returning id into pay;
+  assert public.ai_pricing_fulfil(pay)->>'code' = 'product_mismatch' and public.platform_credit_available(u2) = 10000, 'a mismatched order reserves nothing';
 
   -- 5. A gift of Plus: a code once, redeemed once, by anyone, before it expires.
   insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values (u1, t1, gift_product, md5('schood-plan:schood-ai-gift-plus-30')::uuid, 'paid') returning id into pay;
@@ -374,7 +411,7 @@ begin
   insert into public.payments (user_id, tenant_id, product_id, plan_id, status, created_at) values
     (u1, t1, credits_product, md5('schood-plan:schood-ai-credits-1000')::uuid, 'paid', now() - interval '1 day'),
     (u1, t1, gift_product, md5('schood-plan:schood-ai-gift-plus-30')::uuid, 'paid', now() - interval '1 day');
-  assert public.ai_pricing_sync_due(50) = '{"failed": 2, "fulfilled": 0}'::jsonb and public.ai_pricing_sync_due(50) = '{"failed": 0, "fulfilled": 0}'::jsonb, 'refused once';
+  assert public.ai_pricing_sync_due(50) = '{"failed": 2, "fulfilled": 0, "refunded": 0}'::jsonb and public.ai_pricing_sync_due(50) = '{"failed": 0, "fulfilled": 0, "refunded": 0}'::jsonb, 'refused once';
   assert (select count(*) from public.ai_pricing_fulfilments where outcome->>'code' = 'account_closed' and state = 'refused' and user_id is null) = 2, 'left for support, without the person';
   assert not exists (select 1 from public.ai_workspaces where owner_id = u1) and not exists (select 1 from public.ai_pricing_gifts where buyer_id = u1), 'no workspace, no gift';
   -- A closed account cannot redeem.

@@ -53,6 +53,8 @@ Review log: `ai-content-review.md`.
 | Pricing plan | plan | tarif | тариф |
 | Study plan | plan, study plan | reja, o‘quv reja | план, учебный план |
 | Single-coach pass | {coach} pass | {coach} abonementi | абонемент «{coach}» |
+| Refund (money returned) | refund | pulni qaytarish | возврат |
+| Exam sitting (certificates) | exam sitting | imtihon urinishi | попытка экзамена |
 | Top up | top up | hisobni to‘ldirish | пополнить баланс |
 | Saved chats | chats | suhbatlar | чаты |
 | Approve & run (button) | Approve & run | Tasdiqlash va bajarish | Подтвердить и выполнить |

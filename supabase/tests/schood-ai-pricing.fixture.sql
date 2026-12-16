@@ -66,6 +66,11 @@ create table public.payments (
   -- Platform credit the order uses (20260501120000).
   credit_amount integer not null default 0 check (credit_amount >= 0),
   metadata jsonb default '{}'::jsonb,
+  -- When the Click function granted what was bought, and the terms captured at checkout.
+  granted_at timestamptz,
+  grant_completed_at timestamptz,
+  entitlement_terms jsonb,
+  plan_snapshot jsonb,
   created_at timestamptz not null default now()
 );
 -- Credit of an account, and what checkout reserved and consumed of it (20260501120000).
@@ -78,6 +83,7 @@ create table public.platform_credit_ledger (
   amount integer not null check (amount > 0),
   currency text not null default 'UZS',
   payment_id uuid references public.payments(id) on delete set null,
+  metadata jsonb not null default '{}'::jsonb,
   created_at timestamptz not null default now()
 );
 create unique index platform_credit_ledger_payment_reserve_unique on public.platform_credit_ledger (payment_id) where entry_kind = 'reserve' and payment_id is not null;
@@ -135,6 +141,10 @@ create table public.entitlements (
   updated_at timestamptz not null default now(),
   constraint entitlements_tenant_resource_unique unique (tenant_id, resource_type, resource_id)
 );
+-- What refunds read of the learner and engage areas (20261030200000, 20261030800000): a Family's
+-- children, and whether an exam sitting was started.
+create table public.ai_learner_family_links (id uuid primary key default gen_random_uuid(), workspace_id uuid, parent_id uuid not null, child_id uuid, status text not null default 'active', invite_hash text, invite_hint text, invite_expires_at timestamptz, accepted_at timestamptz, ended_at timestamptz);
+create table public.ai_engage_sittings (id uuid primary key default gen_random_uuid(), entitlement_ref text not null unique);
 -- An existing, unrelated product and its active plan: launch must leave them alone.
 insert into public.products (id, name, type, status) values ('00000000-0000-4000-8000-00000000c001', 'IELTS Simulator', 'exam', 'active');
 insert into public.plans (id, product_id, name, amount, duration_days, is_active) values ('00000000-0000-4000-8000-00000000c002', '00000000-0000-4000-8000-00000000c001', 'Standard', 69000, 30, true);
