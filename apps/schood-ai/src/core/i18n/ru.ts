@@ -171,6 +171,7 @@ export const ru: Record<CoreKey, string> = {
   'state.plan.lead': 'Входит в тарифы: {plans}.',
   'state.plan.see': 'Тарифы и примеры',
   'state.plan.soon': 'Тарифы скоро откроются. А пока Schood AI работает в режиме закрытого бета-тестирования.',
+  'state.plan.buy': 'Тарифы в продаже: посмотрите цены.',
   'state.role.title': 'Недоступно для вашей роли',
   'state.role.lead': 'Это может сделать человек с другой ролью в этом рабочем пространстве.',
   'state.consent.title': 'Один шаг перед началом',
