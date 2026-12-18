@@ -1,4 +1,6 @@
 import {academyOfficeRequest} from './lib/client';
+import { useAcademySwitches } from './lib/academySwitches';
+import { CalendarLinkButton } from './components/CalendarLinkButton';
 import {selectWorkspaceBranch,selectedWorkspaceBranch,setWorkspaceActor} from './lib/branchScope';
 import { formatLocaleDateTime, translate } from './i18n';
 import { FormEvent, lazy, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
@@ -27,6 +29,7 @@ import {
   Store,
   UsersRound,
   Upload,
+  Rocket,
 } from 'lucide-react';
 import {
   getMe,
@@ -195,6 +198,8 @@ const GuardianRelationshipsView = lazy(loadGuardianRelationshipsView);
 const TeacherRetentionView = lazy(loadTeacherRetentionView);
 const loadHomeworkView = () => import('./components/office/HomeworkView').then((module) => ({ default: module.HomeworkView }));
 const HomeworkView = lazy(loadHomeworkView);
+const loadQuickStartView = () => import('./components/office/QuickStartView').then((module) => ({ default: module.QuickStartView }));
+const QuickStartView = lazy(loadQuickStartView);
 const loadStudentMistakesView = () => import('./components/students/StudentMistakesView').then((module) => ({ default: module.StudentMistakesView }));
 const StudentMistakesView = lazy(loadStudentMistakesView);
 const IntelligenceOperationsView = lazy(loadIntelligenceOperationsView);
@@ -247,7 +252,7 @@ type DirectoryWorkspaceAcademy = {
   student: TeacherStudioStudentDashboard['academies'][number] | null;
 };
 type WorkspaceMode = 'teacher' | 'student';
-type OfficeView = 'homework' | 'imports' | 'rooms' | 'today' | 'academy' | 'platform' | 'services' | 'assessments' | 'business' | 'commercial' | 'academic' | 'relationships' | 'retention' | 'intelligence' | 'operations' | 'os' | 'contacts' | 'inbox' | 'announcements' | 'alerts' | 'classrooms' | 'offers' | 'payments' | 'entitlements';
+type OfficeView = 'start' | 'homework' | 'imports' | 'rooms' | 'today' | 'academy' | 'platform' | 'services' | 'assessments' | 'business' | 'commercial' | 'academic' | 'relationships' | 'retention' | 'intelligence' | 'operations' | 'os' | 'contacts' | 'inbox' | 'announcements' | 'alerts' | 'classrooms' | 'offers' | 'payments' | 'entitlements';
 type StudentPortalView = 'academy' | 'classrooms' | 'messages' | 'alerts' | 'access' | 'requests' | 'plan' | 'assessments' | 'mistakes';
 
 const OFFICE_VIEW_PRELOADERS: Partial<Record<OfficeView, () => Promise<unknown>>> = {
@@ -262,6 +267,7 @@ const OFFICE_VIEW_PRELOADERS: Partial<Record<OfficeView, () => Promise<unknown>>
   relationships: loadGuardianRelationshipsView,
   retention: loadTeacherRetentionView,
   homework: loadHomeworkView,
+  start: loadQuickStartView,
   intelligence: loadIntelligenceOperationsView,
   imports: loadStudentImportView,
   operations: loadOperationsFinanceView,
@@ -309,7 +315,7 @@ type ClassroomResourceFormState = {
 type AcademyLandingSettings = Omit<AcademyLandingFormState, 'name'>;
 type ClassroomLandingSettings = Omit<ClassroomLandingFormState, 'description'>;
 
-const OFFICE_VIEWS: OfficeView[] = ['imports', 'rooms', 'today', 'academy', 'platform', 'services', 'assessments', 'business', 'commercial', 'academic', 'relationships', 'intelligence', 'retention', 'operations', 'classrooms', 'contacts', 'inbox', 'announcements', 'alerts', 'offers', 'payments', 'entitlements', 'os', 'homework'];
+const OFFICE_VIEWS: OfficeView[] = ['imports', 'rooms', 'today', 'academy', 'platform', 'services', 'assessments', 'business', 'commercial', 'academic', 'relationships', 'intelligence', 'retention', 'operations', 'classrooms', 'contacts', 'inbox', 'announcements', 'alerts', 'offers', 'payments', 'entitlements', 'os', 'homework', 'start'];
 const ACADEMY_STAFF_ROLES = new Set(['owner', 'admin', 'center_admin', 'branch_manager', 'manager', 'counselor', 'receptionist', 'salesperson', 'cashier', 'accountant', 'payroll_officer', 'parent_liaison', 'teacher', 'assistant']);
 const STUDENT_PORTAL_VIEWS: StudentPortalView[] = ['academy', 'classrooms', 'messages', 'alerts', 'access', 'requests', 'plan', 'assessments', 'mistakes'];
 const CLASSROOM_AUTO_REFRESH_MS = 12000;
@@ -337,6 +343,7 @@ const CLASSROOM_RESOURCE_FILTERS: Array<{ kind: 'all' | TeacherStudioClassroomRe
 ];
 
 const OFFICE_LABELS: Record<OfficeView, string> = {
+  start: 'Quick start',
   imports: 'Import students',
   today: 'Today',
   academy: 'Academy',
@@ -364,6 +371,7 @@ const OFFICE_LABELS: Record<OfficeView, string> = {
 };
 
 const OFFICE_VIEW_PERMISSIONS: Record<OfficeView, AccessPermissionKey> = {
+  start: 'manageAssignments',
   imports: 'importStudents',
   today: 'viewEducationOS',
   academy: 'viewAcademy',
@@ -543,10 +551,10 @@ const officeIntentForAccess = (access: TeacherStudioAccessProfile | null | undef
 };
 
 const OFFICE_ROUTE_VIEW_CAPS: Record<OfficeRouteIntent, OfficeView[]> = {
-  office: ['rooms', 'today', 'contacts', 'imports', 'classrooms', 'assessments', 'services', 'inbox', 'alerts', 'business', 'academic', 'relationships', 'intelligence', 'retention', 'os', 'payments', 'announcements', 'platform', 'commercial', 'operations', 'academy', ...HOMEWORK_VIEWS],
-  admin: ['rooms', 'today', 'contacts', 'imports', 'classrooms', 'assessments', 'services', 'payments', 'os', 'academy', 'business', 'commercial', 'operations', 'offers', 'entitlements', 'relationships', 'intelligence', 'retention', 'platform', 'academic', 'announcements', 'alerts', 'inbox', ...HOMEWORK_VIEWS],
+  office: ['rooms', 'today', 'contacts', 'imports', 'classrooms', 'assessments', 'services', 'inbox', 'alerts', 'business', 'academic', 'relationships', 'intelligence', 'retention', 'os', 'payments', 'announcements', 'platform', 'commercial', 'operations', 'academy', 'start', ...HOMEWORK_VIEWS],
+  admin: ['rooms', 'today', 'contacts', 'imports', 'classrooms', 'assessments', 'services', 'payments', 'os', 'academy', 'business', 'commercial', 'operations', 'offers', 'entitlements', 'relationships', 'intelligence', 'retention', 'platform', 'academic', 'announcements', 'alerts', 'inbox', 'start', ...HOMEWORK_VIEWS],
   teacher: ['today', 'classrooms', 'assessments', 'services', 'os', 'contacts', 'inbox', 'announcements', 'alerts', ...HOMEWORK_VIEWS],
-  center: ['rooms', 'today', 'academy', 'contacts', 'imports', 'classrooms', 'assessments', 'services', 'payments', 'os', 'business', 'commercial', 'operations', 'offers', 'entitlements', 'relationships', 'intelligence', 'retention', 'platform', 'academic', 'inbox', 'alerts', 'announcements', ...HOMEWORK_VIEWS],
+  center: ['rooms', 'today', 'academy', 'contacts', 'imports', 'classrooms', 'assessments', 'services', 'payments', 'os', 'business', 'commercial', 'operations', 'offers', 'entitlements', 'relationships', 'intelligence', 'retention', 'platform', 'academic', 'inbox', 'alerts', 'announcements', 'start', ...HOMEWORK_VIEWS],
 };
 
 const hasOfficeRoutePermission = (
@@ -1433,9 +1441,12 @@ const App = () => {
     () => new Set(officeRouteAcademies.map((academy) => academy.id)),
     [officeRouteAcademies],
   );
+  // Academy centre switches (platform_settings, off by default). While they load
+  // the quick start route is kept, so a direct visit is not redirected too early.
+  const academySwitches = useAcademySwitches();
   const allowedOfficeViews = useMemo(
-    () => officeViewsForIntent(selectedAcademyAccess, officeRouteIntent),
-    [officeRouteIntent, selectedAcademyAccess],
+    () => officeViewsForIntent(selectedAcademyAccess, officeRouteIntent).filter((view) => view !== 'start' || academySwitches.quickStart !== false),
+    [academySwitches.quickStart, officeRouteIntent, selectedAcademyAccess],
   );
   const academyQuickTargets = useMemo(() => {
     const targetCopy: Partial<Record<OfficeView, { title: string; caption: string }>> = {
@@ -5295,6 +5306,7 @@ const App = () => {
           active: isAcademyDirectory,
           onSelect: () => navigate('/academies'),
         },
+        academySwitches.quickStart === true ? officeNavItem('start', 'Quick start', <Rocket size={17} />) : null,
         todayNav,
         classroomNav,
         officeNavItem('homework', 'Homework', <GraduationCap size={17} />),
@@ -5424,6 +5436,9 @@ const App = () => {
             <span className="sr-only">{translate('Updating {section}', { section: translate(selectedViewLabel) })}</span>
           </div>
         ) : null}
+        {officeView === 'today' && officeCanOpen('today') && academySwitches.calendarLinks === true && academyId ? (
+          <CalendarLinkButton academyId={academyId} scope="staff" />
+        ) : null}
         {officeView === 'today' && officeCanOpen('today') && officeRouteIntent === 'teacher' && academyTeacherFlowV2Enabled ? (
           <LazyRouteBoundary fallback={<WorkspaceSectionSkeleton />}>
             <TeacherDayView
@@ -5536,6 +5551,11 @@ const App = () => {
           ) : null}
           {officeView === 'intelligence' && officeCanOpen('intelligence') ? (
             <IntelligenceOperationsView key={`${academyId}:${me?.user?.id ?? ''}`} academyId={academyId} actorId={me?.user?.id ?? ''} formatDate={formatDate} />
+          ) : null}
+          {officeView === 'start' && officeCanOpen('start') && academySwitches.quickStart === true && me?.user.id ? (
+            <LazyRouteBoundary fallback={<WorkspaceSectionSkeleton />}>
+              <QuickStartView key={`${academyId}:${me.user.id}`} academyId={academyId} actorId={me.user.id} canImport={officeCanOpen('imports')} scoresReturnAutomatically={academySwitches.scoreReturn === true} />
+            </LazyRouteBoundary>
           ) : null}
           {officeView === 'imports' && officeCanOpen('imports') && me?.user.id ? (
             <StudentImportView key={`${academyId}:${me.user.id}`} academyId={academyId} actorId={me.user.id} />

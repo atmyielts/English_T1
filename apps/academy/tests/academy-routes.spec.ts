@@ -6307,3 +6307,143 @@ test('a learner of 18 or older sends homework mistakes to Schood English and can
  expect(sets[1]).toMatchObject({enabled:false,confirmed_adult:false});
  await expect(page.getByText(/^Off\. Turn this on/)).toBeVisible();
 });
+
+// ── Academy for whole classes: quick start and calendar links (switches off by default) ──
+const academyCentreSwitches = async (page: Page, on: boolean) => {
+  await page.route('**/rest/v1/platform_settings*', (route) => route.fulfill(json({
+    student_center_enabled: false, classroom_v2_enabled: false,
+    academy_quick_start_enabled: on, academy_score_return_enabled: on, academy_calendar_links_enabled: on,
+  })));
+};
+const quickStartCopy = {
+  en: { heading: 'Start your centre in three steps', assign: 'Assign to IELTS Evening A', scored: 'Scored', nav: 'Quick start', calendar: 'Add to calendar' },
+  uz: { heading: 'Markazingizni uch qadamda ishga tushiring', assign: 'IELTS Evening A guruhiga berish', scored: 'Baholandi', nav: 'Tez boshlash', calendar: 'Kalendarga qo‘shish' },
+  ru: { heading: 'Запустите свой центр за три шага', assign: 'Назначить группе IELTS Evening A', scored: 'Оценено', nav: 'Быстрый старт', calendar: 'Добавить в календарь' },
+} as const;
+
+for (const locale of ['en', 'uz', 'ru'] as const) {
+  test(`centre quick start imports, assigns a practice set and shows returned scores (${locale})`, async ({ page }) => {
+    const copy = quickStartCopy[locale];
+    const created: Record<string, unknown>[] = [];
+    let createdId = '';
+    await seedSessionCookie(page, 'owner-user');
+    await mockAcademyEdge(page, 'owner', { respond: async (body) => {
+      const importAccess = { ...ownerAccess, permissions: { ...ownerAccess.permissions, importStudents: true } };
+      if (body.action === 'academies') return { academies: [{ ...academy('owner'), access: importAccess }] };
+      if (body.action === 'summary') return { academy_id: academyId, access: importAccess, counts: { contacts: 1, classrooms: 1, offers: 0, active_entitlements: 0, open_alerts: 0 } };
+      if (body.action === 'create_assignment') {
+        created.push(body);
+        createdId = `quick-start-assignment-${created.length}`;
+        return { assignment: { ...assignment, id: createdId, title: body.title, experience_url: 'https://practice.sat.schood.online/short-sets?set=paired-02', metadata: { schood_activity: body.schood_activity } } };
+      }
+      if (body.action === 'gradebook') {
+        return { classroom_id: classroomId, assignments: [], rows: [
+          { contact_id: studentContactId, first_name: 'Ali', last_name: 'Karimov', email: null, status: 'active', role: 'student',
+            submissions: createdId ? { [createdId]: { id: 'returned', status: 'graded', score: 3, max_score: 4, metadata: { score_return: { service: 'sat_practice' } } } } : {},
+            composite_score: null, submitted_count: 1, total_assignments: 1 },
+          { contact_id: 'contact-two', first_name: 'Dilnoza', last_name: 'Rahimova', email: null, status: 'active', role: 'student', submissions: {}, composite_score: null, submitted_count: 0, total_assignments: 1 },
+        ] };
+      }
+      return undefined;
+    } });
+    await academyCentreSwitches(page, true);
+    await page.route('**/functions/v1/academy?action=student_import_*', async (route) => {
+      const body = route.request().postDataJSON() as { action?: string };
+      if (body.action === 'student_import_options') return route.fulfill(json({ branches: [{ id: 'branch-1', name: 'Central branch', timezone: 'Asia/Tashkent', currency: 'UZS', can_create_groups: true }], groups: [{ id: classroomId, branch_id: 'branch-1', name: 'IELTS Evening A' }], limits: { rows: 5000, batch_rows: 200, batch_bytes: 2097152 } }));
+      if (body.action === 'student_import_list') return route.fulfill(json({ jobs: [], has_more: false, cursor: null }));
+      return route.fulfill(json({ found: false }));
+    });
+
+    for (const width of [390, 1440]) {
+      await page.setViewportSize({ width, height: 1000 });
+      await page.goto(`/academy/admin/start?academy_id=${academyId}&lang=${locale}`);
+      await expect(page.getByRole('heading', { name: copy.heading, exact: true })).toBeVisible();
+      if (width === 1440) await expect(page.getByRole('button', { name: copy.nav, exact: true })).toBeVisible();
+
+      // Step 1: the class is chosen; the existing student import opens inside the flow.
+      await expect(page.getByRole('combobox').filter({ has: page.locator('option', { hasText: 'IELTS Evening A' }) })).toBeVisible();
+      await page.locator('.quick-start-actions button[aria-expanded]').click();
+      await expect(page.locator('.quick-start-import .student-import input[type=file]')).toBeAttached();
+      await page.locator('.quick-start-actions button[aria-expanded]').click();
+
+      // Step 2: assign a SAT short set; the link is sent, not typed by the teacher.
+      await page.locator('.quick-start-form select').selectOption('paired-02');
+      await page.getByRole('button', { name: copy.assign, exact: true }).click();
+      await expect.poll(() => created.length).toBe(width === 390 ? 1 : 2);
+      expect(created.at(-1)).toMatchObject({ classroom_id: classroomId, status: 'active', schood_activity: { service: 'sat_practice', ref: 'short-set/paired-02' } });
+      expect(typeof created.at(-1)?.due_at).toBe('string');
+
+      // Step 3: the returned score shows without any marking.
+      const scores = page.locator('.quick-start-scores');
+      await expect(scores.locator('li').filter({ hasText: 'Ali Karimov' })).toContainText('3 / 4');
+      await expect(scores.locator('li').filter({ hasText: 'Ali Karimov' })).toContainText(copy.scored);
+      await expect(scores.locator('li').filter({ hasText: 'Dilnoza Rahimova' })).toContainText('—');
+
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+      const assign = page.getByRole('button', { name: copy.assign, exact: true });
+      const box = await assign.boundingBox();
+      expect(box).not.toBeNull();
+      expect(box!.x).toBeGreaterThanOrEqual(0);
+      expect(box!.x + box!.width).toBeLessThanOrEqual(width);
+      await page.screenshot({ path: test.info().outputPath(`quick-start-${locale}-${width}.png`), fullPage: true });
+    }
+  });
+}
+
+test('centre quick start accepts only Schood activity links', async ({ page }) => {
+  const created: Record<string, unknown>[] = [];
+  await seedSessionCookie(page, 'owner-user');
+  await mockAcademyEdge(page, 'owner', { respond: async (body) => {
+    if (body.action !== 'create_assignment') return undefined;
+    created.push(body);
+    return { assignment: { ...assignment, id: 'linked-english', title: body.title } };
+  } });
+  await academyCentreSwitches(page, true);
+  await page.goto(`/academy/admin/start?academy_id=${academyId}`);
+  await page.getByRole('radio', { name: 'English Hub lesson or IELTS Practice set (paste its link)', exact: true }).check();
+  const linkInput = page.getByLabel('Activity link', { exact: true });
+  const assignButton = page.getByRole('button', { name: 'Assign to IELTS Evening A', exact: true });
+  await linkInput.fill('https://example.test/reading/city-bikes');
+  await expect(assignButton).toBeDisabled();
+  await expect(linkInput).toHaveAttribute('aria-invalid', 'true');
+  await linkInput.fill('https://english.schood.online/reading/city-bikes');
+  await expect(assignButton).toBeEnabled();
+  await assignButton.click();
+  await expect.poll(() => created.length).toBe(1);
+  expect(created[0]).toMatchObject({ title: 'English · city bikes', schood_activity: { service: 'english_hub', ref: 'reading/city-bikes' } });
+});
+
+test('with the switches off there is no quick start and no calendar link', async ({ page }) => {
+  await seedSessionCookie(page, 'owner-user');
+  await mockAcademyEdge(page, 'owner');
+  await academyCentreSwitches(page, false);
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto(`/academy/admin/start?academy_id=${academyId}`);
+  await expect(page).not.toHaveURL(/\/academy\/admin\/start/);
+  await expect(page.getByRole('heading', { name: 'Start your centre in three steps', exact: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Quick start', exact: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Add to calendar', exact: true })).toHaveCount(0);
+});
+
+test('staff calendar link downloads one .ics file for the classes in their access', async ({ page }) => {
+  const requests: Record<string, unknown>[] = [];
+  await seedSessionCookie(page, 'owner-user');
+  await mockAcademyEdge(page, 'owner', { respond: async (body) => {
+    if (body.action !== 'academy_calendar') return undefined;
+    requests.push(body);
+    return { ics: 'BEGIN:VCALENDAR\r\nVERSION:2.0\r\nEND:VCALENDAR\r\n', filename: 'schood-academy.ics', count: 3, truncated: false };
+  } });
+  await academyCentreSwitches(page, true);
+  for (const width of [390, 1440]) {
+    await page.setViewportSize({ width, height: 1000 });
+    await page.goto(`/academy/admin?academy_id=${academyId}`);
+    const button = page.getByRole('button', { name: 'Add to calendar', exact: true });
+    await expect(button).toBeVisible();
+    const download = page.waitForEvent('download');
+    await button.click();
+    expect((await download).suggestedFilename()).toBe('schood-academy.ics');
+    await expect(page.getByRole('status').filter({ hasText: '3 dates saved.' })).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  }
+  expect(requests.at(-1)).toMatchObject({ academy_id: academyId, scope: 'staff' });
+});

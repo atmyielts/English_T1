@@ -22,6 +22,8 @@ import { supabase } from '../../lib/supabase';
 import { StudentCurriculumView } from './StudentCurriculumView';
 import {AssignmentAudioPanel} from '../audio/AssignmentAudioPanel';
 import { useStudentClassroomData } from './useStudentClassroomData';
+import { CalendarLinkButton, googleCalendarLink } from '../CalendarLinkButton';
+import { useAcademySwitches } from '../../lib/academySwitches';
 
 type StudentClassroomViewProps = {
   actorId: string;
@@ -84,6 +86,7 @@ export const StudentClassroomView = ({
   const [searchParams, setSearchParams] = useSearchParams();
   const [activeTab, setActiveTab] = useState<StudentLmsTab>('overview');
   const [classroomV2Enabled, setClassroomV2Enabled] = useState<boolean | null>(null);
+  const academySwitches = useAcademySwitches();
   const [actionBusy, setActionBusy] = useState(false);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
@@ -729,6 +732,7 @@ export const StudentClassroomView = ({
         <section className="grid two">
           <div className="panel">
             <h3>{translate("Assignments")}</h3>
+            {academySwitches.calendarLinks === true ? <CalendarLinkButton academyId={classroom.academy_id} scope="learner" /> : null}
             <ul className="list">
               {assignments.map((assignment) => (
                 <li key={assignment.id}>
@@ -746,6 +750,10 @@ export const StudentClassroomView = ({
                   </div>
                   <div className="row wrap">
                     {assignment.experience_url ? <a className="small-btn" href={assignment.experience_url} target="_blank" rel="noreferrer">{translate("Open task")}</a> : null}
+                    {academySwitches.calendarLinks === true && assignment.due_at ? (() => {
+                      const href = googleCalendarLink({ title: `${translate('Homework due')}: ${assignment.title}`, startsAt: new Date(new Date(assignment.due_at).getTime() - 30 * 60_000).toISOString(), endsAt: assignment.due_at, details: assignment.experience_url ?? null });
+                      return href ? <a className="small-btn" href={href} target="_blank" rel="noreferrer">{translate('Add to Google Calendar')}</a> : null;
+                    })() : null}
                     {assignment.submission?.metadata&&!Array.isArray(assignment.submission.metadata)&&assignment.submission.metadata.response_kind==='audio'?<p>{translate('Latest response is a recording. Attached files are from an earlier attempt.')}</p>:null}
                     {assignment.submission?.signed_url ? <a className="small-btn" href={assignment.submission.signed_url} target="_blank" rel="noreferrer">{translate("Open file")}</a> : null}
                     <button className="small-btn" type="button" onClick={() => openSubmission(assignment)}>

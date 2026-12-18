@@ -2891,6 +2891,8 @@ export const teacherStudioCreateAssignment = async (
     attempts_allowed?: number;
     allow_late_submission?: boolean;
     status?: string;
+    /** A linked English Hub, IELTS Practice or SAT Practice activity whose score can come back. */
+    schood_activity?: SchoodActivityLink | null;
   },
 ): Promise<TeacherStudioAssignment> => {
   const data = await callTeacherStudio<{ assignment: TeacherStudioAssignment }>({
@@ -2901,6 +2903,14 @@ export const teacherStudioCreateAssignment = async (
   });
   return data.assignment;
 };
+
+export type SchoodActivityLink = { service: 'english_hub' | 'ielts_practice' | 'sat_practice'; ref: string };
+
+export type AcademyCalendarFile = { ics: string; filename: string; count: number; truncated: boolean };
+
+/** Calendar links (.ics): a learner's own classes, or the classes a staff member's access covers. */
+export const academyCalendarFile = (academyId: string, scope: 'learner' | 'staff'): Promise<AcademyCalendarFile> =>
+  callTeacherStudio<AcademyCalendarFile>({ action: 'academy_calendar', academyId, body: { scope } });
 
 export const teacherStudioUpdateAssignment = async (
   academyId: string,
