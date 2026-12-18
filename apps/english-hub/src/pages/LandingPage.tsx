@@ -1,6 +1,10 @@
 import { useEffect } from 'react';
 import { useEnglish } from '../app/EnglishContext';
-import { useT } from '../i18n';
+import { useI18n, useT } from '../i18n';
+import { SharedResultBanner } from '../../../../packages/result-share/src/index.ts';
+import { platformUrl } from '../lib/supabase';
+import { buildPlatformHref } from '../lib/navigation';
+import { resultShareEnabled, resultShareTracker } from '../lib/resultShare';
 import { englishJourney } from '../lib/journeyAnalytics';
 import { SKILLS } from '../lib/skills';
 import { SkillDot } from '../ui/kit';
@@ -12,6 +16,12 @@ const PLANS = ['free', 'one', 'all'] as const;
 export const LandingPage = () => {
   const t = useT();
   const { signInHref, pricingHref } = useEnglish();
+  const { locale } = useI18n();
+  // A friend arriving from a shared placement card signs up, then lands on the placement test (first-run /today).
+  const shareSignUpHref = buildPlatformHref(platformUrl, '/auth', {
+    mode: 'signup',
+    returnTo: typeof window === 'undefined' ? null : `${window.location.origin}/today`,
+  });
 
   useEffect(() => {
     englishJourney.track('english_hub_viewed', { accessToken: null, once: true });
@@ -19,6 +29,15 @@ export const LandingPage = () => {
 
   return (
     <>
+      {resultShareEnabled ? (
+        <SharedResultBanner
+          kind="placement"
+          locale={locale}
+          search={typeof window === 'undefined' ? '' : window.location.search}
+          signUpHref={shareSignUpHref}
+          onArrive={resultShareTracker.opened}
+        />
+      ) : null}
       <section className="en-hero">
         <div>
           <p className="eyebrow">{t('landing.eyebrow')}</p>

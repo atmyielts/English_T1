@@ -14,8 +14,11 @@ const EVENT_NAMES = new Set([
   "pricing_viewed",
   "checkout_started",
   "authenticated_return_completed",
+  // Shareable result cards (VITE_RESULT_SHARE_CARDS). Needs migration 20261219400000.
+  "result_card_shared",
+  "result_card_opened",
 ]);
-const SURFACES = new Set(["platform", "english_hub"]);
+const SURFACES = new Set(["platform", "english_hub", "ielts_practice", "sat_practice"]);
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 const SENSITIVE_METADATA_KEY = /(email|phone|name|token|password|secret|address|message)/i;
 

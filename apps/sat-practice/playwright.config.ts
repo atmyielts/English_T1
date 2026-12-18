@@ -25,6 +25,8 @@ export default defineConfig({
       VITE_AUTH_COOKIE_DOMAIN: '',
       VITE_AUTH_SHARED_COOKIE: 'false',
       VITE_DISABLE_PAYWALL: 'false',
+      // Result cards are off in production until the switch is set; the suite covers them on.
+      VITE_RESULT_SHARE_CARDS: 'true',
     },
   },
 });

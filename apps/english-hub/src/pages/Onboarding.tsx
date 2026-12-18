@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useEnglish } from '../app/EnglishContext';
-import { useT } from '../i18n';
+import { useI18n, useT } from '../i18n';
 import { edge } from '../lib/api';
 import { saveGoal } from '../lib/goal';
 import { saveOnboarding } from '../lib/hub';
@@ -10,6 +10,8 @@ import { ErrorState, Loading, PageHeader, Panel } from '../ui/kit';
 import { GoalDateStep } from './goal/GoalDateStep';
 import { ResultSummary } from '../components/ResultSummary';
 import { ShareCardButton } from '../components/ShareCardButton';
+import { ShareResultCard } from '../../../../packages/result-share/src/index.ts';
+import { ENGLISH_CARD_ART, resultShareEnabled, resultShareTracker } from '../lib/resultShare';
 
 const GOALS = ['everyday', 'work', 'study_abroad', 'exam', 'travel', 'school'] as const;
 type Goal = (typeof GOALS)[number];
@@ -61,7 +63,8 @@ const LEVEL_SKILLS = ['reading', 'writing', 'grammar'] as const;
 export const Onboarding = ({ onDone, retake = false, check = false }: { onDone?: () => void; retake?: boolean; check?: boolean } = {}) => {
   const t = useT();
   const navigate = useNavigate();
-  const { refreshOnboarding, displayName, onboarding } = useEnglish();
+  const { locale } = useI18n();
+  const { refreshOnboarding, displayName, onboarding, accessToken } = useEnglish();
   const saved = retake || check ? onboarding.value : null;
   const [before] = useState(() => (check ? onboarding.value : null));
   const [step, setStep] = useState<Step>(check ? 'level-choice' : 'goal');
@@ -378,6 +381,14 @@ export const Onboarding = ({ onDone, retake = false, check = false }: { onDone?:
             >
               {busy ? t('common.saving') : check ? t('check.save') : asksDateFor(result.overall_level) ? t('common.continue') : t('onboarding.startLearning')}
             </button>
+            {!check && resultShareEnabled && isCefr(result.overall_level.toUpperCase()) ? (
+              <ShareResultCard
+                result={{ kind: 'placement', level: result.overall_level.toUpperCase() as CefrLevel }}
+                locale={locale}
+                art={ENGLISH_CARD_ART}
+                onShare={(channel, format) => resultShareTracker.shared({ kind: 'placement', level: result.overall_level.toUpperCase() as CefrLevel }, channel, format, accessToken)}
+              />
+            ) : null}
             {check ? <ShareCardButton card={{ kind: 'exam', label: t('social.card.exam.label'), big: result.overall_level.toUpperCase(), headline: t('social.card.check.headline', { level: result.overall_level.toUpperCase() }), detail: t('social.card.exam.detail') }} /> : null}
             {check ? (
               <button
