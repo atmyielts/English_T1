@@ -187,3 +187,38 @@
 @media (prefers-reduced-motion: reduce) {
   .student-center *, .student-center *::before, .student-center *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Today: one daily list across every service. */
+.student-today__exams { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
+.student-today__exams li { padding: 7px 12px; border-radius: 999px; background: var(--sc-sky); font-size: 13px; font-weight: 700; }
+.student-today__finished { display: flex; align-items: center; gap: 9px; margin-bottom: 10px !important; font-weight: 700; }
+.student-today__list { margin: 0; padding: 0; list-style: none; }
+.student-today__row { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto 44px; gap: 14px; align-items: center; min-height: 84px; padding: 13px 0; border-top: 1px solid var(--sc-line); }
+.student-today__row:first-child { border-top: 0; }
+.student-today__mark { width: 26px; height: 26px; border: 2px solid var(--sc-line); border-radius: 50%; display: grid; place-items: center; }
+.student-today__row.is-done .student-today__mark { border-color: var(--sc-ink); background: var(--sc-ink); color: var(--sc-paper); }
+.student-today__row.is-done h3 { color: var(--sc-muted); text-decoration: line-through; }
+.student-today__copy { min-width: 0; }
+.student-today__copy small { display: flex; flex-wrap: wrap; gap: 3px 9px; color: var(--sc-muted); font-size: 12px; }
+.student-today__copy small b { color: var(--sc-ink); }
+.student-today__row.is-urgent small span { padding: 0 7px; border-radius: 999px; background: var(--sc-sun); color: var(--sc-ink); font-weight: 700; }
+.student-today__copy h3 { margin-top: 4px; font-size: 17px; line-height: 1.28; overflow-wrap: anywhere; }
+.student-today__copy p { margin-top: 4px; color: var(--sc-muted); font-size: 13px; overflow-wrap: anywhere; }
+.student-today__parts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
+.student-today__parts a { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 6px 12px; border: 1px solid var(--sc-line); border-radius: 999px; font-size: 13px; }
+.student-today__parts a:hover { border-color: var(--sc-ink); }
+.student-today__minutes { color: var(--sc-muted); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.student-today .student-center__round-action { width: 44px; height: 44px; }
+.student-today__note { margin-top: 14px !important; padding: 11px 14px; border-radius: 12px; background: var(--sc-sun); font-size: 13px; }
+.student-today__later { margin-top: 14px; border-top: 1px solid var(--sc-line); }
+.student-today__later summary { min-height: 44px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.student-today__later ul { margin: 0; padding: 0; list-style: none; }
+.student-today__later a { display: grid; gap: 2px; min-height: 44px; padding: 8px 0; }
+.student-today__later b { overflow-wrap: anywhere; }
+.student-today__later span { color: var(--sc-muted); font-size: 13px; }
+@media (max-width: 560px) {
+  .student-today__row { grid-template-columns: 26px minmax(0, 1fr) 44px; gap: 4px 12px; }
+  .student-today__mark, .student-today .student-center__round-action { grid-row: 1 / span 2; }
+  .student-today .student-center__round-action { grid-column: 3; }
+  .student-today__minutes { grid-column: 2; grid-row: 2; }
+}

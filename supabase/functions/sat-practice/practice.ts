@@ -1,6 +1,7 @@
 // Catalog-driven SAT Practice features: official-taxonomy bank, plan drills
 // that fill to the promised count, timed modules, the weekly plan loop and
 // insights. Selection logic lives in _shared/sat-practice-selection.ts.
+import { learnerDate } from "../_shared/learner-day.ts";
 import { AttemptError } from './completion.ts';
 import { startSelected, type Selection } from './start.ts';
 import { LEGACY_DOMAINS, LEGACY_TO_OFFICIAL, type LegacyDomain, OFFICIAL_DOMAIN_IDS, OFFICIAL_DOMAINS, type OfficialDomain } from '../_shared/sat-practice-content.ts';
@@ -12,7 +13,8 @@ import { domainStats, scoreImpact } from '../_shared/sat-practice-insights.ts';
 import { buildSatPracticePlan } from '../_shared/sat-practice-plan-generator.ts';
 
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-export const todayIso = (): string => new Date().toISOString().slice(0, 10);
+/** The learner's day, which starts at midnight in Tashkent. */
+export const todayIso = (): string => learnerDate(new Date());
 export const addDays = (iso: string, days: number) => {
   const d = new Date(`${iso}T00:00:00.000Z`); d.setUTCDate(d.getUTCDate() + days); return d.toISOString().slice(0, 10);
 };

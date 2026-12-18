@@ -1,5 +1,7 @@
 import { serve } from "https://deno.land/std@0.224.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+import { learnerDate } from "../_shared/learner-day.ts";
+import { englishNextActions, planLearnerToday } from "../_shared/learner-today.ts";
 
 type RecordRow = Record<string, unknown>;
 type AdapterResult<T> = { ok: true; data: T } | { ok: false; error: string };
@@ -65,6 +67,7 @@ serve(async (req) => {
     if (authError || !authData.user) return json(401, { error: "Unauthorized" });
 
     const user = authData.user;
+    const now = new Date();
     const sb = createClient(supabaseUrl, serviceKey, { auth: { persistSession: false } });
     const academyRequest = fetch(`${supabaseUrl}/functions/v1/academy?action=student-dashboard`, {
       headers: { Authorization: `Bearer ${token}`, apikey: anonKey, "x-user-jwt": token },
@@ -88,47 +91,42 @@ serve(async (req) => {
     });
 
     const learningRequest = Promise.all([
-      sb.from("learner_language_goals")
-        .select("user_id,language_id,product_id,target_cefr,goal_keys,daily_time_minutes,metadata,updated_at")
-        .eq("user_id", user.id)
-        .limit(20),
       sb.from("learner_language_daily_plans")
-        .select("id,language_id,plan_date,minutes_budget,total_estimated_minutes,status,tasks,summary,updated_at")
+        .select("id,plan_date,status,tasks")
         .eq("user_id", user.id)
-        .in("status", ["active", "completed"])
-        .order("plan_date", { ascending: false })
-        .limit(7),
-      sb.from("learning_attempts")
-        .select("id,product_id,service_key,status,overall_score,started_at,submitted_at,scored_at,metadata")
-        .eq("user_id", user.id)
-        .order("created_at", { ascending: false })
-        .limit(80),
+        .eq("plan_date", learnerDate(now))
+        .limit(5),
       sb.from("exam_outcomes")
         .select("id,product_id,experience_id,status,overall_score,overall_band,section_scores,computed_at")
         .eq("user_id", user.id)
         .order("computed_at", { ascending: false })
         .limit(40),
-    ]).then(([goals, plans, attempts, outcomes]) => {
-      const firstError = goals.error ?? plans.error ?? attempts.error ?? outcomes.error;
+    ]).then(([plans, outcomes]) => {
+      const firstError = plans.error ?? outcomes.error;
       if (firstError) throw new Error(firstError.message);
-      return {
-        goals: goals.data ?? [],
-        plans: plans.data ?? [],
-        attempts: attempts.data ?? [],
-        outcomes: outcomes.data ?? [],
-      };
+      return { plans: plans.data ?? [], outcomes: outcomes.data ?? [] };
     });
 
-    const [academy, access, learning] = await Promise.all([
+    const todayRequest = Promise.resolve(
+      sb.rpc("learner_today_snapshot", { p_user: user.id, p_day: learnerDate(now) }),
+    ).then(({ data, error }) => {
+      // PGRST202: the function isn't in this database yet, which means the same as switched off.
+      if (error && error.code !== "PGRST202") throw new Error(error.message);
+      return error ? null : data as unknown;
+    });
+
+    const [academy, access, learning, today] = await Promise.all([
       settle("academy", academyRequest),
       settle("access", accessRequest),
       settle("learning", learningRequest),
+      settle("today", todayRequest, 3_000),
     ]);
 
     const partialErrors: Array<{ source: string; message: string; retryable: boolean }> = [];
     if (!academy.ok) partialErrors.push({ source: "academy", message: academy.error, retryable: true });
     if (!access.ok) partialErrors.push({ source: "access", message: access.error, retryable: true });
     if (!learning.ok) partialErrors.push({ source: "learning", message: learning.error, retryable: true });
+    if (!today.ok) partialErrors.push({ source: "today", message: today.error, retryable: true });
 
     const academyData = academy.ok ? academy.data : {};
     const academies = asRows(academyData.academies);
@@ -220,25 +218,22 @@ serve(async (req) => {
         href: "https://academy.schood.online/academy/student/updates",
       });
     }
-    if (learning.ok) {
-      for (const plan of asRows(learning.data.plans).filter((row) => row.status === "active").slice(0, 1)) {
-        const tasks = Array.isArray(plan.tasks) ? plan.tasks : [];
-        tasks.slice(0, 12).forEach((raw, index) => {
-          const task = asRecord(raw);
-          if (task.completed === true || task.status === "completed") return;
-          nextActions.push({
-            id: `plan:${text(plan.id)}:${index}`,
-            source: "english",
-            kind: "study_plan",
-            title: text(task.title) || text(task.label) || "Continue today’s learning plan",
-            context: "English Hub",
-            due_at: `${text(plan.plan_date)}T23:59:59Z`,
-            priority: "normal",
-            href: "https://english.schood.online/",
-          });
-        });
-      }
-    }
+    if (learning.ok) nextActions.push(...englishNextActions(learning.data.plans, now));
+
+    // Null while the Today switch is off; the page then shows next_actions as before.
+    const todayPlan = today.ok && today.data
+      ? planLearnerToday({
+        snapshot: today.data,
+        now,
+        homework: nextActions.filter((action) => action.kind === "assignment").map((action) => ({
+          id: text(action.id).replace(/^assignment:/, ""),
+          title: text(action.title),
+          context: text(action.context),
+          due_at: text(action.due_at) || null,
+          href: text(action.href),
+        })),
+      })
+      : null;
 
     const calendar = asRows(academyData.sessions).map((session) => ({
       id: `session:${text(session.id)}`,
@@ -321,12 +316,13 @@ serve(async (req) => {
       identity: { id: user.id, email: user.email ?? null },
       services,
       next_actions: nextActions.slice(0, 40),
+      today: todayPlan,
       calendar: calendar.slice(0, 60),
       progress: progress.slice(0, 40),
       communications,
       access: accessRows,
       partial_errors: partialErrors,
-      generated_at: new Date().toISOString(),
+      generated_at: now.toISOString(),
     });
   } catch (error) {
     return json(500, { error: "Failed to load Student Center", detail: error instanceof Error ? error.message : String(error) });
