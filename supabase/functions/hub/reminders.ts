@@ -20,7 +20,9 @@ import {
   weeklySummaryText,
 } from "../_shared/english-reminders.ts";
 import { RETIRED_BOX } from "../_shared/english-review.ts";
+import { loadDailyReturnSwitches, todayButton, todayMorningMessage } from "../_shared/telegram-daily-return.ts";
 import { startDailyQuiz } from "./telegram-quiz.ts";
+import { loadMorningToday, sendTodayMessage } from "./today-message.ts";
 
 const MAX_LEARNERS_PER_RUN = 300;
 
@@ -171,6 +173,8 @@ export const runReminderCycle = async (options: CycleOptions) => {
     .filter((row) => row.telegram_chat_id)
     .map((row) => String(row.id)));
   const catalog = await loadCatalog(sb, languageId);
+  // Morning Today message (./today-message.ts): off unless its own switch is on.
+  const switches = await loadDailyReturnSwitches(sb);
   const ctaUrl = `${options.appUrl.replace(/\/$/, "")}/today`;
   const sent: unknown[] = [];
 
@@ -194,7 +198,15 @@ export const runReminderCycle = async (options: CycleOptions) => {
     const dayStart = new Date(Date.parse(`${clock.date}T00:00:00.000Z`) - 5 * 3_600_000).toISOString();
     const messages: Array<{ kind: string; text: string; dedupe: string }> = [];
 
-    const daily = settings.enabled && dailyReminderText(settings.locale, {
+    // With the Today message on, the learner's Today list takes the nudge's place:
+    // still one study-habit message a day. Nothing planned → the nudge as before;
+    // everything on the list done → no message.
+    const today = settings.enabled && switches.todayMessage
+      ? todayMorningMessage(settings.locale, await loadMorningToday(sb, userId, options.now ?? new Date()))
+      : null;
+    const todayText = today?.kind === "send" ? today.text : null;
+
+    const daily = settings.enabled && today?.kind !== "done" && dailyReminderText(settings.locale, {
       practisedToday: attempts.some((attempt) => attempt.submitted_at >= dayStart),
       streak: currentStreak(attempts, clock.date),
       dueReviews: notebook.dueCount + (Number(reviewDue.count ?? 0) || 0),
@@ -213,7 +225,8 @@ export const runReminderCycle = async (options: CycleOptions) => {
           locale: settings.locale,
           date: clock.date,
           appUrl: options.appUrl,
-          intro: daily || null,
+          intro: todayText ?? (daily || null),
+          link: todayText ? todayButton(settings.locale) : null,
           dryRun: options.dryRun,
           send: (body) => send(options, body),
         });
@@ -223,7 +236,18 @@ export const runReminderCycle = async (options: CycleOptions) => {
         sent.push({ user_id: userId, kind: "english_review_quiz", error: error instanceof Error ? error.message : "unknown" });
       }
     }
-    if (daily && !dailyCarried) messages.push({ kind: "english_daily_reminder", text: daily, dedupe: `english-daily:${clock.date}` });
+    if (todayText && !dailyCarried) {
+      sent.push(await sendTodayMessage({
+        userId,
+        locale: settings.locale,
+        date: clock.date,
+        text: todayText,
+        dryRun: options.dryRun,
+        send: (body) => send(options, body),
+      }));
+    } else if (daily && !todayText && !dailyCarried) {
+      messages.push({ kind: "english_daily_reminder", text: daily, dedupe: `english-daily:${clock.date}` });
+    }
 
     // The fuller weekly report (./weekly-report.ts) replaces this short summary when it is on.
     if (settings.enabled && clock.sunday && settings.weekly && !settings.report) {

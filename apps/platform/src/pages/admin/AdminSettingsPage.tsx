@@ -12,6 +12,14 @@ import {
   type PlatformSettings,
 } from '../../lib/platformClient';
 
+/** Telegram daily-return switches; each shows only once the database has its column. */
+const TELEGRAM_SWITCHES = [
+  { key: 'telegram_today_message_enabled', title: 'Telegram: morning Today', body: 'Learners with Telegram reminders get their Today list at their reminder hour instead of the plain nudge. Needs Today on.' },
+  { key: 'telegram_app_today_enabled', title: 'Telegram Mini App: Today', body: 'The Today list at the top of the Mini App home. Needs Today on.' },
+  { key: 'telegram_parent_report_enabled', title: 'Telegram: parent weekly report', body: 'Parents who subscribed with a progress link get days, minutes, review done and score movement on Sunday.' },
+  { key: 'telegram_voice_practice_enabled', title: 'Telegram: voice-note speaking practice', body: 'A voice note to the bot gets short feedback under Speaking Coach limits. Needs the speech-to-text secrets.' },
+] as const satisfies ReadonlyArray<{ key: keyof PlatformSettings; title: string; body: string }>;
+
 export const AdminSettingsPage: React.FC = () => {
   const [accessToken, setAccessToken] = useState<string | null>(null);
   const [settings, setSettings] = useState<PlatformSettings | null>(null);
@@ -53,6 +61,7 @@ export const AdminSettingsPage: React.FC = () => {
         writing_ai_daily_limit: settings.writing_ai_daily_limit,
         student_center_enabled: settings.student_center_enabled,
         ...(typeof settings.learner_today_enabled === 'boolean' ? { learner_today_enabled: settings.learner_today_enabled } : {}),
+        ...Object.fromEntries(TELEGRAM_SWITCHES.flatMap(({ key }) => typeof settings[key] === 'boolean' ? [[key, settings[key]]] : [])),
         classroom_v2_enabled: settings.classroom_v2_enabled,
         academy_video_provider: settings.academy_video_provider,
         academy_video_uploads_enabled: settings.academy_video_uploads_enabled,
@@ -130,6 +139,12 @@ export const AdminSettingsPage: React.FC = () => {
                 <span><strong className="block text-gray-900">Today</strong><span className="text-xs text-gray-600">One daily list across English, IELTS, SAT, Maths and homework, at /today. Needs Student Center on.</span></span>
               </label>
             ) : null}
+            {TELEGRAM_SWITCHES.map(({ key, title, body }) => typeof settings[key] === 'boolean' ? (
+              <label key={key} className="rounded-xl border border-gray-200 p-3 inline-flex items-start gap-3 text-sm text-gray-700">
+                <input type="checkbox" className="mt-1" checked={settings[key]} onChange={(event) => setSettings((previous) => previous && { ...previous, [key]: event.target.checked })} />
+                <span><strong className="block text-gray-900">{title}</strong><span className="text-xs text-gray-600">{body}</span></span>
+              </label>
+            ) : null)}
             <label className="rounded-xl border border-gray-200 p-3 inline-flex items-start gap-3 text-sm text-gray-700">
               <input type="checkbox" className="mt-1" checked={settings.classroom_v2_enabled} onChange={(event) => setSettings((previous) => previous && { ...previous, classroom_v2_enabled: event.target.checked })} />
               <span><strong className="block text-gray-900">Classroom 2.0</strong><span className="text-xs text-gray-600">Role-safe course, live-session, work, progress, and people navigation.</span></span>

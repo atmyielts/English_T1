@@ -222,3 +222,7 @@
   .student-today .student-center__round-action { grid-column: 3; }
   .student-today__minutes { grid-column: 2; grid-row: 2; }
 }
+
+/* Today inside the Telegram Mini App (TelegramAppPage): the list only, without the page around it. */
+.student-center.student-center--embedded { min-height: 0; padding: 0; background: transparent; }
+.student-center--embedded .student-center__today { border-radius: 18px; padding: 16px; }

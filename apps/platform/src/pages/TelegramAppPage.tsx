@@ -19,6 +19,9 @@ import { edgeBase } from '../lib/supabase';
 import { ExamFamilyCards } from '../components/platform/ExamFamilyCards';
 import { TelegramHomeworkPanel } from '../components/telegram/TelegramHomeworkPanel';
 import { TelegramEnglishSection } from '../components/telegram/english/TelegramEnglishSection';
+import type { TodayPlan } from '../lib/platformClient';
+import { TodayPanel } from './TodayPanel';
+import './StudentCenterPage.css';
 
 declare global {
   interface Window {
@@ -112,6 +115,8 @@ type BootstrapResponse = {
   telegram?: { first_name: string | null; username: string | null; telegram_user_id: string };
   preferences?: Preferences;
   dashboard?: Dashboard;
+  /** Today list (telegram-app, behind telegram_app_today_enabled); null or absent while it is off. */
+  today?: TodayPlan | null;
   error?: string;
 };
 
@@ -461,6 +466,11 @@ export const TelegramAppPage: React.FC = () => {
 
         {tab === 'today' && (
           <div className="space-y-4">
+            {data.today ? (
+              <div className="student-center student-center--embedded" data-testid="telegram-today">
+                <TodayPanel plan={data.today} onOpen={openExternal} />
+              </div>
+            ) : null}
             <div className="grid grid-cols-3 gap-2">
               <Metric label="Pending" value={pendingAssignments.length} tone="bg-amber-50" />
               <Metric label="Vocab due" value={dashboard?.vocab.due ?? 0} tone="bg-blue-50" />

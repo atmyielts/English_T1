@@ -37,7 +37,14 @@ const useTodayText = () => {
   };
 };
 
-const TodayRow: React.FC<{ card: TodayCard }> = ({ card }) => {
+/** Inside the Telegram Mini App a plain link would replace the app, so links go to Telegram's own browser. */
+type OpenLink = (href: string) => void;
+const linkProps = (href: string, onOpen?: OpenLink) => ({
+  href,
+  onClick: onOpen ? (event: React.MouseEvent) => { event.preventDefault(); onOpen(href); } : undefined,
+});
+
+const TodayRow: React.FC<{ card: TodayCard; onOpen?: OpenLink }> = ({ card, onOpen }) => {
   const { t, service, title, due, reviewCount } = useTodayText();
   const name = title(card);
   const urgent = card.reason === 'homework_overdue' || card.reason === 'homework_today';
@@ -55,13 +62,13 @@ const TodayRow: React.FC<{ card: TodayCard }> = ({ card }) => {
         {card.parts && card.parts.length > 1 ? (
           <div className="student-today__parts">
             {card.parts.map((part) => (
-              <a key={part.track} href={part.href}>{service(part.track)} <b>{part.count > 99 ? '99+' : part.count}</b></a>
+              <a key={part.track} {...linkProps(part.href, onOpen)}>{service(part.track)} <b>{part.count > 99 ? '99+' : part.count}</b></a>
             ))}
           </div>
         ) : null}
       </div>
       <span className="student-today__minutes">{card.done ? t('today.taskDone') : t('today.minutes', { minutes: card.minutes })}</span>
-      <a className="student-center__round-action" href={card.href} aria-label={t(card.kind === 'start' ? 'today.startTask' : 'today.openTask', { title: name })}>
+      <a className="student-center__round-action" {...linkProps(card.href, onOpen)} aria-label={t(card.kind === 'start' ? 'today.startTask' : 'today.openTask', { title: name })}>
         <ArrowRight size={18} aria-hidden />
       </a>
     </li>
@@ -69,7 +76,7 @@ const TodayRow: React.FC<{ card: TodayCard }> = ({ card }) => {
 };
 
 /** One list for the day across every service. The server chooses the cards; this only shows them. */
-export const TodayPanel: React.FC<{ plan: TodayPlan }> = ({ plan }) => {
+export const TodayPanel: React.FC<{ plan: TodayPlan; onOpen?: OpenLink }> = ({ plan, onOpen }) => {
   const { t, service, title, due } = useTodayText();
   const total = plan.cards.length;
   const finished = total > 0 && plan.done_count === total;
@@ -96,11 +103,13 @@ export const TodayPanel: React.FC<{ plan: TodayPlan }> = ({ plan }) => {
 
       {finished ? <p className="student-today__finished"><CheckCircle2 size={20} aria-hidden /> {t('today.allDone')}</p> : null}
 
-      {total ? <ol className="student-today__list">{plan.cards.map((card) => <TodayRow card={card} key={card.id} />)}</ol> : (
+      {total ? <ol className="student-today__list">{plan.cards.map((card) => <TodayRow card={card} key={card.id} onOpen={onOpen} />)}</ol> : (
         <div className="student-center__empty">
           <Compass size={28} aria-hidden />
           <div><h3>{t('today.emptyTitle')}</h3><p>{t('today.emptyBody')}</p></div>
-          <Link to="/plans">{t('today.emptyAction')}</Link>
+          {onOpen
+            ? <a {...linkProps(`${window.location.origin}/plans`, onOpen)}>{t('today.emptyAction')}</a>
+            : <Link to="/plans">{t('today.emptyAction')}</Link>}
         </div>
       )}
 
@@ -113,7 +122,7 @@ export const TodayPanel: React.FC<{ plan: TodayPlan }> = ({ plan }) => {
           <summary>{t('today.later')} ({plan.later.length})</summary>
           <ul>
             {plan.later.map((card) => (
-              <li key={card.id}><a href={card.href}><b>{title(card)}</b><span>{[card.context, due(card.due_at)].filter(Boolean).join(' · ')}</span></a></li>
+              <li key={card.id}><a {...linkProps(card.href, onOpen)}><b>{title(card)}</b><span>{[card.context, due(card.due_at)].filter(Boolean).join(' · ')}</span></a></li>
             ))}
           </ul>
         </details>

@@ -14,6 +14,10 @@ type SettingsUpdate = Partial<{
   writing_ai_daily_limit: number;
   student_center_enabled: boolean;
   learner_today_enabled?: boolean;
+  telegram_today_message_enabled?: boolean;
+  telegram_parent_report_enabled?: boolean;
+  telegram_app_today_enabled?: boolean;
+  telegram_voice_practice_enabled?: boolean;
   classroom_v2_enabled: boolean;
   academy_video_provider: 'cloudflare_stream';
   academy_video_uploads_enabled: boolean;
@@ -234,6 +238,15 @@ export const handlePlatformSettings = async (req: Request): Promise<Response> =>
       }
       if (typeof body.learner_today_enabled === 'boolean') {
         patch.learner_today_enabled = body.learner_today_enabled;
+      }
+      // Telegram daily-return switches (migration 20261219200000_telegram_daily_return.sql).
+      for (const key of [
+        'telegram_today_message_enabled',
+        'telegram_parent_report_enabled',
+        'telegram_app_today_enabled',
+        'telegram_voice_practice_enabled',
+      ] as const) {
+        if (typeof body[key] === 'boolean') patch[key] = body[key];
       }
       if (typeof body.classroom_v2_enabled === 'boolean') {
         patch.classroom_v2_enabled = body.classroom_v2_enabled;
