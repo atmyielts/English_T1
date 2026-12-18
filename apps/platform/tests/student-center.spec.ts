@@ -57,7 +57,103 @@ const todayPlan = {
     { id: 'maths:start', track: 'maths', kind: 'start', title: null, label: 'start', reason: 'not_started_today', minutes: 10, href: 'https://admission.schood.online/', done: false },
   ],
   later: [{ id: 'homework:2', track: 'homework', kind: 'homework', title: 'Vocabulary unit 5', label: 'homework', reason: 'homework_soon', minutes: 10, href: 'https://academy.schood.online/academy/student/classrooms/1', done: false, context: 'IELTS Evening', due_at: null }],
+  rest_day: false,
+  streak: { days: 4, today: true },
+  forecasts: [{ track: 'sat', current: 1210, next: 1260, low: 1200, high: 1320, mocks: 3, target: '1450' }],
+  mistakes: [
+    { id: 'sat:0', track: 'sat', label: 'Linear equations', detail: 'Sign error when moving terms', at: '2026-12-17T10:00:00Z', href: 'https://practice.sat.schood.online/reviews' },
+    { id: 'english:1', track: 'english', label: 'Past simple', detail: null, at: '2026-12-16T10:00:00Z', href: 'https://english.schood.online/review' },
+  ],
+  goals: { configured: false, daily_minutes: 45, rest_days: [], tracks: [{ track: 'sat', target: '1450', exam_date: '2027-03-13', status: 'active' }] },
 };
+
+test.describe('Today goals and progress', () => {
+  test('shows the streak, the forecast next to the exam, and the mistake book', async ({ page }) => {
+    await seedSession(page);
+    await mockStudentCenter(page, true, { ...dashboard, today: todayPlan });
+    await page.goto('/today');
+    const panel = page.locator('.student-today');
+    await expect(panel.getByText('4-day streak')).toBeVisible();
+    await expect(panel.getByText('last mock 1210 · next about 1260 (1200–1320) · target 1450')).toBeVisible();
+    await panel.getByText('Mistake book (2)').click();
+    await expect(panel.getByRole('link', { name: /SAT · Linear equations/ })).toHaveAttribute('href', 'https://practice.sat.schood.online/reviews');
+  });
+
+  test('a learner confirms suggested goals and the plan reloads', async ({ page }) => {
+    await seedSession(page);
+    await mockStudentCenter(page, true, { ...dashboard, today: todayPlan });
+    const saved: unknown[] = [];
+    await page.route('**/functions/v1/student-center?action=save-goals', async (route) => {
+      saved.push(route.request().postDataJSON());
+      await route.fulfill({ status: 200, contentType: 'application/json', body: '{"ok":true}' });
+    });
+    let loads = 0;
+    page.on('request', (request) => { if (request.url().includes('student-center?action=dashboard')) loads += 1; });
+    await page.goto('/today');
+    await expect(page.locator('.student-today__row')).toHaveCount(5);
+    const before = loads;
+    await page.getByRole('button', { name: 'Set goals' }).click();
+    const form = page.locator('.student-today__goals-form');
+    await expect(form.getByLabel('Preparing for SAT')).toBeChecked();
+    await form.getByLabel('Preparing for IELTS').check();
+    await form.locator('fieldset.is-included').filter({ hasText: 'IELTS' }).getByLabel('Target').selectOption('7.0');
+    await form.getByLabel('Sun').check();
+    await form.getByRole('button', { name: 'Save goals' }).click();
+    await expect(form.getByRole('status')).toHaveText('Goals saved');
+    expect(saved).toEqual([{
+      daily_minutes: 45,
+      rest_days: [7],
+      tracks: [
+        { track: 'ielts', target: '7.0', exam_date: null, status: 'active' },
+        { track: 'sat', target: '1450', exam_date: '2027-03-13', status: 'active' },
+      ],
+    }]);
+    await expect.poll(() => loads).toBeGreaterThan(before);
+  });
+
+  test('a refused save says why and keeps what the learner typed', async ({ page }) => {
+    await seedSession(page);
+    await mockStudentCenter(page, true, { ...dashboard, today: { ...todayPlan, goals: { ...todayPlan.goals, configured: true } } });
+    await page.route('**/functions/v1/student-center?action=save-goals', (route) =>
+      route.fulfill({ status: 400, contentType: 'application/json', body: '{"error":"invalid_target"}' }));
+    await page.goto('/today');
+    await page.getByText('Edit goals').click();
+    const form = page.locator('.student-today__goals-form');
+    await form.locator('input[type="number"]').fill('1460');
+    await form.getByRole('button', { name: 'Save goals' }).click();
+    await expect(form.getByRole('alert')).toHaveText('Check the target for each exam.');
+    await expect(form.locator('input[type="number"]')).toHaveValue('1460');
+  });
+
+  test('a rest day says so, and a passed exam asks how it went', async ({ page }) => {
+    await seedSession(page);
+    const result = { id: 'sat:result', track: 'sat', kind: 'result', title: null, label: 'result', reason: 'exam_passed', minutes: 2, href: '#goals', done: false };
+    await mockStudentCenter(page, true, {
+      ...dashboard,
+      today: { ...todayPlan, rest_day: true, cards: [result, ...todayPlan.cards.slice(0, 2)], goals: { ...todayPlan.goals, configured: true } },
+    });
+    await page.goto('/today');
+    await expect(page.getByText('Rest day: only review and urgent homework today.')).toBeVisible();
+    await page.getByRole('link', { name: 'Open: How did your SAT exam go?' }).click();
+    await expect(page.locator('.student-today__goals-form')).toBeVisible();
+  });
+
+  for (const locale of ['uz', 'ru']) {
+    test(`the goals editor fits a phone in ${locale}`, async ({ page }, testInfo) => {
+      await page.setViewportSize({ width: 390, height: 900 });
+      await page.addInitScript((value) => localStorage.setItem('schood.locale', value), locale);
+      await seedSession(page);
+      await mockStudentCenter(page, true, { ...dashboard, today: todayPlan });
+      await page.goto('/today');
+      await page.locator('.student-today__prompt button').click();
+      await expect(page.locator('.student-today__goals-form')).toBeVisible();
+      await expect(page.locator('.student-today')).not.toContainText(/today\.|\{/);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      expect(overflow).toBeLessThanOrEqual(1);
+      await page.locator('.student-today').screenshot({ path: testInfo.outputPath(`today-goals-${locale}-390.png`) });
+    });
+  }
+});
 
 test.describe('Today', () => {
   test('shows one list across services, each task opening its own page', async ({ page }) => {
