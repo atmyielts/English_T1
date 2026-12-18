@@ -149,6 +149,11 @@ Deno.test("silence is counted and explained; provider failures end the request a
   assert(failed.handled && failed.outcome === "failed");
   assertEquals(broken.calls.at(-1)!.args.p_status, "uncertain");
 
+  const lost = fakeDb();
+  const download = await handleTelegramVoice(deps(lost, { downloadVoice: () => Promise.reject(new Error("telegram_file_unavailable")) }).value, note());
+  assert(download.handled && download.outcome === "failed");
+  assertEquals([lost.calls.at(-1)!.args.p_status, lost.calls.at(-1)!.args.p_failure_code], ["cancelled", "voice_download_failed"]);
+
   const unsaved = fakeDb({ completeFails: true });
   const result = await handleTelegramVoice(deps(unsaved).value, note());
   assert(result.handled && result.outcome === "unsaved" && result.reply.includes("A clear answer"));

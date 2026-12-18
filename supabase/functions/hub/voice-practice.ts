@@ -111,16 +111,24 @@ export const handleTelegramVoice = async (deps: VoiceDependencies, body: Row): P
   };
   const { data: started, error: startError } = await sb.rpc("begin_ai_request", command);
   if (startError || started !== true) return refuse(locale, "failed");
-  const finish = (status: "failed" | "uncertain", code: string) =>
+  const finish = (status: "failed" | "uncertain" | "cancelled", code: string) =>
     sb.rpc("finish_ai_request", { ...command, p_status: status, p_result: null, p_failure_code: code }).then(() => null, () => null);
+
+  // Nothing was sent to a provider yet, so a failed download is cancelled and not counted.
+  let audio: Uint8Array;
+  try {
+    audio = await deps.downloadVoice(fileId);
+  } catch {
+    await finish("cancelled", "voice_download_failed");
+    return refuse(locale, "failed");
+  }
+  if (audio.length > VOICE_LIMITS.maxBytes) {
+    await finish("cancelled", "voice_too_large");
+    return refuse(locale, "too_large");
+  }
 
   let transcript: string;
   try {
-    const audio = await deps.downloadVoice(fileId);
-    if (audio.length > VOICE_LIMITS.maxBytes) {
-      await finish("failed", "voice_too_large");
-      return refuse(locale, "too_large");
-    }
     transcript = (await deps.transcribe(audio)).replace(/\s+/g, " ").trim();
   } catch {
     await finish("uncertain", "voice_transcription_failed");
