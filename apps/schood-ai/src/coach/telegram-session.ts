@@ -47,7 +47,7 @@ function exchange(): Promise<void> {
     publish({ ...link, state: 'working' });
     try {
       const pack = packFromPath();
-      const response = await fetch(`${WORKER}/miniapp/session`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...(pack && !['team', 'verify', 'certificates'].includes(pack) ? { pack } : {}), init_data: launch.initData }) });
+      const response = await fetch(`${WORKER}/miniapp/session`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...(pack && !['team', 'verify', 'certificates'].includes(pack) ? { pack } : {}), init_data: launch.initData }), signal: AbortSignal.timeout(20_000) });
       const payload = await response.json().catch(() => ({})) as { linked?: boolean; link_url?: string; pack?: string; code?: string; session?: { access_token: string; refresh_token: string } };
       if (response.ok && payload.linked && payload.session) {
         const { error } = await auth.setSession({ access_token: payload.session.access_token, refresh_token: payload.session.refresh_token });

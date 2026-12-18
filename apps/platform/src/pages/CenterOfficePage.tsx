@@ -105,6 +105,7 @@ import {
   type PartnerVoucher,
   type PartnerVoucherBatch,
 } from '../lib/platformClient';
+import { withoutSchoodAiPlans } from '../lib/schoodAi';
 
 type Tab = 'overview' | 'academies' | 'upgrade' | 'wallet' | 'buy' | 'vouchers' | 'students' | 'events' | 'reviews' | 'staff' | 'results' | 'reports' | 'branding' | 'payments';
 type PendingKind = 'tickets' | 'seats' | 'tier' | 'wallet';
@@ -838,7 +839,9 @@ export const CenterOfficePage: React.FC = () => {
 
       setDashboard(dashRes);
       setCatalog(catalogRes.experiences ?? []);
-      setPlans(plansRes.plans ?? catalogRes.plans ?? []);
+      // The plans for seats and for vouchers.
+      const seatPlans = withoutSchoodAiPlans(plansRes.plans ?? catalogRes.plans);
+      setPlans(seatPlans);
       void ticketRes;
       void seatRes;
       setPayments(paymentRes.payments ?? []);
@@ -861,7 +864,7 @@ export const CenterOfficePage: React.FC = () => {
       setReports(reportRes.reports ?? null);
 
       const firstExperience = catalogRes.experiences?.[0]?.id ?? '';
-      const firstPlan = (plansRes.plans ?? catalogRes.plans ?? [])[0]?.id ?? '';
+      const firstPlan = seatPlans[0]?.id ?? '';
       setTicketForm((prev) => ({ ...prev, experience_id: prev.experience_id || firstExperience }));
       setSeatForm((prev) => ({ ...prev, plan_id: prev.plan_id || firstPlan }));
       setVoucherForm((prev) => ({ ...prev, experience_id: prev.experience_id || firstExperience, plan_id: prev.plan_id || firstPlan }));

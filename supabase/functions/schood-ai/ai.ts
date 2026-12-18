@@ -61,7 +61,7 @@ const quoteFor = (input: { key: string; addOns?: string[] }): CreditQuote => {
 
 /** Charges a quote within a scope, or throws the refusal as a clear SchoodAIError. */
 async function chargeQuote(scope: ChargeScope, quote: CreditQuote, access: WorkspaceAccess, plan: PlanState, reference: string): Promise<ChargeReceipt> {
-  const charge = await scope.repo.charge({ workspaceId: access.workspace.id, userId: scope.userId, cost: quote.credits, creditKey: quote.key, reference, grant: plan.grant, anchor: plan.anchor });
+  const charge = await scope.repo.charge({ workspaceId: access.workspace.id, userId: scope.userId, cost: quote.credits, creditKey: quote.key, reference, sources: plan.sources });
   if (!charge.ok) {
     if (charge.code === 'reference_refunded') throw new SchoodAIError('retry_with_new_key', 'That attempt failed and was refunded. Try again.', 409);
     if (charge.code === 'not_member') throw new SchoodAIError('not_member', 'You are not an active member of this workspace.', 403);
@@ -118,7 +118,7 @@ export function createChargedAIFor(scope: ChargeScope): ChargedAI {
     const own = ticket.ownKey;
     const receipt = !own ? await chargeQuote(ctx, quote, access, plan, reference)
       : own.feeCredits > 0 ? await chargeQuote(ctx, { ...quote, credits: own.feeCredits }, access, plan, reference)
-      : { credits: 0, chargeId: '', balance: await ctx.repo.creditBalance(access.workspace.id, plan.grant, plan.anchor), replayed: false };
+      : { credits: 0, chargeId: '', balance: await ctx.repo.creditBalance(access.workspace.id, plan.sources), replayed: false };
     return { base: { ...base, credits: receipt.credits, chargeId: receipt.chargeId || null }, ticket, receipt, access };
   }
 

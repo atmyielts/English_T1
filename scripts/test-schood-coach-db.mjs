@@ -1,7 +1,7 @@
 // Applies the Schood AI core migrations and the coach migrations (the engine's
 // 20261030600000–699999 and the coach packs' 20261030700000–799999) to isolated,
 // throwaway databases (never a linked project), twice, and runs the coach integration
-// tests:
+// tests, then 20261217090000 over them (twice) with the team rotation test:
 //   1. PGlite (PostgreSQL 17 in WASM): always.
 //   2. A Docker postgres:16 container with no host port: the same test, then real
 //      concurrent cron runs claiming the same due reminders and racing team joins.
@@ -22,6 +22,8 @@ const coach = coachFiles.map((name) => read(`supabase/migrations/${name}`)).join
 const integration = read('supabase/tests/schood-coach.integration.sql');
 // The coach packs' additions (saved scripts, the anonymous cohort histogram), after the engine's own test.
 const packsIntegration = read('supabase/tests/schood-coach-packs.integration.sql');
+const sources = read('supabase/migrations/20261217090000_schood_ai_credit_sources.sql');
+const rotation = read('supabase/tests/schood-ai-team-rotation.integration.sql');
 assert.ok(coachFiles.length >= 1, 'the coach migration is present');
 
 // --- 1. PGlite ---------------------------------------------------------------------
@@ -36,7 +38,10 @@ assert.ok(coachFiles.length >= 1, 'the coach migration is present');
     assert.equal(results.at(-1).rows[0]?.['?column?'], 'schood coach: ok');
     const packs = await db.exec(packsIntegration);
     assert.equal(packs.at(-1).rows[0]?.['?column?'], 'schood coach packs: ok');
-    console.log(`PGlite (PostgreSQL 17): ${coachFiles.length} coach migration(s) apply twice after the core; RLS and grants, enrolment state and revisions, turns and clip references, evidence-bearing scores, retention, certificates, leased reminder claims, team seats, the erasure registry and account closure through auth.users passed; saved scripts and the anonymous cohort histogram passed.`);
+    await db.exec(sources);
+    await db.exec(sources);
+    assert.equal((await db.exec(rotation)).at(-1).rows[0]?.['?column?'], 'schood coach rotation: ok');
+    console.log(`PGlite (PostgreSQL 17): ${coachFiles.length} coach migration(s) apply twice after the core; RLS and grants, enrolment state and revisions, turns and clip references, evidence-bearing scores, retention, certificates, leased reminder claims, team seats, the erasure registry and account closure through auth.users passed; saved scripts and the anonymous cohort histogram passed; kept join dates and the team rotation limit passed.`);
   } finally {
     await db.close();
   }
@@ -80,6 +85,9 @@ try {
   psql(coach);
   assert.match(psql(integration), /schood coach: ok/);
   assert.match(psql(packsIntegration), /schood coach packs: ok/);
+  psql(sources);
+  psql(sources);
+  assert.match(psql(rotation), /schood coach rotation: ok/);
 
   // Thirty due reminders, eight cron runs at once: every reminder is claimed exactly once.
   const users = Array.from({ length: 30 }, (_, i) => `00000000-0000-4000-8000-${String(1000 + i).padStart(12, '0')}`);
@@ -100,7 +108,7 @@ try {
   assert.ok(joins.length === 12);
   assert.equal(psql(`select count(*) from public.coach_team_members where team_id = '${team}' and status = 'active';`).trim(), '5', 'exactly five seats taken');
 
-  console.log(`Postgres 16 (Docker): ${coachFiles.length} coach migration(s) apply twice after the core; integration passed; 8 racing cron runs claimed 30 reminders exactly once; 12 people racing for 3 seats left exactly 5 members.`);
+  console.log(`Postgres 16 (Docker): ${coachFiles.length} coach migration(s) apply twice after the core; integration and team rotation passed; 8 racing cron runs claimed 30 reminders exactly once; 12 people racing for 3 seats left exactly 5 members.`);
 } finally {
   spawnSync('docker', ['rm', '--force', container], { encoding: 'utf8', timeout: 60000 });
 }

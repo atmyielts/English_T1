@@ -46,6 +46,7 @@ import {
   type ReferralMeResponse,
   type ReferralShareLink,
 } from '../lib/platformClient';
+import { withoutSchoodAiPlans } from '../lib/schoodAi';
 import { SiteHeader, type SiteHeaderAction, type SiteHeaderNavItem } from '../components/layout/SiteHeader';
 
 type Tab = 'overview' | 'buy' | 'tickets' | 'results' | 'seats' | 'referrals' | 'credits' | 'payments';
@@ -276,14 +277,15 @@ export const PartnerOfficePage: React.FC = () => {
       setCatalog(catalogRes.experiences ?? []);
       setTickets(ticketsRes.tickets ?? []);
       setResults(resultsRes.results ?? []);
-      setPlans(plansRes.plans ?? []);
+      const seatPlans = withoutSchoodAiPlans(plansRes.plans);
+      setPlans(seatPlans);
       setSeats(seatsRes.seats ?? []);
       setPayments(paymentsRes.payments ?? []);
       setCredit(creditsRes.credit);
       setCreditLedger(creditsRes.ledger ?? []);
       setReferrals(referralsRes);
       if (!experienceId && catalogRes.experiences?.[0]) setExperienceId(catalogRes.experiences[0].id);
-      if (!seatPlanId && plansRes.plans?.[0]) setSeatPlanId(plansRes.plans[0].id);
+      if (!seatPlanId && seatPlans[0]) setSeatPlanId(seatPlans[0].id);
     } catch (err) {
       setError(parseError(err));
     } finally {

@@ -1,4 +1,4 @@
-import { ACADEMY, centreFixture, createCentre, equal, ID, invite, ok } from './testing.ts';
+import { ACADEMY, centreFixture, createCentre, equal, ID, invite, ok, PRODUCT, USERS } from './testing.ts';
 
 // C1 centre workspace and C7 seats, invites, budgets, admin, audit and usage.
 
@@ -20,6 +20,86 @@ Deno.test('creating a centre: Academy owners link their tenant; Schood admins cr
   equal((await f.json('GET', 'centre/overview', { token: 'tok-outsider', workspace: ws })).status, 404, 'outsiders see nothing');
   equal((await f.json('GET', 'centre/overview')).body.code, 'centre_required', 'the personal workspace is not a centre');
   ok(f.memory.audit.some((event) => event.event === 'centre.created' && event.workspaceId === ws), 'audited');
+});
+
+Deno.test('one Centre plan serves one centre: a further academy is refused, and an older second centre has no plan', async () => {
+  const f = await centreFixture();
+  const second = 'a0000000-0000-4000-8000-0000000000a2', real = f.academy.handle;
+  // The owner runs a second academy too.
+  f.academy.handle = (name, token, init) => {
+    const reply = real(name, token, init), data = reply.data as { academies?: { id: string; name: string }[] } | null;
+    if (data?.academies) data.academies.push({ ...data.academies[0], id: second, name: 'Chilonzor branch' });
+    return reply;
+  };
+  const ws = await createCentre(f);
+  const refused = await f.json('POST', 'centre/create', { token: 'tok-owner', body: { academy_id: second } });
+  equal([refused.status, refused.body.code], [409, 'centre_plan_in_use']);
+  equal([f.memory.workspaces.size, (await f.json('POST', 'centre/create', { token: 'tok-owner', body: { academy_id: ACADEMY } })).body.created], [1, false], 'nothing was made, and the first centre still answers');
+  equal((await f.json('POST', 'centre/create', { token: 'tok-schood-admin', body: { name: 'Branch', owner_user_id: ID.owner } })).body.code, 'centre_plan_in_use', 'support cannot make one without a plan by mistake');
+
+  // One linked before this rule: no plan, no pool of credits of its own.
+  const branch = (await f.store.createCentre({ name: 'Branch', ownerId: ID.owner, academyTenantId: second, contractPlan: null, contractUntil: null, via: 'academy', createdBy: ID.owner, publicKey: 'k'.repeat(24) })).workspaceId;
+  const plan = async (workspace: string) => { const me = (await f.json('GET', 'core/me', { token: 'tok-owner', workspace })).body; return [me.plan.plans, me.credits.plan]; };
+  equal([await plan(ws), await plan(branch)], [[['centre_pro'], 40000], [[], 0]]);
+  equal((await f.store.workspaceIdByTenant(second)), branch);
+  equal((await f.json('POST', 'centre/create', { token: 'tok-owner', body: { academy_id: second } })).status, 200, 'what is linked stays linked');
+
+  // A contract is per centre.
+  const contract = await f.json('POST', 'centre/create', { token: 'tok-schood-admin', body: { name: 'Contract branch', owner_user_id: ID.owner, contract_until: '2027-10-01T00:00:00Z' } });
+  equal([contract.status, (await plan(contract.body.workspace.id))[0], (await plan(ws))[0]], [200, ['enterprise'], ['centre_pro']]);
+  equal(contract.body.access, { starts: 'now', until: '2027-10-01T00:00:00.000Z', note: null });
+
+  // Support suspends the first centre: the plan moves to the next one.
+  await f.memory.repository.updateWorkspace(ws, { status: 'suspended' });
+  f.advance(61_000);
+  equal((await plan(branch))[0], ['centre_pro']);
+});
+
+Deno.test('a Centre plan bought for a second centre reaches it while the first has an Enterprise contract', async () => {
+  const f = await centreFixture();
+  const until = new Date(f.now().getTime() + 60 * 86_400_000).toISOString();
+  const create = (body: Record<string, unknown>, token = 'tok-schood-admin') => f.json('POST', 'centre/create', { token, body });
+  const first = (await create({ name: 'Contract centre', owner_user_id: ID.owner, contract_until: until })).body.workspace.id;
+  // The owner holds Centre Pro too, and links their Academy for it.
+  const second = await create({ academy_id: ACADEMY }, 'tok-owner');
+  equal([second.status, second.body.created], [200, true], 'the contract does not use up the plan');
+  const plan = async (workspace: string) => (await f.json('GET', 'core/me', { token: 'tok-owner', workspace })).body.plan.plans;
+  const ws = second.body.workspace.id;
+  equal([await plan(first), await plan(ws)], [['enterprise'], ['centre_pro']]);
+  equal((await create({ name: 'Third', owner_user_id: ID.owner })).body.code, 'centre_plan_in_use', 'the plan now has its centre');
+  // The contract has ended: the earliest active centre is the first one again.
+  f.advance(61 * 86_400_000);
+  equal([await plan(first), await plan(ws)], [['centre_pro'], []]);
+});
+
+Deno.test('a contract made before launch: the reply says access starts at launch, and so it does', async () => {
+  let launched = false;
+  const f = await centreFixture({ launched: () => launched });
+  const made = (await f.json('POST', 'centre/create', { token: 'tok-schood-admin', body: { name: 'University', owner_user_id: ID.t2, contract_until: '2027-10-01T00:00:00Z' } })).body;
+  equal([made.access.starts, made.access.until], ['at_launch', '2027-10-01T00:00:00.000Z']);
+  equal(made.access.note, 'Schood AI has not launched yet. This gives access from launch; until then only beta testers and Schood admins can use AI. The end date does not move: 2027-10-01.');
+  const plans = async () => (await f.json('GET', 'core/me', { token: 'tok-t2', workspace: made.workspace.id })).body.plan.plans;
+  equal(await plans(), [], 'the rule before launch stands');
+  launched = true;
+  f.advance(61_000);
+  equal(await plans(), ['enterprise']);
+});
+
+Deno.test('a centre\'s plan, its end and its sources are for its managers', async () => {
+  const f = await centreFixture();
+  const ws = await createCentre(f);
+  await invite(f, ws, 'admin', ['tok-office'], 1);
+  await invite(f, ws, 'teacher', ['tok-t1']);
+  await invite(f, ws, 'student', ['tok-s1']);
+  await invite(f, ws, 'parent', ['tok-parent']);
+  const end = '2027-01-18T00:00:00.000Z';
+  USERS['tok-owner'].productEnds = { [PRODUCT.centre_pro]: end };
+  f.advance(61_000);
+  try { for (const route of ['core/me', 'core/credits', 'pricing/me']) {
+    const terms = async (token: string) => { const { body } = await f.json('GET', route, { token, workspace: ws }); return [body.credit_sources.map((row: { key: string }) => row.key), body.plan_ends_at]; };
+    equal([await terms('tok-owner'), await terms('tok-office')], Array.from({ length: 2 }, () => [['plan:centre_pro'], end]), `${route}: managers`);
+    for (const token of ['tok-t1', 'tok-s1', 'tok-parent']) equal(await terms(token), [[], null], `${route}: ${token}`);
+  } } finally { delete USERS['tok-owner'].productEnds; }
 });
 
 Deno.test('invites: roles, expiry, revocation, uses and seats; members and budgets', async () => {
