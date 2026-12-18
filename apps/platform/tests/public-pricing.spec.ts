@@ -218,3 +218,229 @@ test('TOEFL Complete shows the real separate price and its members; its page has
   await expect(page.getByTestId('trial-box')).toHaveCount(0);
   expect(await noHorizontalOverflow(page)).toBe(true);
 });
+
+// --- Schood AI (ai.schood.online) products, metadata as in 20261030500000_schood_ai_pricing.sql ---
+const AI = { plus: '00000000-0000-4000-8000-000000000a01', gift: '00000000-0000-4000-8000-000000000a02', team: '00000000-0000-4000-8000-000000000a03' };
+const aiMeta = { service: 'schood-ai', app_url: 'https://ai.schood.online' };
+const aiProducts = [
+  product(AI.plus, 'Schood AI Plus', 'schood-ai-plus', { ...aiMeta, sale_kind: 'plan', bundle_product_ids: ['00000000-0000-4000-8000-000000000a11'] }),
+  product(AI.gift, 'Schood AI gift', 'schood-ai-gift', { ...aiMeta, sale_kind: 'gift', consumable: true, hidden: true }),
+  product(AI.team, 'Schood Coach Team', 'schood-coach-team', { ...aiMeta, sale_kind: 'coach_team', hidden: true }),
+];
+const aiPlus = plan(AI.plus, 'Schood AI Plus', 49000, 30, { service: 'schood-ai', slug: 'schood-ai-plus-30', display_order: 1, ai: { plan: 'plus' } });
+const aiPlusYear = plan(AI.plus, 'Schood AI Plus Annual', 399000, 365, { service: 'schood-ai', slug: 'schood-ai-plus-365', display_order: 2, recommended: true, ai: { plan: 'plus' } });
+const aiGift = { ...plan(AI.gift, 'Gift: Schood AI Plus, 30 days', 49000, 30, { service: 'schood-ai', slug: 'schood-ai-gift-plus-30', ai: { gift_plan: 'plus', gift_days: 30 } }), duration_days: null };
+const PAYMENT_ID = '0b3c9d5e-8a51-4c7e-9a53-0f3a5e0b7d11';
+const GIFT_DONE = 'https://ai.schood.online/pricing/done?plan=schood-ai-gift-plus-30';
+
+const mockShop = async (page: Page, held: { id: string; ends_at: string | null }[] = [], { signedIn = true, locale = 'en' } = {}) => {
+  await mockCatalog(page, { signedIn });
+  const all = [...plans, aiPlus, aiPlusYear, aiGift];
+  await page.route('**/rest/v1/products*', (route) => route.fulfill({ json: [...products, ...aiProducts] }));
+  await page.route('**/rest/v1/plans*', (route) => route.fulfill({ json: all }));
+  await page.route('**/rest/v1/user_profiles*', (route) => route.fulfill({ json: { user_id: session.user.id, first_name: 'Test', last_name: 'Buyer', phone: '+12025550143', preferred_locale: locale } }));
+  await page.route(/\/functions\/v1\/me(?:\?|$)/, (route) => route.fulfill({ json: {
+    user: { id: session.user.id, email: session.user.email, role: 'user' }, memberships: [],
+    entitlements: held.map((item) => ({ id: `e-${item.id}`, resource_type: 'product', resource_id: item.id, starts_at: null, ends_at: item.ends_at, value: null })),
+  } }));
+  await page.route('**/functions/v1/billing/plans*', (route) => {
+    const id = new URL(route.request().url()).searchParams.get('product_id');
+    return route.fulfill({ json: { plans: all.filter((row) => row.product_id === id) } });
+  });
+  await page.route('**/functions/v1/click/readiness*', (route) => route.fulfill({ json: { configured: true, service_id: '1', service_id_matches_production: true, hosted_payment_ready: true, card_payment_ready: false, missing_configuration: [] } }));
+  const bodies: string[] = [];
+  await page.route('**/functions/v1/click/create-transaction*', (route) => {
+    bodies.push(route.request().postData() ?? '');
+    return route.fulfill({ json: { payment_url: 'https://my.click.uz/services/pay?service_id=1', card_widget: null, transaction_id: PAYMENT_ID, status: 'pending', amount: 49000, currency: 'UZS', original_amount: 49000, discount_amount: 0, coupon_code: null, plan_id: null, product_id: null } });
+  });
+  await page.route('**/functions/v1/click/status*', (route) => route.fulfill({ json: { status: 'paid' } }));
+  return bodies;
+};
+const createPayment = (page: Page) => page.getByRole('button', { name: 'Create payment link and continue' }).click();
+const aiCheckout = `/checkout?${new URLSearchParams({ plan_id: aiGift.id, product_id: AI.gift, returnTo: GIFT_DONE })}`;
+
+for (const returnTo of ['/account', 'https://ielts.schood.online/']) {
+  test(`an ordinary plan's checkout request is byte for byte what it was (returns to ${returnTo})`, async ({ page }) => {
+    const bodies = await mockShop(page);
+    const ordinary = plans.find((row) => row.product_id === P.ieltsComplete)!;
+    await page.goto(`/checkout?${new URLSearchParams({ plan_id: ordinary.id, product: 'ielts-complete', returnTo })}`);
+    await createPayment(page);
+    await expect(page.getByText(PAYMENT_ID)).toBeVisible();
+    const key = JSON.parse(bodies[0]).idempotency_key as string;
+    expect(key).toMatch(/^[0-9a-f-]{36}$/);
+    expect(bodies).toEqual([
+      `{"plan_id":"${ordinary.id}","description":"Plan: IELTS Complete","metadata":{"source":"checkout_page","referral_context":null},"coupon_code":null,"apply_credit":true,"referral_code":null,"idempotency_key":"${key}"}`,
+    ]);
+  });
+}
+
+test('a Schood AI buyer is sent back to ai.schood.online, from Click and from this page', async ({ page }) => {
+  const bodies = await mockShop(page, [{ id: AI.gift, ends_at: null }]);
+  await page.route('https://ai.schood.online/**', (route) => route.fulfill({ contentType: 'text/html', body: '<h1>Schood AI done</h1>' }));
+  await page.goto(aiCheckout);
+  await createPayment(page);
+  await expect(page.getByText(PAYMENT_ID)).toBeVisible();
+  expect(JSON.parse(bodies[0]).redirect_url).toBe(GIFT_DONE);
+  await page.getByRole('button', { name: 'Check status' }).click();
+  await expect(page.getByRole('heading', { name: 'Schood AI done' })).toBeVisible();
+  const done = new URL(page.url());
+  expect(done.origin + done.pathname).toBe('https://ai.schood.online/pricing/done');
+  expect(Object.fromEntries(done.searchParams)).toEqual({ plan: 'schood-ai-gift-plus-30', payment: PAYMENT_ID, kind: 'plan', provider: 'click' });
+});
+
+// The return page reads the plan from the link: a link left by another choice would show a paid plan as not received.
+for (const [label, query] of [
+  ['with the link of a gift left from before', { plan_id: aiPlus.id, product: 'schood-ai-plus', returnTo: GIFT_DONE }],
+  ['from this site, with no link to Schood AI', { plan_id: aiPlus.id, product_id: AI.plus, returnTo: '/' }],
+] as [string, Record<string, string>][]) {
+  test(`a Schood AI buyer returns to the plan they bought (${label})`, async ({ page }) => {
+    const bodies = await mockShop(page, [{ id: AI.plus, ends_at: null }]);
+    await page.route('https://ai.schood.online/**', (route) => route.fulfill({ contentType: 'text/html', body: '<h1>Schood AI done</h1>' }));
+    await page.goto(`/checkout?${new URLSearchParams(query)}`);
+    await createPayment(page);
+    await expect(page.getByText(PAYMENT_ID)).toBeVisible();
+    expect(JSON.parse(bodies[0]).redirect_url).toBe('https://ai.schood.online/pricing/done?plan=schood-ai-plus-30');
+    await page.getByRole('button', { name: 'Check status' }).click();
+    await expect(page.getByRole('heading', { name: 'Schood AI done' })).toBeVisible();
+    expect(Object.fromEntries(new URL(page.url()).searchParams)).toEqual({ plan: 'schood-ai-plus-30', payment: PAYMENT_ID, kind: 'plan', provider: 'click' });
+  });
+}
+
+test('Schood AI Plus chosen on this pricing page returns to its own return page', async ({ page }) => {
+  const bodies = await mockShop(page);
+  await page.goto('/pricing?product=schood-ai-plus');
+  await page.getByTestId('plan-card').first().getByRole('button').click();
+  await expect(page).toHaveURL(/\/checkout\?/);
+  await createPayment(page);
+  await expect(page.getByText(PAYMENT_ID)).toBeVisible();
+  expect(JSON.parse(bodies[0]).redirect_url).toBe('https://ai.schood.online/pricing/done?plan=schood-ai-plus-30');
+});
+
+test('Back at checkout opens the Schood AI plans for a Schood AI plan, and this pricing page for any other', async ({ page }) => {
+  await mockShop(page);
+  await page.route('https://ai.schood.online/**', (route) => route.fulfill({ contentType: 'text/html', body: '<h1>Schood AI plans</h1>' }));
+  const gone = '00000000-0000-4000-9000-999999999999';
+  for (const address of [aiCheckout, `/checkout?${new URLSearchParams({ plan_id: gone, product_id: AI.gift, returnTo: GIFT_DONE })}`]) {
+    await page.goto(address);
+    await page.getByRole('button', { name: 'Back', exact: true }).click();
+    await expect(page.getByRole('heading', { name: 'Schood AI plans' })).toBeVisible();
+    expect(page.url()).toBe('https://ai.schood.online/pricing');
+  }
+  const ordinary = plans.find((row) => row.product_id === P.ieltsComplete)!;
+  await page.goto(`/checkout?${new URLSearchParams({ plan_id: ordinary.id, product: 'ielts-complete', returnTo: '/account' })}`);
+  await page.getByRole('button', { name: 'Back', exact: true }).click();
+  await expect(page).toHaveURL(/\/pricing\?product=ielts-complete&returnTo=%2Faccount$/);
+});
+
+test('checkout does not offer to extend a gift, and still says so for a timed plan', async ({ page }) => {
+  await mockShop(page, [{ id: AI.gift, ends_at: null }, { id: P.ieltsComplete, ends_at: null }]);
+  await page.goto(aiCheckout);
+  await expect(page.getByText('Gift: Schood AI Plus, 30 days')).toBeVisible();
+  await expect(page.getByText('You already have access.')).toHaveCount(0);
+  const ordinary = plans.find((row) => row.product_id === P.ieltsComplete)!;
+  await page.goto(`/checkout?${new URLSearchParams({ plan_id: ordinary.id, product: 'ielts-complete' })}`);
+  await expect(page.getByText('You can still purchase again to extend access.')).toBeVisible();
+});
+
+test('signing in again at checkout keeps the Schood AI product', async ({ page }) => {
+  await mockShop(page);
+  await page.goto(aiCheckout);
+  await expect(page.getByRole('button', { name: 'Create payment link and continue' })).toBeEnabled();
+  await page.context().clearCookies();
+  await createPayment(page);
+  await expect(page).toHaveURL(/\/auth\?/);
+  const checkout = new URL(new URL(page.url()).searchParams.get('returnTo') ?? '', 'http://127.0.0.1');
+  expect(checkout.pathname).toBe('/checkout');
+  expect(Object.fromEntries(checkout.searchParams)).toEqual({ plan_id: aiGift.id, product_id: AI.gift, returnTo: GIFT_DONE });
+});
+
+for (const [locale, link, noExpiry] of [
+  ['en', 'Your purchases in Schood AI', 'Active (no expiry set)'],
+  ['ru', 'Ваши покупки в Schood AI', 'Активно (без срока)'],
+  ['uz', 'Schood AI’dagi xaridlaringiz', 'Faol (muddatsiz)'],
+]) {
+  test(`the account page links one-off Schood AI purchases instead of calling them permanent (${locale})`, async ({ page }) => {
+    await mockShop(page, [{ id: AI.gift, ends_at: null }, { id: AI.team, ends_at: '2027-01-01T00:00:00Z' }, { id: P.ieltsComplete, ends_at: null }], { locale });
+    await page.goto('/account');
+    const links = page.getByRole('link', { name: link });
+    await expect(links).toHaveCount(2);
+    await expect(links.first()).toHaveAttribute('href', 'https://ai.schood.online/pricing');
+    // The ordinary plan keeps its text; the gift and the team have none.
+    await expect(page.getByText(noExpiry)).toHaveCount(1);
+    await expect(page.getByText(/2027/)).toHaveCount(0);
+  });
+}
+
+for (const [locale, badge, trial, popular] of [
+  ['en', 'Lowest cost per month', 'Schood AI has no free trial.', 'Most popular'],
+  ['ru', 'Дешевле всего в месяц', 'У Schood AI нет бесплатного пробного периода.', 'Самый популярный'],
+  ['uz', 'Oyiga eng arzon', 'Schood AI’da bepul sinov muddati yo‘q.', 'Eng ommabop'],
+]) {
+  test(`Schood AI Plus is neither called popular nor promised a trial (${locale})`, async ({ page }) => {
+    await mockShop(page, [], { signedIn: false });
+    await page.addInitScript((value) => window.localStorage.setItem('schood.locale', value), locale);
+    await page.goto('/pricing?product=schood-ai-plus');
+    await expect(page.getByTestId('plan-card')).toHaveCount(2);
+    await expect(page.getByText(badge, { exact: true })).toHaveCount(1);
+    await expect(page.getByText(trial, { exact: true })).toBeVisible();
+    await expect(page.getByText(popular, { exact: true })).toHaveCount(0);
+    await expect(page.getByText(/Complete/)).toHaveCount(0);
+    await expect(page.getByTestId('trial-box')).toHaveCount(0);
+    // Every other recommended plan keeps its badge, here and on /plans.
+    await page.goto('/plans');
+    await expect(page.getByText(badge, { exact: true })).toHaveCount(1);
+  });
+}
+
+// --- Plans for seats and vouchers: a Schood AI plan is refused there, so it is never offered ---
+const seatFixtures = () => {
+  const ordinary = { ...plans.find((row) => row.product_id === P.ieltsComplete)!, products: { name: 'IELTS Complete', metadata: { slug: 'ielts-complete' } } };
+  const ai = [aiGift, aiPlus].map((row) => ({ ...row, products: { name: 'Schood AI', metadata: aiMeta } }));
+  // The refused plans come first, so a wrong default would pick one.
+  return [...ai, ordinary];
+};
+const mockOffice = async (page: Page, send: (row: ReturnType<typeof seatFixtures>[number]) => unknown) => {
+  await mockShop(page);
+  await page.route(/\/functions\/v1\/(?:partner|teacher)-office/, (route) => {
+    const action = new URL(route.request().url()).searchParams.get('action') ?? new URL(route.request().url()).pathname.split('/').pop();
+    if (action === 'plans') return route.fulfill({ json: { plans: seatFixtures().map(send) } });
+    if (action === 'center') {
+      const access = Object.fromEntries(['can_manage', 'can_operate', 'can_invite_students', 'can_manage_finance', 'can_manage_inventory', 'can_manage_staff', 'can_manage_academies', 'can_manage_branding', 'can_view_results', 'can_manage_reviews'].map((key) => [key, true]));
+      return route.fulfill({ json: { center: { tenant_id: 'centre', display_name: 'Test Centre', slug: 'test-centre', status: 'active', package_tier: 'starter', commercial_model: 'prepaid', powered_by_schood: true }, tenant: { id: 'centre', name: 'Test Centre', slug: 'test-centre' }, access: { role: 'owner', ...access } } });
+    }
+    if (action === 'credits') return route.fulfill({ json: { credit: { currency: 'UZS', available_amount: 0 }, ledger: [] } });
+    return route.fulfill({ json: {} });
+  });
+};
+// The label's own text goes on into the options.
+const seatPlan = (page: Page) => page.locator('label', { hasText: /^\s*Plan/ }).locator('select');
+const seatPlanNames = (page: Page) => seatPlan(page).locator('option').allTextContents();
+
+test('the centre office offers no Schood AI plan for seats or vouchers', async ({ page }) => {
+  await mockOffice(page, (row) => row);
+  await page.goto('/center-office?tab=buy');
+  await page.getByRole('button', { name: 'Buy', exact: true }).first().click();
+  await expect(seatPlan(page)).toBeVisible();
+  expect(await seatPlanNames(page)).toEqual(['IELTS Complete - IELTS Complete']);
+  await page.locator('label', { hasText: /^Access type/ }).locator('select').selectOption('subscription');
+  await expect(seatPlan(page)).toHaveCount(2);
+  expect(await seatPlanNames(page)).toEqual(['IELTS Complete - IELTS Complete', 'IELTS Complete - IELTS Complete']);
+});
+
+test('the partner office offers no Schood AI plan for seats', async ({ page }) => {
+  await mockOffice(page, (row) => row);
+  await page.goto('/partner');
+  await page.getByRole('main').getByRole('button', { name: 'Buy', exact: true }).click();
+  await expect(seatPlan(page)).not.toHaveValue('');
+  expect(await seatPlanNames(page)).toEqual([expect.stringContaining('IELTS Complete - IELTS Complete')]);
+});
+
+test('the teacher office offers no Schood AI plan for seats', async ({ page }) => {
+  // teacher-office sends the product's name and nothing else about it.
+  await mockOffice(page, (row) => ({ ...row, products: { name: row.products.name } }));
+  // /teacher now opens the Academy, so the page is put in the partner office's place.
+  await page.route('**/src/pages/PartnerOfficePage.tsx*', (route) => route.fulfill({ contentType: 'text/javascript', body: "export { TeacherOfficePage as PartnerOfficePage } from '/src/pages/TeacherOfficePage.tsx';" }));
+  await page.goto('/partner');
+  await expect(seatPlan(page)).not.toHaveValue('');
+  expect(await seatPlanNames(page)).toEqual(['IELTS Complete • IELTS Complete']);
+});

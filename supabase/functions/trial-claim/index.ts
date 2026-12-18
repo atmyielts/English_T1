@@ -184,7 +184,7 @@ serve(async (req) => {
     const sb = createClient(supabaseUrl, serviceRoleKey, { auth: { persistSession: false } });
 
     const url = new URL(req.url);
-    const productId = String(url.searchParams.get("product_id") ?? "").trim();
+    const productId = String(url.searchParams.get("product_id") ?? "").trim().toLowerCase();
 
     if (req.method === "GET") {
       if (!productId) return json(400, { error: "product_id is required" });
@@ -204,7 +204,7 @@ serve(async (req) => {
       if (!product) return json(404, { error: "Product not found" });
 
       // Bundles are a purchase-only discount; trials stay on the individual products.
-      // Hidden products are not on offer at all, whatever a per-product override says.
+      // Hidden products and Schood AI are not on offer at all, whatever a per-product override says.
       const effective = withoutHiddenProductTrial(withoutBundleTrial(resolveEffectiveTrialConfig(settings, productId), productId), product);
 
       const { data: claim, error: claimErr } = await sb

@@ -20,6 +20,7 @@ import {
   storeReferral,
 } from '../lib/referralContext';
 import { isExternalUrl, sanitizeReturnTo } from '../lib/returnTo';
+import { isSchoodAi, isSchoodAiOneOff, SCHOOD_AI_PURCHASES_URL, schoodAiRedirectUrl, withPaymentReference } from '../lib/schoodAi';
 import { useI18n } from '../i18n';
 import { LanguageSwitcher } from '../components/layout/LanguageSwitcher';
 
@@ -248,6 +249,18 @@ export const CheckoutPage: React.FC = () => {
     navigate(target, { replace: true });
   };
 
+  // Schood AI only: Click sends the buyer back there, to the return page of the plan bought here.
+  const redirectUrl = schoodAiRedirectUrl(selectedPlan);
+  const finish = (paidTransactionId: string) =>
+    continueTo(redirectUrl ? withPaymentReference(redirectUrl, paidTransactionId) : returnTo);
+
+  const signInAgain = () => {
+    const qs = new URLSearchParams({ plan_id: planId ?? '', returnTo });
+    if (productParam) qs.set('product', productParam);
+    if (productIdParam) qs.set('product_id', productIdParam);
+    navigate(`/auth?returnTo=${encodeURIComponent(`/checkout?${qs.toString()}`)}`, { replace: true });
+  };
+
   const createCheckout = async () => {
     if (!planId) return;
 
@@ -258,9 +271,7 @@ export const CheckoutPage: React.FC = () => {
     try {
       const { data } = await supabase.auth.getSession();
       if (!data.session) {
-        const qs = new URLSearchParams({ plan_id: planId, returnTo });
-        if (productParam) qs.set('product', productParam);
-        navigate(`/auth?returnTo=${encodeURIComponent(`/checkout?${qs.toString()}`)}`, { replace: true });
+        signInAgain();
         return;
       }
 
@@ -274,6 +285,7 @@ export const CheckoutPage: React.FC = () => {
         apply_credit: applyCredit,
         referral_code: referralCode.trim() || null,
         idempotency_key: checkoutAttemptKey.current,
+        ...(redirectUrl ? { redirect_url: redirectUrl } : {}),
       });
 
       setTransactionId(res.transaction_id);
@@ -296,7 +308,7 @@ export const CheckoutPage: React.FC = () => {
         setStatus(res.status ?? 'paid');
         const ok = await loadEntitlement(data.session.access_token, resolvedProductId ?? null, true);
         if (ok) {
-          continueTo(returnTo);
+          finish(res.transaction_id);
         }
         return;
       }
@@ -323,9 +335,7 @@ export const CheckoutPage: React.FC = () => {
     try {
       const { data } = await supabase.auth.getSession();
       if (!data.session) {
-        const qs = new URLSearchParams({ plan_id: planId ?? '', returnTo });
-        if (productParam) qs.set('product', productParam);
-        navigate(`/auth?returnTo=${encodeURIComponent(`/checkout?${qs.toString()}`)}`, { replace: true });
+        signInAgain();
         return;
       }
 
@@ -335,7 +345,7 @@ export const CheckoutPage: React.FC = () => {
       if (isSuccessStatus(res.status)) {
         const ok = await loadEntitlement(data.session.access_token, resolvedProductId ?? null, true);
         if (ok) {
-          continueTo(returnTo);
+          finish(transactionId);
         }
       }
     } catch (err) {
@@ -397,7 +407,7 @@ export const CheckoutPage: React.FC = () => {
         if (isSuccessStatus(res.status)) {
           const ok = await loadEntitlement(data.session.access_token, resolvedProductId ?? null, true);
           if (ok) {
-            continueTo(returnTo);
+            finish(transactionId);
           }
         }
       } catch {
@@ -433,6 +443,12 @@ export const CheckoutPage: React.FC = () => {
   const backQuery = new URLSearchParams();
   if (productParam) backQuery.set('product', productParam);
   backQuery.set('returnTo', returnTo);
+  // Schood AI plans are chosen on their own page. The list here has only one of them, and would keep this returnTo.
+  const goBack = () => {
+    // A plan that is no longer sold is not in the list, but the link still says where the buyer came from.
+    if (isSchoodAi(selectedPlan) || (!selectedPlan && returnTo.startsWith(SCHOOD_AI_PURCHASES_URL))) window.location.replace(SCHOOD_AI_PURCHASES_URL);
+    else navigate(`/pricing?${backQuery.toString()}`, { replace: true });
+  };
 
   return (
     <div className="min-h-screen bg-gray-50 flex items-center justify-center p-6">
@@ -446,7 +462,7 @@ export const CheckoutPage: React.FC = () => {
 
           <div className="flex flex-col sm:flex-row gap-2 w-full sm:w-auto sm:justify-end">
             <button
-              onClick={() => navigate(`/pricing?${backQuery.toString()}`, { replace: true })}
+              onClick={goBack}
               className="w-full sm:w-auto px-3 py-2 text-sm font-medium rounded-xl border border-gray-200 hover:bg-gray-50"
             >
               {t('common.back')}
@@ -538,7 +554,7 @@ export const CheckoutPage: React.FC = () => {
           </div>
         )}
 
-        {entitled === true ? (
+        {entitled === true && !isSchoodAiOneOff(selectedPlan) ? (
           <div className="mb-6 bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-emerald-900">
             <div className="font-semibold">{t('checkout.accessActiveTitle')}</div>
             <div className="text-sm opacity-80 mt-1">{t('checkout.accessActiveHint')}</div>

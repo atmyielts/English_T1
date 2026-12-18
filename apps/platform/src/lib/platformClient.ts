@@ -2814,7 +2814,8 @@ export type TeacherOfficePlan = {
   currency: string;
   duration_days: number | null;
   metadata?: Json | null;
-  products?: { name: string | null; slug: string | null } | null;
+  /** teacher-office sends the name only, partner-office the metadata too. */
+  products?: { name: string | null; slug?: string | null; metadata?: Json | null } | null;
 };
 
 export type TeacherOfficeSeat = {

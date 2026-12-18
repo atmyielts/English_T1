@@ -173,7 +173,7 @@ Deno.test('caps, switches and empty balances are typed JSON before anything stre
   equal((await keyless.json('POST', 'core/chat', { body: chat({ message: 'Hi' }) })).body.reason, 'no_key');
   const empty = fixture();
   const ws = await personal(empty, 'tok-plus');
-  empty.memory.accounts.get(ws)!.plan = 0;
+  for (const row of empty.memory.accounts.get(ws)!.sources.values()) row.balance = 0;
   const poor = await empty.json('POST', 'core/chat', { body: chat({ message: 'Hi' }) });
   equal([poor.status, poor.body.code, poor.body.available, poor.body.cost], [402, 'insufficient_credits', 0, 1]);
 });

@@ -29,6 +29,7 @@ import {
 } from "../_shared/academy-teacher-flow.ts";
 import * as academyAccessPolicy from "./access.ts";
 import {validateAcademyMutationBranches} from "./mutation-branches.ts";
+import {refuseServiceProduct,refuseServiceProductOffer} from "./service-products.ts";
 import {resolveAcademyContactSaveTarget,academyContactSavePayload,ContactSaveTargetError} from "./contact-save.ts";
 import {readAcademyScopedDirectory,ScopedDirectoryError} from "./scoped-directory.ts";
 import {runAcademyStaffCommand,readAcademyStaffDirectory,staffAccessActions,StaffAccessError} from "./staff-access.ts";
@@ -10176,6 +10177,8 @@ const handleAcademyRequestCore = async (req: Request, setBoundaryCheck: (check: 
           const validClassroomIds = await loadValidAcademyClassroomIds(sb, academyId, [resourceId]);
           if (!validClassroomIds.has(resourceId)) return json(404, { error: "Classroom not found" });
         }
+        const serviceRefusal = await refuseServiceProduct(makeOfficeClient({}), userId, resourceType, resourceId);
+        if (serviceRefusal) return json(serviceRefusal.status, { error: serviceRefusal.error, error_code: serviceRefusal.error_code });
 
         const payload = {
           academy_id: academyId,
@@ -10225,7 +10228,7 @@ const handleAcademyRequestCore = async (req: Request, setBoundaryCheck: (check: 
 
         const { data: paymentRow, error: paymentLoadErr } = await sb
           .from("academy_payments")
-          .select("id, academy_id, contact_id, provider, status")
+          .select("id, academy_id, contact_id, offer_id, provider, status")
           .eq("id", paymentId)
           .eq("academy_id", academyId)
           .maybeSingle();
@@ -10235,6 +10238,8 @@ const handleAcademyRequestCore = async (req: Request, setBoundaryCheck: (check: 
           return json(400, { error: "Click payments settle through Click checkout and webhook confirmation." });
         }
         await ensureContactInAccessScope(sb, academyId, access, paymentRow.contact_id);
+        const serviceRefusal = await refuseServiceProductOffer(makeOfficeClient({}), userId, academyId, paymentRow.offer_id ? String(paymentRow.offer_id) : null);
+        if (serviceRefusal) return json(serviceRefusal.status, { error: serviceRefusal.error, error_code: serviceRefusal.error_code });
 
         const { data: applyResult, error: applyErr } = await sb.rpc("apply_academy_payment", {
           p_payment_id: paymentId,
@@ -10293,6 +10298,8 @@ const handleAcademyRequestCore = async (req: Request, setBoundaryCheck: (check: 
 
         if (!contactRow?.id) return json(404, { error: "Contact not found" });
         await ensureContactInAccessScope(sb, academyId, access, contactId);
+        const serviceRefusal = await refuseServiceProduct(makeOfficeClient({}), userId, resourceType, resourceId);
+        if (serviceRefusal) return json(serviceRefusal.status, { error: serviceRefusal.error, error_code: serviceRefusal.error_code });
 
         const durationDays = positiveIntOrNull(body?.duration_days);
         const startsAt = new Date();

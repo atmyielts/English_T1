@@ -4,6 +4,8 @@ import { quoteCredits, type AccessDecision } from '../../../../packages/ai-core/
 import { ApiError } from './api.ts';
 import { useI18n, useT } from './i18n/index.ts';
 import { Link, useLocation } from './router.tsx';
+import { creditTermLines, sourceNameKey, type CreditTermsView } from './terms.ts';
+import type { Me } from './types.ts';
 import { Button, Card } from './ui.tsx';
 import { useWorkspace } from './workspace.tsx';
 
@@ -56,11 +58,13 @@ const planName = (t: (key: string) => string, plan: string) => t(`plans.${plan}.
 
 /** The paywall: what the feature needs, the plans and examples. Never a dead end. */
 export function Paywall({ plans }: { plans: string[] }) {
-  const t = useT();
-  return <StateBox tone="calm" icon={<Lock size={18}/>} title={t('state.plan.title')} lead={plans.length ? t('state.plan.lead', { plans: plans.map((plan) => planName(t, plan)).join(', ') }) : t('state.plan.soon')}>
-    {plans.length > 0 && <p className="m-0 text-sm text-gray-600">{t('state.plan.soon')}</p>}
+  const t = useT(), { me } = useWorkspace();
+  // Before the owner's launch switch nothing is on sale; after it, the plans can be bought.
+  const open = me?.plan.launched === true;
+  return <StateBox tone="calm" icon={<Lock size={18}/>} title={t('state.plan.title')} lead={plans.length ? t('state.plan.lead', { plans: plans.map((plan) => planName(t, plan)).join(', ') }) : open ? t('state.plan.buy') : t('state.plan.soon')}>
+    {plans.length > 0 && <p className="m-0 text-sm text-gray-600">{open ? t('state.plan.buy') : t('state.plan.soon')}</p>}
     <div className="flex flex-wrap gap-2">
-      <Link to="/plans" className="inline-flex min-h-11 items-center rounded-full bg-navy px-4 text-sm font-semibold text-white no-underline">{t('nav.plans')}</Link>
+      <Link to="/pricing" className="inline-flex min-h-11 items-center rounded-full bg-navy px-4 text-sm font-semibold text-white no-underline">{t('nav.plans')}</Link>
       <Link to="/examples" className="inline-flex min-h-11 items-center rounded-full border border-navy-line bg-white px-4 text-sm font-semibold text-gray-900 no-underline">{t('nav.examples')}</Link>
     </div>
   </StateBox>;
@@ -87,7 +91,7 @@ export function ApiErrorState({ error, onRetry }: { error: unknown; onRetry?: ()
     case 'ai_disabled': return <StateBox tone="calm" icon={<PowerOff size={18}/>} title={t('state.disabled.title')} lead={t('state.disabled.lead')}/>;
     case 'ai_unavailable': return <StateBox tone="calm" icon={<PowerOff size={18}/>} title={t('state.unavailable.title')} lead={t('state.unavailable.lead')}/>;
     case 'insufficient_credits': return <StateBox tone="calm" icon={<Coins size={18}/>} title={t('state.credits.title')} lead={t('state.credits.lead', { cost: Number(d.cost ?? 0), available: Number(d.available ?? 0) })}>
-      <Link to="/credits" className="text-sm font-semibold text-gray-900 underline underline-offset-2">{t('nav.credits')}</Link>
+      <CreditWays/>
     </StateBox>;
     case 'budget_exhausted': return <StateBox tone="calm" icon={<Coins size={18}/>} title={t('state.budget.title')} lead={t('state.budget.lead', { budget: Number(d.budget ?? 0) })}/>;
     case 'unauthorized': return <StateBox icon={<Lock size={18}/>} title={t('state.signIn.title')} lead={t('state.signIn.lead')}/>;
@@ -98,6 +102,25 @@ export function ApiErrorState({ error, onRetry }: { error: unknown; onRetry?: ()
       return <ErrorState lead={text === key ? t('state.error.lead') : text} onRetry={onRetry}/>;
     }
   }
+}
+
+/** Out of credits: when they renew, if they do, and where to get more. A pass that ends with its credits never says "wait". */
+function CreditWays() {
+  const t = useT(), { me } = useWorkspace();
+  return <>
+    <CreditTerms view={me} cycle={me?.credits.cycle_ends_at} workspace={me?.workspace}/>
+    <div className="flex flex-wrap gap-4 text-sm font-semibold">
+      <Link to="/credits" className="text-gray-900 underline underline-offset-2">{t('nav.credits')}</Link>
+      {me?.plan.launched === true && <Link to="/pricing#credits" className="text-gray-900 underline underline-offset-2">{t('nav.plans')}</Link>}
+    </div>
+  </>;
+}
+
+/** "Active until", "renew on" or "end on", from the plans and passes held (terms.ts). Pass the workspace wherever it can be a centre's. */
+export function CreditTerms({ view, cycle = null, workspace, className = 'text-sm text-gray-700' }: { view: CreditTermsView | null | undefined; cycle?: string | null; workspace?: Me['workspace'] | null; className?: string }) {
+  const t = useT(), { date } = useI18n();
+  return <>{creditTermLines(view, cycle, workspace).map((line, index) => <span key={index} className={`block ${className}`}>
+    {t(line.key, { date: date(line.date, { dateStyle: 'long' }), ...(line.source ? { name: t(sourceNameKey(line.source)) } : {}) })}</span>)}</>;
 }
 
 function ConsentState() {

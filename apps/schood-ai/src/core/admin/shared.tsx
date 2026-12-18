@@ -50,19 +50,25 @@ export const selectClass = 'min-h-11 w-full rounded-2xl border border-navy-line 
 /** Areas and features that can be switched off, from the price table. */
 const SWITCH_SUGGESTIONS = [...new Set(Object.keys(CREDIT_PRICES).flatMap((key) => [key.split('.')[0], key]))].sort();
 
-/** An editor for a switches object: listed keys with on/off, plus adding a key. Unlisted keys are on. */
-export function SwitchesEditor({ value, onChange, disabled }: { value: Record<string, boolean>; onChange(next: Record<string, boolean>): void; disabled?: boolean }) {
+/** An editor for a switches object: listed keys with on/off, plus adding a key. Unlisted keys are on. `fixed` keys are shown but cannot be changed here. */
+export function SwitchesEditor({ value, fixed = {}, onChange, disabled }: { value: Record<string, boolean>; fixed?: Record<string, boolean>; onChange(next: Record<string, boolean>): void; disabled?: boolean }) {
   const t = useT();
   const [key, setKey] = useState('');
   const add = (event: FormEvent) => {
     event.preventDefault();
     const clean = key.trim().toLowerCase();
-    if (!SWITCH_KEY_PATTERN.test(clean)) return;
+    if (!SWITCH_KEY_PATTERN.test(clean) || clean in fixed) return;
     onChange({ ...value, [clean]: false });
     setKey('');
   };
   const entries = Object.entries(value).sort(([a], [b]) => a.localeCompare(b));
   return <div>
+    {Object.keys(fixed).length > 0 && <ul className="m-0 mb-3 grid list-none gap-2 p-0 sm:grid-cols-2">{Object.entries(fixed).map(([name, on]) => <li key={name} className="flex flex-wrap items-center gap-x-2 rounded-2xl border border-navy-line/25 bg-cream px-3 py-2">
+      <Lock size={14} aria-hidden="true" className="shrink-0 text-gray-600"/>
+      <code className="min-w-0 flex-1 truncate text-sm">{name}</code>
+      <span className="text-xs font-semibold">{t(on ? 'admin.on' : 'admin.off')}</span>
+      <span className="w-full text-xs text-gray-600">{t('admin.service.fixed')}</span>
+    </li>)}</ul>}
     {entries.length > 0 && <ul className="m-0 mb-3 grid list-none gap-2 p-0 sm:grid-cols-2">{entries.map(([name, on]) => <li key={name} className="flex items-center gap-2 rounded-2xl border border-navy-line/25 bg-white px-3 py-2">
       <code className="min-w-0 flex-1 truncate text-sm">{name}</code>
       <label className="inline-flex items-center gap-2 text-xs font-semibold">
@@ -76,7 +82,7 @@ export function SwitchesEditor({ value, onChange, disabled }: { value: Record<st
         <TextInput list="schood-ai-switch-keys" value={key} onChange={(event) => setKey(event.target.value)} disabled={disabled} maxLength={63} placeholder="tutor or tutor.reply" className="mt-1"/>
       </label>
       <datalist id="schood-ai-switch-keys">{SWITCH_SUGGESTIONS.map((entry) => <option key={entry} value={entry}/>)}</datalist>
-      <Button type="submit" variant="secondary" disabled={disabled || !SWITCH_KEY_PATTERN.test(key.trim().toLowerCase())} icon={<Plus size={14} aria-hidden="true"/>}>{t('admin.add')}</Button>
+      <Button type="submit" variant="secondary" disabled={disabled || !SWITCH_KEY_PATTERN.test(key.trim().toLowerCase()) || key.trim().toLowerCase() in fixed} icon={<Plus size={14} aria-hidden="true"/>}>{t('admin.add')}</Button>
     </form>
   </div>;
 }

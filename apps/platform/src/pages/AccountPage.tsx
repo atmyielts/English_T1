@@ -149,6 +149,7 @@ const TelegramLinkCard: React.FC<{ acquisitionSessionId?: string | null }> = ({ 
 import { getMe, type MeResponse } from '../lib/platformClient';
 import { filterVisibleProducts, heldProducts, isArchivedProduct, isCompanySeat, productSlug } from '../lib/productVisibility';
 import { isExternalUrl, sanitizeReturnTo } from '../lib/returnTo';
+import { isSchoodAiOneOff, SCHOOD_AI_PURCHASES_URL } from '../lib/schoodAi';
 import { SiteHeader, type SiteHeaderAction, type SiteHeaderNavItem } from '../components/layout/SiteHeader';
 import { useI18n } from '../i18n';
 import { AccountDeletionError, deleteOwnAccount } from '../lib/accountDeletion';
@@ -482,7 +483,12 @@ export const AccountPage: React.FC = () => {
                           <div>
                             <div className="font-semibold text-gray-900">{product.name}</div>
                             <div className="text-sm text-gray-600 mt-1">
-                              {entitlement.ends_at
+                              {/* Credits, gifts, sittings and teams are kept in Schood AI: this row has no useful date. */}
+                              {isSchoodAiOneOff(product) ? (
+                                <a href={SCHOOD_AI_PURCHASES_URL} className="font-semibold text-emerald-700 underline hover:text-emerald-900">
+                                  {t('account.access.schoodAiPurchases')}
+                                </a>
+                              ) : entitlement.ends_at
                                 ? t('account.access.activeUntil', { date: fmt(entitlement.ends_at) || t('common.na') })
                                 : t('account.access.activeNoExpiry')}
                             </div>
