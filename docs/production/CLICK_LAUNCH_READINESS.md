@@ -9,6 +9,7 @@ This is the authoritative launch record for Schood's CLICK integration. A reacha
 - Checkout clients: `apps/platform/src/pages/CheckoutPage.tsx` and Academy billing surfaces in `apps/academy`.
 - Authenticated order/status API: `supabase/functions/click/index.ts` at `/functions/v1/click/create-transaction` and `/functions/v1/click/status`.
 - Public Shop API callback: `https://click.schood.online/click` -> reserved Oracle IPv4 `89.168.67.25` -> Caddy -> `https://bbjawctnqrufvnesdsel.supabase.co/functions/v1/click/webhook`.
+- Outgoing Merchant API calls (`payment/status` from `/click/status` and Admin > Payments refresh, and the dormant fiscalization `submit_items`) go through the static-IP proxy in `CLICK_EGRESS_PROXY_URL` when that optional secret is set, and directly when it is unset. See "Merchant API egress" below.
 - `/webhook` is an intentional route inside the `click` function. The function name remains `click`; the suffix is routed by `index.ts`.
 - Supabase gateway JWT verification is disabled only by the `[functions.click]` entry for this callback. The handler still authenticates every non-webhook route and validates CLICK service, signature, order, amount, Prepare linkage, and transaction linkage before mutations.
 
@@ -95,13 +96,22 @@ curl.exe -sS -D - https://click.schood.online/click
 
 The GET is expected to return the handler's `405` CLICK JSON, not Supabase's generic `Unauthorized` response.
 
+## Merchant API egress
+
+CLICK whitelists one IP for calls Schood makes to its Merchant API. Supabase Edge Functions have no fixed egress IP, so `supabase/functions/_shared/click-egress.ts` sends those calls through an HTTP(S) proxy on the static-IP server when `CLICK_EGRESS_PROXY_URL=http://user:password@proxy-host:port` is set (Deno `createHttpClient` proxy with basic auth; 15 s timeout).
+
+- Unset: plain `fetch`, exactly as before. Malformed: every call fails closed (no direct fallback). `/click/readiness` reports `merchant_api_egress` as `direct`, `proxy` or `invalid`, never the address.
+- A proxy failure is treated as "no answer from CLICK": the payment stays as it was (pending), nothing is marked paid or failed, and an hourly-deduplicated `merchant_api_egress_failed` alert goes to linked admins. Admin > Payments refresh returns 502 with `egress_error`.
+- The incoming Prepare/Complete callback does not use the proxy.
+- Check from a workstation before and after setting the secret: add the value to `.click-production.env`, then `npm run check:click-egress`. It prints the IP the proxy sends from and CLICK's answer to one read-only status call (payment id 1), never a secret.
+
 ## Fiscalization gate
 
 The repository contains a disabled, fail-closed helper only. It validates CLICK's documented field lengths, requires exactly one valid TIN/PINFL, rejects invalid/empty items before any provider request, and is still not called after Complete. It does not establish Schood's IKPU count, product/package codes, VAT, TIN/PINFL scope, or CLICK activation requirements. Written clarification and the required values were requested from CLICK for service `104316` on 12 August 2026. Decide the receipt item model, implement idempotent submission/retry/auditing, and verify failure recovery only after that reply. This is a launch blocker; do not enable `CLICK_FISCALIZATION_ENABLED` until those values and the official test are complete.
 
 ## Operational alerts
 
-The CLICK function sends hourly-deduplicated security and payment-integrity alerts from the general Schood bot directly to verified platform-admin Telegram accounts. Recipients are resolved only from `users.role = 'admin'` rows whose Telegram chat was linked through Schood's authenticated one-time-token flow; the public bot's unauthenticated acquisition state never selects recipients. Alerts cover callback 5xx failures, rejected signatures, signed amount/order/action mismatches, and entitlement grant failures. Alert payloads are allowlisted and exclude signatures, credentials, raw callback bodies, and customer contact data. Delivery requires at least one linked platform admin who has started the general Schood bot; verify a controlled rejected-signature alert before launch.
+The CLICK function sends hourly-deduplicated security and payment-integrity alerts from the general Schood bot directly to verified platform-admin Telegram accounts. Recipients are resolved only from `users.role = 'admin'` rows whose Telegram chat was linked through Schood's authenticated one-time-token flow; the public bot's unauthenticated acquisition state never selects recipients. Alerts cover callback 5xx failures, rejected signatures, signed amount/order/action mismatches, entitlement grant failures, and Merchant API egress proxy failures. Alert payloads are allowlisted and exclude signatures, credentials, raw callback bodies, and customer contact data. Delivery requires at least one linked platform admin who has started the general Schood bot; verify a controlled rejected-signature alert before launch.
 
 ## Production launch checklist
 

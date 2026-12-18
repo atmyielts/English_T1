@@ -26,6 +26,11 @@
 // Amounts in the Click OFD API are expressed in **tiyin** (1 UZS = 100 tiyin).
 // ---------------------------------------------------------------------------
 
+import {
+  CLICK_EGRESS_PROXY_ENV,
+  clickMerchantFetchFor,
+} from "./click-egress.ts";
+
 const CLICK_MERCHANT_API_BASE = "https://api.click.uz/v2/merchant";
 
 export type ClickFiscalItem = {
@@ -187,6 +192,12 @@ export const submitFiscalItems = async (input: {
   clickTransId: string;
   items: ClickFiscalItem[];
   receivedCard?: number;
+  /**
+   * Merchant API transport. Defaults to the CLICK egress fetch, which uses
+   * the static-IP proxy when CLICK_EGRESS_PROXY_URL is set and a plain
+   * fetch otherwise. A proxy failure throws ClickEgressError.
+   */
+  fetchImpl?: (url: string, init?: RequestInit) => Promise<Response>;
 }): Promise<{ ok: boolean; raw: unknown }> => {
   if (!input.items.length) {
     return {
@@ -246,7 +257,9 @@ export const submitFiscalItems = async (input: {
       input.items.reduce((sum, it) => sum + it.Price, 0),
   };
 
-  const res = await fetch(
+  const merchantFetch = input.fetchImpl ??
+    clickMerchantFetchFor(Deno.env.get(CLICK_EGRESS_PROXY_ENV));
+  const res = await merchantFetch(
     `${CLICK_MERCHANT_API_BASE}/payment/ofd_data/submit_items`,
     {
       method: "POST",

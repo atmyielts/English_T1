@@ -2,6 +2,10 @@ import { fulfillPayment } from "../click/fulfillment.ts";
 import { serve } from "https://deno.land/std@0.224.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { authorizeAdminRequest } from "../_shared/admin-access.ts";
+import {
+  ClickEgressError,
+  clickMerchantFetchFor,
+} from "../_shared/click-egress.ts";
 
 type Json = Record<string, unknown>;
 
@@ -166,16 +170,40 @@ const fetchClickStatus = async (
     merchantUserId,
     secretKey,
   );
+  // Optional static-IP proxy for the Merchant API. Unset = direct fetch.
+  const merchantFetch = clickMerchantFetchFor(
+    Deno.env.get("CLICK_EGRESS_PROXY_URL"),
+  );
   for (const candidate of candidates) {
-    const res = await fetch(
-      `${CLICK_MERCHANT_API_BASE}/payment/status/${serviceId}/${
-        encodeURIComponent(candidate)
-      }`,
-      {
-        method: "GET",
-        headers: { "Auth": authHeader, "Content-Type": "application/json" },
-      },
-    );
+    let res: Response;
+    try {
+      res = await merchantFetch(
+        `${CLICK_MERCHANT_API_BASE}/payment/status/${serviceId}/${
+          encodeURIComponent(candidate)
+        }`,
+        {
+          method: "GET",
+          headers: { "Auth": authHeader, "Content-Type": "application/json" },
+        },
+      );
+    } catch (error) {
+      if (!(error instanceof ClickEgressError)) throw error;
+      // No answer from CLICK: report it and leave the payment untouched.
+      console.error("admin_payments_click_egress_failed", {
+        egress_error: error.code,
+        payment_id: payment.id,
+      });
+      return {
+        ok: false,
+        statusJson: {
+          error: "click_egress_unavailable",
+          egress_error: error.code,
+        },
+        statusQueryId: candidate,
+        paymentStatus: "pending",
+        apiStatus: "egress_unavailable",
+      };
+    }
     const statusJson = await readJsonPayload(res);
     if (!res.ok) {
       if (res.status !== 404) {
