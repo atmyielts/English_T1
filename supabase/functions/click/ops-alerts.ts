@@ -15,6 +15,7 @@ const ALERT_WINDOW_MS = 60 * 60 * 1000;
 const SAFE_DETAIL_KEYS = new Set([
   "action",
   "correlation_id",
+  "egress_error",
   "http_status",
   "payment_id",
   "protocol_error",

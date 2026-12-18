@@ -12,6 +12,12 @@ import {
   type PlatformSettings,
 } from '../../lib/platformClient';
 
+const ACADEMY_CENTRE_SWITCHES = [
+  { key: 'academy_score_return_enabled', title: 'Academy: scores come back', caption: 'When a learner finishes a linked English Hub, IELTS Practice or SAT Practice activity, the score lands on their Academy submission. Needs the practice functions redeployed.' },
+  { key: 'academy_quick_start_enabled', title: 'Academy: centre quick start', caption: 'Guided three-step start for a new centre: import a class, assign a practice set, see scores.' },
+  { key: 'academy_calendar_links_enabled', title: 'Academy: calendar links', caption: 'Learners and teachers can add class sessions, homework deadlines and exam dates to Google or phone calendars (.ics).' },
+] as const;
+
 export const AdminSettingsPage: React.FC = () => {
   const [accessToken, setAccessToken] = useState<string | null>(null);
   const [settings, setSettings] = useState<PlatformSettings | null>(null);
@@ -53,6 +59,7 @@ export const AdminSettingsPage: React.FC = () => {
         writing_ai_daily_limit: settings.writing_ai_daily_limit,
         student_center_enabled: settings.student_center_enabled,
         ...(typeof settings.learner_today_enabled === 'boolean' ? { learner_today_enabled: settings.learner_today_enabled } : {}),
+        ...Object.fromEntries(ACADEMY_CENTRE_SWITCHES.filter(({ key }) => typeof settings[key] === 'boolean').map(({ key }) => [key, settings[key]])),
         classroom_v2_enabled: settings.classroom_v2_enabled,
         academy_video_provider: settings.academy_video_provider,
         academy_video_uploads_enabled: settings.academy_video_uploads_enabled,
@@ -130,6 +137,12 @@ export const AdminSettingsPage: React.FC = () => {
                 <span><strong className="block text-gray-900">Today</strong><span className="text-xs text-gray-600">One daily list across English, IELTS, SAT, Maths and homework, at /today. Needs Student Center on.</span></span>
               </label>
             ) : null}
+            {ACADEMY_CENTRE_SWITCHES.filter(({ key }) => typeof settings[key] === 'boolean').map(({ key, title, caption }) => (
+              <label key={key} className="rounded-xl border border-gray-200 p-3 inline-flex items-start gap-3 text-sm text-gray-700">
+                <input type="checkbox" className="mt-1" checked={settings[key] === true} onChange={(event) => setSettings((previous) => previous && { ...previous, [key]: event.target.checked })} />
+                <span><strong className="block text-gray-900">{title}</strong><span className="text-xs text-gray-600">{caption}</span></span>
+              </label>
+            ))}
             <label className="rounded-xl border border-gray-200 p-3 inline-flex items-start gap-3 text-sm text-gray-700">
               <input type="checkbox" className="mt-1" checked={settings.classroom_v2_enabled} onChange={(event) => setSettings((previous) => previous && { ...previous, classroom_v2_enabled: event.target.checked })} />
               <span><strong className="block text-gray-900">Classroom 2.0</strong><span className="text-xs text-gray-600">Role-safe course, live-session, work, progress, and people navigation.</span></span>
