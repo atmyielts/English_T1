@@ -222,3 +222,32 @@
   .student-today .student-center__round-action { grid-column: 3; }
   .student-today__minutes { grid-column: 2; grid-row: 2; }
 }
+
+/* Today: streak, forecast, goals and mistake book. */
+.student-today__exams li { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-weight: 600; }
+.student-today__exams li b { font-weight: 700; }
+.student-today__exams li span { font-weight: 500; }
+.student-today__exams li.is-streak { background: var(--sc-sun); }
+.student-today__prompt { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; margin: 0 0 14px; padding: 12px 14px; border: 1px solid var(--sc-line); border-radius: 14px; }
+.student-today__prompt p { margin: 0; font-size: 14px; }
+.student-today__note--calm { background: var(--sc-sky); }
+.student-today__later a > span { display: block; }
+.student-today__goals-form { display: grid; gap: 14px; padding: 6px 0 14px; }
+.student-today__goals-form fieldset { margin: 0; padding: 10px 12px; border: 1px solid var(--sc-line); border-radius: 12px; min-width: 0; }
+.student-today__goals-form fieldset.is-included { border-color: var(--sc-ink); }
+.student-today__goals-form legend { padding: 0 4px; font-weight: 700; }
+.student-today__goals-form legend label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.student-today__goals-form input[type='checkbox'] { width: 20px; height: 20px; accent-color: var(--sc-ink); }
+.student-today__goal-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.student-today__goal-fields label { display: grid; gap: 4px; font-size: 13px; color: var(--sc-muted); }
+.student-today__goal-fields select, .student-today__goal-fields input { min-height: 44px; padding: 0 10px; border: 1px solid var(--sc-line); border-radius: 10px; background: var(--sc-paper); color: var(--sc-ink); font: inherit; min-width: 0; }
+.student-today__rest-days { display: flex; flex-wrap: wrap; gap: 6px; }
+.student-today__rest-days label { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 10px; border: 1px solid var(--sc-line); border-radius: 999px; cursor: pointer; font-size: 14px; }
+.student-today__rest-days label:has(input:checked) { border-color: var(--sc-ink); background: var(--sc-sky); }
+.student-today__goal-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.student-today__goal-actions [role='status'] { font-weight: 700; }
+@media (max-width: 560px) {
+  .student-today__prompt { grid-template-columns: auto minmax(0, 1fr); }
+  .student-today__prompt .student-center__button { grid-column: 1 / -1; justify-self: start; }
+}
+.student-today__goals-form fieldset:not(.is-included):not(.student-today__rest-days) { padding-block: 0; border-color: transparent; }
