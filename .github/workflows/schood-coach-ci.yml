@@ -18,6 +18,10 @@ on:
       # The coach packs' engine additions (saved scripts, the cohort histogram).
       - 'supabase/migrations/202610307*'
       - 'supabase/migrations/202610301*'
+      # Seats change hands at most twice over (team rotation), and credits per source.
+      - 'supabase/migrations/20261217090000*'
+      - 'supabase/tests/schood-ai-team-rotation*'
+      - 'supabase/tests/schood-ai-core.fixture.sql'
       - 'supabase/tests/schood-coach*'
       - 'scripts/test-schood-coach-db.mjs'
       - 'scripts/coach-calibration-live.ts'
@@ -68,7 +72,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Coach migrations twice on PGlite and an isolated Postgres (racing cron runs and team joins)
+      - name: Coach migrations twice on PGlite and an isolated Postgres (racing cron runs and team joins, team rotation)
         env:
           SCHOOD_COACH_DB_REQUIRE_DOCKER: '1'
         run: node scripts/test-schood-coach-db.mjs

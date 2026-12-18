@@ -1,6 +1,7 @@
 // Applies the Schood AI core migrations and the learner migration
 // (20261030200000-299999) to isolated, throwaway databases (never a linked
-// project) and runs the learner integration test, like test-schood-ai-db.mjs:
+// project) and runs the learner integration test, like test-schood-ai-db.mjs, then
+// 20261217090000 over them (twice) with the family rotation test:
 //   1. PGlite (PostgreSQL 17 in WASM): always; the learner migration applied twice.
 //   2. A Docker postgres:16 container with no host port: the same, then real
 //      concurrent sessions racing to invite and accept into one family.
@@ -18,7 +19,9 @@ const learnerNames = names.filter((name) => /^202610302\d{5}_schood_ai_.*\.sql$/
 const learner = learnerNames.map((name) => read(`supabase/migrations/${name}`)).join('\n');
 const fixture = read('supabase/tests/schood-ai-core.fixture.sql');
 const integration = read('supabase/tests/schood-ai-learner.integration.sql');
-const OK = 'schood ai learner: ok';
+const sources = read('supabase/migrations/20261217090000_schood_ai_credit_sources.sql');
+const rotation = read('supabase/tests/schood-ai-family-rotation.integration.sql');
+const OK = 'schood ai learner: ok', ROTATION_OK = 'schood ai family rotation: ok';
 
 // --- 1. PGlite ---------------------------------------------------------------------
 {
@@ -30,7 +33,10 @@ const OK = 'schood ai learner: ok';
     await db.exec(learner);
     const results = await db.exec(integration);
     assert.equal(results.at(-1).rows[0]?.['?column?'], OK);
-    console.log(`PGlite (PostgreSQL 17): ${learnerNames.length} learner migration(s) apply twice; RLS and grants, family limits and invites, quiet-hour schedules, daily records, bounded summaries, 180-day retention, the erasure registry and hook (an account closed through auth.users) and account deletion passed.`);
+    await db.exec(sources);
+    await db.exec(sources);
+    assert.equal((await db.exec(rotation)).at(-1).rows[0]?.['?column?'], ROTATION_OK);
+    console.log(`PGlite (PostgreSQL 17): ${learnerNames.length} learner migration(s) apply twice; RLS and grants, family limits and invites, quiet-hour schedules, daily records, bounded summaries, 180-day retention, the erasure registry and hook (an account closed through auth.users) and account deletion passed; the family rotation limit passed.`);
   } finally {
     await db.close();
   }
@@ -73,6 +79,9 @@ try {
   psql(learner);
   psql(learner);
   assert.match(psql(integration), new RegExp(OK));
+  psql(sources);
+  psql(sources);
+  assert.match(psql(rotation), new RegExp(ROTATION_OK));
 
   // 10 sessions invite into one family at once: exactly 3 open invites win.
   const parent = '00000000-0000-4000-8000-0000000000c1';
@@ -87,7 +96,7 @@ try {
   const accepts = await race(8, (i) => `select (public.ai_learner_family_accept('${codes[i % codes.length]}', '00000000-0000-4000-8000-0000000000d${i}', now(), 3))->>'ok';`);
   assert.equal(accepts.filter((line) => line === 'true').length, 3, 'each code is used once');
   assert.equal(psql(`select count(*) from public.ai_learner_family_links where workspace_id = '${ws}' and status = 'active';`).trim(), '3');
-  console.log('Postgres 16 (Docker): learner migration applies twice; integration passed; 10 racing invites opened exactly 3, and 8 racing accepts used each of the 3 codes once.');
+  console.log('Postgres 16 (Docker): learner migration applies twice; integration and family rotation passed; 10 racing invites opened exactly 3, and 8 racing accepts used each of the 3 codes once.');
 } finally {
   spawnSync('docker', ['rm', '--force', container]);
 }

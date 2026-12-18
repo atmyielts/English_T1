@@ -78,12 +78,14 @@ function sittingView(row: SittingRow, exam: CertExam, locale: Engage['locale'], 
   };
 }
 
-async function availableSittings(e: Engage): Promise<{ refs: { ref: string; examKey: string | null }[]; beta: boolean }> {
+async function availableSittings(e: Engage): Promise<{ refs: { ref: string; examKey: string | null }[]; beta: boolean; forSale: boolean }> {
   const used = new Set(await e.b.repo.usedEntitlements(e.userId));
   const source = currentSittingSource();
   const bought = source ? await source(e.ctx, e.userId).catch(() => []) : [];
   const refs = bought.filter((entry) => !used.has(entry.ref) && (!entry.expiresAt || Date.parse(entry.expiresAt) > e.now.getTime())).map((entry) => ({ ref: entry.ref, examKey: entry.examKey }));
-  return { refs, beta: (await e.ctx.plan()).beta };
+  // Nothing is on sale before the launch switch.
+  const plan = await e.ctx.plan();
+  return { refs, beta: plan.beta, forSale: !!source && plan.launched !== false };
 }
 
 async function ownSitting(e: Engage, id: unknown): Promise<SittingRow> {
@@ -104,7 +106,7 @@ export async function listCertificates(ctx: RequestContext) {
     sittings: sittings.sort((a, b) => b.startedAt.localeCompare(a.startedAt)).map((row) => sittingView(row, examByKey(row.examKey)!, e.locale, false)),
     certificates: certificates.map((row) => ({ id: row.id, exam: row.examKey, title: pick(examByKey(row.examKey)?.title ?? { en: row.examKey, uz: row.examKey, ru: row.examKey }, e.locale), level: row.level, score: row.score, code: formatCertificateCode(row.code), issued_at: row.issuedAt, revoked: !!row.revokedAt, test: row.test, verify_url: `${SITE}/verify/${formatCertificateCode(row.code)}` })),
     // A sitting is bought separately (the pricing phase owns the product); until then only beta testers sit test exams.
-    available: { sittings: available.refs.length, exams: [...new Set(available.refs.map((entry) => entry.examKey).filter(Boolean))], beta: available.beta, for_sale: !!currentSittingSource() },
+    available: { sittings: available.refs.length, exams: [...new Set(available.refs.map((entry) => entry.examKey).filter(Boolean))], beta: available.beta, for_sale: available.forSale },
   };
 }
 

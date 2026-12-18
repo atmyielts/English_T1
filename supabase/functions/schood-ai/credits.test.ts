@@ -1,10 +1,12 @@
 import { s } from '../../../packages/ai-core/src/mod.ts';
 import { completion, equal, fixture, ID, ok, personal } from './fixture.test.ts';
 import { MODULES } from './handler.ts';
-import type { FeatureModule } from './types.ts';
+import type { CreditSource, FeatureModule } from './types.ts';
+import { createMemoryRepository } from './memory-repository.ts';
+import { runScenarios, at } from '../../tests/schood-ai-credit-scenarios.mjs';
 
 // Credits through ctx.ai: the exact price from ai-core, charged before the call,
-// refunded on failure, idempotent per request key, and plan cycles. Real concurrent
+// refunded on failure, idempotent per request key, and a cycle per credit source. Real concurrent
 // sessions against Postgres are covered by scripts/test-schood-ai-db.mjs; here the
 // same rules are checked against the memory repository.
 
@@ -80,7 +82,7 @@ Deno.test('insufficient credits, packs after plan credits, and racing charges ne
   const f = fixture({ modules });
   f.setProvider(() => completion('{"title":"T","items":["a"]}'));
   const ws = await personal(f, 'tok-teacher-plan');
-  f.memory.accounts.get(ws)!.plan = 5;
+  f.memory.accounts.get(ws)!.sources.get('plan:teacher')!.balance = 5;
   await f.memory.repository.grantCredits({ workspaceId: ws, amount: 7, kind: 'pack', reference: 'order-1', userId: ID.teacherPlan });
   equal((await f.json('POST', 'teacher/generate', { token: 'tok-teacher-plan' })).body.balance, 2, 'five plan credits, then five from the pack');
   const poor = await f.json('POST', 'teacher/generate', { token: 'tok-teacher-plan' });
@@ -89,19 +91,20 @@ Deno.test('insufficient credits, packs after plan credits, and racing charges ne
   const raced = fixture();
   const racer = await personal(raced, 'tok-free');
   await raced.memory.repository.grantCredits({ workspaceId: racer, amount: 50, kind: 'pack', reference: 'race', userId: ID.free });
-  const results = await Promise.all(Array.from({ length: 20 }, (_, i) => raced.memory.repository.charge({ workspaceId: racer, userId: ID.free, cost: 3, creditKey: 'tutor.reply', reference: `r-${i}`, grant: 0, anchor: null })));
+  const results = await Promise.all(Array.from({ length: 20 }, (_, i) => raced.memory.repository.charge({ workspaceId: racer, userId: ID.free, cost: 3, creditKey: 'tutor.reply', reference: `r-${i}`, sources: [] })));
   equal([results.filter((r) => r.ok).length, raced.memory.accounts.get(racer)!.pack], [16, 2], 'the balance never goes below zero');
-  const same = await Promise.all(Array.from({ length: 5 }, () => raced.memory.repository.charge({ workspaceId: racer, userId: ID.free, cost: 1, creditKey: 'tutor.reply', reference: 'same', grant: 0, anchor: null })));
+  const same = await Promise.all(Array.from({ length: 5 }, () => raced.memory.repository.charge({ workspaceId: racer, userId: ID.free, cost: 1, creditKey: 'tutor.reply', reference: 'same', sources: [] })));
   equal([same.filter((r) => r.ok && !r.replayed).length, raced.memory.accounts.get(racer)!.pack], [1, 1], 'one charge per key');
 });
 
-Deno.test('plan credits follow the purchase: one grant per 30-day cycle, upgrades top up, renewals restart', async () => {
+Deno.test('plan credits follow the purchase: one grant per 30-day cycle, upgrades top up, a renewal after a gap has its own cycle', async () => {
   const f = fixture();
   const ws = (await f.memory.repository.ensurePersonalWorkspace(ID.plus, 'Dilnoza')).id;
   const bought = '2026-11-01T00:00:00.000Z';
-  const balance = (grant: number, anchor: string | null = bought) => f.memory.repository.creditBalance(ws, grant, anchor);
+  const plus = (monthly: number, start = bought, end: string | null = null): CreditSource[] => [{ key: 'plan:plus', monthly, start, end }];
+  const balance = (monthly: number, start?: string, end?: string) => f.memory.repository.creditBalance(ws, monthly ? plus(monthly, start, end) : []);
   equal([(await balance(1500)).total, (await balance(1500)).cycleEndsAt], [1500, '2026-12-01T00:00:00.000Z']);
-  await f.memory.repository.charge({ workspaceId: ws, userId: ID.plus, cost: 100, creditKey: 'essay.review', reference: 'c1', grant: 1500, anchor: bought });
+  await f.memory.repository.charge({ workspaceId: ws, userId: ID.plus, cost: 100, creditKey: 'essay.review', reference: 'c1', sources: plus(1500) });
   f.advance(20 * 86_400_000);
   equal((await balance(1500)).plan, 1400, 'weeks without a visit change nothing inside a cycle');
   equal((await balance(4500)).plan, 4400, 'an upgrade adds the difference');
@@ -112,10 +115,33 @@ Deno.test('plan credits follow the purchase: one grant per 30-day cycle, upgrade
   ok(f.memory.ledger.some((row) => row.kind === 'expire' && row.delta === -4400), 'unused plan credits expire');
   f.advance(40 * 86_400_000);
   const renewed = '2027-01-10T00:00:00.000Z';
-  const fresh = await balance(1500, renewed);
+  const fresh = await balance(1500, renewed, '2027-02-09T00:00:00.000Z');
   equal([fresh.plan, fresh.cycleEndsAt], [1500, '2027-02-09T00:00:00.000Z'], 'a renewal starts its own cycle');
-  equal((await balance(1500, renewed)).plan, 1500, 'and is granted once');
-  equal((await balance(0)).plan, 1500, 'without a plan the credits stay; the features lock');
+  equal((await balance(1500, renewed, '2027-02-09T00:00:00.000Z')).plan, 1500, 'and is granted once');
+  equal((await balance(0)).plan, 0, 'without the plan its credits are neither shown nor spendable');
+  equal((await balance(1500, renewed, '2027-02-09T00:00:00.000Z')).plan, 1500, 'and are still there when it comes back inside the cycle');
   const sums = (bucket: string) => f.memory.ledger.filter((row) => row.workspaceId === ws && row.bucket === bucket).reduce((sum, row) => sum + row.delta, 0);
-  equal(sums('plan'), f.memory.accounts.get(ws)!.plan, 'the ledger explains the balance');
+  equal(sums('plan'), [...f.memory.accounts.get(ws)!.sources.values()].reduce((sum, row) => sum + row.balance, 0), 'the ledger explains the balance');
+});
+
+Deno.test('credit sources: the shared scenarios (the same ones run against the SQL)', async () => {
+  await runScenarios(async () => {
+    let clock = new Date(at(0));
+    const memory = createMemoryRepository({ users: { t: { id: ID.plus } }, now: () => clock }), repo = memory.repository;
+    const ws = (await repo.ensurePersonalWorkspace(ID.plus, 'Dilnoza')).id, charges = new Map<string, string>();
+    const set = (day: number) => { clock = new Date(at(day)); };
+    return {
+      balance: (day: number, sources: CreditSource[]) => { set(day); return repo.creditBalance(ws, sources); },
+      charge: async (day: number, cost: number, reference: string, sources: CreditSource[]) => {
+        set(day);
+        const result = await repo.charge({ workspaceId: ws, userId: ID.plus, cost, creditKey: 'tutor.reply', reference, sources });
+        if (result.ok) charges.set(reference, result.chargeId);
+        return result;
+      },
+      refund: async (day: number, reference: string) => { set(day); return (await repo.refund(charges.get(reference)!)).refunded; },
+      pack: (day: number, amount: number) => { set(day); return repo.grantCredits({ workspaceId: ws, amount, kind: 'pack', reference: `pack-${day}`, userId: null }); },
+      ledger: () => memory.ledger.map(({ kind, bucket, delta, sourceKey, reference }) => ({ kind, bucket, delta, key: sourceKey, reference: kind === 'charge' || kind === 'refund' ? null : reference })),
+      stored: () => [...memory.accounts.get(ws)!.sources.values()].reduce((sum, row) => sum + row.balance, 0),
+    };
+  }, equal);
 });

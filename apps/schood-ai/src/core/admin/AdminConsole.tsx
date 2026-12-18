@@ -3,10 +3,11 @@ import { useT } from '../i18n/index.ts';
 import { navigate, useLocation } from '../router.tsx';
 import { EmptyState, LoadingState } from '../states.tsx';
 import { Button, Field, PageHeader, TextArea, TextInput } from '../ui.tsx';
-import { adminApi, type ServiceSettings, type TestResult, type UsageLine } from './api.ts';
+import { adminApi, type ServiceSettings, type ServiceView, type TestResult, type UsageLine } from './api.ts';
 import { AdminError, Notice, Section, selectClass, SwitchesEditor, useAdminLoad } from './shared.tsx';
 import { AuditTab, ReportsTab, WorkspacesTab } from './AdminOps.tsx';
 import { ModelsTab } from './AdminRegistry.tsx';
+import { splitSwitches } from './switches.ts';
 
 // /admin: the Schood AI console for Schood admins. The function checks the
 // existing admin permission (and MFA policy) on every call; this screen only
@@ -40,7 +41,7 @@ export function AdminConsole() {
 function ServiceTab() {
   const t = useT();
   const { data, error, loading, reload, set } = useAdminLoad(() => adminApi.settings(), []);
-  const [form, setForm] = useState<ServiceSettings | null>(null);
+  const [form, setForm] = useState<ServiceView | null>(null);
   const [state, setState] = useState<{ busy: boolean; error: unknown; saved: boolean }>({ busy: false, error: null, saved: false });
   useEffect(() => { if (data) setForm({ ...data }); }, [data]);
   if (loading && !data) return <LoadingState/>;
@@ -49,6 +50,7 @@ function ServiceTab() {
     setState({ busy: true, error: null, saved: false });
     try { set(await adminApi.saveSettings(patch)); setState({ busy: false, error: null, saved: true }); } catch (cause) { setState({ busy: false, error: cause, saved: false }); }
   };
+  const switches = splitSwitches(form);
   const number = (key: 'global_daily_calls' | 'user_daily_calls' | 'workspace_daily_calls') => (id: string) =>
     <TextInput id={id} type="number" min={0} inputMode="numeric" value={form[key]} onChange={(event) => setForm({ ...form, [key]: Number(event.target.value) })}/>;
   return <>
@@ -71,8 +73,8 @@ function ServiceTab() {
         <div className="md:col-span-2"><Button type="submit" disabled={state.busy}>{t('admin.save')}</Button></div>
       </form>
     </Section>
-    <Section title={t('admin.service.switches')} lead={t('admin.service.switchesLead')} actions={<Button disabled={state.busy} onClick={() => void save({ features: form.features })}>{t('admin.save')}</Button>}>
-      <SwitchesEditor value={form.features} disabled={state.busy} onChange={(features) => setForm({ ...form, features })}/>
+    <Section title={t('admin.service.switches')} lead={t('admin.service.switchesLead')} actions={<Button disabled={state.busy} onClick={() => void save({ features: switches.editable })}>{t('admin.save')}</Button>}>
+      <SwitchesEditor value={switches.editable} fixed={switches.fixed} disabled={state.busy} onChange={(features) => setForm({ ...form, features })}/>
     </Section>
   </>;
 }

@@ -1,13 +1,15 @@
 import { tashkentMonth, type Registry } from '../../../packages/ai-core/src/mod.ts';
+import { LAUNCH_SWITCH } from '../../../packages/ai-core/src/catalog.ts';
 import type {
-  ActionRow, AuditRow, Balance, CallRecord, ChargeOutcome, GenerationRow, LearningEvent, LearningEventRow, Member, NotifyPrefs, SystemRunRow, Message, NotifyDecision, PageRevisionRow, PageRow, ReportRow,
+  ActionRow, AuditRow, Balance, CallRecord, ChargeOutcome, CreditSource, GenerationRow, LearningEvent, LearningEventRow, Member, NotifyPrefs, SystemRunRow, Message, NotifyDecision, PageRevisionRow, PageRow, ReportRow,
   SchoodAIRepository, ServiceSettings, SpecialistRow, Thread, UserProfile, Workspace,
 } from './types.ts';
-import { DEFAULT_NOTIFY_PREFS } from './types.ts';
+import { contractRuns, DEFAULT_NOTIFY_PREFS, GRANTING_SOURCES } from './types.ts';
 
 // In-memory repository for tests and local development. Never used by the deployed
-// function. Mirrors the migration's behaviour: 30-day plan cycles, plan-then-pack
-// charging, budgets, replay of request keys, single refunds, all-or-nothing caps and
+// function. Mirrors the migrations' behaviour: a 30-day credit cycle per source (the rules of
+// 20261217090000_schood_ai_credit_sources.sql; scripts/test-schood-ai-db.mjs runs the same
+// scenarios through both), soonest cycle then pack charging, budgets, replay of request keys, single refunds, all-or-nothing caps and
 // the notification budget in each person's time zone.
 
 const CYCLE_MS = 30 * 86_400_000;
@@ -19,9 +21,10 @@ export const SEED_REGISTRY: Registry = {
   routes: [{ key: 'default', modelKeys: ['openrouter/google/gemma-4-31b-it:free'], requiredCapabilities: [], requireNoTraining: false, maxOutputTokens: null, temperature: null, enabled: true }],
 };
 
-interface Account { plan: number; grant: number; anchor: number | null; cycle: number | null; seen: number | null; pack: number }
-interface LedgerEntry { id: number; workspaceId: string; userId: string | null; kind: string; bucket: 'plan' | 'pack'; delta: number; balanceAfter: number; creditKey: string | null; chargeId: string | null; reference: string | null; createdAt: string }
-export interface MemoryUser { id: string; email?: string; role?: string; isActive?: boolean; telegramChatId?: string | null; name?: string | null; products?: string[]; productStarts?: Record<string, string>; permissions?: string[]; timeZone?: string }
+interface StoredSource { start: number; end: number; granted: number; balance: number; paidThrough: number | null; /** When a refund last ended or shortened it. */ refundedAt?: number; /** When its plan was bought, and whether that purchase still holds: paid and not refunded (ai_credit_source_bought). */ bought?: { at: number; holds: () => boolean }[] }
+interface Account { pack: number; sources: Map<string, StoredSource> }
+interface LedgerEntry { id: number; workspaceId: string; userId: string | null; kind: string; bucket: 'plan' | 'pack'; delta: number; balanceAfter: number; creditKey: string | null; chargeId: string | null; reference: string | null; sourceKey: string | null; sourceCycle: number | null; createdAt: string }
+export interface MemoryUser { id: string; email?: string; role?: string; isActive?: boolean; telegramChatId?: string | null; name?: string | null; products?: string[]; /** By product id; a sale (`click`) when absent. */ productSources?: Record<string, string>; productStarts?: Record<string, string>; productEnds?: Record<string, string | null>; permissions?: string[]; timeZone?: string }
 
 export function createMemoryRepository(options: { users: Record<string, MemoryUser>; now?: () => Date; registry?: Registry; settings?: Partial<ServiceSettings>; systemSecret?: string | null }) {
   const now = options.now ?? (() => new Date());
@@ -41,31 +44,128 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
   const pages = new Map<string, PageRow>(), revisions = new Map<string, PageRevisionRow[]>();
   let ledgerId = 0;
   const memberKey = (workspaceId: string, userId: string) => `${workspaceId}:${userId}`;
-  const view = (a: Account): Balance => ({ plan: a.plan, planGrant: a.grant, pack: a.pack, total: a.plan + a.pack, cycleEndsAt: a.anchor === null ? null : new Date(a.anchor + ((a.cycle ?? 0) + 1) * CYCLE_MS).toISOString() });
-  const write = (entry: Omit<LedgerEntry, 'id' | 'createdAt'>) => ledger.push({ ...entry, id: ++ledgerId, createdAt: iso() });
+  const inForce = (source: CreditSource) => !source.end || Date.parse(source.end) > now().getTime();
+  /** The sources in force and their stored cycles, the soonest end first. */
+  const held = (a: Account, sources: CreditSource[]) => sources.filter((source) => inForce(source) && a.sources.has(source.key))
+    .map((source) => ({ source, stored: a.sources.get(source.key)! })).sort((x, y) => x.stored.end - y.stored.end || (x.source.key < y.source.key ? -1 : 1));
+  const view = (a: Account, sources: CreditSource[]): Balance => {
+    const rows = held(a, sources), plan = rows.reduce((sum, { stored }) => sum + stored.balance, 0);
+    return {
+      plan, planGrant: rows.reduce((sum, { stored }) => sum + stored.granted, 0), pack: a.pack, total: plan + a.pack, cycleEndsAt: rows.length ? new Date(rows[0].stored.end).toISOString() : null,
+      sources: rows.map(({ source, stored }) => ({
+        key: source.key, grant: stored.granted, balance: stored.balance, cycleEndsAt: new Date(stored.end).toISOString(), endsAt: source.end && new Date(source.end).toISOString(),
+        renews: !source.end || Date.parse(source.end) > stored.end,
+      })),
+    };
+  };
+  const write = (entry: Omit<LedgerEntry, 'id' | 'createdAt' | 'sourceKey' | 'sourceCycle'> & Partial<Pick<LedgerEntry, 'sourceKey' | 'sourceCycle'>>) => ledger.push({ sourceKey: null, sourceCycle: null, ...entry, id: ++ledgerId, createdAt: iso() });
   const account = (workspaceId: string) => {
     let a = accounts.get(workspaceId);
-    if (!a) { a = { plan: 0, grant: 0, anchor: null, cycle: null, seen: null, pack: 0 }; accounts.set(workspaceId, a); }
+    if (!a) { a = { pack: 0, sources: new Map() }; accounts.set(workspaceId, a); }
     return a;
   };
-  function sync(workspaceId: string, grant: number, planAnchor: string | null): Account {
+  /** ai_credit_source_amount: the monthly amount, or with `prorate` the share the entitlement covers, rounded up. */
+  const amountOf = (source: CreditSource, from: number) => (source.prorate && source.end ? Math.min(source.monthly, Math.ceil(source.monthly * (Date.parse(source.end) - from) / CYCLE_MS)) : source.monthly);
+  function sync(workspaceId: string, sources: CreditSource[]): Account {
     const a = account(workspaceId), t = now().getTime();
-    if (grant <= 0) return a;
-    const base = { workspaceId, userId: null, creditKey: null, chargeId: null };
-    const anchor = planAnchor ? Date.parse(planAnchor) : a.anchor ?? t;
-    const cycle = Math.max(0, Math.floor((t - anchor) / CYCLE_MS));
-    if (a.anchor !== anchor || cycle > (a.cycle ?? 0)) {
-      if (a.plan > 0) write({ ...base, kind: 'expire', bucket: 'plan', delta: -a.plan, balanceAfter: 0, reference: `expire:${a.anchor ?? 'none'}:${a.cycle}` });
-      Object.assign(a, { anchor, cycle, grant, plan: grant });
-      write({ ...base, kind: 'grant', bucket: 'plan', delta: grant, balanceAfter: grant, reference: `grant:${anchor}:${cycle}` });
-    } else if (grant > a.grant) {
-      a.plan += grant - a.grant;
-      write({ ...base, kind: 'grant', bucket: 'plan', delta: grant - a.grant, balanceAfter: a.plan, reference: `grant:${anchor}:${a.cycle}:to:${grant}` });
-      a.grant = grant;
+    for (const source of [...sources].sort((x, y) => (x.key < y.key ? -1 : 1))) {
+      if (!inForce(source)) continue;
+      const base = { workspaceId, userId: null, bucket: 'plan' as const, creditKey: null, chargeId: null, sourceKey: source.key };
+      const stored = a.sources.get(source.key), start = source.start ? Date.parse(source.start) : null, end = source.end ? Date.parse(source.end) : null;
+      const granted = (reference: string) => ledger.some((row) => row.workspaceId === workspaceId && row.kind === 'grant' && row.reference === reference);
+      // Read before its refund: an end later than the one the refund left is not believed for three minutes,
+      // unless the plan was bought again since (the entitlement started after the refund, not for a prorated source
+      // whose start is when its member joined; or a purchase that still holds: ai_credit_source_bought).
+      if (stored?.refundedAt !== undefined && stored.refundedAt > t - 3 * 60_000 && !(source.prorate !== true && start !== null && start >= stored.refundedAt)
+        && !stored.bought?.some((mark) => mark.at >= stored.refundedAt! && mark.holds())
+        && stored.paidThrough !== null && (end === null || end > stored.paidThrough + 1000)) continue;
+      // d) Prorated and paid for again after running out: a new cycle from the new period's start.
+      const restarted = !!stored && source.prorate === true && start !== null && stored.paidThrough !== null && start >= stored.paidThrough;
+      // a) Running: whatever the start says now, the cycle stands; a higher amount adds the difference once.
+      if (stored && !restarted && t < stored.end) {
+        const amount = amountOf(source, stored.start), more = amount - stored.granted, reference = `grant:${source.key}:${Math.round(stored.start / 1000)}:to:${amount}`;
+        if (more > 0 && !granted(reference)) {
+          stored.balance += more;
+          stored.granted = amount;
+          write({ ...base, kind: 'grant', delta: more, balanceAfter: stored.balance, reference, sourceCycle: stored.start });
+        }
+        stored.paidThrough = end;
+        continue;
+      }
+      let next: number;
+      if (stored && !restarted && ((stored.paidThrough !== null && stored.paidThrough > stored.end && stored.paidThrough >= t) || (stored.paidThrough === null && end === null))) {
+        // b) Known to be held without a break: whole steps from the last cycle.
+        next = stored.end + Math.floor((t - stored.end) / CYCLE_MS) * CYCLE_MS;
+      } else {
+        // c) The first cycle, or a gap: back from the known end, else forward from the start, else now.
+        next = end !== null ? Math.max(start ?? -Infinity, end - Math.ceil((end - t) / CYCLE_MS) * CYCLE_MS) : start !== null ? start + Math.max(0, Math.floor((t - start) / CYCLE_MS)) * CYCLE_MS : t;
+        next = Math.min(Math.max(next, restarted ? -Infinity : stored?.end ?? -Infinity), t);
+      }
+      if (stored && stored.balance > 0) write({ ...base, kind: 'expire', delta: -stored.balance, balanceAfter: 0, reference: `expire:${source.key}:${Math.round(stored.start / 1000)}`, sourceCycle: stored.start });
+      const amount = amountOf(source, next), reference = `grant:${source.key}:${Math.round(next / 1000)}`, fresh = !granted(reference);
+      if (fresh) write({ ...base, kind: 'grant', delta: amount, balanceAfter: amount, reference, sourceCycle: next });
+      a.sources.set(source.key, { start: next, end: next + CYCLE_MS, granted: amount, balance: fresh ? amount : 0, paidThrough: end });
     }
-    a.seen = Math.max(a.seen ?? 0, t);
     return a;
   }
+  // What a refunded payment does to credits (ai_pricing_refund in 20261030500000).
+  const refunds = {
+    /** ai_pricing_pack_left: the pack's unspent credits, oldest pack spent first. */
+    packLeft(workspaceId: string, reference: string): number {
+      const rows = ledger.filter((row) => row.workspaceId === workspaceId && row.bucket === 'pack');
+      const spent = -rows.filter((row) => row.kind === 'charge' || row.kind === 'refund').reduce((sum, row) => sum + row.delta, 0);
+      let before = 0;
+      for (const row of rows.filter((entry) => entry.kind === 'pack' || entry.kind === 'adjust')) {
+        const size = row.delta + rows.filter((entry) => entry.kind === 'expire' && entry.reference?.startsWith(`refund:${row.reference}:`)).reduce((sum, entry) => sum + entry.delta, 0);
+        before += size;
+        if (row.kind === 'pack' && row.reference === reference) return Math.max(0, Math.min(size, before - spent));
+      }
+      return 0;
+    },
+    /** ai_pricing_take_credits: takes them and says how many. */
+    takePack(workspaceId: string, reference: string): number {
+      const a = account(workspaceId), taken = Math.min(a.pack, refunds.packLeft(workspaceId, reference));
+      if (taken <= 0) return 0;
+      a.pack -= taken;
+      const n = ledger.filter((row) => row.workspaceId === workspaceId && row.kind === 'expire' && row.reference?.startsWith(`refund:${reference}:`)).length + 1;
+      write({ workspaceId, userId: null, kind: 'expire', bucket: 'pack', delta: -taken, balanceAfter: a.pack, creditKey: null, chargeId: null, reference: `refund:${reference}:${n}` });
+      return taken;
+    },
+    /** ai_pricing_stop_credits: the credits of a plan, pass, family place or team seat whose days were taken back. */
+    stopSource(input: { paymentId: string; ownerIds: string[]; key: string; until: number; close: boolean; prorate: boolean; /** When the refunded payment's own grant completed (or its gift was redeemed). */ since?: number }) {
+      // After the refunded payment's own grant: one that completed while the refund waited is no purchase since.
+      const t = now().getTime(), stamp = Math.max(t, (input.since ?? -Infinity) + 1);
+      for (const ws of [...workspaces.values()].filter((entry) => input.ownerIds.includes(entry.ownerId ?? '') && (entry.kind === 'personal' || input.key.startsWith('plan:centre')))) {
+        const a = account(ws.id), stored = a.sources.get(input.key);
+        if (!stored) {
+          if (input.close) a.sources.set(input.key, { start: t - 1000, end: t, granted: 0, balance: 0, paidThrough: input.until, refundedAt: stamp });
+          continue;
+        }
+        let back = 0;
+        if (stored.end > t && input.close) {
+          back = stored.balance;
+          stored.end = Math.max(t, stored.start + 1000);
+        } else if (stored.end > t && input.prorate && stored.paidThrough !== null && input.until < stored.paidThrough) {
+          const share = (to: number) => Math.max(0, Math.min(1, (to - stored.start) / CYCLE_MS)), covered = share(stored.paidThrough);
+          const granted = covered > 0 ? Math.ceil(stored.granted * share(input.until) / covered) : stored.granted;
+          if (granted < stored.granted) { back = Math.min(stored.balance, stored.granted - granted); stored.granted = granted; }
+        }
+        stored.balance -= back;
+        if (back) write({ workspaceId: ws.id, userId: null, kind: 'expire', bucket: 'plan', delta: -back, balanceAfter: stored.balance, creditKey: null, chargeId: null, reference: `expire:${input.key}:${Math.round(stored.start / 1000)}:refunded:${input.paymentId}`, sourceKey: input.key, sourceCycle: stored.start });
+        // The end the refund left, not the smaller of it and the end last seen (which may predate a later purchase).
+        stored.paidThrough = input.until;
+        stored.refundedAt = stamp;
+      }
+    },
+    /** A purchase of the plan behind a source completed now (ai_credit_source_bought reads it from payments, gifts and family links). */
+    bought(input: { ownerIds: string[]; key: string; /** Still paid and not refunded; a refunded purchase keeps nothing in force. */ holds?: () => boolean }) {
+      const t = now().getTime();
+      for (const ws of [...workspaces.values()].filter((entry) => input.ownerIds.includes(entry.ownerId ?? '') && (entry.kind === 'personal' || input.key.startsWith('plan:centre')))) {
+        const stored = account(ws.id).sources.get(input.key);
+        if (stored) stored.bought = [...(stored.bought ?? []), { at: t, holds: input.holds ?? (() => true) }];
+      }
+    },
+  };
   function localParts(timeZone: string, at: Date = now()) {
     const parts = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(at).map((part) => [part.type, part.value]));
     return { day: `${parts.year}-${parts.month}-${parts.day}`, hour: Number(parts.hour), minute: Number(parts.minute) };
@@ -87,8 +187,10 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
       return Promise.resolve(user ? { id: user.id, role: user.role ?? 'user', isActive: user.isActive !== false, telegramChatId: user.telegramChatId ?? null, name: user.name ?? null } satisfies UserProfile : null);
     },
     adminPermissions: (userId) => Promise.resolve(byId.get(userId)?.permissions ?? []),
-    productsHeldBy: (userId) => Promise.resolve(byId.get(userId)?.products ?? []),
-    productStarts: (userId) => Promise.resolve({ ...(byId.get(userId)?.productStarts ?? {}) }),
+    productsHeldBy: (userId) => {
+      const user = byId.get(userId);
+      return Promise.resolve(Object.fromEntries((user?.products ?? []).filter((id) => GRANTING_SOURCES.has(user!.productSources?.[id] ?? 'click')).map((id) => [id, { start: user!.productStarts?.[id] ?? null, end: user!.productEnds?.[id] ?? null }]).filter(([, period]) => !(period as { end: string | null }).end || Date.parse((period as { end: string }).end) > now().getTime())));
+    },
 
     ensurePersonalWorkspace(userId, name) {
       let found = [...workspaces.values()].find((ws) => ws.kind === 'personal' && ws.ownerId === userId);
@@ -100,6 +202,8 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
       return Promise.resolve(structuredClone(found));
     },
     workspace: (id) => Promise.resolve(workspaces.has(id) ? structuredClone(workspaces.get(id)!) : null),
+    // In the order they were made, as created_at.
+    centreServedBy: (ownerId, now) => Promise.resolve([...workspaces.values()].find((ws) => ws.kind === 'centre' && ws.ownerId === ownerId && ws.status === 'active' && !contractRuns(ws, now))?.id ?? null),
     membership: (workspaceId, userId) => Promise.resolve(members.has(memberKey(workspaceId, userId)) ? { ...members.get(memberKey(workspaceId, userId))! } : null),
     memberships: (userId) => Promise.resolve([...members.values()].filter((m) => m.userId === userId).map((m) => ({ member: { ...m }, workspace: structuredClone(workspaces.get(m.workspaceId)!) }))),
     updateWorkspace(id, patch) {
@@ -114,6 +218,11 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
 
     settings: () => Promise.resolve(structuredClone(settings)),
     updateSettings(patch) { settings = { ...settings, ...patch }; return Promise.resolve(structuredClone(settings)); },
+    saveSettings(patch) {
+      const { [LAUNCH_SWITCH]: _launch, ...features } = patch.features ?? settings.features, launch = settings.features[LAUNCH_SWITCH];
+      settings = { ...settings, ...patch, features: { ...features, ...(launch === undefined ? {} : { [LAUNCH_SWITCH]: launch }) } };
+      return Promise.resolve(structuredClone(settings));
+    },
     registry: () => Promise.resolve(structuredClone(registry)),
     saveProvider(value) { registry.providers = [...registry.providers.filter((p) => p.key !== value.key), structuredClone(value)]; return Promise.resolve(); },
     saveModel(value) { registry.models = [...registry.models.filter((m) => m.key !== value.key), structuredClone(value)]; return Promise.resolve(); },
@@ -140,15 +249,15 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
     },
     usage: () => Promise.resolve(calls.map((row) => ({ feature: row.feature, modelKey: row.modelKey, status: row.status, calls: 1, costUsd: row.costUsd, latencyMs: row.latencyMs }))),
 
-    creditBalance: (workspaceId, grant, anchor) => Promise.resolve(view(sync(workspaceId, grant, anchor))),
+    creditBalance: (workspaceId, sources) => Promise.resolve(view(sync(workspaceId, sources), sources)),
     charge(input): Promise<ChargeOutcome> {
       const ws = workspaces.get(input.workspaceId);
       if (!ws) return Promise.reject(new Error('workspace_not_found'));
-      const a = sync(input.workspaceId, input.grant, input.anchor);
+      const a = sync(input.workspaceId, input.sources), balance = () => view(a, input.sources);
       const previous = ledger.filter((row) => row.workspaceId === input.workspaceId && row.kind === 'charge' && row.reference === input.reference);
       if (previous.length) {
         if (ledger.some((row) => row.kind === 'refund' && row.chargeId === previous[0].chargeId)) return Promise.resolve({ ok: false, code: 'reference_refunded' });
-        return Promise.resolve({ ok: true, chargeId: previous[0].chargeId!, cost: previous.reduce((sum, row) => sum - row.delta, 0), replayed: true, balance: view(a) });
+        return Promise.resolve({ ok: true, chargeId: previous[0].chargeId!, cost: previous.reduce((sum, row) => sum - row.delta, 0), replayed: true, balance: balance() });
       }
       const month = tashkentMonth(now());
       let m: Member | undefined, used = 0;
@@ -157,29 +266,47 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
         m = members.get(memberKey(ws.id, input.userId));
         if (!m || m.status !== 'active') return Promise.resolve({ ok: false, code: 'not_member' });
         used = m.budgetPeriod === month ? m.budgetUsed : 0;
-        if (m.creditBudget !== null && used + input.cost > m.creditBudget) return Promise.resolve({ ok: false, code: 'budget_exhausted', cost: input.cost, budget: m.creditBudget, used, balance: view(a) });
+        if (m.creditBudget !== null && used + input.cost > m.creditBudget) return Promise.resolve({ ok: false, code: 'budget_exhausted', cost: input.cost, budget: m.creditBudget, used, balance: balance() });
       }
-      if (a.plan + a.pack < input.cost) return Promise.resolve({ ok: false, code: 'insufficient_credits', cost: input.cost, available: a.plan + a.pack, balance: view(a) });
-      const chargeId = crypto.randomUUID(), fromPlan = Math.min(a.plan, input.cost), fromPack = input.cost - fromPlan;
+      const { total } = balance();
+      if (total < input.cost) return Promise.resolve({ ok: false, code: 'insufficient_credits', cost: input.cost, available: total, balance: balance() });
+      const chargeId = crypto.randomUUID();
+      let due = input.cost;
       const base = { workspaceId: ws.id, userId: input.userId, kind: 'charge', creditKey: input.creditKey, chargeId, reference: input.reference };
-      if (fromPlan) { a.plan -= fromPlan; write({ ...base, bucket: 'plan', delta: -fromPlan, balanceAfter: a.plan }); }
-      if (fromPack) { a.pack -= fromPack; write({ ...base, bucket: 'pack', delta: -fromPack, balanceAfter: a.pack }); }
+      for (const { source, stored } of held(a, input.sources)) {
+        const take = Math.min(due, stored.balance);
+        if (!take) continue;
+        stored.balance -= take;
+        due -= take;
+        write({ ...base, bucket: 'plan', delta: -take, balanceAfter: stored.balance, sourceKey: source.key, sourceCycle: stored.start });
+      }
+      if (due) { a.pack -= due; write({ ...base, bucket: 'pack', delta: -due, balanceAfter: a.pack }); }
       if (m) Object.assign(m, { budgetPeriod: month, budgetUsed: used + input.cost });
-      return Promise.resolve({ ok: true, chargeId, cost: input.cost, replayed: false, balance: view(a) });
+      return Promise.resolve({ ok: true, chargeId, cost: input.cost, replayed: false, balance: balance() });
     },
     refund(chargeId) {
       const rows = ledger.filter((row) => row.chargeId === chargeId && row.kind === 'charge');
       if (!rows.length || ledger.some((row) => row.chargeId === chargeId && row.kind === 'refund')) return Promise.resolve({ refunded: 0 });
       const a = account(rows[0].workspaceId);
-      let total = 0;
+      let total = 0, lapsed = 0;
       for (const row of rows) {
-        if (row.bucket === 'plan') a.plan -= row.delta; else a.pack -= row.delta;
-        write({ ...row, kind: 'refund', delta: -row.delta, balanceAfter: row.bucket === 'plan' ? a.plan : a.pack, reference: null });
-        total -= row.delta;
+        const amount = -row.delta, stored = row.sourceKey ? a.sources.get(row.sourceKey) : undefined;
+        total += amount;
+        if (!row.sourceKey) {
+          a.pack += amount;
+          write({ ...row, kind: 'refund', delta: amount, balanceAfter: a.pack, reference: null });
+          continue;
+        }
+        write({ ...row, kind: 'refund', delta: amount, balanceAfter: (stored?.balance ?? 0) + amount, reference: null });
+        if (stored && stored.start === row.sourceCycle) stored.balance += amount;
+        else {
+          lapsed += amount;
+          write({ ...row, userId: null, kind: 'expire', delta: -amount, balanceAfter: stored?.balance ?? 0, creditKey: null, chargeId: null, reference: `expire:${row.sourceKey}:refund:${chargeId}` });
+        }
       }
       const ws = workspaces.get(rows[0].workspaceId), m = rows[0].userId ? members.get(memberKey(rows[0].workspaceId, rows[0].userId)) : undefined;
       if (ws?.kind === 'centre' && m && m.budgetPeriod === tashkentMonth(new Date(rows[0].createdAt))) m.budgetUsed = Math.max(0, m.budgetUsed - total);
-      return Promise.resolve({ refunded: total });
+      return Promise.resolve({ refunded: total - lapsed });
     },
     grantCredits(input) {
       const a = account(input.workspaceId);
@@ -187,7 +314,8 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
         a.pack += input.amount;
         write({ workspaceId: input.workspaceId, userId: input.userId, kind: input.kind, bucket: 'pack', delta: input.amount, balanceAfter: a.pack, creditKey: null, chargeId: null, reference: input.reference });
       }
-      return Promise.resolve(view(a));
+      const plan = [...a.sources.values()].filter((stored) => stored.end > now().getTime() && (stored.paidThrough === null || stored.paidThrough > now().getTime())).reduce((sum, stored) => sum + stored.balance, 0);
+      return Promise.resolve({ ...view(a, []), plan, total: plan + a.pack });
     },
     ledger: (workspaceId, options) => Promise.resolve(ledger.filter((row) => row.workspaceId === workspaceId && (!options.userId || row.userId === options.userId)).reverse().slice(0, options.limit).map((row) => ({ ...row }))),
 
@@ -391,5 +519,5 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
     },
     specialist(workspaceId: string, row: SpecialistRow) { specialists.set(workspaceId, [...(specialists.get(workspaceId) ?? []), row]); },
   };
-  return { repository, seed, ledger, calls, audit, learning, workspaces, members, threads, messages, actions, generations, reports, accounts, pages, revisions };
+  return { repository, refunds, seed, ledger, calls, audit, learning, workspaces, members, threads, messages, actions, generations, reports, accounts, pages, revisions };
 }
