@@ -85,6 +85,9 @@ const TODAY_TEXT: Record<DailyReturnLocale, Record<string, string>> = {
     sat_module: "SAT full module",
     sat_half_mock: "SAT half practice test",
     sat_tutor_session: "SAT tutor session",
+    result: "How did your {service} exam go?",
+    restDay: "Rest day: only review and urgent homework today.",
+    streakKeep: "🔥 Practise today to keep your {days}-day streak.",
     english: "English", ielts: "IELTS", sat: "SAT", maths: "Maths", homework: "Homework",
   },
   ru: {
@@ -103,6 +106,9 @@ const TODAY_TEXT: Record<DailyReturnLocale, Record<string, string>> = {
     sat_module: "SAT: полный модуль",
     sat_half_mock: "SAT: половина пробного теста",
     sat_tutor_session: "SAT: занятие с тьютором",
+    result: "Как прошёл экзамен: {service}?",
+    restDay: "День отдыха: сегодня только повторение и срочные домашние задания.",
+    streakKeep: "🔥 Позанимайтесь сегодня, чтобы сохранить серию: {days} дн.",
     english: "английский", ielts: "IELTS", sat: "SAT", maths: "математика", homework: "Домашнее задание",
   },
   uz: {
@@ -121,6 +127,9 @@ const TODAY_TEXT: Record<DailyReturnLocale, Record<string, string>> = {
     sat_module: "SAT: toʻliq modul",
     sat_half_mock: "SAT: yarim sinov testi",
     sat_tutor_session: "SAT: repetitor bilan dars",
+    result: "{service} imtihoningiz qanday o‘tdi?",
+    restDay: "Dam olish kuni: bugun faqat takrorlash va shoshilinch uy vazifasi.",
+    streakKeep: "🔥 Seriyani saqlash uchun bugun mashq qiling: {days} kun.",
     english: "Ingliz tili", ielts: "IELTS", sat: "SAT", maths: "Matematika", homework: "Uy vazifasi",
   },
 };
@@ -136,6 +145,7 @@ export const todayCardName = (locale: DailyReturnLocale, card: TodayCard): strin
   const service = t[card.track] ?? card.track;
   if (card.kind === "review") return fill(t.review, { count: (card.count ?? 0) > 99 ? "99+" : card.count ?? 0 });
   if (card.kind === "start") return fill(t.start, { service });
+  if (card.kind === "result") return fill(t.result, { service: TODAY_TEXT.en[card.track] ?? card.track });
   if (card.kind === "homework") return `${t.homework}: ${clip(card.title ?? "", MAX_TITLE)}`;
   if (card.title) return `${service}: ${clip(card.title, MAX_TITLE)}`;
   if (card.label in t && /^(maths_|sat_)/.test(card.label)) return fill(t[card.label]!, { count: card.count ?? 0 });
@@ -157,9 +167,14 @@ export const todayMorningMessage = (locale: DailyReturnLocale, plan: TodayPlan |
   const t = TODAY_TEXT[locale];
   const lines = [fill(t.header, { minutes: plan.minutes })];
   if (plan.done_count > 0) lines.push(fill(t.progress, { done: plan.done_count, total: plan.cards.length }));
+  if (plan.rest_day) lines.push(t.restDay);
+  // The morning is before today's practice, so the streak only ever needs keeping here.
+  if (plan.streak?.days && !plan.streak.today) lines.push(fill(t.streakKeep, { days: plan.streak.days }));
   lines.push("");
   open.slice(0, MAX_TODAY_LINES).forEach((card, index) => {
-    lines.push(`${index + 1}. ${todayCardName(locale, card)} — ${fill(t.minutes, { minutes: card.minutes })}`);
+    // A "How did your exam go?" card is a question, not practice: no minutes, as on the page.
+    const minutes = card.kind === "result" ? "" : ` — ${fill(t.minutes, { minutes: card.minutes })}`;
+    lines.push(`${index + 1}. ${todayCardName(locale, card)}${minutes}`);
   });
   if (open.length > MAX_TODAY_LINES) lines.push(fill(t.more, { count: open.length - MAX_TODAY_LINES }));
   const exam = plan.exams.find((item) => item.days <= 30);

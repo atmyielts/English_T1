@@ -53,8 +53,13 @@ const plan = (overrides: Partial<TodayPlan> = {}): TodayPlan => ({
   minutes: 45,
   done_count: 1,
   later: [],
-  exams: [{ track: "sat", date: "2027-01-04", days: 14 }],
+  exams: [{ track: "sat", date: "2027-01-04", days: 14, target: null }],
   unavailable: [],
+  rest_day: false,
+  streak: null,
+  forecasts: [],
+  mistakes: [],
+  goals: null,
   cards: [
     { id: "review", track: "review", kind: "review", title: null, label: "review", reason: "review_due", minutes: 7, href: "https://english.schood.online/review", done: false, count: 14 },
     { id: "english:a", track: "english", kind: "activity", title: "Past simple questions", label: "english_grammar", reason: "fix_mistake", minutes: 10, href: "https://english.schood.online/grammar", done: true },
@@ -171,4 +176,42 @@ Deno.test("loadMorningToday: Today off, a database error or a throw all mean no 
     error: null,
   }), "u1", now);
   assertEquals(listed?.cards.map((card) => card.id), ["review", "english:start"]);
+});
+
+Deno.test("Today message with goals: an exam-result card, a rest day and a streak to keep", () => {
+  const cards = [
+    { id: "ielts:result", track: "ielts" as const, kind: "result" as const, title: null, label: "result", reason: "exam_passed" as const, minutes: 2, href: "#goals", done: false },
+    plan().cards[0],
+  ];
+  const text = message("en", plan({ cards, done_count: 0, exams: [], rest_day: true, streak: { days: 6, today: false } }));
+  assert(text.includes("1. How did your IELTS exam go?\n"), "a result card is a question, with no minutes");
+  assert(text.includes("Rest day: only review and urgent homework today."));
+  assert(text.includes("🔥 Practise today to keep your 6-day streak."));
+  for (const locale of ["ru", "uz"] as const) {
+    const other = message(locale, plan({ cards, done_count: 0, exams: [], rest_day: true, streak: { days: 6, today: false } }));
+    assert(other.includes("IELTS") && other.includes("6") && !/[{}]/.test(other), locale);
+  }
+  // Already practised today: nothing to keep.
+  assert(!message("en", plan({ streak: { days: 6, today: true } })).includes("streak"));
+});
+
+Deno.test("loadMorningToday reads the goals snapshot: a passed exam asks how it went", async () => {
+  const now = new Date("2026-12-21T03:00:00Z");
+  const sb = { rpc: () => Promise.resolve({
+    data: {
+      tracks: { ielts: { active: true, has_plan: false, tasks: [] } },
+      due: {},
+      unavailable: [],
+      active_days: ["2026-12-19", "2026-12-20"],
+      goals: { settings: { daily_minutes: 30, rest_days: [] }, tracks: [{ track: "ielts", target: "7", exam_date: "2026-12-19", status: "active" }] },
+    },
+    error: null,
+  }) };
+  const today = await loadMorningToday(sb, "u1", now);
+  assert(today);
+  assertEquals(today.cards.find((card) => card.kind === "result")?.id, "ielts:result");
+  assertEquals(today.streak, { days: 2, today: false });
+  const text = message("en", today);
+  assert(text.includes("How did your IELTS exam go?"));
+  assert(text.includes("2-day streak"));
 });

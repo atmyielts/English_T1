@@ -5,6 +5,7 @@
 // and review. It never builds a plan, invents a goal or changes a schedule.
 
 import { learnerDate } from "./learner-day.ts";
+import { mockExamType, predictSeries } from "../score-prediction/logic.ts";
 
 type Row = Record<string, unknown>;
 
@@ -22,12 +23,13 @@ export type TodayReason =
   | "new_skill"
   | "exam_soon"
   | "planned"
-  | "not_started_today";
+  | "not_started_today"
+  | "exam_passed";
 
 export type TodayCard = {
   id: string;
   track: PlanTrack | "homework" | "review";
-  kind: "homework" | "review" | "activity" | "start";
+  kind: "homework" | "review" | "activity" | "start" | "result";
   /** The name the service gave the task. Null when the page should name it from `label`. */
   title: string | null;
   /** Translation key for the kind of task, e.g. "sat_module". */
@@ -43,6 +45,22 @@ export type TodayCard = {
   parts?: Array<{ track: PlanTrack; count: number; href: string }>;
 };
 
+export type GoalStatus = "active" | "paused" | "done";
+export type TodayGoal = { track: PlanTrack; target: string | null; exam_date: string | null; status: GoalStatus };
+
+export type TodayForecast = {
+  track: "ielts" | "sat";
+  /** Latest full mock. */
+  current: number;
+  next: number;
+  low: number;
+  high: number;
+  mocks: number;
+  target: string | null;
+};
+
+export type TodayMistake = { id: string; track: "english" | "ielts" | "sat"; label: string; detail: string | null; at: string; href: string };
+
 export type TodayPlan = {
   date: string;
   minutes: number;
@@ -50,8 +68,20 @@ export type TodayPlan = {
   done_count: number;
   /** Homework that is not urgent today. */
   later: TodayCard[];
-  exams: Array<{ track: PlanTrack; date: string; days: number }>;
+  exams: Array<{ track: PlanTrack; date: string; days: number; target: string | null }>;
   unavailable: string[];
+  /** One of the learner's rest days: only review and urgent homework. */
+  rest_day: boolean;
+  /** Null when practice days couldn't be read. */
+  streak: { days: number; today: boolean } | null;
+  forecasts: TodayForecast[];
+  mistakes: TodayMistake[];
+  /**
+   * The learner's goals. Until they save some, `configured` is false and the
+   * tracks are suggestions taken from each service's own goal, for them to confirm.
+   * Null when the goals couldn't be read.
+   */
+  goals: { configured: boolean; daily_minutes: number; rest_days: number[]; tracks: TodayGoal[] } | null;
 };
 
 export type HomeworkInput = {
@@ -171,6 +201,85 @@ const planTasks = (track: PlanTrack, source: Row): Task[] => {
   }];
 };
 
+const GOAL_STATUSES: GoalStatus[] = ["active", "paused", "done"];
+const RESULT_WINDOW_DAYS = 30;
+
+const readGoals = (value: unknown) => {
+  if (!value || typeof value !== "object") return null;
+  const source = record(value);
+  const settings = record(source.settings);
+  const tracks = rows(source.tracks).flatMap((row): TodayGoal[] => {
+    const track = text(row.track) as PlanTrack;
+    if (!PLAN_TRACKS.includes(track)) return [];
+    const status = GOAL_STATUSES.includes(row.status as GoalStatus) ? row.status as GoalStatus : "active";
+    return [{ track, target: text(row.target) || null, exam_date: isDate(row.exam_date) ? row.exam_date : null, status }];
+  });
+  const restDays = Array.isArray(settings.rest_days)
+    ? [...new Set(settings.rest_days.filter((day): day is number => Number.isInteger(day) && day >= 1 && day <= 7))].sort()
+    : [];
+  return { tracks, restDays, minutes: whole(settings.daily_minutes, 0) };
+};
+
+/** ISO weekday, 1 = Monday. */
+const isoWeekday = (date: string): number => new Date(`${date}T00:00:00Z`).getUTCDay() || 7;
+
+/** Days in a row with practice, ending today, or yesterday when today isn't done yet. */
+export const streakFrom = (days: string[], today: string): { days: number; today: boolean } => {
+  const practised = new Set(days);
+  const doneToday = practised.has(today);
+  let cursor = doneToday ? today : addDays(today, -1);
+  let count = 0;
+  while (practised.has(cursor)) {
+    count += 1;
+    cursor = addDays(cursor, -1);
+  }
+  return { days: count, today: doneToday };
+};
+
+const addDays = (date: string, days: number): string =>
+  new Date(Date.parse(`${date}T00:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
+
+const forecastsFrom = (mocks: unknown, targets: Map<PlanTrack, string | null>): TodayForecast[] => {
+  const series = new Map<"ielts" | "sat", number[]>();
+  for (const mock of rows(mocks)) {
+    const exam = mockExamType({ slug: mock.slug, exam_type: mock.exam_type });
+    if (exam !== "ielts" && exam !== "sat") continue;
+    const raw = exam === "ielts" ? mock.overall_band ?? mock.overall_score : mock.overall_score;
+    const value = typeof raw === "number" ? raw : Number(raw);
+    const max = exam === "ielts" ? 9 : 1600;
+    if (raw === null || raw === undefined || !Number.isFinite(value) || value <= 0 || value > max) continue;
+    series.set(exam, [...(series.get(exam) ?? []), value]);
+  }
+  return [...series].flatMap(([track, values]) => {
+    const prediction = predictSeries(track, values.slice(-8), track === "ielts", null);
+    return prediction ? [{
+      track,
+      current: prediction.current_score,
+      next: prediction.predicted_next,
+      low: prediction.confidence_low,
+      high: prediction.confidence_high,
+      mocks: prediction.data_points,
+      target: targets.get(track) ?? null,
+    }] : [];
+  });
+};
+
+const MISTAKE_TRACKS = ["english", "ielts", "sat"] as const;
+const mistakesFrom = (value: unknown): TodayMistake[] =>
+  rows(value).flatMap((row, index): TodayMistake[] => {
+    const track = text(row.track) as TodayMistake["track"];
+    const label = text(row.label).slice(0, 120);
+    if (!MISTAKE_TRACKS.includes(track) || !label) return [];
+    return [{
+      id: `${track}:${index}`,
+      track,
+      label,
+      detail: text(row.detail).slice(0, 160) || null,
+      at: text(row.at),
+      href: LINKS[track].review,
+    }];
+  }).slice(0, 15);
+
 const homeworkCards = (homework: HomeworkInput[], now: Date): { urgent: TodayCard[]; later: TodayCard[] } => {
   const today = learnerDate(now);
   const cards = homework.map((item) => {
@@ -235,23 +344,52 @@ export const planLearnerToday = (input: { snapshot: unknown; homework: HomeworkI
   const snapshot = record(input.snapshot);
   const sources = record(snapshot.tracks);
   const date = learnerDate(now);
+  const saved = readGoals(snapshot.goals);
+  const configured = !!saved && saved.tracks.length > 0;
+  const goalOf = new Map(configured ? saved!.tracks.map((goal) => [goal.track, goal]) : []);
 
-  const active = PLAN_TRACKS.map((track) => {
+  const tracks = PLAN_TRACKS.map((track) => {
     const source = record(sources[track]);
-    const examDate = isDate(source.exam_date) && source.exam_date >= date ? source.exam_date : null;
+    const goal = goalOf.get(track);
+    // Once the learner has saved goals, those decide which services are in the day and when each exam is.
+    const examSource = configured ? goal?.exam_date : source.exam_date;
+    const examDate = isDate(examSource) && examSource >= date ? examSource : null;
     const days = examDate ? daysBetween(date, examDate) : null;
     return {
       track,
       source,
+      goal,
       examDate,
       days,
       weight: examWeight(days),
       lastActive: isDate(source.last_active) ? source.last_active : "",
       minutes: whole(source.daily_minutes, 0),
+      // An exam that has just passed gets a "How did it go?" card instead of more practice.
+      examPassed: !!goal?.exam_date && goal.status === "active" && goal.exam_date < date &&
+        daysBetween(goal.exam_date, date) <= RESULT_WINDOW_DAYS,
     };
-  }).filter((item) => item.source.active === true);
+  });
+  const active = tracks.filter((item) =>
+    configured ? item.goal?.status === "active" && !item.examPassed : item.source.active === true
+  );
+  const results: TodayCard[] = tracks.filter((item) => item.examPassed).map((item) => ({
+    id: `${item.track}:result`,
+    track: item.track,
+    kind: "result",
+    title: null,
+    label: "result",
+    reason: "exam_passed",
+    minutes: 2,
+    href: "#goals",
+    done: false,
+  }));
+  const restDay = !!saved && saved.restDays.includes(isoWeekday(date));
 
-  const minutes = clamp(Math.max(0, ...active.map((item) => item.minutes)) || DEFAULT_MINUTES, MIN_BLOCK, 240);
+  const minutes = clamp(
+    saved?.minutes || Math.max(0, ...active.map((item) => item.minutes)) || DEFAULT_MINUTES,
+    MIN_BLOCK,
+    240,
+  );
   const { urgent, later } = homeworkCards(input.homework, now);
   // Overdue homework always shows; the rest stops at half the day.
   const homework = urgent.filter((card, index) =>
@@ -272,7 +410,7 @@ export const planLearnerToday = (input: { snapshot: unknown; homework: HomeworkI
       a.lastActive.localeCompare(b.lastActive) ||
       PLAN_TRACKS.indexOf(a.track) - PLAN_TRACKS.indexOf(b.track)
     )
-    .slice(0, Math.max(0, Math.floor(left / MIN_BLOCK)));
+    .slice(0, restDay ? 0 : Math.max(0, Math.floor(left / MIN_BLOCK)));
   const spare = left - chosen.length * MIN_BLOCK;
   const weightSum = chosen.reduce((sum, item) => sum + item.weight, 0);
 
@@ -307,16 +445,41 @@ export const planLearnerToday = (input: { snapshot: unknown; homework: HomeworkI
     return cards;
   });
 
-  const cards = [...homework, ...(review ? [review] : []), ...blocks];
+  const cards = [...results, ...homework, ...(review ? [review] : []), ...blocks];
+  const targetOf = (item: (typeof tracks)[number]): string | null =>
+    configured ? item.goal?.target ?? null : text(item.source.target) || (typeof item.source.target === "number" ? String(item.source.target) : null);
+  const targets = new Map(tracks.map((item) => [item.track, targetOf(item)]));
   return {
     date,
     minutes,
     cards,
     done_count: cards.filter((card) => card.done).length,
     later: [...postponed, ...later].slice(0, 10),
-    exams: active.flatMap((item) => item.examDate ? [{ track: item.track, date: item.examDate, days: item.days! }] : [])
+    exams: active.flatMap((item) => item.examDate ? [{ track: item.track, date: item.examDate, days: item.days!, target: targets.get(item.track) ?? null }] : [])
       .sort((a, b) => a.days - b.days),
     unavailable: Array.isArray(snapshot.unavailable) ? snapshot.unavailable.filter((name): name is string => typeof name === "string") : [],
+    rest_day: restDay,
+    streak: Array.isArray(snapshot.active_days)
+      ? streakFrom(snapshot.active_days.filter((day): day is string => isDate(day)), date)
+      : null,
+    forecasts: forecastsFrom(snapshot.mocks, targets),
+    mistakes: mistakesFrom(snapshot.mistakes),
+    goals: saved
+      ? {
+        configured,
+        daily_minutes: minutes,
+        rest_days: saved.restDays,
+        tracks: configured ? saved.tracks : tracks.filter((item) => item.source.active === true).map((item) => {
+          const suggested = item.source.suggested_date ?? item.source.exam_date;
+          return {
+            track: item.track,
+            target: targetOf(item),
+            exam_date: isDate(suggested) && suggested >= date ? suggested : null,
+            status: "active" as const,
+          };
+        }),
+      }
+      : null,
   };
 };
 

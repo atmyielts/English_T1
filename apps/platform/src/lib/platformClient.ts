@@ -140,11 +140,11 @@ export type StudentCenterAccess = {
 export type TodayTrack = 'english' | 'ielts' | 'sat' | 'maths';
 export type TodayReason =
   | 'homework_overdue' | 'homework_today' | 'homework_tomorrow' | 'homework_soon'
-  | 'review_due' | 'fix_mistake' | 'weakest' | 'new_skill' | 'exam_soon' | 'planned' | 'not_started_today';
+  | 'review_due' | 'fix_mistake' | 'weakest' | 'new_skill' | 'exam_soon' | 'planned' | 'not_started_today' | 'exam_passed';
 export type TodayCard = {
   id: string;
   track: TodayTrack | 'homework' | 'review';
-  kind: 'homework' | 'review' | 'activity' | 'start';
+  kind: 'homework' | 'review' | 'activity' | 'start' | 'result';
   title: string | null;
   label: string;
   reason: TodayReason;
@@ -162,9 +162,29 @@ export type TodayPlan = {
   cards: TodayCard[];
   done_count: number;
   later: TodayCard[];
-  exams: Array<{ track: TodayTrack; date: string; days: number }>;
+  exams: Array<{ track: TodayTrack; date: string; days: number; target?: string | null }>;
   unavailable: TodayTrack[];
+  rest_day?: boolean;
+  streak?: { days: number; today: boolean } | null;
+  forecasts?: TodayForecast[];
+  mistakes?: TodayMistake[];
+  goals?: TodayGoals | null;
 };
+export type TodayGoalStatus = 'active' | 'paused' | 'done';
+export type TodayGoal = { track: TodayTrack; target: string | null; exam_date: string | null; status: TodayGoalStatus };
+export type TodayGoals = { configured: boolean; daily_minutes: number; rest_days: number[]; tracks: TodayGoal[] };
+export type TodayForecast = { track: 'ielts' | 'sat'; current: number; next: number; low: number; high: number; mocks: number; target: string | null };
+export type TodayMistake = { id: string; track: 'english' | 'ielts' | 'sat'; label: string; detail: string | null; at: string; href: string };
+export type SaveGoalsBody = { daily_minutes: number; rest_days: number[]; tracks: TodayGoal[] };
+
+/** Thrown when goals can't be saved; `code` is the server's reason, e.g. 'invalid_target'. */
+export class GoalsSaveError extends Error {
+  readonly code: string;
+  constructor(code: string) {
+    super(code);
+    this.code = code;
+  }
+}
 
 export type StudentCenterDashboard = {
   identity: { id: string; email: string | null };
@@ -415,6 +435,22 @@ export const studentCenterDashboard = async (accessToken: string): Promise<Stude
     throw new Error(`GET /student-center failed (${res.status}): ${JSON.stringify(details)}`);
   }
   return (await res.json()) as StudentCenterDashboard;
+};
+
+export const saveLearnerGoals = async (accessToken: string, body: SaveGoalsBody): Promise<void> => {
+  const res = await fetch(`${edgeBase}/student-center?action=save-goals`, {
+    method: 'POST',
+    headers: { ...apiHeaders(accessToken), 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(12_000),
+  });
+  if (!res.ok) {
+    const details = await readJsonOrText(res);
+    const code = details && typeof details === 'object' && typeof (details as { error?: unknown }).error === 'string'
+      ? (details as { error: string }).error
+      : 'goals_unavailable';
+    throw new GoalsSaveError(code);
+  }
 };
 
 export const academyVideoProviderHealth = async (

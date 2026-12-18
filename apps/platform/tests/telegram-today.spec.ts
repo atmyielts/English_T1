@@ -71,6 +71,36 @@ test.describe('Telegram Mini App: Today', () => {
     expect(await page.evaluate(() => (window as unknown as { __opened: string[] }).__opened)).toEqual(['https://practice.sat.schood.online/today', 'https://practice.sat.schood.online/reviews']);
   });
 
+  test('goals from #364: no goal editor in Telegram, and a result card or a mistake opens through Telegram', async ({ page }) => {
+    await openTelegramApp(page, {
+      ...todayPlan,
+      exams: [],
+      cards: [
+        { id: 'ielts:result', track: 'ielts', kind: 'result', title: null, label: 'result', reason: 'exam_passed', minutes: 2, href: '#goals', done: false },
+        todayPlan.cards[1],
+      ],
+      done_count: 0,
+      rest_day: true,
+      streak: { days: 6, today: false },
+      forecasts: [],
+      mistakes: [{ id: 'm1', track: 'sat', label: 'Linear equations', detail: null, at: '2026-12-20T10:00:00Z', href: 'https://practice.sat.schood.online/reviews/m1' }],
+      goals: { configured: false, daily_minutes: 30, rest_days: [7], tracks: [] },
+    });
+    const today = page.getByTestId('telegram-today');
+    await expect(today.getByText('Rest day: only review and urgent homework today.')).toBeVisible();
+    await expect(today.getByText(/6-day streak/)).toBeVisible();
+    // Saving goals needs the signed-in page, so Telegram doesn't offer the editor.
+    await expect(today.getByRole('button', { name: /goals/i })).toHaveCount(0);
+    await today.getByRole('link', { name: /How did your IELTS exam go/ }).click();
+    await today.getByText('Mistake book (1)').click();
+    await today.getByRole('link', { name: /Linear equations/ }).click();
+    await expect(page).toHaveURL(/\/telegram/);
+    expect(await page.evaluate(() => (window as unknown as { __opened: string[] }).__opened)).toEqual([
+      `${new URL(page.url()).origin}/today#goals`,
+      'https://practice.sat.schood.online/reviews/m1',
+    ]);
+  });
+
   for (const [label, value] of [['switched off', null], ['an older telegram-app', undefined]] as const) {
     test(`${label}: the home looks as it did`, async ({ page }) => {
       await openTelegramApp(page, value);
