@@ -22,7 +22,8 @@ import { supabase } from '../../lib/supabase';
 import { StudentCurriculumView } from './StudentCurriculumView';
 import {AssignmentAudioPanel} from '../audio/AssignmentAudioPanel';
 import { useStudentClassroomData } from './useStudentClassroomData';
-import { CalendarLinkButton, googleCalendarLink } from '../CalendarLinkButton';
+import { CalendarLinkButton } from '../CalendarLinkButton';
+import { googleCalendarLink } from '../../lib/calendarLinks';
 import { useAcademySwitches } from '../../lib/academySwitches';
 
 type StudentClassroomViewProps = {
