@@ -181,6 +181,7 @@ function App() {
             <Route path="/account" element={<AccountPage />} />
             <Route path="/admin-mfa" element={<AdminMfaPage />} />
             <Route path="/student-center" element={<StudentCenterPage />} />
+            <Route path="/today" element={<StudentCenterPage />} />
             <Route path="/workspace/student" element={<Navigate to="/student-center" replace />} />
             <Route path="/student-workspace" element={<Navigate to="/student-center" replace />} />
             <Route path="/partner" element={<PartnerOfficePage />} />

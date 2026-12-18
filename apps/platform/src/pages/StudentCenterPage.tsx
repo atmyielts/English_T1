@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   ArrowRight,
   Bell,
@@ -20,6 +20,7 @@ import { LanguageSwitcher } from '../components/layout/LanguageSwitcher';
 import { useI18n } from '../i18n';
 import { studentCenterDashboard, type StudentCenterDashboard } from '../lib/platformClient';
 import { supabase } from '../lib/supabase';
+import { TodayPanel } from './TodayPanel';
 import './StudentCenterPage.css';
 
 const CACHE_TTL_MS = 10 * 60_000;
@@ -63,6 +64,7 @@ const Destination: React.FC<DestinationProps> = ({ href, className, ariaLabel, c
 
 export const StudentCenterPage: React.FC = () => {
   const navigate = useNavigate();
+  const { pathname } = useLocation();
   const { locale, t } = useI18n();
   const [dashboard, setDashboard] = useState<StudentCenterDashboard | null>(null);
   const [loading, setLoading] = useState(true);
@@ -78,7 +80,7 @@ export const StudentCenterPage: React.FC = () => {
       const { data } = await supabase.auth.getSession();
       const session = data.session;
       if (!session) {
-        navigate(`/auth?mode=signin&returnTo=${encodeURIComponent('/student-center')}`, { replace: true });
+        navigate(`/auth?mode=signin&returnTo=${encodeURIComponent(pathname)}`, { replace: true });
         return;
       }
       const cached = readCache(session.user.id);
@@ -106,7 +108,7 @@ export const StudentCenterPage: React.FC = () => {
       setLoading(false);
       setRefreshing(false);
     }
-  }, [navigate, t]);
+  }, [navigate, pathname, t]);
 
   useEffect(() => {
     void load();
@@ -198,6 +200,7 @@ export const StudentCenterPage: React.FC = () => {
             </section>
           ) : null}
 
+          {dashboard?.today ? <TodayPanel plan={dashboard.today} /> : (
           <section className="student-center__today" id="today" aria-labelledby="today-title">
             <div className="student-center__section-heading">
               <div><span>{t('studentCenter.today.eyebrow')}</span><h2 id="today-title">{t('studentCenter.today.title')}</h2></div>
@@ -226,6 +229,7 @@ export const StudentCenterPage: React.FC = () => {
               ) : null}
             </div>
           </section>
+          )}
 
           <section className="student-center__learning" id="learning" aria-labelledby="learning-title">
             <div className="student-center__section-heading">

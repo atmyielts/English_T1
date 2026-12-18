@@ -111,7 +111,8 @@ const loadDashboard = async (sb: any, userId: string) => {
     plan_week: { week_start: week.week_start, week_end: week.week_end, progress: week.progress },
     notebook: enrichNotebook(notebookRes.data ?? [], entries),
     activity: {
-      streak_days: computeStreak(activityRows, todayIso()),
+      // Practice days are still stored as UTC days by complete_sat_practice_attempt, so the streak counts in UTC.
+      streak_days: computeStreak(activityRows, new Date().toISOString().slice(0, 10)),
       weekly_minutes: weeklyMinutes,
       weekly_goal_minutes: Number(goals.hours_per_week ?? 3) * 60,
       weekly_attempts: thisWeek.reduce((sum: number, row: any) => sum + Number(row.attempts ?? 0), 0),

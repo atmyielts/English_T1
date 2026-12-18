@@ -29,7 +29,7 @@ const dashboard = {
 
 const seedSession = async (page: Page) => page.context().addCookies([{ name: 'schood-auth', value: encodeURIComponent(JSON.stringify(session)), domain: '127.0.0.1', path: '/', httpOnly: false, sameSite: 'Lax' }]);
 
-const mockStudentCenter = async (page: Page, enabled = true, response: typeof dashboard = dashboard) => {
+const mockStudentCenter = async (page: Page, enabled = true, response: object = dashboard) => {
   await page.route('**/auth/v1/user*', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(session.user) }));
   await page.route('**/functions/v1/**', (route) => {
     const url = route.request().url();
@@ -45,6 +45,82 @@ const mockStudentCenter = async (page: Page, enabled = true, response: typeof da
   await page.route('**/rest/v1/platform_settings*', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ student_center_enabled: enabled }) }));
   await page.route('**/functions/v1/student-center*', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(response) }));
 };
+
+const todayPlan = {
+  date: '2026-12-18', minutes: 45, done_count: 1, unavailable: ['ielts'],
+  exams: [{ track: 'sat', date: '2027-03-13', days: 85 }],
+  cards: [
+    { id: 'homework:1', track: 'homework', kind: 'homework', title: 'Essay: city or countryside', label: 'homework', reason: 'homework_today', minutes: 10, href: 'https://academy.schood.online/academy/student/classrooms/1', done: false, context: 'IELTS Evening', due_at: '2026-12-18T15:00:00.000Z' },
+    { id: 'review', track: 'review', kind: 'review', title: null, label: 'review', reason: 'review_due', minutes: 7, href: 'https://english.schood.online/review', done: false, count: 14, parts: [{ track: 'english', count: 10, href: 'https://english.schood.online/review' }, { track: 'sat', count: 4, href: 'https://practice.sat.schood.online/reviews' }] },
+    { id: 'english:a', track: 'english', kind: 'activity', title: 'Past simple questions', label: 'english_grammar', reason: 'fix_mistake', minutes: 10, href: 'https://english.schood.online/grammar/past-simple', done: true },
+    { id: 'sat:d', track: 'sat', kind: 'activity', title: null, label: 'sat_module', reason: 'planned', minutes: 37, href: 'https://practice.sat.schood.online/today', done: false },
+    { id: 'maths:start', track: 'maths', kind: 'start', title: null, label: 'start', reason: 'not_started_today', minutes: 10, href: 'https://admission.schood.online/', done: false },
+  ],
+  later: [{ id: 'homework:2', track: 'homework', kind: 'homework', title: 'Vocabulary unit 5', label: 'homework', reason: 'homework_soon', minutes: 10, href: 'https://academy.schood.online/academy/student/classrooms/1', done: false, context: 'IELTS Evening', due_at: null }],
+};
+
+test.describe('Today', () => {
+  test('shows one list across services, each task opening its own page', async ({ page }) => {
+    await seedSession(page);
+    await mockStudentCenter(page, true, { ...dashboard, today: todayPlan });
+    await page.goto('/today');
+    const list = page.locator('.student-today');
+    await expect(list.getByRole('heading', { level: 2, name: '45 minutes for today' })).toBeVisible();
+    await expect(list.locator('.student-today__row')).toHaveCount(5);
+    await expect(list.getByText('1 of 5 done')).toBeVisible();
+    await expect(list.getByText('Due today')).toBeVisible();
+    await expect(list.getByText('SAT exam: 85 days left')).toBeVisible();
+    await expect(list.getByRole('link', { name: 'Open: Past simple questions' })).toHaveAttribute('href', 'https://english.schood.online/grammar/past-simple');
+    await expect(list.getByRole('link', { name: 'Open: SAT full module' })).toHaveAttribute('href', 'https://practice.sat.schood.online/today');
+    await expect(list.getByRole('link', { name: 'SAT 4' })).toHaveAttribute('href', 'https://practice.sat.schood.online/reviews');
+    await expect(list.getByRole('link', { name: 'Start: Today’s Maths session' })).toBeVisible();
+    await expect(list.getByRole('status')).toContainText('IELTS');
+    await expect(page.getByRole('heading', { name: 'What is next' })).toHaveCount(0);
+  });
+
+  test('while switched off, the page keeps its earlier list', async ({ page }) => {
+    await seedSession(page);
+    await mockStudentCenter(page, true, { ...dashboard, today: null });
+    await page.goto('/today');
+    await expect(page.getByRole('heading', { name: 'What is next' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Submit reading reflection' })).toBeVisible();
+    await expect(page.locator('.student-today')).toHaveCount(0);
+  });
+
+  test('a learner with no plan is pointed to choosing one', async ({ page }) => {
+    await seedSession(page);
+    await mockStudentCenter(page, true, { ...dashboard, today: { ...todayPlan, cards: [], later: [], exams: [], unavailable: [], done_count: 0 } });
+    await page.goto('/today');
+    await expect(page.getByRole('link', { name: 'Choose what to learn' })).toHaveAttribute('href', '/plans');
+  });
+
+  test('a signed-out visitor returns to Today after signing in', async ({ page }) => {
+    await mockStudentCenter(page);
+    await page.goto('/today');
+    await expect(page).toHaveURL(/\/auth\?.*today/);
+  });
+
+  for (const locale of ['en', 'uz', 'ru']) {
+    for (const width of [390, 1440]) {
+      test(`fits at ${width}px in ${locale}`, async ({ page }, testInfo) => {
+        await page.setViewportSize({ width, height: 900 });
+        await page.addInitScript((value) => localStorage.setItem('schood.locale', value), locale);
+        await seedSession(page);
+        await mockStudentCenter(page, true, { ...dashboard, today: todayPlan });
+        await page.goto('/today');
+        await expect(page.locator('.student-today__row')).toHaveCount(5);
+        await expect(page.locator('.student-today')).not.toContainText(/today\.|\{/);
+        const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+        expect(overflow).toBeLessThanOrEqual(1);
+        for (const link of await page.locator('.student-today .student-center__round-action').all()) {
+          const box = await link.boundingBox();
+          expect(Math.min(box?.width ?? 0, box?.height ?? 0)).toBeGreaterThanOrEqual(44);
+        }
+        await page.locator('.student-today').screenshot({ path: testInfo.outputPath(`today-${locale}-${width}.png`) });
+      });
+    }
+  }
+});
 
 test.describe('Student Center route and responsive contract', () => {
   test('startup latency benchmark with fixed backend delays', async ({ page }) => {

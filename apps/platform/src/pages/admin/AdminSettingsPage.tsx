@@ -52,6 +52,7 @@ export const AdminSettingsPage: React.FC = () => {
         writing_ai_enabled: settings.writing_ai_enabled,
         writing_ai_daily_limit: settings.writing_ai_daily_limit,
         student_center_enabled: settings.student_center_enabled,
+        ...(typeof settings.learner_today_enabled === 'boolean' ? { learner_today_enabled: settings.learner_today_enabled } : {}),
         classroom_v2_enabled: settings.classroom_v2_enabled,
         academy_video_provider: settings.academy_video_provider,
         academy_video_uploads_enabled: settings.academy_video_uploads_enabled,
@@ -123,6 +124,12 @@ export const AdminSettingsPage: React.FC = () => {
               <input type="checkbox" className="mt-1" checked={settings.student_center_enabled} onChange={(event) => setSettings((previous) => previous && { ...previous, student_center_enabled: event.target.checked })} />
               <span><strong className="block text-gray-900">Student Center</strong><span className="text-xs text-gray-600">Canonical cross-service learner command centre at /student-center.</span></span>
             </label>
+            {typeof settings.learner_today_enabled === 'boolean' ? (
+              <label className="rounded-xl border border-gray-200 p-3 inline-flex items-start gap-3 text-sm text-gray-700">
+                <input type="checkbox" className="mt-1" checked={settings.learner_today_enabled} onChange={(event) => setSettings((previous) => previous && { ...previous, learner_today_enabled: event.target.checked })} />
+                <span><strong className="block text-gray-900">Today</strong><span className="text-xs text-gray-600">One daily list across English, IELTS, SAT, Maths and homework, at /today. Needs Student Center on.</span></span>
+              </label>
+            ) : null}
             <label className="rounded-xl border border-gray-200 p-3 inline-flex items-start gap-3 text-sm text-gray-700">
               <input type="checkbox" className="mt-1" checked={settings.classroom_v2_enabled} onChange={(event) => setSettings((previous) => previous && { ...previous, classroom_v2_enabled: event.target.checked })} />
               <span><strong className="block text-gray-900">Classroom 2.0</strong><span className="text-xs text-gray-600">Role-safe course, live-session, work, progress, and people navigation.</span></span>
