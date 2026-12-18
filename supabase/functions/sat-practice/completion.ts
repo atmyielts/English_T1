@@ -1,4 +1,6 @@
 import { isCorrectAnswer, isObject } from "../_shared/sat-practice-core.ts";
+import { returnAcademyScore } from "../_shared/academy-score-return.ts";
+import { SHORT_SETS, shortSetQuestionIds } from "../_shared/sat-practice-short-sets.ts";
 
 export class AttemptError extends Error {
   // `code` lets the app show the message in the learner's language.
@@ -157,5 +159,24 @@ export async function submitAttempt(
     data.questions = [];
     return data;
   }
+  // First completion of a fixed short set: return the score to a linked Academy
+  // assignment (off unless academy_score_return_enabled; never fails the drill).
+  if (attempt.status !== "scored") {
+    const slug = shortSetSlug(data.attempt.question_ids ?? ids);
+    if (slug) {
+      await returnAcademyScore(sb, {
+        userId, service: "sat_practice", ref: `short-set/${slug}`, attemptRef: attemptId,
+        score: typeof data.attempt.score_raw === "number" ? data.attempt.score_raw : null,
+        maxScore: ids.length, completedAt: data.attempt.scored_at ?? undefined,
+      });
+    }
+  }
   return data;
+}
+
+/** The short-set slug whose fixed questions this drill used, if any. */
+export function shortSetSlug(questionIds: unknown): string | null {
+  if (!Array.isArray(questionIds) || questionIds.length !== 4) return null;
+  const key = questionIds.join(",");
+  return SHORT_SETS.find((set) => shortSetQuestionIds(set.slug).join(",") === key)?.slug ?? null;
 }

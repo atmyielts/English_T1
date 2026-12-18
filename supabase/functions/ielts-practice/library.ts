@@ -1,3 +1,5 @@
+import { returnAcademyScore } from '../_shared/academy-score-return.ts';
+
 type JsonObject = Record<string, unknown>;
 
 const normaliseAnswer = (value: string) => value.normalize('NFC').trim().replace(/[‘’]/g, "'").replace(/\s+/g, ' ').toLowerCase();
@@ -68,5 +70,11 @@ export async function practiceLibraryRequest(db: any, userId: string, method: st
     p_user_id: userId, p_set_slug: match[1], p_correct: graded?.score ?? null, p_total: graded?.total ?? null,
   });
   if (writeError) throw new Error('Failed to record IELTS practice progress');
+  // Return the result to a linked Academy assignment (off unless the switch is on;
+  // records once per learner and assignment, never fails the review).
+  await returnAcademyScore(db, {
+    userId, service: 'ielts_practice', ref: `library/${match[1]}`, attemptRef: `library:${match[1]}`,
+    score: graded?.score ?? null, maxScore: graded?.total ?? null,
+  });
   return { status: 200, body: { review: graded ?? data.review_content } };
 }

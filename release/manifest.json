@@ -1,43 +1,77 @@
 {
   "schemaVersion": 1,
-  "releaseId": "learner-goals",
+  "releaseId": "academy-centre-classes-dec19",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
+    "academy",
     "platform"
   ],
   "migrations": [
-    "20261219100000_learner_goals.sql"
+    "20261219300000_academy_centre_switches.sql"
   ],
   "edgeFunctions": [
-    "student-center"
-  ],
-  "sharedEdgeConsumers": [
-    "student-center"
+    "academy",
+    "ielts-practice",
+    "platform-settings",
+    "sat-practice"
   ],
   "workers": [],
-  "requiredSecrets": [],
+  "requiredSecrets": [
+    "ACADEMY_AUDIO_ENCRYPTION_KEY",
+    "GMAIL_SMTP_APP_PASSWORD",
+    "GMAIL_SMTP_EMAIL",
+    "SITE_URL"
+  ],
   "rolloutOrder": [
     "pages",
-    "migration:20261219100000_learner_goals.sql",
-    "function:student-center"
+    "migration:20261219300000_academy_centre_switches.sql",
+    "secret:ACADEMY_AUDIO_ENCRYPTION_KEY",
+    "secret:GMAIL_SMTP_APP_PASSWORD",
+    "secret:GMAIL_SMTP_EMAIL",
+    "secret:SITE_URL",
+    "function:platform-settings",
+    "function:academy",
+    "function:sat-practice",
+    "function:ielts-practice"
   ],
   "manualFollowUps": [
-    "Needs the learner-today release (20261218090000_learner_today.sql) applied first; this migration rewrites learner_today_snapshot.",
-    "Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed.",
-    "After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261219100000_learner_goals.sql. It adds two empty tables (learner_core_settings, learner_tracks), save_learner_goals, and a new learner_today_snapshot; everything stays behind learner_today_enabled.",
-    "Then supabase functions deploy student-center --project-ref bbjawctnqrufvnesdsel. Without the migration, saving goals answers today_disabled and the page hides the editor's results; nothing else changes.",
-    "Not part of this release, still pending from earlier merges: the learner-today release (#361) and schood-ai-plans-and-credit-sources-dec17 (#363). Each keeps its own steps in its pull request and git history (git show 1417e502:release/manifest.json)."
+    "Three Academy features for learning centres, each behind its own switch in public.platform_settings, all off: academy_score_return_enabled (a finished English Hub, IELTS Practice or SAT Practice activity writes its score onto the learner's Academy submission), academy_quick_start_enabled (the 'Quick start' page in Academy's office: import a class, assign a practice set, see scores) and academy_calendar_links_enabled (.ics files with class sessions, homework deadlines and exam dates, built on request). They are turned on in schood.online Admin settings once the column exists. A missing column reads as off everywhere, so every step below is safe in any order; nothing new is stored, scheduled or deployed as a new function.",
+    "STOP FIRST: wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed. Check that the Data API answers 200 before and after every step and leave 30 minutes between steps.",
+    "Pages: merging publishes academy (Quick start page, calendar buttons, per-homework Google Calendar links, all hidden while the switches are off or missing) and platform (three new checkboxes in Admin settings, shown only once the column exists).",
+    "Database, after Pages: supabase db push --linked from an isolated copy of supabase/ that holds only the installed migrations plus 20261219300000_academy_centre_switches.sql. Run it with --dry-run first: it must list only that file. The nine pending #220 payment migrations (20261010162000-20261010174000), #361's 20261218090000_learner_today.sql, #364's 20261219100000_learner_goals.sql and #363's three Schood AI migrations must not be in that copy unless they were applied on their own first. It adds three boolean columns, not null, default false, to public.platform_settings and nothing else; it may be run twice.",
+    "Secrets: none new, and none read by the new code. The release check lists four that academy already reads; they are set and must stay as they are. Confirm with supabase secrets list (names only) and leave supabase secrets set GMAIL_SMTP_EMAIL=, supabase secrets set GMAIL_SMTP_APP_PASSWORD=, supabase secrets set SITE_URL= and supabase secrets set ACADEMY_AUDIO_ENCRYPTION_KEY= alone. A new audio key would make stored recordings unreadable.",
+    "Function 1: supabase functions deploy platform-settings --project-ref bbjawctnqrufvnesdsel (it saves the three switches). #361's platform-settings change is on main too, so this deploy also ships it; that is safe while its column is missing (the switch reads as off).",
+    "Function 2, together: supabase functions deploy academy --project-ref bbjawctnqrufvnesdsel and supabase functions deploy teacher-studio --project-ref bbjawctnqrufvnesdsel (teacher-studio serves academy's code under a second name and must always be deployed with it). New: the academy_calendar action (404 while the switch is off) and create_assignment accepting a linked Schood activity. #363's academy change (Schood AI products not grantable) ships with it; that is safe on its own.",
+    "Function 3: supabase functions deploy sat-practice --project-ref bbjawctnqrufvnesdsel and supabase functions deploy ielts-practice --project-ref bbjawctnqrufvnesdsel. They return scores for SAT short sets and the IELTS practice library. sat-practice also carries #361's change, which is safe while its column is missing.",
+    "Function 4, the English Hub skills that record evaluated attempts through _shared/english-learning.ts (score return for English activities only starts once each is redeployed): supabase functions deploy grammar-remediation --project-ref bbjawctnqrufvnesdsel, supabase functions deploy hub --project-ref bbjawctnqrufvnesdsel, supabase functions deploy immersion-missions --project-ref bbjawctnqrufvnesdsel, supabase functions deploy listening-content --project-ref bbjawctnqrufvnesdsel, supabase functions deploy reading-articles --project-ref bbjawctnqrufvnesdsel, supabase functions deploy speaking-studio --project-ref bbjawctnqrufvnesdsel, supabase functions deploy vocabulary-notebook --project-ref bbjawctnqrufvnesdsel, supabase functions deploy writing-workbench --project-ref bbjawctnqrufvnesdsel. Before each, compare the live version with main: deploying publishes everything merged since its last deploy. The other importers of english-learning.ts (admin-english-content, admin-english-ops, content-registry, english-intensive, english-mastery, feedback-engine, learning-attempts, learning-profile-v3, recommendations) do not record evaluated attempts and need no deploy for this release.",
+    "Turning on: academy_quick_start_enabled and academy_calendar_links_enabled need only Pages and the academy/teacher-studio deploy. Turn on academy_score_return_enabled only after the functions of steps 3 and 4 are live, then check one linked assignment with a test learner (see verification). Score return never fails a learner's attempt: any error is logged and swallowed, and a teacher's mark is never overwritten.",
+    "NOT PART OF THIS RELEASE, carried over from #363 (Schood AI plans and credit sources) and #361 (learner-today), whose manifests this one replaces on main: their pending database, secret, function and worker steps, verification and rollback are unchanged and still held by those PRs. Read them in release/manifest.json at commit 1417e502 before any of their steps; above all, never deploy schood-ai or the schood-coach-bots worker or schedule any Schood AI job before #363's STOP condition is met, and keep their migrations out of this release's isolated push.",
+    "NOT PART OF THIS RELEASE, also still pending: the learner-goals release (#364, migration 20261219100000_learner_goals.sql and the student-center function), which needs #361's learner-today migration applied first. Its steps, verification and rollback are in #364 and in git show f2a789eb:release/manifest.json. Keep 20261219100000_learner_goals.sql out of this release's isolated push as well."
   ],
   "verification": [
-    "With Today off: /today shows the earlier list and no goals editor; POST student-center?action=save-goals answers 403 today_disabled.",
-    "With Today on: Set goals saves, the plan reloads with the chosen services, minutes and exam countdowns; each service's own goal (English CEFR, IELTS band, SAT score and date, Maths points and date) shows the same values.",
-    "A rest day shows only review and urgent homework; an exam date that passed in the last 30 days shows 'How did your exam go?'.",
-    "Streak, mock forecast and mistake book appear only when there is data; Student Center progress shows SAT 1400 as 88%, not 1400%."
+    "supabase migration list --linked shows 20261219300000_academy_centre_switches.sql applied and the 9 #220 payment migrations still pending; select academy_score_return_enabled, academy_quick_start_enabled, academy_calendar_links_enabled from public.platform_settings returns false, false, false.",
+    "With every switch off: academy.schood.online shows no Quick start item and no calendar buttons; POST /functions/v1/academy?action=academy_calendar answers 404; finishing a SAT short set, an IELTS library set or an English Hub lesson behaves as before.",
+    "Quick start on (staff account): office shows Quick start first; a class can be picked or imported, a SAT short set assigned and its gradebook rows shown, at 390px and desktop, in en/uz/ru.",
+    "Calendar links on: the staff 'Add to calendar' button downloads schood-academy.ics that opens in Google Calendar and on a phone; a learner's file holds only their own classes.",
+    "Score return on: assign a SAT short set to a test class, finish it as a test learner, and the submission shows the score once in the gradebook; finishing it again does not change it; a learner outside the class gets nothing."
   ],
-  "rollback": [
-    "Turn learner_today_enabled off in Admin settings: the snapshot returns null and saving is refused.",
-    "Redeploy the previous student-center. The two new tables can stay; they are empty until learners save goals.",
-    "To restore the previous snapshot function, re-run the learner_today_snapshot definition from 20261218090000_learner_today.sql."
+  "rollback": {
+    "pages": "Cloudflare Pages: roll academy and platform back to their previous deployments; everything new is hidden while the switches are off.",
+    "migration": "Additive; leave the columns. Turning the three switches off in Admin settings stops each feature at once (within 60 seconds for score return).",
+    "function": "Redeploy platform-settings, academy, teacher-studio, sat-practice, ielts-practice and the English functions from the previous main commit. Scores already written stay on their submissions; teachers can change them as usual."
+  },
+  "sharedEdgeConsumers": [
+    "academy",
+    "sat-practice",
+    "ielts-practice",
+    "grammar-remediation",
+    "hub",
+    "immersion-missions",
+    "listening-content",
+    "reading-articles",
+    "speaking-studio",
+    "vocabulary-notebook",
+    "writing-workbench"
   ]
 }

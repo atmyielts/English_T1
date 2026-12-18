@@ -1,3 +1,5 @@
+import { returnAcademyScore } from "./academy-score-return.ts";
+
 type JsonRecord = Record<string, unknown>;
 
 export type AuthedContext = {
@@ -1225,6 +1227,15 @@ export const reopenMasteryFromTransferFailure = async (
   return reopened;
 };
 
+/** Correct out of total when the skill counted answers; otherwise the correctness ratio out of 100. */
+export const englishAttemptMark = (metadata: JsonRecord | null | undefined, correctnessRatio: number) => {
+  const correct = toNumber(metadata?.correct);
+  const total = toNumber(metadata?.total);
+  if (correct !== null && total !== null && total > 0 && correct >= 0 && correct <= total) return { score: correct, maxScore: total };
+  if (!Number.isFinite(correctnessRatio)) return { score: null, maxScore: null };
+  return { score: Math.round(Math.min(1, Math.max(0, correctnessRatio)) * 100), maxScore: 100 };
+};
+
 export const recordEvaluatedAttempt = async (
   sb: any,
   input: {
@@ -1359,6 +1370,16 @@ export const recordEvaluatedAttempt = async (
     userId: input.userId,
     languageId: input.languageId,
     products: input.products,
+  });
+  // A linked Academy assignment gets this result once (off unless
+  // academy_score_return_enabled; never fails the learner's attempt).
+  await returnAcademyScore(sb, {
+    userId: input.userId,
+    service: "english_hub",
+    ref: `${input.serviceKey}/${String(input.contentItem.source_ref ?? "")}`,
+    attemptRef: attemptId,
+    ...englishAttemptMark(input.metadata, input.score.correctnessRatio),
+    completedAt: nowIso,
   });
 
   return {
