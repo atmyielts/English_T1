@@ -57,6 +57,10 @@ export type PlatformSettings = {
   telegram_parent_report_enabled?: boolean;
   telegram_app_today_enabled?: boolean;
   telegram_voice_practice_enabled?: boolean;
+  /** Academy centre switches; absent until the database has them. */
+  academy_score_return_enabled?: boolean;
+  academy_quick_start_enabled?: boolean;
+  academy_calendar_links_enabled?: boolean;
   classroom_v2_enabled: boolean;
   academy_video_provider: 'cloudflare_stream';
   academy_video_uploads_enabled: boolean;

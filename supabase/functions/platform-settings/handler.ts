@@ -18,6 +18,9 @@ type SettingsUpdate = Partial<{
   telegram_parent_report_enabled?: boolean;
   telegram_app_today_enabled?: boolean;
   telegram_voice_practice_enabled?: boolean;
+  academy_score_return_enabled?: boolean;
+  academy_quick_start_enabled?: boolean;
+  academy_calendar_links_enabled?: boolean;
   classroom_v2_enabled: boolean;
   academy_video_provider: 'cloudflare_stream';
   academy_video_uploads_enabled: boolean;
@@ -247,6 +250,11 @@ export const handlePlatformSettings = async (req: Request): Promise<Response> =>
         'telegram_voice_practice_enabled',
       ] as const) {
         if (typeof body[key] === 'boolean') patch[key] = body[key];
+      }
+      // Academy centre switches (absent until migration 20261219300000 is applied).
+      for (const key of ['academy_score_return_enabled', 'academy_quick_start_enabled', 'academy_calendar_links_enabled'] as const) {
+        const value = body[key];
+        if (typeof value === 'boolean') patch[key] = value;
       }
       if (typeof body.classroom_v2_enabled === 'boolean') {
         patch.classroom_v2_enabled = body.classroom_v2_enabled;

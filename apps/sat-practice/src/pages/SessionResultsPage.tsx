@@ -10,6 +10,9 @@ import { savedAnswerText, savedFeedback } from '../lib/saved-feedback';
 import { domainLabel, questionTaxonomy, skillLabel } from '../lib/labels';
 import { answerFormatOf, type OfficialDomain } from '../lib/content';
 import { useAppT, useErrorText } from '../i18n';
+import { useI18n } from '../../../../packages/service-i18n/src/i18n.tsx';
+import { normalizeResult, ShareResultCard } from '../../../../packages/result-share/src/index.ts';
+import { SAT_CARD_ART, resultShareEnabled, resultShareTracker } from '../lib/resultShare';
 
 export const SessionResultsPage = () => {
   const t = useAppT();
@@ -28,6 +31,7 @@ export const SessionResultsPage = () => {
 
 const ResultsWorkspace = ({ accessToken, attemptId }: { accessToken: string; attemptId: string }) => {
   const t = useAppT();
+  const { locale } = useI18n();
   const errorText = useErrorText();
   const [attempt, setAttempt] = useState<Attempt | null>(null);
   const [questions, setQuestions] = useState<SatQuestion[]>([]);
@@ -65,6 +69,8 @@ const ResultsWorkspace = ({ accessToken, attemptId }: { accessToken: string; att
     return [...map.entries()];
   }, [attempt, questions, immutableResult]);
   const used = timing ? timing.elapsed_seconds : null;
+  // Only a scored attempt's own numbers ("18/22"), never a scaled SAT score.
+  const shareResult = scored ? normalizeResult({ kind: 'sat_practice', correct: attempt!.score_raw ?? 0, total }) : null;
   return (
     <div className="app-shell">
       <PracticeTopNav />
@@ -81,6 +87,14 @@ const ResultsWorkspace = ({ accessToken, attemptId }: { accessToken: string; att
           <div className="row-actions">
             <Link className="btn solid" to="/notebook">{t('results.openNotebook')}</Link>
             <Link className="btn ghost" to="/plan">{t('results.toPlan')}</Link>
+            {resultShareEnabled && shareResult ? (
+              <ShareResultCard
+                result={shareResult}
+                locale={locale}
+                art={SAT_CARD_ART}
+                onShare={(channel, format) => resultShareTracker.shared(shareResult, channel, format, accessToken)}
+              />
+            ) : null}
             <AskSchoodAI source="sat-practice" session={attemptId}/>
           </div>
         </header>

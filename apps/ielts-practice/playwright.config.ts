@@ -27,6 +27,8 @@ export default defineConfig({
       VITE_SUPABASE_ANON_KEY: 'ielts-practice-route-smoke-anon-key',
       VITE_PLATFORM_URL: '',
       VITE_DISABLE_PAYWALL: 'false',
+      // Result cards are off in production until the switch is set; the suite covers them on.
+      VITE_RESULT_SHARE_CARDS: 'true',
     },
   },
 });

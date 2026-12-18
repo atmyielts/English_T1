@@ -8,9 +8,11 @@ export type JourneyEventName =
   | 'signup_started'
   | 'pricing_viewed'
   | 'checkout_started'
-  | 'authenticated_return_completed';
+  | 'authenticated_return_completed'
+  | 'result_card_shared'
+  | 'result_card_opened';
 
-export type JourneySurface = 'platform' | 'english_hub';
+export type JourneySurface = 'platform' | 'english_hub' | 'ielts_practice' | 'sat_practice';
 
 type JourneyTrackerConfig = {
   endpoint: string;

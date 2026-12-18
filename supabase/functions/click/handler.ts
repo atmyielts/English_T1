@@ -31,6 +31,12 @@ import {
   type ClickOpsAlertSeverity,
   notifyClickOperators,
 } from "./ops-alerts.ts";
+import {
+  ClickEgressError,
+  type ClickEgressErrorCode,
+  clickMerchantFetchFor,
+  planClickEgress,
+} from "../_shared/click-egress.ts";
 
 // ---------------------------------------------------------------------------
 // Types
@@ -336,6 +342,12 @@ const getClickMerchantUserId = (): string | null =>
 const clickConfiguration = () =>
   inspectClickConfiguration((key) => Deno.env.get(key));
 
+// Optional static-IP proxy for outgoing Merchant API calls. Unset = direct.
+const getClickEgressProxyUrl = (): string | undefined =>
+  Deno.env.get("CLICK_EGRESS_PROXY_URL");
+const clickMerchantFetch = () =>
+  clickMerchantFetchFor(getClickEgressProxyUrl());
+
 // Config the frontend needs to render the embedded card-payment widget
 // (https://my.click.uz/pay/checkout.js) as an alternative to the hosted
 // services/pay redirect. service_id / merchant_id / merchant_user_id are
@@ -434,7 +446,12 @@ const normalizeClickPaymentStatus = (statusCode: unknown): string => {
 
 const fetchClickStatusFromApi = async (
   clickTransId: string,
-): Promise<{ ok: boolean; status: string; raw: any }> => {
+): Promise<{
+  ok: boolean;
+  status: string;
+  raw: any;
+  egressError?: ClickEgressErrorCode;
+}> => {
   const merchantUserId = Deno.env.get("CLICK_MERCHANT_USER_ID");
   const secretKey = Deno.env.get("CLICK_SECRET_KEY");
   const serviceId = Deno.env.get("CLICK_SERVICE_ID");
@@ -451,7 +468,7 @@ const fetchClickStatusFromApi = async (
     const url = `${CLICK_MERCHANT_API_BASE}/payment/status/${serviceId}/${
       encodeURIComponent(clickTransId)
     }`;
-    const res = await fetch(url, {
+    const res = await clickMerchantFetch()(url, {
       method: "GET",
       headers: { "Auth": authHeader, "Content-Type": "application/json" },
     });
@@ -460,6 +477,15 @@ const fetchClickStatusFromApi = async (
     const status = normalizeClickPaymentStatus((raw as any)?.payment_status);
     return { ok: true, status, raw };
   } catch (err) {
+    // A proxy failure is "no answer from CLICK": the payment stays as it is.
+    if (err instanceof ClickEgressError) {
+      return {
+        ok: false,
+        status: "pending",
+        raw: { error: "click_egress_unavailable", egress_error: err.code },
+        egressError: err.code,
+      };
+    }
     return {
       ok: false,
       status: "pending",
@@ -1212,6 +1238,31 @@ const scheduleClickOpsAlert = (
   );
 };
 
+// Never throws: an alert problem must not change the status response.
+const reportClickEgressFailure = (
+  supabase: any,
+  code: ClickEgressErrorCode,
+  paymentId: string,
+): void => {
+  const plan = planClickEgress(getClickEgressProxyUrl());
+  console.error("click_egress_failed", {
+    egress_error: code,
+    proxy: plan.mode === "proxy" ? plan.proxy.label : plan.mode,
+    payment_id: paymentId,
+  });
+  try {
+    scheduleClickOpsAlert(supabase, "merchant_api_egress_failed", "warn", {
+      action: "status",
+      payment_id: paymentId,
+      egress_error: code,
+    });
+  } catch (error) {
+    console.error("click_egress_alert_failed", {
+      error: error instanceof Error ? error.message : String(error),
+    });
+  }
+};
+
 const recordClickCallbackEvent = (
   supabase: any,
   event: {
@@ -1759,6 +1810,7 @@ export const handleClickRequest = async (req: Request, clientOverride?: any): Pr
         hosted_payment_ready: readiness.hostedPaymentReady,
         card_payment_ready: readiness.cardPaymentReady,
         missing_configuration: readiness.missing,
+        merchant_api_egress: planClickEgress(getClickEgressProxyUrl()).mode,
       });
     }
 
@@ -2359,6 +2411,9 @@ export const handleClickRequest = async (req: Request, clientOverride?: any): Pr
 
         if (clickTransId && !looksLikeUuid(clickTransId)) {
           const checked = await fetchClickStatusFromApi(clickTransId);
+          if (checked.egressError) {
+            reportClickEgressFailure(supabase, checked.egressError, payment.id);
+          }
           if (checked.ok) {
             normalized = checked.status;
             usedStatusId = clickTransId;

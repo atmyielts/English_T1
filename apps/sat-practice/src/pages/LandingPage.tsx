@@ -6,6 +6,10 @@ import { PublicExamHeader } from '../../../../packages/service-design/src/Public
 import { PLATFORM_URL, SAT_PLAYBOOK_URL, SAT_SIMULATOR_URL } from '../lib/constants';
 import { useAccess } from '../lib/useAccess';
 import { useAppT } from '../i18n';
+import { SharedResultBanner } from '../../../../packages/result-share/src/index.ts';
+import { buildPlatformUrl } from '../lib/platformUrls';
+import { resultShareEnabled, resultShareTracker } from '../lib/resultShare';
+import { SAT_PRACTICE_PRODUCT_SLUG } from '../lib/constants';
 import '../landing.css';
 
 const COPY = {
@@ -47,6 +51,11 @@ export const LandingPage = () => {
   const { locale } = useI18n();
   const copy = COPY[locale];
   const { status } = useAccess();
+  const shareSignUpHref = buildPlatformUrl(
+    '/auth',
+    typeof window === 'undefined' ? '/dashboard' : `${window.location.origin}/dashboard`,
+    { mode: 'signup', product: SAT_PRACTICE_PRODUCT_SLUG },
+  );
 
   return <div className="landing-page sat-practice-landing">
     <PublicExamHeader tone="sat"
@@ -68,6 +77,17 @@ export const LandingPage = () => {
     />
 
     <main>
+      {resultShareEnabled && status !== 'authenticated' ? (
+        <div className="sat-landing-frame">
+          <SharedResultBanner
+            kind="sat_practice"
+            locale={locale}
+            search={typeof window === 'undefined' ? '' : window.location.search}
+            signUpHref={shareSignUpHref}
+            onArrive={resultShareTracker.opened}
+          />
+        </div>
+      ) : null}
       <section className="sat-public-stage">
         <div className="sat-landing-frame sat-public-intro">
           <div>
