@@ -50,6 +50,8 @@ export type PlatformSettings = {
   writing_ai_enabled: boolean;
   writing_ai_daily_limit: number;
   student_center_enabled: boolean;
+  /** Absent until the database has the Today switch. */
+  learner_today_enabled?: boolean;
   classroom_v2_enabled: boolean;
   academy_video_provider: 'cloudflare_stream';
   academy_video_uploads_enabled: boolean;
@@ -130,10 +132,41 @@ export type StudentCenterAccess = {
   href: string;
 };
 
+export type TodayTrack = 'english' | 'ielts' | 'sat' | 'maths';
+export type TodayReason =
+  | 'homework_overdue' | 'homework_today' | 'homework_tomorrow' | 'homework_soon'
+  | 'review_due' | 'fix_mistake' | 'weakest' | 'new_skill' | 'exam_soon' | 'planned' | 'not_started_today';
+export type TodayCard = {
+  id: string;
+  track: TodayTrack | 'homework' | 'review';
+  kind: 'homework' | 'review' | 'activity' | 'start';
+  title: string | null;
+  label: string;
+  reason: TodayReason;
+  minutes: number;
+  href: string;
+  done: boolean;
+  context?: string;
+  due_at?: string | null;
+  count?: number;
+  parts?: Array<{ track: TodayTrack; count: number; href: string }>;
+};
+export type TodayPlan = {
+  date: string;
+  minutes: number;
+  cards: TodayCard[];
+  done_count: number;
+  later: TodayCard[];
+  exams: Array<{ track: TodayTrack; date: string; days: number }>;
+  unavailable: TodayTrack[];
+};
+
 export type StudentCenterDashboard = {
   identity: { id: string; email: string | null };
   services: StudentCenterService[];
   next_actions: StudentCenterAction[];
+  /** Null or absent while the Today page is switched off. */
+  today?: TodayPlan | null;
   calendar: StudentCenterCalendarItem[];
   progress: StudentCenterProgress[];
   communications: StudentCenterCommunication[];

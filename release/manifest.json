@@ -1,34 +1,58 @@
 {
   "schemaVersion": 1,
-  "releaseId": "english-hub-guided-pathways",
+  "releaseId": "learner-today",
   "status": "code_ready",
   "backwardCompatible": true,
-  "frontends": ["english-hub"],
-  "migrations": ["20261201180000_english_guided_pathway_progress.sql"],
-  "edgeFunctions": ["english-mastery"],
-  "sharedEdgeConsumers": ["english-mastery", "immersion-missions", "hub"],
+  "frontends": [
+    "platform"
+  ],
+  "migrations": [
+    "20261218090000_learner_today.sql"
+  ],
+  "edgeFunctions": [
+    "student-center",
+    "sat-practice",
+    "platform-settings"
+  ],
+  "sharedEdgeConsumers": [
+    "student-center",
+    "sat-practice"
+  ],
   "workers": [],
-  "requiredSecrets": ["ENGLISH_COURSE_RECORDINGS"],
+  "requiredSecrets": [
+    "AI_ADDON_PRODUCT_ID",
+    "OPENROUTER_API_KEY",
+    "OPENROUTER_BASE_URL",
+    "OPENROUTER_MODEL",
+    "SAT_TUTOR_SERVICE_DAILY_LIMIT"
+  ],
   "rolloutOrder": [
     "pages",
-    "migration:20261201180000_english_guided_pathway_progress.sql",
-    "secret:ENGLISH_COURSE_RECORDINGS",
-    "function:immersion-missions",
-    "function:hub",
-    "function:english-mastery",
-    "verify:english-hub-guided-course"
+    "migration:20261218090000_learner_today.sql",
+    "secret:OPENROUTER_API_KEY",
+    "secret:OPENROUTER_MODEL",
+    "secret:OPENROUTER_BASE_URL",
+    "secret:SAT_TUTOR_SERVICE_DAILY_LIMIT",
+    "secret:AI_ADDON_PRODUCT_ID",
+    "function:platform-settings",
+    "function:sat-practice",
+    "function:student-center",
+    "verify:learner-today"
   ],
   "manualFollowUps": [
-    "After the tracked English Hub Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261201180000_english_guided_pathway_progress.sql.",
-    "The live project already has an empty recordings map. For initial provisioning, use supabase secrets set ENGLISH_COURSE_RECORDINGS='{}'.",
-    "After the migration, run supabase functions deploy immersion-missions and supabase functions deploy hub for the additive project definitions. Then run supabase functions deploy english-mastery to activate the guided pathways on the existing endpoint."
+    "Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed.",
+    "After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261218090000_learner_today.sql. It adds one switch column, off, and one read-only function.",
+    "sat-practice already uses these five secrets for its tutor; nothing new is needed. Run supabase secrets list and confirm each is present before deploying it. Only if one is missing, set it: supabase secrets set OPENROUTER_API_KEY=<existing value>, supabase secrets set OPENROUTER_MODEL=<existing value>, supabase secrets set OPENROUTER_BASE_URL=<existing value>, supabase secrets set SAT_TUTOR_SERVICE_DAILY_LIMIT=<existing value>, supabase secrets set AI_ADDON_PRODUCT_ID=<existing value>.",
+    "Then run supabase functions deploy platform-settings, supabase functions deploy sat-practice and supabase functions deploy student-center.",
+    "Turn on Today in Admin settings only after the checks below pass with a staff account."
   ],
   "verification": [
-    "Verify the existing mastery catalogue and transfer paths still work.",
-    "Verify paid learners can open A2, B1 and B2 study plans, finish a fresh checkpoint and revision, and reach a scheduled recheck. Test skill-level adaptation, project access, reviewer boundaries, and Listening Coming soon."
+    "With Today off: /student-center and /today show the earlier list, finished English tasks are gone from it and each English task opens its own page.",
+    "With Today on: /today shows one list with homework, review and each service's plan for the Tashkent day; one service failing names that service and the rest still show; the student-center call stays under its usual time.",
+    "SAT: a plan generated just after midnight Tashkent time is dated that day, and the streak is unchanged."
   ],
   "rollback": {
-    "frontend": "Roll English Hub Pages back to b0070b6a while a fix is prepared.",
-    "backend": "Restore the previous English function versions if required. Keep the additive migration and learner evidence."
+    "frontend": "Roll the platform Pages project back to the previous deployment. While the switch is off nothing visible changes.",
+    "backend": "Turn Today off in Admin settings (the page falls back at once). Restore the previous student-center and sat-practice versions if required. The column and function can stay."
   }
 }

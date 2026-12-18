@@ -13,6 +13,7 @@ type SettingsUpdate = Partial<{
   writing_ai_enabled: boolean;
   writing_ai_daily_limit: number;
   student_center_enabled: boolean;
+  learner_today_enabled?: boolean;
   classroom_v2_enabled: boolean;
   academy_video_provider: 'cloudflare_stream';
   academy_video_uploads_enabled: boolean;
@@ -230,6 +231,9 @@ export const handlePlatformSettings = async (req: Request): Promise<Response> =>
       if (writingDailyLimit != null) patch.writing_ai_daily_limit = writingDailyLimit;
       if (typeof body.student_center_enabled === 'boolean') {
         patch.student_center_enabled = body.student_center_enabled;
+      }
+      if (typeof body.learner_today_enabled === 'boolean') {
+        patch.learner_today_enabled = body.learner_today_enabled;
       }
       if (typeof body.classroom_v2_enabled === 'boolean') {
         patch.classroom_v2_enabled = body.classroom_v2_enabled;
