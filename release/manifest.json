@@ -1,111 +1,43 @@
 {
   "schemaVersion": 1,
-  "releaseId": "schood-ai-plans-and-credit-sources-dec17",
+  "releaseId": "learner-goals",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "platform",
-    "schood-ai"
+    "platform"
   ],
   "migrations": [
-    "20261030500000_schood_ai_pricing.sql",
-    "20261217090000_schood_ai_credit_sources.sql",
-    "20261217170000_database_log_housekeeping.sql"
+    "20261219100000_learner_goals.sql"
   ],
   "edgeFunctions": [
-    "academy",
-    "schood-ai",
-    "teacher-studio",
-    "trial-claim"
+    "student-center"
   ],
-  "workers": [
-    "schood-coach-bots"
+  "sharedEdgeConsumers": [
+    "student-center"
   ],
-  "requiredSecrets": [
-    "ACADEMY_AUDIO_ENCRYPTION_KEY",
-    "GMAIL_SMTP_APP_PASSWORD",
-    "GMAIL_SMTP_EMAIL",
-    "SCHOOD_AI_ALLOWED_ORIGINS",
-    "SCHOOD_AI_BETA_USER_IDS",
-    "SCHOOD_AI_CENTRE_PRODUCT_ID",
-    "SCHOOD_AI_CENTRE_PRO_PRODUCT_ID",
-    "SCHOOD_AI_FAMILY_PRODUCT_ID",
-    "SCHOOD_AI_GLOBAL_DAILY_CALLS",
-    "SCHOOD_AI_PLUS_PRODUCT_ID",
-    "SCHOOD_AI_SERVICE_SECRET",
-    "SCHOOD_AI_TEACHER_PRODUCT_ID",
-    "SCHOOD_AI_TEACHER_PRO_PRODUCT_ID",
-    "SITE_URL"
-  ],
+  "workers": [],
+  "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261030500000_schood_ai_pricing.sql",
-    "migration:20261217090000_schood_ai_credit_sources.sql",
-    "migration:20261217170000_database_log_housekeeping.sql",
-    "secret:ACADEMY_AUDIO_ENCRYPTION_KEY",
-    "secret:GMAIL_SMTP_APP_PASSWORD",
-    "secret:GMAIL_SMTP_EMAIL",
-    "secret:SCHOOD_AI_ALLOWED_ORIGINS",
-    "secret:SCHOOD_AI_BETA_USER_IDS",
-    "secret:SCHOOD_AI_CENTRE_PRODUCT_ID",
-    "secret:SCHOOD_AI_CENTRE_PRO_PRODUCT_ID",
-    "secret:SCHOOD_AI_FAMILY_PRODUCT_ID",
-    "secret:SCHOOD_AI_GLOBAL_DAILY_CALLS",
-    "secret:SCHOOD_AI_PLUS_PRODUCT_ID",
-    "secret:SCHOOD_AI_SERVICE_SECRET",
-    "secret:SCHOOD_AI_TEACHER_PRODUCT_ID",
-    "secret:SCHOOD_AI_TEACHER_PRO_PRODUCT_ID",
-    "secret:SITE_URL",
-    "function:schood-ai",
-    "function:trial-claim",
-    "function:academy",
-    "function:teacher-studio",
-    "worker:schood-coach-bots"
+    "migration:20261219100000_learner_goals.sql",
+    "function:student-center"
   ],
   "manualFollowUps": [
-    "Combines #335 (plans), #336 (content review), #337 (bot fix) and the fixes of two reviews. Nothing goes on sale and nobody new gets AI from this release: every product it adds is draft, every plan inactive, and the launch switch stays off until the owner runs ai_pricing_launch(true).",
-    "STOP FIRST (checked read-only on 2026-12-17): the schood-ai function does not exist in production, and its 7 scheduled jobs were removed during a production database outage on 2026-10-31. This release recreates the function; it is not an update of a running one, and #337's hotfix is gone with the old one. Do not deploy schood-ai, do not schedule any Schood AI job and do not deploy the schood-coach-bots worker (its own cron calls the function every five minutes) until the database has run for three full days without an outage after the log clean-up of 2026-12-17, or the owner has upgraded the Supabase project. Check that the Data API answers 200 before and after every step, leave 30 minutes between steps, and bring the scheduled jobs back one at a time. The new function needs both migrations first.",
-    "Pages and the migrations wait as well: merge (which publishes Pages) and run the migrations only while the Data API answers 200 and has stayed stable, with no outage or slow answers, for the period above; check it right before each of those steps too, not only before the functions. Every read-only check in this list (the STOP condition, the Enterprise centres and active Coach Teams, the entitlement sources, the secrets names) was true on the day it was written: repeat each one right before the step it guards, on release day, and stop if any answer differs.",
-    "While schood-ai-system-tick-v1 is off (see the STOP condition), nothing runs pricing.sync on a schedule. Refunds that answered 'waiting' (a plan paid for but not granted yet, or a grant that got stuck), payments another provider marks refunded, and credits that a failed call gives back to a refunded pack are then only processed when that buyer opens the app (/pricing, the return page or pricing/sync), not within five minutes. Until the tick runs again, keep a list of refunds that answered 'waiting' and record each again in admin/refund (the step below) a few minutes later: a waiting refund is applied as soon as its grant completes. A grant that stays stuck shows among the admin payments' incomplete grants and needs support before its refund can be applied.",
-    "Refunds: every refund made in the Click cabinet must also be recorded in Schood AI, every time and right after the money is returned. Click does not tell Schood about it and a paid Click payment keeps its status paid, so without this step the plan, pass, credits or team seats stay with the buyer. The step: open ai.schood.online/admin, Workspaces, 'Record a refund' (GET and POST admin/refund on the function, permission admin.billing.manage), enter the payment ID (Click's merchant_trans_id), check what stops in the preview, give a reason and confirm. It needs the schood-ai function, so no Schood AI payment should be taken (the launch stays off) until it is deployed.",
-    "The 7 jobs, for the day they may run again (each is a cron.schedule statement in an already applied migration; never re-run the whole migration): schood-ai-system-tick-v1 (20261030180000; it runs pricing.sync), schood-ai-chat-retention-v1 (20261030130000), schood-ai-rate-prune-v1 (20261030160000), schood-ai-learner-retention-v1 (20261030200100), schood-coach-retention-v1 (20261030600000), ai-engage-ingest-v1 and ai-engage-prune-v1 (20261030800000). Schedule them after the function answers, one at a time, and watch the database load. While they are off, purchases are still fulfilled when the buyer opens /pricing or the return page, but nothing is deleted on time: the 180-day deletion of conversations does not run.",
-    "Before the migrations, and again before the function (read-only): production had no Enterprise centres and no active Coach Teams on 2026-12-17. Check that this still holds: select count(*) from public.ai_workspaces where kind = 'centre' and contract_plan = 'enterprise' and (contract_until is null or contract_until > now()); and select count(*) from public.coach_teams where status = 'active' and valid_until > now(); both 0. If either is not 0, tell the owner before going on: access before launch is only for Schood admins and beta testers (see below).",
-    "After 20261030500000 and before the function (read-only): look for Schood AI products held through a source that does not count: select e.source, count(*) from public.entitlements e join public.products p on e.resource_type = 'product' and e.resource_id = p.id where p.metadata->>'service' = 'schood-ai' and e.source not in ('click', 'platform_credit', 'admin', 'gift') group by 1; No rows are expected, because there were no Schood AI products on 2026-12-17. Any row gives its holder nothing in the new function: decide with the owner, and if Schood itself granted it, set source = 'admin'.",
-    "Pages: merging publishes schood-ai with /pricing (and /plans), /pricing/done and /gift, and the platform with a Schood AI group on its pricing page (empty until launch, because the products are drafts), one-off payment labels and a Click return link for Schood AI purchases. While the schood-ai function does not exist, every AI screen of ai.schood.online fails for everyone, testers too, and /pricing lists every plan from the code with nothing on sale.",
-    "Database, after Pages: three migrations, in this order: 20261030500000_schood_ai_pricing.sql, 20261217090000_schood_ai_credit_sources.sql, then 20261217170000_database_log_housekeeping.sql (it records the two daily clean-up jobs that already run in production since 2026-12-17 and changes nothing there). All go through an isolated copy of supabase/ that holds only the installed migrations plus these three, so that the 9 pending #220 payment migrations (20261010162000-20261010174000) and #361's 20261218090000_learner_today.sql are not in it. Run supabase db push --linked --dry-run --include-all there first: --include-all is needed because 20261030500000 sorts before migrations that are already applied, and without it the CLI refuses. The dry run must list exactly these three files. If it lists any other, above all one of the nine, stop. Then supabase db push --linked --include-all from the same copy. Never run --include-all from the repository itself: it would apply the nine.",
-    "What 20261030500000_schood_ai_pricing.sql does: It inserts 17 Schood AI products (status draft) and 28 plans (is_active false) with deterministic md5 ids at the doc's UZS prices; adds ai_pricing_fulfilments, ai_pricing_gifts and ai_pricing_refunds (RLS on, service role read-only, written only through SECURITY DEFINER functions); the functions ai_pricing_terms, ai_pricing_fulfil, ai_pricing_sync, ai_pricing_sync_due, ai_pricing_gift_set_hash, ai_pricing_redeem, ai_pricing_team_options, ai_pricing_team_setup, ai_pricing_refund and ai_pricing_refund_preview (what a refunded payment gave stops at once; called by a Schood admin or, for a payment marked refunded, by the sync; they move no money), ai_pricing_launch (database owner only), ai_pricing_erase_account (registered in account_erasure_service_hooks()) and ai_pricing_source_counts (the entitlement sources that count: click, platform_credit, admin, gift). Triggers on four tables refuse all 28 Schood AI plans, not only those delivered once: a seat pack on insert into public.payments, and any row on insert or change of plan_id in public.partner_voucher_batches, public.partner_vouchers and public.seat_licenses. Their when clauses name the 28 plans, so no other row reaches them. Plus, Plus Family and gifts of Plus bring no coach passes: the plans open all six coaches themselves, and only a bought pass is an entitlement of its own. An order paid in cash with some platform credit whose reservation is missing gets its credit reserved through reserve_platform_credit (one row in platform_credit_ledger), or is refused as credit_not_reserved for support; an order paid in full with credit still waits for its reservation. It reads public.payments and never changes a row of it; a gift redemption writes entitlements the way payment fulfilment does (source 'gift'), and a refund shortens or ends the entitlement or Coach Team it paid for. It does not touch the Click function, the #220 migrations or any existing product or plan.",
-    "What 20261217090000_schood_ai_credit_sources.sql does: plan credits are kept per source (ai_credit_sources, RLS on, service role read-only) with ai_credit_source_balance and ai_credit_source_charge beside the existing functions, which keep their signatures. It adds coach_teams.paid_from (filled from created_at for existing teams), the start of the period a team is paid for now: the credits of a seat follow the days the seat is paid for and held, so a small order on a large team brings a small part of a month's credits; a Coach Team and a Plus Family accept at most twice their seats in different people in 30 days (coach_team_join, ai_learner_family_accept); ai_settings_save never changes the launch switch. The old plan balance of closed-test accounts expires the first time the new function reads them. Both migrations work in either order and may be run twice.",
-    "Secrets: none new. The release check lists every setting the changed functions read. #334 set those of schood-ai (or left them unset on purpose). Secrets belong to the project, not to the function, so they should have outlived it, but this has not been checked: compare names only with supabase secrets list before the deploy, and set what is missing. supabase secrets set SCHOOD_AI_ALLOWED_ORIGINS=https://ai.schood.online and supabase secrets set SCHOOD_AI_SERVICE_SECRET=<value> (the same value as the bots worker) are needed; supabase secrets set SCHOOD_AI_BETA_USER_IDS=<testers> and supabase secrets set SCHOOD_AI_GLOBAL_DAILY_CALLS=<ceiling> keep the closed test small. The product ids are no longer needed: the function uses the migration's ids. Leave them unset; supabase secrets set SCHOOD_AI_PLUS_PRODUCT_ID=, supabase secrets set SCHOOD_AI_FAMILY_PRODUCT_ID=, supabase secrets set SCHOOD_AI_TEACHER_PRODUCT_ID=, supabase secrets set SCHOOD_AI_TEACHER_PRO_PRODUCT_ID=, supabase secrets set SCHOOD_AI_CENTRE_PRODUCT_ID= and supabase secrets set SCHOOD_AI_CENTRE_PRO_PRODUCT_ID= are only for pointing a plan at a product made by hand (SCHOOD_AI_COACH_PASS_PRODUCT_IDS likewise only adds passes).",
-    "Secrets for academy: unchanged and already set; listed only because the file was touched. Leave supabase secrets set GMAIL_SMTP_EMAIL=, supabase secrets set GMAIL_SMTP_APP_PASSWORD=, supabase secrets set SITE_URL= and supabase secrets set ACADEMY_AUDIO_ENCRYPTION_KEY= alone. A new audio key would make stored recordings unreadable.",
-    "Function 1, only once the STOP condition above is met, and after both Schood AI migrations (it calls ai_credit_source_balance and reads coach_teams.paid_from, so without 20261217090000 every AI request fails; without 20261030500000 pricing fails): supabase functions deploy schood-ai --project-ref bbjawctnqrufvnesdsel. This creates the function; use the config in supabase/config.toml (JWT verification) as for a first deploy. Beyond what #334 had, it has credits per source, the pricing area (pricing/catalog anonymous, pricing/me, pricing/sync, pricing/gift-redeem, pricing/team-setup), the pricing.sync job on the system tick (every five minutes once schood-ai-system-tick-v1 is scheduled again; fulfils paid credit packs, gift codes, sittings and team orders once per payment), the launch switch in plan resolution and the admin console (shown, never saved), engage's certificate-sitting and annual-offer sources, and the coach bots' paywall link to /pricing. It counts entitlements rows only, and only from the sources click, platform_credit, admin and gift: free trials, vouchers, seats and everything an academy granted or sold (academy_entitlements) give no Schood AI.",
-    "Access before launch: while the switch is off, only Schood admins and SCHOOD_AI_BETA_USER_IDS have AI, whatever anyone holds or was given, including Enterprise contracts and Coach Teams that support makes. End dates given before launch already count down. The admin console says so after a centre or a Coach Team is created.",
-    "Function 2: supabase functions deploy trial-claim --project-ref bbjawctnqrufvnesdsel. It refuses a free trial of every Schood AI product. It bundles _shared/trial-eligibility.ts; no other function imports that file.",
-    "Functions 3 and 4, together: supabase functions deploy academy --project-ref bbjawctnqrufvnesdsel and supabase functions deploy teacher-studio --project-ref bbjawctnqrufvnesdsel (teacher-studio serves academy's code under a second name). An academy can no longer grant a Schood AI product, put it in an offer or mark a payment for such an offer paid (403 service_product_not_grantable); Schood admins who may grant access still can. First check that the live academy is main's version, because deploying publishes everything merged since its last deploy.",
-    "Order before launch: trial-claim, academy and teacher-studio do not depend on schood-ai and may go before or after it while sales are off, but all three must be live before ai_pricing_launch(true).",
-    "Do not deploy click in this release. No file of it changes here, and main's click function needs the nine pending #220 migrations, which are not applied in production. The same holds for the other payment functions of #220. The Click return link works with the live click function (it already reads redirect_url).",
-    "Worker schood-coach-bots: run wrangler deploy after the schood-ai function answers, never before, and only under the same condition: its cron calls the function every five minutes (bot avatars, short menu button, reviewed texts).",
-    "Launch (owner decision, later, not part of this release): with trial-claim, academy and teacher-studio live, and after confirming the prices (edit amounts in public.plans if needed), run select public.ai_pricing_launch(true); in the Supabase SQL editor. One transaction sets ai_settings.features['pricing.launch'] (plan-based access for everyone; the beta list becomes optional), activates the 14 self-serve products and their plans (centre plans and add-ons stay granted by support) and audits pricing.launch. Within 30 seconds /pricing shows Buy buttons and the platform's pricing page lists Schood AI Plus. To withdraw: select public.ai_pricing_launch(false);. The 'Ask Schood AI' links in the seven other apps are separate: CI builds them with VITE_SCHOOD_AI_LINKS=1 (add VITE_SCHOOD_AI_LINKS: ${{ vars.VITE_SCHOOD_AI_LINKS || '0' }} to the build env in deploy-pages.yml, set the repository variable to 1, and let the next main deploy rebuild them).",
-    "Click checkout must accept these plans when they go on sale: CLICK must be configured (static IP egress) as for every other Schood product; nothing in this release changes the click function or payment fulfilment.",
-    "NOT PART OF THIS RELEASE, carried over from #361 (learner-today), whose manifest this one replaces on main. Its Pages shipped with #361; these steps are still pending and are held by #361 itself: (1) Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed. (2) After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261218090000_learner_today.sql. It adds one switch column, off, and one read-only function. (3) sat-practice already uses these five secrets for its tutor; nothing new is needed. Run supabase secrets list and confirm each is present before deploying it. Only if one is missing, set it: supabase secrets set OPENROUTER_API_KEY=<existing value>, supabase secrets set OPENROUTER_MODEL=<existing value>, supabase secrets set OPENROUTER_BASE_URL=<existing value>, supabase secrets set SAT_TUTOR_SERVICE_DAILY_LIMIT=<existing value>, supabase secrets set AI_ADDON_PRODUCT_ID=<existing value>. (4) Then run supabase functions deploy platform-settings, supabase functions deploy sat-practice and supabase functions deploy student-center. (5) Turn on Today in Admin settings only after the checks below pass with a staff account. Its migration 20261218090000_learner_today.sql must stay out of this release's isolated push (exclude it like the nine #220 files). Its verification: With Today off: /student-center and /today show the earlier list, finished English tasks are gone from it and each English task opens its own page. With Today on: /today shows one list with homework, review and each service's plan for the Tashkent day; one service failing names that service and the rest still show; the student-center call stays under its usual time. SAT: a plan generated just after midnight Tashkent time is dated that day, and the streak is unchanged. Its rollback: Roll the platform Pages project back to the previous deployment. While the switch is off nothing visible changes. Turn Today off in Admin settings (the page falls back at once). Restore the previous student-center and sat-practice versions if required. The column and function can stay."
+    "Needs the learner-today release (20261218090000_learner_today.sql) applied first; this migration rewrites learner_today_snapshot.",
+    "Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed.",
+    "After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261219100000_learner_goals.sql. It adds two empty tables (learner_core_settings, learner_tracks), save_learner_goals, and a new learner_today_snapshot; everything stays behind learner_today_enabled.",
+    "Then supabase functions deploy student-center --project-ref bbjawctnqrufvnesdsel. Without the migration, saving goals answers today_disabled and the page hides the editor's results; nothing else changes.",
+    "Not part of this release, still pending from earlier merges: the learner-today release (#361) and schood-ai-plans-and-credit-sources-dec17 (#363). Each keeps its own steps in its pull request and git history (git show 1417e502:release/manifest.json)."
   ],
   "verification": [
-    "supabase migration list --linked shows 20261030500000, 20261217090000 and 20261217170000 applied and the 9 #220 payment migrations still pending. select count(*) from pg_trigger where tgname in ('payments_refuse_ai_seat_packs', 'partner_voucher_batches_refuse_ai', 'partner_vouchers_refuse_ai', 'seat_licenses_refuse_ai') returns 4; coach_teams has the column paid_from.",
-    "select count(*) from public.products where metadata->>'service' = 'schood-ai' and status = 'draft' returns 17; select count(*) from public.plans where metadata->>'service' = 'schood-ai' and is_active returns 0; select (features ? 'pricing.launch') from public.ai_settings returns false.",
-    "select public.account_erasure_service_hooks() includes ai_pricing_erase_account; anon REST GET /rest/v1/ai_pricing_gifts answers 401 or permission denied; GET /rest/v1/products?id=eq.6b7cb4f9-c615-1976-3183-2f6d030f6e1c returns [] (the Plus draft is not public).",
-    "Fifteen minutes after schood-ai-system-tick-v1 is scheduled again (not after the deploy: nothing runs until then), select job, last_status from public.ai_system_runs where job = 'pricing.sync' shows ok, and the database load has not risen.",
-    "On ai.schood.online signed out and signed in (not a tester): /pricing lists every plan at its price with 'Not on sale yet' and the 'Plans are not on sale yet' note; the assistant still shows the paywall; a beta tester gets an answer from the assistant.",
-    "to_regclass('public.ai_credit_sources') is not null; a beta tester's GET core/credits lists credit_sources and one chat reply lowers the balance by its cost.",
-    "With an academy owner account that is not a Schood admin, grant_contact with the Plus product id (6b7cb4f9-c615-1976-3183-2f6d030f6e1c) on /functions/v1/academy and on /functions/v1/teacher-studio answers 403 service_product_not_grantable. Before launch trial-claim answers 404 for that product (a draft). Right after launch, GET /functions/v1/trial-claim?product_id=6b7cb4f9-c615-1976-3183-2f6d030f6e1c as a signed-in user must say claimable false, reason trial_disabled.",
-    "supabase functions list: schood-ai is there again, and the version of click has not changed.",
-    "schood.online/pricing and the home page show no Schood AI card before launch."
+    "With Today off: /today shows the earlier list and no goals editor; POST student-center?action=save-goals answers 403 today_disabled.",
+    "With Today on: Set goals saves, the plan reloads with the chosen services, minutes and exam countdowns; each service's own goal (English CEFR, IELTS band, SAT score and date, Maths points and date) shows the same values.",
+    "A rest day shows only review and urgent homework; an exam date that passed in the last 30 days shows 'How did your exam go?'.",
+    "Streak, mock forecast and mistake book appear only when there is data; Student Center progress shows SAT 1400 as 88%, not 1400%."
   ],
-  "rollback": {
-    "pages": "Cloudflare Pages: roll schood-ai and platform back to their previous deployments; the pricing screens and the platform group are additive.",
-    "migration": "20261030500000_schood_ai_pricing.sql: additive, leave the rows (drafts and inactive plans are invisible; catalogue rows cannot be hard-deleted). If launched, select public.ai_pricing_launch(false); takes everything off sale and clears the switch, and people who already paid then have no AI until it is on again. 20261217090000_schood_ai_credit_sources.sql: additive, leave it; the older credit functions still work beside it. 20261217170000_database_log_housekeeping.sql: select cron.unschedule('cron-history-prune-v1'); select cron.unschedule('net-response-vacuum-v1'); not advised, the logs would fill up again.",
-    "function": "schood-ai: there is no previous version to go back to, because production has none. To withdraw it, first unschedule any Schood AI job that was scheduled again (select cron.unschedule(jobid) from cron.job where jobname = 'schood-ai-system-tick-v1'; and so on) and roll the bots worker back, then supabase functions delete schood-ai --project-ref bbjawctnqrufvnesdsel. That is the state of 2026-12-17: no AI for anyone, and both migrations may stay. trial-claim, academy and teacher-studio: redeploy from the previous main commit, only while ai_pricing_launch is off.",
-    "worker": "schood-coach-bots: wrangler rollback."
-  },
-  "sharedEdgeConsumers": [
-    "trial-claim"
+  "rollback": [
+    "Turn learner_today_enabled off in Admin settings: the snapshot returns null and saving is refused.",
+    "Redeploy the previous student-center. The two new tables can stay; they are empty until learners save goals.",
+    "To restore the previous snapshot function, re-run the learner_today_snapshot definition from 20261218090000_learner_today.sql."
   ]
 }
