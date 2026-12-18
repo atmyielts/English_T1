@@ -178,12 +178,12 @@ export function createMemoryCoachStore(options: { now?: () => Date; chatIdOf?: (
     async team(teamId) { const row = teams.get(teamId); return row ? clone(row) : null; },
     async teamMembers(teamId) { return [...members.values()].filter((row) => row.teamId === teamId).map(clone); },
     async createTeam(input) {
-      const row: Team = { id: id(), name: input.name, managerId: input.managerId, packs: [...input.packs], seats: input.seats, status: 'active', validUntil: input.validUntil, source: input.source, createdAt: iso() };
+      const row: Team = { id: id(), name: input.name, managerId: input.managerId, packs: [...input.packs], seats: input.seats, status: 'active', paidFrom: iso(), validUntil: input.validUntil, source: input.source, createdAt: iso() };
       teams.set(row.id, row);
       return clone(row);
     },
-    async addTeamMember(teamId, userId, role) { members.set(`${teamId}:${userId}`, { teamId, userId, role, status: 'active', joinedAt: iso() }); },
-    async removeTeamMember(teamId, userId) { const row = members.get(`${teamId}:${userId}`); if (!row || row.status !== 'active') return false; row.status = 'removed'; return true; },
+    async addTeamMember(teamId, userId, role) { members.set(`${teamId}:${userId}`, { teamId, userId, role, status: 'active', joinedAt: members.get(`${teamId}:${userId}`)?.joinedAt ?? iso(), removedAt: null }); },
+    async removeTeamMember(teamId, userId) { const row = members.get(`${teamId}:${userId}`); if (!row || row.status !== 'active') return false; row.status = 'removed'; row.removedAt = iso(); return true; },
     async createInvite(input) { invites.set(input.code, { teamId: input.teamId, expiresAt: input.expiresAt, maxUses: input.maxUses, uses: 0 }); },
     async joinTeam(code, userId, at) {
       const invite = invites.get(code);
@@ -194,7 +194,10 @@ export function createMemoryCoachStore(options: { now?: () => Date; chatIdOf?: (
       const existing = members.get(`${team.id}:${userId}`);
       if (existing?.status === 'active') return clone(existing);
       if ([...members.values()].filter((row) => row.teamId === team.id && row.status === 'active').length >= team.seats) throw new Error('team_full');
-      const row: TeamMember = { teamId: team.id, userId, role: 'member', status: 'active', joinedAt: at };
+      // As coach_team_join: someone who held a seat in the last 30 days is not a new person.
+      const recent = new Date(Date.parse(at) - 30 * 86_400_000).toISOString(), lately = (row: TeamMember) => row.status === 'active' || row.removedAt! > recent;
+      if (!(existing && lately(existing)) && [...members.values()].filter((row) => row.teamId === team.id && row.userId !== userId && lately(row)).length >= team.seats * 2) throw new Error('team_rotation_limit');
+      const row: TeamMember = { teamId: team.id, userId, role: existing?.role ?? 'member', status: 'active', joinedAt: existing?.joinedAt ?? at, removedAt: null };
       members.set(`${team.id}:${userId}`, row);
       invite.uses += 1;
       return clone(row);
@@ -208,5 +211,5 @@ export function createMemoryCoachStore(options: { now?: () => Date; chatIdOf?: (
       });
     },
   };
-  return { store, inspect: { enrollments, sessions, turns, scores, schedules, deliveries, certificates, polls, members, scripts } };
+  return { store, inspect: { enrollments, sessions, turns, scores, schedules, deliveries, certificates, polls, teams, members, scripts } };
 }

@@ -2,10 +2,10 @@ import { s } from '../../../../packages/ai-core/src/mod.ts';
 import { switchesOf } from '../ai.ts';
 import { record, text, uuid } from '../input.ts';
 import { registerPlanSource } from '../plan.ts';
-import { SchoodAIError, type Locale, type RequestContext, type WorkspaceAccess } from '../types.ts';
+import { SchoodAIError, type Locale, type RequestContext, type SchoodAIRepository, type WorkspaceAccess } from '../types.ts';
 import { CONSENT_VERSION, learnerInput, LANGUAGE, receipt, store, systemFor, today, userActor, type Actor } from './common.ts';
 import { escapeHtml, scheduleView, saveScheduleFrom, type TelegramMessage } from './brief.ts';
-import { APP_URL, learnerStore, type FamilyLink } from './store.ts';
+import { APP_URL, learnerStore, type FamilyLink, type LearnerStore } from './store.ts';
 import { recentActivity } from './tutor.ts';
 import { childUsage } from '../seams/learner-engage.ts';
 
@@ -34,16 +34,43 @@ const normaliseCode = (value: unknown) => (typeof value === 'string' ? value.toU
 
 /** Children of a Plus Family holder get Plus in their own personal workspace. */
 export function registerFamilyPlanSource(): void {
-  registerPlanSource('learner.family', async ({ user, workspace, repo, store: storeOf, plansOf }) => {
-    if (workspace.kind !== 'personal') return null;
+  registerPlanSource('learner.family', async ({ user, workspace, repo, store: storeOf, productIds, now }) => {
+    if (workspace.kind !== 'personal' || !productIds.family) return null;
+    // One Plus per child, with one credit cycle (`family:plus`) whoever of their parents holds the
+    // plan and however often they are linked; it runs as long as the longest plan.
+    let best: { start: string | null; end: string | null } | null = null;
     const links = await storeOf(learnerStore).familyLinks({ childId: user.id, statuses: ['active'] });
     for (const link of links) {
       const home = await repo.workspace(link.workspaceId);
       if (!home || home.kind !== 'personal' || home.ownerId !== link.parentId) continue;
-      if ((await plansOf(link.parentId)).includes('family')) return { plans: ['plus'] };
+      const held = (await repo.productsHeldBy(link.parentId))[productIds.family];
+      if (!held || (held.end && Date.parse(held.end) <= now.getTime())) continue;
+      // A child linked later has their first cycle from then.
+      const start = [held.start, link.acceptedAt].filter((at): at is string => !!at).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1) ?? null;
+      if (!best || (best.end && (!held.end || Date.parse(held.end) > Date.parse(best.end)))) best = { start, end: held.end };
     }
-    return null;
+    return best && { plans: ['plus'], period: { key: 'family:plus', ...best } };
   });
+}
+
+/**
+ * The links that give a child Plus, as registerFamilyPlanSource counts them (active, in the parent's own
+ * personal workspace), for refunds (MemoryPricingWorld.familyChildren and familyParents; the SQL twin is
+ * ai_pricing_refund with ai_pricing_family_cover): a refunded Family stops only what it gave.
+ */
+export function familyPlusLinks(links: Pick<LearnerStore, 'familyLinks'>, repo: Pick<SchoodAIRepository, 'workspace'>) {
+  const active = async (filter: { parentId?: string; childId?: string }) => {
+    const out: FamilyLink[] = [];
+    for (const link of await links.familyLinks({ ...filter, statuses: ['active'] })) {
+      const home = await repo.workspace(link.workspaceId);
+      if (link.childId && home?.kind === 'personal' && home.ownerId === link.parentId) out.push(link);
+    }
+    return out;
+  };
+  return {
+    familyChildren: async (parentId: string) => [...new Set((await active({ parentId })).map((link) => link.childId!))],
+    familyParents: async (childId: string) => [...new Set((await active({ childId })).map((link) => link.parentId))],
+  };
 }
 
 /** Parent features here: Plus Family in a personal workspace; in a centre, a parent member when the centre switched them on. */
@@ -109,7 +136,7 @@ export async function familyAccept(ctx: RequestContext) {
   if (!/^[A-HJ-NP-Z2-9]{10}$/.test(code)) throw new SchoodAIError('invite_not_found', 'This code is not valid.', 404);
   const hash = await sha256(code);
   const result = await store(ctx).familyAccept(hash, ctx.user.id, ctx.now().toISOString(), FAMILY_LIMIT);
-  if (!result.ok) throw new SchoodAIError(result.code === 'not_found' ? 'invite_not_found' : `invite_${result.code}`, 'This invite cannot be used.', result.code === 'not_found' ? 404 : 409);
+  if (!result.ok) throw new SchoodAIError(result.code === 'not_found' ? 'invite_not_found' : `invite_${result.code}`, result.code === 'rotation_limit' ? 'Too many different children in 30 days. Try again later.' : 'This invite cannot be used.', result.code === 'not_found' ? 404 : 409);
   const home = await ctx.repo.workspace(result.workspaceId);
   if (home?.kind === 'centre') {
     const member = await ctx.repo.membership(home.id, ctx.user.id);
@@ -177,7 +204,7 @@ const BRIEF_SCHEMA = s.object({
 });
 const NO_DATA: Record<Locale, string> = {
   en: 'No Schood activity this week yet. A short daily practice helps; you could ask them to try today\'s Schood AI brief.',
-  uz: 'Bu hafta Schoodda faollik boʻlmadi. Kunlik qisqa mashq foydali; farzandingizdan bugungi Schood AI mashqini sinab koʻrishni soʻrang.',
+  uz: 'Bu hafta Schoodda hali faollik bo‘lmadi. Kunlik qisqa mashq foydali: farzandingizdan bugungi Schood AI mashqini sinab ko‘rishni so‘rang.',
   ru: 'На этой неделе активности в Schood пока не было. Помогает короткая ежедневная практика: предложите ребёнку попробовать сегодняшнюю разминку Schood AI.',
 };
 
@@ -223,8 +250,8 @@ export async function parentBriefsFor(ctx: RequestContext, actor: Actor, onlyChi
 
 const PARENT_COPY: Record<Locale, { title: string; minutes: string; days: string; effort: string; progress: string; praise: string; watch: string; suggestion: string; streak: string; limit: string }> = {
   en: { title: 'Weekly brief', minutes: 'minutes of practice', days: 'active days', effort: 'Effort', progress: 'Progress', praise: 'Praise', watch: 'Watch', suggestion: 'This week', streak: 'day streak', limit: 'Daily limit {limit} min, reached on {days} days' },
-  uz: { title: 'Haftalik hisobot', minutes: 'daqiqa mashq', days: 'faol kun', effort: 'Harakat', progress: 'O‘sish', praise: 'Maqtang', watch: 'E’tibor bering', suggestion: 'Bu hafta', streak: 'kunlik seriya', limit: 'Kunlik chegara {limit} daqiqa, {days} kun yetib borildi' },
-  ru: { title: 'Недельный отчёт', minutes: 'минут практики', days: 'активных дней', effort: 'Старание', progress: 'Прогресс', praise: 'Похвалите', watch: 'Обратите внимание', suggestion: 'На этой неделе', streak: 'дней подряд', limit: 'Дневной лимит {limit} мин, достигнут в {days} дн.' },
+  uz: { title: 'Haftalik xulosa', minutes: 'daqiqa mashq', days: 'faol kun', effort: 'Harakat', progress: 'O‘sish', praise: 'Maqtang', watch: 'E’tibor bering', suggestion: 'Bu hafta', streak: 'kunlik seriya', limit: 'Kunlik limit {limit} daqiqa: {days} kun limitga yetildi' },
+  ru: { title: 'Недельная сводка', minutes: 'мин. практики', days: 'дн. активности', effort: 'Старание', progress: 'Прогресс', praise: 'Похвалите', watch: 'Обратите внимание', suggestion: 'На этой неделе', streak: 'дн. подряд', limit: 'Дневной лимит {limit} мин.; достигнут дней: {days}' },
 };
 type BriefStats = { minutes_7d?: number; active_days_7d?: number; practice_minutes_7d?: number; practice_days_7d?: number; streak?: number; daily_limit_minutes?: number | null; limit_reached_days_7d?: number };
 /** Minutes and days (engage's verified learning when there is a summary), then the streak and the daily limit. */

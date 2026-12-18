@@ -4,6 +4,7 @@ import {
   levelLabel, LOCALES, MIN_COHORT, overallScale, pick, type CoachPack, type InEvent, type Locale, type UpdateRequest,
 } from '../../../../packages/coach-packs/src/mod.ts';
 import { packFor } from '../../../../packages/coach-packs/src/registry.ts';
+import { accessStart } from '../core/views.ts';
 import { integer, isUuid, oneOf, record, text, uuid } from '../input.ts';
 import { SchoodAIError, type RequestContext, type RouteHandler } from '../types.ts';
 import { accessKind, forgetTeamSeats } from './access.ts';
@@ -16,7 +17,7 @@ import { openMistakes, percentileOf, pollSent, spokenScript } from './flows/quiz
 import { buildScript } from './flows/script.ts';
 import { setReminders } from './flows/onboard.ts';
 import { runtimeOf, type CoachRuntime } from './runtime.ts';
-import type { Enrollment } from './store.ts';
+import { JOIN_REFUSALS, type Enrollment } from './store.ts';
 import { verifyMiniAppData } from './telegram-auth.ts';
 import { localParts, parseDate, validReminder, validTimeZone } from './time.ts';
 import { goalOf, planView, progressView, todayPlan, weekView } from './views.ts';
@@ -29,8 +30,8 @@ import { goalOf, planView, progressView, todayPlan, weekView } from './views.ts'
 //   - anyone with a certificate link (`anonymous`, rate-limited): verify;
 //   - the Mini App and the web (the person's session): home, dashboard, report,
 //     session, plan, goal, settings, certificates, erase, link, samples, team…;
-//   - Schood admins: team-create (Coach Team seats are granted by support until
-//     checkout sells them).
+//   - Schood admins: team-create (Coach Team seats granted by support; checkout sells the
+//     rest). Its reply says when access starts: before launch, not yet.
 
 const MB = 1024 * 1024;
 
@@ -520,7 +521,7 @@ export function coachRoutes(): Record<string, RouteHandler> {
         await rt.store.addTeamMember(team.id, manager, 'manager');
         forgetTeamSeats(manager);
         await ctx.audit('coach.team_created', { packs, seats, days }, { type: 'coach_team', id: team.id });
-        return { team };
+        return { team, access: await accessStart(ctx, team.validUntil) };
       },
     },
     'team-invite': {
@@ -563,8 +564,8 @@ export function coachRoutes(): Record<string, RouteHandler> {
           const team = await rt.store.team(member.teamId);
           return { team: { id: member.teamId, name: team?.name ?? '', packs: team?.packs ?? [] } };
         } catch (cause) {
-          const reason = cause instanceof Error ? cause.message : '';
-          if (['invite_not_found', 'invite_expired', 'team_inactive', 'team_full'].includes(reason)) throw new SchoodAIError(reason, 'That invite cannot be used.', 409);
+          const reason = JOIN_REFUSALS.find((known) => cause instanceof Error && cause.message === known);
+          if (reason) throw new SchoodAIError(reason, reason === 'team_rotation_limit' ? 'Too many different people have joined this team in the last 30 days. Try again later.' : 'That invite cannot be used.', 409);
           throw cause;
         }
       },
@@ -609,8 +610,8 @@ const botLink = (rt: CoachRuntime, pack: CoachPack) => (rt.config.bots[pack.mani
 const KIND_TITLES: Record<string, Partial<Record<Locale, string>>> = {
   diagnostic: { en: 'Placement test', uz: 'Daraja testi', ru: 'Тест уровня' },
   drill: { en: 'Practice on your errors', uz: 'Xatolaringiz ustida mashq', ru: 'Работа над ошибками' },
-  deck: { en: 'Card review', uz: 'Kartalarni takrorlash', ru: 'Повторение карточек' },
-  shadowing: { en: 'Shadowing', uz: 'Takrorlab gapirish', ru: 'Шэдоуинг' },
+  deck: { en: 'Card review', uz: 'Kartochkalarni takrorlash', ru: 'Повторение карточек' },
+  shadowing: { en: 'Shadowing', uz: 'Shadowing (takrorlash mashqi)', ru: 'Шэдоуинг' },
   photo_help: { en: 'Help with a photo', uz: 'Rasm bo‘yicha yordam', ru: 'Помощь по фото' },
 };
 /** A session's title: a single speaking part names that part; otherwise the activity, else its kind. */

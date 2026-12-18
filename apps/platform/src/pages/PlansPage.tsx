@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Crown, Sparkles } from 'lucide-react';
 import { supabase } from '../lib/supabase';
 import { filterVisibleProducts, isArchivedProduct, productSlug } from '../lib/productVisibility';
+import { isSchoodAi } from '../lib/schoodAi';
 import { SiteHeader, type SiteHeaderNavItem } from '../components/layout/SiteHeader';
 import { SeoHead, createBreadcrumbSchema, createOrganizationSchema, createWebPageSchema } from '../components/seo/SeoHead';
 import { useI18n } from '../i18n';
@@ -275,7 +276,7 @@ export const PlansPage: React.FC = () => {
                             </div>
                             {recommended ? (
                               <div className="text-xs font-semibold text-emerald-800 bg-emerald-100 border border-emerald-300 rounded-full px-2 py-0.5 flex items-center gap-1">
-                                <Crown size={12} /> {t('plans.badgePopular')}
+                                <Crown size={12} /> {t(isSchoodAi(product) ? 'pricing.plan.lowestPerMonth' : 'plans.badgePopular')}
                               </div>
                             ) : null}
                           </div>
