@@ -215,6 +215,8 @@ jobs:
           VITE_DEBUG_AUTH: "false"
           VITE_ACADEMY_TEACHER_FLOW_V2: ${{ vars.VITE_ACADEMY_TEACHER_FLOW_V2 || 'false' }}
           VITE_ACADEMY_HOMEWORK_OS: ${{ vars.VITE_ACADEMY_HOMEWORK_OS || 'false' }}
+          # Shareable result cards (English Hub placement, IELTS Practice, SAT Practice). Off unless the repo variable is "true".
+          VITE_RESULT_SHARE_CARDS: ${{ vars.VITE_RESULT_SHARE_CARDS || 'false' }}
           VITE_RELEASE_SHA: ${{ github.sha }}
           # Exam reaches its attempt coordinator Worker; other apps ignore it.
           VITE_ASSESSMENT_COORDINATOR_URL: https://exam-api.schood.online

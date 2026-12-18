@@ -8,6 +8,8 @@ import { buildPlatformUrl, platformBase } from '../lib/platformUrls';
 import { supabase } from '../lib/supabase';
 import { useAccess } from '../lib/useAccess';
 import { sectionLabel, useAppT, type AppKey } from '../i18n';
+import { SharedResultBanner } from '../../../../packages/result-share/src/index.ts';
+import { resultShareEnabled, resultShareTracker } from '../lib/resultShare';
 import '../landing.css';
 
 const SCHOOD_HOME_URL = platformBase || 'https://schood.online';
@@ -56,6 +58,7 @@ export const LandingPage = () => {
   const returnTo = typeof window === 'undefined' ? '/today' : window.location.origin + '/today';
   const authHref = buildPlatformUrl('/auth', returnTo, { mode: 'signin', product: IELTS_PRACTICE_PRODUCT_SLUG });
   const pricingHref = buildPlatformUrl('/pricing', returnTo, { product: IELTS_PRACTICE_PRODUCT_SLUG });
+  const shareSignUpHref = buildPlatformUrl('/auth', returnTo, { mode: 'signup', product: IELTS_PRACTICE_PRODUCT_SLUG });
   const authed = status === 'authenticated';
 
   const signOut = async () => {
@@ -87,6 +90,17 @@ export const LandingPage = () => {
     />
 
     <main className="ielts-landing-main">
+      {resultShareEnabled && !authed ? (
+        <div className="ielts-landing-frame">
+          <SharedResultBanner
+            kind="ielts_practice"
+            locale={locale}
+            search={typeof window === 'undefined' ? '' : window.location.search}
+            signUpHref={shareSignUpHref}
+            onArrive={resultShareTracker.opened}
+          />
+        </div>
+      ) : null}
       <section className="ielts-landing-stage">
         <div className="ielts-landing-frame ielts-landing-intro">
           <div>

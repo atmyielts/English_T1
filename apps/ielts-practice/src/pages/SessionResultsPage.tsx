@@ -20,7 +20,9 @@ import { formatBand } from '@schood/ielts-core';
 import { AnnotatedWritingRetro } from '../components/AnnotatedWritingRetro';
 import { ConversationalCoach, ModelAnswerComparator } from '../components/PracticeAdaptiveExtras';
 import { MistakeCauseTagger } from '../components/MistakeCauseInsights';
-import { LocaleSwitcher } from '../../../../packages/service-i18n/src/i18n.tsx';
+import { LocaleSwitcher, useI18n } from '../../../../packages/service-i18n/src/i18n.tsx';
+import { normalizeResult, ShareResultCard } from '../../../../packages/result-share/src/index.ts';
+import { IELTS_CARD_ART, resultShareEnabled, resultShareTracker } from '../lib/resultShare';
 import { sectionLabel, useAppT, useErrorText, useFormat, type AppKey } from '../i18n';
 
 // IELTS writing criteria. grade-writing returns the score under any of
@@ -98,6 +100,7 @@ const writingTasksFromEvaluation = (evaluation: Json | null): Json[] => {
 
 export const SessionResultsPage = () => {
   const t = useAppT();
+  const { locale } = useI18n();
   const fmt = useFormat();
   const errorText = useErrorText();
   const pct = (value: number | null): string => (value == null ? '–' : fmt.percent(Math.max(0, Math.min(1, value))));
@@ -163,6 +166,10 @@ export const SessionResultsPage = () => {
   const summaryBand =
     asNumber(outcome?.overall_band) ??
     asNumber((isRecord(aiEvaluation?.result) ? (aiEvaluation?.result as Json) : {}).overall_band);
+  // Shared only once scoring has finished, and only the band shown above.
+  const shareResult = !loading && summaryBand != null
+    ? normalizeResult({ kind: 'ielts_practice', band: summaryBand })
+    : null;
   const weakestSection = sectionRows
     .filter((row) => row.accuracy != null || row.band != null)
     .sort((a, b) => (a.band ?? a.accuracy ?? 99) - (b.band ?? b.accuracy ?? 99))[0];
@@ -224,6 +231,14 @@ export const SessionResultsPage = () => {
           <p className="muted">
             {outcome && outcome.computed_at ? t('res.computed', { date: fmt.dateTime(String(outcome.computed_at)) }) : t('res.preparing')}
           </p>
+          {resultShareEnabled && shareResult ? (
+            <ShareResultCard
+              result={shareResult}
+              locale={locale}
+              art={IELTS_CARD_ART}
+              onShare={(channel, format) => resultShareTracker.shared(shareResult, channel, format, accessToken)}
+            />
+          ) : null}
         </section>
 
         <section className="glass stat-card">

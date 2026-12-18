@@ -1,58 +1,55 @@
 {
   "schemaVersion": 1,
-  "releaseId": "learner-today",
+  "releaseId": "result-share-cards",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "platform"
+    "english-hub",
+    "ielts-practice",
+    "sat-practice"
   ],
   "migrations": [
-    "20261218090000_learner_today.sql"
+    "20261219400000_result_share_journey_events.sql"
   ],
   "edgeFunctions": [
-    "student-center",
-    "sat-practice",
-    "platform-settings"
-  ],
-  "sharedEdgeConsumers": [
-    "student-center",
-    "sat-practice"
+    "platform-events"
   ],
   "workers": [],
   "requiredSecrets": [
-    "AI_ADDON_PRODUCT_ID",
-    "OPENROUTER_API_KEY",
-    "OPENROUTER_BASE_URL",
-    "OPENROUTER_MODEL",
-    "SAT_TUTOR_SERVICE_DAILY_LIMIT"
+    "PUBLIC_JOURNEY_HASH_SECRET"
   ],
+  "switch": {
+    "name": "VITE_RESULT_SHARE_CARDS",
+    "kind": "GitHub repository variable read at build time by deploy-pages.yml",
+    "default": "false",
+    "turnOn": "Set the repository variable VITE_RESULT_SHARE_CARDS to true (gh variable set VITE_RESULT_SHARE_CARDS --body true), then re-run the latest deploy-pages workflow on main so English Hub, IELTS Practice and SAT Practice rebuild.",
+    "turnOff": "Set it to false (or delete it) and re-run deploy-pages on main."
+  },
   "rolloutOrder": [
     "pages",
-    "migration:20261218090000_learner_today.sql",
-    "secret:OPENROUTER_API_KEY",
-    "secret:OPENROUTER_MODEL",
-    "secret:OPENROUTER_BASE_URL",
-    "secret:SAT_TUTOR_SERVICE_DAILY_LIMIT",
-    "secret:AI_ADDON_PRODUCT_ID",
-    "function:platform-settings",
-    "function:sat-practice",
-    "function:student-center",
-    "verify:learner-today"
+    "migration:20261219400000_result_share_journey_events.sql",
+    "secret:PUBLIC_JOURNEY_HASH_SECRET",
+    "function:platform-events",
+    "switch:VITE_RESULT_SHARE_CARDS",
+    "verify:result-share-cards"
   ],
   "manualFollowUps": [
-    "Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed.",
-    "After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261218090000_learner_today.sql. It adds one switch column, off, and one read-only function.",
-    "sat-practice already uses these five secrets for its tutor; nothing new is needed. Run supabase secrets list and confirm each is present before deploying it. Only if one is missing, set it: supabase secrets set OPENROUTER_API_KEY=<existing value>, supabase secrets set OPENROUTER_MODEL=<existing value>, supabase secrets set OPENROUTER_BASE_URL=<existing value>, supabase secrets set SAT_TUTOR_SERVICE_DAILY_LIMIT=<existing value>, supabase secrets set AI_ADDON_PRODUCT_ID=<existing value>.",
-    "Then run supabase functions deploy platform-settings, supabase functions deploy sat-practice and supabase functions deploy student-center.",
-    "Turn on Today in Admin settings only after the checks below pass with a staff account."
+    "Pages: merging ships English Hub, IELTS Practice and SAT Practice with the result cards switched off (VITE_RESULT_SHARE_CARDS defaults to false). Nothing visible changes and no new event is sent while it is off.",
+    "Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed. Until then do nothing below; the cards stay off.",
+    "Database, after Pages: run supabase db push --linked from an isolated migration history whose dry run lists only 20261219400000_result_share_journey_events.sql (keep the 9 pending #220 payment migrations and #361's 20261218090000_learner_today.sql out of it). It only widens the two CHECK lists of platform_journey_events (events result_card_shared and result_card_opened; surfaces ielts_practice and sat_practice), added NOT VALID and then validated, with a 5s lock timeout. No table, column, job or function is added.",
+    "Secrets: none new. platform-events already reads PUBLIC_JOURNEY_HASH_SECRET in production. Confirm it with supabase secrets list; only if it is missing, set it: supabase secrets set PUBLIC_JOURNEY_HASH_SECRET=<existing value>.",
+    "Then run supabase functions deploy platform-events (the function already exists, so this is not a new function and does not count against the plan cap). Its only change is the two allow-lists.",
+    "Only after the checks below pass: set the repository variable VITE_RESULT_SHARE_CARDS to true and re-run deploy-pages on main. If the cards are turned on before the migration and function deploy, sharing still works and sign-ups from shares are still counted (utm attribution on existing events), but result_card_shared and result_card_opened are rejected (400) and not counted.",
+    "NOT PART OF THIS RELEASE, carried over from #361 (learner-today), whose manifest this one replaces on main. Its Pages shipped with #361; these steps are still pending and are held by #361 itself: (1) Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed. (2) After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261218090000_learner_today.sql. It adds one switch column, off, and one read-only function. (3) sat-practice already uses these five secrets for its tutor; nothing new is needed. Run supabase secrets list and confirm each is present before deploying it. Only if one is missing, set it: supabase secrets set OPENROUTER_API_KEY=<existing value>, supabase secrets set OPENROUTER_MODEL=<existing value>, supabase secrets set OPENROUTER_BASE_URL=<existing value>, supabase secrets set SAT_TUTOR_SERVICE_DAILY_LIMIT=<existing value>, supabase secrets set AI_ADDON_PRODUCT_ID=<existing value>. (4) Then run supabase functions deploy platform-settings, supabase functions deploy sat-practice and supabase functions deploy student-center. (5) Turn on Today in Admin settings only after the checks below pass with a staff account. Its migration 20261218090000_learner_today.sql must stay out of this release's isolated push. Its verification: With Today off: /student-center and /today show the earlier list, finished English tasks are gone from it and each English task opens its own page. With Today on: /today shows one list with homework, review and each service's plan for the Tashkent day; one service failing names that service and the rest still show; the student-center call stays under its usual time. SAT: a plan generated just after midnight Tashkent time is dated that day, and the streak is unchanged. Its rollback: Roll the platform Pages project back to the previous deployment. While the switch is off nothing visible changes. Turn Today off in Admin settings (the page falls back at once). Restore the previous student-center and sat-practice versions if required. The column and function can stay."
   ],
   "verification": [
-    "With Today off: /student-center and /today show the earlier list, finished English tasks are gone from it and each English task opens its own page.",
-    "With Today on: /today shows one list with homework, review and each service's plan for the Tashkent day; one service failing names that service and the rest still show; the student-center call stays under its usual time.",
-    "SAT: a plan generated just after midnight Tashkent time is dated that day, and the streak is unchanged."
+    "With the switch off (right after merge): English Hub placement result, IELTS Practice session results and SAT Practice results show no Share result button; a link with ?share=placement&r=B1 shows no banner on english.schood.online.",
+    "After the migration and function deploy: select pg_get_constraintdef(oid) from pg_constraint where conrelid = 'public.platform_journey_events'::regclass and contype = 'c'; lists result_card_shared, result_card_opened, ielts_practice and sat_practice.",
+    "With the switch on: each result page shows Share result; Story is 1080x1920 and Square 1080x1080; Download saves the PNG; Send in Telegram opens t.me/share with the link; the link opens the app with a banner naming the result and a sign-up button carrying utm_source=result_card.",
+    "Measurement: select event_name, surface, target, source, campaign, count(*) from public.platform_journey_events where event_name in ('result_card_shared', 'result_card_opened') or source = 'result_card' group by 1, 2, 3, 4, 5; shares are result_card_shared, arrivals result_card_opened, and sign-ups from shares are signup_started / authenticated_return_completed with source = 'result_card'."
   ],
   "rollback": {
-    "frontend": "Roll the platform Pages project back to the previous deployment. While the switch is off nothing visible changes.",
-    "backend": "Turn Today off in Admin settings (the page falls back at once). Restore the previous student-center and sat-practice versions if required. The column and function can stay."
+    "frontend": "Set VITE_RESULT_SHARE_CARDS to false and re-run deploy-pages, or roll the three Pages projects back to the previous deployment. While the switch is off nothing visible changes.",
+    "backend": "Nothing needs undoing: the wider CHECK lists and the two extra allow-list entries accept events no switched-off page sends. If required, redeploy the previous platform-events version; the constraint can stay."
   }
 }
