@@ -52,6 +52,11 @@ export type PlatformSettings = {
   student_center_enabled: boolean;
   /** Absent until the database has the Today switch. */
   learner_today_enabled?: boolean;
+  /** Telegram daily-return switches; absent until the database has them. */
+  telegram_today_message_enabled?: boolean;
+  telegram_parent_report_enabled?: boolean;
+  telegram_app_today_enabled?: boolean;
+  telegram_voice_practice_enabled?: boolean;
   /** Academy centre switches; absent until the database has them. */
   academy_score_return_enabled?: boolean;
   academy_quick_start_enabled?: boolean;

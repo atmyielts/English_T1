@@ -5,6 +5,9 @@ import { ENGLISH_APP_ACTIONS, handleEnglishAppAction, handleEnglishWorkerAction 
 import { ENGLISH_DUEL_ACTION, handleEnglishDuelAction } from "./duel.ts";
 import { gradeFromQuality } from "../_shared/english-srs.ts";
 import { dueDrillCards, englishLanguageId, ensureStarterWords, gradeWord, importDrillCards, wordStats } from "../_shared/english-word-store.ts";
+import { learnerDate } from "../_shared/learner-day.ts";
+import { planLearnerToday, type TodayPlan } from "../_shared/learner-today.ts";
+import { loadDailyReturnSwitches } from "../_shared/telegram-daily-return.ts";
 
 type Json = Record<string, unknown>;
 type SupabaseClientLike = ReturnType<typeof createClient<any>>;
@@ -478,6 +481,49 @@ const logEvent = async (sb: SupabaseClientLike, args: { userId?: string | null; 
 };
 
 const getSiteUrl = (): string => Deno.env.get("SITE_URL") ?? "https://schood.online";
+
+/**
+ * Today at the top of the Mini App: the same list as schood.online/today, with
+ * this learner's open Academy homework. Null while
+ * platform_settings.telegram_app_today_enabled is off, while Today itself is
+ * off (the snapshot returns null), or when the snapshot fails or is slow; the
+ * page then shows exactly what it showed before.
+ */
+const loadTelegramToday = async (
+  sb: SupabaseClientLike,
+  userId: string,
+  dashboard: { assignments?: unknown; classrooms?: unknown },
+): Promise<TodayPlan | null> => {
+  if (!(await loadDailyReturnSwitches(sb)).appToday) return null;
+  const now = new Date();
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    const snapshot = await Promise.race([
+      Promise.resolve(sb.rpc("learner_today_snapshot", { p_user: userId, p_day: learnerDate(now) })),
+      new Promise<never>((_, reject) => { timer = setTimeout(() => reject(new Error("today timed out")), 3_000); }),
+    ]);
+    if (snapshot.error || !snapshot.data) return null;
+    const rowsOf = (value: unknown) => (Array.isArray(value) ? value : []) as Array<Record<string, unknown>>;
+    const classroomName = new Map(rowsOf(dashboard.classrooms).map((row) => [String(row.id), String(row.name ?? "")]));
+    const homework = rowsOf(dashboard.assignments)
+      .filter((row) => {
+        const submission = row.submission as Record<string, unknown> | null;
+        return !submission || String(submission.status ?? "") === "missing";
+      })
+      .map((row) => ({
+        id: String(row.id),
+        title: String(row.title ?? "Assignment"),
+        context: classroomName.get(String(row.classroom_id)) || "Classroom",
+        due_at: typeof row.due_at === "string" ? row.due_at : null,
+        href: `https://academy.schood.online/academy/student/classrooms/${encodeURIComponent(String(row.classroom_id))}?academy_id=${encodeURIComponent(String(row.academy_id))}&section=assignments`,
+      }));
+    return planLearnerToday({ snapshot: snapshot.data, homework, now });
+  } catch {
+    return null;
+  } finally {
+    if (timer !== undefined) clearTimeout(timer);
+  }
+};
 const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{12}$/i;
 
 const recordAcquisitionOpen = async (
@@ -552,6 +598,7 @@ serve(async (req) => {
         loadGuardianDashboard(sb, ctx),
         loadPreferences(sb, ctx.user.id),
       ]);
+      const today = await loadTelegramToday(sb, ctx.user.id, dashboard);
       await recordAcquisitionOpen(sb, ctx, body, dashboard);
       await logEvent(sb, { userId: ctx.user.id, telegramUserId: telegramId, action, status: "ok" });
       return json(200, {
@@ -562,6 +609,7 @@ serve(async (req) => {
         preferences,
         dashboard,
         guardian_dashboard: guardianDashboard,
+        today,
       });
     }
 

@@ -72,6 +72,7 @@ import { sweepDuels } from "../_shared/english-duel-service.ts";
 import { handleProgressLinkRoute, handlePublicProgress, isPublicProgressRoute } from "./progress-link.ts";
 import { handleSocialBotUpdate } from "./social-bot.ts";
 import { runWeeklyReportCycle } from "./weekly-report.ts";
+import { handleTelegramVoice, voiceDependenciesFromEnv } from "./voice-practice.ts";
 import { handleExamRoute } from "./exam.ts";
 import { handleTutorRoute } from "./tutor.ts";
 import { handleDailyStoryRoute } from "./daily-story.ts";
@@ -244,6 +245,12 @@ serve(async (req) => {
       if (!(await isQuizWorker(req, serviceRoleKey))) return json(401, { error: "Unauthorized" });
       const workerScope = await resolveLanguageScope(sb, "en");
       return json(200, await answerTelegramQuiz({ sb, languageId: workerScope.languageId, body: await parseBody(req) as Record<string, unknown> }));
+    }
+
+    // === Voice-note speaking practice from the student bot Worker (./voice-practice.ts; own switch, off) ===
+    if (req.method === "POST" && extractRoute(new URL(req.url), routeMarker) === "/internal/telegram-voice") {
+      if (!(await isQuizWorker(req, serviceRoleKey))) return json(401, { error: "Unauthorized" });
+      return json(200, await handleTelegramVoice(voiceDependenciesFromEnv(sb, (key) => Deno.env.get(key)), await parseBody(req) as Record<string, unknown>));
     }
 
     // === Duels and parent progress links from the student bot Worker (./social-bot.ts) ===

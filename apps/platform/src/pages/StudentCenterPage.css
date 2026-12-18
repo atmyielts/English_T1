@@ -251,3 +251,7 @@
   .student-today__prompt .student-center__button { grid-column: 1 / -1; justify-self: start; }
 }
 .student-today__goals-form fieldset:not(.is-included):not(.student-today__rest-days) { padding-block: 0; border-color: transparent; }
+
+/* Today inside the Telegram Mini App (TelegramAppPage): the list only, without the page around it. */
+.student-center.student-center--embedded { min-height: 0; padding: 0; background: transparent; }
+.student-center--embedded .student-center__today { border-radius: 18px; padding: 16px; }

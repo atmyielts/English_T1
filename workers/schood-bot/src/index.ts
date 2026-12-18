@@ -552,6 +552,43 @@ const routeEnglishQuiz = async (env: Env, update: Record<string, unknown>): Prom
   return true;
 };
 
+// Voice-note speaking practice (hub/voice-practice.ts). Runs after homework, so a
+// voice hand-in is never taken for practice. The hub answers {handled:false}
+// while its switch is off; on that, or on any hub error (including a hub that
+// does not have this route yet), the bot carries on exactly as before.
+const routeVoicePractice = async (env: Env, update: Record<string, unknown>): Promise<boolean> => {
+  const msg = update.message as Record<string, any> | undefined;
+  const voice = msg?.voice as Record<string, unknown> | undefined;
+  if (!msg || !voice || msg.chat?.type !== "private" || !msg.from?.id) return false;
+  let result: Record<string, unknown>;
+  try {
+    result = await sbEdge(env, "hub/internal/telegram-voice", {
+      telegram_user_id: String(msg.from.id),
+      file_id: voice.file_id,
+      file_unique_id: voice.file_unique_id,
+      duration: voice.duration,
+      file_size: voice.file_size,
+      locale: msg.from.language_code ?? "en",
+    });
+  } catch {
+    result = { http_status: 0 };
+  }
+  if (Number(result.http_status) !== 200 || result.handled !== true || typeof result.reply !== "string" || !result.reply) {
+    if (Number(result.http_status) !== 200) console.error(JSON.stringify({ event: "voice_practice_unavailable", status: result.http_status }));
+    return false;
+  }
+  const reply = result.reply;
+  // Plain text: the feedback quotes the learner's own words. The request is saved per
+  // voice file, so a lost reply is not worth a Telegram retry.
+  await tg(env.TELEGRAM_BOT_TOKEN, "sendMessage", {
+    chat_id: msg.chat.id,
+    text: reply.slice(0, 4096),
+    reply_to_message_id: msg.message_id,
+    disable_web_page_preview: true,
+  }).catch(() => null);
+  return true;
+};
+
 const handleClaimedUpdate = async (env: Env, update: Record<string, unknown>) => {
   if (await routeEnglishQuiz(env, update)) return;
   // === Vocabulary duels and parent progress links (./social.ts); before /start so
@@ -571,6 +608,7 @@ const handleClaimedUpdate = async (env: Env, update: Record<string, unknown>) =>
   // before homework so a reply to the tutor is never filed as a hand-in ===
   if (await routeSchoodAI(schoodAI(env), update)) return;
   if (await routeHomework(env, update)) return;
+  if (await routeVoicePractice(env, update)) return;
 
   if (update.callback_query) {
     await handleCallback(env, update.callback_query as any);

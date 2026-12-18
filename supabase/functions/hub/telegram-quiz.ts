@@ -154,6 +154,8 @@ export const startDailyQuiz = async (input: {
   date: string;
   appUrl: string;
   intro?: string | null;
+  /** A link button under the answer buttons, e.g. "Open Today" when the intro is the Today list. */
+  link?: { text: string; url: string } | null;
   dryRun?: boolean;
   send: Gateway;
 }): Promise<{ carried: boolean; report: Record<string, unknown> }> => {
@@ -191,7 +193,9 @@ export const startDailyQuiz = async (input: {
     category: "study_habit",
     dedupe_key: `english-quiz:${date}`,
     cta_url: `${input.appUrl.replace(/\/$/, "")}/review`,
-    reply_markup: quizKeyboard(id, question.options.length),
+    reply_markup: input.link
+      ? { inline_keyboard: [...quizKeyboard(id, question.options.length).inline_keyboard, [input.link]] }
+      : quizKeyboard(id, question.options.length),
   });
   const outcome = String(delivery.result?.outcome ?? "");
   if (delivery.status === 200 && outcome === "sent") {

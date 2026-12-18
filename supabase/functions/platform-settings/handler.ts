@@ -14,6 +14,10 @@ type SettingsUpdate = Partial<{
   writing_ai_daily_limit: number;
   student_center_enabled: boolean;
   learner_today_enabled?: boolean;
+  telegram_today_message_enabled?: boolean;
+  telegram_parent_report_enabled?: boolean;
+  telegram_app_today_enabled?: boolean;
+  telegram_voice_practice_enabled?: boolean;
   academy_score_return_enabled?: boolean;
   academy_quick_start_enabled?: boolean;
   academy_calendar_links_enabled?: boolean;
@@ -237,6 +241,15 @@ export const handlePlatformSettings = async (req: Request): Promise<Response> =>
       }
       if (typeof body.learner_today_enabled === 'boolean') {
         patch.learner_today_enabled = body.learner_today_enabled;
+      }
+      // Telegram daily-return switches (migration 20261219200000_telegram_daily_return.sql).
+      for (const key of [
+        'telegram_today_message_enabled',
+        'telegram_parent_report_enabled',
+        'telegram_app_today_enabled',
+        'telegram_voice_practice_enabled',
+      ] as const) {
+        if (typeof body[key] === 'boolean') patch[key] = body[key];
       }
       // Academy centre switches (absent until migration 20261219300000 is applied).
       for (const key of ['academy_score_return_enabled', 'academy_quick_start_enabled', 'academy_calendar_links_enabled'] as const) {
