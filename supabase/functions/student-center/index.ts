@@ -2,6 +2,8 @@ import { serve } from "https://deno.land/std@0.224.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { learnerDate } from "../_shared/learner-day.ts";
 import { englishNextActions, planLearnerToday } from "../_shared/learner-today.ts";
+import { mockExamType, scaleFor } from "../score-prediction/logic.ts";
+import { saveGoals } from "./goals.ts";
 
 type RecordRow = Record<string, unknown>;
 type AdapterResult<T> = { ok: true; data: T } | { ok: false; error: string };
@@ -9,7 +11,7 @@ type AdapterResult<T> = { ok: true; data: T } | { ok: false; error: string };
 const corsHeaders: Record<string, string> = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "GET, OPTIONS",
+  "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
 };
 
 const json = (status: number, body: unknown) => new Response(JSON.stringify(body), {
@@ -53,7 +55,7 @@ const settle = async <T>(name: string, task: Promise<T>, timeoutMs = 4_000): Pro
 
 serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: corsHeaders });
-  if (req.method !== "GET") return json(405, { error: "Method not allowed" });
+  if (req.method !== "GET" && req.method !== "POST") return json(405, { error: "Method not allowed" });
 
   try {
     const token = bearer(req);
@@ -69,6 +71,12 @@ serve(async (req) => {
     const user = authData.user;
     const now = new Date();
     const sb = createClient(supabaseUrl, serviceKey, { auth: { persistSession: false } });
+    if (req.method === "POST") {
+      if (new URL(req.url).searchParams.get("action") !== "save-goals") return json(404, { error: "Not found" });
+      const body = await req.json().catch(() => null);
+      const result = await saveGoals((name, args) => sb.rpc(name, args), user.id, body);
+      return json(result.status, result.body);
+    }
     const academyRequest = fetch(`${supabaseUrl}/functions/v1/academy?action=student-dashboard`, {
       headers: { Authorization: `Bearer ${token}`, apikey: anonKey, "x-user-jwt": token },
     }).then(async (response) => {
@@ -291,13 +299,18 @@ serve(async (req) => {
     if (learning.ok) {
       for (const outcome of asRows(learning.data.outcomes).slice(0, 12)) {
         const product = productById.get(text(outcome.product_id)) ?? {};
+        // A score as a share of its exam's scale: SAT 1400 is 88%, not 1400%.
+        const band = typeof outcome.overall_band === "number" ? outcome.overall_band : null;
+        const score = band ?? (typeof outcome.overall_score === "number" ? outcome.overall_score : null);
+        const exam = mockExamType(asRecord(product.metadata) as { slug?: unknown; exam_type?: unknown });
+        const max = exam ? scaleFor(exam, band !== null).max : null;
         progress.push({
           id: `outcome:${text(outcome.id)}`,
           source: "test_prep",
           title: text(product.name) || "Assessment",
           completed: 1,
           total: 1,
-          percent: typeof outcome.overall_score === "number" ? Math.round(Number(outcome.overall_score)) : null,
+          percent: score !== null && max ? Math.min(100, Math.max(0, Math.round(score / max * 100))) : null,
           score: outcome.overall_band ?? outcome.overall_score ?? null,
           href: text(asRecord(product.metadata).app_url) || "/account",
         });
