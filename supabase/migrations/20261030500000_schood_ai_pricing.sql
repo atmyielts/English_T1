@@ -699,10 +699,13 @@ end $$;
 --                     and the one that takes less is used. No end date: nothing is taken.
 --   Coach Team order  not set up: it can no longer be. Set up: its unused seat-days, and the seats it
 --                     added. Seat-days are used in the order they were added, so later orders keep all of
---                     theirs. Where support changed the team by hand (its seats or end differ from what
---                     the last order or refund recorded, now or when a later order was set up), also never
---                     more than what the team has over the team it would be without this order. Never less
---                     than one seat per active member (the time is shorter then).
+--                     theirs; never more than the order's own rest by the orders' own timeline (its setups
+--                     and refunds: ai_pricing_team_rest), so seat-days support added by hand are used after
+--                     every order's and stay. Where support changed the team by hand (its seats or end
+--                     differ from what the last order or refund recorded, now or when a later order was set
+--                     up), also never more than what the team has over the team it would be without this
+--                     order. Never less than one seat per active member (the time is shorter then). A rest
+--                     under one second of the team's time (fewer seat-seconds than seats) is nothing.
 -- The credits the stopped days brought go too (ai_pricing_stop_credits). One payment is refunded
 -- once. A call that was running and fails gives its credits back to the pack: for three days the
 -- sync takes such credits again.
@@ -757,7 +760,10 @@ end $$;
 -- covers. The accounts are locked in one order, so two refunds cannot wait for each other. Marked with
 -- the time and the end the refund left (p_until, also where no credits were ever asked for, and not the
 -- end last seen, which may be older than a later purchase), so a plan remembered from before the refund
--- does not start them again and the real end is believed at once.
+-- does not start them again and the real end is believed at once. The time is after the refunded payment's
+-- own grant or redemption: a grant does not take the buyer's lock, so it can complete while the refund
+-- waits for the tenant, later than the refund's now(); its entitlement start and its grant are then still
+-- before the refund, and never read as a purchase since (ai_credit_sources_sync, ai_credit_source_bought).
 create or replace function public.ai_pricing_stop_credits(p_payment uuid, p_owners uuid[], p_source text, p_until timestamptz, p_close boolean, p_prorate boolean) returns void
 language plpgsql security definer set search_path = public, pg_temp as $$
 declare
@@ -766,15 +772,19 @@ declare
   back integer;
   covered numeric;
   covers numeric;
+  stamp timestamptz;
 begin
   if p_source is null or to_regclass('public.ai_credit_sources') is null then return; end if;
+  select greatest(now(), max(given.at) + interval '1 microsecond') into stamp from (
+    select x.grant_completed_at as at from public.payments x where x.id = p_payment
+    union all select g.redeemed_at from public.ai_pricing_gifts g where g.payment_id = p_payment) given;
   for ws in select w.id from public.ai_workspaces w where w.owner_id = any(p_owners) and (w.kind = 'personal' or p_source like 'plan:centre%') order by w.id loop
     perform 1 from public.ai_credit_accounts a where a.workspace_id = ws for update;
     select c.cycle_start, c.cycle_end, c.granted, c.balance, c.paid_through into s from public.ai_credit_sources c where c.workspace_id = ws and c.source_key = p_source for update;
     if not found then
       if p_close then
         insert into public.ai_credit_sources (workspace_id, source_key, cycle_start, cycle_end, granted, balance, paid_through, refunded_at)
-          values (ws, p_source, now() - interval '1 second', now(), 0, 0, p_until, now()) on conflict do nothing;
+          values (ws, p_source, now() - interval '1 second', now(), 0, 0, p_until, stamp) on conflict do nothing;
       end if;
       continue;
     end if;
@@ -796,7 +806,7 @@ begin
       insert into public.ai_credit_ledger (workspace_id, kind, bucket, delta, balance_after, reference, source_key, source_cycle)
         values (ws, 'expire', 'plan', -back, s.balance - back, format('expire:%s:%s:refunded:%s', p_source, extract(epoch from s.cycle_start)::bigint, p_payment), p_source, s.cycle_start) on conflict do nothing;
     end if;
-    update public.ai_credit_sources c set cycle_end = s.cycle_end, granted = s.granted, balance = s.balance - back, paid_through = p_until, refunded_at = now(), updated_at = now()
+    update public.ai_credit_sources c set cycle_end = s.cycle_end, granted = s.granted, balance = s.balance - back, paid_through = p_until, refunded_at = stamp, updated_at = now()
       where c.workspace_id = ws and c.source_key = p_source;
   end loop;
 end $$;
@@ -857,6 +867,78 @@ begin
   return jsonb_build_object('removed_seconds', ceil(unused), 'ends_at', coalesce(until_at, e.ends_at), 'ended', coalesce(until_at <= now(), false), 'running', unused > 0 and ahead < 300);
 end $$;
 
+-- What one set-up order of a team has left now, in seat-seconds, by the orders' own timeline: its setups
+-- (each order's seats, days and mode, from the team the orders before it left) and the refunds of its
+-- orders (each leaves the team as its outcome says, and its order nothing; one that ended the team leaves
+-- nobody anything). The seats use the oldest order's seat-days first. What support changed by hand is not
+-- in it, so seat-days support added are used after all of the orders' (and an order loses none of its own
+-- to them), and a team that support ended or shortened counts as used on: an order then has less, never more.
+create or replace function public.ai_pricing_team_rest(p_team uuid, p_payment uuid) returns numeric
+language plpgsql stable security definer set search_path = public, pg_temp as $$
+declare
+  ev record;
+  ids uuid[] := '{}';
+  rest numeric[] := '{}';
+  seats integer;
+  until_at timestamptz;
+  ended boolean := true;
+  at timestamptz;
+  used numeric;
+  part numeric;
+  i integer;
+begin
+  for ev in
+    select x.applied_at as at, 0 as step, x.payment_id, (x.outcome->>'seats')::integer as order_seats, (x.outcome->>'days')::integer as order_days, x.outcome->>'mode' as mode,
+        null::integer as after_seats, null::timestamptz as after_until, false as after_ended
+      from public.ai_pricing_fulfilments x
+      where x.kind = 'coach_team' and x.state in ('done', 'refunded') and x.applied_at is not null and x.outcome->>'team_id' = p_team::text
+    union all
+    select r.updated_at, 1, r.payment_id, null, null, null, (r.outcome->>'seats')::integer, (r.outcome->>'ends_at')::timestamptz, coalesce((r.outcome->>'ended')::boolean, false)
+      from public.ai_pricing_refunds r join public.ai_pricing_fulfilments x on x.payment_id = r.payment_id
+      where r.kind = 'coach_team' and r.state = 'done' and r.payment_id <> p_payment and x.outcome->>'team_id' = p_team::text and r.outcome->>'team_id' = p_team::text
+    union all
+    select now(), 2, null, null, null, null, null, null, false
+    order by 1, 2, 3
+  loop
+    -- The seats used the time since the last step, oldest order first.
+    if not ended and until_at > at then
+      used := extract(epoch from least(ev.at, until_at) - at) * seats;
+      i := 1;
+      while used > 0 and i <= cardinality(rest) loop
+        part := least(rest[i], used);
+        rest[i] := rest[i] - part;
+        used := used - part;
+        i := i + 1;
+      end loop;
+    end if;
+    at := greatest(coalesce(at, ev.at), ev.at);
+    if ev.step = 0 then
+      ids := ids || ev.payment_id;
+      rest := rest || (ev.order_seats::numeric * ev.order_days * 86400);
+      if seats is null or ev.mode = 'new' then
+        seats := ev.order_seats;
+        until_at := ev.at + make_interval(days => ev.order_days);
+      else
+        select r.seats, r.valid_until into seats, until_at
+          from public.ai_pricing_team_terms(seats, until_at, case when ended then 'ended' else 'active' end, ev.order_seats, ev.order_days, coalesce(ev.mode, 'extend'), ev.at) r;
+      end if;
+      ended := false;
+    elsif ev.step = 1 then
+      i := array_position(ids, ev.payment_id);
+      if i is not null then rest[i] := 0; end if;
+      if ev.after_ended then
+        rest := array_fill(0::numeric, array[cardinality(rest)]);
+        ended := true;
+      elsif ev.after_seats is not null and ev.after_until is not null then
+        seats := ev.after_seats;
+        until_at := ev.after_until;
+      end if;
+    end if;
+  end loop;
+  i := array_position(ids, p_payment);
+  return case when i is null then 0 else greatest(0, rest[i]) end;
+end $$;
+
 -- Takes a set-up Coach Team order back. Each setup recorded the team before it, so replaying the
 -- later orders without this one gives the team it would be; those orders' records are rewritten to that.
 -- The last order still in force records the team as it is after each setup or refund (team_seats and
@@ -912,18 +994,29 @@ begin
     by_hand := by_hand or o.after_hand;
     hand_seats := hand_seats or o.after_hand_seats;
   end loop;
-  if team.status = 'ended' or team.valid_until <= now() then
-    return jsonb_build_object('team_id', team.id, 'removed_seconds', 0, 'seats', team.seats, 'ends_at', team.valid_until, 'ended', false);
-  end if;
-  -- In seat-seconds: what the team has, and what later orders (none of it used yet while this one has
-  -- some left) leave of it for this one: first added, first used. Changed by hand: also no more than
-  -- what it has over the team without this order.
   hand_seats := hand_seats or team.seats is distinct from last_seats;
   by_hand := by_hand or hand_seats or team.valid_until is distinct from last_until;
-  pool := extract(epoch from team.valid_until - now()) * team.seats;
-  queued := least((f.outcome->>'seats')::numeric * (f.outcome->>'days')::numeric * 86400, pool - later);
-  unused := greatest(0, case when by_hand then least(queued, pool - greatest(0, coalesce(extract(epoch from without_until - now()) * without_seats, 0))) else queued end);
+  if team.status <> 'ended' and team.valid_until > now() then
+    -- In seat-seconds: what the team has, and what later orders (none of it used yet while this one has
+    -- some left) leave of it for this one: first added, first used; never more than the order's own rest
+    -- by the orders' timeline (seat-days support added stay). Changed by hand: also no more than what it
+    -- has over the team without this order.
+    pool := extract(epoch from team.valid_until - now()) * team.seats;
+    queued := least((f.outcome->>'seats')::numeric * (f.outcome->>'days')::numeric * 86400, pool - later, public.ai_pricing_team_rest(team.id, p_payment));
+    unused := greatest(0, case when by_hand then least(queued, pool - greatest(0, coalesce(extract(epoch from without_until - now()) * without_seats, 0))) else queued end);
+    -- Under one second of the team's time is nothing: an end rounded to the microsecond can leave such a rest.
+    if unused < team.seats then unused := 0; end if;
+  end if;
   if unused = 0 then
+    -- Nothing taken: the team as it is goes on the last order still in force, as below, so the next setup
+    -- does not take this order's part of it for a change by hand. One that was changed by hand keeps the
+    -- record it differs from, and the next setup says so.
+    if not by_hand then
+      update public.ai_pricing_fulfilments x set outcome = x.outcome || jsonb_build_object('team_seats', team.seats, 'team_until', team.valid_until)
+        where x.payment_id = (select y.payment_id from public.ai_pricing_fulfilments y
+          where y.kind = 'coach_team' and y.state = 'done' and y.outcome->>'team_id' = team.id::text and y.payment_id <> p_payment
+          order by y.applied_at desc, y.payment_id desc limit 1);
+    end if;
     return jsonb_build_object('team_id', team.id, 'removed_seconds', 0, 'seats', team.seats, 'ends_at', team.valid_until, 'ended', false);
   end if;
   -- A size support set by hand stays. Nobody is put out of the team.
@@ -1219,6 +1312,7 @@ revoke all on function public.ai_pricing_take_credits(uuid) from public, anon, a
 revoke all on function public.ai_pricing_stop_credits(uuid, uuid[], text, timestamptz, boolean, boolean) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_take_days(uuid, uuid, text) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_take_team(uuid) from public, anon, authenticated, service_role;
+revoke all on function public.ai_pricing_team_rest(uuid, uuid) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_source_key(uuid) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_family_cover(uuid, uuid) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_refunds_due(uuid, integer) from public, anon, authenticated, service_role;

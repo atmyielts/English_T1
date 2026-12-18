@@ -27,9 +27,13 @@
 --    than that one is not believed (it neither starts a cycle nor adds credits), unless the plan was
 --    bought again after the refund: the entitlement started at or after it, or the workspace's owner
 --    has a payment for the source's product whose grant completed since, a redeemed Plus gift for
---    plan:plus, or for family:plus a linked parent's Plus Family (ai_credit_source_bought). The
---    entitlement's start alone cannot say so: a grant keeps the start of an entitlement that is still
---    active (20261010162000), as it is when the refund left a later month or a gift in force.
+--    plan:plus, or for family:plus a linked parent's Plus Family (ai_credit_source_bought; never the
+--    refunded payment itself, nor any payment or gift with a refund of its own). The refund's time is
+--    after the refunded payment's own grant, so a grant that completed while the refund waited is not
+--    read as one since. The entitlement's start alone cannot say so: a grant keeps the start of an
+--    entitlement that is still active (20261010162000), as it is when the refund left a later month or
+--    a gift in force. A prorated source (a Coach Team seat, whose start is when its member joined)
+--    always waits the three minutes.
 -- 2. The account's old plan balance (ai_credit_accounts.plan_balance, closed test accounts only)
 --    is expired in the ledger the first time the account is read by sources, and every source held
 --    then starts its own cycle. Packs stay on the account and are not touched.
@@ -128,7 +132,9 @@ $$;
 -- Whether the plan behind a source was bought again since a refund (p_since): a payment of its owner
 -- for the source's product whose grant completed since then, a Plus gift they redeemed since, or for
 -- family:plus a Plus Family of a parent linked to them now (in the parent's own workspace, as
--- ai_pricing_family_cover counts it). A Coach Team's source is not covered: its prorated amount follows
+-- ai_pricing_family_cover counts it). A payment that is not paid (refunded, say) or has a refund of its own
+-- recorded is no purchase, nor is a gift whose payment has one: a refunded payment whose grant completed
+-- while its refund waited is never what keeps it in force. A Coach Team's source is not covered: its prorated amount follows
 -- the end it is told, so a remembered end could pay for seat-days the refund took, and it waits the
 -- three minutes. Reads the pricing and learner areas where they are installed (20261030500000,
 -- 20261030200000); without them nothing was refunded either.
@@ -141,19 +147,22 @@ begin
   if p_since is null or to_regprocedure('public.ai_pricing_source_key(uuid)') is null then return false; end if;
   select w.owner_id into owner from public.ai_workspaces w where w.id = p_workspace;
   if owner is null then return false; end if;
-  if exists (select 1 from public.payments p where p.user_id = owner and p.grant_completed_at >= p_since
-      and p.plan_id = any(public.ai_pricing_plan_ids()) and public.ai_pricing_source_key(p.product_id) = p_source) then
+  if exists (select 1 from public.payments p where p.user_id = owner and p.grant_completed_at >= p_since and p.status in ('paid', 'success', 'completed')
+      and p.plan_id = any(public.ai_pricing_plan_ids()) and public.ai_pricing_source_key(p.product_id) = p_source
+      and not exists (select 1 from public.ai_pricing_refunds r where r.payment_id = p.id)) then
     return true;
   end if;
   if p_source = 'plan:plus' and exists (select 1 from public.ai_pricing_gifts g
-      where g.redeemed_by = owner and g.status = 'redeemed' and g.grant_days is not null and g.redeemed_at >= p_since) then
+      where g.redeemed_by = owner and g.status = 'redeemed' and g.grant_days is not null and g.redeemed_at >= p_since
+        and not exists (select 1 from public.ai_pricing_refunds r where r.payment_id = g.payment_id)) then
     return true;
   end if;
   if p_source = 'family:plus' and to_regclass('public.ai_learner_family_links') is not null then
     return exists (select 1 from public.ai_learner_family_links l
       join public.ai_workspaces w on w.id = l.workspace_id and w.kind = 'personal' and w.owner_id = l.parent_id
       join public.payments p on p.user_id = l.parent_id and p.product_id = md5('schood-product:schood-ai-family')::uuid
-        and p.grant_completed_at >= p_since and p.plan_id = any(public.ai_pricing_plan_ids())
+        and p.grant_completed_at >= p_since and p.plan_id = any(public.ai_pricing_plan_ids()) and p.status in ('paid', 'success', 'completed')
+        and not exists (select 1 from public.ai_pricing_refunds r where r.payment_id = p.id)
       where l.child_id = owner and l.status = 'active');
   end if;
   return false;
@@ -190,8 +199,9 @@ begin
     held := found;
     granted_row := null;
     -- Read before its refund, unless the plan was bought again since: an entitlement that started
-    -- after it, or a purchase (ai_credit_source_bought).
-    if held and s.refunded_at > p_now - interval '3 minutes' and not coalesce(src.starts_at >= s.refunded_at, false)
+    -- after it (not for a prorated source: a Coach Team seat starts when its member joined, which says
+    -- nothing about the team's end, so it always waits), or a purchase (ai_credit_source_bought).
+    if held and s.refunded_at > p_now - interval '3 minutes' and (src.prorate or not coalesce(src.starts_at >= s.refunded_at, false))
       and coalesce(src.ends_at > s.paid_through + interval '1 second', src.ends_at is null) then
       continue when not public.ai_credit_source_bought(p_workspace, src.source_key, s.refunded_at);
     end if;

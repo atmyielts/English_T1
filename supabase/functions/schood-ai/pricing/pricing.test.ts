@@ -896,3 +896,96 @@ Deno.test('refunds: a Coach Team order takes back exactly what is left of it, fi
   // And with the change after the last order (nothing hides it), the same.
   equal((await teamHistory({ ...masked, orders: masked.orders.slice(0, 2) }, { days: -20, afterOrder: 1 })).days, 29.88, 'shown by the team itself');
 });
+
+/** A team in the memory twin, step by step: orders set up at the time given, refunds, and support's changes by hand. */
+function teamTwin(start: number) {
+  let t = start, teamId: string | null = null;
+  const teams = new Map<string, Team>(), manager = U.manager;
+  const twin = createMemoryPricingStore({
+    now: () => new Date(t),
+    world: {
+      coach: {
+        async createTeam(input) {
+          const team: Team = { id: crypto.randomUUID(), name: input.name, managerId: input.managerId, packs: input.packs, seats: input.seats, status: 'active', paidFrom: new Date(t).toISOString(), validUntil: input.validUntil, source: input.source, createdAt: new Date(t).toISOString() };
+          teams.set(team.id, team);
+          return { id: team.id, validUntil: team.validUntil };
+        },
+        async addTeamMember() {},
+        async teamsOf(userId) { return [...teams.values()].filter((team) => team.managerId === userId).map((team) => ({ team })); },
+        async teamMembers() { return [{ userId: manager, status: 'active' }]; },
+      },
+    },
+  });
+  return {
+    at(time: number) { t = time; },
+    async order(seats: number, mode: 'extend' | 'add_seats' = 'extend') {
+      const payment = twin.pay({ userId: manager, plan: `schood-coach-team-${seats}-30` });
+      await twin.sync(manager);
+      const reply = await twin.teamSetup({ paymentId: payment.id, userId: manager, name: 'Team', packs: ['sales'], teamId, mode, now: new Date(t), allowPaused: true });
+      if (!reply.ok) throw new Error(JSON.stringify(reply));
+      teamId = String(reply.outcome.team_id);
+      return { id: payment.id, outcome: reply.outcome };
+    },
+    async refund(paymentId: string) {
+      const reply = await twin.refund(paymentId, 'Returned in Click');
+      if (!reply.ok) throw new Error(JSON.stringify(reply));
+      return reply.outcome;
+    },
+    byHand: (patch: Partial<Pick<Team, 'seats' | 'validUntil'>>) => twin.patchTeam(teamId!, patch),
+  };
+}
+
+Deno.test('refunds: an older Coach Team order gives back its own rest, and the days support added stay', async () => {
+  const now = Date.parse('2027-03-01T00:00:00Z'), team = teamTwin(now - 20 * DAY);
+  const first = await team.order(5);
+  team.at(now - 3_600_000);
+  const second = await team.order(5);
+  team.byHand({ validUntil: new Date(Date.parse(String(second.outcome.valid_until)) + 10 * DAY).toISOString() });
+  team.at(now);
+  const back = await team.refund(first.id);
+  // 20 days of 5 seats used 100 of its 150 seat-days: 50 go, and the 50 support added stay.
+  equal([back.removed_seconds, back.seats, (Date.parse(String(back.ends_at)) - now) / DAY], [10 * 86_400, 5, 40]);
+});
+
+Deno.test('refunds: the last Coach Team order refunded after the team ran out leaves no false change by hand', async () => {
+  const now = Date.parse('2027-03-01T00:00:00Z'), team = teamTwin(now - 40 * DAY);
+  await team.order(5);
+  team.at(now - 35 * DAY);
+  const added = await team.order(5, 'add_seats');
+  team.at(now);
+  equal((await team.refund(added.id)).removed_seconds, 0, 'ran out: nothing to take');
+  const next = await team.order(5);
+  equal([next.outcome.after_hand, next.outcome.after_hand_seats], [undefined, undefined], 'nobody changed it by hand');
+});
+
+Deno.test('refunds: under a second of a Coach Team\'s time is nothing', async () => {
+  const now = Date.parse('2027-03-01T00:00:00Z'), team = teamTwin(now - 30 * DAY + 200);
+  const first = await team.order(5);
+  team.at(now);
+  await team.order(5);
+  // 200 ms of 5 seats were left of the first order: one seat-second.
+  const back = await team.refund(first.id);
+  equal([back.removed_seconds, back.ended], [0, false]);
+});
+
+Deno.test('refunds: a plan granted at the moment of its refund brings no month of credits from a remembered plan', async () => {
+  const { f, twin, me } = pricingFixture({ launched: true });
+  const order = twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+  equal((await me('tok-buyer')).credits.plan, 1500);
+  // The grant completed while the refund waited: both at this millisecond. The refund is recorded after the grant.
+  await refund(f, order.id);
+  f.advance(30_000);
+  equal((await me('tok-buyer')).credits.plan, 0, 'the plan remembered from before the refund starts nothing');
+});
+
+Deno.test('refunds: a Coach Team seat waits the three minutes even with a start after the refund', async () => {
+  const { f } = pricingFixture({ launched: true });
+  const ws = (await f.memory.repository.ensurePersonalWorkspace(U.manager, 'W')).id, t = f.now().getTime();
+  const seat = { key: 'coach-team:t1', monthly: 1200, prorate: true, start: new Date(t).toISOString(), end: new Date(t + 15 * DAY).toISOString() };
+  equal((await f.memory.repository.creditBalance(ws, [seat])).plan, 600, 'half a month of days, half of the credits');
+  // A refund leaves the team 7.5 days.
+  f.memory.refunds.stopSource({ paymentId: 'p1', ownerIds: [U.manager], key: 'coach-team:t1', until: t + 7.5 * DAY, close: false, prorate: true });
+  equal((await f.memory.repository.creditBalance(ws, [{ ...seat, end: new Date(t + 7.5 * DAY).toISOString() }])).plan, 300);
+  f.advance(30_000);
+  equal((await f.memory.repository.creditBalance(ws, [seat])).plan, 300, 'the remembered 15 days bring nothing back');
+});

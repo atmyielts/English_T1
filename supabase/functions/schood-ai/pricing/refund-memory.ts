@@ -83,7 +83,7 @@ export function memoryRefunds(state: State) {
   async function takePlan(payment: MemoryPayment, dry: boolean) {
     const { running, ...result } = takeDays(payment.userId!, payment.productId, `payment:${payment.id}`, dry), key = sourceKey(payment.productId);
     if (!dry && result.removed_seconds > 0 && key) {
-      const cut = { paymentId: payment.id, until: Date.parse(result.ends_at!), close: running, prorate: false };
+      const cut = { paymentId: payment.id, until: Date.parse(result.ends_at!), close: running, prorate: false, since: givenAt(payment.id) };
       world.refunds?.stopSource({ ...cut, ownerIds: [payment.userId!], key });
       // Children linked to this parent now; one another parent's running Family covers keeps the place to the later end.
       if (payment.productId === PLAN_PRODUCT_IDS.family) {
@@ -96,14 +96,62 @@ export function memoryRefunds(state: State) {
     }
     return result;
   }
+  /** When the refunded payment's own grant completed or its gift was redeemed: the refund is recorded after it (ai_pricing_stop_credits). */
+  function givenAt(paymentId: string): number | undefined {
+    const times = [payments.find((row) => row.id === paymentId)?.grantCompletedAt, [...gifts.values()].find((gift) => gift.paymentId === paymentId)?.redeemedAt]
+      .filter((at): at is string => !!at).map((at) => Date.parse(at));
+    return times.length ? Math.max(...times) : undefined;
+  }
   /** Granted, as ai_pricing_refund counts it: the grant completed. Nothing else proves this payment's days are there. */
   const given = (payment: MemoryPayment): boolean => !!payment.grantCompletedAt;
+
+  /**
+   * ai_pricing_team_rest: what one set-up order of a team has left at `t`, by the orders' own timeline (their setups, and
+   * the refunds of them as their outcomes left the team), the oldest order's seat-days used first. In seat-milliseconds.
+   */
+  function teamRest(teamId: string, paymentId: string, t: number): number {
+    const steps = [
+      ...[...fulfilments.values()].filter((order) => order.kind === 'coach_team' && (order.state === 'done' || order.state === 'refunded') && order.appliedAt && order.outcome.team_id === teamId)
+        .map((order) => ({ at: Date.parse(order.appliedAt!), step: 0, id: order.paymentId, order, refund: undefined as MemoryRefund | undefined })),
+      ...[...refunds.values()].filter((entry) => entry.kind === 'coach_team' && entry.state === 'done' && entry.paymentId !== paymentId && entry.outcome.team_id === teamId && fulfilments.get(entry.paymentId)?.outcome.team_id === teamId)
+        .map((refund) => ({ at: refund.updatedAt, step: 1, id: refund.paymentId, order: undefined, refund })),
+      { at: t, step: 2, id: '', order: undefined, refund: undefined },
+    ].sort((a, b) => a.at - b.at || a.step - b.step || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+    const ids: string[] = [], rest: number[] = [];
+    let seats = 0, until = 0, ended = true, at: number | null = null;
+    for (const step of steps) {
+      // The seats used the time since the last step, oldest order first.
+      if (!ended && at !== null && until > at) {
+        let used = (Math.min(step.at, until) - at) * seats;
+        for (let i = 0; i < rest.length && used > 0; i++) { const part = Math.min(rest[i], used); rest[i] -= part; used -= part; }
+      }
+      at = Math.max(at ?? step.at, step.at);
+      if (step.order) {
+        const order = { seats: Number(step.order.outcome.seats), days: Number(step.order.outcome.days) };
+        ids.push(step.id);
+        rest.push(value(order.seats, order.days));
+        if (!seats || step.order.outcome.mode === 'new') [seats, until] = [order.seats, step.at + order.days * DAY_MS];
+        else {
+          const next = state.teamTerms({ seats, status: ended ? 'ended' : 'active', validUntil: iso(until) }, order, (step.order.outcome.mode ?? 'extend') as TeamMode, new Date(step.at));
+          [seats, until] = next ? [next.seats, Date.parse(next.validUntil)] : [0, 0];
+        }
+        ended = false;
+      } else if (step.refund) {
+        const i = ids.indexOf(step.id);
+        if (i >= 0) rest[i] = 0;
+        if (step.refund.outcome.ended === true) { rest.fill(0); ended = true; }
+        else if (typeof step.refund.outcome.seats === 'number' && step.refund.outcome.ends_at) [seats, until] = [step.refund.outcome.seats, Date.parse(String(step.refund.outcome.ends_at))];
+      }
+    }
+    const i = ids.indexOf(paymentId);
+    return i < 0 ? 0 : Math.max(0, rest[i]);
+  }
+  const value = (seats: unknown, days: unknown) => Number(seats) * Number(days) * DAY_MS;
 
   /** ai_pricing_take_team. */
   async function takeTeam(row: Fulfilment, dry: boolean): Promise<Record<string, unknown>> {
     const t = ms(), teamId = String(row.outcome.team_id), team = (await state.managedTeams(row.userId!)).find((entry) => entry.id === teamId);
     if (!team) return { removed_seconds: 0 };
-    const value = (seats: unknown, days: unknown) => Number(seats) * Number(days) * DAY_MS;
     let seats = row.outcome.seats_before as number | null, until = row.outcome.until_before as string | null, later = 0, lastSeats = row.outcome.team_seats;
     let lastUntil = (row.outcome.team_until ?? row.outcome.valid_until) as string | undefined, laterByHand = false, laterSeatsByHand = false;
     const orders = [...fulfilments.values()].filter((other) => other.kind === 'coach_team' && other.state === 'done' && other.outcome.team_id === teamId && `${other.appliedAt}${other.paymentId}` > `${row.appliedAt}${row.paymentId}`)
@@ -121,15 +169,28 @@ export function memoryRefunds(state: State) {
       laterByHand ||= other.outcome.after_hand === true;
       laterSeatsByHand ||= other.outcome.after_hand_seats === true;
     }
-    const same = { team_id: teamId, removed_seconds: 0, seats: team.seats, ends_at: team.validUntil, ended: false };
-    if (team.status === 'ended' || Date.parse(team.validUntil) <= t) return same;
-    // First added, first used; changed by hand (not as the last order or refund recorded it, now or when a later order
-    // was set up): also no more than it has over the team without this order.
     const seatsByHand = laterSeatsByHand || team.seats !== lastSeats;
     const byHand = laterByHand || seatsByHand || lastUntil === undefined || Date.parse(team.validUntil) !== Date.parse(lastUntil);
-    const pool = (Date.parse(team.validUntil) - t) * team.seats, queued = Math.min(value(row.outcome.seats, row.outcome.days), pool - later);
-    const unused = Math.max(0, byHand ? Math.min(queued, pool - Math.max(0, until === null ? 0 : (Date.parse(until) - t) * seats!)) : queued);
-    if (!unused) return same;
+    /** The last order still in force, which records the team as each setup or refund leaves it. */
+    const lastInForce = () => [...fulfilments.values()].filter((other) => other.kind === 'coach_team' && other.state === 'done' && other.outcome.team_id === teamId && other.paymentId !== row.paymentId)
+      .sort((a, b) => (`${a.appliedAt}${a.paymentId}` < `${b.appliedAt}${b.paymentId}` ? -1 : 1)).at(-1);
+    let pool = 0, queued = 0, unused = 0;
+    if (team.status !== 'ended' && Date.parse(team.validUntil) > t) {
+      // First added, first used, and never more than its own rest by the orders' timeline; changed by hand (not as the
+      // last order or refund recorded it, now or when a later order was set up): also no more than it has over the team
+      // without this order.
+      pool = (Date.parse(team.validUntil) - t) * team.seats;
+      queued = Math.min(value(row.outcome.seats, row.outcome.days), pool - later, teamRest(teamId, row.paymentId, t));
+      unused = Math.max(0, byHand ? Math.min(queued, pool - Math.max(0, until === null ? 0 : (Date.parse(until) - t) * seats!)) : queued);
+      // Under one second of the team's time is nothing.
+      if (unused < team.seats * 1000) unused = 0;
+    }
+    if (!unused) {
+      // Nothing taken: the team as it is goes on the last order still in force, unless it was changed by hand.
+      const previous = !dry && !byHand ? lastInForce() : undefined;
+      if (previous) previous.outcome = { ...previous.outcome, team_seats: team.seats, team_until: team.validUntil };
+      return { team_id: teamId, removed_seconds: 0, seats: team.seats, ends_at: team.validUntil, ended: false };
+    }
     const members = (await world.coach?.teamMembers?.(teamId) ?? []).filter((member) => member.status === 'active');
     let size = seatsByHand || seats === null ? team.seats : Math.min(team.seats, Math.max(TEAM_MIN_SEATS, seats, members.length));
     const ended = pool - unused < 300_000 * size;
@@ -138,10 +199,9 @@ export function memoryRefunds(state: State) {
     if (!dry) {
       state.patchTeam(teamId, { seats: size, validUntil: iso(end), ...(ended && team.status === 'active' ? { status: 'ended' } : {}) });
       // The team as this refund leaves it, on the last order still in force.
-      const last = [...fulfilments.values()].filter((other) => other.kind === 'coach_team' && other.state === 'done' && other.outcome.team_id === teamId && other.paymentId !== row.paymentId)
-        .sort((a, b) => (`${a.appliedAt}${a.paymentId}` < `${b.appliedAt}${b.paymentId}` ? -1 : 1)).at(-1);
+      const last = lastInForce();
       if (last) last.outcome = { ...last.outcome, team_seats: size, team_until: iso(end) };
-      world.refunds?.stopSource({ paymentId: row.paymentId, ownerIds: members.map((member) => member.userId), key: `coach-team:${teamId}`, until: end, close: ended || (unused === queued && pool - later - unused < 300_000 * team.seats), prorate: true });
+      world.refunds?.stopSource({ paymentId: row.paymentId, ownerIds: members.map((member) => member.userId), key: `coach-team:${teamId}`, until: end, close: ended || (unused === queued && pool - later - unused < 300_000 * team.seats), prorate: true, since: givenAt(row.paymentId) });
     }
     return { team_id: teamId, removed_seconds: Math.ceil(unused / team.seats / 1000), seats: size, ends_at: iso(end), ended };
   }
@@ -184,7 +244,7 @@ export function memoryRefunds(state: State) {
         if (gift.grantDays && gift.redeemedBy) {
           const { running, ...days } = takeDays(gift.redeemedBy, PLAN_PRODUCT_IDS.plus!, `gift:${gift.id}`, dry);
           Object.assign(outcome, days);
-          if (!dry && days.removed_seconds > 0) world.refunds?.stopSource({ paymentId: payment.id, ownerIds: [gift.redeemedBy], key: 'plan:plus', until: Date.parse(days.ends_at!), close: running, prorate: false });
+          if (!dry && days.removed_seconds > 0) world.refunds?.stopSource({ paymentId: payment.id, ownerIds: [gift.redeemedBy], key: 'plan:plus', until: Date.parse(days.ends_at!), close: running, prorate: false, since: givenAt(payment.id) });
         }
       }
       if (kind === 'certificate' && was === 'done') outcome.sitting = await world.sittingUsed?.(String(row.outcome.ref), row.userId!) ? 'used' : 'withdrawn';

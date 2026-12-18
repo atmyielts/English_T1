@@ -21,7 +21,7 @@ export const SEED_REGISTRY: Registry = {
   routes: [{ key: 'default', modelKeys: ['openrouter/google/gemma-4-31b-it:free'], requiredCapabilities: [], requireNoTraining: false, maxOutputTokens: null, temperature: null, enabled: true }],
 };
 
-interface StoredSource { start: number; end: number; granted: number; balance: number; paidThrough: number | null; /** When a refund last ended or shortened it. */ refundedAt?: number; /** When its plan was last bought (ai_credit_source_bought). */ boughtAt?: number }
+interface StoredSource { start: number; end: number; granted: number; balance: number; paidThrough: number | null; /** When a refund last ended or shortened it. */ refundedAt?: number; /** When its plan was bought, and whether that purchase still holds: paid and not refunded (ai_credit_source_bought). */ bought?: { at: number; holds: () => boolean }[] }
 interface Account { pack: number; sources: Map<string, StoredSource> }
 interface LedgerEntry { id: number; workspaceId: string; userId: string | null; kind: string; bucket: 'plan' | 'pack'; delta: number; balanceAfter: number; creditKey: string | null; chargeId: string | null; reference: string | null; sourceKey: string | null; sourceCycle: number | null; createdAt: string }
 export interface MemoryUser { id: string; email?: string; role?: string; isActive?: boolean; telegramChatId?: string | null; name?: string | null; products?: string[]; /** By product id; a sale (`click`) when absent. */ productSources?: Record<string, string>; productStarts?: Record<string, string>; productEnds?: Record<string, string | null>; permissions?: string[]; timeZone?: string }
@@ -74,9 +74,10 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
       const stored = a.sources.get(source.key), start = source.start ? Date.parse(source.start) : null, end = source.end ? Date.parse(source.end) : null;
       const granted = (reference: string) => ledger.some((row) => row.workspaceId === workspaceId && row.kind === 'grant' && row.reference === reference);
       // Read before its refund: an end later than the one the refund left is not believed for three minutes,
-      // unless the plan was bought again since (the entitlement started after the refund, or a purchase: ai_credit_source_bought).
-      if (stored?.refundedAt !== undefined && stored.refundedAt > t - 3 * 60_000 && !(start !== null && start >= stored.refundedAt)
-        && !(stored.boughtAt !== undefined && stored.boughtAt >= stored.refundedAt)
+      // unless the plan was bought again since (the entitlement started after the refund, not for a prorated source
+      // whose start is when its member joined; or a purchase that still holds: ai_credit_source_bought).
+      if (stored?.refundedAt !== undefined && stored.refundedAt > t - 3 * 60_000 && !(source.prorate !== true && start !== null && start >= stored.refundedAt)
+        && !stored.bought?.some((mark) => mark.at >= stored.refundedAt! && mark.holds())
         && stored.paidThrough !== null && (end === null || end > stored.paidThrough + 1000)) continue;
       // d) Prorated and paid for again after running out: a new cycle from the new period's start.
       const restarted = !!stored && source.prorate === true && start !== null && stored.paidThrough !== null && start >= stored.paidThrough;
@@ -131,12 +132,13 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
       return taken;
     },
     /** ai_pricing_stop_credits: the credits of a plan, pass, family place or team seat whose days were taken back. */
-    stopSource(input: { paymentId: string; ownerIds: string[]; key: string; until: number; close: boolean; prorate: boolean }) {
-      const t = now().getTime();
+    stopSource(input: { paymentId: string; ownerIds: string[]; key: string; until: number; close: boolean; prorate: boolean; /** When the refunded payment's own grant completed (or its gift was redeemed). */ since?: number }) {
+      // After the refunded payment's own grant: one that completed while the refund waited is no purchase since.
+      const t = now().getTime(), stamp = Math.max(t, (input.since ?? -Infinity) + 1);
       for (const ws of [...workspaces.values()].filter((entry) => input.ownerIds.includes(entry.ownerId ?? '') && (entry.kind === 'personal' || input.key.startsWith('plan:centre')))) {
         const a = account(ws.id), stored = a.sources.get(input.key);
         if (!stored) {
-          if (input.close) a.sources.set(input.key, { start: t - 1000, end: t, granted: 0, balance: 0, paidThrough: input.until, refundedAt: t });
+          if (input.close) a.sources.set(input.key, { start: t - 1000, end: t, granted: 0, balance: 0, paidThrough: input.until, refundedAt: stamp });
           continue;
         }
         let back = 0;
@@ -152,15 +154,15 @@ export function createMemoryRepository(options: { users: Record<string, MemoryUs
         if (back) write({ workspaceId: ws.id, userId: null, kind: 'expire', bucket: 'plan', delta: -back, balanceAfter: stored.balance, creditKey: null, chargeId: null, reference: `expire:${input.key}:${Math.round(stored.start / 1000)}:refunded:${input.paymentId}`, sourceKey: input.key, sourceCycle: stored.start });
         // The end the refund left, not the smaller of it and the end last seen (which may predate a later purchase).
         stored.paidThrough = input.until;
-        stored.refundedAt = t;
+        stored.refundedAt = stamp;
       }
     },
     /** A purchase of the plan behind a source completed now (ai_credit_source_bought reads it from payments, gifts and family links). */
-    bought(input: { ownerIds: string[]; key: string }) {
+    bought(input: { ownerIds: string[]; key: string; /** Still paid and not refunded; a refunded purchase keeps nothing in force. */ holds?: () => boolean }) {
       const t = now().getTime();
       for (const ws of [...workspaces.values()].filter((entry) => input.ownerIds.includes(entry.ownerId ?? '') && (entry.kind === 'personal' || input.key.startsWith('plan:centre')))) {
         const stored = account(ws.id).sources.get(input.key);
-        if (stored) stored.boughtAt = t;
+        if (stored) stored.bought = [...(stored.bought ?? []), { at: t, holds: input.holds ?? (() => true) }];
       }
     },
   };

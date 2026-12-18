@@ -177,9 +177,10 @@ export interface MemoryPricingWorld {
   refunds?: {
     packLeft(workspaceId: string, reference: string): number;
     takePack(workspaceId: string, reference: string): number;
-    stopSource(input: { paymentId: string; ownerIds: string[]; key: string; until: number; close: boolean; prorate: boolean }): void;
-    /** The plan behind a source was bought now: a refund's hold on later ends no longer applies (ai_credit_source_bought). */
-    bought?(input: { ownerIds: string[]; key: string }): void;
+    /** `since`: when the refunded payment's own grant completed or its gift was redeemed; the refund is recorded after it. */
+    stopSource(input: { paymentId: string; ownerIds: string[]; key: string; until: number; close: boolean; prorate: boolean; since?: number }): void;
+    /** The plan behind a source was bought now: a refund's hold on later ends no longer applies while `holds` (paid, not refunded) (ai_credit_source_bought). */
+    bought?(input: { ownerIds: string[]; key: string; holds?: () => boolean }): void;
   };
   /** Children linked to a Plus Family holder now, in the parent's own (personal) workspace: active links only. */
   familyChildren?(parentId: string): Promise<string[]>;
@@ -243,13 +244,13 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
     // Payment fulfilment (Click → entitlements) grants the plan's own product; a plan covers the
     // coaches by itself and brings no passes.
     if (payment.userId) world.grantProducts?.(payment.userId, [payment.productId], planById(payment.planId)!.days, 'click');
-    if (payment.userId) bought(payment.userId, payment.productId);
+    if (payment.userId) bought(payment.userId, payment.productId, () => PAID.has(payment.status) && !refunded.has(payment.id));
   }
-  /** ai_credit_source_bought's twin: the grant completed now, for the buyer's source and, for a Family, its children's places. */
-  function bought(userId: string, productId: string) {
+  /** ai_credit_source_bought's twin: the grant completed now, for the buyer's source and, for a Family, its children's places; a purchase only while `holds`. */
+  function bought(userId: string, productId: string, holds: () => boolean) {
     const key = sourceKey(productId);
-    if (key) world.refunds?.bought?.({ ownerIds: [userId], key });
-    if (productId === PLAN_PRODUCT_IDS.family && world.familyChildren) void world.familyChildren(userId).then((children) => world.refunds?.bought?.({ ownerIds: children, key: 'family:plus' }));
+    if (key) world.refunds?.bought?.({ ownerIds: [userId], key, holds });
+    if (productId === PLAN_PRODUCT_IDS.family && world.familyChildren) void world.familyChildren(userId).then((children) => world.refunds?.bought?.({ ownerIds: children, key: 'family:plus', holds }));
   }
   const iso = () => now().toISOString();
 
@@ -381,7 +382,7 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
         row.redemption = { kind: 'credits', credits: row.grantCredits };
       } else {
         world.grantProducts?.(userId, [PLAN_PRODUCT_IDS.plus!], row.grantDays, 'gift');
-        bought(userId, PLAN_PRODUCT_IDS.plus!);
+        bought(userId, PLAN_PRODUCT_IDS.plus!, () => row.status === 'redeemed' && !refunded.has(row.paymentId));
         row.redemption = { kind: 'plus', days: row.grantDays, ends_at: new Date(at.getTime() + (row.grantDays ?? 0) * 86_400_000).toISOString() };
       }
       return { ok: true, replayed: false, gift_id: row.id, redemption: clone(row.redemption) };

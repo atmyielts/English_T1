@@ -72,8 +72,9 @@ declare
 begin
   -- 1. Who may call it, and what it refuses.
   assert has_function_privilege('service_role', 'public.ai_pricing_refund(uuid, text)', 'execute') and has_function_privilege('service_role', 'public.ai_pricing_refund_preview(uuid)', 'execute'), 'the function refunds';
-  assert not exists (select 1 from pg_proc, unnest(array['anon', 'authenticated']) browser where proname in ('ai_pricing_refund', 'ai_pricing_refund_preview', 'ai_pricing_pack_left', 'ai_pricing_refund_lot', 'ai_pricing_take_credits', 'ai_pricing_stop_credits', 'ai_pricing_take_days', 'ai_pricing_take_team', 'ai_pricing_family_cover', 'ai_pricing_refunds_due') and has_function_privilege(browser, pg_proc.oid, 'execute')), 'browsers do not';
-  assert not has_function_privilege('service_role', 'public.ai_pricing_take_days(uuid, uuid, text)', 'execute') and not has_function_privilege('service_role', 'public.ai_pricing_family_cover(uuid, uuid)', 'execute'), 'the steps are internal';
+  assert not exists (select 1 from pg_proc, unnest(array['anon', 'authenticated']) browser where proname in ('ai_pricing_refund', 'ai_pricing_refund_preview', 'ai_pricing_pack_left', 'ai_pricing_refund_lot', 'ai_pricing_take_credits', 'ai_pricing_stop_credits', 'ai_pricing_take_days', 'ai_pricing_take_team', 'ai_pricing_team_rest', 'ai_pricing_family_cover', 'ai_pricing_refunds_due') and has_function_privilege(browser, pg_proc.oid, 'execute')), 'browsers do not';
+  assert not has_function_privilege('service_role', 'public.ai_pricing_take_days(uuid, uuid, text)', 'execute') and not has_function_privilege('service_role', 'public.ai_pricing_family_cover(uuid, uuid)', 'execute')
+    and not has_function_privilege('service_role', 'public.ai_pricing_team_rest(uuid, uuid)', 'execute'), 'the steps are internal';
   assert (select relrowsecurity from pg_class where oid = 'public.ai_pricing_refunds'::regclass) and not has_table_privilege('authenticated', 'public.ai_pricing_refunds', 'select') and not has_table_privilege('service_role', 'public.ai_pricing_refunds', 'insert'), 'the records are closed';
   a := pg_temp.person(1);
   assert public.ai_pricing_refund(gen_random_uuid(), 'reason')->>'code' = 'not_found', 'no such payment';
@@ -330,6 +331,39 @@ begin
   select id into tm from public.coach_teams where manager_id = c;
   p2 := pg_temp.team(c, 10, 3, tm);
   assert pg_temp.refund(p1)->'outcome'->>'removed_seconds' = '0' and pg_temp.team_now(tm) = 'active 10 27.00', 'the first month was over';
+  -- Days support added by hand stay, also when an older order is refunded: no order gives back more than
+  -- its own rest by the orders' timeline (20 days of 5 seats used 100 of the first order's 150 seat-days).
+  a := pg_temp.person(60);
+  p1 := pg_temp.team(a, 5, 20);
+  select id into tm from public.coach_teams where manager_id = a;
+  p2 := pg_temp.team(a, 5, 1 / 24.0, tm);
+  update public.coach_teams set valid_until = valid_until + interval '10 days' where id = tm;
+  assert pg_temp.team_now(tm) = 'active 5 50.00', '250 seat-days, 50 of them support''s';
+  reply := pg_temp.refund(p1)->'outcome';
+  assert (reply->>'removed_seconds')::int = 10 * 86400 and pg_temp.team_now(tm) = 'active 5 40.00', 'its own 50 seat-days, not support''s: ' || reply::text;
+  -- The last order refunded after the team ran out: the team as it is goes on the order before it, so the
+  -- next setup is not taken for a change by hand.
+  a := pg_temp.person(61);
+  p1 := pg_temp.team(a, 5, 40);
+  select id into tm from public.coach_teams where manager_id = a;
+  p2 := pg_temp.team(a, 5, 35, tm, 'add_seats');
+  assert pg_temp.refund(p2)->'outcome'->>'removed_seconds' = '0' and pg_temp.team_now(tm) = 'active 10 -7.50', 'ran out: nothing to take';
+  p3 := pg_temp.team(a, 5, 0, tm);
+  assert (select not (outcome ? 'after_hand') from public.ai_pricing_fulfilments where payment_id = p3), 'nobody changed it by hand';
+  -- A few seat-microseconds more than the orders explain (the last order set up a microsecond after the one
+  -- before it, and 150 seat-days over 7 members rounded to the microsecond): an older order that has nothing
+  -- left takes nothing of them, and stops nobody's credits.
+  a := pg_temp.person(62);
+  p1 := pg_temp.team(a, 5, 40);
+  select id into tm from public.coach_teams where manager_id = a;
+  p2 := pg_temp.team(a, 5, 0, tm);
+  p3 := pg_temp.team(a, 10, -1 / 86400e6, tm, 'add_seats');
+  insert into public.coach_team_members (team_id, user_id) select tm, pg_temp.person(n) from generate_series(63, 68) n;
+  reply := pg_temp.refund(p3)->'outcome';
+  assert reply->>'seats' = '7' and pg_temp.team_now(tm) = 'active 7 21.43', 'one seat per member: ' || reply::text || ' ' || pg_temp.team_now(tm);
+  assert (select extract(epoch from valid_until - now()) * 7 - 150 * 86400 between 0.000001 and 0.0001 from public.coach_teams where id = tm), 'a few seat-microseconds more';
+  reply := pg_temp.refund(p1)->'outcome';
+  assert reply->>'removed_seconds' = '0' and pg_temp.team_now(tm) = 'active 7 21.43', 'under a second is nothing: ' || reply::text;
 
   -- 8. The credits the stopped days brought (20261217090000).
   if has_sources then
@@ -429,6 +463,30 @@ begin
     p3 := pg_temp.gift(a, 'schood-ai-gift-plus-30', 'g57');
     assert pg_temp.redeem('g57', b)->>'ok' = 'true' and pg_temp.days(b, 'schood-ai-plus') = 60, 'redeemed now';
     assert (pg_temp.credits(b, 'plan:plus', 1500, now() - interval '10 days', now() + interval '60 days', -52 / 86400.0)->>'plan')::int = 1500, 'a gift is a purchase too';
+    -- A grant that completed while its refund waited for the tenant (a grant takes no buyer lock), so at the
+    -- refund's own now(): the refund is recorded after it, and neither the entitlement's start nor that grant
+    -- is a purchase since. A month remembered from before the refund brings no new credits.
+    a := pg_temp.person(69);
+    p1 := pg_temp.buy(a, 'schood-ai-plus-30');
+    assert (pg_temp.credits(a, 'plan:plus', 1500, now(), now() + interval '30 days')->>'plan')::int = 1500, 'the month''s credits';
+    perform pg_temp.refund(p1);
+    assert (select refunded_at > now() and not public.ai_credit_source_bought(pg_temp.ws(a), 'plan:plus', refunded_at) from public.ai_credit_sources where workspace_id = pg_temp.ws(a)), 'after its own grant';
+    assert (pg_temp.credits(a, 'plan:plus', 1500, now(), now() + interval '30 days', -30 / 86400.0)->>'plan')::int = 0 and (select sum(delta) from public.ai_credit_ledger where workspace_id = pg_temp.ws(a) and kind = 'grant') = 1500, 'no second month';
+    -- A purchase since a refund holds only while it is paid and has no refund of its own; so does a gift.
+    b := pg_temp.person(76);
+    p1 := pg_temp.buy(b, 'schood-ai-plus-30', 10);
+    perform pg_temp.credits(b, 'plan:plus', 1500, now() - interval '10 days', now() + interval '20 days', 10);
+    p2 := pg_temp.buy(b, 'schood-ai-plus-30', 1);
+    perform pg_temp.refund(p1);
+    p3 := pg_temp.buy(b, 'schood-ai-plus-30');
+    assert public.ai_credit_source_bought(pg_temp.ws(b), 'plan:plus', now()), 'bought again';
+    update public.payments set status = 'refunded' where id = p3;
+    assert not public.ai_credit_source_bought(pg_temp.ws(b), 'plan:plus', now()), 'marked refunded: no purchase';
+    p3 := pg_temp.gift(a, 'schood-ai-gift-plus-30', 'g76');
+    reply := pg_temp.redeem('g76', b);
+    assert reply->>'ok' = 'true' and public.ai_credit_source_bought(pg_temp.ws(b), 'plan:plus', now()), 'a gift redeemed since: ' || reply::text;
+    perform pg_temp.refund(p3);
+    assert not public.ai_credit_source_bought(pg_temp.ws(b), 'plan:plus', now()), 'and not once it is refunded';
     -- Without a new purchase, an end later than the refund left is still not believed for three minutes.
     m := pg_temp.person(58);
     p1 := pg_temp.buy(m, 'schood-ai-plus-30', 10);
@@ -445,6 +503,9 @@ begin
     assert (select granted from public.ai_credit_sources where workspace_id = pg_temp.ws(a)) = 600, 'half a month of days, half of the credits';
     perform pg_temp.refund(p3);
     assert (select granted || ' ' || balance from public.ai_credit_sources where workspace_id = pg_temp.ws(a)) = '300 300' and pg_temp.team_now(tm) = 'active 20 7.50', 'half of that';
+    -- A seat starts when its member joined, which says nothing about the team's end: a remembered end waits the
+    -- three minutes even with a start at or after the refund.
+    assert (pg_temp.credits(a, 'coach-team:' || tm, 1200, now(), now() + interval '15 days', -30 / 86400.0, true)->>'plan')::int = 300, 'the remembered 15 days bring nothing back';
     perform pg_temp.refund(p2);
     assert (select balance from public.ai_credit_sources where workspace_id = pg_temp.ws(a)) = 0 and (select status from public.coach_teams where id = tm) = 'ended', 'and the rest';
     -- Added seats refunded do not refill anybody's credits.
