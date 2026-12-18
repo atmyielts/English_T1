@@ -47,7 +47,8 @@
     "ENVIRONMENT and DENO_ENV must stay unset in production (they only allow development return URLs). Do not run supabase secrets set ENVIRONMENT= or supabase secrets set DENO_ENV=.",
     "Set the proxy: supabase secrets set CLICK_EGRESS_PROXY_URL=http://user:password@proxy-host:port --project-ref bbjawctnqrufvnesdsel (the value from .click-production.env). Until click and admin-payments are redeployed, the running versions ignore it.",
     "Then run supabase functions deploy click and supabase functions deploy admin-payments. Keep the click function's verify_jwt=false config; CLICK's incoming Prepare/Complete callback path is unchanged.",
-    "Not part of this release, still pending from an earlier merge: the learner-goals release (#364). It keeps its own steps in its pull request and in git show f2a789eb:release/manifest.json (which also lists the earlier pending releases)."
+    "Not part of this release, still pending from an earlier merge: the learner-goals release (#364). It keeps its own steps in its pull request and in git show f2a789eb:release/manifest.json (which also lists the earlier pending releases).",
+    "Not part of this release, still pending from an earlier merge: the academy-centre-classes-dec19 release (#368), with migration 20261219300000_academy_centre_switches.sql and its function deploys. Its steps are in that pull request and in git show 2523b14b:release/manifest.json."
   ],
   "verification": [
     "npm run check:click-egress prints PASS for the IP check and for CLICK's answer, and the IP is the whitelisted one.",

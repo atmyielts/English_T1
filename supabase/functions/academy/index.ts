@@ -44,6 +44,8 @@ import { assessmentActions, handleAssessmentService } from "./assessment-service
 import {   RoomTimetableError } from "./room-timetable.ts";
 import { generateAcademyTimetable, publicTimetableRun, TimetableGenerationError } from "./timetable-generation.ts";
 import {studentImportActions,readStudentImportRequest,handleStudentImportService,StudentImportServiceError} from "./student-import-service.ts";
+import {academyCalendarEnabled,AcademyCalendarError,loadAcademyCalendar} from "./calendar-feed.ts";
+import {normalizeSchoodActivity,schoodActivityUrl} from "../_shared/academy-activity-link.ts";
 
 type Json = Record<string, unknown>;
 type SupabaseClientLike = ReturnType<typeof createClient<any>>;
@@ -6904,6 +6906,39 @@ const handleAcademyRequestCore = async (req: Request, setBoundaryCheck: (check: 
       }
     }
 
+    // Calendar links (.ics): sessions, homework deadlines and exam dates, built on request.
+    // A learner gets their own classes; staff get the classes their access covers.
+    if (requestedAction === "academy_calendar") {
+      if (req.method !== "POST") return json(405, { error: "Method not allowed" });
+      if (!(await academyCalendarEnabled(sb))) return json(404, { error: "Calendar links are not turned on." });
+      const calendarAcademyId = normalizeText(body?.academy_id, 64);
+      if (!calendarAcademyId) return json(400, { error: "academy_id is required" });
+      try {
+        let classroomIds: string[] | null;
+        let contactId: string | null = null;
+        if (normalizeText(body?.scope, 16) === "staff") {
+          const access = resolveAcademyAccess(memberships, calendarAcademyId);
+          if (!access || (access as MembershipRow & { legacy_row_boundary?: boolean }).legacy_row_boundary) return json(403, { error: "Forbidden" });
+          if (!academyAccessHas(access, "viewClassrooms") && !academyAccessHas(access, "manageSchedule")) return json(403, { error: "Forbidden" });
+          classroomIds = academyAccessClassroomIds(access);
+        } else {
+          const contact = (await loadStudentContacts(sb, userId, userEmail)).find((row) => String(row.academy_id) === calendarAcademyId);
+          if (!contact) return json(403, { error: "You are not a learner at this centre." });
+          contactId = String(contact.id);
+          const { data: enrolled, error: enrolledError } = await sb.from("academy_classroom_memberships").select("classroom_id")
+            .eq("academy_id", calendarAcademyId).eq("contact_id", contactId).eq("status", "active").limit(100);
+          if (enrolledError) return json(503, { error: "The calendar could not load your classes. Please retry." });
+          classroomIds = ((enrolled ?? []) as Array<Record<string, unknown>>).map((row) => String(row.classroom_id));
+        }
+        const { data: tenant } = await sb.from("tenants").select("name").eq("id", calendarAcademyId).maybeSingle();
+        const calendar = await loadAcademyCalendar(sb, { academyId: calendarAcademyId, classroomIds, contactId, academyName: normalizeText(tenant?.name, 120) });
+        return json(200, calendar);
+      } catch (error) {
+        if (error instanceof AcademyCalendarError) return json(error.status, { error: error.message });
+        throw error;
+      }
+    }
+
     if (requestedAction === "student_curriculum") {
       const enrollment = await loadStudentClassroomEnrollment(
         sb,
@@ -10924,6 +10959,15 @@ const handleAcademyRequestCore = async (req: Request, setBoundaryCheck: (check: 
           if (!rubricRow?.id) return json(400, { error: "Rubric not found" });
         }
 
+        // A linked English Hub, IELTS Practice or SAT Practice activity: its score can
+        // come back to this assignment (see _shared/academy-score-return.ts).
+        const schoodActivity = body?.schood_activity == null ? null : normalizeSchoodActivity(body.schood_activity);
+        if (body?.schood_activity != null && !schoodActivity) {
+          return json(400, { error: "Link an English Hub, IELTS Practice or SAT Practice activity." });
+        }
+        const assignmentMetadata: Record<string, unknown> = typeof body?.metadata === "object" && body.metadata !== null && !Array.isArray(body.metadata) ? { ...body.metadata as Record<string, unknown> } : {};
+        delete assignmentMetadata.schood_activity;
+        if (schoodActivity) assignmentMetadata.schood_activity = schoodActivity;
         const payload = {
           academy_id: academyId,
           classroom_id: classroomId,
@@ -10945,7 +10989,8 @@ const handleAcademyRequestCore = async (req: Request, setBoundaryCheck: (check: 
           attempts_allowed: Math.min(100, Math.max(1, toIntOrNull(body?.attempts_allowed) ?? 1)),
           allow_late_submission: typeof body?.allow_late_submission === "boolean" ? body.allow_late_submission : true,
           status: normalizeText(body?.status, 20) || "active",
-          metadata: typeof body?.metadata === "object" && body.metadata !== null && !Array.isArray(body.metadata) ? body.metadata : {},
+          metadata: assignmentMetadata,
+          ...(schoodActivity ? { experience_url: schoodActivityUrl(schoodActivity) } : {}),
           created_by: userId,
         };
 
