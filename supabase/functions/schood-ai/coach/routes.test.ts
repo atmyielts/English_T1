@@ -28,11 +28,12 @@ Deno.test('coach routes: access by plan, pass and nothing; pass credits from the
   // The pass brings its own credits through the plan source: core grants them per 30-day cycle from the pass start.
   const passCredits = await s.f.json('GET', 'core/credits', { token: 'tok-pass' });
   equal([passCredits.status, passCredits.body.grant, passCredits.body.balance.plan_grant], [200, 1200, 1200], 'a pass grants 1200 credits a cycle');
+  equal(passCredits.body.credit_sources.map((source: { key: string }) => source.key), [`coach-pass:${PASS_PRODUCT}`], 'kept for that pass');
   equal(passCredits.body.balance.cycle_ends_at, '2026-11-19T00:00:00.000Z', 'cycles follow the pass start (20 October)');
   equal(s.f.memory.ledger.filter((row) => row.kind === 'adjust').length, 0, 'no top-ups by the coach area any more');
   const plusOnly = await s.f.json('GET', 'core/credits', { token: 'tok-plus' });
   const both = await s.f.json('GET', 'core/credits', { token: 'tok-both' });
-  equal(both.body.grant, plusOnly.body.grant, 'no pass credits on top of Plus, which already covers the coaches');
+  equal([plusOnly.body.grant, both.body.grant], [1500, 2700], 'a pass bought next to Plus adds its credits');
   equal((await s.f.json('GET', 'coach/dashboard', { token: 'tok-both', query: { pack: 'speaking' } })).body.access.kind, 'plan', 'and Plus is how they have it');
 
   const costs = await s.f.json('GET', 'coach/costs', { token: 'tok-free', query: { pack: 'ielts' } });
@@ -119,6 +120,9 @@ Deno.test('coach routes: Coach Team seats, the manager board and privacy', async
   // Joining from the bot with /start team_<code> works too (tok-plus, chat 700100).
   await s.user.text('ielts', '700100', `/start team_${invite.body.code}`);
   ok(s.texts(s.fresh()).some((text) => text.includes('You joined <b>Sales floor</b>')), 'joined in Telegram');
+  await s.user.text('ielts', '700100', '/start team_AAAAAAAAAA');
+  const refused = s.texts(s.fresh());
+  ok(refused.some((text) => text.includes('This invite link is not valid')) && !refused.some((text) => /invite.not.found/.test(text)), 'a refused link says why, without a code');
   const board = await s.f.json('GET', 'coach/team', { token: 'tok-student', query: { id: teamId } });
   equal([board.status, board.body.team.used, board.body.leaderboard.length], [200, 3, 3], 'manager board');
   ok(!JSON.stringify(board.body).includes('content'), 'no messages or answers on the board');
@@ -127,6 +131,16 @@ Deno.test('coach routes: Coach Team seats, the manager board and privacy', async
   const removed = await s.f.json('DELETE', 'coach/team-member', { token: 'tok-student', body: { team_id: teamId, user_id: ID.outsider } });
   equal(removed.status, 200, 'manager removes a member');
   equal((await s.f.json('GET', 'coach/dashboard', { token: 'tok-outsider', query: { pack: 'ielts' } })).body.access.allowed, false, 'the seat is gone at once');
+  // Out and back in: the same seat cycle, so spent credits are not granted again.
+  const ledger = () => s.f.memory.ledger.filter((row) => row.sourceKey === `coach-team:${teamId}` && row.kind === 'grant').length, before = ledger();
+  for (let round = 0; round < 3; round++) {
+    s.f.advance(86_400_000);
+    equal((await s.f.json('POST', 'coach/team-join', { token: 'tok-outsider', body: { code: invite.body.code } })).status, 200, 'back in');
+    const back = await s.f.json('GET', 'core/credits', { token: 'tok-outsider' });
+    equal(back.body.credit_sources.map((source: { key: string; cycle_ends_at: string }) => [source.key, source.cycle_ends_at]), [[`coach-team:${teamId}`, '2026-12-02T06:00:00.000Z']], 'the same cycle');
+    await s.f.json('DELETE', 'coach/team-member', { token: 'tok-student', body: { team_id: teamId, user_id: ID.outsider } });
+  }
+  equal(ledger() - before <= 1, true, 'granted once');
 });
 
 Deno.test('coach routes: worker-only routes, the update body and Mini App sign-in checks', async () => {

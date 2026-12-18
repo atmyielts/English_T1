@@ -26,7 +26,8 @@
     "Needs the learner-today release (20261218090000_learner_today.sql) applied first; this migration rewrites learner_today_snapshot.",
     "Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed.",
     "After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261219100000_learner_goals.sql. It adds two empty tables (learner_core_settings, learner_tracks), save_learner_goals, and a new learner_today_snapshot; everything stays behind learner_today_enabled.",
-    "Then supabase functions deploy student-center --project-ref bbjawctnqrufvnesdsel. Without the migration, saving goals answers today_disabled and the page hides the editor's results; nothing else changes."
+    "Then supabase functions deploy student-center --project-ref bbjawctnqrufvnesdsel. Without the migration, saving goals answers today_disabled and the page hides the editor's results; nothing else changes.",
+    "Not part of this release, still pending from earlier merges: the learner-today release (#361) and schood-ai-plans-and-credit-sources-dec17 (#363). Each keeps its own steps in its pull request and git history (git show 1417e502:release/manifest.json)."
   ],
   "verification": [
     "With Today off: /today shows the earlier list and no goals editor; POST student-center?action=save-goals answers 403 today_disabled.",

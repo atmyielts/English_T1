@@ -1,3 +1,5 @@
+import { COACH_PASS_PRODUCT_IDS } from '../../../../packages/ai-core/src/catalog.ts';
+import { COACH_FAIR_USE_CREDITS } from '../../../../packages/ai-core/src/plans.ts';
 import type { CoachPack } from '../../../../packages/coach-packs/src/mod.ts';
 import { loadPacks } from '../../../../packages/coach-packs/src/registry.ts';
 import { defineStore, type StoreHandle } from '../stores.ts';
@@ -34,7 +36,6 @@ export interface CoachRuntime extends CoachServices {
 
 /** Telegram's production key for validating Mini App data without the bot token (core.telegram.org/bots/webapps). */
 export const TELEGRAM_PRODUCTION_KEY = 'e7bf03a2fa4602af4580703d88dda5bb59f32ed8b02a56c187fe7d34caed242d';
-export const FAIR_USE_CREDITS = 1200;
 
 /** `ielts:123456789:SchoodIeltsCoachBot,speaking:987654321:SchoodSpeakingBot` (SCHOOD_AI_COACH_BOTS). */
 export function parseBots(value: string | undefined): Record<string, CoachBot> {
@@ -46,13 +47,17 @@ export function parseBots(value: string | undefined): Record<string, CoachBot> {
   }
   return out;
 }
-/** `B1:<product uuid>,B2:<product uuid>` (SCHOOD_AI_COACH_PASS_PRODUCT_IDS). */
+/**
+ * The single-coach pass products: the pricing migration's deterministic ids
+ * (packages/ai-core/src/catalog.ts), plus any in `B1:<product uuid>,B2:<product uuid>`
+ * (SCHOOD_AI_COACH_PASS_PRODUCT_IDS, optional, for a product made by hand).
+ */
 export function parsePasses(value: string | undefined): Record<string, string[]> {
-  const out: Record<string, string[]> = {};
+  const out: Record<string, string[]> = Object.fromEntries(Object.entries(COACH_PASS_PRODUCT_IDS).map(([feature, id]) => [feature, [id]]));
   for (const entry of (value ?? '').split(',').map((part) => part.trim()).filter(Boolean)) {
     const [feature, id] = entry.split(':').map((part) => part.trim());
     if (!/^B[1-6]$/.test(feature ?? '') || !/^[0-9a-f-]{36}$/i.test(id ?? '')) continue;
-    (out[feature] ??= []).push(id.toLowerCase());
+    if (!(out[feature] ??= []).includes(id.toLowerCase())) out[feature].push(id.toLowerCase());
   }
   return out;
 }
@@ -64,7 +69,7 @@ export function configFromEnv(read: (name: string) => string | undefined): Coach
     appUrl: /^https:\/\/[a-z0-9.-]+$/i.test(appUrl) || /^http:\/\/localhost(:\d+)?$/.test(appUrl) ? appUrl : 'https://ai.schood.online',
     bots: parseBots(read('SCHOOD_AI_COACH_BOTS')),
     passProducts: parsePasses(read('SCHOOD_AI_COACH_PASS_PRODUCT_IDS')),
-    fairUseCredits: Number.isInteger(fairUse) && fairUse > 0 && fairUse <= 100000 ? fairUse : FAIR_USE_CREDITS,
+    fairUseCredits: Number.isInteger(fairUse) && fairUse > 0 && fairUse <= 100000 ? fairUse : COACH_FAIR_USE_CREDITS,
     telegramPublicKey: TELEGRAM_PRODUCTION_KEY,
   };
 }

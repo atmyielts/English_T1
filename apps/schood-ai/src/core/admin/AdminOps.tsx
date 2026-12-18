@@ -4,16 +4,22 @@ import { useI18n, useT } from '../i18n/index.ts';
 import { EmptyState, LoadingState } from '../states.tsx';
 import { Badge, Button, Field, TextInput } from '../ui.tsx';
 import { adminApi, type AdminWorkspace, type AuditView, type ReportView } from './api.ts';
+import { CreateCentre, CreateTeam } from './AdminCreate.tsx';
+import { RefundPanel } from './AdminRefund.tsx';
 import { AdminError, Notice, Section, SwitchesEditor, useAdminLoad } from './shared.tsx';
 
 // Operations: find a workspace (switch features off for it, suspend it, grant
-// support credits), the report queue, and the audit log.
+// support credits), make a centre or a Coach Team by hand, stop what a refunded payment gave, the
+// report queue, and the audit log.
 
 export function WorkspacesTab() {
   const t = useT();
   const [query, setQuery] = useState(''), [search, setSearch] = useState('');
   const { data, error, loading, reload } = useAdminLoad(() => adminApi.workspaces(search), [search]);
   return <>
+    <CreateCentre onCreated={reload}/>
+    <CreateTeam/>
+    <RefundPanel/>
     <form onSubmit={(event) => { event.preventDefault(); setSearch(query.trim()); }} className="mb-4 flex flex-wrap items-end gap-2">
       <label className="min-w-0 flex-1 text-xs font-semibold text-gray-700">{t('admin.ws.search')}
         <TextInput type="search" value={query} onChange={(event) => setQuery(event.target.value)} maxLength={120} className="mt-1"/>

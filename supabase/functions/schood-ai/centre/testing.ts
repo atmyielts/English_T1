@@ -128,7 +128,7 @@ export function fakeTelegram() {
 
 export const BOT_TOKEN = '7001234567:AAFakeTokenForTestsOnly_abcdefghijklmn';
 
-export async function centreFixture(options: { publicUrl?: string | null; secrets?: boolean } = {}) {
+export async function centreFixture(options: { publicUrl?: string | null; secrets?: boolean; /** The owner's launch switch; without it plans always apply. */ launched?: () => boolean } = {}) {
   let clock = START;
   const now = () => clock;
   const memory = createMemoryRepository({ users: USERS, now, registry: SEED_REGISTRY });
@@ -160,7 +160,7 @@ export async function centreFixture(options: { publicUrl?: string | null; secret
   });
   const isAdmin = (userId: string) => Promise.resolve(userId === ID.schoodAdmin);
   const tokenProducts = new Map(Object.entries(USERS).map(([token, user]) => [token, user.products ?? []]));
-  const plans = createPlanResolver({ productIds: PRODUCT, betaUserIds: new Set(), repo: memory.repository, isAdmin, now, accessEffective: (token) => Promise.resolve(tokenProducts.get(token) ?? []) });
+  const plans = createPlanResolver({ productIds: PRODUCT, betaUserIds: new Set(), repo: memory.repository, isAdmin, now, accessEffective: (token) => Promise.resolve(tokenProducts.get(token) ?? []), ...(options.launched ? { launched: () => Promise.resolve(options.launched!()) } : {}) });
   const academy = fakeAcademy();
   const telegram = fakeTelegram();
   const store = createMemoryCentreStore(memory, now);

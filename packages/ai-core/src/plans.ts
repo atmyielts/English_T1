@@ -40,6 +40,11 @@ export const PLAN_PRODUCT_ENV: Partial<Record<PlanCode, string>> = {
 export const MONTHLY_CREDITS: Record<PlanCode, number> = {
   plus: 1500, family: 300, teacher: 3000, teacher_pro: 8000, centre: 10000, centre_pro: 40000, enterprise: 40000,
 };
+/**
+ * Credits a single-coach pass brings for its coach, and a Coach Team seat for each coach of the
+ * team, per 30-day cycle `[ASSUMPTION]` (the function's SCHOOD_AI_COACH_FAIR_USE_CREDITS default).
+ */
+export const COACH_FAIR_USE_CREDITS = 1200;
 /** Beta testers (Schood admins and SCHOOD_AI_BETA_USER_IDS) get this per cycle so features can be tested end to end. */
 export const BETA_CREDITS: Record<WorkspaceKind, number> = { personal: 2000, centre: 5000 };
 
