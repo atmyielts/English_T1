@@ -6,7 +6,7 @@ import { generationApproval, notifyKinds } from '../registries.ts';
 import { listSpecialists } from '../specialists.ts';
 import { SchoodAIError, type NotifyPrefs, type RequestContext } from '../types.ts';
 import { MAX_MESSAGE_CHARS } from './chat.ts';
-import { actionJson, balanceJson, brandingView, budgetJson, generationJson, messageJson, threadJson, workspaceView } from './views.ts';
+import { actionJson, balanceJson, brandingView, budgetJson, creditTermsJson, generationJson, messageJson, threadJson, workspaceView } from './views.ts';
 
 // The core routes besides chat. Every route resolves the caller's workspace and
 // membership through ctx.workspace() and checks roles there; nothing here trusts
@@ -20,14 +20,16 @@ export async function me(ctx: RequestContext) {
   const [plan, memberships, overrides, settings, admin, profile] = await Promise.all([
     ctx.plan(), ctx.repo.memberships(ctx.user.id), ctx.repo.specialists(access.workspace.id), ctx.repo.settings(), ctx.isSchoodAdmin(), ctx.repo.profile(ctx.user.id),
   ]);
-  const balance = await ctx.repo.creditBalance(access.workspace.id, plan.grant, plan.anchor);
+  const balance = await ctx.repo.creditBalance(access.workspace.id, plan.sources);
   const decide = (feature: string) => featureAccess(feature, { plans: plan.plans, workspaceKind: access.workspace.kind, role: access.role, beta: plan.beta, grants: plan.features });
   return {
     user: { id: ctx.user.id, email: ctx.user.email, name: profile?.name ?? null, is_schood_admin: admin },
     workspace: workspaceView(access.workspace, access.role),
     workspaces: memberships.filter((row) => row.member.status === 'active' && row.workspace.status === 'active').map((row) => workspaceView(row.workspace, row.member.role)),
-    plan: { plans: plan.plans, features: plan.features, beta: plan.beta, grant: plan.grant },
+    // launched: the owner's switch (pricing.launch); before it, only beta testers have AI.
+    plan: { plans: plan.plans, features: plan.features, beta: plan.beta, grant: plan.grant, launched: plan.launched !== false },
     credits: { ...balanceJson(balance), budget: budgetJson(access, ctx.now()) },
+    ...creditTermsJson(access, balance, plan),
     ai: { enabled: settings.aiEnabled, switches: { ...settings.features, ...(switchesOf(access) ?? {}) } },
     specialists: listSpecialists(access.workspace, access.role, overrides).map((specialist) => ({
       key: specialist.key, name: specialist.name[ctx.locale], description: specialist.description[ctx.locale], credit_key: specialist.creditKey,
@@ -92,11 +94,11 @@ export const credits = {
   async GET(ctx: RequestContext) {
     const access = await ctx.workspace();
     const plan = await ctx.plan();
-    const balance = await ctx.repo.creditBalance(access.workspace.id, plan.grant, plan.anchor);
+    const balance = await ctx.repo.creditBalance(access.workspace.id, plan.sources);
     const manager = MANAGER_ROLES.includes(access.role);
     const rows = await ctx.repo.ledger(access.workspace.id, { userId: manager ? undefined : ctx.user.id, limit: 100 });
     return {
-      balance: balanceJson(balance), budget: budgetJson(access, ctx.now()), grant: plan.grant,
+      balance: balanceJson(balance), budget: budgetJson(access, ctx.now()), grant: plan.grant, ...creditTermsJson(access, balance, plan),
       ledger: rows.map((row) => ({ id: row.id, kind: row.kind, bucket: row.bucket, delta: row.delta, credit_key: row.creditKey, mine: row.userId === ctx.user.id, created_at: row.createdAt })),
     };
   },
@@ -110,7 +112,7 @@ export const credits = {
     try { quote = quoteCredits(key, addOns); } catch { throw new SchoodAIError('invalid_request', 'That add-on is not available for this action.', 400, { field: 'add_ons' }); }
     const access = await ctx.workspace();
     const [decision, plan] = await Promise.all([ctx.access(quote.feature), ctx.plan()]);
-    const balance = await ctx.repo.creditBalance(access.workspace.id, plan.grant, plan.anchor);
+    const balance = await ctx.repo.creditBalance(access.workspace.id, plan.sources);
     const budget = budgetJson(access, ctx.now());
     const available = Math.min(balance.total, budget ? budget.left : Number.MAX_SAFE_INTEGER);
     return { key: quote.key, add_ons: quote.addOns, credits: quote.credits, access: decision, available, enough: available >= quote.credits };

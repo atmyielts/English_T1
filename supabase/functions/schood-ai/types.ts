@@ -12,7 +12,7 @@ import type { StoreHandle } from './stores.ts';
 // how an area registers its routes (FeatureModule) and what the repository stores.
 // Feature areas import from here; see CONTRACT.md.
 
-export const AREAS = ['core', 'admin', 'learner', 'teacher', 'centre', 'coach', 'engage'] as const;
+export const AREAS = ['core', 'admin', 'learner', 'teacher', 'centre', 'coach', 'engage', 'pricing'] as const;
 export type Area = (typeof AREAS)[number];
 export type Method = 'GET' | 'POST' | 'PATCH' | 'PUT' | 'DELETE';
 export type Locale = 'en' | 'uz' | 'ru';
@@ -63,6 +63,20 @@ export interface FeatureModule {
 
 export interface AuthUser { id: string; email: string | null }
 export interface UserProfile { id: string; role: string; isActive: boolean; telegramChatId: string | null; name: string | null }
+/** Product id → when the person's hold on it started and ends (null: unknown start, no end). */
+export type HeldProducts = Record<string, { start: string | null; end: string | null }>;
+/**
+ * The entitlement sources that give Schood AI: rows only Schood itself can write.
+ *   click            a sale through checkout, also one paid in full with platform credit (the click function);
+ *   platform_credit  the same sale when support retries its grant (admin-payments writes the payment's provider);
+ *   admin            granted by Schood staff (admin-users; revoking writes admin_revoke and ends the row);
+ *   gift             a redeemed Schood AI gift (ai_pricing_redeem).
+ * Not `partner_voucher` or `seat`: whoever owns a tenant, so anyone who signed up, can make those
+ * for any plan without paying. Not `trial` (there is no free AI) or `company` (an English product),
+ * and not the column's default `system`, so a writer that names no source gives nothing: a grant
+ * made by hand in SQL must say `admin`. ai_pricing_source_counts holds the same list.
+ */
+export const GRANTING_SOURCES: ReadonlySet<string> = new Set(['click', 'platform_credit', 'admin', 'gift']);
 export interface RequestUser {
   id: string;
   email: string | null;
@@ -71,6 +85,10 @@ export interface RequestUser {
   via: 'jwt' | 'service';
   telegramChatId: string | null;
 }
+
+/** Whether a centre's own Enterprise contract is in force. */
+export const contractRuns = (workspace: Pick<Workspace, 'contractPlan' | 'contractUntil'>, now: Date): boolean =>
+  workspace.contractPlan === 'enterprise' && (!workspace.contractUntil || Date.parse(workspace.contractUntil) > now.getTime());
 
 export interface Workspace {
   id: string;
@@ -107,15 +125,35 @@ export interface PlanState {
   features: string[];
   /** Schood admin or allowlisted tester (for a centre: its owner is). */
   beta: boolean;
-  /** Credits per 30-day cycle for this workspace's account. */
+  /** Credits per 30 days from everything in force here: the sum of `sources`. */
   grant: number;
-  /** Start of the entitlement that grants them, so cycles follow the purchase; null for beta and contracts. */
-  anchor: string | null;
+  /** What grants them, each with its own 30-day cycle (repo.creditBalance and repo.charge take this list). */
+  sources: CreditSource[];
+  /** The latest end of a plan or pass held now; null when nothing is held or one has no end. */
+  endsAt: string | null;
+  /**
+   * The owner's launch switch (`pricing.launch`). While it is off, plans and plan sources give
+   * nothing and only beta testers have AI; `plans`, `features` and `grant` are then empty for
+   * everyone else. Left out by resolvers that have no switch (tests), which means on.
+   */
+  launched?: boolean;
 }
 
 // --- Credits ---------------------------------------------------------------------------
 
-export interface Balance { plan: number; planGrant: number; pack: number; total: number; cycleEndsAt: string | null }
+/**
+ * One source of plan credits in force now: `plan:plus`, `coach-pass:<product id>`,
+ * `coach-team:<team id>`, `family:plus`, `beta`. Each has its own 30-day cycle, kept by its key
+ * (ai_credit_sources), so the key must stay the same when a place is left and taken again.
+ * `start` and `end` are the entitlement's own (null: unknown start, no end).
+ * `prorate` (Coach Teams, whose orders buy seat-days of any length): each cycle earns the share of
+ * `monthly` the entitlement covers of its 30 days, rounded up, and the difference when the end
+ * moves. `start` is then the start of the paid period.
+ */
+export interface CreditSource { key: string; monthly: number; start: string | null; end: string | null; prorate?: boolean }
+export interface SourceBalance { key: string; grant: number; balance: number; cycleEndsAt: string | null; endsAt: string | null; /** Still held after this cycle. */ renews: boolean }
+/** `plan`, `planGrant` and `cycleEndsAt` (the soonest) add up the sources in force. */
+export interface Balance { plan: number; planGrant: number; pack: number; total: number; cycleEndsAt: string | null; sources: SourceBalance[] }
 export type ChargeOutcome =
   | { ok: true; chargeId: string; cost: number; replayed: boolean; balance: Balance }
   | { ok: false; code: 'insufficient_credits' | 'budget_exhausted' | 'not_member' | 'reference_refunded'; cost?: number; available?: number; budget?: number; used?: number; balance?: Balance };
@@ -354,10 +392,13 @@ export interface SchoodAIRepository {
   profile(userId: string): Promise<UserProfile | null>;
   /** The existing admin RBAC permissions of a person (admin-access.ts). */
   adminPermissions(userId: string, role: string): Promise<string[]>;
-  /** Effective Schood product ids of a person, with access-effective's own logic (for owners and worker calls). */
-  productsHeldBy(userId: string): Promise<string[]>;
-  /** Earliest start of each product the person holds now (product id → ISO time). */
-  productStarts(userId: string): Promise<Record<string, string>>;
+  /**
+   * The products a person holds now and their periods, from the rows access-effective reads, without
+   * what never counts for Schood AI's products: free trials and whatever an academy granted or sold.
+   */
+  productsHeldBy(userId: string): Promise<HeldProducts>;
+  /** The one centre an owner's Centre or Centre Pro product serves: their earliest active centre workspace without a running contract (contractRuns), which has its plan already. */
+  centreServedBy(ownerId: string, now: Date): Promise<string | null>;
 
   ensurePersonalWorkspace(userId: string, name: string): Promise<Workspace>;
   workspace(id: string): Promise<Workspace | null>;
@@ -368,7 +409,10 @@ export interface SchoodAIRepository {
   searchWorkspaces(query: string, limit: number): Promise<Workspace[]>;
 
   settings(): Promise<ServiceSettings>;
+  /** A raw write, for tests and dev stacks. The console uses saveSettings. */
   updateSettings(patch: Partial<ServiceSettings>, actor: string): Promise<ServiceSettings>;
+  /** The admin console's save: the launch switch (pricing.launch) always keeps its stored value. */
+  saveSettings(patch: Partial<ServiceSettings>, actor: string): Promise<ServiceSettings>;
   registry(): Promise<Registry>;
   saveProvider(provider: RegistryProvider, actor: string): Promise<void>;
   saveModel(model: RegistryModel, actor: string): Promise<void>;
@@ -378,8 +422,9 @@ export interface SchoodAIRepository {
   recordCalls(rows: CallRecord[]): Promise<void>;
   usage(since: Date): Promise<UsageRow[]>;
 
-  creditBalance(workspaceId: string, grant: number, anchor: string | null): Promise<Balance>;
-  charge(input: { workspaceId: string; userId: string | null; cost: number; creditKey: string; reference: string; grant: number; anchor: string | null }): Promise<ChargeOutcome>;
+  creditBalance(workspaceId: string, sources: CreditSource[]): Promise<Balance>;
+  charge(input: { workspaceId: string; userId: string | null; cost: number; creditKey: string; reference: string; sources: CreditSource[] }): Promise<ChargeOutcome>;
+  /** Back to the source and cycle it came from; `refunded` leaves out credits whose cycle is over. */
   refund(chargeId: string): Promise<{ refunded: number }>;
   grantCredits(input: { workspaceId: string; amount: number; kind: 'pack' | 'adjust'; reference: string; userId: string | null }): Promise<Balance>;
   ledger(workspaceId: string, options: { userId?: string; limit: number }): Promise<LedgerRow[]>;

@@ -114,7 +114,7 @@ export async function usage(ctx: RequestContext) {
   const days = ctx.query.get('days') ? integer(Number(ctx.query.get('days')), 'days', 1, 366) : 30;
   const since = new Date(ctx.now().getTime() - days * 86_400_000);
   const [report, plan, members] = await Promise.all([centre.deps.store.usage(centre.access.workspace.id, since), ctx.plan(), centre.deps.store.members(centre.access.workspace.id)]);
-  const balance = await ctx.repo.creditBalance(centre.access.workspace.id, plan.grant, plan.anchor);
+  const balance = await ctx.repo.creditBalance(centre.access.workspace.id, plan.sources);
   const byId = new Map(members.map((m) => [m.userId, m]));
   const label = (key: string) => { try { return quoteCredits(key).feature; } catch { return null; } };
   return {
