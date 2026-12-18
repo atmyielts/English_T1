@@ -11,12 +11,15 @@
 //      Skipped when Docker is not available, unless SCHOOD_AI_DB_REQUIRE_DOCKER=1 (CI).
 //   Then what months of orders really pay out in credits: Coach Teams renewed with smaller and with
 //   equal orders, and passes bought next to Plus.
+//   And Coach Team refunds against first added, first used: five orders, and 400 random histories
+//   (supabase/tests/schood-ai-team-refund-histories.mjs, which the memory twin's test runs too).
 // Same pattern as scripts/test-schood-ai-db.mjs.
 import { PGlite } from '@electric-sql/pglite';
 import { readdirSync, readFileSync } from 'node:fs';
 import { spawn, spawnSync } from 'node:child_process';
 import { createHash, randomUUID } from 'node:crypto';
 import assert from 'node:assert/strict';
+import { check, FIVE_ORDERS, histories, seatDays } from '../supabase/tests/schood-ai-team-refund-histories.mjs';
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 // The platform's own credit functions, as its migration defines them.
@@ -115,6 +118,46 @@ async function payouts(db) {
   console.log(`Credits paid out (real SQL, everyone active every day): 20 seats x 6 coaches bought once 144,000; then four 5-seat orders over four months 36,000 each (288,000 in all, as each order is a quarter of the price), the same when placed back to back, and 144,000 for four at once; 20 seats renewed with 20 pay 144,000 a month; pass, Plus, pass, Plus pays 5,400 and ends on days 60 and 65.`);
 }
 
+// --- Coach Team refunds against first added, first used (supabase/tests/schood-ai-team-refund-histories.mjs) ---
+// Each history in one transaction, so now() is the same for its setups (dated back from it) and its refunds.
+async function teamRefunds(db) {
+  const run = (history) => db.transaction(async (tx) => {
+    const value = async (sql, params) => Object.values((await tx.query(sql, params)).rows[0])[0];
+    const manager = randomUUID(), tenant = randomUUID();
+    await tx.query('insert into public.users (id) values ($1)', [manager]);
+    await tx.query('insert into public.tenants (id) values ($1)', [tenant]);
+    await tx.query('insert into public.tenant_memberships (tenant_id, user_id) values ($1, $2)', [tenant, manager]);
+    const paid = [];
+    let team = null;
+    for (const order of history.orders) {
+      const pay = await value(`insert into public.payments (user_id, tenant_id, product_id, plan_id, status) values ($1, $2, md5('schood-product:schood-coach-team')::uuid, md5('schood-plan:schood-coach-team-' || $3 || '-30')::uuid, 'paid') returning id`, [manager, tenant, String(order.seats)]);
+      await tx.query('select public.ai_pricing_fulfil($1)', [pay]);
+      const reply = await value(`select public.ai_pricing_team_setup($1, $2, 'Team', array['sales'], $3, now() - make_interval(secs => $4), $5, true)`, [pay, manager, team, order.ago * 86400, order.mode === 'new' ? 'extend' : order.mode]);
+      assert.equal(reply.ok, true, JSON.stringify(reply));
+      team = reply.outcome.team_id;
+      paid.push(pay);
+    }
+    const pool = async () => (await tx.query(`select case when status = 'active' then greatest(0, extract(epoch from valid_until - now())) * seats else 0 end as pool, seats from public.coach_teams where id = $1`, [team])).rows[0];
+    const steps = [];
+    for (const index of history.refunds) {
+      const before = await pool();
+      const reply = await value('select public.ai_pricing_refund($1, $2)', [paid[index], 'Returned in Click']);
+      assert.equal(reply.ok, true, JSON.stringify(reply));
+      steps.push({ before: Number(before.pool), after: Number((await pool()).pool), ended: reply.outcome.ended === true, seats: before.seats });
+    }
+    return { steps, left: Number((await pool()).pool) };
+  });
+  const five = await run(FIVE_ORDERS);
+  const failed = [];
+  for (const [n, history] of histories(400).entries()) {
+    const problems = check(history, (await run(history)).steps);
+    if (problems.length) failed.push(`history ${n}: ${problems.join('; ')}`);
+  }
+  assert.deepEqual({ five: [check(FIVE_ORDERS, five.steps), seatDays(five.left)], failed }, { five: [[], 0], failed: [] },
+    `nothing is left once the first, fourth and fifth of five orders are refunded; ${failed.length} of 400 histories went wrong`);
+  console.log('Coach Team refunds (real SQL): five orders with the first, fourth and fifth refunded leave nothing, and in 400 random histories of 2 to 5 orders, refunded in any order, every refund took exactly what was left of its own order (first added, first used).');
+}
+
 // --- 1. PGlite ---------------------------------------------------------------------
 async function integrate(order) {
   const db = new PGlite();
@@ -129,7 +172,7 @@ async function integrate(order) {
   // Production has the coach migrations already: the pricing migration is applied after them.
   await (await integrate([fixture, core, coach, pricing, pricing])).close();
   const full = await integrate([fixture, core, coach, pricing, sources, sources]);
-  try { await payouts(full); } finally { await full.close(); }
+  try { await payouts(full); await teamRefunds(full); } finally { await full.close(); }
   const db = await integrate([fixture, core, pricing, pricing, coach]);
   try {
     // After launch, and after the owner changes a price and withdraws a plan, re-running the

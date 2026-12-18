@@ -596,6 +596,8 @@ declare
   v_days integer;
   v_team uuid;
   v_until timestamptz;
+  recorded record;
+  hand jsonb := '{}'::jsonb;
   result jsonb;
 begin
   if not coalesce(p_allow_paused, false) and not public.ai_pricing_launched() then return jsonb_build_object('ok', false, 'code', 'pricing_paused'); end if;
@@ -609,6 +611,15 @@ begin
     select t.id, t.manager_id, t.seats, t.status, t.valid_until into team from public.coach_teams t where t.id = p_team for update;
     if not found or team.manager_id is distinct from p_user then return jsonb_build_object('ok', false, 'code', 'team_not_found'); end if;
     if team.status = 'suspended' then return jsonb_build_object('ok', false, 'code', 'team_suspended'); end if;
+    -- Changed by hand since the last order or refund recorded it (ai_pricing_take_team): said on this
+    -- order, because its own record of the team after it hides the change from later refunds.
+    select (x.outcome->>'team_seats')::integer as seats, coalesce(x.outcome->>'team_until', x.outcome->>'valid_until')::timestamptz as valid_until into recorded
+      from public.ai_pricing_fulfilments x
+      where x.kind = 'coach_team' and x.state = 'done' and x.outcome->>'team_id' = team.id::text and x.payment_id <> p_payment
+      order by x.applied_at desc, x.payment_id desc limit 1;
+    if found and (team.seats is distinct from recorded.seats or team.valid_until is distinct from recorded.valid_until) then
+      hand := jsonb_build_object('after_hand', true, 'after_hand_seats', team.seats is distinct from recorded.seats);
+    end if;
     select r.seats, r.valid_until into terms from public.ai_pricing_team_terms(team.seats, team.valid_until, team.status, v_seats, v_days, coalesce(p_mode, 'extend'), p_now) r;
     if not found then return jsonb_build_object('ok', false, 'code', 'invalid_mode'); end if;
     fresh := team.status = 'ended' or team.valid_until <= p_now;
@@ -635,7 +646,7 @@ begin
   if p_team is null then
     result := result || jsonb_build_object('mode', 'new', 'seats_before', null, 'until_before', null);
   else
-    result := result || jsonb_build_object('mode', coalesce(p_mode, 'extend'), 'seats_before', team.seats, 'until_before', case when team.status <> 'ended' then team.valid_until end);
+    result := result || jsonb_build_object('mode', coalesce(p_mode, 'extend'), 'seats_before', team.seats, 'until_before', case when team.status <> 'ended' then team.valid_until end) || hand;
   end if;
   update public.ai_pricing_fulfilments set state = 'done', applied_at = p_now, outcome = result where payment_id = p_payment;
   return jsonb_build_object('ok', true, 'replayed', false, 'outcome', result);
@@ -687,8 +698,11 @@ end $$;
 --                     no payment or gift explains (support by hand), the two ways of counting differ,
 --                     and the one that takes less is used. No end date: nothing is taken.
 --   Coach Team order  not set up: it can no longer be. Set up: its unused seat-days, and the seats it
---                     added. Never more than what the team has over the team it would be without this
---                     order, and never less than one seat per active member (the time is shorter then).
+--                     added. Seat-days are used in the order they were added, so later orders keep all of
+--                     theirs. Where support changed the team by hand (its seats or end differ from what
+--                     the last order or refund recorded, now or when a later order was set up), also never
+--                     more than what the team has over the team it would be without this order. Never less
+--                     than one seat per active member (the time is shorter then).
 -- The credits the stopped days brought go too (ai_pricing_stop_credits). One payment is refunded
 -- once. A call that was running and fails gives its credits back to the pack: for three days the
 -- sync takes such credits again.
@@ -741,8 +755,9 @@ end $$;
 -- days of another payment that run from now start a cycle of their own. Otherwise the running cycle
 -- belongs to another payment and stands; a prorated one (a team's) gives back the share it no longer
 -- covers. The accounts are locked in one order, so two refunds cannot wait for each other. Marked with
--- the time (also where no credits were ever asked for), so a plan remembered from before the refund
--- does not start them again.
+-- the time and the end the refund left (p_until, also where no credits were ever asked for, and not the
+-- end last seen, which may be older than a later purchase), so a plan remembered from before the refund
+-- does not start them again and the real end is believed at once.
 create or replace function public.ai_pricing_stop_credits(p_payment uuid, p_owners uuid[], p_source text, p_until timestamptz, p_close boolean, p_prorate boolean) returns void
 language plpgsql security definer set search_path = public, pg_temp as $$
 declare
@@ -781,14 +796,16 @@ begin
       insert into public.ai_credit_ledger (workspace_id, kind, bucket, delta, balance_after, reference, source_key, source_cycle)
         values (ws, 'expire', 'plan', -back, s.balance - back, format('expire:%s:%s:refunded:%s', p_source, extract(epoch from s.cycle_start)::bigint, p_payment), p_source, s.cycle_start) on conflict do nothing;
     end if;
-    update public.ai_credit_sources c set cycle_end = s.cycle_end, granted = s.granted, balance = s.balance - back, paid_through = least(s.paid_through, p_until), refunded_at = now(), updated_at = now()
+    update public.ai_credit_sources c set cycle_end = s.cycle_end, granted = s.granted, balance = s.balance - back, paid_through = p_until, refunded_at = now(), updated_at = now()
       where c.workspace_id = ws and c.source_key = p_source;
   end loop;
 end $$;
 
 -- Takes back the unused days one payment ('payment:<id>') or gift ('gift:<id>') added to a person's
 -- product, under the tenant lock every grant takes. `unused` is the smaller of two counts: from the
--- dates the days were added (first added, first used), and from the end the entitlement has now.
+-- dates the days were added (first added, first used; a payment's when its grant completed: a claim
+-- that never completed wrote nothing that counts, so it is no item), and from the end the entitlement
+-- has now.
 create or replace function public.ai_pricing_take_days(p_tenant uuid, p_product uuid, p_item text) returns jsonb
 language plpgsql security definer set search_path = public, pg_temp as $$
 declare
@@ -811,10 +828,10 @@ begin
   end if;
   for item in
     select added.key, added.at, added.seconds - coalesce((r.outcome->>'removed_seconds')::numeric, 0) as seconds from (
-      select 'payment:' || p.id as key, p.id as payment_id, p.granted_at as at,
+      select 'payment:' || p.id as key, p.id as payment_id, p.grant_completed_at as at,
         coalesce((p.entitlement_terms->>'duration_days')::numeric, (p.plan_snapshot->>'duration_days')::numeric, pl.duration_days, 0) * 86400 as seconds
       from public.payments p left join public.plans pl on pl.id = p.plan_id
-      where p.tenant_id = p_tenant and p.product_id = p_product and p.granted_at is not null and p.plan_id = any(public.ai_pricing_plan_ids())
+      where p.tenant_id = p_tenant and p.product_id = p_product and p.grant_completed_at is not null and p.plan_id = any(public.ai_pricing_plan_ids())
         and public.ai_pricing_purchase_type(p.purchase_type, p.metadata) in ('plan', 'subscription')
       union all
       select 'gift:' || g.id, g.payment_id, g.redeemed_at, g.grant_days::numeric * 86400 from public.ai_pricing_gifts g
@@ -842,14 +859,20 @@ end $$;
 
 -- Takes a set-up Coach Team order back. Each setup recorded the team before it, so replaying the
 -- later orders without this one gives the team it would be; those orders' records are rewritten to that.
+-- The last order still in force records the team as it is after each setup or refund (team_seats and
+-- team_until, else valid_until): a team that differs from it was changed by hand. So was one where a
+-- later order was set up on a team changed by hand (after_hand, after_hand_seats): that order's record
+-- hides the change. A change before this order is in its own record of the team before it.
 create or replace function public.ai_pricing_take_team(p_payment uuid) returns jsonb
 language plpgsql security definer set search_path = public, pg_temp as $$
 declare
   f record;
   team record;
   o record;
-  last_payment uuid;
   last_seats integer;
+  last_until timestamptz;
+  by_hand boolean := false;
+  hand_seats boolean := false;
   without_seats integer;
   without_until timestamptz;
   pool numeric;
@@ -866,8 +889,11 @@ begin
   without_seats := (f.outcome->>'seats_before')::integer;
   without_until := (f.outcome->>'until_before')::timestamptz;
   last_seats := (f.outcome->>'team_seats')::integer;
+  last_until := coalesce(f.outcome->>'team_until', f.outcome->>'valid_until')::timestamptz;
   for o in
-    select x.payment_id, x.applied_at, (x.outcome->>'seats')::integer as seats, (x.outcome->>'days')::integer as days, x.outcome->>'mode' as mode, (x.outcome->>'team_seats')::integer as team_seats
+    select x.payment_id, x.applied_at, (x.outcome->>'seats')::integer as seats, (x.outcome->>'days')::integer as days, x.outcome->>'mode' as mode, (x.outcome->>'team_seats')::integer as team_seats,
+      coalesce(x.outcome->>'team_until', x.outcome->>'valid_until')::timestamptz as team_until,
+      coalesce((x.outcome->>'after_hand')::boolean, false) as after_hand, coalesce((x.outcome->>'after_hand_seats')::boolean, false) as after_hand_seats
     from public.ai_pricing_fulfilments x
     where x.kind = 'coach_team' and x.state = 'done' and x.outcome->>'team_id' = team.id::text and (x.applied_at, x.payment_id) > (f.applied_at, p_payment)
     order by x.applied_at, x.payment_id
@@ -881,22 +907,27 @@ begin
         from public.ai_pricing_team_terms(without_seats, without_until, case when without_until is null then 'ended' else 'active' end, o.seats, o.days, o.mode, o.applied_at) r;
     end if;
     later := later + o.seats::numeric * o.days * 86400;
-    last_payment := o.payment_id;
     last_seats := o.team_seats;
+    last_until := o.team_until;
+    by_hand := by_hand or o.after_hand;
+    hand_seats := hand_seats or o.after_hand_seats;
   end loop;
   if team.status = 'ended' or team.valid_until <= now() then
     return jsonb_build_object('team_id', team.id, 'removed_seconds', 0, 'seats', team.seats, 'ends_at', team.valid_until, 'ended', false);
   end if;
-  -- In seat-seconds: what the team has, what later orders (none of it used yet) leave of it for this
-  -- one, and what it has over the team without this order.
+  -- In seat-seconds: what the team has, and what later orders (none of it used yet while this one has
+  -- some left) leave of it for this one: first added, first used. Changed by hand: also no more than
+  -- what it has over the team without this order.
+  hand_seats := hand_seats or team.seats is distinct from last_seats;
+  by_hand := by_hand or hand_seats or team.valid_until is distinct from last_until;
   pool := extract(epoch from team.valid_until - now()) * team.seats;
   queued := least((f.outcome->>'seats')::numeric * (f.outcome->>'days')::numeric * 86400, pool - later);
-  unused := greatest(0, least(queued, pool - greatest(0, coalesce(extract(epoch from without_until - now()) * without_seats, 0))));
+  unused := greatest(0, case when by_hand then least(queued, pool - greatest(0, coalesce(extract(epoch from without_until - now()) * without_seats, 0))) else queued end);
   if unused = 0 then
     return jsonb_build_object('team_id', team.id, 'removed_seconds', 0, 'seats', team.seats, 'ends_at', team.valid_until, 'ended', false);
   end if;
   -- A size support set by hand stays. Nobody is put out of the team.
-  new_seats := case when team.seats is distinct from last_seats or without_seats is null then team.seats
+  new_seats := case when hand_seats or without_seats is null then team.seats
     else least(team.seats, greatest(5, without_seats, (select count(*) from public.coach_team_members m where m.team_id = team.id and m.status = 'active')::integer)) end;
   if pool - unused < 300 * new_seats then
     ended := true; new_seats := team.seats; until_at := now();
@@ -904,12 +935,30 @@ begin
     until_at := now() + make_interval(secs => ((pool - unused) / new_seats)::double precision);
   end if;
   update public.coach_teams t set seats = new_seats, valid_until = until_at, status = case when ended and t.status = 'active' then 'ended' else t.status end, updated_at = now() where t.id = team.id;
-  if last_payment is not null then
-    update public.ai_pricing_fulfilments x set outcome = x.outcome || jsonb_build_object('team_seats', new_seats) where x.payment_id = last_payment;
-  end if;
+  -- The team as this refund leaves it, on the last order still in force.
+  update public.ai_pricing_fulfilments x set outcome = x.outcome || jsonb_build_object('team_seats', new_seats, 'team_until', until_at)
+    where x.payment_id = (select y.payment_id from public.ai_pricing_fulfilments y
+      where y.kind = 'coach_team' and y.state = 'done' and y.outcome->>'team_id' = team.id::text and y.payment_id <> p_payment
+      order by y.applied_at desc, y.payment_id desc limit 1);
   perform public.ai_pricing_stop_credits(p_payment, array(select m.user_id from public.coach_team_members m where m.team_id = team.id), 'coach-team:' || team.id, until_at,
     ended or (unused = queued and pool - later - unused < 300 * team.seats), true);
   return jsonb_build_object('team_id', team.id, 'removed_seconds', ceil(unused / team.seats), 'seats', new_seats, 'ends_at', until_at, 'ended', ended);
+end $$;
+
+-- Whether a running Plus Family of another parent covers this child too, and its end (null: none), as
+-- learner/family.ts counts it: a parent linked to the child now, in the parent's own workspace, whose
+-- Family is in force (the latest end of them). Read when a parent's Family is refunded.
+create or replace function public.ai_pricing_family_cover(p_child uuid, p_except uuid) returns table (held boolean, ends_at timestamptz)
+language plpgsql stable security definer set search_path = public, pg_temp as $$
+begin
+  return query
+    select count(*) > 0, case when bool_or(e.ends_at is null) then null else max(e.ends_at) end
+    from public.ai_learner_family_links l
+    join public.ai_workspaces w on w.id = l.workspace_id and w.kind = 'personal' and w.owner_id = l.parent_id
+    cross join lateral (select m.tenant_id from public.tenant_memberships m where m.user_id = l.parent_id and m.status = 'active' order by m.created_at limit 1) home
+    join public.entitlements e on e.tenant_id = home.tenant_id and e.resource_type = 'product' and e.resource_id = md5('schood-product:schood-ai-family')::uuid
+      and e.is_active and public.ai_pricing_source_counts(e.source) and (e.starts_at is null or e.starts_at <= now()) and (e.ends_at is null or e.ends_at > now())
+    where l.child_id = p_child and l.status = 'active' and l.parent_id <> p_except;
 end $$;
 
 -- The credit source a product gives (the keys of the function's plan.ts and coach/access.ts).
@@ -924,7 +973,10 @@ $$;
 -- Records one payment's refund and stops what it gave: once, whatever calls it again. Never raises
 -- for a refusal. Lock order as in fulfilment: the buyer, the fulfilment, the gift or team, the
 -- tenant, the credit accounts. A plan that is paid but not granted yet answers `waiting`: the grant
--- is not ours to stop, so the sync takes its days back once they are there.
+-- is not ours to stop, so the sync takes its days back once they are there. So does one whose grant was
+-- claimed and never completed (a grant that got stuck, whatever else wrote the entitlement since):
+-- it is taken once grant_completed_at is set, and support resolves such claims from the admin
+-- payments list of incomplete grants.
 create or replace function public.ai_pricing_refund(p_payment uuid, p_reason text) returns jsonb
 language plpgsql security definer set search_path = public, pg_temp set lock_timeout = '10s' as $$
 declare
@@ -937,6 +989,8 @@ declare
   fresh boolean;
   given boolean;
   taken integer;
+  kid record;
+  cover record;
   result jsonb := '{}'::jsonb;
   next_state text := 'done';
 begin
@@ -968,19 +1022,35 @@ begin
   end if;
 
   if v_kind = 'plan' then
-    -- Granted: the claim is complete, or so old that whoever made it is gone.
-    given := p.granted_at is not null and (p.grant_completed_at is not null or p.granted_at < now() - interval '5 minutes');
+    -- Granted: the grant completed. Nothing else proves that this payment's days are on the
+    -- entitlement (every other grant, refund or support edit writes it too), so a claim that never
+    -- completed waits, and its days are taken when they are there.
+    given := p.grant_completed_at is not null;
     if given then
       result := public.ai_pricing_take_days(p.tenant_id, p.product_id, 'payment:' || p.id);
       if (result->>'removed_seconds')::numeric > 0 then
         perform public.ai_pricing_stop_credits(p.id, array[p.user_id], public.ai_pricing_source_key(p.product_id), (result->>'ends_at')::timestamptz, (result->>'running')::boolean, false);
-        -- A Family's children have their Plus from the parent's plan.
+        -- A Family's children have their Plus from the parent's plan: those linked to this parent now, in
+        -- the parent's own workspace. A child another parent's running Family covers keeps the place to
+        -- the later of the two ends (none: as it is). One account at a time, in workspace order.
         if p.product_id = md5('schood-product:schood-ai-family')::uuid and to_regclass('public.ai_learner_family_links') is not null then
-          perform public.ai_pricing_stop_credits(p.id, array(select l.child_id from public.ai_learner_family_links l where l.parent_id = p.user_id and l.child_id is not null),
-            'family:plus', (result->>'ends_at')::timestamptz, (result->>'running')::boolean, false);
+          for kid in
+            select distinct l.child_id, own.id as ws from public.ai_learner_family_links l
+            join public.ai_workspaces w on w.id = l.workspace_id and w.kind = 'personal' and w.owner_id = l.parent_id
+            left join public.ai_workspaces own on own.owner_id = l.child_id and own.kind = 'personal'
+            where l.parent_id = p.user_id and l.status = 'active' and l.child_id is not null
+            order by 2, 1
+          loop
+            select * into cover from public.ai_pricing_family_cover(kid.child_id, p.user_id);
+            if not cover.held then
+              perform public.ai_pricing_stop_credits(p.id, array[kid.child_id], 'family:plus', (result->>'ends_at')::timestamptz, (result->>'running')::boolean, false);
+            elsif cover.ends_at is not null then
+              perform public.ai_pricing_stop_credits(p.id, array[kid.child_id], 'family:plus', greatest((result->>'ends_at')::timestamptz, cover.ends_at), false, false);
+            end if;
+          end loop;
         end if;
       end if;
-    elsif p.status in ('paid', 'success', 'completed') then
+    elsif p.status in ('paid', 'success', 'completed') or p.granted_at is not null then
       next_state := 'waiting';
     end if;
     result := jsonb_build_object('delivered', given) || (result - 'running');
@@ -1039,14 +1109,15 @@ begin
   return reply;
 end $$;
 
--- Refunds the syncs have to apply: payments marked refunded, plans granted after their refund, and
+-- Refunds the syncs have to apply: payments marked refunded, plans whose grant completed after their
+-- refund (as ai_pricing_refund counts a grant as done; a claim that never completes stays waiting), and
 -- credits a failed call gave back to a refunded pack.
 create or replace function public.ai_pricing_refunds_due(p_user uuid, p_limit integer) returns setof uuid
 language sql stable security definer set search_path = public, pg_temp as $$
   select pay.id from public.payments pay left join public.ai_pricing_refunds r on r.payment_id = pay.id
   where (p_user is null or pay.user_id = p_user) and pay.plan_id = any(public.ai_pricing_plan_ids()) and case
     when r.payment_id is null then pay.status = 'refunded'
-    when r.state = 'waiting' then pay.status = 'refunded' or pay.grant_completed_at is not null or pay.granted_at < now() - interval '5 minutes'
+    when r.state = 'waiting' then (pay.status = 'refunded' and pay.granted_at is null) or pay.grant_completed_at is not null
     else r.kind in ('credits', 'gift') and r.updated_at > now() - interval '3 days' and exists (select 1 from public.ai_pricing_refund_lot(pay.id) lot where public.ai_pricing_pack_left(lot.workspace_id, lot.reference) > 0) end
   order by pay.created_at, pay.id limit p_limit
 $$;
@@ -1149,6 +1220,7 @@ revoke all on function public.ai_pricing_stop_credits(uuid, uuid[], text, timest
 revoke all on function public.ai_pricing_take_days(uuid, uuid, text) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_take_team(uuid) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_source_key(uuid) from public, anon, authenticated, service_role;
+revoke all on function public.ai_pricing_family_cover(uuid, uuid) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_refunds_due(uuid, integer) from public, anon, authenticated, service_role;
 revoke all on function public.ai_pricing_refund(uuid, text) from public, anon, authenticated;
 revoke all on function public.ai_pricing_refund_preview(uuid) from public, anon, authenticated;

@@ -2,10 +2,10 @@ import { s } from '../../../../packages/ai-core/src/mod.ts';
 import { switchesOf } from '../ai.ts';
 import { record, text, uuid } from '../input.ts';
 import { registerPlanSource } from '../plan.ts';
-import { SchoodAIError, type Locale, type RequestContext, type WorkspaceAccess } from '../types.ts';
+import { SchoodAIError, type Locale, type RequestContext, type SchoodAIRepository, type WorkspaceAccess } from '../types.ts';
 import { CONSENT_VERSION, learnerInput, LANGUAGE, receipt, store, systemFor, today, userActor, type Actor } from './common.ts';
 import { escapeHtml, scheduleView, saveScheduleFrom, type TelegramMessage } from './brief.ts';
-import { APP_URL, learnerStore, type FamilyLink } from './store.ts';
+import { APP_URL, learnerStore, type FamilyLink, type LearnerStore } from './store.ts';
 import { recentActivity } from './tutor.ts';
 import { childUsage } from '../seams/learner-engage.ts';
 
@@ -51,6 +51,26 @@ export function registerFamilyPlanSource(): void {
     }
     return best && { plans: ['plus'], period: { key: 'family:plus', ...best } };
   });
+}
+
+/**
+ * The links that give a child Plus, as registerFamilyPlanSource counts them (active, in the parent's own
+ * personal workspace), for refunds (MemoryPricingWorld.familyChildren and familyParents; the SQL twin is
+ * ai_pricing_refund with ai_pricing_family_cover): a refunded Family stops only what it gave.
+ */
+export function familyPlusLinks(links: Pick<LearnerStore, 'familyLinks'>, repo: Pick<SchoodAIRepository, 'workspace'>) {
+  const active = async (filter: { parentId?: string; childId?: string }) => {
+    const out: FamilyLink[] = [];
+    for (const link of await links.familyLinks({ ...filter, statuses: ['active'] })) {
+      const home = await repo.workspace(link.workspaceId);
+      if (link.childId && home?.kind === 'personal' && home.ownerId === link.parentId) out.push(link);
+    }
+    return out;
+  };
+  return {
+    familyChildren: async (parentId: string) => [...new Set((await active({ parentId })).map((link) => link.childId!))],
+    familyParents: async (childId: string) => [...new Set((await active({ childId })).map((link) => link.parentId))],
+  };
 }
 
 /** Parent features here: Plus Family in a personal workspace; in a centre, a parent member when the centre switched them on. */

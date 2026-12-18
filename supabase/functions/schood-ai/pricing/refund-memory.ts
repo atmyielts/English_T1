@@ -24,7 +24,7 @@ interface State {
 }
 
 /** ai_pricing_source_key: the credit source a product gives. */
-function sourceKey(productId: string): string | null {
+export function sourceKey(productId: string): string | null {
   if (Object.values(COACH_PASS_PRODUCT_IDS).includes(productId)) return `coach-pass:${productId}`;
   const plan = Object.entries(PLAN_PRODUCT_IDS).find(([, id]) => id === productId)?.[0];
   return plan ? `plan:${plan}` : null;
@@ -54,8 +54,9 @@ export function memoryRefunds(state: State) {
     const t = ms(), end = world.productEnd?.(userId, productId);
     if (!end || Date.parse(end) <= t) return { removed_seconds: 0, ends_at: end ?? null, ended: false, running: false };
     const items = [
-      ...payments.filter((row) => row.userId === userId && row.productId === productId && row.grantedAt && ['plan', 'subscription'].includes(row.purchaseType))
-        .map((row) => ({ key: `payment:${row.id}`, paymentId: row.id, at: Date.parse(row.grantedAt!), days: planById(row.planId)?.days ?? 0 })),
+      // A payment's days count from when its grant completed; a claim that never completed wrote nothing that counts.
+      ...payments.filter((row) => row.userId === userId && row.productId === productId && row.grantCompletedAt && ['plan', 'subscription'].includes(row.purchaseType))
+        .map((row) => ({ key: `payment:${row.id}`, paymentId: row.id, at: Date.parse(row.grantCompletedAt!), days: planById(row.planId)?.days ?? 0 })),
       ...(productId === PLAN_PRODUCT_IDS.plus ? [...gifts.values()].filter((gift) => gift.status === 'redeemed' && gift.redeemedBy === userId && gift.grantDays) : [])
         .map((gift) => ({ key: `gift:${gift.id}`, paymentId: gift.paymentId, at: Date.parse(gift.redeemedAt!), days: gift.grantDays! })),
     ].sort((a, b) => a.at - b.at || (a.key < b.key ? -1 : 1));
@@ -72,15 +73,31 @@ export function memoryRefunds(state: State) {
     if (unused > 0 && !dry) world.endProduct?.(userId, productId, iso(until));
     return { removed_seconds: Math.ceil(unused / 1000), ends_at: iso(until), ended: until <= t, running: unused > 0 && ahead < 300_000 };
   }
+  /** ai_pricing_family_cover: whether another parent's running Family covers the child too, and its latest end (null: none). */
+  async function familyCover(childId: string, exceptId: string): Promise<{ held: boolean; end: number | null }> {
+    const t = ms();
+    const ends = (await world.familyParents?.(childId) ?? []).filter((parentId) => parentId !== exceptId)
+      .map((parentId) => world.productEnd?.(parentId, PLAN_PRODUCT_IDS.family!)).filter((end) => end === null || (end !== undefined && Date.parse(end) > t));
+    return { held: ends.length > 0, end: ends.length && !ends.includes(null) ? Math.max(...ends.map((end) => Date.parse(end!))) : null };
+  }
   async function takePlan(payment: MemoryPayment, dry: boolean) {
     const { running, ...result } = takeDays(payment.userId!, payment.productId, `payment:${payment.id}`, dry), key = sourceKey(payment.productId);
     if (!dry && result.removed_seconds > 0 && key) {
       const cut = { paymentId: payment.id, until: Date.parse(result.ends_at!), close: running, prorate: false };
       world.refunds?.stopSource({ ...cut, ownerIds: [payment.userId!], key });
-      if (payment.productId === PLAN_PRODUCT_IDS.family) world.refunds?.stopSource({ ...cut, ownerIds: await world.familyChildren?.(payment.userId!) ?? [], key: 'family:plus' });
+      // Children linked to this parent now; one another parent's running Family covers keeps the place to the later end.
+      if (payment.productId === PLAN_PRODUCT_IDS.family) {
+        for (const childId of new Set(await world.familyChildren?.(payment.userId!) ?? [])) {
+          const cover = await familyCover(childId, payment.userId!);
+          if (!cover.held) world.refunds?.stopSource({ ...cut, ownerIds: [childId], key: 'family:plus' });
+          else if (cover.end !== null) world.refunds?.stopSource({ ...cut, ownerIds: [childId], key: 'family:plus', until: Math.max(cut.until, cover.end), close: false });
+        }
+      }
     }
     return result;
   }
+  /** Granted, as ai_pricing_refund counts it: the grant completed. Nothing else proves this payment's days are there. */
+  const given = (payment: MemoryPayment): boolean => !!payment.grantCompletedAt;
 
   /** ai_pricing_take_team. */
   async function takeTeam(row: Fulfilment, dry: boolean): Promise<Record<string, unknown>> {
@@ -88,6 +105,7 @@ export function memoryRefunds(state: State) {
     if (!team) return { removed_seconds: 0 };
     const value = (seats: unknown, days: unknown) => Number(seats) * Number(days) * DAY_MS;
     let seats = row.outcome.seats_before as number | null, until = row.outcome.until_before as string | null, later = 0, lastSeats = row.outcome.team_seats;
+    let lastUntil = (row.outcome.team_until ?? row.outcome.valid_until) as string | undefined, laterByHand = false, laterSeatsByHand = false;
     const orders = [...fulfilments.values()].filter((other) => other.kind === 'coach_team' && other.state === 'done' && other.outcome.team_id === teamId && `${other.appliedAt}${other.paymentId}` > `${row.appliedAt}${row.paymentId}`)
       .sort((a, b) => (`${a.appliedAt}${a.paymentId}` < `${b.appliedAt}${b.paymentId}` ? -1 : 1));
     for (const other of orders) {
@@ -98,21 +116,31 @@ export function memoryRefunds(state: State) {
       [seats, until] = [next?.seats ?? null, next?.validUntil ?? null];
       later += value(order.seats, order.days);
       lastSeats = other.outcome.team_seats;
+      lastUntil = (other.outcome.team_until ?? other.outcome.valid_until) as string | undefined;
+      // A later order set up on a team changed by hand: its record hides the change.
+      laterByHand ||= other.outcome.after_hand === true;
+      laterSeatsByHand ||= other.outcome.after_hand_seats === true;
     }
     const same = { team_id: teamId, removed_seconds: 0, seats: team.seats, ends_at: team.validUntil, ended: false };
     if (team.status === 'ended' || Date.parse(team.validUntil) <= t) return same;
+    // First added, first used; changed by hand (not as the last order or refund recorded it, now or when a later order
+    // was set up): also no more than it has over the team without this order.
+    const seatsByHand = laterSeatsByHand || team.seats !== lastSeats;
+    const byHand = laterByHand || seatsByHand || lastUntil === undefined || Date.parse(team.validUntil) !== Date.parse(lastUntil);
     const pool = (Date.parse(team.validUntil) - t) * team.seats, queued = Math.min(value(row.outcome.seats, row.outcome.days), pool - later);
-    const unused = Math.max(0, Math.min(queued, pool - Math.max(0, until === null ? 0 : (Date.parse(until) - t) * seats!)));
+    const unused = Math.max(0, byHand ? Math.min(queued, pool - Math.max(0, until === null ? 0 : (Date.parse(until) - t) * seats!)) : queued);
     if (!unused) return same;
     const members = (await world.coach?.teamMembers?.(teamId) ?? []).filter((member) => member.status === 'active');
-    let size = team.seats !== lastSeats || seats === null ? team.seats : Math.min(team.seats, Math.max(TEAM_MIN_SEATS, seats, members.length));
+    let size = seatsByHand || seats === null ? team.seats : Math.min(team.seats, Math.max(TEAM_MIN_SEATS, seats, members.length));
     const ended = pool - unused < 300_000 * size;
     if (ended) size = team.seats;
     const end = ended ? t : t + (pool - unused) / size;
     if (!dry) {
       state.patchTeam(teamId, { seats: size, validUntil: iso(end), ...(ended && team.status === 'active' ? { status: 'ended' } : {}) });
-      const last = orders.at(-1);
-      if (last) last.outcome = { ...last.outcome, team_seats: size };
+      // The team as this refund leaves it, on the last order still in force.
+      const last = [...fulfilments.values()].filter((other) => other.kind === 'coach_team' && other.state === 'done' && other.outcome.team_id === teamId && other.paymentId !== row.paymentId)
+        .sort((a, b) => (`${a.appliedAt}${a.paymentId}` < `${b.appliedAt}${b.paymentId}` ? -1 : 1)).at(-1);
+      if (last) last.outcome = { ...last.outcome, team_seats: size, team_until: iso(end) };
       world.refunds?.stopSource({ paymentId: row.paymentId, ownerIds: members.map((member) => member.userId), key: `coach-team:${teamId}`, until: end, close: ended || (unused === queued && pool - later - unused < 300_000 * team.seats), prorate: true });
     }
     return { team_id: teamId, removed_seconds: Math.ceil(unused / team.seats / 1000), seats: size, ends_at: iso(end), ended };
@@ -137,8 +165,10 @@ export function memoryRefunds(state: State) {
     if (!dry) refunds.set(payment.id, { paymentId: payment.id, kind, state: 'done', reason: known?.reason ?? reason.trim(), outcome: {}, updatedAt: ms() });
     let outcome: Record<string, unknown>, next: 'done' | 'waiting' = 'done';
     if (kind === 'plan') {
-      outcome = { delivered: !!payment.grantedAt, ...(payment.grantedAt ? await takePlan(payment, dry) : {}) };
-      if (!payment.grantedAt && PAID.has(payment.status)) next = 'waiting';
+      const granted = given(payment);
+      outcome = { delivered: granted, ...(granted ? await takePlan(payment, dry) : {}) };
+      // Paid and not granted, or a claim that wrote nothing: the sync takes the days once they are there.
+      if (!granted && (PAID.has(payment.status) || payment.grantedAt)) next = 'waiting';
     } else if (!row) {
       outcome = { delivered: false };
       if (!dry) fulfilments.set(payment.id, { paymentId: payment.id, userId: payment.userId, planId: plan.id, kind, state: 'refunded', outcome: {}, createdAt: iso(ms()), appliedAt: null });
@@ -174,7 +204,7 @@ export function memoryRefunds(state: State) {
       for (const payment of payments) {
         if ((userId && payment.userId !== userId) || !planById(payment.planId)) continue;
         const known = refunds.get(payment.id);
-        if (!known ? payment.status === 'refunded' : known.state === 'waiting' ? payment.status === 'refunded' || !!payment.grantedAt
+        if (!known ? payment.status === 'refunded' : known.state === 'waiting' ? (payment.status === 'refunded' && !payment.grantedAt) || given(payment)
           : known.updatedAt > ms() - 3 * DAY_MS && await takeCredits(payment.id, true) > 0) out.push(payment.id);
       }
       return out;

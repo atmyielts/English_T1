@@ -18,6 +18,7 @@ import { AI_PLANS, isLaunched, planById, planProductIds, productOfPlan } from '.
 import { coachStore } from '../supabase/functions/schood-ai/coach/runtime.ts';
 import { CircuitBreaker, createGateway } from '../supabase/functions/schood-ai/gateway.ts';
 import { createSchoodAIHandler } from '../supabase/functions/schood-ai/handler.ts';
+import { familyPlusLinks } from '../supabase/functions/schood-ai/learner/family.ts';
 import { learnerStore } from '../supabase/functions/schood-ai/learner/store.ts';
 import { createMemoryRepository, type MemoryUser } from '../supabase/functions/schood-ai/memory-repository.ts';
 import { createPlanResolver } from '../supabase/functions/schood-ai/plan.ts';
@@ -62,7 +63,7 @@ const twin = createMemoryPricingStore({
       user.productEnds[id] = end;
       if (Date.parse(end) <= Date.now()) user.products = user.products.filter((held) => held !== id);
     },
-    familyChildren: async (parentId) => (await stores.get(learnerStore).familyLinks({ parentId })).flatMap((link) => link.childId ?? []),
+    ...familyPlusLinks({ familyLinks: (filter) => stores.get(learnerStore).familyLinks(filter) }, memory.repository),
   },
 });
 stores.use(pricingStore, twin);

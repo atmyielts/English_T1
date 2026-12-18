@@ -16,7 +16,8 @@ create or replace function pg_temp.pack(p_user uuid) returns integer language sq
 -- Days from now to the end of someone's product, to a hundredth; null when it is not active.
 create or replace function pg_temp.days(p_user uuid, p_product text) returns numeric language sql as $$
   select round((extract(epoch from ends_at - now()) / 86400)::numeric, 2) from public.entitlements where tenant_id = pg_temp.home(p_user) and resource_id = md5('schood-product:' || p_product)::uuid and is_active $$;
--- A paid order, granted `p_ago` days ago as the Click function does it (its days go on the end).
+-- A paid order, granted `p_ago` days ago as the Click function does it (20261010162000): its days go on
+-- the end, and an entitlement that is still active keeps its start.
 create or replace function pg_temp.buy(p_user uuid, p_plan text, p_ago numeric default 0, p_provider text default 'click') returns uuid language plpgsql as $$
 declare pl record; pay uuid; at timestamptz := now() - make_interval(secs => (p_ago * 86400)::double precision);
 begin
@@ -25,7 +26,8 @@ begin
     values (p_user, pg_temp.home(p_user), pl.product_id, pl.id, 'paid', p_provider, at, at, at) returning id into pay;
   if pl.duration_days is not null and p_plan not like '%team%' then
     insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, starts_at, ends_at, source) values (p_user, pg_temp.home(p_user), 'product', pl.product_id, at, at + make_interval(days => pl.duration_days), 'click')
-      on conflict (tenant_id, resource_type, resource_id) do update set starts_at = excluded.starts_at, is_active = true, source = 'click', ends_at = greatest(public.entitlements.ends_at, excluded.starts_at) + make_interval(days => pl.duration_days);
+      on conflict (tenant_id, resource_type, resource_id) do update set starts_at = case when public.entitlements.is_active then public.entitlements.starts_at else excluded.starts_at end,
+        is_active = true, source = 'click', ends_at = greatest(case when public.entitlements.is_active then public.entitlements.ends_at end, excluded.starts_at) + make_interval(days => pl.duration_days);
   end if;
   perform public.ai_pricing_fulfil(pay);
   return pay;
@@ -70,8 +72,8 @@ declare
 begin
   -- 1. Who may call it, and what it refuses.
   assert has_function_privilege('service_role', 'public.ai_pricing_refund(uuid, text)', 'execute') and has_function_privilege('service_role', 'public.ai_pricing_refund_preview(uuid)', 'execute'), 'the function refunds';
-  assert not exists (select 1 from pg_proc, unnest(array['anon', 'authenticated']) browser where proname in ('ai_pricing_refund', 'ai_pricing_refund_preview', 'ai_pricing_pack_left', 'ai_pricing_refund_lot', 'ai_pricing_take_credits', 'ai_pricing_stop_credits', 'ai_pricing_take_days', 'ai_pricing_take_team', 'ai_pricing_refunds_due') and has_function_privilege(browser, pg_proc.oid, 'execute')), 'browsers do not';
-  assert not has_function_privilege('service_role', 'public.ai_pricing_take_days(uuid, uuid, text)', 'execute'), 'the steps are internal';
+  assert not exists (select 1 from pg_proc, unnest(array['anon', 'authenticated']) browser where proname in ('ai_pricing_refund', 'ai_pricing_refund_preview', 'ai_pricing_pack_left', 'ai_pricing_refund_lot', 'ai_pricing_take_credits', 'ai_pricing_stop_credits', 'ai_pricing_take_days', 'ai_pricing_take_team', 'ai_pricing_family_cover', 'ai_pricing_refunds_due') and has_function_privilege(browser, pg_proc.oid, 'execute')), 'browsers do not';
+  assert not has_function_privilege('service_role', 'public.ai_pricing_take_days(uuid, uuid, text)', 'execute') and not has_function_privilege('service_role', 'public.ai_pricing_family_cover(uuid, uuid)', 'execute'), 'the steps are internal';
   assert (select relrowsecurity from pg_class where oid = 'public.ai_pricing_refunds'::regclass) and not has_table_privilege('authenticated', 'public.ai_pricing_refunds', 'select') and not has_table_privilege('service_role', 'public.ai_pricing_refunds', 'insert'), 'the records are closed';
   a := pg_temp.person(1);
   assert public.ai_pricing_refund(gen_random_uuid(), 'reason')->>'code' = 'not_found', 'no such payment';
@@ -205,26 +207,107 @@ begin
   update public.entitlements set is_active = true, ends_at = now() + interval '30 days', source = 'click' where user_id = b;
   assert public.ai_pricing_sync_due(50)->>'refunded' = '1' and pg_temp.days(b, 'schood-ai-plus') is null, 'and is taken back as soon as it is granted';
   assert (select count(*) from public.ai_audit_events where event = 'pricing.refunded' and target_id = p1::text) = 2, 'both steps are on record';
+  -- A claim that wrote nothing (a grant that got stuck), with a row of the product from an older month:
+  -- it waits, and its days are taken once the grant completes.
+  b := pg_temp.person(40);
+  p1 := pg_temp.buy(b, 'schood-ai-plus-30', 60);
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, status, granted_at, created_at)
+    values (b, pg_temp.home(b), plus, md5('schood-plan:schood-ai-plus-30')::uuid, 'paid', now() - interval '10 minutes', now() - interval '10 minutes') returning id into p2;
+  reply := pg_temp.refund(p2);
+  assert reply->>'state' = 'waiting' and reply->'outcome' = '{"delivered": false}'::jsonb, 'claimed, nothing written: it waits: ' || reply::text;
+  seen := public.ai_pricing_sync(b);
+  assert seen = '[]'::jsonb and (select state from public.ai_pricing_refunds where payment_id = p2) = 'waiting', 'the sync leaves it waiting';
+  update public.entitlements set is_active = true, starts_at = now(), ends_at = now() + interval '30 days', updated_at = now() where user_id = b;
+  update public.payments set grant_completed_at = now() where id = p2;
+  assert pg_temp.days(b, 'schood-ai-plus') = 30, 'granted late';
+  seen := public.ai_pricing_sync(b);
+  assert seen = '[]'::jsonb and pg_temp.days(b, 'schood-ai-plus') is null and (select state from public.ai_pricing_refunds where payment_id = p2) = 'done', 'and taken back as soon as it is there';
+  -- Claimed, the entitlement written since, never marked complete: nothing says the writing was this
+  -- grant's, so it waits for grant_completed_at (support finds it among the admin payments' incomplete grants).
+  b := pg_temp.person(41);
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, status, granted_at, created_at)
+    values (b, pg_temp.home(b), plus, md5('schood-plan:schood-ai-plus-30')::uuid, 'paid', now() - interval '10 minutes', now() - interval '10 minutes') returning id into p2;
+  insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, starts_at, ends_at, source) values (b, pg_temp.home(b), 'product', plus, now() - interval '10 minutes', now() + interval '30 days' - interval '10 minutes', 'click');
+  reply := pg_temp.refund(p2);
+  assert reply->>'state' = 'waiting' and reply->'outcome' = '{"delivered": false}'::jsonb and pg_temp.days(b, 'schood-ai-plus') = 29.99, 'written, not completed: it waits: ' || reply::text;
+  assert public.ai_pricing_sync(b) = '[]'::jsonb and (select state from public.ai_pricing_refunds where payment_id = p2) = 'waiting', 'and the sync leaves it';
+  update public.payments set grant_completed_at = now() - interval '10 minutes' where id = p2;
+  assert public.ai_pricing_sync(b) = '[]'::jsonb and pg_temp.days(b, 'schood-ai-plus') is null, 'completed: its days go';
+  -- A stuck claim next to the buyer's other payments: one 20 days old (10 days left) and one granted after
+  -- the claim. That grant wrote the entitlement (updated_at), which says nothing about the claim: the
+  -- refund waits, takes none of the 40 days the others paid for, and takes the claim's own 30 once they come.
+  b := pg_temp.person(54);
+  p1 := pg_temp.buy(b, 'schood-ai-plus-30', 20);
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, status, granted_at, created_at)
+    values (b, pg_temp.home(b), plus, md5('schood-plan:schood-ai-plus-30')::uuid, 'paid', now() - interval '10 minutes', now() - interval '10 minutes') returning id into p2;
+  p3 := pg_temp.buy(b, 'schood-ai-plus-30', 8 / 1440.0);
+  assert pg_temp.days(b, 'schood-ai-plus') = 40 and (select updated_at >= now() - interval '10 minutes' from public.entitlements where user_id = b), '40 days, written after the claim';
+  reply := pg_temp.refund(p2);
+  assert reply->>'state' = 'waiting' and reply->'outcome' = '{"delivered": false}'::jsonb and pg_temp.days(b, 'schood-ai-plus') = 40, 'it waits, and the others'' days stay: ' || reply::text;
+  update public.entitlements set ends_at = ends_at + interval '30 days' where user_id = b;
+  update public.payments set grant_completed_at = now() where id = p2;
+  seen := public.ai_pricing_sync(b);
+  assert seen = '[]'::jsonb and pg_temp.days(b, 'schood-ai-plus') = 40 and (select state from public.ai_pricing_refunds where payment_id = p2) = 'done',
+    'the late 30 days go, the 40 stay: ' || pg_temp.days(b, 'schood-ai-plus') || ' ' || (select state || ' ' || outcome::text from public.ai_pricing_refunds where payment_id = p2);
+  -- A claim that never completed is not on the entitlement: an earlier payment's refund takes its own days.
+  b := pg_temp.person(55);
+  p1 := pg_temp.buy(b, 'schood-ai-plus-30', 20);
+  insert into public.payments (user_id, tenant_id, product_id, plan_id, status, granted_at, created_at)
+    values (b, pg_temp.home(b), plus, md5('schood-plan:schood-ai-plus-30')::uuid, 'paid', now() - interval '10 minutes', now() - interval '10 minutes') returning id into p2;
+  reply := pg_temp.refund(p1)->'outcome';
+  assert (reply->>'removed_seconds')::int = 10 * 86400 and reply->>'ended' = 'true' and pg_temp.days(b, 'schood-ai-plus') is null, 'its 10 unused days: ' || reply::text;
 
   -- 7. Coach Teams. Not set up: unusable.
   a := pg_temp.person(9);
   p1 := pg_temp.buy(a, 'schood-coach-team-5-30');
   assert pg_temp.refund(p1)->'outcome' = '{"delivered": false}'::jsonb and public.ai_pricing_team_setup(p1, a, 'Late', array['sales'], null, now(), 'extend', true)->>'code' = 'not_found'
     and public.ai_pricing_team_options(a) = '{}'::jsonb, 'nothing to set up';
-  -- 5 seats for 30 days, 10 more seats added the same day, refunded on day 10: 5 seats until day 30, as paid for.
+  -- 5 seats for 30 days on day 0, 10 more seats added on day 10 and refunded at once: 5 seats until day 30, as paid for.
+  p1 := pg_temp.team(a, 5, 10);
+  select id into tm from public.coach_teams where manager_id = a;
+  p2 := pg_temp.team(a, 10, 0.0001, tm, 'add_seats');
+  assert pg_temp.team_now(tm) = 'active 15 26.67', '15 seats, 400 seat-days';
+  reply := pg_temp.refund(p2)->'outcome';
+  assert (reply->>'seats')::int = 5 and pg_temp.team_now(tm) = 'active 5 20.00', 'the seats go, the days stay: ' || reply::text;
+  assert pg_temp.refund(p1)->'outcome'->>'ended' = 'true' and pg_temp.team_now(tm) = 'ended 5 0.00', 'the first order too: ended';
+  -- Added on day 0 and refunded on day 10: the 15 seats have used the first order's 150 seat-days up in
+  -- those ten days (first added, first used), so what is left is all the added order's, and goes.
+  a := pg_temp.person(20);
   p1 := pg_temp.team(a, 5, 10);
   select id into tm from public.coach_teams where manager_id = a;
   p2 := pg_temp.team(a, 10, 9.9999, tm, 'add_seats');
   assert pg_temp.team_now(tm) = 'active 15 20.00', '15 seats, 20 days left';
   reply := pg_temp.refund(p2)->'outcome';
-  assert (reply->>'seats')::int = 5 and pg_temp.team_now(tm) = 'active 5 20.00', 'the seats go, the days stay: ' || reply::text;
-  assert pg_temp.refund(p1)->'outcome'->>'ended' = 'true' and pg_temp.team_now(tm) = 'ended 5 0.00', 'the first order too: ended';
-  -- 5 seats for 30 days, then 20 seats: the size and the time of the first order come back.
+  assert reply->>'ended' = 'true' and pg_temp.team_now(tm) = 'ended 15 0.00', 'nothing of the first order is left: ' || reply::text;
+  assert pg_temp.refund(p1)->'outcome'->>'removed_seconds' = '0', 'and the first order gives nothing back';
+  -- The same, with a day support added by hand: then also no more than the team has over the team without the order.
+  a := pg_temp.person(50);
+  p1 := pg_temp.team(a, 5, 10);
+  select id into tm from public.coach_teams where manager_id = a;
+  p2 := pg_temp.team(a, 10, 9.9999, tm, 'add_seats');
+  update public.coach_teams set valid_until = valid_until + interval '1 day' where id = tm;
+  reply := pg_temp.refund(p2)->'outcome';
+  assert reply->>'ended' = 'false' and pg_temp.team_now(tm) = 'active 5 20.00', 'changed by hand: the team without the order stays: ' || reply::text;
+  -- Shortened by hand between two orders: the later order's record hides it, the flag it got at setup does not.
+  -- Refunding the earlier order takes no more than the team has over the team without it (50 seat-days).
+  a := pg_temp.person(53);
+  p1 := pg_temp.team(a, 5, 3 / 24.0);
+  select id into tm from public.coach_teams where manager_id = a;
+  p2 := pg_temp.team(a, 5, 2 / 24.0, tm);
+  update public.coach_teams set valid_until = valid_until - interval '20 days' where id = tm;
+  p3 := pg_temp.team(a, 5, 1 / 24.0, tm);
+  assert (select outcome->>'after_hand' = 'true' and outcome->>'after_hand_seats' = 'false' from public.ai_pricing_fulfilments where payment_id = p3)
+    and (select outcome ? 'after_hand' from public.ai_pricing_fulfilments where payment_id = p2) = false, 'the order set up after the change says so';
+  assert pg_temp.team_now(tm) = 'active 5 69.88', '349.38 seat-days';
+  reply := pg_temp.refund(p2)->'outcome';
+  assert (reply->>'removed_seconds')::int = 10 * 86400 and pg_temp.team_now(tm) = 'active 5 59.88', 'changed by hand before a later order: 50 seat-days, not 150: ' || reply::text;
+  -- 5 seats for 30 days, then 20 seats: the size of the first order comes back, with what is left of its
+  -- 150 seat-days after 10 days on 5 seats and 5 on 20 (25 seat-days: 5 days).
   b := pg_temp.person(10);
   p1 := pg_temp.team(b, 5, 10);
   select id into tm from public.coach_teams where manager_id = b;
   p2 := pg_temp.team(b, 20, 5, tm, 'extend');
-  assert pg_temp.refund(p2)->'outcome'->>'ended' = 'false' and pg_temp.team_now(tm) = 'active 5 20.00', 'as if it had never been bought';
+  assert pg_temp.refund(p2)->'outcome'->>'ended' = 'false' and pg_temp.team_now(tm) = 'active 5 5.00', 'the first order''s size and what is left of it';
   -- The same size: a first order's unused days go, the second order keeps all of its own.
   c := pg_temp.person(11);
   p1 := pg_temp.team(c, 5, 20);
@@ -263,12 +346,14 @@ begin
     assert (reply->>'plan')::int = 1500 and reply->'sources'->0->>'renews' = 'false', 'one cycle to the end of the second month: ' || reply::text;
     assert (pg_temp.credits(a, 'plan:plus', 1500, now() - interval '5 days', now() + interval '30 days', -29)->>'plan')::int = 1500 and (select sum(delta) from public.ai_credit_ledger where workspace_id = pg_temp.ws(a) and kind = 'grant') = 3000, 'and nothing more';
     -- The function remembers a plan for about a minute: an end from before the refund starts nothing,
-    -- whether or not credits had ever been asked for, and the real end is believed at once.
+    -- whether or not credits had ever been asked for, and the real end is believed at once. (Bought two
+    -- minutes before the refund: a plan that started after it is a new purchase.)
     b := pg_temp.person(32); m := pg_temp.person(33);
-    p1 := pg_temp.buy(b, 'schood-ai-plus-30'); p2 := pg_temp.buy(m, 'schood-ai-plus-30');
-    perform pg_temp.credits(b, 'plan:plus', 1500, now(), now() + interval '30 days'); perform pg_temp.ws(m);
+    p1 := pg_temp.buy(b, 'schood-ai-plus-30', 2 / 1440.0); p2 := pg_temp.buy(m, 'schood-ai-plus-30', 2 / 1440.0);
+    perform pg_temp.credits(b, 'plan:plus', 1500, now() - interval '2 minutes', now() + interval '30 days' - interval '2 minutes'); perform pg_temp.ws(m);
     perform pg_temp.refund(p1); perform pg_temp.refund(p2);
-    assert (pg_temp.credits(b, 'plan:plus', 1500, now(), now() + interval '30 days', -0.0006)->>'total')::int = 0 and (pg_temp.credits(m, 'plan:plus', 1500, now(), now() + interval '30 days', -0.0006)->>'total')::int = 0, 'a remembered plan brings no new month of credits';
+    assert (pg_temp.credits(b, 'plan:plus', 1500, now() - interval '2 minutes', now() + interval '30 days' - interval '2 minutes', -0.0006)->>'total')::int = 0
+      and (pg_temp.credits(m, 'plan:plus', 1500, now() - interval '2 minutes', now() + interval '30 days' - interval '2 minutes', -0.0006)->>'total')::int = 0, 'a remembered plan brings no new month of credits';
     assert (pg_temp.credits(b, 'plan:plus', 1500, now() + interval '1 day', now() + interval '31 days', -1)->>'total')::int = 1500, 'bought again the next day: a month of credits';
     assert (select count(*) from public.ai_credit_ledger where workspace_id = pg_temp.ws(b) and kind = 'grant') = 2, 'one';
     -- The month after the running one refunded: this month and its credits are untouched, and no more come after it.
@@ -289,6 +374,68 @@ begin
     perform pg_temp.credits(m, 'family:plus', 1500, now() - interval '10 days', now() + interval '20 days');
     perform pg_temp.refund(p1);
     assert pg_temp.days(c, 'schood-ai-family') is null and (select balance from public.ai_credit_sources where workspace_id = pg_temp.ws(m)) = 0, 'for the child too';
+    -- Two parents: the other one's running Family still covers the child, who keeps the place, its end and its credits.
+    a := pg_temp.person(42); b := pg_temp.person(43); m := pg_temp.person(44);
+    p1 := pg_temp.buy(a, 'schood-ai-family-30', 10);
+    p2 := pg_temp.buy(b, 'schood-ai-family-30', 5);
+    insert into public.ai_learner_family_links (workspace_id, parent_id, child_id) values (pg_temp.ws(a), a, m), (pg_temp.ws(b), b, m);
+    perform pg_temp.credits(m, 'family:plus', 1500, now() - interval '5 days', now() + interval '25 days');
+    perform pg_temp.refund(p1);
+    assert pg_temp.days(a, 'schood-ai-family') is null
+      and (select balance = 1500 and cycle_end > now() and paid_through = now() + interval '25 days' from public.ai_credit_sources where workspace_id = pg_temp.ws(m)), 'the other parent''s plan stands';
+    assert (pg_temp.credits(m, 'family:plus', 1500, now() - interval '5 days', now() + interval '25 days', -0.0006)->>'plan')::int = 1500, 'with its credits, at once';
+    -- Unlinked from a parent 200 days ago, on another parent's Family now: that parent's refund is not about them.
+    a := pg_temp.person(45); b := pg_temp.person(46); m := pg_temp.person(47);
+    insert into public.ai_learner_family_links (workspace_id, parent_id, child_id, status, ended_at) values (pg_temp.ws(a), a, m, 'unlinked', now() - interval '200 days');
+    p2 := pg_temp.buy(b, 'schood-ai-family-30', 5);
+    insert into public.ai_learner_family_links (workspace_id, parent_id, child_id) values (pg_temp.ws(b), b, m);
+    perform pg_temp.credits(m, 'family:plus', 1500, now() - interval '5 days', now() + interval '25 days');
+    p1 := pg_temp.buy(a, 'schood-ai-family-30', 1);
+    perform pg_temp.refund(p1);
+    assert (pg_temp.credits(m, 'family:plus', 1500, now() - interval '5 days', now() + interval '25 days', -0.0006)->>'plan')::int = 1500, 'no longer their child: nothing stops';
+    -- A second month bought while nobody used AI, then the first refunded: the end the refund left is
+    -- believed at once, and the second month starts with its own credits.
+    a := pg_temp.person(48);
+    p1 := pg_temp.buy(a, 'schood-ai-plus-30', 10);
+    perform pg_temp.credits(a, 'plan:plus', 1500, now() - interval '10 days', now() + interval '20 days', 10);
+    p2 := pg_temp.buy(a, 'schood-ai-plus-30', 1);
+    perform pg_temp.refund(p1);
+    assert (select balance = 0 and paid_through = now() + interval '30 days' from public.ai_credit_sources where workspace_id = pg_temp.ws(a)), 'the end the refund left';
+    assert (pg_temp.credits(a, 'plan:plus', 1500, now() - interval '1 day', now() + interval '30 days', -0.0006)->>'plan')::int = 1500, 'and the month''s credits at once';
+    -- Refunded, then bought again within three minutes: a plan that started after the refund is no remembered plan.
+    b := pg_temp.person(49);
+    p1 := pg_temp.buy(b, 'schood-ai-plus-30', 2 / 1440.0);
+    perform pg_temp.credits(b, 'plan:plus', 1500, now() - interval '2 minutes', now() + interval '30 days' - interval '2 minutes');
+    perform pg_temp.refund(p1);
+    p2 := pg_temp.buy(b, 'schood-ai-plus-30');
+    assert pg_temp.days(b, 'schood-ai-plus') = 30 and (pg_temp.credits(b, 'plan:plus', 1500, now(), now() + interval '30 days', -0.0006)->>'plan')::int = 1500, 'a month of credits at once';
+    -- Refunded while a later month is queued, so the plan stays active, then bought again at once: the grant
+    -- keeps the entitlement's start, and the purchase (grant completed after the refund) is believed at once.
+    a := pg_temp.person(56);
+    p1 := pg_temp.buy(a, 'schood-ai-plus-30', 10);
+    perform pg_temp.credits(a, 'plan:plus', 1500, now() - interval '10 days', now() + interval '20 days', 10);
+    p2 := pg_temp.buy(a, 'schood-ai-plus-30', 1);
+    assert (pg_temp.refund(p1)->'outcome'->>'removed_seconds')::int = 20 * 86400 and pg_temp.days(a, 'schood-ai-plus') = 30, 'the running month''s rest goes';
+    assert (select balance = 0 and cycle_end = now() and paid_through = now() + interval '30 days' from public.ai_credit_sources where workspace_id = pg_temp.ws(a)), 'its cycle is over';
+    p3 := pg_temp.buy(a, 'schood-ai-plus-30');
+    assert (select starts_at = now() - interval '10 days' and ends_at = now() + interval '60 days' from public.entitlements where user_id = a and resource_id = plus), 'still active: the start stays';
+    assert (pg_temp.credits(a, 'plan:plus', 1500, now() - interval '10 days', now() + interval '60 days', -52 / 86400.0)->>'plan')::int = 1500, 'bought again since the refund: credits at once';
+    -- The same with a Plus gift redeemed after the refund.
+    b := pg_temp.person(57);
+    p1 := pg_temp.buy(b, 'schood-ai-plus-30', 10);
+    perform pg_temp.credits(b, 'plan:plus', 1500, now() - interval '10 days', now() + interval '20 days', 10);
+    p2 := pg_temp.buy(b, 'schood-ai-plus-30', 1);
+    perform pg_temp.refund(p1);
+    p3 := pg_temp.gift(a, 'schood-ai-gift-plus-30', 'g57');
+    assert pg_temp.redeem('g57', b)->>'ok' = 'true' and pg_temp.days(b, 'schood-ai-plus') = 60, 'redeemed now';
+    assert (pg_temp.credits(b, 'plan:plus', 1500, now() - interval '10 days', now() + interval '60 days', -52 / 86400.0)->>'plan')::int = 1500, 'a gift is a purchase too';
+    -- Without a new purchase, an end later than the refund left is still not believed for three minutes.
+    m := pg_temp.person(58);
+    p1 := pg_temp.buy(m, 'schood-ai-plus-30', 10);
+    perform pg_temp.credits(m, 'plan:plus', 1500, now() - interval '10 days', now() + interval '20 days', 10);
+    p2 := pg_temp.buy(m, 'schood-ai-plus-30', 1);
+    perform pg_temp.refund(p1);
+    assert (pg_temp.credits(m, 'plan:plus', 1500, now() - interval '10 days', now() + interval '50 days', -52 / 86400.0)->>'plan')::int = 0, 'a remembered end is not believed';
     -- A team order for seven and a half more days, refunded: a member gives back that quarter, no more.
     a := pg_temp.person(18);
     p1 := pg_temp.team(a, 20, 30);
@@ -304,9 +451,10 @@ begin
     b := pg_temp.person(19);
     p1 := pg_temp.team(b, 5, 10);
     select id into tm from public.coach_teams where manager_id = b;
-    p2 := pg_temp.team(b, 10, 9.9999, tm, 'add_seats');
     perform pg_temp.credits(b, 'coach-team:' || tm, 1200, now() - interval '10 days', now() + interval '20 days', 0, true);
     perform public.ai_credit_source_charge(pg_temp.ws(b), b, 1000, 'tutor.chat', 'req-7', jsonb_build_array(jsonb_build_object('key', 'coach-team:' || tm, 'monthly', 1200, 'prorate', true, 'start', to_char((now() - interval '10 days') at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS"Z"'), 'end', to_char((now() + interval '20 days') at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS"Z"'))));
+    p2 := pg_temp.team(b, 10, 0.0001, tm, 'add_seats');
+    assert (pg_temp.credits(b, 'coach-team:' || tm, 1200, now() - interval '10 days', (select valid_until from public.coach_teams where id = tm), 0, true)->>'plan')::int = 200, 'more seats are no more credits for a seat';
     perform pg_temp.refund(p2);
     assert (pg_temp.credits(b, 'coach-team:' || tm, 1200, now() - interval '10 days', now() + interval '20 days', -0.01, true)->>'plan')::int = 200, 'the 200 that were left';
   end if;

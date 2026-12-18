@@ -2,7 +2,7 @@ import { AI_PLANS, AI_PRODUCTS, COACH_PACK_OF, FULFILLED_KINDS, GIFT_VALID_DAYS,
 import { defineStore, type ServiceDb } from '../stores.ts';
 import type { SchoodAIRepository } from '../types.ts';
 import type { Team } from '../coach/store.ts';
-import { memoryRefunds, type MemoryRefund } from './refund-memory.ts';
+import { memoryRefunds, sourceKey, type MemoryRefund } from './refund-memory.ts';
 
 // The pricing area's data (migration 20261030500000_schood_ai_pricing.sql). Every write
 // is one SQL function call, so each paid payment is fulfilled once and each gift redeemed
@@ -163,7 +163,7 @@ export function createPostgresPricingStore(db: ServiceDb): PricingStore {
 }
 
 // --- Memory twin ------------------------------------------------------------------------
-export interface MemoryPayment { id: string; userId: string | null; planId: string; productId: string; status: string; purchaseType: string; /** `platform_credit` when credit pays for all of it; anything else is cash. */ provider: string; /** Platform credit used, and whether it is reserved yet (checkout marks the order paid first). */ creditAmount: number; creditReserved: boolean; /** The reservation was released: it is never made again. */ creditReleased?: boolean; /** When payment fulfilment granted the product; null: not yet. */ grantedAt: string | null; createdAt: string }
+export interface MemoryPayment { id: string; userId: string | null; planId: string; productId: string; status: string; purchaseType: string; /** `platform_credit` when credit pays for all of it; anything else is cash. */ provider: string; /** Platform credit used, and whether it is reserved yet (checkout marks the order paid first). */ creditAmount: number; creditReserved: boolean; /** The reservation was released: it is never made again. */ creditReleased?: boolean; /** When payment fulfilment claimed the grant; null: not yet. */ grantedAt: string | null; /** When the grant was written (granted_at and grant_completed_at); null or absent: claimed only, a grant that got stuck. */ grantCompletedAt?: string | null; createdAt: string }
 export interface MemoryPricingWorld {
   /** Core's repository: personal workspaces and pack credits (ai_credit_grant's twin). */
   repo?: Pick<SchoodAIRepository, 'ensurePersonalWorkspace' | 'grantCredits'>;
@@ -178,9 +178,13 @@ export interface MemoryPricingWorld {
     packLeft(workspaceId: string, reference: string): number;
     takePack(workspaceId: string, reference: string): number;
     stopSource(input: { paymentId: string; ownerIds: string[]; key: string; until: number; close: boolean; prorate: boolean }): void;
+    /** The plan behind a source was bought now: a refund's hold on later ends no longer applies (ai_credit_source_bought). */
+    bought?(input: { ownerIds: string[]; key: string }): void;
   };
-  /** Children linked to a Plus Family holder. */
+  /** Children linked to a Plus Family holder now, in the parent's own (personal) workspace: active links only. */
   familyChildren?(parentId: string): Promise<string[]>;
+  /** The parents a child is linked to now in their own workspaces (active links only), whose Family may also cover them. */
+  familyParents?(childId: string): Promise<string[]>;
   /** Whether an exam sitting was started. */
   sittingUsed?(ref: string, userId: string): Promise<boolean>;
   /** The coach engine's teams (Coach Team setup). */
@@ -193,8 +197,10 @@ export interface MemoryPricingWorld {
 export interface MemoryPricingStore extends PricingStore {
   /** A payment marked paid, as the Click webhook leaves it (plan purchases also get their entitlement, as fulfilment does). */
   pay(input: { userId: string; plan: string; status?: string; id?: string; purchaseType?: string; provider?: string; creditAmount?: number; creditReserved?: boolean; creditReleased?: boolean; /** false: paid, and not granted yet (see grant). */ granted?: boolean }): MemoryPayment;
-  /** Payment fulfilment's grant, when pay() left it out. */
+  /** Payment fulfilment's grant, when pay() left it out (it completes a claim(), keeping the claim's time). */
   grant(payment: MemoryPayment): void;
+  /** Payment fulfilment's claim without the grant: granted_at set, nothing written, as when a grant gets stuck. */
+  claim(payment: MemoryPayment): void;
   /** ai_pricing_launch's part here: self-serve plans on or off sale, and gifts and team orders open or paused. */
   setOnSale(on: boolean): void;
   /** A team as this area sees it (the coach twin has no update): support suspends or ends it, time runs out. */
@@ -232,10 +238,18 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
   const clone = <T>(value: T): T => structuredClone(value);
   const refunds = memoryRefunds({ now, world, payments, fulfilments, gifts, refunds: refunded, managedTeams, patchTeam, teamTerms });
   function grant(payment: MemoryPayment) {
-    payment.grantedAt = now().toISOString();
+    payment.grantedAt ??= now().toISOString();
+    payment.grantCompletedAt = now().toISOString();
     // Payment fulfilment (Click → entitlements) grants the plan's own product; a plan covers the
     // coaches by itself and brings no passes.
     if (payment.userId) world.grantProducts?.(payment.userId, [payment.productId], planById(payment.planId)!.days, 'click');
+    if (payment.userId) bought(payment.userId, payment.productId);
+  }
+  /** ai_credit_source_bought's twin: the grant completed now, for the buyer's source and, for a Family, its children's places. */
+  function bought(userId: string, productId: string) {
+    const key = sourceKey(productId);
+    if (key) world.refunds?.bought?.({ ownerIds: [userId], key });
+    if (productId === PLAN_PRODUCT_IDS.family && world.familyChildren) void world.familyChildren(userId).then((children) => world.refunds?.bought?.({ ownerIds: children, key: 'family:plus' }));
   }
   const iso = () => now().toISOString();
 
@@ -296,6 +310,7 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
     payments,
     patchTeam,
     grant,
+    claim(payment) { payment.grantedAt = now().toISOString(); },
     pay({ userId, plan: slug, status = 'paid', id = crypto.randomUUID(), purchaseType = 'plan', provider, creditAmount = 0, creditReserved = true, creditReleased = false, granted = true }) {
       const plan = AI_PLANS.find((entry) => entry.slug === slug);
       if (!plan) throw new Error(`unknown plan ${slug}`);
@@ -366,6 +381,7 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
         row.redemption = { kind: 'credits', credits: row.grantCredits };
       } else {
         world.grantProducts?.(userId, [PLAN_PRODUCT_IDS.plus!], row.grantDays, 'gift');
+        bought(userId, PLAN_PRODUCT_IDS.plus!);
         row.redemption = { kind: 'plus', days: row.grantDays, ends_at: new Date(at.getTime() + (row.grantDays ?? 0) * 86_400_000).toISOString() };
       }
       return { ok: true, replayed: false, gift_id: row.id, redemption: clone(row.redemption) };
@@ -396,11 +412,17 @@ export function createMemoryPricingStore(options: { now?: () => Date; world?: Me
         if (team.status === 'suspended') return { ok: false, code: 'team_suspended' };
         const terms = teamTerms(team, orderOf(row), mode, at);
         if (!terms) return { ok: false, code: 'invalid_mode' };
+        // Changed by hand since the last order or refund recorded it: said on this order (ai_pricing_team_setup).
+        const recorded = [...fulfilments.values()].filter((other) => other.kind === 'coach_team' && other.state === 'done' && other.outcome.team_id === team.id && other.paymentId !== paymentId)
+          .sort((a, b) => (`${a.appliedAt}${a.paymentId}` < `${b.appliedAt}${b.paymentId}` ? -1 : 1)).at(-1)?.outcome;
+        const recordedUntil = recorded && (recorded.team_until ?? recorded.valid_until) as string | undefined;
+        const handSeats = !!recorded && team.seats !== recorded.team_seats;
+        const hand = recorded && (handSeats || recordedUntil === undefined || Date.parse(team.validUntil) !== Date.parse(recordedUntil)) ? { after_hand: true, after_hand_seats: handSeats } : {};
         // Renewed after running out: a new paid period (see Team.paidFrom).
         const fresh = team.status === 'ended' || Date.parse(team.validUntil) <= at.getTime();
         patchTeam(team.id, { seats: terms.seats, status: 'active', validUntil: terms.validUntil, ...(fresh ? { paidFrom: at.toISOString() } : {}) });
         row.state = 'done';
-        row.outcome = { ...row.outcome, team_id: team.id, team_seats: terms.seats, valid_until: terms.validUntil, mode, seats_before: team.seats, until_before: team.status === 'ended' ? null : team.validUntil };
+        row.outcome = { ...row.outcome, team_id: team.id, team_seats: terms.seats, valid_until: terms.validUntil, mode, seats_before: team.seats, until_before: team.status === 'ended' ? null : team.validUntil, ...hand };
         row.appliedAt = at.toISOString();
         return { ok: true, replayed: false, outcome: clone(row.outcome) };
       }

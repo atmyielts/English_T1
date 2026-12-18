@@ -141,6 +141,9 @@ create table public.entitlements (
   updated_at timestamptz not null default now(),
   constraint entitlements_tenant_resource_unique unique (tenant_id, resource_type, resource_id)
 );
+-- As in production (20260202170000, entitlements_updated_at): every update stamps updated_at, so it says
+-- that something wrote the row, never which grant, refund or support edit it was.
+create trigger entitlements_updated_at before update on public.entitlements for each row execute procedure public.set_updated_at();
 -- What refunds read of the learner and engage areas (20261030200000, 20261030800000): a Family's
 -- children, and whether an exam sitting was started.
 create table public.ai_learner_family_links (id uuid primary key default gen_random_uuid(), workspace_id uuid, parent_id uuid not null, child_id uuid, status text not null default 'active', invite_hash text, invite_hint text, invite_expires_at timestamptz, accepted_at timestamptz, ended_at timestamptz);

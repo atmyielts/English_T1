@@ -3,12 +3,15 @@ import { adminModule } from '../admin/mod.ts';
 import { coachStore } from '../coach/runtime.ts';
 import { memoryFor } from '../engage/binding.ts';
 import { equal, fixture, ID, ok, ORIGIN } from '../fixture.test.ts';
+import { familyPlusLinks } from '../learner/family.ts';
 import { learnerStore } from '../learner/store.ts';
 import type { MemoryUser } from '../memory-repository.ts';
 import { annualOffer, pricingSittings } from '../seams/pricing-engage.ts';
 import type { RequestContext } from '../types.ts';
 import { codeHash, deriveCode, normaliseCode } from './codes.ts';
 import type { ServiceDb } from '../stores.ts';
+import type { Team } from '../coach/store.ts';
+import { check, FIVE_ORDERS, fifoLeft, histories, seatDays } from '../../../tests/schood-ai-team-refund-histories.mjs';
 import { createMemoryPricingStore, createPostgresPricingStore, pricingStore } from './store.ts';
 
 // Selling Schood AI end to end, over the real handler and the memory repository, with a
@@ -39,8 +42,8 @@ function pricingFixture(options: { launched?: boolean; env?: Record<string, stri
         const user = byId.get(userId);
         if (!user) return; // the shared fixture's own people (tok-beta)
         for (const id of productIds) {
-          if (!user.products.includes(id)) user.products.push(id);
-          user.productStarts[id] = f.now().toISOString();
+          // As payment fulfilment's upsert: an entitlement that is still active keeps its start.
+          if (!user.products.includes(id)) { user.products.push(id); user.productStarts[id] = f.now().toISOString(); }
           user.productEnds[id] = new Date(Math.max(f.now().getTime(), Date.parse(user.productEnds[id] ?? '') || 0) + (days ?? 0) * 86_400_000).toISOString();
         }
       },
@@ -52,7 +55,7 @@ function pricingFixture(options: { launched?: boolean; env?: Record<string, stri
         user.productEnds[id] = end;
         if (Date.parse(end) <= f.now().getTime()) user.products.splice(user.products.indexOf(id), 1);
       },
-      familyChildren: async (parentId) => (await f.stores.get(learnerStore).familyLinks({ parentId })).flatMap((link) => link.childId ?? []),
+      ...familyPlusLinks({ familyLinks: (filter) => f.stores.get(learnerStore).familyLinks(filter) }, f.memory.repository),
       sittingUsed: async (ref, userId) => (await memoryFor(f.memory.repository, f.now).repo.usedEntitlements(userId)).includes(ref),
     },
   });
@@ -683,4 +686,213 @@ Deno.test('refunds: the Postgres store asks the database, and reads no personal 
   equal([await store.refundPreview('p1'), await store.refund('p1', 'Returned in Click')], [answer, answer] as never);
   equal(await store.syncDue(5), { fulfilled: 1, failed: 0, refunded: 2 });
   equal(asked, [['ai_pricing_refund_preview', { p_payment: 'p1' }], ['ai_pricing_refund', { p_payment: 'p1', p_reason: 'Returned in Click' }], ['ai_pricing_sync_due', { p_limit: 5 }]]);
+});
+
+// --- Review fixes: families with two parents, refunds right before a purchase, team seat-days, stuck grants ---
+const linkFamily = async (f: Fixture, parent: string) => {
+  const invite = await f.json('POST', 'learner/family-invite', { token: parent, body: { child_label: 'Aziz', consent: true } });
+  equal(invite.status, 200, JSON.stringify(invite.body));
+  equal((await f.json('POST', 'learner/family-accept', { token: 'tok-child', body: { code: invite.body.invite.code } })).status, 200);
+};
+
+Deno.test('refunds: a Family refund leaves a child the other parent\'s running Family', async () => {
+  {
+    const { f, twin, me } = pricingFixture({ launched: true });
+    const mine = twin.pay({ userId: U.parent, plan: 'schood-ai-family-30' });
+    await linkFamily(f, 'tok-parent');
+    f.advance(5 * DAY);
+    twin.pay({ userId: U.other, plan: 'schood-ai-family-30' });
+    await linkFamily(f, 'tok-other');
+    f.advance(MINUTE);
+    equal((await me('tok-child')).credits.plan, 1500);
+    await refund(f, mine.id);
+    equal((await me('tok-child')).credits.plan, 1500, 'at once');
+    f.advance(MINUTE + 1000);
+    const child = await me('tok-child');
+    equal([child.plan.plans, child.credits.plan], [['plus'], 1500], 'and once the plan is read again: the other parent\'s 25 days and their credits');
+  }
+});
+
+Deno.test('refunds: a Family refund does not touch a child unlinked from that parent', async () => {
+  {
+    const { f, twin, me } = pricingFixture({ launched: true });
+    twin.pay({ userId: U.parent, plan: 'schood-ai-family-30' });
+    await linkFamily(f, 'tok-parent');
+    const [link] = await f.stores.get(learnerStore).familyLinks({ parentId: U.parent, statuses: ['active'] });
+    await f.stores.get(learnerStore).endFamilyLink(link.id, 'unlinked', U.child, f.now().toISOString());
+    f.advance(200 * DAY);
+    twin.pay({ userId: U.other, plan: 'schood-ai-family-30' });
+    await linkFamily(f, 'tok-other');
+    const mine = twin.pay({ userId: U.parent, plan: 'schood-ai-family-30' });
+    f.advance(MINUTE);
+    equal((await me('tok-child')).credits.plan, 1500);
+    await refund(f, mine.id);
+    f.advance(MINUTE + 1000);
+    equal((await me('tok-child')).credits.plan, 1500, 'not this parent\'s child any more');
+    const reply = await f.call('POST', 'core/chat', { token: 'tok-child', body: { client_message_id: crypto.randomUUID(), message: 'Salom, yordam bering.' } });
+    equal(reply.status, 200, 'no insufficient_credits');
+    await f.settle();
+  }
+});
+
+Deno.test('refunds: a month bought before the refund, while nobody used AI, starts with its own credits at once', async () => {
+  {
+    const { f, twin, me } = pricingFixture({ launched: true });
+    const first = twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+    f.advance(MINUTE);
+    equal((await me('tok-buyer')).credits.plan, 1500);
+    f.advance(10 * DAY);
+    twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+    equal((await refund(f, first.id)).outcome.removed_seconds, 20 * 86_400 - 60, 'its unused days');
+    f.advance(MINUTE + 1000);
+    equal((await me('tok-buyer')).credits.plan, 1500, 'the real end is believed at once');
+  }
+});
+
+Deno.test('refunds: bought again within three minutes of a refund, a plan has its credits at once', async () => {
+  {
+    const { f, twin, me } = pricingFixture({ launched: true });
+    const first = twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+    f.advance(2 * MINUTE);
+    equal((await me('tok-buyer')).credits.plan, 1500);
+    await refund(f, first.id);
+    twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+    f.advance(MINUTE + 1000);
+    const view = await me('tok-buyer');
+    equal([view.plan.plans, view.credits.plan], [['plus'], 1500], 'a new purchase is never a remembered plan');
+  }
+});
+
+Deno.test('refunds: a plan whose grant got stuck waits, and loses its days once they come', async () => {
+  const { f, twin, me } = pricingFixture({ launched: true });
+  const stuck = twin.pay({ userId: U.other, plan: 'schood-ai-plus-30', granted: false });
+  twin.claim(stuck);
+  f.advance(10 * MINUTE);
+  const answer = await refund(f, stuck.id);
+  equal([answer.state, answer.outcome], ['waiting', { delivered: false }], 'claimed, nothing written: not done');
+  equal((await twin.syncDue(10)).refunded, 0, 'nothing to take yet');
+  twin.grant(stuck);
+  equal([(await twin.syncDue(10)).refunded, (await twin.syncDue(10)).refunded], [1, 0], 'the sync takes the days when they come, once');
+  f.advance(MINUTE);
+  equal((await me('tok-other')).plan.plans, [], 'none of the 30 days stays');
+});
+
+Deno.test('refunds: a refund while a later month runs, then bought again at once: credits at once', async () => {
+  const { f, twin, users, me } = pricingFixture({ launched: true });
+  const first = twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+  f.advance(MINUTE);
+  equal((await me('tok-buyer')).credits.plan, 1500);
+  f.advance(9 * DAY - MINUTE);
+  twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+  f.advance(DAY);
+  equal((await refund(f, first.id)).outcome.removed_seconds, 20 * 86_400, 'the running month\'s rest; the second month stays');
+  twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
+  equal(users['tok-buyer'].productStarts[PLAN_PRODUCT_IDS.plus!], new Date(f.now().getTime() - 10 * DAY).toISOString(), 'still active: the grant keeps the start');
+  f.advance(52_000);
+  const view = await me('tok-buyer');
+  equal([view.plan.plans, view.credits.plan], [['plus'], 1500], 'bought again since the refund: the new end is believed at once');
+});
+
+Deno.test('refunds: a stuck grant next to a later purchase waits, and takes none of the other payments\' days', async () => {
+  const { f, twin, users } = pricingFixture({ launched: true });
+  const left = () => Math.round((Date.parse(users['tok-other'].productEnds[PLAN_PRODUCT_IDS.plus!]!) - f.now().getTime()) / DAY);
+  twin.pay({ userId: U.other, plan: 'schood-ai-plus-30' });
+  f.advance(20 * DAY);
+  const stuck = twin.pay({ userId: U.other, plan: 'schood-ai-plus-30', granted: false });
+  twin.claim(stuck);
+  f.advance(2 * MINUTE);
+  twin.pay({ userId: U.other, plan: 'schood-ai-plus-30' });
+  f.advance(8 * MINUTE);
+  equal(left(), 40);
+  const answer = await refund(f, stuck.id);
+  equal([answer.state, answer.outcome, left()], ['waiting', { delivered: false }, 40], 'another purchase wrote the entitlement since the claim: still not this payment\'s grant');
+  equal((await twin.syncDue(10)).refunded, 0, 'nothing to take yet');
+  twin.grant(stuck);
+  equal(left(), 70);
+  equal([(await twin.syncDue(10)).refunded, left()], [1, 40], 'its own 30 days go once they are there, and the 40 the others paid for stay');
+});
+
+Deno.test('refunds: a claim that wrote nothing is not on the entitlement: an earlier payment loses its own days', async () => {
+  const { f, twin, users } = pricingFixture({ launched: true });
+  const first = twin.pay({ userId: U.other, plan: 'schood-ai-plus-30' });
+  f.advance(20 * DAY);
+  twin.claim(twin.pay({ userId: U.other, plan: 'schood-ai-plus-30', granted: false }));
+  f.advance(10 * MINUTE);
+  const answer = await refund(f, first.id);
+  equal([answer.outcome.removed_seconds, answer.outcome.ended], [10 * 86_400 - 600, true], 'its 10 unused days');
+  equal(users['tok-other'].products, [], 'nothing pays for Plus now');
+});
+
+/** One team history through the memory twin: each order set up on its day, then the refunds at `now`. */
+async function teamHistory(history: { orders: { ago: number; seats: number; mode: string }[]; refunds: number[] }, byHand?: { days: number; afterOrder?: number }) {
+  const end = Date.parse('2027-03-01T00:00:00Z'), manager = U.manager;
+  let t = end - history.orders[0].ago * DAY;
+  const teams = new Map<string, Team>();
+  const twin = createMemoryPricingStore({
+    now: () => new Date(t),
+    world: {
+      coach: {
+        async createTeam(input) {
+          const team: Team = { id: crypto.randomUUID(), name: input.name, managerId: input.managerId, packs: input.packs, seats: input.seats, status: 'active', paidFrom: new Date(t).toISOString(), validUntil: input.validUntil, source: input.source, createdAt: new Date(t).toISOString() };
+          teams.set(team.id, team);
+          return { id: team.id, validUntil: team.validUntil };
+        },
+        async addTeamMember() {},
+        async teamsOf(userId) { return [...teams.values()].filter((team) => team.managerId === userId).map((team) => ({ team })); },
+        async teamMembers() { return [{ userId: manager, status: 'active' }]; },
+      },
+    },
+  });
+  const paid: string[] = [];
+  let teamId: string | null = null, seats = 0, until = 0;
+  for (const order of history.orders) {
+    t = end - order.ago * DAY;
+    const payment = twin.pay({ userId: manager, plan: `schood-coach-team-${order.seats}-30` });
+    await twin.sync(manager);
+    const reply = await twin.teamSetup({ paymentId: payment.id, userId: manager, name: 'Team', packs: ['sales'], teamId, mode: order.mode === 'new' ? 'extend' : order.mode as 'extend' | 'add_seats', now: new Date(t), allowPaused: true });
+    if (!reply.ok) throw new Error(JSON.stringify(reply));
+    teamId = String(reply.outcome.team_id);
+    [seats, until] = [Number(reply.outcome.team_seats), Date.parse(String(reply.outcome.valid_until))];
+    paid.push(payment.id);
+    // Support changes the team by hand right after this order.
+    if (byHand?.afterOrder === paid.length - 1) { until += byHand.days * DAY; twin.patchTeam(teamId, { validUntil: new Date(until).toISOString() }); }
+  }
+  t = end;
+  if (byHand && byHand.afterOrder === undefined && teamId) { until += byHand.days * DAY; twin.patchTeam(teamId, { validUntil: new Date(until).toISOString() }); }
+  const pool = () => Math.max(0, until - t) / 1000 * seats;
+  const steps = [];
+  for (const index of history.refunds) {
+    const before = pool(), seatsBefore = seats;
+    const reply = await twin.refund(paid[index], 'Returned in Click');
+    if (!reply.ok) throw new Error(JSON.stringify(reply));
+    if (typeof reply.outcome.seats === 'number') [seats, until] = [reply.outcome.seats, Date.parse(String(reply.outcome.ends_at))];
+    steps.push({ before, after: pool(), ended: reply.outcome.ended === true, seats: seatsBefore });
+  }
+  return { steps, left: pool(), seats, days: Math.round((until - t) / DAY * 100) / 100 };
+}
+
+Deno.test('refunds: a Coach Team order takes back exactly what is left of it, first added first used', async () => {
+  const five = await teamHistory(FIVE_ORDERS);
+  equal(fifoLeft(FIVE_ORDERS).map((left) => Math.round(seatDays(left) * 100) / 100).slice(1, 3), [0, 0], 'the second and third orders are used up');
+  // Random histories of 2 to 5 orders, refunded in any order: each refund takes exactly that order's rest.
+  const failed: string[] = [];
+  for (const [n, history] of histories(400).entries()) {
+    const problems = check(history, (await teamHistory(history)).steps);
+    if (problems.length) failed.push(`history ${n}: ${problems.join('; ')}`);
+  }
+  equal({ five: [check(FIVE_ORDERS, five.steps), seatDays(five.left)], failed }, { five: [[], 0], failed: [] },
+    `nothing is left once the first, fourth and fifth of five orders are refunded; ${failed.length} of 400 histories went wrong`);
+  // 10 seats added to 5 on day 0, refunded on day 10: the 15 seats used the first order up, so nothing is left.
+  const added = { orders: [{ ago: 10, seats: 5, mode: 'new' }, { ago: 9.9999, seats: 10, mode: 'add_seats' }], refunds: [1] };
+  equal((await teamHistory(added)).steps[0].ended, true);
+  // The same team with a day support added by hand: then also no more than it has over the team without the order.
+  const hand = await teamHistory(added, { days: 1 });
+  equal([hand.steps[0].ended, hand.seats, hand.days], [false, 5, 20], 'changed by hand: the team without the order stays');
+  // Shortened by hand between two orders, the second one's record hiding it: refunding the order before the change
+  // still takes no more than the team has over the team without it (50 seat-days, not the 150 FIFO would say).
+  const masked = { orders: [{ ago: 3 / 24, seats: 5, mode: 'new' }, { ago: 2 / 24, seats: 5, mode: 'extend' }, { ago: 1 / 24, seats: 5, mode: 'extend' }], refunds: [1] };
+  const shortened = await teamHistory(masked, { days: -20, afterOrder: 1 });
+  equal([shortened.seats, shortened.days, Math.round(seatDays(shortened.steps[0].before - shortened.steps[0].after) * 100) / 100], [5, 59.88, 50], 'the hand change is remembered');
+  // And with the change after the last order (nothing hides it), the same.
+  equal((await teamHistory({ ...masked, orders: masked.orders.slice(0, 2) }, { days: -20, afterOrder: 1 })).days, 29.88, 'shown by the team itself');
 });

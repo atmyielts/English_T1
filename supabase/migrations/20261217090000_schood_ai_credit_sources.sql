@@ -22,9 +22,14 @@
 --    its balance is neither shown nor spendable meanwhile. Charges use the sources whose cycle
 --    ends first, then packs. A refund goes back to the source and cycle it came from; when that
 --    cycle is over, the returned credits have expired with it.
---    A refunded payment (20261030500000, ai_pricing_refund) ends or shortens a source. The function
---    remembers plans for about a minute, so for three minutes an end later than the one the refund
---    left is not believed: it neither starts a cycle nor adds credits.
+--    A refunded payment (20261030500000, ai_pricing_refund) ends or shortens a source and records the
+--    end it left. The function remembers plans for about a minute, so for three minutes an end later
+--    than that one is not believed (it neither starts a cycle nor adds credits), unless the plan was
+--    bought again after the refund: the entitlement started at or after it, or the workspace's owner
+--    has a payment for the source's product whose grant completed since, a redeemed Plus gift for
+--    plan:plus, or for family:plus a linked parent's Plus Family (ai_credit_source_bought). The
+--    entitlement's start alone cannot say so: a grant keeps the start of an entitlement that is still
+--    active (20261010162000), as it is when the refund left a later month or a gift in force.
 -- 2. The account's old plan balance (ai_credit_accounts.plan_balance, closed test accounts only)
 --    is expired in the ledger the first time the account is read by sources, and every source held
 --    then starts its own cycle. Packs stay on the account and are not touched.
@@ -120,6 +125,40 @@ language sql immutable set search_path = pg_catalog, public as $$
     then least(p_monthly, ceil(p_monthly * extract(epoch from p_ends_at - p_cycle_start) / 2592000))::integer else p_monthly end
 $$;
 
+-- Whether the plan behind a source was bought again since a refund (p_since): a payment of its owner
+-- for the source's product whose grant completed since then, a Plus gift they redeemed since, or for
+-- family:plus a Plus Family of a parent linked to them now (in the parent's own workspace, as
+-- ai_pricing_family_cover counts it). A Coach Team's source is not covered: its prorated amount follows
+-- the end it is told, so a remembered end could pay for seat-days the refund took, and it waits the
+-- three minutes. Reads the pricing and learner areas where they are installed (20261030500000,
+-- 20261030200000); without them nothing was refunded either.
+create or replace function public.ai_credit_source_bought(p_workspace uuid, p_source text, p_since timestamptz)
+returns boolean
+language plpgsql stable security definer set search_path = public, pg_temp as $$
+declare
+  owner uuid;
+begin
+  if p_since is null or to_regprocedure('public.ai_pricing_source_key(uuid)') is null then return false; end if;
+  select w.owner_id into owner from public.ai_workspaces w where w.id = p_workspace;
+  if owner is null then return false; end if;
+  if exists (select 1 from public.payments p where p.user_id = owner and p.grant_completed_at >= p_since
+      and p.plan_id = any(public.ai_pricing_plan_ids()) and public.ai_pricing_source_key(p.product_id) = p_source) then
+    return true;
+  end if;
+  if p_source = 'plan:plus' and exists (select 1 from public.ai_pricing_gifts g
+      where g.redeemed_by = owner and g.status = 'redeemed' and g.grant_days is not null and g.redeemed_at >= p_since) then
+    return true;
+  end if;
+  if p_source = 'family:plus' and to_regclass('public.ai_learner_family_links') is not null then
+    return exists (select 1 from public.ai_learner_family_links l
+      join public.ai_workspaces w on w.id = l.workspace_id and w.kind = 'personal' and w.owner_id = l.parent_id
+      join public.payments p on p.user_id = l.parent_id and p.product_id = md5('schood-product:schood-ai-family')::uuid
+        and p.grant_completed_at >= p_since and p.plan_id = any(public.ai_pricing_plan_ids())
+      where l.child_id = owner and l.status = 'active');
+  end if;
+  return false;
+end $$;
+
 -- Locks the workspace's account and rolls every source in force forward. Internal: called by
 -- the balance and charge functions below only.
 create or replace function public.ai_credit_sources_sync(p_workspace uuid, p_sources jsonb, p_now timestamptz)
@@ -150,8 +189,12 @@ begin
     select * into s from public.ai_credit_sources c where c.workspace_id = p_workspace and c.source_key = src.source_key for update;
     held := found;
     granted_row := null;
-    -- Read before its refund.
-    continue when held and s.refunded_at > p_now - interval '3 minutes' and coalesce(src.ends_at > s.paid_through + interval '1 second', src.ends_at is null);
+    -- Read before its refund, unless the plan was bought again since: an entitlement that started
+    -- after it, or a purchase (ai_credit_source_bought).
+    if held and s.refunded_at > p_now - interval '3 minutes' and not coalesce(src.starts_at >= s.refunded_at, false)
+      and coalesce(src.ends_at > s.paid_through + interval '1 second', src.ends_at is null) then
+      continue when not public.ai_credit_source_bought(p_workspace, src.source_key, s.refunded_at);
+    end if;
     -- d) Paid for again after running out.
     restarted := held and src.prorate and coalesce(src.starts_at >= s.paid_through, false);
     if held and not restarted and p_now < s.cycle_end then
@@ -352,6 +395,7 @@ end $$;
 revoke all on function public.ai_credit_source_input(jsonb) from public, anon, authenticated;
 revoke all on function public.ai_credit_source_amount(integer, boolean, timestamptz, timestamptz) from public, anon, authenticated;
 revoke all on function public.ai_credit_sources_sync(uuid, jsonb, timestamptz) from public, anon, authenticated, service_role;
+revoke all on function public.ai_credit_source_bought(uuid, text, timestamptz) from public, anon, authenticated, service_role;
 revoke all on function public.ai_credit_sources_view(public.ai_credit_accounts, jsonb, timestamptz) from public, anon, authenticated;
 revoke all on function public.ai_credit_source_balance(uuid, jsonb, timestamptz) from public, anon, authenticated;
 revoke all on function public.ai_credit_source_charge(uuid, uuid, integer, text, text, jsonb, timestamptz) from public, anon, authenticated;
