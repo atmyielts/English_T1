@@ -52,7 +52,8 @@ export const ShareResultCard = ({ result, locale, art, onShare, destination, cla
   const [open, setOpen] = useState(false);
   const [format, setFormat] = useState<ShareCardFormat>('story');
   const [status, setStatus] = useState<Status>('idle');
-  const [image, setImage] = useState<{ blob: Blob; url: string } | null>(null);
+  // The image remembers the size it was drawn at, so a switch never shows or saves the previous size.
+  const [image, setImage] = useState<{ blob: Blob; url: string; format: ShareCardFormat; key: string } | null>(null);
   const [canShareFiles, setCanShareFiles] = useState(false);
   const key = safe ? JSON.stringify(safe) : '';
 
@@ -66,7 +67,7 @@ export const ShareResultCard = ({ result, locale, art, onShare, destination, cla
         const url = URL.createObjectURL(blob);
         setImage((previous) => {
           if (previous) URL.revokeObjectURL(previous.url);
-          return { blob, url };
+          return { blob, url, format, key: `${key}:${locale}` };
         });
         try {
           const file = new File([blob], 'schood.png', { type: 'image/png' });
@@ -87,8 +88,9 @@ export const ShareResultCard = ({ result, locale, art, onShare, destination, cla
 
   const link = buildShareLink(safe, destination);
   const message = buildShareMessage(safe, locale);
+  const current = image && image.format === format && image.key === `${key}:${locale}` && status !== 'making' ? image : null;
   const filename = `schood-${safe.kind.replace('_', '-')}-${format}.png`;
-  const busy = !image || status === 'making';
+  const busy = !current;
 
   const show = () => {
     setOpen(true);
@@ -100,23 +102,23 @@ export const ShareResultCard = ({ result, locale, art, onShare, destination, cla
   };
 
   const shareImage = async () => {
-    if (!image) return;
+    if (!current) return;
     try {
-      const file = new File([image.blob], filename, { type: 'image/png' });
+      const file = new File([current.blob], filename, { type: 'image/png' });
       await navigator.share({ files: [file], text: `${message} ${link}` });
       setStatus('shared');
       onShare?.('native', format);
     } catch (error) {
       if (error instanceof DOMException && error.name === 'AbortError') return;
       // Not allowed here (some in-app browsers): fall back to a download.
-      download(image.blob, filename);
+      download(current.blob, filename);
       setStatus('downloaded');
       onShare?.('download', format);
     }
   };
   const saveImage = () => {
-    if (!image) return;
-    download(image.blob, filename);
+    if (!current) return;
+    download(current.blob, filename);
     setStatus('downloaded');
     onShare?.('download', format);
   };
@@ -163,8 +165,8 @@ export const ShareResultCard = ({ result, locale, art, onShare, destination, cla
           ))}
         </div>
         <div className={`sr-preview is-${format}`}>
-          {image && status !== 'making'
-            ? <img src={image.url} alt={text.preview} data-testid="result-share-image" data-format={format} />
+          {current
+            ? <img src={current.url} alt={text.preview} data-testid="result-share-image" data-format={current.format} />
             : <span className="sr-skeleton" aria-hidden="true" />}
         </div>
         <div className="sr-actions">
