@@ -164,6 +164,25 @@ export function WorkloadScreen(
     setSelected([]);
     setWatching([]);
   }
+  // Reload sessions and staff, clearing what the reload replaces in this same
+  // update. The load effects clear it too, but their updates render a task
+  // later, so without this a frame showed ready controls beside the previous
+  // page and the cancelled review's selection; a choice made in that frame was
+  // then partly erased and the next reviewed change silently covered fewer
+  // sessions than were picked. A retained review (its saved request key) is
+  // kept only when asked, as the plain refresh does.
+  function reload({ keepReview = false } = {}) {
+    if (!keepReview) setReview(null);
+    setSelected([]);
+    setWatching([]);
+    setPage(null);
+    setLoading(true);
+    if (manager) {
+      setUser("");
+      setStaffLoading(true);
+    }
+    setRefresh((value) => value + 1);
+  }
   function prepare(event: FormEvent) {
     event.preventDefault();
     const person = staff.rows.find((row) => row.user_id === user),
@@ -202,12 +221,9 @@ export function WorkloadScreen(
         review.key,
         actor,
       );
-      setReview(null);
-      setSelected([]);
-      setWatching([]);
       setReason("");
       setNotice(t("workload.saved"));
-      setRefresh((value) => value + 1);
+      reload();
     } catch (cause) {
       setError(problem(cause, "workload.saveFailed"));
     } finally {
@@ -283,9 +299,7 @@ export function WorkloadScreen(
             type="button"
             className="quiet"
             disabled={saving || !!review && !!page}
-            onClick={() => {
-              setRefresh((value) => value + 1);
-            }}
+            onClick={() => reload({ keepReview: true })}
           >
             {t("workload.refresh")}
           </button>
@@ -552,10 +566,7 @@ export function WorkloadScreen(
                 <button
                   className="quiet"
                   disabled={saving}
-                  onClick={() => {
-                    setReview(null);
-                    setRefresh((value) => value + 1);
-                  }}
+                  onClick={() => reload()}
                 >
                   {t("workload.cancel")}
                 </button>
