@@ -496,7 +496,7 @@ const loadTelegramToday = async (
 ): Promise<TodayPlan | null> => {
   if (!(await loadDailyReturnSwitches(sb)).appToday) return null;
   const now = new Date();
-  let timer: number | undefined;
+  let timer: ReturnType<typeof setTimeout> | undefined;
   try {
     const snapshot = await Promise.race([
       Promise.resolve(sb.rpc("learner_today_snapshot", { p_user: userId, p_day: learnerDate(now) })),
