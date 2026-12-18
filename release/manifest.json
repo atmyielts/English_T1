@@ -1,58 +1,42 @@
 {
   "schemaVersion": 1,
-  "releaseId": "learner-today",
+  "releaseId": "learner-goals",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
     "platform"
   ],
   "migrations": [
-    "20261218090000_learner_today.sql"
+    "20261219100000_learner_goals.sql"
   ],
   "edgeFunctions": [
-    "student-center",
-    "sat-practice",
-    "platform-settings"
+    "student-center"
   ],
   "sharedEdgeConsumers": [
-    "student-center",
-    "sat-practice"
+    "student-center"
   ],
   "workers": [],
-  "requiredSecrets": [
-    "AI_ADDON_PRODUCT_ID",
-    "OPENROUTER_API_KEY",
-    "OPENROUTER_BASE_URL",
-    "OPENROUTER_MODEL",
-    "SAT_TUTOR_SERVICE_DAILY_LIMIT"
-  ],
+  "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261218090000_learner_today.sql",
-    "secret:OPENROUTER_API_KEY",
-    "secret:OPENROUTER_MODEL",
-    "secret:OPENROUTER_BASE_URL",
-    "secret:SAT_TUTOR_SERVICE_DAILY_LIMIT",
-    "secret:AI_ADDON_PRODUCT_ID",
-    "function:platform-settings",
-    "function:sat-practice",
-    "function:student-center",
-    "verify:learner-today"
+    "migration:20261219100000_learner_goals.sql",
+    "function:student-center"
   ],
   "manualFollowUps": [
+    "Needs the learner-today release (20261218090000_learner_today.sql) applied first; this migration rewrites learner_today_snapshot.",
     "Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed.",
-    "After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261218090000_learner_today.sql. It adds one switch column, off, and one read-only function.",
-    "sat-practice already uses these five secrets for its tutor; nothing new is needed. Run supabase secrets list and confirm each is present before deploying it. Only if one is missing, set it: supabase secrets set OPENROUTER_API_KEY=<existing value>, supabase secrets set OPENROUTER_MODEL=<existing value>, supabase secrets set OPENROUTER_BASE_URL=<existing value>, supabase secrets set SAT_TUTOR_SERVICE_DAILY_LIMIT=<existing value>, supabase secrets set AI_ADDON_PRODUCT_ID=<existing value>.",
-    "Then run supabase functions deploy platform-settings, supabase functions deploy sat-practice and supabase functions deploy student-center.",
-    "Turn on Today in Admin settings only after the checks below pass with a staff account."
+    "After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261219100000_learner_goals.sql. It adds two empty tables (learner_core_settings, learner_tracks), save_learner_goals, and a new learner_today_snapshot; everything stays behind learner_today_enabled.",
+    "Then supabase functions deploy student-center --project-ref bbjawctnqrufvnesdsel. Without the migration, saving goals answers today_disabled and the page hides the editor's results; nothing else changes."
   ],
   "verification": [
-    "With Today off: /student-center and /today show the earlier list, finished English tasks are gone from it and each English task opens its own page.",
-    "With Today on: /today shows one list with homework, review and each service's plan for the Tashkent day; one service failing names that service and the rest still show; the student-center call stays under its usual time.",
-    "SAT: a plan generated just after midnight Tashkent time is dated that day, and the streak is unchanged."
+    "With Today off: /today shows the earlier list and no goals editor; POST student-center?action=save-goals answers 403 today_disabled.",
+    "With Today on: Set goals saves, the plan reloads with the chosen services, minutes and exam countdowns; each service's own goal (English CEFR, IELTS band, SAT score and date, Maths points and date) shows the same values.",
+    "A rest day shows only review and urgent homework; an exam date that passed in the last 30 days shows 'How did your exam go?'.",
+    "Streak, mock forecast and mistake book appear only when there is data; Student Center progress shows SAT 1400 as 88%, not 1400%."
   ],
-  "rollback": {
-    "frontend": "Roll the platform Pages project back to the previous deployment. While the switch is off nothing visible changes.",
-    "backend": "Turn Today off in Admin settings (the page falls back at once). Restore the previous student-center and sat-practice versions if required. The column and function can stay."
-  }
+  "rollback": [
+    "Turn learner_today_enabled off in Admin settings: the snapshot returns null and saving is refused.",
+    "Redeploy the previous student-center. The two new tables can stay; they are empty until learners save goals.",
+    "To restore the previous snapshot function, re-run the learner_today_snapshot definition from 20261218090000_learner_today.sql."
+  ]
 }

@@ -1,6 +1,6 @@
 import { assert, assertEquals } from "https://deno.land/std@0.224.0/assert/mod.ts";
 import { learnerDate } from "./learner-day.ts";
-import { englishNextActions, examWeight, planLearnerToday } from "./learner-today.ts";
+import { englishNextActions, examWeight, planLearnerToday, streakFrom } from "./learner-today.ts";
 
 const now = new Date("2026-12-18T10:00:00Z"); // 15:00 in Tashkent
 const hours = (count: number) => new Date(now.getTime() + count * 3_600_000).toISOString();
@@ -71,7 +71,7 @@ Deno.test("a short day covers few services: the nearest exam, then the longest u
   const today = plan(tracks);
   assertEquals([...new Set(today.cards.map((card) => card.track))], ["sat", "ielts"]);
   assertEquals(today.cards[0].reason, "exam_soon");
-  assertEquals(today.exams, [{ track: "sat", date: "2026-12-23", days: 5 }]);
+  assertEquals(today.exams, [{ track: "sat", date: "2026-12-23", days: 5, target: null }]);
 });
 
 Deno.test("exam dates only ever raise a service's share, and past dates are ignored", () => {
@@ -123,4 +123,95 @@ Deno.test("the older list drops finished tasks and other days, and links to the 
   ], now);
   assertEquals(actions.map((action) => [action.title, action.href]), [["City life", "https://english.schood.online/reading/city"]]);
   assertEquals(englishNextActions([{ id: "old", plan_date: "2026-12-10", status: "active", tasks }], now), []);
+});
+
+const withGoals = (tracks: object, goals: object | null, extra = {}) =>
+  planLearnerToday({ snapshot: { tracks, due: {}, unavailable: [], goals, ...extra }, homework: [], now });
+const ielts = { active: true, has_plan: false, tasks: [], target: 6.5, suggested_date: "2027-01-20", daily_minutes: 40 };
+
+Deno.test("before goals are saved, each service's own goal is offered as a suggestion", () => {
+  const { goals } = withGoals({ ielts, sat: sat({ exam_date: "2027-03-13", target: 1450 }) }, { settings: null, tracks: [] });
+  assertEquals(goals, {
+    configured: false,
+    daily_minutes: 40,
+    rest_days: [],
+    tracks: [
+      { track: "ielts", target: "6.5", exam_date: "2027-01-20", status: "active" },
+      { track: "sat", target: "1450", exam_date: "2027-03-13", status: "active" },
+    ],
+  });
+});
+
+Deno.test("saved goals decide the services, exam dates and minutes", () => {
+  const goals = {
+    settings: { daily_minutes: 60, rest_days: [] },
+    tracks: [{ track: "ielts", target: "7.0", exam_date: "2026-12-28", status: "active" }, { track: "sat", target: "1400", exam_date: null, status: "paused" }],
+  };
+  const today = withGoals({ ielts, sat: sat({ exam_date: "2026-12-20" }) }, goals);
+  assertEquals(today.minutes, 60);
+  assertEquals([...new Set(today.cards.map((card) => card.track))], ["ielts"]);
+  assertEquals(today.exams, [{ track: "ielts", date: "2026-12-28", days: 10, target: "7.0" }]);
+  assertEquals(today.goals!.configured, true);
+});
+
+Deno.test("a rest day keeps review and urgent homework, and drops practice", () => {
+  // 18 Dec 2026 is a Friday (5).
+  const goals = { settings: { daily_minutes: 30, rest_days: [5] }, tracks: [{ track: "english", target: "B2", exam_date: null, status: "active" }] };
+  const today = planLearnerToday({
+    snapshot: { tracks: { english: english() }, due: { english: 3 }, goals },
+    homework: [homework("1", hours(5))],
+    now,
+  });
+  assertEquals(today.rest_day, true);
+  assertEquals(today.cards.map((card) => card.kind), ["homework", "review"]);
+});
+
+Deno.test("an exam that just passed asks how it went, instead of more practice", () => {
+  const goals = { settings: { daily_minutes: 30, rest_days: [] }, tracks: [
+    { track: "sat", target: "1400", exam_date: "2026-12-12", status: "active" },
+    { track: "ielts", target: "7.0", exam_date: "2026-10-01", status: "active" },
+  ] };
+  const today = withGoals({ sat: sat(), ielts }, goals);
+  assertEquals(today.cards[0], { id: "sat:result", track: "sat", kind: "result", title: null, label: "result", reason: "exam_passed", minutes: 2, href: "#goals", done: false });
+  assert(!today.cards.some((card) => card.track === "sat" && card.kind !== "result"));
+  // Long past: no question, and the plan carries on.
+  assert(today.cards.some((card) => card.track === "ielts" && card.kind === "start"));
+  assertEquals(today.exams, []);
+});
+
+Deno.test("the streak counts days in a row, ending today or yesterday", () => {
+  assertEquals(streakFrom(["2026-12-18", "2026-12-17", "2026-12-16", "2026-12-14"], "2026-12-18"), { days: 3, today: true });
+  assertEquals(streakFrom(["2026-12-17", "2026-12-16"], "2026-12-18"), { days: 2, today: false });
+  assertEquals(streakFrom(["2026-12-15"], "2026-12-18"), { days: 0, today: false });
+  assertEquals(plan({}).streak, null);
+  assertEquals(withGoals({}, null, { active_days: ["2026-12-18", "x"] }).streak, { days: 1, today: true });
+});
+
+Deno.test("the forecast uses full mocks only, on each exam's own scale", () => {
+  const mocks = [
+    { slug: "ielts-simulator", overall_band: 5.5, overall_score: null },
+    { slug: "ielts-simulator", overall_band: 6.0, overall_score: null },
+    { slug: "ielts-practice", overall_band: 8.5 },
+    { slug: "sat-simulator", overall_score: 1210 },
+    { slug: "sat-simulator", overall_score: 99999 },
+  ];
+  const goals = { settings: { daily_minutes: 30, rest_days: [] }, tracks: [{ track: "ielts", target: "7.0", exam_date: null, status: "active" }] };
+  const [first, second] = withGoals({ ielts }, goals, { mocks }).forecasts;
+  assertEquals([first.track, first.current, first.next, first.mocks, first.target], ["ielts", 6, 6.5, 2, "7.0"]);
+  assertEquals([second.track, second.current, second.mocks, second.target], ["sat", 1210, 1, null]);
+  assertEquals(plan({}).forecasts, []);
+});
+
+Deno.test("the mistake book links each mistake to its service and drops anything it can't name", () => {
+  const mistakes = [
+    { track: "sat", label: "Linear equations", detail: "Sign error", at: "2026-12-17T10:00:00Z" },
+    { track: "english", label: "Past simple", detail: null, at: "2026-12-16T10:00:00Z" },
+    { track: "maths", label: "x", at: "" },
+    { track: "ielts", label: "", at: "" },
+  ];
+  const book = withGoals({}, null, { mistakes }).mistakes;
+  assertEquals(book.map((item) => [item.track, item.label, item.detail, item.href]), [
+    ["sat", "Linear equations", "Sign error", "https://practice.sat.schood.online/reviews"],
+    ["english", "Past simple", null, "https://english.schood.online/review"],
+  ]);
 });

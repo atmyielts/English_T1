@@ -8,8 +8,11 @@ import { PGlite } from '@electric-sql/pglite';
 const TABLES = ['platform_settings', 'languages', 'learner_language_goals', 'learner_language_daily_plans',
   'user_vocabulary_notebook_entries', 'learner_review_items', 'ielts_practice_user_goals', 'ielts_practice_plan_items',
   'ielts_practice_blueprints', 'ielts_practice_exercises', 'ielts_practice_item_reviews', 'sat_practice_user_goals',
-  'sat_practice_plan_items', 'sat_practice_srs_queue', 'learner_subject_goals', 'learner_subject_daily_plans', 'learner_subject_answers'];
+  'sat_practice_plan_items', 'sat_practice_srs_queue', 'learner_subject_goals', 'learner_subject_daily_plans', 'learner_subject_answers',
+  'products', 'exam_outcomes', 'sat_practice_daily_activity', 'sat_practice_mistake_notebook'];
 const MIGRATION = '20261218090000_learner_today.sql';
+// With --with-goals, the same checks run against the snapshot as the goals release rewrites it.
+const GOALS = process.argv.includes('--with-goals') ? '20261219100000_learner_goals.sql' : null;
 const dir = 'supabase/migrations';
 const names = TABLES.join('|');
 const statement = new RegExp(
@@ -36,7 +39,10 @@ const check = async (name, run) => { await run(); console.log(`PASS: ${name}`); 
 
 try {
   await db.exec(`create role anon; create role authenticated; create role service_role bypassrls;
-    alter default privileges in schema public grant all on functions to anon, authenticated, service_role;`);
+    alter default privileges in schema public grant all on functions to anon, authenticated, service_role;
+    create table public.users(id uuid primary key);
+    create function public.account_personal_erasure_tables() returns text[] language sql immutable as $$ select '{}'::text[] $$;
+    create function public.guard_closed_personal_record() returns trigger language plpgsql as $$ begin return new; end $$;`);
   const built = new Set();
   for (const file of readdirSync(dir).filter((name) => name.endsWith('.sql') && name < MIGRATION).sort()) {
     const sql = readFileSync(`${dir}/${file}`, 'utf8').replace(/--[^\n]*/g, '');
@@ -54,6 +60,7 @@ try {
   await db.exec(`insert into languages(id, code, name) values ('${en}', 'en', 'English') on conflict do nothing; insert into platform_settings(id) values (1) on conflict do nothing;`);
   await db.exec(migration);
   await db.exec(migration); // safe to run twice
+  if (GOALS) await db.exec(readFileSync(`${dir}/${GOALS}`, 'utf8'));
 
   await check('starts off and returns null', async () => assert.equal(await snapshot(), null));
   await db.exec('update platform_settings set learner_today_enabled = true where id = 1');

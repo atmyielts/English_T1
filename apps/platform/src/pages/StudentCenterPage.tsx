@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import { LanguageSwitcher } from '../components/layout/LanguageSwitcher';
 import { useI18n } from '../i18n';
-import { studentCenterDashboard, type StudentCenterDashboard } from '../lib/platformClient';
+import { saveLearnerGoals, studentCenterDashboard, type SaveGoalsBody, type StudentCenterDashboard } from '../lib/platformClient';
 import { supabase } from '../lib/supabase';
 import { TodayPanel } from './TodayPanel';
 import './StudentCenterPage.css';
@@ -114,6 +114,13 @@ export const StudentCenterPage: React.FC = () => {
     void load();
   }, [load]);
 
+  const saveGoals = useCallback(async (body: SaveGoalsBody) => {
+    const { data } = await supabase.auth.getSession();
+    if (!data.session) throw new Error('signed_out');
+    await saveLearnerGoals(data.session.access_token, body);
+    await load(true);
+  }, [load]);
+
   const upcoming = useMemo(() => (dashboard?.calendar ?? [])
     .filter((item) => Date.parse(item.ends_at) >= Date.now() - 30 * 60_000)
     .sort((left, right) => Date.parse(left.starts_at) - Date.parse(right.starts_at))
@@ -200,7 +207,7 @@ export const StudentCenterPage: React.FC = () => {
             </section>
           ) : null}
 
-          {dashboard?.today ? <TodayPanel plan={dashboard.today} /> : (
+          {dashboard?.today ? <TodayPanel plan={dashboard.today} onSaveGoals={saveGoals} /> : (
           <section className="student-center__today" id="today" aria-labelledby="today-title">
             <div className="student-center__section-heading">
               <div><span>{t('studentCenter.today.eyebrow')}</span><h2 id="today-title">{t('studentCenter.today.title')}</h2></div>
