@@ -62,16 +62,25 @@ begin
   perform kleon_count_questions(other_org, jsonb_build_array(jsonb_build_object('id', question, 'ratio', 1)));
   assert (select asked = 1 and earned = 0.5 from kleon_questions where id = question), 'counted once';
 
+  -- One film moves everywhere it is used, as a whole address, and only in its own company.
+  insert into kleon_lessons(org_id, title, minutes, blocks) values
+    (org, '{"en":"Film"}', 5, '[{"id":"b1","type":"video","url":"https://youtu.be/abc"},{"id":"b2","type":"file","url":"https://youtu.be/abcdef"}]'),
+    (other_org, '{"en":"Film"}', 5, '[{"id":"b1","type":"video","url":"https://youtu.be/abc"}]');
+  assert kleon_replace_media(org, 'https://youtu.be/abc', 'https://media.example.uz/a.mp4') = 1, 'one lesson uses it';
+  assert (select blocks->0->>'url' = 'https://media.example.uz/a.mp4' and blocks->1->>'url' = 'https://youtu.be/abcdef' from kleon_lessons where org_id = org and title->>'en' = 'Film'), 'a longer address is another file';
+  assert (select blocks->0->>'url' = 'https://youtu.be/abc' from kleon_lessons where org_id = other_org), 'another company keeps its own';
+
   -- Erasure: the retention job takes only who is due, and never an employee.
   update kleon_candidates set stage = 'hired', erase_after = current_date - 1 where id = person;
+  update kleon_candidates set profile = '{"fields":{"city":"Tashkent"}}' where id in (person, second);
   insert into kleon_messages(org_id, candidate_id, kind, channel, body) values (org, second, 'applied', 'sms', 'Hello Old');
   insert into kleon_events(org_id, candidate_id, kind, data) values (org, second, 'note', '{"text":"private"}');
   update kleon_scorecards set ratings = '{"care":{"score":4,"note":"Old was late"}}', summary = 'x', submitted_at = now() where interview_id = again;
   assert kleon_purge() = 1 and kleon_purge() = 0, 'one person was due';
-  assert (select name is null and phone is null and access_key <> repeat('b', 32) and erased_at is not null from kleon_candidates where id = second), 'the person is gone';
+  assert (select name is null and phone is null and profile is null and access_key <> repeat('b', 32) and erased_at is not null from kleon_candidates where id = second), 'the person is gone';
   assert not exists (select 1 from kleon_messages where candidate_id = second) and (select data = '{}' from kleon_events where candidate_id = second), 'and what was written about them';
   assert (select ratings = '{"care":{"score":4}}' and summary is null from kleon_scorecards where interview_id = again), 'scores stay, words go';
-  assert (select name = 'Aziz' from kleon_candidates where id = person), 'an employee stays';
+  assert (select name = 'Aziz' and profile is not null from kleon_candidates where id = person), 'an employee stays';
 
   -- Nothing is reachable with a public key.
   select count(*) into n from pg_tables where schemaname = 'public' and tablename like 'kleon\_%';
@@ -81,6 +90,7 @@ begin
     assert not has_table_privilege('anon', 'public.' || t, 'select') and not has_table_privilege('authenticated', 'public.' || t, 'select'), t || ' is private';
   end loop;
   assert not has_function_privilege('anon', 'public.kleon_erase_candidate(uuid,uuid)', 'execute'), 'erasing is for the server';
+  assert not has_function_privilege('authenticated', 'public.kleon_replace_media(uuid,text,text)', 'execute'), 'and so is moving files';
 
   -- A company that leaves takes everything with it.
   delete from company_orgs where id = org;

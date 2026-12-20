@@ -4,6 +4,7 @@ import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { int, isCalendarDate, obj, oneOf, sha256, tashkentDay, text } from '../util.ts';
 import { shuffle } from '../hiring/engine.ts';
 import { type Candidate, CANDIDATE_COLUMNS, candidateOf, changed, colleague, fetchAll, forbidden, forIds, involved, me, nameOf, notFound, own, record, refuseErased, team, type Vacancy, VACANCY_COLUMNS } from './common.ts';
+import { cleanLearnt, finishLesson, type Learnt, reportOf } from './learn.ts';
 import { tell } from './messages.ts';
 import { bad, type Block, clock, flag, list, LOCALES, type Locale, type OnboardingItem, say, type TestSkill, words, type Words } from './model.ts';
 import { workingDay } from './schedule.ts';
@@ -46,7 +47,7 @@ async function contents(ctx: Ctx, item: OnboardingItem): Promise<PlanItem['detai
   } else if (item.kind === 'quiz') {
     const test = check<{ skills: TestSkill[] } | null>(await ctx.db.from('kleon_tests').select('skills').eq('org_id', ctx.org!.id).eq('id', item.ref).maybeSingle());
     if (!test) throw new CompanyError('not_ready', `This quiz is missing: ${say(item.title, 'en')}.`, 409);
-    const bank = await fetchAll<Frozen>(() => ctx.db.from('kleon_questions').select('id,skill,type,points,item,answer').eq('org_id', ctx.org!.id).eq('status', 'approved').neq('type', 'written').in('skill', test.skills.map((row) => row.skill)).order('id'), 5000);
+    const bank = await fetchAll<Frozen>(() => ctx.db.from('kleon_questions').select('id,skill,type,points,item,answer').eq('org_id', ctx.org!.id).eq('status', 'approved').not('type', 'in', '(written,link)').in('skill', test.skills.map((row) => row.skill)).order('id'), 5000);
     details.skills = test.skills;
     details.questions = test.skills.flatMap((rule) => {
       const mine = shuffle(bank.filter((row) => row.skill === rule.skill), random).slice(0, rule.count);
@@ -62,6 +63,15 @@ export async function doItem(ctx: Ctx, plan: Plan, item: PlanItem, input: Record
   active(plan);
   if (item.signoff) throw new CompanyError('needs_supervisor', 'Your supervisor confirms this one.', 409);
   let evidence: Record<string, unknown> = {}, result: unknown;
+  if (item.kind === 'lesson' && item.details.blocks && !item.done_at) {
+    const learnt = cleanLearnt(item.details.blocks, input.learnt, item.evidence.learnt as Learnt | undefined);
+    if (input.save === true) {
+      check(await ctx.db.from('kleon_plan_items').update({ evidence: { learnt } }).eq('id', item.id).is('done_at', null));
+      return { done: false };
+    }
+    finishLesson(item.details.blocks, learnt);
+    evidence = { learnt, report: reportOf(item.details.blocks, learnt) };
+  }
   if (item.kind === 'document') {
     if (input.agree !== true) throw bad('agree', 'Tick the box to confirm that you have read it.');
     const language = LOCALES.includes(input.locale as Locale) ? input.locale as Locale : locale, words = say(item.details.text, language);

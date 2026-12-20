@@ -122,7 +122,7 @@ export const routes: Route[] = [
       if (input.defaults !== undefined) {
         const given = obj(input.defaults), day_start = clock(given.day_start ?? before.defaults.day_start ?? '09:00', 'defaults.day_start')!, day_end = clock(given.day_end ?? before.defaults.day_end ?? '18:00', 'defaults.day_end')!;
         if (day_end <= day_start) throw bad('defaults.day_end', 'The working day must end after it starts.');
-        patch.defaults = { work_days: cleanWorkDays(given.work_days ?? before.defaults.work_days ?? [1, 2, 3, 4, 5], 'defaults.work_days'), day_start, day_end, currency: oneOf(given.currency ?? before.defaults.currency, CURRENCIES, 'defaults.currency', 'UZS'), privacy_contact: text(given.privacy_contact === undefined ? before.defaults.privacy_contact : given.privacy_contact, 'defaults.privacy_contact', { max: 200, optional: true }) };
+        patch.defaults = { ...(before.defaults.form ? { form: before.defaults.form } : {}), work_days: cleanWorkDays(given.work_days ?? before.defaults.work_days ?? [1, 2, 3, 4, 5], 'defaults.work_days'), day_start, day_end, currency: oneOf(given.currency ?? before.defaults.currency, CURRENCIES, 'defaults.currency', 'UZS'), privacy_contact: text(given.privacy_contact === undefined ? before.defaults.privacy_contact : given.privacy_contact, 'defaults.privacy_contact', { max: 200, optional: true }) };
       }
       if (input.retention_months !== undefined) patch.retention_months = int(input.retention_months, 'retention_months', { min: 1, max: 36 });
       if (input.candidates_limit !== undefined) {

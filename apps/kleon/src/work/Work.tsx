@@ -20,7 +20,7 @@ const Vacancies = lazy(() => import('./Vacancies.tsx')), Vacancy = lazy(() => im
 const Interviews = lazy(() => import('./Interviews.tsx')), Interview = lazy(() => import('./Interview.tsx'));
 const Messages = lazy(() => import('./Messages.tsx'));
 const FirstDays = lazy(() => import('./FirstDays.tsx')), Plan = lazy(() => import('./Plan.tsx'));
-const Library = lazy(() => import('./Library.tsx')), Editor = lazy(() => import('./Editor.tsx'));
+const Library = lazy(() => import('./Library.tsx')), Editor = lazy(() => import('./Editor.tsx')), LibraryResults = lazy(() => import('./LibraryResults.tsx'));
 const Numbers = lazy(() => import('./Numbers.tsx')), Settings = lazy(() => import('./Settings.tsx'));
 
 const AREAS: readonly (readonly [string, (params: Record<string, string>) => ReactNode])[] = [
@@ -28,7 +28,7 @@ const AREAS: readonly (readonly [string, (params: Record<string, string>) => Rea
   ['vacancies', () => <Vacancies/>], ['vacancies/:id', ({ id }) => <Vacancy key={id} id={id}/>],
   ['interviews', () => <Interviews/>], ['interviews/:id', ({ id }) => <Interview key={id} id={id}/>],
   ['messages', () => <Messages/>], ['first-days', () => <FirstDays/>], ['first-days/:id', ({ id }) => <Plan key={id} id={id}/>],
-  ['library', () => <Library/>], ['library/:kind/:id', ({ kind, id }) => <Editor key={`${kind}/${id}`} kind={kind} id={id}/>],
+  ['library', () => <Library/>], ['library/:kind/:id/results', ({ kind, id }) => <LibraryResults key={id} kind={kind} id={id}/>], ['library/:kind/:id', ({ kind, id }) => <Editor key={`${kind}/${id}`} kind={kind} id={id}/>],
   ['numbers', () => <Numbers/>], ['settings', () => <Settings/>],
 ];
 

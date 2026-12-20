@@ -5,6 +5,7 @@ import { useSpeak } from '../i18n/index.ts';
 import { Link } from '../router.tsx';
 import type { Observation, Plan as PlanRow, PlanItem, Words } from '../types.ts';
 import { Actions, Button, Choose, Confirm, cx, Dialog, Form, Input, Prose, Tag, Tick, today, Trouble, useAct, Wait, WordsInput } from '../ui.tsx';
+import { LearntLine } from './Learnt.tsx';
 import { Facts, Nothing, Page, Panel, PickPerson, Progress, useRead, useWork } from './parts.tsx';
 
 interface Data { plan: PlanRow; candidate: { id: string; name: string | null; phone: string | null }; vacancy: string; items: PlanItem[]; observations: Observation[]; may: { edit: boolean; file: boolean } }
@@ -21,6 +22,7 @@ export default function Plan({ id }: { id: string }) {
         <span className={cx('w-dot', row.done_at && 'done')} aria-hidden="true">{row.done_at ? '✓' : ''}</span>
         <div><strong>{say(row.title)}</strong><small>{[code('item', row.kind), row.start_time, row.minutes && t('ui.minutes', { count: row.minutes }), !row.required && t('w.optional')].filter(Boolean).join(' · ')}</small>
           {row.done_at && <small>{row.signed_name ? t('w.signed', { name: row.signed_name, when: moment(row.done_at) }) : t('w.done.self', { when: moment(row.done_at) })}{row.evidence.percent !== undefined && ` · ${row.evidence.percent}%`}</small>}
+          <LearntLine report={row.evidence.report}/>
           {say(row.details.text) && <details><summary>{t('w.details')}</summary><Prose text={say(row.details.text)}/></details>}</div>
         {late && <Tag tone="warn">{t('w.overdue')}</Tag>}
         {active && <span className="w-acts">{!row.done_at && mine && <Button small tone="main" disabled={act.busy} onClick={() => void patch(row, { done: true })}>{t('w.confirm')}</Button>}{row.done_at && row.signed_name && <Button small tone="quiet" disabled={act.busy} onClick={() => void patch(row, { done: false })}>{t('w.confirm.undo')}</Button>}{!row.done_at && <Button small tone="quiet" onClick={() => setEdit(row)}>{t('w.when')}</Button>}</span>}

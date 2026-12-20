@@ -3,10 +3,10 @@
 import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { email, int, obj, oneOf, text, token } from '../util.ts';
 import { type Attempt, ATTEMPT_COLUMNS, attemptsOf, markWritten, ownSteps, progressRows, recheckKey, setProgress, settle } from './assess.ts';
-import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, changed, colleague, eraseDay, fetchAll, forIds, isHr, me, moveTo, myVacancies, notFound, overdueBy, own, record, refuseErased, requireHr, runs, settingsOf, type Vacancy, vacancyOf } from './common.ts';
+import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, changed, colleague, eraseDay, fetchAll, forIds, formOf, isHr, me, moveTo, myVacancies, notFound, overdueBy, own, record, refuseErased, requireHr, runs, settingsOf, type Vacancy, vacancyOf } from './common.ts';
 import { type Interview, interviewsOf } from './interviews.ts';
 import { cancelForCandidate, cancelScheduled, MESSAGE_COLUMNS, tell } from './messages.ts';
-import { LOCALES, MOVABLE, OPEN_STAGES, phone, type Stage } from './model.ts';
+import { cleanProfile, FORM_PHASES, LOCALES, MOVABLE, OPEN_STAGES, phone, type Profile, type Stage } from './model.ts';
 import { approvalsOf, sourceName } from './vacancies.ts';
 
 export const CHANNELS = ['telegram', 'sms', 'email'] as const;
@@ -80,8 +80,9 @@ export const routes: Route[] = [
       const read = (table: string, columns: string, order: string, ascending = true) => where.reduce((query, [column, value]) => query.eq(column, value), ctx.db.from(table).select(columns)).order(order, { ascending });
       const attempts = await Promise.all((await attemptsOf(ctx, candidate)).map((row) => settle(ctx, row)));
       const offers = runs(ctx, vacancy) ? check<{ id: string }[]>(await read('kleon_offers', '*', 'revision', false)) : [];
-      const { sla } = await settingsOf(ctx.db, ctx.org!.id);
+      const settings = await settingsOf(ctx.db, ctx.org!.id), { sla } = settings;
       return {
+        form: formOf(vacancy, settings),
         candidate: { ...candidate, access_key: undefined }, link: candidateLink(candidate), overdue_hours: overdueBy(candidate, sla, ctx.now()),
         vacancy: { id: vacancy.id, title: vacancy.title, steps: vacancy.steps, currency: vacancy.currency, onboarding_programme_id: vacancy.onboarding_programme_id, about: vacancy.about },
         progress: await progressRows(ctx, candidate),
@@ -100,8 +101,9 @@ export const routes: Route[] = [
   {
     method: 'PATCH', path: 'orgs/:org/kleon/candidates/:candidate', access: 'org',
     async handle(ctx, params, body) {
-      const { candidate } = await candidateOf(ctx, params.candidate), input = obj(body), patch: Record<string, unknown> = {};
+      const { candidate, vacancy } = await candidateOf(ctx, params.candidate), input = obj(body), patch: Record<string, unknown> = {};
       refuseErased(candidate);
+      if (input.profile !== undefined) patch.profile = cleanProfile(formOf(vacancy, await settingsOf(ctx.db, ctx.org!.id)), input.profile, candidate.profile, ['contract', 'hired'].includes(candidate.stage) ? FORM_PHASES : ['apply', 'room'], false);
       if (input.name !== undefined) patch.name = text(input.name, 'name', { min: 2, max: 120 });
       if (input.phone !== undefined) patch.phone = phone(input.phone);
       if (input.email !== undefined) patch.email = email(input.email, 'email', true);
@@ -213,9 +215,9 @@ export const routes: Route[] = [
   },
 ];
 
-export function newCandidate(ctx: Pick<Ctx, 'now'>, vacancy: Vacancy, person: Pick<Candidate, 'locale' | 'channel'> & { name: string | null; phone: string; email: string | null; source: string | null }, consent: Record<string, unknown> = {}) {
+export function newCandidate(ctx: Pick<Ctx, 'now'>, vacancy: Vacancy, person: Pick<Candidate, 'locale' | 'channel'> & { name: string | null; phone: string; email: string | null; source: string | null }, consent: Record<string, unknown> = {}, profile: Profile | null = null) {
   const at = ctx.now().toISOString();
-  return { org_id: vacancy.org_id, vacancy_id: vacancy.id, ...person, source: person.source ?? 'direct', stage: 'applied', stage_at: at, access_key: token(24), recruiter_id: null, consent, support: null, extra_time_percent: 0, erase_after: null, erased_at: null, created_at: at };
+  return { org_id: vacancy.org_id, vacancy_id: vacancy.id, ...person, source: person.source ?? 'direct', stage: 'applied', stage_at: at, access_key: token(24), recruiter_id: null, consent, support: null, extra_time_percent: 0, erase_after: null, erased_at: null, created_at: at, profile };
 }
 
 /** Calls off what was planned when an application ends. */

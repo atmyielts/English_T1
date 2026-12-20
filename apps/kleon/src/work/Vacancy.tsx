@@ -5,11 +5,12 @@ import { useSpeak } from '../i18n/index.ts';
 import { Link, navigate } from '../router.tsx';
 import type { About, HiringStep, Library, PersonRow, Vacancy as Row, VacancyPage } from '../types.ts';
 import { Actions, Button, Choose, Copy, Dialog, Form, Input, LOCALES, Prose, Tag, Tick, today, Trouble, useAct, Wait, WordsInput } from '../ui.tsx';
+import { FormEditor, FormSummary } from './FormEditor.tsx';
 import { COSTS, CURRENCIES, OPEN_STAGES, SOURCES } from './lists.ts';
 import { Bars, Facts, Nothing, Page, Panel, PickPerson, useRead, useWork } from './parts.tsx';
 import { StepsEditor } from './Steps.tsx';
 
-type Open = '' | 'basics' | 'about' | 'steps' | 'cost' | 'close';
+type Open = '' | 'basics' | 'about' | 'steps' | 'form' | 'cost' | 'close';
 const FIX: Record<string, Open> = { duties: 'about', pay: 'about', recruiter: 'basics', steps: 'steps', test: 'steps' };
 const ABOUT = ['summary', 'duties', 'conditions', 'hard_parts'] as const;
 
@@ -48,6 +49,7 @@ export default function Vacancy({ id }: { id: string }) {
           {about.requirements.length > 0 && <div className="w-about"><h3>{t('w.about.needs')}</h3><ul className="w-plain">{about.requirements.map((item, index) => <li key={index}><span>{say(item.text)}<small>{say(item.reason)}</small></span></li>)}</ul></div>}
         </Panel>
         <Panel title={t('w.vac.path')} action={edit('steps')} flush>{row.steps.length ? <ol className="w-steps">{row.steps.map((step, index) => <li key={step.id}><span className="w-dot" aria-hidden="true">{index + 1}</span><div><strong>{say(step.title)}</strong><small>{code('step', step.kind)}{step.level && ` · ${step.level.toUpperCase()}`}{step.due_days && ` · ${t('w.days', { count: step.due_days })}`}</small></div></li>)}</ol> : <Nothing>{t('w.vac.nosteps')}</Nothing>}</Panel>
+        <Panel title={t('w.form')} action={edit('form')}><FormSummary form={row.form}/></Panel>
       </div>
       <div>
         <Panel title={t('w.nav.people')} action={<Link to={to(`people?vacancy=${id}`)}>{t('ui.open')}</Link>}>{people.data && <Bars label={t('w.nav.people')} rows={OPEN_STAGES.map((stage) => ({ key: stage, name: code('stage', stage), value: people.data!.candidates.filter((one) => one.stage === stage).length, to: to(`people?vacancy=${id}&stage=${stage}`) }))}/>}</Panel>
@@ -60,6 +62,7 @@ export default function Vacancy({ id }: { id: string }) {
     {open === 'basics' && <Basics row={row} close={close} done={refresh}/>}
     {open === 'about' && <Job row={row} close={close} done={refresh}/>}
     {open === 'steps' && <Path row={row} close={close} done={refresh}/>}
+    {open === 'form' && <FormEditor row={row} close={close} done={refresh}/>}
     {open === 'cost' && <Spend id={id} currency={row.currency} close={close} done={refresh}/>}
     {open === 'close' && <Dialog title={t('w.vac.close')} close={close}><p>{t('w.vac.close.text')}</p><Trouble act={act}/><Actions>
       <Button tone="main" disabled={act.busy} onClick={() => void status('fill').then((ok) => { if (ok) close(); })}>{t('w.vac.filled')}</Button>

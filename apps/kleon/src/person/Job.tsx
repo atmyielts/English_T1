@@ -1,4 +1,6 @@
 // A company's open jobs, one vacancy, and applying for it.
+import '../site/site.css';
+import '../content.css';
 import './person.css';
 import React, { useEffect, useState } from 'react';
 import { api } from '../api.ts';
@@ -7,7 +9,8 @@ import { Wordmark } from '../mark.tsx';
 import { Link, navigate, useLocation } from '../router.tsx';
 import { Top } from '../site/Top.tsx';
 import type { Brand, Channel, Front, Notice as NoticeInfo, PublicVacancy } from '../types.ts';
-import { Button, Choose, Empty, Form, Go, Input, Prose, Tick, useAct, useLoad, Wait } from '../ui.tsx';
+import { Button, Choose, Empty, Form, Go, Input, Rich, Tick, useAct, useLoad, Wait } from '../ui.tsx';
+import { FormFields, NOTHING, outgoing } from './Form.tsx';
 
 export const pay = ({ t, num, money }: Speak, { about, currency }: Pick<Front, 'about' | 'currency'>) => {
   const { pay_from: from, pay_to: to } = about;
@@ -32,17 +35,18 @@ export function Jobs({ company }: { company: string }) {
 
 function Apply({ page }: { page: PublicVacancy }) {
   const { t, code, locale } = useSpeak(), act = useAct(), { query } = useLocation(), company = page.company?.name ?? '';
-  const [form, setForm] = useState({ name: '', phone: '+998 ', email: '', support: '' }), [channel, setChannel] = useState<Channel>('telegram'), [adult, setAdult] = useState(false), [consent, setConsent] = useState(false);
+  const [form, setForm] = useState({ name: '', phone: '+998 ', email: '', support: '' }), [channel, setChannel] = useState<Channel>('telegram'), [adult, setAdult] = useState(false), [consent, setConsent] = useState(false), [profile, setProfile] = useState(NOTHING);
   const set = (field: keyof typeof form) => (value: string) => setForm((before) => ({ ...before, [field]: value }));
   return <section id="apply" className="apply" aria-labelledby="apply-title"><div><h2 id="apply-title">{t('apply.title')}</h2><p>{t('apply.lead')}</p></div>
     <Form act={act} onSubmit={async () => {
-      const { key } = await api<{ key: string }>(`public/kleon/vacancies/${encodeURIComponent(page.vacancy.slug)}/apply`, { method: 'POST', auth: false, body: { ...form, email: form.email || null, support: form.support || null, channel, locale, adult, consent, source: query.get('from') } });
+      const { key } = await api<{ key: string }>(`public/kleon/vacancies/${encodeURIComponent(page.vacancy.slug)}/apply`, { method: 'POST', auth: false, body: { ...form, email: form.email || null, support: form.support || null, profile: outgoing(page.form, profile), channel, locale, adult, consent, source: query.get('from') } });
       navigate(`/c/${key}`, { replace: true });
     }}>
       <Input wide name="name" label={t('apply.name')} required value={form.name} set={set('name')} autoComplete="name"/>
       <Input name="phone" label={t('apply.phone')} required type="tel" value={form.phone} set={set('phone')} autoComplete="tel"/>
       <Choose name="channel" label={t('apply.channel')} value={channel} set={setChannel} options={(['telegram', 'sms', 'email'] as const).map((id) => [id, code('channel', id)] as const)}/>
       {channel === 'email' && <Input wide name="email" label={t('apply.email')} required type="email" value={form.email} set={set('email')} autoComplete="email"/>}
+      <FormFields form={page.form} value={profile} set={setProfile} phases={['apply']}/>
       <Input name="support" long={2} label={t('apply.support')} hint={t('ui.optional')} value={form.support} set={set('support')}/>
       <div className="full"><Notice company={company} notice={page.notice}/></div>
       <div className="full ticks"><Tick checked={adult} set={setAdult}>{t('apply.adult')}</Tick><Tick checked={consent} set={setConsent}>{t('apply.agree', { company })}</Tick></div>
@@ -61,7 +65,7 @@ export function Job({ slug }: { slug: string }) {
       {data.open ? <a className="btn main go" href="#apply"><span className="lbl">{t('apply.title')}</span><span className="arrow" aria-hidden="true">↓</span></a> : <p className="note">{t('job.closed')}</p>}
     </header>
     <div className="job-body">
-      {([['job.duties', about.duties], ['job.conditions', about.conditions], ['job.hard', about.hard_parts]] as const).map(([label, body]) => body && say(body) && <section key={label}><h2>{t(label)}</h2><Prose text={say(body)}/></section>)}
+      {([['job.duties', about.duties], ['job.conditions', about.conditions], ['job.hard', about.hard_parts]] as const).map(([label, body]) => body && say(body) && <section key={label}><h2>{t(label)}</h2><Rich text={say(body)}/></section>)}
       {about.requirements.length > 0 && <section><h2>{t('job.need')}</h2><ul className="needs">{about.requirements.map((row, index) => <li key={index}><strong>{say(row.text)}</strong><span>{say(row.reason)}</span></li>)}</ul></section>}
       <section><h2>{t('job.path')}</h2><ol className="path">{data.steps.map((step, index) => <li key={index}><strong>{say(step.title)}</strong>{step.minutes ? <span>{t('ui.minutes', { count: step.minutes })}</span> : null}</li>)}</ol><p>{t('job.path.text')}</p></section>
     </div>

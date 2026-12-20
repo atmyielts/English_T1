@@ -42,9 +42,9 @@ export const Facts = ({ rows }: { rows: readonly (readonly [string, ReactNode] |
 export const Nothing = ({ children }: { children: ReactNode }) => <p className="w-nothing">{children}</p>;
 
 /** One measure over a few names: the bar shows it, the number says it. */
-export function Bars({ rows, label }: { label: string; rows: readonly { key: string; name: string; value: number; show?: string; note?: string; to?: string }[] }) {
+export function Bars({ rows, label, long }: { label: string; long?: boolean; rows: readonly { key: string; name: string; value: number; show?: string; note?: string; to?: string }[] }) {
   const most = Math.max(1, ...rows.map((row) => row.value));
-  return <ul className="w-bars" aria-label={label}>{rows.map((row) => {
+  return <ul className={cx('w-bars', long && 'long')} aria-label={label}>{rows.map((row) => {
     const inside = <><span className="w-bar-name">{row.name}</span><span className="w-bar-line" aria-hidden="true"><i style={{ width: `${(row.value / most) * 100}%` }}/></span><b>{row.show ?? row.value}</b>{row.note && <small>{row.note}</small>}</>;
     return <li key={row.key} title={`${row.name}: ${row.show ?? row.value}${row.note ? ` · ${row.note}` : ''}`}>{row.to ? <Link to={row.to}>{inside}</Link> : <div>{inside}</div>}</li>;
   })}</ul>;

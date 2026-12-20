@@ -7,7 +7,7 @@ import { fetchAll } from '../insights/common.ts';
 import { rateLimit } from '../connect/shared.ts';
 import { check, CompanyError, type Ctx, type Db, type MemberRow } from '../types.ts';
 import { inChunks, uuid } from '../util.ts';
-import { type About, DEFAULT_SLA, type HiringStep, type Locale, LOCALES, OPEN_STAGES, type Stage, type Words } from './model.ts';
+import { type About, type ApplicationForm, DEFAULT_FORM, DEFAULT_SLA, type HiringStep, type Locale, LOCALES, OPEN_STAGES, type Profile, type Stage, type Words } from './model.ts';
 
 export { fetchAll, rateLimit };
 
@@ -15,7 +15,7 @@ export interface Settings {
   org_id: string;
   sla: Record<string, number>;
   approvals: { vacancy?: string[]; offer?: string[] };
-  defaults: { work_days?: number[]; day_start?: string; day_end?: string; currency?: string; privacy_contact?: string };
+  defaults: { work_days?: number[]; day_start?: string; day_end?: string; currency?: string; privacy_contact?: string; form?: ApplicationForm };
   messages: Record<string, Partial<Record<Locale, { subject: string; body: string }>>>;
   retention_months: number;
   candidates_limit: number | null;
@@ -32,15 +32,18 @@ export interface Vacancy {
   status: 'draft' | 'approval' | 'open' | 'paused' | 'filled' | 'closed'; about: About; languages: Locale[]; steps: HiringStep[];
   onboarding_programme_id: string | null; owner_id: string | null; recruiter_id: string | null; manager_id: string | null;
   headcount: number; target_date: string | null; budget: number | null; currency: string; opened_at: string | null; closed_at: string | null; created_at: string;
+  /** What applicants fill in. Null: the company's usual form. */
+  form: ApplicationForm | null;
 }
-export const VACANCY_COLUMNS = 'id,org_id,slug,title,department_id,branch,status,about,languages,steps,onboarding_programme_id,owner_id,recruiter_id,manager_id,headcount,target_date,budget,currency,opened_at,closed_at,created_at';
+export const formOf = (vacancy: Pick<Vacancy, 'form'>, settings: Pick<Settings, 'defaults'>): ApplicationForm => vacancy.form ?? settings.defaults.form ?? DEFAULT_FORM;
+export const VACANCY_COLUMNS = 'id,org_id,slug,title,department_id,branch,status,about,languages,steps,onboarding_programme_id,owner_id,recruiter_id,manager_id,headcount,target_date,budget,currency,opened_at,closed_at,created_at,form';
 
 export interface Candidate {
   id: string; org_id: string; vacancy_id: string; name: string | null; phone: string | null; email: string | null; locale: Locale; channel: 'telegram' | 'sms' | 'email';
   source: string; stage: Stage; stage_at: string; access_key: string; recruiter_id: string | null; consent: Record<string, unknown>; support: string | null;
-  extra_time_percent: number; erase_after: string | null; erased_at: string | null; created_at: string;
+  extra_time_percent: number; erase_after: string | null; erased_at: string | null; created_at: string; profile: Profile | null;
 }
-export const CANDIDATE_COLUMNS = 'id,org_id,vacancy_id,name,phone,email,locale,channel,source,stage,stage_at,access_key,recruiter_id,consent,support,extra_time_percent,erase_after,erased_at,created_at';
+export const CANDIDATE_COLUMNS = 'id,org_id,vacancy_id,name,phone,email,locale,channel,source,stage,stage_at,access_key,recruiter_id,consent,support,extra_time_percent,erase_after,erased_at,created_at,profile';
 
 export const notFound = (what = 'This') => new CompanyError('not_found', `${what} was not found.`, 404);
 export const changed = () => new CompanyError('changed', 'Someone else just changed this. Reload the page.', 409);

@@ -77,7 +77,7 @@ export function Field({ label, hint, name, children, wide }: { label: string; hi
   const { field } = useContext(FormContext), wrong = Boolean(name && field && (field === name || field.startsWith(`${name}.`) || field.startsWith(`${name}[`)));
   return <label className={cx('field', wide && 'wide', wrong && 'wrong')}><span className="label">{label}</span>{children}{hint && <span className="hint">{hint}</span>}</label>;
 }
-interface InputProps { label: string; value: string; set: (value: string) => void; hint?: ReactNode; name?: string; type?: string; required?: boolean; min?: string | number; max?: string | number; placeholder?: string; autoComplete?: string; wide?: boolean; long?: boolean | number; inputMode?: 'numeric' | 'decimal' | 'tel' | 'email'; list?: string }
+interface InputProps { label: string; value: string; set: (value: string) => void; hint?: ReactNode; name?: string; type?: string; required?: boolean; min?: string | number; max?: string | number; placeholder?: string; autoComplete?: string; wide?: boolean; long?: boolean | number; inputMode?: 'numeric' | 'decimal' | 'tel' | 'email'; list?: string; readOnly?: boolean }
 export function Input({ label, value, set, hint, name, wide, long, ...rest }: InputProps) {
   return <Field label={label} hint={hint} name={name} wide={wide || Boolean(long)}>
     {long ? <textarea rows={long === true ? 4 : long} value={value} onChange={(event) => set(event.target.value)} required={rest.required} placeholder={rest.placeholder}/> : <input {...rest} value={value} onChange={(event) => set(event.target.value)}/>}
@@ -117,6 +117,14 @@ export function Dialog({ title, close, children, wide }: { title: string; close:
     {children}
   </dialog>;
 }
+/** The whole screen, over everything: a lesson or a test exactly as applicants meet it. */
+export function Stage({ title, close, children }: { title: string; close: () => void; children: ReactNode }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => { const dialog = ref.current!; dialog.showModal(); return () => dialog.close(); }, []);
+  return <dialog ref={ref} className="takeover" aria-label={title} onCancel={(event) => { if (event.target !== ref.current) return; event.preventDefault(); close(); }}>{children}</dialog>;
+}
+/** Back to the top of whatever scrolls now: the page, or the stage over it. */
+export const toTop = () => (document.querySelector('dialog.takeover[open]') ?? window).scrollTo({ top: 0, behavior: 'instant' });
 export const Actions = ({ children }: { children: ReactNode }) => <div className="actions">{children}</div>;
 
 /** A step that cannot be undone: the safe button comes first and has the focus. */
@@ -130,5 +138,18 @@ export function Tabs<T extends string>({ label, value, set, items }: { label: st
 }
 /** What to do when there is nothing here yet. */
 export const Empty = ({ title, children, action }: { title: string; children?: ReactNode; action?: ReactNode }) => <div className="empty"><h2>{title}</h2>{children && <p>{children}</p>}{action}</div>;
+/** A company's longer text: "## " starts a heading, "- " a list line, **this** is bold. Never HTML. */
+export function Rich({ text }: { text: string }) {
+  const bold = (line: string) => line.split(/\*\*(.+?)\*\*/g).map((part, index) => index % 2 ? <strong key={index}>{part}</strong> : part);
+  return <div className="prose rich">{text.split(/\n{2,}/).flatMap((part, index) => {
+    const out: ReactNode[] = [], lines = part.split('\n'), key = (at: number) => `${index}-${at}`;
+    for (let at = 0; at < lines.length; at++) {
+      if (lines[at].startsWith('## ')) out.push(<h3 key={key(at)}>{lines[at].slice(3)}</h3>);
+      else if (/^[-•] /.test(lines[at])) { const rows: string[] = []; const from = at; for (; at < lines.length && /^[-•] /.test(lines[at]); at++) rows.push(lines[at].slice(2)); at--; out.push(<ul key={key(from)} className="dots">{rows.map((row, line) => <li key={line}>{bold(row)}</li>)}</ul>); }
+      else { const from = at, rows: string[] = []; for (; at < lines.length && !/^(## |[-•] )/.test(lines[at]); at++) rows.push(lines[at]); at--; if (rows.join('').trim()) out.push(<p key={key(from)}>{bold(rows.join('\n'))}</p>); }
+    }
+    return out;
+  })}</div>;
+}
 /** A company's multi-line text with its line breaks, never as HTML. */
 export const Prose = ({ text }: { text: string }) => <div className="prose">{text.split(/\n{2,}/).map((part, index) => <p key={index}>{part}</p>)}</div>;

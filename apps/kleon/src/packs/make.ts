@@ -21,6 +21,12 @@ export const text = (line: T) => ({ type: 'text', text: w(line) });
 export const warning = (line: T) => ({ type: 'warning', text: w(line) });
 export const steps = (...lines: T[]) => ({ type: 'steps', items: lines.map(w) });
 export const check = (stem: T, choices: readonly T[], right: number, why: T) => ({ type: 'check', stem: w(stem), options: options(choices), correct: ids[right], ...explain(why) });
+/** Starts a new page of the lesson. */
+export const page = (line: T) => ({ type: 'chapter', text: w(line) });
+export const cards = (...rows: (readonly [front: T, back: T])[]) => ({ type: 'cards', items: rows.map(([front, back]) => ({ front: w(front), back: w(back) })) });
+export const compare = (good: readonly T[], bad: readonly T[]) => ({ type: 'compare', good: good.map(w), bad: bad.map(w) });
+/** Answered in their own words; people at the company read it. */
+export const ask = (stem: T, required = false) => ({ type: 'ask', stem: w(stem), required });
 
 /** Texts only staff read exist once, in the language of whoever adds the pack. */
 export class Own { constructor(public line: T) {} }

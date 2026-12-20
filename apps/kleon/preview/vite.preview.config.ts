@@ -12,7 +12,7 @@ export default defineConfig({
   plugins: [{
     name: 'kleon-preview', enforce: 'pre',
     resolveId: (source, importer) => importer && !importer.includes('/preview/') && /assessment-web\/src\/client(\.ts)?$/.test(source) ? stub : null,
-    transformIndexHtml: (html) => html.replace(/<script type="module" src="\/src\/main\.tsx[^"]*"><\/script>/, '<script type="module" src="/preview/boot.ts"></script>'),
+    transformIndexHtml: { order: 'pre', handler: (html) => html.replace(/<script type="module" src="\/src\/main\.tsx[^"]*"><\/script>/, '<script type="module" src="/preview/boot.ts"></script>') },
   }, {
     // A folder name with an apostrophe would end an unquoted url() early, and the fonts with it.
     name: 'kleon-preview-urls', enforce: 'post',

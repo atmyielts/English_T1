@@ -18,14 +18,14 @@ const account = () => import('./site/account.tsx');
 const Pick = lazy(() => account().then((module) => ({ default: module.Pick }))), Start = lazy(() => account().then((module) => ({ default: module.Start }))), Join = lazy(() => account().then((module) => ({ default: module.Join })));
 const job = () => import('./person/Job.tsx');
 const Jobs = lazy(() => job().then((module) => ({ default: module.Jobs }))), Job = lazy(() => job().then((module) => ({ default: module.Job })));
-const Me = lazy(() => import('./person/Me.tsx')), Step = lazy(() => import('./person/Step.tsx'));
+const Room = lazy(() => import('./person/Room.tsx')), step = () => import('./person/Step.tsx'), Step = lazy(step), DayLesson = lazy(() => step().then((module) => ({ default: module.DayLesson })));
 const Work = lazy(() => import('./work/Work.tsx'));
 
 const PAGES: readonly (readonly [string, (params: Record<string, string>) => ReactNode])[] = [
   ['/', () => <Landing/>], ['/how', () => <How/>], ['/packs', () => <Packs/>], ['/packs/:id', ({ id }) => ['warehouse', 'bank', 'shop'].includes(id) ? <Pack key={id} id={id}/> : null],
   ['/english', () => <English/>], ['/fairness', () => <Fairness/>], ['/applicants', () => <Applicants/>], ['/questions', () => <Questions/>], ['/w', () => <Pick/>], ['/start', () => <Start/>], ['/join/:token', ({ token }) => <Join token={token}/>],
   ['/jobs/:company', ({ company }) => <Jobs company={company}/>], ['/j/:slug', ({ slug }) => <Job slug={slug}/>],
-  ['/c/:key', ({ key }) => <Me id={key}/>], ['/c/:key/:step', ({ key, step }) => <Step key={step} id={key} step={step}/>],
+  ['/c/:key', ({ key }) => <Room id={key} section=""/>], ['/c/:key/my/:section', ({ key, section }) => <Room id={key} section={section}/>], ['/c/:key/days/:item', ({ key, item }) => <DayLesson key={item} id={key} item={item}/>], ['/c/:key/:step', ({ key, step }) => <Step key={step} id={key} step={step}/>],
 ];
 
 const STALE = 'kleon-stale-reload';
@@ -59,7 +59,9 @@ function App() {
     const params = matchPath(pattern, path);
     if (params) { page = render(params); break; }
   }
-  return <Boundary key={inside ? 'work' : path}><Suspense fallback={<p className="loading" role="status" style={{ padding: '3rem var(--edge)' }}>{t('ui.loading')}</p>}>{page ?? <Lost/>}</Suspense></Boundary>;
+  // Moving between the parts of one room keeps it open, with what it has already read.
+  const room = /^\/c\/([^/]+)(?:\/my\/[^/]+)?$/.exec(path);
+  return <Boundary key={inside ? 'work' : room ? `room ${room[1]}` : path}><Suspense fallback={<p className="loading" role="status" style={{ padding: '3rem var(--edge)' }}>{t('ui.loading')}</p>}>{page ?? <Lost/>}</Suspense></Boundary>;
 }
 
 createRoot(document.getElementById('root')!).render(<I18nProvider catalogs={catalogs}><SessionProvider><App/></SessionProvider></I18nProvider>);

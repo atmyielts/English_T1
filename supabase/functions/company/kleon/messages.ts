@@ -12,9 +12,9 @@ import { fill, MESSAGE_KINDS, type MessageKind, TEXTS } from './texts.ts';
 
 export interface Message {
   id: string; org_id: string; candidate_id: string; kind: string; channel: 'telegram' | 'sms' | 'email'; subject: string | null; body: string;
-  status: 'scheduled' | 'manual' | 'sending' | 'sent' | 'failed' | 'cancelled'; send_at: string | null; sent_at: string | null; ref: string | null; created_at: string;
+  status: 'scheduled' | 'manual' | 'sending' | 'sent' | 'failed' | 'cancelled'; send_at: string | null; sent_at: string | null; ref: string | null; created_at: string; read_at: string | null;
 }
-export const MESSAGE_COLUMNS = 'id,org_id,candidate_id,kind,channel,subject,body,status,send_at,sent_at,ref,created_at';
+export const MESSAGE_COLUMNS = 'id,org_id,candidate_id,kind,channel,subject,body,status,send_at,sent_at,ref,created_at,read_at';
 
 type Work = Pick<Ctx, 'db' | 'env' | 'now'>;
 /** Where a message can leave by itself. */
@@ -52,6 +52,15 @@ async function send(ctx: Work, message: Message, candidate: Candidate): Promise<
     console.error(JSON.stringify({ kleon_message: 'failed', id: message.id, error: String(cause).slice(0, 200) }));
     check(await ctx.db.from('kleon_messages').update({ status: 'failed', error: 'not_delivered' }).eq('id', message.id));
   }
+}
+
+/**
+ * What the applicant finds in their own room. Every message is there the moment it is written,
+ * whether or not Telegram, SMS or email carried it. The last line only led to this page, so it goes.
+ */
+export async function roomMessages(ctx: Pick<Ctx, 'db'>, candidate: Pick<Candidate, 'id' | 'org_id'>) {
+  const rows = check<Message[]>(await ctx.db.from('kleon_messages').select(MESSAGE_COLUMNS).eq('org_id', candidate.org_id).eq('candidate_id', candidate.id).in('status', ['manual', 'sending', 'sent', 'failed']).order('created_at', { ascending: false }).limit(100));
+  return rows.map(({ id, kind, subject, body, created_at, send_at, read_at }) => ({ id, kind, subject, body: body.replace(/[^.!?\n]*https:\/\/\S+\/c\/\S+\s*$/, '').trim(), at: send_at ?? created_at, read: Boolean(read_at) }));
 }
 
 /** Reminders about something that moved or ended are no longer true. */

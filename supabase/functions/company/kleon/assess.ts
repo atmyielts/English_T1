@@ -6,7 +6,7 @@ import { activeIndex, advance, type Answers, cleanAnswers, closeAll, createSecti
 import { check, CompanyError, type Ctx } from '../types.ts';
 import { type Candidate, changed, fetchAll, moveTo, type Vacancy } from './common.ts';
 import type { HiringStep, QuestionItem, QuestionType, TestSkill } from './model.ts';
-import { type Band, cleanResponse, type Frozen, markTest, type TestResult } from './score.ts';
+import { type Band, byHand, cleanResponse, type Frozen, markTest, type TestResult } from './score.ts';
 
 export interface Attempt {
   id: string; org_id: string; candidate_id: string; step_id: string; supervised: boolean; status: 'started' | 'marking' | 'marked';
@@ -16,7 +16,7 @@ export interface Attempt {
 export const ATTEMPT_COLUMNS = 'id,org_id,candidate_id,step_id,supervised,status,questions,responses,rules,result,score,signals,started_at,deadline_at,submitted_at,marked_by';
 type Rules = { kind: 'bank'; skills: TestSkill[]; margin: number } | { kind: 'english'; level: Level };
 /** What happened on the page. A hint for a conversation, never proof of anything. */
-export interface Signals { left?: number; pasted?: number }
+export interface Signals { left?: number; pasted?: number; /** Seconds spent on each question, in their order. */ spent?: number[] }
 export interface EnglishResult { percent: number; band: Band; level: Level; needed: Level; skills: { skill: string; percent: number; level: Level }[]; waiting: 0; results?: Results }
 
 const random = () => crypto.getRandomValues(new Uint32Array(1))[0] / 2 ** 32;
@@ -28,8 +28,8 @@ export const ownSteps = (steps: HiringStep[]) => steps.filter((step) => step.kin
 export const recheckKey = (step: string) => `recheck:${step}`;
 
 /** Picks this person's questions: at random from the approved bank, so neighbours see different ones. */
-async function choose(ctx: Ctx, candidate: Candidate, test: { skills: TestSkill[] }, before: string[]): Promise<Frozen[]> {
-  const bank = await fetchAll<Frozen>(() => ctx.db.from('kleon_questions').select('id,skill,type,points,item,answer').eq('org_id', candidate.org_id).eq('status', 'approved').in('skill', test.skills.map((row) => row.skill)).order('id'), 10_000);
+export async function choose(ctx: Ctx, orgId: string, test: { skills: TestSkill[] }, before: string[]): Promise<Frozen[]> {
+  const bank = await fetchAll<Frozen>(() => ctx.db.from('kleon_questions').select('id,skill,type,points,item,answer').eq('org_id', orgId).eq('status', 'approved').in('skill', test.skills.map((row) => row.skill)).order('id'), 10_000);
   return test.skills.flatMap((rule) => {
     const mine = shuffle(bank.filter((row) => row.skill === rule.skill), random);
     if (mine.length < rule.count) throw new CompanyError('test_not_ready', 'This test is not ready yet. Write to the company.', 409);
@@ -57,7 +57,7 @@ export async function startAttempt(ctx: Ctx, candidate: Candidate, step: HiringS
     const test = check<{ minutes: number; skills: TestSkill[]; review_margin: number } | null>(await ctx.db.from('kleon_tests').select('minutes,skills,review_margin').eq('org_id', candidate.org_id).eq('id', step.ref).maybeSingle());
     if (!test) throw new CompanyError('test_not_ready', 'This test is not ready yet. Write to the company.', 409);
     const seen = all.filter((attempt) => attempt.step_id === step.id && attempt.rules.kind === 'bank').flatMap((attempt) => (attempt.questions as Frozen[]).map((question) => question.id));
-    questions = await choose(ctx, candidate, test, seen); minutes = test.minutes; rules = { kind: 'bank', skills: test.skills, margin: test.review_margin };
+    questions = await choose(ctx, candidate.org_id, test, seen); minutes = test.minutes; rules = { kind: 'bank', skills: test.skills, margin: test.review_margin };
   }
   const deadline_at = new Date(started.getTime() + minutes * 60_000 * (1 + candidate.extra_time_percent / 100)).toISOString();
   const made = await ctx.db.from('kleon_attempts').insert({ ...row, questions, rules, deadline_at }).select(ATTEMPT_COLUMNS).maybeSingle();
@@ -66,13 +66,14 @@ export async function startAttempt(ctx: Ctx, candidate: Candidate, step: HiringS
   return check<Attempt>(made);
 }
 
-export interface PageQuestion { id: string; type: QuestionType; item: QuestionItem; points: number }
+export interface PageQuestion { id: string; type: QuestionType; item: QuestionItem; points: number; skill?: string }
+export const pageQuestion = ({ id, type, item, points, skill }: Frozen): PageQuestion => ({ id, type, item, points, skill });
 /** What the test page may see. Never an answer, a score or a level while the test runs. */
 export function attemptView(attempt: Attempt) {
   const base = { id: attempt.id, status: attempt.status, supervised: attempt.supervised, started_at: attempt.started_at, deadline_at: attempt.deadline_at };
   if (attempt.status !== 'started') return base;
   if (attempt.rules.kind === 'bank') {
-    return { ...base, questions: (attempt.questions as Frozen[]).map(({ id, type, item, points }): PageQuestion => ({ id, type, item, points })), responses: attempt.responses, part: null, last: true };
+    return { ...base, questions: (attempt.questions as Frozen[]).map(pageQuestion), responses: attempt.responses, part: null, last: true };
   }
   const sections = attempt.questions as Section[], at = activeIndex(sections), section = sections[at], ids = pageIds(sections);
   const ask = (question: { id: string; prompt: string; options: string[] }): PageQuestion => ({ id: ids.get(question.id)!, type: 'single_choice', points: 1, item: { stem: { en: question.prompt }, options: question.options.map((text, index) => ({ id: String(index), text: { en: text } })) } });
@@ -103,7 +104,8 @@ function merged(attempt: Attempt, input: unknown): Record<string, unknown> {
 }
 const signalsFrom = (before: Signals, input: unknown): Signals => {
   const given = (input && typeof input === 'object' ? input : {}) as Record<string, unknown>, count = (value: unknown, old = 0) => Math.max(old, Math.min(999, Number.isInteger(value) ? Number(value) : 0));
-  return { left: count(given.left, before.left), pasted: count(given.pasted, before.pasted) };
+  const spent = Array.isArray(given.spent) ? given.spent.slice(0, 80).map((value, index) => Math.max(before.spent?.[index] ?? 0, Math.min(14_400, Math.round(Number(value) || 0)))) : before.spent;
+  return { left: count(given.left, before.left), pasted: count(given.pasted, before.pasted), ...(spent ? { spent } : {}) };
 };
 
 /** Saves answers; the page calls this as the person works. */
@@ -160,7 +162,7 @@ export async function settle(ctx: Ctx, attempt: Attempt): Promise<Attempt> {
 /** A person's marks for the written answers. */
 export async function markWritten(ctx: Ctx, attempt: Attempt, input: Record<string, unknown>): Promise<Attempt> {
   if (attempt.rules.kind !== 'bank' || attempt.status === 'started') throw new CompanyError('wrong_state', 'There is nothing to mark here.', 409);
-  const written = (attempt.questions as Frozen[]).filter((question) => question.type === 'written');
+  const written = (attempt.questions as Frozen[]).filter((question) => byHand(question.type));
   const marks: Record<string, { ratio: number; note?: string }> = {};
   for (const question of written) {
     const given = input[question.id] as { points?: Record<string, unknown>; note?: unknown } | undefined;
@@ -185,6 +187,11 @@ export const PROGRESS_COLUMNS = 'id,candidate_id,step_id,status,data,started_at,
 export const progressRows = async (ctx: Pick<Ctx, 'db'>, candidate: Pick<Candidate, 'id' | 'org_id'>): Promise<Progress[]> =>
   check<Progress[]>(await ctx.db.from('kleon_progress').select(PROGRESS_COLUMNS).eq('org_id', candidate.org_id).eq('candidate_id', candidate.id).order('started_at'));
 
+/** Saves what was learnt so far; a finished step keeps what it finished with. */
+export async function saveProgress(ctx: Ctx, candidate: Candidate, step: string, data: Record<string, unknown>): Promise<void> {
+  await setProgress(ctx, candidate, step, 'started');
+  check(await ctx.db.from('kleon_progress').update({ data }).eq('candidate_id', candidate.id).eq('step_id', step).eq('status', 'started'));
+}
 export async function setProgress(ctx: Ctx, candidate: Candidate, step: string, status: Progress['status']): Promise<boolean> {
   const at = ctx.now().toISOString();
   check(await ctx.db.from('kleon_progress').upsert({ org_id: candidate.org_id, candidate_id: candidate.id, step_id: step, status: 'started', data: {}, started_at: at, finished_at: null }, { onConflict: 'candidate_id,step_id', ignoreDuplicates: true }));

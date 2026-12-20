@@ -14,6 +14,7 @@ const HOUR = 3_600_000, DAY = 24 * HOUR;
 const member = (n: number) => `00000000-0000-4000-8000-00000000b00${n}`;
 const PEOPLE = [PERSONAS.owner, PERSONAS.hr, PERSONAS.manager, PERSONAS.employee];
 const NAMES = ['Aziz Karimov', 'Malika Yusupova', 'Timur Sadykov', 'Nodira Ergasheva', 'Anvar Kholmatov', 'Olga Petrova', 'Sardor Mirzaev', 'Kamola Ismoilova', 'Farrukh Ahmedov', 'Zarina Usmonova', 'Alisher Qodirov', 'Gulnora Saidova', 'Jasur Nazarov', 'Dilfuza Rahimova', 'Viktor Pak', 'Madina Tosheva', 'Bobur Aliyev', 'Lola Hamidova', 'Sherzod Umarov', 'Nigora Azimova', 'Ravshan Yuldashev', 'Feruza Sobirova', 'Artem Li', 'Umida Karimova', 'Otabek Salimov', 'Sevara Nurmatova'];
+const CITIES = ['Tashkent, Sergeli', 'Tashkent, Chilonzor', 'Tashkent, Yunusobod', 'Zangiota', 'Tashkent, Mirzo Ulug‘bek'];
 const SOURCES = ['telegram', 'hh.uz', 'telegram', 'olx', 'friend', 'telegram', 'hh.uz'];
 
 export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<void> {
@@ -49,6 +50,16 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
     await org(hr, 'PATCH', `vacancies/${vacancy}`, { branch: job.branch, about: { ...pack.vacancy.about, pay_from: job.pay[0], pay_to: job.pay[1], schedule: job.schedule }, headcount: job.headcount, budget: job.budget, target_date: iso(job.target), manager_id: member(3) });
     if (key !== 'bank') { await org(hr, 'POST', 'library/approve', { source: pack.source }); jobs[key] = (await org(hr, 'POST', `vacancies/${vacancy}/status`, { action: 'open' })).vacancy; }
   }
+  // A film inside the safety lesson, with two questions. It belongs to SafetyVideos.com and is only linked.
+  const safety = (await org(hr, 'GET', 'library')).lessons.find((row: Any) => row.id === jobs.warehouse.steps.find((step: Any) => step.kind === 'lesson').ref), { row: lesson } = await org(hr, 'GET', `library/lessons/${safety.id}`), two = (right: Any, wrong: Any) => [{ id: 'a', text: right }, { id: 'b', text: wrong }];
+  const at3 = lesson.blocks.findIndex((block: Any, index: number) => index > 0 && block.type === 'chapter');
+  await org(hr, 'PUT', `library/lessons/${safety.id}`, { ...lesson, minutes: 12, approve: true, blocks: [...lesson.blocks.slice(0, at3),
+    { type: 'chapter', text: { en: 'See it for yourself', ru: 'Посмотрите сами', uz: 'O‘zingiz ko‘ring' } },
+    { type: 'video', url: 'https://www.youtube.com/watch?v=DEo5SXiNjPw', text: { en: 'Forklifts and people on foot', ru: 'Погрузчики и пешеходы', uz: 'Yuklagich va piyodalar' }, stops: [
+      { id: 's1', at: 20, stem: { en: 'Who must look out: the driver or the person on foot?', ru: 'Кто должен смотреть по сторонам: водитель или пешеход?', uz: 'Kim ehtiyot bo‘lishi kerak: haydovchimi yoki piyodami?' }, options: two({ en: 'Both', ru: 'Оба', uz: 'Ikkalasi ham' }, { en: 'Only the driver', ru: 'Только водитель', uz: 'Faqat haydovchi' }), correct: 'a' },
+      { id: 's2', at: 60, stem: { en: 'When do you cross in front of a forklift?', ru: 'Когда можно пройти перед погрузчиком?', uz: 'Yuklagich oldidan qachon o‘tish mumkin?' }, options: two({ en: 'When it has stopped and the driver has seen me', ru: 'Когда он остановился и водитель меня увидел', uz: 'U to‘xtab, haydovchi meni ko‘rgach' }, { en: 'When I think I have time', ru: 'Когда кажется, что успею', uz: 'Ulguraman deb o‘ylaganimda' }), correct: 'a' }] }, ...lesson.blocks.slice(at3)] });
+  await org(hr, 'PATCH', `vacancies/${jobs.warehouse.id}`, { form: { fields: { city: { when: 'apply', required: true }, experience: { when: 'apply', required: true }, telegram: { when: 'apply', required: false }, last_job: { when: 'room', required: false }, languages: { when: 'room', required: false }, licence: { when: 'room', required: false }, shifts: { when: 'room', required: true }, start_on: { when: 'room', required: true }, birth_date: { when: 'contract', required: true }, address: { when: 'contract', required: true } },
+    questions: [{ id: 'q1', type: 'one', when: 'apply', required: true, label: { en: 'How will you get to Sergeli?', ru: 'Как вы будете добираться до Сергели?', uz: 'Sergeliga qanday kelasiz?' }, options: [{ id: 'a', text: { en: 'On foot or by bike', ru: 'Пешком или на велосипеде', uz: 'Piyoda yoki velosipedda' } }, { id: 'b', text: { en: 'By bus or metro', ru: 'Автобус или метро', uz: 'Avtobus yoki metroda' } }, { id: 'c', text: { en: 'By car', ru: 'На машине', uz: 'Mashinada' } }] }] } });
   await org(hr, 'PATCH', 'settings', { approvals: { offer: [member(1)] }, defaults: { privacy_contact: 'hr@samo.example' } });
   for (const who of [hr, boss, worker]) await org(who, 'PUT', 'availability', { windows: [1, 2, 3, 4, 5].map((day) => ({ day, from: '10:00', to: '17:00' })), buffer_minutes: 10 });
   await org(hr, 'POST', `vacancies/${jobs.warehouse.id}/costs`, { category: 'advert', amount: 900_000, source: 'telegram', spent_on: iso(-33) });
@@ -59,7 +70,7 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
   for (const key of ['warehouse', 'shop'] as const) plans[key] = library.interviews.find((row: Any) => row.id === jobs[key].steps.find((step: Any) => step.kind === 'interview').ref);
 
   const apply = async (index: number, key: 'warehouse' | 'shop', more: object = {}) => {
-    const answer = await call(null, 'POST', `public/kleon/vacancies/${jobs[key].slug}/apply`, { name: NAMES[index], phone: `+99890${String(1000000 + index * 13577)}`, locale: ['uz', 'ru', 'uz', 'en'][index % 4], channel: index % 5 === 3 ? 'sms' : 'telegram', source: SOURCES[index % SOURCES.length], adult: true, consent: true, ...more });
+    const answer = await call(null, 'POST', `public/kleon/vacancies/${jobs[key].slug}/apply`, { name: NAMES[index], phone: `+99890${String(1000000 + index * 13577)}`, locale: ['uz', 'ru', 'uz', 'en'][index % 4], channel: index % 5 === 3 ? 'sms' : 'telegram', source: SOURCES[index % SOURCES.length], profile: { fields: { city: CITIES[index % CITIES.length], experience: ['none', 'under1', '1to3', '3to5'][index % 4], ...(index % 2 ? { telegram: `@demo_${index}` } : {}) }, answers: key === 'warehouse' ? { q1: 'abc'[index % 3] } : {} }, adult: true, consent: true, ...more });
     const me = (method: string, path: string, body?: unknown) => call(null, method, `public/kleon/me/${answer.key}${path}`, body);
     return { key: answer.key as string, me, id: db.rows('kleon_candidates').find((row) => row.access_key === answer.key)!.id as string };
   };
@@ -68,7 +79,18 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
     let done = 0;
     for (const step of jobs[key].steps) {
       if (done++ >= stop || step.kind === 'interview') break;
-      if (step.kind === 'lesson') { await person.me('POST', `/steps/${step.id}`, { action: 'done' }); continue; }
+      if (step.kind === 'lesson') {
+        const { blocks } = await person.me('GET', `/steps/${step.id}`), given: Record<string, string[]> = {}, watched: Record<string, number> = {}, wrote: Record<string, string> = {};
+        const tries = (check: Any) => chance() < skill ? [check.correct] : [check.options.find((row: Any) => row.id !== check.correct).id, check.correct];
+        for (const block of blocks as Any[]) {
+          if (block.type === 'check') given[block.id] = tries(block);
+          if (block.type === 'video') { watched[block.id] = 96; for (const stop of block.stops ?? []) given[`${block.id}.${stop.id}`] = tries(stop); }
+          if (block.type === 'ask' && chance() < .7) wrote[block.id] = ['At my last job the back door was blocked with boxes. I would keep it clear and mark the floor.', 'In the shop near my home the floor is wet every morning and there is no sign. I would put one.', 'People ran with trolleys. I would agree on one direction.'][Math.floor(chance() * 3)];
+        }
+        const page = blocks.filter((block: Any) => block.type === 'chapter').length - 1;
+        await person.me('POST', `/steps/${step.id}`, { action: 'done', learnt: { page: Math.max(0, page), seconds: 260 + Math.round(chance() * 400), given, watched, said: [], wrote } });
+        continue;
+      }
       const { attempt } = await person.me('POST', `/steps/${step.id}`, { action: 'start' }), kept = db.rows('kleon_attempts').find((row) => row.id === attempt.id)!, responses: Record<string, unknown> = {};
       for (const { id, type, item, answer } of kept.questions as Any[]) {
         const right = chance() < skill;
@@ -76,7 +98,7 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
           : type === 'scenario' ? Object.entries(answer.scores as Record<string, number>).sort((a, b) => right ? b[1] - a[1] : a[1] - b[1])[right ? 0 : 1][0] : right ? answer.correct[0] : item.options.find((row: Any) => !answer.correct.includes(row.id)).id;
       }
       clock.now = new Date(clock.now!.getTime() + (9 + chance() * 8) * 60_000);
-      await person.me('POST', `/steps/${step.id}`, { action: 'submit', responses, signals: { left: skill < .6 ? 3 : 0, pasted: 0 } });
+      await person.me('POST', `/steps/${step.id}`, { action: 'submit', responses, signals: { left: skill < .6 ? 3 : 0, pasted: 0, spent: (kept.questions as Any[]).map((row) => Math.round((row.type === 'scenario' ? 55 : row.type === 'numeric' ? 48 : 22) * (.7 + chance() * .8))) } });
     }
   };
   const meet = async (id: string, key: 'warehouse' | 'shop', days: number, hour: number, members = [3, 4]) => (await org(hr, 'POST', 'interviews', { candidate_id: id, members: members.map(member), lead: member(3), starts_at: at(work(days), hour).toISOString(), template_id: plans[key].id, step_id: 'meet', place: key === 'warehouse' ? 'Sergeli, warehouse 2' : 'Chilonzor shop, office' })).interview;

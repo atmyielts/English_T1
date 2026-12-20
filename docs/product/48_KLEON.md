@@ -448,7 +448,11 @@ Integrations, ask the handbook, optional webcam stills, several legal entities, 
 | Part | State |
 |---|---|
 | **Site** | Ten pages in English, Russian and Uzbek, for companies and for applicants |
-| **Learn and test** | Lessons; nine question types; tests drawn by skill; written answers marked by a person; English as an adaptive step |
+| **Learn** | Lessons in pages: text, steps, pictures, sound, files, cards, right and wrong, check questions, written tasks. Films play in the page from YouTube, Google Drive, Vimeo, Rutube, Loom or a direct address; YouTube and direct films can stop for a question and can be required viewing. Every lesson reports time, first answers and what people wrote |
+| **Test** | Ten question types, with pictures and films; tests drawn by skill; a room with a clock, a map, marks to come back to and a last look; written answers marked by a person; the company tries its own test; results by question; questions pasted from Excel; English as an adaptive step |
+| **The applicant's room** | One private address with an overview, steps and lessons, interviews, the offer, first days, messages and own details. No account |
+| **Application form** | Each company chooses what to ask and when: at the start, later in the room, or for the contract. Ready fields and its own questions. No photo, gender, marital status or passport number. Erased with the applicant |
+| **Media** | Every film, picture and file in one list. Moving one to our own hosting later is one changed link, everywhere at once |
 | **Interviews** | Templates with competencies, interviewer assignment, free times, invitations, reminders, rescheduling by the applicant, independent scorecards, calendar files and a private calendar address |
 | **Messages** | One timeline per applicant, texts the company can change, a page for the applicant that says what happens next |
 | **Offers** | Templates, approval in order, revisions, expiry, answer by the applicant. Accepted and signed are separate states |
@@ -465,6 +469,10 @@ Integrations, ask the handbook, optional webcam stills, several legal entities, 
 | Two-way calendar | Google or Microsoft credentials. Until then: calendar files, links and a private address to subscribe to |
 | Signing contracts online | A provider valid in Uzbekistan. Until then Kleon records a contract signed on paper or elsewhere |
 | Uploading files | Paid storage. Until then: links |
+
+**In the wider plan, not built yet**
+
+Certificates with an expiry date and refreshers; repeat quizzes after the first days; adding many applicants from a spreadsheet; a QR poster; offering a refused applicant another vacancy; lessons and questions drafted from PDF or Word (pasted text works); role-play; questions to the handbook; work without a connection; practice ratings for supervisors; the fairness screen; results after 90 days; two-step sign-in; links to hh.uz, 1C and similar systems.
 
 ---
 

@@ -4,12 +4,13 @@ import { publicBrand } from '../connect/brand.ts';
 import { contractEnded, ORG_COLUMNS } from '../handler.ts';
 import { check, CompanyError, type Ctx, type OrgRow, type Route } from '../types.ts';
 import { email, obj, oneOf, text } from '../util.ts';
-import { afterStep, attemptsOf, attemptView, finishAttempt, nextPage, ownSteps, type Progress, progressRows, recheckKey, saveAttempt, setProgress, settle, startAttempt } from './assess.ts';
+import { afterStep, attemptsOf, attemptView, finishAttempt, nextPage, ownSteps, type Progress, progressRows, recheckKey, saveAttempt, saveProgress, setProgress, settle, startAttempt } from './assess.ts';
 import { CHANNELS, checkRoom, endInterviews, newCandidate, type Request, REQUEST_COLUMNS } from './candidates.ts';
-import { type Candidate, CANDIDATE_COLUMNS, candidateLink, eraseDay, fetchAll, moveTo, notFound, rateLimit, record, settingsOf, type Vacancy, VACANCY_COLUMNS } from './common.ts';
+import { type Candidate, CANDIDATE_COLUMNS, candidateLink, eraseDay, fetchAll, formOf, moveTo, notFound, rateLimit, record, settingsOf, type Vacancy, VACANCY_COLUMNS } from './common.ts';
 import { eventFor, feed, type InterviewRow, loadInterview, moveByCandidate, slotsFor } from './interviews.ts';
-import { cancelForCandidate, tell } from './messages.ts';
-import { bad, type Block, type HiringStep, LOCALES, OPEN_STAGES, phone } from './model.ts';
+import { cleanLearnt, finishLesson, type Learnt, reportOf } from './learn.ts';
+import { cancelForCandidate, roomMessages, tell } from './messages.ts';
+import { type ApplicationForm, bad, type Block, cleanProfile, FORM_PHASES, type FormPhase, type HiringStep, LOCALES, OPEN_STAGES, phone, type TestSkill, unfilled, type Words } from './model.ts';
 import { answerOffer, dropOffers, expireOffers, type Offer, OFFER_COLUMNS } from './offers.ts';
 import { doItem, ITEM_COLUMNS, itemsOf, itemView, observationsOf, type Plan, PLAN_COLUMNS, type PlanItem } from './onboarding.ts';
 import { calendar } from './schedule.ts';
@@ -63,6 +64,10 @@ async function stepTimes(ctx: Ctx, vacancy: Vacancy): Promise<Map<string, number
 }
 const front = (vacancy: Vacancy) => ({ slug: vacancy.slug, title: vacancy.title, branch: vacancy.branch, about: vacancy.about, languages: vacancy.languages, currency: vacancy.currency });
 
+/** The form as the applicant may see it now: what is for the contract shows only once there is one. */
+const phasesOf = (stage: string): readonly FormPhase[] => ['contract', 'hired'].includes(stage) ? FORM_PHASES : ['apply', 'room'];
+const formFor = (form: ApplicationForm, phases: readonly FormPhase[]): ApplicationForm => ({ fields: Object.fromEntries(Object.entries(form.fields).filter(([, rule]) => phases.includes(rule.when))), questions: form.questions.filter((row) => phases.includes(row.when)) });
+
 /** Own steps in order: the first unfinished one is open, later ones wait. */
 function stepStates(vacancy: Vacancy, progress: Progress[], times: Map<string, number>) {
   const done = new Set(progress.filter((row) => row.status === 'done').map((row) => row.step_id)), next = ownSteps(vacancy.steps).find((step) => !done.has(step.id));
@@ -100,9 +105,9 @@ export const routes: Route[] = [
       const vacancy = check<Vacancy | null>(await ctx.db.from('kleon_vacancies').select(VACANCY_COLUMNS).eq('slug', params.slug).maybeSingle());
       // A draft is nobody's business yet.
       if (!vacancy || vacancy.status === 'draft' || vacancy.status === 'approval') throw notFound('This vacancy');
-      const org = await companyOf(ctx, vacancy.org_id), times = await stepTimes(ctx, vacancy), { retention_months, defaults } = await settingsOf(ctx.db, org.id);
+      const org = await companyOf(ctx, vacancy.org_id), times = await stepTimes(ctx, vacancy), settings = await settingsOf(ctx.db, org.id), { retention_months, defaults } = settings;
       return {
-        company: await faceOf(ctx, org), company_id: org.id, vacancy: front(vacancy), open: vacancy.status === 'open' && working(org, ctx.now()),
+        company: await faceOf(ctx, org), company_id: org.id, vacancy: front(vacancy), open: vacancy.status === 'open' && working(org, ctx.now()), form: formFor(formOf(vacancy, settings), ['apply']),
         steps: vacancy.steps.map((step) => ({ kind: step.kind, title: step.title, minutes: times.get(step.id) ?? null })), notice: { version: CONSENT_VERSION, retention_months, contact: defaults.privacy_contact ?? null },
       };
     },
@@ -118,8 +123,9 @@ export const routes: Route[] = [
       if (vacancy.status !== 'open' || !working(org, ctx.now())) throw new CompanyError('closed', 'This vacancy is closed.', 409);
       const person = { name: text(input.name, 'name', { min: 2, max: 120 }), phone: phone(input.phone), email: email(input.email, 'email', true), locale: agreed.locale, channel: oneOf(input.channel, CHANNELS, 'channel', 'telegram'), source: sourceName(input.source) };
       if (person.channel === 'email' && !person.email) throw bad('email', 'Write your email address.');
-      await checkRoom(ctx, org.id, (await settingsOf(ctx.db, org.id)).candidates_limit);
-      const made = await ctx.db.from('kleon_candidates').insert({ ...newCandidate(ctx, vacancy, person, agreed), support: text(input.support, 'support', { max: 500, optional: true }) }).select(CANDIDATE_COLUMNS).maybeSingle();
+      const settings = await settingsOf(ctx.db, org.id), profile = cleanProfile(formOf(vacancy, settings), input.profile, null, ['apply'], true);
+      await checkRoom(ctx, org.id, settings.candidates_limit);
+      const made = await ctx.db.from('kleon_candidates').insert({ ...newCandidate(ctx, vacancy, person, agreed, profile), support: text(input.support, 'support', { max: 500, optional: true }) }).select(CANDIDATE_COLUMNS).maybeSingle();
       // The link is not shown: whoever typed this number may not be its owner.
       if (made.error?.code === '23505') throw new CompanyError('already_applied', 'This phone number has already applied for this job. Open the personal link you received, or ask the company to send it again.', 409);
       const candidate = check<Candidate>(made);
@@ -134,18 +140,19 @@ export const routes: Route[] = [
     // The status page: where things stand and what happens next.
     method: 'GET', path: 'public/kleon/me/:key', access: 'public',
     async handle(ctx, params) {
-      const { candidate, vacancy, org } = await mine(ctx, params.key, false), { retention_months, defaults } = await settingsOf(ctx.db, org.id);
+      const { candidate, vacancy, org } = await mine(ctx, params.key, false), settings = await settingsOf(ctx.db, org.id), { retention_months, defaults } = settings;
       await expireOffers(ctx, org.id);
       const progress = await progressRows(ctx, candidate), attempts = await Promise.all((await attemptsOf(ctx, candidate)).map((row) => settle(ctx, row)));
       const interviews = check<InterviewRow[]>(await ctx.db.from('kleon_interviews').select('*').eq('org_id', org.id).eq('candidate_id', candidate.id).order('starts_at'));
       const offers = check<Offer[]>(await ctx.db.from('kleon_offers').select(OFFER_COLUMNS).eq('org_id', org.id).eq('candidate_id', candidate.id).in('status', ['sent', 'accepted', 'declined', 'expired']).order('revision', { ascending: false }));
       const refusal = candidate.stage === 'rejected' ? check<{ reasons: string; decided_name: string | null; created_at: string }[]>(await ctx.db.from('kleon_decisions').select('reasons,decided_name,created_at').eq('org_id', org.id).eq('candidate_id', candidate.id).eq('outcome', 'reject').order('created_at', { ascending: false }).limit(1))[0] : null;
       const plan = check<Plan | null>(await ctx.db.from('kleon_plans').select(PLAN_COLUMNS).eq('org_id', org.id).eq('candidate_id', candidate.id).maybeSingle());
-      const offer = offers[0];
+      const offer = offers[0], phases = phasesOf(candidate.stage), form = formOf(vacancy, settings), studied = new Map(progress.map((row) => [row.step_id, row.data as { learnt?: Learnt }]));
       return {
         company: await faceOf(ctx, org), vacancy: front(vacancy), person: { name: candidate.name, phone: candidate.phone, email: candidate.email, locale: candidate.locale, channel: candidate.channel },
         consented: Boolean(candidate.consent.at), notice: { version: CONSENT_VERSION, retention_months, contact: defaults.privacy_contact ?? null },
-        stage: candidate.stage, stage_at: candidate.stage_at, applied_at: candidate.created_at, steps: stepStates(vacancy, progress, await stepTimes(ctx, vacancy)),
+        stage: candidate.stage, stage_at: candidate.stage_at, applied_at: candidate.created_at, steps: stepStates(vacancy, progress, await stepTimes(ctx, vacancy)).map((step) => ({ ...step, page: studied.get(step.id)?.learnt?.page ?? null })),
+        form: formFor(form, phases), profile: candidate.profile ?? { fields: {}, answers: {} }, missing: unfilled(form, candidate.profile, phases), messages: candidate.consent.at ? await roomMessages(ctx, candidate) : [],
         results: attempts.filter((row) => row.status === 'marked' && row.result).map((row) => ({ step: row.step_id, supervised: row.supervised, percent: row.result!.percent, level: 'level' in row.result! ? row.result.level : null, skills: row.result!.skills.map((skill) => ({ skill: skill.skill, percent: skill.percent })) })),
         interviews: interviews.map((row) => ({ id: row.id, title: row.title, mode: row.mode, place: row.place, starts_at: row.starts_at, ends_at: row.ends_at, status: row.status, confirmed: Boolean(row.confirmed_at), asked: row.change_request, can_move: row.status === 'scheduled' && row.moves < 2 })),
         offer: offer ? { id: offer.id, position: offer.position, salary: offer.salary, currency: offer.currency, pay_period: offer.pay_period, terms: offer.terms, start_date: offer.start_date, body: offer.body, status: offer.status, expires_at: offer.expires_at, contract_status: offer.contract_status, briefing_on: offer.briefing_on } : null,
@@ -169,33 +176,69 @@ export const routes: Route[] = [
     },
   },
   {
+    // Their own details, filled in bit by bit. The phone number is how we know them, so it is
+    // changed by asking the company.
+    method: 'POST', path: 'public/kleon/me/:key/profile', access: 'public',
+    async handle(ctx, params, body) {
+      const { candidate, vacancy, org } = await mine(ctx, params.key), input = obj(body), patch: Record<string, unknown> = {};
+      if (['rejected', 'withdrawn'].includes(candidate.stage)) throw new CompanyError('wrong_state', 'This application is finished.', 409);
+      if (input.profile !== undefined) patch.profile = cleanProfile(formOf(vacancy, await settingsOf(ctx.db, org.id)), input.profile, candidate.profile, phasesOf(candidate.stage), false);
+      if (input.name !== undefined) patch.name = text(input.name, 'name', { min: 2, max: 120 });
+      if (input.email !== undefined) patch.email = email(input.email, 'email', true);
+      if (input.locale !== undefined) patch.locale = oneOf(input.locale, LOCALES, 'locale');
+      if (input.channel !== undefined) patch.channel = oneOf(input.channel, CHANNELS, 'channel');
+      if ((patch.channel ?? candidate.channel) === 'email' && !(patch.email === undefined ? candidate.email : patch.email)) throw bad('email', 'Write your email address.');
+      if (Object.keys(patch).length) {
+        check(await ctx.db.from('kleon_candidates').update(patch).eq('id', candidate.id));
+        await record(ctx, candidate, 'edited', { fields: Object.keys(patch) });
+      }
+      return { ok: true };
+    },
+  },
+  {
+    // They opened their messages.
+    method: 'POST', path: 'public/kleon/me/:key/read', access: 'public',
+    async handle(ctx, params) {
+      const { candidate } = await mine(ctx, params.key);
+      check(await ctx.db.from('kleon_messages').update({ read_at: ctx.now().toISOString() }).eq('candidate_id', candidate.id).in('status', ['manual', 'sending', 'sent', 'failed']).is('read_at', null));
+      return { ok: true };
+    },
+  },
+  {
     method: 'GET', path: 'public/kleon/me/:key/steps/:step', access: 'public',
     async handle(ctx, params) {
-      const { candidate, vacancy } = await mine(ctx, params.key), { step, supervised } = await openStep(ctx, candidate, vacancy, params.step);
+      const { candidate, vacancy } = await mine(ctx, params.key), { step, supervised, done, row } = await openStep(ctx, candidate, vacancy, params.step);
+      const company = await faceOf(ctx, await companyOf(ctx, candidate.org_id));
       if (step.kind === 'lesson') {
-        const lesson = check<{ blocks: Block[]; minutes: number } | null>(await ctx.db.from('kleon_lessons').select('blocks,minutes').eq('org_id', candidate.org_id).eq('id', step.ref).maybeSingle());
-        if (!lesson) throw notFound('This lesson');
-        return { step, blocks: lesson.blocks, minutes: lesson.minutes };
+        const { blocks, minutes } = await lessonOf(ctx, candidate, step), learnt = row?.data.learnt as Learnt | undefined;
+        return { step, company, blocks, minutes, done, learnt: cleanLearnt(blocks, learnt, learnt) };
       }
-      if (step.kind === 'info') return { step };
+      if (step.kind === 'info') return { step, company, done };
       const attempt = (await attemptsOf(ctx, candidate)).find((row) => row.step_id === step.id && row.supervised === supervised), minutes = (await stepTimes(ctx, vacancy)).get(step.id) ?? 15;
-      return { step, supervised, minutes: Math.round(minutes * (1 + candidate.extra_time_percent / 100)), attempt: attempt ? attemptView(await settle(ctx, attempt)) : null };
+      const test = step.kind === 'test' ? check<{ intro: Words; skills: TestSkill[] } | null>(await ctx.db.from('kleon_tests').select('intro,skills').eq('org_id', candidate.org_id).eq('id', step.ref).maybeSingle()) : null;
+      return { step, company, done, supervised, ...(test ? { intro: test.intro, parts: test.skills.map(({ skill, count }) => ({ skill, count })) } : {}), minutes: Math.round(minutes * (1 + candidate.extra_time_percent / 100)), attempt: attempt ? attemptView(await settle(ctx, attempt)) : null };
     },
   },
   {
     method: 'POST', path: 'public/kleon/me/:key/steps/:step', access: 'public',
     async handle(ctx, params, body) {
-      const { candidate, vacancy, org } = await mine(ctx, params.key), input = obj(body), action = oneOf(input.action, ['done', 'start', 'save', 'next', 'submit'] as const, 'action');
+      const { candidate, vacancy, org } = await mine(ctx, params.key), input = obj(body), action = oneOf(input.action, ['done', 'learn', 'start', 'save', 'next', 'submit'] as const, 'action');
       still(candidate);
-      const { step, supervised } = await openStep(ctx, candidate, vacancy, params.step), test = step.kind === 'test' || step.kind === 'english';
+      const { step, supervised, done, row } = await openStep(ctx, candidate, vacancy, params.step), test = step.kind === 'test' || step.kind === 'english';
       const close = async () => {
         if (await setProgress(ctx, candidate, supervised ? recheckKey(step.id) : step.id, 'done')) await record(ctx, candidate, 'step_done', { step: step.id, title: step.title, ...(supervised ? { supervised } : {}) }, true);
         const after = await afterStep(ctx, candidate, vacancy);
         return after.stage;
       };
-      if (action === 'done') {
+      if (action === 'done' || action === 'learn') {
         if (test) throw new CompanyError('wrong_state', 'Finish the test first.', 409);
-        return { stage: await close() };
+        if (step.kind === 'lesson' && !done) {
+          const { blocks } = await lessonOf(ctx, candidate, step), learnt = cleanLearnt(blocks, input.learnt, row?.data.learnt as Learnt | undefined);
+          if (action === 'done') finishLesson(blocks, learnt);
+          await saveProgress(ctx, candidate, step.id, { learnt, ...(action === 'done' ? { report: reportOf(blocks, learnt) } : {}) });
+          if (action === 'learn' && candidate.stage === 'applied') await afterStep(ctx, candidate, vacancy);
+        }
+        return action === 'learn' ? { ok: true } : { stage: await close() };
       }
       if (!test) throw new CompanyError('wrong_state', 'This step is not a test.', 409);
       if (action === 'start') {
@@ -312,10 +355,15 @@ export const routes: Route[] = [
 const file = (body: string) => new Response(body, { headers: { 'Content-Type': 'text/calendar; charset=utf-8', 'Content-Disposition': 'inline; filename="kleon.ics"', 'Cache-Control': 'private, max-age=300' } });
 
 /** The step a person may open: the next one, a finished one, or a re-check the company asked for. */
-async function openStep(ctx: Ctx, candidate: Candidate, vacancy: Vacancy, id: string): Promise<{ step: HiringStep; supervised: boolean }> {
+async function openStep(ctx: Ctx, candidate: Candidate, vacancy: Vacancy, id: string): Promise<{ step: HiringStep; supervised: boolean; done: boolean; row: Progress | undefined }> {
   const step = ownSteps(vacancy.steps).find((row) => row.id === id), progress = await progressRows(ctx, candidate);
   const state = stepStates(vacancy, progress, new Map()).find((row) => row.id === id);
   if (!step || !state) throw notFound('This step');
   if (state.state === 'later') throw new CompanyError('not_yet', 'Finish the steps before this one first.', 409);
-  return { step, supervised: state.recheck };
+  return { step, supervised: state.recheck, done: state.state === 'done', row: progress.find((one) => one.step_id === id) };
+}
+async function lessonOf(ctx: Ctx, candidate: Candidate, step: HiringStep): Promise<{ blocks: Block[]; minutes: number }> {
+  const lesson = check<{ blocks: Block[]; minutes: number } | null>(await ctx.db.from('kleon_lessons').select('blocks,minutes').eq('org_id', candidate.org_id).eq('id', step.ref).maybeSingle());
+  if (!lesson) throw notFound('This lesson');
+  return lesson;
 }

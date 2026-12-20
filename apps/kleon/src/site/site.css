@@ -15,9 +15,6 @@
 @media (prefers-reduced-motion: no-preference) { .sheet[open] { animation: sheet .7s var(--ease); } .sheet[open] nav a { animation: come .9s var(--ease) both; } .sheet nav a:nth-child(2) { animation-delay: .06s; } .sheet nav a:nth-child(3) { animation-delay: .12s; } .sheet nav a:nth-child(4) { animation-delay: .18s; } .sheet nav a:nth-child(5) { animation-delay: .24s; } @keyframes sheet { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } } }
 
 /* The way forward: a pill and its round arrow, which drift apart under the pointer. */
-:is(.site, .gate, .person, .top) .btn.main.go { gap: 0; padding: 0; border: 0; min-height: 0; background: none; color: var(--go-ink); } .btn.go .lbl { display: grid; place-items: center; min-height: 46px; padding: .4rem 1.4rem; border-radius: 99px; background: var(--go); font-weight: 600; letter-spacing: -.015em; transition: background-color .5s; }
-:is(.site, .gate, .person, .top) .btn.go .arrow { width: 46px; height: 46px; margin: 0; background: var(--go); color: inherit; transition: translate .7s var(--ease), background-color .5s; } .btn.go .arrow svg { transition: rotate .7s var(--ease); }
-@media (hover: hover) { .btn.go:not(:disabled):hover { background: none !important; } .btn.go:not(:disabled):hover :is(.lbl, .arrow) { background: var(--go-over, var(--ink)); color: var(--go-over-ink, var(--ground)); } .btn.go:hover .arrow { translate: 5px 0; } .btn.go:hover .arrow svg { rotate: 45deg; } }
 .site .btn.huge .lbl { min-height: 84px; padding-inline: 2.7rem; font-size: 1.4rem; } .site .btn.huge .arrow { width: 84px; height: 84px; } .btn.huge .arrow svg { width: 26px; height: 26px; }
 
 .site { --floor: var(--ground); display: flow-root; min-height: 100svh; overflow-x: clip; background: var(--floor); transition: background-color 1s var(--ease), color 1s var(--ease); }

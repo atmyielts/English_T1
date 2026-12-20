@@ -1,9 +1,9 @@
 // Vacancies: who owns them, what they need before anyone can apply, approval, targets, money.
 import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { int, isCalendarDate, obj, oneOf, text, uuid } from '../util.ts';
-import { type Candidate, changed, colleague, eraseDay, fetchAll, forbidden, isOpen, isHr, myVacancies, own, requireHr, runs, settingsOf, type Vacancy, VACANCY_COLUMNS, vacancyOf } from './common.ts';
+import { type Candidate, changed, colleague, eraseDay, fetchAll, forbidden, formOf, isOpen, isHr, myVacancies, own, requireHr, runs, settingsOf, type Vacancy, VACANCY_COLUMNS, vacancyOf } from './common.ts';
 import { slugFor } from './library.ts';
-import { amount, cleanAbout, cleanSteps, list, type Locale, LOCALES, type TestSkill } from './model.ts';
+import { amount, cleanAbout, cleanForm, cleanSteps, list, type Locale, LOCALES, type TestSkill } from './model.ts';
 
 export const CURRENCIES = ['UZS', 'USD', 'EUR', 'RUB', 'KZT'] as const;
 export const day = (value: unknown, field: string): string | null => {
@@ -17,6 +17,7 @@ async function cleanVacancy(ctx: Ctx, body: unknown, before: Vacancy | null) {
   if (given('title')) out.title = text(input.title, 'title', { min: 2, max: 120 });
   if (given('branch')) out.branch = text(input.branch, 'branch', { max: 120, optional: true });
   if (given('about')) out.about = cleanAbout(input.about);
+  if (input.form !== undefined) out.form = input.form === null ? null : cleanForm(input.form);
   if (given('languages')) {
     const languages = [...new Set(list(input.languages ?? [...LOCALES], 'languages', { min: 1, max: 3 }).map((value) => oneOf(value, LOCALES, 'languages')))] as Locale[];
     out.languages = languages;
@@ -138,7 +139,7 @@ export const routes: Route[] = [
       const vacancy = await vacancyOf(ctx, params.vacancy), money = runs(ctx, vacancy);
       const costs = money ? await fetchAll(() => ctx.db.from('kleon_costs').select('id,category,source,amount,spent_on,note,created_at').eq('org_id', ctx.org!.id).eq('vacancy_id', vacancy.id).order('spent_on', { ascending: false }).order('id'), 2000) : [];
       const progress = (await progressOf(ctx, [vacancy])).get(vacancy.id)!;
-      return { vacancy: money ? vacancy : { ...vacancy, budget: null }, problems: ['draft', 'approval', 'paused'].includes(vacancy.status) ? await readiness(ctx, vacancy) : [], approvals: await approvalsOf(ctx, 'vacancy', vacancy.id), costs, progress: money ? progress : { ...progress, spent: 0 }, may: { edit: money, approve_first: Boolean((await settingsOf(ctx.db, ctx.org!.id)).approvals.vacancy?.length) } };
+      return { vacancy: { ...vacancy, budget: money ? vacancy.budget : null, form: formOf(vacancy, await settingsOf(ctx.db, ctx.org!.id)) }, problems: ['draft', 'approval', 'paused'].includes(vacancy.status) ? await readiness(ctx, vacancy) : [], approvals: await approvalsOf(ctx, 'vacancy', vacancy.id), costs, progress: money ? progress : { ...progress, spent: 0 }, may: { edit: money, approve_first: Boolean((await settingsOf(ctx.db, ctx.org!.id)).approvals.vacancy?.length) } };
     },
   },
   {
@@ -155,6 +156,11 @@ export const routes: Route[] = [
       const patch = await cleanVacancy(ctx, body, before);
       if (!isHr(ctx) && ('owner_id' in patch || 'budget' in patch)) throw forbidden();
       const vacancy = check<Vacancy>(await ctx.db.from('kleon_vacancies').update(patch).eq('org_id', ctx.org!.id).eq('id', before.id).select(VACANCY_COLUMNS).single());
+      // "Use this form for new vacancies too."
+      if (patch.form && input.form_default === true) {
+        requireHr(ctx);
+        check(await ctx.db.from('kleon_settings').upsert({ org_id: ctx.org!.id, defaults: { ...(await settingsOf(ctx.db, ctx.org!.id)).defaults, form: patch.form } }, { onConflict: 'org_id' }));
+      }
       await ctx.audit('kleon.vacancy_edit', before.id, { fields: Object.keys(patch) });
       return { vacancy };
     },

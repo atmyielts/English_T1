@@ -17,10 +17,11 @@ export const MOVABLE = ['applied', 'assessment', 'review', 'interview', 'decisio
 /** Hours in a stage before it counts as overdue, until the company sets its own. */
 export const DEFAULT_SLA: Record<string, number> = { applied: 48, assessment: 120, review: 48, interview: 120, decision: 48, offer: 72, contract: 120, feedback: 24 };
 
-export const QUESTION_TYPES = ['single_choice', 'multi_choice', 'true_false', 'numeric', 'ordering', 'matching', 'short_answer', 'scenario', 'written'] as const;
+export const QUESTION_TYPES = ['single_choice', 'multi_choice', 'true_false', 'numeric', 'ordering', 'matching', 'short_answer', 'scenario', 'written', 'link'] as const;
 export type QuestionType = (typeof QUESTION_TYPES)[number];
 export interface Option { id: string; text: Words }
-export interface QuestionItem { stem: Words; case?: Words; picture?: string; unit?: string; options?: Option[]; left?: Option[]; right?: Option[] }
+/** `video` is any link the page can play: YouTube, Google Drive, a film or a sound file. */
+export interface QuestionItem { stem: Words; case?: Words; picture?: string; video?: string; unit?: string; options?: Option[]; left?: Option[]; right?: Option[] }
 export interface QuestionAnswer {
   correct?: string[]; value?: number | boolean; tolerance?: number; order?: string[]; pairs?: Record<string, string>; accept?: string[];
   /** Situational questions: every option earns something from 0 to 100. */
@@ -30,11 +31,25 @@ export interface QuestionAnswer {
 }
 export interface Question { skill: string; type: QuestionType; item: QuestionItem; answer: QuestionAnswer; points: number }
 
-export type Block =
+export interface Check { stem: Words; options: Option[]; correct: string; explain?: Words }
+/** A question that stops the film at `at` seconds. */
+export interface Stop extends Check { id: string; at: number }
+/** One piece of a lesson. `id` stays with it when it moves, so progress stays right. */
+export type Block = { id?: string } & (
+  /** Starts a new page of the lesson. */
+  | { type: 'chapter'; text: Words }
   | { type: 'text' | 'warning'; text: Words }
   | { type: 'steps'; items: Words[] }
-  | { type: 'picture' | 'video'; url: string; text: Words }
-  | { type: 'check'; stem: Words; options: Option[]; correct: string; explain?: Words };
+  | { type: 'picture' | 'audio' | 'file'; url: string; text: Words }
+  /** `must`: the person has to watch it to the end. `script`: the same in writing. */
+  | { type: 'video'; url: string; text: Words; must?: boolean; stops?: Stop[]; script?: Words }
+  | { type: 'cards'; items: { front: Words; back: Words }[] }
+  | { type: 'compare'; good: Words[]; bad: Words[] }
+  | { type: 'check' } & Check
+  /** A written answer the company reads. */
+  | { type: 'ask'; stem: Words; required: boolean }
+);
+export const blockId = (block: Block, index: number): string => block.id ?? `b${index + 1}`;
 
 export const ENGLISH_LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1'] as const;
 export interface HiringStep {
@@ -119,6 +134,7 @@ export function cleanQuestion(body: unknown): Question {
   const situation = words(item.case, 'item.case', { max: 3000, optional: true });
   if (Object.keys(situation).length) clean.case = situation;
   if (item.picture) clean.picture = link(item.picture, 'item.picture');
+  if (item.video) clean.video = link(item.video, 'item.video');
   const key: QuestionAnswer = {};
   const explain = words(answer.explain, 'answer.explain', { max: 1500, optional: true });
   if (Object.keys(explain).length) key.explain = explain;
@@ -163,21 +179,123 @@ export function cleanQuestion(body: unknown): Question {
   return { skill: text(input.skill, 'skill', { min: 1, max: 80 })!, type, item: clean, answer: key, points: amount(input.points ?? 1, 'points', { min: 0.25, max: 100 })! };
 }
 
-export function cleanBlocks(value: unknown): Block[] {
-  return list(value, 'blocks', { min: 1, max: 60 }).map((entry, index): Block => {
-    const row = obj(entry), field = `blocks[${index}]`;
-    const type = oneOf(row.type, ['text', 'warning', 'steps', 'picture', 'video', 'check'] as const, `${field}.type`);
-    if (type === 'steps') return { type, items: list(row.items, `${field}.items`, { min: 1, max: 30 }).map((line, at) => words(line, `${field}.items[${at}]`, { max: 1000 })) };
-    if (type === 'picture' || type === 'video') return { type, url: link(row.url, `${field}.url`), text: words(row.text, `${field}.text`, { max: 600 }) };
-    if (type === 'check') {
-      const choices = options(row.options, `${field}.options`, 2, 6);
-      if (!choices.some((choice) => choice.id === row.correct)) throw bad(`${field}.correct`, 'Mark the right option.');
-      const explain = words(row.explain, `${field}.explain`, { max: 1000, optional: true });
-      return { type, stem: words(row.stem, `${field}.stem`, { max: 1000 }), options: choices, correct: String(row.correct), ...(Object.keys(explain).length ? { explain } : {}) };
-    }
-    return { type, text: words(row.text, `${field}.text`, { max: 6000 }) };
-  });
+function cleanCheck(row: Record<string, unknown>, field: string): Check {
+  const choices = options(row.options, `${field}.options`, 2, 6);
+  if (!choices.some((choice) => choice.id === row.correct)) throw bad(`${field}.correct`, 'Mark the right option.');
+  const explain = words(row.explain, `${field}.explain`, { max: 1000, optional: true });
+  return { stem: words(row.stem, `${field}.stem`, { max: 1000 }), options: choices, correct: String(row.correct), ...(Object.keys(explain).length ? { explain } : {}) };
 }
+const BLOCKS = ['chapter', 'text', 'warning', 'steps', 'picture', 'audio', 'file', 'video', 'cards', 'compare', 'check', 'ask'] as const;
+export function cleanBlocks(value: unknown): Block[] {
+  const lines = (from: unknown, field: string) => list(from, field, { min: 1, max: 30 }).map((line, at) => words(line, `${field}[${at}]`, { max: 1000 }));
+  const body = (row: Record<string, unknown>, field: string): Block => {
+    const type = oneOf(row.type, BLOCKS, `${field}.type`);
+    if (type === 'steps') return { type, items: lines(row.items, `${field}.items`) };
+    if (type === 'compare') return { type, good: lines(row.good, `${field}.good`), bad: lines(row.bad, `${field}.bad`) };
+    if (type === 'cards') return { type, items: list(row.items, `${field}.items`, { min: 1, max: 20 }).map((card, at) => ({ front: words(obj(card).front, `${field}.items[${at}].front`, { max: 300 }), back: words(obj(card).back, `${field}.items[${at}].back`, { max: 1000 }) })) };
+    if (type === 'picture' || type === 'audio' || type === 'file') return { type, url: link(row.url, `${field}.url`), text: words(row.text, `${field}.text`, { max: 600 }) };
+    if (type === 'video') {
+      const script = words(row.script, `${field}.script`, { max: 20_000, optional: true });
+      const stops = list(row.stops ?? [], `${field}.stops`, { max: 20 }).map((entry, at): Stop => {
+        const stop = obj(entry), here = `${field}.stops[${at}]`;
+        return { id: slugId(stop.id ?? `s${at + 1}`, `${here}.id`), at: int(stop.at, `${here}.at`, { min: 1, max: 14_400 })!, ...cleanCheck(stop, here) };
+      }).sort((a, b) => a.at - b.at);
+      distinct(stops.map((stop) => stop.id), `${field}.stops`);
+      return { type, url: link(row.url, `${field}.url`), text: words(row.text, `${field}.text`, { max: 600 }), ...(flag(row.must) ? { must: true } : {}), ...(stops.length ? { stops } : {}), ...(Object.keys(script).length ? { script } : {}) };
+    }
+    if (type === 'check') return { type, ...cleanCheck(row, field) };
+    if (type === 'ask') return { type, stem: words(row.stem, `${field}.stem`, { max: 1000 }), required: flag(row.required, true) };
+    return { type, text: words(row.text, `${field}.text`, { max: type === 'chapter' ? 160 : 6000 }) };
+  };
+  const rows = list(value, 'blocks', { min: 1, max: 80 }).map(obj), taken = new Set(rows.map((row) => row.id).filter((id) => typeof id === 'string'));
+  let next = 1;
+  const fresh = () => { while (taken.has(`b${next}`)) next++; taken.add(`b${next}`); return `b${next}`; };
+  const out = rows.map((row, index): Block => ({ id: row.id === undefined ? fresh() : slugId(row.id, `blocks[${index}].id`), ...body(row, `blocks[${index}]`) }));
+  distinct(out.map((row) => row.id!), 'blocks');
+  return out;
+}
+
+// ---------- What applicants tell about themselves ----------
+// The company chooses what it asks and when. Some things are nobody's business before there is
+// an offer: those can be asked only once it has been accepted, for the contract.
+export const FORM_PHASES = ['apply', 'room', 'contract'] as const;
+export type FormPhase = (typeof FORM_PHASES)[number];
+type FieldType = 'text' | 'long' | 'phone' | 'date' | 'number' | 'link' | 'one' | 'many';
+export interface FieldKind { type: FieldType; group: 'contact' | 'work' | 'terms' | 'contract'; options?: readonly string[] }
+export const PROFILE_FIELDS = {
+  city: { type: 'text', group: 'contact' }, telegram: { type: 'text', group: 'contact' }, phone2: { type: 'phone', group: 'contact' },
+  experience: { type: 'one', group: 'work', options: ['none', 'under1', '1to3', '3to5', 'over5'] }, last_job: { type: 'text', group: 'work' }, education: { type: 'one', group: 'work', options: ['school', 'college', 'bachelor', 'master', 'other'] }, study: { type: 'text', group: 'work' },
+  languages: { type: 'many', group: 'work', options: ['uz', 'ru', 'en', 'kaa', 'tg', 'other'] }, licence: { type: 'many', group: 'work', options: ['A', 'B', 'C', 'D', 'E', 'forklift'] }, cv: { type: 'link', group: 'work' }, about: { type: 'long', group: 'work' },
+  start_on: { type: 'date', group: 'terms' }, shifts: { type: 'many', group: 'terms', options: ['day', 'evening', 'night', 'weekend'] }, pay_wish: { type: 'number', group: 'terms' },
+  birth_date: { type: 'date', group: 'contract' }, address: { type: 'long', group: 'contract' }, emergency: { type: 'text', group: 'contract' },
+} as const satisfies Record<string, FieldKind>;
+export type FieldId = keyof typeof PROFILE_FIELDS;
+const FIELD_IDS = Object.keys(PROFILE_FIELDS) as FieldId[];
+export const FORM_TYPES = ['text', 'long', 'number', 'yes_no', 'one', 'many', 'date', 'link'] as const;
+export interface FormQuestion { id: string; type: (typeof FORM_TYPES)[number]; label: Words; hint?: Words; options?: Option[]; required: boolean; when: 'apply' | 'room' }
+export interface ApplicationForm { fields: Partial<Record<FieldId, { when: FormPhase; required: boolean }>>; questions: FormQuestion[] }
+export interface Profile { fields: Partial<Record<FieldId, unknown>>; answers: Record<string, unknown> }
+export const DEFAULT_FORM: ApplicationForm = {
+  fields: { city: { when: 'apply', required: true }, experience: { when: 'apply', required: false }, telegram: { when: 'apply', required: false }, last_job: { when: 'room', required: false }, education: { when: 'room', required: false }, languages: { when: 'room', required: false }, start_on: { when: 'room', required: false }, cv: { when: 'room', required: false }, about: { when: 'room', required: false }, birth_date: { when: 'contract', required: true }, address: { when: 'contract', required: true } },
+  questions: [],
+};
+
+export function cleanForm(value: unknown): ApplicationForm {
+  const input = obj(value), given = obj(input.fields ?? {}), fields: ApplicationForm['fields'] = {};
+  for (const id of FIELD_IDS) {
+    if (!given[id]) continue;
+    const row = obj(given[id]), when = oneOf(row.when, FORM_PHASES, `form.fields.${id}.when`);
+    if ((PROFILE_FIELDS[id].group === 'contract') !== (when === 'contract')) throw bad(`form.fields.${id}`, 'Birth date, address and contacts of relatives are asked only for the contract, after the offer is accepted.');
+    fields[id] = { when, required: flag(row.required) };
+  }
+  const questions = list(input.questions ?? [], 'form.questions', { max: 20 }).map((entry, index): FormQuestion => {
+    const row = obj(entry), field = `form.questions[${index}]`, type = oneOf(row.type, FORM_TYPES, `${field}.type`), hint = words(row.hint, `${field}.hint`, { max: 400, optional: true });
+    return {
+      id: slugId(row.id ?? `q${index + 1}`, `${field}.id`), type, label: words(row.label, `${field}.label`, { max: 300 }), ...(Object.keys(hint).length ? { hint } : {}),
+      ...(type === 'one' || type === 'many' ? { options: options(row.options, `${field}.options`, 2, 15) } : {}), required: flag(row.required), when: oneOf(row.when, ['apply', 'room'] as const, `${field}.when`, 'apply'),
+    };
+  });
+  distinct(questions.map((row) => row.id), 'form.questions');
+  return { fields, questions };
+}
+
+const DATE = /^(19|20)\d{2}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/;
+/** One answer, or undefined when it was left empty. */
+function cleanValue(type: FieldType | 'yes_no', value: unknown, field: string, choices: readonly string[] = []): unknown {
+  if (value === undefined || value === null || value === '' || (Array.isArray(value) && !value.length)) return undefined;
+  switch (type) {
+    case 'phone': return phone(value, field);
+    case 'date': if (typeof value !== 'string' || !DATE.test(value)) throw bad(field, 'Choose a date.'); return value;
+    case 'number': return amount(value, field);
+    case 'link': return link(value, field);
+    case 'yes_no': if (typeof value !== 'boolean') throw bad(field, 'Answer yes or no.'); return value;
+    case 'one': return oneOf(value, choices, field);
+    case 'many': return [...new Set(list(value, field, { max: 15 }).map((one) => oneOf(one, choices, field)))];
+    default: return text(value, field, { max: type === 'long' ? 3000 : 300 });
+  }
+}
+/** Adds what was sent to what is already there. Only what the form asks in `phases` is taken. */
+export function cleanProfile(form: ApplicationForm, value: unknown, before: Profile | null, phases: readonly FormPhase[], strict: boolean): Profile {
+  const input = obj(value ?? {}), fields = obj(input.fields ?? {}), answers = obj(input.answers ?? {}), out: Profile = { fields: { ...before?.fields }, answers: { ...before?.answers } };
+  const put = (into: Record<string, unknown>, id: string, given: unknown, required: boolean, type: FieldType | 'yes_no', field: string, choices?: readonly string[]) => {
+    if (given === undefined && !strict) return;
+    const clean = cleanValue(type, given, field, choices);
+    if (clean !== undefined) into[id] = clean;
+    else if (required && strict) throw bad(field, 'Please answer this one.');
+    else delete into[id];
+  };
+  for (const id of FIELD_IDS) {
+    const rule = form.fields[id], kind: FieldKind = PROFILE_FIELDS[id];
+    if (rule && phases.includes(rule.when)) put(out.fields, id, fields[id], rule.required, kind.type, `fields.${id}`, kind.options);
+  }
+  for (const row of form.questions) if (phases.includes(row.when)) put(out.answers, row.id, answers[row.id], row.required, row.type, `answers.${row.id}`, row.options?.map((one) => one.id));
+  return out;
+}
+/** What the person still has to fill in, by the form's own ids. */
+export const unfilled = (form: ApplicationForm, profile: Profile | null, phases: readonly FormPhase[]): string[] => [
+  ...FIELD_IDS.filter((id) => form.fields[id]?.required && phases.includes(form.fields[id]!.when) && profile?.fields?.[id] === undefined).map((id) => `fields.${id}`),
+  ...form.questions.filter((row) => row.required && phases.includes(row.when) && profile?.answers?.[row.id] === undefined).map((row) => `answers.${row.id}`),
+];
 
 export function cleanSkills(value: unknown): TestSkill[] {
   const out = list(value, 'skills', { min: 1, max: 12 }).map((entry, index) => {

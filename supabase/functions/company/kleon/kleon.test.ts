@@ -56,14 +56,16 @@ async function openJob(world: ReturnType<typeof setup>) {
   const opened = await world.org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' } });
   return opened.vacancy as { id: string; slug: string };
 }
-const person = { name: 'Aziz', phone: '90 123 45 67', locale: 'uz', adult: true, consent: true, source: 'Telegram' };
+const person = { name: 'Aziz', phone: '90 123 45 67', locale: 'uz', adult: true, consent: true, source: 'Telegram', profile: { fields: { city: 'Tashkent' } } };
+/** The lesson's only question, answered right the second time. */
+const LEARNT = { page: 0, seconds: 90, given: { b2: ['b', 'a'] } };
 async function apply(world: ReturnType<typeof setup>, slug: string, change: Record<string, unknown> = {}) {
   const { key } = await world.call('POST', `public/kleon/vacancies/${slug}/apply`, { body: { ...person, ...change } });
   return { key: key as string, me: (path = '', body?: unknown, expect = 200) => world.call(body === undefined ? 'GET' : 'POST', `public/kleon/me/${key}${path}`, { body, expect }) };
 }
 // deno-lint-ignore no-explicit-any
 async function takeTest(me: any, right: boolean) {
-  await me('/steps/learn', { action: 'done' });
+  await me('/steps/learn', { action: 'done', learnt: LEARNT });
   const { attempt } = await me('/steps/test', { action: 'start' });
   // Nothing on the page may give the answers away.
   assert(!JSON.stringify(attempt).includes('correct') && !JSON.stringify(attempt).includes('tolerance'));
@@ -268,7 +270,7 @@ Deno.test('kleon: English is a ready step, adaptive and marked without AI', asyn
 
 Deno.test('kleon: time runs out, reminders become due, offers expire', async () => {
   const world = setup(), { db, org, later } = world, job = await openJob(world), { me } = await apply(world, job.slug);
-  await me('/steps/learn', { action: 'done' });
+  await me('/steps/learn', { action: 'done', learnt: LEARNT });
   await me('/steps/test', { action: 'start' });
   later(1);
   const page = await me('/steps/test', { action: 'save', responses: {} });
@@ -368,4 +370,80 @@ Deno.test('kleon: every starter pack can be added, approved and opened', async (
     const words = JSON.stringify(pack).match(/\{"en":/g)!.length;
     assertEquals([JSON.stringify(pack).match(/","ru":/g)!.length, JSON.stringify(pack).match(/","uz":/g)!.length], [words, words], name);
   }
+});
+
+Deno.test('kleon: a lesson is finished only with its questions answered, its films watched and its tasks written', async () => {
+  const world = setup(), { slug, id: vacancyId } = await openJob(world), lesson = world.db.rows('kleon_lessons')[0], choice = [{ id: 'a', text: en('Stop') }, { id: 'b', text: en('Go on') }];
+  const film = { type: 'video', url: 'https://youtu.be/aaaaaaaaaaa', text: en('A near miss'), must: true, stops: [{ at: 40, stem: en('What now?'), options: choice, correct: 'a' }] };
+  const { row } = await world.org('PUT', `library/lessons/${lesson.id}`, { body: { title: lesson.title, minutes: 6, approve: true, blocks: [{ type: 'chapter', text: en('Watch') }, film, { type: 'chapter', text: en('Say it yourself') }, { type: 'cards', items: [{ front: en('Yellow'), back: en('People') }] }, { type: 'compare', good: [en('Look first')], bad: [en('Run')] }, { type: 'ask', stem: en('Where is the exit?'), required: true }, { type: 'file', url: 'https://drive.google.com/file/d/abc/view', text: en('The map') }] } });
+  assertEquals(row.blocks.map((block: { id: string }) => block.id), ['b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7']);
+  const aziz = await apply(world, slug);
+  assertEquals((await aziz.me('/steps/learn')).learnt.page, 0);
+  // Saved bit by bit: a later save never loses an earlier answer or takes watching back.
+  await aziz.me('/steps/learn', { action: 'learn', learnt: { page: 1, seconds: 60, watched: { b2: 95 }, given: { 'b2.s1': ['b'] } } });
+  await aziz.me('/steps/learn', { action: 'learn', learnt: { page: 1, seconds: 20, watched: { b2: 10 }, nonsense: 1, wrote: { b2: 'not a task' } } });
+  const open = await aziz.me('/steps/learn', { action: 'done', learnt: {} }, 409);
+  assertEquals([open.code, open.open], ['lesson_open', ['b2.s1', 'b6']]);
+  assertEquals((await aziz.me()).steps[0].page, 1);
+  await aziz.me('/steps/learn', { action: 'done', learnt: { given: { 'b2.s1': ['b', 'a'] }, wrote: { b6: 'Behind gate 2' } } });
+  const back = await aziz.me('/steps/learn');
+  assertEquals([back.done, back.learnt.seconds, back.learnt.watched.b2], [true, 60, 95]);
+  const results = await world.org('GET', `results/lessons/${lesson.id}`);
+  assertEquals([results.started, results.finished, results.first, results.hard[0].tries, results.wrote[0].text, results.people[0].vacancy], [1, 1, 0, 2, 'Behind gate 2', 'Warehouse picker']);
+  assertEquals((await world.org('GET', `results/lessons/${lesson.id}`, { user: MANAGER })).vacancies[0].id, vacancyId);
+  // A manager with no vacancy of their own gets no names.
+  await world.org('PATCH', `vacancies/${vacancyId}`, { body: { manager_id: null } });
+  assertEquals((await world.org('GET', `results/lessons/${lesson.id}`, { user: MANAGER })).people, []);
+  await world.org('GET', `results/lessons/${lesson.id}`, { user: WORKER, expect: 403 });
+});
+
+Deno.test('kleon: a company tries its own test, reads its results, pastes questions and moves a film', async () => {
+  const world = setup(), { slug } = await openJob(world), test = world.db.rows('kleon_tests')[0], before = world.db.rows('kleon_attempts').length;
+  const tried = await world.org('POST', `library/tests/${test.id}/try`, { body: {} });
+  assertEquals([tried.questions.length, JSON.stringify(tried).includes('correct')], [3, false]);
+  const marked = await world.org('POST', `library/tests/${test.id}/try`, { body: { questions: tried.questions.map((row: { id: string }) => row.id), responses: Object.fromEntries(tried.questions.map((row: { id: string; type: string }) => [row.id, row.type === 'numeric' ? '24' : 'a'])) } });
+  assertEquals([marked.result.percent, Object.keys(marked.answers).length, world.db.rows('kleon_attempts').length], [100, 3, before]);
+  const [right, wrong] = [await apply(world, slug), await apply(world, slug, { name: 'Bek', phone: '90 123 45 68' })];
+  await takeTest(right.me, true); await takeTest(wrong.me, false);
+  const results = await world.org('GET', `results/tests/${test.id}`);
+  assertEquals([results.finished, results.average, results.bands, results.spread[0], results.spread[9]], [2, 50, { pass: 1, look: 0, below: 1 }, 1, 1]);
+  assertEquals(results.questions.reduce((sum: number, row: { asked: number }) => sum + row.asked, 0), 6);
+  assertEquals((await world.org('GET', 'results/offers/x', { expect: 404 })).code, 'not_found');
+
+  const question = (stem: string) => ({ skill: 'safety', type: 'true_false', points: 1, item: { stem: en(stem), video: 'https://youtu.be/bbbbbbbbbbb' }, answer: { value: true } });
+  assertEquals((await world.org('POST', 'questions/batch', { body: { questions: [question('One'), { ...question('Two'), skill: '' }] }, expect: 400 })).row, 2);
+  assertEquals((await world.org('POST', 'questions/batch', { body: { questions: [question('One'), question('Two')] } })).added, 2);
+  const media = (await world.org('GET', 'media')).media;
+  assertEquals([media.length, media[0].uses.length], [1, 2]);
+  assertEquals((await world.org('POST', 'media/replace', { body: { from: media[0].url, to: 'https://media.kleon.uz/one.mp4' } })).changed, 2);
+  assertEquals((await world.org('GET', 'media')).media[0].url, 'https://media.kleon.uz/one.mp4');
+  await world.org('POST', 'media/replace', { body: { from: 'https://media.kleon.uz/one.mp4', to: 'javascript:alert(1)' }, expect: 400 });
+});
+
+Deno.test('kleon: each vacancy asks its own form, and contract details wait for the contract', async () => {
+  const world = setup(), { id, slug } = await openJob(world);
+  const form = { fields: { city: { when: 'apply', required: true }, experience: { when: 'room', required: true }, birth_date: { when: 'contract', required: true } }, questions: [{ id: 'nights', type: 'yes_no', label: en('Can you work nights?'), required: true, when: 'apply' }, { id: 'tools', type: 'many', label: en('Which have you used?'), options: [{ id: 'a', text: en('Scanner') }, { id: 'b', text: en('Trolley') }], when: 'room' }] };
+  assertEquals((await world.org('PATCH', `vacancies/${id}`, { body: { form: { ...form, fields: { birth_date: { when: 'apply' } } } }, expect: 400 })).field, 'form.fields.birth_date');
+  await world.org('PATCH', `vacancies/${id}`, { body: { form, form_default: true } });
+  assertEquals(world.db.rows('kleon_settings')[0].defaults, { form: (await world.org('GET', `vacancies/${id}`)).vacancy.form });
+  const shown = (await world.call('GET', `public/kleon/vacancies/${slug}`)).vacancy?.form ?? (await world.call('GET', `public/kleon/vacancies/${slug}`)).form;
+  assertEquals([Object.keys(shown.fields), shown.questions.length], [['city'], 1]);
+  assertEquals((await world.call('POST', `public/kleon/vacancies/${slug}/apply`, { body: person, expect: 400 })).field, 'answers.nights');
+  const aziz = await apply(world, slug, { profile: { fields: { city: 'Samarkand', birth_date: '1999-01-01' }, answers: { nights: false } } });
+  const room = await aziz.me();
+  // Answering "no" stops nobody, and what was not asked yet is not kept.
+  assertEquals([room.stage, room.profile, room.missing], ['applied', { fields: { city: 'Samarkand' }, answers: { nights: false } }, ['fields.experience']]);
+  await aziz.me('/profile', { name: 'Aziz Karimov', email: 'a@x.uz', profile: { fields: { experience: '1to3' }, answers: { tools: ['a', 'a'] } } });
+  await aziz.me('/profile', { profile: { fields: { experience: 'ages' } } }, 400);
+  const now = await aziz.me();
+  assertEquals([now.name ?? now.person?.name, now.missing, now.profile.answers.tools, now.profile.fields.city], ['Aziz Karimov', [], ['a'], 'Samarkand']);
+  const file = await world.org('GET', `candidates/${await idOf(world)}`);
+  assertEquals([file.form.questions[0].id, file.candidate.profile.fields.experience], ['nights', '1to3']);
+  // Their messages are in the room even though nothing has been sent by hand.
+  assertEquals(now.messages.map((row: { kind: string; read: boolean }) => [row.kind, row.read]), [['applied', false]]);
+  assert(!now.messages[0].body.includes('http'));
+  await aziz.me('/read', {});
+  assertEquals((await aziz.me()).messages[0].read, true);
+  await aziz.me('/withdraw', { erase: true });
+  assertEquals(world.db.rows('kleon_candidates')[0].profile, null);
 });

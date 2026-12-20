@@ -12,10 +12,13 @@ export interface TestResult { percent: number; band: Band; skills: SkillResult[]
 export const normalise = (value: string): string =>
   value.normalize('NFKC').toLowerCase().replace(/[ʻʼ‘’`´']/g, '\'').replace(/ё/g, 'е').replace(/[.,;:!?"«»()]/g, ' ').replace(/\s+/g, ' ').trim();
 
+/** Answers only a person can mark. */
+export const byHand = (type: QuestionType): boolean => type === 'written' || type === 'link';
+
 /** Share of the points earned, 0 to 1; null when a person has to read it. */
 export function ratioOf(question: Pick<Frozen, 'type' | 'answer'>, response: unknown): number | null {
   const { type, answer } = question;
-  if (type === 'written') return typeof response === 'string' && response.trim() ? null : 0;
+  if (byHand(type)) return typeof response === 'string' && response.trim() ? null : 0;
   if (response === undefined || response === null || response === '') return 0;
   switch (type) {
     case 'single_choice': return answer.correct?.[0] === response ? 1 : 0;
@@ -46,7 +49,7 @@ export function ratioOf(question: Pick<Frozen, 'type' | 'answer'>, response: unk
       if (typeof response !== 'object' || Array.isArray(response) || !pairs.length) return 0;
       return pairs.filter(([left, right]) => (response as Record<string, unknown>)[left] === right).length / pairs.length;
     }
-    case 'short_answer': return typeof response === 'string' && (answer.accept ?? []).some((accepted) => normalise(accepted) === normalise(response)) ? 1 : 0;
+    default: return typeof response === 'string' && (answer.accept ?? []).some((accepted) => normalise(accepted) === normalise(response)) ? 1 : 0;
   }
 }
 
@@ -91,6 +94,8 @@ export function cleanResponse(question: Pick<Frozen, 'type' | 'item'>, value: un
     }
     case 'short_answer': return typeof value === 'string' ? value.slice(0, 400) : undefined;
     case 'written': return typeof value === 'string' ? value.slice(0, 6000) : undefined;
+    // Half-typed addresses are kept as they are; only a whole one can be opened later.
+    case 'link': return typeof value === 'string' ? value.trim().slice(0, 600) : undefined;
   }
 }
 

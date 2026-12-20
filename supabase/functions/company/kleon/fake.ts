@@ -20,6 +20,18 @@ export function installKleon(db: FakeDb): void {
     }
     return null;
   };
+  db.rpcs.kleon_replace_media = ({ p_org, p_from, p_to }) => {
+    let count = 0;
+    for (const [table, column] of [['kleon_lessons', 'blocks'], ['kleon_questions', 'item'], ['kleon_plan_items', 'details'], ['kleon_attempts', 'questions']]) {
+      for (const row of db.rows(table)) {
+        const before = JSON.stringify(row[column] ?? null), after = before.replaceAll(JSON.stringify(p_from), JSON.stringify(p_to));
+        if (row.org_id !== p_org || before === after) continue;
+        row[column] = JSON.parse(after);
+        if (table === 'kleon_lessons' || table === 'kleon_questions') count++;
+      }
+    }
+    return count;
+  };
   db.rpcs.kleon_book_interview = (args) => {
     const { p_org, p_interview, p_lead } = args, row = args.p_row as Row, members = [...new Set(args.p_members as string[])];
     const start = Date.parse(String(row.starts_at)), end = Date.parse(String(row.ends_at)), cards = db.rows('kleon_scorecards');
@@ -46,9 +58,10 @@ export function installKleon(db: FakeDb): void {
   db.rpcs.kleon_erase_candidate = ({ p_org, p_candidate }) => {
     const row = db.rows('kleon_candidates').find((entry) => entry.id === p_candidate && entry.org_id === p_org);
     if (!row || row.erased_at || ['contract', 'hired'].includes(String(row.stage))) return false;
-    Object.assign(row, { name: null, phone: null, email: null, support: null, erased_at: new Date().toISOString(), erase_after: null, access_key: crypto.randomUUID().replaceAll('-', '') });
+    Object.assign(row, { name: null, phone: null, email: null, support: null, profile: null, erased_at: new Date().toISOString(), erase_after: null, access_key: crypto.randomUUID().replaceAll('-', '') });
     db.tables.kleon_messages = db.rows('kleon_messages').filter((entry) => entry.candidate_id !== p_candidate);
     for (const attempt of db.rows('kleon_attempts')) if (attempt.candidate_id === p_candidate) attempt.responses = {};
+    for (const row of db.rows('kleon_progress')) if (row.candidate_id === p_candidate) row.data = {};
     for (const event of db.rows('kleon_events')) if (event.candidate_id === p_candidate && event.kind === 'note') event.data = {};
     return true;
   };

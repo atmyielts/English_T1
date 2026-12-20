@@ -14,7 +14,7 @@ type Row = Record<string, unknown> & { id: string; status: string; version?: num
 const TABLES: Record<Kind, { table: string; columns: string; approve: boolean }> = {
   lessons: { table: 'kleon_lessons', columns: 'id,title,minutes,blocks,status,version,source,approved_by,approved_at,updated_at', approve: true },
   questions: { table: 'kleon_questions', columns: 'id,skill,type,item,answer,points,status,source,approved_by,approved_at,asked,earned,updated_at', approve: true },
-  tests: { table: 'kleon_tests', columns: 'id,title,minutes,skills,review_margin,status,updated_at', approve: false },
+  tests: { table: 'kleon_tests', columns: 'id,title,minutes,intro,skills,review_margin,status,updated_at', approve: false },
   programmes: { table: 'kleon_programmes', columns: 'id,kind,name,description,duration_days,work_days,day_start,day_end,items,status,version,source,updated_at', approve: false },
   interviews: { table: 'kleon_interview_templates', columns: 'id,name,minutes,mode,competencies,guide,status,updated_at', approve: false },
   offers: { table: 'kleon_offer_templates', columns: 'id,name,body,terms,valid_days,status,updated_at', approve: false },
@@ -37,7 +37,7 @@ function clean(kind: Kind, body: unknown, resolve?: Resolve): Record<string, unk
   switch (kind) {
     case 'lessons': return { title: words(input.title, 'title', { max: 160 }), minutes: int(input.minutes ?? 5, 'minutes', { min: 1, max: 240 }), blocks: cleanBlocks(input.blocks) };
     case 'questions': return { ...cleanQuestion(input) };
-    case 'tests': return { title: words(input.title, 'title', { max: 160 }), minutes: int(input.minutes ?? 15, 'minutes', { min: 1, max: 240 }), skills: cleanSkills(input.skills), review_margin: int(input.review_margin ?? 10, 'review_margin', { max: 40 }) };
+    case 'tests': return { title: words(input.title, 'title', { max: 160 }), minutes: int(input.minutes ?? 15, 'minutes', { min: 1, max: 240 }), intro: words(input.intro, 'intro', { max: 4000, optional: true }), skills: cleanSkills(input.skills), review_margin: int(input.review_margin ?? 10, 'review_margin', { max: 40 }) };
     case 'programmes': return cleanProgramme(input, resolve);
     case 'interviews': return {
       name: text(input.name, 'name', { min: 2, max: 120 }), minutes: int(input.minutes ?? 45, 'minutes', { min: 10, max: 480 }), mode: oneOf(input.mode, ['onsite', 'video', 'phone'] as const, 'mode', 'onsite'),

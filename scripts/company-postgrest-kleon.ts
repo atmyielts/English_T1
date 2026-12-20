@@ -7,9 +7,10 @@ import type { V2Harness } from './company-postgrest-v2-harness.ts';
 const en = (text: string) => ({ en: text });
 const shift = (days: number) => new Date(Date.now() + days * 86_400_000 + 5 * 3_600_000).toISOString().slice(0, 10);
 const ORG = 'c1e00000-0000-4000-8000-000000000001', MEMBER = (n: number) => `c1e00000-0000-4000-8000-00000000001${n}`;
+const FILM = 'https://youtu.be/aaaaaaaaaaa', MOVED = 'https://media.example.uz/lanes.mp4';
 const PACK = {
   source: 'Kleon harness pack',
-  lessons: [{ key: 'safety', title: en('Forklift lanes'), minutes: 5, blocks: [{ type: 'text', text: en('Walk inside the yellow lines.') }] }],
+  lessons: [{ key: 'safety', title: en('Forklift lanes'), minutes: 5, blocks: [{ type: 'text', text: en('Walk inside the yellow lines.') }, { type: 'video', url: FILM, text: en('The lanes') }, { type: 'check', stem: en('Where do you walk?'), options: [{ id: 'a', text: en('Inside the lines') }, { id: 'b', text: en('Anywhere') }], correct: 'a' }] }],
   questions: [
     ...[1, 2, 3].map((n) => ({ skill: 'safety', type: 'single_choice', item: { stem: en(`Safety ${n}`), options: [{ id: 'a', text: en('Right') }, { id: 'b', text: en('Wrong') }] }, answer: { correct: ['a'] } })),
     { skill: 'writing', type: 'written', points: 4, item: { stem: en('Write to a driver who is late.') }, answer: { rubric: [{ id: 'clear', text: 'Clear and polite', points: 4 }] } },
@@ -55,6 +56,14 @@ export async function kleonScenario(h: V2Harness) {
     await org('GET', `library/questions/${made}`);
     eq('an edit asks for approval again', (await org('PUT', `library/questions/${made}`, question)).body.row?.status, 'draft');
     await org('POST', `library/questions/${made}/status`, { status: 'archived' });
+    eq('a spreadsheet arrives as drafts', (await org('POST', 'questions/batch', { questions: [question, { ...question, answer: { value: true } }] })).body.added, 2);
+    await org('POST', 'questions/batch', { questions: [question, { skill: 'safety' }] }, { expect: 400, label: 'one bad row stops all of them' });
+    eq('only the good sheet was kept', await sql(`select count(*) from kleon_questions where org_id='${ORG}' and status='draft' and source is null`), '2');
+    const trial = `library/tests/${need(library.tests[0]?.id, 'test')}/try`, fresh = (await org('POST', trial, {})).body.questions;
+    const own = await org('POST', trial, { questions: fresh.map((row: any) => row.id), responses: Object.fromEntries(fresh.map((row: any) => [row.id, 'a'])) });
+    ok('the company marks its own try', own.body.result.percent > 0 && await sql('select count(*) from kleon_attempts') === '0');
+    K.test = library.tests[0].id; K.lesson = library.lessons[0].id;
+    eq('the film is listed', (await org('GET', 'media')).body.media.map((row: any) => row.url), [FILM]);
     await org('GET', 'library', undefined, { as: U.employee, expect: 403 });
     await org('GET', 'home', undefined, { as: U.otherOwner, expect: 403 });
   });
@@ -65,6 +74,7 @@ export async function kleonScenario(h: V2Harness) {
     await org('POST', `vacancies/${spare}/copy`, {});
     await org('GET', 'vacancies');
     await org('PATCH', `vacancies/${K.vacancy}`, { manager_id: MEMBER(3), budget: 1_000_000, target_date: shift(30) });
+    await org('PATCH', `vacancies/${K.vacancy}`, { form: { fields: { city: { when: 'apply', required: true }, experience: { when: 'room', required: true } }, questions: [{ id: 'nights', type: 'yes_no', label: en('Can you work nights?'), required: true, when: 'apply' }] }, form_default: true });
     const opened = await org('POST', `vacancies/${K.vacancy}/status`, { action: 'open' });
     K.slug = need(opened.body.vacancy?.slug, 'open vacancy');
     await org('GET', `vacancies/${K.vacancy}`);
@@ -74,7 +84,7 @@ export async function kleonScenario(h: V2Harness) {
     await org('POST', `vacancies/${K.vacancy}/costs`, { category: 'advert', amount: 500_000, source: 'telegram' });
     eq('the company page lists the open job', (await call('GET', `public/kleon/jobs/${ORG}`)).body.vacancies?.length, 1);
     await call('GET', `public/kleon/vacancies/${K.slug}`);
-    const person = { name: 'Aziz', phone: '90 123 45 67', locale: 'en', adult: true, consent: true, source: 'telegram' };
+    const person = { name: 'Aziz', phone: '90 123 45 67', locale: 'en', adult: true, consent: true, source: 'telegram', profile: { fields: { city: 'Tashkent' }, answers: { nights: true } } };
     K.key = need((await call('POST', `public/kleon/vacancies/${K.slug}/apply`, { body: person, ip: '203.0.113.201' })).body.key, 'applicant key');
     await call('POST', `public/kleon/vacancies/${K.slug}/apply`, { body: person, ip: '203.0.113.201', expect: 409, label: 'same phone twice', allowDb: /23505/ });
     const added = await org('POST', 'candidates', { vacancy_id: K.vacancy, name: 'Added By Hand', phone: '+998901112233', locale: 'en' });
@@ -89,7 +99,12 @@ export async function kleonScenario(h: V2Harness) {
     await me();
     await me('/steps/test', { action: 'start' }, 409);
     await me('/steps/learn');
-    await me('/steps/learn', { action: 'done' });
+    await me('/steps/learn', { action: 'done', learnt: {} }, 409);
+    await me('/steps/learn', { action: 'learn', learnt: { page: 0, seconds: 40, watched: { b2: 95 }, given: { b3: ['b'] } } });
+    await me('/steps/learn', { action: 'done', learnt: { seconds: 80, given: { b3: ['b', 'a'] } } });
+    eq('one detail is still missing', (await me()).body.missing, ['fields.experience']);
+    await me('/profile', { name: 'Aziz', email: 'aziz@example.uz', profile: { fields: { experience: '1to3' } } });
+    eq('nothing is missing', (await me()).body.missing, []);
     const take = async () => {
       const { attempt } = (await me('/steps/test', { action: 'start' })).body;
       ok('no answers on the page', !JSON.stringify(attempt).includes('correct'));
@@ -111,12 +126,18 @@ export async function kleonScenario(h: V2Harness) {
     await org('POST', `candidates/${K.person}/recheck`, { step: 'test' });
     await take();
     await org('POST', `candidates/${K.person}/messages`, { body: 'Please bring your passport.' });
+    await me('/read', {});
     const outbox = (await org('GET', 'outbox')).body.messages;
     await org('POST', `messages/${need(outbox[0]?.id, 'message to send')}`, { status: 'sent' });
     await org('POST', `messages/${outbox[0].id}`, { status: 'sent' }, { expect: 409, label: 'twice', allowDb: /PGRST116/ });
     await me('/requests', { kind: 'question', body: 'Is there a bus?' });
     const request = need((await org('GET', 'home')).body.todo.requests[0], 'question waiting');
     await org('POST', `candidates/${K.person}/requests/${request.id}`, { answer: 'Yes, the company bus leaves at 07:30.' });
+    const test = (await org('GET', `results/tests/${K.test}`)).body, lesson = (await org('GET', `results/lessons/${K.lesson}`)).body;
+    eq('test results count every try', [test.started, test.finished, test.people[0]?.name], [2, 2, 'Aziz']);
+    eq('lesson results keep the first answers', [lesson.finished, lesson.first, lesson.hard.length], [1, 0, 1]);
+    eq('the film moves everywhere at once', (await org('POST', 'media/replace', { from: FILM, to: MOVED })).body.changed, 1);
+    eq('and only its address changed', (await org('GET', 'media')).body.media.map((row: any) => row.url), [MOVED]);
   });
 
   await area('kleon: interview', async () => {
@@ -184,11 +205,11 @@ export async function kleonScenario(h: V2Harness) {
     await me('/requests', { kind: 'objection', body: 'I can work nights from March.' }, 200, K.key2);
     await org('POST', `candidates/${K.second}/erase`, {});
     await me('', undefined, 404, K.key2);
-    const third = await call('POST', `public/kleon/vacancies/${K.slug}/apply`, { ip: '203.0.113.202', body: { name: 'Leaves Early', phone: '+998907778899', locale: 'en', adult: true, consent: true } });
+    const third = await call('POST', `public/kleon/vacancies/${K.slug}/apply`, { ip: '203.0.113.202', body: { name: 'Leaves Early', phone: '+998907778899', locale: 'en', adult: true, consent: true, profile: { fields: { city: 'Nukus' }, answers: { nights: false } } } });
     const key = need(third.body.key, 'third applicant');
     await me('/withdraw', { erase: true }, 200, key);
     await me('', undefined, 404, key);
-    eq('nothing personal is left', await sql(`select count(*) from kleon_candidates where org_id='${ORG}' and name is null and phone is null`), '2');
+    eq('nothing personal is left', await sql(`select count(*) from kleon_candidates where org_id='${ORG}' and name is null and phone is null and profile is null`), '2');
     eq('browsers cannot read the tables', await sql("select bool_or(has_table_privilege(role, 'public.'||relname, 'select')) from pg_class, (values('anon'),('authenticated')) r(role) where relname like 'kleon\\_%' and relkind='r'"), 'f');
   });
 }

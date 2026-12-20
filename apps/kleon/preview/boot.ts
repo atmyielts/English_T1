@@ -40,7 +40,7 @@ if (open) {
   const person = (stage: string) => `/c/${db.rows('kleon_candidates').find((row) => row.stage === stage)?.access_key}`;
   const paths: Record<string, () => string | Promise<string>> = {
     job: () => `/j/${db.rows('kleon_vacancies').find((row) => row.status === 'open')?.slug}`,
-    applicant: () => person('applied'), interview: () => person('interview'), offer: () => `/c/${db.rows('kleon_candidates').find((row) => db.rows('kleon_offers').some((offer) => offer.candidate_id === row.id && offer.status === 'sent'))?.access_key}`, employee: () => person('hired'),
+    applicant: () => { const store = db.rows('kleon_vacancies').find((row) => row.branch === 'Sergeli')?.id, fresh = db.rows('kleon_candidates').filter((row) => row.stage === 'applied'); return `/c/${(fresh.find((row) => row.vacancy_id === store) ?? fresh[0])?.access_key}`; }, interview: () => person('interview'), offer: () => `/c/${db.rows('kleon_candidates').find((row) => db.rows('kleon_offers').some((offer) => offer.candidate_id === row.id && offer.status === 'sent'))?.access_key}`, employee: () => person('hired'),
     invite: async () => {
       const reply = await handler(new Request(`https://preview.local/functions/v1/company/orgs/${ORG_ID}/invites`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${PERSONAS.owner.id}` }, body: JSON.stringify({ kind: 'personal', full_name: 'New Colleague', role: 'manager', email: null }) }));
       save(); setPersona('newcomer');

@@ -35,8 +35,9 @@ create table if not exists public.kleon_lessons (
   org_id uuid not null references public.company_orgs(id) on delete cascade,
   title jsonb not null,
   minutes smallint not null default 5 check (minutes between 1 and 240),
-  -- Text, steps, picture, video, checklist and check questions.
-  blocks jsonb not null default '[]'::jsonb check (jsonb_typeof(blocks) = 'array' and octet_length(blocks::text) <= 200000),
+  -- Pages of text, films with questions inside them, files, cards, checks and written answers.
+  -- Films, pictures and files are links today; our own hosting later is just another link.
+  blocks jsonb not null default '[]'::jsonb check (jsonb_typeof(blocks) = 'array' and octet_length(blocks::text) <= 400000),
   status text not null default 'draft' check (status in ('draft','approved','archived')),
   version integer not null default 1,
   source text check (source is null or char_length(source) <= 120),
@@ -52,7 +53,7 @@ create table if not exists public.kleon_questions (
   id uuid primary key default gen_random_uuid(),
   org_id uuid not null references public.company_orgs(id) on delete cascade,
   skill text not null check (char_length(btrim(skill)) between 1 and 80),
-  type text not null check (type in ('single_choice','multi_choice','true_false','numeric','ordering','matching','short_answer','scenario','written')),
+  type text not null check (type in ('single_choice','multi_choice','true_false','numeric','ordering','matching','short_answer','scenario','written','link')),
   -- What the applicant sees. The answer lives apart in `answer` and never leaves the server.
   item jsonb not null check (jsonb_typeof(item) = 'object' and octet_length(item::text) <= 40000),
   answer jsonb not null default '{}'::jsonb check (jsonb_typeof(answer) = 'object'),
@@ -76,6 +77,8 @@ create table if not exists public.kleon_tests (
   org_id uuid not null references public.company_orgs(id) on delete cascade,
   title jsonb not null,
   minutes smallint not null default 15 check (minutes between 1 and 240),
+  -- What the person reads before they start.
+  intro jsonb not null default '{}'::jsonb check (jsonb_typeof(intro) = 'object' and octet_length(intro::text) <= 40000),
   -- [{"skill":"","count":5,"weight":2,"pass":60}]
   skills jsonb not null check (jsonb_typeof(skills) = 'array'),
   -- Points below a pass mark that still mean "look again", never "fail".
@@ -151,6 +154,8 @@ create table if not exists public.kleon_vacancies (
   status text not null default 'draft' check (status in ('draft','approval','open','paused','filled','closed')),
   -- Honest job preview: duties, conditions, shifts, pay, requirements with their job reasons.
   about jsonb not null default '{}'::jsonb check (jsonb_typeof(about) = 'object' and octet_length(about::text) <= 40000),
+  -- What applicants fill in: ready fields and the company's own questions. Null: the usual form.
+  form jsonb check (form is null or (jsonb_typeof(form) = 'object' and octet_length(form::text) <= 40000)),
   languages text[] not null default '{uz,ru,en}'::text[] check (languages <@ array['uz','ru','en'] and cardinality(languages) > 0),
   -- The steps before a decision, frozen from a hiring programme.
   steps jsonb not null default '[]'::jsonb check (jsonb_typeof(steps) = 'array' and octet_length(steps::text) <= 60000),
@@ -200,6 +205,8 @@ create table if not exists public.kleon_candidates (
   phone text check (phone is null or phone ~ '^\+[0-9]{7,15}$'),
   email text check (email is null or char_length(email) <= 200),
   locale text not null default 'uz' check (locale in ('uz','ru','en')),
+  -- Their answers to the vacancy's form: {"fields":{},"answers":{}}. Erased with the rest.
+  profile jsonb check (profile is null or (jsonb_typeof(profile) = 'object' and octet_length(profile::text) <= 80000)),
   -- How they prefer to hear from the company.
   channel text not null default 'telegram' check (channel in ('telegram','sms','email')),
   source text not null default 'direct' check (char_length(source) <= 60),
@@ -233,7 +240,7 @@ create table if not exists public.kleon_progress (
   candidate_id uuid not null,
   step_id text not null check (char_length(step_id) between 1 and 60),
   status text not null default 'started' check (status in ('started','done')),
-  data jsonb not null default '{}'::jsonb check (jsonb_typeof(data) = 'object' and octet_length(data::text) <= 40000),
+  data jsonb not null default '{}'::jsonb check (jsonb_typeof(data) = 'object' and octet_length(data::text) <= 200000),
   started_at timestamptz not null default now(),
   finished_at timestamptz,
   unique (candidate_id, step_id),
@@ -442,6 +449,8 @@ create table if not exists public.kleon_messages (
   status text not null default 'manual' check (status in ('scheduled','manual','sending','sent','failed','cancelled')),
   send_at timestamptz,
   sent_at timestamptz,
+  -- When the applicant saw it in their own room.
+  read_at timestamptz,
   -- What the reminder is about, so a moved or cancelled interview cancels its reminders.
   ref uuid,
   -- Stops the same reminder from being made twice.
@@ -505,7 +514,7 @@ create table if not exists public.kleon_plan_items (
   position smallint not null,
   kind text not null check (kind in ('lesson','document','task','session','checkin','quiz')),
   title jsonb not null,
-  details jsonb not null default '{}'::jsonb check (jsonb_typeof(details) = 'object' and octet_length(details::text) <= 250000),
+  details jsonb not null default '{}'::jsonb check (jsonb_typeof(details) = 'object' and octet_length(details::text) <= 450000),
   day smallint not null check (day between 1 and 365),
   due_on date not null,
   start_time text check (start_time is null or start_time ~ '^([01][0-9]|2[0-3]):[0-5][0-9]$'),
@@ -622,6 +631,31 @@ as $$
   from jsonb_array_elements(p_rows) r where q.id = (r->>'id')::uuid and q.org_id = p_org;
 $$;
 
+-- Changes one film, picture or file address wherever a company uses it: the library, plans
+-- under way and tests already given. Only whole addresses match, as whole JSON strings.
+create or replace function public.kleon_replace_media(p_org uuid, p_from text, p_to text)
+returns integer
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  v_from text := to_jsonb(p_from)::text;
+  v_to text := to_jsonb(p_to)::text;
+  v_count integer := 0;
+  v_rows integer;
+begin
+  if length(v_from) < 10 or length(v_to) < 10 then return 0; end if;
+  update kleon_lessons set blocks = replace(blocks::text, v_from, v_to)::jsonb where org_id = p_org and position(v_from in blocks::text) > 0;
+  get diagnostics v_rows = row_count; v_count := v_count + v_rows;
+  update kleon_questions set item = replace(item::text, v_from, v_to)::jsonb where org_id = p_org and position(v_from in item::text) > 0;
+  get diagnostics v_rows = row_count; v_count := v_count + v_rows;
+  update kleon_plan_items set details = replace(details::text, v_from, v_to)::jsonb where org_id = p_org and position(v_from in details::text) > 0;
+  update kleon_attempts set questions = replace(questions::text, v_from, v_to)::jsonb where org_id = p_org and position(v_from in questions::text) > 0;
+  return v_count;
+end;
+$$;
+
 -- Removes a person from an application but keeps the anonymous result. Used by withdrawal,
 -- by HR and by the retention job. Someone who accepted an offer is the employer's record and
 -- is left alone.
@@ -636,7 +670,7 @@ declare
 begin
   select stage into v_stage from kleon_candidates where id = p_candidate and org_id = p_org and erased_at is null for update;
   if not found or v_stage in ('contract','hired') then return false; end if;
-  update kleon_candidates set name = null, phone = null, email = null, support = null, erased_at = now(), erase_after = null,
+  update kleon_candidates set name = null, phone = null, email = null, support = null, profile = null, erased_at = now(), erase_after = null,
     access_key = replace(gen_random_uuid()::text, '-', '') || replace(gen_random_uuid()::text, '-', '') where id = p_candidate;
   delete from kleon_messages where candidate_id = p_candidate;
   update kleon_events set actor_name = case when actor_id is null then null else actor_name end, data = '{}'::jsonb
@@ -671,10 +705,12 @@ $$;
 
 revoke all on function public.kleon_book_interview(uuid, uuid, jsonb, uuid[], uuid) from public, anon, authenticated;
 revoke all on function public.kleon_count_questions(uuid, jsonb) from public, anon, authenticated;
+revoke all on function public.kleon_replace_media(uuid, text, text) from public, anon, authenticated;
 revoke all on function public.kleon_erase_candidate(uuid, uuid) from public, anon, authenticated;
 revoke all on function public.kleon_purge() from public, anon, authenticated;
 grant execute on function public.kleon_book_interview(uuid, uuid, jsonb, uuid[], uuid) to service_role;
 grant execute on function public.kleon_count_questions(uuid, jsonb) to service_role;
+grant execute on function public.kleon_replace_media(uuid, text, text) to service_role;
 grant execute on function public.kleon_erase_candidate(uuid, uuid) to service_role;
 grant execute on function public.kleon_purge() to service_role;
 

@@ -5,14 +5,16 @@ import { useSpeak } from '../i18n/index.ts';
 import { Link, navigate } from '../router.tsx';
 import type { Attempt, PersonFile, Request, Stage } from '../types.ts';
 import { Actions, Button, Choose, Confirm, Copy, cx, Dialog, Form, Go, Input, LOCALES, Prose, Tag, Tick, today, Trouble, useAct, Wait } from '../ui.tsx';
+import { FormFields, NOTHING, outgoing, profileRows } from '../person/Form.tsx';
 import { Answers } from './Answers.tsx';
 import { Results } from './Interview.tsx';
+import { LearntLine } from './Learnt.tsx';
 import { CHANNELS } from './lists.ts';
 import { Meet } from './Meet.tsx';
 import { Offers, WriteOffer } from './Offer.tsx';
 import { Facts, Late, Nothing, openMessage, Page, Panel, PickPerson, StageTag, useRead, useWork } from './parts.tsx';
 
-type Open = '' | 'meet' | 'decide' | 'offer' | 'plan' | 'move' | 'message' | 'edit' | 'erase' | 'link';
+type Open = '' | 'meet' | 'decide' | 'offer' | 'plan' | 'move' | 'message' | 'edit' | 'profile' | 'erase' | 'link';
 export default function Person({ id }: { id: string }) {
   const { t, code, say, day, moment } = useSpeak(), { to, call, home } = useWork(), read = useRead<PersonFile>(`candidates/${id}`), act = useAct();
   const [open, setOpen] = useState<Open>(''), [attempt, setAttempt] = useState<Attempt | null>(null), [request, setRequest] = useState<Request | null>(null), close = () => setOpen('');
@@ -33,6 +35,7 @@ export default function Person({ id }: { id: string }) {
       <div>
         <Panel title={t('w.steps.title')} flush><ol className="w-steps">{vacancy.steps.map((step, index) => { const tries = file.attempts.filter((row) => row.step_id === step.id), done = file.progress.find((row) => row.step_id === step.id)?.status === 'done', meeting = step.kind === 'interview' ? file.interviews.filter((row) => row.step_id === step.id).at(-1) : undefined, own = tries.some((row) => !row.supervised && row.status !== 'started');
           return <li key={step.id}><span className={cx('w-dot', (done || own || meeting?.status === 'done') && 'done')} aria-hidden="true">{done || own || meeting?.status === 'done' ? '✓' : index + 1}</span><div><strong>{say(step.title)}</strong><small>{code('step', step.kind)}</small>
+            <LearntLine report={file.progress.find((row) => row.step_id === step.id)?.data.report}/>
             {tries.map((row) => <div key={row.id} className="w-try"><TryLine row={row}/>{row.kind === 'bank' && row.status !== 'started' && <Button small tone={row.status === 'marking' ? 'main' : 'plain'} onClick={() => setAttempt(row)}>{t(row.status === 'marking' ? 'w.mark' : 'w.answers')}</Button>}</div>)}
             {own && !tries.some((row) => row.supervised) && planning && <Button small tone="quiet" disabled={act.busy} onClick={() => void act.run(async () => { await call(`candidates/${id}/recheck`, 'POST', { step: step.id }); await refresh(); })}>{t('w.recheck')}</Button>}</div></li>; })}</ol></Panel>
         {file.interviews.map((row) => <React.Fragment key={row.id}><Panel title={row.title} action={<Link to={to(`interviews/${row.id}`)}>{t('ui.open')}</Link>}><p>{moment(row.starts_at)} · {code('mode', row.mode)} · {row.people.map((one) => one.name).join(', ')} <Tag tone={row.status === 'scheduled' && row.confirmed_at ? 'good' : undefined}>{row.status === 'scheduled' && row.confirmed_at ? t('w.meet.confirmed') : code('meeting', row.status)}</Tag></p>{row.hidden && <p className="hint">{t('w.feedback.hidden')}</p>}</Panel>{row.cards.some((card) => card.submitted_at) && <Results row={row}/>}</React.Fragment>)}
@@ -44,6 +47,7 @@ export default function Person({ id }: { id: string }) {
       <div>
         <Panel title={t('w.details')} action={!gone && <Button small onClick={() => setOpen('edit')}>{t('ui.edit')}</Button>}><Facts rows={[[t('w.phone'), candidate.phone && <a href={`tel:${candidate.phone}`}>{candidate.phone}</a>], [t('w.email'), candidate.email && <a href={`mailto:${candidate.email}`}>{candidate.email}</a>], [t('w.channel'), code('channel', candidate.channel)], [t('locale.label'), code('lang', candidate.locale)], [t('w.source'), candidate.source], [t('w.applied'), day(candidate.created_at)], [t('w.erase.on'), candidate.erase_after && day(candidate.erase_after)], [t('w.extra'), candidate.extra_time_percent > 0 && `+${candidate.extra_time_percent}%`]]}/>
           {!gone && <Actions><Copy text={file.link} label={t('w.link.copy')}/>{planning && <Button small onClick={() => setOpen('move')}>{t('w.move')}</Button>}</Actions>}</Panel>
+        {!gone && <Told file={file} edit={() => setOpen('profile')}/>}
         {file.may.erase && !gone && stage !== 'hired' && <p><Button small tone="quiet" onClick={() => setOpen('erase')}>{t('w.erase')}</Button></p>}
       </div>
     </div>
@@ -54,6 +58,7 @@ export default function Person({ id }: { id: string }) {
     {open === 'move' && <Move stage={stage} close={close} run={async (next, tell) => { await call(`candidates/${id}/stage`, 'POST', { stage: next, tell }); await refresh(); close(); }}/>}
     {open === 'message' && <Write id={id} channel={code('channel', candidate.channel)} email={candidate.channel === 'email'} close={close} done={refresh}/>}
     {open === 'edit' && <Edit file={file} close={close} done={refresh}/>}
+    {open === 'profile' && <EditTold file={file} close={close} done={refresh}/>}
     {open === 'erase' && <Confirm title={t('w.erase')} text={t('w.erase.text')} yes={t('w.erase.yes')} act={act} close={close} run={async () => { await call(`candidates/${id}/erase`, 'POST', {}); await refresh(); }}/>}
     {attempt && <Answers candidate={id} row={attempt} close={() => setAttempt(null)} done={refresh}/>}
     {request && <Reply row={request} close={() => setRequest(null)} run={async (answer) => { await call(`candidates/${id}/requests/${request.id}`, 'POST', { answer }); await refresh(); setRequest(null); }}/>}
@@ -77,7 +82,7 @@ function Timeline({ file, refresh }: { file: PersonFile; refresh: () => unknown 
   }
   function MessageLine({ row }: { row: PersonFile['messages'][number] }): ReactNode {
     const wait = row.status === 'manual' || row.status === 'failed', href = wait ? openMessage(row, person) : null, set = (status: 'sent' | 'cancelled') => act.run(async () => { await call(`messages/${row.id}`, 'POST', { status }); await refresh(); });
-    return <details><summary><strong>{code('text', row.kind)}</strong> <Tag tone={wait ? 'warn' : undefined}>{t(`w.msg.${row.status}`)}</Tag></summary><Prose text={row.body}/>{wait && <Actions>{href && <a className="btn small" href={href} target="_blank" rel="noreferrer">{t('w.msg.open', { app: code('channel', row.channel) })}</a>}<Button small disabled={act.busy} onClick={() => void set('sent')}>{t('w.msg.done')}</Button><Button small tone="quiet" disabled={act.busy} onClick={() => void set('cancelled')}>{t('w.msg.skip')}</Button></Actions>}</details>;
+    return <details><summary><strong>{code('text', row.kind)}</strong> <Tag tone={wait ? 'warn' : undefined}>{t(`w.msg.${row.status}`)}</Tag>{row.read_at && <Tag tone="good">{t('w.msg.read')}</Tag>}</summary><Prose text={row.body}/>{wait && <Actions>{href && <a className="btn small" href={href} target="_blank" rel="noreferrer">{t('w.msg.open', { app: code('channel', row.channel) })}</a>}<Button small disabled={act.busy} onClick={() => void set('sent')}>{t('w.msg.done')}</Button><Button small tone="quiet" disabled={act.busy} onClick={() => void set('cancelled')}>{t('w.msg.skip')}</Button></Actions>}</details>;
   }
   return <Panel title={t('w.timeline')}>
     {!person.erased_at && <Form act={act} onSubmit={async () => { await call(`candidates/${person.id}/notes`, 'POST', { text: note }); setNote(''); await refresh(); }}><Input long={2} name="text" label={t('w.note')} hint={t('w.note.hint')} value={note} set={setNote}/><Actions><Button small type="submit" disabled={act.busy || !note.trim()}>{t('w.note.add')}</Button></Actions></Form>}
@@ -111,6 +116,15 @@ function Write({ id, channel, email, close, done }: { id: string; channel: strin
 function Reply({ row, close, run }: { row: Request; close: () => void; run: (answer: string) => Promise<void> }) {
   const { t, code } = useSpeak(), act = useAct(), [answer, setAnswer] = useState('');
   return <Dialog title={code('request', row.kind)} close={close}>{row.body && <div className="w-letter"><Prose text={row.body}/></div>}<Form act={act} onSubmit={() => run(answer)}><Input long={6} name="answer" label={t('w.answer')} hint={t('w.answer.hint')} required value={answer} set={setAnswer}/><Actions><Button type="submit" tone="main" disabled={act.busy || answer.trim().length < 10}>{t('ui.send')}</Button></Actions></Form></Dialog>;
+}
+/** The application form as this person filled it in, and what is still empty. */
+function Told({ file, edit }: { file: PersonFile; edit: () => void }) {
+  const speak = useSpeak(), { t } = speak, rows = profileRows(speak, file.form, file.candidate.profile);
+  return <Panel title={t('w.profile')} action={<Button small onClick={edit}>{t('ui.edit')}</Button>}>{rows.length ? <Facts rows={rows.map((row) => [row.label, row.link && /^https:\/\//i.test(row.link) ? <a href={row.link} target="_blank" rel="noreferrer">{row.value} ↗</a> : row.value] as const)}/> : <p className="hush">{t('w.profile.none')}</p>}</Panel>;
+}
+function EditTold({ file, close, done }: { file: PersonFile; close: () => void; done: () => unknown }) {
+  const { t } = useSpeak(), { call } = useWork(), act = useAct(), [value, setValue] = useState({ ...NOTHING, ...file.candidate.profile }), papers = ['contract', 'hired'].includes(file.candidate.stage);
+  return <Dialog title={t('w.profile')} close={close} wide><Form act={act} onSubmit={async () => { await call(`candidates/${file.candidate.id}`, 'PATCH', { profile: outgoing(file.form, value) }); await done(); close(); }}><FormFields heads form={file.form} value={value} set={setValue} phases={papers ? ['apply', 'room', 'contract'] : ['apply', 'room']}/><Actions><Button type="submit" tone="main" disabled={act.busy}>{t('ui.save')}</Button></Actions></Form></Dialog>;
 }
 function Edit({ file, close, done }: { file: PersonFile; close: () => void; done: () => unknown }) {
   const { t, code } = useSpeak(), { call } = useWork(), act = useAct(), { candidate } = file;
