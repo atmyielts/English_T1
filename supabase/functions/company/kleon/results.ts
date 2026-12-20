@@ -4,8 +4,9 @@ import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { obj, text } from '../util.ts';
 import { type Attempt, ATTEMPT_COLUMNS, choose, pageQuestion, type Progress, PROGRESS_COLUMNS } from './assess.ts';
 import { type Candidate, fetchAll, forIds, myVacancies, own } from './common.ts';
+import { type Course, itemKey, itemsOfCourse } from './courses.ts';
 import type { Learnt, LearntReport } from './learn.ts';
-import { bad, type Block, cleanQuestion, link, list, type QuestionItem, type TestSkill, type Words } from './model.ts';
+import { bad, type Block, cleanQuestion, type HiringStep, link, list, type QuestionItem, type TestSkill, type Words } from './model.ts';
 import { cleanResponse, type Frozen, markTest, type TestResult } from './score.ts';
 
 const EDITORS = ['owner', 'admin', 'manager'] as const;
@@ -16,15 +17,18 @@ const middle = (values: number[]): number | null => {
   return Math.round(sorted.length % 2 ? sorted[at] : (sorted[at - 1] + sorted[at]) / 2);
 };
 
-/** People who met this lesson or test on their way, in the vacancies the viewer runs. */
+type Who = Pick<Candidate, 'id' | 'vacancy_id' | 'name' | 'stage' | 'erased_at'>;
+/** People who met this lesson or test on their way, in the vacancies the viewer runs. A lesson may
+ *  also be met inside a course, whichever way the person came to it. */
 async function met(ctx: Ctx, kind: 'lesson' | 'test', ref: string) {
-  const vacancies = (await myVacancies(ctx)).filter((row) => row.steps.some((step) => step.kind === kind && step.ref === ref));
-  const people = vacancies.length ? await forIds<Pick<Candidate, 'id' | 'vacancy_id' | 'name' | 'stage' | 'erased_at'>>(ctx, 'kleon_candidates', 'id,vacancy_id,name,stage,erased_at', 'vacancy_id', vacancies.map((row) => row.id)) : [];
+  const all = await myVacancies(ctx), courses = kind === 'lesson' ? (await fetchAll<Pick<Course, 'id' | 'sections'>>(() => ctx.db.from('kleon_courses').select('id,sections').eq('org_id', ctx.org!.id).order('id'), 2000)).filter((row) => itemsOfCourse(row).some((item) => item.ref === ref)) : [];
+  const inside = new Set(courses.flatMap((row) => itemsOfCourse(row).filter((item) => item.ref === ref).map((item) => itemKey(row.id, item.id)))), leads = (step: HiringStep) => step.ref !== null && (step.kind === kind && step.ref === ref || step.kind === 'course' && courses.some((row) => row.id === step.ref));
+  const vacancies = all.filter((row) => row.steps.some(leads)), columns = 'id,vacancy_id,name,stage,erased_at', places = await forIds<{ id: string; candidate_id: string }>(ctx, 'kleon_places', 'id,candidate_id', 'course_id', courses.map((row) => row.id));
+  const titles = new Map(all.map((row) => [row.id, row.title])), known = new Map([...await forIds<Who>(ctx, 'kleon_candidates', columns, 'vacancy_id', vacancies.map((row) => row.id)), ...await forIds<Who>(ctx, 'kleon_candidates', columns, 'id', places.map((row) => row.candidate_id))].filter((row) => titles.has(row.vacancy_id)).map((row) => [row.id, row]));
   const steps = new Map(vacancies.map((row) => [row.id, new Set(row.steps.filter((step) => step.kind === kind && step.ref === ref).map((step) => step.id))]));
-  const titles = new Map(vacancies.map((row) => [row.id, row.title])), known = new Map(people.map((row) => [row.id, row]));
   return {
-    people, vacancies: vacancies.map((row) => ({ id: row.id, title: row.title })),
-    mine: (row: { candidate_id: string; step_id: string }) => steps.get(known.get(row.candidate_id)?.vacancy_id ?? '')?.has(row.step_id) ?? false,
+    people: [...known.values()], vacancies: vacancies.map((row) => ({ id: row.id, title: row.title })),
+    mine: (row: { candidate_id: string; step_id: string }) => inside.has(row.step_id) || (steps.get(known.get(row.candidate_id)?.vacancy_id ?? '')?.has(row.step_id) ?? false),
     who: (id: string) => { const row = known.get(id)!; return { id, name: row.name, stage: row.stage, vacancy: titles.get(row.vacancy_id) ?? '', vacancy_id: row.vacancy_id }; },
   };
 }

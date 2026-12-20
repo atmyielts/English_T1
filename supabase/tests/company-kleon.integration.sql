@@ -6,7 +6,7 @@ insert into public.users(id) values ('00000000-0000-4000-8000-0000000000d1'), ('
 
 do $$
 declare
-  org uuid; other_org uuid; ann uuid; bob uuid; vacancy uuid; person uuid; second uuid; meeting uuid; again uuid; offer uuid; question uuid;
+  org uuid; other_org uuid; ann uuid; bob uuid; vacancy uuid; person uuid; second uuid; meeting uuid; again uuid; offer uuid; question uuid; course uuid;
   failed boolean; t text; n integer;
 begin
   insert into company_orgs(name, status) values ('Trans Asia', 'active') returning id into org;
@@ -70,6 +70,15 @@ begin
   assert (select blocks->0->>'url' = 'https://media.example.uz/a.mp4' and blocks->1->>'url' = 'https://youtu.be/abcdef' from kleon_lessons where org_id = org and title->>'en' = 'Film'), 'a longer address is another file';
   assert (select blocks->0->>'url' = 'https://youtu.be/abc' from kleon_lessons where org_id = other_org), 'another company keeps its own';
 
+  -- A course: one place per person, a certificate and its number come together, and only inside one company.
+  insert into kleon_courses(org_id, title, sections) values (org, '{"en":"Basics"}', '[]') returning id into course;
+  insert into kleon_places(org_id, candidate_id, course_id, finished_at, certificate, code) values (org, person, course, now(), '{"name":"Aziz"}', 'ABCD-2345-WXYZ');
+  insert into kleon_places(org_id, candidate_id, course_id) values (org, second, course);
+  begin insert into kleon_places(org_id, candidate_id, course_id) values (org, second, course); assert false, 'one place in one course'; exception when unique_violation then null; end;
+  begin update kleon_places set code = 'BCDE-2345-WXYZ' where candidate_id = second; assert false, 'a number needs a certificate'; exception when check_violation then null; end;
+  begin update kleon_places set code = 'ABCD-2345-WXYZ', certificate = '{}' where candidate_id = second; assert false, 'a number is never used twice'; exception when unique_violation then null; end;
+  begin insert into kleon_places(org_id, candidate_id, course_id) values (other_org, person, course); assert false, 'a course stays in its company'; exception when foreign_key_violation then null; end;
+
   -- Erasure: the retention job takes only who is due, and never an employee.
   update kleon_candidates set stage = 'hired', erase_after = current_date - 1 where id = person;
   update kleon_candidates set profile = '{"fields":{"city":"Tashkent"}}' where id in (person, second);
@@ -80,11 +89,12 @@ begin
   assert (select name is null and phone is null and profile is null and access_key <> repeat('b', 32) and erased_at is not null from kleon_candidates where id = second), 'the person is gone';
   assert not exists (select 1 from kleon_messages where candidate_id = second) and (select data = '{}' from kleon_events where candidate_id = second), 'and what was written about them';
   assert (select ratings = '{"care":{"score":4}}' and summary is null from kleon_scorecards where interview_id = again), 'scores stay, words go';
+  assert not exists (select 1 from kleon_places where candidate_id = second) and (select code is not null from kleon_places where candidate_id = person), 'courses go with the person, and an employee keeps the certificate';
   assert (select name = 'Aziz' and profile is not null from kleon_candidates where id = person), 'an employee stays';
 
   -- Nothing is reachable with a public key.
   select count(*) into n from pg_tables where schemaname = 'public' and tablename like 'kleon\_%';
-  assert n = 24, format('24 tables, found %s', n);
+  assert n = 26, format('26 tables, found %s', n);
   for t in select tablename from pg_tables where schemaname = 'public' and tablename like 'kleon\_%' loop
     assert (select relrowsecurity from pg_class where oid = format('public.%I', t)::regclass), t || ' has row security';
     assert not has_table_privilege('anon', 'public.' || t, 'select') and not has_table_privilege('authenticated', 'public.' || t, 'select'), t || ' is private';

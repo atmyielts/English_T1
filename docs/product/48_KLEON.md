@@ -1,7 +1,7 @@
 # 48. Kleon: the full plan
 
 **Address:** kleon.schood.online
-**Status:** plan written 2026-12-19, first version built 2026-12-20 (section 9a). Not released.
+**Status:** plan written 2026-12-19, first version built 2026-12-20, courses added 2026-12-21 (section 9a). Not released.
 **Owner decisions so far:** a full service of its own, for any industry, named Kleon and part of Schood: same account, its own pages. Company English stops being a separate service and becomes part of it. Companies set their own curriculum, timetable and durations. English is a ready module. It is a service, not a pilot: no offers, limits or prices appear anywhere unless the owner sets them.
 
 Tags: `[ASSUMPTION]` is our judgement, not a fact. `[LAWYER]` needs a written answer from an Uzbek lawyer. Law and competitor pages were read on 2026-12-19 and must be rechecked before launch. An independent review checked this plan against the code and the law texts, and its 20 findings are included.
@@ -443,12 +443,13 @@ Integrations, ask the handbook, optional webcam stills, several legal entities, 
 
 ---
 
-## 9a. What is built (2026-12-20)
+## 9a. What is built (2026-12-21)
 
 | Part | State |
 |---|---|
 | **Site** | Ten pages in English, Russian and Uzbek, for companies and for applicants |
 | **Learn** | Lessons in pages: text, steps, pictures, sound, files, cards, right and wrong, check questions, written tasks. Films play in the page from YouTube, Google Drive, Vimeo, Rutube, Loom or a direct address; YouTube and direct films can stop for a question and can be required viewing. Every lesson reports time, first answers and what people wrote |
+| **Courses** | Lessons and quizzes in sections, as one way through. The learner gets a course page (what they will learn, contents, how far they are), a player with the whole course beside the lesson, private notes, transcripts and files, quizzes marked at once with an explanation for every question, and as many tries as they like. At the end: a certificate with a number anyone can check, a page that prints on one sheet, and an expiry date if the company wants one. A course can be a hiring step, a part of the first days, or given to someone with a date. The company builds it from its library, walks through it as a learner, and sees who is learning, who is late, whose certificate ran out and where people stop |
 | **Test** | Ten question types, with pictures and films; tests drawn by skill; a room with a clock, a map, marks to come back to and a last look; written answers marked by a person; the company tries its own test; results by question; questions pasted from Excel; English as an adaptive step |
 | **The applicant's room** | One private address with an overview, steps and lessons, interviews, the offer, first days, messages and own details. No account |
 | **Application form** | Each company chooses what to ask and when: at the start, later in the room, or for the contract. Ready fields and its own questions. No photo, gender, marital status or passport number. Erased with the applicant |
@@ -459,7 +460,7 @@ Integrations, ask the handbook, optional webcam stills, several legal entities, 
 | **Hiring operations** | Vacancy owner, recruiter and manager, targets, deadlines, time limits per stage, vacancy approval, budget, costs, cost per hire, sources |
 | **First days** | Day-by-day plan with the company's own days and hours, documents, quizzes, confirmed practice, observations the employee can answer |
 | **Analytics and suggestions** | Funnel, time per stage, sources, workload, reasons; suggestions with their cause |
-| **Packs** | Warehouse picker, bank teller, shop assistant: drafts until an expert approves them |
+| **Packs** | Warehouse picker, bank teller, shop assistant, each with a course: drafts until an expert approves them |
 
 **Waiting for something outside the code**
 
@@ -472,7 +473,7 @@ Integrations, ask the handbook, optional webcam stills, several legal entities, 
 
 **In the wider plan, not built yet**
 
-Certificates with an expiry date and refreshers; repeat quizzes after the first days; adding many applicants from a spreadsheet; a QR poster; offering a refused applicant another vacancy; lessons and questions drafted from PDF or Word (pasted text works); role-play; questions to the handbook; work without a connection; practice ratings for supervisors; the fairness screen; results after 90 days; two-step sign-in; links to hh.uz, 1C and similar systems.
+Reminders before a certificate runs out; courses for staff who never applied through Kleon; repeat quizzes after the first days; adding many applicants from a spreadsheet; a QR poster; offering a refused applicant another vacancy; lessons and questions drafted from PDF or Word (pasted text works); role-play; questions to the handbook; work without a connection; practice ratings for supervisors; the fairness screen; results after 90 days; two-step sign-in; links to hh.uz, 1C and similar systems.
 
 ---
 

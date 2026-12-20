@@ -51,7 +51,7 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
     if (key !== 'bank') { await org(hr, 'POST', 'library/approve', { source: pack.source }); jobs[key] = (await org(hr, 'POST', `vacancies/${vacancy}/status`, { action: 'open' })).vacancy; }
   }
   // A film inside the safety lesson, with two questions. It belongs to SafetyVideos.com and is only linked.
-  const safety = (await org(hr, 'GET', 'library')).lessons.find((row: Any) => row.id === jobs.warehouse.steps.find((step: Any) => step.kind === 'lesson').ref), { row: lesson } = await org(hr, 'GET', `library/lessons/${safety.id}`), two = (right: Any, wrong: Any) => [{ id: 'a', text: right }, { id: 'b', text: wrong }];
+  const shelf = await org(hr, 'GET', 'library'), basics = shelf.courses.find((row: Any) => row.id === jobs.warehouse.steps[0].ref), safety = shelf.lessons.find((row: Any) => row.id === basics.sections[0].items[0].ref), { row: lesson } = await org(hr, 'GET', `library/lessons/${safety.id}`), two = (right: Any, wrong: Any) => [{ id: 'a', text: right }, { id: 'b', text: wrong }];
   const at3 = lesson.blocks.findIndex((block: Any, index: number) => index > 0 && block.type === 'chapter');
   await org(hr, 'PUT', `library/lessons/${safety.id}`, { ...lesson, minutes: 12, approve: true, blocks: [...lesson.blocks.slice(0, at3),
     { type: 'chapter', text: { en: 'See it for yourself', ru: 'Посмотрите сами', uz: 'O‘zingiz ko‘ring' } },
@@ -74,23 +74,40 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
     const me = (method: string, path: string, body?: unknown) => call(null, method, `public/kleon/me/${answer.key}${path}`, body);
     return { key: answer.key as string, me, id: db.rows('kleon_candidates').find((row) => row.access_key === answer.key)!.id as string };
   };
+  type Person = Awaited<ReturnType<typeof apply>>;
+  const learn = async (person: Person, path: string, skill: number) => {
+    const { blocks } = await person.me('GET', path), given: Record<string, string[]> = {}, watched: Record<string, number> = {}, wrote: Record<string, string> = {};
+    const tries = (check: Any) => chance() < skill ? [check.correct] : [check.options.find((row: Any) => row.id !== check.correct).id, check.correct];
+    for (const block of blocks as Any[]) {
+      if (block.type === 'check') given[block.id] = tries(block);
+      if (block.type === 'video') { watched[block.id] = 96; for (const stop of block.stops ?? []) given[`${block.id}.${stop.id}`] = tries(stop); }
+      if (block.type === 'ask' && chance() < .7) wrote[block.id] = ['At my last job the back door was blocked with boxes. I would keep it clear and mark the floor.', 'In the shop near my home the floor is wet every morning and there is no sign. I would put one.', 'People ran with trolleys. I would agree on one direction.'][Math.floor(chance() * 3)];
+    }
+    const page = blocks.filter((block: Any) => block.type === 'chapter').length - 1;
+    await person.me('POST', path, { action: 'done', learnt: { page: Math.max(0, page), seconds: 260 + Math.round(chance() * 400), given, watched, said: [], wrote } });
+  };
+  const right = ({ type, answer }: Any) => type === 'numeric' ? answer.value : type === 'true_false' ? answer.value : answer.correct[0];
+  /** Walks through a course, part by part; `parts` is where they stop. Quizzes may take a second try. */
+  const course = async (person: Person, id: string, skill: number, parts = 99) => {
+    const { course: page } = await person.me('GET', `/courses/${id}`); let done = 0;
+    for (const item of page.sections.flatMap((section: Any) => section.items)) {
+      if (item.done) continue;
+      if (done++ >= parts) break;
+      const path = `/courses/${id}/items/${item.id}`;
+      if (item.kind === 'lesson') { await learn(person, path, skill); continue; }
+      for (const sure of chance() < skill ? [true] : [false, true]) {
+        const { questions } = await person.me('GET', path);
+        await person.me('POST', path, { action: 'quiz', responses: Object.fromEntries(questions.map((one: Any) => { const full = db.rows('kleon_questions').find((row) => row.id === one.id) as Any; return [one.id, sure ? right(full) : full.type === 'numeric' ? full.answer.value + 1 : full.type === 'true_false' ? !full.answer.value : full.item.options.find((row: Any) => !full.answer.correct.includes(row.id)).id]; })) });
+      }
+    }
+  };
   /** Does the lessons and the test; `skill` is how often an answer is right. */
   const study = async (person: Awaited<ReturnType<typeof apply>>, key: 'warehouse' | 'shop', skill: number, stop = 9) => {
     let done = 0;
     for (const step of jobs[key].steps) {
       if (done++ >= stop || step.kind === 'interview') break;
-      if (step.kind === 'lesson') {
-        const { blocks } = await person.me('GET', `/steps/${step.id}`), given: Record<string, string[]> = {}, watched: Record<string, number> = {}, wrote: Record<string, string> = {};
-        const tries = (check: Any) => chance() < skill ? [check.correct] : [check.options.find((row: Any) => row.id !== check.correct).id, check.correct];
-        for (const block of blocks as Any[]) {
-          if (block.type === 'check') given[block.id] = tries(block);
-          if (block.type === 'video') { watched[block.id] = 96; for (const stop of block.stops ?? []) given[`${block.id}.${stop.id}`] = tries(stop); }
-          if (block.type === 'ask' && chance() < .7) wrote[block.id] = ['At my last job the back door was blocked with boxes. I would keep it clear and mark the floor.', 'In the shop near my home the floor is wet every morning and there is no sign. I would put one.', 'People ran with trolleys. I would agree on one direction.'][Math.floor(chance() * 3)];
-        }
-        const page = blocks.filter((block: Any) => block.type === 'chapter').length - 1;
-        await person.me('POST', `/steps/${step.id}`, { action: 'done', learnt: { page: Math.max(0, page), seconds: 260 + Math.round(chance() * 400), given, watched, said: [], wrote } });
-        continue;
-      }
+      if (step.kind === 'lesson') { await learn(person, `/steps/${step.id}`, skill); continue; }
+      if (step.kind === 'course') { await course(person, step.ref, skill, stop < 9 ? 1 : 99); continue; }
       const { attempt } = await person.me('POST', `/steps/${step.id}`, { action: 'start' }), kept = db.rows('kleon_attempts').find((row) => row.id === attempt.id)!, responses: Record<string, unknown> = {};
       for (const { id, type, item, answer } of kept.questions as Any[]) {
         const right = chance() < skill;
@@ -118,6 +135,10 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
   go(-1, 17); const items = (await org(worker, 'GET', `plans/${plan.id}`)).items;
   for (const item of items.filter((row: Any) => row.day <= 2)) { if (item.signoff) await org(worker, 'PATCH', `plans/${plan.id}/items/${item.id}`, { done: true }); else if (item.kind === 'document') await aziz.me('POST', `/plan/${item.id}`, { agree: true, locale: 'uz' }); }
   await org(worker, 'POST', `plans/${plan.id}/observations`, { checks: [{ text: 'Checks every code before counting', type: 'yes_no', value: true }, { text: 'Walks on the marked paths', type: 'scale', value: 5 }, { text: 'Speed', type: 'scale', value: 3 }], went_well: 'No mistakes in ten orders.', next_step: 'Speed will come. Try twenty orders tomorrow.' });
+
+  // A colleague in the first days gets a second course, with a date.
+  await org(hr, 'POST', 'learning', { course_id: shelf.courses.find((row: Any) => row.id === jobs.shop.steps[0].ref).id, candidate_ids: [aziz.id], due_on: iso(9) });
+  await course(aziz, jobs.shop.steps[0].ref, .9, 1);
 
   // Two more finished stories: one no, with a question back, and one who left.
   go(-27); const malika = await apply(1, 'warehouse'); await study(malika, 'warehouse', .25);

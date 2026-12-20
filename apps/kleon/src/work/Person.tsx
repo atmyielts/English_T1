@@ -8,7 +8,7 @@ import { Actions, Button, Choose, Confirm, Copy, cx, Dialog, Form, Go, Input, LO
 import { FormFields, NOTHING, outgoing, profileRows } from '../person/Form.tsx';
 import { Answers } from './Answers.tsx';
 import { Results } from './Interview.tsx';
-import { LearntLine } from './Learnt.tsx';
+import { CourseLine, LearntLine } from './Learnt.tsx';
 import { CHANNELS } from './lists.ts';
 import { Meet } from './Meet.tsx';
 import { Offers, WriteOffer } from './Offer.tsx';
@@ -35,9 +35,11 @@ export default function Person({ id }: { id: string }) {
       <div>
         <Panel title={t('w.steps.title')} flush><ol className="w-steps">{vacancy.steps.map((step, index) => { const tries = file.attempts.filter((row) => row.step_id === step.id), done = file.progress.find((row) => row.step_id === step.id)?.status === 'done', meeting = step.kind === 'interview' ? file.interviews.filter((row) => row.step_id === step.id).at(-1) : undefined, own = tries.some((row) => !row.supervised && row.status !== 'started');
           return <li key={step.id}><span className={cx('w-dot', (done || own || meeting?.status === 'done') && 'done')} aria-hidden="true">{done || own || meeting?.status === 'done' ? '✓' : index + 1}</span><div><strong>{say(step.title)}</strong><small>{code('step', step.kind)}</small>
+            {step.kind === 'course' && <CourseLine course={file.courses.find((row) => row.id === step.ref)}/>}
             <LearntLine report={file.progress.find((row) => row.step_id === step.id)?.data.report}/>
             {tries.map((row) => <div key={row.id} className="w-try"><TryLine row={row}/>{row.kind === 'bank' && row.status !== 'started' && <Button small tone={row.status === 'marking' ? 'main' : 'plain'} onClick={() => setAttempt(row)}>{t(row.status === 'marking' ? 'w.mark' : 'w.answers')}</Button>}</div>)}
             {own && !tries.some((row) => row.supervised) && planning && <Button small tone="quiet" disabled={act.busy} onClick={() => void act.run(async () => { await call(`candidates/${id}/recheck`, 'POST', { step: step.id }); await refresh(); })}>{t('w.recheck')}</Button>}</div></li>; })}</ol></Panel>
+        {file.courses.some((row) => !vacancy.steps.some((step) => step.kind === 'course' && step.ref === row.id)) && <Panel title={t('w.nav.learning')}>{file.courses.filter((row) => !vacancy.steps.some((step) => step.kind === 'course' && step.ref === row.id)).map((row) => <article key={row.id} className="w-said"><strong>{say(row.title)}</strong><CourseLine course={row}/></article>)}</Panel>}
         {file.interviews.map((row) => <React.Fragment key={row.id}><Panel title={row.title} action={<Link to={to(`interviews/${row.id}`)}>{t('ui.open')}</Link>}><p>{moment(row.starts_at)} · {code('mode', row.mode)} · {row.people.map((one) => one.name).join(', ')} <Tag tone={row.status === 'scheduled' && row.confirmed_at ? 'good' : undefined}>{row.status === 'scheduled' && row.confirmed_at ? t('w.meet.confirmed') : code('meeting', row.status)}</Tag></p>{row.hidden && <p className="hint">{t('w.feedback.hidden')}</p>}</Panel>{row.cards.some((card) => card.submitted_at) && <Results row={row}/>}</React.Fragment>)}
         {file.decisions.length > 0 && <Panel title={t('w.decisions')}>{file.decisions.map((row) => <article key={row.id} className="w-said"><header><Tag tone={row.outcome === 'offer' ? 'good' : row.outcome === 'reject' ? 'bad' : undefined}>{t(`w.decide.${row.outcome}`)}</Tag><small>{row.decided_name}, {day(row.created_at)}</small></header><Prose text={row.reasons}/></article>)}</Panel>}
         {file.offers.length > 0 && <Offers file={file} refresh={refresh} again={() => setOpen('offer')}/>}

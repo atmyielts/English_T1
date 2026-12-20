@@ -94,3 +94,8 @@
 .w-trial h1 .tag { letter-spacing: normal; vertical-align: middle; }
 /* Long texts in the builder wrap or cut off; they never widen the page. */
 .w-blocks, .w-blocks > section, .w-item:not(.form), .w-stop, .w-blocks-lines { grid-template-columns: minmax(0, 1fr); } .w-blocks > section > * { min-width: 0; }
+
+/* Courses being built */
+.w-sections { display: grid; gap: 1rem; justify-items: stretch; } .w-sections > section { display: grid; gap: .9rem; padding: 1rem 1.1rem 1.1rem; border-radius: 16px; background: var(--sand); } .w-sections > section > header { display: flex; align-items: center; justify-content: space-between; } .w-sections header > span, .w-sections li > span { display: flex; gap: .3rem; } .w-sections :is(header, li) .btn { min-width: 36px; padding: 0; background: var(--paper); } .w-sections ol { display: grid; gap: .5rem; } .w-sections li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: .7rem; padding: .7rem .8rem; border-radius: 12px; background: var(--paper); } .w-sections li .btn { background: none; } .w-sections > .btn { justify-self: start; }
+@media (max-width: 34rem) { .w-sections li { grid-template-columns: minmax(0, 1fr); } }
+.takeover-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem clamp(1rem, 3vw, 2rem) 0; } .takeover .course { gap: 1rem clamp(1.8rem, 4vw, 3.2rem); row-gap: 1.6rem; } .takeover .course-kicker { margin-top: 0; }

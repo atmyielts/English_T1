@@ -10,17 +10,18 @@ import { Packs } from './Packs.tsx';
 import { Nothing, Page, Panel, useRead, useWork } from './parts.tsx';
 import { Paste } from './Paste.tsx';
 
-export const KINDS = ['programmes', 'lessons', 'questions', 'tests', 'interviews', 'offers'] as const;
+export const KINDS = ['courses', 'programmes', 'lessons', 'questions', 'tests', 'interviews', 'offers'] as const;
 export type Kind = (typeof KINDS)[number];
 const odd = (row: BankQuestion) => row.status === 'approved' && row.asked >= 15 && (row.earned / row.asked < .25 || row.earned / row.asked > .97);
 
 export default function Library() {
   const { t, code, say, num } = useSpeak(), { to, hr, call } = useWork(), { query } = useLocation(), read = useRead<Data>('library'), act = useAct(), [open, setOpen] = useState<'' | 'packs' | 'draft' | 'paste'>(''), [find, setFind] = useState(''), [skill, setSkill] = useState('');
-  const asked = query.get('tab'), media = asked === 'media', tab = (KINDS as readonly string[]).includes(asked ?? '') ? asked as Kind : 'programmes', only = query.get('status'), go = (next: string, status?: string) => navigate(to(`library?tab=${next}${status ? `&status=${status}` : ''}`), { replace: true }), data = read.data;
+  const asked = query.get('tab'), media = asked === 'media', tab = (KINDS as readonly string[]).includes(asked ?? '') ? asked as Kind : 'courses', only = query.get('status'), go = (next: string, status?: string) => navigate(to(`library?tab=${next}${status ? `&status=${status}` : ''}`), { replace: true }), data = read.data;
   const has = (text: string) => !find || text.toLowerCase().includes(find.toLowerCase()), state = (row: { status: string }) => !only || only === 'odd' || row.status === only;
   const sources = data ? [...new Set([...data.lessons, ...data.questions].filter((row) => row.status === 'draft' && row.source).map((row) => row.source!))] : [], skills = data ? [...new Set(data.questions.map((row) => row.skill))] : [];
   const approved = (row: { status: string }) => row.status === 'draft' ? <Tag tone="warn">{t('w.draft')}</Tag> : <Tag tone="good">{t('w.approved')}</Tag>;
   const rows: { id: string; name: string; note: string; tag?: React.ReactNode }[] = !data ? [] : {
+    courses: () => data.courses.map((row) => { const items = row.sections.flatMap((section) => section.items), quizzes = items.filter((item) => item.kind === 'quiz').length; return { id: row.id, name: say(row.title), note: [t('course.lessons', { count: items.length - quizzes }), quizzes > 0 && t('course.quizzes', { count: quizzes }), row.certificate && t('paper.title')].filter(Boolean).join(' · ') }; }),
     programmes: () => data.programmes.map((row) => ({ id: row.id, name: row.name, note: [t(row.kind === 'hiring' ? 'w.vac.path' : 'w.nav.days'), t('w.items', { count: row.items.length }), row.kind === 'onboarding' && t('w.days', { count: row.duration_days })].filter(Boolean).join(' · ') })),
     lessons: () => data.lessons.filter(state).map((row) => ({ id: row.id, name: say(row.title), note: [t('ui.minutes', { count: row.minutes }), row.source].filter(Boolean).join(' · '), tag: approved(row) })),
     questions: () => data.questions.filter((row) => state(row) && (only !== 'odd' || odd(row)) && (!skill || row.skill === skill)).map((row) => ({ id: row.id, name: say(row.item.stem), note: [code('skill', row.skill), code('type', row.type), row.asked > 0 && t('w.q.right', { percent: num(Math.round((row.earned / row.asked) * 100)), count: num(row.asked) })].filter(Boolean).join(' · '), tag: approved(row) })),

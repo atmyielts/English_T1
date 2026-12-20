@@ -5,6 +5,7 @@ import { contractEnded, ORG_COLUMNS } from '../handler.ts';
 import { check, CompanyError, type Ctx, type OrgRow, type Route } from '../types.ts';
 import { email, obj, oneOf, text } from '../util.ts';
 import { afterStep, attemptsOf, attemptView, finishAttempt, nextPage, ownSteps, type Progress, progressRows, recheckKey, saveAttempt, saveProgress, setProgress, settle, startAttempt } from './assess.ts';
+import { courseMinutes, coursesOf, learnerRoutes } from './courses.ts';
 import { CHANNELS, checkRoom, endInterviews, newCandidate, type Request, REQUEST_COLUMNS } from './candidates.ts';
 import { type Candidate, CANDIDATE_COLUMNS, candidateLink, eraseDay, fetchAll, formOf, moveTo, notFound, rateLimit, record, settingsOf, type Vacancy, VACANCY_COLUMNS } from './common.ts';
 import { eventFor, feed, type InterviewRow, loadInterview, moveByCandidate, slotsFor } from './interviews.ts';
@@ -55,6 +56,7 @@ async function stepTimes(ctx: Ctx, vacancy: Vacancy): Promise<Map<string, number
   const out = new Map<string, number>();
   for (const step of vacancy.steps) {
     if (step.kind === 'english') out.set(step.id, 30);
+    if (step.kind === 'course') out.set(step.id, await courseMinutes(ctx, vacancy.org_id, step.ref));
     const table = step.kind === 'lesson' ? 'kleon_lessons' : step.kind === 'test' ? 'kleon_tests' : step.kind === 'interview' ? 'kleon_interview_templates' : null;
     if (!table || !step.ref) continue;
     const row = check<{ minutes: number } | null>(await ctx.db.from(table).select('minutes').eq('org_id', vacancy.org_id).eq('id', step.ref).maybeSingle());
@@ -71,7 +73,7 @@ const formFor = (form: ApplicationForm, phases: readonly FormPhase[]): Applicati
 /** Own steps in order: the first unfinished one is open, later ones wait. */
 function stepStates(vacancy: Vacancy, progress: Progress[], times: Map<string, number>) {
   const done = new Set(progress.filter((row) => row.status === 'done').map((row) => row.step_id)), next = ownSteps(vacancy.steps).find((step) => !done.has(step.id));
-  return vacancy.steps.map((step) => ({ id: step.id, kind: step.kind, title: step.title, minutes: times.get(step.id) ?? null, state: step.kind === 'interview' ? 'later' : done.has(step.id) ? 'done' : step === next ? 'open' : 'later', recheck: progress.some((row) => row.step_id === recheckKey(step.id) && row.status === 'started') }));
+  return vacancy.steps.map((step) => ({ id: step.id, kind: step.kind, title: step.title, ...(step.kind === 'course' ? { course: step.ref } : {}), minutes: times.get(step.id) || null, state: step.kind === 'interview' ? 'later' : done.has(step.id) ? 'done' : step === next ? 'open' : 'later', recheck: progress.some((row) => row.step_id === recheckKey(step.id) && row.status === 'started') }));
 }
 
 async function ownInterview(ctx: Ctx, candidate: Candidate, id: string): Promise<InterviewRow> {
@@ -87,6 +89,7 @@ async function ownItem(ctx: Ctx, candidate: Candidate, id: string): Promise<{ pl
 }
 
 export const routes: Route[] = [
+  ...learnerRoutes((ctx, key) => mine(ctx, key)),
   {
     // A company's open jobs.
     method: 'GET', path: 'public/kleon/jobs/:company', access: 'public',
@@ -147,11 +150,12 @@ export const routes: Route[] = [
       const offers = check<Offer[]>(await ctx.db.from('kleon_offers').select(OFFER_COLUMNS).eq('org_id', org.id).eq('candidate_id', candidate.id).in('status', ['sent', 'accepted', 'declined', 'expired']).order('revision', { ascending: false }));
       const refusal = candidate.stage === 'rejected' ? check<{ reasons: string; decided_name: string | null; created_at: string }[]>(await ctx.db.from('kleon_decisions').select('reasons,decided_name,created_at').eq('org_id', org.id).eq('candidate_id', candidate.id).eq('outcome', 'reject').order('created_at', { ascending: false }).limit(1))[0] : null;
       const plan = check<Plan | null>(await ctx.db.from('kleon_plans').select(PLAN_COLUMNS).eq('org_id', org.id).eq('candidate_id', candidate.id).maybeSingle());
+      const courses = candidate.consent.at ? await coursesOf(ctx, candidate, vacancy, progress) : [];
       const offer = offers[0], phases = phasesOf(candidate.stage), form = formOf(vacancy, settings), studied = new Map(progress.map((row) => [row.step_id, row.data as { learnt?: Learnt }]));
       return {
         company: await faceOf(ctx, org), vacancy: front(vacancy), person: { name: candidate.name, phone: candidate.phone, email: candidate.email, locale: candidate.locale, channel: candidate.channel },
         consented: Boolean(candidate.consent.at), notice: { version: CONSENT_VERSION, retention_months, contact: defaults.privacy_contact ?? null },
-        stage: candidate.stage, stage_at: candidate.stage_at, applied_at: candidate.created_at, steps: stepStates(vacancy, progress, await stepTimes(ctx, vacancy)).map((step) => ({ ...step, page: studied.get(step.id)?.learnt?.page ?? null })),
+        stage: candidate.stage, stage_at: candidate.stage_at, applied_at: candidate.created_at, steps: stepStates(vacancy, progress, await stepTimes(ctx, vacancy)).map((step) => ({ ...step, page: step.course ? courses.some((row) => row.id === step.course && row.started) ? 0 : null : studied.get(step.id)?.learnt?.page ?? null })), courses,
         form: formFor(form, phases), profile: candidate.profile ?? { fields: {}, answers: {} }, missing: unfilled(form, candidate.profile, phases), messages: candidate.consent.at ? await roomMessages(ctx, candidate) : [],
         results: attempts.filter((row) => row.status === 'marked' && row.result).map((row) => ({ step: row.step_id, supervised: row.supervised, percent: row.result!.percent, level: 'level' in row.result! ? row.result.level : null, skills: row.result!.skills.map((skill) => ({ skill: skill.skill, percent: skill.percent })) })),
         interviews: interviews.map((row) => ({ id: row.id, title: row.title, mode: row.mode, place: row.place, starts_at: row.starts_at, ends_at: row.ends_at, status: row.status, confirmed: Boolean(row.confirmed_at), asked: row.change_request, can_move: row.status === 'scheduled' && row.moves < 2 })),
@@ -213,7 +217,7 @@ export const routes: Route[] = [
         const { blocks, minutes } = await lessonOf(ctx, candidate, step), learnt = row?.data.learnt as Learnt | undefined;
         return { step, company, blocks, minutes, done, learnt: cleanLearnt(blocks, learnt, learnt) };
       }
-      if (step.kind === 'info') return { step, company, done };
+      if (step.kind === 'info' || step.kind === 'course') return { step, company, done };
       const attempt = (await attemptsOf(ctx, candidate)).find((row) => row.step_id === step.id && row.supervised === supervised), minutes = (await stepTimes(ctx, vacancy)).get(step.id) ?? 15;
       const test = step.kind === 'test' ? check<{ intro: Words; skills: TestSkill[] } | null>(await ctx.db.from('kleon_tests').select('intro,skills').eq('org_id', candidate.org_id).eq('id', step.ref).maybeSingle()) : null;
       return { step, company, done, supervised, ...(test ? { intro: test.intro, parts: test.skills.map(({ skill, count }) => ({ skill, count })) } : {}), minutes: Math.round(minutes * (1 + candidate.extra_time_percent / 100)), attempt: attempt ? attemptView(await settle(ctx, attempt)) : null };
@@ -224,7 +228,10 @@ export const routes: Route[] = [
     async handle(ctx, params, body) {
       const { candidate, vacancy, org } = await mine(ctx, params.key), input = obj(body), action = oneOf(input.action, ['done', 'learn', 'start', 'save', 'next', 'submit'] as const, 'action');
       still(candidate);
-      const { step, supervised, done, row } = await openStep(ctx, candidate, vacancy, params.step), test = step.kind === 'test' || step.kind === 'english';
+      const { step, supervised, done, row } = await openStep(ctx, candidate, vacancy, params.step);
+      // A course is finished inside the course.
+      if (step.kind === 'course') throw new CompanyError('wrong_state', 'Finish the course first.', 409);
+      const test = step.kind === 'test' || step.kind === 'english';
       const close = async () => {
         if (await setProgress(ctx, candidate, supervised ? recheckKey(step.id) : step.id, 'done')) await record(ctx, candidate, 'step_done', { step: step.id, title: step.title, ...(supervised ? { supervised } : {}) }, true);
         const after = await afterStep(ctx, candidate, vacancy);

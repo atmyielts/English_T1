@@ -89,6 +89,25 @@ create table if not exists public.kleon_tests (
   unique (org_id, id)
 );
 
+-- A course: sections of lessons and quizzes from the library, and what a finished one is worth.
+create table if not exists public.kleon_courses (
+  id uuid primary key default gen_random_uuid(),
+  org_id uuid not null references public.company_orgs(id) on delete cascade,
+  title jsonb not null check (jsonb_typeof(title) = 'object'),
+  summary jsonb not null default '{}'::jsonb check (jsonb_typeof(summary) = 'object' and octet_length(summary::text) <= 20000),
+  -- What a person can do afterwards, a line each.
+  outcomes jsonb not null default '[]'::jsonb check (jsonb_typeof(outcomes) = 'array' and octet_length(outcomes::text) <= 40000),
+  -- [{"id":"s1","title":{},"items":[{"id":"1-1","kind":"lesson","ref":"<lesson>"}]}]
+  sections jsonb not null check (jsonb_typeof(sections) = 'array' and octet_length(sections::text) <= 200000),
+  certificate boolean not null default true,
+  -- Months a certificate counts; null = for good.
+  valid_months smallint check (valid_months is null or valid_months between 1 and 120),
+  status text not null default 'active' check (status in ('active','archived')),
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now(),
+  unique (org_id, id)
+);
+
 -- A curriculum with a timetable. `hiring`: the steps before a decision. `onboarding`: the
 -- first days at work. Copied into a vacancy or a person's plan when used, so later edits
 -- never change a running one.
@@ -233,12 +252,13 @@ create unique index if not exists kleon_candidates_phone_uq on public.kleon_cand
 create index if not exists kleon_candidates_stage_idx on public.kleon_candidates (org_id, vacancy_id, stage, stage_at);
 create index if not exists kleon_candidates_erase_idx on public.kleon_candidates (erase_after) where erase_after is not null and erased_at is null;
 
--- One row per step a person has begun: lessons read, tests taken.
+-- One row per step a person has begun: lessons read, tests taken. Items of a course are kept
+-- here too, under "<course>/<item>", and the person's own notes under "<course>/~notes".
 create table if not exists public.kleon_progress (
   id uuid primary key default gen_random_uuid(),
   org_id uuid not null,
   candidate_id uuid not null,
-  step_id text not null check (char_length(step_id) between 1 and 60),
+  step_id text not null check (char_length(step_id) between 1 and 90),
   status text not null default 'started' check (status in ('started','done')),
   data jsonb not null default '{}'::jsonb check (jsonb_typeof(data) = 'object' and octet_length(data::text) <= 200000),
   started_at timestamptz not null default now(),
@@ -246,6 +266,31 @@ create table if not exists public.kleon_progress (
   unique (candidate_id, step_id),
   foreign key (org_id, candidate_id) references public.kleon_candidates (org_id, id) on delete cascade
 );
+
+-- One person's place in one course, whichever way they came to it, and the certificate at its end.
+create table if not exists public.kleon_places (
+  id uuid primary key default gen_random_uuid(),
+  org_id uuid not null,
+  candidate_id uuid not null,
+  course_id uuid not null,
+  due_on date,
+  -- Given by the company, as opposed to reached as a step or a day.
+  assigned boolean not null default false,
+  started_at timestamptz,
+  finished_at timestamptz,
+  -- {"name","title","minutes","issued_on"}: what the certificate says, as it was on that day.
+  certificate jsonb check (certificate is null or jsonb_typeof(certificate) = 'object'),
+  -- The number on it. Whoever holds the number can check the certificate.
+  code text unique check (code is null or code ~ '^[2-9A-Z]{4}-[2-9A-Z]{4}-[2-9A-Z]{4}$'),
+  expires_on date,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now(),
+  unique (candidate_id, course_id),
+  check ((code is null) = (certificate is null)),
+  foreign key (org_id, candidate_id) references public.kleon_candidates (org_id, id) on delete cascade,
+  foreign key (org_id, course_id) references public.kleon_courses (org_id, id) on delete cascade
+);
+create index if not exists kleon_places_org_idx on public.kleon_places (org_id, course_id);
 
 create table if not exists public.kleon_attempts (
   id uuid primary key default gen_random_uuid(),
@@ -512,7 +557,7 @@ create table if not exists public.kleon_plan_items (
   org_id uuid not null,
   plan_id uuid not null,
   position smallint not null,
-  kind text not null check (kind in ('lesson','document','task','session','checkin','quiz')),
+  kind text not null check (kind in ('lesson','course','document','task','session','checkin','quiz')),
   title jsonb not null,
   details jsonb not null default '{}'::jsonb check (jsonb_typeof(details) = 'object' and octet_length(details::text) <= 450000),
   day smallint not null check (day between 1 and 365),
@@ -557,14 +602,14 @@ do $$
 declare
   t text;
 begin
-  foreach t in array array['kleon_settings','kleon_lessons','kleon_questions','kleon_tests','kleon_programmes','kleon_interview_templates','kleon_offer_templates',
+  foreach t in array array['kleon_settings','kleon_lessons','kleon_questions','kleon_tests','kleon_courses','kleon_places','kleon_programmes','kleon_interview_templates','kleon_offer_templates',
     'kleon_vacancies','kleon_costs','kleon_candidates','kleon_progress','kleon_attempts','kleon_availability','kleon_interviews','kleon_scorecards','kleon_decisions',
     'kleon_requests','kleon_offers','kleon_approvals','kleon_messages','kleon_events','kleon_plans','kleon_plan_items','kleon_observations'] loop
     execute format('alter table public.%I enable row level security', t);
     execute format('revoke all on table public.%I from anon, authenticated', t);
     execute format('grant all on table public.%I to service_role', t);
   end loop;
-  foreach t in array array['kleon_settings','kleon_lessons','kleon_questions','kleon_tests','kleon_programmes','kleon_interview_templates','kleon_offer_templates',
+  foreach t in array array['kleon_settings','kleon_lessons','kleon_questions','kleon_tests','kleon_courses','kleon_places','kleon_programmes','kleon_interview_templates','kleon_offer_templates',
     'kleon_vacancies','kleon_candidates','kleon_availability','kleon_interviews','kleon_offers','kleon_plans'] loop
     if to_regprocedure('public.set_updated_at()') is not null then
       execute format('drop trigger if exists %I on public.%I', t || '_updated_at', t);
@@ -677,6 +722,7 @@ begin
     where candidate_id = p_candidate and kind in ('note','message','request','interview_change','withdrawn');
   update kleon_attempts set responses = '{}'::jsonb, signals = '{}'::jsonb where candidate_id = p_candidate;
   update kleon_progress set data = '{}'::jsonb where candidate_id = p_candidate;
+  delete from kleon_places where candidate_id = p_candidate;
   update kleon_interviews set change_request = null, title = 'Interview', status = case when status = 'scheduled' then 'cancelled' else status end where candidate_id = p_candidate;
   update kleon_scorecards s set summary = null, ratings = (select coalesce(jsonb_object_agg(e.k, e.v - 'note'), '{}'::jsonb) from jsonb_each(s.ratings) as e(k, v))
     from kleon_interviews i where i.id = s.interview_id and i.candidate_id = p_candidate;

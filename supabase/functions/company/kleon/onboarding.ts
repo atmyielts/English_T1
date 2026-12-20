@@ -4,6 +4,8 @@ import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { int, isCalendarDate, obj, oneOf, sha256, tashkentDay, text } from '../util.ts';
 import { shuffle } from '../hiring/engine.ts';
 import { type Candidate, CANDIDATE_COLUMNS, candidateOf, changed, colleague, fetchAll, forbidden, forIds, involved, me, nameOf, notFound, own, record, refuseErased, team, type Vacancy, VACANCY_COLUMNS } from './common.ts';
+import { mixed } from './assess.ts';
+import { courseGaps } from './courses.ts';
 import { cleanLearnt, finishLesson, type Learnt, reportOf } from './learn.ts';
 import { tell } from './messages.ts';
 import { bad, type Block, clock, flag, list, LOCALES, type Locale, type OnboardingItem, say, type TestSkill, words, type Words } from './model.ts';
@@ -17,7 +19,7 @@ export interface Plan {
 }
 export const PLAN_COLUMNS = 'id,org_id,candidate_id,person_name,programme_name,supervisor_id,starts_on,duration_days,work_days,status,ready_at,created_at';
 export interface PlanItem {
-  id: string; org_id: string; plan_id: string; position: number; kind: OnboardingItem['kind']; title: Words; details: { text?: Words; url?: string; blocks?: Block[]; questions?: Frozen[]; skills?: TestSkill[] };
+  id: string; org_id: string; plan_id: string; position: number; kind: OnboardingItem['kind']; title: Words; details: { text?: Words; url?: string; /** A course stays in the library; the plan keeps only which one it is. */ course?: string; blocks?: Block[]; questions?: Frozen[]; skills?: TestSkill[] };
   day: number; due_on: string; start_time: string | null; minutes: number | null; required: boolean; signoff: boolean; done_at: string | null; signed_by: string | null; signed_name: string | null; evidence: Record<string, unknown>;
 }
 export const ITEM_COLUMNS = 'id,org_id,plan_id,position,kind,title,details,day,due_on,start_time,minutes,required,signoff,done_at,signed_by,signed_name,evidence';
@@ -44,13 +46,16 @@ async function contents(ctx: Ctx, item: OnboardingItem): Promise<PlanItem['detai
     const lesson = check<{ blocks: Block[]; status: string } | null>(await ctx.db.from('kleon_lessons').select('blocks,status').eq('org_id', ctx.org!.id).eq('id', item.ref).maybeSingle());
     if (lesson?.status !== 'approved') throw new CompanyError('not_ready', `Approve this lesson first: ${say(item.title, 'en')}.`, 409);
     details.blocks = lesson.blocks;
+  } else if (item.kind === 'course') {
+    if ((await courseGaps(ctx, ctx.org!.id, item.ref)).length) throw new CompanyError('not_ready', `This course is not ready yet: ${say(item.title, 'en')}.`, 409);
+    details.course = item.ref!;
   } else if (item.kind === 'quiz') {
     const test = check<{ skills: TestSkill[] } | null>(await ctx.db.from('kleon_tests').select('skills').eq('org_id', ctx.org!.id).eq('id', item.ref).maybeSingle());
     if (!test) throw new CompanyError('not_ready', `This quiz is missing: ${say(item.title, 'en')}.`, 409);
     const bank = await fetchAll<Frozen>(() => ctx.db.from('kleon_questions').select('id,skill,type,points,item,answer').eq('org_id', ctx.org!.id).eq('status', 'approved').not('type', 'in', '(written,link)').in('skill', test.skills.map((row) => row.skill)).order('id'), 5000);
     details.skills = test.skills;
     details.questions = test.skills.flatMap((rule) => {
-      const mine = shuffle(bank.filter((row) => row.skill === rule.skill), random).slice(0, rule.count);
+      const mine = shuffle(bank.filter((row) => row.skill === rule.skill), random).slice(0, rule.count).map((row) => ({ ...row, item: mixed(row.type, row.item) }));
       if (mine.length < rule.count) throw new CompanyError('not_ready', `Approve more questions for "${rule.skill}" first.`, 409);
       return mine;
     });
@@ -62,6 +67,7 @@ async function contents(ctx: Ctx, item: OnboardingItem): Promise<PlanItem['detai
 export async function doItem(ctx: Ctx, plan: Plan, item: PlanItem, input: Record<string, unknown>, locale: Locale): Promise<{ done: boolean; result?: unknown }> {
   active(plan);
   if (item.signoff) throw new CompanyError('needs_supervisor', 'Your supervisor confirms this one.', 409);
+  if (item.kind === 'course' && !item.done_at) throw new CompanyError('wrong_state', 'Finish the course first.', 409);
   let evidence: Record<string, unknown> = {}, result: unknown;
   if (item.kind === 'lesson' && item.details.blocks && !item.done_at) {
     const learnt = cleanLearnt(item.details.blocks, input.learnt, item.evidence.learnt as Learnt | undefined);
@@ -194,7 +200,7 @@ export const routes: Route[] = [
       if (input.done === true) {
         if (item.done_at) throw changed();
         // Nobody else can agree to a document for the person.
-        if (!item.signoff && ['document', 'quiz', 'lesson'].includes(item.kind)) throw new CompanyError('own_item', 'Only the person can do this one, on their page.', 409);
+        if (!item.signoff && ['document', 'quiz', 'lesson', 'course'].includes(item.kind)) throw new CompanyError('own_item', 'Only the person can do this one, on their page.', 409);
         // Letting someone start work counts as a contract, so practical work waits for the signature.
         if (candidate.stage !== 'hired') throw new CompanyError('no_contract', 'Practical work starts after the contract is signed.', 409);
         Object.assign(patch, { done_at: ctx.now().toISOString(), signed_by: me(ctx), signed_name: ctx.member ? nameOf(ctx.member) : null });

@@ -53,14 +53,17 @@ export const blockId = (block: Block, index: number): string => block.id ?? `b${
 
 export const ENGLISH_LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1'] as const;
 export interface HiringStep {
-  id: string; kind: 'lesson' | 'test' | 'english' | 'interview' | 'info'; title: Words; ref: string | null; text?: Words; due_days: number | null;
+  id: string; kind: 'lesson' | 'course' | 'test' | 'english' | 'interview' | 'info'; title: Words; ref: string | null; text?: Words; due_days: number | null;
   /** English steps: the level the job needs. */
   level?: (typeof ENGLISH_LEVELS)[number];
 }
 export interface OnboardingItem {
-  id: string; kind: 'lesson' | 'document' | 'task' | 'session' | 'checkin' | 'quiz'; title: Words; ref: string | null; text?: Words; url?: string;
+  id: string; kind: 'lesson' | 'course' | 'document' | 'task' | 'session' | 'checkin' | 'quiz'; title: Words; ref: string | null; text?: Words; url?: string;
   day: number; start_time: string | null; minutes: number | null; required: boolean; signoff: boolean;
 }
+/** One thing in a course: a lesson from the library, or a test used as a quiz. */
+export interface CourseItem { id: string; kind: 'lesson' | 'quiz'; ref: string }
+export interface CourseSection { id: string; title: Words; items: CourseItem[] }
 export interface TestSkill { skill: string; count: number; weight: number; pass: number }
 export interface Competency { id: string; name: string; weight: number; question: string; low: string; high: string }
 
@@ -320,15 +323,16 @@ export function cleanCompetencies(value: unknown): Competency[] {
 }
 
 /** Steps that point at something in the library. */
-const REFS: Record<string, 'lessons' | 'tests' | 'interviews'> = { lesson: 'lessons', test: 'tests', interview: 'interviews', quiz: 'tests' };
+type RefKind = 'lessons' | 'tests' | 'interviews' | 'courses';
+const REFS: Record<string, RefKind> = { lesson: 'lessons', course: 'courses', test: 'tests', interview: 'interviews', quiz: 'tests' };
 /** Turns a pack's own names into this company's ids; without one, a ref must already be an id. */
-export type Resolve = (kind: 'lessons' | 'tests' | 'interviews', ref: unknown, field: string) => string;
+export type Resolve = (kind: RefKind, ref: unknown, field: string) => string;
 const byId: Resolve = (_kind, ref, field) => uuid(ref, field);
 
 export function cleanSteps(value: unknown, resolve: Resolve = byId): HiringStep[] {
   const out = list(value, 'items', { max: 20 }).map((entry, index): HiringStep => {
     const row = obj(entry), field = `items[${index}]`;
-    const kind = oneOf(row.kind, ['lesson', 'test', 'english', 'interview', 'info'] as const, `${field}.kind`);
+    const kind = oneOf(row.kind, ['lesson', 'course', 'test', 'english', 'interview', 'info'] as const, `${field}.kind`);
     const body = words(row.text, `${field}.text`, { max: 3000, optional: true });
     return {
       id: slugId(row.id ?? `s${index + 1}`, `${field}.id`), kind, title: words(row.title, `${field}.title`, { max: 160 }),
@@ -341,10 +345,30 @@ export function cleanSteps(value: unknown, resolve: Resolve = byId): HiringStep[
   return out;
 }
 
+/** Sections of lessons and quizzes. Ids stay with their item: progress is kept under them. */
+export function cleanCourse(body: unknown, resolve: Resolve = byId) {
+  const input = obj(body), sections = list(input.sections, 'sections', { min: 1, max: 30 }).map((entry, index): CourseSection => {
+    const row = obj(entry), field = `sections[${index}]`;
+    return {
+      id: slugId(row.id ?? `s${index + 1}`, `${field}.id`), title: words(row.title, `${field}.title`, { max: 160 }),
+      items: list(row.items, `${field}.items`, { min: 1, max: 40 }).map((one, at): CourseItem => {
+        const item = obj(one), here = `${field}.items[${at}]`, kind = oneOf(item.kind, ['lesson', 'quiz'] as const, `${here}.kind`);
+        return { id: slugId(item.id ?? `${index + 1}-${at + 1}`, `${here}.id`), kind, ref: resolve(REFS[kind], item.ref, `${here}.ref`) };
+      }),
+    };
+  });
+  distinct(sections.map((row) => row.id), 'sections');
+  distinct(sections.flatMap((row) => row.items.map((item) => item.id)), 'sections');
+  return {
+    title: words(input.title, 'title', { max: 160 }), summary: words(input.summary, 'summary', { max: 1500, optional: true }), outcomes: list(input.outcomes ?? [], 'outcomes', { max: 12 }).map((line, at) => words(line, `outcomes[${at}]`, { max: 300 })),
+    sections, certificate: flag(input.certificate, true), valid_months: int(input.valid_months, 'valid_months', { min: 1, max: 120, optional: true }),
+  };
+}
+
 export function cleanPlanItems(value: unknown, duration: number, resolve: Resolve = byId): OnboardingItem[] {
   const out = list(value, 'items', { max: 120 }).map((entry, index): OnboardingItem => {
     const row = obj(entry), field = `items[${index}]`;
-    const kind = oneOf(row.kind, ['lesson', 'document', 'task', 'session', 'checkin', 'quiz'] as const, `${field}.kind`);
+    const kind = oneOf(row.kind, ['lesson', 'course', 'document', 'task', 'session', 'checkin', 'quiz'] as const, `${field}.kind`);
     const body = words(row.text, `${field}.text`, { max: 6000, optional: true });
     if (kind === 'document' && !Object.keys(body).length) throw bad(`${field}.text`, 'Write the text the person agrees to.');
     return {

@@ -7,6 +7,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { api } from '../api.ts';
 import { useSpeak } from '../i18n/index.ts';
 import { LessonPlayer } from '../learn.tsx';
+import { navigate } from '../router.tsx';
 import type { AttemptView, Block, Brand, HiringStep, Learnt, PersonPage, Words } from '../types.ts';
 import { Button, Go, Rich, Trouble, useAct, useLoad, Wait } from '../ui.tsx';
 import { Before, Test } from './Test.tsx';
@@ -17,6 +18,8 @@ export default function Step({ id, step: stepId }: { id: string; step: string })
   const { t, say } = useSpeak(), path = `public/kleon/me/${encodeURIComponent(id)}/steps/${encodeURIComponent(stepId)}`, page = useLoad<StepPage>(path, { auth: false }), act = useAct(), data = page.data;
   const [attempt, setAttempt] = useState<AttemptView | null>(null), [over, setOver] = useState(false), back = `/c/${id}`, title = data ? say(data.step.title) : '';
   useEffect(() => { if (title) document.title = title; }, [title]);
+  // A course has its own page; an old link to the step leads there.
+  useEffect(() => { if (data?.step.kind === 'course') navigate(`${back}/course/${data.step.ref}`, { replace: true }); }, [data]);
   const post = useCallback((body: object) => api<{ attempt: AttemptView }>(path, { method: 'POST', auth: false, body }), [path]), save = useCallback((learnt: Learnt) => post({ action: 'learn', learnt }), [post]);
   const running = attempt ?? (data?.attempt?.status === 'started' ? data.attempt : null), test = data?.step.kind === 'test' || data?.step.kind === 'english';
   if (data?.blocks) return <LessonPlayer title={title} blocks={data.blocks} minutes={data.minutes} before={data.learnt} done={data.done} back={{ to: back }} save={save} finish={(learnt) => post({ action: 'done', learnt })} after={<Go to={back} tone="main" arrow>{t('ui.next')}</Go>}/>;

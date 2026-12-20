@@ -1,9 +1,9 @@
 // The messages Kleon writes for a company, in the applicant's language. A company may
 // rewrite any of them in Settings; these are what it starts with.
-// {name} {company} {vacancy} {link} {when} {place} {until} {start}
+// {name} {company} {vacancy} {link} {when} {place} {until} {start} {course}
 import type { Locale } from './model.ts';
 
-export const MESSAGE_KINDS = ['applied', 'step_reminder', 'interview_invite', 'interview_moved', 'interview_cancelled', 'interview_reminder', 'update', 'rejected', 'offer', 'offer_reminder', 'contract', 'first_day', 'answer'] as const;
+export const MESSAGE_KINDS = ['applied', 'step_reminder', 'interview_invite', 'interview_moved', 'interview_cancelled', 'interview_reminder', 'update', 'rejected', 'offer', 'offer_reminder', 'contract', 'first_day', 'course', 'answer'] as const;
 export type MessageKind = (typeof MESSAGE_KINDS)[number];
 interface Text { subject: string; body: string }
 
@@ -67,6 +67,11 @@ export const TEXTS: Record<MessageKind, Record<Locale, Text>> = {
     en: { subject: 'Your first day at {company}', body: 'Welcome to {company}, {name}! Your first day is {start}. Your plan, day by day: {link}' },
     ru: { subject: 'Ваш первый день в {company}', body: 'Добро пожаловать в {company}, {name}! Ваш первый день — {start}. Ваш план по дням: {link}' },
     uz: { subject: '{company}dagi birinchi kuningiz', body: '{company} jamoasiga xush kelibsiz, {name}! Birinchi ish kuningiz — {start}. Kunma-kun rejangiz: {link}' },
+  },
+  course: {
+    en: { subject: 'A course for you: {course}', body: 'Hello, {name}! {company} has given you a course: {course}. Take it at your own pace and continue where you stopped: {link}' },
+    ru: { subject: 'Курс для вас: {course}', body: 'Здравствуйте, {name}! {company} назначила вам курс «{course}». Проходите в своём темпе и продолжайте с того же места: {link}' },
+    uz: { subject: 'Siz uchun kurs: {course}', body: 'Assalomu alaykum, {name}! {company} sizga “{course}” kursini tayinladi. O‘z sur’atingizda o‘rganing, to‘xtagan joyingizdan davom eting: {link}' },
   },
   answer: {
     en: { subject: 'An answer to your request: {vacancy}', body: 'Hello, {name}! {company} has answered your request. Read the answer on your page: {link}' },

@@ -2,6 +2,7 @@
 import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { int, isCalendarDate, obj, oneOf, text, uuid } from '../util.ts';
 import { type Candidate, changed, colleague, eraseDay, fetchAll, forbidden, formOf, isOpen, isHr, myVacancies, own, requireHr, runs, settingsOf, type Vacancy, VACANCY_COLUMNS, vacancyOf } from './common.ts';
+import { courseGaps } from './courses.ts';
 import { slugFor } from './library.ts';
 import { amount, cleanAbout, cleanForm, cleanSteps, list, type Locale, LOCALES, type TestSkill } from './model.ts';
 
@@ -56,6 +57,7 @@ export async function readiness(ctx: Pick<Ctx, 'db'>, vacancy: Vacancy): Promise
     const lesson = check<{ status: string } | null>(await ctx.db.from('kleon_lessons').select('status').eq('org_id', vacancy.org_id).eq('id', step.ref).maybeSingle());
     if (lesson?.status !== 'approved') problems.push({ code: 'lesson', what: step.title.en ?? step.title.ru ?? step.title.uz });
   }
+  for (const step of refs('course')) problems.push(...await courseGaps(ctx, vacancy.org_id, step.ref));
   for (const step of refs('test')) {
     const test = check<{ status: string; skills: TestSkill[] } | null>(await ctx.db.from('kleon_tests').select('status,skills').eq('org_id', vacancy.org_id).eq('id', step.ref).maybeSingle());
     if (test?.status !== 'active') { problems.push({ code: 'test', what: step.title.en ?? step.title.ru ?? step.title.uz }); continue; }

@@ -5,8 +5,9 @@ import { Question as QuestionView } from '../content.tsx';
 import { useSpeak } from '../i18n/index.ts';
 import { LessonPlayer } from '../learn.tsx';
 import { navigate } from '../router.tsx';
-import type { BankQuestion, Block, Competency, InterviewPlan, Library, OfferLetter, Option, Programme, QuestionType, Test, Words } from '../types.ts';
+import type { BankQuestion, Block, Competency, Course, InterviewPlan, Library, OfferLetter, Option, Programme, QuestionType, Test, Words } from '../types.ts';
 import { Actions, Button, Choose, Confirm, cx, Form, Go, Input, Stage, Tag, useAct, useLoad, Wait, WeekDays, WordsInput } from '../ui.tsx';
+import { CourseForm, CourseLook } from './CourseForm.tsx';
 import { KINDS, type Kind } from './Library.tsx';
 import { LessonForm } from './LessonForm.tsx';
 import { MODES, QUESTION_TYPES } from './lists.ts';
@@ -19,6 +20,7 @@ import { Trial } from './Trial.tsx';
 type Row = { id?: string; status?: string; kind?: string; title?: Words; name?: string; item?: { stem: Words } } & Record<string, unknown>;
 export interface Draft { value: Row; set: (value: Row) => void; library: Library }
 const BLANK: Record<Kind, Row> = {
+  courses: { title: {}, summary: {}, outcomes: [], sections: [{ id: 's1', title: {}, items: [] }], certificate: true, valid_months: null },
   lessons: { title: {}, minutes: 5, blocks: [{ type: 'text', text: {} }] },
   questions: { skill: '', type: 'single_choice', points: 1, item: { stem: {}, options: [{ id: 'a', text: {} }, { id: 'b', text: {} }, { id: 'c', text: {} }] }, answer: { correct: ['a'] } } as Row,
   tests: { title: {}, intro: {}, minutes: 15, skills: [], review_margin: 10 },
@@ -39,7 +41,7 @@ function Open({ kind, before, library }: { kind: Kind; before?: Row; library: Li
   const set = (next: Row) => { setValue(next); setSaved(false); }, checks = kind === 'lessons' || kind === 'questions', back = to(`library?tab=${kind}`), Fields = FORMS[kind];
   const save = async (approve: boolean) => { const { row } = await call<{ row: Row }>(`library/${kind}${before ? `/${before.id}` : ''}`, before ? 'PUT' : 'POST', { ...value, approve }); setSaved(true); if (before) setValue(row); else navigate(to(`library/${kind}/${row.id}`), { replace: true }); };
   return <Page title={(kind === 'questions' ? t(before ? 'w.lib.question' : 'w.lib.new.questions') : say(value.title) || value.name) || t(`w.lib.new.${kind}`)} back={[back, t('w.nav.library')]} tag={checks && before && <Tag tone={value.status === 'approved' ? 'good' : 'warn'}>{t(value.status === 'approved' ? 'w.approved' : 'w.draft')}</Tag>}
-    actions={<>{before && (kind === 'tests' || kind === 'lessons') && <Go to={to(`library/${kind}/${before.id}/results`)}>{t('w.results')}</Go>}{kind === 'lessons' && <Button onClick={() => setLook(true)}>{t('w.lib.look')}</Button>}{kind === 'tests' && before && <Button disabled={!saved} title={saved ? undefined : t('w.trial.save')} onClick={() => setLook(true)}>{t('w.trial')}</Button>}</>}>
+    actions={<>{before && (kind === 'tests' || kind === 'lessons' || kind === 'courses') && <Go to={to(`library/${kind}/${before.id}/results`)}>{t('w.results')}</Go>}{kind === 'lessons' && <Button onClick={() => setLook(true)}>{t('w.lib.look')}</Button>}{kind === 'courses' && <Button onClick={() => setLook(true)}>{t('w.course.look')}</Button>}{kind === 'tests' && before && <Button disabled={!saved} title={saved ? undefined : t('w.trial.save')} onClick={() => setLook(true)}>{t('w.trial')}</Button>}</>}>
     <div className={cx('w-write', kind === 'questions' && 'both')}>
       <Panel><Form act={act} onSubmit={() => save(checks)}><Fields value={value} set={set} library={library}/>
         {checks && <p className="hint">{t('w.lib.approve.hint')}</p>}
@@ -48,6 +50,7 @@ function Open({ kind, before, library }: { kind: Kind; before?: Row; library: Li
     </div>
     {remove && before && <Confirm title={t('w.lib.archive')} text={t('w.lib.archive.text')} yes={t('w.lib.archive')} act={act} close={() => setRemove(false)} run={async () => { await call(`library/${kind}/${before.id}/status`, 'POST', { status: 'archived' }); navigate(back); }}/>}
     {look && kind === 'lessons' && <Stage title={t('w.lib.look')} close={() => setLook(false)}><LessonPlayer title={say(value.title)} blocks={value.blocks as Block[]} minutes={Number(value.minutes)} back={{ run: () => setLook(false) }} after={<Button tone="main" onClick={() => setLook(false)}>{t('ui.close')}</Button>}/></Stage>}
+    {look && kind === 'courses' && <CourseLook course={value as unknown as Course} library={library} close={() => setLook(false)}/>}
     {look && kind === 'tests' && before && <Trial id={before.id!} close={() => setLook(false)}/>}
   </Page>;
 }
@@ -57,7 +60,7 @@ function Try({ value }: { value: BankQuestion }) {
 }
 
 const FORMS: Record<Kind, (draft: Draft) => ReactNode> = {
-  lessons: LessonForm, questions: QuestionForm, tests: TestForm, programmes: ProgrammeForm, interviews: InterviewForm, offers: OfferForm,
+  courses: CourseForm, lessons: LessonForm, questions: QuestionForm, tests: TestForm, programmes: ProgrammeForm, interviews: InterviewForm, offers: OfferForm,
 };
 function QuestionForm({ value, set, library }: Draft) {
   const { t, code } = useSpeak(), row = value as unknown as BankQuestion, { item, answer, type } = row, put = (patch: Partial<BankQuestion>) => set({ ...value, ...patch } as unknown as Row), setItem = (patch: Partial<typeof item>) => put({ item: { ...item, ...patch } }), setAnswer = (patch: Partial<typeof answer>) => put({ answer: { ...answer, ...patch } });

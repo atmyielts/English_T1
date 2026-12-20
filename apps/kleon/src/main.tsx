@@ -19,12 +19,15 @@ const Pick = lazy(() => account().then((module) => ({ default: module.Pick }))),
 const job = () => import('./person/Job.tsx');
 const Jobs = lazy(() => job().then((module) => ({ default: module.Jobs }))), Job = lazy(() => job().then((module) => ({ default: module.Job })));
 const Room = lazy(() => import('./person/Room.tsx')), step = () => import('./person/Step.tsx'), Step = lazy(step), DayLesson = lazy(() => step().then((module) => ({ default: module.DayLesson })));
+const Course = lazy(() => import('./person/Course.tsx')), Certificate = lazy(() => import('./person/Certificate.tsx'));
 const Work = lazy(() => import('./work/Work.tsx'));
 
 const PAGES: readonly (readonly [string, (params: Record<string, string>) => ReactNode])[] = [
   ['/', () => <Landing/>], ['/how', () => <How/>], ['/packs', () => <Packs/>], ['/packs/:id', ({ id }) => ['warehouse', 'bank', 'shop'].includes(id) ? <Pack key={id} id={id}/> : null],
   ['/english', () => <English/>], ['/fairness', () => <Fairness/>], ['/applicants', () => <Applicants/>], ['/questions', () => <Questions/>], ['/w', () => <Pick/>], ['/start', () => <Start/>], ['/join/:token', ({ token }) => <Join token={token}/>],
   ['/jobs/:company', ({ company }) => <Jobs company={company}/>], ['/j/:slug', ({ slug }) => <Job slug={slug}/>],
+  ['/certificate/:code', ({ code }) => <Certificate key={code} code={code}/>],
+  ['/c/:key/course/:course', ({ key, course }) => <Course id={key} course={course} item=""/>], ['/c/:key/course/:course/:item', ({ key, course, item }) => <Course id={key} course={course} item={item}/>],
   ['/c/:key', ({ key }) => <Room id={key} section=""/>], ['/c/:key/my/:section', ({ key, section }) => <Room id={key} section={section}/>], ['/c/:key/days/:item', ({ key, item }) => <DayLesson key={item} id={key} item={item}/>], ['/c/:key/:step', ({ key, step }) => <Step key={step} id={key} step={step}/>],
 ];
 
@@ -60,8 +63,8 @@ function App() {
     if (params) { page = render(params); break; }
   }
   // Moving between the parts of one room keeps it open, with what it has already read.
-  const room = /^\/c\/([^/]+)(?:\/my\/[^/]+)?$/.exec(path);
-  return <Boundary key={inside ? 'work' : room ? `room ${room[1]}` : path}><Suspense fallback={<p className="loading" role="status" style={{ padding: '3rem var(--edge)' }}>{t('ui.loading')}</p>}>{page ?? <Lost/>}</Suspense></Boundary>;
+  const room = /^\/c\/([^/]+)(?:\/my\/[^/]+)?$/.exec(path), course = /^\/c\/[^/]+\/course\/[^/]+/.exec(path);
+  return <Boundary key={inside ? 'work' : room ? `room ${room[1]}` : course ? course[0] : path}><Suspense fallback={<p className="loading" role="status" style={{ padding: '3rem var(--edge)' }}>{t('ui.loading')}</p>}>{page ?? <Lost/>}</Suspense></Boundary>;
 }
 
 createRoot(document.getElementById('root')!).render(<I18nProvider catalogs={catalogs}><SessionProvider><App/></SessionProvider></I18nProvider>);

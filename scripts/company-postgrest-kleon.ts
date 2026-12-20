@@ -199,6 +199,38 @@ export async function kleonScenario(h: V2Harness) {
     await org('POST', `candidates/${K.person}/erase`, {}, { expect: 409, label: 'someone hired' });
   });
 
+  await area('kleon: a course, its quiz and the certificate', async () => {
+    const body = { title: en('Safe on the floor'), outcomes: [en('Walk safely')], certificate: true, valid_months: 12, sections: [{ id: 's1', title: en('Start'), items: [{ id: 'l1', kind: 'lesson', ref: K.lesson }, { id: 'q1', kind: 'quiz', ref: K.test }] }] };
+    const course = need((await org('POST', 'library/courses', body)).body.row?.id, 'course');
+    eq('given to one person', (await org('POST', 'learning', { course_id: course, candidate_ids: [K.person], due_on: shift(5) })).body.given, 1);
+    ok('it is in their room', (await me()).body.courses.some((row: any) => row.id === course && row.due_on === shift(5)));
+    const at = `/courses/${course}`;
+    eq('the lesson comes first', (await me(at)).body.course.next, 'l1');
+    await me(`${at}/items/l1`);
+    await me(`${at}/items/l1`, { action: 'done', learnt: {} }, 409);
+    await me(`${at}/items/l1`, { action: 'learn', learnt: { page: 0, seconds: 30, watched: { b2: 95 }, given: { b3: ['a'] } } });
+    await me(`${at}/items/l1`, { action: 'done', learnt: { seconds: 30, watched: { b2: 95 }, given: { b3: ['a'] } } });
+    await me(`${at}/notes`, { item: 'l1', text: 'Ask about lane 4.' });
+    const quiz = async (answer: string) => {
+      const { questions } = (await me(`${at}/items/q1`)).body;
+      ok('a quiz asks only what is marked at once', questions.length > 0 && questions.every((row: any) => row.type !== 'written') && !JSON.stringify(questions).includes('correct'));
+      return (await me(`${at}/items/q1`, { action: 'quiz', responses: Object.fromEntries(questions.map((row: any) => [row.id, row.type === 'true_false' ? answer === 'a' : answer])) })).body;
+    };
+    eq('a failed try may be repeated', [(await quiz('b')).result.passed, (await quiz('a')).finished], [false, true]);
+    const { course: page } = (await me(at)).body;
+    eq('finished, with the notes kept', [page.done, page.notes.l1], [2, 'Ask about lane 4.']);
+    const paper = (await call('GET', `public/kleon/certificates/${need(page.code, 'certificate number')}`)).body;
+    eq('anyone can check the certificate', [paper.name, paper.title.en, paper.expired], ['Aziz', 'Safe on the floor', false]);
+    await call('GET', 'public/kleon/certificates/ZZZZ-2222-ZZZZ', { expect: 404 });
+    const learning = (await org('GET', 'learning')).body, place = need(learning.places.find((row: any) => row.course_id === course), 'place');
+    eq('the company sees who finished, never the notes', [place.done, place.code, JSON.stringify(learning).includes('lane 4')], [2, page.code, false]);
+    eq('course results', (await org('GET', `results/courses/${course}`)).body.finished, 1);
+    ok('on the person’s page too', (await org('GET', `candidates/${K.person}`)).body.courses.some((row: any) => row.id === course && row.code === page.code));
+    await org('POST', `learning/${place.id}`, { action: 'again', due_on: shift(10) });
+    eq('given again, it starts anew', (await me(at)).body.course.done, 0);
+    await org('POST', `learning/${place.id}`, { action: 'remove' });
+  });
+
   await area('kleon: refusal, objection, withdrawal and erasing', async () => {
     await org('POST', `candidates/${K.second}/stage`, { stage: 'review' });
     await org('POST', `candidates/${K.second}/decision`, { outcome: 'reject', reasons: 'The job needs night shifts, which you told us you cannot work.' });

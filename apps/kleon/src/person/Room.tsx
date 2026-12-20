@@ -4,19 +4,21 @@ import '../site/site.css';
 import '../content.css';
 import './person.css';
 import './room.css';
+import '../course.css';
 import React, { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { STORAGE_KEY, useI18n } from '../../../../packages/service-i18n/src/i18n.tsx';
+import { useLength } from '../course.tsx';
 import { useSpeak, type Key } from '../i18n/index.ts';
 import { Link } from '../router.tsx';
 import { Top } from '../site/Top.tsx';
-import type { PersonPage, Profile } from '../types.ts';
+import type { CourseShort, PersonPage, Profile } from '../types.ts';
 import { Button, Choose, Confirm, Copy, cx, Empty, Form, Go, Input, LOCALES, Prose, Tag, Tick, today, Trouble, useAct, useLoad, Wait } from '../ui.tsx';
 import { Icon, type IconName } from '../work/icons.tsx';
 import { FormFields, NOTHING, outgoing } from './Form.tsx';
 import { Foot, Notice } from './Job.tsx';
-import { Ask, Days, Meeting, Now, OfferCard, post, type Post } from './Me.tsx';
+import { Ask, Days, Meeting, Now, OfferCard, post, type Post, stepLink } from './Me.tsx';
 
-type Section = '' | 'steps' | 'interviews' | 'offer' | 'days' | 'messages' | 'details';
+type Section = '' | 'steps' | 'learning' | 'interviews' | 'offer' | 'days' | 'messages' | 'details';
 interface Part { id: string; page: PersonPage; send: Post; reload: () => Promise<void> }
 const ahead = (row: PersonPage['interviews'][number]) => row.status === 'scheduled' && Date.parse(row.ends_at) > Date.now();
 const unread = (page: PersonPage) => page.messages.filter((row) => !row.read).length;
@@ -31,12 +33,23 @@ function Track({ page }: { page: PersonPage }) {
 
 const Todo = ({ to, title, text, icon }: { to: string; title: string; text?: ReactNode; icon: IconName }) => <li><Link to={to}><Icon name={icon}/><span><strong>{title}</strong>{text && <small>{text}</small>}</span><span className="arrow" aria-hidden="true">→</span></Link></li>;
 
+/** A course in short: what it is, how far they are, and one tap to go on. */
+function CourseCard({ id, course }: { id: string; course: CourseShort }) {
+  const { t, say, day } = useSpeak(), length = useLength(), ready = Boolean(course.finished_at), late = course.due_on && !ready && course.due_on < today(), ranOut = course.expires_on && course.expires_on < today();
+  return <li><Link to={`/c/${id}/course/${course.id}`} className={cx('course-card', ready && 'ready')}><div><p>{[length(course.minutes), course.due_on && !ready && t(late ? 'course.late' : 'course.due', { day: day(course.due_on) })].filter(Boolean).join(' · ')}</p><h3>{say(course.title)}</h3></div>
+    <div>{!ready && <span className="outline-bar" aria-hidden="true"><i style={{ width: `${course.total ? course.done / course.total * 100 : 0}%` }}/></span>}<p>{ready ? course.code && course.expires_on ? t(ranOut ? 'paper.ran_out' : 'paper.until', { day: day(course.expires_on) }) : t('course.done') : t('course.progress', { done: course.done, total: course.total })}</p><span className="course-go"><span>{t(ready ? course.code ? 'paper.title' : 'course.look_again' : course.started ? 'course.go_on' : 'course.start')}</span><span aria-hidden="true">→</span></span></div></Link></li>;
+}
+function Learning({ id, page }: Part) {
+  const { t } = useSpeak(), groups = [['room.learning.now', page.courses.filter((row) => !row.finished_at)], ['room.learning.done', page.courses.filter((row) => row.finished_at)]] as const;
+  return <><h1>{t('room.learning')}</h1><p className="room-lead">{t('room.learning.lead')}</p>{groups.map(([name, rows]) => rows.length > 0 && <section key={name} className="todo"><h2>{t(name)}</h2><ul className="course-cards">{rows.map((course) => <CourseCard key={course.id} id={id} course={course}/>)}</ul></section>)}</>;
+}
+
 function Overview({ id, page, send }: Part) {
   const { t, say, code, day, moment } = useSpeak(), at = `/c/${id}/my`, over = page.stage === 'rejected' || page.stage === 'withdrawn';
   const step = over ? undefined : page.steps.find((row) => row.kind !== 'interview' && (row.recheck || row.state === 'open')), meet = page.interviews.find(ahead), news = unread(page), due = page.plan?.items.filter((item) => item.day && item.due_on <= today() && !item.done_at && !item.signoff).length ?? 0;
   const things = [
     page.offer?.status === 'sent' && <Todo key="offer" icon="offer" to={`${at}/offer`} title={t('room.todo.offer')} text={page.offer.expires_at && t('me.now.offer.text', { when: moment(page.offer.expires_at) })}/>,
-    step && ['applied', 'assessment'].includes(page.stage) && <Todo key="step" icon="steps" to={`/c/${id}/${step.id}`} title={say(step.title)} text={[code('step', step.kind), step.minutes ? t('ui.minutes', { count: step.minutes }) : ''].filter(Boolean).join(' · ')}/>,
+    step && ['applied', 'assessment'].includes(page.stage) && <Todo key="step" icon="steps" to={stepLink(id, step)} title={say(step.title)} text={[code('step', step.kind), step.minutes ? t('ui.minutes', { count: step.minutes }) : ''].filter(Boolean).join(' · ')}/>,
     meet && !meet.confirmed && <Todo key="meet" icon="interviews" to={`${at}/interviews`} title={t('room.todo.meet')} text={moment(meet.starts_at)}/>,
     due > 0 && <Todo key="days" icon="days" to={`${at}/days`} title={t('room.todo.days', { count: due })}/>,
     !over && page.missing.length > 0 && <Todo key="form" icon="person" to={`${at}/details`} title={t('room.todo.form', { count: page.missing.length })} text={t('room.todo.form.text')}/>,
@@ -46,6 +59,7 @@ function Overview({ id, page, send }: Part) {
     <Now page={page} id={id}/>
     <Track page={page}/>
     <section className="todo"><h2>{t('room.todo')}</h2>{things.length ? <ul>{things}</ul> : <p className="hush">{t('room.todo.none')}</p>}</section>
+    {!over && page.courses.some((row) => !row.finished_at) && <section className="todo"><h2>{t('room.learning')}</h2><ul className="course-cards">{page.courses.filter((row) => !row.finished_at).map((course) => <CourseCard key={course.id} id={id} course={course}/>)}</ul></section>}
     {page.decision && <section className="card"><h2>{t('me.reasons')}</h2><Prose text={page.decision.reasons}/><p className="hush">{t('me.reasons.by', { name: page.decision.decided_name ?? page.company?.name ?? '', when: day(page.decision.created_at) })}</p><Ask page={page} send={send}/></section>}
     {meet?.confirmed && <Meeting id={id} meet={meet} send={send}/>}
   </>;
@@ -55,11 +69,11 @@ function Steps({ id, page }: Part) {
   const { t, say, code } = useSpeak(), over = page.stage === 'withdrawn' || page.stage === 'rejected';
   return <><h1>{t('room.steps')}</h1>
     <ol className="room-steps">{page.steps.map((step, index) => {
-      const open = !over && (step.state === 'open' || step.recheck), done = step.state === 'done', again = done && !step.recheck && (step.kind === 'lesson' || step.kind === 'info'), result = page.results.filter((row) => row.step === step.id).at(-1);
+      const open = !over && (step.state === 'open' || step.recheck), done = step.state === 'done', again = done && !step.recheck && (step.kind === 'lesson' || step.kind === 'course' || step.kind === 'info'), result = page.results.filter((row) => row.step === step.id).at(-1);
       return <li key={step.id} className={cx(step.state, open && 'now-open')}><span className={cx('dot', done && 'done')} aria-hidden="true">{done ? '✓' : index + 1}</span>
         <div><h2>{say(step.title)}</h2><p>{[code('step', step.kind), step.minutes ? t('ui.minutes', { count: step.minutes }) : '', step.recheck ? t('me.step.office') : ''].filter(Boolean).join(' · ')}</p></div>
         {result && <strong>{result.level ? t('me.results.level', { level: result.level.toUpperCase() }) : `${Math.round(result.percent)}%`}</strong>}
-        {open && step.kind !== 'interview' ? <Go to={`/c/${id}/${step.id}`} tone="main" arrow>{t(step.page === null ? 'me.step.open' : 'room.go_on')}</Go> : again ? <Go small to={`/c/${id}/${step.id}`}>{t('room.again')}</Go> : done ? <span className="visually-hidden">{t('me.step.done')}</span> : null}</li>;
+        {open && step.kind !== 'interview' ? <Go to={stepLink(id, step)} tone="main" arrow>{t(step.page === null ? 'me.step.open' : 'room.go_on')}</Go> : again ? <Go small to={stepLink(id, step)}>{t('room.again')}</Go> : done ? <span className="visually-hidden">{t('me.step.done')}</span> : null}</li>;
     })}</ol>
     {page.results.length > 0 && <section className="card"><h2>{t('room.level')}</h2>{page.results.map((row, index) => <div key={index} className="result"><h3>{say(page.steps.find((step) => step.id === row.step)?.title)}{row.supervised && <small>{t('me.results.second')}</small>}<strong>{row.level ? t('me.results.level', { level: row.level.toUpperCase() }) : `${Math.round(row.percent)}%`}</strong></h3><ul>{row.skills.map((skill) => <li key={skill.skill}><span>{code('skill', skill.skill)}</span><meter min={0} max={100} value={skill.percent} aria-label={code('skill', skill.skill)}/><span>{Math.round(skill.percent)}%</span></li>)}</ul></div>)}</section>}
   </>;
@@ -101,7 +115,7 @@ function Details({ id, page, send, leave }: Part & { leave: () => void }) {
 }
 
 const NAMES: Record<Exclude<Section, ''> | 'home', readonly [long: Key, short: Key, icon: IconName]> = {
-  home: ['room.home', 'room.home', 'home'], steps: ['room.steps', 'room.steps.short', 'steps'], interviews: ['room.meets', 'room.meets.short', 'interviews'], offer: ['room.offer', 'room.offer.short', 'offer'],
+  home: ['room.home', 'room.home', 'home'], steps: ['room.steps', 'room.steps.short', 'steps'], learning: ['room.learning', 'room.learning', 'learning'], interviews: ['room.meets', 'room.meets.short', 'interviews'], offer: ['room.offer', 'room.offer.short', 'offer'],
   days: ['room.days', 'room.days', 'days'], messages: ['room.messages', 'room.messages', 'messages'], details: ['room.details', 'room.details.short', 'person'],
 };
 
@@ -117,11 +131,12 @@ export default function Room({ id, section }: { id: string; section: string }) {
   const send: Post = async (path, body) => { await post(id, path, body); await page.reload(); };
   const places = useMemo(() => {
     if (!data) return [];
-    const all: (Section | false)[] = ['', Boolean(data.plan) && 'days', data.steps.length > 0 && 'steps', Boolean(data.offer) && 'offer', 'interviews', 'messages', 'details'];
+    const all: (Section | false)[] = ['', Boolean(data.plan) && 'days', data.steps.length > 0 && 'steps', data.courses.length > 0 && 'learning', Boolean(data.offer) && 'offer', 'interviews', 'messages', 'details'];
     return all.filter((one): one is Section => one !== false);
   }, [data]);
   // A phone has room for five. What steps back there is still one tap away on the overview.
-  const tabs = places.length <= 5 ? places : places.filter((one) => !(one === 'steps' && places.includes('days')) && !(one === 'interviews' && places.includes('offer'))).slice(0, 5);
+  const days = places.includes('days'), offer = places.includes('offer'), spare: Section[] = [...days ? ['steps', 'offer', 'interviews'] as const : offer ? ['interviews', 'learning'] as const : data?.interviews.length ? ['learning'] as const : ['interviews'] as const];
+  const tabs = places.filter((one) => { const at = spare.indexOf(one); return at < 0 || places.length - at <= 5; }).slice(0, 5);
 
   if (gone) return <div className="person"><main id="main" className="step step-over"><h1>{t('me.erased')}</h1><p>{t('me.erased.text')}</p></main></div>;
   if (!data) return <div className="person"><Top company={null}/><main id="main" className="step"><Wait of={page}/></main></div>;
@@ -133,7 +148,7 @@ export default function Room({ id, section }: { id: string; section: string }) {
     <div className="room-body">
       <aside className="room-side"><p><strong>{data.person.name}</strong><small>{data.vacancy.title}</small></p><nav aria-label={t('room.menu')}>{places.map((one) => link(one, false))}</nav></aside>
       <main id="main" className={cx('room-main', !here && 'home')}>
-        {here === 'steps' ? <Steps {...part}/> : here === 'messages' ? <Messages {...part}/> : here === 'details' ? <Details {...part} leave={() => { act.clear(); setErase(false); setLeaving(over ? 'erase' : 'leave'); }}/>
+        {here === 'steps' ? <Steps {...part}/> : here === 'learning' ? <Learning {...part}/> : here === 'messages' ? <Messages {...part}/> : here === 'details' ? <Details {...part} leave={() => { act.clear(); setErase(false); setLeaving(over ? 'erase' : 'leave'); }}/>
           : here === 'offer' && data.offer ? <><h1>{t('room.offer')}</h1><OfferCard offer={data.offer} send={send}/></> : here === 'days' && data.plan ? <Days id={id} plan={data.plan} reload={page.reload} send={send}/>
           : here === 'interviews' ? <><h1>{t('room.meets')}</h1>{data.interviews.length ? [...data.interviews].sort((a, b) => Number(ahead(b)) - Number(ahead(a))).map((meet) => <Meeting key={meet.id} id={id} meet={meet} send={send}/>) : <p className="room-lead">{t('room.meets.none')}</p>}</> : <Overview {...part}/>}
       </main>

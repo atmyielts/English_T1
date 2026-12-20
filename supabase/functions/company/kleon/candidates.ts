@@ -2,6 +2,7 @@
 // No score rejects anyone. A decision names the person who made it and says why.
 import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { email, int, obj, oneOf, text, token } from '../util.ts';
+import { coursesOf } from './courses.ts';
 import { type Attempt, ATTEMPT_COLUMNS, attemptsOf, markWritten, ownSteps, progressRows, recheckKey, setProgress, settle } from './assess.ts';
 import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, changed, colleague, eraseDay, fetchAll, forIds, formOf, isHr, me, moveTo, myVacancies, notFound, overdueBy, own, record, refuseErased, requireHr, runs, settingsOf, type Vacancy, vacancyOf } from './common.ts';
 import { type Interview, interviewsOf } from './interviews.ts';
@@ -80,12 +81,12 @@ export const routes: Route[] = [
       const read = (table: string, columns: string, order: string, ascending = true) => where.reduce((query, [column, value]) => query.eq(column, value), ctx.db.from(table).select(columns)).order(order, { ascending });
       const attempts = await Promise.all((await attemptsOf(ctx, candidate)).map((row) => settle(ctx, row)));
       const offers = runs(ctx, vacancy) ? check<{ id: string }[]>(await read('kleon_offers', '*', 'revision', false)) : [];
-      const settings = await settingsOf(ctx.db, ctx.org!.id), { sla } = settings;
+      const settings = await settingsOf(ctx.db, ctx.org!.id), { sla } = settings, progress = await progressRows(ctx, candidate);
       return {
         form: formOf(vacancy, settings),
         candidate: { ...candidate, access_key: undefined }, link: candidateLink(candidate), overdue_hours: overdueBy(candidate, sla, ctx.now()),
         vacancy: { id: vacancy.id, title: vacancy.title, steps: vacancy.steps, currency: vacancy.currency, onboarding_programme_id: vacancy.onboarding_programme_id, about: vacancy.about },
-        progress: await progressRows(ctx, candidate),
+        progress: progress.filter((row) => !row.step_id.includes('/')), courses: await coursesOf(ctx, candidate, vacancy, progress, true),
         attempts: attempts.map(({ rules, questions, responses, ...row }) => ({ ...row, kind: rules.kind, ...(rules.kind === 'bank' && row.status !== 'started' ? { questions, responses } : {}) })),
         interviews: await interviewsOf(ctx, { candidate: candidate.id }),
         decisions: check(await read('kleon_decisions', 'id,outcome,reasons,evidence,decided_name,created_at', 'created_at', false)),

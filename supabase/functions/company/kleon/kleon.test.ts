@@ -447,3 +447,98 @@ Deno.test('kleon: each vacancy asks its own form, and contract details wait for 
   await aziz.me('/withdraw', { erase: true });
   assertEquals(world.db.rows('kleon_candidates')[0].profile, null);
 });
+
+// deno-lint-ignore no-explicit-any
+type Any = any;
+/** The test pack with its lesson and test inside a course that is the first hiring step. */
+const withCourse = (valid: number | null = 12) => ({
+  ...PACK, source: 'Course pack',
+  courses: [{ key: 'start', title: en('Safe start'), summary: en('What everyone knows before the first shift.'), outcomes: [en('Walk safely beside forklifts')], valid_months: valid, sections: [{ id: 'one', title: en('Safety'), items: [{ kind: 'lesson', ref: 'safety' }] }, { id: 'two', title: en('Check yourself'), items: [{ kind: 'quiz', ref: 'basic' }] }] }],
+  programmes: [{ kind: 'hiring', name: 'With a course', duration_days: 10, items: [{ id: 'learn', kind: 'course', title: en('Safe start'), ref: 'start' }, { id: 'test', kind: 'test', title: en('Test'), ref: 'basic' }] }, { kind: 'onboarding', name: 'First week', duration_days: 5, work_days: [1, 2, 3, 4, 5, 6], items: [{ id: 'course', kind: 'course', title: en('Safe start'), ref: 'start', day: 1 }] }],
+});
+Deno.test('kleon: a course is one way through lessons and quizzes, ends in a certificate, and can be given again', async () => {
+  const world = setup(), { db, org, call, later } = world, { vacancy } = await org('POST', 'library/import', { body: withCourse() });
+  assertEquals(new Set((await org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' }, expect: 409 })).error.problems?.map((row: Any) => row.code) ?? ['lesson', 'questions']), new Set(['lesson', 'questions']));
+  await org('POST', 'library/approve', { body: { source: 'Course pack' } });
+  await org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' } });
+  const slug = db.rows('kleon_vacancies').find((row) => row.id === vacancy)!.slug as string, aziz = await apply(world, slug), other = await apply(world, slug, { phone: '90 765 43 21' }), home = await aziz.me(), course = home.steps[0].course as string, at = `/courses/${course}`;
+  assertEquals([home.steps[0].state, home.steps[0].minutes, home.steps[0].page, home.courses.length, home.courses[0].done, home.courses[0].total], ['open', 15, null, 1, 0, 2]);
+  await aziz.me('/steps/learn', { action: 'done' }, 409); // Only the course itself finishes it.
+  let { course: page } = await aziz.me(at);
+  assertEquals([page.next, page.total, page.sections[1].items[0].questions, page.started], ['1-1', 2, 3, false]);
+  await aziz.me('/courses/00000000-0000-4000-8000-000000000000', undefined, 404);
+
+  // The lesson keeps its own rules; notes are the person's alone.
+  await aziz.me(`${at}/items/1-1`);
+  await aziz.me(`${at}/items/1-1`, { action: 'done', learnt: {} }, 409);
+  await aziz.me(`${at}/items/1-1`, { action: 'quiz', responses: {} }, 409);
+  assertEquals((await aziz.me(`${at}/items/1-1`, { action: 'done', learnt: LEARNT })).finished, false);
+  await aziz.me(`${at}/notes`, { item: '1-1', text: 'Inside the lines, always' });
+  ({ course: page } = await aziz.me(at));
+  assertEquals([page.done, page.next, page.notes['1-1']], [1, '2-1', 'Inside the lines, always']);
+  assertEquals((await other.me(at)).course.notes, {});
+
+  // A quiz never shows its answers, waits with the same questions, and may be tried again.
+  const quiz = await aziz.me(`${at}/items/2-1`), answers = (right: boolean, questions: Any[]) => Object.fromEntries(questions.map((one) => [one.id, one.type === 'numeric' ? right ? 24 : 1 : right ? 'a' : 'b']));
+  assertEquals([quiz.questions.length, 'answer' in quiz.questions[0], quiz.pass], [3, false, 50]);
+  assertEquals((await aziz.me(`${at}/items/2-1`)).questions, quiz.questions);
+  const missed = await aziz.me(`${at}/items/2-1`, { action: 'quiz', responses: answers(false, quiz.questions) });
+  assertEquals([missed.result.passed, missed.finished, missed.result.review.every((row: Any) => !row.right)], [false, false, true]);
+  await aziz.me(`${at}/items/2-1`, { action: 'quiz', responses: {} }, 409); // Those questions are used up.
+  const second = await aziz.me(`${at}/items/2-1`), passed = await aziz.me(`${at}/items/2-1`, { action: 'quiz', responses: answers(true, second.questions) });
+  assertEquals([passed.result.passed, passed.result.percent, passed.finished], [true, 100, true]);
+
+  // The whole course: the hiring step is ticked, the next one opens, and the certificate is real.
+  const after = await aziz.me(), { course: finished } = await aziz.me(at), code = finished.code as string;
+  assertEquals([after.steps[0].state, after.steps[1].state, after.stage, finished.done, finished.next], ['done', 'open', 'assessment', 2, null]);
+  assert(/^[2-9A-Z]{4}-[2-9A-Z]{4}-[2-9A-Z]{4}$/.test(code));
+  const paper = await call('GET', `public/kleon/certificates/${code.toLowerCase()}`);
+  assertEquals([paper.name, paper.title.en, paper.company.name, paper.issued_on, paper.expires_on, paper.expired], ['Aziz', 'Safe start', 'Trans Asia', '2027-01-11', '2028-01-11', false]);
+  await call('GET', 'public/kleon/certificates/AAAA-AAAA-AAAA', { expect: 404 });
+
+  // What the company sees: results and written answers, never the notes.
+  const id = db.rows('kleon_candidates').find((row) => row.access_key === aziz.key)!.id as string, file = await org('GET', `candidates/${id}`), results = await org('GET', `results/courses/${course}`), lesson = db.rows('kleon_lessons')[0].id;
+  assertEquals([file.courses[0].items[1].tries, file.courses[0].items[0].report.first, file.progress.length], [2, 0, 1]);
+  assertEquals([results.started, results.finished, results.items.map((row: Any) => [row.done, row.first])], [1, 1, [[1, 0], [1, 0]]]);
+  assertEquals((await org('GET', `results/lessons/${lesson}`)).finished, 1);
+  assert(!JSON.stringify([file, results, await org('GET', 'learning')]).includes('Inside the lines, always'));
+  await org('GET', 'learning', { user: WORKER }).then((seen) => assertEquals(seen.places, []));
+
+  // Applicants learn through their steps; people who work here may be given a course, and again.
+  await org('POST', 'learning', { body: { course_id: course, candidate_ids: [id] }, expect: 409 });
+  const row = db.rows('kleon_candidates').find((one) => one.id === id)!; row.stage = 'hired';
+  assertEquals((await org('POST', 'learning', { body: { course_id: course, candidate_ids: [id] } })).given, 0); // Already finished.
+  later(24 * 366);
+  const [place] = (await org('GET', 'learning')).places.filter((one: Any) => one.candidate_id === id);
+  assertEquals([place.expired, place.done, (await call('GET', `public/kleon/certificates/${code}`)).expired], [true, 2, true]);
+  await org('POST', `learning/${place.id}`, { body: { action: 'again', due_on: '2027-01-12' }, expect: 400 });
+  await org('POST', `learning/${place.id}`, { body: { action: 'again', due_on: '2028-01-20' } });
+  ({ course: page } = await aziz.me(at));
+  assertEquals([page.done, page.next, page.due_on, page.code, page.notes['1-1']], [0, '1-1', '2028-01-20', code, 'Inside the lines, always']);
+  assert((await aziz.me()).messages.some((message: Any) => message.subject === 'Siz uchun kurs: Safe start'));
+
+  // A refused person's course goes with the rest of their data.
+  const two = db.rows('kleon_candidates').find((one) => one.access_key === other.key)!;
+  await other.me(`${at}/items/1-1`);
+  assertEquals(db.rows('kleon_places').length, 2);
+  await other.me('/withdraw', { erase: true });
+  assertEquals(db.rows('kleon_places').some((one) => one.candidate_id === two.id), false);
+});
+Deno.test('kleon: a course already finished counts when it comes up in the first days', async () => {
+  const world = setup(), { db, org } = world, { vacancy } = await org('POST', 'library/import', { body: withCourse(null) });
+  await org('POST', 'library/approve', { body: { source: 'Course pack' } });
+  await org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' } });
+  const aziz = await apply(world, db.rows('kleon_vacancies')[0].slug as string), id = db.rows('kleon_candidates')[0].id as string, course = (await aziz.me()).steps[0].course as string;
+  db.rows('kleon_candidates')[0].stage = 'hired';
+  const { plan } = await org('POST', `candidates/${id}/plan`, { body: { starts_on: '2027-01-11' } }), item = (await org('GET', `plans/${plan.id}`)).items[0];
+  assertEquals(item.details.course, course);
+  await aziz.me(`/plan/${item.id}`, {}, 409); // Not by saying so.
+  await org('PATCH', `plans/${plan.id}/items/${item.id}`, { body: { done: true }, expect: 409 });
+  for (const one of ['1-1', '2-1']) await aziz.me(`/courses/${course}/items/${one}`);
+  await aziz.me(`/courses/${course}/items/1-1`, { action: 'done', learnt: LEARNT });
+  const quiz = await aziz.me(`/courses/${course}/items/2-1`);
+  await aziz.me(`/courses/${course}/items/2-1`, { action: 'quiz', responses: Object.fromEntries(quiz.questions.map((one: Any) => [one.id, one.type === 'numeric' ? 24 : 'a'])) });
+  const home = await aziz.me();
+  assert(home.plan.items[0].done_at);
+  assertEquals([home.courses[0].expires_on, Boolean(home.courses[0].code)], [null, true]);
+});

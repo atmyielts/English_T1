@@ -7,6 +7,7 @@ type Row = Record<string, unknown>;
 export function installKleon(db: FakeDb): void {
   db.uniques.kleon_candidates = [{ columns: ['vacancy_id', 'phone'] }];
   db.uniques.kleon_attempts = [{ columns: ['candidate_id', 'step_id', 'supervised'] }];
+  db.uniques.kleon_places = [{ columns: ['candidate_id', 'course_id'] }, { columns: ['code'], where: (row) => Boolean(row.code) }];
   db.uniques.kleon_messages = [{ columns: ['candidate_id', 'dedupe_key'] }];
   db.uniques.kleon_plans = [{ columns: ['candidate_id'] }];
   db.uniques.kleon_offers = [{ columns: ['candidate_id'], where: (row) => ['draft', 'approval', 'approved', 'sent', 'accepted'].includes(String(row.status)) && row.contract_status !== 'cancelled' }];
@@ -62,6 +63,7 @@ export function installKleon(db: FakeDb): void {
     db.tables.kleon_messages = db.rows('kleon_messages').filter((entry) => entry.candidate_id !== p_candidate);
     for (const attempt of db.rows('kleon_attempts')) if (attempt.candidate_id === p_candidate) attempt.responses = {};
     for (const row of db.rows('kleon_progress')) if (row.candidate_id === p_candidate) row.data = {};
+    db.tables.kleon_places = db.rows('kleon_places').filter((row) => row.candidate_id !== p_candidate);
     for (const event of db.rows('kleon_events')) if (event.candidate_id === p_candidate && event.kind === 'note') event.data = {};
     return true;
   };

@@ -4,10 +4,10 @@
 import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { int, obj, oneOf, text } from '../util.ts';
 import { fetchAll, notFound, own, rateLimit, settingsOf } from './common.ts';
-import { bad, cleanAbout, cleanBlocks, cleanCompetencies, cleanProgramme, cleanQuestion, cleanSkills, list, LOCALES, type Resolve, words } from './model.ts';
+import { bad, cleanAbout, cleanBlocks, cleanCompetencies, cleanCourse, cleanProgramme, cleanQuestion, cleanSkills, type CourseSection, list, LOCALES, type Resolve, words } from './model.ts';
 
 const EDITORS = ['owner', 'admin', 'manager'] as const;
-export const KINDS = ['lessons', 'questions', 'tests', 'programmes', 'interviews', 'offers'] as const;
+export const KINDS = ['lessons', 'questions', 'tests', 'courses', 'programmes', 'interviews', 'offers'] as const;
 type Kind = (typeof KINDS)[number];
 type Row = Record<string, unknown> & { id: string; status: string; version?: number };
 
@@ -15,6 +15,7 @@ const TABLES: Record<Kind, { table: string; columns: string; approve: boolean }>
   lessons: { table: 'kleon_lessons', columns: 'id,title,minutes,blocks,status,version,source,approved_by,approved_at,updated_at', approve: true },
   questions: { table: 'kleon_questions', columns: 'id,skill,type,item,answer,points,status,source,approved_by,approved_at,asked,earned,updated_at', approve: true },
   tests: { table: 'kleon_tests', columns: 'id,title,minutes,intro,skills,review_margin,status,updated_at', approve: false },
+  courses: { table: 'kleon_courses', columns: 'id,title,summary,outcomes,sections,certificate,valid_months,status,updated_at', approve: false },
   programmes: { table: 'kleon_programmes', columns: 'id,kind,name,description,duration_days,work_days,day_start,day_end,items,status,version,source,updated_at', approve: false },
   interviews: { table: 'kleon_interview_templates', columns: 'id,name,minutes,mode,competencies,guide,status,updated_at', approve: false },
   offers: { table: 'kleon_offer_templates', columns: 'id,name,body,terms,valid_days,status,updated_at', approve: false },
@@ -38,6 +39,7 @@ function clean(kind: Kind, body: unknown, resolve?: Resolve): Record<string, unk
     case 'lessons': return { title: words(input.title, 'title', { max: 160 }), minutes: int(input.minutes ?? 5, 'minutes', { min: 1, max: 240 }), blocks: cleanBlocks(input.blocks) };
     case 'questions': return { ...cleanQuestion(input) };
     case 'tests': return { title: words(input.title, 'title', { max: 160 }), minutes: int(input.minutes ?? 15, 'minutes', { min: 1, max: 240 }), intro: words(input.intro, 'intro', { max: 4000, optional: true }), skills: cleanSkills(input.skills), review_margin: int(input.review_margin ?? 10, 'review_margin', { max: 40 }) };
+    case 'courses': return cleanCourse(input, resolve);
     case 'programmes': return cleanProgramme(input, resolve);
     case 'interviews': return {
       name: text(input.name, 'name', { min: 2, max: 120 }), minutes: int(input.minutes ?? 45, 'minutes', { min: 10, max: 480 }), mode: oneOf(input.mode, ['onsite', 'video', 'phone'] as const, 'mode', 'onsite'),
@@ -49,13 +51,13 @@ function clean(kind: Kind, body: unknown, resolve?: Resolve): Record<string, unk
 
 /** Everything a step, test or plan points at must exist here. */
 async function checkRefs(ctx: Ctx, kind: Kind, row: Record<string, unknown>) {
-  if (kind !== 'programmes') return;
-  const items = row.items as { kind: string; ref: string | null }[];
-  for (const [table, kinds] of [['kleon_lessons', ['lesson']], ['kleon_tests', ['test', 'quiz']], ['kleon_interview_templates', ['interview']]] as const) {
+  if (kind !== 'programmes' && kind !== 'courses') return;
+  const items = (kind === 'courses' ? (row.sections as CourseSection[]).flatMap((section) => section.items) : row.items) as { kind: string; ref: string | null }[];
+  for (const [table, kinds] of [['kleon_lessons', ['lesson']], ['kleon_tests', ['test', 'quiz']], ['kleon_interview_templates', ['interview']], ['kleon_courses', ['course']]] as const) {
     const ids = [...new Set(items.filter((item) => (kinds as readonly string[]).includes(item.kind)).map((item) => item.ref!))];
     if (!ids.length) continue;
     const found = check<{ id: string }[]>(await ctx.db.from(table).select('id').eq('org_id', ctx.org!.id).in('id', ids));
-    if (found.length !== ids.length) throw bad('items', 'A step points at something that is not in your library.');
+    if (found.length !== ids.length) throw bad(kind === 'courses' ? 'sections' : 'items', 'A step points at something that is not in your library.');
   }
 }
 
@@ -99,7 +101,7 @@ export const routes: Route[] = [
       };
       prepare('lessons', 60, { ...UNAPPROVED, source, version: 1 }); prepare('questions', 400, { ...UNAPPROVED, source });
       const active = { status: 'active' };
-      prepare('tests', 30, active); prepare('interviews', 30, active); prepare('offers', 10, active); prepare('programmes', 20, { ...active, source, version: 1 });
+      prepare('tests', 30, active); prepare('interviews', 30, active); prepare('courses', 20, active); prepare('offers', 10, active); prepare('programmes', 20, { ...active, source, version: 1 });
       for (const kind of KINDS) for (let from = 0; from < rows[kind].length; from += 100) check(await ctx.db.from(TABLES[kind].table).insert(rows[kind].slice(from, from + 100)));
       // The pack's job, as a draft the company changes before anyone sees it.
       let vacancy: string | null = null;

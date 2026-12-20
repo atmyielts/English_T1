@@ -1,10 +1,10 @@
 // What the `company` function's Kleon routes answer. Content shapes come from the server's
 // own model, so both sides always agree on them.
-import type { About, ApplicationForm, Check, Competency, FieldId, FormPhase, FormQuestion, HiringStep, Locale, OnboardingItem, Option, Profile, QuestionItem, QuestionType, Stage, Stop, TestSkill, Words } from '../../../supabase/functions/company/kleon/model.ts';
+import type { About, ApplicationForm, Check, Competency, CourseSection, FieldId, FormPhase, FormQuestion, HiringStep, Locale, OnboardingItem, Option, Profile, QuestionItem, QuestionType, Stage, Stop, TestSkill, Words } from '../../../supabase/functions/company/kleon/model.ts';
 import type { Frozen, TestResult } from '../../../supabase/functions/company/kleon/score.ts';
 import type { Block } from '../../../supabase/functions/company/kleon/model.ts';
 import type { Learnt, LearntReport } from '../../../supabase/functions/company/kleon/learn.ts';
-export type { ApplicationForm, Check, FieldId, FormPhase, FormQuestion, Learnt, LearntReport, Profile, Stop };
+export type { ApplicationForm, Check, CourseSection, FieldId, FormPhase, FormQuestion, Learnt, LearntReport, Profile, Stop };
 export type { About, Block, Competency, Frozen, HiringStep, Locale, OnboardingItem, Option, QuestionItem, QuestionType, Stage, TestResult, TestSkill, Words };
 
 export type Channel = 'telegram' | 'sms' | 'email';
@@ -19,7 +19,7 @@ export interface AttemptView {
   questions?: PageQuestion[]; responses?: Record<string, unknown>; part?: { skill: string | null; at: number; of: number; page: number } | null; last?: boolean;
 }
 export interface PlanItem {
-  id: string; plan_id: string; position: number; kind: OnboardingItem['kind']; title: Words; details: { text?: Words; url?: string; blocks?: Block[]; questions?: PageQuestion[] };
+  id: string; plan_id: string; position: number; kind: OnboardingItem['kind']; title: Words; details: { text?: Words; url?: string; course?: string; blocks?: Block[]; questions?: PageQuestion[] };
   day: number; due_on: string; start_time: string | null; minutes: number | null; required: boolean; signoff: boolean; done_at: string | null; signed_name: string | null; evidence: { percent?: number; tries?: number; learnt?: Learnt; report?: LearntReport };
 }
 export interface Observation { id: string; observer_name: string | null; checks: { text: string; type: 'yes_no' | 'scale'; value: boolean | number }[]; went_well: string | null; next_step: string | null; reply: string | null; replied_at: string | null; created_at: string }
@@ -35,10 +35,19 @@ export interface Offer {
 export interface Approval { id: string; round: number; position: number; approver_id: string; status: 'waiting' | 'approved' | 'rejected' | 'skipped'; note: string | null; decided_at: string | null }
 export interface HistoryEvent { id: number | string; kind: string; actor_name?: string | null; data: Record<string, unknown>; shown?: boolean; created_at: string }
 
+export interface CourseEntry { id: string; kind: 'lesson' | 'quiz'; title: Words; minutes: number; questions: number | null; done: boolean; started: boolean; percent: number | null }
+export interface CourseView {
+  id: string; title: Words; summary: Words; outcomes: Words[]; certificate: boolean; valid_months: number | null; minutes: number; total: number; done: number; sections: { id: string; title: Words; items: CourseEntry[] }[];
+  next: string | null; started: boolean; due_on: string | null; finished_at: string | null; code: string | null; expires_on: string | null; notes: Record<string, string>;
+}
+export interface CourseShort { id: string; title: Words; summary: Words; minutes: number; total: number; done: number; started: boolean; due_on: string | null; finished_at: string | null; code: string | null; expires_on: string | null }
+export interface QuizMark { passed: boolean; percent: number; review: { id: string; right: boolean; explain: Words | null }[] }
+export interface Paper { code: string; company: Brand; name: string; title: Words; minutes: number; issued_on: string; expires_on: string | null; expired: boolean }
+
 export interface PersonPage {
   company: Brand | null; vacancy: Front; person: { name: string; phone: string; email: string | null; locale: Locale; channel: Channel }; consented: boolean; notice: Notice;
   stage: Stage; stage_at: string; applied_at: string;
-  steps: { id: string; kind: HiringStep['kind']; title: Words; minutes: number | null; state: 'done' | 'open' | 'later'; recheck: boolean; page: number | null }[];
+  steps: { id: string; kind: HiringStep['kind']; title: Words; minutes: number | null; state: 'done' | 'open' | 'later'; recheck: boolean; page: number | null; course?: string | null }[]; courses: CourseShort[];
   form: ApplicationForm; profile: Profile; missing: string[]; messages: { id: string; kind: string; subject: string | null; body: string; at: string; read: boolean }[];
   results: { step: string; supervised: boolean; percent: number; level: string | null; skills: { skill: string; percent: number }[] }[];
   interviews: { id: string; title: string; mode: 'onsite' | 'video' | 'phone'; place: string | null; starts_at: string; ends_at: string; status: string; confirmed: boolean; asked: { note: string } | null; can_move: boolean }[];
@@ -75,7 +84,7 @@ export interface Attempt {
 }
 export interface PersonFile {
   form: ApplicationForm; candidate: PersonRow; link: string; overdue_hours: number; vacancy: { id: string; title: string; steps: HiringStep[]; currency: string; onboarding_programme_id: string | null; about: About };
-  progress: { step_id: string; status: 'started' | 'done'; started_at: string; finished_at: string | null; data: { learnt?: Learnt; report?: LearntReport } }[]; attempts: Attempt[]; interviews: Interview[];
+  progress: { step_id: string; status: 'started' | 'done'; started_at: string; finished_at: string | null; data: { learnt?: Learnt; report?: LearntReport } }[]; courses: (CourseShort & { items: { id: string; kind: 'lesson' | 'quiz'; title: Words; done: boolean; tries: number | null; percent: number | null; report: LearntReport | null }[] })[]; attempts: Attempt[]; interviews: Interview[];
   decisions: { id: string; outcome: 'offer' | 'reject' | 'hold'; reasons: string; decided_name: string | null; created_at: string }[]; offers: Offer[]; messages: Message[]; events: HistoryEvent[]; requests: Request[];
   plan: { id: string; status: string; starts_on: string } | null; may: { offer: boolean; erase: boolean };
 }
@@ -83,6 +92,7 @@ export interface PersonFile {
 export interface Lesson { id: string; title: Words; minutes: number; blocks?: Block[]; status: 'draft' | 'approved'; source: string | null }
 export interface BankQuestion extends Frozen { status: 'draft' | 'approved'; source: string | null; asked: number; earned: number }
 export interface Test { id: string; title: Words; minutes: number; intro: Words; skills: TestSkill[]; review_margin: number }
+export interface Course { id: string; title: Words; summary: Words; outcomes: Words[]; sections: CourseSection[]; certificate: boolean; valid_months: number | null }
 export interface Programme { id: string; kind: 'hiring' | 'onboarding'; name: string; description: string | null; duration_days: number; work_days: number[]; day_start: string; day_end: string; items: (HiringStep | OnboardingItem)[]; source: string | null }
 export interface InterviewPlan { id: string; name: string; minutes: number; mode: 'onsite' | 'video' | 'phone'; competencies: Competency[]; guide: string | null }
 export interface OfferLetter { id: string; name: string; body: string; terms: Terms; valid_days: number }
@@ -97,7 +107,13 @@ export interface LessonResults {
   title: Words; vacancies: { id: string; title: string }[]; minutes: number; started: number; finished: number; time: number | null; first: number | null; hard: { stem: Words; people: number; tries: number }[]; wrote: (Who & { stem: Words; text: string })[];
   people: (Who & { status: 'started' | 'done'; page: number; seconds: number | null; first: { right: number; of: number } | null; at: string })[];
 }
-export interface Library { lessons: Lesson[]; questions: BankQuestion[]; tests: Test[]; programmes: Programme[]; interviews: InterviewPlan[]; offers: OfferLetter[] }
+export interface CourseResults {
+  title: Words; minutes: number; started: number; finished: number; certificates: number; vacancies: { id: string; title: string }[]; items: { id: string; ref: string; kind: 'lesson' | 'quiz'; section: Words; title: Words; done: number; first: number | null }[];
+  people: { id: string; name: string | null; stage: Stage; vacancy: string; done: number; total: number; minutes: number; finished_at: string | null; expires_on: string | null }[];
+}
+export interface PlaceRow { id: string; course_id: string; candidate_id: string; name: string | null; vacancy: string; stage: Stage; assigned: boolean; done: number; total: number; due_on: string | null; late: boolean; started_at: string | null; finished_at: string | null; code: string | null; expires_on: string | null; expired: boolean }
+export interface LearningPage { courses: { id: string; title: Words; items: number; minutes: number; certificate: boolean; valid_months: number | null }[]; people: { id: string; name: string | null; vacancy: string }[]; places: PlaceRow[] }
+export interface Library { courses: Course[]; lessons: Lesson[]; questions: BankQuestion[]; tests: Test[]; programmes: Programme[]; interviews: InterviewPlan[]; offers: OfferLetter[] }
 
 export interface WaitingApproval { id: string; subject: 'vacancy' | 'offer'; asked_by: string | null; created_at: string; vacancy?: Pick<Vacancy, 'id' | 'title' | 'about' | 'headcount' | 'target_date' | 'budget' | 'currency'>; offer?: Offer; candidate?: { id: string; name: string | null } }
 export interface Home {

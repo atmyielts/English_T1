@@ -9,7 +9,7 @@ import { useSpeak } from './i18n/index.ts';
 import { clockOf, FileView, Film, pictureOf } from './media.tsx';
 import { Link } from './router.tsx';
 import type { Block, Check as CheckOf, Stop, Words } from './types.ts';
-import { Button, cx, Rich, Tag, Tick, toTop } from './ui.tsx';
+import { Button, cx, Dialog, Rich, Tag, Tick, toTop } from './ui.tsx';
 
 export const FRESH: Learnt = { page: 0, seconds: 0, given: {}, watched: {}, said: [], wrote: {} };
 interface Page { title: Words | null; parts: { block: Block; id: string }[] }
@@ -40,7 +40,7 @@ export function Check({ check, id, learnt, change, solved, small }: { check: Che
   </div>;
 }
 
-function FilmPart({ block, id, learnt, change }: { block: Extract<Block, { type: 'video' }>; id: string; learnt: Learnt; change: Change }) {
+function FilmPart({ block, id, learnt, change, beside }: { block: Extract<Block, { type: 'video' }>; id: string; learnt: Learnt; change: Change; beside?: boolean }) {
   const { t, say } = useSpeak(), stops = block.stops ?? [], [tells, setTells] = useState<boolean | null>(null), [asking, setAsking] = useState<Stop | null>(null), box = useRef<HTMLDivElement>(null), before = useRef(learnt.watched[id] ?? 0);
   const latest = useRef(learnt); latest.current = learnt;
   const solved = (stop: Stop, from = learnt) => from.given[stopKey(id, stop.id)]?.at(-1) === stop.correct, percent = learnt.watched[id] ?? 0, title = say(block.text), words = say(block.script);
@@ -61,7 +61,7 @@ function FilmPart({ block, id, learnt, change }: { block: Extract<Block, { type:
     {stops.length > 0 && tells !== false && !asking && <ul className="lesson-stops" aria-label={t('lesson.inside')}>{stops.map((stop) => <li key={stop.id}><button type="button" className={cx(solved(stop) && 'done')} onClick={() => setAsking(stop)}>{solved(stop) ? '✓ ' : ''}{t('lesson.at', { time: clockOf(stop.at) })}</button></li>)}</ul>}
     {block.must && tells === false && !enough && <Tick checked={false} set={() => change((was) => ({ ...was, said: [...was.said, id] }))}>{t('lesson.said')}</Tick>}
     {block.must && learnt.said.includes(id) && percent < ENOUGH && <p className="hush">✓ {t('lesson.said')}</p>}
-    {words && <details className="fold"><summary>{t('lesson.script')}</summary><div><Rich text={words}/></div></details>}
+    {words && !beside && <details className="fold"><summary>{t('lesson.script')}</summary><div><Rich text={words}/></div></details>}
   </div>;
 }
 
@@ -70,7 +70,8 @@ function Cards({ items }: { items: { front: Words; back: Words }[] }) {
   return <ul className="lesson-cards">{items.map((card, index) => { const on = open.has(index); return <li key={index}><button type="button" aria-expanded={on} className={cx(on && 'on')} onClick={() => setOpen((before) => { const next = new Set(before); if (on) next.delete(index); else next.add(index); return next; })}><strong>{say(card.front)}</strong>{on ? <span>{say(card.back)}</span> : <small>{t('lesson.reveal')}</small>}</button></li>; })}</ul>;
 }
 
-function Part({ block, id, learnt, change }: { block: Block; id: string; learnt: Learnt; change: Change }) {
+/** `beside`: the course keeps what films say in its own tab, so it is not shown twice. */
+function Part({ block, id, learnt, change, beside }: { block: Block; id: string; learnt: Learnt; change: Change; beside?: boolean }) {
   const { t, say } = useSpeak();
   switch (block.type) {
     case 'text': return <Rich text={say(block.text)}/>;
@@ -79,13 +80,30 @@ function Part({ block, id, learnt, change }: { block: Block; id: string; learnt:
     case 'picture': return <figure><img src={pictureOf(block.url)} alt={say(block.text)} loading="lazy" referrerPolicy="no-referrer"/>{say(block.text) && <figcaption>{say(block.text)}</figcaption>}</figure>;
     case 'audio': return <div className="lesson-film">{say(block.text) && <h3>{say(block.text)}</h3>}<Film url={block.url} title={say(block.text)}/></div>;
     case 'file': return <FileView url={block.url} title={say(block.text) || t('media.file')}/>;
-    case 'video': return <FilmPart block={block} id={id} learnt={learnt} change={change}/>;
+    case 'video': return <FilmPart block={block} id={id} learnt={learnt} change={change} beside={beside}/>;
     case 'cards': return <Cards items={block.items}/>;
     case 'compare': return <div className="lesson-compare">{([['good', block.good, '✓'], ['bad', block.bad, '✗']] as const).map(([side, rows, mark]) => <section key={side} className={side}><h3>{t(side === 'good' ? 'lesson.do' : 'lesson.dont')}</h3><ul>{rows.map((row, index) => <li key={index}><b aria-hidden="true">{mark}</b><span>{say(row)}</span></li>)}</ul></section>)}</div>;
     case 'check': return <Check check={block} id={id} learnt={learnt} change={change}/>;
     case 'ask': return <div id={`part-${id}`} className="lesson-check"><label><span className="lesson-kicker">{t('lesson.write')}{!block.required && ` · ${t('ui.optional')}`}</span><span className="lesson-ask">{say(block.stem)}</span><textarea rows={5} maxLength={3000} value={learnt.wrote[id] ?? ''} onChange={(event) => { const text = event.target.value; change((before) => ({ ...before, wrote: { ...before.wrote, [id]: text } })); }}/></label><p className="hint">{t('lesson.write.text')}</p></div>;
     default: return null;
   }
+}
+
+/** The course around a lesson: its name, how far they are in it, and its outline for the side. */
+export interface Frame { title: string; value: number; of: number; side: (pages?: ReactNode) => ReactNode }
+const EXIT = <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M12 4 6 10l6 6" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"/></svg>;
+/** The still frame around a lesson or a quiz: a bar, what stands beside it, and the way on. */
+export function Shell({ title, back, frame, side, status, bar, foot, children }: { title: string; back: { to?: string; run?: () => void }; frame?: Frame; side?: ReactNode; status?: ReactNode; bar?: ReactNode; foot?: ReactNode; children: ReactNode }) {
+  const { t } = useSpeak(), [open, setOpen] = useState(false), exit = <>{EXIT}<span className="visually-hidden">{t('ui.back')}</span></>;
+  return <div className={cx('player', Boolean(frame || side) && 'has-pages', frame && 'in-course')}>
+    <header className="player-bar">{back.to ? <Link to={back.to} className="player-exit">{exit}</Link> : <button type="button" className="player-exit" onClick={back.run}>{exit}</button>}
+      <strong>{frame && <small>{frame.title}</small>}{title}</strong>{status}
+      {frame ? <><button type="button" className="player-list" aria-haspopup="dialog" onClick={() => setOpen(true)}><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 5.500h14M3 10h14M3 14.500h9" fill="none" stroke="currentColor" strokeWidth="1.800" strokeLinecap="round"/></svg><span>{frame.value}/{frame.of}</span><span className="visually-hidden">{t('course.contents')}</span></button><progress max={frame.of} value={frame.value} aria-label={t('course.progress', { done: frame.value, total: frame.of })}/></> : bar}</header>
+    {frame ? <aside className="player-pages">{frame.side(side)}</aside> : side && <nav className="player-pages" aria-label={t('lesson.contents')}>{side}</nav>}
+    <main id="main" className="player-main">{children}</main>
+    {foot && <footer className="player-foot"><div>{foot}</div></footer>}
+    {open && frame && <Dialog title={t('course.contents')} close={() => setOpen(false)}><div onClick={(event) => { if ((event.target as Element).closest('a, button')) setOpen(false); }}>{frame.side(side)}</div></Dialog>}
+  </div>;
 }
 
 export interface PlayerProps {
@@ -96,10 +114,13 @@ export interface PlayerProps {
   finish?: (learnt: Learnt) => Promise<unknown>;
   /** What stands on the last screen, under the summary. */
   after?: ReactNode;
+  /** Inside a course: its frame, what stands under every page, and the words once all of it is done. */
+  frame?: Frame; under?: ReactNode; whole?: string; wholeText?: string;
 }
 
-export function LessonPlayer({ title, blocks, minutes, before = FRESH, done, back, save, finish, after }: PlayerProps) {
-  const { t, say, problem } = useSpeak(), pages = useMemo(() => pagesOf(blocks), [blocks]), [learnt, setLearnt] = useState<Learnt>({ ...FRESH, ...before });
+export function LessonPlayer({ title, blocks, minutes, before = FRESH, done: wasDone, back, save, finish, after, frame, under, whole, wholeText }: PlayerProps) {
+  // Finishing is an answer from the server, not a change of this lesson: what they see stays put.
+  const [done] = useState(Boolean(wasDone)), { t, say, problem } = useSpeak(), pages = useMemo(() => pagesOf(blocks), [blocks]), [learnt, setLearnt] = useState<Learnt>({ ...FRESH, ...before });
   const [at, setAt] = useState(() => done ? 0 : Math.min(before.page, pages.length - 1)), [over, setOver] = useState(false), [tried, setTried] = useState(false), [busy, setBusy] = useState(false), [error, setError] = useState(''), [state, setState] = useState<'saved' | 'unsaved'>('saved');
   const latest = useRef(learnt), dirty = useRef(false), sending = useRef(false), top = useRef<HTMLHeadingElement>(null), live = Boolean(save) && !done;
   const change: Change = useCallback((next) => { latest.current = next(latest.current); dirty.current = true; setLearnt(latest.current); }, []);
@@ -138,24 +159,23 @@ export function LessonPlayer({ title, blocks, minutes, before = FRESH, done, bac
 
   const checks = blocks.flatMap((block, index) => block.type === 'check' ? [{ check: block as CheckOf, id: blockId(block, index) }] : block.type === 'video' ? (block.stops ?? []).map((stop) => ({ check: stop as CheckOf, id: stopKey(blockId(block, index), stop.id) })) : []);
   const first = checks.filter(({ check, id }) => learnt.given[id]?.[0] === check.correct).length, again = checks.filter(({ id }) => (learnt.given[id]?.length ?? 0) > 1);
-  const exit = <><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M12 4 6 10l6 6" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"/></svg><span className="visually-hidden">{t('ui.back')}</span></>;
-  return <div className={cx('player', pages.length > 1 && !over && 'has-pages')}>
-    <header className="player-bar">{back.to ? <Link to={back.to} className="player-exit">{exit}</Link> : <button type="button" className="player-exit" onClick={back.run}>{exit}</button>}
-      <strong>{title}</strong>{live && state === 'unsaved' && <span role="status">{t('test.unsaved')}</span>}{pages.length > 1 && !over && <span className="player-count">{at + 1} / {pages.length}</span>}
-      <progress max={pages.length} value={over ? pages.length : at + (here.length ? 0 : 1)} aria-label={t('lesson.progress', { at: at + 1, of: pages.length })}/></header>
-    {pages.length > 1 && !over && <nav className="player-pages" aria-label={t('lesson.contents')}><h2>{t('lesson.contents')}</h2><ol>{pages.map((one, index) => { const seen = done || index <= learnt.page, whole = seen && !left(one).length && (done || index < at || index < learnt.page); return <li key={index}><button type="button" disabled={!seen} aria-current={index === at ? 'step' : undefined} onClick={() => go(index)}><span className={cx('dot', whole && 'done')} aria-hidden="true">{whole ? '✓' : index + 1}</span><span>{say(one.title) || t('lesson.start')}</span></button></li>; })}</ol>{minutes ? <p className="hush">{t('ui.minutes', { count: minutes })}</p> : null}</nav>}
-    <main id="main" className="player-main">{over ? <section className="player-over">
+  const list = <ol>{pages.map((one, index) => { const seen = done || index <= learnt.page, all = seen && !left(one).length && (done || over || index < at || index < learnt.page); return <li key={index}><button type="button" disabled={!seen} aria-current={index === at && !over ? 'step' : undefined} onClick={() => { setOver(false); go(index); }}><span className={cx('dot', all && 'done')} aria-hidden="true">{all ? '✓' : index + 1}</span><span>{say(one.title) || t('lesson.start')}</span></button></li>; })}</ol>;
+  const many = pages.length > 1, side = !many ? undefined : frame ? <div className="pages">{list}</div> : over ? undefined : <><h2>{t('lesson.contents')}</h2>{list}{minutes ? <p className="hush">{t('ui.minutes', { count: minutes })}</p> : null}</>;
+  return <Shell title={title} back={back} frame={frame} side={side} status={live && state === 'unsaved' && <span role="status">{t('test.unsaved')}</span>}
+    bar={<>{many && !over && <span className="player-count">{at + 1} / {pages.length}</span>}<progress max={pages.length} value={over ? pages.length : at + (here.length ? 0 : 1)} aria-label={t('lesson.progress', { at: at + 1, of: pages.length })}/></>}
+    foot={!over && <>{at > 0 ? <Button onClick={() => go(at - 1)}>{t('ui.back')}</Button> : <span/>}
+      <p aria-live="polite">{error ? <span className="late">{error}</span> : tried && here.length ? t('lesson.open', { count: here.length }) : frame && many ? `${at + 1} / ${pages.length}` : ''}</p>
+      <Button tone="main" arrow disabled={busy} onClick={() => void next()}>{t(last ? 'lesson.finish' : 'ui.next')}</Button></>}>
+    {over ? <section className="player-over">
       <span className="player-tick" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40"><path d="m10 21 7 7 14-16" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round"/></svg></span>
-      <h1>{t('lesson.over')}</h1>
-      {checks.length > 0 && <p className="big">{t('lesson.over.first', { right: first, of: checks.length })}</p>}
-      {again.length > 0 && <div className="player-again"><h2>{t('lesson.over.again')}</h2><ul>{again.map(({ check, id }) => <li key={id}><strong>{say(check.stem)}</strong><span>{say(check.options.find((option) => option.id === check.correct)?.text)}</span>{say(check.explain) && <small>{say(check.explain)}</small>}</li>)}</ul></div>}
+      <h1>{whole ?? t('lesson.over')}</h1>{wholeText && <p className="big">{wholeText}</p>}
+      {checks.length > 0 && !whole && <p className="big">{t('lesson.over.first', { right: first, of: checks.length })}</p>}
       <div className="actions">{after}<Button onClick={() => { setOver(false); go(0); }}>{t('lesson.repeat')}</Button></div>
+      {again.length > 0 && <div className="player-again"><h2>{t('lesson.over.again')}</h2><ul>{again.map(({ check, id }) => <li key={id}><strong>{say(check.stem)}</strong><span>{say(check.options.find((option) => option.id === check.correct)?.text)}</span>{say(check.explain) && <small>{say(check.explain)}</small>}</li>)}</ul></div>}
     </section> : <>
-      {(page.title || pages.length === 1) && <h1 ref={top} tabIndex={-1}>{page.title ? say(page.title) : title}</h1>}
-      <div className="lesson">{page.parts.map(({ block, id }) => <Part key={id} block={block} id={id} learnt={learnt} change={change}/>)}</div>
-    </>}</main>
-    {!over && <footer className="player-foot"><div>{at > 0 ? <Button onClick={() => go(at - 1)}>{t('ui.back')}</Button> : <span/>}
-      <p aria-live="polite">{error ? <span className="late">{error}</span> : tried && here.length ? t('lesson.open', { count: here.length }) : ''}</p>
-      <Button tone="main" arrow disabled={busy} onClick={() => void next()}>{t(last ? 'lesson.finish' : 'ui.next')}</Button></div></footer>}
-  </div>;
+      {(page.title || !many) && <h1 ref={top} tabIndex={-1}>{page.title ? say(page.title) : title}</h1>}
+      <div className="lesson">{page.parts.map(({ block, id }) => <Part key={id} block={block} id={id} learnt={learnt} change={change} beside={Boolean(under)}/>)}</div>
+      {under}
+    </>}
+  </Shell>;
 }

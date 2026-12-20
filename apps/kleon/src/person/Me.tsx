@@ -15,6 +15,9 @@ type Meet = PersonPage['interviews'][number];
 export type Post = (path: string, body: unknown) => Promise<void>;
 export const post = (id: string, path: string, body: unknown) => api(`public/kleon/me/${encodeURIComponent(id)}/${path}`, { method: 'POST', auth: false, body });
 
+/** Where a step opens: a course has a page of its own. */
+export const stepLink = (id: string, step: PersonPage['steps'][number]) => step.course ? `/c/${id}/course/${step.course}` : `/c/${id}/${step.id}`;
+
 /** The headline: whose turn it is, in one line and one sentence. */
 export function Now({ page, id }: { page: PersonPage; id: string }) {
   const { t, moment, day } = useSpeak(), company = page.company?.name ?? '', step = page.steps.find((row) => row.recheck) ?? page.steps.find((row) => row.state === 'open');
@@ -22,7 +25,7 @@ export function Now({ page, id }: { page: PersonPage; id: string }) {
   let title: Key = 'me.now.review', text: ReactNode = t('me.now.review.text', { company }), action: ReactNode = null;
   if (page.steps.some((row) => row.recheck) || (stage === 'applied' || stage === 'assessment') && step) {
     title = 'me.now.step'; text = step!.minutes ? t('me.now.step.text', { minutes: step!.minutes }) : t('me.now.step.any');
-    action = <Go to={`/c/${id}/${step!.id}`} tone="main" arrow>{t(step!.page === null ? 'me.step.open' : 'room.go_on')}</Go>;
+    action = <Go to={stepLink(id, step!)} tone="main" arrow>{t(step!.page === null ? 'me.step.open' : 'room.go_on')}</Go>;
   } else if (stage === 'interview') { if (meeting) { title = 'me.now.interview'; text = t('me.now.interview.text', { when: moment(meeting.starts_at) }); } else if (page.interviews.some((row) => row.status === 'done' || row.status === 'scheduled')) text = t('me.now.interview.over'); }
   else if (stage === 'decision') { title = 'me.now.decision'; text = t('me.now.decision.text'); }
   else if (stage === 'offer') {
@@ -83,7 +86,8 @@ function Item({ id, item, reload }: { id: string; item: PlanItem; reload: () => 
       <Trouble act={act}/>
       {!item.done_at && !item.signoff && (item.kind === 'quiz' && details.questions ? <Quiz questions={details.questions} label={t('days.check')} act={{ busy: act.busy, send: (responses) => void doIt({ responses }) }}/>
         : item.kind === 'document' ? <><Tick checked={agree} set={setAgree}>{t('days.agree')}</Tick><Button tone="main" disabled={!agree || act.busy} onClick={() => void doIt({ agree: true, locale })}>{t('ui.save')}</Button></>
-        : !details.blocks && <Button tone="main" disabled={act.busy} onClick={() => void doIt({})}>{t('days.mark')}</Button>)}
+        : !details.blocks && !details.course && <Button tone="main" disabled={act.busy} onClick={() => void doIt({})}>{t('days.mark')}</Button>)}
+      {details.course && <Go to={`/c/${id}/course/${details.course}`} tone={item.done_at ? 'plain' : 'main'} arrow={!item.done_at}>{t(item.done_at ? 'room.again' : 'me.step.open')}</Go>}
       {details.blocks && <Go to={`/c/${id}/days/${item.id}`} tone={item.done_at ? 'plain' : 'main'} arrow={!item.done_at}>{t(item.done_at ? 'room.again' : item.evidence.learnt ? 'room.go_on' : 'me.step.open')}</Go>}
     </div></details></li>;
 }

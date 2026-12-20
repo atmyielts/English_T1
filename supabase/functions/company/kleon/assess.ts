@@ -27,9 +27,9 @@ const engine = (ctx: Pick<Ctx, 'now'>) => ({ jobRole: 'general' as const, rng: r
 export const ownSteps = (steps: HiringStep[]) => steps.filter((step) => step.kind !== 'interview');
 export const recheckKey = (step: string) => `recheck:${step}`;
 
-/** Picks this person's questions: at random from the approved bank, so neighbours see different ones. */
-export async function choose(ctx: Ctx, orgId: string, test: { skills: TestSkill[] }, before: string[]): Promise<Frozen[]> {
-  const bank = await fetchAll<Frozen>(() => ctx.db.from('kleon_questions').select('id,skill,type,points,item,answer').eq('org_id', orgId).eq('status', 'approved').in('skill', test.skills.map((row) => row.skill)).order('id'), 10_000);
+/** Picks this person's questions: at random from the approved bank, so neighbours see different ones. `alone`: only those a rule can mark. */
+export async function choose(ctx: Ctx, orgId: string, test: { skills: TestSkill[] }, before: string[], alone = false): Promise<Frozen[]> {
+  const bank = (await fetchAll<Frozen>(() => ctx.db.from('kleon_questions').select('id,skill,type,points,item,answer').eq('org_id', orgId).eq('status', 'approved').in('skill', test.skills.map((row) => row.skill)).order('id'), 10_000)).filter((row) => !alone || !byHand(row.type));
   return test.skills.flatMap((rule) => {
     const mine = shuffle(bank.filter((row) => row.skill === rule.skill), random);
     if (mine.length < rule.count) throw new CompanyError('test_not_ready', 'This test is not ready yet. Write to the company.', 409);
@@ -37,9 +37,10 @@ export async function choose(ctx: Ctx, orgId: string, test: { skills: TestSkill[
     return [...mine.filter((row) => !before.includes(row.id)), ...mine.filter((row) => before.includes(row.id))].slice(0, rule.count).map((row) => ({ ...row, points: Number(row.points), item: mixed(row.type, row.item) }));
   });
 }
-function mixed(type: QuestionType, item: QuestionItem): QuestionItem {
-  if (type === 'matching') return { ...item, right: shuffle(item.right ?? [], random) };
-  return item.options ? { ...item, options: shuffle(item.options, random) } : item;
+/** Answers in a new order: banks are often written with the right one first. */
+export function mixed(type: QuestionType, item: QuestionItem, rng: () => number = random): QuestionItem {
+  if (type === 'matching') return { ...item, right: shuffle(item.right ?? [], rng) };
+  return item.options ? { ...item, options: shuffle(item.options, rng) } : item;
 }
 
 export async function attemptsOf(ctx: Pick<Ctx, 'db'>, candidate: Pick<Candidate, 'id' | 'org_id'>): Promise<Attempt[]> {
