@@ -26,7 +26,7 @@ const PACK = {
 
 export async function kleonScenario(h: V2Harness) {
   const { call, area, eq, ok, need, sql, users: U } = h;
-  const org = (method: string, path: string, body?: unknown, options: { as?: string; expect?: number; label?: string } = {}) => call(method, `orgs/${ORG}/kleon/${path}`, { as: U.admin, body, ...options });
+  const org = (method: string, path: string, body?: unknown, options: { as?: string; expect?: number; label?: string; allowDb?: RegExp } = {}) => call(method, `orgs/${ORG}/kleon/${path}`, { as: U.admin, body, ...options });
   const K: Record<string, any> = {};
 
   await area('kleon: workspace, settings and library', async () => {
@@ -76,7 +76,7 @@ export async function kleonScenario(h: V2Harness) {
     await call('GET', `public/kleon/vacancies/${K.slug}`);
     const person = { name: 'Aziz', phone: '90 123 45 67', locale: 'en', adult: true, consent: true, source: 'telegram' };
     K.key = need((await call('POST', `public/kleon/vacancies/${K.slug}/apply`, { body: person, ip: '203.0.113.201' })).body.key, 'applicant key');
-    await call('POST', `public/kleon/vacancies/${K.slug}/apply`, { body: person, ip: '203.0.113.201', expect: 409, label: 'same phone twice' });
+    await call('POST', `public/kleon/vacancies/${K.slug}/apply`, { body: person, ip: '203.0.113.201', expect: 409, label: 'same phone twice', allowDb: /23505/ });
     const added = await org('POST', 'candidates', { vacancy_id: K.vacancy, name: 'Added By Hand', phone: '+998901112233', locale: 'en' });
     K.second = need(added.body.candidate?.id, 'applicant added by hand');
     K.key2 = String(added.body.link).split('/').pop();
@@ -113,7 +113,7 @@ export async function kleonScenario(h: V2Harness) {
     await org('POST', `candidates/${K.person}/messages`, { body: 'Please bring your passport.' });
     const outbox = (await org('GET', 'outbox')).body.messages;
     await org('POST', `messages/${need(outbox[0]?.id, 'message to send')}`, { status: 'sent' });
-    await org('POST', `messages/${outbox[0].id}`, { status: 'sent' }, { expect: 409, label: 'twice' });
+    await org('POST', `messages/${outbox[0].id}`, { status: 'sent' }, { expect: 409, label: 'twice', allowDb: /PGRST116/ });
     await me('/requests', { kind: 'question', body: 'Is there a bus?' });
     const request = need((await org('GET', 'home')).body.todo.requests[0], 'question waiting');
     await org('POST', `candidates/${K.person}/requests/${request.id}`, { answer: 'Yes, the company bus leaves at 07:30.' });
