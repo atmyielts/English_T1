@@ -15,6 +15,8 @@ export const useStart = () => useSession().user ? '/w' : '/start';
 export function Shell({ title, quiet, children }: { title: string; quiet?: boolean; children: ReactNode }) {
   const { t, locale } = useSpeak(), start = useStart(), root = useRef<HTMLDivElement>(null);
   useEffect(() => { document.title = title.includes('Kleon') ? title : `${title} · Kleon`; }, [title]);
+  // The first line of every page is also what a search result shows.
+  useEffect(() => { const lead = root.current?.querySelector('main p')?.textContent; if (lead) document.querySelector('meta[name=description]')?.setAttribute('content', lead); }, [title, locale]);
   useEffect(() => {
     let over = false, stop = () => {};
     void move(root.current!).then((end) => { if (over) end(); else stop = end; }).catch(() => undefined);

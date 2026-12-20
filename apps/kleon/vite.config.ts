@@ -1,2 +1,3 @@
 import { defineConfig } from 'vite';
-export default defineConfig({});
+import { siteAssets } from './site-assets';
+export default defineConfig({ plugins: [siteAssets()] });

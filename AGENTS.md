@@ -63,6 +63,7 @@ Source of truth for what's live (full list also in `.github/workflows/deploy-pag
 | `apps/english-hub` (skill: grammar) | https://english.schood.online/grammar (old https://grammar.english.schood.online 301s here via `cloudflare/english-legacy-redirects.js`) | `schood-english` |
 | `apps/english-hub` (skill: vocabulary) | https://english.schood.online/vocabulary (old https://vocabulary.english.schood.online 301s here via `cloudflare/english-legacy-redirects.js`) | `schood-english` |
 | `apps/english-hub` (skill: immersion) | https://english.schood.online/immersion (old https://immersion.english.schood.online 301s here via `cloudflare/english-legacy-redirects.js`) | `schood-english` |
+| `apps/kleon` | https://kleon.schood.online | `schood-kleon` |
 
 Apps share auth via the `.schood.online` cookie domain (`VITE_AUTH_COOKIE_DOMAIN`).
 

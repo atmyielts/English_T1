@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'apps/company/**'
+      - 'apps/kleon/**'
       - 'packages/company-core/**'
       - 'supabase/functions/company/**'
       - 'supabase/functions/_shared/english-ai.ts'
@@ -10,6 +11,7 @@ on:
       - 'supabase/tests/company*'
       - 'scripts/test-company-db.mjs'
       - 'scripts/test-company-postgrest.ts'
+      - 'scripts/company-postgrest-*.ts'
       - '.github/workflows/company-ci.yml'
   workflow_dispatch:
 permissions:
@@ -27,7 +29,7 @@ jobs:
         with:
           deno-version: v2.x
       - name: Shared catalogue and API routes (roles, quotas, tests, scoring, training, insights)
-        run: deno test --no-lock --allow-net=127.0.0.1 packages/company-core/src/ supabase/functions/company/
+        run: deno test --no-lock --allow-read --allow-net=127.0.0.1 packages/company-core/src/ supabase/functions/company/ apps/kleon/site-assets.test.ts
       - name: Function type check
         run: deno check --no-lock supabase/functions/company/index.ts
   database:
@@ -66,4 +68,4 @@ jobs:
         env:
           VITE_SUPABASE_URL: https://example.supabase.co
           VITE_SUPABASE_ANON_KEY: public-anon-placeholder
-        run: npm --workspace apps/company run build
+        run: npm --workspace apps/company run build && npm --workspace apps/kleon run build
