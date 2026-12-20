@@ -19,6 +19,7 @@ import { DAILY_SELF_REPORTED_MINUTES } from '../supabase/functions/company/train
 import { hiringTrainingV2 } from './company-postgrest-v2-hiring-training.ts';
 import { coachConnectV2 } from './company-postgrest-v2-coach-connect.ts';
 import { insightsOpsV2 } from './company-postgrest-v2-insights-ops.ts';
+import { kleonScenario } from './company-postgrest-kleon.ts';
 import type { V2Harness } from './company-postgrest-v2-harness.ts';
 import type { AiCall, CompanyEnv, Route } from '../supabase/functions/company/types.ts';
 
@@ -347,6 +348,8 @@ const aiStub = ((request: { feature: string; userPayload: string }, fallback: un
       return reply({ headline: 'Steady month', paragraphs: ['People learned.', 'Tests ran.'], actions: ['Book a session.', 'Review targets.'] });
     case 'company-executive-narrative':
       return reply({ headline: 'Review the measured gaps', paragraphs: ['Use the recorded results to plan the next steps.'], actions: ['Review the training assignments.'] });
+    case 'kleon_draft':
+      return reply({ questions: [{ type: 'single_choice', stem: 'Where do you walk?', options: ['Inside the lines', 'Anywhere', 'On the ramp'], correct: 0, explain: 'The lines mark the safe way.' }, { type: 'true_false', stem: 'You may cross the lines.', value: false, explain: 'Walk inside them.' }] });
     case 'company-phrase-finder':
       return reply({ options: [{ english: 'Could you confirm the booking, please?', note: 'Вежливая просьба.', back: 'Пожалуйста, подтвердите бронирование.' }] });
     case 'company-interview-kit':
@@ -1921,6 +1924,7 @@ async function scenario(port: number, serviceJwt: string) {
   await hiringTrainingV2(v2);
   await insightsOpsV2(v2);
   await coachConnectV2(v2);
+  await kleonScenario(v2);
 
   await area('v2 site: public check and lead attribution', async () => {
     const opened = await call('GET', 'public/check', { ip: '203.0.113.240' });

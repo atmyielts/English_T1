@@ -2,7 +2,7 @@
 // .schood.online sign-in cookie brings the person back here already signed in.
 const platform = String(import.meta.env.VITE_PLATFORM_URL || 'https://schood.online').replace(/\/+$/, '');
 
-export function accountLink(mode: 'signup' | 'forgot', returnTo: string = location.href): string {
+export function accountLink(mode: 'signin' | 'signup' | 'forgot' | 'reset', returnTo: string = location.href): string {
   return `${platform}/auth?mode=${mode}&returnTo=${encodeURIComponent(returnTo)}`;
 }
 

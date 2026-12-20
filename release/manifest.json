@@ -1,81 +1,41 @@
 {
   "schemaVersion": 1,
-  "releaseId": "telegram-daily-return",
+  "releaseId": "kleon-first-version",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "platform"
+    "kleon"
   ],
   "migrations": [
-    "20261219200000_telegram_daily_return.sql"
+    "20261220150000_company_kleon.sql"
   ],
   "edgeFunctions": [
-    "hub",
-    "platform-settings",
-    "telegram-app"
+    "company"
   ],
-  "sharedEdgeConsumers": [
-    "hub",
-    "telegram-app"
-  ],
-  "workers": [
-    "schood-bot"
-  ],
-  "requiredSecrets": [
-    "ENGLISH_APP_URL",
-    "OPENROUTER_API_KEY",
-    "OPENROUTER_BASE_URL",
-    "OPENROUTER_MODEL",
-    "OPENROUTER_REFERER",
-    "SITE_URL",
-    "SPEAKING_COACH_SERVICE_DAILY_LIMIT",
-    "TELEGRAM_BOT_TOKEN",
-    "TELEGRAM_INTERNAL_SECRET",
-    "VOICE_PRACTICE_STT_KEY",
-    "VOICE_PRACTICE_STT_MODEL",
-    "VOICE_PRACTICE_STT_URL"
-  ],
+  "sharedEdgeConsumers": [],
+  "workers": [],
+  "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261219200000_telegram_daily_return.sql",
-    "secret:ENGLISH_APP_URL",
-    "secret:SITE_URL",
-    "secret:TELEGRAM_BOT_TOKEN",
-    "secret:TELEGRAM_INTERNAL_SECRET",
-    "secret:OPENROUTER_API_KEY",
-    "secret:OPENROUTER_MODEL",
-    "secret:OPENROUTER_BASE_URL",
-    "secret:OPENROUTER_REFERER",
-    "secret:SPEAKING_COACH_SERVICE_DAILY_LIMIT",
-    "secret:VOICE_PRACTICE_STT_URL",
-    "secret:VOICE_PRACTICE_STT_KEY",
-    "secret:VOICE_PRACTICE_STT_MODEL",
-    "function:platform-settings",
-    "function:telegram-app",
-    "function:hub",
-    "worker:schood-bot",
-    "verify:telegram-daily-return"
+    "migration:20261220150000_company_kleon.sql",
+    "function:company",
+    "verify:kleon-first-version"
   ],
   "manualFollowUps": [
-    "Wait until the production database has gone three full days without an outage (counted from 17 Dec 2026), or is on Supabase Pro, and the owner has agreed. Today (20261218090000_learner_today.sql) should be live first: the morning message and the Mini App list read learner_today_snapshot and stay empty while it is missing or off.",
-    "After the platform Pages release, run supabase db push --linked from an isolated migration history whose dry run lists only 20261219200000_telegram_daily_return.sql. It adds four switch columns to platform_settings, all off, and nothing else: no table, function or scheduled job.",
-    "These secrets already exist for hub, telegram-app, send-telegram and speaking-coach; run supabase secrets list and confirm each is present before deploying. Only if one is missing, set it: supabase secrets set ENGLISH_APP_URL=<existing value>, supabase secrets set SITE_URL=<existing value>, supabase secrets set TELEGRAM_BOT_TOKEN=<existing value>, supabase secrets set TELEGRAM_INTERNAL_SECRET=<existing value>, supabase secrets set OPENROUTER_API_KEY=<existing value>, supabase secrets set OPENROUTER_MODEL=<existing value>, supabase secrets set OPENROUTER_BASE_URL=<existing value>, supabase secrets set OPENROUTER_REFERER=<existing value>, supabase secrets set SPEAKING_COACH_SERVICE_DAILY_LIMIT=<existing value>.",
-    "Voice practice only, and only once the owner picks a speech-to-text provider (an OpenAI-compatible /audio/transcriptions endpoint, e.g. a Whisper model; check its price and Uzbek-accent accuracy first): supabase secrets set VOICE_PRACTICE_STT_URL=<base URL ending in /v1>, supabase secrets set VOICE_PRACTICE_STT_KEY=<key>, supabase secrets set VOICE_PRACTICE_STT_MODEL=<model id>. Left unset, a voice note gets a polite 'paused' reply while the switch is on, and nothing while it is off.",
-    "Then run supabase functions deploy platform-settings, supabase functions deploy telegram-app and supabase functions deploy hub (hub bundles speaking-coach/grading.ts; speaking-coach itself is unchanged).",
-    "Workers: schood-bot (existing student bot). In workers/schood-bot: wrangler deploy. No new secret. It forwards private voice notes to hub /internal/telegram-voice after homework hand-in has had its turn; while the switch is off, or if the hub has not been deployed yet, the hub answers handled:false (or an error) and the bot behaves exactly as before.",
-    "Switches (Admin settings, or SQL update platform_settings set <switch> = true where id = 1), each independent and off: telegram_today_message_enabled (needs learner_today_enabled), telegram_app_today_enabled (needs learner_today_enabled), telegram_parent_report_enabled, telegram_voice_practice_enabled (needs the speech-to-text secrets and SPEAKING_COACH_SERVICE_DAILY_LIMIT > 0). Turn each on only after its check below passes with a staff account.",
-    "The learner-goals release (#364, f2a789eb) is also still pending: migration 20261219100000_learner_goals.sql and supabase functions deploy student-center. Steps are in its PR and in `git show f2a789eb:release/manifest.json`.",
-    "Not part of this release, also still pending from earlier merges: academy-centre-classes-dec19 (#368, 2523b14b; migration 20261219300000_academy_centre_switches.sql), click-egress-proxy (#365, 6adb3252; secret and click/admin-payments deploys, owner's yes) and result-share-cards (#367, f9774a63; migration 20261219400000_result_share_journey_events.sql and platform-events). Keep their migrations out of this release's isolated push. Steps: their pull requests and git show <commit>:release/manifest.json."
+    "Run the Configure Kleon Domain workflow once. It creates the Pages project schood-kleon, kleon.schood.online and its DNS record. Then re-run the kleon job of the Pages deployment, which cannot succeed before the project exists.",
+    "Wait for the owner's agreement and for a database without outages. Then run supabase db push --linked from an isolated migration history whose dry run lists only 20261220150000_company_kleon.sql. It adds the kleon_ tables and one unique index each on company_members and company_departments; nothing existing is changed or removed.",
+    "Add Kleon to the addresses the company function answers, keeping those already there: supabase secrets set COMPANY_ALLOWED_ORIGINS=<existing value>,https://kleon.schood.online",
+    "Run supabase functions deploy company with its existing settings. Check the bundle stays under the 5 MB limit first.",
+    "Before real applicants: backups (Supabase Pro), the lawyer's answers, an expert's review of the first pack and the name check. See docs/product/48_KLEON.md, section 11."
   ],
   "verification": [
-    "All switches off: the reminder cron's dry run (POST /hub/internal/reminders with dry_run true and a staff user_ids list) shows the same english_daily_reminder / english_review_quiz entries as before; the Mini App home is unchanged; a voice note to @schoodstudentbot gets no new reply.",
-    "Morning Today on: a dry run at the staff learner's reminder hour shows a learner_today_morning entry listing their Today cards (or the quiz entry carrying that list); with quiet hours set it is queued, after two study-habit messages that day it is suppressed by the cap, and a second run the same day sends nothing new.",
-    "Parent report on: a dry run with weekly_report true for a staff learner with a subscribed parent chat shows days practised, minutes, review done and score movement in the parent's language, with the Stop weekly reports button; the learner's own report is unchanged.",
-    "Mini App Today on: opening the Mini App from the bot shows the Today list above the usual home, and each task opens in Telegram's browser.",
-    "Voice practice on: a 20-second English voice note from a linked staff account gets short feedback and a speaking_coach_sessions row; a third note the same day gets the daily-limit reply; the same note re-sent replays the answer without a new ledger charge."
+    "https://kleon.schood.online and every page in its sitemap open in English, Russian and Uzbek on a phone and a computer.",
+    "Company English still opens and its sign-in, workspace and public English check still work: both services share the company function.",
+    "A signed-out visitor who opens /w is sent to the Kleon sign-in page; a member of one workspace gets 403 for another.",
+    "A test workspace can add a pack, approve it, open a vacancy, receive an application and read it, with no errors in the function log."
   ],
   "rollback": {
-    "frontend": "Roll the platform Pages project back to the previous deployment. While the switches are off nothing visible changes.",
-    "backend": "Turn the switch off in Admin settings (each feature stops at once). Restore the previous hub, telegram-app and platform-settings versions and redeploy the previous schood-bot Worker if required. The columns can stay."
+    "frontend": "Roll the schood-kleon Pages project back, or remove its domain. No other app depends on it.",
+    "backend": "Redeploy the previous company function. The kleon_ tables can stay: nothing else reads them."
   }
 }

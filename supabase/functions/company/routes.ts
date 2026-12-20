@@ -8,6 +8,7 @@ import { routes as staff } from './staff.ts';
 import { routes as site } from './site.ts';
 import { routes as coach } from './coach.ts';
 import { routes as connect } from './connect.ts';
+import { routes as kleon } from './kleon.ts';
 import type { Route } from './types.ts';
 
-export const allRoutes: Route[] = [...core, ...people, ...hiring, ...training, ...insights, ...staff, ...site, ...coach, ...connect];
+export const allRoutes: Route[] = [...core, ...people, ...hiring, ...training, ...insights, ...staff, ...site, ...coach, ...connect, ...kleon];

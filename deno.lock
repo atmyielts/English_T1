@@ -4391,6 +4391,7 @@
     "https://esm.sh/@supabase/storage-js@2.81.1/denonext/storage-js.mjs": "0cafa1baae143fe173fc2c25f12b664c6d2015076ede935b6043d78c2209078c",
     "https://esm.sh/@supabase/supabase-js@2.81.1": "bae1ab984623f88e3a3d7552b04f7c9c56978057d8db8cd90726f77c79161713",
     "https://esm.sh/@supabase/supabase-js@2.81.1/denonext/supabase-js.mjs": "7324705de80fc6b52cfe5a0eff219b000a984d6c2f76ca1babd8cc32f5d4a570",
+    "https://esm.sh/@supabase/supabase-js@2.89.0": "afc79f2684e433766a2e1b1dc84be3393c5982ad0368d9a9b0a6e567f4f0dee4",
     "https://esm.sh/pdf-lib@1.17.1": "cf7c5527829cb9bbb3aa20d339c530067441c10eb98880360aea9e77c3c87ff8",
     "https://esm.sh/qrcode@1.5.4": "db5f81bc5a339015d2a6d91018b9c9e382b7d7659aff51a1dd6e0b2c5a9df124",
     "https://esm.sh/tslib@2.8.1/denonext/tslib.mjs": "c38da5dd6da6281964435002ce204cd586634fe3bdfb24a0ee116f48cf3292e9"
@@ -4604,6 +4605,22 @@
             "npm:react@^19.2.0",
             "npm:tailwindcss@^3.4.19",
             "npm:typescript-eslint@^8.46.4",
+            "npm:typescript@~5.9.3",
+            "npm:vite@^7.2.4"
+          ]
+        }
+      },
+      "apps/kleon": {
+        "packageJson": {
+          "dependencies": [
+            "npm:@fontsource-variable/onest@^5.3.2",
+            "npm:@supabase/supabase-js@^2.89.0",
+            "npm:@types/react-dom@^19.2.3",
+            "npm:@types/react@^19.2.5",
+            "npm:gsap@^3.15.1",
+            "npm:lenis@^1.3.32",
+            "npm:react-dom@^19.2.0",
+            "npm:react@^19.2.0",
             "npm:typescript@~5.9.3",
             "npm:vite@^7.2.4"
           ]
