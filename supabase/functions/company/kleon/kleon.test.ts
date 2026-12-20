@@ -542,3 +542,15 @@ Deno.test('kleon: a course already finished counts when it comes up in the first
   assert(home.plan.items[0].done_at);
   assertEquals([home.courses[0].expires_on, Boolean(home.courses[0].code)], [null, true]);
 });
+
+Deno.test('kleon: a test used as a quiz leaves out what only a person can mark', async () => {
+  const pack = withCourse() as Any, written = { skill: 'writing', type: 'written', points: 4, item: { stem: en('Write to a late driver.') }, answer: { rubric: [{ id: 'clear', text: 'Clear', points: 4 }] } };
+  const world = setup(), { db, org } = world, { vacancy } = await org('POST', 'library/import', { body: { ...pack, questions: [...pack.questions, written], tests: [{ ...pack.tests[0], skills: [...pack.tests[0].skills, { skill: 'writing', count: 1, weight: 1, pass: 50 }] }] } });
+  await org('POST', 'library/approve', { body: { source: 'Course pack' } });
+  await org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' } });
+  const aziz = await apply(world, db.rows('kleon_vacancies').find((row) => row.id === vacancy)!.slug as string), course = (await aziz.me()).steps[0].course as string, test = db.rows('kleon_tests')[0].id;
+  const { course: page } = await aziz.me(`/courses/${course}`);
+  assertEquals(page.sections[1].items[0].questions, 3);
+  const asked = async (body: object) => (await org('POST', `library/tests/${test}/try`, { body })).questions.map((row: Any) => row.type);
+  assertEquals([(await asked({})).includes('written'), (await asked({ quiz: true })).includes('written')], [true, false]);
+});

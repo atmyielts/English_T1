@@ -32,7 +32,7 @@ export function CourseForm({ value, set, library }: Draft) {
     {row.certificate && <Input name="valid_months" type="number" min={1} max={120} label={t('w.course.months')} hint={t('w.course.months.hint')} value={String(row.valid_months ?? '')} set={(months) => put({ valid_months: months ? Number(months) : null })}/>}</>;
 }
 
-interface Quiz { title: Words; intro: Words; minutes: number; questions: PageQuestion[] }
+interface Quiz { title: Words; intro: Words; minutes: number; pass: number; questions: PageQuestion[] }
 /** The learner's own views with the company's draft in them. */
 export function CourseLook({ course, library, close }: { course: Course; library: Draft['library']; close: () => void }) {
   const { t, say } = useSpeak(), { org } = useWork(), [at, setAt] = useState(''), [done, setDone] = useState<ReadonlySet<string>>(new Set()), [notes, setNotes] = useState<Record<string, string>>({});
@@ -47,14 +47,14 @@ export function CourseLook({ course, library, close }: { course: Course; library
 }
 function Part({ item, frame, back, next, done, over }: { item: Item; frame: ReturnType<typeof frameOf>; path: string; back: { run: () => void }; next: React.ReactNode; done: () => Promise<void>; over: { whole?: string; wholeText?: string } }) {
   const { t, say, problem } = useSpeak(), { call } = useWork(), [lesson, setLesson] = useState<{ title: Words; minutes: number; blocks: Block[] } | null>(null), [quiz, setQuiz] = useState<Quiz | null>(null), [error, setError] = useState('');
-  const load = async () => { setError(''); try { if (item.kind === 'lesson') setLesson((await call<{ row: NonNullable<typeof lesson> }>(`library/lessons/${item.ref}`)).row); else setQuiz(await call<Quiz>(`library/tests/${item.ref}/try`, 'POST', {})); } catch (cause) { setError(problem(cause)); } };
+  const load = async () => { setError(''); try { if (item.kind === 'lesson') setLesson((await call<{ row: NonNullable<typeof lesson> }>(`library/lessons/${item.ref}`)).row); else setQuiz(await call<Quiz>(`library/tests/${item.ref}/try`, 'POST', { quiz: true })); } catch (cause) { setError(problem(cause)); } };
   useEffect(() => { void load(); }, []);
   const send = async (responses: Answers): Promise<QuizMark> => {
-    const { result, answers } = await call<{ result: TestResult; answers: Record<string, Frozen['answer']> }>(`library/tests/${item.ref}/try`, 'POST', { questions: quiz!.questions.map((row) => row.id), responses }), passed = result.band === 'pass';
+    const { result, answers } = await call<{ result: TestResult; answers: Record<string, Frozen['answer']> }>(`library/tests/${item.ref}/try`, 'POST', { quiz: true, questions: quiz!.questions.map((row) => row.id), responses }), passed = result.band === 'pass';
     if (passed) await done();
     return { passed, percent: result.percent, review: result.questions.map((row) => ({ id: row.id, right: row.ratio === 1, explain: answers[row.id]?.explain ?? null })) };
   };
   if (lesson) return <LessonPlayer {...over} title={say(lesson.title)} blocks={lesson.blocks} minutes={lesson.minutes} frame={frame} back={back} finish={done} after={next}/>;
-  if (quiz) return <CourseQuiz {...over} title={say(quiz.title)} intro={quiz.intro} minutes={quiz.minutes} pass={60} count={quiz.questions.length} questions={quiz.questions} done={false} percent={null} frame={frame} back={back} send={send} again={load} next={next}/>;
+  if (quiz) return <CourseQuiz {...over} title={say(quiz.title)} intro={quiz.intro} minutes={quiz.minutes} pass={quiz.pass} count={quiz.questions.length} questions={quiz.questions} done={false} percent={null} frame={frame} back={back} send={send} again={load} next={next}/>;
   return <Shell title="" back={back} frame={frame}><Wait of={{ data: null, error, reload: load }}/><span className="visually-hidden">{t('w.course.trial')}</span></Shell>;
 }

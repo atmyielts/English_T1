@@ -6,7 +6,7 @@ insert into public.users(id) values ('00000000-0000-4000-8000-0000000000d1'), ('
 
 do $$
 declare
-  org uuid; other_org uuid; ann uuid; bob uuid; vacancy uuid; person uuid; second uuid; meeting uuid; again uuid; offer uuid; question uuid; course uuid;
+  org uuid; other_org uuid; ann uuid; bob uuid; vacancy uuid; person uuid; second uuid; meeting uuid; again uuid; offer uuid; question uuid; course uuid; other_course uuid;
   failed boolean; t text; n integer;
 begin
   insert into company_orgs(name, status) values ('Trans Asia', 'active') returning id into org;
@@ -77,7 +77,8 @@ begin
   begin insert into kleon_places(org_id, candidate_id, course_id) values (org, second, course); assert false, 'one place in one course'; exception when unique_violation then null; end;
   begin update kleon_places set code = 'BCDE-2345-WXYZ' where candidate_id = second; assert false, 'a number needs a certificate'; exception when check_violation then null; end;
   begin update kleon_places set code = 'ABCD-2345-WXYZ', certificate = '{}' where candidate_id = second; assert false, 'a number is never used twice'; exception when unique_violation then null; end;
-  begin insert into kleon_places(org_id, candidate_id, course_id) values (other_org, person, course); assert false, 'a course stays in its company'; exception when foreign_key_violation then null; end;
+  insert into kleon_courses(org_id, title, sections) values (other_org, '{"en":"Theirs"}', '[]') returning id into other_course;
+  begin insert into kleon_places(org_id, candidate_id, course_id) values (org, person, other_course); assert false, 'a course stays in its company'; exception when foreign_key_violation then null; end;
 
   -- Erasure: the retention job takes only who is due, and never an employee.
   update kleon_candidates set stage = 'hired', erase_after = current_date - 1 where id = person;

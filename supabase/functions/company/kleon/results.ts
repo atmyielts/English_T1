@@ -2,7 +2,7 @@
 // brought in from a spreadsheet, and every film, picture and file the library points at.
 import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { obj, text } from '../util.ts';
-import { type Attempt, ATTEMPT_COLUMNS, choose, pageQuestion, type Progress, PROGRESS_COLUMNS } from './assess.ts';
+import { type Attempt, ATTEMPT_COLUMNS, choose, pageQuestion, type Progress, PROGRESS_COLUMNS, quizSkills } from './assess.ts';
 import { type Candidate, fetchAll, forIds, myVacancies, own } from './common.ts';
 import { type Course, itemKey, itemsOfCourse } from './courses.ts';
 import type { Learnt, LearntReport } from './learn.ts';
@@ -121,13 +121,14 @@ export const routes: Route[] = [
     // the marks and the right answers. Nothing is kept.
     method: 'POST', path: 'orgs/:org/kleon/library/tests/:id/try', access: 'org', roles: EDITORS,
     async handle(ctx, params, body) {
-      const test = await own<{ title: Words; intro: Words; minutes: number; skills: TestSkill[]; review_margin: number }>(ctx, 'kleon_tests', params.id, 'title,intro,minutes,skills,review_margin', 'This test'), input = obj(body);
-      if (input.questions === undefined) return { title: test.title, intro: test.intro, minutes: test.minutes, questions: (await choose(ctx, ctx.org!.id, test, [])).map(pageQuestion) };
+      const test = await own<{ title: Words; intro: Words; minutes: number; skills: TestSkill[]; review_margin: number }>(ctx, 'kleon_tests', params.id, 'title,intro,minutes,skills,review_margin', 'This test'), input = obj(body), quiz = input.quiz === true;
+      if (quiz) test.skills = (await quizSkills(ctx, ctx.org!.id, [test]))(test.skills);
+      if (input.questions === undefined) return { title: test.title, intro: test.intro, minutes: test.minutes, pass: Math.min(...test.skills.map((row) => row.pass)), questions: (await choose(ctx, ctx.org!.id, test, [], quiz)).map(pageQuestion) };
       const ids = list(input.questions, 'questions', { min: 1, max: 100 }).map(String), given = obj(input.responses ?? {});
       const bank = await forIds<Frozen & { org_id: string }>(ctx, 'kleon_questions', 'id,org_id,skill,type,points,item,answer', 'id', ids);
       const questions = ids.flatMap((id) => bank.filter((row) => row.id === id && row.org_id === ctx.org!.id)).map((row) => ({ ...row, points: Number(row.points) }));
       const responses = Object.fromEntries(questions.map((question) => [question.id, cleanResponse(question, given[question.id])]));
-      return { result: markTest(questions, responses, test.skills, test.review_margin), answers: Object.fromEntries(questions.map((question) => [question.id, question.answer])) };
+      return { result: markTest(questions, responses, test.skills, quiz ? 0 : test.review_margin), answers: Object.fromEntries(questions.map((question) => [question.id, question.answer])) };
     },
   },
   {

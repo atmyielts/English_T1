@@ -4,7 +4,7 @@ import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { int, isCalendarDate, obj, oneOf, sha256, tashkentDay, text } from '../util.ts';
 import { shuffle } from '../hiring/engine.ts';
 import { type Candidate, CANDIDATE_COLUMNS, candidateOf, changed, colleague, fetchAll, forbidden, forIds, involved, me, nameOf, notFound, own, record, refuseErased, team, type Vacancy, VACANCY_COLUMNS } from './common.ts';
-import { mixed } from './assess.ts';
+import { mixed, quizSkills } from './assess.ts';
 import { courseGaps } from './courses.ts';
 import { cleanLearnt, finishLesson, type Learnt, reportOf } from './learn.ts';
 import { tell } from './messages.ts';
@@ -53,8 +53,8 @@ async function contents(ctx: Ctx, item: OnboardingItem): Promise<PlanItem['detai
     const test = check<{ skills: TestSkill[] } | null>(await ctx.db.from('kleon_tests').select('skills').eq('org_id', ctx.org!.id).eq('id', item.ref).maybeSingle());
     if (!test) throw new CompanyError('not_ready', `This quiz is missing: ${say(item.title, 'en')}.`, 409);
     const bank = await fetchAll<Frozen>(() => ctx.db.from('kleon_questions').select('id,skill,type,points,item,answer').eq('org_id', ctx.org!.id).eq('status', 'approved').not('type', 'in', '(written,link)').in('skill', test.skills.map((row) => row.skill)).order('id'), 5000);
-    details.skills = test.skills;
-    details.questions = test.skills.flatMap((rule) => {
+    details.skills = (await quizSkills(ctx, ctx.org!.id, [test]))(test.skills);
+    details.questions = details.skills.flatMap((rule) => {
       const mine = shuffle(bank.filter((row) => row.skill === rule.skill), random).slice(0, rule.count).map((row) => ({ ...row, item: mixed(row.type, row.item) }));
       if (mine.length < rule.count) throw new CompanyError('not_ready', `Approve more questions for "${rule.skill}" first.`, 409);
       return mine;

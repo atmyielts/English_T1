@@ -5,7 +5,7 @@
 import { publicBrand } from '../connect/brand.ts';
 import { check, CompanyError, type Ctx, type OrgRow, type Route } from '../types.ts';
 import { isCalendarDate, obj, oneOf, tashkentDay, text, uuid } from '../util.ts';
-import { afterStep, choose, mixed, ownSteps, type Progress, progressRows, saveProgress, setProgress } from './assess.ts';
+import { afterStep, choose, mixed, ownSteps, quizSkills, type Progress, progressRows, saveProgress, setProgress } from './assess.ts';
 import { type Candidate, CANDIDATE_COLUMNS, fetchAll, forIds, myVacancies, notFound, own, rateLimit, record, refuseErased, type Vacancy } from './common.ts';
 import { cleanLearnt, finishLesson, type Learnt, type LearntReport, reportOf } from './learn.ts';
 import { tell } from './messages.ts';
@@ -35,7 +35,8 @@ export async function piecesOf(ctx: Pick<Ctx, 'db'>, orgId: string, courses: Pic
   const items = courses.flatMap(itemsOfCourse), refs = (kind: CourseItem['kind']) => [...new Set(items.filter((item) => item.kind === kind).map((item) => item.ref))], out = new Map<string, Piece>();
   const lessons = refs('lesson'), quizzes = refs('quiz');
   if (lessons.length) for (const row of check<{ id: string; title: Words; minutes: number; status: string }[]>(await ctx.db.from('kleon_lessons').select('id,title,minutes,status').eq('org_id', orgId).in('id', lessons))) out.set(row.id, { title: row.title, minutes: row.minutes, questions: null, ready: row.status === 'approved' });
-  if (quizzes.length) for (const row of check<{ id: string; title: Words; minutes: number; status: string; skills: TestSkill[] }[]>(await ctx.db.from('kleon_tests').select('id,title,minutes,status,skills').eq('org_id', orgId).in('id', quizzes))) out.set(row.id, { title: row.title, minutes: row.minutes, questions: row.skills.reduce((sum, skill) => sum + skill.count, 0), ready: row.status === 'active' });
+  const tests = quizzes.length ? check<{ id: string; title: Words; minutes: number; status: string; skills: TestSkill[] }[]>(await ctx.db.from('kleon_tests').select('id,title,minutes,status,skills').eq('org_id', orgId).in('id', quizzes)) : [], marked = await quizSkills(ctx, orgId, tests);
+  for (const row of tests) out.set(row.id, { title: row.title, minutes: row.minutes, questions: marked(row.skills).reduce((sum, skill) => sum + skill.count, 0), ready: row.status === 'active' });
   return out;
 }
 const minutesOf = (course: Pick<Course, 'sections'>, pieces: Map<string, Piece>) => itemsOfCourse(course).reduce((sum, item) => sum + (pieces.get(item.ref)?.minutes ?? 0), 0);
@@ -52,7 +53,8 @@ export async function courseGaps(ctx: Pick<Ctx, 'db'>, orgId: string, id: string
   const pieces = await piecesOf(ctx, orgId, [course]), out: Gap[] = [], need = new Map<string, number>(), items = itemsOfCourse(course);
   for (const item of items) if (!pieces.get(item.ref)?.ready) out.push({ code: item.kind === 'lesson' ? 'lesson' : 'test', what: say(pieces.get(item.ref)?.title ?? course.title, 'en') });
   const quizzes = [...new Set(items.filter((item) => item.kind === 'quiz').map((item) => item.ref))];
-  if (quizzes.length) for (const test of check<{ skills: TestSkill[] }[]>(await ctx.db.from('kleon_tests').select('id,skills').eq('org_id', orgId).in('id', quizzes))) for (const skill of test.skills) need.set(skill.skill, Math.max(need.get(skill.skill) ?? 0, skill.count));
+  const tests = quizzes.length ? check<{ skills: TestSkill[] }[]>(await ctx.db.from('kleon_tests').select('id,skills').eq('org_id', orgId).in('id', quizzes)) : [], marked = await quizSkills(ctx, orgId, tests);
+  for (const test of tests) for (const skill of marked(test.skills)) need.set(skill.skill, Math.max(need.get(skill.skill) ?? 0, skill.count));
   if (need.size) {
     const bank = await fetchAll<{ skill: string }>(() => ctx.db.from('kleon_questions').select('id,skill').eq('org_id', orgId).eq('status', 'approved').not('type', 'in', '(written,link)').in('skill', [...need.keys()]).order('id'), 10_000);
     for (const [skill, count] of need) { const have = bank.filter((row) => row.skill === skill).length; if (have < count) out.push({ code: 'questions', what: skill, need: count, have }); }
@@ -165,7 +167,7 @@ const left = (candidate: Candidate) => ['rejected', 'withdrawn'].includes(candid
 async function quizOf(ctx: Ctx, orgId: string, id: string) {
   const row = check<{ skills: TestSkill[]; minutes: number; intro: Words } | null>(await ctx.db.from('kleon_tests').select('skills,minutes,intro').eq('org_id', orgId).eq('id', id).maybeSingle());
   if (!row) throw new CompanyError('test_not_ready', 'This test is not ready yet. Write to the company.', 409);
-  return row;
+  return { ...row, skills: (await quizSkills(ctx, orgId, [row]))(row.skills) };
 }
 /** These questions, in this order. One that has gone from the bank is simply missing. */
 async function asked(ctx: Ctx, orgId: string, ids: string[]): Promise<Frozen[]> {

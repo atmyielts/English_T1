@@ -37,6 +37,14 @@ export async function choose(ctx: Ctx, orgId: string, test: { skills: TestSkill[
     return [...mine.filter((row) => !before.includes(row.id)), ...mine.filter((row) => before.includes(row.id))].slice(0, rule.count).map((row) => ({ ...row, points: Number(row.points), item: mixed(row.type, row.item) }));
   });
 }
+/** A test used as a quiz is marked at once, so skills a person would have to mark are left out of it. */
+export async function quizSkills(ctx: Pick<Ctx, 'db'>, orgId: string, tests: { skills: TestSkill[] }[]): Promise<(skills: TestSkill[]) => TestSkill[]> {
+  const names = [...new Set(tests.flatMap((test) => test.skills.map((row) => row.skill)))];
+  const bank = names.length ? await fetchAll<{ skill: string; type: QuestionType }>(() => ctx.db.from('kleon_questions').select('id,skill,type').eq('org_id', orgId).eq('status', 'approved').in('skill', names).order('id'), 10_000) : [];
+  const some = (skill: string, hand: boolean) => bank.some((row) => row.skill === skill && byHand(row.type) === hand);
+  // With nothing left it stays as it was, and reads as not ready.
+  return (skills) => { const kept = skills.filter(({ skill }) => some(skill, false) || !some(skill, true)); return kept.length ? kept : skills; };
+}
 /** Answers in a new order: banks are often written with the right one first. */
 export function mixed(type: QuestionType, item: QuestionItem, rng: () => number = random): QuestionItem {
   if (type === 'matching') return { ...item, right: shuffle(item.right ?? [], rng) };
