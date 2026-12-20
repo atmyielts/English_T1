@@ -6,7 +6,7 @@ export const PERSONAS = {
   hr: { id: '00000000-0000-4000-8000-00000000a002', name: 'Rustam Aliev', role: 'admin' },
   manager: { id: '00000000-0000-4000-8000-00000000a003', name: 'Elena Kim', role: 'manager' },
   employee: { id: '00000000-0000-4000-8000-00000000a004', name: 'Bekzod Tursunov', role: 'employee' },
-  // Signed in but in no workspace yet (join links, starting a pilot).
+  // Signed in but in no workspace yet (join links, opening a workspace).
   newcomer: { id: '00000000-0000-4000-8000-00000000a005', name: 'Aziza Rakhimova', role: null },
   staff: { id: '00000000-0000-4000-8000-00000000a006', name: 'Schood staff', role: null },
 } as const;

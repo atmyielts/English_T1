@@ -11,7 +11,7 @@ export function installKleon(db: FakeDb): void {
   db.uniques.kleon_plans = [{ columns: ['candidate_id'] }];
   db.uniques.kleon_offers = [{ columns: ['candidate_id'], where: (row) => ['draft', 'approval', 'approved', 'sent', 'accepted'].includes(String(row.status)) && row.contract_status !== 'cancelled' }];
   // Postgres fills these in; FakeDb knows no column defaults.
-  db.tables.kleon_settings ??= db.rows('company_orgs').map((org) => ({ org_id: org.id, sla: {}, approvals: {}, defaults: {}, messages: {}, retention_months: 6, candidates_limit: 50 }));
+  db.tables.kleon_settings ??= db.rows('company_orgs').map((org) => ({ org_id: org.id, sla: {}, approvals: {}, defaults: {}, messages: {}, retention_months: 6, candidates_limit: null }));
   db.rpcs.company_connect_hit ??= () => true;
   db.rpcs.kleon_count_questions = ({ p_org, p_rows }) => {
     for (const entry of p_rows as { id: string; ratio: number }[]) {

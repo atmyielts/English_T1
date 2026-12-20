@@ -24,7 +24,7 @@ create table if not exists public.kleon_settings (
   -- Months a rejected or withdrawn applicant's personal data is kept.
   retention_months smallint not null default 6 check (retention_months between 1 and 36),
   -- Applicants a workspace may receive; null = no limit.
-  candidates_limit integer default 50 check (candidates_limit is null or candidates_limit >= 0),
+  candidates_limit integer check (candidates_limit is null or candidates_limit >= 0),
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );

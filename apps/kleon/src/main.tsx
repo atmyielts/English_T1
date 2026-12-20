@@ -11,8 +11,8 @@ import { Button, Go } from './ui.tsx';
 // Applicants on a phone never download the workspace, and the other way round.
 // The site is one download, so going from page to page never waits.
 const site = () => import('./site/pages.tsx');
-const page = (name: 'Landing' | 'How' | 'Packs' | 'English' | 'Fairness' | 'Applicants' | 'Pilot') => lazy(() => site().then((module) => ({ default: module[name] })));
-const Landing = page('Landing'), How = page('How'), Packs = page('Packs'), English = page('English'), Fairness = page('Fairness'), Applicants = page('Applicants'), Pilot = page('Pilot');
+const page = (name: 'Landing' | 'How' | 'Packs' | 'English' | 'Fairness' | 'Applicants' | 'Questions') => lazy(() => site().then((module) => ({ default: module[name] })));
+const Landing = page('Landing'), How = page('How'), Packs = page('Packs'), English = page('English'), Fairness = page('Fairness'), Applicants = page('Applicants'), Questions = page('Questions');
 const Pack = lazy(() => site().then((module) => ({ default: module.Pack })));
 const account = () => import('./site/account.tsx');
 const Pick = lazy(() => account().then((module) => ({ default: module.Pick }))), Start = lazy(() => account().then((module) => ({ default: module.Start }))), Join = lazy(() => account().then((module) => ({ default: module.Join })));
@@ -23,7 +23,7 @@ const Work = lazy(() => import('./work/Work.tsx'));
 
 const PAGES: readonly (readonly [string, (params: Record<string, string>) => ReactNode])[] = [
   ['/', () => <Landing/>], ['/how', () => <How/>], ['/packs', () => <Packs/>], ['/packs/:id', ({ id }) => ['warehouse', 'bank', 'shop'].includes(id) ? <Pack key={id} id={id}/> : null],
-  ['/english', () => <English/>], ['/fairness', () => <Fairness/>], ['/applicants', () => <Applicants/>], ['/pilot', () => <Pilot/>], ['/w', () => <Pick/>], ['/start', () => <Start/>], ['/join/:token', ({ token }) => <Join token={token}/>],
+  ['/english', () => <English/>], ['/fairness', () => <Fairness/>], ['/applicants', () => <Applicants/>], ['/questions', () => <Questions/>], ['/w', () => <Pick/>], ['/start', () => <Start/>], ['/join/:token', ({ token }) => <Join token={token}/>],
   ['/jobs/:company', ({ company }) => <Jobs company={company}/>], ['/j/:slug', ({ slug }) => <Job slug={slug}/>],
   ['/c/:key', ({ key }) => <Me id={key}/>], ['/c/:key/:step', ({ key, step }) => <Step key={step} id={key} step={step}/>],
 ];
@@ -51,7 +51,7 @@ export function Lost({ crashed }: { crashed?: boolean }) {
 
 function App() {
   const { path } = useLocation(), { t } = useSpeak();
-  if (!configured && !/^\/(?:|how|packs(?:\/\w+)?|english|fairness|applicants|pilot)$/.test(path)) return <main className="lost"><h1>{t('ui.unset')}</h1></main>;
+  if (!configured && !/^\/(?:|how|packs(?:\/\w+)?|english|fairness|applicants|questions)$/.test(path)) return <main className="lost"><h1>{t('ui.unset')}</h1></main>;
   let page: ReactNode = null;
   const inside = /^\/w\/([^/]+)(?:\/(.*))?$/.exec(path);
   if (inside) page = <Work key={inside[1]} org={decodeURIComponent(inside[1])} path={inside[2] ?? ''}/>;

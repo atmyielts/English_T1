@@ -105,12 +105,12 @@ export function Applicants() {
   </Shell>;
 }
 
-export function Pilot() {
+export function Questions() {
   const { t } = useSpeak(), start = useStart();
-  return <Shell title={t('nav.pilot')} quiet>
-    <Head title={t('site.end')} lead={t('site.hero.note')}><div className="head-go" data-fade><Go to={start} tone="main" arrow>{t('site.start')}</Go></div></Head>
-    <section className="block" data-ground="tint"><ol className="four">{([1, 2, 3, 4] as const).map((step) => <li key={step} data-fade><b aria-hidden="true">{step}</b><h2>{t(`pilot.${step}`)}</h2><p>{t(`pilot.${step}.text`)}</p></li>)}</ol></section>
-    <section className="block" aria-labelledby="ask-title"><h2 id="ask-title" data-rise>{t('pilot.ask')}</h2><Asked rows={([1, 2, 3, 4, 5] as const).map((row) => [key(`pilot.q${row}`), key(`pilot.q${row}.a`)] as const)}/></section>
+  return <Shell title={t('nav.ask')} quiet>
+    <Head title={t('site.end')} lead={t('site.end.text')}><div className="head-go" data-fade><Go to={start} tone="main" arrow>{t('site.start')}</Go></div></Head>
+    <section className="block" data-ground="tint"><ol className="four">{([1, 2, 3, 4] as const).map((step) => <li key={step} data-fade><b aria-hidden="true">{step}</b><h2>{t(`begin.${step}`)}</h2><p>{t(`begin.${step}.text`)}</p></li>)}</ol></section>
+    <section className="block" aria-labelledby="ask-title"><h2 id="ask-title" data-rise>{t('ask.title')}</h2><Asked rows={([1, 2, 3, 4] as const).map((row) => [key(`ask.q${row}`), key(`ask.q${row}.a`)] as const)}/></section>
   </Shell>;
 }
 export { Landing } from './Landing.tsx';

@@ -23,7 +23,7 @@ export interface Settings {
 const SETTINGS_COLUMNS = 'org_id,sla,approvals,defaults,messages,retention_months,candidates_limit';
 export async function settingsOf(db: Db, orgId: string): Promise<Settings> {
   const row = check<Settings | null>(await db.from('kleon_settings').select(SETTINGS_COLUMNS).eq('org_id', orgId).maybeSingle());
-  const settings = row ?? { org_id: orgId, sla: {}, approvals: {}, defaults: {}, messages: {}, retention_months: 6, candidates_limit: 50 };
+  const settings = row ?? { org_id: orgId, sla: {}, approvals: {}, defaults: {}, messages: {}, retention_months: 6, candidates_limit: null };
   return { ...settings, sla: { ...DEFAULT_SLA, ...settings.sla } };
 }
 

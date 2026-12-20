@@ -1,5 +1,6 @@
 // Lessons and questions as the applicant sees them. Tests, first-days quizzes and the
 // library's "see it as an applicant" view all use these.
+import './content.css';
 import React, { useEffect, useId, useState } from 'react';
 import { useSpeak } from './i18n/index.ts';
 import type { Block, Option, PageQuestion } from './types.ts';
