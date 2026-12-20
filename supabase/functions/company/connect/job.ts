@@ -5,6 +5,7 @@ import { ORG_COLUMNS } from '../handler.ts';
 import { fetchAll } from '../insights/common.ts';
 import { CompanyError, type Ctx, type OrgRow, type Route } from '../types.ts';
 import { sha256 } from '../util.ts';
+import { sweep as sweepKleon } from '../kleon/insights.ts';
 import { maybeSweep } from './notices.ts';
 import { rateLimit, switches } from './shared.ts';
 import { pushOrg } from './telegram.ts';
@@ -48,6 +49,11 @@ export async function runConnectJob(ctx: Pick<Ctx, 'db' | 'env' | 'now'>): Promi
     } catch (cause) {
       // One workspace's problem must not stop the others.
       console.error(JSON.stringify({ company_connect_job: 'org_failed', org: org.id, error: String(cause) }));
+    }
+    try {
+      await sweepKleon({ db: ctx.db, env: ctx.env, now: ctx.now, member: null }, org);
+    } catch (cause) {
+      console.error(JSON.stringify({ kleon_job: 'org_failed', org: org.id, error: String(cause) }));
     }
   }
   // Each send is signed at the moment it leaves, not when the run started.

@@ -1,0 +1,90 @@
+-- Kleon: booking without double-booking, the offer/contract rules, one live offer, erasure,
+-- retention, and that nothing is readable with a public key.
+\set ON_ERROR_STOP 1
+insert into public.users(id) values ('00000000-0000-4000-8000-0000000000d1'), ('00000000-0000-4000-8000-0000000000d2');
+\i /work/migration.sql
+
+do $$
+declare
+  org uuid; other_org uuid; ann uuid; bob uuid; vacancy uuid; person uuid; second uuid; meeting uuid; again uuid; offer uuid; question uuid;
+  failed boolean; t text; n integer;
+begin
+  insert into company_orgs(name, status) values ('Trans Asia', 'active') returning id into org;
+  insert into company_orgs(name, status) values ('Other', 'active') returning id into other_org;
+  insert into company_members(org_id, user_id, role, status, full_name, email) values (org, '00000000-0000-4000-8000-0000000000d1', 'owner', 'active', 'Ann', 'ann@x.uz') returning id into ann;
+  insert into company_members(org_id, user_id, role, status, full_name, email) values (org, '00000000-0000-4000-8000-0000000000d2', 'manager', 'active', 'Bob', 'bob@x.uz') returning id into bob;
+  insert into kleon_vacancies(org_id, slug, title, recruiter_id) values (org, 'picker-1', 'Picker', ann) returning id into vacancy;
+  insert into kleon_candidates(org_id, vacancy_id, name, phone, access_key) values (org, vacancy, 'Aziz', '+998901234567', repeat('a', 32)) returning id into person;
+  insert into kleon_candidates(org_id, vacancy_id, name, phone, access_key, stage, erase_after) values (org, vacancy, 'Old', '+998901234568', repeat('b', 32), 'rejected', current_date - 1) returning id into second;
+
+  failed := false;
+  begin insert into kleon_candidates(org_id, vacancy_id, phone, access_key) values (org, vacancy, '+998901234567', repeat('c', 32));
+  exception when unique_violation then failed := true; end;
+  assert failed, 'one phone applies once for a job';
+  failed := false;
+  begin insert into kleon_candidates(org_id, vacancy_id, access_key) values (other_org, vacancy, repeat('d', 32));
+  exception when foreign_key_violation then failed := true; end;
+  assert failed, 'an applicant belongs to the vacancy''s own company';
+
+  -- Booking.
+  meeting := kleon_book_interview(org, null, jsonb_build_object('candidate_id', person, 'title', 'Talk', 'mode', 'onsite', 'starts_at', '2027-01-11T05:00:00Z', 'ends_at', '2027-01-11T05:30:00Z'), array[ann, bob, bob], bob);
+  assert meeting is not null and (select count(*) = 2 and bool_or(lead and member_id = bob) from kleon_scorecards where interview_id = meeting), 'two people, one lead';
+  assert kleon_book_interview(org, null, jsonb_build_object('candidate_id', second, 'title', 'Talk', 'mode', 'phone', 'starts_at', '2027-01-11T05:15:00Z', 'ends_at', '2027-01-11T05:45:00Z'), array[bob], bob) is null, 'a busy person is not booked twice';
+  again := kleon_book_interview(org, null, jsonb_build_object('candidate_id', second, 'title', 'Talk', 'mode', 'phone', 'starts_at', '2027-01-11T05:30:00Z', 'ends_at', '2027-01-11T06:00:00Z'), array[bob], bob);
+  assert again is not null, 'back to back is fine';
+  assert kleon_book_interview(org, meeting, jsonb_build_object('candidate_id', person, 'title', 'Talk', 'mode', 'onsite', 'starts_at', '2027-01-11T05:15:00Z', 'ends_at', '2027-01-11T05:45:00Z', 'by_candidate', true), array[ann], ann) = meeting, 'moving keeps the interview';
+  assert (select sequence = 1 and moves = 1 from kleon_interviews where id = meeting) and (select count(*) = 1 from kleon_scorecards where interview_id = meeting), 'a move is counted and the panel follows';
+  failed := false;
+  begin perform kleon_book_interview(other_org, null, jsonb_build_object('candidate_id', person, 'title', 'Talk', 'mode', 'onsite', 'starts_at', '2027-02-11T05:00:00Z', 'ends_at', '2027-02-11T05:30:00Z'), array[ann], ann);
+  exception when others then failed := sqlerrm = 'kleon_interviewer_missing'; end;
+  assert failed, 'people of another company cannot be booked';
+
+  -- Offer and contract are separate, and in order.
+  insert into kleon_offers(org_id, candidate_id, position, salary, start_date, body, status) values (org, person, 'Picker', 100, '2027-02-01', 'Offer', 'sent') returning id into offer;
+  failed := false;
+  begin insert into kleon_offers(org_id, candidate_id, revision, position, salary, start_date, body) values (org, person, 2, 'Picker', 120, '2027-02-01', 'Offer');
+  exception when unique_violation then failed := true; end;
+  assert failed, 'one live offer at a time';
+  failed := false;
+  begin update kleon_offers set contract_status = 'preparing' where id = offer;
+  exception when check_violation then failed := true; end;
+  assert failed, 'no contract before the offer is accepted';
+  update kleon_offers set status = 'accepted', contract_status = 'preparing' where id = offer;
+  failed := false;
+  begin update kleon_offers set contract_status = 'signed', contract_signed_on = '2027-01-20', signing_provider = 'paper' where id = offer;
+  exception when check_violation then failed := true; end;
+  assert failed, 'no contract before the safety briefing';
+  update kleon_offers set contract_status = 'signed', contract_signed_on = '2027-01-20', briefing_on = '2027-01-20', signing_provider = 'paper' where id = offer;
+
+  -- Question totals stay inside their own company.
+  insert into kleon_questions(org_id, skill, type, item, answer) values (org, 'safety', 'true_false', '{}', '{"value":true}') returning id into question;
+  perform kleon_count_questions(org, jsonb_build_array(jsonb_build_object('id', question, 'ratio', 0.5)));
+  perform kleon_count_questions(other_org, jsonb_build_array(jsonb_build_object('id', question, 'ratio', 1)));
+  assert (select asked = 1 and earned = 0.5 from kleon_questions where id = question), 'counted once';
+
+  -- Erasure: the retention job takes only who is due, and never an employee.
+  update kleon_candidates set stage = 'hired', erase_after = current_date - 1 where id = person;
+  insert into kleon_messages(org_id, candidate_id, kind, channel, body) values (org, second, 'applied', 'sms', 'Hello Old');
+  insert into kleon_events(org_id, candidate_id, kind, data) values (org, second, 'note', '{"text":"private"}');
+  update kleon_scorecards set ratings = '{"care":{"score":4,"note":"Old was late"}}', summary = 'x', submitted_at = now() where interview_id = again;
+  assert kleon_purge() = 1 and kleon_purge() = 0, 'one person was due';
+  assert (select name is null and phone is null and access_key <> repeat('b', 32) and erased_at is not null from kleon_candidates where id = second), 'the person is gone';
+  assert not exists (select 1 from kleon_messages where candidate_id = second) and (select data = '{}' from kleon_events where candidate_id = second), 'and what was written about them';
+  assert (select ratings = '{"care":{"score":4}}' and summary is null from kleon_scorecards where interview_id = again), 'scores stay, words go';
+  assert (select name = 'Aziz' from kleon_candidates where id = person), 'an employee stays';
+
+  -- Nothing is reachable with a public key.
+  select count(*) into n from pg_tables where schemaname = 'public' and tablename like 'kleon\_%';
+  assert n = 24, format('24 tables, found %s', n);
+  for t in select tablename from pg_tables where schemaname = 'public' and tablename like 'kleon\_%' loop
+    assert (select relrowsecurity from pg_class where oid = format('public.%I', t)::regclass), t || ' has row security';
+    assert not has_table_privilege('anon', 'public.' || t, 'select') and not has_table_privilege('authenticated', 'public.' || t, 'select'), t || ' is private';
+  end loop;
+  assert not has_function_privilege('anon', 'public.kleon_erase_candidate(uuid,uuid)', 'execute'), 'erasing is for the server';
+
+  -- A company that leaves takes everything with it.
+  delete from company_orgs where id = org;
+  assert not exists (select 1 from kleon_candidates) and not exists (select 1 from kleon_plans), 'nothing is left behind';
+end
+$$;
+select 'company kleon: ok';

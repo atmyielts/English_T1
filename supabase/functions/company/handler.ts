@@ -120,6 +120,11 @@ export function createCompanyHandler(deps: HandlerDeps) {
       }
 
       const result = await route.handle(ctx, params, body, url.searchParams);
+      // A route may answer with its own file (a calendar) instead of JSON.
+      if (result instanceof Response) {
+        for (const [name, value] of Object.entries(cors(origin))) result.headers.set(name, value);
+        return result;
+      }
       return json(200, result ?? { ok: true }, origin);
     } catch (cause) {
       if (cause instanceof CompanyError) return json(cause.status, { code: cause.code, error: cause.message, ...cause.details }, origin);
