@@ -207,7 +207,7 @@ Deno.test('kleon: applying has rules, and a second application with the same pho
   await org('POST', `vacancies/${job.id}/status`, { body: { action: 'pause' } });
   await call('POST', path, { body: { ...person, phone: '+998901112233' }, expect: 409 });
   assertEquals((await call('GET', `public/kleon/vacancies/${job.slug}`)).open, false);
-  // A pilot's allowance holds.
+  // An allowance set by staff holds.
   await org('POST', `vacancies/${job.id}/status`, { body: { action: 'open' } });
   world.db.tables.kleon_settings = [{ org_id: ORG, sla: {}, approvals: {}, defaults: {}, messages: {}, retention_months: 6, candidates_limit: 1 }];
   await call('POST', path, { body: { ...person, phone: '+998901112233' }, expect: 409 });

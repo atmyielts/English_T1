@@ -78,7 +78,7 @@ function Frame({ path, children }: { path: string; children: ReactNode }) {
     </aside>
     <div className="w-bar"><Link className="w-logo" to={to()} aria-label={t('w.nav.home')}><Wordmark label=""/></Link><span>{org.name}</span></div>
     <main id="main" className="w-main">{children}</main>
-    <nav className="w-tabs" aria-label={t('w.menu')}>{items.slice(0, 4).map((row) => link(row))}<button type="button" aria-haspopup="dialog" className={cx(items.slice(4).some(([at]) => at === area) && 'on')} onClick={() => sheet.current?.showModal()}><Icon name="more"/><span>{t('w.more')}</span></button></nav>
+    <nav className="w-tabs" aria-label={t('w.menu')}>{items.slice(0, 4).map(([at, icon, text, on, count]) => link([at, icon, at === 'interviews' ? 'w.tab.interviews' : text, on, count]))}<button type="button" aria-haspopup="dialog" className={cx(items.slice(4).some(([at]) => at === area) && 'on')} onClick={() => sheet.current?.showModal()}><Icon name="more"/><span>{t('w.more')}</span></button></nav>
     <dialog ref={sheet} className="w-sheet" aria-label={t('w.menu')} onClick={(event) => { if (event.target === sheet.current) sheet.current?.close(); }}><div><nav>{items.slice(4).map((row) => link(row, true))}{most && <Link to="/w">{t('w.switch')}</Link>}</nav><LanguageRow/>{foot}<Button onClick={() => sheet.current?.close()}>{t('ui.close')}</Button></div></dialog>
   </div>;
 }

@@ -4,7 +4,7 @@ import { MOVABLE } from './lists.ts';
 import { useSpeak } from '../i18n/index.ts';
 import { Link, navigate } from '../router.tsx';
 import type { Attempt, PersonFile, Request, Stage } from '../types.ts';
-import { Actions, Button, Choose, Confirm, Copy, cx, Dialog, Form, Input, LOCALES, Prose, Tag, Tick, today, Trouble, useAct, Wait } from '../ui.tsx';
+import { Actions, Button, Choose, Confirm, Copy, cx, Dialog, Form, Go, Input, LOCALES, Prose, Tag, Tick, today, Trouble, useAct, Wait } from '../ui.tsx';
 import { Answers } from './Answers.tsx';
 import { Results } from './Interview.tsx';
 import { CHANNELS } from './lists.ts';
@@ -19,11 +19,12 @@ export default function Person({ id }: { id: string }) {
   if (!read.data) return <Wait of={read}/>;
   const file = read.data, { candidate, vacancy } = file, refresh = () => Promise.all([read.reload(), home.reload()]), { stage } = candidate, gone = Boolean(candidate.erased_at), over = ['rejected', 'withdrawn'].includes(stage);
   const planning = ['applied', 'assessment', 'review', 'interview', 'decision'].includes(stage), live = file.offers.find((row) => ['draft', 'approval', 'approved', 'sent', 'accepted'].includes(row.status) && row.contract_status !== 'cancelled');
+  const booked = file.interviews.find((row) => row.status === 'scheduled');
   // The one thing that usually comes next, then the rest.
-  const main: [Open, string] | null = gone ? null : stage === 'offer' && !live && file.may.offer ? ['offer', t('w.offer.write')] : (stage === 'contract' || stage === 'hired') && !file.plan ? ['plan', t('w.plan.start')] : stage === 'interview' && file.interviews.some((row) => row.status === 'done') || stage === 'decision' ? ['decide', t('w.decide')] : planning ? ['meet', t('w.meet.plan.do')] : null;
+  const main: [Open, string] | null = gone ? null : stage === 'offer' && !live && file.may.offer ? ['offer', t('w.offer.write')] : (stage === 'contract' || stage === 'hired') && !file.plan ? ['plan', t('w.plan.start')] : stage === 'interview' && file.interviews.some((row) => row.status === 'done') || stage === 'decision' ? ['decide', t('w.decide')] : planning && !booked ? ['meet', t('w.meet.plan.do')] : null;
   const button = (key: Open, text: string) => main?.[0] === key ? null : <Button onClick={() => setOpen(key)}>{text}</Button>;
   return <Page title={candidate.name ?? t('w.erased')} back={[to('people'), t('w.nav.people')]} tag={<StageTag stage={stage}/>} lead={<><Link to={to(`vacancies/${vacancy.id}`)}>{vacancy.title}</Link> <Late hours={file.overdue_hours}/></>}
-    actions={!gone && <>{planning && button('meet', t('w.meet.plan.do'))}{planning && button('decide', t('w.decide'))}{!over && <Button onClick={() => setOpen('message')}>{t('w.write')}</Button>}{main && <Button tone="main" onClick={() => setOpen(main[0])}>{main[1]}</Button>}</>}>
+    actions={!gone && <>{planning && button('meet', t('w.meet.plan.do'))}{planning && button('decide', t('w.decide'))}{!over && <Button onClick={() => setOpen('message')}>{t('w.write')}</Button>}{main ? <Button tone="main" onClick={() => setOpen(main[0])}>{main[1]}</Button> : booked && planning && <Go tone="main" to={to(`interviews/${booked.id}`)}>{t('w.meet.open')}</Go>}</>}>
     <Trouble act={act}/>
     {gone && <p className="note">{t('w.erased.text')}</p>}
     {candidate.support && <p className="note"><strong>{t('w.support')}:</strong> {candidate.support}</p>}
@@ -38,11 +39,11 @@ export default function Person({ id }: { id: string }) {
         {file.decisions.length > 0 && <Panel title={t('w.decisions')}>{file.decisions.map((row) => <article key={row.id} className="w-said"><header><Tag tone={row.outcome === 'offer' ? 'good' : row.outcome === 'reject' ? 'bad' : undefined}>{t(`w.decide.${row.outcome}`)}</Tag><small>{row.decided_name}, {day(row.created_at)}</small></header><Prose text={row.reasons}/></article>)}</Panel>}
         {file.offers.length > 0 && <Offers file={file} refresh={refresh} again={() => setOpen('offer')}/>}
         {file.plan && <Panel title={t('w.nav.days')} action={<Link to={to(`first-days/${file.plan.id}`)}>{t('ui.open')}</Link>}><p>{t('w.plan.from', { day: day(file.plan.starts_on) })} <Tag>{code('plan', file.plan.status)}</Tag></p></Panel>}
+        <Timeline file={file} refresh={refresh}/>
       </div>
       <div>
         <Panel title={t('w.details')} action={!gone && <Button small onClick={() => setOpen('edit')}>{t('ui.edit')}</Button>}><Facts rows={[[t('w.phone'), candidate.phone && <a href={`tel:${candidate.phone}`}>{candidate.phone}</a>], [t('w.email'), candidate.email && <a href={`mailto:${candidate.email}`}>{candidate.email}</a>], [t('w.channel'), code('channel', candidate.channel)], [t('locale.label'), code('lang', candidate.locale)], [t('w.source'), candidate.source], [t('w.applied'), day(candidate.created_at)], [t('w.erase.on'), candidate.erase_after && day(candidate.erase_after)], [t('w.extra'), candidate.extra_time_percent > 0 && `+${candidate.extra_time_percent}%`]]}/>
           {!gone && <Actions><Copy text={file.link} label={t('w.link.copy')}/>{planning && <Button small onClick={() => setOpen('move')}>{t('w.move')}</Button>}</Actions>}</Panel>
-        <Timeline file={file} refresh={refresh}/>
         {file.may.erase && !gone && stage !== 'hired' && <p><Button small tone="quiet" onClick={() => setOpen('erase')}>{t('w.erase')}</Button></p>}
       </div>
     </div>
@@ -76,7 +77,7 @@ function Timeline({ file, refresh }: { file: PersonFile; refresh: () => unknown 
   }
   function MessageLine({ row }: { row: PersonFile['messages'][number] }): ReactNode {
     const wait = row.status === 'manual' || row.status === 'failed', href = wait ? openMessage(row, person) : null, set = (status: 'sent' | 'cancelled') => act.run(async () => { await call(`messages/${row.id}`, 'POST', { status }); await refresh(); });
-    return <details open={wait}><summary><strong>{code('text', row.kind)}</strong> <Tag tone={wait ? 'warn' : undefined}>{t(`w.msg.${row.status}`)}</Tag></summary><Prose text={row.body}/>{wait && <Actions>{href && <a className="btn small" href={href} target="_blank" rel="noreferrer">{t('w.msg.open', { app: code('channel', row.channel) })}</a>}<Button small disabled={act.busy} onClick={() => void set('sent')}>{t('w.msg.done')}</Button><Button small tone="quiet" disabled={act.busy} onClick={() => void set('cancelled')}>{t('w.msg.skip')}</Button></Actions>}</details>;
+    return <details><summary><strong>{code('text', row.kind)}</strong> <Tag tone={wait ? 'warn' : undefined}>{t(`w.msg.${row.status}`)}</Tag></summary><Prose text={row.body}/>{wait && <Actions>{href && <a className="btn small" href={href} target="_blank" rel="noreferrer">{t('w.msg.open', { app: code('channel', row.channel) })}</a>}<Button small disabled={act.busy} onClick={() => void set('sent')}>{t('w.msg.done')}</Button><Button small tone="quiet" disabled={act.busy} onClick={() => void set('cancelled')}>{t('w.msg.skip')}</Button></Actions>}</details>;
   }
   return <Panel title={t('w.timeline')}>
     {!person.erased_at && <Form act={act} onSubmit={async () => { await call(`candidates/${person.id}/notes`, 'POST', { text: note }); setNote(''); await refresh(); }}><Input long={2} name="text" label={t('w.note')} hint={t('w.note.hint')} value={note} set={setNote}/><Actions><Button small type="submit" disabled={act.busy || !note.trim()}>{t('w.note.add')}</Button></Actions></Form>}

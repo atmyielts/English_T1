@@ -38,7 +38,7 @@ export function Panel({ title, action, children, flush, id }: { title?: ReactNod
   return <section className={cx('w-panel', flush && 'flush')} id={id}>{title && <header><h2>{title}</h2>{action}</header>}{children}</section>;
 }
 export const Facts = ({ rows }: { rows: readonly (readonly [string, ReactNode] | false | null | undefined | '')[] }) =>
-  <dl className="w-facts">{rows.map((row) => row && row[1] !== null && row[1] !== undefined && row[1] !== '' && <div key={row[0]}><dt>{row[0]}</dt><dd>{row[1]}</dd></div>)}</dl>;
+  <dl className="w-facts">{rows.map((row) => row && row[1] !== null && row[1] !== undefined && row[1] !== false && row[1] !== '' && <div key={row[0]}><dt>{row[0]}</dt><dd>{row[1]}</dd></div>)}</dl>;
 export const Nothing = ({ children }: { children: ReactNode }) => <p className="w-nothing">{children}</p>;
 
 /** One measure over a few names: the bar shows it, the number says it. */
