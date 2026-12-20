@@ -23,7 +23,7 @@
   ],
   "manualFollowUps": [
     "Run the Configure Kleon Domain workflow once. It creates the Pages project schood-kleon, kleon.schood.online and its DNS record. Then re-run the kleon job of the Pages deployment, which cannot succeed before the project exists.",
-    "Wait for the owner's agreement and for a database without outages. Then run supabase db push --linked from an isolated migration history whose dry run lists only 20261220150000_company_kleon.sql. It adds the kleon_ tables and one unique index on company_members; nothing existing is changed or removed.",
+    "Wait for the owner's agreement and for a database without outages. Then run supabase db push --linked from an isolated migration history whose dry run lists only 20261220150000_company_kleon.sql. It adds the kleon_ tables and one unique index each on company_members and company_departments; nothing existing is changed or removed.",
     "Add Kleon to the addresses the company function answers, keeping those already there: supabase secrets set COMPANY_ALLOWED_ORIGINS=<existing value>,https://kleon.schood.online",
     "Run supabase functions deploy company with its existing settings. Check the bundle stays under the 5 MB limit first.",
     "Before real applicants: backups (Supabase Pro), the lawyer's answers, an expert's review of the first pack and the name check. See docs/product/48_KLEON.md, section 11."
