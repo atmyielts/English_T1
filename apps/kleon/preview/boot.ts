@@ -4,6 +4,7 @@ import { installKleon } from '../../../supabase/functions/company/kleon/fake.ts'
 import { createCompanyHandler } from '../../../supabase/functions/company/handler.ts';
 import { allRoutes } from '../../../supabase/functions/company/routes.ts';
 import { FakeDb, TEST_ENV } from '../../../supabase/functions/company/testing.ts';
+import { ORG_ID, PERSONAS, setPersona } from './personas.ts';
 import { seed } from './seed.ts';
 
 const STORE = 'kleon-preview-db', reset = new URLSearchParams(location.search).get('reset') === '1';
@@ -33,4 +34,19 @@ window.fetch = async (input: RequestInfo | URL, init?: RequestInit) => {
 if (!saved) { await seed(db, clock); clock.now = null; save(); }
 // @ts-expect-error for looking around from the console
 window.preview = { db, people: () => db.rows('kleon_candidates').map((row) => [row.name, row.stage, `/c/${row.access_key}`]) };
+// Addresses that work in any browser: ?open=job | applicant | interview | offer | employee | invite.
+const open = new URLSearchParams(location.search).get('open');
+if (open) {
+  const person = (stage: string) => `/c/${db.rows('kleon_candidates').find((row) => row.stage === stage)?.access_key}`;
+  const paths: Record<string, () => string | Promise<string>> = {
+    job: () => `/j/${db.rows('kleon_vacancies').find((row) => row.status === 'open')?.slug}`,
+    applicant: () => person('applied'), interview: () => person('interview'), offer: () => `/c/${db.rows('kleon_candidates').find((row) => db.rows('kleon_offers').some((offer) => offer.candidate_id === row.id && offer.status === 'sent'))?.access_key}`, employee: () => person('hired'),
+    invite: async () => {
+      const reply = await handler(new Request(`https://preview.local/functions/v1/company/orgs/${ORG_ID}/invites`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${PERSONAS.owner.id}` }, body: JSON.stringify({ kind: 'personal', full_name: 'New Colleague', role: 'manager', email: null }) }));
+      save(); setPersona('newcomer');
+      return new URL((await reply.json()).link).pathname;
+    },
+  };
+  if (paths[open]) { const lang = new URLSearchParams(location.search).get('lang'); location.replace(`${await paths[open]()}${lang ? `?lang=${lang}` : ''}`); await new Promise(() => {}); }
+}
 await import('../src/main.tsx');

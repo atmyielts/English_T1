@@ -114,3 +114,4 @@
 ::view-transition-old(root) { animation: leave .3s ease both; } ::view-transition-new(root) { animation: arrive .7s var(--ease) both; } @keyframes leave { to { opacity: 0; transform: translateY(-14px); } } @keyframes arrive { from { opacity: 0; transform: translateY(26px); } }
 #main:focus { outline: none; }
 @media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }
+.gate-person { margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--soft); } .gate-person a { color: var(--ink); text-underline-offset: .2em; }

@@ -44,6 +44,7 @@ export function SignIn() {
       <div className="actions"><Button type="submit" tone="main" arrow disabled={act.busy}>{t(mode === 'signup' ? 'in.create' : mode === 'forgot' ? 'in.forgot.send' : 'in.submit')}</Button></div>
     </Form>}
     <div className="actions">{mode === 'signin' ? <><Button small onClick={() => go('signup')}>{t('in.create')}</Button><Button small tone="quiet" onClick={() => go('forgot')}>{t('in.forgot')}</Button></> : <Button small onClick={() => go('signin')}>{t('in.have')}</Button>}<a className="btn small quiet" href={accountLink('signin')}>{t('in.social')}</a></div>
+    <p className="gate-person">{t('in.person')} <Link to="/applicants">{t('in.person.go')}</Link></p>
   </Gate>;
 }
 
