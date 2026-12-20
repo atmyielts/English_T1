@@ -197,6 +197,7 @@ Deno.test('kleon: low scores go to a person, who must give reasons the applicant
 
 Deno.test('kleon: applying has rules, and a second application with the same phone never reveals the link', async () => {
   const world = setup(), { call, org } = world, job = await openJob(world), path = `public/kleon/vacancies/${job.slug}/apply`;
+  assertEquals((await call('GET', `public/kleon/vacancies/${job.slug}`)).company, { name: 'Trans Asia', color: null, logo: null });
   await call('POST', path, { body: { ...person, adult: false }, expect: 400 });
   await call('POST', path, { body: { ...person, consent: false }, expect: 400 });
   await call('POST', path, { body: { ...person, channel: 'email' }, expect: 400 });
@@ -349,4 +350,22 @@ Deno.test('kleon: content is checked the same way wherever it comes from', () =>
   const fails = (change: Record<string, unknown>) => { try { cleanQuestion({ ...choice, ...change }); return false; } catch { return true; } };
   assert(fails({ answer: { correct: ['z'] } }) && fails({ answer: { correct: ['a', 'b'] } }) && fails({ item: { ...choice.item, stem: {} } }) && fails({ item: { ...choice.item, picture: 'javascript:alert(1)' } }));
   assert(fails({ type: 'scenario', answer: { scores: { a: 90, b: 10 } } }));
+});
+
+Deno.test('kleon: every starter pack can be added, approved and opened', async () => {
+  const { inLanguage } = await import('../../../../apps/kleon/src/packs/make.ts'), { PACKS } = await import('../../../../apps/kleon/src/packs/counts.ts');
+  for (const name of ['warehouse', 'bank', 'shop']) for (const locale of ['en', 'ru', 'uz'] as const) {
+    const { org } = setup(), pack = inLanguage((await import(`../../../../apps/kleon/src/packs/${name}.ts`)).default, locale) as typeof PACK;
+    const { vacancy, counts } = await org('POST', 'library/import', { body: pack });
+    // The site says how much is in each pack; it must stay true.
+    const said = PACKS.find(({ id }) => id === name)!, first = pack.programmes.find(({ kind }) => kind === 'onboarding')!;
+    assertEquals([counts.questions, pack.lessons.length, first.duration_days, counts.programmes], [said.questions, said.lessons, said.days, 2], name);
+    await org('POST', 'library/approve', { body: { source: pack.source } });
+    await org('PATCH', `vacancies/${vacancy}`, { body: { about: { ...pack.vacancy.about, pay_from: 1 } } });
+    // Nothing else is missing: the pack's test has enough questions for every skill.
+    await org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' } });
+    // Each text exists in all three languages.
+    const words = JSON.stringify(pack).match(/\{"en":/g)!.length;
+    assertEquals([JSON.stringify(pack).match(/","ru":/g)!.length, JSON.stringify(pack).match(/","uz":/g)!.length], [words, words], name);
+  }
 });

@@ -32,7 +32,7 @@ async function choose(ctx: Ctx, candidate: Candidate, test: { skills: TestSkill[
   const bank = await fetchAll<Frozen>(() => ctx.db.from('kleon_questions').select('id,skill,type,points,item,answer').eq('org_id', candidate.org_id).eq('status', 'approved').in('skill', test.skills.map((row) => row.skill)).order('id'), 10_000);
   return test.skills.flatMap((rule) => {
     const mine = shuffle(bank.filter((row) => row.skill === rule.skill), random);
-    if (mine.length < rule.count) throw new CompanyError('test_not_ready', 'This test is not ready yet. The company has been told.', 409);
+    if (mine.length < rule.count) throw new CompanyError('test_not_ready', 'This test is not ready yet. Write to the company.', 409);
     // A re-check uses questions the person has not seen, as far as the bank allows.
     return [...mine.filter((row) => !before.includes(row.id)), ...mine.filter((row) => before.includes(row.id))].slice(0, rule.count).map((row) => ({ ...row, points: Number(row.points), item: mixed(row.type, row.item) }));
   });
@@ -55,7 +55,7 @@ export async function startAttempt(ctx: Ctx, candidate: Candidate, step: HiringS
     questions = createSections(ENGLISH_SKILLS, engine(ctx)); rules = { kind: 'english', level: step.level ?? 'b1' };
   } else {
     const test = check<{ minutes: number; skills: TestSkill[]; review_margin: number } | null>(await ctx.db.from('kleon_tests').select('minutes,skills,review_margin').eq('org_id', candidate.org_id).eq('id', step.ref).maybeSingle());
-    if (!test) throw new CompanyError('test_not_ready', 'This test is not ready yet. The company has been told.', 409);
+    if (!test) throw new CompanyError('test_not_ready', 'This test is not ready yet. Write to the company.', 409);
     const seen = all.filter((attempt) => attempt.step_id === step.id && attempt.rules.kind === 'bank').flatMap((attempt) => (attempt.questions as Frozen[]).map((question) => question.id));
     questions = await choose(ctx, candidate, test, seen); minutes = test.minutes; rules = { kind: 'bank', skills: test.skills, margin: test.review_margin };
   }

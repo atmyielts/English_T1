@@ -21,6 +21,8 @@ const KEY = /^[A-Za-z0-9_-]{20,64}$/;
 /** Days to answer, by what was asked. */
 const DUE_DAYS = { reasons: 3, correction: 3, question: 3, objection: 10 } as const;
 
+/** Who the applicant applied to. A company that never set up its branding still has a name. */
+const faceOf = async (ctx: Ctx, org: OrgRow) => await publicBrand(ctx.db, org.id) ?? { name: org.name, color: null, logo: null };
 async function companyOf(ctx: Ctx, id: string): Promise<OrgRow> {
   const org = check<OrgRow | null>(await ctx.db.from('company_orgs').select(ORG_COLUMNS).eq('id', id).maybeSingle());
   if (!org || org.status === 'closed') throw notFound('This page');
@@ -88,7 +90,7 @@ export const routes: Route[] = [
       if (!/^[0-9a-f-]{36}$/i.test(params.company)) throw notFound('This page');
       const org = await companyOf(ctx, params.company);
       const rows = working(org, ctx.now()) ? await fetchAll<Vacancy>(() => ctx.db.from('kleon_vacancies').select(VACANCY_COLUMNS).eq('org_id', org.id).eq('status', 'open').order('opened_at', { ascending: false }).order('id'), 500) : [];
-      return { company: await publicBrand(ctx.db, org.id), vacancies: rows.map(front) };
+      return { company: await faceOf(ctx, org), vacancies: rows.map(front) };
     },
   },
   {
@@ -100,7 +102,7 @@ export const routes: Route[] = [
       if (!vacancy || vacancy.status === 'draft' || vacancy.status === 'approval') throw notFound('This vacancy');
       const org = await companyOf(ctx, vacancy.org_id), times = await stepTimes(ctx, vacancy), { retention_months, defaults } = await settingsOf(ctx.db, org.id);
       return {
-        company: await publicBrand(ctx.db, org.id), company_id: org.id, vacancy: front(vacancy), open: vacancy.status === 'open' && working(org, ctx.now()),
+        company: await faceOf(ctx, org), company_id: org.id, vacancy: front(vacancy), open: vacancy.status === 'open' && working(org, ctx.now()),
         steps: vacancy.steps.map((step) => ({ kind: step.kind, title: step.title, minutes: times.get(step.id) ?? null })), notice: { version: CONSENT_VERSION, retention_months, contact: defaults.privacy_contact ?? null },
       };
     },
@@ -141,7 +143,7 @@ export const routes: Route[] = [
       const plan = check<Plan | null>(await ctx.db.from('kleon_plans').select(PLAN_COLUMNS).eq('org_id', org.id).eq('candidate_id', candidate.id).maybeSingle());
       const offer = offers[0];
       return {
-        company: await publicBrand(ctx.db, org.id), vacancy: front(vacancy), person: { name: candidate.name, phone: candidate.phone, email: candidate.email, locale: candidate.locale, channel: candidate.channel },
+        company: await faceOf(ctx, org), vacancy: front(vacancy), person: { name: candidate.name, phone: candidate.phone, email: candidate.email, locale: candidate.locale, channel: candidate.channel },
         consented: Boolean(candidate.consent.at), notice: { version: CONSENT_VERSION, retention_months, contact: defaults.privacy_contact ?? null },
         stage: candidate.stage, stage_at: candidate.stage_at, applied_at: candidate.created_at, steps: stepStates(vacancy, progress, await stepTimes(ctx, vacancy)),
         results: attempts.filter((row) => row.status === 'marked' && row.result).map((row) => ({ step: row.step_id, supervised: row.supervised, percent: row.result!.percent, level: 'level' in row.result! ? row.result.level : null, skills: row.result!.skills.map((skill) => ({ skill: skill.skill, percent: skill.percent })) })),

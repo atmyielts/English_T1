@@ -1,0 +1,65 @@
+import './style.css';
+import React, { Component, lazy, Suspense, type ReactNode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { configured } from '../../../packages/assessment-web/src/client';
+import { I18nProvider } from '../../../packages/service-i18n/src/i18n.tsx';
+import { catalogs, useSpeak } from './i18n/index.ts';
+import { matchPath, useLocation } from './router.tsx';
+import { SessionProvider } from './session.tsx';
+import { Button, Go } from './ui.tsx';
+
+// Applicants on a phone never download the workspace, and the other way round.
+// The site is one download, so going from page to page never waits.
+const site = () => import('./site/pages.tsx');
+const page = (name: 'Landing' | 'How' | 'Packs' | 'English' | 'Fairness' | 'Applicants' | 'Pilot') => lazy(() => site().then((module) => ({ default: module[name] })));
+const Landing = page('Landing'), How = page('How'), Packs = page('Packs'), English = page('English'), Fairness = page('Fairness'), Applicants = page('Applicants'), Pilot = page('Pilot');
+const Pack = lazy(() => site().then((module) => ({ default: module.Pack })));
+const account = () => import('./site/account.tsx');
+const Pick = lazy(() => account().then((module) => ({ default: module.Pick }))), Start = lazy(() => account().then((module) => ({ default: module.Start }))), Join = lazy(() => account().then((module) => ({ default: module.Join })));
+const job = () => import('./person/Job.tsx');
+const Jobs = lazy(() => job().then((module) => ({ default: module.Jobs }))), Job = lazy(() => job().then((module) => ({ default: module.Job })));
+const Me = lazy(() => import('./person/Me.tsx')), Step = lazy(() => import('./person/Step.tsx'));
+const Work = lazy(() => import('./work/Work.tsx'));
+
+const PAGES: readonly (readonly [string, (params: Record<string, string>) => ReactNode])[] = [
+  ['/', () => <Landing/>], ['/how', () => <How/>], ['/packs', () => <Packs/>], ['/packs/:id', ({ id }) => ['warehouse', 'bank', 'shop'].includes(id) ? <Pack key={id} id={id}/> : null],
+  ['/english', () => <English/>], ['/fairness', () => <Fairness/>], ['/applicants', () => <Applicants/>], ['/pilot', () => <Pilot/>], ['/w', () => <Pick/>], ['/start', () => <Start/>], ['/join/:token', ({ token }) => <Join token={token}/>],
+  ['/jobs/:company', ({ company }) => <Jobs company={company}/>], ['/j/:slug', ({ slug }) => <Job slug={slug}/>],
+  ['/c/:key', ({ key }) => <Me id={key}/>], ['/c/:key/:step', ({ key, step }) => <Step key={step} id={key} step={step}/>],
+];
+
+const STALE = 'kleon-stale-reload';
+/** One failed page shows a way out; an open tab whose code was replaced by a new release reloads once. */
+class Boundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() { return { failed: true }; }
+  componentDidCatch(error: unknown) {
+    console.error(error);
+    if (!/dynamically imported module|Importing a module script failed|error loading dynamically/i.test(String((error as Error)?.message ?? error))) return;
+    try {
+      if (sessionStorage.getItem(STALE) === location.pathname) return;
+      sessionStorage.setItem(STALE, location.pathname);
+    } catch { return; }
+    location.reload();
+  }
+  render() { return this.state.failed ? <Lost crashed/> : this.props.children; }
+}
+export function Lost({ crashed }: { crashed?: boolean }) {
+  const { t } = useSpeak();
+  return <main className="lost"><h1>{t(crashed ? 'ui.crash' : 'ui.missing')}</h1>{crashed ? <Button tone="main" onClick={() => location.reload()}>{t('ui.reload')}</Button> : <Go to="/" tone="main">{t('ui.home')}</Go>}</main>;
+}
+
+function App() {
+  const { path } = useLocation(), { t } = useSpeak();
+  if (!configured && !/^\/(?:|how|packs(?:\/\w+)?|english|fairness|applicants|pilot)$/.test(path)) return <main className="lost"><h1>{t('ui.unset')}</h1></main>;
+  let page: ReactNode = null;
+  const inside = /^\/w\/([^/]+)(?:\/(.*))?$/.exec(path);
+  if (inside) page = <Work key={inside[1]} org={decodeURIComponent(inside[1])} path={inside[2] ?? ''}/>;
+  else for (const [pattern, render] of PAGES) {
+    const params = matchPath(pattern, path);
+    if (params) { page = render(params); break; }
+  }
+  return <Boundary key={inside ? 'work' : path}><Suspense fallback={<p className="loading" role="status" style={{ padding: '3rem var(--edge)' }}>{t('ui.loading')}</p>}>{page ?? <Lost/>}</Suspense></Boundary>;
+}
+
+createRoot(document.getElementById('root')!).render(<I18nProvider catalogs={catalogs}><SessionProvider><App/></SessionProvider></I18nProvider>);
