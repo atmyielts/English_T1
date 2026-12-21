@@ -7,9 +7,10 @@ export type DiscoveryPageKey =
   | 'sat'
   | 'digitalSatPracticeTest'
   | 'english'
+  | 'noeos'
   | 'kleon';
 
-export type DiscoveryPageFamily = 'ielts' | 'toefl' | 'sat' | 'english' | 'companies';
+export type DiscoveryPageFamily = 'ielts' | 'toefl' | 'sat' | 'english' | 'learning' | 'companies';
 export type DiscoveryPageCategory = 'service' | 'intent';
 
 export type DiscoveryLink = {
@@ -890,6 +891,56 @@ const pages: DiscoveryPageConfig[] = [
     applicationCategory: 'EducationalApplication',
   },
   {
+    key: 'noeos',
+    family: 'learning',
+    category: 'service',
+    path: '/noeos',
+    navLabel: 'Noeos',
+    cardLabel: 'For learners',
+    cardTitle: 'Noeos: learn anything',
+    cardDescription: 'Bring a book or a question, close the book, and see what you really know. Free to use.',
+    seoTitle: 'Noeos by Schood | A Place to Learn Anything, Free to Use',
+    seoDescription: 'Noeos by Schood is a place to learn anything: a space for each subject, ideas that remember what you have shown, and problems that say which mistake you made. Free to use.',
+    keywords: ['Noeos', 'learn anything', 'study app', 'active recall', 'practice problems with solutions', 'exam study plan'],
+    eyebrow: 'For learners',
+    heroTitle: 'A quiet place to learn anything, and to see what you really know.',
+    heroDescription: 'Make a space for each subject and bring your own books, notes or a topic. Noeos remembers every idea by what you have shown you can do with it: recall it, use it, explain it.',
+    heroBullets: [
+      'Close the book, write what you remember, and see what came back.',
+      'The app works out every solution itself, so a wrong answer can tell you which mistake you made.',
+      'Every way of learning is free. Plus gives you more room.',
+    ],
+    primaryCta: { label: 'Open Noeos', href: 'https://noeos.schood.online', description: 'Start free. Your Schood account keeps your spaces together on all your devices.', external: true },
+    secondaryCta: { label: 'See prices', href: '/pricing?product=noeos', description: 'Free holds 3 spaces and 20 MB of books. Plus holds any number of spaces and 200 MB. Nothing else is different.' },
+    highlights: [
+      { value: 'Free', label: 'every way of learning', detail: 'With 3 spaces and 20 MB of books. You pay only when you want more room.' },
+      { value: '4', label: 'things an idea remembers', detail: 'You met it, recalled it, used it, explained it. Reading alone counts for nothing.' },
+      { value: 'No AI', label: 'needed', detail: 'Answers and solutions are computed, and what to repeat today comes from your own answers.' },
+    ],
+    features: [
+      { title: 'Close the book', description: 'Read a page, close it and write what is left in your head. Noeos puts your words beside the page and shows what is missing.' },
+      { title: 'Mistakes with a name', description: 'Many wrong answers come from a known mistake, such as a lost minus. Noeos says which one it was, and knows it again next time.' },
+      { title: 'A frame to start from', description: 'For an exam by a date, a language, a book, a skill or a project. It sets up the pages, and you change anything in them.' },
+    ],
+    outcomes: [
+      'Know what to repeat today, with a reason for each line.',
+      'See the difference between a page you have read and an idea you can use.',
+      'Learn a subject from your own books, in your own order.',
+    ],
+    faq: [
+      { question: 'What does Noeos cost?', answer: 'Every way of learning is free, with up to 3 spaces and 20 MB of books. Noeos Plus is 39,000 UZS for 30 days or 390,000 UZS for a year, the price of ten months. It gives you any number of spaces and 200 MB of books.' },
+      { question: 'What happens when Plus ends?', answer: 'You keep everything and can go on learning and changing it. You only cannot add new spaces or books above the free size.' },
+      { question: 'Which languages does Noeos speak?', answer: 'Its first version is in English. The books and notes you bring can be in any language.' },
+    ],
+    relatedLinks: [
+      { label: 'Try it on one page', href: 'https://noeos.schood.online/#try', description: 'Read five sentences, close the book, and see what came back.', external: true },
+      { label: 'Noeos Plus', href: '/pricing?product=noeos', description: 'Compare a month and a year.' },
+      { label: 'Schood English', href: '/english', description: 'Seven English skills on one learning path.' },
+    ],
+    appName: 'Noeos',
+    applicationCategory: 'EducationalApplication',
+  },
+  {
     key: 'kleon',
     family: 'companies',
     category: 'service',
@@ -966,6 +1017,7 @@ export const getDiscoveryPageForProductSlug = (slug: string): string | null => {
   if (normalized.startsWith('toefl')) return '/toefl';
   if (normalized.startsWith('sat')) return '/sat';
   if (normalized.startsWith('english-')) return '/english';
+  if (normalized === 'noeos') return '/noeos';
   if (normalized === 'kleon') return '/kleon';
   return null;
 };

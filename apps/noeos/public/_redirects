@@ -1,0 +1,4 @@
+/desk /app 200
+/new /app 200
+/s/* /app 200
+/c/* /app 200

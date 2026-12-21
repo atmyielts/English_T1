@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /desk
+Disallow: /s/
+
+Sitemap: https://noeos.schood.online/sitemap.xml

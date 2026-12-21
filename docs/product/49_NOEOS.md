@@ -1,6 +1,6 @@
 # 49. Noeos: the full plan
 
-**Status:** plan, second version, 2026-12-21. Nothing is built.
+**Status:** the first version is built, 2026-12-21, and not released. What exists, the prices and the limits are in [section 15a](#15a-what-is-built). The rest of this page is the plan.
 **Tags:** `[OWNER]` the owner said it. `[ASSUMPTION]` our judgement, to be tested. `[VERIFY]` check before relying on it.
 
 ---
@@ -330,7 +330,7 @@ Each stage must earn the next. There are no dates, because each ends on a result
 | Question | Choice |
 |---|---|
 | **Where** | Its own app, noeos on a Schood address, one Schood account |
-| **Database** | Its own project. Schood's is at its limit of 100 functions and 500 MB `[VERIFY plan and price before stage 1]` |
+| **Database** | Schood's own for now, with no edge function: the browser calls SQL functions. All of Noeos may take 100 MB of it until the project moves to Supabase Pro (section 15a) |
 | **Page format** | Blocks as data with fixed ids, so evidence survives editing. An existing open editor, not our own `[VERIFY which]` |
 | **Evidence** | A list of attempts that is only added to. What you know is always calculated from it, so the rules can improve without losing history |
 | **Review timing** | The FSRS schedule already used in Schood English |
@@ -338,6 +338,39 @@ Each stage must earn the next. There are no dates, because each ends on a result
 | **Files** | Large media stays where it is (YouTube, Drive) until there is our own storage |
 
 **What Schood already gives us:** review schedule (English), question types, lesson blocks and film with stops (Kleon), tutor and drafting (Schood AI), mastery by topic (Admission maths), supervised trials (Assessment Cloud, Proctor). `[ASSUMPTION]` Roughly the checking half exists. The editor, the idea and the molds are new.
+
+---
+
+## 15a. What is built
+
+Noeos is its own app, `apps/noeos`, at noeos.schood.online. It works on the device without an account. Signing in with a Schood account keeps the same spaces on every device.
+
+**On Schood:** a page at `/noeos`, a card on the front page, prices at `/pricing?product=noeos`, and Schood's own checkout, which leads back to `noeos.schood.online/desk`.
+
+**Prices.** Every way of learning is free. Plus gives more room and nothing else.
+
+| | Free | Plus |
+|---|---|---|
+| **Price** | 0 | 39,000 UZS for 30 days, 390,000 UZS for 365 |
+| **Spaces** | 3 | Any number |
+| **Books** | 20 MB | 200 MB |
+| **Links to share** | 20 open | 20 open |
+
+- When Plus ends, everything stays and can be changed. Only new spaces and books above the free size are refused.
+- A teacher or a centre can give Plus as a seat or a voucher. There is no trial, because the free plan does that job.
+- One space holds up to 3 MB, one book 8 MB, one shared course 1 MB.
+
+**The ceiling.** Schood's database allows 500 MB and used about 308 MB on 2026-12-17. The row in `noeos_settings` stops new spaces, books and links once all of Noeos takes 100 MB. Work that is already there still saves, and the app keeps everything on the device. One full Plus account is 200 MB, so **Plus must not go on sale before Supabase Pro**. Raise `room_bytes` the same day.
+
+**Where it is**
+
+| | |
+|---|---|
+| **Tables and functions** | `supabase/migrations/20261222090000_noeos.sql` |
+| **Product and plans** | `supabase/migrations/20261222090100_noeos_plans.sql`. The app's copy is `apps/noeos/src/plans.ts`, and the test keeps the two equal |
+| **Database test** | `node apps/noeos/test/db.test.mjs` (no Docker needed) |
+
+Change a price in the admin panel, in `plans.ts` and on the `/noeos` page in `discoveryPages.ts`.
 
 ---
 
@@ -364,7 +397,7 @@ We will not report time in the app, pages made or streaks as success.
 | **Packets** | Bought once or included. Authors get a share |
 | **Schools and companies** | Their own packets, and the results learners agree to share |
 
-Prices are the owner's decision. None are set here.
+The first prices are in [section 15a](#15a-what-is-built). They charge for room, because the first version has no AI to pay for. The table above is still the plan for later.
 
 ---
 

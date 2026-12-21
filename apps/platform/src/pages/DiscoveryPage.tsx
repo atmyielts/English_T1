@@ -12,7 +12,8 @@ import {
   createWebPageSchema,
 } from '../components/seo/SeoHead';
 import { discoveryPagesByKey, type DiscoveryLink, type DiscoveryPageKey } from '../content/discoveryPages';
-import { KleonDot, KleonEdge } from '../lib/kleon';
+import { SisterDot, SisterEdge } from '../lib/sister';
+import { SISTERS, type Sister } from '../lib/sisterServices';
 import { platformJourney } from '../lib/journeyAnalytics';
 import { ExamFamilyCards } from '../components/platform/ExamFamilyCards';
 
@@ -93,8 +94,8 @@ const LinkCard: React.FC<{ link: DiscoveryLink }> = ({ link }) => {
 export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
   const navigate = useNavigate();
   const page = discoveryPagesByKey[pageKey];
-  // Kleon keeps this site's layout and brings its own colour in a few places.
-  const kleon = page.key === 'kleon';
+  // A sister service keeps this site's layout and brings its own colour in a few places.
+  const sister: Sister | null = page.key === 'kleon' || page.key === 'noeos' ? SISTERS[page.key] : null;
 
   useEffect(() => {
     if (page.family !== 'english') return;
@@ -107,7 +108,8 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
     { id: 'toefl', label: 'TOEFL', onClick: () => navigate('/toefl'), active: page.family === 'toefl' },
     { id: 'sat', label: 'SAT', onClick: () => navigate('/sat'), active: page.family === 'sat' },
     { id: 'english', label: 'English', onClick: () => navigate('/english'), active: page.family === 'english' },
-    { id: 'kleon', label: 'Kleon', onClick: () => navigate('/kleon'), active: kleon },
+    { id: 'noeos', label: 'Noeos', onClick: () => navigate('/noeos'), active: page.key === 'noeos' },
+    { id: 'kleon', label: 'Kleon', onClick: () => navigate('/kleon'), active: page.key === 'kleon' },
     { id: 'plans', label: 'Plans', onClick: () => navigate('/plans') },
     { id: 'contact', label: 'Contact', onClick: () => navigate('/contact') },
   ];
@@ -144,7 +146,7 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
 
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
-          {kleon ? null : (
+          {sister ? null : (
             <>
               <div className="absolute -top-24 -right-24 h-[420px] w-[420px] rounded-full bg-emerald-200/55 blur-3xl" />
               <div className="absolute -bottom-28 -left-24 h-[480px] w-[480px] rounded-full bg-amber-200/45 blur-3xl" />
@@ -158,10 +160,10 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
         <main className="relative z-10 px-6 md:px-10 pt-10 pb-24">
           <div className="mx-auto max-w-6xl space-y-8">
             <section className="relative overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-6 rounded-[2rem] border border-gray-900 bg-white/90 p-6 md:p-8 lg:p-10">
-              {kleon ? <KleonEdge /> : null}
+              <SisterEdge of={sister} />
               <div className="lg:col-span-7">
                 <div className="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-semibold text-gray-700">
-                  {kleon ? <span className="normal-case text-lg font-bold tracking-tight text-gray-900">kleon<KleonDot /></span> : <Sparkles size={14} />}
+                  {sister ? <span className="normal-case text-lg font-bold tracking-tight text-gray-900">{sister.key}<SisterDot of={sister} /></span> : <Sparkles size={14} />}
                   {page.eyebrow}
                 </div>
                 <h1 className="mt-3 text-3xl md:text-5xl font-bold leading-tight max-w-3xl">{page.heroTitle}</h1>
@@ -188,7 +190,7 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
                 <ul className="mt-6 space-y-2">
                   {page.heroBullets.map((bullet) => (
                     <li key={bullet} className="flex items-start gap-2 text-sm text-gray-700">
-                      {kleon ? <span aria-hidden="true" className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#cf9fff]" /> : <Target size={16} className="mt-0.5 shrink-0 text-gray-500" />}
+                      {sister ? <span aria-hidden="true" className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${sister.fill}`} /> : <Target size={16} className="mt-0.5 shrink-0 text-gray-500" />}
                       <span>{bullet}</span>
                     </li>
                   ))}
@@ -197,10 +199,10 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
 
               <div className="lg:col-span-5 grid grid-cols-1 gap-4">
                 {page.highlights.map((highlight, index) => (
-                  <div key={highlight.label} className={['rounded-3xl border p-5', kleon && index === 0 ? 'border-[#cf9fff] bg-[#cf9fff]' : 'border-gray-900/15 bg-[#f9f5ee]'].join(' ')}>
+                  <div key={highlight.label} className={['rounded-3xl border p-5', sister && index === 0 ? `${sister.edge} ${sister.fill}` : 'border-gray-900/15 bg-[#f9f5ee]'].join(' ')}>
                     <div className="text-3xl font-bold text-gray-900">{highlight.value}</div>
                     <div className="mt-1 text-sm font-semibold text-gray-900">{highlight.label}</div>
-                    <div className={['mt-2 text-sm', kleon && index === 0 ? 'text-[#15101c]' : 'text-gray-600'].join(' ')}>{highlight.detail}</div>
+                    <div className={['mt-2 text-sm', sister && index === 0 ? sister.ink : 'text-gray-600'].join(' ')}>{highlight.detail}</div>
                   </div>
                 ))}
               </div>
@@ -240,8 +242,8 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
                 </div>
               </article>
 
-              <article className={['relative overflow-hidden lg:col-span-5 rounded-3xl border border-gray-900 text-white p-6', kleon ? 'bg-[#15101c]' : 'bg-[#0f172a]'].join(' ')}>
-                {kleon ? <KleonEdge /> : null}
+              <article className={['relative overflow-hidden lg:col-span-5 rounded-3xl border border-gray-900 text-white p-6', sister ? sister.dark : 'bg-[#0f172a]'].join(' ')}>
+                <SisterEdge of={sister} />
                 <div className="text-xs uppercase tracking-wider font-semibold text-white/70">Next step</div>
                 <h2 className="mt-3 text-2xl font-bold">{page.primaryCta.label}</h2>
                 <p className="mt-3 text-sm leading-relaxed text-white/85">{page.primaryCta.description}</p>

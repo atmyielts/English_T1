@@ -1,0 +1,42 @@
+name: Noeos CI
+on:
+  pull_request:
+    paths:
+      - 'apps/noeos/**'
+      - 'apps/platform/src/lib/sister*'
+      - 'apps/platform/logic-tests/sister-services.test.ts'
+      - 'supabase/migrations/*noeos*'
+      - '.github/workflows/noeos-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: noeos-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - run: npm ci
+      - name: Service boundaries
+        run: node scripts/verify-assessment-boundaries.mjs
+      - name: Type check and build
+        env:
+          VITE_SUPABASE_URL: https://example.supabase.co
+          VITE_SUPABASE_ANON_KEY: public-anon-placeholder
+        run: npm --workspace apps/noeos run build
+      - name: Learning rules, problems and tools
+        run: deno test --no-lock apps/noeos/test/*.test.ts
+      - name: Buyers come back to the right service
+        run: deno test --no-lock apps/platform/logic-tests/sister-services.test.ts
+      - name: Noeos migrations on an isolated database (saving, limits, sharing, one person never sees another)
+        run: node apps/noeos/test/db.test.mjs

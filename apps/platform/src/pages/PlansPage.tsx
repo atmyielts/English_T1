@@ -4,7 +4,8 @@ import { Crown, Sparkles } from 'lucide-react';
 import { supabase } from '../lib/supabase';
 import { filterVisibleProducts, isArchivedProduct, productSlug } from '../lib/productVisibility';
 import { isSchoodAi } from '../lib/schoodAi';
-import { isKleon, KleonEdge } from '../lib/kleon';
+import { SisterEdge } from '../lib/sister';
+import { sisterOf } from '../lib/sisterServices';
 import { SiteHeader, type SiteHeaderNavItem } from '../components/layout/SiteHeader';
 import { SeoHead, createBreadcrumbSchema, createOrganizationSchema, createWebPageSchema } from '../components/seo/SeoHead';
 import { useI18n } from '../i18n';
@@ -239,7 +240,7 @@ export const PlansPage: React.FC = () => {
               if (productPlans.length === 0) return null;
               return (
                 <div key={product.id} className="relative overflow-hidden rounded-3xl border border-gray-900 bg-white/85 p-6">
-                  {isKleon(product) ? <KleonEdge /> : null}
+                  <SisterEdge of={sisterOf(product)} />
                   <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3">
                     <div>
                       <div className="text-xs uppercase tracking-wider font-semibold text-gray-600">{t('plans.service')}</div>

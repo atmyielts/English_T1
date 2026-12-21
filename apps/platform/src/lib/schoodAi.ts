@@ -1,7 +1,7 @@
 // Schood AI (ai.schood.online) sells through this site's checkout. Everything here applies to its
 // products and plans only (metadata.service, migration 20261030500000_schood_ai_pricing):
 // for every other product each function answers false or null, and the checkout stays as it was.
-import { isKleon } from './kleonPlans.ts';
+import { isKleon } from './sisterServices.ts';
 
 type WithMetadata = { metadata?: unknown } | null | undefined;
 

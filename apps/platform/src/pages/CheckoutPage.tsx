@@ -21,7 +21,7 @@ import {
 } from '../lib/referralContext';
 import { isExternalUrl, sanitizeReturnTo } from '../lib/returnTo';
 import { isSchoodAi, isSchoodAiOneOff, SCHOOD_AI_PURCHASES_URL, schoodAiRedirectUrl, withPaymentReference } from '../lib/schoodAi';
-import { kleonRedirectUrl } from '../lib/kleonPlans';
+import { sisterRedirectUrl } from '../lib/sisterServices';
 import { useI18n } from '../i18n';
 import { LanguageSwitcher } from '../components/layout/LanguageSwitcher';
 
@@ -250,8 +250,8 @@ export const CheckoutPage: React.FC = () => {
     navigate(target, { replace: true });
   };
 
-  // Schood AI: Click sends the buyer back there, to the return page of the plan bought here. Kleon: to the workspace.
-  const redirectUrl = schoodAiRedirectUrl(selectedPlan) ?? kleonRedirectUrl(selectedPlan, returnTo);
+  // Schood AI: Click sends the buyer back there, to the return page of the plan bought here. Kleon and Noeos: to where they came from.
+  const redirectUrl = schoodAiRedirectUrl(selectedPlan) ?? sisterRedirectUrl(selectedPlan, returnTo);
   const finish = (paidTransactionId: string) =>
     continueTo(redirectUrl ? withPaymentReference(redirectUrl, paidTransactionId) : returnTo);
 
