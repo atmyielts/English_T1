@@ -3,7 +3,7 @@ import { address, split } from './address';
 import { speak, type Locale } from './say';
 
 const KEY = 'schood.locale', LOOK = 'noeos.look', keep = (k: string, v?: string) => { try { if (v === undefined) return localStorage.getItem(k) ?? undefined; localStorage.setItem(k, v); } catch { /* the page still works */ } return v; };
-const all: Locale[] = ['en', 'ru', 'uz'], known = import.meta.glob<{ default: Record<string, string> }>('./words/*.ts');
+const all: Locale[] = ['en', 'ru', 'uz'], known = import.meta.glob<{ default: Record<string, string> }>('./words/??.ts');
 /** The language of a public address, such as /ru/ways, then the reader's choice, then the browser's. */
 export const wanted = (): Locale => { const { locale } = split(location.pathname); if (locale) return locale; const kept = keep(KEY) as Locale; return all.includes(kept) ? kept : all.find((l) => navigator.language.toLowerCase().startsWith(l)) ?? 'en'; };
 export async function read(l = wanted()) { const get = l === 'en' ? undefined : known[`./words/${l}.ts`]; const w = get ? await get().then((m) => m.default, () => undefined) : {}; speak(w ? l : 'en', w ?? {}); document.documentElement.lang = w ? l : 'en'; }

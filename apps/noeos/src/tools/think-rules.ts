@@ -37,11 +37,15 @@ const KNOWN = new Set(`something everything anything different important sometim
 потому поэтому который которая которое которые например сейчас человек человека людей больше меньше хорошо сегодня завтра вчера всегда никогда иногда несколько чтобы вместе ребенок другой другие другого получается получить становится называется означает происходит находится работает движется поднимается опускается вопрос интересно
 shuning masalan qanday odamlar bolalar birinchi ikkinchi boshqa boshqalar chunki shunday sababli keyinchalik hozirgi kattaroq kichikroq deyiladi aytiladi yordamida tomonidan qilinadi`.split(/\s+/));
 const known = (w: string) => KNOWN.has(w) || KNOWN.has(w.replace(/(ly|s|ed|ing)$/, '')) || KNOWN.has(w.replace(/(d|ed|ing)$/, 'e')) || KNOWN.has(w.replace(/(ed|ing)$/, 'e'));
+/** Shorter words that still sound like a textbook: osmotic, buoyancy, mitosis, диффузия. A child or a friend needs them told. */
+const BOOKISH = /(?:[ae]ncy|osis|esis|ysis|[a-z]ic|ity|tion|sion|ism|ium|logy|graphy|metry|ция|зия|ность|изм|лиз|тез)$/u;
+const EVERYDAY = new Set('music magic picnic plastic traffic public basic topic comic electric fantastic classic city action station nation question position condition section mention vacation television electricity станция полиция'.split(' '));
+const bookish = (w: string, n: number, who: Who) => { const s = w.replace(/ies$/, 'y').replace(/(?<!s|i)s$/, ''); return who !== 'examiner' && n > (who === 'child' ? 5 : 7) && BOOKISH.test(s) && !EVERYDAY.has(s); };
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 /** Words the listener may not know that are never told: no "is a", no "that is", no bracket, no "called" beside them. */
 export function unexplained(text: string, who: Who): string[] {
   const seen = new Map<string, string>(), low = text.toLowerCase().replace(/ё/g, 'е');
-  for (const w of words(text)) { const n = w.replace(/['ʻ’-]/g, '').length; if (/\d/.test(w) || n <= LIMITS[who].word || known(w)) continue; const k = stem(w); if (!seen.has(k)) seen.set(k, w); }
+  for (const w of words(text)) { const n = w.replace(/['ʻ’-]/g, '').length; if (/\d/.test(w) || n <= LIMITS[who].word && !bookish(w, n, who) || known(w)) continue; const k = stem(w); if (!seen.has(k)) seen.set(k, w); }
   return [...seen].filter(([k]) => {
     const s = `(?<!\\p{L})${esc(k)}[\\p{L}'’ʻ]*`;
     const after = new RegExp(`${s}\\s*(?:\\(|[—–=:]|(?:,\\s*)?(?:(?:or|that is|which (?:is|are|means?)|means?|(?:is|are|was|were|happens) (?:a|an|the|when|what|how|where|like|just|simply|any|one|something)|то есть|или|это|означает|значит|bu|degani|ya[’'ʻ]ni|yani|demek|demakdir)(?!\\p{L})))`, 'iu');

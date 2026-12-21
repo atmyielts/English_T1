@@ -12,7 +12,7 @@ import './work.css';
 /** What happened the first time the person answered. Later tries are for learning and aren't reported. */
 export type Done = { right: boolean; said: string; slip?: Slip; helped: boolean };
 
-const minus = (s: string) => s.replace(/(^|[\s(=,;])-(?=[\d.(√π]|x(?![a-z]))/gi, '$1−').replace(/(^|[\s(])-(?=\p{L})/gu, '$1-\u2060'); // An ending such as -ler stays in one piece.
+const minus = (s: string) => s.replace(/(^|[\s(=,;])-(?=[\d.(√π]|x(?![a-z]))/gi, '$1−').replace(/(^|[\s(])-(?=\p{L})/gu, '$1-\u2060').replace(/(\d) (?=[°Ω]|\p{L}{1,3}(?:[\s.,?/²³]|$))/gu, '$1\u00a0'); // An ending such as -ler, or 6 and its Ω, stays in one piece.
 /** Powers written x^2 are shown raised. */
 const raised = (s: string): ReactNode => { const bits = minus(s).split(/\^(\([^()]{1,24}\)|[-−]?\d+|[a-z])/i); return bits.length === 1 ? bits[0] : bits.map((b, i) => (i % 2 ? <sup key={i}>{b.replace(/^\((.*)\)$/, '$1')}</sup> : b)); };
 /** A sentence from a problem: code between back ticks stays code, powers are raised, a blank becomes a line to fill. */

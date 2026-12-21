@@ -1,12 +1,15 @@
 // Every kind of endless problem, by id. The list is written out so that choosing one loads nothing; the file with the
 // chosen kind comes only when it is needed. test/tools-work.test.ts fails, and prints the right list, when the two differ.
 import type { Field, ProblemKind } from '../engine/types.ts';
+import { more, speaking } from '../say.ts';
 
 export type KindLine = { id: string; name: string; field: Field; topic: string; levels: number; lang?: string };
 export const kindFiles = ['maths', 'science', 'tr', 'ko', 'en', 'de', 'js'] as const;
+// The words of a subject in the reader's language come with the subject.
+const inWords = (file: string) => speaking() === 'en' ? undefined : import(`../words/${speaking()}-${file}.ts`).then((m) => more(m.default)).catch(() => {});
 const loaded: Partial<Record<string, Promise<ProblemKind[]>>> = {};
 /** All kinds of one file. A file that isn't there, or a lost connection, throws; asking again tries again. */
-export const kindsIn = (file: string): Promise<ProblemKind[]> => loaded[file] ??= import(`../kinds/${file}.ts`).then((m) => m[file] as ProblemKind[]).catch((e) => { delete loaded[file]; throw e; });
+export const kindsIn = (file: string): Promise<ProblemKind[]> => loaded[file] ??= Promise.all([import(`../kinds/${file}.ts`), inWords(file)]).then(([m]) => m[file] as ProblemKind[]).catch((e) => { delete loaded[file]; throw e; });
 export async function kindOf(id: string): Promise<ProblemKind> {
   const file = id.split('.')[0]; if (!(kindFiles as readonly string[]).includes(file)) throw new Error(`No kind called ${id}`);
   const k = (await kindsIn(file))?.find((x) => x.id === id); if (!k) throw new Error(`No kind called ${id}`);
@@ -56,6 +59,30 @@ export const kindList: KindLine[] = [
   line('maths.derivative-use', 'What the derivative tells', 'maths', 'Derivatives', 4),
   line('maths.integral', 'Integrals', 'maths', 'Integrals', 4),
   line('maths.mistake', 'Find the mistake', 'maths', 'Checking', 3),
+  line('science.speed', 'Speed, distance and time', 'physics', 'Motion', 3),
+  line('science.acceleration', 'Getting faster and slower', 'physics', 'Motion', 3),
+  line('science.fall', 'Falling and throwing up', 'physics', 'Motion', 3),
+  line('science.force', 'Force and acceleration', 'physics', 'Forces', 4),
+  line('science.momentum', 'Momentum', 'physics', 'Forces', 2),
+  line('science.energy', 'Energy of motion and of height', 'physics', 'Energy', 4),
+  line('science.power', 'Power', 'physics', 'Energy', 3),
+  line('science.density', 'Density', 'physics', 'Matter', 3),
+  line('science.pressure', 'Pressure', 'physics', 'Matter', 2),
+  line('science.circuit', 'Electric circuits', 'physics', 'Electricity', 4),
+  line('science.wave', 'Waves and sound', 'physics', 'Waves', 2),
+  line('science.heat', 'Heat', 'physics', 'Heat', 3),
+  line('science.atom', 'What an atom is made of', 'chemistry', 'Atoms', 2),
+  line('science.balance', 'Balancing reactions', 'chemistry', 'Reactions', 3),
+  line('science.molar-mass', 'Mass of one mole', 'chemistry', 'Moles', 2),
+  line('science.mass-share', 'How much of it is …?', 'chemistry', 'Moles', 2),
+  line('science.moles', 'Moles', 'chemistry', 'Moles', 3),
+  line('science.concentration', 'Solutions', 'chemistry', 'Solutions', 3),
+  line('science.gas', 'Volumes of gases', 'chemistry', 'Moles', 2),
+  line('science.ph', 'pH', 'chemistry', 'Solutions', 3),
+  line('science.limiting', 'What runs out first', 'chemistry', 'Reactions', 2),
+  line('science.middle', 'Mean and median', 'data', 'Statistics', 3),
+  line('science.spread', 'How spread out?', 'data', 'Statistics', 3),
+  line('science.trend', 'Reading a trend', 'data', 'Data', 3),
   line('tr.vowel', 'Vowel harmony', 'language', 'Turkish: word forms', 3, 'tr-TR'),
   line('tr.plural', 'More than one', 'language', 'Turkish: word forms', 3, 'tr-TR'),
   line('tr.case', 'Where, where to, where from', 'language', 'Turkish: word forms', 4, 'tr-TR'),
@@ -131,4 +158,19 @@ export const kindList: KindLine[] = [
   line('de.hear', 'Write what you hear', 'language', 'Listening', 3, 'de-DE'),
   line('de.numbers', 'Numbers by ear', 'language', 'Listening', 4, 'de-DE'),
   line('de.mistake', 'Find and fix the mistake', 'language', 'Common mistakes', 3, 'de-DE'),
+  line('js.value', 'Values and signs', 'programming', 'First steps', 3),
+  line('js.variable', 'Variables', 'programming', 'First steps', 3),
+  line('js.if', 'Which part runs', 'programming', 'Conditions', 3),
+  line('js.loop', 'Follow the loop', 'programming', 'Loops', 4),
+  line('js.array', 'Lists', 'programming', 'Arrays', 3),
+  line('js.copy', 'One thing with two names', 'programming', 'Arrays', 2),
+  line('js.function', 'What a function gives back', 'programming', 'Functions', 3),
+  line('js.scope', 'Where a name lives', 'programming', 'Functions', 2),
+  line('js.higher', 'Map, filter, reduce', 'programming', 'Functions', 3),
+  line('js.string', 'Text', 'programming', 'Strings', 3),
+  line('js.object', 'Objects', 'programming', 'Objects', 3),
+  line('js.fix', 'Find the bug', 'programming', 'Finding mistakes', 3),
+  line('js.fill', 'Complete the line', 'programming', 'Writing code', 3),
+  line('js.async', 'What waits', 'programming', 'Waiting', 3),
+  line('js.error', 'When something goes wrong', 'programming', 'Finding mistakes', 2),
 ];

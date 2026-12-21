@@ -8,6 +8,10 @@ import type { Pack } from './types.ts';
 export type PackLine = { id: string; file: string; name: string; field: Field; lang?: string; what: string; hours: number; ideas: number; endless: number };
 export const packFiles = ['algebra', 'calculus', 'chance', 'motion', 'chemistry', 'turkish', 'korean', 'german', 'tenses', 'english-patterns', 'javascript'] as const;
 export const packList: PackLine[] = [
+  {id: 'turkish', file: 'turkish', name: 'Turkish', field: 'language', lang: 'tr-TR', what: 'From the first sounds to a first real conversation. Turkish builds words by adding endings, and every ending follows a rule you can see.', hours: 45, ideas: 29, endless: 28},
+  {id: 'korean', file: 'korean', name: 'Korean', field: 'language', lang: 'ko-KR', what: 'From not knowing one letter to a first real conversation. The Korean alphabet was designed to be learned quickly, so you start reading on the first page.', hours: 55, ideas: 29, endless: 29},
+  {id: 'tenses', file: 'tenses', name: 'English tenses', field: 'language', lang: 'en-GB', what: 'All twelve tenses as one system. Two questions decide every one of them: when does it happen, and is it finished?', hours: 25, ideas: 18, endless: 17},
+  {id: 'english-patterns', file: 'english-patterns', name: 'English sentence patterns', field: 'language', lang: 'en-GB', what: 'The patterns that make English sound like English: articles, word order, questions, if, the passive and reporting what people say.', hours: 28, ideas: 20, endless: 18},
 ];
 export const loadPack = async (file: string): Promise<Pack> => (await import(`../packs/${file}.ts`)).default as Pack;
 

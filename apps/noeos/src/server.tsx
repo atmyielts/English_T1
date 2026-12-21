@@ -4,9 +4,10 @@ import { prerender } from 'react-dom/static';
 import { address, LOCALES, PAGES, SITE, type PublicPage } from './address';
 import { speak, type Locale, type Words } from './say';
 import { factsOf, headOf } from './site/head';
+import { bringTools } from './site/late';
 import { asked, Site } from './site/Site';
 
-const words = import.meta.glob<{ default: Words }>('./words/*.ts', { eager: true });
+const words = import.meta.glob<{ default: Words }>('./words/??.ts', { eager: true });
 const safe = (x: string) => x.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'), OG: Record<Locale, string> = { en: 'en_US', ru: 'ru_RU', uz: 'uz_UZ' };
 function head(p: PublicPage, l: Locale) {
   const { title, text, url, others } = headOf(p, l), meta = (k: 'name' | 'property', key: string, v: string) => `<meta ${k}="${key}" content="${safe(v)}"/>`;
@@ -14,6 +15,7 @@ function head(p: PublicPage, l: Locale) {
     `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': factsOf(p, l, asked) }).replace(/</g, '\\u003c')}</script>`].join('');
 }
 export async function pages() {
+  await bringTools();
   const out: { file: string; url: string; path: string; locale: Locale; head: string; body: string }[] = [];
   for (const l of LOCALES) { const w = l === 'en' ? {} : words[`./words/${l}.ts`]?.default; if (!w) { console.warn(`No words for ${l} yet: its pages are left out.`); continue; } speak(l, w);
     for (const p of PAGES) { let failed: unknown; const { prelude } = await prerender(<Site path={p} />, { onError: (e) => { failed ??= e; } }); if (failed) throw failed; const to = address(p, l); out.push({ file: to === '/' ? 'index.html' : `${to.slice(1)}.html`, url: SITE + to, path: p, locale: l, head: head(p, l), body: await new Response(prelude as ReadableStream).text() }); } }

@@ -57,13 +57,17 @@ export function Practice({ sid, want, onClose, onSource }: { sid: string; want: 
   </Frame>;
 }
 
+// Listening waits: a device may have no voice for the language, and then the question would say nothing about the person.
+const aloud = (kind: string) => /\.(hear\w*|numbers)$/.test(kind);
 /** The first check: up to ten questions, each chosen to say the most, and then where to begin. */
 export function First({ sid, onClose, onBegin }: { sid: string; onClose: () => void; onBegin: (idea?: Idea) => void }) {
-  const s = useStore().spaces.find((x) => x.id === sid)!, [seen, setSeen] = useState<Seen[]>([]), [now, setNow] = useState<Task>(), [end, setEnd] = useState(false), can = (i: Idea) => !!i.problems?.length || s.questions.some((q) => q.idea === i.id && q.kind !== 'explain' && short(q)), sums = useMemo(() => place(s.ideas, seen), [seen]);
+  const s = useStore().spaces.find((x) => x.id === sid)!, [seen, setSeen] = useState<Seen[]>([]), [now, setNow] = useState<Task>(), [end, setEnd] = useState(false), look = (i: Idea) => i.problems?.find((x) => !aloud(x.kind)),
+    // Two misses of the same kind say enough about that kind.
+    can = (i: Idea) => (look(i) ? seen.filter((x) => !x.right && look(s.ideas.find((y) => y.id === x.idea)!)?.kind === look(i)!.kind).length < 2 : s.questions.some((q) => q.idea === i.id && q.kind !== 'explain' && short(q))), sums = useMemo(() => place(s.ideas, seen), [seen]);
   const settle = () => { const ok = new Set(sums.has.map((i) => i.id)); change(sid, (x) => ({ placed: Date.now(), ideas: x.ideas.map((i) => ({ ...i, likely: ok.has(i.id) || undefined })) })); };
   useEffect(() => { let off = false; setNow(undefined); const i = nextToAsk(s.ideas, seen, can); if (!i) { setEnd(true); settle(); return; }
-    const p = i.problems?.length ? i.problems[0] : undefined, q = p ? undefined : s.questions.find((x) => x.idea === i.id && x.kind !== 'explain' && short(x)); void ready(s, { idea: i, kind: 'use', why: '', from: p, q }).then((x) => { if (!off) setNow(x); }); return () => { off = true; }; }, [seen]);
-  const p = now?.problem ?? (now?.q && asProblem(now.q)), took = (right: boolean, d?: Done) => { attempt(sid, { idea: now!.idea.id, question: now!.q?.id || undefined, kind: now!.q?.kind ?? 'use', right, helped: d?.helped, said: d?.said || undefined, from: now!.from?.kind, cause: d?.slip && !right ? { id: d.slip.id, says: d.slip.says } : undefined, ...(right ? {} : { ask: p!.ask.slice(0, 600), want: p!.answer }) }); setSeen([...seen, { idea: now!.idea.id, right }]); };
+    const p = look(i), q = p ? undefined : s.questions.find((x) => x.idea === i.id && x.kind !== 'explain' && short(x)); void ready(s, { idea: i, kind: 'use', why: '', from: p, q }).then((x) => { if (!off) setNow(x); }); return () => { off = true; }; }, [seen]);
+  const p = now?.problem ?? (now?.q && asProblem(now.q)), took = (right: boolean, d?: Done) => { /* What was right is kept. What wasn’t is not a mistake: nobody had taught it yet. */ if (right) attempt(sid, { idea: now!.idea.id, question: now!.q?.id || undefined, kind: now!.q?.kind ?? 'use', right, helped: d?.helped, said: d?.said || undefined, from: now!.from?.kind }); setSeen([...seen, { idea: now!.idea.id, right }]); };
   const full = belief(s.ideas, seen);
   return <Frame label={t('Where to start')} n={seen.length} of={end ? seen.length : Math.max(seen.length + 3, 8)} onClose={() => { if (!end && seen.length > 2) settle(); onClose(); }}>
     {end ? <div className="session-end" key="end"><Depth rooms={s.ideas.map((i) => ({ id: i.id, name: i.name, full: full.get(i.id) ?? 0 }))} label={t('What seems to be there already')} />

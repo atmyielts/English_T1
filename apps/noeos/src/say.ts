@@ -5,6 +5,8 @@ export type Words = Record<string, string>;
 let locale: Locale = 'en', words: Words = {};
 export const speaking = () => locale;
 export const speak = (l: Locale, w: Words) => { locale = l; words = w; };
+/** Words that come later, with the part of the app they belong to. */
+export const more = (w: Words) => { words = { ...words, ...w }; };
 export const t = (s: string, v?: Record<string, string | number>): string => {
   const said = words[s] ?? s;
   return v ? said.replace(/\{(\w+)\}/g, (all, k) => (k in v ? String(v[k]) : all)) : said;

@@ -35,7 +35,7 @@ jobs:
           VITE_SUPABASE_ANON_KEY: public-anon-placeholder
         run: npm --workspace apps/noeos run build
       - name: Learning rules, problems and tools
-        run: deno test --no-lock apps/noeos/test/*.test.ts
+        run: deno test -A --no-check --no-lock --unstable-sloppy-imports apps/noeos/test/*.test.ts
       - name: Buyers come back to the right service
         run: deno test --no-lock apps/platform/logic-tests/sister-services.test.ts
       - name: Noeos migrations on an isolated database (saving, limits, sharing, one person never sees another)

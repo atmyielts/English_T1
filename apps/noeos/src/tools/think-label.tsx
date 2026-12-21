@@ -39,8 +39,9 @@ export const Label: ToolView = ({ data, set, proof }) => {
       onPointerDown={(e) => { if (e.isPrimary && !e.button) { held.current = { id: s.id, moved: false }; e.currentTarget.setPointerCapture(e.pointerId); } }} onPointerMove={(e) => { const h = held.current; if (h?.id !== s.id || !e.isPrimary) return; const p = spotAt(e), b = box.current!.getBoundingClientRect(); if (!h.moved && Math.hypot((p.x - s.x) * b.width, (p.y - s.y) * b.height) < 5) return; h.moved = true; patch(s.id, p); }} onPointerUp={() => { const h = held.current; held.current = null; if (h && !h.moved) document.querySelector<HTMLElement>(`[data-spot="${s.id}"]`)?.focus(); }} onPointerCancel={() => { held.current = null; }} onKeyDown={(e) => nudge(e, s)}>{i + 1}</button>)}</div>
     <p className="soft">{spots.length ? t('Press the picture to add a point. Drag a point to move it.') : t('Press the picture where something has a name.')}</p>
     <ol className="label-names">{spots.map((s, i) => { const r = rec[s.id]; return <li key={s.id}><b>{i + 1}</b><Line data-spot={s.id} aria-label={t('Name of point {n}', { n: i + 1 })} placeholder={t('What is here?')} value={s.name} onText={(name) => patch(s.id, { name })} />{r && <span className="soft">{t('{right} of {all}', { right: r.right, all: r.n })}</span>}<button className="round" aria-label={t('Remove point {n}', { n: i + 1 })} onClick={() => set({ ...data, spots: spots.filter((x) => x.id !== s.id) })}><Icon name="close" /></button></li>; })}</ol>
+    <div><button className="btn pale small" onClick={() => add(.5, .5)}><Icon name="plus" />{t('Point')}</button></div>
     {bad && <p className="bad" role="alert">{bad}</p>}
-    <div className="tool-row"><button className="btn pale small" onClick={() => add(.5, .5)}><Icon name="plus" />{t('Point')}</button><button className="btn small" disabled={named.length < 2} onClick={() => set({ ...data, spots: named, view: 'type' })}>{t('Hide the names')}</button></div>
+    <div className="tool-row"><button className="btn small" disabled={named.length < 2} onClick={() => set({ ...data, spots: named, view: 'type' })}>{t('Hide the names')}</button></div>
   </div>;
 };
 

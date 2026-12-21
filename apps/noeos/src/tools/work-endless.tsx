@@ -24,13 +24,14 @@ const subject = (k: KindLine) => k.lang ?? k.field;
 
 export function Choose({ now, onPick, onBack }: { now?: string; onPick: (id: string) => void; onBack?: () => void }) {
   const names = fields(), called = (x: string) => names[x as Field] ?? langName(x), all = [...new Set([...(Object.keys(names) as Field[]).flatMap((f) => kindList.filter((k) => k.field === f && !k.lang)), ...kindList].map(subject))], here = kindList.find((k) => k.id === now), [on, setOn] = useState(here ? subject(here) : all[0]), [find, setFind] = useState(''), words = find.toLowerCase().split(/\s+/).filter(Boolean);
-  const list = kindList.filter((k) => (words.length ? words.every((w) => `${t(k.name)} ${k.name} ${group(k)} ${t(k.topic)} ${k.topic} ${names[k.field]} ${called(subject(k))}`.toLowerCase().includes(w)) : subject(k) === on)), topics = [...new Set(list.map(group))], [box, w] = useWide<HTMLDivElement>(), mine = here && list.includes(here) ? group(here) : topics[0], named = topics.length > 1 || words.length > 0;
-  const kinds = (x: string) => <ul>{list.filter((k) => group(k) === x).map((k) => <li key={k.id}><button aria-current={k.id === now || undefined} onClick={() => onPick(k.id)}>{t(k.name)}</button></li>)}</ul>;
+  const list = kindList.filter((k) => (words.length ? words.every((w) => `${t(k.name)} ${k.name} ${group(k)} ${t(k.topic)} ${k.topic} ${names[k.field]} ${called(subject(k))}`.toLowerCase().includes(w)) : subject(k) === on)), every = [...new Set(list.map(group))], loose = !words.length && every.length * 2 > list.length, topics = loose ? [called(on)] : every, [box, w] = useWide<HTMLDivElement>(), mine = here && list.includes(here) ? group(here) : topics[0], named = topics.length > 1 || words.length > 0;
+  // Headings with one kind under each only get in the way, so then there are none.
+  const kinds = (x: string) => <ul>{list.filter((k) => loose || group(k) === x).map((k) => <li key={k.id}><button aria-current={k.id === now || undefined} onClick={() => onPick(k.id)}>{t(k.name)}</button></li>)}</ul>;
   // On a phone the areas are closed but one, so that all of them are in sight.
   return <div className="w-choose" ref={box}>
     <label className="w-find"><Icon name="find" /><input type="search" value={find} aria-label={t('Find a kind of problem')} placeholder={t('Find: fractions, plural')} onChange={(e) => setFind(e.target.value)} /></label>
     {!words.length && <div className="w-tabs" role="group" aria-label={t('Subject')}>{all.map((x) => <button key={x} aria-pressed={x === on} onClick={() => setOn(x)}>{called(x)}</button>)}</div>}
-    <div className="w-kinds" aria-live="polite">{topics.length ? w < 440 && topics.length > 2 && !words.length ? topics.map((x) => <details key={x} open={x === mine}><summary>{x}</summary>{kinds(x)}</details>) : topics.map((x) => <section key={x} aria-label={x}>{named && <h3>{x}</h3>}{kinds(x)}</section>) : <p className="soft">{t('Nothing by that name yet. Try a shorter word.')}</p>}</div>
+    <div className="w-kinds" aria-live="polite">{topics.length ? w < 440 && topics.length > 2 && list.length > 12 && !words.length ? topics.map((x) => <details key={x} open={x === mine}><summary>{x}</summary>{kinds(x)}</details>) : topics.map((x) => <section key={x} aria-label={x}>{named && <h3>{x}</h3>}{kinds(x)}</section>) : <p className="soft">{t('Nothing by that name yet. Try a shorter word.')}</p>}</div>
     {onBack && <div className="tool-row"><button className="btn clear small" onClick={onBack}><Icon name="back" />{t('Back to the problem')}</button></div>}
   </div>;
 }

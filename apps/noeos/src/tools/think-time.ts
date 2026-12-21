@@ -89,8 +89,9 @@ export function lanes(spans: { from: number; to: number }[]): number[] {
   return out;
 }
 export type Guess = { off: number; right: boolean; /** Events the guess put on the wrong side. */ crossed: number[] };
-/** How far off a guess is. The exact year is right; on a tapped line, so is anything the eye could not tell apart. */
-export function judgeDate(guess: number, w: When, others: When[], slack = 0): Guess {
+/** How far off a guess is. The exact year is right; on a tapped line, so is anything the eye could not tell apart. A year alone is held against the year alone, even when the day is known. */
+export function judgeDate(guess: number, exact: When, others: When[], slack = 0, yearOnly = false): Guess {
+  const w: When = yearOnly ? { year: exact.year, to: exact.to && { year: exact.to.year }, about: exact.about } : exact;
   const a = at(w), b = w.to ? at(w.to) : a, years = !w.month, g = years ? Math.floor(guess + 1e-9) : guess, off = g < a ? g - a : g > (years ? b : b + .04) ? g - b : 0, by = Math.max(slack, w.about ? 5 : 0, years ? 0 : .045);
   const right = Math.abs(off) <= by, mid = middle(w), crossed = right ? [] : others.map((o, i) => [middle(o), i] as const).filter(([m]) => (m - mid) * (m - guess) < 0).map(([, i]) => i);
   return { off: right ? 0 : off, right, crossed };

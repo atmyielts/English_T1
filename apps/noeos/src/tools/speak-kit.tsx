@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState, type InputHTMLAttributes, type Ref } from 'react';
+import { useEffect, useRef, useState, type ComponentProps, type InputHTMLAttributes, type Ref } from 'react';
 import { t } from '../say';
 import { guess, LANGS, langName } from './speak-lang';
 import { tally, type Token } from './speak-align';
 import type { useReader } from './speak-voice';
+import { Grow } from '../parts';
 import './speak.css';
 // Small pieces the language and thinking tools share.
 
@@ -33,6 +34,11 @@ export function NoVoice({ reader, lang, text }: { reader: ReturnType<typeof useR
 /** An answer field on one line. Enter checks. */
 export function Line({ value, onText, onEnter, ...rest }: Omit<InputHTMLAttributes<HTMLInputElement>, 'onChange' | 'value'> & { ref?: Ref<HTMLInputElement>; value: string; onText: (s: string) => void; onEnter?: () => void }) {
   return <input className="kit-field" autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} value={value} onChange={(e) => onText(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && !e.nativeEvent.isComposing && onEnter) { e.preventDefault(); onEnter(); } }} {...rest} />;
+}
+
+/** One line of text that grows instead of hiding its end. Enter goes on, as in a line. */
+export function Long({ onText, onEnter, ...rest }: ComponentProps<typeof Grow> & { onEnter?: () => void }) {
+  return <Grow className="kit-field" onText={(x) => onText(x.replace(/\s*\n\s*/g, ' '))} onKeyDown={(e) => { if (e.key === 'Enter' && !e.nativeEvent.isComposing) { e.preventDefault(); onEnter?.(); } }} {...rest} />;
 }
 
 /** Letters somebody typed, with the wrong ones marked and the missing ones as a line. */

@@ -24,3 +24,9 @@
 @media (hover: none) { .block-menu > summary { opacity: .5; } }
 @media (max-width: 900px) { .wide-only { display: none; } .block-menu { right: -.4rem; } .block.text > .block-menu, .block.point > .block-menu, .block.head > .block-menu, .block.todo > .block-menu { display: none; } .block:focus-within > .block-menu { display: block !important; background: var(--sheet); border-radius: 99px; } .desk-top .soft { display: none; } .palette { margin-top: 1rem; } }
 @media print { .space-top, .shelf, .shell-side, .tray, .page footer, .block-menu, .idea-do, .idea-more { display: none !important; } .space { display: block; height: auto; padding: 0; } .sheet, .sheet-in { overflow: visible; height: auto; } .page { padding: 0; max-width: none; } }
+
+/* What is inside a ready subject, before it is opened. */
+.opened > p { max-width: 38rem; } .inside { width: 100%; margin: 1.2rem 0 .6rem; padding: 0; list-style: none; } .inside > li { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: .4rem 2rem; padding: 1.1rem 0; border-top: 1px solid var(--line); } .inside h2 { margin: 0; font-size: 1.15rem; line-height: 1.3; }
+.inside ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: .45rem 1.6rem; color: var(--soft); font-size: 1rem; line-height: 1.4; } @media (max-width: 700px) { .inside > li { grid-template-columns: minmax(0, 1fr); } }
+/* Paragraphs written one after another keep a paragraph's distance. */
+.block.text:has(.rich, textarea:not(:placeholder-shown)) + .block.text:has(.rich, textarea:not(:placeholder-shown)) { margin-top: .55rem; }
