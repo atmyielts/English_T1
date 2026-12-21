@@ -2,6 +2,8 @@
 import { useState } from 'react';
 import type { Tool, ToolData } from './tools/types';
 import './app/app.css';
+import './app/room.css';
+import './app/night.css';
 const files = import.meta.glob<Record<string, unknown>>('./tools/*.tsx', { eager: true });
 const all = Object.values(files).flatMap((m) => Object.values(m)).flatMap((x) => (Array.isArray(x) ? x : [x])).filter((x): x is Tool => !!x && typeof x === 'object' && 'View' in x && 'make' in x);
 function One({ tool }: { tool: Tool }) {
