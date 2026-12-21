@@ -11,14 +11,18 @@ import { answerOf, FREE_MODELS, isFree, isJob, type Lang, Refused, requestFor } 
 
 export type NoeosAiDeps = {
   user: (req: Request) => Promise<string | null>;
+  /** What their plan gives them in a day (public.noeos_ai_day). */
+  share: (user: string) => Promise<{ tier: string; day: number }>;
   /** One more call for this name in this window; not ok when there are none left. */
   take: (bucket: string, limit: number, seconds: number) => Promise<{ ok: boolean; remaining?: number }>;
   env: (name: string) => string | undefined;
   fetch: typeof fetch;
   log?: (line: Record<string, unknown>) => void;
 };
-/** For each person in a day, with and without Plus alike: nobody pays for what free capacity cannot promise. */
-export const EACH_DAY = 40;
+/** When the plan cannot be read, somebody gets what everybody gets. */
+export const EACH_DAY = 15;
+/** The part of a day that people without a plan may use together; the rest is kept for those who have one. */
+export const FREE_PART = 0.6;
 const DAY = 86_400, MOST = 2_200_000;
 const cors = {
   "Access-Control-Allow-Origin": "*",
@@ -70,7 +74,11 @@ export const createNoeosAi = (deps: NoeosAiDeps) => async (req: Request): Promis
     // What is asked must make sense before it counts.
     const { x, body: ask } = requestFor(sent.job, sent.input, lang, modelsFor(deps.env));
     if (!(await deps.take(`noeos-ai:minute:${user}`, 12, 60)).ok) return json(429, { code: "slow" });
-    const mine = await deps.take(`noeos-ai:day:${user}`, EACH_DAY, DAY);
+    const share = await deps.share(user).catch((cause) => {
+      log({ event: "noeos_ai_share", why: cause instanceof Error ? cause.message.slice(0, 200) : "unknown" });
+      return { tier: "free", day: EACH_DAY };
+    });
+    const mine = await deps.take(`noeos-ai:day:${user}`, share.day, DAY);
     if (!mine.ok) return json(429, { code: "day" });
     const base = (deps.env("OPENROUTER_BASE_URL") ?? "https://openrouter.ai/api/v1").replace(/\/+$/, "");
     const until = Date.now() + 55_000;
@@ -78,6 +86,9 @@ export const createNoeosAi = (deps: NoeosAiDeps) => async (req: Request): Promis
     for (let go = 0; go < 2; go++) {
       const left = until - Date.now();
       if (left < 6_000) break;
+      if (share.tier === "free" && !(await deps.take("noeos-ai:day:free", Math.ceil(daily * FREE_PART), DAY)).ok) {
+        return json(503, { code: "busy" });
+      }
       if (!(await deps.take("noeos-ai:day:all", daily, DAY)).ok) return json(503, { code: "busy" });
       try {
         const answer = await deps.fetch(`${base}/chat/completions`, {

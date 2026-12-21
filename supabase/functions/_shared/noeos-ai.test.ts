@@ -94,11 +94,12 @@ Deno.test("material cannot close its own box, and every job refuses nonsense", (
   same(stands("our chambers", BOOK), false);
 });
 
-const setup = (over: { env?: Record<string, string>; answers?: (() => Response)[]; user?: string | null } = {}) => {
+const setup = (over: { env?: Record<string, string>; answers?: (() => Response)[]; user?: string | null; share?: { tier: string; day: number } } = {}) => {
   const env: Record<string, string> = { OPENROUTER_API_KEY: "k", ...over.env }, taken: Record<string, number> = {}, sent: any[] = [];
   const answers = over.answers ?? [() => Response.json(reply({ hint: "Look at the river." }))];
   const run = createNoeosAi({
     user: () => Promise.resolve(over.user === undefined ? "u1" : over.user),
+    share: () => over.share ? Promise.resolve(over.share) : Promise.reject(new Error("not there")),
     take: (bucket, limit) => {
       const n = (taken[bucket] ?? 0) + 1;
       if (n > limit) return Promise.resolve({ ok: false });
@@ -152,6 +153,22 @@ Deno.test("limits: a minute, and all of Noeos together", async () => {
   const all = setup({ env: { NOEOS_AI_DAILY: "1" } });
   await all.call(HINT);
   same((await all.call(HINT)).body.code, "busy");
+});
+
+Deno.test("a plan gives its own number, and part of the day is kept for plans", async () => {
+  same((await setup({ share: { tier: "pro", day: 120 } }).call(HINT)).body.left, 119);
+  const day = setup({ share: { tier: "free", day: 2 } });
+  await day.call(HINT);
+  await day.call(HINT);
+  same((await day.call(HINT)).body.code, "day");
+  const env = { NOEOS_AI_DAILY: "5" }, count = async (tier: string) => {
+    const s = setup({ env, share: { tier, day: 50 } });
+    let n = 0;
+    while ((await s.call(HINT)).status === 200) n++;
+    return n;
+  };
+  same(await count("free"), 3);
+  same(await count("plus"), 5);
 });
 
 Deno.test("a paid model never runs by accident", () => {

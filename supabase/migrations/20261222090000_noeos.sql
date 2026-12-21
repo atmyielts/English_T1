@@ -2,13 +2,15 @@
 -- Schood account, so it is there on every device.
 --
 -- There is no edge function: the browser calls the functions below through supabase-js.
--- Three tables. People may read their own rows and nothing else; every change goes
+-- People may read their own rows and nothing else; every change goes
 -- through a function, because only a function can hold the free limit and stop two
 -- devices from overwriting each other.
 --
 --   noeos_spaces   one row per space, with everything in it except the text of books
 --   noeos_sources  books, stored once and never edited
 --   noeos_shares   a course somebody shares by link; the link cannot be guessed or listed
+--   noeos_circles  who bought Noeos Together, and the link others join it with
+--   noeos_circle_members  the up to four others who have Plus through it
 --
 -- Everything is additive. A second run changes nothing.
 
@@ -68,6 +70,25 @@ create table if not exists public.noeos_shares (
 );
 create index if not exists noeos_shares_owner_idx on public.noeos_shares (user_id, space_id);
 
+-- Noeos Together is Plus for five people: whoever bought it and four others who joined by link.
+-- The host sees the name each of them chose to give, and nothing of what they learn.
+create table if not exists public.noeos_circles (
+  user_id uuid primary key references public.users(id) on delete cascade,
+  code text not null unique check (code ~ '^[A-Za-z0-9_-]{22}$'),
+  made_at timestamptz not null default now()
+);
+create table if not exists public.noeos_circle_members (
+  -- Somebody is in one circle at a time.
+  user_id uuid primary key references public.users(id) on delete cascade,
+  host_id uuid not null references public.noeos_circles(user_id) on delete cascade,
+  -- What the host's screen calls this place; the person's own id stays private.
+  id uuid not null unique default gen_random_uuid(),
+  name text not null check (char_length(name) between 1 and 60),
+  joined_at timestamptz not null default now(),
+  check (user_id <> host_id)
+);
+create index if not exists noeos_circle_members_host_idx on public.noeos_circle_members (host_id);
+
 -- All of Schood shares one small database, and a full one stops every service. Noeos
 -- therefore takes no new spaces, books or links once its own tables reach this size.
 -- To raise it: update public.noeos_settings set room_bytes = <bytes>;
@@ -81,10 +102,13 @@ alter table public.noeos_spaces enable row level security;
 alter table public.noeos_sources enable row level security;
 alter table public.noeos_shares enable row level security;
 alter table public.noeos_settings enable row level security;
+-- No policies: circles are read through noeos_me() only.
+alter table public.noeos_circles enable row level security;
+alter table public.noeos_circle_members enable row level security;
 
-revoke all on table public.noeos_spaces, public.noeos_sources, public.noeos_shares, public.noeos_settings from public, anon, authenticated;
+revoke all on table public.noeos_spaces, public.noeos_sources, public.noeos_shares, public.noeos_settings, public.noeos_circles, public.noeos_circle_members from public, anon, authenticated;
 grant select on table public.noeos_spaces, public.noeos_sources, public.noeos_shares to authenticated;
-grant select, insert, update, delete on table public.noeos_spaces, public.noeos_sources, public.noeos_shares, public.noeos_settings to service_role;
+grant select, insert, update, delete on table public.noeos_spaces, public.noeos_sources, public.noeos_shares, public.noeos_settings, public.noeos_circles, public.noeos_circle_members to service_role;
 
 drop policy if exists "Noeos spaces read own" on public.noeos_spaces;
 create policy "Noeos spaces read own" on public.noeos_spaces for select to authenticated using (user_id = (select auth.uid()));
@@ -105,7 +129,7 @@ begin
     return;
   end if;
   relations := public.account_personal_erasure_tables();
-  foreach relation_name in array array['noeos_shares', 'noeos_sources', 'noeos_spaces'] loop
+  foreach relation_name in array array['noeos_shares', 'noeos_sources', 'noeos_spaces', 'noeos_circle_members', 'noeos_circles'] loop
     if not (relation_name = any(relations)) then
       relations := relations || relation_name;
     end if;
@@ -126,53 +150,85 @@ $$;
 
 -- --- Private helpers: no browser may call these ---------------------------------------
 
--- Whether somebody has Plus, read the way access-effective reads every Schood product: what
--- their first workspace bought, or what a teacher or centre gave them, while it is in date.
--- Noeos has no trial, so a trial row counts for nothing.
-create or replace function public.noeos_plan(p_user uuid)
-returns jsonb
+-- What somebody holds of Noeos, read the way access-effective reads every Schood product: what
+-- their first workspace bought, or what a teacher or centre gave them. Each plan is a product of
+-- its own (20261222090100). Noeos has no trial, so a trial row counts for nothing.
+create or replace function public.noeos_held(p_user uuid)
+returns table (tier text, live boolean, ends_at timestamptz)
 language sql stable security definer set search_path = ''
 as $$
-  with held as (
-    select e.is_active as on_now, e.starts_at, e.ends_at
+  with sold(tier, id) as (
+    values ('plus', '563ec036-9b76-3f8e-ae59-53a2cb46ab85'::uuid), ('pro', 'af1c9781-d448-2bff-52d4-d9f5ea8f0141'::uuid), ('together', '2a89c795-fb17-ec68-408a-fc77f04cd91a'::uuid)
+  ), held as (
+    select e.resource_id, e.is_active as on_now, e.starts_at, e.ends_at
     from public.entitlements e
     where e.tenant_id = (
         select m.tenant_id from public.tenant_memberships m
         where m.user_id = p_user and m.status = 'active'
         order by m.created_at limit 1
       )
-      and e.resource_type = 'product' and e.resource_id = '563ec036-9b76-3f8e-ae59-53a2cb46ab85'
-      and e.source is distinct from 'trial'
+      and e.resource_type = 'product' and e.source is distinct from 'trial'
     union all
-    select a.status = 'active', a.starts_at, a.expires_at
+    select a.resource_id, a.status = 'active', a.starts_at, a.expires_at
     from public.academy_entitlements a
-    where a.user_id = p_user and a.grant_type = 'product_access'
-      and a.resource_type = 'product' and a.resource_id = '563ec036-9b76-3f8e-ae59-53a2cb46ab85'
+    where a.user_id = p_user and a.grant_type = 'product_access' and a.resource_type = 'product'
+  )
+  select sold.tier,
+    coalesce(held.on_now, false) and (held.starts_at is null or held.starts_at <= now()) and (held.ends_at is null or held.ends_at > now()),
+    held.ends_at
+  from held join sold on sold.id = held.resource_id;
+$$;
+
+-- The plan that counts now: the highest one held, or Plus through somebody's Together.
+create or replace function public.noeos_plan(p_user uuid)
+returns jsonb
+language sql stable security definer set search_path = ''
+as $$
+  with own as (
+    select h.tier, h.live, h.ends_at from public.noeos_held(p_user) h
   ), live as (
-    select * from held
-    where on_now and (starts_at is null or starts_at <= now()) and (ends_at is null or ends_at > now())
+    select tier, ends_at, false as guest, case tier when 'pro' then 1 when 'together' then 2 else 3 end as place from own where live
+    union all
+    select 'plus', h.ends_at, true, 4
+    from public.noeos_circle_members m cross join lateral public.noeos_held(m.host_id) h
+    where m.user_id = p_user and h.tier = 'together' and h.live
+  ), best as (
+    select tier, guest, case when bool_or(ends_at is null) then null else max(ends_at) end as until
+    from live group by tier, guest, place order by place limit 1
   )
   select jsonb_build_object(
-    'plus', exists (select 1 from live),
-    -- Null with Plus means it has no end.
-    'until', case when not exists (select 1 from live where ends_at is null) then (select max(ends_at) from live) end,
-    'ended', case when not exists (select 1 from live) then (select max(ends_at) from held where ends_at <= now()) end
+    'tier', coalesce((select tier from best), 'free'),
+    'guest', coalesce((select guest from best), false),
+    -- Null with a plan means it has no end.
+    'until', (select until from best),
+    'ended', case when not exists (select 1 from live) then (select max(ends_at) from own where ends_at <= now()) end,
+    'host', exists (select 1 from own where live and tier = 'together')
   );
 $$;
 
 -- The numbers of docs/product/49_NOEOS.md, section 17; the same ones are in apps/noeos/src/plans.ts.
-create or replace function public.noeos_limits(p_plus boolean)
+create or replace function public.noeos_limits(p_tier text)
 returns jsonb
 language sql immutable set search_path = ''
 as $$
   select jsonb_build_object(
-    'spaces', case when p_plus then null else 3 end,       -- null: any number
-    'bytes', case when p_plus then 209715200 else 20971520 end,   -- all books together
+    'spaces', case when p_tier in ('plus', 'pro', 'together') then null else 3 end,   -- null: any number
+    'bytes', case p_tier when 'pro' then 524288000 when 'plus' then 209715200 when 'together' then 209715200 else 20971520 end,   -- all books together
+    'ai', case p_tier when 'pro' then 120 when 'plus' then 40 when 'together' then 40 else 15 end,   -- questions to AI in a day, at most
+    'shares', case p_tier when 'pro' then 100 else 20 end,   -- links open at the same time
     'space', 3145728,                                      -- one space, without its books
     'source', 8388608,                                     -- one book
-    'share', 1048576,                                      -- one shared course
-    'shares', 20                                           -- links open at the same time
+    'share', 1048576                                       -- one shared course
   );
+$$;
+
+-- For the AI (feedback-engine, /noeos), which asks with the service role: how much of a day this person has.
+create or replace function public.noeos_ai_day(p_user uuid)
+returns jsonb
+language sql stable security definer set search_path = ''
+as $$
+  select jsonb_build_object('tier', plan->>'tier', 'day', public.noeos_limits(plan->>'tier')->'ai')
+  from (select public.noeos_plan(p_user) as plan) as asked;
 $$;
 
 create or replace function public.noeos_full()
@@ -224,14 +280,21 @@ begin
   end if;
   plan := public.noeos_plan(me);
   return jsonb_build_object(
-    'plan', case when (plan->>'plus')::boolean then 'plus' else 'free' end,
-    -- Until when Plus runs (null: free, or no end), or when it ended.
+    'plan', plan->'tier',
+    -- True when it comes from somebody else's Together.
+    'guest', plan->'guest',
+    -- Until when it runs (null: free, or no end), or when it ended.
     'until', plan->'until',
     'ended', plan->'ended',
     'spaces', (select count(*) from public.noeos_spaces s where s.user_id = me and s.deleted_at is null),
     'bytes', (select coalesce(sum(b.bytes), 0) from public.noeos_sources b where b.user_id = me),
     'shares', (select count(*) from public.noeos_shares h where h.user_id = me and h.closed_at is null),
-    'limits', public.noeos_limits((plan->>'plus')::boolean)
+    'limits', public.noeos_limits(plan->>'tier'),
+    -- For whoever bought Together: the link, and who is in.
+    'circle', case when (plan->>'host')::boolean then jsonb_build_object(
+      'code', (select c.code from public.noeos_circles c where c.user_id = me),
+      'people', (select coalesce(jsonb_agg(jsonb_build_object('id', m.id, 'name', m.name) order by m.joined_at), '[]'::jsonb) from public.noeos_circle_members m where m.host_id = me)
+    ) end
   );
 end;
 $$;
@@ -286,7 +349,7 @@ begin
   if coalesce(p_rev, 0) <> coalesce(here.rev, 0) then
     return jsonb_build_object('ok', false, 'reason', 'conflict', 'rev', coalesce(here.rev, 0), 'body', null, 'deleted', true);
   end if;
-  limits := public.noeos_limits((public.noeos_plan(me)->>'plus')::boolean);
+  limits := public.noeos_limits(public.noeos_plan(me)->>'tier');
   select count(*) into used from public.noeos_spaces s where s.user_id = me and s.deleted_at is null;
   if used >= coalesce((limits->>'spaces')::integer, used + 1) then
     return jsonb_build_object('ok', false, 'reason', 'limit', 'limit', limits->'spaces', 'used', used);
@@ -338,7 +401,7 @@ begin
   if not exists (select 1 from public.noeos_spaces s where s.user_id = me and s.id = p_space and s.deleted_at is null) then
     return jsonb_build_object('ok', false, 'reason', 'no_space');
   end if;
-  limits := public.noeos_limits((public.noeos_plan(me)->>'plus')::boolean);
+  limits := public.noeos_limits(public.noeos_plan(me)->>'tier');
   select coalesce(sum(b.bytes), 0) into used from public.noeos_sources b where b.user_id = me;
   if used + size > (limits->>'bytes')::bigint then
     return jsonb_build_object('ok', false, 'reason', 'limit', 'limit', limits->'bytes', 'used', used);
@@ -455,6 +518,7 @@ declare
   copy jsonb;
   name text;
   open_links integer;
+  most integer;
   made text;
 begin
   if p_body is null or jsonb_typeof(p_body) <> 'object' or jsonb_typeof(p_body->'pages') is distinct from 'array' then
@@ -476,8 +540,9 @@ begin
     return jsonb_build_object('ok', false, 'reason', 'no_space');
   end if;
   select count(*) into open_links from public.noeos_shares h where h.user_id = me and h.closed_at is null;
-  if open_links >= 20 then
-    return jsonb_build_object('ok', false, 'reason', 'limit', 'limit', 20, 'used', open_links);
+  most := (public.noeos_limits(public.noeos_plan(me)->>'tier')->>'shares')::integer;
+  if open_links >= most then
+    return jsonb_build_object('ok', false, 'reason', 'limit', 'limit', most, 'used', open_links);
   end if;
   if public.noeos_full() then
     return jsonb_build_object('ok', false, 'reason', 'full');
@@ -545,17 +610,99 @@ begin
 end;
 $$;
 
+-- Together: a link others join with. Asking for a new one closes the old one; who is in stays in.
+create or replace function public.noeos_circle_link(p_new boolean default false)
+returns jsonb
+language plpgsql volatile security definer set search_path = ''
+as $$
+declare
+  me uuid := auth.uid();
+  wait jsonb := public.noeos_turn('circle', 20, 3600);
+  made text := translate(encode(decode(replace(gen_random_uuid()::text, '-', ''), 'hex'), 'base64'), '+/=', '-_');
+begin
+  if wait is not null then
+    return wait;
+  end if;
+  if not (public.noeos_plan(me)->>'host')::boolean then
+    return jsonb_build_object('ok', false, 'reason', 'plan');
+  end if;
+  insert into public.noeos_circles as c (user_id, code) values (me, made)
+    on conflict (user_id) do update set code = case when p_new then excluded.code else c.code end
+    returning c.code into made;
+  return jsonb_build_object('ok', true, 'code', made);
+end;
+$$;
+
+create or replace function public.noeos_circle_join(p_code text, p_name text)
+returns jsonb
+language plpgsql volatile security definer set search_path = ''
+as $$
+declare
+  me uuid := auth.uid();
+  wait jsonb;
+  host uuid;
+  called text := left(btrim(regexp_replace(coalesce(p_name, ''), '[[:cntrl:][:space:]]+', ' ', 'g')), 60);
+begin
+  if called = '' then
+    raise exception 'name_needed' using errcode = '22023';
+  end if;
+  wait := public.noeos_turn('circle', 20, 3600);
+  if wait is not null then
+    return wait;
+  end if;
+  -- The row is held, so two people cannot take the last place at once.
+  select c.user_id into host from public.noeos_circles c where c.code = p_code for update;
+  if host is null or not (public.noeos_plan(host)->>'host')::boolean then
+    return jsonb_build_object('ok', false, 'reason', 'closed');
+  end if;
+  if host = me then
+    return jsonb_build_object('ok', false, 'reason', 'own');
+  end if;
+  if exists (select 1 from public.noeos_circle_members m where m.user_id = me and m.host_id = host) then
+    return jsonb_build_object('ok', true);
+  end if;
+  if (select count(*) from public.noeos_circle_members m where m.host_id = host) >= 4 then
+    return jsonb_build_object('ok', false, 'reason', 'taken');
+  end if;
+  -- Joining another circle leaves the one before.
+  insert into public.noeos_circle_members as m (user_id, host_id, name) values (me, host, called)
+    on conflict (user_id) do update set host_id = excluded.host_id, name = excluded.name, id = gen_random_uuid(), joined_at = now();
+  return jsonb_build_object('ok', true);
+end;
+$$;
+
+-- The host takes somebody out; without an id, a person leaves the circle they are in.
+create or replace function public.noeos_circle_leave(p_id uuid default null)
+returns jsonb
+language plpgsql volatile security definer set search_path = ''
+as $$
+declare
+  me uuid := auth.uid();
+begin
+  perform public.noeos_turn('circle', null, null);
+  if p_id is null then
+    delete from public.noeos_circle_members m where m.user_id = me;
+  else
+    delete from public.noeos_circle_members m where m.host_id = me and m.id = p_id;
+  end if;
+  return jsonb_build_object('ok', true);
+end;
+$$;
+
 revoke all on function
-  public.noeos_plan(uuid), public.noeos_limits(boolean), public.noeos_full(), public.noeos_turn(text, integer, integer),
+  public.noeos_held(uuid), public.noeos_plan(uuid), public.noeos_limits(text), public.noeos_ai_day(uuid), public.noeos_full(), public.noeos_turn(text, integer, integer),
   public.noeos_me(), public.noeos_save(text, integer, jsonb), public.noeos_put_source(text, text, text, text, jsonb),
   public.noeos_drop_source(text), public.noeos_drop_space(text), public.noeos_list(timestamptz), public.noeos_get(text[]),
-  public.noeos_share(text, jsonb), public.noeos_unshare(text), public.noeos_open(text), public.noeos_forget()
+  public.noeos_share(text, jsonb), public.noeos_unshare(text), public.noeos_open(text), public.noeos_forget(),
+  public.noeos_circle_link(boolean), public.noeos_circle_join(text, text), public.noeos_circle_leave(uuid)
   from public, anon, authenticated;
 grant execute on function
   public.noeos_me(), public.noeos_save(text, integer, jsonb), public.noeos_put_source(text, text, text, text, jsonb),
   public.noeos_drop_source(text), public.noeos_drop_space(text), public.noeos_list(timestamptz), public.noeos_get(text[]),
-  public.noeos_share(text, jsonb), public.noeos_unshare(text), public.noeos_open(text), public.noeos_forget()
+  public.noeos_share(text, jsonb), public.noeos_unshare(text), public.noeos_open(text), public.noeos_forget(),
+  public.noeos_circle_link(boolean), public.noeos_circle_join(text, text), public.noeos_circle_leave(uuid)
   to authenticated;
+grant execute on function public.noeos_ai_day(uuid) to service_role;
 grant execute on function public.noeos_open(text) to anon;
 
 -- PostgREST learns about the new functions at once.

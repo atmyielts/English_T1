@@ -374,20 +374,26 @@ The lists live in the code and tests keep them true: `src/app/ways.ts`, `src/pac
 
 **On Schood:** a page at `/noeos`, a card on the front page, prices at `/pricing?product=noeos`, and Schood's own checkout, which leads back to `noeos.schood.online/desk`.
 
-**Prices.** Every way of learning is free. Plus gives more room and nothing else.
+**Prices.** Every way of learning is free. A plan gives more room, more AI, or places for the people somebody learns with. The owner confirmed Plus and asked for tiers on 2026-12-21.
 
-| | Free | Plus |
-|---|---|---|
-| **Price** | 0 | 39,000 UZS for 30 days, 390,000 UZS for 365 |
-| **Spaces** | 3 | Any number |
-| **Books** | 20 MB | 200 MB |
-| **Links to share** | 20 open | 20 open |
+| | Free | Plus | Pro | Together |
+|---|---|---|---|---|
+| **30 days** | 0 | 39,000 UZS | 79,000 UZS | 149,000 UZS |
+| **A year** | 0 | 390,000 UZS | 790,000 UZS | 1,490,000 UZS |
+| **For** | One person | One person | One person | Five people, each with Plus |
+| **Spaces** | 3 | Any number | Any number | Any number each |
+| **Books** | 20 MB | 200 MB | 500 MB | 200 MB each |
+| **Questions to AI a day, at most** | 15 | 40 | 120 | 40 each |
+| **Open links** | 20 | 20 | 100 | 20 each |
 
-- When Plus ends, everything stays and can be changed. Only new spaces and books above the free size are refused.
-- A teacher or a centre can give Plus as a seat or a voucher. There is no trial, because the free plan does that job.
+- When a plan ends, everything stays and can be changed. Only new spaces and books above the free size are refused.
+- Each plan is a product of its own in Schood's catalogue. If somebody holds two, the bigger one counts and both run at the same time.
+- Together: the buyer sends a link, and up to four people take a place with their own Schood account. The buyer sees the names they gave and nothing of what they learn, can take somebody out, and can make a new link. The page is `/join/<code>`.
+- AI runs on free models that all of Schood shares: 400 questions a day for all of Noeos. People without a plan may use at most 60% of them together, so the rest is there for those who paid. **Before Pro sells in numbers, AI needs a paid model and a higher `NOEOS_AI_DAILY`**: four busy Pro accounts could use up a day.
+- A teacher or a centre can give a plan as a seat or a voucher. There is no trial, because the free plan does that job.
 - One space holds up to 3 MB, one book 8 MB, one shared course 1 MB.
 
-**The ceiling.** Schood's database allows 500 MB and used about 308 MB on 2026-12-17. The row in `noeos_settings` stops new spaces, books and links once all of Noeos takes 100 MB. Work that is already there still saves, and the app keeps everything on the device. One full Plus account is 200 MB. The owner decided on 2026-12-21 to launch on the free plan and move to Supabase Pro when marketing starts: **raise `room_bytes` that same day**.
+**The ceiling.** Schood's database allows 500 MB and used about 308 MB on 2026-12-17. The row in `noeos_settings` stops new spaces, books and links once all of Noeos takes 100 MB. Work that is already there still saves, and the app keeps everything on the device. One full Plus account is 200 MB and one full Pro account 500 MB, so the promise is only safe while few people fill theirs. The owner decided on 2026-12-21 to launch on the free plan and move to Supabase Pro when marketing starts: **raise `room_bytes` that same day**.
 
 **Where it is**
 

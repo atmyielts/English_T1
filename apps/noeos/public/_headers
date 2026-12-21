@@ -24,5 +24,10 @@
   X-Robots-Tag: noindex
   Referrer-Policy: no-referrer
 
+/join/*
+  X-Robots-Tag: noindex
+  ! Referrer-Policy
+  Referrer-Policy: no-referrer
+
 /sitemap.xml
   X-Robots-Tag: noindex

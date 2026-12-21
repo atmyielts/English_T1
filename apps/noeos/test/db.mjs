@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { PGlite } from '@electric-sql/pglite';
-import { NOEOS_PRODUCT_ID } from '../src/plans.ts';
+import { NOEOS_PRODUCTS } from '../src/plans.ts';
 
 export const migration = (name) => readFileSync(new URL(`../../../supabase/migrations/${name}`, import.meta.url), 'utf8');
 export const noeos = migration('20261222090000_noeos.sql'), plans = migration('20261222090100_noeos_plans.sql');
@@ -12,8 +12,8 @@ export const counter = migration('20261030160000_schood_ai_system_and_public_rou
 export const db = new PGlite();
 export const [ann, ben, cy, dee, eve] = ['1', '2', '3', '4', '5'].map((n) => `${n.repeat(8)}-${n.repeat(4)}-4${n.repeat(3)}-8${n.repeat(3)}-${n.repeat(12)}`);
 export const home = (user) => user.replace(/^./, 'a');
-export const FUNCTIONS = ['noeos_me', 'noeos_save', 'noeos_put_source', 'noeos_drop_source', 'noeos_drop_space', 'noeos_list', 'noeos_get', 'noeos_share', 'noeos_unshare', 'noeos_open', 'noeos_forget'];
-export const PRIVATE = ['noeos_plan', 'noeos_limits', 'noeos_full', 'noeos_turn'];
+export const FUNCTIONS = ['noeos_me', 'noeos_save', 'noeos_put_source', 'noeos_drop_source', 'noeos_drop_space', 'noeos_list', 'noeos_get', 'noeos_share', 'noeos_unshare', 'noeos_open', 'noeos_forget', 'noeos_circle_link', 'noeos_circle_join', 'noeos_circle_leave'];
+export const PRIVATE = ['noeos_held', 'noeos_ai_day', 'noeos_plan', 'noeos_limits', 'noeos_full', 'noeos_turn'];
 
 /** Runs a query as somebody: a person's id, or null for a visitor without an account. */
 export const as = (who, sql, params = []) => db.transaction(async (tx) => {
@@ -23,7 +23,7 @@ export const as = (who, sql, params = []) => db.transaction(async (tx) => {
 });
 /** Calls a function by its argument names, as supabase-js does. */
 export const rpc = async (who, name, args = {}) => {
-  const keys = Object.keys(args), cast = { p_body: 'jsonb', p_ids: 'text[]', p_since: 'timestamptz' };
+  const keys = Object.keys(args), cast = { p_body: 'jsonb', p_ids: 'text[]', p_since: 'timestamptz', p_id: name === 'noeos_circle_leave' ? 'uuid' : undefined };
   const rows = await as(who, `select public.${name}(${keys.map((k, i) => `${k} => $${i + 1}${cast[k] ? `::${cast[k]}` : ''}`).join(', ')}) as value`,
     keys.map((k) => (cast[k] === 'jsonb' && args[k] !== null ? JSON.stringify(args[k]) : args[k])));
   return rows[0].value;
@@ -34,10 +34,10 @@ export const save = (who, p_id, p_rev, p_body) => rpc(who, 'noeos_save', { p_id,
 export const book = (who, p_id, p_space, p_body, p_kind = 'text') => rpc(who, 'noeos_put_source', { p_id, p_space, p_title: 'A book', p_kind, p_body: { id: p_id, text: p_body } });
 /** How many bytes the account counts for a book with this text. */
 export const weight = (p_id, text) => Buffer.byteLength(`{"id": "${p_id}", "text": "${text}"}`);
-/** Gives or changes Plus the way the checkout does: one entitlement for the buyer's own workspace. */
-export const plus = (who, ends, { source = 'click', active = true } = {}) => db.query(`insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, is_active, starts_at, ends_at, source)
+/** Gives or changes a plan the way the checkout does: one entitlement for the buyer's own workspace. */
+export const plus = (who, ends, { source = 'click', active = true, tier = 'plus' } = {}) => db.query(`insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, is_active, starts_at, ends_at, source)
   values ($1, $2, 'product', $3, $4, now() - interval '40 days', now() + $5::interval, $6)
-  on conflict (tenant_id, resource_type, resource_id) do update set is_active = excluded.is_active, ends_at = excluded.ends_at, source = excluded.source`, [who, home(who), NOEOS_PRODUCT_ID, active, ends, source]);
+  on conflict (tenant_id, resource_type, resource_id) do update set is_active = excluded.is_active, ends_at = excluded.ends_at, source = excluded.source`, [who, home(who), NOEOS_PRODUCTS[tier], active, ends, source]);
 /** Lets the minute pass. */
 export const later = () => db.exec('delete from public.ai_rate_limits');
 

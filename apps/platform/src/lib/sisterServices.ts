@@ -1,6 +1,6 @@
 // Schood's sister services: they have their own name, colour and address, and are sold here like every other
 // service. This file knows which products and plans are whose, how each one looks on this site, and where its
-// buyers go. Kleon: migration 20261221110000_company_kleon_plans. Noeos: 20261222090100_noeos_plans.
+// buyers go. Kleon: migration 20261221110000_company_kleon_plans. Noeos: 20261222090100_noeos_plans, one product for each of its plans.
 type WithMetadata = { metadata?: unknown } | null | undefined;
 
 export type SisterKey = 'kleon' | 'noeos';
@@ -34,6 +34,12 @@ export const sisterOf = (item: WithMetadata): Sister | null => {
 
 export const isKleon = (item: WithMetadata): boolean => sisterOf(item)?.key === 'kleon';
 export const isNoeos = (item: WithMetadata): boolean => sisterOf(item)?.key === 'noeos';
+
+/** How a service with several products is shown on the front page: one of them speaks for all, the others say `home: false`. */
+export const homeOf = (item: WithMetadata): false | { name?: string; description?: string } | undefined => {
+  const home = record(item?.metadata).home;
+  return home === false ? false : home && typeof home === 'object' ? (home as { name?: string; description?: string }) : undefined;
+};
 
 /** Where Click sends a sister service's buyer after paying: the page they came from, on that service only. Null for any other plan. */
 export const sisterRedirectUrl = (plan: WithMetadata, returnTo: string): string | null => {

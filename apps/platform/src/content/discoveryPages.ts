@@ -911,7 +911,7 @@ const pages: DiscoveryPageConfig[] = [
       'Every way of learning is free. Plus gives you more room.',
     ],
     primaryCta: { label: 'Open Noeos', href: 'https://noeos.schood.online', description: 'Start free. Your Schood account keeps your spaces together on all your devices.', external: true },
-    secondaryCta: { label: 'See prices', href: '/pricing?product=noeos', description: 'Free holds 3 spaces and 20 MB of books. Plus holds any number of spaces and 200 MB. Nothing else is different.' },
+    secondaryCta: { label: 'See prices', href: '/pricing?product=noeos', description: 'Every way of learning is free. Plus, Pro and Together give more room, more AI and places for five people.' },
     highlights: [
       { value: 'Free', label: 'every way of learning', detail: 'With 3 spaces and 20 MB of books. You pay only when you want more room.' },
       { value: '4', label: 'things an idea remembers', detail: 'You met it, recalled it, used it, explained it. Reading alone counts for nothing.' },
@@ -930,14 +930,14 @@ const pages: DiscoveryPageConfig[] = [
       'Learn a subject from your own books, in your own order.',
     ],
     faq: [
-      { question: 'What does Noeos cost?', answer: 'Every way of learning is free, with up to 3 spaces and 20 MB of books. Noeos Plus is 39,000 UZS for 30 days or 390,000 UZS for a year, the price of ten months. It gives you any number of spaces and 200 MB of books.' },
+      { question: 'What does Noeos cost?', answer: 'Every way of learning is free, with up to 3 spaces and 20 MB of books. For 30 days, Plus is 39,000 UZS with any number of spaces and 200 MB, Pro is 79,000 UZS with 500 MB and the most AI, and Together is 149,000 UZS: Plus for five people. A year costs as much as ten months.' },
       { question: 'Does it use AI?', answer: 'Only when you ask it to. Problems, checking and your plan are worked out by rules. AI can explain another way, listen to your explanation, draft a course, read a photographed page or talk with you. It can be wrong, and you can switch it off.' },
       { question: 'What happens when Plus ends?', answer: 'You keep everything and can go on learning and changing it. You only cannot add new spaces or books above the free size.' },
       { question: 'Which languages does Noeos speak?', answer: 'English, Russian and Uzbek, with the ready subjects in all three. The books and notes you bring can be in any language.' },
     ],
     relatedLinks: [
       { label: 'Try it on one page', href: 'https://noeos.schood.online/#try', description: 'Read five sentences, close the book, and see what came back.', external: true },
-      { label: 'Noeos Plus', href: '/pricing?product=noeos', description: 'Compare a month and a year.' },
+      { label: 'Noeos plans', href: '/pricing?product=noeos', description: 'Compare Plus, Pro and Together.' },
       { label: 'Schood English', href: '/english', description: 'Seven English skills on one learning path.' },
     ],
     appName: 'Noeos',

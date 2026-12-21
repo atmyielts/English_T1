@@ -337,10 +337,13 @@ export const PricingPage: React.FC = () => {
     return t('pricing.error.selectedNotFound');
   }, [catalogLoading, error, explicitRequested, productParam, selectedProduct, t]);
 
-  const selectedPlans = useMemo(
-    () => (selectedProduct ? plansByProduct.get(selectedProduct.id) ?? [] : []),
-    [plansByProduct, selectedProduct],
-  );
+  // Noeos sells each of its plans as a product of its own; whoever comes for Noeos sees them side by side, a month first.
+  const selectedOffers = useMemo(() => {
+    const shown = !selectedProduct ? [] : isNoeos(selectedProduct) ? products.filter(isNoeos) : [selectedProduct];
+    const offers = shown.flatMap((product) => (plansByProduct.get(product.id) ?? []).map((plan) => ({ product, plan })));
+    return shown.length > 1 ? offers.sort((a, b) => Number(a.plan.duration_days ?? 0) - Number(b.plan.duration_days ?? 0)) : offers;
+  }, [plansByProduct, products, selectedProduct]);
+  const selectedPlans = useMemo(() => selectedOffers.map(({ plan }) => plan), [selectedOffers]);
   const selectedIsBundle = selectedProduct ? isBundleProduct(selectedProduct) : false;
   const selectedIsSchoodAi = isSchoodAi(selectedProduct);
   const selectedSister = sisterOf(selectedProduct);
@@ -860,7 +863,7 @@ export const PricingPage: React.FC = () => {
               </div>
             ) : (
               <div className="mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {selectedPlans.map((p) => renderPlanCard(selectedProduct, p))}
+                {selectedOffers.map(({ product, plan }) => renderPlanCard(product, plan))}
               </div>
             )}
           </div>

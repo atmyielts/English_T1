@@ -812,7 +812,7 @@ export const uz: Partial<Record<TranslationKey, string>> = {
   "pricing.bundle.noTrial": "Complete tariflarida bepul sinov yo‘q. Ichidagi har bir xizmatning o‘z bepul sinovi bor.",
   "pricing.schoodAi.noTrial": "Schood AI’da bepul sinov muddati yo‘q.",
   "pricing.kleon.noTrial": "Kleon’da sinov muddati yo‘q va kerak ham emas: avval hammasini sozlang, tarifni vakansiya ochayotganda tanlaysiz.",
-  "pricing.noeos.noTrial": "Noeos’ga sinov muddati kerak emas: bepul boshlang, ko‘proq joy kerak bo‘lganda Plus’ni tanlang.",
+  "pricing.noeos.noTrial": "Noeos’ga sinov muddati kerak emas: bepul boshlang, ko‘proq joy, ko‘proq AI yoki hamrohlar kerak bo‘lganda reja tanlang.",
   "examFamily.badge": "Imtihon oilalari",
   "examFamily.title": "Imtihoningiz uchun hammasi bir joyda",
   "examFamily.desc": "Har bir imtihonda to‘liq mock testlar uchun simulyator, kundalik mashqlar uchun practice, strategiya uchun playbook va ularni birga ochadigan Complete tarifi bor.",

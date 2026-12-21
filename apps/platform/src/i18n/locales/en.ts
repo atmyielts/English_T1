@@ -815,7 +815,7 @@ export const en = {
   "pricing.bundle.noTrial": "Complete plans have no free trial. Each service inside offers its own trial.",
   "pricing.schoodAi.noTrial": "Schood AI has no free trial.",
   "pricing.kleon.noTrial": "Kleon has no trial, and needs none: set everything up first and choose a plan when you open a vacancy.",
-  "pricing.noeos.noTrial": "Noeos needs no trial: start free, and choose Plus when you want more room.",
+  "pricing.noeos.noTrial": "Noeos needs no trial: start free, and choose a plan when you want more room, more AI or company.",
   "examFamily.badge": "Exam families",
   "examFamily.title": "Everything for your exam in one place",
   "examFamily.desc": "Each exam has a simulator for full mock tests, practice for daily drills, a playbook for strategy, and a Complete plan that unlocks them together.",

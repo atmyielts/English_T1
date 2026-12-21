@@ -20,7 +20,7 @@ import { discoveryPageCards, getDiscoveryPageForProductSlug } from '../content/d
 import { ExamFamilyCards } from '../components/platform/ExamFamilyCards';
 import { useI18n } from '../i18n';
 import { SisterDot, SisterEdge } from '../lib/sister';
-import { isNoeos, sisterOf, SISTERS } from '../lib/sisterServices';
+import { homeOf, isNoeos, sisterOf, SISTERS } from '../lib/sisterServices';
 import { guideRequest } from '../lib/guideClient';
 import { guideCopy } from '../components/guide/copy';
 
@@ -602,10 +602,11 @@ export const HomePage: React.FC = () => {
           ) : null}
 
           <div className="mt-8 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
-            {products.map((product) => {
+            {products.filter((product) => homeOf(product) !== false).map((product) => {
               const meta = metaValue(product);
+              const home = homeOf(product);
               const hasAccess = entitlements.has(product.id);
-              const shortDesc = meta.short_description ?? product.description ?? t('home.service.fallbackDesc');
+              const shortDesc = (home && home.description) ?? meta.short_description ?? product.description ?? t('home.service.fallbackDesc');
               const tagline = meta.tagline ?? '';
               const discoveryPath = getDiscoveryPageForProductSlug(productSlug(product));
               const sister = sisterOf(product);
@@ -619,7 +620,7 @@ export const HomePage: React.FC = () => {
                       {typeLabel(product.type)}
                     </div>
                   </div>
-                  <div className="mt-3 text-lg font-bold text-gray-900">{product.name}<SisterDot of={sister} /></div>
+                  <div className="mt-3 text-lg font-bold text-gray-900">{(home && home.name) ?? product.name}<SisterDot of={sister} /></div>
                   {tagline ? <div className="text-sm text-gray-600 mt-1">{tagline}</div> : null}
                   <div className="text-sm text-gray-600 mt-3">{shortDesc}</div>
 

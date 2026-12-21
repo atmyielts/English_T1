@@ -29,7 +29,7 @@ const ways = (s: string) => s.split(';').map((x) => x.trim()).filter(Boolean);
 const own = (key: string): string | undefined => { const s = t(key); return s === key ? undefined : s; };
 /** Every way to say what a word means. */
 export const senses = ([word, en]: Meant): string[] | undefined => { const s = own(`${word} = ${en}`); return s === undefined ? undefined : ways(s); };
-export const gloss = (word: string, en: string): string => senses([word, en])?.[0] ?? en;
+export const gloss = (word: string, en: string): string => senses([word, en])?.[0]?.split('|')[0] ?? en;
 /** The word after a number: 5, "yablok". The number is not in it. */
 export function counted(n: number, word: string, one: string, many: string): string {
   const s = own(`${word} = ${one}|${many}`)?.split('|'); if (!s) return n === 1 ? one : many;
@@ -38,7 +38,9 @@ export function counted(n: number, word: string, one: string, many: string): str
 /** One of several things that belong together: my room, your room, her room. */
 export const oneOf = (word: string, all: string[], i: number): string => own(`${word} = ${all.join('|')}`)?.split('|')[i]?.trim() ?? all[i];
 
-const parts = (s: string, forms: string[]): string[] => ways(s).flatMap((way) => { let whole = true; const at = (i: string) => { const x = forms[Number(i) - 1]?.trim(); if (!x) whole = false; return x ?? ''; }, said = way.replace(/\{(\d+)\}\/\{(\d+)\}/g, (_, a, b) => (at(a) === at(b) ? at(a) : `${at(a)}/${at(b)}`)).replace(/\{(\d+)\}/g, (_, i) => at(i)); return whole ? [said] : []; });
+/** Two forms at once: he/she. What they share is said once: "шёл/шла пешком". */
+const both = (a: string, b: string): string => { const x = a.split(' '), y = b.split(' '), end: string[] = []; if (a === b) return a; while (x.length > 1 && y.length > 1 && x.at(-1) === y.at(-1)) { end.unshift(x.pop()!); y.pop(); } return [`${x.join(' ')}/${y.join(' ')}`, ...end].join(' '); };
+const parts = (s: string, forms: string[]): string[] => ways(s).flatMap((way) => { let whole = true; const at = (i: string) => { const x = forms[Number(i) - 1]?.trim(); if (!x) whole = false; return x ?? ''; }, said = way.replace(/\{(\d+)\}\/\{(\d+)\}/g, (_, a, b) => both(at(a), at(b))).replace(/\{(\d+)\}/g, (_, i) => at(i)); return whole ? [said] : []; });
 /** What stands in [ ] is a hint for when no time is said: "I [usually] read", but "every day I read". */
 const hints = (way: string, time: boolean, all?: boolean): string[] => [...new Set([way.replace(/\[([^\]]*)\]/g, time ? '' : '$1'), ...(all ? [way.replace(/\[[^\]]*\]/g, ''), way.replace(/[[\]]/g, '')] : [])].map((x) => x.replace(/ {2,}/g, ' ').trim()))];
 const orders = (list: string[]): string[] => (list.length < 2 ? [list.join('')] : list.flatMap((x, i) => orders([...list.slice(0, i), ...list.slice(i + 1)]).map((y) => `${x} ${y}`)));

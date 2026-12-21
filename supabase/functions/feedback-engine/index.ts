@@ -19,6 +19,11 @@ const noeosAi = () => {
   const sb = createClient(getEnv("SUPABASE_URL"), getEnv("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
   return createNoeosAi({
     user: async (req) => (await authUser(sb, req))?.userId ?? null,
+    share: async (user) => {
+      const { data, error } = await sb.rpc("noeos_ai_day", { p_user: user });
+      if (error || typeof data?.day !== "number") throw new Error(`noeos_ai_day: ${error?.message ?? "no answer"}`);
+      return data as { tier: string; day: number };
+    },
     take: async (bucket, limit, seconds) => {
       const { data, error } = await sb.rpc("ai_rate_take", { p_bucket: bucket, p_limit: limit, p_window_seconds: seconds });
       if (error) throw new Error(`ai_rate_take: ${error.message}`);

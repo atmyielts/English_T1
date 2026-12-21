@@ -9,7 +9,7 @@ const says: Record<PublicPage, [title: string, text: string]> = {
   '/ways': ['Ways of learning, step by step | Noeos', 'An exam by a date, a language from zero, problems of one kind, a piece of music: each has its own stages and its own ordinary day.'],
   '/subjects': ['Ready subjects with endless problems | Noeos', 'Algebra, calculus, chance, motion, chemistry, Turkish, Korean, German, English and JavaScript: a map, explanations and fresh problems, free.'],
   '/tools': ['Learning tools: graphs, dictation, timelines, proofs | Noeos', 'Vanishing steps, dictation, timelines, spot the mistake, chemical balancing, coding exercises and more, all on your own page.'],
-  '/prices': ['Prices | Noeos', 'Every way of learning is free. Plus gives you more room: any number of spaces and 200 MB of books.'],
+  '/prices': ['Prices | Noeos', 'Every way of learning is free. Plus, Pro and Together give more room for books, more AI, and places for five people.'],
   '/questions': ['Questions and answers | Noeos', 'How Noeos works, where the problems come from, what happens without a connection and how to take your work with you.'],
   '/privacy': ['Privacy | Noeos', 'What Noeos keeps, where it is, and how to remove it.'],
 };

@@ -4,7 +4,8 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { noeos, plans, db, ann, ben, cy, dee, eve, home, FUNCTIONS, PRIVATE, as, rpc, refused, space, save, book, weight, plus, later } from './db.mjs';
-import { checkoutUrl, EACH, FREE, NOEOS_PLANS, NOEOS_PRODUCT_ID, PLUS } from '../src/plans.ts';
+import { checkoutUrl, EACH, LIMITS, NOEOS_PLANS, NOEOS_PRODUCTS } from '../src/plans.ts';
+const FREE = LIMITS.free, PLUS = LIMITS.plus, NOEOS_PRODUCT_ID = NOEOS_PRODUCTS.plus;
 
 let passed = 0;
 const check = async (name, run) => { await later(); await run(); passed += 1; console.log(`PASS: ${name}`); };
@@ -19,26 +20,26 @@ try {
     assert.equal((await db.query('select amount from public.plans where id = $1', [NOEOS_PLANS[0].id])).rows[0].amount, 40000, 'a price edited later stays');
     assert.equal(Number((await db.query('select room_bytes from public.noeos_settings')).rows[0].room_bytes), 200000000);
     await db.query('update public.plans set amount = $2 where id = $1', [NOEOS_PLANS[0].id, NOEOS_PLANS[0].amount]);
-    assert.deepEqual((await db.query('select public.account_personal_erasure_tables() as t')).rows[0].t, ['user_profiles', 'noeos_shares', 'noeos_sources', 'noeos_spaces']);
+    assert.deepEqual((await db.query('select public.account_personal_erasure_tables() as t')).rows[0].t, ['user_profiles', 'noeos_shares', 'noeos_sources', 'noeos_spaces', 'noeos_circle_members', 'noeos_circles']);
   });
 
   await check('the catalogue and src/plans.ts say the same', async () => {
     const id = (s) => createHash('md5').update(s).digest('hex').replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/, '$1-$2-$3-$4-$5');
-    assert.equal(NOEOS_PRODUCT_ID, id('schood-product:noeos'));
-    const { rows } = await db.query("select id, metadata->>'slug' as slug, name, amount, duration_days as days from public.plans where product_id = $1 order by amount", [NOEOS_PRODUCT_ID]);
-    assert.deepEqual(rows, NOEOS_PLANS.map((p) => ({ id: p.id, slug: p.slug, name: p.name, amount: p.amount, days: p.days })));
+    assert.deepEqual(NOEOS_PRODUCTS, { plus: id('schood-product:noeos'), pro: id('schood-product:noeos-pro'), together: id('schood-product:noeos-together') });
+    const { rows } = await db.query("select id, metadata->>'slug' as slug, product_id as product, metadata->'noeos'->>'tier' as tier, name, amount, duration_days as days from public.plans where metadata ? 'noeos' order by days, amount");
+    assert.deepEqual(rows, NOEOS_PLANS.map((p) => ({ id: p.id, slug: p.slug, product: NOEOS_PRODUCTS[p.tier], tier: p.tier, name: p.name, amount: p.amount, days: p.days })));
     for (const p of NOEOS_PLANS) assert.equal(p.id, id(`schood-plan:${p.slug}`));
-    assert.equal(NOEOS_PLANS[1].amount, NOEOS_PLANS[0].amount * 10);
-    for (const [on, want] of [[false, FREE], [true, PLUS]]) {
+    for (const p of NOEOS_PLANS.filter((x) => x.days === 365)) assert.equal(p.amount, NOEOS_PLANS.find((x) => x.tier === p.tier && x.days === 30).amount * 10);
+    for (const [on, want] of Object.entries(LIMITS)) {
       const said = (await db.query('select public.noeos_limits($1) as l', [on])).rows[0].l;
       assert.deepEqual(said, { ...want, ...EACH });
     }
-    const url = new URL(checkoutUrl(NOEOS_PLANS[0].id, 'https://noeos.schood.online/desk?a=1'));
+    const url = new URL(checkoutUrl(NOEOS_PLANS[0], 'https://noeos.schood.online/desk?a=1'));
     assert.deepEqual([url.origin + url.pathname, url.searchParams.get('returnTo'), url.searchParams.get('product')], ['https://schood.online/checkout', 'https://noeos.schood.online/desk?a=1', 'noeos']);
   });
 
   await check('a new person is free, with nothing used', async () => {
-    assert.deepEqual(await rpc(ann, 'noeos_me'), { plan: 'free', until: null, ended: null, spaces: 0, bytes: 0, shares: 0, limits: { ...FREE, ...EACH } });
+    assert.deepEqual(await rpc(ann, 'noeos_me'), { plan: 'free', guest: false, circle: null, until: null, ended: null, spaces: 0, bytes: 0, shares: 0, limits: { ...FREE, ...EACH } });
     assert.deepEqual(await rpc(ann, 'noeos_list'), []);
     assert.deepEqual(await rpc(ann, 'noeos_get', { p_ids: ['nothing1'] }), []);
   });
@@ -143,6 +144,65 @@ try {
     await db.query('update public.entitlements set is_active = true, ends_at = null where user_id = $1 and resource_id = $2', [cy, NOEOS_PRODUCT_ID]);
     const me = await rpc(cy, 'noeos_me');
     assert.deepEqual([me.plan, me.until], ['plus', null], 'without an end');
+  });
+
+  await check('Pro is the highest, and what AI may take follows the plan', async () => {
+    const day = async (who) => (await db.query('select public.noeos_ai_day($1) as d', [who])).rows[0].d;
+    assert.deepEqual(await day(cy), { tier: 'plus', day: 40 });
+    await plus(cy, '30 days', { tier: 'pro' });
+    const me = await rpc(cy, 'noeos_me');
+    assert.deepEqual([me.plan, me.limits.bytes, me.limits.shares, me.circle], ['pro', LIMITS.pro.bytes, 100, null]);
+    assert.ok(me.until, 'the end of Pro, not of the endless Plus');
+    assert.deepEqual(await day(cy), { tier: 'pro', day: 120 });
+    await plus(cy, '-1 day', { tier: 'pro' });
+    assert.equal((await rpc(cy, 'noeos_me')).plan, 'plus', 'the smaller one goes on');
+    await db.query('update public.entitlements set is_active = false where user_id = $1', [cy]);
+    assert.deepEqual(await day(cy), { tier: 'free', day: 15 });
+  });
+
+  await check('Together gives Plus to four others, by a link, for as long as it runs', async () => {
+    const join = (who, p_code, p_name = 'Somebody') => rpc(who, 'noeos_circle_join', { p_code, p_name });
+    assert.equal((await rpc(dee, 'noeos_circle_link')).reason, 'plan');
+    await plus(dee, '30 days', { tier: 'together' });
+    assert.deepEqual((await rpc(dee, 'noeos_me')).circle, { code: null, people: [] });
+    const { code } = await rpc(dee, 'noeos_circle_link');
+    assert.equal((await rpc(dee, 'noeos_circle_link')).code, code, 'the same link until a new one is asked for');
+    assert.equal((await join(dee, code)).reason, 'own');
+    assert.equal((await join(eve, 'x'.repeat(22))).reason, 'closed');
+    await refused(join(eve, code, '   '), /name_needed/);
+    assert.deepEqual(await join(eve, code, '  Eve\n K '), { ok: true });
+    assert.deepEqual(await join(eve, code), { ok: true }, 'a second press changes nothing');
+    const guest = await rpc(eve, 'noeos_me'), host = await rpc(dee, 'noeos_me');
+    assert.deepEqual([guest.plan, guest.guest, guest.until, guest.circle], ['plus', true, host.until, null]);
+    assert.deepEqual([host.plan, host.guest, host.circle.people.map((p) => p.name)], ['together', false, ['Eve K']]);
+    assert.ok(!JSON.stringify(host).includes(eve), 'the host never gets another person’s id');
+    await refused(as(dee, 'select * from public.noeos_circle_members'), /permission denied/);
+
+    for (const n of [1, 2, 3]) {
+      const who = `${String(n).repeat(8)}-0000-4000-8000-000000000000`;
+      await db.query('insert into public.users values ($1)', [who]);
+      assert.equal((await join(who, code, `Friend ${n}`)).ok, true);
+    }
+    assert.equal((await join(cy, code)).reason, 'taken', 'five people and no more');
+    const people = (await rpc(dee, 'noeos_me')).circle.people;
+    await rpc(cy, 'noeos_circle_leave', { p_id: people[1].id });
+    assert.equal((await rpc(dee, 'noeos_me')).circle.people.length, 4, 'only the host takes somebody out');
+    await rpc(dee, 'noeos_circle_leave', { p_id: people[1].id });
+    const fresh = await rpc(dee, 'noeos_circle_link', { p_new: true });
+    assert.notEqual(fresh.code, code);
+    assert.equal((await join(cy, code)).reason, 'closed', 'the old link is dead');
+    assert.equal((await join(cy, fresh.code)).ok, true);
+    await rpc(cy, 'noeos_circle_leave');
+    assert.equal((await rpc(cy, 'noeos_me')).plan, 'free');
+
+    await plus(dee, '-1 day', { tier: 'together' });
+    assert.deepEqual([(await rpc(eve, 'noeos_me')).plan, (await rpc(dee, 'noeos_me')).plan], ['free', 'free']);
+    assert.equal((await join(cy, fresh.code)).reason, 'closed');
+    await plus(dee, '30 days', { tier: 'together' });
+    assert.equal((await rpc(eve, 'noeos_me')).plan, 'plus', 'buying it again brings everybody back');
+    await db.query("delete from public.users where id::text like '%-0000-4000-8000-000000000000'");
+    await db.query('delete from public.entitlements where user_id = $1', [dee]);
+    await rpc(eve, 'noeos_circle_leave');
   });
 
   await check('a deleted space frees its place, takes its books and links along, and other devices hear of it', async () => {

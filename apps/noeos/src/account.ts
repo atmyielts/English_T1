@@ -3,9 +3,10 @@ import { useSyncExternalStore } from 'react';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { clean, full, lean, type Body } from './lean';
 import { merge } from './merge';
+import type { Limits, Tier } from './plans';
 import { become, getState, mark, note, onChange, receive, type Source, type Space } from './store';
 
-export type Me = { plan: 'free' | 'plus'; until?: string | null; ended?: string | null; spaces: number; bytes: number; limits: { spaces: number | null; bytes: number } };
+export type Me = { plan: Tier; /** Plus through somebody else's Together. */ guest?: boolean; until?: string | null; ended?: string | null; spaces: number; bytes: number; limits: Limits; circle?: { code: string | null; people: { id: string; name: string }[] } | null };
 export type Account = { /** undefined until the first look; '' when nobody is signed in. */ user: string | undefined; name: string; email: string; me?: Me; /** The last time everything was safe in the account. */ saved?: number; offline?: boolean };
 let account: Account = { user: undefined, name: '', email: '' };
 const heard = new Set<() => void>(), set = (a: Partial<Account>) => { account = { ...account, ...a }; heard.forEach((f) => f()); };
