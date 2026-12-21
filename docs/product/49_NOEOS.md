@@ -345,6 +345,21 @@ Each stage must earn the next. There are no dates, because each ends on a result
 
 Noeos is its own app, `apps/noeos`, at noeos.schood.online. It works on the device without an account. Signing in with a Schood account keeps the same spaces on every device.
 
+**What somebody can do in it**
+
+| | |
+|---|---|
+| **Ways of learning** | Each has stages. The app knows from what a person has shown which stage they are in, and says what to do today |
+| **Ready subjects** | Open as the person's own pages, with a first check of up to ten questions that finds where to start |
+| **Endless problems** | Made on the device from rules, not taken from a bank. A wrong answer is recognised by the mistake that leads to it, and named |
+| **Mistakes** | The same mistake is kept under one name wherever it happens, and closes after two right answers alone |
+| **Map and forecast** | What stands on what, what is ready to begin, what will be left on the day of the exam |
+| **Tools** | Dictation, shadowing, ear training, timelines, arguments, checking your own steps, balancing reactions, code with tests, and more |
+| **Make your own** | A problem with letters instead of numbers becomes endless. A small page of HTML and JavaScript becomes a tool, boxed in without the network or the notes |
+| **Take out, bring in** | Markdown, Anki cards and a whole Noeos file go out; Markdown, text, PDF and Noeos files come in |
+
+The lists live in the code and tests keep them true: `src/app/ways.ts`, `src/packs/index.ts`, `src/kinds/index.ts`, `src/tools/index.ts`. How a kind, a pack or a tool is made is in `apps/noeos/BUILD.md`; how it is said in Russian and Uzbek, in `apps/noeos/TRANSLATING.md`. No part of it uses AI.
+
 **On Schood:** a page at `/noeos`, a card on the front page, prices at `/pricing?product=noeos`, and Schood's own checkout, which leads back to `noeos.schood.online/desk`.
 
 **Prices.** Every way of learning is free. Plus gives more room and nothing else.
@@ -369,6 +384,8 @@ Noeos is its own app, `apps/noeos`, at noeos.schood.online. It works on the devi
 | **Tables and functions** | `supabase/migrations/20261222090000_noeos.sql` |
 | **Product and plans** | `supabase/migrations/20261222090100_noeos_plans.sql`. The app's copy is `apps/noeos/src/plans.ts`, and the test keeps the two equal |
 | **Database test** | `node apps/noeos/test/db.test.mjs` (no Docker needed) |
+| **One account on two devices** | `node apps/noeos/test/two-devices.mjs`: the app in two browsers against the real rules |
+| **Learning rules, problems, subjects, tools** | `deno test -A --no-check --no-lock --unstable-sloppy-imports apps/noeos/test/*.test.ts` |
 
 Change a price in the admin panel, in `plans.ts` and on the `/noeos` page in `discoveryPages.ts`.
 
