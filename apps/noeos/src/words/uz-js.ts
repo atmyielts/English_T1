@@ -558,7 +558,7 @@ export default {
   'The name is printed only when the price is more than {b}': 'Nom faqat narx shartga mos kelganda chiqadi: > {b}',
   '{b} isn’t more than {b}': '{b} > {b} noto‘g‘ri: chegaraning o‘zi kirmaydi',
   'The name is printed, not the price': 'Narx emas, nom chiqariladi',
-  'It should print {out}, but it doesn’t. The line “return total;” stands in the wrong place. Where does it belong: before the loop, inside it or after it?\n```\n{code}\n```': 'U {out} chiqarishi kerak, lekin chiqarmaydi. “return total;” qatori noto‘g‘ri joyda turibdi. Uning o‘rni qayerda? before (sikldan oldin), inside (ichida) yoki after (keyin) deb yozing\n```\n{code}\n```',
+  'It should print {out}, but it doesn’t. The line “return total;” stands in the wrong place. Where does it belong: before the loop, inside it or after it?\n```\n{code}\n```': 'U {out} chiqarishi kerak, lekin chiqarmaydi. “return total;” qatori noto‘g‘ri joyda turibdi. Uning o‘rni qayerda: sikldan oldin, sikl ichida yoki sikldan keyin?\n```\n{code}\n```',
   'It should print {out}, but it doesn’t. Write the wrong line correctly\n```\n{code}\n```': 'U {out} chiqarishi kerak, lekin chiqarmaydi. Xato qatorni to‘g‘rilab yozing\n```\n{code}\n```',
   'So it belongs after the loop': 'Demak, uning o‘rni sikldan keyin',
   'What is missing? It should print {out}\n```\n{code}\n```': 'Nima yetishmayapti? U {out} chiqarishi kerak\n```\n{code}\n```',
@@ -604,4 +604,8 @@ export default {
   'Here there is no error, so catch is skipped': 'Bu yerda xato yo‘q, shuning uchun catch o‘tkazib yuboriladi',
   'finally always runs': 'finally doim bajariladi',
   'The error is caught, so the catch part runs too': 'Xato ushlanadi, shuning uchun catch qismi ham bajariladi',
+  'i goes on to {next}, and that is too big, so the loop ends there': 'Keyin i {next} bo‘ladi, bu chegaradan katta, shuning uchun sikl shu yerda tugaydi',
+  'after|after it|after the loop|below|below the loop|outside|outside the loop|behind the loop': 'sikldan keyin|keyin|undan keyin|sikl tugagach|sikl tugagandan keyin|sikldan so‘ng|so‘ng|undan so‘ng|siklning ortida|sikl ortida|pastda|sikl ostida|sikldan pastda|siklning tagida|tashqarida|sikldan tashqarida|siklning tashqarisida|sikl tashqarisida',
+  'before|before the loop': 'sikldan oldin|oldin|undan oldin|sikldan avval|avval|sikldan ilgari|sikl oldida|siklning oldida|oldida|yuqorida|sikldan yuqorida|sikl ustida',
+  'inside|inside it': 'ichida|sikl ichida|siklning ichida|uning ichida|ichkarida|sikl ichkarisida',
 } as Record<string, string>;

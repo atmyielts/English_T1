@@ -6,6 +6,7 @@ add a language and a part (`words.ts ru maths`) to get the missing sentences as 
 - Part `app` goes to `src/words/ru.ts` and `src/words/uz.ts`. Any other part goes to `src/words/ru-<part>.ts`. Each file is `export default { 'English': 'Перевод', … } as Record<string, string>;`
 - Keys are copied exactly, with the same curly quotes, dashes and `{slots}`. Every slot in the key must be in the translation, spelled the same. Slots can move.
 - `"idea|ideas"` is a counted word. Russian gives three forms: `'идея|идеи|идей'`. Uzbek gives one form twice: `'fikr|fikr'`. The number is put before it.
+- Meanings and sentences in Turkish, Korean and German come from tables of whole forms: `'ev = house'`, `'elma = apple|apples'`, `'read/reads/read/reading'`, `'I came|you came|…'`. How each key is written is said at the top of `src/engine/reader.ts`. A key such as `'after|after it|…'` holds answers people type: give every natural one, the best first, split by `|`.
 - Never change formulas, numbers, code, or words of the language being taught (Turkish in `tr`, Korean in `ko`, German in `de`, English examples in `en`). Translate the explanation around them. In Russian maths a decimal comma is used in prose; leave numbers in slots alone.
 
 ## Voice

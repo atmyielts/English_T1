@@ -13,6 +13,8 @@
 //                                             after ";". A way that asks for a form the verb doesn't have is left out. {7}/{8}
 //                                             is written once when both are the same. What stands in [ ] is only said when the
 //                                             sentence has no time in it: 'я [обычно] {1}', but "каждый день я …".
+//   to be       'I am ready|you are ready|…' is the same kind of pattern. The word it is about brings its own forms:
+//                                             'yorgun = tired' → 'устал|устала|устали|…', in the order the pattern calls them.
 //   the order   '{who} {verb} {rest}' and '{who} {verb} {rest} {time}' → '{time} {who} {verb} {rest}'.
 //
 // When one of them isn't translated yet, the whole sentence stays English.

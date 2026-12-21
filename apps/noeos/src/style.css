@@ -30,7 +30,7 @@ input, textarea { border: 0; background: none; width: 100%; padding: 0; } input:
 .icon { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .round { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 99px; flex: none; transition: transform .16s var(--press), background-color .2s ease; } .round:active { transform: scale(.95); }
 @media (hover: hover) and (pointer: fine) { .btn:hover { box-shadow: var(--float); } .btn.pale:hover, .btn.clear:hover, .round:hover { background: var(--line); box-shadow: none; } }
-.brand { display: inline-flex; align-items: center; gap: .5rem; font-size: 1.55rem; font-weight: 640; letter-spacing: -.055em; line-height: 1; } .brand img { width: 2.5rem; height: auto; } .brand small { font: 450 .84rem/1 var(--text); letter-spacing: -.01em; color: var(--soft); padding-left: .15rem; transform: translateY(.12rem); }
+.brand { display: inline-flex; align-items: center; gap: .5rem; font-size: 1.55rem; font-weight: 640; letter-spacing: -.055em; line-height: 1; } .brand img { width: 2.5rem; height: auto; } .brand small { white-space: nowrap; font: 450 .84rem/1 var(--text); letter-spacing: -.01em; color: var(--soft); padding-left: .15rem; transform: translateY(.12rem); }
 
 /* What is known: one slim bar for each idea. */
 .depth { display: flex; gap: 4px; height: 8rem; width: 100%; } .depth > * { flex: 1; min-width: 0; max-width: 3.4rem; } .depth i { display: grid; height: 100%; border-radius: 10px; background: var(--hush); overflow: hidden; transition: background-color .25s ease; } .depth b { border-radius: 10px; background: var(--aqua); transform-origin: bottom; transition: transform .9s var(--settle); }

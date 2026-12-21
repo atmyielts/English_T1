@@ -816,4 +816,5 @@ export default {
   'Write the word with its right ending': 'So‘zni to‘g‘ri qo‘shimchasi bilan yozing',
   'The ending can’t simply be added here. {why}': 'Bu yerda qo‘shimchani shunchaki qo‘shib bo‘lmaydi. {why}',
   'Look at the last two letters of the word. {why}': 'So‘zning oxirgi ikki harfiga qarang. {why}',
+  'Questions': 'Savollar',
 } as Record<string, string>;
