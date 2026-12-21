@@ -6,10 +6,12 @@ import type { Home as HomeData, Interview, WaitingApproval } from '../types.ts';
 import { Actions, Button, Dialog, Form, Go, Input, Prose, Tag, useAct, Wait } from '../ui.tsx';
 import { Packs } from './Packs.tsx';
 import { Bars, Facts, Nothing, Page, Panel, Progress, useRead, useWork } from './parts.tsx';
+import { PlanNote } from './Paid.tsx';
 
 export default function Home() {
   const { t, day } = useSpeak(), { home, pipeline, hr, to } = useWork(), mine = useRead<{ interviews: Interview[] }>('interviews/mine');
   return <Page title={t('w.home.title')} lead={day(new Date())} actions={pipeline && home.data && !home.data.fresh && <>{<Go to={to('people?add=1')}>{t('w.people.add')}</Go>}{hr && <Go to={to('vacancies?new=1')} tone="main">{t('w.vac.new')}</Go>}</>}>
+    {hr && <PlanNote/>}
     <Wait of={home}>{home.data && (home.data.fresh && hr ? <Fresh/> : <Board data={home.data} mine={mine.data?.interviews ?? []}/>)}</Wait>
   </Page>;
 }

@@ -27,8 +27,9 @@ interface I18n {
   number(value: number, options?: Intl.NumberFormatOptions): string;
 }
 const Context = createContext<I18n | null>(null);
-export function I18nProvider<K extends string>({catalogs, children}: {catalogs: Catalogs<K>; children: React.ReactNode}) {
-  const [locale, setState] = useState<Locale>(initialLocale);
+/** `initial` fixes the starting language, for pages whose address already says which one it is. */
+export function I18nProvider<K extends string>({catalogs, initial, children}: {catalogs: Catalogs<K>; initial?: Locale; children: React.ReactNode}) {
+  const [locale, setState] = useState<Locale>(() => initial ?? initialLocale());
   useEffect(() => { document.documentElement.lang = locale; }, [locale]);
   const setLocale = useCallback((next: Locale) => {
     setState(next);

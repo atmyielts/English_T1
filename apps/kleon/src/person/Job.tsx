@@ -3,6 +3,7 @@ import '../site/site.css';
 import '../content.css';
 import './person.css';
 import React, { useEffect, useState } from 'react';
+import { SITE } from '../address.ts';
 import { api } from '../api.ts';
 import { useSpeak, type Speak } from '../i18n/index.ts';
 import { Wordmark } from '../mark.tsx';
@@ -55,9 +56,30 @@ function Apply({ page }: { page: PublicVacancy }) {
   </section>;
 }
 
+/** A search result of its own: the job and the employer, and for job search the facts we are sure of. */
+function useSearch(page: PublicVacancy | null) {
+  const { t, say } = useSpeak();
+  useEffect(() => {
+    if (!page) return;
+    const { vacancy: { title, branch, about, currency, opened_at, slug }, company, open } = page, employer = company?.name ?? '', meta = document.querySelector('meta[name=description]') ?? document.head.appendChild(Object.assign(document.createElement('meta'), { name: 'description' }));
+    document.title = [title, employer, branch].filter(Boolean).join(', ');
+    meta.setAttribute('content', (say(about.summary) || `${title}. ${employer}`).slice(0, 170));
+    const canonical = document.head.appendChild(Object.assign(document.createElement('link'), { rel: 'canonical', href: `${SITE}/j/${slug}` })), facts = document.createElement('script');
+    // Only an open vacancy whose place and first day we know: anything guessed would mislead people.
+    if (open && employer && branch && opened_at && currency === 'UZS') {
+      const safe = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;'), part = (name: string, text: string) => text ? `<p><b>${safe(name)}</b></p><p>${safe(text).replace(/\n+/g, '<br>')}</p>` : '';
+      facts.type = 'application/ld+json';
+      facts.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'JobPosting', title, datePosted: opened_at.slice(0, 10), directApply: true, hiringOrganization: { '@type': 'Organization', name: employer }, jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: branch, addressCountry: 'UZ' } },
+        description: `<p>${safe(say(about.summary))}</p>${part(t('job.duties'), say(about.duties))}${part(t('job.conditions'), say(about.conditions))}${part(t('job.hard'), say(about.hard_parts))}${part(t('job.need'), about.requirements.map((row) => say(row.text)).join('\n'))}` });
+      document.head.append(facts);
+    }
+    return () => { canonical.remove(); facts.remove(); };
+  }, [page, t, say]);
+}
+
 export function Job({ slug }: { slug: string }) {
   const speak = useSpeak(), { t, say } = speak, page = useLoad<PublicVacancy>(`public/kleon/vacancies/${encodeURIComponent(slug)}`, { auth: false }), data = page.data;
-  useEffect(() => { if (data) document.title = `${data.vacancy.title}, ${data.company?.name ?? ''}`; }, [data]);
+  useSearch(data);
   const { about } = data?.vacancy ?? {}, facts = data ? [['job.pay', pay(speak, data.vacancy)], ['job.schedule', about?.schedule], ['job.place', data.vacancy.branch]] as const : [];
   return <div className="person"><Top company={data?.company ?? null}/><main id="main"><Wait of={page}>{data && about && <>
     <header className="job-top"><h1>{data.vacancy.title}</h1>{about.summary && <p>{say(about.summary)}</p>}

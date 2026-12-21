@@ -1,5 +1,6 @@
 // A month of made-up hiring at a made-up company, played through the real API with a clock
 // that moves. Nothing here is a real person, company or result.
+import { KLEON_PLANS, KLEON_PRODUCT_ID } from '../../../packages/company-core/src/kleon-plans.ts';
 import { installKleon } from '../../../supabase/functions/company/kleon/fake.ts';
 import type { FakeDb } from '../../../supabase/functions/company/testing.ts';
 import bank from '../src/packs/bank.ts';
@@ -29,6 +30,8 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
 
   db.rows('users').push(...Object.values(PERSONAS).map((persona) => ({ id: persona.id, role: persona.name === 'Schood staff' ? 'admin' : 'user' })));
   db.rows('company_orgs').push({ id: ORG_ID, name: 'Samo Group (demo)', industry: 'retail', size_band: '201-1000', city: 'Tashkent', contact_phone: null, billing_email: null, tax_id: null, status: 'pilot', seats_limit: 0, tests_limit: null, tests_used: 0, contract_ends_at: null, settings: { locale: 'ru' }, created_by: PERSONAS.owner.id, created_at: at(-40).toISOString() });
+  db.tables.plans = KLEON_PLANS.map((plan) => ({ id: plan.id, product_id: KLEON_PRODUCT_ID, name: plan.name, amount: plan.amount, currency: 'UZS', duration_days: plan.days, is_active: true, metadata: { kleon: { tier: plan.tier, open_vacancies: plan.open } } }));
+  db.rows('entitlements').push({ id: crypto.randomUUID(), user_id: PERSONAS.owner.id, resource_type: 'product', resource_id: KLEON_PRODUCT_ID, is_active: true, source: 'click', starts_at: null, ends_at: at(21).toISOString(), value: { plan_id: KLEON_PLANS.find((plan) => plan.slug === 'kleon-team-30')!.id } });
   delete db.tables.kleon_settings; installKleon(db); // The company's settings row, which Postgres fills in by itself.
   db.rows('company_departments').push({ id: crypto.randomUUID(), org_id: ORG_ID, name: 'Warehouse' }, { id: crypto.randomUUID(), org_id: ORG_ID, name: 'Shops' });
   db.rows('company_members').push(...PEOPLE.map((person, index) => ({ id: member(index + 1), org_id: ORG_ID, user_id: person.id, email: `${person.role}@preview.local`, full_name: person.name, role: person.role, department_id: null, job_role: 'general', status: 'active', seat: false, level: null, level_score: null, level_source: null, level_at: null, target_level: null, target_date: null, consent_at: at(-39).toISOString(), invited_at: at(-40).toISOString(), joined_at: at(-39).toISOString() })));

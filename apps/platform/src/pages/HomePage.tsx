@@ -19,6 +19,7 @@ import {
 import { discoveryPageCards, getDiscoveryPageForProductSlug } from '../content/discoveryPages';
 import { ExamFamilyCards } from '../components/platform/ExamFamilyCards';
 import { useI18n } from '../i18n';
+import { isKleon, KleonDot, KleonEdge } from '../lib/kleon';
 import { guideRequest } from '../lib/guideClient';
 import { guideCopy } from '../components/guide/copy';
 
@@ -607,13 +608,14 @@ export const HomePage: React.FC = () => {
               const tagline = meta.tagline ?? '';
               const discoveryPath = getDiscoveryPageForProductSlug(productSlug(product));
               return (
-                <div key={product.id} className="rounded-3xl border border-gray-900 bg-white/85 p-6 flex flex-col">
+                <div key={product.id} className="relative overflow-hidden rounded-3xl border border-gray-900 bg-white/85 p-6 flex flex-col">
+                  {isKleon(product) ? <KleonEdge /> : null}
                   <div className="flex items-center justify-between">
                     <div className="text-xs font-semibold uppercase tracking-wider text-gray-700">
                       {typeLabel(product.type)}
                     </div>
                   </div>
-                  <div className="mt-3 text-lg font-bold text-gray-900">{product.name}</div>
+                  <div className="mt-3 text-lg font-bold text-gray-900">{product.name}{isKleon(product) ? <KleonDot /> : null}</div>
                   {tagline ? <div className="text-sm text-gray-600 mt-1">{tagline}</div> : null}
                   <div className="text-sm text-gray-600 mt-3">{shortDesc}</div>
 
@@ -628,7 +630,7 @@ export const HomePage: React.FC = () => {
                       }}
                       className="flex-1 px-3 py-2 rounded-full bg-[#0f172a] text-white font-semibold flex items-center justify-center gap-2"
                     >
-                      {hasAccess ? t('home.service.cta.open') : t('home.service.cta.pricingTrial')}
+                      {hasAccess ? t('home.service.cta.open') : t(isKleon(product) ? 'home.service.cta.prices' : 'home.service.cta.pricingTrial')}
                       <ArrowUpRight size={16} />
                     </button>
                     <button
@@ -699,7 +701,8 @@ export const HomePage: React.FC = () => {
           <div className="mt-6 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
             {discoveryPageCards.map((page) => {
               return (
-                <div key={`landing-${page.key}`} className="rounded-2xl border border-gray-900/20 bg-white/90 p-4">
+                <div key={`landing-${page.key}`} className="relative overflow-hidden rounded-2xl border border-gray-900/20 bg-white/90 p-4">
+                  {page.key === 'kleon' ? <KleonEdge /> : null}
                   <div className="text-[11px] uppercase tracking-wider font-semibold text-gray-500">{page.label}</div>
                   <div className="mt-2 text-sm font-semibold text-gray-900">{page.title}</div>
                   <div className="mt-2 text-sm text-gray-600">{page.description}</div>
@@ -723,6 +726,7 @@ export const HomePage: React.FC = () => {
           <div>{t('home.footer.platform')}</div>
           <div className="flex items-center gap-4">
             <span>{t('home.footer.account')}</span>
+            <a href="/kleon" className="underline underline-offset-2">Kleon</a>
             <button onClick={() => navigate('/contact')} className="underline underline-offset-2">
               {t('common.contactSupport')}
             </button>

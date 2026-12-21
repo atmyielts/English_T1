@@ -103,6 +103,11 @@ begin
   assert not has_function_privilege('anon', 'public.kleon_erase_candidate(uuid,uuid)', 'execute'), 'erasing is for the server';
   assert not has_function_privilege('authenticated', 'public.kleon_replace_media(uuid,text,text)', 'execute'), 'and so is moving files';
 
+  -- Sold in Schood's catalogue, once, however often the migration runs.
+  assert (select count(*) from products where metadata->>'slug' = 'kleon' and status = 'active') = 1, 'one product';
+  assert (select count(*) from plans where product_id = md5('schood-product:kleon')::uuid and is_active) = 6, 'six plans';
+  assert (select bool_and(yearly.amount = monthly.amount * 10) from plans yearly join plans monthly on monthly.metadata->'kleon' = yearly.metadata->'kleon' where yearly.duration_days = 365 and monthly.duration_days = 30), 'a year costs ten months';
+
   -- A company that leaves takes everything with it.
   delete from company_orgs where id = org;
   assert not exists (select 1 from kleon_candidates) and not exists (select 1 from kleon_plans), 'nothing is left behind';

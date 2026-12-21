@@ -1,8 +1,8 @@
 # 48. Kleon: the full plan
 
 **Address:** kleon.schood.online
-**Status:** plan written 2026-12-19, first version built 2026-12-20, courses added 2026-12-21 (section 9a). Not released.
-**Owner decisions so far:** a full service of its own, for any industry, named Kleon and part of Schood: same account, its own pages. Company English stops being a separate service and becomes part of it. Companies set their own curriculum, timetable and durations. English is a ready module. It is a service, not a pilot: no offers, limits or prices appear anywhere unless the owner sets them.
+**Status:** plan written 2026-12-19, first version built 2026-12-20, courses added 2026-12-21 (section 9a). Live since 2026-12-21. Prices and search pages added the same day (sections 10 and 10a).
+**Owner decisions so far:** a full service of its own, for any industry, named Kleon and part of Schood: same account, its own pages. Company English stops being a separate service and becomes part of it. Companies set their own curriculum, timetable and durations. English is a ready module. It is a service, not a pilot: no offers, limits or prices appear anywhere unless the owner sets them. On 2026-12-21 the owner asked for Kleon to be sold like every other Schood service and left the prices to us.
 
 Tags: `[ASSUMPTION]` is our judgement, not a fact. `[LAWYER]` needs a written answer from an Uzbek lawyer. Law and competitor pages were read on 2026-12-19 and must be rechecked before launch. An independent review checked this plan against the code and the law texts, and its 20 findings are included.
 
@@ -447,7 +447,7 @@ Integrations, ask the handbook, optional webcam stills, several legal entities, 
 
 | Part | State |
 |---|---|
-| **Site** | Ten pages in English, Russian and Uzbek, for companies and for applicants |
+| **Site** | Eleven pages in English, Russian and Uzbek, for companies and for applicants |
 | **Learn** | Lessons in pages: text, steps, pictures, sound, files, cards, right and wrong, check questions, written tasks. Films play in the page from YouTube, Google Drive, Vimeo, Rutube, Loom or a direct address; YouTube and direct films can stop for a question and can be required viewing. Every lesson reports time, first answers and what people wrote |
 | **Courses** | Lessons and quizzes in sections, as one way through. The learner gets a course page (what they will learn, contents, how far they are), a player with the whole course beside the lesson, private notes, transcripts and files, quizzes marked at once with an explanation for every question, and as many tries as they like. At the end: a certificate with a number anyone can check, a page that prints on one sheet, and an expiry date if the company wants one. A course can be a hiring step, a part of the first days, or given to someone with a date. The company builds it from its library, walks through it as a learner, and sees who is learning, who is late, whose certificate ran out and where people stop |
 | **Test** | Ten question types, with pictures and films; tests drawn by skill; a room with a clock, a map, marks to come back to and a last look; written answers marked by a person; the company tries its own test; results by question; questions pasted from Excel; English as an adaptive step |
@@ -479,11 +479,39 @@ Reminders before a certificate runs out; courses for staff who never applied thr
 
 ## 10. Selling it
 
-Packages, prices, trials and limits are the owner's decision. None are written in the product or on its site.
+Kleon is a product in Schood's own catalogue: schood.online/pricing, /plans, /kleon and the front page show it, the same checkout sells it, and paying leads back to the workspace.
+
+| Plan | Vacancies open at once | 30 days, UZS | A year, UZS |
+|---|---|---|---|
+| **Start** | 2 | 490,000 | 4,900,000 |
+| **Team** | 10 | 990,000 | 9,900,000 |
+| **Network** | Any number | 2,500,000 | 25,000,000 |
+
+The amounts repeat the steps Schood already charges education centres. A year costs ten months. Every plan has every feature.
+
+**The rule.** Setting up a workspace, lessons, tests and packs needs no plan. Opening a vacancy does.
+- When a plan ends, nobody new can apply. People already in the process, and new employees in their first days, go on. Nothing is deleted.
+- A plan belongs to the owner or HR admin who bought it and counts across every workspace they run.
+- The checkout only moves one end date, so Kleon reads the payments: each plan counts for the days it was bought for, the largest first. A month of Network on top of a year of Start gives one month of Network.
+- A workspace Schood activates by contract needs no plan.
+- A free trial or a voucher does not open vacancies.
+- Making all six plans inactive in the admin panel takes Kleon off sale and lifts the rule. Prices can be changed there too; the site and the workspace follow. The search texts and the pages' first paint come from `packages/company-core/src/kleon-plans.ts`, so change that file as well.
+
+Code: `supabase/functions/company/kleon/plan.ts`, migration `20261221110000_company_kleon_plans.sql`.
 
 Prices others publish, for reference: about $1 per test (TheyTest), about $400 per client a month (Jobster), 2.9 million UZS for 20 users (Rivojy).
 
 Staff can set how many applicants one workspace may receive. It is off unless someone sets it.
+
+---
+
+## 10a. Being found
+
+- Every public page is written as plain HTML when the site is built, in three languages with an address each: `/how`, `/ru/how`, `/uz/how`. Old `?lang=` links still work.
+- Each page has its own title, description, share picture, canonical address, language links and facts for search engines. All of it is in `apps/kleon/src/site/head.ts`.
+- Open vacancies carry job-search facts (JobPosting) when their place and opening day are known.
+- Workspaces, applicants' pages, invitations and certificates stay out of search.
+- Unknown addresses answer 404.
 
 ---
 

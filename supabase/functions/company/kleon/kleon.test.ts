@@ -3,6 +3,8 @@ import { routes as connect } from '../connect.ts';
 import { routes } from '../kleon.ts';
 import { createCompanyHandler } from '../handler.ts';
 import { FakeDb, noAi, TEST_ENV, testHandler } from '../testing.ts';
+import { KLEON_PLANS, KLEON_PRODUCT_ID } from '../../../../packages/company-core/src/kleon-plans.ts';
+import { running } from './plan.ts';
 import { installKleon } from './fake.ts';
 import { cleanQuestion } from './model.ts';
 import { addDays, calendar, freeSlots, workingDay } from './schedule.ts';
@@ -553,4 +555,90 @@ Deno.test('kleon: a test used as a quiz leaves out what only a person can mark',
   assertEquals(page.sections[1].items[0].questions, 3);
   const asked = async (body: object) => (await org('POST', `library/tests/${test}/try`, { body })).questions.map((row: Any) => row.type);
   assertEquals([(await asked({})).includes('written'), (await asked({ quiz: true })).includes('written')], [true, false]);
+});
+
+/** A workspace nobody at Schood activated, with Kleon on sale. */
+function shop() {
+  const world = setup();
+  for (const org of world.db.rows('company_orgs')) org.status = 'pilot';
+  world.db.tables.plans = KLEON_PLANS.map((plan) => ({ id: plan.id, product_id: KLEON_PRODUCT_ID, name: plan.name, amount: plan.amount, currency: 'UZS', duration_days: plan.days, is_active: true, metadata: { kleon: { tier: plan.tier, open_vacancies: plan.open } } }));
+  const buy = (n: number, slug: string, change: Record<string, unknown> = {}) => { world.db.rows('entitlements').push({ id: crypto.randomUUID(), user_id: user(n), resource_type: 'product', resource_id: KLEON_PRODUCT_ID, is_active: true, source: 'click', starts_at: null, ends_at: '2027-02-10T00:00:00.000Z', value: { plan_id: KLEON_PLANS.find((plan) => plan.slug === slug)!.id }, ...change }); };
+  const ready = async () => {
+    const { vacancy } = await world.org('POST', 'library/import', { body: PACK });
+    await world.org('POST', 'library/approve', { body: { source: PACK.source } });
+    await world.org('PATCH', `vacancies/${vacancy}`, { body: { manager_id: member(3) } });
+    return vacancy as string;
+  };
+  const open = (id: string, expect = 200) => world.org('POST', `vacancies/${id}/status`, { body: { action: 'open' }, expect });
+  return { ...world, buy, ready, open };
+}
+Deno.test('kleon plans: everything can be set up without one, only opening a vacancy needs it', async () => {
+  const world = shop(), vacancy = await world.ready();
+  assertEquals((await world.open(vacancy, 402)).code, 'plan_needed');
+  // A trial, a voucher or someone else's purchase is not a paid plan of this company.
+  world.buy(2, 'kleon-team-30', { source: 'trial' }); world.buy(2, 'kleon-team-30', { source: 'partner_voucher' }); world.buy(4, 'kleon-team-30'); world.buy(5, 'kleon-team-30');
+  world.buy(2, 'kleon-team-30', { ends_at: '2027-01-01T00:00:00.000Z' }); world.buy(2, 'kleon-team-30', { is_active: false });
+  await world.open(vacancy, 402);
+  world.buy(1, 'kleon-start-30');
+  assertEquals((await world.open(vacancy)).vacancy.status, 'open');
+  const { cover, plans } = await world.org('GET', 'plan');
+  assertEquals([cover.covered, cover.by, cover.name, cover.limit, cover.used], [true, 'plan', 'Kleon Start', 2, 1]);
+  assertEquals(plans.length, 6);
+  await world.org('GET', 'plan', { user: MANAGER, expect: 403 });
+});
+Deno.test('kleon plans: the number of open vacancies is kept, over every workspace of the buyer', async () => {
+  const world = shop(), first = await world.ready();
+  world.buy(1, 'kleon-start-30');
+  await world.open(first);
+  world.db.rows('kleon_vacancies').push({ id: crypto.randomUUID(), org_id: OTHER, status: 'open' });
+  const { vacancy } = await world.org('POST', `vacancies/${first}/copy`, { expect: 200 });
+  await world.open(vacancy.id);
+  world.db.rows('company_members').push({ id: member(9), org_id: OTHER, user_id: OWNER, role: 'owner', status: 'active' });
+  await world.org('POST', `vacancies/${vacancy.id}/status`, { body: { action: 'pause' } });
+  const refused = await world.open(vacancy.id, 409);
+  assertEquals([refused.code, refused.limit, refused.used], ['plan_full', 2, 2]);
+  world.buy(2, 'kleon-network-30');
+  await world.open(vacancy.id);
+});
+Deno.test('kleon plans: when one ends nobody new comes in, and people already in go on', async () => {
+  const world = shop(), id = await world.ready();
+  world.buy(1, 'kleon-start-30');
+  const { vacancy } = await world.open(id), ann = await apply(world, vacancy.slug);
+  assertEquals((await world.call('GET', `public/kleon/vacancies/${vacancy.slug}`)).open, true);
+  world.later(24 * 40);
+  assertEquals((await world.call('GET', `public/kleon/vacancies/${vacancy.slug}`)).open, false);
+  assertEquals((await world.call('GET', `public/kleon/jobs/${ORG}`)).vacancies, []);
+  await world.call('POST', `public/kleon/vacancies/${vacancy.slug}/apply`, { body: { ...person, phone: '90 765 43 21' }, expect: 409 });
+  await ann.me('/steps/learn', { action: 'done', learnt: LEARNT });
+});
+Deno.test('kleon plans: off sale means no rule, and a contract covers without a plan', async () => {
+  const world = shop(), id = await world.ready();
+  for (const plan of world.db.rows('plans')) plan.is_active = false;
+  assertEquals((await world.call('GET', 'public/kleon/plans')).plans, []);
+  await world.open(id);
+  for (const plan of world.db.rows('plans')) plan.is_active = true;
+  assertEquals((await world.org('GET', 'plan')).cover.covered, false);
+  world.db.rows('company_orgs')[0].status = 'active';
+  assertEquals((await world.org('GET', 'plan')).cover.by, 'contract');
+});
+Deno.test('kleon plans: the catalogue and the migration say the same', async () => {
+  const sql = await Deno.readTextFile(new URL('../../../migrations/20261221110000_company_kleon_plans.sql', import.meta.url));
+  for (const plan of KLEON_PLANS) assert(sql.includes(`('${plan.slug}', '${plan.tier}', '${plan.name}', ${plan.amount}, ${plan.days}, ${plan.open ?? 'null'},`), plan.slug);
+});
+
+Deno.test('kleon plans: every plan counts for the days it was bought for, the largest first', async () => {
+  const day = 86_400_000, row = (limit: number | null, from: number, days: number) => ({ limit, name: String(limit), from: from * day, days }), at = (rows: Parameters<typeof running>[0], when: number) => { const found = running(rows, when * day); return found && [found.name, found.until / day]; };
+  const year = [row(2, 0, 365), row(null, 10, 30)];
+  assertEquals([at(year, 5), at(year, 10), at(year, 39), at(year, 40), at(year, 394), at(year, 395)], [['2', 365], ['null', 40], ['null', 40], ['2', 395], ['2', 395], null]);
+  assertEquals(at([row(10, 0, 30), row(2, 5, 30)], 20), ['10', 30]);
+  assertEquals(at([row(2, 0, 30), row(2, 20, 30)], 25), ['2', 60]);
+  assertEquals(at([row(2, 0, 30), row(2, 100, 30)], 50), null);
+  // The checkout says "Network until next year"; the payments say one month of it.
+  const world = shop(), plan = (slug: string) => KLEON_PLANS.find((one) => one.slug === slug)!, paid = (slug: string, from: string) => world.db.rows('payments').push({ id: crypto.randomUUID(), user_id: user(1), product_id: KLEON_PRODUCT_ID, plan_id: plan(slug).id, status: 'paid', granted_at: from, grant_completed_at: from, entitlement_terms: { duration_days: plan(slug).days } });
+  world.buy(1, 'kleon-network-30', { ends_at: '2028-02-20T00:00:00.000Z' });
+  const before = (await world.org('GET', 'plan')).cover;
+  assertEquals([before.name, before.limit], ['Kleon Network', null]);
+  paid('kleon-start-365', '2026-11-01T00:00:00.000Z'); paid('kleon-network-30', '2026-11-05T00:00:00.000Z');
+  const { cover } = await world.org('GET', 'plan');
+  assertEquals([cover.name, cover.limit], ['Kleon Start, 1 year', 2]);
 });

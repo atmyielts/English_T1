@@ -1,2 +1,13 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="description" content="Kleon teaches, tests and welcomes new staff for any job: lessons, tests, interviews, offers and the first days in one place."/><meta name="theme-color" content="#fafafa"/><link rel="icon" type="image/svg+xml" href="/icon.svg"/><link rel="manifest" href="/manifest.webmanifest"/><title>Kleon</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><!--head--><meta name="theme-color" content="#fafafa"/><link rel="icon" type="image/svg+xml" href="/icon.svg"/><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"/><link rel="apple-touch-icon" href="/icon-180.png"/><link rel="manifest" href="/manifest.webmanifest"/><script>
+// Before anything shows: old ?lang= links go to that language's own address, and the front page
+// opens in the language someone chose or reads. Every other address stays as it is.
+(function () { try {
+  var at = /^(?:\/(ru|uz))?(\/(?:how|packs|packs\/(?:warehouse|bank|shop)|english|prices|fairness|questions|applicants)?)?\/?$/.exec(location.pathname), query = new URLSearchParams(location.search), asked = query.get('lang'), ok = /^(en|ru|uz)$/;
+  if (!at) return;
+  var page = at[2] && at[2] !== '/' ? at[2] : '', now = at[1] || 'en', to = ok.test(asked) ? asked : null;
+  if (!to && !page && !at[1]) { var kept = localStorage.getItem('schood.locale'); to = ok.test(kept) ? kept : (navigator.languages || [navigator.language]).map(function (one) { return one.slice(0, 2).toLowerCase(); }).filter(function (one) { return ok.test(one); })[0]; }
+  if (asked) query.delete('lang');
+  if (asked || (to && to !== now)) { to = to || now; var rest = query.toString(); location.replace((to === 'en' ? '' : '/' + to) + page + (to === 'en' && !page ? '/' : '') + (rest ? '?' + rest : '') + location.hash); }
+} catch (error) { /* the page as it was asked for */ } })();
+</script></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>

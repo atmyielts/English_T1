@@ -8,7 +8,7 @@ import type { Brand } from '../types.ts';
 import { Go } from '../ui.tsx';
 import { Language, LanguageRow } from './Language.tsx';
 
-export const PLACES: readonly (readonly [to: string, name: Key])[] = [['/how', 'site.menu.how'], ['/packs', 'nav.packs'], ['/english', 'nav.english'], ['/fairness', 'nav.fair'], ['/questions', 'nav.ask']];
+export const PLACES: readonly (readonly [to: string, name: Key])[] = [['/how', 'site.menu.how'], ['/packs', 'nav.packs'], ['/prices', 'nav.prices'], ['/english', 'nav.english'], ['/questions', 'nav.ask']];
 
 /** With `company`, the employer stands first: applicants came to them, not to us. */
 export function Top({ menu, company, plain }: { menu?: boolean; company?: Brand | null; plain?: boolean }) {

@@ -4,6 +4,7 @@ import { int, isCalendarDate, obj, oneOf, text, uuid } from '../util.ts';
 import { type Candidate, changed, colleague, eraseDay, fetchAll, forbidden, formOf, isOpen, isHr, myVacancies, own, requireHr, runs, settingsOf, type Vacancy, VACANCY_COLUMNS, vacancyOf } from './common.ts';
 import { courseGaps } from './courses.ts';
 import { slugFor } from './library.ts';
+import { requireRoom } from './plan.ts';
 import { amount, cleanAbout, cleanForm, cleanSteps, list, type Locale, LOCALES, type TestSkill } from './model.ts';
 
 export const CURRENCIES = ['UZS', 'USD', 'EUR', 'RUB', 'KZT'] as const;
@@ -79,6 +80,7 @@ async function setStatus(ctx: Ctx, vacancy: Vacancy, status: Vacancy['status'], 
 export async function openVacancy(ctx: Ctx, vacancy: Vacancy): Promise<Vacancy> {
   const problems = await readiness(ctx, vacancy);
   if (problems.length) throw new CompanyError('not_ready', 'This vacancy is missing something.', 409, { problems });
+  await requireRoom(ctx);
   return await setStatus(ctx, vacancy, 'open', { opened_at: vacancy.opened_at ?? ctx.now().toISOString(), closed_at: null });
 }
 
@@ -191,6 +193,8 @@ export const routes: Route[] = [
         if (!approved) {
           const problems = await readiness(ctx, vacancy);
           if (problems.length) throw new CompanyError('not_ready', 'This vacancy is missing something.', 409, { problems });
+          // Said before anyone is asked to approve, not after.
+          await requireRoom(ctx);
           if (await askApproval(ctx, 'vacancy', vacancy.id)) return { vacancy: await setStatus(ctx, vacancy, 'approval') };
         }
         return { vacancy: await openVacancy(ctx, vacancy) };

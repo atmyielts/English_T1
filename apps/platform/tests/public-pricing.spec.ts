@@ -444,3 +444,42 @@ test('the teacher office offers no Schood AI plan for seats', async ({ page }) =
   await expect(seatPlan(page)).not.toHaveValue('');
   expect(await seatPlanNames(page)).toEqual(['IELTS Complete • IELTS Complete']);
 });
+
+// --- Kleon: sold here like every other service, to companies ---
+const KLEON = 'aca9f2c5-593a-0caf-a9bd-931ce507342c';
+const kleonMeta = { service: 'kleon', app_url: 'https://kleon.schood.online', short_description: 'Teach applicants your job, test what they learned, interview, send the offer and run the first days.' };
+const kleonPlans = [plan(KLEON, 'Kleon Start', 490000, 30, { display_order: 1 }), plan(KLEON, 'Kleon Team', 990000, 30, { display_order: 2 }), plan(KLEON, 'Kleon Network', 2500000, 30, { display_order: 3 })];
+const mockKleon = async (page: Page, opts: { signedIn?: boolean } = {}) => {
+  await mockCatalog(page, opts);
+  await page.route('**/rest/v1/products*', (route) => route.fulfill({ json: [...products, product(KLEON, 'Kleon', 'kleon', kleonMeta)] }));
+  await page.route('**/rest/v1/plans*', (route) => route.fulfill({ json: [...plans, ...kleonPlans] }));
+};
+
+test('Kleon is sold to companies, without a trial, and paying leads into its workspace', async ({ page }) => {
+  await mockKleon(page, { signedIn: true });
+  const trials: string[] = [];
+  page.on('request', (request) => { if (request.url().includes('trial-claim')) trials.push(request.url()); });
+  await page.goto('/pricing');
+  await expect(page.getByRole('heading', { level: 2, name: 'For companies' })).toBeVisible();
+  await page.goto('/pricing?product=kleon');
+  await expect(page.getByTestId('plan-card')).toHaveCount(3);
+  await expect(page.getByTestId('trial-box')).toHaveCount(0);
+  await expect(page.getByTestId('kleon-edge').first()).toHaveCSS('background-color', 'rgb(207, 159, 255)');
+  await page.getByRole('button', { name: 'Choose plan' }).nth(1).click();
+  await expect.poll(() => new URL(page.url()).searchParams.get('returnTo')).toBe('https://kleon.schood.online/w');
+  expect(new URL(page.url()).searchParams.get('plan_id')).toBe(kleonPlans[1].id);
+  expect(trials).toEqual([]);
+});
+
+test('Kleon has its own page and a card on the front page', async ({ page }) => {
+  await mockKleon(page);
+  await page.setViewportSize({ width: 375, height: 900 });
+  await page.goto('/kleon');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Hire people by how they work');
+  expect(await noHorizontalOverflow(page)).toBe(true);
+  await page.getByRole('button', { name: 'See prices' }).first().click();
+  await expect(page).toHaveURL(/\/pricing\?product=kleon/);
+  await page.goto('/');
+  await expect(page.locator('#services').getByRole('button', { name: 'See prices' })).toHaveCount(1);
+  await expect(page.locator('#services a[href="/kleon"]')).toHaveCount(1);
+});
