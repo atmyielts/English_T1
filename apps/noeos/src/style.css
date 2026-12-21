@@ -41,3 +41,5 @@ input, textarea { border: 0; background: none; width: 100%; padding: 0; } input:
 ::view-transition-old(root) { animation: gone .2s ease both; } ::view-transition-new(root) { animation: come .5s var(--settle) both; }
 @keyframes gone { to { opacity: 0; } } @keyframes come { from { opacity: 0; filter: blur(6px); } }
 @media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .01s; } *, *::before, *::after { transition-duration: .01s !important; animation-duration: .01s !important; animation-iteration-count: 1 !important; } }
+/* While a working screen is on its way. Seen only when that takes a moment. */
+.opening { min-height: 100dvh; display: grid; place-items: center; background: var(--ground); } .opening img { height: auto; animation: opening .5s var(--settle) .35s backwards; } @keyframes opening { from { opacity: 0; } }

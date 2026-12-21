@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { signInUrl, useAccount } from '../account';
 import { DAY, known, today, type Kind } from '../learn';
 import { notice } from '../notice';
@@ -10,11 +10,14 @@ import { many, t } from '../say';
 import { packList } from '../packs';
 import { bringIn } from './carry';
 import { Me, Safe } from './Me';
-import { Palette, useKeys } from './Palette';
-import { Practice } from './Practice';
+import { useKeys } from './keys';
 import './app.css';
 import './room.css';
 import './night.css';
+
+// Searching brings every tool with it and practising every kind of problem, so both come once the desk is there to look at.
+const search = () => import('./Palette'), practise = () => import('./Practice');
+const Palette = lazy(() => search().then((m) => ({ default: m.Palette }))), Practice = lazy(() => practise().then((m) => ({ default: m.Practice })));
 
 export const roomsOf = (s: Space, now = Date.now()) => s.ideas.map((i) => { const k = known(i.id, s.attempts, now); return { id: i.id, name: i.name, full: i.likely && !k.tries ? .5 : k.full }; });
 export const daysTo = (due?: number) => { if (!due) return ''; const d = Math.ceil((due - Date.now()) / DAY); return d < 0 ? t('The day has passed') : d === 0 ? t('Today is the day') : t('{days} left', { days: many(d, 'day', 'days') }); };
@@ -23,6 +26,7 @@ export default function Desk() {
   const { spaces, ready, kept } = useStore(), { user, name } = useAccount(), [q, setQ] = useState(''), [run, setRun] = useState<{ sid: string; idea?: string; kind?: Kind }>(), [box, setBox] = useState<'me' | 'find'>(), [bad, setBad] = useState(''), file = useRef<HTMLInputElement>(null), hour = new Date().getHours(), first = name.split(' ')[0];
   const due = useMemo(() => spaces.filter((s) => !s.off?.includes(new Date().getDay())).map((s) => ({ s, list: today(s.ideas, s.questions, s.attempts, Date.now(), s.minutes) })).filter((x) => x.list.length), [spaces]), minutes = due.reduce((n, d) => n + Math.round(d.list.length * 2.5), 0);
   const seen = useMemo(() => spaces.flatMap((s) => notice(s, Date.now()).slice(0, 1).map((n) => ({ s, n }))).sort((a, b) => b.n.weight - a.n.weight)[0], [spaces]), begun = new Set(spaces.flatMap((s) => s.ideas.map((i) => i.pack)));
+  useEffect(() => { const n = setTimeout(() => { void search(); void practise(); }, 600); return () => clearTimeout(n); }, []);
   useKeys({ k: () => setBox((b) => (b === 'find' ? undefined : 'find')) });
   const bring = async (l: FileList | null) => { setBad(''); if (!l?.length) return; try { const made = await bringIn([...l]); made.forEach(addSpace); if (made.length === 1) go(`/s/${made[0].id}`); } catch (e) { setBad((e as Error).message); } };
   if (!ready) return <div className="desk" />;
@@ -42,7 +46,7 @@ export default function Desk() {
         <p className="desk-in"><button className="btn clear small" onClick={() => file.current?.click()}>{t('Bring notes from Obsidian, Notion or a Noeos file')}</button><input ref={file} type="file" hidden multiple accept=".md,.markdown,.txt,.noeos,.json" onChange={(e) => { void bring(e.target.files); e.target.value = ''; }} />{bad && <span role="alert">{bad}</span>}</p></section>
       {packList.some((p) => !begun.has(p.id)) && <section className="desk-packs"><h2>{t('Ready to open')}</h2><p>{t('Whole subjects with a map, explanations and problems that never run out.')}</p><ul>{packList.filter((p) => !begun.has(p.id)).map((p) => <li key={p.id}><A href={`/new?pack=${p.file}`}><strong>{t(p.name)}</strong><span>{t(p.what)}</span><em>{many(p.ideas, 'idea', 'ideas')}</em></A></li>)}</ul></section>}
     </main>
-    {box === 'me' && <Me onClose={() => setBox(undefined)} />}{box === 'find' && <Palette onClose={() => setBox((b) => (b === 'find' ? undefined : b))} />}
-    {run && <Practice sid={run.sid} want={run.idea ? { idea: run.idea } : {}} onClose={() => setRun(undefined)} />}
+    {box === 'me' && <Me onClose={() => setBox(undefined)} />}<Suspense>{box === 'find' && <Palette onClose={() => setBox((b) => (b === 'find' ? undefined : b))} />}</Suspense>
+    <Suspense>{run && <Practice sid={run.sid} want={run.idea ? { idea: run.idea } : {}} onClose={() => setRun(undefined)} />}</Suspense>
   </div>;
 }

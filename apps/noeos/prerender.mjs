@@ -11,7 +11,15 @@ const swap = (html, from, to) => { const parts = html.split(from); if (parts.len
 const font = (part) => { const at = Object.values(manifest).map((x) => x.file).find((f) => new RegExp(`onest-${part}-wght-normal.*woff2$`).test(f)); if (!at) throw new Error(`No ${part} font in the build`); return `<link rel="preload" as="font" type="font/woff2" crossorigin href="/${at}">`; };
 const fonts = { en: ['latin'], ru: ['cyrillic', 'latin'], uz: ['latin'] };
 
-for (const name of ['app.html', '404.html']) writeFileSync(join(dist, name), swap(template, '<!--head-->', '<title>Noeos</title><meta name="robots" content="noindex"/>'));
+// A working screen is made of many small files, and each would only be asked for once the one before had come and run. The empty
+// shell therefore asks for all of them at once: the screen the address means, the reader's language, and night when it is night.
+const chunk = (name) => { const at = Object.entries(manifest).find(([k, x]) => k === `src/${name}` || x.src === `src/${name}` || x.name === name.replace(/^.*\/|\.tsx?$/g, '')); if (!at) throw new Error(`No ${name} in the build`); return at[0]; };
+const entry = new Set(), gather = (k, into) => { if (into.has(k) || entry.has(k)) return into; into.add(k); (manifest[k].imports ?? []).forEach((x) => gather(x, into)); return into; };
+gather('index.html', new Set()).forEach((k) => entry.add(k));
+const needs = (...names) => { const all = new Set(); names.forEach((n) => gather(chunk(n), all)); return [...new Set([...all].flatMap((k) => [manifest[k].file, ...(manifest[k].css ?? [])]))].filter((f) => /\.(js|css)$/.test(f)).map((f) => f.replace(/^assets\//, '')); };
+const Keeper = 'app/Focus.tsx', screens = { desk: needs('app/Desk.tsx', Keeper), new: needs('app/Start.tsx', Keeper), s: needs('app/Room.tsx', Keeper), c: needs('app/Shared.tsx', Keeper), join: needs('app/Circle.tsx', Keeper) }, tongues = { ru: needs('words/ru.ts'), uz: needs('words/uz.ts') };
+const ahead = `<script>(function(){var s=${JSON.stringify(screens)}[location.pathname.split('/')[1]]||[],w=${JSON.stringify(tongues)},l,n;try{l=localStorage.getItem('schood.locale');n=localStorage.getItem('noeos.look')}catch(e){}if(!/^(en|ru|uz)$/.test(l))l=navigator.language.slice(0,2).toLowerCase();if(n==='night'||n==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('night');s.concat(w[l]||[]).forEach(function(f){var e=document.createElement('link'),c=/css$/.test(f);e.rel=c?'preload':'modulepreload';if(c)e.as='style';e.crossOrigin='';e.href='/assets/'+f;document.head.appendChild(e)})})()</script>`;
+for (const name of ['app.html', '404.html']) { const shell = swap(template, '<!--head-->', `<title>Noeos</title><meta name="robots" content="noindex"/>${name === 'app.html' ? ahead + font('latin') : ''}`); writeFileSync(join(dist, name), name === 'app.html' ? swap(shell, '<div id="root"></div>', '<div id="root"><div class="opening"><img src="/mark.svg" alt="" width="64" height="67"/></div></div>') : shell); }
 const written = await pages();
 for (const p of written) {
   let html = swap(template, '<html lang="en">', `<html lang="${p.locale}">`); html = swap(html, '<!--head-->', p.head + fonts[p.locale].map(font).join('')); html = swap(html, '<div id="root"></div>', `<div id="root">${p.body}</div>`);

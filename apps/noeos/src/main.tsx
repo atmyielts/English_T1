@@ -21,7 +21,7 @@ function App() {
   const path = useAddress().split('?')[0].replace(/(.)\/$/, '$1');
   const at = split(path); if (at.open) return <Site path={at.path} />;
   if (Bench && path === '/bench') return <Suspense><Bench /></Suspense>;
-  return <Suspense fallback={<div style={{ minHeight: '100dvh' }} />}><Inside path={path} /></Suspense>;
+  return <Suspense fallback={<div className="opening"><img src="/mark.svg" alt="" width="64" height="67" /></div>}><Inside path={path} /></Suspense>;
 }
 // A public page arrives already written (prerender.mjs). The night look is for working, so the front keeps the day.
 if (!split(location.pathname).open) light(); void Promise.allSettled([read(), split(location.pathname).path === '/tools' && bringTools()]).then(() => createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>));

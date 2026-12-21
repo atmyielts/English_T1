@@ -5,11 +5,9 @@ import { Grow, Icon } from '../parts';
 import { t } from '../say';
 import { kindList } from '../kinds';
 import { toolOf } from '../tools';
+import { blank, fromLines, insert, keepIdea } from './blocks';
 
 type Act = { onTry: (idea: string, kind?: Kind) => void; onAdd: (after: string) => void; onOpen: (to: { page?: string; idea?: string }) => void };
-export const blank = (): Block => ({ id: id(), type: 'text', text: '' });
-export const insert = (sid: string, pid: string, after: string | undefined, ...blocks: Block[]) => changePage(sid, pid, (p) => { const i = after ? p.blocks.findIndex((b) => b.id === after) : p.blocks.length - 1, at = i < 0 ? p.blocks.length : i, now = p.blocks[at], put = now?.type === 'text' && !now.text ? 1 : 0; return { blocks: [...p.blocks.slice(0, at + (put ? 0 : 1)), ...blocks, ...p.blocks.slice(at + 1)] }; });
-export const keepIdea = (sid: string, pid: string, name: string, text: string, after?: string) => { const iid = id(); change(sid, (s) => ({ ideas: [...s.ideas, { id: iid, name, text, page: pid }] })); insert(sid, pid, after, { id: id(), type: 'idea', idea: iid }); return iid; };
 
 /* ---- Links between pages and ideas: [[like this]] ---- */
 export const linksIn = (s: string) => [...s.matchAll(/\[\[([^\]\n]+)\]\]/g)].map((m) => m[1].trim());
@@ -29,7 +27,6 @@ function Rich({ text, space, onOpen }: { text: string; space: Space; onOpen: Act
 
 type Text = Extract<Block, { text: string }>;
 /** Lines pasted from somewhere else become the blocks they look like: headings, points, things to do. */
-export const fromLines = (raw: string): Block[] => raw.replace(/\r/g, '').split('\n').map((l) => l.replace(/\s+$/, '')).filter((l) => l.trim() && !/^\s*([-*_])\1{2,}\s*$/.test(l)).map((l): Block => { const m = /^\s*(#{1,6}\s+|[-*+•]\s+\[( |x|X)\]\s+|[-*+•]\s+|>\s?)?(.*)$/.exec(l)!, k = m[1]?.trim() ?? '', text = m[3]; return k.startsWith('#') ? { id: id(), type: 'head', text } : m[2] !== undefined ? { id: id(), type: 'todo', text, done: m[2] !== ' ' } : /^[-*+•]/.test(k) ? { id: id(), type: 'point', text } : { id: id(), type: 'text', text }; });
 
 function Writing({ b, n, page, space, focus, setFocus, onAdd, onOpen, drop }: { b: Text; n: number; page: Page; space: Space; focus?: string; setFocus: (b?: string | ((was?: string) => string | undefined)) => void; drop: () => void } & Pick<Act, 'onAdd' | 'onOpen'>) {
   const set = (c: Partial<Text>) => changePage(space.id, page.id, (p) => ({ blocks: p.blocks.map((x) => (x.id === b.id ? ({ ...x, ...c } as Block) : x)) })), box = useRef<HTMLDivElement>(null), [pop, setPop] = useState<{ q: string; from: number; at: number; pick: number }>(), here = focus === b.id;

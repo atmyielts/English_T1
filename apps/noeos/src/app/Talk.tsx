@@ -7,7 +7,7 @@ import { t } from '../say';
 import { guess, LANGS, langName } from '../tools/speak-lang';
 import { useReader } from '../tools/speak-voice';
 import { AiState, FromAi, Left, slipped, useAsk } from './ai';
-import { insert, keepIdea } from './Page';
+import { insert, keepIdea } from './blocks';
 
 const people: [Role, () => string, () => string][] = [
   ['tutor', () => t('A tutor who only asks'), () => t('You find it yourself. The answer is never said for you.')],

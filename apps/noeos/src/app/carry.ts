@@ -1,6 +1,6 @@
 // Taking work out and bringing work in. Nobody should have to stay because their work can't leave.
 import { chapters } from './frames';
-import { blank, fromLines } from './Page';
+import { blank, fromLines } from './blocks';
 import { cloud } from '../account';
 import { t } from '../say';
 import { id, type Page, type Source, type Space } from '../store';
