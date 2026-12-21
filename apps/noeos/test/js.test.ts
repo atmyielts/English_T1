@@ -20,12 +20,13 @@ for (const k of js) for (let level = 1; level <= k.levels; level++) Deno.test(`$
   for (let s = 0; s < 300; s++) {
     const q = k.make(seeded(s * 7919 + level), level), all = JSON.stringify(q), where = `${k.id} ${level} seed ${s}\n${q.ask}\n=> ${q.answer}`; seen.add(q.ask);
     ok(check(q.answer, q).right, `the answer fails its own check: ${where}`); ok(!/NaN|undefined|\+ -\d|[—·]/.test(all), `prints junk: ${where}`);
+    if (!q.check) for (const l of code(q).split('\n')) ok(!check(l, q).right, `a line that is there already counts as the answer: ${l} ${where}`);
     ok(flat(q.work.at(-1)!).includes(flat(q.answer)), `the last line of the work lacks the answer: ${where}`); ok(q.work.length >= 3, `the work is too short: ${where}`);
     for (const x of q.slips ?? []) { const v = check(x.answer, q); ok(!v.right, `a mistake counts as right: ${x.answer} ${where}`); ok(v.slip, `a mistake isn’t recognised: ${x.answer} ${where}`); ok(x.says, `a mistake says nothing: ${x.answer} ${where}`); }
     if (k.id === 'js.fill') { for (const a of [q.answer, ...(q.accept ?? [])].filter((x) => !x.includes('console') && !/^(for|if|return|list\.|points|const)\b/.test(x))) { const got = await run(code(q).replace('_____', () => a)); ok(got === should(q), `${a} prints ${got}, not ${should(q)}: ${where}`); } for (const x of q.slips ?? []) ok(await run(code(q).replace('_____', () => x.answer)) !== should(q), `the mistake ${x.answer} works after all: ${where}`); }
     else if (k.id === 'js.fix') {
       const lines = code(q).split('\n'); ok(await run(lines.join('\n')) !== should(q), `there is no bug: ${where}`); if (q.check) continue;
-      const tryAll = async (a: string) => { const line = /^for |^if /.test(a) && !a.endsWith('{') ? `${a} {` : a; for (let i = 0; i < lines.length; i++) if (await run(lines.map((l, j) => (j === i ? line : l)).join('\n')) === should(q)) return true; return false; };
+      const tryAll = async (a: string) => { const line = /^for |^if /.test(a) && !a.endsWith('{') ? `${a} {` : a; for (let i = 0; i < lines.length; i++) if (lines[i].match(/[a-z]+/gi)?.some((w) => a.split(/\W+/).includes(w)) && await run(lines.map((l, j) => (j === i ? line : l)).join('\n')) === should(q)) return true; return false; };
       for (const a of [q.answer, ...(s < 40 ? q.accept ?? [] : [])]) ok(await tryAll(a), `${a} doesn’t repair it: ${where}`);
       for (const x of q.slips ?? []) ok(!await tryAll(x.answer), `the mistake ${x.answer} repairs it: ${where}`);
     } else ok(await run(code(q)) === q.answer, `it prints ${await run(code(q))}: ${where}`);

@@ -26,8 +26,8 @@ export function nounForms(n: Noun, c: Case, many = false): string[] {
 export const genderRules: { end: string; g: Gender; words: string[] }[] = [
   { end: 'ung', g: 'f', words: ['Wohnung', 'Zeitung', 'Prüfung', 'Rechnung', 'Übung', 'Einladung', 'Meinung', 'Lösung'] },
   { end: 'heit', g: 'f', words: ['Krankheit', 'Freiheit', 'Gesundheit', 'Mehrheit'] }, { end: 'keit', g: 'f', words: ['Möglichkeit', 'Schwierigkeit', 'Geschwindigkeit'] },
-  { end: 'schaft', g: 'f', words: ['Mannschaft', 'Freundschaft', 'Landschaft'] }, { end: 'ion', g: 'f', words: ['Information', 'Station', 'Diskussion', 'Reaktion'] }, { end: 'tät', g: 'f', words: ['Universität', 'Qualität', 'Realität'] },
-  { end: 'chen', g: 'n', words: ['Mädchen', 'Brötchen', 'Kätzchen', 'Häuschen'] }, { end: 'ment', g: 'n', words: ['Dokument', 'Instrument', 'Experiment'] },
+  { end: 'schaft', g: 'f', words: ['Mannschaft', 'Freundschaft', 'Landschaft'] }, { end: 'tion', g: 'f', words: ['Information', 'Station', 'Situation', 'Reaktion'] }, { end: 'tät', g: 'f', words: ['Universität', 'Qualität', 'Realität'] },
+  { end: 'chen', g: 'n', words: ['Mädchen', 'Brötchen', 'Kätzchen', 'Häuschen'] },
   { end: 'ling', g: 'm', words: ['Frühling', 'Lehrling', 'Schmetterling'] }, { end: 'ismus', g: 'm', words: ['Tourismus', 'Optimismus', 'Journalismus'] },
 ];
 
