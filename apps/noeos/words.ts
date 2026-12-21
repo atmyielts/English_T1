@@ -43,6 +43,9 @@ for (const k of kindFiles) {
   for (const x of [...asked, ...[...tables].filter((x) => !before.has(x))]) if (!parts.app.has(x)) into.add(x);
 }
 export const have = async (l: string, part: string): Promise<Record<string, string>> => { try { return (await import(new URL(`src/words/${l}${part === 'app' ? '' : `-${part}`}.ts`, here).href)).default; } catch (e) { if (/not found|Cannot find/i.test(String(e))) return {}; throw e; } };
+// Lists that a screen passes through t() as a whole: names of elements, intervals, the public pages. What one language already
+// says and the source has word for word is shown somewhere, so it counts for both.
+{ const all = files('src').filter((f) => !/\/(words|bench)/.test(f) && !/\/packs\/(?!index)/.test(f)).map(read).join('\n').replace(/\\n/g, '\n').replace(/\\(['"`])/g, '$1'), shown = (x: string) => { for (let i = all.indexOf(x); i >= 0; i = all.indexOf(x, i + 1)) if (/['"`=,|>:\s\d]/.test(all[i - 1]) && /['"`=,|<:;]| \d/.test(all.slice(i + x.length, i + x.length + 2))) return true; return false; }; for (const l of ['ru', 'uz']) for (const x of Object.keys(await have(l, 'app'))) if (!parts.app.has(x) && shown(x)) parts.app.add(x); }
 if (import.meta.main) {
   const [l, part] = Deno.args;
   if (l) { const w = await have(l, part ?? 'app'); console.log(JSON.stringify([...parts[part ?? 'app']].filter((x) => !(x in w)), null, 1)); }

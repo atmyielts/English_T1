@@ -418,7 +418,7 @@ export default {
   'The name is printed only when the price is more than {b}': 'Имя печатается, только когда цена больше, чем {b}',
   '{b} isn’t more than {b}': '{b} не больше, чем {b}',
   'The name is printed, not the price': 'Печатается имя, а не цена',
-  'It should print {out}, but it doesn’t. The line “return total;” stands in the wrong place. Where does it belong: before the loop, inside it or after it?\n```\n{code}\n```': 'Должно напечататься {out}, но не получается. Строчка «return total;» стоит не на том месте. Где ей быть? Ответьте одним словом: before (перед циклом), inside (внутри) или after (после него)\n```\n{code}\n```',
+  'It should print {out}, but it doesn’t. The line “return total;” stands in the wrong place. Where does it belong: before the loop, inside it or after it?\n```\n{code}\n```': 'Должно напечататься {out}, но не получается. Строчка «return total;» стоит не на том месте. Где ей быть: до цикла, внутри или после цикла?\n```\n{code}\n```',
   'It should print {out}, but it doesn’t. Write the wrong line correctly\n```\n{code}\n```': 'Должно напечататься {out}, но не получается. Напишите неверную строчку правильно\n```\n{code}\n```',
   'So it belongs after the loop': 'Поэтому её место после цикла',
   'What is missing? It should print {out}\n```\n{code}\n```': 'Чего не хватает? Должно напечататься {out}\n```\n{code}\n```',
@@ -605,4 +605,8 @@ export default {
   'The names in an object are called keys': 'Имена в объекте называются ключами, keys',
   'That gives what is stored under the names': 'Это даёт то, что хранится под именами',
   'It isn’t called names. The names in an object are its keys': 'Это не называется names. Имена в объекте — это его ключи, keys',
+  'i goes on to {next}, and that is too big, so the loop ends there': 'Дальше i становится {next}, это уже слишком много, и цикл заканчивается',
+  'after|after it|after the loop|below|below the loop|outside|outside the loop|behind the loop': 'после цикла|после|после него|за циклом|ниже|ниже цикла|под циклом|снаружи|вне цикла|за пределами цикла',
+  'before|before the loop': 'до цикла|до|до него|перед циклом|перед|перед ним|выше цикла|выше',
+  'inside|inside it': 'внутри|внутри цикла|внутри него|в цикле',
 } as Record<string, string>;

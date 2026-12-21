@@ -5,7 +5,7 @@ import { played, takes } from '../engine/ahead';
 import { carries, days, route, seen, terrain, type Days, type Region, type Seen, type State } from '../engine/terrain';
 import { DAY, known, levelName, type Attempt, type Idea, type Kind } from '../learn';
 import { Grow, Icon } from '../parts';
-import { many, speaking, t } from '../say';
+import { dated, many, speaking, t } from '../say';
 import { change, id, undo, type Block, type Space } from '../store';
 import { CARD, Scene, type Depth, type Look } from './scene';
 import './map.css';
@@ -13,7 +13,7 @@ import './map.css';
 type Shown = 'all' | 'begin' | 'fade' | 'slip' | 'way';
 const lines = { minus: 'M5 12h14', whole: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5', play: 'M8 5.500v13l10.500-6.500z', rest: 'M8.500 5.500v13M15.500 5.500v13', list: 'M9 6.500h11M9 12h11M9 17.500h11M4.500 6.500h.01M4.500 12h.01M4.500 17.500h.01', way: 'M6 20.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5zM18 8.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5zM8.500 18h7a3 3 0 0 0 0-6h-7a3 3 0 0 1 0-6h7' };
 const Sign = ({ name }: { name: keyof typeof lines }) => <svg className="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={lines[name]} /></svg>;
-const date = (at: number) => new Intl.DateTimeFormat(speaking(), { day: 'numeric', month: 'long', ...(new Date(at).getFullYear() === new Date().getFullYear() ? {} : { year: 'numeric' }) }).format(at);
+const date = (at: number) => dated(at, { year: new Date(at).getFullYear() !== new Date().getFullYear() });
 const stateName = (s: State) => (s === 'new' ? t('Not tried yet') : s === 'likely' ? t('Seems known') : s === 'slip' ? t('Slipped') : s === 'fade' ? t('Fading') : t(levelName[s]));
 const spent = (minutes: number) => (minutes < 60 ? many(Math.max(5, Math.round(minutes / 5) * 5), 'minute', 'minutes') : minutes % 60 > 14 && minutes < 600 ? t('{h} h {m} min', { h: Math.floor(minutes / 60), m: Math.round(minutes % 60 / 5) * 5 }) : many(Math.round(minutes / 60), 'hour', 'hours'));
 

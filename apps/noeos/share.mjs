@@ -1,7 +1,7 @@
 // Draws the picture shown when somebody sends a link to Noeos: public/share-<language>.png. Run again after changing the words.
 import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
-const words = { en: ['A quiet place', 'to learn anything'], ru: ['Тихое место,', 'где учатся чему угодно'], uz: ['Istalgan narsani', 'o‘rganish uchun sokin joy'] };
+const words = { en: ['A quiet place', 'to learn anything'], ru: ['Тихое место, где можно', 'выучить что угодно'], uz: ['Istalgan narsani', 'o‘rganish uchun sokin joy'] };
 const font = (n) => `data:font/woff2;base64,${readFileSync(new URL(`../../node_modules/@fontsource-variable/onest/files/onest-${n}-wght-normal.woff2`, import.meta.url)).toString('base64')}`;
 const mark = readFileSync(new URL('public/mark.svg', import.meta.url)).toString('base64'), b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1200, height: 630 } });
 for (const [l, [a, c]] of Object.entries(words)) {

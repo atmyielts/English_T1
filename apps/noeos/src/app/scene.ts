@@ -209,7 +209,7 @@ export class Scene {
     // Links lie under the ideas. Between chapters they show only when somebody asks, or on the way to where they are going.
     const steps = new Map(this.way.map((i, n) => [i, n])), w = Math.min(Math.max(1, .9 / k), 1.5 / k);
     if (near > .02) for (const l of this.links) { const on = this.hand?.kind !== 'pull' && (l.a.id === eye || l.b.id === eye), way = !this.open && steps.has(l.a.id) && steps.has(l.b.id), done = way ? clamp(this.wayAt * (this.way.length + 1) - steps.get(l.b.id)!, 0, 1) : 1; if (l.far && !on && !way) continue;
-      if (!l.far && !on && done < 1 || (!on && !way)) { g.globalAlpha = near * Math.min(l.a.alpha, l.b.alpha) * (this.open ? .6 : 1); g.strokeStyle = l.a.steady ? T.aqua : T.line; g.lineWidth = (l.a.steady ? 5 : 3.5) * w; this.bow(l.a, l.b); g.stroke(); }
+      if (!l.far && !on && done < 1 || (!on && !way)) { const lit = Math.min(l.a.alpha, l.b.alpha), full = l.a.steady ? clamp((lit - .62) / .38, 0, 1) : 0; g.lineWidth = (l.a.steady ? 5 : 3.5) * w; this.bow(l.a, l.b); if (full < 1) { g.globalAlpha = near * lit * (this.open ? .6 : 1); g.strokeStyle = T.line; g.stroke(); } if (full) { g.globalAlpha = near * full; g.strokeStyle = T.aqua; g.stroke(); } }
       if (on || (way && done > 0)) { g.globalAlpha = near * (this.open ? .22 : 1); g.strokeStyle = T.ink; g.lineWidth = 2.5 * w; const e = this.bow(this.bigger(l.a), this.bigger(l.b), on ? 1 : done); g.stroke(); if (on || done === 1) this.tip(e, w); } }
     if (near > .02) for (const off of this.some ? [true, false] : [false]) for (const q of this.cells.values()) if ((!this.some || q.off === off) && q.x + q.w > x0 && q.x - q.w < x1 && q.y + q.h > y0 && q.y - q.h < y1) if (q.id !== this.open || !this.cards.has(q.id) || k < this.near(q) * .9) this.cell(q, near, Math.min(1, 1.6 / k), eye);
     // The names of the chapters: large in the middle of them from far away, above their ideas from near.
@@ -234,8 +234,10 @@ export class Scene {
     // Ideas that stand back are laid on the ground's own colour, so links never show through them.
     g.globalAlpha = near; g.fillStyle = T.sheet; if (c.alpha < 1) g.fill(p); g.globalAlpha = near * c.alpha; g.fillStyle = T.hush; g.fill(p);
     const words = (ink: string, quiet: string) => { const left = x + INSET, l = c.lines, y0 = 15 - (l.length * LINE + 20) / 2, y1 = y0 + l.length * LINE + 2, slip = c.state === 'slip'; g.save(); if (text < 1) { g.translate(left, 0); g.scale(text, text); g.translate(-left, 0); } g.textAlign = 'left'; g.textBaseline = 'alphabetic'; this.font(570, TYPE); g.fillStyle = ink; l.forEach((q, i) => g.fillText(q, left, y0 + i * LINE)); if (slip) { g.fillStyle = T.warm; g.beginPath(); g.arc(left + 5, y1 - 5, 5, 0, 7); g.fill(); } this.font(450, 14.5); g.fillStyle = quiet; g.fillText(c.says, left + (slip ? 16 : 0), y1); g.restore(); };
-    if (two || full < .012) words(T.ink, T.soft);
-    if (full >= .012) { g.save(); g.clip(p); this.surface({ x, y, w: c.w, h: c.h }, full, c.tilt); g.fillStyle = T.aqua; g.fill(); if (two) { g.clip(); words(T.on, T.daySoft); } g.restore(); if (!two) words(T.ink, T.soft); }
+    // Aqua is always the whole aqua, never a paler one: what stands back keeps its level in grey.
+    const bright = clamp((c.alpha - .62) / .38, 0, 1); if (full >= .012 && bright < 1) { g.save(); g.clip(p); this.surface({ x, y, w: c.w, h: c.h }, full, c.tilt); g.fillStyle = T.line; g.fill(); g.restore(); }
+    if (two || full < .012 || !bright) words(T.ink, T.soft);
+    if (full >= .012 && bright) { g.save(); g.clip(p); this.surface({ x, y, w: c.w, h: c.h }, full, c.tilt); g.globalAlpha = near * bright; g.fillStyle = T.aqua; g.fill(); g.globalAlpha = near * c.alpha; if (two) { g.clip(); words(T.on, T.daySoft); } g.restore(); if (!two) words(T.ink, T.soft); }
     // A thin mark stays where it once stood: what is under it has faded.
     if (c.peak - c.now > .05 && c.state !== 'slip') { const h = y + c.h * (1 - c.peak); g.save(); g.clip(p); g.beginPath(); g.moveTo(-x - 22, h); g.lineTo(-x, h); g.setLineDash([.1, 6]); g.strokeStyle = T.ink; g.lineWidth = 2.5; g.stroke(); g.restore(); }
     if (c.begin || c.id === eye || c === this.onto) { g.strokeStyle = T.ink; g.lineWidth = c.id === eye || c === this.onto ? 3 * text : 2 * text; g.stroke(p); }

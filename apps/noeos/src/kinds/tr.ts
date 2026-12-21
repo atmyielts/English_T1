@@ -119,8 +119,9 @@ const inEnglish = (f: Frame, th: Thing, who: Who, tense: STense, how: How, time?
 };
 /** The same in the reader's language, or in English. `every` gives all the ways to say it, for checking a translation. */
 const meant = (f: Frame, th: Thing, who: Who, tense: STense, how: How, time?: N, every = false): string[] => {
-  const o = { who: PLACE(who), rest: [f.v === 'konuşmak' ? `${th.tr} ${f.v}` : th.tr, th.en[0]] as Meant, time, all: every }, tenses: EnglishTense[] = [tense === 'want' ? 'want' : EN[tense], ...(every && tense === 'now' ? ['habit' as const] : [])];
-  const list = tenses.flatMap((x) => told(f.en, x, how, o) ?? []); return list.length ? list : inEnglish(f, th, who, tense, how, time);
+  const o = { rest: [f.v === 'konuşmak' || th.tr === 'balık' ? `${th.tr} ${f.v}` : th.tr, th.en[0]] as Meant, time, all: every }, tenses: EnglishTense[] = [tense === 'want' ? 'want' : EN[tense], ...(every && tense === 'now' ? ['habit' as const] : [])];
+  // Turkish "o" is he as well as she.
+  const people: Person[] = every && who === 'o' ? [2, 6] : [PLACE(who)], list = tenses.flatMap((x) => people.flatMap((p) => told(f.en, x, how, { ...o, who: p }) ?? [])); return list.length ? list : inEnglish(f, th, who, tense, how, time);
 };
 /** One sentence with everything about it: other right orders, the usual mistakes, the English. */
 function sentence(r: Rand, tense: STense, how: How = {}, o: { time?: boolean; who?: Who[]; verbs?: string[]; cased?: boolean } = {}): Sentence {

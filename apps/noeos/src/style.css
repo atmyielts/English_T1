@@ -5,7 +5,7 @@
 
 :root {
   color-scheme: light;
-  --ground: #faf8f6; --sheet: #fff; --ink: #1d1218; --soft: #6a5d63; --line: #ebe6e3; --hush: #f4f1ee; --aqua: #7fffd4; --warm: #ff8a5f; --bad: #a3241c; --deep: #3a2a32; --shade: rgb(29 18 24 / .4); --glass: rgb(255 255 255 / .5); --mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --ground: #faf8f6; --sheet: #fff; --ink: #1d1218; --soft: #6a5d63; --line: #ebe6e3; --hush: #f4f1ee; --aqua: #7fffd4; --warm: #ff8a5f; --bad: #a3241c; --deep: #3a2a32; --shade: rgb(29 18 24 / .4); --glass: #fff; --mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
   /* On the two bright colours words are always dark, also at night. */
   --on: #1d1218; --day-soft: #6a5d63; --day-sheet: #fff; --day-line: #ebe6e3; --day-hush: #f4f1ee; --day-deep: #3a2a32;
   --text: 'Onest Variable', system-ui, sans-serif; --head: 'Onest Variable', system-ui, sans-serif; --read: 'Literata Variable', Georgia, serif;
@@ -14,7 +14,7 @@
   --r-xl: 30px; --r-l: 22px; --r-m: 16px; --r-s: 11px; --gap: 10px; --edge: clamp(1.1rem, 4vw, 4rem);
 }
 /* Evening light: warm and dark. Used in src/app/night.css. */
-.night { color-scheme: dark; --ground: #161014; --sheet: #211920; --hush: #2d232b; --line: #40333c; --ink: #f6efeb; --soft: #b8a9af; --deep: #dccfd3; --bad: #ff9d8c; --shade: rgb(0 0 0 / .6); --glass: rgb(33 25 32 / .6); --lift: 0 18px 40px -26px rgb(0 0 0 / .6); --float: 0 2px 4px rgb(0 0 0 / .3), 0 34px 60px -24px rgb(0 0 0 / .7); }
+.night { color-scheme: dark; --ground: #161014; --sheet: #211920; --hush: #2d232b; --line: #40333c; --ink: #f6efeb; --soft: #b8a9af; --deep: #dccfd3; --bad: #ff9d8c; --shade: rgb(0 0 0 / .6); --glass: #fff; --lift: 0 18px 40px -26px rgb(0 0 0 / .6); --float: 0 2px 4px rgb(0 0 0 / .3), 0 34px 60px -24px rgb(0 0 0 / .7); }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; overflow-x: clip; background: var(--ground); }
 body { margin: 0; overflow-x: clip; background: var(--ground); color: var(--ink); font: 430 1rem/1.5 var(--text); letter-spacing: -.012em; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
