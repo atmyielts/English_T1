@@ -1,182 +1,492 @@
-# 49. Noeos: the idea, matured
+# 49. Noeos: the full plan
 
-**Status:** concept, written 2026-12-21 from the owner's description. Nothing is built or promised.
-**Tags:** `[OWNER]` is what the owner said. `[ASSUMPTION]` is our judgement and needs a test. `[VERIFY]` must be checked before we rely on it.
-
----
-
-## 1. The idea in one breath
-
-**Noeos is a notebook that knows whether you understand what is in it.**
-
-You can learn anything in it, from anything: a lecture, a book, a video, your own thoughts. You write as in any notebook. The difference is that any line can become something you must be able to recall, use or explain, and the notebook keeps coming back to it until you can.
-
-`[OWNER]` "The operating system for learning. Not a course marketplace. Not an LMS. A system for becoming knowledgeable."
-
-That line is right as our compass. It is weak as a promise, because nobody wakes up wanting an operating system. To a learner, say what they get: *a notebook that knows what you know*.
+**Status:** plan, second version, 2026-12-21. Nothing is built.
+**Tags:** `[OWNER]` the owner said it. `[ASSUMPTION]` our judgement, to be tested. `[VERIFY]` check before relying on it.
 
 ---
 
-## 2. What was missing in the first description
+## 1. The plan on one page
 
-The six capabilities (graph, learning engine, practice, verified expertise, mentorship, academy) describe six companies. Each has strong rivals, and together they are years of work before the first person can use anything.
+**Noeos is a notebook that knows whether you understand what is in it.** You can learn anything in it, shape it any way you like, and build on it.
 
-The notebook solves this. `[OWNER]` "It's like a notebook… ready to use tools… molds… in its core the notebook people can use to learn something, anything." With the notebook as the core, the six stop being products. They become things the notebook grows as it is used:
-
-| Capability | In the first plan | In the notebook |
-|---|---|---|
-| Knowledge graph | A map someone must build for every subject | Appears by itself from the links between your ideas and from packets. Never a starting task |
-| Learning engine | Chooses your path | Chooses only today's 20 minutes, and says why. You can always overrule it |
-| Practice | A separate environment | A kind of block on the page |
-| Verified expertise | A portable record | What the notebook has seen you do, which you may show to someone |
-| Mentors, collaboration | A network | One person you invite to a page. Later |
-| Institutional academy | A sixth product | A school or company that shares packets and sees agreed results. Later; Kleon and Academy already do most of it |
-
----
-
-## 3. How it is made: three layers
-
-### Layer 1. The page and its blocks
-
-| Kind | What it is | Examples |
-|---|---|---|
-| **Keep** | What you want to have | Text, picture, link, video, file, formula, code |
-| **Ask** | What you want to be able to recall or decide | A question you wrote, one drafted from your text, a sorting task, a worked step to finish |
-| **Prove** | What you want to be able to do | Explain it in your own words, solve a new case, write, record, build |
-
-A learner turns a *Keep* into an *Ask* with one action. That action is the whole product: it is the moment a note becomes learning.
-
-### Layer 2. Molds: a way of learning, without the subject
-
-A mold gives an empty page a shape and a rhythm. It is not content.
-
-| Mold | Shape |
+| Part | What it is |
 |---|---|
-| **A chapter** | Guess first, read, close the book, write what stayed, compare, make five questions |
-| **An exam by a date** | Topics, a first check, a plan counted back from the day, mixed practice, two full trials |
-| **A skill by doing** | One small project, what I must know for it, attempts, what went wrong, the next project |
-| **A talk or a video** | Three questions before, short notes during, a summary from memory after |
-| **Teach it** | Explain the subject to a beginner; the gaps in your explanation become the next pages |
+| **The page** | A free notebook: write, paste, draw, record, bring any source |
+| **The idea** | The unit underneath. Every idea remembers what you have shown you can do with it |
+| **Blocks** | The pieces of a page. Some keep things, some ask you, some make you prove it |
+| **Today** | About 20 minutes a day, chosen for you, with the reason beside each item |
+| **Molds** | Ways of learning, without a subject: "an exam by a date", "learn from a talk" |
+| **Packets** | Subjects, ready to open as your own pages |
+| **The workshop** | Where anyone makes blocks, molds and packets, and shares them |
 
-People can change molds and save their own. This is what makes it "ever flexible" without becoming an empty page that asks the learner to design their own school.
+Three rules hold it together:
 
-### Layer 3. Packets: a subject, ready to open
-
-A packet is a mold already filled for one subject: ideas, sources, checks and tasks, written and reviewed by a named person. It opens **inside your notebook as your pages**. You can cross out, add, and mix it with your own notes. That is the difference from a course, which you attend and leave.
-
----
-
-## 4. What the notebook knows about you
-
-For every idea it keeps the evidence, not a feeling:
-
-1. **Met.** It is in your notebook.
-2. **Recalled.** You answered without looking, more than once, days apart.
-3. **Used.** You solved a case you had not seen before.
-4. **Explained.** You put it in your own words, and the explanation held against a checklist.
-
-Rules:
-- Time spent and pages opened are never counted as knowing.
-- Knowledge fades, so every state has a date. "Recalled in March" is not "knows".
-- The learner sees all of it and can correct it.
-- A person or a checked test is needed before anything is called *verified* to someone else. AI may draft and give feedback; it does not certify.
-
-**What a day looks like.** You open Noeos and see *Today*: three things to recall, one thing to use, and the page you were on. About 20 minutes, with the reason beside each item. Then the notebook is yours.
+1. **Ask freely while you read. Try first when you practise.** On a question or a problem, the answer comes after your attempt.
+2. **Knowing is shown, never assumed.** Time spent and pages read count for nothing.
+3. **The notebook is yours.** You can change anything, overrule anything, and take everything with you.
 
 ---
 
-## 5. Does this work? What the evidence says
+## 2. Why this and not something that exists
 
-- **AI tutoring built on good teaching can help.** In a Harvard physics trial students learned more in less time than in an active class ([study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/)). A supervised tutor also did well in a trial with 165 UK pupils ([paper](https://arxiv.org/abs/2512.23633v1)).
-- **AI on its own is not enough.** A field experiment with more than 6,000 pupils found it worked best inside a mastery routine, while mastery practice alone did not improve later results ([NBER](https://www.nber.org/papers/w35621)).
-- **Free access to answers can harm learning.** Reading or trying first is safer ([IZA](https://docs.iza.org/dp18338.pdf)). Brookings advises the same caution ([review](https://brookings.edu/articles/what-the-research-shows-about-generative-ai-in-tutoring)).
-
-What this means for the design: **attempt first, help second.** Noeos never shows an answer before the learner has tried, and its AI asks more than it tells.
-
----
-
-## 6. Who else is close
-
-| Product | Strong at | What it leaves open |
+| Product | Strong at | What it does not do |
 |---|---|---|
-| **RemNote** | Notes, cards, spaced review and a graph together | Hard to learn; knowing means recalling cards, not using or explaining |
-| **NotebookLM** | Answers, quizzes and cards from your sources | Works on a source, not on a person. We found no record of what you have mastered |
-| **Notion** | Freedom, templates | Does not know or care whether you learned |
-| **Course platforms** | Content | You attend; it is never yours |
+| **Notion** | Freedom, databases, templates | Does not know if you learned |
+| **Obsidian** | Your own files, thousands of plugins | No sense of study; learning depends on plugins |
+| **RemNote, Anki** | Recall, spaced review | Knowing means recalling a card. Using and explaining are outside |
+| **NotebookLM** | Questions, quizzes and cards from your sources | Works on the source, not on you |
+| **Study modes in ChatGPT, Gemini, Claude** | Patient questions instead of answers | A conversation, not a body of work you keep |
+| **Coursera and others** | Content | You attend. It is never yours, and you cannot reshape it |
 
-`[ASSUMPTION]` The open place is *own notes + molds + proof of understanding*, in Uzbek and Russian as well as English. The honest risk: RemNote or Google could add any single part of it. What they cannot copy quickly is good packets in our languages and schools that already work with us.
+The open place is the join: **free like Notion, serious about learning like nothing else, and able to grow like Obsidian.** `[ASSUMPTION]`
+
+**What research supports**
+- Testing yourself and spacing it over time earned the highest rating of ten study techniques. Rereading, highlighting and summarising earned the lowest ([review](https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html)). Ordinary notebooks are built for exactly the weak three.
+- **AI while practising needs limits.** In a school maths trial with nearly 1,000 students, those who practised with an ordinary chatbot did 17% worse once it was taken away. A version that gave hints instead of answers largely avoided this ([PNAS](https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html)).
+- **AI while reading does not.** With 334 university students, free access to an AI tutor beside the textbook beat both no tutor and "read first, then ask" ([IZA](https://www.iza.org/publications/dp/18338)). So Noeos lets you ask anything while you read, and holds the answer back only when you practise.
+- **AI works best inside a routine that returns to mistakes.** Shown with more than 6,000 pupils, though the gain was small and mostly on easier questions ([NBER](https://www.nber.org/papers/w35621), [Hechinger](https://hechingerreport.org/proof-points-ai-mastery-learning/)). Expect useful, not magical.
+- People quit review apps because the work comes first and the benefit much later, and because good questions are hard to write ([Matuschak](https://notes.andymatuschak.org/zyk3ZCEVSB4Zwej3Xd4CJ2g1FynRFTZGJpQN)). So Noeos must be useful in the first ten minutes, and must help you write the questions.
 
 ---
 
-## 7. The first person and the smallest version
+## 3. The heart: the idea
 
-**First person:** a student of 17 to 25 with one hard subject and a date: an admission exam, a university course, IELTS writing. They already take notes, they already feel the pain, and Schood already speaks to them. Not "everyone who wants to learn", not schools, not professionals.
+Most notebooks store pages. Noeos stores pages **and the ideas inside them**. This is the choice that makes everything else possible.
 
-**The smallest version that is truly Noeos**
+An idea is one thing you can know: *the discriminant*, *supply and demand*, *the past perfect*, *how a transformer attends*. You make one by selecting words and pressing one key, or Noeos suggests it. An idea has:
 
-| In | Out, on purpose |
+| It holds | Example: the discriminant |
 |---|---|
-| Pages with Keep, Ask and Prove blocks | A graph to look at |
-| *Today*, with reasons | Automatic learning paths |
-| Three molds: a chapter, an exam by a date, teach it | A marketplace of molds or packets |
-| One packet, in one subject we already have reviewed content for | Labs, simulations, code running |
-| AI that drafts questions from your own page and checks an explanation | AI that writes your notes for you |
-| Works well on a phone | Teams, mentors, institutions, certificates |
+| **Your words** | "Tells how many roots before you solve" |
+| **Places** | Page "Quadratics", page "Exam 12 March", a video at 4:10 |
+| **What it needs** | Squares, solving an equation |
+| **Questions and tasks** | Six, two of them yours |
+| **Mistakes** | "Forgot the minus in front of 4ac", twice |
+| **Evidence** | Recalled 3 times, used once in a new problem, not yet explained |
 
-**What we can reuse:** the review schedule from Schood English vocabulary, question types and lesson blocks from Kleon, tutor and material drafting from Schood AI, mastery by topic from Admission maths. One Schood account. `[VERIFY]` Production already holds 100 of its 100 allowed functions and 500 MB of data at most, so Noeos needs a paid Supabase plan or its own project before launch.
+**The four things you can show**
 
----
+| Step | What counts | What does not |
+|---|---|---|
+| **Met** | It is in your notebook | |
+| **Recalled** | Answered without looking, on different days | Recognising it in a list |
+| **Used** | Solved a case you had not seen | Repeating a solved example |
+| **Explained** | Your own words, checked against a list of what must be there | A copied definition |
 
-## 8. Test it before building it
+Every step carries a date and fades. "Recalled in March" is shown as exactly that. A page wears this quietly: a thin line in the margin beside each idea, empty, half or full. You see at a glance which parts of your own notes you really know.
 
-Four weeks, ten people, almost no code:
-
-1. Ten students bring one subject and one date.
-2. They use an ordinary shared document with our three molds. We make their questions and *Today* list by hand each morning, with AI helping us.
-3. In weeks 2 and 4 they solve new cases, not the ones they practised.
-
-**Go on** if at least six still open it unasked in week 4, and most can solve new cases on ideas from week 1.
-**Change the idea** if they like taking notes but skip *Today*: then it is only another notebook.
-**Stop** if fewer than three return without a reminder.
-
-These numbers are our proposal, small and rough by design. They tell us whether the habit forms, not whether Noeos teaches better than something else.
+**The map appears by itself.** Because ideas know their places and what they need, the map of a subject is a view of your notebook. Nobody has to draw it. Its one important job: when you fail at something, Noeos can say "the trouble is probably two steps back, in fractions".
 
 ---
 
-## 9. How it could earn `[ASSUMPTION]`
+## 4. The loop
 
-- **The notebook is free**, because people must trust it with years of notes, and they can always export everything.
-- **People pay** for AI help and for packets.
-- **Schools and companies pay** to give their own packets and see agreed results. Kleon customers are the natural first ones.
+Everything in Noeos is one loop, at any size, from one paragraph to a year:
 
-No prices are set. They are the owner's decision.
+**Aim → Guess → Meet → Try → Fix → Return → Use → Show**
+
+| Step | What the notebook does |
+|---|---|
+| **Aim** | Asks what you want to be able to do, and by when. "Solve any quadratic by 12 March" |
+| **Guess** | Two or three questions before you read. You will be wrong; that is the point |
+| **Meet** | You read, watch, listen, take notes |
+| **Try** | It closes the page and asks. You answer from memory and say how sure you are |
+| **Fix** | Your answer beside the source. You mark the gap in your own words. It goes to your mistakes |
+| **Return** | It comes back tomorrow, next week, next month, sooner if it was shaky |
+| **Use** | A new case, mixed with other topics, so you must also choose the method |
+| **Show** | Explain it, build it, or sit a full trial |
+
+You may enter anywhere and skip anything. The loop is offered, never forced.
 
 ---
 
-## 10. What can kill it
+## 5. What makes it a learning notebook
+
+These are the behaviours no ordinary notebook has. They are the product.
+
+1. **Closed book.** One key hides the page and leaves only headings and questions. Say or write what you remember, then open it and see what was missing.
+2. **Turn into a question.** Select any line. Noeos drafts a question; you keep, change or drop it.
+3. **The better-question helper.** It flags questions that test nothing ("What is photosynthesis?") and suggests sharper ones ("What happens to the plant's mass in the dark, and why?").
+4. **How sure are you?** Asked before the answer is shown. Being sure and wrong is the most valuable moment in learning, so those come back first.
+5. **The mistake book.** Every mistake in one place, grouped by cause: did not know, mixed up, misread, slipped. Before an exam this is the best page you own.
+6. **Steps that disappear.** A solved example loses one step each time you meet it, until you solve it alone.
+7. **Two that get confused.** Noeos notices when you mix up *affect/effect* or *mean/median* and makes a page that puts them side by side.
+8. **Explain it, then and now.** Your explanations are kept. In December you can read what you wrote in September. Nothing shows growth better.
+9. **The step back.** When something fails twice, it checks what that idea needs, not the same thing again.
+10. **Sources stay attached.** Every note keeps its page number or minute, so you can always check it against the original.
+11. **A day has an end.** Today is never more than you chose. If you were away for two weeks you get 20 minutes, not 400 overdue cards. The rest is quietly respread.
+12. **A question for a person.** Mark what you could not solve. It becomes a neat list for your teacher or friend.
+
+---
+
+## 6. Blocks
+
+A page is made of blocks. Every block answers one question: *what does this tell us about you?*
+
+**Keep** (tells us you met it): text, picture, drawing by hand, formula, code, table, link, film with minutes, sound, file, quote with its source.
+
+**Ask** (tells us you recall or can decide)
+
+| Block | What you do |
+|---|---|
+| Question | Write or say it, then compare |
+| Choice, with reasons | Pick, and say why the others are wrong |
+| Fill the gap | In a text, a formula, a diagram |
+| Order, sort, match | Steps, categories, pairs |
+| Label the picture | A cell, a map, a circuit |
+| Next step | Continue a solution from where it stops |
+| Find the mistake | In a solution, a text, a piece of code |
+
+**Prove** (tells us you can use or explain)
+
+| Block | What you do |
+|---|---|
+| Explain | To a beginner, in writing or voice, checked against a list |
+| New case | A problem you have not seen |
+| Write | Essay, letter, report, against criteria |
+| Speak | Record and compare |
+| Code | Write it, run it, pass the tests |
+| Project | Several steps, with a result you attach |
+| Trial | A timed set, mixed, no help |
+
+**Think** (helps you work): comparison table, timeline, cause and effect, argument for and against, "what I still don't get".
+
+### The same notebook, different subjects
+
+"Understanding" is not the same thing everywhere. Noeos changes what it asks for:
+
+| Subject | What you must be able to do | Blocks that carry it |
+|---|---|---|
+| **Maths, physics** | Choose the method and carry it out | New case, next step, find the mistake, steps that disappear |
+| **Languages** | Understand and produce at speed | Listening gap, speak, write, word in new sentences |
+| **Programming** | Make it work and say why | Code, predict the output, fix the bug, project |
+| **History, law, society** | Explain causes, weigh sources | Timeline, argument, source reading, explain |
+| **Biology, medicine** | Hold a large connected body of facts | Label, compare, case, explain the chain |
+| **A craft or a job** | Do it, safely, more than once | Checklist, film with stops, photo of the result, someone who confirms |
+
+This table is the answer to "learn anything": one engine, with the *proof* fitted to the subject.
+
+---
+
+## 7. Molds: ways of learning
+
+`[OWNER]` "There's some kind of molds." A mold is a way of learning anything, without the subject. It has four parts: **pages** it sets up, **rhythm** (what happens on which day), **checks** it asks for, and **the end** (when it is finished).
+
+| Mold | For | Finished when |
+|---|---|---|
+| **A chapter** | A textbook, one part at a time | Every main idea recalled twice and used once |
+| **A talk or a video** | Lectures, films | You can retell it from memory and answer five questions a week later |
+| **An exam by a date** | School, university, IELTS, SAT | Two full trials at your target |
+| **A new language** | From zero, or a level up | You hold the conversation you set as your aim |
+| **A skill by doing** | Programming, design, cooking | Three projects, each less helped than the last |
+| **Teach it** | Something you half know | A beginner understood your explanation |
+| **A hard paper** | Research, law, a report | You can state the claim, the proof and the weak point |
+| **A question I have** | Curiosity | You can answer it, and name what you are still unsure of |
+| **Fix a weak spot** | One thing that keeps failing | Correct three times, on different days, in mixed sets |
+| **A book** | Non-fiction | Ten ideas kept, three of them used in your life |
+| **Study together** | Two to five people | Everyone explained one part to the others |
+| **Keep it alive** | Something you already know | Never; it comes back a few times a year |
+
+**One mold in full: an exam by a date**
+1. You give the exam, the date and how many minutes a day.
+2. A first check, 25 minutes, over all topics. No marks, only a map of what holds and what does not.
+3. Topics are ordered by *points you can win per hour*, not by the textbook. You can drag them.
+4. Each topic runs the loop: guess, meet, try, fix.
+5. From the second week, every day has a mixed set from older topics.
+6. A full trial halfway. The plan is redone from it, and you see what changed and why.
+7. The last ten days: only mistakes, mixed sets and one more trial. Nothing new.
+8. The day before: 20 minutes and sleep.
+
+**Making your own.** Any page you like can be saved as a mold. Change the rhythm by moving days on a line, choose what counts as finished, give it a name. No code.
+
+---
+
+## 8. Packets: subjects ready to open
+
+A packet is a subject prepared by a person who knows it. It opens **inside your notebook as your pages**, not as a course you visit.
+
+| Inside | |
+|---|---|
+| **Ideas** | With what each one needs |
+| **Short explanations** | One idea, one screen, more than one way of explaining |
+| **Questions and new cases** | At least four per idea, two of them never shown while learning, so *Used* is honest |
+| **Common mistakes** | And what each one means |
+| **A suggested mold** | You can choose another |
+| **Who made it, who checked it, when** | A name, not "AI" |
+
+- **It mixes with your notes.** Your lecture on quadratics and the packet's page on quadratics are about the same idea, so they share one line of evidence.
+- **You can cut it to pieces.** Delete, reorder, rewrite. When the author improves it, you see the change and decide.
+- **Three sizes:** one topic (an evening), a unit (two weeks), a subject (months).
+
+**First packets** come from what Schood already has reviewed: Admission maths and IELTS writing. `[VERIFY]` whether each has four questions per idea.
+
+---
+
+## 9. Today
+
+Open Noeos and you see one short list. Example:
+
+> **Today, 20 minutes**
+> 1. Three questions on quadratics. *You were sure and wrong on Tuesday.*
+> 2. One new problem, topic not told. *You can recall the methods; now choose one.*
+> 3. Explain "discriminant" in two sentences. *Last time you left out why it works.*
+> 4. Your page on inequalities, from where you stopped.
+
+How it chooses, in order: what is about to fade and matters for your aim, what you were sure of and got wrong, what blocks other ideas, then something new. It mixes topics on purpose. Every line says why, and each has *not now* and *I know this*. Saying "I know this" gives you one question to prove it.
+
+---
+
+## 10. AI: six jobs and hard limits
+
+| Job | What it does |
+|---|---|
+| **Reading partner** | Answers anything while you read, from your sources first, and shows where it found it |
+| **Question maker** | Drafts questions from your page; you approve |
+| **Listener** | Reads your explanation, checks it against the list, asks about the hole |
+| **Hint giver** | One small push, then a bigger one. Three before a solution |
+| **Case writer** | New problems of the same kind, checked before you see them |
+| **Librarian** | Finds the place in your own sources where the answer is |
+
+**It never:** writes your notes, gives the answer to a practice question before a try, claims you know something, or states a fact without showing the source it came from. Where a right answer can be computed (maths, code, dates, word forms), a program checks it, not the AI.
+
+**Cost:** recall and review need no AI at all, so the core works for a free user, offline, and at almost no cost. AI is used only when drafting, listening and hinting, with a daily amount per person.
+
+---
+
+## 11. How people extend it
+
+This is what turns a tool into something that lasts. Four steps, each needing a little more skill:
+
+| Step | Who | What they do |
+|---|---|---|
+| **1. Change** | Everyone | Rearrange, rename, recolour, change the rhythm, hide what they don't use |
+| **2. Make** | Everyone | Save a page as a mold, a set of pages as a packet, a question as a reusable type |
+| **3. Connect** | Teachers, power users | Bring in Word, PDF, Anki decks, Notion pages, films. Send out all of it as plain files |
+| **4. Build** | Programmers | New blocks and checkers |
+
+**The rule that makes step 4 work:** a block is only allowed in if it answers *what does this show about the learner?* Every new block must report one of three things: recalled, used or explained, with the attempt attached. So a chemistry balancer, a chess board or a piano keyboard made by a stranger feeds the same Today, the same margin line and the same record as our own blocks. In Notion or Obsidian an add-on is a decoration. Here it joins the learning.
+
+**What a mold really is:** a small readable file, not a program. That keeps it safe to share, easy to change, and possible for AI to help write: "make me a mold for learning poems by heart".
+
+**The library.** People publish molds and packets with their name. Each shows how many people *finished* it and how much they could still do a month later, not stars or downloads. That number is the best thing Noeos can own: nobody else can say which way of learning a subject works. `[ASSUMPTION]`
+
+**A warning from Obsidian.** Its add-ons grew so fast this year that members complain of being overwhelmed ([forum](https://forum.obsidian.md/t/there-are-10-683-plugins-as-of-2026-11-21-feeling-sad-and-overwhelmed/118891)). So: molds and packets are open to all from early on; blocks by outside programmers come late, run in a closed box without access to your notes, and are reviewed.
+
+---
+
+## 12. Other people
+
+Learning alone is hard, but a social network is not the answer. Three small things:
+
+- **A partner.** One person sees your aim and whether you came this week. Nothing else unless you share it.
+- **A page together.** Two to five people. Each explains a part; the others' questions become everyone's questions.
+- **A teacher.** You invite them. They see where you are stuck and can leave a question on your page. They never see private notes.
+
+Later, a school or a company gives its packets and sees only what the learner agreed to share. Kleon already does the company side.
+
+**A record you can show.** For any idea or subject you can make a page: what you could do, when, with the work attached. It says *shown in Noeos*. The word *verified* appears only when a person or a supervised trial stands behind it; Schood's Assessment Cloud and Proctor can provide that.
+
+---
+
+## 13. Three people, one notebook
+
+**Malika, 17, admission maths in 14 weeks.** Opens the packet and chooses *an exam by a date*. The first check shows that fractions, not logarithms, cost most. Photographs her school notes; they join the same ideas. Week 6: the mistake book shows that half her errors are misreading, so Today adds "say what is asked" before each problem.
+
+**Bekzod, 24, learning to program for work.** No packet. Starts with *a skill by doing* and one project, a price tracker. Adds ideas as he meets them. Each project gives fewer hints. His record is three working projects with his own explanations.
+
+**Dilnoza, 31, nurse, reading about diabetes care.** Brings two PDFs and a recorded talk. Uses *a hard paper*. Ten ideas kept. *Keep it alive* asks two questions a month. After a year she still knows them.
+
+---
+
+## 14. The screens
+
+Only five, so it stays calm:
+
+1. **Today.** The list above. The front door.
+2. **Page.** The notebook. Slash menu for blocks, one key for closed book, the thin line in the margin.
+3. **Ideas.** Everything you are learning, by strength, by subject, or as a map.
+4. **Shelf.** Your notebooks, molds and packets, and the library.
+5. **Mistakes.** The page you will thank yourself for.
+
+**From the first day:** works on a phone, works offline for reading and review, in Uzbek, Russian and English, usable by keyboard and screen reader. **The first ten minutes:** choose what you want to learn → bring a source or open a packet → three questions → you already have one thing you did not know an hour ago. No tour, no empty page.
+
+---
+
+## 15. Building it
+
+Each stage must earn the next. There are no dates, because each ends on a result.
+
+| Stage | What exists | Go on when |
+|---|---|---|
+| **0. By hand** | Ten learners, shared documents, three molds, questions and Today made by us each morning | At least six still open it unasked in week 4, and most can solve new cases from week 1 |
+| **1. The notebook** | Pages, 6 Keep, 5 Ask and 2 Prove blocks. Ideas with evidence. Today. Closed book. Mistakes. Three molds. One packet. Bring in text, PDF, picture. Take everything out | 30 people use it four days a week for a month |
+| **2. Depth** | All blocks of section 6 except code. Steps that disappear, step back, confused pairs, then and now. AI listener and hints. Twelve molds. Voice. Offline | People reach *Used* on most ideas they start, and a month later still hold them |
+| **3. Making** | Save your own molds and packets, the library, the partner, the teacher, the shared page, Anki and Notion import | People we don't know publish molds that others finish |
+| **4. Breadth** | Code block, subject block sets, results per mold and packet, record page, schools and companies | Someone pays for a packet, and a school or company asks for its own |
+| **5. Open** | Outside programmers build blocks | |
+
+**Technical choices**
+
+| Question | Choice |
+|---|---|
+| **Where** | Its own app, noeos on a Schood address, one Schood account |
+| **Database** | Its own project. Schood's is at its limit of 100 functions and 500 MB `[VERIFY plan and price before stage 1]` |
+| **Page format** | Blocks as data with fixed ids, so evidence survives editing. An existing open editor, not our own `[VERIFY which]` |
+| **Evidence** | A list of attempts that is only added to. What you know is always calculated from it, so the rules can improve without losing history |
+| **Review timing** | The FSRS schedule already used in Schood English |
+| **Offline** | Pages and due questions kept on the device, joined when back online |
+| **Files** | Large media stays where it is (YouTube, Drive) until there is our own storage |
+
+**What Schood already gives us:** review schedule (English), question types, lesson blocks and film with stops (Kleon), tutor and drafting (Schood AI), mastery by topic (Admission maths), supervised trials (Assessment Cloud, Proctor). `[ASSUMPTION]` Roughly the checking half exists. The editor, the idea and the molds are new.
+
+---
+
+## 16. How we know it works
+
+| Measure | Why this one |
+|---|---|
+| **Still able after 30 days** | The only number that means learning. Tested with cases never shown before |
+| **Days per week, unasked** | Habit |
+| **Notes turned into questions** | Whether people use it to learn or only to store |
+| **From met to used** | Whether ideas go deep |
+| **Molds and packets finished, by whom** | Whether making works |
+
+We will not report time in the app, pages made or streaks as success.
+
+---
+
+## 17. Money `[ASSUMPTION]`
+
+| | |
+|---|---|
+| **Free, always** | The notebook, review, Today, your own molds, export |
+| **Personal plan** | AI listener, hints and cases; voice; larger files |
+| **Packets** | Bought once or included. Authors get a share |
+| **Schools and companies** | Their own packets, and the results learners agree to share |
+
+Prices are the owner's decision. None are set here.
+
+---
+
+## 18. What can kill it, and what we refuse
 
 | Risk | Answer |
 |---|---|
-| **The empty page.** Freedom scares learners | It never opens empty: choose a mold, bring a file, or open a packet |
-| **It becomes six products again** | Nothing enters the first version unless it makes *Keep → Ask → Prove* better |
-| **Too few users.** Of 129 real Schood accounts, 5 signed in over 90 days (2026-12-17, [47](47_SHARED_LEARNER_CORE.md)) | The four-week test finds the first ten people before we write code |
-| **It takes time from what can already be sold** | Kleon is live and has prices. Noeos stays a test until Kleon has its first paying company |
-| **"Verified" that means nothing** | The word is not used until a person or a checked test stands behind it |
+| **It becomes Notion with quizzes** | The idea and its evidence come first. If a feature does not make evidence better, it waits |
+| **Too complicated** | Five screens. A page works as a plain notebook if you ignore everything else |
+| **The empty page** | It never opens empty |
+| **Making questions feels like work** | Drafted for you, one key to accept, useful the same minute |
+| **AI is wrong** | Computed checks where possible, sources shown, a "this is wrong" button on everything |
+| **Few users.** 5 of 129 Schood accounts signed in over 90 days ([47](47_SHARED_LEARNER_CORE.md)) | Stage 0 finds ten people first. Malika's exam is the way in, because she has a date |
+| **It pulls effort from Kleon** | Stage 0 costs almost no building. Stage 1 starts after Kleon's first paying company, unless the owner decides otherwise |
+
+**We refuse:** a feed, leaderboards, streak pressure, a course marketplace, AI-written notes, a personality or IQ label, selling what learners write.
 
 ---
 
-## 11. The name
+## 19. The name
 
-*Noeos* is close to the Greek *noesis*, understanding, which fits. Two web searches found no company or trademark spelled exactly like it. Near names exist: **neoos** (a registered EU trademark for audio), **NEOS** (several US software marks) and **Noesis** (education). People will also misspell it. `[VERIFY]` A proper search in the EU, US and Uzbek registers, plus the domains, before any public use.
+*Noeos* is close to *noesis*, understanding. Two web searches found no exact match. Near names: **neoos** (EU trademark, audio), **NEOS** (US software marks), **Noesis** (education). `[VERIFY]` a proper search in the EU, US and Uzbek registers, and the domains.
 
 ---
 
-## 12. Decisions for the owner
+## 20. Decisions for the owner
 
 | # | Question | Recommendation |
 |---|---|---|
-| 1 | Is the notebook the core, with the six capabilities growing out of it? | Yes |
-| 2 | Who is first? | A student with one hard subject and a date |
-| 3 | Build now, or test with ten people first? | Test first, four weeks |
-| 4 | Part of Schood, or its own brand? | Same Schood account, own name, like Kleon |
-| 5 | Which subject for the first packet? | The one where we can find ten students this month |
+| 1 | Is "the idea with evidence" the centre? | Yes. It is what others cannot add easily |
+| 2 | Who is first? | Malika: one hard subject and a date |
+| 3 | Start with stage 0? | Yes, and draw the page and Today screens at the same time |
+| 4 | First subject | Admission maths: right answers can be computed, and the content exists |
+| 5 | Own name under the Schood account? | Yes, like Kleon |
+
+---
+
+## Appendix A. A complete small packet: the discriminant
+
+One evening. This is the size and quality every packet topic should have.
+
+**Aim:** decide how many real roots a quadratic has without solving it, and use that to find an unknown.
+
+**What it needs:** squares of negative numbers; standard form ax² + bx + c = 0.
+
+**Guess first**
+1. Can a quadratic have no real roots at all? Draw what that would look like.
+2. x² + 4x + 4 = 0 and x² + 4x + 5 = 0 differ by one number. Do they have the same number of roots?
+
+**Ideas and short explanations**
+
+| Idea | In one screen |
+|---|---|
+| **What it is** | D = b² − 4ac, the part under the root in the formula |
+| **Why it decides** | You can take the root of a positive number two ways, of zero one way, of a negative number not at all |
+| **What it looks like** | The curve crosses the x-axis twice, touches it once, or misses it |
+| **Turning it round** | "Exactly one root" means D = 0. That gives an equation for the unknown |
+
+**Questions**
+
+| # | Shows | Question | Answer |
+|---|---|---|---|
+| 1 | Recalled | Write D for ax² + bx + c = 0 | b² − 4ac |
+| 2 | Recalled | D is negative. What do you know? | No real roots |
+| 3 | Recalled | Find D for 2x² − 3x − 5 = 0 | 9 + 40 = 49, so two roots |
+| 4 | Used | x² + 6x + k = 0 has exactly one root. Find k | 36 − 4k = 0, k = 9 |
+| 5 | Used, kept back | For which k does x² + kx + 16 = 0 have two different real roots? | k² > 64, so k < −8 or k > 8 |
+| 6 | Used, kept back, topic not told | Show that y = x² + 2x + 3 never touches the x-axis | D = 4 − 12 = −8, so no real roots |
+| 7 | Explained | Tell someone who knows the formula why D < 0 means no real roots | Must name: D sits under the root; no real root of a negative number; so the formula gives nothing real |
+
+**Common mistakes**
+
+| What you see | What it means | What comes next |
+|---|---|---|
+| 9 − 40 in question 3 | Lost the minus in −4 · 2 · (−5) | Two sign exercises, not another discriminant |
+| b² read as −9 | Squares of negatives are shaky | Step back to squares |
+| Question 5 answered "k > 8" only | Forgot the negative side of k² > 64 | Page on inequalities with squares |
+
+Questions 5 and 6 are never shown while learning. That is what makes *Used* honest.
+
+---
+
+## Appendix B. What a mold looks like inside
+
+A mold is readable by a person and by a program. This is *A chapter*:
+
+```yaml
+mold: A chapter
+for: one chapter or lecture at a time
+asks: [source, pages, minutes_a_day]
+pages:
+  - Before:  [guess x3, "What do I already know?"]
+  - Notes:   [free page, linked to the source]
+  - Gaps:    [what the closed book showed]
+rhythm:
+  day 1:   guess, read, closed book, mark the gaps
+  day 2:   recall the main ideas, turn each gap into a question
+  day 4:   recall, one new case
+  day 9:   new cases mixed with older chapters
+  day 21:  explain the chapter in five sentences
+finished:
+  every main idea: recalled on 2 days, used once
+change_freely: [rhythm, pages, finished]
+```
+
+To make your own, change it on the page by dragging; this file is written for you. A teacher can send it in a message, and it opens as a ready notebook.
+
+---
+
+## Appendix C. How the notebook decides what you know
+
+Every attempt is kept: which idea, which question, right or wrong, how sure, with help or without, when. The rest is calculated from that list. First version of the rules, all `[ASSUMPTION]` until stage 1 gives data:
+
+| State | Rule |
+|---|---|
+| **Recalled** | Right without help on two different days |
+| **Used** | Right without help on a question kept back until then, at least a day after learning |
+| **Explained** | Every point on the list present, in your own words. A teacher, a friend or the AI listener says so, and the record names which |
+| **Fading** | The review schedule expects less than about four chances in five that you still have it |
+| **Lost** | Wrong twice in a row. Its needs are checked before it is taught again |
+
+- **Help counts.** Right after a hint keeps the idea moving but does not raise it.
+- **Sure and wrong** brings it back the next day. **Unsure and right** brings it back sooner than sure and right.
+- **One question never decides.** A lucky choice among four proves little, so choices alone cannot give *Used*.
+- **You can disagree.** "This is wrong" removes an attempt from the calculation and keeps it in the list, so the record stays honest.
