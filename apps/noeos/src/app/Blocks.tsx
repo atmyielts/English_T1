@@ -1,0 +1,38 @@
+import { useState } from 'react';
+import { known, levelName, type Idea, type Kind } from '../learn';
+import { change, changePage, id, type Block, type Page, type Space } from '../store';
+import { Grow, Icon } from '../parts';
+import { toolOf } from './tools';
+
+type Act = { onTry: (idea: string, kind?: Kind) => void; onAdd: (after: string) => void };
+export const insert = (sid: string, pid: string, after: string | undefined, ...blocks: Block[]) => changePage(sid, pid, (p) => { const i = after ? p.blocks.findIndex((b) => b.id === after) : p.blocks.length - 1, at = i < 0 ? p.blocks.length : i, now = p.blocks[at], put = now?.type === 'text' && !now.text ? 1 : 0; return { blocks: [...p.blocks.slice(0, at + (put ? 0 : 1)), ...blocks, ...p.blocks.slice(at + 1)] }; });
+export const keepIdea = (sid: string, pid: string, name: string, text: string, after?: string) => { const iid = id(); change(sid, (s) => ({ ideas: [...s.ideas, { id: iid, name, text, page: pid }] })); insert(sid, pid, after, { id: id(), type: 'idea', idea: iid }); return iid; };
+
+function IdeaBlock({ space, idea, onTry, onDrop }: { space: Space; idea: Idea; onTry: Act['onTry']; onDrop: () => void }) {
+  const k = known(idea.id, space.attempts, Date.now()), [more, setMore] = useState(false), mine = space.questions.filter((q) => q.idea === idea.id), others = space.ideas.filter((i) => i.id !== idea.id), edit = (c: Partial<Idea>) => change(space.id, (s) => ({ ideas: s.ideas.map((i) => (i.id === idea.id ? { ...i, ...c } : i)) }));
+  const [ask, setAsk] = useState(''), [answer, setAnswer] = useState(''), [kind, setKind] = useState<Kind>('recall');
+  return <section className="idea" aria-label={idea.name}>
+    <div className="idea-in"><div className="idea-mark"><span className="idea-full" aria-hidden="true"><i style={{ transform: `scaleX(${k.full})` }} /></span><Grow className="idea-name" aria-label="Idea" placeholder="Name the idea" value={idea.name} onText={(name) => edit({ name })} /></div><Grow className="idea-text" aria-label="The idea in one or two sentences" placeholder="Say it in one or two sentences of your own" value={idea.text} onText={(text) => edit({ text })} />
+      <div className="idea-do"><span title={k.tries ? `${k.tries} tries` : undefined}>{levelName[k.level]}{k.lastWrong ? ', slipped' : k.tries && k.chance < .82 ? ', fading' : ''}</span><button onClick={() => onTry(idea.id)}>Try it</button><button onClick={() => onTry(idea.id, 'explain')}>Explain it</button><button aria-expanded={more} onClick={() => setMore(!more)}>{more ? 'Less' : 'More'}</button></div>
+      {more && <div className="idea-more">
+        {!!mine.length && <ul>{mine.map((q) => <li key={q.id}><span>{q.held ? 'Kept back: a question you haven’t seen' : q.ask}</span><button className="round" aria-label="Remove this question" onClick={() => change(space.id, (s) => ({ questions: s.questions.filter((x) => x.id !== q.id) }))}><Icon name="close" /></button></li>)}</ul>}
+        <div className="write-q"><input value={ask} onChange={(e) => setAsk(e.target.value)} aria-label="Your question" placeholder="Write a question about it" /><input value={answer} onChange={(e) => setAnswer(e.target.value)} aria-label="The answer" placeholder="The answer" /><select value={kind} aria-label="What it shows" onChange={(e) => setKind(e.target.value as Kind)}><option value="recall">I remember it</option><option value="use">I can use it</option></select><button className="btn pale small" disabled={!ask.trim() || !answer.trim()} onClick={() => { change(space.id, (s) => ({ questions: [...s.questions, { id: id(), idea: idea.id, kind, ask: ask.trim(), answer: answer.trim() }] })); setAsk(''); setAnswer(''); }}>Keep</button></div>
+        <div className="idea-links">{!!others.length && <label>It stands on <select value={idea.needs?.[0] ?? ''} onChange={(e) => edit({ needs: e.target.value ? [e.target.value] : [] })}><option value="">nothing here</option>{others.map((o) => <option key={o.id} value={o.id}>{o.name || 'Unnamed idea'}</option>)}</select></label>}<button onClick={onDrop}>Remove this idea</button></div>
+      </div>}</div></section>;
+}
+
+export function Blocks({ space, page, focus, setFocus, onTry, onAdd }: { space: Space; page: Page; focus?: string; setFocus: (b?: string) => void } & Act) {
+  const set = (bid: string, c: Partial<Block>) => changePage(space.id, page.id, (p) => ({ blocks: p.blocks.map((b) => (b.id === bid ? ({ ...b, ...c } as Block) : b)) })), drop = (bid: string) => changePage(space.id, page.id, (p) => ({ blocks: p.blocks.length > 1 ? p.blocks.filter((b) => b.id !== bid) : [{ id: id(), type: 'text', text: '' }] }));
+  return <div className="blocks">{page.blocks.map((b, n) => {
+    const Tool = b.type === 'tool' ? toolOf(b.tool) : undefined, idea = b.type === 'idea' ? space.ideas.find((i) => i.id === b.idea) : undefined;
+    return <div key={b.id} className={`block ${b.type}`}>
+      {b.type === 'text' || b.type === 'head' || b.type === 'point' ? <Grow value={b.text} focus={focus === b.id} aria-label={b.type === 'head' ? 'Heading' : 'Text'} placeholder={b.type === 'head' ? 'Heading' : n === page.blocks.length - 1 ? 'Write, or press / for tools' : ''} onFocus={() => focus !== b.id && setFocus(b.id)}
+        onText={(t) => { if (b.type === 'text' && t === '/') { onAdd(b.id); return; } if (b.type === 'text' && /^#\s/.test(t)) return set(b.id, { type: 'head', text: t.slice(2) }); if (b.type === 'text' && /^[-*]\s/.test(t)) return set(b.id, { type: 'point', text: t.slice(2) }); set(b.id, { text: t }); }}
+        onKeyDown={(e) => { const t = e.currentTarget; if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); const nid = id(), at = t.selectionStart; if (b.type === 'point' && !b.text) return set(b.id, { type: 'text' }); const [l, r] = [b.text.slice(0, at), b.text.slice(t.selectionEnd)]; changePage(space.id, page.id, (p) => { const i = p.blocks.findIndex((x) => x.id === b.id); return { blocks: [...p.blocks.slice(0, i), { ...b, text: l }, { id: nid, type: b.type === 'point' ? 'point' : 'text', text: r }, ...p.blocks.slice(i + 1)] }; }); setFocus(nid); }
+          else if (e.key === 'Backspace' && !t.selectionStart && !t.selectionEnd) { if (b.type !== 'text') { e.preventDefault(); return set(b.id, { type: 'text' }); } const prev = page.blocks[n - 1]; if (prev && 'text' in prev && prev.type !== 'quote') { e.preventDefault(); changePage(space.id, page.id, (p) => ({ blocks: p.blocks.filter((x) => x.id !== b.id).map((x) => (x.id === prev.id && 'text' in x ? ({ ...x, text: x.text + b.text } as Block) : x)) })); setFocus(prev.id); } else if (!b.text && page.blocks.length > 1) { e.preventDefault(); drop(b.id); } } }} />
+        : b.type === 'quote' ? <figure><blockquote>{b.text}</blockquote><figcaption>{space.sources.find((s) => s.id === b.source)?.title ?? 'A source you removed'}</figcaption></figure>
+          : idea ? <IdeaBlock space={space} idea={idea} onTry={onTry} onDrop={() => { if (confirm(`Remove “${idea.name || 'this idea'}” and its history?`)) { drop(b.id); change(space.id, (s) => ({ ideas: s.ideas.filter((i) => i.id !== idea.id), questions: s.questions.filter((q) => q.idea !== idea.id), attempts: s.attempts.filter((a) => a.idea !== idea.id) })); } }} />
+            : Tool && b.type === 'tool' ? <section className="tool" aria-label={Tool.name}><Tool.View data={b.data} set={(data) => set(b.id, { data })} /></section> : <p className="soft">This piece isn’t here any more.</p>}
+      {b.type !== 'text' && b.type !== 'idea' && <button className="round block-drop" aria-label="Remove" onClick={() => drop(b.id)}><Icon name="close" /></button>}
+    </div>; })}</div>;
+}
