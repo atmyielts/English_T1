@@ -9,7 +9,7 @@ export type { About, Block, Competency, Frozen, HiringStep, Locale, OnboardingIt
 
 export type Channel = 'telegram' | 'sms' | 'email';
 export interface Brand { name: string; color: string | null; logo: string | null }
-export interface Front { slug: string; title: string; branch: string | null; about: About; languages: Locale[]; currency: string }
+export interface Front { slug: string; title: string; branch: string | null; about: About; languages: Locale[]; currency: string; opened_at?: string | null }
 export interface PublicVacancy { company: Brand | null; company_id: string; vacancy: Front; open: boolean; form: ApplicationForm; steps: { kind: HiringStep['kind']; title: Words; minutes: number | null }[]; notice: Notice }
 export interface Notice { version: string; retention_months: number; contact: string | null }
 

@@ -4,6 +4,7 @@ import { int, isCalendarDate, obj, oneOf, text, uuid } from '../util.ts';
 import { type Candidate, changed, colleague, eraseDay, fetchAll, forbidden, formOf, isOpen, isHr, myVacancies, own, requireHr, runs, settingsOf, type Vacancy, VACANCY_COLUMNS, vacancyOf } from './common.ts';
 import { courseGaps } from './courses.ts';
 import { slugFor } from './library.ts';
+import { requireRoom } from './plan.ts';
 import { amount, cleanAbout, cleanForm, cleanSteps, list, type Locale, LOCALES, type TestSkill } from './model.ts';
 
 export const CURRENCIES = ['UZS', 'USD', 'EUR', 'RUB', 'KZT'] as const;
@@ -76,9 +77,14 @@ async function setStatus(ctx: Ctx, vacancy: Vacancy, status: Vacancy['status'], 
   await ctx.audit('kleon.vacancy_status', vacancy.id, { from: vacancy.status, to: status });
   return row;
 }
-export async function openVacancy(ctx: Ctx, vacancy: Vacancy): Promise<Vacancy> {
+/** Everything that could still stop a vacancy from opening. */
+export async function mayOpen(ctx: Ctx, vacancy: Vacancy): Promise<void> {
   const problems = await readiness(ctx, vacancy);
   if (problems.length) throw new CompanyError('not_ready', 'This vacancy is missing something.', 409, { problems });
+  await requireRoom(ctx);
+}
+export async function openVacancy(ctx: Ctx, vacancy: Vacancy): Promise<Vacancy> {
+  await mayOpen(ctx, vacancy);
   return await setStatus(ctx, vacancy, 'open', { opened_at: vacancy.opened_at ?? ctx.now().toISOString(), closed_at: null });
 }
 
@@ -189,8 +195,8 @@ export const routes: Route[] = [
         // A vacancy approved once may pause and reopen without asking again.
         const approved = vacancy.opened_at !== null;
         if (!approved) {
-          const problems = await readiness(ctx, vacancy);
-          if (problems.length) throw new CompanyError('not_ready', 'This vacancy is missing something.', 409, { problems });
+          // Said before anyone is asked to approve, not after.
+          await mayOpen(ctx, vacancy);
           if (await askApproval(ctx, 'vacancy', vacancy.id)) return { vacancy: await setStatus(ctx, vacancy, 'approval') };
         }
         return { vacancy: await openVacancy(ctx, vacancy) };

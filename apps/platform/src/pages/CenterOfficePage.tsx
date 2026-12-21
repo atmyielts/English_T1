@@ -105,7 +105,7 @@ import {
   type PartnerVoucher,
   type PartnerVoucherBatch,
 } from '../lib/platformClient';
-import { withoutSchoodAiPlans } from '../lib/schoodAi';
+import { plansForSeats } from '../lib/schoodAi';
 
 type Tab = 'overview' | 'academies' | 'upgrade' | 'wallet' | 'buy' | 'vouchers' | 'students' | 'events' | 'reviews' | 'staff' | 'results' | 'reports' | 'branding' | 'payments';
 type PendingKind = 'tickets' | 'seats' | 'tier' | 'wallet';
@@ -840,7 +840,7 @@ export const CenterOfficePage: React.FC = () => {
       setDashboard(dashRes);
       setCatalog(catalogRes.experiences ?? []);
       // The plans for seats and for vouchers.
-      const seatPlans = withoutSchoodAiPlans(plansRes.plans ?? catalogRes.plans);
+      const seatPlans = plansForSeats(plansRes.plans ?? catalogRes.plans);
       setPlans(seatPlans);
       void ticketRes;
       void seatRes;

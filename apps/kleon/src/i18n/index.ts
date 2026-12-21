@@ -9,12 +9,13 @@ import { course } from './course.ts';
 import { pages } from './pages.ts';
 import { learn } from './learn.ts';
 import { person } from './person.ts';
+import { prices } from './prices.ts';
 import { site } from './site.ts';
 import { library } from './library.ts';
 import { work } from './work.ts';
 
 export type Lines = Record<string, readonly [en: string, ru: string, uz: string]>;
-const all = { ...codes, ...site, ...pages, ...person, ...learn, ...course, ...work, ...library, ...build };
+const all = { ...codes, ...site, ...pages, ...prices, ...person, ...learn, ...course, ...work, ...library, ...build };
 export type Key = keyof typeof all;
 const pick = (index: 0 | 1 | 2) => Object.fromEntries(Object.entries(all).map(([key, line]) => [key, line[index]])) as Record<Key, string>;
 export const catalogs: Catalogs<Key> = { en: pick(0), ru: pick(1), uz: pick(2) };
@@ -37,13 +38,14 @@ export interface Speak {
 const ZONE = 'Asia/Tashkent';
 const UZ_MONTHS = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
 export function useSpeak(): Speak {
-  const { t, locale, number } = useI18n(), has = (key: string) => key in all;
+  const { t, locale } = useI18n(), has = (key: string) => key in all;
   const instant = (value: string | Date) => typeof value === 'string' ? new Date(value.length === 10 ? `${value}T12:00:00+05:00` : value) : value;
   const part = (value: string | Date, options: Intl.DateTimeFormatOptions, tag = 'en-GB') => new Intl.DateTimeFormat(tag, { timeZone: ZONE, ...options }).format(instant(value));
   // Browsers often lack Uzbek month names and print "M01", so these are ours.
   const day = (value: string | Date) => locale === 'uz' ? `${part(value, { day: 'numeric' })}-${UZ_MONTHS[Number(part(value, { month: 'numeric' })) - 1]}` : part(value, { day: 'numeric', month: 'long' }, locale === 'ru' ? 'ru-RU' : 'en-GB');
   const time = (value: string | Date) => part(value, { hour: '2-digit', minute: '2-digit', hour12: false });
-  const num = (value: number) => number(value).replace(/,/g, ' ');
+  // The same in every browser and when pages are written, whatever languages it knows.
+  const num = (value: number) => new Intl.NumberFormat('en-US').format(value).replace(/[.,]/g, (mark) => mark === ',' ? '\u00a0' : locale === 'en' ? '.' : ',');
   return {
     t: t as Speak['t'], locale, day, time, num,
     code: (group, value) => value ? has(`${group}.${value}`) ? t(`${group}.${value}`) : value : '',

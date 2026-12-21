@@ -1,0 +1,8 @@
+/w /app 200
+/w/* /app 200
+/start /app 200
+/join/* /app 200
+/certificate/* /app 200
+/c/* /app 200
+/jobs/* /job 200
+/j/* /job 200

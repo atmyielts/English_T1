@@ -7,8 +7,9 @@ import { SCENES } from './scenes.tsx';
 
 const DEAL = [0, 1, 2, 4, 5] as const; // Teach, Test, Meet, Offer, Welcome
 export function Deck() {
-  const { t } = useSpeak(), [at, setAt] = useState(0), [on, setOn] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches), from = useRef<number | null>(null), box = useRef<HTMLDivElement>(null), seen = useRef(true);
+  const { t } = useSpeak(), [at, setAt] = useState(0), [on, setOn] = useState(true), from = useRef<number | null>(null), box = useRef<HTMLDivElement>(null), seen = useRef(true);
   const next = () => setAt((now) => (now + 1) % DEAL.length);
+  useEffect(() => { if (matchMedia('(prefers-reduced-motion: reduce)').matches) setOn(false); }, []);
   useEffect(() => { const watch = new IntersectionObserver(([entry]) => { seen.current = entry.isIntersecting; }); watch.observe(box.current!); return () => watch.disconnect(); }, []);
   useEffect(() => { if (!on) return; const timer = setTimeout(function step() { if (seen.current && !document.hidden) next(); else timerAgain = setTimeout(step, 900); }, 2900); let timerAgain = 0 as unknown as ReturnType<typeof setTimeout>; return () => { clearTimeout(timer); clearTimeout(timerAgain); }; }, [on, at]);
   return <div className="deck" ref={box}>

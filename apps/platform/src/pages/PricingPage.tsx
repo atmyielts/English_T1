@@ -5,6 +5,7 @@ import { supabase } from '../lib/supabase';
 import { getMe, trialClaim, trialStatus, type BillingPlan, type TrialStatusResponse } from '../lib/platformClient';
 import { filterVisibleProducts, isArchivedProduct, isArchivedProductSlug, productSlug } from '../lib/productVisibility';
 import { isExternalUrl, sanitizeReturnTo } from '../lib/returnTo';
+import { isKleon, KleonDot, KleonEdge, KLEON_URL } from '../lib/kleon';
 import { isSchoodAi } from '../lib/schoodAi';
 import { SiteHeader, type SiteHeaderAction } from '../components/layout/SiteHeader';
 import { SeoHead, createBreadcrumbSchema, createOrganizationSchema, createWebPageSchema } from '../components/seo/SeoHead';
@@ -38,9 +39,9 @@ type LimitEntry = { key: string; label: string; value: number };
 type Translate = (key: TranslationKey, params?: Record<string, string | number>) => string;
 type SessionInfo = { accessToken: string; userId: string };
 
-const PRICING_TITLE = 'Schood Pricing | IELTS, SAT, TOEFL and English plans';
+const PRICING_TITLE = 'Schood Pricing | IELTS, SAT, TOEFL, English and Kleon plans';
 const PRICING_DESCRIPTION =
-  'Prices for every Schood service: IELTS, SAT and TOEFL simulators, practice, playbooks, Complete bundles and English plans. Sign in only when you buy.';
+  'Prices for every Schood service: IELTS, SAT and TOEFL simulators, practice, playbooks, Complete bundles, English plans and Kleon for hiring. Sign in only when you buy.';
 
 const metaOf = (p: ProductRow): ProductMeta => (p.metadata ?? {}) as ProductMeta;
 
@@ -149,6 +150,8 @@ const isBundleProduct = (p: ProductRow): boolean =>
   stringList(metaOf(p).bundle_product_ids).length > 0 || productSlug(p) === ENGLISH_BUNDLE_SLUG;
 
 const resolveProductLandingUrl = (p: ProductRow, fallbackReturnTo: string): string => {
+  // Paying for Kleon leads into the workspace, not to its front page.
+  if (isKleon(p)) return KLEON_URL;
   const explicit = typeof metaOf(p).app_url === 'string' ? String(metaOf(p).app_url).trim() : '';
   if (explicit) return explicit;
   if (isExternalUrl(fallbackReturnTo)) {
@@ -161,8 +164,8 @@ const resolveProductLandingUrl = (p: ProductRow, fallbackReturnTo: string): stri
   return '/';
 };
 
-type GroupKey = 'ielts' | 'sat' | 'toefl' | 'english' | 'ai' | 'other';
-const GROUP_ORDER: GroupKey[] = ['ielts', 'sat', 'toefl', 'english', 'ai', 'other'];
+type GroupKey = 'ielts' | 'sat' | 'toefl' | 'english' | 'ai' | 'companies' | 'other';
+const GROUP_ORDER: GroupKey[] = ['ielts', 'sat', 'toefl', 'english', 'ai', 'companies', 'other'];
 const GROUP_TITLE: Record<GroupKey, TranslationKey> = {
   ielts: 'examFamily.ielts.title',
   sat: 'examFamily.sat.title',
@@ -171,6 +174,7 @@ const GROUP_TITLE: Record<GroupKey, TranslationKey> = {
   // Schood AI (ai.schood.online): its Plus product is listed here once the owner launches it;
   // every other Schood AI plan is sold from ai.schood.online/pricing.
   ai: 'pricing.group.ai',
+  companies: 'pricing.group.companies',
   other: 'pricing.group.other',
 };
 
@@ -178,6 +182,7 @@ const groupOf = (p: ProductRow): GroupKey => {
   const slug = productSlug(p);
   const family = examFamilyForSlug(slug);
   if (family) return family.key;
+  if (isKleon(p)) return 'companies';
   if (slug.startsWith('english-')) return 'english';
   if (slug.startsWith('schood-ai-')) return 'ai';
   return 'other';
@@ -334,6 +339,7 @@ export const PricingPage: React.FC = () => {
   );
   const selectedIsBundle = selectedProduct ? isBundleProduct(selectedProduct) : false;
   const selectedIsSchoodAi = isSchoodAi(selectedProduct);
+  const selectedIsKleon = isKleon(selectedProduct);
 
   useEffect(() => {
     if (!sessionChecked) return;
@@ -368,7 +374,7 @@ export const PricingPage: React.FC = () => {
       } catch {
         if (!cancelled) setEntitled(false);
       }
-      if (isBundleProduct(selectedProduct) || isSchoodAi(selectedProduct)) return;
+      if (isBundleProduct(selectedProduct) || isSchoodAi(selectedProduct) || isKleon(selectedProduct)) return;
       try {
         setTrialLoading(true);
         const info = await trialStatus(session.accessToken, selectedProduct.id);
@@ -536,15 +542,17 @@ export const PricingPage: React.FC = () => {
     const desc = getPlanDescription(p);
     const separately = included.length > 0 ? separatePrice(includedIdsOf(p), plansByProduct, p.duration_days, p.currency) : null;
     const Icon = recommended ? Crown : Check;
+    const kleon = isKleon(product);
     return (
       <div
         key={p.id}
         data-testid="plan-card"
         className={[
-          'min-w-0 rounded-3xl border shadow-sm overflow-hidden backdrop-blur ring-1 ring-black/5',
+          'relative min-w-0 rounded-3xl border shadow-sm overflow-hidden backdrop-blur ring-1 ring-black/5',
           recommended ? 'border-emerald-300 bg-white/90' : 'border-gray-900/15 bg-white/85',
         ].join(' ')}
       >
+        {kleon ? <KleonEdge /> : null}
         <div className="p-5 md:p-6">
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
@@ -566,8 +574,8 @@ export const PricingPage: React.FC = () => {
               ) : null}
               <div
                 className={[
-                  'w-9 h-9 rounded-2xl flex items-center justify-center text-white',
-                  recommended ? 'bg-emerald-600' : 'bg-gray-900',
+                  'w-9 h-9 rounded-2xl flex items-center justify-center',
+                  kleon ? 'bg-[#cf9fff] text-[#15101c]' : recommended ? 'bg-emerald-600 text-white' : 'bg-gray-900 text-white',
                 ].join(' ')}
                 title={recommended ? badge : t('plans.choosePlan')}
               >
@@ -599,8 +607,8 @@ export const PricingPage: React.FC = () => {
           <div className="mt-5 space-y-2">
             {features.map((f, idx) => (
               <div key={idx} className="flex items-start gap-2 text-sm text-gray-700">
-                <span className="mt-0.5 w-5 h-5 shrink-0 rounded-full bg-emerald-600/10 border border-emerald-600/15 flex items-center justify-center">
-                  <Check size={12} className="text-emerald-700" />
+                <span className={['mt-0.5 w-5 h-5 shrink-0 rounded-full flex items-center justify-center', kleon ? 'bg-[#cf9fff]' : 'bg-emerald-600/10 border border-emerald-600/15'].join(' ')}>
+                  <Check size={12} className={kleon ? 'text-[#15101c]' : 'text-emerald-700'} />
                 </span>
                 <span className="leading-snug">{f}</span>
               </div>
@@ -645,7 +653,7 @@ export const PricingPage: React.FC = () => {
         title={PRICING_TITLE}
         description={PRICING_DESCRIPTION}
         path="/pricing"
-        keywords={['Schood pricing', 'IELTS price', 'SAT price', 'TOEFL price', 'IELTS Complete', 'SAT Complete', 'TOEFL Complete']}
+        keywords={['Schood pricing', 'IELTS price', 'SAT price', 'TOEFL price', 'IELTS Complete', 'SAT Complete', 'TOEFL Complete', 'Kleon price', 'hiring software price']}
         schema={[
           createOrganizationSchema(),
           createWebPageSchema({ title: PRICING_TITLE, description: PRICING_DESCRIPTION, path: '/pricing' }),
@@ -679,7 +687,7 @@ export const PricingPage: React.FC = () => {
             {selectedProduct ? (
               <div className="mt-3 text-sm text-gray-700 flex items-center gap-2">
                 <Layers size={16} className="text-gray-500 shrink-0" />
-                <span>{t('pricing.serviceLabel', { name: selectedProduct.name })}</span>
+                <span>{t('pricing.serviceLabel', { name: selectedProduct.name })}{selectedIsKleon ? <KleonDot /> : null}</span>
               </div>
             ) : null}
             {selectedProduct?.description ? (
@@ -753,13 +761,13 @@ export const PricingPage: React.FC = () => {
           </div>
         ) : null}
 
-        {selectedProduct && (selectedIsBundle || selectedIsSchoodAi) ? (
+        {selectedProduct && (selectedIsBundle || selectedIsSchoodAi || selectedIsKleon) ? (
           <div className="mt-6 bg-white/80 border border-gray-900/15 rounded-2xl p-4 text-sm text-gray-700">
-            {t(selectedIsSchoodAi ? 'pricing.schoodAi.noTrial' : 'pricing.bundle.noTrial')}
+            {t(selectedIsKleon ? 'pricing.kleon.noTrial' : selectedIsSchoodAi ? 'pricing.schoodAi.noTrial' : 'pricing.bundle.noTrial')}
           </div>
         ) : null}
 
-        {selectedProduct && !selectedIsBundle && !selectedIsSchoodAi ? (
+        {selectedProduct && !selectedIsBundle && !selectedIsSchoodAi && !selectedIsKleon ? (
           <div className="mt-6 bg-blue-50/80 border border-blue-200 rounded-2xl p-4 text-blue-900" data-testid="trial-box">
             <div className="font-semibold">{t('pricing.trial.title')}</div>
             {!session ? (
@@ -862,7 +870,7 @@ export const PricingPage: React.FC = () => {
                       <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
                         <div className="min-w-0">
                           <div className="flex flex-wrap items-center gap-2">
-                            <h3 className="text-xl font-bold text-gray-900">{product.name}</h3>
+                            <h3 className="text-xl font-bold text-gray-900">{product.name}{isKleon(product) ? <KleonDot /> : null}</h3>
                             {isBundleProduct(product) ? (
                               <span className="text-[11px] uppercase tracking-wider font-semibold bg-amber-100 text-amber-800 border border-amber-200 rounded-full px-2 py-0.5">
                                 {t('pricing.plan.bundle')}

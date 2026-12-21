@@ -9,7 +9,7 @@ import { cancelScheduled, tell } from './messages.ts';
 import { amount, bad } from './model.ts';
 import { OFFSET } from './schedule.ts';
 import { dayText, fill } from './texts.ts';
-import { type Approval, APPROVAL_COLUMNS, approvalsOf, askApproval, CURRENCIES, day, openVacancy, turnOf } from './vacancies.ts';
+import { type Approval, APPROVAL_COLUMNS, approvalsOf, askApproval, CURRENCIES, day, mayOpen, openVacancy, turnOf } from './vacancies.ts';
 
 export interface Offer {
   id: string; org_id: string; candidate_id: string; revision: number; position: string; salary: number; currency: string; pay_period: string; terms: Record<string, unknown>; start_date: string; body: string;
@@ -164,8 +164,11 @@ export const routes: Route[] = [
       const input = obj(body), yes = oneOf(input.decision, ['approve', 'reject'] as const, 'decision') === 'approve', note = text(input.note, 'note', { max: 1000, optional: true });
       const approval = await own<Approval>(ctx, 'kleon_approvals', params.approval, APPROVAL_COLUMNS, 'This approval');
       if (approval.approver_id !== me(ctx)) throw forbidden();
-      if (turnOf(await approvalsOf(ctx, approval.subject, approval.subject_id))?.id !== approval.id) throw new CompanyError('not_your_turn', 'This is not waiting for you now.', 409);
+      const round = await approvalsOf(ctx, approval.subject, approval.subject_id);
+      if (turnOf(round)?.id !== approval.id) throw new CompanyError('not_your_turn', 'This is not waiting for you now.', 409);
       if (!yes && !note) throw bad('note', 'Say what should change.');
+      // The last yes opens the vacancy. If it cannot open now, the yes is not taken, so nobody has to ask everyone again.
+      if (yes && approval.subject === 'vacancy' && !turnOf(round.map((row) => row.id === approval.id ? { ...row, status: 'approved' } : row))) await mayOpen(ctx, await own<Vacancy>(ctx, 'kleon_vacancies', approval.subject_id, VACANCY_COLUMNS, 'This vacancy'));
       const answered = check<Approval | null>(await ctx.db.from('kleon_approvals').update({ status: yes ? 'approved' : 'rejected', note, decided_at: ctx.now().toISOString() }).eq('id', approval.id).eq('status', 'waiting').select(APPROVAL_COLUMNS).maybeSingle());
       if (!answered) throw changed();
       const last = yes && !turnOf(await approvalsOf(ctx, approval.subject, approval.subject_id));

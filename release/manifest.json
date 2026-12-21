@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "releaseId": "kleon-first-version",
+  "releaseId": "kleon-on-sale-and-findable",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "kleon"
+    "kleon",
+    "platform"
   ],
   "migrations": [
-    "20261220150000_company_kleon.sql"
+    "20261221110000_company_kleon_plans.sql"
   ],
   "edgeFunctions": [
     "company"
@@ -17,25 +18,23 @@
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261220150000_company_kleon.sql",
+    "migration:20261221110000_company_kleon_plans.sql",
     "function:company",
-    "verify:kleon-first-version"
+    "verify:kleon-on-sale-and-findable"
   ],
   "manualFollowUps": [
-    "Run the Configure Kleon Domain workflow once. It creates the Pages project schood-kleon, kleon.schood.online and its DNS record. Then re-run the kleon job of the Pages deployment, which cannot succeed before the project exists.",
-    "Wait for the owner's agreement and for a database without outages. Then run supabase db push --linked from an isolated migration history whose dry run lists only 20261220150000_company_kleon.sql. It adds the kleon_ tables and one unique index each on company_members and company_departments; nothing existing is changed or removed.",
-    "Add Kleon to the addresses the company function answers, keeping those already there: supabase secrets set COMPANY_ALLOWED_ORIGINS=<existing value>,https://kleon.schood.online",
-    "Run supabase functions deploy company with its existing settings. Check the bundle stays under the 5 MB limit first.",
-    "Before real applicants: backups (Supabase Pro), the lawyer's answers, an expert's review of the first pack and the name check. See docs/product/48_KLEON.md, section 11."
+    "Run supabase db push --linked from an isolated migration history whose dry run lists only 20261221110000_company_kleon_plans.sql. It adds one product and six plans; nothing existing is changed. Do it after the pages are live, so the pricing page already knows Kleon has no trial.",
+    "Run supabase functions deploy company with its existing settings, after the migration. Check the bundle stays under the 5 MB limit first. Until then every workspace can open vacancies without a plan, as today.",
+    "Tell search engines once: submit the sitemap's addresses to IndexNow with the key file in apps/kleon/public. The owner adds https://kleon.schood.online/sitemap.xml in Google Search Console and Yandex Webmaster."
   ],
   "verification": [
-    "https://kleon.schood.online and every page in its sitemap open in English, Russian and Uzbek on a phone and a computer.",
-    "Company English still opens and its sign-in, workspace and public English check still work: both services share the company function.",
-    "A signed-out visitor who opens /w is sent to the Kleon sign-in page; a member of one workspace gets 403 for another.",
-    "A test workspace can add a pack, approve it, open a vacancy, receive an application and read it, with no errors in the function log."
+    "https://kleon.schood.online/how, /ru/how and /uz/how return full text, their own title and one canonical address without running scripts; an unknown address returns 404.",
+    "/w, /start, /j/<slug> and /c/<key> still open the app.",
+    "schood.online/pricing lists Kleon under companies with six plans, no trial box, and the checkout returns to kleon.schood.online/w.",
+    "GET company/public/kleon/plans returns six plans; a new workspace gets plan_needed when it opens a vacancy and opens it once the owner has a plan."
   ],
   "rollback": {
-    "frontend": "Roll the schood-kleon Pages project back, or remove its domain. No other app depends on it.",
-    "backend": "Redeploy the previous company function. The kleon_ tables can stay: nothing else reads them."
+    "frontend": "Roll the schood-kleon or schood-platform Pages project back. The old Kleon pages work with the new function.",
+    "backend": "Set the six Kleon plans inactive: that takes Kleon off sale and lifts the rule at once. If needed, redeploy the previous company function."
   }
 }

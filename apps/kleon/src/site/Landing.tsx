@@ -12,7 +12,7 @@ import { Try } from './Try.tsx';
 
 export function Landing() {
   const { t } = useSpeak(), start = useStart();
-  return <Shell title={t('site.title')}>
+  return <Shell>
     <div className="opening">
       <svg className="ribbon" viewBox="0 0 1440 1800" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M-60 640C220 560 560 380 720 540S650 900 490 840 500 560 780 640 1310 930 1270 1230 800 1300 860 1520 1200 1640 1520 1480"/></svg>
       <section className="hero">

@@ -3,18 +3,20 @@
 import React, { useState } from 'react';
 import { useSpeak } from '../i18n/index.ts';
 import type { Member } from '../api.ts';
+import { useLocation } from '../router.tsx';
 import type { Settings as Rules } from '../types.ts';
 import { Actions, Button, Choose, Confirm, Copy, Dialog, Form, Input, Tabs, Tag, Trouble, useAct, useLoad, Wait, WeekDays } from '../ui.tsx';
 import { api } from '../api.ts';
 import { CURRENCIES, DEFAULT_SLA } from './lists.ts';
 import { Page, Panel, PickPeople, useRead, useWork } from './parts.tsx';
+import { Plan } from './Paid.tsx';
 
-type Tab = 'team' | 'rules' | 'brand';
+type Tab = 'team' | 'plan' | 'rules' | 'brand';
 export default function Settings() {
-  const { t } = useSpeak(), { hr } = useWork(), [tab, setTab] = useState<Tab>('team'), read = useRead<{ settings: Rules; used: number; email_sending: boolean }>(hr ? 'settings' : null);
+  const { t } = useSpeak(), { hr } = useWork(), { query } = useLocation(), [tab, setTab] = useState<Tab>(query.get('tab') === 'plan' ? 'plan' : 'team'), read = useRead<{ settings: Rules; used: number; email_sending: boolean }>(hr ? 'settings' : null);
   if (!hr) return <p className="note">{t('error.forbidden')}</p>;
-  return <Page title={t('w.nav.settings')}><Tabs label={t('w.nav.settings')} value={tab} set={setTab} items={[['team', t('w.set.team')], ['rules', t('w.set.rules')], ['brand', t('w.set.brand')]]}/>
-    {tab === 'team' ? <TeamList/> : tab === 'brand' ? <Look/> : <Wait of={read}>{read.data && <RulesForm rules={read.data.settings} done={read.reload}/>}</Wait>}</Page>;
+  return <Page title={t('w.nav.settings')}><Tabs label={t('w.nav.settings')} value={tab} set={setTab} items={[['team', t('w.set.team')], ['plan', t('w.paid')], ['rules', t('w.set.rules')], ['brand', t('w.set.brand')]]}/>
+    {tab === 'team' ? <TeamList/> : tab === 'plan' ? <Plan/> : tab === 'brand' ? <Look/> : <Wait of={read}>{read.data && <RulesForm rules={read.data.settings} done={read.reload}/>}</Wait>}</Page>;
 }
 
 interface PeopleAnswer { members: (Member & { invite: { id: string; state: string } | null })[] }

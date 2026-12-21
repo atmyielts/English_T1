@@ -1,5 +1,5 @@
 import { assertEquals } from 'jsr:@std/assert@1';
-import { isSchoodAi, isSchoodAiOneOff, schoodAiRedirectUrl, withoutSchoodAiPlans, withPaymentReference } from '../src/lib/schoodAi.ts';
+import { isSchoodAi, isSchoodAiOneOff, schoodAiRedirectUrl, plansForSeats, withPaymentReference } from '../src/lib/schoodAi.ts';
 
 const ai = (metadata: Record<string, unknown>) => ({ metadata: { service: 'schood-ai', ...metadata } });
 const DONE = 'https://ai.schood.online/pricing/done?plan=schood-ai-gift-plus-30';
@@ -43,8 +43,9 @@ Deno.test('seat and voucher lists leave out every Schood AI plan, from what each
   const plus = { id: 'plus', metadata: { service: 'schood-ai', ai: { plan: 'plus' } }, products: { name: 'Schood AI Plus' } };
   // partner-office: products ( name, metadata ); here only the product says whose plan it is.
   const byProduct = { id: 'product', metadata: {}, products: { name: 'Schood AI Teacher', metadata: { service: 'schood-ai' } } };
-  assertEquals(withoutSchoodAiPlans([credits, ielts, plus, byProduct, bare]).map((plan) => plan.id), ['ielts', 'bare']);
-  assertEquals(withoutSchoodAiPlans(undefined), []);
+  assertEquals(plansForSeats([credits, ielts, plus, byProduct, bare]).map((plan) => plan.id), ['ielts', 'bare']);
+  assertEquals(plansForSeats([{ id: 'kleon', metadata: { kleon: { tier: 'start', open_vacancies: 2 } } }, { id: 'by-product', metadata: {}, products: { metadata: { service: 'kleon' } } }]), []);
+  assertEquals(plansForSeats(undefined), []);
 });
 
 Deno.test('a buyer who finishes here carries the parameters the click function adds', () => {

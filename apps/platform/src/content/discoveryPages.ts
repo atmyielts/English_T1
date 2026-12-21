@@ -6,9 +6,10 @@ export type DiscoveryPageKey =
   | 'toeflPracticeTest'
   | 'sat'
   | 'digitalSatPracticeTest'
-  | 'english';
+  | 'english'
+  | 'kleon';
 
-export type DiscoveryPageFamily = 'ielts' | 'toefl' | 'sat' | 'english';
+export type DiscoveryPageFamily = 'ielts' | 'toefl' | 'sat' | 'english' | 'companies';
 export type DiscoveryPageCategory = 'service' | 'intent';
 
 export type DiscoveryLink = {
@@ -888,6 +889,56 @@ const pages: DiscoveryPageConfig[] = [
     appName: 'Schood English Hub',
     applicationCategory: 'EducationalApplication',
   },
+  {
+    key: 'kleon',
+    family: 'companies',
+    category: 'service',
+    path: '/kleon',
+    navLabel: 'Kleon',
+    cardLabel: 'For companies',
+    cardTitle: 'Kleon: hiring and onboarding',
+    cardDescription: 'Teach applicants your job, test what they learned, interview, send the offer and run the first days.',
+    seoTitle: 'Kleon by Schood | Hiring and Onboarding Software for Companies',
+    seoDescription: 'Kleon by Schood teaches applicants your job, tests what they learned, books interviews, sends offers and runs the first days. In English, Russian and Uzbek.',
+    keywords: ['Kleon', 'hiring software', 'employee onboarding software', 'pre-employment testing', 'staff training platform', 'recruitment software Uzbekistan'],
+    eyebrow: 'For companies',
+    heroTitle: 'Hire people by how they work, not by how they write a CV.',
+    heroDescription: 'One link takes an applicant through your lessons, a test, the interview, your decision, the offer and the first days. For a warehouse, a bank branch, a shop or any other job.',
+    heroBullets: [
+      'Ready packs with lessons, tests and interview questions, or your own.',
+      'People decide, with written reasons. There are no automatic refusals.',
+      'Applicants need no account and never pay.',
+    ],
+    primaryCta: { label: 'Open Kleon', href: 'https://kleon.schood.online', description: 'See how it works, or sign in with your Schood account and set up your company.', external: true },
+    secondaryCta: { label: 'See prices', href: '/pricing?product=kleon', description: 'Plans differ only by how many vacancies are open at once. Setting everything up needs no plan.' },
+    highlights: [
+      { value: '6', label: 'steps on one link', detail: 'Learn, take the test, meet, get an answer, accept the offer, start work.' },
+      { value: '3', label: 'languages', detail: 'English, Russian and Uzbek, for your team and for applicants.' },
+      { value: '3', label: 'ready packs', detail: 'Warehouse, bank branch and shop. Change anything in them.' },
+    ],
+    features: [
+      { title: 'Lessons and tests from your own work', description: 'Applicants learn the job first and are tested on what they learned, so the test says something about the work.' },
+      { title: 'Interviews and offers in order', description: 'Times that suit everyone, the same questions for each applicant, written marks, then the offer to accept or question.' },
+      { title: 'The first days, planned', description: 'A day-by-day plan with lessons, checks and a person responsible for each item, plus courses that end in a certificate.' },
+    ],
+    outcomes: [
+      'Stop explaining the same job to every applicant: the lesson does it.',
+      'Compare people by the same test and the same questions.',
+      'See who waits for an answer, and for how long.',
+    ],
+    faq: [
+      { question: 'What does Kleon cost?', answer: 'Plans start at 490,000 UZS for 30 days with two open vacancies. A year costs the same as ten months. Setting up vacancies, lessons and tests needs no plan.' },
+      { question: 'Do we need a separate account?', answer: 'No. Kleon uses the same Schood account as every other Schood service, and you pay on the same checkout.' },
+      { question: 'Can we pay by contract?', answer: 'Write to Schood through the contact page. We agree the terms with you and open your workspace.' },
+    ],
+    relatedLinks: [
+      { label: 'How Kleon works', href: 'https://kleon.schood.online/how', description: 'Every step, from the application to the first shift.', external: true },
+      { label: 'Ready packs', href: 'https://kleon.schood.online/packs', description: 'What is inside the warehouse, bank and shop packs.', external: true },
+      { label: 'Kleon plans', href: '/pricing?product=kleon', description: 'Compare the plans and buy one.' },
+    ],
+    appName: 'Kleon',
+    applicationCategory: 'BusinessApplication',
+  },
 ];
 
 export const discoveryPages = pages;
@@ -915,5 +966,6 @@ export const getDiscoveryPageForProductSlug = (slug: string): string | null => {
   if (normalized.startsWith('toefl')) return '/toefl';
   if (normalized.startsWith('sat')) return '/sat';
   if (normalized.startsWith('english-')) return '/english';
+  if (normalized === 'kleon') return '/kleon';
   return null;
 };

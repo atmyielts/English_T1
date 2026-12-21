@@ -1,6 +1,8 @@
 // Schood AI (ai.schood.online) sells through this site's checkout. Everything here applies to its
 // products and plans only (metadata.service, migration 20261030500000_schood_ai_pricing):
 // for every other product each function answers false or null, and the checkout stays as it was.
+import { isKleon } from './kleonPlans.ts';
+
 type WithMetadata = { metadata?: unknown } | null | undefined;
 
 const record = (value: unknown): Record<string, unknown> =>
@@ -41,10 +43,11 @@ export const schoodAiRedirectUrl = (plan: WithMetadata): string | null => {
 /**
  * The plans a teacher, a partner or a centre can buy as seats or hand out as vouchers. Every Schood AI plan is
  * left out: they are bought one at a time on ai.schood.online/pricing, and a seat or voucher for one is refused.
+ * So is every Kleon plan: it covers the company of the person who pays, so a seat or voucher would open nothing.
  * teacher-office sends only the product's name, so the plan's own metadata decides; the product's is a second sign.
  */
-export const withoutSchoodAiPlans = <T extends { metadata?: unknown; products?: unknown }>(plans: T[] | null | undefined): T[] =>
-  (plans ?? []).filter((plan) => !isSchoodAi(plan) && !isSchoodAi(record(plan.products)));
+export const plansForSeats = <T extends { metadata?: unknown; products?: unknown }>(plans: T[] | null | undefined): T[] =>
+  (plans ?? []).filter((plan) => ![plan, record(plan.products)].some((item) => isSchoodAi(item) || isKleon(item)));
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 

@@ -3,20 +3,20 @@ import './site.css';
 import React, { useEffect, useRef, type ReactNode } from 'react';
 import { useSpeak } from '../i18n/index.ts';
 import { Wordmark } from '../mark.tsx';
-import { Link } from '../router.tsx';
+import { isPublic } from '../address.ts';
+import { Link, useLocation } from '../router.tsx';
 import { useSession } from '../session.tsx';
 import { Go } from '../ui.tsx';
+import { wear } from './head.ts';
 import { move } from './motion.ts';
 import { PLACES, Top } from './Top.tsx';
 
 export const useStart = () => useSession().user ? '/w' : '/start';
 
 /** `quiet` leaves out the last call, on the pages that already end with one or are not for buyers. */
-export function Shell({ title, quiet, children }: { title: string; quiet?: boolean; children: ReactNode }) {
-  const { t, locale } = useSpeak(), start = useStart(), root = useRef<HTMLDivElement>(null);
-  useEffect(() => { document.title = title.includes('Kleon') ? title : `${title} · Kleon`; }, [title]);
-  // The first line of every page is also what a search result shows.
-  useEffect(() => { const lead = root.current?.querySelector('main p')?.textContent; if (lead) document.querySelector('meta[name=description]')?.setAttribute('content', lead); }, [title, locale]);
+export function Shell({ quiet, children }: { quiet?: boolean; children: ReactNode }) {
+  const { t, locale } = useSpeak(), { path } = useLocation(), start = useStart(), root = useRef<HTMLDivElement>(null);
+  useEffect(() => isPublic(path) ? wear(path, locale) : undefined, [path, locale]);
   useEffect(() => {
     let over = false, stop = () => {};
     void move(root.current!).then((end) => { if (over) end(); else stop = end; }).catch(() => undefined);
@@ -28,7 +28,7 @@ export function Shell({ title, quiet, children }: { title: string; quiet?: boole
     <main id="main">{children}
       <div className="last" data-ground="dark">
         {!quiet && <section className="end" aria-labelledby="end-title"><h2 id="end-title" data-rise>{t('site.end')}</h2><p data-fade>{t('site.end.text')}</p><Go to={start} tone="main" arrow className="huge">{t('site.start')}</Go></section>}
-        <footer className="base"><div><nav>{PLACES.map(([to, name]) => <Link key={to} to={to}>{t(name)}</Link>)}<Link to="/applicants">{t('nav.people')}</Link></nav><p>{t('site.foot')} <a href="https://schood.online">schood.online</a></p></div><Wordmark/></footer>
+        <footer className="base"><div><nav>{PLACES.map(([to, name]) => <Link key={to} to={to}>{t(name)}</Link>)}<Link to="/fairness">{t('nav.fair')}</Link><Link to="/applicants">{t('nav.people')}</Link></nav><p>{t('site.foot')} <a href="https://schood.online">schood.online</a></p></div><Wordmark/></footer>
       </div>
     </main>
   </div>;

@@ -29,7 +29,8 @@ Updated 2026-10-22. This pack is the product source of truth for what Schood add
 | V-CRS | [41_SCHOOD_COURSES](41_SCHOOD_COURSES.md) | Course Studio, blended cohorts, results-verified marketplace, star teachers | P1/P2 B2B, after V-HW |
 | V-HW + V-CRS | [42_HOMEWORK_AND_COURSES_BUILD_PLAN](42_HOMEWORK_AND_COURSES_BUILD_PLAN.md) | How to build both on today's Academy, Telegram, AI grading and Assessment Cloud code: decisions, data model, phases, pilot | Build plan |
 | V-AI | [44_SCHOOD_AI](44_SCHOOD_AI.md) | Schood AI at ai.schood.online: learner tutor and tools, teacher Materials Studio, centre workspace, credits and plans | P1, building |
-| V-KLN | [48_KLEON](48_KLEON.md) | Kleon at kleon.schood.online: hiring and first days for companies in any industry; takes over Company English | B2B, built, not released |
+| V-KLN | [48_KLEON](48_KLEON.md) | Kleon at kleon.schood.online: hiring and first days for companies in any industry; takes over Company English | B2B, live, on sale |
+| V-NOE | [49_NOEOS](49_NOEOS.md) | Noeos: a notebook that knows whether you understand what is in it | Concept, test before building |
 | — | [90_VERIFY_AND_OPEN_QUESTIONS](90_VERIFY_AND_OPEN_QUESTIONS.md) | Must-verify facts and owner decisions | Gate |
 
 ## Conventions used in every doc
