@@ -7,9 +7,9 @@ import { packList } from '../packs';
 import { Brand, Icon } from '../parts';
 import { choose } from '../reader';
 import { many, speaking, t } from '../say';
-import { shelves, tools } from '../tools';
-import { Begin, Home, Live } from './Landing';
+import { Begin, Home } from './Landing';
 import { titleOf } from './head';
+import { Tools } from './late';
 import '../app/app.css';
 import '../app/room.css';
 import './site.css';
@@ -33,8 +33,8 @@ export function Site({ path }: { path: PublicPage | string }) {
   </div>;
 }
 
-const Head = ({ title, say, children }: { title: string; say: string; children?: ReactNode }) => <section className="page-head"><h1>{title}</h1><div><p>{say}</p>{children}</div></section>;
-const End = ({ title }: { title: string }) => <section className="end"><h2>{title}</h2><Begin label={t('What will you start with?')} /></section>;
+export const Head = ({ title, say, children }: { title: string; say: string; children?: ReactNode }) => <section className="page-head"><h1>{title}</h1><div><p>{say}</p>{children}</div></section>;
+export const End = ({ title }: { title: string }) => <section className="end"><h2>{title}</h2><Begin label={t('What will you start with?')} /></section>;
 
 function Ways() {
   const [w, setW] = useState('exam'), way = ways.find((x) => x.id === w)!;
@@ -47,12 +47,6 @@ function Subjects() {
   return <><Head title={t('Subjects that are ready when you are')} say={t('Every one has a map of what comes before what, short explanations, and problems made fresh each time. Open one and it becomes your own: change any word of it.')} />
     <section className="subjects">{packList.map((p) => <article key={p.id}><h2>{t(p.name)}</h2><p>{t(p.what)}</p><dl><div><dt>{t('Ideas')}</dt><dd>{p.ideas}</dd></div><div><dt>{t('With endless problems')}</dt><dd>{p.endless}</dd></div><div><dt>{t('About')}</dt><dd>{many(p.hours, 'hour', 'hours')}</dd></div></dl><A className="btn" href={`/new?pack=${p.file}`}>{t('Open it')}<Icon name="arrow" /></A></article>)}</section>
     <End title={t('Or bring your own')} /></>;
-}
-function Tools() {
-  return <><Head title={t('Everything within reach')} say={t('Each tool does one thing that helps something stay. Put it on your page, next to what you are reading. What you show with it counts.')} />
-    <section className="live-shelf"><div className="live-grid"><Live tool="plot" data={{ text: 'ax² + bx + c', a: 1, b: -2, c: -1 }} /><Live tool="twins" /><Live tool="spot" /></div></section>
-    <section className="tool-list">{shelves.map(([k, name]) => { const l = tools.filter((x) => x.shelf === k); return l.length ? <div key={k}><h2>{t(name)}</h2><ul>{l.map((x) => <li key={x.id}><strong>{t(x.name)}</strong><span>{t(x.what)}</span></li>)}</ul></div> : null; })}</section>
-    <End title={t('Pull up a chair')} /></>;
 }
 function Prices() {
   return <><Head title={t('Learning is free. More room is Plus.')} say={t('Every way, every tool and every ready subject is free, for as long as you like. You pay when your desk needs to be bigger.')} />

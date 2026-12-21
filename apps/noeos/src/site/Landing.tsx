@@ -6,7 +6,8 @@ import { Grow, Icon } from '../parts';
 import { speaking, t } from '../say';
 import { Depth } from '../depth';
 import { packList } from '../packs';
-import { toolOf } from '../tools';
+import { tools as first } from '../tools/first';
+import type { Tool } from '../tools/types';
 import type { Problem } from '../engine/types';
 
 const story = [
@@ -57,7 +58,7 @@ function Fill() {
   return <section className="fill"><h2>{t('You always see what you really know')}</h2><div className="fill-card"><Depth rooms={rooms} label={t(stages[n].name)} /><div className="fill-pick" role="radiogroup" aria-label={t('Stages')}>{stages.map((s, i) => <button key={s.name} role="radio" aria-checked={i === n} onClick={() => setN(i)}>{t(s.name)}</button>)}</div><p aria-live="polite">{t(stages[n].say)}</p></div></section>;
 }
 
-export function Live({ tool, data }: { tool: string; data?: Record<string, any> }) { const x = toolOf(tool), [d, set] = useState(() => data ?? x?.make() ?? {}); return x ? <article className={`live ${tool}`}><header><h3>{t(x.name)}</h3><p>{t(x.what)}</p></header><div className="tool"><x.View data={d} set={set} proof={() => {}} /></div></article> : null; }
+export function Live({ tool, data, from = first }: { tool: string; data?: Record<string, any>; from?: Tool[] }) { const x = from.find((y) => y.id === tool), [d, set] = useState(() => data ?? x?.make() ?? {}); return x ? <article className={`live ${tool}`}><header><h3>{t(x.name)}</h3><p>{t(x.what)}</p></header><div className="tool"><x.View data={d} set={set} proof={() => {}} /></div></article> : null; }
 
 const tries: [string, string, number][] = [['maths.quadratic', 'Algebra', 2], ['maths.derivative', 'Calculus', 2], ['tr.case', 'Turkish', 1], ['en.conditional', 'English', 2]];
 const Ask = lazy(() => import('../tools/work-ask').then((m) => ({ default: m.Ask })));

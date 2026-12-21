@@ -5,6 +5,7 @@ import { A, useAddress } from './go';
 import { split } from './address';
 import { light, read } from './reader';
 import { t } from './say';
+import { bringTools } from './site/late';
 import { Site } from './site/Site';
 
 const Desk = lazy(() => import('./app/Desk')), Start = lazy(() => import('./app/Start')), Room = lazy(() => import('./app/Room')), Shared = lazy(() => import('./app/Shared')), Bench = import.meta.env.DEV ? lazy(() => import('./bench')) : null;
@@ -22,4 +23,4 @@ function App() {
   return <Suspense fallback={<div style={{ minHeight: '100dvh' }} />}><Inside path={path} /></Suspense>;
 }
 // A public page arrives already written (prerender.mjs). The night look is for working, so the front keeps the day.
-if (!split(location.pathname).open) light(); void read().finally(() => createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>));
+if (!split(location.pathname).open) light(); void Promise.allSettled([read(), split(location.pathname).path === '/tools' && bringTools()]).then(() => createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>));
