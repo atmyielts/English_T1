@@ -5,7 +5,7 @@ import { Grow, Icon, Over } from '../parts';
 import { many, t } from '../say';
 import { guess, LANGS, langName } from '../tools/speak-lang';
 import { AiState, FromAi, lay, Left, Questions, Ticks, useAsk } from './ai';
-import { insert } from './Page';
+import { insert } from './blocks';
 
 type Job = 'course' | 'questions' | 'write' | 'link';
 const wordsOn = (s: Space, p: Page) => p.blocks.flatMap((b) => (b.type === 'idea' ? s.ideas.filter((i) => i.id === b.idea).map((i) => `${i.name}. ${i.text}`) : 'text' in b && typeof b.text === 'string' ? [b.text] : [])).filter(Boolean).join('\n');

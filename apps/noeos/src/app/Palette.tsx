@@ -8,11 +8,6 @@ import { useStore, type Page } from '../store';
 import { tools } from '../tools';
 import type { Move } from './frames';
 
-/** Keys held with Ctrl or ⌘. Return true when the key was used, so the browser leaves it alone. */
-export function useKeys(keys: Record<string, (e: KeyboardEvent) => boolean | void>) {
-  const now = useRef(keys); now.current = keys;
-  useEffect(() => { const hear = (e: KeyboardEvent) => { if (!(e.ctrlKey || e.metaKey) || e.altKey) return; const f = now.current[e.key.toLowerCase()]; if (f && (f(e) || e.key.toLowerCase() === 'k')) e.preventDefault(); }; addEventListener('keydown', hear); return () => removeEventListener('keydown', hear); }, []);
-}
 export type Does = { page: (p: string) => void; idea: (i: string) => void; source: (b: string, mark?: string) => void; tool: (x: string) => void; move: (m: Move) => void; view: (v: 'map' | 'mistakes' | 'ahead') => void; box: (b: string) => void; newPage: (title: string) => void };
 type Hit = { key: string; icon: string; name: string; sub: string; run: () => void; n: number };
 const textOf = (p: Page) => p.blocks.map((b) => ('text' in b ? b.text : '')).filter(Boolean);

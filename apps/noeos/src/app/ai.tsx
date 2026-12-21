@@ -7,7 +7,7 @@ import { attempt, change, id, type Page, type Space } from '../store';
 import type { Idea } from '../learn';
 import { Grow, Icon } from '../parts';
 import { many, t } from '../say';
-import { insert, keepIdea } from './Page';
+import { insert, keepIdea } from './blocks';
 import './ai.css';
 
 type Asked<J extends JobName> = { run: (input: unknown) => Promise<Output<J> | undefined>; again: () => void; clear: () => void; busy: boolean; got?: Output<J>; bad?: Trouble };
