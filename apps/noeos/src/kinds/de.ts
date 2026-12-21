@@ -3,6 +3,7 @@
 import { check, flat } from '../engine/check.ts';
 import { adjective, apart, ask as askIt, brackets, cap, clock, determiner, genderRules, inWords, main, months, noun, nounForms, nouns, ordinal, participle, phrase, phrases, praeteritum, present, pronounFor, pronouns, side, strong, takesSein, noGe, weakParticiple, withPrep, type Case, type Det, type Satz, type Tense, type Wer } from '../engine/german.ts';
 import { pick, shuffle, whole, type Problem, type ProblemKind, type Rand, type Slip } from '../engine/types.ts';
+import { gloss, tables } from '../engine/reader.ts';
 import { t } from '../say.ts';
 
 const L = 'de-DE', GAP = '_____';
@@ -39,18 +40,19 @@ function verbForm(r: Rand, level: number): Problem {
 }
 
 // ── 2. der, die, das and the plural ──────────────────────────────────────
-const learnable = nouns.filter((n) => !/\(/.test(n.en)), the = { m: 'der', f: 'die', n: 'das' } as const, strange: Record<string, string[]> = { Wort: ['Worte'], Park: ['Parke'], Baby: ['Babies'] };
+const learnable = nouns.filter((n) => !/\(/.test(n.en)); for (const n of learnable) tables.add(`${n.word} = ${n.en}`);
+const the = { m: 'der', f: 'die', n: 'das' } as const, strange: Record<string, string[]> = { Wort: ['Worte'], Park: ['Parke'], Baby: ['Babies'] };
 function gender(r: Rand, level: number): Problem {
   if (level < 3) {
     let word: string, g: 'm' | 'f' | 'n', why: string, en = '';
     if (level === 1) { const x = pick(r, genderRules); word = pick(r, x.words); g = x.g; why = t('Words with the German ending -{end} are always {article}. You never have to learn them one by one', { end: x.end, article: the[g] }); }
-    else { const n = pick(r, learnable); word = n.word; g = n.g; en = ` (${n.en})`; const rule = genderRules.find((x) => word.endsWith(x.end)); why = rule ? t('Words with the German ending -{end} are always {article}. You never have to learn them one by one', { end: rule.end, article: the[g] }) : /e$/.test(word) && g === 'f' ? t('Most things that end in -e are die. That isn’t always so, but it helps') : t('Nothing in this word shows its gender. Learn it together with its article, as one word'); }
+    else { const n = pick(r, learnable); word = n.word; g = n.g; en = ` (${gloss(n.word, n.en)})`; const rule = genderRules.find((x) => word.endsWith(x.end)); why = rule ? t('Words with the German ending -{end} are always {article}. You never have to learn them one by one', { end: rule.end, article: the[g] }) : /e$/.test(word) && g === 'f' ? t('Most things that end in -e are die. That isn’t always so, but it helps') : t('Nothing in this word shows its gender. Learn it together with its article, as one word'); }
     const a = the[g];
     return ready({ ask: `${t('Which article: der, die or das?')}\n${GAP} ${word}${en}`, answer: a, accept: [`${a} ${word}`], work: [t('Look at the end of the word first'), why, `${a} ${word}`], slips: (['der', 'die', 'das'] as const).filter((x) => x !== a).map((x) => slip(level === 1 ? 'gender.rule' : 'gender.word', x, level === 2 && /^(Mädchen)$/.test(word) ? t('It looks strange for a girl, but the ending -chen makes every word das') : t('It is {article} {word}. {why}', { article: a, word, why }))) });
   }
   const n = pick(r, learnable.filter((x) => x.plural)), a = n.plural!, w = n.word, um = /[äöü]/.test(a) && !/[äöü]/.test(w), no = a.replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u');
   const why = a === w ? t('Words in -er, -en, -el and -chen often stay the same in the plural') : /s$/.test(a) ? t('Many short words from other languages, and words that end in a full vowel, take -s') : n.g === 'f' && /n$/.test(a) ? t('Most words with die take -n or -en') : um ? t('The vowel gets two dots, and there may be an ending too') : n.g === 'f' ? t('This word with die doesn’t follow the usual -en') : t('Many words with der and das take -e, and many with das take -er');
-  return ready({ ask: `${t('Write the plural')}\n${determiner('ein', n.g, 'nom')} ${w} (${n.en}), zwei ${GAP}`, answer: a, accept: [...(strange[w] ?? []), `zwei ${a}`, `die ${a}`], work: [why, t('In a dictionary the plural stands right after the word. Learn the three together'), `${the[n.g]} ${w}, die ${a}`], slips: [slip('plural.umlaut', um ? no : '', t('The vowel changes too: it gets two dots')), slip('plural.same', w, t('This word does change in the plural')), slip('plural.s', `${w}s`, t('Only some words, mostly from other languages, take -s in German')), slip('plural.en', `${w}${/e$/.test(w) ? 'n' : 'en'}`, t('-en is a good guess for words with die, but this one is different'))] });
+  return ready({ ask: `${t('Write the plural')}\n${determiner('ein', n.g, 'nom')} ${w} (${gloss(w, n.en)}), zwei ${GAP}`, answer: a, accept: [...(strange[w] ?? []), `zwei ${a}`, `die ${a}`], work: [why, t('In a dictionary the plural stands right after the word. Learn the three together'), `${the[n.g]} ${w}, die ${a}`], slips: [slip('plural.umlaut', um ? no : '', t('The vowel changes too: it gets two dots')), slip('plural.same', w, t('This word does change in the plural')), slip('plural.s', `${w}s`, t('Only some words, mostly from other languages, take -s in German')), slip('plural.en', `${w}${/e$/.test(w) ? 'n' : 'en'}`, t('-en is a good guess for words with die, but this one is different'))] });
 }
 
 // ── 3. Cases of the article ──────────────────────────────────────────────

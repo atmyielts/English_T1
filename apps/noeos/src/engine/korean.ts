@@ -97,7 +97,7 @@ function melted(dict: string, w: Work): string {
   let s = stemOf(dict); const f = family(dict), b = split(s.at(-1)!)!;
   if (f === 'ha') return w.broke('ha', () => t('하다 becomes 해')) ? `${s}아` : `${s.slice(0, -1)}해`;
   const add = (stem: string, bright: boolean, by: string) => { const says = () => (bright ? t('The last vowel is {v}, so the ending is 아', { v: by }) : t('The last vowel is {v}, not ㅏ or ㅗ, so the ending is 어', { v: by })); return stem + (w.broke('harmony', says) === bright ? '어' : '아'); };
-  if (f === 'b') { const open = swap(s, ([x, y]) => [x, y, '']), help = s === '돕'; if (w.broke('irregular', () => t('In {word} the ㅂ turns into 우 before a vowel', { word: dict }))) return add(s, isBright(s), b[1]); return open + (help ? '와' : '워'); }
+  if (f === 'b') { const open = swap(s, ([x, y]) => [x, y, '']), help = s === '돕'; if (w.broke('irregular', () => (help ? t('In {word} the ㅂ turns into 오 before 아', { word: dict }) : t('In {word} the ㅂ turns into 우 before a vowel', { word: dict })))) return add(s, isBright(s), b[1]); return open + (help ? '와' : '워'); }
   if (f === 'd') { if (!w.broke('irregular', () => t('In {word} the ㄷ turns into ㄹ before a vowel', { word: dict }))) s = swap(s, ([x, y]) => [x, y, 'ㄹ']); return add(s, isBright(s), b[1]); }
   if (f === 's') { if (!w.broke('irregular', () => t('In {word} the ㅅ falls out before a vowel, and the vowels don’t melt together', { word: dict }))) s = swap(s, ([x, y]) => [x, y, '']); return add(s, isBright(s), b[1]); }
   if (f === 'reu') { const before = s.slice(0, -1), bright = isBright(before); if (w.broke('irregular', () => t('In {word} 르 loses ㅡ and its ㄹ doubles', { word: dict }))) return `${s}어`; return swap(before, ([x, y]) => [x, y, 'ㄹ']) + (bright ? '라' : '러'); }
@@ -157,11 +157,11 @@ export const shortNot = (dict: string, tense: Tense = 'now', word: '안' | '못'
 
 // ---- Naming the mistake ----
 const RULES: Rule[] = ['irregular', 'ha', 'eu', 'l', 'final', 'contract', 'harmony'];
-export type Miss = { rule: Rule; answer: string; says: string };
+export type Miss = { rule: Rule; answer: string; says: string; /** How many rules it breaks */ rules: number };
 /** Every form that comes from forgetting one rule, then two. None is the right one and none repeats. */
 export function misses(make: Maker): Miss[] {
   const right = make().form, out = new Map<string, Miss>(), alone = new Map<Rule, string>();
-  const put = (rules: Rule[]) => { const m = make(rules); if (m.notes.length !== rules.length) return; if (rules.length === 1) alone.set(rules[0], m.notes[0].says); if (m.form !== right && !out.has(m.form)) out.set(m.form, { rule: rules[0], answer: m.form, says: rules.map((r) => alone.get(r) ?? m.notes.find((n) => n.rule === r)!.says).join('. ') }); };
+  const put = (rules: Rule[]) => { const m = make(rules); if (m.notes.length !== rules.length) return; if (rules.length === 1) alone.set(rules[0], m.notes[0].says); if (m.form !== right && !out.has(m.form)) out.set(m.form, { rule: rules[0], rules: rules.length, answer: m.form, says: rules.map((r) => alone.get(r) ?? m.notes.find((n) => n.rule === r)!.says).join('. ') }); };
   RULES.forEach((r) => put([r])); RULES.forEach((a, i) => RULES.slice(i + 1).forEach((b) => put([a, b]))); return [...out.values()];
 }
 export const diagnose = (typed: string, make: Maker): Miss | undefined => { const x = typed.trim().normalize('NFC'); return x === make().form ? undefined : misses(make).find((m) => m.answer === x); };

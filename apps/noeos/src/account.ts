@@ -9,6 +9,7 @@ export type Me = { plan: 'free' | 'plus'; until?: string | null; ended?: string 
 export type Account = { /** undefined until the first look; '' when nobody is signed in. */ user: string | undefined; name: string; email: string; me?: Me; /** The last time everything was safe in the account. */ saved?: number; offline?: boolean };
 let account: Account = { user: undefined, name: '', email: '' };
 const heard = new Set<() => void>(), set = (a: Partial<Account>) => { account = { ...account, ...a }; heard.forEach((f) => f()); };
+export const getAccount = () => account;
 export const useAccount = () => useSyncExternalStore((f) => { heard.add(f); return () => heard.delete(f); }, () => account, () => account);
 
 const SCHOOD = 'https://schood.online';

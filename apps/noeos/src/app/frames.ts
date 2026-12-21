@@ -2,7 +2,7 @@
 // which stage they are in, and it says what to do today. Everything it makes can be changed.
 import { parts } from '../find.ts';
 import { DAY, known, mistakes, type Attempt, type Idea, type Kind, type Level, type Question } from '../learn.ts';
-import { t } from '../say.ts';
+import { t, tAll } from '../say.ts';
 import type { Block, Page, Source } from '../store';
 
 /** What ends a stage. Always something shown, or a page somebody marked done themselves. */
@@ -24,7 +24,7 @@ export function pagesOf(way: Way, sources: Source[], make: (tool: string) => Rec
     const blocks = (l.put ?? []).flatMap((p): Block[] => {
       if (typeof p === 'string') return [text(t(p))];
       if ('todo' in p) return [{ id: mk(), type: 'todo', text: p.todo && t(p.todo) }];
-      const base = make(p.tool); return base ? [{ id: mk(), type: 'tool', tool: p.tool, data: { ...base, ...p.data } }] : [];
+      const base = make(p.tool); return base ? [{ id: mk(), type: 'tool', tool: p.tool, data: { ...base, ...tAll(p.data) } }] : [];
     });
     return [{ id: mk(), title: t(l.title), stage: l.stage, blocks: [...blocks, text('')] }];
   });

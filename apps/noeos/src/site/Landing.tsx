@@ -72,6 +72,21 @@ function Never() {
     <div className="never-card" ref={box}>{p && <Suspense><Ask key={n} problem={p} onDone={() => {}} next={{ says: t('Another one'), go: () => void next(at) }} /></Suspense>}</div></section>;
 }
 
+const partners: { name: string; what: string; lines: [string, string, string]; fix?: [string, string, string] }[] = [
+  { name: 'A tutor who only asks', what: 'You find it yourself. The answer is never said for you.', lines: ['You say thick magma explodes. Where does the force come from?', 'From the gas in it.', 'And why can’t the gas get out of thick magma, when it can from thin?'] },
+  { name: 'Someone you teach', what: 'They don’t understand it yet. Explain until they do.', lines: ['So a fraction with a bigger bottom is bigger, right?', 'No. The bottom says into how many pieces it is cut.', 'Oh. Then a third is more than a quarter?'] },
+  { name: 'Someone who disagrees', what: 'They attack your weakest point. Defend it.', lines: ['Learning dates is pointless. Everybody has a phone.', 'Without them I can’t see what led to what.', 'For that you need the order, not the day. Name one case where the day matters.'] },
+  { name: 'An examiner', what: 'Six questions, from easy to hard. You hear how it went at the end.', lines: ['Does water always boil at 100 °C?', 'No, on a mountain it boils earlier.', 'Why? Use the word pressure.'] },
+  { name: 'A language partner', what: 'A scene in the language you are learning, with your slips noted beside it.', lines: ['Guten Tag! Was möchten Sie trinken?', 'Ich möchte ein Kaffee.', 'Gern! Mit Milch?'], fix: ['ein Kaffee', 'einen Kaffee', 'It is der Kaffee, and here it is what you order.'] },
+];
+/** What AI is for here: somebody across the table. One short exchange with each of them. */
+function Partners() {
+  const [n, setN] = useState(0), p = partners[n], say = (x: string) => (p.fix ? x : t(x));
+  return <section className="course partners"><h2>{t('Somebody to talk it through with')}</h2><p>{t('An AI that asks more than it tells. It speaks only when you want it to, and what it writes is always marked.')}</p>
+    <div className="course-in"><div className="course-ways" role="radiogroup" aria-label={t('Who you can talk to')}>{partners.map((x, i) => <button key={x.name} role="radio" aria-checked={i === n} onClick={() => setN(i)}>{t(x.name)}</button>)}</div>
+      <div className="course-sheet" key={n} aria-live="polite"><p>{t(p.what)}</p><ul className="talked"><li>{say(p.lines[0])}</li><li className="me">{say(p.lines[1])}</li>{p.fix && <li className="fix"><s>{p.fix[0]}</s> <b>{p.fix[1]}</b><span>{t(p.fix[2])}</span></li>}<li>{say(p.lines[2])}</li></ul></div></div></section>;
+}
+
 const Subjects = () => <section className="opens"><h2>{t('Open a whole subject')}</h2><p>{t('A map of what comes before what, explanations, and fresh problems. Free, and yours to change.')}</p><ul>{packList.map((p) => <li key={p.id}><A href={`/new?pack=${p.file}`}>{t(p.name)}</A></li>)}</ul></section>;
 
 export function Home() {
@@ -80,9 +95,10 @@ export function Home() {
     <section className="hero"><div className="hero-words"><h1>{t('A quiet place to learn anything')}</h1><p>{t('Bring a book, a film or a question. Noeos sets the table.')}</p><Begin /></div><div className="hero-stage"><Show /></div></section>
     <Try />
     <Never />
-    <section className="notes"><h2>{t('Notes keep what you wrote. Noeos finds out what you know.')}</h2><ul>{([['It remembers your mistakes', 'By their cause, not by the page. A mistake closes when you get two fresh problems right on different days.'], ['It counts forward to your day', 'You see what you will still know on the date, and which half hour today would change it most.'], ['It knows what stands on what', 'You miss a discriminant because the squares under it are shaky. So you start one step earlier.'], ['It asks when you are about to forget', 'Not before, when it is a waste, and not after, when it is a pity.']] as const).map(([a, b]) => <li key={a}><strong>{t(a)}</strong><span>{t(b)}</span></li>)}</ul><p>{t('All of it is worked out from your own answers. No AI needed.')}</p></section>
+    <section className="notes"><h2>{t('Notes keep what you wrote. Noeos finds out what you know.')}</h2><ul>{([['It remembers your mistakes', 'By their cause, not by the page. A mistake closes when you get two fresh problems right on different days.'], ['It counts forward to your day', 'You see what you will still know on the date, and which half hour today would change it most.'], ['It knows what stands on what', 'You miss a discriminant because the squares under it are shaky. So you start one step earlier.'], ['It asks when you are about to forget', 'Not before, when it is a waste, and not after, when it is a pity.']] as const).map(([a, b]) => <li key={a}><strong>{t(a)}</strong><span>{t(b)}</span></li>)}</ul><p>{t('All of it is worked out from your own answers, by rules you can follow. No AI needed.')}</p></section>
     <Fill />
     <Subjects />
+    <Partners />
     <section className="live-shelf"><h2>{t('Everything within reach')}</h2><div className="live-grid"><Live tool="plot" data={{ text: 'ax² + bx + c', a: 1, b: -2, c: -1 }} /><Live tool="order" data={{ items: [t('An egg hatches'), t('It builds a first new wall'), t('It draws the water out'), t('Gas fills the old room')] }} /><Live tool="steps" data={{ title: t('x² + 6x + k = 0 has exactly one root'), steps: [t('One root means D = 0'), 'D = 36 − 4k', '36 − 4k = 0', 'k = 9'], hide: 2 }} /></div><p className="more"><A className="btn pale" href={to('/tools')}>{t('See every tool')}<Icon name="arrow" /></A><A className="btn pale" href={to('/ways')}>{t('See every way of learning')}<Icon name="arrow" /></A></p></section>
     <section className="end"><h2>{t('Pull up a chair')}</h2><Begin label={t('What will you start with?')} /><p>{t('Free. No account needed to begin.')}</p></section>
   </>;

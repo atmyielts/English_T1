@@ -1,4 +1,4 @@
-import { speaking, t } from '../say.ts';
+import { dated, t } from '../say.ts';
 // Dates people write, read as real points in time, and a line drawn to true scale whose labels never cover each other.
 
 /** Year with 1 BC as 0 and 2 BC as −1, so that counting across the change of era is right. */
@@ -49,7 +49,7 @@ export const at = (p: Point) => p.year + (p.month ? (p.month - 1) / 12 + ((p.day
 export const middle = (w: When) => (w.to ? (at(w) + at(w.to)) / 2 : at(w));
 /** Years as history counts them: there is no year 0. */
 export const yearSaid = (y: number) => { const n = Math.floor(y + 1e-9); return n > 99 ? String(n) : n > 0 ? t('AD {year}', { year: n }) : t('{year} BC', { year: 1 - n }); };
-const saidPoint = (p: Point) => { if (!p.month) return yearSaid(p.year); const l = speaking() === 'en' ? 'en-GB' : speaking(), d = new Date(Date.UTC(2000, p.month - 1, p.day ?? 1)); return `${new Intl.DateTimeFormat(l, { month: 'long', day: p.day ? 'numeric' : undefined, timeZone: 'UTC' }).format(d)} ${yearSaid(p.year)}`; };
+const saidPoint = (p: Point) => { if (!p.month) return yearSaid(p.year); const d = new Date(Date.UTC(2000, p.month - 1, p.day ?? 1)); return `${dated(d, { day: !!p.day, utc: true })} ${yearSaid(p.year)}`; };
 export const said = (w: When) => { const s = w.to ? `${saidPoint(w)} – ${saidPoint(w.to)}` : saidPoint(w); return w.about ? t('about {date}', { date: s }) : s; };
 
 export type Scale = { from: number; to: number; px: number; ticks: { at: number; says: string }[] };
@@ -58,7 +58,7 @@ export function scale(values: number[], px: number, gap = 46): Scale {
   let lo = Math.min(...values), hi = Math.max(...values); const room = Math.max((hi - lo) * .05, hi === lo ? 5 : .02); lo -= room; hi += room;
   const span = hi - lo, most = Math.max(2, Math.floor(px / gap)), ticks: Scale['ticks'] = [];
   if (span / most < .5) {
-    const by = [1, 2, 3, 6].find((m) => span * 12 / m <= most) ?? 6, name = new Intl.DateTimeFormat(speaking(), { month: 'short', timeZone: 'UTC' });
+    const by = [1, 2, 3, 6].find((m) => span * 12 / m <= most) ?? 6, name = { format: (d: Date | number) => dated(d, { day: false, short: true, utc: true }) };
     for (let m = Math.ceil(lo * 12 / by) * by; m <= hi * 12; m += by) { const mo = ((m % 12) + 12) % 12; ticks.push({ at: m / 12, says: mo ? name.format(new Date(Date.UTC(2000, mo, 1))) : yearSaid(m / 12) }); }
   } else {
     const raw = Math.max(1, span / most), p = 10 ** Math.floor(Math.log10(raw)), by = [1, 2, 5, 10].map((x) => x * p).find((x) => x >= raw - 1e-9)!;

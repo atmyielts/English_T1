@@ -17,7 +17,7 @@ const fields = (): Record<Field, string> => ({ maths: t('Maths'), physics: t('Ph
 const AREA: Record<string, () => string> = {}; const area = (says: () => string, ...topics: string[]) => topics.forEach((x) => { AREA[x] = says; });
 area(() => t('Numbers'), 'Fractions', 'Percentages', 'Ratio', 'Powers', 'Roots'); area(() => t('Algebra'), 'Equations', 'Inequalities', 'Expressions', 'Quadratics', 'Polynomials', 'Checking');
 area(() => t('Functions'), 'Functions', 'Exponentials', 'Logarithms', 'Sequences'); area(() => t('Shapes and angles'), 'Coordinate geometry', 'Geometry', 'Trigonometry');
-area(() => t('Chance and data'), 'Probability', 'Counting', 'Statistics'); area(() => t('Change'), 'Limits', 'Derivatives', 'Integrals');
+area(() => t('Chance and data'), 'Probability', 'Counting', 'Statistics'); area(() => t('Limits, derivatives, integrals'), 'Limits', 'Derivatives', 'Integrals');
 const group = (k: KindLine) => (k.lang ? langName(k.lang) : k.field === 'maths' && AREA[k.topic] ? AREA[k.topic]() : t(k.topic));
 /** Every language is a subject of its own beside maths and the others. */
 const subject = (k: KindLine) => k.lang ?? k.field;

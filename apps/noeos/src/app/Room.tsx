@@ -10,19 +10,26 @@ import { many, t } from '../say';
 import { loadPack, packList, unpack } from '../packs';
 import { makeOf, shelves, toolOf, tools } from '../tools';
 import { begin, course } from './carry';
+import { around, FindIdeas, FromLines, IdeaHelp, Questions } from './ai';
 import { Bring } from './Bring';
 import { Closed } from './Closed';
 import { daysTo, roomsOf } from './Desk';
 import { chapters, pagesOf, where, type Move } from './frames';
 import { Give } from './Give';
 import { Blocks, blank, insert, keepIdea, mentions } from './Page';
+import { Help } from './Help';
+import { Talk } from './Talk';
 import { Palette, useKeys } from './Palette';
 import type { Want } from './plan';
 import { First, Practice, Rehearse } from './Practice';
 import { Reader, type Taken } from './Reader';
-import { hush, play, sounds, type Sound } from './sound';
-import { Ahead, Map, Mistakes } from './Views';
+import { Both } from './Focus';
+import { useAlone } from './time';
+import { Map } from './Map';
+import { Ahead, Mistakes } from './Views';
 import { wayOf, ways } from './ways';
+import type { Role } from '../../../../packages/noeos-ai/src/jobs';
+import { useAi } from '../ai';
 import './app.css';
 import './room.css';
 import './night.css';
@@ -30,14 +37,14 @@ import './night.css';
 const short = (s: string) => { const w = s.replace(/[“”"]/g, '').split(/\s+/); return w.slice(0, 6).join(' ').replace(/[.,;:]$/, '') + (w.length > 6 ? '…' : ''); };
 const levels: Level[] = ['met', 'recalled', 'used', 'explained'];
 type View = 'page' | 'map' | 'mistakes' | 'ahead';
-type Box = 'tools' | 'bring' | 'give' | 'ways' | 'find' | 'first' | 'rehearse';
+type Box = 'tools' | 'bring' | 'give' | 'ways' | 'find' | 'first' | 'rehearse' | 'help';
 
 /** What a page made from a chapter offers: the chapter itself, and the few lines in it that carry the most. */
 function FromBook({ space, page, onRead }: { space: Space; page: Page; onRead: (from: string) => void }) {
   const source = space.sources.find((x) => x.id === page.read!.source), part = useMemo(() => (source ? parts(source.text)[page.read!.part] : undefined), [source]), best = useMemo(() => (part ? worth(part.text) : []), [part]), kept = space.ideas.map((i) => i.text), left = best.filter((l) => !kept.includes(l));
   if (!source || !part) return null;
   return <section className="from-book"><button className="btn small" onClick={() => onRead(part.text.split('\n').find((l) => l.trim())?.trim() ?? '')}><Icon name="book" />{t('Read this part')}</button>
-    {!!left.length && <details><summary>{left.length === 1 ? t('One line worth keeping') : t('{n} lines worth keeping', { n: left.length })}</summary><ul>{left.map((l) => <li key={l}><q>{l}</q><button className="btn pale small" onClick={() => keepIdea(space.id, page.id, short(l), l)}>{t('Keep')}</button></li>)}</ul></details>}</section>;
+    {!!left.length && <details><summary>{left.length === 1 ? t('One line worth keeping') : t('{n} lines worth keeping', { n: left.length })}</summary><ul>{left.map((l) => <li key={l}><q>{l}</q><button className="btn pale small" onClick={() => keepIdea(space.id, page.id, short(l), l)}>{t('Keep')}</button></li>)}</ul></details>}<FindIdeas s={space} page={page} text={part.text} /></section>;
 }
 
 /** The way somebody chose: the stage they are in, what ends it, and what an ordinary day looks like. */
@@ -60,18 +67,18 @@ function Shelf({ s, onTool, onPack }: { s: Space; onTool: (id: string) => void; 
 }
 
 export default function Room({ sid }: { sid: string }) {
-  const { spaces, ready, kept } = useStore(), s = spaces.find((x) => x.id === sid), [pid, setPid] = useState<string | undefined>(() => new URLSearchParams(location.search).get('p') ?? undefined), [view, setView] = useState<View>('page'), [src, setSrc] = useState<{ id: string; mark?: string; from?: string }>(), [run, setRun] = useState<Want>(), [closed, setClosed] = useState(false), [box, setBox] = useState<Box>(), [after, setAfter] = useState<string>(), [picked, setPicked] = useState<string>(), [quiet, setQuiet] = useState(false), [side, setSide] = useState<'shelf' | 'shell'>(), [q, setQ] = useState(''), [focus, setFocus] = useState<string>(), [sound, setSound] = useState<Sound>(), [ends, setEnds] = useState<number>(), [tick, setTick] = useState(Date.now());
+  const { spaces, ready, kept } = useStore(), s = spaces.find((x) => x.id === sid), [pid, setPid] = useState<string | undefined>(() => new URLSearchParams(location.search).get('p') ?? undefined), [view, setView] = useState<View>('page'), [src, setSrc] = useState<{ id: string; mark?: string; from?: string }>(), [run, setRun] = useState<Want>(), [closed, setClosed] = useState(false), [box, setBox] = useState<Box>(), [after, setAfter] = useState<string>(), [picked, setPicked] = useState<string>(), [quiet, setQuiet] = useState(false), [side, setSide] = useState<'shelf' | 'shell'>(), [q, setQ] = useState(''), [focus, setFocus] = useState<string>(), alone = useAlone();
   const page = s?.pages.find((p) => p.id === pid) ?? s?.pages.find((p) => !p.done) ?? s?.pages[0], source = s?.sources.find((x) => x.id === src?.id), lines = useMemo(() => (s && q.trim().length > 2 ? find(q, s.sources) : []), [q, s?.sources]), said = useMemo(() => (s ? notice(s, Date.now()) : []), [s]), rooms = useMemo(() => (s ? roomsOf(s) : []), [s]), open_ = useMemo(() => (s ? mistakes(s.attempts, s.ideas).filter((m) => !m.fixed).length : 0), [s]);
-  useEffect(() => () => hush(), []);
-  useEffect(() => { if (!ends) return; const i = setInterval(() => { setTick(Date.now()); if (Date.now() >= ends) setEnds(undefined); }, 1000); return () => clearInterval(i); }, [ends]);
+  useEffect(() => setQuiet(alone), [alone]);
   const open = useCallback((p: string) => { setPid(p); setView('page'); setSrc(undefined); setSide(undefined); setClosed(false); }, []), show = (v: View) => { setView(v); setSrc(undefined); setSide(undefined); setClosed(false); };
   // Ctrl+Z takes back a step of the page. Inside a tool the field's own undo works.
   const mine = (e: EventTarget | null) => e === document.body || (e instanceof HTMLElement && !!e.closest('.page') && !e.closest('.tool'));
   useKeys({ k: () => setBox((b) => (b === 'find' ? undefined : 'find')), z: (e) => (mine(e.target) ? (undo(sid, e.shiftKey), true) : undefined), y: (e) => (mine(e.target) ? (undo(sid, true), true) : undefined) });
+  const { off: noAi } = useAi(), [talk, setTalk] = useState<{ role?: Role; idea?: string }>();
   if (!ready) return <div className="space" />;
   if (!s || !page) return <main className="lost"><h1>{t('This space isn’t here')}</h1><p className="soft">{t('It may be on another device, or in your account. Sign in on your desk to see.')}</p><A className="btn" href="/desk">{t('Go to your desk')}</A></main>;
 
-  const idea = s.ideas.find((i) => i.id === picked), k = idea && known(idea.id, s.attempts, Date.now()), way = wayOf(s.way), at = s.pages.indexOf(page), next = s.pages[at + 1], left = ends ? Math.max(0, Math.ceil((ends - tick) / 1000)) : 0, seenIn = mentions(s, page);
+  const idea = s.ideas.find((i) => i.id === picked), k = idea && known(idea.id, s.attempts, Date.now()), way = wayOf(s.way), at = s.pages.indexOf(page), next = s.pages[at + 1], seenIn = mentions(s, page);
   // A panel says it is closed after its last movement; by then another one may be open.
   const off = (k: Box) => () => setBox((b) => (b === k ? undefined : b));
   const tried = (i: string, kind?: Kind) => setRun({ idea: i, kind }), shut = () => { show('page'); setClosed(true); };
@@ -97,7 +104,7 @@ export default function Room({ sid }: { sid: string }) {
       <h2>{t('Your books')}</h2><ul className="books">{s.sources.map((x) => <li key={x.id} className={x === source ? 'on' : ''}><button onClick={() => { setSrc({ id: x.id }); setSide(undefined); }}><Icon name={x.kind === 'film' ? 'film' : 'book'} /><span>{x.title}</span></button><button className="round" aria-label={t('Remove {what}', { what: x.title })} onClick={() => { if (confirm(t('Take “{book}” off the shelf?', { book: x.title }))) { change(s.id, (y) => ({ sources: y.sources.filter((z) => z.id !== x.id) })); if (x === source) setSrc(undefined); } }}><Icon name="close" /></button></li>)}</ul><button className="btn clear small" onClick={() => setBox('bring')}><Icon name="plus" />{t('Bring something')}</button></nav>
 
     <main className="sheet" style={{ viewTransitionName: `space-${s.id}` }}><div className="sheet-in" inert={closed}>{source ? <Reader source={source} mark={src?.mark} from={src?.from} onTake={take} onClose={() => setSrc(undefined)} onPages={() => { const made = chapters([source]); change(s.id, (x) => ({ pages: [...x.pages, ...made] })); if (made[0]) open(made[0].id); }} />
-      : view !== 'page' ? <article key={view} className="page wide">{view === 'map' ? <Map s={s} picked={picked} onPick={setPicked} onFirst={() => setBox('first')} onTry={tried} /> : view === 'mistakes' ? <Mistakes s={s} onRun={setRun} /> : <Ahead s={s} onRehearse={() => setBox('rehearse')} onExplain={(i) => tried(i, 'explain')} />}</article>
+      : view === 'mistakes' || view === 'ahead' ? <article key={view} className="page wide">{view === 'mistakes' ? <Mistakes s={s} onRun={setRun} /> : <Ahead s={s} onRehearse={() => setBox('rehearse')} onExplain={(i) => tried(i, 'explain')} />}</article>
       : <article key={page.id} className="page"><Grow className="page-title" aria-label={t('Page title')} value={page.title} placeholder={t('Name this page')} onText={(x) => changePage(s.id, page.id, () => ({ title: x.replace(/\n/g, ' ') }))} onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); const b = page.blocks[0]; if (b && 'text' in b) setFocus(b.id); } }} />{page.read && <FromBook key={page.id} space={s} page={page} onRead={(from) => setSrc({ id: page.read!.source, from })} />}
         <Blocks space={s} page={page} focus={focus} setFocus={setFocus} onTry={tried} onAdd={(b) => { setAfter(b); setBox('tools'); }} onOpen={(to) => { const p = to.page ?? s.ideas.find((i) => i.id === to.idea)?.page; if (to.idea) setPicked(to.idea); if (p) open(p); }} />
         {!!seenIn.length && <p className="seen-in"><span>{t('Spoken of in')}</span>{seenIn.map((p) => <button key={p.id} className="link" onClick={() => open(p.id)}>{p.title}</button>)}</p>}
@@ -105,19 +112,22 @@ export default function Room({ sid }: { sid: string }) {
       {closed && <Closed space={s} page={page} onOpen={() => setClosed(false)} />}</main>
 
     <aside className="shell-side" aria-label={t('What you know')}><Depth rooms={rooms} onPick={(i) => setPicked(i === picked ? undefined : i)} picked={picked} label={many(s.ideas.length, 'idea in this space', 'ideas in this space')} />
-      {idea && k ? <section className="know" key={idea.id}><h3>{idea.name || t('Unnamed idea')}</h3><ol className="levels">{levels.map((l) => <li key={l} className={levels.indexOf(l) <= levels.indexOf(k.level) ? 'on' : ''}>{t(levelName[l])}</li>)}</ol><p className="soft">{!k.tries ? (idea.likely ? t('Seems known from the first check') : t('Not tried yet')) : k.lastWrong ? t('It slipped last time') : k.dueAt <= Date.now() ? t('Ready to come back') : t('Comes back in {days}', { days: many(Math.max(1, Math.ceil((k.dueAt - Date.now()) / DAY)), 'day', 'days') })}</p><div><button className="btn aqua small" onClick={() => tried(idea.id)}>{t('Try it')}</button>{idea.page && (idea.page !== page.id || view !== 'page') && <button className="btn clear small" onClick={() => open(idea.page!)}>{t('Open its page')}</button>}</div></section>
+      {idea && k ? <section className="know" key={idea.id}><h3>{idea.name || t('Unnamed idea')}</h3><ol className="levels">{levels.map((l) => <li key={l} className={levels.indexOf(l) <= levels.indexOf(k.level) ? 'on' : ''}>{t(levelName[l])}</li>)}</ol><p className="soft">{!k.tries ? (idea.likely ? t('Seems known from the first check') : t('Not tried yet')) : k.lastWrong ? t('It slipped last time') : k.dueAt <= Date.now() ? t('Ready to come back') : t('Comes back in {days}', { days: many(Math.max(1, Math.ceil((k.dueAt - Date.now()) / DAY)), 'day', 'days') })}</p><div><button className="btn aqua small" onClick={() => tried(idea.id)}>{t('Try it')}</button>{idea.page && (idea.page !== page.id || view !== 'page') && <button className="btn clear small" onClick={() => open(idea.page!)}>{t('Open its page')}</button>}{!noAi && <button className="btn clear small" onClick={() => setTalk({ idea: idea.id })}>{t('Talk about it')}</button>}</div><IdeaHelp s={s} idea={idea} knows={s.ideas.filter((i) => i.id !== idea.id && known(i.id, s.attempts, Date.now()).full > .5).map((i) => i.name)} />{!noAi && !!idea.text.trim() && <Questions s={s} about={{ idea }} text={around(s, idea)} />}</section>
         : <><Stage s={s} onMove={move} onChange={() => setBox('ways')} />{said[0] && <section className="stuck" key={said[0].id}><p className="soft">{t('Noeos noticed')}</p><h3>{said[0].say}</h3><p>{said[0].saw}</p><button className="btn small" onClick={() => offer(said[0].move)}>{said[0].move.label}</button></section>}</>}
       <section className="ask-books"><label><Icon name="find" /><input value={q} onChange={(e) => setQ(e.target.value)} aria-label={t('Ask your books')} placeholder={t('Ask your books')} />{q && <button className="round" aria-label={t('Clear')} onClick={() => setQ('')}><Icon name="close" /></button>}</label>
+        {q.trim().length > 2 && !!lines.length && <FromLines s={s} page={page} q={q} onSource={(l) => { setSrc({ id: l.source, mark: l.text }); setSide(undefined); }} />}
         {q.trim().length > 2 && (lines.length ? <ul>{lines.map((l) => <li key={l.source + l.index}><button className="line" onClick={() => { setSrc({ id: l.source, mark: l.text }); setSide(undefined); }}><q>{l.text}</q><span>{l.title}</span></button><div><button onClick={() => setPicked(keepIdea(s.id, page.id, short(l.text), l.text))}>{t('Keep as an idea')}</button><button onClick={() => insert(s.id, page.id, undefined, { id: id(), type: 'quote', text: l.text, source: l.source })}>{t('Put on my page')}</button></div></li>)}</ul> : <p className="soft">{s.sources.length ? t('Your books don’t say. Bring one that does.') : t('There is nothing on the shelf yet.')} <button onClick={() => setBox('bring')}>{t('Bring something')}</button></p>)}</section></aside>
 
-    <div className="tray" role="toolbar" aria-label={t('Ways to work on this page')}><button className="phone" aria-pressed={side === 'shelf'} onClick={() => setSide(side === 'shelf' ? undefined : 'shelf')}><Icon name="book" /><span>{t('Course')}</span></button><button disabled={closed} onClick={shut}><Icon name="shut" /><span>{t('Close the book')}</span></button><button onClick={() => setRun({})}><Icon name="try" /><span>{t('Practise')}</span></button><button onClick={() => { setAfter(undefined); setBox('tools'); }}><Icon name="box" /><span>{t('Tools')}</span></button>
-      <button className="wide" aria-pressed={!!sound} onClick={() => { const i = sounds.findIndex((x) => x.id === sound), n = sounds[i + 1]; if (n) play(n.id); else hush(); setSound(n?.id); }}><Icon name="sound" /><span>{t(sounds.find((x) => x.id === sound)?.name ?? 'Sound')}</span></button><button className="wide" aria-pressed={!!ends} onClick={() => { setTick(Date.now()); setEnds(ends ? undefined : Date.now() + s.minutes * 60_000); }}><Icon name="clock" /><span>{ends ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}` : t('{n} min', { n: s.minutes })}</span></button><button className="phone" aria-pressed={side === 'shell'} onClick={() => setSide(side === 'shell' ? undefined : 'shell')}><Icon name="known" /><span>{t('Known')}</span></button></div>
+    <div className="tray" role="toolbar" aria-label={t('Ways to work on this page')}><button className="phone" aria-pressed={side === 'shelf'} onClick={() => setSide(side === 'shelf' ? undefined : 'shelf')}><Icon name="book" /><span>{t('Course')}</span></button><button disabled={closed} onClick={shut}><Icon name="shut" /><span>{t('Close the book')}</span></button><button onClick={() => setRun({})}><Icon name="try" /><span>{t('Practise')}</span></button><button onClick={() => { setAfter(undefined); setBox('tools'); }}><Icon name="box" /><span>{t('Tools')}</span></button>{!noAi && <button onClick={() => setBox('help')}><Icon name="talk" /><span>{t('Ask AI')}</span></button>}
+      <Both className="wide" /><button className="phone" aria-pressed={side === 'shell'} onClick={() => setSide(side === 'shell' ? undefined : 'shell')}><Icon name="known" /><span>{t('Known')}</span></button></div>
 
+    {view === 'map' && !source && <Map s={s} picked={picked} onPick={setPicked} onFirst={() => setBox('first')} onTry={tried} onOpen={open} onClose={() => show('page')} onShelf={() => setBox('tools')} />}
     {box === 'tools' && <Over className="drawer" label={t('Tools')} onClose={() => setBox((b) => (b === 'tools' ? undefined : b))}><header><h2>{t('Add to this page')}</h2><button className="round" data-close aria-label={t('Close')}><Icon name="close" /></button></header><Shelf s={s} onTool={addTool} onPack={(f) => void addPack(f)} /></Over>}
     {box === 'bring' && <Over className="drawer" label={t('Bring something')} onClose={off('bring')}><header><h2>{t('Bring something to learn from')}</h2><button className="round" data-close aria-label={t('Close')}><Icon name="close" /></button></header><Bring onBring={(x) => { change(s.id, (y) => ({ sources: [...y.sources, ...x] })); setBox(undefined); setSrc({ id: x[0].id }); setSide(undefined); }} /></Over>}
     {box === 'ways' && <Over className="drawer" label={t('Ways of learning')} onClose={off('ways')}><header><h2>{t('Learn it another way')}</h2><button className="round" data-close aria-label={t('Close')}><Icon name="close" /></button></header><p className="soft">{t('Your pages and everything you have shown stay. The pages of the new way are added after them.')}</p><ul className="toolbox">{ways.filter((w) => !w.hidden).map((w) => <li key={w.id} className={w.id === s.way ? 'first' : ''}><button data-close onClick={() => { if (w.id === s.way) return; const made = pagesOf(w, [], makeOf).filter((p) => p.blocks.length > 1); change(s.id, (x) => ({ way: w.id, pages: [...x.pages.map(({ stage: _, ...p }) => p), ...made] })); if (made[0]) open(made[0].id); }}><strong>{t(w.name)}</strong><span>{t(w.what)}</span><em>{t(w.group)}</em></button></li>)}</ul></Over>}
     {box === 'give' && <Give s={s} onClose={off('give')} onCopy={() => { const c = begin({ ...course(s), title: t('{page}, a copy', { page: s.title }) }); addSpace(c); go(`/s/${c.id}`); }} onDrop={() => { if (confirm(t('Remove “{space}”? This can’t be undone.', { space: s.title }))) { dropSpace(s.id); go('/desk'); } }} />}
     {box === 'find' && <Palette sid={s.id} onClose={() => setBox((b) => (b === 'find' ? undefined : b))} does={{ page: open, idea: (i) => { setPicked(i); const p = s.ideas.find((x) => x.id === i)?.page; if (p) open(p); }, source: (b, mark) => { setSrc({ id: b, mark }); setSide(undefined); }, tool: (x) => { setAfter(undefined); addTool(x); }, move, view: show, box: (b) => setBox(b as Box), newPage: (title) => addPage(title) }} />}
+    {box === 'help' && <Help s={s} page={page} onTalk={(role) => setTalk({ role })} onOpen={open} onClose={off('help')} />}{talk && <Talk s={s} page={page} idea={talk.idea} start={talk.role} onClose={() => setTalk(undefined)} />}
     {box === 'first' && <First sid={s.id} onClose={off('first')} onBegin={(i) => { if (i?.page) open(i.page); }} />}
     {box === 'rehearse' && <Rehearse sid={s.id} onClose={off('rehearse')} onMistakes={() => { setBox(undefined); show('mistakes'); }} />}
     {run && <Practice sid={s.id} want={run} onClose={() => setRun(undefined)} onSource={s.sources.length ? (i) => { const l = find(`${i.name} ${i.text}`, s.sources, 1)[0]; setRun(undefined); if (l) setSrc({ id: l.source, mark: l.text }); } : undefined} />}

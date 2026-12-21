@@ -1,6 +1,8 @@
 // Finding things in a person's own sources, and comparing what they wrote with the ideas on the page.
 // All of it runs on the device. It never makes a sentence up: it only points at ones that are there.
 
+import { t } from './say.ts';
+
 const STOP = new Set(`a an the and or but if then of to in on at by for from with as is are was were be been it its this that these those not no so do does did can could will would should have has had he she they we you i his her their our your my me him them us what which who whom why how when where there here than too very just also into over under up down out about more most some any each other only own same all one two
 и в во не что он на я с со как а то все она так его но да ты к у же вы за бы по только ее мне было вот от меня еще нет о из ему теперь когда даже ну ли если уже или ни быть был него до вас ним это этот эта эти того для мы их при чтобы
 va bu u bir bilan uchun ham emas yoki lekin deb esa edi bor yoq shu qanday nima kim`.split(/\s+/));
@@ -71,5 +73,5 @@ export function parts(text: string): { title: string; text: string }[] {
   });
   if (heads.length >= 2 && heads.length <= 60) return heads.map((h, i) => ({ title: h.title, text: lines.slice(h.at + 1, heads[i + 1]?.at).join('\n').trim() })).filter((p) => p.text.length > 40);
   const paras = text.split(/\n+/).filter((p) => p.trim()), n = Math.min(8, Math.max(1, Math.round(words(text).length / 900))), size = Math.ceil(paras.length / n);
-  return Array.from({ length: n }, (_, i) => paras.slice(i * size, (i + 1) * size)).filter((p) => p.length).map((p, i) => ({ title: n === 1 ? 'The whole text' : `Part ${i + 1}`, text: p.join('\n') }));
+  return Array.from({ length: n }, (_, i) => paras.slice(i * size, (i + 1) * size)).filter((p) => p.length).map((p, i) => ({ title: n === 1 ? t('The whole text') : t('Part {n}', { n: i + 1 }), text: p.join('\n') }));
 }

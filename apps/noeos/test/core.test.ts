@@ -1,4 +1,5 @@
 import { merge } from '../src/merge.ts';
+import { full, lean } from '../src/lean.ts';
 import { belief, nextToAsk, place, type Seen } from '../src/engine/first.ts';
 import { ahead } from '../src/engine/ahead.ts';
 import { DAY, mistakes, today, type Attempt, type Idea } from '../src/learn.ts';
@@ -16,6 +17,11 @@ Deno.test('what one removed stays removed unless the other worked on it', () => 
   is(merge(base, { pages: [p('1', 'one')] }, { pages: [p('1', 'one'), p('2', 'two')] }).pages.map((x) => x.id), ['1']);
   is(merge(base, { pages: [p('1', 'one')] }, { pages: [p('1', 'one'), p('2', 'new words')] }).pages.map((x) => x.id), ['1', '2']);
   is(merge(base, { pages: [p('1', 'one'), p('2', 'two')] }, { pages: [p('2', 'two')] }).pages.map((x) => x.id), ['2']);
+});
+Deno.test('where somebody is heading travels with the space', () => {
+  const base = { id: 's', title: 'A', to: 'x', pages: [p('1', 'one')], sources: [] as any[] }, { to: _, ...none } = base;
+  is(lean({ ...base, to: undefined } as any), { ...none, sources: [] }); is((lean(base as any) as any).to, 'x'); is((full(lean(base as any), undefined, new Map()) as any).to, 'x');
+  is(merge(base, { ...base, to: 'y' }, { ...base, title: 'B' }), { ...base, title: 'B', to: 'y' }); is(merge(base, base, { ...base, to: 'z' }).to, 'z'); is(merge(base, { ...base, to: undefined }, { ...base, title: 'B' }) as any, { id: 's', title: 'B', pages: base.pages, sources: [] });
 });
 const chain: Idea[] = Array.from({ length: 16 }, (_, i) => ({ id: `i${i}`, name: `${i}`, text: '', needs: i ? [`i${i - 1}`] : [] }));
 Deno.test('the first check finds where knowledge breaks, in few questions', () => {

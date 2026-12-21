@@ -2,6 +2,7 @@
 // Everything is worked out from the list of attempts; nothing else is stored about "knowing".
 
 import type { Check, Slip } from './engine/types.ts';
+import { ago, t } from './say.ts';
 
 export type Kind = 'recall' | 'use' | 'explain';
 export type Sure = 1 | 2 | 3;
@@ -51,19 +52,19 @@ export function today(ideas: Idea[], questions: Question[], attempts: Attempt[],
   const list: Due[] = [];
   for (const idea of ideas) {
     const k = known(idea.id, attempts, now), late = (now - k.dueAt) / DAY;
-    const ago = k.last ? Math.floor((now - k.last.at) / DAY) : 0;
-    const when = ago < 1 ? 'today' : ago === 1 ? 'yesterday' : `${ago} days ago`;
-    if (k.sureWrong) list.push({ idea, kind: k.last!.kind, weight: 100, why: `You were sure, and it was wrong ${when}` });
-    else if (k.lastWrong) list.push({ idea, kind: k.last!.kind, weight: 80, why: `Slipped ${when}` });
+    const days = k.last ? Math.floor((now - k.last.at) / DAY) : 0;
+    const when = ago(days);
+    if (k.sureWrong) list.push({ idea, kind: k.last!.kind, weight: 100, why: t('You were sure, and it was wrong {when}', { when }) });
+    else if (k.lastWrong) list.push({ idea, kind: k.last!.kind, weight: 80, why: t('Slipped {when}', { when }) });
     else if (!k.tries) {
       if (idea.likely) continue;
       // Something new comes when what it stands on is steady enough.
       const waits = (idea.needs ?? []).filter((n) => steady.get(n) === false).length;
-      list.push({ idea, kind: 'recall', weight: 30 - waits * 6, why: 'New, not tried yet' });
+      list.push({ idea, kind: 'recall', weight: 30 - waits * 6, why: t('New, not tried yet') });
     }
     else if (late >= 0) {
       const next: Kind = k.level === 'met' ? 'recall' : k.level === 'recalled' && has(idea, 'use') ? 'use' : k.level === 'used' ? 'explain' : 'recall';
-      list.push({ idea, kind: next, weight: 50 + Math.min(20, late), why: next === 'use' ? 'You can say it. Now use it on something new' : next === 'explain' ? 'You can use it. Now explain it' : `Last seen ${when}, about to fade` });
+      list.push({ idea, kind: next, weight: 50 + Math.min(20, late), why: next === 'use' ? t('You can say it. Now use it on something new') : next === 'explain' ? t('You can use it. Now explain it') : t('Last seen {when}, about to fade', { when }) });
     }
   }
   return list.sort((a, b) => b.weight - a.weight).slice(0, Math.max(1, Math.round(minutes / 2.5)));

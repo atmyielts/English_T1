@@ -55,9 +55,9 @@ function Prices() {
 }
 export const asked: [string, string][] = [
   ['Is it a note app?', 'You can write in it like in one, with pages, links and your own files. But notes only keep what you wrote. Noeos asks, checks and remembers what you can actually do, and tells you what to do next.'],
-  ['Does it use AI?', 'No. The problems are made and checked by rules, the same way every time, and what Noeos notices is counted from your own answers. That is why it can show you exactly why something is wrong.'],
+  ['Does it use AI?', 'Only when you ask it to. The problems are made and checked by rules, and what Noeos notices is counted from your own answers. When you want, AI explains an idea another way, listens to your explanation, drafts a course, reads a photographed page or talks with you as a tutor, an examiner or a language partner. What it writes is marked, it can be wrong, and you can switch it off.'],
   ['Where do the problems come from?', 'They are built on the spot, with new numbers or new words each time, and checked by calculation or by the rules of the language. A wrong answer is compared with the usual mistakes, so you hear which one it was.'],
-  ['Can I use my own books?', 'Yes. Bring a PDF, a text, a link or the words of a film. You read it here, keep the lines that matter and search in it. The answers it gives you are always lines from your own book.'],
+  ['Can I use my own books?', 'Yes. Bring a PDF, a text, a link or the words of a film. You read it here, keep the lines that matter and search in it. It answers with lines from your own book, and AI can put them together, with the line behind every sentence.'],
   ['Do I need an account?', 'No. Without one your work stays on your device. With your Schood account it is also safe in the account and opens on your phone and your computer.'],
   ['What happens without a connection?', 'You keep working. Everything is written on your device first and goes to your account when the connection is back.'],
   ['Can I take my work with me?', 'At any time: as Markdown for Obsidian or Notion, as cards for Anki, or as one file with everything in it.'],
@@ -70,6 +70,7 @@ const Privacy = () => { const list: [string, string][] = useMemo(() => [
   ['Your voice', 'What you record stays on the device you recorded it on. It is never sent to your account.'],
   ['When you share a course', 'Anyone with the link can see the pages, ideas and questions in it. Your answers, recordings and books are not part of it. You can close the link whenever you want.'],
   ['Tools somebody else made', 'A tool that was brought in as a file runs in a closed box. It can’t see your pages, your account or the internet.'],
-  ['What we don’t do', 'We don’t sell your data, we show no advertising, and we don’t give your work to an AI.'],
+  ['When you ask AI', 'Only then does something go to an AI: your question and the text it is about, through OpenRouter. The service that answers may keep it. Your name and email are not sent, and Schood keeps only how often you ask, to share it fairly. If you connect your own OpenRouter account, your device asks it directly. You can switch AI off in your settings.'],
+  ['What we don’t do', 'We don’t sell your data, we show no advertising, and nothing goes to an AI unless you ask it something.'],
   ['Deleting it', 'Open your account on the desk and choose “Delete everything in Noeos”. It is removed from your account and your device, for good.']], []);
-  return <><Head title={t('Your work is yours')} say={t('What Noeos keeps, where it is, and how to remove it.')} /><section className="told">{list.map(([a, b]) => <div key={a}><h2>{t(a)}</h2><p>{t(b)}</p></div>)}</section></>; };
+  return <><Head title={t('Your work is yours')} say={t('What Noeos keeps, where it is, and how to remove it.')} /><section className="kept-terms">{list.map(([a, b]) => <div key={a}><h2>{t(a)}</h2><p>{t(b)}</p></div>)}</section></>; };

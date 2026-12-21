@@ -68,6 +68,10 @@ Source of truth for what's live (full list also in `.github/workflows/deploy-pag
 
 Apps share auth via the `.schood.online` cookie domain (`VITE_AUTH_COOKIE_DOMAIN`).
 
+## Edge functions: the order they should be in
+
+Production has 100 edge functions, the most the free plan allows, so some things live where there was a place and not where they belong (Noeos's AI is in `feedback-engine`). [docs/architecture/backend-order.md](docs/architecture/backend-order.md) says what goes where, which functions nobody calls, and the order of the work after the move to Supabase Pro. Read it before adding, moving or removing a function.
+
 ## What CI does NOT do (manual steps)
 
 CI only ships the frontends. These changes have to be deployed by hand:

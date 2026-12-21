@@ -198,12 +198,12 @@ export const conj = (inf: string, tense: Tense, who: Who, how: How = {}) => verb
 
 // ---- Naming the mistake ----
 const RULES: Rule[] = ['soft', 'ak', 'drop', 'double', 'mark', 'buffer', 'extra', 'n', 'narrow', 'aorist', 'mem', 'person', 'apart', 'two', 'four', 'round', 'dt'];
-export type Miss = { rule: Rule; answer: string; says: string };
+export type Miss = { rule: Rule; answer: string; says: string; /** How many rules it breaks */ rules: number };
 /** Every form that comes from forgetting one rule, then two at once. None of them is the right form, and none repeats. */
 export function misses(make: Maker): Miss[] {
   const right = make().form, out = new Map<string, Miss>(), alone = new Map<Rule, string>();
   // With two rules broken, each is explained as it stands in the right form, not in the half-wrong one.
-  const put = (rules: Rule[]) => { const m = make(rules); if (m.notes.length !== rules.length) return; if (rules.length === 1) alone.set(rules[0], m.notes[0].says); if (m.form !== right && !out.has(m.form)) out.set(m.form, { rule: rules[0], answer: m.form, says: rules.map((r) => alone.get(r)!).join('. ') }); };
+  const put = (rules: Rule[]) => { const m = make(rules); if (m.notes.length !== rules.length) return; if (rules.length === 1) alone.set(rules[0], m.notes[0].says); if (m.form !== right && !out.has(m.form)) out.set(m.form, { rule: rules[0], rules: rules.length, answer: m.form, says: rules.map((r) => alone.get(r)!).join('. ') }); };
   RULES.forEach((r) => put([r])); const live = RULES.filter((r) => alone.has(r)); live.forEach((a, i) => live.slice(i + 1).forEach((b) => put([a, b]))); return [...out.values()];
 }
 /** What went wrong in a typed form, or nothing when it is right or when no known rule explains it. */

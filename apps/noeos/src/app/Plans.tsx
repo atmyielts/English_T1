@@ -3,7 +3,7 @@ import { FREE, NOEOS_PLANS, PLUS, checkoutUrl } from '../plans';
 import { speaking, t } from '../say';
 
 export const money = (n: number) => new Intl.NumberFormat(speaking() === 'en' ? 'en-GB' : speaking() === 'ru' ? 'ru-RU' : 'uz-Latn-UZ').format(n).replace(/,/g, ' ');
-export const mb = (b: number) => (b < 1048576 ? (b ? t('under 1 MB') : '0 MB') : `${Math.round(b / 1048576)} MB`);
+export const mb = (b: number) => (b < 1048576 ? (b ? t('under 1 MB') : t('{n} MB', { n: 0 })) : t('{n} MB', { n: Math.round(b / 1048576) }));
 
 /** The two plans, said the same way everywhere. */
 export function Plans({ back, now }: { back: string; now?: 'free' | 'plus' }) {

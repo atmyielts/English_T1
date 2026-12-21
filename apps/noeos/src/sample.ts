@@ -1,4 +1,6 @@
 import type { Attempt, Idea, Kind, Question } from './learn';
+import { spaceInWords } from './packs/say.ts';
+import { speaking } from './say.ts';
 import type { Space } from './store';
 
 const DAY = 86_400_000;
@@ -45,3 +47,5 @@ export function sample(now: number): Space {
     ],
   };
 }
+/** The same, in the reader's language. */
+export async function example(): Promise<Space> { const l = speaking(), w = l === 'en' ? undefined : await import(`./words/${l}-pack-sample.ts`).catch(() => undefined), s = sample(Date.now()); return { ...(w ? spaceInWords(s, w.default) : s), lang: l }; }

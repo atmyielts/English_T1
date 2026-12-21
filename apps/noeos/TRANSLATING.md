@@ -31,3 +31,10 @@ Warm, plain, short: a calm friend who knows the subject. Say what an equal would
 | Close the book | Закрыть книгу | Kitobni yopish |
 | Met / Recalled / Used / Explained | Знакомо / Вспомнилось / Применено / Объяснено | Tanish / Esda / Qo‘llangan / Tushuntirilgan |
 | Sit down (button) | Сесть за стол | O‘tirish |
+
+## Ready subjects
+The texts of the subjects in `src/packs/` are translated from numbered lists, so no key has to be typed. See the top of `packwords.ts`:
+`list algebra` writes `words-work/algebra.txt`; write `words-work/algebra.ru.txt` beside it with the same numbers (`12<tab>перевод`); `make ru algebra` turns it into `src/words/ru-pack-algebra.ts` and says what looks wrong.
+- `12<tab>=` leaves a line as it is: a formula, code, a word of the language being taught.
+- A line that starts with `= ` is an **answer somebody types**. Give every natural way of saying it, the best first, split by `|`: `знаменатели|знаменатель|общий знаменатель`. The leading `= ` is not repeated. The English answers stay accepted as well.
+- The same term every time, in the question, the explanation and the answer: a person must be able to answer with the word they have just read.

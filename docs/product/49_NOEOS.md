@@ -236,20 +236,28 @@ How it chooses, in order: what is about to fade and matters for your aim, what y
 
 ---
 
-## 10. AI: six jobs and hard limits
+## 10. AI: what it does and hard limits
+
+Built. AI is a tool somebody picks up, never a layer over everything. The app's own intelligence (what to do today, which mistake it was, what will be forgotten) is worked out by rules and needs none of it.
 
 | Job | What it does |
 |---|---|
-| **Reading partner** | Answers anything while you read, from your sources first, and shows where it found it |
-| **Question maker** | Drafts questions from your page; you approve |
-| **Listener** | Reads your explanation, checks it against the list, asks about the hole |
-| **Hint giver** | One small push, then a bigger one. Three before a solution |
-| **Case writer** | New problems of the same kind, checked before you see them |
-| **Librarian** | Finds the place in your own sources where the answer is |
+| **Answer from your books** | Puts the found lines together. Every sentence carries the number of the line it came from; what is not from the books stands apart |
+| **Say it another way** | Simpler, with an example, through something you know, why, where you would need it, or how it differs from its neighbour. Then it asks you a question back |
+| **Listen** | Puts your explanation beside the points a full one has: said, partly, missing. It must quote your own words for each |
+| **Hint** | One sentence, a little bigger each time, never the answer. At most three |
+| **Name the mistake** | For a wrong answer no rule knows: the thought that probably led to it. Your earlier mistakes are recognised by name |
+| **Draft questions, draft a course** | From a passage or a goal. You tick what stays |
+| **Talk** | A tutor who only asks, an examiner, someone you teach, someone who disagrees, a language partner. At the end: what held and what to go back to |
+| **Look at my writing** | What to change and why, one place at a time |
+| **Link two ideas** | How they belong together |
+| **Read a photo** | A photographed page becomes text |
 
-**It never:** writes your notes, gives the answer to a practice question before a try, claims you know something, or states a fact without showing the source it came from. Where a right answer can be computed (maths, code, dates, word forms), a program checks it, not the AI.
+**It never** writes your pages by itself, gives an answer before a try, claims you know something, or lets its words pass for yours or for the book's. Everything it writes stands on its own ground with "Written by AI". Where a right answer can be computed, a program checks it, not the AI. A reply that breaks these rules is thrown away by `packages/noeos-ai/src/jobs.ts` before anybody sees it.
 
-**Cost:** recall and review need no AI at all, so the core works for a free user, offline, and at almost no cost. AI is used only when drafting, listening and hinting, with a daily amount per person.
+**Who pays.** Schood's OpenRouter key, free models only: 40 questions a person a day and 400 for all of Noeos (`NOEOS_AI_DAILY`). Somebody who wants more connects an OpenRouter account of their own; the browser then asks it directly and uses only its free models. Before the first question Noeos says what is sent, and asks. Name and email are never sent. AI can be switched off altogether.
+
+**Where it runs.** Inside the function `feedback-engine`, because there is no room for another one. Its own function is the first step in [the order of the backend](../architecture/backend-order.md).
 
 ---
 
@@ -358,7 +366,11 @@ Noeos is its own app, `apps/noeos`, at noeos.schood.online. It works on the devi
 | **Make your own** | A problem with letters instead of numbers becomes endless. A small page of HTML and JavaScript becomes a tool, boxed in without the network or the notes |
 | **Take out, bring in** | Markdown, Anki cards and a whole Noeos file go out; Markdown, text, PDF and Noeos files come in |
 
-The lists live in the code and tests keep them true: `src/app/ways.ts`, `src/packs/index.ts`, `src/kinds/index.ts`, `src/tools/index.ts`. How a kind, a pack or a tool is made is in `apps/noeos/BUILD.md`; how it is said in Russian and Uzbek, in `apps/noeos/TRANSLATING.md`. No part of it uses AI.
+The lists live in the code and tests keep them true: `src/app/ways.ts`, `src/packs/index.ts`, `src/kinds/index.ts`, `src/tools/index.ts`. How a kind, a pack or a tool is made is in `apps/noeos/BUILD.md`; how it is said in Russian and Uzbek, in `apps/noeos/TRANSLATING.md`. The only part that uses AI is described in section 10, and it speaks only when it is asked.
+
+**Three languages.** Every screen, tool, endless problem, ready subject and the example is in English, Russian and Uzbek, and AI answers in the language of the page. A new sentence is not finished before it exists in all three; `words.ts` and `packwords.ts` list what is missing.
+
+**Time and sound.** People set their own blocks and breaks, pause, add minutes, let it run up instead of down, or work without a clock. The sounds are made on the device, can be mixed, and mixes can be kept.
 
 **On Schood:** a page at `/noeos`, a card on the front page, prices at `/pricing?product=noeos`, and Schood's own checkout, which leads back to `noeos.schood.online/desk`.
 
@@ -375,7 +387,7 @@ The lists live in the code and tests keep them true: `src/app/ways.ts`, `src/pac
 - A teacher or a centre can give Plus as a seat or a voucher. There is no trial, because the free plan does that job.
 - One space holds up to 3 MB, one book 8 MB, one shared course 1 MB.
 
-**The ceiling.** Schood's database allows 500 MB and used about 308 MB on 2026-12-17. The row in `noeos_settings` stops new spaces, books and links once all of Noeos takes 100 MB. Work that is already there still saves, and the app keeps everything on the device. One full Plus account is 200 MB, so **Plus must not go on sale before Supabase Pro**. Raise `room_bytes` the same day.
+**The ceiling.** Schood's database allows 500 MB and used about 308 MB on 2026-12-17. The row in `noeos_settings` stops new spaces, books and links once all of Noeos takes 100 MB. Work that is already there still saves, and the app keeps everything on the device. One full Plus account is 200 MB. The owner decided on 2026-12-21 to launch on the free plan and move to Supabase Pro when marketing starts: **raise `room_bytes` that same day**.
 
 **Where it is**
 

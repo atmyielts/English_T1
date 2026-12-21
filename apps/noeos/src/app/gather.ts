@@ -41,3 +41,11 @@ export async function fromArticle(a: Article): Promise<Source> {
   const body = text.replace(/\n==+\s*(See also|References|Further reading|External links|Notes|Bibliography|Примечания|Литература|Ссылки|См\. также|Manbalar|Havolalar)\s*==+[\s\S]*?(?=\n==\s|$)/gi, '').replace(/^==+\s*(.+?)\s*==+$/gm, '\n# $1').replace(/\n{3,}/g, '\n\n').trim();
   return { id: id(), title: a.title, kind: 'text', text: body, added: Date.now(), credit: { name: 'Wikipedia, CC BY-SA', url: `https://${a.lang}.wikipedia.org/wiki/${encodeURIComponent(a.title.replace(/ /g, '_'))}` } };
 }
+
+export const isPhoto = (f: File) => f.type.startsWith('image/') || /\.(jpe?g|png|webp|heic)$/i.test(f.name);
+/** A photo made small enough to send and still sharp enough to read. */
+export async function small(f: File): Promise<string> {
+  const b = await createImageBitmap(f, { imageOrientation: 'from-image' }), c = document.createElement('canvas');
+  for (const [side, q] of [[1800, .82], [1500, .74], [1200, .66]] as const) { const k = Math.min(1, side / Math.max(b.width, b.height)); c.width = Math.round(b.width * k); c.height = Math.round(b.height * k); c.getContext('2d')!.drawImage(b, 0, 0, c.width, c.height); const url = c.toDataURL('image/jpeg', q); if (url.length < 1_900_000) return url; }
+  throw new Error('big');
+}

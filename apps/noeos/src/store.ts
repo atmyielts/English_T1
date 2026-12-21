@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react';
-import type { Attempt, Idea, Question } from './learn';
-import { sample } from './sample';
+import type { Attempt, Idea, Kind, Question } from './learn';
+import { example } from './sample';
+import { speaking } from './say';
 import { full, lean, type Body } from './lean';
 
 export type Block =
@@ -11,13 +12,21 @@ export type Block =
   | { id: string; type: 'tool'; tool: string; data: Record<string, any>; /** What a person does in it counts for this idea. */ idea?: string };
 export type Page = { id: string; title: string; blocks: Block[]; done?: boolean; /** The part of a source this page was made from. */ read?: { source: string; part: number }; /** The stage of the way it belongs to. */ stage?: number };
 export type Source = { id: string; title: string; kind: 'text' | 'pdf' | 'film'; text: string; film?: string; credit?: { name: string; url: string }; added: number };
+/** The person's own way of practising: how many, what goes in, and how it is asked. */
+export type Habits = { count?: number; /** Stops when this long has passed. */ minutes?: number; from?: 'mixed' | 'slips' | 'fading' | 'ideas' | 'page'; ideas?: string[]; page?: string; how?: Kind; hints?: false; sure?: false; /** When a wrong one comes back: at once, or not before tomorrow. Otherwise at the end. */ back?: 'now' | 'tomorrow' };
 export type Space = {
-  id: string; title: string; aim: string; due?: number; minutes: number; way: string; example?: boolean; made: number;
+  id: string; title: string; aim: string; due?: number; minutes: number; way: string; example?: boolean; /** The example only: the language it was written in, and whether somebody has worked in it. */ lang?: string; touched?: boolean; made: number;
   pages: Page[]; sources: Source[]; ideas: Idea[]; questions: Question[]; attempts: Attempt[];
   /** Rehearsals for the day itself. */
   runs?: { id: string; at: number; right: number; of: number; minutes: number }[];
+  /** How somebody wants to be asked here. What is absent is as Noeos would do it. */
+  practice?: Habits; rehearse?: Pick<Habits, 'from' | 'ideas' | 'page'> & { count: number; /** 0 is without a clock. */ minutes: number };
+  /** Days off in the week, 0 for Sunday. */
+  off?: number[];
   /** When the first check was done, so it is offered once. */
   placed?: number;
+  /** The idea somebody is on the way to. The map lights what is still missing before it. */
+  to?: string;
   /** A copy from somebody's link: who the course came from. */
   from?: string;
 };
@@ -73,7 +82,10 @@ export async function become(owner: string) {
   }
   if (mine !== turn) return;
   db = base; onDisk = adopted || all.has('state') ? { spaces: new Map(), books: new Map() } : { spaces: new Map(here.map((s) => [s.id, s])), books: new Map(here.flatMap((s) => s.sources.map((b) => [b.id, b] as const))) };
-  if (!spaces.length && !all.has('order') && !owner) { spaces = [sample(Date.now())]; onDisk = { spaces: new Map(), books: new Map() }; }
+  // An example nobody has worked in yet speaks the language the reader has now.
+  const stale = spaces.findIndex((s) => s.example && !s.touched && s.lang && s.lang !== speaking());
+  if (stale >= 0) { const fresh = await example(); if (mine !== turn) return; spaces = spaces.map((s, i) => (i === stale ? fresh : s)); }
+  if (!spaces.length && !all.has('order') && !owner) { spaces = [await example()]; if (mine !== turn) return; onDisk = { spaces: new Map(), books: new Map() }; }
   past.clear(); state = { ready: true, owner, spaces, kept: {} }; keep(); tell();
   if (adopted) { await flush(); const old = await open(''), t = old.transaction('all', 'readwrite'); t.objectStore('all').clear(); t.objectStore('all').put([], 'order'); await done(t).catch(() => {}); }
 }
@@ -101,7 +113,7 @@ const past = new Map<string, Past>(), step = (s: Space): Step => ({ title: s.tit
 export const change = (sid: string, f: (s: Space) => Partial<Space>) => {
   const was = getSpace(sid); if (!was) return; const c = f(was);
   if ('pages' in c || 'ideas' in c || 'questions' in c || 'title' in c) { const p = past.get(sid) ?? { back: [], ahead: [], at: 0 }, now = Date.now(); const size = (l?: Page[]) => l?.reduce((n, x) => n + x.blocks.length + 1, 0), whole = (c.pages && size(c.pages) !== size(was.pages)) || (c.ideas && c.ideas.length !== was.ideas.length); if (whole || now - p.at > 700 || !p.back.length) p.back = [...p.back.slice(-99), step(was)]; past.set(sid, { back: p.back, ahead: [], at: now }); }
-  set({ ...state, spaces: state.spaces.map((s) => (s.id === sid ? { ...s, ...c } : s)) });
+  set({ ...state, spaces: state.spaces.map((s) => (s.id === sid ? { ...s, ...c, ...(s.example ? { touched: true } : {}) } : s)) });
 };
 export const canUndo = (sid: string) => ({ back: !!past.get(sid)?.back.length, ahead: !!past.get(sid)?.ahead.length });
 export function undo(sid: string, forward = false) {

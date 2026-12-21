@@ -20,5 +20,9 @@
 /new
   X-Robots-Tag: noindex
 
+/connect
+  X-Robots-Tag: noindex
+  Referrer-Policy: no-referrer
+
 /sitemap.xml
   X-Robots-Tag: noindex

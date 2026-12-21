@@ -1,7 +1,9 @@
 import { speaking } from '../say.ts';
 // The languages the language tools know by name. A text in any other one still works, as long as its words are parted by spaces.
 export const LANGS = ['en', 'ru', 'uz', 'tr', 'ko', 'de', 'fr', 'es', 'it', 'pt', 'ar', 'zh', 'ja', 'kk', 'tg', 'fa', 'hi', 'uk', 'pl'];
-export const langName = (l: string) => { const n = new Intl.DisplayNames([speaking()], { type: 'language' }).of(l) ?? l; return n[0].toLocaleUpperCase(speaking()) + n.slice(1); };
+/** Chrome doesn't know the names of languages in Uzbek. */
+const UZ: Record<string, string> = { en: 'ingliz tili', ru: 'rus tili', uz: 'o‘zbek tili', tr: 'turk tili', ko: 'koreys tili', de: 'nemis tili', fr: 'fransuz tili', es: 'ispan tili', it: 'italyan tili', pt: 'portugal tili', ar: 'arab tili', zh: 'xitoy tili', ja: 'yapon tili', kk: 'qozoq tili', tg: 'tojik tili', fa: 'fors tili', hi: 'hind tili', uk: 'ukrain tili', pl: 'polyak tili' };
+export const langName = (l: string) => { const n = (speaking() === 'uz' && UZ[l]) || (new Intl.DisplayNames([speaking()], { type: 'language' }).of(l) ?? l); return n[0].toLocaleUpperCase(speaking()) + n.slice(1); };
 
 const TELL: [string, RegExp][] = [
   ['uz', /\b(va|bilan|uchun|emas|ham|bu|men|sen|biz|ular|qanday|kerak|bor|yo['‘’ʻ]q)\b/giu], ['tr', /\b(ve|bir|için|ile|değil|çok|ben|biz|gibi|ama|var|yok)\b/giu],

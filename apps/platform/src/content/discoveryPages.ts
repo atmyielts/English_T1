@@ -915,12 +915,14 @@ const pages: DiscoveryPageConfig[] = [
     highlights: [
       { value: 'Free', label: 'every way of learning', detail: 'With 3 spaces and 20 MB of books. You pay only when you want more room.' },
       { value: '4', label: 'things an idea remembers', detail: 'You met it, recalled it, used it, explained it. Reading alone counts for nothing.' },
-      { value: 'No AI', label: 'needed', detail: 'Answers and solutions are computed, and what to repeat today comes from your own answers.' },
+      { value: 'No AI', label: 'needed', detail: 'Answers and solutions are computed, and what to repeat today comes from your own answers. AI joins in only when you ask it to.' },
     ],
     features: [
       { title: 'Close the book', description: 'Read a page, close it and write what is left in your head. Noeos puts your words beside the page and shows what is missing.' },
       { title: 'Mistakes with a name', description: 'Many wrong answers come from a known mistake, such as a lost minus. Noeos says which one it was, and knows it again next time.' },
       { title: 'A frame to start from', description: 'For an exam by a date, a language, a book, a skill or a project. It sets up the pages, and you change anything in them.' },
+      { title: 'Eleven subjects ready to open', description: 'Algebra, calculus, chance, motion, chemistry, German, Korean, Turkish, two of English and JavaScript, with explanations and problems that never run out.' },
+      { title: 'Somebody to talk it through with', description: 'An AI tutor who only asks, an examiner, a pupil you teach, or a partner in the language you are learning. What it writes is always marked.' },
     ],
     outcomes: [
       'Know what to repeat today, with a reason for each line.',
@@ -929,8 +931,9 @@ const pages: DiscoveryPageConfig[] = [
     ],
     faq: [
       { question: 'What does Noeos cost?', answer: 'Every way of learning is free, with up to 3 spaces and 20 MB of books. Noeos Plus is 39,000 UZS for 30 days or 390,000 UZS for a year, the price of ten months. It gives you any number of spaces and 200 MB of books.' },
+      { question: 'Does it use AI?', answer: 'Only when you ask it to. Problems, checking and your plan are worked out by rules. AI can explain another way, listen to your explanation, draft a course, read a photographed page or talk with you. It can be wrong, and you can switch it off.' },
       { question: 'What happens when Plus ends?', answer: 'You keep everything and can go on learning and changing it. You only cannot add new spaces or books above the free size.' },
-      { question: 'Which languages does Noeos speak?', answer: 'Its first version is in English. The books and notes you bring can be in any language.' },
+      { question: 'Which languages does Noeos speak?', answer: 'English, Russian and Uzbek, with the ready subjects in all three. The books and notes you bring can be in any language.' },
     ],
     relatedLinks: [
       { label: 'Try it on one page', href: 'https://noeos.schood.online/#try', description: 'Read five sentences, close the book, and see what came back.', external: true },

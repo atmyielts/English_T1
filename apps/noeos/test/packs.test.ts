@@ -2,6 +2,8 @@
 // When the list is out of date this test prints the right one.
 import { check } from '../src/engine/check.ts';
 import { kindList } from '../src/kinds/index.ts';
+import { inWords, texts } from '../src/packs/say.ts';
+import type { Pack } from '../src/packs/types.ts';
 import { loadPack, packFiles, packList, unpack, type PackLine } from '../src/packs/index.ts';
 
 const ok = (x: unknown, say: string) => { if (!x) throw new Error(say); };
@@ -29,4 +31,11 @@ Deno.test('the list of subjects says what is in them', async () => {
   const text = right.map((r) => `  ${JSON.stringify(r).replace(/"(\w+)":/g, '$1: ').replace(/,(?=\w+: )/g, ', ').replace(/"((?:[^"\\]|\\.)*)"/g, (_, x) => `'${x.replace(/\\"/g, '"').replace(/'/g, "\\'")}'`)},`).join('\n');
   if (Deno.args.includes('--write')) { const u = new URL('../src/packs/index.ts', import.meta.url), s = Deno.readTextFileSync(u); Deno.writeTextFileSync(u, s.replace(/(packList: PackLine\[\] = \[\n)[\s\S]*?(\];)/, (_, a, b) => `${a}${text}\n${b}`)); return; }
   ok(JSON.stringify(packList) === JSON.stringify(right), `src/packs/index.ts should hold:\n${text}`);
+});
+
+// A subject in Russian or Uzbek: nothing is left in English by accident, the app takes its own answers, and a known slip stays a slip.
+for (const file of there) for (const lang of ['ru', 'uz']) Deno.test(`${file} is whole in ${lang}`, async () => {
+  const p = (await import(new URL(`../src/packs/${file}.ts`, import.meta.url).href)).default as Pack, w = (await import(new URL(`../src/words/${lang}-pack-${file}.ts`, import.meta.url).href)).default as Record<string, string>;
+  const missing = texts(p).filter((x) => !(x in w)); ok(!missing.length, `${missing.length} texts are missing: ${missing.slice(0, 3).join(' / ')}`);
+  for (const i of inWords(p, w).ideas) for (const q of i.asks ?? []) { ok(check(q.answer, q as never).right, `its own answer "${q.answer}" is refused: ${q.ask}`); for (const x of q.slips ?? []) ok(!check(x.answer, q as never).right, `the slip "${x.answer}" counts as right: ${q.ask}`); }
 });

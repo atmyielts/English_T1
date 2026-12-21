@@ -21,7 +21,7 @@ export const daysTo = (due?: number) => { if (!due) return ''; const d = Math.ce
 
 export default function Desk() {
   const { spaces, ready, kept } = useStore(), { user, name } = useAccount(), [q, setQ] = useState(''), [run, setRun] = useState<{ sid: string; idea?: string; kind?: Kind }>(), [box, setBox] = useState<'me' | 'find'>(), [bad, setBad] = useState(''), file = useRef<HTMLInputElement>(null), hour = new Date().getHours(), first = name.split(' ')[0];
-  const due = useMemo(() => spaces.map((s) => ({ s, list: today(s.ideas, s.questions, s.attempts, Date.now(), s.minutes) })).filter((x) => x.list.length), [spaces]), minutes = due.reduce((n, d) => n + Math.round(d.list.length * 2.5), 0);
+  const due = useMemo(() => spaces.filter((s) => !s.off?.includes(new Date().getDay())).map((s) => ({ s, list: today(s.ideas, s.questions, s.attempts, Date.now(), s.minutes) })).filter((x) => x.list.length), [spaces]), minutes = due.reduce((n, d) => n + Math.round(d.list.length * 2.5), 0);
   const seen = useMemo(() => spaces.flatMap((s) => notice(s, Date.now()).slice(0, 1).map((n) => ({ s, n }))).sort((a, b) => b.n.weight - a.n.weight)[0], [spaces]), begun = new Set(spaces.flatMap((s) => s.ideas.map((i) => i.pack)));
   useKeys({ k: () => setBox((b) => (b === 'find' ? undefined : 'find')) });
   const bring = async (l: FileList | null) => { setBad(''); if (!l?.length) return; try { const made = await bringIn([...l]); made.forEach(addSpace); if (made.length === 1) go(`/s/${made[0].id}`); } catch (e) { setBad((e as Error).message); } };

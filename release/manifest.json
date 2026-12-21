@@ -11,32 +11,40 @@
     "20261222090000_noeos.sql",
     "20261222090100_noeos_plans.sql"
   ],
-  "edgeFunctions": [],
-  "sharedEdgeConsumers": [],
+  "edgeFunctions": [
+    "feedback-engine"
+  ],
+  "sharedEdgeConsumers": [
+    "feedback-engine"
+  ],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
     "migration:20261222090000_noeos.sql",
     "migration:20261222090100_noeos_plans.sql",
+    "function:feedback-engine",
     "verify:noeos-first-version"
   ],
   "manualFollowUps": [
     "Run the Configure Noeos Domain workflow once. It creates the Pages project schood-noeos, noeos.schood.online and its DNS record. Then re-run the noeos job of the Pages deployment, which cannot succeed before the project exists. Until the next step Noeos works on the device only.",
     "At a quiet hour, with the API answering 200: run supabase db push --linked from an isolated migration history whose dry run lists only 20261222090000_noeos.sql. The repository's other pending migrations (the nine payment ones of #220) must not be in that history. It adds four tables and the noeos_ functions, and adds three table names to account_personal_erasure_tables(); no existing row is changed. Afterwards check that the API answers 200, and wait about 30 minutes before the next step.",
-    "Move the project to Supabase Pro before Plus is sold: one full Plus account is 200 MB, and the free project has under 200 MB left. Then raise the ceiling in the SQL editor: update public.noeos_settings set room_bytes = <bytes the owner chooses>;",
-    "After that, run supabase db push --linked from the isolated history again. Its dry run must list only 20261222090100_noeos_plans.sql. It adds one product and two plans, and Noeos is on sale at once. Until this step the Noeos page on Schood shows prices nobody can pay yet, so do it soon after the pages.",
-    "When Noeos opens to search engines: remove the noindex line from apps/noeos/index.html, and give the app a robots.txt and a sitemap."
+    "After about 30 minutes, run supabase db push --linked from the isolated history again. Its dry run must list only 20261222090100_noeos_plans.sql. It adds one product and two plans, and Noeos is on sale at once. Until this step the Noeos page on Schood shows prices nobody can pay yet, so do it soon after the pages.",
+    "Then supabase functions deploy feedback-engine --project-ref bbjawctnqrufvnesdsel --no-verify-jwt. No app calls this function today; it now also serves Noeos's AI at /noeos, on free models only, 40 questions a person and 400 in all a day. Check that its old health route still answers and that /noeos refuses a request without a session.",
+    "The owner moves the project to Supabase Pro when marketing starts. One full Plus account is 200 MB, and all of Noeos may take 100 MB until then. The same day, raise it in the SQL editor: update public.noeos_settings set room_bytes = <bytes the owner chooses>; and follow docs/architecture/backend-order.md.",
+    "Search engines may read the public pages from the first day (sitemap and robots.txt are in the app). Add noeos.schood.online to Search Console and Yandex Webmaster."
   ],
   "verification": [
     "https://noeos.schood.online/ and /desk open on a phone and a computer, also when /desk is opened directly, with the security headers of the other services.",
+    "The language switch gives every page, a ready subject and a problem in English, Russian and Uzbek.",
     "A signed-in person makes a space on one device and sees it on another. Two devices that change it at the same time both keep their changes.",
+    "With a real Schood account: Ask AI answers with numbered sources, and the talk with a tutor asks instead of explaining. Without an account it asks for a sign-in or an OpenRouter account.",
     "A signed-out request for noeos_me, or for a row of noeos_spaces, is refused; a shared course opens without an account.",
     "schood.online/noeos opens; schood.online/pricing?product=noeos shows two plans and no trial box; the checkout leads back to noeos.schood.online/desk.",
     "The size of the database and its CPU stay as they were an hour and a day after each migration."
   ],
   "rollback": {
     "frontend": "Roll the schood-noeos or schood-platform Pages project back. No other app depends on Noeos, and what people made stays on their devices.",
-    "backend": "Off sale: set the two Noeos plans inactive in the admin panel. People who bought Plus keep it until it ends. No new writing: update public.noeos_settings set room_bytes = 0 (work that is already there still saves). To stop Noeos using the database altogether, revoke execute on the noeos_ functions from authenticated and anon. The tables can stay: only account closing reads them, and it needs them there."
+    "backend": "AI: deploy the previous version of feedback-engine, or set NOEOS_AI_DAILY=0; everything else in Noeos works without it. Off sale: set the two Noeos plans inactive in the admin panel. People who bought Plus keep it until it ends. No new writing: update public.noeos_settings set room_bytes = 0 (work that is already there still saves). To stop Noeos using the database altogether, revoke execute on the noeos_ functions from authenticated and anon. The tables can stay: only account closing reads them, and it needs them there."
   }
 }

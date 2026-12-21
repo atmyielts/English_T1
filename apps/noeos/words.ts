@@ -3,7 +3,11 @@
 //   deno run -A --no-lock --unstable-sloppy-imports words.ts ru app     the missing ones of a part, as JSON
 // Parts: app (screens, tools, ways, public pages) goes to src/words/ru.ts; the others to src/words/ru-<part>.ts.
 import { kindFiles, kindList } from './src/kinds/index.ts';
+import { ways } from './src/app/ways.ts';
 import { packList } from './src/packs/index.ts';
+import { tables } from './src/engine/reader.ts';
+import { speak } from './src/say.ts';
+import type { ProblemKind } from './src/engine/types.ts';
 
 const here = new URL('.', import.meta.url), read = (p: string) => Deno.readTextFileSync(new URL(p, here));
 const files = (d: string): string[] => [...Deno.readDirSync(new URL(d, here))].flatMap((e) => (e.isDirectory ? files(`${d}/${e.name}`) : /\.tsx?$/.test(e.name) ? [`${d}/${e.name}`] : []));
@@ -19,8 +23,25 @@ for (const f of files('src/tools')) for (const x of listed(read(f), 'name|what')
 for (const k of kindList) { parts.app.add(k.name); parts.app.add(k.topic); }
 for (const p of packList) { parts.app.add(p.name); parts.app.add(p.what); }
 for (const x of [...strings(inside(read('src/tools/index.ts'), 'export const shelves', 'as const')).filter((x) => /^[A-Z]/.test(x)), 'in the morning', 'in the afternoon', 'in the evening', 'You do better in the morning', 'You do better in the afternoon', 'You do better in the evening', ...listed(read('src/app/sound.ts'), 'name')]) parts.app.add(x);
+// The ways: their stages, what to do on a day, their pages and the headings of the tables on them.
+const eachText = (v: unknown, key = ''): void => { if (typeof v === 'string') { if (/[A-Za-z]{2}/.test(v) && !['id', 'tool', 'to', 'by', 'kind', 'level'].includes(key)) parts.app.add(v); } else if (Array.isArray(v)) v.forEach((x) => eachText(x, key)); else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) if (k !== 'until') eachText(x, k); };
+eachText(ways);
 // The steps inside a kind: ['Whole solutions', 'A term is missing'].
 for (const k of kindFiles) try { for (const m of read(`src/kinds/${k}.ts`).matchAll(/steps:\s*\[([^\]]*)\]/g)) for (const x of strings(m[1])) (parts[k] ??= new Set()).add(x); } catch { /* not written yet */ }
+// Sentences that only come together while a problem is made, t(why) and the like, and the tables of words (see
+// src/engine/reader.ts): every kind makes problems until nothing new turns up, always the same ones. The dictionary here says
+// each word again in English, so that a sentence made of forms asks for all its parts.
+const only = import.meta.main ? Deno.args[1] : undefined;
+for (const k of kindFiles) {
+  if (only && only !== k) continue;
+  const before = new Set(tables), asked = new Set<string>(), into = (parts[k] ??= new Set());
+  const forms = (key: string) => { const f = / = /.test(key) ? key.slice(key.indexOf(' = ') + 3).split('|') : /^[^ {}]+(\/[^ /{}]+){3}$/.test(key) || /^[^|{}=]+\/[^|{}=]+\/[^|{}=]+ing\b[^|{}=]*$/.test(key) ? key.split('/') : null; return f && Array.from({ length: 24 }, (_, i) => f[i % f.length]).join('|'); };
+  let list: ProblemKind[]; try { list = (await import(new URL(`src/kinds/${k}.ts`, here).href))[k]; } catch { continue; }
+  speak('ru', new Proxy({}, { get: (_, key) => { if (typeof key !== 'string') return undefined; asked.add(key); return forms(key) ?? undefined; } }));
+  for (const kind of list) { for (const x of kind.steps ?? []) into.add(x); for (let level = 1; level <= kind.levels; level++) { let seed = 7 * level; const r = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; }; for (let i = 0, last = 0, n = asked.size; i < 3000 && i - last < 300; i++) { try { kind.make(r, level); } catch { /* the kind's own tests say so */ } if (asked.size > n) { n = asked.size; last = i; } } } }
+  speak('en', {});
+  for (const x of [...asked, ...[...tables].filter((x) => !before.has(x))]) if (!parts.app.has(x)) into.add(x);
+}
 export const have = async (l: string, part: string): Promise<Record<string, string>> => { try { return (await import(new URL(`src/words/${l}${part === 'app' ? '' : `-${part}`}.ts`, here).href)).default; } catch (e) { if (/not found|Cannot find/i.test(String(e))) return {}; throw e; } };
 if (import.meta.main) {
   const [l, part] = Deno.args;
