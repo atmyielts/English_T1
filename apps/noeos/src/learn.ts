@@ -1,11 +1,15 @@
 // What a person has shown they can do with an idea, and what should come back today.
 // Everything is worked out from the list of attempts; nothing else is stored about "knowing".
 
+import type { Check, Slip } from './engine/types.ts';
+
 export type Kind = 'recall' | 'use' | 'explain';
 export type Sure = 1 | 2 | 3;
-export type Attempt = { id: string; idea: string; question?: string; at: number; kind: Kind; right: boolean; sure?: Sure; helped?: boolean; said?: string };
-export type Idea = { id: string; name: string; text: string; needs?: string[]; points?: string[]; page?: string };
-export type Question = { id: string; idea: string; kind: Kind; ask: string; answer: string; work?: string[]; accept?: string[]; held?: boolean };
+/** A mistake that is known by name, so the same one can be recognised next time. */
+export type Cause = { id: string; says: string };
+export type Attempt = { id: string; idea: string; question?: string; at: number; kind: Kind; right: boolean; sure?: Sure; helped?: boolean; said?: string; cause?: Cause; /** Kept only when it went wrong, for the mistake book. */ ask?: string; want?: string; /** The kind of endless problem it came from. */ from?: string };
+export type Idea = { id: string; name: string; text: string; needs?: string[]; points?: string[]; page?: string; /** Endless problems that make somebody use it. */ problems?: { kind: string; level: number }[]; /** Another idea it is often taken for. */ mixed?: string; /** From the first check: taken as known until something above it goes wrong. */ likely?: boolean; pack?: string };
+export type Question = { id: string; idea: string; kind: Kind; ask: string; answer: string; work?: string[]; accept?: string[]; held?: boolean; check?: Check; slips?: Slip[]; say?: string; lang?: string };
 export type Level = 'met' | 'recalled' | 'used' | 'explained';
 
 export const DAY = 86_400_000;
@@ -43,7 +47,7 @@ export type Due = { idea: Idea; kind: Kind; why: string; weight: number };
 
 /** What to do today: a short list with a reason for each line, never everything that is late. */
 export function today(ideas: Idea[], questions: Question[], attempts: Attempt[], now: number, minutes = 20): Due[] {
-  const has = (idea: string, kind: Kind) => questions.some((q) => q.idea === idea && q.kind === kind);
+  const has = (idea: Idea, kind: Kind) => (kind === 'use' && !!idea.problems?.length) || questions.some((q) => q.idea === idea.id && q.kind === kind), steady = new Map(ideas.map((i) => [i.id, i.likely || known(i.id, attempts, now).full >= .3]));
   const list: Due[] = [];
   for (const idea of ideas) {
     const k = known(idea.id, attempts, now), late = (now - k.dueAt) / DAY;
@@ -51,18 +55,28 @@ export function today(ideas: Idea[], questions: Question[], attempts: Attempt[],
     const when = ago < 1 ? 'today' : ago === 1 ? 'yesterday' : `${ago} days ago`;
     if (k.sureWrong) list.push({ idea, kind: k.last!.kind, weight: 100, why: `You were sure, and it was wrong ${when}` });
     else if (k.lastWrong) list.push({ idea, kind: k.last!.kind, weight: 80, why: `Slipped ${when}` });
-    else if (!k.tries) list.push({ idea, kind: 'recall', weight: 30, why: 'New, not tried yet' });
+    else if (!k.tries) {
+      if (idea.likely) continue;
+      // Something new comes when what it stands on is steady enough.
+      const waits = (idea.needs ?? []).filter((n) => steady.get(n) === false).length;
+      list.push({ idea, kind: 'recall', weight: 30 - waits * 6, why: 'New, not tried yet' });
+    }
     else if (late >= 0) {
-      const next: Kind = k.level === 'met' ? 'recall' : k.level === 'recalled' && has(idea.id, 'use') ? 'use' : k.level === 'used' ? 'explain' : 'recall';
+      const next: Kind = k.level === 'met' ? 'recall' : k.level === 'recalled' && has(idea, 'use') ? 'use' : k.level === 'used' ? 'explain' : 'recall';
       list.push({ idea, kind: next, weight: 50 + Math.min(20, late), why: next === 'use' ? 'You can say it. Now use it on something new' : next === 'explain' ? 'You can use it. Now explain it' : `Last seen ${when}, about to fade` });
     }
   }
   return list.sort((a, b) => b.weight - a.weight).slice(0, Math.max(1, Math.round(minutes / 2.5)));
 }
 
-/** Compares what was typed with what counts as right: numbers, signs and spelling variants, never meaning. */
-const flat = (s: string) => s.toLowerCase().replace(/[−–—]/g, '-').replace(/²/g, '^2').replace(/ё/g, 'е').replace(/[‘’ʻʼ`]/g, "'").replace(/\*|·/g, '').replace(/\s+/g, '').replace(/[.,;!?]+$/g, '');
-export function same(typed: string, q: Question): boolean {
-  const t = flat(typed);
-  return !!t && [q.answer, ...(q.accept ?? [])].some((a) => flat(a) === t);
+export type Mistake = { id: string; says: string; times: number; last: number; ideas: string[]; /** Right alone twice since it last happened. */ fixed: boolean; seen: Attempt[] };
+/** The mistake book: the same mistake under one name, however many times and wherever it happened. */
+export function mistakes(attempts: Attempt[], ideas: Idea[]): Mistake[] {
+  const name = new Map(ideas.map((i) => [i.id, i.name])), groups = new Map<string, Attempt[]>();
+  for (const a of attempts) if (!a.right && name.has(a.idea)) { const key = a.cause?.id ?? `idea:${a.idea}`; groups.set(key, [...(groups.get(key) ?? []), a]); }
+  return [...groups].map(([id, list]) => {
+    const seen = [...list].sort((a, b) => b.at - a.at), last = seen[0].at, where = [...new Set(seen.map((a) => a.idea))];
+    const since = attempts.filter((a) => a.at > last && a.right && !a.helped && where.includes(a.idea) && (!seen[0].from || a.from === seen[0].from || a.kind !== 'recall'));
+    return { id, says: seen[0].cause?.says ?? name.get(seen[0].idea)!, times: list.length, last, ideas: where, fixed: since.length >= 2, seen };
+  }).sort((a, b) => Number(a.fixed) - Number(b.fixed) || b.times - a.times || b.last - a.last);
 }

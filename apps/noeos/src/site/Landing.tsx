@@ -1,12 +1,13 @@
-import { useEffect, useMemo, useState, type FormEvent } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { came, type Came } from '../find';
+import { address } from '../address';
 import { A, go } from '../go';
-import { Brand, Grow, Icon } from '../parts';
+import { Grow, Icon } from '../parts';
+import { speaking, t } from '../say';
 import { Depth } from '../depth';
-import { toolOf } from '../app/tools';
-import { ways } from '../app/ways';
-import '../app/app.css';
-import './site.css';
+import { packList } from '../packs';
+import { toolOf } from '../tools';
+import type { Problem } from '../engine/types';
 
 const story = [
   { id: 'last', name: 'It lives in the last room', text: 'A nautilus lives only in the newest and largest room of its shell.', show: 'back' as Came },
@@ -16,14 +17,14 @@ const story = [
   { id: 'same', name: 'The shape never changes', text: 'It gets bigger and bigger, but its shape always stays the same.' },
 ];
 
-function Begin({ label = 'What do you want to learn?', id }: { label?: string; id?: string }) {
+export function Begin({ label = t('What do you want to learn?'), id }: { label?: string; id?: string }) {
   const [q, setQ] = useState(''), send = (e: FormEvent) => { e.preventDefault(); go(`/new${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`); };
-  return <form className="begin" onSubmit={send}><input id={id} value={q} onChange={(e) => setQ(e.target.value)} aria-label={label} placeholder={label} /><button className="btn aqua" type="submit" aria-label="Sit down"><span>Sit down</span><Icon name="arrow" /></button></form>;
+  return <form className="begin" onSubmit={send}><input id={id} value={q} onChange={(e) => setQ(e.target.value)} aria-label={label} placeholder={label} /><button className="btn aqua" type="submit" aria-label={t('Sit down')}><span>{t('Sit down')}</span><Icon name="arrow" /></button></form>;
 }
 
-const memory = 'It lives in the newest room. It builds a wall behind itself, and it always keeps its shape.';
 /** The app in one glance. It plays twice and rests on what came back. */
 function Show() {
+  const memory = t('It lives in the newest room. It builds a wall behind itself, and it always keeps its shape.');
   const [at, setAt] = useState<'read' | 'shut' | 'open'>('open'), [n, setN] = useState(memory.length);
   useEffect(() => {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -31,18 +32,18 @@ function Show() {
     void (async () => { for (let turn = 0; turn < 2; turn++) { setAt('read'); setN(0); await wait(turn ? 3200 : 2600); if (gone) return; setAt('shut'); await wait(1150); for (let i = 1; i <= memory.length; i++) { if (gone) return; setN(i); await wait(memory[i - 1] === '.' ? 340 : 30); } await wait(700); if (gone) return; setAt('open'); await wait(5200); if (gone) return; } })();
     return () => { gone = true; };
   }, []);
-  return <div className={`show ${at}`} role="img" aria-label="A page is read, closed, written from memory, and opened again to show what came back"><div className="show-page" aria-hidden="true"><div className="show-read"><h2>How a nautilus grows</h2>{story.map((i) => <p key={i.id}>{i.text}</p>)}</div>
-    <div className="show-back"><h2>Three of five came back</h2><ul>{story.map((i, k) => { const yes = [0, 1, 4].includes(k); return <li key={i.id} className={yes ? '' : 'no'} style={{ '--i': k } as React.CSSProperties}><span>{i.name}</span><b>{yes ? 'Came back' : 'Missing'}</b></li>; })}</ul></div></div>
-    <div className="show-cover" aria-hidden="true"><h2>What do you remember?</h2><p>{memory.slice(0, n)}</p></div></div>;
+  return <div className={`show ${at}`} role="img" aria-label={t('A page is read, closed, written from memory, and opened again to show what came back')}><div className="show-page" aria-hidden="true"><div className="show-read"><h2>{t('How a nautilus grows')}</h2>{story.map((i) => <p key={i.id}>{t(i.text)}</p>)}</div>
+    <div className="show-back"><h2>{t('Three of five came back')}</h2><ul>{story.map((i, k) => { const yes = [0, 1, 4].includes(k); return <li key={i.id} className={yes ? '' : 'no'} style={{ '--i': k } as React.CSSProperties}><span>{t(i.name)}</span><b>{yes ? t('Came back') : t('Missing')}</b></li>; })}</ul></div></div>
+    <div className="show-cover" aria-hidden="true"><h2>{t('What do you remember?')}</h2><p>{memory.slice(0, n)}</p></div></div>;
 }
 
 /** One minute of the real thing: read five sentences, close the book, write, see what came back. */
 function Try() {
-  const [at, setAt] = useState<'read' | 'shut' | 'open'>('read'), [wrote, setWrote] = useState(''), got = story.map((i) => ({ ...i, c: came(i, wrote) })), back = got.filter((g) => g.c !== 'missing').length;
-  return <section className="try" id="try"><div className="try-side"><h2>Learn one thing now</h2><p>{at === 'read' ? 'Read the page. Then close the book.' : at === 'shut' ? 'Write what is left in your head. No looking.' : back === 5 ? 'All five. Tomorrow you would be asked again.' : 'Read again only what is missing.'}</p></div>
-    <div className="stage"><div className="try-book"><div className="try-page" inert={at === 'shut'}>{at === 'open' ? <ul className="compare-lite">{got.map((g) => <li key={g.id} className={g.c}><b>{g.c === 'back' ? 'Came back' : g.c === 'partly' ? 'Partly' : 'Missing'}</b><span>{g.text}</span></li>)}</ul> : <div className="try-text"><h3>How a nautilus grows</h3>{story.map((i) => <p key={i.id}>{i.text}</p>)}</div>}
-      <div className="try-do">{at === 'read' ? <button className="btn" onClick={() => setAt('shut')}><Icon name="shut" />Close the book</button> : <><button className="btn pale" onClick={() => { setWrote(''); setAt('read'); }}>Read it again</button><A className="btn" href="/new">Do this with my own book</A></>}</div></div>
-      <div className={`cover${at === 'shut' ? '' : ' open'} static`} inert={at !== 'shut'}><div className="cover-in"><h3>What do you remember?</h3><Grow value={wrote} onText={setWrote} focus={at === 'shut'} aria-label="What you remember about the nautilus" placeholder="It lives in…" /><div className="cover-do"><button className="btn" disabled={!wrote.trim()} onClick={() => setAt('open')}>Open the book</button></div></div></div></div></div></section>;
+  const [at, setAt] = useState<'read' | 'shut' | 'open'>('read'), [wrote, setWrote] = useState(''), got = story.map((i) => ({ ...i, c: came({ ...i, name: t(i.name), text: t(i.text) }, wrote) })), back = got.filter((g) => g.c !== 'missing').length;
+  return <section className="try" id="try"><div className="try-side"><h2>{t('Learn one thing now')}</h2><p>{at === 'read' ? t('Read the page. Then close the book.') : at === 'shut' ? t('Write what is left in your head. No looking.') : back === 5 ? t('All five. Tomorrow you would be asked again.') : t('Read again only what is missing.')}</p></div>
+    <div className="stage"><div className="try-book"><div className="try-page" inert={at === 'shut'}>{at === 'open' ? <ul className="compare-lite">{got.map((g) => <li key={g.id} className={g.c}><b>{g.c === 'back' ? t('Came back') : g.c === 'partly' ? t('Partly') : t('Missing')}</b><span>{t(g.text)}</span></li>)}</ul> : <div className="try-text"><h3>{t('How a nautilus grows')}</h3>{story.map((i) => <p key={i.id}>{t(i.text)}</p>)}</div>}
+      <div className="try-do">{at === 'read' ? <button className="btn" onClick={() => setAt('shut')}><Icon name="shut" />{t('Close the book')}</button> : <><button className="btn pale" onClick={() => { setWrote(''); setAt('read'); }}>{t('Read it again')}</button><A className="btn" href="/new">{t('Do this with my own book')}</A></>}</div></div>
+      <div className={`cover${at === 'shut' ? '' : ' open'} static`} inert={at !== 'shut'}><div className="cover-in"><h3>{t('What do you remember?')}</h3><Grow value={wrote} onText={setWrote} focus={at === 'shut'} aria-label={t('What you remember about the nautilus')} placeholder={t('It lives in…')} /><div className="cover-do"><button className="btn" disabled={!wrote.trim()} onClick={() => setAt('open')}>{t('Open the book')}</button></div></div></div></div></div></section>;
 }
 
 const stages = [
@@ -53,32 +54,35 @@ const stages = [
 ];
 function Fill() {
   const [n, setN] = useState(1), rooms = useMemo(() => Array.from({ length: 11 }, (_, i) => ({ id: `f${i}`, full: Math.min(1, Math.max(.06, stages[n].full + [0, -.05, .04, -.16, .02, -.08, .05, -.2, -.02, .03, -.1][i])) })), [n]);
-  return <section className="fill"><h2>You always see what you really know</h2><div className="fill-card"><Depth rooms={rooms} label={`Eleven ideas, ${stages[n].name.toLowerCase()}`} /><div className="fill-pick" role="radiogroup" aria-label="Stages">{stages.map((s, i) => <button key={s.name} role="radio" aria-checked={i === n} onClick={() => setN(i)}>{s.name}</button>)}</div><p aria-live="polite">{stages[n].say}</p></div></section>;
+  return <section className="fill"><h2>{t('You always see what you really know')}</h2><div className="fill-card"><Depth rooms={rooms} label={t(stages[n].name)} /><div className="fill-pick" role="radiogroup" aria-label={t('Stages')}>{stages.map((s, i) => <button key={s.name} role="radio" aria-checked={i === n} onClick={() => setN(i)}>{t(s.name)}</button>)}</div><p aria-live="polite">{t(stages[n].say)}</p></div></section>;
 }
 
-function Live({ tool, data }: { tool: string; data: Record<string, any> }) { const [d, set] = useState(data), t = toolOf(tool)!; return <article className={`live ${tool}`}><header><h3>{t.name}</h3><p>{t.what}</p></header><div className="tool"><t.View data={d} set={set} /></div></article>; }
+export function Live({ tool, data }: { tool: string; data?: Record<string, any> }) { const x = toolOf(tool), [d, set] = useState(() => data ?? x?.make() ?? {}); return x ? <article className={`live ${tool}`}><header><h3>{t(x.name)}</h3><p>{t(x.what)}</p></header><div className="tool"><x.View data={d} set={set} proof={() => {}} /></div></article> : null; }
 
-function Course() {
-  const [w, setW] = useState('exam'), way = ways.find((x) => x.id === w)!, pages = useMemo(() => way.pages([]).map((p) => p.title), [way]);
-  return <section className="course"><h2>You make the course. You take the course.</h2><div className="course-in"><div className="course-ways" role="radiogroup" aria-label="Way of learning">{ways.map((x) => <button key={x.id} role="radio" aria-checked={x.id === w} onClick={() => setW(x.id)}>{x.name}</button>)}</div><div className="course-sheet" key={w}><p>{way.what}</p><ol>{pages.map((p, i) => <li key={p} style={{ animationDelay: `${i * 45}ms` }}>{p}</li>)}</ol></div></div></section>;
+const tries: [string, string, number][] = [['maths.quadratic', 'Algebra', 2], ['maths.derivative', 'Calculus', 2], ['tr.case', 'Turkish', 1], ['en.conditional', 'English', 2]];
+const Ask = lazy(() => import('../tools/work-ask').then((m) => ({ default: m.Ask })));
+/** A real problem, made when somebody gets here and checked by the same rules as on the desk. */
+function Never() {
+  const box = useRef<HTMLDivElement>(null), [at, setAt] = useState(0), [p, setP] = useState<Problem>(), [n, setN] = useState(0), [near, setNear] = useState(false);
+  const next = async (i: number) => { try { const { kindOf } = await import('../kinds'); setP((await kindOf(tries[i][0])).make(Math.random, tries[i][2])); setN((x) => x + 1); } catch { setP(undefined); } };
+  useEffect(() => { const o = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setNear(true); o.disconnect(); } }, { rootMargin: '600px' }); o.observe(box.current!); return () => o.disconnect(); }, []);
+  useEffect(() => { if (near) void next(at); }, [at, near]);
+  return <section className="never"><div className="never-say"><h2>{t('Problems that never run out')}</h2><p>{t('Each one is made on the spot. When you slip, you hear which slip it was.')}</p><div className="seg" role="group" aria-label={t('Subject')}>{tries.map(([k, name], i) => <button key={k} aria-pressed={i === at} onClick={() => setAt(i)}>{t(name)}</button>)}</div></div>
+    <div className="never-card" ref={box}>{p && <Suspense><Ask key={n} problem={p} onDone={() => {}} next={{ says: t('Another one'), go: () => void next(at) }} /></Suspense>}</div></section>;
 }
 
-export function Landing() {
-  useEffect(() => {
-    if (matchMedia('(prefers-reduced-motion: reduce), (pointer: coarse)').matches) return; let gone = false, stop = () => {};
-    void import('lenis').then(({ default: Lenis }) => { if (gone) return; const l = new Lenis({ lerp: .11, anchors: true, prevent: (n: Element) => !!n.closest('dialog, textarea') }); let f = requestAnimationFrame(function run(t) { l.raf(t); f = requestAnimationFrame(run); }); stop = () => { cancelAnimationFrame(f); l.destroy(); }; }); return () => { gone = true; stop(); };
-  }, []);
-  return <div className="site">
-    <header className="site-top"><A href="/" aria-label="Noeos home"><Brand by /></A><nav aria-label="Main"><a href="#try">Try it</a><a href="#tools">Tools</a><A href="/desk" className="btn small">My desk</A></nav></header>
-    <main>
-      <section className="hero"><div className="hero-words"><h1>A quiet place to learn anything</h1><p>Bring a book, a film or a question. Noeos sets the table.</p><Begin /></div><div className="hero-stage"><Show /></div></section>
-      <Try />
-      <Fill />
-      <section className="live-shelf" id="tools"><h2>Everything within reach</h2><div className="live-grid"><Live tool="plot" data={{ text: 'ax² + bx + c', a: 1, b: -2, c: -1 }} /><Live tool="order" data={{ items: ['An egg hatches', 'It builds a first new wall', 'It draws the water out', 'Gas fills the old room'] }} /><Live tool="steps" data={{ title: 'x² + 6x + k = 0 has exactly one root', steps: ['One root means D = 0', 'D = 36 − 4k', '36 − 4k = 0', 'k = 9'], hide: 2 }} /></div><ul className="also">{['Cards', 'A covered table', 'Say it out loud', 'Draw it', 'Run code', 'The sound of rain'].map((x) => <li key={x}>{x}</li>)}</ul></section>
-      <section className="sees"><h2>It notices what you can’t see from inside</h2><ul><li><strong>Start one step earlier</strong><span>You miss a discriminant because the squares under it are shaky.</span></li><li><strong>You feel surer than you are</strong><span>It keeps count of the answers you were certain about.</span></li><li><strong>This is too big for one idea</strong><span>What fails again and again gets split in two.</span></li><li><strong>Choose what matters most</strong><span>The day is close, so some things have to go.</span></li></ul><p>All of it is worked out from your own answers, on your own device. No AI needed.</p></section>
-      <Course />
-      <section className="end"><h2>Pull up a chair</h2><Begin label="What will you start with?" /></section>
-    </main>
-    <footer className="site-end"><Brand by /><p>Noeos is part of Schood.</p><nav aria-label="Schood"><a href="https://schood.online">Schood</a><a href="https://admission.schood.online">Admission</a><a href="https://english.schood.online">English</a><a href="https://kleon.schood.online">Kleon</a></nav></footer>
-  </div>;
+const Subjects = () => <section className="opens"><h2>{t('Open a whole subject')}</h2><p>{t('A map of what comes before what, explanations, and fresh problems. Free, and yours to change.')}</p><ul>{packList.map((p) => <li key={p.id}><A href={`/new?pack=${p.file}`}>{t(p.name)}</A></li>)}</ul></section>;
+
+export function Home() {
+  const to = (p: string) => address(p, speaking());
+  return <>
+    <section className="hero"><div className="hero-words"><h1>{t('A quiet place to learn anything')}</h1><p>{t('Bring a book, a film or a question. Noeos sets the table.')}</p><Begin /></div><div className="hero-stage"><Show /></div></section>
+    <Try />
+    <Never />
+    <section className="notes"><h2>{t('Notes keep what you wrote. Noeos finds out what you know.')}</h2><ul>{([['It remembers your mistakes', 'By their cause, not by the page. A mistake closes when you get two fresh problems right on different days.'], ['It counts forward to your day', 'You see what you will still know on the date, and which half hour today would change it most.'], ['It knows what stands on what', 'You miss a discriminant because the squares under it are shaky. So you start one step earlier.'], ['It asks when you are about to forget', 'Not before, when it is a waste, and not after, when it is a pity.']] as const).map(([a, b]) => <li key={a}><strong>{t(a)}</strong><span>{t(b)}</span></li>)}</ul><p>{t('All of it is worked out from your own answers. No AI needed.')}</p></section>
+    <Fill />
+    <Subjects />
+    <section className="live-shelf"><h2>{t('Everything within reach')}</h2><div className="live-grid"><Live tool="plot" data={{ text: 'ax² + bx + c', a: 1, b: -2, c: -1 }} /><Live tool="order" data={{ items: [t('An egg hatches'), t('It builds a first new wall'), t('It draws the water out'), t('Gas fills the old room')] }} /><Live tool="steps" data={{ title: t('x² + 6x + k = 0 has exactly one root'), steps: [t('One root means D = 0'), 'D = 36 − 4k', '36 − 4k = 0', 'k = 9'], hide: 2 }} /></div><p className="more"><A className="btn pale" href={to('/tools')}>{t('See every tool')}<Icon name="arrow" /></A><A className="btn pale" href={to('/ways')}>{t('See every way of learning')}<Icon name="arrow" /></A></p></section>
+    <section className="end"><h2>{t('Pull up a chair')}</h2><Begin label={t('What will you start with?')} /><p>{t('Free. No account needed to begin.')}</p></section>
+  </>;
 }

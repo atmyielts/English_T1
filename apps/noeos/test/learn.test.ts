@@ -1,5 +1,5 @@
 /// <reference lib="deno.ns" />
-import { DAY, known, same, today, type Attempt, type Question } from '../src/learn.ts';
+import { DAY, known, today, type Attempt } from '../src/learn.ts';
 import { came, find, gap, parts, worth } from '../src/find.ts';
 import { notice } from '../src/notice.ts';
 import { formula } from '../src/sums.ts';
@@ -26,10 +26,6 @@ Deno.test('sure and wrong comes first today, and every line says why', () => {
 Deno.test('nothing is due right after a right answer, and today stays short', () => {
   ok(today([idea], [], [a(0, 'recall', true, { sure: 3 })], now).length === 0, 'due too early');
   ok(today(Array.from({ length: 90 }, (_, i) => ({ ...idea, id: `n${i}` })), [], [], now, 20).length === 8, 'too many');
-});
-Deno.test('typed answers: signs, spaces and powers do not matter, the answer does', () => {
-  const q: Question = { id: 'q', idea: 'i', kind: 'recall', ask: '', answer: 'b² − 4ac', accept: ['D = b^2-4ac'] };
-  ok(same('b^2 - 4ac', q) && same('B²−4 a c', q) && same('d=b²-4ac', q), 'right ones'); ok(!same('b²+4ac', q) && !same('', q), 'wrong ones');
 });
 const shell = { id: 's', title: 'Shell', text: 'The animal lives only in the last room. Behind it, a wall closes each old room.\nA thin tube takes water out of the closed rooms. Gas takes its place, so the shell floats.' };
 Deno.test('finds the line that answers, and nothing when nothing does', () => {
