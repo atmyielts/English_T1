@@ -9,7 +9,7 @@
 /* A name never runs across the edge of a bright fill at night: there the fill is a line under it. */
 .night .node i { inset: auto 0 0; height: .4rem; }
 /* What is dark by day stays dark: code, and the piano, which is black and white at any hour. */
-.night :is(.w-pre, .w-code, .code textarea) { background: var(--ground); color: var(--ink); }
+.night :is(.w-pre, .w-code, .code textarea) { background: var(--ground); color: var(--ink); } .night .ask-code .w-pre { background: var(--sheet); }
 .night .ear-keys { --ink: var(--on); --sheet: var(--day-sheet); --line: var(--day-line); color: var(--on); }
 /* A tool from somebody else draws its own page; without this the browser puts white behind it. */
 .night .m-frame { color-scheme: light; }

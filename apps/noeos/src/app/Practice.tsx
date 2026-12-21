@@ -15,6 +15,8 @@ import { From, Options } from './Habits';
 import { among, asProblem, byHand, chosen, habits, ready, short, tasks, type Task, type Want } from './plan';
 
 /** The frame every question sits in: how far along, and a way out. */
+/** The question. Code in it stands under the words, set as code. */
+const Asked = ({ text }: { text: string }) => { const i = text.indexOf('```'); return <><h2><Said text={i < 0 ? text : text.slice(0, i)} /></h2>{i >= 0 && <div className="ask-code"><Said text={text.slice(i)} /></div>}</>; };
 function Frame({ label, n, of, left, onShape, open, onClose, children }: { label: string; n: number; of: number; left?: string; /** Opens the options. */ onShape?: () => void; /** Goes on until the time is over, so nobody knows how many there will be. */ open?: boolean; onClose: () => void; children: React.ReactNode }) {
   return <Over className="session" label={label} onClose={onClose}><header><div className="dots" aria-label={open ? t('Question {n}', { n: n + 1 }) : t('{n} of {of}', { n: Math.min(n + 1, of), of })}>{Array.from({ length: Math.min(open ? n + 1 : of, 40) }, (_, i) => <i key={i} className={i < n ? 'on' : i === n ? 'at' : ''} />)}</div>{left && <span className="session-left" role="timer">{left}</span>}{!left && <Corner />}{onShape && <button className="corner words" aria-label={t('Your way of practising')} onClick={onShape}><Icon name="tune" /><span>{t('Options')}</span></button>}<button className="round" data-close aria-label={t('Close')}><Icon name="close" /></button></header>{children}</Over>;
 }
@@ -74,7 +76,7 @@ export function Practice({ sid, want, onClose, onSource }: { sid: string; want: 
         extra={(d) => <>{!d.right && !d.slip && !!d.said && <Thought ask={p.ask} answer={p.answer} said={d.said} />}{needs[0] ? <p className="soft">{t('This stands on {idea}: {text}', { idea: needs[0].name, text: needs[0].text })}</p> : null}</>} />}
       {h.hints === false && !done && <div className="ask-side"><button className="btn clear small" onClick={() => { const d: Done = { right: false, said: '', helped: true }; setDone(d); setGave(true); keep(d, p.ask, p.answer); }}>{t('I don’t know')}</button></div>}
       {done && want.mode === 'mixed' && <p className="soft ask-was">{t('This was {idea}.', { idea: it.idea.name })}</p>}</div>
-      : <div className="ask" key={n}><p className="soft">{it.why}</p><h2>{now.q!.ask}</h2><Written x={now} helps={h.hints !== false} asks={h.sure !== false} before={mistakes(s.attempts, s.ideas).filter((m) => !m.id.startsWith('idea:')).slice(0, 12).map((m) => ({ id: m.id, says: m.says }))} needs={needs.map((i) => i.text)} onSave={(a) => { keep(a, now.q!.ask, now.q!.answer); on(); }} onSource={onSource && (() => onSource(it.idea))} /></div>}
+      : <div className="ask" key={n}><p className="soft">{it.why}</p><Asked text={now.q!.ask} /><Written x={now} helps={h.hints !== false} asks={h.sure !== false} before={mistakes(s.attempts, s.ideas).filter((m) => !m.id.startsWith('idea:')).slice(0, 12).map((m) => ({ id: m.id, says: m.says }))} needs={needs.map((i) => i.text)} onSave={(a) => { keep(a, now.q!.ask, now.q!.answer); on(); }} onSource={onSource && (() => onSource(it.idea))} /></div>}
   </Frame>{shape && <Options s={s} own={own} onClose={shaped} />}</>;
 }
 
