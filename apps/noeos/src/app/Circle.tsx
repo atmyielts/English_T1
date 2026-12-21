@@ -5,6 +5,8 @@ import { SITE } from '../address';
 import { Icon } from '../parts';
 import { PEOPLE } from '../plans';
 import { t } from '../say';
+import './room.css';
+import './night.css';
 
 type Said = { ok: boolean; reason?: 'plan' | 'closed' | 'own' | 'taken' | 'slow' };
 const call = async (name: string, args: Record<string, unknown> = {}): Promise<Said | undefined> => { const c = cloud(); if (!c) return; const { data, error } = await c.rpc(name, args); return error ? undefined : data as Said; };
