@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { addSpace, id, type Source, type Space } from '../store';
+import { addSpace, id, useStore, type Source, type Space } from '../store';
 import { go, A } from '../go';
 import { Brand, Icon } from '../parts';
 import { many, t } from '../say';
@@ -15,7 +15,7 @@ import './night.css';
 
 /** Setting a desk: what, by when, from what, and how. Only the first one is needed. */
 export default function Start() {
-  const ask = new URLSearchParams(location.search), [title, setTitle] = useState(() => ask.get('q') ?? ''), [due, setDue] = useState(''), [minutes, setMinutes] = useState(20), [sources, setSources] = useState<Source[]>([]), [picked, setPicked] = useState<string | undefined>(() => ways.find((w) => w.id === ask.get('way'))?.id), [file, setFile] = useState<string | undefined>(() => packList.find((p) => p.file === ask.get('pack'))?.file), [pack, setPack] = useState<Pack>(), [bad, setBad] = useState(false);
+  const { ready } = useStore(), ask = new URLSearchParams(location.search), [title, setTitle] = useState(() => ask.get('q') ?? ''), [due, setDue] = useState(''), [minutes, setMinutes] = useState(20), [sources, setSources] = useState<Source[]>([]), [picked, setPicked] = useState<string | undefined>(() => ways.find((w) => w.id === ask.get('way'))?.id), [file, setFile] = useState<string | undefined>(() => packList.find((p) => p.file === ask.get('pack'))?.file), [pack, setPack] = useState<Pack>(), [bad, setBad] = useState(false);
   useEffect(() => { setPack(undefined); setBad(false); if (!file) return; let off = false; void loadPack(file).then((p) => { if (!off) { setPack(p); setTitle((x) => x || t(p.name)); } }, () => { if (!off) setBad(true); }); return () => { off = true; }; }, [file]);
   const way = ways.find((w) => w.id === (picked ?? fits(title, !!due)))!, [group, setGroup] = useState<Group>(), shown = group ?? way.group, made = useMemo(() => (pack ? undefined : pagesOf(way, sources, makeOf)), [way, sources, pack]);
   // A ready subject whose name or description speaks of what was typed.
@@ -36,6 +36,6 @@ export default function Start() {
       <h2>{t('Or open a ready subject')}</h2><ul className="open-list">{packList.map((p) => <li key={p.id}><button onClick={() => { setFile(p.file); scrollTo({ top: 0 }); }}><strong>{t(p.name)}</strong><span>{t(p.what)}</span></button></li>)}</ul></>}
     </section>
     <aside className="start-side"><div>{!pack && <section className="how"><h2>{t(way.name)}</h2><p className="soft">{t(way.when)}</p><ol>{way.stages.map((g) => <li key={g.name}><strong>{t(g.name)}</strong><span>{t(g.do)}</span></li>)}</ol></section>}
-      {pack && <><h2>{t('Your course')}</h2><p className="soft">{t('Every page is yours. Change any of it.')}</p><ol key={file} className="list">{list.slice(0, 12).map((p, i) => <li key={i} style={{ animationDelay: `${i * 40}ms` }}>{p}</li>)}{list.length > 12 && <li>{t('and {n} more', { n: list.length - 12 })}</li>}</ol></>}<button className="btn aqua" disabled={file ? !pack : !title.trim() && !sources.length} onClick={start}>{t('Sit down')}<Icon name="arrow" /></button></div></aside></main>
+      {pack && <><h2>{t('Your course')}</h2><p className="soft">{t('Every page is yours. Change any of it.')}</p><ol key={file} className="list">{list.slice(0, 12).map((p, i) => <li key={i} style={{ animationDelay: `${i * 40}ms` }}>{p}</li>)}{list.length > 12 && <li>{t('and {n} more', { n: list.length - 12 })}</li>}</ol></>}<button className="btn aqua" disabled={!ready || (file ? !pack : !title.trim() && !sources.length)} onClick={start}>{t('Sit down')}<Icon name="arrow" /></button></div></aside></main>
   </div>;
 }

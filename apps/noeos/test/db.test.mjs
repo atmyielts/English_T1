@@ -3,74 +3,12 @@
 // Run: node apps/noeos/test/db.test.mjs
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
-import { PGlite } from '@electric-sql/pglite';
+import { noeos, plans, db, ann, ben, cy, dee, eve, home, FUNCTIONS, PRIVATE, as, rpc, refused, space, save, book, weight, plus, later } from './db.mjs';
 import { checkoutUrl, EACH, FREE, NOEOS_PLANS, NOEOS_PRODUCT_ID, PLUS } from '../src/plans.ts';
 
-const migration = (name) => readFileSync(new URL(`../../../supabase/migrations/${name}`, import.meta.url), 'utf8');
-const noeos = migration('20261222090000_noeos.sql'), plans = migration('20261222090100_noeos_plans.sql');
-// The counter is Schood's own, taken from its migration so this test notices if it changes.
-const counter = migration('20261030160000_schood_ai_system_and_public_routes.sql').match(/create table if not exists public\.ai_rate_limits[\s\S]*?grant execute on function public\.ai_rate_take[^;]*;/)[0];
-
-const db = new PGlite();
-const [ann, ben, cy, dee, eve] = ['1', '2', '3', '4', '5'].map((n) => `${n.repeat(8)}-${n.repeat(4)}-4${n.repeat(3)}-8${n.repeat(3)}-${n.repeat(12)}`);
-const home = (user) => user.replace(/^./, 'a');
-const FUNCTIONS = ['noeos_me', 'noeos_save', 'noeos_put_source', 'noeos_drop_source', 'noeos_drop_space', 'noeos_list', 'noeos_get', 'noeos_share', 'noeos_unshare', 'noeos_open', 'noeos_forget'];
-const PRIVATE = ['noeos_plan', 'noeos_limits', 'noeos_full', 'noeos_turn'];
-
-/** Runs a query as somebody: a person's id, or null for a visitor without an account. */
-const as = (who, sql, params = []) => db.transaction(async (tx) => {
-  await tx.query("select set_config('request.jwt.claim.sub', $1, true)", [who ?? '']);
-  await tx.exec(`set local role ${who ? 'authenticated' : 'anon'}`);
-  return (await tx.query(sql, params)).rows;
-});
-/** Calls a function by its argument names, as supabase-js does. */
-const rpc = async (who, name, args = {}) => {
-  const keys = Object.keys(args), cast = { p_body: 'jsonb', p_ids: 'text[]', p_since: 'timestamptz' };
-  const rows = await as(who, `select public.${name}(${keys.map((k, i) => `${k} => $${i + 1}${cast[k] ? `::${cast[k]}` : ''}`).join(', ')}) as value`,
-    keys.map((k) => (cast[k] === 'jsonb' && args[k] !== null ? JSON.stringify(args[k]) : args[k])));
-  return rows[0].value;
-};
-const refused = (promise, what) => assert.rejects(promise, (error) => { assert.match(error.message, what); return true; });
-const space = (title, more = {}) => ({ title, pages: [], ideas: [], questions: [], attempts: [], ...more });
-const save = (who, p_id, p_rev, p_body) => rpc(who, 'noeos_save', { p_id, p_rev, p_body });
-const book = (who, p_id, p_space, p_body, p_kind = 'text') => rpc(who, 'noeos_put_source', { p_id, p_space, p_title: 'A book', p_kind, p_body: { id: p_id, text: p_body } });
-/** How many bytes the account counts for a book with this text. */
-const weight = (p_id, text) => Buffer.byteLength(`{"id": "${p_id}", "text": "${text}"}`);
-/** Gives or changes Plus the way the checkout does: one entitlement for the buyer's own workspace. */
-const plus = (who, ends, { source = 'click', active = true } = {}) => db.query(`insert into public.entitlements (user_id, tenant_id, resource_type, resource_id, is_active, starts_at, ends_at, source)
-  values ($1, $2, 'product', $3, $4, now() - interval '40 days', now() + $5::interval, $6)
-  on conflict (tenant_id, resource_type, resource_id) do update set is_active = excluded.is_active, ends_at = excluded.ends_at, source = excluded.source`, [who, home(who), NOEOS_PRODUCT_ID, active, ends, source]);
-/** Lets the minute pass. */
-const later = () => db.exec('delete from public.ai_rate_limits');
 let passed = 0;
 const check = async (name, run) => { await later(); await run(); passed += 1; console.log(`PASS: ${name}`); };
 
-await db.exec(`
-  create role anon; create role authenticated; create role service_role bypassrls;
-  grant usage on schema public to anon, authenticated, service_role;
-  -- Supabase opens everything new in public by default, so the migration has to close it.
-  alter default privileges in schema public grant all on functions to anon, authenticated, service_role;
-  alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
-  create schema auth; grant usage on schema auth to anon, authenticated, service_role;
-  create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
-  create table public.users(id uuid primary key);
-  create table public.tenants(id uuid primary key);
-  create table public.tenant_memberships(tenant_id uuid not null references public.tenants(id), user_id uuid not null references public.users(id) on delete cascade, status text not null default 'active', created_at timestamptz not null default now());
-  create table public.products(id uuid primary key, name text not null, type text not null check (type in ('exam', 'practice', 'tool', 'course')), status text not null default 'active', description text, metadata jsonb default '{}'::jsonb);
-  create table public.plans(id uuid primary key, product_id uuid not null references public.products(id), name text not null, amount integer not null, currency text not null default 'UZS', duration_days integer, is_active boolean not null default true, metadata jsonb default '{}'::jsonb);
-  create table public.entitlements(id uuid primary key default gen_random_uuid(), user_id uuid not null references public.users(id) on delete cascade, tenant_id uuid not null references public.tenants(id), resource_type text not null, resource_id uuid, is_active boolean not null default true, starts_at timestamptz default now(), ends_at timestamptz, source text not null default 'system', value jsonb default '{}'::jsonb, unique (tenant_id, resource_type, resource_id));
-  create table public.academy_entitlements(user_id uuid references public.users(id) on delete set null, grant_type text not null, resource_type text, resource_id uuid, starts_at timestamptz not null default now(), expires_at timestamptz, status text not null default 'active');
-  -- Stand-ins for the account-closure helpers the migration registers with.
-  create function public.account_personal_erasure_tables() returns text[] language sql immutable as $$ select array['user_profiles']::text[] $$;
-  create function public.guard_closed_personal_record() returns trigger language plpgsql as $$ begin return new; end $$;
-`);
-for (const who of [ann, ben, cy, dee, eve]) {
-  await db.query('insert into public.users values ($1)', [who]);
-  await db.query('insert into public.tenants values ($1)', [home(who)]);
-  await db.query('insert into public.tenant_memberships (tenant_id, user_id) values ($1, $2)', [home(who), who]);
-}
-await db.exec(counter);
 
 try {
   await check('both migrations run, and a second run changes nothing', async () => {
