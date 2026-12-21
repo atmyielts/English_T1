@@ -1,0 +1,33 @@
+# Saying Noeos in Russian and Uzbek
+
+English sentences are the keys. `deno run -A --no-lock --unstable-sloppy-imports words.ts` counts what is missing in each part;
+add a language and a part (`words.ts ru maths`) to get the missing sentences as JSON.
+
+- Part `app` goes to `src/words/ru.ts` and `src/words/uz.ts`. Any other part goes to `src/words/ru-<part>.ts`. Each file is `export default { 'English': 'Перевод', … } as Record<string, string>;`
+- Keys are copied exactly, with the same curly quotes, dashes and `{slots}`. Every slot in the key must be in the translation, spelled the same. Slots can move.
+- `"idea|ideas"` is a counted word. Russian gives three forms: `'идея|идеи|идей'`. Uzbek gives one form twice: `'fikr|fikr'`. The number is put before it.
+- Never change formulas, numbers, code, or words of the language being taught (Turkish in `tr`, Korean in `ko`, German in `de`, English examples in `en`). Translate the explanation around them. In Russian maths a decimal comma is used in prose; leave numbers in slots alone.
+
+## Voice
+Warm, plain, short: a calm friend who knows the subject. Say what an equal would say, not what a manual says. No exclamation marks, no bureaucratic nouns, no word-for-word English. Buttons are short: they must fit where the English fits.
+- Russian: **вы** (lower case). Avoid forms that give the reader a gender: «Получилось» and not «Вы сделал». ё where it changes the reading.
+- Uzbek: Latin script, **siz**, with `o‘ g‘` (U+2018) and `’` (U+2019) for tutuq belgisi. Everyday modern Uzbek, not officialese, no Russian loan where a normal Uzbek word is used.
+
+## The same word every time
+| English | Russian | Uzbek |
+|---|---|---|
+| idea | идея | fikr |
+| page | страница | sahifa |
+| space | пространство | xona |
+| desk | стол | stol |
+| way (of learning) | способ | yo‘l |
+| tool | инструмент | asbob |
+| problem (to solve) | задача | masala |
+| to practise | повторить, потренироваться | mashq qilish |
+| mistake | ошибка | xato |
+| rehearsal | репетиция | repetitsiya |
+| subject (ready) | предмет | fan |
+| first check | первая проверка | birinchi tekshiruv |
+| Close the book | Закрыть книгу | Kitobni yopish |
+| Met / Recalled / Used / Explained | Знакомо / Вспомнилось / Применено / Объяснено | Tanish / Esda / Qo‘llangan / Tushuntirilgan |
+| Sit down (button) | Сесть за стол | O‘tirish |
