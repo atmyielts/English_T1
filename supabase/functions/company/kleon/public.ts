@@ -14,7 +14,7 @@ import { cancelForCandidate, roomMessages, tell } from './messages.ts';
 import { type ApplicationForm, bad, type Block, cleanProfile, FORM_PHASES, type FormPhase, type HiringStep, LOCALES, OPEN_STAGES, phone, type TestSkill, unfilled, type Words } from './model.ts';
 import { answerOffer, dropOffers, expireOffers, type Offer, OFFER_COLUMNS } from './offers.ts';
 import { doItem, ITEM_COLUMNS, itemsOf, itemView, observationsOf, type Plan, PLAN_COLUMNS, type PlanItem } from './onboarding.ts';
-import { coverOf } from './plan.ts';
+import { takersOf } from './plan.ts';
 import { calendar } from './schedule.ts';
 import { sourceName } from './vacancies.ts';
 
@@ -34,7 +34,7 @@ async function companyOf(ctx: Ctx, id: string): Promise<OrgRow> {
 }
 const working = (org: OrgRow, now: Date) => (org.status === 'pilot' || org.status === 'active') && !contractEnded(org, now);
 /** New people may come in: the workspace runs and is paid for. Those already in go on either way. */
-const taking = async (ctx: Ctx, org: OrgRow) => working(org, ctx.now()) && (await coverOf(ctx, org)).covered;
+const taking = async (ctx: Ctx, org: OrgRow): Promise<(vacancy: string) => boolean> => working(org, ctx.now()) ? await takersOf(ctx, org) : () => false;
 
 /** The application behind a personal link. The caller is treated as the applicant, never as staff. */
 async function mine(ctx: Ctx, key: string, write = true): Promise<{ candidate: Candidate; vacancy: Vacancy; org: OrgRow }> {
@@ -100,7 +100,7 @@ export const routes: Route[] = [
       await rateLimit(ctx.db, `kleon-jobs:${ctx.ipHash}`, 1200, 3600);
       if (!/^[0-9a-f-]{36}$/i.test(params.company)) throw notFound('This page');
       const org = await companyOf(ctx, params.company);
-      const rows = await taking(ctx, org) ? await fetchAll<Vacancy>(() => ctx.db.from('kleon_vacancies').select(VACANCY_COLUMNS).eq('org_id', org.id).eq('status', 'open').order('opened_at', { ascending: false }).order('id'), 500) : [];
+      const takes = await taking(ctx, org), rows = (await fetchAll<Vacancy>(() => ctx.db.from('kleon_vacancies').select(VACANCY_COLUMNS).eq('org_id', org.id).eq('status', 'open').order('opened_at', { ascending: false }).order('id'), 500)).filter((row) => takes(row.id));
       return { company: await faceOf(ctx, org), vacancies: rows.map(front) };
     },
   },
@@ -113,7 +113,7 @@ export const routes: Route[] = [
       if (!vacancy || vacancy.status === 'draft' || vacancy.status === 'approval') throw notFound('This vacancy');
       const org = await companyOf(ctx, vacancy.org_id), times = await stepTimes(ctx, vacancy), settings = await settingsOf(ctx.db, org.id), { retention_months, defaults } = settings;
       return {
-        company: await faceOf(ctx, org), company_id: org.id, vacancy: front(vacancy), open: vacancy.status === 'open' && await taking(ctx, org), form: formFor(formOf(vacancy, settings), ['apply']),
+        company: await faceOf(ctx, org), company_id: org.id, vacancy: front(vacancy), open: vacancy.status === 'open' && (await taking(ctx, org))(vacancy.id), form: formFor(formOf(vacancy, settings), ['apply']),
         steps: vacancy.steps.map((step) => ({ kind: step.kind, title: step.title, minutes: times.get(step.id) ?? null })), notice: { version: CONSENT_VERSION, retention_months, contact: defaults.privacy_contact ?? null },
       };
     },
@@ -126,7 +126,7 @@ export const routes: Route[] = [
       const input = obj(body), vacancy = check<Vacancy | null>(await ctx.db.from('kleon_vacancies').select(VACANCY_COLUMNS).eq('slug', params.slug).maybeSingle());
       if (!vacancy) throw notFound('This vacancy');
       const org = await companyOf(ctx, vacancy.org_id), agreed = consent(ctx, input);
-      if (vacancy.status !== 'open' || !await taking(ctx, org)) throw new CompanyError('closed', 'This vacancy is closed.', 409);
+      if (vacancy.status !== 'open' || !(await taking(ctx, org))(vacancy.id)) throw new CompanyError('closed', 'This vacancy is closed.', 409);
       const person = { name: text(input.name, 'name', { min: 2, max: 120 }), phone: phone(input.phone), email: email(input.email, 'email', true), locale: agreed.locale, channel: oneOf(input.channel, CHANNELS, 'channel', 'telegram'), source: sourceName(input.source) };
       if (person.channel === 'email' && !person.email) throw bad('email', 'Write your email address.');
       const settings = await settingsOf(ctx.db, org.id), profile = cleanProfile(formOf(vacancy, settings), input.profile, null, ['apply'], true);

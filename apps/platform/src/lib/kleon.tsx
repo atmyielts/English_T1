@@ -2,12 +2,7 @@
 // small touch of its own colour, exactly #cf9fff with dark text on it, so people recognise it.
 import React from 'react';
 
-type WithMetadata = { metadata?: unknown } | null | undefined;
-
-export const KLEON_URL = 'https://kleon.schood.online/w';
-
-export const isKleon = (item: WithMetadata): boolean =>
-  !!item?.metadata && typeof item.metadata === 'object' && (item.metadata as Record<string, unknown>).service === 'kleon';
+export { isKleon, KLEON_URL } from './kleonPlans';
 
 /** A violet edge along the top of a card. The card needs `relative overflow-hidden`. */
 export const KleonEdge: React.FC = () => <span aria-hidden="true" data-testid="kleon-edge" className="absolute inset-x-0 top-0 h-1.5 bg-[#cf9fff]" />;

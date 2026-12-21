@@ -494,7 +494,12 @@ The amounts repeat the steps Schood already charges education centres. A year co
 - A plan belongs to the owner or HR admin who bought it and counts across every workspace they run.
 - The checkout only moves one end date, so Kleon reads the payments: each plan counts for the days it was bought for, the largest first. A month of Network on top of a year of Start gives one month of Network.
 - A workspace Schood activates by contract needs no plan.
-- A free trial or a voucher does not open vacancies.
+- After moving to a smaller plan, only the vacancies opened first take new people, up to the plan's number.
+- Adding a person by hand follows the same rule as applying.
+- A refund ends the plan. Mark the payment as refunded, or remove access in the admin panel.
+- A free trial, a seat or a voucher does not open vacancies, so Kleon is left out of the seat and voucher lists.
+- Access given by hand in the admin panel has no limit on vacancies.
+- A paused workspace, or one whose contract has ended, is told to write to Schood. It is not offered a plan.
 - Making all six plans inactive in the admin panel takes Kleon off sale and lifts the rule. Prices can be changed there too; the site and the workspace follow. The search texts and the pages' first paint come from `packages/company-core/src/kleon-plans.ts`, so change that file as well.
 
 Code: `supabase/functions/company/kleon/plan.ts`, migration `20261221110000_company_kleon_plans.sql`.

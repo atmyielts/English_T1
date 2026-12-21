@@ -8,6 +8,7 @@ import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, changed,
 import { type Interview, interviewsOf } from './interviews.ts';
 import { cancelForCandidate, cancelScheduled, MESSAGE_COLUMNS, tell } from './messages.ts';
 import { cleanProfile, FORM_PHASES, LOCALES, MOVABLE, OPEN_STAGES, phone, type Profile, type Stage } from './model.ts';
+import { requireTaking } from './plan.ts';
 import { approvalsOf, sourceName } from './vacancies.ts';
 
 export const CHANNELS = ['telegram', 'sms', 'email'] as const;
@@ -62,6 +63,7 @@ export const routes: Route[] = [
     async handle(ctx, _params, body) {
       const input = obj(body), vacancy = await vacancyOf(ctx, String(input.vacancy_id ?? ''));
       if (vacancy.status !== 'open') throw new CompanyError('wrong_state', 'Open the vacancy first.', 409);
+      await requireTaking(ctx, vacancy.id);
       await checkRoom(ctx, ctx.org!.id, (await settingsOf(ctx.db, ctx.org!.id)).candidates_limit);
       const made = await ctx.db.from('kleon_candidates').insert(newCandidate(ctx, vacancy, {
         name: text(input.name, 'name', { min: 2, max: 120 }), phone: phone(input.phone), email: email(input.email, 'email', true), locale: oneOf(input.locale, LOCALES, 'locale', vacancy.languages[0]),

@@ -240,6 +240,8 @@ export async function kleonScenario(h: V2Harness) {
     await org('POST', `vacancies/${K.vacancy}/status`, { action: 'pause' });
     eq('opening asks for a plan', (await org('POST', `vacancies/${K.vacancy}/status`, { action: 'open' }, { expect: 402 })).body.code, 'plan_needed');
     await sql(`insert into entitlements(user_id,tenant_id,resource_type,resource_id,source,ends_at,value) select '${U.owner}', tenant_id, 'product', md5('schood-product:kleon')::uuid, 'click', now()+interval '30 days', jsonb_build_object('plan_id', md5('schood-plan:kleon-start-30')::uuid) from tenant_memberships where user_id='${U.owner}' limit 1`);
+    eq('access without a payment does not count', (await org('GET', 'plan')).body.cover?.covered, false);
+    await sql(`insert into payments(user_id,product_id,plan_id,status,granted_at,grant_completed_at,entitlement_terms) values ('${U.owner}', md5('schood-product:kleon')::uuid, md5('schood-plan:kleon-start-30')::uuid, 'paid', now(), now(), '{"duration_days":30}')`);
     await org('POST', `vacancies/${K.vacancy}/status`, { action: 'open' });
     const { cover } = (await org('GET', 'plan')).body;
     eq('the owner’s purchase covers it', [cover.by, cover.name, cover.limit, cover.used], ['plan', 'Kleon Start', 2, 1]);

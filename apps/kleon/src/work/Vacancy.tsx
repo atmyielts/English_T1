@@ -34,7 +34,7 @@ export default function Vacancy({ id }: { id: string }) {
       {['draft', 'paused', 'filled', 'closed'].includes(row.status) && <Button tone="main" disabled={act.busy || problems.length > 0} onClick={() => void status('open')}>{t(row.opened_at ? 'w.vac.reopen' : may.approve_first ? 'w.vac.ask' : 'w.vac.open')}</Button>}
     </>}>
     <Trouble act={act}/>
-    {hr && act.error && [t('error.plan_needed'), t('error.plan_full')].includes(act.error) && <p><Go to={to('settings?tab=plan')} tone="main" arrow>{t('w.plan.choose')}</Go></p>}
+    {hr && act.error && [t('error.plan_needed'), t('error.plan_full')].includes(act.error) && <p><Go to={to('settings?tab=plan')} tone="main" arrow>{t('w.paid.choose')}</Go></p>}
     {problems.length > 0 && <Panel title={t('w.vac.missing')} flush><ul className="w-list">{problems.map((item, index) => <li key={index}>{FIX[item.code]
       ? <button type="button" disabled={!may.edit} onClick={() => setOpen(FIX[item.code])}><span>{missing(item)}</span><i aria-hidden="true">→</i></button>
       : <Link to={to(`library?tab=${item.code === 'lesson' ? 'lessons' : 'questions'}&status=draft`)}><span>{missing(item)}</span><i aria-hidden="true">→</i></Link>}</li>)}</ul></Panel>}

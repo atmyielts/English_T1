@@ -15,7 +15,7 @@ type Tab = 'team' | 'plan' | 'rules' | 'brand';
 export default function Settings() {
   const { t } = useSpeak(), { hr } = useWork(), { query } = useLocation(), [tab, setTab] = useState<Tab>(query.get('tab') === 'plan' ? 'plan' : 'team'), read = useRead<{ settings: Rules; used: number; email_sending: boolean }>(hr ? 'settings' : null);
   if (!hr) return <p className="note">{t('error.forbidden')}</p>;
-  return <Page title={t('w.nav.settings')}><Tabs label={t('w.nav.settings')} value={tab} set={setTab} items={[['team', t('w.set.team')], ['plan', t('w.plan')], ['rules', t('w.set.rules')], ['brand', t('w.set.brand')]]}/>
+  return <Page title={t('w.nav.settings')}><Tabs label={t('w.nav.settings')} value={tab} set={setTab} items={[['team', t('w.set.team')], ['plan', t('w.paid')], ['rules', t('w.set.rules')], ['brand', t('w.set.brand')]]}/>
     {tab === 'team' ? <TeamList/> : tab === 'plan' ? <Plan/> : tab === 'brand' ? <Look/> : <Wait of={read}>{read.data && <RulesForm rules={read.data.settings} done={read.reload}/>}</Wait>}</Page>;
 }
 
