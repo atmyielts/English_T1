@@ -11,8 +11,32 @@ import {
   toNullableText,
   toNumber,
 } from "../_shared/english-learning.ts";
+import { createNoeosAi } from "../_shared/noeos-ai.ts";
+
+// Noeos's AI lives here until production has room for a function of its own (docs/architecture/backend-order.md).
+let noeos: ReturnType<typeof createNoeosAi> | undefined;
+const noeosAi = () => {
+  const sb = createClient(getEnv("SUPABASE_URL"), getEnv("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
+  return createNoeosAi({
+    user: async (req) => (await authUser(sb, req))?.userId ?? null,
+    share: async (user) => {
+      const { data, error } = await sb.rpc("noeos_ai_day", { p_user: user });
+      if (error || typeof data?.day !== "number") throw new Error(`noeos_ai_day: ${error?.message ?? "no answer"}`);
+      return data as { tier: string; day: number };
+    },
+    take: async (bucket, limit, seconds) => {
+      const { data, error } = await sb.rpc("ai_rate_take", { p_bucket: bucket, p_limit: limit, p_window_seconds: seconds });
+      if (error) throw new Error(`ai_rate_take: ${error.message}`);
+      return data as { ok: boolean; remaining?: number };
+    },
+    env: (name) => Deno.env.get(name),
+    fetch,
+    log: (line) => console.warn(JSON.stringify(line)),
+  });
+};
 
 serve(async (req) => {
+  if (/\/noeos\/?$/.test(new URL(req.url).pathname)) return (noeos ??= noeosAi())(req);
   if (req.method === "OPTIONS") return new Response("ok", { headers: corsHeaders });
 
   try {

@@ -1,0 +1,16 @@
+/* Hallmark · part of the system stamped in src/style.css, where the tokens, focus rings and reduced motion live */
+/* Evening light: warm and dark. The two bright colours stay exactly what they are, so on them the words stay dark. */
+.night :is(.btn.aqua, .build-piece.ok, .cards-end, .compare .back b, .cover, .dots .on, .ear-bar .off, .ear-bar .ok, .ear-keys .on, .flip span + span, .gaps-ok, .had button:first-child, .looks em, .near, .kit .ear-choices .btn.is, .kit-hole.told, .kit-line .ok, .kit-seg [aria-pressed=true], .plans .plus, .plans .together, .join > div, .points input:checked, .reader mark, .space-card .depth, .start-when input:checked + span, .told-answer.good, .toolbox .first button, .tray button[aria-pressed=true], .w-in.good, .w-atoms tbody td, .twins-pick .is, .line-name.on, .label-spot.now, .heart-mark > span, .w-key .mean, .w-key .mid, .w-line button, .w-lines .off, .w-verdict.good, .ways [aria-checked=true], .tickbox.done, .then .now) { --ink: var(--on); --soft: var(--day-soft); --sheet: var(--day-sheet); --line: var(--day-line); --hush: var(--day-hush); --deep: var(--day-deep); color: var(--on); }
+.night ::selection { color: var(--on); }
+/* The large bright panels rest, so that the page is the lightest thing in the room. */
+.night :is(.desk-ask, .shell-side, .start-side, .desk-today aside, li:nth-child(3n) > .space-card .depth) { background: var(--hush); } .night .desk-ask .btn.aqua { background: var(--aqua); color: var(--on); }
+.night .tray { background: var(--hush); color: var(--ink); } .night .tray button[disabled] { color: var(--soft); }
+@media (hover: hover) and (pointer: fine) { .night .tray button:hover:not([aria-pressed=true]) { background: var(--line); } }
+/* A name never runs across the edge of a bright fill at night: there the fill is a line under it. */
+.night .node i { inset: auto 0 0; height: .4rem; }
+/* What is dark by day stays dark: code, and the piano, which is black and white at any hour. */
+.night :is(.w-pre, .w-code, .code textarea) { background: var(--ground); color: var(--ink); } .night .ask-code .w-pre { background: var(--sheet); }
+.night .ear-keys { --ink: var(--on); --sheet: var(--day-sheet); --line: var(--day-line); color: var(--on); }
+/* A tool from somebody else draws its own page; without this the browser puts white behind it. */
+.night .m-frame { color-scheme: light; }
+.night :is(.kit-pick, .w-pick) select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23f6efeb' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 5 4.5-5'/%3E%3C/svg%3E"); }

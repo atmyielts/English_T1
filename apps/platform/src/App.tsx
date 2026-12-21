@@ -159,6 +159,7 @@ function App() {
           <Route path="/sat" element={<DiscoveryPage pageKey="sat" />} />
           <Route path="/digital-sat-practice-test" element={<DiscoveryPage pageKey="digitalSatPracticeTest" />} />
           <Route path="/english" element={<DiscoveryPage pageKey="english" />} />
+          <Route path="/noeos" element={<DiscoveryPage pageKey="noeos" />} />
           <Route path="/kleon" element={<DiscoveryPage pageKey="kleon" />} />
           <Route path="/auth" element={<AuthPage />} />
           <Route path="/candidate" element={<CandidateEntryPage />} />

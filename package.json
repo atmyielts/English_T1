@@ -20,6 +20,7 @@
     "apps/admission",
     "apps/company",
     "apps/kleon",
+    "apps/noeos",
     "apps/schood-ai",
     "apps/english-hub",
     "workers/*",

@@ -471,6 +471,56 @@ test('Kleon is sold to companies, without a trial, and paying leads into its wor
   expect(trials).toEqual([]);
 });
 
+// --- Noeos: sold here to learners; free to use, three plans that are three products ---
+const NOEOS = '563ec036-9b76-3f8e-ae59-53a2cb46ab85';
+const NOEOS_PRO = 'af1c9781-d448-2bff-52d4-d9f5ea8f0141', NOEOS_TOGETHER = '2a89c795-fb17-ec68-408a-fc77f04cd91a';
+const noeosPlans = ([[NOEOS, 'Plus', 39000], [NOEOS_PRO, 'Pro', 79000], [NOEOS_TOGETHER, 'Together', 149000]] as const).flatMap(([id, name, amount]) => [plan(id, `Noeos ${name}`, amount, 30, { display_order: 1 }), plan(id, `Noeos ${name}, 1 year`, amount * 10, 365, { display_order: 2 })]);
+const mockNoeos = async (page: Page, opts: { signedIn?: boolean } = {}) => {
+  await mockCatalog(page, opts);
+  await page.route('**/rest/v1/products*', (route) => route.fulfill({ json: [...products, ...([[NOEOS, 'Plus', 'noeos'], [NOEOS_PRO, 'Pro', 'noeos-pro'], [NOEOS_TOGETHER, 'Together', 'noeos-together']] as const).map(([id, name, slug], i) => product(id, `Noeos ${name}`, slug, { service: 'noeos', home: i ? false : { name: 'Noeos' }, sort_order: 44 + i, app_url: 'https://noeos.schood.online/desk' }))] }));
+  await page.route('**/rest/v1/plans*', (route) => route.fulfill({ json: [...plans, ...noeosPlans] }));
+};
+
+test('Noeos is sold to learners, without a trial, and paying leads back to the desk', async ({ page }) => {
+  await mockNoeos(page, { signedIn: true });
+  const trials: string[] = [];
+  page.on('request', (request) => { if (request.url().includes('trial-claim')) trials.push(request.url()); });
+  await page.goto('/pricing');
+  await expect(page.getByRole('heading', { level: 2, name: 'Learn anything' })).toBeVisible();
+  await page.goto('/pricing?product=noeos');
+  await expect(page.getByTestId('plan-card')).toHaveCount(6);
+  await expect(page.getByTestId('plan-card').first()).toContainText('Noeos Plus');
+  await expect(page.getByTestId('plan-card').nth(2)).toContainText('Noeos Together');
+  await expect(page.getByTestId('trial-box')).toHaveCount(0);
+  await expect(page.getByText('Noeos needs no trial: start free, and choose a plan when you want more room, more AI or company.')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Start free' })).toBeVisible();
+  await expect(page.getByTestId('noeos-edge').first()).toHaveCSS('background-color', 'rgb(127, 255, 212)');
+  await page.getByRole('button', { name: 'Choose plan' }).nth(1).click();
+  await expect.poll(() => new URL(page.url()).searchParams.get('returnTo')).toBe('https://noeos.schood.online/desk');
+  expect(new URL(page.url()).searchParams.get('plan_id')).toBe(noeosPlans[2].id);
+  expect(new URL(page.url()).searchParams.get('product_id') ?? NOEOS_PRO).toBe(NOEOS_PRO);
+  expect(trials).toEqual([]);
+});
+
+test('Noeos has its own page, and its card on the front page opens it for free', async ({ page }) => {
+  await mockNoeos(page);
+  await page.setViewportSize({ width: 375, height: 900 });
+  await page.goto('/noeos');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('A quiet place to learn anything');
+  await expect(page).toHaveTitle(/Noeos by Schood/);
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://schood.online/noeos');
+  await expect(page.getByTestId('noeos-edge').first()).toHaveCSS('background-color', 'rgb(127, 255, 212)');
+  expect(await noHorizontalOverflow(page)).toBe(true);
+  await page.getByRole('button', { name: 'See prices' }).first().click();
+  await expect(page).toHaveURL(/\/pricing\?product=noeos/);
+  await page.goto('/');
+  await expect(page.locator('#services a[href="/noeos"]')).toHaveCount(1);
+  await expect(page.locator('#service-landings').getByText('Noeos: learn anything')).toBeVisible();
+  await page.route('https://noeos.schood.online/**', (route) => route.fulfill({ contentType: 'text/html', body: '<h1>Desk</h1>' }));
+  await page.locator('#services').getByRole('button', { name: 'Start free' }).click();
+  await expect(page).toHaveURL('https://noeos.schood.online/desk');
+});
+
 test('Kleon has its own page and a card on the front page', async ({ page }) => {
   await mockKleon(page);
   await page.setViewportSize({ width: 375, height: 900 });
