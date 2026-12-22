@@ -1,0 +1,580 @@
+{
+ "id": "speak-early",
+ "group": "language",
+ "minutes": 20,
+ "length": {
+  "en": "four to six weeks",
+  "ru": "от четырёх до шести недель",
+  "uz": "to‘rt haftadan olti haftagacha"
+ },
+ "name": {
+  "en": "Speak from the first day",
+  "ru": "Говорить с первого дня",
+  "uz": "Birinchi kundan gapirish"
+ },
+ "what": {
+  "en": "Six sentences with an empty place in them, talks with yourself and one patient person. You tell the same thing again until it comes without searching.",
+  "ru": "Шесть фраз с пустым местом, разговоры с собой и один терпеливый человек. Вы рассказываете одно и то же, пока слова не пойдут сами.",
+  "uz": "Bitta joyi bo‘sh oltita gap, o‘zingiz bilan suhbat va bitta sabrli odam. Bir narsani so‘z qidirmay aytadigan bo‘lguncha qayta-qayta gapirib berasiz."
+ },
+ "when": {
+  "en": "You know words and rules, but when somebody asks you something, nothing comes out.",
+  "ru": "Вы знаете слова и правила, но когда вас о чём-то спрашивают, не можете сказать ни слова.",
+  "uz": "So‘z ham, qoida ham bilasiz, lekin kimdir biror narsa so‘rasa, og‘zingizdan gap chiqmaydi."
+ },
+ "for": [
+  {
+   "en": "The language of my new neighbours",
+   "ru": "Язык моих новых соседей",
+   "uz": "Yangi qo‘shnilarimning tili"
+  },
+  {
+   "en": "A journey in two months",
+   "ru": "Поездка через два месяца",
+   "uz": "Ikki oydan keyingi safar"
+  },
+  {
+   "en": "Talking with my partner’s family",
+   "ru": "Разговоры с семьёй мужа или жены",
+   "uz": "Turmush o‘rtog‘imning oilasi bilan gaplashish"
+  },
+  {
+   "en": "A language left over from school",
+   "ru": "Язык, оставшийся со школы",
+   "uz": "Maktabdan qolgan til"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Six frames",
+    "ru": "Шесть заготовок",
+    "uz": "Oltita qolip"
+   },
+   "do": {
+    "en": "A frame is a sentence with one empty place. The rest is ready, so while you talk you only have to find a single word. With six of them you can already say something true about most of your day.",
+    "ru": "Заготовкой здесь называется фраза с одним пустым местом. Остальное готово, и в разговоре нужно найти всего одно слово. С шестью заготовками уже можно сказать что-то настоящее почти о любой части дня.",
+    "uz": "Qolip deganimiz bitta joyi bo‘sh gap. Qolgani tayyor, gaplashayotganda faqat bitta so‘z topish kerak. Oltita qolip bilan kuningizning ko‘p qismi haqida rost gap ayta olasiz."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 20
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Fill one frame five times, aloud",
+      "ru": "Пять раз заполнить одну заготовку, вслух",
+      "uz": "Bitta qolipni besh marta to‘ldirish, ovoz chiqarib"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Talks with yourself",
+    "ru": "Разговоры с собой",
+    "uz": "O‘zim bilan suhbat"
+   },
+   "do": {
+    "en": "Say aloud what you are doing while you do it. Nobody is waiting and nobody is listening. You run into the words you lack, and those are worth learning, because you have just needed them.",
+    "ru": "Говорите вслух, что вы делаете, прямо пока делаете. Никто не ждёт и никто не слушает. Вы наткнётесь на слова, которых не хватает, и учить стоит именно их: они вам только что понадобились.",
+    "uz": "Nima qilayotganingizni qilayotgan paytingizda ovoz chiqarib ayting. Hech kim kutmaydi, hech kim eshitmaydi. Yetishmagan so‘zlarga duch kelasiz, aynan shularni o‘rganishga arziydi, chunki ular hozirgina kerak bo‘ldi."
+   },
+   "until": {
+    "by": "ideas",
+    "n": 12
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Talk for two minutes while doing something else",
+      "ru": "Две минуты говорить, занимаясь чем-то другим",
+      "uz": "Boshqa ish qila turib ikki daqiqa gapirish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Look up the two words you missed and keep them",
+      "ru": "Найти два слова, которых не хватило, и сохранить",
+      "uz": "Yetishmagan ikkita so‘zni topib, saqlab qo‘yish"
+     }
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "One patient person",
+    "ru": "Один терпеливый человек",
+    "uz": "Bitta sabrli odam"
+   },
+   "do": {
+    "en": "Better the same person ten times than ten people once. You get past the first questions, and they get used to how you speak. Agree beforehand how they should help, or they will kindly finish every sentence for you.",
+    "ru": "Лучше один человек десять раз, чем десять по одному разу. Вы уходите дальше первых вопросов, а он привыкает к вашей речи. Договоритесь заранее, как помогать, иначе он по доброте закончит за вас каждую фразу.",
+    "uz": "O‘n kishi bilan bir martadan ko‘ra, bir kishi bilan o‘n marta yaxshiroq. Dastlabki savollardan nariga o‘tasiz, u esa gapirishingizga o‘rganadi. Qanday yordam berishini oldindan kelishing, aks holda yaxshilik qilaman deb har bir gapingizni o‘zi tugatib qo‘yadi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "On talking days: fifteen minutes together",
+      "ru": "В дни разговора: пятнадцать минут вместе",
+      "uz": "Suhbat kunlari: birga o‘n besh daqiqa"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "On the others: say alone what you will tell next time",
+      "ru": "В остальные: проговорить наедине то, что расскажете в следующий раз",
+      "uz": "Boshqa kunlari: keyingi safar aytadiganingizni yolg‘iz o‘zingiz gapirib ko‘rish"
+     }
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The same talk, again",
+    "ru": "Тот же рассказ ещё раз",
+    "uz": "O‘sha gap yana bir bor"
+   },
+   "do": {
+    "en": "The first time you look for what to say, the second time for how to say it. The third time you are free to look at the person in front of you. So don’t change the story, change the listener.",
+    "ru": "В первый раз вы ищете, что сказать, во второй, как сказать. В третий раз можно уже смотреть на собеседника. Поэтому меняйте не рассказ, а слушателя.",
+    "uz": "Birinchi safar nima deyishni qidirasiz, ikkinchi safar qanday deyishni. Uchinchi safar esa bemalol suhbatdoshingizga qaray olasiz. Shuning uchun hikoyani emas, tinglovchini almashtiring."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "explain",
+    "n": 3
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Tell the story once from beginning to end",
+      "ru": "Рассказать историю один раз от начала до конца",
+      "uz": "Hikoyani boshidan oxirigacha bir marta aytib berish"
+     },
+     "to": "explain"
+    },
+    {
+     "do": {
+      "en": "Repair the one place where you got stuck",
+      "ru": "Починить одно место, где вы застряли",
+      "uz": "Tutilib qolgan bitta joyni tuzatish"
+     },
+     "to": "page"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "My six frames",
+    "ru": "Мои шесть заготовок",
+    "uz": "Mening oltita qolipim"
+   },
+   "put": [
+    {
+     "en": "How do people really say this, the simplest way that is still polite? I mark the empty place with three dots.",
+     "ru": "Как это говорят на самом деле, самым простым способом, но вежливо? Пустое место я отмечаю тремя точками.",
+     "uz": "Buni aslida qanday aytishadi, eng oddiy, lekin muloyim qilib? Bo‘sh joyni uchta nuqta bilan belgilayman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What I want to do",
+        "ru": "Что я хочу сделать",
+        "uz": "Nima qilmoqchiman"
+       },
+       {
+        "en": "The frame",
+        "ru": "Заготовка",
+        "uz": "Qolip"
+       },
+       {
+        "en": "Three words that fit",
+        "ru": "Три слова, которые подходят",
+        "uz": "Mos keladigan uchta so‘z"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "en": "Say what I need",
+         "ru": "Сказать, что мне нужно",
+         "uz": "Menga nima kerakligini aytish"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "Ask where something is",
+         "ru": "Спросить, где что-то находится",
+         "uz": "Biror narsa qayerdaligini so‘rash"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "Say what I like, and why",
+         "ru": "Сказать, что мне нравится и почему",
+         "uz": "Menga nima yoqishini va sababini aytish"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "Tell what I did",
+         "ru": "Рассказать, что уже сделано",
+         "uz": "Nima qilganimni aytib berish"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "Say what I’m going to do",
+         "ru": "Сказать, что собираюсь делать",
+         "uz": "Nima qilmoqchiligimni aytish"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "Say that I see it differently",
+         "ru": "Сказать, что смотрю на это иначе",
+         "uz": "Boshqacha fikrdaligimni aytish"
+        },
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "One frame, ten true sentences",
+    "ru": "Одна заготовка, десять правдивых фраз",
+    "uz": "Bitta qolip, o‘nta rost gap"
+   },
+   "put": [
+    {
+     "en": "Only things that are true for me today. What did I want to put in and had no word for?",
+     "ru": "Только то, что сегодня правда для меня. Что хотелось вставить, но не нашлось слова?",
+     "uz": "Faqat bugun men uchun rost bo‘lgan narsalar. Nimani qo‘ymoqchi edim-u, so‘z topolmadim?"
+    },
+    {
+     "tool": "shadow"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "What I’m doing right now",
+    "ru": "Что я делаю прямо сейчас",
+    "uz": "Hozir nima qilyapman"
+   },
+   "put": [
+    {
+     "en": "While cooking, walking, tidying up: what am I doing, why this way, what comes next, what annoys me about it?",
+     "ru": "Пока готовлю, иду, убираю: что я делаю, почему так, что дальше, что меня в этом раздражает?",
+     "uz": "Ovqat qilayotganda, yurganda, yig‘ishtirganda: nima qilyapman, nega shunday, keyin nima bo‘ladi, bunda nima jonimga tegadi?"
+    },
+    {
+     "tool": "voice",
+     "data": {
+      "title": {
+       "en": "Two minutes, without stopping",
+       "ru": "Две минуты без остановки",
+       "uz": "To‘xtamasdan ikki daqiqa"
+      },
+      "takes": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Round the missing word",
+    "ru": "В обход слова",
+    "uz": "Yetishmagan so‘zni aylanib o‘tib"
+   },
+   "put": [
+    {
+     "en": "I don’t stop to look it up. What is it for? What does it look like? What is the opposite? Only when I have finished talking do I fetch the word.",
+     "ru": "Я не останавливаюсь, чтобы искать слово. Для чего это? Как выглядит? Что противоположно? Слово я нахожу, только когда договорю.",
+     "uz": "So‘zni qidirish uchun to‘xtamayman. Bu nima uchun kerak? Ko‘rinishi qanday? Aksi nima? So‘zni gapirib bo‘lgandan keyingina topaman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What I wanted to say",
+        "ru": "Что хотелось сказать",
+        "uz": "Nima demoqchi edim"
+       },
+       {
+        "en": "How I got round it",
+        "ru": "Как удалось обойти",
+        "uz": "Qanday aylanib o‘tdim"
+       },
+       {
+        "en": "The word, looked up later",
+        "ru": "Слово, найденное потом",
+        "uz": "Keyin topilgan so‘z"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "What we agree on",
+    "ru": "О чём мы договариваемся",
+    "uz": "Nimaga kelishamiz"
+   },
+   "put": [
+    {
+     "en": "Who likes me well enough to wait for slow sentences, and what can I do for them in return?",
+     "ru": "Кто относится ко мне достаточно хорошо, чтобы дождаться конца медленной фразы, и чем я могу помочь в ответ?",
+     "uz": "Kim meni sekin gaplarimni kutib turadigan darajada yaxshi ko‘radi va men unga evaziga nima qila olaman?"
+    },
+    {
+     "todo": {
+      "en": "I’m allowed to finish, even if it takes long",
+      "ru": "Мне дают договорить, даже если это долго",
+      "uz": "Cho‘zilib ketsa ham, gapimni tugatishimni kutib turiladi"
+     }
+    },
+    {
+     "todo": {
+      "en": "We don’t change to the language that is easier for us",
+      "ru": "Мы не переходим на язык, который нам обоим проще",
+      "uz": "Ikkalamizga oson tilga o‘tib ketmaymiz"
+     }
+    },
+    {
+     "todo": {
+      "en": "My mistakes are noted, and at the end I hear two of them",
+      "ru": "Мои ошибки записывают, а в конце называют две",
+      "uz": "Xatolarim yozib boriladi, oxirida ikkitasi aytiladi"
+     }
+    },
+    {
+     "todo": {
+      "en": "We have a fixed day and hour",
+      "ru": "У нас есть постоянный день и час",
+      "uz": "Bizning belgilangan kunimiz va soatimiz bor"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Fifteen minutes together",
+    "ru": "Пятнадцать минут вместе",
+    "uz": "Birga o‘n besh daqiqa"
+   },
+   "put": [
+    {
+     "en": "What do I want to tell this time, and what do I want to know from the other person?",
+     "ru": "Что я хочу рассказать в этот раз и что хочу узнать у собеседника?",
+     "uz": "Bu safar nimani aytib bermoqchiman va suhbatdoshimdan nimani bilmoqchiman?"
+    },
+    {
+     "tool": "routine",
+     "data": {
+      "title": {
+       "en": "Our talk",
+       "ru": "Наш разговор",
+       "uz": "Suhbatimiz"
+      },
+      "steps": [
+       {
+        "do": {
+         "en": "I tell what I have prepared",
+         "ru": "Рассказываю то, что подготовлено",
+         "uz": "Tayyorlaganimni aytib beraman"
+        },
+        "minutes": 3
+       },
+       {
+        "do": {
+         "en": "Questions to me about it",
+         "ru": "Мне задают вопросы об этом",
+         "uz": "Menga shu haqda savol berishadi"
+        },
+        "minutes": 5
+       },
+       {
+        "do": {
+         "en": "Now I ask and listen",
+         "ru": "Теперь спрашиваю и слушаю я",
+         "uz": "Endi men so‘rayman va tinglayman"
+        },
+        "minutes": 5
+       },
+       {
+        "do": {
+         "en": "Two mistakes, each said right in a new sentence",
+         "ru": "Две ошибки, каждую исправить в новой фразе",
+         "uz": "Ikkita xato, har birini yangi gapda to‘g‘ri aytish"
+        },
+        "minutes": 2
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "A story worth telling three times",
+    "ru": "История, которую не жаль рассказать трижды",
+    "uz": "Uch marta aytishga arziydigan hikoya"
+   },
+   "put": [
+    {
+     "en": "What happened to me that I enjoy telling? What was before, what suddenly changed, how did it end?",
+     "ru": "О каком случае из жизни я люблю рассказывать? Что было до, что вдруг изменилось, чем кончилось?",
+     "uz": "Boshimdan o‘tgan qaysi voqeani aytib berishni yaxshi ko‘raman? Oldin nima edi, birdan nima o‘zgardi, nima bilan tugadi?"
+    },
+    {
+     "tool": "order",
+     "data": {
+      "title": {
+       "en": "The story in four sentences",
+       "ru": "История в четырёх фразах",
+       "uz": "Hikoya to‘rtta gapda"
+      },
+      "items": [
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "Each time I told it",
+       "ru": "Каждый раз, когда я её рассказываю",
+       "uz": "Har safar aytib berganimda"
+      },
+      "aim": {
+       "en": "The whole story, in less time, looking at the listener",
+       "ru": "Вся история, за меньшее время, глядя на слушателя",
+       "uz": "Butun hikoya, kamroq vaqtda, tinglovchiga qarab"
+      },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Where I always stop",
+    "ru": "Где я всегда останавливаюсь",
+    "uz": "Doim qayerda to‘xtab qolaman"
+   },
+   "put": [
+    {
+     "en": "Is it a word that is missing, a sentence I can’t build, or a thought that isn’t clear in my own language either? For each there is a different repair.",
+     "ru": "Не хватает слова, не строится фраза или сама мысль неясна и на родном языке? Чинится это каждый раз по-своему.",
+     "uz": "So‘z yetishmayaptimi, gap tuzolmayapmanmi yoki fikrning o‘zi ona tilimda ham aniq emasmi? Har biri boshqacha tuzatiladi."
+    },
+    {
+     "tool": "explain"
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You correct every sentence in your head, and in the end it stays there. Say it wrong and finish it. A finished sentence can be put right, one you swallowed can’t.",
+  "ru": "Вы правите каждую фразу в уме, и в конце концов она там и остаётся. Скажите с ошибкой, но до конца. Сказанную фразу можно исправить, проглоченную нет.",
+  "uz": "Har bir gapni ichingizda tuzatasiz va oxiri u ichingizda qolib ketadi. Xato bo‘lsa ham oxirigacha ayting. Aytilgan gapni tuzatish mumkin, ichga yutilganini yo‘q."
+ },
+ "signs": {
+  "en": "A missing word no longer ends the talk, you go round it and carry on. Your third telling is shorter than the first and has more in it.",
+  "ru": "Забытое слово больше не обрывает разговор, вы обходите его и идёте дальше. Третий рассказ короче первого, а сказано в нём больше.",
+  "uz": "So‘z yetishmasa, suhbat endi uzilmaydi, uni aylanib o‘tib davom etasiz. Uchinchi hikoyangiz birinchisidan qisqa, lekin mazmuni ko‘proq."
+ },
+ "next": [
+  "listen-first",
+  "in-front-of-people",
+  "past-the-middle"
+ ]
+}

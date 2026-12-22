@@ -1,0 +1,189 @@
+{
+ "id": "exam-backwards",
+ "group": "exam",
+ "minutes": 40,
+ "length": { "en": "from six weeks to four months", "ru": "от шести недель до четырёх месяцев", "uz": "olti haftadan to‘rt oygacha" },
+ "name": { "en": "Backwards from the exam day", "ru": "От дня экзамена назад", "uz": "Imtihon kunidan orqaga" },
+ "what": {
+  "en": "You start with the day of the exam and walk back to today: rehearsals, empty days, one milestone a week. Then you work the plan forwards.",
+  "ru": "Вы начинаете с дня экзамена и идёте назад, к сегодняшнему: репетиции, запасные дни, одна веха в неделю. А потом проходите этот путь вперёд.",
+  "uz": "Imtihon kunidan boshlab bugungi kungacha orqaga yurasiz: repetitsiyalar, zaxira kunlar, haftasiga bitta marra. Keyin shu yo‘lni oldinga bosib o‘tasiz."
+ },
+ "when": {
+  "en": "The exam has a date, it is weeks away, and “I’ll start soon” is the whole plan.",
+  "ru": "Дата экзамена известна, до него ещё недели, а весь план пока: «скоро начну».",
+  "uz": "Imtihon kuni ma’lum, hali bir necha hafta bor, reja esa hozircha bitta: “tez orada boshlayman”."
+ },
+ "for": [
+  { "en": "Human anatomy", "ru": "Анатомия человека", "uz": "Odam anatomiyasi" },
+  { "en": "Tax law", "ru": "Налоговое право", "uz": "Soliq huquqi" },
+  { "en": "School mathematics", "ru": "Школьная математика", "uz": "Maktab matematikasi" },
+  { "en": "A foreign language certificate", "ru": "Сертификат по иностранному языку", "uz": "Chet tili sertifikati" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Look at the day itself", "ru": "Рассмотреть сам день", "uz": "O‘sha kunni yaqindan ko‘rish" },
+   "do": {
+    "en": "Before you study anything, find out exactly what will lie in front of you and what each part is worth. Most lost weeks go into things the exam hardly asks.",
+    "ru": "Прежде чем что-то учить, узнайте точно, что окажется перед вами на столе и сколько весит каждая часть. Недели чаще всего пропадают на то, о чём почти не спрашивают.",
+    "uz": "Biror narsa o‘rganishdan oldin stolingizda aynan nima bo‘lishini va har bir qism necha ball berishini bilib oling. Ko‘pincha haftalar imtihonda deyarli so‘ralmaydigan narsalarga ketib qoladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Find out one thing about the exam you were only guessing", "ru": "Выяснить об экзамене одно, о чём вы только догадывались", "uz": "Imtihon haqida taxmin qilib yurgan bitta narsani aniqlash" }, "to": "page" },
+    { "do": { "en": "Check what you already know, so you don’t plan for it", "ru": "Проверить, что вы уже знаете, чтобы не планировать лишнего", "uz": "Nimani allaqachon bilishingizni tekshirish, rejaga ortiqcha narsa kirmasin" }, "to": "first" }
+   ]
+  },
+  {
+   "name": { "en": "Walk back to today", "ru": "Дойти обратно до сегодняшнего дня", "uz": "Bugungacha orqaga yurish" },
+   "do": {
+    "en": "Place the last things first: the quiet end, the rehearsals, the empty days. What remains is the time you really have. It is less than it looked, and it is better to see that now than in the last week.",
+    "ru": "Сначала поставьте последнее: спокойный конец, репетиции, пустые дни. То, что осталось, и есть время, на которое можно рассчитывать. Его меньше, чем казалось, и лучше увидеть это сейчас, чем в последнюю неделю.",
+    "uz": "Avval eng oxirgi narsalarni qo‘ying: tinch yakun, repetitsiyalar, bo‘sh kunlar. Qolgani haqiqatda bor vaqtingiz. U o‘ylagandan kamroq chiqadi, buni oxirgi haftada emas, hozir ko‘rgan yaxshi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Place the next milestone, moving towards today", "ru": "Поставить следующую веху, двигаясь к сегодняшнему дню", "uz": "Bugunga qarab yurib, navbatdagi marrani qo‘yish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "One milestone a week", "ru": "Одна веха в неделю", "uz": "Haftasiga bitta marra" },
+   "do": {
+    "en": "Work through the parts, the most valuable first. A milestone is something you can do with the book closed, not a chapter you have been through. Once a week, hold the plan against the calendar.",
+    "ru": "Проходите части, начиная с самых весомых. Веха означает, что вы можете что-то сделать с закрытой книгой, а не что глава прочитана. Раз в неделю сверяйте план с календарём.",
+    "uz": "Qismlarni eng ko‘p ball beradiganidan boshlab o‘ting. Marra degani kitob yopiq holda biror narsani qila olish, bobni o‘qib chiqish emas. Haftada bir marta rejani taqvim bilan solishtiring."
+   },
+   "until": { "by": "level", "level": "recalled", "share": 0.7 },
+   "day": [
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" },
+    { "do": { "en": "Take the next piece of this week’s part", "ru": "Взять следующий кусок из намеченного на неделю", "uz": "Shu haftadagi qismning keyingi bo‘lagini olish" }, "to": "page" },
+    { "do": { "en": "Close the book and write what stayed", "ru": "Закрыть книгу и записать, что осталось в голове", "uz": "Kitobni yopib, esda qolganini yozish" }, "to": "close" }
+   ]
+  },
+  {
+   "name": { "en": "Rehearse the whole thing", "ru": "Репетировать целиком", "uz": "Boshidan oxirigacha repetitsiya" },
+   "do": {
+    "en": "Sit the exam several times before the exam: full length, by the clock, nothing open. Knowing the parts and getting through the whole are two different skills, and the second one needs practice too.",
+    "ru": "Сдайте экзамен несколько раз до экзамена: полностью, по часам, без книг. Одно дело знать части, другое выдержать всё целиком, и это тоже надо тренировать.",
+    "uz": "Imtihonni imtihondan oldin bir necha marta topshiring: to‘liq, soat bilan, hech narsani ochmay. Qismlarni bilish boshqa, hammasiga oxirigacha chidash boshqa. Ikkinchisi ham mashq talab qiladi."
+   },
+   "until": { "by": "runs", "n": 3, "score": 0.75 },
+   "day": [
+    { "do": { "en": "Rehearse, on the days you set for it", "ru": "Провести репетицию в назначенный день", "uz": "Belgilangan kunda repetitsiya qilish" }, "to": "rehearse" },
+    { "do": { "en": "On the days between, repair what it showed", "ru": "В дни между ними чинить то, что она показала", "uz": "Oradagi kunlarda u ko‘rsatgan joylarni tuzatish" }, "to": "mistakes" },
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The day, as exactly as I can", "ru": "Этот день, как можно точнее", "uz": "O‘sha kun, iloji boricha aniq" },
+   "put": [
+    { "en": "I sit down and it begins. What is in front of me, how long do I have, and what am I allowed to use?", "ru": "Я сажусь, и всё начинается. Что лежит передо мной, сколько у меня времени и чем можно пользоваться?", "uz": "O‘tirdim, imtihon boshlandi. Oldimda nima turibdi, qancha vaqtim bor va nimadan foydalanish mumkin?" },
+    { "todo": { "en": "The date and the hour, from the official page and not from a friend", "ru": "Дата и час, с официальной страницы, а не со слов друга", "uz": "Sana va soat, do‘stimdan emas, rasmiy sahifadan" } },
+    { "todo": { "en": "One real example of the paper or the task", "ru": "Один настоящий образец варианта или задания", "uz": "Variant yoki topshiriqning bitta haqiqiy namunasi" } },
+    { "todo": { "en": "The result I need, and what follows if I don’t get it", "ru": "Какой результат мне нужен и что будет, если его не получить", "uz": "Menga qanday natija kerak va unga yetmasam nima bo‘ladi" } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "What each part is worth", "ru": "Сколько весит каждая часть", "uz": "Har bir qism necha ball beradi" },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Part", "ru": "Часть", "uz": "Qism" },
+       { "en": "Share of the result", "ru": "Доля в результате", "uz": "Natijadagi ulushi" },
+       { "en": "Where I stand, 1 to 5", "ru": "Где я сейчас, от 1 до 5", "uz": "Hozirgi holatim, 1 dan 5 gacha" },
+       { "en": "Its share of my hours", "ru": "Доля моих часов", "uz": "Soatlarimdagi ulushi" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+     }
+    },
+    { "en": "Which part do I like working on, although it is worth little?", "ru": "Какой частью мне нравится заниматься, хотя весит она мало?", "uz": "Qaysi qism bilan shug‘ullanish menga yoqadi, lekin u kam ball beradi?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The weeks, last one first", "ru": "Недели, начиная с последней", "uz": "Haftalar, oxirgisidan boshlab" },
+   "put": [
+    { "en": "Fill it from the top. For each week ask: what must I already be able to do by then, so that the week after it is possible?", "ru": "Заполняйте сверху. Для каждой недели спросите: что мне уже надо уметь к этому времени, чтобы следующая неделя была возможна?", "uz": "Yuqoridan to‘ldiring. Har bir hafta uchun so‘rang: undan keyingi hafta yurishi uchun shu paytgacha nimani qila olishim kerak?" },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Weeks before the exam", "ru": "Недель до экзамена", "uz": "Imtihongacha hafta" },
+       { "en": "By its end I can, book closed", "ru": "К её концу могу с закрытой книгой", "uz": "Oxirida kitobsiz qila olaman" },
+       { "en": "How I will check", "ru": "Как проверю", "uz": "Qanday tekshiraman" }
+      ],
+      "rows": [
+       [{ "en": "1, the quiet one", "ru": "1, спокойная", "uz": "1, tinch hafta" }, "", ""],
+       [{ "en": "2, last rehearsal", "ru": "2, последняя репетиция", "uz": "2, oxirgi repetitsiya" }, "", ""],
+       [{ "en": "3, second rehearsal", "ru": "3, вторая репетиция", "uz": "3, ikkinchi repetitsiya" }, "", ""],
+       [{ "en": "4, first rehearsal", "ru": "4, первая репетиция", "uz": "4, birinchi repetitsiya" }, "", ""],
+       ["5", "", ""],
+       ["6", "", ""]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The empty days", "ru": "Пустые дни", "uz": "Bo‘sh kunlar" },
+   "put": [
+    { "en": "Something will come up: a cold, a visit, a bad week. An empty day each week keeps one bad day from bringing down the plan.", "ru": "Что-нибудь обязательно случится: простуда, гости, тяжёлая неделя. Один пустой день в неделю не даёт одному плохому дню обрушить весь план.", "uz": "Kutilmagan narsa albatta chiqadi: shamollash, mehmon, og‘ir hafta. Haftada bitta bo‘sh kun bo‘lsa, bitta yomon kun butun rejani buzmaydi." },
+    { "todo": { "en": "One day each week with nothing on it", "ru": "Один день в неделю, на который ничего не назначено", "uz": "Haftada hech narsa rejalanmagan bitta kun" } },
+    { "todo": { "en": "Days that are already taken, crossed out", "ru": "Уже занятые дни вычеркнуты", "uz": "Band kunlar oldindan o‘chirilgan" } },
+    { "en": "On a tired day, the least I will still do is …", "ru": "В усталый день я всё равно сделаю хотя бы …", "uz": "Charchagan kunimda ham hech bo‘lmasa shuni qilaman: …" }
+   ]
+  },
+  {
+   "stage": 2,
+   "chapters": true,
+   "or": [
+    { "en": "The part worth most", "ru": "Самая весомая часть", "uz": "Eng ko‘p ball beradigan qism" },
+    { "en": "The part I am weakest in", "ru": "Самая слабая моя часть", "uz": "Eng zaif qismim" },
+    { "en": "The part that others rest on", "ru": "Часть, на которой держатся другие", "uz": "Boshqalari tayanadigan qism" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Ten minutes with the calendar", "ru": "Десять минут с календарём", "uz": "Taqvim bilan o‘n daqiqa" },
+   "put": [
+    { "en": "Once a week. Did I reach the milestone, checked with the book closed?", "ru": "Раз в неделю. Взята ли веха, если проверить себя с закрытой книгой?", "uz": "Haftada bir marta. Kitobni yopib tekshirsam, marraga yetdimmi?" },
+    { "en": "If not, I choose one of three and write it down: use the empty day, make the part smaller, or leave something out. Studying at night isn’t on the list.", "ru": "Если нет, выбираю одно из трёх и записываю: занять пустой день, уменьшить часть или от чего-то отказаться. Учёбы по ночам в этом списке нет.", "uz": "Yetmagan bo‘lsam, uchtadan birini tanlab yozaman: bo‘sh kunni ishlatish, qismni kichraytirish yoki biror narsadan voz kechish. Tunda o‘qish bu ro‘yxatda yo‘q." },
+    {
+     "tool": "log",
+     "data": {
+      "title": { "en": "Week by week", "ru": "Неделя за неделей", "uz": "Haftama-hafta" },
+      "aim": { "en": "The milestone reached, with the book closed", "ru": "Веха достигнута с закрытой книгой", "uz": "Kitob yopiq holda marraga yetish" },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "After each rehearsal", "ru": "После каждой репетиции", "uz": "Har bir repetitsiyadan keyin" },
+   "put": [
+    { "en": "Where did the time go? Which part would have given me more for the same minutes?", "ru": "Куда ушло время? Какая часть дала бы больше за те же минуты?", "uz": "Vaqt qayerga ketdi? Shu daqiqalarda qaysi qism ko‘proq foyda bergan bo‘lardi?" },
+    { "en": "In which order will I go through the parts next time, and why?", "ru": "В каком порядке я пройду части в следующий раз и почему?", "uz": "Keyingi safar qismlarni qaysi tartibda bajaraman va nega?" },
+    { "todo": { "en": "Two things to repair before the next one, not ten", "ru": "Две вещи, которые надо починить до следующей, а не десять", "uz": "Keyingisigacha tuzatiladigan ikkita narsa, o‘nta emas" } }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The plan itself becomes the work: colours, tables, a new version every Sunday. Give it one evening, then change it only in the weekly ten minutes.",
+  "ru": "Работой становится сам план: цвета, таблицы, новая версия каждое воскресенье. Дайте ему один вечер, а потом меняйте только в еженедельные десять минут.",
+  "uz": "Rejaning o‘zi ishga aylanib qoladi: ranglar, jadvallar, har yakshanba yangi nusxa. Unga bitta oqshom ajrating, keyin faqat haftalik o‘n daqiqada o‘zgartiring."
+ },
+ "signs": {
+  "en": "Asked on any day whether you are on time, you can answer yes or no and point to the reason.",
+  "ru": "В любой день на вопрос «успеваете?» вы отвечаете да или нет и можете показать, почему.",
+  "uz": "Istalgan kuni “ulguryapsizmi?” deb so‘rashsa, ha yoki yo‘q deb javob berasiz va sababini ko‘rsata olasiz."
+ },
+ "next": ["past-papers", "two-weeks", "last-three-days"]
+}

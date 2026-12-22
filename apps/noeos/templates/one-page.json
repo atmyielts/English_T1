@@ -1,0 +1,387 @@
+{
+ "id": "one-page",
+ "group": "understand",
+ "minutes": 25,
+ "length": {
+  "en": "about two weeks",
+  "ru": "около двух недель",
+  "uz": "taxminan ikki hafta"
+ },
+ "name": {
+  "en": "Everything on one page",
+  "ru": "Всё на одной странице",
+  "uz": "Hammasi bitta sahifada"
+ },
+ "what": {
+  "en": "You squeeze the whole subject onto a single page, three times over. What you have to leave out shows you what matters.",
+  "ru": "Вы трижды сжимаете весь предмет до одной страницы. То, что приходится выбросить, показывает, что главное.",
+  "uz": "Butun mavzuni uch marta bitta sahifaga sig‘dirasiz. Nimani tashlab ketganingiz nima muhimligini ko‘rsatadi."
+ },
+ "when": {
+  "en": "You have read a lot and it lies in a heap.",
+  "ru": "Вы много прочитали, а в голове всё свалено в кучу.",
+  "uz": "Ko‘p o‘qidingiz, lekin boshingizda hammasi uyulib yotibdi."
+ },
+ "for": [
+  {
+   "en": "Contract law",
+   "ru": "Договорное право",
+   "uz": "Shartnoma huquqi"
+  },
+  {
+   "en": "How the heart works",
+   "ru": "Как работает сердце",
+   "uz": "Yurak qanday ishlaydi"
+  },
+  {
+   "en": "Marketing",
+   "ru": "Маркетинг",
+   "uz": "Marketing"
+  },
+  {
+   "en": "A programming language",
+   "ru": "Язык программирования",
+   "uz": "Dasturlash tili"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "The first page, badly",
+    "ru": "Первая страница, как получится",
+    "uz": "Birinchi sahifa, qanday chiqsa shunday"
+   },
+   "do": {
+    "en": "Close everything and fill one page from memory. It will be crooked and full of holes. That is its job: now you know where they are.",
+    "ru": "Закройте всё и заполните одну страницу по памяти. Она выйдет кривой и с дырами. Для этого она и нужна: теперь видно, где они.",
+    "uz": "Hammasini yoping va bitta sahifani yoddan to‘ldiring. U qiyshiq va teshik-teshik chiqadi. Vazifasi ham shu: endi teshiklar qayerdaligi ko‘rinadi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Fill the page from memory",
+      "ru": "Заполнить страницу по памяти",
+      "uz": "Sahifani yoddan to‘ldirish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Go back for the holes",
+    "ru": "Вернуться за пропусками",
+    "uz": "Teshiklar uchun qaytish"
+   },
+   "do": {
+    "en": "Read only what was missing. Reading with a hole in mind takes a quarter of the effort, because you know what you are looking for.",
+    "ru": "Читайте только то, чего не хватило. Когда знаешь, что ищешь, читать намного легче.",
+    "uz": "Faqat yetishmagan joylarni o‘qing. Nimani qidirayotganingizni bilsangiz, o‘qish ancha yengil bo‘ladi."
+   },
+   "until": {
+    "by": "ideas",
+    "n": 8
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Close one hole and keep it as an idea",
+      "ru": "Закрыть один пропуск и сохранить как идею",
+      "uz": "Bitta teshikni yopib, fikr sifatida saqlash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The second page, joined up",
+    "ru": "Вторая страница, со связями",
+    "uz": "Ikkinchi sahifa, bog‘langan holda"
+   },
+   "do": {
+    "en": "This time draw what leads to what. A list can be learned without being understood. Arrows can’t.",
+    "ru": "Теперь рисуйте, что из чего следует. Список можно выучить, не поняв. Стрелки так не получится.",
+    "uz": "Endi nimadan nima kelib chiqishini chizing. Ro‘yxatni tushunmasdan ham yodlash mumkin, strelkalarni esa yo‘q."
+   },
+   "until": {
+    "by": "level",
+    "level": "recalled",
+    "share": 0.7
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Join two ideas with a word on the line",
+      "ru": "Соединить две идеи и подписать линию",
+      "uz": "Ikki fikrni bog‘lab, chiziq ustiga so‘z yozish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The third page, for someone else",
+    "ru": "Третья страница, для другого человека",
+    "uz": "Uchinchi sahifa, boshqa odam uchun"
+   },
+   "do": {
+    "en": "Make it so clear that a friend can follow it without you. Whatever you must explain beside it is missing on it.",
+    "ru": "Сделайте её такой ясной, чтобы друг разобрался без вас. Всё, что приходится пояснять словами, на странице пропущено.",
+    "uz": "Uni shunday aniq qilingki, do‘stingiz sizsiz tushunsin. Yonida og‘zaki tushuntirishga to‘g‘ri kelgan narsa sahifada yetishmayapti."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Leave out one thing more",
+      "ru": "Убрать ещё что-нибудь одно",
+      "uz": "Yana bitta narsani olib tashlash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Tell the page to somebody",
+      "ru": "Рассказать страницу кому-нибудь",
+      "uz": "Sahifani kimgadir aytib berish"
+     },
+     "to": "explain"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "First page, from memory",
+    "ru": "Первая страница, по памяти",
+    "uz": "Birinchi sahifa, yoddan"
+   },
+   "put": [
+    {
+     "en": "No book, no notes. What belongs to this subject, and what is in the middle of it?",
+     "ru": "Без книги и записей. Что относится к этой теме и что стоит в её центре?",
+     "uz": "Kitobsiz va yozuvlarsiz. Bu mavzuga nimalar kiradi va uning markazida nima turadi?"
+    },
+    {
+     "tool": "sketch"
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "What I couldn’t fill",
+    "ru": "Что не удалось заполнить",
+    "uz": "Nimani to‘ldira olmadim"
+   },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "The hole",
+        "ru": "Пропуск",
+        "uz": "Teshik"
+       },
+       {
+        "en": "Where I will look",
+        "ru": "Где посмотрю",
+        "uz": "Qayerdan qarayman"
+       },
+       {
+        "en": "In one sentence",
+        "ru": "Одним предложением",
+        "uz": "Bitta gapda"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "chapters": true,
+   "or": [
+    {
+     "en": "The first hole",
+     "ru": "Первый пропуск",
+     "uz": "Birinchi teshik"
+    },
+    {
+     "en": "The second hole",
+     "ru": "Второй пропуск",
+     "uz": "Ikkinchi teshik"
+    },
+    {
+     "en": "The third hole",
+     "ru": "Третий пропуск",
+     "uz": "Uchinchi teshik"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Second page, with arrows",
+    "ru": "Вторая страница, со стрелками",
+    "uz": "Ikkinchi sahifa, strelkalar bilan"
+   },
+   "put": [
+    {
+     "en": "Put a word on every line: causes, needs, is a kind of, stops.",
+     "ru": "Подпишите каждую линию: вызывает, требует, это вид, останавливает.",
+     "uz": "Har bir chiziqqa so‘z yozing: keltirib chiqaradi, talab qiladi, turi hisoblanadi, to‘xtatadi."
+    },
+    {
+     "tool": "map"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "The five that carry the rest",
+    "ru": "Пять опор всего остального",
+    "uz": "Qolganini ko‘tarib turgan beshtasi"
+   },
+   "put": [
+    {
+     "en": "If I could keep only five ideas, which five would let me rebuild the others?",
+     "ru": "Если оставить только пять идей, по каким пяти я восстановлю остальные?",
+     "uz": "Faqat beshta fikrni qoldirsam, qaysi beshtasidan qolganini tiklay olaman?"
+    },
+    {
+     "tool": "order",
+     "data": {
+      "title": {
+       "en": "From the most important",
+       "ru": "Начиная с самой важной",
+       "uz": "Eng muhimidan boshlab"
+      },
+      "items": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Third page, for a friend",
+    "ru": "Третья страница, для друга",
+    "uz": "Uchinchi sahifa, do‘stim uchun"
+   },
+   "put": [
+    {
+     "todo": {
+      "en": "One title that says what it is about",
+      "ru": "Заголовок, из которого ясно, о чём речь",
+      "uz": "Nima haqida ekanini aytadigan bitta sarlavha"
+     }
+    },
+    {
+     "todo": {
+      "en": "Nothing on it that I can’t explain",
+      "ru": "Ничего, что я не могу объяснить",
+      "uz": "Tushuntira olmaydigan narsam yo‘q"
+     }
+    },
+    {
+     "todo": {
+      "en": "One example from ordinary life",
+      "ru": "Один пример из обычной жизни",
+      "uz": "Oddiy hayotdan bitta misol"
+     }
+    },
+    {
+     "tool": "sketch"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "What my friend asked",
+    "ru": "О чём спросил друг",
+    "uz": "Do‘stim nimani so‘radi"
+   },
+   "put": [
+    {
+     "en": "Which question did the page not answer? That goes on it, and something else comes off.",
+     "ru": "На какой вопрос страница не ответила? Добавьте ответ, а что-то другое уберите.",
+     "uz": "Sahifa qaysi savolga javob bermadi? Javobni qo‘shing, o‘rniga boshqa narsani olib tashlang."
+    },
+    {
+     "tool": "explain"
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The page turns into tiny writing in the margins. If it doesn’t fit, don’t write smaller. Decide what goes.",
+  "ru": "Страница превращается в мелкий текст по краям. Если не помещается, не пишите мельче, а решите, что убрать.",
+  "uz": "Sahifa chetlariga mayda yozuv to‘lib ketadi. Sig‘masa, maydaroq yozmang, nimani olib tashlashni hal qiling."
+ },
+ "signs": {
+  "en": "You can draw the third page again on an empty sheet, and the arrows come out the same.",
+  "ru": "Вы можете снова нарисовать третью страницу на чистом листе, и стрелки выходят те же.",
+  "uz": "Uchinchi sahifani bo‘sh varaqda qaytadan chiza olasiz va strelkalar o‘sha-o‘sha chiqadi."
+ },
+ "next": [
+  "teach-back",
+  "long-memory"
+ ]
+}

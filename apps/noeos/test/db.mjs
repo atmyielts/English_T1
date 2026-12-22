@@ -5,7 +5,7 @@ import { PGlite } from '@electric-sql/pglite';
 import { NOEOS_PRODUCTS } from '../src/plans.ts';
 
 export const migration = (name) => readFileSync(new URL(`../../../supabase/migrations/${name}`, import.meta.url), 'utf8');
-export const noeos = migration('20261222090000_noeos.sql'), plans = migration('20261222090100_noeos_plans.sql');
+export const noeos = migration('20261222090000_noeos.sql'), plans = migration('20261222090100_noeos_plans.sql'), subscription = migration('20261223090000_noeos_subscription.sql');
 // The counter is Schood's own, taken from its migration so this test notices if it changes.
 export const counter = migration('20261030160000_schood_ai_system_and_public_routes.sql').match(/create table if not exists public\.ai_rate_limits[\s\S]*?grant execute on function public\.ai_rate_take[^;]*;/)[0];
 

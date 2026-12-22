@@ -1,0 +1,201 @@
+{
+ "id": "build-one-thing",
+ "group": "make",
+ "minutes": 45,
+ "length": { "en": "three to six weeks", "ru": "от трёх до шести недель", "uz": "uch haftadan olti haftagacha" },
+ "name": { "en": "Learn by making one thing", "ru": "Учиться, делая одну вещь", "uz": "Bitta narsa yasab o‘rganish" },
+ "what": {
+  "en": "You finish the smallest version first. The places where you got stuck tell you what to learn, and then you make it a second time from the beginning.",
+  "ru": "Сначала вы доделываете самый маленький вариант. Места, где вы застряли, показывают, чему учиться, а потом вы делаете вещь второй раз с самого начала.",
+  "uz": "Avval eng kichik variantini oxiriga yetkazasiz. Qoqilgan joylaringiz nimani o‘rganish kerakligini ko‘rsatadi, keyin uni boshidan ikkinchi marta yasaysiz."
+ },
+ "when": {
+  "en": "You learn best with your hands, but your projects stay half done.",
+  "ru": "Вам легче учиться на деле, но начатое остаётся недоделанным.",
+  "uz": "Ish qilib o‘rganish sizga osonroq, lekin boshlagan ishlaringiz chala qoladi."
+ },
+ "for": [
+  { "en": "A wooden stool", "ru": "Деревянный табурет", "uz": "Yog‘och kursi" },
+  { "en": "A website for a small shop", "ru": "Сайт для маленького магазина", "uz": "Kichik do‘kon uchun sayt" },
+  { "en": "A short film", "ru": "Короткий фильм", "uz": "Qisqa film" },
+  { "en": "A winter coat", "ru": "Зимнее пальто", "uz": "Qishki palto" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Make it small enough", "ru": "Уменьшить замысел", "uz": "Ishni kichraytirish" },
+   "do": {
+    "en": "Cut your idea down until you can finish it in about a week. A small thing that is finished teaches the beginning, the middle and the end. A big thing half done teaches only the beginning, again and again.",
+    "ru": "Урезайте замысел, пока его не станет можно закончить примерно за неделю. Маленькая готовая вещь учит и началу, и середине, и концу. Большая недоделанная снова и снова учит только началу.",
+    "uz": "Fikringizni taxminan bir haftada tugatsa bo‘ladigan holgacha qisqartiring. Kichik, lekin tugallangan ish boshini ham, o‘rtasini ham, oxirini ham o‘rgatadi. Chala qolgan katta ish esa faqat boshini o‘rgataveradi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Take one more thing out of the plan", "ru": "Убрать из плана ещё что-нибудь", "uz": "Rejadan yana bitta narsani olib tashlash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Version one, plain and finished", "ru": "Первый вариант, простой, но готовый", "uz": "Birinchi variant, oddiy, lekin tayyor" },
+   "do": {
+    "en": "Go straight to the end. When something stops you, find out just enough to get past it and write down where that was. You will need the list later.",
+    "ru": "Идите прямо к концу. Если что-то остановило, узнайте ровно столько, чтобы пройти дальше, и запишите, где это было. Этот список ещё понадобится.",
+    "uz": "To‘g‘ri oxiriga qarab boring. Biror joyda to‘xtab qolsangiz, faqat o‘tib ketishga yetadiganini bilib oling va bu qayerda bo‘lganini yozib qo‘ying. Bu ro‘yxat keyin kerak bo‘ladi."
+   },
+   "until": { "by": "days", "n": 6 },
+   "day": [
+    { "do": { "en": "Make one part that wasn’t there yesterday", "ru": "Сделать одну часть, которой вчера не было", "uz": "Kecha yo‘q bo‘lgan bitta qismni yasash" } },
+    { "do": { "en": "Write down where you got stuck", "ru": "Записать, где вы застряли", "uz": "Qayerda to‘xtab qolganingizni yozish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "What it asked of you", "ru": "Чему понадобилось научиться", "uz": "Bu ish sizdan nimani talab qildi" },
+   "do": {
+    "en": "Now stop making and learn. Your list shows what this work really needs, not what a textbook puts first. Choose the three places where you got through by luck, and learn those properly.",
+    "ru": "Теперь остановитесь и учитесь. Ваш список показывает, что на самом деле нужно в этой работе, а не что стоит первым в учебнике. Выберите три места, где вы проскочили наудачу, и разберитесь в них как следует.",
+    "uz": "Endi yasashni to‘xtatib, o‘rganing. Ro‘yxatingiz darslikda birinchi turgan narsani emas, shu ishga chindan kerak bo‘lganini ko‘rsatadi. Omad bilan o‘tib ketgan uchta joyni tanlab, ularni yaxshilab o‘rganing."
+   },
+   "until": { "by": "ideas", "n": 6 },
+   "day": [
+    { "do": { "en": "Learn one weak place properly", "ru": "Как следует разобраться в одном слабом месте", "uz": "Bitta zaif joyni yaxshilab o‘rganish" }, "to": "page" },
+    { "do": { "en": "Bring back what is due today", "ru": "Вспомнить то, что пришло на сегодня", "uz": "Bugunga kelganlarini eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Version two, from the beginning", "ru": "Второй вариант, с самого начала", "uz": "Ikkinchi variant, boshidan" },
+   "do": {
+    "en": "Don’t repair the first one. Put it beside you and start again. The second time you see the decisions you made without noticing, and most of them can be better.",
+    "ru": "Не чините первый вариант. Поставьте его рядом и начните заново. Во второй раз видны решения, которые вы приняли не заметив, и многие из них можно улучшить.",
+    "uz": "Birinchisini tuzatib o‘tirmang. Uni yoningizga qo‘ying va qaytadan boshlang. Ikkinchi safar sezmasdan qabul qilgan qarorlaringiz ko‘rinadi va ko‘pini yaxshilash mumkin bo‘ladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Make the next part, better than last time", "ru": "Сделать следующую часть лучше, чем в прошлый раз", "uz": "Keyingi qismni o‘tgan safardan yaxshiroq yasash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Show it", "ru": "Показать", "uz": "Ko‘rsatish" },
+   "do": {
+    "en": "Give it to somebody it was made for and watch without explaining. Where they hesitate, the thing has not said it clearly enough. You no longer see that yourself.",
+    "ru": "Дайте вещь тому, для кого она сделана, и смотрите, ничего не объясняя. Там, где человек замешкался, что-то сделано недостаточно понятно. Сами вы этого уже не видите.",
+    "uz": "Uni kim uchun yasagan bo‘lsangiz, o‘shanga bering va tushuntirmasdan kuzating. U ikkilangan joyda nimadir yetarlicha aniq emas. Siz o‘zingiz buni endi ko‘rmaysiz."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Show it to one person and say nothing", "ru": "Показать одному человеку и промолчать", "uz": "Bir kishiga ko‘rsatib, indamay turish" }, "to": "page" },
+    { "do": { "en": "Tell how it is made and why this way", "ru": "Рассказать, как это сделано и почему именно так", "uz": "Qanday yasalganini va nega aynan shundayligini aytib berish" }, "to": "explain" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The smallest version", "ru": "Самый маленький вариант", "uz": "Eng kichik variant" },
+   "put": [
+    { "en": "I want to make … It is for … and it must at least …", "ru": "Я хочу сделать … Это для …, и вещь должна как минимум …", "uz": "Men … yasamoqchiman. Bu … uchun, u kamida … bo‘lishi kerak." },
+    { "en": "What can I take away so that it is still that thing?", "ru": "Что можно убрать, чтобы вещь осталась собой?", "uz": "Nimani olib tashlasam ham, u baribir o‘sha narsa bo‘lib qoladi?" },
+    {
+     "tool": "order",
+     "data": {
+      "title": { "en": "From what must be there to what can wait", "ru": "От обязательного к тому, что подождёт", "uz": "Shart bo‘lganidan kutib tura oladiganigacha" },
+      "items": ["", "", "", "", ""]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "Finished means", "ru": "Что значит «готово»", "uz": "Tayyor degani nima" },
+   "put": [
+    { "en": "I will call version one finished when anybody can see that …", "ru": "Первый вариант готов, когда любой увидит, что …", "uz": "Istalgan odam … ekanini ko‘ra olsa, birinchi variant tayyor." },
+    { "todo": { "en": "Choose the day when it has to be finished", "ru": "Назначить день, к которому он должен быть готов", "uz": "U tayyor bo‘lishi kerak bo‘lgan kunni belgilash" } },
+    { "todo": { "en": "Put out everything I need for the first hour", "ru": "Приготовить всё, что нужно для первого часа", "uz": "Birinchi soat uchun kerakli hamma narsani tayyorlab qo‘yish" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The work, day by day", "ru": "Работа, день за днём", "uz": "Ish, kunma-kun" },
+   "put": [
+    {
+     "tool": "log",
+     "data": {
+      "title": { "en": "Version one", "ru": "Первый вариант", "uz": "Birinchi variant" },
+      "aim": { "en": "Every day something you can see or touch", "ru": "Каждый день что-то, что можно увидеть или потрогать", "uz": "Har kuni ko‘rsa yoki ushlasa bo‘ladigan biror narsa" },
+      "rows": []
+     }
+    },
+    { "en": "Good ideas that come on the way. They wait here for version two: …", "ru": "Хорошие мысли, которые приходят по дороге. Они ждут здесь второго варианта: …", "uz": "Yo‘l-yo‘lakay kelgan yaxshi fikrlar. Ular shu yerda ikkinchi variantni kutadi: …" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Where I got stuck", "ru": "Где работа застревала", "uz": "Qayerda to‘xtab qoldim" },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "What stopped me", "ru": "Что остановило", "uz": "Meni nima to‘xtatdi" },
+       { "en": "How I got past it", "ru": "Как удалось пройти", "uz": "Qanday o‘tib ketdim" },
+       { "en": "Do I understand why it worked?", "ru": "Понятно ли, почему сработало?", "uz": "Nega ish berganini tushunamanmi?" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Three places I got through by luck", "ru": "Три места, где мне просто повезло", "uz": "Omad bilan o‘tib ketgan uchta joyim" },
+   "put": [
+    { "en": "Which part would I be afraid to touch, in case it stops working?", "ru": "Какую часть мне страшно трогать, вдруг всё перестанет работать?", "uz": "Ishdan chiqib qolmasin deb, qaysi qismga tegishga qo‘rqaman?" },
+    { "en": "What did I copy without knowing why? What would happen if I did it differently?", "ru": "Что сделано по чужому образцу без понимания? Что будет, если сделать иначе?", "uz": "Nimani sababini bilmay ko‘chirdim? Boshqacha qilsam, nima bo‘ladi?" },
+    { "todo": { "en": "Try each of the three on a scrap piece, away from the real thing", "ru": "Попробовать каждое из трёх на черновом куске, отдельно от самой вещи", "uz": "Uchalasini ham asl ishdan alohida, qoralama bo‘lakda sinab ko‘rish" } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "How it holds together", "ru": "На чём всё держится", "uz": "Hammasi nimaga tayanib turibdi" },
+   "put": [
+    { "en": "Draw your thing from the inside, from memory. What rests on what?", "ru": "Нарисуйте свою вещь изнутри, по памяти. Что на что опирается?", "uz": "Yasagan narsangizni ichidan, yoddan chizing. Nima nimaga tayanadi?" },
+    { "tool": "sketch" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Version two, on an empty table", "ru": "Второй вариант, на пустом столе", "uz": "Ikkinchi variant, bo‘sh stolda" },
+   "put": [
+    { "en": "What do I keep, what do I drop, and what do I do in a different order this time?", "ru": "Что оставить, от чего отказаться и что на этот раз делать в другом порядке?", "uz": "Nimani qoldiraman, nimadan voz kechaman va bu safar nimani boshqa tartibda qilaman?" },
+    { "todo": { "en": "Start with the part that was weakest", "ru": "Начать с самой слабой части", "uz": "Eng zaif chiqqan qismdan boshlash" } },
+    { "todo": { "en": "Take one idea from the waiting list, not all of them", "ru": "Взять из списка ожидания одну мысль, а не все", "uz": "Kutib turgan fikrlardan hammasini emas, bittasini olish" } },
+    { "todo": { "en": "Put both versions side by side and name three differences", "ru": "Поставить оба варианта рядом и назвать три отличия", "uz": "Ikkala variantni yonma-yon qo‘yib, uchta farqini aytish" } }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": { "en": "Watching somebody use it", "ru": "Смотрю, как этим пользуются", "uz": "Kimdir foydalanishini kuzataman" },
+   "put": [
+    { "en": "What did they try first? Where did they stop? What did they ask?", "ru": "Что человек попробовал сначала? Где остановился? О чём спросил?", "uz": "U avval nimani sinab ko‘rdi? Qayerda to‘xtadi? Nimani so‘radi?" },
+    { "en": "Which one change would have spared them that question?", "ru": "Какая одна перемена избавила бы его от этого вопроса?", "uz": "Qaysi bitta o‘zgarish uni bu savoldan xalos qilardi?" }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": { "en": "What I can do now", "ru": "Что я теперь умею", "uz": "Endi nima qila olaman" },
+   "put": [
+    { "en": "For version one I needed help with … For version two I no longer did, because …", "ru": "В первый раз мне нужна была помощь, чтобы … Во второй раз уже нет, потому что …", "uz": "Birinchi safar … uchun yordam kerak bo‘lgan edi. Ikkinchi safar kerak bo‘lmadi, chunki …" },
+    { "tool": "explain" },
+    { "en": "The next thing I make should ask me to learn …", "ru": "Следующая вещь должна научить меня …", "uz": "Keyingi ishim menga … o‘rgatishi kerak." }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The plan grows faster than the thing. When a new wish turns up, write it on the list for version two and go back to the part you were on.",
+  "ru": "Замысел растёт быстрее, чем сама вещь. Когда появляется новое желание, запишите его для второго варианта и вернитесь к той части, которую делали.",
+  "uz": "Reja ishning o‘zidan tezroq kattalashadi. Yangi istak paydo bo‘lsa, uni ikkinchi variant uchun yozib qo‘ying va qilib turgan qismingizga qayting."
+ },
+ "signs": {
+  "en": "There are two finished versions in front of you, and you can say for each difference why you made it.",
+  "ru": "Перед вами два готовых варианта, и о каждом отличии вы можете сказать, зачем оно.",
+  "uz": "Oldingizda ikkita tayyor variant turibdi va har bir farqni nega qilganingizni ayta olasiz."
+ },
+ "next": ["ladder", "copy-a-master", "in-front-of-people"]
+}

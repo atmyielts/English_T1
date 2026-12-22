@@ -3,11 +3,11 @@
 // Run: node apps/noeos/test/two-devices.mjs
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
-import { ann, as, ben, db, later, noeos, plans, rpc } from './db.mjs';
+import { ann, as, ben, db, later, noeos, plans, plus, rpc, subscription } from './db.mjs';
 
 const URL_ = 'http://127.0.0.1:5298', APP = 'http://127.0.0.1:5212', root = fileURLToPath(new URL('..', import.meta.url));
 process.env.VITE_SUPABASE_URL = URL_; process.env.VITE_SUPABASE_ANON_KEY = 'test-only';
-await db.exec(noeos); await db.exec(plans);
+await db.exec(noeos); await db.exec(plans); await db.exec(subscription); for (const who of [ann, ben]) await plus(who, '30 days');
 const { chromium } = createRequire(import.meta.url)('playwright'), { createServer } = await import('vite');
 const server = await createServer({ root, configFile: `${root}/vite.config.ts`, cacheDir: 'node_modules/.vite-two-devices', server: { port: 5212, strictPort: true, hmr: false, host: '127.0.0.1' }, logLevel: 'error' }); await server.listen();
 const browser = await chromium.launch(), calls = []; let failed = 0, passed = 0; const bad = [];

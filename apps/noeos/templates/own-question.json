@@ -1,0 +1,169 @@
+{
+ "id": "own-question",
+ "group": "make",
+ "minutes": 35,
+ "length": { "en": "two to four weeks", "ru": "от двух до четырёх недель", "uz": "ikki haftadan to‘rt haftagacha" },
+ "name": { "en": "Answer a question of your own", "ru": "Ответить на свой вопрос", "uz": "O‘z savolingizga javob topish" },
+ "what": {
+  "en": "You sharpen a question, look for people who answer it differently, weigh what each of them stands on, and give an answer you can defend.",
+  "ru": "Вы оттачиваете вопрос, находите тех, кто отвечает на него по-разному, взвешиваете, на что каждый опирается, и даёте ответ, который можете защитить.",
+  "uz": "Savolni aniqlashtirasiz, unga har xil javob berganlarni topasiz, har biri nimaga tayanganini tarozida tortasiz va himoya qila oladigan javob berasiz."
+ },
+ "when": {
+  "en": "Something won’t leave you alone, and everybody you ask says something else.",
+  "ru": "Что-то не даёт вам покоя, а каждый, кого ни спросишь, говорит своё.",
+  "uz": "Bir savol tinchlik bermaydi, kimdan so‘rasangiz, har xil gapiradi."
+ },
+ "for": [
+  { "en": "Why an empire fell", "ru": "Почему пала империя", "uz": "Nega bir imperiya quladi" },
+  { "en": "Whether to skip breakfast", "ru": "Нужно ли завтракать", "uz": "Nonushta qilish shartmi" },
+  { "en": "How to heat an old house", "ru": "Чем отапливать старый дом", "uz": "Eski uyni qanday isitish kerak" },
+  { "en": "Who really wrote a book", "ru": "Кто на самом деле написал книгу", "uz": "Kitobni aslida kim yozgan" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Sharpen the question", "ru": "Отточить вопрос", "uz": "Savolni aniqlashtirish" },
+   "do": {
+    "en": "Turn what bothers you into a question with at least two possible answers. If no answer could turn out to be wrong, it is still a topic, and one can read about a topic for ever.",
+    "ru": "Превратите то, что вас занимает, в вопрос, на который есть хотя бы два возможных ответа. Если ни один ответ не может оказаться неверным, это пока тема, а о теме можно читать вечно.",
+    "uz": "Sizni qiziqtirgan narsani kamida ikki xil javobi bo‘lishi mumkin bo‘lgan savolga aylantiring. Hech qaysi javob xato chiqishi mumkin bo‘lmasa, bu hali mavzu, mavzu haqida esa umrbod o‘qish mumkin."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Rewrite the question so that it gets smaller", "ru": "Переписать вопрос так, чтобы он стал уже", "uz": "Savolni torroq qilib qayta yozish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Look for disagreement", "ru": "Искать несогласие", "uz": "Kelishmovchilikni qidirish" },
+   "do": {
+    "en": "Find careful people who answer differently. Five sources that agree may all have copied one. The place where two good ones part is where the question really lives.",
+    "ru": "Найдите серьёзных авторов, которые отвечают по-разному. Пять согласных источников могли списать у одного. А там, где расходятся два хороших, и живёт ваш вопрос.",
+    "uz": "Har xil javob beradigan jiddiy mualliflarni toping. Bir-biriga qo‘shilgan beshta manba bitta joydan ko‘chirgan bo‘lishi mumkin. Ikkita yaxshi manba ajralgan joyda esa savolingizning o‘zagi yotadi."
+   },
+   "until": { "by": "ideas", "n": 8 },
+   "day": [
+    { "do": { "en": "Read one source with your question beside it", "ru": "Прочитать один источник, держа вопрос перед глазами", "uz": "Savolni yoningizga qo‘yib, bitta manbani o‘qish" }, "to": "page" },
+    { "do": { "en": "Close it and write what it answers", "ru": "Закрыть и записать, какой ответ он даёт", "uz": "Uni yopib, qanday javob berishini yozish" }, "to": "close" }
+   ]
+  },
+  {
+   "name": { "en": "Weigh, don’t count", "ru": "Взвешивать, а не считать", "uz": "Sanash emas, tortish" },
+   "do": {
+    "en": "For each answer ask how they know it. Did they see it, measure it, hear it from someone, or only think it likely? One answer that stands on something firm is worth more than ten that repeat each other.",
+    "ru": "О каждом ответе спросите: откуда это известно? Автор это видел, измерил, от кого-то услышал или просто считает вероятным? Один ответ на твёрдой основе весит больше десяти, повторяющих друг друга.",
+    "uz": "Har bir javob haqida so‘rang: buni qayerdan bilishadi? O‘zi ko‘rganmi, o‘lchaganmi, birovdan eshitganmi yoki shunchaki taxmin qilyaptimi? Mustahkam asosi bor bitta javob bir-birini takrorlagan o‘ntasidan og‘irroq."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Put one source on the scales", "ru": "Положить один источник на весы", "uz": "Bitta manbani tarozidan o‘tkazish" }, "to": "page" },
+    { "do": { "en": "Bring back what is due today", "ru": "Вспомнить то, что пришло на сегодня", "uz": "Bugunga kelganlarini eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "An answer you can defend", "ru": "Ответ, который можно защитить", "uz": "Himoya qilsa bo‘ladigan javob" },
+   "do": {
+    "en": "Write your answer in one paragraph, say how sure you are, and name what would change your mind. An answer that nothing could change is a habit, not a finding.",
+    "ru": "Напишите ответ одним абзацем, скажите, насколько вы уверены, и назовите, что заставило бы вас передумать. Ответ, который ничто не может изменить, это привычка, а не вывод.",
+    "uz": "Javobingizni bitta xatboshida yozing, qanchalik ishonchingiz komilligini ayting va nima fikringizni o‘zgartirishi mumkinligini ko‘rsating. Hech narsa o‘zgartira olmaydigan javob xulosa emas, odatdir."
+   },
+   "until": { "by": "tries", "kind": "explain", "n": 3 },
+   "day": [
+    { "do": { "en": "Defend your answer aloud", "ru": "Защитить свой ответ вслух", "uz": "Javobingizni ovoz chiqarib himoya qilish" }, "to": "explain" },
+    { "do": { "en": "Mend the place where you hesitated", "ru": "Поправить место, где вы запнулись", "uz": "Ikkilanib qolgan joyingizni tuzatish" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "My question, written three times", "ru": "Мой вопрос, записанный трижды", "uz": "Savolim, uch marta yozilgan" },
+   "put": [
+    { "en": "The way it came to me: …", "ru": "Как он пришёл мне в голову: …", "uz": "Xayolimga qanday kelgan bo‘lsa, shunday: …" },
+    { "en": "What exactly do I mean by its biggest word? Written again with that word made clear: …", "ru": "Что именно я имею в виду под самым большим словом в нём? Тот же вопрос, где это слово уточнено: …", "uz": "Undagi eng katta so‘z bilan aynan nimani nazarda tutyapman? O‘sha so‘z aniqlashtirilgan savol: …" },
+    { "en": "Now with a when, a where or a for whom: …", "ru": "Теперь с указанием когда, где или для кого: …", "uz": "Endi qachon, qayerda yoki kim uchun ekani bilan: …" }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "What I think before I look", "ru": "Что я думаю, пока не искал", "uz": "Qidirishdan oldin nima deb o‘ylayman" },
+   "put": [
+    { "en": "Today I would answer … How sure am I: a little, fairly, very?", "ru": "Мой ответ на сегодня: … Насколько он надёжен: слабо, прилично, очень?", "uz": "Bugun shunday javob bergan bo‘lardim: … Bunga qanchalik ishonaman: ozroq, durustgina, juda qattiq?" },
+    { "en": "Which answer would I be sorry to find? I will be too strict with everything that speaks for it.", "ru": "Какой ответ меня огорчит? К доводам в его пользу я буду слишком придираться.", "uz": "Qaysi javob chiqsa, xafa bo‘laman? Uni qo‘llaydigan dalillarga haddan ortiq qattiqqo‘l bo‘lib qolishim mumkin." }
+   ]
+  },
+  {
+   "stage": 1,
+   "chapters": true,
+   "or": [
+    { "en": "The usual answer, at its best", "ru": "Обычный ответ в лучшем изложении", "uz": "Odatdagi javob, eng yaxshi bayonida" },
+    { "en": "A source that contradicts it", "ru": "Источник, который с ним не согласен", "uz": "Unga qarshi chiqadigan manba" },
+    { "en": "A source that says it depends", "ru": "Источник, который отвечает «смотря в каком случае»", "uz": "«Vaziyatga qarab» deydigan manba" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The place where they part", "ru": "Место, где они расходятся", "uz": "Ular ajraladigan joy" },
+   "put": [
+    { "en": "Up to which point do they all agree?", "ru": "До какого места все они согласны?", "uz": "Qaysi joygacha hammasi bir fikrda?" },
+    { "en": "After that, do they disagree about what happened, about what a word means, or about what matters more?", "ru": "А дальше о чём спор: о фактах, о значении слова или о том, что важнее?", "uz": "Undan keyin nima haqida tortishadi: nima bo‘lgani haqidami, so‘zning ma’nosi haqidami yoki nima muhimroq ekani haqidami?" },
+    { "todo": { "en": "Follow one claim back to the person who said it first", "ru": "Проследить одно утверждение до того, кто сказал это первым", "uz": "Bitta gapning iziga tushib, uni birinchi aytgan odamgacha borish" } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The scales", "ru": "Весы", "uz": "Tarozi" },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Source", "ru": "Источник", "uz": "Manba" },
+       { "en": "Its answer", "ru": "Его ответ", "uz": "Javobi" },
+       { "en": "How it knows", "ru": "Откуда это известно", "uz": "Buni qayerdan biladi" },
+       { "en": "What it leaves out", "ru": "О чём молчит", "uz": "Nimani aytmaydi" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+     }
+    },
+    { "en": "Who would gain if everybody believed this? That doesn’t make it false, but it is a reason to look twice.", "ru": "Кому выгодно, чтобы все в это верили? Это ещё не делает ответ ложным, но проверить его стоит дважды.", "uz": "Hamma bunga ishonsa, kimga foyda? Bu javobni yolg‘onga chiqarmaydi, lekin ikki marta tekshirishga arziydi." }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The best case against me", "ru": "Лучшие доводы против меня", "uz": "Menga qarshi eng kuchli dalillar" },
+   "put": [
+    { "en": "Write the other side so well that somebody who holds it would say: yes, that is what I mean.", "ru": "Изложите другую сторону так, чтобы её сторонник сказал: да, именно это я и имею в виду.", "uz": "Boshqa tomonning fikrini shunday yozingki, uning tarafdori: ha, aynan shuni aytmoqchiman, desin." },
+    { "tool": "argue" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "My answer", "ru": "Мой ответ", "uz": "Mening javobim" },
+   "put": [
+    { "en": "I think that …, because … The strongest thing against it is …, and still …", "ru": "Я считаю, что …, потому что … Самое сильное возражение: … И всё же …", "uz": "Menimcha, …, chunki … Bunga qarshi eng kuchli dalil: … Shunday bo‘lsa ham, …" },
+    { "en": "I am surest about … and least sure about …", "ru": "Самое надёжное в моём ответе: … Самое шаткое: …", "uz": "Eng ishonchim komil joyi: … Eng kam ishonganim: …" },
+    { "tool": "explain" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "What would change my mind", "ru": "Что заставило бы меня передумать", "uz": "Fikrimni nima o‘zgartirardi" },
+   "put": [
+    { "en": "I would give this answer up if I saw …", "ru": "Я откажусь от этого ответа, если увижу …", "uz": "Agar … ko‘rsam, bu javobimdan qaytaman." },
+    { "en": "How far has my answer moved from what I thought on the first day, and what moved it?", "ru": "Как далеко мой ответ ушёл от записи первого дня и что его сдвинуло?", "uz": "Javobim birinchi kundagi fikrimdan qanchalik uzoqlashdi va uni nima siljitdi?" },
+    { "todo": { "en": "Write down the new question this one has left behind", "ru": "Записать новый вопрос, который остался после этого", "uz": "Bu savoldan keyin qolgan yangi savolni yozib qo‘yish" } }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You keep collecting what agrees with you, and it feels like proof. When three sources in a row say the same, the next one must come from the other side.",
+  "ru": "Вы собираете то, что с вами согласно, и это кажется доказательством. Если три источника подряд говорят одно и то же, следующий ищите на другой стороне.",
+  "uz": "Fikringizga qo‘shiladigan narsalarni yig‘averasiz va bu isbotdek tuyuladi. Ketma-ket uchta manba bir xil gapirsa, keyingisini albatta boshqa tomondan qidiring."
+ },
+ "signs": {
+  "en": "You can state the view you reject so fairly that its supporter has nothing to add. And you know which fact would make you change yours.",
+  "ru": "Вы излагаете мнение, с которым не согласны, так честно, что его стороннику нечего добавить. И знаете, какой факт заставил бы вас изменить своё.",
+  "uz": "O‘zingiz rad etgan fikrni shunchalik halol aytasizki, tarafdori qo‘shimcha qila olmaydi. O‘z fikringizni qaysi dalil o‘zgartirishini ham bilasiz."
+ },
+ "next": ["hard-text", "written-answers", "teach-back"]
+}

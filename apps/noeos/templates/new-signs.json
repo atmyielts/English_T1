@@ -1,0 +1,601 @@
+{
+ "id": "new-signs",
+ "group": "language",
+ "minutes": 15,
+ "length": {
+  "en": "two to six weeks, depending on how many signs there are",
+  "ru": "от двух до шести недель, смотря сколько знаков",
+  "uz": "ikki haftadan olti haftagacha, belgilar soniga qarab"
+ },
+ "name": {
+  "en": "A new script or notation",
+  "ru": "Новое письмо или система знаков",
+  "uz": "Yangi yozuv yoki belgilar"
+ },
+ "what": {
+  "en": "You learn the signs five at a time, find the one feature that separates the similar ones, write them from memory and end up reading whole groups.",
+  "ru": "Вы учите знаки по пять, находите одну черту, которая отличает похожие, пишете их по памяти и в конце читаете целыми группами.",
+  "uz": "Belgilarni beshtadan o‘rganasiz, o‘xshashlarini ajratib turadigan bitta farqni topasiz, yoddan yozasiz va oxirida butun guruhlab o‘qiysiz."
+ },
+ "when": {
+  "en": "You look at a line and have to work out every single sign.",
+  "ru": "Вы смотрите на строку и разбираете каждый знак по отдельности.",
+  "uz": "Satrga qaraysiz-u, har bir belgini alohida-alohida o‘ylab topasiz."
+ },
+ "for": [
+  {
+   "en": "The script of a new language",
+   "ru": "Письменность нового языка",
+   "uz": "Yangi tilning yozuvi"
+  },
+  {
+   "en": "Musical notes",
+   "ru": "Ноты",
+   "uz": "Notalar"
+  },
+  {
+   "en": "Chess notation",
+   "ru": "Шахматная запись",
+   "uz": "Shaxmat yozuvi"
+  },
+  {
+   "en": "Circuit diagrams",
+   "ru": "Электрические схемы",
+   "uz": "Elektr sxemalari"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Look for the system",
+    "ru": "Найти систему",
+    "uz": "Tizimini topish"
+   },
+   "do": {
+    "en": "Signs are seldom a heap of unrelated pictures. Usually a few parts are used again and again, and place or size means something too. Once you see that, much less is left to learn by heart.",
+    "ru": "Знаки редко бывают кучей случайных картинок. Обычно несколько частей повторяются снова и снова, а место и размер тоже что-то значат. Когда это видно, заучивать остаётся намного меньше.",
+    "uz": "Belgilar kamdan-kam hollarda bir-biriga aloqasiz rasmlar uyumi bo‘ladi. Odatda bir necha qism qayta-qayta ishlatiladi, o‘rni va kattaligi ham nimanidir bildiradi. Buni ko‘rgach, yodlaydigan narsa ancha kamayadi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Look at a full page and mark what repeats",
+      "ru": "Рассмотреть целую страницу и отметить, что повторяется",
+      "uz": "Butun sahifani ko‘zdan kechirib, takrorlanganini belgilash"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Five at a time, both ways",
+    "ru": "По пять, в обе стороны",
+    "uz": "Beshtadan, ikki tomonga"
+   },
+   "do": {
+    "en": "From the sign to its meaning is one skill, from the meaning to the sign is another. Practise both from the first five on, and always mix in the old ones. Otherwise you know them only in the order in which you learned them.",
+    "ru": "Узнать, что значит знак, и вспомнить знак по значению: это два разных умения. Тренируйте оба с первой же пятёрки и всегда подмешивайте старые знаки. Иначе вы будете знать их только в том порядке, в каком учили.",
+    "uz": "Belgidan ma’noga o‘tish bir mahorat, ma’nodan belgiga o‘tish boshqasi. Birinchi beshtadanoq ikkalasini mashq qiling va doim eskilarini aralashtiring. Aks holda ularni faqat o‘rgangan tartibingizda bilasiz."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 60
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "Add five new signs, if yesterday’s are firm",
+      "ru": "Добавить пять новых знаков, если вчерашние держатся",
+      "uz": "Kechagilari mustahkam bo‘lsa, beshta yangi belgi qo‘shish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The ones that look alike",
+    "ru": "Похожие знаки",
+    "uz": "O‘xshash belgilar"
+   },
+   "do": {
+    "en": "Most misreadings happen between a few pairs. Put the two side by side and look for the one feature that decides. As long as you only have a feeling for it, you will guess. When you can name it, you will know.",
+    "ru": "Чаще всего ошибка случается между несколькими парами. Поставьте два знака рядом и найдите одну черту, которая всё решает. Пока это только ощущение, вы угадываете. Когда можете её назвать, знаете.",
+    "uz": "Ko‘pincha xato bir nechta juftlik orasida bo‘ladi. Ikkalasini yonma-yon qo‘ying va hammasini hal qiladigan bitta farqni toping. U faqat sezgi bo‘lib tursa, taxmin qilasiz. Uni so‘z bilan ayta olsangiz, bilasiz."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "use",
+    "n": 20
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Take one pair and sort a mixed row of them",
+      "ru": "Взять одну пару и разобрать перемешанный ряд",
+      "uz": "Bitta juftlikni olib, aralash qatorni ajratish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do ten mixed problems",
+      "ru": "Решить десять заданий вперемешку",
+      "uz": "O‘nta aralash topshiriqni bajarish"
+     },
+     "to": "mixed"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Out of my own hand",
+    "ru": "Своей рукой",
+    "uz": "O‘z qo‘lim bilan"
+   },
+   "do": {
+    "en": "The hand notices what the eye skips: where a line begins, what is longer, what touches and what doesn’t. Even if you will only ever read these signs, a few days of writing make the reading surer.",
+    "ru": "Рука замечает то, что глаз пропускает: откуда начинается линия, что длиннее, что касается, а что нет. Даже если вам нужно только читать, несколько дней письма сделают чтение увереннее.",
+    "uz": "Ko‘z o‘tkazib yuborgan narsani qo‘l sezadi: chiziq qayerdan boshlanadi, nima uzunroq, nima tegib turadi, nima tegmaydi. Bu belgilarni faqat o‘qisangiz ham, bir necha kun yozish o‘qishni ishonchliroq qiladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Draw five signs from memory and compare",
+      "ru": "Нарисовать пять знаков по памяти и сравнить",
+      "uz": "Beshta belgini yoddan chizib, solishtirish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Whole groups, at speed",
+    "ru": "Целыми группами, быстро",
+    "uz": "Butun guruhlab, tez"
+   },
+   "do": {
+    "en": "Someone who reads well sees not signs but the groups that turn up all the time. Learn the most frequent ones as one picture. Speed comes from there, and not from hurrying.",
+    "ru": "Кто читает хорошо, видит не знаки, а группы, которые встречаются постоянно. Запоминайте самые частые как одну картинку. Скорость берётся отсюда, а не из спешки.",
+    "uz": "Yaxshi o‘qiydigan odam alohida belgilarni emas, doim uchraydigan guruhlarni ko‘radi. Eng ko‘p uchraydiganlarini bitta rasmdek eslab qoling. Tezlik shoshilishdan emas, shundan keladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Read the same line three times, then a new one",
+      "ru": "Прочитать одну строку трижды, потом новую",
+      "uz": "Bitta satrni uch marta, keyin yangisini o‘qish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "What the signs are built from",
+    "ru": "Из чего построены знаки",
+    "uz": "Belgilar nimadan tuzilgan"
+   },
+   "put": [
+    {
+     "en": "Which part comes back in many signs? What changes when a sign stands higher, is turned round, filled in or given a dot?",
+     "ru": "Какая часть повторяется во многих знаках? Что меняется, если знак стоит выше, повёрнут, закрашен или получил точку?",
+     "uz": "Qaysi qism ko‘p belgilarda takrorlanadi? Belgi yuqoriroqda tursa, burilsa, ichi bo‘yalsa yoki nuqta qo‘yilsa, nima o‘zgaradi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "The part or the change",
+        "ru": "Часть или изменение",
+        "uz": "Qism yoki o‘zgarish"
+       },
+       {
+        "en": "Where I found it",
+        "ru": "Где встретилось",
+        "uz": "Qayerda uchradi"
+       },
+       {
+        "en": "What it tells me",
+        "ru": "Что оно мне говорит",
+        "uz": "U menga nimani aytadi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "How a line is read",
+    "ru": "Как читается строка",
+    "uz": "Satr qanday o‘qiladi"
+   },
+   "put": [
+    {
+     "en": "Where do I begin and which way do I go? Are there things that are read at the same time? Does a sign change when it stands beside a certain other one?",
+     "ru": "Откуда начинать и в какую сторону идти? Есть ли то, что читается одновременно? Меняется ли знак рядом с каким-то другим?",
+     "uz": "Qayerdan boshlayman va qaysi tomonga yuraman? Bir vaqtda o‘qiladigan narsalar bormi? Belgi boshqa bir belgi yonida turganda o‘zgaradimi?"
+    },
+    {
+     "todo": {
+      "en": "How many signs there are, and which I meet most",
+      "ru": "Сколько всего знаков и какие встречаются чаще всего",
+      "uz": "Jami nechta belgi bor va qaysilari eng ko‘p uchraydi"
+     }
+    },
+    {
+     "todo": {
+      "en": "One real line that I want to read at the end",
+      "ru": "Одна настоящая строка, которую я хочу прочитать в конце",
+      "uz": "Oxirida o‘qimoqchi bo‘lgan bitta haqiqiy satr"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "The first five",
+    "ru": "Первые пять",
+    "uz": "Birinchi beshta"
+   },
+   "put": [
+    {
+     "en": "Not in the usual order. First the ones I meet most, and never two that look alike on the same day. If I can’t type a sign, I draw it below and give it a number.",
+     "ru": "Не в обычном порядке. Сначала те, что встречаются чаще, и никогда два похожих в один день. Если знак не набрать, рисую его ниже и даю номер.",
+     "uz": "Odatdagi tartibda emas. Avval eng ko‘p uchraydiganlari, bir kunda hech qachon ikkita o‘xshashi emas. Belgini klaviaturada yozib bo‘lmasa, pastda chizaman va raqam qo‘yaman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "The sign or its number",
+        "ru": "Знак или его номер",
+        "uz": "Belgi yoki uning raqami"
+       },
+       {
+        "en": "What it stands for",
+        "ru": "Что он обозначает",
+        "uz": "U nimani bildiradi"
+       },
+       {
+        "en": "What reminds me of it",
+        "ru": "Что помогает вспомнить",
+        "uz": "Eslashga nima yordam beradi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "tool": "sketch"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "The other way round",
+    "ru": "В обратную сторону",
+    "uz": "Teskari tomonga"
+   },
+   "put": [
+    {
+     "en": "The meaning goes on the front, the sign on the back. I write or draw before I turn the card. Which signs do I recognise but can’t bring to paper?",
+     "ru": "Значение на лицевой стороне, знак на обороте. Сначала пишу или рисую, потом переворачиваю. Какие знаки я узнаю, но не могу изобразить?",
+     "uz": "Old tomonga ma’nosi, orqasiga belgining o‘zi. Avval yozaman yoki chizaman, keyin kartani aylantiraman. Qaysi belgilarni taniyman-u, qog‘ozga tushirolmayman?"
+    },
+    {
+     "tool": "cards",
+     "data": {
+      "cards": [
+       {
+        "front": "",
+        "back": ""
+       },
+       {
+        "front": "",
+        "back": ""
+       },
+       {
+        "front": "",
+        "back": ""
+       },
+       {
+        "front": "",
+        "back": ""
+       },
+       {
+        "front": "",
+        "back": ""
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Pairs I mix up",
+    "ru": "Пары, которые я путаю",
+    "uz": "Men adashtiradigan juftliklar"
+   },
+   "put": [
+    {
+     "en": "Where must I look first to be sure? And what would go wrong if I took one for the other?",
+     "ru": "Куда смотреть сначала, чтобы не сомневаться? И что пойдёт не так, если принять один за другой?",
+     "uz": "Ishonch hosil qilish uchun avval qayeriga qarashim kerak? Birini ikkinchisi deb o‘ylasam, nima noto‘g‘ri ketadi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "One sign",
+        "ru": "Один знак",
+        "uz": "Bir belgi"
+       },
+       {
+        "en": "The one like it",
+        "ru": "Похожий на него",
+        "uz": "Unga o‘xshashi"
+       },
+       {
+        "en": "The feature that decides",
+        "ru": "Черта, которая решает",
+        "uz": "Hal qiladigan farq"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "tool": "twins"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "On an empty sheet",
+    "ru": "На чистом листе",
+    "uz": "Bo‘sh varaqda"
+   },
+   "put": [
+    {
+     "en": "I say what it means, draw it, and only then compare. Where does my line begin, and where should it? Which sign could be taken for another the way I write it?",
+     "ru": "Называю значение, рисую и только потом сравниваю. Откуда начинается моя линия и откуда должна? Какой знак в моём исполнении можно принять за другой?",
+     "uz": "Ma’nosini aytaman, chizaman va shundan keyingina solishtiraman. Chizig‘im qayerdan boshlanadi, aslida qayerdan boshlanishi kerak? Qaysi belgini men yozganda boshqasi deb o‘ylash mumkin?"
+    },
+    {
+     "tool": "sketch"
+    },
+    {
+     "todo": {
+      "en": "Someone who knows the signs has read what I wrote",
+      "ru": "Человек, который знает эти знаки, прочитал написанное мной",
+      "uz": "Bu belgilarni biladigan odam yozganimni o‘qidi"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": {
+    "en": "Groups I see as one",
+    "ru": "Группы, которые я вижу целиком",
+    "uz": "Men bir butun ko‘radigan guruhlar"
+   },
+   "put": [
+    {
+     "en": "Which signs keep turning up together? What does the group say as a whole, without taking it apart?",
+     "ru": "Какие знаки всё время встречаются вместе? Что говорит вся группа целиком, если её не разбирать?",
+     "uz": "Qaysi belgilar doim birga uchraydi? Guruh bo‘laklarga ajratmasdan butunligicha nimani aytadi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "The group",
+        "ru": "Группа",
+        "uz": "Guruh"
+       },
+       {
+        "en": "Where it turns up",
+        "ru": "Где встречается",
+        "uz": "Qayerda uchraydi"
+       },
+       {
+        "en": "What it says as a whole",
+        "ru": "Что говорит целиком",
+        "uz": "Butunligicha nimani aytadi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": {
+    "en": "The line I chose",
+    "ru": "Та самая строка",
+    "uz": "O‘sha men tanlagan satr"
+   },
+   "put": [
+    {
+     "en": "The one from the first day. What do I see at once now, and where do I still go sign by sign? Those places become my next groups.",
+     "ru": "Строка, выбранная в первый день. Что теперь видно сразу, а где я ещё иду по одному знаку? Из этих мест и получатся следующие группы.",
+     "uz": "Birinchi kuni tanlagan satrim. Endi nimani darrov ko‘raman, qayerda hali bittalab yuraman? Keyingi guruhlarim o‘sha joylardan chiqadi."
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "One minute of reading",
+       "ru": "Минута чтения",
+       "uz": "Bir daqiqa o‘qish"
+      },
+      "aim": {
+       "en": "Further than last time, with no more than two mistakes",
+       "ru": "Дальше, чем в прошлый раз, и не больше двух ошибок",
+       "uz": "O‘tgan safardan uzoqroq, ko‘pi bilan ikkita xato"
+      },
+      "rows": []
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You write a little help beside every sign, and from then on you read the help. Rub it out after the second day, starting with the signs you know best.",
+  "ru": "Вы подписываете подсказку к каждому знаку и дальше читаете уже подсказки. Сотрите их после второго дня, начиная со знаков, которые знаете лучше всего.",
+  "uz": "Har bir belgi yoniga kichik izoh yozasiz va shundan keyin belgini emas, izohni o‘qiysiz. Ikkinchi kundan keyin ularni o‘chiring, eng yaxshi biladigan belgilaringizdan boshlab."
+ },
+ "signs": {
+  "en": "You catch yourself reading something in passing, without having meant to. And when you misread, you can say which pair it was.",
+  "ru": "Вы замечаете, что прочитали что-то мимоходом, сами того не желая. А если ошиблись, можете сказать, какую пару перепутали.",
+  "uz": "Biror narsani yo‘l-yo‘lakay, o‘zingiz istamagan holda o‘qib qo‘yganingizni sezasiz. Adashsangiz ham, qaysi juftlikni chalkashtirganingizni ayta olasiz."
+ },
+ "next": [
+  "slow-then-fast",
+  "long-memory",
+  "any-language"
+ ]
+}

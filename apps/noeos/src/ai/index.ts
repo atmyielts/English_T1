@@ -16,11 +16,12 @@ export const useAi = () => useSyncExternalStore((f) => { heard.add(f); return ()
 /** How many answers from Schood's share are left today, once it is known. */
 export const leftToday = () => left;
 
-export type Trouble = 'agree' | 'sign_in' | 'slow' | 'day' | 'busy' | 'off' | 'key' | 'offline' | 'bad_input' | 'failed';
+export type Trouble = 'agree' | 'sign_in' | 'slow' | 'day' | 'plan' | 'busy' | 'off' | 'key' | 'offline' | 'bad_input' | 'failed';
 export class NoAnswer extends Error { code: Trouble; constructor(code: Trouble) { super(code); this.code = code; } }
 export const troubleSays = (c: Trouble): string => ({
   agree: '', sign_in: t('AI needs to know who is asking. Sign in with Schood, or connect an account of your own.'), slow: t('That was a lot of questions in one minute. Wait a moment.'), day: t('You have used today’s share of AI. It fills up again tomorrow. With an account of your own there is no such limit from us.'),
-  busy: t('The free AI is full right now. Try again later. Everything else works without it.'), off: t('AI is resting at the moment. Everything else works without it.'), key: t('Your AI account didn’t accept the connection. Connect it again in your settings.'), offline: t('There is no connection. AI needs one. Everything else works without it.'), bad_input: t('There is too little here to work with.'), failed: t('The answer that came back was not good enough to show you. Try once more.'),
+  plan: t('AI from Schood comes with a plan. You can also connect an account of your own.'),
+  busy: t('AI is full right now. Try again later. Everything else works without it.'), off: t('AI is resting at the moment. Everything else works without it.'), key: t('Your AI account didn’t accept the connection. Connect it again in your settings.'), offline: t('There is no connection. AI needs one. Everything else works without it.'), bad_input: t('There is too little here to work with.'), failed: t('The answer that came back was not good enough to show you. Try once more.'),
 }[c]);
 
 const wait = (s?: AbortSignal) => (s ? AbortSignal.any([s, AbortSignal.timeout(65_000)]) : AbortSignal.timeout(65_000));
@@ -40,7 +41,7 @@ async function schood<J extends JobName>(job: J, input: unknown, signal?: AbortS
   const said = await r.json().catch(() => ({})) as { result?: Output<J>; left?: number; code?: string };
   if (typeof said.left === 'number') { left = said.left; tell(); }
   if (r.ok && said.result) return said.result;
-  throw new NoAnswer((['sign_in', 'slow', 'day', 'busy', 'off', 'bad_input'] as const).find((c) => c === said.code) ?? 'failed');
+  throw new NoAnswer((['sign_in', 'slow', 'day', 'plan', 'busy', 'off', 'bad_input'] as const).find((c) => c === said.code) ?? 'failed');
 }
 export async function ask<J extends JobName>(job: J, input: unknown, signal?: AbortSignal): Promise<Output<J>> {
   if (!kept.yes) throw new NoAnswer('agree'); if (typeof navigator !== 'undefined' && navigator.onLine === false) throw new NoAnswer('offline');

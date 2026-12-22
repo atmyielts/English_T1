@@ -1,0 +1,157 @@
+{
+ "id": "examples-to-rule",
+ "group": "understand",
+ "minutes": 30,
+ "length": { "en": "about two weeks", "ru": "около двух недель", "uz": "taxminan ikki hafta" },
+ "name": { "en": "From examples to the rule", "ru": "От примеров к правилу", "uz": "Misollardan qoidaga" },
+ "what": {
+  "en": "You collect examples, sort them, and work out the rule yourself. Only then do you open the page where it is written.",
+  "ru": "Вы собираете примеры, раскладываете их и сами выводите правило. И только потом открываете страницу, где оно написано.",
+  "uz": "Misollar yig‘asiz, ularni saralaysiz va qoidani o‘zingiz chiqarasiz. Shundan keyingina u yozilgan sahifani ochasiz."
+ },
+ "when": {
+  "en": "You know the rule by heart and don’t notice when it applies.",
+  "ru": "Правило вы знаете наизусть, но не замечаете, когда оно нужно.",
+  "uz": "Qoidani yoddan bilasiz, lekin qachon kerakligini payqamaysiz."
+ },
+ "for": [
+  { "en": "Word endings", "ru": "Окончания слов", "uz": "So‘z qo‘shimchalari" },
+  { "en": "Chemical reactions", "ru": "Химические реакции", "uz": "Kimyoviy reaksiyalar" },
+  { "en": "Headlines people read", "ru": "Заголовки, которые читают", "uz": "O‘qiladigan sarlavhalar" },
+  { "en": "Court decisions", "ru": "Решения судов", "uz": "Sud qarorlari" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Collect before you judge", "ru": "Сначала собрать, потом судить", "uz": "Avval yig‘ish, keyin xulosa" },
+   "do": {
+    "en": "Bring together at least eight real examples and leave the rule unread. With two or three, almost any rule seems to fit.",
+    "ru": "Соберите не меньше восьми настоящих примеров, а правило пока не читайте. К двум-трём примерам подойдёт почти любое правило.",
+    "uz": "Kamida sakkizta haqiqiy misol yig‘ing, qoidani esa hozircha o‘qimang. Ikki-uchta misolga deyarli har qanday qoida to‘g‘ri kelaveradi."
+   },
+   "until": { "by": "ideas", "n": 8 },
+   "day": [
+    { "do": { "en": "Find two examples and keep them", "ru": "Найти два примера и сохранить", "uz": "Ikkita misol topib, saqlash" }, "to": "page" },
+    { "do": { "en": "Recall the ones you already have", "ru": "Вспомнить те, что уже есть", "uz": "Yig‘ilganlarini eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Sort them twice", "ru": "Разложить дважды", "uz": "Ikki marta saralash" },
+   "do": {
+    "en": "Put them into piles by what strikes you. Then mix them and sort by something else. The first sorting usually follows the surface. The second makes you look underneath.",
+    "ru": "Разложите примеры по тому, что бросается в глаза. Потом смешайте и разложите по другому признаку. В первый раз мы обычно смотрим на внешнее. Второй раз заставляет заглянуть глубже.",
+    "uz": "Misollarni ko‘zga tashlangan belgisiga qarab to‘plarga ajrating. Keyin aralashtirib, boshqa belgi bo‘yicha saralang. Birinchi safar odatda tashqi ko‘rinishga qaraymiz. Ikkinchisi chuqurroq qarashga majbur qiladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Sort the collection by one thing", "ru": "Разложить примеры по одному признаку", "uz": "Misollarni bitta belgi bo‘yicha saralash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Guess, and bet on it", "ru": "Предположить и проверить", "uz": "Taxmin qilib, sinab ko‘rish" },
+   "do": {
+    "en": "Write your rule, however rough. Before you open each new example, say what it will look like. A rule that never risks being wrong tells you nothing.",
+    "ru": "Запишите своё правило, пусть грубое. Прежде чем открыть новый пример, скажите, каким он будет. Правило, которое ничем не рискует, ничего не говорит.",
+    "uz": "Qoidangizni yozing, xomroq bo‘lsa ham. Har bir yangi misolni ochishdan oldin u qanday bo‘lishini ayting. Xato chiqish xavfi yo‘q qoida hech narsa demaydi."
+   },
+   "until": { "by": "tries", "kind": "use", "n": 8 },
+   "day": [
+    { "do": { "en": "Predict one new example, then look", "ru": "Предсказать новый пример и посмотреть", "uz": "Yangi misolni oldindan aytib, keyin qarash" }, "to": "page" },
+    { "do": { "en": "Try the rule in practice", "ru": "Испытать правило на заданиях", "uz": "Qoidani mashqda sinash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Hunt for the one that doesn’t fit", "ru": "Искать то, что не подходит", "uz": "Mos kelmaydiganini qidirish" },
+   "do": {
+    "en": "Now stop collecting what agrees with you. A tenth example that fits adds little. One that doesn’t fit shows you what the rule is really about.",
+    "ru": "Больше не собирайте то, что с вами согласно. Десятый подходящий пример мало что добавит. А один неподходящий покажет, о чём правило на самом деле.",
+    "uz": "Endi fikringizni tasdiqlaydigan misollarni yig‘ishni to‘xtating. O‘ninchi mos misol kam narsa qo‘shadi. Bitta mos kelmagani esa qoida aslida nima haqida ekanini ko‘rsatadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Look for a counterexample for ten minutes", "ru": "Десять минут искать пример против", "uz": "O‘n daqiqa qarshi misol qidirish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Say it exactly", "ru": "Сказать точно", "uz": "Aniq qilib aytish" },
+   "do": {
+    "en": "Write the rule so that a stranger could use it without asking you anything. Then open the book and compare. By now you know what every word in its version is there for.",
+    "ru": "Запишите правило так, чтобы чужой человек мог им пользоваться, ни о чём вас не спрашивая. Потом откройте книгу и сравните. Теперь вы понимаете, зачем там каждое слово.",
+    "uz": "Qoidani begona odam sizdan hech narsa so‘ramay qo‘llay oladigan qilib yozing. Keyin kitobni ochib solishtiring. Endi undagi har bir so‘z nima uchun turganini tushunasiz."
+   },
+   "until": { "by": "level", "level": "used", "share": 0.7 },
+   "day": [
+    { "do": { "en": "Sharpen one word of the rule", "ru": "Уточнить одно слово в правиле", "uz": "Qoidadagi bitta so‘zni aniqlashtirish" }, "to": "page" },
+    { "do": { "en": "Use it where nobody says it is needed", "ru": "Применить там, где о нём не подсказывают", "uz": "Kerakligi aytilmagan joyda qo‘llash" }, "to": "mixed" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The collection", "ru": "Коллекция", "uz": "To‘plam" },
+   "put": [
+    { "en": "Take the odd ones too, and take them from different places. What do I notice, before I explain anything?", "ru": "Берите и странные примеры, и из разных мест. Что я замечаю, пока ничего не объясняю?", "uz": "G‘alatilarini ham, turli joylardan ham oling. Hali hech narsani tushuntirmay turib, nimani payqayapman?" },
+    { "tool": "table", "data": { "head": [ { "en": "Example", "ru": "Пример", "uz": "Misol" }, { "en": "Where it comes from", "ru": "Откуда он", "uz": "Qayerdan olindi" }, { "en": "What I notice", "ru": "Что замечаю", "uz": "Nimani payqadim" } ], "rows": [ ["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""] ] } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "First piles", "ru": "Первая раскладка", "uz": "Birinchi saralash" },
+   "put": [
+    { "en": "What did I sort by, without thinking? Give each pile a name.", "ru": "По какому признаку всё разложилось само собой? Дайте каждой группе имя.", "uz": "O‘ylamasdan qaysi belgi bo‘yicha ajratdim? Har bir to‘pga nom bering." }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Second piles", "ru": "Вторая раскладка", "uz": "Ikkinchi saralash" },
+   "put": [
+    { "en": "The same examples, sorted by what they do and not by how they look. Which ones stayed together both times?", "ru": "Те же примеры, но разложенные по тому, что они делают, а не как выглядят. Какие оба раза оказались вместе?", "uz": "O‘sha misollar, faqat ko‘rinishiga emas, nima qilishiga qarab ajratilgan. Qaysilari ikkala safar ham birga qoldi?" },
+    { "en": "What could be the reason?", "ru": "Почему бы это?", "uz": "Buning sababi nima bo‘lishi mumkin?" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "My rule, first try", "ru": "Моё правило, первая попытка", "uz": "Mening qoidam, birinchi urinish" },
+   "put": [
+    { "en": "Whenever …, then …", "ru": "Всякий раз, когда …, то …", "uz": "Har safar … bo‘lsa, … bo‘ladi." },
+    { "tool": "table", "data": { "head": [ { "en": "A new example", "ru": "Новый пример", "uz": "Yangi misol" }, { "en": "What my rule says", "ru": "Что говорит моё правило", "uz": "Qoidam nima deydi" }, { "en": "How it really is", "ru": "Как на самом деле", "uz": "Aslida qanday" } ], "rows": [ ["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""] ] } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The example against me", "ru": "Пример против меня", "uz": "Menga qarshi misol" },
+   "put": [
+    { "en": "Where would I look if I wanted my rule to fail? Among the rare ones, the oldest, the ones people argue about?", "ru": "Где искать, если я хочу, чтобы правило не сработало? Среди редких, самых старых, спорных?", "uz": "Qoidam ishlamasligini xohlasam, qayerdan qidirardim? Kam uchraydiganlari, eng eskilari, bahsli bo‘lganlari orasidanmi?" },
+    { "en": "I found one. Do I change the rule, name an exception, or was the example something else than I thought?", "ru": "Нашёлся. Менять правило, назвать исключение или пример оказался не тем, чем казался?", "uz": "Topildi. Qoidani o‘zgartiramanmi, istisno deb ataymanmi yoki misolning o‘zi men o‘ylagan narsa emasmikan?" }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": { "en": "The rule, word by word", "ru": "Правило, слово за словом", "uz": "Qoida, so‘zma-so‘z" },
+   "put": [
+    { "en": "What it is about, when it holds, what follows. One sentence.", "ru": "О чём оно, когда действует, что из него следует. Одно предложение.", "uz": "Nima haqida, qachon amal qiladi, undan nima kelib chiqadi. Bitta gap." },
+    { "todo": { "en": "Replace every “usually” with “when …”", "ru": "Каждое «обычно» заменить на «когда …»", "uz": "Har bir “odatda”ni “… bo‘lganda” bilan almashtirish" } },
+    { "todo": { "en": "Take out every word whose loss changes nothing", "ru": "Убрать слова, без которых ничего не меняется", "uz": "Olib tashlansa hech narsa o‘zgarmaydigan so‘zlarni o‘chirish" } }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": { "en": "The book’s rule and mine", "ru": "Правило из книги и моё", "uz": "Kitobdagi qoida va meniki" },
+   "put": [
+    { "en": "Which word does the book have that I don’t? Which example of mine shows why it is needed?", "ru": "Какое слово есть в книге, но не у меня? Какой из моих примеров показывает, зачем оно?", "uz": "Kitobda bor, menda yo‘q so‘z qaysi? Misollarimdan qaysi biri u nega kerakligini ko‘rsatadi?" },
+    { "tool": "explain" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "All your examples come from one book or one place, and the rule turns out to describe that place. Before you trust it, bring in three from somewhere quite different.",
+  "ru": "Все примеры взяты из одной книги или одного места, и правило описывает только это место. Прежде чем ему верить, добавьте три примера совсем из другого источника.",
+  "uz": "Hamma misollar bitta kitobdan yoki bir joydan olingan, qoida ham faqat o‘sha joyni tasvirlaydi. Unga ishonishdan oldin butunlay boshqa yerdan uchta misol qo‘shing."
+ },
+ "signs": {
+  "en": "You meet an example outside your lessons and notice, without being told, that your rule is at work in it.",
+  "ru": "Вы встречаете пример вне занятий и без подсказки замечаете, что в нём действует ваше правило.",
+  "uz": "Mashg‘ulotdan tashqarida biror misolga duch kelasiz va unda qoidangiz ishlayotganini hech kim aytmasa ham payqaysiz."
+ },
+ "next": ["break-it", "from-cases"]
+}

@@ -1,0 +1,225 @@
+{
+ "id": "on-the-job",
+ "group": "make",
+ "minutes": 15,
+ "length": { "en": "the first month", "ru": "первый месяц", "uz": "birinchi oy" },
+ "name": { "en": "A new job, while doing it", "ru": "Новая работа на ходу", "uz": "Yangi ishni ish ustida o‘rganish" },
+ "what": {
+  "en": "You watch, ask with a guess of your own, collect the first ten situations and turn them into your own checklist. Fifteen minutes after work.",
+  "ru": "Вы наблюдаете, спрашиваете со своей догадкой, собираете первые десять ситуаций и делаете из них свою памятку. Пятнадцать минут после работы.",
+  "uz": "Kuzatasiz, o‘z taxminingiz bilan so‘raysiz, birinchi o‘nta vaziyatni yig‘ib, ulardan o‘z eslatmangizni tuzasiz. Ishdan keyin o‘n besh daqiqa."
+ },
+ "when": {
+  "en": "You have just started, and everybody else seems to know what to do.",
+  "ru": "Вы только начали, и кажется, что все вокруг знают, что делать.",
+  "uz": "Endi ish boshladingiz, nazaringizda, sizdan boshqa hamma nima qilishni biladi."
+ },
+ "for": [
+  { "en": "Nursing", "ru": "Работа медсестры", "uz": "Hamshiralik" },
+  { "en": "A restaurant kitchen", "ru": "Кухня ресторана", "uz": "Restoran oshxonasi" },
+  { "en": "Leading a team for the first time", "ru": "Первая руководящая должность", "uz": "Birinchi marta jamoa boshqarish" },
+  { "en": "Selling houses", "ru": "Продажа домов", "uz": "Uy-joy sotish" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Watch with new eyes", "ru": "Смотреть свежим взглядом", "uz": "Yangi ko‘z bilan qarash" },
+   "do": {
+    "en": "In the first days watch what people do, not only what they tell you. You still notice what they have stopped noticing, and in two weeks you won’t either. So write it down now.",
+    "ru": "В первые дни смотрите, что люди делают, а не только что говорят. Вы ещё замечаете то, чего они давно не видят, а через две недели привыкнете и сами. Поэтому записывайте сейчас.",
+    "uz": "Dastlabki kunlarda odamlarning gapini tinglash bilan cheklanmay, nima qilishini ham kuzating. Siz hali ular ko‘nikib ketgan narsalarni payqaysiz, ikki haftadan keyin esa o‘zingiz ham ko‘nikasiz. Shuning uchun hozir yozib qoling."
+   },
+   "until": { "by": "days", "n": 3 },
+   "day": [
+    { "do": { "en": "Write down three things you saw today", "ru": "Записать три вещи, которые вы сегодня увидели", "uz": "Bugun ko‘rgan uchta narsangizni yozish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Ask with a guess", "ru": "Спрашивать со своей догадкой", "uz": "Taxmin bilan so‘rash" },
+   "do": {
+    "en": "Before you ask, write what you would do yourself. “I would do this, because … Is that right?” takes a colleague ten seconds to answer, and you learn even when you guessed wrong.",
+    "ru": "Прежде чем спросить, запишите, как поступили бы сами. «Думаю, надо так, потому что… Верно?» На это коллега ответит за десять секунд, а вы научитесь, даже если не угадали.",
+    "uz": "So‘rashdan oldin o‘zingiz nima qilgan bo‘lardingiz, shuni yozing. «Men shunday qilardim, chunki… To‘g‘rimi?» Bunga hamkasbingiz o‘n soniyada javob beradi, siz esa topa olmasangiz ham o‘rganasiz."
+   },
+   "until": { "by": "ideas", "n": 8 },
+   "day": [
+    { "do": { "en": "Prepare one good question for tomorrow", "ru": "Подготовить на завтра один хороший вопрос", "uz": "Ertaga uchun bitta yaxshi savol tayyorlash" }, "to": "page" },
+    { "do": { "en": "Bring back yesterday’s answers", "ru": "Вспомнить вчерашние ответы", "uz": "Kechagi javoblarni eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "The first ten situations", "ru": "Первые десять ситуаций", "uz": "Birinchi o‘nta vaziyat" },
+   "do": {
+    "en": "Much of any job is a handful of situations that come back. Write down each one that happens for the second time, and settle what you do first. Then you won’t have to think it out while somebody is waiting.",
+    "ru": "Любая работа во многом состоит из ситуаций, которые повторяются. Записывайте каждую, которая случилась во второй раз, и решайте, что делаете первым. Тогда не придётся придумывать, пока кто-то ждёт.",
+    "uz": "Har qanday ishning katta qismi takrorlanadigan vaziyatlardan iborat. Ikkinchi marta yuz bergan har birini yozing va avval nima qilishingizni belgilab qo‘ying. Shunda kimdir kutib turganda o‘ylab o‘tirmaysiz."
+   },
+   "until": { "by": "level", "level": "used", "share": 0.6 },
+   "day": [
+    { "do": { "en": "Add or improve one situation", "ru": "Добавить или уточнить одну ситуацию", "uz": "Bitta vaziyatni qo‘shish yoki aniqlashtirish" }, "to": "page" },
+    { "do": { "en": "Go through the ones due today in your head", "ru": "Мысленно пройти те, что пришли на сегодня", "uz": "Bugunga kelganlarini xayolan ko‘rib chiqish" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Your own checklist", "ru": "Своя памятка", "uz": "O‘z eslatmangiz" },
+   "do": {
+    "en": "Write a short list for the points where things get forgotten, and work from it for a week. Correct it every evening. Somebody else’s list tells you what they forget. Yours should catch what you forget.",
+    "ru": "Составьте короткий список для тех мест, где что-то забывается, и неделю работайте по нему. Каждый вечер поправляйте. Чужая памятка ловит чужую забывчивость, а ваша должна ловить вашу.",
+    "uz": "Biror narsa esdan chiqadigan joylar uchun qisqa ro‘yxat tuzing va bir hafta shu bo‘yicha ishlang. Har oqshom tuzatib boring. Birovning ro‘yxati uning esidan chiqadiganini ushlaydi, sizniki esa siznikini ushlashi kerak."
+   },
+   "until": { "by": "days", "n": 7 },
+   "day": [
+    { "do": { "en": "Change one line of the checklist", "ru": "Поправить одну строку памятки", "uz": "Eslatmaning bir satrini tuzatish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "The month looked back on", "ru": "Оглянуться на месяц", "uz": "Bir oyga nazar" },
+   "do": {
+    "en": "Read your first notes again. From inside it feels as if little has changed. On paper you see what has become easy and what still needs a question.",
+    "ru": "Перечитайте первые записи. Изнутри кажется, что мало что изменилось. На бумаге видно, что стало лёгким, а о чём ещё надо спросить.",
+    "uz": "Birinchi yozuvlaringizni qayta o‘qing. Ichingizdan qaraganda, kam narsa o‘zgargandek tuyuladi. Yozuvda esa nima osonlashgani va nimani hali so‘rash kerakligi ko‘rinadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Tell a newcomer how this work is done", "ru": "Рассказать новичку, как делается эта работа", "uz": "Yangi kelgan odamga bu ish qanday bajarilishini aytib berish" }, "to": "explain" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "What this work is for", "ru": "Зачем нужна эта работа", "uz": "Bu ish nima uchun kerak" },
+   "put": [
+    { "en": "Who is waiting for what I do, and what happens to them if it comes late or wrong?", "ru": "Кто ждёт того, что я делаю, и что будет, если это придёт поздно или с ошибкой?", "uz": "Men qiladigan ishni kim kutadi? U kech yoki xato chiqsa, o‘sha odamga nima bo‘ladi?" },
+    { "en": "What did somebody do well today without saying a word about it?", "ru": "Что сегодня кто-то сделал хорошо и ни слова об этом не сказал?", "uz": "Bugun kim nimani yaxshi bajardi-yu, bu haqda bir og‘iz ham gapirmadi?" },
+    { "en": "What do people do differently from the way it was explained to me? Why might that be?", "ru": "Что делают не так, как мне объясняли? Почему бы это?", "uz": "Nimani menga tushuntirilganidan boshqacha qilishyapti? Buning sababi nima ekan?" }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "Who knows what", "ru": "Кто что знает", "uz": "Kim nimani biladi" },
+   "put": [
+    { "en": "Write roles instead of names, and leave out anything that must stay at work.", "ru": "Пишите должности вместо имён и не записывайте того, что не должно выходить за пределы работы.", "uz": "Ism o‘rniga lavozimni yozing va ishdan tashqariga chiqmasligi kerak bo‘lgan narsalarni yozmang." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Person", "ru": "Человек", "uz": "Odam" },
+       { "en": "Ask them about", "ru": "О чём спрашивать", "uz": "Nima haqida so‘rayman" },
+       { "en": "A good moment to ask", "ru": "Когда удобно спросить", "uz": "Qachon so‘rash qulay" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "My questions, each with a guess", "ru": "Мои вопросы, каждый с догадкой", "uz": "Savollarim, har biri taxmin bilan" },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "What I want to know", "ru": "Что хочу узнать", "uz": "Nimani bilmoqchiman" },
+       { "en": "What I would do", "ru": "Моя догадка", "uz": "O‘zim nima qilardim" },
+       { "en": "What I was told, and why", "ru": "Что мне ответили и почему", "uz": "Nima deyishdi va nega" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    },
+    { "todo": { "en": "Ask one of them tomorrow", "ru": "Завтра задать один из них", "uz": "Ertaga ulardan birini so‘rash" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "What everybody knows and nobody says", "ru": "Что все знают, но никто не говорит", "uz": "Hamma biladi-yu, hech kim aytmaydi" },
+   "put": [
+    { "en": "Here one never …, and one always … Nobody told me this. I noticed it when …", "ru": "Здесь никогда не …, зато всегда … Мне этого не говорили, это стало заметно, когда …", "uz": "Bu yerda hech qachon …, doim esa … Buni menga hech kim aytmadi, … paytida sezib qoldim." },
+    { "en": "Which word do they all use that I have only pretended to understand?", "ru": "Какое слово здесь говорят все, а я только делаю вид, что понимаю?", "uz": "Hamma ishlatadigan, men esa tushungandek bosh irg‘aydigan so‘z qaysi?" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The first ten situations", "ru": "Первые десять ситуаций", "uz": "Birinchi o‘nta vaziyat" },
+   "put": [
+    { "en": "Begin with the one that made you nervous. Add a line whenever something happens for the second time, until there are ten.", "ru": "Начните с той, что заставила понервничать. Добавляйте строку каждый раз, когда что-то случилось повторно, пока их не станет десять.", "uz": "Sizni hayajonga solganidan boshlang. Biror narsa ikkinchi marta yuz berganda yangi satr qo‘shing, o‘ntaga yetguncha." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "What happens", "ru": "Что происходит", "uz": "Nima bo‘ladi" },
+       { "en": "What I do first", "ru": "Что делаю первым", "uz": "Avval nima qilaman" },
+       { "en": "When I call somebody", "ru": "Когда зову на помощь", "uz": "Qachon yordamga chaqiraman" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "When I have made a mistake", "ru": "Когда ошибка уже случилась", "uz": "Xato qilib qo‘yganimda" },
+   "put": [
+    { "en": "Which mistake is easy to make here, and how do the experienced ones catch it in time?", "ru": "Какую ошибку здесь легко сделать и как опытные успевают её поймать?", "uz": "Bu yerda qaysi xatoni qilib qo‘yish oson va tajribalilar uni qanday vaqtida payqaydi?" },
+    {
+     "tool": "order",
+     "data": {
+      "title": { "en": "The first five minutes after a mistake", "ru": "Первые пять минут после ошибки", "uz": "Xatodan keyingi birinchi besh daqiqa" },
+      "items": [
+       { "en": "Stop, so that it doesn’t grow", "ru": "Остановиться, чтобы не стало хуже", "uz": "Kattalashib ketmasligi uchun to‘xtash" },
+       { "en": "See who or what is affected", "ru": "Посмотреть, кого или чего это касается", "uz": "Kimga yoki nimaga ta’sir qilganini ko‘rish" },
+       { "en": "Tell the person who has to know", "ru": "Сказать тому, кто должен знать", "uz": "Bilishi kerak bo‘lgan odamga aytish" },
+       { "en": "Put it right together", "ru": "Исправить вместе", "uz": "Birgalikda tuzatish" },
+       { "en": "Write down how it came about", "ru": "Записать, как это получилось", "uz": "Qanday yuz berganini yozib qo‘yish" }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "My checklist", "ru": "Моя памятка", "uz": "Mening eslatmam" },
+   "put": [
+    { "en": "Keep it to what you have really forgotten once. A long list is not read.", "ru": "Оставьте только то, что вы хоть раз действительно забыли. Длинный список никто не читает.", "uz": "Faqat bir marta chindan esingizdan chiqqan narsalarni qoldiring. Uzun ro‘yxatni hech kim o‘qimaydi." },
+    { "todo": { "en": "Before I begin: …", "ru": "Прежде чем начать: …", "uz": "Boshlashdan oldin: …" } },
+    { "todo": { "en": "Before I hand it on: …", "ru": "Прежде чем передать дальше: …", "uz": "Boshqaga topshirishdan oldin: …" } },
+    { "todo": { "en": "Before I go home: …", "ru": "Прежде чем уйти домой: …", "uz": "Uyga ketishdan oldin: …" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "One line after work", "ru": "Одна строка после работы", "uz": "Ishdan keyin bir satr" },
+   "put": [
+    {
+     "tool": "log",
+     "data": {
+      "title": { "en": "My days", "ru": "Мои дни", "uz": "Kunlarim" },
+      "aim": { "en": "One thing done today without having to ask", "ru": "Одно дело, которое сегодня удалось сделать без вопросов", "uz": "Bugun so‘ramasdan bajarilgan bitta ish" },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": { "en": "For the one who starts after me", "ru": "Для того, кто придёт после меня", "uz": "Mendan keyin keladigan odam uchun" },
+   "put": [
+    { "en": "What frightened me on the first day, and what became of it?", "ru": "Что пугало меня в первый день и что из этого вышло?", "uz": "Birinchi kuni nimadan qo‘rqqandim va oxiri nima bo‘ldi?" },
+    { "en": "Which three things should somebody have told me at the start?", "ru": "Какие три вещи стоило сказать мне в самом начале?", "uz": "Qaysi uchta narsani menga boshidayoq aytishlari kerak edi?" },
+    { "tool": "explain" },
+    { "en": "What do I still avoid? That is what the second month is for.", "ru": "Чего я до сих пор избегаю? Этим и займусь во втором месяце.", "uz": "Hanuz nimadan qochyapman? Ikkinchi oy aynan shunga bag‘ishlanadi." }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You stop asking because you don’t want to look slow, and a small mistake runs on for weeks. Everyone expects questions from a newcomer. In half a year the same question is much harder to ask.",
+  "ru": "Вы перестаёте спрашивать, чтобы не показаться непонятливым, и мелкая ошибка тянется неделями. От новичка вопросов ждут все. Через полгода тот же вопрос задать будет намного труднее.",
+  "uz": "Tushunmaydigan bo‘lib ko‘rinmay deb so‘rashdan to‘xtaysiz va mayda xato haftalab davom etadi. Yangi kelgan odamdan hamma savol kutadi. Yarim yildan keyin o‘sha savolni berish ancha qiyin bo‘ladi."
+ },
+ "signs": {
+  "en": "Your questions change from “how do I do this?” to “why do we do it this way?”, and somebody newer than you asks you something.",
+  "ru": "Вместо «как это делать?» вы всё чаще спрашиваете «почему мы делаем так?», а кто-то новее вас приходит с вопросом к вам.",
+  "uz": "«Buni qanday qilaman?» o‘rniga «nega shunday qilamiz?» deb so‘raysiz va sizdan ham yangi odam savol bilan oldingizga keladi."
+ },
+ "next": ["from-cases", "words-of-a-field", "watch-yourself"]
+}

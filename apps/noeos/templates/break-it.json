@@ -1,0 +1,145 @@
+{
+ "id": "break-it",
+ "group": "understand",
+ "minutes": 25,
+ "length": { "en": "about ten days", "ru": "около десяти дней", "uz": "taxminan o‘n kun" },
+ "name": { "en": "Where it stops being true", "ru": "Где это перестаёт быть верным", "uz": "Qayerda to‘g‘ri bo‘lmay qoladi" },
+ "what": {
+  "en": "You take something you rely on and push it to extremes until it fails. The place where it fails shows what it silently depended on.",
+  "ru": "Вы берёте то, на что полагаетесь, и доводите до крайности, пока оно не сломается. Место поломки покажет, на чём всё молча держалось.",
+  "uz": "O‘zingiz tayanadigan fikrni olib, buzilguncha chegarasiga olib borasiz. Buzilgan joyi u nimaga jimgina tayanib turganini ko‘rsatadi."
+ },
+ "when": {
+  "en": "You can use it, but you couldn’t say when not to.",
+  "ru": "Вы умеете этим пользоваться, но не скажете, когда не стоит.",
+  "uz": "Uni qo‘llay olasiz, lekin qachon qo‘llamaslik kerakligini ayta olmaysiz."
+ },
+ "for": [
+  { "en": "Physics formulas", "ru": "Формулы в физике", "uz": "Fizika formulalari" },
+  { "en": "Advice on raising children", "ru": "Советы о воспитании", "uz": "Bola tarbiyasi haqidagi maslahatlar" },
+  { "en": "Business plans", "ru": "Бизнес-планы", "uz": "Biznes-rejalar" },
+  { "en": "Rules of composition", "ru": "Правила композиции", "uz": "Kompozitsiya qoidalari" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Say it too boldly", "ru": "Сказать слишком смело", "uz": "Haddan ortiq dadil aytish" },
+   "do": {
+    "en": "Write the statement with “always” and “everywhere” in it. A careful sentence slips out of every test. A bold one stands still, so you can see where it cracks.",
+    "ru": "Запишите утверждение со словами «всегда» и «везде». Осторожная фраза ускользает от любой проверки. Смелая стоит на месте, и видно, где она трескается.",
+    "uz": "Fikrni “har doim” va “hamma yerda” degan so‘zlar bilan yozing. Ehtiyotkor gap har qanday sinovdan sirg‘alib chiqadi. Dadil gap esa joyida turadi va qayeridan darz ketishi ko‘rinadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Write it without a single “usually”", "ru": "Записать без единого «обычно»", "uz": "Bironta “odatda”siz yozish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Push it to the edges", "ru": "Довести до края", "uz": "Chetigacha olib borish" },
+   "do": {
+    "en": "Change one thing at a time and take it as far as it goes: none, a huge amount, a second, a century. In the middle everything works, so the middle can’t teach you where the limit is.",
+    "ru": "Меняйте что-то одно и доводите до предела: ничего, огромное количество, секунда, столетие. Посередине работает всё, поэтому о границе середина не расскажет.",
+    "uz": "Bir vaqtda bitta narsani o‘zgartirib, oxirigacha olib boring: umuman yo‘q, juda ko‘p, bir soniya, bir asr. O‘rtada hammasi ishlayveradi, shuning uchun chegara qayerdaligini o‘rta ko‘rsatmaydi."
+   },
+   "until": { "by": "ideas", "n": 4 },
+   "day": [
+    { "do": { "en": "Take one thing to its extreme", "ru": "Довести одну вещь до крайности", "uz": "Bitta narsani eng chetiga olib borish" }, "to": "page" },
+    { "do": { "en": "Go over the limits found so far", "ru": "Повторить уже найденные границы", "uz": "Topilgan chegaralarni takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "What went without saying", "ru": "О чём никто не сказал", "uz": "Aytilmay qolgan shart" },
+   "do": {
+    "en": "When it breaks, something that had always been there was missing. Find it and give it a name. It is a condition everybody used and nobody mentioned.",
+    "ru": "Когда всё сломалось, не хватило чего-то, что раньше было всегда. Найдите это и назовите. Это условие, которым все пользовались и о котором никто не говорил.",
+    "uz": "U buzilganda, ilgari doim bor bo‘lgan nimadir yo‘q bo‘lib chiqadi. O‘shani toping va nomlang. Bu hamma foydalangan, lekin hech kim tilga olmagan shart."
+   },
+   "until": { "by": "tries", "kind": "explain", "n": 4 },
+   "day": [
+    { "do": { "en": "Explain one failure to a listener", "ru": "Объяснить слушателю одну поломку", "uz": "Bitta buzilishni tinglovchiga tushuntirish" }, "to": "explain" },
+    { "do": { "en": "Name one hidden condition", "ru": "Назвать одно скрытое условие", "uz": "Bitta yashirin shartni nomlash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "The sentence with its limits", "ru": "Фраза со своими границами", "uz": "Chegarasi bor gap" },
+   "do": {
+    "en": "Put the conditions into the statement and use it again. It is smaller now, and you can lean on it with your whole weight.",
+    "ru": "Впишите условия в утверждение и снова им пользуйтесь. Оно стало скромнее, зато на него можно опереться всем весом.",
+    "uz": "Shartlarni fikrning o‘ziga qo‘shing va yana qo‘llang. U kamtarroq bo‘ldi, lekin endi unga bemalol suyansa bo‘ladi."
+   },
+   "until": { "by": "level", "level": "used", "share": 0.7 },
+   "day": [
+    { "do": { "en": "Decide on mixed cases: does it hold here?", "ru": "Решить на разных случаях: здесь это верно?", "uz": "Aralash holatlarda aniqlash: bu yerda to‘g‘rimi?" }, "to": "mixed" },
+    { "do": { "en": "Rewrite the statement more exactly", "ru": "Переписать утверждение точнее", "uz": "Fikrni aniqroq qilib qayta yozish" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "Always and everywhere", "ru": "Всегда и везде", "uz": "Har doim va hamma yerda" },
+   "put": [
+    { "en": "What do I rely on here without checking? “It is always so that …”", "ru": "На что я здесь полагаюсь без проверки? «Всегда бывает так, что …»", "uz": "Bu yerda nimaga tekshirmasdan tayanaman? “Har doim shunday bo‘ladiki, …”" },
+    { "en": "Who told me, and which cases did they have in mind?", "ru": "От кого я это знаю и какие случаи он имел в виду?", "uz": "Buni menga kim aytgan va qanday holatlarni nazarda tutgan?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "As little and as much as possible", "ru": "Как можно меньше и как можно больше", "uz": "Iloji boricha kam va iloji boricha ko‘p" },
+   "put": [
+    { "en": "Does it still hold there? Cross out the lines that make no sense for your subject and add your own.", "ru": "Верно ли это и там? Уберите строки, которые к вашей теме не подходят, и добавьте свои.", "uz": "U yerda ham to‘g‘rimi? Mavzuingizga to‘g‘ri kelmaydigan qatorlarni o‘chirib, o‘zingiznikini qo‘shing." },
+    { "tool": "table", "data": { "head": [ { "en": "What I change", "ru": "Что меняю", "uz": "Nimani o‘zgartiraman" }, { "en": "Almost nothing", "ru": "Почти ничего", "uz": "Deyarli yo‘q" }, { "en": "Far too much", "ru": "Слишком много", "uz": "Haddan tashqari ko‘p" } ], "rows": [ [ { "en": "Amount", "ru": "Количество", "uz": "Miqdor" }, "", "" ], [ { "en": "Time", "ru": "Время", "uz": "Vaqt" }, "", "" ], [ { "en": "How many take part", "ru": "Сколько участвует", "uz": "Nechta ishtirokchi" }, "", "" ], ["", "", ""] ] } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The first crack", "ru": "Первая трещина", "uz": "Birinchi darz" },
+   "put": [
+    { "en": "Does it break all at once, or does it slowly get worse? Draw where it holds, where it bends and where it is false.", "ru": "Оно ломается сразу или портится постепенно? Нарисуйте, где оно верно, где уже гнётся и где неверно.", "uz": "U birdan buziladimi yoki asta-sekin yomonlashadimi? Qayerda to‘g‘ri, qayerda egila boshlaydi va qayerda noto‘g‘ri ekanini chizing." },
+    { "tool": "sketch" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "What all the good cases had", "ru": "Что было во всех удачных случаях", "uz": "Hamma ishlagan holatlarda nima bor edi" },
+   "put": [
+    { "en": "What was there every time it worked, and missing when it failed?", "ru": "Что было каждый раз, когда всё работало, и пропало, когда сломалось?", "uz": "Ishlagan paytlarning hammasida bor bo‘lib, buzilganda yo‘q bo‘lgan narsa nima?" },
+    { "en": "So it is true only as long as …", "ru": "Значит, это верно только до тех пор, пока …", "uz": "Demak, bu faqat shunday paytda to‘g‘ri: …" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Take only that away", "ru": "Убрать только это", "uz": "Faqat shuni olib tashlash" },
+   "put": [
+    { "en": "I leave everything as it was and remove this one condition. What happens, step by step?", "ru": "Я оставляю всё как было и убираю одно это условие. Что произойдёт, шаг за шагом?", "uz": "Hammasini o‘z holicha qoldirib, faqat shu shartni olib tashlayman. Qadam-baqadam nima bo‘ladi?" },
+    { "todo": { "en": "Find one real case where this happened", "ru": "Найти настоящий случай, когда так и было", "uz": "Shunday bo‘lgan bitta haqiqiy holatni topish" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "True, as long as", "ru": "Верно, пока", "uz": "Shu shart bilan to‘g‘ri" },
+   "put": [
+    { "en": "It holds when …, as long as … Outside that, … happens instead.", "ru": "Это верно, когда …, и до тех пор, пока … За этими границами происходит …", "uz": "Bu … bo‘lganda va … sharti bilan to‘g‘ri. Undan tashqarida esa … bo‘ladi." },
+    { "en": "What would somebody say who still thinks it is always true? And somebody who thinks it is never true?", "ru": "Что скажет тот, кто всё ещё считает, что это верно всегда? А тот, кто считает, что никогда?", "uz": "Buni hali ham har doim to‘g‘ri deydigan odam nima deydi? Hech qachon to‘g‘ri emas deydigani-chi?" },
+    { "tool": "argue" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "How I will notice the edge", "ru": "Как я замечу край", "uz": "Chegarani qanday sezaman" },
+   "put": [
+    { "en": "Where in my own work or life do I come close to the limit? What will I see first, before anything goes wrong?", "ru": "Где в моей работе или жизни я подхожу близко к границе? Что я увижу раньше, чем что-то пойдёт не так?", "uz": "O‘z ishimda yoki hayotimda qayerda chegaraga yaqin boraman? Biror narsa buzilishidan oldin birinchi nimani ko‘raman?" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You find one crack and throw the whole thing away. But something true within limits is still true there. Ask next where it holds, not only where it fails.",
+  "ru": "Находится одна трещина, и вы выбрасываете всё. Но то, что верно в своих границах, внутри них верно. Спросите не только, где это ломается, но и где держится.",
+  "uz": "Bitta darz topiladi-yu, hammasini uloqtirasiz. Lekin o‘z chegarasida to‘g‘ri bo‘lgan narsa o‘sha yerda baribir to‘g‘ri. Faqat qayerda buzilishini emas, qayerda ishlashini ham so‘rang."
+ },
+ "signs": {
+  "en": "When somebody says “always”, you hear yourself asking “as long as what?”. For your own subject you know the answer.",
+  "ru": "Когда кто-то говорит «всегда», вы ловите себя на вопросе «при каком условии?». Для своей темы вы знаете ответ.",
+  "uz": "Kimdir “har doim” desa, “qanday shart bilan?” deb so‘rayotganingizni sezasiz. O‘z mavzuingiz bo‘yicha javobini ham bilasiz."
+ },
+ "next": ["own-question", "tell-apart"]
+}

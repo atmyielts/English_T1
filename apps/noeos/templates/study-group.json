@@ -1,0 +1,191 @@
+{
+ "id": "study-group",
+ "group": "make",
+ "minutes": 30,
+ "length": { "en": "six to eight weeks, one meeting a week", "ru": "от шести до восьми недель, одна встреча в неделю", "uz": "olti-sakkiz hafta, haftasiga bitta uchrashuv" },
+ "name": { "en": "Learn together", "ru": "Учиться вместе", "uz": "Birga o‘rganish" },
+ "what": {
+  "en": "Three to five people, one hour a week. Everyone learns a part alone, teaches it to the others and brings questions. In the end each can do the whole alone.",
+  "ru": "От трёх до пяти человек, час в неделю. Каждый сам разбирает свою часть, объясняет её другим и приносит вопросы. В конце каждый справляется со всем в одиночку.",
+  "uz": "Uch-besh kishi, haftasiga bir soat. Har kim o‘z qismini yolg‘iz o‘rganadi, boshqalarga o‘rgatadi va savol olib keladi. Oxirida har biri hammasini yakka o‘zi uddalaydi."
+ },
+ "when": {
+  "en": "You meet to study, and after an hour you have mostly been talking.",
+  "ru": "Вы собираетесь заниматься, а через час выясняется, что в основном болтали.",
+  "uz": "Dars qilamiz deb yig‘ilasiz, bir soatdan keyin qarasangiz, asosan gaplashib o‘tiribsiz."
+ },
+ "for": [
+  { "en": "Anatomy", "ru": "Анатомия", "uz": "Anatomiya" },
+  { "en": "Statistics", "ru": "Статистика", "uz": "Statistika" },
+  { "en": "Philosophy", "ru": "Философия", "uz": "Falsafa" },
+  { "en": "The rules of the road", "ru": "Правила дорожного движения", "uz": "Yo‘l harakati qoidalari" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Agree while it is easy", "ru": "Договориться, пока это легко", "uz": "Oson paytida kelishib olish" },
+   "do": {
+    "en": "Settle the aim, the hour and what happens when somebody comes unprepared. It is easy to agree on this now. In the fourth week it would sound like a reproach.",
+    "ru": "Решите, какая у вас цель, в какой час встречаетесь и что делаете, если кто-то пришёл неподготовленным. Сейчас об этом договориться легко, а на четвёртой неделе это прозвучит как упрёк.",
+    "uz": "Maqsadni, soatni va kimdir tayyorlanmay kelsa nima qilishni kelishib oling. Hozir bunga kelishish oson, to‘rtinchi haftada esa bu gina bo‘lib eshitiladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Settle one point with the others", "ru": "Решить с остальными один пункт", "uz": "Boshqalar bilan bitta masalani kelishib olish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Each one teaches", "ru": "Каждый учит", "uz": "Har kim o‘rgatadi" },
+   "do": {
+    "en": "Share the subject out, and each prepares a part alone. If all of you read it together for the first time, the quickest one thinks and the rest agree. Somebody who has to teach a part also learns it better.",
+    "ru": "Разделите предмет, и пусть каждый готовит свою часть сам. Если впервые читать всё вместе, думает самый быстрый, а остальные соглашаются. К тому же тот, кому предстоит учить, сам разбирается лучше.",
+    "uz": "Mavzuni bo‘lib oling, har kim o‘z qismini yolg‘iz tayyorlasin. Hammangiz birinchi marta birga o‘qisangiz, eng tezi o‘ylaydi, qolganlar qo‘shilib ketaveradi. O‘rgatishi kerak bo‘lgan odam esa o‘zi ham yaxshiroq tushunadi."
+   },
+   "until": { "by": "tries", "kind": "explain", "n": 4 },
+   "day": [
+    { "do": { "en": "Prepare your part for the next meeting", "ru": "Подготовить свою часть к следующей встрече", "uz": "Keyingi uchrashuvga o‘z qismingizni tayyorlash" }, "to": "page" },
+    { "do": { "en": "Teach it once to an empty room", "ru": "Один раз рассказать её пустой комнате", "uz": "Uni bir marta bo‘sh xonaga tushuntirib ko‘rish" }, "to": "explain" },
+    { "do": { "en": "Bring back what the others taught you", "ru": "Вспомнить, чему научили другие", "uz": "Boshqalar o‘rgatganini eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Each one asks", "ru": "Каждый спрашивает", "uz": "Har kim savol beradi" },
+   "do": {
+    "en": "Now everyone brings three questions and knows the answers. Writing a fair question shows you what matters. And a question from a friend finds the places you would never have tested yourself.",
+    "ru": "Теперь каждый приносит три вопроса и знает на них ответы. Пока придумываешь честный вопрос, видишь, что важно. А вопрос друга находит места, которые вы сами бы не проверили.",
+    "uz": "Endi har kim uchtadan savol olib keladi va javobini biladi. Halol savol tuzayotganda nima muhimligi ko‘rinadi. Do‘stingizning savoli esa o‘zingiz hech qachon tekshirmaydigan joylarni topadi."
+   },
+   "until": { "by": "tries", "kind": "recall", "n": 20 },
+   "day": [
+    { "do": { "en": "Write one question that can’t be answered with one word", "ru": "Придумать вопрос, на который не ответишь одним словом", "uz": "Bir so‘z bilan javob berib bo‘lmaydigan savol tuzish" }, "to": "page" },
+    { "do": { "en": "Answer the others’ questions without notes", "ru": "Ответить на вопросы остальных без записей", "uz": "Boshqalarning savollariga yozuvsiz javob berish" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Each one alone", "ru": "Каждый сам", "uz": "Har kim yakka o‘zi" },
+   "do": {
+    "en": "In a group there is always somebody who knows, so your own holes stay hidden. Now each does the whole thing alone, on the same task, and only afterwards do you compare.",
+    "ru": "В группе всегда кто-нибудь знает ответ, поэтому собственных пробелов не видно. Теперь каждый в одиночку делает всё целиком, одно и то же задание, и только потом вы сравниваете.",
+    "uz": "Guruhda doim biladigan odam topiladi, shuning uchun o‘z bo‘shliqlaringiz ko‘rinmaydi. Endi har kim bitta topshiriqni boshidan oxirigacha yakka o‘zi bajaradi va shundan keyingina solishtirasiz."
+   },
+   "until": { "by": "runs", "n": 2, "score": 0.75 },
+   "day": [
+    { "do": { "en": "Go through the whole thing alone, by the clock", "ru": "Пройти всё целиком в одиночку и по часам", "uz": "Hammasini yakka o‘zi, vaqtga qarab bajarish" }, "to": "rehearse" },
+    { "do": { "en": "Close a mistake before the next meeting", "ru": "Закрыть одну ошибку до следующей встречи", "uz": "Keyingi uchrashuvgacha bitta xatoni yopish" }, "to": "mistakes" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "What we agree on", "ru": "О чём мы договорились", "uz": "Nimalarga kelishdik" },
+   "put": [
+    { "en": "By … each of us wants to be able to … We will see it by …", "ru": "К … каждый из нас хочет уметь … Мы поймём это по тому, что …", "uz": "… gacha har birimiz … qila olishni istaymiz. Buni … dan bilamiz." },
+    { "en": "What do we do when somebody comes unprepared? Something that helps, not a punishment.", "ru": "Что мы делаем, если кто-то пришёл неподготовленным? То, что поможет, а не наказание.", "uz": "Kimdir tayyorlanmay kelsa, nima qilamiz? Jazo emas, yordam beradigan narsa bo‘lsin." },
+    { "todo": { "en": "One day and one hour, the same every week", "ru": "Один день и один час, каждую неделю те же", "uz": "Bitta kun va bitta soat, har hafta o‘sha vaqt" } },
+    { "todo": { "en": "One place where the phones stay in the bags", "ru": "Одно место, где телефоны остаются в сумках", "uz": "Telefonlar sumkada qoladigan bitta joy" } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "Who does what", "ru": "Кто что делает", "uz": "Kim nima qiladi" },
+   "put": [
+    { "en": "The roles go round every week, so that nobody becomes the teacher and nobody the guest.", "ru": "Роли каждую неделю меняются, чтобы никто не стал вечным учителем, а никто гостем.", "uz": "Rollar har hafta almashadi, shunda hech kim doimiy o‘qituvchi ham, mehmon ham bo‘lib qolmaydi." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Week", "ru": "Неделя", "uz": "Hafta" },
+       { "en": "Watches the clock", "ru": "Следит за временем", "uz": "Vaqtga qaraydi" },
+       { "en": "Teaches", "ru": "Учит", "uz": "O‘rgatadi" },
+       { "en": "Asks the awkward questions", "ru": "Задаёт неудобные вопросы", "uz": "Noqulay savollar beradi" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "One meeting, one hour", "ru": "Одна встреча, один час", "uz": "Bitta uchrashuv, bir soat" },
+   "put": [
+    {
+     "tool": "routine",
+     "data": {
+      "title": { "en": "Our hour together", "ru": "Наш общий час", "uz": "Birga o‘tadigan soatimiz" },
+      "steps": [
+       { "do": { "en": "Books shut, everyone writes what is left from last time", "ru": "Книги закрыты, каждый пишет, что осталось с прошлого раза", "uz": "Kitoblar yopiq, har kim o‘tgan safardan nima qolganini yozadi" }, "minutes": 7 },
+       { "do": { "en": "Compare, and settle what differs", "ru": "Сравнить и разобраться, где написано разное", "uz": "Solishtirib, farq qilgan joylarini aniqlash" }, "minutes": 8 },
+       { "do": { "en": "The first one teaches a part, the others stop them when it isn’t clear", "ru": "Первый объясняет свою часть, остальные останавливают, если неясно", "uz": "Birinchi kishi o‘z qismini tushuntiradi, noaniq joyda boshqalar to‘xtatadi" }, "minutes": 15 },
+       { "do": { "en": "The second one teaches a part", "ru": "Второй объясняет свою часть", "uz": "Ikkinchi kishi o‘z qismini tushuntiradi" }, "minutes": 15 },
+       { "do": { "en": "One question each, answered in writing first", "ru": "По одному вопросу от каждого, сначала отвечают письменно", "uz": "Har kimdan bittadan savol, avval yozma javob beriladi" }, "minutes": 10 },
+       { "do": { "en": "Who brings what next week", "ru": "Кто что готовит на следующую неделю", "uz": "Keyingi haftaga kim nima tayyorlaydi" }, "minutes": 5 }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "chapters": true,
+   "or": [
+    { "en": "The part I teach first", "ru": "Часть, которую я объясняю первой", "uz": "Birinchi bo‘lib o‘rgatadigan qismim" },
+    { "en": "The part I understand least", "ru": "Часть, которую я понимаю хуже всего", "uz": "Eng kam tushunadigan qismim" },
+    { "en": "A part somebody taught me", "ru": "Часть, которую объяснили мне", "uz": "Menga boshqa birov o‘rgatgan qism" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Where I nodded", "ru": "Где был только кивок", "uz": "Shunchaki bosh irg‘agan joyim" },
+   "put": [
+    { "en": "At which point did I nod although I had lost the thread?", "ru": "В каком месте нить потерялась, а я всё равно киваю?", "uz": "Qaysi joyda tushunmay qolgan bo‘lsam ham bosh irg‘adim?" },
+    { "en": "What will I say next time instead? For example: say the last step once more, with another example.", "ru": "Что я скажу в следующий раз вместо этого? Например: повтори последний шаг на другом примере.", "uz": "Keyingi safar buning o‘rniga nima deyman? Masalan: oxirgi qadamni boshqa misolda yana bir marta ayt." }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Three questions I bring", "ru": "Три вопроса от меня", "uz": "Men olib boradigan uchta savol" },
+   "put": [
+    { "en": "Good ones begin with why, what would happen if, or how would you notice that.", "ru": "Хорошие начинаются так: почему, что будет, если, как вы заметите, что.", "uz": "Yaxshi savollar shunday boshlanadi: nega, agar bunday bo‘lsa nima bo‘ladi, buni qanday payqaysiz." },
+    { "tool": "cards", "data": { "cards": [{ "front": "", "back": "" }, { "front": "", "back": "" }, { "front": "", "back": "" }] } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Where we didn’t agree", "ru": "В чём мы не сошлись", "uz": "Qayerda kelisha olmadik" },
+   "put": [
+    { "en": "Don’t vote. Write both answers down and find out who can show it.", "ru": "Не голосуйте. Запишите оба ответа и выясните, кто может показать, что прав.", "uz": "Ovozga qo‘ymang. Ikkala javobni ham yozing va kim o‘zinikini isbotlay olishini aniqlang." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "The question", "ru": "Вопрос", "uz": "Savol" },
+       { "en": "The two answers", "ru": "Два ответа", "uz": "Ikki javob" },
+       { "en": "What settled it", "ru": "Что решило спор", "uz": "Bahsni nima hal qildi" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Without the others", "ru": "Без остальных", "uz": "Boshqalarsiz" },
+   "put": [
+    { "en": "What has somebody else always done for me in this group? That is what I do first today.", "ru": "Что в этой группе за меня всегда делал кто-то другой? С этого сегодня и начну.", "uz": "Bu guruhda men uchun doim boshqa birov qilib bergan narsa nima edi? Bugun ishni shundan boshlayman." },
+    { "todo": { "en": "All of us do the same task, apart and on the same day", "ru": "Все делают одно и то же задание, порознь и в один день", "uz": "Hammamiz bitta topshiriqni bir kunda, alohida-alohida bajaramiz" } },
+    { "todo": { "en": "Compare how we got there, not only the answers", "ru": "Сравнить, как мы пришли к ответу, а не только сами ответы", "uz": "Faqat javobni emas, unga qanday yetib kelganimizni ham solishtirish" } }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "One person explains, the rest listen, and it feels like a good meeting. Begin every time with books shut and a few quiet minutes of writing. Then everybody has worked before anybody speaks.",
+  "ru": "Один объясняет, остальные слушают, и кажется, что встреча удалась. Начинайте каждый раз с закрытых книг и нескольких тихих минут письма. Тогда поработать успеют все, прежде чем кто-то заговорит.",
+  "uz": "Bir kishi tushuntiradi, qolganlar tinglaydi va uchrashuv yaxshi o‘tgandek tuyuladi. Har safar kitoblarni yopib, bir necha daqiqa jimgina yozishdan boshlang. Shunda kimdir gapirishidan oldin hamma ishlagan bo‘ladi."
+ },
+ "signs": {
+  "en": "The quietest of you can explain any part, not only their own. And if a meeting is cancelled, the week’s work gets done all the same.",
+  "ru": "Самый тихий из вас может объяснить любую часть, а не только свою. А если встреча отменилась, работа за неделю всё равно сделана.",
+  "uz": "Orangizdagi eng kamgap odam ham faqat o‘zinikini emas, istalgan qismni tushuntira oladi. Uchrashuv qolib ketsa ham, haftalik ish baribir bajarilgan bo‘ladi."
+ },
+ "next": ["teach-back", "spoken-exam", "twenty-questions"]
+}

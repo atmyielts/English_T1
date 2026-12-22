@@ -90,12 +90,12 @@ function Voice({ data, set }: V) {
 }
 
 export const tools: Tool[] = [
-  { id: 'cards', name: 'Cards', what: 'Two sides. A card you miss comes back until you know it.', shelf: 'any', shows: 'recall', make: () => ({ cards: [{ front: '', back: '' }] }), View: Cards },
-  { id: 'steps', name: 'Vanishing steps', what: 'A solved example that loses a step each time you know it.', shelf: 'any', shows: 'use', make: () => ({ title: '', steps: ['', '', ''], hide: 0 }), View: Steps },
-  { id: 'table', name: 'Covered table', what: 'Compare things, then cover a column and say it.', shelf: 'any', shows: 'recall', make: () => ({ head: ['', '', ''], rows: [['', '', ''], ['', '', '']] }), View: Table },
-  { id: 'order', name: 'Put in order', what: 'Mix up events or stages and rebuild them.', shelf: 'any', shows: 'recall', make: () => ({ title: '', items: ['', '', ''] }), View: Order },
-  { id: 'voice', name: 'Say it out loud', what: 'Record yourself, listen, do it again.', shelf: 'any', make: () => ({ title: '', takes: [] }), View: Voice },
-  { id: 'sketch', name: 'Draw it', what: 'A clean sheet for drawing from memory.', shelf: 'any', make: () => ({ lines: [] }), View: Sketch },
-  { id: 'plot', name: 'Graph', what: 'Type a formula and move its letters.', shelf: 'maths', make: () => ({ text: 'ax² + bx + c', a: 1, b: 0, c: -2 }), View: Plot },
-  { id: 'code', name: 'Run code', what: 'Write a few lines of JavaScript and run them on the page.', shelf: 'programming', make: () => ({ code: 'const D = (a, b, c) => b * b - 4 * a * c;\nconsole.log(D(2, -3, -5));' }), View: Code },
+  { id: 'cards', name: 'Cards', what: 'Two sides. A card you miss comes back until you know it.', shelf: 'remember', shows: 'recall', make: () => ({ cards: [{ front: '', back: '' }] }), View: Cards },
+  { id: 'steps', name: 'Vanishing steps', what: 'A solved example that loses a step each time you know it.', shelf: 'work', shows: 'use', make: () => ({ title: '', steps: ['', '', ''], hide: 0 }), View: Steps },
+  { id: 'table', name: 'Covered table', what: 'Compare things, then cover a column and say it.', shelf: 'remember', shows: 'recall', make: () => ({ head: ['', '', ''], rows: [['', '', ''], ['', '', '']] }), View: Table },
+  { id: 'order', name: 'Put in order', what: 'Mix up events or stages and rebuild them.', shelf: 'remember', shows: 'recall', make: () => ({ title: '', items: ['', '', ''] }), View: Order },
+  { id: 'voice', name: 'Say it out loud', what: 'Record yourself, listen, do it again.', shelf: 'say', make: () => ({ title: '', takes: [] }), View: Voice },
+  { id: 'sketch', name: 'Draw it', what: 'A clean sheet for drawing from memory.', shelf: 'make', make: () => ({ lines: [] }), View: Sketch },
+  { id: 'plot', name: 'Graph', what: 'Type a formula and move its letters.', shelf: 'one', make: () => ({ text: 'ax² + bx + c', a: 1, b: 0, c: -2 }), View: Plot },
+  { id: 'code', name: 'Run code', what: 'Write a few lines of JavaScript and run them on the page.', shelf: 'one', make: () => ({ code: 'const D = (a, b, c) => b * b - 4 * a * c;\nconsole.log(D(2, -3, -5));' }), View: Code },
 ];

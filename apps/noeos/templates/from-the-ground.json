@@ -1,0 +1,152 @@
+{
+ "id": "from-the-ground",
+ "group": "understand",
+ "minutes": 35,
+ "length": { "en": "two to three weeks", "ru": "две-три недели", "uz": "ikki-uch hafta" },
+ "name": { "en": "Build it from the ground", "ru": "Построить с нуля", "uz": "Noldan qayta qurish" },
+ "what": {
+  "en": "You take a thing apart, keep only what can’t be otherwise, and build it again from that. Then you lay yours beside the real one.",
+  "ru": "Вы разбираете вещь на части, оставляете только то, без чего нельзя, и строите её заново. Потом сравниваете своё с настоящим.",
+  "uz": "Narsani qismlarga ajratasiz, faqat busiz bo‘lmaydiganini qoldirasiz va shundan qaytadan qurasiz. Keyin o‘zingiznikini haqiqiysi bilan solishtirasiz."
+ },
+ "when": {
+  "en": "You can do it the usual way, but only the usual way.",
+  "ru": "Вы умеете делать так, как принято, и только так.",
+  "uz": "Odatdagidek qila olasiz, lekin faqat odatdagidek."
+ },
+ "for": [
+  { "en": "Geometry", "ru": "Геометрия", "uz": "Geometriya" },
+  { "en": "Baking bread", "ru": "Выпечка хлеба", "uz": "Non yopish" },
+  { "en": "Bookkeeping", "ru": "Бухгалтерский учёт", "uz": "Buxgalteriya hisobi" },
+  { "en": "Web design", "ru": "Веб-дизайн", "uz": "Veb-dizayn" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Take it apart", "ru": "Разобрать", "uz": "Qismlarga ajratish" },
+   "do": {
+    "en": "Write down every part, step and rule the thing usually has, the obvious ones too. What seems too obvious to mention is exactly what nobody has looked at for a long time.",
+    "ru": "Выпишите все части, шаги и правила, которые обычно есть у этой вещи, даже очевидные. На то, что кажется слишком очевидным, как раз давно никто не смотрел.",
+    "uz": "Bu narsaning odatda bor bo‘ladigan hamma qismi, qadami va qoidasini yozing, ayon bo‘lib turganlarini ham. Aytishga hojat yo‘qdek tuyulgan narsaga ko‘pdan beri hech kim qaramagan bo‘ladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Add the parts you took for granted", "ru": "Дописать части, которые казались само собой", "uz": "O‘z-o‘zidan ma’lumdek tuyulgan qismlarni qo‘shish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Given, or only custom", "ru": "Нужно или просто так принято", "uz": "Zarurmi yoki shunchaki odatmi" },
+   "do": {
+    "en": "Ask of every part: could sensible people somewhere do without it, and would the thing still do its job? If so, it is custom. What survives the question is your ground.",
+    "ru": "О каждой части спросите: могут ли где-то разумные люди обойтись без неё, чтобы вещь всё равно делала своё дело? Если да, значит, так просто принято. То, что выдержало вопрос, и есть ваша основа.",
+    "uz": "Har bir qism haqida so‘rang: biror joyda aqlli odamlar busiz ham eplasa va narsa o‘z ishini bajaraversa bo‘ladimi? Bo‘lsa, bu odat. Shu savoldan o‘tgani sizning asosingiz."
+   },
+   "until": { "by": "ideas", "n": 4 },
+   "day": [
+    { "do": { "en": "Put two parts to the question", "ru": "Проверить вопросом две части", "uz": "Ikki qismni savol bilan tekshirish" }, "to": "page" },
+    { "do": { "en": "Recall what is already on the ground", "ru": "Вспомнить, что уже лежит в основе", "uz": "Asosda nimalar borligini eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Build with that and nothing else", "ru": "Строить только из этого", "uz": "Faqat shundan qurish" },
+   "do": {
+    "en": "Close the book and work out your own version. It may be clumsy. Whatever you had to invent yourself you will understand better than anything you were shown.",
+    "ru": "Закройте книгу и придумайте собственный вариант. Пусть он будет неуклюжим. То, что пришлось изобрести самому, понимаешь лучше, чем показанное другими.",
+    "uz": "Kitobni yopib, o‘z variantingizni o‘ylab toping. Qo‘polroq chiqsa ham mayli. O‘zingiz ixtiro qilgan narsani birov ko‘rsatganidan yaxshiroq tushunasiz."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Add one piece and say what it is for", "ru": "Добавить одну часть и сказать, зачем она", "uz": "Bitta qism qo‘shib, nima uchunligini aytish" }, "to": "page" },
+    { "do": { "en": "Write the ground from memory, then go on", "ru": "Записать основу по памяти и продолжить", "uz": "Asosni yoddan yozib, davom etish" }, "to": "close" }
+   ]
+  },
+  {
+   "name": { "en": "Yours beside the real one", "ru": "Ваше рядом с настоящим", "uz": "Sizniki haqiqiysining yonida" },
+   "do": {
+    "en": "Now open the book again. Each difference teaches you something: either you forgot something that is needed, or you have found the place where custom begins.",
+    "ru": "Теперь снова откройте книгу. Каждое отличие чему-то учит: либо вы забыли что-то нужное, либо нашли место, где начинается «так принято».",
+    "uz": "Endi kitobni yana oching. Har bir farq nimadir o‘rgatadi: yo kerakli narsani unutgansiz, yo odat boshlanadigan joyni topgansiz."
+   },
+   "until": { "by": "level", "level": "used", "share": 0.6 },
+   "day": [
+    { "do": { "en": "Explain one difference", "ru": "Объяснить одно отличие", "uz": "Bitta farqni tushuntirish" }, "to": "page" },
+    { "do": { "en": "Use the ground on a new case", "ru": "Применить основу к новому случаю", "uz": "Asosni yangi holatda qo‘llash" }, "to": "practise" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "What it is for", "ru": "Для чего это нужно", "uz": "Bu nima uchun kerak" },
+   "put": [
+    { "en": "What job does it do? Say it without naming any of its parts.", "ru": "Какое дело оно делает? Скажите, не называя ни одной его части.", "uz": "U qanday ishni bajaradi? Birorta qismini tilga olmay ayting." },
+    { "en": "What would people do if it had never been thought of?", "ru": "Что делали бы люди, если бы этого никто не придумал?", "uz": "Buni hech kim o‘ylab topmaganida, odamlar nima qilardi?" }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "All the parts on the table", "ru": "Все части на столе", "uz": "Barcha qismlar stol ustida" },
+   "put": [
+    { "en": "What does it always have? In what order is it always done? What does everybody say about it?", "ru": "Что в нём есть всегда? В каком порядке это всегда делают? Что об этом все говорят?", "uz": "Unda doim nima bo‘ladi? Doim qanday tartibda qilinadi? Hamma u haqda nima deydi?" },
+    { "todo": { "en": "Three more parts that seemed too obvious to write", "ru": "Ещё три части, которые казались слишком очевидными", "uz": "Yozishga arzimaydigandek tuyulgan yana uchta qism" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Through the sieve", "ru": "Через сито", "uz": "Elakdan o‘tkazish" },
+   "put": [
+    { "tool": "table", "data": { "head": [ { "en": "The part", "ru": "Часть", "uz": "Qism" }, { "en": "What happens without it", "ru": "Что будет без неё", "uz": "Usiz nima bo‘ladi" }, { "en": "Needed or custom", "ru": "Нужна или так принято", "uz": "Zarurmi yoki odatmi" } ], "rows": [ ["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""] ] } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The ground", "ru": "Основа", "uz": "Asos" },
+   "put": [
+    { "en": "What is left? Three to five sentences, each of which I would defend.", "ru": "Что осталось? От трёх до пяти предложений, каждое из которых вы готовы отстаивать.", "uz": "Nima qoldi? Uchtadan beshtagacha gap, har birini himoya qila oladigan bo‘ling." },
+    { "en": "Does one of them follow from the others? Then it isn’t ground, and it can go.", "ru": "Какое-то из них следует из остальных? Тогда это не основа, его можно убрать.", "uz": "Birortasi boshqalaridan kelib chiqadimi? Unda u asos emas, olib tashlasa bo‘ladi." }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "My own version", "ru": "Мой вариант", "uz": "Mening variantim" },
+   "put": [
+    { "en": "I have never seen the finished thing. I have only the job and the ground. What do I need first, and what does that make necessary next?", "ru": "Представьте, что готовой вещи вы никогда не видели. Есть только задача и основа. Что понадобится сначала и что из-за этого понадобится потом?", "uz": "Tayyorini hech qachon ko‘rmaganman. Faqat vazifa va asos bor. Avval nima kerak bo‘ladi va u o‘z ortidan nimani talab qiladi?" },
+    { "tool": "sketch" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Where I reached for the old way", "ru": "Где рука потянулась к привычному", "uz": "Qo‘lim eski usulga cho‘zilgan joy" },
+   "put": [
+    { "en": "What did I use that isn’t on my list? Did I really need it, or did I only remember it?", "ru": "Что попало в работу, хотя этого нет в моём списке? Это правда было нужно или просто вспомнилось?", "uz": "Ro‘yxatimda yo‘q nimani ishlatib yubordim? U rostdan kerak edimi yoki shunchaki esimga keldimi?" },
+    { "todo": { "en": "Either add it to the ground or build without it", "ru": "Добавить это в основу или построить без него", "uz": "Uni yo asosga qo‘shish, yo usiz qurish" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Mine and theirs", "ru": "Моё и настоящее", "uz": "Meniki va haqiqiysi" },
+   "put": [
+    { "tool": "table", "data": { "head": [ { "en": "How I did it", "ru": "Как у меня", "uz": "Men qanday qildim" }, { "en": "How it is really done", "ru": "Как делают на самом деле", "uz": "Aslida qanday qilinadi" }, { "en": "Why they differ", "ru": "Почему по-разному", "uz": "Nega farq qiladi" } ], "rows": [ ["", "", ""], ["", "", ""], ["", "", ""] ] } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "A custom that has its reason", "ru": "Обычай, у которого есть причина", "uz": "Sababi bor odat" },
+   "put": [
+    { "en": "Which custom looked pointless, and what trouble does it turn out to prevent?", "ru": "Какой обычай казался бессмысленным и от какой беды он, оказывается, спасает?", "uz": "Qaysi odat bema’ni ko‘ringan edi va u qanday muammoning oldini olar ekan?" },
+    { "en": "And which one could go tomorrow? What would its defenders say?", "ru": "А от какого можно отказаться хоть завтра? Что скажут его защитники?", "uz": "Qaysi biridan ertagayoq voz kechsa bo‘ladi? Uni himoya qiladiganlar nima deydi?" },
+    { "tool": "argue" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "Doubting is pleasant, and soon everything is called custom. Don’t decide it in your head. Really leave the part out once and see what breaks.",
+  "ru": "Сомневаться приятно, и скоро кажется, что лишнее вообще всё. Не решайте это в уме. Один раз действительно уберите часть и посмотрите, что сломается.",
+  "uz": "Shubhalanish yoqimli, tez orada hamma narsa odatga chiqib qoladi. Buni xayolda hal qilmang. Qismni bir marta chindan olib tashlab, nima buzilishini ko‘ring."
+ },
+ "signs": {
+  "en": "Shown a version you have never seen, you can say which parts it must have and which its maker simply liked.",
+  "ru": "Увидев незнакомый вариант, вы можете сказать, какие части в нём обязательны, а какие просто понравились автору.",
+  "uz": "Hech ko‘rmagan variantingizni ko‘rsatishsa, qaysi qismi shart, qaysi biri esa shunchaki muallifga yoqqanini ayta olasiz."
+ },
+ "next": ["build-one-thing", "break-it"]
+}

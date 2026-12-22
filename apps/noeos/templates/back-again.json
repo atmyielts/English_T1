@@ -1,0 +1,429 @@
+{
+ "id": "back-again",
+ "group": "start",
+ "minutes": 25,
+ "length": {
+  "en": "two to four weeks",
+  "ru": "от двух до четырёх недель",
+  "uz": "ikki haftadan to‘rt haftagacha"
+ },
+ "name": {
+  "en": "Back after a long break",
+  "ru": "После долгого перерыва",
+  "uz": "Uzoq tanaffusdan keyin"
+ },
+ "what": {
+  "en": "First you see how much is still there. Then you separate what comes back at a hint from what is really gone, and repair only the gaps.",
+  "ru": "Сначала вы смотрите, сколько ещё осталось. Потом отделяете то, что вспоминается по подсказке, от того, что ушло совсем, и чините только пробелы.",
+  "uz": "Avval qancha narsa qolganini ko‘rasiz. Keyin ozgina ishora bilan eslanadiganini butunlay ketganidan ajratasiz va faqat bo‘shliqlarni to‘ldirasiz."
+ },
+ "when": {
+  "en": "You knew this once, and starting again from page one feels wrong.",
+  "ru": "Когда-то вы это знали, и начинать снова с первой страницы обидно.",
+  "uz": "Buni bir paytlar bilardingiz va yana birinchi sahifadan boshlash alam qiladi."
+ },
+ "for": [
+  {
+   "en": "School mathematics",
+   "ru": "Школьная математика",
+   "uz": "Maktab matematikasi"
+  },
+  {
+   "en": "The violin",
+   "ru": "Скрипка",
+   "uz": "Skripka"
+  },
+  {
+   "en": "A foreign language",
+   "ru": "Иностранный язык",
+   "uz": "Chet tili"
+  },
+  {
+   "en": "A former profession",
+   "ru": "Прежняя профессия",
+   "uz": "Avvalgi kasbingiz"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Before you open the old notes",
+    "ru": "Пока старые записи закрыты",
+    "uz": "Eski yozuvlarni ochishdan oldin"
+   },
+   "do": {
+    "en": "Write, say, play or solve whatever still comes, for twenty minutes. If you open the notes first, everything will look familiar, and then you can’t tell any more what you remember.",
+    "ru": "Двадцать минут пишите, говорите, играйте или решайте всё, что ещё приходит. Если сначала открыть записи, всё покажется знакомым, и уже не понять, что вы помните на самом деле.",
+    "uz": "Yigirma daqiqa davomida nima esga kelsa, yozing, ayting, chaling yoki yeching. Avval yozuvlarni ochsangiz, hammasi tanish ko‘rinadi va aslida nimani eslashingizni ajratib bo‘lmay qoladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Write down what is left",
+      "ru": "Записать, что осталось",
+      "uz": "Nima qolganini yozish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Take the first check",
+      "ru": "Пройти первую проверку",
+      "uz": "Birinchi tekshiruvdan o‘tish"
+     },
+     "to": "first"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Three piles",
+    "ru": "Три стопки",
+    "uz": "Uchta to‘p"
+   },
+   "do": {
+    "en": "Now go through the old contents quickly. Each part goes on one pile: still there, back at a hint, or gone. The second pile often turns out large, and it needs the least work.",
+    "ru": "Теперь быстро пройдите по старому оглавлению. Каждую часть в одну из стопок: осталось, вспомнилось по подсказке, ушло. Вторая стопка часто оказывается большой, а работы с ней меньше всего.",
+    "uz": "Endi eski mundarijadan tez o‘tib chiqing. Har bir qism uch to‘pning biriga tushadi: joyida, ishora bilan esga keldi, ketgan. Ikkinchi to‘p ko‘pincha katta chiqadi, mehnati esa eng kam."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Sort a few more parts into the piles",
+      "ru": "Разложить по стопкам ещё несколько частей",
+      "uz": "Yana bir necha qismni to‘plarga ajratish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Repair the gaps",
+    "ru": "Починить пробелы",
+    "uz": "Bo‘shliqlarni to‘ldirish"
+   },
+   "do": {
+    "en": "What came back at a hint only needs to be used a few times. What is gone you learn as if it were new, and first of all the gap that others are standing on.",
+    "ru": "Тому, что вспомнилось по подсказке, хватит нескольких повторений в деле. Ушедшее учите как новое, и прежде всего тот пробел, на котором держатся другие.",
+    "uz": "Ishora bilan esga kelganini bir necha marta ishlatish yetadi. Ketganini esa yangidek o‘rganasiz, birinchi navbatda boshqalari tayanib turgan bo‘shliqni."
+   },
+   "until": {
+    "by": "level",
+    "level": "recalled",
+    "share": 0.7
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "Work on one gap",
+      "ru": "Поработать над одним пробелом",
+      "uz": "Bitta bo‘shliq ustida ishlash"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Back in use",
+    "ru": "Снова в деле",
+    "uz": "Yana ishlatish"
+   },
+   "do": {
+    "en": "It went away because nothing in your life was asking for it. Find it a job in the life you have now, not in the one you had then.",
+    "ru": "Это ушло, потому что ни для чего вам не требовалось. Найдите ему применение в нынешней жизни, а не в той, прежней.",
+    "uz": "U unutildi, chunki hayotingizda hech narsa uni so‘ramay qo‘ygan edi. Unga avvalgi emas, hozirgi hayotingizdan ish toping."
+   },
+   "until": {
+    "by": "level",
+    "level": "used",
+    "share": 0.5
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Use it once, for something real",
+      "ru": "Применить один раз в настоящем деле",
+      "uz": "Haqiqiy ishda bir marta qo‘llash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Ten mixed problems",
+      "ru": "Десять разных задач",
+      "uz": "O‘nta aralash masala"
+     },
+     "to": "mixed"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "What is still there",
+    "ru": "Что ещё осталось",
+    "uz": "Nimalar hali joyida"
+   },
+   "put": [
+    {
+     "en": "The last time I did this was … Without any notes, what do I still know or do by itself?",
+     "ru": "Последний раз это было … Без записей: что я ещё знаю, что получается само?",
+     "uz": "Oxirgi marta bu bilan … shug‘ullanganman. Yozuvlarsiz: nimani hali bilaman, nima o‘z-o‘zidan chiqadi?"
+    },
+    {
+     "en": "Which words do I recognise but could no longer explain?",
+     "ru": "Какие слова я узнаю, но объяснить уже не могу?",
+     "uz": "Qaysi so‘zlarni taniyman-u, lekin endi tushuntirib bera olmayman?"
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "Why I stopped",
+    "ru": "Почему всё прервалось",
+    "uz": "Nega to‘xtab qolgan edi"
+   },
+   "put": [
+    {
+     "en": "What was it really: no time, no use for it, a teacher, one hard place I never got past?",
+     "ru": "Что было причиной на самом деле: нехватка времени, учитель, одно трудное место, которое так и не далось, или это просто стало не нужно?",
+     "uz": "Aslida nima edi: vaqt yo‘qmidi, kerak bo‘lmay qoldimi, o‘qituvchi sababmi yoki hech yengib bo‘lmagan bitta qiyin joymi?"
+    },
+    {
+     "en": "Is it still in the way today? Then this time I do it differently: …",
+     "ru": "Мешает ли это и сегодня? Тогда на этот раз иначе: …",
+     "uz": "Bu bugun ham xalaqit beradimi? Unda bu safar boshqacha qilaman: …"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Three piles",
+    "ru": "Три стопки",
+    "uz": "Uchta to‘p"
+   },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Part",
+        "ru": "Часть",
+        "uz": "Qism"
+       },
+       {
+        "en": "There, hint or gone",
+        "ru": "Осталось, по подсказке или ушло",
+        "uz": "Joyida, ishora bilan yoki ketgan"
+       },
+       {
+        "en": "How I know",
+        "ru": "Из чего это видно",
+        "uz": "Qayerdan bildim"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "en": "“I know that” counts only if I have just done it or said it.",
+     "ru": "«Это я знаю» считается, только если я прямо сейчас это делаю или говорю.",
+     "uz": "“Buni bilaman” degani faqat hozirgina qilib yoki aytib bergan bo‘lsam hisoblanadi."
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "What has changed meanwhile",
+    "ru": "Что за это время изменилось",
+    "uz": "Shu orada nima o‘zgardi"
+   },
+   "put": [
+    {
+     "en": "Not everything I remember is still right. Whom or what can I ask about what is new?",
+     "ru": "Не всё, что я помню, до сих пор верно. У кого или где узнать, что нового?",
+     "uz": "Eslaganlarimning hammasi ham hozir to‘g‘ri emas. Yangiliklarni kimdan yoki qayerdan bilsam bo‘ladi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "As I learned it",
+        "ru": "Как меня учили",
+        "uz": "Menga qanday o‘rgatishgan"
+       },
+       {
+        "en": "As it is done now",
+        "ru": "Как делают теперь",
+        "uz": "Hozir qanday qilinadi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "The gap under the others",
+    "ru": "Пробел под другими пробелами",
+    "uz": "Boshqalarining tagidagi bo‘shliq"
+   },
+   "put": [
+    {
+     "en": "Which gap, once closed, would make several others smaller?",
+     "ru": "Какой пробел, если его закрыть, уменьшит сразу несколько других?",
+     "uz": "Qaysi bo‘shliq to‘lsa, yana bir nechtasi o‘zi kichrayadi?"
+    },
+    {
+     "tool": "order",
+     "data": {
+      "title": {
+       "en": "I repair them in this order",
+       "ru": "Чиню в таком порядке",
+       "uz": "Shu tartibda to‘ldiraman"
+      },
+      "items": [
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "chapters": true,
+   "or": [
+    {
+     "en": "The first gap",
+     "ru": "Первый пробел",
+     "uz": "Birinchi bo‘shliq"
+    },
+    {
+     "en": "The second gap",
+     "ru": "Второй пробел",
+     "uz": "Ikkinchi bo‘shliq"
+    },
+    {
+     "en": "The third gap",
+     "ru": "Третий пробел",
+     "uz": "Uchinchi bo‘shliq"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "A job for it this year",
+    "ru": "Где это пригодится в этом году",
+    "uz": "Bu yil u menga qayerda kerak"
+   },
+   "put": [
+    {
+     "en": "Where in an ordinary week could I need this? Who would notice?",
+     "ru": "Для чего мне это в обычную неделю? Кто это заметит?",
+     "uz": "Oddiy haftamda bu nimaga yaraydi? Buni kim payqaydi?"
+    },
+    {
+     "todo": {
+      "en": "The first small use has a date",
+      "ru": "У первого маленького применения есть дата",
+      "uz": "Birinchi kichik qo‘llashning kuni belgilangan"
+     }
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "The first weeks back",
+       "ru": "Первые недели после возвращения",
+       "uz": "Qaytgandan keyingi birinchi haftalar"
+      },
+      "aim": {
+       "en": "Used for something real, not as an exercise",
+       "ru": "Применить в настоящем деле, а не ради упражнения",
+       "uz": "Mashq uchun emas, haqiqiy ishda qo‘llash"
+      },
+      "rows": []
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "To be on the safe side you begin at page one. A week later you are bored among things you know, and stop a second time. Begin with the first thing that is really gone.",
+  "ru": "Для верности вы начинаете с первой страницы. Через неделю скучаете среди знакомого и бросаете во второй раз. Начните с первого, что действительно ушло.",
+  "uz": "Ehtiyot shart deb birinchi sahifadan boshlaysiz. Bir haftadan keyin bilgan narsalaringiz orasida zerikib, ikkinchi marta tashlab qo‘yasiz. Chindan ham ketgan birinchi narsadan boshlang."
+ },
+ "signs": {
+  "en": "You use something without stopping to wonder whether you still know it. And parts you had put on the “gone” pile come back almost by themselves.",
+  "ru": "Вы что-то применяете и уже не задумываетесь, помните ли это. А части из стопки «ушло» возвращаются почти сами.",
+  "uz": "Biror narsani “hali esimdamikan” deb o‘ylab o‘tirmay ishlatasiz. “Ketgan” to‘pidagi qismlar ham deyarli o‘zi qaytib keladi."
+ },
+ "next": [
+  "weak-spot",
+  "mixed-practice",
+  "long-memory"
+ ]
+}

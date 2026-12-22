@@ -1,0 +1,185 @@
+{
+ "id": "big-book",
+ "group": "make",
+ "minutes": 30,
+ "length": { "en": "one to two months", "ru": "от одного до двух месяцев", "uz": "bir oydan ikki oygacha" },
+ "name": { "en": "A long book to the end", "ru": "Толстая книга до конца", "uz": "Qalin kitobni oxirigacha" },
+ "what": {
+  "en": "You go in with one question, close and retell every chapter, and put the whole book on one page. Then you see what it changes for you.",
+  "ru": "Вы начинаете с одного вопроса, пересказываете каждую главу, закрыв книгу, и сводите всё на одну страницу. А потом смотрите, что изменилось для вас.",
+  "uz": "Bitta savol bilan boshlaysiz, har bobni kitobni yopib aytib berasiz va butun kitobni bir sahifaga jamlaysiz. Keyin u sizda nimani o‘zgartirganini ko‘rasiz."
+ },
+ "when": {
+  "en": "You finish books and forget them, or you stop on page eighty.",
+  "ru": "Вы дочитываете книги и забываете их. Или бросаете на восьмидесятой странице.",
+  "uz": "Kitobni o‘qib tugatasiz-u, esingizdan chiqadi. Yoki sakseninchi betda tashlab qo‘yasiz."
+ },
+ "for": [
+  { "en": "The history of a country", "ru": "История страны", "uz": "Bir mamlakat tarixi" },
+  { "en": "A textbook on economics", "ru": "Учебник по экономике", "uz": "Iqtisodiyot darsligi" },
+  { "en": "A great old novel", "ru": "Большой старый роман", "uz": "Katta eski roman" },
+  { "en": "A book on raising children", "ru": "Книга о воспитании детей", "uz": "Bola tarbiyasi haqidagi kitob" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "A question before page one", "ru": "Вопрос до первой страницы", "uz": "Birinchi betdan oldin savol" },
+   "do": {
+    "en": "Look at the contents, the first pages and the last ones, and write down what you want from this book. Without a question every line looks equally important, and that is what makes long books tiring.",
+    "ru": "Просмотрите оглавление, первые страницы и последние, а потом запишите, чего вы ждёте от этой книги. Без вопроса все строки кажутся одинаково важными, от этого толстые книги и утомляют.",
+    "uz": "Mundarijani, boshidagi va oxiridagi betlarni ko‘rib chiqing, keyin bu kitobdan nima kutayotganingizni yozing. Savol bo‘lmasa, hamma satr birdek muhim ko‘rinadi, qalin kitob shundan charchatadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Write your question in one sentence", "ru": "Записать свой вопрос одним предложением", "uz": "Savolingizni bitta gap bilan yozish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Read, close, retell", "ru": "Прочитать, закрыть, пересказать", "uz": "O‘qish, yopish, aytib berish" },
+   "do": {
+    "en": "After each chapter close the book and write what it said, in your own words. It takes a few minutes and feels harder than underlining. Those minutes are what you will still have next year.",
+    "ru": "После каждой главы закройте книгу и запишите своими словами, о чём она была. Это несколько минут, и это труднее, чем подчёркивать. Но через год у вас останутся именно они.",
+    "uz": "Har bobdan keyin kitobni yoping va unda nima deyilganini o‘z so‘zingiz bilan yozing. Bu bir necha daqiqa oladi va tagiga chizishdan qiyinroq. Lekin bir yildan keyin yodingizda aynan shu qoladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Read as far as the next natural stop", "ru": "Дочитать до ближайшей смысловой остановки", "uz": "Fikr tugaydigan joygacha o‘qish" } },
+    { "do": { "en": "Close the book and write what stayed", "ru": "Закрыть книгу и записать, что осталось в голове", "uz": "Kitobni yopib, yodda qolganini yozish" }, "to": "close" },
+    { "do": { "en": "Bring back the earlier chapters due today", "ru": "Вспомнить прежние главы, которые пришли на сегодня", "uz": "Bugunga kelgan oldingi boblarni eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "The whole book on one page", "ru": "Вся книга на одной странице", "uz": "Butun kitob bir sahifada" },
+   "do": {
+    "en": "Work from your retellings, and open the book only to check. You are looking for the line that runs through it: what the author starts from, where it leads, and which chapters carry the weight.",
+    "ru": "Работайте по своим пересказам, а книгу открывайте только для проверки. Ищите линию, которая идёт через всю книгу: с чего автор начинает, к чему ведёт и на каких главах всё держится.",
+    "uz": "O‘zingiz yozgan qisqa bayonlar bilan ishlang, kitobni faqat tekshirish uchun oching. Butun kitobdan o‘tgan chiziqni qidiring: muallif nimadan boshlaydi, qayerga olib boradi va asosiy yuk qaysi boblarda."
+   },
+   "until": { "by": "level", "level": "recalled", "share": 0.7 },
+   "day": [
+    { "do": { "en": "Put one more part of the book in its place", "ru": "Поставить на место ещё одну часть книги", "uz": "Kitobning yana bir qismini o‘z joyiga qo‘yish" }, "to": "page" },
+    { "do": { "en": "Bring back what is due today", "ru": "Вспомнить то, что пришло на сегодня", "uz": "Bugunga kelganlarini eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "What is different now", "ru": "Что теперь иначе", "uz": "Endi nima boshqacha" },
+   "do": {
+    "en": "Go back to your first question and answer it with the book shut. Then choose one thing you will do or see differently, because a book that changes nothing fades quickly.",
+    "ru": "Вернитесь к первому вопросу и ответьте на него, не открывая книгу. Потом выберите одно, что будете делать или видеть иначе: книга, которая ничего не меняет, быстро стирается из памяти.",
+    "uz": "Birinchi savolingizga qayting va kitobni ochmasdan javob bering. Keyin endi boshqacha qiladigan yoki boshqacha qaraydigan bitta narsani tanlang, chunki hech narsani o‘zgartirmagan kitob tez unutiladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Answer your question without the book", "ru": "Ответить на свой вопрос без книги", "uz": "Savolingizga kitobsiz javob berish" }, "to": "page" },
+    { "do": { "en": "Tell somebody what the book is about", "ru": "Рассказать кому-нибудь, о чём книга", "uz": "Kitob nima haqida ekanini kimgadir aytib berish" }, "to": "explain" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "My question to this book", "ru": "Мой вопрос к этой книге", "uz": "Bu kitobga savolim" },
+   "put": [
+    { "en": "When I close the last page, I want to be able to say …", "ru": "Закрыв последнюю страницу, я хочу суметь сказать, …", "uz": "Oxirgi betni yopganimda, shuni ayta olishni istayman: …" },
+    { "en": "What do I believe about this already, before the author has said a word?", "ru": "Что я думаю об этом уже сейчас, пока автор не сказал ни слова?", "uz": "Muallif hali bir so‘z aytmasdan, bu haqda o‘zim nima deb o‘ylayman?" }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "A walk around the book", "ru": "Обойти книгу кругом", "uz": "Kitobni aylanib chiqish" },
+   "put": [
+    { "todo": { "en": "Read the contents slowly, like a map", "ru": "Медленно прочитать оглавление, как карту", "uz": "Mundarijani xaritadek shoshilmay o‘qish" } },
+    { "todo": { "en": "Read the first two pages and the last two", "ru": "Прочитать первые две страницы и последние две", "uz": "Birinchi ikki bet bilan oxirgi ikki betni o‘qish" } },
+    { "en": "Which chapters look closest to my question? Which may I read quickly?", "ru": "Какие главы ближе всего к моему вопросу? Какие можно прочитать быстро?", "uz": "Qaysi boblar savolimga eng yaqin? Qaysilarini tez o‘qib o‘tsam bo‘ladi?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "An evening with the book", "ru": "Вечер с книгой", "uz": "Kitob bilan bir oqshom" },
+   "put": [
+    { "en": "Where and when do I read, so that I don’t have to decide it again every day?", "ru": "Где и когда я читаю, чтобы не решать это каждый день заново?", "uz": "Har kuni qaytadan o‘ylab o‘tirmaslik uchun qayerda va qachon o‘qiyman?" },
+    {
+     "tool": "routine",
+     "data": {
+      "title": { "en": "Half an hour, one stretch of the book", "ru": "Полчаса, один отрезок книги", "uz": "Yarim soat, kitobdan bir bo‘lak" },
+      "steps": [
+       { "do": { "en": "Say from memory where you stopped and what was going on", "ru": "Вспомнить, на чём остановились и о чём шла речь", "uz": "Qayerda to‘xtaganingiz va gap nima haqida ekanini yoddan aytish" }, "minutes": 2 },
+       { "do": { "en": "Read without a pencil", "ru": "Читать без карандаша", "uz": "Qalamsiz o‘qish" }, "minutes": 20 },
+       { "do": { "en": "Close the book and write what it said", "ru": "Закрыть книгу и записать, о чём прочитали", "uz": "Kitobni yopib, nima o‘qiganingizni yozish" }, "minutes": 6 },
+       { "do": { "en": "Write what you expect to come next", "ru": "Записать, чего вы ждёте дальше", "uz": "Davomida nima bo‘lishini taxmin qilib yozish" }, "minutes": 2 }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "chapters": true,
+   "or": [
+    { "en": "The first chapter, retold", "ru": "Первая глава своими словами", "uz": "Birinchi bob, o‘z so‘zim bilan" },
+    { "en": "The second chapter, retold", "ru": "Вторая глава своими словами", "uz": "Ikkinchi bob, o‘z so‘zim bilan" },
+    { "en": "The third chapter, retold", "ru": "Третья глава своими словами", "uz": "Uchinchi bob, o‘z so‘zim bilan" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The line through the book", "ru": "Линия через всю книгу", "uz": "Butun kitobdan o‘tgan chiziq" },
+   "put": [
+    { "en": "The whole book in one sentence: the author wants me to see that …, because …", "ru": "Вся книга одним предложением: автор хочет показать, что …, потому что …", "uz": "Butun kitob bitta gapda: muallif menga … ekanini ko‘rsatmoqchi, chunki …" },
+    {
+     "tool": "order",
+     "data": {
+      "title": { "en": "The steps the author leads me through", "ru": "Шаги, по которым ведёт автор", "uz": "Muallif meni olib o‘tadigan qadamlar" },
+      "items": ["", "", "", "", ""]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "What each part is there for", "ru": "Зачем нужна каждая часть", "uz": "Har bir qism nima uchun kerak" },
+   "put": [
+    { "en": "Take a part away in your mind. What would no longer hold, or no longer make sense?", "ru": "Мысленно уберите одну часть. Что перестанет держаться или станет непонятным?", "uz": "Bir qismni xayolan olib tashlang. Nima asossiz yoki tushunarsiz bo‘lib qoladi?" },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Part", "ru": "Часть", "uz": "Qism" },
+       { "en": "What it adds", "ru": "Что она добавляет", "uz": "Nima qo‘shadi" },
+       { "en": "The example I remember", "ru": "Пример, который запомнился", "uz": "Esimda qolgan misol" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "My question, answered", "ru": "Ответ на мой вопрос", "uz": "Savolimga javob" },
+   "put": [
+    { "en": "Read the question from the first day. What do I answer now, with the book shut?", "ru": "Перечитайте вопрос первого дня. Что я отвечу теперь, не открывая книгу?", "uz": "Birinchi kundagi savolni qayta o‘qing. Endi kitobni ochmasdan nima deb javob beraman?" },
+    { "en": "Where do I not believe the author, and what makes me doubt?", "ru": "В чём я автору не верю и что вызывает сомнение?", "uz": "Muallifning qaysi gapiga ishonmayman va nimasi shubha uyg‘otadi?" },
+    { "tool": "explain" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "What I take with me", "ru": "Что я беру с собой", "uz": "O‘zim bilan olib ketadiganim" },
+   "put": [
+    { "en": "Before this book I used to … From now on I will …", "ru": "До этой книги я обычно … Теперь я буду …", "uz": "Bu kitobgacha men odatda … Endi esa …" },
+    { "todo": { "en": "Do it once this week", "ru": "Сделать это один раз на этой неделе", "uz": "Buni shu hafta bir marta qilib ko‘rish" } },
+    { "todo": { "en": "In a month, read these pages again instead of the book", "ru": "Через месяц перечитать эти страницы, а не всю книгу", "uz": "Bir oydan keyin kitobni emas, shu sahifalarni qayta o‘qish" } }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "One heavy chapter stops you, and the book lies there for weeks. Skip it, write down in one line what you skipped, and read on. You can come back when you know what it was needed for.",
+  "ru": "Вы застреваете на одной тяжёлой главе, и книга лежит неделями. Пропустите её, запишите одной строкой, что пропустили, и читайте дальше. Вернётесь, когда станет ясно, зачем она была нужна.",
+  "uz": "Bitta og‘ir bobda to‘xtab qolasiz va kitob haftalab yotadi. Uni o‘tkazib yuboring, nimani o‘tkazganingizni bir satrda yozib qo‘ying va davom eting. Nima uchun kerakligi bilingach, qaytasiz."
+ },
+ "signs": {
+  "en": "Somebody asks what the book is about, and you can talk for three minutes without opening it.",
+  "ru": "Вас спрашивают, о чём книга, и вы три минуты рассказываете, не заглядывая в неё.",
+  "uz": "Kitob nima haqida deb so‘rashsa, unga qaramasdan uch daqiqa gapirib bera olasiz."
+ },
+ "next": ["long-memory", "hard-text", "own-question"]
+}

@@ -1,0 +1,612 @@
+{
+ "id": "past-the-middle",
+ "group": "language",
+ "minutes": 30,
+ "length": {
+  "en": "about six weeks",
+  "ru": "около шести недель",
+  "uz": "taxminan olti hafta"
+ },
+ "name": {
+  "en": "Past the middle level",
+  "ru": "Сдвинуться со среднего уровня",
+  "uz": "O‘rta darajadan nariga"
+ },
+ "what": {
+  "en": "One narrow topic, three mistakes of your own and more exact words. You get better in one place where you can hear it, and then you take the next.",
+  "ru": "Одна узкая тема, три собственные ошибки и более точные слова. Вы становитесь лучше в одном месте, где это слышно, а потом берёте следующее.",
+  "uz": "Bitta tor mavzu, o‘zingizning uchta xatoyingiz va aniqroq so‘zlar. Avval bir joyda, sezilarli darajada yaxshilanasiz, keyin navbatdagisini olasiz."
+ },
+ "when": {
+  "en": "You understand almost everything and speak the same way as a year ago.",
+  "ru": "Вы понимаете почти всё, а говорите так же, как год назад.",
+  "uz": "Deyarli hammasini tushunasiz, lekin bir yil oldin qanday gapirsangiz, hozir ham shunday."
+ },
+ "for": [
+  {
+   "en": "A language I use at work",
+   "ru": "Язык, на котором я работаю",
+   "uz": "Ishda gaplashadigan tilim"
+  },
+  {
+   "en": "The language of my studies",
+   "ru": "Язык, на котором я учусь",
+   "uz": "O‘qiyotgan joyimdagi til"
+  },
+  {
+   "en": "A language I read well and speak badly",
+   "ru": "Язык, на котором я хорошо читаю и плохо говорю",
+   "uz": "Yaxshi o‘qiydigan, lekin yomon gapiradigan tilim"
+  },
+  {
+   "en": "The language of the country I live in",
+   "ru": "Язык страны, где я живу",
+   "uz": "Men yashaydigan mamlakat tili"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Hear where I stopped",
+    "ru": "Услышать, где всё остановилось",
+    "uz": "Qayerda to‘xtab qolganimni eshitish"
+   },
+   "do": {
+    "en": "You get by everywhere, and that is exactly why nothing changes any more. Record three minutes about something complicated and listen for the detours, the places where you said something easier than you meant. That is where the work is.",
+    "ru": "Вы везде справляетесь, и именно поэтому ничего больше не меняется. Запишите три минуты о чём-нибудь сложном и ищите обходные пути, места, где вы сказали проще, чем хотели. Там и есть работа.",
+    "uz": "Hamma joyda uddalab ketyapsiz, aynan shuning uchun hech narsa o‘zgarmayapti. Murakkabroq narsa haqida uch daqiqa gapirib, yozib oling va aylanib o‘tgan joylaringizni, ya’ni o‘ylaganingizdan osonroq aytgan joylaringizni toping. Ish o‘sha yerda."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Record, then listen once for the detours",
+      "ru": "Записать и один раз прослушать, отмечая обходные пути",
+      "uz": "Yozib olib, aylanib o‘tgan joylarni belgilab bir marta tinglash"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "One topic for two weeks",
+    "ru": "Одна тема на две недели",
+    "uz": "Ikki haftaga bitta mavzu"
+   },
+   "do": {
+    "en": "Read and listen to several people on one question. The same words come back by themselves, each time in other company, and so they settle. With a new topic every day you meet each word once and lose it.",
+    "ru": "Читайте и слушайте разных людей об одном и том же. Одни и те же слова возвращаются сами, каждый раз с новыми соседями, и так закрепляются. Если менять тему каждый день, вы встретите слово один раз и потеряете.",
+    "uz": "Bitta savol haqida turli odamlarni o‘qing va tinglang. O‘sha so‘zlar o‘zi qaytib kelaveradi, har safar boshqa so‘zlar yonida, shu tarzda esda qoladi. Har kuni yangi mavzu olsangiz, har bir so‘zni bir marta ko‘rib, yo‘qotasiz."
+   },
+   "until": {
+    "by": "ideas",
+    "n": 15
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Read or hear one more person on the topic",
+      "ru": "Прочитать или послушать ещё одного человека об этой теме",
+      "uz": "Shu mavzuda yana bir kishini o‘qish yoki tinglash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Keep two words that you have now met twice",
+      "ru": "Сохранить два слова, которые встретились уже дважды",
+      "uz": "Ikkinchi marta uchragan ikkita so‘zni saqlab qo‘yish"
+     }
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Their way and mine",
+    "ru": "Как у них и как у меня",
+    "uz": "Ularniki va meniki"
+   },
+   "do": {
+    "en": "Note only the thoughts of a short passage, and the next day write it again from your notes. Side by side you see what reading hides: you understood every word, and you would never have put it like that.",
+    "ru": "Запишите только мысли короткого отрывка, а на следующий день напишите его заново по этим заметкам. Рядом с оригиналом видно то, что незаметно при чтении: понятно каждое слово, но сами вы бы так не сказали.",
+    "uz": "Qisqa parchaning faqat fikrlarini yozib oling va ertasi kuni shu yozuvlardan uni qaytadan yozing. Yonma-yon qo‘ysangiz, o‘qiganda sezilmaydigan narsa ko‘rinadi: har bir so‘z tushunarli, lekin o‘zingiz hech qachon bunday demagan bo‘lardingiz."
+   },
+   "until": {
+    "by": "level",
+    "level": "used",
+    "share": 0.5
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Close the passage and write it again",
+      "ru": "Закрыть отрывок и написать его заново",
+      "uz": "Parchani yopib, qaytadan yozish"
+     },
+     "to": "close"
+    },
+    {
+     "do": {
+      "en": "Use one phrase of theirs in a message of mine",
+      "ru": "Вставить один их оборот в своё сообщение",
+      "uz": "Ularning bitta iborasini o‘z xabarimda ishlatish"
+     }
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Three mistakes, no more",
+    "ru": "Три ошибки, не больше",
+    "uz": "Uchta xato, ko‘p emas"
+   },
+   "do": {
+    "en": "You have made the same few for years, because people understand you anyway. Choose three and listen for nothing else. If you watch for everything at once, you stop talking.",
+    "ru": "Одни и те же несколько ошибок живут годами, потому что вас и так понимают. Выберите три и следите только за ними. Если следить за всем сразу, вы просто замолчите.",
+    "uz": "Yillar davomida o‘sha bir nechta xatoni qilasiz, chunki sizni baribir tushunishadi. Uchtasini tanlang va faqat shularni kuzating. Hammasini birdan kuzatsangiz, gapirmay qo‘yasiz."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Say the three right sentences aloud",
+      "ru": "Сказать вслух три правильные фразы",
+      "uz": "Uchta to‘g‘ri gapni ovoz chiqarib aytish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Look at the mistakes that are still open",
+      "ru": "Посмотреть ошибки, которые ещё не закрыты",
+      "uz": "Hali yopilmagan xatolarni ko‘rib chiqish"
+     },
+     "to": "mistakes"
+    },
+    {
+     "do": {
+      "en": "Do ten mixed problems",
+      "ru": "Решить десять заданий вперемешку",
+      "uz": "O‘nta aralash topshiriqni bajarish"
+     },
+     "to": "mixed"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The same three minutes",
+    "ru": "Те же три минуты",
+    "uz": "O‘sha uch daqiqa"
+   },
+   "do": {
+    "en": "From day to day you don’t notice any change. So answer the question of the first day once more and put the two recordings side by side.",
+    "ru": "Изо дня в день перемены не видны. Поэтому ответьте ещё раз на вопрос первого дня и сравните две записи.",
+    "uz": "Kundan kunga o‘zgarish sezilmaydi. Shuning uchun birinchi kundagi savolga yana bir marta javob bering va ikkala ovoz yozuvini solishtiring."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Record again and compare",
+      "ru": "Записать ещё раз и сравнить",
+      "uz": "Yana yozib olib, solishtirish"
+     },
+     "to": "page"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "Three minutes, unprepared",
+    "ru": "Три минуты без подготовки",
+    "uz": "Tayyorgarliksiz uch daqiqa"
+   },
+   "put": [
+    {
+     "en": "What do I have an opinion on that takes more than one sentence to explain? I write the question here and then talk, without notes and without stopping.",
+     "ru": "О чём у меня есть мнение, которое не объяснишь одной фразой? Записываю вопрос здесь и говорю, без заметок и без остановок.",
+     "uz": "Nima haqida bitta gapga sig‘maydigan fikrim bor? Savolni shu yerga yozaman va gapiraman, qog‘ozsiz va to‘xtamasdan."
+    },
+    {
+     "tool": "voice",
+     "data": {
+      "title": {
+       "en": "The first recording",
+       "ru": "Первая запись",
+       "uz": "Birinchi ovoz yozuvi"
+      },
+      "takes": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "Where I took a detour",
+    "ru": "Где пришлось обходить",
+    "uz": "Qayerda aylanib o‘tdim"
+   },
+   "put": [
+    {
+     "en": "Where did I use a word that fits anything, because the exact one wasn’t there? Which thought did I leave out because it was too hard to say?",
+     "ru": "Где вместо точного слова прозвучало слово на все случаи? Какую мысль пришлось выбросить, потому что её трудно было выразить?",
+     "uz": "Qayerda aniq so‘z o‘rniga hamma narsaga tushaveradigan so‘zni ishlatdim? Qaysi fikrni aytish qiyin bo‘lgani uchun tashlab ketdim?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What I said",
+        "ru": "Что прозвучало",
+        "uz": "Nima dedim"
+       },
+       {
+        "en": "What I meant",
+        "ru": "Что имелось в виду",
+        "uz": "Nima demoqchi edim"
+       },
+       {
+        "en": "How someone who grew up with it says it",
+        "ru": "Как скажет тот, для кого язык родной",
+        "uz": "Shu til ona tili bo‘lgan odam qanday aytadi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "A question for two weeks",
+    "ru": "Вопрос на две недели",
+    "uz": "Ikki haftalik savol"
+   },
+   "put": [
+    {
+     "en": "What could I follow for two weeks without getting bored? Make it narrower until it is a question: not health, but why so many people sleep badly.",
+     "ru": "За чем мне не надоест следить две недели? Сужайте, пока не выйдет вопрос: не здоровье, а почему столько людей плохо спит.",
+     "uz": "Ikki hafta davomida nimani zerikmasdan kuzata olaman? Savolga aylanguncha toraytiring: sog‘liq emas, balki nega shuncha odam yomon uxlaydi."
+    },
+    {
+     "todo": {
+      "en": "Two people who write about it",
+      "ru": "Два человека, которые об этом пишут",
+      "uz": "Bu haqda yozadigan ikki kishi"
+     }
+    },
+    {
+     "todo": {
+      "en": "Two people who talk about it, recorded",
+      "ru": "Два человека, которые об этом говорят, в записи",
+      "uz": "Bu haqda gapiradigan ikki kishi, yozuvda"
+     }
+    },
+    {
+     "todo": {
+      "en": "One who sees it quite differently",
+      "ru": "Один, кто смотрит на это совсем иначе",
+      "uz": "Bunga butunlay boshqacha qaraydigan bir kishi"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Words I met again",
+    "ru": "Слова, которые встретились снова",
+    "uz": "Yana uchragan so‘zlar"
+   },
+   "put": [
+    {
+     "en": "I don’t write down a word the first time. The second time it has earned its place. What stood beside it in each case?",
+     "ru": "Слово, увиденное впервые, я не записываю. Встретилось второй раз, значит, заслужило место. Что стояло рядом с ним в каждом случае?",
+     "uz": "So‘zni birinchi ko‘rganimda yozmayman. Ikkinchi marta uchrasa, yozishga arziydi. Har safar uning yonida nima turgan edi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "The word",
+        "ru": "Слово",
+        "uz": "So‘z"
+       },
+       {
+        "en": "What it means here",
+        "ru": "Что значит здесь",
+        "uz": "Bu yerda nimani bildiradi"
+       },
+       {
+        "en": "What stood beside it",
+        "ru": "Что стояло рядом",
+        "uz": "Yonida nima turgan"
+       },
+       {
+        "en": "My own sentence with it",
+        "ru": "Моя фраза с ним",
+        "uz": "U bilan o‘z gapim"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "A passage, written again",
+    "ru": "Отрывок, написанный заново",
+    "uz": "Qaytadan yozilgan parcha"
+   },
+   "put": [
+    {
+     "en": "The thoughts of the passage, a few words each. Tomorrow I turn them back into sentences, without looking.",
+     "ru": "Мысли отрывка, каждая в двух-трёх словах. Завтра я снова сделаю из них предложения, не подглядывая.",
+     "uz": "Parchadagi fikrlar, har biri ikki-uch so‘zda. Ertaga ularni qaramasdan yana gapga aylantiraman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "How I put it",
+        "ru": "Как у меня",
+        "uz": "Menda qanday"
+       },
+       {
+        "en": "How they put it",
+        "ru": "Как у них",
+        "uz": "Ularda qanday"
+       },
+       {
+        "en": "What theirs does that mine doesn’t",
+        "ru": "Что есть у них и чего нет у меня",
+        "uz": "Ularnikida nima bor-u, menikida yo‘q"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Two words that are almost the same",
+    "ru": "Два почти одинаковых слова",
+    "uz": "Deyarli bir xil ikkita so‘z"
+   },
+   "put": [
+    {
+     "en": "Where would one fit and the other sound odd? Which is stronger, which is colder, who would say it and to whom?",
+     "ru": "Где одно подойдёт, а другое прозвучит странно? Какое сильнее, какое холоднее, кто и кому так скажет?",
+     "uz": "Qayerda biri mos keladi-yu, ikkinchisi g‘alati eshitiladi? Qaysi biri kuchliroq, qaysi biri sovuqroq, kim kimga shunday deydi?"
+    },
+    {
+     "tool": "twins"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "My three",
+    "ru": "Мои три",
+    "uz": "Mening uchtam"
+   },
+   "put": [
+    {
+     "en": "Ask someone who corrects you: which ones come again and again? Choose the three that disturb people most, not the three that are easiest to explain.",
+     "ru": "Спросите того, кто вас поправляет: какие повторяются снова и снова? Возьмите три, которые больше всего мешают слушать, а не те, что проще объяснить.",
+     "uz": "Sizni to‘g‘rilaydigan odamdan so‘rang: qaysilari qayta-qayta uchraydi? Tushuntirish oson bo‘lgan uchtasini emas, tinglovchiga eng ko‘p xalaqit beradigan uchtasini oling."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What slips out",
+        "ru": "Что вырывается",
+        "uz": "Og‘zimdan nima chiqib ketadi"
+       },
+       {
+        "en": "When it happens",
+        "ru": "Когда это случается",
+        "uz": "Qachon shunday bo‘ladi"
+       },
+       {
+        "en": "A true sentence with the right form",
+        "ru": "Правдивая фраза с верной формой",
+        "uz": "To‘g‘ri shakldagi rost gap"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "How early I catch it",
+    "ru": "Как рано я её ловлю",
+    "uz": "Uni qanchalik erta ushlayman"
+   },
+   "put": [
+    {
+     "en": "First you notice a mistake the next day, then right after saying it, then in the middle, then before. How far has each of the three come?",
+     "ru": "Сначала ошибку замечаешь на следующий день, потом сразу после, потом посреди фразы, потом до неё. Докуда дошла каждая из трёх?",
+     "uz": "Xatoni avval ertasi kuni sezasiz, keyin aytgan zahotingiz, keyin gapning o‘rtasida, oxirida esa aytishdan oldin. Uchtasining har biri qayergacha yetdi?"
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "Talks in which I listened for the three",
+       "ru": "Разговоры, в которых я слежу за тремя",
+       "uz": "Uchtasini kuzatgan suhbatlarim"
+      },
+      "aim": {
+       "en": "Notice it before I say it",
+       "ru": "Заметить до того, как скажу",
+       "uz": "Aytishdan oldin sezish"
+      },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": {
+    "en": "The first question again",
+    "ru": "Снова первый вопрос",
+    "uz": "Yana birinchi savol"
+   },
+   "put": [
+    {
+     "tool": "voice",
+     "data": {
+      "title": {
+       "en": "The second recording",
+       "ru": "Вторая запись",
+       "uz": "Ikkinchi ovoz yozuvi"
+      },
+      "takes": []
+     }
+    },
+    {
+     "en": "Which thought do I now say straight out that I walked around the first time? Which detour is still there? It leads to the next topic.",
+     "ru": "Какую мысль теперь удаётся сказать прямо, хотя в первый раз пришлось её обходить? Какой обход остался? Он и подскажет следующую тему.",
+     "uz": "Birinchi safar aylanib o‘tgan qaysi fikrimni endi to‘g‘ridan-to‘g‘ri aytyapman? Qaysi joyda hali ham aylanib o‘tyapman? Keyingi mavzuni o‘sha ko‘rsatadi."
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You reach for lists of rare words, because collecting them feels like getting on. But what sounds unfinished in your speech is mostly the ordinary words. Put the list away and go back to your one question.",
+  "ru": "Вы хватаетесь за списки редких слов, потому что собирать их похоже на движение вперёд. Но неточно в вашей речи звучат чаще всего обычные слова. Отложите список и вернитесь к своему вопросу.",
+  "uz": "Noyob so‘zlar ro‘yxatiga yopishasiz, chunki yig‘ish oldinga yurishdek tuyuladi. Lekin nutqingizda ko‘pincha oddiy so‘zlar noaniq chiqadi. Ro‘yxatni qo‘ying va o‘sha bitta savolingizga qayting."
+ },
+ "signs": {
+  "en": "You correct yourself in the middle of a sentence, without anyone’s help. In the second recording you say things you left out of the first.",
+  "ru": "Вы поправляете себя посреди фразы, без чужой помощи. Во второй записи есть мысли, которые в первой вы пропустили.",
+  "uz": "Gap o‘rtasida birovning yordamisiz o‘zingizni to‘g‘rilaysiz. Ikkinchi ovoz yozuvida birinchisida tashlab ketgan fikrlaringiz bor."
+ },
+ "next": [
+  "words-of-a-field",
+  "watch-yourself",
+  "error-log"
+ ]
+}

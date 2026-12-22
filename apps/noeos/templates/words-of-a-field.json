@@ -1,0 +1,582 @@
+{
+ "id": "words-of-a-field",
+ "group": "language",
+ "minutes": 25,
+ "length": {
+  "en": "one to two months",
+  "ru": "один или два месяца",
+  "uz": "bir-ikki oy"
+ },
+ "name": {
+  "en": "The words of a field",
+  "ru": "Язык одной области",
+  "uz": "Bir sohaning so‘zlari"
+ },
+ "what": {
+  "en": "You take words from real texts of the field, sort them into families, learn what goes with what and say each one simply. Then you use them with people who know.",
+  "ru": "Вы берёте слова из настоящих текстов, собираете их в семьи, узнаёте, что с чем сочетается, и объясняете каждое просто. А потом говорите с теми, кто в этом разбирается.",
+  "uz": "So‘zlarni sohaning haqiqiy matnlaridan olasiz, oilalarga ajratasiz, nima nima bilan kelishini o‘rganasiz va har birini sodda aytasiz. Keyin biladigan odamlar bilan gaplashasiz."
+ },
+ "when": {
+  "en": "People of the field talk among themselves and you lose the thread.",
+  "ru": "Специалисты говорят между собой, и вы теряете нить.",
+  "uz": "Soha odamlari o‘zaro gaplashsa, gapning uchini yo‘qotib qo‘yasiz."
+ },
+ "for": [
+  {
+   "en": "Medicine",
+   "ru": "Медицина",
+   "uz": "Tibbiyot"
+  },
+  {
+   "en": "Law",
+   "ru": "Право",
+   "uz": "Huquq"
+  },
+  {
+   "en": "Sailing",
+   "ru": "Парусное дело",
+   "uz": "Yelkanli kemada suzish"
+  },
+  {
+   "en": "Finance",
+   "ru": "Финансы",
+   "uz": "Moliya"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "The words that do the work",
+    "ru": "Слова, которые работают",
+    "uz": "Ishlaydigan so‘zlar"
+   },
+   "do": {
+    "en": "A dictionary of the field is thick, and most of it you will hardly ever meet. Take three real pieces, a report, a talk, a set of instructions, and collect what turns up in more than one. That is your list.",
+    "ru": "Словарь любой области толстый, и большая часть вам почти не встретится. Возьмите три настоящих вещи: отчёт, разговор, инструкцию, и соберите то, что есть хотя бы в двух. Это и будет ваш список.",
+    "uz": "Har bir sohaning lug‘ati qalin, lekin ko‘p qismi sizga deyarli uchramaydi. Uchta haqiqiy narsani oling: hisobot, suhbat, yo‘riqnoma, va kamida ikkitasida uchraganini yig‘ing. Ro‘yxatingiz shu bo‘ladi."
+   },
+   "until": {
+    "by": "ideas",
+    "n": 15
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Keep three words, each with the sentence it stood in",
+      "ru": "Сохранить три слова, каждое с его предложением",
+      "uz": "Uchta so‘zni o‘zi turgan gapi bilan saqlash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Families instead of lists",
+    "ru": "Семьи вместо списков",
+    "uz": "Ro‘yxat emas, oilalar"
+   },
+   "do": {
+    "en": "A word on its own has nothing to hold on to. Ask what it is a kind of, what it belongs to, what comes before it and what is its opposite. Then a new word finds relatives waiting for it.",
+    "ru": "Отдельному слову не за что держаться. Спросите, разновидность чего это, частью чего оно бывает, что идёт до него и что ему противоположно. Тогда каждое новое слово застаёт на месте родственников.",
+    "uz": "Yolg‘iz so‘zning ushlaydigan joyi yo‘q. U nimaning turi, nimaning qismi, undan oldin nima keladi, aksi nima, deb so‘rang. Shunda har bir yangi so‘z o‘z qarindoshlari yoniga keladi."
+   },
+   "until": {
+    "by": "level",
+    "level": "recalled",
+    "share": 0.7
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Give one word its relatives",
+      "ru": "Найти родственников одному слову",
+      "uz": "Bitta so‘zning qarindoshlarini topish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "What goes with what",
+    "ru": "Что с чем сочетается",
+    "uz": "Nima nima bilan keladi"
+   },
+   "do": {
+    "en": "In a field not only the names are fixed, but also what one does with the things. Say it with a different verb and everybody will understand you, and everybody will hear that you are new. So learn the word together with its neighbours.",
+    "ru": "В любой области закреплены не только названия, но и то, что с этими вещами делают. Возьмёте другой глагол, и вас поймут, но услышат, что вы новичок. Поэтому учите слово вместе с соседями.",
+    "uz": "Har bir sohada faqat nomlar emas, o‘sha narsalar bilan nima qilinishi ham qat’iy bo‘ladi. Boshqa fe’l ishlatsangiz, sizni tushunishadi, lekin yangi ekaningiz bilinib qoladi. Shuning uchun so‘zni qo‘shnilari bilan birga o‘rganing."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "use",
+    "n": 25
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Put two words into sentences about a real case",
+      "ru": "Вставить два слова во фразы о настоящем случае",
+      "uz": "Ikkita so‘zni haqiqiy holat haqidagi gaplarda ishlatish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do ten mixed problems",
+      "ru": "Решить десять заданий вперемешку",
+      "uz": "O‘nta aralash topshiriqni bajarish"
+     },
+     "to": "mixed"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "So that anyone understands",
+    "ru": "Чтобы понял любой",
+    "uz": "Har kim tushunadigan qilib"
+   },
+   "do": {
+    "en": "It is possible to use a technical word for years without quite knowing what is behind it. Explain it to somebody from outside and watch for the point where simple becomes wrong. That is where its exact meaning begins.",
+    "ru": "Можно годами употреблять термин, не вполне зная, что за ним стоит. Объясните его человеку со стороны и ищите место, где простое становится неверным. Там и начинается точный смысл.",
+    "uz": "Atamani yillab ishlatib, ortida nima turganini to‘liq bilmaslik mumkin. Uni sohadan tashqaridagi odamga tushuntiring va soddasi noto‘g‘riga aylanadigan joyni qidiring. Aniq ma’nosi o‘sha yerdan boshlanadi."
+   },
+   "until": {
+    "by": "level",
+    "level": "explained",
+    "share": 0.3
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Explain one word without using any other term",
+      "ru": "Объяснить одно слово без других терминов",
+      "uz": "Bitta so‘zni boshqa atamasiz tushuntirish"
+     },
+     "to": "explain"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "With people who know",
+    "ru": "С теми, кто разбирается",
+    "uz": "Biladigan odamlar bilan"
+   },
+   "do": {
+    "en": "Ask, write, let yourself be corrected. A good question with the right word in it opens more doors than showing what you know. And some words are only learned from the people who use them.",
+    "ru": "Спрашивайте, пишите, давайте себя поправлять. Хороший вопрос с верным словом открывает больше дверей, чем показ своих знаний. А некоторым словам можно научиться только у тех, кто ими пользуется.",
+    "uz": "So‘rang, yozing, sizni to‘g‘rilashlariga yo‘l bering. To‘g‘ri so‘z ishlatilgan yaxshi savol bilimingizni ko‘rsatishdan ko‘ra ko‘proq eshik ochadi. Ba’zi so‘zlarni esa faqat ularni ishlatadigan odamlardan o‘rganish mumkin."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Ask one question, or write a few lines to be corrected",
+      "ru": "Задать один вопрос или написать несколько строк на проверку",
+      "uz": "Bitta savol berish yoki tekshirish uchun bir necha satr yozish"
+     },
+     "to": "page"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "Three real pieces",
+    "ru": "Три настоящих материала",
+    "uz": "Uchta haqiqiy material"
+   },
+   "put": [
+    {
+     "en": "What will I have to read, hear or write in this field in the coming months? Which three pieces look most like it?",
+     "ru": "Что мне предстоит читать, слушать или писать в этой области в ближайшие месяцы? Какие три материала больше всего на это похожи?",
+     "uz": "Yaqin oylarda bu sohada nimani o‘qishim, eshitishim yoki yozishim kerak bo‘ladi? Qaysi uchta material shunga eng o‘xshash?"
+    },
+    {
+     "todo": {
+      "en": "One that experts wrote for experts",
+      "ru": "Один, написанный специалистами для специалистов",
+      "uz": "Mutaxassislar mutaxassislar uchun yozgan bittasi"
+     }
+    },
+    {
+     "todo": {
+      "en": "One that was spoken, not written",
+      "ru": "Один устный, а не письменный",
+      "uz": "Yozma emas, og‘zaki bittasi"
+     }
+    },
+    {
+     "todo": {
+      "en": "One that explains the field to outsiders",
+      "ru": "Один, где область объясняют людям со стороны",
+      "uz": "Sohani begonalarga tushuntiradigan bittasi"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "Found in more than one place",
+    "ru": "Встретилось в нескольких местах",
+    "uz": "Bir necha joyda uchragan"
+   },
+   "put": [
+    {
+     "en": "First I guess from the sentence, then I look it up. How far off was I?",
+     "ru": "Сначала догадываюсь по предложению, потом проверяю. Насколько далеко была догадка?",
+     "uz": "Avval gapdan taxmin qilaman, keyin tekshiraman. Taxminim qanchalik yaqin chiqdi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "The word",
+        "ru": "Слово",
+        "uz": "So‘z"
+       },
+       {
+        "en": "Its sentence",
+        "ru": "Его предложение",
+        "uz": "U turgan gap"
+       },
+       {
+        "en": "My guess",
+        "ru": "Моя догадка",
+        "uz": "Taxminim"
+       },
+       {
+        "en": "What it means",
+        "ru": "Что оно значит",
+        "uz": "Aslida nimani bildiradi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "One word and its relatives",
+    "ru": "Слово и его родственники",
+    "uz": "So‘z va uning qarindoshlari"
+   },
+   "put": [
+    {
+     "en": "The word goes in the middle. What is it a kind of? What does it consist of? What leads to it, what follows from it? What would an expert call the opposite?",
+     "ru": "Слово ставлю в середину. Разновидность чего это? Из чего состоит? Что к нему приводит и что из него следует? Что специалист назвал бы противоположным?",
+     "uz": "So‘zni o‘rtaga qo‘yaman. U nimaning turi? Nimalardan iborat? Unga nima olib keladi, undan nima kelib chiqadi? Mutaxassis nimani uning aksi degan bo‘lardi?"
+    },
+    {
+     "tool": "map"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Pieces that come back",
+    "ru": "Части, которые повторяются",
+    "uz": "Takrorlanadigan bo‘laklar"
+   },
+   "put": [
+    {
+     "en": "Which piece sits in several words of the field, at the start, at the end or in the middle? Which word that I have never looked up can I now guess?",
+     "ru": "Какая часть есть сразу в нескольких словах, в начале, в конце или в середине? Значение какого нового слова теперь можно угадать без словаря?",
+     "uz": "Qaysi bo‘lak sohaning bir nechta so‘zida bor: boshida, oxirida yoki o‘rtasida? Lug‘atdan hali qaramagan qaysi so‘zning ma’nosini endi topa olaman?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "The piece",
+        "ru": "Часть",
+        "uz": "Bo‘lak"
+       },
+       {
+        "en": "Words that have it",
+        "ru": "Слова, где она есть",
+        "uz": "U bor so‘zlar"
+       },
+       {
+        "en": "What it adds",
+        "ru": "Что она добавляет",
+        "uz": "U nima qo‘shadi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "The word and its company",
+    "ru": "Слово и его окружение",
+    "uz": "So‘z va uning hamrohlari"
+   },
+   "put": [
+    {
+     "en": "What do people here do with it, and what would sound right to me but nobody says? I copy the sentence from a real text, I don’t invent it.",
+     "ru": "Что здесь с этим делают, а что кажется мне верным, но никто так не говорит? Предложение беру из настоящего текста, не придумываю.",
+     "uz": "Bu yerda u bilan nima qilishadi, nima menga to‘g‘ri tuyuladi-yu, hech kim shunday demaydi? Gapni o‘ylab topmayman, haqiqiy matndan ko‘chiraman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What I want to say",
+        "ru": "Что я хочу сказать",
+        "uz": "Nima demoqchiman"
+       },
+       {
+        "en": "A sentence from a real text",
+        "ru": "Фраза из настоящего текста",
+        "uz": "Haqiqiy matndan gap"
+       },
+       {
+        "en": "The word with its verb",
+        "ru": "Слово вместе с глаголом",
+        "uz": "So‘z o‘z fe’li bilan"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "tool": "gaps"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "An everyday word that means more here",
+    "ru": "Обычное слово с особым смыслом",
+    "uz": "Bu yerda boshqa ma’no beradigan oddiy so‘z"
+   },
+   "put": [
+    {
+     "en": "Which word do I know from daily life that has its own exact meaning in this field? Who could misunderstand it, and what would come of that?",
+     "ru": "Какое слово я знаю из обычной жизни, а здесь у него свой точный смысл? Кто может понять его неправильно и к чему это приведёт?",
+     "uz": "Kundalik hayotdan bilgan qaysi so‘zim bu sohada o‘zining aniq ma’nosiga ega? Kim uni noto‘g‘ri tushunishi mumkin va bundan nima chiqadi?"
+    },
+    {
+     "tool": "twins"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Without the term",
+    "ru": "Без термина",
+    "uz": "Atamasiz"
+   },
+   "put": [
+    {
+     "en": "I tell a curious neighbour what it is, so that they could pass it on. What did I have to leave out? At which sentence would an expert say “not quite”?",
+     "ru": "Объясняю любопытному соседу, что это такое, так, чтобы он мог пересказать. Что пришлось опустить? На какой фразе специалист сказал бы «не совсем»?",
+     "uz": "Bu nima ekanini qiziquvchan qo‘shnimga boshqalarga ham aytib bera oladigan qilib tushuntiraman. Nimani tashlab ketishga to‘g‘ri keldi? Qaysi gapimda mutaxassis “unchalik emas” degan bo‘lardi?"
+    },
+    {
+     "tool": "explain"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": {
+    "en": "Asked, used, corrected",
+    "ru": "Спросить, сказать, исправить",
+    "uz": "So‘radim, ishlatdim, to‘g‘riladim"
+   },
+   "put": [
+    {
+     "en": "Whom can I ask, and what is written in no book because only those who do it know it?",
+     "ru": "Кого я могу спросить и чего нет ни в одной книге, потому что это знают только те, кто этим занимается?",
+     "uz": "Kimdan so‘rashim mumkin va qaysi narsa hech bir kitobda yozilmagan, chunki uni faqat shu ish bilan shug‘ullanadiganlar biladi?"
+    },
+    {
+     "todo": {
+      "en": "Ask which word beginners get wrong",
+      "ru": "Спросить, в каком слове ошибаются новички",
+      "uz": "Yangi kelganlar qaysi so‘zda adashishini so‘rash"
+     }
+    },
+    {
+     "todo": {
+      "en": "Ask what people say among themselves instead of the official word",
+      "ru": "Спросить, как между собой говорят вместо официального слова",
+      "uz": "O‘zaro gapda rasmiy so‘z o‘rniga nima deyishlarini so‘rash"
+     }
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What I said or wrote",
+        "ru": "Как было у меня",
+        "uz": "Men nima dedim yoki yozdim"
+       },
+       {
+        "en": "How they put it",
+        "ru": "Как сказали они",
+        "uz": "Ular qanday aytishdi"
+       },
+       {
+        "en": "Why they changed it",
+        "ru": "Почему исправили",
+        "uz": "Nega o‘zgartirishdi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The list grows and grows, you recognise everything on it and use none of it. Stop collecting for a week and put five of the old words a day into sentences of your own.",
+  "ru": "Список всё растёт, вы узнаёте в нём каждое слово и не пользуетесь ни одним. На неделю перестаньте собирать и каждый день ставьте пять старых слов в свои фразы.",
+  "uz": "Ro‘yxat o‘saveradi, undagi hamma so‘zni taniysiz, lekin birortasini ishlatmaysiz. Bir hafta yig‘ishni to‘xtating va har kuni beshta eski so‘zni o‘z gaplaringizda ishlating."
+ },
+ "signs": {
+  "en": "You hear a new word of the field and can say which family it belongs to. And people who know answer your question without first putting your words right.",
+  "ru": "Вы слышите новое слово и можете сказать, из какой оно семьи. А специалисты отвечают на ваш вопрос, не поправляя сначала слова.",
+  "uz": "Sohaning yangi so‘zini eshitib, qaysi oiladan ekanini ayta olasiz. Biladigan odamlar esa avval so‘zingizni to‘g‘rilamay, savolingizga javob beradi."
+ },
+ "next": [
+  "on-the-job",
+  "past-the-middle",
+  "from-cases"
+ ]
+}

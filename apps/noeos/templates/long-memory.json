@@ -1,0 +1,540 @@
+{
+ "id": "long-memory",
+ "group": "remember",
+ "minutes": 10,
+ "length": {
+  "en": "two or three weeks to set up, then a few minutes on some days",
+  "ru": "две-три недели на подготовку, потом по нескольку минут в отдельные дни",
+  "uz": "tayyorlashga ikki-uch hafta, keyin ayrim kunlari bir necha daqiqa"
+ },
+ "name": {
+  "en": "Remember it for years",
+  "ru": "Помнить годами",
+  "uz": "Yillar davomida esda saqlash"
+ },
+ "what": {
+  "en": "You choose little, turn it into a few well-made questions, and answer them at longer and longer gaps, until your life itself starts asking them.",
+  "ru": "Вы отбираете немногое, превращаете в несколько хороших вопросов и отвечаете на них всё реже, пока об этом не начнёт спрашивать сама жизнь.",
+  "uz": "Ozgina narsani tanlab, bir nechta puxta savolga aylantirasiz va ularga tobora uzoqroq oraliqda javob berasiz, toki hayotning o‘zi so‘ray boshlaguncha."
+ },
+ "when": {
+  "en": "You finish books and courses, and a year later nothing is left.",
+  "ru": "Вы дочитываете книги и проходите курсы, а через год ничего не остаётся.",
+  "uz": "Kitoblarni o‘qib, kurslarni tugatasiz, bir yildan keyin esa hech narsa qolmaydi."
+ },
+ "for": [
+  {
+   "en": "Anatomy",
+   "ru": "Анатомия",
+   "uz": "Anatomiya"
+  },
+  {
+   "en": "The birds of your region",
+   "ru": "Птицы вашего края",
+   "uz": "O‘lkangiz qushlari"
+  },
+  {
+   "en": "Managing people",
+   "ru": "Управление людьми",
+   "uz": "Odamlarni boshqarish"
+  },
+  {
+   "en": "A second language",
+   "ru": "Второй язык",
+   "uz": "Ikkinchi til"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Choose what deserves years",
+    "ru": "Отобрать то, что нужно на годы",
+    "uz": "Yillarga arziydiganini tanlash"
+   },
+   "do": {
+    "en": "Everything you keep will ask for your time again and again, so be strict. Keep what you would miss, what other things depend on, and what you will need when there is no time to look it up.",
+    "ru": "Всё, что вы сохраните, будет снова и снова просить времени, поэтому будьте строги. Оставьте то, чего вам будет не хватать, на чём держится другое и что понадобится, когда искать некогда.",
+    "uz": "Saqlagan har bir narsangiz qayta-qayta vaqt so‘raydi, shuning uchun talabchan bo‘ling. Yo‘qligi bilinadigan, boshqa narsalar tayanadigan va qidirishga vaqt bo‘lmaganda kerak bo‘ladigan narsani qoldiring."
+   },
+   "until": {
+    "by": "ideas",
+    "n": 10
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Go through something you have learned, and keep two or three ideas",
+      "ru": "Просмотреть что-то пройденное и сохранить две-три идеи",
+      "uz": "O‘rganganlaringizdan birini ko‘rib chiqib, ikki-uch fikr saqlash"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Make good questions",
+    "ru": "Сделать хорошие вопросы",
+    "uz": "Yaxshi savollar tuzish"
+   },
+   "do": {
+    "en": "You will meet a bad question for years. A good one asks one thing, has one answer, and can’t be answered by remembering how the sentence looked.",
+    "ru": "С плохим вопросом вы будете встречаться годами. Хороший спрашивает об одном, имеет один ответ, и на него не ответишь, просто вспомнив, как выглядела фраза.",
+    "uz": "Yomon savol bilan yillab uchrashasiz. Yaxshi savol bitta narsani so‘raydi, bitta javobi bo‘ladi va gapning ko‘rinishini eslab qolish bilan unga javob berib bo‘lmaydi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Rewrite two questions",
+      "ru": "Переписать два вопроса",
+      "uz": "Ikkita savolni qayta yozish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Answer what comes back today",
+      "ru": "Ответить на то, что пришло на сегодня",
+      "uz": "Bugun qaytganlariga javob berish"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Let the gaps grow",
+    "ru": "Пусть промежутки растут",
+    "uz": "Oraliqlar uzaysin"
+   },
+   "do": {
+    "en": "Come when a question comes back, and not before. An answer you had to search for a little stays longer than one that was still lying on top. So it should feel slightly hard.",
+    "ru": "Приходите, когда вопрос вернулся, а не раньше. Ответ, который пришлось немного поискать, держится дольше того, что ещё лежал на поверхности. Поэтому и должно быть чуть трудно.",
+    "uz": "Savol qaytganda keling, undan oldin emas. Biroz qidirib topilgan javob hali yuzada turganidan ko‘ra uzoqroq saqlanadi. Shuning uchun sal qiyin tuyulishi tabiiy."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 40
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Answer what comes back today, and stop there",
+      "ru": "Ответить на то, что пришло на сегодня, и на этом остановиться",
+      "uz": "Bugun qaytganlariga javob berib, shu bilan to‘xtash"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "Mend one question that keeps slipping",
+      "ru": "Исправить один вопрос, на котором вы всё время спотыкаетесь",
+      "uz": "Doim xato chiqadigan bitta savolni tuzatish"
+     },
+     "to": "mistakes"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Give it a job",
+    "ru": "Найти этому применение",
+    "uz": "Unga ish topish"
+   },
+   "do": {
+    "en": "What you use needs no reminder. Tie each idea to a moment that already happens in your week, and let that moment ask the question.",
+    "ru": "Тому, чем пользуешься, напоминания не нужны. Привяжите каждую идею к чему-то, что и так случается в вашей неделе, и пусть этот момент задаёт вопрос.",
+    "uz": "Ishlatib turadigan narsangizga eslatma kerak emas. Har bir fikrni haftangizda baribir bo‘ladigan biror paytga bog‘lang, savolni o‘sha payt bersin."
+   },
+   "until": {
+    "by": "level",
+    "level": "used",
+    "share": 0.5
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Use one idea today, and write where",
+      "ru": "Применить сегодня одну идею и записать где",
+      "uz": "Bugun bitta fikrni qo‘llab, qayerda ekanini yozish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Answer what comes back today",
+      "ru": "Ответить на то, что пришло на сегодня",
+      "uz": "Bugun qaytganlariga javob berish"
+     },
+     "to": "practise"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "What I would miss",
+    "ru": "Чего мне будет не хватать",
+    "uz": "Nimasiz qiynalib qolardim"
+   },
+   "put": [
+    {
+     "en": "If all of this were gone in five years, what would I be sorry about?",
+     "ru": "Если через пять лет всё это исчезнет, о чём я пожалею?",
+     "uz": "Besh yildan keyin bularning hammasi yo‘qolsa, nimaga achinardim?"
+    },
+    {
+     "en": "What must be in my head, because at that moment there is no time to look?",
+     "ru": "Что должно быть именно в голове, потому что в ту минуту искать некогда?",
+     "uz": "Nima aynan boshimda bo‘lishi kerak, chunki o‘sha daqiqada qidirishga vaqt bo‘lmaydi?"
+    },
+    {
+     "en": "What may I calmly forget, as long as I know where to find it?",
+     "ru": "Что можно спокойно забыть, если знаешь, где это найти?",
+     "uz": "Qayerdan topishni bilsam, nimani bemalol unutsam bo‘ladi?"
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "chapters": true,
+   "or": [
+    {
+     "en": "From what I have just finished",
+     "ru": "Из того, что только что пройдено",
+     "uz": "Yaqinda tugatganlarimdan"
+    },
+    {
+     "en": "From my work",
+     "ru": "Из моей работы",
+     "uz": "Ishimdan"
+    },
+    {
+     "en": "From older things that are fading",
+     "ru": "Из старого, что уже забывается",
+     "uz": "Eskirib, xiralashib borayotganlaridan"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "The question workshop",
+    "ru": "Мастерская вопросов",
+    "uz": "Savollar ustaxonasi"
+   },
+   "put": [
+    {
+     "en": "Two are mended already. Now a few of mine:",
+     "ru": "Два уже исправлены. Теперь несколько моих:",
+     "uz": "Ikkitasi tuzatilgan. Endi o‘zimnikilardan bir nechtasi:"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "First version",
+        "ru": "Первый вариант",
+        "uz": "Birinchi ko‘rinishi"
+       },
+       {
+        "en": "What is wrong with it",
+        "ru": "Что с ним не так",
+        "uz": "Nimasi yomon"
+       },
+       {
+        "en": "Better",
+        "ru": "Лучше",
+        "uz": "Yaxshirog‘i"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "en": "What do I know about …?",
+         "ru": "Что я знаю о …?",
+         "uz": "… haqida nima bilaman?"
+        },
+        {
+         "en": "Too big. Any answer is half right.",
+         "ru": "Слишком широкий. Любой ответ верен наполовину.",
+         "uz": "Juda keng. Har qanday javob yarim to‘g‘ri bo‘ladi."
+        },
+        {
+         "en": "What would be different without …?",
+         "ru": "Что было бы иначе без …?",
+         "uz": "… bo‘lmasa, nima boshqacha bo‘lardi?"
+        }
+       ],
+       [
+        {
+         "en": "Is it true that …?",
+         "ru": "Правда ли, что …?",
+         "uz": "… rostmi?"
+        },
+        {
+         "en": "I can guess it.",
+         "ru": "Можно угадать.",
+         "uz": "Taxmin qilib topsa bo‘ladi."
+        },
+        {
+         "en": "When is … true, and when isn’t it?",
+         "ru": "Когда … верно, а когда нет?",
+         "uz": "… qachon to‘g‘ri, qachon noto‘g‘ri?"
+        }
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "One idea from four sides",
+    "ru": "Одна идея с четырёх сторон",
+    "uz": "Bitta fikr to‘rt tomondan"
+   },
+   "put": [
+    {
+     "en": "I take the idea I need most, put its name into the questions and write my own answers on the back.",
+     "ru": "Беру самую нужную идею, вставляю её название в вопросы и пишу на обороте свои ответы.",
+     "uz": "Eng kerakli fikrni olaman, nomini savollarga qo‘yaman va orqasiga o‘z javobimni yozaman."
+    },
+    {
+     "tool": "cards",
+     "data": {
+      "cards": [
+       {
+        "front": {
+         "en": "How would I say … to a friend?",
+         "ru": "Как сказать другу, что такое …?",
+         "uz": "… nima ekanini do‘stimga qanday aytardim?"
+        },
+        "back": ""
+       },
+       {
+        "front": {
+         "en": "Why is … so, and not the other way round?",
+         "ru": "Почему … именно так, а не наоборот?",
+         "uz": "Nega … aynan shunday, aksincha emas?"
+        },
+        "back": ""
+       },
+       {
+        "front": {
+         "en": "Where have I met … in my own life?",
+         "ru": "Где … встречается в моей собственной жизни?",
+         "uz": "… ni o‘z hayotimda qayerda uchratganman?"
+        },
+        "back": ""
+       },
+       {
+        "front": {
+         "en": "What do people take … for, and what is the difference?",
+         "ru": "С чем путают … и в чём разница?",
+         "uz": "… ni nima bilan adashtirishadi va farqi nimada?"
+        },
+        "back": ""
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Questions that keep slipping",
+    "ru": "Вопросы, на которых я спотыкаюсь",
+    "uz": "Qayta-qayta xato chiqadigan savollar"
+   },
+   "put": [
+    {
+     "en": "After the third miss I stop blaming my memory and look at the question.",
+     "ru": "После третьего промаха виню уже не память, а смотрю на сам вопрос.",
+     "uz": "Uchinchi xatodan keyin xotiramni ayblamayman, savolning o‘ziga qarayman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Question",
+        "ru": "Вопрос",
+        "uz": "Savol"
+       },
+       {
+        "en": "Too big, unclear or not needed",
+        "ru": "Слишком широкий, неясный или ненужный",
+        "uz": "Katta, noaniq yoki keraksiz"
+       },
+       {
+        "en": "What I do with it",
+        "ru": "Что с ним делаю",
+        "uz": "U bilan nima qilaman"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Once a month: clear out",
+    "ru": "Раз в месяц: уборка",
+    "uz": "Oyda bir marta: tozalash"
+   },
+   "put": [
+    {
+     "todo": {
+      "en": "Throw out what I no longer care about",
+      "ru": "Выбросить то, что мне больше не важно",
+      "uz": "Endi menga muhim bo‘lmaganini tashlab yuborish"
+     }
+    },
+    {
+     "todo": {
+      "en": "Split a question that asks two things",
+      "ru": "Разделить вопрос, который спрашивает о двух вещах",
+      "uz": "Ikki narsani so‘raydigan savolni ikkiga bo‘lish"
+     }
+    },
+    {
+     "todo": {
+      "en": "Take in two or three new ideas, not twenty",
+      "ru": "Взять две-три новые идеи, а не двадцать",
+      "uz": "Yigirmata emas, ikki-uchta yangi fikr qo‘shish"
+     }
+    },
+    {
+     "en": "What did I throw out this month, and did I regret it?",
+     "ru": "Что ушло в этом месяце, и жалко ли мне?",
+     "uz": "Bu oy nimani tashladim va achindimmi?"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Where life asks for it",
+    "ru": "Где об этом спросит жизнь",
+    "uz": "Hayot buni qayerda so‘raydi"
+   },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Idea",
+        "ru": "Идея",
+        "uz": "Fikr"
+       },
+       {
+        "en": "A moment in my week",
+        "ru": "Момент в моей неделе",
+        "uz": "Haftamdagi biror payt"
+       },
+       {
+        "en": "What I will do then",
+        "ru": "Что я тогда сделаю",
+        "uz": "O‘shanda nima qilaman"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Something from long ago",
+    "ru": "Что-нибудь давнее",
+    "uz": "Ancha oldin o‘rganganim"
+   },
+   "put": [
+    {
+     "en": "I tell somebody an idea I learned at least a month ago. What came easily, and what had I quietly changed?",
+     "ru": "Рассказываю кому-нибудь идею, которой уже не меньше месяца. Что далось легко, а что незаметно изменилось?",
+     "uz": "Kamida bir oy oldin o‘rgangan fikrimni kimgadir aytib beraman. Nima oson keldi, nima esa bilinmay o‘zgarib qolibdi?"
+    },
+    {
+     "tool": "explain"
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You keep everything, after a month there is a mountain of questions every morning, and you give up the lot. Throw out half without regret. What really matters will cross your path again.",
+  "ru": "Вы сохраняете всё подряд, через месяц каждое утро ждёт гора вопросов, и вы бросаете всё сразу. Выбросьте половину без сожалений. Важное ещё не раз вам встретится.",
+  "uz": "Hamma narsani saqlayverasiz, bir oydan keyin har tong bir tog‘ savol kutib turadi va hammasini birdan tashlab qo‘yasiz. Yarmini achinmasdan o‘chiring. Chindan muhimi yo‘lingizdan yana chiqadi."
+ },
+ "signs": {
+  "en": "An idea from months ago turns up in a conversation or at work, before any question has reminded you of it.",
+  "ru": "Идея, сохранённая много месяцев назад, всплывает в разговоре или на работе раньше, чем о ней напомнил вопрос.",
+  "uz": "Bir necha oy oldingi fikr suhbatda yoki ishda o‘zi esga keladi, hali savol eslatib ulgurmasdan."
+ },
+ "next": [
+  "teach-back",
+  "blank-page",
+  "mixed-practice"
+ ]
+}

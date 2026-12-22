@@ -1,0 +1,153 @@
+{
+ "id": "teach-back",
+ "group": "understand",
+ "minutes": 30,
+ "length": { "en": "about ten days", "ru": "около десяти дней", "uz": "taxminan o‘n kun" },
+ "name": { "en": "Teach it to a beginner", "ru": "Научить новичка", "uz": "Yangi boshlovchiga o‘rgatish" },
+ "what": {
+  "en": "You give a five-minute lesson, collect the questions it raises, and give a second lesson built on those questions.",
+  "ru": "Вы проводите урок на пять минут, собираете вопросы, которые он вызвал, и на этих вопросах строите второй урок.",
+  "uz": "Besh daqiqalik dars berasiz, undan tug‘ilgan savollarni yig‘asiz va ikkinchi darsni shu savollar asosida qurasiz."
+ },
+ "when": {
+  "en": "It is clear in your head until you have to say it.",
+  "ru": "В голове всё ясно, пока не нужно сказать вслух.",
+  "uz": "Boshingizda hammasi aniq, toki aytib berishga to‘g‘ri kelmaguncha."
+ },
+ "for": [
+  { "en": "How a loan works", "ru": "Как устроен кредит", "uz": "Kredit qanday ishlaydi" },
+  { "en": "Chess", "ru": "Шахматы", "uz": "Shaxmat" },
+  { "en": "Photosynthesis", "ru": "Фотосинтез", "uz": "Fotosintez" },
+  { "en": "Reading music", "ru": "Нотная грамота", "uz": "Nota o‘qish" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Choose who it is for", "ru": "Выбрать, для кого", "uz": "Kim uchunligini tanlash" },
+   "do": {
+    "en": "Think of one real person who knows nothing about it: a neighbour, a younger brother, a colleague. “Everybody” is no help, because everybody never looks puzzled.",
+    "ru": "Представьте одного настоящего человека, который ничего об этом не знает: соседа, младшего брата, коллегу. «Для всех» не годится, ведь у «всех» не бывает растерянного лица.",
+    "uz": "Bu haqda hech narsa bilmaydigan bitta haqiqiy odamni o‘ylang: qo‘shni, uka, hamkasb. “Hamma uchun” degani yordam bermaydi, chunki “hamma”ning yuzida hech qachon tushunmovchilik ko‘rinmaydi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Decide what they should be able to do after it", "ru": "Решить, что человек сможет после урока", "uz": "Darsdan keyin u nima qila olishini hal qilish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "The first lesson", "ru": "Первый урок", "uz": "Birinchi dars" },
+   "do": {
+    "en": "Give it aloud, in five minutes, without notes. Don’t polish it first. Its weak places are what you came for.",
+    "ru": "Проведите его вслух, за пять минут, без записей. Не шлифуйте заранее. Ради его слабых мест всё и затеяно.",
+    "uz": "Uni ovoz chiqarib, besh daqiqada, yozuvsiz o‘ting. Oldindan silliqlamang. Sizga aynan uning zaif joylari kerak."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Give the lesson once, aloud", "ru": "Провести урок один раз вслух", "uz": "Darsni bir marta ovoz chiqarib o‘tish" }, "to": "page" },
+    { "do": { "en": "Tell one part of it to a listener", "ru": "Рассказать одну его часть слушателю", "uz": "Bir qismini tinglovchiga aytib berish" }, "to": "explain" }
+   ]
+  },
+  {
+   "name": { "en": "Their questions", "ru": "Вопросы новичка", "uz": "Yangi boshlovchining savollari" },
+   "do": {
+    "en": "A beginner asks where you jumped over something. So don’t defend the lesson. Write the question down in their words and find the true answer, even if you had a quick one.",
+    "ru": "Новичок спрашивает там, где вы что-то перескочили. Поэтому не защищайте урок. Запишите вопрос его словами и найдите верный ответ, даже если быстрый уже был на языке.",
+    "uz": "Yangi boshlovchi siz sakrab o‘tgan joyda savol beradi. Shuning uchun darsingizni himoya qilmang. Savolni uning so‘zlari bilan yozing va tilingizda tayyor javob tursa ham, to‘g‘risini toping."
+   },
+   "until": { "by": "ideas", "n": 5 },
+   "day": [
+    { "do": { "en": "Answer one question properly and keep it", "ru": "Как следует ответить на один вопрос и сохранить", "uz": "Bitta savolga puxta javob topib, saqlash" }, "to": "page" },
+    { "do": { "en": "Repeat the answers that are due", "ru": "Повторить ответы, которым пора", "uz": "Vaqti kelgan javoblarni takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "The second lesson", "ru": "Второй урок", "uz": "Ikkinchi dars" },
+   "do": {
+    "en": "Begin with what they wanted to know, not with what the book begins with. This time they do half the talking.",
+    "ru": "Начните с того, что человеку хотелось узнать, а не с того, с чего начинает книга. На этот раз половину времени говорит он.",
+    "uz": "Kitob nimadan boshlashidan emas, u nimani bilishni xohlaganidan boshlang. Bu safar vaqtning yarmida u gapiradi."
+   },
+   "until": { "by": "level", "level": "explained", "share": 0.6 },
+   "day": [
+    { "do": { "en": "Explain one part in the new order", "ru": "Объяснить одну часть в новом порядке", "uz": "Bir qismini yangi tartibda tushuntirish" }, "to": "explain" },
+    { "do": { "en": "Write down what they said back", "ru": "Записать, как это пересказали вам", "uz": "Sizga qanday qaytarib aytganini yozish" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The person opposite me", "ru": "Человек напротив", "uz": "Ro‘paramdagi odam" },
+   "put": [
+    { "en": "Who is it? What do they know well that I can lean on?", "ru": "Кто это? Что он хорошо знает, на что я могу опереться?", "uz": "U kim? Men tayanishim mumkin bo‘lgan nimani yaxshi biladi?" },
+    { "en": "After my lesson they will be able to… (one thing they can do or say, not “understand”)", "ru": "После моего урока он сможет… (что-то одно сделать или сказать, а не «понять»)", "uz": "Darsimdan keyin u nima qila oladi yoki nima deya oladi? Faqat bitta narsa, “tushunadi” degani hisobga o‘tmaydi." }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "Words they don’t have", "ru": "Слова, которых он не знает", "uz": "U bilmaydigan so‘zlar" },
+   "put": [
+    { "en": "If I can’t replace a word, perhaps I only know the word.", "ru": "Если слово не получается заменить, возможно, я знаю только само слово. Какие это слова?", "uz": "Agar so‘zni almashtira olmasam, ehtimol, faqat so‘zning o‘zini bilarman. Qaysi so‘zlar shunday?" },
+    { "tool": "table", "data": { "head": [ { "en": "The expert’s word", "ru": "Слово специалиста", "uz": "Mutaxassisning so‘zi" }, { "en": "What I will say instead", "ru": "Что скажу вместо него", "uz": "O‘rniga nima deyman" } ], "rows": [ ["", ""], ["", ""], ["", ""], ["", ""] ] } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Five minutes, aloud", "ru": "Пять минут вслух", "uz": "Besh daqiqa, ovoz chiqarib" },
+   "put": [
+    { "tool": "routine", "data": { "title": { "en": "The first lesson", "ru": "Первый урок", "uz": "Birinchi dars" }, "steps": [ { "do": { "en": "Say what it is good for", "ru": "Сказать, зачем это нужно", "uz": "Bu nimaga kerakligini aytish" }, "minutes": 1 }, { "do": { "en": "Show one example, no rule yet", "ru": "Показать один пример, пока без правила", "uz": "Bitta misol ko‘rsatish, hali qoidasiz" }, "minutes": 1 }, { "do": { "en": "Explain the idea with that same example", "ru": "Объяснить идею на том же примере", "uz": "Fikrni o‘sha misolda tushuntirish" }, "minutes": 2 }, { "do": { "en": "Let them say it in their own words", "ru": "Попросить пересказать своими словами", "uz": "O‘z so‘zlari bilan aytib berishini so‘rash" }, "minutes": 1 } ] } },
+    { "tool": "voice", "data": { "title": { "en": "The first lesson, to listen to later", "ru": "Первый урок, чтобы потом послушать", "uz": "Birinchi dars, keyin eshitib ko‘rish uchun" }, "takes": [] } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Where I went foggy", "ru": "Где стало туманно", "uz": "Gapim tumanlashgan joy" },
+   "put": [
+    { "en": "Where did I say “sort of”, “basically” or “you just have to”? What was I stepping over there?", "ru": "Где у меня прозвучало «как бы», «в общем» или «это надо просто запомнить»? Что за этим осталось несказанным?", "uz": "Qayerda “shunaqaroq”, “umuman olganda” yoki “shunchaki yodlash kerak” dedim? U yerda nimani sakrab o‘tdim?" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "What they asked", "ru": "О чём спросили", "uz": "Nimalarni so‘rashdi" },
+   "put": [
+    { "en": "Nobody at hand? Listen to your lesson as that person, and write what they would ask if they weren’t shy.", "ru": "Рядом никого нет? Послушайте свой урок ушами этого человека и запишите, что он спросил бы, если бы не стеснялся.", "uz": "Yoningizda hech kim yo‘qmi? Darsingizni o‘sha odam bo‘lib eshiting va uyalmaganida nimani so‘rashini yozing." },
+    { "tool": "table", "data": { "head": [ { "en": "Their question", "ru": "Вопрос", "uz": "Savol" }, { "en": "What I said at once", "ru": "Мой первый ответ", "uz": "Darrov nima dedim" }, { "en": "The better answer", "ru": "Ответ получше", "uz": "Yaxshiroq javob" } ], "rows": [ ["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""] ] } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The question I had no answer to", "ru": "Вопрос, на который у меня нет ответа", "uz": "Javob topa olmagan savolim" },
+   "put": [
+    { "en": "What did it show me that I had never noticed?", "ru": "Что он открыл мне такого, что раньше ускользало?", "uz": "U menga ilgari payqamagan nimani ko‘rsatdi?" },
+    { "todo": { "en": "Find the answer in a source I trust", "ru": "Найти ответ в источнике, которому доверяю", "uz": "Javobni o‘zim ishonadigan manbadan topish" } },
+    { "todo": { "en": "Say it in two sentences without a hard word", "ru": "Сказать его в двух предложениях без сложных слов", "uz": "Uni murakkab so‘zsiz ikki gapda aytish" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The lesson in their order", "ru": "Урок в порядке его вопросов", "uz": "Dars uning savollari tartibida" },
+   "put": [
+    { "en": "What did they want to know first? Start there. What do they need next, and what can I leave out altogether?", "ru": "Что ему хотелось узнать первым? С этого и начните. Что нужно дальше, а что можно вовсе пропустить?", "uz": "U birinchi nimani bilmoqchi bo‘ldi? O‘shandan boshlang. Keyin nima kerak va nimani butunlay tashlab ketsa bo‘ladi?" },
+    { "tool": "order", "data": { "title": { "en": "The second lesson", "ru": "Второй урок", "uz": "Ikkinchi dars" }, "items": ["", "", "", ""] } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "What came back", "ru": "Как это пересказали мне", "uz": "Menga qanday qaytarib aytishdi" },
+   "put": [
+    { "en": "When they told it back to me, what was missing, and what had they understood differently? Which sentence of mine caused that?", "ru": "Что пропало, когда мне это пересказали, и что поняли иначе? Какая моя фраза к этому привела?", "uz": "Menga qaytarib aytganida nima tushib qoldi, nimani boshqacha tushunibdi? Bunga qaysi gapim sabab bo‘ldi?" },
+    { "tool": "explain" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "They look lost, and you explain more, and faster. Stop instead. Ask them to tell you what they have so far, and go on from the last thing that was right.",
+  "ru": "Человек теряется, а вы объясняете ещё больше и быстрее. Лучше остановитесь. Попросите рассказать, что понятно, и продолжайте с последнего верного места.",
+  "uz": "U adashib qoladi, siz esa yanada ko‘p va tez tushuntira boshlaysiz. Yaxshisi, to‘xtang. Shu paytgacha nimani tushunganini aytib berishini so‘rang va oxirgi to‘g‘ri joyidan davom eting."
+ },
+ "signs": {
+  "en": "After the second lesson they no longer ask what a word means. They ask what happens if.",
+  "ru": "После второго урока вас уже не спрашивают, что значит слово. Вас спрашивают: «А что будет, если?»",
+  "uz": "Ikkinchi darsdan keyin sizdan so‘zning ma’nosini so‘rashmaydi. “Agar bunday bo‘lsa-chi?” deb so‘rashadi."
+ },
+ "next": ["in-front-of-people", "study-group"]
+}

@@ -10,7 +10,7 @@ type Spot = { id: string; /** From 0 to 1 across and down the picture. */ x: num
 type Rec = Record<string, { n: number; right: number }>;
 const uid = () => crypto.randomUUID().slice(0, 8), KB = 300;
 /** Makes a picture small enough to live on the page: at most 1400 px and about 300 KB. It never leaves the device. */
-async function shrink(file: Blob): Promise<{ pic: string; w: number; h: number }> {
+export async function shrink(file: Blob): Promise<{ pic: string; w: number; h: number }> {
   const img = await createImageBitmap(file); let by = Math.min(1, 1400 / Math.max(img.width, img.height));
   for (;;) {
     const c = document.createElement('canvas'), g = c.getContext('2d')!; c.width = Math.max(1, Math.round(img.width * by)); c.height = Math.max(1, Math.round(img.height * by));

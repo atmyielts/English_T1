@@ -1,0 +1,211 @@
+{
+ "id": "several-exams",
+ "group": "exam",
+ "minutes": 60,
+ "length": { "en": "four to eight weeks, until the last one", "ru": "от четырёх до восьми недель, до последнего экзамена", "uz": "to‘rt-sakkiz hafta, oxirgi imtihongacha" },
+ "name": { "en": "Several exams at once", "ru": "Несколько экзаменов сразу", "uz": "Bir vaqtda bir nechta imtihon" },
+ "what": {
+  "en": "All the exams on one sheet, one week you can really keep, subjects that take turns, and a fixed place for the one you would rather avoid.",
+  "ru": "Все экзамены на одном листе, неделя, которую и правда можно выдержать, предметы по очереди и постоянное место для того, за который не хочется садиться.",
+  "uz": "Barcha imtihonlar bitta varaqda, haqiqatan amal qilsa bo‘ladigan hafta, navbat bilan keladigan fanlar va o‘zingiz qochadigan fan uchun qat’iy joy."
+ },
+ "when": {
+  "en": "Whichever subject you study, you think about the others.",
+  "ru": "Каким бы предметом вы ни занимались, вы думаете об остальных.",
+  "uz": "Qaysi fanga o‘tirsangiz ham, xayolingiz boshqalarida bo‘ladi."
+ },
+ "for": [
+  { "en": "Four finals at the end of school", "ru": "Четыре выпускных экзамена в школе", "uz": "Maktab oxiridagi to‘rtta yakuniy imtihon" },
+  { "en": "A term in engineering", "ru": "Сессия на инженерном факультете", "uz": "Muhandislik fakultetidagi sessiya" },
+  { "en": "Statistics, anatomy and a language", "ru": "Статистика, анатомия и иностранный язык", "uz": "Statistika, anatomiya va chet tili" },
+  { "en": "Modules of an accountant’s course", "ru": "Модули курса для бухгалтеров", "uz": "Buxgalterlar kursining modullari" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "All of them on one sheet", "ru": "Все на одном листе", "uz": "Hammasi bitta varaqda" },
+   "do": {
+    "en": "As long as they are only in your head, they all shout at once. Side by side, with their dates and what depends on them, they turn out to be different sizes.",
+    "ru": "Пока экзамены только в голове, они кричат все сразу. Когда они стоят рядом, с датами и с тем, что от них зависит, видно, что они разного размера.",
+    "uz": "Imtihonlar faqat xayolda bo‘lsa, hammasi bir vaqtda e’tibor talab qiladi. Sanasi va nimani hal qilishi bilan yonma-yon yozilsa, ular har xil kattalikda ekani ko‘rinadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Fill the sheet, one line for each exam", "ru": "Заполнить лист, по строке на экзамен", "uz": "Varaqni to‘ldirish, har imtihonga bir qator" }, "to": "page" },
+    { "do": { "en": "Check where you stand in the subject you know least about", "ru": "Проверить себя по предмету, о котором знаете меньше всего", "uz": "Qay ahvolda ekaningiz eng noaniq bo‘lgan fanda o‘zingizni tekshirish" }, "to": "first" }
+   ]
+  },
+  {
+   "name": { "en": "A week that can be kept", "ru": "Неделя, которую можно выдержать", "uz": "Amal qilsa bo‘ladigan hafta" },
+   "do": {
+    "en": "Build one ordinary week and repeat it. Two subjects a day, the weakest in your freshest hour, one evening off. A modest week that you keep is worth more than a heroic one that is over by Wednesday.",
+    "ru": "Составьте одну обычную неделю и повторяйте её. Два предмета в день, самый слабый в самый свежий час, один свободный вечер. Скромная неделя, которую вы выдержали, лучше героической, которая кончилась в среду.",
+    "uz": "Bitta oddiy hafta tuzing va uni takrorlang. Kuniga ikkita fan, eng zaifi eng tetik soatingizda, bitta oqshom bo‘sh. Oxirigacha amal qilingan yengilroq hafta chorshanbada to‘xtab qolgan haddan tashqari og‘ir haftadan yaxshi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Try the week for one day and correct it", "ru": "Прожить по ней один день и поправить", "uz": "Shu hafta bo‘yicha bir kun yashab ko‘rib, tuzatish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Taking turns", "ru": "По очереди", "uz": "Navbat bilan" },
+   "do": {
+    "en": "Change subject from day to day, and don’t leave any of them for longer than four days. Coming back after a gap is harder than going on, but bringing a thing back is exactly what makes it stay.",
+    "ru": "Меняйте предметы изо дня в день и ни один не оставляйте дольше чем на четыре дня. Возвращаться после перерыва труднее, чем продолжать, но именно от этого знание и остаётся.",
+    "uz": "Fanlarni kundan kunga almashtiring va birortasini to‘rt kundan ortiq qoldirmang. Tanaffusdan keyin qaytish davom ettirishdan qiyinroq, lekin bilim aynan shundan mustahkam bo‘ladi."
+   },
+   "until": { "by": "days", "n": 18 },
+   "day": [
+    { "do": { "en": "Do what comes back today, from all subjects", "ru": "Повторить то, что вернулось сегодня, по всем предметам", "uz": "Barcha fanlardan bugun qaytganlarini takrorlash" }, "to": "practise" },
+    { "do": { "en": "The weakest subject, while you are fresh", "ru": "Самый слабый предмет, пока голова свежая", "uz": "Eng zaif fan, bosh tetik paytda" }, "to": "page" },
+    { "do": { "en": "The second subject, begun from its note", "ru": "Второй предмет, начиная с записки", "uz": "Ikkinchi fan, qoldirilgan eslatmadan boshlab" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "From one exam to the next", "ru": "От экзамена к экзамену", "uz": "Bir imtihondan keyingisiga" },
+   "do": {
+    "en": "When one is over, it is over. Its hours are free now, and they go to the next date. Going through the answers in your head that evening changes nothing and costs the next exam a day.",
+    "ru": "Один сдан, и всё, он позади. Его часы свободны и переходят к следующей дате. Перебирать ответы в тот же вечер ничего не меняет, а у следующего экзамена отнимает день.",
+    "uz": "Bittasi tugadimi, tugadi. Uning soatlari bo‘shadi va keyingi sanaga o‘tadi. O‘sha oqshom javoblarni xayolda aylantirish hech narsani o‘zgartirmaydi, keyingi imtihondan esa bir kun oladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Rehearse the exam that comes next", "ru": "Репетиция ближайшего экзамена", "uz": "Eng yaqin imtihonning repetitsiyasi" }, "to": "rehearse" },
+    { "do": { "en": "Twenty minutes for the one after it, so that it doesn’t go cold", "ru": "Двадцать минут на следующий за ним, чтобы не остыл", "uz": "Undan keyingisiga yigirma daqiqa, sovib qolmasin" }, "to": "practise" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The sheet", "ru": "Лист", "uz": "Umumiy varaq" },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Exam", "ru": "Экзамен", "uz": "Imtihon" },
+       { "en": "Date, days between", "ru": "Дата и дни до следующего", "uz": "Sana va oradagi kunlar" },
+       { "en": "What depends on it", "ru": "Что от него зависит", "uz": "U nimani hal qiladi" },
+       { "en": "Now, and what is enough", "ru": "Сейчас и сколько достаточно", "uz": "Hozirgi holat va qancha yetarli" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+     }
+    },
+    { "en": "Where is “enough” truly enough? The hours saved there are the only ones I can give to another subject.", "ru": "Где «достаточно» правда достаточно? Только сэкономленные там часы можно отдать другому предмету.", "uz": "Qaysi fanda “yetarli” rostdan ham yetarli? Boshqa fanga faqat o‘sha yerda tejalgan soatlarni bera olaman." }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "The one I avoid", "ru": "Тот, которого я избегаю", "uz": "O‘zim qochadigan fan" },
+   "put": [
+    { "en": "Which subject do I always leave for tomorrow? What exactly is unpleasant about it?", "ru": "Какой предмет я всегда откладываю на завтра? Что именно в нём неприятно?", "uz": "Qaysi fanni doim ertaga qoldiraman? Uning aynan nimasi yoqmaydi?" },
+    { "en": "What is so small in it that I could do it in ten minutes today?", "ru": "Какое маленькое дело в нём я могу сделать сегодня за десять минут?", "uz": "Unda bugun o‘n daqiqada qila oladigan qanday kichik ish bor?" },
+    { "todo": { "en": "Those ten minutes, today", "ru": "Эти десять минут, сегодня", "uz": "O‘sha o‘n daqiqa, bugun" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "An ordinary week", "ru": "Обычная неделя", "uz": "Oddiy hafta" },
+   "put": [
+    { "en": "First cross out what is already taken: work, lessons, meals, sleep. Then two subjects a day, no more.", "ru": "Сначала вычеркните занятое: работу, уроки, еду, сон. Потом по два предмета в день, не больше.", "uz": "Avval band vaqtni o‘chiring: ish, darslar, ovqat, uyqu. Keyin kuniga ikkita fan, undan ko‘p emas." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Day", "ru": "День", "uz": "Kun" },
+       { "en": "Freshest hour: the weakest", "ru": "На свежую голову: самый слабый", "uz": "Tetik soat: eng zaifi" },
+       { "en": "Later: another subject", "ru": "Позже: другой предмет", "uz": "Keyinroq: boshqa fan" }
+      ],
+      "rows": [
+       [{ "en": "Monday", "ru": "Понедельник", "uz": "Dushanba" }, "", ""],
+       [{ "en": "Tuesday", "ru": "Вторник", "uz": "Seshanba" }, "", ""],
+       [{ "en": "Wednesday", "ru": "Среда", "uz": "Chorshanba" }, "", ""],
+       [{ "en": "Thursday", "ru": "Четверг", "uz": "Payshanba" }, "", ""],
+       [{ "en": "Friday", "ru": "Пятница", "uz": "Juma" }, "", ""],
+       [{ "en": "Saturday", "ru": "Суббота", "uz": "Shanba" }, "", ""],
+       [{ "en": "Sunday", "ru": "Воскресенье", "uz": "Yakshanba" }, "", ""]
+      ]
+     }
+    },
+    { "todo": { "en": "One evening completely off, and I know which one", "ru": "Один вечер совсем свободен, и я знаю какой", "uz": "Bitta oqshom butunlay bo‘sh va qaysi biri ekanini bilaman" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Two subjects in one hour", "ru": "Два предмета за один час", "uz": "Bir soatda ikki fan" },
+   "put": [
+    { "en": "The break between them is part of the work. Without it, the first subject follows you into the second.", "ru": "Перерыв между ними тоже часть работы. Без него голова ещё долго остаётся в первом предмете.", "uz": "Oradagi tanaffus ham ishning bir qismi. Usiz xayolingiz ancha vaqt birinchi fanda qoladi." },
+    {
+     "tool": "routine",
+     "data": {
+      "title": { "en": "One subject, then the other", "ru": "Один предмет, потом другой", "uz": "Avval bir fan, keyin boshqasi" },
+      "steps": [
+       { "do": { "en": "The weakest subject, one thing only", "ru": "Самый слабый предмет, одно дело", "uz": "Eng zaif fan, faqat bitta ish" }, "minutes": 25 },
+       { "do": { "en": "Write the note for next time", "ru": "Написать записку на следующий раз", "uz": "Keyingi safar uchun eslatma yozish" }, "minutes": 3 },
+       { "do": { "en": "Get up, clear the table", "ru": "Встать, убрать со стола", "uz": "O‘rindan turish, stolni yig‘ishtirish" }, "minutes": 7 },
+       { "do": { "en": "The second subject, starting from its note", "ru": "Второй предмет, начиная с его записки", "uz": "Ikkinchi fan, eslatmasidan boshlab" }, "minutes": 22 },
+       { "do": { "en": "Its note for next time", "ru": "Его записка на следующий раз", "uz": "Uning keyingi safargi eslatmasi" }, "minutes": 3 }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Notes from one day to another", "ru": "Записки от дня к дню", "uz": "Kundan kunga eslatmalar" },
+   "put": [
+    { "en": "Before I close a subject: where did I stop, and what is the first thing to do when I come back? Make it so small that I can start at once.", "ru": "Прежде чем закрыть предмет: на чём я останавливаюсь и что сделать первым, когда вернусь? Пусть дело будет таким маленьким, чтобы можно было начать сразу.", "uz": "Fanni yopishdan oldin: qayerda to‘xtadim va qaytganda birinchi nima qilaman? Shunchalik kichik ish bo‘lsinki, darrov boshlay olay." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Subject", "ru": "Предмет", "uz": "Fan" },
+       { "en": "Last time", "ru": "В последний раз", "uz": "Oxirgi marta" },
+       { "en": "I stopped at", "ru": "На чём остановка", "uz": "To‘xtagan joyim" },
+       { "en": "First thing next time", "ru": "С чего начну", "uz": "Nimadan boshlayman" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "chapters": true,
+   "or": [
+    { "en": "The weakest subject", "ru": "Самый слабый предмет", "uz": "Eng zaif fan" },
+    { "en": "The one with the nearest date", "ru": "Предмет с ближайшей датой", "uz": "Sanasi eng yaqin fan" },
+    { "en": "The one that only needs keeping warm", "ru": "Предмет, который надо лишь поддерживать", "uz": "Faqat ushlab turish kerak bo‘lgan fan" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Sunday: is it still fair?", "ru": "Воскресенье: справедливо ли поделено?", "uz": "Yakshanba: taqsimot hali ham to‘g‘rimi?" },
+   "put": [
+    { "en": "Which subject got less than I had promised it? Was there a reason, or did I avoid it?", "ru": "Какой предмет получил меньше обещанного? Была причина, или мне просто не хотелось?", "uz": "Qaysi fanga va’da qilganimdan kam vaqt tegdi? Sababi bormidi yoki undan qochdimmi?" },
+    { "en": "Which one is good enough now and can give an hour away?", "ru": "Какой уже достаточно хорош и может отдать час?", "uz": "Qaysi biri endi yetarli darajada va bir soatini boshqasiga bera oladi?" },
+    { "todo": { "en": "One change for next week, only one", "ru": "Одно изменение на следующую неделю, только одно", "uz": "Keyingi haftaga bitta o‘zgarish, faqat bitta" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "One is behind me", "ru": "Один позади", "uz": "Bittasi ortda qoldi" },
+   "put": [
+    { "todo": { "en": "Its books put away, an evening of rest", "ru": "Его книги убраны, вечер отдыха", "uz": "Uning kitoblari yig‘ildi, bir oqshom dam" } },
+    { "en": "What went well in the way I worked, and what do I take into the next one?", "ru": "Что удалось в самой подготовке и что я возьму в следующую?", "uz": "Ishlashimda nima yaxshi bo‘ldi va keyingisiga nimani olib o‘taman?" },
+    { "en": "Its hours are free. Which exam gets them, and on which days?", "ru": "Его часы свободны. Какому экзамену они достанутся и в какие дни?", "uz": "Uning soatlari bo‘shadi. Ular qaysi imtihonga va qaysi kunlarga o‘tadi?" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The subject you like gets the evenings, and the weakest one gets what is left. Put the weakest first in the day, even if only for twenty-five minutes.",
+  "ru": "Любимому предмету достаются вечера, а самому слабому остатки. Начинайте день со слабого, пусть даже это двадцать пять минут.",
+  "uz": "Oqshomlar yoqtirgan faningizga ketadi, eng zaifiga esa qolgan-qutgani tegadi. Zaifini kunning boshiga qo‘ying, yigirma besh daqiqa bo‘lsa ham."
+ },
+ "signs": {
+  "en": "You sit down to one subject and don’t think about the others, because you know which day they have.",
+  "ru": "Вы садитесь за один предмет и не думаете об остальных, потому что знаете, в какой день их очередь.",
+  "uz": "Bitta fanga o‘tirganda boshqalarini o‘ylamaysiz, chunki ularning kuni qachon ekanini bilasiz."
+ },
+ "next": ["exam-backwards", "last-three-days", "long-memory"]
+}

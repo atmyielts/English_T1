@@ -1,0 +1,198 @@
+{
+ "id": "in-front-of-people",
+ "group": "skill",
+ "minutes": 30,
+ "length": { "en": "the two to four weeks before the day", "ru": "две-четыре недели до назначенного дня", "uz": "belgilangan kungacha ikki-to‘rt hafta" },
+ "name": { "en": "In front of others", "ru": "На глазах у других", "uz": "Boshqalar oldida" },
+ "what": {
+  "en": "You rehearse with a little more pressure each time: alone but without stopping, for one listener, for a few, and then for real.",
+  "ru": "Вы репетируете, каждый раз немного повышая напряжение: сначала одни, но без остановок, потом для одного слушателя, для нескольких и наконец по-настоящему.",
+  "uz": "Har safar bosimni biroz oshirib mashq qilasiz: avval yolg‘iz, lekin to‘xtamasdan, keyin bir tinglovchiga, bir nechtasiga va nihoyat haqiqiy vaziyatda."
+ },
+ "when": {
+  "en": "Alone it works. As soon as somebody is watching, it is gone.",
+  "ru": "Наедине с собой всё получается. Стоит кому-то смотреть, и всё пропадает.",
+  "uz": "Yolg‘iz bo‘lsangiz chiqadi. Kimdir qarab tursa, hammasi yo‘qoladi."
+ },
+ "for": [
+  { "en": "A small concert", "ru": "Небольшой концерт", "uz": "Kichik konsert" },
+  { "en": "A job interview", "ru": "Собеседование", "uz": "Ish suhbati" },
+  { "en": "Defending a thesis", "ru": "Защита диплома", "uz": "Diplom himoyasi" },
+  { "en": "A karate grading", "ru": "Экзамен на пояс в карате", "uz": "Karatedan kamar imtihoni" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Get to know the day", "ru": "Узнать этот день заранее", "uz": "O‘sha kunni oldindan bilish" },
+   "do": {
+    "en": "Write down the place, the people and the first minute as exactly as you can. Part of the fear is about things you simply don’t know yet, and many of them can be found out.",
+    "ru": "Опишите место, людей и первую минуту как можно точнее. Часть страха связана с тем, чего вы просто ещё не знаете, а многое можно выяснить.",
+    "uz": "Joyni, odamlarni va birinchi daqiqani iloji boricha aniq yozing. Qo‘rquvning bir qismi hali bilmagan narsalaringizdan, ularning ko‘pini esa bilib olsa bo‘ladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Find out one thing about the day", "ru": "Выяснить об этом дне что-то одно", "uz": "O‘sha kun haqida bitta narsani aniqlash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Alone, without stopping", "ru": "В одиночку, без остановок", "uz": "Yolg‘iz, to‘xtamasdan" },
+   "do": {
+    "en": "Go from beginning to end, whatever happens. When you practise, you stop and repair. In front of others you have to go on, and that is a skill of its own.",
+    "ru": "Идите от начала до конца, что бы ни случилось. На занятиях вы останавливаетесь и исправляете. Перед людьми нужно продолжать, а это отдельное умение.",
+    "uz": "Nima bo‘lsa ham boshidan oxirigacha boring. Mashq paytida to‘xtab tuzatasiz. Odamlar oldida esa davom etish kerak, bu alohida mahorat."
+   },
+   "until": { "by": "days", "n": 4 },
+   "day": [
+    { "do": { "en": "Once through, standing, as on the day", "ru": "Один раз целиком, как в тот самый день", "uz": "Bir marta to‘liq, xuddi o‘sha kundagidek" }, "to": "page" },
+    { "do": { "en": "Then repair one place, not more", "ru": "Потом исправить одно место, не больше", "uz": "Keyin bitta joyni tuzatish, ortiq emas" } },
+    { "do": { "en": "Rehearse what you have to know by heart", "ru": "Прорепетировать то, что нужно знать наизусть", "uz": "Yoddan bilish kerak bo‘lganini mashq qilish" }, "to": "rehearse" }
+   ]
+  },
+  {
+   "name": { "en": "One listener, then a few", "ru": "Один слушатель, потом несколько", "uz": "Bitta tinglovchi, keyin bir nechta" },
+   "do": {
+    "en": "First somebody kind, then somebody who is hard to impress, then three or four together. Each time your heart beats faster and it still works. That is what you are here to learn.",
+    "ru": "Сначала кто-то добрый, потом тот, кого трудно удивить, потом трое или четверо сразу. Сердце каждый раз бьётся чаще, а у вас всё равно получается. Этому вы здесь и учитесь.",
+    "uz": "Avval mehribon odam, keyin hayratlantirish qiyin bo‘lgani, so‘ng uch-to‘rt kishi birga. Har safar yurak tezroq uradi, lekin baribir chiqadi. Bu yerda aynan shuni o‘rganasiz."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Show it to somebody, or ask the next person", "ru": "Показать кому-нибудь или позвать следующего", "uz": "Kimgadir ko‘rsatish yoki keyingi odamni taklif qilish" }, "to": "page" },
+    { "do": { "en": "Tell the main part to a listener", "ru": "Рассказать главное слушателю", "uz": "Asosiy qismini tinglovchiga aytib berish" }, "to": "explain" }
+   ]
+  },
+  {
+   "name": { "en": "The day and the evening after", "ru": "Сам день и вечер после", "uz": "O‘sha kun va undan keyingi oqshom" },
+   "do": {
+    "en": "Nothing new on the last day, only the beginning and your ways back in. Afterwards write down what happened, before memory makes it better or worse than it was.",
+    "ru": "Накануне ничего нового, только начало и места, с которых можно продолжить. А потом запишите, как всё было, пока память не сделала это лучше или хуже.",
+    "uz": "Oxirgi kuni yangi narsa yo‘q, faqat boshlanishi va davom ettirsa bo‘ladigan joylar. Keyin esa xotira bezab yoki xunuklashtirib yubormasidan, nima bo‘lganini yozib qo‘ying."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "The beginning, once, calmly", "ru": "Начало, один раз, спокойно", "uz": "Boshlanishi, bir marta, xotirjam" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The day, as exactly as I can", "ru": "Этот день как можно точнее", "uz": "O‘sha kun, iloji boricha aniq" },
+   "put": [
+    { "en": "Where, at what time, in front of whom, standing or sitting, with what in my hands? Who speaks before me?", "ru": "Где, во сколько, перед кем, стоя или сидя, что у меня в руках? Кто выступает передо мной?", "uz": "Qayerda, soat nechada, kimlar oldida, tik turibmi yoki o‘tirib, qo‘limda nima bo‘ladi? Mendan oldin kim chiqadi?" },
+    { "en": "What do these people hope to get from me?", "ru": "Что эти люди надеются от меня получить?", "uz": "Bu odamlar mendan nima olishni umid qilyapti?" },
+    { "todo": { "en": "Seen the place, or a picture of it", "ru": "Увидеть это место хотя бы на снимке", "uz": "O‘sha joyni, hech bo‘lmasa suratini ko‘rish" } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "If it goes wrong", "ru": "Если что-то пойдёт не так", "uz": "Agar biror narsa chatoq bo‘lsa" },
+   "put": [
+    { "en": "Write down what you are afraid of, however small. A fear with a plan beside it gets quieter.", "ru": "Запишите, чего боитесь, даже если это мелочь. Когда рядом со страхом стоит план, он становится тише.", "uz": "Arzimas bo‘lsa ham, nimadan qo‘rqayotganingizni yozing. Yonida rejasi bor qo‘rquv ancha pasayadi." },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "What could happen", "ru": "Что может случиться", "uz": "Nima bo‘lishi mumkin" },
+       { "en": "What I do then", "ru": "Что я тогда делаю", "uz": "Unda nima qilaman" },
+       { "en": "Tried out?", "ru": "Проверено?", "uz": "Sinab ko‘rildimi?" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The first minute", "ru": "Первая минута", "uz": "Birinchi daqiqa" },
+   "put": [
+    { "en": "For many people the first minute is the hardest, so it has to run almost by itself. What exactly are my first two sentences or my first movements?", "ru": "Для многих первая минута самая трудная, поэтому она должна идти почти сама. Какие в точности мои первые две фразы или первые движения?", "uz": "Ko‘pchilik uchun birinchi daqiqa eng qiyini, shuning uchun u deyarli o‘zi ketishi kerak. Birinchi ikki gapim yoki birinchi harakatlarim aynan qanday?" },
+    { "tool": "voice", "data": {
+      "title": { "en": "My beginning", "ru": "Моё начало", "uz": "Mening boshlanishim" },
+      "takes": []
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Ways back in", "ru": "Откуда можно продолжить", "uz": "Qayerdan davom etsa bo‘ladi" },
+   "put": [
+    { "en": "If everything before it were gone, from which places could I still go on? Learn these places so well that you can start from any of them.", "ru": "Если всё предыдущее вылетит из головы, с каких мест я всё равно смогу продолжить? Выучите их так, чтобы начинать с любого.", "uz": "Undan oldingisi butunlay esdan chiqsa ham, qaysi joylardan davom eta olaman? Ularni istalganidan boshlay oladigan darajada o‘rganing." },
+    { "tool": "order", "data": {
+      "title": { "en": "My landmarks, in order", "ru": "Мои опорные места по порядку", "uz": "Tayanch joylarim, tartib bilan" },
+      "items": ["", "", "", "", ""]
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Straight through", "ru": "От начала до конца", "uz": "Boshidan oxirigacha" },
+   "put": [
+    { "todo": { "en": "In the clothes and shoes I will wear", "ru": "В той же одежде и обуви, что и в тот день", "uz": "O‘sha kuni kiyadigan kiyim va poyabzalda" } },
+    { "tool": "log", "data": {
+      "title": { "en": "Runs without stopping", "ru": "Прогоны без остановок", "uz": "To‘xtamasdan o‘tishlar" },
+      "aim": { "en": "To the end, even after a mistake", "ru": "До конца, даже после ошибки", "uz": "Xatodan keyin ham oxirigacha" },
+      "rows": []
+    } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "My listeners", "ru": "Мои слушатели", "uz": "Tinglovchilarim" },
+   "put": [
+    { "en": "Ask each of them for one thing only, for example where they lost the thread. A general opinion helps nobody.", "ru": "Просите каждого следить за чем-то одним, например где потерялась нить. Общее мнение мало помогает.", "uz": "Har biridan faqat bitta narsani kuzatishni so‘rang, masalan, qayerda gapning uchi yo‘qoldi. Umumiy fikr deyarli yordam bermaydi." },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Who", "ru": "Кто", "uz": "Kim" },
+       { "en": "When", "ru": "Когда", "uz": "Qachon" },
+       { "en": "What to watch for", "ru": "На что смотреть", "uz": "Nimaga qarasin" },
+       { "en": "What they said", "ru": "Что сказали", "uz": "Nima dedi" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Harder on purpose", "ru": "Нарочно труднее", "uz": "Ataylab qiyinroq" },
+   "put": [
+    { "todo": { "en": "Straight after climbing the stairs, with a quick pulse", "ru": "Сразу после лестницы, с частым пульсом", "uz": "Zinadan chiqib, yurak tez urib turganda" } },
+    { "todo": { "en": "With a camera running", "ru": "Под запись на камеру", "uz": "Kamera yozib turganda" } },
+    { "todo": { "en": "With somebody who comes in late or interrupts", "ru": "Когда кто-то опаздывает или перебивает", "uz": "Kimdir kechikib kirsa yoki gapni bo‘lsa" } },
+    { "todo": { "en": "Beginning from the middle", "ru": "Начиная с середины", "uz": "O‘rtasidan boshlab" } },
+    { "en": "What threw me off most, and how did I find my way back?", "ru": "Что сбивает меня сильнее всего и как я возвращаюсь?", "uz": "Meni eng ko‘p nima chalg‘itdi va qanday qaytdim?" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The day before", "ru": "Накануне", "uz": "Bir kun oldin" },
+   "put": [
+    { "tool": "routine", "data": {
+      "title": { "en": "Half an hour, then stop", "ru": "Полчаса, и на этом всё", "uz": "Yarim soat, keyin to‘xtash" },
+      "steps": [
+       { "do": { "en": "The first minute, twice, slowly", "ru": "Первая минута, два раза, медленно", "uz": "Birinchi daqiqa, ikki marta, sekin" }, "minutes": 5 },
+       { "do": { "en": "The landmarks from memory, without the rest", "ru": "Опорные места по памяти, без остального", "uz": "Tayanch joylar yoddan, qolganisiz" }, "minutes": 7 },
+       { "do": { "en": "Lay out clothes, papers and tools", "ru": "Приготовить одежду, бумаги, инструменты", "uz": "Kiyim, qog‘oz va asboblarni tayyorlash" }, "minutes": 10 },
+       { "do": { "en": "Check the way there and the time", "ru": "Проверить дорогу и время", "uz": "Yo‘lni va vaqtni tekshirish" }, "minutes": 5 },
+       { "do": { "en": "Close everything and do something else", "ru": "Всё закрыть и заняться другим", "uz": "Hammasini yopib, boshqa narsa bilan band bo‘lish" }, "minutes": 3 }
+      ]
+    } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The evening after", "ru": "Вечером после", "uz": "O‘sha kuni kechqurun" },
+   "put": [
+    { "en": "What happened, only the facts, as somebody in the last row would tell it?", "ru": "Как всё было, только факты, глазами человека из последнего ряда?", "uz": "Nima bo‘ldi, faqat faktlar, oxirgi qatorda o‘tirgan odam aytgandek?" },
+    { "en": "What do I keep for next time, and what is the one thing I change?", "ru": "Что я оставлю на следующий раз и что изменю, только одно?", "uz": "Keyingi safarga nimani qoldiraman va qaysi bitta narsani o‘zgartiraman?" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You rehearse alone until it is perfect and keep putting off the first listener. Invite somebody before you feel ready. You will not feel ready without it.",
+  "ru": "Вы репетируете в одиночку до идеала и всё откладываете первого слушателя. Позовите кого-нибудь раньше, чем почувствуете готовность. Без этого она и не придёт.",
+  "uz": "Mukammal bo‘lguncha yolg‘iz mashq qilib, birinchi tinglovchini kechiktirasiz. O‘zingizni tayyor his qilishdan oldinroq kimnidir chaqiring. Busiz u his kelmaydi ham."
+ },
+ "signs": {
+  "en": "You make a mistake in front of somebody, go on, and afterwards they can’t tell you where it was.",
+  "ru": "Вы ошибаетесь при ком-то, продолжаете, и потом этот человек не может сказать, где была ошибка.",
+  "uz": "Kimningdir oldida xato qilasiz, davom etasiz, keyin u odam xato qayerda bo‘lganini ayta olmaydi."
+ },
+ "next": ["watch-yourself", "spoken-exam", "speak-early"]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "one-small-skill",
+ "group": "skill",
+ "minutes": 15,
+ "length": { "en": "one week for each small skill", "ru": "по неделе на каждый маленький навык", "uz": "har bir kichik ko‘nikmaga bir hafta" },
+ "name": { "en": "One small skill a week", "ru": "Один маленький навык в неделю", "uz": "Haftasiga bitta kichik ko‘nikma" },
+ "what": {
+  "en": "You cut a big skill into small ones and train a single one for a week, until it holds by itself. Then you put it back where it belongs.",
+  "ru": "Вы делите большой навык на маленькие и неделю тренируете только один, пока он не станет получаться сам. Потом возвращаете его на место.",
+  "uz": "Katta ko‘nikmani mayda bo‘laklarga ajratasiz va bir hafta faqat bittasini, u o‘z-o‘zidan chiqadigan bo‘lguncha mashq qilasiz. Keyin uni joyiga qaytarasiz."
+ },
+ "when": {
+  "en": "You practise everything at once, and nothing really gets better.",
+  "ru": "Вы тренируете всё сразу, и ничего толком не улучшается.",
+  "uz": "Hammasini birdan mashq qilasiz, lekin hech biri tuzukroq yaxshilanmayapti."
+ },
+ "for": [
+  { "en": "Swimming", "ru": "Плавание", "uz": "Suzish" },
+  { "en": "Drawing portraits", "ru": "Рисование портретов", "uz": "Portret chizish" },
+  { "en": "Leading a meeting", "ru": "Ведение совещаний", "uz": "Yig‘ilish olib borish" },
+  { "en": "The guitar", "ru": "Гитара", "uz": "Gitara" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Cut it into pieces", "ru": "Разделить на части", "uz": "Bo‘laklarga ajratish" },
+   "do": {
+    "en": "Do the whole thing once and write down what it is made of. A piece is small enough when you can try it ten times in five minutes. Only then do you get enough tries to change anything.",
+    "ru": "Сделайте всё целиком один раз и запишите, из чего оно состоит. Часть достаточно мала, если за пять минут её можно попробовать десять раз. Только тогда попыток хватит, чтобы что-то изменилось.",
+    "uz": "Ishni bir marta boshidan oxirigacha bajaring va u nimalardan iboratligini yozing. Besh daqiqada o‘n marta urinib ko‘rsa bo‘ladigan bo‘lak yetarlicha kichik. Shundagina biror narsa o‘zgarishi uchun urinishlar yetadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Do the whole thing once and list its pieces", "ru": "Сделать всё один раз и выписать части", "uz": "Hammasini bir marta bajarib, bo‘laklarini yozish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Only this piece", "ru": "Только эта часть", "uz": "Faqat shu bo‘lak" },
+   "do": {
+    "en": "Train the one piece and leave the rest as it is, even where it bothers you. Attention spread over ten things changes none of them.",
+    "ru": "Тренируйте одну часть, а остальное оставьте как есть, даже если оно вас раздражает. Внимание, поделённое на десять дел, не меняет ни одного.",
+    "uz": "Bitta bo‘lakni mashq qiling, qolganini esa g‘ashingizga tegsa ham shundayligicha qoldiring. O‘nta narsaga bo‘lingan diqqat hech birini o‘zgartirmaydi."
+   },
+   "until": { "by": "days", "n": 5 },
+   "day": [
+    { "do": { "en": "Fifteen minutes on the one piece", "ru": "Пятнадцать минут на одну часть", "uz": "Bitta bo‘lakka o‘n besh daqiqa" }, "to": "page" },
+    { "do": { "en": "Write down how the last try went", "ru": "Записать, как прошла последняя попытка", "uz": "Oxirgi urinish qanday chiqqanini yozish" } }
+   ]
+  },
+  {
+   "name": { "en": "Test how firm it is", "ru": "Проверить на прочность", "uz": "Mustahkamligini sinash" },
+   "do": {
+    "en": "A piece that works only when you are rested and think of nothing else is not ready. Try it tired, in another place, with your head half elsewhere. Where it gives way, train a little more.",
+    "ru": "Если часть выходит, только когда вы отдохнули и думаете лишь о ней, она ещё не готова. Попробуйте, когда устали, в другом месте, когда голова наполовину занята другим. Где не держится, там и добавьте.",
+    "uz": "Faqat dam olganingizda va butun xayolingiz shunda bo‘lganda chiqadigan bo‘lak hali tayyor emas. Charchaganda, boshqa joyda, xayolingiz yarmi boshqa narsada bo‘lganda sinab ko‘ring. Qayerda buzilsa, o‘sha yerda yana mashq qiling."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Try the piece under one harder condition", "ru": "Попробовать часть в одном условии потруднее", "uz": "Bo‘lakni bitta qiyinroq sharoitda sinash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Put it back", "ru": "Вернуть на место", "uz": "Joyiga qaytarish" },
+   "do": {
+    "en": "Do the whole skill again and watch only the joins, just before the piece and just after it. A piece that is fine alone most often slips there.",
+    "ru": "Снова сделайте всё целиком и следите только за стыками: что прямо перед этой частью и что сразу после. Чаще всего сбивается именно там.",
+    "uz": "Yana hammasini to‘liq bajaring va faqat ulanish joylariga qarang: bo‘lakdan sal oldin va sal keyin. Yakka holda yaxshi chiqqan narsa ko‘pincha aynan shu yerda buziladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Practise the two joins, five times each", "ru": "Отработать оба стыка, по пять раз", "uz": "Ikki ulanish joyini besh martadan mashq qilish" }, "to": "page" },
+    { "do": { "en": "Do the whole thing once, without stopping", "ru": "Сделать всё один раз, не останавливаясь", "uz": "Hammasini bir marta to‘xtamasdan bajarish" } }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "What it is made of", "ru": "Из чего это состоит", "uz": "Bu nimalardan iborat" },
+   "put": [
+    { "en": "Picture it as a film in slow motion. What do your hands, eyes and head have to do, one after another?", "ru": "Представьте это как замедленный фильм. Что по очереди делают руки, глаза и голова?", "uz": "Buni sekinlashtirilgan film deb tasavvur qiling. Qo‘l, ko‘z va bosh birin-ketin nima qiladi?" },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Small skill", "ru": "Маленький навык", "uz": "Kichik ko‘nikma" },
+       { "en": "Ten tries in five minutes?", "ru": "Десять попыток за пять минут?", "uz": "Besh daqiqada o‘n urinish?" },
+       { "en": "Now, from 1 to 5", "ru": "Сейчас, от 1 до 5", "uz": "Hozir, 1 dan 5 gacha" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "This week’s piece", "ru": "Часть на эту неделю", "uz": "Shu haftaning bo‘lagi" },
+   "put": [
+    { "en": "Which piece comes up most often when I do the whole thing? It pays me back soonest.", "ru": "Какая часть встречается чаще всего, когда я делаю всё целиком? Она окупится быстрее всех.", "uz": "To‘liq bajarganimda qaysi bo‘lak eng ko‘p uchraydi? Uning foydasi eng tez bilinadi." },
+    { "en": "This week I train only … I will call it done when …", "ru": "На этой неделе я тренирую только … Буду считать, что готово, когда …", "uz": "Bu hafta faqat … ni mashq qilaman. … bo‘lganda tayyor deb hisoblayman." },
+    { "todo": { "en": "I have chosen five days and a time for it", "ru": "Выбрать для этого пять дней и время", "uz": "Buning uchun besh kun va vaqt tanlash" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Fifteen minutes a day", "ru": "Пятнадцать минут в день", "uz": "Kuniga o‘n besh daqiqa" },
+   "put": [
+    { "tool": "routine", "data": {
+      "title": { "en": "One piece, every day", "ru": "Одна часть, каждый день", "uz": "Bitta bo‘lak, har kuni" },
+      "steps": [
+       { "do": { "en": "Start with something that already works", "ru": "Начать с того, что уже получается", "uz": "Hozir ham yaxshi chiqadigan narsadan boshlash" }, "minutes": 2 },
+       { "do": { "en": "Only the piece, with a breath between tries", "ru": "Только эта часть, с паузой между попытками", "uz": "Faqat shu bo‘lak, urinishlar orasida nafas rostlab" }, "minutes": 5 },
+       { "do": { "en": "The piece again, slightly different: lower, longer, from the other side", "ru": "Снова она же, но чуть иначе: ниже, длиннее, с другой стороны", "uz": "Yana o‘sha bo‘lak, biroz boshqacha: pastroq, uzunroq, boshqa tomondan" }, "minutes": 4 },
+       { "do": { "en": "Once inside the whole, without correcting", "ru": "Один раз в составе целого, ничего не исправляя", "uz": "Bir marta butunning ichida, hech narsani tuzatmasdan" }, "minutes": 2 },
+       { "do": { "en": "Write one line about it", "ru": "Записать об этом одну строку", "uz": "Bu haqda bir qator yozish" }, "minutes": 2 }
+      ]
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "How the week goes", "ru": "Как идёт неделя", "uz": "Hafta qanday o‘tyapti" },
+   "put": [
+    { "tool": "log", "data": {
+      "title": { "en": "My one piece", "ru": "Моя часть", "uz": "Mening bo‘lagim" },
+      "aim": { "en": "Eight good tries out of ten", "ru": "Восемь удачных попыток из десяти", "uz": "O‘n urinishdan sakkiztasi yaxshi chiqsin" },
+      "rows": []
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Three words to think of", "ru": "Три слова, о которых думать", "uz": "O‘ylab turish uchun uch so‘z" },
+   "put": [
+    { "en": "It goes well when I … It goes wrong when I …", "ru": "Получается, когда я … Не получается, когда я …", "uz": "… qilsam, yaxshi chiqadi. … qilsam, chiqmaydi." },
+    { "en": "Now shorten the first sentence to three words you can think of in the middle of a try. Which three?", "ru": "Теперь сократите первую фразу до трёх слов, которые можно держать в голове прямо во время попытки. Каких?", "uz": "Endi birinchi gapni urinish paytida ham yodda tursa bo‘ladigan uch so‘zga qisqartiring. Qaysi uch so‘z?" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Does it hold?", "ru": "Держится ли это?", "uz": "Mustahkammi?" },
+   "put": [
+    { "todo": { "en": "First thing, without warming up", "ru": "Сразу, без разминки", "uz": "Birdaniga, tayyorgarliksiz" } },
+    { "todo": { "en": "At the end of a tiring day", "ru": "В конце утомительного дня", "uz": "Charchagan kunning oxirida" } },
+    { "todo": { "en": "In another place or with other tools", "ru": "В другом месте или с другими инструментами", "uz": "Boshqa joyda yoki boshqa asboblar bilan" } },
+    { "todo": { "en": "While somebody is talking to me", "ru": "Пока со мной кто-то разговаривает", "uz": "Kimdir men bilan gaplashib turganda" } },
+    { "en": "Where did it give way first, and what did I stop doing there?", "ru": "Где сбилось раньше всего и что я там перестаю делать?", "uz": "Eng avval qayerda buzildi va men o‘sha yerda nimani qilmay qo‘ydim?" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The two joins", "ru": "Два стыка", "uz": "Ikki ulanish joyi" },
+   "put": [
+    { "en": "What comes right before the piece, and what right after it? Write the short stretch step by step, then practise it as one movement or one thought.", "ru": "Что идёт прямо перед этой частью и что сразу после? Запишите короткий отрезок по шагам, а потом делайте его как одно движение или одну мысль.", "uz": "Bo‘lakdan bevosita oldin va keyin nima keladi? Shu qisqa oraliqni qadamma-qadam yozing, keyin bitta harakat yoki bitta fikrdek bajaring." },
+    { "tool": "order", "data": {
+      "title": { "en": "From just before to just after", "ru": "От «прямо перед» до «сразу после»", "uz": "Sal oldindan sal keyingacha" },
+      "items": ["", "", "", "", ""]
+    } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The next week", "ru": "Следующая неделя", "uz": "Keyingi hafta" },
+   "put": [
+    { "en": "What became easier around the piece, although I never trained it?", "ru": "Что рядом с этой частью стало легче, хотя я это не тренирую?", "uz": "Mashq qilmagan bo‘lsam ham, bo‘lak atrofida nima yengillashdi?" },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Week", "ru": "Неделя", "uz": "Hafta" },
+       { "en": "Piece", "ru": "Часть", "uz": "Bo‘lak" },
+       { "en": "Before and after, 1 to 5", "ru": "До и после, от 1 до 5", "uz": "Oldin va keyin, 1 dan 5 gacha" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "On the third day it gets dull and you add a second piece. Keep the piece and change what is around it: another speed, another place, the other hand.",
+  "ru": "На третий день становится скучно, и вы берёте вторую часть. Оставьте ту же, а меняйте то, что вокруг: скорость, место, руку.",
+  "uz": "Uchinchi kuni zerikib, ikkinchi bo‘lakni ham qo‘shasiz. Bo‘lakni almashtirmang, atrofini o‘zgartiring: tezlikni, joyni, qo‘lni."
+ },
+ "signs": {
+  "en": "You do the whole thing and notice only afterwards that the piece went right, because you did not have to think of it.",
+  "ru": "Вы делаете всё целиком и только потом замечаете, что эта часть получилась: думать о ней не пришлось.",
+  "uz": "Hammasini bajarasiz va o‘sha bo‘lak yaxshi chiqqanini keyin payqaysiz, chunki u haqda o‘ylashga to‘g‘ri kelmadi."
+ },
+ "next": ["weak-spot", "ladder"]
+}

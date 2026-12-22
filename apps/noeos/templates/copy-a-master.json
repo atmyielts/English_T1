@@ -1,0 +1,187 @@
+{
+ "id": "copy-a-master",
+ "group": "skill",
+ "minutes": 40,
+ "length": { "en": "two to three weeks", "ru": "две-три недели", "uz": "ikki-uch hafta" },
+ "name": { "en": "Copy, compare, change one thing", "ru": "Повторить, сравнить, изменить одно", "uz": "Takrorlash, solishtirish, o‘zgartirish" },
+ "what": {
+  "en": "You study one piece of good work closely, make it again from memory, and lay the two side by side. Then you change one decision and see what it did.",
+  "ru": "Вы внимательно изучаете одну хорошую работу, повторяете её по памяти и кладёте обе рядом. Потом меняете одно решение и смотрите, что оно давало.",
+  "uz": "Bitta yaxshi ishni diqqat bilan o‘rganasiz, uni yoddan qayta bajarasiz va ikkalasini yonma-yon qo‘yasiz. Keyin bitta yechimni o‘zgartirib, u nima berganini ko‘rasiz."
+ },
+ "when": {
+  "en": "You know good work when you see it, but yours doesn’t look like that.",
+  "ru": "Хорошую работу вы узнаёте сразу, но ваша на неё не похожа.",
+  "uz": "Yaxshi ishni ko‘rsangiz darrov bilasiz, lekin o‘zingizniki unga o‘xshamaydi."
+ },
+ "for": [
+  { "en": "Drawing hands", "ru": "Рисунок рук", "uz": "Qo‘l rasmini chizish" },
+  { "en": "Jazz solos", "ru": "Джазовые соло", "uz": "Jaz sololari" },
+  { "en": "Clear program code", "ru": "Понятный программный код", "uz": "Tushunarli dastur kodi" },
+  { "en": "Writing speeches", "ru": "Написание речей", "uz": "Nutq yozish" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Look slowly", "ru": "Смотреть медленно", "uz": "Shoshilmay qarash" },
+   "do": {
+    "en": "Take one short piece of work you admire. Stay with it until you can say what was decided in each place, and not only that it is good.",
+    "ru": "Возьмите одну короткую работу, которая вам нравится. Не отходите от неё, пока не сможете сказать, что решил автор в каждом месте, а не только что это хорошо.",
+    "uz": "O‘zingizga yoqqan bitta qisqa ishni oling. Uning yaxshiligini emas, har bir joyida nima hal qilinganini ayta oladigan bo‘lguningizcha qarang."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Find three decisions in the model", "ru": "Найти в образце три решения", "uz": "Namunadan uchta yechim topish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Make it from memory", "ru": "Сделать по памяти", "uz": "Yoddan bajarish" },
+   "do": {
+    "en": "Put the model away and make the same thing yourself. With it in front of you, you follow. Without it, you have to decide, and there you find out what you had not seen.",
+    "ru": "Уберите образец и сделайте то же сами. Когда он перед глазами, вы просто идёте следом. Без него приходится решать, и тут выясняется, чего вы не заметили.",
+    "uz": "Namunani olib qo‘ying va o‘shani o‘zingiz bajaring. U ko‘z oldingizda bo‘lsa, ergashasiz. U yo‘q bo‘lsa, o‘zingiz hal qilasiz va nimani payqamaganingiz shunda bilinadi."
+   },
+   "until": { "by": "days", "n": 4 },
+   "day": [
+    { "do": { "en": "Make it once without looking, to the end", "ru": "Сделать один раз до конца, не подглядывая", "uz": "Qaramasdan bir marta oxirigacha bajarish" }, "to": "page" },
+    { "do": { "en": "Only then look at the model, for five minutes", "ru": "Только потом посмотреть на образец, пять минут", "uz": "Shundan keyingina namunaga besh daqiqa qarash" } }
+   ]
+  },
+  {
+   "name": { "en": "Side by side", "ru": "Рядом", "uz": "Yonma-yon" },
+   "do": {
+    "en": "Lay both next to each other and go through them place by place. Every difference is one of three: I didn’t see it, I saw it and couldn’t do it, or I wanted it otherwise.",
+    "ru": "Положите обе работы рядом и идите место за местом. Каждое отличие одно из трёх: я этого не вижу, вижу, но не могу, или хочу иначе.",
+    "uz": "Ikkalasini yonma-yon qo‘yib, joyma-joy ko‘rib chiqing. Har bir farq uchtadan biri: ko‘rmaganman, ko‘rib turib qila olmaganman yoki boshqacha bo‘lishini xohlaganman."
+   },
+   "until": { "by": "ideas", "n": 6 },
+   "day": [
+    { "do": { "en": "Name two differences and keep what they teach you", "ru": "Назвать два отличия и сохранить, чему они учат", "uz": "Ikki farqni aytib, ulardan chiqqan xulosani saqlash" }, "to": "page" },
+    { "do": { "en": "Make that one place again", "ru": "Сделать заново именно это место", "uz": "Aynan o‘sha joyni qaytadan bajarish" } },
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugun qaytgan narsalarni takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Change one thing", "ru": "Изменить одно", "uz": "Bitta narsani o‘zgartirish" },
+   "do": {
+    "en": "Keep everything and change a single decision. That is the surest way to see what it was there for. After that, make something of your own.",
+    "ru": "Оставьте всё как есть и измените одно решение. Так вернее всего видно, для чего оно было нужно. После этого сделайте что-то своё.",
+    "uz": "Hammasini qoldirib, bitta yechimni o‘zgartiring. U nima uchun kerak bo‘lgani shunda eng aniq ko‘rinadi. Keyin o‘zingizniki bo‘lgan biror narsa yarating."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Change one decision and compare", "ru": "Изменить одно решение и сравнить", "uz": "Bitta yechimni o‘zgartirib solishtirish" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "My model", "ru": "Мой образец", "uz": "Mening namunam" },
+   "put": [
+    { "en": "What is it, who made it, and which single place in it do I admire most?", "ru": "Что это, кто автор и какое одно место в этой работе мне нравится больше всего?", "uz": "Bu nima, uni kim qilgan va aynan qaysi bitta joyi menga eng ko‘p yoqadi?" },
+    { "todo": { "en": "It is short enough to make again in half an hour", "ru": "Проверить, что её можно повторить за полчаса", "uz": "Yarim soatda qayta bajarsa bo‘ladigan darajada qisqa ekanini tekshirish" } },
+    { "todo": { "en": "It is one step above me, not five", "ru": "Проверить, что она на шаг выше моего уровня, а не на пять", "uz": "Mening darajamdan besh emas, bir qadam yuqori ekanini tekshirish" } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "What was decided here", "ru": "Что здесь решил автор", "uz": "Bu yerda nima hal qilingan" },
+   "put": [
+    { "en": "In each place something else could have stood. What, and what would be lost?", "ru": "В каждом месте могло быть что-то другое. Что именно, и что тогда пропало бы?", "uz": "Har bir joyda boshqa narsa turishi mumkin edi. Nima va unda nima yo‘qolgan bo‘lardi?" },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "What I notice", "ru": "Что я замечаю", "uz": "Nimani payqadim" },
+       { "en": "What else was possible", "ru": "Как можно было иначе", "uz": "Yana qanday bo‘lishi mumkin edi" },
+       { "en": "What it does here", "ru": "Что это здесь даёт", "uz": "Bu yerda nima beradi" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The order it is made in", "ru": "В каком порядке это делается", "uz": "Qanday tartibda bajariladi" },
+   "put": [
+    { "en": "A finished work hides the order in which it was made. What must be there first so that the rest can stand on it? Write the steps, then let them disappear one by one.", "ru": "Готовая работа скрывает, в каком порядке её делали. Что должно появиться первым, чтобы на нём держалось остальное? Запишите шаги, а потом пусть они исчезают по одному.", "uz": "Tayyor ish qanday tartibda qilinganini yashiradi. Qolgani tayanishi uchun avval nima bo‘lishi kerak? Qadamlarni yozing, keyin ular birma-bir yo‘qolib borsin." },
+    { "tool": "steps", "data": {
+      "title": { "en": "From the bones to the finish", "ru": "От основы до отделки", "uz": "Asosidan pardozigacha" },
+      "steps": ["", "", "", "", ""],
+      "hide": 0
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Without looking", "ru": "Не подглядывая", "uz": "Qaramasdan" },
+   "put": [
+    { "en": "When you get stuck, don’t look. Mark the place, put in what seems right to you and go on. These marks are the most useful thing on the page.", "ru": "Если застряли, не подглядывайте. Отметьте место, сделайте как кажется верным и идите дальше. Эти отметки здесь полезнее всего.", "uz": "Tiqilib qolsangiz, qaramang. Joyni belgilang, to‘g‘ri tuyulganini qo‘ying va davom eting. Bu sahifadagi eng foydali narsa shu belgilar." },
+    { "tool": "log", "data": {
+      "title": { "en": "Made from memory", "ru": "Сделано по памяти", "uz": "Yoddan bajarildi" },
+      "aim": { "en": "To the end, with fewer marked places each time", "ru": "До конца, и с каждым разом меньше отметок", "uz": "Oxirigacha, har safar belgilar kamroq bo‘lsin" },
+      "rows": []
+    } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The model and mine", "ru": "Образец и моя работа", "uz": "Namuna va meniki" },
+   "put": [
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Place", "ru": "Место", "uz": "Joy" },
+       { "en": "In the model", "ru": "В образце", "uz": "Namunada" },
+       { "en": "In mine", "ru": "У меня", "uz": "Menda" },
+       { "en": "Not seen, not able, or wanted?", "ru": "Не вижу, не могу или так хочу?", "uz": "Ko‘rmadimmi, qila olmadimmi, xohladimmi?" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+    } },
+    { "en": "Is there a place where mine is better? Say why, just as strictly.", "ru": "Есть ли место, где у меня лучше? Объясните почему, так же строго.", "uz": "Meniki yaxshiroq chiqqan joy bormi? Nega ekanini xuddi shunday qattiqqo‘llik bilan ayting." }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "What they do again and again", "ru": "Что автор делает снова и снова", "uz": "Muallif qayta-qayta nima qiladi" },
+   "put": [
+    { "en": "Look at a second work by the same person. What do you meet again?", "ru": "Посмотрите на вторую работу того же автора. Что вам снова встречается?", "uz": "O‘sha odamning ikkinchi ishiga qarang. Yana nimaga duch kelasiz?" },
+    { "en": "Whenever …, they …, so that …", "ru": "Каждый раз, когда …, автор …, чтобы …", "uz": "Har safar … bo‘lganda, muallif … qiladi, shunda … bo‘ladi." }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "One decision, changed", "ru": "Одно решение по-другому", "uz": "Bitta yechim boshqacha" },
+   "put": [
+    { "en": "Write down what you expect before you try it. Otherwise you will believe afterwards that you knew it.", "ru": "Запишите, чего ждёте, до того как попробуете. Иначе потом покажется, что вы так и знали.", "uz": "Sinashdan oldin nima kutayotganingizni yozing. Bo‘lmasa keyin buni oldindan bilgandek tuyuladi." },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "What I change", "ru": "Что меняю", "uz": "Nimani o‘zgartiraman" },
+       { "en": "What I expect", "ru": "Чего жду", "uz": "Nimani kutaman" },
+       { "en": "What happened", "ru": "Что вышло", "uz": "Nima bo‘ldi" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Something of my own", "ru": "Что-то своё", "uz": "O‘zimniki" },
+   "put": [
+    { "en": "Another subject, the same length. Which three decisions do I take with me from the model?", "ru": "Другая тема, тот же объём. Какие три решения я беру с собой из образца?", "uz": "Boshqa mavzu, o‘sha hajm. Namunadan qaysi uchta yechimni o‘zim bilan olaman?" },
+    { "todo": { "en": "Three decisions from the model", "ru": "Три решения из образца", "uz": "Namunadan uchta yechim" } },
+    { "todo": { "en": "One that is only mine", "ru": "Одно только моё", "uz": "Bittasi faqat meniki" } },
+    { "todo": { "en": "Where it came from, said openly if I show it", "ru": "Если показываю другим, честно сказать, откуда это", "uz": "Boshqalarga ko‘rsatsam, qayerdan olganimni ochiq aytish" } },
+    { "tool": "explain" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You copy the surface, the flourishes and the manner. Ask in every place what it is for. If you can’t say, leave it out of your own work.",
+  "ru": "Вы перенимаете внешнее: завитки и манеру. В каждом месте спрашивайте, зачем это. Если ответа нет, в свою работу не берите.",
+  "uz": "Tashqi ko‘rinishini, bezak va uslubini ko‘chirasiz. Har bir joyda bu nima uchun kerakligini so‘rang. Javob topilmasa, o‘z ishingizga olmang."
+ },
+ "signs": {
+  "en": "You open another work by the same person and can guess the next decision. In your own work you have a reason for every place.",
+  "ru": "Вы открываете другую работу того же автора и угадываете следующее решение. А в своей можете объяснить каждое место.",
+  "uz": "O‘sha muallifning boshqa ishini ochib, keyingi yechimini oldindan topasiz. O‘z ishingizda esa har bir joyning sababi bor."
+ },
+ "next": ["watch-yourself", "examples-to-rule", "build-one-thing"]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "twenty-questions",
+ "group": "understand",
+ "minutes": 25,
+ "length": { "en": "about two weeks", "ru": "около двух недель", "uz": "taxminan ikki hafta" },
+ "name": { "en": "Twenty questions of your own", "ru": "Двадцать своих вопросов", "uz": "O‘zingizning yigirma savolingiz" },
+ "what": {
+  "en": "You write twenty questions before you read, choose the best and read only to answer them. At the end you ask again and compare.",
+  "ru": "До чтения вы пишете двадцать вопросов, выбираете лучшие и читаете только ради ответов. В конце спрашиваете заново и сравниваете.",
+  "uz": "O‘qishdan oldin yigirmata savol yozasiz, eng yaxshilarini tanlab, faqat javob uchun o‘qiysiz. Oxirida yana savol berib, solishtirasiz."
+ },
+ "when": {
+  "en": "You read page after page and nothing in you wants to know.",
+  "ru": "Вы читаете страницу за страницей, а узнать ничего не хочется.",
+  "uz": "Sahifa ketidan sahifa o‘qiysiz, lekin hech narsani bilgingiz kelmaydi."
+ },
+ "for": [
+  { "en": "Astronomy", "ru": "Астрономия", "uz": "Astronomiya" },
+  { "en": "Tax rules", "ru": "Налоги", "uz": "Soliqlar" },
+  { "en": "Ancient Rome", "ru": "Древний Рим", "uz": "Qadimgi Rim" },
+  { "en": "A new job", "ru": "Новая работа", "uz": "Yangi ish" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Twenty, before reading", "ru": "Двадцать, пока не читали", "uz": "O‘qishdan oldin yigirmata" },
+   "do": {
+    "en": "Write until you have twenty and answer none of them. The first ones come by themselves and are the ones everybody has. When you think you have run out, your own begin.",
+    "ru": "Пишите, пока не наберётся двадцать, и ни на один не отвечайте. Первые приходят сами, они есть у всех. Ваши собственные начинаются там, где кажется, что вопросов больше нет.",
+    "uz": "Yigirmata bo‘lguncha yozing va birortasiga ham javob bermang. Dastlabkilari o‘zi keladi, ular hammada bor. Savollar tugadi deb o‘ylaganingizda, o‘zingizniki boshlanadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Write questions for ten minutes, good or bad", "ru": "Десять минут писать вопросы, любые", "uz": "O‘n daqiqa savol yozish, qanday bo‘lsa ham" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Sort them by kind", "ru": "Разобрать по видам", "uz": "Turlarga ajratish" },
+   "do": {
+    "en": "Some ask what, some how, some why, some what if, some how anybody knows. The kind you have fewest of is your blind side. Write two more of that kind.",
+    "ru": "Одни спрашивают «что», другие «как», «почему», «что если» или «откуда это известно». Каких меньше всего, там вы и не привыкли смотреть. Допишите ещё два таких.",
+    "uz": "Ba’zilari “nima”, ba’zilari “qanday”, “nega”, “agar-chi” yoki “bu qayerdan ma’lum” deb so‘raydi. Qaysi turi eng kam bo‘lsa, siz o‘sha tomonga qaramas ekansiz. O‘sha turdan yana ikkita yozing."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Sort the list and fill the thin place", "ru": "Разобрать список и дополнить слабое место", "uz": "Ro‘yxatni saralab, kam joyini to‘ldirish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Read for five of them", "ru": "Читать ради пяти", "uz": "Beshtasi uchun o‘qish" },
+   "do": {
+    "en": "Choose five and read only where an answer may be. Guess first, because a guess makes you notice when the text says something else.",
+    "ru": "Выберите пять и читайте только там, где может быть ответ. Сначала предположите: с догадкой в голове вы заметите, если в тексте сказано другое.",
+    "uz": "Beshtasini tanlang va faqat javob bo‘lishi mumkin joyni o‘qing. Avval taxmin qiling: shunda matnda boshqacha aytilgan bo‘lsa, darrov sezasiz."
+   },
+   "until": { "by": "ideas", "n": 5 },
+   "day": [
+    { "do": { "en": "Take one question and find its answer", "ru": "Взять один вопрос и найти ответ", "uz": "Bitta savolni olib, javobini topish" }, "to": "page" },
+    { "do": { "en": "Answer earlier questions from memory", "ru": "Ответить на прежние вопросы по памяти", "uz": "Oldingi savollarga yoddan javob berish" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Ask again", "ru": "Спросить заново", "uz": "Qaytadan so‘rash" },
+   "do": {
+    "en": "Write ten new questions without looking at the old list, then lay the two side by side. What you can ask now shows what you have understood, more honestly than what you can repeat.",
+    "ru": "Напишите десять новых вопросов, не глядя в старый список, и положите оба рядом. По тому, о чём вы теперь можете спросить, видно, что вы поняли. По пересказу это видно хуже.",
+    "uz": "Eski ro‘yxatga qaramay o‘nta yangi savol yozing, keyin ikkalasini yonma-yon qo‘ying. Endi nimani so‘ray olishingiz nimani tushunganingizni ko‘rsatadi. Yoddan aytib berish buni unchalik ko‘rsatmaydi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Write new questions, then compare", "ru": "Написать новые вопросы и сравнить", "uz": "Yangi savollar yozib, solishtirish" }, "to": "page" },
+    { "do": { "en": "Explain the answer you like best", "ru": "Объяснить ответ, который понравился больше всех", "uz": "Eng yoqqan javobni tushuntirib berish" }, "to": "explain" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "One to ten", "ru": "С первого по десятый", "uz": "Birinchidan o‘ninchigacha" },
+   "put": [
+    { "en": "What would a child ask? What would somebody ask who needs it tomorrow morning?", "ru": "Что спросил бы ребёнок? А тот, кому это понадобится завтра утром?", "uz": "Bola nimani so‘rardi? Bu ertaga ertalab kerak bo‘ladigan odam-chi?" },
+    { "todo": { "en": "Ten questions, no answers yet", "ru": "Десять вопросов, пока без ответов", "uz": "O‘nta savol, hozircha javobsiz" } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "Eleven to twenty", "ru": "С одиннадцатого по двадцатый", "uz": "O‘n birinchidan yigirmanchigacha" },
+   "put": [
+    { "en": "What would somebody ask who doesn’t believe a word of it? Who gains from it, and who pays? What am I a little ashamed not to know?", "ru": "Что спросит тот, кто не верит ни единому слову? Кому это выгодно и кто за это платит? Чего мне немного стыдно не знать?", "uz": "Bir so‘ziga ham ishonmaydigan odam nimani so‘rardi? Bu kimga foyda, kim zarar ko‘radi? Nimani bilmasligimdan biroz uyalaman?" },
+    { "todo": { "en": "Ten more, the last three slowly", "ru": "Ещё десять, последние три не торопясь", "uz": "Yana o‘nta, oxirgi uchtasini shoshilmay" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Five kinds of question", "ru": "Пять видов вопросов", "uz": "Savolning besh turi" },
+   "put": [
+    { "tool": "table", "data": { "head": [ { "en": "Kind", "ru": "Вид", "uz": "Turi" }, { "en": "Mine", "ru": "Мои", "uz": "Meniki" }, { "en": "Two more", "ru": "Ещё два", "uz": "Yana ikkita" } ], "rows": [ [ { "en": "What is it?", "ru": "Что это?", "uz": "Bu nima?" }, "", "" ], [ { "en": "How does it work?", "ru": "Как это устроено?", "uz": "Bu qanday ishlaydi?" }, "", "" ], [ { "en": "Why is it so?", "ru": "Почему это так?", "uz": "Nega shunday?" }, "", "" ], [ { "en": "What if it were different?", "ru": "Что, если бы было иначе?", "uz": "Boshqacha bo‘lganida-chi?" }, "", "" ], [ { "en": "How does anybody know?", "ru": "Откуда это известно?", "uz": "Bu qayerdan ma’lum?" }, "", "" ] ] } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The five I choose", "ru": "Пять, которые я выбираю", "uz": "Men tanlagan beshtasi" },
+   "put": [
+    { "en": "Which answers would change what I think or do? Leave out the ones I could look up in a minute.", "ru": "Какие ответы изменят то, что я думаю или делаю? Уберите те, что можно найти за минуту.", "uz": "Qaysi javoblar fikrimni yoki ishimni o‘zgartiradi? Bir daqiqada topsa bo‘ladiganlarini qoldirmang." },
+    { "tool": "order", "data": { "title": { "en": "The one I want most comes first", "ru": "Самый интересный для меня первым", "uz": "Eng bilgim kelgani birinchi" }, "items": ["", "", "", "", ""] } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Guess, then read", "ru": "Сначала догадка, потом чтение", "uz": "Avval taxmin, keyin o‘qish" },
+   "put": [
+    { "tool": "table", "data": { "head": [ { "en": "Question", "ru": "Вопрос", "uz": "Savol" }, { "en": "My guess", "ru": "Моя догадка", "uz": "Taxminim" }, { "en": "What I found, and where", "ru": "Что нашлось и где", "uz": "Nimani topdim va qayerdan" }, { "en": "What I want to know now", "ru": "Что хочу узнать теперь", "uz": "Endi nimani bilgim keldi" } ], "rows": [ ["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""] ] } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The one that stays open", "ru": "Вопрос, который остаётся открытым", "uz": "Ochiq qolgan savol" },
+   "put": [
+    { "en": "Which question would not be answered? Did I look in the wrong place, is it two questions in one, or does nobody know?", "ru": "Какой вопрос остался без ответа? Искать надо было в другом месте, это два вопроса в одном или этого не знает никто?", "uz": "Qaysi savolga javob topilmadi? Noto‘g‘ri joydan qidirdimmi, bu bittada ikki savolmi yoki buni hech kim bilmaydimi?" },
+    { "todo": { "en": "Put it to somebody who may know", "ru": "Задать его тому, кто может знать", "uz": "Uni bilishi mumkin bo‘lgan odamga berish" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Ten new ones", "ru": "Десять новых", "uz": "O‘nta yangisi" },
+   "put": [
+    { "en": "The old list stays closed. What do I want to know now?", "ru": "Старый список закрыт. Что я хочу узнать теперь?", "uz": "Eski ro‘yxat yopiq tursin. Endi nimani bilgim kelyapti?" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The two lists together", "ru": "Два списка рядом", "uz": "Ikki ro‘yxat yonma-yon" },
+   "put": [
+    { "en": "Which old question would I not ask today, because it took something false for granted?", "ru": "Какой старый вопрос сегодня уже нет смысла задавать, потому что он исходил из неверного?", "uz": "Qaysi eski savolni bugun bermagan bo‘lardim, chunki u noto‘g‘ri narsaga asoslangan edi?" },
+    { "en": "Which new one could I not have thought of at the beginning? What did I have to learn for it?", "ru": "Какой новый вопрос в самом начале не пришёл бы мне в голову? Что для него нужно было узнать?", "uz": "Qaysi yangi savol boshida xayolimga ham kelmagan bo‘lardi? Buning uchun nimani bilishim kerak bo‘ldi?" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You stop at nine because the rest sound silly. Write the silly ones down. Often a silly question is one that everybody has politely stepped over.",
+  "ru": "Вы останавливаетесь на девятом, потому что дальше вопросы кажутся глупыми. Запишите и глупые. Часто это те, которые все из вежливости обошли.",
+  "uz": "Qolganlari ahmoqona tuyulib, to‘qqizinchisida to‘xtaysiz. Ularni ham yozing. Ko‘pincha bular hamma odob saqlab, so‘ramay o‘tib ketgan savollar bo‘ladi."
+ },
+ "signs": {
+  "en": "While reading you stop at a sentence, because it answers something you had asked or because you doubt it.",
+  "ru": "Читая, вы останавливаетесь на фразе, потому что она отвечает на ваш вопрос или вызывает сомнение.",
+  "uz": "O‘qiyotib bir gapda to‘xtaysiz, chunki u savolingizga javob beradi yoki sizda shubha uyg‘otadi."
+ },
+ "next": ["own-question", "hard-text"]
+}

@@ -3,7 +3,7 @@
 // Run: node apps/noeos/test/db.test.mjs
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { noeos, plans, db, ann, ben, cy, dee, eve, home, FUNCTIONS, PRIVATE, as, rpc, refused, space, save, book, weight, plus, later } from './db.mjs';
+import { noeos, plans, subscription, db, ann, ben, cy, dee, eve, home, FUNCTIONS, PRIVATE, as, rpc, refused, space, save, book, weight, plus, later } from './db.mjs';
 import { checkoutUrl, EACH, LIMITS, NOEOS_PLANS, NOEOS_PRODUCTS } from '../src/plans.ts';
 const FREE = LIMITS.free, PLUS = LIMITS.plus, NOEOS_PRODUCT_ID = NOEOS_PRODUCTS.plus;
 
@@ -12,11 +12,11 @@ const check = async (name, run) => { await later(); await run(); passed += 1; co
 
 
 try {
-  await check('both migrations run, and a second run changes nothing', async () => {
-    for (const sql of [noeos, plans]) await db.exec(sql);
+  await check('the migrations run, and a second run changes nothing', async () => {
+    for (const sql of [noeos, plans, subscription]) await db.exec(sql);
     await db.query('update public.plans set amount = 40000 where id = $1', [NOEOS_PLANS[0].id]);
     await db.exec('update public.noeos_settings set room_bytes = 200000000');
-    for (const sql of [noeos, plans]) await db.exec(sql);
+    for (const sql of [noeos, plans, subscription]) await db.exec(sql);
     assert.equal((await db.query('select amount from public.plans where id = $1', [NOEOS_PLANS[0].id])).rows[0].amount, 40000, 'a price edited later stays');
     assert.equal(Number((await db.query('select room_bytes from public.noeos_settings')).rows[0].room_bytes), 200000000);
     await db.query('update public.plans set amount = $2 where id = $1', [NOEOS_PLANS[0].id, NOEOS_PLANS[0].amount]);
@@ -38,13 +38,15 @@ try {
     assert.deepEqual([url.origin + url.pathname, url.searchParams.get('returnTo'), url.searchParams.get('product')], ['https://schood.online/checkout', 'https://noeos.schood.online/desk?a=1', 'noeos']);
   });
 
-  await check('a new person is free, with nothing used', async () => {
+  await check('without a plan nothing new is taken in', async () => {
+    assert.deepEqual(await save(ann, 'algebra1', 0, space('Algebra')), { ok: false, reason: 'limit', limit: 0, used: 0 });
     assert.deepEqual(await rpc(ann, 'noeos_me'), { plan: 'free', guest: false, circle: null, until: null, ended: null, spaces: 0, bytes: 0, shares: 0, limits: { ...FREE, ...EACH } });
     assert.deepEqual(await rpc(ann, 'noeos_list'), []);
     assert.deepEqual(await rpc(ann, 'noeos_get', { p_ids: ['nothing1'] }), []);
   });
 
   await check('a space is saved, changed and read back', async () => {
+    for (const who of [ann, ben]) await plus(who, '30 days');
     const first = await save(ann, 'algebra1', 0, space('Algebra'));
     assert.deepEqual([first.ok, first.rev], [true, 1]);
     const second = await save(ann, 'algebra1', 1, space('Algebra', { ideas: [{ id: 'i1', name: 'Roots' }] }));
@@ -98,34 +100,31 @@ try {
     assert.equal((await rpc(ann, 'noeos_me')).bytes, bytes);
   });
 
-  await check('the free plan holds 3 spaces and 20 MB, and still saves what is there', async () => {
+  await check('books take room up to what the plan holds, and give it back', async () => {
     assert.equal((await save(ann, 'chemist1', 0, space('Chemistry'))).ok, true);
-    assert.deepEqual(await save(ann, 'drawing1', 0, space('Drawing')), { ok: false, reason: 'limit', limit: 3, used: 3 });
-    assert.equal((await save(ann, 'chemist1', 1, space('Chemistry again'))).rev, 2);
-    const chunk = 'x'.repeat(EACH.source - 100);
-    assert.equal((await book(ann, 'book0011', 'algebra1', chunk)).ok, true);
-    assert.equal((await book(ann, 'book0012', 'algebra1', chunk)).ok, true);
-    assert.deepEqual(await book(ann, 'book0013', 'algebra1', chunk), { ok: false, reason: 'limit', limit: FREE.bytes, used: 2 * weight('book0011', chunk) + weight('book0001', 'Йўқ') });
-    assert.deepEqual(await rpc(ann, 'noeos_drop_source', { p_id: 'book0012' }), { ok: true });
-    assert.equal((await rpc(ann, 'noeos_drop_source', { p_id: 'book0012' })).reason, 'none');
+    const chunk = 'x'.repeat(EACH.source - 100), one = weight('book0011', chunk), most = Math.floor((PLUS.bytes - weight('book0001', 'Йўқ')) / one);
+    await db.exec('update public.noeos_settings set room_bytes = 900000000');
+    for (let i = 0; i < most; i++) assert.equal((await book(ann, `book${1001 + i}`, 'algebra1', chunk)).ok, true);
+    assert.deepEqual(await book(ann, 'book0013', 'algebra1', chunk), { ok: false, reason: 'limit', limit: PLUS.bytes, used: most * one + weight('book0001', 'Йўқ') });
+    assert.deepEqual(await rpc(ann, 'noeos_drop_source', { p_id: 'book1001' }), { ok: true });
+    assert.equal((await rpc(ann, 'noeos_drop_source', { p_id: 'book1001' })).reason, 'none');
     assert.equal((await book(ann, 'book0013', 'algebra1', chunk)).ok, true, 'a removed book gives its room back');
   });
 
-  await check('Plus opens more room, and when it ends everything stays', async () => {
+  await check('when a plan ends everything stays: read, saved and removed, and nothing added', async () => {
     await plus(ann, '20 days');
     const me = await rpc(ann, 'noeos_me');
     assert.deepEqual([me.plan, me.limits.spaces, me.limits.bytes, me.ended], ['plus', null, PLUS.bytes, null]);
     assert.ok(Date.parse(me.until) > Date.now());
     for (const id of ['drawing1', 'english1']) assert.equal((await save(ann, id, 0, space(id))).ok, true);
-    assert.equal((await book(ann, 'book0014', 'algebra1', 'x'.repeat(EACH.source - 100))).ok, true);
 
     await plus(ann, '-1 day');
     const after = await rpc(ann, 'noeos_me');
-    assert.deepEqual([after.plan, after.until, after.limits.spaces, after.spaces], ['free', null, 3, 5]);
+    assert.deepEqual([after.plan, after.until, after.limits.spaces, after.spaces], ['free', null, 0, 5]);
     assert.ok(Date.parse(after.ended) < Date.now());
     assert.equal((await save(ann, 'english1', 1, space('Still mine to change'))).rev, 2);
     assert.equal((await rpc(ann, 'noeos_get', { p_ids: ['english1'] }))[0].body.title, 'Still mine to change');
-    assert.deepEqual(await save(ann, 'french01', 0, space('French')), { ok: false, reason: 'limit', limit: 3, used: 5 });
+    assert.deepEqual(await save(ann, 'french01', 0, space('French')), { ok: false, reason: 'limit', limit: 0, used: 5 });
     assert.equal((await book(ann, 'book0015', 'algebra1', 'more')).reason, 'limit');
   });
 
@@ -157,7 +156,7 @@ try {
     await plus(cy, '-1 day', { tier: 'pro' });
     assert.equal((await rpc(cy, 'noeos_me')).plan, 'plus', 'the smaller one goes on');
     await db.query('update public.entitlements set is_active = false where user_id = $1', [cy]);
-    assert.deepEqual(await day(cy), { tier: 'free', day: 15 });
+    assert.deepEqual(await day(cy), { tier: 'free', day: 0 });
   });
 
   await check('Together gives Plus to four others, by a link, for as long as it runs', async () => {
@@ -206,6 +205,7 @@ try {
   });
 
   await check('a deleted space frees its place, takes its books and links along, and other devices hear of it', async () => {
+    await plus(ann, '30 days');
     const before = await rpc(ann, 'noeos_list'), rev = before.find((s) => s.id === 'algebra1').rev;
     const { slug } = await rpc(ann, 'noeos_share', { p_space: 'algebra1', p_body: space('Algebra') });
     assert.deepEqual(await rpc(ann, 'noeos_drop_space', { p_id: 'algebra1' }), { ok: true, rev: rev + 1 });
@@ -220,7 +220,9 @@ try {
     // A device that was away and still has it is told, and may bring it back while there is a place.
     const late = await save(ann, 'algebra1', rev, space('From a phone in a drawer'));
     assert.deepEqual(late, { ok: false, reason: 'conflict', rev: rev + 1, body: null, deleted: true });
+    await plus(ann, '-1 day');
     assert.equal((await save(ann, 'algebra1', late.rev, space('Back'))).reason, 'limit');
+    await plus(ann, '30 days');
     for (const id of ['drawing1', 'english1']) await rpc(ann, 'noeos_drop_space', { p_id: id });
     assert.equal((await save(ann, 'algebra1', late.rev, space('Back'))).rev, rev + 2);
   });
@@ -298,6 +300,7 @@ try {
   });
 
   await check('too much at once is slowed down', async () => {
+    for (const who of [dee, eve, cy]) await plus(who, '30 days');
     await save(dee, 'space001', 0, space('0'));
     let last;
     for (let i = 1; i <= 120; i++) last = await save(dee, 'space001', i, space(String(i)));

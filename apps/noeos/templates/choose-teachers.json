@@ -1,0 +1,446 @@
+{
+ "id": "choose-teachers",
+ "group": "start",
+ "minutes": 30,
+ "length": {
+  "en": "three evenings, then ten days",
+  "ru": "три вечера, потом десять дней",
+  "uz": "uch oqshom, keyin o‘n kun"
+ },
+ "name": {
+  "en": "One teacher out of many",
+  "ru": "Один учитель из многих",
+  "uz": "Ko‘p ustozlar ichidan bittasi"
+ },
+ "what": {
+  "en": "Three books, courses or channels get the same test: one hard point. You keep the one that left the most in you, and close the other tabs.",
+  "ru": "Три книги, курса или канала проходят одно испытание: одно трудное место. Вы оставляете то, после чего в голове осталось больше всего, и закрываете остальные вкладки.",
+  "uz": "Uchta kitob, kurs yoki kanal bir xil sinovdan o‘tadi: bitta qiyin joy. Sizda eng ko‘p iz qoldirganini olasiz, qolgan oynalarni yopasiz."
+ },
+ "when": {
+  "en": "You have saved forty lessons and haven’t started a single one.",
+  "ru": "У вас сохранено сорок уроков, и ни один не начат.",
+  "uz": "Qirqta darsni saqlab qo‘ygansiz, lekin birortasini ham boshlamagansiz."
+ },
+ "for": [
+  {
+   "en": "Web design",
+   "ru": "Веб-дизайн",
+   "uz": "Veb-dizayn"
+  },
+  {
+   "en": "The guitar",
+   "ru": "Гитара",
+   "uz": "Gitara"
+  },
+  {
+   "en": "Probability",
+   "ru": "Теория вероятностей",
+   "uz": "Ehtimollar nazariyasi"
+  },
+  {
+   "en": "The grammar of a language",
+   "ru": "Грамматика языка",
+   "uz": "Til grammatikasi"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Find the hard point",
+    "ru": "Найти трудное место",
+    "uz": "Qiyin joyni topish"
+   },
+   "do": {
+    "en": "The first lessons are pleasant everywhere. Teachers differ where it gets hard. So find the place where most beginners get stuck, and don’t look at the introductions at all.",
+    "ru": "Первые уроки приятны у всех. Учителя различаются там, где становится трудно. Поэтому найдите место, где застревает большинство новичков, а вступления не смотрите вовсе.",
+    "uz": "Birinchi darslar hammada yoqimli. Ustozlar qiyin joyda farq qiladi. Shuning uchun ko‘pchilik yangi boshlovchi qoqiladigan joyni toping, kirish qismlariga esa umuman qaramang."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Write the hard point as one question",
+      "ru": "Записать трудное место одним вопросом",
+      "uz": "Qiyin joyni bitta savol qilib yozish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The same point, three times",
+    "ru": "Одно и то же место, три раза",
+    "uz": "O‘sha bitta joy, uch marta"
+   },
+   "do": {
+    "en": "Give each of them the same time on this one point. Then close it and write what you can explain or do now. You are not marking the teacher, you are looking at what is left in you.",
+    "ru": "Дайте каждому одинаковое время на это место. Потом закройте и запишите, что теперь можете объяснить или сделать. Вы не ставите учителю оценку, вы смотрите, что осталось у вас.",
+    "uz": "Har biriga shu joy uchun bir xil vaqt bering. Keyin yoping va endi nimani tushuntira yoki qila olishingizni yozing. Siz ustozga baho qo‘ymayapsiz, o‘zingizda nima qolganiga qarayapsiz."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Try one of the three on the hard point",
+      "ru": "Проверить одного из трёх на трудном месте",
+      "uz": "Uchtadan bittasini qiyin joyda sinash"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Choose, and let the others go",
+    "ru": "Выбрать и отпустить остальных",
+    "uz": "Tanlash va qolganini qo‘yib yuborish"
+   },
+   "do": {
+    "en": "One is your main teacher. A second may stay on the shelf for the moments when you are stuck. Close the rest, because every open tab goes on asking whether you chose right.",
+    "ru": "Один будет главным. Второй может стоять на полке для случаев, когда вы застряли. Остальное закройте: каждая открытая вкладка снова спрашивает, верно ли вы выбрали.",
+    "uz": "Bittasi asosiy ustozingiz bo‘ladi, ikkinchisi tiqilib qolgan paytlar uchun tokchada tursin. Qolganini yoping, chunki har bir ochiq oyna “to‘g‘ri tanladingmi?” deb so‘rayveradi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Choose, and close the rest",
+      "ru": "Выбрать и закрыть остальное",
+      "uz": "Tanlash va qolganini yopish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ten days without comparing",
+    "ru": "Десять дней без сравнений",
+    "uz": "Solishtirmasdan o‘n kun"
+   },
+   "do": {
+    "en": "For ten days you don’t look for anything better. Every teacher has a dull lesson, and only somebody who has worked with them for a while can tell a dull lesson from a bad teacher.",
+    "ru": "Десять дней не ищите ничего лучше. Скучный урок бывает у каждого, и отличить скучный урок от плохого учителя можно, только позанимавшись.",
+    "uz": "O‘n kun davomida yaxshirog‘ini qidirmang. Zerikarli dars har kimda bo‘ladi. Zerikarli darsni yomon ustozdan ajratish uchun u bilan biroz ishlash kerak."
+   },
+   "until": {
+    "by": "days",
+    "n": 10
+   },
+   "day": [
+    {
+     "do": {
+      "en": "One lesson, and do something with it yourself",
+      "ru": "Один урок и что-то своё по нему",
+      "uz": "Bitta dars va undan keyin o‘zingiz biror narsa qilish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "Write the last lesson with everything closed",
+      "ru": "Записать прошлый урок, всё закрыв",
+      "uz": "Oldingi darsni hammasini yopib yozish"
+     },
+     "to": "close"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "What I need a teacher for",
+    "ru": "Для чего мне учитель",
+    "uz": "Menga ustoz nima uchun kerak"
+   },
+   "put": [
+    {
+     "en": "What can I do already, and what do I want to be able to do with their help?",
+     "ru": "Что я уже умею и что хочу уметь с его помощью?",
+     "uz": "Hozir nimani qila olaman va uning yordamida nimani o‘rganmoqchiman?"
+    },
+    {
+     "en": "When did I last learn something well? Was I shown it, told the reason, or made to try?",
+     "ru": "Когда мне в последний раз удалось чему-то хорошо научиться? Мне показали, объяснили причину или заставили попробовать?",
+     "uz": "Oxirgi marta nimani yaxshi o‘rganganman? Menga ko‘rsatishganmi, sababini aytishganmi yoki o‘zimga qildirishganmi?"
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "The hard point",
+    "ru": "Трудное место",
+    "uz": "Qiyin joy"
+   },
+   "put": [
+    {
+     "en": "Reviews and questions from beginners show it: “I understood everything until …”",
+     "ru": "Его видно по отзывам и вопросам новичков: «Всё было понятно, пока не …»",
+     "uz": "Buni yangi boshlovchilarning izoh va savollaridan bilsa bo‘ladi: “… gacha hammasi tushunarli edi”"
+    },
+    {
+     "en": "The question I can’t answer today and want to answer after the test:",
+     "ru": "Вопрос, на который сегодня я не отвечу, а после испытания хочу ответить:",
+     "uz": "Bugun javob bera olmaydigan, sinovdan keyin esa javob bermoqchi bo‘lgan savolim:"
+    },
+    {
+     "en": "My three candidates, as different as possible:",
+     "ru": "Три кандидата, как можно более разные:",
+     "uz": "Uchta nomzodim, bir-biridan iloji boricha farqli:"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Half an hour with each",
+    "ru": "По полчаса с каждым",
+    "uz": "Har biri bilan yarim soat"
+   },
+   "put": [
+    {
+     "tool": "routine",
+     "data": {
+      "title": {
+       "en": "The same test for each",
+       "ru": "Одинаковое испытание для каждого",
+       "uz": "Har biriga bir xil sinov"
+      },
+      "steps": [
+       {
+        "do": {
+         "en": "Read or watch only the hard point",
+         "ru": "Прочитать или посмотреть только трудное место",
+         "uz": "Faqat qiyin joyni o‘qish yoki ko‘rish"
+        },
+        "minutes": 15
+       },
+       {
+        "do": {
+         "en": "Close it and write what is left",
+         "ru": "Закрыть и записать, что осталось",
+         "uz": "Yopib, nima qolganini yozish"
+        },
+        "minutes": 7
+       },
+       {
+        "do": {
+         "en": "Try something with it yourself",
+         "ru": "Попробовать что-то сделать без его помощи",
+         "uz": "O‘zingiz biror narsa qilib ko‘rish"
+        },
+        "minutes": 8
+       }
+      ]
+     }
+    },
+    {
+     "en": "What is left from the first? From the second? From the third?",
+     "ru": "Что осталось от первого? От второго? От третьего?",
+     "uz": "Birinchisidan nima qoldi? Ikkinchisidan-chi? Uchinchisidan-chi?"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Side by side",
+    "ru": "Рядом",
+    "uz": "Yonma-yon"
+   },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Who",
+        "ru": "Кто",
+        "uz": "Kim"
+       },
+       {
+        "en": "What I can explain now",
+        "ru": "Что я теперь могу объяснить",
+        "uz": "Endi nimani tushuntira olaman"
+       },
+       {
+        "en": "What they made me do",
+        "ru": "Что он заставил меня сделать",
+        "uz": "Menga nima qildirdi"
+       },
+       {
+        "en": "Where they lost me",
+        "ru": "Где нить потерялась",
+        "uz": "Qayerda ipni yo‘qotdim"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "en": "The third always seems clearest, because by then I have heard it twice. So I go back to the first for five minutes: is it still unclear?",
+     "ru": "Третий всегда кажется самым понятным, ведь до него всё это звучало уже дважды. Поэтому на пять минут возвращаюсь к первому: он по-прежнему неясен?",
+     "uz": "Uchinchisi doim eng tushunarli tuyuladi, chunki ungacha ikki marta eshitgan bo‘laman. Shuning uchun birinchisiga besh daqiqaga qaytaman: u hali ham tushunarsizmi?"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "My main one",
+    "ru": "Мой главный",
+    "uz": "Mening asosiy ustozim"
+   },
+   "put": [
+    {
+     "en": "I choose … because afterwards I could …",
+     "ru": "Выбираю … потому что после него я могу …",
+     "uz": "… ni tanlayman, chunki undan keyin … qila oldim."
+    },
+    {
+     "en": "Pleasant to listen to and good to learn from are two things. Which one did I choose by?",
+     "ru": "Приятно слушать и хорошо учиться не одно и то же. По чему я выбираю?",
+     "uz": "Tinglash yoqimli bo‘lishi boshqa, undan o‘rganish boshqa. Men qaysi biriga qarab tanladim?"
+    },
+    {
+     "en": "When I am stuck, and only then, I look in …",
+     "ru": "Когда застряну, и только тогда, загляну в …",
+     "uz": "Tiqilib qolsam, faqat o‘shanda … ga qarayman."
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Goodbye to the rest",
+    "ru": "Прощание с остальными",
+    "uz": "Qolganlari bilan xayrlashuv"
+   },
+   "put": [
+    {
+     "todo": {
+      "en": "The other tabs are closed and the saved lessons are out of sight",
+      "ru": "Лишние вкладки закрыты, сохранённые уроки убраны с глаз",
+      "uz": "Ortiqcha oynalar yopilgan, saqlangan darslar ko‘zdan yiroq"
+     }
+    },
+    {
+     "todo": {
+      "en": "Only one book is lying on the desk",
+      "ru": "На столе лежит только одна книга",
+      "uz": "Stolda faqat bitta kitob turibdi"
+     }
+    },
+    {
+     "en": "Until this date I am not looking for a new one:",
+     "ru": "До этого числа я не ищу нового:",
+     "uz": "Shu sanagacha yangisini qidirmayman:"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Our ten days",
+    "ru": "Наши десять дней",
+    "uz": "Bizning o‘n kunimiz"
+   },
+   "put": [
+    {
+     "en": "Every lesson ends with something I have done, not only heard.",
+     "ru": "Каждый урок кончается тем, что я что-то делаю, а не только слушаю.",
+     "uz": "Har bir dars faqat eshitganim bilan emas, biror narsa qilganim bilan tugaydi."
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "Lesson by lesson",
+       "ru": "Урок за уроком",
+       "uz": "Darsma-dars"
+      },
+      "aim": {
+       "en": "After each lesson I can do one thing more",
+       "ru": "После каждого урока я умею ещё что-то одно",
+       "uz": "Har darsdan keyin yana bitta narsani qila olaman"
+      },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "After ten days",
+    "ru": "Через десять дней",
+    "uz": "O‘n kundan keyin"
+   },
+   "put": [
+    {
+     "en": "What can I do now that I couldn’t ten days ago?",
+     "ru": "Что я теперь умею из того, что десять дней назад не получалось?",
+     "uz": "O‘n kun oldin qila olmagan nimani endi qila olaman?"
+    },
+    {
+     "en": "If I want to change: what exactly is missing here, and who of the three gave it to me in the test?",
+     "ru": "Если хочется сменить: чего именно здесь не хватает и кто из трёх дал это на испытании?",
+     "uz": "Almashtirgim kelsa: bu yerda aynan nima yetishmayapti va sinovda uchtadan qaysi biri buni bergan edi?"
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "Choosing begins to feel like studying. If you are comparing for a fourth evening, take the one that is open right now. A decent teacher you finish with gives you more than a perfect one you are still looking for.",
+  "ru": "Сам выбор начинает казаться учёбой. Если вы сравниваете уже четвёртый вечер, берите того, кто открыт сейчас. Неплохой учитель, с которым вы дойдёте до конца, даст больше, чем идеальный, которого вы всё ищете.",
+  "uz": "Tanlashning o‘zi o‘qishdek tuyula boshlaydi. To‘rtinchi oqshom ham solishtirayotgan bo‘lsangiz, hozir ochiq turganini oling. Oxirigacha boradigan durust ustoz hali ham qidirayotgan mukammalidan ko‘proq foyda beradi."
+ },
+ "signs": {
+  "en": "Somebody recommends a wonderful new course. You write its name down and go on with your own.",
+  "ru": "Кто-то советует прекрасный новый курс. Вы записываете название и продолжаете свой.",
+  "uz": "Kimdir ajoyib yangi kursni maslahat beradi. Siz nomini yozib qo‘yasiz va o‘zingiznikini davom ettirasiz."
+ },
+ "next": [
+  "video-course",
+  "big-book",
+  "thirty-days"
+ ]
+}

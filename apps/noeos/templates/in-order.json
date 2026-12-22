@@ -1,0 +1,529 @@
+{
+ "id": "in-order",
+ "group": "remember",
+ "minutes": 20,
+ "length": {
+  "en": "one to two weeks",
+  "ru": "одна-две недели",
+  "uz": "bir-ikki hafta"
+ },
+ "name": {
+  "en": "Steps in the right order",
+  "ru": "Шаги по порядку",
+  "uz": "Qadamlar o‘z tartibida"
+ },
+ "what": {
+  "en": "You learn what each step leaves ready for the next, practise starting from the middle, and then do the whole thing without the sheet.",
+  "ru": "Вы разбираетесь, что каждый шаг готовит для следующего, учитесь начинать с середины, а потом делаете всё целиком без листка.",
+  "uz": "Har bir qadam keyingisiga nimani tayyorlab berishini o‘rganasiz, o‘rtasidan boshlashni mashq qilasiz, keyin hammasini qog‘ozga qaramay bajarasiz."
+ },
+ "when": {
+  "en": "You know all the steps, but when it counts you leave one out.",
+  "ru": "Все шаги вы знаете, но в нужную минуту один пропускаете.",
+  "uz": "Hamma qadamni bilasiz, lekin kerakli paytda bittasi tushib qoladi."
+ },
+ "for": [
+  {
+   "en": "First aid",
+   "ru": "Первая помощь",
+   "uz": "Birinchi yordam"
+  },
+  {
+   "en": "A complicated recipe",
+   "ru": "Сложный рецепт",
+   "uz": "Murakkab retsept"
+  },
+  {
+   "en": "A mathematical proof",
+   "ru": "Математическое доказательство",
+   "uz": "Matematik isbot"
+  },
+  {
+   "en": "Closing the month’s accounts",
+   "ru": "Закрытие месяца в бухгалтерии",
+   "uz": "Buxgalteriyada oyni yopish"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Fewer steps, clear steps",
+    "ru": "Меньше шагов, зато ясных",
+    "uz": "Kamroq, lekin aniq qadamlar"
+   },
+   "do": {
+    "en": "Go through it once with the instructions open. Then join small steps into five or six big ones, each beginning with what you do. Twenty little steps won’t stay in the head, but six will, and the little ones hang on them.",
+    "ru": "Пройдите всё один раз с открытой инструкцией. Потом соберите мелкие шаги в пять-шесть крупных, и пусть каждый начинается с действия. Двадцать мелких в голове не удержатся, а шесть удержатся, и мелкие повиснут на них.",
+    "uz": "Ko‘rsatma ochiq holda bir marta boshidan oxirigacha o‘ting. Keyin mayda qadamlarni besh-oltita kattasiga birlashtiring, har biri nima qilishingizni aytsin. Yigirmata mayda qadam boshda turmaydi, oltitasi turadi, maydalari esa ularga ilashib keladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Write the big steps, each one an action",
+      "ru": "Записать крупные шаги, каждый как действие",
+      "uz": "Katta qadamlarni yozish, har biri bir harakat"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Why this one before that one",
+    "ru": "Почему этот раньше того",
+    "uz": "Nega bu undan oldin"
+   },
+   "do": {
+    "en": "Swap two steps in your mind and see what goes wrong. Some orders are necessary, others are only habit. When memory fails you, a necessary order can be worked out again.",
+    "ru": "Мысленно поменяйте два шага местами и посмотрите, что сломается. Иногда порядок необходим, иногда это просто привычка. Когда память подведёт, необходимый порядок можно вывести заново.",
+    "uz": "Ikki qadamning o‘rnini xayolan almashtiring va nima buzilishiga qarang. Ba’zi tartiblar zarur, ba’zilari shunchaki odat. Xotira pand bersa, zarur tartibni o‘ylab qaytadan topsa bo‘ladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Swap two steps, and say what would happen",
+      "ru": "Поменять два шага и сказать, что случится",
+      "uz": "Ikki qadamni almashtirib, nima bo‘lishini aytish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Begin in the middle",
+    "ru": "Начинать с середины",
+    "uz": "O‘rtasidan boshlash"
+   },
+   "do": {
+    "en": "If you have only ever begun at step one, a single interruption throws you out. So start at any step: what must be done already, and what comes now?",
+    "ru": "Если вы всегда начинали с первого шага, одна помеха собьёт вас совсем. Поэтому начинайте с любого: что к этому времени уже сделано и что теперь?",
+    "uz": "Doim birinchi qadamdan boshlagan bo‘lsangiz, bitta xalaqit sizni butunlay adashtiradi. Shuning uchun istalgan qadamdan boshlang: shu paytgacha nima qilingan bo‘lishi kerak va endi nima?"
+   },
+   "until": {
+    "by": "tries",
+    "kind": "use",
+    "n": 12
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Hide one more step and go through it",
+      "ru": "Скрыть ещё один шаг и пройти всё",
+      "uz": "Yana bir qadamni yashirib, hammasidan o‘tish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "For real, then with a clock",
+    "ru": "По-настоящему, потом на время",
+    "uz": "Avval chinakamiga, keyin vaqtga qarab"
+   },
+   "do": {
+    "en": "Do it, and say each step aloud as you do it. First without a mistake, and only then faster. If you hurry a shaky step, you practise the mistake.",
+    "ru": "Делайте и вслух называйте каждый шаг. Сначала без ошибок и только потом быстрее. Торопя нетвёрдый шаг, вы заучиваете ошибку.",
+    "uz": "Bajaring va har bir qadamni ovoz chiqarib ayting. Avval xatosiz, shundan keyingina tezroq. Bo‘sh qadamni shoshirsangiz, xatoni mashq qilgan bo‘lasiz."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "The whole thing once, saying each step",
+      "ru": "Всё целиком один раз, называя каждый шаг",
+      "uz": "Hammasi bir marta, har qadamni aytib"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Close the instructions and write the steps",
+      "ru": "Закрыть инструкцию и написать шаги",
+      "uz": "Ko‘rsatmani yopib, qadamlarni yozish"
+     },
+     "to": "close"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "The big steps",
+    "ru": "Крупные шаги",
+    "uz": "Katta qadamlar"
+   },
+   "put": [
+    {
+     "en": "Before I look anything up: what comes first, what comes last, and what is somewhere in between?",
+     "ru": "Пока ничего не открыто: что идёт первым, что последним, а что где-то между ними?",
+     "uz": "Hali hech narsaga qaramasdan: avval nima, oxirida nima, orada nimalar bor?"
+    },
+    {
+     "tool": "order",
+     "data": {
+      "title": {
+       "en": "Five or six steps, each one an action",
+       "ru": "Пять-шесть шагов, каждый как действие",
+       "uz": "Besh-olti qadam, har biri bir harakat"
+      },
+      "items": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "todo": {
+      "en": "The order comes from a source I trust. If somebody could be hurt, I also learn it with a trainer.",
+      "ru": "Порядок взят из надёжного источника. Если кто-то может пострадать, учусь ещё и с инструктором.",
+      "uz": "Tartib ishonchli manbadan olingan. Kimgadir zarar yetishi mumkin bo‘lsa, buni murabbiy bilan ham o‘rganaman."
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "How I know a step is done",
+    "ru": "Как понять, что шаг закончен",
+    "uz": "Qadam tugaganini qanday bilaman"
+   },
+   "put": [
+    {
+     "en": "“When it is ready” is not a sign. What do I see, hear, feel or hold in my hand?",
+     "ru": "«Когда готово» не признак. Что я вижу, слышу, чувствую или держу в руках?",
+     "uz": "“Tayyor bo‘lganda” degani belgi emas. Nimani ko‘raman, eshitaman, sezaman yoki qo‘limda ushlab turaman?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Step",
+        "ru": "Шаг",
+        "uz": "Qadam"
+       },
+       {
+        "en": "The sign that it is done",
+        "ru": "Признак, что он закончен",
+        "uz": "Tugaganining belgisi"
+       },
+       {
+        "en": "What it leaves for the next",
+        "ru": "Что он готовит для следующего",
+        "uz": "Keyingisiga nima qoldiradi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "What if I swapped them",
+    "ru": "А если поменять местами",
+    "uz": "O‘rnini almashtirsam-chi"
+   },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "This before that",
+        "ru": "Это раньше того",
+        "uz": "Bu undan oldin"
+       },
+       {
+        "en": "What goes wrong otherwise",
+        "ru": "Что иначе пойдёт не так",
+        "uz": "Aks holda nima buziladi"
+       },
+       {
+        "en": "Necessary or habit",
+        "ru": "Необходимо или привычка",
+        "uz": "Zarurmi yoki odatmi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "The step people leave out",
+    "ru": "Шаг, который пропускают",
+    "uz": "Tushib qoladigan qadam"
+   },
+   "put": [
+    {
+     "en": "Which step seems unnecessary, because nothing visible happens in it? That is the one that gets forgotten.",
+     "ru": "Какой шаг кажется лишним, потому что в нём ничего не видно? Его и забывают.",
+     "uz": "Qaysi qadam ortiqchadek tuyuladi, chunki unda ko‘zga ko‘rinadigan narsa bo‘lmaydi? Aynan o‘shanisi unutiladi."
+    },
+    {
+     "en": "What can I tie it to, so that I can’t get past it? I don’t … until I have …",
+     "ru": "К чему его привязать, чтобы мимо было не пройти? Я не начинаю … пока не …",
+     "uz": "Uni nimaga bog‘lasam, yonidan o‘tib ketolmayman? … qilmaguncha, … ni boshlamayman."
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Steps that disappear",
+    "ru": "Исчезающие шаги",
+    "uz": "Yo‘qolib boradigan qadamlar"
+   },
+   "put": [
+    {
+     "tool": "steps",
+     "data": {
+      "title": {
+       "en": "The whole thing, step by step",
+       "ru": "Всё целиком, шаг за шагом",
+       "uz": "Hammasi, qadam-baqadam"
+      },
+      "steps": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "hide": 0
+     }
+    },
+    {
+     "en": "Which step was the last one I still had to look at?",
+     "ru": "На какой шаг дольше всего приходилось подсматривать?",
+     "uz": "Qaysi qadamga eng oxirigacha qarab olishga to‘g‘ri keldi?"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "From any place",
+    "ru": "С любого места",
+    "uz": "Istalgan joydan"
+   },
+   "put": [
+    {
+     "en": "Somebody names a step, or I put my finger on one with my eyes shut.",
+     "ru": "Кто-то называет шаг, или я показываю пальцем наугад, закрыв глаза.",
+     "uz": "Kimdir bir qadamni aytadi yoki ko‘zimni yumib, barmog‘im bilan ko‘rsataman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "I am at",
+        "ru": "Я на шаге",
+        "uz": "Men shu qadamdaman"
+       },
+       {
+        "en": "Already done",
+        "ru": "Уже сделано",
+        "uz": "Qilib bo‘lingan"
+       },
+       {
+        "en": "Now comes",
+        "ru": "Теперь идёт",
+        "uz": "Endi navbatdagisi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Without the sheet",
+    "ru": "Без листка",
+    "uz": "Qog‘ozsiz"
+   },
+   "put": [
+    {
+     "en": "At which step did my voice slow down? That one I do three times on its own.",
+     "ru": "На каком шаге голос замедлился? Его повторяю отдельно три раза.",
+     "uz": "Qaysi qadamda ovozim sekinlashdi? O‘shanisini alohida uch marta qilaman."
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "The whole thing from memory",
+       "ru": "Всё целиком по памяти",
+       "uz": "Hammasi yoddan"
+      },
+      "aim": {
+       "en": "First without a mistake, then in less time",
+       "ru": "Сначала без ошибок, потом быстрее",
+       "uz": "Avval xatosiz, keyin tezroq"
+      },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "When it goes wrong",
+    "ru": "Когда что-то пошло не так",
+    "uz": "Biror narsa noto‘g‘ri ketsa"
+   },
+   "put": [
+    {
+     "en": "Knowing the way back is part of knowing the way.",
+     "ru": "Знать дорогу значит знать и дорогу назад.",
+     "uz": "Yo‘lni bilish orqaga qaytishni ham bilish degani."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "If this happens",
+        "ru": "Если случилось это",
+        "uz": "Agar shunday bo‘lsa"
+       },
+       {
+        "en": "I go back to",
+        "ru": "Возвращаюсь к",
+        "uz": "Qaysi qadamga qaytaman"
+       },
+       {
+        "en": "I stop altogether if",
+        "ru": "Останавливаюсь совсем, если",
+        "uz": "Butunlay to‘xtayman, agar"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You can recite the steps beautifully and have never done them. Saying and doing are remembered separately. From the second week on, do it every time, at least on paper or with empty hands.",
+  "ru": "Вы прекрасно перечисляете шаги, но ни разу их не делали. Слова и действия запоминаются по отдельности. Со второй недели каждый раз делайте, хотя бы на бумаге или с пустыми руками.",
+  "uz": "Qadamlarni chiroyli sanab berasiz, lekin hech qachon qilib ko‘rmagansiz. Aytish bilan qilish alohida esda qoladi. Ikkinchi haftadan boshlab har safar bajaring, hech bo‘lmasa qog‘ozda yoki quruq qo‘l bilan."
+ },
+ "signs": {
+  "en": "You leave it half done, come back later, and see at a glance which step is next.",
+  "ru": "Вы оставляете дело на середине, возвращаетесь и с первого взгляда видите, какой шаг следующий.",
+  "uz": "Ishni yarmida qoldirib, keyin qaytasiz va navbat qaysi qadamga kelganini bir qarashda ko‘rasiz."
+ },
+ "next": [
+  "slow-then-fast",
+  "on-the-job",
+  "weak-spot"
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": "spoken-exam",
+ "group": "exam",
+ "minutes": 25,
+ "length": { "en": "about two weeks", "ru": "около двух недель", "uz": "taxminan ikki hafta" },
+ "name": { "en": "A spoken exam or interview", "ru": "Устный экзамен или собеседование", "uz": "Og‘zaki imtihon yoki suhbat" },
+ "what": {
+  "en": "You guess the questions, learn to answer in four sentences, get used to “and why?”, and have honest words ready for when you don’t know.",
+  "ru": "Вы угадываете вопросы, учитесь отвечать в четырёх предложениях, привыкаете к «а почему?» и готовите честные слова на случай, когда не знаете.",
+  "uz": "Savollarni oldindan taxmin qilasiz, to‘rt gapda javob berishni o‘rganasiz, “nega?”ga ko‘nikasiz va bilmagan paytingiz uchun halol gap tayyorlab qo‘yasiz."
+ },
+ "when": {
+  "en": "You know it on paper, but in front of people the words don’t come.",
+  "ru": "На бумаге вы всё знаете, а перед людьми слова не находятся.",
+  "uz": "Qog‘ozda hammasini bilasiz, odamlar oldida esa so‘z topilmaydi."
+ },
+ "for": [
+  { "en": "Defending a thesis", "ru": "Защита диплома", "uz": "Diplom himoyasi" },
+  { "en": "A job interview", "ru": "Собеседование на работу", "uz": "Ish suhbati" },
+  { "en": "An oral exam in medicine", "ru": "Устный экзамен по медицине", "uz": "Tibbiyotdan og‘zaki imtihon" },
+  { "en": "Speaking a foreign language", "ru": "Разговор на иностранном языке", "uz": "Chet tilida so‘zlashish" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Sit in their chair", "ru": "На месте тех, кто спрашивает", "uz": "Ularning o‘rniga o‘tirish" },
+   "do": {
+    "en": "Think like the person who asks. They want to find out whether you understand it or only repeat it, and most of their questions follow from that. Half an hour in their chair takes away much of the surprise.",
+    "ru": "Подумайте как тот, кто спрашивает. Ему надо узнать, понимаете вы или повторяете, и почти все его вопросы вытекают отсюда. Полчаса на его месте убирают большую часть неожиданностей.",
+    "uz": "So‘raydigan odamdek o‘ylang. U tushunganingizni yoki shunchaki takrorlayotganingizni bilmoqchi, savollarining ko‘pi shundan chiqadi. Yarim soat uning o‘rnida o‘tirsangiz, kutilmagan savollar ancha kamayadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Write down five more questions they could ask", "ru": "Записать ещё пять вопросов, которые могут задать", "uz": "Berilishi mumkin bo‘lgan yana beshta savol yozish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Answer first, then explain", "ru": "Сначала ответ, потом объяснение", "uz": "Avval javob, keyin izoh" },
+   "do": {
+    "en": "Say the answer in the first sentence, then a reason, an example, and stop. Listeners get lost when the point comes last, and you get lost with them. Speak it, don’t write it: a written answer sounds read.",
+    "ru": "Скажите ответ в первом предложении, потом причину, пример и остановитесь. Когда суть в конце, слушатель теряется, и вы вместе с ним. Говорите вслух, а не пишите: написанный ответ звучит как прочитанный.",
+    "uz": "Javobni birinchi gapdayoq ayting, keyin sabab, misol va to‘xtang. Asosiy gap oxirida kelsa, tinglovchi adashadi, siz ham. Yozmang, ovoz chiqarib ayting: yozilgan javob o‘qib berilgandek eshitiladi."
+   },
+   "until": { "by": "tries", "kind": "explain", "n": 8 },
+   "day": [
+    { "do": { "en": "Answer two questions out loud, a minute each", "ru": "Ответить вслух на два вопроса, по минуте", "uz": "Ikki savolga ovoz chiqarib, bir daqiqadan javob berish" }, "to": "explain" },
+    { "do": { "en": "Record one, listen, say it once more, shorter", "ru": "Записать один ответ, послушать, сказать ещё раз короче", "uz": "Bittasini yozib olib, tinglab, qisqaroq qayta aytish" }, "to": "page" },
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "The second question", "ru": "Второй вопрос", "uz": "Ikkinchi savol" },
+   "do": {
+    "en": "The first question you can prepare. What gets people is the one after it: why, how do you know, what if not. So never practise a question alone, always with two more behind it.",
+    "ru": "К первому вопросу можно подготовиться. Сбивает следующий: почему, откуда вы знаете, а если нет. Поэтому не готовьте вопрос отдельно, всегда ставьте за ним ещё два.",
+    "uz": "Birinchi savolga tayyorlansa bo‘ladi. Odamni undan keyingisi shoshirib qo‘yadi: nega, qayerdan bilasiz, unday bo‘lmasa-chi. Shuning uchun savolni yolg‘iz mashq qilmang, ortidan doim yana ikkitasini qo‘ying."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Take one answer and ask “why?” twice", "ru": "Взять один ответ и дважды спросить «почему?»", "uz": "Bitta javobni olib, ikki marta “nega?” deb so‘rash" }, "to": "page" },
+    { "do": { "en": "Tell a listener who keeps asking", "ru": "Рассказать слушателю, который переспрашивает", "uz": "Savol beraveradigan tinglovchiga aytib berish" }, "to": "explain" }
+   ]
+  },
+  {
+   "name": { "en": "The whole conversation", "ru": "Весь разговор", "uz": "Butun suhbat" },
+   "do": {
+    "en": "Now with a real person, from the greeting to the goodbye, without starting over. Include questions you can’t answer: how you carry on after one is part of what they see.",
+    "ru": "Теперь с живым человеком, от приветствия до прощания, не начиная заново. Пусть будут и вопросы, на которые вы не ответите: то, как вы продолжаете после них, тоже видно.",
+    "uz": "Endi haqiqiy odam bilan, salomdan xayrlashuvgacha, qaytadan boshlamasdan. Javob bera olmaydigan savollar ham bo‘lsin: undan keyin suhbatni qanday davom ettirishingiz ham ko‘rinib turadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Ten minutes of questions from somebody, in any order", "ru": "Десять минут вопросов от кого-нибудь в любом порядке", "uz": "Kimdir o‘n daqiqa istalgan tartibda savol berib tursin" }, "to": "page" },
+    { "do": { "en": "Say one of the sentences for “I don’t know” out loud", "ru": "Сказать вслух одну из фраз на случай «не знаю»", "uz": "“Bilmayman” holati uchun gaplardan birini ovoz chiqarib aytish" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The questions I expect", "ru": "Вопросы, которых я жду", "uz": "Kutayotgan savollarim" },
+   "put": [
+    { "en": "What do they always ask? What would I ask, if I doubted me?", "ru": "О чём спрашивают всегда? О чём спросил бы человек, который во мне сомневается?", "uz": "Nimani doim so‘rashadi? Menga shubha bilan qaragan odam nimani so‘rardi?" },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Question", "ru": "Вопрос", "uz": "Savol" },
+       { "en": "What they want to find out", "ru": "Что хотят узнать", "uz": "Nimani bilmoqchi" },
+       { "en": "My first sentence", "ru": "Моё первое предложение", "uz": "Birinchi gapim" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "The question I hope they don’t ask", "ru": "Вопрос, которого лучше бы не было", "uz": "Berilmasin deb turgan savolim" },
+   "put": [
+    { "en": "Which one is it? Write it in their words, as sharply as they might put it.", "ru": "Какой он? Запишите его их словами, так резко, как его могут задать.", "uz": "U qaysi savol? Uni ularning so‘zlari bilan, qanchalik keskin berilishi mumkin bo‘lsa, shunday yozing." },
+    { "en": "What is true in it? What can I honestly say in two sentences?", "ru": "Что в нём справедливо? Что я могу честно сказать в двух предложениях?", "uz": "Unda qanday haqiqat bor? Ikki gapda halol nima deya olaman?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "An answer that stands", "ru": "Ответ, который не рассыпается", "uz": "Mustahkam javob" },
+   "put": [
+    {
+     "tool": "steps",
+     "data": {
+      "title": { "en": "One minute, four sentences", "ru": "Одна минута, четыре предложения", "uz": "Bir daqiqa, to‘rt gap" },
+      "steps": [
+       { "en": "The answer itself, in one sentence", "ru": "Сам ответ, одним предложением", "uz": "Javobning o‘zi, bitta gapda" },
+       { "en": "The main reason: because …", "ru": "Главная причина: потому что …", "uz": "Asosiy sabab: chunki …" },
+       { "en": "One example or one case I can describe", "ru": "Один пример или случай, который могу описать", "uz": "Aytib bera oladigan bitta misol yoki voqea" },
+       { "en": "Where it has its limits. Then I stop and look up", "ru": "Где это перестаёт быть верным. И всё, поднимаю глаза", "uz": "Bu qayerda to‘g‘ri kelmay qoladi. Keyin to‘xtab, ko‘zimni ko‘taraman" }
+      ],
+      "hide": 0
+     }
+    },
+    { "en": "Which question will I try it on first?", "ru": "На каком вопросе я попробую это первым?", "uz": "Buni avval qaysi savolda sinab ko‘raman?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "How I sound", "ru": "Как я звучу", "uz": "Qanday eshitilaman" },
+   "put": [
+    { "tool": "voice", "data": { "title": { "en": "One question, answered in a minute", "ru": "Один вопрос, ответ за минуту", "uz": "Bitta savol, bir daqiqada javob" }, "takes": [] } },
+    { "en": "After how many seconds does my answer come? What do I say while I am looking for words?", "ru": "Через сколько секунд звучит сам ответ? Что я говорю, пока подбираю слова?", "uz": "Javobning o‘zi necha soniyadan keyin eshitiladi? So‘z qidirayotganda nima deyman?" },
+    { "todo": { "en": "A silent pause where I used to fill in", "ru": "Молчаливая пауза там, где раньше было «э-э»", "uz": "Oldin “e-e” deydigan joyda jim pauza" } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "And then they ask …", "ru": "А потом спрашивают …", "uz": "Keyin esa so‘rashadi …" },
+   "put": [
+    { "en": "Take my strongest answer. Put each of these behind it and answer out loud.", "ru": "Возьмите свой самый сильный ответ. Поставьте за ним каждый из этих вопросов и ответьте вслух.", "uz": "Eng kuchli javobingizni oling. Ortidan shu savollarning har birini qo‘yib, ovoz chiqarib javob bering." },
+    { "todo": { "en": "Why is that so?", "ru": "Почему это так?", "uz": "Nega bunday?" } },
+    { "todo": { "en": "How do you know?", "ru": "Откуда вы это знаете?", "uz": "Buni qayerdan bilasiz?" } },
+    { "todo": { "en": "What if one thing were different?", "ru": "А если бы одно условие было другим?", "uz": "Bitta sharti boshqacha bo‘lsa-chi?" } },
+    { "todo": { "en": "Can you say that more simply?", "ru": "Можете сказать проще?", "uz": "Soddaroq ayta olasizmi?" } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "When they disagree", "ru": "Когда не соглашаются", "uz": "Rozi bo‘lishmasa" },
+   "put": [
+    { "en": "What speaks against my view, and which part of that do I accept? Giving way on one point makes the rest stronger.", "ru": "Что говорит против моей мысли и с чем из этого можно согласиться? Уступив в одном, легче удержать остальное.", "uz": "Fikrimga qarshi nima deyish mumkin va uning qaysi qismiga qo‘shilaman? Bir joyda yon bersam, qolgani mustahkamroq turadi." },
+    { "tool": "argue" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "When I don’t know", "ru": "Когда я не знаю", "uz": "Bilmagan paytimda" },
+   "put": [
+    { "en": "Say these in your own words until they come by themselves. An honest sentence costs less than a minute of guessing.", "ru": "Скажите это своими словами, пока не начнёт выходить само. Честная фраза обходится дешевле, чем минута догадок.", "uz": "Buni o‘zi chiqadigan bo‘lguncha o‘z so‘zlaringiz bilan ayting. Bitta halol gap bir daqiqalik taxmindan yaxshiroq." },
+    {
+     "tool": "cards",
+     "data": {
+      "cards": [
+       { "front": { "en": "I don’t know it", "ru": "Я этого не знаю", "uz": "Buni bilmayman" }, "back": { "en": "That I don’t know. What I can say is … and to find out I would …", "ru": "Этого я не знаю. Могу сказать, что …, а чтобы узнать, я бы …", "uz": "Buni bilmayman. Shuni ayta olaman: … Bilish uchun esa … qilardim." } },
+       { "front": { "en": "I didn’t understand the question", "ru": "Вопрос мне непонятен", "uz": "Savolni tushunmadim" }, "back": { "en": "Do I understand you right, you are asking whether …?", "ru": "Правильно ли я понимаю, вы спрашиваете о …?", "uz": "To‘g‘ri tushundimmi, siz … haqida so‘rayapsizmi?" } },
+       { "front": { "en": "I need time", "ru": "Мне нужно время", "uz": "Menga vaqt kerak" }, "back": { "en": "Let me think about that for a moment.", "ru": "Можно, я немного подумаю.", "uz": "Bir oz o‘ylab olsam maylimi?" } },
+       { "front": { "en": "I have just said something wrong", "ru": "Я говорю и замечаю ошибку", "uz": "Hozirgina xato gapirdim" }, "back": { "en": "I would like to correct that: …", "ru": "Хочу себя поправить: …", "uz": "Aytganimni tuzatmoqchiman: …" } }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "With a real person", "ru": "С живым человеком", "uz": "Haqiqiy odam bilan" },
+   "put": [
+    { "en": "Ask them afterwards: where did you stop following me? What did I say twice?", "ru": "Спросите потом: где вы перестали меня понимать? Что прозвучало дважды?", "uz": "Keyin so‘rang: qayerda meni tushunmay qoldingiz? Nimani ikki marta aytdim?" },
+    {
+     "tool": "log",
+     "data": {
+      "title": { "en": "Trial conversations", "ru": "Пробные разговоры", "uz": "Sinov suhbatlari" },
+      "aim": { "en": "The answer in the first sentence, and calm after a hard question", "ru": "Ответ в первом предложении и спокойствие после трудного вопроса", "uz": "Birinchi gapda javob va qiyin savoldan keyin xotirjamlik" },
+      "rows": []
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You learn whole answers by heart, and one question put differently knocks everything over. Learn only the first sentence and the example. Say the rest differently each time.",
+  "ru": "Вы заучиваете ответы целиком, и один иначе заданный вопрос всё рушит. Держите в памяти только первое предложение и пример, остальное каждый раз говорите по-новому.",
+  "uz": "Javoblarni boshdan oxir yodlab olasiz, bitta boshqacha berilgan savol esa hammasini buzadi. Faqat birinchi gap va misolni eslab qoling, qolganini har safar boshqacha ayting."
+ },
+ "signs": {
+  "en": "You are asked something you didn’t prepare, and the answer still begins with an answer.",
+  "ru": "Вас спрашивают о том, к чему вы не готовились, а ответ всё равно начинается с ответа.",
+  "uz": "Tayyorlanmagan narsangizni so‘rashadi, baribir gapingiz javobning o‘zidan boshlanadi."
+ },
+ "next": ["in-front-of-people", "teach-back", "last-three-days"]
+}

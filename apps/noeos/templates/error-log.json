@@ -1,0 +1,187 @@
+{
+ "id": "error-log",
+ "group": "skill",
+ "minutes": 25,
+ "length": { "en": "three to four weeks", "ru": "три-четыре недели", "uz": "uch-to‘rt hafta" },
+ "name": { "en": "Learn from your own mistakes", "ru": "Учиться на своих ошибках", "uz": "O‘z xatolaridan o‘rganish" },
+ "what": {
+  "en": "You collect your mistakes, sort them by why they happened, and find the few causes behind most of them. Those you close, one after another.",
+  "ru": "Вы собираете свои ошибки, раскладываете их по причинам и находите те немногие, из-за которых случается большинство. Их вы и закрываете, одну за другой.",
+  "uz": "Xatolaringizni yig‘asiz, nega yuz berganiga qarab ajratasiz va ko‘pchiligining ortidagi bir nechta sababni topasiz. Keyin ularni birma-bir yopasiz."
+ },
+ "when": {
+  "en": "You make the same mistakes again and again and call it carelessness.",
+  "ru": "Вы снова и снова делаете одни и те же ошибки и списываете их на невнимательность.",
+  "uz": "Bir xil xatolarni qayta-qayta qilasiz va buni e’tiborsizlik deb qo‘yasiz."
+ },
+ "for": [
+  { "en": "Physics problems", "ru": "Задачи по физике", "uz": "Fizika masalalari" },
+  { "en": "Writing in a new language", "ru": "Письмо на новом языке", "uz": "Yangi tilda yozish" },
+  { "en": "Bookkeeping", "ru": "Бухгалтерия", "uz": "Buxgalteriya" },
+  { "en": "Baking bread", "ru": "Выпечка хлеба", "uz": "Non yopish" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Collect, don’t judge", "ru": "Собирать, а не судить", "uz": "Hukm qilmasdan yig‘ish" },
+   "do": {
+    "en": "Write each mistake down soon after it happens, with what you were thinking just then. “Careless” is not a reason. It ends the thinking where it ought to begin.",
+    "ru": "Записывайте каждую ошибку сразу, вместе с тем, о чём вы в тот момент думали. Слово «невнимательность» ничего не объясняет. На нём мысль останавливается там, где должна начаться.",
+    "uz": "Har bir xatoni tezda, o‘sha paytda nima o‘ylaganingiz bilan birga yozing. “E’tiborsizlik” sabab emas. Bu so‘z o‘ylashni boshlanishi kerak bo‘lgan joyda to‘xtatadi."
+   },
+   "until": { "by": "days", "n": 5 },
+   "day": [
+    { "do": { "en": "Practise as usual and write down what went wrong", "ru": "Заниматься как обычно и записать, что не вышло", "uz": "Odatdagidek mashq qilib, nima chiqmaganini yozish" }, "to": "page" },
+    { "do": { "en": "Ten mixed problems, to have something to collect", "ru": "Десять разных задач, чтобы было что собирать", "uz": "Yig‘ish uchun narsa bo‘lsin: o‘nta aralash masala" }, "to": "mixed" }
+   ]
+  },
+  {
+   "name": { "en": "Sort them by why", "ru": "Разложить по причинам", "uz": "Sababiga qarab ajratish" },
+   "do": {
+    "en": "Don’t sort by topic, sort by cause. Mistakes that look quite different often come from the same habit, and a habit can be changed.",
+    "ru": "Раскладывайте не по темам, а по причинам. Совсем непохожие ошибки часто идут от одной привычки, а привычку можно изменить.",
+    "uz": "Mavzu bo‘yicha emas, sabab bo‘yicha ajrating. Bir-biriga o‘xshamagan xatolar ko‘pincha bitta odatdan kelib chiqadi, odatni esa o‘zgartirsa bo‘ladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Give five mistakes a cause", "ru": "Назвать причину для пяти ошибок", "uz": "Beshta xatoning sababini aytish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Close them, one cause at a time", "ru": "Закрывать по одной причине", "uz": "Sabablarni bittalab yopish" },
+   "do": {
+    "en": "Take the most frequent cause and set one small habit against it. Then do the old tasks again from the beginning. Reading the correction and nodding closes nothing.",
+    "ru": "Возьмите самую частую причину и поставьте против неё одну маленькую привычку. Потом сделайте старые задания заново, с начала. Прочитать исправление и кивнуть мало.",
+    "uz": "Eng ko‘p uchraydigan sababni oling va unga qarshi bitta kichik odat qo‘ying. Keyin eski topshiriqlarni boshidan qayta bajaring. To‘g‘risini o‘qib, bosh irg‘ash bilan xato yopilmaydi."
+   },
+   "until": { "by": "clean" },
+   "day": [
+    { "do": { "en": "Do old mistakes again and close them", "ru": "Переделать старые ошибки и закрыть их", "uz": "Eski xatolarni qayta ishlab yopish" }, "to": "mistakes" },
+    { "do": { "en": "Practise with the one new habit", "ru": "Заниматься с одной новой привычкой", "uz": "Bitta yangi odat bilan mashq qilish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Catch them early", "ru": "Ловить заранее", "uz": "Oldindan tutib qolish" },
+   "do": {
+    "en": "Turn your causes into a short check that you do before you finish. A list of your own four questions is worth more than twenty from a book, because you really make these mistakes.",
+    "ru": "Превратите свои причины в короткую проверку перед тем, как закончить. Четыре собственных вопроса полезнее двадцати из книги: эти ошибки делаете именно вы.",
+    "uz": "Sabablaringizni ish tugashidan oldingi qisqa tekshiruvga aylantiring. O‘zingizning to‘rtta savolingiz kitobdagi yigirmatasidan foydaliroq, chunki bu xatolarni aynan siz qilasiz."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Use the check on today’s work", "ru": "Проверить сегодняшнюю работу по своему списку", "uz": "Bugungi ishni o‘z ro‘yxatingiz bo‘yicha tekshirish" }, "to": "page" },
+    { "do": { "en": "Ten mixed problems, checked by you before you see the answers", "ru": "Десять разных задач, проверить самим до ответов", "uz": "O‘nta aralash masala, javobga qarashdan oldin tekshirib" }, "to": "mixed" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "Collected", "ru": "Собрано", "uz": "Yig‘ilganlar" },
+   "put": [
+    { "en": "The last column matters most. At that moment it seemed right to you. Why?", "ru": "Последний столбец самый важный. В тот момент это казалось вам верным. Почему?", "uz": "Oxirgi ustun eng muhimi. O‘sha paytda bu sizga to‘g‘ri tuyulgan. Nega?" },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "What I did", "ru": "Как вышло у меня", "uz": "Nima qildim" },
+       { "en": "What was right", "ru": "Как правильно", "uz": "To‘g‘risi qanday" },
+       { "en": "What I was thinking", "ru": "Что мне тогда казалось", "uz": "O‘shanda nima o‘yladim" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "Right, but only just", "ru": "Верно, но еле-еле", "uz": "To‘g‘ri, lekin zo‘rg‘a" },
+   "put": [
+    { "en": "What came out right by luck, or after a long hesitation? These are mistakes that haven’t happened yet.", "ru": "Что вышло верно случайно или после долгих колебаний? Это ошибки, которые просто ещё не случились.", "uz": "Nima tasodifan yoki uzoq ikkilanishdan keyin to‘g‘ri chiqdi? Bular hali yuz bermagan xatolar." },
+    { "en": "I hesitated at …, because I wasn’t sure whether …", "ru": "Я сомневаюсь в …, потому что не знаю точно, …", "uz": "… da ikkilandim, chunki … ekaniga ishonchim komil emas edi." }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Five kinds of why", "ru": "Пять видов «почему»", "uz": "Besh xil “nega”" },
+   "put": [
+    { "en": "I didn’t know it. I took one thing for another. I knew it, but didn’t see that it was needed here. I slipped on the way. I didn’t look back at the end. Which of these fits each mistake?", "ru": "Не знаю этого. Путаю одно с другим. Знаю, но не вижу, что это нужно здесь. Сбиваюсь по дороге. Не проверяю в конце. Что подходит к каждой ошибке?", "uz": "Buni bilmasdim. Birini boshqasi deb o‘yladim. Bilardim, lekin shu yerda kerakligini ko‘rmadim. Yo‘lda adashdim. Oxirida qaytib tekshirmadim. Har bir xatoga qaysi biri mos keladi?" },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Cause", "ru": "Причина", "uz": "Sabab" },
+       { "en": "How often", "ru": "Сколько раз", "uz": "Necha marta" },
+       { "en": "One example", "ru": "Один пример", "uz": "Bitta misol" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The few behind the many", "ru": "Несколько причин за всеми ошибками", "uz": "Ko‘p xatoning ortidagi bir necha sabab" },
+   "put": [
+    { "tool": "order", "data": {
+      "title": { "en": "My causes, the most frequent first", "ru": "Мои причины, начиная с самой частой", "uz": "Mening sabablarim, eng ko‘p uchraydiganidan boshlab" },
+      "items": ["", "", "", ""]
+    } },
+    { "en": "If the first two were gone, how many of my mistakes would be left? Count them.", "ru": "Если первые две исчезнут, сколько ошибок останется? Посчитайте.", "uz": "Dastlabki ikkitasi yo‘qolsa, nechta xatoyim qoladi? Sanab ko‘ring." }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "One habit against it", "ru": "Одна привычка против неё", "uz": "Unga qarshi bitta odat" },
+   "put": [
+    { "en": "“Be careful” is not a habit, nobody can do it. Something you can see is: underline, say aloud, weigh twice. Whenever I …, I first …", "ru": "Совет «быть внимательнее» выполнить нельзя, это ещё не привычка. Нужно то, что видно: подчеркнуть, сказать вслух, взвесить дважды. Каждый раз, когда я …, сначала я …", "uz": "“Ehtiyot bo‘lish” odat emas, uni bajarib bo‘lmaydi. Ko‘rinadigan ish kerak: tagiga chizish, ovoz chiqarib aytish, ikki marta tortish. Har safar … qilayotganda avval …" },
+    { "tool": "log", "data": {
+      "title": { "en": "Days with the new habit", "ru": "Дни с новой привычкой", "uz": "Yangi odat bilan o‘tgan kunlar" },
+      "aim": { "en": "A whole session without this mistake", "ru": "Целое занятие без этой ошибки", "uz": "Shu xatosiz butun bir mashg‘ulot" },
+      "rows": []
+    } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The two I take for each other", "ru": "Два, которые я путаю", "uz": "Men adashtiradigan ikkitasi" },
+   "put": [
+    { "en": "Which one question, asked in time, would tell them apart?", "ru": "Какой один вопрос, заданный вовремя, помог бы их различить?", "uz": "Vaqtida berilgan qaysi bitta savol ularni ajratib berardi?" },
+    { "tool": "twins" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Again from the beginning", "ru": "Снова с начала", "uz": "Yana boshidan" },
+   "put": [
+    { "todo": { "en": "A mistake from last week, done again without looking at the correction", "ru": "Ошибка недельной давности, заново, не глядя в исправление", "uz": "Bir hafta oldingi xato, to‘g‘ri javobni ochmasdan, qaytadan" } },
+    { "todo": { "en": "The same kind of task with other details", "ru": "Такое же задание с другими подробностями", "uz": "O‘sha turdagi topshiriq, boshqa tafsilotlar bilan" } },
+    { "todo": { "en": "The same again three days later", "ru": "То же ещё раз через три дня", "uz": "Uch kundan keyin yana o‘shani" } },
+    { "en": "At which point did I notice that I would have done it wrong before?", "ru": "В каком месте я замечаю: раньше здесь была бы ошибка?", "uz": "Qaysi joyda “ilgari shu yerda xato qilardim” deb payqadim?" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "My own check", "ru": "Моя собственная проверка", "uz": "O‘zimning tekshiruvim" },
+   "put": [
+    { "en": "Three to five questions that can be answered with yes or no in ten seconds. Only about mistakes I really make.", "ru": "От трёх до пяти вопросов, на которые за десять секунд можно ответить «да» или «нет». Только о тех ошибках, которые я правда делаю.", "uz": "O‘n soniyada “ha” yoki “yo‘q” deb javob berish mumkin bo‘lgan uch-beshta savol. Faqat men rostdan ham qiladigan xatolar haqida." },
+    { "tool": "order", "data": {
+      "title": { "en": "In the order I check", "ru": "В том порядке, в каком проверяю", "uz": "Tekshirish tartibi bilan" },
+      "items": ["", "", "", ""]
+    } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "For somebody about to make it", "ru": "Тому, кто вот-вот ошибётся", "uz": "Endi xato qilmoqchi bo‘lgan odamga" },
+   "put": [
+    { "en": "Explain your most frequent mistake to somebody who is just about to make it. Why does it look so right?", "ru": "Объясните свою самую частую ошибку тому, кто вот-вот её сделает. Почему она кажется такой верной?", "uz": "Eng ko‘p qiladigan xatoyingizni endi shuni qilmoqchi bo‘lgan odamga tushuntiring. Nega u shunchalik to‘g‘ri ko‘rinadi?" },
+    { "tool": "explain" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The list grows neatly and nobody ever opens it. Write less and go back more often. Three mistakes closed help you more than thirty described.",
+  "ru": "Список аккуратно растёт, и никто его не открывает. Пишите меньше, возвращайтесь чаще. Три закрытые ошибки полезнее тридцати описанных.",
+  "uz": "Ro‘yxat chiroyli o‘sib boradi-yu, uni hech kim ochmaydi. Kamroq yozing, tez-tez qaytib turing. Yopilgan uchta xato tasvirlangan o‘ttiztasidan foydaliroq."
+ },
+ "signs": {
+  "en": "You still make mistakes, but new ones. And now and then you stop just before an old one.",
+  "ru": "Ошибки ещё бывают, но уже новые. А перед старой вы иногда успеваете остановиться.",
+  "uz": "Xatolar hali ham bo‘ladi, lekin yangilari. Eskisidan oldin esa ba’zan to‘xtab qolishga ulgurasiz."
+ },
+ "next": ["weak-spot", "mixed-practice", "past-papers"]
+}
