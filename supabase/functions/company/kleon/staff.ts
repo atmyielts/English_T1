@@ -11,7 +11,8 @@ import { type Attempt, ATTEMPT_COLUMNS, attemptView, finishAttempt, progressRows
 import { checkRoom, newCandidate } from './candidates.ts';
 import { asPlace, type Candidate, CANDIDATE_COLUMNS, candidateLink, colleague, eraseDay, fetchAll, forIds, isHr, isTeam, me, nameOf, notFound, own, record, requireHr, settingsOf, type Sight, sight, team, type Vacancy, VACANCY_COLUMNS } from './common.ts';
 import { type Course, COURSE_COLUMNS, coursesOf, itemsOfCourse, type Place, PLACE_COLUMNS } from './courses.ts';
-import { addEvidence, checkStep, evidenceFor, type Level, levelsOf, SEEN, type SkillState, stateOf } from './evidence.ts';
+import { addEvidence, checkStep, evidenceFor } from './evidence.ts';
+import { type Level, levelsOf, SEEN, type SkillState, stateOf } from './levels.ts';
 import { cancelForCandidate, tellMany } from './messages.ts';
 import { bad, list, LOCALES, phone, type TestSkill } from './model.ts';
 import { requirePlan } from './plan.ts';
@@ -20,10 +21,11 @@ import { byHand, type Frozen, type TestResult } from './score.ts';
 export interface JobSkill { skill: string; target: number; course_id: string | null }
 export interface Job { id: string; org_id: string; title: string; skills: JobSkill[]; status: 'active' | 'archived'; created_at: string }
 const JOB_COLUMNS = 'id,org_id,title,skills,status,created_at';
+const group = <T extends { candidate_id: string }>(rows: T[]) => { const out = new Map<string, T[]>(); for (const row of rows) out.set(row.candidate_id, [...out.get(row.candidate_id) ?? [], row]); return out; };
 export interface Check { id: string; org_id: string; candidate_id: string; skills: TestSkill[]; minutes: number; due_on: string | null; asked_by: string | null; asked_name: string | null; done_at: string | null; created_at: string }
 const CHECK_COLUMNS = 'id,org_id,candidate_id,skills,minutes,due_on,asked_by,asked_name,done_at,created_at';
 /** At most this many people in one paste, and this much in one short check. */
-const PASTE_MAX = 200, CHECK_SKILLS = 8, CHECK_QUESTIONS = 5, FEWEST = 3, TARGET = 70;
+const PASTE_MAX = 200, CHECK_SKILLS = 8, CHECK_QUESTIONS = 5, CHECK_USUAL = 3, FEWEST = 3, TARGET = 70;
 
 const jobsOf = async (ctx: Ctx): Promise<Job[]> => await fetchAll<Job>(() => ctx.db.from('kleon_jobs').select(JOB_COLUMNS).eq('org_id', ctx.org!.id).order('title').order('id'), 2000);
 /** What a person's job is: their own, or the one their vacancy hired for. */
@@ -132,7 +134,6 @@ export const routes: Route[] = [
         forIds<{ id: string; candidate_id: string; starts_on: string; status: string }>(ctx, 'kleon_plans', 'id,candidate_id,starts_on,status', 'candidate_id', ids),
         fetchAll<Course>(() => ctx.db.from('kleon_courses').select(COURSE_COLUMNS).eq('org_id', ctx.org!.id).eq('status', 'active').order('id'), 2000), bankOf(ctx, ctx.org!.id), team(ctx),
       ]);
-      const group = <T extends { candidate_id: string }>(rows: T[]) => { const out = new Map<string, T[]>(); for (const row of rows) out.set(row.candidate_id, [...out.get(row.candidate_id) ?? [], row]); return out; };
       const proof = group(evidence), learning = group(places), asked = group(checks), first = group(plans), teaches = await taught(ctx, courses), leads = new Map(members.map((row) => [row.id, nameOf(row)]));
       // A vacancy that tests skills already says what its job needs.
       const named = new Set(jobs.filter((row) => row.status === 'active').map((row) => row.title.toLowerCase())), open = hr ? [...view.vacancies.values()].filter((row) => !isTeam(row) && !row.job_id && !named.has(row.title.toLowerCase())) : [];
@@ -149,7 +150,7 @@ export const routes: Route[] = [
           };
         }).sort((a, b) => (a.name ?? '').localeCompare(b.name ?? '')),
         jobs: jobs.filter((row) => row.status === 'active').map(({ id, title, skills }) => ({ id, title, skills })),
-        drafts: open.map((row) => ({ vacancy_id: row.id, title: row.title, skills: [...new Map(row.steps.flatMap((step) => step.ref ? tests.get(step.ref) ?? [] : []).map((skill) => [skill.skill, { skill: skill.skill, target: skill.pass, course_id: courses.find((course) => teaches.get(course.id)!.includes(skill.skill))?.id ?? null }])).values()] })).filter((row) => row.skills.length),
+        drafts: open.map((row) => ({ vacancy_id: row.id, title: row.title, skills: [...new Map(row.steps.flatMap((step) => step.ref ? tests.get(step.ref) ?? [] : []).map((skill) => [skill.skill, { skill: skill.skill, target: skill.pass, course_id: (courses.find((course) => teaches.get(course.id)!.includes(skill.skill)) ?? courses.find((course) => row.steps.some((step) => step.kind === 'course' && step.ref === course.id)))?.id ?? null }])).values()] })).filter((row) => row.skills.length),
         courses: courses.map((row) => ({ id: row.id, title: row.title, skills: teaches.get(row.id) ?? [] })),
         bank: Object.fromEntries(bank), may: { edit: hr, teach: hr || ctx.member?.role === 'manager' },
       };
@@ -202,6 +203,7 @@ export const routes: Route[] = [
         history: proof.sort((a, b) => b.at.localeCompare(a.at)).slice(0, 200).map(({ org_id: _org, candidate_id: _person, source: _source, by_id: _by, ...row }) => row),
         courses: await coursesOf(ctx, person, vacancy, await progressRows(ctx, person)),
         checks: checks.map(({ org_id: _org, candidate_id: _person, asked_by: _by, skills, ...row }) => { const attempt = attempts.find((one) => one.step_id === checkStep(row.id)); return { ...row, skills: skills.map((one) => one.skill), started: Boolean(attempt), done_at: row.done_at ?? (attempt?.status === 'marked' ? attempt.submitted_at : null), percent: attempt?.status === 'marked' ? (attempt.result as TestResult).percent : null }; }),
+        requests: isHr(ctx) ? check<Record<string, unknown>[]>(await ctx.db.from('kleon_requests').select('id,kind,body,due_at,answer,answered_at,created_at').eq('org_id', ctx.org!.id).eq('candidate_id', person.id).order('created_at', { ascending: false })).filter((row) => !row.answered_at) : [],
         may: { edit: isHr(ctx), rate: true, teach: isHr(ctx) || ctx.member?.role === 'manager' },
       };
     },
@@ -278,9 +280,11 @@ export const routes: Route[] = [
       if (people.length !== ids.length) throw notFound('This person');
       people.forEach(here);
       const bank = await bankOf(ctx, ctx.org!.id), jobs = new Map((await jobsOf(ctx)).map((row) => [row.id, row])), waiting = new Set((await forIds<Check>(ctx, 'kleon_checks', CHECK_COLUMNS, 'candidate_id', ids)).filter((row) => !row.done_at).map((row) => row.candidate_id));
+      // Without a choice: up to three skills of the job, first those nobody has looked at, then the oldest results.
+      const proof = group(only ? [] : await evidenceFor(ctx, ids));
       const skipped: { id: string; name: string | null; why: 'open' | 'no_skills' | 'no_questions' }[] = [], rows: Record<string, unknown>[] = [];
       for (const person of people) {
-        const wanted = jobs.get(jobOf(person, view.vacancies) ?? '')?.skills ?? [], names = only ?? wanted.map((row) => row.skill), skills = names.filter((skill) => (bank.get(skill) ?? 0) >= FEWEST).slice(0, CHECK_SKILLS).map((skill) => ({ skill, count: Math.min(CHECK_QUESTIONS, bank.get(skill)!), weight: 1, pass: wanted.find((row) => row.skill === skill)?.target ?? TARGET }));
+        const wanted = jobs.get(jobOf(person, view.vacancies) ?? '')?.skills ?? [], names = only ?? wanted.map((row) => row.skill), levels = levelsOf(proof.get(person.id) ?? [], ctx.now()), since = (skill: string) => levels.get(skill)?.at ?? '', skills = names.filter((skill) => (bank.get(skill) ?? 0) >= FEWEST).sort((a, b) => only ? 0 : since(a).localeCompare(since(b))).slice(0, only ? CHECK_SKILLS : CHECK_USUAL).map((skill) => ({ skill, count: Math.min(CHECK_QUESTIONS, bank.get(skill)!), weight: 1, pass: wanted.find((row) => row.skill === skill)?.target ?? TARGET }));
         const why = waiting.has(person.id) ? 'open' : !names.length ? 'no_skills' : !skills.length ? 'no_questions' : null;
         if (why) { skipped.push({ id: person.id, name: person.name, why }); continue; }
         const questions = skills.reduce((sum, row) => sum + row.count, 0);

@@ -1,5 +1,5 @@
 // What every workspace page shares: who is asking, which company, and the calm building blocks.
-import React, { createContext, useContext, useMemo, type ReactNode } from 'react';
+import React, { createContext, useContext, useEffect, useMemo, type ReactNode } from 'react';
 import { api, type Member, type Method, type Org } from '../api.ts';
 import { useSpeak } from '../i18n/index.ts';
 import { Link } from '../router.tsx';
@@ -26,6 +26,7 @@ export function useRead<T>(path: string | null): Loaded<T> {
 }
 
 export function Page({ title, lead, back, actions, tag, children }: { title: string; lead?: ReactNode; back?: readonly [to: string, text: string]; actions?: ReactNode; tag?: ReactNode; children: ReactNode }) {
+  useEffect(() => { document.title = `${title} | Kleon`; }, [title]);
   return <>
     <header className="w-head">
       <div>{back && <Link className="w-back" to={back[0]}><span aria-hidden="true">←</span> {back[1]}</Link>}<h1>{title} {tag}</h1>{lead && <div className="w-lead">{lead}</div>}</div>

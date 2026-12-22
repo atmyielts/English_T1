@@ -4,17 +4,11 @@
 import { check, type Ctx } from '../types.ts';
 import type { Attempt } from './assess.ts';
 import { forIds } from './common.ts';
+import type { EvidenceKind } from './levels.ts';
 import type { TestResult } from './score.ts';
 
-export const EVIDENCE_KINDS = ['test', 'office', 'quiz', 'check', 'seen'] as const;
-export type EvidenceKind = (typeof EVIDENCE_KINDS)[number];
 export interface Evidence { id: string; org_id: string; candidate_id: string; skill: string; kind: EvidenceKind; percent: number; source: string; note: string | null; by_id: string | null; by_name: string | null; at: string }
 export const EVIDENCE_COLUMNS = 'id,org_id,candidate_id,skill,kind,percent,source,note,by_id,by_name,at';
-
-/** What a colleague saw, in four steps anyone can tell apart. Kept as a share so it stands beside test results. */
-export const SEEN = [25, 50, 75, 100] as const;
-/** After a year a result still shows, marked as old. */
-const OLD_MS = 365 * 86_400_000, CLOSE = 10;
 
 export const CHECK_STEP = 'check-';
 export const checkStep = (id: string) => `${CHECK_STEP}${id}`;
@@ -35,17 +29,3 @@ export async function afterMarked(ctx: Pick<Ctx, 'db' | 'now'>, attempt: Attempt
 
 export const evidenceFor = async (ctx: Pick<Ctx, 'db'>, people: string[]): Promise<Evidence[]> =>
   (await forIds<Evidence>(ctx, 'kleon_evidence', EVIDENCE_COLUMNS, 'candidate_id', people)).map((row) => ({ ...row, percent: Number(row.percent) }));
-
-/** `confirmed`: someone was there, so it says more than a test taken alone. */
-export interface Level { percent: number; kind: EvidenceKind; at: string; by_name: string | null; confirmed: boolean; old: boolean }
-export const confirmed = (kind: EvidenceKind) => kind === 'seen' || kind === 'office';
-export function levelsOf(rows: Pick<Evidence, 'skill' | 'kind' | 'percent' | 'at' | 'by_name'>[], now: Date): Map<string, Level> {
-  const out = new Map<string, Level>();
-  const newest = [...rows].sort((a, b) => Date.parse(b.at) - Date.parse(a.at) || Number(confirmed(b.kind)) - Number(confirmed(a.kind)));
-  for (const { skill, percent, kind, at, by_name } of newest) if (!out.has(skill)) out.set(skill, { percent, kind, at, by_name, confirmed: confirmed(kind), old: now.getTime() - Date.parse(at) > OLD_MS });
-  return out;
-}
-export type SkillState = 'ready' | 'close' | 'gap' | 'unknown';
-/** Nothing shown yet is not a gap: it only means nobody has looked. */
-export const stateOf = (level: Pick<Level, 'percent'> | undefined, target: number): SkillState =>
-  !level ? 'unknown' : level.percent >= target ? 'ready' : level.percent >= target - CLOSE ? 'close' : 'gap';

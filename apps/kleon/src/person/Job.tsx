@@ -20,9 +20,10 @@ export const pay = ({ t, num, money }: Speak, { about, currency }: Pick<Front, '
 };
 export const Foot = () => { const { t } = useSpeak(); return <footer className="person-foot"><Link to="/" className="logo"><Wordmark/></Link><span>{t('notice.7')}</span></footer>; };
 
-export function Notice({ company, notice }: { company: string; notice: NoticeInfo }) {
+/** `staff`: for someone the company added as a colleague, not an applicant. */
+export function Notice({ company, notice, staff }: { company: string; notice: NoticeInfo; staff?: boolean }) {
   const { t } = useSpeak();
-  return <details className="fold"><summary>{t('notice.title')}</summary><ul className="dots"><li>{t('notice.1', { company })}</li><li>{t('notice.2')}</li><li>{t('notice.3')}</li><li>{t('notice.4', { months: notice.retention_months })}</li><li>{t('notice.5')}</li>{notice.contact && <li>{t('notice.6', { contact: notice.contact })}</li>}<li>{t('notice.7')}</li></ul></details>;
+  return <details className="fold"><summary>{t('notice.title')}</summary><ul className="dots"><li>{t(staff ? 'staff.notice.1' : 'notice.1', { company })}</li><li>{t(staff ? 'staff.notice.2' : 'notice.2')}</li><li>{t('notice.3')}</li><li>{t(staff ? 'staff.notice.3' : 'notice.4', { months: notice.retention_months })}</li><li>{t('notice.5')}</li>{notice.contact && <li>{t('notice.6', { contact: notice.contact })}</li>}{!staff && <li>{t('notice.7')}</li>}</ul></details>;
 }
 
 export function Jobs({ company }: { company: string }) {

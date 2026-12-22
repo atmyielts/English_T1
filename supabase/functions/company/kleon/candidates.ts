@@ -4,7 +4,7 @@ import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { email, int, obj, oneOf, text, token } from '../util.ts';
 import { coursesOf } from './courses.ts';
 import { type Attempt, ATTEMPT_COLUMNS, attemptsOf, markWritten, ownSteps, progressRows, recheckKey, setProgress, settle } from './assess.ts';
-import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, changed, colleague, eraseDay, fetchAll, forIds, formOf, isHr, me, moveTo, myVacancies, notFound, overdueBy, own, record, refuseErased, requireHr, runs, settingsOf, type Vacancy, vacancyOf } from './common.ts';
+import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, changed, colleague, eraseDay, fetchAll, forIds, formOf, isHr, isTeam, me, moveTo, myVacancies, notFound, overdueBy, own, record, refuseErased, requireHr, runs, settingsOf, type Vacancy, vacancyOf } from './common.ts';
 import { CHECK_STEP } from './evidence.ts';
 import { type Interview, interviewsOf } from './interviews.ts';
 import { cancelForCandidate, cancelScheduled, MESSAGE_COLUMNS, tell } from './messages.ts';
@@ -86,7 +86,7 @@ export const routes: Route[] = [
       const offers = runs(ctx, vacancy) ? check<{ id: string }[]>(await read('kleon_offers', '*', 'revision', false)) : [];
       const settings = await settingsOf(ctx.db, ctx.org!.id), { sla } = settings, progress = await progressRows(ctx, candidate);
       return {
-        form: formOf(vacancy, settings),
+        added: isTeam(vacancy), form: formOf(vacancy, settings),
         candidate: { ...candidate, access_key: undefined }, link: candidateLink(candidate), overdue_hours: overdueBy(candidate, sla, ctx.now()),
         vacancy: { id: vacancy.id, title: vacancy.title, steps: vacancy.steps, currency: vacancy.currency, onboarding_programme_id: vacancy.onboarding_programme_id, about: vacancy.about },
         progress: progress.filter((row) => !row.step_id.includes('/')), courses: await coursesOf(ctx, candidate, vacancy, progress, true),

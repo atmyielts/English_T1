@@ -14,9 +14,10 @@ import { Before, Test } from './Test.tsx';
 
 interface StepPage { step: HiringStep; company: Brand; done?: boolean; blocks?: Block[]; learnt?: Learnt; minutes?: number; intro?: Words; parts?: { skill: string; count: number }[]; supervised?: boolean; attempt?: AttemptView | null }
 
-export default function Step({ id, step: stepId }: { id: string; step: string }) {
-  const { t, say } = useSpeak(), path = `public/kleon/me/${encodeURIComponent(id)}/steps/${encodeURIComponent(stepId)}`, page = useLoad<StepPage>(path, { auth: false }), act = useAct(), data = page.data;
-  const [attempt, setAttempt] = useState<AttemptView | null>(null), [over, setOver] = useState(false), back = `/c/${id}`, title = data ? say(data.step.title) : '';
+/** `check`: a short check at work, which is the same room with the same rules. */
+export default function Step({ id, step: stepId, check }: { id: string; step: string; check?: boolean }) {
+  const { t, say } = useSpeak(), path = `public/kleon/me/${encodeURIComponent(id)}/${check ? 'checks' : 'steps'}/${encodeURIComponent(stepId)}`, page = useLoad<StepPage>(path, { auth: false }), act = useAct(), data = page.data;
+  const [attempt, setAttempt] = useState<AttemptView | null>(null), [over, setOver] = useState(false), back = check ? `/c/${id}/my/skills` : `/c/${id}`, title = data ? check ? t('room.check') : say(data.step.title) : '';
   useEffect(() => { if (title) document.title = title; }, [title]);
   // A course has its own page; an old link to the step leads there.
   useEffect(() => { if (data?.step.kind === 'course') navigate(`${back}/course/${data.step.ref}`, { replace: true }); }, [data]);
@@ -26,7 +27,7 @@ export default function Step({ id, step: stepId }: { id: string; step: string })
   if (data && running && !over) return <Test path={path} title={title} first={running} over={() => { setOver(true); scrollTo(0, 0); }}/>;
   return <div className="person"><main id="main" className="step">
     <Go to={back} small>← {t('ui.back')}</Go>
-    <Wait of={page}>{data && (over || test && data.attempt ? <div className="step-over"><h1>{t(test ? 'test.over' : 'me.step.done')}</h1>{test && <p>{t('test.over.text')}</p>}<Go to={back} tone="main" arrow>{t('ui.next')}</Go></div>
+    <Wait of={page}>{data && (over || test && data.attempt ? <div className="step-over"><h1>{t(test ? 'test.over' : 'me.step.done')}</h1>{test && <p>{t(check ? 'check.over.text' : 'test.over.text')}</p>}<Go to={back} tone="main" arrow>{t('ui.next')}</Go></div>
       : test ? <Before title={title} intro={data.intro} minutes={data.minutes ?? 0} parts={data.parts} english={data.step.kind === 'english'} office={data.supervised} act={act} start={() => void act.run(async () => { setAttempt((await post({ action: 'start' })).attempt); scrollTo(0, 0); })}/>
       : <><h1>{title}</h1>{data.step.text && say(data.step.text) && <Rich text={say(data.step.text)}/>}<Trouble act={act}/>{data.done ? <Go to={back} tone="main">{t('ui.back')}</Go> : <Button tone="main" arrow disabled={act.busy} onClick={() => void act.run(async () => { await post({ action: 'done' }); setOver(true); scrollTo(0, 0); })}>{t('days.mark')}</Button>}</>)}</Wait>
   </main></div>;

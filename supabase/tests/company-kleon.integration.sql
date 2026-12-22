@@ -7,7 +7,7 @@ insert into public.users(id) values ('00000000-0000-4000-8000-0000000000d1'), ('
 do $$
 declare
   org uuid; other_org uuid; ann uuid; bob uuid; vacancy uuid; person uuid; second uuid; meeting uuid; again uuid; offer uuid; question uuid; course uuid; other_course uuid;
-  failed boolean; t text; n integer;
+  job uuid; team uuid; mate uuid; failed boolean; t text; n integer;
 begin
   insert into company_orgs(name, status) values ('Trans Asia', 'active') returning id into org;
   insert into company_orgs(name, status) values ('Other', 'active') returning id into other_org;
@@ -93,9 +93,31 @@ begin
   assert not exists (select 1 from kleon_places where candidate_id = second) and (select code is not null from kleon_places where candidate_id = person), 'courses go with the person, and an employee keeps the certificate';
   assert (select name = 'Aziz' and profile is not null from kleon_candidates where id = person), 'an employee stays';
 
+  -- After the hire. One job name at a time, one hidden vacancy for staff, one open check each.
+  insert into kleon_jobs(org_id, title, skills) values (org, 'Picker', '[{"skill":"safety","target":75,"course_id":null}]') returning id into job;
+  begin insert into kleon_jobs(org_id, title) values (org, 'PICKER'); assert false, 'one job of a name'; exception when unique_violation then null; end;
+  insert into kleon_vacancies(org_id, slug, title, kind) values (org, 'team-1', 'Team', 'team') returning id into team;
+  begin update kleon_vacancies set status = 'open' where id = team; assert false, 'the team is never an open vacancy'; exception when check_violation then null; end;
+  begin insert into kleon_vacancies(org_id, slug, title, kind) values (org, 'team-2', 'Team', 'team'); assert false, 'one team in a company'; exception when unique_violation then null; end;
+  insert into kleon_candidates(org_id, vacancy_id, name, phone, access_key, stage, job_id, lead_id) values (org, team, 'Mate', '+998901234569', repeat('e', 32), 'hired', job, bob) returning id into mate;
+  begin insert into kleon_candidates(org_id, vacancy_id, phone, access_key, job_id) select other_org, id, '+998901234570', repeat('f', 32), job from kleon_vacancies where org_id = other_org limit 1; exception when foreign_key_violation then null; end;
+  assert not exists (select 1 from kleon_candidates where org_id = other_org and job_id = job), 'a job stays in its company';
+  insert into kleon_evidence(org_id, candidate_id, skill, kind, percent, source, note, by_id, by_name) values (org, mate, 'safety', 'seen', 75, 'seen:1', 'Kept to the lanes', bob, 'Bob');
+  begin insert into kleon_evidence(org_id, candidate_id, skill, kind, percent, source) values (org, mate, 'safety', 'seen', 100, 'seen:1'); assert false, 'one result counts once'; exception when unique_violation then null; end;
+  insert into kleon_checks(org_id, candidate_id, skills, minutes, asked_by) values (org, mate, '[{"skill":"safety","count":3,"weight":1,"pass":75}]', 5, ann);
+  begin insert into kleon_checks(org_id, candidate_id, skills, minutes) values (org, mate, '[{"skill":"safety"}]', 5); assert false, 'one open check each'; exception when unique_violation then null; end;
+  assert not kleon_erase_candidate(org, mate), 'someone who works here is never erased';
+  update kleon_candidates set left_on = current_date - 200, erase_after = current_date - 1 where id = mate;
+  assert not kleon_erase_candidate(other_org, mate), 'nor by another company';
+  assert kleon_erase_candidate(org, mate), 'someone who has left may be';
+  assert not exists (select 1 from kleon_evidence where candidate_id = mate) and not exists (select 1 from kleon_checks where candidate_id = mate), 'with every rating and check';
+  update kleon_candidates set job_id = job where id = person;
+  delete from kleon_jobs where id = job;
+  assert (select job_id is null and org_id = org from kleon_candidates where id = person), 'a deleted job leaves its people';
+
   -- Nothing is reachable with a public key.
   select count(*) into n from pg_tables where schemaname = 'public' and tablename like 'kleon\_%';
-  assert n = 26, format('26 tables, found %s', n);
+  assert n = 29, format('29 tables, found %s', n);
   for t in select tablename from pg_tables where schemaname = 'public' and tablename like 'kleon\_%' loop
     assert (select relrowsecurity from pg_class where oid = format('public.%I', t)::regclass), t || ' has row security';
     assert not has_table_privilege('anon', 'public.' || t, 'select') and not has_table_privilege('authenticated', 'public.' || t, 'select'), t || ' is private';

@@ -231,6 +231,39 @@ export async function kleonScenario(h: V2Harness) {
     await org('POST', `learning/${place.id}`, { action: 'remove' });
   });
 
+  await area('kleon: the team after the hire', async () => {
+    const job = need((await org('POST', 'jobs', { title: 'Picker', vacancy_id: K.vacancy, skills: [{ skill: 'safety', target: 75, course_id: null }, { skill: 'Lifting', target: 50, course_id: null }] })).body.job?.id, 'job');
+    await org('PUT', `jobs/${job}`, { title: 'Order picker', skills: [{ skill: 'safety', target: 75, course_id: null }, { skill: 'Lifting', target: 50, course_id: null }] });
+    const people = [{ name: 'Bekzod Old', phone: '+998907770011', locale: 'uz', job: 'order picker', started_on: shift(-400), lead_id: MEMBER(4) }, { name: 'Irina Old', phone: '+998907770012', locale: 'ru', job_id: job }];
+    eq('two who already worked here', (await org('POST', 'staff', { people })).body.added, 2);
+    eq('nobody is added twice', (await org('POST', 'staff', { people })).body.added, 0);
+    const list = (await org('GET', 'staff')).body, bekzod = need(list.people.find((row: any) => row.name === 'Bekzod Old'), 'colleague'), irina = need(list.people.find((row: any) => row.name === 'Irina Old')?.id, 'colleague');
+    ok('the one hired through Kleon is here too', list.people.some((row: any) => row.id === K.person && !row.added));
+    eq('a written job finds the described one', bekzod.job_id, job);
+    eq('the team is not a vacancy', (await org('GET', 'vacancies')).body.vacancies.some((row: any) => row.kind === 'team'), false);
+    await org('PATCH', `staff/${bekzod.id}`, { email: 'bekzod@example.uz' });
+    eq('a lead sees their own people only', (await org('GET', 'staff', undefined, { as: U.employee })).body.people.map((row: any) => row.id), [bekzod.id]);
+    await org('GET', `staff/${irina}`, undefined, { as: U.employee, expect: 404 });
+    await org('POST', `staff/${bekzod.id}/rate`, { skill: 'Lifting', level: 1 }, { as: U.employee, expect: 400, label: 'a low rating says why' });
+    await org('POST', `staff/${bekzod.id}/rate`, { skill: 'Lifting', level: 3, note: 'Bends the knees, checks the path.' }, { as: U.employee });
+    eq('a check goes to both', (await org('POST', 'staff-checks', { candidate_ids: [bekzod.id, irina], due_on: shift(3) })).body.sent, 2);
+    eq('one at a time', (await org('POST', 'staff-checks', { candidate_ids: [bekzod.id] })).body.skipped[0]?.why, 'open');
+    const page = (await org('GET', `staff/${bekzod.id}`)).body, key = String(page.link).split('/').pop()!;
+    await me('/consent', { adult: true, consent: true, locale: 'uz' }, 200, key);
+    const own = (await me('', undefined, 200, key)).body, check = need(own.own?.checks[0]?.id, 'check on the page');
+    eq('they read who rated them and why', [own.own.ratings[0]?.by_name, own.own.ratings[0]?.note], ['Supervisor Four', 'Bends the knees, checks the path.']);
+    await me(`/checks/${check}`, undefined, 200, key);
+    const { attempt } = (await me(`/checks/${check}`, { action: 'start' }, 200, key)).body;
+    await me(`/checks/${check}`, { action: 'submit', responses: Object.fromEntries(attempt.questions.map((row: any) => [row.id, row.type === 'true_false' ? false : 'a'])) }, 200, key);
+    const after = (await org('GET', `staff/${bekzod.id}`)).body;
+    eq('the map knows both skills', after.skills.map((row: any) => [row.skill, row.state]), [['safety', 'ready'], ['Lifting', 'ready']]);
+    await org('DELETE', `staff-checks/${(await org('GET', `staff/${irina}`)).body.checks[0].id}`);
+    await org('POST', `staff/${irina}/left`, { action: 'left', on: shift(0) });
+    await org('POST', `staff/${irina}/left`, { action: 'back' });
+    await org('DELETE', `jobs/${job}`);
+    eq('their results stay without the job', (await org('GET', `staff/${bekzod.id}`)).body.skills.length, 2);
+  });
+
   await area('kleon: plans', async () => {
     eq('six plans are on sale', (await call('GET', 'public/kleon/plans')).body.plans?.length, 6);
     eq('a contract covers the workspace', (await org('GET', 'plan')).body.cover?.by, 'contract');

@@ -144,6 +144,24 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
   await org(hr, 'POST', 'learning', { course_id: shelf.courses.find((row: Any) => row.id === jobs.shop.steps[0].ref).id, candidate_ids: [aziz.id], due_on: iso(9) });
   await course(aziz, jobs.shop.steps[0].ref, .9, 1);
 
+  // The company describes the warehouse job from its own tests and adds those who already work there.
+  go(-9, 10); const staff = await org(hr, 'GET', 'staff'), about = (title: string) => staff.drafts.find((row: Any) => row.title === title) ?? staff.drafts[0], sample = about(jobs.warehouse.title);
+  const { job } = await org(hr, 'POST', 'jobs', { title: sample.title, vacancy_id: sample.vacancy_id, skills: [...sample.skills, { skill: 'Forklift lanes', target: 75 }] });
+  const other = staff.drafts.find((row: Any) => row.vacancy_id !== sample.vacancy_id); if (other) await org(hr, 'POST', 'jobs', { title: other.title, vacancy_id: other.vacancy_id, skills: other.skills });
+  await org(hr, 'POST', 'staff', { people: ['Jamshid Turaev', 'Irina Kim', 'Shahnoza Ortiqova', 'Dilshod Rasulov', 'Akmal Yoqubov', 'Marina Tsoy'].map((name, index) => ({ name, phone: `+99893555${1200 + index * 37}`, job_id: job.id, lead_id: member(index % 3 ? 3 : 4), locale: index % 2 ? 'ru' : 'uz', started_on: iso(-900 + index * 140) })) });
+  const crew = (await org(hr, 'GET', 'staff')).people.filter((row: Any) => row.added), keyOf = (id: string) => db.rows('kleon_candidates').find((row) => row.id === id)!.access_key;
+  await org(hr, 'POST', 'staff-checks', { candidate_ids: crew.slice(0, 4).map((row: Any) => row.id), skills: sample.skills.map((row: Any) => row.skill), due_on: iso(3) }); await org(hr, 'POST', 'staff-checks', { candidate_ids: crew.slice(4).map((row: Any) => row.id), due_on: iso(3) });
+  for (const [index, row] of crew.entries()) {
+    if (index === 5) continue; // One has not opened the page yet.
+    const own = async (method: string, path: string, body?: unknown) => await call(null, method, `public/kleon/me/${keyOf(row.id)}${path}`, body);
+    go(-8 + index, 9 + index); await own('POST', '/consent', { adult: true, consent: true, locale: row.locale ?? 'uz' });
+    if (index === 4) continue; // And one has the check still to do.
+    const check = (await own('GET', '')).own.checks[0], { attempt } = await own('POST', `/checks/${check.id}`, { action: 'start' }), kept = db.rows('kleon_attempts').find((one) => one.id === attempt.id)!;
+    const good = [.95, .8, .6, .9][index], responses = Object.fromEntries((kept.questions as Any[]).map(({ id, type, item, answer }, at) => { const right = ((at * 7 + index * 3) % 10) / 10 < good; return [id, type === 'numeric' ? answer.value + (right ? 0 : 10) : type === 'true_false' ? answer.value === right : type === 'ordering' ? right ? answer.order : [...answer.order].reverse() : type === 'multi_choice' ? right ? answer.correct : [answer.correct[0]] : type === 'scenario' ? Object.entries(answer.scores as Record<string, number>).sort((a, b) => right ? b[1] - a[1] : a[1] - b[1])[0][0] : right ? answer.correct?.[0] ?? answer.accept?.[0] : item.options?.find((one: Any) => !answer.correct.includes(one.id)).id ?? 'x']; }));
+    clock.now = new Date(clock.now!.getTime() + 6 * 60_000); await own('POST', `/checks/${check.id}`, { action: 'submit', responses });
+  }
+  go(-3, 16); for (const [index, level, note] of [[0, 4, 'Showed two new colleagues the lanes without being asked.'], [1, 3, 'Waited for the driver to look before crossing, every time.'], [2, 2, 'Crossed behind a moving forklift once. We walked the lanes together.']] as const) await org(boss, 'POST', `staff/${crew[index].id}/rate`, { skill: 'Forklift lanes', level, note }).catch(() => org(hr, 'POST', `staff/${crew[index].id}/rate`, { skill: 'Forklift lanes', level, note }));
+
   // Two more finished stories: one no, with a question back, and one who left.
   go(-27); const malika = await apply(1, 'warehouse'); await study(malika, 'warehouse', .25);
   go(-26); await org(hr, 'POST', `candidates/${malika.id}/decision`, { outcome: 'reject', reasons: 'Most safety answers were wrong, and the work is beside moving forklifts. You are welcome to learn the lesson again and apply in a month.' });

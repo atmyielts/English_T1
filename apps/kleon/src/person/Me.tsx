@@ -33,10 +33,12 @@ export function Now({ page, id }: { page: PersonPage; id: string }) {
     title = sent ? 'me.now.offer' : late ? 'me.now.offer.late' : 'me.now.offer.wait'; text = sent ? t('me.now.offer.text', { when: offer!.expires_at ? moment(offer!.expires_at) : '' }) : late ? t('me.now.offer.late.text') : t('me.now.offer.wait.text', { company });
     if (sent) action = <Go to={`/c/${id}/my/offer`} tone="main" arrow>{t('me.offer')}</Go>;
   } else if (stage === 'contract') { title = 'me.now.contract'; text = <>{t('me.now.contract.text')}{offer?.briefing_on && <> {t('contract.briefing')}: {day(offer.briefing_on)}.</>}</>; }
+  else if (page.left_on) { title = 'staff.left'; text = t('staff.left.text'); }
+  else if (page.added) { title = 'staff.now'; text = t('staff.now.text'); }
   else if (stage === 'hired') { title = 'me.now.hired'; text = t(page.plan ? 'me.now.hired.text' : 'me.now.hired.wait'); }
   else if (stage === 'rejected') { title = 'me.now.rejected'; text = t('me.now.rejected.text', { company }); }
   else if (stage === 'withdrawn') { title = 'me.now.withdrawn'; text = t('me.now.withdrawn.text'); }
-  return <section className={cx('now', stage)} aria-labelledby="now"><div><p className="now-hello">{t('me.hello', { name: page.person.name })}</p><h1 id="now">{t(title)}</h1><p>{text}</p>{action}</div></section>;
+  return <section className={cx('now', stage)} aria-labelledby="now"><div><p className="now-hello">{t('me.hello', { name: page.person.name })}</p><h1 id="now">{t(title, { company })}</h1><p>{text}</p>{action}</div></section>;
 }
 
 function Slots({ id, meet, close, act, send }: { id: string; meet: Meet; close: () => void; act: Acting; send: Post }) {

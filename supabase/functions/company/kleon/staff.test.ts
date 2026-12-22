@@ -1,5 +1,5 @@
 import { assert, assertEquals } from 'jsr:@std/assert@1';
-import { levelsOf, stateOf } from './evidence.ts';
+import { levelsOf, stateOf } from './levels.ts';
 import { routes } from '../kleon.ts';
 import { FakeDb, testHandler } from '../testing.ts';
 import { KLEON_PLANS, KLEON_PRODUCT_ID } from '../../../../packages/company-core/src/kleon-plans.ts';
@@ -175,4 +175,14 @@ Deno.test('kleon staff: adding people needs a plan, whatever its size', async ()
   await world.org('POST', 'staff', { body: { people: TWO }, expect: 402 });
   world.db.rows('entitlements').push({ id: 'e1', user_id: HR, resource_type: 'product', resource_id: KLEON_PRODUCT_ID, is_active: true, source: 'admin', starts_at: null, ends_at: null, value: { plan_id: plan.id } });
   assertEquals((await world.org('POST', 'staff', { body: { people: TWO } })).added, 2);
+});
+
+Deno.test('kleon staff: without a choice a check asks first about what nobody has looked at', async () => {
+  const { org, library, page } = setup(), vacancy = await library(), draft = (await org('GET', 'staff')).drafts[0];
+  const { job } = await org('POST', 'jobs', { body: { title: 'Picker', vacancy_id: vacancy, skills: draft.skills } });
+  const { id } = await org('POST', 'staff', { body: { people: [{ ...TWO[0], job: null, job_id: job.id }] } }), me = page(id);
+  await me('/consent', { adult: true, consent: true, locale: 'en' });
+  await org('POST', `staff/${id}/rate`, { body: { skill: 'safety', level: 3 } });
+  await org('POST', 'staff-checks', { body: { candidate_ids: [id] } });
+  assertEquals((await me()).own.checks[0].skills, ['counting', 'safety']);
 });

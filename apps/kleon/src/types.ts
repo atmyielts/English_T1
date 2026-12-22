@@ -3,8 +3,9 @@
 import type { About, ApplicationForm, Check, Competency, CourseSection, FieldId, FormPhase, FormQuestion, HiringStep, Locale, OnboardingItem, Option, Profile, QuestionItem, QuestionType, Stage, Stop, TestSkill, Words } from '../../../supabase/functions/company/kleon/model.ts';
 import type { Frozen, TestResult } from '../../../supabase/functions/company/kleon/score.ts';
 import type { Block } from '../../../supabase/functions/company/kleon/model.ts';
+import type { EvidenceKind, Level, SkillState } from '../../../supabase/functions/company/kleon/levels.ts';
 import type { Learnt, LearntReport } from '../../../supabase/functions/company/kleon/learn.ts';
-export type { ApplicationForm, Check, CourseSection, FieldId, FormPhase, FormQuestion, Learnt, LearntReport, Profile, Stop };
+export type { ApplicationForm, Check, EvidenceKind, Level, SkillState, CourseSection, FieldId, FormPhase, FormQuestion, Learnt, LearntReport, Profile, Stop };
 export type { About, Block, Competency, Frozen, HiringStep, Locale, OnboardingItem, Option, QuestionItem, QuestionType, Stage, TestResult, TestSkill, Words };
 
 export type Channel = 'telegram' | 'sms' | 'email';
@@ -44,7 +45,25 @@ export interface CourseShort { id: string; title: Words; summary: Words; minutes
 export interface QuizMark { passed: boolean; percent: number; review: { id: string; right: boolean; explain: Words | null }[] }
 export interface Paper { code: string; company: Brand; name: string; title: Words; minutes: number; issued_on: string; expires_on: string | null; expired: boolean }
 
+export interface SkillRow { skill: string; target: number | null; state: SkillState | null; course_id: string | null; level: Level | null }
+export interface OwnSkills { job: string | null; skills: SkillRow[]; ratings: { skill: string; percent: number; note: string | null; by_name: string | null; at: string }[]; checks: { id: string; minutes: number; due_on: string | null; skills: string[] }[] }
+
+/** The team: everyone hired, through Kleon or added by the company. */
+export interface Job { id: string; title: string; skills: { skill: string; target: number; course_id: string | null }[] }
+export interface StaffRow {
+  id: string; name: string | null; phone: string | null; added: boolean; job_id: string | null; place: string; department_id: string | null; lead_id: string | null; lead: string | null; started_on: string | null; left_on: string | null; opened: boolean; first_days: boolean;
+  levels: Record<string, Level>; check: { due_on: string | null } | null; learning: string[]; late: number; papers: number; ran_out: number;
+}
+export interface StaffPage { people: StaffRow[]; jobs: Job[]; drafts: { vacancy_id: string; title: string; skills: Job['skills'] }[]; courses: { id: string; title: Words; skills: string[] }[]; bank: Record<string, number>; may: { edit: boolean; teach: boolean } }
+export interface StaffFile {
+  person: { id: string; name: string | null; phone: string | null; email: string | null; locale: Locale; channel: Channel; job_id: string | null; department_id: string | null; lead_id: string | null; started_on: string | null; left_on: string | null; erase_after: string | null; opened: boolean };
+  added: boolean; place: string; link: string; plan: { id: string; status: string; starts_on: string } | null; job: { id: string; title: string } | null; skills: SkillRow[]; requests: Request[]; courses: CourseShort[];
+  history: { id: string; skill: string; kind: EvidenceKind; percent: number; note: string | null; by_name: string | null; at: string }[];
+  checks: { id: string; skills: string[]; minutes: number; due_on: string | null; asked_name: string | null; done_at: string | null; created_at: string; started: boolean; percent: number | null }[]; may: { edit: boolean; rate: boolean; teach: boolean };
+}
+
 export interface PersonPage {
+  added: boolean; left_on: string | null; own: OwnSkills;
   company: Brand | null; vacancy: Front; person: { name: string; phone: string; email: string | null; locale: Locale; channel: Channel }; consented: boolean; notice: Notice;
   stage: Stage; stage_at: string; applied_at: string;
   steps: { id: string; kind: HiringStep['kind']; title: Words; minutes: number | null; state: 'done' | 'open' | 'later'; recheck: boolean; page: number | null; course?: string | null }[]; courses: CourseShort[];
@@ -83,6 +102,8 @@ export interface Attempt {
   started_at: string; submitted_at: string | null; questions?: Frozen[]; responses?: Record<string, unknown>;
 }
 export interface PersonFile {
+  /** Someone the company added itself: they have no application, only a page in the team. */
+  added?: boolean;
   form: ApplicationForm; candidate: PersonRow; link: string; overdue_hours: number; vacancy: { id: string; title: string; steps: HiringStep[]; currency: string; onboarding_programme_id: string | null; about: About };
   progress: { step_id: string; status: 'started' | 'done'; started_at: string; finished_at: string | null; data: { learnt?: Learnt; report?: LearntReport } }[]; courses: (CourseShort & { items: { id: string; kind: 'lesson' | 'quiz'; title: Words; done: boolean; tries: number | null; percent: number | null; report: LearntReport | null }[] })[]; attempts: Attempt[]; interviews: Interview[];
   decisions: { id: string; outcome: 'offer' | 'reject' | 'hold'; reasons: string; decided_name: string | null; created_at: string }[]; offers: Offer[]; messages: Message[]; events: HistoryEvent[]; requests: Request[];
@@ -117,7 +138,7 @@ export interface Library { courses: Course[]; lessons: Lesson[]; questions: Bank
 
 export interface WaitingApproval { id: string; subject: 'vacancy' | 'offer'; asked_by: string | null; created_at: string; vacancy?: Pick<Vacancy, 'id' | 'title' | 'about' | 'headcount' | 'target_date' | 'budget' | 'currency'>; offer?: Offer; candidate?: { id: string; name: string | null } }
 export interface Home {
-  access: { hr: boolean; vacancies: boolean; plans: boolean }; counts: { open: number; active: number; overdue: number; hired_30: number }; stages: Record<string, number>;
+  access: { hr: boolean; vacancies: boolean; plans: boolean; leads: boolean }; counts: { open: number; active: number; overdue: number; hired_30: number }; stages: Record<string, number>;
   todo: { approvals: WaitingApproval[]; messages: number; requests: { id: string; candidate_id: string; kind: Request['kind']; due_at: string; name: string | null }[]; asked: { id: string; candidate_id: string; starts_at: string; name: string | null }[]; review: number; decision: number; confirm: number; late_items: number };
   vacancies: { id: string; title: string; status: Vacancy['status']; headcount: number; target_date: string | null; progress: Progress }[]; suggestions: { code: string; values: Record<string, string | number>; to: string }[]; fresh: boolean;
 }

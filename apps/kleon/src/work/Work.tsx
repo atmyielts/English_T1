@@ -9,7 +9,7 @@ import { Link, matchPath, navigate } from '../router.tsx';
 import { useSession } from '../session.tsx';
 import { Signed } from '../site/account.tsx';
 import { Language, LanguageRow } from '../site/Language.tsx';
-import type { Home as HomeData, Team } from '../types.ts';
+import type { Home as HomeData, Team as TeamData } from '../types.ts';
 import { Button, cx, useLoad, Wait } from '../ui.tsx';
 import { Icon, type IconName } from './icons.tsx';
 import { useWork, WorkContext } from './parts.tsx';
@@ -18,6 +18,7 @@ const Home = lazy(() => import('./Home.tsx'));
 const People = lazy(() => import('./People.tsx')), Person = lazy(() => import('./Person.tsx'));
 const Vacancies = lazy(() => import('./Vacancies.tsx')), Vacancy = lazy(() => import('./Vacancy.tsx'));
 const Interviews = lazy(() => import('./Interviews.tsx')), Interview = lazy(() => import('./Interview.tsx'));
+const Team = lazy(() => import('./Team.tsx')), Colleague = lazy(() => import('./Colleague.tsx'));
 const Learning = lazy(() => import('./Learning.tsx'));
 const Messages = lazy(() => import('./Messages.tsx'));
 const FirstDays = lazy(() => import('./FirstDays.tsx')), Plan = lazy(() => import('./Plan.tsx'));
@@ -29,6 +30,7 @@ const AREAS: readonly (readonly [string, (params: Record<string, string>) => Rea
   ['vacancies', () => <Vacancies/>], ['vacancies/:id', ({ id }) => <Vacancy key={id} id={id}/>],
   ['interviews', () => <Interviews/>], ['interviews/:id', ({ id }) => <Interview key={id} id={id}/>],
   ['messages', () => <Messages/>], ['first-days', () => <FirstDays/>], ['first-days/:id', ({ id }) => <Plan key={id} id={id}/>],
+  ['team', () => <Team view="people"/>], ['team/map', () => <Team view="map"/>], ['team/jobs', () => <Team view="jobs"/>], ['team/:id', ({ id }) => <Colleague key={id} id={id}/>],
   ['learning', () => <Learning/>],
   ['library', () => <Library/>], ['library/:kind/:id/results', ({ kind, id }) => <LibraryResults key={id} kind={kind} id={id}/>], ['library/:kind/:id', ({ kind, id }) => <Editor key={`${kind}/${id}`} kind={kind} id={id}/>],
   ['numbers', () => <Numbers/>], ['settings', () => <Settings/>],
@@ -39,7 +41,7 @@ export default function Work({ org, path }: { org: string; path: string }) {
 }
 
 function Open({ id, path }: { id: string; path: string }) {
-  const { t } = useSpeak(), place = useLoad<Workspace>(`orgs/${encodeURIComponent(id)}`), team = useLoad<Team>(`orgs/${encodeURIComponent(id)}/kleon/team`), home = useLoad<HomeData>(`orgs/${encodeURIComponent(id)}/kleon/home`), first = useRef(true);
+  const { t } = useSpeak(), place = useLoad<Workspace>(`orgs/${encodeURIComponent(id)}`), team = useLoad<TeamData>(`orgs/${encodeURIComponent(id)}/kleon/team`), home = useLoad<HomeData>(`orgs/${encodeURIComponent(id)}/kleon/home`), first = useRef(true);
   // Counts in the menu follow the work: fresh on every change of page.
   useEffect(() => { if (first.current) first.current = false; else void home.reload(); }, [path]);
   if (!place.data || !team.data) return <div className="work w-wait"><Wait of={place.error ? place : { ...team, data: place.data && team.data }}/></div>;
@@ -66,7 +68,7 @@ function Frame({ path, children }: { path: string; children: ReactNode }) {
   const todo = home.data?.todo, area = path.split('/')[0];
   const items = ([
     ['', 'home', 'w.nav.home', true], ['people', 'people', 'w.nav.people', pipeline], ['vacancies', 'vacancies', 'w.nav.vacancies', pipeline], ['interviews', 'interviews', 'w.nav.interviews', true, todo?.asked.length],
-    ['messages', 'messages', 'w.nav.messages', pipeline, todo?.messages], ['first-days', 'days', 'w.nav.days', pipeline || Boolean(home.data?.access.plans), (todo?.confirm ?? 0)], ['learning', 'learning', 'w.nav.learning', pipeline], ['library', 'library', 'w.nav.library', lead], ['numbers', 'numbers', 'w.nav.numbers', pipeline], ['settings', 'settings', 'w.nav.settings', hr],
+    ['messages', 'messages', 'w.nav.messages', pipeline, todo?.messages], ['first-days', 'days', 'w.nav.days', pipeline || Boolean(home.data?.access.plans), (todo?.confirm ?? 0)], ['team', 'team', 'w.nav.team', hr || pipeline || Boolean(home.data?.access.leads)], ['learning', 'learning', 'w.nav.learning', pipeline], ['library', 'library', 'w.nav.library', lead], ['numbers', 'numbers', 'w.nav.numbers', pipeline], ['settings', 'settings', 'w.nav.settings', hr],
   ] as [string, IconName, Key, boolean, number?][]).filter((row) => row[3]);
   const link = ([at, icon, text, , count]: (typeof items)[number], close = false) => <Link key={at || 'home'} to={to(at)} aria-current={area === at ? 'page' : undefined} onClick={close ? () => sheet.current?.close() : undefined}><Icon name={icon}/><span>{t(text)}</span>{count ? <b>{count > 99 ? '99+' : count}</b> : null}</Link>;
   const most = me && me.workspaces.length > 1, foot = <div className="w-who"><p><strong>{member?.full_name ?? me?.user.email}</strong><small>{member ? code('role', member.role) : 'Schood'}</small></p><Button small onClick={() => void signOut()}>{t('w.signout')}</Button></div>;
