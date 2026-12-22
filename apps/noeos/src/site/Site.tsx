@@ -1,14 +1,15 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { Suspense, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { address, LOCALES, SITE, type PublicPage } from '../address';
 import { Plans } from '../app/Plans';
 import { groupsOf, ways } from '../app/ways';
-import { A } from '../go';
+import { A, go } from '../go';
 import { packList } from '../packs';
 import { Brand, Icon } from '../parts';
 import { choose } from '../reader';
 import { many, speaking, t } from '../say';
 import { Begin, Home } from './Landing';
-import { titleOf } from './head';
+import { subjectOf, titleOf, wayAt } from './head';
+import { Subject } from './Subject';
 import { Tools } from './late';
 import '../app/app.css';
 import '../app/room.css';
@@ -16,6 +17,8 @@ import './site.css';
 import './pages.css';
 
 const to = (p: string) => address(p, speaking()), names = { en: 'English', ru: 'Русский', uz: 'O‘zbekcha' };
+/** The same page in another language: by its two letters at the top of every page, by name at the end. */
+const Tongues = ({ path, brief }: { path: string; brief?: boolean }) => <div className={brief ? 'tongues' : 'seg'} role="group" aria-label={t('Language')}>{LOCALES.map((l) => <a key={l} href={address(path, l)} hrefLang={l} lang={l} aria-label={brief ? names[l] : undefined} aria-current={speaking() === l ? 'true' : undefined} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); void choose(l); }}>{brief ? l.toUpperCase() : names[l]}</a>)}</div>;
 const nav: [PublicPage, string][] = [['/ways', 'Ways'], ['/subjects', 'Subjects'], ['/tools', 'Tools'], ['/prices', 'Prices']];
 
 /** Every public page: the same top, the same end, and one thing in between. */
@@ -26,26 +29,26 @@ export function Site({ path }: { path: PublicPage | string }) {
     void import('lenis').then(({ default: Lenis }) => { if (gone) return; const l = new Lenis({ lerp: .11, anchors: true, prevent: (n: Element) => !!n.closest('dialog, textarea') }); let f = requestAnimationFrame(function run(time) { l.raf(time); f = requestAnimationFrame(run); }); stop = () => { cancelAnimationFrame(f); l.destroy(); }; }); return () => { gone = true; stop(); };
   }, [path]);
   return <div className="site">
-    <header className={`site-top${path === '/' ? '' : ' plain'}`}><A href={to('/')} aria-label={t('Noeos home')}><Brand by /></A><nav aria-label={t('Main')}>{nav.map(([p, name]) => <A key={p} href={to(p)} aria-current={p === path ? 'page' : undefined}>{t(name)}</A>)}<A href="/desk" className="btn small">{t('My desk')}</A><details className="site-menu" onClick={(e) => { if ((e.target as HTMLElement).closest('a')) e.currentTarget.open = false; }}><summary aria-label={t('Menu')}><Icon name="menu" /></summary><div>{[...nav, ['/questions', 'Questions'] as [PublicPage, string]].map(([p, name]) => <A key={p} href={to(p)}>{t(name)}</A>)}</div></details></nav></header>
-    <main key={path}>{path === '/ways' ? <Ways /> : path === '/subjects' ? <Subjects /> : path === '/tools' ? <Tools /> : path === '/prices' ? <Prices /> : path === '/questions' ? <Questions /> : path === '/privacy' ? <Privacy /> : <Home />}</main>
+    <header className={`site-top${path === '/' ? '' : ' plain'}`}><A href={to('/')} aria-label={t('Noeos home')}><Brand by /></A><nav aria-label={t('Main')}>{nav.map(([p, name]) => <A key={p} href={to(p)} aria-current={p === path ? 'page' : undefined}>{t(name)}</A>)}<Tongues path={path} brief /><A href="/desk" className="btn small">{t('My desk')}</A><details className="site-menu" onClick={(e) => { if ((e.target as HTMLElement).closest('a')) e.currentTarget.open = false; }}><summary aria-label={t('Menu')}><Icon name="menu" /></summary><div><A href="/desk">{t('My desk')}</A>{[...nav, ['/questions', 'Questions'] as [PublicPage, string]].map(([p, name]) => <A key={p} href={to(p)}>{t(name)}</A>)}</div></details></nav></header>
+    <main key={path.startsWith('/ways/') ? '/ways' : path}>{wayAt(path) || path === '/ways' ? <Ways id={wayAt(path)?.id} /> : subjectOf(path) ? <Suspense fallback={<div style={{ minHeight: '100dvh' }} />}><Subject id={subjectOf(path)!.id} /></Suspense> : /^\/(ways|subjects)\//.test(path) ? <Head title={t('This page isn’t here')} say=""><A className="btn" href={to('/subjects')}>{t('Subjects')}</A></Head> : path === '/subjects' ? <Subjects /> : path === '/tools' ? <Tools /> : path === '/prices' ? <Prices /> : path === '/questions' ? <Questions /> : path === '/privacy' ? <Privacy /> : <Home />}</main>
     <footer className="site-end"><div><Brand by /><p>{t('Noeos is part of Schood.')}</p></div><nav aria-label={t('Pages')}>{nav.map(([p, name]) => <A key={p} href={to(p)}>{t(name)}</A>)}<A href={to('/questions')}>{t('Questions')}</A><A href={to('/privacy')}>{t('Privacy')}</A><a href="https://schood.online">Schood</a></nav>
-      <div className="seg" role="group" aria-label={t('Language')}>{LOCALES.map((l) => <a key={l} href={address(path, l)} hrefLang={l} aria-current={speaking() === l ? 'true' : undefined} onClick={(e) => { e.preventDefault(); void choose(l); }}>{names[l]}</a>)}</div></footer>
+      <Tongues path={path} /></footer>
   </div>;
 }
 
 export const Head = ({ title, say, children }: { title: string; say: string; children?: ReactNode }) => <section className="page-head"><h1>{title}</h1><div><p>{say}</p>{children}</div></section>;
 export const End = ({ title }: { title: string }) => <section className="end"><h2>{title}</h2><Begin label={t('What will you start with?')} /></section>;
 
-function Ways() {
-  const [w, setW] = useState('exam'), way = ways.find((x) => x.id === w)!;
-  return <><Head title={t('A way through, for what you are learning')} say={t('A language, a proof and a piece of music are not learned the same way. Pick one. Noeos knows which stage you are in and what an ordinary day looks like.')} />
-    <section className="ways-page"><div className="ways-list">{groupsOf.map((g) => <div key={g}><h2>{t(g)}</h2><ul>{ways.filter((x) => x.group === g && !x.hidden).map((x) => <li key={x.id}><button aria-pressed={x.id === w} onClick={() => setW(x.id)}>{t(x.name)}</button></li>)}</ul></div>)}</div>
+function Ways({ id }: { id?: string }) {
+  const w = id ?? 'exam', way = ways.find((x) => x.id === w)!;
+  return <><Head title={id ? t(way.name) : t('A way through, for what you are learning')} say={id ? t(way.when) : t('A language, a proof and a piece of music are not learned the same way. Pick one. Noeos knows which stage you are in and what an ordinary day looks like.')} />
+    <section className="ways-page"><div className="ways-list">{groupsOf.map((g) => <div key={g}><h2>{t(g)}</h2><ul>{ways.filter((x) => x.group === g && !x.hidden).map((x) => <li key={x.id}><a href={to(`/ways/${x.id}`)} aria-current={x.id === w ? 'true' : undefined} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); const y = scrollY; go(to(`/ways/${x.id}`), { quiet: true }); scrollTo(0, y); }}>{t(x.name)}</a></li>)}</ul></div>)}</div>
       <article className="way-sheet" key={w} aria-live="polite"><h2>{t(way.name)}</h2><p>{t(way.what)}</p><ol>{way.stages.map((s, i) => <li key={s.name} style={{ animationDelay: `${i * 45}ms` }}><strong>{t(s.name)}</strong><span>{t(s.do)}</span><em>{s.day.map((d) => t(d.do)).join('. ')}.</em></li>)}</ol><A className="btn" href={`/new?way=${way.id}`}>{t('Learn this way')}<Icon name="arrow" /></A></article></section>
     <End title={t('Pull up a chair')} /></>;
 }
 function Subjects() {
   return <><Head title={t('Subjects that are ready when you are')} say={t('Every one has a map of what comes before what, short explanations, and problems made fresh each time. Open one and it becomes your own: change any word of it.')} />
-    <section className="subjects">{packList.map((p) => <article key={p.id}><h2>{t(p.name)}</h2><p>{t(p.what)}</p><dl><div><dt>{t('Ideas')}</dt><dd>{p.ideas}</dd></div><div><dt>{t('With endless problems')}</dt><dd>{p.endless}</dd></div><div><dt>{t('About')}</dt><dd>{many(p.hours, 'hour', 'hours')}</dd></div></dl><A className="btn" href={`/new?pack=${p.file}`}>{t('Open it')}<Icon name="arrow" /></A></article>)}</section>
+    <section className="subjects">{packList.map((p) => <article key={p.id}><h2><A href={to(`/subjects/${p.id}`)}>{t(p.name)}</A></h2><p>{t(p.what)}</p><dl><div><dt>{t('Ideas')}</dt><dd>{p.ideas}</dd></div><div><dt>{t('With endless problems')}</dt><dd>{p.endless}</dd></div><div><dt>{t('About')}</dt><dd>{many(p.hours, 'hour', 'hours')}</dd></div></dl><div className="told-do"><A className="btn" href={`/new?pack=${p.file}`}>{t('Open it')}<Icon name="arrow" /></A><A className="btn clear" href={to(`/subjects/${p.id}`)}>{t('What is inside')}</A></div></article>)}</section>
     <End title={t('Or bring your own')} /></>;
 }
 function Prices() {

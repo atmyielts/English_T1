@@ -61,7 +61,9 @@ export const UpdatesButton: React.FC = () => {
     const marketingUnread = marketingIds.reduce((sum, id) => (seenIds.has(id) ? sum : sum + 1), 0);
     const announcementUnread = announcements.reduce((sum, item) => {
       const key = platformAnnouncementUpdateKey(item.id);
-      if (accessToken) return item.is_read ? sum : sum + 1;
+      // The account may not have this one yet: what was shown in this browser counts as read too. An update
+      // that was changed after it was read (it has read_at, but is not read) is news again.
+      if (accessToken) return item.is_read || (!item.read_at && seenIds.has(key)) ? sum : sum + 1;
       return seenIds.has(key) ? sum : sum + 1;
     }, 0);
     const count = marketingUnread + announcementUnread;

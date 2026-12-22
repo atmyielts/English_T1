@@ -6,6 +6,7 @@ import { Grow, Icon } from '../parts';
 import { speaking, t } from '../say';
 import { Depth } from '../depth';
 import { packList } from '../packs';
+import { Silk } from './Silk';
 import { tools as first } from '../tools/first';
 import type { Tool } from '../tools/types';
 import type { Problem } from '../engine/types';
@@ -92,7 +93,7 @@ const Subjects = () => <section className="opens"><h2>{t('Open a whole subject')
 export function Home() {
   const to = (p: string) => address(p, speaking());
   return <>
-    <section className="hero"><div className="hero-words"><h1>{t('A quiet place to learn anything')}</h1><p>{t('Bring a book, a film or a question. Noeos sets the table.')}</p><Begin /></div><div className="hero-stage"><Show /></div></section>
+    <section className="hero"><Silk /><div className="hero-words"><h1>{t('A quiet place to learn anything')}</h1><p>{t('Bring a book, a film or a question. Noeos sets the table.')}</p><Begin /></div><div className="hero-stage"><Show /></div></section>
     <Try />
     <Never />
     <section className="notes"><h2>{t('Notes keep what you wrote. Noeos finds out what you know.')}</h2><ul>{([['It remembers your mistakes', 'By their cause, not by the page. A mistake closes when you get two fresh problems right on different days.'], ['It counts forward to your day', 'You see what you will still know on the date, and which half hour today would change it most.'], ['It knows what stands on what', 'You miss a discriminant because the squares under it are shaky. So you start one step earlier.'], ['It asks when you are about to forget', 'Not before, when it is a waste, and not after, when it is a pity.']] as const).map(([a, b]) => <li key={a}><strong>{t(a)}</strong><span>{t(b)}</span></li>)}</ul><p>{t('All of it is worked out from your own answers, by rules you can follow. No AI needed.')}</p></section>
