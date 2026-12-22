@@ -1,0 +1,196 @@
+{
+ "id": "video-course",
+ "group": "make",
+ "minutes": 40,
+ "length": { "en": "as long as the lessons you choose, plus a week", "ru": "сколько займут выбранные уроки, плюс неделя", "uz": "tanlagan darslaringiz qancha bo‘lsa, shuncha va yana bir hafta" },
+ "name": { "en": "A course you actually finish", "ru": "Курс, который вы закончите", "uz": "Oxiriga yetkaziladigan kurs" },
+ "what": {
+  "en": "You choose the lessons you need, stop the video before each answer to guess it, write notes only afterwards, and make something of your own alongside.",
+  "ru": "Вы выбираете нужные уроки, останавливаете видео перед ответом и угадываете его, записи делаете только после, а рядом ведёте свою работу.",
+  "uz": "Kerakli darslarni tanlaysiz, javobdan oldin videoni to‘xtatib, o‘zingiz taxmin qilasiz, yozuvni faqat keyin qilasiz va yonma-yon o‘z ishingizni yaratasiz."
+ },
+ "when": {
+  "en": "You have bought three courses, and in each one you are at lesson four.",
+  "ru": "У вас куплено три курса, и в каждом вы на четвёртом уроке.",
+  "uz": "Uchta kurs sotib olgansiz va har birida to‘rtinchi darsda turibsiz."
+ },
+ "for": [
+  { "en": "Editing photographs", "ru": "Обработка фотографий", "uz": "Suratlarni tahrirlash" },
+  { "en": "Bookkeeping", "ru": "Бухгалтерский учёт", "uz": "Buxgalteriya hisobi" },
+  { "en": "Machine learning", "ru": "Машинное обучение", "uz": "Mashinali o‘qitish" },
+  { "en": "Baking bread", "ru": "Выпечка хлеба", "uz": "Non yopish" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Choose, then begin", "ru": "Сначала выбрать, потом начать", "uz": "Avval tanlash, keyin boshlash" },
+   "do": {
+    "en": "Go down the list of lessons and take only those you need now. A course is made for everybody, so some of it is not for you. Then choose something of your own to make with it.",
+    "ru": "Пройдите по списку уроков и возьмите только те, что нужны сейчас. Курс сделан для всех, значит, часть его не для вас. Потом решите, что своё вы с ним сделаете.",
+    "uz": "Darslar ro‘yxatini ko‘rib chiqing va faqat hozir keraklilarini oling. Kurs hamma uchun qilingan, demak, bir qismi sizga mo‘ljallanmagan. Keyin uning yordamida o‘zingiz nima yaratishingizni hal qiling."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Sort the list of lessons", "ru": "Разобрать список уроков", "uz": "Darslar ro‘yxatini saralash" }, "to": "page" },
+    { "do": { "en": "Find out what you know already", "ru": "Проверить, что вы уже знаете", "uz": "Nimalarni allaqachon bilishingizni tekshirish" }, "to": "first" }
+   ]
+  },
+  {
+   "name": { "en": "A hand on the pause button", "ru": "Рука на паузе", "uz": "Qo‘lingiz pauzada tursin" },
+   "do": {
+    "en": "A good teacher makes everything look easy, and it is easy to take that for your own skill. Stop before the answer and say what comes next. If you guess wrong, you will listen much more closely.",
+    "ru": "У хорошего преподавателя всё выглядит легко, и эту лёгкость просто принять за своё умение. Останавливайте видео перед ответом и говорите, что будет дальше. Если не угадали, слушать станете гораздо внимательнее.",
+    "uz": "Yaxshi o‘qituvchining qo‘lida hammasi oson ko‘rinadi va bu osonlikni o‘z mahoratingiz deb o‘ylab qolish hech gap emas. Javobdan oldin to‘xtating va keyin nima bo‘lishini ayting. Topa olmasangiz, davomini ancha diqqat bilan tinglaysiz."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Watch one lesson and stop it three times to guess", "ru": "Посмотреть один урок и трижды остановить, чтобы угадать", "uz": "Bitta darsni ko‘rib, taxmin qilish uchun uch marta to‘xtatish" } },
+    { "do": { "en": "Screen off, write the lesson from memory", "ru": "Выключить экран и записать урок по памяти", "uz": "Ekranni o‘chirib, darsni yoddan yozish" }, "to": "close" },
+    { "do": { "en": "Use today’s lesson in your own work", "ru": "Применить сегодняшний урок в своей работе", "uz": "Bugungi darsni o‘z ishingizda qo‘llash" } }
+   ]
+  },
+  {
+   "name": { "en": "Your own, without the teacher", "ru": "Своё, без преподавателя", "uz": "O‘zingizniki, o‘qituvchisiz" },
+   "do": {
+    "en": "Take your own work to the end with the videos closed. Where you want to open a lesson again, first try for five minutes, then watch only that minute.",
+    "ru": "Доведите свою работу до конца с закрытыми видео. Если тянет открыть урок, сначала пять минут попробуйте сами, а потом посмотрите только нужное место.",
+    "uz": "Videolarni yopib, ishingizni oxiriga yetkazing. Darsni qayta ochgingiz kelsa, avval besh daqiqa o‘zingiz urinib ko‘ring, keyin faqat kerakli joyini ko‘ring."
+   },
+   "until": { "by": "days", "n": 5 },
+   "day": [
+    { "do": { "en": "Do the next piece of your own work", "ru": "Сделать следующую часть своей работы", "uz": "O‘z ishingizning keyingi qismini qilish" }, "to": "page" },
+    { "do": { "en": "Bring back what is due today", "ru": "Вспомнить то, что пришло на сегодня", "uz": "Bugunga kelganlarini eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Close the course", "ru": "Закрыть курс", "uz": "Kursni yopish" },
+   "do": {
+    "en": "Decide that it is over. A course is finished when you can do without it what you came for, not when every video has a tick.",
+    "ru": "Решите, что курс закончен. Он пройден, когда вы без него умеете то, за чем пришли, а не когда у каждого видео стоит галочка.",
+    "uz": "Kurs tugaganini o‘zingiz hal qiling. U har bir video yonida belgi turganda emas, nima uchun kelgan bo‘lsangiz, shuni usiz qila olganingizda tugaydi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Show or tell what you can do now", "ru": "Показать или рассказать, что вы теперь умеете", "uz": "Endi nima qila olishingizni ko‘rsatish yoki aytib berish" }, "to": "explain" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "Which lessons I need", "ru": "Какие уроки мне нужны", "uz": "Menga qaysi darslar kerak" },
+   "put": [
+    { "en": "I came to this course to be able to … Which lessons lead there?", "ru": "Этот курс нужен мне, чтобы научиться … Какие уроки к этому ведут?", "uz": "Bu kursga … o‘rganish uchun keldim. Qaysi darslar shunga olib boradi?" },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Lesson", "ru": "Урок", "uz": "Dars" },
+       { "en": "What I could do after it", "ru": "Что я смогу после него", "uz": "Undan keyin nima qila olaman" },
+       { "en": "Now, later or not at all", "ru": "Сейчас, потом или совсем нет", "uz": "Hozir, keyin yoki umuman kerak emas" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "My own work alongside", "ru": "Моя работа рядом с курсом", "uz": "Kurs yonidagi o‘z ishim" },
+   "put": [
+    { "en": "The teacher makes one thing on the screen. Mine is different in at least two ways: …", "ru": "Преподаватель на экране делает своё. Моя работа отличается хотя бы в двух вещах: …", "uz": "O‘qituvchi ekranda o‘zinikini qiladi. Meniki kamida ikki jihatdan boshqacha: …" },
+    { "en": "Where I can’t copy, I have to think. What will I have to decide myself?", "ru": "Где нельзя повторить, приходится думать. Что мне придётся решать самостоятельно?", "uz": "Ko‘chirib bo‘lmagan joyda o‘ylashga to‘g‘ri keladi. Nimalarni o‘zim hal qilishim kerak bo‘ladi?" },
+    { "todo": { "en": "Get everything ready so that I can start after the first lesson", "ru": "Подготовить всё, чтобы начать сразу после первого урока", "uz": "Birinchi darsdan keyinoq boshlash uchun hammasini tayyorlab qo‘yish" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "How I take one lesson", "ru": "Как я прохожу один урок", "uz": "Bitta darsni qanday o‘taman" },
+   "put": [
+    {
+     "tool": "routine",
+     "data": {
+      "title": { "en": "One lesson, forty minutes", "ru": "Один урок, сорок минут", "uz": "Bitta dars, qirq daqiqa" },
+      "steps": [
+       { "do": { "en": "Say what the last lesson was about, without opening it", "ru": "Вспомнить, о чём был прошлый урок, не открывая его", "uz": "O‘tgan dars nima haqida bo‘lganini ochmasdan aytish" }, "minutes": 2 },
+       { "do": { "en": "Watch, stop before each answer and guess", "ru": "Смотреть, останавливать перед каждым ответом и угадывать", "uz": "Ko‘rish, har bir javobdan oldin to‘xtatib, taxmin qilish" }, "minutes": 18 },
+       { "do": { "en": "Screen off, write what you remember", "ru": "Выключить экран и записать, что запомнилось", "uz": "Ekranni o‘chirib, eslab qolganini yozish" }, "minutes": 6 },
+       { "do": { "en": "Use it in your own work", "ru": "Применить это в своей работе", "uz": "Uni o‘z ishingizda qo‘llash" }, "minutes": 14 }
+      ]
+     }
+    },
+    { "en": "At what time of day does this fit into my week, and what do I move to make room?", "ru": "В какое время дня это поместится и что придётся сдвинуть?", "uz": "Bu kunning qaysi vaqtiga sig‘adi va buning uchun nimani surishim kerak?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "What I guessed, what came", "ru": "Моя догадка и что вышло", "uz": "Nima kutdim, nima chiqdi" },
+   "put": [
+    { "en": "Write the wrong guesses first. Those are the places where the lesson taught you something.", "ru": "Сначала записывайте неверные догадки. Именно там урок вас чему-то научил.", "uz": "Avval noto‘g‘ri taxminlarni yozing. Dars sizga aynan shu joylarda biror narsa o‘rgatgan." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Where I stopped it", "ru": "Где видео остановлено", "uz": "Qayerda to‘xtatdim" },
+       { "en": "My guess", "ru": "Моя догадка", "uz": "Taxminim" },
+       { "en": "What the teacher did, and why", "ru": "Что сделал преподаватель и почему", "uz": "O‘qituvchi nima qildi va nega" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "chapters": true,
+   "or": [
+    { "en": "The first lesson I need, from memory", "ru": "Первый нужный урок, по памяти", "uz": "Menga kerak birinchi dars, yoddan" },
+    { "en": "The second lesson I need, from memory", "ru": "Второй нужный урок, по памяти", "uz": "Menga kerak ikkinchi dars, yoddan" },
+    { "en": "The third lesson I need, from memory", "ru": "Третий нужный урок, по памяти", "uz": "Menga kerak uchinchi dars, yoddan" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Working with the videos closed", "ru": "Работа с закрытыми видео", "uz": "Videolar yopiq holda ishlash" },
+   "put": [
+    {
+     "tool": "log",
+     "data": {
+      "title": { "en": "My own work, day by day", "ru": "Моя работа, день за днём", "uz": "O‘z ishim, kunma-kun" },
+      "aim": { "en": "One more piece done without opening a lesson", "ru": "Ещё одна часть, сделанная без подсказки урока", "uz": "Darsni ochmasdan qilingan yana bir qism" },
+      "rows": []
+     }
+    },
+    { "en": "What did I have to look up more than once? That is what I have only watched, not learned.", "ru": "К чему пришлось возвращаться больше одного раза? Значит, это пока только просмотрено, а не выучено.", "uz": "Nimaga bir martadan ko‘p qaytishga to‘g‘ri keldi? Demak, uni faqat ko‘rganman, hali o‘rganmaganman." }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Cards for what slips away", "ru": "Карточки для того, что ускользает", "uz": "Esdan chiqaverganlar uchun kartochkalar" },
+   "put": [
+    { "en": "On the front the moment when you need it, on the back what to do.", "ru": "На лицевой стороне момент, когда это нужно, на обороте что делать.", "uz": "Oldiga u qachon kerak bo‘lishini, orqasiga nima qilishni yozing." },
+    { "tool": "cards", "data": { "cards": [{ "front": "", "back": "" }, { "front": "", "back": "" }, { "front": "", "back": "" }] } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The course is over", "ru": "Курс закончен", "uz": "Kurs tugadi" },
+   "put": [
+    { "en": "On the first day I couldn’t … Now I can, and I can show it like this: …", "ru": "В первый день у меня не получалось … Теперь получается, и я покажу это так: …", "uz": "Birinchi kuni … qo‘limdan kelmasdi. Endi keladi va buni shunday ko‘rsataman: …" },
+    { "tool": "explain" },
+    { "en": "Which lessons will I leave unwatched, and why is that all right?", "ru": "Какие уроки останутся непросмотренными и почему это нормально?", "uz": "Qaysi darslar ko‘rilmay qoladi va nega buning zarari yo‘q?" },
+    { "todo": { "en": "Cross out the lessons I don’t need, so that they stop calling", "ru": "Вычеркнуть ненужные уроки, чтобы они больше не висели над душой", "uz": "Keraksiz darslarni o‘chirib tashlash, ko‘ngilga tashvish bo‘lib turmasin" } }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You watch lesson after lesson in the evening, it is pleasant, and your own work stays empty. Then the rule is simple: no new lesson until the last one has been used.",
+  "ru": "Вечером вы смотрите урок за уроком, это приятно, а ваша работа стоит на месте. Тогда правило простое: нового урока нет, пока не применён прошлый.",
+  "uz": "Kechqurun ketma-ket dars ko‘rasiz, yoqimli, lekin o‘z ishingiz joyida turaveradi. Unda qoida oddiy: oldingi dars qo‘llanmaguncha, yangisi ochilmaydi."
+ },
+ "signs": {
+  "en": "More and more often you say the next step before the teacher does. And your work has something in it that was never in the videos.",
+  "ru": "Вы всё чаще называете следующий шаг раньше преподавателя. А в вашей работе есть то, чего в видео не было.",
+  "uz": "Keyingi qadamni o‘qituvchidan oldin tobora ko‘proq o‘zingiz aytasiz. Ishingizda esa videolarda bo‘lmagan narsa bor."
+ },
+ "next": ["build-one-thing", "blank-page"]
+}

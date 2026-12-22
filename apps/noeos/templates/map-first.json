@@ -1,0 +1,461 @@
+{
+ "id": "map-first",
+ "group": "start",
+ "minutes": 30,
+ "length": {
+  "en": "three or four evenings, then the first part",
+  "ru": "три-четыре вечера, потом первая часть",
+  "uz": "uch-to‘rt oqshom, keyin birinchi qism"
+ },
+ "name": {
+  "en": "The map before the road",
+  "ru": "Сначала карта, потом дорога",
+  "uz": "Avval xarita, keyin yo‘l"
+ },
+ "what": {
+  "en": "You collect the parts of a subject, find out what stands on what, and mark what can wait. Only then do you set out.",
+  "ru": "Вы собираете части предмета, выясняете, что на чём держится, и отмечаете, что может подождать. И только потом отправляетесь в путь.",
+  "uz": "Fanning qismlarini yig‘asiz, nima nimaga tayanishini aniqlaysiz va nima kutib tursa bo‘lishini belgilaysiz. Shundan keyingina yo‘lga chiqasiz."
+ },
+ "when": {
+  "en": "The subject is huge, and you don’t know which end to take hold of.",
+  "ru": "Предмет огромный, и непонятно, с какого конца за него взяться.",
+  "uz": "Fan juda katta, qaysi uchidan ushlashni bilmaysiz."
+ },
+ "for": [
+  {
+   "en": "Photography",
+   "ru": "Фотография",
+   "uz": "Fotografiya"
+  },
+  {
+   "en": "World history",
+   "ru": "Всемирная история",
+   "uz": "Jahon tarixi"
+  },
+  {
+   "en": "Accounting",
+   "ru": "Бухгалтерский учёт",
+   "uz": "Buxgalteriya hisobi"
+  },
+  {
+   "en": "How computers work",
+   "ru": "Как устроен компьютер",
+   "uz": "Kompyuter qanday ishlaydi"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Collect the names",
+    "ru": "Собрать названия",
+    "uz": "Nomlarni yig‘ish"
+   },
+   "do": {
+    "en": "Open three tables of contents, from books or courses, and read nothing else. What all three contain is the heart of the subject. What only one contains may be that author’s taste.",
+    "ru": "Откройте три оглавления, книг или курсов, и больше ничего не читайте. Что есть во всех трёх, то сердцевина предмета. Что есть только в одном, может быть просто вкусом автора.",
+    "uz": "Uchta kitob yoki kursning mundarijasini oching va boshqa hech narsa o‘qimang. Uchalasida ham bor narsa fanning o‘zagi. Faqat bittasida bori esa o‘sha muallifning didi bo‘lishi mumkin."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Take one table of contents and write out its parts",
+      "ru": "Взять одно оглавление и выписать части",
+      "uz": "Bitta mundarijani olib, qismlarini yozib chiqish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "What stands on what",
+    "ru": "Что на чём держится",
+    "uz": "Nima nimaga tayanadi"
+   },
+   "do": {
+    "en": "Ask of every part: could I follow this today, and if not, what is missing? Draw a line from that to this. Chapters stand in a row because pages do, but the subject itself is hardly ever a row.",
+    "ru": "О каждой части спросите себя: пойму ли я её уже сегодня, а если нет, чего не хватает? Проведите линию от недостающего к ней. Главы стоят в ряд, потому что так устроена книга, а сам предмет почти никогда не ряд.",
+    "uz": "Har bir qism haqida so‘rang: buni bugun tushuna olamanmi, tushunmasam, nima yetishmayapti? Yetishmaganidan shu qismga chiziq torting. Boblar bir qatorda turadi, chunki kitob shunday tuzilgan, fanning o‘zi esa kamdan-kam bir qator bo‘ladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Draw three lines and put a word on each",
+      "ru": "Провести три линии и подписать каждую",
+      "uz": "Uchta chiziq tortib, har biriga so‘z yozish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "What can wait",
+    "ru": "Что подождёт",
+    "uz": "Nima kutib turadi"
+   },
+   "do": {
+    "en": "Put aside more than you dare. A part can wait if nothing you need soon stands on it. You are not throwing it out: it stays on the map, and so you can leave it in peace.",
+    "ru": "Отложите больше, чем решаетесь. Часть подождёт, если на ней не держится ничего нужного вам скоро. Вы её не выбрасываете: она остаётся на карте, и потому о ней можно спокойно не думать.",
+    "uz": "Yuragingiz dov bergandan ko‘proq narsani chetga suring. Yaqinda kerak bo‘ladigan narsa unga tayanmasa, u qism kutib turadi. Siz uni tashlab yubormayapsiz: u xaritada qoladi, shuning uchun hozircha bemalol tinch qo‘ysangiz bo‘ladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Put one more part aside, and say when you would need it",
+      "ru": "Отложить ещё одну часть и сказать, когда она понадобится",
+      "uz": "Yana bitta qismni chetga surib, qachon kerak bo‘lishini aytish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Set out, and correct the map",
+    "ru": "Отправиться и поправить карту",
+    "uz": "Yo‘lga chiqish va xaritani tuzatish"
+   },
+   "do": {
+    "en": "Study the first part on your road. Then look at the map again. Drawn from outside, it is always a little wrong, and each thing you correct on it is something you have understood.",
+    "ru": "Изучите первую часть на вашей дороге и снова взгляните на карту. Нарисованная снаружи, она всегда немного неверна, и каждое исправление показывает, что вы что-то поняли.",
+    "uz": "Yo‘lingizdagi birinchi qismni o‘rganing, keyin xaritaga yana qarang. Tashqaridan chizilgan xarita doim biroz noto‘g‘ri bo‘ladi va har bir tuzatish nimanidir tushunganingizni bildiradi."
+   },
+   "until": {
+    "by": "ideas",
+    "n": 6
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Study a piece of the part you are in, and keep two ideas",
+      "ru": "Изучить кусочек текущей части и сохранить две идеи",
+      "uz": "Hozirgi qismdan bir bo‘lak o‘rganib, ikkita fikr saqlash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "What I think is in there",
+    "ru": "Что там внутри, как мне кажется",
+    "uz": "Menimcha, ichida nimalar bor"
+   },
+   "put": [
+    {
+     "en": "Before any book: which parts do I think this subject has?",
+     "ru": "До всяких книг: из каких частей, по-моему, состоит этот предмет?",
+     "uz": "Hali kitob ochmasdan: menimcha, bu fan qanday qismlardan iborat?"
+    },
+    {
+     "en": "Which words from it have I heard many times and never understood?",
+     "ru": "Какие слова отсюда я много раз слышу, но так и не понимаю?",
+     "uz": "Undagi qaysi so‘zlarni ko‘p eshitganman, lekin hech tushunmaganman?"
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "Three tables of contents",
+    "ru": "Три оглавления",
+    "uz": "Uchta mundarija"
+   },
+   "put": [
+    {
+     "en": "The three I am using. They needn’t be the best, only different from one another:",
+     "ru": "Три источника, которые я беру. Не обязательно лучшие, главное, чтобы они были разными:",
+     "uz": "Men olgan uchta manba. Eng yaxshisi bo‘lishi shart emas, bir-biridan farq qilsa bo‘ldi:"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Part",
+        "ru": "Часть",
+        "uz": "Qism"
+       },
+       {
+        "en": "In how many of the three",
+        "ru": "В скольких из трёх",
+        "uz": "Uchtadan nechtasida bor"
+       },
+       {
+        "en": "What it seems to be about",
+        "ru": "О чём это, судя по всему",
+        "uz": "Chamasi nima haqida"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "The lines between the parts",
+    "ru": "Линии между частями",
+    "uz": "Qismlar orasidagi chiziqlar"
+   },
+   "put": [
+    {
+     "en": "Words for the lines: needs, explains, grew out of, is a part of.",
+     "ru": "Слова для линий: требует, объясняет, выросло из, часть чего-то.",
+     "uz": "Chiziqlar uchun so‘zlar: talab qiladi, tushuntiradi, shundan o‘sib chiqqan, uning qismi."
+    },
+    {
+     "tool": "map"
+    },
+    {
+     "en": "From which part do the most lines go out? That one I will do slowly.",
+     "ru": "От какой части отходит больше всего линий? Её я буду проходить не спеша.",
+     "uz": "Qaysi qismdan eng ko‘p chiziq chiqyapti? O‘shanisini shoshmasdan o‘rganaman."
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Doors that are open today",
+    "ru": "Двери, открытые уже сегодня",
+    "uz": "Bugunoq ochiq eshiklar"
+   },
+   "put": [
+    {
+     "en": "There is usually more than one way in. Which parts could I enter with what I know already?",
+     "ru": "Вход обычно не один. В какие части можно войти с тем, что я уже знаю?",
+     "uz": "Kirish yo‘li odatda bitta bo‘lmaydi. Hozir bilganlarim bilan qaysi qismlarga kira olaman?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Door",
+        "ru": "Дверь",
+        "uz": "Eshik"
+       },
+       {
+        "en": "What I know that helps",
+        "ru": "Что из известного мне поможет",
+        "uz": "Bilganlarimdan nima yordam beradi"
+       },
+       {
+        "en": "What draws me there",
+        "ru": "Что меня туда тянет",
+        "uz": "Meni u yerga nima tortadi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Now, later, perhaps never",
+    "ru": "Сейчас, потом, может быть, никогда",
+    "uz": "Hozir, keyin, balki hech qachon"
+   },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Part",
+        "ru": "Часть",
+        "uz": "Qism"
+       },
+       {
+        "en": "Now, later or never",
+        "ru": "Сейчас, потом или никогда",
+        "uz": "Hozir, keyin yoki hech qachon"
+       },
+       {
+        "en": "What would make me need it",
+        "ru": "Когда она мне понадобится",
+        "uz": "Qanday holatda kerak bo‘ladi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Is there a part I am keeping only because serious people are supposed to know it?",
+     "ru": "Есть ли часть, которую я оставляю лишь потому, что «серьёзный человек обязан это знать»?",
+     "uz": "Faqat “jiddiy odam buni bilishi shart” degan gap uchun qoldirayotgan qismim bormi?"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "My road",
+    "ru": "Моя дорога",
+    "uz": "Mening yo‘lim"
+   },
+   "put": [
+    {
+     "en": "Five parts are enough for a road. Each one needs only what comes before it.",
+     "ru": "Для дороги хватит пяти частей. Каждой нужно только то, что стоит перед ней.",
+     "uz": "Yo‘l uchun beshta qism yetadi. Har biriga faqat o‘zidan oldingilari kerak bo‘lsin."
+    },
+    {
+     "tool": "order",
+     "data": {
+      "title": {
+       "en": "From the first door on",
+       "ru": "Начиная с первой двери",
+       "uz": "Birinchi eshikdan boshlab"
+      },
+      "items": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "chapters": true,
+   "or": [
+    {
+     "en": "The first part of my road",
+     "ru": "Первая часть моей дороги",
+     "uz": "Yo‘limning birinchi qismi"
+    },
+    {
+     "en": "The second part of my road",
+     "ru": "Вторая часть моей дороги",
+     "uz": "Yo‘limning ikkinchi qismi"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "The map, second edition",
+    "ru": "Карта, второе издание",
+    "uz": "Xarita, ikkinchi nashr"
+   },
+   "put": [
+    {
+     "en": "I draw the whole map again without looking at the old one.",
+     "ru": "Рисую всю карту заново, не глядя на старую.",
+     "uz": "Butun xaritani eskisiga qaramasdan qaytadan chizaman."
+    },
+    {
+     "tool": "sketch"
+    },
+    {
+     "en": "What turned out to be bigger, smaller or in another place than I thought?",
+     "ru": "Что оказалось больше, меньше или совсем не там, где казалось?",
+     "uz": "Nima o‘ylaganimdan kattaroq, kichikroq yoki butunlay boshqa joyda ekan?"
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "Drawing the map becomes the hobby: it gets colours and a fifth version, and nobody is on the road. After four evenings set out, holes and all. You see them better on the way.",
+  "ru": "Рисование карты само становится увлечением: появляются цвета, пятая версия, а на дороге никого. После четырёх вечеров отправляйтесь, даже если в карте дыры. По пути их видно лучше.",
+  "uz": "Xarita chizishning o‘zi mashg‘ulotga aylanib qoladi: ranglar, beshinchi nusxa, yo‘lda esa hech kim yo‘q. To‘rt oqshomdan keyin, xarita chala bo‘lsa ham, yo‘lga chiqing. Kamchiliklari yo‘lda yaxshiroq ko‘rinadi."
+ },
+ "signs": {
+  "en": "Somebody mentions any part of the subject, and you can say roughly where it lies and what you would need before it.",
+  "ru": "Кто-то упоминает любую часть предмета, и вы примерно представляете, где она находится и что нужно знать до неё.",
+  "uz": "Kimdir fanning istalgan qismini tilga olsa, u taxminan qayerda turishini va undan oldin nima kerakligini ayta olasiz."
+ },
+ "next": [
+  "own-course",
+  "from-the-ground",
+  "choose-teachers"
+ ]
+}

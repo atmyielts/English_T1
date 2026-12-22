@@ -368,29 +368,34 @@ Noeos is its own app, `apps/noeos`, at noeos.schood.online. It works on the devi
 
 The lists live in the code and tests keep them true: `src/app/ways.ts`, `src/packs/index.ts`, `src/kinds/index.ts`, `src/tools/index.ts`. How a kind, a pack or a tool is made is in `apps/noeos/BUILD.md`; how it is said in Russian and Uzbek, in `apps/noeos/TRANSLATING.md`. The only part that uses AI is described in section 10, and it speaks only when it is asked.
 
+**Templates.** Fifty ways of learning for any subject, in seven groups, each with stages, pages with tools on them, the usual mistake and what to do next. They are written in `apps/noeos/templates/` (its README says how), checked and built by `templates.ts`, and have public pages at `/templates`. A space can change to another template at any time, and the desk reminds people of one when it would help.
+
+**One desk.** One field at the side works out sums and units, and looks in the person’s own pages, their books, Wikipedia and AI. The tools drawer offers tools already filled from the page. A picture pasted on a page stays there and can be covered and recalled. Every line can be read aloud where the device has a voice.
+
 **Three languages.** Every screen, tool, endless problem, ready subject and the example is in English, Russian and Uzbek, and AI answers in the language of the page. A new sentence is not finished before it exists in all three; `words.ts` and `packwords.ts` list what is missing.
 
 **Time and sound.** People set their own blocks and breaks, pause, add minutes, let it run up instead of down, or work without a clock. The sounds are made on the device, can be mixed, and mixes can be kept.
 
 **On Schood:** a page at `/noeos`, a card on the front page, prices at `/pricing?product=noeos`, and Schood's own checkout, which leads back to `noeos.schood.online/desk`.
 
-**Prices.** Every way of learning is free. A plan gives more room, more AI, or places for the people somebody learns with. The owner confirmed Plus and asked for tiers on 2026-12-21.
+**Prices.** Noeos is by subscription: the owner took free use out on 2026-12-22. Without a plan anybody can read the public pages and templates and try the example, which begins again next time. Every plan has every template, tool and ready subject; a bigger one gives more room, more AI, or places for the people somebody learns with. What decides this in the app is `apps/noeos/src/pass.ts`.
 
-| | Free | Plus | Pro | Together |
-|---|---|---|---|---|
-| **30 days** | 0 | 39,000 UZS | 79,000 UZS | 149,000 UZS |
-| **A year** | 0 | 390,000 UZS | 790,000 UZS | 1,490,000 UZS |
-| **For** | One person | One person | One person | Five people, each with Plus |
-| **Spaces** | 3 | Any number | Any number | Any number each |
-| **Books** | 20 MB | 200 MB | 500 MB | 200 MB each |
-| **Questions to AI a day, at most** | 15 | 40 | 120 | 40 each |
-| **Open links** | 20 | 20 | 100 | 20 each |
+| | Plus | Pro | Together |
+|---|---|---|---|
+| **30 days** | 39,000 UZS | 79,000 UZS | 149,000 UZS |
+| **A year** | 390,000 UZS | 790,000 UZS | 1,490,000 UZS |
+| **For** | One person | One person | Five people, each with Plus |
+| **Spaces** | Any number | Any number | Any number each |
+| **Books** | 200 MB | 500 MB | 200 MB each |
+| **Questions to AI a day, at most** | 40 | 120 | 40 each |
+| **Open links** | 20 | 100 | 20 each |
 
-- When a plan ends, everything stays and can be changed. Only new spaces and books above the free size are refused.
+- When a plan ends, everything stays. It can be opened, read, searched, downloaded and removed, and nothing can be added or changed until there is a plan again. The database takes no new space, book, link or question to AI without a plan (`20261223090000_noeos_subscription.sql`). It still saves a space that is already there, because a device may hold work from before the plan ended.
+- A space somebody begins without a plan waits on their device and is on the desk once they have one.
 - Each plan is a product of its own in Schood's catalogue. If somebody holds two, the bigger one counts and both run at the same time.
 - Together: the buyer sends a link, and up to four people take a place with their own Schood account. The buyer sees the names they gave and nothing of what they learn, can take somebody out, and can make a new link. The page is `/join/<code>`.
-- AI runs on free models that all of Schood shares: 400 questions a day for all of Noeos. People without a plan may use at most 60% of them together, so the rest is there for those who paid. **Before Pro sells in numbers, AI needs a paid model and a higher `NOEOS_AI_DAILY`**: four busy Pro accounts could use up a day.
-- A teacher or a centre can give a plan as a seat or a voucher. There is no trial, because the free plan does that job.
+- AI runs on free models that all of Schood shares: 400 questions a day for all of Noeos. Without a plan AI doesn’t answer. **Before Pro sells in numbers, AI needs a paid model and a higher `NOEOS_AI_DAILY`**: four busy Pro accounts could use up a day.
+- A teacher or a centre can give a plan as a seat or a voucher. There is no trial: the example is there to try.
 - One space holds up to 3 MB, one book 8 MB, one shared course 1 MB.
 
 **The ceiling.** Schood's database allows 500 MB and used about 308 MB on 2026-12-17. The row in `noeos_settings` stops new spaces, books and links once all of Noeos takes 100 MB. Work that is already there still saves, and the app keeps everything on the device. One full Plus account is 200 MB and one full Pro account 500 MB, so the promise is only safe while few people fill theirs. The owner decided on 2026-12-21 to launch on the free plan and move to Supabase Pro when marketing starts: **raise `room_bytes` that same day**.
@@ -427,7 +432,7 @@ We will not report time in the app, pages made or streaks as success.
 
 | | |
 |---|---|
-| **Free, always** | The notebook, review, Today, your own molds, export |
+| **Without a plan** | The example, the public templates, and reading and taking out what one has made |
 | **Personal plan** | AI listener, hints and cases; voice; larger files |
 | **Packets** | Bought once or included. Authors get a share |
 | **Schools and companies** | Their own packets, and the results learners agree to share |

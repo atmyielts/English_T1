@@ -1,0 +1,463 @@
+{
+ "id": "blank-page",
+ "group": "remember",
+ "minutes": 20,
+ "length": {
+  "en": "two or three weeks, or as long as you study",
+  "ru": "две-три недели или всё время, пока учитесь",
+  "uz": "ikki-uch hafta yoki o‘qib yurgan vaqtingiz davomida"
+ },
+ "name": {
+  "en": "The blank page each day",
+  "ru": "Чистый лист каждый день",
+  "uz": "Har kuni bo‘sh sahifa"
+ },
+ "what": {
+  "en": "Each day begins with an empty page and what you remember. Then you compare, mark three kinds of holes, and read only for those.",
+  "ru": "Каждый день начинается с чистого листа и того, что вы помните. Потом вы сравниваете, отмечаете три вида пробелов и читаете только ради них.",
+  "uz": "Har kun bo‘sh sahifa va esingizda qolgan narsa bilan boshlanadi. Keyin solishtirasiz, uch xil bo‘shliqni belgilaysiz va faqat ular uchun o‘qiysiz."
+ },
+ "when": {
+  "en": "It all looks familiar when you reread it, and is gone when somebody asks.",
+  "ru": "Когда перечитываете, всё знакомо, а когда спрашивают, в голове пусто.",
+  "uz": "Qayta o‘qisangiz, hammasi tanish, birov so‘rasa, hech narsa esga kelmaydi."
+ },
+ "for": [
+  {
+   "en": "Biology",
+   "ru": "Биология",
+   "uz": "Biologiya"
+  },
+  {
+   "en": "Tax rules",
+   "ru": "Налоговые правила",
+   "uz": "Soliq qoidalari"
+  },
+  {
+   "en": "Music theory",
+   "ru": "Теория музыки",
+   "uz": "Musiqa nazariyasi"
+  },
+  {
+   "en": "Project management",
+   "ru": "Управление проектами",
+   "uz": "Loyihalarni boshqarish"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "The first empty page",
+    "ru": "Первый чистый лист",
+    "uz": "Birinchi bo‘sh sahifa"
+   },
+   "do": {
+    "en": "Take one topic and write for ten minutes with everything closed. The minutes when nothing comes are the real work, so don’t cut them short. What you dig out yourself stays better than what you read once more.",
+    "ru": "Возьмите одну тему и десять минут пишите, всё закрыв. Минуты, когда ничего не приходит, и есть настоящая работа, не обрывайте их. То, что вы откопали сами, держится лучше, чем прочитанное ещё раз.",
+    "uz": "Bitta mavzuni oling va hammasini yopib, o‘n daqiqa yozing. Hech narsa kelmayotgan daqiqalar asl ishning o‘zi, ularni qisqartirmang. O‘zingiz qazib topgan narsa yana bir marta o‘qiganingizdan yaxshiroq saqlanadi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Ten minutes on one topic, nothing open",
+      "ru": "Десять минут на одну тему, всё закрыто",
+      "uz": "Bitta mavzuga o‘n daqiqa, hammasi yopiq"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The same order every day",
+    "ru": "Каждый день в том же порядке",
+    "uz": "Har kuni bir xil tartibda"
+   },
+   "do": {
+    "en": "Write, compare, mark, read for the holes, close. Reading comes after writing and never before it. Then you read with a question in your hand, and a few minutes are enough.",
+    "ru": "Написать, сравнить, отметить, прочитать ради пробелов, закрыть. Чтение идёт после письма и никогда до него. Тогда вы читаете с вопросом в руках, и хватает нескольких минут.",
+    "uz": "Yozish, solishtirish, belgilash, bo‘shliqlar uchun o‘qish, yopish. O‘qish yozishdan keyin keladi, hech qachon oldin emas. Shunda qo‘lingizda savol bilan o‘qiysiz va bir necha daqiqa yetadi."
+   },
+   "until": {
+    "by": "days",
+    "n": 8
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Write yesterday’s topic with the book closed",
+      "ru": "Написать вчерашнюю тему, закрыв книгу",
+      "uz": "Kechagi mavzuni kitobni yopib yozish"
+     },
+     "to": "close"
+    },
+    {
+     "do": {
+      "en": "Compare, and mark the three kinds of holes",
+      "ru": "Сравнить и отметить три вида пробелов",
+      "uz": "Solishtirib, uch xil bo‘shliqni belgilash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Two topics on one page",
+    "ru": "Две темы на одном листе",
+    "uz": "Bitta sahifada ikki mavzu"
+   },
+   "do": {
+    "en": "Topics learned one by one lie in separate drawers. Write two of them on the same page and look for what they have to do with each other. Afterwards each of them will help you to find the other.",
+    "ru": "Темы, выученные по одной, лежат в разных ящиках. Напишите две на одном листе и поищите, что у них общего. Потом каждая поможет вспомнить другую.",
+    "uz": "Bittalab o‘rganilgan mavzular alohida tortmalarda yotadi. Ikkitasini bitta sahifaga yozing va ularning bir-biriga nima aloqasi borligini qidiring. Keyin biri ikkinchisini eslashga yordam beradi."
+   },
+   "until": {
+    "by": "level",
+    "level": "recalled",
+    "share": 0.7
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Write two topics on one page",
+      "ru": "Написать две темы на одном листе",
+      "uz": "Bitta sahifaga ikki mavzuni yozish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "After a week of silence",
+    "ru": "После недели тишины",
+    "uz": "Bir hafta tinchlikdan keyin"
+   },
+   "do": {
+    "en": "Leave a topic alone for a week, then write its page again without preparing. The page you write a day after reading flatters you. This one tells the truth.",
+    "ru": "Не трогайте тему неделю, а потом снова напишите её без подготовки. Лист, написанный на следующий день после чтения, вам льстит. Этот говорит правду.",
+    "uz": "Mavzuga bir hafta tegmang, keyin tayyorgarliksiz qayta yozing. O‘qigandan bir kun keyin yozilgan sahifa sizga xushomad qiladi. Bunisi rostini aytadi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "A topic you haven’t touched for a week",
+      "ru": "Тема, которую вы не трогали неделю",
+      "uz": "Bir hafta tegmagan mavzuingiz"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Put right what went wrong",
+      "ru": "Разобрать ошибки",
+      "uz": "Xatolarni to‘g‘rilash"
+     },
+     "to": "mistakes"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "Ten minutes, nothing open",
+    "ru": "Десять минут, всё закрыто",
+    "uz": "O‘n daqiqa, hammasi yopiq"
+   },
+   "put": [
+    {
+     "en": "My topic is … What do I know about it? In any order, crooked, with question marks.",
+     "ru": "Моя тема: … Что я о ней знаю? В любом порядке, криво, со знаками вопроса.",
+     "uz": "Mavzuim: … U haqda nima bilaman? Istalgan tartibda, qiyshiq, so‘roq belgilari bilan."
+    },
+    {
+     "en": "Nothing more is coming. What was the example? Where on the page was it? What came just before it?",
+     "ru": "Больше ничего не приходит. Какой там был пример? В каком месте страницы? Что шло прямо перед этим?",
+     "uz": "Boshqa hech narsa kelmayapti. Misoli nima edi? Sahifaning qayerida edi? Undan sal oldin nima bor edi?"
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "Three kinds of holes",
+    "ru": "Три вида пробелов",
+    "uz": "Uch xil bo‘shliq"
+   },
+   "put": [
+    {
+     "en": "Now I open the book and compare. The middle column comes first, because there I believed something that isn’t so.",
+     "ru": "Теперь открываю книгу и сравниваю. Начинаю со среднего столбца: там мне казалось верным то, что неверно.",
+     "uz": "Endi kitobni ochib, solishtiraman. Avval o‘rtadagi ustun, chunki u yerda noto‘g‘ri narsaga ishonib yurgan ekanman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Not there at all",
+        "ru": "Совсем не вспомнилось",
+        "uz": "Umuman yo‘q"
+       },
+       {
+        "en": "There, but wrong",
+        "ru": "Есть, но неверно",
+        "uz": "Bor, lekin noto‘g‘ri"
+       },
+       {
+        "en": "There, but I can’t say why",
+        "ru": "Есть, но не могу сказать почему",
+        "uz": "Bor, lekin sababini ayta olmayman"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "My twenty minutes",
+    "ru": "Мои двадцать минут",
+    "uz": "Mening yigirma daqiqam"
+   },
+   "put": [
+    {
+     "tool": "routine",
+     "data": {
+      "title": {
+       "en": "Empty page first",
+       "ru": "Сначала чистый лист",
+       "uz": "Avval bo‘sh sahifa"
+      },
+      "steps": [
+       {
+        "do": {
+         "en": "Write with everything closed",
+         "ru": "Писать, всё закрыв",
+         "uz": "Hammasini yopib yozish"
+        },
+        "minutes": 8
+       },
+       {
+        "do": {
+         "en": "Compare and mark the holes",
+         "ru": "Сравнить и отметить пробелы",
+         "uz": "Solishtirib, bo‘shliqlarni belgilash"
+        },
+        "minutes": 4
+       },
+       {
+        "do": {
+         "en": "Read only for the holes",
+         "ru": "Читать только ради пробелов",
+         "uz": "Faqat bo‘shliqlar uchun o‘qish"
+        },
+        "minutes": 6
+       },
+       {
+        "do": {
+         "en": "Close it, and write the holes once more",
+         "ru": "Закрыть и ещё раз написать то, чего не хватало",
+         "uz": "Yopib, yetishmaganini yana bir marta yozish"
+        },
+        "minutes": 2
+       }
+      ]
+     }
+    },
+    {
+     "en": "Where do I put the book, so that I can’t reach it for eight minutes?",
+     "ru": "Куда убрать книгу, чтобы восемь минут до неё было не дотянуться?",
+     "uz": "Sakkiz daqiqa qo‘lim yetmasligi uchun kitobni qayerga qo‘yaman?"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "chapters": true,
+   "or": [
+    {
+     "en": "The first topic",
+     "ru": "Первая тема",
+     "uz": "Birinchi mavzu"
+    },
+    {
+     "en": "The second topic",
+     "ru": "Вторая тема",
+     "uz": "Ikkinchi mavzu"
+    },
+    {
+     "en": "The third topic",
+     "ru": "Третья тема",
+     "uz": "Uchinchi mavzu"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Holes that keep coming back",
+    "ru": "Пробелы, которые возвращаются",
+    "uz": "Qayta-qayta chiqadigan bo‘shliqlar"
+   },
+   "put": [
+    {
+     "en": "Reading it a third time won’t help. What else could I try: an example, a drawing, a question to a person?",
+     "ru": "Читать в третий раз бесполезно. Что ещё попробовать: пример, рисунок, вопрос живому человеку?",
+     "uz": "Uchinchi marta o‘qish foyda bermaydi. Yana nima qilib ko‘rsam bo‘ladi: misol, chizma, birovdan so‘rash?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "The hole",
+        "ru": "Пробел",
+        "uz": "Bo‘shliq"
+       },
+       {
+        "en": "How often it came",
+        "ru": "Сколько раз возвращался",
+        "uz": "Necha marta chiqdi"
+       },
+       {
+        "en": "What I try now",
+        "ru": "Что пробую теперь",
+        "uz": "Endi nima qilib ko‘raman"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Two topics, one page",
+    "ru": "Две темы, один лист",
+    "uz": "Ikki mavzu, bitta sahifa"
+   },
+   "put": [
+    {
+     "en": "Both from memory, side by side. Where do they say the same thing, and where do they disagree?",
+     "ru": "Обе по памяти, рядом. Где они говорят одно и то же, а где спорят?",
+     "uz": "Ikkalasi yoddan, yonma-yon. Qayerda bir xil gapni aytadi, qayerda bir-biriga zid?"
+    },
+    {
+     "tool": "map"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "A week later",
+    "ru": "Неделю спустя",
+    "uz": "Bir hafta o‘tib"
+   },
+   "put": [
+    {
+     "en": "I haven’t touched this topic since … What is still there?",
+     "ru": "Последний раз эта тема была … Что ещё осталось?",
+     "uz": "Bu mavzuga … dan beri tegmadim. Nima hali ham bor?"
+    },
+    {
+     "en": "What stayed without any effort? What was different about the way I met it?",
+     "ru": "Что осталось без всяких усилий? Чем отличалась моя встреча с этим?",
+     "uz": "Nima hech qanday urinishsiz esda qolibdi? Uni o‘rganishimda nimasi boshqacha edi?"
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "Pages after a week",
+       "ru": "Листы через неделю",
+       "uz": "Bir haftadan keyingi sahifalar"
+      },
+      "aim": {
+       "en": "As much as on the day after reading",
+       "ru": "Столько же, сколько на следующий день после чтения",
+       "uz": "O‘qigandan keyingi kundagidek ko‘p"
+      },
+      "rows": []
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You look “just for a second”, and the page fills up nicely. Then it shows what the book knows. Five honest lines tell you more than a full page with a little help.",
+  "ru": "Вы подглядываете «на секундочку», и лист красиво заполняется. Но тогда он показывает, что знает книга. Пять честных строк скажут вам больше, чем полный лист с небольшой помощью.",
+  "uz": "“Bir soniyaga” qarab olasiz va sahifa chiroyli to‘ladi. Lekin unda u kitob nimani bilishini ko‘rsatadi. Beshta halol qator ozgina yordam bilan to‘lgan sahifadan ko‘ra ko‘proq narsa aytadi."
+ },
+ "signs": {
+  "en": "The first lines come as soon as you sit down, and the holes are in new places, not in the old ones.",
+  "ru": "Первые строки приходят, едва вы сели, а пробелы появляются в новых местах, а не в прежних.",
+  "uz": "O‘tirishingiz bilan birinchi qatorlar o‘zi keladi, bo‘shliqlar esa eski joyda emas, yangi joyda chiqadi."
+ },
+ "next": [
+  "one-page",
+  "twenty-questions",
+  "teach-back"
+ ]
+}

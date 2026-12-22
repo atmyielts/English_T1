@@ -1,0 +1,222 @@
+{
+ "id": "written-answers",
+ "group": "exam",
+ "minutes": 40,
+ "length": { "en": "three to four weeks", "ru": "три или четыре недели", "uz": "uch-to‘rt hafta" },
+ "name": { "en": "Written answers against the clock", "ru": "Письменный ответ на время", "uz": "Soatga qarab yozma javob" },
+ "what": {
+  "en": "You practise the parts of a written answer one at a time: reading the question, a plan in minutes, the writing itself, and marking it as a stranger would.",
+  "ru": "Вы тренируете части письменного ответа по одной: прочитать вопрос, за минуты составить план, написать и проверить так, как проверил бы чужой человек.",
+  "uz": "Yozma javobning qismlarini bittadan mashq qilasiz: savolni o‘qish, bir necha daqiqada reja tuzish, yozish va begona odamdek tekshirish."
+ },
+ "when": {
+  "en": "You know the subject, but on paper it turns out long, late or beside the question.",
+  "ru": "Предмет вы знаете, но на бумаге выходит длинно, слишком медленно или мимо вопроса.",
+  "uz": "Fanni bilasiz, lekin yozganda uzun chiqadi, vaqt yetmaydi yoki savoldan chetga chiqib ketasiz."
+ },
+ "for": [
+  { "en": "Literature", "ru": "Литература", "uz": "Adabiyot" },
+  { "en": "Economics", "ru": "Экономика", "uz": "Iqtisodiyot" },
+  { "en": "Nursing", "ru": "Сестринское дело", "uz": "Hamshiralik ishi" },
+  { "en": "Case questions in law", "ru": "Задачи по праву", "uz": "Huquqdan vaziyatli masalalar" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "What is really asked", "ru": "О чём спрашивают на самом деле", "uz": "Aslida nima so‘ralyapti" },
+   "do": {
+    "en": "Take questions apart without answering them. A good answer to a different question gets nothing, and it happens to people who know a lot, because they see the topic and start writing.",
+    "ru": "Разбирайте вопросы, не отвечая на них. Хороший ответ на другой вопрос не даёт ничего. Так бывает как раз с теми, кто много знает: увидели тему и начали писать.",
+    "uz": "Savollarga javob yozmay, ularni qismlarga ajrating. Boshqa savolga berilgan yaxshi javob hech narsa bermaydi. Bu ko‘proq yaxshi biladiganlarda bo‘ladi: mavzuni ko‘radi-yu, yozishga tushadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Take three old questions apart, five minutes each", "ru": "Разобрать три старых вопроса, по пять минут", "uz": "Uchta eski savolni besh daqiqadan tahlil qilish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Many plans, no essays", "ru": "Много планов, ни одного текста", "uz": "Ko‘p reja, birorta ham matn yo‘q" },
+   "do": {
+    "en": "Write only skeletons, one after another, by the clock. A plan takes five minutes and a whole answer takes forty, so in the same evening you practise the thinking many times instead of once.",
+    "ru": "Пишите только скелеты, один за другим, по часам. План занимает пять минут, а целый ответ сорок. За один вечер вы продумаете много ответов, а не один.",
+    "uz": "Faqat skeletlarni, birin-ketin, soat bilan yozing. Reja besh daqiqa oladi, to‘liq javob esa qirq daqiqa. Bir oqshomda fikrlashni bir marta emas, ko‘p marta mashq qilasiz."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Three plans, five minutes each, then stop", "ru": "Три плана по пять минут, и всё", "uz": "Besh daqiqadan uchta reja, shu bilan tamom" }, "to": "page" },
+    { "do": { "en": "Do what comes back today: a plan needs facts to stand on", "ru": "Повторить то, что вернулось сегодня: плану нужны факты", "uz": "Bugun qaytganlarini takrorlash: rejaga dalil kerak" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Whole answers by the clock", "ru": "Целые ответы по часам", "uz": "Soat bilan to‘liq javob" },
+   "do": {
+    "en": "Now write one from start to finish, and stop when the time is over, even in the middle of a sentence. Where it broke off tells you which part ate the minutes.",
+    "ru": "Теперь пишите целиком и останавливайтесь, когда время вышло, хоть на полуслове. Место обрыва покажет, какая часть съела минуты.",
+    "uz": "Endi boshidan oxirigacha yozing va vaqt tugaganda gap yarmida bo‘lsa ham to‘xtang. Uzilgan joyi qaysi qism daqiqalarni yeb qo‘yganini ko‘rsatadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "One answer, with the routine on the page", "ru": "Один ответ по шагам на странице", "uz": "Sahifadagi tartib bo‘yicha bitta javob" }, "to": "page" },
+    { "do": { "en": "On the days between, two plans", "ru": "В дни между ними два плана", "uz": "Oradagi kunlarda ikkita reja" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Mark your own", "ru": "Оценить свою работу", "uz": "O‘z ishingizni baholash" },
+   "do": {
+    "en": "Wait a day, take the criteria and read your answer as if a stranger had written it. Then rewrite one paragraph, not all of it. A whole new answer tends to repeat the old mistake. One paragraph made better shows you what it was.",
+    "ru": "Подождите день, возьмите критерии и прочитайте ответ так, будто его писал чужой человек. Потом перепишите один абзац, а не всё. Новый текст, скорее всего, повторит старую ошибку, а исправленный абзац её покажет.",
+    "uz": "Bir kun kuting, mezonlarni oling va javobingizni begona odam yozgandek o‘qing. Keyin hammasini emas, bitta xatboshini qayta yozing. Yangi matn ko‘pincha eski xatoni takrorlaydi, tuzatilgan bitta xatboshi esa uni ko‘rsatib beradi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Mark yesterday’s answer against the criteria", "ru": "Проверить вчерашний ответ по критериям", "uz": "Kechagi javobni mezonlar bo‘yicha tekshirish" }, "to": "page" },
+    { "do": { "en": "Rewrite its weakest paragraph", "ru": "Переписать самый слабый абзац", "uz": "Eng zaif xatboshini qayta yozish" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The small words that decide", "ru": "Слова, которые всё решают", "uz": "Hammasini hal qiladigan so‘zlar" },
+   "put": [
+    { "en": "Cover the second column and say it. Then add the words your own exam likes to use.", "ru": "Закройте второй столбец и скажите его вслух. Потом добавьте слова, которые любит ваш экзамен.", "uz": "Ikkinchi ustunni yopib, ovoz chiqarib ayting. Keyin o‘z imtihoningizda ko‘p uchraydigan so‘zlarni qo‘shing." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "They write", "ru": "Написано", "uz": "Shunday yozilgan" },
+       { "en": "They want", "ru": "Хотят", "uz": "Shuni kutishadi" }
+      ],
+      "rows": [
+       [{ "en": "Describe", "ru": "Опишите", "uz": "Tasvirlab bering" }, { "en": "What it is like, point by point, without judging", "ru": "Какое оно, по пунктам, без оценки", "uz": "Qanday ekani, bandma-band, baho bermasdan" }],
+       [{ "en": "Explain", "ru": "Объясните", "uz": "Tushuntiring" }, { "en": "How or why, with a “because” at every step", "ru": "Как или почему, на каждом шаге «потому что»", "uz": "Qanday yoki nega, har qadamda “chunki” bilan" }],
+       [{ "en": "Compare", "ru": "Сравните", "uz": "Taqqoslang" }, { "en": "Both, side by side, on the same points", "ru": "Оба предмета рядом, по одним и тем же признакам", "uz": "Ikkalasi yonma-yon, bir xil belgilar bo‘yicha" }],
+       [{ "en": "Discuss, assess", "ru": "Обсудите, оцените", "uz": "Muhokama qiling, baholang" }, { "en": "What speaks for and against, then a decision with its reason", "ru": "Что за и что против, потом решение и его причина", "uz": "Yoqlovchi va qarshi fikrlar, keyin qaror va uning sababi" }],
+       ["", ""]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "Three questions, taken apart", "ru": "Три вопроса по частям", "uz": "Uchta savol, qismlarga ajratilgan" },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "What must I do?", "ru": "Что сделать?", "uz": "Nima qilish kerak?" },
+       { "en": "About what exactly?", "ru": "О чём именно?", "uz": "Aynan nima haqida?" },
+       { "en": "Within what limits?", "ru": "В каких пределах?", "uz": "Qaysi chegarada?" },
+       { "en": "What isn’t asked?", "ru": "О чём не спрашивают?", "uz": "Nima so‘ralmagan?" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+     }
+    },
+    { "en": "Which of the three would I have answered beside the point, and which word would have misled me?", "ru": "На какой из трёх легко ответить мимо и какое слово сбивает?", "uz": "Uchtadan qaysi birida savoldan chetga chiqib ketish oson va qaysi so‘z chalg‘itadi?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The skeleton", "ru": "Скелет ответа", "uz": "Javob skeleti" },
+   "put": [
+    {
+     "tool": "steps",
+     "data": {
+      "title": { "en": "A plan in five minutes", "ru": "План за пять минут", "uz": "Besh daqiqada reja" },
+      "steps": [
+       { "en": "My answer to the question, in one sentence", "ru": "Мой ответ на вопрос, одним предложением", "uz": "Savolga javobim, bitta gapda" },
+       { "en": "Three points that carry it, a few words each", "ru": "Три опоры для него, по нескольку слов", "uz": "Uni ko‘tarib turadigan uchta fikr, bir necha so‘zdan" },
+       { "en": "Beside each point: one fact, case or quotation", "ru": "Рядом с каждой: один факт, случай или цитата", "uz": "Har birining yonida: bitta dalil, voqea yoki iqtibos" },
+       { "en": "What somebody could object, and my reply", "ru": "Что можно возразить и что я отвечу", "uz": "Qanday e’tiroz bo‘lishi mumkin va mening javobim" },
+       { "en": "The order: the strongest point first", "ru": "Порядок: самая сильная опора первой", "uz": "Tartib: eng kuchli fikr birinchi" }
+      ],
+      "hide": 0
+     }
+    },
+    { "en": "My first skeleton, for one of the three questions:", "ru": "Мой первый скелет, к одному из трёх вопросов:", "uz": "Birinchi skeletim, uchta savoldan biriga:" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Ten plans", "ru": "Десять планов", "uz": "O‘nta reja" },
+   "put": [
+    { "en": "One line for each: the question, and my answer in one sentence. If that sentence won’t come, the plan isn’t ready, however full the page is.", "ru": "На каждый одна строка: вопрос и мой ответ одним предложением. Если это предложение не получается, план не готов, сколько бы ни было написано.", "uz": "Har biriga bir qator: savol va bitta gapda javobim. Shu gap chiqmasa, sahifa to‘la bo‘lsa ham, reja tayyor emas." },
+    {
+     "tool": "log",
+     "data": {
+      "title": { "en": "Plans in five minutes", "ru": "Планы за пять минут", "uz": "Besh daqiqalik rejalar" },
+      "aim": { "en": "A clear answer and three points before the time is over", "ru": "Ясный ответ и три опоры, пока не вышло время", "uz": "Vaqt tugaguncha aniq javob va uchta fikr" },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "One answer, forty minutes", "ru": "Один ответ, сорок минут", "uz": "Bitta javob, qirq daqiqa" },
+   "put": [
+    { "en": "Change the minutes to those of your own exam, but keep the shares.", "ru": "Поставьте минуты своего экзамена, но сохраните доли.", "uz": "Daqiqalarni o‘z imtihoningizga moslang, lekin nisbatini saqlang." },
+    {
+     "tool": "routine",
+     "data": {
+      "title": { "en": "From question to last sentence", "ru": "От вопроса до последней фразы", "uz": "Savoldan oxirgi gapgacha" },
+      "steps": [
+       { "do": { "en": "Read twice, underline what I must do", "ru": "Прочитать дважды, подчеркнуть, что надо сделать", "uz": "Ikki marta o‘qib, nima qilish kerakligini chizish" }, "minutes": 3 },
+       { "do": { "en": "The skeleton", "ru": "Скелет", "uz": "Skelet" }, "minutes": 5 },
+       { "do": { "en": "Write, one point to a paragraph", "ru": "Писать, один абзац на одну мысль", "uz": "Yozish, har bir fikrga bitta xatboshi" }, "minutes": 26 },
+       { "do": { "en": "The last sentence goes back to the question", "ru": "Последняя фраза возвращается к вопросу", "uz": "Oxirgi gap savolga qaytadi" }, "minutes": 2 },
+       { "do": { "en": "Read it through as a stranger", "ru": "Перечитать чужими глазами", "uz": "Begona ko‘z bilan o‘qib chiqish" }, "minutes": 4 }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Where the minutes went", "ru": "Куда ушли минуты", "uz": "Daqiqalar qayerga ketdi" },
+   "put": [
+    { "en": "What was still in the plan when the time was over?", "ru": "Что осталось в плане, когда время вышло?", "uz": "Vaqt tugaganda rejada nima qolib ketdi?" },
+    { "en": "Which sentences could go without anyone missing them? They are often in the introduction.", "ru": "Какие предложения можно убрать, и никто не заметит? Часто они во вступлении.", "uz": "Qaysi gaplarni olib tashlasa, hech kim sezmaydi? Ular ko‘pincha kirish qismida bo‘ladi." },
+    { "todo": { "en": "Next time: one point fewer, or a shorter beginning", "ru": "В следующий раз: на одну мысль меньше или короче начало", "uz": "Keyingi safar: bitta fikr kamroq yoki boshi qisqaroq" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Show me where", "ru": "Покажите где", "uz": "Qayerda ekanini ko‘rsating" },
+   "put": [
+    { "en": "For every criterion, copy out the sentence that proves it. If I have to search for long, whoever marks it won’t find it either.", "ru": "К каждому критерию выпишите предложение, которое его доказывает. Если искать приходится долго, проверяющий тоже не найдёт.", "uz": "Har bir mezon uchun uni isbotlaydigan gapni ko‘chirib yozing. Uzoq qidirsangiz, tekshiruvchi ham topa olmaydi." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Criterion", "ru": "Критерий", "uz": "Mezon" },
+       { "en": "My sentence that proves it", "ru": "Моё предложение, которое это доказывает", "uz": "Buni isbotlaydigan gapim" },
+       { "en": "What is missing", "ru": "Чего не хватает", "uz": "Nima yetishmaydi" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "One paragraph, again", "ru": "Один абзац заново", "uz": "Bitta xatboshi, qaytadan" },
+   "put": [
+    { "en": "The weakest paragraph, rewritten. The point comes first, then the reason, then the example.", "ru": "Самый слабый абзац, написанный заново. Сначала мысль, потом причина, потом пример.", "uz": "Eng zaif xatboshi, qayta yozilgan. Avval fikr, keyin sabab, keyin misol." },
+    { "en": "What did I change, and in which other answers do I need the same change?", "ru": "Что изменилось и в каких ещё ответах нужно то же самое?", "uz": "Nimani o‘zgartirdim va shu o‘zgarish yana qaysi javoblarimga kerak?" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You write down everything you know, in the hope that the answer is in there somewhere. If a sentence doesn’t help the one sentence at the top of your plan, leave it out, even if it is true.",
+  "ru": "Вы пишете всё, что знаете, в надежде, что ответ где-то там есть. Если предложение не помогает главной фразе плана, уберите его, даже если оно верное.",
+  "uz": "Javob ichida bordir degan umidda bilgan hamma narsangizni yozasiz. Gap rejangiz boshidagi asosiy gapga yordam bermasa, to‘g‘ri bo‘lsa ham, olib tashlang."
+ },
+ "signs": {
+  "en": "Somebody who reads only your first and last sentence can tell what the question was and what you answered.",
+  "ru": "Прочитав только первую и последнюю фразу, другой человек может сказать, каким был вопрос и что вы ответили.",
+  "uz": "Faqat birinchi va oxirgi gapingizni o‘qigan odam savol nima bo‘lganini va nima deb javob berganingizni ayta oladi."
+ },
+ "next": ["past-papers", "copy-a-master"]
+}

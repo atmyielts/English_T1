@@ -1,0 +1,186 @@
+{
+ "id": "past-papers",
+ "group": "exam",
+ "minutes": 45,
+ "length": { "en": "three to five weeks", "ru": "от трёх до пяти недель", "uz": "uch haftadan besh haftagacha" },
+ "name": { "en": "Old papers as the teacher", "ru": "Учиться у старых вариантов", "uz": "Eski variantlardan o‘rganish" },
+ "what": {
+  "en": "One old paper done cold, marked strictly, every lost point traced to its cause and the paper done again. A few papers used up like this teach more than a pile.",
+  "ru": "Один старый вариант без подготовки, строгая проверка, причина каждого потерянного балла и ещё одна попытка. Несколько вариантов, разобранных так, дают больше, чем целая стопка.",
+  "uz": "Bitta eski variantni tayyorgarliksiz ishlaysiz, qattiq tekshirasiz, har bir yo‘qotilgan ball sababini topib, qayta ishlaysiz. Shunday ishlangan bir necha variant bir dastasidan foydaliroq."
+ },
+ "when": {
+  "en": "You do one old paper after another and the result stays where it is.",
+  "ru": "Вы решаете вариант за вариантом, а результат стоит на месте.",
+  "uz": "Variant ketidan variant ishlaysiz, natija esa joyidan jilmaydi."
+ },
+ "for": [
+  { "en": "Physics", "ru": "Физика", "uz": "Fizika" },
+  { "en": "Reading in a foreign language", "ru": "Чтение на иностранном языке", "uz": "Chet tilida o‘qish" },
+  { "en": "Constitutional law", "ru": "Конституционное право", "uz": "Konstitutsiyaviy huquq" },
+  { "en": "Pharmacology", "ru": "Фармакология", "uz": "Farmakologiya" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "One paper, cold", "ru": "Один вариант без подготовки", "uz": "Bitta variant, tayyorgarliksiz" },
+   "do": {
+    "en": "Full time, nothing open, no preparing for it first. A result you have prepared for only shows your preparation. A cold one shows what is really there.",
+    "ru": "Полное время, всё закрыто, без повторения накануне. Если подготовиться, результат покажет подготовку. Без неё он покажет, что есть на самом деле.",
+    "uz": "To‘liq vaqt, hammasi yopiq, oldindan takrorlamasdan. Tayyorlanib ishlasangiz, natija tayyorgarlikni ko‘rsatadi. Tayyorlanmasangiz, aslida nima borligini ko‘rsatadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Do the paper in one sitting, or one full section of it", "ru": "Сделать вариант за один раз или целиком один его раздел", "uz": "Variantni bir o‘tirishda yoki bitta bo‘limini to‘liq ishlash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Mark it like a stranger", "ru": "Проверить как чужую работу", "uz": "Begona odamdek tekshirish" },
+   "do": {
+    "en": "Next day, with the official answers. Give a point only for what is on the paper, not for what you meant. Then ask of every lost point why it was lost, because five causes need five different repairs.",
+    "ru": "На следующий день, по официальным ответам. Балл только за то, что написано, а не за то, что вы имели в виду. Потом о каждом потерянном балле спросите, почему он потерян: пять причин чинятся по-разному.",
+    "uz": "Ertasi kuni, rasmiy javoblar bilan. Ballni nazarda tutganingizga emas, faqat yozilganiga bering. Keyin har bir yo‘qotilgan ball haqida nega deb so‘rang: beshta sabab besh xil tuzatiladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Mark one section and name the cause of each lost point", "ru": "Проверить один раздел и назвать причину каждого потерянного балла", "uz": "Bitta bo‘limni tekshirib, har bir yo‘qotilgan ball sababini aytish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Repair by cause", "ru": "Чинить по причинам", "uz": "Sababiga qarab tuzatish" },
+   "do": {
+    "en": "Start with the cause that cost you most. Often it isn’t the hardest topic but a habit, such as reading too fast, and you can work on a habit from today.",
+    "ru": "Начните с причины, которая обошлась дороже всего. Часто это не самая трудная тема, а привычка, например читать слишком быстро, и заняться ею можно уже сегодня.",
+    "uz": "Eng ko‘p ball olib qo‘ygan sababdan boshlang. Ko‘pincha bu eng qiyin mavzu emas, bir odat bo‘ladi, masalan, juda tez o‘qish. Odat ustida esa bugundanoq ishlasa bo‘ladi."
+   },
+   "until": { "by": "tries", "kind": "use", "n": 20 },
+   "day": [
+    { "do": { "en": "Repair one mistake until it comes out right alone", "ru": "Чинить одну ошибку, пока не получится без помощи", "uz": "Bitta xatoni yordamsiz to‘g‘ri chiqquncha tuzatish" }, "to": "mistakes" },
+    { "do": { "en": "Learn one thing you didn’t know, and keep it as an idea", "ru": "Выучить одно, чего не знали, и сохранить как идею", "uz": "Bilmagan bitta narsangizni o‘rganib, fikr sifatida saqlash" }, "to": "page" },
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Again, and side by side", "ru": "Ещё раз, а потом рядом", "uz": "Yana bir bor, yonma-yon" },
+   "do": {
+    "en": "After about a week, do the lost questions again on a clean sheet, then take a new paper cold. Laid side by side, papers show what the people who set them ask again and again.",
+    "ru": "Примерно через неделю ещё раз сделайте на чистом листе вопросы, где потеряли баллы, а потом возьмите новый вариант без подготовки. Если положить варианты рядом, видно, что составители спрашивают снова и снова.",
+    "uz": "Bir haftacha o‘tgach, ball yo‘qotgan savollaringizni toza qog‘ozda qayta ishlang, keyin yangi variantni tayyorgarliksiz oling. Variantlarni yonma-yon qo‘ysangiz, tuzuvchilar qayta-qayta nimani so‘rashi ko‘rinadi."
+   },
+   "until": { "by": "runs", "n": 2, "score": 0.75 },
+   "day": [
+    { "do": { "en": "Do the lost questions again, without the solution", "ru": "Переделать вопросы с потерянными баллами, не глядя в решение", "uz": "Ball yo‘qotilgan savollarni yechimga qaramay qayta ishlash" }, "to": "page" },
+    { "do": { "en": "Rehearse with fresh questions", "ru": "Репетиция на новых вопросах", "uz": "Yangi savollar bilan repetitsiya" }, "to": "rehearse" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "Before I turn the paper over", "ru": "Прежде чем открыть вариант", "uz": "Variantni ochishdan oldin" },
+   "put": [
+    { "todo": { "en": "A real old paper, with its answers or marking rules put away", "ru": "Настоящий старый вариант, ответы и критерии убраны", "uz": "Haqiqiy eski variant, javoblari va baholash qoidalari olib qo‘yilgan" } },
+    { "todo": { "en": "Two of the newest papers kept back, untouched, for the end", "ru": "Два самых новых варианта отложены до конца нетронутыми", "uz": "Eng yangi ikkita variant ochilmagan, oxiriga olib qo‘yilgan" } },
+    { "todo": { "en": "The clock set, the phone in another room", "ru": "Часы поставлены, телефон в другой комнате", "uz": "Soat qo‘yilgan, telefon boshqa xonada" } },
+    { "en": "My guess before I start: how much will I get, and where will I lose most?", "ru": "Моя догадка до начала: сколько я наберу и где потеряю больше всего?", "uz": "Boshlashdan oldingi taxminim: qancha olaman va eng ko‘p qayerda yo‘qotaman?" }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "Right after it", "ru": "Сразу после", "uz": "Ishlab bo‘lishim bilan" },
+   "put": [
+    { "en": "Before looking at any answers: which questions did I guess, and which did I leave?", "ru": "Ещё не глядя в ответы: где были догадки, а что осталось пустым?", "uz": "Javoblarga qaramasdan: qaysilariga taxminan javob berdim, qaysilarini tashlab ketdim?" },
+    { "en": "Where was I when half the time was over?", "ru": "На каком вопросе прошла половина времени?", "uz": "Vaqtning yarmi o‘tganda qaysi savolda edim?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Where the points went", "ru": "Куда ушли баллы", "uz": "Ballar qayerga ketdi" },
+   "put": [
+    { "en": "A right answer that I guessed goes in here too. Next time the guess may fall the other way.", "ru": "Угаданный верный ответ тоже сюда. В следующий раз может и не повезти.", "uz": "Taxminan topilgan to‘g‘ri javob ham shu yerga yoziladi. Keyingi safar taxmin to‘g‘ri chiqmasligi mumkin." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Question", "ru": "Вопрос", "uz": "Savol" },
+       { "en": "Points lost", "ru": "Потеряно", "uz": "Yo‘qotilgan ball" },
+       { "en": "Cause", "ru": "Причина", "uz": "Sababi" },
+       { "en": "What would have saved it", "ru": "Что бы это спасло", "uz": "Nima saqlab qolardi" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Five causes, five repairs", "ru": "Пять причин, пять способов починить", "uz": "Besh sabab, besh xil tuzatish" },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Cause", "ru": "Причина", "uz": "Sabab" },
+       { "en": "What helps", "ru": "Что помогает", "uz": "Nima yordam beradi" },
+       { "en": "How many points", "ru": "Сколько баллов", "uz": "Necha ball" }
+      ],
+      "rows": [
+       [{ "en": "I didn’t know it", "ru": "Я этого не знаю", "uz": "Bilmasdim" }, { "en": "Learn it, then say it from memory", "ru": "Выучить и рассказать по памяти", "uz": "O‘rganib, yoddan aytish" }, ""],
+       [{ "en": "I knew it, but it didn’t come", "ru": "Знаю, но не вспомнилось", "uz": "Bilardim, lekin esimga kelmadi" }, { "en": "Recall it on several days, not reread it", "ru": "Вспоминать в разные дни, а не перечитывать", "uz": "Qayta o‘qimay, turli kunlarda eslash" }, ""],
+       [{ "en": "I misread the question", "ru": "Вопрос прочитан неверно", "uz": "Savolni noto‘g‘ri o‘qidim" }, { "en": "Underline what is asked before answering", "ru": "До ответа подчеркнуть, что спрашивают", "uz": "Javobdan oldin nima so‘ralganini chizib olish" }, ""],
+       [{ "en": "A slip on the way", "ru": "Промах по невнимательности", "uz": "E’tiborsizlikdan xato" }, { "en": "One check at the place where it happens", "ru": "Одна проверка в том месте, где это бывает", "uz": "Shu xato chiqadigan joyda bir tekshirish" }, ""],
+       [{ "en": "Time ran out", "ru": "Не хватило времени", "uz": "Vaqt yetmadi" }, { "en": "Another order, and a limit for each question", "ru": "Другой порядок и предел на каждый вопрос", "uz": "Boshqa tartib va har bir savolga vaqt chegarasi" }, ""]
+      ]
+     }
+    },
+    { "en": "Which cause cost me most? Is it the one I expected?", "ru": "Какая причина обошлась дороже всего? Неожиданно ли это для меня?", "uz": "Qaysi sabab eng ko‘p ball olib qo‘ydi? Buni kutganmidim?" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The most expensive cause", "ru": "Самая дорогая причина", "uz": "Eng qimmatga tushgan sabab" },
+   "put": [
+    { "en": "At which exact moment does it happen? What will I do at that moment from now on?", "ru": "В какой именно момент это происходит? Что я теперь буду делать в этот момент?", "uz": "Bu aynan qaysi lahzada yuz beradi? Endi shu lahzada nima qilaman?" },
+    { "todo": { "en": "Three questions of the same kind, with this one thing in mind", "ru": "Три вопроса того же вида, думая только об этом", "uz": "Shu bitta narsani yodda tutib, o‘sha turdagi uchta savol" } },
+    { "tool": "mysteps" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The lost questions, on a clean sheet", "ru": "Те же вопросы, на чистом листе", "uz": "O‘sha savollar, toza qog‘ozda" },
+   "put": [
+    { "en": "I remember the answer, but can I find the way to it? Explain each step as if somebody asked “why this?”", "ru": "Ответ я помню, но найду ли к нему путь? Объясните каждый шаг так, будто вас спросили: «почему так?»", "uz": "Javob esimda, lekin unga olib boradigan yo‘lni topamanmi? Har bir qadamni kimdir “nega shunday?” deb so‘ragandek tushuntiring." },
+    { "todo": { "en": "Those that failed twice, marked for one more week", "ru": "Те, что дважды не вышли, отмечены ещё на неделю", "uz": "Ikki marta chiqmaganlari yana bir haftaga belgilandi" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "What they ask again and again", "ru": "О чём спрашивают снова и снова", "uz": "Qayta-qayta nima so‘raladi" },
+   "put": [
+    { "en": "Lay all the papers next to each other. The words change, the idea under them often doesn’t.", "ru": "Положите все варианты рядом. Слова меняются, а мысль под ними часто та же.", "uz": "Barcha variantlarni yonma-yon qo‘ying. So‘zlari o‘zgaradi, ostidagi fikr esa ko‘pincha o‘sha." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "The idea", "ru": "Мысль", "uz": "Fikr" },
+       { "en": "In how many papers", "ru": "В скольких вариантах", "uz": "Nechta variantda" },
+       { "en": "How it is dressed up", "ru": "В каком виде она приходит", "uz": "Qanday ko‘rinishda keladi" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    },
+    { "en": "What has never come up? It can still come, so I give it little time, but not none.", "ru": "Чего ни разу не было? Это ещё может попасться, поэтому времени даю мало, но не ноль.", "uz": "Nima hali biror marta ham tushmagan? U ham tushishi mumkin, shuning uchun oz bo‘lsa ham vaqt beraman." }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You look at the right answer, nod and turn the page. Nodding isn’t knowing. Do it again on a clean sheet a few days later, and only then count it as closed.",
+  "ru": "Вы смотрите на верный ответ, киваете и переворачиваете страницу. Кивнуть ещё не значит уметь. Сделайте вопрос заново через несколько дней и только тогда считайте закрытым.",
+  "uz": "To‘g‘ri javobga qarab, bosh irg‘aysiz va sahifani o‘girasiz. Bosh irg‘ash bilish degani emas. Bir necha kundan keyin toza qog‘ozda qayta ishlang, shundagina yopildi deb hisoblang."
+ },
+ "signs": {
+  "en": "Your guess before a paper comes close to the result after it, and the same cause stops appearing twice.",
+  "ru": "Догадка до варианта всё ближе к результату после него, и одна и та же причина больше не повторяется.",
+  "uz": "Variantdan oldingi taxminingiz natijaga tobora yaqin chiqadi va bir xil sabab ikki marta uchramay qo‘yadi."
+ },
+ "next": ["error-log", "mixed-practice", "last-three-days"]
+}

@@ -1,0 +1,425 @@
+{
+ "id": "first-hour",
+ "group": "start",
+ "minutes": 60,
+ "length": {
+  "en": "one sitting, about an hour",
+  "ru": "за один присест, около часа",
+  "uz": "bir o‘tirishda, taxminan bir soat"
+ },
+ "name": {
+  "en": "The first hour of anything",
+  "ru": "Первый час в новом деле",
+  "uz": "Yangi ishning birinchi soati"
+ },
+ "what": {
+  "en": "One hour by the clock: a look around, half an hour of doing something real, and an honest decision at the end.",
+  "ru": "Один час по часам: сначала осмотреться, потом полчаса делать что-то настоящее, а в конце честно решить, нужно ли вам это.",
+  "uz": "Soatga qarab bir soat: avval atrofga qaraysiz, keyin yarim soat haqiqiy ish qilasiz, oxirida bu sizga kerakmi, o‘zingizga rostini aytasiz."
+ },
+ "when": {
+  "en": "Something has caught your eye, and you don’t know yet whether it is for you.",
+  "ru": "Что-то вас зацепило, но вы пока не знаете, ваше ли это.",
+  "uz": "Bir narsa sizni qiziqtirib qoldi, lekin u sizga mosmi, hali bilmaysiz."
+ },
+ "for": [
+  {
+   "en": "Chess",
+   "ru": "Шахматы",
+   "uz": "Shaxmat"
+  },
+  {
+   "en": "Bookkeeping",
+   "ru": "Бухгалтерия",
+   "uz": "Buxgalteriya"
+  },
+  {
+   "en": "Baking bread",
+   "ru": "Выпечка хлеба",
+   "uz": "Non yopish"
+  },
+  {
+   "en": "Programming",
+   "ru": "Программирование",
+   "uz": "Dasturlash"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Ten minutes: watch it done",
+    "ru": "Десять минут: посмотреть, как это делают",
+    "uz": "O‘n daqiqa: qanday qilinishini ko‘rish"
+   },
+   "do": {
+    "en": "Don’t begin with lesson one. Find somebody doing it for real and see what they are busy with, minute by minute. Lesson one shows you the entrance, this shows you the house.",
+    "ru": "Не начинайте с первого урока. Найдите человека, который занимается этим всерьёз, и посмотрите, чем он занят минуту за минутой. Первый урок показывает вход, а вам нужно увидеть дом.",
+    "uz": "Birinchi darsdan boshlamang. Bu ish bilan chinakam shug‘ullanadigan odamni toping va u har daqiqada nima qilayotganiga qarang. Birinchi dars eshikni ko‘rsatadi, sizga esa uyning ichi kerak."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Watch somebody do it, and write what you see",
+      "ru": "Посмотреть, как это делают, и записать увиденное",
+      "uz": "Birov buni qilayotganini kuzatib, ko‘rganlaringizni yozish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ten minutes: find the smallest real piece",
+    "ru": "Десять минут: найти самый маленький настоящий кусочек",
+    "uz": "O‘n daqiqa: eng kichik haqiqiy bo‘lakni topish"
+   },
+   "do": {
+    "en": "Choose something tiny that people in this field would still recognise as their own work. Reading about it doesn’t count: reading feels much the same everywhere, so it tells you nothing about this.",
+    "ru": "Выберите что-то крошечное, в чём знающие люди всё же узнают своё дело. Чтение не считается: читать везде примерно одинаково, и об этом деле оно ничего вам не скажет.",
+    "uz": "Juda kichik, lekin shu soha odamlari “ha, bu bizning ish” deydigan narsani tanlang. O‘qish hisobga kirmaydi: o‘qish hamma sohada deyarli bir xil, shuning uchun aynan bu ish haqida hech narsa aytmaydi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Choose what you will finish today",
+      "ru": "Выбрать, что вы сегодня доведёте до конца",
+      "uz": "Bugun nimani oxiriga yetkazishni tanlash"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Half an hour: do it",
+    "ru": "Полчаса: сделать",
+    "uz": "Yarim soat: bajarish"
+   },
+   "do": {
+    "en": "Do it clumsily and to the end. Halfway through you will want to go and read a little more. Write the question down and carry on, because now you know what to ask.",
+    "ru": "Делайте неуклюже, но до конца. На полпути захочется пойти и ещё немного почитать. Запишите вопрос и продолжайте: теперь вы хотя бы знаете, о чём спрашивать.",
+    "uz": "Qo‘pol chiqsa ham, oxirigacha qiling. Yarmiga borganda yana ozgina o‘qib olgingiz keladi. Savolni yozib qo‘ying va davom eting: endi nimani so‘rashni bilasiz."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Do the small piece from beginning to end",
+      "ru": "Сделать выбранное от начала до конца",
+      "uz": "Tanlangan ishni boshidan oxirigacha qilish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ten minutes: decide",
+    "ru": "Десять минут: решить",
+    "uz": "O‘n daqiqa: qaror qilish"
+   },
+   "do": {
+    "en": "Decide now, while the feeling is fresh. Every field has a dull part that comes back each day. Ask yourself about that part, not about the success at the end.",
+    "ru": "Решайте сейчас, пока ощущения свежие. В каждом деле есть скучная часть, которая возвращается каждый день. Спросите себя о ней, а не об успехе в конце.",
+    "uz": "Taassurot sovumasdan, hozir qaror qiling. Har bir ishning har kuni qaytadigan zerikarli qismi bor. O‘zingizdan oxiridagi muvaffaqiyat haqida emas, shu qism haqida so‘rang."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Write yes, no or later, and the reason",
+      "ru": "Написать «да», «нет» или «потом» и почему",
+      "uz": "“Ha”, “yo‘q” yoki “keyinroq” deb yozish va sababini aytish"
+     },
+     "to": "page"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "This hour",
+    "ru": "Этот час",
+    "uz": "Shu bir soat"
+   },
+   "put": [
+    {
+     "todo": {
+      "en": "The phone is silent and nobody needs me for an hour",
+      "ru": "Телефон молчит, и целый час меня никто не ждёт",
+      "uz": "Telefon ovozsiz, bir soat hech kim meni kutmaydi"
+     }
+    },
+    {
+     "tool": "routine",
+     "data": {
+      "title": {
+       "en": "One hour, four parts",
+       "ru": "Один час, четыре части",
+       "uz": "Bir soat, to‘rt qism"
+      },
+      "steps": [
+       {
+        "do": {
+         "en": "Watch it done",
+         "ru": "Посмотреть, как это делают",
+         "uz": "Qanday qilinishini ko‘rish"
+        },
+        "minutes": 10
+       },
+       {
+        "do": {
+         "en": "Choose the smallest real piece",
+         "ru": "Выбрать самый маленький настоящий кусочек",
+         "uz": "Eng kichik haqiqiy bo‘lakni tanlash"
+        },
+        "minutes": 10
+       },
+       {
+        "do": {
+         "en": "Do it to the end",
+         "ru": "Сделать до конца",
+         "uz": "Oxirigacha qilish"
+        },
+        "minutes": 30
+       },
+       {
+        "do": {
+         "en": "Decide",
+         "ru": "Решить",
+         "uz": "Qaror qilish"
+        },
+        "minutes": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "What they actually do",
+    "ru": "Чем они заняты на самом деле",
+    "uz": "Ular aslida nima qiladi"
+   },
+   "put": [
+    {
+     "en": "Before I look: how do I imagine an ordinary day of somebody who does this?",
+     "ru": "Прежде чем смотреть: каким я представляю обычный день человека, который этим занимается?",
+     "uz": "Ko‘rishdan oldin: bu ish bilan shug‘ullanadigan odamning oddiy kunini qanday tasavvur qilaman?"
+    },
+    {
+     "en": "After five minutes of watching: what did I not expect?",
+     "ru": "После пяти минут наблюдения: что оказалось неожиданным?",
+     "uz": "Besh daqiqa kuzatgandan keyin: nimani kutmagan edim?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What they were busy with",
+        "ru": "Чем они были заняты",
+        "uz": "Nima bilan band edi"
+       },
+       {
+        "en": "Would I like doing it?",
+        "ru": "Понравилось бы это мне?",
+        "uz": "Buni qilish menga yoqarmidi?"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "My small real piece",
+    "ru": "Мой маленький настоящий кусочек",
+    "uz": "Mening kichik haqiqiy bo‘lagim"
+   },
+   "put": [
+    {
+     "en": "What could I finish today that is the real thing, only very small?",
+     "ru": "Что я могу сегодня закончить, чтобы это было настоящее дело, только очень маленькое?",
+     "uz": "Bugun nimani tugata olaman? Haqiqiy ish bo‘lsin, faqat juda kichkina."
+    },
+    {
+     "todo": {
+      "en": "It fits into half an hour",
+      "ru": "Это укладывается в полчаса",
+      "uz": "Yarim soatga sig‘adi"
+     }
+    },
+    {
+     "todo": {
+      "en": "Everything I need for it is already here",
+      "ru": "Всё нужное уже под рукой",
+      "uz": "Kerakli hamma narsa hozir yonimda"
+     }
+    },
+    {
+     "todo": {
+      "en": "At the end there will be something to see, hear or show",
+      "ru": "В конце будет что увидеть, услышать или показать",
+      "uz": "Oxirida ko‘radigan, eshitadigan yoki ko‘rsatadigan narsa bo‘ladi"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "While I was doing it",
+    "ru": "Пока я это делаю",
+    "uz": "Qilayotgan paytimda"
+   },
+   "put": [
+    {
+     "en": "Questions that came up on the way. I don’t look for the answers yet.",
+     "ru": "Вопросы, которые возникли по дороге. Ответы пока не ищу.",
+     "uz": "Yo‘l-yo‘lakay tug‘ilgan savollar. Javobini hozircha qidirmayman."
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "My first tries",
+       "ru": "Первые попытки",
+       "uz": "Birinchi urinishlarim"
+      },
+      "aim": {
+       "en": "To finish one small real piece",
+       "ru": "Довести до конца один маленький настоящий кусочек",
+       "uz": "Bitta kichik haqiqiy bo‘lakni oxiriga yetkazish"
+      },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "What I can do now",
+    "ru": "Что я теперь умею",
+    "uz": "Endi nima qila olaman"
+   },
+   "put": [
+    {
+     "en": "An hour ago I couldn’t … Now I can …",
+     "ru": "Час назад у меня не получалось … Теперь я могу …",
+     "uz": "Bir soat oldin … qila olmasdim. Endi … qila olaman."
+    },
+    {
+     "en": "A friend asks what this is, really. What do I say, now that I have tried it?",
+     "ru": "Друг спрашивает, что это вообще такое. Что я отвечу теперь, после первой попытки?",
+     "uz": "Do‘stim “bu o‘zi nima?” deb so‘radi. Endi, sinab ko‘rganimdan keyin, nima deyman?"
+    },
+    {
+     "tool": "explain"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Yes, no or later",
+    "ru": "Да, нет или потом",
+    "uz": "Ha, yo‘q yoki keyinroq"
+   },
+   "put": [
+    {
+     "en": "When did I forget the clock, and when did I keep looking at it?",
+     "ru": "Когда время летело незаметно, а когда хотелось смотреть на часы?",
+     "uz": "Qachon vaqtni unutdim, qachon esa soatga qarayverdim?"
+    },
+    {
+     "en": "Which part here is dull and comes back every time? Would I do it on a tired Tuesday evening?",
+     "ru": "Что здесь скучно и повторяется каждый раз? Стану ли я делать это во вторник вечером, когда нет сил?",
+     "uz": "Bu yerda har safar qaytadigan zerikarli qism qaysi? Charchagan seshanba oqshomida ham uni qilarmidim?"
+    },
+    {
+     "en": "My answer today is … because …",
+     "ru": "Мой ответ сегодня: … потому что …",
+     "uz": "Bugungi javobim: … chunki …"
+    },
+    {
+     "en": "“No” is a good answer too. It has cost me one hour and not a year.",
+     "ru": "«Нет» тоже хороший ответ. Он стоил мне часа, а не года.",
+     "uz": "“Yo‘q” ham yaxshi javob. U menga bir yilga emas, bir soatga tushdi."
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "The next sitting, if there is one",
+    "ru": "Следующий раз, если он будет",
+    "uz": "Keyingi safar, agar bo‘lsa"
+   },
+   "put": [
+    {
+     "en": "Day, hour and place:",
+     "ru": "День, час и место:",
+     "uz": "Kuni, soati va joyi:"
+    },
+    {
+     "en": "Of all the questions I wrote down, I start with this one:",
+     "ru": "Из всех записанных вопросов начну с этого:",
+     "uz": "Yozib qo‘ygan savollarimdan shunisidan boshlayman:"
+    },
+    {
+     "todo": {
+      "en": "If the answer was no, I cross it off and stop feeling that I ought to",
+      "ru": "Если ответ «нет», вычёркиваю и больше не думаю, что надо бы",
+      "uz": "Javob “yo‘q” bo‘lsa, ro‘yxatdan o‘chiraman va “qilishim kerak edi” deb yurmayman"
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The hour goes into looking for the best course, the best book, the best equipment. Take whatever is closest. You will choose well later, when you know what you are choosing for.",
+  "ru": "Час уходит на поиски лучшего курса, лучшей книги, лучшего снаряжения. Возьмите то, что ближе. Хорошо выбрать вы сможете потом, когда поймёте, для чего выбираете.",
+  "uz": "Bir soat eng yaxshi kurs, eng yaxshi kitob yoki jihozni qidirishga ketib qoladi. Eng yaqinidagisini oling. Nima uchun tanlayotganingizni bilganingizda, keyin yaxshisini tanlaysiz."
+ },
+ "signs": {
+  "en": "There is one small thing that wasn’t there an hour ago, and you can say in one sentence whether you want a second hour.",
+  "ru": "Появилась одна маленькая вещь, которой час назад не было, и вы можете одной фразой сказать, хотите ли второй такой час.",
+  "uz": "Bir soat oldin yo‘q bo‘lgan bitta kichik narsa paydo bo‘ldi va yana bir soat xohlaysizmi, bir gap bilan ayta olasiz."
+ },
+ "next": [
+  "map-first",
+  "choose-teachers",
+  "thirty-days"
+ ]
+}

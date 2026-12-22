@@ -101,6 +101,8 @@ export const ways: Way[] = [
 ];
 export const groupsOf = ['Any subject', 'Languages', 'Maths and science', 'Reading and people', 'Making and doing'] as const;
 export const wayOf = (w: string) => ways.find((x) => x.id === w) ?? ways.find((x) => x.id === 'open')!;
+/** The way a space follows: the stages of its template, or one of the ways here. */
+export const wayFor = (s: { way: string; plan?: { from: string; name: string; stages: Way['stages'] } }): Way => (s.plan?.stages?.length ? { id: `t-${s.plan.from}`, name: s.plan.name, group: 'Any subject', what: '', when: '', stages: s.plan.stages, leaves: [] } : wayOf(s.way));
 /** The way that fits what somebody typed. Plain words, no guessing about the person. */
 export function fits(title: string, due: boolean): string {
   const s = title.toLowerCase(), has = (r: RegExp) => r.test(s);

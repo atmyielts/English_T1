@@ -1,0 +1,566 @@
+{
+ "id": "listen-first",
+ "group": "language",
+ "minutes": 20,
+ "length": {
+  "en": "about a month",
+  "ru": "около месяца",
+  "uz": "taxminan bir oy"
+ },
+ "name": {
+  "en": "The ear comes first",
+  "ru": "Сначала на слух",
+  "uz": "Avval quloq"
+ },
+ "what": {
+  "en": "The same half minute of speech, many times: first its tune, then where the words begin, then on paper. Only after that do you read what was said.",
+  "ru": "Одни и те же полминуты речи, много раз: сначала мелодия, потом границы слов, потом запись на бумаге. И только после этого вы читаете, что было сказано.",
+  "uz": "O‘sha yarim daqiqalik nutq, ko‘p marta: avval ohangi, keyin so‘zlar qayerdan boshlanishi, keyin qog‘ozda. Nima deyilganini shundan keyingina o‘qiysiz."
+ },
+ "when": {
+  "en": "You can read it, but when people speak it is one long noise.",
+  "ru": "Читать вы можете, а живая речь сливается в сплошной шум.",
+  "uz": "O‘qiy olasiz, lekin odamlar gapirsa, hammasi bitta uzun shovqinga aylanadi."
+ },
+ "for": [
+  {
+   "en": "Talk among my new colleagues",
+   "ru": "Разговоры новых коллег",
+   "uz": "Yangi hamkasblarimning gaplari"
+  },
+  {
+   "en": "Films without subtitles",
+   "ru": "Фильмы без субтитров",
+   "uz": "Subtitrsiz filmlar"
+  },
+  {
+   "en": "Announcements at a station",
+   "ru": "Объявления на вокзале",
+   "uz": "Vokzaldagi e’lonlar"
+  },
+  {
+   "en": "Lectures in another language",
+   "ru": "Лекции на другом языке",
+   "uz": "Boshqa tildagi ma’ruzalar"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Only the tune",
+    "ru": "Только мелодия",
+    "uz": "Faqat ohang"
+   },
+   "do": {
+    "en": "Don’t try to understand yet. Hear where the voice rises, where it rests and what it leans on. People divide speech with their voice, and those pieces are what you will work with.",
+    "ru": "Пока не пытайтесь понять. Слушайте, где голос идёт вверх, где отдыхает, что выделяет. Люди делят речь голосом, и с этими кусочками вы дальше и будете работать.",
+    "uz": "Hozircha tushunishga urinmang. Ovoz qayerda ko‘tarilishini, qayerda tin olishini, nimani ta’kidlashini eshiting. Odam nutqni ovozi bilan bo‘laklarga bo‘ladi, keyin siz o‘sha bo‘laklar bilan ishlaysiz."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Hear one recording five times, eyes closed",
+      "ru": "Прослушать одну запись пять раз с закрытыми глазами",
+      "uz": "Bitta audioni ko‘z yumib besh marta tinglash"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Where one word ends",
+    "ru": "Где кончается слово",
+    "uz": "So‘z qayerda tugaydi"
+   },
+   "do": {
+    "en": "On paper there are gaps between words. In the air there are none, you have to put them there yourself. So each time you listen for one thing only, because an ear that wants everything catches nothing.",
+    "ru": "На бумаге между словами есть пробелы. В воздухе их нет, их расставляете вы сами. Поэтому каждый раз слушайте только что-то одно: ухо, которое хочет всего сразу, не ловит ничего.",
+    "uz": "Qog‘ozda so‘zlar orasida bo‘sh joy bor. Havoda esa yo‘q, uni o‘zingiz qo‘yasiz. Shuning uchun har safar faqat bitta narsaga quloq soling: birdaniga hammasini istagan quloq hech narsani tutolmaydi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Listen again, with one question",
+      "ru": "Послушать ещё раз, с одним вопросом",
+      "uz": "Bitta savol bilan yana tinglash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Have two similar sounds said in mixed order",
+      "ru": "Попросить произнести два похожих звука вразбивку",
+      "uz": "Ikkita o‘xshash tovushni aralash tartibda aytib berishni so‘rash"
+     }
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "On paper, and then the text",
+    "ru": "На бумагу, а потом текст",
+    "uz": "Avval qog‘ozga, keyin matn"
+   },
+   "do": {
+    "en": "Write what you hear, with dots where there was nothing. Then open the text and ask of every gap why it is there. A word you don’t know and a word you know but didn’t recognise need quite different work.",
+    "ru": "Пишите, что слышите, а где ничего не поймали, ставьте точки. Потом откройте текст и про каждый пропуск спросите, откуда он. Незнакомое слово и слово знакомое, но не узнанное, требуют совсем разной работы.",
+    "uz": "Eshitganingizni yozing, tutolmagan joyingizga nuqta qo‘ying. Keyin matnni oching va har bir bo‘sh joy haqida nega shunday bo‘lganini so‘rang. Bilmagan so‘z bilan bilib turib tanimagan so‘z butunlay boshqa-boshqa ish talab qiladi."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 30
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Write down one piece, then compare",
+      "ru": "Записать один кусочек и сравнить",
+      "uz": "Bitta bo‘lakni yozib, solishtirish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today, by ear",
+      "ru": "Повторить на слух то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni eshitib takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Other voices, once only",
+    "ru": "Другие голоса, один раз",
+    "uz": "Boshqa ovozlar, faqat bir marta"
+   },
+   "do": {
+    "en": "So far you know one voice and can play it again. In life nobody lets you. Now take new speakers, hear them once, and when a word is gone, let it go and stay with the next one.",
+    "ru": "До сих пор был один голос, и его можно было включить снова. В жизни так не бывает. Теперь берите новых людей, слушайте один раз, а упущенное слово отпускайте и держитесь за следующее.",
+    "uz": "Shu paytgacha bitta ovoz bor edi va uni qayta qo‘yish mumkin edi. Hayotda bunday bo‘lmaydi. Endi yangi odamlarni oling, bir marta tinglang, o‘tib ketgan so‘zni qo‘yib yuboring va keyingisiga ergashing."
+   },
+   "until": {
+    "by": "days",
+    "n": 14
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Hear a new voice once and say what it was about",
+      "ru": "Один раз послушать новый голос и сказать, о чём речь",
+      "uz": "Yangi ovozni bir marta tinglab, nima haqida ekanini aytish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "My recordings",
+    "ru": "Мои записи",
+    "uz": "Mening audiolarim"
+   },
+   "put": [
+    {
+     "en": "Twenty to forty seconds each, real speech, with a written text that I don’t open yet. Which voice could I bear to hear thirty times? For a sign language I take a film and watch.",
+     "ru": "По двадцать-сорок секунд, живая речь, есть текст, но я его пока не открываю. Какой голос я смогу слушать тридцать раз? Для жестового языка беру видео и смотрю.",
+     "uz": "Har biri yigirma-qirq soniya, jonli nutq, matni ham bor, lekin hozircha uni ochmayman. Qaysi ovozni o‘ttiz marta tinglasam ham zerikmayman? Imo-ishora tili uchun video olaman va tomosha qilaman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Recording",
+        "ru": "Запись",
+        "uz": "Audio"
+       },
+       {
+        "en": "Who speaks, and to whom",
+        "ru": "Кто и кому говорит",
+        "uz": "Kim kimga gapiryapti"
+       },
+       {
+        "en": "Where the text is",
+        "ru": "Где лежит текст",
+        "uz": "Matni qayerda"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "The line of the voice",
+    "ru": "Линия голоса",
+    "uz": "Ovoz chizig‘i"
+   },
+   "put": [
+    {
+     "en": "Draw half a minute as one line: up where the voice rises, a gap where it rests, thicker where it leans. Where does the speaker sound sure, and where does a question or a new thought begin?",
+     "ru": "Нарисуйте полминуты одной линией: вверх, где голос поднимается, разрыв, где пауза, толще, где он нажимает. Где человек звучит уверенно, а где начинается вопрос или новая мысль?",
+     "uz": "Yarim daqiqani bitta chiziq bilan chizing: ovoz ko‘tarilsa yuqoriga, tin olsa uzilish, urg‘u bersa qalinroq. Gapiruvchi qayerda ishonchli eshitiladi, qayerda savol yoki yangi fikr boshlanadi?"
+    },
+    {
+     "tool": "sketch"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "One recording, five questions",
+    "ru": "Одна запись, пять вопросов",
+    "uz": "Bitta audio, beshta savol"
+   },
+   "put": [
+    {
+     "en": "One row each time I listen. I write what I hear, not what I think it must be.",
+     "ru": "Одно прослушивание, одна строка. Пишу то, что слышу, а не то, что там, по-моему, должно быть.",
+     "uz": "Har tinglaganda bitta qator. Bo‘lsa kerak deb o‘ylaganimni emas, eshitganimni yozaman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What I listen for",
+        "ru": "Что слушаю",
+        "uz": "Nimaga quloq solaman"
+       },
+       {
+        "en": "What I heard",
+        "ru": "Что слышно",
+        "uz": "Nima eshitdim"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "en": "How many pieces lie between the pauses",
+         "ru": "Сколько кусочков между паузами",
+         "uz": "Pauzalar orasida nechta bo‘lak bor"
+        },
+        ""
+       ],
+       [
+        {
+         "en": "What comes more than once",
+         "ru": "Что повторяется",
+         "uz": "Nima takrorlanadi"
+        },
+        ""
+       ],
+       [
+        {
+         "en": "The last word of each piece",
+         "ru": "Последнее слово каждого кусочка",
+         "uz": "Har bir bo‘lakning oxirgi so‘zi"
+        },
+        ""
+       ],
+       [
+        {
+         "en": "How many words are in the shortest piece",
+         "ru": "Сколько слов в самом коротком кусочке",
+         "uz": "Eng qisqa bo‘lakda nechta so‘z bor"
+        },
+        ""
+       ],
+       [
+        {
+         "en": "What it is probably about",
+         "ru": "О чём это, скорее всего",
+         "uz": "Bu, ehtimol, nima haqida"
+        },
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Two sounds I hear as one",
+    "ru": "Два звука, которые для меня один",
+    "uz": "Menga bitta bo‘lib eshitiladigan ikki tovush"
+   },
+   "put": [
+    {
+     "en": "Which two words differ only in this? What is it that decides: length, height, breath, the place in the mouth? Somebody says them in mixed order and I point, until I’m right ten times running.",
+     "ru": "Какие два слова отличаются только этим? Что решает: длина, высота, дыхание, место во рту? Кто-то говорит их вразбивку, а я показываю, пока не угадаю десять раз подряд.",
+     "uz": "Qaysi ikki so‘z faqat shu bilan farq qiladi? Farqni nima hal qiladi: uzunligimi, balandligimi, nafasmi, og‘izdagi o‘rnimi? Kimdir ularni aralash aytadi, men ko‘rsataman, ketma-ket o‘n marta to‘g‘ri topguncha."
+    },
+    {
+     "tool": "twins"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "What I hear, gaps and all",
+    "ru": "Что я слышу, вместе с пропусками",
+    "uz": "Nima eshitsam, bo‘sh joylari bilan"
+   },
+   "put": [
+    {
+     "en": "I write it here, with dots for what I can’t catch. How many syllables are in the gap? What does it begin with? What could stand there, going by the rest?",
+     "ru": "Пишу здесь, а непойманное отмечаю точками. Сколько слогов в пропуске? С чего он начинается? Что там могло бы стоять, если судить по остальному?",
+     "uz": "Shu yerga yozaman, tutolmaganimga nuqta qo‘yaman. Bo‘sh joyda nechta bo‘g‘in bor? U qaysi tovushdan boshlanadi? Qolganiga qaraganda u yerda nima bo‘lishi mumkin?"
+    },
+    {
+     "todo": {
+      "en": "Three times without stopping",
+      "ru": "Три раза без остановки",
+      "uz": "Uch marta to‘xtatmasdan"
+     }
+    },
+    {
+     "todo": {
+      "en": "Then piece by piece",
+      "ru": "Потом по кусочкам",
+      "uz": "Keyin bo‘laklab"
+     }
+    },
+    {
+     "todo": {
+      "en": "Only now open the text",
+      "ru": "И только теперь открыть текст",
+      "uz": "Matnni endigina ochish"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Why I missed it",
+    "ru": "Почему не расслышалось",
+    "uz": "Nega eshitolmadim"
+   },
+   "put": [
+    {
+     "en": "There are four reasons. I didn’t know the word. I knew it, but in fast speech it sounds different. Two words had grown together. Or I was still busy with the one before. Which one do I have most often?",
+     "ru": "Причин четыре. Слово незнакомо. Оно знакомо, но в быстрой речи звучит иначе. Два слова срослись. Или мысли ещё были заняты предыдущим. Какая у меня чаще всего?",
+     "uz": "To‘rtta sabab bor. So‘zni bilmasdim. Bilardim, lekin tez nutqda u boshqacha eshitiladi. Ikki so‘z qo‘shilib ketgan. Yoki xayolim hali oldingi so‘zda edi. Menda qaysi biri ko‘proq uchraydi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What I heard",
+        "ru": "Что послышалось",
+        "uz": "Nima eshitildi"
+       },
+       {
+        "en": "What was said",
+        "ru": "Что было сказано",
+        "uz": "Aslida nima deyilgan"
+       },
+       {
+        "en": "Which of the four",
+        "ru": "Какая из четырёх",
+        "uz": "To‘rttadan qaysi biri"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "The hardest sentences once more",
+    "ru": "Самые трудные фразы ещё раз",
+    "uz": "Eng qiyin gaplar yana bir marta"
+   },
+   "put": [
+    {
+     "en": "Which three sentences had the most gaps? They go in here. Today I leave them alone, and in three days I write them by ear.",
+     "ru": "В каких трёх фразах было больше всего пропусков? Они идут сюда. Сегодня я их не трогаю, а через три дня пишу на слух.",
+     "uz": "Qaysi uchta gapda bo‘sh joy eng ko‘p edi? Ularni shu yerga kiritaman. Bugun ularga tegmayman, uch kundan keyin eshitib yozaman."
+    },
+    {
+     "tool": "dictation"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "A new voice, heard once",
+    "ru": "Новый голос, один раз",
+    "uz": "Yangi ovoz, bir marta"
+   },
+   "put": [
+    {
+     "en": "Older, younger, faster, from another region, with noise behind them: whom do I find hardest, and what exactly does their speech do?",
+     "ru": "Старше, моложе, быстрее, из других мест, с шумом на фоне: кого мне понять труднее всего и что именно происходит в их речи?",
+     "uz": "Kattaroq, yoshroq, tezroq, boshqa joydan, orqasida shovqin bor: kimni tushunish menga eng qiyin va uning nutqida aynan nima bo‘ladi?"
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "New voices",
+       "ru": "Новые голоса",
+       "uz": "Yangi ovozlar"
+      },
+      "aim": {
+       "en": "Say in two sentences what it was about",
+       "ru": "Сказать в двух фразах, о чём была речь",
+       "uz": "Nima haqida ekanini ikkita gapda aytish"
+      },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Twenty minutes for the ear",
+    "ru": "Двадцать минут для слуха",
+    "uz": "Quloq uchun yigirma daqiqa"
+   },
+   "put": [
+    {
+     "en": "When in the day is it quiet around me and I’m not yet tired? That is when this belongs.",
+     "ru": "Когда за день вокруг меня тихо, а усталости ещё нет? Тогда этому и место.",
+     "uz": "Kunning qaysi paytida atrofim tinch va men hali charchamagan bo‘laman? Bu mashg‘ulotning vaqti o‘sha."
+    },
+    {
+     "tool": "routine",
+     "data": {
+      "title": {
+       "en": "A session by ear",
+       "ru": "Занятие на слух",
+       "uz": "Tinglash mashg‘uloti"
+      },
+      "steps": [
+       {
+        "do": {
+         "en": "An old recording, without its text",
+         "ru": "Старая запись, без текста",
+         "uz": "Eski audio, matnsiz"
+        },
+        "minutes": 3
+       },
+       {
+        "do": {
+         "en": "A new voice, once, then say what it was about",
+         "ru": "Новый голос, один раз, и сказать, о чём речь",
+         "uz": "Yangi ovoz, bir marta, keyin nima haqida ekanini aytish"
+        },
+        "minutes": 3
+       },
+       {
+        "do": {
+         "en": "Write down one piece of it",
+         "ru": "Записать из неё один кусочек",
+         "uz": "Undan bitta bo‘lakni yozish"
+        },
+        "minutes": 8
+       },
+       {
+        "do": {
+         "en": "Open the text and find the reason for each gap",
+         "ru": "Открыть текст и найти причину каждого пропуска",
+         "uz": "Matnni ochib, har bir bo‘sh joyning sababini topish"
+        },
+        "minutes": 4
+       },
+       {
+        "do": {
+         "en": "Hear it once more, now that it is clear",
+         "ru": "Послушать ещё раз, когда всё ясно",
+         "uz": "Hammasi tushunarli bo‘lgach, yana bir marta tinglash"
+        },
+        "minutes": 2
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The text is right there, and once you have seen it, your eyes do the hearing. Keep it closed until the gaps are on paper, even if that takes ten rounds.",
+  "ru": "Текст под рукой, но стоит его увидеть, и вместо ушей работают глаза. Не открывайте его, пока пропуски не окажутся на бумаге, пусть даже после десятого раза.",
+  "uz": "Matn shundoq yoningizda, uni bir ko‘rsangiz, quloq o‘rniga ko‘z eshita boshlaydi. Bo‘sh joylar qog‘ozga tushmaguncha uni ochmang, o‘n marta tinglashga to‘g‘ri kelsa ham."
+ },
+ "signs": {
+  "en": "You hear a word you don’t know and can repeat exactly how it sounded. And people seem to have begun speaking more slowly.",
+  "ru": "Вы слышите незнакомое слово и можете точно повторить, как оно звучало. И кажется, что люди стали говорить медленнее.",
+  "uz": "Bilmagan so‘zingizni eshitib, u qanday yangraganini aynan qaytara olasiz. Odamlar ham go‘yo sekinroq gapira boshlagandek tuyuladi."
+ },
+ "next": [
+  "speak-early",
+  "past-the-middle"
+ ]
+}

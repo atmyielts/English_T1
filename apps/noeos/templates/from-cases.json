@@ -1,0 +1,181 @@
+{
+ "id": "from-cases",
+ "group": "make",
+ "minutes": 30,
+ "length": { "en": "four to six weeks, two or three cases a week", "ru": "от четырёх до шести недель, два или три случая в неделю", "uz": "to‘rt-olti hafta, haftasiga ikki-uchta holat" },
+ "name": { "en": "Learn from cases", "ru": "Учиться на случаях", "uz": "Real holatlardan o‘rganish" },
+ "what": {
+  "en": "You stop each case before the end, decide for yourself, and only then read what happened. From the gaps between the two you collect patterns.",
+  "ru": "Вы останавливаете каждый случай до развязки, решаете сами и только потом читаете, чем всё кончилось. Из расхождений складываются закономерности.",
+  "uz": "Har bir holatni yakunidan oldin to‘xtatasiz, o‘zingiz qaror qilasiz va shundan keyingina nima bo‘lganini o‘qiysiz. Ikkisi orasidagi farqdan qonuniyatlar yig‘iladi."
+ },
+ "when": {
+  "en": "You know the rules, but in front of a real case you don’t know where to start.",
+  "ru": "Правила вы знаете, но перед настоящим случаем теряетесь, с чего начать.",
+  "uz": "Qoidalarni bilasiz, lekin haqiqiy holat oldida nimadan boshlashni bilmay qolasiz."
+ },
+ "for": [
+  { "en": "Illnesses in children", "ru": "Детские болезни", "uz": "Bolalar kasalliklari" },
+  { "en": "Court decisions", "ru": "Судебные решения", "uz": "Sud qarorlari" },
+  { "en": "Chess endings", "ru": "Шахматные окончания", "uz": "Shaxmat yakunlari" },
+  { "en": "Engine repair", "ru": "Ремонт двигателей", "uz": "Dvigatel ta’mirlash" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Collect cases, hide the endings", "ru": "Собрать случаи и спрятать развязки", "uz": "Holatlarni yig‘ish, yakunini yashirish" },
+   "do": {
+    "en": "Find about ten real cases whose outcome is known, and cover the outcome. Once you know the ending, everything before it looks obvious, and you can’t practise deciding any more.",
+    "ru": "Найдите около десяти настоящих случаев с известным исходом и закройте исход. Когда знаешь конец, всё до него кажется очевидным, и учиться решать уже не на чем.",
+    "uz": "Natijasi ma’lum bo‘lgan o‘nga yaqin haqiqiy holat toping va natijasini yopib qo‘ying. Yakunini bilsangiz, undan oldingi hamma narsa ravshandek ko‘rinadi va qaror qilishni mashq qilib bo‘lmaydi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Add three cases and cover how they ended", "ru": "Добавить три случая и закрыть, чем они кончились", "uz": "Uchta holat qo‘shib, qanday tugaganini yopib qo‘yish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Decide first, then read", "ru": "Сначала решить, потом читать", "uz": "Avval qaror, keyin o‘qish" },
+   "do": {
+    "en": "Read as far as the moment of decision. Write what you would do and why, then read on. It has to be written, because afterwards your memory will tell you that you knew it all along.",
+    "ru": "Читайте до того места, где надо решать. Запишите, что бы вы сделали и почему, и только потом читайте дальше. Именно запишите: потом память будет уверять, что вы так и думали.",
+    "uz": "Qaror qilish kerak bo‘lgan joygacha o‘qing. Nima qilgan bo‘lardingiz va nega, shuni yozing, keyin davom eting. Aynan yozing, chunki keyin xotira, men buni boshidan bilgandim, deb aldaydi."
+   },
+   "until": { "by": "days", "n": 8 },
+   "day": [
+    { "do": { "en": "Take one case up to the decision and write yours", "ru": "Дойти в одном случае до решения и записать своё", "uz": "Bitta holatda qaror joyigacha borib, o‘zingiznikini yozish" }, "to": "page" },
+    { "do": { "en": "Read the outcome and name what you didn’t see", "ru": "Прочитать исход и назвать, чего вы не заметили", "uz": "Natijani o‘qib, nimani ko‘rmaganingizni aytish" } },
+    { "do": { "en": "Bring back what is due today", "ru": "Вспомнить то, что пришло на сегодня", "uz": "Bugunga kelganlarini eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Lay them side by side", "ru": "Разложить рядом", "uz": "Yonma-yon qo‘yish" },
+   "do": {
+    "en": "One case is a story. Two side by side begin to show a rule. Look above all for pairs that seemed alike and ended differently, and find the small thing that turned them.",
+    "ru": "Один случай остаётся историей. Два рядом уже показывают правило. Ищите прежде всего пары, которые были похожи, а кончились по-разному, и ту мелочь, которая всё повернула.",
+    "uz": "Bitta holat shunchaki hikoya. Yonma-yon turgan ikkitasi qoidani ko‘rsata boshlaydi. Avvalo bir-biriga o‘xshab, har xil tugagan juftlarni va hammasini burib yuborgan mayda narsani qidiring."
+   },
+   "until": { "by": "ideas", "n": 6 },
+   "day": [
+    { "do": { "en": "Compare two cases and keep one pattern", "ru": "Сравнить два случая и сохранить одну закономерность", "uz": "Ikki holatni solishtirib, bitta qonuniyatni saqlash" }, "to": "page" },
+    { "do": { "en": "Do a mixed set of problems", "ru": "Решить задачи вперемешку", "uz": "Aralash masalalarni yechish" }, "to": "mixed" }
+   ]
+  },
+  {
+   "name": { "en": "A case nobody has solved for you", "ru": "Случай без готового ответа", "uz": "Tayyor javobi yo‘q holat" },
+   "do": {
+    "en": "Take a new case and go through it aloud: what you see, what you suspect, what else it could be, what you would check first. Then let somebody with more experience hear it, or compare it with how it ended.",
+    "ru": "Возьмите новый случай и пройдите его вслух: что вижу, что подозреваю, что ещё это может быть, что проверю первым. Потом расскажите тому, кто опытнее, или сравните с тем, чем всё кончилось.",
+    "uz": "Yangi holatni olib, ovoz chiqarib tahlil qiling: nimani ko‘ryapman, nimadan shubhalanyapman, yana nima bo‘lishi mumkin, avval nimani tekshiraman. Keyin tajribaliroq odamga aytib bering yoki qanday tugagani bilan solishtiring."
+   },
+   "until": { "by": "tries", "kind": "explain", "n": 3 },
+   "day": [
+    { "do": { "en": "Think one new case through aloud", "ru": "Разобрать вслух один новый случай", "uz": "Bitta yangi holatni ovoz chiqarib tahlil qilish" }, "to": "explain" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "My collection of cases", "ru": "Моё собрание случаев", "uz": "Mening holatlar to‘plamim" },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Case", "ru": "Случай", "uz": "Holat" },
+       { "en": "Where somebody had to decide", "ru": "Где пришлось решать", "uz": "Qayerda qaror qilish kerak bo‘lgan" },
+       { "en": "Where I can find the ending", "ru": "Где посмотреть развязку", "uz": "Yakunini qayerdan topaman" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    },
+    { "todo": { "en": "At least three that went wrong", "ru": "Не меньше трёх с плохим концом", "uz": "Kamida uchtasi yomon tugagan bo‘lsin" } },
+    { "todo": { "en": "At least three quite ordinary ones, because those are what you meet most", "ru": "Не меньше трёх самых обычных, ведь они встречаются чаще всего", "uz": "Kamida uchtasi eng oddiysidan bo‘lsin, chunki hayotda ko‘proq shular uchraydi" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "How I go through a case", "ru": "Как я разбираю случай", "uz": "Holatni qanday o‘rganaman" },
+   "put": [
+    {
+     "tool": "routine",
+     "data": {
+      "title": { "en": "One case, half an hour", "ru": "Один случай, полчаса", "uz": "Bitta holat, yarim soat" },
+      "steps": [
+       { "do": { "en": "Read as far as the decision and stop", "ru": "Дочитать до места решения и остановиться", "uz": "Qaror joyigacha o‘qib, to‘xtash" }, "minutes": 7 },
+       { "do": { "en": "Write what you would do, why, and how sure you are", "ru": "Записать, что бы вы сделали, почему и насколько уверены", "uz": "Nima qilardingiz, nega va qanchalik ishonchingiz komil, shuni yozish" }, "minutes": 7 },
+       { "do": { "en": "Read what was done and how it ended", "ru": "Прочитать, что сделали и чем кончилось", "uz": "Nima qilinganini va qanday tugaganini o‘qish" }, "minutes": 8 },
+       { "do": { "en": "Compare the reasons, not only the results", "ru": "Сравнить доводы, а не только итог", "uz": "Faqat natijani emas, sabablarni ham solishtirish" }, "minutes": 8 }
+      ]
+     }
+    },
+    { "en": "Which question do I ask first in every case? Write it here, and change it when a better one turns up.", "ru": "Какой вопрос я задаю в любом случае первым? Запишите его здесь и меняйте, когда найдётся лучший.", "uz": "Har qanday holatda birinchi qaysi savolni beraman? Shu yerga yozing va yaxshirog‘i topilsa, almashtiring." }
+   ]
+  },
+  {
+   "stage": 1,
+   "chapters": true,
+   "or": [
+    { "en": "A case that looks simple", "ru": "Случай, который кажется простым", "uz": "Oddiy ko‘ringan holat" },
+    { "en": "A case that ended badly", "ru": "Случай, который плохо кончился", "uz": "Yomon tugagan holat" },
+    { "en": "A case where experts disagreed", "ru": "Случай, о котором спорили знатоки", "uz": "Bilimdonlar tortishgan holat" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "My decisions and what came", "ru": "Мои решения и что вышло", "uz": "Qarorlarim va nima chiqdi" },
+   "put": [
+    { "en": "A good decision can end badly, and a poor one can be lucky. Judge the reason you had, not only the end.", "ru": "Хорошее решение может кончиться плохо, а слабому может повезти. Оценивайте свой довод, а не только исход.", "uz": "Yaxshi qaror yomon tugashi, yomonining esa omadi kelishi mumkin. Faqat natijaga emas, asosingizga baho bering." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "What I decided", "ru": "Моё решение", "uz": "Nima qaror qildim" },
+       { "en": "Why", "ru": "Почему", "uz": "Nega" },
+       { "en": "What happened", "ru": "Что произошло", "uz": "Nima bo‘ldi" },
+       { "en": "What I overlooked", "ru": "Что осталось незамеченным", "uz": "Nimani ko‘zdan qochirdim" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Alike at first, different in the end", "ru": "Похожи в начале, различны в конце", "uz": "Boshida o‘xshash, oxirida har xil" },
+   "put": [
+    { "en": "Which small fact turned one of them another way? Was it there to be seen from the start?", "ru": "Какая мелочь повернула один из них в другую сторону? Можно ли было заметить её с самого начала?", "uz": "Qaysi mayda dalil ulardan birini boshqa tomonga burdi? Uni boshidan payqash mumkinmidi?" },
+    { "tool": "twins" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "When I see this, I think of that", "ru": "Вижу это и думаю о том", "uz": "Buni ko‘rsam, shuni o‘ylayman" },
+   "put": [
+    { "en": "When I see …, I suspect …, unless …", "ru": "Когда я вижу …, я подозреваю …, если только не …", "uz": "… ko‘rsam, … deb gumon qilaman, faqat … bo‘lmasa." },
+    { "tool": "cards", "data": { "cards": [{ "front": "", "back": "" }, { "front": "", "back": "" }, { "front": "", "back": "" }, { "front": "", "back": "" }] } },
+    { "en": "Which case fits none of my patterns? It is worth more than those that do.", "ru": "Какой случай не подходит ни под одну мою закономерность? Он ценнее тех, что подходят.", "uz": "Qaysi holat birorta qonuniyatimga tushmaydi? U tushadiganlaridan qimmatliroq." }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "A new case, thought through aloud", "ru": "Новый случай, разобранный вслух", "uz": "Yangi holat, ovoz chiqarib tahlil" },
+   "put": [
+    { "en": "What do I really see here, and what have I added myself?", "ru": "Что я здесь действительно вижу, а что домысливаю?", "uz": "Bu yerda aslida nimani ko‘ryapman, nimani o‘zimdan qo‘shyapman?" },
+    { "en": "My first thought is … What else could it be? What would I check to tell the two apart?", "ru": "Первая мысль: … Что ещё это может быть? Что я проверю, чтобы отличить одно от другого?", "uz": "Birinchi fikrim: … Yana nima bo‘lishi mumkin? Ikkisini ajratish uchun nimani tekshiraman?" },
+    { "tool": "explain" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You peek at the ending because deciding feels slow. Then you are only reading stories. Write one line of your own first, even if it is a poor guess.",
+  "ru": "Вы подглядываете развязку, потому что решать самому долго. Тогда вы просто читаете истории. Сначала напишите хотя бы одну свою строку, пусть даже это слабая догадка.",
+  "uz": "O‘zingiz qaror qilish sekin tuyulib, yakuniga qarab qo‘yasiz. Unda shunchaki hikoya o‘qigan bo‘lasiz. Avval o‘zingizdan bir satr yozing, mayli, zaif taxmin bo‘lsa ham."
+ },
+ "signs": {
+  "en": "In a new case you know what to look at first, and a sentence such as “this is like that one, except …” comes by itself.",
+  "ru": "В новом случае вы знаете, на что смотреть сначала, и сама собой приходит мысль: «Это как тот случай, только…»",
+  "uz": "Yangi holatda avval nimaga qarashni bilasiz va «bu o‘shanga o‘xshaydi, faqat…» degan fikr o‘zi keladi."
+ },
+ "next": ["tell-apart", "mixed-practice", "examples-to-rule"]
+}

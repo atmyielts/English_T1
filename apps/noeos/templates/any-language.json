@@ -1,0 +1,816 @@
+{
+ "id": "any-language",
+ "group": "language",
+ "minutes": 30,
+ "length": {
+  "en": "two to four months",
+  "ru": "от двух до четырёх месяцев",
+  "uz": "ikki oydan to‘rt oygacha"
+ },
+ "name": {
+  "en": "Any language from zero",
+  "ru": "Любой язык с нуля",
+  "uz": "Istalgan til noldan"
+ },
+ "what": {
+  "en": "You take ten sentences you would really say and find in them how the language works: its sounds, its order, its politeness. Then you talk with somebody.",
+  "ru": "Вы берёте десять фраз, которые сами сказали бы, и по ним видите, как устроен язык: звуки, порядок слов, вежливость. А потом говорите с живым человеком.",
+  "uz": "O‘zingiz chindan aytadigan o‘nta gapni olasiz va til qanday tuzilganini shulardan ko‘rasiz: tovushlar, so‘z tartibi, hurmat. Keyin kimdir bilan suhbatlashasiz."
+ },
+ "when": {
+  "en": "You are starting with nothing and don’t know what to take first.",
+  "ru": "Вы начинаете с нуля и не знаете, за что взяться сначала.",
+  "uz": "Noldan boshlayapsiz va avval nimadan boshlashni bilmayapsiz."
+ },
+ "for": [
+  {
+   "en": "The language of a country I’m moving to",
+   "ru": "Язык страны, куда я переезжаю",
+   "uz": "Men ko‘chib boradigan mamlakat tili"
+  },
+  {
+   "en": "My grandparents’ language",
+   "ru": "Язык моих бабушки и дедушки",
+   "uz": "Buvim va bobomning tili"
+  },
+  {
+   "en": "A sign language",
+   "ru": "Жестовый язык",
+   "uz": "Imo-ishora tili"
+  },
+  {
+   "en": "A language for work",
+   "ru": "Язык для работы",
+   "uz": "Ish uchun kerak til"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "What it is made of",
+    "ru": "Из чего он сделан",
+    "uz": "U nimadan tuzilgan"
+   },
+   "do": {
+    "en": "Before the words come the pieces: sounds, or hand shapes and movements in a sign language, and the way they are written down. Get them roughly right now. A difference you can’t hear today will be missing in every word that has it.",
+    "ru": "До слов идут их части: звуки, а в жестовом языке формы рук и движения, и то, как всё это записывают. Освойте их сейчас хотя бы примерно. Разница, которую вы не слышите сегодня, потеряется в каждом слове, где она есть.",
+    "uz": "So‘zlardan oldin ularning bo‘laklari keladi: tovushlar, imo-ishora tilida esa qo‘l shakllari va harakatlar, hamda ularning yozilishi. Hozir ularni taxminan bo‘lsa ham o‘rganib oling. Bugun eshitmagan farqingiz u bor har bir so‘zda yo‘qolib qoladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Take three sounds or signs and find a word for each",
+      "ru": "Взять три звука или жеста и найти к каждому слово",
+      "uz": "Uchta tovush yoki ishorani olib, har biriga bittadan so‘z topish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Listen for five minutes without trying to understand",
+      "ru": "Пять минут слушать, не пытаясь понять",
+      "uz": "Tushunishga urinmasdan besh daqiqa tinglash"
+     }
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ten sentences of my own",
+    "ru": "Десять своих фраз",
+    "uz": "O‘zimning o‘nta gapim"
+   },
+   "do": {
+    "en": "Sentences from a book slip away because you never need them. Take ten you would say this week and learn each one whole, as if it were a single long word. The grammar is already inside. You will take it out in the next stage.",
+    "ru": "Фразы из учебника забываются, потому что они вам не нужны. Возьмите десять, которые сказали бы на этой неделе, и учите каждую целиком, как одно длинное слово. Грамматика в них уже есть, на следующем этапе вы её достанете.",
+    "uz": "Kitobdagi gaplar esdan chiqadi, chunki ular sizga kerak bo‘lmaydi. Shu haftada o‘zingiz aytadigan o‘ntasini oling va har birini bitta uzun so‘zdek butunligicha o‘rganing. Grammatika ularning ichida bor, uni keyingi bosqichda chiqarib olasiz."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 30
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Say what comes back today",
+      "ru": "Сказать то, что пришло на сегодня",
+      "uz": "Bugun qaytgan gaplarni aytish"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "Add two sentences and have them checked",
+      "ru": "Добавить две фразы и дать их проверить",
+      "uz": "Ikkita gap qo‘shib, tekshirtirish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "One sentence, turned every way",
+    "ru": "Одна фраза на все лады",
+    "uz": "Bitta gap har xil ko‘rinishda"
+   },
+   "do": {
+    "en": "Change one thing at a time in a sentence you know: who, when, how many, yes to no. Whatever moves is the grammar. You see the rule with your own eyes first, and when you read about it later, it has somewhere to go.",
+    "ru": "Меняйте в знакомой фразе по одной вещи: кто, когда, сколько, да на нет. Всё, что при этом сдвинулось, и есть грамматика. Сначала вы видите правило сами, и потом, когда прочтёте о нём, ему будет за что зацепиться.",
+    "uz": "Tanish gapda har safar bitta narsani o‘zgartiring: kim, qachon, nechta, ha o‘rniga yo‘q. Shunda nima siljisa, grammatika o‘sha. Qoidani avval o‘z ko‘zingiz bilan ko‘rasiz, keyin u haqda o‘qisangiz, darrov o‘rniga tushadi."
+   },
+   "until": {
+    "by": "level",
+    "level": "recalled",
+    "share": 0.7
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Turn one sentence and keep what moved as an idea",
+      "ru": "Изменить одну фразу и сохранить как идею то, что сдвинулось",
+      "uz": "Bitta gapni o‘zgartirib, siljigan narsani fikr sifatida saqlash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The small things of every day",
+    "ru": "Мелочи каждого дня",
+    "uz": "Har kungi mayda narsalar"
+   },
+   "do": {
+    "en": "How to address people, numbers, hours, and what to say when you are lost. They turn up in every talk and they go by fast. Learn them until you no longer have to think, so that your head is free for the other person.",
+    "ru": "Как обращаться к людям, числа, время и что сказать, если вы потеряли нить. Это есть в каждом разговоре и пролетает быстро. Учите, пока не перестанете задумываться, тогда голова свободна для собеседника.",
+    "uz": "Odamlarga qanday murojaat qilish, sonlar, soat va gapni yo‘qotib qo‘yganda nima deyish. Bular har bir suhbatda uchraydi va tez o‘tib ketadi. O‘ylamasdan aytadigan bo‘lguncha o‘rganing, shunda xayolingiz suhbatdoshda bo‘ladi."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 90
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Do what comes back today, aloud",
+      "ru": "Повторить вслух то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni ovoz chiqarib takrorlash"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "Say every price and hour you see today",
+      "ru": "Называть все цены и время, которые попадутся за день",
+      "uz": "Bugun ko‘zingizga tushgan har bir narx va soatni aytish"
+     }
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The first real conversation",
+    "ru": "Первый настоящий разговор",
+    "uz": "Birinchi haqiqiy suhbat"
+   },
+   "do": {
+    "en": "Fifteen minutes with a patient person, about things you have prepared. It isn’t an exam. It shows you which words you really need, and those are your list for the weeks after.",
+    "ru": "Пятнадцать минут с терпеливым человеком о том, к чему вы готовились. Это не экзамен. Разговор покажет, какие слова вам нужны на самом деле, и это ваш список на следующие недели.",
+    "uz": "Sabrli odam bilan oldindan tayyorlangan mavzularda o‘n besh daqiqa. Bu imtihon emas. Suhbat sizga aslida qaysi so‘zlar kerakligini ko‘rsatadi, keyingi haftalar uchun ro‘yxatingiz shu bo‘ladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Prepare one question and one answer for the talk",
+      "ru": "Подготовить к разговору один вопрос и один ответ",
+      "uz": "Suhbatga bitta savol va bitta javob tayyorlash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "The sounds, or the movements",
+    "ru": "Звуки или движения",
+    "uz": "Tovushlar yoki harakatlar"
+   },
+   "put": [
+    {
+     "en": "Which sounds does my own language not have? Which two sound the same to me, though people here keep them apart? In a sign language: which hand shapes, which places on the body, and what does the face do?",
+     "ru": "Каких звуков нет в моём языке? Какие два для меня одинаковы, хотя здесь их различают? В жестовом языке: какие формы рук, в каком месте у тела, и что при этом делает лицо?",
+     "uz": "Qaysi tovushlar mening tilimda yo‘q? Qaysi ikkitasi menga bir xil eshitiladi, vaholanki bu tilda ular farqlanadi? Imo-ishora tilida: qo‘l qanday shaklda, tananing qayerida va yuz nima qiladi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Sound or sign",
+        "ru": "Звук или жест",
+        "uz": "Tovush yoki ishora"
+       },
+       {
+        "en": "A word it lives in",
+        "ru": "Слово, где он есть",
+        "uz": "U uchraydigan so‘z"
+       },
+       {
+        "en": "Closest thing in my language",
+        "ru": "Самое близкое в моём языке",
+        "uz": "Mening tilimdagi eng yaqini"
+       },
+       {
+        "en": "What my mouth or hand does",
+        "ru": "Что делают губы, язык или рука",
+        "uz": "Og‘zim yoki qo‘lim nima qiladi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "tool": "shadow"
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "How it is written down",
+    "ru": "Как его записывают",
+    "uz": "U qanday yoziladi"
+   },
+   "put": [
+    {
+     "en": "What does one written sign stand for: a sound, a syllable, a whole word? Which way do the lines run? What do I hear that isn’t written, and what is written that nobody says?",
+     "ru": "Что обозначает один письменный знак: звук, слог, целое слово? В какую сторону идут строки? Что слышно, но не пишется, и что пишется, но не произносится?",
+     "uz": "Bitta yozma belgi nimani bildiradi: tovushnimi, bo‘g‘innimi, butun so‘znimi? Satrlar qaysi tomonga yuradi? Nima eshitiladi-yu yozilmaydi, nima yoziladi-yu aytilmaydi?"
+    },
+    {
+     "en": "If it is hardly ever written: how will I note it down so that I can still read it in a month?",
+     "ru": "Если на нём почти не пишут: как мне записывать, чтобы через месяц разобрать свои заметки?",
+     "uz": "Agar bu tilda deyarli yozilmasa, bir oydan keyin ham o‘qiy oladigan qilib qanday yozib boraman?"
+    },
+    {
+     "todo": {
+      "en": "Write my name and the place where I live",
+      "ru": "Записать своё имя и место, где я живу",
+      "uz": "Ismimni va yashaydigan joyimni yozish"
+     }
+    },
+    {
+     "todo": {
+      "en": "Find out which of the signs I will need first",
+      "ru": "Узнать, какие знаки понадобятся первыми",
+      "uz": "Qaysi belgilar birinchi kerak bo‘lishini bilib olish"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Ten sentences I would really say",
+    "ru": "Десять фраз, которые я правда скажу",
+    "uz": "Men chindan aytadigan o‘nta gap"
+   },
+   "put": [
+    {
+     "en": "What did I say today in my own language that I would like to say in the new one, and to whom? Four sentences today, the rest over the next days.",
+     "ru": "Что из сказанного сегодня на родном языке мне хотелось бы сказать на новом, и кому? Сегодня четыре фразы, остальные в ближайшие дни.",
+     "uz": "Bugun ona tilimda aytgan gaplarimdan qaysilarini yangi tilda aytishni xohlardim, kimga? Bugun to‘rtta gap, qolgani keyingi kunlarda."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "In my language",
+        "ru": "На моём языке",
+        "uz": "Mening tilimda"
+       },
+       {
+        "en": "In the new language",
+        "ru": "На новом языке",
+        "uz": "Yangi tilda"
+       },
+       {
+        "en": "Word for word, in the order of the new one",
+        "ru": "Слово в слово, в порядке нового языка",
+        "uz": "So‘zma-so‘z, yangi til tartibida"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "todo": {
+      "en": "Somebody who speaks the language has looked at all ten",
+      "ru": "Все десять посмотрел человек, который говорит на этом языке",
+      "uz": "O‘ntasini ham shu tilda gaplashadigan odam ko‘rib chiqdi"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "One sentence, turned seven ways",
+    "ru": "Одна фраза, семь изменений",
+    "uz": "Bitta gap, yettita o‘zgarish"
+   },
+   "put": [
+    {
+     "en": "Choose a short sentence with a person, an action and a thing. Change only what the row says, then have it checked. What moved, what was added, what stayed?",
+     "ru": "Выберите короткую фразу, где есть человек, действие и предмет. Меняйте только то, что сказано в строке, и дайте проверить. Что сдвинулось, что добавилось, что осталось?",
+     "uz": "Odam, harakat va narsa bor qisqa gap tanlang. Faqat qatorda aytilganini o‘zgartiring va tekshirtiring. Nima siljidi, nima qo‘shildi, nima joyida qoldi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "What I change",
+        "ru": "Что меняю",
+        "uz": "Nimani o‘zgartiraman"
+       },
+       {
+        "en": "The sentence now",
+        "ru": "Фраза теперь",
+        "uz": "Gap endi qanday"
+       },
+       {
+        "en": "What moved",
+        "ru": "Что сдвинулось",
+        "uz": "Nima siljidi"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "en": "Nothing, the plain sentence",
+         "ru": "Ничего, простая фраза",
+         "uz": "Hech nimani, oddiy gap"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "Somebody else does it",
+         "ru": "Это делает кто-то другой",
+         "uz": "Buni boshqa odam qiladi"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "Several people do it",
+         "ru": "Это делают несколько человек",
+         "uz": "Buni bir necha kishi qiladi"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "It was yesterday",
+         "ru": "Это было вчера",
+         "uz": "Bu kecha bo‘lgan"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "It will be tomorrow",
+         "ru": "Это будет завтра",
+         "uz": "Bu ertaga bo‘ladi"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "It doesn’t happen",
+         "ru": "Этого не происходит",
+         "uz": "Bu sodir bo‘lmaydi"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "I ask whether it is so",
+         "ru": "Я спрашиваю, так ли это",
+         "uz": "Shundaymi, deb so‘rayman"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "I ask somebody to do it",
+         "ru": "Я прошу кого-то это сделать",
+         "uz": "Kimdandir shuni qilishni so‘rayman"
+        },
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Who does what to whom",
+    "ru": "Кто, что и кому делает",
+    "uz": "Kim kimga nima qiladi"
+   },
+   "put": [
+    {
+     "en": "Say “I help my friend” and then “my friend helps me”. How do people know who is helping: from the place in the sentence, an ending, a small word, the direction of the hand?",
+     "ru": "Скажите «я помогаю другу», а потом «друг помогает мне». По чему здесь понимают, кто кому помогает: по месту в предложении, окончанию, маленькому слову, направлению руки?",
+     "uz": "“Men do‘stimga yordam beraman” deng, keyin “do‘stim menga yordam beradi” deng. Kim yordam berayotgani nimadan bilinadi: gapdagi o‘rnidanmi, qo‘shimchadanmi, kichik bir so‘zdanmi, qo‘lning yo‘nalishidanmi?"
+    },
+    {
+     "en": "Where does the action stand? Does the word that describes a thing come before it or after it?",
+     "ru": "Где в предложении стоит действие? Слово, которое описывает предмет, идёт до него или после?",
+     "uz": "Harakat gapning qayerida turadi? Narsani tasvirlaydigan so‘z undan oldin keladimi yoki keyin?"
+    },
+    {
+     "tool": "build"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Who I’m talking to",
+    "ru": "С кем я говорю",
+    "uz": "Kim bilan gaplashyapman"
+   },
+   "put": [
+    {
+     "en": "What changes with age, closeness and rank: one word, or the whole sentence? Which mistake here would only make people smile, and which would hurt?",
+     "ru": "Что меняется от возраста, близости и положения: одно слово или вся фраза? Какая ошибка вызовет улыбку, а какая обидит?",
+     "uz": "Yosh, yaqinlik va mavqega qarab nima o‘zgaradi: bitta so‘zmi yoki butun gapmi? Qaysi xatoga odamlar jilmayib qo‘yadi, qaysinisi xafa qiladi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Who",
+        "ru": "Кто",
+        "uz": "Kim"
+       },
+       {
+        "en": "How I greet them",
+        "ru": "Как здороваюсь",
+        "uz": "Qanday salomlashaman"
+       },
+       {
+        "en": "What I call them",
+        "ru": "Как обращаюсь",
+        "uz": "Qanday murojaat qilaman"
+       },
+       {
+        "en": "How I ask for something",
+        "ru": "Как прошу о чём-то",
+        "uz": "Biror narsani qanday so‘rayman"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "en": "A friend of my age",
+         "ru": "Друг моего возраста",
+         "uz": "Tengdosh do‘stim"
+        },
+        "",
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "Someone much older",
+         "ru": "Человек намного старше",
+         "uz": "Mendan ancha katta odam"
+        },
+        "",
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "A stranger at a counter",
+         "ru": "Незнакомый человек за стойкой",
+         "uz": "Peshtaxta ortidagi notanish odam"
+        },
+        "",
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "A child",
+         "ru": "Ребёнок",
+         "uz": "Bola"
+        },
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Numbers, hours, money",
+    "ru": "Числа, время, деньги",
+    "uz": "Sonlar, soat, pul"
+   },
+   "put": [
+    {
+     "en": "How is a long number built: which part comes first? Does the thing I count change its form, or does a small word go between? From which point in the day are the hours counted?",
+     "ru": "Как строится большое число: какая часть идёт первой? Меняется ли форма того, что я считаю, или между ними нужно ещё одно слово? С какого момента суток здесь считают часы?",
+     "uz": "Katta son qanday tuziladi: qaysi qismi birinchi keladi? Sanalayotgan narsaning shakli o‘zgaradimi yoki orasiga yana bir so‘z qo‘shiladimi? Soat kunning qaysi paytidan boshlab sanaladi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "A number from my life",
+        "ru": "Число из моей жизни",
+        "uz": "Hayotimdagi son"
+       },
+       {
+        "en": "In figures",
+        "ru": "Цифрами",
+        "uz": "Raqamda"
+       },
+       {
+        "en": "How it is said",
+        "ru": "Как это говорят",
+        "uz": "Qanday aytiladi"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "en": "The time right now",
+         "ru": "Который сейчас час",
+         "uz": "Hozir soat necha"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "The day I was born",
+         "ru": "День моего рождения",
+         "uz": "Tug‘ilgan kunim"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "What my last meal cost",
+         "ru": "Сколько стоил мой последний обед",
+         "uz": "Oxirgi tushligim necha pul bo‘ldi"
+        },
+        "",
+        ""
+       ],
+       [
+        {
+         "en": "My telephone number",
+         "ru": "Мой номер телефона",
+         "uz": "Telefon raqamim"
+        },
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "tool": "dictation"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "When I’m lost",
+    "ru": "Когда я теряю нить",
+    "uz": "Gapni yo‘qotib qo‘yganimda"
+   },
+   "put": [
+    {
+     "en": "These five keep a talk alive. Which of them would I need most, and how do I say it politely? Write the answer on the back of each card.",
+     "ru": "Эти пять фраз не дают разговору оборваться. Какая нужнее всего мне и как сказать её вежливо? Ответ запишите на обороте карточки.",
+     "uz": "Shu beshta gap suhbatni uzilib qolishdan saqlaydi. Menga qaysi biri eng zarur va uni qanday muloyim aytaman? Javobni kartaning orqasiga yozing."
+    },
+    {
+     "tool": "cards",
+     "data": {
+      "cards": [
+       {
+        "front": {
+         "en": "I didn’t understand that",
+         "ru": "Простите, я не понимаю",
+         "uz": "Buni tushunmadim"
+        },
+        "back": ""
+       },
+       {
+        "front": {
+         "en": "Once more, slowly please",
+         "ru": "Ещё раз, помедленнее, пожалуйста",
+         "uz": "Yana bir marta, sekinroq, iltimos"
+        },
+        "back": ""
+       },
+       {
+        "front": {
+         "en": "What is this called?",
+         "ru": "Как это называется?",
+         "uz": "Bu nima deyiladi?"
+        },
+        "back": ""
+       },
+       {
+        "front": {
+         "en": "Did I say it right?",
+         "ru": "Я правильно говорю?",
+         "uz": "To‘g‘ri aytdimmi?"
+        },
+        "back": ""
+       },
+       {
+        "front": {
+         "en": "One moment, I’m looking for the word",
+         "ru": "Минутку, подбираю слово",
+         "uz": "Bir daqiqa, so‘z qidiryapman"
+        },
+        "back": ""
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": {
+    "en": "Fifteen minutes with somebody",
+    "ru": "Пятнадцать минут с человеком",
+    "uz": "Kimdir bilan o‘n besh daqiqa"
+   },
+   "put": [
+    {
+     "en": "Who has the patience, and on which day? What do we talk about, so that I know half of the words beforehand?",
+     "ru": "У кого хватит терпения и в какой день? О чём будем говорить, чтобы половина слов уже была мне знакома?",
+     "uz": "Kimning sabri yetadi va qaysi kuni? So‘zlarning yarmi oldindan tanish bo‘lishi uchun nima haqida gaplashamiz?"
+    },
+    {
+     "todo": {
+      "en": "Three things I can tell about myself",
+      "ru": "Три вещи, которые я могу рассказать о себе",
+      "uz": "O‘zim haqimda ayta oladigan uchta narsa"
+     }
+    },
+    {
+     "todo": {
+      "en": "Three questions whose answers I’m curious about",
+      "ru": "Три вопроса, ответы на которые мне интересны",
+      "uz": "Javobi menga qiziq bo‘lgan uchta savol"
+     }
+    },
+    {
+     "todo": {
+      "en": "Afterwards: the five words I missed most",
+      "ru": "После разговора: пять слов, которых не хватило больше всего",
+      "uz": "Suhbatdan keyin: eng yetishmagan beshta so‘z"
+     }
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "My first conversations",
+       "ru": "Мои первые разговоры",
+       "uz": "Birinchi suhbatlarim"
+      },
+      "aim": {
+       "en": "Stay in the new language for fifteen minutes",
+       "ru": "Пятнадцать минут не уходить с нового языка",
+       "uz": "O‘n besh daqiqa yangi tildan chiqmaslik"
+      },
+      "rows": []
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You prepare for months and put the talk off until you feel ready. That feeling doesn’t come from preparing. Write down a name and a date in the first week, while it is still too early.",
+  "ru": "Вы готовитесь месяцами и откладываете разговор, пока не почувствуете, что готовы. От подготовки это чувство не приходит. Запишите имя и дату в первую же неделю, когда ещё рано.",
+  "uz": "Oylab tayyorlanib, “tayyorman” degan his kelguncha suhbatni orqaga surasiz. Bu his tayyorgarlikdan kelmaydi. Ism va sanani birinchi haftadayoq, hali erta paytida yozib qo‘ying."
+ },
+ "signs": {
+  "en": "You say a sentence you never learned, because you changed a piece in one you know. And when you are lost, you ask, and stay in the language.",
+  "ru": "Вы говорите фразу, которую не учили, потому что заменили кусочек в знакомой. А потеряв нить, переспрашиваете на том же языке.",
+  "uz": "Yodlamagan gapingizni aytasiz, chunki tanish gapning bir bo‘lagini almashtirdingiz. Gapni yo‘qotib qo‘ysangiz ham, o‘sha tilning o‘zida qayta so‘raysiz."
+ },
+ "next": [
+  "speak-early",
+  "listen-first",
+  "new-signs"
+ ]
+}

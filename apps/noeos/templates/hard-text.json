@@ -1,0 +1,169 @@
+{
+ "id": "hard-text",
+ "group": "make",
+ "minutes": 35,
+ "length": { "en": "one to two weeks for one text", "ru": "одна или две недели на один текст", "uz": "bitta matnga bir-ikki hafta" },
+ "name": { "en": "A text above your level", "ru": "Текст не по зубам", "uz": "Tishingiz o‘tmaydigan matn" },
+ "what": {
+  "en": "You read the same text four times, and each time you look for one thing only: the ground, the words, the skeleton, and whether it convinces you.",
+  "ru": "Вы читаете один и тот же текст четыре раза и каждый раз ищете только одно: общий смысл, слова, скелет рассуждения и, наконец, убеждает ли он вас.",
+  "uz": "Bitta matnni to‘rt marta o‘qiysiz va har safar faqat bitta narsani qidirasiz: umumiy ma’no, so‘zlar, fikrning skeleti va nihoyat, u sizni ishontiradimi."
+ },
+ "when": {
+  "en": "You have read the first paragraph three times and still don’t know what it says.",
+  "ru": "Вы трижды прочитали первый абзац и всё ещё не понимаете, о чём он.",
+  "uz": "Birinchi xatboshini uch marta o‘qidingiz, lekin nima deyilganini hali ham tushunmadingiz."
+ },
+ "for": [
+  { "en": "A research paper", "ru": "Научная статья", "uz": "Ilmiy maqola" },
+  { "en": "A law or a contract", "ru": "Закон или договор", "uz": "Qonun yoki shartnoma" },
+  { "en": "A page of philosophy", "ru": "Страница философии", "uz": "Falsafiy asardan bir parcha" },
+  { "en": "A poem centuries old", "ru": "Стихи многовековой давности", "uz": "Necha asrlik she’r" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "First pass: the ground", "ru": "Первый раз: общий смысл", "uz": "Birinchi o‘qish: umumiy ma’no" },
+   "do": {
+    "en": "Read to the end without stopping and without looking anything up. You will miss a lot, and that is planned: many hard places at the start become clear from what comes after them.",
+    "ru": "Прочитайте до конца, не останавливаясь и никуда не заглядывая. Многое пройдёт мимо, так и задумано: часто трудное место в начале проясняется тем, что идёт после него.",
+    "uz": "To‘xtamasdan va hech qayerga qaramasdan oxirigacha o‘qing. Ko‘p narsa tushunarsiz qoladi, shunday bo‘lishi ham kerak: boshidagi qiyin joylar ko‘pincha keyingi gaplardan oydinlashadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Read it through once, marking only the margin", "ru": "Прочитать целиком один раз, делая пометки только на полях", "uz": "Bir marta to‘liq o‘qib, faqat hoshiyaga belgi qo‘yish" } },
+    { "do": { "en": "Write what you think it says", "ru": "Записать, о чём, по-вашему, этот текст", "uz": "Matn nima haqida deb o‘ylasangiz, shuni yozish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Second pass: the words", "ru": "Второй раз: слова", "uz": "Ikkinchi o‘qish: so‘zlar" },
+   "do": {
+    "en": "Now look things up, but only the words without which a sentence falls apart. Often it is a familiar word used in a special way, so look for its meaning in this text, not only in the dictionary.",
+    "ru": "Теперь можно искать значения, но только тех слов, без которых предложение рассыпается. Часто это знакомое слово в особом смысле, поэтому важно, что оно значит в этом тексте, а не только в словаре.",
+    "uz": "Endi ma’nosini qidirsangiz bo‘ladi, lekin faqat tushib qolsa, gapning ma’nosi yo‘qoladigan so‘zlarni. Ko‘pincha bu tanish so‘zning alohida ma’nosi bo‘ladi, shuning uchun lug‘atdan tashqari, aynan shu matnda nimani anglatishiga qarang."
+   },
+   "until": { "by": "ideas", "n": 8 },
+   "day": [
+    { "do": { "en": "Settle two words the text can’t do without", "ru": "Разобраться с двумя словами, без которых текст не понять", "uz": "Matnni tushunish uchun eng zarur ikkita so‘zni aniqlab olish" }, "to": "page" },
+    { "do": { "en": "Bring back the words due today", "ru": "Вспомнить слова, которые пришли на сегодня", "uz": "Bugunga kelgan so‘zlarni eslash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Third pass: the skeleton", "ru": "Третий раз: скелет", "uz": "Uchinchi o‘qish: skelet" },
+   "do": {
+    "en": "Go through it piece by piece and ask what each piece does: does it claim, prove, limit, give an example, answer an objection? Watch the small words such as because, but, unless. They are the joints.",
+    "ru": "Идите по кускам и спрашивайте, что делает каждый: утверждает, доказывает, ограничивает, даёт пример, отвечает на возражение? Следите за маленькими словами: потому что, но, если не. Это суставы текста.",
+    "uz": "Bo‘lakma-bo‘lak o‘qib, har biri nima qilayotganini so‘rang: da’vo qilyaptimi, isbotlayaptimi, chegara qo‘yyaptimi, misol keltiryaptimi, e’tirozga javob beryaptimi? Chunki, lekin, agar kabi kichik so‘zlarga qarang. Matnning bo‘g‘imlari shular."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Take one piece and say what it does", "ru": "Взять один кусок и сказать, что он делает", "uz": "Bitta bo‘lakni olib, u nima vazifa bajarishini aytish" }, "to": "page" },
+    { "do": { "en": "Close the text and write how the pieces join", "ru": "Закрыть текст и записать, как связаны куски", "uz": "Matnni yopib, bo‘laklar qanday bog‘langanini yozish" }, "to": "close" }
+   ]
+  },
+  {
+   "name": { "en": "Fourth pass: your verdict", "ru": "Четвёртый раз: ваше суждение", "uz": "To‘rtinchi o‘qish: sizning xulosangiz" },
+   "do": {
+    "en": "Now you have earned the right to disagree. Read as a fair judge: first say it so that the author would agree with your account, then say what convinces you and what doesn’t.",
+    "ru": "Теперь вы вправе спорить. Читайте как справедливый судья: сначала изложите мысль так, чтобы автор с вами согласился, а потом скажите, что убеждает, а что нет.",
+    "uz": "Endi bahslashishga haqqingiz bor. Odil hakamdek o‘qing: avval fikrni muallifning o‘zi ham ma’qullaydigan qilib ayting, keyin nimasi ishonarli, nimasi yo‘qligini ayting."
+   },
+   "until": { "by": "tries", "kind": "explain", "n": 3 },
+   "day": [
+    { "do": { "en": "Find the strongest place and the weakest", "ru": "Найти самое сильное место и самое слабое", "uz": "Eng kuchli va eng zaif joyini topish" }, "to": "page" },
+    { "do": { "en": "Say the text in everyday words", "ru": "Пересказать текст обычными словами", "uz": "Matnni kundalik so‘zlar bilan aytib berish" }, "to": "explain" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "After one reading", "ru": "После первого чтения", "uz": "Bir marta o‘qigandan keyin" },
+   "put": [
+    { "todo": { "en": "Read to the end, no dictionary, no going back", "ru": "Дочитать до конца без словаря и возвращений", "uz": "Lug‘atsiz va orqaga qaytmasdan oxirigacha o‘qish" } },
+    { "todo": { "en": "In the margin: a line where it is clear, a question mark where it isn’t", "ru": "На полях: черта, где понятно, и вопрос, где нет", "uz": "Hoshiyada: tushunarli joyga chiziq, tushunarsiz joyga so‘roq belgisi" } },
+    { "en": "I think this text says that … I may be wrong, and I will leave this here to compare at the end.", "ru": "Мне кажется, в этом тексте говорится, что … Возможно, это не так. Оставлю запись, чтобы сравнить в конце.", "uz": "Menimcha, bu matnda … deyilgan. Balki adashayotgandirman, oxirida solishtirish uchun shu yerda qoldiraman." }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "Who is speaking to whom", "ru": "Кто с кем говорит", "uz": "Kim kimga gapiryapti" },
+   "put": [
+    { "en": "Who wrote this, for which readers, and what did they expect those readers to know already?", "ru": "Кто это написал, для каких читателей и что, по мнению автора, они уже знали?", "uz": "Buni kim, qanday o‘quvchilar uchun yozgan va ular nimani oldindan biladi deb hisoblagan?" },
+    { "en": "Hard texts are often an answer to somebody. Whom or what is this one arguing with?", "ru": "Трудный текст часто кому-то отвечает. С кем или с чем спорит этот?", "uz": "Qiyin matn ko‘pincha kimgadir javob bo‘ladi. Bu matn kim bilan yoki nima bilan bahslashyapti?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Words it can’t do without", "ru": "Слова, без которых никак", "uz": "Eng zarur so‘zlar" },
+   "put": [
+    { "en": "Cover the word in its sentence. If you can still follow, let it go. If not, it belongs here.", "ru": "Закройте слово в предложении. Если смысл всё равно ясен, пропустите его. Если нет, ему место здесь.", "uz": "Gapdagi so‘zni yopib ko‘ring. Ma’no baribir tushunarli bo‘lsa, o‘tib keting. Bo‘lmasa, uning joyi shu yerda." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Word", "ru": "Слово", "uz": "So‘z" },
+       { "en": "What it usually means", "ru": "Что значит обычно", "uz": "Odatdagi ma’nosi" },
+       { "en": "What it means here", "ru": "Что значит здесь", "uz": "Shu yerdagi ma’nosi" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The hardest sentence, taken apart", "ru": "Самое трудное предложение по частям", "uz": "Eng qiyin gapni qismlarga ajratish" },
+   "put": [
+    { "en": "Copy it here. Then strike out everything that can go until only this is left: who does what.", "ru": "Перепишите его сюда. Потом вычёркивайте всё лишнее, пока не останется главное: кто что делает.", "uz": "Uni shu yerga ko‘chiring. Keyin ortiqchasini o‘chirib boring, oxirida faqat kim nima qilyapti degan joyi qolsin." },
+    { "en": "Now put the pieces back one at a time. What does each one change?", "ru": "Теперь возвращайте куски по одному. Что меняет каждый?", "uz": "Endi bo‘laklarni bittadan qaytaring. Har biri nimani o‘zgartiradi?" },
+    { "todo": { "en": "Say the whole sentence as I would say it at the kitchen table", "ru": "Сказать всё предложение так, как за кухонным столом", "uz": "Butun gapni oshxonada suhbatlashgandek aytib ko‘rish" } }
+   ]
+  },
+  {
+   "stage": 2,
+   "chapters": true,
+   "or": [
+    { "en": "The opening: what does it do?", "ru": "Начало: что оно делает?", "uz": "Boshi: qanday vazifa bajaradi?" },
+    { "en": "The middle: what does it do?", "ru": "Середина: что она делает?", "uz": "O‘rtasi: qanday vazifa bajaradi?" },
+    { "en": "The end: what does it do?", "ru": "Конец: что он делает?", "uz": "Oxiri: qanday vazifa bajaradi?" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The skeleton", "ru": "Скелет текста", "uz": "Matn skeleti" },
+   "put": [
+    { "en": "On every line between two pieces write the small word that joins them: because, but, for example, unless.", "ru": "На каждой линии между кусками напишите слово, которое их связывает: потому что, но, например, если не.", "uz": "Ikki bo‘lak orasidagi har chiziqqa ularni bog‘laydigan so‘zni yozing: chunki, lekin, masalan, agar." },
+    { "tool": "map" },
+    { "en": "Which one piece holds up all the others?", "ru": "Какой кусок держит на себе все остальные?", "uz": "Qaysi bitta bo‘lak qolgan hammasini ko‘tarib turibdi?" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Does it convince me?", "ru": "Убеждает ли меня это?", "uz": "Bu meni ishontiradimi?" },
+   "put": [
+    { "en": "The author’s main point, put so fairly that the author would nod: …", "ru": "Главная мысль, изложенная так честно, что автор бы кивнул: …", "uz": "Asosiy fikr, muallifning o‘zi ham bosh irg‘aydigan qilib, halol aytilganda: …" },
+    { "tool": "argue" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "For somebody who will never read it", "ru": "Для того, кто его не прочтёт", "uz": "Uni hech qachon o‘qimaydigan odam uchun" },
+   "put": [
+    { "en": "Tell it in five sentences without one word from your table.", "ru": "Расскажите текст в пяти предложениях, не взяв ни одного слова из вашей таблицы.", "uz": "Jadvalingizdagi birorta so‘zni ishlatmasdan, matnni beshta gapda aytib bering." },
+    { "tool": "explain" },
+    { "en": "Look at what you wrote after the first reading. What did you see wrongly, and what misled you?", "ru": "Посмотрите, что вы записали после первого чтения. Что вы поняли неверно и что вас сбило?", "uz": "Birinchi o‘qishdan keyin yozganingizga qarang. Nimani noto‘g‘ri tushungansiz va sizni nima chalg‘itgan?" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You look up every unknown word in the first lines and are worn out by page two. Finish the pass first, with its one aim. What is still dark can wait for the next one.",
+  "ru": "Вы ищете каждое незнакомое слово с первых строк и ко второй странице выдыхаетесь. Сначала закончите чтение с его единственной целью. Непонятное подождёт следующего раза.",
+  "uz": "Birinchi satrlardanoq har bir notanish so‘zni qidirib, ikkinchi betga yetmay charchaysiz. Avval shu o‘qishni o‘zining bitta maqsadi bilan tugating. Tushunarsiz joylar keyingi o‘qishni kutib tursin."
+ },
+ "signs": {
+  "en": "You can point to any paragraph and say why it is there. And the sentence that stopped you on the first day now reads at normal speed.",
+  "ru": "Вы можете указать на любой абзац и сказать, зачем он там. А предложение, на котором вы застряли в первый день, читается с обычной скоростью.",
+  "uz": "Istalgan xatboshini ko‘rsatib, u nima uchun turganini ayta olasiz. Birinchi kuni to‘xtatib qo‘ygan gap esa endi oddiy tezlikda o‘qiladi."
+ },
+ "next": ["words-of-a-field", "big-book", "own-question"]
+}

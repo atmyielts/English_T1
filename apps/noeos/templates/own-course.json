@@ -1,0 +1,501 @@
+{
+ "id": "own-course",
+ "group": "start",
+ "minutes": 40,
+ "length": {
+  "en": "two evenings to build, then two or three months",
+  "ru": "два вечера на составление, потом два-три месяца",
+  "uz": "tuzishga ikki oqshom, keyin ikki-uch oy"
+ },
+ "name": {
+  "en": "Your own course",
+  "ru": "Свой собственный курс",
+  "uz": "O‘zingizning kursingiz"
+ },
+ "what": {
+  "en": "You decide what you will do on the last day, work backwards to the units, write a check for each, and only then look for materials.",
+  "ru": "Вы решаете, что сделаете в последний день, идёте от него назад к разделам, для каждого придумываете проверку и только потом ищете материалы.",
+  "uz": "Oxirgi kuni nima qilishingizni belgilaysiz, undan orqaga qarab bo‘limlarni tuzasiz, har biriga tekshiruv yozasiz va shundan keyingina material qidirasiz."
+ },
+ "when": {
+  "en": "No course fits what you need, so you will have to make one.",
+  "ru": "Ни один готовый курс вам не подходит, придётся составить свой.",
+  "uz": "Tayyor kurslarning hech biri sizga to‘g‘ri kelmaydi, o‘zingiz tuzishingiz kerak."
+ },
+ "for": [
+  {
+   "en": "Economics",
+   "ru": "Экономика",
+   "uz": "Iqtisodiyot"
+  },
+  {
+   "en": "Garden design",
+   "ru": "Устройство сада",
+   "uz": "Bog‘ barpo qilish"
+  },
+  {
+   "en": "Data analysis",
+   "ru": "Анализ данных",
+   "uz": "Ma’lumotlar tahlili"
+  },
+  {
+   "en": "Film history",
+   "ru": "История кино",
+   "uz": "Kino tarixi"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Begin with the last day",
+    "ru": "Начать с последнего дня",
+    "uz": "Oxirgi kundan boshlash"
+   },
+   "do": {
+    "en": "Write what you will do on the last day, not what you will know. Knowing can’t be checked, and a course that can’t be checked never ends. A finished piece of work can be checked.",
+    "ru": "Напишите, что вы сделаете в последний день, а не что будете знать. «Знать» проверить нельзя, а курс, который нельзя проверить, никогда не кончается. Готовую работу проверить можно.",
+    "uz": "Oxirgi kuni nimani bilishingizni emas, nima qilishingizni yozing. “Bilish”ni tekshirib bo‘lmaydi, tekshirib bo‘lmaydigan kurs esa hech qachon tugamaydi. Tayyor ishni tekshirsa bo‘ladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Describe the last day until you can see it",
+      "ru": "Описать последний день так, чтобы его было видно",
+      "uz": "Oxirgi kunni ko‘z oldingizga keladigan qilib tasvirlash"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Backwards to the units",
+    "ru": "Назад, к разделам",
+    "uz": "Orqaga, bo‘limlarga"
+   },
+   "do": {
+    "en": "What must you be able to do just before that, and what before that? Go on until you reach something you can do today. This gives you four to six units, and none that is there only because courses usually have it.",
+    "ru": "Что нужно уметь прямо перед этим, а что ещё раньше? Идите так, пока не дойдёте до того, что умеете уже сегодня. Выйдет четыре-шесть разделов, и ни одного «потому что так принято».",
+    "uz": "Undan sal oldin nimani qila olishingiz kerak, undan ham oldin-chi? Bugun qo‘lingizdan keladigan narsaga yetguncha shunday boring. To‘rt-oltita bo‘lim chiqadi va ularning birortasi “odatda shunday” degani uchun turmaydi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Take one step back from the last day",
+      "ru": "Сделать ещё один шаг назад от последнего дня",
+      "uz": "Oxirgi kundan yana bir qadam orqaga yurish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The check first, then the material",
+    "ru": "Сначала проверка, потом материалы",
+    "uz": "Avval tekshiruv, keyin material"
+   },
+   "do": {
+    "en": "Decide how you will test each unit before you look for a single book. With the test in your hand you see quickly which chapters you need, and which are only interesting.",
+    "ru": "Решите, как проверите каждый раздел, прежде чем искать хоть одну книгу. С проверкой в руках быстро видно, какие главы вам нужны, а какие просто интересны.",
+    "uz": "Birorta kitob qidirishdan oldin har bir bo‘limni qanday tekshirishingizni hal qiling. Qo‘lingizda tekshiruv bo‘lsa, qaysi boblar kerak, qaysilari shunchaki qiziq ekani tez ko‘rinadi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Write the check for one unit, then find its source",
+      "ru": "Написать проверку для одного раздела, потом найти источник",
+      "uz": "Bitta bo‘limga tekshiruv yozib, keyin manba topish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Take your course",
+    "ru": "Пройти свой курс",
+    "uz": "O‘z kursingizni o‘tish"
+   },
+   "do": {
+    "en": "Now you are the student. Move on when the check is passed, not when the chapter is over. If a unit won’t pass, make it smaller, not longer.",
+    "ru": "Теперь вы ученик. Идите дальше, когда проверка пройдена, а не когда кончилась глава. Если раздел не сдаётся, сделайте его меньше, а не дольше.",
+    "uz": "Endi siz o‘quvchisiz. Bob tugaganda emas, tekshiruvdan o‘tganda keyingisiga o‘ting. Bo‘lim hech tekshiruvdan o‘tmasa, uni cho‘zmang, kichraytiring."
+   },
+   "until": {
+    "by": "level",
+    "level": "used",
+    "share": 0.7
+   },
+   "day": [
+    {
+     "do": {
+      "en": "A piece of the unit you are in",
+      "ru": "Кусочек текущего раздела",
+      "uz": "Hozirgi bo‘limdan bir bo‘lak"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "Close the book on yesterday’s page",
+      "ru": "Закрыть книгу на вчерашней странице",
+      "uz": "Kechagi sahifada kitobni yopish"
+     },
+     "to": "close"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The last day, for real",
+    "ru": "Последний день по-настоящему",
+    "uz": "Oxirgi kun, chinakamiga"
+   },
+   "do": {
+    "en": "Do the work you described at the beginning. Measure it against what you wrote then, not against other people.",
+    "ru": "Сделайте работу, которую описали в начале. Сравнивайте её с тем, что написали тогда, а не с другими людьми.",
+    "uz": "Boshida tasvirlagan ishni bajaring. Uni boshqalar bilan emas, o‘shanda yozganingiz bilan solishtiring."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "An hour on the final work",
+      "ru": "Час над итоговой работой",
+      "uz": "Yakuniy ish ustida bir soat"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Explain one decision in it",
+      "ru": "Объяснить одно решение в ней",
+      "uz": "Undagi bitta qarorni tushuntirish"
+     },
+     "to": "explain"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "The last day of my course",
+    "ru": "Последний день моего курса",
+    "uz": "Kursimning oxirgi kuni"
+   },
+   "put": [
+    {
+     "en": "On the last day I sit down and …",
+     "ru": "В последний день я сажусь и …",
+     "uz": "Oxirgi kuni o‘tiraman va …"
+    },
+    {
+     "en": "Who could look at it and tell whether it is done?",
+     "ru": "Кто мог бы посмотреть и сказать, готово ли это?",
+     "uz": "Kim qarab, tayyor yoki tayyor emasligini ayta oladi?"
+    },
+    {
+     "en": "How many hours did I really have for this last week? I plan with that number.",
+     "ru": "Сколько часов на это нашлось бы на прошлой неделе на самом деле? Из этого числа и исхожу.",
+     "uz": "O‘tgan hafta bunga aslida necha soat topilardi? Rejani shu raqamdan tuzaman."
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Step by step backwards",
+    "ru": "Шаг за шагом назад",
+    "uz": "Qadam-baqadam orqaga"
+   },
+   "put": [
+    {
+     "en": "To do that, I must first be able to … And for that? And for that?",
+     "ru": "Чтобы это сделать, сначала нужно уметь … А для этого? А для этого?",
+     "uz": "Buni qilish uchun avval … qila olishim kerak. Buning uchun-chi? Uning uchun-chi?"
+    },
+    {
+     "tool": "order",
+     "data": {
+      "title": {
+       "en": "My units, from the first to the last",
+       "ru": "Мои разделы, от первого до последнего",
+       "uz": "Bo‘limlarim, birinchisidan oxirgisigacha"
+      },
+      "items": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "What my course leaves out",
+    "ru": "Чего в моём курсе не будет",
+    "uz": "Kursimga nima kirmaydi"
+   },
+   "put": [
+    {
+     "en": "What does every course on this contain that my last day doesn’t need?",
+     "ru": "Что есть в любом курсе на эту тему, но для моего последнего дня не нужно?",
+     "uz": "Bu mavzudagi har bir kursda bor, lekin mening oxirgi kunimga kerak bo‘lmagan narsa nima?"
+    },
+    {
+     "en": "Which of these would I miss after all, and in which unit?",
+     "ru": "Чего из этого мне всё-таки будет не хватать, и в каком разделе?",
+     "uz": "Shulardan qaysi biri baribir yetishmay qoladi va qaysi bo‘limda?"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "How I check each unit",
+    "ru": "Как я проверяю каждый раздел",
+    "uz": "Har bir bo‘limni qanday tekshiraman"
+   },
+   "put": [
+    {
+     "en": "A check is something I do without help, and somebody else could see the result.",
+     "ru": "Проверка: я делаю что-то без помощи, и результат мог бы увидеть другой человек.",
+     "uz": "Tekshiruv shuki, men biror ishni yordamsiz qilaman va natijasini boshqa odam ham ko‘ra oladi."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Unit",
+        "ru": "Раздел",
+        "uz": "Bo‘lim"
+       },
+       {
+        "en": "What I do as a check",
+        "ru": "Что я делаю для проверки",
+        "uz": "Tekshirish uchun nima qilaman"
+       },
+       {
+        "en": "It is passed if",
+        "ru": "Пройдено, если",
+        "uz": "O‘tdi, agar"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "One source for each unit",
+    "ru": "По одному источнику на раздел",
+    "uz": "Har bo‘limga bittadan manba"
+   },
+   "put": [
+    {
+     "en": "A second source only when the first leaves me stuck.",
+     "ru": "Второй источник только тогда, когда с первым не выходит.",
+     "uz": "Ikkinchi manba faqat birinchisi yordam bermay qolganda."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Unit",
+        "ru": "Раздел",
+        "uz": "Bo‘lim"
+       },
+       {
+        "en": "Source",
+        "ru": "Источник",
+        "uz": "Manba"
+       },
+       {
+        "en": "The parts I need",
+        "ru": "Какие части нужны",
+        "uz": "Qaysi qismlari kerak"
+       },
+       {
+        "en": "What I skip",
+        "ru": "Что пропускаю",
+        "uz": "Nimani tashlab o‘taman"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "chapters": true,
+   "or": [
+    {
+     "en": "Unit one",
+     "ru": "Раздел первый",
+     "uz": "Birinchi bo‘lim"
+    },
+    {
+     "en": "Unit two",
+     "ru": "Раздел второй",
+     "uz": "Ikkinchi bo‘lim"
+    },
+    {
+     "en": "Unit three",
+     "ru": "Раздел третий",
+     "uz": "Uchinchi bo‘lim"
+    },
+    {
+     "en": "Unit four",
+     "ru": "Раздел четвёртый",
+     "uz": "To‘rtinchi bo‘lim"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Halfway: repair the course",
+    "ru": "На полпути: починить курс",
+    "uz": "Yarim yo‘lda: kursni tuzatish"
+   },
+   "put": [
+    {
+     "en": "Which unit took twice as long as I planned, and why?",
+     "ru": "Какой раздел занял вдвое больше времени, чем было в плане, и почему?",
+     "uz": "Qaysi bo‘lim rejadagidan ikki baravar ko‘p vaqt oldi va nega?"
+    },
+    {
+     "en": "What do I drop so that the last day stays where it is?",
+     "ru": "Что убрать, чтобы последний день остался на своём месте?",
+     "uz": "Oxirgi kun o‘z joyida qolishi uchun nimani olib tashlayman?"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "title": {
+    "en": "The final work",
+    "ru": "Итоговая работа",
+    "uz": "Yakuniy ish"
+   },
+   "put": [
+    {
+     "todo": {
+      "en": "I look things up only where an experienced person would look them up too",
+      "ru": "Подсматриваю только там, где подсмотрел бы и опытный человек",
+      "uz": "Faqat tajribali odam ham qarab oladigan joyda qarab olaman"
+     }
+    },
+    {
+     "todo": {
+      "en": "The person I named on the first page has seen it",
+      "ru": "Её посмотрел человек, указанный на первой странице",
+      "uz": "Birinchi sahifada yozgan odamim uni ko‘rdi"
+     }
+    },
+    {
+     "en": "Next to what I wrote on the first page: what came out as planned, and what came out better or worse?",
+     "ru": "Рядом с тем, что было написано на первой странице: что вышло как задумано, а что лучше или хуже?",
+     "uz": "Birinchi sahifada yozganim yonida: nima o‘ylagandek chiqdi, nima yaxshiroq yoki yomonroq?"
+    },
+    {
+     "en": "If a friend took this course after me, what would I change for them?",
+     "ru": "Если бы этот курс после меня проходил друг, что я изменю для него?",
+     "uz": "Bu kursni mendan keyin do‘stim o‘tsa, u uchun nimani o‘zgartirardim?"
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The course keeps growing, because every good book adds a unit. Ask of each addition which unit it replaces. If the answer is none, it goes on a list for afterwards.",
+  "ru": "Курс разрастается, потому что каждая хорошая книга добавляет раздел. Спрашивайте о каждой добавке, что она заменяет. Если ничего, пусть идёт в список «на потом».",
+  "uz": "Kurs shishib boraveradi, chunki har bir yaxshi kitob yana bitta bo‘lim qo‘shadi. Har bir qo‘shimcha haqida so‘rang: u qaysi bo‘lim o‘rniga keladi? Hech qaysisining bo‘lsa, “keyin uchun” ro‘yxatiga yozing."
+ },
+ "signs": {
+  "en": "On any evening you can say which unit you are in, and what exactly you must do to leave it.",
+  "ru": "В любой вечер вы можете сказать, в каком вы разделе и что именно нужно сделать, чтобы из него выйти.",
+  "uz": "Istalgan oqshom qaysi bo‘limda ekaningizni va undan chiqish uchun aynan nima qilish kerakligini ayta olasiz."
+ },
+ "next": [
+  "build-one-thing",
+  "error-log",
+  "blank-page"
+ ]
+}

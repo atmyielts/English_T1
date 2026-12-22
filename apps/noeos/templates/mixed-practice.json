@@ -1,0 +1,192 @@
+{
+ "id": "mixed-practice",
+ "group": "skill",
+ "minutes": 30,
+ "length": { "en": "three to five weeks", "ru": "от трёх до пяти недель", "uz": "uch haftadan besh haftagacha" },
+ "name": { "en": "Mixed, not in blocks", "ru": "Вперемешку, а не по порядку", "uz": "Bittalab emas, aralashtirib" },
+ "what": {
+  "en": "Instead of one kind of task twenty times over, you mix several. So each time you have to choose the method yourself, and not only carry it out.",
+  "ru": "Вместо двадцати одинаковых заданий подряд вы смешиваете несколько видов. Так каждый раз приходится самим выбирать способ, а не только выполнять.",
+  "uz": "Yigirmata bir xil topshiriq o‘rniga bir necha turini aralashtirasiz. Shunda usulni har safar o‘zingiz tanlaysiz, shunchaki bajarib qo‘ya qolmaysiz."
+ },
+ "when": {
+  "en": "In practice everything works. In a real situation you don’t know where to begin.",
+  "ru": "На занятиях всё получается, а в настоящей ситуации вы не знаете, с чего начать.",
+  "uz": "Mashqda hammasi chiqadi, haqiqiy vaziyatda esa nimadan boshlashni bilmaysiz."
+ },
+ "for": [
+  { "en": "Geometry", "ru": "Геометрия", "uz": "Geometriya" },
+  { "en": "Badminton strokes", "ru": "Удары в бадминтоне", "uz": "Badminton zarbalari" },
+  { "en": "Verb tenses", "ru": "Времена глаголов", "uz": "Fe’l zamonlari" },
+  { "en": "Repairing engines", "ru": "Ремонт двигателей", "uz": "Dvigatel ta’mirlash" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Lay the kinds side by side", "ru": "Положить виды рядом", "uz": "Turlarni yonma-yon qo‘yish" },
+   "do": {
+    "en": "Take three or four kinds that you have so far practised separately. For each, find the sign by which you know it before you begin. In a chapter the heading tells you that. Outside nobody does.",
+    "ru": "Возьмите три-четыре вида, которые до сих пор тренировали отдельно. Для каждого найдите признак, по которому его узнают ещё до начала. В учебнике это говорит заголовок. В жизни не говорит никто.",
+    "uz": "Shu paytgacha alohida mashq qilgan uch-to‘rt turni oling. Har biri uchun uni boshlashdan oldin tanib olinadigan belgini toping. Darslikda buni sarlavha aytib turadi, hayotda esa hech kim aytmaydi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Find the sign for one kind", "ru": "Найти признак одного вида", "uz": "Bitta turning belgisini topish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Only choose", "ru": "Только выбирать", "uz": "Faqat tanlash" },
+   "do": {
+    "en": "Look at a task, name the method and the sign, and go on to the next. You don’t carry it out. That takes seconds, so in ten minutes you can practise choosing many times over.",
+    "ru": "Посмотрите на задание, назовите способ и признак и переходите к следующему. Выполнять не нужно. На это уходят секунды, и за десять минут вы успеете выбрать много раз.",
+    "uz": "Topshiriqqa qarang, usulni va belgini ayting, keyingisiga o‘ting. Bajarish shart emas. Bunga bir necha soniya ketadi, shuning uchun o‘n daqiqada ko‘p marta tanlashga ulgurasiz."
+   },
+   "until": { "by": "ideas", "n": 4 },
+   "day": [
+    { "do": { "en": "Name the method for ten tasks, solve none", "ru": "Назвать способ для десяти заданий, не выполняя", "uz": "O‘nta topshiriqning usulini aytish, bajarmasdan" }, "to": "page" },
+    { "do": { "en": "Keep one sign as an idea", "ru": "Сохранить один признак как идею", "uz": "Bitta belgini fikr sifatida saqlash" } }
+   ]
+  },
+  {
+   "name": { "en": "Mixed, and carried out", "ru": "Вперемешку и до конца", "uz": "Aralash va oxirigacha" },
+   "do": {
+    "en": "Never the same kind twice running. More will go wrong than before, and it will feel like a step back. It isn’t. You are now practising the part that was missing.",
+    "ru": "Никогда один и тот же вид два раза подряд. Ошибок станет больше, и покажется, что вы откатились назад. Это не так. Теперь вы тренируете то, чего не хватало.",
+    "uz": "Hech qachon bir turni ketma-ket ikki marta emas. Xatolar ko‘payadi va orqaga ketgandek tuyuladi. Unday emas. Endi aynan yetishmagan qismini mashq qilyapsiz."
+   },
+   "until": { "by": "days", "n": 8 },
+   "day": [
+    { "do": { "en": "A mixed half hour", "ru": "Полчаса вперемешку", "uz": "Yarim soat aralash mashq" }, "to": "page" },
+    { "do": { "en": "Ten mixed problems", "ru": "Десять разных задач", "uz": "O‘nta aralash masala" }, "to": "mixed" },
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugun qaytgan narsalarni takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Tasks from strangers", "ru": "Чужие задания", "uz": "Begona topshiriqlar" },
+   "do": {
+    "en": "You already half know the tasks you mixed yourself. Take some from another book, another partner, another year, and see whether your signs still hold.",
+    "ru": "Задания, которые вы смешали сами, вам уже наполовину знакомы. Возьмите из другой книги, у другого партнёра, за другой год и посмотрите, работают ли ваши признаки.",
+    "uz": "O‘zingiz aralashtirgan topshiriqlar sizga yarim tanish. Boshqa kitobdan, boshqa sherikdan, boshqa yildan oling va belgilaringiz ishlayaptimi, ko‘ring."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "One task that somebody else chose", "ru": "Одно задание, которое выбрали не вы", "uz": "Boshqa odam tanlagan bitta topshiriq" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The kinds and their signs", "ru": "Виды и их признаки", "uz": "Turlar va ularning belgilari" },
+   "put": [
+    { "en": "The sign has to be visible before I have begun. What do I see, hear or read that gives it away?", "ru": "Признак должен быть виден ещё до начала. Что я вижу, слышу или читаю такого, что его выдаёт?", "uz": "Belgi hali boshlamasimdan ko‘rinishi kerak. Nimani ko‘raman, eshitaman yoki o‘qiymanki, u o‘zini bildiradi?" },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Kind", "ru": "Вид", "uz": "Tur" },
+       { "en": "The sign", "ru": "Признак", "uz": "Belgisi" },
+       { "en": "What I do first", "ru": "Что делаю первым", "uz": "Avval nima qilaman" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "The two that look alike", "ru": "Два похожих вида", "uz": "Bir-biriga o‘xshash ikkitasi" },
+   "put": [
+    { "en": "Which two of my kinds look the same at first and need something different? What do I have to look at to tell?", "ru": "Какие два вида сначала кажутся одинаковыми, а требуют разного? На что нужно посмотреть, чтобы различить?", "uz": "Qaysi ikki tur boshida bir xil ko‘rinadi-yu, har xil ish talab qiladi? Farqlash uchun nimaga qarash kerak?" },
+    { "tool": "twins" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Name it, don’t do it", "ru": "Назвать, но не делать", "uz": "Aytish, lekin bajarmaslik" },
+   "put": [
+    { "en": "Cover the headings, or ask somebody to call out situations. Answer within a few seconds, then check.", "ru": "Закройте заголовки или попросите кого-нибудь называть ситуации. Отвечайте за несколько секунд, потом проверяйте.", "uz": "Sarlavhalarni yoping yoki kimdandir vaziyatlarni aytib turishini so‘rang. Bir necha soniyada javob bering, keyin tekshiring." },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Task", "ru": "Задание", "uz": "Topshiriq" },
+       { "en": "Method", "ru": "Способ", "uz": "Usul" },
+       { "en": "By what sign", "ru": "По какому признаку", "uz": "Qaysi belgisiga ko‘ra" },
+       { "en": "Was it so?", "ru": "Так и есть?", "uz": "Shundaymi?" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "The method I reach for too often", "ru": "Способ, за который я хватаюсь слишком часто", "uz": "Men haddan ko‘p ishlatadigan usul" },
+   "put": [
+    { "en": "Everybody has a favourite that they use even where it doesn’t fit. Which one is mine?", "ru": "У каждого есть любимый способ, который он применяет и там, где не нужно. Какой у меня?", "uz": "Har kimning mos kelmagan joyda ham ishlataveradigan sevimli usuli bor. Meniki qaysi?" },
+    { "todo": { "en": "Used it on purpose where it doesn’t fit, if that is safe, and watched where it gets stuck", "ru": "Нарочно применить его не к месту, если это безопасно, и посмотреть, где застревает", "uz": "Xavfsiz bo‘lsa, uni ataylab noo‘rin ishlatib, qayerda tiqilishini kuzatish" } },
+    { "en": "I can tell that I have chosen wrongly when …", "ru": "Что способ выбран неверно, видно, когда …", "uz": "Noto‘g‘ri tanlaganim … bo‘lganda bilinadi." }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "So that I can’t guess", "ru": "Чтобы нельзя было угадать", "uz": "Oldindan topib bo‘lmasin" },
+   "put": [
+    { "en": "If I know what comes next, I am no longer choosing. How will I mix: slips of paper, a dice, somebody who calls it out?", "ru": "Если я знаю, что будет дальше, я уже не выбираю. Как я буду смешивать: бумажки, кубик, кто-то называет вслух?", "uz": "Keyin nima kelishini bilsam, endi tanlamayapman. Qanday aralashtiraman: qog‘ozchalar, o‘yin soqqasi, kimdir aytib turadimi?" },
+    { "todo": { "en": "Prepared twelve tasks, three or four of each kind", "ru": "Приготовить двенадцать заданий, по три-четыре каждого вида", "uz": "Har turdan uch-to‘rttadan, o‘n ikkita topshiriq tayyorlash" } },
+    { "todo": { "en": "One older kind among them that I haven’t touched for weeks", "ru": "Добавить один старый вид, к которому я неделями не возвращаюсь", "uz": "Orasiga haftalab qo‘l urmagan bitta eski turni qo‘shish" } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "A mixed half hour", "ru": "Полчаса вперемешку", "uz": "Yarim soat aralash mashq" },
+   "put": [
+    { "tool": "routine", "data": {
+      "title": { "en": "Say it first, then do it", "ru": "Сначала сказать, потом сделать", "uz": "Avval aytish, keyin bajarish" },
+      "steps": [
+       { "do": { "en": "Shuffle and turn the pile over", "ru": "Перемешать и перевернуть стопку", "uz": "Aralashtirib, uyumni teskari qo‘yish" }, "minutes": 2 },
+       { "do": { "en": "Draw one, say the method and the sign aloud, then do it", "ru": "Вытянуть одно, вслух назвать способ и признак, потом сделать", "uz": "Bittasini olib, usul va belgini ovoz chiqarib aytish, keyin bajarish" }, "minutes": 12 },
+       { "do": { "en": "Put the wrongly chosen ones back into the pile", "ru": "Неверно выбранные вернуть в стопку", "uz": "Usuli noto‘g‘ri tanlanganlarini uyumga qaytarish" }, "minutes": 2 },
+       { "do": { "en": "Shuffle again and go on", "ru": "Снова перемешать и продолжить", "uz": "Yana aralashtirib davom etish" }, "minutes": 11 },
+       { "do": { "en": "Count the right choices and write them down", "ru": "Посчитать верные выборы и записать", "uz": "To‘g‘ri tanlovlarni sanab yozish" }, "minutes": 3 }
+      ]
+    } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "How well I choose", "ru": "Как я выбираю", "uz": "Qanchalik to‘g‘ri tanlayman" },
+   "put": [
+    { "en": "Count the choice and the result separately. A right choice carried out badly is progress here.", "ru": "Считайте выбор и результат отдельно. Верный выбор, выполненный с ошибкой, здесь уже шаг вперёд.", "uz": "Tanlov va natijani alohida sanang. Bu yerda usul to‘g‘ri tanlanib, bajarishda xato ketgan bo‘lsa ham, bu oldinga qadam." },
+    { "tool": "log", "data": {
+      "title": { "en": "Right choices", "ru": "Верные выборы", "uz": "To‘g‘ri tanlovlar" },
+      "aim": { "en": "The right method at the first choice, ten times out of twelve", "ru": "Верный способ с первого раза, десять из двенадцати", "uz": "Usulni birinchi tanlovdayoq topish, o‘n ikkitadan o‘ntasida" },
+      "rows": []
+    } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Where nobody tells me", "ru": "Где никто не подскажет", "uz": "Hech kim aytmaydigan joyda" },
+   "put": [
+    { "todo": { "en": "Three tasks from a source I haven’t used", "ru": "Три задания из нового для меня источника", "uz": "Hali foydalanmagan manbadan uchta topshiriq" } },
+    { "todo": { "en": "One that needs two of my kinds together", "ru": "Одно, где нужны сразу два вида", "uz": "Ikki turni birga talab qiladigan bittasi" } },
+    { "todo": { "en": "One that fits none of them", "ru": "Одно, которое не подходит ни к одному", "uz": "Hech biriga to‘g‘ri kelmaydigan bittasi" } },
+    { "en": "Which sign led me astray, and how do I put it better?", "ru": "Какой признак подвёл и как сказать его точнее?", "uz": "Qaysi belgi meni adashtirdi va uni qanday aniqroq aytaman?" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "How I decide", "ru": "Как я решаю", "uz": "Qanday qaror qilaman" },
+   "put": [
+    { "en": "Draw it as a path with forks. Which question do I ask first, and where does each answer lead?", "ru": "Нарисуйте это как дорогу с развилками. Какой вопрос я задаю первым и куда ведёт каждый ответ?", "uz": "Buni ayrilishlari bor yo‘l qilib chizing. Avval qaysi savolni beraman va har bir javob qayerga olib boradi?" },
+    { "tool": "sketch" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "It goes worse than before, so you return to one kind at a time. Give it two weeks and count the right choices. Only something quite new may be practised alone, until you can do it at all.",
+  "ru": "Получается хуже, чем раньше, и вы возвращаетесь к одному виду за раз. Дайте себе две недели и считайте верные выборы. Отдельно тренируйте только совсем новое, пока оно не начнёт получаться.",
+  "uz": "Avvalgidan yomonroq chiqadi va yana bittalab mashq qilishga qaytasiz. Ikki hafta vaqt bering va to‘g‘ri tanlovlarni sanang. Faqat mutlaqo yangi narsani, chiqa boshlaguncha, alohida mashq qilsa bo‘ladi."
+ },
+ "signs": {
+  "en": "Faced with something new, you name the method first and can say what gave it away.",
+  "ru": "Перед незнакомым заданием вы сначала называете способ и можете сказать, что его выдало.",
+  "uz": "Notanish topshiriq oldida avval usulni aytasiz va uni nimadan bilganingizni tushuntira olasiz."
+ },
+ "next": ["tell-apart", "ladder", "past-papers"]
+}

@@ -1,0 +1,479 @@
+{
+ "id": "big-list",
+ "group": "remember",
+ "minutes": 20,
+ "length": {
+  "en": "two to four weeks for about a hundred",
+  "ru": "от двух до четырёх недель примерно на сотню",
+  "uz": "yuztachasiga ikki haftadan to‘rt haftagacha"
+ },
+ "name": {
+  "en": "A long list to know",
+  "ru": "Выучить длинный список",
+  "uz": "Uzun ro‘yxatni yodlash"
+ },
+ "what": {
+  "en": "You break the list into small groups, make hooks for the stubborn ones, ask in both directions, and then shuffle, so that the order stops helping you.",
+  "ru": "Вы делите список на маленькие группы, упрямым придумываете зацепку, спрашиваете в обе стороны, а потом всё перемешиваете, чтобы порядок больше не подсказывал.",
+  "uz": "Ro‘yxatni kichik guruhlarga bo‘lasiz, qaysarlariga ilgak topasiz, ikki tomonga so‘raysiz, keyin tartib yordam bermasligi uchun hammasini aralashtirasiz."
+ },
+ "when": {
+  "en": "There are a hundred of them, and they all blur together.",
+  "ru": "Их сотня, и все сливаются в одно.",
+  "uz": "Ular yuzta va hammasi bir-biriga qo‘shilib ketyapti."
+ },
+ "for": [
+  {
+   "en": "Medical terms",
+   "ru": "Медицинские термины",
+   "uz": "Tibbiy atamalar"
+  },
+  {
+   "en": "The capitals of the world",
+   "ru": "Столицы мира",
+   "uz": "Dunyo poytaxtlari"
+  },
+  {
+   "en": "Dates in history",
+   "ru": "Исторические даты",
+   "uz": "Tarixiy sanalar"
+  },
+  {
+   "en": "Formulas",
+   "ru": "Формулы",
+   "uz": "Formulalar"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Sort before you learn",
+    "ru": "Сначала разложить, потом учить",
+    "uz": "Avval saralash, keyin yodlash"
+   },
+   "do": {
+    "en": "Take out what you know already. Put the rest into groups of five to seven that have something in common. To sort them you have to look at each one properly, and so the learning has begun.",
+    "ru": "Уберите то, что уже знаете. Остальное разложите на группы по пять-семь, где есть что-то общее. Чтобы разложить, приходится присмотреться к каждому, так что учёба уже началась.",
+    "uz": "Allaqachon biladiganlaringizni olib tashlang. Qolganini umumiy jihati bor besh-yettitalik guruhlarga ajrating. Saralash uchun har biriga diqqat bilan qaraysiz, demak, yodlash boshlandi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Make one more group and say what holds it together",
+      "ru": "Собрать ещё одну группу и сказать, что её объединяет",
+      "uz": "Yana bitta guruh tuzib, uni nima birlashtirishini aytish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "One group a day, hooks for the stubborn",
+    "ru": "Группа в день и зацепки для упрямых",
+    "uz": "Kuniga bir guruh, qaysarlariga ilgak"
+   },
+   "do": {
+    "en": "Most of them stay after a few rounds, so leave those alone. For the few that won’t, make a hook: a sound, a picture, a story, a reason for the name. It may be silly, but it must be yours.",
+    "ru": "Большинство запомнится за несколько кругов, их не трогайте. Для немногих упрямых придумайте зацепку: созвучие, картинку, историю, происхождение названия. Пусть глупую, зато свою.",
+    "uz": "Ko‘pchiligi bir necha aylanishdan keyin esda qoladi, ularga tegmang. Qolmayotgan bir nechtasiga ilgak o‘ylab toping: ohangdosh so‘z, rasm, hikoya, nomning kelib chiqishi. Kulgili bo‘lsa ham mayli, lekin o‘zingizniki bo‘lsin."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 60
+   },
+   "day": [
+    {
+     "do": {
+      "en": "What comes back from earlier groups",
+      "ru": "То, что вернулось из прежних групп",
+      "uz": "Oldingi guruhlardan qaytganlari"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "One new group, and say it again in the evening",
+      "ru": "Одна новая группа, а вечером ещё раз по памяти",
+      "uz": "Bitta yangi guruh, kechqurun yana bir marta yoddan"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "In both directions",
+    "ru": "В обе стороны",
+    "uz": "Ikki tomonga"
+   },
+   "do": {
+    "en": "From the name to the thing and from the thing to the name are two different skills. Practise the one that feels worse, because real life rarely asks from your favourite side.",
+    "ru": "От названия к вещи и от вещи к названию: это два разных умения. Упражняйте то, что идёт хуже, ведь жизнь редко спрашивает с удобной стороны.",
+    "uz": "Nomdan narsaga va narsadan nomga, bu ikki xil malaka. Yomonroq chiqadiganini mashq qiling, chunki hayot kamdan-kam sizga qulay tomondan so‘raydi."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 140
+   },
+   "day": [
+    {
+     "do": {
+      "en": "One group, the harder way round",
+      "ru": "Одна группа, с трудной стороны",
+      "uz": "Bitta guruh, qiyin tomonidan"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Shuffle everything",
+    "ru": "Всё перемешать",
+    "uz": "Hammasini aralashtirish"
+   },
+   "do": {
+    "en": "In the list each one is prompted by its neighbour. Outside the list they come alone. Mix the groups, and look closely at the pairs you take for one another.",
+    "ru": "В списке каждому подсказывает сосед. За пределами списка они приходят поодиночке. Смешайте группы и присмотритесь к парам, которые вы путаете.",
+    "uz": "Ro‘yxatda har biriga qo‘shnisi yordam beradi. Ro‘yxatdan tashqarida esa ular yakka keladi. Guruhlarni aralashtiring va adashtiradigan juftlaringizga yaxshilab qarang."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 220
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Do what comes back today, all groups mixed",
+      "ru": "Повторить то, что пришло на сегодня, все группы вперемешку",
+      "uz": "Bugun qaytganlarini takrorlash, hamma guruh aralash"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "Pull apart one pair you confuse",
+      "ru": "Разобраться с одной парой, которую вы путаете",
+      "uz": "Adashtiradigan bitta juftni ajratish"
+     },
+     "to": "page"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "What is no longer work",
+    "ru": "Что учить уже не надо",
+    "uz": "Endi yodlash shart bo‘lmaganlari"
+   },
+   "put": [
+    {
+     "en": "Without the list: which ones can I write down straight away? These come off it.",
+     "ru": "Не глядя в список: какие я могу записать сразу? Эти вычёркиваю.",
+     "uz": "Ro‘yxatga qaramasdan: qaysilarini darrov yoza olaman? Ularni o‘chiraman."
+    },
+    {
+     "en": "Which do I only have to recognise, and which must I be able to say or write myself? The second kind needs far more time.",
+     "ru": "Что достаточно узнавать, а что нужно самостоятельно сказать или написать? На второе уйдёт намного больше времени.",
+     "uz": "Qaysilarini tanisam yetadi, qaysilarini esa o‘zim aytishim yoki yozishim kerak? Ikkinchisiga ancha ko‘p vaqt ketadi."
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "My groups",
+    "ru": "Мои группы",
+    "uz": "Guruhlarim"
+   },
+   "put": [
+    {
+     "en": "By meaning, by sound, by place, by time: which way of grouping gives me the clearest groups?",
+     "ru": "По смыслу, по звучанию, по месту, по времени: какое деление даёт самые понятные группы?",
+     "uz": "Ma’nosi, ohangi, joyi yoki vaqti bo‘yicha: qaysi bo‘lish eng aniq guruhlar beradi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Group",
+        "ru": "Группа",
+        "uz": "Guruh"
+       },
+       {
+        "en": "What holds it together",
+        "ru": "Что её объединяет",
+        "uz": "Uni nima birlashtiradi"
+       },
+       {
+        "en": "How many",
+        "ru": "Сколько штук",
+        "uz": "Nechta"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "The first group",
+    "ru": "Первая группа",
+    "uz": "Birinchi guruh"
+   },
+   "put": [
+    {
+     "en": "First I read it twice. Then I cover a column and say it.",
+     "ru": "Сначала читаю два раза. Потом закрываю столбец и отвечаю по памяти.",
+     "uz": "Avval ikki marta o‘qiyman. Keyin bitta ustunni yopib, yoddan aytaman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Name",
+        "ru": "Название",
+        "uz": "Nomi"
+       },
+       {
+        "en": "What belongs to it",
+        "ru": "Что к нему относится",
+        "uz": "Unga nima tegishli"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "chapters": true,
+   "or": [
+    {
+     "en": "The second group",
+     "ru": "Вторая группа",
+     "uz": "Ikkinchi guruh"
+    },
+    {
+     "en": "The third group",
+     "ru": "Третья группа",
+     "uz": "Uchinchi guruh"
+    },
+    {
+     "en": "The fourth group",
+     "ru": "Четвёртая группа",
+     "uz": "To‘rtinchi guruh"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Hooks",
+    "ru": "Зацепки",
+    "uz": "Ilgaklar"
+   },
+   "put": [
+    {
+     "en": "What does it sound like? What does it look like? Whom does it remind me of? Why is it called that?",
+     "ru": "На что это похоже по звуку? На вид? Кого напоминает? Почему так называется?",
+     "uz": "Ohangi nimaga o‘xshaydi? Ko‘rinishi-chi? Kimni eslatadi? Nega shunday atalgan?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "It won’t stay",
+        "ru": "Не запоминается",
+        "uz": "Esda qolmayapti"
+       },
+       {
+        "en": "My hook",
+        "ru": "Моя зацепка",
+        "uz": "Mening ilgagim"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "The other way round",
+    "ru": "С другой стороны",
+    "uz": "Teskari tomondan"
+   },
+   "put": [
+    {
+     "en": "Which direction makes me hesitate? I begin with that one.",
+     "ru": "В какую сторону я запинаюсь? С неё и начинаю.",
+     "uz": "Qaysi tomonga aytishda to‘xtalib qolaman? Avval o‘shanisidan boshlayman."
+    },
+    {
+     "tool": "cards",
+     "data": {
+      "cards": [
+       {
+        "front": "",
+        "back": ""
+       },
+       {
+        "front": "",
+        "back": ""
+       },
+       {
+        "front": "",
+        "back": ""
+       },
+       {
+        "front": "",
+        "back": ""
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "The pairs I mix up",
+    "ru": "Пары, которые я путаю",
+    "uz": "Adashtiradigan juftlarim"
+   },
+   "put": [
+    {
+     "en": "Learning each of them once more doesn’t help. What does one have that the other hasn’t?",
+     "ru": "Учить каждое ещё раз по отдельности не поможет. Что есть у одного и чего нет у другого?",
+     "uz": "Har birini alohida yana yodlash yordam bermaydi. Birida bor, ikkinchisida yo‘q narsa nima?"
+    },
+    {
+     "tool": "twins"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Five minutes, the whole list",
+    "ru": "Пять минут, весь список",
+    "uz": "Besh daqiqa, butun ro‘yxat"
+   },
+   "put": [
+    {
+     "en": "I write as many as I can in any order. Which group stayed thin?",
+     "ru": "Пишу сколько вспомню, в любом порядке. Какая группа вышла самой бедной?",
+     "uz": "Istalgan tartibda qancha eslasam, shuncha yozaman. Qaysi guruh kam chiqdi?"
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "The whole list from memory",
+       "ru": "Весь список по памяти",
+       "uz": "Butun ro‘yxat yoddan"
+      },
+      "aim": {
+       "en": "More than last time, and no group left empty",
+       "ru": "Больше, чем в прошлый раз, и ни одной пустой группы",
+       "uz": "O‘tgan safardan ko‘proq va birorta ham bo‘sh guruh yo‘q"
+      },
+      "rows": []
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You always begin at the top, so the first twenty shine and the last twenty you have hardly met. Begin with a different group every day.",
+  "ru": "Вы всегда начинаете сверху, поэтому первые двадцать блестят, а с последними двадцатью вы едва знакомы. Каждый день начинайте с другой группы.",
+  "uz": "Doim yuqoridan boshlaysiz, shuning uchun birinchi yigirmatasi yod, oxirgi yigirmatasi esa deyarli notanish. Har kuni boshqa guruhdan boshlang."
+ },
+ "signs": {
+  "en": "Somebody names one from the middle, and you answer at once, without running through the list in your head to get there.",
+  "ru": "Вам называют что-то из середины, и вы отвечаете сразу, не прогоняя в уме весь список.",
+  "uz": "Kimdir o‘rtadan bittasini aytsa, butun ro‘yxatni ichingizda aylantirib chiqmay, darrov javob berasiz."
+ },
+ "next": [
+  "long-memory",
+  "tell-apart",
+  "words-of-a-field"
+ ]
+}

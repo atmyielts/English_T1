@@ -1,0 +1,188 @@
+{
+ "id": "two-weeks",
+ "group": "exam",
+ "minutes": 60,
+ "length": { "en": "two weeks", "ru": "две недели", "uz": "ikki hafta" },
+ "name": { "en": "Two weeks left", "ru": "Осталось две недели", "uz": "Ikki hafta qoldi" },
+ "what": {
+  "en": "You sort everything by what it is worth and how shaky it is, leave part of it out on purpose, and give your days to the rest.",
+  "ru": "Вы разбираете всё по важности и по тому, насколько прочно оно держится, от части сознательно отказываетесь, а дни отдаёте остальному.",
+  "uz": "Hammasini qancha ball berishi va qanchalik zaif ekaniga qarab ajratasiz, bir qismidan ataylab voz kechasiz, kunlaringizni esa qolganiga berasiz."
+ },
+ "when": {
+  "en": "There is more left than there is time, and you don’t know where to begin.",
+  "ru": "Осталось больше, чем есть времени, и непонятно, с чего начать.",
+  "uz": "Qolgan narsa vaqtdan ko‘p, nimadan boshlashni esa bilmayapsiz."
+ },
+ "for": [
+  { "en": "Microbiology", "ru": "Микробиология", "uz": "Mikrobiologiya" },
+  { "en": "Accounting", "ru": "Бухгалтерский учёт", "uz": "Buxgalteriya hisobi" },
+  { "en": "World history", "ru": "Всемирная история", "uz": "Jahon tarixi" },
+  { "en": "The theory test for drivers", "ru": "Теория вождения", "uz": "Haydovchilik nazariyasi" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "One evening of sorting", "ru": "Один вечер на разбор", "uz": "Saralashga bitta oqshom" },
+   "do": {
+    "en": "Test yourself quickly on everything before you study anything. How sure you feel is a poor guide: what you read yesterday feels solid, and what you learned well long ago feels lost.",
+    "ru": "Прежде чем учить, быстро проверьте себя по всему. Ощущению лучше не верить: прочитанное вчера кажется прочным, а хорошо выученное давно кажется забытым.",
+    "uz": "O‘qishni boshlashdan oldin o‘zingizni hammasi bo‘yicha tez tekshirib chiqing. Ko‘nglingizdagi hisga ishonmang: kecha o‘qilgani mustahkamdek, ancha oldin yaxshi o‘rganilgani esa unutilgandek tuyuladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Check quickly what still holds", "ru": "Быстро проверить, что ещё держится", "uz": "Hali nimalar esda turganini tez tekshirish" }, "to": "first" },
+    { "do": { "en": "Put every topic into one of the four piles", "ru": "Разложить все темы на четыре стопки", "uz": "Har bir mavzuni to‘rt to‘pdan biriga qo‘yish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "The valuable and shaky", "ru": "Важное, но шаткое", "uz": "Muhim, lekin zaif mavzular" },
+   "do": {
+    "en": "The first week goes to what is worth a lot and doesn’t hold yet. An hour here brings the most. Don’t polish: when you can do it twice without looking, go on to the next.",
+    "ru": "Первая неделя уходит на то, что много весит на экзамене, но пока не держится. Здесь час даёт больше всего. Не полируйте: получилось дважды без подсказки, переходите дальше.",
+    "uz": "Birinchi hafta ko‘p ball beradigan, lekin hali zaif mavzularga ketadi. Bir soat aynan shu yerda eng ko‘p foyda beradi. Silliqlab o‘tirmang: qaramasdan ikki marta uddaladingizmi, keyingisiga o‘ting."
+   },
+   "until": { "by": "days", "n": 6 },
+   "day": [
+    { "do": { "en": "Work on one topic from the first pile", "ru": "Заняться одной темой из первой стопки", "uz": "Birinchi to‘pdagi bitta mavzu ustida ishlash" }, "to": "page" },
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Everything mixed", "ru": "Всё вперемешку", "uz": "Hammasi aralash" },
+   "do": {
+    "en": "In the exam nobody tells you which topic a question belongs to. So from now on the topics come mixed, and you practise recognising them as well as answering.",
+    "ru": "На экзамене никто не скажет, к какой теме относится вопрос. Поэтому теперь темы идут вперемешку: вы учитесь не только отвечать, но и узнавать.",
+    "uz": "Imtihonda savol qaysi mavzudan ekanini hech kim aytmaydi. Shuning uchun endi mavzular aralash keladi: javob berishni ham, savolni tanishni ham mashq qilasiz."
+   },
+   "until": { "by": "days", "n": 11 },
+   "day": [
+    { "do": { "en": "Ten mixed problems", "ru": "Десять задач вперемешку", "uz": "O‘nta aralash masala" }, "to": "mixed" },
+    { "do": { "en": "Close one mistake from yesterday", "ru": "Закрыть одну вчерашнюю ошибку", "uz": "Kechagi bitta xatoni yopish" }, "to": "mistakes" },
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "Stop adding", "ru": "Больше ничего не добавлять", "uz": "Yangi narsa qo‘shmaslik" },
+   "do": {
+    "en": "About three days before the end, close the list. Something new learned now is weak, and it takes the hours that would keep the rest steady.",
+    "ru": "Примерно за три дня до экзамена закройте список. Новое, выученное сейчас, будет слабым, а часы заберёт у того, что надо удержать.",
+    "uz": "Imtihonga uch kuncha qolganda ro‘yxatni yoping. Hozir o‘rganilgan yangi narsa zaif bo‘ladi va qolganini ushlab turadigan soatlarni oladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "One calm rehearsal by the clock", "ru": "Одна спокойная репетиция по часам", "uz": "Soat bilan bitta xotirjam repetitsiya" }, "to": "rehearse" },
+    { "do": { "en": "Do what comes back today, then stop", "ru": "Повторить то, что вернулось сегодня, и закончить", "uz": "Bugun qaytganlarini takrorlab, to‘xtash" }, "to": "practise" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "Four piles", "ru": "Четыре стопки", "uz": "To‘rtta to‘p" },
+   "put": [
+    { "en": "For every topic, two questions. Is it worth a lot in the exam? Could I do it now, without looking?", "ru": "О каждой теме два вопроса. Много ли она весит на экзамене? Справлюсь ли я с ней сейчас, не подглядывая?", "uz": "Har bir mavzu haqida ikki savol. Imtihonda u ko‘p ball beradimi? Hozir qaramasdan uddalaymanmi?" },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Pile", "ru": "Стопка", "uz": "To‘p" },
+       { "en": "What I do with it", "ru": "Что с ней делаю", "uz": "U bilan nima qilaman" },
+       { "en": "Topics", "ru": "Темы", "uz": "Mavzular" }
+      ],
+      "rows": [
+       [{ "en": "Worth a lot, shaky", "ru": "Важное и шаткое", "uz": "Ko‘p ball, lekin zaif" }, { "en": "First, every day", "ru": "Сначала и каждый день", "uz": "Birinchi navbatda, har kuni" }, ""],
+       [{ "en": "Worth a lot, solid", "ru": "Важное и прочное", "uz": "Ko‘p ball va mustahkam" }, { "en": "Keep warm, a few minutes", "ru": "Поддерживать, по нескольку минут", "uz": "Bir necha daqiqadan takrorlab turish" }, ""],
+       [{ "en": "Worth little, solid", "ru": "Маловажное и прочное", "uz": "Kam ball, lekin mustahkam" }, { "en": "Don’t touch", "ru": "Не трогать", "uz": "Tegmaslik" }, ""],
+       [{ "en": "Worth little, shaky", "ru": "Маловажное и шаткое", "uz": "Kam ball va zaif" }, { "en": "Leave out", "ru": "Отказаться", "uz": "Voz kechish" }, ""]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "What I leave out on purpose", "ru": "От чего я отказываюсь сознательно", "uz": "Nimadan ataylab voz kechaman" },
+   "put": [
+    { "en": "I leave out … because … Written down, it is a decision and stops bothering me at night.", "ru": "Я отказываюсь от …, потому что … На бумаге это уже решение, и оно перестаёт мучить по ночам.", "uz": "Voz kechaman: … Sababi: … Yozib qo‘yilsa, bu qaror bo‘ladi va kechasi bezovta qilmaydi." },
+    { "en": "If it comes up after all, the one thing I will write about it is …", "ru": "Если это всё-таки попадётся, я напишу об этом одно: …", "uz": "Baribir tushib qolsa, u haqda bitta narsani yozaman: …" },
+    { "todo": { "en": "Nothing here that other topics rest on", "ru": "Здесь нет того, на чём держатся другие темы", "uz": "Bu yerda boshqa mavzular tayanadigan narsa yo‘q" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "One hour, in this order", "ru": "Один час, в таком порядке", "uz": "Bir soat, shu tartibda" },
+   "put": [
+    {
+     "tool": "routine",
+     "data": {
+      "title": { "en": "An ordinary day", "ru": "Обычный день", "uz": "Oddiy kun" },
+      "steps": [
+       { "do": { "en": "What comes back today, from memory", "ru": "То, что вернулось сегодня, по памяти", "uz": "Bugun qaytganlari, yoddan" }, "minutes": 10 },
+       { "do": { "en": "One valuable and shaky topic, nothing else", "ru": "Одна важная, но шаткая тема, больше ничего", "uz": "Bitta muhim, lekin zaif mavzu, boshqa hech narsa" }, "minutes": 25 },
+       { "do": { "en": "Stand up, look out of the window", "ru": "Встать, посмотреть в окно", "uz": "O‘rindan turib, derazadan qarash" }, "minutes": 5 },
+       { "do": { "en": "Mixed questions from older topics", "ru": "Вопросы вперемешку из прежних тем", "uz": "Oldingi mavzulardan aralash savollar" }, "minutes": 15 },
+       { "do": { "en": "Write down where to begin tomorrow", "ru": "Записать, с чего начать завтра", "uz": "Ertaga nimadan boshlashni yozib qo‘yish" }, "minutes": 5 }
+      ]
+     }
+    },
+    { "en": "At what hour can I do this on most days? Is there a second hour that doesn’t come out of my sleep?", "ru": "В какое время это получится почти каждый день? Найдётся ли второй час, но не за счёт сна?", "uz": "Buni deyarli har kuni soat nechada qila olaman? Uyqudan urmasdan ikkinchi soat topiladimi?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "chapters": true,
+   "or": [
+    { "en": "First pile, topic one", "ru": "Первая стопка, первая тема", "uz": "Birinchi to‘p, birinchi mavzu" },
+    { "en": "First pile, topic two", "ru": "Первая стопка, вторая тема", "uz": "Birinchi to‘p, ikkinchi mavzu" },
+    { "en": "First pile, topic three", "ru": "Первая стопка, третья тема", "uz": "Birinchi to‘p, uchinchi mavzu" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Halfway: sort again", "ru": "Середина: разобрать заново", "uz": "Yarmi o‘tdi: qayta saralash" },
+   "put": [
+    { "en": "Which topic has moved from shaky to solid? It leaves the first pile today, even if I enjoy it now.", "ru": "Какая тема стала прочной? Сегодня она уходит из первой стопки, даже если теперь она мне нравится.", "uz": "Qaysi mavzu mustahkam bo‘ldi? U bugun birinchi to‘pdan chiqadi, endi yoqib qolgan bo‘lsa ham." },
+    { "en": "Which topic has had three evenings and still doesn’t hold? What is the smallest piece of it that would still bring something?", "ru": "Какая тема получила три вечера и всё ещё не держится? Какой самый маленький её кусок всё же что-то даст?", "uz": "Qaysi mavzuga uchta oqshom ketdi, lekin hali ham esda turmayapti? Uning qaysi eng kichik bo‘lagi baribir foyda beradi?" },
+    { "todo": { "en": "One more thing moved to “leave out”", "ru": "Ещё одна тема ушла в стопку «отказаться»", "uz": "Yana bitta narsa “voz kechish” to‘piga o‘tdi" } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "How do I recognise it?", "ru": "Как я это узнаю?", "uz": "Buni qanday taniyman?" },
+   "put": [
+    { "en": "After mixed questions, write down which word or detail gave the topic away.", "ru": "После вопросов вперемешку запишите, какое слово или деталь выдали тему.", "uz": "Aralash savollardan keyin mavzuni qaysi so‘z yoki belgi bildirib qo‘yganini yozing." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "When the question says …", "ru": "Если в вопросе есть …", "uz": "Savolda … bo‘lsa" },
+       { "en": "it is about …", "ru": "значит, это про …", "uz": "demak, gap … haqida" },
+       { "en": "and I begin with …", "ru": "и я начинаю с …", "uz": "va birinchi qadamim …" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The list is closed", "ru": "Список закрыт", "uz": "Ro‘yxat yopildi" },
+   "put": [
+    { "en": "What did I get done in these two weeks? Write it all down. It is more than it feels like tonight.", "ru": "Что мне удалось сделать за эти две недели? Запишите всё. Там больше, чем кажется сегодня вечером.", "uz": "Shu ikki haftada nimalarga ulgurdim? Hammasini yozing. U bugun kechqurun tuyulganidan ko‘proq." },
+    { "todo": { "en": "Unopened books put away, out of sight", "ru": "Книги, до которых не дошли руки, убраны с глаз", "uz": "Ochilmagan kitoblar ko‘zdan yiroq qo‘yildi" } },
+    { "todo": { "en": "Bedtime for the last three nights", "ru": "Во сколько ложиться в последние три ночи", "uz": "So‘nggi uch kecha soat nechada yotishim" } }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You start with chapter one because it comes first, and by day ten you know the beginning very well. Start where value and shakiness meet, even if it is in the middle of the book.",
+  "ru": "Вы начинаете с первой главы, потому что она первая, и к десятому дню отлично знаете начало. Начинайте там, где важное ещё шатко, пусть даже это середина книги.",
+  "uz": "Birinchi bobdan boshlaysiz, chunki u birinchi, o‘ninchi kunga kelib faqat boshini yaxshi bilasiz. Muhim, lekin zaif joydan boshlang, u kitobning o‘rtasida bo‘lsa ham."
+ },
+ "signs": {
+  "en": "The first pile gets shorter every few days, and you can say without guilt what you are not going to learn.",
+  "ru": "Первая стопка тает каждые несколько дней, и вы без чувства вины можете сказать, чего учить не будете.",
+  "uz": "Birinchi to‘p har bir necha kunda kamayadi va nimani o‘rganmasligingizni o‘zingizni ayblamasdan ayta olasiz."
+ },
+ "next": ["last-three-days", "error-log"]
+}

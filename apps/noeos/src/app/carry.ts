@@ -26,12 +26,12 @@ export const whole = (s: Space) => JSON.stringify({ noeos: 1, space: s }, NOISE)
 export const names = (s: Space) => clean(s.title);
 
 /** The course without the person: no answers, no dates, no recordings, and no books, which belong to their authors. */
-export const course = (s: Space) => ({ title: s.title, way: s.way, minutes: s.minutes, pages: s.pages.map(({ done: _, read: __, ...p }) => ({ ...p, blocks: p.blocks.map((b) => (b.type === 'tool' && Array.isArray(b.data.takes) ? { ...b, data: { ...b.data, takes: [] } } : b.type === 'todo' ? { ...b, done: false } : b)) })), ideas: s.ideas.map(({ likely: _, ...i }) => i), questions: s.questions });
+export const course = (s: Space) => ({ title: s.title, way: s.way, plan: s.plan, minutes: s.minutes, pages: s.pages.map(({ done: _, read: __, ...p }) => ({ ...p, blocks: p.blocks.map((b) => (b.type === 'tool' && Array.isArray(b.data.takes) ? { ...b, data: { ...b.data, takes: [] } } : b.type === 'todo' ? { ...b, done: false } : b)) })), ideas: s.ideas.map(({ likely: _, ...i }) => i), questions: s.questions });
 export type Course = ReturnType<typeof course>;
 /** A course from somebody else, or a fresh start on one's own: new ids, nothing shown yet. */
 export function begin(c: Course, from?: string): Space {
   const map = new Map<string, string>(), of = (x: string) => map.get(x) ?? (map.set(x, id()), map.get(x)!), list = <T,>(x: unknown): T[] => (Array.isArray(x) ? x : []);
-  return { id: id(), title: String(c.title ?? '').slice(0, 200), aim: '', minutes: Number(c.minutes) || 20, way: String(c.way ?? 'open'), made: Date.now(), from, sources: [], attempts: [],
+  return { id: id(), title: String(c.title ?? '').slice(0, 200), aim: '', minutes: Number(c.minutes) || 20, way: String(c.way ?? 'open'), ...(Array.isArray(c.plan?.stages) && c.plan.stages.every((g) => typeof g?.name === 'string' && typeof g.do === 'string' && g.until && Array.isArray(g.day)) ? { plan: { from: String(c.plan.from), name: String(c.plan.name), stages: c.plan.stages, next: list<string>(c.plan.next).map(String) } } : {}), made: Date.now(), from, sources: [], attempts: [],
     pages: list<Page>(c.pages).map((p) => ({ id: of(p.id), title: String(p.title ?? ''), stage: p.stage, blocks: list<any>(p.blocks).map((b) => ({ ...b, id: id(), ...(b.idea ? { idea: of(b.idea) } : {}) })) })),
     ideas: list<any>(c.ideas).map((i) => ({ ...i, id: of(i.id), page: i.page && of(i.page), needs: i.needs?.map(of), mixed: i.mixed && of(i.mixed), likely: undefined })), questions: list<any>(c.questions).map((q) => ({ ...q, id: id(), idea: of(q.idea) })) };
 }

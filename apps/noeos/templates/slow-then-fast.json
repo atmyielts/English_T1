@@ -1,0 +1,181 @@
+{
+ "id": "slow-then-fast",
+ "group": "skill",
+ "minutes": 20,
+ "length": { "en": "two to four weeks", "ru": "от двух до четырёх недель", "uz": "ikki haftadan to‘rt haftagacha" },
+ "name": { "en": "Slowly and right, then faster", "ru": "Медленно и верно, потом быстрее", "uz": "Avval sekin va to‘g‘ri, keyin tezroq" },
+ "what": {
+  "en": "You find the speed at which nothing goes wrong and raise it in steps so small you hardly feel them. When it breaks, you go back down.",
+  "ru": "Вы находите скорость, на которой нет ошибок, и прибавляете так понемногу, что почти не замечаете. Если сбивается, возвращаетесь ниже.",
+  "uz": "Xatosiz bajariladigan tezlikni topasiz va uni deyarli sezilmaydigan darajada oz-ozdan oshirasiz. Buzilsa, yana pastga tushasiz."
+ },
+ "when": {
+  "en": "Slowly you can do it. As soon as it has to be quick, it falls apart.",
+  "ru": "Медленно у вас получается. Стоит ускориться, и всё рассыпается.",
+  "uz": "Sekin bajarsangiz chiqadi. Tez qilish kerak bo‘lsa, hammasi buziladi."
+ },
+ "for": [
+  { "en": "Quick passages on the piano", "ru": "Быстрые места на фортепиано", "uz": "Pianinodagi tez parchalar" },
+  { "en": "Mental arithmetic", "ru": "Устный счёт", "uz": "Og‘zaki hisob" },
+  { "en": "Cutting vegetables", "ru": "Нарезка овощей", "uz": "Sabzavot to‘g‘rash" },
+  { "en": "Reading a new alphabet", "ru": "Чтение на новом алфавите", "uz": "Yangi alifboda o‘qish" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Find the safe speed", "ru": "Найти надёжную скорость", "uz": "Ishonchli tezlikni topish" },
+   "do": {
+    "en": "Slow down until nothing goes wrong. That is usually slower than you would like. But what you repeat is what stays, and that is as true of the mistakes.",
+    "ru": "Замедляйтесь, пока ошибок не станет совсем. Обычно это медленнее, чем хотелось бы. Но остаётся то, что повторяешь, и ошибки тоже.",
+    "uz": "Umuman xato qolmaguncha sekinlashing. Bu odatda siz xohlagandan sekinroq bo‘ladi. Lekin nimani takrorlasangiz, o‘sha qoladi, xatolar ham."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Try three speeds and count the mistakes", "ru": "Попробовать три скорости и посчитать ошибки", "uz": "Uch xil tezlikda bajarib, xatolarni sanash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Stay until it is easy", "ru": "Остаться, пока не станет легко", "uz": "Yengil bo‘lguncha qolish" },
+   "do": {
+    "en": "Right is not enough yet, it should also be easy: loose shoulders, quiet breath, no hurry between the steps. Whatever is tense now will be the first to break later.",
+    "ru": "Верно ещё мало, должно быть и легко: плечи свободны, дыхание ровное, между шагами нет спешки. Что сейчас напряжено, то потом сломается первым.",
+    "uz": "To‘g‘ri bo‘lishi hali yetarli emas, yengil ham bo‘lsin: yelkalar bo‘sh, nafas tekis, qadamlar orasida shoshilish yo‘q. Hozir tarang turgan joy keyin birinchi bo‘lib buziladi."
+   },
+   "until": { "by": "days", "n": 3 },
+   "day": [
+    { "do": { "en": "One calm session at the safe speed", "ru": "Одно спокойное занятие на надёжной скорости", "uz": "Ishonchli tezlikda bitta xotirjam mashg‘ulot" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Small steps up", "ru": "Понемногу вверх", "uz": "Oz-ozdan yuqoriga" },
+   "do": {
+    "en": "Three times right in a row, one small step faster. Two mistakes in a row, two steps back. The rule decides, so you needn’t argue with yourself.",
+    "ru": "Три раза подряд верно, и шажок быстрее. Две ошибки подряд, и два шага назад. Решает правило, и спорить с собой не нужно.",
+    "uz": "Ketma-ket uch marta to‘g‘ri bo‘lsa, bir pog‘ona tezroq. Ketma-ket ikki xato bo‘lsa, ikki pog‘ona orqaga. Qoida hal qiladi, o‘zingiz bilan bahslashish shart emas."
+   },
+   "until": { "by": "days", "n": 8 },
+   "day": [
+    { "do": { "en": "Begin at the safe speed and climb by the rule", "ru": "Начать с надёжной скорости и подниматься по правилу", "uz": "Ishonchli tezlikdan boshlab, qoida bo‘yicha ko‘tarilish" }, "to": "page" },
+    { "do": { "en": "Write down today’s highest clean speed", "ru": "Записать лучшую чистую скорость за сегодня", "uz": "Bugungi eng yuqori xatosiz tezlikni yozish" } }
+   ]
+  },
+  {
+   "name": { "en": "The speed of real life", "ru": "Настоящая скорость", "uz": "Hayotdagi tezlik" },
+   "do": {
+    "en": "Now try it at the speed it needs outside, and for a moment a little above. After that the real speed feels roomy.",
+    "ru": "Теперь попробуйте на той скорости, какая нужна в жизни, и на минуту чуть быстрее. После этого настоящая скорость кажется просторной.",
+    "uz": "Endi hayotda kerak bo‘ladigan tezlikda bajaring, bir oz vaqt undan ham tezroq qiling. Shundan keyin haqiqiy tezlik bemalol tuyuladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Once at real speed, as the first thing", "ru": "Один раз на настоящей скорости, сразу", "uz": "Birinchi ish sifatida bir marta haqiqiy tezlikda" }, "to": "page" },
+    { "do": { "en": "Once slowly, to finish", "ru": "Напоследок один раз медленно", "uz": "Oxirida bir marta sekin" } }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "What must stay right", "ru": "Что должно остаться верным", "uz": "Nima to‘g‘ri qolishi kerak" },
+   "put": [
+    { "en": "When people hurry, they give something up without noticing. Which three things must not get lost, however fast it goes?", "ru": "В спешке что-то теряют и сами не замечают. Какие три вещи нельзя потерять ни на какой скорости?", "uz": "Shoshganda odam nimanidir sezmay tashlab ketadi. Qanday tez bo‘lsa ham, qaysi uch narsa yo‘qolmasligi kerak?" },
+    { "todo": { "en": "Watched or read slowly how it is done right", "ru": "Медленно посмотреть или прочитать, как это делают правильно", "uz": "To‘g‘ri bajarilishini shoshmasdan ko‘rish yoki o‘qish" } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "My safe speed", "ru": "Моя надёжная скорость", "uz": "Mening ishonchli tezligim" },
+   "put": [
+    { "en": "How do I measure it: beats, seconds, lines or tasks in a minute?", "ru": "В чём я её измеряю: в ударах, секундах, строках или заданиях за минуту?", "uz": "Uni nima bilan o‘lchayman: zarb, soniya, bir daqiqadagi qator yoki topshiriq?" },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Speed", "ru": "Скорость", "uz": "Tezlik" },
+       { "en": "Mistakes in three tries", "ru": "Ошибок за три попытки", "uz": "Uch urinishdagi xatolar" },
+       { "en": "How it felt", "ru": "Как ощущалось", "uz": "Qanday his qildim" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""]]
+    } },
+    { "en": "My safe speed is … The speed I need in the end is …", "ru": "Моя надёжная скорость: … В итоге мне нужна такая: …", "uz": "Ishonchli tezligim: … Oxirida menga kerak tezlik: …" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Twenty calm minutes", "ru": "Двадцать спокойных минут", "uz": "Yigirma xotirjam daqiqa" },
+   "put": [
+    { "tool": "routine", "data": {
+      "title": { "en": "Slow and easy", "ru": "Медленно и легко", "uz": "Sekin va yengil" },
+      "steps": [
+       { "do": { "en": "Loosen up with the easiest bit", "ru": "Размяться на самом лёгком", "uz": "Eng yengil qismi bilan bo‘shashib olish" }, "minutes": 3 },
+       { "do": { "en": "In short bits, with a full stop after each", "ru": "Короткими кусками, после каждого полная остановка", "uz": "Qisqa bo‘laklab, har biridan keyin to‘liq to‘xtab" }, "minutes": 6 },
+       { "do": { "en": "Drop your shoulders, breathe out", "ru": "Опустить плечи, выдохнуть", "uz": "Yelkani tushirib, nafas chiqarish" }, "minutes": 1 },
+       { "do": { "en": "Two bits joined together, still slowly", "ru": "По два куска вместе, всё так же медленно", "uz": "Ikki bo‘lakni ulab, hali ham sekin" }, "minutes": 6 },
+       { "do": { "en": "All of it once, evenly", "ru": "Всё один раз, ровно", "uz": "Hammasini bir marta, bir tekisda" }, "minutes": 4 }
+      ]
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Where I tighten up", "ru": "Где я зажимаюсь", "uz": "Qayerda taranglashaman" },
+   "put": [
+    { "en": "Where do I hold my breath, press too hard or run ahead? At higher speed it will break there first.", "ru": "Где я задерживаю дыхание, давлю слишком сильно или забегаю вперёд? На большей скорости сломается сначала там.", "uz": "Qayerda nafasimni ushlab qolaman, ortiqcha kuch beraman yoki oldinga shoshaman? Tezlik oshganda birinchi o‘sha yer buziladi." },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Place", "ru": "Место", "uz": "Joy" },
+       { "en": "What tightens", "ru": "Что напрягается", "uz": "Nima taranglashadi" },
+       { "en": "What I do instead", "ru": "Что делаю вместо этого", "uz": "O‘rniga nima qilaman" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Step by step", "ru": "Шаг за шагом", "uz": "Pog‘onama-pog‘ona" },
+   "put": [
+    { "en": "Three right in a row: a little faster. Two wrong in a row: two steps back. My step is …", "ru": "Три раза подряд верно: чуть быстрее. Два раза подряд неверно: два шага назад. Мой шаг: …", "uz": "Ketma-ket uchta to‘g‘ri: biroz tezroq. Ketma-ket ikkita xato: ikki pog‘ona orqaga. Mening pog‘onam: …" },
+    { "tool": "log", "data": {
+      "title": { "en": "Highest clean speed of the day", "ru": "Лучшая чистая скорость дня", "uz": "Kunning eng yuqori xatosiz tezligi" },
+      "aim": { "en": "Three in a row without a mistake, then one step", "ru": "Три раза подряд без ошибок, потом один шаг", "uz": "Ketma-ket uch marta xatosiz, keyin bir pog‘ona" },
+      "rows": []
+    } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "What breaks first?", "ru": "Что ломается первым?", "uz": "Avval nima buziladi?" },
+   "put": [
+    { "en": "Once, and only where it is safe, go much too fast for a few seconds. What gave way: the hand, the eye, or the head that didn’t know what comes next?", "ru": "Один раз и только там, где это безопасно, сделайте несколько секунд слишком быстро. Что подвело: рука, глаз или голова, которая не знала, что дальше?", "uz": "Bir marta, faqat xavfsiz bo‘lsa, bir necha soniya haddan tashqari tez bajaring. Nima pand berdi: qo‘lmi, ko‘zmi yoki keyin nima kelishini bilmagan boshmi?" },
+    { "en": "The hand needs smaller movements. The eye needs to look further ahead. The head needs the steps said aloud before you start. What do I try tomorrow?", "ru": "Руке нужны движения поменьше. Глазу нужно смотреть дальше вперёд. Голове нужно проговорить шаги вслух до начала. Что я попробую завтра?", "uz": "Qo‘lga kichikroq harakat kerak. Ko‘z oldinroqqa qarashi kerak. Bosh uchun qadamlarni boshlashdan oldin ovoz chiqarib aytib olish kerak. Ertaga nimani sinayman?" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Outside, at full speed", "ru": "В жизни, на полной скорости", "uz": "Hayotda, to‘liq tezlikda" },
+   "put": [
+    { "todo": { "en": "At real speed as the first try of the day, on three days", "ru": "На настоящей скорости с первой попытки, в три разных дня", "uz": "Uch xil kunda, birinchi urinishdayoq haqiqiy tezlikda" } },
+    { "todo": { "en": "Once a little faster than needed, where it is safe", "ru": "Один раз чуть быстрее, чем нужно, если это безопасно", "uz": "Xavfsiz bo‘lsa, bir marta keragidan sal tezroq" } },
+    { "todo": { "en": "Once with something new in it that I haven’t practised", "ru": "Один раз с чем-то новым, чего не было на занятиях", "uz": "Bir marta mashq qilmagan yangi narsa bilan" } },
+    { "en": "Which of my three things suffered first?", "ru": "Что из моих трёх вещей пострадало первым?", "uz": "Uchta narsamdan qaysi biri birinchi bo‘lib yomonlashdi?" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Once a week, slowly", "ru": "Раз в неделю медленно", "uz": "Haftada bir marta sekin" },
+   "put": [
+    { "en": "Speed wears things down without a sound. Do it once at your very first speed. What has become careless since then?", "ru": "Скорость незаметно всё стачивает. Сделайте один раз на самой первой скорости. Что с тех пор стало небрежным?", "uz": "Tezlik hammasini asta-sekin, bildirmasdan yemiradi. Bir marta eng birinchi tezligingizda bajaring. O‘shandan beri nima palapartish bo‘lib qoldi?" },
+    { "todo": { "en": "Chosen the day of the week for it", "ru": "Выбрать для этого день недели", "uz": "Buning uchun hafta kunini tanlash" } }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "Yesterday it went fast, so today you start there. Begin every session at the safe speed and climb again. It takes a few minutes and protects what you have built.",
+  "ru": "Вчера быстро получилось, и сегодня вы сразу начинаете с этой скорости. Каждое занятие начинайте с надёжной и поднимайтесь заново. Это несколько минут, зато построенное не рушится.",
+  "uz": "Kecha tez chiqdi, bugun birdan o‘sha tezlikdan boshlaysiz. Har mashg‘ulotni ishonchli tezlikdan boshlab, qaytadan ko‘tariling. Bu bir necha daqiqa oladi va qurganingizni saqlaydi."
+ },
+ "signs": {
+  "en": "The speed that was hard last week feels calm. While you do one step, you already have time to think of the next.",
+  "ru": "Скорость, которая неделю назад давалась с трудом, теперь спокойная. Делая один шаг, вы успеваете подумать о следующем.",
+  "uz": "O‘tgan hafta qiyin bo‘lgan tezlik endi xotirjam tuyuladi. Bir qadamni bajarayotib, keyingisini o‘ylashga ham ulgurasiz."
+ },
+ "next": ["ladder", "in-front-of-people"]
+}

@@ -1,0 +1,496 @@
+{
+ "id": "thirty-days",
+ "group": "start",
+ "minutes": 20,
+ "length": {
+  "en": "thirty days",
+  "ru": "тридцать дней",
+  "uz": "o‘ttiz kun"
+ },
+ "name": {
+  "en": "Thirty days from nothing",
+  "ru": "Тридцать дней с нуля",
+  "uz": "Noldan o‘ttiz kun"
+ },
+ "what": {
+  "en": "A small portion every day and a look back every week. On day thirty you repeat the task from day one and put the two side by side.",
+  "ru": "Каждый день маленькая порция, каждую неделю взгляд назад. На тридцатый день вы повторяете задание первого дня и кладёте оба результата рядом.",
+  "uz": "Har kuni kichik ulush, har hafta orqaga bir nazar. O‘ttizinchi kuni birinchi kundagi vazifani takrorlaysiz va ikkalasini yonma-yon qo‘yasiz."
+ },
+ "when": {
+  "en": "You want to begin at last, and you have given up before.",
+  "ru": "Хочется наконец начать, а раньше уже не раз бросали.",
+  "uz": "Nihoyat boshlamoqchisiz, lekin oldin tashlab qo‘ygan paytlaringiz bo‘lgan."
+ },
+ "for": [
+  {
+   "en": "Drawing",
+   "ru": "Рисование",
+   "uz": "Rasm chizish"
+  },
+  {
+   "en": "A new language",
+   "ru": "Новый язык",
+   "uz": "Yangi til"
+  },
+  {
+   "en": "The piano",
+   "ru": "Фортепиано",
+   "uz": "Pianino"
+  },
+  {
+   "en": "Statistics",
+   "ru": "Статистика",
+   "uz": "Statistika"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Day one: a record of the start",
+    "ru": "День первый: сохранить начало",
+    "uz": "Birinchi kun: boshlanishni saqlab qo‘yish"
+   },
+   "do": {
+    "en": "Do the real thing today, however badly it comes out, and keep the result. In two weeks it will seem to you that nothing has moved. This page will be your only witness.",
+    "ru": "Сделайте сегодня настоящее дело, как бы плохо ни вышло, и сохраните результат. Через две недели вам покажется, что ничего не сдвинулось. Эта страница будет единственным свидетелем.",
+    "uz": "Bugun haqiqiy ishni qiling, qanchalik yomon chiqsa ham, natijasini saqlab qo‘ying. Ikki haftadan keyin hech narsa o‘zgarmagandek tuyuladi. Shunda bu sahifa yagona guvohingiz bo‘ladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Do the task for day one, and keep it",
+      "ru": "Сделать задание первого дня и сохранить его",
+      "uz": "Birinchi kun vazifasini qilib, saqlab qo‘yish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "To day ten: just turn up",
+    "ru": "До десятого дня: просто приходить",
+    "uz": "O‘ninchi kungacha: shunchaki kelish"
+   },
+   "do": {
+    "en": "Keep the portion so small that a bad day is no excuse. These days are not about progress. They settle whether this has a place in your life.",
+    "ru": "Пусть порция будет такой маленькой, чтобы плохой день не стал отговоркой. Эти дни не про успехи. Они решают, найдётся ли этому место в вашей жизни.",
+    "uz": "Ulush shunchalik kichik bo‘lsinki, yomon kun ham bahona bo‘lolmasin. Bu kunlar yutuq uchun emas. Ular bu ishga hayotingizda joy topiladimi, shuni hal qiladi."
+   },
+   "until": {
+    "by": "days",
+    "n": 10
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Today’s portion, or the five-minute one",
+      "ru": "Сегодняшняя порция или хотя бы пятиминутная",
+      "uz": "Bugungi ulush yoki hech bo‘lmasa besh daqiqaligi"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "To day twenty: one notch harder",
+    "ru": "До двадцатого дня: чуть труднее",
+    "uz": "Yigirmanchi kungacha: bir pog‘ona qiyinroq"
+   },
+   "do": {
+    "en": "What was hard is familiar by now, and it is pleasant to stay there and repeat. Change one thing only: longer, faster, without looking, or with less help.",
+    "ru": "Трудное стало привычным, и приятно так и повторять его дальше. Измените что-то одно: дольше, быстрее, не подглядывая или с меньшей помощью.",
+    "uz": "Qiyin narsa endi tanish bo‘lib qoldi va uni shunday takrorlayverish yoqimli. Faqat bitta narsani o‘zgartiring: uzoqroq, tezroq, qaramasdan yoki kamroq yordam bilan."
+   },
+   "until": {
+    "by": "days",
+    "n": 20
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Today’s portion, one notch harder",
+      "ru": "Сегодняшняя порция, чуть труднее",
+      "uz": "Bugungi ulush, bir pog‘ona qiyinroq"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    },
+    {
+     "do": {
+      "en": "Look at what went wrong this week",
+      "ru": "Посмотреть, что не вышло за эту неделю",
+      "uz": "Shu hafta nima chiqmaganini ko‘rish"
+     },
+     "to": "mistakes"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "To day thirty: back to the first task",
+    "ru": "До тридцатого дня: назад к первому заданию",
+    "uz": "O‘ttizinchi kungacha: birinchi vazifaga qaytish"
+   },
+   "do": {
+    "en": "Nothing new now. Look at the task from day one, find what is still weakest in it, and work on that alone. On day thirty, do it again under the same conditions.",
+    "ru": "Теперь ничего нового. Посмотрите на задание первого дня, найдите в нём самое слабое место и работайте только над ним. На тридцатый день сделайте его снова в тех же условиях.",
+    "uz": "Endi yangi narsa yo‘q. Birinchi kun vazifasiga qarang, undagi eng zaif joyni toping va faqat shuning ustida ishlang. O‘ttizinchi kuni uni o‘sha sharoitda yana bajaring."
+   },
+   "until": {
+    "by": "days",
+    "n": 30
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Work on the weakest place",
+      "ru": "Поработать над самым слабым местом",
+      "uz": "Eng zaif joy ustida ishlash"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "Day one, as I am",
+    "ru": "День первый, как есть",
+    "uz": "Birinchi kun, qanday bo‘lsam shunday"
+   },
+   "put": [
+    {
+     "en": "The task I do today and again on day thirty. It takes ten minutes and nobody helps me with it:",
+     "ru": "Задание, которое я делаю сегодня и повторю на тридцатый день. Оно занимает десять минут, и мне никто не помогает:",
+     "uz": "Bugun qiladigan va o‘ttizinchi kuni takrorlaydigan vazifam. O‘n daqiqa oladi va hech kim yordam bermaydi:"
+    },
+    {
+     "en": "How did it go? What couldn’t I do at all?",
+     "ru": "Как прошло? Что не получилось совсем?",
+     "uz": "Qanday o‘tdi? Nimani umuman qila olmadim?"
+    },
+    {
+     "todo": {
+      "en": "I have kept it: a page, a photo, a recording or a number",
+      "ru": "Результат сохранён: страница, фото, запись или число",
+      "uz": "Natija saqlandi: sahifa, surat, ovoz yozuvi yoki raqam"
+     }
+    },
+    {
+     "tool": "voice",
+     "data": {
+      "title": {
+       "en": "Day one: a recording, if there is something to hear",
+       "ru": "День первый: запись, если тут есть что слушать",
+       "uz": "Birinchi kun: ovoz yozuvi, agar eshitadigan narsa bo‘lsa"
+      },
+      "takes": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "Its place in my day",
+    "ru": "Место в моём дне",
+    "uz": "Kunimdagi joyi"
+   },
+   "put": [
+    {
+     "en": "Every day I … anyway. Straight after that I sit down to this.",
+     "ru": "Каждый день я и так … Сразу после этого сажусь заниматься.",
+     "uz": "Har kuni baribir … qilaman. Shundan keyin darrov shunga o‘tiraman."
+    },
+    {
+     "en": "What stopped me last time? If it comes again, I will …",
+     "ru": "Что помешало в прошлый раз? Если это повторится, я …",
+     "uz": "O‘tgan safar nima xalaqit berdi? Yana takrorlansa, men …"
+    },
+    {
+     "en": "The five-minute version, for bad days:",
+     "ru": "Пятиминутный вариант для плохих дней:",
+     "uz": "Yomon kunlar uchun besh daqiqalik ko‘rinishi:"
+    },
+    {
+     "todo": {
+      "en": "What I need tomorrow is already lying ready",
+      "ru": "Всё нужное на завтра уже лежит наготове",
+      "uz": "Ertaga kerak bo‘ladigan narsa tayyor turibdi"
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Today’s portion",
+    "ru": "Порция на сегодня",
+    "uz": "Bugungi ulush"
+   },
+   "put": [
+    {
+     "tool": "routine",
+     "data": {
+      "title": {
+       "en": "Twenty minutes",
+       "ru": "Двадцать минут",
+       "uz": "Yigirma daqiqa"
+      },
+      "steps": [
+       {
+        "do": {
+         "en": "Something from yesterday, without looking",
+         "ru": "Что-нибудь вчерашнее, не подглядывая",
+         "uz": "Kechagidan biror narsa, qaramasdan"
+        },
+        "minutes": 4
+       },
+       {
+        "do": {
+         "en": "One new thing",
+         "ru": "Одно новое",
+         "uz": "Bitta yangi narsa"
+        },
+        "minutes": 8
+       },
+       {
+        "do": {
+         "en": "Use it straight away",
+         "ru": "Сразу применить",
+         "uz": "Uni darrov qo‘llash"
+        },
+        "minutes": 6
+       },
+       {
+        "do": {
+         "en": "Write where you begin tomorrow",
+         "ru": "Записать, с чего начать завтра",
+         "uz": "Ertaga nimadan boshlashni yozish"
+        },
+        "minutes": 2
+       }
+      ]
+     }
+    },
+    {
+     "en": "Tomorrow I begin with …",
+     "ru": "Завтра начну с …",
+     "uz": "Ertaga … dan boshlayman."
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Three stops on the way",
+    "ru": "Три остановки в пути",
+    "uz": "Yo‘ldagi uchta bekat"
+   },
+   "put": [
+    {
+     "en": "An example, not a feeling: what exactly can I do that I couldn’t a week ago?",
+     "ru": "Не ощущение, а пример: что именно я умею из того, что неделю назад не получалось?",
+     "uz": "Taassurot emas, misol: bir hafta oldin qila olmagan qaysi ishni endi qila olaman?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Day",
+        "ru": "День",
+        "uz": "Kun"
+       },
+       {
+        "en": "Now I can",
+        "ru": "Теперь я умею",
+        "uz": "Endi qila olaman"
+       },
+       {
+        "en": "Too much or too little",
+        "ru": "Чего было слишком много или мало",
+        "uz": "Nima ko‘p yoki kam bo‘ldi"
+       },
+       {
+        "en": "From tomorrow I change",
+        "ru": "С завтрашнего дня меняю",
+        "uz": "Ertadan o‘zgartiraman"
+       }
+      ],
+      "rows": [
+       [
+        "7",
+        "",
+        "",
+        ""
+       ],
+       [
+        "14",
+        "",
+        "",
+        ""
+       ],
+       [
+        "21",
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "The notch",
+    "ru": "Чуть труднее, чем вчера",
+    "uz": "Bir pog‘ona yuqoriga"
+   },
+   "put": [
+    {
+     "en": "What do I do by now almost without thinking? That is what gets harder, and in this way:",
+     "ru": "Что я уже делаю почти не думая? Именно это станет труднее, и вот как:",
+     "uz": "Nimani endi deyarli o‘ylamasdan qilaman? Aynan shuni qiyinlashtiraman, mana bunday:"
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "With one notch more",
+       "ru": "С новой трудностью",
+       "uz": "Bir pog‘ona qiyinroq holda"
+      },
+      "aim": {
+       "en": "The same thing, only harder in one way",
+       "ru": "То же самое, но труднее в чём-то одном",
+       "uz": "O‘sha ishning o‘zi, faqat bir tomondan qiyinroq"
+      },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "What has hardly moved",
+    "ru": "Что почти не сдвинулось",
+    "uz": "Deyarli o‘zgarmagan joy"
+   },
+   "put": [
+    {
+     "en": "I look at day one again. What would come out almost the same today?",
+     "ru": "Смотрю на первый день. Что и сегодня вышло бы почти так же?",
+     "uz": "Birinchi kunga yana qarayman. Bugun ham nima deyarli o‘shanday chiqardi?"
+    },
+    {
+     "en": "The smallest exercise that touches exactly this place:",
+     "ru": "Самое маленькое упражнение, которое касается именно этого места:",
+     "uz": "Aynan shu joyga tegadigan eng kichik mashq:"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Day thirty, the same task",
+    "ru": "День тридцатый, то же задание",
+    "uz": "O‘ttizinchi kun, o‘sha vazifa"
+   },
+   "put": [
+    {
+     "todo": {
+      "en": "The same task, the same ten minutes, nobody helping",
+      "ru": "То же задание, те же десять минут, без помощи",
+      "uz": "O‘sha vazifa, o‘sha o‘n daqiqa, yordamsiz"
+     }
+    },
+    {
+     "tool": "voice",
+     "data": {
+      "title": {
+       "en": "Day thirty: a recording, if there is something to hear",
+       "ru": "День тридцатый: запись, если тут есть что слушать",
+       "uz": "O‘ttizinchi kun: ovoz yozuvi, agar eshitadigan narsa bo‘lsa"
+      },
+      "takes": []
+     }
+    },
+    {
+     "en": "Side by side with day one: what would a stranger notice first?",
+     "ru": "Рядом с первым днём: что посторонний человек заметит в первую очередь?",
+     "uz": "Birinchi kun bilan yonma-yon: begona odam avval nimani payqardi?"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "Day thirty-one",
+    "ru": "День тридцать первый",
+    "uz": "O‘ttiz birinchi kun"
+   },
+   "put": [
+    {
+     "en": "Do I stop here, keep it warm with a little now and then, or take another thirty days?",
+     "ru": "Останавливаюсь, поддерживаю понемногу или беру ещё тридцать дней?",
+     "uz": "Shu yerda to‘xtaymanmi, oz-ozdan ushlab turamanmi yoki yana o‘ttiz kun olamanmi?"
+    },
+    {
+     "en": "If I go on, the task for the next day one is …",
+     "ru": "Если продолжаю, то задание для нового первого дня: …",
+     "uz": "Davom etsam, yangi birinchi kunning vazifasi: …"
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You miss a day, try to make up for it with a double portion, and then miss three. Never catch up. Do the five-minute version today and carry on from there.",
+  "ru": "Вы пропускаете день, пытаетесь наверстать двойной порцией и пропускаете ещё три. Не навёрстывайте. Сделайте сегодня пятиминутный вариант и идите дальше.",
+  "uz": "Bir kunni o‘tkazib yuborasiz, keyin ikki baravar qilib qoplamoqchi bo‘lasiz va yana uch kun yo‘qoladi. Hech qachon qoplamang. Bugun besh daqiqaligini qiling va shu yerdan davom eting."
+ },
+ "signs": {
+  "en": "You show day one and day thirty to somebody without saying which is which, and they can tell.",
+  "ru": "Вы показываете кому-то первый и тридцатый день, не говоря, где какой, и человек угадывает сам.",
+  "uz": "Birinchi va o‘ttizinchi kunni qaysi biri ekanini aytmasdan kimgadir ko‘rsatasiz, u esa o‘zi ajratib beradi."
+ },
+ "next": [
+  "one-small-skill",
+  "own-course",
+  "long-memory"
+ ]
+}

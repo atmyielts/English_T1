@@ -4,7 +4,8 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import { clean, full, lean, type Body } from './lean';
 import { merge } from './merge';
 import type { Limits, Tier } from './plans';
-import { become, getState, mark, note, onChange, receive, type Source, type Space } from './store';
+import { told } from './pass';
+import { become, getState, mark, note, onChange, receive, type Source, type Space, settle } from './store';
 
 export type Me = { plan: Tier; /** Plus through somebody else's Together. */ guest?: boolean; until?: string | null; ended?: string | null; spaces: number; bytes: number; limits: Limits; circle?: { code: string | null; people: { id: string; name: string }[] } | null };
 export type Account = { /** undefined until the first look; '' when nobody is signed in. */ user: string | undefined; name: string; email: string; me?: Me; /** The last time everything was safe in the account. */ saved?: number; offline?: boolean };
@@ -48,7 +49,7 @@ async function books(ids: string[]): Promise<Map<string, Source>> {
 /** Everything that changed in the account since this device last looked. */
 export const pull = () => line(async () => {
   const who = account.user; if (!who || !client) return;
-  const [me, list] = await Promise.all([call<Me>('noeos_me'), call<{ id: string; rev: number; deleted: boolean }[]>('noeos_list')]); if (who !== account.user) return; set({ me });
+  const [me, list] = await Promise.all([call<Me>('noeos_me'), call<{ id: string; rev: number; deleted: boolean }[]>('noeos_list')]); if (who !== account.user) return; set({ me }); told(who, me.plan, me.until);
   const gone: string[] = [], want: string[] = [];
   for (const r of list) { const base = await note.get<Base>(r.id); if (r.deleted) { if (getState().spaces.some((s) => s.id === r.id)) { const mine = getState().spaces.find((s) => s.id === r.id)!; if (!base || same(lean(mine), base.body)) gone.push(r.id); } await note.set(r.id, undefined); } else if (!base || base.rev !== r.rev || !getState().spaces.some((s) => s.id === r.id)) want.push(r.id); }
   const got: { id: string; rev: number; body: Body }[] = []; for (let i = 0; i < want.length; i += 40) got.push(...(await call<typeof got>('noeos_get', { p_ids: want.slice(i, i + 40) })).filter((g) => g.body)); const shelf = await books([...new Set(got.flatMap((g) => g.body.sources))]); if (who !== account.user) return;
@@ -56,6 +57,7 @@ export const pull = () => line(async () => {
   for (const g of got) { const mine = getState().spaces.find((s) => s.id === g.id), base = await note.get<Base>(g.id); if (mine === undefined && base && await note.get(`left:${g.id}`)) continue; fresh.push(full(mine ? merge(base?.body, lean(mine), g.body) : g.body, mine, shelf)); await note.set(g.id, { rev: g.rev, body: g.body } satisfies Base); }
   if (fresh.length || gone.length) receive(fresh, gone);
   stop ??= onChange(() => { if (getState().spaces !== last) { last = getState().spaces; clearTimeout(timer); timer = window.setTimeout(() => void push(), 1800); } });
+  await settle(); if (who !== account.user) return;
   await send(who);
 });
 async function send(who: string) {
@@ -64,7 +66,7 @@ async function send(who: string) {
   for (const r of await note.get<string[]>('mine') ?? []) if (!now.some((s) => s.id === r)) { await call('noeos_drop_space', { p_id: r }); await note.set(r, undefined); }
   const mine: string[] = [];
   for (const s of now) {
-    if (s.example && !s.attempts.some((a) => a.at > s.made)) { mark({ [s.id]: 'device' }); continue; }
+    if (s.demo || (s.example && !s.attempts.some((a) => a.at > s.made))) { mark({ [s.id]: 'device' }); continue; }
     let base = await note.get<Base>(s.id), body = lean(s); if (base && same(base.body, body)) { mark({ [s.id]: 'saved' }); mine.push(s.id); continue; }
     mark({ [s.id]: 'saving' });
     for (let go = 0; go < 4; go++) {

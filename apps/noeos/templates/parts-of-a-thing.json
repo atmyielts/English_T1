@@ -1,0 +1,438 @@
+{
+ "id": "parts-of-a-thing",
+ "group": "remember",
+ "minutes": 25,
+ "length": {
+  "en": "two or three weeks",
+  "ru": "две-три недели",
+  "uz": "ikki-uch hafta"
+ },
+ "name": {
+  "en": "What it is made of",
+  "ru": "Из чего это состоит",
+  "uz": "U nimalardan iborat"
+ },
+ "what": {
+  "en": "For every part you learn its name, its place and its job together. Then you take parts away in your mind and see what stops.",
+  "ru": "О каждой части вы узнаёте сразу три вещи: название, место и работу. Потом мысленно убираете части и смотрите, что остановится.",
+  "uz": "Har bir qismning nomi, joyi va vazifasini birga o‘rganasiz. Keyin qismlarni xayolan olib tashlab, nima to‘xtashini ko‘rasiz."
+ },
+ "when": {
+  "en": "You know the names, but couldn’t show where the parts are or say what they do.",
+  "ru": "Названия вы знаете, но показать, где что находится и зачем нужно, не смогли бы.",
+  "uz": "Nomlarini bilasiz, lekin qayerda turishini ko‘rsatib, nima qilishini aytib bera olmaysiz."
+ },
+ "for": [
+  {
+   "en": "The human body",
+   "ru": "Тело человека",
+   "uz": "Odam tanasi"
+  },
+  {
+   "en": "A car engine",
+   "ru": "Двигатель автомобиля",
+   "uz": "Avtomobil dvigateli"
+  },
+  {
+   "en": "How a company is set up",
+   "ru": "Устройство компании",
+   "uz": "Kompaniya tuzilishi"
+  },
+  {
+   "en": "The map of a country",
+   "ru": "Карта страны",
+   "uz": "Mamlakat xaritasi"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Draw it before you look",
+    "ru": "Сначала нарисовать, потом смотреть",
+    "uz": "Avval chizish, keyin qarash"
+   },
+   "do": {
+    "en": "Draw it as you imagine it, with every part you can think of. Where your pencil stops, you had only a word and no picture. Now the real picture will answer a question you have.",
+    "ru": "Нарисуйте, как представляете, со всеми частями, какие вспомните. Где карандаш остановился, там у вас было только слово, без картинки. Теперь настоящий рисунок ответит на ваш вопрос.",
+    "uz": "Qanday tasavvur qilsangiz, shunday chizing, esingizga kelgan hamma qismi bilan. Qalam to‘xtagan joyda sizda faqat so‘z bor ekan, tasvir yo‘q. Endi haqiqiy rasm sizdagi savolga javob beradi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Draw it from your head, then compare",
+      "ru": "Нарисовать из головы, потом сравнить",
+      "uz": "Xayoldan chizib, keyin solishtirish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Name, place and job together",
+    "ru": "Название, место и работа вместе",
+    "uz": "Nomi, joyi va vazifasi birga"
+   },
+   "do": {
+    "en": "Learned separately, they fall apart: a name that belongs nowhere, a place where nothing happens. Take about five parts a day, big ones first, and say all three things about each.",
+    "ru": "По отдельности они рассыпаются: название без места, место, где ничего не происходит. Берите примерно по пять частей в день, сначала крупные, и говорите о каждой все три вещи.",
+    "uz": "Alohida o‘rganilsa, ular sochilib ketadi: joyi yo‘q nom, hech narsa bo‘lmaydigan joy. Kuniga beshtacha qism oling, avval kattalarini, va har biri haqida uchala narsani ayting."
+   },
+   "until": {
+    "by": "ideas",
+    "n": 12
+   },
+   "day": [
+    {
+     "do": {
+      "en": "A few new parts: name, place, job",
+      "ru": "Несколько новых частей: название, место, работа",
+      "uz": "Bir nechta yangi qism: nomi, joyi, vazifasi"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Take one part away",
+    "ru": "Убрать одну часть",
+    "uz": "Bitta qismni olib tashlash"
+   },
+   "do": {
+    "en": "Imagine that a part is missing or broken. What stops first, what stops later, and what doesn’t notice? Now you see what it is there for, and a part with a purpose is hard to forget.",
+    "ru": "Представьте, что части нет или она сломалась. Что остановится сразу, что позже, а что и не заметит? Так видно, зачем она нужна, а часть, у которой есть смысл, трудно забыть.",
+    "uz": "Bir qism yo‘q yoki buzilgan deb tasavvur qiling. Nima darrov to‘xtaydi, nima keyinroq, nima esa sezmaydi ham? Shunda uning nima uchun kerakligi ko‘rinadi, vazifasi aniq qismni esa unutish qiyin."
+   },
+   "until": {
+    "by": "level",
+    "level": "recalled",
+    "share": 0.6
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Take away one part, and write what stops",
+      "ru": "Убрать одну часть и записать, что остановится",
+      "uz": "Bitta qismni olib tashlab, nima to‘xtashini yozish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Travel through it",
+    "ru": "Пройти насквозь",
+    "uz": "Ichidan o‘tib chiqish"
+   },
+   "do": {
+    "en": "Choose something that passes through the whole, and go with it from the way in to the way out. Name every part you come to. The list turns into a road, and a road is easy to walk again.",
+    "ru": "Выберите то, что проходит через всё целиком, и отправляйтесь вместе с ним от входа до выхода, называя каждую часть по пути. Список превращается в дорогу, а дорогу легко пройти снова.",
+    "uz": "Butun tizim ichidan o‘tadigan biror narsani tanlang va u bilan kirishdan chiqishgacha boring, yo‘lda uchragan har bir qismning nomini ayting. Ro‘yxat yo‘lga aylanadi, yo‘lni esa yana bosib o‘tish oson."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "explain",
+    "n": 3
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Tell the journey out loud",
+      "ru": "Рассказать этот путь вслух",
+      "uz": "Shu yo‘lni ovoz chiqarib aytib berish"
+     },
+     "to": "explain"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "As I imagine it",
+    "ru": "Как я это представляю",
+    "uz": "Men tasavvur qilgandek"
+   },
+   "put": [
+    {
+     "tool": "sketch"
+    },
+    {
+     "en": "What goes in, what comes out, and what do I think happens in between?",
+     "ru": "Что входит, что выходит, и что, по-моему, происходит между ними?",
+     "uz": "Nima kiradi, nima chiqadi va menimcha, orada nima bo‘ladi?"
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "As it really is",
+    "ru": "Как оно на самом деле",
+    "uz": "Aslida qanday"
+   },
+   "put": [
+    {
+     "en": "A clear picture goes here. What did I have in the wrong place, and what did I not know was there at all?",
+     "ru": "Здесь будет хорошая картинка. Что у меня стоит не на месте, а чего на моём рисунке нет совсем?",
+     "uz": "Bu yerga aniq rasm qo‘yaman. Nimani noto‘g‘ri joyga chizibman, nimaning borligini umuman bilmas ekanman?"
+    },
+    {
+     "tool": "label"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "The big parts first",
+    "ru": "Сначала крупные части",
+    "uz": "Avval katta qismlar"
+   },
+   "put": [
+    {
+     "en": "Which four or five big parts make up the whole? Every smaller one gets a home inside one of them.",
+     "ru": "Из каких четырёх-пяти крупных частей состоит целое? Каждая мелкая найдёт своё место внутри одной из них.",
+     "uz": "Butun narsa qaysi to‘rt-beshta katta qismdan iborat? Har bir maydasi shulardan birining ichidan joy oladi."
+    },
+    {
+     "tool": "map"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "Name, place, job",
+    "ru": "Название, место, работа",
+    "uz": "Nomi, joyi, vazifasi"
+   },
+   "put": [
+    {
+     "en": "I cover one column and say it from the other two.",
+     "ru": "Закрываю один столбец и называю его по двум другим.",
+     "uz": "Bitta ustunni yopib, qolgan ikkitasidan topib aytaman."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Name",
+        "ru": "Название",
+        "uz": "Nomi"
+       },
+       {
+        "en": "Where, and next to what",
+        "ru": "Где и рядом с чем",
+        "uz": "Qayerda va nimaning yonida"
+       },
+       {
+        "en": "What it does",
+        "ru": "Что делает",
+        "uz": "Nima qiladi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "If this one were missing",
+    "ru": "Если бы этой части не было",
+    "uz": "Agar bu qism bo‘lmaganda"
+   },
+   "put": [
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "Without this part",
+        "ru": "Без этой части",
+        "uz": "Bu qismsiz"
+       },
+       {
+        "en": "What stops first",
+        "ru": "Что остановится первым",
+        "uz": "Avval nima to‘xtaydi"
+       },
+       {
+        "en": "What could take over",
+        "ru": "Что могло бы её заменить",
+        "uz": "O‘rnini nima bosa oladi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Is there a part whose loss nobody would notice? Then what have I not understood about it?",
+     "ru": "Есть ли часть, пропажи которой никто не заметит? Что же я тогда о ней не понимаю?",
+     "uz": "Yo‘qolsa, hech kim sezmaydigan qism bormi? Unda men u haqda nimani tushunmabman?"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Neighbours that look alike",
+    "ru": "Похожие соседи",
+    "uz": "O‘xshash qo‘shnilar"
+   },
+   "put": [
+    {
+     "en": "Two parts I keep taking for one another. What does one of them do that the other never does?",
+     "ru": "Две части, которые я путаю. Что делает одна и никогда не делает другая?",
+     "uz": "Doim adashtiradigan ikki qismim. Biri qiladigan, ikkinchisi esa hech qachon qilmaydigan ish nima?"
+    },
+    {
+     "tool": "twins"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "The road through",
+    "ru": "Дорога насквозь",
+    "uz": "Ichidan o‘tadigan yo‘l"
+   },
+   "put": [
+    {
+     "en": "What travels through here: a substance, a force, a message, money, a person?",
+     "ru": "Что здесь путешествует: вещество, сила, сообщение, деньги, человек?",
+     "uz": "Bu yerdan nima o‘tadi: modda, kuch, xabar, pul, odam?"
+    },
+    {
+     "tool": "order",
+     "data": {
+      "title": {
+       "en": "What it comes to, from the way in to the way out",
+       "ru": "Что встречается от входа до выхода",
+       "uz": "Kirishdan chiqishgacha nimalarga duch keladi"
+      },
+      "items": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "The whole again, from memory",
+    "ru": "Снова целое, по памяти",
+    "uz": "Yana butunicha, yoddan"
+   },
+   "put": [
+    {
+     "tool": "sketch"
+    },
+    {
+     "en": "Next to my first drawing: what have I got now that I didn’t have then?",
+     "ru": "Рядом с первым рисунком: что есть теперь, чего тогда не было?",
+     "uz": "Birinchi chizganim yonida: o‘shanda yo‘q bo‘lgan nima endi bor?"
+    },
+    {
+     "tool": "explain"
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You learn one particular picture so well that you know the picture and not the thing. Change it often: another drawing, another side, the real object if you can get near it.",
+  "ru": "Вы так хорошо выучиваете одну картинку, что знаете её, а не саму вещь. Чаще меняйте: другой рисунок, другая сторона, а если можно, и настоящий предмет.",
+  "uz": "Bitta rasmni shunchalik yodlab olasizki, narsaning o‘zini emas, o‘sha rasmni bilib qolasiz. Tez-tez almashtiring: boshqa chizma, boshqa tomon, iloji bo‘lsa, narsaning o‘zi."
+ },
+ "signs": {
+  "en": "Something in it goes wrong, or you see it from an unfamiliar side, and you know where to look.",
+  "ru": "Что-то в нём ломается, или вы видите его с непривычной стороны, и вы знаете, куда смотреть.",
+  "uz": "Unda biror narsa buzilsa yoki uni notanish tomondan ko‘rsangiz, qayerga qarashni bilasiz."
+ },
+ "next": [
+  "why-ladder",
+  "tell-apart",
+  "teach-back"
+ ]
+}

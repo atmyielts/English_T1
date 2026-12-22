@@ -1,0 +1,189 @@
+{
+ "id": "watch-yourself",
+ "group": "skill",
+ "minutes": 20,
+ "length": { "en": "about three weeks", "ru": "около трёх недель", "uz": "taxminan uch hafta" },
+ "name": { "en": "Be your own coach", "ru": "Сам себе тренер", "uz": "O‘zingizga o‘zingiz murabbiy" },
+ "what": {
+  "en": "You record a minute of what you do, watch it with a coach’s eyes and choose one thing to change. Then you record again and compare.",
+  "ru": "Вы записываете минуту своей работы, смотрите на неё глазами тренера и выбираете что-то одно, что стоит изменить. Потом записываете снова и сравниваете.",
+  "uz": "Ishingizning bir daqiqasini yozib olasiz, murabbiy ko‘zi bilan ko‘rasiz va o‘zgartirish uchun bitta narsani tanlaysiz. Keyin yana yozib olib, solishtirasiz."
+ },
+ "when": {
+  "en": "You have no teacher, and you can’t tell what to change.",
+  "ru": "Учителя у вас нет, а что менять, непонятно.",
+  "uz": "Ustozingiz yo‘q, nimani o‘zgartirish kerakligini esa bilmaysiz."
+ },
+ "for": [
+  { "en": "Singing", "ru": "Пение", "uz": "Qo‘shiq aytish" },
+  { "en": "Running", "ru": "Бег", "uz": "Yugurish" },
+  { "en": "Teaching a class", "ru": "Ведение урока", "uz": "Dars o‘tish" },
+  { "en": "Handwriting", "ru": "Почерк", "uz": "Husnixat" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Record it as it is", "ru": "Записать как есть", "uz": "Boricha yozib olish" },
+   "do": {
+    "en": "Record a minute or two and improve nothing for it. While you are doing something, you have little attention left to watch yourself. The recording can do that for you.",
+    "ru": "Запишите минуту-две и ничего специально не улучшайте. Пока вы заняты делом, на наблюдение за собой почти не остаётся внимания. Запись сделает это за вас.",
+    "uz": "Bir-ikki daqiqa yozib oling, buning uchun atay hech narsani yaxshilamang. Ish bilan band bo‘lganda o‘zingizni kuzatishga deyarli diqqat qolmaydi. Buni siz uchun yozuv qiladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Say what you expect, then record", "ru": "Сказать, чего ждёте, и записать", "uz": "Nima kutayotganingizni aytib, keyin yozib olish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Watch like a coach", "ru": "Смотреть как тренер", "uz": "Murabbiydek ko‘rish" },
+   "do": {
+    "en": "First say only what happens, not whether it is good. “Terrible” gives you nothing to work with. “The left shoulder goes up before every turn” does.",
+    "ru": "Сначала говорите только, что происходит, а не хорошо ли это. С «ужасно» работать нельзя. С «левое плечо поднимается перед каждым поворотом» можно.",
+    "uz": "Avval yaxshi-yomonligini emas, faqat nima bo‘layotganini ayting. “Dahshat” degan gap bilan ishlab bo‘lmaydi. “Har burilishdan oldin chap yelka ko‘tariladi” bilan esa bo‘ladi."
+   },
+   "until": { "by": "ideas", "n": 4 },
+   "day": [
+    { "do": { "en": "Watch once with one question", "ru": "Посмотреть один раз с одним вопросом", "uz": "Bitta savol bilan bir marta ko‘rish" }, "to": "page" },
+    { "do": { "en": "Keep one observation as an idea", "ru": "Сохранить одно наблюдение как идею", "uz": "Bitta kuzatuvni fikr sifatida saqlash" } }
+   ]
+  },
+  {
+   "name": { "en": "One change, one recording", "ru": "Одно изменение, одна запись", "uz": "Bitta o‘zgarish, bitta yozuv" },
+   "do": {
+    "en": "Choose one thing, try it and record again. If you change three at once and it gets better, you won’t know which of them helped.",
+    "ru": "Выберите что-то одно, попробуйте и запишите снова. Если изменить сразу три вещи и станет лучше, вы не узнаете, какая помогла.",
+    "uz": "Bitta narsani tanlang, sinab ko‘ring va yana yozib oling. Birdan uchtasini o‘zgartirsangiz va yaxshilansa, qaysi biri yordam berganini bilmay qolasiz."
+   },
+   "until": { "by": "days", "n": 7 },
+   "day": [
+    { "do": { "en": "Record, watch, try, record", "ru": "Записать, посмотреть, попробовать, записать", "uz": "Yozib olish, ko‘rish, sinash, yozib olish" }, "to": "page" },
+    { "do": { "en": "Write one line in the log", "ru": "Записать строку в дневник", "uz": "Kundalikka bir qator yozish" } }
+   ]
+  },
+  {
+   "name": { "en": "The first beside the last", "ru": "Первая рядом с последней", "uz": "Birinchisi oxirgisining yonida" },
+   "do": {
+    "en": "Watch the first recording and then the last. What grows slowly can’t be felt from day to day. Here you can see it.",
+    "ru": "Посмотрите первую запись, потом последнюю. То, что растёт медленно, изо дня в день не чувствуется. Здесь оно видно.",
+    "uz": "Birinchi yozuvni, keyin oxirgisini ko‘ring. Sekin o‘sadigan narsa kundan-kunga sezilmaydi. Bu yerda esa ko‘rinadi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Compare the two and choose what comes next", "ru": "Сравнить обе и выбрать, что дальше", "uz": "Ikkalasini solishtirib, keyingisini tanlash" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "Before I press record", "ru": "Прежде чем включить запись", "uz": "Yozishni boshlashdan oldin" },
+   "put": [
+    { "en": "What do I think I will see or hear? What will stand out? Write it down first, so that you can compare it later.", "ru": "Что я ожидаю увидеть или услышать? Что бросится в глаза? Запишите заранее, чтобы потом сравнить.", "uz": "Nimani ko‘raman yoki eshitaman deb o‘ylayman? Nima ko‘zga tashlanadi? Keyin solishtirish uchun oldindan yozib qo‘ying." },
+    { "todo": { "en": "Chosen a place, an angle and a length I can repeat each time", "ru": "Выбрать место, ракурс и длину, которые можно повторять каждый раз", "uz": "Har safar takrorlasa bo‘ladigan joy, burchak va davomiylikni tanlash" } },
+    { "todo": { "en": "Asked everybody else who will be seen or heard in it", "ru": "Спросить согласия у всех, кто попадёт в запись", "uz": "Yozuvga tushadigan boshqa odamlardan rozilik so‘rash" } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "The first recording", "ru": "Первая запись", "uz": "Birinchi yozuv" },
+   "put": [
+    { "tool": "voice", "data": {
+      "title": { "en": "Day one, as it is", "ru": "День первый, как есть", "uz": "Birinchi kun, boricha" },
+      "takes": []
+    } },
+    { "en": "If it has to be seen and not heard, film it or take a picture, and write here where you keep it.", "ru": "Если это нужно видеть, а не слышать, снимите видео или фото и запишите здесь, где оно хранится.", "uz": "Agar eshitish emas, ko‘rish kerak bo‘lsa, video yoki suratga oling va qayerda saqlanayotganini shu yerga yozing." },
+    { "todo": { "en": "Kept it, even if I don’t like it", "ru": "Сохранить её, даже если не нравится", "uz": "Yoqmasa ham saqlab qo‘yish" } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Three times, three questions", "ru": "Три просмотра, три вопроса", "uz": "Uch marta, uch savol" },
+   "put": [
+    { "en": "The first time: what happens? The second time: where does it change for better or worse? The third time: what happened just before that?", "ru": "Первый раз: что происходит? Второй: где становится лучше или хуже? Третий: что было прямо перед этим?", "uz": "Birinchi marta: nima bo‘lyapti? Ikkinchi marta: qayerda yaxshilanadi yoki yomonlashadi? Uchinchi marta: undan sal oldin nima bo‘ldi?" },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "At which moment", "ru": "В какой момент", "uz": "Qaysi lahzada" },
+       { "en": "What I see or hear", "ru": "Что я вижу или слышу", "uz": "Nima ko‘raman yoki eshitaman" },
+       { "en": "What it leads to", "ru": "К чему это ведёт", "uz": "Bu nimaga olib keladi" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+    } },
+    { "en": "What did I expect, and it isn’t there at all?", "ru": "Чего из ожидаемого там вовсе нет?", "uz": "Nimani kutgan edim-u, u umuman yo‘q ekan?" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Beside somebody who can", "ru": "Рядом с тем, кто умеет", "uz": "Uddalaydigan odam bilan yonma-yon" },
+   "put": [
+    { "en": "Watch the same minute done by somebody good. Don’t look for ten differences. Which one explains the most?", "ru": "Посмотрите ту же минуту у того, кто делает это хорошо. Не ищите десять отличий. Какое одно объясняет больше всего?", "uz": "Shu bir daqiqani yaxshi bajaradigan odamda ko‘ring. O‘nta farq qidirmang. Qaysi bittasi eng ko‘p narsani tushuntiradi?" },
+    { "en": "Where they …, I …", "ru": "Там, где у них …, у меня …", "uz": "Ularda … bo‘lgan joyda menda …" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "What my coach says", "ru": "Что говорит мой тренер", "uz": "Murabbiyim nima deydi" },
+   "put": [
+    { "en": "A good coach says one short thing, and says what to do, not what to avoid. “Look at the far wall” helps more than “don’t look down”. Mine for this week: …", "ru": "Хороший тренер говорит коротко и об одном, и говорит, что делать, а не чего не делать. «Смотри на дальнюю стену» помогает больше, чем «не смотри вниз». Моя фраза на неделю: …", "uz": "Yaxshi murabbiy qisqa va bitta narsa aytadi, nima qilmaslikni emas, nima qilishni aytadi. “Pastga qarama” degandan ko‘ra “uzoqdagi devorga qara” ko‘proq yordam beradi. Shu haftalik gapim: …" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Record, watch, try, record", "ru": "Записать, посмотреть, попробовать, записать", "uz": "Yozish, ko‘rish, sinash, yozish" },
+   "put": [
+    { "tool": "routine", "data": {
+      "title": { "en": "Twenty minutes with my coach", "ru": "Двадцать минут со своим тренером", "uz": "O‘z murabbiyim bilan yigirma daqiqa" },
+      "steps": [
+       { "do": { "en": "Record once, without long preparation", "ru": "Записать один раз, без долгих приготовлений", "uz": "Uzoq tayyorlanmasdan bir marta yozib olish" }, "minutes": 3 },
+       { "do": { "en": "Watch it and say one sentence about it", "ru": "Посмотреть и сказать об этом одну фразу", "uz": "Ko‘rib, bu haqda bitta gap aytish" }, "minutes": 4 },
+       { "do": { "en": "Try the one change, with the camera off", "ru": "Попробовать это одно изменение, без камеры", "uz": "O‘sha bitta o‘zgarishni kamerasiz sinash" }, "minutes": 8 },
+       { "do": { "en": "Record again", "ru": "Записать снова", "uz": "Yana yozib olish" }, "minutes": 2 },
+       { "do": { "en": "Both, one after the other. Can the change be seen?", "ru": "Обе записи подряд. Видно ли изменение?", "uz": "Ikkalasi ketma-ket. O‘zgarish ko‘rinyaptimi?" }, "minutes": 3 }
+      ]
+    } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The coach’s log", "ru": "Дневник тренера", "uz": "Murabbiy kundaligi" },
+   "put": [
+    { "tool": "log", "data": {
+      "title": { "en": "What I changed", "ru": "Что меняю", "uz": "Nimani o‘zgartirdim" },
+      "aim": { "en": "One change that somebody else could see too", "ru": "Одно изменение, которое заметит и другой человек", "uz": "Boshqa odam ham payqaydigan bitta o‘zgarish" },
+      "rows": []
+    } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Then and today", "ru": "Тогда и сегодня", "uz": "O‘shanda va bugun" },
+   "put": [
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "What I look at", "ru": "На что смотрю", "uz": "Nimaga qarayman" },
+       { "en": "First recording", "ru": "Первая запись", "uz": "Birinchi yozuv" },
+       { "en": "Last recording", "ru": "Последняя запись", "uz": "Oxirgi yozuv" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""]]
+    } },
+    { "todo": { "en": "Shown both to somebody without saying which is which", "ru": "Показать обе кому-нибудь, не говоря, где какая", "uz": "Qaysi biri qaysiligini aytmay, ikkalasini kimgadir ko‘rsatish" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "A letter from the coach", "ru": "Письмо от тренера", "uz": "Murabbiydan xat" },
+   "put": [
+    { "en": "Write to yourself as a good coach would: what has really changed, what stays as it is for now, and what comes next. Exactly, and without scolding.", "ru": "Напишите себе, как написал бы хороший тренер: что правда изменилось, что пока остаётся и что дальше. Точно и без упрёков.", "uz": "O‘zingizga yaxshi murabbiydek yozing: rostdan nima o‘zgardi, nima hozircha shundayligicha qoladi va keyin nima keladi. Aniq va koyimasdan." }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You can’t bear your own voice or your own face and stop after one recording. That is very common and it wears off. Until then look at one small part only.",
+  "ru": "Собственный голос или лицо невыносимы, и после первой записи вы бросаете. Так бывает очень часто, и это проходит. А пока смотрите только на одну маленькую деталь.",
+  "uz": "O‘z ovozingiz yoki yuzingiz yoqmay, bitta yozuvdan keyin tashlab qo‘yasiz. Bu juda ko‘p uchraydi va o‘tib ketadi. Ungacha faqat bitta kichik joyiga qarang."
+ },
+ "signs": {
+  "en": "Before you watch, you write down what you will see, and you are right.",
+  "ru": "До просмотра вы записываете, что увидите, и оказываетесь правы.",
+  "uz": "Ko‘rishdan oldin nimani ko‘rishingizni yozasiz va to‘g‘ri chiqadi."
+ },
+ "next": ["one-small-skill", "in-front-of-people", "copy-a-master"]
+}

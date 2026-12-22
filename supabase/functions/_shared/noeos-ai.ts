@@ -19,9 +19,9 @@ export type NoeosAiDeps = {
   fetch: typeof fetch;
   log?: (line: Record<string, unknown>) => void;
 };
-/** When the plan cannot be read, somebody gets what everybody gets. */
+/** When the plan cannot be read, nobody who paid is sent away: they get this much. */
 export const EACH_DAY = 15;
-/** The part of a day that people without a plan may use together; the rest is kept for those who have one. */
+/** The part of a day that those people may use together; the rest is kept for plans that could be read. */
 export const FREE_PART = 0.6;
 const DAY = 86_400, MOST = 2_200_000;
 const cors = {
@@ -78,6 +78,7 @@ export const createNoeosAi = (deps: NoeosAiDeps) => async (req: Request): Promis
       log({ event: "noeos_ai_share", why: cause instanceof Error ? cause.message.slice(0, 200) : "unknown" });
       return { tier: "free", day: EACH_DAY };
     });
+    if (share.day < 1) return json(402, { code: "plan" });
     const mine = await deps.take(`noeos-ai:day:${user}`, share.day, DAY);
     if (!mine.ok) return json(429, { code: "day" });
     const base = (deps.env("OPENROUTER_BASE_URL") ?? "https://openrouter.ai/api/v1").replace(/\/+$/, "");

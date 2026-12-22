@@ -22,7 +22,7 @@ export function pagesOf(way: Way, sources: Source[], make: (tool: string) => Rec
   return way.leaves.flatMap((l): Page[] => {
     if ('chapters' in l) { const c = chapters(sources, l.stage); return c.length ? c : (l.or ?? []).map((title) => ({ id: mk(), title: t(title), stage: l.stage, blocks: [text('')] })); }
     const blocks = (l.put ?? []).flatMap((p): Block[] => {
-      if (typeof p === 'string') return [text(t(p))];
+      if (typeof p === 'string') return [{ ...text(t(p)), asks: true } as Block];
       if ('todo' in p) return [{ id: mk(), type: 'todo', text: p.todo && t(p.todo) }];
       const base = make(p.tool); return base ? [{ id: mk(), type: 'tool', tool: p.tool, data: { ...base, ...tAll(p.data) } }] : [];
     });
@@ -30,14 +30,16 @@ export function pagesOf(way: Way, sources: Source[], make: (tool: string) => Rec
   });
 }
 
-type Course = { ideas: Idea[]; questions: Question[]; attempts: Attempt[]; pages: Page[]; runs?: { right: number; of: number }[]; placed?: number };
+type Course = { ideas: Idea[]; questions: Question[]; attempts: Attempt[]; pages: Page[]; runs?: { right: number; of: number }[]; placed?: number; past?: number };
 export type Where = { at: number; done: boolean[]; now: number; of: number; says: string };
 const order: Level[] = ['met', 'recalled', 'used', 'explained'];
+/** The days somebody practised in a way no question can ask about: a try in a log, a session gone through. */
+const practised = (pages: Page[]) => pages.flatMap((p) => p.blocks.flatMap((b) => (b.type !== 'tool' ? [] : b.tool === 'log' ? (b.data.rows ?? []).map((r: { at: number }) => r.at) : b.tool === 'routine' ? b.data.on ?? [] : []))) as number[];
 function reached(u: Until, stage: number, s: Course, now: number): [number, number, string] {
   if (u.by === 'pages') { const p = s.pages.filter((x) => x.stage === stage); return [p.filter((x) => x.done).length, Math.max(1, p.length), t('pages done')]; }
   if (u.by === 'ideas') return [Math.min(u.n, s.ideas.length), u.n, t('ideas kept')];
   if (u.by === 'level') { const need = Math.max(3, Math.ceil(s.ideas.length * u.share)), have = s.ideas.filter((i) => i.likely || order.indexOf(known(i.id, s.attempts, now).level) >= order.indexOf(u.level)).length; return [Math.min(have, need), need, u.level === 'recalled' ? t('ideas recalled') : u.level === 'used' ? t('ideas used') : t('ideas explained')]; }
-  if (u.by === 'days') { const d = new Set(s.attempts.map((a) => Math.floor(a.at / DAY))).size; return [Math.min(d, u.n), u.n, t('different days')]; }
+  if (u.by === 'days') { const d = new Set([...s.attempts.map((a) => a.at), ...practised(s.pages)].map((at) => Math.floor(at / DAY))).size; return [Math.min(d, u.n), u.n, t('different days')]; }
   if (u.by === 'tries') { const n = s.attempts.filter((a) => a.kind === u.kind && a.right && !a.helped).length; return [Math.min(n, u.n), u.n, u.kind === 'recall' ? t('answers from memory') : u.kind === 'use' ? t('problems solved alone') : t('full explanations')]; }
   if (u.by === 'placed') return [s.placed ? 1 : 0, 1, t('first check done')];
   if (u.by === 'runs') { const good = (s.runs ?? []).filter((r) => r.of && r.right / r.of >= u.score).length; return [Math.min(good, u.n), u.n, t('rehearsals at {score}% or more', { score: Math.round(u.score * 100) })]; }
@@ -45,6 +47,6 @@ function reached(u: Until, stage: number, s: Course, now: number): [number, numb
 }
 /** The stage somebody is in: the first one that isn't finished yet. */
 export function where(way: Way, s: Course, now: number): Where {
-  const all = way.stages.map((g, i) => reached(g.until, i, s, now)), done = all.map(([a, b]) => a >= b), at = done.indexOf(false), k = at < 0 ? way.stages.length - 1 : at;
+  const all = way.stages.map((g, i) => reached(g.until, i, s, now)), done = all.map(([a, b], i) => a >= b || i < (s.past ?? 0)), at = done.indexOf(false), k = at < 0 ? way.stages.length - 1 : at;
   return { at: at < 0 ? way.stages.length : at, done, now: all[k][0], of: all[k][1], says: all[k][2] };
 }

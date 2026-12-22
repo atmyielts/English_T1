@@ -6,6 +6,9 @@ import { t } from '../say';
 import { kindList } from '../kinds';
 import { toolOf } from '../tools';
 import { blank, fromLines, insert, keepIdea } from './blocks';
+import { finish } from './sums';
+import { guess } from '../tools/speak-lang';
+import { useReader } from '../tools/speak-voice';
 
 type Act = { onTry: (idea: string, kind?: Kind) => void; onAdd: (after: string) => void; onOpen: (to: { page?: string; idea?: string }) => void };
 
@@ -29,7 +32,7 @@ type Text = Extract<Block, { text: string }>;
 /** Lines pasted from somewhere else become the blocks they look like: headings, points, things to do. */
 
 function Writing({ b, n, page, space, focus, setFocus, onAdd, onOpen, drop }: { b: Text; n: number; page: Page; space: Space; focus?: string; setFocus: (b?: string | ((was?: string) => string | undefined)) => void; drop: () => void } & Pick<Act, 'onAdd' | 'onOpen'>) {
-  const set = (c: Partial<Text>) => changePage(space.id, page.id, (p) => ({ blocks: p.blocks.map((x) => (x.id === b.id ? ({ ...x, ...c } as Block) : x)) })), box = useRef<HTMLDivElement>(null), [pop, setPop] = useState<{ q: string; from: number; at: number; pick: number }>(), here = focus === b.id;
+  const set = (c: Partial<Text>) => changePage(space.id, page.id, (p) => ({ blocks: p.blocks.map((x) => (x.id === b.id ? ({ ...x, ...c, ...('text' in c && 'asks' in x ? { asks: undefined } : {}) } as Block) : x)) })), box = useRef<HTMLDivElement>(null), [pop, setPop] = useState<{ q: string; from: number; at: number; pick: number }>(), here = focus === b.id;
   const names = pop ? [...space.pages.filter((p) => p.id !== page.id).map((p) => p.title), ...space.ideas.map((i) => i.name)].filter((x, i, l) => x && l.indexOf(x) === i && x.toLowerCase().includes(pop.q.toLowerCase())).slice(0, 6) : [], offer = pop ? [...names, ...(pop.q.trim() && !names.some((x) => like(x, pop.q)) ? [pop.q.trim()] : [])] : [];
   const look = (v: string, at: number) => { const m = /\[\[([^\]\n]{0,60})$/.exec(v.slice(0, at)); setPop(m ? { q: m[1], from: at - m[1].length, at, pick: 0 } : undefined); };
   const link = (name: string) => { const v = `${b.text.slice(0, pop!.from)}${name}]]${b.text.slice(pop!.at).replace(/^\]\]/, '')}`, at = pop!.from + name.length + 2; set({ text: v }); setPop(undefined); requestAnimationFrame(() => { const e = box.current?.querySelector('textarea'); e?.focus(); e?.setSelectionRange(at, at); }); };
@@ -47,7 +50,7 @@ function Writing({ b, n, page, space, focus, setFocus, onAdd, onOpen, drop }: { 
   return <div ref={box} className="writing"><Grow value={b.text} focus={here} aria-label={name} placeholder={b.type === 'head' ? t('Heading') : b.type === 'todo' ? t('Something to do') : last ? t('Write, or press / for tools') : ''} onFocus={() => !here && setFocus(b.id)} onBlur={() => setTimeout(() => { setPop(undefined); if (!box.current?.contains(document.activeElement)) setFocus((f?: string) => (f === b.id ? undefined : f)); }, 120)}
     onPaste={(e) => { const raw = e.clipboardData.getData('text/plain'); if (!/\n/.test(raw.trim())) return; e.preventDefault(); const made = fromLines(raw); if (!made.length) return; insert(space.id, page.id, b.id, ...made); setFocus(made.at(-1)!.id); }}
     onSelect={(e) => { const f = e.currentTarget; if (pop && f.selectionStart !== pop.at) look(f.value, f.selectionStart); }}
-    onText={(v) => { if (b.type === 'text') { if (v === '/') return onAdd(b.id); const m = /^(#{1,3}\s|[-*]\s\[ ?\]\s|\[ ?\]\s|[-*]\s)/.exec(v); if (m) return set({ type: m[1].startsWith('#') ? 'head' : m[1].includes('[') ? 'todo' : 'point', text: v.slice(m[1].length) } as Partial<Text>); } if (b.type === 'point' && /^\[ ?\]\s/.test(v)) return set({ type: 'todo', text: v.replace(/^\[ ?\]\s/, '') } as Partial<Text>); const at = (box.current?.querySelector('textarea')?.selectionStart) ?? v.length; set({ text: v }); look(v, at); }} onKeyDown={key} aria-expanded={pop ? !!offer.length : undefined} />
+    onText={(v) => { if (b.type === 'text') { if (v === '/') return onAdd(b.id); const m = /^(#{1,3}\s|[-*]\s\[ ?\]\s|\[ ?\]\s|[-*]\s)/.exec(v); if (m) return set({ type: m[1].startsWith('#') ? 'head' : m[1].includes('[') ? 'todo' : 'point', text: v.slice(m[1].length) } as Partial<Text>); } if (b.type === 'point' && /^\[ ?\]\s/.test(v)) return set({ type: 'todo', text: v.replace(/^\[ ?\]\s/, '') } as Partial<Text>); const at = (box.current?.querySelector('textarea')?.selectionStart) ?? v.length, sum = at === v.length && v.length > b.text.length && v.endsWith('=') ? finish(v) : undefined; set({ text: sum ?? v }); look(v, at); }} onKeyDown={key} aria-expanded={pop ? !!offer.length : undefined} />
     {pop && !!offer.length && <ul className="link-pop" role="listbox" aria-label={t('Link to')}>{offer.map((o, i) => <li key={o} role="option" aria-selected={i === pop.pick}><button tabIndex={-1} onMouseDown={(e) => { e.preventDefault(); link(o); }}>{o}<span>{space.pages.some((p) => p.title === o) ? t('page') : space.ideas.some((x) => x.name === o) ? t('idea') : t('a new page')}</span></button></li>)}</ul>}</div>;
 }
 
@@ -66,6 +69,8 @@ function IdeaBlock({ space, idea, onTry, onDrop }: { space: Space; idea: Idea; o
       </div>}</div></section>;
 }
 
+/** Reads a line aloud in the language it is written in, when the device has a voice for it. */
+function Aloud({ text }: { text: string }) { const r = useReader(guess(text)); return r.voice ? <button onClick={() => (r.busy ? r.stop() : r.say(text))}>{r.busy ? t('Stop reading') : t('Read it aloud')}</button> : null; }
 /** What can be done with one block: move it, turn it into something else, take it away. */
 function Menu({ b, n, page, space, drop }: { b: Block; n: number; page: Page; space: Space; drop: () => void }) {
   const ref = useRef<HTMLDetailsElement>(null), shut = () => { if (ref.current) ref.current.open = false; }, set = (f: (l: Block[]) => Block[]) => { changePage(space.id, page.id, (p) => ({ blocks: f(p.blocks) })); shut(); }, tool = b.type === 'tool' ? toolOf(b.tool) : undefined;
@@ -73,6 +78,7 @@ function Menu({ b, n, page, space, drop }: { b: Block; n: number; page: Page; sp
   return <details ref={ref} className="block-menu" onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node)) shut(); }} onKeyDown={(e) => { if (e.key === 'Escape') { shut(); ref.current?.querySelector('summary')?.focus(); } }}><summary aria-label={t('Move or change this')}><Icon name="more" /></summary><div>
     {n > 0 && <button onClick={() => set((l) => shiftBlock(l, b.id, -1))}>{t('Move up')}</button>}{n < page.blocks.length - 1 && <button onClick={() => set((l) => shiftBlock(l, b.id, 1))}>{t('Move down')}</button>}
     {b.type !== 'idea' && <button onClick={() => set((l) => l.flatMap((x) => (x.id === b.id ? [x, { ...structuredClone(x), id: id() }] : [x])))}>{t('Copy it below')}</button>}
+    {'text' in b && !!b.text.trim() && <Aloud text={b.text} />}
     {'text' in b && b.type !== 'quote' && <>{([['text', 'Plain text'], ['head', 'Heading'], ['point', 'Point'], ['todo', 'Something to do']] as const).filter(([x]) => x !== b.type).map(([x, w]) => <button key={x} onClick={() => turn(x)}>{t('Make it: {what}', { what: t(w).toLowerCase() })}</button>)}{b.text.trim() && <button onClick={() => { const iid = id(); change(space.id, (s) => ({ ideas: [...s.ideas, { id: iid, name: b.text.split(/\s+/).slice(0, 6).join(' ').replace(/[.,;:]$/, ''), text: b.text, page: page.id }] })); set((l) => l.map((x) => (x.id === b.id ? { id: x.id, type: 'idea', idea: iid } : x))); }}>{t('Keep it as an idea')}</button>}</>}
     {space.pages.length > 1 && <label>{t('Send to')}<select value="" onChange={(e) => { const to = e.target.value; if (!to) return; change(space.id, (s) => ({ pages: s.pages.map((p) => (p.id === page.id ? { ...p, blocks: p.blocks.length > 1 ? p.blocks.filter((x) => x.id !== b.id) : [blank()] } : p.id === to ? { ...p, blocks: [...p.blocks.filter((x, i, l) => i < l.length - 1 || !('text' in x) || x.text), b, blank()] } : p)), ...(b.type === 'idea' ? { ideas: s.ideas.map((i) => (i.id === b.idea ? { ...i, page: to } : i)) } : {}) })); shut(); }}><option value="">{t('another page')}</option>{space.pages.filter((p) => p.id !== page.id).map((p) => <option key={p.id} value={p.id}>{p.title || t('New page')}</option>)}</select></label>}
     {tool?.shows && !!space.ideas.length && <label>{t('Counts for')}<select value={(b as any).idea ?? ''} onChange={(e) => set((l) => l.map((x) => (x.id === b.id ? ({ ...x, idea: e.target.value || undefined } as Block) : x)))}><option value="">{t('no idea')}</option>{space.ideas.map((i) => <option key={i.id} value={i.id}>{i.name || t('Unnamed idea')}</option>)}</select></label>}

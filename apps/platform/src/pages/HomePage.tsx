@@ -20,7 +20,7 @@ import { discoveryPageCards, getDiscoveryPageForProductSlug } from '../content/d
 import { ExamFamilyCards } from '../components/platform/ExamFamilyCards';
 import { useI18n } from '../i18n';
 import { SisterDot, SisterEdge } from '../lib/sister';
-import { homeOf, isNoeos, sisterOf, SISTERS } from '../lib/sisterServices';
+import { homeOf, sisterOf, SISTERS } from '../lib/sisterServices';
 import { guideRequest } from '../lib/guideClient';
 import { guideCopy } from '../components/guide/copy';
 
@@ -610,8 +610,6 @@ export const HomePage: React.FC = () => {
               const tagline = meta.tagline ?? '';
               const discoveryPath = getDiscoveryPageForProductSlug(productSlug(product));
               const sister = sisterOf(product);
-              // Noeos is used without a plan, so its card opens it; the button beside leads to the prices.
-              const opens = hasAccess || isNoeos(product);
               return (
                 <div key={product.id} className="relative overflow-hidden rounded-3xl border border-gray-900 bg-white/85 p-6 flex flex-col">
                   <SisterEdge of={sister} />
@@ -627,7 +625,7 @@ export const HomePage: React.FC = () => {
                   <div className="mt-6 flex items-center gap-2">
                     <button
                       onClick={() => {
-                        if (opens) {
+                        if (hasAccess) {
                           openProduct(product);
                           return;
                         }
@@ -635,7 +633,7 @@ export const HomePage: React.FC = () => {
                       }}
                       className="flex-1 px-3 py-2 rounded-full bg-[#0f172a] text-white font-semibold flex items-center justify-center gap-2"
                     >
-                      {hasAccess ? t('home.service.cta.open') : t(opens ? 'home.service.cta.startFree' : sister ? 'home.service.cta.prices' : 'home.service.cta.pricingTrial')}
+                      {hasAccess ? t('home.service.cta.open') : t(sister ? 'home.service.cta.prices' : 'home.service.cta.pricingTrial')}
                       <ArrowUpRight size={16} />
                     </button>
                     <button

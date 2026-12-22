@@ -1,0 +1,199 @@
+{
+ "id": "last-three-days",
+ "group": "exam",
+ "minutes": 45,
+ "length": { "en": "three days and a morning", "ru": "три дня и одно утро", "uz": "uch kun va bir tong" },
+ "name": { "en": "The last three days", "ru": "Последние три дня", "uz": "So‘nggi uch kun" },
+ "what": {
+  "en": "Nothing new any more. You bring up what you have, write one card with your usual slips, prepare the day itself and go to bed on time.",
+  "ru": "Больше ничего нового. Вы вспоминаете то, что уже знаете, пишете одну карточку со своими обычными промахами, готовите сам день и вовремя ложитесь спать.",
+  "uz": "Endi yangi narsa yo‘q. Boringizni yodga olasiz, odatiy xatolaringizni bitta kartochkaga yozasiz, o‘sha kunni tayyorlaysiz va vaqtida uxlaysiz."
+ },
+ "when": {
+  "en": "The exam is this week, and your hands reach for one more book.",
+  "ru": "Экзамен на этой неделе, а рука тянется к ещё одной книге.",
+  "uz": "Imtihon shu hafta, qo‘lingiz esa yana bitta kitobga cho‘zilyapti."
+ },
+ "for": [
+  { "en": "A chemistry final", "ru": "Итоговый экзамен по химии", "uz": "Kimyodan yakuniy imtihon" },
+  { "en": "A language test", "ru": "Языковой экзамен", "uz": "Til imtihoni" },
+  { "en": "A professional licence", "ru": "Экзамен на профессиональную лицензию", "uz": "Kasbiy litsenziya imtihoni" },
+  { "en": "Music theory", "ru": "Теория музыки", "uz": "Musiqa nazariyasi" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Three days before: gather", "ru": "За три дня: собрать", "uz": "Uch kun oldin: yig‘ish" },
+   "do": {
+    "en": "Write from memory what you already have, then your own slips on one card. You will gain more from not losing what you know than from one more topic.",
+    "ru": "Запишите по памяти, что у вас уже есть, а потом свои промахи на одну карточку. Не потерять известное сейчас важнее, чем захватить ещё одну тему.",
+    "uz": "Nimani bilishingizni yoddan yozing, keyin o‘z xatolaringizni bitta kartochkaga tushiring. Hozir yana bitta mavzu olishdan ko‘ra bilganingizni yo‘qotmaslik foydaliroq."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Fill the two pages for today", "ru": "Заполнить две сегодняшние страницы", "uz": "Bugungi ikki sahifani to‘ldirish" }, "to": "page" },
+    { "do": { "en": "Look through your mistakes, only the ones you made more than once", "ru": "Просмотреть ошибки, только те, что повторялись", "uz": "Xatolarni ko‘rib chiqish, faqat takrorlanganlarini" }, "to": "mistakes" }
+   ]
+  },
+  {
+   "name": { "en": "Two days before: rehearse", "ru": "За два дня: репетиция", "uz": "Ikki kun oldin: repetitsiya" },
+   "do": {
+    "en": "One rehearsal, at the hour of the real exam. It is there to make the order of things familiar, not to measure you. If it goes badly, it has shown you two things to look at, no more.",
+    "ru": "Одна репетиция в тот же час, что и настоящий экзамен. Она нужна, чтобы порядок стал привычным, а не чтобы вас измерить. Если вышло плохо, она показала два места, на которые стоит взглянуть, и только.",
+    "uz": "Haqiqiy imtihon soatida bitta repetitsiya. U sizni o‘lchash uchun emas, tartibga ko‘nikish uchun. Yomon chiqsa, qarab qo‘yish kerak bo‘lgan ikki joyni ko‘rsatdi, xolos."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Rehearse once, by the clock", "ru": "Одна репетиция по часам", "uz": "Soat bilan bir marta repetitsiya" }, "to": "rehearse" },
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "The day before: close early", "ru": "Накануне: закончить рано", "uz": "Bir kun oldin: erta tugatish" },
+   "do": {
+    "en": "A light morning, then the bag, the way there and an early end. Sleep keeps what you have learned and lets you think tomorrow. An hour of it is worth more than an hour of reading tonight.",
+    "ru": "Утром немного повторить, потом собрать сумку, продумать дорогу и рано закончить. Сон закрепляет выученное, и завтра легче думать. Сегодня час сна стоит больше, чем час чтения.",
+    "uz": "Ertalab yengil takror, keyin sumkani yig‘ish, yo‘lni o‘ylab qo‘yish va erta tugatish. Uyqu o‘rganganingizni saqlaydi va ertaga o‘ylashga kuch beradi. Bugun bir soat uyqu bir soat o‘qishdan qimmatroq."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "A last light round, half an hour at most", "ru": "Последний лёгкий круг, не дольше получаса", "uz": "So‘nggi yengil takror, ko‘pi bilan yarim soat" }, "to": "practise" },
+    { "do": { "en": "Prepare everything you will carry", "ru": "Приготовить всё, что возьмёте с собой", "uz": "Olib boradigan hamma narsani tayyorlash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "The day itself", "ru": "Сам день", "uz": "O‘sha kun" },
+   "do": {
+    "en": "Read the card, close it, go. At the door, step away from people who are comparing what they learned. Nothing you hear there can help you any more.",
+    "ru": "Прочитайте карточку, уберите её и идите. У двери отойдите от тех, кто сравнивает, кто что выучил. Ничто услышанное там уже не поможет.",
+    "uz": "Kartochkani o‘qing, yoping va yo‘lga chiqing. Eshik oldida kim nimani o‘rganganini solishtirayotganlardan nariroq turing. U yerda eshitganingiz endi yordam bermaydi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Read the card once", "ru": "Один раз прочитать карточку", "uz": "Kartochkani bir marta o‘qish" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "What I already have", "ru": "Что у меня уже есть", "uz": "Menda allaqachon bor narsalar" },
+   "put": [
+    { "en": "Which questions would I be glad to see? Write them from memory, each with the first line of my answer.", "ru": "Какие вопросы меня бы обрадовали? Запишите по памяти, к каждому первую строку ответа.", "uz": "Qaysi savollar tushsa xursand bo‘lardim? Yoddan yozing, har biriga javobning birinchi qatorini qo‘shing." },
+    { "en": "What will stay unlearned, and that is all right?", "ru": "Что останется невыученным, и это нормально?", "uz": "Nima o‘rganilmay qoladi va buning zarari yo‘q?" }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "The card of slips", "ru": "Карточка промахов", "uz": "Xatolar kartochkasi" },
+   "put": [
+    { "en": "Not what I don’t know, but what I get wrong although I know it. Seven lines at most, so that it can be read in a minute.", "ru": "Не то, чего я не знаю, а то, в чём ошибаюсь, хотя знаю. Не больше семи строк, чтобы прочитать за минуту.", "uz": "Bilmaganim emas, bilib turib adashadigan joylarim. Ko‘pi bilan yetti qator, bir daqiqada o‘qib chiqiladigan." },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       { "en": "Where I slip", "ru": "Где я промахиваюсь", "uz": "Qayerda adashaman" },
+       { "en": "What I do instead", "ru": "Что делаю вместо этого", "uz": "O‘rniga nima qilaman" }
+      ],
+      "rows": [
+       [{ "en": "I start before I have read to the end", "ru": "Начинаю, не дочитав вопрос", "uz": "Savolni oxirigacha o‘qimay boshlayman" }, ""],
+       ["", ""],
+       ["", ""],
+       ["", ""]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "How I go through the exam", "ru": "Мой порядок на экзамене", "uz": "Imtihonni qanday tartibda bajaraman" },
+   "put": [
+    { "en": "Change the order until it is yours, then mix it and put it back. In the room you shouldn’t have to think about it.", "ru": "Меняйте порядок, пока он не станет вашим, потом перемешайте и восстановите. На экзамене о нём не должно приходиться думать.", "uz": "Tartibni o‘zingizniki bo‘lguncha o‘zgartiring, keyin aralashtirib, qaytadan joyiga qo‘ying. Imtihonda bu haqda o‘ylab o‘tirmang." },
+    {
+     "tool": "order",
+     "data": {
+      "title": { "en": "From the first minute to the last", "ru": "От первой минуты до последней", "uz": "Birinchi daqiqadan oxirgisigacha" },
+      "items": [
+       { "en": "Look through everything once", "ru": "Просмотреть всё один раз", "uz": "Hammasini bir marta ko‘rib chiqish" },
+       { "en": "Do what I am sure of", "ru": "Сделать то, в чём нет сомнений", "uz": "Aniq biladiganlarimni bajarish" },
+       { "en": "Take the harder ones, the most valuable first", "ru": "Взять трудные, начиная с самых весомых", "uz": "Qiyinlariga o‘tish, ko‘p ball beradiganidan boshlab" },
+       { "en": "Give every empty place at least a first line", "ru": "В каждом пустом месте написать хотя бы первую строку", "uz": "Har bir bo‘sh joyga hech bo‘lmasa bir qator yozish" },
+       { "en": "Check against my card of slips", "ru": "Проверить по карточке промахов", "uz": "Xatolar kartochkasi bo‘yicha tekshirish" }
+      ]
+     }
+    },
+    { "en": "After the rehearsal: which two things will I look at once more? Only two.", "ru": "После репетиции: на какие две вещи я взгляну ещё раз? Только две.", "uz": "Repetitsiyadan keyin: qaysi ikki narsaga yana bir qarayman? Faqat ikkita." }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "If it gets hard in the room", "ru": "Если на экзамене станет трудно", "uz": "Imtihonda qiyin bo‘lib qolsa" },
+   "put": [
+    { "en": "Decide it now, while you are calm. Change the answers to ones you would really follow.", "ru": "Решите это сейчас, пока вы спокойны. Замените ответы на такие, каким вы правда последуете.", "uz": "Buni hozir, xotirjam paytingizda hal qiling. Javoblarni o‘zingiz haqiqatan amal qiladiganiga almashtiring." },
+    {
+     "tool": "cards",
+     "data": {
+      "cards": [
+       { "front": { "en": "My head is empty", "ru": "В голове пусто", "uz": "Hammasi esimdan chiqib ketdi" }, "back": { "en": "Pen down, three slow breaths. Then I write one thing I do know about it.", "ru": "Кладу ручку, три медленных вдоха. Потом пишу одно, что об этом знаю.", "uz": "Ruchkani qo‘yaman, uch marta sekin nafas olaman. Keyin shu haqda bilgan bitta narsamni yozaman." } },
+       { "front": { "en": "I am stuck on one question", "ru": "Один вопрос никак не идёт", "uz": "Bitta savolda tiqilib qoldim" }, "back": { "en": "I mark it and go on. It gets a second chance at the end.", "ru": "Помечаю и иду дальше. В конце у него будет вторая попытка.", "uz": "Belgilab, oldinga o‘taman. Oxirida unga yana qaytaman." } },
+       { "front": { "en": "Time is nearly over", "ru": "Время почти вышло", "uz": "Vaqt tugay deb qoldi" }, "back": { "en": "No new long answer. The main point in every empty place, in a few words.", "ru": "Новый длинный ответ не начинаю. В каждое пустое место пишу главное, в двух словах.", "uz": "Yangi uzun javob boshlamayman. Har bir bo‘sh joyga asosiysini qisqa yozaman." } },
+       { "front": { "en": "Everyone else is writing fast", "ru": "Все вокруг быстро пишут", "uz": "Atrofdagilar tez yozyapti" }, "back": { "en": "That says nothing about their answers or mine. Back to my line.", "ru": "Это ничего не говорит ни об их ответах, ни о моих. Возвращаюсь к своей строке.", "uz": "Bu ularning javobi haqida ham, meniki haqida ham hech narsa demaydi. O‘z qatorimga qaytaman." } }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Everything ready by the evening", "ru": "К вечеру всё готово", "uz": "Kechgacha hammasi tayyor" },
+   "put": [
+    { "todo": { "en": "Papers and things I need, in the bag", "ru": "Документы и всё нужное в сумке", "uz": "Hujjatlar va kerakli narsalar sumkada" } },
+    { "todo": { "en": "The place, the way there, and time to spare", "ru": "Место, дорога и запас времени", "uz": "Manzil, yo‘l va zaxira vaqt" } },
+    { "todo": { "en": "Two alarms, or one and a person", "ru": "Два будильника или один и человек", "uz": "Ikkita budilnik yoki bittasi va bir odam" } },
+    { "todo": { "en": "Clothes, water, something small to eat", "ru": "Одежда, вода, что-нибудь перекусить", "uz": "Kiyim, suv, yengil tamaddi" } },
+    { "en": "I close the books today at …, and after that I will …", "ru": "Сегодня я закрываю книги в …, а потом буду …", "uz": "Bugun kitoblarni soat … da yopaman, keyin esa …" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The last evening", "ru": "Последний вечер", "uz": "Oxirgi oqshom" },
+   "put": [
+    {
+     "tool": "routine",
+     "data": {
+      "title": { "en": "From books to bed", "ru": "От книг ко сну", "uz": "Kitobdan uyquga" },
+      "steps": [
+       { "do": { "en": "Read the card of slips once", "ru": "Один раз прочитать карточку промахов", "uz": "Xatolar kartochkasini bir marta o‘qish" }, "minutes": 5 },
+       { "do": { "en": "Put the books where I can’t see them", "ru": "Убрать книги с глаз", "uz": "Kitoblarni ko‘zdan yiroqqa olib qo‘yish" }, "minutes": 5 },
+       { "do": { "en": "Walk, or do something with my hands", "ru": "Пройтись или заняться чем-то руками", "uz": "Aylanib kelish yoki qo‘l ishi bilan band bo‘lish" }, "minutes": 30 },
+       { "do": { "en": "Phone away, light low", "ru": "Отложить телефон, приглушить свет", "uz": "Telefonni olib qo‘yish, chiroqni pasaytirish" }, "minutes": 20 }
+      ]
+     }
+    },
+    { "en": "If sleep doesn’t come, I stay lying down and let my body rest. One restless night doesn’t undo weeks of work.", "ru": "Если сон не идёт, я просто лежу и даю телу отдохнуть. Одна беспокойная ночь не отменяет недели работы.", "uz": "Uyqu kelmasa, shunchaki yotib, tanamga dam beraman. Bitta notinch tun haftalab qilingan mehnatni yo‘qqa chiqarmaydi." },
+    { "en": "What is still going round in my head? Written here, it can wait until after the exam.", "ru": "Что ещё крутится в голове? Записанное здесь может подождать до конца экзамена.", "uz": "Xayolimda yana nima aylanib yuribdi? Shu yerga yozib qo‘ysam, imtihondan keyingacha kutib turadi." }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The morning", "ru": "Утро", "uz": "Ertalab" },
+   "put": [
+    { "todo": { "en": "Something to eat that I am used to", "ru": "Привычный завтрак, ничего нового", "uz": "O‘rganib qolgan narsamdan nonushta" } },
+    { "todo": { "en": "The card, read once and put away", "ru": "Карточка прочитана один раз и убрана", "uz": "Kartochka bir marta o‘qildi va olib qo‘yildi" } },
+    { "todo": { "en": "Out of the house with time to spare", "ru": "Выйти из дома с запасом", "uz": "Uydan vaqtliroq chiqish" } },
+    { "en": "The first thing I will do when it begins is …", "ru": "Когда начнётся, первым делом я …", "uz": "Boshlanganda birinchi qiladigan ishim: …" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "Late at night you find a topic you never opened, and you open it. Write its name on a sheet, put the sheet away and go to bed. You need tomorrow’s clear head for everything else.",
+  "ru": "Поздно вечером вы находите тему, которую ни разу не открывали, и открываете её. Запишите её название, уберите листок и ложитесь. Ясная голова завтра нужна для всего остального.",
+  "uz": "Kech tunda hech ochmagan mavzuni topib olasiz va uni ochasiz. Nomini qog‘ozga yozib, bir chetga qo‘ying va yoting. Ertaga qolgan hamma narsa uchun tiniq bosh kerak."
+ },
+ "signs": {
+  "en": "You could go through your order for the exam with your eyes closed, and the evening before feels almost boring.",
+  "ru": "Вы можете с закрытыми глазами пройти свой порядок на экзамене, а вечер накануне кажется почти скучным.",
+  "uz": "Imtihondagi tartibingizni ko‘z yumib ayta olasiz, bir kun oldingi oqshom esa deyarli zerikarli o‘tadi."
+ },
+ "next": ["long-memory", "error-log"]
+}

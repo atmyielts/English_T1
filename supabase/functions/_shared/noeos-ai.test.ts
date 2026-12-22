@@ -171,6 +171,12 @@ Deno.test("a plan gives its own number, and part of the day is kept for plans", 
   same(await count("plus"), 5);
 });
 
+Deno.test("without a plan nothing is asked of a model, and a plan that can't be read still answers", async () => {
+  const s = setup({ share: { tier: "free", day: 0 } }), r = await s.call(HINT);
+  same(r.status, 402);
+  same(r.body.code, "plan");
+});
+
 Deno.test("a paid model never runs by accident", () => {
   same(modelsFor((n) => ({ OPENROUTER_MODEL: "openai/gpt-paid" } as any)[n]).every((m) => m.includes("free")), true);
   same(modelsFor((n) => ({ NOEOS_AI_MODELS: "a/paid, b/c:free" } as any)[n]), ["b/c:free"]);

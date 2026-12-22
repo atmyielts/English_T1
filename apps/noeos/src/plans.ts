@@ -1,6 +1,6 @@
-// What Noeos sells (docs/product/49_NOEOS.md, section 17). Every way of learning is free; plans give more room, more AI and
-// company. The migration 20261222090100_noeos_plans.sql seeds exactly these rows; the amounts in `public.plans` are the truth
-// at checkout, and these are what the app shows before it has read them. The limits are held by 20261222090000_noeos.sql,
+// What Noeos sells (docs/product/49_NOEOS.md, section 17). It is by subscription; the plans differ in room, AI and
+// company. 'free' is somebody without one: what they made stays theirs to open and take away (src/pass.ts). 20261222090100_noeos_plans.sql seeds exactly these rows; the amounts in `public.plans` are the truth
+// at checkout, and these are what the app shows before it has read them. The limits are held by 20261223090000_noeos_subscription.sql,
 // and noeos_me() says which ones a person has.
 //
 // Each plan is a product of its own, so a purchase says which one it was. Ids are deterministic, like every Schood product:
@@ -10,7 +10,7 @@ export type Tier = 'free' | Paid;
 export type Limits = { /** null is any number. */ spaces: number | null; /** All books together. */ bytes: number; /** Questions to AI in a day, at most. */ ai: number; /** Links open at the same time. */ shares: number };
 const MB = 1024 * 1024;
 export const LIMITS: Record<Tier, Limits> = {
-  free: { spaces: 3, bytes: 20 * MB, ai: 15, shares: 20 },
+  free: { spaces: 0, bytes: 0, ai: 0, shares: 0 },
   plus: { spaces: null, bytes: 200 * MB, ai: 40, shares: 20 },
   pro: { spaces: null, bytes: 500 * MB, ai: 120, shares: 100 },
   together: { spaces: null, bytes: 200 * MB, ai: 40, shares: 20 },

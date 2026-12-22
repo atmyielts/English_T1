@@ -1,0 +1,464 @@
+{
+ "id": "word-for-word",
+ "group": "remember",
+ "minutes": 20,
+ "length": {
+  "en": "one to three weeks, depending on the length",
+  "ru": "от одной до трёх недель, смотря какой длины текст",
+  "uz": "matn uzunligiga qarab bir haftadan uch haftagacha"
+ },
+ "name": {
+  "en": "Every word in its place",
+  "ru": "Слово в слово",
+  "uz": "So‘zma-so‘z yodlash"
+ },
+ "what": {
+  "en": "You find out why each word is there, learn from the last part back to the first, tighten the joints between the parts, and say it to a person.",
+  "ru": "Вы выясняете, зачем стоит каждое слово, учите от последней части к первой, укрепляете стыки между частями и рассказываете живому человеку.",
+  "uz": "Har bir so‘z nega turganini aniqlaysiz, oxirgi qismdan birinchisiga qarab yodlaysiz, qismlar orasidagi ulanish joylarini mustahkamlaysiz va odamga aytib berasiz."
+ },
+ "when": {
+  "en": "“Something like that” won’t do here. Each word has to be right.",
+  "ru": "«Примерно так» здесь не годится. Верным должно быть каждое слово.",
+  "uz": "Bu yerda “taxminan shunday” ketmaydi. Har bir so‘z to‘g‘ri bo‘lishi kerak."
+ },
+ "for": [
+  {
+   "en": "A poem",
+   "ru": "Стихотворение",
+   "uz": "She’r"
+  },
+  {
+   "en": "A wedding speech",
+   "ru": "Речь на свадьбе",
+   "uz": "To‘ydagi nutq"
+  },
+  {
+   "en": "Definitions in law",
+   "ru": "Определения из закона",
+   "uz": "Qonundagi ta’riflar"
+  },
+  {
+   "en": "A part in a play",
+   "ru": "Роль в спектакле",
+   "uz": "Spektakldagi rol"
+  }
+ ],
+ "stages": [
+  {
+   "name": {
+    "en": "Why these words and no others",
+    "ru": "Почему именно эти слова",
+    "uz": "Nega aynan shu so‘zlar"
+   },
+   "do": {
+    "en": "Go through it slowly and ask of each line what would be lost with a different word. Words that have a reason hold on to one another. Lines learned as mere sound break off at the first disturbance.",
+    "ru": "Пройдите текст медленно и о каждой строке спросите, что пропало бы с другим словом. Слова, у которых есть причина, держатся друг за друга. Строки, выученные просто как звук, обрываются при первой помехе.",
+    "uz": "Matnni sekin o‘qib chiqing va har bir qatorda so‘rang: boshqa so‘z bo‘lsa, nima yo‘qolardi? Sababi bor so‘zlar bir-birini ushlab turadi. Shunchaki ohang sifatida yodlangan qator birinchi xalaqitdayoq uziladi."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Say one part in your own words, then read theirs",
+      "ru": "Передать одну часть своими словами, потом прочитать подлинник",
+      "uz": "Bitta qismni o‘z so‘zingiz bilan aytib, keyin aslini o‘qish"
+     },
+     "to": "page"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "From the end to the beginning",
+    "ru": "От конца к началу",
+    "uz": "Oxiridan boshiga"
+   },
+   "do": {
+    "en": "Learn the last part first, then the one before it, and each time go on to the very end. So you always walk out of what is new into what you know, and the ending becomes the firmest part.",
+    "ru": "Сначала выучите последнюю часть, потом предпоследнюю, и каждый раз договаривайте до самого конца. Так вы всегда идёте от нового к знакомому, и конец становится самым прочным местом.",
+    "uz": "Avval oxirgi qismni yodlang, keyin undan oldingisini va har safar eng oxirigacha aytib boring. Shunda doim yangi joydan tanish joyga qarab yurasiz va matnning oxiri eng mustahkam qismi bo‘ladi."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 15
+   },
+   "day": [
+    {
+     "do": {
+      "en": "One part more, and on to the end",
+      "ru": "Ещё одна часть, и дальше до конца",
+      "uz": "Yana bitta qism va oxirigacha"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The joints",
+    "ru": "Стыки",
+    "uz": "Ulanish joylari"
+   },
+   "do": {
+    "en": "People seldom get stuck inside a line. They get stuck between two of them. So practise the crossings alone: the last words of one part, the first words of the next.",
+    "ru": "Внутри строки сбиваются редко. Сбиваются между строками. Поэтому упражняйте одни переходы: последние слова одной части, первые слова следующей.",
+    "uz": "Odam qator ichida kam adashadi, ikki qator orasida adashadi. Shuning uchun faqat o‘tish joylarini mashq qiling: bir qismning oxirgi so‘zlari, keyingisining birinchi so‘zlari."
+   },
+   "until": {
+    "by": "tries",
+    "kind": "recall",
+    "n": 35
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Go over the joints only",
+      "ru": "Пройти только стыки",
+      "uz": "Faqat ulanish joylaridan o‘tish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Write a part with the text closed",
+      "ru": "Написать одну часть, закрыв текст",
+      "uz": "Matnni yopib, bitta qismini yozish"
+     },
+     "to": "close"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "With noise, and with a person",
+    "ru": "С шумом и при человеке",
+    "uz": "Shovqinda va odam oldida"
+   },
+   "do": {
+    "en": "Learned on a quiet chair, it works on a quiet chair. Say it standing, walking, while washing up, and at last in front of somebody who is holding the text.",
+    "ru": "Выученное в тишине на стуле работает в тишине на стуле. Говорите текст стоя, на ходу, за мытьём посуды и наконец при человеке, у которого в руках текст.",
+    "uz": "Jimjit xonada o‘tirib yodlangan narsa jimjit xonada ishlaydi. Uni tik turib, yurib, idish yuvayotib va nihoyat matnni ushlab turgan odam oldida ayting."
+   },
+   "until": {
+    "by": "pages"
+   },
+   "day": [
+    {
+     "do": {
+      "en": "Say the whole of it once, somewhere new",
+      "ru": "Сказать всё целиком один раз в новом месте",
+      "uz": "Hammasini bir marta, yangi joyda aytish"
+     },
+     "to": "page"
+    },
+    {
+     "do": {
+      "en": "Do what comes back today",
+      "ru": "Повторить то, что пришло на сегодня",
+      "uz": "Bugun qaytgan narsalarni takrorlash"
+     },
+     "to": "practise"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": {
+    "en": "What it says",
+    "ru": "О чём здесь говорится",
+    "uz": "Unda nima deyilgan"
+   },
+   "put": [
+    {
+     "en": "Part by part, in my own words: what is said, and why in this order?",
+     "ru": "Часть за частью, своими словами: что сказано и почему в таком порядке?",
+     "uz": "Qismma-qism, o‘z so‘zim bilan: nima deyilgan va nega shu tartibda?"
+    },
+    {
+     "en": "Where do I breathe? Which word in each line carries the weight?",
+     "ru": "Где я беру дыхание? Какое слово в каждой строке главное?",
+     "uz": "Qayerda nafas olaman? Har qatorda asosiy og‘irlik qaysi so‘zda?"
+    }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": {
+    "en": "Where I will slip",
+    "ru": "Где я ошибусь",
+    "uz": "Qayerda adashaman"
+   },
+   "put": [
+    {
+     "en": "Wherever I would have chosen another word, my own word will push in. Better to know these places now.",
+     "ru": "Там, где мне ближе другое слово, оно и будет проситься на язык. Лучше знать эти места заранее.",
+     "uz": "O‘zim boshqa so‘z tanlaydigan joyda o‘sha so‘zim tilimga kelaveradi. Bunday joylarni oldindan bilgan yaxshi."
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "The word there",
+        "ru": "Слово в тексте",
+        "uz": "Matndagi so‘z"
+       },
+       {
+        "en": "What I would have said",
+        "ru": "Какое слово пришло бы мне на ум",
+        "uz": "Men nima degan bo‘lardim"
+       },
+       {
+        "en": "Why theirs belongs here",
+        "ru": "Почему здесь нужно именно оно",
+        "uz": "Nega bu yerda aynan u kerak"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "The last part first",
+    "ru": "Сначала последняя часть",
+    "uz": "Avval oxirgi qism"
+   },
+   "put": [
+    {
+     "en": "I put the last part here, only a few lines. When it holds, I add the part before it.",
+     "ru": "Помещаю сюда последнюю часть, всего несколько строк. Когда она держится, добавляю предыдущую.",
+     "uz": "Bu yerga oxirgi qismni qo‘yaman, bor-yo‘g‘i bir necha qator. U mustahkam bo‘lgach, oldingisini qo‘shaman."
+    },
+    {
+     "tool": "heart"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": {
+    "en": "The parts, by their first words",
+    "ru": "Части по первым словам",
+    "uz": "Qismlar, birinchi so‘zlari bo‘yicha"
+   },
+   "put": [
+    {
+     "en": "Two or three first words are enough to call up a whole part.",
+     "ru": "Двух-трёх первых слов хватает, чтобы вызвать в памяти всю часть.",
+     "uz": "Butun qismni esga olish uchun birinchi ikki-uch so‘z yetadi."
+    },
+    {
+     "tool": "order",
+     "data": {
+      "title": {
+       "en": "In the order they come",
+       "ru": "В том порядке, как идут",
+       "uz": "Kelish tartibida"
+      },
+      "items": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "Only the joints",
+    "ru": "Одни стыки",
+    "uz": "Faqat ulanish joylari"
+   },
+   "put": [
+    {
+     "en": "What leads from one to the next: a thought, a sound, a picture, a “but”?",
+     "ru": "Что ведёт от одной части к другой: мысль, звук, картинка, слово «но»?",
+     "uz": "Biridan ikkinchisiga nima olib o‘tadi: fikr, ohang, manzara yoki “lekin” so‘zimi?"
+    },
+    {
+     "tool": "table",
+     "data": {
+      "head": [
+       {
+        "en": "One part ends",
+        "ru": "Часть кончается",
+        "uz": "Qism shunday tugaydi"
+       },
+       {
+        "en": "The next begins",
+        "ru": "Следующая начинается",
+        "uz": "Keyingisi shunday boshlanadi"
+       }
+      ],
+      "rows": [
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": {
+    "en": "The small words",
+    "ru": "Маленькие слова",
+    "uz": "Kichik so‘zlar"
+   },
+   "put": [
+    {
+     "en": "The big words stay by themselves. It is the small ones that change without being noticed, so I hide exactly those.",
+     "ru": "Важные слова держатся сами. Незаметно меняются маленькие, поэтому прячу именно их.",
+     "uz": "Katta so‘zlar o‘zi esda qoladi. Bilinmasdan o‘zgaradigani kichiklari, shuning uchun aynan ularni yashiraman."
+    },
+    {
+     "tool": "gaps"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "With something in the way",
+    "ru": "Когда что-то мешает",
+    "uz": "Biror narsa xalaqit berganda"
+   },
+   "put": [
+    {
+     "todo": {
+      "en": "Standing, at full voice",
+      "ru": "Стоя, в полный голос",
+      "uz": "Tik turib, baland ovozda"
+     }
+    },
+    {
+     "todo": {
+      "en": "Walking, or with my hands busy",
+      "ru": "На ходу или когда заняты руки",
+      "uz": "Yurib yoki qo‘lim band paytda"
+     }
+    },
+    {
+     "todo": {
+      "en": "From a place in the middle that somebody else picks",
+      "ru": "С места в середине, которое выбрал кто-то другой",
+      "uz": "Boshqa odam tanlagan o‘rtadagi joydan"
+     }
+    },
+    {
+     "tool": "log",
+     "data": {
+      "title": {
+       "en": "The whole of it, out loud",
+       "ru": "Всё целиком, вслух",
+       "uz": "Hammasi, ovoz chiqarib"
+      },
+      "aim": {
+       "en": "From the first word to the last without stopping",
+       "ru": "От первого слова до последнего без остановки",
+       "uz": "Birinchi so‘zdan oxirgisigacha to‘xtamasdan"
+      },
+      "rows": []
+     }
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": {
+    "en": "To somebody who has the text",
+    "ru": "Человеку, у которого есть текст",
+    "uz": "Matn qo‘lida bo‘lgan odamga"
+   },
+   "put": [
+    {
+     "en": "They follow the text, mark every changed word, however small, and say nothing until the end. What did they mark?",
+     "ru": "Он следит по тексту, отмечает каждое изменённое слово, даже самое маленькое, и до конца молчит. Что отмечено?",
+     "uz": "U matndan kuzatib, o‘zgargan har bir so‘zni, eng kichigini ham, belgilaydi va oxirigacha jim turadi. Nimalarni belgiladi?"
+    },
+    {
+     "tool": "voice",
+     "data": {
+      "title": {
+       "en": "The whole of it, once",
+       "ru": "Всё целиком, один раз",
+       "uz": "Hammasi, bir marta"
+      },
+      "takes": []
+     }
+    }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You start from the top every time, so the opening has been said a hundred times and the ending ten. When you have five minutes, take the last part.",
+  "ru": "Вы каждый раз начинаете сначала, поэтому начало сказано сто раз, а конец десять. Если есть пять минут, берите последнюю часть.",
+  "uz": "Har safar boshidan boshlaysiz, shuning uchun boshi yuz marta, oxiri esa o‘n marta aytilgan bo‘ladi. Besh daqiqa vaqtingiz bo‘lsa, oxirgi qismni oling."
+ },
+ "signs": {
+  "en": "Somebody interrupts you in the middle, you answer, and then you go on from the very same word.",
+  "ru": "Вас перебивают на середине, вы отвечаете и продолжаете с того же слова.",
+  "uz": "O‘rtasida gapingizni bo‘lishadi, javob berasiz va aynan o‘sha so‘zdan davom etasiz."
+ },
+ "next": [
+  "in-front-of-people",
+  "spoken-exam",
+  "long-memory"
+ ]
+}

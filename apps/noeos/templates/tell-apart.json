@@ -1,0 +1,145 @@
+{
+ "id": "tell-apart",
+ "group": "understand",
+ "minutes": 20,
+ "length": { "en": "about a week for each pair", "ru": "около недели на каждую пару", "uz": "har bir juftlikka taxminan bir hafta" },
+ "name": { "en": "Two things you mix up", "ru": "Две вещи, которые вы путаете", "uz": "Chalkashtiradigan ikki narsa" },
+ "what": {
+  "en": "You find the one question that divides two look-alikes, and try it on cases until you no longer have to guess.",
+  "ru": "Вы находите один вопрос, который разделяет две похожие вещи, и проверяете его на случаях, пока не перестанете гадать.",
+  "uz": "O‘xshash ikki narsani ajratadigan bitta savolni topasiz va taxmin qilmay qo‘yguningizcha uni turli holatlarda sinaysiz."
+ },
+ "when": {
+  "en": "You have looked it up five times and still mix them up.",
+  "ru": "Вы уже пять раз смотрели, в чём разница, и всё равно путаете.",
+  "uz": "Farqini besh marta qaragansiz, baribir chalkashtirasiz."
+ },
+ "for": [
+  { "en": "Theft and robbery", "ru": "Кража и грабёж", "uz": "O‘g‘rilik va talonchilik" },
+  { "en": "Viruses and bacteria", "ru": "Вирусы и бактерии", "uz": "Viruslar va bakteriyalar" },
+  { "en": "Major and minor", "ru": "Мажор и минор", "uz": "Major va minor" },
+  { "en": "Two past tenses", "ru": "Два прошедших времени", "uz": "Ikki xil o‘tgan zamon" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Catch the mix-up", "ru": "Поймать путаницу", "uz": "Chalkashlikni ushlash" },
+   "do": {
+    "en": "Go back to the last time you took one for the other. Something in that moment misled you, and that something is what you have to learn to look past.",
+    "ru": "Вспомните, когда вы в последний раз приняли одно за другое. Что-то вас тогда сбило, и теперь нужно научиться на это не поддаваться.",
+    "uz": "Oxirgi marta birini ikkinchisi deb o‘ylaganingizni eslang. O‘shanda sizni nimadir chalg‘itgan. Endi aynan o‘shanga aldanmaslikni o‘rganasiz."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Write down the last mix-up", "ru": "Записать последнюю путаницу", "uz": "Oxirgi chalkashlikni yozish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "What they share", "ru": "Что у них общего", "uz": "Ularning umumiy tomoni" },
+   "do": {
+    "en": "Write what is true of both. There is a good deal of it, or you wouldn’t mix them up. None of it helps you decide, so once you know the list you can stop looking there.",
+    "ru": "Выпишите то, что верно для обеих. Такого немало, иначе вы бы их не путали. Но выбрать это не помогает, поэтому, когда список готов, на общее можно больше не смотреть.",
+    "uz": "Ikkalasiga ham to‘g‘ri keladigan narsalarni yozing. Ular ancha, bo‘lmasa chalkashtirmagan bo‘lardingiz. Tanlashda bularning foydasi yo‘q, ro‘yxatni bilganingizdan keyin ularga qaramasangiz ham bo‘ladi."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Add one line to the comparison", "ru": "Добавить строку в сравнение", "uz": "Taqqoslashga bir qator qo‘shish" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "The one question", "ru": "Один вопрос", "uz": "Bitta savol" },
+   "do": {
+    "en": "Of all the differences, choose the one you can see in the case itself. Make it a question with yes for one and no for the other. One question you really ask is better than six differences you know by heart.",
+    "ru": "Из всех отличий выберите то, которое видно в самом случае. Сделайте из него вопрос: «да» для одной вещи, «нет» для другой. Один вопрос, который вы правда задаёте, полезнее шести заученных отличий.",
+    "uz": "Hamma farqlar ichidan holatning o‘zida ko‘rinib turadiganini tanlang. Undan savol tuzing: biriga “ha”, ikkinchisiga “yo‘q” bo‘lsin. Haqiqatan beradigan bitta savolingiz yodlangan oltita farqdan foydaliroq."
+   },
+   "until": { "by": "tries", "kind": "use", "n": 8 },
+   "day": [
+    { "do": { "en": "Put the question to two plain cases", "ru": "Задать вопрос двум простым случаям", "uz": "Savolni ikkita oddiy holatga berish" }, "to": "page" },
+    { "do": { "en": "Tell them apart in today’s practice", "ru": "Различить их в сегодняшнем повторении", "uz": "Bugungi mashqda ularni ajratish" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "On the border", "ru": "На границе", "uz": "Chegarada" },
+   "do": {
+    "en": "Now take cases in mixed order, the doubtful ones too. A plain case only shows that you know the names. A doubtful one shows whether the question works.",
+    "ru": "Теперь берите случаи вперемешку, и сомнительные тоже. Простой случай показывает только, что вы знаете названия. Сомнительный показывает, работает ли вопрос.",
+    "uz": "Endi holatlarni aralash oling, shubhalilarini ham. Oddiy holat faqat nomlarini bilishingizni ko‘rsatadi. Shubhali holat esa savolingiz ishlashini ko‘rsatadi."
+   },
+   "until": { "by": "level", "level": "used", "share": 0.8 },
+   "day": [
+    { "do": { "en": "Decide on mixed cases", "ru": "Разобрать случаи вперемешку", "uz": "Aralash holatlarni ajratish" }, "to": "mixed" },
+    { "do": { "en": "Find one case that makes you hesitate", "ru": "Найти случай, на котором вы засомневаетесь", "uz": "Sizni ikkilantiradigan bitta holat topish" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "The last time", "ru": "Последний раз", "uz": "Oxirgi marta" },
+   "put": [
+    { "en": "What was in front of me, what did I call it, and what made me say so?", "ru": "Что было передо мной, какое слово пришло мне в голову и почему именно оно?", "uz": "Oldimda nima turgan edi, uni nima deb atadim va nega aynan shunday dedim?" },
+    { "en": "Without looking: the first is … The second is …", "ru": "Не подглядывая: первое это … Второе это …", "uz": "Qaramasdan: birinchisi bu … Ikkinchisi bu …" }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Side by side", "ru": "Рядом", "uz": "Yonma-yon" },
+   "put": [
+    { "en": "Mark every line where both columns say the same. Those can’t decide anything.", "ru": "Отметьте строки, где в обоих столбцах одно и то же. Они ничего не решают.", "uz": "Ikkala ustunda bir xil yozilgan qatorlarni belgilang. Ular hech narsani hal qilmaydi." },
+    { "tool": "table", "data": { "head": [ { "en": "What I compare", "ru": "Что сравниваю", "uz": "Nimani solishtiraman" }, { "en": "The first", "ru": "Первое", "uz": "Birinchisi" }, { "en": "The second", "ru": "Второе", "uz": "Ikkinchisi" } ], "rows": [ ["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""] ] } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The question that divides them", "ru": "Вопрос, который их разделяет", "uz": "Ularni ajratadigan savol" },
+   "put": [
+    { "en": "I ask: …? If yes, it is the first. If no, it is the second.", "ru": "Я спрашиваю: …? Если да, это первое. Если нет, второе.", "uz": "So‘rayman: …? Ha bo‘lsa, birinchisi. Yo‘q bo‘lsa, ikkinchisi." },
+    { "en": "Can I answer it from what I see, or only if I already know which one it is?", "ru": "Могу ли я ответить по тому, что вижу, или только если уже знаю, что это?", "uz": "Ko‘rib turganimga qarab javob bera olamanmi yoki faqat qaysi biri ekanini oldindan bilsamgina?" },
+    { "tool": "twins" }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "Turn one into the other", "ru": "Превратить одно в другое", "uz": "Birini ikkinchisiga aylantirish" },
+   "put": [
+    { "en": "Write a plain example of the first. Now change as little as possible until it becomes the second. What did you change?", "ru": "Опишите простой пример первого. Теперь измените как можно меньше, чтобы он стал вторым. Что пришлось изменить?", "uz": "Birinchisiga oddiy misol yozing. Endi iloji boricha kam narsani o‘zgartirib, uni ikkinchisiga aylantiring. Nimani o‘zgartirdingiz?" },
+    { "todo": { "en": "Check that my question asks about exactly that", "ru": "Проверить, что мой вопрос именно об этом", "uz": "Savolim aynan shu haqda ekanini tekshirish" } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Mixed cases", "ru": "Случаи вперемешку", "uz": "Aralash holatlar" },
+   "put": [
+    { "en": "Collect cases from your book, your work or the news. Decide first, look up afterwards.", "ru": "Соберите случаи из книги, работы или новостей. Сначала решите сами, потом проверьте.", "uz": "Kitobdan, ishdan yoki yangiliklardan holatlar yig‘ing. Avval o‘zingiz hal qiling, keyin tekshiring." },
+    { "tool": "table", "data": { "head": [ { "en": "The case", "ru": "Случай", "uz": "Holat" }, { "en": "Which one it is", "ru": "Что это", "uz": "Qaysi biri" }, { "en": "What decided it", "ru": "Что решило", "uz": "Nima hal qildi" } ], "rows": [ ["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""] ] } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "The case nobody agrees on", "ru": "Случай, о котором спорят", "uz": "Hamma bir fikrda bo‘lmagan holat" },
+   "put": [
+    { "en": "Is it both, is it neither, or is my question not sharp enough yet?", "ru": "Это и то и другое, ни то ни другое или мой вопрос ещё недостаточно точен?", "uz": "Bu ikkalasimi, hech qaysisi emasmi yoki savolim hali yetarlicha aniq emasmi?" },
+    { "tool": "argue" }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "When I can’t be sure", "ru": "Когда уверенности нет", "uz": "Aniq bilib bo‘lmaganda" },
+   "put": [
+    { "en": "What happens if I take the first for the second? And the second for the first? Which mistake is worse?", "ru": "Что будет, если принять первое за второе? А второе за первое? Какая ошибка хуже?", "uz": "Birinchisini ikkinchisi deb olsam, nima bo‘ladi? Aksincha bo‘lsa-chi? Qaysi xato yomonroq?" },
+    { "en": "So in doubt I will…", "ru": "Поэтому, если сомневаюсь, я…", "uz": "Shuning uchun ikkilansam, men…" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "You learn the two definitions, one after the other, and each is clear on its own. The mix-up happens between them. So never practise one alone. Always take a case and choose.",
+  "ru": "Вы учите два определения по очереди, и каждое по отдельности понятно. Но путаница возникает между ними. Поэтому не учите одно без другого: берите случай и выбирайте.",
+  "uz": "Ikki ta’rifni ketma-ket yodlaysiz va har biri alohida tushunarli bo‘ladi. Chalkashlik esa ularning orasida yuz beradi. Shuning uchun bittasini yakka mashq qilmang, doim holatni olib, tanlang."
+ },
+ "signs": {
+  "en": "You decide on a new case and can say in one sentence what decided it.",
+  "ru": "Вы определяете новый случай и одним предложением говорите, что его решило.",
+  "uz": "Yangi holatni ajratasiz va buni nima hal qilganini bitta gapda ayta olasiz."
+ },
+ "next": ["mixed-practice", "examples-to-rule"]
+}

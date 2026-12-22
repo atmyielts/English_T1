@@ -6,6 +6,8 @@ import { Grow, Icon } from '../parts';
 import { speaking, t } from '../say';
 import { Depth } from '../depth';
 import { packList } from '../packs';
+import { money } from '../app/Plans';
+import { NOEOS_PLANS } from '../plans';
 import { Silk } from './Silk';
 import { tools as first } from '../tools/first';
 import type { Tool } from '../tools/types';
@@ -88,7 +90,7 @@ function Partners() {
       <div className="course-sheet" key={n} aria-live="polite"><p>{t(p.what)}</p><ul className="talked"><li>{say(p.lines[0])}</li><li className="me">{say(p.lines[1])}</li>{p.fix && <li className="fix"><s>{p.fix[0]}</s> <b>{p.fix[1]}</b><span>{t(p.fix[2])}</span></li>}<li>{say(p.lines[2])}</li></ul></div></div></section>;
 }
 
-const Subjects = () => <section className="opens"><h2>{t('Open a whole subject')}</h2><p>{t('A map of what comes before what, explanations, and fresh problems. Free, and yours to change.')}</p><ul>{packList.map((p) => <li key={p.id}><A href={`/new?pack=${p.file}`}>{t(p.name)}</A></li>)}</ul></section>;
+const Subjects = () => <section className="opens"><h2>{t('Open a whole subject')}</h2><p>{t('A map of what comes before what, explanations, and fresh problems. Yours to change.')}</p><ul>{packList.map((p) => <li key={p.id}><A href={`/new?pack=${p.file}`}>{t(p.name)}</A></li>)}</ul></section>;
 
 export function Home() {
   const to = (p: string) => address(p, speaking());
@@ -101,6 +103,6 @@ export function Home() {
     <Subjects />
     <Partners />
     <section className="live-shelf"><h2>{t('Everything within reach')}</h2><div className="live-grid"><Live tool="plot" data={{ text: 'ax² + bx + c', a: 1, b: -2, c: -1 }} /><Live tool="order" data={{ items: [t('An egg hatches'), t('It builds a first new wall'), t('It draws the water out'), t('Gas fills the old room')] }} /><Live tool="steps" data={{ title: t('x² + 6x + k = 0 has exactly one root'), steps: [t('One root means D = 0'), 'D = 36 − 4k', '36 − 4k = 0', 'k = 9'], hide: 2 }} /></div><p className="more"><A className="btn pale" href={to('/tools')}>{t('See every tool')}<Icon name="arrow" /></A><A className="btn pale" href={to('/ways')}>{t('See every way of learning')}<Icon name="arrow" /></A></p></section>
-    <section className="end"><h2>{t('Pull up a chair')}</h2><Begin label={t('What will you start with?')} /><p>{t('Free. No account needed to begin.')}</p></section>
+    <section className="end"><h2>{t('Pull up a chair')}</h2><Begin label={t('What will you start with?')} /><p>{t('Try the example without an account. Plans begin at {price} UZS for 30 days.', { price: money(NOEOS_PLANS[0].amount) })}</p></section>
   </>;
 }

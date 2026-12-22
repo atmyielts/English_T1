@@ -1,0 +1,192 @@
+{
+ "id": "weak-spot",
+ "group": "skill",
+ "minutes": 30,
+ "length": { "en": "one to three weeks", "ru": "от одной до трёх недель", "uz": "bir haftadan uch haftagacha" },
+ "name": { "en": "Find the weak spot", "ru": "Найти слабое место", "uz": "Zaif joyni topish" },
+ "what": {
+  "en": "You find the one thing that costs you the most, take it out, repair it on its own, and then count whether the whole has got better.",
+  "ru": "Вы находите то одно, что обходится вам дороже всего, чините это отдельно, а потом считаете, стало ли лучше всё вместе.",
+  "uz": "Sizga eng qimmatga tushayotgan bitta narsani topasiz, uni alohida tuzatasiz, keyin butun ish yaxshilandimi, sanab ko‘rasiz."
+ },
+ "when": {
+  "en": "You are not bad at it, but you have been stuck at the same level for months.",
+  "ru": "Получается у вас неплохо, но вы месяцами стоите на месте.",
+  "uz": "Yomon emassiz, lekin oylab bir joyda turibsiz."
+ },
+ "for": [
+  { "en": "Tennis", "ru": "Теннис", "uz": "Tennis" },
+  { "en": "Algebra", "ru": "Алгебра", "uz": "Algebra" },
+  { "en": "Writing essays", "ru": "Написание эссе", "uz": "Insho yozish" },
+  { "en": "Selling", "ru": "Продажи", "uz": "Sotuv" }
+ ],
+ "stages": [
+  {
+   "name": { "en": "Count, don’t guess", "ru": "Считать, а не гадать", "uz": "Taxmin qilmasdan sanash" },
+   "do": {
+    "en": "What annoys you most is often not what costs you most. Do the whole thing three times as you always do and mark every place where it goes wrong.",
+    "ru": "Больше всего раздражает часто вовсе не то, что обходится дороже всего. Сделайте всё целиком три раза, как обычно, и отмечайте каждое место, где что-то идёт не так.",
+    "uz": "Eng ko‘p g‘ashingizga tegadigan narsa ko‘pincha eng qimmatga tushadigani emas. Ishni odatdagidek uch marta to‘liq bajaring va xato ketgan har bir joyni belgilang."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Do the whole thing once and mark what goes wrong", "ru": "Сделать всё один раз и отметить сбои", "uz": "Hammasini bir marta bajarib, xatolarni belgilash" }, "to": "page" }
+   ]
+  },
+  {
+   "name": { "en": "Go one step back", "ru": "Отступить на шаг назад", "uz": "Bir qadam orqaga qaytish" },
+   "do": {
+    "en": "The place where it breaks is often not the place where it begins. A missed ball starts with the feet, a wrong result with a line copied badly. Look for the moment before.",
+    "ru": "Ломается часто не там, где всё началось. Промах по мячу начинается с ног, неверный ответ с плохо переписанной строки. Ищите момент перед ошибкой.",
+    "uz": "Buzilgan joy ko‘pincha xato boshlangan joy emas. To‘pni o‘tkazib yuborish oyoqdan, noto‘g‘ri javob xato ko‘chirilgan qatordan boshlanadi. Xatodan bir lahza oldingi holatni qidiring."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Follow one mistake back to where it began", "ru": "Проследить одну ошибку до её начала", "uz": "Bitta xatoni boshlangan joyigacha kuzatib borish" }, "to": "page" },
+    { "do": { "en": "Change only that and see what happens", "ru": "Изменить только это и посмотреть, что будет", "uz": "Faqat shuni o‘zgartirib, nima bo‘lishini ko‘rish" } }
+   ]
+  },
+  {
+   "name": { "en": "Repair it alone", "ru": "Починить отдельно", "uz": "Alohida tuzatish" },
+   "do": {
+    "en": "Take the spot out with a little before it and a little after. Work on it briefly and every day, first so easy that it goes right.",
+    "ru": "Выньте это место, захватив немного до и немного после. Работайте над ним понемногу, но каждый день, и сначала в таком лёгком виде, чтобы получалось.",
+    "uz": "O‘sha joyni ozgina oldi va ozgina keyini bilan ajratib oling. Har kuni qisqa vaqt ishlang, boshida esa shunday yengil qilingki, albatta chiqsin."
+   },
+   "until": { "by": "days", "n": 6 },
+   "day": [
+    { "do": { "en": "One repair session, ending in the whole", "ru": "Одно занятие по починке, в конце всё целиком", "uz": "Bitta tuzatish mashg‘uloti, oxirida hammasi birga" }, "to": "page" },
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugun qaytgan narsalarni takrorlash" }, "to": "practise" }
+   ]
+  },
+  {
+   "name": { "en": "The same count again", "ru": "Посчитать ещё раз", "uz": "Yana o‘sha sanoq" },
+   "do": {
+    "en": "Repeat the first day exactly: three times, same conditions, same marks. A feeling is hard to compare. Two rows of marks are easy.",
+    "ru": "Повторите первый день в точности: три раза, те же условия, те же отметки. Ощущения сравнить трудно, а два ряда отметок легко.",
+    "uz": "Birinchi kunni aynan takrorlang: uch marta, o‘sha sharoit, o‘sha belgilar. His-tuyg‘uni solishtirish qiyin, ikki qator belgini esa oson."
+   },
+   "until": { "by": "pages" },
+   "day": [
+    { "do": { "en": "Do the whole thing and mark it as on day one", "ru": "Сделать всё целиком и отмечать, как в первый день", "uz": "Hammasini bajarib, birinchi kundagidek belgilash" }, "to": "page" }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "stage": 0,
+   "title": { "en": "Three times through", "ru": "Три раза целиком", "uz": "Uch marta boshidan oxirigacha" },
+   "put": [
+    { "en": "Do it as you usually do and correct nothing yet. One mark for each time something goes wrong.", "ru": "Делайте как обычно и пока ничего не исправляйте. Одна отметка на каждый сбой.", "uz": "Odatdagidek bajaring, hozircha hech narsani tuzatmang. Har bir xatoga bitta belgi." },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "What went wrong", "ru": "Что пошло не так", "uz": "Nima xato ketdi" },
+       { "en": "First", "ru": "Первый раз", "uz": "Birinchi" },
+       { "en": "Second", "ru": "Второй раз", "uz": "Ikkinchi" },
+       { "en": "Third", "ru": "Третий раз", "uz": "Uchinchi" }
+      ],
+      "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 0,
+   "title": { "en": "The one that costs most", "ru": "Что обходится дороже всего", "uz": "Eng qimmatga tushayotgani" },
+   "put": [
+    { "en": "Suppose this one were gone tomorrow. How different would the whole be? Ask it of each of the first three.", "ru": "Представьте, что завтра этого сбоя нет. Насколько изменится целое? Спросите так о каждом из первых трёх.", "uz": "Ertaga shu xato yo‘qoldi deylik. Butun ish qanchalik o‘zgaradi? Dastlabki uchtasining har biri haqida shunday so‘rang." },
+    { "tool": "order", "data": {
+      "title": { "en": "From the most costly", "ru": "Начиная с самого дорогого", "uz": "Eng qimmatidan boshlab" },
+      "items": ["", "", ""]
+    } },
+    { "en": "I choose … because it costs me …", "ru": "Я выбираю …, потому что из-за этого теряю …", "uz": "Men … ni tanlayman, chunki shu sababli … yo‘qotaman." }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "Where does it begin?", "ru": "Где это начинается?", "uz": "Bu qayerdan boshlanadi?" },
+   "put": [
+    { "en": "Begin at the mistake and go backwards. What was I doing one moment earlier? And before that?", "ru": "Начните с ошибки и идите назад. Что я делаю за мгновение до неё? А ещё раньше?", "uz": "Xatodan boshlab orqaga yuring. Bir lahza oldin nima qilayotgan edim? Undan oldin-chi?" },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "Moment", "ru": "Момент", "uz": "Lahza" },
+       { "en": "What I do", "ru": "Что я делаю", "uz": "Men nima qilaman" },
+       { "en": "What should happen", "ru": "Что должно быть", "uz": "Nima bo‘lishi kerak" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 1,
+   "title": { "en": "What kind of weak spot is it?", "ru": "Какое это слабое место?", "uz": "Bu qanday zaif joy?" },
+   "put": [
+    { "en": "I don’t know what is right here. I know it, but notice too late. I can do it, but not this fast. I can do it, but not with so much else going on. Which of the four is mine?", "ru": "Не знаю, как здесь правильно. Знаю, но замечаю поздно. Умею, но не так быстро. Умею, но не когда вокруг столько всего. Что из этого про меня?", "uz": "Bu yerda nima to‘g‘riligini bilmayman. Bilaman, lekin kech payqayman. Qila olaman, lekin bunday tez emas. Qila olaman, lekin birdaniga shuncha narsa bo‘lganda emas. To‘rttasidan qaysi biri menga tegishli?" },
+    { "en": "Each asks for another repair: look it up, watch for the sign, slow down, take things away. Mine is …", "ru": "Каждому нужна своя починка: разобраться, ловить признак, замедлиться, убрать лишнее. Мне нужно …", "uz": "Har biriga boshqacha tuzatish kerak: aniqlab olish, belgini payqash, sekinlashish, ortiqchasini olib turish. Menga keragi …" },
+    { "todo": { "en": "Tried it once with only this one thing changed", "ru": "Попробовать один раз, изменив только это", "uz": "Faqat shuni o‘zgartirib, bir marta sinab ko‘rish" } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "The repair session", "ru": "Занятие по починке", "uz": "Tuzatish mashg‘uloti" },
+   "put": [
+    { "tool": "routine", "data": {
+      "title": { "en": "From easy back into the whole", "ru": "От лёгкого обратно к целому", "uz": "Yengilidan yana butunga" },
+      "steps": [
+       { "do": { "en": "Once as it is now, only to look", "ru": "Один раз как есть, просто посмотреть", "uz": "Bir marta hozirgi holicha, faqat ko‘rish uchun" }, "minutes": 3 },
+       { "do": { "en": "The spot alone, so easy that it goes right", "ru": "Только это место, настолько легко, чтобы получалось", "uz": "Faqat o‘sha joy, albatta chiqadigan darajada yengil" }, "minutes": 9 },
+       { "do": { "en": "Put it down, breathe, look at something else", "ru": "Отложить, подышать, посмотреть на что-то другое", "uz": "Bir chetga qo‘yib, nafas rostlash, boshqa narsaga qarash" }, "minutes": 2 },
+       { "do": { "en": "The spot with a little before and after", "ru": "То же место, немного до и немного после", "uz": "O‘sha joy, ozgina oldi va keyini bilan" }, "minutes": 9 },
+       { "do": { "en": "The whole, twice, and one line about it", "ru": "Всё целиком, два раза, и одна строка об этом", "uz": "Hammasi, ikki marta, va bu haqda bir qator" }, "minutes": 7 }
+      ]
+    } }
+   ]
+  },
+  {
+   "stage": 2,
+   "title": { "en": "How the repair goes", "ru": "Как идёт починка", "uz": "Tuzatish qanday ketyapti" },
+   "put": [
+    { "en": "Judge by the first try of the day. The tenth is usually better, but in real life it is the first that counts.", "ru": "Судите по первой попытке за день. Десятая обычно лучше, но в жизни считается первая.", "uz": "Kunning birinchi urinishiga qarab baho bering. O‘ninchisi odatda yaxshiroq chiqadi, lekin hayotda birinchisi hisobga o‘tadi." },
+    { "tool": "log", "data": {
+      "title": { "en": "The spot, first try of the day", "ru": "Слабое место, первая попытка дня", "uz": "Zaif joy, kunning birinchi urinishi" },
+      "aim": { "en": "Right on the first try, three days running", "ru": "С первой попытки, три дня подряд", "uz": "Uch kun ketma-ket birinchi urinishda chiqsin" },
+      "rows": []
+    } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "Then and now", "ru": "Тогда и теперь", "uz": "Unda va hozir" },
+   "put": [
+    { "todo": { "en": "Three times through, under the same conditions as on day one", "ru": "Три раза целиком, в тех же условиях, что в первый день", "uz": "Uch marta to‘liq, birinchi kundagi sharoitda" } },
+    { "tool": "table", "data": {
+      "head": [
+       { "en": "What went wrong", "ru": "Что пошло не так", "uz": "Nima xato ketdi" },
+       { "en": "Marks then", "ru": "Отметок тогда", "uz": "O‘shanda nechta" },
+       { "en": "Marks now", "ru": "Отметок теперь", "uz": "Hozir nechta" }
+      ],
+      "rows": [["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]
+    } }
+   ]
+  },
+  {
+   "stage": 3,
+   "title": { "en": "What is weakest now?", "ru": "Что теперь самое слабое?", "uz": "Endi eng zaifi qaysi?" },
+   "put": [
+    { "en": "When one weak spot is gone, another takes its place. That is no step back. Which one is it, and does it cost enough to be worth the same work?", "ru": "Когда одно слабое место исчезает, самым слабым становится другое. Это не шаг назад. Какое оно, и стоит ли оно такой же работы?", "uz": "Bitta zaif joy yo‘qolsa, o‘rnini boshqasi egallaydi. Bu orqaga ketish emas. U qaysi va shuncha mehnatga arziydimi?" },
+    { "en": "Tell somebody how you found the first one and what repaired it.", "ru": "Расскажите кому-нибудь, как вы нашли первое и что помогло.", "uz": "Birinchisini qanday topganingizni va nima yordam berganini kimgadir aytib bering." },
+    { "tool": "explain" }
+   ]
+  }
+ ],
+ "trap": {
+  "en": "The spot is fine on its own, so you stop. In the whole it comes back, because there you have no time to think of it. End every session in the whole.",
+  "ru": "Отдельно всё получается, и вы останавливаетесь. А когда делаете всё вместе, ошибка возвращается: там некогда о ней думать. В конце каждого занятия делайте всё целиком.",
+  "uz": "Alohida yaxshi chiqadi-yu, shu bilan to‘xtaysiz. Butun ishda esa xato qaytadi, chunki u yerda bu haqda o‘ylashga vaqt yo‘q. Har bir mashg‘ulotni butun ish bilan tugating."
+ },
+ "signs": {
+  "en": "The marks from day one and from today lie side by side, and in this one row there are clearly fewer.",
+  "ru": "Отметки первого дня и сегодняшние лежат рядом, и в этой строке их заметно меньше.",
+  "uz": "Birinchi kungi va bugungi belgilar yonma-yon turibdi va aynan shu qatorda ular sezilarli kamaygan."
+ },
+ "next": ["error-log", "slow-then-fast", "one-small-skill"]
+}
