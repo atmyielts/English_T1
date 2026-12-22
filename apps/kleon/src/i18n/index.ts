@@ -3,6 +3,7 @@
 import { useI18n, type Catalogs, type Locale, type Params } from '../../../../packages/service-i18n/src/i18n.tsx';
 import type { Words } from '../types.ts';
 import { ApiError } from '../api.ts';
+import { after } from './after.ts';
 import { build } from './build.ts';
 import { codes } from './codes.ts';
 import { course } from './course.ts';
@@ -18,7 +19,7 @@ import { library } from './library.ts';
 import { work } from './work.ts';
 
 export type Lines = Record<string, readonly [en: string, ru: string, uz: string]>;
-const all = { ...codes, ...site, ...pages, ...prices, ...person, ...learn, ...course, ...work, ...library, ...build, ...team, ...hiring, ...knowledge };
+const all = { ...codes, ...site, ...pages, ...prices, ...person, ...learn, ...course, ...work, ...library, ...build, ...team, ...hiring, ...knowledge, ...after };
 export type Key = keyof typeof all;
 const pick = (index: 0 | 1 | 2) => Object.fromEntries(Object.entries(all).map(([key, line]) => [key, line[index]])) as Record<Key, string>;
 export const catalogs: Catalogs<Key> = { en: pick(0), ru: pick(1), uz: pick(2) };

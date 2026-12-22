@@ -6,7 +6,7 @@ import { Wordmark } from '../mark.tsx';
 import { Actions, Go } from '../ui.tsx';
 import { Deck } from './Deck.tsx';
 import { Doors, Duo } from './pages.tsx';
-import { Path, SCENES } from './scenes.tsx';
+import { Path, SCENES, SkillsMap } from './scenes.tsx';
 import { Shell, useStart } from './Shell.tsx';
 import { Try } from './Try.tsx';
 
@@ -29,6 +29,7 @@ export function Landing() {
       <ol>{SCENES.map((Scene, index) => { const step = (index + 1) as 1 | 2 | 3 | 4 | 5 | 6; return <li key={step} className="stage"><div className={`tone${index % 2}`}><div className="stage-say"><span aria-hidden="true">{step} / 6</span><h3>{t(`site.s${step}`)}</h3><p>{t(`site.s${step}.text`)}</p></div><Scene/></div></li>; })}</ol>
       <Go to="/how" tone="main" arrow className="how-more">{t('home.how.more')}</Go>
     </section>
+    <section className="morning" aria-labelledby="after-title"><div><h2 id="after-title" data-rise>{t('home.after')}</h2><p data-fade>{t('home.after.text')}</p><Go to="/team" tone="main" arrow>{t('home.after.more')}</Go></div><div className="detail-art tone0" data-fade><SkillsMap/></div></section>
     <section className="block" aria-labelledby="packs-title"><h2 id="packs-title" data-rise>{t('home.packs')}</h2><Doors only={4}/><Actions><Go to="/packs" arrow>{t('packs.all')}</Go></Actions></section>
     <Try/>
     <Duo/>
