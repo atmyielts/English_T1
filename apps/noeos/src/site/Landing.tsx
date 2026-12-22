@@ -14,21 +14,21 @@ import type { Tool } from '../tools/types';
 import type { Problem } from '../engine/types';
 
 const story = [
-  { id: 'last', name: 'It lives in the last room', text: 'A nautilus lives only in the newest and largest room of its shell.', show: 'back' as Came },
-  { id: 'wall', name: 'It closes the old one', text: 'When it outgrows a room, it moves forward and builds a wall behind itself.' },
-  { id: 'gas', name: 'Empty rooms make it float', text: 'It draws the water out of the old rooms and gas takes its place, so the shell floats.' },
-  { id: 'three', name: 'Three times wider each turn', text: 'With every full turn the shell grows about three times wider.' },
-  { id: 'same', name: 'The shape never changes', text: 'It gets bigger and bigger, but its shape always stays the same.' },
+  { id: 'fast', name: 'We forget fast', text: 'We forget the most in the first few days after reading.', show: 'back' as Came },
+  { id: 'again', name: 'Reading it again helps little', text: 'Reading the same page again is easy, but it helps very little.' },
+  { id: 'own', name: 'Say it in your own words', text: 'Close the book and tell it in your own words: then it stays with you.' },
+  { id: 'later', name: 'Come back to it', text: 'Repeat it tomorrow, and once more a week later.' },
+  { id: 'sleep', name: 'Sleep well', text: 'Sleep well, because the brain keeps what you learned while you sleep.' },
 ];
 
 export function Begin({ label = t('What do you want to learn?'), id }: { label?: string; id?: string }) {
   const [q, setQ] = useState(''), send = (e: FormEvent) => { e.preventDefault(); go(`/new${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`); };
-  return <form className="begin" onSubmit={send}><input id={id} value={q} onChange={(e) => setQ(e.target.value)} aria-label={label} placeholder={label} /><button className="btn aqua" type="submit" aria-label={t('Sit down')}><span>{t('Sit down')}</span><Icon name="arrow" /></button></form>;
+  return <form className="begin" onSubmit={send}><input id={id} value={q} onChange={(e) => setQ(e.target.value)} aria-label={label} placeholder={label} /><button className="btn aqua" type="submit" aria-label={t('Start')}><span>{t('Start')}</span><Icon name="arrow" /></button></form>;
 }
 
 /** The app in one glance. It plays twice and rests on what came back. */
 function Show() {
-  const memory = t('It lives in the newest room. It builds a wall behind itself, and it always keeps its shape.');
+  const memory = t('We forget the most in the first few days. If I tell it in my own words, it stays. And sleep helps.');
   const [at, setAt] = useState<'read' | 'shut' | 'open'>('open'), [n, setN] = useState(memory.length);
   useEffect(() => {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -36,18 +36,19 @@ function Show() {
     void (async () => { for (let turn = 0; turn < 2; turn++) { setAt('read'); setN(0); await wait(turn ? 3200 : 2600); if (gone) return; setAt('shut'); await wait(1150); for (let i = 1; i <= memory.length; i++) { if (gone) return; setN(i); await wait(memory[i - 1] === '.' ? 340 : 30); } await wait(700); if (gone) return; setAt('open'); await wait(5200); if (gone) return; } })();
     return () => { gone = true; };
   }, []);
-  return <div className={`show ${at}`} role="img" aria-label={t('A page is read, closed, written from memory, and opened again to show what came back')}><div className="show-page" aria-hidden="true"><div className="show-read"><h2>{t('How a nautilus grows')}</h2>{story.map((i) => <p key={i.id}>{t(i.text)}</p>)}</div>
-    <div className="show-back"><h2>{t('Three of five came back')}</h2><ul>{story.map((i, k) => { const yes = [0, 1, 4].includes(k); return <li key={i.id} className={yes ? '' : 'no'} style={{ '--i': k } as React.CSSProperties}><span>{t(i.name)}</span><b>{yes ? t('Came back') : t('Missing')}</b></li>; })}</ul></div></div>
+  return <div className={`show ${at}`} role="img" aria-label={t('A page is read, closed, written from memory, and opened again to show what came back')}><div className="show-page" aria-hidden="true"><div className="show-read"><h2>{t('Why do we forget what we read?')}</h2>{story.map((i) => <p key={i.id}>{t(i.text)}</p>)}</div>
+    <div className="show-back"><h2>{t('Three of five came back')}</h2><ul>{story.map((i, k) => { const yes = [0, 2, 4].includes(k); return <li key={i.id} className={yes ? '' : 'no'} style={{ '--i': k } as React.CSSProperties}><span>{t(i.name)}</span><b>{yes ? t('Came back') : t('Missing')}</b></li>; })}</ul></div></div>
     <div className="show-cover" aria-hidden="true"><h2>{t('What do you remember?')}</h2><p>{memory.slice(0, n)}</p></div></div>;
 }
 
+const rank: Came[] = ['back', 'partly', 'missing'];
 /** One minute of the real thing: read five sentences, close the book, write, see what came back. */
 function Try() {
-  const [at, setAt] = useState<'read' | 'shut' | 'open'>('read'), [wrote, setWrote] = useState(''), got = story.map((i) => ({ ...i, c: came({ ...i, name: t(i.name), text: t(i.text) }, wrote) })), back = got.filter((g) => g.c !== 'missing').length;
-  return <section className="try" id="try"><div className="try-side"><h2>{t('Learn one thing now')}</h2><p>{at === 'read' ? t('Read the page. Then close the book.') : at === 'shut' ? t('Write what is left in your head. No looking.') : back === 5 ? t('All five. Tomorrow you would be asked again.') : t('Read again only what is missing.')}</p></div>
-    <div className="stage"><div className="try-book"><div className="try-page" inert={at === 'shut'}>{at === 'open' ? <ul className="compare-lite">{got.map((g) => <li key={g.id} className={g.c}><b>{g.c === 'back' ? t('Came back') : g.c === 'partly' ? t('Partly') : t('Missing')}</b><span>{t(g.text)}</span></li>)}</ul> : <div className="try-text"><h3>{t('How a nautilus grows')}</h3>{story.map((i) => <p key={i.id}>{t(i.text)}</p>)}</div>}
+  const [at, setAt] = useState<'read' | 'shut' | 'open'>('read'), [wrote, setWrote] = useState(''), got = story.map((i) => ({ ...i, c: [i.text, i.name].map((x) => came({ name: t(i.name), text: t(x) }, wrote)).sort((a, b) => rank.indexOf(a) - rank.indexOf(b))[0] })), back = got.filter((g) => g.c !== 'missing').length;
+  return <section className="try" id="try"><div className="try-side"><h2>{t('Learn one thing now')}</h2><p>{at === 'read' ? t('Read this page, close it and write what you remember. This is how Noeos shows what you know and what you forgot.') : at === 'shut' ? t('Write what is left in your head. No looking.') : back === 5 ? t('You remembered all five. On your own page, Noeos would ask you again tomorrow.') : t('Read again only what is missing.')}</p></div>
+    <div className="stage"><div className="try-book"><div className="try-page" inert={at === 'shut'}>{at === 'open' ? <ul className="compare-lite">{got.map((g) => <li key={g.id} className={g.c}><b>{g.c === 'back' ? t('Came back') : g.c === 'partly' ? t('Partly') : t('Missing')}</b><span>{t(g.text)}</span></li>)}</ul> : <div className="try-text"><h3>{t('Why do we forget what we read?')}</h3>{story.map((i) => <p key={i.id}>{t(i.text)}</p>)}</div>}
       <div className="try-do">{at === 'read' ? <button className="btn" onClick={() => setAt('shut')}><Icon name="shut" />{t('Close the book')}</button> : <><button className="btn pale" onClick={() => { setWrote(''); setAt('read'); }}>{t('Read it again')}</button><A className="btn" href="/new">{t('Do this with my own book')}</A></>}</div></div>
-      <div className={`cover${at === 'shut' ? '' : ' open'} static`} inert={at !== 'shut'}><div className="cover-in"><h3>{t('What do you remember?')}</h3><Grow value={wrote} onText={setWrote} focus={at === 'shut'} aria-label={t('What you remember about the nautilus')} placeholder={t('It lives in…')} /><div className="cover-do"><button className="btn" disabled={!wrote.trim()} onClick={() => setAt('open')}>{t('Open the book')}</button></div></div></div></div></div></section>;
+      <div className={`cover${at === 'shut' ? '' : ' open'} static`} inert={at !== 'shut'}><div className="cover-in"><h3>{t('What do you remember?')}</h3><Grow value={wrote} onText={setWrote} focus={at === 'shut'} aria-label={t('What you remember from the page')} placeholder={t('I remember that…')} /><div className="cover-do"><button className="btn" disabled={!wrote.trim()} onClick={() => setAt('open')}>{t('Open the book')}</button></div></div></div></div></div></section>;
 }
 
 const stages = [
@@ -95,14 +96,14 @@ const Subjects = () => <section className="opens"><h2>{t('Open a whole subject')
 export function Home() {
   const to = (p: string) => address(p, speaking());
   return <>
-    <section className="hero"><Silk /><div className="hero-words"><h1>{t('A quiet place to learn anything')}</h1><p>{t('Bring a book, a film or a question. Noeos sets the table.')}</p><Begin /></div><div className="hero-stage"><Show /></div></section>
+    <section className="hero"><Silk /><div className="hero-words"><h1>{t('A quiet place to learn anything')}</h1><p>{t('Bring a book, a video or a question. Noeos turns it into lessons, questions and practice.')}</p><Begin /></div><div className="hero-stage"><Show /></div></section>
     <Try />
     <Never />
     <section className="notes"><h2>{t('Notes keep what you wrote. Noeos finds out what you know.')}</h2><ul>{([['It remembers your mistakes', 'By their cause, not by the page. A mistake closes when you get two fresh problems right on different days.'], ['It counts forward to your day', 'You see what you will still know on the date, and which half hour today would change it most.'], ['It knows what stands on what', 'You miss a discriminant because the squares under it are shaky. So you start one step earlier.'], ['It asks when you are about to forget', 'Not before, when it is a waste, and not after, when it is a pity.']] as const).map(([a, b]) => <li key={a}><strong>{t(a)}</strong><span>{t(b)}</span></li>)}</ul><p>{t('All of it is worked out from your own answers, by rules you can follow. No AI needed.')}</p></section>
     <Fill />
     <Subjects />
     <Partners />
-    <section className="live-shelf"><h2>{t('Everything within reach')}</h2><div className="live-grid"><Live tool="plot" data={{ text: 'ax² + bx + c', a: 1, b: -2, c: -1 }} /><Live tool="order" data={{ items: [t('An egg hatches'), t('It builds a first new wall'), t('It draws the water out'), t('Gas fills the old room')] }} /><Live tool="steps" data={{ title: t('x² + 6x + k = 0 has exactly one root'), steps: [t('One root means D = 0'), 'D = 36 − 4k', '36 − 4k = 0', 'k = 9'], hide: 2 }} /></div><p className="more"><A className="btn pale" href={to('/tools')}>{t('See every tool')}<Icon name="arrow" /></A><A className="btn pale" href={to('/ways')}>{t('See every way of learning')}<Icon name="arrow" /></A></p></section>
-    <section className="end"><h2>{t('Pull up a chair')}</h2><Begin label={t('What will you start with?')} /><p>{t('Try the example without an account. Plans begin at {price} UZS for 30 days.', { price: money(NOEOS_PLANS[0].amount) })}</p></section>
+    <section className="live-shelf"><h2>{t('Everything within reach')}</h2><div className="live-grid"><Live tool="plot" data={{ text: 'ax² + bx + c', a: 1, b: -2, c: -1 }} /><Live tool="order" data={{ items: [t('Read one page'), t('Close the book'), t('Write what you remember'), t('Check what you missed')] }} /><Live tool="steps" data={{ title: t('x² + 6x + k = 0 has exactly one root'), steps: [t('One root means D = 0'), 'D = 36 − 4k', '36 − 4k = 0', 'k = 9'], hide: 2 }} /></div><p className="more"><A className="btn pale" href={to('/tools')}>{t('See every tool')}<Icon name="arrow" /></A><A className="btn pale" href={to('/ways')}>{t('See every way of learning')}<Icon name="arrow" /></A></p></section>
+    <section className="end"><h2>{t('Start today')}</h2><Begin label={t('What will you start with?')} /><p>{t('Try the example without an account. Plans begin at {price} UZS for 30 days.', { price: money(NOEOS_PLANS[0].amount) })}</p></section>
   </>;
 }
