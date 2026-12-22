@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "releaseId": "noeos-plain-app",
+  "releaseId": "noeos-plain-templates",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
@@ -13,7 +13,7 @@
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "verify:noeos-plain-app"
+    "verify:noeos-plain-templates"
   ],
   "manualFollowUps": [
     "A native speaker reads the Uzbek inside the app once more."
