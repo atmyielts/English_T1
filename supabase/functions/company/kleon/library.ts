@@ -15,7 +15,7 @@ const TABLES: Record<Kind, { table: string; columns: string; approve: boolean }>
   lessons: { table: 'kleon_lessons', columns: 'id,title,minutes,blocks,status,version,source,approved_by,approved_at,updated_at', approve: true },
   questions: { table: 'kleon_questions', columns: 'id,skill,type,item,answer,points,status,source,approved_by,approved_at,asked,earned,updated_at', approve: true },
   tests: { table: 'kleon_tests', columns: 'id,title,minutes,intro,skills,review_margin,status,updated_at', approve: false },
-  courses: { table: 'kleon_courses', columns: 'id,title,summary,outcomes,sections,certificate,valid_months,status,updated_at', approve: false },
+  courses: { table: 'kleon_courses', columns: 'id,title,summary,outcomes,sections,certificate,valid_months,recheck_days,status,updated_at', approve: false },
   programmes: { table: 'kleon_programmes', columns: 'id,kind,name,description,duration_days,work_days,day_start,day_end,items,status,version,source,updated_at', approve: false },
   interviews: { table: 'kleon_interview_templates', columns: 'id,name,minutes,mode,competencies,guide,status,updated_at', approve: false },
   offers: { table: 'kleon_offer_templates', columns: 'id,name,body,terms,valid_days,status,updated_at', approve: false },

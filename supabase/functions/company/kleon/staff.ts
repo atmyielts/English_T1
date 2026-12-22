@@ -12,6 +12,7 @@ import { checkRoom, newCandidate } from './candidates.ts';
 import { asPlace, type Candidate, CANDIDATE_COLUMNS, candidateLink, colleague, eraseDay, fetchAll, forIds, isHr, isTeam, me, nameOf, notFound, own, record, requireHr, settingsOf, type Sight, sight, team, type Vacancy, VACANCY_COLUMNS } from './common.ts';
 import { type Course, COURSE_COLUMNS, coursesOf, itemsOfCourse, type Place, PLACE_COLUMNS } from './courses.ts';
 import { addEvidence, checkStep, evidenceFor } from './evidence.ts';
+import { plus, REVIEW_DAYS, type Review, reviewDue, reviewsFor } from './reviews.ts';
 import { type Level, levelsOf, SEEN, type SkillState, stateOf } from './levels.ts';
 import { cancelForCandidate, tellMany } from './messages.ts';
 import { bad, list, LOCALES, phone, type TestSkill } from './model.ts';
@@ -55,9 +56,9 @@ async function bankOf(ctx: Pick<Ctx, 'db'>, orgId: string): Promise<Map<string, 
   return out;
 }
 /** Which skills each course ends by checking. */
-async function taught(ctx: Ctx, courses: Course[]): Promise<Map<string, string[]>> {
+async function taught(ctx: Pick<Ctx, 'db'>, orgId: string, courses: Course[]): Promise<Map<string, string[]>> {
   const quizzes = [...new Set(courses.flatMap((course) => itemsOfCourse(course).filter((item) => item.kind === 'quiz').map((item) => item.ref)))];
-  const tests = quizzes.length ? await forIds<{ id: string; skills: TestSkill[] }>(ctx, 'kleon_tests', 'id,skills', 'id', quizzes) : [], marked = await quizSkills(ctx, ctx.org!.id, tests);
+  const tests = quizzes.length ? await forIds<{ id: string; skills: TestSkill[] }>(ctx, 'kleon_tests', 'id,skills', 'id', quizzes) : [], marked = await quizSkills(ctx, orgId, tests);
   const skills = new Map(tests.map((row) => [row.id, marked(row.skills).map((skill) => skill.skill)]));
   return new Map(courses.map((course) => [course.id, [...new Set(itemsOfCourse(course).flatMap((item) => item.kind === 'quiz' ? skills.get(item.ref) ?? [] : []))]]));
 }
@@ -77,11 +78,15 @@ async function jobFor(ctx: Pick<Ctx, 'db'>, orgId: string, id: string | null): P
 const checksOf = async (ctx: Pick<Ctx, 'db'>, person: Pick<Candidate, 'id' | 'org_id'>): Promise<Check[]> =>
   check<Check[]>(await ctx.db.from('kleon_checks').select(CHECK_COLUMNS).eq('org_id', person.org_id).eq('candidate_id', person.id).order('created_at', { ascending: false }));
 
+const said = ({ day, rating, went_well, next_step, by_name, at }: Review) => ({ day, rating, went_well, next_step, by_name, at });
+const minutesFor = (skills: TestSkill[]) => Math.max(5, Math.ceil(skills.reduce((sum, row) => sum + row.count, 0) * 1.5));
+
 /** What the person reads on their own page: every skill, every rating with its words, and any check waiting. */
 export async function ownSkills(ctx: Ctx, person: Candidate, vacancy: Pick<Vacancy, 'job_id'>) {
-  if (person.stage !== 'hired') return { job: null, skills: [], ratings: [], checks: [] };
+  if (person.stage !== 'hired') return { job: null, skills: [], ratings: [], checks: [], reviews: [] };
   const job = await jobFor(ctx, person.org_id, person.job_id ?? vacancy.job_id ?? null), rows = await evidenceFor(ctx, [person.id]);
   return {
+    reviews: (await reviewsFor(ctx, [person.id])).sort((a, b) => b.day - a.day).map(said),
     job: job?.title ?? null, skills: skillRows(job, levelsOf(rows, ctx.now())),
     ratings: rows.filter((row) => row.kind === 'seen').sort((a, b) => b.at.localeCompare(a.at)).slice(0, 50).map(({ skill, percent, note, by_name, at }) => ({ skill, percent, note, by_name, at })),
     checks: person.left_on ? [] : (await checksOf(ctx, person)).filter((row) => !row.done_at).map(({ id, skills, minutes, due_on }) => ({ id, minutes, due_on, skills: skills.map((row) => row.skill) })),
@@ -122,6 +127,34 @@ const started = (ctx: Ctx, value: unknown, field: string): string | null => {
   return value;
 };
 
+/** Whose 30, 60 or 90 days are up and nobody has said how it goes: for HR, and for each lead their own. */
+export async function reviewsWaiting(ctx: Ctx): Promise<{ candidate_id: string; name: string | null; day: number }[]> {
+  const today = tashkentDay(ctx.now()), view = await sight(ctx);
+  const people = (await fetchAll<Candidate>(() => ctx.db.from('kleon_candidates').select(CANDIDATE_COLUMNS).eq('org_id', ctx.org!.id).eq('stage', 'hired').is('left_on', null).is('erased_at', null).order('id'), 20_000)).filter((row) => view.sees(row));
+  const plans = new Map((await forIds<{ id: string; candidate_id: string; starts_on: string }>(ctx, 'kleon_plans', 'id,candidate_id,starts_on', 'candidate_id', people.filter((row) => !row.started_on).map((row) => row.id))).map((row) => [row.candidate_id, row.starts_on]));
+  const since = (row: Candidate) => row.started_on ?? plans.get(row.id) ?? null, near = people.filter((row) => reviewDue(since(row), [], today)), done = group(await reviewsFor(ctx, near.map((row) => row.id)));
+  return near.flatMap((row) => { const day = reviewDue(since(row), (done.get(row.id) ?? []).map((one) => one.day), today); return day ? [{ candidate_id: row.id, name: row.name, day }] : []; }).slice(0, 100);
+}
+
+/** Courses whose check has come due. Each is taken once; somebody still busy with another check is asked a week later. */
+export async function recheckDue(ctx: Pick<Ctx, 'db' | 'env' | 'now' | 'member'>, org: Pick<OrgRow, 'id' | 'name'>): Promise<void> {
+  const today = tashkentDay(ctx.now()), due = check<Place[]>(await ctx.db.from('kleon_places').select(PLACE_COLUMNS).eq('org_id', org.id).lte('recheck_on', today).order('recheck_on').limit(100));
+  if (!due.length) return;
+  const people = new Map((await forIds<Candidate>(ctx, 'kleon_candidates', CANDIDATE_COLUMNS, 'id', due.map((row) => row.candidate_id))).map((row) => [row.id, row]));
+  const courses = await forIds<Course>(ctx, 'kleon_courses', COURSE_COLUMNS, 'id', [...new Set(due.map((row) => row.course_id))]), teaches = await taught(ctx, org.id, courses), bank = await bankOf(ctx, org.id), told: Candidate[] = [];
+  for (const place of due) {
+    // Claimed first, so two sweeps at once ask once.
+    if (!check<{ id: string } | null>(await ctx.db.from('kleon_places').update({ recheck_on: null }).eq('id', place.id).lte('recheck_on', today).select('id').maybeSingle())) continue;
+    const person = people.get(place.candidate_id), skills = (teaches.get(place.course_id) ?? []).filter((skill) => (bank.get(skill) ?? 0) >= FEWEST).slice(0, CHECK_USUAL).map((skill) => ({ skill, count: Math.min(CHECK_QUESTIONS, bank.get(skill)!), weight: 1, pass: TARGET }));
+    if (!person || person.stage !== 'hired' || person.left_on || person.erased_at || !skills.length) continue;
+    const made = await ctx.db.from('kleon_checks').insert({ org_id: org.id, candidate_id: person.id, skills, minutes: minutesFor(skills), due_on: plus(today, 7), asked_by: null, asked_name: null, done_at: null, created_at: ctx.now().toISOString() });
+    if (made.error?.code === '23505') { check(await ctx.db.from('kleon_places').update({ recheck_on: plus(today, 7) }).eq('id', place.id)); continue; }
+    check(made);
+    told.push(person);
+  }
+  await tellMany({ ...ctx, member: null }, org, told, 'check');
+}
+
 export const routes: Route[] = [
   {
     // Everyone at once: the list, the skills map and the jobs are three looks at the same thing.
@@ -134,7 +167,7 @@ export const routes: Route[] = [
         forIds<{ id: string; candidate_id: string; starts_on: string; status: string }>(ctx, 'kleon_plans', 'id,candidate_id,starts_on,status', 'candidate_id', ids),
         fetchAll<Course>(() => ctx.db.from('kleon_courses').select(COURSE_COLUMNS).eq('org_id', ctx.org!.id).eq('status', 'active').order('id'), 2000), bankOf(ctx, ctx.org!.id), team(ctx),
       ]);
-      const proof = group(evidence), learning = group(places), asked = group(checks), first = group(plans), teaches = await taught(ctx, courses), leads = new Map(members.map((row) => [row.id, nameOf(row)]));
+      const reviewed = group(await reviewsFor(ctx, ids)), proof = group(evidence), learning = group(places), asked = group(checks), first = group(plans), teaches = await taught(ctx, ctx.org!.id, courses), leads = new Map(members.map((row) => [row.id, nameOf(row)]));
       // A vacancy that tests skills already says what its job needs.
       const named = new Set(jobs.filter((row) => row.status === 'active').map((row) => row.title.toLowerCase())), open = hr ? [...view.vacancies.values()].filter((row) => !isTeam(row) && !row.job_id && !named.has(row.title.toLowerCase())) : [];
       const tests = new Map((await forIds<{ id: string; skills: TestSkill[] }>(ctx, 'kleon_tests', 'id,skills', 'id', open.flatMap((row) => row.steps.flatMap((step) => step.kind === 'test' && step.ref ? [step.ref] : [])))).map((row) => [row.id, row.skills]));
@@ -146,6 +179,7 @@ export const routes: Route[] = [
             started_on: row.started_on ?? first.get(row.id)?.[0]?.starts_on ?? null, left_on: row.left_on ?? null, opened: Boolean(row.consent.at), first_days: first.get(row.id)?.[0]?.status === 'active',
             levels: Object.fromEntries(levels), check: asked.get(row.id)?.find((one) => !one.done_at) ? { due_on: asked.get(row.id)!.find((one) => !one.done_at)!.due_on } : null,
             learning: mine.filter((one) => !one.finished_at && (one.assigned || one.started_at)).map((one) => one.course_id), late: mine.filter((one) => !one.finished_at && one.due_on && one.due_on < today).length,
+            review: row.left_on ? null : reviewDue(row.started_on ?? first.get(row.id)?.[0]?.starts_on ?? null, (reviewed.get(row.id) ?? []).map((one) => one.day), today),
             papers: mine.filter((one) => one.code).length, ran_out: mine.filter((one) => one.expires_on && one.expires_on < today).length,
           };
         }).sort((a, b) => (a.name ?? '').localeCompare(b.name ?? '')),
@@ -196,9 +230,10 @@ export const routes: Route[] = [
       const { person, vacancy, view } = await personOf(ctx, params.person), job = await jobFor(ctx, ctx.org!.id, jobOf(person, view.vacancies)), proof = await evidenceFor(ctx, [person.id]), checks = await checksOf(ctx, person), lead = leadOf(person, view.vacancies);
       // A check whose time ran out while nobody was looking is marked with what was saved.
       const attempts = checks.length ? await Promise.all(check<Attempt[]>(await ctx.db.from('kleon_attempts').select(ATTEMPT_COLUMNS).eq('org_id', ctx.org!.id).eq('candidate_id', person.id).in('step_id', checks.map((row) => checkStep(row.id)))).map((row) => settle(ctx, row))) : [];
-      const plan = check<{ id: string; status: string; starts_on: string } | null>(await ctx.db.from('kleon_plans').select('id,status,starts_on').eq('org_id', ctx.org!.id).eq('candidate_id', person.id).maybeSingle());
+      const reviews = await reviewsFor(ctx, [person.id]), plan = check<{ id: string; status: string; starts_on: string } | null>(await ctx.db.from('kleon_plans').select('id,status,starts_on').eq('org_id', ctx.org!.id).eq('candidate_id', person.id).maybeSingle());
       return {
         person: { id: person.id, name: person.name, phone: person.phone, email: person.email, locale: person.locale, channel: person.channel, job_id: jobOf(person, view.vacancies), department_id: person.department_id ?? view.vacancies.get(person.vacancy_id)!.department_id ?? null, lead_id: lead, started_on: person.started_on ?? plan?.starts_on ?? null, left_on: person.left_on ?? null, erase_after: person.erase_after, opened: Boolean(person.consent.at) },
+        reviews: reviews.sort((a, b) => b.day - a.day).map(said), review_due: person.left_on ? null : reviewDue(person.started_on ?? plan?.starts_on ?? null, reviews.map((row) => row.day), tashkentDay(ctx.now())),
         added: isTeam(vacancy), place: vacancy.title, link: candidateLink(person), plan, job: job && { id: job.id, title: job.title }, skills: skillRows(job, levelsOf(proof, ctx.now())),
         history: proof.sort((a, b) => b.at.localeCompare(a.at)).slice(0, 200).map(({ org_id: _org, candidate_id: _person, source: _source, by_id: _by, ...row }) => row),
         courses: await coursesOf(ctx, person, vacancy, await progressRows(ctx, person)),
@@ -245,6 +280,20 @@ export const routes: Route[] = [
     },
   },
   {
+    // How the first 30, 60 or 90 days went. Written again it replaces the earlier words; the person reads both answers.
+    method: 'POST', path: 'orgs/:org/kleon/staff/:person/review', access: 'org',
+    async handle(ctx, params, body) {
+      const { person } = await personOf(ctx, params.person), input = obj(body), day = int(input.day, 'day', { min: 30, max: 90 })!;
+      here(person);
+      if (!(REVIEW_DAYS as readonly number[]).includes(day)) throw bad('day', 'Choose 30, 60 or 90 days.');
+      const rating = int(input.rating, 'rating', { min: 1, max: 4 })!, went_well = text(input.went_well, 'went_well', { max: 1000, optional: true }), next_step = text(input.next_step, 'next_step', { max: 1000, optional: true });
+      if (rating < 3 && !next_step) throw bad('next_step', 'Write what comes next, so the person knows what to work on.');
+      check(await ctx.db.from('kleon_reviews').upsert({ org_id: person.org_id, candidate_id: person.id, day, rating, went_well, next_step, by_id: me(ctx), by_name: ctx.member ? nameOf(ctx.member) || null : null, at: ctx.now().toISOString() }, { onConflict: 'candidate_id,day' }));
+      await record(ctx, person, 'reviewed', { day, rating });
+      return { ok: true };
+    },
+  },
+  {
     method: 'POST', path: 'orgs/:org/kleon/staff/:person/left', access: 'org', roles: ['owner', 'admin'],
     async handle(ctx, params, body) {
       const { person } = await personOf(ctx, params.person), input = obj(body), action = oneOf(input.action, ['left', 'back', 'erase'] as const, 'action');
@@ -287,8 +336,7 @@ export const routes: Route[] = [
         const wanted = jobs.get(jobOf(person, view.vacancies) ?? '')?.skills ?? [], names = only ?? wanted.map((row) => row.skill), levels = levelsOf(proof.get(person.id) ?? [], ctx.now()), since = (skill: string) => levels.get(skill)?.at ?? '', skills = names.filter((skill) => (bank.get(skill) ?? 0) >= FEWEST).sort((a, b) => only ? 0 : since(a).localeCompare(since(b))).slice(0, only ? CHECK_SKILLS : CHECK_USUAL).map((skill) => ({ skill, count: Math.min(CHECK_QUESTIONS, bank.get(skill)!), weight: 1, pass: wanted.find((row) => row.skill === skill)?.target ?? TARGET }));
         const why = waiting.has(person.id) ? 'open' : !names.length ? 'no_skills' : !skills.length ? 'no_questions' : null;
         if (why) { skipped.push({ id: person.id, name: person.name, why }); continue; }
-        const questions = skills.reduce((sum, row) => sum + row.count, 0);
-        rows.push({ org_id: ctx.org!.id, candidate_id: person.id, skills, minutes: Math.max(5, Math.ceil(questions * 1.5)), due_on, asked_by: me(ctx), asked_name: ctx.member ? nameOf(ctx.member) || null : null, done_at: null, created_at: ctx.now().toISOString() });
+        rows.push({ org_id: ctx.org!.id, candidate_id: person.id, skills, minutes: minutesFor(skills), due_on, asked_by: me(ctx), asked_name: ctx.member ? nameOf(ctx.member) || null : null, done_at: null, created_at: ctx.now().toISOString() });
       }
       if (rows.length) {
         const made = await ctx.db.from('kleon_checks').insert(rows);

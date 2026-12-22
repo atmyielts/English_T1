@@ -11,6 +11,7 @@ export function installKleon(db: FakeDb): void {
   db.uniques.kleon_messages = [{ columns: ['candidate_id', 'dedupe_key'] }];
   db.uniques.kleon_evidence = [{ columns: ['candidate_id', 'skill', 'source'] }];
   db.uniques.kleon_checks = [{ columns: ['candidate_id'], where: (row) => !row.done_at }];
+  db.uniques.kleon_reviews = [{ columns: ['candidate_id', 'day'] }];
   db.uniques.kleon_vacancies = [{ columns: ['org_id'], where: (row) => row.kind === 'team' }];
   db.uniques.kleon_plans = [{ columns: ['candidate_id'] }];
   db.uniques.kleon_offers = [{ columns: ['candidate_id'], where: (row) => ['draft', 'approval', 'approved', 'sent', 'accepted'].includes(String(row.status)) && row.contract_status !== 'cancelled' }];

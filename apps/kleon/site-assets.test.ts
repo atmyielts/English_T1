@@ -29,3 +29,12 @@ Deno.test('kleon: what search results show fits, differs from page to page and n
   }
   assertEquals(Object.keys(HEADS).sort(), [...PAGES].sort());
 });
+
+Deno.test('no text of the app is written under a name another file already uses', () => {
+  const seen = new Map<string, string>(), folder = new URL('./src/i18n/', import.meta.url);
+  for (const { name } of Deno.readDirSync(folder)) for (const [, key] of Deno.readTextFileSync(new URL(name, folder)).matchAll(/(?:^|[,{])\s*'([a-z0-9_.-]+)': \[/gm)) {
+    if (seen.has(key)) throw new Error(`${key} is in ${seen.get(key)} and in ${name}: the later one silently wins.`);
+    seen.set(key, name);
+  }
+  if (seen.size < 1000) throw new Error(`Only ${seen.size} texts found: the pattern no longer fits the files.`);
+});

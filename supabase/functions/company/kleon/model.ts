@@ -362,6 +362,8 @@ export function cleanCourse(body: unknown, resolve: Resolve = byId) {
   return {
     title: words(input.title, 'title', { max: 160 }), summary: words(input.summary, 'summary', { max: 1500, optional: true }), outcomes: list(input.outcomes ?? [], 'outcomes', { max: 12 }).map((line, at) => words(line, `outcomes[${at}]`, { max: 300 })),
     sections, certificate: flag(input.certificate, true), valid_months: int(input.valid_months, 'valid_months', { min: 1, max: 120, optional: true }),
+    // A short check comes back this many days after the course. Empty: it doesn't.
+    recheck_days: int(input.recheck_days, 'recheck_days', { min: 14, max: 365, optional: true }),
   };
 }
 

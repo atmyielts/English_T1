@@ -106,18 +106,23 @@ begin
   begin insert into kleon_evidence(org_id, candidate_id, skill, kind, percent, source) values (org, mate, 'safety', 'seen', 100, 'seen:1'); assert false, 'one result counts once'; exception when unique_violation then null; end;
   insert into kleon_checks(org_id, candidate_id, skills, minutes, asked_by) values (org, mate, '[{"skill":"safety","count":3,"weight":1,"pass":75}]', 5, ann);
   begin insert into kleon_checks(org_id, candidate_id, skills, minutes) values (org, mate, '[{"skill":"safety"}]', 5); assert false, 'one open check each'; exception when unique_violation then null; end;
+  insert into kleon_reviews(org_id, candidate_id, day, rating, next_step, by_id, by_name) values (org, mate, 30, 2, 'Learn the scanner', bob, 'Bob');
+  begin insert into kleon_reviews(org_id, candidate_id, day, rating) values (org, mate, 30, 4); assert false, 'one review for each month'; exception when unique_violation then null; end;
+  begin insert into kleon_reviews(org_id, candidate_id, day, rating) values (org, mate, 45, 3); assert false, '30, 60 or 90 days'; exception when check_violation then null; end;
+  begin insert into kleon_reviews(org_id, candidate_id, day, rating) values (other_org, mate, 60, 3); assert false, 'a review stays in its company'; exception when foreign_key_violation then null; end;
+  begin update kleon_courses set recheck_days = 7 where org_id = org; assert not found, 'two weeks at the earliest'; exception when check_violation then null; end;
   assert not kleon_erase_candidate(org, mate), 'someone who works here is never erased';
   update kleon_candidates set left_on = current_date - 200, erase_after = current_date - 1 where id = mate;
   assert not kleon_erase_candidate(other_org, mate), 'nor by another company';
   assert kleon_erase_candidate(org, mate), 'someone who has left may be';
-  assert not exists (select 1 from kleon_evidence where candidate_id = mate) and not exists (select 1 from kleon_checks where candidate_id = mate), 'with every rating and check';
+  assert not exists (select 1 from kleon_evidence where candidate_id = mate) and not exists (select 1 from kleon_checks where candidate_id = mate) and not exists (select 1 from kleon_reviews where candidate_id = mate), 'with every rating, check and review';
   update kleon_candidates set job_id = job where id = person;
   delete from kleon_jobs where id = job;
   assert (select job_id is null and org_id = org from kleon_candidates where id = person), 'a deleted job leaves its people';
 
   -- Nothing is reachable with a public key.
   select count(*) into n from pg_tables where schemaname = 'public' and tablename like 'kleon\_%';
-  assert n = 29, format('29 tables, found %s', n);
+  assert n = 30, format('30 tables, found %s', n);
   for t in select tablename from pg_tables where schemaname = 'public' and tablename like 'kleon\_%' loop
     assert (select relrowsecurity from pg_class where oid = format('public.%I', t)::regclass), t || ' has row security';
     assert not has_table_privilege('anon', 'public.' || t, 'select') and not has_table_privilege('authenticated', 'public.' || t, 'select'), t || ' is private';

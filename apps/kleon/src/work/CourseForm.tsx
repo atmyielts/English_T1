@@ -29,7 +29,8 @@ export function CourseForm({ value, set, library }: Draft) {
       <div className="w-adds"><Button small disabled={!library.lessons.length} onClick={() => add(index, 'lesson')}>{t('w.course.add.lesson')}</Button><Button small disabled={!library.tests.length} onClick={() => add(index, 'quiz')}>{t('w.course.add.quiz')}</Button></div>
     </section>)}{row.sections.length < 30 && <Button onClick={() => put({ sections: [...row.sections, { id: fresh('s'), title: {}, items: [] }] })}>{t('w.course.section.add')}</Button>}</div>
     <div className="wide w-ticks"><Tick checked={row.certificate} set={(certificate) => put({ certificate })}>{t('w.course.paper')}</Tick></div>
-    {row.certificate && <Input name="valid_months" type="number" min={1} max={120} label={t('w.course.months')} hint={t('w.course.months.hint')} value={String(row.valid_months ?? '')} set={(months) => put({ valid_months: months ? Number(months) : null })}/>}</>;
+    {row.certificate && <Input name="valid_months" type="number" min={1} max={120} label={t('w.course.months')} hint={t('w.course.months.hint')} value={String(row.valid_months ?? '')} set={(months) => put({ valid_months: months ? Number(months) : null })}/>}
+    <Choose name="recheck_days" label={t('w.course.recheck')} hint={t('w.course.recheck.hint')} value={String(row.recheck_days ?? 'off')} set={(days) => put({ recheck_days: days === 'off' ? null : Number(days) })} options={[['off', t('w.course.recheck.off')], ...[...new Set([30, 60, 90, 180, ...(row.recheck_days ? [row.recheck_days] : [])])].sort((a, b) => a - b).map((days) => [String(days), t('w.course.recheck.days', { days })] as const)]}/></>;
 }
 
 interface Quiz { title: Words; intro: Words; minutes: number; pass: number; questions: PageQuestion[] }

@@ -11,12 +11,13 @@ import { addEvidence } from './evidence.ts';
 import { cleanLearnt, finishLesson, type Learnt, type LearntReport, reportOf } from './learn.ts';
 import { tell } from './messages.ts';
 import { bad, type Block, type CourseItem, type CourseSection, list, type QuestionItem, say, type TestSkill, type Words } from './model.ts';
+import { plus } from './reviews.ts';
 import { cleanResponse, type Frozen, markTest } from './score.ts';
 
 const EDITORS = ['owner', 'admin', 'manager'] as const;
 const QUESTION_COLUMNS = 'id,skill,type,points,item,answer';
-export interface Course { id: string; org_id: string; title: Words; summary: Words; outcomes: Words[]; sections: CourseSection[]; certificate: boolean; valid_months: number | null; status: string }
-export const COURSE_COLUMNS = 'id,org_id,title,summary,outcomes,sections,certificate,valid_months,status';
+export interface Course { id: string; org_id: string; title: Words; summary: Words; outcomes: Words[]; sections: CourseSection[]; certificate: boolean; valid_months: number | null; recheck_days?: number | null; status: string }
+export const COURSE_COLUMNS = 'id,org_id,title,summary,outcomes,sections,certificate,valid_months,recheck_days,status';
 /** What a certificate says, kept as it was on the day. */
 interface Paper { name: string; title: Words; minutes: number; issued_on: string }
 export interface Place { id: string; org_id: string; candidate_id: string; course_id: string; due_on: string | null; assigned: boolean; started_at: string | null; finished_at: string | null; certificate: Paper | null; code: string | null; expires_on: string | null; created_at: string }
@@ -156,7 +157,7 @@ async function finishCourse(ctx: Ctx, candidate: Candidate, vacancy: Vacancy, co
   if (!place.finished_at) {
     if (doneIn(course, rowsOf(await progressRows(ctx, candidate), course.id)) < itemsOfCourse(course).length) return false;
     const today = tashkentDay(ctx.now()), paper = course.certificate ? { certificate: { name: candidate.name ?? '', title: course.title, minutes: minutesOf(course, pieces), issued_on: today }, code: certificateCode(), expires_on: course.valid_months ? monthsLater(today, course.valid_months) : null } : {};
-    const closed = check<Place | null>(await ctx.db.from('kleon_places').update({ finished_at: ctx.now().toISOString(), ...paper }).eq('id', place.id).is('finished_at', null).select(PLACE_COLUMNS).maybeSingle());
+    const closed = check<Place | null>(await ctx.db.from('kleon_places').update({ finished_at: ctx.now().toISOString(), recheck_on: course.recheck_days ? plus(today, course.recheck_days) : null, ...paper }).eq('id', place.id).is('finished_at', null).select(PLACE_COLUMNS).maybeSingle());
     if (closed) await record(ctx, candidate, 'course_done', { title: course.title }, true);
   }
   await settlePlaces(ctx, candidate, vacancy, course.id);
@@ -355,7 +356,7 @@ export const routes: Route[] = [
       } else {
         if (!place.finished_at || left(candidate)) throw new CompanyError('wrong_state', 'This person has not finished the course yet.', 409);
         // The certificate they hold stays until the new one is earned.
-        check(await ctx.db.from('kleon_places').update({ finished_at: null, started_at: null, assigned: true, due_on: dueDay(ctx, input.due_on) }).eq('id', place.id));
+        check(await ctx.db.from('kleon_places').update({ finished_at: null, started_at: null, recheck_on: null, assigned: true, due_on: dueDay(ctx, input.due_on) }).eq('id', place.id));
       }
       check(await ctx.db.from('kleon_progress').delete().eq('candidate_id', candidate.id).in('step_id', itemsOfCourse(course).map((item) => itemKey(course.id, item.id))));
       if (action === 'again') await invite(ctx, candidate, vacancy, course);

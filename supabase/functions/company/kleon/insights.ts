@@ -8,6 +8,9 @@ import { sendDue, tell } from './messages.ts';
 import { bad, cleanWorkDays, clock, DEFAULT_SLA, list, OPEN_STAGES, type Stage, STAGES } from './model.ts';
 import { expireOffers, waitingFor } from './offers.ts';
 import { CURRENCIES, progressOf } from './vacancies.ts';
+import { evidenceFor } from './evidence.ts';
+import { afterHire, lasting, plus, reviewsFor } from './reviews.ts';
+import { recheckDue, reviewsWaiting } from './staff.ts';
 
 const DAY = 86_400_000;
 const median = (values: number[]): number | null => {
@@ -33,6 +36,7 @@ export async function sweep(ctx: Pick<Ctx, 'db' | 'env' | 'now' | 'member'>, org
       if (!told.has(row.id) && vacancy?.status === 'open') await tell({ ...ctx, member: null }, org, row, vacancy, 'step_reminder', {}, { key: 'nudge' });
     }
   }
+  await recheckDue(ctx, org);
   await sendDue(ctx, org.id);
 }
 
@@ -61,6 +65,9 @@ async function suggestions(ctx: Ctx, vacancies: Vacancy[], people: Candidate[], 
   if (isHr(ctx)) {
     const questions = await fetchAll<{ status: string; asked: number; earned: number }>(() => ctx.db.from('kleon_questions').select('id,status,asked,earned').eq('org_id', ctx.org!.id).neq('status', 'archived').order('id'), 10_000);
     const drafts = questions.filter((row) => row.status === 'draft').length, odd = questions.filter((row) => row.status === 'approved' && row.asked >= 15 && (Number(row.earned) / row.asked < 0.25 || Number(row.earned) / row.asked > 0.97)).length;
+    const today = tashkentDay(now), ending = check<{ id: string; candidate_id: string }[]>(await ctx.db.from('kleon_places').select('id,candidate_id').eq('org_id', ctx.org!.id).not('finished_at', 'is', null).gte('expires_on', today).lte('expires_on', plus(today, 30)).limit(1000));
+    const still = ending.length ? new Set((await forIds<Candidate>(ctx, 'kleon_candidates', CANDIDATE_COLUMNS, 'id', ending.map((row) => row.candidate_id))).filter((row) => row.stage === 'hired' && !row.left_on && !row.erased_at).map((row) => row.id)) : new Set<string>(), papers = ending.filter((row) => still.has(row.candidate_id)).length;
+    if (papers) out.unshift({ code: 'papers', values: { count: papers }, to: 'learning?state=ending' });
     if (drafts) out.push({ code: 'drafts', values: { count: drafts }, to: 'library?tab=questions&status=draft' });
     if (odd) out.push({ code: 'odd_questions', values: { count: odd }, to: 'library?tab=questions&status=odd' });
   }
@@ -86,7 +93,7 @@ export const routes: Route[] = [
         counts: { open: vacancies.filter((row) => row.status === 'open').length, active: people.filter((row) => isOpen(row.stage)).length, overdue: people.filter((row) => overdueBy(row, sla, ctx.now()) > 0).length, hired_30: people.filter((row) => row.stage === 'hired' && Date.parse(row.stage_at) > ctx.now().getTime() - 30 * DAY).length },
         stages: Object.fromEntries(OPEN_STAGES.map((stage) => [stage, people.filter((row) => row.stage === stage).length])),
         todo: {
-          approvals: await waitingFor(ctx), messages, requests: requests.map((row) => ({ ...row, name: name.get(row.candidate_id) ?? null })), asked: asked.map((row) => ({ ...row, name: name.get(row.candidate_id) ?? null })),
+          reviews: await reviewsWaiting(ctx), approvals: await waitingFor(ctx), messages, requests: requests.map((row) => ({ ...row, name: name.get(row.candidate_id) ?? null })), asked: asked.map((row) => ({ ...row, name: name.get(row.candidate_id) ?? null })),
           review: people.filter((row) => row.stage === 'review').length, decision: people.filter((row) => row.stage === 'decision').length, confirm: items.filter((row) => row.signoff).length, late_items: items.filter((row) => row.required && row.due_on < today).length,
         },
         vacancies: vacancies.filter((row) => ['open', 'approval', 'paused'].includes(row.status)).map((row) => ({ id: row.id, title: row.title, status: row.status, headcount: row.headcount, target_date: row.target_date, progress: { ...progress.get(row.id)!, spent: undefined } })),
@@ -186,7 +193,10 @@ export const routes: Route[] = [
         return { id, name: names.get(id) ?? null, interviews: mine.length, waiting: mine.length - sent.length, overdue: mine.filter((card) => !card.submitted_at && now.getTime() - Date.parse(held.get(card.interview_id)!.ends_at) > sla.feedback * 3_600_000).length, hours: tenth(median(sent.map((card) => Math.max(0, (Date.parse(card.submitted_at!) - Date.parse(held.get(card.interview_id)!.ends_at)) / 3_600_000)))) };
       }).sort((a, b) => b.waiting - a.waiting);
       const progress = await progressOf(ctx, vacancies), total = spent(costs);
+      // Over everyone who works here when HR looks at the whole company, otherwise over these hires.
+      const crew = isHr(ctx) && !only ? await fetchAll<{ id: string }>(() => ctx.db.from('kleon_candidates').select('id').eq('org_id', ctx.org!.id).eq('stage', 'hired').is('erased_at', null).order('id'), 20_000) : hires, shown = await evidenceFor(ctx, [...new Set([...crew, ...hires].map((row) => row.id))]);
       return {
+        lasting: lasting(shown), after: afterHire(hires, shown, await reviewsFor(ctx, hires.map((row) => row.id))),
         totals: { applied: people.length, active: people.filter((row) => isOpen(row.stage)).length, hired: hires.length, rejected: people.filter((row) => row.stage === 'rejected').length, withdrawn: people.filter((row) => row.stage === 'withdrawn').length, spent: total, days_to_hire: tenth(median(hires.map((row) => (Date.parse(row.stage_at) - Date.parse(row.created_at)) / DAY))), per_hire: hires.length ? Object.fromEntries(Object.entries(total).map(([currency, sum]) => [currency, Math.round(sum / hires.length)])) : null },
         funnel: (['applied', 'review', 'interview', 'offer', 'hired'] as Stage[]).map((stage) => ({ stage, count: stage === 'applied' ? people.length : got(stage) })),
         stages: STAGES.filter((stage) => isOpen(stage)).map((stage) => ({ stage, now: people.filter((row) => row.stage === stage).length, overdue: people.filter((row) => row.stage === stage && overdueBy(row, sla, now) > 0).length, median_hours: tenth(median(spells[stage] ?? [])), limit_hours: sla[stage] })),
