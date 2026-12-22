@@ -508,6 +508,16 @@ Rules of the skills map: a level is the newest result and never an average nobod
 
 ---
 
+### Templates
+
+A company starts from something finished and changes it, not from an empty page.
+
+- **Eight whole jobs:** warehouse, bank branch, shop, café, hotel, courier, call centre, factory. Each has a vacancy, lessons, questions, tests, a course, an interview guide, an offer letter, the hiring steps and the first days, in three languages. They are written in `apps/kleon/src/packs/`; `plain.ts` refuses a line with a language missing.
+- **Eight handbook pages** with places for the company's own answers (hours, names, phones, days). The answers are asked once and go into all three languages. A page with an empty place, `[? …]`, cannot be approved, by one person or in bulk.
+- **Four conversations** to practise.
+
+Everything arrives as a draft. A template is a start and not a company's safety rules: the page says so, and a person approves each part before anyone sees it.
+
 ## 10. Selling it
 
 Kleon is a product in Schood's own catalogue: schood.online/pricing, /plans, /kleon and the front page show it, the same checkout sells it, and paying leads back to the workspace.

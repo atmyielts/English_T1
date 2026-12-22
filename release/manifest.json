@@ -22,13 +22,14 @@
     "verify:kleon-knowledge"
   ],
   "manualFollowUps": [
-    "After the kleon-hiring release is complete (its migration and function are live). The pages come first and work with the server before this one: the handbook, the file reader and the ready conversations stay hidden until the server knows them.",
+    "After the kleon-hiring release is complete (its migration and function are live). The pages come first and work with the server before this one: the handbook, the file reader and the ready conversations stay hidden until the server knows them. Of the templates, the five new jobs hold a practice conversation, so they can be added only once the new function is live.",
     "At a quiet hour, with the API answering 200: run supabase db push --linked from an isolated migration history whose dry run lists only 20261227090000_company_kleon_handbook.sql. The repository's other pending migrations (the nine payment ones of #220 and the later held ones) must not go with it. The API answers 200 afterwards too.",
     "About 30 minutes later: supabase functions deploy company --project-ref bbjawctnqrufvnesdsel --no-verify-jwt. Never before the migration: the new function reads its table.",
-    "A native speaker reads the Russian and Uzbek in apps/kleon/src/i18n/knowledge.ts and apps/kleon/src/packs/talks.ts."
+    "A native speaker reads the Russian and Uzbek in apps/kleon/src/i18n/knowledge.ts and in apps/kleon/src/packs/: talks.ts, cafe.ts, calls.ts, courier.ts, hotel.ts, factory.ts and handbook.ts.",
+    "Somebody who does the job reads each of the eight job templates before a company relies on it, and a lawyer the handbook pages."
   ],
   "verification": [
-    "https://kleon.schood.online answers in three languages and its public pages are unchanged.",
+    "https://kleon.schood.online answers in three languages; /packs lists eight jobs and /packs/cafe opens.",
     "GET /functions/v1/company/public/kleon/me/<unknown key>/handbook answers 404 and shows nothing.",
     "The database answers as fast as before the migration."
   ],
