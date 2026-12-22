@@ -148,7 +148,7 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
   go(-9, 10); const staff = await org(hr, 'GET', 'staff'), about = (title: string) => staff.drafts.find((row: Any) => row.title === title) ?? staff.drafts[0], sample = about(jobs.warehouse.title);
   const { job } = await org(hr, 'POST', 'jobs', { title: sample.title, vacancy_id: sample.vacancy_id, skills: [...sample.skills, { skill: 'Forklift lanes', target: 75 }] });
   const other = staff.drafts.find((row: Any) => row.vacancy_id !== sample.vacancy_id); if (other) await org(hr, 'POST', 'jobs', { title: other.title, vacancy_id: other.vacancy_id, skills: other.skills });
-  await org(hr, 'POST', 'staff', { people: ['Jamshid Turaev', 'Irina Kim', 'Shahnoza Ortiqova', 'Dilshod Rasulov', 'Akmal Yoqubov', 'Marina Tsoy'].map((name, index) => ({ name, phone: `+99893555${1200 + index * 37}`, job_id: job.id, lead_id: member(index % 3 ? 3 : 4), locale: index % 2 ? 'ru' : 'uz', started_on: iso(-900 + index * 140) })) });
+  await org(hr, 'POST', 'staff', { people: ['Jamshid Turaev', 'Irina Kim', 'Shahnoza Ortiqova', 'Dilshod Rasulov', 'Akmal Yoqubov', 'Marina Tsoy'].map((name, index) => ({ name, phone: `+99893555${1200 + index * 37}`, job_id: job.id, lead_id: member(index % 3 ? 3 : 4), locale: index % 2 ? 'ru' : 'uz', started_on: iso(index === 3 ? -33 : index === 4 ? -64 : -900 + index * 140) })) });
   const crew = (await org(hr, 'GET', 'staff')).people.filter((row: Any) => row.added), keyOf = (id: string) => db.rows('kleon_candidates').find((row) => row.id === id)!.access_key;
   await org(hr, 'POST', 'staff-checks', { candidate_ids: crew.slice(0, 4).map((row: Any) => row.id), skills: sample.skills.map((row: Any) => row.skill), due_on: iso(3) }); await org(hr, 'POST', 'staff-checks', { candidate_ids: crew.slice(4).map((row: Any) => row.id), due_on: iso(3) });
   for (const [index, row] of crew.entries()) {
@@ -161,6 +161,15 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
     clock.now = new Date(clock.now!.getTime() + 6 * 60_000); await own('POST', `/checks/${check.id}`, { action: 'submit', responses });
   }
   go(-3, 16); for (const [index, level, note] of [[0, 4, 'Showed two new colleagues the lanes without being asked.'], [1, 3, 'Waited for the driver to look before crossing, every time.'], [2, 2, 'Crossed behind a moving forklift once. We walked the lanes together.']] as const) await org(boss, 'POST', `staff/${crew[index].id}/rate`, { skill: 'Forklift lanes', level, note }).catch(() => org(hr, 'POST', `staff/${crew[index].id}/rate`, { skill: 'Forklift lanes', level, note }));
+
+  // Two are new: one's first month is up, the other has a first review and the second one due.
+  go(-32, 15); await org(hr, 'POST', `staff/${crew.find((row: Any) => row.started_on === iso(-64) || row.name === 'Akmal Yoqubov').id}/review`, { day: 30, rating: 2, went_well: 'Careful with fragile boxes, and never late.', next_step: 'Learn the scanner codes for returns. Marina shows them on Monday.' });
+  // What the same people scored right after a course, six weeks before the checks above.
+  const earlier = new Date(Date.now() - 45 * DAY).toISOString();
+  for (const [index, row] of crew.slice(0, 4).entries()) for (const [at, { skill }] of (sample.skills as Any[]).entries()) db.rows('kleon_evidence').push({ id: crypto.randomUUID(), org_id: ORG_ID, candidate_id: row.id, skill, kind: 'quiz', percent: [100, 90, 80, 95][(index + at) % 4], source: 'quiz:preview', note: null, by_id: null, by_name: null, at: earlier });
+  // A course that comes back, and a certificate that is about to run out.
+  for (const row of db.rows('kleon_courses')) row.recheck_days = 30;
+  const paper = db.rows('kleon_places').find((row) => row.candidate_id === aziz.id && row.code); if (paper) paper.expires_on = iso(18);
 
   // Two more finished stories: one no, with a question back, and one who left.
   go(-27); const malika = await apply(1, 'warehouse'); await study(malika, 'warehouse', .25);

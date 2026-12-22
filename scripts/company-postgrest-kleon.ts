@@ -260,6 +260,27 @@ export async function kleonScenario(h: V2Harness) {
     await org('DELETE', `staff-checks/${(await org('GET', `staff/${irina}`)).body.checks[0].id}`);
     await org('POST', `staff/${irina}/left`, { action: 'left', on: shift(0) });
     await org('POST', `staff/${irina}/left`, { action: 'back' });
+    // The first month, in the lead's words.
+    await org('PATCH', `staff/${irina}`, { started_on: shift(-31), lead_id: MEMBER(4) });
+    const waiting = async (as: string) => (await org('GET', 'home', undefined, { as })).body.todo.reviews.map((row: any) => [row.candidate_id, row.day]);
+    eq('the lead is asked after 30 days', await waiting(U.employee), [[irina, 30]]);
+    await org('POST', `staff/${irina}/review`, { day: 30, rating: 2 }, { as: U.employee, expect: 400, label: 'a low review says what comes next' });
+    for (const next_step of ['First words.', 'Learn the scanner.']) await org('POST', `staff/${irina}/review`, { day: 30, rating: 2, went_well: 'Never late.', next_step }, { as: U.employee });
+    eq('and not twice', await waiting(U.employee), []);
+    eq('the later words replace the first', (await org('GET', `staff/${irina}`)).body.reviews.map((row: any) => [row.day, row.next_step, row.by_name]), [[30, 'Learn the scanner.', 'Supervisor Four']]);
+    // Weeks after a course its skills are checked again, by themselves and once.
+    const course = need((await org('POST', 'library/courses', { title: en('Comes back'), certificate: true, valid_months: 1, recheck_days: 30, sections: [{ id: 's1', title: en('Start'), items: [{ id: 'q1', kind: 'quiz', ref: K.test }] }] })).body.row?.id, 'course');
+    await org('POST', 'learning', { course_id: course, candidate_ids: [bekzod.id] });
+    const quiz = (await me(`/courses/${course}/items/q1`, undefined, 200, key)).body.questions;
+    ok('the course is finished', (await me(`/courses/${course}/items/q1`, { action: 'quiz', responses: Object.fromEntries(quiz.map((row: any) => [row.id, row.type === 'true_false' ? true : 'a'])) }, 200, key)).body.finished);
+    eq('the day is written down', await sql(`select recheck_on = (now() at time zone 'Asia/Tashkent')::date + 30 from kleon_places where course_id='${course}'`), 't');
+    await sql(`update kleon_places set recheck_on=current_date - 1 where course_id='${course}'`);
+    const papers = (await org('GET', 'home')).body.suggestions.find((row: any) => row.code === 'papers'); await org('GET', 'home');
+    eq('one check, from nobody in particular', await sql(`select count(*) || ' ' || count(asked_by) from kleon_checks where candidate_id='${bekzod.id}' and done_at is null`), '1 0');
+    eq('taken once', await sql(`select count(*) from kleon_places where course_id='${course}' and recheck_on is not null`), '0');
+    ok('a certificate that ends within a month is named', papers === undefined || papers.values.count >= 1);
+    const proof = (await org('GET', 'analytics')).body;
+    eq('quizzes and later checks stand side by side', [Array.isArray(proof.lasting), proof.after.map((row: any) => row.band)], [true, ['high', 'mid', 'low']]);
     await org('DELETE', `jobs/${job}`);
     eq('their results stay without the job', (await org('GET', `staff/${bekzod.id}`)).body.skills.length, 2);
   });

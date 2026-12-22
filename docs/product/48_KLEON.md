@@ -484,7 +484,12 @@ Reminders before a certificate runs out; repeat checks that come by themselves w
 ## 9b. After the hire: the next rounds
 
 1. **The whole team** (built, see above).
-2. **Proof that it lasts.** A short check comes by itself some weeks after a course. Reminders before a certificate runs out. Results after 30, 60 and 90 days beside the hiring scores, so the company sees which of its tests said something true.
+2. **Proof that it lasts** (built).
+   - A course can come back: 30, 60, 90 or 180 days after it is finished, the person gets a check about up to three of the skills its quizzes ask about. It is off until the company turns it on for a course. Somebody who still has another check open is asked a week later.
+   - HR sees on the start page how many certificates run out within 30 days. The old certificate counts until the new one is earned.
+   - After 30, 60 and 90 days the lead says how the work goes: one of four plain answers and two sentences. The two lower answers need a next step. The person reads every word. A review missed for a month is not asked for any more.
+   - Numbers show the quiz after a course beside the later check for the same people (from three people), and hiring test results beside the reviews. Both are counts. Kleon says next to them that a few people prove nothing.
+   - Code: `kleon/reviews.ts`, `recheckDue` and `reviewsWaiting` in `kleon/staff.ts`, migration `20261225090000_company_kleon_proof.sql`.
 3. **Deeper hiring.** Finalists side by side, a list of applicants from Excel, a QR poster, and good people kept for the next vacancy if they agree.
 4. **The company's own knowledge.** Lessons and questions drafted from its PDF and Word files, answers from its handbook, practice conversations.
 

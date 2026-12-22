@@ -1,5 +1,6 @@
 import { assert, assertEquals } from 'jsr:@std/assert@1';
 import { levelsOf, stateOf } from './levels.ts';
+import { afterHire, lasting, reviewDue } from './reviews.ts';
 import { routes } from '../kleon.ts';
 import { FakeDb, testHandler } from '../testing.ts';
 import { KLEON_PLANS, KLEON_PRODUCT_ID } from '../../../../packages/company-core/src/kleon-plans.ts';
@@ -185,4 +186,76 @@ Deno.test('kleon staff: without a choice a check asks first about what nobody ha
   await org('POST', `staff/${id}/rate`, { body: { skill: 'safety', level: 3 } });
   await org('POST', 'staff-checks', { body: { candidate_ids: [id] } });
   assertEquals((await me()).own.checks[0].skills, ['counting', 'safety']);
+});
+
+Deno.test('kleon proof: a review is due once at 30, 60 and 90 days, and never months later', () => {
+  const due = (today: string, done: number[] = []) => reviewDue('2027-01-01', done, today);
+  assertEquals([due('2027-01-30'), due('2027-01-31'), due('2027-02-20', [30]), due('2027-03-02', [30]), due('2027-04-01', [30, 60]), due('2027-04-30'), due('2027-05-01'), reviewDue(null, [], '2027-05-01')], [null, 30, null, 60, 90, 90, null, null]);
+});
+
+Deno.test('kleon proof: later checks stand beside the quiz, and hiring results beside the work', () => {
+  const row = (candidate_id: string, kind: 'quiz' | 'check' | 'test', percent: number, at: string) => ({ candidate_id, skill: 'safety', kind, percent, at });
+  assertEquals(lasting([row('a', 'quiz', 100, '2027-01-01'), row('a', 'check', 60, '2027-02-01'), row('b', 'quiz', 80, '2027-01-01'), row('b', 'check', 80, '2027-02-01'), row('c', 'check', 10, '2027-01-01'), row('c', 'quiz', 90, '2027-02-01')]), [{ skill: 'safety', people: 2, quiz: 90, later: 70 }]);
+  const hires = [{ id: 'a', stage_at: '2027-01-10' }, { id: 'b', stage_at: '2027-01-10', left_on: '2027-02-01' }, { id: 'c', stage_at: '2027-01-10' }];
+  const bands = afterHire(hires, [row('a', 'test', 90, '2027-01-01'), row('b', 'test', 85, '2027-01-01'), row('b', 'test', 10, '2027-03-01')], [{ candidate_id: 'a', day: 30, rating: 2 }, { candidate_id: 'a', day: 60, rating: 3 }]);
+  assertEquals(bands.map((at) => [at.band, at.hired, at.reviewed, at.well, at.left]), [['high', 2, 1, 1, 1], ['mid', 0, 0, 0, 0], ['low', 0, 0, 0, 0]]);
+});
+
+Deno.test('kleon proof: a check comes back by itself weeks after a course, once, and never to somebody who left', async () => {
+  const { org, library, page, clock, db } = setup(); await library();
+  const { courses: [course] } = await org('GET', 'staff');
+  db.rows('kleon_courses')[0].recheck_days = 30;
+  await org('POST', 'staff', { body: { people: TWO } });
+  const [aziz, olga] = ['Aziz Karimov', 'Olga Petrova'].map((name) => db.rows('kleon_candidates').find((row) => row.name === name)!.id as string);
+  await org('POST', 'learning', { body: { course_id: course.id, candidate_ids: [aziz, olga] } });
+  for (const id of [aziz, olga]) {
+    const me = page(id); await me('/consent', { adult: true, consent: true, locale: 'en' });
+    await me(`/courses/${course.id}/items/l`, { action: 'done', learnt: { page: 0, seconds: 30, given: {} } });
+    const quiz = await me(`/courses/${course.id}/items/q`);
+    assert((await me(`/courses/${course.id}/items/q`, { action: 'quiz', responses: Object.fromEntries(quiz.questions.map((row: { id: string }) => [row.id, 'a'])) })).finished);
+  }
+  assertEquals(db.rows('kleon_places').map((row) => row.recheck_on), ['2027-02-10', '2027-02-10']);
+  await org('POST', `staff/${olga}/left`, { body: { action: 'left', on: '2027-01-11' } });
+  await org('GET', 'home'); assertEquals(db.rows('kleon_checks').length, 0); // Too early.
+  clock.now = new Date('2027-02-10T06:00:00Z');
+  await org('GET', 'home'); await org('GET', 'home');
+  assertEquals(db.rows('kleon_checks').map((row) => [row.candidate_id, row.due_on, row.asked_name]), [[aziz, '2027-02-17', null]]);
+  assertEquals(db.rows('kleon_messages').filter((row) => row.kind === 'check').length, 1);
+  assertEquals((await page(aziz)()).own.checks[0].skills, ['safety', 'counting']);
+  assertEquals((await org('GET', 'analytics')).lasting, []); // Nothing answered yet.
+});
+
+Deno.test('kleon proof: somebody busy with one check is asked about the course a week later', async () => {
+  const { org, library, clock, db } = setup(), vacancy = await library(), draft = (await org('GET', 'staff')).drafts[0], course = (await org('GET', 'staff')).courses[0];
+  const { job } = await org('POST', 'jobs', { body: { title: 'Picker', vacancy_id: vacancy, skills: draft.skills } }), { id } = await org('POST', 'staff', { body: { people: [{ ...TWO[0], job: null, job_id: job.id }] } });
+  await org('POST', 'learning', { body: { course_id: course.id, candidate_ids: [id] } }); await org('POST', 'staff-checks', { body: { candidate_ids: [id] } });
+  Object.assign(db.rows('kleon_places')[0], { finished_at: clock.now.toISOString(), recheck_on: '2027-01-11' });
+  await org('GET', 'home');
+  assertEquals([db.rows('kleon_checks').length, db.rows('kleon_places')[0].recheck_on], [1, '2027-01-18']);
+});
+
+Deno.test('kleon proof: the lead says how the first month went, and the person reads it', async () => {
+  const { org, page, call } = setup();
+  const { id } = await org('POST', 'staff', { body: { people: [{ ...TWO[0], started_on: '2026-12-10', lead_id: member(4) }] } }); await org('POST', 'staff', { body: { people: [{ ...TWO[1], started_on: '2026-12-11' }] } });
+  const waiting = async (user: string) => (await org('GET', 'home', { user })).todo.reviews.map((row: { name: string; day: number }) => [row.name, row.day]);
+  assertEquals([(await waiting(HR)).length, await waiting(WORKER), await waiting(MANAGER)], [2, [['Aziz Karimov', 30]], []]);
+  assertEquals((await org('GET', `staff/${id}`, { user: WORKER })).review_due, 30);
+  await org('POST', `staff/${id}/review`, { user: WORKER, body: { day: 30, rating: 2 }, expect: 400 }); // What comes next is missing.
+  await org('POST', `staff/${id}/review`, { user: WORKER, body: { day: 45, rating: 3 }, expect: 400 });
+  await org('POST', `staff/${id}/review`, { user: MANAGER, body: { day: 30, rating: 3 }, expect: 404 });
+  await org('POST', `staff/${id}/review`, { user: WORKER, body: { day: 30, rating: 2, went_well: 'Never late.', next_step: 'Learn the scanner.' } });
+  assertEquals([await waiting(WORKER), find(await org('GET', 'staff'), 'Aziz Karimov').review], [[], null]);
+  await page(id)('/consent', { adult: true, consent: true, locale: 'uz' });
+  const [own] = (await setupPage(org, id, call)).own.reviews;
+  assertEquals([own.day, own.rating, own.went_well, own.next_step, own.by_name], [30, 2, 'Never late.', 'Learn the scanner.', 'Person 4']);
+});
+
+Deno.test('kleon proof: HR hears about certificates a month before they run out', async () => {
+  const { org, library, db } = setup(); await library();
+  const course = (await org('GET', 'staff')).courses[0], { id } = await org('POST', 'staff', { body: { people: [TWO[0]] } });
+  await org('POST', 'learning', { body: { course_id: course.id, candidate_ids: [id] } });
+  const place = db.rows('kleon_places')[0], told = async () => (await org('GET', 'home')).suggestions.find((row: { code: string }) => row.code === 'papers')?.values.count;
+  Object.assign(place, { finished_at: '2026-02-01T00:00:00Z', expires_on: '2027-02-11' }); assertEquals(await told(), undefined);
+  place.expires_on = '2027-02-10'; assertEquals(await told(), 1);
+  db.rows('kleon_candidates')[0].left_on = '2027-01-01'; assertEquals(await told(), undefined);
 });

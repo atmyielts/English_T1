@@ -136,7 +136,7 @@ export default function Room({ id, section }: { id: string; section: string }) {
   const send: Post = async (path, body) => { await post(id, path, body); await page.reload(); };
   const places = useMemo(() => {
     if (!data) return [];
-    const all: (Section | false)[] = ['', Boolean(data.plan) && 'days', data.steps.length > 0 && 'steps', data.courses.length > 0 && 'learning', data.own.skills.length + data.own.checks.length > 0 && 'skills', Boolean(data.offer) && 'offer', !data.added && 'interviews', 'messages', 'details'];
+    const all: (Section | false)[] = ['', Boolean(data.plan) && 'days', data.steps.length > 0 && 'steps', data.courses.length > 0 && 'learning', data.own.skills.length + data.own.checks.length + (data.own.reviews?.length ?? 0) > 0 && 'skills', Boolean(data.offer) && 'offer', !data.added && 'interviews', 'messages', 'details'];
     return all.filter((one): one is Section => one !== false);
   }, [data]);
   // A phone has room for five. What steps back there is still one tap away on the overview.

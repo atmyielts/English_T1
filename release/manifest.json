@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "releaseId": "kleon-team",
+  "releaseId": "kleon-proof",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
     "kleon"
   ],
   "migrations": [
-    "20261224090000_company_kleon_staff.sql"
+    "20261225090000_company_kleon_proof.sql"
   ],
   "edgeFunctions": [
     "company"
@@ -17,20 +17,20 @@
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261224090000_company_kleon_staff.sql",
+    "migration:20261225090000_company_kleon_proof.sql",
     "function:company",
-    "verify:kleon-team"
+    "verify:kleon-proof"
   ],
   "manualFollowUps": [
-    "The pages come first and work with the server as it is: only the new Team page shows an error until the function is out.",
-    "At a quiet hour, with the API answering 200: run supabase db push --linked from an isolated migration history whose dry run lists only 20261224090000_company_kleon_staff.sql. The repository's other pending migrations (the nine payment ones of #220 and the later held ones) must not go with it. The API answers 200 afterwards too.",
+    "After the kleon-team release is complete (its migration and function are live). The pages come first and work with the server before this one: the new panels stay hidden.",
+    "At a quiet hour, with the API answering 200: run supabase db push --linked from an isolated migration history whose dry run lists only 20261225090000_company_kleon_proof.sql. The repository's other pending migrations (the nine payment ones of #220 and the later held ones) must not go with it. The API answers 200 afterwards too.",
     "About 30 minutes later: supabase functions deploy company --project-ref bbjawctnqrufvnesdsel --no-verify-jwt. Never before the migration: the new function reads its columns.",
     "A native speaker reads the Russian and Uzbek in apps/kleon/src/i18n/team.ts."
   ],
   "verification": [
     "https://kleon.schood.online answers in three languages and its public pages are unchanged.",
-    "GET /functions/v1/company/orgs/<id>/kleon/staff without a session answers 401.",
-    "Signed-out requests to kleon_jobs, kleon_evidence and kleon_checks are refused.",
+    "POST /functions/v1/company/orgs/<id>/kleon/staff/<id>/review without a session answers 401.",
+    "Signed-out requests to kleon_reviews are refused.",
     "The database answers as fast as before the migration."
   ],
   "rollback": {

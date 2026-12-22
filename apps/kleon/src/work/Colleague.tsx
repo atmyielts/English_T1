@@ -7,9 +7,9 @@ import type { Request, SkillRow, StaffFile, StaffPage } from '../types.ts';
 import { Actions, Button, Choose, Confirm, Copy, cx, Dialog, Form, Go, Input, LOCALES, Tag, today, Trouble, useAct, Wait } from '../ui.tsx';
 import { Facts, Nothing, Page, Panel, PickPerson, Progress, useRead, useWork } from './parts.tsx';
 import { Reply } from './Person.tsx';
-import { GiveCourse, Rate, SendCheck, skillsOf } from './TeamForms.tsx';
+import { GiveCourse, Month, Rate, SendCheck, skillsOf } from './TeamForms.tsx';
 
-type Open = 'rate' | 'check' | 'edit' | 'left' | 'erase' | null;
+type Open = 'rate' | 'check' | 'edit' | 'left' | 'erase' | 'month' | null;
 export default function Colleague({ id }: { id: string }) {
   const { t, code, say, day, num } = useSpeak(), { to, call, home, nameOf, departments } = useWork(), read = useRead<StaffFile>(`staff/${id}`), all = useRead<StaffPage>('staff'), act = useAct();
   const [open, setOpen] = useState<Open>(null), [skill, setSkill] = useState<string>(), [course, setCourse] = useState<{ id: string; title: string } | null>(null), [request, setRequest] = useState<Request | null>(null), close = () => { setOpen(null); setSkill(undefined); };
@@ -38,12 +38,14 @@ export default function Colleague({ id }: { id: string }) {
           <Actions>{may.edit && !gone && <Copy text={file.link} label={t('team.link')}/>}{!file.added && <Go small to={to(`people/${id}`)}>{t('team.file')}</Go>}{file.plan && <Go small to={to(`first-days/${file.plan.id}`)}>{t('team.plan')}</Go>}</Actions>
           {may.edit && !gone && <p><Button small tone="quiet" onClick={() => setOpen('left')}>{t('team.leave')}</Button></p>}
         </Panel>
+        {(file.review_due || Boolean(file.reviews?.length)) && <Panel title={t('month.title')}>{file.review_due && <div className="w-month"><p>{t('month.due', { day: file.review_due })}</p><Button tone="main" onClick={() => setOpen('month')}>{t('month.write')}</Button></div>}{Boolean(file.reviews?.length) && <ol className="w-months">{file.reviews!.map((row) => <li key={row.day}><small>{t('month.day', { day: row.day })}</small><strong>{code('month', String(row.rating))}</strong>{row.went_well && <p>{row.went_well}</p>}{row.next_step && <p><b>{t('month.next')}</b> {row.next_step}</p>}<small>{[row.by_name, full(row.at)].filter(Boolean).join(' · ')}</small></li>)}</ol>}</Panel>}
         {file.checks.length > 0 && <Panel title={t('team.checks')}><ul className="w-plain">{file.checks.map((row) => <li key={row.id}><span>{row.skills.map((one) => code('skill', one)).join(', ')}<small>{[row.done_at ? full(row.done_at) : t('team.check.asked', { day: day(row.created_at) }), !row.done_at && row.due_on && t('w.until', { day: day(row.due_on) }), row.asked_name].filter(Boolean).join(' · ')}</small></span>{row.done_at ? <strong>{row.percent === null ? '–' : `${num(Math.round(row.percent))}%`}</strong> : row.started ? <Tag>{t('team.check.going')}</Tag> : <Button small tone="quiet" disabled={act.busy} onClick={() => void act.run(async () => { await call(`staff-checks/${row.id}`, 'DELETE'); await refresh(); })}>{t('team.check.back')}</Button>}</li>)}</ul></Panel>}
       </div>
     </div>
     {open === 'rate' && <Rate id={id} name={name} skill={skill} skills={names} close={close} done={refresh}/>}
     {open === 'check' && all.data && <SendCheck people={[person]} bank={all.data.bank} close={close} done={refresh}/>}
     {open === 'edit' && all.data && <Edit file={file} jobs={all.data.jobs} close={close} done={refresh}/>}
+    {open === 'month' && file.review_due && <Month id={id} name={name} day={file.review_due} close={close} done={refresh}/>}
     {open === 'left' && <Leave id={id} close={close} done={refresh}/>}
     {open === 'erase' && <Confirm title={t('team.erase')} text={t('team.erase.text')} yes={t('team.erase')} act={act} close={close} run={async () => { await call(`staff/${id}/left`, 'POST', { action: 'erase' }); await home.reload(); navigate(to('team'), { replace: true }); }}/>}
     {course && <GiveCourse course={course.id} title={course.title} people={[person]} close={() => setCourse(null)} done={refresh}/>}

@@ -30,6 +30,16 @@ export function GiveCourse({ course, title, people, close, done }: { course: str
     <Actions><Button type="submit" tone="main" disabled={act.busy}>{t('team.course.give')}</Button><Button onClick={close}>{t('ui.cancel')}</Button></Actions></Form></Dialog>;
 }
 
+export function Month({ id, name, day, close, done }: { id: string; name: string; day: number; close: () => void; done: Done }) {
+  const { t, code } = useSpeak(), { call } = useWork(), act = useAct(), [rating, setRating] = useState(0), [good, setGood] = useState(''), [next, setNext] = useState('');
+  return <Dialog title={t('month.tag', { day })} close={close}><Form act={act} onSubmit={async () => { await call(`staff/${id}/review`, 'POST', { day, rating, went_well: good || null, next_step: next || null }); await done(); close(); }}>
+    <p className="hint">{t('month.read', { name })}</p>
+    <fieldset className="field wide w-levels"><legend className="label">{t('month.how')}</legend>{[1, 2, 3, 4].map((one) => <label key={one}><input type="radio" name="rating" checked={rating === one} onChange={() => setRating(one)}/><span>{code('month', String(one))}</span></label>)}</fieldset>
+    <Input wide long={3} name="went_well" label={t('month.good')} hint={t('ui.optional')} value={good} set={setGood}/>
+    <Input wide long={3} name="next_step" label={t('month.next')} required={rating > 0 && rating < 3} hint={t(rating > 0 && rating < 3 ? 'month.next.need' : 'ui.optional')} value={next} set={setNext}/>
+    <Actions><Button type="submit" tone="main" disabled={act.busy || !rating}>{t('ui.save')}</Button><Button onClick={close}>{t('ui.cancel')}</Button></Actions></Form></Dialog>;
+}
+
 const FEWEST = 3, MOST = 8, EACH = 5, USUAL = 3;
 export function SendCheck({ people, bank, first, close, done }: { people: { id: string; name: string | null }[]; bank: Record<string, number>; first?: string; close: () => void; done: Done }) {
   const { t, code } = useSpeak(), { call, to } = useWork(), act = useAct(), [own, setOwn] = useState(Boolean(first)), [skills, setSkills] = useState<string[]>(first && (bank[first] ?? 0) >= FEWEST ? [first] : []), [due, setDue] = useState(today(7)), [answer, setAnswer] = useState<{ sent: number; skipped: { id: string; name: string | null; why: string }[] } | null>(null);
