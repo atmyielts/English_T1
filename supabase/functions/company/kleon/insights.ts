@@ -36,6 +36,12 @@ export async function sweep(ctx: Pick<Ctx, 'db' | 'env' | 'now' | 'member'>, org
   await sendDue(ctx, org.id);
 }
 
+/** Whether this colleague has anyone of their own to look after. */
+async function leads(ctx: Ctx): Promise<boolean> {
+  if (isHr(ctx)) return true;
+  return me(ctx) !== null && check<{ id: string }[]>(await ctx.db.from('kleon_candidates').select('id').eq('org_id', ctx.org!.id).eq('lead_id', me(ctx)).is('erased_at', null).limit(1)).length > 0;
+}
+
 interface Suggestion { code: string; values: Record<string, string | number>; to: string }
 async function suggestions(ctx: Ctx, vacancies: Vacancy[], people: Candidate[], sla: Record<string, number>): Promise<Suggestion[]> {
   const out: Suggestion[] = [], now = ctx.now(), progress = await progressOf(ctx, vacancies);
@@ -67,15 +73,16 @@ export const routes: Route[] = [
     async handle(ctx) {
       if (ctx.org!.status === 'pilot' || ctx.org!.status === 'active') await sweep(ctx, ctx.org!);
       const vacancies = await myVacancies(ctx), ids = new Set(vacancies.map((row) => row.id)), { sla } = await settingsOf(ctx.db, ctx.org!.id), today = tashkentDay(ctx.now());
-      const people = vacancies.length ? (await fetchAll<Candidate>(() => ctx.db.from('kleon_candidates').select(CANDIDATE_COLUMNS).eq('org_id', ctx.org!.id).order('created_at').order('id'), 20_000)).filter((row) => ids.has(row.vacancy_id)) : [], mine = new Set(people.map((row) => row.id));
+      // HR looks after everyone, also those who never applied: their questions and messages count too.
+      const all = vacancies.length || isHr(ctx) ? (await fetchAll<Candidate>(() => ctx.db.from('kleon_candidates').select(CANDIDATE_COLUMNS).eq('org_id', ctx.org!.id).order('created_at').order('id'), 20_000)).filter((row) => isHr(ctx) || ids.has(row.vacancy_id)) : [], people = all.filter((row) => ids.has(row.vacancy_id)), mine = new Set(all.map((row) => row.id));
       const messages = (await fetchAll<{ candidate_id: string }>(() => ctx.db.from('kleon_messages').select('id,candidate_id').eq('org_id', ctx.org!.id).in('status', ['manual', 'failed']).order('id'), 5000)).filter((row) => mine.has(row.candidate_id)).length;
       const requests = check<{ id: string; candidate_id: string; kind: string; due_at: string }[]>(await ctx.db.from('kleon_requests').select('id,candidate_id,kind,due_at').eq('org_id', ctx.org!.id).is('answered_at', null).order('due_at').limit(200)).filter((row) => mine.has(row.candidate_id));
       const asked = check<{ id: string; candidate_id: string; starts_at: string }[]>(await ctx.db.from('kleon_interviews').select('id,candidate_id,starts_at').eq('org_id', ctx.org!.id).eq('status', 'scheduled').not('change_request', 'is', null).limit(200)).filter((row) => mine.has(row.candidate_id));
       const plans = check<{ id: string; person_name: string | null; supervisor_id: string | null }[]>(await ctx.db.from('kleon_plans').select('id,person_name,supervisor_id').eq('org_id', ctx.org!.id).eq('status', 'active').limit(1000)).filter((row) => isHr(ctx) || row.supervisor_id === me(ctx));
       const items = (await forIds<{ id: string; plan_id: string; due_on: string; done_at: string | null; signoff: boolean; required: boolean }>(ctx, 'kleon_plan_items', 'id,plan_id,due_on,done_at,signoff,required', 'plan_id', plans.map((row) => row.id))).filter((row) => !row.done_at && row.due_on <= today);
-      const name = new Map(people.map((row) => [row.id, row.name])), progress = await progressOf(ctx, vacancies);
+      const name = new Map(all.map((row) => [row.id, row.name])), progress = await progressOf(ctx, vacancies);
       return {
-        access: { hr: isHr(ctx), vacancies: vacancies.length > 0, plans: plans.length > 0 },
+        access: { hr: isHr(ctx), vacancies: vacancies.length > 0, plans: plans.length > 0, leads: await leads(ctx) },
         counts: { open: vacancies.filter((row) => row.status === 'open').length, active: people.filter((row) => isOpen(row.stage)).length, overdue: people.filter((row) => overdueBy(row, sla, ctx.now()) > 0).length, hired_30: people.filter((row) => row.stage === 'hired' && Date.parse(row.stage_at) > ctx.now().getTime() - 30 * DAY).length },
         stages: Object.fromEntries(OPEN_STAGES.map((stage) => [stage, people.filter((row) => row.stage === stage).length])),
         todo: {

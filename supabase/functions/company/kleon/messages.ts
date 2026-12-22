@@ -6,7 +6,7 @@
 import { readSettings } from '../connect/shared.ts';
 import { check, CompanyError, type Ctx, type OrgRow, type Route } from '../types.ts';
 import { obj, oneOf, text } from '../util.ts';
-import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, fetchAll, forIds, myVacancies, own, record, refuseErased, settingsOf, type Vacancy } from './common.ts';
+import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, fetchAll, forIds, own, record, refuseErased, settingsOf, sight, type Vacancy } from './common.ts';
 import { LOCALES, type Locale } from './model.ts';
 import { fill, MESSAGE_KINDS, type MessageKind, TEXTS } from './texts.ts';
 
@@ -39,6 +39,17 @@ export async function tell(
   if (made.error?.code === '23505') return; // The same reminder already exists.
   const message = check<Message>(made);
   if (!at && await automatic(ctx, org.id, candidate)) await send(ctx, message, candidate);
+}
+
+/** The same message to many people at once. Where email leaves by itself the next sweep sends it. */
+export async function tellMany(ctx: Work & Pick<Ctx, 'member'>, org: Pick<OrgRow, 'id' | 'name'>, people: Candidate[], kind: MessageKind): Promise<void> {
+  const settings = await settingsOf(ctx.db, org.id), at = ctx.now().toISOString(), rows = [];
+  for (const person of people.filter((row) => !row.erased_at)) {
+    const words = settings.messages[kind]?.[person.locale] ?? TEXTS[kind][person.locale], all = { name: person.name ?? '', company: org.name, vacancy: '', link: candidateLink(person) };
+    const alone = Boolean(person.channel === 'email' && person.email && ctx.env.connect?.emailEnabled);
+    rows.push({ org_id: org.id, candidate_id: person.id, kind, channel: person.channel, subject: fill(words.subject, all).slice(0, 200), body: fill(words.body, all).slice(0, 4000), status: alone ? 'scheduled' : 'manual', send_at: alone ? at : null, ref: null, dedupe_key: null, created_by: ctx.member?.id ?? null, created_at: at });
+  }
+  if (rows.length) check(await ctx.db.from('kleon_messages').insert(rows));
 }
 
 async function send(ctx: Work, message: Message, candidate: Candidate): Promise<void> {
@@ -92,12 +103,12 @@ export const routes: Route[] = [
     async handle(ctx) {
       await sendDue(ctx, ctx.org!.id);
       const rows = await fetchAll<Message>(() => ctx.db.from('kleon_messages').select(MESSAGE_COLUMNS).eq('org_id', ctx.org!.id).in('status', ['manual', 'failed']).order('created_at').order('id'), 1000);
-      const vacancies = new Map((await myVacancies(ctx)).map((row) => [row.id, row]));
+      const view = await sight(ctx);
       const people = new Map((await forIds<Candidate>(ctx, 'kleon_candidates', CANDIDATE_COLUMNS, 'id', rows.map((row) => row.candidate_id))).map((row) => [row.id, row]));
       return {
         messages: rows.flatMap((row) => {
-          const person = people.get(row.candidate_id), vacancy = person && vacancies.get(person.vacancy_id);
-          return person && vacancy ? [{ ...row, candidate: { id: person.id, name: person.name, phone: person.phone, email: person.email }, vacancy: vacancy.title }] : [];
+          const person = people.get(row.candidate_id);
+          return person && view.sees(person) ? [{ ...row, candidate: { id: person.id, name: person.name, phone: person.phone, email: person.email }, vacancy: view.place(person) }] : [];
         }),
       };
     },

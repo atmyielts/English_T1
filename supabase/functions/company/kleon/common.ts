@@ -34,16 +34,21 @@ export interface Vacancy {
   headcount: number; target_date: string | null; budget: number | null; currency: string; opened_at: string | null; closed_at: string | null; created_at: string;
   /** What applicants fill in. Null: the company's usual form. */
   form: ApplicationForm | null;
+  /** 'team': the hidden one that holds people who never applied. It is never open and never listed. */
+  kind?: 'hiring' | 'team';
+  /** What the people hired here do, when the company has described that job. */
+  job_id?: string | null;
 }
 export const formOf = (vacancy: Pick<Vacancy, 'form'>, settings: Pick<Settings, 'defaults'>): ApplicationForm => vacancy.form ?? settings.defaults.form ?? DEFAULT_FORM;
-export const VACANCY_COLUMNS = 'id,org_id,slug,title,department_id,branch,status,about,languages,steps,onboarding_programme_id,owner_id,recruiter_id,manager_id,headcount,target_date,budget,currency,opened_at,closed_at,created_at,form';
+export const VACANCY_COLUMNS = 'id,org_id,slug,title,department_id,branch,status,about,languages,steps,onboarding_programme_id,owner_id,recruiter_id,manager_id,headcount,target_date,budget,currency,opened_at,closed_at,created_at,form,kind,job_id';
 
 export interface Candidate {
   id: string; org_id: string; vacancy_id: string; name: string | null; phone: string | null; email: string | null; locale: Locale; channel: 'telegram' | 'sms' | 'email';
   source: string; stage: Stage; stage_at: string; access_key: string; recruiter_id: string | null; consent: Record<string, unknown>; support: string | null;
   extra_time_percent: number; erase_after: string | null; erased_at: string | null; created_at: string; profile: Profile | null;
+  job_id?: string | null; department_id?: string | null; lead_id?: string | null; started_on?: string | null; left_on?: string | null;
 }
-export const CANDIDATE_COLUMNS = 'id,org_id,vacancy_id,name,phone,email,locale,channel,source,stage,stage_at,access_key,recruiter_id,consent,support,extra_time_percent,erase_after,erased_at,created_at,profile';
+export const CANDIDATE_COLUMNS = 'id,org_id,vacancy_id,name,phone,email,locale,channel,source,stage,stage_at,access_key,recruiter_id,consent,support,extra_time_percent,erase_after,erased_at,created_at,profile,job_id,department_id,lead_id,started_on,left_on';
 
 export const notFound = (what = 'This') => new CompanyError('not_found', `${what} was not found.`, 404);
 export const changed = () => new CompanyError('changed', 'Someone else just changed this. Reload the page.', 409);
@@ -65,17 +70,25 @@ export const involved = (ctx: Ctx, vacancy: Pick<Vacancy, 'owner_id' | 'recruite
 export const runs = (ctx: Ctx, vacancy: Pick<Vacancy, 'owner_id' | 'recruiter_id'>): boolean =>
   isHr(ctx) || (me(ctx) !== null && [vacancy.owner_id, vacancy.recruiter_id].includes(me(ctx)));
 
+export const isTeam = (vacancy: Pick<Vacancy, 'kind'>): boolean => vacancy.kind === 'team';
+/** People who never applied have no vacancy to name: theirs reads as their job, or the company. */
+export async function asPlace(ctx: Pick<Ctx, 'db'>, vacancy: Vacancy, candidate: Pick<Candidate, 'job_id'>, company: string): Promise<Vacancy> {
+  if (!isTeam(vacancy)) return vacancy;
+  const job = candidate.job_id ? check<{ title: string } | null>(await ctx.db.from('kleon_jobs').select('title').eq('org_id', vacancy.org_id).eq('id', candidate.job_id).maybeSingle()) : null;
+  return { ...vacancy, title: job?.title ?? company, form: { fields: {}, questions: [] } };
+}
+
 export async function vacancyOf(ctx: Ctx, id: string): Promise<Vacancy> {
   const vacancy = await own<Vacancy>(ctx, 'kleon_vacancies', id, VACANCY_COLUMNS, 'This vacancy');
   // Answered like a missing one, so its existence is not given away.
-  if (!involved(ctx, vacancy)) throw notFound('This vacancy');
+  if (isTeam(vacancy) || !involved(ctx, vacancy)) throw notFound('This vacancy');
   return vacancy;
 }
 export async function candidateOf(ctx: Ctx, id: string): Promise<{ candidate: Candidate; vacancy: Vacancy }> {
   const candidate = await own<Candidate>(ctx, 'kleon_candidates', id, CANDIDATE_COLUMNS, 'This applicant');
   const vacancy = await own<Vacancy>(ctx, 'kleon_vacancies', candidate.vacancy_id, VACANCY_COLUMNS, 'This vacancy');
   if (!involved(ctx, vacancy)) throw notFound('This applicant');
-  return { candidate, vacancy };
+  return { candidate, vacancy: await asPlace(ctx, vacancy, candidate, ctx.org!.name) };
 }
 export function refuseErased(candidate: Candidate) {
   if (candidate.erased_at) throw new CompanyError('erased', 'This person\'s data has been erased.', 409);
@@ -84,7 +97,19 @@ export function refuseErased(candidate: Candidate) {
 /** Vacancies this person may open: all for HR, their own otherwise. */
 export async function myVacancies(ctx: Ctx): Promise<Vacancy[]> {
   const rows = await fetchAll<Vacancy>(() => ctx.db.from('kleon_vacancies').select(VACANCY_COLUMNS).eq('org_id', ctx.org!.id).order('created_at', { ascending: false }).order('id'), 2000);
-  return rows.filter((row) => involved(ctx, row));
+  return rows.filter((row) => !isTeam(row) && involved(ctx, row));
+}
+
+/** Everyone this person may look after once they work here: those from their vacancies, and those they lead. */
+export interface Sight { sees: (person: Pick<Candidate, 'vacancy_id' | 'lead_id'>) => boolean; place: (person: Pick<Candidate, 'vacancy_id' | 'job_id'>) => string; vacancies: Map<string, Vacancy> }
+export async function sight(ctx: Ctx): Promise<Sight> {
+  const vacancies = new Map((await fetchAll<Vacancy>(() => ctx.db.from('kleon_vacancies').select(VACANCY_COLUMNS).eq('org_id', ctx.org!.id).order('id'), 5000)).map((row) => [row.id, row]));
+  const jobs = new Map((await fetchAll<{ id: string; title: string }>(() => ctx.db.from('kleon_jobs').select('id,title').eq('org_id', ctx.org!.id).order('id'), 2000)).map((row) => [row.id, row.title]));
+  return {
+    vacancies,
+    sees: (person) => { const vacancy = vacancies.get(person.vacancy_id); return Boolean(vacancy && (involved(ctx, vacancy) || (me(ctx) !== null && person.lead_id === me(ctx)))); },
+    place: (person) => { const vacancy = vacancies.get(person.vacancy_id); return !vacancy ? '' : isTeam(vacancy) ? jobs.get(person.job_id ?? '') ?? '' : vacancy.title; },
+  };
 }
 
 export type Person = Pick<MemberRow, 'id' | 'full_name' | 'email' | 'role'>;

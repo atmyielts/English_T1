@@ -3,7 +3,7 @@
 // {name} {company} {vacancy} {link} {when} {place} {until} {start} {course}
 import type { Locale } from './model.ts';
 
-export const MESSAGE_KINDS = ['applied', 'step_reminder', 'interview_invite', 'interview_moved', 'interview_cancelled', 'interview_reminder', 'update', 'rejected', 'offer', 'offer_reminder', 'contract', 'first_day', 'course', 'answer'] as const;
+export const MESSAGE_KINDS = ['applied', 'step_reminder', 'interview_invite', 'interview_moved', 'interview_cancelled', 'interview_reminder', 'update', 'rejected', 'offer', 'offer_reminder', 'contract', 'first_day', 'course', 'answer', 'welcome', 'check'] as const;
 export type MessageKind = (typeof MESSAGE_KINDS)[number];
 interface Text { subject: string; body: string }
 
@@ -77,6 +77,16 @@ export const TEXTS: Record<MessageKind, Record<Locale, Text>> = {
     en: { subject: 'An answer to your request: {vacancy}', body: 'Hello, {name}! {company} has answered your request. Read the answer on your page: {link}' },
     ru: { subject: 'Ответ на ваше обращение: {vacancy}', body: 'Здравствуйте, {name}! {company} ответила на ваше обращение. Ответ — на вашей странице: {link}' },
     uz: { subject: 'Murojaatingizga javob: {vacancy}', body: 'Assalomu alaykum, {name}! {company} murojaatingizga javob berdi. Javob sahifangizda: {link}' },
+  },
+  welcome: {
+    en: { subject: 'Your page at {company}', body: 'Hello, {name}! {company} has made a personal page for you. Your courses, certificates and skills are there, and it opens without a password: {link}' },
+    ru: { subject: 'Ваша страница в {company}', body: 'Здравствуйте, {name}! {company} создала для вас личную страницу. Там ваши курсы, сертификаты и навыки, пароль не нужен: {link}' },
+    uz: { subject: '{company} kompaniyasidagi sahifangiz', body: 'Assalomu alaykum, {name}! {company} siz uchun shaxsiy sahifa ochdi. Unda kurslaringiz, sertifikatlaringiz va ko‘nikmalaringiz bor, parol kerak emas: {link}' },
+  },
+  check: {
+    en: { subject: 'A few questions from {company}', body: 'Hello, {name}! {company} asks you to answer a few short questions about your work. It takes a few minutes: {link}' },
+    ru: { subject: 'Несколько вопросов от {company}', body: 'Здравствуйте, {name}! {company} просит ответить на несколько коротких вопросов о вашей работе. Это займёт несколько минут: {link}' },
+    uz: { subject: '{company} kompaniyasidan bir necha savol', body: 'Assalomu alaykum, {name}! {company} ishingiz haqida bir necha qisqa savolga javob berishingizni so‘raydi. Bu bir necha daqiqa oladi: {link}' },
   },
 };
 

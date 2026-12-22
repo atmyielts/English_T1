@@ -6,7 +6,8 @@ import { publicBrand } from '../connect/brand.ts';
 import { check, CompanyError, type Ctx, type OrgRow, type Route } from '../types.ts';
 import { isCalendarDate, obj, oneOf, tashkentDay, text, uuid } from '../util.ts';
 import { afterStep, choose, mixed, ownSteps, quizSkills, type Progress, progressRows, saveProgress, setProgress } from './assess.ts';
-import { type Candidate, CANDIDATE_COLUMNS, fetchAll, forIds, myVacancies, notFound, own, rateLimit, record, refuseErased, type Vacancy } from './common.ts';
+import { type Candidate, CANDIDATE_COLUMNS, fetchAll, forIds, involved, isTeam, notFound, own, rateLimit, record, refuseErased, sight, type Vacancy } from './common.ts';
+import { addEvidence } from './evidence.ts';
 import { cleanLearnt, finishLesson, type Learnt, type LearntReport, reportOf } from './learn.ts';
 import { tell } from './messages.ts';
 import { bad, type Block, type CourseItem, type CourseSection, list, type QuestionItem, say, type TestSkill, type Words } from './model.ts';
@@ -163,7 +164,7 @@ async function finishCourse(ctx: Ctx, candidate: Candidate, vacancy: Vacancy, co
 }
 
 type Mine = (ctx: Ctx, key: string) => Promise<{ candidate: Candidate; vacancy: Vacancy; org: OrgRow }>;
-const left = (candidate: Candidate) => ['rejected', 'withdrawn'].includes(candidate.stage);
+const left = (candidate: Candidate) => Boolean(candidate.left_on) || ['rejected', 'withdrawn'].includes(candidate.stage);
 async function quizOf(ctx: Ctx, orgId: string, id: string) {
   const row = check<{ skills: TestSkill[]; minutes: number; intro: Words } | null>(await ctx.db.from('kleon_tests').select('skills,minutes,intro').eq('org_id', orgId).eq('id', id).maybeSingle());
   if (!row) throw new CompanyError('test_not_ready', 'This test is not ready yet. Write to the company.', 409);
@@ -237,7 +238,10 @@ export const learnerRoutes = (mine: Mine): Route[] => [
         const quiz = await quizOf(ctx, candidate.org_id, item.ref), given = obj(input.responses ?? {}), questions = await asked(ctx, candidate.org_id, data.asked);
         const marked = markTest(questions, Object.fromEntries(questions.map((question) => [question.id, cleanResponse(question, given[question.id])])), quiz.skills, 0), passed = marked.band === 'pass';
         await saveProgress(ctx, candidate, key, { tries: (data.tries ?? 0) + 1, percent: marked.percent, best: Math.max(data.best ?? 0, marked.percent), seen: [...data.seen ?? [], ...data.asked].slice(-200) });
-        if (passed) await setProgress(ctx, candidate, key, 'done');
+        if (passed && await setProgress(ctx, candidate, key, 'done')) {
+          const at = ctx.now().toISOString();
+          await addEvidence(ctx, marked.skills.map((skill) => ({ org_id: candidate.org_id, candidate_id: candidate.id, skill: skill.skill, percent: skill.percent, kind: 'quiz', source: `quiz:${key}:${at}`, at })));
+        }
         return { result: { passed, percent: marked.percent, review: marked.questions.map((one) => ({ id: one.id, right: one.ratio === 1, explain: questions.find((question) => question.id === one.id)?.answer.explain ?? null })) }, finished: passed && await finishCourse(ctx, candidate, vacancy, course, place, pieces) };
       }
       if (row?.status !== 'done') {
@@ -277,12 +281,12 @@ export const learnerRoutes = (mine: Mine): Route[] => [
 ];
 
 // ---------- The company's side ----------
-type Who = Pick<Candidate, 'id' | 'vacancy_id' | 'name' | 'stage' | 'erased_at'>;
-const WHO = 'id,vacancy_id,name,stage,erased_at';
+type Who = Pick<Candidate, 'id' | 'vacancy_id' | 'name' | 'stage' | 'erased_at' | 'lead_id' | 'job_id' | 'left_on'>;
+const WHO = 'id,vacancy_id,name,stage,erased_at,lead_id,job_id,left_on';
 async function everyone(ctx: Ctx) {
-  const vacancies = new Map((await myVacancies(ctx)).map((row) => [row.id, row])), places = await fetchAll<Place>(() => ctx.db.from('kleon_places').select(PLACE_COLUMNS).eq('org_id', ctx.org!.id).order('created_at', { ascending: false }).order('id'), 20_000);
+  const view = await sight(ctx), places = await fetchAll<Place>(() => ctx.db.from('kleon_places').select(PLACE_COLUMNS).eq('org_id', ctx.org!.id).order('created_at', { ascending: false }).order('id'), 20_000);
   const people = new Map((await forIds<Who>(ctx, 'kleon_candidates', WHO, 'id', places.map((row) => row.candidate_id))).map((row) => [row.id, row]));
-  return { vacancies, people, places: places.filter((row) => vacancies.has(people.get(row.candidate_id)?.vacancy_id ?? '')) };
+  return { view, people, places: places.filter((row) => { const person = people.get(row.candidate_id); return person && view.sees(person); }) };
 }
 const average = (values: number[]): number | null => values.length ? Math.round(values.reduce((sum, value) => sum + value, 0) / values.length) : null;
 
@@ -291,18 +295,18 @@ export const routes: Route[] = [
     // Who learns what: every place in every course, and the people a course may be given to.
     method: 'GET', path: 'orgs/:org/kleon/learning', access: 'org', allowSuspended: true,
     async handle(ctx) {
-      const { vacancies, people, places } = await everyone(ctx), courses = await fetchAll<Course>(() => ctx.db.from('kleon_courses').select(COURSE_COLUMNS).eq('org_id', ctx.org!.id).order('created_at').order('id'), 2000), known = new Map(courses.map((row) => [row.id, row])), pieces = await piecesOf(ctx, ctx.org!.id, courses), today = tashkentDay(ctx.now());
+      const { view, people, places } = await everyone(ctx), courses = await fetchAll<Course>(() => ctx.db.from('kleon_courses').select(COURSE_COLUMNS).eq('org_id', ctx.org!.id).order('created_at').order('id'), 2000), known = new Map(courses.map((row) => [row.id, row])), pieces = await piecesOf(ctx, ctx.org!.id, courses), today = tashkentDay(ctx.now());
       const progress = await forIds<Pick<Progress, 'id' | 'candidate_id' | 'step_id' | 'status'>>(ctx, 'kleon_progress', 'id,candidate_id,step_id,status', 'candidate_id', places.map((row) => row.candidate_id)), done = new Set(progress.filter((row) => row.status === 'done').map((row) => `${row.candidate_id} ${row.step_id}`));
-      const all = await forIds<Who>(ctx, 'kleon_candidates', WHO, 'vacancy_id', [...vacancies.keys()]);
+      const all = (await fetchAll<Who>(() => ctx.db.from('kleon_candidates').select(WHO).eq('org_id', ctx.org!.id).in('stage', ['contract', 'hired']).order('id'), 20_000)).filter(view.sees);
       return {
         courses: courses.filter((row) => row.status === 'active').map((row) => ({ id: row.id, title: row.title, items: itemsOfCourse(row).length, minutes: minutesOf(row, pieces), certificate: row.certificate, valid_months: row.valid_months })),
-        people: all.filter((row) => ['contract', 'hired'].includes(row.stage) && !row.erased_at).map((row) => ({ id: row.id, name: row.name, vacancy: vacancies.get(row.vacancy_id)!.title })),
+        people: all.filter((row) => !row.erased_at && !row.left_on).map((row) => ({ id: row.id, name: row.name, vacancy: view.place(row) })),
         places: places.flatMap((row) => {
           const course = known.get(row.course_id), person = people.get(row.candidate_id)!;
           if (!course) return [];
           const items = itemsOfCourse(course);
           return [{
-            id: row.id, course_id: row.course_id, candidate_id: row.candidate_id, name: person.name, vacancy: vacancies.get(person.vacancy_id)!.title, stage: person.stage, assigned: row.assigned,
+            id: row.id, course_id: row.course_id, candidate_id: row.candidate_id, name: person.name, vacancy: view.place(person), stage: person.stage, assigned: row.assigned,
             done: row.finished_at ? items.length : items.filter((item) => done.has(`${row.candidate_id} ${itemKey(course.id, item.id)}`)).length, total: items.length,
             due_on: row.due_on, late: Boolean(!row.finished_at && row.due_on && row.due_on < today), started_at: row.started_at, finished_at: row.finished_at, code: row.code, expires_on: row.expires_on, expired: Boolean(row.expires_on && row.expires_on < today),
           }];
@@ -317,10 +321,11 @@ export const routes: Route[] = [
       const input = obj(body), course = await own<Course>(ctx, 'kleon_courses', String(input.course_id ?? ''), COURSE_COLUMNS, 'This course'), ids = [...new Set(list(input.candidate_ids, 'candidate_ids', { min: 1, max: 200 }).map((id) => uuid(id, 'candidate_ids')))], due_on = dueDay(ctx, input.due_on);
       const problems = await courseGaps(ctx, ctx.org!.id, course.id);
       if (problems.length) throw new CompanyError('not_ready', 'This course is missing something.', 409, { problems });
-      const vacancies = new Map((await myVacancies(ctx)).map((row) => [row.id, row])), people = (await forIds<Candidate>(ctx, 'kleon_candidates', CANDIDATE_COLUMNS, 'id', ids)).filter((row) => row.org_id === ctx.org!.id && vacancies.has(row.vacancy_id));
+      const view = await sight(ctx), people = (await forIds<Candidate>(ctx, 'kleon_candidates', CANDIDATE_COLUMNS, 'id', ids)).filter((row) => row.org_id === ctx.org!.id && view.sees(row));
       if (people.length !== ids.length) throw notFound('This person');
       for (const person of people) {
         refuseErased(person);
+        if (person.left_on) throw new CompanyError('wrong_state', 'This person has left the company.', 409);
         if (!['contract', 'hired'].includes(person.stage)) throw new CompanyError('wrong_state', 'Applicants get courses through the steps of their vacancy.', 409);
       }
       let given = 0;
@@ -330,7 +335,7 @@ export const routes: Route[] = [
         check(await ctx.db.from('kleon_places').update({ assigned: true, due_on }).eq('id', place.id));
         if (place.assigned) continue;
         given++;
-        await invite(ctx, person, vacancies.get(person.vacancy_id)!, course);
+        await invite(ctx, person, view.vacancies.get(person.vacancy_id)!, course);
       }
       await ctx.audit('kleon.course_give', course.id, { count: given });
       return { given };
@@ -341,7 +346,7 @@ export const routes: Route[] = [
     method: 'POST', path: 'orgs/:org/kleon/learning/:place', access: 'org', roles: EDITORS,
     async handle(ctx, params, body) {
       const input = obj(body), action = oneOf(input.action, ['again', 'remove'] as const, 'action'), place = await own<Place>(ctx, 'kleon_places', params.place, PLACE_COLUMNS, 'This person');
-      const candidate = await own<Candidate>(ctx, 'kleon_candidates', place.candidate_id, CANDIDATE_COLUMNS), vacancy = (await myVacancies(ctx)).find((row) => row.id === candidate.vacancy_id), course = await own<Course>(ctx, 'kleon_courses', place.course_id, COURSE_COLUMNS, 'This course');
+      const candidate = await own<Candidate>(ctx, 'kleon_candidates', place.candidate_id, CANDIDATE_COLUMNS), view = await sight(ctx), vacancy = view.sees(candidate) ? view.vacancies.get(candidate.vacancy_id) : undefined, course = await own<Course>(ctx, 'kleon_courses', place.course_id, COURSE_COLUMNS, 'This course');
       if (!vacancy) throw notFound('This person');
       refuseErased(candidate);
       if (action === 'remove') {
@@ -362,18 +367,18 @@ export const routes: Route[] = [
     // How a course goes: where people stop, which quiz is hard, who is where.
     method: 'GET', path: 'orgs/:org/kleon/results/courses/:id', access: 'org', roles: EDITORS, allowSuspended: true,
     async handle(ctx, params) {
-      const course = await own<Course>(ctx, 'kleon_courses', params.id, COURSE_COLUMNS, 'This course'), { vacancies, people, places } = await everyone(ctx), here = places.filter((row) => row.course_id === course.id && row.started_at), pieces = await piecesOf(ctx, ctx.org!.id, [course]), total = itemsOfCourse(course).length;
+      const course = await own<Course>(ctx, 'kleon_courses', params.id, COURSE_COLUMNS, 'This course'), { view, people, places } = await everyone(ctx), here = places.filter((row) => row.course_id === course.id && row.started_at), pieces = await piecesOf(ctx, ctx.org!.id, [course]), total = itemsOfCourse(course).length;
       const rows = new Map((await forIds<Progress>(ctx, 'kleon_progress', 'id,candidate_id,step_id,status,data,started_at,finished_at', 'candidate_id', here.map((row) => row.candidate_id))).map((row) => [`${row.candidate_id} ${row.step_id}`, row]));
       const at = (person: string, item: string) => rows.get(`${person} ${itemKey(course.id, item)}`), seconds = (person: string) => itemsOfCourse(course).reduce((sum, item) => sum + ((at(person, item.id)?.data.learnt as Learnt | undefined)?.seconds ?? 0), 0);
       return {
         title: course.title, minutes: minutesOf(course, pieces), started: here.length, finished: here.filter((row) => row.finished_at).length, certificates: here.filter((row) => row.code).length,
-        vacancies: [...vacancies.values()].filter((row) => row.steps.some((step) => step.kind === 'course' && step.ref === course.id)).map((row) => ({ id: row.id, title: row.title })),
+        vacancies: [...view.vacancies.values()].filter((row) => !isTeam(row) && involved(ctx, row) && row.steps.some((step) => step.kind === 'course' && step.ref === course.id)).map((row) => ({ id: row.id, title: row.title })),
         items: course.sections.flatMap((section) => section.items.map((item) => {
           const done = here.flatMap((row) => { const one = at(row.candidate_id, item.id); return one?.status === 'done' ? [one] : []; }), quiz = done.map((row) => (row.data as QuizData).tries ?? 1);
           const right = done.flatMap((row) => { const report = row.data.report as LearntReport | undefined; return report?.checks ? [report.first / report.checks * 100] : []; });
           return { id: item.id, ref: item.ref, kind: item.kind, section: section.title, title: pieces.get(item.ref)?.title ?? {}, done: done.length, first: item.kind === 'quiz' ? average(quiz.map((tries) => tries === 1 ? 100 : 0)) : average(right) };
         })),
-        people: here.map((row) => { const person = people.get(row.candidate_id)!; return { id: person.id, name: person.name, stage: person.stage, vacancy: vacancies.get(person.vacancy_id)!.title, done: row.finished_at ? total : itemsOfCourse(course).filter((item) => at(person.id, item.id)?.status === 'done').length, total, minutes: Math.round(seconds(person.id) / 60), finished_at: row.finished_at, expires_on: row.expires_on }; }),
+        people: here.map((row) => { const person = people.get(row.candidate_id)!; return { id: person.id, name: person.name, stage: person.stage, vacancy: view.place(person), done: row.finished_at ? total : itemsOfCourse(course).filter((item) => at(person.id, item.id)?.status === 'done').length, total, minutes: Math.round(seconds(person.id) / 60), finished_at: row.finished_at, expires_on: row.expires_on }; }),
       };
     },
   },

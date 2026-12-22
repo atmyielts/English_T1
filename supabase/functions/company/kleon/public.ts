@@ -7,7 +7,8 @@ import { email, obj, oneOf, text } from '../util.ts';
 import { afterStep, attemptsOf, attemptView, finishAttempt, nextPage, ownSteps, type Progress, progressRows, recheckKey, saveAttempt, saveProgress, setProgress, settle, startAttempt } from './assess.ts';
 import { courseMinutes, coursesOf, learnerRoutes } from './courses.ts';
 import { CHANNELS, checkRoom, endInterviews, newCandidate, type Request, REQUEST_COLUMNS } from './candidates.ts';
-import { type Candidate, CANDIDATE_COLUMNS, candidateLink, eraseDay, fetchAll, formOf, moveTo, notFound, rateLimit, record, settingsOf, type Vacancy, VACANCY_COLUMNS } from './common.ts';
+import { asPlace, type Candidate, CANDIDATE_COLUMNS, candidateLink, eraseDay, fetchAll, formOf, isTeam, moveTo, notFound, rateLimit, record, settingsOf, type Vacancy, VACANCY_COLUMNS } from './common.ts';
+import { CHECK_STEP } from './evidence.ts';
 import { eventFor, feed, type InterviewRow, loadInterview, moveByCandidate, slotsFor } from './interviews.ts';
 import { cleanLearnt, finishLesson, type Learnt, reportOf } from './learn.ts';
 import { cancelForCandidate, roomMessages, tell } from './messages.ts';
@@ -16,6 +17,7 @@ import { answerOffer, dropOffers, expireOffers, type Offer, OFFER_COLUMNS } from
 import { doItem, ITEM_COLUMNS, itemsOf, itemView, observationsOf, type Plan, PLAN_COLUMNS, type PlanItem } from './onboarding.ts';
 import { takersOf } from './plan.ts';
 import { calendar } from './schedule.ts';
+import { checkRoutes, ownSkills } from './staff.ts';
 import { sourceName } from './vacancies.ts';
 
 /** The version of the notice people agree to. Raised whenever its meaning changes. */
@@ -43,7 +45,7 @@ async function mine(ctx: Ctx, key: string, write = true): Promise<{ candidate: C
   ctx.member = null;
   const candidate = KEY.test(key) ? check<Candidate | null>(await ctx.db.from('kleon_candidates').select(CANDIDATE_COLUMNS).eq('access_key', key).maybeSingle()) : null;
   if (!candidate || candidate.erased_at) throw new CompanyError('link_not_found', 'This link does not work any more. Ask the company for a new one.', 404);
-  const vacancy = check<Vacancy>(await ctx.db.from('kleon_vacancies').select(VACANCY_COLUMNS).eq('id', candidate.vacancy_id).single()), org = await companyOf(ctx, candidate.org_id);
+  const org = await companyOf(ctx, candidate.org_id), vacancy = await asPlace(ctx, check<Vacancy>(await ctx.db.from('kleon_vacancies').select(VACANCY_COLUMNS).eq('id', candidate.vacancy_id).single()), candidate, org.name);
   if (write && !candidate.consent.at) throw new CompanyError('consent_needed', 'Please read and accept the notice first.', 409);
   return { candidate, vacancy, org };
 }
@@ -93,6 +95,7 @@ async function ownItem(ctx: Ctx, candidate: Candidate, id: string): Promise<{ pl
 
 export const routes: Route[] = [
   ...learnerRoutes((ctx, key) => mine(ctx, key)),
+  ...checkRoutes((ctx, key) => mine(ctx, key)),
   {
     // A company's open jobs.
     method: 'GET', path: 'public/kleon/jobs/:company', access: 'public',
@@ -158,9 +161,11 @@ export const routes: Route[] = [
       return {
         company: await faceOf(ctx, org), vacancy: front(vacancy), person: { name: candidate.name, phone: candidate.phone, email: candidate.email, locale: candidate.locale, channel: candidate.channel },
         consented: Boolean(candidate.consent.at), notice: { version: CONSENT_VERSION, retention_months, contact: defaults.privacy_contact ?? null },
+        // Someone the company added itself never applied, so their page has no application on it.
+        added: isTeam(vacancy), left_on: candidate.left_on ?? null, own: await ownSkills(ctx, candidate, vacancy),
         stage: candidate.stage, stage_at: candidate.stage_at, applied_at: candidate.created_at, steps: stepStates(vacancy, progress, await stepTimes(ctx, vacancy)).map((step) => ({ ...step, page: step.course ? courses.some((row) => row.id === step.course && row.started) ? 0 : null : studied.get(step.id)?.learnt?.page ?? null })), courses,
         form: formFor(form, phases), profile: candidate.profile ?? { fields: {}, answers: {} }, missing: unfilled(form, candidate.profile, phases), messages: candidate.consent.at ? await roomMessages(ctx, candidate) : [],
-        results: attempts.filter((row) => row.status === 'marked' && row.result).map((row) => ({ step: row.step_id, supervised: row.supervised, percent: row.result!.percent, level: 'level' in row.result! ? row.result.level : null, skills: row.result!.skills.map((skill) => ({ skill: skill.skill, percent: skill.percent })) })),
+        results: attempts.filter((row) => row.status === 'marked' && row.result && !row.step_id.startsWith(CHECK_STEP)).map((row) => ({ step: row.step_id, supervised: row.supervised, percent: row.result!.percent, level: 'level' in row.result! ? row.result.level : null, skills: row.result!.skills.map((skill) => ({ skill: skill.skill, percent: skill.percent })) })),
         interviews: interviews.map((row) => ({ id: row.id, title: row.title, mode: row.mode, place: row.place, starts_at: row.starts_at, ends_at: row.ends_at, status: row.status, confirmed: Boolean(row.confirmed_at), asked: row.change_request, can_move: row.status === 'scheduled' && row.moves < 2 })),
         offer: offer ? { id: offer.id, position: offer.position, salary: offer.salary, currency: offer.currency, pay_period: offer.pay_period, terms: offer.terms, start_date: offer.start_date, body: offer.body, status: offer.status, expires_at: offer.expires_at, contract_status: offer.contract_status, briefing_on: offer.briefing_on } : null,
         decision: refusal, requests: check<Request[]>(await ctx.db.from('kleon_requests').select(REQUEST_COLUMNS).eq('org_id', org.id).eq('candidate_id', candidate.id).order('created_at', { ascending: false })).map(({ org_id: _org, candidate_id: _candidate, ...row }) => row),
