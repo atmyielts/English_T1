@@ -285,6 +285,24 @@ export async function kleonScenario(h: V2Harness) {
     eq('their results stay without the job', (await org('GET', `staff/${bekzod.id}`)).body.skills.length, 2);
   });
 
+  await area('kleon: a list of applicants, and people kept for the next job', async () => {
+    const people = [{ name: 'Listed One', phone: '+998935550001' }, { name: 'Listed Two', phone: '93 555 00 02', email: 'two@example.uz' }];
+    eq('a list is added at once', (await org('POST', 'applicants', { vacancy_id: K.vacancy, how: 'invited', source: 'olx', people: [...people, { name: 'Again One', phone: '935550001' }] })).body, { added: 2, skipped: ['Again One'] });
+    eq('and not a second time', (await org('POST', 'applicants', { vacancy_id: K.vacancy, people })).body.added, 0);
+    eq('one message each', await sql(`select count(*) from kleon_messages where kind='invited' and candidate_id in (select id from kleon_candidates where name like 'Listed %')`), '2');
+    const [one, key] = (await sql(`select id || ' ' || access_key from kleon_candidates where name='Listed One'`)).split(' '), next = need((await org('POST', 'vacancies', { title: 'The next job' })).body.vacancy?.id, 'the next vacancy');
+    await sql(`update kleon_vacancies set status='open', opened_at=now(), steps=(select steps from kleon_vacancies where id='${K.vacancy}') where id='${next}'`);
+    await org('POST', 'pool', { vacancy_id: next, candidate_ids: [one] }, { expect: 409, label: 'nobody is kept who did not ask' });
+    await me('/consent', { adult: true, consent: true, locale: 'en' }, 200, key);
+    await me('/pool', { on: true }, 200, key); await me('/withdraw', {}, 200, key);
+    eq('kept for the year they agreed to', await sql(`select erase_after = pool_until and pool_until > current_date + 360 from kleon_candidates where id='${one}'`), 't');
+    eq('their page says so', (await me('', undefined, 200, key)).body.pool.months, 12);
+    eq('invited to the next job', (await org('POST', 'pool', { vacancy_id: next, candidate_ids: [one] })).body, { added: 1, skipped: [] });
+    await me('/pool', { on: false }, 200, key);
+    eq('taken back, the usual day counts again', await sql(`select pool_until is null and erase_after < current_date + 360 from kleon_candidates where id='${one}'`), 't');
+    await sql(`delete from kleon_candidates where vacancy_id='${next}' or name like 'Listed %'`); await sql(`delete from kleon_vacancies where id='${next}'`);
+  });
+
   await area('kleon: plans', async () => {
     eq('six plans are on sale', (await call('GET', 'public/kleon/plans')).body.plans?.length, 6);
     eq('a contract covers the workspace', (await org('GET', 'plan')).body.cover?.by, 'contract');

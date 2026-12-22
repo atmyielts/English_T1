@@ -16,6 +16,7 @@ import { useWork, WorkContext } from './parts.tsx';
 
 const Home = lazy(() => import('./Home.tsx'));
 const People = lazy(() => import('./People.tsx')), Person = lazy(() => import('./Person.tsx'));
+const Compare = lazy(() => import('./Compare.tsx')), Poster = lazy(() => import('./Poster.tsx'));
 const Vacancies = lazy(() => import('./Vacancies.tsx')), Vacancy = lazy(() => import('./Vacancy.tsx'));
 const Interviews = lazy(() => import('./Interviews.tsx')), Interview = lazy(() => import('./Interview.tsx'));
 const Team = lazy(() => import('./Team.tsx')), Colleague = lazy(() => import('./Colleague.tsx'));
@@ -26,8 +27,8 @@ const Library = lazy(() => import('./Library.tsx')), Editor = lazy(() => import(
 const Numbers = lazy(() => import('./Numbers.tsx')), Settings = lazy(() => import('./Settings.tsx'));
 
 const AREAS: readonly (readonly [string, (params: Record<string, string>) => ReactNode])[] = [
-  ['people', () => <People/>], ['people/:id', ({ id }) => <Person key={id} id={id}/>],
-  ['vacancies', () => <Vacancies/>], ['vacancies/:id', ({ id }) => <Vacancy key={id} id={id}/>],
+  ['people', () => <People/>], ['people/compare', () => <Compare/>], ['people/:id', ({ id }) => <Person key={id} id={id}/>],
+  ['vacancies', () => <Vacancies/>], ['vacancies/:id', ({ id }) => <Vacancy key={id} id={id}/>], ['vacancies/:id/poster', ({ id }) => <Poster key={id} id={id}/>],
   ['interviews', () => <Interviews/>], ['interviews/:id', ({ id }) => <Interview key={id} id={id}/>],
   ['messages', () => <Messages/>], ['first-days', () => <FirstDays/>], ['first-days/:id', ({ id }) => <Plan key={id} id={id}/>],
   ['team', () => <Team view="people"/>], ['team/map', () => <Team view="map"/>], ['team/jobs', () => <Team view="jobs"/>], ['team/:id', ({ id }) => <Colleague key={id} id={id}/>],

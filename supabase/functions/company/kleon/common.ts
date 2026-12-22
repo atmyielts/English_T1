@@ -47,8 +47,10 @@ export interface Candidate {
   source: string; stage: Stage; stage_at: string; access_key: string; recruiter_id: string | null; consent: Record<string, unknown>; support: string | null;
   extra_time_percent: number; erase_after: string | null; erased_at: string | null; created_at: string; profile: Profile | null;
   job_id?: string | null; department_id?: string | null; lead_id?: string | null; started_on?: string | null; left_on?: string | null;
+  /** They asked the company to keep their details for its next jobs until this day. */
+  pool_until?: string | null;
 }
-export const CANDIDATE_COLUMNS = 'id,org_id,vacancy_id,name,phone,email,locale,channel,source,stage,stage_at,access_key,recruiter_id,consent,support,extra_time_percent,erase_after,erased_at,created_at,profile,job_id,department_id,lead_id,started_on,left_on';
+export const CANDIDATE_COLUMNS = 'id,org_id,vacancy_id,name,phone,email,locale,channel,source,stage,stage_at,access_key,recruiter_id,consent,support,extra_time_percent,erase_after,erased_at,created_at,profile,job_id,department_id,lead_id,started_on,left_on,pool_until';
 
 export const notFound = (what = 'This') => new CompanyError('not_found', `${what} was not found.`, 404);
 export const changed = () => new CompanyError('changed', 'Someone else just changed this. Reload the page.', 409);
@@ -137,11 +139,13 @@ export async function record(ctx: Pick<Ctx, 'db' | 'member' | 'now'>, candidate:
 export async function moveTo(ctx: Ctx, candidate: Candidate, stage: Stage, { erase = null as string | null, data = {} as Record<string, unknown> } = {}): Promise<Candidate> {
   if (candidate.stage === stage) return candidate;
   const at = ctx.now().toISOString();
-  const row = check<Candidate | null>(await ctx.db.from('kleon_candidates').update({ stage, stage_at: at, erase_after: erase }).eq('id', candidate.id).eq('org_id', candidate.org_id).eq('stage', candidate.stage).select(CANDIDATE_COLUMNS).maybeSingle());
+  const row = check<Candidate | null>(await ctx.db.from('kleon_candidates').update({ stage, stage_at: at, erase_after: erase && laterOf(erase, candidate.pool_until) }).eq('id', candidate.id).eq('org_id', candidate.org_id).eq('stage', candidate.stage).select(CANDIDATE_COLUMNS).maybeSingle());
   if (!row) throw changed();
   await record(ctx, row, 'stage', { from: candidate.stage, to: stage, ...data }, true);
   return row;
 }
+/** Someone who asked to be kept is kept until the day they agreed to. */
+export const laterOf = (day: string, other: string | null | undefined): string => other && other > day ? other : day;
 /** The day an unsuccessful applicant's personal data goes. */
 export function eraseDay(now: Date, months: number): string {
   const day = new Date(now);

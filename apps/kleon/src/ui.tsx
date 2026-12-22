@@ -136,7 +136,7 @@ export function Confirm({ title, text, yes, act, close, run }: { title: string; 
 export function Tabs<T extends string>({ label, value, set, items }: { label: string; value: T; set: (value: T) => void; items: readonly (readonly [T, string, number?])[] }) {
   const box = useRef<HTMLDivElement>(null);
   // On a phone the row scrolls sideways: the chosen one is always in view.
-  useEffect(() => { const row = box.current, one = row?.querySelector<HTMLElement>('[aria-pressed="true"]'); if (row && one) row.scrollLeft = one.offsetLeft - (row.clientWidth - one.offsetWidth) / 2; }, [value]);
+  useEffect(() => { const row = box.current, one = row?.querySelector<HTMLElement>('[aria-pressed="true"]'); if (row && one) row.scrollLeft = one.offsetLeft - (row.clientWidth - one.offsetWidth) / 2; }, [value, items.length]);
   return <div ref={box} className="tabs" role="group" aria-label={label}>{items.map(([id, text, count]) => <button type="button" key={id} aria-pressed={id === value} onClick={() => set(id)}>{text}{count ? <b>{count}</b> : null}</button>)}</div>;
 }
 /** What to do when there is nothing here yet. */

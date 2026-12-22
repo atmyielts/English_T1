@@ -64,6 +64,7 @@ function Overview({ id, page, send }: Part) {
     {!over && page.courses.some((row) => !row.finished_at) && <section className="todo"><h2>{t('room.learning')}</h2><ul className="course-cards">{page.courses.filter((row) => !row.finished_at).map((course) => <CourseCard key={course.id} id={id} course={course}/>)}</ul></section>}
     {needed.length > 0 && <section className="todo"><h2>{t('room.skills')}</h2><ul><Todo icon="skills" to={`${at}/skills`} title={t('room.skills.count', { count: needed.filter((row) => row.state === 'ready').length, of: needed.length })} text={needed.filter((row) => row.state !== 'ready').map((row) => code('skill', row.skill)).join(', ')}/></ul></section>}
     {page.decision && <section className="card"><h2>{t('me.reasons')}</h2><Prose text={page.decision.reasons}/><p className="hush">{t('me.reasons.by', { name: page.decision.decided_name ?? page.company?.name ?? '', when: day(page.decision.created_at) })}</p><Ask page={page} send={send}/></section>}
+    {over && <NextJobs page={page} send={send}/>}
     {meet?.confirmed && <Meeting id={id} meet={meet} send={send}/>}
   </>;
 }
@@ -80,6 +81,14 @@ function Steps({ id, page }: Part) {
     })}</ol>
     {page.results.length > 0 && <section className="card"><h2>{t('room.level')}</h2>{page.results.map((row, index) => <div key={index} className="result"><h3>{say(page.steps.find((step) => step.id === row.step)?.title)}{row.supervised && <small>{t('me.results.second')}</small>}<strong>{row.level ? t('me.results.level', { level: row.level.toUpperCase() }) : `${Math.round(row.percent)}%`}</strong></h3><ul>{row.skills.map((skill) => <li key={skill.skill}><span>{code('skill', skill.skill)}</span><meter min={0} max={100} value={skill.percent} aria-label={code('skill', skill.skill)}/><span>{Math.round(skill.percent)}%</span></li>)}</ul></div>)}</section>}
   </>;
+}
+
+/** Their choice, asked once it matters: when this application has ended, or among their own details. */
+function NextJobs({ page, send }: Pick<Part, 'page' | 'send'>) {
+  const { t, day } = useSpeak(), act = useAct(), company = page.company?.name ?? '', until = page.pool?.until;
+  if (!page.pool || page.added || page.stage === 'hired') return null;
+  return <section className="card"><h2>{t('pool.me', { company })}</h2><p>{until ? t('pool.me.on', { company, day: `${day(until)} ${until.slice(0, 4)}` }) : t('pool.me.text', { company })}</p><Trouble act={act}/>
+    <Button tone={until ? 'quiet' : 'main'} disabled={act.busy} onClick={() => void act.run(() => send('pool', { on: !until }))}>{t(until ? 'pool.me.no' : 'pool.me.yes')}</Button></section>;
 }
 
 /** Everything said both ways, newest first. */
@@ -111,6 +120,7 @@ function Details({ id, page, send, leave }: Part & { leave: () => void }) {
       <FormFields heads form={form} value={value} set={touch(setValue)} phases={contract ? ['apply', 'room', 'contract'] : ['apply', 'room']}/>
       <div className="actions"><Button type="submit" tone="main" disabled={act.busy}>{t('ui.save')}</Button><span role="status">{saved && <Tag tone="good">{t('room.saved')}</Tag>}</span></div>
     </Form>}
+    {!over && <NextJobs page={page} send={send}/>}
     <section className="card"><h2>{t('room.privacy')}</h2><p>{t('me.keep')}</p><Copy text={`${location.origin}/c/${id}`} label={t('me.copy')}/><Notice company={company} notice={page.notice} staff={page.added}/>
       <details className="fold"><summary>{t('me.history')}</summary><ol className="history">{page.events.map((event) => <li key={event.id}><time dateTime={event.created_at}>{day(event.created_at)}</time>{event.kind === 'stage' && typeof event.data.to === 'string' ? code('stage', event.data.to) : code('event', event.kind)}</li>)}</ol></details>
       {page.stage !== 'hired' && <Button tone="quiet" onClick={leave}>{t(over ? 'me.erase' : 'me.leave')}</Button>}</section>

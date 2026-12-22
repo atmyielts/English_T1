@@ -3,7 +3,7 @@
 // {name} {company} {vacancy} {link} {when} {place} {until} {start} {course}
 import type { Locale } from './model.ts';
 
-export const MESSAGE_KINDS = ['applied', 'step_reminder', 'interview_invite', 'interview_moved', 'interview_cancelled', 'interview_reminder', 'update', 'rejected', 'offer', 'offer_reminder', 'contract', 'first_day', 'course', 'answer', 'welcome', 'check'] as const;
+export const MESSAGE_KINDS = ['applied', 'step_reminder', 'interview_invite', 'interview_moved', 'interview_cancelled', 'interview_reminder', 'update', 'rejected', 'offer', 'offer_reminder', 'contract', 'first_day', 'course', 'answer', 'welcome', 'check', 'invited'] as const;
 export type MessageKind = (typeof MESSAGE_KINDS)[number];
 interface Text { subject: string; body: string }
 
@@ -77,6 +77,11 @@ export const TEXTS: Record<MessageKind, Record<Locale, Text>> = {
     en: { subject: 'An answer to your request: {vacancy}', body: 'Hello, {name}! {company} has answered your request. Read the answer on your page: {link}' },
     ru: { subject: 'Ответ на ваше обращение: {vacancy}', body: 'Здравствуйте, {name}! {company} ответила на ваше обращение. Ответ — на вашей странице: {link}' },
     uz: { subject: 'Murojaatingizga javob: {vacancy}', body: 'Assalomu alaykum, {name}! {company} murojaatingizga javob berdi. Javob sahifangizda: {link}' },
+  },
+  invited: {
+    en: { subject: 'An invitation to apply: {vacancy}', body: 'Hello, {name}! {company} is looking for people for {vacancy} and invites you to apply. What the job is and the first step are on your page: {link} If it is not for you, you need not do anything.' },
+    ru: { subject: 'Приглашение на вакансию: {vacancy}', body: 'Здравствуйте, {name}! {company} ищет людей на вакансию «{vacancy}» и приглашает вас откликнуться. Что это за работа и с чего начать, написано на вашей странице: {link} Если это вам не подходит, ничего делать не нужно.' },
+    uz: { subject: 'Ishga taklif: {vacancy}', body: 'Assalomu alaykum, {name}! {company} “{vacancy}” lavozimiga odam izlayapti va sizni ariza berishga taklif qiladi. Ish haqida va birinchi qadam sahifangizda: {link} Agar bu sizga mos kelmasa, hech narsa qilish shart emas.' },
   },
   welcome: {
     en: { subject: 'Your page at {company}', body: 'Hello, {name}! {company} has made a personal page for you. Your courses, certificates and skills are there, and it opens without a password: {link}' },

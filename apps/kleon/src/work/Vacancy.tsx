@@ -20,6 +20,7 @@ export default function Vacancy({ id }: { id: string }) {
   if (!read.data) return <Wait of={read}/>;
   const { vacancy: row, problems, approvals, costs, progress, may } = read.data, { about } = row, close = () => setOpen(''), refresh = () => Promise.all([read.reload(), home.reload()]);
   const url = `${location.origin}/j/${row.slug}${source ? `?from=${encodeURIComponent(source)}` : ''}`, live = ['open', 'paused'].includes(row.status), round = approvals.filter((one) => one.round === Math.max(...approvals.map((entry) => entry.round)));
+  const finalists = (['decision', 'interview'] as const).flatMap((stage) => people.data?.candidates.filter((one) => one.stage === stage) ?? []).slice(0, 4).map((one) => one.id);
   const status = (action: string) => act.run(async () => { await call(`vacancies/${id}/status`, 'POST', { action }); await refresh(); });
   const copy = () => act.run(async () => { const made = await call<{ vacancy: Row }>(`vacancies/${id}/copy`, 'POST', {}); navigate(to(`vacancies/${made.vacancy.id}`)); });
   const edit = (what: Open) => may.edit && <Button small onClick={() => setOpen(what)}>{t('ui.edit')}</Button>;
@@ -43,7 +44,7 @@ export default function Vacancy({ id }: { id: string }) {
       <div>
         {row.status === 'open' && <Panel title={t('w.share')}><p className="hint">{t('w.share.text')}</p><div className="w-share">
           <select aria-label={t('w.source')} value={source} onChange={(event) => setSource(event.target.value)}><option value="">{t('w.share.any')}</option>{SOURCES.map((one) => <option key={one} value={one}>{one}</option>)}</select>
-          <p className="w-code">{url}</p><Copy text={url}/><a className="btn small" href={url} target="_blank" rel="noreferrer">{t('w.look')} ↗</a></div></Panel>}
+          <p className="w-code">{url}</p><Copy text={url}/><a className="btn small" href={url} target="_blank" rel="noreferrer">{t('w.look')} ↗</a></div><p><Go small to={to(`vacancies/${id}/poster`)}>{t('post.make')}</Go></p></Panel>}
         <Panel title={t('w.vac.about')} action={edit('about')}>
           <Facts rows={[[t('w.vac.pay'), about.pay_from !== null && about.pay_from !== undefined && `${money(about.pay_from, row.currency)}${about.pay_to ? ` – ${money(about.pay_to, row.currency)}` : ''}`], [t('w.terms.schedule'), about.schedule]]}/>
           {ABOUT.map((field) => say(about[field]) && <div key={field} className="w-about"><h3>{t(`w.about.${field}`)}</h3><Prose text={say(about[field])}/></div>)}
@@ -53,7 +54,7 @@ export default function Vacancy({ id }: { id: string }) {
         <Panel title={t('w.form')} action={edit('form')}><FormSummary form={row.form}/></Panel>
       </div>
       <div>
-        <Panel title={t('w.nav.people')} action={<Link to={to(`people?vacancy=${id}`)}>{t('ui.open')}</Link>}>{people.data && <Bars label={t('w.nav.people')} rows={OPEN_STAGES.map((stage) => ({ key: stage, name: code('stage', stage), value: people.data!.candidates.filter((one) => one.stage === stage).length, to: to(`people?vacancy=${id}&stage=${stage}`) }))}/>}</Panel>
+        <Panel title={t('w.nav.people')} action={<Link to={to(`people?vacancy=${id}`)}>{t('ui.open')}</Link>}>{people.data && <Bars label={t('w.nav.people')} rows={OPEN_STAGES.map((stage) => ({ key: stage, name: code('stage', stage), value: people.data!.candidates.filter((one) => one.stage === stage).length, to: to(`people?vacancy=${id}&stage=${stage}`) }))}/>}{finalists.length > 1 && <p><Go small to={to(`people/compare?ids=${finalists.join(',')}`)}>{t('cmp.finalists')}</Go></p>}</Panel>
         <Panel title={t('w.details')} action={edit('basics')}><Facts rows={[[t('w.vac.owner'), nameOf(row.owner_id)], [t('w.recruiter'), nameOf(row.recruiter_id)], [t('w.vac.manager'), nameOf(row.manager_id)], [t('w.vac.headcount'), String(row.headcount)], [t('w.vac.target'), row.target_date && day(row.target_date)], [t('w.vac.budget'), row.budget !== null && money(row.budget, row.currency)], [t('w.languages'), row.languages.map((one) => code('lang', one)).join(', ')]]}/></Panel>
         {may.edit && <Panel title={t('w.costs')} action={<Button small onClick={() => setOpen('cost')}>{t('ui.add')}</Button>}>
           <p><strong className="w-mean">{money(progress.spent, row.currency)}</strong>{row.budget !== null && <small> {t('w.costs.of', { sum: money(row.budget, row.currency) })}</small>}</p>
