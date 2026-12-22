@@ -19,7 +19,7 @@ export const HEADS: Record<PublicPage, { title: Three; text: Three }> = {
   },
   '/packs': {
     title: ['Ready hiring packs: lessons, tests and interview questions', 'Готовые наборы для найма: уроки, тесты, вопросы собеседования', 'Ishga olish uchun tayyor to‘plamlar: dars, test, suhbat savollari'],
-    text: ['Everything one job needs: lessons, a skills test, an interview guide, an offer letter and a plan for the first days. For a warehouse, a bank branch and a shop.', 'Всё для одной работы: уроки, тест на навыки, план собеседования, письмо с предложением и план первых дней. Для склада, отделения банка и магазина.', 'Bitta ish uchun hammasi: darslar, ko‘nikma testi, suhbat rejasi, taklif xati va birinchi kunlar rejasi. Ombor, bank filiali va do‘kon uchun.'],
+    text: ['Everything one job needs: lessons, a skills test, an interview guide, an offer letter and a plan for the first days. For shops, cafés, hotels, warehouses and more.', 'Всё для одной работы: уроки, тест на навыки, план собеседования, письмо с предложением и план первых дней. Для магазина, кафе, отеля, склада и не только.', 'Bitta ish uchun hammasi: darslar, ko‘nikma testi, suhbat rejasi, taklif xati va birinchi kunlar rejasi. Do‘kon, kafe, mehmonxona, ombor va boshqalar uchun.'],
   },
   '/packs/warehouse': {
     title: ['Warehouse picker: hiring test, training and interview questions', 'Комплектовщик склада: тест, обучение и вопросы для собеседования', 'Ombor yig‘uvchisi: test, o‘qitish va suhbat savollari'],
@@ -32,6 +32,26 @@ export const HEADS: Record<PublicPage, { title: Three; text: Three }> = {
   '/packs/shop': {
     title: ['Shop assistant and cashier: hiring test, training, interview questions', 'Продавец и кассир: тест при приёме, обучение, вопросы собеседования', 'Sotuvchi va kassir: ishga olish testi, o‘qitish, suhbat savollari'],
     text: ['A ready pack for hiring shop staff: lessons on customers and shelf dates, a test on change and real situations, interview questions and a first-days plan.', 'Готовый набор для найма в магазин: уроки о покупателях и сроках годности, тест на сдачу и рабочие ситуации, вопросы для собеседования и план первых дней.', 'Do‘konga xodim olish uchun tayyor to‘plam: xaridor bilan ishlash va muddat darslari, qaytim va ish vaziyatlari testi, suhbat savollari, birinchi kunlar rejasi.'],
+  },
+  '/packs/cafe': {
+    title: ['Waiter and café staff: hiring test, training, interview questions', 'Официант и персонал кафе: тест, обучение, вопросы собеседования', 'Ofitsiant va kafe xodimi: test, o‘qitish, suhbat savollari'],
+    text: ['A ready pack for hiring café staff: lessons on guests and safe food, a wrong-order conversation to practise, a test, interview questions and first days.', 'Готовый набор для найма в кафе: уроки о гостях и безопасной еде, учебный разговор о неверном заказе, тест, вопросы собеседования и план первых дней.', 'Kafega xodim olish uchun tayyor to‘plam: mehmon va xavfsiz taom darslari, noto‘g‘ri buyurtma haqida mashq suhbati, test, suhbat savollari va birinchi kunlar.'],
+  },
+  '/packs/hotel': {
+    title: ['Hotel receptionist: hiring test, training, interview questions', 'Администратор отеля: тест, обучение, вопросы собеседования', 'Mehmonxona administratori: test, o‘qitish, suhbat savollari'],
+    text: ['A ready pack for a hotel front desk: lessons on arrivals and guest privacy, a test on bills and hard moments, interview questions and a first-days plan.', 'Готовый набор для стойки отеля: уроки о заселении и личных данных гостей, тест на счета и трудные ситуации, вопросы собеседования и план первых дней.', 'Mehmonxona qabulxonasi uchun tayyor to‘plam: joylashtirish va mehmon siri darslari, hisob va qiyin vaziyatlar testi, suhbat savollari, birinchi kunlar rejasi.'],
+  },
+  '/packs/courier': {
+    title: ['Courier: hiring test, road safety training, interview questions', 'Курьер: тест при приёме, безопасность в пути, вопросы', 'Kuryer: ishga olish testi, yo‘l xavfsizligi, suhbat savollari'],
+    text: ['A ready pack for hiring couriers: lessons on safe riding and handing over a parcel, a test on change and real situations, interview questions and first days.', 'Готовый набор для найма курьеров: уроки о безопасной езде и передаче посылки, тест на сдачу и рабочие ситуации, вопросы собеседования и план первых дней.', 'Kuryer olish uchun tayyor to‘plam: xavfsiz yurish va posilka topshirish darslari, qaytim va ish vaziyatlari testi, suhbat savollari va birinchi kunlar rejasi.'],
+  },
+  '/packs/calls': {
+    title: ['Call centre operator: hiring test, training, interview questions', 'Оператор колл-центра: тест, обучение, вопросы собеседования', 'Koll-markaz operatori: test, o‘qitish, suhbat savollari'],
+    text: ['A ready pack for hiring call centre staff: lessons on leading a call and protecting data, an angry caller to practise with, a test and interview questions.', 'Готовый набор для колл-центра: уроки о ведении звонка и защите данных, учебный разговор с рассерженным клиентом, тест и вопросы для собеседования.', 'Koll-markazga xodim olish uchun tayyor to‘plam: qo‘ng‘iroq va ma’lumot himoyasi darslari, jahldor mijoz bilan mashq, test va suhbat savollari.'],
+  },
+  '/packs/factory': {
+    title: ['Production line operator: hiring test, safety training, questions', 'Оператор линии: тест при приёме, безопасность, вопросы', 'Liniya operatori: ishga olish testi, xavfsizlik, suhbat savollari'],
+    text: ['A ready pack for hiring production staff: lessons on machine safety and quality, a test on counting and real situations, interview questions and first days.', 'Готовый набор для производства: уроки о безопасности у станка и качестве, тест на счёт и рабочие ситуации, вопросы собеседования и план первых дней.', 'Ishlab chiqarishga xodim olish uchun tayyor to‘plam: stanok xavfsizligi va sifat darslari, sanash va ish vaziyatlari testi, suhbat savollari, birinchi kunlar.'],
   },
   '/english': {
     title: ['English test for hiring: 30 minutes, level A1 to C1', 'Тест английского для кандидатов: 30 минут, уровень от A1 до C1', 'Ishga olish uchun ingliz tili testi: 30 daqiqa, A1 dan C1 gacha'],

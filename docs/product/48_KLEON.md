@@ -496,11 +496,27 @@ Reminders before a certificate runs out; repeat checks that come by themselves w
    - A poster for an open vacancy: one A4 page in any language of the vacancy, with the address of the job set large. No QR code yet: the project keeps QR libraries out of the apps (`scripts/verify-assessment-boundaries.mjs`), and only the owner can decide to change that.
    - An applicant may ask the company to keep their details for its next jobs, for a year. It is their choice on their own page and is taken back there too; then the company's usual day counts again. Only people who asked can be invited, and they agree anew for each job.
    - Code: `kleon/pool.ts`, `Compare.tsx`, `Poster.tsx`, `AddList` in `People.tsx`, migration `20261226090000_company_kleon_hiring.sql`.
-4. **The company's own knowledge.** Lessons and questions drafted from its PDF and Word files, answers from its handbook, practice conversations.
+4. **The company's own knowledge** (built).
+   - A PDF, Word (.docx) or text file is read in the browser; the file itself is never sent. Its text becomes handbook pages or a lesson in the company's own words, every heading a page. With AI it becomes a short lesson or a practice conversation instead. All of it is a draft until a named person approves it.
+   - The handbook stands on the page of everyone who works there, and of nobody else. They ask in their own words, in any of the three languages, and get the company's own passage with the page it stands on. No AI: Kleon looks for the words. When it is not sure, it says so. When it finds nothing, the question goes to a person with one press, and the answer can go into the handbook with one tick.
+   - Questions typed into the handbook are not kept, and the company cannot see who asked what.
+   - A practice conversation: somebody speaks, the learner picks a reply and hears the answer, also to a weak one. It counts as done when the best reply was found every time. Four of them are ready to add: a late order, a return without a receipt, someone shouting, a colleague who comes late.
+   - AI sees only the text the company pastes for a draft: never applicants, employees or the handbook's questions.
+   - Code: `kleon/handbook.ts`, `draftLesson` in `kleon/library.ts`, `work/gather.ts`, `work/Bring.tsx`, `person/Handbook.tsx`, `Talk` in `learn.tsx`, `packs/talks.ts`, migration `20261227090000_company_kleon_handbook.sql`.
 
 Rules of the skills map: a level is the newest result and never an average nobody can explain; a rating needs a name, and the lowest one needs a reason; the employee sees all of it; nothing is decided from it automatically.
 
 ---
+
+### Templates
+
+A company starts from something finished and changes it, not from an empty page.
+
+- **Eight whole jobs:** warehouse, bank branch, shop, café, hotel, courier, call centre, factory. Each has a vacancy, lessons, questions, tests, a course, an interview guide, an offer letter, the hiring steps and the first days, in three languages. They are written in `apps/kleon/src/packs/`; `plain.ts` refuses a line with a language missing.
+- **Eight handbook pages** with places for the company's own answers (hours, names, phones, days). The answers are asked once and go into all three languages. A page with an empty place, `[? …]`, cannot be approved, by one person or in bulk.
+- **Four conversations** to practise.
+
+Everything arrives as a draft. A template is a start and not a company's safety rules: the page says so, and a person approves each part before anyone sees it.
 
 ## 10. Selling it
 

@@ -8,7 +8,7 @@ import { ENOUGH, type Learnt, openParts, stopKey } from '../../../supabase/funct
 import { useSpeak } from './i18n/index.ts';
 import { clockOf, FileView, Film, pictureOf } from './media.tsx';
 import { Link } from './router.tsx';
-import type { Block, Check as CheckOf, Stop, Words } from './types.ts';
+import type { Block, Check as CheckOf, Stop, Turn, Words } from './types.ts';
 import { Button, cx, Dialog, Rich, Tag, Tick, toTop } from './ui.tsx';
 
 export const FRESH: Learnt = { page: 0, seconds: 0, given: {}, watched: {}, said: [], wrote: {} };
@@ -70,6 +70,31 @@ function Cards({ items }: { items: { front: Words; back: Words }[] }) {
   return <ul className="lesson-cards">{items.map((card, index) => { const on = open.has(index); return <li key={index}><button type="button" aria-expanded={on} className={cx(on && 'on')} onClick={() => setOpen((before) => { const next = new Set(before); if (on) next.delete(index); else next.add(index); return next; })}><strong>{say(card.front)}</strong>{on ? <span>{say(card.back)}</span> : <small>{t('lesson.reveal')}</small>}</button></li>; })}</ul>;
 }
 
+/** A conversation, one turn after another. A weak reply gets its answer too, and they try again. */
+function Talk({ block, id, learnt, change }: { block: Extract<Block, { type: 'talk' }>; id: string; learnt: Learnt; change: Change }) {
+  const { t, say } = useSpeak(), [again, setAgain] = useState<Record<string, string[]> | null>(null), last = useRef<HTMLParagraphElement>(null), moved = useRef(false), who = say(block.who);
+  const tries = (turn: Turn) => (again ? again[turn.id] : learnt.given[stopKey(id, turn.id)]) ?? [], solved = (turn: Turn) => tries(turn).at(-1) === turn.correct, now = block.turns.findIndex((turn) => !solved(turn)), over = now < 0, shown = over ? block.turns : block.turns.slice(0, now + 1);
+  const reply = (turn: Turn, option: string) => {
+    moved.current = true;
+    if (again) setAgain({ ...again, [turn.id]: [...tries(turn), option] });
+    else change((before) => { const key = stopKey(id, turn.id); return { ...before, given: { ...before.given, [key]: [...before.given[key] ?? [], option].slice(-8) } }; });
+  };
+  // The chosen reply disappears from the choices, so the eye and the keyboard go to the answer.
+  const count = block.turns.reduce((sum, turn) => sum + tries(turn).length, 0);
+  useEffect(() => { if (!moved.current) return; moved.current = false; last.current?.focus({ preventScroll: true }); last.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, [count]);
+  return <div id={`part-${id}`} className="talk" role="group" aria-label={t('talk.kicker')}>
+    <p className="lesson-kicker">{t('talk.kicker')}</p>{say(block.text) && <p className="talk-scene">{say(block.text)}</p>}
+    <div className="talk-lines" role="log">{shown.map((turn, at) => { const said = tries(turn), text = (option: string) => say(turn.options.find((one) => one.id === option)?.text); return <React.Fragment key={turn.id}>
+      <p className="talk-them"><small>{who}</small>{say(turn.stem)}</p>
+      {said.map((option, index) => { const right = option === turn.correct, back = say(turn.back?.[option]), end = at === shown.length - (over ? 1 : solved(turn) ? 0 : 1) && index === said.length - 1; return <React.Fragment key={index}>
+        <p className={cx('talk-you', right && 'right')} ref={end && !back ? last : undefined} tabIndex={-1}><small>{t('talk.you')} <b aria-hidden="true">{right ? '✓' : '✗'}</b><span className="visually-hidden">{t(right ? 'lesson.right' : 'lesson.wrong')}</span></small>{text(option)}</p>
+        {back && <p className="talk-them" ref={end ? last : undefined} tabIndex={-1}><small>{who}</small>{back}</p>}
+        {right && say(turn.explain) && <p className="talk-why">{say(turn.explain)}</p>}</React.Fragment>; })}</React.Fragment>; })}</div>
+    {over ? <div className="talk-end">{say(block.end) && <p>{say(block.end)}</p>}<Button onClick={() => setAgain({})}>{t('talk.again')}</Button></div>
+      : <div className="lesson-options" role="group" aria-label={t('talk.pick')}><p className="talk-pick">{t(tries(block.turns[now]).length ? 'talk.other' : 'talk.pick')}</p>{block.turns[now].options.filter((option) => !tries(block.turns[now]).includes(option.id)).map((option) => <button key={option.id} type="button" className="q-option" onClick={() => reply(block.turns[now], option.id)}><span>{say(option.text)}</span></button>)}</div>}
+  </div>;
+}
+
 /** `beside`: the course keeps what films say in its own tab, so it is not shown twice. */
 function Part({ block, id, learnt, change, beside }: { block: Block; id: string; learnt: Learnt; change: Change; beside?: boolean }) {
   const { t, say } = useSpeak();
@@ -84,6 +109,7 @@ function Part({ block, id, learnt, change, beside }: { block: Block; id: string;
     case 'cards': return <Cards items={block.items}/>;
     case 'compare': return <div className="lesson-compare">{([['good', block.good, '✓'], ['bad', block.bad, '✗']] as const).map(([side, rows, mark]) => <section key={side} className={side}><h3>{t(side === 'good' ? 'lesson.do' : 'lesson.dont')}</h3><ul>{rows.map((row, index) => <li key={index}><b aria-hidden="true">{mark}</b><span>{say(row)}</span></li>)}</ul></section>)}</div>;
     case 'check': return <Check check={block} id={id} learnt={learnt} change={change}/>;
+    case 'talk': return <Talk block={block} id={id} learnt={learnt} change={change}/>;
     case 'ask': return <div id={`part-${id}`} className="lesson-check"><label><span className="lesson-kicker">{t('lesson.write')}{!block.required && ` · ${t('ui.optional')}`}</span><span className="lesson-ask">{say(block.stem)}</span><textarea rows={5} maxLength={3000} value={learnt.wrote[id] ?? ''} onChange={(event) => { const text = event.target.value; change((before) => ({ ...before, wrote: { ...before.wrote, [id]: text } })); }}/></label><p className="hint">{t('lesson.write.text')}</p></div>;
     default: return null;
   }
@@ -157,7 +183,7 @@ export function LessonPlayer({ title, blocks, minutes, before = FRESH, done: was
     setOver(true); toTop();
   };
 
-  const checks = blocks.flatMap((block, index) => block.type === 'check' ? [{ check: block as CheckOf, id: blockId(block, index) }] : block.type === 'video' ? (block.stops ?? []).map((stop) => ({ check: stop as CheckOf, id: stopKey(blockId(block, index), stop.id) })) : []);
+  const checks = blocks.flatMap((block, index) => block.type === 'check' ? [{ check: block as CheckOf, id: blockId(block, index) }] : block.type === 'video' ? (block.stops ?? []).map((stop) => ({ check: stop as CheckOf, id: stopKey(blockId(block, index), stop.id) })) : block.type === 'talk' ? block.turns.map((turn) => ({ check: turn as CheckOf, id: stopKey(blockId(block, index), turn.id) })) : []);
   const first = checks.filter(({ check, id }) => learnt.given[id]?.[0] === check.correct).length, again = checks.filter(({ id }) => (learnt.given[id]?.length ?? 0) > 1);
   const list = <ol>{pages.map((one, index) => { const seen = done || index <= learnt.page, all = seen && !left(one).length && (done || over || index < at || index < learnt.page); return <li key={index}><button type="button" disabled={!seen} aria-current={index === at && !over ? 'step' : undefined} onClick={() => { setOver(false); go(index); }}><span className={cx('dot', all && 'done')} aria-hidden="true">{all ? '✓' : index + 1}</span><span>{say(one.title) || t('lesson.start')}</span></button></li>; })}</ol>;
   const many = pages.length > 1, side = !many ? undefined : frame ? <div className="pages">{list}</div> : over ? undefined : <><h2>{t('lesson.contents')}</h2>{list}{minutes ? <p className="hush">{t('ui.minutes', { count: minutes })}</p> : null}</>;

@@ -5,7 +5,7 @@ import { type Candidate, changed, colleague, eraseDay, fetchAll, forbidden, form
 import { courseGaps } from './courses.ts';
 import { slugFor } from './library.ts';
 import { requireRoom } from './plan.ts';
-import { amount, cleanAbout, cleanForm, cleanSteps, list, type Locale, LOCALES, type TestSkill } from './model.ts';
+import { amount, cleanAbout, cleanForm, cleanSteps, list, type Locale, LOCALES, type TestSkill, type Words } from './model.ts';
 
 export const CURRENCIES = ['UZS', 'USD', 'EUR', 'RUB', 'KZT'] as const;
 export const day = (value: unknown, field: string): string | null => {
@@ -45,7 +45,7 @@ async function cleanVacancy(ctx: Ctx, body: unknown, before: Vacancy | null) {
   return out;
 }
 
-export interface Problem { code: string; what?: string; need?: number; have?: number }
+export interface Problem { code: string; what?: string; name?: Words; need?: number; have?: number }
 /** What is still missing before applicants can come in. */
 export async function readiness(ctx: Pick<Ctx, 'db'>, vacancy: Vacancy): Promise<Problem[]> {
   const problems: Problem[] = [], about = vacancy.about;
@@ -56,12 +56,12 @@ export async function readiness(ctx: Pick<Ctx, 'db'>, vacancy: Vacancy): Promise
   const refs = (kind: string) => vacancy.steps.filter((step) => step.kind === kind && step.ref);
   for (const step of refs('lesson')) {
     const lesson = check<{ status: string } | null>(await ctx.db.from('kleon_lessons').select('status').eq('org_id', vacancy.org_id).eq('id', step.ref).maybeSingle());
-    if (lesson?.status !== 'approved') problems.push({ code: 'lesson', what: step.title.en ?? step.title.ru ?? step.title.uz });
+    if (lesson?.status !== 'approved') problems.push({ code: 'lesson', what: step.title.en ?? step.title.ru ?? step.title.uz, name: step.title });
   }
   for (const step of refs('course')) problems.push(...await courseGaps(ctx, vacancy.org_id, step.ref));
   for (const step of refs('test')) {
     const test = check<{ status: string; skills: TestSkill[] } | null>(await ctx.db.from('kleon_tests').select('status,skills').eq('org_id', vacancy.org_id).eq('id', step.ref).maybeSingle());
-    if (test?.status !== 'active') { problems.push({ code: 'test', what: step.title.en ?? step.title.ru ?? step.title.uz }); continue; }
+    if (test?.status !== 'active') { problems.push({ code: 'test', what: step.title.en ?? step.title.ru ?? step.title.uz, name: step.title }); continue; }
     const bank = await fetchAll<{ skill: string }>(() => ctx.db.from('kleon_questions').select('id,skill').eq('org_id', vacancy.org_id).eq('status', 'approved').in('skill', test.skills.map((row) => row.skill)).order('id'), 10_000);
     for (const skill of test.skills) {
       const have = bank.filter((row) => row.skill === skill.skill).length;

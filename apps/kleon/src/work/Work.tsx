@@ -23,7 +23,7 @@ const Team = lazy(() => import('./Team.tsx')), Colleague = lazy(() => import('./
 const Learning = lazy(() => import('./Learning.tsx'));
 const Messages = lazy(() => import('./Messages.tsx'));
 const FirstDays = lazy(() => import('./FirstDays.tsx')), Plan = lazy(() => import('./Plan.tsx'));
-const Library = lazy(() => import('./Library.tsx')), Editor = lazy(() => import('./Editor.tsx')), LibraryResults = lazy(() => import('./LibraryResults.tsx'));
+const Library = lazy(() => import('./Library.tsx')), Templates = lazy(() => import('./Packs.tsx')), Editor = lazy(() => import('./Editor.tsx')), LibraryResults = lazy(() => import('./LibraryResults.tsx'));
 const Numbers = lazy(() => import('./Numbers.tsx')), Settings = lazy(() => import('./Settings.tsx'));
 
 const AREAS: readonly (readonly [string, (params: Record<string, string>) => ReactNode])[] = [
@@ -33,7 +33,7 @@ const AREAS: readonly (readonly [string, (params: Record<string, string>) => Rea
   ['messages', () => <Messages/>], ['first-days', () => <FirstDays/>], ['first-days/:id', ({ id }) => <Plan key={id} id={id}/>],
   ['team', () => <Team view="people"/>], ['team/map', () => <Team view="map"/>], ['team/jobs', () => <Team view="jobs"/>], ['team/:id', ({ id }) => <Colleague key={id} id={id}/>],
   ['learning', () => <Learning/>],
-  ['library', () => <Library/>], ['library/:kind/:id/results', ({ kind, id }) => <LibraryResults key={id} kind={kind} id={id}/>], ['library/:kind/:id', ({ kind, id }) => <Editor key={`${kind}/${id}`} kind={kind} id={id}/>],
+  ['library', () => <Library/>], ['library/templates', () => <Templates/>], ['library/:kind/:id/results', ({ kind, id }) => <LibraryResults key={id} kind={kind} id={id}/>], ['library/:kind/:id', ({ kind, id }) => <Editor key={`${kind}/${id}`} kind={kind} id={id}/>],
   ['numbers', () => <Numbers/>], ['settings', () => <Settings/>],
 ];
 

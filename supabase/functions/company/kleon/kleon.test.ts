@@ -234,7 +234,9 @@ Deno.test('kleon: a vacancy opens only when it is ready and approved, and its st
   const world = setup(), { org } = world;
   const { vacancy } = await org('POST', 'library/import', { body: PACK });
   await org('POST', 'library/import', { body: PACK, expect: 409 });
-  const problems = (await org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' }, expect: 409 })).problems.map((row: { code: string }) => row.code);
+  const gaps = (await org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' }, expect: 409 })).problems as { code: string; name?: Record<string, string> }[], problems = gaps.map((row) => row.code);
+  // A manager reads what is missing in their own language.
+  for (const gap of gaps) if (gap.code === 'lesson') assertEquals(Boolean(gap.name && Object.values(gap.name).some(Boolean)), true);
   assertEquals([...new Set(problems)].sort(), ['lesson', 'questions']);
   await org('POST', 'library/approve', { body: { source: PACK.source } });
   await org('PATCH', 'settings', { body: { approvals: { vacancy: [member(3), member(1)] } } });
@@ -357,9 +359,10 @@ Deno.test('kleon: content is checked the same way wherever it comes from', () =>
 });
 
 Deno.test('kleon: every starter pack can be added, approved and opened', async () => {
-  const { inLanguage } = await import('../../../../apps/kleon/src/packs/make.ts'), { PACKS } = await import('../../../../apps/kleon/src/packs/counts.ts');
-  for (const name of ['warehouse', 'bank', 'shop']) for (const locale of ['en', 'ru', 'uz'] as const) {
+  const { inLanguage } = await import('../../../../apps/kleon/src/packs/make.ts'), { PACKS } = await import('../../../../apps/kleon/src/packs/counts.ts'), { sourceOf } = await import('../../../../apps/kleon/src/packs/load.ts');
+  for (const { id: name } of PACKS) for (const locale of ['en', 'ru', 'uz'] as const) {
     const { org } = setup(), pack = inLanguage((await import(`../../../../apps/kleon/src/packs/${name}.ts`)).default, locale) as typeof PACK;
+    assertEquals(pack.source, sourceOf(name)); // The Templates page knows by this name what is already there.
     const { vacancy, counts } = await org('POST', 'library/import', { body: pack });
     // The site says how much is in each pack; it must stay true.
     const said = PACKS.find(({ id }) => id === name)!, first = pack.programmes.find(({ kind }) => kind === 'onboarding')!;

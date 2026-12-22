@@ -3,7 +3,7 @@
 import React from 'react';
 import { useSpeak } from '../i18n/index.ts';
 import { Wordmark } from '../mark.tsx';
-import { Go } from '../ui.tsx';
+import { Actions, Go } from '../ui.tsx';
 import { Deck } from './Deck.tsx';
 import { Doors, Duo } from './pages.tsx';
 import { Path, SCENES } from './scenes.tsx';
@@ -29,7 +29,7 @@ export function Landing() {
       <ol>{SCENES.map((Scene, index) => { const step = (index + 1) as 1 | 2 | 3 | 4 | 5 | 6; return <li key={step} className="stage"><div className={`tone${index % 2}`}><div className="stage-say"><span aria-hidden="true">{step} / 6</span><h3>{t(`site.s${step}`)}</h3><p>{t(`site.s${step}.text`)}</p></div><Scene/></div></li>; })}</ol>
       <Go to="/how" tone="main" arrow className="how-more">{t('home.how.more')}</Go>
     </section>
-    <section className="block" aria-labelledby="packs-title"><h2 id="packs-title" data-rise>{t('home.packs')}</h2><Doors/></section>
+    <section className="block" aria-labelledby="packs-title"><h2 id="packs-title" data-rise>{t('home.packs')}</h2><Doors only={4}/><Actions><Go to="/packs" arrow>{t('packs.all')}</Go></Actions></section>
     <Try/>
     <Duo/>
   </Shell>;

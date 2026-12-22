@@ -3,24 +3,24 @@
 import React, { use } from 'react';
 import { useSpeak, type Key } from '../i18n/index.ts';
 import { PACKS } from '../packs/counts.ts';
+import { LOAD, type PackId } from '../packs/load.ts';
 import type { T } from '../packs/make.ts';
 import { Link } from '../router.tsx';
 import type { Words } from '../types.ts';
-import { Go } from '../ui.tsx';
+import { Actions, Go } from '../ui.tsx';
 import { Desk, SCENES } from './scenes.tsx';
 import { Head, Shell, useStart } from './Shell.tsx';
 import { Asked } from './Asked.tsx';
-import { Try } from './Try.tsx';
+import { Try, type PackQuestion } from './Try.tsx';
 
 const SIX = [1, 2, 3, 4, 5, 6] as const, key = (text: string) => text as Key;
 const Arrow = () => <svg className="door-arrow" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" strokeWidth="1.8"/></svg>;
 
-type PackId = typeof PACKS[number]['id'];
 
-/** The three jobs as large lines to walk into. */
-export function Doors({ except }: { except?: string }) {
+/** The jobs as large lines to walk into. */
+export function Doors({ except, only }: { except?: string; only?: number }) {
   const { t } = useSpeak();
-  return <ul className="big-doors">{PACKS.filter(({ id }) => id !== except).map(({ id, lessons, questions, days }) => <li key={id}><i aria-hidden="true"/><Link to={`/packs/${id}`}><b>{t(`packs.${id}`)}</b><span>{t('packs.count', { lessons, questions, days })}</span><Arrow/></Link></li>)}</ul>;
+  return <ul className="big-doors">{PACKS.filter(({ id }) => id !== except).slice(0, only).map(({ id, lessons, questions, days }) => <li key={id}><i aria-hidden="true"/><Link to={`/packs/${id}`}><b>{t(`packs.${id}`)}</b><span>{t('packs.count', { lessons, questions, days })}</span><Arrow/></Link></li>)}</ul>;
 }
 export function Duo() {
   const { t } = useSpeak();
@@ -45,22 +45,22 @@ export function Packs() {
   return <Shell>
     <Head title={t('packs.title')} lead={t('packs.lead')}/>
     <section className="block tight"><Doors/></section>
+    <section className="block three more-packs" data-ground="dark">{(['talks', 'book', 'yours'] as const).map((id) => <div key={id} data-fade><h2>{t(`packs.also.${id}`)}</h2><p>{t(`packs.also.${id}.text`)}</p></div>)}</section>
     <section className="block" aria-labelledby="own-title" data-ground="tint"><h2 id="own-title" data-rise>{t('packs.own')}</h2><ol className="four">{([1, 2, 3, 4] as const).map((step) => <li key={step} data-fade><b aria-hidden="true">{step}</b><p>{t(`packs.own.${step}`)}</p></li>)}</ol></section>
     <section className="block word"><p data-fill>{t('packs.care')}</p></section>
   </Shell>;
 }
 
-const LOADERS: Record<PackId, () => Promise<{ default: unknown }>> = { warehouse: () => import('../packs/warehouse.ts'), bank: () => import('../packs/bank.ts'), shop: () => import('../packs/shop.ts') };
 interface Own { line: T }
 interface PackView {
-  lessons: { title: Words; minutes: number }[];
+  lessons: { title: Words; minutes: number }[]; questions: PackQuestion[];
   tests: { title: Words; minutes: number; skills: { count: number }[] }[];
   interviews: { name: Own; minutes: number; competencies: { id: string; name: Own; question: Own }[] }[];
   programmes: { kind: string; items: { id: string; title: Words; day?: number }[] }[];
   vacancy: { title: Own; about: { summary: Words } };
 }
 const opened = new Map<string, Promise<PackView>>();
-const contents = (id: PackId) => { let pack = opened.get(id); if (!pack) { pack = LOADERS[id]().then((module) => module.default as PackView); pack.catch(() => opened.delete(id)); opened.set(id, pack); } return pack; };
+const contents = (id: PackId) => { let pack = opened.get(id); if (!pack) { pack = LOAD[id]().then((module) => module.default as PackView); pack.catch(() => opened.delete(id)); opened.set(id, pack); } return pack; };
 export function Pack({ id }: { id: string }) {
   const { t, say, locale } = useSpeak(), start = useStart(), at = PACKS.findIndex((pack) => pack.id === id), pack = use(contents(id as PackId));
   const own = ({ line }: Own) => line[locale === 'en' ? 0 : locale === 'ru' ? 1 : 2], [test] = pack.tests, [talk] = pack.interviews, days = pack.programmes.find(({ kind }) => kind === 'onboarding')!.items;
@@ -72,8 +72,8 @@ export function Pack({ id }: { id: string }) {
       <div className="inside-card" data-fade><h2>{t('pack.meet')}</h2><ul>{talk.competencies.map((one) => <li key={one.id}><span>{own(one.name)}<small>{own(one.question)}</small></span></li>)}</ul></div>
       <div className="inside-card" data-fade><h2>{t('pack.days')}</h2><ul>{days.map((item) => <li key={item.id}><span>{say(item.title)}</span>{item.day && <em>{t('pack.day', { n: item.day })}</em>}</li>)}</ul></div>
     </section>
-    <Try only={at as 0 | 1 | 2}/>
-    <section className="block" aria-labelledby="others-title"><h2 id="others-title" data-rise>{t('pack.others')}</h2><Doors except={id}/></section>
+    {at < 3 ? <Try only={at as 0 | 1 | 2}/> : <Try from={pack.questions.find(({ type }) => type === 'single_choice')}/>}
+    <section className="block" aria-labelledby="others-title"><h2 id="others-title" data-rise>{t('pack.others')}</h2><Doors except={id} only={4}/><Actions><Go to="/packs" arrow>{t('packs.all')}</Go></Actions></section>
   </Shell>;
 }
 

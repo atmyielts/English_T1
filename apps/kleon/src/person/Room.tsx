@@ -16,10 +16,11 @@ import { Button, Choose, Confirm, Copy, cx, Empty, Form, Go, Input, LOCALES, Pro
 import { Icon, type IconName } from '../work/icons.tsx';
 import { FormFields, NOTHING, outgoing } from './Form.tsx';
 import { Foot, Notice } from './Job.tsx';
+import { Handbook } from './Handbook.tsx';
 import { checkLink, Skills } from './Skills.tsx';
 import { Ask, Days, Meeting, Now, OfferCard, post, type Post, stepLink } from './Me.tsx';
 
-type Section = '' | 'steps' | 'learning' | 'skills' | 'interviews' | 'offer' | 'days' | 'messages' | 'details';
+type Section = '' | 'steps' | 'learning' | 'skills' | 'handbook' | 'interviews' | 'offer' | 'days' | 'messages' | 'details';
 interface Part { id: string; page: PersonPage; send: Post; reload: () => Promise<void> }
 const ahead = (row: PersonPage['interviews'][number]) => row.status === 'scheduled' && Date.parse(row.ends_at) > Date.now();
 const unread = (page: PersonPage) => page.messages.filter((row) => !row.read).length;
@@ -63,6 +64,7 @@ function Overview({ id, page, send }: Part) {
     <section className="todo"><h2>{t('room.todo')}</h2>{things.length ? <ul>{things}</ul> : <p className="hush">{t('room.todo.none')}</p>}</section>
     {!over && page.courses.some((row) => !row.finished_at) && <section className="todo"><h2>{t('room.learning')}</h2><ul className="course-cards">{page.courses.filter((row) => !row.finished_at).map((course) => <CourseCard key={course.id} id={id} course={course}/>)}</ul></section>}
     {needed.length > 0 && <section className="todo"><h2>{t('room.skills')}</h2><ul><Todo icon="skills" to={`${at}/skills`} title={t('room.skills.count', { count: needed.filter((row) => row.state === 'ready').length, of: needed.length })} text={needed.filter((row) => row.state !== 'ready').map((row) => code('skill', row.skill)).join(', ')}/></ul></section>}
+    {Boolean(page.handbook) && !over && <section className="todo"><h2>{t('book.title')}</h2><ul><Todo icon="book" to={`${at}/handbook`} title={t('book.lead.short')} text={t('book.ask')}/></ul></section>}
     {page.decision && <section className="card"><h2>{t('me.reasons')}</h2><Prose text={page.decision.reasons}/><p className="hush">{t('me.reasons.by', { name: page.decision.decided_name ?? page.company?.name ?? '', when: day(page.decision.created_at) })}</p><Ask page={page} send={send}/></section>}
     {over && <NextJobs page={page} send={send}/>}
     {meet?.confirmed && <Meeting id={id} meet={meet} send={send}/>}
@@ -129,7 +131,7 @@ function Details({ id, page, send, leave }: Part & { leave: () => void }) {
 
 const NAMES: Record<Exclude<Section, ''> | 'home', readonly [long: Key, short: Key, icon: IconName]> = {
   home: ['room.home', 'room.home', 'home'], steps: ['room.steps', 'room.steps.short', 'steps'], learning: ['room.learning', 'room.learning', 'learning'], interviews: ['room.meets', 'room.meets.short', 'interviews'], offer: ['room.offer', 'room.offer.short', 'offer'],
-  skills: ['room.skills', 'room.skills.short', 'skills'], days: ['room.days', 'room.days', 'days'], messages: ['room.messages', 'room.messages', 'messages'], details: ['room.details', 'room.details.short', 'person'],
+  skills: ['room.skills', 'room.skills.short', 'skills'], handbook: ['room.book', 'room.book', 'book'], days: ['room.days', 'room.days', 'days'], messages: ['room.messages', 'room.messages', 'messages'], details: ['room.details', 'room.details.short', 'person'],
 };
 
 export default function Room({ id, section }: { id: string; section: string }) {
@@ -146,7 +148,7 @@ export default function Room({ id, section }: { id: string; section: string }) {
   const send: Post = async (path, body) => { await post(id, path, body); await page.reload(); };
   const places = useMemo(() => {
     if (!data) return [];
-    const all: (Section | false)[] = ['', Boolean(data.plan) && 'days', data.steps.length > 0 && 'steps', data.courses.length > 0 && 'learning', data.own.skills.length + data.own.checks.length + (data.own.reviews?.length ?? 0) > 0 && 'skills', Boolean(data.offer) && 'offer', !data.added && 'interviews', 'messages', 'details'];
+    const all: (Section | false)[] = ['', Boolean(data.plan) && 'days', data.steps.length > 0 && 'steps', data.courses.length > 0 && 'learning', data.own.skills.length + data.own.checks.length + (data.own.reviews?.length ?? 0) > 0 && 'skills', Boolean(data.handbook) && 'handbook', Boolean(data.offer) && 'offer', !data.added && 'interviews', 'messages', 'details'];
     return all.filter((one): one is Section => one !== false);
   }, [data]);
   // A phone has room for five. What steps back there is still one tap away on the overview.
@@ -163,7 +165,7 @@ export default function Room({ id, section }: { id: string; section: string }) {
     <div className="room-body">
       <aside className="room-side"><p><strong>{data.person.name}</strong><small>{data.vacancy.title}</small></p><nav aria-label={t('room.menu')}>{places.map((one) => link(one, false))}</nav></aside>
       <main id="main" className={cx('room-main', !here && 'home')}>
-        {here === 'steps' ? <Steps {...part}/> : here === 'learning' ? <Learning {...part}/> : here === 'skills' ? <Skills id={id} page={data}/> : here === 'messages' ? <Messages {...part}/> : here === 'details' ? <Details {...part} leave={() => { act.clear(); setErase(false); setLeaving(over ? 'erase' : 'leave'); }}/>
+        {here === 'steps' ? <Steps {...part}/> : here === 'learning' ? <Learning {...part}/> : here === 'skills' ? <Skills id={id} page={data}/> : here === 'handbook' ? <Handbook id={id} page={data} send={send}/> : here === 'messages' ? <Messages {...part}/> : here === 'details' ? <Details {...part} leave={() => { act.clear(); setErase(false); setLeaving(over ? 'erase' : 'leave'); }}/>
           : here === 'offer' && data.offer ? <><h1>{t('room.offer')}</h1><OfferCard offer={data.offer} send={send}/></> : here === 'days' && data.plan ? <Days id={id} plan={data.plan} reload={page.reload} send={send}/>
           : here === 'interviews' ? <><h1>{t('room.meets')}</h1>{data.interviews.length ? [...data.interviews].sort((a, b) => Number(ahead(b)) - Number(ahead(a))).map((meet) => <Meeting key={meet.id} id={id} meet={meet} send={send}/>) : <p className="room-lead">{t('room.meets.none')}</p>}</> : <Overview {...part}/>}
       </main>

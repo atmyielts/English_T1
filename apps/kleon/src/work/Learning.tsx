@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import { useLength } from '../course.tsx';
 import { useSpeak } from '../i18n/index.ts';
 import { Link, navigate, useLocation } from '../router.tsx';
-import type { LearningPage, PlaceRow } from '../types.ts';
+import type { LearningPage, PlaceRow, Problem } from '../types.ts';
 import { Actions, Button, Choose, Confirm, Dialog, Empty, Form, Go, Input, Tabs, Tag, Tick, today, useAct, Wait } from '../ui.tsx';
 import { Page, Progress, useRead, useWork } from './parts.tsx';
 
@@ -38,7 +38,7 @@ export default function Learning() {
 }
 
 function Give({ data, first, close, done, length }: { data: LearningPage; first: string; close: () => void; done: () => Promise<void>; length: (minutes: number) => string }) {
-  const { t, say, code } = useSpeak(), { call } = useWork(), act = useAct(), [course, setCourse] = useState(first || (data.courses.length === 1 ? data.courses[0].id : '')), [who, setWho] = useState<string[]>([]), [due, setDue] = useState(''), [problems, setProblems] = useState<{ code: string; what?: string; need?: number; have?: number }[]>([]);
+  const { t, say, code } = useSpeak(), { call } = useWork(), act = useAct(), [course, setCourse] = useState(first || (data.courses.length === 1 ? data.courses[0].id : '')), [who, setWho] = useState<string[]>([]), [due, setDue] = useState(''), [problems, setProblems] = useState<Problem[]>([]);
   // Whoever already has this course is not offered it twice.
   const has = new Set(data.places.filter((row) => row.course_id === course && (row.assigned || row.finished_at)).map((row) => row.candidate_id)), people = data.people.filter((row) => !has.has(row.id)), all = people.length > 0 && people.every((row) => who.includes(row.id));
   return <Dialog title={t('w.learn.give')} close={close}>{!data.people.length ? <p>{t('w.learn.who.none')}</p> : <Form act={act} onSubmit={async () => { setProblems([]); try { await call('learning', 'POST', { course_id: course, candidate_ids: who.filter((id) => people.some((row) => row.id === id)), due_on: due || null }); } catch (cause) { const details = (cause as { details?: { problems?: typeof problems } }).details; if (details?.problems) setProblems(details.problems); throw cause; } await done(); close(); }}>
@@ -46,7 +46,7 @@ function Give({ data, first, close, done, length }: { data: LearningPage; first:
     <Choose wide name="course_id" label={t('w.learn.course')} value={course} set={setCourse} empty={t('w.choose')} options={data.courses.map((row) => [row.id, `${say(row.title)} (${length(row.minutes)})`] as const)}/>
     <fieldset className="field wide w-people"><legend className="label">{t('w.learn.who')}</legend>{people.length > 1 && <Tick checked={all} set={(on) => setWho(on ? people.map((row) => row.id) : [])}>{t('w.learn.all_people')}</Tick>}<div>{people.map((row) => <label key={row.id}><input type="checkbox" checked={who.includes(row.id)} onChange={(event) => setWho(event.target.checked ? [...who, row.id] : who.filter((id) => id !== row.id))}/><span>{row.name}<small>{row.vacancy}</small></span></label>)}</div>{!people.length && <span className="hint">{t('w.learn.who.none')}</span>}</fieldset>
     <Input name="due_on" type="date" min={today()} label={t('w.learn.due')} hint={t('ui.optional')} value={due} set={setDue}/>
-    {problems.length > 0 && <ul className="dots wide">{problems.map((row, index) => <li key={index}>{t(`missing.${row.code}` as 'missing.lesson', { what: row.code === 'questions' ? code('skill', row.what) : row.what ?? '', need: row.need ?? 0, have: row.have ?? 0 })}</li>)}</ul>}
+    {problems.length > 0 && <ul className="dots wide">{problems.map((row, index) => <li key={index}>{t(`missing.${row.code}` as 'missing.lesson', { what: row.code === 'questions' ? code('skill', row.what) : say(row.name) || (row.what ?? ''), need: row.need ?? 0, have: row.have ?? 0 })}</li>)}</ul>}
     <Actions><Button type="submit" tone="main" disabled={act.busy || !course || !who.length}>{t('w.learn.give')}</Button><Button onClick={close}>{t('ui.cancel')}</Button></Actions></Form>}</Dialog>;
 }
 function Again({ row, close, done }: { row: PlaceRow; close: () => void; done: () => Promise<void> }) {

@@ -10,6 +10,7 @@ import { CHANNELS, checkRoom, endInterviews, newCandidate, type Request, REQUEST
 import { asPlace, type Candidate, CANDIDATE_COLUMNS, candidateLink, eraseDay, fetchAll, formOf, isTeam, laterOf, moveTo, notFound, rateLimit, record, settingsOf, type Vacancy, VACANCY_COLUMNS } from './common.ts';
 import { CHECK_STEP } from './evidence.ts';
 import { eventFor, feed, type InterviewRow, loadInterview, moveByCandidate, slotsFor } from './interviews.ts';
+import { handbookOf, handbookSize, search } from './handbook.ts';
 import { cleanLearnt, finishLesson, type Learnt, reportOf } from './learn.ts';
 import { cancelForCandidate, roomMessages, tell } from './messages.ts';
 import { type ApplicationForm, bad, type Block, cleanProfile, FORM_PHASES, type FormPhase, type HiringStep, LOCALES, OPEN_STAGES, phone, type TestSkill, unfilled, type Words } from './model.ts';
@@ -164,7 +165,7 @@ export const routes: Route[] = [
         consented: Boolean(candidate.consent.at), notice: { version: CONSENT_VERSION, retention_months, contact: defaults.privacy_contact ?? null },
         // Someone the company added itself never applied, so their page has no application on it.
         pool: { until: candidate.pool_until ?? null, months: POOL_MONTHS },
-        added: isTeam(vacancy), left_on: candidate.left_on ?? null, own: await ownSkills(ctx, candidate, vacancy),
+        added: isTeam(vacancy), left_on: candidate.left_on ?? null, own: await ownSkills(ctx, candidate, vacancy), handbook: await handbookSize(ctx, candidate),
         stage: candidate.stage, stage_at: candidate.stage_at, applied_at: candidate.created_at, steps: stepStates(vacancy, progress, await stepTimes(ctx, vacancy)).map((step) => ({ ...step, page: step.course ? courses.some((row) => row.id === step.course && row.started) ? 0 : null : studied.get(step.id)?.learnt?.page ?? null })), courses,
         form: formFor(form, phases), profile: candidate.profile ?? { fields: {}, answers: {} }, missing: unfilled(form, candidate.profile, phases), messages: candidate.consent.at ? await roomMessages(ctx, candidate) : [],
         results: attempts.filter((row) => row.status === 'marked' && row.result && !row.step_id.startsWith(CHECK_STEP)).map((row) => ({ step: row.step_id, supervised: row.supervised, percent: row.result!.percent, level: 'level' in row.result! ? row.result.level : null, skills: row.result!.skills.map((skill) => ({ skill: skill.skill, percent: skill.percent })) })),
@@ -311,6 +312,26 @@ export const routes: Route[] = [
       still(candidate);
       await answerOffer(ctx, candidate, vacancy, params.offer, oneOf(input.answer, ['accept', 'decline'] as const, 'answer') === 'accept', text(input.note, 'note', { max: 1000, optional: true }));
       return { ok: true };
+    },
+  },
+  {
+    // The company's handbook, for the people who work there: its pages, or one of them.
+    method: 'GET', path: 'public/kleon/me/:key/handbook', access: 'public',
+    async handle(ctx, params, _body, query) {
+      const { candidate } = await mine(ctx, params.key), all = await handbookOf(ctx, candidate), wanted = query.get('page');
+      if (!wanted) return { articles: all.map(({ id, title, updated_at }) => ({ id, title, updated_at })) };
+      const article = all.find((row) => row.id === wanted);
+      if (!article) throw notFound('This page');
+      return { article };
+    },
+  },
+  {
+    // A question in their own words. The answer is the company's own passage, or nothing. The
+    // question is not kept: who asks what is nobody's business.
+    method: 'POST', path: 'public/kleon/me/:key/handbook', access: 'public',
+    async handle(ctx, params, body) {
+      const { candidate } = await mine(ctx, params.key), input = obj(body), question = text(input.question, 'question', { min: 2, max: 300 })!;
+      return { found: search(await handbookOf(ctx, candidate), question, oneOf(input.locale, LOCALES, 'locale', candidate.locale)) };
     },
   },
   {

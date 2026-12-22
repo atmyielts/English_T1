@@ -47,13 +47,14 @@ export async function courseMinutes(ctx: Pick<Ctx, 'db'>, orgId: string, id: str
   return course ? minutesOf(course, await piecesOf(ctx, orgId, [course])) : 0;
 }
 
-export interface Gap { code: string; what?: string; need?: number; have?: number }
+/** `name`: the lesson, test or course in every language it has; `what` stays for pages that are older than this. */
+export interface Gap { code: string; what?: string; name?: Words; need?: number; have?: number }
 /** What still has to be approved or written before anyone may be sent to this course. */
 export async function courseGaps(ctx: Pick<Ctx, 'db'>, orgId: string, id: string | null): Promise<Gap[]> {
   const course = await courseOf(ctx, orgId, id);
-  if (course?.status !== 'active') return [{ code: 'course', ...(course ? { what: say(course.title, 'en') } : {}) }];
+  if (course?.status !== 'active') return [{ code: 'course', ...(course ? { what: say(course.title, 'en'), name: course.title } : {}) }];
   const pieces = await piecesOf(ctx, orgId, [course]), out: Gap[] = [], need = new Map<string, number>(), items = itemsOfCourse(course);
-  for (const item of items) if (!pieces.get(item.ref)?.ready) out.push({ code: item.kind === 'lesson' ? 'lesson' : 'test', what: say(pieces.get(item.ref)?.title ?? course.title, 'en') });
+  for (const item of items) if (!pieces.get(item.ref)?.ready) out.push({ code: item.kind === 'lesson' ? 'lesson' : 'test', what: say(pieces.get(item.ref)?.title ?? course.title, 'en'), name: pieces.get(item.ref)?.title ?? course.title });
   const quizzes = [...new Set(items.filter((item) => item.kind === 'quiz').map((item) => item.ref))];
   const tests = quizzes.length ? check<{ skills: TestSkill[] }[]>(await ctx.db.from('kleon_tests').select('id,skills').eq('org_id', orgId).in('id', quizzes)) : [], marked = await quizSkills(ctx, orgId, tests);
   for (const test of tests) for (const skill of marked(test.skills)) need.set(skill.skill, Math.max(need.get(skill.skill) ?? 0, skill.count));

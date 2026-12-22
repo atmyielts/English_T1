@@ -6,6 +6,7 @@ import { catalogs, useSpeak } from './i18n/index.ts';
 import { matchPath, useLocation } from './router.tsx';
 import { SessionProvider } from './session.tsx';
 import { Button, Go } from './ui.tsx';
+import { PACKS } from './packs/counts.ts';
 
 // Applicants on a phone never download the workspace, and the other way round.
 // The site is one download, so going from page to page never waits.
@@ -22,7 +23,7 @@ const Course = lazy(() => import('./person/Course.tsx')), Certificate = lazy(() 
 const Work = lazy(() => import('./work/Work.tsx'));
 
 const PAGES: readonly (readonly [string, (params: Record<string, string>) => ReactNode])[] = [
-  ['/', () => <Landing/>], ['/how', () => <How/>], ['/packs', () => <Packs/>], ['/packs/:id', ({ id }) => ['warehouse', 'bank', 'shop'].includes(id) ? <Pack key={id} id={id}/> : null],
+  ['/', () => <Landing/>], ['/how', () => <How/>], ['/packs', () => <Packs/>], ['/packs/:id', ({ id }) => PACKS.some((pack) => pack.id === id) ? <Pack key={id} id={id}/> : null],
   ['/english', () => <English/>], ['/fairness', () => <Fairness/>], ['/applicants', () => <Applicants/>], ['/questions', () => <Questions/>], ['/prices', () => <Prices/>], ['/w', () => <Pick/>], ['/start', () => <Start/>], ['/join/:token', ({ token }) => <Join token={token}/>],
   ['/jobs/:company', ({ company }) => <Jobs company={company}/>], ['/j/:slug', ({ slug }) => <Job slug={slug}/>],
   ['/certificate/:code', ({ code }) => <Certificate key={code} code={code}/>],

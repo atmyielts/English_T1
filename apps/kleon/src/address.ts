@@ -5,7 +5,7 @@ import type { Locale } from '../../../packages/service-i18n/src/format.ts';
 
 export const SITE = 'https://kleon.schood.online';
 export const LOCALES: readonly Locale[] = ['en', 'ru', 'uz'];
-export const PAGES = ['/', '/how', '/packs', '/packs/warehouse', '/packs/bank', '/packs/shop', '/english', '/prices', '/fairness', '/questions', '/applicants'] as const;
+export const PAGES = ['/', '/how', '/packs', '/packs/warehouse', '/packs/bank', '/packs/shop', '/packs/cafe', '/packs/hotel', '/packs/courier', '/packs/calls', '/packs/factory', '/english', '/prices', '/fairness', '/questions', '/applicants'] as const;
 export type PublicPage = typeof PAGES[number];
 export const isPublic = (path: string): path is PublicPage => (PAGES as readonly string[]).includes(path);
 

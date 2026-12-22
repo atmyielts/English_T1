@@ -24,7 +24,7 @@ export default function Vacancy({ id }: { id: string }) {
   const status = (action: string) => act.run(async () => { await call(`vacancies/${id}/status`, 'POST', { action }); await refresh(); });
   const copy = () => act.run(async () => { const made = await call<{ vacancy: Row }>(`vacancies/${id}/copy`, 'POST', {}); navigate(to(`vacancies/${made.vacancy.id}`)); });
   const edit = (what: Open) => may.edit && <Button small onClick={() => setOpen(what)}>{t('ui.edit')}</Button>;
-  const missing = (item: VacancyPage['problems'][number]) => code('missing', item.code).replace('{what}', item.code === 'questions' ? code('skill', item.what) : item.what ?? '').replace('{need}', String(item.need ?? '')).replace('{have}', String(item.have ?? ''));
+  const missing = (item: VacancyPage['problems'][number]) => code('missing', item.code).replace('{what}', item.code === 'questions' ? code('skill', item.what) : say(item.name) || (item.what ?? '')).replace('{need}', String(item.need ?? '')).replace('{have}', String(item.have ?? ''));
   return <Page title={row.title} back={[to('vacancies'), t('w.nav.vacancies')]} tag={<Tag tone={row.status === 'open' ? 'good' : undefined}>{code('vacancy', row.status)}</Tag>}
     lead={[row.branch, t('w.vac.hired', { hired: progress.hired, of: row.headcount }), row.target_date && t('w.until', { day: day(row.target_date) })].filter(Boolean).join(' · ')}
     actions={may.edit && <>

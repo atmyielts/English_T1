@@ -968,7 +968,7 @@ const pages: DiscoveryPageConfig[] = [
     highlights: [
       { value: '6', label: 'steps on one link', detail: 'Learn, take the test, meet, get an answer, accept the offer, start work.' },
       { value: '3', label: 'languages', detail: 'English, Russian and Uzbek, for your team and for applicants.' },
-      { value: '3', label: 'ready packs', detail: 'Warehouse, bank branch and shop. Change anything in them.' },
+      { value: '8', label: 'ready packs', detail: 'Shop, café, hotel, courier, call centre, warehouse, bank and factory. Change anything in them.' },
     ],
     features: [
       { title: 'Lessons and tests from your own work', description: 'Applicants learn the job first and are tested on what they learned, so the test says something about the work.' },
