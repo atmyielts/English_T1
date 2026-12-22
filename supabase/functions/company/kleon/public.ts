@@ -7,7 +7,7 @@ import { email, obj, oneOf, text } from '../util.ts';
 import { afterStep, attemptsOf, attemptView, finishAttempt, nextPage, ownSteps, type Progress, progressRows, recheckKey, saveAttempt, saveProgress, setProgress, settle, startAttempt } from './assess.ts';
 import { courseMinutes, coursesOf, learnerRoutes } from './courses.ts';
 import { CHANNELS, checkRoom, endInterviews, newCandidate, type Request, REQUEST_COLUMNS } from './candidates.ts';
-import { asPlace, type Candidate, CANDIDATE_COLUMNS, candidateLink, eraseDay, fetchAll, formOf, isTeam, moveTo, notFound, rateLimit, record, settingsOf, type Vacancy, VACANCY_COLUMNS } from './common.ts';
+import { asPlace, type Candidate, CANDIDATE_COLUMNS, candidateLink, eraseDay, fetchAll, formOf, isTeam, laterOf, moveTo, notFound, rateLimit, record, settingsOf, type Vacancy, VACANCY_COLUMNS } from './common.ts';
 import { CHECK_STEP } from './evidence.ts';
 import { eventFor, feed, type InterviewRow, loadInterview, moveByCandidate, slotsFor } from './interviews.ts';
 import { cleanLearnt, finishLesson, type Learnt, reportOf } from './learn.ts';
@@ -49,6 +49,7 @@ async function mine(ctx: Ctx, key: string, write = true): Promise<{ candidate: C
   if (write && !candidate.consent.at) throw new CompanyError('consent_needed', 'Please read and accept the notice first.', 409);
   return { candidate, vacancy, org };
 }
+const POOL_MONTHS = 12;
 const still = (candidate: Candidate) => { if (!(OPEN_STAGES as readonly string[]).includes(candidate.stage)) throw new CompanyError('wrong_state', 'This application is finished.', 409); };
 const consent = (ctx: Ctx, input: Record<string, unknown>) => {
   if (input.adult !== true) throw bad('adult', 'Applicants must be 18 or older.');
@@ -162,6 +163,7 @@ export const routes: Route[] = [
         company: await faceOf(ctx, org), vacancy: front(vacancy), person: { name: candidate.name, phone: candidate.phone, email: candidate.email, locale: candidate.locale, channel: candidate.channel },
         consented: Boolean(candidate.consent.at), notice: { version: CONSENT_VERSION, retention_months, contact: defaults.privacy_contact ?? null },
         // Someone the company added itself never applied, so their page has no application on it.
+        pool: { until: candidate.pool_until ?? null, months: POOL_MONTHS },
         added: isTeam(vacancy), left_on: candidate.left_on ?? null, own: await ownSkills(ctx, candidate, vacancy),
         stage: candidate.stage, stage_at: candidate.stage_at, applied_at: candidate.created_at, steps: stepStates(vacancy, progress, await stepTimes(ctx, vacancy)).map((step) => ({ ...step, page: step.course ? courses.some((row) => row.id === step.course && row.started) ? 0 : null : studied.get(step.id)?.learnt?.page ?? null })), courses,
         form: formFor(form, phases), profile: candidate.profile ?? { fields: {}, answers: {} }, missing: unfilled(form, candidate.profile, phases), messages: candidate.consent.at ? await roomMessages(ctx, candidate) : [],
@@ -322,6 +324,20 @@ export const routes: Route[] = [
       check(await ctx.db.from('kleon_requests').insert({ org_id: candidate.org_id, candidate_id: candidate.id, kind, body: text(input.body, 'body', { max: 2000, optional: kind === 'reasons', min: kind === 'reasons' ? 0 : 5 }), due_at, answer: null, answered_by: null, answered_at: null, created_at: ctx.now().toISOString() }));
       await record(ctx, candidate, 'request', { kind }, true);
       return { due_at };
+    },
+  },
+  {
+    // "Keep my details for your next jobs": their choice, for a year, and taken back just as easily.
+    method: 'POST', path: 'public/kleon/me/:key/pool', access: 'public',
+    async handle(ctx, params, body) {
+      const { candidate, vacancy, org } = await mine(ctx, params.key), on = obj(body).on === true, now = ctx.now();
+      if (candidate.stage === 'hired' || isTeam(vacancy)) throw new CompanyError('wrong_state', 'You already work here. Talk to the company about your data.', 409);
+      const pool_until = on ? eraseDay(now, POOL_MONTHS) : null, usual = eraseDay(now, (await settingsOf(ctx.db, org.id)).retention_months);
+      // Taking it back never keeps anything longer than the company's own rule would from today.
+      const erase_after = candidate.erase_after && (on ? laterOf(candidate.erase_after, pool_until) : candidate.erase_after < usual ? candidate.erase_after : usual);
+      check(await ctx.db.from('kleon_candidates').update({ pool_until, erase_after }).eq('org_id', org.id).eq('id', candidate.id));
+      await record(ctx, candidate, on ? 'pool_on' : 'pool_off', on ? { until: pool_until } : {}, true);
+      return { pool_until };
     },
   },
   {

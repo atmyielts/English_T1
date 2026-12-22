@@ -66,7 +66,7 @@ export interface StaffFile {
 }
 
 export interface PersonPage {
-  added: boolean; left_on: string | null; own: OwnSkills;
+  added: boolean; left_on: string | null; own: OwnSkills; pool?: { until: string | null; months: number };
   company: Brand | null; vacancy: Front; person: { name: string; phone: string; email: string | null; locale: Locale; channel: Channel }; consented: boolean; notice: Notice;
   stage: Stage; stage_at: string; applied_at: string;
   steps: { id: string; kind: HiringStep['kind']; title: Words; minutes: number | null; state: 'done' | 'open' | 'later'; recheck: boolean; page: number | null; course?: string | null }[]; courses: CourseShort[];
@@ -88,7 +88,7 @@ export interface VacancyPage { vacancy: Vacancy; problems: { code: string; what?
 
 export interface PersonRow {
   id: string; vacancy_id: string; vacancy: string; name: string | null; phone: string | null; email: string | null; locale: Locale; channel: Channel; source: string; stage: Stage; stage_at: string; created_at: string; recruiter_id: string | null;
-  needs_support: boolean; overdue_hours: number; marking: boolean; score: number | null; band: 'pass' | 'look' | 'below' | null; erased_at: string | null; erase_after: string | null; extra_time_percent: number; support?: string | null; consent?: { at?: string }; profile?: Profile | null;
+  needs_support: boolean; overdue_hours: number; marking: boolean; score: number | null; band: 'pass' | 'look' | 'below' | null; erased_at: string | null; erase_after: string | null; pool_until?: string | null; extra_time_percent: number; support?: string | null; consent?: { at?: string }; profile?: Profile | null;
 }
 export interface Card { id: string; interview_id: string; member_id: string; name: string; lead: boolean; ratings: Record<string, { score?: number; note?: string }>; recommendation: 'strong_yes' | 'yes' | 'no' | 'strong_no' | null; summary: string | null; submitted_at: string | null }
 export interface Interview {

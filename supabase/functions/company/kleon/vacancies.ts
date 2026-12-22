@@ -209,7 +209,8 @@ export const routes: Route[] = [
       const updated = await setStatus(ctx, vacancy, action === 'fill' ? 'filled' : 'closed', { closed_at: ctx.now().toISOString() });
       // People left without a decision still deserve one: they stay on the list, and their data gets an end date.
       const { retention_months } = await settingsOf(ctx.db, ctx.org!.id);
-      const left = check<Pick<Candidate, 'id'>[]>(await ctx.db.from('kleon_candidates').update({ erase_after: eraseDay(ctx.now(), retention_months) }).eq('org_id', ctx.org!.id).eq('vacancy_id', vacancy.id).in('stage', ['applied', 'assessment', 'review', 'interview', 'decision']).is('erase_after', null).select('id'));
+      const last = eraseDay(ctx.now(), retention_months), left = check<Pick<Candidate, 'id' | 'pool_until'>[]>(await ctx.db.from('kleon_candidates').update({ erase_after: last }).eq('org_id', ctx.org!.id).eq('vacancy_id', vacancy.id).in('stage', ['applied', 'assessment', 'review', 'interview', 'decision']).is('erase_after', null).select('id,pool_until'));
+      for (const row of left) if (row.pool_until && row.pool_until > last) check(await ctx.db.from('kleon_candidates').update({ erase_after: row.pool_until }).eq('org_id', ctx.org!.id).eq('id', row.id));
       return { vacancy: updated, undecided: left.length };
     },
   },

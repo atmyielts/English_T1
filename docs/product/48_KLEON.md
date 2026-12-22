@@ -490,7 +490,12 @@ Reminders before a certificate runs out; repeat checks that come by themselves w
    - After 30, 60 and 90 days the lead says how the work goes: one of four plain answers and two sentences. The two lower answers need a next step. The person reads every word. A review missed for a month is not asked for any more.
    - Numbers show the quiz after a course beside the later check for the same people (from three people), and hiring test results beside the reviews. Both are counts. Kleon says next to them that a few people prove nothing.
    - Code: `kleon/reviews.ts`, `recheckDue` and `reviewsWaiting` in `kleon/staff.ts`, migration `20261225090000_company_kleon_proof.sql`.
-3. **Deeper hiring.** Finalists side by side, a list of applicants from Excel, a QR poster, and good people kept for the next vacancy if they agree.
+3. **Deeper hiring** (built).
+   - Two to four applicants side by side: tests, interview ratings, advice and what they told. The order is the order they were chosen in. No sum, no ranking, nothing marked as best; the decision and its reasons stay on each person's own page.
+   - A list pasted from Excel: up to 200 people at once, as "applied somewhere else" or "we are inviting them". Everyone gets a private page and agrees there first. A number that already applied is left out.
+   - A poster for an open vacancy: one A4 page with a QR code, in any language of the vacancy. Applicants from it count as "poster".
+   - An applicant may ask the company to keep their details for its next jobs, for a year. It is their choice on their own page and is taken back there too; then the company's usual day counts again. Only people who asked can be invited, and they agree anew for each job.
+   - Code: `kleon/pool.ts`, `Compare.tsx`, `Poster.tsx`, `AddList` in `People.tsx`, migration `20261226090000_company_kleon_hiring.sql`.
 4. **The company's own knowledge.** Lessons and questions drafted from its PDF and Word files, answers from its handbook, practice conversations.
 
 Rules of the skills map: a level is the newest result and never an average nobody can explain; a rating needs a name, and the lowest one needs a reason; the employee sees all of it; nothing is decided from it automatically.

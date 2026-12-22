@@ -188,6 +188,8 @@ export async function seed(db: FakeDb, clock: { now: Date | null }): Promise<voi
   for (let index = 7; index < 24; index++) {
     const days = -9 + Math.floor((index - 7) * .5), key = index % 3 ? 'shop' as const : 'warehouse' as const;
     go(days, 9 + index % 8); const person = await apply(index, key, index === 11 ? { support: 'I hear badly, please write instead of calling.' } : {});
+    // Two who left the process and would like to hear about the next job.
+    if (index === 10 || index === 15) { await person.me('POST', '/pool', { on: true }); await person.me('POST', '/withdraw', {}); }
     if (index % 5 === 0) continue;
     await study(person, key, .45 + (index * 37 % 50) / 100, index % 4 === 1 ? 1 : 9);
     if (index % 4 === 1 || days > -2) continue;

@@ -42,10 +42,10 @@ export async function tell(
 }
 
 /** The same message to many people at once. Where email leaves by itself the next sweep sends it. */
-export async function tellMany(ctx: Work & Pick<Ctx, 'member'>, org: Pick<OrgRow, 'id' | 'name'>, people: Candidate[], kind: MessageKind): Promise<void> {
+export async function tellMany(ctx: Work & Pick<Ctx, 'member'>, org: Pick<OrgRow, 'id' | 'name'>, people: Candidate[], kind: MessageKind, vacancy = ''): Promise<void> {
   const settings = await settingsOf(ctx.db, org.id), at = ctx.now().toISOString(), rows = [];
   for (const person of people.filter((row) => !row.erased_at)) {
-    const words = settings.messages[kind]?.[person.locale] ?? TEXTS[kind][person.locale], all = { name: person.name ?? '', company: org.name, vacancy: '', link: candidateLink(person) };
+    const words = settings.messages[kind]?.[person.locale] ?? TEXTS[kind][person.locale], all = { name: person.name ?? '', company: org.name, vacancy, link: candidateLink(person) };
     const alone = Boolean(person.channel === 'email' && person.email && ctx.env.connect?.emailEnabled);
     rows.push({ org_id: org.id, candidate_id: person.id, kind, channel: person.channel, subject: fill(words.subject, all).slice(0, 200), body: fill(words.body, all).slice(0, 4000), status: alone ? 'scheduled' : 'manual', send_at: alone ? at : null, ref: null, dedupe_key: null, created_by: ctx.member?.id ?? null, created_at: at });
   }
