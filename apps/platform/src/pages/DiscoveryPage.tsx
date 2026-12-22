@@ -1,6 +1,6 @@
-import { readStoredLocale } from '../i18n';
-import { inLanguage } from '../lib/sisterServices';
-import React, { useEffect } from 'react';
+import { readStoredLocale, useI18n } from '../i18n';
+import { inWords } from '../content/serviceTexts';
+import React, { useEffect, useMemo } from 'react';
 import { ArrowUpRight, BookOpenCheck, Compass, ExternalLink, Sparkles, Target } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { supabase } from '../lib/supabase';
@@ -15,7 +15,7 @@ import {
 } from '../components/seo/SeoHead';
 import { discoveryPagesByKey, type DiscoveryLink, type DiscoveryPageKey } from '../content/discoveryPages';
 import { SisterDot, SisterEdge } from '../lib/sister';
-import { SISTERS, type Sister } from '../lib/sisterServices';
+import { inLanguage, SISTERS, type Sister } from '../lib/sisterServices';
 import { platformJourney } from '../lib/journeyAnalytics';
 import { ExamFamilyCards } from '../components/platform/ExamFamilyCards';
 
@@ -96,7 +96,8 @@ const LinkCard: React.FC<{ link: DiscoveryLink }> = ({ link }) => {
 
 export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
   const navigate = useNavigate();
-  const page = discoveryPagesByKey[pageKey];
+  const { locale, say } = useI18n();
+  const page = useMemo(() => inWords(discoveryPagesByKey[pageKey], say), [pageKey, say]);
   // A sister service keeps this site's layout and brings its own colour in a few places.
   const sister: Sister | null = page.key === 'kleon' || page.key === 'noeos' ? SISTERS[page.key] : null;
 
@@ -106,15 +107,15 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
   }, [page.family, page.key]);
 
   const navItems: SiteHeaderNavItem[] = [
-    { id: 'home', label: 'Platform', onClick: () => navigate('/') },
+    { id: 'home', label: say('Platform'), onClick: () => navigate('/') },
     { id: 'ielts', label: 'IELTS', onClick: () => navigate('/ielts'), active: page.family === 'ielts' },
     { id: 'toefl', label: 'TOEFL', onClick: () => navigate('/toefl'), active: page.family === 'toefl' },
     { id: 'sat', label: 'SAT', onClick: () => navigate('/sat'), active: page.family === 'sat' },
-    { id: 'english', label: 'English', onClick: () => navigate('/english'), active: page.family === 'english' },
+    { id: 'english', label: say('English'), onClick: () => navigate('/english'), active: page.family === 'english' },
     { id: 'noeos', label: 'Noeos', onClick: () => navigate('/noeos'), active: page.key === 'noeos' },
     { id: 'kleon', label: 'Kleon', onClick: () => navigate('/kleon'), active: page.key === 'kleon' },
-    { id: 'plans', label: 'Plans', onClick: () => navigate('/plans') },
-    { id: 'contact', label: 'Contact', onClick: () => navigate('/contact') },
+    { id: 'plans', label: say('Plans'), onClick: () => navigate('/plans') },
+    { id: 'contact', label: say('Contact'), onClick: () => navigate('/contact') },
   ];
 
   const schema = [
@@ -143,6 +144,7 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
         title={page.seoTitle}
         description={page.seoDescription}
         path={page.path}
+        lang={locale}
         keywords={page.keywords}
         schema={schema}
       />
@@ -222,7 +224,7 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
                 <article key={feature.title} className="rounded-3xl border border-gray-900 bg-white/85 p-6">
                   <div className="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-semibold text-gray-600">
                     <BookOpenCheck size={14} />
-                    What this page helps with
+                    {say('What this page helps with')}
                   </div>
                   <h2 className="mt-3 text-xl font-bold text-gray-900">{feature.title}</h2>
                   <p className="mt-3 text-sm leading-relaxed text-gray-700">{feature.description}</p>
@@ -234,7 +236,7 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
               <article className="lg:col-span-7 rounded-3xl border border-gray-900 bg-white/85 p-6">
                 <div className="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-semibold text-gray-600">
                   <Compass size={14} />
-                  Why this matters
+                  {say('Why this matters')}
                 </div>
                 <div className="mt-4 space-y-3">
                   {page.outcomes.map((item) => (
@@ -247,7 +249,7 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
 
               <article className={['relative overflow-hidden lg:col-span-5 rounded-3xl border border-gray-900 text-white p-6', sister ? sister.dark : 'bg-[#0f172a]'].join(' ')}>
                 <SisterEdge of={sister} />
-                <div className="text-xs uppercase tracking-wider font-semibold text-white/70">Next step</div>
+                <div className="text-xs uppercase tracking-wider font-semibold text-white/70">{say('Next step')}</div>
                 <h2 className="mt-3 text-2xl font-bold">{page.primaryCta.label}</h2>
                 <p className="mt-3 text-sm leading-relaxed text-white/85">{page.primaryCta.description}</p>
                 <div className="mt-5">
@@ -264,7 +266,7 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
             </section>
 
             <section className="rounded-3xl border border-gray-900 bg-white/85 p-6">
-              <div className="text-xs uppercase tracking-wider font-semibold text-gray-600">Frequently asked</div>
+              <div className="text-xs uppercase tracking-wider font-semibold text-gray-600">{say('Frequently asked')}</div>
               <div className="mt-4 grid grid-cols-1 lg:grid-cols-3 gap-4">
                 {page.faq.map((item) => (
                   <details key={item.question} className="rounded-2xl border border-gray-900/15 bg-white px-4 py-3">
@@ -276,7 +278,7 @@ export const DiscoveryPage: React.FC<DiscoveryPageProps> = ({ pageKey }) => {
             </section>
 
             <section className="rounded-3xl border border-gray-900 bg-white/85 p-6">
-              <div className="text-xs uppercase tracking-wider font-semibold text-gray-600">Related pages and resources</div>
+              <div className="text-xs uppercase tracking-wider font-semibold text-gray-600">{say('Related pages and resources')}</div>
               <div className="mt-4 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
                 {page.relatedLinks.map((link) => (
                   <LinkCard key={`${page.key}-${link.label}`} link={link} />

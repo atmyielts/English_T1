@@ -4,6 +4,7 @@ import { supabase } from '../lib/supabase';
 import { en, type TranslationKey } from './locales/en';
 import { ru } from './locales/ru';
 import { uz } from './locales/uz';
+import { loadServiceTexts, type Say, type ServiceTexts } from '../content/serviceTexts';
 import { SUPPORTED_LOCALES, type LocaleCode, type TranslationParams } from './types';
 
 const STORAGE_KEY = 'schood.locale';
@@ -112,6 +113,8 @@ type I18nContextValue = {
   ready: boolean;
   setLocale: (nextLocale: LocaleCode) => Promise<void>;
   t: (key: TranslationKey, params?: TranslationParams) => string;
+  /** A sentence of a service page, a product or a plan, given in English. */
+  say: Say;
 };
 
 const I18nContext = createContext<I18nContextValue | null>(null);
@@ -119,6 +122,16 @@ const I18nContext = createContext<I18nContextValue | null>(null);
 export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [locale, setLocaleState] = useState<LocaleCode>(() => readStoredLocale());
   const [ready, setReady] = useState(false);
+  const [service, setService] = useState<{ locale: LocaleCode; texts: ServiceTexts }>({ locale: 'en', texts: {} });
+
+  useEffect(() => {
+    let cancelled = false;
+    loadServiceTexts(locale).then(
+      (texts) => { if (!cancelled) setService({ locale, texts }); },
+      () => undefined, // The English text stays.
+    );
+    return () => { cancelled = true; };
+  }, [locale]);
 
   useEffect(() => {
     let cancelled = false;
@@ -181,6 +194,11 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
     await persistProfileLocale(data.session ?? null, normalized);
   }, []);
 
+  const say = useCallback<Say>(
+    (english) => (service.locale === locale && Object.hasOwn(service.texts, english) ? service.texts[english] : english),
+    [locale, service],
+  );
+
   const t = useCallback(
     (key: TranslationKey, params?: TranslationParams): string => {
       const selected = dictionaries[locale][key] ?? en[key] ?? key;
@@ -190,8 +208,8 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
   );
 
   const value = useMemo<I18nContextValue>(
-    () => ({ locale, ready, setLocale, t }),
-    [locale, ready, setLocale, t],
+    () => ({ locale, ready, setLocale, t, say }),
+    [locale, ready, setLocale, t, say],
   );
 
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>;

@@ -88,7 +88,7 @@ const formatMoney = (amount: number, currency: string): string => {
 export const CheckoutPage: React.FC = () => {
   const navigate = useNavigate();
   const location = useLocation();
-  const { t } = useI18n();
+  const { t, say } = useI18n();
   const quoteSeq = useRef(0);
   const checkoutAttemptKey = useRef(crypto.randomUUID());
 
@@ -486,7 +486,7 @@ export const CheckoutPage: React.FC = () => {
             <div className="text-xs font-semibold tracking-wider uppercase text-gray-500">{t('checkout.selectedPlan')}</div>
             <div className="mt-1 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
               <div>
-                <div className="font-bold text-gray-900">{selectedPlan.name}</div>
+                <div className="font-bold text-gray-900">{say(selectedPlan.name)}</div>
                 <div className="text-sm text-gray-600 mt-1">
                   {pricing ? (
                     <div className="space-y-1">

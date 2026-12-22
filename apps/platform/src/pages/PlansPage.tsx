@@ -97,7 +97,7 @@ const sortPlans = (a: BillingPlan, b: BillingPlan): number => {
 
 export const PlansPage: React.FC = () => {
   const navigate = useNavigate();
-  const { t } = useI18n();
+  const { t, say } = useI18n();
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [products, setProducts] = useState<ProductRow[]>([]);
@@ -244,8 +244,8 @@ export const PlansPage: React.FC = () => {
                   <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3">
                     <div>
                       <div className="text-xs uppercase tracking-wider font-semibold text-gray-600">{t('plans.service')}</div>
-                      <div className="text-2xl font-bold mt-1">{product.name}</div>
-                      <div className="text-sm text-gray-600 mt-1">{product.description ?? t('plans.defaultServiceDesc')}</div>
+                      <div className="text-2xl font-bold mt-1">{say(product.name)}</div>
+                      <div className="text-sm text-gray-600 mt-1">{say(product.description ?? t('plans.defaultServiceDesc'))}</div>
                     </div>
                     <button
                       onClick={() => navigate(`/pricing?product=${encodeURIComponent(productSlug(product))}&returnTo=/`)}
@@ -270,7 +270,7 @@ export const PlansPage: React.FC = () => {
                         >
                           <div className="flex items-center justify-between gap-2">
                             <div className="flex items-center gap-2">
-                              <div className="text-sm font-semibold text-gray-900">{plan.name}</div>
+                              <div className="text-sm font-semibold text-gray-900">{say(plan.name)}</div>
                               {included.length > 0 ? (
                                 <span className="text-[11px] uppercase tracking-wider font-semibold bg-amber-100 text-amber-800 border border-amber-200 rounded-full px-2 py-0.5">
                                   {t('plans.badgeBundle')}
@@ -283,11 +283,11 @@ export const PlansPage: React.FC = () => {
                               </div>
                             ) : null}
                           </div>
-                          {planTagline(plan) ? <div className="text-xs text-gray-600 mt-1">{planTagline(plan)}</div> : null}
-                          {planDescription(plan) ? <div className="text-sm text-gray-600 mt-2">{planDescription(plan)}</div> : null}
+                          {planTagline(plan) ? <div className="text-xs text-gray-600 mt-1">{say(planTagline(plan))}</div> : null}
+                          {planDescription(plan) ? <div className="text-sm text-gray-600 mt-2">{say(planDescription(plan))}</div> : null}
                           {included.length > 0 ? (
                             <div className="mt-3 text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-2 py-1 inline-flex items-center gap-1">
-                              {t('plans.includes', { items: included.map((item) => item.name).join(', ') })}
+                              {t('plans.includes', { items: included.map((item) => say(item.name)).join(', ') })}
                             </div>
                           ) : null}
                           <div className="mt-4 text-2xl font-bold text-gray-900">{formatMoney(plan.amount, plan.currency)}</div>

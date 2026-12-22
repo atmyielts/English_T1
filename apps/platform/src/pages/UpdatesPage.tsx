@@ -21,7 +21,7 @@ const fmt = (iso: string): string => {
 
 export const UpdatesPage: React.FC = () => {
   const navigate = useNavigate();
-  const { t } = useI18n();
+  const { t, say } = useI18n();
   const [accessToken, setAccessToken] = useState<string | null>(null);
   const [announcements, setAnnouncements] = useState<PlatformAnnouncement[]>([]);
 
@@ -154,10 +154,10 @@ export const UpdatesPage: React.FC = () => {
               {updateItems.map((item) => (
                 <article key={item.key} className="rounded-2xl border border-gray-900/15 bg-white p-4">
                   <div className="flex items-start justify-between gap-3">
-                    <h2 className="text-base font-semibold text-gray-900">{item.title}</h2>
-                    <span className="text-xs text-gray-500">{`${item.source} - ${fmt(item.created_at)}`}</span>
+                    <h2 className="text-base font-semibold text-gray-900">{say(item.title)}</h2>
+                    <span className="text-xs text-gray-500">{`${say(item.source)} - ${fmt(item.created_at)}`}</span>
                   </div>
-                  <p className="mt-1 text-sm text-gray-700">{item.body}</p>
+                  <p className="mt-1 text-sm text-gray-700">{say(item.body)}</p>
                   {item.cta_label && item.cta_href ? (
                     <button
                       type="button"
@@ -166,7 +166,7 @@ export const UpdatesPage: React.FC = () => {
                       }}
                       className="mt-3 rounded-full border border-gray-900 px-3 py-1.5 text-sm font-semibold"
                     >
-                      {item.cta_label}
+                      {say(item.cta_label)}
                     </button>
                   ) : null}
                 </article>
