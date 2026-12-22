@@ -3146,4 +3146,12 @@ export default {
   'Not always. It runs on free models, and at busy hours they can be full. The numbers above are the most you can ask in a day, and part of the day is kept for people with a plan. Everything else in Noeos works without AI.': 'Doim emas. U bepul modellarda ishlaydi, gavjum soatlarda ular band bo‘lishi mumkin. Yuqoridagi sonlar bir kunda ko‘pi bilan nechta savol bera olishingizni bildiradi, kunlik ulushning bir qismi esa pullik rejasi bor odamlar uchun saqlanadi. Noeosdagi qolgan hamma narsa sun’iy intellektsiz ishlaydi.',
   // Asking AI, sound, the clock and the map.
   'Compare the plans': 'Rejalarni solishtirish',
+  "{name}: explanations and endless problems | Noeos": "{name}: tushuntirishlar va cheksiz masalalar | Noeos",
+  "{name}, step by step | Noeos": "{name}: qadamma-qadam | Noeos",
+  "What is inside": "Ichida nima bor",
+  "Try one now": "Hozir bittasini ishlab ko‘ring",
+  "Made on the spot, with new numbers or words every time. No account needed.": "Shu yerning o‘zida tuziladi, har safar yangi sonlar yoki so‘zlar bilan. Akkaunt kerak emas.",
+  "Give me a problem": "Masala bering",
+  "about {time}": "taxminan {time}",
+  "Other subjects": "Boshqa fanlar",
 } as Record<string, string>;

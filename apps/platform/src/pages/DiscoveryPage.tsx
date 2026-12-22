@@ -1,3 +1,5 @@
+import { readStoredLocale } from '../i18n';
+import { inLanguage } from '../lib/sisterServices';
 import React, { useEffect } from 'react';
 import { ArrowUpRight, BookOpenCheck, Compass, ExternalLink, Sparkles, Target } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
@@ -23,7 +25,8 @@ type DiscoveryPageProps = {
 
 const isExternal = (href: string): boolean => /^https?:\/\//i.test(href);
 
-const openHref = async (navigate: ReturnType<typeof useNavigate>, href: string) => {
+const openHref = async (navigate: ReturnType<typeof useNavigate>, to: string) => {
+  const href = inLanguage(to, readStoredLocale());
   if (isExternal(href)) {
     let hasSession = false;
     try {

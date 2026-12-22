@@ -34,6 +34,14 @@ export const platformAnnouncementUpdateKey = (id: string): string => `platform-a
 export const teacherMessageUpdateKey = (id: string): string => `teacher-message:${id}`;
 export const teacherAlertUpdateKey = (id: string): string => `teacher-alert:${id}`;
 
+/** News this old is not new to anybody: a fresh browser, or another Schood address, must not count it again. */
+const NEWS_DAYS = 30;
+const withOldNews = (seen: Set<string>): Set<string> => {
+  const since = Date.now() - NEWS_DAYS * 86_400_000;
+  for (const item of MARKETING_UPDATES) if (Date.parse(item.created_at) < since) seen.add(marketingUpdateKey(item.id));
+  return seen;
+};
+
 export const readSeenUpdateIds = (): Set<string> => {
   if (typeof window === 'undefined') return new Set<string>();
 
@@ -42,7 +50,7 @@ export const readSeenUpdateIds = (): Set<string> => {
     try {
       const parsed = JSON.parse(raw);
       if (Array.isArray(parsed)) {
-        return new Set(parsed.filter((item): item is string => typeof item === 'string' && item.length > 0));
+        return withOldNews(new Set(parsed.filter((item): item is string => typeof item === 'string' && item.length > 0)));
       }
     } catch {
       // Fall back to legacy timestamp migration.
@@ -57,7 +65,7 @@ export const readSeenUpdateIds = (): Set<string> => {
       if (Number.isFinite(created) && created <= legacySeenAt) migrated.add(marketingUpdateKey(item.id));
     }
   }
-  return migrated;
+  return withOldNews(migrated);
 };
 
 export const writeSeenUpdateIds = (ids: Iterable<string>): void => {

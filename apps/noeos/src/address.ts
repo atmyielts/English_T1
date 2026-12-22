@@ -4,8 +4,9 @@ import type { Locale } from './say.ts';
 export const SITE = 'https://noeos.schood.online';
 export const LOCALES: readonly Locale[] = ['en', 'ru', 'uz'];
 export const PAGES = ['/', '/ways', '/subjects', '/tools', '/prices', '/questions', '/privacy'] as const;
-export type PublicPage = typeof PAGES[number];
-const isPublic = (p: string): p is PublicPage => (PAGES as readonly string[]).includes(p);
+/** Every ready subject and every way of learning has a page of its own as well: /subjects/algebra, /ways/exam. */
+export type PublicPage = typeof PAGES[number] | `/subjects/${string}` | `/ways/${string}`;
+const isPublic = (p: string): p is PublicPage => (PAGES as readonly string[]).includes(p) || /^\/(subjects|ways)\/[a-z-]+$/.test(p);
 export function split(pathname: string): { path: string; locale: Locale | null; open: boolean } {
   const path = pathname.replace(/\/+$/, '') || '/', other = /^\/(ru|uz)(\/.*)?$/.exec(path), inner = other?.[2] ?? '/';
   return other && isPublic(inner) ? { path: inner, locale: other[1] as Locale, open: true } : { path, locale: isPublic(path) ? 'en' : null, open: isPublic(path) };

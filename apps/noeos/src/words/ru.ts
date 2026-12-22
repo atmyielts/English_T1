@@ -3088,4 +3088,12 @@ export default {
   'You buy it and send a link to up to four people. Each of them signs in with a Schood account of their own and has everything in Plus for as long as yours runs. You see the names they gave, and nothing of what they learn. When it ends, everybody keeps their work.': 'Вы покупаете его и отправляете ссылку, самое большее четырём людям. Каждый входит со своим аккаунтом Schood и получает всё, что есть в Plus, пока действует ваш план. Вы видите имена, которые они указали, и ничего из того, что они учат. Когда план закончится, вся работа останется у каждого.',
   'Is AI always there?': 'ИИ доступен всегда?',
   'Not always. It runs on free models, and at busy hours they can be full. The numbers above are the most you can ask in a day, and part of the day is kept for people with a plan. Everything else in Noeos works without AI.': 'Не всегда. Он работает на бесплатных моделях, и в часы пик они бывают заняты. Числа выше — это самое большее, что можно спросить за день, а часть дневного запаса оставлена для тех, у кого есть платный план. Всё остальное в Noeos работает и без ИИ.',
+  "{name}: explanations and endless problems | Noeos": "{name}: объяснения и бесконечные задачи | Noeos",
+  "{name}, step by step | Noeos": "{name}: шаг за шагом | Noeos",
+  "What is inside": "Что внутри",
+  "Try one now": "Попробуйте одну сейчас",
+  "Made on the spot, with new numbers or words every time. No account needed.": "Создаётся на месте, каждый раз с новыми числами или словами. Аккаунт не нужен.",
+  "Give me a problem": "Дайте задачу",
+  "about {time}": "около {time}",
+  "Other subjects": "Другие предметы",
 } as Record<string, string>;

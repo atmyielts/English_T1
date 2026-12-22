@@ -4,7 +4,9 @@ import { prerender } from 'react-dom/static';
 import { address, LOCALES, PAGES, SITE, type PublicPage } from './address';
 import { speak, type Locale, type Words } from './say';
 import { factsOf, headOf } from './site/head';
-import { bringTools } from './site/late';
+import { ways } from './app/ways';
+import { packList } from './packs';
+import { bringSubject, bringTools } from './site/late';
 import { asked, Site } from './site/Site';
 
 const words = import.meta.glob<{ default: Words }>('./words/??.ts', { eager: true });
@@ -18,6 +20,8 @@ export async function pages() {
   await bringTools();
   const out: { file: string; url: string; path: string; locale: Locale; head: string; body: string }[] = [];
   for (const l of LOCALES) { const w = l === 'en' ? {} : words[`./words/${l}.ts`]?.default; if (!w) { console.warn(`No words for ${l} yet: its pages are left out.`); continue; } speak(l, w);
-    for (const p of PAGES) { let failed: unknown; const { prelude } = await prerender(<Site path={p} />, { onError: (e) => { failed ??= e; } }); if (failed) throw failed; const to = address(p, l); out.push({ file: to === '/' ? 'index.html' : `${to.slice(1)}.html`, url: SITE + to, path: p, locale: l, head: head(p, l), body: await new Response(prelude as ReadableStream).text() }); } }
+    const all: PublicPage[] = [...PAGES, ...packList.map((x) => `/subjects/${x.id}` as const), ...ways.filter((x) => !x.hidden).map((x) => `/ways/${x.id}` as const)];
+    for (const x of packList) await bringSubject(x.id);
+    for (const p of all) { let failed: unknown; const { prelude } = await prerender(<Site path={p} />, { onError: (e) => { failed ??= e; } }); if (failed) throw failed; const to = address(p, l); out.push({ file: to === '/' ? 'index.html' : `${to.slice(1)}.html`, url: SITE + to, path: p, locale: l, head: head(p, l), body: await new Response(prelude as ReadableStream).text() }); } }
   return out;
 }

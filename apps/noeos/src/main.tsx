@@ -5,7 +5,8 @@ import { A, useAddress } from './go';
 import { split } from './address';
 import { light, read } from './reader';
 import { t } from './say';
-import { bringTools } from './site/late';
+import { bringSubject, bringTools } from './site/late';
+import { subjectOf } from './site/head';
 import { Site } from './site/Site';
 
 const Desk = lazy(() => import('./app/Desk')), Start = lazy(() => import('./app/Start')), Room = lazy(() => import('./app/Room')), Connected = lazy(() => import('./app/Connected')), Shared = lazy(() => import('./app/Shared')), Join = lazy(() => import('./app/Circle')), Keeper = lazy(() => import('./app/Focus')), Bench = import.meta.env.DEV ? lazy(() => import('./bench')) : null;
@@ -24,4 +25,5 @@ function App() {
   return <Suspense fallback={<div className="opening"><img src="/mark.svg" alt="" width="64" height="67" /></div>}><Inside path={path} /></Suspense>;
 }
 // A public page arrives already written (prerender.mjs). The night look is for working, so the front keeps the day.
-if (!split(location.pathname).open) light(); void Promise.allSettled([read(), split(location.pathname).path === '/tools' && bringTools()]).then(() => createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>));
+if (!split(location.pathname).open) light(); const first = split(location.pathname).path, subject = first.startsWith('/subjects/') && subjectOf(first)?.id;
+void read().catch(() => {}).then(() => Promise.allSettled([first === '/tools' && bringTools(), subject && bringSubject(subject)])).then(() => createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>));

@@ -46,3 +46,11 @@ export const sisterRedirectUrl = (plan: WithMetadata, returnTo: string): string 
   const sister = sisterOf(plan);
   return sister && (returnTo.startsWith(`${sister.origin}/`) ? returnTo : sister.url);
 };
+
+/** Noeos speaks the languages Schood does, but keeps the choice on its own address, so a link carries it. */
+export const inLanguage = (href: string, locale: string | null): string => {
+  if (!locale || !href.startsWith(SISTERS.noeos.origin)) return href;
+  const url = new URL(href);
+  url.searchParams.set('lang', locale);
+  return url.toString();
+};
