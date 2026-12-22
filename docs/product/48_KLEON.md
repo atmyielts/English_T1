@@ -493,7 +493,7 @@ Reminders before a certificate runs out; repeat checks that come by themselves w
 3. **Deeper hiring** (built).
    - Two to four applicants side by side: tests, interview ratings, advice and what they told. The order is the order they were chosen in. No sum, no ranking, nothing marked as best; the decision and its reasons stay on each person's own page.
    - A list pasted from Excel: up to 200 people at once, as "applied somewhere else" or "we are inviting them". Everyone gets a private page and agrees there first. A number that already applied is left out.
-   - A poster for an open vacancy: one A4 page with a QR code, in any language of the vacancy. Applicants from it count as "poster".
+   - A poster for an open vacancy: one A4 page in any language of the vacancy, with the address of the job set large. No QR code yet: the project keeps QR libraries out of the apps (`scripts/verify-assessment-boundaries.mjs`), and only the owner can decide to change that.
    - An applicant may ask the company to keep their details for its next jobs, for a year. It is their choice on their own page and is taken back there too; then the company's usual day counts again. Only people who asked can be invited, and they agree anew for each job.
    - Code: `kleon/pool.ts`, `Compare.tsx`, `Poster.tsx`, `AddList` in `People.tsx`, migration `20261226090000_company_kleon_hiring.sql`.
 4. **The company's own knowledge.** Lessons and questions drafted from its PDF and Word files, answers from its handbook, practice conversations.
