@@ -234,7 +234,9 @@ Deno.test('kleon: a vacancy opens only when it is ready and approved, and its st
   const world = setup(), { org } = world;
   const { vacancy } = await org('POST', 'library/import', { body: PACK });
   await org('POST', 'library/import', { body: PACK, expect: 409 });
-  const problems = (await org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' }, expect: 409 })).problems.map((row: { code: string }) => row.code);
+  const gaps = (await org('POST', `vacancies/${vacancy}/status`, { body: { action: 'open' }, expect: 409 })).problems as { code: string; name?: Record<string, string> }[], problems = gaps.map((row) => row.code);
+  // A manager reads what is missing in their own language.
+  for (const gap of gaps) if (gap.code === 'lesson') assertEquals(Boolean(gap.name && Object.values(gap.name).some(Boolean)), true);
   assertEquals([...new Set(problems)].sort(), ['lesson', 'questions']);
   await org('POST', 'library/approve', { body: { source: PACK.source } });
   await org('PATCH', 'settings', { body: { approvals: { vacancy: [member(3), member(1)] } } });

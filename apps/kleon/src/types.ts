@@ -84,7 +84,8 @@ export interface Vacancy {
 }
 export interface VacancyRow extends Omit<Vacancy, 'about' | 'steps'> { step_count: number; progress: Progress }
 export interface Cost { id: string; category: string; source: string | null; amount: number; spent_on: string; note: string | null }
-export interface VacancyPage { vacancy: Vacancy; problems: { code: string; what?: string; need?: number; have?: number }[]; approvals: Approval[]; costs: Cost[]; progress: Progress; may: { edit: boolean; approve_first: boolean } }
+export interface Problem { code: string; what?: string; name?: Words; need?: number; have?: number }
+export interface VacancyPage { vacancy: Vacancy; problems: Problem[]; approvals: Approval[]; costs: Cost[]; progress: Progress; may: { edit: boolean; approve_first: boolean } }
 
 export interface PersonRow {
   id: string; vacancy_id: string; vacancy: string; name: string | null; phone: string | null; email: string | null; locale: Locale; channel: Channel; source: string; stage: Stage; stage_at: string; created_at: string; recruiter_id: string | null;
