@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "releaseId": "noeos-plain-words",
+  "releaseId": "noeos-plain-app",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
@@ -13,14 +13,14 @@
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "verify:noeos-plain-words"
+    "verify:noeos-plain-app"
   ],
   "manualFollowUps": [
-    "A native speaker reads the Uzbek front page once more."
+    "A native speaker reads the Uzbek inside the app once more."
   ],
   "verification": [
     "https://noeos.schood.online answers in three languages.",
-    "The demo on the front page is about remembering what you read, not about a sea shell."
+    "In Uzbek the app says bo‘lim for a space and tushuncha for an idea."
   ],
   "rollback": {
     "frontend": "Roll the schood-noeos Pages project back to the deployment before.",
