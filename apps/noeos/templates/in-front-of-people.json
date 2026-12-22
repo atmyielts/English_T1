@@ -7,12 +7,12 @@
  "what": {
   "en": "You rehearse with a little more pressure each time: alone but without stopping, for one listener, for a few, and then for real.",
   "ru": "Вы репетируете, каждый раз немного повышая напряжение: сначала одни, но без остановок, потом для одного слушателя, для нескольких и наконец по-настоящему.",
-  "uz": "Har safar bosimni biroz oshirib mashq qilasiz: avval yolg‘iz, lekin to‘xtamasdan, keyin bir tinglovchiga, bir nechtasiga va nihoyat haqiqiy vaziyatda."
+  "uz": "Asta-sekin haqiqiy vaziyatga yaqinlashasiz: avval yolg‘iz, to‘xtamasdan, keyin bir kishi, keyin bir necha kishi oldida, oxirida haqiqiy chiqish."
  },
  "when": {
   "en": "Alone it works. As soon as somebody is watching, it is gone.",
   "ru": "Наедине с собой всё получается. Стоит кому-то смотреть, и всё пропадает.",
-  "uz": "Yolg‘iz bo‘lsangiz chiqadi. Kimdir qarab tursa, hammasi yo‘qoladi."
+  "uz": "Yolg‘iz o‘zingiz yaxshi bajarasiz, kimdir qarab tursa, chalkashib ketasiz."
  },
  "for": [
   { "en": "A small concert", "ru": "Небольшой концерт", "uz": "Kichik konsert" },

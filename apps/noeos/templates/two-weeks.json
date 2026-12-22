@@ -7,12 +7,12 @@
  "what": {
   "en": "You sort everything by what it is worth and how shaky it is, leave part of it out on purpose, and give your days to the rest.",
   "ru": "Вы разбираете всё по важности и по тому, насколько прочно оно держится, от части сознательно отказываетесь, а дни отдаёте остальному.",
-  "uz": "Hammasini qancha ball berishi va qanchalik zaif ekaniga qarab ajratasiz, bir qismidan ataylab voz kechasiz, kunlaringizni esa qolganiga berasiz."
+  "uz": "Mavzularni beradigan bali va qanchalik bilishingizga qarab ajratasiz. Bir qismini ataylab qoldirib, vaqtingizni eng foydalilariga sarflaysiz."
  },
  "when": {
   "en": "There is more left than there is time, and you don’t know where to begin.",
   "ru": "Осталось больше, чем есть времени, и непонятно, с чего начать.",
-  "uz": "Qolgan narsa vaqtdan ko‘p, nimadan boshlashni esa bilmayapsiz."
+  "uz": "O‘qiydigan narsa ko‘p, vaqt kam, nimadan boshlashni bilmaysiz."
  },
  "for": [
   { "en": "Microbiology", "ru": "Микробиология", "uz": "Mikrobiologiya" },
@@ -70,7 +70,7 @@
    },
    "until": { "by": "pages" },
    "day": [
-    { "do": { "en": "One calm rehearsal by the clock", "ru": "Одна спокойная репетиция по часам", "uz": "Soat bilan bitta xotirjam repetitsiya" }, "to": "rehearse" },
+    { "do": { "en": "One calm rehearsal by the clock", "ru": "Одна спокойная репетиция по часам", "uz": "Vaqt belgilab, bitta xotirjam sinov imtihoni" }, "to": "rehearse" },
     { "do": { "en": "Do what comes back today, then stop", "ru": "Повторить то, что вернулось сегодня, и закончить", "uz": "Bugun qaytganlarini takrorlab, to‘xtash" }, "to": "practise" }
    ]
   }

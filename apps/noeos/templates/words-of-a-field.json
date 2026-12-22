@@ -10,17 +10,17 @@
  "name": {
   "en": "The words of a field",
   "ru": "Язык одной области",
-  "uz": "Bir sohaning so‘zlari"
+  "uz": "Soha atamalari"
  },
  "what": {
   "en": "You take words from real texts of the field, sort them into families, learn what goes with what and say each one simply. Then you use them with people who know.",
   "ru": "Вы берёте слова из настоящих текстов, собираете их в семьи, узнаёте, что с чем сочетается, и объясняете каждое просто. А потом говорите с теми, кто в этом разбирается.",
-  "uz": "So‘zlarni sohaning haqiqiy matnlaridan olasiz, oilalarga ajratasiz, nima nima bilan kelishini o‘rganasiz va har birini sodda aytasiz. Keyin biladigan odamlar bilan gaplashasiz."
+  "uz": "Atamalarni shu sohadagi matnlardan yig‘asiz, guruhlaysiz, qaysi so‘z bilan kelishini va sodda ma’nosini o‘rganasiz. Keyin mutaxassislar bilan suhbatda ishlatasiz."
  },
  "when": {
   "en": "People of the field talk among themselves and you lose the thread.",
   "ru": "Специалисты говорят между собой, и вы теряете нить.",
-  "uz": "Soha odamlari o‘zaro gaplashsa, gapning uchini yo‘qotib qo‘yasiz."
+  "uz": "Mutaxassislar o‘zaro gaplashganda, nima deyayotganini tushunmaysiz."
  },
  "for": [
   {

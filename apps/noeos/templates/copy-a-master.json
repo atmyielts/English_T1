@@ -3,11 +3,11 @@
  "group": "skill",
  "minutes": 40,
  "length": { "en": "two to three weeks", "ru": "две-три недели", "uz": "ikki-uch hafta" },
- "name": { "en": "Copy, compare, change one thing", "ru": "Повторить, сравнить, изменить одно", "uz": "Takrorlash, solishtirish, o‘zgartirish" },
+ "name": { "en": "Copy, compare, change one thing", "ru": "Повторить, сравнить, изменить одно", "uz": "Yaxshi ishni takrorlab o‘rganish" },
  "what": {
   "en": "You study one piece of good work closely, make it again from memory, and lay the two side by side. Then you change one decision and see what it did.",
   "ru": "Вы внимательно изучаете одну хорошую работу, повторяете её по памяти и кладёте обе рядом. Потом меняете одно решение и смотрите, что оно давало.",
-  "uz": "Bitta yaxshi ishni diqqat bilan o‘rganasiz, uni yoddan qayta bajarasiz va ikkalasini yonma-yon qo‘yasiz. Keyin bitta yechimni o‘zgartirib, u nima berganini ko‘rasiz."
+  "uz": "Bitta yaxshi ishni diqqat bilan o‘rganasiz, uni yoddan qayta bajarasiz va aslisi bilan solishtirasiz. Keyin bir joyini o‘zgartirib, natijani ko‘rasiz."
  },
  "when": {
   "en": "You know good work when you see it, but yours doesn’t look like that.",

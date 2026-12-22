@@ -15,12 +15,12 @@
  "what": {
   "en": "You squeeze the whole subject onto a single page, three times over. What you have to leave out shows you what matters.",
   "ru": "Вы трижды сжимаете весь предмет до одной страницы. То, что приходится выбросить, показывает, что главное.",
-  "uz": "Butun mavzuni uch marta bitta sahifaga sig‘dirasiz. Nimani tashlab ketganingiz nima muhimligini ko‘rsatadi."
+  "uz": "Butun mavzuni bitta sahifaga sig‘diradigan qilib uch marta yozasiz. Shunda nima muhim, nima muhim emasligi ma’lum bo‘ladi."
  },
  "when": {
   "en": "You have read a lot and it lies in a heap.",
   "ru": "Вы много прочитали, а в голове всё свалено в кучу.",
-  "uz": "Ko‘p o‘qidingiz, lekin boshingizda hammasi uyulib yotibdi."
+  "uz": "Ko‘p narsa o‘qigansiz, lekin boshingizda hammasi aralash-quralash."
  },
  "for": [
   {

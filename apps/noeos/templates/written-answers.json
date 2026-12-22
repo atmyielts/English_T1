@@ -3,11 +3,11 @@
  "group": "exam",
  "minutes": 40,
  "length": { "en": "three to four weeks", "ru": "три или четыре недели", "uz": "uch-to‘rt hafta" },
- "name": { "en": "Written answers against the clock", "ru": "Письменный ответ на время", "uz": "Soatga qarab yozma javob" },
+ "name": { "en": "Written answers against the clock", "ru": "Письменный ответ на время", "uz": "Vaqt belgilab yozma javob yozish" },
  "what": {
   "en": "You practise the parts of a written answer one at a time: reading the question, a plan in minutes, the writing itself, and marking it as a stranger would.",
   "ru": "Вы тренируете части письменного ответа по одной: прочитать вопрос, за минуты составить план, написать и проверить так, как проверил бы чужой человек.",
-  "uz": "Yozma javobning qismlarini bittadan mashq qilasiz: savolni o‘qish, bir necha daqiqada reja tuzish, yozish va begona odamdek tekshirish."
+  "uz": "Savolni tushunish, bir necha daqiqada reja tuzish, yozish va ishingizni begona odamdek tekshirishni alohida-alohida mashq qilasiz."
  },
  "when": {
   "en": "You know the subject, but on paper it turns out long, late or beside the question.",

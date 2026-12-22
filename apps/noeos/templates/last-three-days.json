@@ -2,17 +2,17 @@
  "id": "last-three-days",
  "group": "exam",
  "minutes": 45,
- "length": { "en": "three days and a morning", "ru": "три дня и одно утро", "uz": "uch kun va bir tong" },
+ "length": { "en": "three days and a morning", "ru": "три дня и одно утро", "uz": "uch kun va imtihon tongi" },
  "name": { "en": "The last three days", "ru": "Последние три дня", "uz": "So‘nggi uch kun" },
  "what": {
   "en": "Nothing new any more. You bring up what you have, write one card with your usual slips, prepare the day itself and go to bed on time.",
   "ru": "Больше ничего нового. Вы вспоминаете то, что уже знаете, пишете одну карточку со своими обычными промахами, готовите сам день и вовремя ложитесь спать.",
-  "uz": "Endi yangi narsa yo‘q. Boringizni yodga olasiz, odatiy xatolaringizni bitta kartochkaga yozasiz, o‘sha kunni tayyorlaysiz va vaqtida uxlaysiz."
+  "uz": "Endi yangi mavzu o‘qilmaydi. Bilganlaringizni takrorlaysiz, ko‘p qiladigan xatolaringizni bitta qog‘ozga yozasiz, imtihon kuniga tayyorlanasiz va vaqtida uxlaysiz."
  },
  "when": {
   "en": "The exam is this week, and your hands reach for one more book.",
   "ru": "Экзамен на этой неделе, а рука тянется к ещё одной книге.",
-  "uz": "Imtihon shu hafta, qo‘lingiz esa yana bitta kitobga cho‘zilyapti."
+  "uz": "Imtihon shu hafta, siz esa yana yangi kitob ochmoqchisiz."
  },
  "for": [
   { "en": "A chemistry final", "ru": "Итоговый экзамен по химии", "uz": "Kimyodan yakuniy imtihon" },
@@ -35,15 +35,15 @@
    ]
   },
   {
-   "name": { "en": "Two days before: rehearse", "ru": "За два дня: репетиция", "uz": "Ikki kun oldin: repetitsiya" },
+   "name": { "en": "Two days before: rehearse", "ru": "За два дня: репетиция", "uz": "Ikki kun oldin: sinov imtihoni" },
    "do": {
     "en": "One rehearsal, at the hour of the real exam. It is there to make the order of things familiar, not to measure you. If it goes badly, it has shown you two things to look at, no more.",
     "ru": "Одна репетиция в тот же час, что и настоящий экзамен. Она нужна, чтобы порядок стал привычным, а не чтобы вас измерить. Если вышло плохо, она показала два места, на которые стоит взглянуть, и только.",
-    "uz": "Haqiqiy imtihon soatida bitta repetitsiya. U sizni o‘lchash uchun emas, tartibga ko‘nikish uchun. Yomon chiqsa, qarab qo‘yish kerak bo‘lgan ikki joyni ko‘rsatdi, xolos."
+    "uz": "Haqiqiy imtihon boshlanadigan soatda bitta sinov imtihoni topshiring. Bu baho uchun emas, tartibga ko‘nikish uchun. Natija past bo‘lsa, faqat ikkita zaif joyni takrorlang."
    },
    "until": { "by": "pages" },
    "day": [
-    { "do": { "en": "Rehearse once, by the clock", "ru": "Одна репетиция по часам", "uz": "Soat bilan bir marta repetitsiya" }, "to": "rehearse" },
+    { "do": { "en": "Rehearse once, by the clock", "ru": "Одна репетиция по часам", "uz": "Vaqt belgilab, bir marta sinov imtihoni" }, "to": "rehearse" },
     { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
    ]
   },
@@ -122,7 +122,7 @@
       ]
      }
     },
-    { "en": "After the rehearsal: which two things will I look at once more? Only two.", "ru": "После репетиции: на какие две вещи я взгляну ещё раз? Только две.", "uz": "Repetitsiyadan keyin: qaysi ikki narsaga yana bir qarayman? Faqat ikkita." }
+    { "en": "After the rehearsal: which two things will I look at once more? Only two.", "ru": "После репетиции: на какие две вещи я взгляну ещё раз? Только две.", "uz": "Sinov imtihonidan keyin: qaysi ikki narsani yana takrorlayman? Faqat ikkita." }
    ]
   },
   {

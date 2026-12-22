@@ -7,12 +7,12 @@
  "what": {
   "en": "You guess the questions, learn to answer in four sentences, get used to “and why?”, and have honest words ready for when you don’t know.",
   "ru": "Вы угадываете вопросы, учитесь отвечать в четырёх предложениях, привыкаете к «а почему?» и готовите честные слова на случай, когда не знаете.",
-  "uz": "Savollarni oldindan taxmin qilasiz, to‘rt gapda javob berishni o‘rganasiz, “nega?”ga ko‘nikasiz va bilmagan paytingiz uchun halol gap tayyorlab qo‘yasiz."
+  "uz": "Savollarni oldindan taxmin qilasiz, to‘rt gapda javob berishni va “nega?” degan savolga tayyor turishni mashq qilasiz. Javobni bilmasangiz, nima deyishni ham tayyorlaysiz."
  },
  "when": {
   "en": "You know it on paper, but in front of people the words don’t come.",
   "ru": "На бумаге вы всё знаете, а перед людьми слова не находятся.",
-  "uz": "Qog‘ozda hammasini bilasiz, odamlar oldida esa so‘z topilmaydi."
+  "uz": "Yozganda hammasini bilasiz, odamlar oldida esa gapira olmay qolasiz."
  },
  "for": [
   { "en": "Defending a thesis", "ru": "Защита диплома", "uz": "Diplom himoyasi" },

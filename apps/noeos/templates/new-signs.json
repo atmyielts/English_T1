@@ -15,12 +15,12 @@
  "what": {
   "en": "You learn the signs five at a time, find the one feature that separates the similar ones, write them from memory and end up reading whole groups.",
   "ru": "Вы учите знаки по пять, находите одну черту, которая отличает похожие, пишете их по памяти и в конце читаете целыми группами.",
-  "uz": "Belgilarni beshtadan o‘rganasiz, o‘xshashlarini ajratib turadigan bitta farqni topasiz, yoddan yozasiz va oxirida butun guruhlab o‘qiysiz."
+  "uz": "Belgilarni beshtadan o‘rganasiz, o‘xshashlarining farqini topasiz, yoddan yozasiz va oxirida ularni birdaniga guruhlab o‘qiysiz."
  },
  "when": {
   "en": "You look at a line and have to work out every single sign.",
   "ru": "Вы смотрите на строку и разбираете каждый знак по отдельности.",
-  "uz": "Satrga qaraysiz-u, har bir belgini alohida-alohida o‘ylab topasiz."
+  "uz": "Matnni o‘qiyotganda har bir belgini alohida eslashga to‘g‘ri keladi."
  },
  "for": [
   {

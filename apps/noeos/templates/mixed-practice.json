@@ -3,11 +3,11 @@
  "group": "skill",
  "minutes": 30,
  "length": { "en": "three to five weeks", "ru": "от трёх до пяти недель", "uz": "uch haftadan besh haftagacha" },
- "name": { "en": "Mixed, not in blocks", "ru": "Вперемешку, а не по порядку", "uz": "Bittalab emas, aralashtirib" },
+ "name": { "en": "Mixed, not in blocks", "ru": "Вперемешку, а не по порядку", "uz": "Aralash mashq qilish" },
  "what": {
   "en": "Instead of one kind of task twenty times over, you mix several. So each time you have to choose the method yourself, and not only carry it out.",
   "ru": "Вместо двадцати одинаковых заданий подряд вы смешиваете несколько видов. Так каждый раз приходится самим выбирать способ, а не только выполнять.",
-  "uz": "Yigirmata bir xil topshiriq o‘rniga bir necha turini aralashtirasiz. Shunda usulni har safar o‘zingiz tanlaysiz, shunchaki bajarib qo‘ya qolmaysiz."
+  "uz": "Yigirmata bir xil topshiriq o‘rniga har xil turlarini aralashtirib yechasiz. Shunda qaysi usul kerakligini har safar o‘zingiz tanlaysiz."
  },
  "when": {
   "en": "In practice everything works. In a real situation you don’t know where to begin.",

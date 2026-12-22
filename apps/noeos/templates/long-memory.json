@@ -10,17 +10,17 @@
  "name": {
   "en": "Remember it for years",
   "ru": "Помнить годами",
-  "uz": "Yillar davomida esda saqlash"
+  "uz": "Yillar davomida unutmaslik"
  },
  "what": {
   "en": "You choose little, turn it into a few well-made questions, and answer them at longer and longer gaps, until your life itself starts asking them.",
   "ru": "Вы отбираете немногое, превращаете в несколько хороших вопросов и отвечаете на них всё реже, пока об этом не начнёт спрашивать сама жизнь.",
-  "uz": "Ozgina narsani tanlab, bir nechta puxta savolga aylantirasiz va ularga tobora uzoqroq oraliqda javob berasiz, toki hayotning o‘zi so‘ray boshlaguncha."
+  "uz": "Eng kerakli narsalarni tanlab, savollarga aylantirasiz. Savollarga avval tez-tez, keyin borgan sari kamroq javob berasiz."
  },
  "when": {
   "en": "You finish books and courses, and a year later nothing is left.",
   "ru": "Вы дочитываете книги и проходите курсы, а через год ничего не остаётся.",
-  "uz": "Kitoblarni o‘qib, kurslarni tugatasiz, bir yildan keyin esa hech narsa qolmaydi."
+  "uz": "Kitob va kurslarni tugatasiz, bir yildan keyin esa hech narsa esingizda qolmaydi."
  },
  "for": [
   {
@@ -65,7 +65,7 @@
      "do": {
       "en": "Go through something you have learned, and keep two or three ideas",
       "ru": "Просмотреть что-то пройденное и сохранить две-три идеи",
-      "uz": "O‘rganganlaringizdan birini ko‘rib chiqib, ikki-uch fikr saqlash"
+      "uz": "O‘rganganlaringizdan birini ko‘rib chiqib, ikki-uch tushunchani saqlash"
      },
      "to": "page"
     }
@@ -227,7 +227,7 @@
    "title": {
     "en": "The question workshop",
     "ru": "Мастерская вопросов",
-    "uz": "Savollar ustaxonasi"
+    "uz": "Savollarni tayyorlash"
    },
    "put": [
     {

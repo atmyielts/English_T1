@@ -7,12 +7,12 @@
  "what": {
   "en": "You give a five-minute lesson, collect the questions it raises, and give a second lesson built on those questions.",
   "ru": "Вы проводите урок на пять минут, собираете вопросы, которые он вызвал, и на этих вопросах строите второй урок.",
-  "uz": "Besh daqiqalik dars berasiz, undan tug‘ilgan savollarni yig‘asiz va ikkinchi darsni shu savollar asosida qurasiz."
+  "uz": "Besh daqiqalik dars o‘tasiz, berilgan savollarni yozib olasiz va ikkinchi darsni shu savollar asosida tayyorlaysiz."
  },
  "when": {
   "en": "It is clear in your head until you have to say it.",
   "ru": "В голове всё ясно, пока не нужно сказать вслух.",
-  "uz": "Boshingizda hammasi aniq, toki aytib berishga to‘g‘ri kelmaguncha."
+  "uz": "O‘zingizga hammasi tushunarli, lekin boshqaga aytib berishga qiynalasiz."
  },
  "for": [
   { "en": "How a loan works", "ru": "Как устроен кредит", "uz": "Kredit qanday ishlaydi" },

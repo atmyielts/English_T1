@@ -3,11 +3,11 @@
  "group": "make",
  "minutes": 35,
  "length": { "en": "one to two weeks for one text", "ru": "одна или две недели на один текст", "uz": "bitta matnga bir-ikki hafta" },
- "name": { "en": "A text above your level", "ru": "Текст не по зубам", "uz": "Tishingiz o‘tmaydigan matn" },
+ "name": { "en": "A text above your level", "ru": "Текст не по зубам", "uz": "Qiyin matnni tushunish" },
  "what": {
   "en": "You read the same text four times, and each time you look for one thing only: the ground, the words, the skeleton, and whether it convinces you.",
   "ru": "Вы читаете один и тот же текст четыре раза и каждый раз ищете только одно: общий смысл, слова, скелет рассуждения и, наконец, убеждает ли он вас.",
-  "uz": "Bitta matnni to‘rt marta o‘qiysiz va har safar faqat bitta narsani qidirasiz: umumiy ma’no, so‘zlar, fikrning skeleti va nihoyat, u sizni ishontiradimi."
+  "uz": "Bitta matnni to‘rt marta o‘qiysiz. Har safar bitta narsaga e’tibor berasiz: mavzusi, so‘zlari, asosiy fikrlari va qanchalik ishonarli ekani."
  },
  "when": {
   "en": "You have read the first paragraph three times and still don’t know what it says.",

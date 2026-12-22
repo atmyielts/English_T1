@@ -7,12 +7,12 @@
  "what": {
   "en": "You collect your mistakes, sort them by why they happened, and find the few causes behind most of them. Those you close, one after another.",
   "ru": "Вы собираете свои ошибки, раскладываете их по причинам и находите те немногие, из-за которых случается большинство. Их вы и закрываете, одну за другой.",
-  "uz": "Xatolaringizni yig‘asiz, nega yuz berganiga qarab ajratasiz va ko‘pchiligining ortidagi bir nechta sababni topasiz. Keyin ularni birma-bir yopasiz."
+  "uz": "Xatolaringizni yozib borasiz, sababiga qarab guruhlaysiz va ko‘p takrorlanadigan sabablarni topasiz. Keyin ularni birma-bir tuzatasiz."
  },
  "when": {
   "en": "You make the same mistakes again and again and call it carelessness.",
   "ru": "Вы снова и снова делаете одни и те же ошибки и списываете их на невнимательность.",
-  "uz": "Bir xil xatolarni qayta-qayta qilasiz va buni e’tiborsizlik deb qo‘yasiz."
+  "uz": "Bir xil xatoni qayta-qayta qilasiz va buni e’tiborsizlikdan deb o‘ylaysiz."
  },
  "for": [
   { "en": "Physics problems", "ru": "Задачи по физике", "uz": "Fizika masalalari" },

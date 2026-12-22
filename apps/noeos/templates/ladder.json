@@ -3,16 +3,16 @@
  "group": "skill",
  "minutes": 30,
  "length": { "en": "three to six weeks", "ru": "от трёх до шести недель", "uz": "uch haftadan olti haftagacha" },
- "name": { "en": "A ladder of ten rungs", "ru": "Лестница из десяти ступеней", "uz": "O‘n pog‘onali narvon" },
+ "name": { "en": "A ladder of ten rungs", "ru": "Лестница из десяти ступеней", "uz": "Osondan qiyinga o‘n bosqich" },
  "what": {
   "en": "You build ten rungs from what you can do to what you want to do, find the one where about four tries in five succeed, and climb from there.",
   "ru": "Вы строите десять ступеней от того, что умеете, до того, чего хотите. Находите ту, где удаются примерно четыре попытки из пяти, и поднимаетесь оттуда.",
-  "uz": "Qo‘lingizdan keladigan narsadan xohlaganingizgacha o‘nta pog‘ona tuzasiz. Beshta urinishdan taxminan to‘rttasi chiqadiganini topib, o‘sha yerdan ko‘tarilasiz."
+  "uz": "Hozir qila oladiganingizdan maqsadingizgacha o‘nta bosqich tuzasiz. Beshta urinishdan to‘rttasi chiqadigan bosqichdan boshlab, birma-bir yuqorilaysiz."
  },
  "when": {
   "en": "It is either so easy that it bores you or so hard that you give up.",
   "ru": "Всегда или так легко, что скучно, или так трудно, что опускаются руки.",
-  "uz": "Yo zeriktiradigan darajada oson, yo qo‘l siltaydigan darajada qiyin."
+  "uz": "Mashqlar yo juda oson, yo haddan tashqari qiyin."
  },
  "for": [
   { "en": "Rock climbing", "ru": "Скалолазание", "uz": "Qoyaga chiqish" },

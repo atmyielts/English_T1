@@ -3,16 +3,16 @@
  "group": "understand",
  "minutes": 25,
  "length": { "en": "about a week for one good question", "ru": "около недели на один хороший вопрос", "uz": "bitta yaxshi savolga taxminan bir hafta" },
- "name": { "en": "Why, down to the floor", "ru": "«Почему» до самого дна", "uz": "“Nega” deb so‘rab, tubigacha" },
+ "name": { "en": "Why, down to the floor", "ru": "«Почему» до самого дна", "uz": "“Nega?” deb oxirigacha so‘rash" },
  "what": {
   "en": "You take one fact and ask why until no deeper answer comes. Then you climb back up and find something nobody told you.",
   "ru": "Вы берёте один факт и спрашиваете «почему», пока ответы не кончатся. Потом поднимаетесь обратно и находите то, чего вам никто не говорил.",
-  "uz": "Bitta faktni olib, javob tugaguncha “nega” deb so‘raysiz. Keyin yuqoriga qaytib chiqib, sizga hech kim aytmagan narsani topasiz."
+  "uz": "Bitta faktni olib, javob topilmay qolguncha ketma-ket “nega?” deb so‘raysiz. Keyin topganlaringizdan o‘zingiz yangi xulosa chiqarasiz."
  },
  "when": {
   "en": "You know that it is so, but not why.",
   "ru": "Вы знаете, что это так, но не знаете почему.",
-  "uz": "Shundayligini bilasiz, lekin negaligini bilmaysiz."
+  "uz": "Nima ekanini bilasiz, lekin nega shundayligini bilmaysiz."
  },
  "for": [
   { "en": "Why prices rise", "ru": "Почему растут цены", "uz": "Narxlar nega oshadi" },

@@ -3,16 +3,16 @@
  "group": "understand",
  "minutes": 30,
  "length": { "en": "about two weeks", "ru": "около двух недель", "uz": "taxminan ikki hafta" },
- "name": { "en": "From examples to the rule", "ru": "От примеров к правилу", "uz": "Misollardan qoidaga" },
+ "name": { "en": "From examples to the rule", "ru": "От примеров к правилу", "uz": "Misollardan qoidani topish" },
  "what": {
   "en": "You collect examples, sort them, and work out the rule yourself. Only then do you open the page where it is written.",
   "ru": "Вы собираете примеры, раскладываете их и сами выводите правило. И только потом открываете страницу, где оно написано.",
-  "uz": "Misollar yig‘asiz, ularni saralaysiz va qoidani o‘zingiz chiqarasiz. Shundan keyingina u yozilgan sahifani ochasiz."
+  "uz": "Misol to‘playsiz, ularni guruhlaysiz va qoidani o‘zingiz chiqarasiz. Keyin kitobdagi qoida bilan solishtirasiz."
  },
  "when": {
   "en": "You know the rule by heart and don’t notice when it applies.",
   "ru": "Правило вы знаете наизусть, но не замечаете, когда оно нужно.",
-  "uz": "Qoidani yoddan bilasiz, lekin qachon kerakligini payqamaysiz."
+  "uz": "Qoidani yoddan bilasiz, lekin qachon qo‘llashni payqamaysiz."
  },
  "for": [
   { "en": "Word endings", "ru": "Окончания слов", "uz": "So‘z qo‘shimchalari" },

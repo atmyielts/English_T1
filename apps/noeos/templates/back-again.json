@@ -15,12 +15,12 @@
  "what": {
   "en": "First you see how much is still there. Then you separate what comes back at a hint from what is really gone, and repair only the gaps.",
   "ru": "Сначала вы смотрите, сколько ещё осталось. Потом отделяете то, что вспоминается по подсказке, от того, что ушло совсем, и чините только пробелы.",
-  "uz": "Avval qancha narsa qolganini ko‘rasiz. Keyin ozgina ishora bilan eslanadiganini butunlay ketganidan ajratasiz va faqat bo‘shliqlarni to‘ldirasiz."
+  "uz": "Avval nimalar esingizda qolganini tekshirasiz. Keyin tez eslanadigan narsalarni butunlay unutilganlaridan ajratasiz va faqat unutilganini qayta o‘rganasiz."
  },
  "when": {
   "en": "You knew this once, and starting again from page one feels wrong.",
   "ru": "Когда-то вы это знали, и начинать снова с первой страницы обидно.",
-  "uz": "Buni bir paytlar bilardingiz va yana birinchi sahifadan boshlash alam qiladi."
+  "uz": "Buni ilgari bilgansiz, hammasini boshidan o‘qigingiz kelmayapti."
  },
  "for": [
   {

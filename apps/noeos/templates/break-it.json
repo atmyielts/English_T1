@@ -3,16 +3,16 @@
  "group": "understand",
  "minutes": 25,
  "length": { "en": "about ten days", "ru": "около десяти дней", "uz": "taxminan o‘n kun" },
- "name": { "en": "Where it stops being true", "ru": "Где это перестаёт быть верным", "uz": "Qayerda to‘g‘ri bo‘lmay qoladi" },
+ "name": { "en": "Where it stops being true", "ru": "Где это перестаёт быть верным", "uz": "Qoida qachon ishlamaydi" },
  "what": {
   "en": "You take something you rely on and push it to extremes until it fails. The place where it fails shows what it silently depended on.",
   "ru": "Вы берёте то, на что полагаетесь, и доводите до крайности, пока оно не сломается. Место поломки покажет, на чём всё молча держалось.",
-  "uz": "O‘zingiz tayanadigan fikrni olib, buzilguncha chegarasiga olib borasiz. Buzilgan joyi u nimaga jimgina tayanib turganini ko‘rsatadi."
+  "uz": "O‘zingiz ishlatadigan qoidani eng chekka holatlarda sinab ko‘rasiz. Ishlamay qolgan joyi u qanday shartlarda to‘g‘ri ekanini ko‘rsatadi."
  },
  "when": {
   "en": "You can use it, but you couldn’t say when not to.",
   "ru": "Вы умеете этим пользоваться, но не скажете, когда не стоит.",
-  "uz": "Uni qo‘llay olasiz, lekin qachon qo‘llamaslik kerakligini ayta olmaysiz."
+  "uz": "Uni qo‘llay olasiz, lekin qachon qo‘llab bo‘lmasligini ayta olmaysiz."
  },
  "for": [
   { "en": "Physics formulas", "ru": "Формулы в физике", "uz": "Fizika formulalari" },
