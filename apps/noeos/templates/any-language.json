@@ -10,12 +10,12 @@
  "name": {
   "en": "Any language from zero",
   "ru": "Любой язык с нуля",
-  "uz": "Istalgan til noldan"
+  "uz": "Istalgan tilni noldan o‘rganish"
  },
  "what": {
   "en": "You take ten sentences you would really say and find in them how the language works: its sounds, its order, its politeness. Then you talk with somebody.",
   "ru": "Вы берёте десять фраз, которые сами сказали бы, и по ним видите, как устроен язык: звуки, порядок слов, вежливость. А потом говорите с живым человеком.",
-  "uz": "O‘zingiz chindan aytadigan o‘nta gapni olasiz va til qanday tuzilganini shulardan ko‘rasiz: tovushlar, so‘z tartibi, hurmat. Keyin kimdir bilan suhbatlashasiz."
+  "uz": "Hayotda aytadigan o‘nta gapni olasiz va ular orqali tilning tovushlari, so‘z tartibi va muomala odobini o‘rganasiz. Keyin kimdir bilan suhbatlashasiz."
  },
  "when": {
   "en": "You are starting with nothing and don’t know what to take first.",
@@ -133,7 +133,7 @@
      "do": {
       "en": "Turn one sentence and keep what moved as an idea",
       "ru": "Изменить одну фразу и сохранить как идею то, что сдвинулось",
-      "uz": "Bitta gapni o‘zgartirib, siljigan narsani fikr sifatida saqlash"
+      "uz": "Bitta gapni o‘zgartirib, siljigan narsani tushuncha sifatida saqlash"
      },
      "to": "page"
     },
@@ -141,7 +141,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -208,7 +208,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }

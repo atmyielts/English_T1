@@ -15,12 +15,12 @@
  "what": {
   "en": "Each day begins with an empty page and what you remember. Then you compare, mark three kinds of holes, and read only for those.",
   "ru": "Каждый день начинается с чистого листа и того, что вы помните. Потом вы сравниваете, отмечаете три вида пробелов и читаете только ради них.",
-  "uz": "Har kun bo‘sh sahifa va esingizda qolgan narsa bilan boshlanadi. Keyin solishtirasiz, uch xil bo‘shliqni belgilaysiz va faqat ular uchun o‘qiysiz."
+  "uz": "Har kuni bo‘sh sahifaga esingizda qolganini yozasiz. Keyin kitob bilan solishtirasiz, xato va unutilgan joylarni belgilaysiz va faqat shularni o‘qiysiz."
  },
  "when": {
   "en": "It all looks familiar when you reread it, and is gone when somebody asks.",
   "ru": "Когда перечитываете, всё знакомо, а когда спрашивают, в голове пусто.",
-  "uz": "Qayta o‘qisangiz, hammasi tanish, birov so‘rasa, hech narsa esga kelmaydi."
+  "uz": "Qayta o‘qiganda hammasi tanish, birov so‘rasa, hech narsa esingizga kelmaydi."
  },
  "for": [
   {
@@ -106,7 +106,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -141,7 +141,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }

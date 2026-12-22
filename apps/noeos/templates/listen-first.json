@@ -10,17 +10,17 @@
  "name": {
   "en": "The ear comes first",
   "ru": "Сначала на слух",
-  "uz": "Avval quloq"
+  "uz": "Avval tinglab tushunish"
  },
  "what": {
   "en": "The same half minute of speech, many times: first its tune, then where the words begin, then on paper. Only after that do you read what was said.",
   "ru": "Одни и те же полминуты речи, много раз: сначала мелодия, потом границы слов, потом запись на бумаге. И только после этого вы читаете, что было сказано.",
-  "uz": "O‘sha yarim daqiqalik nutq, ko‘p marta: avval ohangi, keyin so‘zlar qayerdan boshlanishi, keyin qog‘ozda. Nima deyilganini shundan keyingina o‘qiysiz."
+  "uz": "Yarim daqiqalik nutqni ko‘p marta tinglaysiz: avval ohangini, keyin so‘zlar chegarasini ajratasiz, keyin yozib ko‘rasiz. Matnini oxirida o‘qiysiz."
  },
  "when": {
   "en": "You can read it, but when people speak it is one long noise.",
   "ru": "Читать вы можете, а живая речь сливается в сплошной шум.",
-  "uz": "O‘qiy olasiz, lekin odamlar gapirsa, hammasi bitta uzun shovqinga aylanadi."
+  "uz": "O‘qiganda tushunasiz, odamlar gapirganda esa so‘zlarni ajrata olmaysiz."
  },
  "for": [
   {
@@ -165,7 +165,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }

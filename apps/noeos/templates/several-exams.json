@@ -7,7 +7,7 @@
  "what": {
   "en": "All the exams on one sheet, one week you can really keep, subjects that take turns, and a fixed place for the one you would rather avoid.",
   "ru": "Все экзамены на одном листе, неделя, которую и правда можно выдержать, предметы по очереди и постоянное место для того, за который не хочется садиться.",
-  "uz": "Barcha imtihonlar bitta varaqda, haqiqatan amal qilsa bo‘ladigan hafta, navbat bilan keladigan fanlar va o‘zingiz qochadigan fan uchun qat’iy joy."
+  "uz": "Barcha imtihonlarni bitta varaqqa yozasiz, haqiqatan bajara oladigan haftalik reja tuzasiz, fanlarni navbat bilan o‘qiysiz. Yoqtirmagan faningizga ham aniq vaqt ajratasiz."
  },
  "when": {
   "en": "Whichever subject you study, you think about the others.",
@@ -69,7 +69,7 @@
    },
    "until": { "by": "pages" },
    "day": [
-    { "do": { "en": "Rehearse the exam that comes next", "ru": "Репетиция ближайшего экзамена", "uz": "Eng yaqin imtihonning repetitsiyasi" }, "to": "rehearse" },
+    { "do": { "en": "Rehearse the exam that comes next", "ru": "Репетиция ближайшего экзамена", "uz": "Eng yaqin imtihon uchun sinov imtihoni" }, "to": "rehearse" },
     { "do": { "en": "Twenty minutes for the one after it, so that it doesn’t go cold", "ru": "Двадцать минут на следующий за ним, чтобы не остыл", "uz": "Undan keyingisiga yigirma daqiqa, sovib qolmasin" }, "to": "practise" }
    ]
   }

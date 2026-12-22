@@ -15,12 +15,12 @@
  "what": {
   "en": "You find out why each word is there, learn from the last part back to the first, tighten the joints between the parts, and say it to a person.",
   "ru": "Вы выясняете, зачем стоит каждое слово, учите от последней части к первой, укрепляете стыки между частями и рассказываете живому человеку.",
-  "uz": "Har bir so‘z nega turganini aniqlaysiz, oxirgi qismdan birinchisiga qarab yodlaysiz, qismlar orasidagi ulanish joylarini mustahkamlaysiz va odamga aytib berasiz."
+  "uz": "Har bir so‘zning ma’nosini tushunasiz, matnni oxiridan boshiga qarab qismlab yodlaysiz, qismlarni bir-biriga ulashni mashq qilasiz va kimgadir aytib berasiz."
  },
  "when": {
   "en": "“Something like that” won’t do here. Each word has to be right.",
   "ru": "«Примерно так» здесь не годится. Верным должно быть каждое слово.",
-  "uz": "Bu yerda “taxminan shunday” ketmaydi. Har bir so‘z to‘g‘ri bo‘lishi kerak."
+  "uz": "Taxminan aytish yetmaydi, har bir so‘z aniq bo‘lishi kerak."
  },
  "for": [
   {
@@ -99,7 +99,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -167,7 +167,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }

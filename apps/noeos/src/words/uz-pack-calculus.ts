@@ -265,7 +265,7 @@ export default {
   "At the top the speed is 0, but the acceleration is not. If it were, the stone would stay up there.": "Eng baland nuqtada tezlik 0, tezlanish esa nol emas. Agar shunday bo‘lganida, tosh o‘sha yerda muallaq qolardi.",
   "Newton worked out his calculus for exactly this: to say how things move.": "Nyuton hosila va integral hisobini aynan shuning uchun yaratgan: jismlar qanday harakatlanishini ifodalash uchun.",
   "Function": "Funksiya",
-  "What it says": "Nimani bildiradi",
+  "What it says": 'Ma’nosi nima',
   "For s = 20t − 5t²": "s = 20t − 5t² uchun",
   "where it is": "jism qayerda",
   "how fast it moves": "u qanchalik tez harakatlanadi",

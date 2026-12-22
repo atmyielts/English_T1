@@ -3,11 +3,11 @@
  "group": "make",
  "minutes": 40,
  "length": { "en": "as long as the lessons you choose, plus a week", "ru": "сколько займут выбранные уроки, плюс неделя", "uz": "tanlagan darslaringiz qancha bo‘lsa, shuncha va yana bir hafta" },
- "name": { "en": "A course you actually finish", "ru": "Курс, который вы закончите", "uz": "Oxiriga yetkaziladigan kurs" },
+ "name": { "en": "A course you actually finish", "ru": "Курс, который вы закончите", "uz": "Videokursni oxirigacha tugatish" },
  "what": {
   "en": "You choose the lessons you need, stop the video before each answer to guess it, write notes only afterwards, and make something of your own alongside.",
   "ru": "Вы выбираете нужные уроки, останавливаете видео перед ответом и угадываете его, записи делаете только после, а рядом ведёте свою работу.",
-  "uz": "Kerakli darslarni tanlaysiz, javobdan oldin videoni to‘xtatib, o‘zingiz taxmin qilasiz, yozuvni faqat keyin qilasiz va yonma-yon o‘z ishingizni yaratasiz."
+  "uz": "Faqat kerakli darslarni tanlaysiz, javob aytilishidan oldin videoni to‘xtatib, o‘zingiz o‘ylaysiz, keyin yozib olasiz. Shu bilan birga o‘z ishingizni ham qilasiz."
  },
  "when": {
   "en": "You have bought three courses, and in each one you are at lesson four.",

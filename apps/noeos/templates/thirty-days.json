@@ -10,17 +10,17 @@
  "name": {
   "en": "Thirty days from nothing",
   "ru": "Тридцать дней с нуля",
-  "uz": "Noldan o‘ttiz kun"
+  "uz": "Noldan boshlab o‘ttiz kun"
  },
  "what": {
   "en": "A small portion every day and a look back every week. On day thirty you repeat the task from day one and put the two side by side.",
   "ru": "Каждый день маленькая порция, каждую неделю взгляд назад. На тридцатый день вы повторяете задание первого дня и кладёте оба результата рядом.",
-  "uz": "Har kuni kichik ulush, har hafta orqaga bir nazar. O‘ttizinchi kuni birinchi kundagi vazifani takrorlaysiz va ikkalasini yonma-yon qo‘yasiz."
+  "uz": "Har kuni ozgina o‘rganasiz, har hafta natijani ko‘rib chiqasiz. O‘ttizinchi kuni birinchi kungi topshiriqni qayta bajarib, ikkalasini solishtirasiz."
  },
  "when": {
   "en": "You want to begin at last, and you have given up before.",
   "ru": "Хочется наконец начать, а раньше уже не раз бросали.",
-  "uz": "Nihoyat boshlamoqchisiz, lekin oldin tashlab qo‘ygan paytlaringiz bo‘lgan."
+  "uz": "Boshlamoqchisiz, lekin ilgari bir necha marta tashlab qo‘ygansiz."
  },
  "for": [
   {
@@ -98,7 +98,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -132,7 +132,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     },
@@ -174,7 +174,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }

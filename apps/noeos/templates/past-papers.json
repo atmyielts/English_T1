@@ -7,12 +7,12 @@
  "what": {
   "en": "One old paper done cold, marked strictly, every lost point traced to its cause and the paper done again. A few papers used up like this teach more than a pile.",
   "ru": "Один старый вариант без подготовки, строгая проверка, причина каждого потерянного балла и ещё одна попытка. Несколько вариантов, разобранных так, дают больше, чем целая стопка.",
-  "uz": "Bitta eski variantni tayyorgarliksiz ishlaysiz, qattiq tekshirasiz, har bir yo‘qotilgan ball sababini topib, qayta ishlaysiz. Shunday ishlangan bir necha variant bir dastasidan foydaliroq."
+  "uz": "Bitta eski variantni tayyorgarliksiz yechasiz, qat’iy tekshirasiz, har bir yo‘qotilgan ball sababini topasiz va variantni qayta yechasiz."
  },
  "when": {
   "en": "You do one old paper after another and the result stays where it is.",
   "ru": "Вы решаете вариант за вариантом, а результат стоит на месте.",
-  "uz": "Variant ketidan variant ishlaysiz, natija esa joyidan jilmaydi."
+  "uz": "Ketma-ket variant yechasiz, lekin natija o‘zgarmayapti."
  },
  "for": [
   { "en": "Physics", "ru": "Физика", "uz": "Fizika" },
@@ -55,7 +55,7 @@
    "until": { "by": "tries", "kind": "use", "n": 20 },
    "day": [
     { "do": { "en": "Repair one mistake until it comes out right alone", "ru": "Чинить одну ошибку, пока не получится без помощи", "uz": "Bitta xatoni yordamsiz to‘g‘ri chiqquncha tuzatish" }, "to": "mistakes" },
-    { "do": { "en": "Learn one thing you didn’t know, and keep it as an idea", "ru": "Выучить одно, чего не знали, и сохранить как идею", "uz": "Bilmagan bitta narsangizni o‘rganib, fikr sifatida saqlash" }, "to": "page" },
+    { "do": { "en": "Learn one thing you didn’t know, and keep it as an idea", "ru": "Выучить одно, чего не знали, и сохранить как идею", "uz": "Bilmagan bitta narsangizni o‘rganib, tushuncha sifatida saqlash" }, "to": "page" },
     { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
    ]
   },
@@ -69,7 +69,7 @@
    "until": { "by": "runs", "n": 2, "score": 0.75 },
    "day": [
     { "do": { "en": "Do the lost questions again, without the solution", "ru": "Переделать вопросы с потерянными баллами, не глядя в решение", "uz": "Ball yo‘qotilgan savollarni yechimga qaramay qayta ishlash" }, "to": "page" },
-    { "do": { "en": "Rehearse with fresh questions", "ru": "Репетиция на новых вопросах", "uz": "Yangi savollar bilan repetitsiya" }, "to": "rehearse" }
+    { "do": { "en": "Rehearse with fresh questions", "ru": "Репетиция на новых вопросах", "uz": "Yangi savollar bilan sinov imtihoni" }, "to": "rehearse" }
    ]
   }
  ],

@@ -3,16 +3,16 @@
  "group": "understand",
  "minutes": 35,
  "length": { "en": "two to three weeks", "ru": "две-три недели", "uz": "ikki-uch hafta" },
- "name": { "en": "Build it from the ground", "ru": "Построить с нуля", "uz": "Noldan qayta qurish" },
+ "name": { "en": "Build it from the ground", "ru": "Построить с нуля", "uz": "Asosidan qayta tuzish" },
  "what": {
   "en": "You take a thing apart, keep only what can’t be otherwise, and build it again from that. Then you lay yours beside the real one.",
   "ru": "Вы разбираете вещь на части, оставляете только то, без чего нельзя, и строите её заново. Потом сравниваете своё с настоящим.",
-  "uz": "Narsani qismlarga ajratasiz, faqat busiz bo‘lmaydiganini qoldirasiz va shundan qaytadan qurasiz. Keyin o‘zingiznikini haqiqiysi bilan solishtirasiz."
+  "uz": "Biror narsani qismlarga ajratasiz, eng zarurlarini qoldirasiz va shulardan qayta tuzasiz. Keyin natijangizni haqiqiysi bilan solishtirasiz."
  },
  "when": {
   "en": "You can do it the usual way, but only the usual way.",
   "ru": "Вы умеете делать так, как принято, и только так.",
-  "uz": "Odatdagidek qila olasiz, lekin faqat odatdagidek."
+  "uz": "Odatdagi usulda bajara olasiz, boshqacha qilishni esa bilmaysiz."
  },
  "for": [
   { "en": "Geometry", "ru": "Геометрия", "uz": "Geometriya" },

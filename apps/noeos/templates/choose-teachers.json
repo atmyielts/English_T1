@@ -10,12 +10,12 @@
  "name": {
   "en": "One teacher out of many",
   "ru": "Один учитель из многих",
-  "uz": "Ko‘p ustozlar ichidan bittasi"
+  "uz": "Eng mos kitob yoki kursni tanlash"
  },
  "what": {
   "en": "Three books, courses or channels get the same test: one hard point. You keep the one that left the most in you, and close the other tabs.",
   "ru": "Три книги, курса или канала проходят одно испытание: одно трудное место. Вы оставляете то, после чего в голове осталось больше всего, и закрываете остальные вкладки.",
-  "uz": "Uchta kitob, kurs yoki kanal bir xil sinovdan o‘tadi: bitta qiyin joy. Sizda eng ko‘p iz qoldirganini olasiz, qolgan oynalarni yopasiz."
+  "uz": "Uchta kitob, kurs yoki kanalni bitta qiyin mavzuda solishtirasiz. Qaysi biridan ko‘proq tushunsangiz, o‘shani tanlaysiz, qolganini yopasiz."
  },
  "when": {
   "en": "You have saved forty lessons and haven’t started a single one.",
@@ -148,7 +148,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     },

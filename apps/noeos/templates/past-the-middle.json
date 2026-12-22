@@ -10,12 +10,12 @@
  "name": {
   "en": "Past the middle level",
   "ru": "Сдвинуться со среднего уровня",
-  "uz": "O‘rta darajadan nariga"
+  "uz": "O‘rta darajadan yuqoriga"
  },
  "what": {
   "en": "One narrow topic, three mistakes of your own and more exact words. You get better in one place where you can hear it, and then you take the next.",
   "ru": "Одна узкая тема, три собственные ошибки и более точные слова. Вы становитесь лучше в одном месте, где это слышно, а потом берёте следующее.",
-  "uz": "Bitta tor mavzu, o‘zingizning uchta xatoyingiz va aniqroq so‘zlar. Avval bir joyda, sezilarli darajada yaxshilanasiz, keyin navbatdagisini olasiz."
+  "uz": "Bitta tor mavzu tanlaysiz, uchta doimiy xatoyingizni tuzatasiz va aniqroq so‘zlar ishlatasiz. Farqi sezilgach, keyingi mavzuga o‘tasiz."
  },
  "when": {
   "en": "You understand almost everything and speak the same way as a year ago.",
@@ -105,7 +105,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -147,7 +147,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }

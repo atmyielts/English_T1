@@ -3,11 +3,11 @@
  "group": "skill",
  "minutes": 30,
  "length": { "en": "three to five weeks", "ru": "от трёх до пяти недель", "uz": "uch haftadan besh haftagacha" },
- "name": { "en": "Mixed, not in blocks", "ru": "Вперемешку, а не по порядку", "uz": "Bittalab emas, aralashtirib" },
+ "name": { "en": "Mixed, not in blocks", "ru": "Вперемешку, а не по порядку", "uz": "Aralash mashq qilish" },
  "what": {
   "en": "Instead of one kind of task twenty times over, you mix several. So each time you have to choose the method yourself, and not only carry it out.",
   "ru": "Вместо двадцати одинаковых заданий подряд вы смешиваете несколько видов. Так каждый раз приходится самим выбирать способ, а не только выполнять.",
-  "uz": "Yigirmata bir xil topshiriq o‘rniga bir necha turini aralashtirasiz. Shunda usulni har safar o‘zingiz tanlaysiz, shunchaki bajarib qo‘ya qolmaysiz."
+  "uz": "Yigirmata bir xil topshiriq o‘rniga har xil turlarini aralashtirib yechasiz. Shunda qaysi usul kerakligini har safar o‘zingiz tanlaysiz."
  },
  "when": {
   "en": "In practice everything works. In a real situation you don’t know where to begin.",
@@ -43,7 +43,7 @@
    "until": { "by": "ideas", "n": 4 },
    "day": [
     { "do": { "en": "Name the method for ten tasks, solve none", "ru": "Назвать способ для десяти заданий, не выполняя", "uz": "O‘nta topshiriqning usulini aytish, bajarmasdan" }, "to": "page" },
-    { "do": { "en": "Keep one sign as an idea", "ru": "Сохранить один признак как идею", "uz": "Bitta belgini fikr sifatida saqlash" } }
+    { "do": { "en": "Keep one sign as an idea", "ru": "Сохранить один признак как идею", "uz": "Bitta belgini tushuncha sifatida saqlash" } }
    ]
   },
   {
@@ -57,7 +57,7 @@
    "day": [
     { "do": { "en": "A mixed half hour", "ru": "Полчаса вперемешку", "uz": "Yarim soat aralash mashq" }, "to": "page" },
     { "do": { "en": "Ten mixed problems", "ru": "Десять разных задач", "uz": "O‘nta aralash masala" }, "to": "mixed" },
-    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugun qaytgan narsalarni takrorlash" }, "to": "practise" }
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugungi takrorlashni bajarish" }, "to": "practise" }
    ]
   },
   {

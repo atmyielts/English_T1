@@ -7,7 +7,7 @@
  "what": {
   "en": "You record a minute of what you do, watch it with a coach’s eyes and choose one thing to change. Then you record again and compare.",
   "ru": "Вы записываете минуту своей работы, смотрите на неё глазами тренера и выбираете что-то одно, что стоит изменить. Потом записываете снова и сравниваете.",
-  "uz": "Ishingizning bir daqiqasini yozib olasiz, murabbiy ko‘zi bilan ko‘rasiz va o‘zgartirish uchun bitta narsani tanlaysiz. Keyin yana yozib olib, solishtirasiz."
+  "uz": "Ishingizni bir daqiqa videoga yoki ovozga yozib olasiz, murabbiydek baholaysiz va o‘zgartirish uchun bitta narsani tanlaysiz. Keyin yana yozib, solishtirasiz."
  },
  "when": {
   "en": "You have no teacher, and you can’t tell what to change.",
@@ -43,7 +43,7 @@
    "until": { "by": "ideas", "n": 4 },
    "day": [
     { "do": { "en": "Watch once with one question", "ru": "Посмотреть один раз с одним вопросом", "uz": "Bitta savol bilan bir marta ko‘rish" }, "to": "page" },
-    { "do": { "en": "Keep one observation as an idea", "ru": "Сохранить одно наблюдение как идею", "uz": "Bitta kuzatuvni fikr sifatida saqlash" } }
+    { "do": { "en": "Keep one observation as an idea", "ru": "Сохранить одно наблюдение как идею", "uz": "Bitta kuzatuvni tushuncha sifatida saqlash" } }
    ]
   },
   {

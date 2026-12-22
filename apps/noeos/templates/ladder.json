@@ -3,16 +3,16 @@
  "group": "skill",
  "minutes": 30,
  "length": { "en": "three to six weeks", "ru": "от трёх до шести недель", "uz": "uch haftadan olti haftagacha" },
- "name": { "en": "A ladder of ten rungs", "ru": "Лестница из десяти ступеней", "uz": "O‘n pog‘onali narvon" },
+ "name": { "en": "A ladder of ten rungs", "ru": "Лестница из десяти ступеней", "uz": "Osondan qiyinga o‘n bosqich" },
  "what": {
   "en": "You build ten rungs from what you can do to what you want to do, find the one where about four tries in five succeed, and climb from there.",
   "ru": "Вы строите десять ступеней от того, что умеете, до того, чего хотите. Находите ту, где удаются примерно четыре попытки из пяти, и поднимаетесь оттуда.",
-  "uz": "Qo‘lingizdan keladigan narsadan xohlaganingizgacha o‘nta pog‘ona tuzasiz. Beshta urinishdan taxminan to‘rttasi chiqadiganini topib, o‘sha yerdan ko‘tarilasiz."
+  "uz": "Hozir qila oladiganingizdan maqsadingizgacha o‘nta bosqich tuzasiz. Beshta urinishdan to‘rttasi chiqadigan bosqichdan boshlab, birma-bir yuqorilaysiz."
  },
  "when": {
   "en": "It is either so easy that it bores you or so hard that you give up.",
   "ru": "Всегда или так легко, что скучно, или так трудно, что опускаются руки.",
-  "uz": "Yo zeriktiradigan darajada oson, yo qo‘l siltaydigan darajada qiyin."
+  "uz": "Mashqlar yo juda oson, yo haddan tashqari qiyin."
  },
  "for": [
   { "en": "Rock climbing", "ru": "Скалолазание", "uz": "Qoyaga chiqish" },
@@ -26,19 +26,19 @@
    "do": {
     "en": "Write the top rung first, then the lowest, then what lies between. Let each rung be harder in one way only. If two things change at once, you can’t tell which one stopped you.",
     "ru": "Сначала запишите верхнюю ступень, потом нижнюю, потом то, что между ними. Пусть каждая труднее только в чём-то одном. Если меняются сразу две вещи, будет непонятно, на чём вы споткнулись.",
-    "uz": "Avval eng yuqori pog‘onani yozing, keyin eng pastkisini, so‘ng orasini to‘ldiring. Har bir pog‘ona faqat bir jihatdan qiyinroq bo‘lsin. Birdan ikki narsa o‘zgarsa, qaysi biri to‘xtatganini bilib bo‘lmaydi."
+    "uz": "Avval eng yuqori bosqichni yozing, keyin eng pastkisini, so‘ng orasini to‘ldiring. Har bir bosqich faqat bir jihatdan qiyinroq bo‘lsin. Birdan ikki narsa o‘zgarsa, qaysi biri to‘xtatganini bilib bo‘lmaydi."
    },
    "until": { "by": "pages" },
    "day": [
-    { "do": { "en": "Write or improve a few rungs", "ru": "Записать или поправить несколько ступеней", "uz": "Bir nechta pog‘onani yozish yoki tuzatish" }, "to": "page" }
+    { "do": { "en": "Write or improve a few rungs", "ru": "Записать или поправить несколько ступеней", "uz": "Bir nechta bosqichni yozish yoki tuzatish" }, "to": "page" }
    ]
   },
   {
-   "name": { "en": "Find your rung", "ru": "Найти свою ступень", "uz": "O‘z pog‘onangizni topish" },
+   "name": { "en": "Find your rung", "ru": "Найти свою ступень", "uz": "O‘z bosqichingizni topish" },
    "do": {
     "en": "Start low and go up quickly until it stops working. Your rung is where about four tries in five succeed. There you still fail sometimes, so there is something to learn, and you succeed often enough to know how it should be.",
     "ru": "Начните снизу и быстро поднимайтесь, пока не перестанет получаться. Ваша ступень там, где удаются примерно четыре попытки из пяти. Иногда вы ошибаетесь, значит, есть чему учиться, а удач хватает, чтобы знать, как должно быть.",
-    "uz": "Pastdan boshlab, chiqmay qolguncha tez ko‘tariling. Beshta urinishdan taxminan to‘rttasi chiqadigan joy sizning pog‘onangiz. U yerda ba’zan xato qilasiz, demak o‘rganadigan narsa bor, lekin qanday bo‘lishi kerakligini bilish uchun ham yetarlicha ko‘p chiqadi."
+    "uz": "Pastdan boshlab, chiqmay qolguncha tez ko‘tariling. Beshta urinishdan taxminan to‘rttasi chiqadigan joy sizning bosqichingiz. U yerda ba’zan xato qilasiz, demak o‘rganadigan narsa bor, lekin qanday bo‘lishi kerakligini bilish uchun ham yetarlicha ko‘p chiqadi."
    },
    "until": { "by": "pages" },
    "day": [
@@ -50,12 +50,12 @@
    "do": {
     "en": "Make five tries, then decide. All five right: up. Four: another round here. Three or fewer: down one. The count decides, not your mood.",
     "ru": "Сделайте пять попыток, потом решайте. Все пять верно: вверх. Четыре: ещё круг здесь. Три и меньше: на ступень вниз. Решает счёт, а не настроение.",
-    "uz": "Besh marta urinib ko‘ring, keyin qaror qiling. Beshtasi ham to‘g‘ri: yuqoriga. To‘rttasi: shu yerda yana bir davra. Uchta va kamroq: bir pog‘ona pastga. Kayfiyat emas, sanoq hal qiladi."
+    "uz": "Besh marta urinib ko‘ring, keyin qaror qiling. Beshtasi ham to‘g‘ri: yuqoriga. To‘rttasi: shu yerda yana bir davra. Uchta va kamroq: bir bosqich pastga. Kayfiyat emas, sanoq hal qiladi."
    },
    "until": { "by": "days", "n": 10 },
    "day": [
     { "do": { "en": "Half an hour on the ladder", "ru": "Полчаса на лестнице", "uz": "Narvonda yarim soat" }, "to": "page" },
-    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugun qaytgan narsalarni takrorlash" }, "to": "practise" }
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugungi takrorlashni bajarish" }, "to": "practise" }
    ]
   },
   {
@@ -63,11 +63,11 @@
    "do": {
     "en": "Nobody gives you nine easier tasks first in real life. Try the tenth rung straight away, on different days and with tasks you did not put there yourself.",
     "ru": "В жизни никто не даст вам сначала девять задач полегче. Попробуйте десятую ступень сразу, в разные дни и на заданиях, которые придумали не вы.",
-    "uz": "Hayotda hech kim sizga avval to‘qqizta yengilroq topshiriq bermaydi. O‘ninchi pog‘onani birdaniga, turli kunlarda va o‘zingiz tuzmagan topshiriqlarda sinab ko‘ring."
+    "uz": "Hayotda hech kim sizga avval to‘qqizta yengilroq topshiriq bermaydi. O‘ninchi bosqichni birdaniga, turli kunlarda va o‘zingiz tuzmagan topshiriqlarda sinab ko‘ring."
    },
    "until": { "by": "pages" },
    "day": [
-    { "do": { "en": "The top rung first, before anything else", "ru": "Сразу верхняя ступень, раньше всего остального", "uz": "Hamma narsadan oldin eng yuqori pog‘ona" }, "to": "page" }
+    { "do": { "en": "The top rung first, before anything else", "ru": "Сразу верхняя ступень, раньше всего остального", "uz": "Hamma narsadan oldin eng yuqori bosqich" }, "to": "page" }
    ]
   }
  ],
@@ -90,12 +90,12 @@
   },
   {
    "stage": 0,
-   "title": { "en": "My ten rungs", "ru": "Мои десять ступеней", "uz": "Mening o‘n pog‘onam" },
+   "title": { "en": "My ten rungs", "ru": "Мои десять ступеней", "uz": "Mening o‘n bosqichim" },
    "put": [
     { "en": "Ten is what I want to be able to do. One is what I can do even on a bad day. Describe tasks, not topics, so that anyone could check whether it worked.", "ru": "Десятая: что я хочу уметь. Первая: что получается даже в плохой день. Описывайте задания, а не темы, чтобы любой мог проверить, получилось ли.", "uz": "O‘ninchisi: nimani uddalay olishni xohlayman. Birinchisi: yomon kunda ham qo‘limdan keladigani. Mavzuni emas, topshiriqni yozing, chiqqan-chiqmaganini har kim tekshira olsin." },
     { "tool": "table", "data": {
       "head": [
-       { "en": "Rung", "ru": "Ступень", "uz": "Pog‘ona" },
+       { "en": "Rung", "ru": "Ступень", "uz": "Bosqich" },
        { "en": "The task", "ru": "Задание", "uz": "Topshiriq" },
        { "en": "The one thing that is harder", "ru": "Что именно здесь труднее", "uz": "Qaysi bitta narsa qiyinroq" }
       ],
@@ -105,18 +105,18 @@
   },
   {
    "stage": 1,
-   "title": { "en": "Which rung is mine?", "ru": "Какая ступень моя?", "uz": "Qaysi pog‘ona meniki?" },
+   "title": { "en": "Which rung is mine?", "ru": "Какая ступень моя?", "uz": "Qaysi bosqich meniki?" },
    "put": [
-    { "en": "One try on each rung from the bottom, until you fail. Then five tries on the rung below, and count.", "ru": "По одной попытке на каждой ступени снизу вверх, до первой неудачи. Потом пять попыток на ступень ниже, и посчитайте.", "uz": "Pastdan boshlab har pog‘onada bittadan urinish, chiqmay qolguncha. Keyin bir pog‘ona pastda besh marta urinib, sanang." },
+    { "en": "One try on each rung from the bottom, until you fail. Then five tries on the rung below, and count.", "ru": "По одной попытке на каждой ступени снизу вверх, до первой неудачи. Потом пять попыток на ступень ниже, и посчитайте.", "uz": "Pastdan boshlab har bosqichda bittadan urinish, chiqmay qolguncha. Keyin bir bosqich pastda besh marta urinib, sanang." },
     { "tool": "table", "data": {
       "head": [
-       { "en": "Rung", "ru": "Ступень", "uz": "Pog‘ona" },
+       { "en": "Rung", "ru": "Ступень", "uz": "Bosqich" },
        { "en": "Right, out of five", "ru": "Верно, из пяти", "uz": "Beshtadan to‘g‘risi" },
        { "en": "What went wrong", "ru": "Что не вышло", "uz": "Nima chiqmadi" }
       ],
       "rows": [["", "", ""], ["", "", ""], ["", "", ""]]
     } },
-    { "en": "Today my rung is number …", "ru": "Сегодня моя ступень: номер …", "uz": "Bugun mening pog‘onam: …" }
+    { "en": "Today my rung is number …", "ru": "Сегодня моя ступень: номер …", "uz": "Bugun mening bosqichim: …" }
    ]
   },
   {
@@ -126,11 +126,11 @@
     { "tool": "routine", "data": {
       "title": { "en": "Two rounds of five", "ru": "Два круга по пять", "uz": "Beshtadan ikki davra" },
       "steps": [
-       { "do": { "en": "Two rungs lower, to get going", "ru": "Двумя ступенями ниже, для разгона", "uz": "Ikki pog‘ona pastda, qizib olish uchun" }, "minutes": 5 },
-       { "do": { "en": "Five tries on your rung", "ru": "Пять попыток на своей ступени", "uz": "O‘z pog‘onangizda besh urinish" }, "minutes": 10 },
+       { "do": { "en": "Two rungs lower, to get going", "ru": "Двумя ступенями ниже, для разгона", "uz": "Ikki bosqich pastda, qizib olish uchun" }, "minutes": 5 },
+       { "do": { "en": "Five tries on your rung", "ru": "Пять попыток на своей ступени", "uz": "O‘z bosqichingizda besh urinish" }, "minutes": 10 },
        { "do": { "en": "Count and decide: up, stay or down", "ru": "Посчитать и решить: вверх, здесь или вниз", "uz": "Sanab, qaror qilish: yuqoriga, shu yerda yoki pastga" }, "minutes": 2 },
        { "do": { "en": "Five tries where the count has sent you", "ru": "Пять попыток там, куда отправил счёт", "uz": "Sanoq yuborgan joyda besh urinish" }, "minutes": 10 },
-       { "do": { "en": "Write down the rung for next time", "ru": "Записать ступень на следующий раз", "uz": "Keyingi safar uchun pog‘onani yozish" }, "minutes": 3 }
+       { "do": { "en": "Write down the rung for next time", "ru": "Записать ступень на следующий раз", "uz": "Keyingi safar uchun bosqichni yozish" }, "minutes": 3 }
       ]
     } }
    ]
@@ -140,26 +140,26 @@
    "title": { "en": "Where I stand", "ru": "Где я сейчас", "uz": "Hozir qayerdaman" },
    "put": [
     { "tool": "log", "data": {
-      "title": { "en": "Rung and count", "ru": "Ступень и счёт", "uz": "Pog‘ona va sanoq" },
-      "aim": { "en": "Five out of five, then one rung up", "ru": "Пять из пяти, потом ступень вверх", "uz": "Beshtadan beshtasi, keyin bir pog‘ona yuqoriga" },
+      "title": { "en": "Rung and count", "ru": "Ступень и счёт", "uz": "Bosqich va sanoq" },
+      "aim": { "en": "Five out of five, then one rung up", "ru": "Пять из пяти, потом ступень вверх", "uz": "Beshtadan beshtasi, keyin bir bosqich yuqoriga" },
       "rows": []
     } }
    ]
   },
   {
    "stage": 2,
-   "title": { "en": "When a rung is too high", "ru": "Когда ступень слишком высока", "uz": "Pog‘ona juda baland bo‘lsa" },
+   "title": { "en": "When a rung is too high", "ru": "Когда ступень слишком высока", "uz": "Bosqich juda baland bo‘lsa" },
    "put": [
-    { "en": "What does this rung ask for that the one below didn’t? Take half of that and make a rung in between.", "ru": "Чего требует эта ступень, чего не требовала предыдущая? Возьмите половину этого и сделайте промежуточную.", "uz": "Bu pog‘ona pastkisi talab qilmagan nimani talab qiladi? O‘shaning yarmini olib, oraliq pog‘ona yasang." },
-    { "en": "The rung in between: the same as …, only with …", "ru": "Промежуточная ступень: то же, что …, только с …", "uz": "Oraliq pog‘ona: … bilan bir xil, faqat … bilan." },
-    { "todo": { "en": "Tried the new rung five times", "ru": "Попробовать новую ступень пять раз", "uz": "Yangi pog‘onani besh marta sinash" } }
+    { "en": "What does this rung ask for that the one below didn’t? Take half of that and make a rung in between.", "ru": "Чего требует эта ступень, чего не требовала предыдущая? Возьмите половину этого и сделайте промежуточную.", "uz": "Bu bosqich pastkisi talab qilmagan nimani talab qiladi? O‘shaning yarmini olib, oraliq bosqich yasang." },
+    { "en": "The rung in between: the same as …, only with …", "ru": "Промежуточная ступень: то же, что …, только с …", "uz": "Oraliq bosqich: … bilan bir xil, faqat … bilan." },
+    { "todo": { "en": "Tried the new rung five times", "ru": "Попробовать новую ступень пять раз", "uz": "Yangi bosqichni besh marta sinash" } }
    ]
   },
   {
    "stage": 3,
    "title": { "en": "Straight to the top", "ru": "Сразу наверх", "uz": "Birdaniga yuqoriga" },
    "put": [
-    { "todo": { "en": "The tenth rung as the first thing in the day", "ru": "Десятая ступень первым делом за день", "uz": "Kunning birinchi ishi sifatida o‘ninchi pog‘ona" } },
+    { "todo": { "en": "The tenth rung as the first thing in the day", "ru": "Десятая ступень первым делом за день", "uz": "Kunning birinchi ishi sifatida o‘ninchi bosqich" } },
     { "todo": { "en": "Again after three days without practice", "ru": "Ещё раз после трёх дней без занятий", "uz": "Uch kun mashq qilmay, yana bir marta" } },
     { "todo": { "en": "A task of the same height that somebody else chose", "ru": "Задание той же высоты, которое выбрал кто-то другой", "uz": "Boshqa odam tanlagan, xuddi shunday qiyin topshiriq" } },
     { "en": "What helped me on the ladder that I didn’t have here?", "ru": "Что помогало мне на лестнице, а здесь этого не было?", "uz": "Narvonda menga yordam bergan nima bu yerda yo‘q edi?" }
@@ -169,7 +169,7 @@
    "stage": 3,
    "title": { "en": "The next ladder", "ru": "Следующая лестница", "uz": "Keyingi narvon" },
    "put": [
-    { "en": "The tenth rung becomes the first one. What would stand at the top now?", "ru": "Десятая ступень становится первой. Что теперь стояло бы наверху?", "uz": "O‘ninchi pog‘ona endi birinchi bo‘ladi. Endi eng yuqorida nima turgan bo‘lardi?" },
+    { "en": "The tenth rung becomes the first one. What would stand at the top now?", "ru": "Десятая ступень становится первой. Что теперь стояло бы наверху?", "uz": "O‘ninchi bosqich endi birinchi bo‘ladi. Endi eng yuqorida nima turgan bo‘lardi?" },
     { "en": "What did I always leave easy on the first ladder?", "ru": "Что на первой лестнице у меня всегда оставалось лёгким?", "uz": "Birinchi narvonda nimani doim oson qoldirganman?" }
    ]
   }
@@ -177,12 +177,12 @@
  "trap": {
   "en": "You settle on the rung where everything succeeds, because it feels good there. Five out of five is a reason to go up, not to stay.",
   "ru": "Вы обживаетесь на ступени, где всё получается: там приятно. Но пять из пяти означают, что пора вверх, а не что можно остаться.",
-  "uz": "Hammasi chiqadigan pog‘onada o‘rnashib qolasiz, chunki u yerda yaxshi. Beshtadan beshtasi esa qolish uchun emas, yuqoriga chiqish uchun sabab."
+  "uz": "Hammasi chiqadigan bosqichda o‘rnashib qolasiz, chunki u yerda yaxshi. Beshtadan beshtasi esa qolish uchun emas, yuqoriga chiqish uchun sabab."
  },
  "signs": {
   "en": "The rung you were fighting with two weeks ago is what you warm up on today.",
   "ru": "Ступень, с которой вы бились две недели назад, сегодня служит вам разминкой.",
-  "uz": "Ikki hafta oldin qiynalgan pog‘onangiz bugun sizga qizib olish mashqi bo‘lib qoldi."
+  "uz": "Ikki hafta oldin qiynalgan bosqichingiz bugun sizga qizib olish mashqi bo‘lib qoldi."
  },
  "next": ["mixed-practice", "slow-then-fast"]
 }

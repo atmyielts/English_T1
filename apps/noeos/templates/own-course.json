@@ -5,17 +5,17 @@
  "length": {
   "en": "two evenings to build, then two or three months",
   "ru": "два вечера на составление, потом два-три месяца",
-  "uz": "tuzishga ikki oqshom, keyin ikki-uch oy"
+  "uz": "tuzishga ikki oqshom, o‘qishga ikki-uch oy"
  },
  "name": {
   "en": "Your own course",
   "ru": "Свой собственный курс",
-  "uz": "O‘zingizning kursingiz"
+  "uz": "O‘zingiz tuzgan kurs"
  },
  "what": {
   "en": "You decide what you will do on the last day, work backwards to the units, write a check for each, and only then look for materials.",
   "ru": "Вы решаете, что сделаете в последний день, идёте от него назад к разделам, для каждого придумываете проверку и только потом ищете материалы.",
-  "uz": "Oxirgi kuni nima qilishingizni belgilaysiz, undan orqaga qarab bo‘limlarni tuzasiz, har biriga tekshiruv yozasiz va shundan keyingina material qidirasiz."
+  "uz": "Kurs oxirida nima qila olishingizni belgilaysiz, shunga qarab bo‘limlarni tuzasiz, har bir bo‘lim uchun tekshiruv yozasiz va keyin material tanlaysiz."
  },
  "when": {
   "en": "No course fits what you need, so you will have to make one.",
@@ -149,7 +149,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     },

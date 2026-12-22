@@ -10,17 +10,17 @@
  "name": {
   "en": "Steps in the right order",
   "ru": "Шаги по порядку",
-  "uz": "Qadamlar o‘z tartibida"
+  "uz": "Bosqichlarni tartibi bilan o‘rganish"
  },
  "what": {
   "en": "You learn what each step leaves ready for the next, practise starting from the middle, and then do the whole thing without the sheet.",
   "ru": "Вы разбираетесь, что каждый шаг готовит для следующего, учитесь начинать с середины, а потом делаете всё целиком без листка.",
-  "uz": "Har bir qadam keyingisiga nimani tayyorlab berishini o‘rganasiz, o‘rtasidan boshlashni mashq qilasiz, keyin hammasini qog‘ozga qaramay bajarasiz."
+  "uz": "Har bir bosqich keyingisi uchun nima tayyorlashini tushunasiz, istalgan joyidan davom ettirishni mashq qilasiz va oxirida hammasini yoddan bajarasiz."
  },
  "when": {
   "en": "You know all the steps, but when it counts you leave one out.",
   "ru": "Все шаги вы знаете, но в нужную минуту один пропускаете.",
-  "uz": "Hamma qadamni bilasiz, lekin kerakli paytda bittasi tushib qoladi."
+  "uz": "Hamma bosqichni bilasiz, lekin kerak paytda bittasi esdan chiqib qoladi."
  },
  "for": [
   {

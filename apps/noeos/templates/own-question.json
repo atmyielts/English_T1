@@ -7,12 +7,12 @@
  "what": {
   "en": "You sharpen a question, look for people who answer it differently, weigh what each of them stands on, and give an answer you can defend.",
   "ru": "Вы оттачиваете вопрос, находите тех, кто отвечает на него по-разному, взвешиваете, на что каждый опирается, и даёте ответ, который можете защитить.",
-  "uz": "Savolni aniqlashtirasiz, unga har xil javob berganlarni topasiz, har biri nimaga tayanganini tarozida tortasiz va himoya qila oladigan javob berasiz."
+  "uz": "Savolingizni aniqlashtirasiz, unga har xil javob bergan odamlarni topasiz, dalillarini solishtirasiz va o‘z javobingizni asoslab berasiz."
  },
  "when": {
   "en": "Something won’t leave you alone, and everybody you ask says something else.",
   "ru": "Что-то не даёт вам покоя, а каждый, кого ни спросишь, говорит своё.",
-  "uz": "Bir savol tinchlik bermaydi, kimdan so‘rasangiz, har xil gapiradi."
+  "uz": "Bitta savol sizni qiynaydi, kimdan so‘rasangiz, har xil javob beradi."
  },
  "for": [
   { "en": "Why an empire fell", "ru": "Почему пала империя", "uz": "Nega bir imperiya quladi" },

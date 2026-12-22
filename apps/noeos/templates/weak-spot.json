@@ -7,12 +7,12 @@
  "what": {
   "en": "You find the one thing that costs you the most, take it out, repair it on its own, and then count whether the whole has got better.",
   "ru": "Вы находите то одно, что обходится вам дороже всего, чините это отдельно, а потом считаете, стало ли лучше всё вместе.",
-  "uz": "Sizga eng qimmatga tushayotgan bitta narsani topasiz, uni alohida tuzatasiz, keyin butun ish yaxshilandimi, sanab ko‘rasiz."
+  "uz": "Natijangizni eng ko‘p tushirayotgan bitta narsani topasiz, uni alohida mashq qilasiz, keyin umumiy natija yaxshilanganini tekshirasiz."
  },
  "when": {
   "en": "You are not bad at it, but you have been stuck at the same level for months.",
   "ru": "Получается у вас неплохо, но вы месяцами стоите на месте.",
-  "uz": "Yomon emassiz, lekin oylab bir joyda turibsiz."
+  "uz": "Yomon emassiz, lekin bir necha oydan beri natija o‘zgarmayapti."
  },
  "for": [
   { "en": "Tennis", "ru": "Теннис", "uz": "Tennis" },
@@ -56,7 +56,7 @@
    "until": { "by": "days", "n": 6 },
    "day": [
     { "do": { "en": "One repair session, ending in the whole", "ru": "Одно занятие по починке, в конце всё целиком", "uz": "Bitta tuzatish mashg‘uloti, oxirida hammasi birga" }, "to": "page" },
-    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugun qaytgan narsalarni takrorlash" }, "to": "practise" }
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugungi takrorlashni bajarish" }, "to": "practise" }
    ]
   },
   {

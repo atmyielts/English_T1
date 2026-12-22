@@ -3,11 +3,11 @@
  "group": "exam",
  "minutes": 40,
  "length": { "en": "from six weeks to four months", "ru": "от шести недель до четырёх месяцев", "uz": "olti haftadan to‘rt oygacha" },
- "name": { "en": "Backwards from the exam day", "ru": "От дня экзамена назад", "uz": "Imtihon kunidan orqaga" },
+ "name": { "en": "Backwards from the exam day", "ru": "От дня экзамена назад", "uz": "Imtihon kunidan boshlab reja" },
  "what": {
   "en": "You start with the day of the exam and walk back to today: rehearsals, empty days, one milestone a week. Then you work the plan forwards.",
   "ru": "Вы начинаете с дня экзамена и идёте назад, к сегодняшнему: репетиции, запасные дни, одна веха в неделю. А потом проходите этот путь вперёд.",
-  "uz": "Imtihon kunidan boshlab bugungi kungacha orqaga yurasiz: repetitsiyalar, zaxira kunlar, haftasiga bitta marra. Keyin shu yo‘lni oldinga bosib o‘tasiz."
+  "uz": "Imtihon kunidan bugungacha reja tuzasiz: sinov imtihonlari, zaxira kunlar va har haftaga bitta maqsad. Keyin shu reja bo‘yicha o‘qiysiz."
  },
  "when": {
   "en": "The exam has a date, it is weeks away, and “I’ll start soon” is the whole plan.",
@@ -39,7 +39,7 @@
    "do": {
     "en": "Place the last things first: the quiet end, the rehearsals, the empty days. What remains is the time you really have. It is less than it looked, and it is better to see that now than in the last week.",
     "ru": "Сначала поставьте последнее: спокойный конец, репетиции, пустые дни. То, что осталось, и есть время, на которое можно рассчитывать. Его меньше, чем казалось, и лучше увидеть это сейчас, чем в последнюю неделю.",
-    "uz": "Avval eng oxirgi narsalarni qo‘ying: tinch yakun, repetitsiyalar, bo‘sh kunlar. Qolgani haqiqatda bor vaqtingiz. U o‘ylagandan kamroq chiqadi, buni oxirgi haftada emas, hozir ko‘rgan yaxshi."
+    "uz": "Rejaga avval oxirgi kunlarni yozing: imtihon oldidan dam, sinov imtihonlari, zaxira kunlar. Qolgani o‘qish uchun haqiqiy vaqtingiz. U o‘ylaganingizdan kam chiqadi, buni oxirgi haftada emas, hozir bilgan yaxshi."
    },
    "until": { "by": "pages" },
    "day": [
@@ -61,7 +61,7 @@
    ]
   },
   {
-   "name": { "en": "Rehearse the whole thing", "ru": "Репетировать целиком", "uz": "Boshidan oxirigacha repetitsiya" },
+   "name": { "en": "Rehearse the whole thing", "ru": "Репетировать целиком", "uz": "To‘liq sinov imtihoni" },
    "do": {
     "en": "Sit the exam several times before the exam: full length, by the clock, nothing open. Knowing the parts and getting through the whole are two different skills, and the second one needs practice too.",
     "ru": "Сдайте экзамен несколько раз до экзамена: полностью, по часам, без книг. Одно дело знать части, другое выдержать всё целиком, и это тоже надо тренировать.",
@@ -69,7 +69,7 @@
    },
    "until": { "by": "runs", "n": 3, "score": 0.75 },
    "day": [
-    { "do": { "en": "Rehearse, on the days you set for it", "ru": "Провести репетицию в назначенный день", "uz": "Belgilangan kunda repetitsiya qilish" }, "to": "rehearse" },
+    { "do": { "en": "Rehearse, on the days you set for it", "ru": "Провести репетицию в назначенный день", "uz": "Belgilangan kunda sinov imtihoni topshirish" }, "to": "rehearse" },
     { "do": { "en": "On the days between, repair what it showed", "ru": "В дни между ними чинить то, что она показала", "uz": "Oradagi kunlarda u ko‘rsatgan joylarni tuzatish" }, "to": "mistakes" },
     { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
    ]
@@ -120,9 +120,9 @@
       ],
       "rows": [
        [{ "en": "1, the quiet one", "ru": "1, спокойная", "uz": "1, tinch hafta" }, "", ""],
-       [{ "en": "2, last rehearsal", "ru": "2, последняя репетиция", "uz": "2, oxirgi repetitsiya" }, "", ""],
-       [{ "en": "3, second rehearsal", "ru": "3, вторая репетиция", "uz": "3, ikkinchi repetitsiya" }, "", ""],
-       [{ "en": "4, first rehearsal", "ru": "4, первая репетиция", "uz": "4, birinchi repetitsiya" }, "", ""],
+       [{ "en": "2, last rehearsal", "ru": "2, последняя репетиция", "uz": "2, oxirgi sinov imtihoni" }, "", ""],
+       [{ "en": "3, second rehearsal", "ru": "3, вторая репетиция", "uz": "3, ikkinchi sinov imtihoni" }, "", ""],
+       [{ "en": "4, first rehearsal", "ru": "4, первая репетиция", "uz": "4, birinchi sinov imtihoni" }, "", ""],
        ["5", "", ""],
        ["6", "", ""]
       ]
@@ -167,7 +167,7 @@
   },
   {
    "stage": 3,
-   "title": { "en": "After each rehearsal", "ru": "После каждой репетиции", "uz": "Har bir repetitsiyadan keyin" },
+   "title": { "en": "After each rehearsal", "ru": "После каждой репетиции", "uz": "Har bir sinov imtihonidan keyin" },
    "put": [
     { "en": "Where did the time go? Which part would have given me more for the same minutes?", "ru": "Куда ушло время? Какая часть дала бы больше за те же минуты?", "uz": "Vaqt qayerga ketdi? Shu daqiqalarda qaysi qism ko‘proq foyda bergan bo‘lardi?" },
     { "en": "In which order will I go through the parts next time, and why?", "ru": "В каком порядке я пройду части в следующий раз и почему?", "uz": "Keyingi safar qismlarni qaysi tartibda bajaraman va nega?" },

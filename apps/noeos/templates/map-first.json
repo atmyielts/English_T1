@@ -10,17 +10,17 @@
  "name": {
   "en": "The map before the road",
   "ru": "Сначала карта, потом дорога",
-  "uz": "Avval xarita, keyin yo‘l"
+  "uz": "Avval reja, keyin o‘qish"
  },
  "what": {
   "en": "You collect the parts of a subject, find out what stands on what, and mark what can wait. Only then do you set out.",
   "ru": "Вы собираете части предмета, выясняете, что на чём держится, и отмечаете, что может подождать. И только потом отправляетесь в путь.",
-  "uz": "Fanning qismlarini yig‘asiz, nima nimaga tayanishini aniqlaysiz va nima kutib tursa bo‘lishini belgilaysiz. Shundan keyingina yo‘lga chiqasiz."
+  "uz": "Fanning qismlarini yozib chiqasiz, qaysi biri qaysinisidan keyin o‘rganilishini aniqlaysiz va keyinga qoldirsa bo‘ladiganini belgilaysiz. Shundan keyin o‘qishni boshlaysiz."
  },
  "when": {
   "en": "The subject is huge, and you don’t know which end to take hold of.",
   "ru": "Предмет огромный, и непонятно, с какого конца за него взяться.",
-  "uz": "Fan juda katta, qaysi uchidan ushlashni bilmaysiz."
+  "uz": "Fan juda katta va nimadan boshlashni bilmaysiz."
  },
  "for": [
   {
@@ -74,7 +74,7 @@
    "name": {
     "en": "What stands on what",
     "ru": "Что на чём держится",
-    "uz": "Nima nimaga tayanadi"
+    "uz": "Nimani avval o‘rganish kerak"
    },
    "do": {
     "en": "Ask of every part: could I follow this today, and if not, what is missing? Draw a line from that to this. Chapters stand in a row because pages do, but the subject itself is hardly ever a row.",
@@ -99,12 +99,12 @@
    "name": {
     "en": "What can wait",
     "ru": "Что подождёт",
-    "uz": "Nima kutib turadi"
+    "uz": "Nimani keyinga qoldirsa bo‘ladi"
    },
    "do": {
     "en": "Put aside more than you dare. A part can wait if nothing you need soon stands on it. You are not throwing it out: it stays on the map, and so you can leave it in peace.",
     "ru": "Отложите больше, чем решаетесь. Часть подождёт, если на ней не держится ничего нужного вам скоро. Вы её не выбрасываете: она остаётся на карте, и потому о ней можно спокойно не думать.",
-    "uz": "Yuragingiz dov bergandan ko‘proq narsani chetga suring. Yaqinda kerak bo‘ladigan narsa unga tayanmasa, u qism kutib turadi. Siz uni tashlab yubormayapsiz: u xaritada qoladi, shuning uchun hozircha bemalol tinch qo‘ysangiz bo‘ladi."
+    "uz": "Iloji boricha ko‘proq narsani keyinga qoldiring. Agar yaqin orada o‘rganadigan mavzularingizga bu qism kerak bo‘lmasa, u kutib tursa bo‘ladi. U rejangizda qoladi, yo‘qolib ketmaydi."
    },
    "until": {
     "by": "pages"
@@ -124,12 +124,12 @@
    "name": {
     "en": "Set out, and correct the map",
     "ru": "Отправиться и поправить карту",
-    "uz": "Yo‘lga chiqish va xaritani tuzatish"
+    "uz": "O‘qishni boshlash va rejani tuzatish"
    },
    "do": {
     "en": "Study the first part on your road. Then look at the map again. Drawn from outside, it is always a little wrong, and each thing you correct on it is something you have understood.",
     "ru": "Изучите первую часть на вашей дороге и снова взгляните на карту. Нарисованная снаружи, она всегда немного неверна, и каждое исправление показывает, что вы что-то поняли.",
-    "uz": "Yo‘lingizdagi birinchi qismni o‘rganing, keyin xaritaga yana qarang. Tashqaridan chizilgan xarita doim biroz noto‘g‘ri bo‘ladi va har bir tuzatish nimanidir tushunganingizni bildiradi."
+    "uz": "Birinchi qismni o‘rganing, keyin rejangizga yana qarang. O‘qishdan oldin tuzilgan reja doim biroz noto‘g‘ri bo‘ladi. Har bir tuzatish nimanidir tushunganingizni bildiradi."
    },
    "until": {
     "by": "ideas",
@@ -140,7 +140,7 @@
      "do": {
       "en": "Study a piece of the part you are in, and keep two ideas",
       "ru": "Изучить кусочек текущей части и сохранить две идеи",
-      "uz": "Hozirgi qismdan bir bo‘lak o‘rganib, ikkita fikr saqlash"
+      "uz": "Hozirgi qismdan bir bo‘lak o‘rganib, ikkita tushuncha saqlash"
      },
      "to": "page"
     },
@@ -148,7 +148,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -263,13 +263,13 @@
    "title": {
     "en": "Doors that are open today",
     "ru": "Двери, открытые уже сегодня",
-    "uz": "Bugunoq ochiq eshiklar"
+    "uz": "Hoziroq boshlasa bo‘ladigan qismlar"
    },
    "put": [
     {
      "en": "There is usually more than one way in. Which parts could I enter with what I know already?",
      "ru": "Вход обычно не один. В какие части можно войти с тем, что я уже знаю?",
-     "uz": "Kirish yo‘li odatda bitta bo‘lmaydi. Hozir bilganlarim bilan qaysi qismlarga kira olaman?"
+     "uz": "Fanni bir nechta joydan boshlasa bo‘ladi. Hozirgi bilimim bilan qaysi qismlarni boshlay olaman?"
     },
     {
      "tool": "table",
@@ -278,7 +278,7 @@
        {
         "en": "Door",
         "ru": "Дверь",
-        "uz": "Eshik"
+        "uz": "Boshlanadigan qism"
        },
        {
         "en": "What I know that helps",
@@ -288,7 +288,7 @@
        {
         "en": "What draws me there",
         "ru": "Что меня туда тянет",
-        "uz": "Meni u yerga nima tortadi"
+        "uz": "Nega bu qism menga qiziq"
        }
       ],
       "rows": [
@@ -376,13 +376,13 @@
    "title": {
     "en": "My road",
     "ru": "Моя дорога",
-    "uz": "Mening yo‘lim"
+    "uz": "O‘qish tartibim"
    },
    "put": [
     {
      "en": "Five parts are enough for a road. Each one needs only what comes before it.",
      "ru": "Для дороги хватит пяти частей. Каждой нужно только то, что стоит перед ней.",
-     "uz": "Yo‘l uchun beshta qism yetadi. Har biriga faqat o‘zidan oldingilari kerak bo‘lsin."
+     "uz": "Beshta qism yetarli. Har bir qismni tushunish uchun faqat undan oldingilari kerak bo‘lsin."
     },
     {
      "tool": "order",
@@ -390,7 +390,7 @@
       "title": {
        "en": "From the first door on",
        "ru": "Начиная с первой двери",
-       "uz": "Birinchi eshikdan boshlab"
+       "uz": "Birinchi qismdan boshlab"
       },
       "items": [
        "",
@@ -410,12 +410,12 @@
     {
      "en": "The first part of my road",
      "ru": "Первая часть моей дороги",
-     "uz": "Yo‘limning birinchi qismi"
+     "uz": "Rejamdagi birinchi qism"
     },
     {
      "en": "The second part of my road",
      "ru": "Вторая часть моей дороги",
-     "uz": "Yo‘limning ikkinchi qismi"
+     "uz": "Rejamdagi ikkinchi qism"
     }
    ]
   },
@@ -424,13 +424,13 @@
    "title": {
     "en": "The map, second edition",
     "ru": "Карта, второе издание",
-    "uz": "Xarita, ikkinchi nashr"
+    "uz": "Tuzatilgan reja"
    },
    "put": [
     {
      "en": "I draw the whole map again without looking at the old one.",
      "ru": "Рисую всю карту заново, не глядя на старую.",
-     "uz": "Butun xaritani eskisiga qaramasdan qaytadan chizaman."
+     "uz": "Butun rejani eskisiga qaramasdan qaytadan chizaman."
     },
     {
      "tool": "sketch"
@@ -446,7 +446,7 @@
  "trap": {
   "en": "Drawing the map becomes the hobby: it gets colours and a fifth version, and nobody is on the road. After four evenings set out, holes and all. You see them better on the way.",
   "ru": "Рисование карты само становится увлечением: появляются цвета, пятая версия, а на дороге никого. После четырёх вечеров отправляйтесь, даже если в карте дыры. По пути их видно лучше.",
-  "uz": "Xarita chizishning o‘zi mashg‘ulotga aylanib qoladi: ranglar, beshinchi nusxa, yo‘lda esa hech kim yo‘q. To‘rt oqshomdan keyin, xarita chala bo‘lsa ham, yo‘lga chiqing. Kamchiliklari yo‘lda yaxshiroq ko‘rinadi."
+  "uz": "Reja tuzishga berilib ketib, o‘qishni boshlamay qolish oson. To‘rt oqshomdan keyin, reja chala bo‘lsa ham, o‘qishni boshlang. Kamchiliklari o‘qish davomida ko‘rinadi."
  },
  "signs": {
   "en": "Somebody mentions any part of the subject, and you can say roughly where it lies and what you would need before it.",

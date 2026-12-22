@@ -3,16 +3,16 @@
  "group": "understand",
  "minutes": 25,
  "length": { "en": "about a week for one good question", "ru": "около недели на один хороший вопрос", "uz": "bitta yaxshi savolga taxminan bir hafta" },
- "name": { "en": "Why, down to the floor", "ru": "«Почему» до самого дна", "uz": "“Nega” deb so‘rab, tubigacha" },
+ "name": { "en": "Why, down to the floor", "ru": "«Почему» до самого дна", "uz": "“Nega?” deb oxirigacha so‘rash" },
  "what": {
   "en": "You take one fact and ask why until no deeper answer comes. Then you climb back up and find something nobody told you.",
   "ru": "Вы берёте один факт и спрашиваете «почему», пока ответы не кончатся. Потом поднимаетесь обратно и находите то, чего вам никто не говорил.",
-  "uz": "Bitta faktni olib, javob tugaguncha “nega” deb so‘raysiz. Keyin yuqoriga qaytib chiqib, sizga hech kim aytmagan narsani topasiz."
+  "uz": "Bitta faktni olib, javob topilmay qolguncha ketma-ket “nega?” deb so‘raysiz. Keyin topganlaringizdan o‘zingiz yangi xulosa chiqarasiz."
  },
  "when": {
   "en": "You know that it is so, but not why.",
   "ru": "Вы знаете, что это так, но не знаете почему.",
-  "uz": "Shundayligini bilasiz, lekin negaligini bilmaysiz."
+  "uz": "Nima ekanini bilasiz, lekin nega shundayligini bilmaysiz."
  },
  "for": [
   { "en": "Why prices rise", "ru": "Почему растут цены", "uz": "Narxlar nega oshadi" },
@@ -38,16 +38,16 @@
    "do": {
     "en": "Turn each answer into the next question. An answer counts as a step only if it says something new. The same thing in harder words keeps you where you are.",
     "ru": "Превращайте каждый ответ в следующий вопрос. Ответ считается ступенью, только если в нём есть что-то новое. То же самое, но умными словами, оставляет вас на месте.",
-    "uz": "Har bir javobni keyingi savolga aylantiring. Javobda yangi narsa bo‘lsagina u pog‘ona hisoblanadi. O‘sha gapni murakkabroq so‘zlar bilan aytsangiz, joyingizda qolasiz."
+    "uz": "Har bir javobni keyingi savolga aylantiring. Javobda yangi narsa bo‘lsagina u bosqich hisoblanadi. O‘sha gapni murakkabroq so‘zlar bilan aytsangiz, joyingizda qolasiz."
    },
    "until": { "by": "ideas", "n": 5 },
    "day": [
-    { "do": { "en": "Go one rung lower and keep the answer", "ru": "Спуститься на ступень и сохранить ответ", "uz": "Bir pog‘ona tushib, javobni saqlash" }, "to": "page" },
-    { "do": { "en": "Say yesterday’s rungs from memory", "ru": "Назвать вчерашние ступени по памяти", "uz": "Kechagi pog‘onalarni yoddan aytish" }, "to": "practise" }
+    { "do": { "en": "Go one rung lower and keep the answer", "ru": "Спуститься на ступень и сохранить ответ", "uz": "Bir bosqich tushib, javobni saqlash" }, "to": "page" },
+    { "do": { "en": "Say yesterday’s rungs from memory", "ru": "Назвать вчерашние ступени по памяти", "uz": "Kechagi bosqichlarni yoddan aytish" }, "to": "practise" }
    ]
   },
   {
-   "name": { "en": "The floor", "ru": "Дно", "uz": "Tubi" },
+   "name": { "en": "The floor", "ru": "Дно", "uz": "Eng asosiy sabab" },
    "do": {
     "en": "Every ladder ends in one of three places: a law that nobody made, a choice that somebody made, or an unknown. Say which one you are standing on. People often take a choice for a law, and then never think of changing it.",
     "ru": "Любая лестница кончается одним из трёх: законом, которого никто не придумывал, чьим-то решением или неизвестным. Скажите, на чём стоите вы. Чужое решение часто принимают за закон, и тогда никому не приходит в голову его изменить.",
@@ -63,12 +63,12 @@
    "do": {
     "en": "Start at the floor and climb to your fact, saying “so” between the rungs. Going down you can fool yourself. Going up, a missing rung stops you at once.",
     "ru": "Начните со дна и поднимитесь к своему факту, говоря между ступенями «поэтому». Спускаясь, легко себя обмануть. А на подъёме пропущенная ступень сразу вас остановит.",
-    "uz": "Tubidan boshlab, pog‘onalar orasida “shuning uchun” deb, faktingizgacha chiqing. Pastga tushayotganda o‘zingizni aldashingiz oson. Yuqoriga chiqishda esa tushib qolgan pog‘ona sizni darrov to‘xtatadi."
+    "uz": "Asosiy sababdan boshlab, bosqichlar orasida “shuning uchun” deb, faktingizgacha chiqing. Pastga tushayotganda o‘zingizni aldashingiz oson. Yuqoriga chiqishda esa tushib qolgan bosqich sizni darrov to‘xtatadi."
    },
    "until": { "by": "tries", "kind": "explain", "n": 4 },
    "day": [
     { "do": { "en": "Tell the way up without looking", "ru": "Рассказать путь наверх, не подглядывая", "uz": "Yuqoriga yo‘lni qaramasdan aytib berish" }, "to": "explain" },
-    { "do": { "en": "Repair the rung where you stopped", "ru": "Починить ступень, на которой запнулись", "uz": "To‘xtab qolgan pog‘onani tuzatish" }, "to": "page" }
+    { "do": { "en": "Repair the rung where you stopped", "ru": "Починить ступень, на которой запнулись", "uz": "To‘xtab qolgan bosqichni tuzatish" }, "to": "page" }
    ]
   },
   {
@@ -103,9 +103,9 @@
   },
   {
    "stage": 1,
-   "title": { "en": "The rung with two answers", "ru": "Ступень с двумя ответами", "uz": "Ikki javobli pog‘ona" },
+   "title": { "en": "The rung with two answers", "ru": "Ступень с двумя ответами", "uz": "Ikki javobli bosqich" },
    "put": [
-    { "en": "Things seldom have a single cause. At which rung could I have answered differently and also been right? Follow that branch a little way.", "ru": "Причина редко бывает одна. На какой ступени можно было ответить иначе и тоже верно? Пройдите немного по этой ветке.", "uz": "Sabab kamdan-kam bitta bo‘ladi. Qaysi pog‘onada boshqacha javob bersam ham to‘g‘ri bo‘lardi? O‘sha shox bo‘ylab ozgina yuring." },
+    { "en": "Things seldom have a single cause. At which rung could I have answered differently and also been right? Follow that branch a little way.", "ru": "Причина редко бывает одна. На какой ступени можно было ответить иначе и тоже верно? Пройдите немного по этой ветке.", "uz": "Sabab kamdan-kam bitta bo‘ladi. Qaysi bosqichda boshqacha javob bersam ham to‘g‘ri bo‘lardi? O‘sha shox bo‘ylab ozgina yuring." },
     { "tool": "map" }
    ]
   },
@@ -120,9 +120,9 @@
   },
   {
    "stage": 3,
-   "title": { "en": "From the floor to the fact", "ru": "Со дна до факта", "uz": "Tubidan faktgacha" },
+   "title": { "en": "From the floor to the fact", "ru": "Со дна до факта", "uz": "Asosiy sababdan faktgacha" },
    "put": [
-    { "en": "Write the rungs from the bottom up. Read them aloud with “so” in between.", "ru": "Запишите ступени снизу вверх. Прочитайте вслух, вставляя между ними «поэтому».", "uz": "Pog‘onalarni pastdan yuqoriga yozing. Orasiga “shuning uchun” qo‘yib, ovoz chiqarib o‘qing." },
+    { "en": "Write the rungs from the bottom up. Read them aloud with “so” in between.", "ru": "Запишите ступени снизу вверх. Прочитайте вслух, вставляя между ними «поэтому».", "uz": "Bosqichlarni pastdan yuqoriga yozing. Orasiga “shuning uchun” qo‘yib, ovoz chiqarib o‘qing." },
     { "tool": "order", "data": { "title": { "en": "The way up", "ru": "Путь наверх", "uz": "Yuqoriga yo‘l" }, "items": ["", "", "", "", ""] } }
    ]
   },
@@ -130,7 +130,7 @@
    "stage": 3,
    "title": { "en": "Where the “so” is a jump", "ru": "Где «поэтому» оказалось прыжком", "uz": "“Shuning uchun” sakrash bo‘lib qolgan joy" },
    "put": [
-    { "en": "Between which two rungs would a doubtful listener say “wait, that doesn’t follow”? What has to stand between them?", "ru": "Между какими ступенями недоверчивый слушатель скажет: «Постойте, одно из другого не следует»? Что должно стоять между ними?", "uz": "Qaysi ikki pog‘ona orasida ishonqiramagan tinglovchi “to‘xtang, bundan u kelib chiqmaydi-ku” deydi? Ular orasida nima turishi kerak?" },
+    { "en": "Between which two rungs would a doubtful listener say “wait, that doesn’t follow”? What has to stand between them?", "ru": "Между какими ступенями недоверчивый слушатель скажет: «Постойте, одно из другого не следует»? Что должно стоять между ними?", "uz": "Qaysi ikki bosqich orasida ishonqiramagan tinglovchi “to‘xtang, bundan u kelib chiqmaydi-ku” deydi? Ular orasida nima turishi kerak?" },
     { "tool": "explain" }
    ]
   },
@@ -138,7 +138,7 @@
    "stage": 4,
    "title": { "en": "What nobody told me", "ru": "Чего мне никто не говорил", "uz": "Menga hech kim aytmagan narsa" },
    "put": [
-    { "en": "If the floor holds, then this must be true as well:", "ru": "Если это и вправду дно, то верно должно быть и вот что:", "uz": "Agar bu rostdan ham tubi bo‘lsa, mana bu ham to‘g‘ri bo‘lishi kerak:" },
+    { "en": "If the floor holds, then this must be true as well:", "ru": "Если это и вправду дно, то верно должно быть и вот что:", "uz": "Agar bu rostdan ham asosiy sabab bo‘lsa, mana bu ham to‘g‘ri bo‘lishi kerak:" },
     { "en": "What would I see if I were wrong?", "ru": "Что я увижу, если ошибаюсь?", "uz": "Agar adashayotgan bo‘lsam, nimani ko‘raman?" },
     { "todo": { "en": "Look it up, ask or try it, and write down what came out", "ru": "Найти, спросить или попробовать и записать, что вышло", "uz": "Qidirib, so‘rab yoki sinab ko‘rib, nima chiqqanini yozish" } }
    ]

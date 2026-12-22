@@ -3,16 +3,16 @@
  "group": "make",
  "minutes": 15,
  "length": { "en": "the first month", "ru": "первый месяц", "uz": "birinchi oy" },
- "name": { "en": "A new job, while doing it", "ru": "Новая работа на ходу", "uz": "Yangi ishni ish ustida o‘rganish" },
+ "name": { "en": "A new job, while doing it", "ru": "Новая работа на ходу", "uz": "Yangi ishni ishlab turib o‘rganish" },
  "what": {
   "en": "You watch, ask with a guess of your own, collect the first ten situations and turn them into your own checklist. Fifteen minutes after work.",
   "ru": "Вы наблюдаете, спрашиваете со своей догадкой, собираете первые десять ситуаций и делаете из них свою памятку. Пятнадцать минут после работы.",
-  "uz": "Kuzatasiz, o‘z taxminingiz bilan so‘raysiz, birinchi o‘nta vaziyatni yig‘ib, ulardan o‘z eslatmangizni tuzasiz. Ishdan keyin o‘n besh daqiqa."
+  "uz": "Kuzatasiz, savol berishdan oldin o‘z taxminingizni aytasiz, birinchi o‘nta vaziyatni yozib, o‘zingizga eslatma tuzasiz. Har kuni ishdan keyin o‘n besh daqiqa."
  },
  "when": {
   "en": "You have just started, and everybody else seems to know what to do.",
   "ru": "Вы только начали, и кажется, что все вокруг знают, что делать.",
-  "uz": "Endi ish boshladingiz, nazaringizda, sizdan boshqa hamma nima qilishni biladi."
+  "uz": "Endigina ish boshladingiz, hamma nima qilishni biladigandek, siz esa yo‘q."
  },
  "for": [
   { "en": "Nursing", "ru": "Работа медсестры", "uz": "Hamshiralik" },

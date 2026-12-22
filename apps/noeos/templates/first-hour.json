@@ -10,17 +10,17 @@
  "name": {
   "en": "The first hour of anything",
   "ru": "Первый час в новом деле",
-  "uz": "Yangi ishning birinchi soati"
+  "uz": "Yangi mashg‘ulotning birinchi soati"
  },
  "what": {
   "en": "One hour by the clock: a look around, half an hour of doing something real, and an honest decision at the end.",
   "ru": "Один час по часам: сначала осмотреться, потом полчаса делать что-то настоящее, а в конце честно решить, нужно ли вам это.",
-  "uz": "Soatga qarab bir soat: avval atrofga qaraysiz, keyin yarim soat haqiqiy ish qilasiz, oxirida bu sizga kerakmi, o‘zingizga rostini aytasiz."
+  "uz": "Bir soat ajratasiz: avval mavzu bilan tanishasiz, keyin yarim soat amalda sinab ko‘rasiz, oxirida davom etish-etmaslikni hal qilasiz."
  },
  "when": {
   "en": "Something has caught your eye, and you don’t know yet whether it is for you.",
   "ru": "Что-то вас зацепило, но вы пока не знаете, ваше ли это.",
-  "uz": "Bir narsa sizni qiziqtirib qoldi, lekin u sizga mosmi, hali bilmaysiz."
+  "uz": "Biror narsa sizni qiziqtirib qoldi, lekin u sizga mos kelishini hali bilmaysiz."
  },
  "for": [
   {
@@ -54,7 +54,7 @@
    "do": {
     "en": "Don’t begin with lesson one. Find somebody doing it for real and see what they are busy with, minute by minute. Lesson one shows you the entrance, this shows you the house.",
     "ru": "Не начинайте с первого урока. Найдите человека, который занимается этим всерьёз, и посмотрите, чем он занят минуту за минутой. Первый урок показывает вход, а вам нужно увидеть дом.",
-    "uz": "Birinchi darsdan boshlamang. Bu ish bilan chinakam shug‘ullanadigan odamni toping va u har daqiqada nima qilayotganiga qarang. Birinchi dars eshikni ko‘rsatadi, sizga esa uyning ichi kerak."
+    "uz": "Birinchi darsdan boshlamang. Bu ish bilan chinakam shug‘ullanadigan odamni toping va u har daqiqada nima qilayotganiga qarang. Birinchi dars faqat kirish qismini beradi, sizga esa ishning o‘zi kerak."
    },
    "until": {
     "by": "pages"

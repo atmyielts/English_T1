@@ -10,12 +10,12 @@
  "name": {
   "en": "What it is made of",
   "ru": "Из чего это состоит",
-  "uz": "U nimalardan iborat"
+  "uz": "Nimalardan tuzilgan"
  },
  "what": {
   "en": "For every part you learn its name, its place and its job together. Then you take parts away in your mind and see what stops.",
   "ru": "О каждой части вы узнаёте сразу три вещи: название, место и работу. Потом мысленно убираете части и смотрите, что остановится.",
-  "uz": "Har bir qismning nomi, joyi va vazifasini birga o‘rganasiz. Keyin qismlarni xayolan olib tashlab, nima to‘xtashini ko‘rasiz."
+  "uz": "Har bir qismning nomi, joyi va vazifasini birga o‘rganasiz. Keyin biror qism bo‘lmasa, nima ishlamay qolishini o‘ylab ko‘rasiz."
  },
  "when": {
   "en": "You know the names, but couldn’t show where the parts are or say what they do.",
@@ -98,7 +98,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -133,7 +133,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -168,7 +168,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }

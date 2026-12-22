@@ -7,12 +7,12 @@
  "what": {
   "en": "You write twenty questions before you read, choose the best and read only to answer them. At the end you ask again and compare.",
   "ru": "До чтения вы пишете двадцать вопросов, выбираете лучшие и читаете только ради ответов. В конце спрашиваете заново и сравниваете.",
-  "uz": "O‘qishdan oldin yigirmata savol yozasiz, eng yaxshilarini tanlab, faqat javob uchun o‘qiysiz. Oxirida yana savol berib, solishtirasiz."
+  "uz": "O‘qishdan oldin yigirmata savol yozasiz, eng yaxshilarini tanlaysiz va faqat shularga javob izlab o‘qiysiz. Oxirida yana savol yozib, oldingisi bilan solishtirasiz."
  },
  "when": {
   "en": "You read page after page and nothing in you wants to know.",
   "ru": "Вы читаете страницу за страницей, а узнать ничего не хочется.",
-  "uz": "Sahifa ketidan sahifa o‘qiysiz, lekin hech narsani bilgingiz kelmaydi."
+  "uz": "Sahifama-sahifa o‘qiysiz, lekin qiziqish yo‘q."
  },
  "for": [
   { "en": "Astronomy", "ru": "Астрономия", "uz": "Astronomiya" },

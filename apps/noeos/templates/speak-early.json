@@ -15,12 +15,12 @@
  "what": {
   "en": "Six sentences with an empty place in them, talks with yourself and one patient person. You tell the same thing again until it comes without searching.",
   "ru": "Шесть фраз с пустым местом, разговоры с собой и один терпеливый человек. Вы рассказываете одно и то же, пока слова не пойдут сами.",
-  "uz": "Bitta joyi bo‘sh oltita gap, o‘zingiz bilan suhbat va bitta sabrli odam. Bir narsani so‘z qidirmay aytadigan bo‘lguncha qayta-qayta gapirib berasiz."
+  "uz": "Oltita tayyor gap qolipini o‘rganasiz, o‘zingiz bilan va sabrli bir suhbatdosh bilan gaplashasiz. Bir voqeani qiynalmay ayta olguningizcha takrorlaysiz."
  },
  "when": {
   "en": "You know words and rules, but when somebody asks you something, nothing comes out.",
   "ru": "Вы знаете слова и правила, но когда вас о чём-то спрашивают, не можете сказать ни слова.",
-  "uz": "So‘z ham, qoida ham bilasiz, lekin kimdir biror narsa so‘rasa, og‘zingizdan gap chiqmaydi."
+  "uz": "So‘z va qoidalarni bilasiz, lekin savol berishsa, javob ayta olmaysiz."
  },
  "for": [
   {
@@ -74,7 +74,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -115,7 +115,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -155,7 +155,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }

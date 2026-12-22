@@ -15,12 +15,12 @@
  "what": {
   "en": "You squeeze the whole subject onto a single page, three times over. What you have to leave out shows you what matters.",
   "ru": "Вы трижды сжимаете весь предмет до одной страницы. То, что приходится выбросить, показывает, что главное.",
-  "uz": "Butun mavzuni uch marta bitta sahifaga sig‘dirasiz. Nimani tashlab ketganingiz nima muhimligini ko‘rsatadi."
+  "uz": "Butun mavzuni bitta sahifaga sig‘diradigan qilib uch marta yozasiz. Shunda nima muhim, nima muhim emasligi ma’lum bo‘ladi."
  },
  "when": {
   "en": "You have read a lot and it lies in a heap.",
   "ru": "Вы много прочитали, а в голове всё свалено в кучу.",
-  "uz": "Ko‘p o‘qidingiz, lekin boshingizda hammasi uyulib yotibdi."
+  "uz": "Ko‘p narsa o‘qigansiz, lekin boshingizda hammasi aralash-quralash."
  },
  "for": [
   {
@@ -54,7 +54,7 @@
    "do": {
     "en": "Close everything and fill one page from memory. It will be crooked and full of holes. That is its job: now you know where they are.",
     "ru": "Закройте всё и заполните одну страницу по памяти. Она выйдет кривой и с дырами. Для этого она и нужна: теперь видно, где они.",
-    "uz": "Hammasini yoping va bitta sahifani yoddan to‘ldiring. U qiyshiq va teshik-teshik chiqadi. Vazifasi ham shu: endi teshiklar qayerdaligi ko‘rinadi."
+    "uz": "Hammasini yoping va bitta sahifani yoddan to‘ldiring. Chala chiqadi, ko‘p joyi bo‘sh qoladi. Bu yaxshi: endi nimani bilmasligingiz aniq ko‘rinadi."
    },
    "until": {
     "by": "pages"
@@ -74,7 +74,7 @@
    "name": {
     "en": "Go back for the holes",
     "ru": "Вернуться за пропусками",
-    "uz": "Teshiklar uchun qaytish"
+    "uz": "Bo‘sh qolgan joylarga qaytish"
    },
    "do": {
     "en": "Read only what was missing. Reading with a hole in mind takes a quarter of the effort, because you know what you are looking for.",
@@ -90,7 +90,7 @@
      "do": {
       "en": "Close one hole and keep it as an idea",
       "ru": "Закрыть один пропуск и сохранить как идею",
-      "uz": "Bitta teshikni yopib, fikr sifatida saqlash"
+      "uz": "Bitta bo‘sh joyni to‘ldirib, tushuncha qilib saqlash"
      },
      "to": "page"
     },
@@ -98,7 +98,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -133,7 +133,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -207,7 +207,7 @@
        {
         "en": "The hole",
         "ru": "Пропуск",
-        "uz": "Teshik"
+        "uz": "Bo‘sh qolgan joy"
        },
        {
         "en": "Where I will look",
@@ -253,17 +253,17 @@
     {
      "en": "The first hole",
      "ru": "Первый пропуск",
-     "uz": "Birinchi teshik"
+     "uz": "Birinchi bo‘sh joy"
     },
     {
      "en": "The second hole",
      "ru": "Второй пропуск",
-     "uz": "Ikkinchi teshik"
+     "uz": "Ikkinchi bo‘sh joy"
     },
     {
      "en": "The third hole",
      "ru": "Третий пропуск",
-     "uz": "Uchinchi teshik"
+     "uz": "Uchinchi bo‘sh joy"
     }
    ]
   },
@@ -296,7 +296,7 @@
     {
      "en": "If I could keep only five ideas, which five would let me rebuild the others?",
      "ru": "Если оставить только пять идей, по каким пяти я восстановлю остальные?",
-     "uz": "Faqat beshta fikrni qoldirsam, qaysi beshtasidan qolganini tiklay olaman?"
+     "uz": "Faqat beshta tushunchani qoldirsam, qaysi beshtasidan qolganini tiklay olaman?"
     },
     {
      "tool": "order",
