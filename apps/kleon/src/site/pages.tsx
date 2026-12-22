@@ -8,7 +8,7 @@ import type { T } from '../packs/make.ts';
 import { Link } from '../router.tsx';
 import type { Words } from '../types.ts';
 import { Actions, Go } from '../ui.tsx';
-import { Desk, SCENES } from './scenes.tsx';
+import { AFTER, Desk, SCENES } from './scenes.tsx';
 import { Head, Shell, useStart } from './Shell.tsx';
 import { Asked } from './Asked.tsx';
 import { Try, type PackQuestion } from './Try.tsx';
@@ -37,6 +37,15 @@ export function How() {
       <ul className="own">{SIX.map((line) => <li key={line}><i aria-hidden="true"/><b>{t(`site.y${line}`)}</b><span>{t(`site.y${line}.text`)}</span></li>)}</ul>
     </section>
     <section className="morning" aria-labelledby="desk-title"><div><h2 id="desk-title" data-rise>{t('how.desk')}</h2><p data-fade>{t('how.desk.text')}</p></div><div className="detail-art tone0" data-fade><Desk/></div></section>
+  </Shell>;
+}
+
+export function After() {
+  const { t } = useSpeak();
+  return <Shell>
+    <Head title={t('after.title')} lead={t('after.lead')}/>
+    <ol className="detail">{([1, 2, 3, 4] as const).map((step, index) => { const Scene = AFTER[index]; return <li key={step}><div className={`detail-art tone${index % 2}`} data-fade><Scene/></div><div className="detail-say"><h2 data-rise>{t(`after.${step}`)}</h2><dl>{(['you', 'they', 'rule'] as const).map((who) => <div key={who} data-fade><dt>{t(who === 'rule' ? 'after.rule' : `how.${who}`)}</dt><dd>{t(`after.${step}.${who}`)}</dd></div>)}</dl></div></li>; })}</ol>
+    <section className="block word"><p data-fill>{t('after.word')}</p></section>
   </Shell>;
 }
 

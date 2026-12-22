@@ -17,6 +17,10 @@ export const HEADS: Record<PublicPage, { title: Three; text: Three }> = {
     title: ['How Kleon works: from application to the first shift', 'Как работает Kleon: от отклика до первой смены', 'Kleon qanday ishlaydi: arizadan birinchi smenagacha'],
     text: ['Six steps on one link: lessons, a test, an interview, a decision with reasons, an offer and a day-by-day onboarding plan. What you do, what they see, what you set.', 'Шесть шагов по одной ссылке: уроки, тест, собеседование, решение с причинами, предложение и план адаптации по дням. Что делаете вы, что видят они, что настраивается.', 'Bitta havolada olti bosqich: darslar, test, suhbat, sababi yozilgan qaror, ish taklifi va kunma-kun moslashuv rejasi.'],
   },
+  '/team': {
+    title: ['After the hire: a skills map, training and a staff handbook', 'После найма: карта навыков, обучение и справочник сотрудника', 'Ishga olgach: ko‘nikmalar xaritasi, o‘qitish va xodim qo‘llanmasi'],
+    text: ['See which skills each job needs and who has them, close gaps with short courses, check again months later and answer staff questions from your own handbook.', 'Какие навыки нужны работе и у кого они есть, короткие курсы для пробелов, повторная проверка через месяцы и ответы сотрудникам из вашего справочника.', 'Har bir ishga qaysi ko‘nikma kerak va kimda bor, qisqa kurslar, oylar o‘tib qayta tekshiruv va xodim savollariga o‘z qo‘llanmangizdan javob.'],
+  },
   '/packs': {
     title: ['Ready hiring packs: lessons, tests and interview questions', 'Готовые наборы для найма: уроки, тесты, вопросы собеседования', 'Ishga olish uchun tayyor to‘plamlar: dars, test, suhbat savollari'],
     text: ['Everything one job needs: lessons, a skills test, an interview guide, an offer letter and a plan for the first days. For shops, cafés, hotels, warehouses and more.', 'Всё для одной работы: уроки, тест на навыки, план собеседования, письмо с предложением и план первых дней. Для магазина, кафе, отеля, склада и не только.', 'Bitta ish uchun hammasi: darslar, ko‘nikma testi, suhbat rejasi, taklif xati va birinchi kunlar rejasi. Do‘kon, kafe, mehmonxona, ombor va boshqalar uchun.'],

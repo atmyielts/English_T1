@@ -33,5 +33,11 @@ export function Desk() {
   const { t } = useSpeak();
   return <Scene><div className="sc-card" data-part><h4>{t('demo.desk')}</h4><ul className="sc-desk">{([[1, '3'], [2, '1'], [3, '2'], [4, t('demo.desk.of')]] as const).map(([row, value]) => <li key={row}><span>{t(`demo.desk.${row}`)}</span><b>{value}</b></li>)}</ul><span className="sc-bar"><i style={{ width: '66%' }}/></span></div></Scene>;
 }
+/** What people can do, whether it lasts, and what the company knows: after the hire. */
+export const SkillsMap = () => { const { t } = useSpeak(); return <Scene><div className="sc-card" data-part><header><Face name={t('demo.who.short')} tone={1}/><span><strong>{t('demo.map')}</strong><small>{t('demo.job')}</small></span></header><ul className="sc-map">{([[1, 92], [2, 68], [3, 34]] as const).map(([row, level]) => <li key={row}><span>{t(`demo.skill.${row}`)}</span><em>{t(`demo.map.${row}`)}</em><i><u style={{ width: `${level}%` }}/><s/></i></li>)}</ul></div><div className="sc-chip" data-part><b><Check/></b>{t('demo.map.go')}</div></Scene>; };
+const Lasts = () => { const { t } = useSpeak(); return <Scene><div className="sc-card" data-part><small>{t('demo.last')}</small><h4>{t('demo.last.h')}</h4><ul className="sc-map">{([['a', 88], ['b', 81]] as const).map(([row, level]) => <li key={row}><span>{t(`demo.last.${row}`)}</span><em>{level}%</em><i><u style={{ width: `${level}%` }}/></i></li>)}</ul></div><div className="sc-card sc-over" data-part><p className="sc-quote">{t('demo.last.say')}</p><footer><Face name="BA" tone={3}/><small>{t('demo.day.who')}</small></footer></div></Scene>; };
+const Answers = () => { const { t } = useSpeak(); return <Scene><div className="sc-card" data-part><p className="sc-pick on">{t('demo.ask')}</p><small>{t('demo.ask.from')}</small><p className="sc-quote">{t('demo.ask.a')}</p><small className="sc-from">{t('demo.ask.page')}</small></div></Scene>; };
+const Speaks = () => { const { t } = useSpeak(); return <Scene><div className="sc-card sc-talk" data-part><small>{t('demo.talk.who')}</small><p>{t('demo.talk.1')}</p><p className="me">{t('demo.talk.2')}</p><p>{t('demo.talk.3')}</p></div></Scene>; };
+export const AFTER = [SkillsMap, Lasts, Answers, Speaks] as const;
 export const SCENES = [Teach, Test, Meet, Decide, Offer, Welcome] as const;
 export type DemoKey = Key;
