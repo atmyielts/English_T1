@@ -22,7 +22,7 @@ export function pagesOf(way: Way, sources: Source[], make: (tool: string) => Rec
   return way.leaves.flatMap((l): Page[] => {
     if ('chapters' in l) { const c = chapters(sources, l.stage); return c.length ? c : (l.or ?? []).map((title) => ({ id: mk(), title: t(title), stage: l.stage, blocks: [text('')] })); }
     const blocks = (l.put ?? []).flatMap((p): Block[] => {
-      if (typeof p === 'string') return [text(t(p))];
+      if (typeof p === 'string') return [{ ...text(t(p)), asks: true } as Block];
       if ('todo' in p) return [{ id: mk(), type: 'todo', text: p.todo && t(p.todo) }];
       const base = make(p.tool); return base ? [{ id: mk(), type: 'tool', tool: p.tool, data: { ...base, ...tAll(p.data) } }] : [];
     });

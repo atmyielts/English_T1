@@ -5,7 +5,7 @@ import { clean, full, lean, type Body } from './lean';
 import { merge } from './merge';
 import type { Limits, Tier } from './plans';
 import { told } from './pass';
-import { become, getState, mark, note, onChange, receive, type Source, type Space } from './store';
+import { become, getState, mark, note, onChange, receive, type Source, type Space, settle } from './store';
 
 export type Me = { plan: Tier; /** Plus through somebody else's Together. */ guest?: boolean; until?: string | null; ended?: string | null; spaces: number; bytes: number; limits: Limits; circle?: { code: string | null; people: { id: string; name: string }[] } | null };
 export type Account = { /** undefined until the first look; '' when nobody is signed in. */ user: string | undefined; name: string; email: string; me?: Me; /** The last time everything was safe in the account. */ saved?: number; offline?: boolean };
@@ -57,6 +57,7 @@ export const pull = () => line(async () => {
   for (const g of got) { const mine = getState().spaces.find((s) => s.id === g.id), base = await note.get<Base>(g.id); if (mine === undefined && base && await note.get(`left:${g.id}`)) continue; fresh.push(full(mine ? merge(base?.body, lean(mine), g.body) : g.body, mine, shelf)); await note.set(g.id, { rev: g.rev, body: g.body } satisfies Base); }
   if (fresh.length || gone.length) receive(fresh, gone);
   stop ??= onChange(() => { if (getState().spaces !== last) { last = getState().spaces; clearTimeout(timer); timer = window.setTimeout(() => void push(), 1800); } });
+  await settle(); if (who !== account.user) return;
   await send(who);
 });
 async function send(who: string) {

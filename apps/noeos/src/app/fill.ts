@@ -9,7 +9,7 @@ const code = () => crypto.randomUUID().slice(0, 8), bare = (s: string) => s.repl
 const sentences = (s: string) => s.split(/(?<=[.!?…。！？؟])\s+|\n+/).map((x) => x.trim()).filter(Boolean);
 export function filled(space: Pick<Space, 'ideas'>, page: Page): Filled[] {
   const on = page.blocks.flatMap((b) => (b.type === 'idea' ? space.ideas.filter((i) => i.id === b.idea) : [])).filter((i) => i.name.trim() && i.text.trim()), have = new Set(page.blocks.flatMap((b) => (b.type === 'tool' ? [b.tool] : []))), out: Filled[] = [];
-  const text = page.blocks.flatMap((b) => ((b.type === 'text' || b.type === 'point' || b.type === 'quote') && b.text.trim() ? [bare(b.text)] : [])), lines = text.flatMap(sentences), words = text.join(' ').split(/\s+/).filter(Boolean).length;
+  const text = page.blocks.flatMap((b) => ((b.type === 'text' || b.type === 'point' || b.type === 'quote') && !('asks' in b && b.asks) && b.text.trim() ? [bare(b.text)] : [])), lines = text.flatMap(sentences), words = text.join(' ').split(/\s+/).filter(Boolean).length;
   const add = (tool: string, n: number, from: Filled['from'], data: ToolData) => { if (!have.has(tool)) out.push({ tool, n, from, data }); };
   if (on.length >= 2) add('cards', on.length, 'ideas', { cards: on.map((i) => ({ front: bare(i.name), back: bare(i.text) })) });
   if (on.length >= 2) add('explain', on.length, 'ideas', { topic: page.title, points: on.slice(0, 8).map((i) => bare(i.text)) });

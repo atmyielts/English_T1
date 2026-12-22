@@ -7,7 +7,7 @@ import { speaking } from './say';
 import { full, lean, type Body } from './lean';
 
 export type Block =
-  | { id: string; type: 'text' | 'head' | 'point'; text: string }
+  | { id: string; type: 'text' | 'head' | 'point'; text: string; /** Written by the way of learning, not by the person. Gone once they change it. */ asks?: boolean }
   | { id: string; type: 'todo'; text: string; done?: boolean }
   | { id: string; type: 'idea'; idea: string }
   | { id: string; type: 'quote'; text: string; source: string }
@@ -87,7 +87,7 @@ export async function become(owner: string) {
   if (mine !== turn) return;
   db = base; onDisk = adopted || all.has('state') ? { spaces: new Map(), books: new Map() } : { spaces: new Map(here.map((s) => [s.id, s])), books: new Map(here.flatMap((s) => s.sources.map((b) => [b.id, b] as const))) };
   arrive(owner);
-  if (getPass().open === false) spaces = spaces.filter((s) => !s.demo);
+  spaces = spaces.filter((s) => !s.demo);
   // An example nobody has worked in yet speaks the language the reader has now.
   const stale = spaces.findIndex((s) => s.example && !s.touched && s.lang && s.lang !== speaking());
   if (stale >= 0) { const fresh = await example(); if (mine !== turn) return; spaces = spaces.map((s, i) => (i === stale ? fresh : s)); }
@@ -111,6 +111,11 @@ const set = (s: State) => { state = s; keep(); tell(); };
 const may = (s: Space) => { if (getPass().open !== false || s.demo) return true; ask(); return false; };
 /** Without a plan the space waits, whole, and is on the desk the moment there is one. Says whether it is there now. */
 export const addSpace = (s: Space): boolean => { if (getPass().open === false) { void hold(s); ask(true); return false; } set({ ...state, spaces: [s, ...state.spaces] }); return true; };
+/** After the account has answered: an empty desk without a plan gets the example to try, and a desk with a plan has no use for it. */
+export async function settle() {
+  if (getPass().open) { if (state.spaces.some((s) => s.demo) && !location.pathname.startsWith('/s/')) set({ ...state, spaces: state.spaces.filter((s) => !s.demo) }); return; }
+  if (getPass().open === false && !state.spaces.length) { const x = { ...await example(), demo: true }; if (getPass().open === false && !state.spaces.length) set({ ...state, spaces: [x] }); }
+}
 // It waits on the device and not in anybody's account: they may still have to sign in, or to make one.
 const WAITS = 'note:waiting';
 async function hold(s: Space) { const t = (await open('')).transaction('all', 'readwrite'); t.objectStore('all').put(s, WAITS); await done(t).catch(() => {}); }

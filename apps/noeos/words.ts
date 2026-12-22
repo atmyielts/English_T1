@@ -51,6 +51,7 @@ const listedToo = new Set<string>();
 const lacks = async (l: string, part: string) => { const w = { ...await have(l, 'app'), ...await have(l, part) }; return [...parts[part]].filter((x) => !(x in w)); };
 if (import.meta.main) {
   const [l, part] = Deno.args;
-  if (l) console.log(JSON.stringify(await lacks(l, part ?? 'app'), null, 1));
+  if (l === 'unused') console.log(JSON.stringify(Object.fromEntries(await Promise.all(['ru', 'uz'].map(async (l) => [l, Object.keys(await have(l, 'app')).filter((x) => !parts.app.has(x) && !listedToo.has(x))]))), null, 1));
+  else if (l) console.log(JSON.stringify(await lacks(l, part ?? 'app'), null, 1));
   else for (const [p, all] of Object.entries(parts)) { const n = await Promise.all(['ru', 'uz'].map(async (l) => { const w = await have(l, p); return `${l}: ${(await lacks(l, p)).length} missing, ${Object.keys(w).filter((x) => !all.has(x) && !(p === 'app' && listedToo.has(x))).length} unused`; })); console.log(`${p}: ${all.size} sentences. ${n.join('. ')}`); }
 }
