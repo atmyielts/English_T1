@@ -100,6 +100,11 @@ export async function requireTaking(ctx: Ctx, vacancy: string): Promise<void> {
   throw new CompanyError('plan_full', 'More vacancies are open than your plan holds.', 409, { limit, used });
 }
 
+/** Before the company brings in people who already work there. */
+export async function requirePlan(ctx: Ctx): Promise<void> {
+  if (!ctx.staff && !(await coverOf(ctx, ctx.org!)).covered) throw new CompanyError('plan_needed', 'Choose a plan to add your team.', 402);
+}
+
 /** Before a vacancy opens. Schood's own staff are not asked: they set workspaces up for companies. */
 export async function requireRoom(ctx: Ctx): Promise<void> {
   if (ctx.staff) return;

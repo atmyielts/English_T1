@@ -5,6 +5,7 @@ import { type Level, LEVELS, overallScore, scoreToLevel } from '../../../../pack
 import { activeIndex, advance, type Answers, cleanAnswers, closeAll, createSections, GRACE_MS, pageIds, type Results, type Section, shuffle, toBankKeys } from '../hiring/engine.ts';
 import { check, CompanyError, type Ctx } from '../types.ts';
 import { type Candidate, changed, fetchAll, moveTo, type Vacancy } from './common.ts';
+import { afterMarked } from './evidence.ts';
 import type { HiringStep, QuestionItem, QuestionType, TestSkill } from './model.ts';
 import { type Band, byHand, cleanResponse, type Frozen, markTest, type TestResult } from './score.ts';
 
@@ -58,20 +59,24 @@ export async function attemptsOf(ctx: Pick<Ctx, 'db'>, candidate: Pick<Candidate
 export async function startAttempt(ctx: Ctx, candidate: Candidate, step: HiringStep, supervised: boolean): Promise<Attempt> {
   const all = await attemptsOf(ctx, candidate), existing = all.find((row) => row.step_id === step.id && row.supervised === supervised);
   if (existing) return existing;
-  const started = ctx.now(), row = { org_id: candidate.org_id, candidate_id: candidate.id, step_id: step.id, supervised, status: 'started', responses: {}, signals: {}, result: null, score: null, submitted_at: null, marked_by: null, started_at: started.toISOString() };
-  let minutes = ENGLISH_MINUTES, questions: unknown[], rules: Rules;
-  if (step.kind === 'english') {
-    questions = createSections(ENGLISH_SKILLS, engine(ctx)); rules = { kind: 'english', level: step.level ?? 'b1' };
-  } else {
-    const test = check<{ minutes: number; skills: TestSkill[]; review_margin: number } | null>(await ctx.db.from('kleon_tests').select('minutes,skills,review_margin').eq('org_id', candidate.org_id).eq('id', step.ref).maybeSingle());
-    if (!test) throw new CompanyError('test_not_ready', 'This test is not ready yet. Write to the company.', 409);
-    const seen = all.filter((attempt) => attempt.step_id === step.id && attempt.rules.kind === 'bank').flatMap((attempt) => (attempt.questions as Frozen[]).map((question) => question.id));
-    questions = await choose(ctx, candidate.org_id, test, seen); minutes = test.minutes; rules = { kind: 'bank', skills: test.skills, margin: test.review_margin };
-  }
+  if (step.kind === 'english') return await insertAttempt(ctx, candidate, step.id, supervised, ENGLISH_MINUTES, createSections(ENGLISH_SKILLS, engine(ctx)), { kind: 'english', level: step.level ?? 'b1' });
+  const test = check<{ minutes: number; skills: TestSkill[]; review_margin: number } | null>(await ctx.db.from('kleon_tests').select('minutes,skills,review_margin').eq('org_id', candidate.org_id).eq('id', step.ref).maybeSingle());
+  if (!test) throw new CompanyError('test_not_ready', 'This test is not ready yet. Write to the company.', 409);
+  const questions = await choose(ctx, candidate.org_id, test, seenIn(all.filter((attempt) => attempt.step_id === step.id)));
+  return await insertAttempt(ctx, candidate, step.id, supervised, test.minutes, questions, { kind: 'bank', skills: test.skills, margin: test.review_margin });
+}
+const seenIn = (attempts: Attempt[]) => attempts.filter((attempt) => attempt.rules.kind === 'bank').flatMap((attempt) => (attempt.questions as Frozen[]).map((question) => question.id));
+/** A short check of some skills, marked at once, with questions this person has not met in any test. */
+export async function startCheck(ctx: Ctx, candidate: Candidate, stepId: string, test: { minutes: number; skills: TestSkill[] }): Promise<Attempt> {
+  const all = await attemptsOf(ctx, candidate), existing = all.find((row) => row.step_id === stepId);
+  return existing ?? await insertAttempt(ctx, candidate, stepId, false, test.minutes, await choose(ctx, candidate.org_id, test, seenIn(all), true), { kind: 'bank', skills: test.skills, margin: 10 });
+}
+async function insertAttempt(ctx: Ctx, candidate: Candidate, stepId: string, supervised: boolean, minutes: number, questions: unknown[], rules: Rules): Promise<Attempt> {
+  const started = ctx.now(), row = { org_id: candidate.org_id, candidate_id: candidate.id, step_id: stepId, supervised, status: 'started', responses: {}, signals: {}, result: null, score: null, submitted_at: null, marked_by: null, started_at: started.toISOString() };
   const deadline_at = new Date(started.getTime() + minutes * 60_000 * (1 + candidate.extra_time_percent / 100)).toISOString();
   const made = await ctx.db.from('kleon_attempts').insert({ ...row, questions, rules, deadline_at }).select(ATTEMPT_COLUMNS).maybeSingle();
   // Two tabs opened at once: both get the first one's test.
-  if (made.error?.code === '23505') return (await attemptsOf(ctx, candidate)).find((attempt) => attempt.step_id === step.id && attempt.supervised === supervised)!;
+  if (made.error?.code === '23505') return (await attemptsOf(ctx, candidate)).find((attempt) => attempt.step_id === stepId && attempt.supervised === supervised)!;
   return check<Attempt>(made);
 }
 
@@ -160,6 +165,7 @@ export async function finishAttempt(ctx: Ctx, attempt: Attempt): Promise<Attempt
     // The totals only help improve questions: the person's result stands without them.
     if (counted.error) console.error(JSON.stringify({ kleon_count: 'failed', error: counted.error.message }));
   }
+  await afterMarked(ctx, row);
   return row;
 }
 
@@ -187,7 +193,9 @@ export async function markWritten(ctx: Ctx, attempt: Attempt, input: Record<stri
   }
   const result = markTest(attempt.questions as Frozen[], attempt.responses, attempt.rules.skills, attempt.rules.margin, marks);
   if (result.waiting) throw new CompanyError('incomplete', 'Mark every written answer first.', 400);
-  return check<Attempt>(await ctx.db.from('kleon_attempts').update({ status: 'marked', result, score: result.percent, marked_by: ctx.member?.id ?? null }).eq('id', attempt.id).select(ATTEMPT_COLUMNS).single());
+  const row = check<Attempt>(await ctx.db.from('kleon_attempts').update({ status: 'marked', result, score: result.percent, marked_by: ctx.member?.id ?? null }).eq('id', attempt.id).select(ATTEMPT_COLUMNS).single());
+  await afterMarked(ctx, row);
+  return row;
 }
 
 // ---------- Steps ----------

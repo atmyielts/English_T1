@@ -1,5 +1,5 @@
 // One applicant: what they have shown, what was decided and why, and everything said so far.
-import React, { useState, type ReactNode } from 'react';
+import React, { useEffect, useState, type ReactNode } from 'react';
 import { MOVABLE } from './lists.ts';
 import { useSpeak } from '../i18n/index.ts';
 import { Link, navigate } from '../router.tsx';
@@ -18,7 +18,8 @@ type Open = '' | 'meet' | 'decide' | 'offer' | 'plan' | 'move' | 'message' | 'ed
 export default function Person({ id }: { id: string }) {
   const { t, code, say, day, moment } = useSpeak(), { to, call, home } = useWork(), read = useRead<PersonFile>(`candidates/${id}`), act = useAct();
   const [open, setOpen] = useState<Open>(''), [attempt, setAttempt] = useState<Attempt | null>(null), [request, setRequest] = useState<Request | null>(null), close = () => setOpen('');
-  if (!read.data) return <Wait of={read}/>;
+  useEffect(() => { if (read.data?.added) navigate(to(`team/${id}`), { replace: true }); }, [read.data?.added]);
+  if (!read.data || read.data.added) return <Wait of={read}/>;
   const file = read.data, { candidate, vacancy } = file, refresh = () => Promise.all([read.reload(), home.reload()]), { stage } = candidate, gone = Boolean(candidate.erased_at), over = ['rejected', 'withdrawn'].includes(stage);
   const planning = ['applied', 'assessment', 'review', 'interview', 'decision'].includes(stage), live = file.offers.find((row) => ['draft', 'approval', 'approved', 'sent', 'accepted'].includes(row.status) && row.contract_status !== 'cancelled');
   const booked = file.interviews.find((row) => row.status === 'scheduled');
@@ -26,7 +27,7 @@ export default function Person({ id }: { id: string }) {
   const main: [Open, string] | null = gone ? null : stage === 'offer' && !live && file.may.offer ? ['offer', t('w.offer.write')] : (stage === 'contract' || stage === 'hired') && !file.plan ? ['plan', t('w.plan.start')] : stage === 'interview' && file.interviews.some((row) => row.status === 'done') || stage === 'decision' ? ['decide', t('w.decide')] : planning && !booked ? ['meet', t('w.meet.plan.do')] : null;
   const button = (key: Open, text: string) => main?.[0] === key ? null : <Button onClick={() => setOpen(key)}>{text}</Button>;
   return <Page title={candidate.name ?? t('w.erased')} back={[to('people'), t('w.nav.people')]} tag={<StageTag stage={stage}/>} lead={<><Link to={to(`vacancies/${vacancy.id}`)}>{vacancy.title}</Link> <Late hours={file.overdue_hours}/></>}
-    actions={!gone && <>{planning && button('meet', t('w.meet.plan.do'))}{planning && button('decide', t('w.decide'))}{!over && <Button onClick={() => setOpen('message')}>{t('w.write')}</Button>}{main ? <Button tone="main" onClick={() => setOpen(main[0])}>{main[1]}</Button> : booked && planning && <Go tone="main" to={to(`interviews/${booked.id}`)}>{t('w.meet.open')}</Go>}</>}>
+    actions={!gone && <>{stage === 'hired' && <Go to={to(`team/${id}`)}>{t('w.nav.team')}</Go>}{planning && button('meet', t('w.meet.plan.do'))}{planning && button('decide', t('w.decide'))}{!over && <Button onClick={() => setOpen('message')}>{t('w.write')}</Button>}{main ? <Button tone="main" onClick={() => setOpen(main[0])}>{main[1]}</Button> : booked && planning && <Go tone="main" to={to(`interviews/${booked.id}`)}>{t('w.meet.open')}</Go>}</>}>
     <Trouble act={act}/>
     {gone && <p className="note">{t('w.erased.text')}</p>}
     {candidate.support && <p className="note"><strong>{t('w.support')}:</strong> {candidate.support}</p>}
@@ -115,7 +116,7 @@ function Write({ id, channel, email, close, done }: { id: string; channel: strin
   const { t } = useSpeak(), { call } = useWork(), act = useAct(), [subject, setSubject] = useState(''), [body, setBody] = useState('');
   return <Dialog title={t('w.write')} close={close}><Form act={act} onSubmit={async () => { await call(`candidates/${id}/messages`, 'POST', { subject, body }); await done(); close(); }}>{email && <Input wide name="subject" label={t('w.subject')} value={subject} set={setSubject}/>}<Input long={5} name="body" label={t('w.text')} hint={t('w.write.hint', { channel })} required value={body} set={setBody}/><Actions><Button type="submit" tone="main" disabled={act.busy || body.trim().length < 2}>{t('w.write.save')}</Button></Actions></Form></Dialog>;
 }
-function Reply({ row, close, run }: { row: Request; close: () => void; run: (answer: string) => Promise<void> }) {
+export function Reply({ row, close, run }: { row: Request; close: () => void; run: (answer: string) => Promise<void> }) {
   const { t, code } = useSpeak(), act = useAct(), [answer, setAnswer] = useState('');
   return <Dialog title={code('request', row.kind)} close={close}>{row.body && <div className="w-letter"><Prose text={row.body}/></div>}<Form act={act} onSubmit={() => run(answer)}><Input long={6} name="answer" label={t('w.answer')} hint={t('w.answer.hint')} required value={answer} set={setAnswer}/><Actions><Button type="submit" tone="main" disabled={act.busy || answer.trim().length < 10}>{t('ui.send')}</Button></Actions></Form></Dialog>;
 }

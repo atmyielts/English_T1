@@ -443,7 +443,7 @@ Integrations, ask the handbook, optional webcam stills, several legal entities, 
 
 ---
 
-## 9a. What is built (2026-12-21)
+## 9a. What is built (2026-12-22)
 
 | Part | State |
 |---|---|
@@ -459,6 +459,10 @@ Integrations, ask the handbook, optional webcam stills, several legal entities, 
 | **Offers** | Templates, approval in order, revisions, expiry, answer by the applicant. Accepted and signed are separate states |
 | **Hiring operations** | Vacancy owner, recruiter and manager, targets, deadlines, time limits per stage, vacancy approval, budget, costs, cost per hire, sources |
 | **First days** | Day-by-day plan with the company's own days and hours, documents, quizzes, confirmed practice, observations the employee can answer |
+| **Team** | Everyone who works there, hired through Kleon or added one by one or from Excel. A job says which skills it needs, how well, and which course teaches each. The skills map puts people against their job: ready, close, gap or not looked at, with the source of every number. From a gap it is one tap to a course, a short check or a rating at work |
+| **My skills** | The employee's page shows what the job needs, every result, and every rating with the name and words of the person who gave it |
+| **Short checks** | Up to three skills that most need a look, or the ones chosen, with questions the person has not seen while others are left. Marked at once |
+| **Leaving** | Marked by HR: checks and plans stop, certificates stay on the page until the data is erased after the workspace's period, or at once if HR says so |
 | **Analytics and suggestions** | Funnel, time per stage, sources, workload, reasons; suggestions with their cause |
 | **Packs** | Warehouse picker, bank teller, shop assistant, each with a course: drafts until an expert approves them |
 
@@ -473,7 +477,18 @@ Integrations, ask the handbook, optional webcam stills, several legal entities, 
 
 **In the wider plan, not built yet**
 
-Reminders before a certificate runs out; courses for staff who never applied through Kleon; repeat quizzes after the first days; adding many applicants from a spreadsheet; a QR poster; offering a refused applicant another vacancy; lessons and questions drafted from PDF or Word (pasted text works); role-play; questions to the handbook; work without a connection; practice ratings for supervisors; the fairness screen; results after 90 days; two-step sign-in; links to hh.uz, 1C and similar systems.
+Reminders before a certificate runs out; repeat checks that come by themselves weeks after a course; results after 30, 60 and 90 days beside the hiring scores; adding many applicants from a spreadsheet; a QR poster; offering a refused applicant another vacancy; lessons and questions drafted from PDF or Word (pasted text works); role-play; questions to the handbook; work without a connection; practice ratings for supervisors; the fairness screen; results after 90 days; two-step sign-in; links to hh.uz, 1C and similar systems.
+
+---
+
+## 9b. After the hire: the next rounds
+
+1. **The whole team** (built, see above).
+2. **Proof that it lasts.** A short check comes by itself some weeks after a course. Reminders before a certificate runs out. Results after 30, 60 and 90 days beside the hiring scores, so the company sees which of its tests said something true.
+3. **Deeper hiring.** Finalists side by side, a list of applicants from Excel, a QR poster, and good people kept for the next vacancy if they agree.
+4. **The company's own knowledge.** Lessons and questions drafted from its PDF and Word files, answers from its handbook, practice conversations.
+
+Rules of the skills map: a level is the newest result and never an average nobody can explain; a rating needs a name, and the lowest one needs a reason; the employee sees all of it; nothing is decided from it automatically.
 
 ---
 

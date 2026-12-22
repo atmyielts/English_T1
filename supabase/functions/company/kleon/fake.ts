@@ -9,6 +9,9 @@ export function installKleon(db: FakeDb): void {
   db.uniques.kleon_attempts = [{ columns: ['candidate_id', 'step_id', 'supervised'] }];
   db.uniques.kleon_places = [{ columns: ['candidate_id', 'course_id'] }, { columns: ['code'], where: (row) => Boolean(row.code) }];
   db.uniques.kleon_messages = [{ columns: ['candidate_id', 'dedupe_key'] }];
+  db.uniques.kleon_evidence = [{ columns: ['candidate_id', 'skill', 'source'] }];
+  db.uniques.kleon_checks = [{ columns: ['candidate_id'], where: (row) => !row.done_at }];
+  db.uniques.kleon_vacancies = [{ columns: ['org_id'], where: (row) => row.kind === 'team' }];
   db.uniques.kleon_plans = [{ columns: ['candidate_id'] }];
   db.uniques.kleon_offers = [{ columns: ['candidate_id'], where: (row) => ['draft', 'approval', 'approved', 'sent', 'accepted'].includes(String(row.status)) && row.contract_status !== 'cancelled' }];
   // Postgres fills these in; FakeDb knows no column defaults.
@@ -58,12 +61,13 @@ export function installKleon(db: FakeDb): void {
   };
   db.rpcs.kleon_erase_candidate = ({ p_org, p_candidate }) => {
     const row = db.rows('kleon_candidates').find((entry) => entry.id === p_candidate && entry.org_id === p_org);
-    if (!row || row.erased_at || ['contract', 'hired'].includes(String(row.stage))) return false;
+    if (!row || row.erased_at || (['contract', 'hired'].includes(String(row.stage)) && !row.left_on)) return false;
     Object.assign(row, { name: null, phone: null, email: null, support: null, profile: null, erased_at: new Date().toISOString(), erase_after: null, access_key: crypto.randomUUID().replaceAll('-', '') });
     db.tables.kleon_messages = db.rows('kleon_messages').filter((entry) => entry.candidate_id !== p_candidate);
     for (const attempt of db.rows('kleon_attempts')) if (attempt.candidate_id === p_candidate) attempt.responses = {};
     for (const row of db.rows('kleon_progress')) if (row.candidate_id === p_candidate) row.data = {};
     db.tables.kleon_places = db.rows('kleon_places').filter((row) => row.candidate_id !== p_candidate);
+    for (const table of ['kleon_evidence', 'kleon_checks']) db.tables[table] = db.rows(table).filter((row) => row.candidate_id !== p_candidate);
     for (const event of db.rows('kleon_events')) if (event.candidate_id === p_candidate && event.kind === 'note') event.data = {};
     return true;
   };

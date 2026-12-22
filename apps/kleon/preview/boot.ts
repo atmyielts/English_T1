@@ -34,13 +34,13 @@ window.fetch = async (input: RequestInfo | URL, init?: RequestInit) => {
 if (!saved) { await seed(db, clock); clock.now = null; save(); }
 // @ts-expect-error for looking around from the console
 window.preview = { db, people: () => db.rows('kleon_candidates').map((row) => [row.name, row.stage, `/c/${row.access_key}`]) };
-// Addresses that work in any browser: ?open=job | applicant | course | certificate | interview | offer | employee | invite.
+// Addresses that work in any browser: ?open=job | applicant | course | certificate | interview | offer | employee | colleague | invite.
 const open = new URLSearchParams(location.search).get('open');
 if (open) {
   const person = (stage: string) => `/c/${db.rows('kleon_candidates').find((row) => row.stage === stage)?.access_key}`;
   const paths: Record<string, () => string | Promise<string>> = {
     job: () => `/j/${db.rows('kleon_vacancies').find((row) => row.status === 'open')?.slug}`,
-    applicant: () => { const store = db.rows('kleon_vacancies').find((row) => row.branch === 'Sergeli')?.id, fresh = db.rows('kleon_candidates').filter((row) => row.stage === 'applied'); return `/c/${(fresh.find((row) => row.vacancy_id === store) ?? fresh[0])?.access_key}`; }, interview: () => person('interview'), offer: () => `/c/${db.rows('kleon_candidates').find((row) => db.rows('kleon_offers').some((offer) => offer.candidate_id === row.id && offer.status === 'sent'))?.access_key}`, employee: () => person('hired'),
+    applicant: () => { const store = db.rows('kleon_vacancies').find((row) => row.branch === 'Sergeli')?.id, fresh = db.rows('kleon_candidates').filter((row) => row.stage === 'applied'); return `/c/${(fresh.find((row) => row.vacancy_id === store) ?? fresh[0])?.access_key}`; }, interview: () => person('interview'), offer: () => `/c/${db.rows('kleon_candidates').find((row) => db.rows('kleon_offers').some((offer) => offer.candidate_id === row.id && offer.status === 'sent'))?.access_key}`, employee: () => person('hired'), colleague: () => `/c/${db.rows('kleon_candidates').find((row) => db.rows('kleon_checks').some((check) => check.candidate_id === row.id && !check.done_at) && (row.consent as { at?: string } | null)?.at)?.access_key}`,
     course: () => { const row = db.rows('kleon_places').find((one) => !one.finished_at && one.assigned) ?? db.rows('kleon_places')[0]; return `/c/${db.rows('kleon_candidates').find((one) => one.id === row.candidate_id)?.access_key}/course/${row.course_id}`; },
     certificate: () => `/certificate/${db.rows('kleon_places').find((row) => row.code)?.code}`,
     invite: async () => {

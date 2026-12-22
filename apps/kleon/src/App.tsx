@@ -27,6 +27,7 @@ const PAGES: readonly (readonly [string, (params: Record<string, string>) => Rea
   ['/jobs/:company', ({ company }) => <Jobs company={company}/>], ['/j/:slug', ({ slug }) => <Job slug={slug}/>],
   ['/certificate/:code', ({ code }) => <Certificate key={code} code={code}/>],
   ['/c/:key/course/:course', ({ key, course }) => <Course id={key} course={course} item=""/>], ['/c/:key/course/:course/:item', ({ key, course, item }) => <Course id={key} course={course} item={item}/>],
+  ['/c/:key/check/:check', ({ key, check }) => <Step key={check} id={key} step={check} check/>],
   ['/c/:key', ({ key }) => <Room id={key} section=""/>], ['/c/:key/my/:section', ({ key, section }) => <Room id={key} section={section}/>], ['/c/:key/days/:item', ({ key, item }) => <DayLesson key={item} id={key} item={item}/>], ['/c/:key/:step', ({ key, step }) => <Step key={step} id={key} step={step}/>],
 ];
 

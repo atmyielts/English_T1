@@ -4,7 +4,8 @@ import { check, CompanyError, type Ctx, type Route } from '../types.ts';
 import { email, int, obj, oneOf, text, token } from '../util.ts';
 import { coursesOf } from './courses.ts';
 import { type Attempt, ATTEMPT_COLUMNS, attemptsOf, markWritten, ownSteps, progressRows, recheckKey, setProgress, settle } from './assess.ts';
-import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, changed, colleague, eraseDay, fetchAll, forIds, formOf, isHr, me, moveTo, myVacancies, notFound, overdueBy, own, record, refuseErased, requireHr, runs, settingsOf, type Vacancy, vacancyOf } from './common.ts';
+import { type Candidate, CANDIDATE_COLUMNS, candidateLink, candidateOf, changed, colleague, eraseDay, fetchAll, forIds, formOf, isHr, isTeam, me, moveTo, myVacancies, notFound, overdueBy, own, record, refuseErased, requireHr, runs, settingsOf, type Vacancy, vacancyOf } from './common.ts';
+import { CHECK_STEP } from './evidence.ts';
 import { type Interview, interviewsOf } from './interviews.ts';
 import { cancelForCandidate, cancelScheduled, MESSAGE_COLUMNS, tell } from './messages.ts';
 import { cleanProfile, FORM_PHASES, LOCALES, MOVABLE, OPEN_STAGES, phone, type Profile, type Stage } from './model.ts';
@@ -43,11 +44,11 @@ export const routes: Route[] = [
         return (only ? read.eq('vacancy_id', only) : read).order('created_at', { ascending: false }).order('id');
       }, 10_000);
       rows = rows.filter((row) => vacancies.has(row.vacancy_id));
-      const attempts = await forIds<Pick<Attempt, 'id' | 'candidate_id' | 'status' | 'score' | 'result' | 'supervised'>>(ctx, 'kleon_attempts', 'id,candidate_id,status,score,result,supervised', 'candidate_id', rows.map((row) => row.id));
+      const attempts = await forIds<Pick<Attempt, 'id' | 'candidate_id' | 'status' | 'score' | 'result' | 'supervised' | 'step_id'>>(ctx, 'kleon_attempts', 'id,candidate_id,step_id,status,score,result,supervised', 'candidate_id', rows.map((row) => row.id));
       const order = { below: 0, look: 1, pass: 2 };
       return {
         candidates: rows.map(({ access_key: _key, consent: _consent, support, ...row }) => {
-          const mine = attempts.filter((attempt) => attempt.candidate_id === row.id), marked = mine.filter((attempt) => attempt.status === 'marked' && attempt.result);
+          const mine = attempts.filter((attempt) => attempt.candidate_id === row.id && !attempt.step_id.startsWith(CHECK_STEP)), marked = mine.filter((attempt) => attempt.status === 'marked' && attempt.result);
           const bands = marked.map((attempt) => attempt.result!.band).sort((a, b) => order[a] - order[b]);
           return {
             ...row, needs_support: Boolean(support), vacancy: vacancies.get(row.vacancy_id)!.title, overdue_hours: overdueBy(row, sla, ctx.now()), marking: mine.some((attempt) => attempt.status === 'marking'),
@@ -85,11 +86,11 @@ export const routes: Route[] = [
       const offers = runs(ctx, vacancy) ? check<{ id: string }[]>(await read('kleon_offers', '*', 'revision', false)) : [];
       const settings = await settingsOf(ctx.db, ctx.org!.id), { sla } = settings, progress = await progressRows(ctx, candidate);
       return {
-        form: formOf(vacancy, settings),
+        added: isTeam(vacancy), form: formOf(vacancy, settings),
         candidate: { ...candidate, access_key: undefined }, link: candidateLink(candidate), overdue_hours: overdueBy(candidate, sla, ctx.now()),
         vacancy: { id: vacancy.id, title: vacancy.title, steps: vacancy.steps, currency: vacancy.currency, onboarding_programme_id: vacancy.onboarding_programme_id, about: vacancy.about },
         progress: progress.filter((row) => !row.step_id.includes('/')), courses: await coursesOf(ctx, candidate, vacancy, progress, true),
-        attempts: attempts.map(({ rules, questions, responses, ...row }) => ({ ...row, kind: rules.kind, ...(rules.kind === 'bank' && row.status !== 'started' ? { questions, responses } : {}) })),
+        attempts: attempts.filter((row) => !row.step_id.startsWith(CHECK_STEP)).map(({ rules, questions, responses, ...row }) => ({ ...row, kind: rules.kind, ...(rules.kind === 'bank' && row.status !== 'started' ? { questions, responses } : {}) })),
         interviews: await interviewsOf(ctx, { candidate: candidate.id }),
         decisions: check(await read('kleon_decisions', 'id,outcome,reasons,evidence,decided_name,created_at', 'created_at', false)),
         offers: await Promise.all(offers.map(async (offer) => ({ ...offer, approvals: await approvalsOf(ctx, 'offer', offer.id) }))),
