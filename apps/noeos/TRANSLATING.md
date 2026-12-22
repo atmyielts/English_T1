@@ -5,33 +5,33 @@ add a language and a part (`words.ts ru maths`) to get the missing sentences as 
 
 - Part `app` goes to `src/words/ru.ts` and `src/words/uz.ts`. Any other part goes to `src/words/ru-<part>.ts`. Each file is `export default { 'English': 'Перевод', … } as Record<string, string>;`
 - Keys are copied exactly, with the same curly quotes, dashes and `{slots}`. Every slot in the key must be in the translation, spelled the same. Slots can move.
-- `"idea|ideas"` is a counted word. Russian gives three forms: `'идея|идеи|идей'`. Uzbek gives one form twice: `'fikr|fikr'`. The number is put before it.
+- `"idea|ideas"` is a counted word. Russian gives three forms: `'идея|идеи|идей'`. Uzbek gives one form twice: `'tushuncha|tushuncha'`. The number is put before it.
 - Meanings and sentences in Turkish, Korean and German come from tables of whole forms: `'ev = house'`, `'elma = apple|apples'`, `'read/reads/read/reading'`, `'I came|you came|…'`. How each key is written is said at the top of `src/engine/reader.ts`. A key such as `'after|after it|…'` holds answers people type: give every natural one, the best first, split by `|`.
 - Never change formulas, numbers, code, or words of the language being taught (Turkish in `tr`, Korean in `ko`, German in `de`, English examples in `en`). Translate the explanation around them. In Russian maths a decimal comma is used in prose; leave numbers in slots alone.
 
 ## Voice
 Warm, plain, short: a calm friend who knows the subject. Say what an equal would say, not what a manual says. No exclamation marks, no bureaucratic nouns, no word-for-word English. Buttons are short: they must fit where the English fits.
 - Russian: **вы** (lower case). Avoid forms that give the reader a gender: «Получилось» and not «Вы сделал». ё where it changes the reading.
-- Uzbek: Latin script, **siz**, with `o‘ g‘` (U+2018) and `’` (U+2019) for tutuq belgisi. Everyday modern Uzbek, not officialese, no Russian loan where a normal Uzbek word is used.
+- Uzbek: Latin script, **siz**, with `o‘ g‘` (U+2018) and `’` (U+2019) for tutuq belgisi. Everyday modern Uzbek, not officialese, no Russian loan where a normal Uzbek word is used. Say what the sentence is for, in the words an Uzbek speaker would choose; an English picture (a room, a shelf, a thing that stands on another) is replaced, not translated. If a sentence only makes sense after reading the English, write it again.
 
 ## The same word every time
 | English | Russian | Uzbek |
 |---|---|---|
-| idea | идея | fikr |
+| idea (something to know) | идея | tushuncha |
 | page | страница | sahifa |
-| space | пространство | xona |
+| space | пространство | bo‘lim |
 | desk | стол | stol |
-| way (of learning) | способ | yo‘l |
+| way (of learning) | способ | usul |
 | tool | инструмент | asbob |
 | problem (to solve) | задача | masala |
 | to practise | повторить, потренироваться | mashq qilish |
 | mistake | ошибка | xato |
-| rehearsal | репетиция | repetitsiya |
+| rehearsal | репетиция | sinov imtihoni |
 | subject (ready) | предмет | fan |
 | first check | первая проверка | birinchi tekshiruv |
 | Close the book | Закрыть книгу | Kitobni yopish |
-| Met / Recalled / Used / Explained | Знакомо / Вспомнилось / Применено / Объяснено | Tanish / Esda / Qo‘llangan / Tushuntirilgan |
-| Sit down (button) | Сесть за стол | O‘tirish |
+| Met / Recalled / Used / Explained | Знакомо / Вспомнилось / Применено / Объяснено | Tanishdingiz / Eslab qoldingiz / Qo‘lladingiz / Tushuntirdingiz |
+| Start (button) | Начать | Boshlash |
 
 ## Ready subjects
 The texts of the subjects in `src/packs/` are translated from numbered lists, so no key has to be typed. See the top of `packwords.ts`:
