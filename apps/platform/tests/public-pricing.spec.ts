@@ -471,7 +471,7 @@ test('Kleon is sold to companies, without a trial, and paying leads into its wor
   expect(trials).toEqual([]);
 });
 
-// --- Noeos: sold here to learners; free to use, three plans that are three products ---
+// --- Noeos: sold here to learners; subscription only, three plans that are three products ---
 const NOEOS = '563ec036-9b76-3f8e-ae59-53a2cb46ab85';
 const NOEOS_PRO = 'af1c9781-d448-2bff-52d4-d9f5ea8f0141', NOEOS_TOGETHER = '2a89c795-fb17-ec68-408a-fc77f04cd91a';
 const noeosPlans = ([[NOEOS, 'Plus', 39000], [NOEOS_PRO, 'Pro', 79000], [NOEOS_TOGETHER, 'Together', 149000]] as const).flatMap(([id, name, amount]) => [plan(id, `Noeos ${name}`, amount, 30, { display_order: 1 }), plan(id, `Noeos ${name}, 1 year`, amount * 10, 365, { display_order: 2 })]);
@@ -492,8 +492,8 @@ test('Noeos is sold to learners, without a trial, and paying leads back to the d
   await expect(page.getByTestId('plan-card').first()).toContainText('Noeos Plus');
   await expect(page.getByTestId('plan-card').nth(2)).toContainText('Noeos Together');
   await expect(page.getByTestId('trial-box')).toHaveCount(0);
-  await expect(page.getByText('Noeos needs no trial: start free, and choose a plan when you want more room, more AI or company.')).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Start free' })).toBeVisible();
+  await expect(page.getByText('Noeos has no trial. Its desk is open for you to look around in an example, and a plan opens it for your own learning.')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Look around' })).toBeVisible();
   await expect(page.getByTestId('noeos-edge').first()).toHaveCSS('background-color', 'rgb(127, 255, 212)');
   await page.getByRole('button', { name: 'Choose plan' }).nth(1).click();
   await expect.poll(() => new URL(page.url()).searchParams.get('returnTo')).toBe('https://noeos.schood.online/desk');
@@ -502,7 +502,7 @@ test('Noeos is sold to learners, without a trial, and paying leads back to the d
   expect(trials).toEqual([]);
 });
 
-test('Noeos has its own page, and its card on the front page opens it for free', async ({ page }) => {
+test('Noeos has its own page, and its card on the front page leads to the prices', async ({ page }) => {
   await mockNoeos(page);
   await page.setViewportSize({ width: 375, height: 900 });
   await page.goto('/noeos');
@@ -516,9 +516,9 @@ test('Noeos has its own page, and its card on the front page opens it for free',
   await page.goto('/');
   await expect(page.locator('#services a[href="/noeos"]')).toHaveCount(1);
   await expect(page.locator('#service-landings').getByText('Noeos: learn anything')).toBeVisible();
-  await page.route('https://noeos.schood.online/**', (route) => route.fulfill({ contentType: 'text/html', body: '<h1>Desk</h1>' }));
-  await page.locator('#services').getByRole('button', { name: 'Start free' }).click();
-  await expect(page).toHaveURL('https://noeos.schood.online/desk');
+  await expect(page.getByRole('button', { name: 'Start free' })).toHaveCount(0);
+  await page.locator('#services').getByRole('button', { name: 'See prices' }).click();
+  await expect(page).toHaveURL(/\/pricing\?product=noeos/);
 });
 
 test('Kleon has its own page and a card on the front page', async ({ page }) => {

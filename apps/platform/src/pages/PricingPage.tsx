@@ -777,7 +777,7 @@ export const PricingPage: React.FC = () => {
                 onClick={() => (session ? continueTo(resolveProductLandingUrl(selectedProduct, returnTo)) : window.location.assign(resolveProductLandingUrl(selectedProduct, returnTo)))}
                 className="mt-3 block px-4 py-2 rounded-full border border-gray-900 bg-white text-gray-900 text-sm font-semibold"
               >
-                {t('home.service.cta.startFree')}
+                {t('home.service.cta.lookAround')}
               </button>
             ) : null}
           </div>
