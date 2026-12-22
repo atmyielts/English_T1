@@ -133,7 +133,7 @@
      "do": {
       "en": "Turn one sentence and keep what moved as an idea",
       "ru": "Изменить одну фразу и сохранить как идею то, что сдвинулось",
-      "uz": "Bitta gapni o‘zgartirib, siljigan narsani fikr sifatida saqlash"
+      "uz": "Bitta gapni o‘zgartirib, siljigan narsani tushuncha sifatida saqlash"
      },
      "to": "page"
     },
@@ -141,7 +141,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -208,7 +208,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }

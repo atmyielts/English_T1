@@ -57,7 +57,7 @@
    "day": [
     { "do": { "en": "Name two differences and keep what they teach you", "ru": "Назвать два отличия и сохранить, чему они учат", "uz": "Ikki farqni aytib, ulardan chiqqan xulosani saqlash" }, "to": "page" },
     { "do": { "en": "Make that one place again", "ru": "Сделать заново именно это место", "uz": "Aynan o‘sha joyni qaytadan bajarish" } },
-    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugun qaytgan narsalarni takrorlash" }, "to": "practise" }
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugungi takrorlashni bajarish" }, "to": "practise" }
    ]
   },
   {

@@ -39,7 +39,7 @@
    "do": {
     "en": "Put them into piles by what strikes you. Then mix them and sort by something else. The first sorting usually follows the surface. The second makes you look underneath.",
     "ru": "Разложите примеры по тому, что бросается в глаза. Потом смешайте и разложите по другому признаку. В первый раз мы обычно смотрим на внешнее. Второй раз заставляет заглянуть глубже.",
-    "uz": "Misollarni ko‘zga tashlangan belgisiga qarab to‘plarga ajrating. Keyin aralashtirib, boshqa belgi bo‘yicha saralang. Birinchi safar odatda tashqi ko‘rinishga qaraymiz. Ikkinchisi chuqurroq qarashga majbur qiladi."
+    "uz": "Misollarni ko‘zga tashlangan belgisiga qarab guruhlarga ajrating. Keyin aralashtirib, boshqa belgi bo‘yicha saralang. Birinchi safar odatda tashqi ko‘rinishga qaraymiz. Ikkinchisi chuqurroq qarashga majbur qiladi."
    },
    "until": { "by": "pages" },
    "day": [
@@ -98,7 +98,7 @@
    "stage": 1,
    "title": { "en": "First piles", "ru": "Первая раскладка", "uz": "Birinchi saralash" },
    "put": [
-    { "en": "What did I sort by, without thinking? Give each pile a name.", "ru": "По какому признаку всё разложилось само собой? Дайте каждой группе имя.", "uz": "O‘ylamasdan qaysi belgi bo‘yicha ajratdim? Har bir to‘pga nom bering." }
+    { "en": "What did I sort by, without thinking? Give each pile a name.", "ru": "По какому признаку всё разложилось само собой? Дайте каждой группе имя.", "uz": "O‘ylamasdan qaysi belgi bo‘yicha ajratdim? Har bir guruhga nom bering." }
    ]
   },
   {

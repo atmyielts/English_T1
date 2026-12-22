@@ -31,7 +31,7 @@
    "until": { "by": "pages" },
    "day": [
     { "do": { "en": "Check quickly what still holds", "ru": "Быстро проверить, что ещё держится", "uz": "Hali nimalar esda turganini tez tekshirish" }, "to": "first" },
-    { "do": { "en": "Put every topic into one of the four piles", "ru": "Разложить все темы на четыре стопки", "uz": "Har bir mavzuni to‘rt to‘pdan biriga qo‘yish" }, "to": "page" }
+    { "do": { "en": "Put every topic into one of the four piles", "ru": "Разложить все темы на четыре стопки", "uz": "Har bir mavzuni to‘rt guruhdan biriga qo‘yish" }, "to": "page" }
    ]
   },
   {
@@ -43,7 +43,7 @@
    },
    "until": { "by": "days", "n": 6 },
    "day": [
-    { "do": { "en": "Work on one topic from the first pile", "ru": "Заняться одной темой из первой стопки", "uz": "Birinchi to‘pdagi bitta mavzu ustida ishlash" }, "to": "page" },
+    { "do": { "en": "Work on one topic from the first pile", "ru": "Заняться одной темой из первой стопки", "uz": "Birinchi guruhdagi bitta mavzu ustida ishlash" }, "to": "page" },
     { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
    ]
   },
@@ -78,7 +78,7 @@
  "pages": [
   {
    "stage": 0,
-   "title": { "en": "Four piles", "ru": "Четыре стопки", "uz": "To‘rtta to‘p" },
+   "title": { "en": "Four piles", "ru": "Четыре стопки", "uz": "To‘rtta guruh" },
    "put": [
     { "en": "For every topic, two questions. Is it worth a lot in the exam? Could I do it now, without looking?", "ru": "О каждой теме два вопроса. Много ли она весит на экзамене? Справлюсь ли я с ней сейчас, не подглядывая?", "uz": "Har bir mavzu haqida ikki savol. Imtihonda u ko‘p ball beradimi? Hozir qaramasdan uddalaymanmi?" },
     {
@@ -132,18 +132,18 @@
    "stage": 1,
    "chapters": true,
    "or": [
-    { "en": "First pile, topic one", "ru": "Первая стопка, первая тема", "uz": "Birinchi to‘p, birinchi mavzu" },
-    { "en": "First pile, topic two", "ru": "Первая стопка, вторая тема", "uz": "Birinchi to‘p, ikkinchi mavzu" },
-    { "en": "First pile, topic three", "ru": "Первая стопка, третья тема", "uz": "Birinchi to‘p, uchinchi mavzu" }
+    { "en": "First pile, topic one", "ru": "Первая стопка, первая тема", "uz": "Birinchi guruh, birinchi mavzu" },
+    { "en": "First pile, topic two", "ru": "Первая стопка, вторая тема", "uz": "Birinchi guruh, ikkinchi mavzu" },
+    { "en": "First pile, topic three", "ru": "Первая стопка, третья тема", "uz": "Birinchi guruh, uchinchi mavzu" }
    ]
   },
   {
    "stage": 2,
    "title": { "en": "Halfway: sort again", "ru": "Середина: разобрать заново", "uz": "Yarmi o‘tdi: qayta saralash" },
    "put": [
-    { "en": "Which topic has moved from shaky to solid? It leaves the first pile today, even if I enjoy it now.", "ru": "Какая тема стала прочной? Сегодня она уходит из первой стопки, даже если теперь она мне нравится.", "uz": "Qaysi mavzu mustahkam bo‘ldi? U bugun birinchi to‘pdan chiqadi, endi yoqib qolgan bo‘lsa ham." },
+    { "en": "Which topic has moved from shaky to solid? It leaves the first pile today, even if I enjoy it now.", "ru": "Какая тема стала прочной? Сегодня она уходит из первой стопки, даже если теперь она мне нравится.", "uz": "Qaysi mavzu mustahkam bo‘ldi? U bugun birinchi guruhdan chiqadi, endi yoqib qolgan bo‘lsa ham." },
     { "en": "Which topic has had three evenings and still doesn’t hold? What is the smallest piece of it that would still bring something?", "ru": "Какая тема получила три вечера и всё ещё не держится? Какой самый маленький её кусок всё же что-то даст?", "uz": "Qaysi mavzuga uchta oqshom ketdi, lekin hali ham esda turmayapti? Uning qaysi eng kichik bo‘lagi baribir foyda beradi?" },
-    { "todo": { "en": "One more thing moved to “leave out”", "ru": "Ещё одна тема ушла в стопку «отказаться»", "uz": "Yana bitta narsa “voz kechish” to‘piga o‘tdi" } }
+    { "todo": { "en": "One more thing moved to “leave out”", "ru": "Ещё одна тема ушла в стопку «отказаться»", "uz": "Yana bitta narsa “voz kechish” guruhiga o‘tdi" } }
    ]
   },
   {
@@ -182,7 +182,7 @@
  "signs": {
   "en": "The first pile gets shorter every few days, and you can say without guilt what you are not going to learn.",
   "ru": "Первая стопка тает каждые несколько дней, и вы без чувства вины можете сказать, чего учить не будете.",
-  "uz": "Birinchi to‘p har bir necha kunda kamayadi va nimani o‘rganmasligingizni o‘zingizni ayblamasdan ayta olasiz."
+  "uz": "Birinchi guruh har bir necha kunda kamayadi va nimani o‘rganmasligingizni o‘zingizni ayblamasdan ayta olasiz."
  },
  "next": ["last-three-days", "error-log"]
 }

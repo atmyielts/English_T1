@@ -43,7 +43,7 @@
    "until": { "by": "ideas", "n": 4 },
    "day": [
     { "do": { "en": "Name the method for ten tasks, solve none", "ru": "Назвать способ для десяти заданий, не выполняя", "uz": "O‘nta topshiriqning usulini aytish, bajarmasdan" }, "to": "page" },
-    { "do": { "en": "Keep one sign as an idea", "ru": "Сохранить один признак как идею", "uz": "Bitta belgini fikr sifatida saqlash" } }
+    { "do": { "en": "Keep one sign as an idea", "ru": "Сохранить один признак как идею", "uz": "Bitta belgini tushuncha sifatida saqlash" } }
    ]
   },
   {
@@ -57,7 +57,7 @@
    "day": [
     { "do": { "en": "A mixed half hour", "ru": "Полчаса вперемешку", "uz": "Yarim soat aralash mashq" }, "to": "page" },
     { "do": { "en": "Ten mixed problems", "ru": "Десять разных задач", "uz": "O‘nta aralash masala" }, "to": "mixed" },
-    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugun qaytgan narsalarni takrorlash" }, "to": "practise" }
+    { "do": { "en": "Do what comes back today", "ru": "Повторить то, что пришло на сегодня", "uz": "Bugungi takrorlashni bajarish" }, "to": "practise" }
    ]
   },
   {

@@ -55,7 +55,7 @@
    "until": { "by": "tries", "kind": "use", "n": 20 },
    "day": [
     { "do": { "en": "Repair one mistake until it comes out right alone", "ru": "Чинить одну ошибку, пока не получится без помощи", "uz": "Bitta xatoni yordamsiz to‘g‘ri chiqquncha tuzatish" }, "to": "mistakes" },
-    { "do": { "en": "Learn one thing you didn’t know, and keep it as an idea", "ru": "Выучить одно, чего не знали, и сохранить как идею", "uz": "Bilmagan bitta narsangizni o‘rganib, fikr sifatida saqlash" }, "to": "page" },
+    { "do": { "en": "Learn one thing you didn’t know, and keep it as an idea", "ru": "Выучить одно, чего не знали, и сохранить как идею", "uz": "Bilmagan bitta narsangizni o‘rganib, tushuncha sifatida saqlash" }, "to": "page" },
     { "do": { "en": "Do what comes back today", "ru": "Повторить то, что вернулось сегодня", "uz": "Bugun qaytganlarini takrorlash" }, "to": "practise" }
    ]
   },

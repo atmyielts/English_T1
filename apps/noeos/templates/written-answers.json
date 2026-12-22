@@ -38,7 +38,7 @@
    "do": {
     "en": "Write only skeletons, one after another, by the clock. A plan takes five minutes and a whole answer takes forty, so in the same evening you practise the thinking many times instead of once.",
     "ru": "Пишите только скелеты, один за другим, по часам. План занимает пять минут, а целый ответ сорок. За один вечер вы продумаете много ответов, а не один.",
-    "uz": "Faqat skeletlarni, birin-ketin, soat bilan yozing. Reja besh daqiqa oladi, to‘liq javob esa qirq daqiqa. Bir oqshomda fikrlashni bir marta emas, ko‘p marta mashq qilasiz."
+    "uz": "Vaqt belgilab, birin-ketin faqat javob rejalarini yozing. Reja besh daqiqa oladi, to‘liq javob esa qirq daqiqa. Bir oqshomda fikrlashni bir marta emas, ko‘p marta mashq qilasiz."
    },
    "until": { "by": "pages" },
    "day": [
@@ -118,7 +118,7 @@
   },
   {
    "stage": 1,
-   "title": { "en": "The skeleton", "ru": "Скелет ответа", "uz": "Javob skeleti" },
+   "title": { "en": "The skeleton", "ru": "Скелет ответа", "uz": "Javob rejasi" },
    "put": [
     {
      "tool": "steps",
@@ -134,7 +134,7 @@
       "hide": 0
      }
     },
-    { "en": "My first skeleton, for one of the three questions:", "ru": "Мой первый скелет, к одному из трёх вопросов:", "uz": "Birinchi skeletim, uchta savoldan biriga:" }
+    { "en": "My first skeleton, for one of the three questions:", "ru": "Мой первый скелет, к одному из трёх вопросов:", "uz": "Birinchi rejam, uchta savoldan biriga:" }
    ]
   },
   {
@@ -163,7 +163,7 @@
       "title": { "en": "From question to last sentence", "ru": "От вопроса до последней фразы", "uz": "Savoldan oxirgi gapgacha" },
       "steps": [
        { "do": { "en": "Read twice, underline what I must do", "ru": "Прочитать дважды, подчеркнуть, что надо сделать", "uz": "Ikki marta o‘qib, nima qilish kerakligini chizish" }, "minutes": 3 },
-       { "do": { "en": "The skeleton", "ru": "Скелет", "uz": "Skelet" }, "minutes": 5 },
+       { "do": { "en": "The skeleton", "ru": "Скелет", "uz": "Javob rejasi" }, "minutes": 5 },
        { "do": { "en": "Write, one point to a paragraph", "ru": "Писать, один абзац на одну мысль", "uz": "Yozish, har bir fikrga bitta xatboshi" }, "minutes": 26 },
        { "do": { "en": "The last sentence goes back to the question", "ru": "Последняя фраза возвращается к вопросу", "uz": "Oxirgi gap savolga qaytadi" }, "minutes": 2 },
        { "do": { "en": "Read it through as a stranger", "ru": "Перечитать чужими глазами", "uz": "Begona ko‘z bilan o‘qib chiqish" }, "minutes": 4 }

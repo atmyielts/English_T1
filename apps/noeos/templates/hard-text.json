@@ -48,7 +48,7 @@
    ]
   },
   {
-   "name": { "en": "Third pass: the skeleton", "ru": "Третий раз: скелет", "uz": "Uchinchi o‘qish: skelet" },
+   "name": { "en": "Third pass: the skeleton", "ru": "Третий раз: скелет", "uz": "Uchinchi o‘qish: asosiy fikrlar" },
    "do": {
     "en": "Go through it piece by piece and ask what each piece does: does it claim, prove, limit, give an example, answer an objection? Watch the small words such as because, but, unless. They are the joints.",
     "ru": "Идите по кускам и спрашивайте, что делает каждый: утверждает, доказывает, ограничивает, даёт пример, отвечает на возражение? Следите за маленькими словами: потому что, но, если не. Это суставы текста.",
@@ -130,7 +130,7 @@
   },
   {
    "stage": 2,
-   "title": { "en": "The skeleton", "ru": "Скелет текста", "uz": "Matn skeleti" },
+   "title": { "en": "The skeleton", "ru": "Скелет текста", "uz": "Matnning asosiy fikrlari" },
    "put": [
     { "en": "On every line between two pieces write the small word that joins them: because, but, for example, unless.", "ru": "На каждой линии между кусками напишите слово, которое их связывает: потому что, но, например, если не.", "uz": "Ikki bo‘lak orasidagi har chiziqqa ularni bog‘laydigan so‘zni yozing: chunki, lekin, masalan, agar." },
     { "tool": "map" },

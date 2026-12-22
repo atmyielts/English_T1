@@ -43,7 +43,7 @@
    "until": { "by": "ideas", "n": 4 },
    "day": [
     { "do": { "en": "Watch once with one question", "ru": "Посмотреть один раз с одним вопросом", "uz": "Bitta savol bilan bir marta ko‘rish" }, "to": "page" },
-    { "do": { "en": "Keep one observation as an idea", "ru": "Сохранить одно наблюдение как идею", "uz": "Bitta kuzatuvni fikr sifatida saqlash" } }
+    { "do": { "en": "Keep one observation as an idea", "ru": "Сохранить одно наблюдение как идею", "uz": "Bitta kuzatuvni tushuncha sifatida saqlash" } }
    ]
   },
   {

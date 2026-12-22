@@ -74,12 +74,12 @@
    "name": {
     "en": "One group a day, hooks for the stubborn",
     "ru": "Группа в день и зацепки для упрямых",
-    "uz": "Kuniga bir guruh, qaysarlariga ilgak"
+    "uz": "Kuniga bir guruh, qiyinlariga eslatma"
    },
    "do": {
     "en": "Most of them stay after a few rounds, so leave those alone. For the few that won’t, make a hook: a sound, a picture, a story, a reason for the name. It may be silly, but it must be yours.",
     "ru": "Большинство запомнится за несколько кругов, их не трогайте. Для немногих упрямых придумайте зацепку: созвучие, картинку, историю, происхождение названия. Пусть глупую, зато свою.",
-    "uz": "Ko‘pchiligi bir necha aylanishdan keyin esda qoladi, ularga tegmang. Qolmayotgan bir nechtasiga ilgak o‘ylab toping: ohangdosh so‘z, rasm, hikoya, nomning kelib chiqishi. Kulgili bo‘lsa ham mayli, lekin o‘zingizniki bo‘lsin."
+    "uz": "Ko‘pchiligi bir necha aylanishdan keyin esda qoladi, ularga tegmang. Qolmayotgan bir nechtasiga eslatma o‘ylab toping: ohangdosh so‘z, rasm, hikoya, nomning kelib chiqishi. Kulgili bo‘lsa ham mayli, lekin o‘zingizniki bo‘lsin."
    },
    "until": {
     "by": "tries",
@@ -134,7 +134,7 @@
      "do": {
       "en": "Do what comes back today",
       "ru": "Повторить то, что пришло на сегодня",
-      "uz": "Bugun qaytgan narsalarni takrorlash"
+      "uz": "Bugungi takrorlashni bajarish"
      },
      "to": "practise"
     }
@@ -332,7 +332,7 @@
    "title": {
     "en": "Hooks",
     "ru": "Зацепки",
-    "uz": "Ilgaklar"
+    "uz": "Eslatmalar"
    },
    "put": [
     {
