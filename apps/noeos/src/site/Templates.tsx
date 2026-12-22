@@ -22,7 +22,7 @@ export function Templates() {
     <div className="subject plans-list">{groups.map(([g, name]) => { const x = hits.filter((b) => b.group === g); return x.length ? <section key={g}><header><h2>{t(name)}</h2><p>{t(why[g])}</p></header><ul>{x.map((b) => <li key={b.id}><A href={to(`/templates/${b.id}`)}><h3>{b.name}</h3><p>{b.what}</p><em>{lasts(b)}</em></A></li>)}</ul></section> : null; })}
       {!hits.length && <section><p>{t('No template speaks of that. Try a plainer word, or start with an empty page.')}</p></section>}</div>
     <section className="others"><h2>{t('Made for one kind of subject')}</h2><ul><li><A href={to('/ways')}>{t('Ways of learning')}</A></li><li><A href={to('/subjects')}>{t('Ready subjects')}</A></li></ul></section>
-    <section className="site-close"><h2>{t('Pull up a chair')}</h2><Begin label={t('What will you start with?')} /></section></>;
+    <section className="site-close"><h2>{t('Start today')}</h2><Begin label={t('What will you start with?')} /></section></>;
 }
 
 const lay = (p: Piece, i: number) => (typeof p === 'string' ? <p key={i}>{p}</p> : 'todo' in p ? <p key={i} className="lay-todo"><i aria-hidden="true" />{p.todo}</p> : <p key={i} className="lay-tool"><strong>{t(toolNames[p.tool] ?? 'Tools')}</strong><span>{String(p.data?.title || (p.data?.head as string[] | undefined)?.join(', ') || (p.data?.steps as { do?: string }[] | undefined)?.map((s) => s.do).filter(Boolean).join(', ') || p.data?.topic || p.data?.question || '')}</span></p>);

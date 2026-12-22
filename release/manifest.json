@@ -1,39 +1,29 @@
 {
   "schemaVersion": 1,
-  "releaseId": "kleon-hiring",
+  "releaseId": "noeos-plain-words",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "kleon"
+    "noeos"
   ],
-  "migrations": [
-    "20261226090000_company_kleon_hiring.sql"
-  ],
-  "edgeFunctions": [
-    "company"
-  ],
+  "migrations": [],
+  "edgeFunctions": [],
   "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261226090000_company_kleon_hiring.sql",
-    "function:company",
-    "verify:kleon-hiring"
+    "verify:noeos-plain-words"
   ],
   "manualFollowUps": [
-    "After the kleon-proof release is complete (its migration and function are live). The pages come first and work with the server before this one: the list and the people kept for next jobs stay hidden, the comparison and the poster need nothing new.",
-    "At a quiet hour, with the API answering 200: run supabase db push --linked from an isolated migration history whose dry run lists only 20261226090000_company_kleon_hiring.sql. The repository's other pending migrations (the nine payment ones of #220 and the later held ones) must not go with it. The API answers 200 afterwards too.",
-    "About 30 minutes later: supabase functions deploy company --project-ref bbjawctnqrufvnesdsel --no-verify-jwt. Never before the migration: the new function reads its column.",
-    "A native speaker reads the Russian and Uzbek in apps/kleon/src/i18n/hiring.ts."
+    "A native speaker reads the Uzbek front page once more."
   ],
   "verification": [
-    "https://kleon.schood.online answers in three languages and its public pages are unchanged.",
-    "POST /functions/v1/company/orgs/<id>/kleon/applicants without a session answers 401.",
-    "The database answers as fast as before the migration."
+    "https://noeos.schood.online answers in three languages.",
+    "The demo on the front page is about remembering what you read, not about a sea shell."
   ],
   "rollback": {
-    "frontend": "Roll the schood-kleon Pages project back to the deployment before.",
-    "backend": "Deploy the company function of the release before. The migration only adds one empty column and may stay."
+    "frontend": "Roll the schood-noeos Pages project back to the deployment before.",
+    "backend": "Nothing to roll back."
   }
 }

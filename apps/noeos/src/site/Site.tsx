@@ -45,7 +45,7 @@ function Ways({ id }: { id?: string }) {
   return <><Head title={id ? t(way.name) : t('A way through, for what you are learning')} say={id ? t(way.when) : t('A language, a proof and a piece of music are not learned the same way. Pick one. Noeos knows which stage you are in and what an ordinary day looks like.')} />
     <section className="ways-page"><div className="ways-list">{groupsOf.map((g) => <div key={g}><h2>{t(g)}</h2><ul>{ways.filter((x) => x.group === g && !x.hidden).map((x) => <li key={x.id}><a href={to(`/ways/${x.id}`)} aria-current={x.id === w ? 'true' : undefined} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); const y = scrollY; go(to(`/ways/${x.id}`), { quiet: true }); scrollTo(0, y); }}>{t(x.name)}</a></li>)}</ul></div>)}</div>
       <article className="way-sheet" key={w} aria-live="polite"><h2>{t(way.name)}</h2><p>{t(way.what)}</p><ol>{way.stages.map((s, i) => <li key={s.name} style={{ animationDelay: `${i * 45}ms` }}><strong>{t(s.name)}</strong><span>{t(s.do)}</span><em>{s.day.map((d) => t(d.do)).join('. ')}.</em></li>)}</ol><A className="btn" href={`/new?way=${way.id}`}>{t('Learn this way')}<Icon name="arrow" /></A></article></section>
-    <End title={t('Pull up a chair')} /></>;
+    <End title={t('Start today')} /></>;
 }
 function Subjects() {
   return <><Head title={t('Subjects that are ready when you are')} say={t('Every one has a map of what comes before what, short explanations, and problems made fresh each time. Open one and it becomes your own: change any word of it.')} />
@@ -67,7 +67,7 @@ export const asked: [string, string][] = [
   ['Can I take my work with me?', 'At any time: as Markdown for Obsidian or Notion, as cards for Anki, or as one file with everything in it.'],
   ['Can I learn together with somebody?', 'You can give anyone a link to your course. They get their own copy, without your answers.'],
 ];
-const Questions = () => <><Head title={t('Asked before')} say={t('Short answers. If yours isn’t here, ask us at schood.online.')} /><section className="answers">{asked.map(([q, a], i) => <details key={q} open={i === 0}><summary>{t(q)}</summary><p>{t(a)}</p></details>)}</section><End title={t('Pull up a chair')} /></>;
+const Questions = () => <><Head title={t('Asked before')} say={t('Short answers. If yours isn’t here, ask us at schood.online.')} /><section className="answers">{asked.map(([q, a], i) => <details key={q} open={i === 0}><summary>{t(q)}</summary><p>{t(a)}</p></details>)}</section><End title={t('Start today')} /></>;
 const Privacy = () => { const list: [string, string][] = useMemo(() => [
   ['Without an account', 'Everything you write, bring and answer is kept in your browser, on your device. We never receive it. If you clear your browser’s data, it is gone.'],
   ['With your Schood account', 'Your pages, ideas, questions, answers and the text of your books are kept in your account, in Schood’s database, so that you find them on every device. Only you can open them.'],
