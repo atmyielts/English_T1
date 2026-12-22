@@ -126,3 +126,27 @@ Deno.test('kleon packs: the conversations can be added once, and every reply get
   }
   assertEquals(rights.size, 3); // The best reply is not always in the same place.
 });
+
+Deno.test('kleon templates: a handbook page with an empty place is never approved, and every blank reaches all three languages', async () => {
+  const { BLANKS, handbook, PAGES } = await import('../../../../apps/kleon/src/packs/handbook.ts'), { db, org } = setup();
+  // Every blank is used, every language of a page has the same blanks and the same headings.
+  const blanks = (text: string) => [...new Set(text.match(/\{\w+\}/g) ?? [])].sort(), headings = (text: string) => text.match(/^## /gm)?.length;
+  for (const { id, body } of PAGES) for (const text of body) assertEquals([blanks(text), headings(text)], [blanks(body[0]), headings(body[0])], id);
+  assertEquals([...new Set(PAGES.flatMap(({ body }) => blanks(body[0])))].sort(), BLANKS.map(({ id }) => `{${id}}`).sort());
+
+  const answers = { start: '09:00', end: '18:00', lead: 'Dilnoza', phone: '+998 90 000 00 00' }, all = PAGES.map(({ id }) => id);
+  const { counts } = await org('POST', 'library/import', handbook(all, answers));
+  assertEquals(counts.articles, PAGES.length);
+  await org('POST', 'library/import', handbook(all, answers), 409);
+  const rows = db.rows('kleon_articles'), hours = rows.find((row) => JSON.stringify(row.body).includes('Dilnoza') && !JSON.stringify(row.body).includes('[?'))!, pay = rows.find((row) => JSON.stringify(row.title).includes('"Pay"'))!;
+  for (const words of Object.values(hours.body as Record<string, string>)) assertEquals(words.includes('09:00') && words.includes('Dilnoza'), true);
+
+  // One by one, by editing, and all together: the page with an empty place stays a draft.
+  assertEquals((await org('POST', `library/articles/${pay.id}/status`, { status: 'approved' }, 409)).code, 'blanks');
+  assertEquals((await org('PUT', `library/articles/${pay.id}`, { title: pay.title, body: pay.body, approve: true }, 409)).code, 'blanks');
+  const { approved, blanks: left } = await org('POST', 'library/approve', { source: 'Kleon: handbook 1' });
+  assertEquals([approved > 0, left > 0, approved + left], [true, true, PAGES.length]);
+  assertEquals(db.rows('kleon_articles').find((row) => row.id === pay.id)!.status, 'draft');
+  await org('PUT', `library/articles/${pay.id}`, { title: pay.title, body: { en: '## When?\nOn the 5th.' }, approve: true });
+  assertEquals(db.rows('kleon_articles').find((row) => row.id === pay.id)!.status, 'approved');
+});

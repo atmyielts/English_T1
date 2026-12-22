@@ -18,7 +18,7 @@ export default function Home() {
 
 function Fresh() {
   const { t } = useSpeak(), { to } = useWork();
-  return <><Panel title={t('w.fresh.title')}><p className="w-say">{t('w.fresh.text')}</p><Packs/></Panel><Panel title={t('w.fresh.own')}><p className="w-say">{t('w.fresh.own.text')}</p><Actions><Go to={to('vacancies?new=1')}>{t('w.vac.new')}</Go><Go to={to('settings')} tone="quiet">{t('w.fresh.rules')}</Go></Actions></Panel></>;
+  return <><Panel title={t('w.fresh.title')}><p className="w-say">{t('w.fresh.text')}</p><Packs/><Actions><Go to={to('library/templates')} tone="quiet">{t('tpl.all')}</Go></Actions></Panel><Panel title={t('w.fresh.own')}><p className="w-say">{t('w.fresh.own.text')}</p><Actions><Go to={to('vacancies?new=1')}>{t('w.vac.new')}</Go><Go to={to('settings')} tone="quiet">{t('w.fresh.rules')}</Go></Actions></Panel></>;
 }
 
 function Board({ data, mine }: { data: HomeData; mine: Interview[] }) {

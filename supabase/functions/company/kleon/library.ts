@@ -64,6 +64,9 @@ async function checkRefs(ctx: Ctx, kind: Kind, row: Record<string, unknown>) {
 }
 
 const approval = (ctx: Ctx) => ({ status: 'approved', approved_by: ctx.member?.id ?? null, approved_at: ctx.now().toISOString() });
+/** A template's blank that nobody has filled in, in any language. */
+const BLANK = /\[\?[^\]\n]*\]/, blank = (row: Row) => Object.values(row.body as Record<string, string>).some((words) => BLANK.test(words));
+const filled = (kind: Kind, row: Row) => { if (kind === 'articles' && blank(row)) throw new CompanyError('blanks', 'The text still has empty places.', 409); };
 const UNAPPROVED = { status: 'draft', approved_by: null, approved_at: null };
 
 const DRAFTS = {
@@ -125,8 +128,8 @@ export const routes: Route[] = [
       const pack = obj(body), org_id = ctx.org!.id;
       const source = text(pack.source, 'source', { min: 2, max: 120 })!;
       const before = check<{ id: string }[]>(await ctx.db.from('kleon_programmes').select('id').eq('org_id', org_id).eq('source', source).eq('status', 'active').limit(1));
-      // A pack without a timetable is known by its lessons.
-      const shelf = Array.isArray(pack.programmes) && pack.programmes.length ? [] : check<{ id: string }[]>(await ctx.db.from('kleon_lessons').select('id').eq('org_id', org_id).eq('source', source).neq('status', 'archived').limit(1));
+      // A pack without a timetable is known by its lessons, or by its handbook pages.
+      const shelf = Array.isArray(pack.programmes) && pack.programmes.length ? [] : (await Promise.all(['kleon_lessons', 'kleon_articles'].map(async (table) => check<{ id: string }[]>(await ctx.db.from(table).select('id').eq('org_id', org_id).eq('source', source).neq('status', 'archived').limit(1))))).flat();
       if (before.length || shelf.length) throw new CompanyError('already_added', 'This pack is already in your library.', 409);
       const names = new Map<string, string>(), rows = {} as Record<Kind, Record<string, unknown>[]>;
       const resolve: Resolve = (kind, ref, field) => {
@@ -168,11 +171,14 @@ export const routes: Route[] = [
     async handle(ctx, _params, body) {
       const source = text(obj(body).source, 'source', { min: 2, max: 120 })!;
       let count = 0;
-      for (const kind of ['lessons', 'articles', 'questions'] as const) {
+      const pages = check<Row[]>(await ctx.db.from('kleon_articles').select('id,body').eq('org_id', ctx.org!.id).eq('source', source).eq('status', 'draft')), ready = pages.filter((row) => !blank(row)).map((row) => row.id);
+      for (const kind of ['lessons', 'questions'] as const) {
         count += check<{ id: string }[]>(await ctx.db.from(TABLES[kind].table).update(approval(ctx)).eq('org_id', ctx.org!.id).eq('source', source).eq('status', 'draft').select('id')).length;
       }
+      if (ready.length) count += check<{ id: string }[]>(await ctx.db.from('kleon_articles').update(approval(ctx)).eq('org_id', ctx.org!.id).eq('status', 'draft').in('id', ready).select('id')).length;
       await ctx.audit('kleon.approve_source', source, { count });
-      return { approved: count };
+      if (!count && pages.length) throw new CompanyError('blanks', 'The text still has empty places.', 409);
+      return { approved: count, blanks: pages.length - ready.length };
     },
   },
   {
@@ -228,6 +234,7 @@ Reply with JSON: {"questions":[{"type":"single_choice"|"true_false","stem":"..."
     async handle(ctx, params, body) {
       const kind = oneOf(params.kind, KINDS, 'kind'), { table, columns, approve } = TABLES[kind], row = clean(kind, body);
       await checkRefs(ctx, kind, row);
+      if (obj(body).approve === true) filled(kind, row as Row);
       const made = check<Row>(await ctx.db.from(table).insert({ org_id: ctx.org!.id, ...row, ...(approve ? { ...(obj(body).approve === true ? approval(ctx) : UNAPPROVED), source: text(obj(body).source, 'source', { max: 120, optional: true }) } : { status: 'active' }) }).select(columns).single());
       await ctx.audit('kleon.library_add', made.id, { kind });
       return { row: made };
@@ -240,6 +247,7 @@ Reply with JSON: {"questions":[{"type":"single_choice"|"true_false","stem":"..."
     async handle(ctx, params, body) {
       const kind = oneOf(params.kind, KINDS, 'kind'), { table, columns, approve } = TABLES[kind], row = clean(kind, body);
       await checkRefs(ctx, kind, row);
+      if (obj(body).approve === true) filled(kind, row as Row);
       const before = await own<Row>(ctx, table, params.id, columns);
       const made = check<Row | null>(await ctx.db.from(table).update({
         ...row, ...(before.version === undefined ? {} : { version: Number(before.version) + 1 }), ...(approve ? obj(body).approve === true ? approval(ctx) : UNAPPROVED : {}),
@@ -256,7 +264,8 @@ Reply with JSON: {"questions":[{"type":"single_choice"|"true_false","stem":"..."
     async handle(ctx, params, body) {
       const kind = oneOf(params.kind, KINDS, 'kind'), { table, columns, approve } = TABLES[kind];
       const status = oneOf(obj(body).status, approve ? ['approved', 'draft', 'archived'] as const : ['active', 'archived'] as const, 'status');
-      await own(ctx, table, params.id, 'id');
+      const now = await own<Row>(ctx, table, params.id, kind === 'articles' ? 'id,body' : 'id');
+      if (status === 'approved') filled(kind, now);
       const row = check(await ctx.db.from(table).update(status === 'approved' ? approval(ctx) : status === 'draft' ? UNAPPROVED : { status }).eq('org_id', ctx.org!.id).eq('id', params.id).select(columns).single());
       await ctx.audit('kleon.library_status', params.id, { kind, status });
       return { row };

@@ -7,7 +7,6 @@ import type { BankQuestion, Library as Data } from '../types.ts';
 import { Actions, Button, Choose, Dialog, Form, Go, Input, LOCALES, Tabs, Tag, Trouble, useAct, Wait } from '../ui.tsx';
 import { Bring, type Way } from './Bring.tsx';
 import { MediaList } from './Media.tsx';
-import { Packs } from './Packs.tsx';
 import { Nothing, Page, Panel, useRead, useWork } from './parts.tsx';
 import { Paste } from './Paste.tsx';
 
@@ -16,7 +15,7 @@ export type Kind = (typeof KINDS)[number];
 const odd = (row: BankQuestion) => row.status === 'approved' && row.asked >= 15 && (row.earned / row.asked < .25 || row.earned / row.asked > .97);
 
 export default function Library() {
-  const { t, code, say, num, day } = useSpeak(), { to, hr, call } = useWork(), { query } = useLocation(), read = useRead<Data>('library'), act = useAct(), [open, setOpen] = useState<'' | 'packs' | 'draft' | 'paste' | 'bring'>(''), [find, setFind] = useState(''), [skill, setSkill] = useState('');
+  const { t, code, say, num, day } = useSpeak(), { to, hr, call } = useWork(), { query } = useLocation(), read = useRead<Data>('library'), act = useAct(), [open, setOpen] = useState<'' | 'draft' | 'paste' | 'bring'>(query.get('bring') ? 'bring' : ''), [find, setFind] = useState(''), [skill, setSkill] = useState('');
   const asked = query.get('tab'), media = asked === 'media', tab = (KINDS as readonly string[]).includes(asked ?? '') ? asked as Kind : 'courses', only = query.get('status'), go = (next: string, status?: string) => navigate(to(`library?tab=${next}${status ? `&status=${status}` : ''}`), { replace: true }), data = read.data;
   const has = (text: string) => !find || text.toLowerCase().includes(find.toLowerCase()), state = (row: { status: string }) => !only || only === 'odd' || row.status === only;
   const sources = data ? [...new Set([...data.lessons, ...data.questions, ...data.articles ?? []].filter((row) => row.status === 'draft' && row.source).map((row) => row.source!))] : [], skills = data ? [...new Set(data.questions.map((row) => row.skill))] : [];
@@ -31,7 +30,7 @@ export default function Library() {
     interviews: () => data.interviews.map((row) => ({ id: row.id, name: row.name, note: [t('ui.minutes', { count: row.minutes }), code('mode', row.mode), row.competencies.map((one) => one.name).join(', ')].join(' · ') })),
     offers: () => data.offers.map((row) => ({ id: row.id, name: row.name, note: t('w.days', { count: row.valid_days }) })),
   }[tab]().filter((row) => has(row.name));
-  return <Page title={t('w.nav.library')} lead={t('w.lib.lead')} actions={<>{tab === 'questions' && !media && <Button onClick={() => setOpen('paste')}>{t('w.paste')}</Button>}{data?.articles && !media && (tab === 'lessons' || tab === 'articles') && <Button onClick={() => setOpen('bring')}>{t('bring.do')}</Button>}{hr && <Button onClick={() => setOpen('packs')}>{t('nav.packs')}</Button>}<Go to={to(`library/${tab}/new`)} tone="main">{t(`w.lib.new.${tab}`)}</Go></>}>
+  return <Page title={t('w.nav.library')} lead={t('w.lib.lead')} actions={<>{tab === 'questions' && !media && <Button onClick={() => setOpen('paste')}>{t('w.paste')}</Button>}{data?.articles && !media && (tab === 'lessons' || tab === 'articles') && <Button onClick={() => setOpen('bring')}>{t('bring.do')}</Button>}{hr && <Go to={to('library/templates')}>{t('nav.packs')}</Go>}<Go to={to(`library/${tab}/new`)} tone="main">{t(`w.lib.new.${tab}`)}</Go></>}>
     <Trouble act={act}/>
     <Wait of={read}>{data && <>
       {sources.map((source) => { const lessons = data.lessons.filter((row) => row.source === source && row.status === 'draft').length, questions = data.questions.filter((row) => row.source === source && row.status === 'draft').length, pages = (data.articles ?? []).filter((row) => row.source === source && row.status === 'draft').length; return <div key={source} className="note w-ask"><p><strong>{source}</strong><br/>{[lessons + questions > 0 && t('w.lib.drafts', { lessons, questions }), pages > 0 && t('w.lib.drafts.book', { count: pages })].filter(Boolean).join(' ')}</p>
@@ -42,7 +41,6 @@ export default function Library() {
         {tab === 'questions' && !media && <><select aria-label={t('w.skill')} value={skill} onChange={(event) => setSkill(event.target.value)}><option value="">{t('w.skill.all')}</option>{skills.map((id) => <option key={id} value={id}>{code('skill', id)}</option>)}</select><Button onClick={() => setOpen('draft')}>{t('w.ai')}</Button></>}</div>
       {media ? <MediaList find={find}/> : <Panel flush>{rows.length ? <ul className="w-list">{rows.map((row) => <li key={row.id}><Link to={to(`library/${tab}/${row.id}`)}><span><strong>{row.name}</strong><small>{row.note}</small></span>{row.tag}<i aria-hidden="true">→</i></Link></li>)}</ul> : <Nothing>{t('w.lib.none')}</Nothing>}</Panel>}
     </>}</Wait>
-    {open === 'packs' && <Dialog title={t('nav.packs')} close={() => setOpen('')} wide><p className="hint">{t('packs.care')}</p><Packs talks={Boolean(data?.articles)} done={() => { setOpen(''); void read.reload(); }}/></Dialog>}
     {open === 'paste' && <Paste skills={skills} close={() => setOpen('')} done={async () => { await read.reload(); go('questions', 'draft'); setOpen(''); }}/>}
     {open === 'bring' && <Bring first={(tab === 'articles' ? 'pages' : 'lesson') as Way} close={() => setOpen('')} done={async () => { await read.reload(); go('articles', 'draft'); setOpen(''); }}/>}
     {open === 'draft' && <Draft skills={skills} close={() => setOpen('')} done={async () => { await read.reload(); go('questions', 'draft'); setOpen(''); }}/>}
