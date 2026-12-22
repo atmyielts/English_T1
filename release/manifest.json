@@ -4,7 +4,8 @@
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "kleon"
+    "kleon",
+    "platform"
   ],
   "migrations": [
     "20261227090000_company_kleon_handbook.sql"
