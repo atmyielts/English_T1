@@ -10,8 +10,8 @@ import { Button, Go } from './ui.tsx';
 // Applicants on a phone never download the workspace, and the other way round.
 // The site is one download, so going from page to page never waits.
 const site = () => import('./site/pages.tsx');
-const page = (name: 'Landing' | 'How' | 'Packs' | 'English' | 'Fairness' | 'Applicants' | 'Questions' | 'Prices') => lazy(() => site().then((module) => ({ default: module[name] })));
-const Landing = page('Landing'), How = page('How'), Packs = page('Packs'), English = page('English'), Fairness = page('Fairness'), Applicants = page('Applicants'), Questions = page('Questions'), Prices = page('Prices');
+const page = (name: 'Landing' | 'How' | 'After' | 'Packs' | 'English' | 'Fairness' | 'Applicants' | 'Questions' | 'Prices') => lazy(() => site().then((module) => ({ default: module[name] })));
+const Landing = page('Landing'), How = page('How'), After = page('After'), Packs = page('Packs'), English = page('English'), Fairness = page('Fairness'), Applicants = page('Applicants'), Questions = page('Questions'), Prices = page('Prices');
 const Pack = lazy(() => site().then((module) => ({ default: module.Pack })));
 const account = () => import('./site/account.tsx');
 const Pick = lazy(() => account().then((module) => ({ default: module.Pick }))), Start = lazy(() => account().then((module) => ({ default: module.Start }))), Join = lazy(() => account().then((module) => ({ default: module.Join })));
@@ -22,7 +22,7 @@ const Course = lazy(() => import('./person/Course.tsx')), Certificate = lazy(() 
 const Work = lazy(() => import('./work/Work.tsx'));
 
 const PAGES: readonly (readonly [string, (params: Record<string, string>) => ReactNode])[] = [
-  ['/', () => <Landing/>], ['/how', () => <How/>], ['/packs', () => <Packs/>], ['/packs/:id', ({ id }) => ['warehouse', 'bank', 'shop'].includes(id) ? <Pack key={id} id={id}/> : null],
+  ['/', () => <Landing/>], ['/how', () => <How/>], ['/team', () => <After/>], ['/packs', () => <Packs/>], ['/packs/:id', ({ id }) => ['warehouse', 'bank', 'shop'].includes(id) ? <Pack key={id} id={id}/> : null],
   ['/english', () => <English/>], ['/fairness', () => <Fairness/>], ['/applicants', () => <Applicants/>], ['/questions', () => <Questions/>], ['/prices', () => <Prices/>], ['/w', () => <Pick/>], ['/start', () => <Start/>], ['/join/:token', ({ token }) => <Join token={token}/>],
   ['/jobs/:company', ({ company }) => <Jobs company={company}/>], ['/j/:slug', ({ slug }) => <Job slug={slug}/>],
   ['/certificate/:code', ({ code }) => <Certificate key={code} code={code}/>],

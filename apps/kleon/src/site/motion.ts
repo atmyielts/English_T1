@@ -13,7 +13,7 @@ export async function move(root: HTMLElement): Promise<() => void> {
     const all = <T extends Element = HTMLElement>(selector: string) => gsap.utils.toArray<T>(selector, root), ease = 'expo.out';
 
     for (const heading of all('[data-rise]')) SplitText.create(heading, { type: 'lines', mask: 'lines', linesClass: 'rise', autoSplit: true, onSplit: (split) => gsap.from(split.lines, { yPercent: 118, duration: 1.6, ease, stagger: .1, scrollTrigger: { trigger: heading, start: 'top 96%' } }) });
-    for (const text of all('[data-fill]')) SplitText.create(text, { type: 'words', autoSplit: true, onSplit: (split) => gsap.fromTo(split.words, { opacity: .13 }, { opacity: 1, ease: 'none', stagger: .12, scrollTrigger: { trigger: text, start: 'top 76%', end: 'bottom 52%', scrub: 1 } }) });
+    for (const text of all('[data-fill]')) SplitText.create(text, { type: 'words', aria: 'none', autoSplit: true, onSplit: (split) => gsap.fromTo(split.words, { opacity: .13 }, { opacity: 1, ease: 'none', stagger: .12, scrollTrigger: { trigger: text, start: 'top 76%', end: 'bottom 52%', scrub: 1 } }) });
     for (const item of all('[data-fade]')) gsap.from(item, { y: 44, autoAlpha: 0, duration: 1.5, ease, scrollTrigger: { trigger: item, start: 'top 92%' } });
 
     for (const path of all<SVGPathElement>('.ribbon path')) {
