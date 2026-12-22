@@ -49,7 +49,7 @@ export default function Colleague({ id }: { id: string }) {
     {open === 'left' && <Leave id={id} close={close} done={refresh}/>}
     {open === 'erase' && <Confirm title={t('team.erase')} text={t('team.erase.text')} yes={t('team.erase')} act={act} close={close} run={async () => { await call(`staff/${id}/left`, 'POST', { action: 'erase' }); await home.reload(); navigate(to('team'), { replace: true }); }}/>}
     {course && <GiveCourse course={course.id} title={course.title} people={[person]} close={() => setCourse(null)} done={refresh}/>}
-    {request && <Reply row={request} close={() => setRequest(null)} run={async (answer) => { await call(`candidates/${id}/requests/${request.id}`, 'POST', { answer }); await refresh(); setRequest(null); }}/>}
+    {request && <Reply row={request} keep={may.book} close={() => setRequest(null)} run={async (answer, title) => { await call(`candidates/${id}/requests/${request.id}`, 'POST', { answer }); if (title) await call('library/articles', 'POST', { title: { [person.locale]: title }, body: { [person.locale]: answer.trim() }, approve: true }); await refresh(); setRequest(null); }}/>}
   </Page>;
 }
 

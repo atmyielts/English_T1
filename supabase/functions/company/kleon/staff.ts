@@ -239,7 +239,7 @@ export const routes: Route[] = [
         courses: await coursesOf(ctx, person, vacancy, await progressRows(ctx, person)),
         checks: checks.map(({ org_id: _org, candidate_id: _person, asked_by: _by, skills, ...row }) => { const attempt = attempts.find((one) => one.step_id === checkStep(row.id)); return { ...row, skills: skills.map((one) => one.skill), started: Boolean(attempt), done_at: row.done_at ?? (attempt?.status === 'marked' ? attempt.submitted_at : null), percent: attempt?.status === 'marked' ? (attempt.result as TestResult).percent : null }; }),
         requests: isHr(ctx) ? check<Record<string, unknown>[]>(await ctx.db.from('kleon_requests').select('id,kind,body,due_at,answer,answered_at,created_at').eq('org_id', ctx.org!.id).eq('candidate_id', person.id).order('created_at', { ascending: false })).filter((row) => !row.answered_at) : [],
-        may: { edit: isHr(ctx), rate: true, teach: isHr(ctx) || ctx.member?.role === 'manager' },
+        may: { edit: isHr(ctx), book: isHr(ctx), rate: true, teach: isHr(ctx) || ctx.member?.role === 'manager' },
       };
     },
   },

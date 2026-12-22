@@ -18,6 +18,8 @@ const handler = createCompanyHandler({
   ai: async (request, fallback) => {
     if (request.feature !== 'kleon_draft') return { data: fallback, status: 'unconfigured' };
     await new Promise((done) => setTimeout(done, 900));
+    if (request.systemPrompt.startsWith('You write a short lesson')) return { data: { title: 'Preview lesson', blocks: [{ type: 'chapter', text: 'A made-up draft' }, { type: 'text', text: 'No AI runs in the preview.' }, { type: 'steps', items: ['Close the door', 'Wear the gloves'] }, { type: 'check', stem: 'What comes first?', options: ['The door', 'The gloves'], explain: 'The text says so.' }] } as unknown as typeof fallback, status: 'ok' };
+    if (request.systemPrompt.startsWith('You write a conversation')) return { data: { title: 'Preview conversation', who: 'Customer', scene: 'A made-up draft: no AI runs in the preview.', turns: [{ says: 'Is this open?', replies: [{ text: 'Yes, come in.', back: 'Thank you.' }, { text: 'No.', back: 'But the sign says yes!' }], explain: 'A friendly word first.' }], end: 'They come in.' } as unknown as typeof fallback, status: 'ok' };
     return { data: { questions: [{ type: 'single_choice', stem: 'Preview question: who may open the cold room?', options: ['Anyone on the shift', 'Trained staff with a badge', 'Drivers'], correct: 1, explain: 'A made-up draft: no AI runs in the preview.' }, { type: 'true_false', stem: 'Preview statement: the cold room door stays closed.', value: true, explain: 'A made-up draft.' }] } as typeof fallback, status: 'ok' };
   },
   userFromToken: (token) => Promise.resolve(db.rows('users').some((row) => row.id === token) ? { id: token, email: `${token.slice(-4)}@preview.local` } : null),

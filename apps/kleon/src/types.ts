@@ -1,11 +1,11 @@
 // What the `company` function's Kleon routes answer. Content shapes come from the server's
 // own model, so both sides always agree on them.
-import type { About, ApplicationForm, Check, Competency, CourseSection, FieldId, FormPhase, FormQuestion, HiringStep, Locale, OnboardingItem, Option, Profile, QuestionItem, QuestionType, Stage, Stop, TestSkill, Words } from '../../../supabase/functions/company/kleon/model.ts';
+import type { About, ApplicationForm, Check, Competency, CourseSection, FieldId, FormPhase, FormQuestion, HiringStep, Locale, OnboardingItem, Option, Profile, QuestionItem, QuestionType, Stage, Stop, TestSkill, Turn, Words } from '../../../supabase/functions/company/kleon/model.ts';
 import type { Frozen, TestResult } from '../../../supabase/functions/company/kleon/score.ts';
 import type { Block } from '../../../supabase/functions/company/kleon/model.ts';
 import type { EvidenceKind, Level, SkillState } from '../../../supabase/functions/company/kleon/levels.ts';
 import type { Learnt, LearntReport } from '../../../supabase/functions/company/kleon/learn.ts';
-export type { ApplicationForm, Check, EvidenceKind, Level, SkillState, CourseSection, FieldId, FormPhase, FormQuestion, Learnt, LearntReport, Profile, Stop };
+export type { ApplicationForm, Check, EvidenceKind, Level, SkillState, CourseSection, FieldId, FormPhase, FormQuestion, Learnt, LearntReport, Profile, Stop, Turn };
 export type { About, Block, Competency, Frozen, HiringStep, Locale, OnboardingItem, Option, QuestionItem, QuestionType, Stage, TestResult, TestSkill, Words };
 
 export type Channel = 'telegram' | 'sms' | 'email';
@@ -62,11 +62,11 @@ export interface StaffFile {
   reviews?: Review[]; review_due?: number | null;
   added: boolean; place: string; link: string; plan: { id: string; status: string; starts_on: string } | null; job: { id: string; title: string } | null; skills: SkillRow[]; requests: Request[]; courses: CourseShort[];
   history: { id: string; skill: string; kind: EvidenceKind; percent: number; note: string | null; by_name: string | null; at: string }[];
-  checks: { id: string; skills: string[]; minutes: number; due_on: string | null; asked_name: string | null; done_at: string | null; created_at: string; started: boolean; percent: number | null }[]; may: { edit: boolean; rate: boolean; teach: boolean };
+  checks: { id: string; skills: string[]; minutes: number; due_on: string | null; asked_name: string | null; done_at: string | null; created_at: string; started: boolean; percent: number | null }[]; may: { edit: boolean; rate: boolean; teach: boolean; book?: boolean };
 }
 
 export interface PersonPage {
-  added: boolean; left_on: string | null; own: OwnSkills; pool?: { until: string | null; months: number };
+  added: boolean; left_on: string | null; own: OwnSkills; handbook?: number; pool?: { until: string | null; months: number };
   company: Brand | null; vacancy: Front; person: { name: string; phone: string; email: string | null; locale: Locale; channel: Channel }; consented: boolean; notice: Notice;
   stage: Stage; stage_at: string; applied_at: string;
   steps: { id: string; kind: HiringStep['kind']; title: Words; minutes: number | null; state: 'done' | 'open' | 'later'; recheck: boolean; page: number | null; course?: string | null }[]; courses: CourseShort[];
@@ -137,7 +137,11 @@ export interface CourseResults {
 }
 export interface PlaceRow { id: string; course_id: string; candidate_id: string; name: string | null; vacancy: string; stage: Stage; assigned: boolean; done: number; total: number; due_on: string | null; late: boolean; started_at: string | null; finished_at: string | null; code: string | null; expires_on: string | null; expired: boolean }
 export interface LearningPage { courses: { id: string; title: Words; items: number; minutes: number; certificate: boolean; valid_months: number | null }[]; people: { id: string; name: string | null; vacancy: string }[]; places: PlaceRow[] }
-export interface Library { courses: Course[]; lessons: Lesson[]; questions: BankQuestion[]; tests: Test[]; programmes: Programme[]; interviews: InterviewPlan[]; offers: OfferLetter[] }
+/** A page of the company's handbook. A list of them comes without the text. */
+export interface Article { id: string; title: Words; body?: Words; status: 'draft' | 'approved'; source: string | null; updated_at: string }
+export interface Found { id: string; title: string; heading: string | null; text: string; locale: string; sure: boolean }
+/** `articles` is missing on a server from before the handbook. */
+export interface Library { articles?: Article[]; courses: Course[]; lessons: Lesson[]; questions: BankQuestion[]; tests: Test[]; programmes: Programme[]; interviews: InterviewPlan[]; offers: OfferLetter[] }
 
 export interface WaitingApproval { id: string; subject: 'vacancy' | 'offer'; asked_by: string | null; created_at: string; vacancy?: Pick<Vacancy, 'id' | 'title' | 'about' | 'headcount' | 'target_date' | 'budget' | 'currency'>; offer?: Offer; candidate?: { id: string; name: string | null } }
 export interface Home {

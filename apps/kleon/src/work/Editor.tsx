@@ -5,8 +5,8 @@ import { Question as QuestionView } from '../content.tsx';
 import { useSpeak } from '../i18n/index.ts';
 import { LessonPlayer } from '../learn.tsx';
 import { navigate } from '../router.tsx';
-import type { BankQuestion, Block, Competency, Course, InterviewPlan, Library, OfferLetter, Option, Programme, QuestionType, Test, Words } from '../types.ts';
-import { Actions, Button, Choose, Confirm, cx, Form, Go, Input, Stage, Tag, useAct, useLoad, Wait, WeekDays, WordsInput } from '../ui.tsx';
+import type { Article, BankQuestion, Block, Competency, Course, InterviewPlan, Library, OfferLetter, Option, Programme, QuestionType, Test, Words } from '../types.ts';
+import { Actions, Button, Choose, Confirm, cx, Form, Go, Input, Rich, Stage, Tag, useAct, useLoad, Wait, WeekDays, WordsInput } from '../ui.tsx';
 import { CourseForm, CourseLook } from './CourseForm.tsx';
 import { KINDS, type Kind } from './Library.tsx';
 import { LessonForm } from './LessonForm.tsx';
@@ -23,6 +23,7 @@ const BLANK: Record<Kind, Row> = {
   courses: { title: {}, summary: {}, outcomes: [], sections: [{ id: 's1', title: {}, items: [] }], certificate: true, valid_months: null },
   lessons: { title: {}, minutes: 5, blocks: [{ type: 'text', text: {} }] },
   questions: { skill: '', type: 'single_choice', points: 1, item: { stem: {}, options: [{ id: 'a', text: {} }, { id: 'b', text: {} }, { id: 'c', text: {} }] }, answer: { correct: ['a'] } } as Row,
+  articles: { title: {}, body: {} },
   tests: { title: {}, intro: {}, minutes: 15, skills: [], review_margin: 10 },
   programmes: { kind: 'hiring', name: '', description: '', duration_days: 10, work_days: [1, 2, 3, 4, 5], day_start: '09:00', day_end: '18:00', items: [] },
   interviews: { name: '', minutes: 45, mode: 'onsite', guide: '', competencies: [{ id: 'c1', name: '', weight: 1, question: '', low: '', high: '' }] },
@@ -38,14 +39,15 @@ export default function Editor({ kind, id }: { kind: string; id: string }) {
 
 function Open({ kind, before, library }: { kind: Kind; before?: Row; library: Library }) {
   const { t, say } = useSpeak(), { to, call } = useWork(), act = useAct(), [value, setValue] = useState<Row>(before ?? { ...BLANK[kind], ...(kind === 'tests' ? { skills: [...new Set(library.questions.map((row) => row.skill))].slice(0, 1).map((skill) => ({ skill, count: 5, weight: 1, pass: 60 })) } : {}) }), [saved, setSaved] = useState(Boolean(before)), [remove, setRemove] = useState(false), [look, setLook] = useState(false);
-  const set = (next: Row) => { setValue(next); setSaved(false); }, checks = kind === 'lessons' || kind === 'questions', back = to(`library?tab=${kind}`), Fields = FORMS[kind];
+  const set = (next: Row) => { setValue(next); setSaved(false); }, checks = kind === 'lessons' || kind === 'questions' || kind === 'articles', back = to(`library?tab=${kind}`), Fields = FORMS[kind];
   const save = async (approve: boolean) => { const { row } = await call<{ row: Row }>(`library/${kind}${before ? `/${before.id}` : ''}`, before ? 'PUT' : 'POST', { ...value, approve }); setSaved(true); if (before) setValue(row); else navigate(to(`library/${kind}/${row.id}`), { replace: true }); };
   return <Page title={(kind === 'questions' ? t(before ? 'w.lib.question' : 'w.lib.new.questions') : say(value.title) || value.name) || t(`w.lib.new.${kind}`)} back={[back, t('w.nav.library')]} tag={checks && before && <Tag tone={value.status === 'approved' ? 'good' : 'warn'}>{t(value.status === 'approved' ? 'w.approved' : 'w.draft')}</Tag>}
     actions={<>{before && (kind === 'tests' || kind === 'lessons' || kind === 'courses') && <Go to={to(`library/${kind}/${before.id}/results`)}>{t('w.results')}</Go>}{kind === 'lessons' && <Button onClick={() => setLook(true)}>{t('w.lib.look')}</Button>}{kind === 'courses' && <Button onClick={() => setLook(true)}>{t('w.course.look')}</Button>}{kind === 'tests' && before && <Button disabled={!saved} title={saved ? undefined : t('w.trial.save')} onClick={() => setLook(true)}>{t('w.trial')}</Button>}</>}>
-    <div className={cx('w-write', kind === 'questions' && 'both')}>
+    <div className={cx('w-write', (kind === 'questions' || kind === 'articles') && 'both')}>
       <Panel><Form act={act} onSubmit={() => save(checks)}><Fields value={value} set={set} library={library}/>
-        {checks && <p className="hint">{t('w.lib.approve.hint')}</p>}
+        {checks && <p className="hint">{t(kind === 'articles' ? 'w.book.approve' : 'w.lib.approve.hint')}</p>}
         <Actions><Button type="submit" tone="main" disabled={act.busy}>{t(saved && (!checks || value.status === 'approved') ? 'ui.saved' : checks ? 'w.lib.approve' : 'ui.save')}</Button>{checks && <Button disabled={act.busy} onClick={() => void act.run(() => save(false))}>{t(saved && value.status === 'draft' ? 'ui.saved' : 'w.lib.keep')}</Button>}{before && <Button tone="quiet" onClick={() => setRemove(true)}>{t('w.lib.archive')}</Button>}</Actions></Form></Panel>
+      {kind === 'articles' && say(value.body as Words) && <aside><h2>{t('w.lib.preview')}</h2><Rich text={say(value.body as Words)}/></aside>}
       {kind === 'questions' && <aside><h2>{t('w.lib.preview')}</h2><Try value={value as unknown as BankQuestion}/></aside>}
     </div>
     {remove && before && <Confirm title={t('w.lib.archive')} text={t('w.lib.archive.text')} yes={t('w.lib.archive')} act={act} close={() => setRemove(false)} run={async () => { await call(`library/${kind}/${before.id}/status`, 'POST', { status: 'archived' }); navigate(back); }}/>}
@@ -60,8 +62,12 @@ function Try({ value }: { value: BankQuestion }) {
 }
 
 const FORMS: Record<Kind, (draft: Draft) => ReactNode> = {
-  courses: CourseForm, lessons: LessonForm, questions: QuestionForm, tests: TestForm, programmes: ProgrammeForm, interviews: InterviewForm, offers: OfferForm,
+  courses: CourseForm, articles: ArticleForm, lessons: LessonForm, questions: QuestionForm, tests: TestForm, programmes: ProgrammeForm, interviews: InterviewForm, offers: OfferForm,
 };
+function ArticleForm({ value, set }: Draft) {
+  const { t } = useSpeak(), row = value as unknown as Article;
+  return <><WordsInput name="title" label={t('w.title')} value={row.title} set={(title) => set({ ...value, title })}/><WordsInput long={18} name="body" label={t('w.book.body')} hint={t('w.book.hint')} value={row.body} set={(body) => set({ ...value, body })}/></>;
+}
 function QuestionForm({ value, set, library }: Draft) {
   const { t, code } = useSpeak(), row = value as unknown as BankQuestion, { item, answer, type } = row, put = (patch: Partial<BankQuestion>) => set({ ...value, ...patch } as unknown as Row), setItem = (patch: Partial<typeof item>) => put({ item: { ...item, ...patch } }), setAnswer = (patch: Partial<typeof answer>) => put({ answer: { ...answer, ...patch } });
   const options = item.options ?? [], keep = { stem: item.stem, ...(item.case ? { case: item.case } : {}), ...(item.video ? { video: item.video } : {}), ...(item.picture ? { picture: item.picture } : {}) }, two: Option[] = options.length >= 2 ? options : [{ id: 'a', text: {} }, { id: 'b', text: {} }], explain = answer.explain ? { explain: answer.explain } : {};

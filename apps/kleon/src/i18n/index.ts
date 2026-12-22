@@ -13,11 +13,12 @@ import { prices } from './prices.ts';
 import { site } from './site.ts';
 import { team } from './team.ts';
 import { hiring } from './hiring.ts';
+import { knowledge } from './knowledge.ts';
 import { library } from './library.ts';
 import { work } from './work.ts';
 
 export type Lines = Record<string, readonly [en: string, ru: string, uz: string]>;
-const all = { ...codes, ...site, ...pages, ...prices, ...person, ...learn, ...course, ...work, ...library, ...build, ...team, ...hiring };
+const all = { ...codes, ...site, ...pages, ...prices, ...person, ...learn, ...course, ...work, ...library, ...build, ...team, ...hiring, ...knowledge };
 export type Key = keyof typeof all;
 const pick = (index: 0 | 1 | 2) => Object.fromEntries(Object.entries(all).map(([key, line]) => [key, line[index]])) as Record<Key, string>;
 export const catalogs: Catalogs<Key> = { en: pick(0), ru: pick(1), uz: pick(2) };

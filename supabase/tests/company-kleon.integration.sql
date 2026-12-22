@@ -117,12 +117,18 @@ begin
   assert kleon_erase_candidate(org, mate), 'someone who has left may be';
   assert not exists (select 1 from kleon_evidence where candidate_id = mate) and not exists (select 1 from kleon_checks where candidate_id = mate) and not exists (select 1 from kleon_reviews where candidate_id = mate), 'with every rating, check and review';
   update kleon_candidates set job_id = job where id = person;
+  -- The handbook: a page belongs to one company, and its approver to the same one.
+  insert into kleon_articles(org_id, title, body, status, approved_by, approved_at) values (org, '{"en":"Pay"}', '{"en":"On the 5th."}', 'approved', bob, now());
+  begin insert into kleon_articles(org_id, title, body, approved_by) values (other_org, '{"en":"Pay"}', '{"en":"x"}', bob); assert false, 'a page stays in its company'; exception when foreign_key_violation then null; end;
+  begin insert into kleon_articles(org_id, title, body, status) values (org, '{"en":"Pay"}', '{"en":"x"}', 'live'); assert false, 'a known state'; exception when check_violation then null; end;
+  begin insert into kleon_articles(org_id, title, body) values (org, '{"en":"Pay"}', '"x"'); assert false, 'words by language'; exception when check_violation then null; end;
+  delete from kleon_articles where org_id = org;
   delete from kleon_jobs where id = job;
   assert (select job_id is null and org_id = org from kleon_candidates where id = person), 'a deleted job leaves its people';
 
   -- Nothing is reachable with a public key.
   select count(*) into n from pg_tables where schemaname = 'public' and tablename like 'kleon\_%';
-  assert n = 30, format('30 tables, found %s', n);
+  assert n = 31, format('31 tables, found %s', n);
   for t in select tablename from pg_tables where schemaname = 'public' and tablename like 'kleon\_%' loop
     assert (select relrowsecurity from pg_class where oid = format('public.%I', t)::regclass), t || ' has row security';
     assert not has_table_privilege('anon', 'public.' || t, 'select') and not has_table_privilege('authenticated', 'public.' || t, 'select'), t || ' is private';

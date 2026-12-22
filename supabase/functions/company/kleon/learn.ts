@@ -27,7 +27,7 @@ export const stopKey = (block: string, stop: string) => `${block}.${stop}`;
 
 const questionsOf = (blocks: Block[]): [string, Check][] => blocks.flatMap((block, index): [string, Check][] => {
   const id = blockId(block, index);
-  return block.type === 'check' ? [[id, block]] : block.type === 'video' ? (block.stops ?? []).map((stop): [string, Check] => [stopKey(id, stop.id), stop]) : [];
+  return block.type === 'check' ? [[id, block]] : block.type === 'video' ? (block.stops ?? []).map((stop): [string, Check] => [stopKey(id, stop.id), stop]) : block.type === 'talk' ? block.turns.map((turn): [string, Check] => [stopKey(id, turn.id), turn]) : [];
 });
 const record = (value: unknown): Record<string, unknown> => value && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {};
 
