@@ -303,6 +303,25 @@ export async function kleonScenario(h: V2Harness) {
     await sql(`delete from kleon_candidates where vacancy_id='${next}' or name like 'Listed %'`); await sql(`delete from kleon_vacancies where id='${next}'`);
   });
 
+  await area('kleon: the handbook', async () => {
+    const page = { title: { en: 'Parking' }, body: { en: '## Where to park\nThe staff car park is behind gate 3. Show your badge.' } };
+    const made = (await org('POST', 'library/articles', { ...page, source: 'Rules.pdf' })).body.row;
+    eq('a page starts as a draft', [made.status, made.source, made.approved_by], ['draft', 'Rules.pdf', null]);
+    eq('the list comes without its text', (await org('GET', 'library')).body.articles.map((row: { id: string; body?: unknown }) => [row.id === made.id, row.body === undefined]), [[true, true]]);
+    const added = (await org('POST', 'staff', { people: [{ name: 'Reads Rules', phone: '+998935556677', job: 'Reader' }] })).body, key = need(await sql("select access_key from kleon_candidates where name='Reads Rules'"), 'employee'); need(added, 'staff answer');
+    await me('/consent', { adult: true, consent: true, locale: 'en' }, 200, key);
+    eq('a draft is not in their handbook', (await me('', undefined, 200, key)).body.handbook, 0);
+    await org('POST', 'library/approve', { source: 'Rules.pdf' });
+    eq('an approved page is', [(await me('', undefined, 200, key)).body.handbook, (await me('/handbook', undefined, 200, key)).body.articles.length], [1, 1]);
+    eq('asked in their own words', (await me('/handbook', { question: 'which gate is the car park at?', locale: 'en' }, 200, key)).body.found.map((row: { heading: string; sure: boolean }) => [row.heading, row.sure]), [['Where to park', true]]);
+    eq('nothing rather than something else', (await me('/handbook', { question: 'who is the director', locale: 'en' }, 200, key)).body.found, []);
+    await me('/handbook', undefined, 404, K.key2);
+    const talk = { title: { en: 'A late order' }, minutes: 3, blocks: [{ type: 'talk', who: { en: 'Customer' }, turns: [{ stem: { en: 'Where is it?' }, options: [{ id: 'a', text: { en: 'Sorry, your number?' } }, { id: 'b', text: { en: 'No idea' } }], correct: 'a', back: { b: { en: 'What?!' } } }] }] };
+    const lesson = (await org('POST', 'library/lessons', talk)).body.row;
+    eq('a conversation is kept whole', [lesson.blocks[0].turns[0].id, lesson.blocks[0].turns[0].back.b.en], ['t1', 'What?!']);
+    await sql(`delete from kleon_lessons where id='${lesson.id}'`); await sql(`delete from kleon_articles where id='${made.id}'`); await sql("delete from kleon_candidates where name='Reads Rules'"); await sql("delete from kleon_jobs where title='Reader'");
+  });
+
   await area('kleon: plans', async () => {
     eq('six plans are on sale', (await call('GET', 'public/kleon/plans')).body.plans?.length, 6);
     eq('a contract covers the workspace', (await org('GET', 'plan')).body.cover?.by, 'contract');

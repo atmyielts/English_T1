@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { useSpeak, type Key } from '../i18n/index.ts';
 import { clockOf, FileView, Film, mediaOf, pictureOf } from '../media.tsx';
-import type { Block, Check, Lesson, Stop, Words } from '../types.ts';
+import type { Block, Check, Lesson, Stop, Turn, Words } from '../types.ts';
 import { Button, Input, Tick, WordsInput } from '../ui.tsx';
 import type { Draft } from './Editor.tsx';
 import { Options } from './Options.tsx';
@@ -12,17 +12,17 @@ const two = () => [{ id: 'a', text: {} }, { id: 'b', text: {} }];
 const MAKE: Record<Block['type'], () => Block> = {
   chapter: () => ({ type: 'chapter', text: {} }), text: () => ({ type: 'text', text: {} }), video: () => ({ type: 'video', url: '', text: {} }), picture: () => ({ type: 'picture', url: '', text: {} }), audio: () => ({ type: 'audio', url: '', text: {} }), file: () => ({ type: 'file', url: '', text: {} }),
   steps: () => ({ type: 'steps', items: [{}, {}] }), cards: () => ({ type: 'cards', items: [{ front: {}, back: {} }, { front: {}, back: {} }] }), compare: () => ({ type: 'compare', good: [{}], bad: [{}] }), warning: () => ({ type: 'warning', text: {} }),
-  check: () => ({ type: 'check', stem: {}, options: two(), correct: 'a' }), ask: () => ({ type: 'ask', stem: {}, required: true }),
+  check: () => ({ type: 'check', stem: {}, options: two(), correct: 'a' }), talk: () => ({ type: 'talk', who: {}, turns: [{ id: 't1', stem: {}, options: two(), correct: 'a' }] }), ask: () => ({ type: 'ask', stem: {}, required: true }),
 };
 const swap = <T,>(rows: T[], index: number, by: number) => { const next = [...rows]; [next[index], next[index + by]] = [next[index + by], next[index]]; return next; };
 const put = <T,>(rows: T[], index: number, row: T) => rows.map((one, at) => at === index ? row : one);
 /** Reads 1:30 or 90 as seconds. */
 const seconds = (text: string) => { const found = /^\s*(?:(\d+):)?(\d{1,4})\s*$/.exec(text); return found ? Number(found[1] ?? 0) * 60 + Number(found[2]) : null; };
 
-function CheckFields({ at, check, set }: { at: string; check: Check; set: (patch: Partial<Check>) => void }) {
+function CheckFields({ at, check, set, talk }: { at: string; check: Check; set: (patch: Partial<Check>) => void; talk?: boolean }) {
   const { t } = useSpeak();
-  return <><WordsInput name={`${at}.stem`} label={t('w.q.stem')} value={check.stem} set={(stem) => set({ stem })}/>
-    <Options name={`${at}.options`} label={t('w.q.options')} max={6} options={check.options} set={(options) => set({ options, correct: options.some((one) => one.id === check.correct) ? check.correct : options[0].id })} mark={(option) => <input type="radio" name={`${at}-right`} aria-label={t('w.q.correct')} checked={check.correct === option.id} onChange={() => set({ correct: option.id })}/>}/>
+  return <><WordsInput name={`${at}.stem`} label={t(talk ? 'w.talk.says' : 'w.q.stem')} value={check.stem} set={(stem) => set({ stem })}/>
+    <Options name={`${at}.options`} label={t(talk ? 'w.talk.replies' : 'w.q.options')} max={6} options={check.options} set={(options) => set({ options, correct: options.some((one) => one.id === check.correct) ? check.correct : options[0].id })} mark={(option) => <input type="radio" name={`${at}-right`} aria-label={t('w.q.correct')} checked={check.correct === option.id} onChange={() => set({ correct: option.id })}/>}/>
     <WordsInput name={`${at}.explain`} label={t('w.q.explain')} value={check.explain} set={(explain) => set({ explain })}/></>;
 }
 function Lines({ at, label, items, set }: { at: string; label?: string; items: Words[]; set: (items: Words[]) => void }) {
@@ -32,6 +32,14 @@ function Lines({ at, label, items, set }: { at: string; label?: string; items: W
 function StopFields({ at, stop, set, remove }: { at: string; stop: Stop; set: (stop: Stop) => void; remove: () => void }) {
   const { t } = useSpeak(), [time, setTime] = useState(clockOf(stop.at));
   return <fieldset className="w-stop"><div className="w-line"><Input name={`${at}.at`} label={t('w.stop.at')} hint={t('w.stop.at.hint')} required value={time} set={(next) => { setTime(next); const value = seconds(next); if (value) set({ ...stop, at: value }); }}/><Button small tone="quiet" aria-label={t('ui.remove')} onClick={remove}>×</Button></div><CheckFields at={at} check={stop} set={(patch) => set({ ...stop, ...patch })}/></fieldset>;
+}
+
+function TurnFields({ at, turn, count, set, remove }: { at: string; turn: Turn; count: number; set: (turn: Turn) => void; remove?: () => void }) {
+  const { t, say } = useSpeak(), short = (text: string) => text.length > 40 ? `${text.slice(0, 38).trim()}…` : text;
+  // An answer to a reply that is no longer there goes with it.
+  const change = (patch: Partial<Check>) => { const next = { ...turn, ...patch }; set({ ...next, back: Object.fromEntries(Object.entries(next.back ?? {}).filter(([id]) => next.options.some((one) => one.id === id))) }); };
+  return <fieldset className="w-stop"><div className="w-line"><strong>{t('w.talk.turn', { count })}</strong>{remove && <Button small tone="quiet" aria-label={`${t('ui.remove')}: ${count}`} onClick={remove}>×</Button>}</div><CheckFields talk at={at} check={turn} set={change}/>
+    {turn.options.map((option, index) => <WordsInput key={option.id} name={`${at}.back.${option.id}`} label={t('w.talk.back', { text: short(say(option.text)) || String(index + 1) })} value={turn.back?.[option.id]} set={(text) => set({ ...turn, back: { ...turn.back, [option.id]: text } })}/>)}</fieldset>;
 }
 
 function Fields({ block, at, set }: { block: Block; at: string; set: (block: Block) => void }) {
@@ -55,17 +63,21 @@ function Fields({ block, at, set }: { block: Block; at: string; set: (block: Blo
         {stops.length < 20 && <Button small onClick={() => { let n = stops.length + 1; while (stops.some((one) => one.id === `s${n}`)) n++; set({ ...block, stops: [...stops, { id: `s${n}`, at: (stops.at(-1)?.at ?? 0) + 60, stem: {}, options: two(), correct: 'a' }] }); }}>{t('w.stop.add')}</Button>}</div>
       <details><summary>{t('w.film.script')}</summary><WordsInput long={8} name={`${at}.script`} label={t('lesson.script')} hint={t('w.film.script.hint')} value={block.script} set={(script) => set({ ...block, script })}/></details></>; }
     case 'check': return <CheckFields at={at} check={block} set={(patch) => set({ ...block, ...patch })}/>;
+    case 'talk': return <><WordsInput name={`${at}.who`} label={t('w.talk.who')} value={block.who} set={(who) => set({ ...block, who })}/><WordsInput long={2} name={`${at}.text`} label={t('w.talk.scene')} value={block.text} set={(text) => set({ ...block, text })}/>
+      <div className="w-blocks-lines">{block.turns.map((turn, index) => <TurnFields key={turn.id} at={`${at}.turns[${index}]`} count={index + 1} turn={turn} set={(next) => set({ ...block, turns: put(block.turns, index, next) })} remove={block.turns.length > 1 ? () => set({ ...block, turns: block.turns.filter((one) => one.id !== turn.id) }) : undefined}/>)}
+        {block.turns.length < 12 && <Button small onClick={() => { let n = block.turns.length + 1; while (block.turns.some((one) => one.id === `t${n}`)) n++; set({ ...block, turns: [...block.turns, { id: `t${n}`, stem: {}, options: two(), correct: 'a' }] }); }}>{t('w.talk.add')}</Button>}</div>
+      <WordsInput long={2} name={`${at}.end`} label={t('w.talk.end')} value={block.end} set={(end) => set({ ...block, end })}/></>;
     case 'ask': return <><WordsInput long={2} name={`${at}.stem`} label={t('w.ask.stem')} hint={t('w.ask.hint')} value={block.stem} set={(stem) => set({ ...block, stem })}/><Tick checked={block.required} set={(required) => set({ ...block, required })}>{t('w.ask.required')}</Tick></>;
   }
 }
 
 /** What a closed block says about itself. */
 function Gist({ block }: { block: Block }) {
-  const { say, t } = useSpeak(), text = 'text' in block ? say(block.text) : 'stem' in block ? say(block.stem) : block.type === 'steps' ? block.items.map((one) => say(one)).filter(Boolean).join(', ') : block.type === 'cards' ? block.items.map((one) => say(one.front)).filter(Boolean).join(', ') : block.type === 'compare' ? block.good.map((one) => say(one)).filter(Boolean).join(', ') : '';
+  const { say, t } = useSpeak(), text = block.type === 'talk' ? [say(block.who), say(block.turns[0]?.stem)].filter(Boolean).join(': ') : 'text' in block ? say(block.text) : 'stem' in block ? say(block.stem) : block.type === 'steps' ? block.items.map((one) => say(one)).filter(Boolean).join(', ') : block.type === 'cards' ? block.items.map((one) => say(one.front)).filter(Boolean).join(', ') : block.type === 'compare' ? block.good.map((one) => say(one)).filter(Boolean).join(', ') : '';
   return <small>{text.slice(0, 90) || ('url' in block ? block.url : '')}{block.type === 'video' && block.stops?.length ? ` · ${t('test.questions', { count: block.stops.length })}` : ''}</small>;
 }
 
-export function LessonForm({ value, set }: Draft) {
+export function LessonForm({ value, set, library }: Draft) {
   const { t, code } = useSpeak(), row = value as unknown as Lesson, blocks = row.blocks ?? [], save = (next: Block[]) => set({ ...value, blocks: next });
   // Blocks are told apart by their own id; a new one gets its id at once, so it keeps its place.
   const name = (block: Block, index: number) => block.id ?? `b${index + 1}`, [open, setOpen] = useState<string | null>(value.id ? null : name(blocks[0], 0));
@@ -74,5 +86,5 @@ export function LessonForm({ value, set }: Draft) {
   return <><WordsInput name="title" label={t('w.title')} value={row.title} set={(title) => set({ ...value, title })}/><Input name="minutes" type="number" min={1} max={240} label={t('w.minutes')} value={String(row.minutes)} set={(minutes) => set({ ...value, minutes: Number(minutes) })}/>
     <div className="wide w-blocks">{blocks.map((block, index) => { const id = name(block, index), here = open === id; return <section key={id} className={block.type === 'chapter' ? 'page' : undefined}><header><button type="button" className="w-block-open" aria-expanded={here} onClick={() => setOpen(here ? null : id)}><strong>{code('block', block.type)}</strong>{!here && <Gist block={block}/>}</button><span><Button small disabled={!index} aria-label={t('ui.up')} onClick={() => save(swap(blocks, index, -1))}>↑</Button><Button small disabled={index === blocks.length - 1} aria-label={t('ui.down')} onClick={() => save(swap(blocks, index, 1))}>↓</Button><Button small aria-label={t('ui.remove')} onClick={() => save(blocks.filter((_, one) => one !== index))}>×</Button></span></header>
       {here && <Fields block={block} at={`blocks[${index}]`} set={(next) => save(put(blocks, index, next))}/>}</section>; })}</div>
-    <div className="wide w-addbox">{([['w.add.show', ['chapter', 'text', 'video', 'picture', 'audio', 'file']], ['w.add.explain', ['steps', 'cards', 'compare', 'warning']], ['w.add.check', ['check', 'ask']]] as [Key, Block['type'][]][]).map(([label, types]) => <div key={label} className="w-adds"><span>{t(label)}</span>{types.map(button)}</div>)}</div></>;
+    <div className="wide w-addbox">{([['w.add.show', ['chapter', 'text', 'video', 'picture', 'audio', 'file']], ['w.add.explain', ['steps', 'cards', 'compare', 'warning']], ['w.add.check', ['check', 'talk', 'ask']]] as [Key, Block['type'][]][]).map(([label, types]) => <div key={label} className="w-adds"><span>{t(label)}</span>{types.filter((type) => type !== 'talk' || library.articles).map(button)}</div>)}</div></>;
 }

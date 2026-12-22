@@ -21,6 +21,8 @@ export const text = (line: T) => ({ type: 'text', text: w(line) });
 export const warning = (line: T) => ({ type: 'warning', text: w(line) });
 export const steps = (...lines: T[]) => ({ type: 'steps', items: lines.map(w) });
 export const check = (stem: T, choices: readonly T[], right: number, why: T) => ({ type: 'check', stem: w(stem), options: options(choices), correct: ids[right], ...explain(why) });
+/** A conversation. `right` says which reply is the best one, counted from 0. */
+export const talk = (who: T, scene: T, turns: readonly { says: T; replies: readonly (readonly [reply: T, back: T])[]; right: number; why: T }[], end: T) => ({ type: 'talk', who: w(who), text: w(scene), end: w(end), turns: turns.map((turn, index) => ({ id: `t${index + 1}`, stem: w(turn.says), options: options(turn.replies.map(([reply]) => reply)), correct: ids[turn.right], back: Object.fromEntries(turn.replies.map(([, back], at) => [ids[at], w(back)])), ...explain(turn.why) })) });
 /** Starts a new page of the lesson. */
 export const page = (line: T) => ({ type: 'chapter', text: w(line) });
 export const cards = (...rows: (readonly [front: T, back: T])[]) => ({ type: 'cards', items: rows.map(([front, back]) => ({ front: w(front), back: w(back) })) });

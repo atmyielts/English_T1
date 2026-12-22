@@ -34,6 +34,8 @@ export interface Question { skill: string; type: QuestionType; item: QuestionIte
 export interface Check { stem: Words; options: Option[]; correct: string; explain?: Words }
 /** A question that stops the film at `at` seconds. */
 export interface Stop extends Check { id: string; at: number }
+/** What the other person says, the replies to choose from, and what they answer to each. */
+export interface Turn extends Check { id: string; back?: Record<string, Words> }
 /** One piece of a lesson. `id` stays with it when it moves, so progress stays right. */
 export type Block = { id?: string } & (
   /** Starts a new page of the lesson. */
@@ -46,6 +48,8 @@ export type Block = { id?: string } & (
   | { type: 'cards'; items: { front: Words; back: Words }[] }
   | { type: 'compare'; good: Words[]; bad: Words[] }
   | { type: 'check' } & Check
+  /** A conversation to practise: the other person speaks, a reply is chosen, and they answer it. */
+  | { type: 'talk'; who: Words; text?: Words; turns: Turn[]; end?: Words }
   /** A written answer the company reads. */
   | { type: 'ask'; stem: Words; required: boolean }
 );
@@ -188,7 +192,7 @@ function cleanCheck(row: Record<string, unknown>, field: string): Check {
   const explain = words(row.explain, `${field}.explain`, { max: 1000, optional: true });
   return { stem: words(row.stem, `${field}.stem`, { max: 1000 }), options: choices, correct: String(row.correct), ...(Object.keys(explain).length ? { explain } : {}) };
 }
-const BLOCKS = ['chapter', 'text', 'warning', 'steps', 'picture', 'audio', 'file', 'video', 'cards', 'compare', 'check', 'ask'] as const;
+const BLOCKS = ['chapter', 'text', 'warning', 'steps', 'picture', 'audio', 'file', 'video', 'cards', 'compare', 'check', 'talk', 'ask'] as const;
 export function cleanBlocks(value: unknown): Block[] {
   const lines = (from: unknown, field: string) => list(from, field, { min: 1, max: 30 }).map((line, at) => words(line, `${field}[${at}]`, { max: 1000 }));
   const body = (row: Record<string, unknown>, field: string): Block => {
@@ -207,6 +211,16 @@ export function cleanBlocks(value: unknown): Block[] {
       return { type, url: link(row.url, `${field}.url`), text: words(row.text, `${field}.text`, { max: 600 }), ...(flag(row.must) ? { must: true } : {}), ...(stops.length ? { stops } : {}), ...(Object.keys(script).length ? { script } : {}) };
     }
     if (type === 'check') return { type, ...cleanCheck(row, field) };
+    if (type === 'talk') {
+      const turns = list(row.turns, `${field}.turns`, { min: 1, max: 12 }).map((entry, at): Turn => {
+        const turn = obj(entry), here = `${field}.turns[${at}]`, check = cleanCheck(turn, here), said = obj(turn.back ?? {}), back: Record<string, Words> = {};
+        for (const option of check.options) { const text = words(said[option.id], `${here}.back.${option.id}`, { max: 600, optional: true }); if (Object.keys(text).length) back[option.id] = text; }
+        return { id: slugId(turn.id ?? `t${at + 1}`, `${here}.id`), ...check, ...(Object.keys(back).length ? { back } : {}) };
+      });
+      distinct(turns.map((turn) => turn.id), `${field}.turns`);
+      const text = words(row.text, `${field}.text`, { max: 1000, optional: true }), end = words(row.end, `${field}.end`, { max: 1000, optional: true });
+      return { type, who: words(row.who, `${field}.who`, { max: 120 }), ...(Object.keys(text).length ? { text } : {}), turns, ...(Object.keys(end).length ? { end } : {}) };
+    }
     if (type === 'ask') return { type, stem: words(row.stem, `${field}.stem`, { max: 1000 }), required: flag(row.required, true) };
     return { type, text: words(row.text, `${field}.text`, { max: type === 'chapter' ? 160 : 6000 }) };
   };

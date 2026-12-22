@@ -1,29 +1,39 @@
 {
   "schemaVersion": 1,
-  "releaseId": "noeos-plain-templates",
+  "releaseId": "kleon-knowledge",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "noeos"
+    "kleon"
   ],
-  "migrations": [],
-  "edgeFunctions": [],
+  "migrations": [
+    "20261227090000_company_kleon_handbook.sql"
+  ],
+  "edgeFunctions": [
+    "company"
+  ],
   "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "verify:noeos-plain-templates"
+    "migration:20261227090000_company_kleon_handbook.sql",
+    "function:company",
+    "verify:kleon-knowledge"
   ],
   "manualFollowUps": [
-    "A native speaker reads the Uzbek inside the app once more."
+    "After the kleon-hiring release is complete (its migration and function are live). The pages come first and work with the server before this one: the handbook, the file reader and the ready conversations stay hidden until the server knows them.",
+    "At a quiet hour, with the API answering 200: run supabase db push --linked from an isolated migration history whose dry run lists only 20261227090000_company_kleon_handbook.sql. The repository's other pending migrations (the nine payment ones of #220 and the later held ones) must not go with it. The API answers 200 afterwards too.",
+    "About 30 minutes later: supabase functions deploy company --project-ref bbjawctnqrufvnesdsel --no-verify-jwt. Never before the migration: the new function reads its table.",
+    "A native speaker reads the Russian and Uzbek in apps/kleon/src/i18n/knowledge.ts and apps/kleon/src/packs/talks.ts."
   ],
   "verification": [
-    "https://noeos.schood.online answers in three languages.",
-    "In Uzbek the app says bo‘lim for a space and tushuncha for an idea."
+    "https://kleon.schood.online answers in three languages and its public pages are unchanged.",
+    "GET /functions/v1/company/public/kleon/me/<unknown key>/handbook answers 404 and shows nothing.",
+    "The database answers as fast as before the migration."
   ],
   "rollback": {
-    "frontend": "Roll the schood-noeos Pages project back to the deployment before.",
-    "backend": "Nothing to roll back."
+    "frontend": "Roll the schood-kleon Pages project back to the deployment before.",
+    "backend": "Deploy the company function of the release before. The migration only adds one empty table and may stay."
   }
 }
