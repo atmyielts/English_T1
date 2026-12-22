@@ -1,43 +1,34 @@
 {
   "schemaVersion": 1,
-  "releaseId": "noeos-templates-and-subscription",
+  "releaseId": "schood-three-languages",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
     "noeos",
     "platform"
   ],
-  "migrations": [
-    "20261223090000_noeos_subscription.sql"
-  ],
+  "migrations": [],
   "edgeFunctions": [],
-  "sharedEdgeConsumers": [
-    "feedback-engine"
-  ],
+  "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261223090000_noeos_subscription.sql",
-    "function:feedback-engine",
-    "verify:noeos-templates-and-subscription"
+    "verify:schood-three-languages"
   ],
   "manualFollowUps": [
-    "The pages come first: they stop somebody without a plan from adding anything, and work with the database as it is.",
-    "At a quiet hour, with the API answering 200: run supabase db push --linked from an isolated migration history whose dry run lists only 20261223090000_noeos_subscription.sql. The repository's other pending migrations (the nine payment ones of #220) must not be in that history. It replaces one function, noeos_limits, and the descriptions of Noeos's products; nothing people made is touched. Afterwards check that the API answers 200, and wait about 30 minutes before the next step.",
-    "Then supabase functions deploy feedback-engine --project-ref bbjawctnqrufvnesdsel --no-verify-jwt. Without a plan its /noeos route then answers 402. Check that its old health route still answers and that /noeos refuses a request without a session.",
-    "Send the new public addresses (/templates and its pages) to Search Console and Yandex Webmaster."
+    "Once the pages are live: node apps/noeos/tell-search.mjs --send tells Bing and Yandex (IndexNow) about Noeos's public pages. Google reads the sitemap.",
+    "A native speaker reads the Russian and Uzbek in apps/platform/src/content/serviceTexts before the services are advertised.",
+    "The migration and the function of the release before this one (noeos-templates-and-subscription) follow their own order and don't depend on this one."
   ],
   "verification": [
-    "https://noeos.schood.online/templates shows fifty templates in English, Russian (/ru/templates) and Uzbek (/uz/templates), and a template's page opens directly.",
-    "Signed out, the example works and begins again next time; beginning a space of one's own asks for a plan, and the space is on the desk once there is one.",
-    "A signed-in person with a plan makes a space from a template, changes to another template, and sees it on a second device.",
-    "A signed-in person whose plan has ended can open, read and download everything, and nothing can be added.",
-    "After the function step: Ask AI answers somebody with a plan and refuses somebody without one.",
-    "The size of the database and its CPU stay as they were an hour and a day after the migration."
+    "In Russian and in Uzbek, https://schood.online, /pricing, /plans, /kleon, /noeos, /ielts, /toefl, /sat and /english show no English sentences besides names.",
+    "A plan or feature renamed in the admin panel is shown in English until it is translated; nothing is left empty.",
+    "Open Kleon on https://schood.online/kleon leads to https://kleon.schood.online/uz for somebody reading in Uzbek.",
+    "The English TOEFL and SAT pages speak to learners."
   ],
   "rollback": {
-    "frontend": "Roll the schood-noeos or schood-platform Pages project back. With the older app somebody without a plan is refused new work by the database once the migration is in; nothing they made is touched.",
-    "backend": "To open Noeos for free use again: create noeos_limits again as it stands in 20261222090000_noeos.sql, and deploy the previous version of feedback-engine. Nothing people made was changed, so nothing has to be restored."
+    "frontend": "Roll the schood-platform Pages project back to the deployment before; schood-noeos only gains a key file for IndexNow.",
+    "backend": "Nothing on the server changes."
   }
 }

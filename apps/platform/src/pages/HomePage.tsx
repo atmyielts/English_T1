@@ -19,8 +19,9 @@ import {
 import { discoveryPageCards, getDiscoveryPageForProductSlug } from '../content/discoveryPages';
 import { ExamFamilyCards } from '../components/platform/ExamFamilyCards';
 import { useI18n } from '../i18n';
+import { inWords } from '../content/serviceTexts';
 import { SisterDot, SisterEdge } from '../lib/sister';
-import { homeOf, sisterOf, SISTERS } from '../lib/sisterServices';
+import { homeOf, inLanguage, sisterOf, SISTERS } from '../lib/sisterServices';
 import { guideRequest } from '../lib/guideClient';
 import { guideCopy } from '../components/guide/copy';
 
@@ -52,7 +53,7 @@ const metaValue = (p: ProductRow): ProductMeta => (p.metadata ?? {}) as ProductM
 
 const HOME_TITLE = 'Schood Platform | IELTS, TOEFL, SAT, and English Learning';
 const HOME_DESCRIPTION =
-  'Discover IELTS, TOEFL, SAT, and English learning services on Schood with shared access, clearer service pages, and connected study workflows.';
+  'Prepare for IELTS, TOEFL and the SAT, learn English, study anything in Noeos and hire with Kleon, all with one Schood account.';
 const HOME_SCHEMA = [
   createOrganizationSchema(),
   createWebSiteSchema(HOME_TITLE, HOME_DESCRIPTION, '/'),
@@ -67,7 +68,7 @@ const HOME_SCHEMA = [
 export const HomePage: React.FC = () => {
   const navigate = useNavigate();
   const location = useLocation();
-  const { t, locale } = useI18n();
+  const { t, locale, say } = useI18n();
   const [guideEnabled, setGuideEnabled] = useState(false);
   useEffect(() => {
     let mounted = true;
@@ -229,7 +230,8 @@ export const HomePage: React.FC = () => {
   };
 
   const openProduct = (product: ProductRow) => {
-    const appUrl = resolveProductLandingUrl(product);
+    const landing = resolveProductLandingUrl(product);
+    const appUrl = landing && inLanguage(landing, locale);
     if (appUrl) {
       if (isExternalUrl(appUrl)) {
         if (isAuthed) navigate(`/auth?returnTo=${encodeURIComponent(appUrl)}`);
@@ -276,7 +278,7 @@ export const HomePage: React.FC = () => {
       onClick: () => document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' }),
     },
     { id: 'plans', label: t('nav.plans'), onClick: () => navigate('/plans') },
-    { id: 'redeem', label: 'Redeem', onClick: () => navigate('/redeem') },
+    { id: 'redeem', label: say('Redeem'), onClick: () => navigate('/redeem') },
     { id: 'candidate', label: t('nav.candidate'), onClick: () => navigate('/candidate') },
     { id: 'partner', label: t('nav.partner'), onClick: () => navigate('/partner') },
     { id: 'contact', label: t('nav.contact'), onClick: () => navigate('/contact') },
@@ -312,8 +314,9 @@ export const HomePage: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#f6f1e8] text-gray-900">
       <SeoHead
-        title={HOME_TITLE}
-        description={HOME_DESCRIPTION}
+        title={say(HOME_TITLE)}
+        description={say(HOME_DESCRIPTION)}
+        lang={locale}
         path="/"
         keywords={[
           'IELTS preparation platform',
@@ -445,13 +448,13 @@ export const HomePage: React.FC = () => {
             <div>
               <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gray-600">
                 <Building2 size={14} />
-                Education centers
+                {say('Education centers')}
               </div>
-              <h2 className="mt-2 text-2xl font-bold text-gray-900">Run Schood access through your center.</h2>
+              <h2 className="mt-2 text-2xl font-bold text-gray-900">{say('Run Schood access through your center.')}</h2>
               <p className="mt-2 max-w-2xl text-sm leading-6 text-gray-600">
-                {hasCenterProfile
+                {say(hasCenterProfile
                   ? 'Your center profile is ready. Continue to Center Office to manage wallet credits, voucher distribution, staff access, and teacher reports.'
-                  : 'Approved centers get a dedicated office for wallet credits, voucher distribution, staff access, and teacher reports.'}
+                  : 'Approved centers get a dedicated office for wallet credits, voucher distribution, staff access, and teacher reports.')}
               </p>
             </div>
             <button
@@ -459,7 +462,7 @@ export const HomePage: React.FC = () => {
               onClick={() => navigate(hasCenterProfile ? '/center-office' : '/education-centers')}
               className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-900 bg-white px-4 py-2.5 text-sm font-semibold text-gray-900"
             >
-              {hasCenterProfile ? 'Continue to center office' : 'Center cooperation'}
+              {say(hasCenterProfile ? 'Continue to center office' : 'Center cooperation')}
               <ArrowUpRight size={16} />
             </button>
           </div>
@@ -480,11 +483,11 @@ export const HomePage: React.FC = () => {
             <div className="mt-6 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
               {subscribedProducts.map((product) => {
                 const meta = metaValue(product);
-                const shortDesc = meta.short_description ?? product.description ?? t('home.subscribed.fallback');
+                const shortDesc = say(meta.short_description ?? product.description ?? t('home.subscribed.fallback'));
                 return (
                   <div key={`subscribed-${product.id}`} className="rounded-2xl border border-gray-900/20 bg-white/90 p-4">
                     <div className="text-xs font-semibold uppercase tracking-wider text-gray-600">{typeLabel(product.type)}</div>
-                    <div className="mt-2 text-lg font-bold text-gray-900">{product.name}</div>
+                    <div className="mt-2 text-lg font-bold text-gray-900">{say(product.name)}</div>
                     <div className="mt-2 text-sm text-gray-600">{shortDesc}</div>
                     <button
                       onClick={() => openProduct(product)}
@@ -606,8 +609,8 @@ export const HomePage: React.FC = () => {
               const meta = metaValue(product);
               const home = homeOf(product);
               const hasAccess = entitlements.has(product.id);
-              const shortDesc = (home && home.description) ?? meta.short_description ?? product.description ?? t('home.service.fallbackDesc');
-              const tagline = meta.tagline ?? '';
+              const shortDesc = say((home || undefined)?.description ?? meta.short_description ?? product.description ?? t('home.service.fallbackDesc'));
+              const tagline = say(meta.tagline ?? '');
               const discoveryPath = getDiscoveryPageForProductSlug(productSlug(product));
               const sister = sisterOf(product);
               return (
@@ -618,7 +621,7 @@ export const HomePage: React.FC = () => {
                       {typeLabel(product.type)}
                     </div>
                   </div>
-                  <div className="mt-3 text-lg font-bold text-gray-900">{(home && home.name) ?? product.name}<SisterDot of={sister} /></div>
+                  <div className="mt-3 text-lg font-bold text-gray-900">{say((home || undefined)?.name ?? product.name)}<SisterDot of={sister} /></div>
                   {tagline ? <div className="text-sm text-gray-600 mt-1">{tagline}</div> : null}
                   <div className="text-sm text-gray-600 mt-3">{shortDesc}</div>
 
@@ -649,7 +652,7 @@ export const HomePage: React.FC = () => {
                       href={discoveryPath}
                       className="mt-3 text-sm font-semibold text-gray-700 underline underline-offset-2"
                     >
-                      Learn more about this service
+                      {say('Learn more about this service')}
                     </a>
                   ) : null}
                 </div>
@@ -702,7 +705,7 @@ export const HomePage: React.FC = () => {
           </p>
 
           <div className="mt-6 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
-            {discoveryPageCards.map((page) => {
+            {inWords(discoveryPageCards, say).map((page) => {
               return (
                 <div key={`landing-${page.key}`} className="relative overflow-hidden rounded-2xl border border-gray-900/20 bg-white/90 p-4">
                   <SisterEdge of={page.key === 'kleon' || page.key === 'noeos' ? SISTERS[page.key] : null} />

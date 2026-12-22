@@ -146,12 +146,12 @@ const pages: DiscoveryPageConfig[] = [
       {
         label: 'IELTS mock test page',
         href: '/ielts-mock-test',
-        description: 'See the mock-test focused entry point for searchers looking for realistic IELTS exam practice.',
+        description: 'Timed IELTS mock exams and what to practise after each one.',
       },
       {
         label: 'IELTS writing practice page',
         href: '/ielts-writing-practice',
-        description: 'Open the writing-focused landing page for task-based IELTS preparation.',
+        description: 'IELTS writing practice by task, with a guide to scoring.',
       },
       {
         label: 'IELTS Playbook',
@@ -180,9 +180,9 @@ const pages: DiscoveryPageConfig[] = [
     category: 'intent',
     path: '/ielts-mock-test',
     navLabel: 'IELTS mock tests',
-    cardLabel: 'Popular search',
+    cardLabel: 'Mock tests',
     cardTitle: 'IELTS mock test online',
-    cardDescription: 'A focused page for learners searching specifically for realistic IELTS mock exam practice.',
+    cardDescription: 'Timed IELTS mock exams online, and what to practise after each one.',
     seoTitle: 'IELTS Mock Test Online | Timed Practice Exams | Schood',
     seoDescription:
       'Take IELTS mock tests online with realistic pacing, section structure, and a direct path into study planning on Schood.',
@@ -196,7 +196,7 @@ const pages: DiscoveryPageConfig[] = [
     eyebrow: 'IELTS mock tests',
     heroTitle: 'Use mock tests when you need exam pressure, not just extra questions.',
     heroDescription:
-      'This route is for learners who want realistic IELTS practice exams online and need a cleaner way to rehearse timing, focus, and section transitions.',
+      'Take realistic IELTS practice exams online and rehearse the timing, the focus and the move from one section to the next.',
     heroBullets: [
       'Practice under time limits that feel like real IELTS sessions.',
       'Move from full mocks into targeted follow-up practice when patterns appear.',
@@ -278,9 +278,9 @@ const pages: DiscoveryPageConfig[] = [
     category: 'intent',
     path: '/ielts-writing-practice',
     navLabel: 'IELTS writing',
-    cardLabel: 'Popular search',
+    cardLabel: 'Mock tests',
     cardTitle: 'IELTS writing practice',
-    cardDescription: 'A search-targeted page for learners who need more structure around IELTS writing preparation.',
+    cardDescription: 'IELTS writing practice by task, with timing and a guide to scoring.',
     seoTitle: 'IELTS Writing Practice | Task-Based Writing Preparation | Schood',
     seoDescription:
       'Practice IELTS writing with task-based preparation, realistic workflows, and connected guidance for stronger exam execution on Schood.',
@@ -294,7 +294,7 @@ const pages: DiscoveryPageConfig[] = [
     eyebrow: 'IELTS writing preparation',
     heroTitle: 'Build writing habits that survive the exam clock.',
     heroDescription:
-      'IELTS writing improves when learners practice tasks with structure, timing, and response discipline. This page helps searchers find the writing path inside Schood quickly.',
+      'IELTS writing improves when you practise real tasks with a clear structure and a clock. Schood puts the tasks, the timing and the writing guide together.',
     heroBullets: [
       'Prepare around task-based writing, not generic essay drills.',
       'Keep writing work connected to wider IELTS readiness.',
@@ -343,7 +343,7 @@ const pages: DiscoveryPageConfig[] = [
       },
       {
         question: 'Can I use Schood for both Task 1 and Task 2 improvement?',
-        answer: 'Yes. The landing path is broad enough for writing preparation and pairs well with the writing-specific guide inside the Playbook.',
+        answer: 'Yes. Practise both tasks in the IELTS workspace, and use the writing guide in the Playbook alongside them.',
       },
       {
         question: 'Why connect writing practice to the broader IELTS platform?',
@@ -354,7 +354,7 @@ const pages: DiscoveryPageConfig[] = [
       {
         label: 'IELTS preparation overview',
         href: '/ielts',
-        description: 'Return to the broader IELTS landing page.',
+        description: 'Everything Schood has for IELTS.',
       },
       {
         label: 'IELTS mock tests',
@@ -379,7 +379,7 @@ const pages: DiscoveryPageConfig[] = [
     navLabel: 'TOEFL',
     cardLabel: 'Core service',
     cardTitle: 'TOEFL iBT preparation platform',
-    cardDescription: 'A public entry point for TOEFL learners looking for realistic online preparation inside Schood.',
+    cardDescription: 'Timed TOEFL iBT practice, an estimated score after every test, and a study plan.',
     seoTitle: 'TOEFL Preparation Platform | TOEFL iBT Practice and Pacing | Schood',
     seoDescription:
       'Prepare for TOEFL iBT with realistic online practice, clearer pacing, and a focused training environment on Schood.',
@@ -391,9 +391,9 @@ const pages: DiscoveryPageConfig[] = [
       'TOEFL study platform',
     ],
     eyebrow: 'TOEFL iBT preparation',
-    heroTitle: 'Prepare for TOEFL iBT in a cleaner, more exam-aware workflow.',
+    heroTitle: 'Prepare for TOEFL iBT at the pace of the real exam.',
     heroDescription:
-      'Schood gives TOEFL learners a focused online environment for realistic practice and preparation without burying them under generic course pages.',
+      'Practise Reading, Listening and Writing online with realistic timing, see an estimated score after every test, and use the Playbook to decide what to study next.',
     heroBullets: [
       'A direct path into the TOEFL simulator.',
       'The TOEFL Playbook for strategy, a diagnostic and a personal study plan.',
@@ -412,48 +412,48 @@ const pages: DiscoveryPageConfig[] = [
       external: true,
     },
     highlights: [
-      { value: 'Online', label: 'practice access', detail: 'Learners can move from search to simulator without extra friction.' },
-      { value: 'Focused', label: 'training flow', detail: 'The route is built around exam preparation, not general platform copy.' },
-      { value: 'Platform', label: 'shared access', detail: 'TOEFL sits inside the wider Schood ecosystem when learners need more services.' },
+      { value: 'Online', label: 'practice access', detail: 'Everything runs in your browser. There is nothing to install.' },
+      { value: 'Focused', label: 'training flow', detail: 'Every task is there to prepare you for the exam.' },
+      { value: 'Platform', label: 'shared access', detail: 'One Schood account opens TOEFL and every other service you use.' },
     ],
     features: [
       {
-        title: 'Exam-centered workflow',
-        description: 'The page is designed for search intent around TOEFL preparation, not for abstract platform branding.',
+        title: 'Practice with a clock',
+        description: 'Work through a section or a whole test with realistic timing, so the pace is familiar before exam day.',
       },
       {
-        title: 'Cleaner discovery path',
-        description: 'Searchers can understand the service quickly and move into practice without guessing what the product does.',
+        title: 'An estimated score',
+        description: 'After every test you get an estimated score report, so you can see where you stand.',
       },
       {
-        title: 'Ready for future content',
-        description: 'This structure gives TOEFL a stable public page that can expand with guides, FAQs, and comparison pages later.',
+        title: 'A plan for what comes next',
+        description: 'The TOEFL Playbook has strategy guides, a diagnostic and a personal study plan built around your results.',
       },
     ],
     outcomes: [
-      'Create a clear entry point for TOEFL search traffic.',
-      'Give the simulator a public page that can earn backlinks and organic impressions.',
-      'Reduce confusion between the platform brand and the TOEFL-specific product.',
+      'Get used to the timing before the real exam.',
+      'See which section costs you the most points.',
+      'Turn a test result into a study plan.',
     ],
     faq: [
       {
-        question: 'What does this TOEFL page help with?',
-        answer: 'It helps learners find the TOEFL simulator quickly, understand the product fit, and move into practice without extra friction.',
+        question: 'What do I get for TOEFL on Schood?',
+        answer: 'Timed practice tests with an estimated score, practice by section, and the TOEFL Playbook with strategy guides, a diagnostic and a study plan.',
       },
       {
-        question: 'Is this page separate from the TOEFL app?',
-        answer: 'It is the public discovery page on the main Schood platform, while the simulator itself lives on the TOEFL service domain.',
+        question: 'Where do I practise?',
+        answer: 'In the TOEFL simulator at toefl.schood.online. You sign in there with your Schood account.',
       },
       {
-        question: 'Why not send everyone straight to the app?',
-        answer: 'Public landing pages are easier for search engines to understand and give learners clearer context before they enter the practice environment.',
+        question: 'Is the score official?',
+        answer: 'No. It is an estimate that helps you prepare. Only the exam itself gives an official TOEFL score.',
       },
     ],
     relatedLinks: [
       {
         label: 'TOEFL practice test page',
         href: '/toefl-practice-test',
-        description: 'Open the practice-test focused landing page.',
+        description: 'What the TOEFL practice tests are like.',
       },
       {
         label: 'TOEFL Playbook',
@@ -482,9 +482,9 @@ const pages: DiscoveryPageConfig[] = [
     category: 'intent',
     path: '/toefl-practice-test',
     navLabel: 'TOEFL practice',
-    cardLabel: 'Popular search',
+    cardLabel: 'Mock tests',
     cardTitle: 'TOEFL practice test online',
-    cardDescription: 'A search-led page for learners specifically looking for TOEFL practice tests.',
+    cardDescription: 'TOEFL iBT practice tests online, with realistic timing and an estimated score.',
     seoTitle: 'TOEFL Practice Test Online | TOEFL iBT Preparation | Schood',
     seoDescription:
       'Practice for TOEFL iBT online with a focused simulator path built for realistic preparation on Schood.',
@@ -496,13 +496,13 @@ const pages: DiscoveryPageConfig[] = [
       'TOEFL online preparation',
     ],
     eyebrow: 'TOEFL practice tests',
-    heroTitle: 'Practice TOEFL with a route built for search intent and real preparation.',
+    heroTitle: 'Take a TOEFL practice test and see what to work on next.',
     heroDescription:
-      'This page gives TOEFL learners a clean public route from search to simulator, with language that matches how people actually search for TOEFL practice tests.',
+      'Practise online with realistic timing, get an estimated score report after every test, and go back to the sections that need work.',
     heroBullets: [
-      'Better match for "TOEFL practice test online" search intent.',
-      'Direct path into the TOEFL simulator.',
-      'A stronger SEO surface than a one-page product shell alone.',
+      'Realistic timing, so you learn the pace of the exam.',
+      'An estimated score report after every test.',
+      'Practice by section when a whole test is too much for one day.',
     ],
     primaryCta: {
       label: 'Start TOEFL practice',
@@ -513,51 +513,51 @@ const pages: DiscoveryPageConfig[] = [
     secondaryCta: {
       label: 'Open TOEFL overview',
       href: '/toefl',
-      description: 'Return to the broader TOEFL platform landing page.',
+      description: 'Everything Schood has for TOEFL.',
     },
     highlights: [
-      { value: 'Search', label: 'aligned', detail: 'The page language matches common learner intent around TOEFL practice.' },
-      { value: 'Direct', label: 'entry route', detail: 'Users can move quickly from page view to practice session.' },
-      { value: 'Reusable', label: 'content base', detail: 'This route can later support more FAQs, guides, and comparisons.' },
+      { value: 'Timed', label: 'practice', detail: 'Work against the clock, as you will in the exam.' },
+      { value: 'Estimated', label: 'score report', detail: 'See where you stand after every test.' },
+      { value: 'By section', label: 'when you need it', detail: 'Work only on the section that needs it.' },
     ],
     features: [
       {
-        title: 'High-intent copy',
-        description: 'The wording is shaped for learners already looking for a TOEFL practice test, not broad brand discovery.',
+        title: 'Find the weak section',
+        description: 'A practice test shows whether Reading, Listening or Writing needs your time most.',
       },
       {
-        title: 'App-first CTA',
-        description: 'The main action takes the learner directly into the TOEFL simulator.',
+        title: 'Get used to the clock',
+        description: 'Realistic timing makes the pace of the exam feel familiar.',
       },
       {
-        title: 'Supports future content',
-        description: 'This route is a good base for future TOEFL guides and conversion experiments.',
+        title: 'Know what to do after it',
+        description: 'Take your result to the TOEFL Playbook, where a diagnostic turns it into a study plan.',
       },
     ],
     outcomes: [
-      'Capture more specific TOEFL search queries.',
-      'Reduce mismatch between search wording and page wording.',
-      'Give the TOEFL product a dedicated intent page instead of only a brand-level page.',
+      'Check your level before you book the exam.',
+      'Rehearse the timing of every section.',
+      'Measure your progress with a new test every few weeks.',
     ],
     faq: [
       {
-        question: 'Is this a TOEFL practice test page or the main TOEFL product page?',
-        answer: 'It is the practice-test focused discovery page. From here you can open the broader TOEFL overview or go directly to the simulator.',
+        question: 'What happens after a practice test?',
+        answer: 'You get an estimated score report. Then practise the weakest section on its own, or take the result to the TOEFL Playbook for a study plan.',
       },
       {
-        question: 'Why make a separate TOEFL practice test page?',
-        answer: 'Because many learners search for practice tests specifically, and a focused landing page can match that intent better than a generic homepage.',
+        question: 'Should I take a whole test or one section?',
+        answer: 'Take a whole test to check your level and your pace. Work on one section when you already know what is weak.',
       },
       {
-        question: 'Does it still connect back to the platform?',
-        answer: 'Yes. The page sits on the main Schood platform and links back into plans and service overviews when needed.',
+        question: 'Do I need a separate account?',
+        answer: 'No. Your Schood account opens the simulator, the Playbook and your plans.',
       },
     ],
     relatedLinks: [
       {
         label: 'TOEFL overview',
         href: '/toefl',
-        description: 'See the wider TOEFL platform landing page.',
+        description: 'Everything Schood has for TOEFL.',
       },
       {
         label: 'TOEFL Playbook',
@@ -588,10 +588,10 @@ const pages: DiscoveryPageConfig[] = [
     navLabel: 'SAT',
     cardLabel: 'Core service',
     cardTitle: 'Digital SAT preparation platform',
-    cardDescription: 'A public SAT entry point focused on discoverability and clear product positioning.',
+    cardDescription: 'Adaptive-style Digital SAT tests, daily drills and a study plan.',
     seoTitle: 'Digital SAT Preparation Platform | Online SAT Practice | Schood',
     seoDescription:
-      'Prepare for the Digital SAT with online practice, a focused simulator workflow, and clearer search discovery on Schood.',
+      'Prepare for the Digital SAT online with adaptive-style practice tests, daily drills and a personal study plan on Schood.',
     keywords: [
       'Digital SAT preparation',
       'SAT practice online',
@@ -600,9 +600,9 @@ const pages: DiscoveryPageConfig[] = [
       'online SAT prep',
     ],
     eyebrow: 'Digital SAT preparation',
-    heroTitle: 'Give SAT learners a clearer route from search to practice.',
+    heroTitle: 'Take the test, find the gap, and practise exactly that.',
     heroDescription:
-      'Schood now has a dedicated SAT landing page on the main platform so learners can understand the product, find the right entry point, and move into practice quickly.',
+      'Full Digital SAT practice tests show where you lose points. Practice Lab gives you daily drills on those topics, and the Playbook gives you the strategy and a study plan.',
     heroBullets: [
       'Direct access into the SAT simulator for full adaptive-style tests.',
       'SAT Practice Lab for daily drills and the SAT Playbook for strategy and a study plan.',
@@ -621,48 +621,48 @@ const pages: DiscoveryPageConfig[] = [
       external: true,
     },
     highlights: [
-      { value: 'Digital', label: 'exam focus', detail: 'The route is aligned with the Digital SAT product and audience.' },
-      { value: 'Public', label: 'discovery layer', detail: 'A crawlable platform page helps search visibility and linking.' },
-      { value: 'Direct', label: 'simulator path', detail: 'The main CTA leads straight into SAT practice.' },
+      { value: 'Digital', label: 'exam focus', detail: 'Reading and Writing and Math modules, as in the Digital SAT.' },
+      { value: 'Scored', label: 'after every test', detail: 'The report breaks your result down by topic.' },
+      { value: 'Modules', label: 'or full tests', detail: 'Open the simulator and begin with one module or a full test.' },
     ],
     features: [
       {
-        title: 'Cleaner SAT positioning',
-        description: 'The page explains what the SAT service is and who it is for without relying only on the simulator shell.',
+        title: 'Tests that feel like test day',
+        description: 'Adaptive-style modules with realistic timing prepare you for the format as well as the questions.',
       },
       {
-        title: 'Search-friendly structure',
-        description: 'The path and copy better match common SAT queries and support richer metadata and internal linking.',
+        title: 'Your mistakes come back',
+        description: 'Practice Lab keeps a mistake notebook and brings questions back for review.',
       },
       {
-        title: 'Platform-wide support',
-        description: 'The SAT service stays connected to platform plans and broader Schood navigation.',
+        title: 'A plan you can follow',
+        description: 'The SAT Playbook reads your results and builds a personal study plan.',
       },
     ],
     outcomes: [
-      'Create a clear organic search target for Digital SAT learners.',
-      'Make SAT easier to understand from the main platform domain.',
-      'Set up future content expansion around SAT study guides and comparisons.',
+      'Learn how the Digital SAT works before you sit it.',
+      'Find out which topics cost you points.',
+      'Practise a little every day between full tests.',
     ],
     faq: [
       {
-        question: 'Why add a SAT landing page on the platform?',
-        answer: 'It gives the SAT product a stronger public SEO surface and helps learners understand what they are opening before they enter the simulator.',
+        question: 'What do I get for the SAT on Schood?',
+        answer: 'The SAT simulator for full tests, SAT Practice Lab for daily drills, and the SAT Playbook for strategy and a study plan. SAT Complete includes all three.',
       },
       {
-        question: 'Does the simulator still live on its own domain?',
-        answer: 'Yes. The platform page is the discovery layer and the simulator remains on the SAT service domain.',
+        question: 'Where do I take the tests?',
+        answer: 'In the SAT simulator at sat.schood.online. You sign in there with your Schood account.',
       },
       {
-        question: 'Can this support more SAT content later?',
-        answer: 'Yes. The route is designed so guides, FAQs, and comparison content can be added over time.',
+        question: 'Where should I start?',
+        answer: 'Take one full test first. Its report shows which topics to work on in Practice Lab.',
       },
     ],
     relatedLinks: [
       {
         label: 'Digital SAT practice test page',
         href: '/digital-sat-practice-test',
-        description: 'Open the higher-intent SAT practice-test page.',
+        description: 'What the Digital SAT practice tests are like.',
       },
       {
         label: 'SAT Playbook',
@@ -691,12 +691,12 @@ const pages: DiscoveryPageConfig[] = [
     category: 'intent',
     path: '/digital-sat-practice-test',
     navLabel: 'SAT practice',
-    cardLabel: 'Popular search',
+    cardLabel: 'Mock tests',
     cardTitle: 'Digital SAT practice test',
-    cardDescription: 'A search-targeted page designed around Digital SAT practice test intent.',
+    cardDescription: 'Full Digital SAT practice tests with realistic timing and a scored report.',
     seoTitle: 'Digital SAT Practice Test | Online SAT Practice | Schood',
     seoDescription:
-      'Find Digital SAT practice test access on Schood with a direct route into online SAT practice and clearer product discovery.',
+      'Take full Digital SAT practice tests online on Schood, with adaptive-style modules, realistic timing and a scored report.',
     keywords: [
       'Digital SAT practice test',
       'SAT practice test online',
@@ -705,13 +705,13 @@ const pages: DiscoveryPageConfig[] = [
       'online SAT practice',
     ],
     eyebrow: 'Digital SAT practice tests',
-    heroTitle: 'Match the search intent first, then open the simulator.',
+    heroTitle: 'See your Digital SAT level before test day.',
     heroDescription:
-      'Many learners search for "Digital SAT practice test" specifically. This page exists to match that wording and send them into the right SAT experience quickly.',
+      'Take a full test with adaptive-style Reading and Writing and Math modules. Afterwards, a scored report shows which topics to practise.',
     heroBullets: [
-      'Language tuned to Digital SAT practice-test intent.',
-      'Direct link into the SAT simulator.',
-      'Better internal linking back to the broader SAT page and platform plans.',
+      'Adaptive-style modules with realistic timing.',
+      'A scored report broken down by topic.',
+      'Single modules when you have less time.',
     ],
     primaryCta: {
       label: 'Start SAT practice',
@@ -722,51 +722,51 @@ const pages: DiscoveryPageConfig[] = [
     secondaryCta: {
       label: 'View SAT overview',
       href: '/sat',
-      description: 'Open the broader SAT landing page.',
+      description: 'Everything Schood has for the SAT.',
     },
     highlights: [
-      { value: 'Intent', label: 'matched', detail: 'This page is tuned for Digital SAT practice-test queries.' },
-      { value: 'Clear', label: 'conversion path', detail: 'Users can go from search to simulator without extra detours.' },
-      { value: 'Strong', label: 'internal links', detail: 'The page also strengthens how SAT pages support one another.' },
+      { value: 'Full-length', label: 'tests', detail: 'Reading and Writing and Math, one after the other.' },
+      { value: 'Clear', label: 'scored report', detail: 'See your result topic by topic after every test.' },
+      { value: 'Single', label: 'modules', detail: 'Practise one module when a full test is too long.' },
     ],
     features: [
       {
-        title: 'Query-specific discovery',
-        description: 'Focused intent pages make it easier to build useful search entry points for real learner queries.',
+        title: 'Know where the points go',
+        description: 'The report breaks your score down by topic, so you know what to study first.',
       },
       {
-        title: 'Direct product access',
-        description: 'The simulator is still one click away, which keeps this page practical instead of decorative.',
+        title: 'Practise at the right pace',
+        description: 'Every module is timed, so you learn how long you can spend on a question.',
       },
       {
-        title: 'Built for expansion',
-        description: 'It can later support additional SAT FAQs, comparison content, and resource links.',
+        title: 'Then fix the weak topics',
+        description: 'SAT Practice Lab turns what you missed into daily drills and spaced review.',
       },
     ],
     outcomes: [
-      'Create a better match for Digital SAT practice-test searches.',
-      'Support stronger SAT crawl depth on the main domain.',
-      'Improve the path from organic search into actual SAT usage.',
+      'Check your level before you register for the exam.',
+      'Get used to the timing of every module.',
+      'See whether your practice between tests is working.',
     ],
     faq: [
       {
-        question: 'Why make a separate Digital SAT practice test page?',
-        answer: 'Because many SAT users search for practice tests directly. A dedicated page can match that intent more closely than a broad product page.',
+        question: 'How often should I take a full test?',
+        answer: 'Leave enough time between tests to work on what the last one showed. A full test measures your progress, and the practice in between creates it.',
       },
       {
-        question: 'Does this replace the main SAT page?',
-        answer: 'No. It complements the main SAT page by covering a narrower, higher-intent search phrase.',
+        question: 'Is the score official?',
+        answer: 'No. It shows how you did on this practice test. Only the exam itself gives an official SAT score.',
       },
       {
-        question: 'Can I still get back to plans and the wider platform?',
-        answer: 'Yes. The page links back into the SAT overview and the shared plans page.',
+        question: 'Which plan includes the tests?',
+        answer: 'The SAT simulator has its own plan, and SAT Complete includes the simulator, Practice Lab and Playbook Premium together.',
       },
     ],
     relatedLinks: [
       {
         label: 'SAT overview',
         href: '/sat',
-        description: 'Return to the broader SAT landing page.',
+        description: 'Everything Schood has for the SAT.',
       },
       {
         label: 'SAT Practice Lab',
@@ -797,10 +797,10 @@ const pages: DiscoveryPageConfig[] = [
     navLabel: 'English',
     cardLabel: 'Core service',
     cardTitle: 'English skills platform',
-    cardDescription: 'A public hub page for Schood English services across reading, writing, listening, speaking, grammar, vocabulary, and immersion.',
+    cardDescription: 'Reading, writing, listening, speaking, grammar, vocabulary and immersion, connected in one place.',
     seoTitle: 'English Skills Platform | Reading, Writing, Listening, Speaking, Grammar | Schood',
     seoDescription:
-      'Explore Schood English services across reading, writing, listening, speaking, grammar, vocabulary, and immersion from one public platform page.',
+      'Practise English reading, writing, listening, speaking, grammar and vocabulary on Schood, with one shared progress profile across every skill.',
     keywords: [
       'English skills platform',
       'English reading practice',

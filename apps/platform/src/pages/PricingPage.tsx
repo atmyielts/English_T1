@@ -224,7 +224,7 @@ const separatePrice = (
 export const PricingPage: React.FC = () => {
   const navigate = useNavigate();
   const location = useLocation();
-  const { t } = useI18n();
+  const { t, say } = useI18n();
 
   const searchParams = useMemo(() => new URLSearchParams(location.search), [location.search]);
   const hasReturnTo = searchParams.has('returnTo');
@@ -564,14 +564,14 @@ export const PricingPage: React.FC = () => {
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-2">
-                <div className="text-sm font-bold text-gray-900 [overflow-wrap:anywhere]">{p.name}</div>
+                <div className="text-sm font-bold text-gray-900 [overflow-wrap:anywhere]">{say(p.name)}</div>
                 {included.length > 0 ? (
                   <span className="text-[11px] uppercase tracking-wider font-semibold bg-amber-100 text-amber-800 border border-amber-200 rounded-full px-2 py-0.5">
                     {t('pricing.plan.bundle')}
                   </span>
                 ) : null}
               </div>
-              {tagline(p) ? <div className="text-xs text-gray-500 mt-1">{tagline(p)}</div> : null}
+              {tagline(p) ? <div className="text-xs text-gray-500 mt-1">{say(tagline(p))}</div> : null}
             </div>
             <div className="shrink-0 flex items-center gap-2">
               {recommended ? (
@@ -591,11 +591,11 @@ export const PricingPage: React.FC = () => {
             </div>
           </div>
 
-          {desc ? <div className="text-sm text-gray-600 mt-3">{desc}</div> : null}
+          {desc ? <div className="text-sm text-gray-600 mt-3">{say(desc)}</div> : null}
 
           {included.length > 0 ? (
             <div className="mt-3 text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-2 py-1 inline-flex items-center gap-1">
-              {t('plans.includes', { items: included.map((item) => item.name).join(', ') })}
+              {t('plans.includes', { items: included.map((item) => say(item.name)).join(', ') })}
             </div>
           ) : null}
 
@@ -617,7 +617,7 @@ export const PricingPage: React.FC = () => {
                 <span className={['mt-0.5 w-5 h-5 shrink-0 rounded-full flex items-center justify-center', sister ? sister.fill : 'bg-emerald-600/10 border border-emerald-600/15'].join(' ')}>
                   <Check size={12} className={sister ? sister.ink : 'text-emerald-700'} />
                 </span>
-                <span className="leading-snug">{f}</span>
+                <span className="leading-snug">{say(f)}</span>
               </div>
             ))}
           </div>
@@ -657,8 +657,8 @@ export const PricingPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#f6f1e8] text-gray-900 relative overflow-hidden">
       <SeoHead
-        title={PRICING_TITLE}
-        description={PRICING_DESCRIPTION}
+        title={say(PRICING_TITLE)}
+        description={say(PRICING_DESCRIPTION)}
         path="/pricing"
         keywords={['Schood pricing', 'IELTS price', 'SAT price', 'TOEFL price', 'IELTS Complete', 'SAT Complete', 'TOEFL Complete', 'Noeos price', 'Kleon price', 'hiring software price']}
         schema={[
@@ -694,11 +694,11 @@ export const PricingPage: React.FC = () => {
             {selectedProduct ? (
               <div className="mt-3 text-sm text-gray-700 flex items-center gap-2">
                 <Layers size={16} className="text-gray-500 shrink-0" />
-                <span>{t('pricing.serviceLabel', { name: selectedProduct.name })}<SisterDot of={selectedSister} /></span>
+                <span>{t('pricing.serviceLabel', { name: say(selectedProduct.name) })}<SisterDot of={selectedSister} /></span>
               </div>
             ) : null}
             {selectedProduct?.description ? (
-              <div className="mt-2 text-sm text-gray-600 max-w-2xl">{selectedProduct.description}</div>
+              <div className="mt-2 text-sm text-gray-600 max-w-2xl">{say(selectedProduct.description)}</div>
             ) : null}
             {sessionChecked && !session ? (
               <div className="mt-4 text-sm text-gray-700 bg-[#f9f5ee] border border-gray-900/10 rounded-2xl p-3 max-w-2xl" data-testid="pricing-signin-hint">
@@ -886,7 +886,7 @@ export const PricingPage: React.FC = () => {
                       <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
                         <div className="min-w-0">
                           <div className="flex flex-wrap items-center gap-2">
-                            <h3 className="text-xl font-bold text-gray-900">{product.name}<SisterDot of={sisterOf(product)} /></h3>
+                            <h3 className="text-xl font-bold text-gray-900">{say(product.name)}<SisterDot of={sisterOf(product)} /></h3>
                             {isBundleProduct(product) ? (
                               <span className="text-[11px] uppercase tracking-wider font-semibold bg-amber-100 text-amber-800 border border-amber-200 rounded-full px-2 py-0.5">
                                 {t('pricing.plan.bundle')}
@@ -894,7 +894,7 @@ export const PricingPage: React.FC = () => {
                             ) : null}
                           </div>
                           <p className="text-sm text-gray-600 mt-1">
-                            {metaOf(product).short_description ?? product.description ?? t('plans.defaultServiceDesc')}
+                            {say(metaOf(product).short_description ?? product.description ?? t('plans.defaultServiceDesc'))}
                           </p>
                         </div>
                         <button

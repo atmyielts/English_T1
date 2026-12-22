@@ -47,10 +47,23 @@ export const sisterRedirectUrl = (plan: WithMetadata, returnTo: string): string 
   return sister && (returnTo.startsWith(`${sister.origin}/`) ? returnTo : sister.url);
 };
 
-/** Noeos speaks the languages Schood does, but keeps the choice on its own address, so a link carries it. */
+/** Kleon's pages that exist in every language, as in PAGES of apps/kleon/src/address.ts. */
+const KLEON_PUBLIC = /^\/(how|packs(\/(warehouse|bank|shop))?|english|prices|fairness|questions|applicants)?$/;
+
+/**
+ * The sister services speak the languages Schood does, but keep the choice on their own address, so a link carries it.
+ * Noeos reads `lang`. Kleon's public pages have an address in each language (/ru/how); its workspace follows the reader's own choice.
+ */
 export const inLanguage = (href: string, locale: string | null): string => {
-  if (!locale || !href.startsWith(SISTERS.noeos.origin)) return href;
+  if (!locale || !/^https?:\/\//i.test(href)) return href;
   const url = new URL(href);
-  url.searchParams.set('lang', locale);
-  return url.toString();
+  if (url.origin === SISTERS.noeos.origin) {
+    url.searchParams.set('lang', locale);
+    return url.toString();
+  }
+  if (url.origin === SISTERS.kleon.origin && locale !== 'en' && KLEON_PUBLIC.test(url.pathname)) {
+    url.pathname = `/${locale}${url.pathname === '/' ? '' : url.pathname}`;
+    return url.toString();
+  }
+  return href;
 };

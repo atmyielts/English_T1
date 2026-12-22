@@ -180,7 +180,7 @@ const fmt = (iso: string | null): string => {
 export const AccountPage: React.FC = () => {
   const navigate = useNavigate();
   const location = useLocation();
-  const { t } = useI18n();
+  const { t, say } = useI18n();
   const returnTo = useMemo(() => sanitizeReturnTo(new URLSearchParams(location.search).get('returnTo')), [location.search]);
   const acquisitionSessionId = useMemo(() => new URLSearchParams(location.search).get('acquisition_session_id'), [location.search]);
   const authReturnTo = useMemo(() => `${location.pathname}${location.search}`, [location.pathname, location.search]);
@@ -481,7 +481,7 @@ export const AccountPage: React.FC = () => {
                       <div key={entitlement.id} className="rounded-2xl border border-gray-900/15 bg-white p-4">
                         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                           <div>
-                            <div className="font-semibold text-gray-900">{product.name}</div>
+                            <div className="font-semibold text-gray-900">{say(product.name)}</div>
                             <div className="text-sm text-gray-600 mt-1">
                               {/* Credits, gifts, sittings and teams are kept in Schood AI: this row has no useful date. */}
                               {isSchoodAiOneOff(product) ? (
@@ -516,8 +516,8 @@ export const AccountPage: React.FC = () => {
                       <div key={product.id} className="rounded-2xl border border-gray-900/15 bg-white p-4">
                         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                           <div>
-                            <div className="font-semibold text-gray-900">{product.name}</div>
-                            <div className="text-sm text-gray-600 mt-1">{product.description ?? t('account.access.exploreService')}</div>
+                            <div className="font-semibold text-gray-900">{say(product.name)}</div>
+                            <div className="text-sm text-gray-600 mt-1">{say(product.description ?? t('account.access.exploreService'))}</div>
                           </div>
                           <button
                             type="button"
