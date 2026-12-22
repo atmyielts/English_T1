@@ -10,9 +10,7 @@
   "migrations": [
     "20261223090000_noeos_subscription.sql"
   ],
-  "edgeFunctions": [
-    "feedback-engine"
-  ],
+  "edgeFunctions": [],
   "sharedEdgeConsumers": [
     "feedback-engine"
   ],
@@ -40,6 +38,6 @@
   ],
   "rollback": {
     "frontend": "Roll the schood-noeos or schood-platform Pages project back. With the older app somebody without a plan is refused new work by the database once the migration is in; nothing they made is touched.",
-    "backend": "To open Noeos for free use again: create noeos_limits again as it stands in 20261222090100_noeos_plans.sql, and deploy the previous version of feedback-engine. Nothing people made was changed, so nothing has to be restored."
+    "backend": "To open Noeos for free use again: create noeos_limits again as it stands in 20261222090000_noeos.sql, and deploy the previous version of feedback-engine. Nothing people made was changed, so nothing has to be restored."
   }
 }

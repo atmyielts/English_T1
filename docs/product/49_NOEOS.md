@@ -390,7 +390,7 @@ The lists live in the code and tests keep them true: `src/app/ways.ts`, `src/pac
 | **Questions to AI a day, at most** | 40 | 120 | 40 each |
 | **Open links** | 20 | 100 | 20 each |
 
-- When a plan ends, everything stays. It can be opened, read, searched, downloaded and removed, and nothing can be added or changed until there is a plan again. The database holds to this too: `20261223090000_noeos_subscription.sql`.
+- When a plan ends, everything stays. It can be opened, read, searched, downloaded and removed, and nothing can be added or changed until there is a plan again. The database takes no new space, book, link or question to AI without a plan (`20261223090000_noeos_subscription.sql`). It still saves a space that is already there, because a device may hold work from before the plan ended.
 - A space somebody begins without a plan waits on their device and is on the desk once they have one.
 - Each plan is a product of its own in Schood's catalogue. If somebody holds two, the bigger one counts and both run at the same time.
 - Together: the buyer sends a link, and up to four people take a place with their own Schood account. The buyer sees the names they gave and nothing of what they learn, can take somebody out, and can make a new link. The page is `/join/<code>`.
