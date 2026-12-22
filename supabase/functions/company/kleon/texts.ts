@@ -84,9 +84,9 @@ export const TEXTS: Record<MessageKind, Record<Locale, Text>> = {
     uz: { subject: '{company} kompaniyasidagi sahifangiz', body: 'Assalomu alaykum, {name}! {company} siz uchun shaxsiy sahifa ochdi. Unda kurslaringiz, sertifikatlaringiz va ko‘nikmalaringiz bor, parol kerak emas: {link}' },
   },
   check: {
-    en: { subject: 'A few questions from {company}', body: 'Hello, {name}! {company} asks you to answer a few short questions about your work. It takes a few minutes: {link}' },
-    ru: { subject: 'Несколько вопросов от {company}', body: 'Здравствуйте, {name}! {company} просит ответить на несколько коротких вопросов о вашей работе. Это займёт несколько минут: {link}' },
-    uz: { subject: '{company} kompaniyasidan bir necha savol', body: 'Assalomu alaykum, {name}! {company} ishingiz haqida bir necha qisqa savolga javob berishingizni so‘raydi. Bu bir necha daqiqa oladi: {link}' },
+    en: { subject: 'Questions about your work: {company}', body: 'Hello, {name}! {company} asks you to answer some questions about your work. Your page says how many there are and how much time you have: {link}' },
+    ru: { subject: 'Вопросы о вашей работе: {company}', body: 'Здравствуйте, {name}! {company} просит ответить на вопросы о вашей работе. Сколько их и сколько есть времени, написано на вашей странице: {link}' },
+    uz: { subject: 'Ishingiz haqida savollar: {company}', body: 'Assalomu alaykum, {name}! {company} ishingiz haqidagi savollarga javob berishingizni so‘raydi. Nechta savol va qancha vaqt borligi sahifangizda yozilgan: {link}' },
   },
 };
 
