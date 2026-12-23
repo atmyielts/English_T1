@@ -1,6 +1,7 @@
 import type { Plan } from './templates';
 import { useSyncExternalStore } from 'react';
 import type { Attempt, Idea, Kind, Question } from './learn';
+import type { Brought } from './brought';
 import { arrive, ask, getPass } from './pass';
 import { example } from './sample';
 import { speaking } from './say';
@@ -12,7 +13,7 @@ export type Block =
   | { id: string; type: 'idea'; idea: string }
   | { id: string; type: 'quote'; text: string; source: string }
   | { id: string; type: 'tool'; tool: string; data: Record<string, any>; /** What a person does in it counts for this idea. */ idea?: string };
-export type Page = { id: string; title: string; blocks: Block[]; done?: boolean; /** The part of a source this page was made from. */ read?: { source: string; part: number }; /** The stage of the way it belongs to. */ stage?: number };
+export type Page = { id: string; title: string; blocks: Block[]; done?: boolean; /** The part of a source this page was made from. */ read?: { source: string; part: number }; /** The stage of the way it belongs to. */ stage?: number; /** The person's own work from another service. It is never given to anybody. */ own?: boolean };
 export type Source = { id: string; title: string; kind: 'text' | 'pdf' | 'film'; text: string; film?: string; credit?: { name: string; url: string }; added: number };
 /** The person's own way of practising: how many, what goes in, and how it is asked. */
 export type Habits = { count?: number; /** Stops when this long has passed. */ minutes?: number; from?: 'mixed' | 'slips' | 'fading' | 'ideas' | 'page'; ideas?: string[]; page?: string; how?: Kind; hints?: false; sure?: false; /** When a wrong one comes back: at once, or not before tomorrow. Otherwise at the end. */ back?: 'now' | 'tomorrow' };
@@ -33,6 +34,8 @@ export type Space = {
   to?: string;
   /** A copy from somebody's link: who the course came from. */
   from?: string;
+  /** What came from other Schood services. */
+  brought?: Brought[];
 };
 /** How a space stands with the person's account. */
 export type Kept = 'device' | 'saving' | 'saved' | 'full' | 'waiting';
@@ -126,8 +129,8 @@ export const receive = (spaces: Space[], gone: string[] = []) => { const by = ne
 export const mark = (kept: Record<string, Kept>) => { if (Object.entries(kept).every(([k, v]) => state.kept[k] === v)) return; state = { ...state, kept: { ...state.kept, ...kept } }; tell(); };
 
 // Undo remembers what a page was made of. What somebody has shown they know is never undone.
-type Step = Pick<Space, 'title' | 'pages' | 'ideas' | 'questions'>; type Past = { back: Step[]; ahead: Step[]; at: number };
-const past = new Map<string, Past>(), step = (s: Space): Step => ({ title: s.title, pages: s.pages, ideas: s.ideas, questions: s.questions });
+type Step = Pick<Space, 'title' | 'pages' | 'ideas' | 'questions' | 'brought'>; type Past = { back: Step[]; ahead: Step[]; at: number };
+const past = new Map<string, Past>(), step = (s: Space): Step => ({ title: s.title, pages: s.pages, ideas: s.ideas, questions: s.questions, brought: s.brought });
 export const change = (sid: string, f: (s: Space) => Partial<Space>) => {
   const was = getSpace(sid); if (!was || !may(was)) return; const c = f(was);
   if ('pages' in c || 'ideas' in c || 'questions' in c || 'title' in c) { const p = past.get(sid) ?? { back: [], ahead: [], at: 0 }, now = Date.now(); const size = (l?: Page[]) => l?.reduce((n, x) => n + x.blocks.length + 1, 0), whole = (c.pages && size(c.pages) !== size(was.pages)) || (c.ideas && c.ideas.length !== was.ideas.length); if (whole || now - p.at > 700 || !p.back.length) p.back = [...p.back.slice(-99), step(was)]; past.set(sid, { back: p.back, ahead: [], at: now }); }

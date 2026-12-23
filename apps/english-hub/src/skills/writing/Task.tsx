@@ -193,7 +193,7 @@ export const WritingTask = () => {
           {comparison ? <div className="en-stack" style={{ gap: '.4rem' }}>{comparison}</div> : null}
           {serverPrevious ? <RevisionCompare previous={serverPrevious} text={submittedText} feedback={result.feedback} revision={result.revision} /> : null}
           <YourWordsResult suggested={yourWords} used={result.your_words_used ?? []} />
-          <FeedbackDetail feedback={result.feedback} text={submittedText} saveLabel={prompt?.title ?? null} />
+          <FeedbackDetail feedback={result.feedback} text={submittedText} saveLabel={prompt?.title ?? null} attemptId={result.attempt_id} />
           {prompt?.level === 'A2' && result.attempt_id ? <TransferLink attemptId={result.attempt_id} /> : null}
           <ModelAnswer slug={slug} />
           <RubricHistory compact />

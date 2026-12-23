@@ -2,6 +2,7 @@
 import { chapters } from './frames';
 import { blank, fromLines } from './blocks';
 import { cloud } from '../account';
+import { shareable } from '../brought';
 import { t } from '../say';
 import { id, type Page, type Source, type Space } from '../store';
 
@@ -25,8 +26,9 @@ const NOISE = (_: string, v: unknown) => (v instanceof Blob ? undefined : v);
 export const whole = (s: Space) => JSON.stringify({ noeos: 1, space: s }, NOISE);
 export const names = (s: Space) => clean(s.title);
 
-/** The course without the person: no answers, no dates, no recordings, and no books, which belong to their authors. */
-export const course = (s: Space) => ({ title: s.title, way: s.way, plan: s.plan, minutes: s.minutes, pages: s.pages.map(({ done: _, read: __, ...p }) => ({ ...p, blocks: p.blocks.map((b) => (b.type === 'tool' && Array.isArray(b.data.takes) ? { ...b, data: { ...b.data, takes: [] } } : b.type === 'todo' ? { ...b, done: false } : b)) })), ideas: s.ideas.map(({ likely: _, ...i }) => i), questions: s.questions });
+/** The course without the person: no answers, no dates, no recordings, no books, which belong to their authors,
+    and nothing that was brought from another service. */
+export const course = (s: Space) => { const x = shareable(s); return { title: s.title, way: s.way, plan: s.plan, minutes: s.minutes, pages: x.pages.map(({ done: _, read: __, ...p }) => ({ ...p, blocks: p.blocks.map((b) => (b.type === 'tool' && Array.isArray(b.data.takes) ? { ...b, data: { ...b.data, takes: [] } } : b.type === 'todo' ? { ...b, done: false } : b)) })), ideas: x.ideas.map(({ likely: _, ...i }) => i), questions: x.questions }; };
 export type Course = ReturnType<typeof course>;
 /** A course from somebody else, or a fresh start on one's own: new ids, nothing shown yet. */
 export function begin(c: Course, from?: string): Space {

@@ -3,6 +3,7 @@ import { useAi } from '../ai';
 import { AiState, FromAi, Heard, useAsk } from './ai';
 import { check, type Verdict } from '../engine/check';
 import { known, levelName, mistakes, type Attempt, type Idea, type Sure } from '../learn';
+import { sameSentence } from '../brought';
 import { attempt, change, getSpace, id, useStore, type Space } from '../store';
 import { Grow, Icon, Over } from '../parts';
 import { Depth } from '../depth';
@@ -30,7 +31,7 @@ function Written({ x, needs, before, helps, asks, onSave, onSource }: { x: Task;
   if (!looked) return <>
     <div className="ask-write"><Grow value={said} onText={setSaid} focus aria-label={t('Your answer')} placeholder={exact ? t('Your answer') : t('In your own words')} onKeyDown={(e) => { if (e.key === 'Enter' && exact) { e.preventDefault(); if (said.trim()) answer(asks ? 2 : undefined); } }} /></div>
     {hints + more.length > 0 && <ol className="hints">{help.slice(0, hints).map((h) => <li key={h}>{h}</li>)}{more.map((h) => <li key={h} className="by-ai"><small>{t('Written by AI')}</small>{h}</li>)}</ol>}<AiState h={tip} wait={t('Thinking of a hint')} />
-    {!asks ? <div className="sure"><span /><button className="btn" disabled={!said.trim()} onClick={() => answer()}>{exact ? t('Check') : t('Look at the answer')}</button></div> : <div className="sure"><span>{t('How sure are you?')}</span><div>{['Guessing', 'Fairly sure', 'Certain'].map((w, i) => <button key={w} className="btn pale" disabled={!said.trim()} onClick={() => answer((i + 1) as Sure)}>{t(w)}</button>)}</div></div>}
+    {!asks ? <div className="sure"><span /><button className="btn pale" disabled={!said.trim()} onClick={() => answer()}>{exact ? t('Check') : t('Look at the answer')}</button></div> : <div className="sure"><span>{t('How sure are you?')}</span><div>{['Guessing', 'Fairly sure', 'Certain'].map((w, i) => <button key={w} className="btn pale" disabled={!said.trim()} onClick={() => answer((i + 1) as Sure)}>{t(w)}</button>)}</div></div>}
     <div className="ask-side">{helps && hints < help.length && <button className="btn clear small" onClick={() => setHints(hints + 1)}>{hints ? t('Another hint') : t('Give me a hint')}</button>}{helps && hints >= help.length && !off && !tip.busy && !tip.bad && more.length < 3 && <button className="btn clear small" onClick={() => void tip.run({ ask: q.ask, answer: q.answer, tried: said.trim(), given: [...help, ...more] })}>{t('A hint from AI')}</button>}<button className="btn clear small" onClick={() => { setSaid(''); answer(asks ? 1 : undefined); setVerdict({ right: false }); }}>{t('I don’t know')}</button></div></>;
   const right = verdict?.right;
   return <div className="told" aria-live="polite">
@@ -45,6 +46,21 @@ function Written({ x, needs, before, helps, asks, onSave, onSource }: { x: Task;
         : <><button className="btn aqua" autoFocus onClick={() => save(!!right)}>{t('Go on')}</button>{!right && !verdict.slip && said.trim() && <button className="btn clear" onClick={() => save(true)}>{t('Mine says the same')}</button>}</>}
       {verdict && !right && onSource && <button className="btn clear" onClick={onSource}>{t('Show me in the book')}</button>}</div>
   </div>;
+}
+
+/** The person's own sentence, to put right. There is often more than one good way, so a different answer is never called wrong: both stand side by side and the person decides. */
+function Repair({ x, helps, onSave }: { x: Task; helps: boolean; onSave: (a: Partial<Attempt> & { right: boolean }) => void }) {
+  const q = x.q!, was = q.was!, why = q.work && q.work.length > 1 ? q.work[0] : '', [said, setSaid] = useState(was), [hint, setHint] = useState(false), [end, setEnd] = useState<'same' | 'other' | 'left'>(), ready = !!said.trim() && !sameSentence(said, was), save = (right: boolean) => onSave({ right, helped: hint, said: end === 'left' ? undefined : said.trim() }), look = () => { if (ready) setEnd(sameSentence(said, q.answer) ? 'same' : 'other'); };
+  if (!end) return <>
+    <div className="ask-write"><Grow value={said} onText={(v) => setSaid(v.replace(/\n/g, ' '))} focus lang="en" spellCheck={false} aria-label={t('Your sentence')} onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); look(); } }} /></div>
+    {hint && <ol className="hints"><li>{why}</li></ol>}
+    <div className="sure"><span>{ready ? '' : t('Change what is wrong, then check.')}</span><button className="btn pale" disabled={!ready} onClick={look}>{t('Check')}</button></div>
+    <div className="ask-side">{helps && why && !hint && <button className="btn clear small" onClick={() => setHint(true)}>{t('Give me a hint')}</button>}<button className="btn clear small" onClick={() => setEnd('left')}>{t('I don’t know')}</button></div></>;
+  return <div className="told" aria-live="polite">
+    <div className="told-you"><span className="soft">{t('In your essay')}</span><p lang="en">{was}</p></div>{end === 'other' && <div className="told-you"><span className="soft">{t('You wrote')}</span><p lang="en">{said}</p></div>}
+    <div className={`told-answer${end === 'same' ? ' good' : ''}`}><span>{end === 'same' ? t('Right') : t('Suggested by English Writing')}</span><p lang="en">{q.answer}</p>{why && <p className="told-slip">{why}</p>}</div>
+    {end === 'other' && <p>{t('Yours is different, and that can be right too. Compare the two and decide.')}</p>}
+    <div className="told-do">{end === 'other' ? <><button className="btn aqua" autoFocus onClick={() => save(true)}>{t('Mine is right too')}</button><button className="btn pale" onClick={() => save(false)}>{t('Not quite')}</button></> : <button className="btn aqua" autoFocus onClick={() => save(end === 'same')}>{t('Go on')}</button>}</div></div>;
 }
 
 /** For a slip no rule knows: the thought that probably led to it. */
@@ -76,6 +92,7 @@ export function Practice({ sid, want, onClose, onSource }: { sid: string; want: 
         extra={(d) => <>{!d.right && !d.slip && !!d.said && <Thought ask={p.ask} answer={p.answer} said={d.said} />}{needs[0] ? <p className="soft">{t('This stands on {idea}: {text}', { idea: needs[0].name, text: needs[0].text })}</p> : null}</>} />}
       {h.hints === false && !done && <div className="ask-side"><button className="btn clear small" onClick={() => { const d: Done = { right: false, said: '', helped: true }; setDone(d); setGave(true); keep(d, p.ask, p.answer); }}>{t('I don’t know')}</button></div>}
       {done && want.mode === 'mixed' && <p className="soft ask-was">{t('This was {idea}.', { idea: it.idea.name })}</p>}</div>
+      : now.q!.was ? <div className="ask" key={n}><p className="soft">{it.why}</p><h2>{t('Put your own sentence right.')}</h2><Repair key={`${n} ${now.q!.id}`} x={now} helps={h.hints !== false} onSave={(a) => { keep(a, now.q!.ask, now.q!.answer); on(); }} /></div>
       : <div className="ask" key={n}><p className="soft">{it.why}</p><Asked text={now.q!.ask} /><Written x={now} helps={h.hints !== false} asks={h.sure !== false} before={mistakes(s.attempts, s.ideas).filter((m) => !m.id.startsWith('idea:')).slice(0, 12).map((m) => ({ id: m.id, says: m.says }))} needs={needs.map((i) => i.text)} onSave={(a) => { keep(a, now.q!.ask, now.q!.answer); on(); }} onSource={onSource && (() => onSource(it.idea))} /></div>}
   </Frame>{shape && <Options s={s} own={own} onClose={shaped} />}</>;
 }

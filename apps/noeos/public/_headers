@@ -24,6 +24,17 @@
   X-Robots-Tag: noindex
   Referrer-Policy: no-referrer
 
+/take
+  X-Robots-Tag: noindex
+  ! Referrer-Policy
+  Referrer-Policy: no-referrer
+
+# English Writing asks for this before it shows “Take to Noeos”.
+/take.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+  X-Robots-Tag: noindex
+
 /join/*
   X-Robots-Tag: noindex
   ! Referrer-Policy
