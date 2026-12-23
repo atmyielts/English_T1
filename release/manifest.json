@@ -1,30 +1,51 @@
 {
   "schemaVersion": 1,
-  "releaseId": "kleon-after-hire",
+  "releaseId": "close-inventory-gaps-dec23",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "kleon",
     "platform"
   ],
-  "migrations": [],
-  "edgeFunctions": [],
+  "migrations": [
+    "20261228090000_hide_placeholder_exam_content.sql",
+    "20261228091000_turn_on_today_and_telegram_daily.sql"
+  ],
+  "edgeFunctions": [
+    "corporate-assessment"
+  ],
   "sharedEdgeConsumers": [],
-  "workers": [],
-  "requiredSecrets": [],
+  "workers": [
+    "assessment-grading",
+    "schood-bot"
+  ],
+  "requiredSecrets": [
+    "SITE_URL"
+  ],
   "rolloutOrder": [
     "pages",
-    "verify:kleon-after-hire"
+    "migration:20261228090000_hide_placeholder_exam_content.sql",
+    "migration:20261228091000_turn_on_today_and_telegram_daily.sql",
+    "secret:SITE_URL",
+    "function:corporate-assessment",
+    "worker:assessment-grading",
+    "worker:schood-bot",
+    "verify:close-inventory-gaps-dec23"
   ],
   "manualFollowUps": [
-    "Only after the kleon-knowledge release is complete: the page describes the handbook and the practice conversations, and it must not promise something that is not on yet.",
-    "A native speaker reads the Russian and Uzbek in apps/kleon/src/i18n/after.ts."
+    "Already in production on 2026-12-23, before this merge: migrations 20261218090000, 20261219100000 and 20261219200000; functions platform-settings, student-center, telegram-app, hub and sat-practice from main; the assessment-grading Worker with its two queues (schood-assessment-grading, schood-assessment-grading-dlq) and ASSESSMENT_GRADING_SECRET set on both sides.",
+    "After Pages, run supabase db push --linked from an isolated migration history whose dry run lists only this release's two files. Keep the nine #220 payment migrations, 20261219300000 and 20261219400000 out of it.",
+    "SITE_URL has a default (https://schood.online) in corporate-assessment and is not set in production; leave it, or: supabase secrets set SITE_URL=https://schood.online.",
+    "Then supabase functions deploy corporate-assessment. It stops creating tests and invitations (410) and still lists stored ones.",
+    "Worker assessment-grading: already deployed with this configuration (wrangler deploy --env production). Worker schood-bot: wrangler deploy in workers/schood-bot. /help offers the Schood AI commands only once SCHOOD_AI_SERVICE_SECRET is set on the bot; that secret is not part of this release."
   ],
   "verification": [
-    "https://kleon.schood.online/team opens in three languages and is in the menu and the sitemap."
+    "SAT and TOEFL simulators no longer list the three early tests each or the old practice banks; the 125 SAT mocks and the 2026 TOEFL content are unchanged.",
+    "/student-center shows the Today list and the study tools; the home page footer opens /courses and /marketplace.",
+    "/corporate-assessment and /corporate-test?invite=x explain the move and open company.schood.online.",
+    "The bot answers /help and /start; the grading Worker logs assessment.grading.dispatch every minute with no error."
   ],
   "rollback": {
-    "frontend": "Roll the schood-kleon Pages project back to the deployment before.",
-    "backend": "Nothing to roll back."
+    "frontend": "Roll the schood-platform Pages project back to the previous deployment.",
+    "backend": "Placeholder tests: set is_active = true on the ten ids in the migration. Today and Telegram switches: turn them off in Admin settings. Bot: wrangler rollback to version 41a13454. Function: redeploy corporate-assessment from the previous main commit."
   }
 }

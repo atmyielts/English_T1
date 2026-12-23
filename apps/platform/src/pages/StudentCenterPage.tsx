@@ -13,6 +13,8 @@ import {
   LayoutDashboard,
   Menu,
   MessageSquareText,
+  Mic,
+  PenLine,
   RefreshCw,
   Route,
 } from 'lucide-react';
@@ -24,6 +26,15 @@ import { TodayPanel } from './TodayPanel';
 import './StudentCenterPage.css';
 
 const CACHE_TTL_MS = 10 * 60_000;
+
+// Pages that work on their own and had no link anywhere.
+const STUDY_TOOLS = [
+  { key: 'path', to: '/learning-path', icon: Route },
+  { key: 'vocab', to: '/vocab-drill', icon: BookOpen },
+  { key: 'write', to: '/writing-tutor', icon: PenLine },
+  { key: 'speak', to: '/speaking-coach', icon: Mic },
+  { key: 'peer', to: '/peer-review', icon: MessageSquareText },
+] as const;
 
 const isExternal = (href: string): boolean => /^https?:\/\//i.test(href);
 
@@ -168,6 +179,7 @@ export const StudentCenterPage: React.FC = () => {
         <nav aria-label={t('studentCenter.sections')}>
           <a href="#today">{t('studentCenter.nav.today')}</a>
           <a href="#learning">{t('studentCenter.nav.learning')}</a>
+          <a href="#tools">{t('studentCenter.nav.tools')}</a>
           <a href="#calendar">{t('studentCenter.nav.calendar')}</a>
           <a href="#progress">{t('studentCenter.nav.progress')}</a>
           <a href="#access">{t('studentCenter.nav.access')}</a>
@@ -181,6 +193,7 @@ export const StudentCenterPage: React.FC = () => {
           <nav aria-label={t('studentCenter.sections')}>
             <a href="#today"><LayoutDashboard size={17} />{t('studentCenter.nav.today')}</a>
             <a href="#learning"><BookOpen size={17} />{t('studentCenter.nav.learning')}</a>
+            <a href="#tools"><PenLine size={17} />{t('studentCenter.nav.tools')}</a>
             <a href="#calendar"><CalendarDays size={17} />{t('studentCenter.nav.calendar')}</a>
             <a href="#progress"><Route size={17} />{t('studentCenter.nav.progress')}</a>
             <a href="#access"><CreditCard size={17} />{t('studentCenter.nav.access')}</a>
@@ -258,6 +271,24 @@ export const StudentCenterPage: React.FC = () => {
               {!loading && (dashboard?.services.length ?? 0) === 0 ? (
                 <div className="student-center__empty"><BookOpen size={28} /><div><h3>{t('studentCenter.learning.emptyTitle')}</h3><p>{t('studentCenter.learning.emptyBody')}</p></div><Link to="/plans">{t('studentCenter.learning.explore')}</Link></div>
               ) : null}
+            </div>
+          </section>
+
+          <section className="student-center__learning" id="tools" aria-labelledby="tools-title">
+            <div className="student-center__section-heading">
+              <div><span>{t('studentCenter.tools.eyebrow')}</span><h2 id="tools-title">{t('studentCenter.tools.title')}</h2></div>
+              <p>{t('studentCenter.tools.note')}</p>
+            </div>
+            <div className="student-center__service-list">
+              {STUDY_TOOLS.map(({ key, to, icon: Icon }) => (
+                <article key={key}>
+                  <div className="student-center__service-icon" aria-hidden><Icon size={20} /></div>
+                  <div><h3>{t(`studentCenter.tools.${key}.title`)}</h3><small>{t(`studentCenter.tools.${key}.body`)}</small></div>
+                  <Link to={to} className="student-center__button" aria-label={`${t('studentCenter.open')} ${t(`studentCenter.tools.${key}.title`)}`}>
+                    {t('studentCenter.open')} <ArrowRight size={15} aria-hidden />
+                  </Link>
+                </article>
+              ))}
             </div>
           </section>
         </div>

@@ -37,6 +37,7 @@ dead_letter_queue = "schood-assessment-grading-dlq-staging"
 name = "schood-assessment-grading"
 workers_dev = false
 [env.production.vars]
+SUPABASE_URL = "https://bbjawctnqrufvnesdsel.supabase.co"
 GRADING_BATCH_LIMIT = "200"
 [env.production.triggers]
 crons = ["* * * * *"]
