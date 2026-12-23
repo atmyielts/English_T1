@@ -186,3 +186,11 @@ Deno.test('worker: the setup calls ask Telegram for exactly what the coach uses,
   assert(fits(ANY_PROFILE.name, 64) && fits(ANY_PROFILE.tagline, 120) && fits(ANY_PROFILE.description, 512), 'nothing is cut');
   assert(ANY_PROFILE.commands.every((command) => /^[a-z0-9_]{1,32}$/.test(command.command) && fits(command.description, 256)), 'commands');
 });
+
+Deno.test('the profile photo goes up as a JPG file, the way Telegram asks for it', async () => {
+  const { photoForm } = await import('../scripts/setup-webhooks.ts');
+  const form = photoForm(new Uint8Array([0xff, 0xd8, 0xff]));
+  const file = form.get('file') as File;
+  equal(form.get('photo'), '{"type":"static","photo":"attach://file"}', 'the photo points at the upload');
+  equal(`${file.name} ${file.type} ${file.size}`, 'photo.jpg image/jpeg 3', 'the upload is the JPG');
+});

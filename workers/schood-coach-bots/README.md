@@ -139,3 +139,10 @@ tokens in and 100 to 400 out. The only model whose price is in the repo is the f
 
 `scripts/schood-coach-any-dev.ts` runs the function with memory stores and a fake model, for the
 Mini App. Never run `wrangler deploy` for a `schood-*` project from a laptop.
+
+## Pictures
+
+`profile/photo.jpg` is the bot's photo and `profile/welcome.png` the picture in an empty chat;
+`scripts/make-profile-pictures.py` draws both from `brand-materials`. `setup-webhooks.ts --apply`
+sets the photo with everything else; `scripts/set-coach-photo.ps1` sets only the photo. Telegram
+has no API for the welcome picture: BotFather, `/mybots`, Edit Bot, Edit Description Picture.
