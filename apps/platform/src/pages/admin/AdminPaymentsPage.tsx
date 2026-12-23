@@ -165,7 +165,7 @@ export const AdminPaymentsPage: React.FC = () => {
                 </div>
               </div>
               <div className="text-sm">
-                {p.amount} {p.currency}
+                {p.provider === 'tribute' ? (p.amount / 100).toFixed(2) : p.amount} {p.currency}
               </div>
               <div className="text-xs text-gray-500">
                 <div>{p.tenants?.name ?? p.tenant_id ?? 'No academy'}</div>

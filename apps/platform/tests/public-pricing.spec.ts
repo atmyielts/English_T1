@@ -533,3 +533,58 @@ test('Kleon has its own page and a card on the front page', async ({ page }) => 
   await expect(page.locator('#services').getByRole('button', { name: 'See prices' })).toHaveCount(1);
   await expect(page.locator('#services a[href="/kleon"]')).toHaveCount(1);
 });
+
+// --- Tribute, the second way to pay, for cards from other countries ---
+const tributeOffer = { offered: true, web_link: 'https://web.tribute.tg/p/test', amount: 299, currency: 'EUR', telegram_connected: false, email: 'buyer@example.com', last_paid_at: null as string | null };
+const tributePage = async (page: Page, offer: Record<string, unknown> | null, locale = 'en') => {
+  await mockShop(page, [], { locale });
+  await page.addInitScript((value) => localStorage.setItem('schood.locale', value), locale);
+  const now = { offer };
+  await page.route('**/functions/v1/tspay/tribute/checkout*', (route) => (now.offer ? route.fulfill({ json: now.offer }) : route.fulfill({ status: 503, json: {} })));
+  const ordinary = plans.find((row) => row.product_id === P.ieltsComplete)!;
+  await page.goto(`/checkout?${new URLSearchParams({ plan_id: ordinary.id, product: 'ielts-complete', returnTo: '/account' })}`);
+  return now;
+};
+
+for (const [locale, title, pay] of [
+  ['en', 'Paying with a card from another country?', /Pay €2\.99 with Tribute/],
+  ['ru', 'Платите картой другой страны?', /Оплатить 2,99\s€ через Tribute/],
+  ['uz', 'Kartangiz boshqa davlatnikimi?', /Tribute orqali .*2,99.* to‘lash/],
+] as [string, string, RegExp][]) {
+  test(`Tribute stands beside Click in ${locale} and names the e-mail to use`, async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 900 });
+    await tributePage(page, tributeOffer, locale);
+    const box = page.getByRole('region', { name: title });
+    await expect(box).toContainText('buyer@example.com');
+    await expect(box.getByRole('link', { name: pay })).toHaveAttribute('href', 'https://web.tribute.tg/p/test');
+    expect(await noHorizontalOverflow(page)).toBe(true);
+    if (process.env.TRIBUTE_SHOTS) await box.screenshot({ path: `${process.env.TRIBUTE_SHOTS}/tribute-${locale}.png` });
+  });
+}
+
+test('without a Tribute offer, or when Tribute cannot be reached, checkout is Click alone', async ({ page }) => {
+  for (const offer of [{ offered: false, last_paid_at: null }, null]) {
+    await tributePage(page, offer);
+    await expect(page.getByRole('button', { name: 'Create payment link and continue' })).toBeEnabled();
+    await expect(page.getByText('Tribute')).toHaveCount(0);
+  }
+});
+
+test('a Tribute payment moves the buyer on by itself; an older one does not', async ({ page, context }) => {
+  await context.route('https://web.tribute.tg/**', (route) => route.fulfill({ contentType: 'text/html', body: 'Tribute' }));
+  const before = { ...tributeOffer, last_paid_at: '2026-11-01T00:00:00Z' };
+  const now = await tributePage(page, before);
+  const [tribute] = await Promise.all([context.waitForEvent('page'), page.getByRole('link', { name: /with Tribute/ }).click()]);
+  await tribute.close();
+  await expect(page.getByRole('status').filter({ hasText: 'Waiting for your payment' })).toBeVisible();
+  await page.waitForTimeout(7000);
+  await expect(page).toHaveURL(/\/checkout\?/);
+  now.offer = { ...before, last_paid_at: '2026-12-23T00:00:00Z' };
+  await expect(page).toHaveURL(/\/account/, { timeout: 15_000 });
+});
+
+test('a buyer Tribute could not recognise is asked to connect Telegram first', async ({ page }) => {
+  await tributePage(page, { ...tributeOffer, email: null });
+  await expect(page.getByRole('link', { name: 'Connect Telegram' })).toHaveAttribute('href', '/account?telegram=link');
+  await expect(page.getByRole('link', { name: /with Tribute/ })).toHaveCount(0);
+});

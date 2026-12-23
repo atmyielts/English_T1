@@ -1,0 +1,28 @@
+# Tribute, the second way to pay
+
+Click takes cards from Uzbekistan. Tribute (tribute.tg) takes cards from other countries and stands beside Click on `/checkout`. Click is unchanged.
+
+## How a payment becomes access
+1. `/checkout` asks `GET /functions/v1/tspay/tribute/checkout?plan_id=…`. The Tribute box appears only when the plan has an active row in `tribute_products` and `TRIBUTE_API_KEY` is set.
+2. The buyer pays on Tribute, signed in with their Schood e-mail or from the Telegram account connected to Schood. Tribute accepts no order number from us, so that is how a payment finds its owner.
+3. Tribute calls `POST /functions/v1/tspay/tribute/webhook`. The signature (`trbt-signature`, HMAC-SHA256 of the body with the API key) is checked before anything is read.
+4. `tribute_record` writes the payment and switches the plan on in one transaction. The same payment repeated changes nothing.
+5. `/checkout` asks again every few seconds and moves the buyer on.
+
+A payment nobody can be matched to stays in `tribute_purchases` with `state = 'waiting'`; `waiting_for` says why: `account` (settles by itself once the buyer connects that Telegram and opens the checkout), `product` (the product has no row yet) or `review` (a person must look).
+
+The code lives in the retired `tspay` function because the project is at its limit of 100 Edge Functions.
+
+## Adding a plan
+1. In Telegram, send @tribute the product's description and choose "Create product". Set the price and allow cards.
+2. When Tribute has approved it, add the row (amount in cents or kopecks):
+   `insert into tribute_products (product_id, plan_id, amount, currency, web_link, is_active) values (…, true);`
+3. Price in `tribute_products` is only what the page shows. Tribute charges its own price, so change both.
+
+Not sold here: centre plans (`institution_service`, they need an owner's or admin's rights) and Schood AI (it gives access only for the sources in `GRANTING_SOURCES`).
+
+## Money
+Amounts are in the smallest unit (299 = 2.99) and `payments.metadata.amount_unit` is `minor`. The admin dashboard counts these payments but leaves them out of the so'm revenue. Coupons, credit and referrals do not apply. A refund made in Tribute takes back only the days that payment gave.
+
+## Switching it off
+One plan: `update tribute_products set is_active = false where …`. All of it: remove the secret `TRIBUTE_API_KEY`; note that payments already under way are then refused with 503, and Tribute retries them for about a day.

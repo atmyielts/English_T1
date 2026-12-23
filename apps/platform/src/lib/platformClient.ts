@@ -1609,6 +1609,26 @@ export const clickReadiness = async (accessToken: string): Promise<ClickReadines
   return (await res.json()) as ClickReadinessResponse;
 };
 
+export type TributeOffer = {
+  offered: boolean;
+  web_link?: string;
+  amount?: number;
+  currency?: string;
+  telegram_connected?: boolean;
+  email?: string | null;
+  last_paid_at: string | null;
+};
+
+// Tribute, the second way to pay. Its server part lives in the retired TsPay function.
+export const tributeCheckout = async (accessToken: string, planId: string): Promise<TributeOffer> => {
+  const res = await fetch(`${edgeBase}/tspay/tribute/checkout?plan_id=${encodeURIComponent(planId)}`, {
+    method: 'GET',
+    headers: apiHeaders(accessToken),
+  });
+  if (!res.ok) throw new Error(`GET /tribute/checkout failed (${res.status})`);
+  return (await res.json()) as TributeOffer;
+};
+
 export type ScoreSessionResponse = {
   evaluation: unknown;
   session?: {
