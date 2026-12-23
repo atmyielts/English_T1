@@ -25,6 +25,8 @@ export interface AreaRoute {
   feature?: string;
   /** Open without signing in (landing pages, shared certificates). */
   public?: boolean;
+  /** Brings its own frame: no header, menu or footer (an app shown inside Telegram). */
+  bare?: boolean;
   /** Full-bleed focus mode (dark navy) for editors and quiz screens. */
   focus?: boolean;
 }

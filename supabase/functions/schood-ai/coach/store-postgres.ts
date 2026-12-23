@@ -247,6 +247,10 @@ export function createPostgresCoachStore(db: CoachDatabase): CoachStore {
       check(await db.from('coach_scripts').delete().eq('user_id', userId).eq('pack', pack));
       return removed?.length ?? 0;
     },
+    async removeCard(userId, pack, cardId) {
+      const rows = check(await db.from('coach_cards').delete().eq('user_id', userId).eq('pack', pack).eq('card_id', cardId).select('card_id')) as Row[];
+      return (rows ?? []).length > 0;
+    },
     async eraseActivity(userId, pack, activityId) {
       // Turns and polls go with their session (on delete cascade).
       const removed = check(await db.from('coach_sessions').delete().eq('user_id', userId).eq('pack', pack).eq('activity_id', activityId).select('id')) as Row[];

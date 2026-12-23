@@ -151,6 +151,7 @@ export function createMemoryCoachStore(options: { now?: () => Date; chatIdOf?: (
       for (const [key, row] of scripts) if (row.userId === userId && row.pack === pack) scripts.delete(key);
       return count;
     },
+    removeCard: (userId, pack, cardId) => Promise.resolve(cards.delete(`${userId}:${pack}:${cardId}`)),
     async eraseActivity(userId, pack, activityId) {
       let count = 0;
       for (const [key, row] of sessions) {

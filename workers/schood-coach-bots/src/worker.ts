@@ -308,21 +308,21 @@ export function createWorker(deps: WorkerDeps) {
     if (request.method !== 'POST') return reply(405, { code: 'method_not_allowed' });
     const body = await request.json().catch(() => ({})) as { pack?: string; init_data?: string };
     const initData = typeof body.init_data === 'string' ? body.init_data.slice(0, 12000) : '';
-    const named = typeof body.pack === 'string' && body.pack ? packs.get(body.pack) : undefined;
-    if (!initData || (body.pack && (!named || !active(named.manifest.id)))) return reply(400, { code: 'invalid_request' });
+    const named = typeof body.pack === 'string' && body.pack ? body.pack : undefined;
+    if (!initData || (body.pack && (!named || !active(named)))) return reply(400, { code: 'invalid_request' });
     // Checked with the coach bot's own token: data signed for another bot never passes. A page that
     // names no coach (/coach) is matched to the bot whose token verifies it.
     const nowSeconds = Math.floor((deps.now?.() ?? new Date()).getTime() / 1000);
-    let pack: CoachPack | undefined, identity: Awaited<ReturnType<typeof validateTelegramInitData>> | undefined;
-    for (const candidate of named ? [named] : [...packs.values()].filter((entry) => active(entry.manifest.id))) {
-      try { identity = await validateTelegramInitData(initData, tokenOf(candidate.manifest.id)!, { maxAgeSeconds: 86_400, nowSeconds }); pack = candidate; break; } catch { /* the next bot */ }
+    let pack: string | undefined, identity: Awaited<ReturnType<typeof validateTelegramInitData>> | undefined;
+    for (const candidate of named ? [named] : ids()) {
+      try { identity = await validateTelegramInitData(initData, tokenOf(candidate)!, { maxAgeSeconds: 86_400, nowSeconds }); pack = candidate; break; } catch { /* the next bot */ }
     }
     if (!pack || !identity) return reply(401, { code: 'telegram_invalid' });
     const linked = await linkedUser(identity.telegram_user_id);
-    if (!linked.userId) return reply(200, { linked: false, pack: pack.manifest.id, link_url: linkUrl(pack.manifest.id) });
-    const result = await relay<{ session?: unknown; code?: string }>('miniapp-session', linked.userId, identity.telegram_user_id, { pack: pack.manifest.id, init_data: initData });
+    if (!linked.userId) return reply(200, { linked: false, pack, link_url: linkUrl(pack) });
+    const result = await relay<{ session?: unknown; code?: string }>('miniapp-session', linked.userId, identity.telegram_user_id, { pack, init_data: initData });
     if (result.status !== 200 || !result.data?.session) return reply(result.status === 200 ? 502 : result.status, { code: result.data?.code ?? 'session_unavailable' });
-    return reply(200, { linked: true, pack: pack.manifest.id, session: result.data.session });
+    return reply(200, { linked: true, pack, session: result.data.session });
   }
 
   // --- each bot's profile, once per isolate ------------------------------------------------------------------
@@ -330,9 +330,9 @@ export function createWorker(deps: WorkerDeps) {
   const profiled = new Set<string>();
   async function profileSync(budget: number): Promise<number> {
     let used = 0;
-    for (const id of packs.keys()) {
-      const token = tokenOf(id);
-      if (!token || profiled.has(id) || used + 3 > budget) continue;
+    for (const id of ids()) {
+      const token = tokenOf(id)!;
+      if (profiled.has(id) || used + 3 > budget) continue;
       profiled.add(id);
       const api = telegram(token, deps.fetch);
       used += 2;

@@ -1,5 +1,6 @@
 // coach text in English. Keys start with `coach.`; uz.ts and ru.ts must have the same keys.
 export const en = {
+  'coach.one.title': 'Schood Coach',
   'coach.nav': 'Coaches',
   'coach.eyebrow': 'Schood Coaches',
   'coach.tabs': 'Coach sections',

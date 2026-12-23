@@ -1,5 +1,6 @@
 // Every coach page, in one chunk loaded on the first visit to /coach (routes.tsx):
 // one request for the Mini App, and nothing in the main bundle.
+export { CoachOne } from '../one/App.tsx';
 export { CoachHome } from './Home.tsx';
 export { CoachDashboard } from './Dashboard.tsx';
 export { CoachReport } from './Report.tsx';

@@ -1,6 +1,7 @@
 import type { CoachKey } from './en.ts';
 
 export const ru: Record<CoachKey, string> = {
+  'coach.one.title': 'Schood Coach',
   'coach.nav': 'Коучи',
   'coach.eyebrow': 'Коучи Schood',
   'coach.tabs': 'Разделы коуча',

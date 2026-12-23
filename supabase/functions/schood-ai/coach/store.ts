@@ -168,6 +168,7 @@ export interface CoachStore {
   dueCards(userId: string, pack: string, now: string, limit: number): Promise<CardState[]>;
   countDue(userId: string, pack: string, now: string): Promise<number>;
   saveCard(userId: string, pack: string, card: CardState): Promise<void>;
+  removeCard(userId: string, pack: string, cardId: string): Promise<boolean>;
   /** Card reviews since a time, for reports: learner turns of kind `card` with `metrics.correct`. */
   cardReviews(userId: string, pack: string, since: string): Promise<{ at: string; correct: boolean }[]>;
 

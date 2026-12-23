@@ -117,7 +117,10 @@ Deno.test('material: a long text, a file and a Wikipedia link are kept free of c
   await t.s.user.document('any', CHAT, 'notes.txt', 'text/plain', 'My notes about leaves and roots.');
   ok(all(t.s.fresh()).includes('“notes”'), 'a text file is read');
   await t.s.user.document('any', CHAT, 'book.pdf', 'application/pdf', '%PDF');
-  ok(all(t.s.fresh()).includes('cannot read this kind of file'), 'a PDF is not, and it says so');
+  {
+    const out = t.s.fresh();
+    ok(all(out).includes('cannot open this file in the chat') && t.s.buttons(out).some((button) => button.web_app?.url.endsWith('/coach/any/add')), 'a PDF is not, and it says where to add it');
+  }
   await t.tap(`dy:${subject.id}`);
   equal(t.s.coach.inspect.sessions.size, 0, 'removed with the subject');
 });

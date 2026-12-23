@@ -15,6 +15,7 @@ import { dueDeliveries, recordDelivered, type DeliveryDeps } from './delivery.ts
 import { handleUpdate } from './engine.ts';
 import { handleOne } from './one/engine.ts';
 import { quizSent } from './one/quiz.ts';
+import { oneRoutes } from './one/web.ts';
 import { openMistakes, percentileOf, pollSent, spokenScript } from './flows/quiz.ts';
 import { buildScript } from './flows/script.ts';
 import { setReminders } from './flows/onboard.ts';
@@ -71,6 +72,7 @@ export function coachRoutes(): Record<string, RouteHandler> {
   });
 
   return {
+    ...oneRoutes(runtime),
     // --- the worker ----------------------------------------------------------------------------------------
     update: {
       service: true,
@@ -173,9 +175,9 @@ export function coachRoutes(): Record<string, RouteHandler> {
       async POST(ctx) {
         workerOnly(ctx);
         const body = record(await ctx.body());
-        const { rt, pack } = packOf(ctx, body.pack);
+        const rt = runtime(ctx), id = body.pack === ANY ? ANY : packOf(ctx, body.pack).pack.manifest.id;
         const initData = text(body.init_data, 'init_data', { max: 12000 });
-        const botId = rt.config.bots[pack.manifest.id]?.id;
+        const botId = rt.config.bots[id]?.id;
         if (!botId) throw new SchoodAIError('coach_not_configured', 'This coach bot is not set up yet.', 503);
         let identity;
         try {

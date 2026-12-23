@@ -73,6 +73,8 @@ export function App() {
   useEffect(() => { document.title = `${route ? t(route.title) : t('notFound.title')} · Schood AI`; }, [route, t]);
 
   if (session.status === 'unconfigured') return <PublicShell><Card><h1 className="m-0 font-display text-2xl font-bold">{t('app.title')}</h1><p className="mb-0 mt-2 text-sm text-gray-700">{t('app.notConfigured')}</p></Card></PublicShell>;
+  // A bare page shows its own loading and sign-in, and needs no workspace.
+  if (route && 'bare' in route && route.bare) return <Suspense fallback={null}><route.component params={params}/></Suspense>;
   if (session.status === 'loading') return <PublicShell><LoadingState label={t('app.loading')}/></PublicShell>;
   const loading = <LoadingState label={t('app.loading')}/>;
   if (session.status === 'signed_out') {

@@ -43,7 +43,7 @@ export function setupCalls(coach: CoachPack | Profile, webhookSecret: string, op
     calls.push({ method: 'setMyDescription', body: { description: pick(profile.description, locale).slice(0, 512), ...scope } });
     calls.push({ method: 'setMyShortDescription', body: { short_description: pick(profile.tagline, locale).slice(0, 120), ...scope } });
   }
-  calls.push({ method: 'setChatMenuButton', body: { menu_button: id === ANY ? { type: 'commands' } : { type: 'web_app', text: MENU_BUTTON_TEXT, web_app: { url: `${app}/coach/${id}` } } } });
+  calls.push({ method: 'setChatMenuButton', body: { menu_button: { type: 'web_app', text: MENU_BUTTON_TEXT, web_app: { url: `${app}/coach/${id}` } } } });
   return calls;
 }
 

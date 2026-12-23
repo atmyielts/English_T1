@@ -67,14 +67,20 @@ export class Chat {
   }
   giveBackDay() { if (this.state.day && this.state.day.used > 0) { this.state.day.used -= 1; this.touch(); } }
 
+  /** Saves only when nothing else was saved since it was opened. */
+  async commit(): Promise<boolean> {
+    if (!this.dirty) return true;
+    const saved = await this.store.updateEnrollment(this.enrollment.id, this.enrollment.revision, { ...this.patch, state: { ...fitState(this.state) } });
+    if (saved) { this.enrollment = saved; this.patch = {}; this.dirty = false; }
+    return !!saved;
+  }
+
   /**
    * Saves with the revision check. When another message was answered meanwhile, its result
    * stays, and only what cannot conflict is added to it: notes, a new subject, the count.
    */
   async save(): Promise<void> {
-    if (!this.dirty) return;
-    const saved = await this.store.updateEnrollment(this.enrollment.id, this.enrollment.revision, { ...this.patch, state: { ...fitState(this.state) } });
-    if (saved) { this.enrollment = saved; this.patch = {}; this.dirty = false; return; }
+    if (await this.commit()) return;
     for (let attempt = 0; attempt < 3; attempt++) {
       const fresh = await this.store.enrollment(this.enrollment.userId, ANY);
       if (!fresh) return;

@@ -32,7 +32,7 @@ export async function handleOne(ctx: RequestContext, rt: CoachRuntime, request: 
 
 async function dispatch(chat: Chat, event: InEvent): Promise<void> {
   switch (event.type) {
-    case 'command': return onCommand(chat, event.command);
+    case 'command': return onCommand(chat, event.command, event.args);
     case 'callback': return onButton(chat, event.data);
     case 'text': return onText(chat, event.text.trim());
     case 'photo': return teach(chat, { image: { data: event.image, mime: event.mime, caption: event.caption } });
@@ -64,7 +64,7 @@ async function onText(chat: Chat, text: string): Promise<void> {
 }
 
 async function onFile(chat: Chat, file: Extract<InEvent, { type: 'file' }>): Promise<void> {
-  if (!file.text) { chat.text(chat.say('file_unread')); return; }
+  if (!file.text) { chat.text(chat.say('file_unread'), [[{ text: chat.plain('btn_pdf'), app: `/coach/${ANY}/add` }]]); return; }
   if (await mayLearn(chat)) await offerMaterial(chat, { title: file.name.replace(/\.\w+$/, '') || file.text.slice(0, 60), kind: 'file', text: file.text });
 }
 
@@ -72,7 +72,10 @@ async function onFile(chat: Chat, file: Extract<InEvent, { type: 'file' }>): Pro
 async function offerMaterial(chat: Chat, input: Parameters<typeof saveMaterial>[1]): Promise<void> {
   if (!chat.subject && chat.full) { tooMany(chat); return; }
   const { material, joined } = await saveMaterial(chat, input);
-  chat.text(chat.say(joined ? 'material_joined' : 'material_saved', { title: material.title }), [
+  askMaterial(chat, material.title, joined);
+}
+function askMaterial(chat: Chat, title: string, joined: boolean): void {
+  chat.text(chat.say(joined ? 'material_joined' : 'material_saved', { title }), [
     [chat.button('btn_explain', 'm:explain'), chat.button('btn_quiz', 'm:quiz')], [chat.button('btn_cards', 'm:cards'), chat.button('btn_check', 'm:check')],
   ]);
 }
@@ -85,9 +88,9 @@ const WISHES = {
   check: ['say_check', 'check the material as the learner\'s own text: use the feedback field with exact quotes, and say in reply what to work on first'],
 } as const;
 
-async function onCommand(chat: Chat, command: string): Promise<void> {
+async function onCommand(chat: Chat, command: string, args: string): Promise<void> {
   switch (command) {
-    case 'start': return start(chat);
+    case 'start': return start(chat, args);
     case 'new': return startNew(chat);
     case 'subjects': return subjects(chat);
     case 'plan': return plan(chat);
@@ -102,7 +105,11 @@ async function onCommand(chat: Chat, command: string): Promise<void> {
 
 const languages = (): OutButton[] => ANY_LOCALES.map((locale) => ({ text: ANY_LANGUAGE_NAMES[locale], data: `l:${locale}` }));
 
-async function start(chat: Chat): Promise<void> {
+/** `args` come from the Mini App's links: `u_<id>` a topic to go on with, `m` the text that was just added. */
+async function start(chat: Chat, args: string): Promise<void> {
+  const held = chat.subject ? chat.subject.material : chat.state.material, named = chat.state.subjects.find((subject) => args === `u_${subject.id}`);
+  if (args === 'm' && held) { askMaterial(chat, held.title, false); return; }
+  if (named) { await resume(chat, named); return; }
   const latest = chat.subject ?? byRecent(chat.state)[0];
   if (latest) { await resume(chat, latest); return; }
   chat.text(chat.say('start'), [languages()]);
