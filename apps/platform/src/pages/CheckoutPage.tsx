@@ -736,6 +736,7 @@ export const CheckoutPage: React.FC = () => {
           <section className="mt-6 border border-gray-200 rounded-2xl p-6" aria-labelledby="tribute-title">
             <h2 id="tribute-title" className="text-sm font-semibold text-gray-900">{t('checkout.tribute.title')}</h2>
             <p className="text-sm text-gray-600 mt-1">{t('checkout.tribute.desc')}</p>
+            <p className="text-sm text-gray-600 mt-1">{t('checkout.tribute.safe')}</p>
             {tribute.email || tribute.telegram_connected ? (
               <>
                 <p className="text-sm text-gray-600 mt-3">

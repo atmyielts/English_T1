@@ -691,6 +691,7 @@ export const PricingPage: React.FC = () => {
             <p className="text-gray-700 mt-2 max-w-2xl">
               {selectedProduct ? t('pricing.subtitle') : t('pricing.overview.desc')}
             </p>
+            <p className="text-sm text-gray-600 mt-2 max-w-2xl">{t('pricing.waysToPay')}</p>
             {selectedProduct ? (
               <div className="mt-3 text-sm text-gray-700 flex items-center gap-2">
                 <Layers size={16} className="text-gray-500 shrink-0" />
