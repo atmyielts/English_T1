@@ -1,8 +1,9 @@
 import { COACH_PASS_PRODUCT_IDS } from '../../../../packages/ai-core/src/catalog.ts';
 import { COACH_FAIR_USE_CREDITS } from '../../../../packages/ai-core/src/plans.ts';
-import type { CoachPack } from '../../../../packages/coach-packs/src/mod.ts';
+import { ANY, type CoachPack } from '../../../../packages/coach-packs/src/mod.ts';
 import { loadPacks } from '../../../../packages/coach-packs/src/registry.ts';
 import { defineStore, type StoreHandle } from '../stores.ts';
+import { parseAccess, type AccessMode } from './one/access.ts';
 import { createMemoryCoachStore } from './store-memory.ts';
 import { createPostgresCoachStore, type CoachDatabase } from './store-postgres.ts';
 import type { CoachStore } from './store.ts';
@@ -25,6 +26,8 @@ export interface CoachConfig {
   fairUseCredits: number;
   /** Telegram's Ed25519 public key for Mini App data (hex). */
   telegramPublicKey: string;
+  /** Who may use the one coach (one/access.ts). */
+  oneAccess: AccessMode;
 }
 export interface CoachServices {
   config: CoachConfig;
@@ -47,6 +50,8 @@ export function parseBots(value: string | undefined): Record<string, CoachBot> {
   }
   return out;
 }
+/** `123456789:SchoodCoachBot` (SCHOOD_AI_ONE_COACH_BOT): the one coach's bot id and username. */
+export const parseOneBot = (value: string | undefined): Record<string, CoachBot> => parseBots(value?.trim() ? `${ANY}:${value.trim()}` : undefined);
 /**
  * The single-coach pass products: the pricing migration's deterministic ids
  * (packages/ai-core/src/catalog.ts), plus any in `B1:<product uuid>,B2:<product uuid>`
@@ -67,10 +72,11 @@ export function configFromEnv(read: (name: string) => string | undefined): Coach
   const fairUse = Number(read('SCHOOD_AI_COACH_FAIR_USE_CREDITS') ?? '');
   return {
     appUrl: /^https:\/\/[a-z0-9.-]+$/i.test(appUrl) || /^http:\/\/localhost(:\d+)?$/.test(appUrl) ? appUrl : 'https://ai.schood.online',
-    bots: parseBots(read('SCHOOD_AI_COACH_BOTS')),
+    bots: { ...parseBots(read('SCHOOD_AI_COACH_BOTS')), ...parseOneBot(read('SCHOOD_AI_ONE_COACH_BOT')) },
     passProducts: parsePasses(read('SCHOOD_AI_COACH_PASS_PRODUCT_IDS')),
     fairUseCredits: Number.isInteger(fairUse) && fairUse > 0 && fairUse <= 100000 ? fairUse : COACH_FAIR_USE_CREDITS,
     telegramPublicKey: TELEGRAM_PRODUCTION_KEY,
+    oneAccess: parseAccess(read('SCHOOD_AI_ONE_COACH_ACCESS')),
   };
 }
 

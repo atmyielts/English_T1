@@ -209,3 +209,37 @@ Deno.test('worker: the cron gives each bot a short menu button and, once, its av
   await s.worker.cron();
   equal(s.telegramCalls().filter((method) => method === 'setMyProfilePhoto').length, 1, 'once per isolate');
 });
+
+const ONE = { COACH_BOT_TOKEN_ANY: '7000000007:ANY-TEST-TOKEN-0123456789abcdefgh', COACH_WEBHOOK_SECRET_ANY: 'hook-secret-any-01234567' };
+
+Deno.test('one coach: silent until its token is set, then linked people go to the engine and others get the link', async () => {
+  const off = stack();
+  equal((await off.hook('any', off.message(LINKED, 'chess'), 'x')).status, 404, 'no token, no answer');
+  equal(off.sent.length, 0, 'and nothing is sent');
+
+  const on = stack({ env: ONE });
+  equal((await on.hook('any', on.message(LINKED, 'chess'), 'wrong')).status, 401, 'a wrong secret');
+  await on.hook('any', on.message(LINKED, 'chess'), ONE.COACH_WEBHOOK_SECRET_ANY);
+  const relayed = on.to('/coach/update')[0];
+  equal([relayed.body.pack, relayed.body.locale, (relayed.body.event as { text: string }).text, relayed.headers.get('x-schood-user-id'), relayed.headers.get('authorization')], ['any', 'ru', 'chess', 'user-1', null], 'the engine call');
+  assert(on.telegramCalls().includes('sendChatAction') && on.telegramCalls().includes('sendMessage'), 'typing, then the answer');
+
+  const guest = stack({ env: ONE });
+  await guest.hook('any', guest.message(UNLINKED, 'шахматы'), ONE.COACH_WEBHOOK_SECRET_ANY);
+  await guest.hook('any', guest.tap(UNLINKED, 'ul:l:uz'), ONE.COACH_WEBHOOK_SECRET_ANY);
+  equal(guest.to('/coach/update').length, 0, 'no engine call');
+  const [ru, uz] = guest.sent.filter((entry) => entry.url.pathname.endsWith('/sendMessage')).map((entry) => String(entry.body.text));
+  assert(/[а-я]/.test(ru) && uz.includes('Schood akkauntingizni ulang'), 'the welcome in their language, then the chosen one');
+  await guest.hook('any', guest.message(UNLINKED, 'hi', 'group'), ONE.COACH_WEBHOOK_SECRET_ANY);
+  equal(guest.sent.filter((entry) => entry.url.pathname.endsWith('/sendMessage')).length, 2, 'groups are ignored');
+});
+
+Deno.test('one coach: the setup calls fit Telegram\'s limits in every language', async () => {
+  const { ONE_COACH, setupCalls } = await import('../scripts/setup-webhooks.ts');
+  const calls = setupCalls(ONE_COACH, ONE.COACH_WEBHOOK_SECRET_ANY);
+  equal(calls[0].body.url, 'https://coach-bots.schood.online/tg/any', 'the webhook');
+  equal(calls.filter((call) => call.method === 'setMyCommands').length, 3, 'commands in three languages');
+  const fits = (text: Record<string, string | undefined>, max: number) => ['en', 'uz', 'ru'].every((locale) => !!text[locale] && text[locale]!.length <= max);
+  assert(fits(ONE_COACH.name, 64) && fits(ONE_COACH.tagline, 120) && fits(ONE_COACH.description, 512), 'nothing is cut');
+  assert(ONE_COACH.commands.every((command) => /^[a-z_]{1,32}$/.test(command.command) && fits(command.description, 256)), 'commands');
+});

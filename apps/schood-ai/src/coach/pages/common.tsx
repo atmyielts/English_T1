@@ -12,8 +12,9 @@ export function useTelegramLink() {
   return state;
 }
 
-export function SignedOut({ pack }: { pack?: string }) {
-  const t = useT(), link = useTelegramLink();
+export function SignedOut({ pack: from }: { pack?: string }) {
+  // Schood Coach ("any") has no sample reports.
+  const t = useT(), link = useTelegramLink(), pack = from === 'any' ? undefined : from;
   if (insideTelegram()) {
     if (link.state === 'failed') return <Card><h2 className="m-0 font-display text-xl font-bold">{t('coach.signin.failedTitle')}</h2><p className="mb-0 text-sm text-gray-700">{t(link.code === 'session_unavailable' || link.code === 'session_not_allowed' ? 'coach.signin.useWeb' : 'coach.signin.failed')}</p></Card>;
     return <Card className="flex flex-col gap-3">

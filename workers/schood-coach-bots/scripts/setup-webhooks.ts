@@ -13,7 +13,7 @@
 //   COACH_BOT_TOKEN_IELTS=… COACH_WEBHOOK_SECRET_IELTS=… deno run --no-lock --allow-read --allow-env --allow-net \
 //     workers/schood-coach-bots/scripts/setup-webhooks.ts ielts --apply
 // Tokens and secrets are read from the environment and never printed.
-import { pick, type CoachPack, type Locale } from '../../../packages/coach-packs/src/mod.ts';
+import { ANY, ANY_PROFILE, pick, type CoachPack, type Locale, type Localized } from '../../../packages/coach-packs/src/mod.ts';
 import { loadPacks } from '../../../packages/coach-packs/src/registry.ts';
 import { envKey, MENU_BUTTON_TEXT } from '../src/worker.ts';
 
@@ -23,10 +23,14 @@ const LANGUAGES: (Locale | null)[] = [null, 'uz', 'ru'];
 
 export interface BotCall { method: string; body: Record<string, unknown> }
 
+interface Profile { id: string; name: Localized; tagline: Localized; description: Localized; commands: readonly { command: string; description: Localized }[] }
+/** The one coach's profile (packages/coach-packs/src/any.ts). */
+export const ONE_COACH: Profile = { id: ANY, ...ANY_PROFILE };
+
 /** The Bot API calls that set one coach bot up. Pure: no token, no network. */
-export function setupCalls(pack: CoachPack, webhookSecret: string, options: { worker?: string; app?: string } = {}): BotCall[] {
+export function setupCalls(coach: CoachPack | Profile, webhookSecret: string, options: { worker?: string; app?: string } = {}): BotCall[] {
   const worker = options.worker ?? WORKER, app = options.app ?? APP;
-  const id = pack.manifest.id;
+  const profile: Profile = 'manifest' in coach ? coach.manifest : coach, id = profile.id;
   const calls: BotCall[] = [{
     method: 'setWebhook',
     body: { url: `${worker}/tg/${id}`, secret_token: webhookSecret, allowed_updates: ['message', 'callback_query', 'poll_answer'], drop_pending_updates: false, max_connections: 20 },
@@ -34,12 +38,12 @@ export function setupCalls(pack: CoachPack, webhookSecret: string, options: { wo
   for (const language of LANGUAGES) {
     const locale: Locale = language ?? 'en';
     const scope = language ? { language_code: language } : {};
-    calls.push({ method: 'setMyCommands', body: { commands: pack.manifest.commands.map((command) => ({ command: command.command, description: pick(command.description, locale).slice(0, 256) })), ...scope } });
-    calls.push({ method: 'setMyName', body: { name: pick(pack.manifest.name, locale).slice(0, 64), ...scope } });
-    calls.push({ method: 'setMyDescription', body: { description: pick(pack.manifest.description, locale).slice(0, 512), ...scope } });
-    calls.push({ method: 'setMyShortDescription', body: { short_description: pick(pack.manifest.tagline, locale).slice(0, 120), ...scope } });
+    calls.push({ method: 'setMyCommands', body: { commands: profile.commands.map((command) => ({ command: command.command, description: pick(command.description, locale).slice(0, 256) })), ...scope } });
+    calls.push({ method: 'setMyName', body: { name: pick(profile.name, locale).slice(0, 64), ...scope } });
+    calls.push({ method: 'setMyDescription', body: { description: pick(profile.description, locale).slice(0, 512), ...scope } });
+    calls.push({ method: 'setMyShortDescription', body: { short_description: pick(profile.tagline, locale).slice(0, 120), ...scope } });
   }
-  calls.push({ method: 'setChatMenuButton', body: { menu_button: { type: 'web_app', text: MENU_BUTTON_TEXT, web_app: { url: `${app}/coach/${id}` } } } });
+  calls.push({ method: 'setChatMenuButton', body: { menu_button: id === ANY ? { type: 'commands' } : { type: 'web_app', text: MENU_BUTTON_TEXT, web_app: { url: `${app}/coach/${id}` } } } });
   return calls;
 }
 
@@ -47,9 +51,9 @@ if (import.meta.main) {
   const apply = Deno.args.includes('--apply');
   const wanted = Deno.args.filter((arg) => !arg.startsWith('--'));
   const packs = loadPacks();
-  if (!wanted.length) { console.error(`Name a pack: ${[...packs.keys()].join(', ')}`); Deno.exit(2); }
+  if (!wanted.length) { console.error(`Name a coach: ${[ANY, ...packs.keys()].join(', ')}`); Deno.exit(2); }
   for (const id of wanted) {
-    const pack = packs.get(id);
+    const pack = id === ANY ? ONE_COACH : packs.get(id);
     if (!pack) { console.error(`Unknown pack ${id}.`); Deno.exit(2); }
     const key = envKey(id);
     const token = Deno.env.get(`COACH_BOT_TOKEN_${key}`) ?? '';

@@ -1,3 +1,4 @@
+// deno-lint-ignore-file no-explicit-any
 import { signTelegramInitDataForTest } from '../../_shared/telegram-init-data.ts';
 import { loadPacks } from '../../../../packages/coach-packs/src/registry.ts';
 import type { Registry } from '../../../../packages/ai-core/src/mod.ts';
@@ -24,6 +25,7 @@ export const BOT = {
   sales: { id: '7000000004', token: '7000000004:SALES-TEST-TOKEN-0123456789abcdef', secret: 'hook-secret-sales-0123', username: 'SchoodSalesCoachBot' },
   career: { id: '7000000005', token: '7000000005:CAREER-TEST-TOKEN-0123456789abcde', secret: 'hook-secret-career-012', username: 'SchoodCareerCoachBot' },
   speech: { id: '7000000006', token: '7000000006:SPEECH-TEST-TOKEN-0123456789abcde', secret: 'hook-secret-speech-012', username: 'SchoodSpeechCoachBot' },
+  any: { id: '7000000007', token: '7000000007:ANY-TEST-TOKEN-0123456789abcdefgh', secret: 'hook-secret-any-01234567', username: 'SchoodCoachTestBot' },
 };
 export type PackId = keyof typeof BOT;
 export const PASS_PRODUCT = '10000000-0000-4000-8000-0000000000b2';
@@ -45,7 +47,8 @@ export const SPEECH_REGISTRY: Registry = {
 const firstWords = (text: string, count = 5) => (/^\s*(\S+(?:\s+\S+){0,})/.exec(text)?.[1] ?? text).split(/\s+/).slice(0, count).join(' ').replace(/[.,!?;:]+$/, '');
 const between = (text: string, open: string, close: string) => { const at = text.lastIndexOf(open); if (at < 0) return ''; const end = text.indexOf(close, at); return text.slice(at + open.length, end < 0 ? undefined : end).trim(); };
 
-export interface ModelKnobs { score: number | null; cefr: number; corrections: boolean; failNext: boolean; prompts: string[]; ocr?: string }
+export interface ModelKnobs { score: number | null; cefr: number; corrections: boolean; failNext: boolean; prompts: string[]; ocr?: string; /** The one coach's answer to a lesson message; its input is what the model was sent. */ lesson?: (input: LessonAsk) => unknown }
+export interface LessonAsk { said: string; system: string; messages: { role: string; content: unknown }[]; data: Record<string, any> }
 
 /** Answers each coach task with valid output built from the learner's own words. */
 export function fakeModel(knobs: ModelKnobs) {
@@ -67,6 +70,12 @@ export function fakeModel(knobs: ModelKnobs) {
     const last = body.messages?.at(-1)?.content;
     const user = typeof last === 'string' ? last : '';
     const said = between(user, '<user_message>', '</user_message>');
+    if (system.startsWith('You are Schood Coach, a private teacher')) {
+      const text = typeof last === 'string' ? last : (last as { type: string; text?: string }[]).filter((part) => part.type === 'text').map((part) => part.text).join('\n');
+      const data = /<schood_data[^>]*kind="lesson"[^>]*>\n([\s\S]*?)\n<\/schood_data>/.exec(text)?.[1];
+      const answer = await knobs.lesson?.({ said: between(text, '<user_message>', '</user_message>'), system, messages: body.messages, data: data ? JSON.parse(data) : {} });
+      return completion(typeof answer === 'string' ? answer : JSON.stringify(answer ?? { reply: 'All right.', lang: 'en', steps: [], answer_was: 'no_answer', step_finished: false, asks_question: false }));
+    }
     if (system.includes('You play ')) {
       const state = JSON.parse(/Hidden state now: (\{.*\})/.exec(system)?.[1] ?? '{}');
       // Numbers move up one within the bounds the schema gives (budgets in UZS stay put).
@@ -135,7 +144,7 @@ export const ESSAY = 'Some people believe that public transport should be free f
 
 export interface TelegramCall { method: string; body: Record<string, unknown> }
 
-export async function coachStack(options: { speech?: boolean; users?: typeof USERS } = {}) {
+export async function coachStack(options: { speech?: boolean; users?: typeof USERS; access?: CoachRuntime['config']['oneAccess'] } = {}) {
   const knobs: ModelKnobs = { score: null, cefr: 3.5, corrections: false, failNext: false, prompts: [] };
   const keyPair = await crypto.subtle.generateKey({ name: 'Ed25519' }, true, ['sign', 'verify']) as CryptoKeyPair;
   const publicHex = [...new Uint8Array(await crypto.subtle.exportKey('raw', keyPair.publicKey))].map((byte) => byte.toString(16).padStart(2, '0')).join('');
@@ -146,11 +155,12 @@ export async function coachStack(options: { speech?: boolean; users?: typeof USE
   const coach = createMemoryCoachStore({ now, chatIdOf: (userId) => [...chats.entries()].find(([, id]) => id === userId)?.[0] ?? null });
   const runtime: CoachRuntime = {
     store: coach.store, packs: loadPacks(),
-    config: { appUrl: APP, bots: Object.fromEntries(Object.entries(BOT).map(([pack, bot]) => [pack, { id: bot.id, username: bot.username }])), passProducts: { B2: [PASS_PRODUCT] }, fairUseCredits: 1200, telegramPublicKey: publicHex },
+    config: { appUrl: APP, bots: Object.fromEntries(Object.entries(BOT).map(([pack, bot]) => [pack, { id: bot.id, username: bot.username }])), passProducts: { B2: [PASS_PRODUCT] }, fairUseCredits: 1200, telegramPublicKey: publicHex, oneAccess: options.access ?? { kind: 'testers' } },
   };
   // ctx.auth.telegramLink as index.ts sends it: telegram-link with the service-role bearer.
   const f = fixture({
     registry: options.speech === false ? SEED_REGISTRY : SPEECH_REGISTRY,
+    users: options.users,
     async telegramLink(input) {
       const response = await backend(`${SUPABASE}/functions/v1/telegram-link`, { method: 'POST', headers: { Authorization: 'Bearer service-role-key', 'Content-Type': 'application/json' }, body: JSON.stringify({ action: input.action, chat_id: input.chatId, ...(input.token ? { token: input.token } : {}) }) });
       return { status: response.status, data: await response.json().catch(() => null) };

@@ -151,6 +151,27 @@ export function createMemoryCoachStore(options: { now?: () => Date; chatIdOf?: (
       for (const [key, row] of scripts) if (row.userId === userId && row.pack === pack) scripts.delete(key);
       return count;
     },
+    async eraseActivity(userId, pack, activityId) {
+      let count = 0;
+      for (const [key, row] of sessions) {
+        if (row.userId !== userId || row.pack !== pack || row.activityId !== activityId) continue;
+        sessions.delete(key);
+        count += 1;
+        for (const [turnKey, entry] of turns) if (entry.sessionId === row.id) turns.delete(turnKey);
+      }
+      for (const key of [...cards.keys()]) if (key.startsWith(`${userId}:${pack}:${activityId}.`)) cards.delete(key);
+      return count;
+    },
+    async purgeSessions(userId, pack, before, keep) {
+      let count = 0;
+      for (const [key, row] of sessions) {
+        if (row.userId !== userId || row.pack !== pack || row.startedAt >= before || keep.includes(row.id)) continue;
+        sessions.delete(key);
+        count += 1;
+        for (const [turnKey, entry] of turns) if (entry.sessionId === row.id) turns.delete(turnKey);
+      }
+      return count;
+    },
     async cohort(pack, rubric, since) {
       // Each person's latest result in the window, then counts per whole score: what the SQL function returns.
       const latest = new Map<string, Session>();

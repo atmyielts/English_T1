@@ -1,6 +1,6 @@
 import { reviewCard, type SrsState } from '../../../_shared/english-srs.ts';
 import {
-  answerMatches, cohortPercentile, countWords, escapeHtml, levelLabel, MIN_COHORT, nodeLevel, overallScale, pick, pickByMastery, predict, snap, weeksLeft,
+  answerMatches, cohortPercentile, countWords, escapeHtml, levelLabel, MIN_COHORT, nodeLevel, overallScale, parseNumber, pick, pickByMastery, predict, snap, weeksLeft,
   type DeckCard, type QuizQuestion, type QuizSet,
 } from '../../../../../packages/coach-packs/src/mod.ts';
 import type { Bot, FlowState } from '../bot.ts';
@@ -274,17 +274,6 @@ export async function onQuizAnswer(bot: Bot, input: { index?: number; choice?: n
   state.index += 1;
   if (state.index < items.length) { askQuestion(bot, set); return; }
   await finishQuiz(bot, set, items);
-}
-
-/** "-2,5", "−3", "1/4", "2 1/2": numbers as people type them. */
-export function parseNumber(text: string): number | null {
-  const value = text.trim().replace(/[−–—]/g, '-').replace(/\s+/g, ' ').replace(/(\d),(\d)/g, '$1.$2');
-  const mixed = /^(-?)(\d+) (\d+)\/(\d+)$/.exec(value);
-  if (mixed) return (mixed[1] ? -1 : 1) * (Number(mixed[2]) + Number(mixed[3]) / Number(mixed[4]));
-  const fraction = /^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/.exec(value);
-  if (fraction) return Number(fraction[2]) === 0 ? null : Number(fraction[1]) / Number(fraction[2]);
-  const number = Number(value);
-  return value !== '' && Number.isFinite(number) ? number : null;
 }
 
 export function isRight(question: QuizQuestion, given: number | string | null): boolean {

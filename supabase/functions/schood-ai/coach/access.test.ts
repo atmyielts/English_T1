@@ -5,7 +5,7 @@ import { BOT, coachStack, PASS_PRODUCT, type PackId } from './harness.ts';
 // Plus and Plus Family open all six coaches by themselves, everywhere access is checked, without
 // any coach-pass entitlement; a pass or a team seat held next to them adds its own credits.
 
-const PACKS = Object.keys(BOT) as PackId[];
+const PACKS = (Object.keys(BOT) as PackId[]).filter((id) => id !== 'any');
 const DAY = 86_400_000, at = (day: string) => `${day}T00:00:00.000Z`;
 /** People for one stack: the fixture's USERS is shared by every test. */
 async function withPeople<T>(people: Record<string, MemoryUser>, run: (s: Awaited<ReturnType<typeof coachStack>>) => Promise<T>): Promise<T> {

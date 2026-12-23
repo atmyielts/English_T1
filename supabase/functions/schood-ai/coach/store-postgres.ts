@@ -247,6 +247,17 @@ export function createPostgresCoachStore(db: CoachDatabase): CoachStore {
       check(await db.from('coach_scripts').delete().eq('user_id', userId).eq('pack', pack));
       return removed?.length ?? 0;
     },
+    async eraseActivity(userId, pack, activityId) {
+      // Turns and polls go with their session (on delete cascade).
+      const removed = check(await db.from('coach_sessions').delete().eq('user_id', userId).eq('pack', pack).eq('activity_id', activityId).select('id')) as Row[];
+      check(await db.from('coach_cards').delete().eq('user_id', userId).eq('pack', pack).like('card_id', `${activityId}.%`));
+      return removed?.length ?? 0;
+    },
+    async purgeSessions(userId, pack, before, keep) {
+      let query = db.from('coach_sessions').delete().eq('user_id', userId).eq('pack', pack).lt('started_at', before);
+      if (keep.length) query = query.not('id', 'in', `(${keep.join(',')})`);
+      return (check(await query.select('id')) as Row[])?.length ?? 0;
+    },
     async cohort(pack, rubric, since) {
       // Aggregated in SQL (20261030700000): only counts per score leave the database.
       const rows = check(await db.rpc('coach_cohort_histogram', { p_pack: pack, p_rubric: rubric, p_since: since })) as Row[] | null;

@@ -13,6 +13,26 @@ Mini App ──initData──▶ /miniapp/session ── schood-ai/coach/miniapp
 cron */5 ─────────────▶ schood-ai/coach/system-due ──▶ Bot API ──▶ schood-ai/coach/system-delivered
 ```
 
+## Schood Coach (`any`), the one coach
+
+One bot that teaches whatever the learner asks for, in Uzbek, Russian or English. Its texts and
+profile are in `packages/coach-packs/src/any.ts`, its lessons in `supabase/functions/schood-ai/coach/one/`.
+It is not a pack and has no placement test: a linked person's message goes straight to the function.
+Until `COACH_BOT_TOKEN_ANY` is set, `/tg/any` answers 404, `/health` does not list it and nothing is sent.
+
+To connect it, create a new bot in BotFather, then run (it asks for the token, hidden):
+`powershell -ExecutionPolicy Bypass -File workers/schood-coach-bots/scripts/connect-one-coach.ps1`
+
+Who may use it is the function setting `SCHOOD_AI_ONE_COACH_ACCESS`:
+
+| Value | Who |
+|---|---|
+| `testers` (or unset, or not understood) | Only people on the Schood AI beta list. One credit a lesson message. |
+| `plans` | Holders of a Schood AI plan. One credit a lesson message. |
+| `everyone:<n>` | Every linked account, `n` free lesson messages a day (1 to 100). No credits. |
+
+Every value keeps the under-18 consent, the daily AI caps and the owner's AI switches.
+
 ## Endpoints
 
 | Path | Who calls it | Check |
@@ -93,6 +113,8 @@ Function (Supabase secrets of `schood-ai`):
 | Name | What |
 |---|---|
 | `SCHOOD_AI_COACH_BOTS` | `ielts:<bot id>:<username>,speaking:<bot id>:<username>,maths:…,sales:…,career:…,speech:…`. The bot id is the number before `:` in its token. Not secret. |
+| `SCHOOD_AI_ONE_COACH_BOT` | `<bot id>:<username>` of Schood Coach. Not secret. |
+| `SCHOOD_AI_ONE_COACH_ACCESS` | Who may use Schood Coach (above). |
 | `SCHOOD_AI_COACH_PASS_PRODUCT_IDS` | Optional. `B1:<product uuid>,B2:<product uuid>` (up to B6) for single-coach passes. |
 | `SCHOOD_AI_COACH_FAIR_USE_CREDITS` | Optional. Credits a pass or team seat brings per coach every 30 days (default 1200). Core grants them through the plan source, with none for Plus or Family holders. |
 | `SCHOOD_AI_COACH_APP_URL` | Optional. Defaults to `https://ai.schood.online`. |

@@ -1,6 +1,6 @@
 import { validateTelegramInitData } from '../../../supabase/functions/_shared/telegram-init-data.ts';
 import {
-  applyDiagnosticTap, diagnosticQuestion, diagnosticUnlinked, encodeAnswers, localeFrom, parseDiagnosticSave, parseDiagnosticTap, pick, plain, say,
+  ANY, ANY_LANGUAGE_NAMES, ANY_LOCALES, anyPlain, anySay, applyDiagnosticTap, diagnosticQuestion, diagnosticUnlinked, encodeAnswers, localeFrom, parseDiagnosticSave, parseDiagnosticTap, pick, plain, say,
   type CoachPack, type Delivery, type InEvent, type Locale, type OutMessage, type UpdateRequest, type UpdateResponse,
 } from '../../../packages/coach-packs/src/mod.ts';
 import { keyboard, sendAll, splitHtml, telegram, type Fetch, type Telegram } from './telegram.ts';
@@ -42,6 +42,15 @@ const toBase64 = (bytes: Uint8Array) => { let binary = ''; for (let i = 0; i < b
 
 // deno-lint-ignore no-explicit-any
 type Update = Record<string, any>;
+/** What the shared relay needs to know about a bot. */
+interface BotOf { id: string; unlinked(locale: Locale): OutMessage; failed(locale: Locale): string }
+const LINK_TOKEN = /^[A-Za-z0-9_-]{32,64}$/;
+function commandIn(message: Update | undefined): { name: string; args: string } | null {
+  const match = /^\/([a-z_]{1,32})(?:@\w+)?(?:\s+(.+))?$/is.exec(typeof message?.text === 'string' ? message.text.trim() : '');
+  return match ? { name: match[1].toLowerCase(), args: (match[2] ?? '').trim() } : null;
+}
+/** How long the webhook stays open for a lesson; the rest runs after the answer, and a retry is dropped as a duplicate. */
+const ONE_COACH_WAIT = 50_000;
 
 export function createWorker(deps: WorkerDeps) {
   const { env, packs } = deps;
@@ -50,7 +59,9 @@ export function createWorker(deps: WorkerDeps) {
   // schood-ai takes the service secret, never a bearer token. Account links go through
   // schood-ai too (coach/system-link), which calls telegram-link with the service role.
   const tokenOf = (pack: string) => env[`COACH_BOT_TOKEN_${envKey(pack)}`];
-  const active = (pack: string) => packs.has(pack) && !!tokenOf(pack);
+  /** A bot answers only once its token is set; until then its address is "Not found". */
+  const active = (pack: string) => (pack === ANY || packs.has(pack)) && !!tokenOf(pack);
+  const ids = () => [...packs.keys(), ANY].filter(active);
 
   /** telegram-link's answer for this Telegram account, through schood-ai. */
   async function telegramLink(body: { action: 'status' | 'validate'; chat_id: string; token?: string }): Promise<{ ok: boolean; result: Record<string, unknown> }> {
@@ -86,6 +97,7 @@ export function createWorker(deps: WorkerDeps) {
 
   // --- messages for people who have not linked yet -----------------------------------------------------
   const linkUrl = (pack: string) => `${appUrl}/coach/${pack}/link`;
+  const botOf = (pack: CoachPack): BotOf => ({ id: pack.manifest.id, unlinked: (locale) => unlinkedWelcome(pack, locale), failed: (locale) => say(locale, 'error.generic') });
   function unlinkedWelcome(pack: CoachPack, locale: Locale): OutMessage {
     return {
       kind: 'text',
@@ -97,6 +109,76 @@ export function createWorker(deps: WorkerDeps) {
         [{ text: plain(locale, 'link.button'), url: linkUrl(pack.manifest.id) }],
       ],
     };
+  }
+
+  /** The one coach (ANY) before the account is linked: what it does, the language, and the link. */
+  const oneWelcome = (locale: Locale): OutMessage => ({
+    kind: 'text', html: anySay(locale, 'unlinked'),
+    buttons: [ANY_LOCALES.map((code) => ({ text: ANY_LANGUAGE_NAMES[code], data: `ul:l:${code}` })), [{ text: anyPlain(locale, 'btn_link'), url: linkUrl(ANY) }]],
+  });
+
+  /** An update for the one coach. It has no placement test: a linked person's message goes straight to the engine. */
+  async function handleOne(update: Update, api: Telegram): Promise<void> {
+    const message = update.message, callback = update.callback_query, pollAnswer = update.poll_answer;
+    const from = message?.from ?? callback?.from ?? pollAnswer?.user, chat = message?.chat ?? callback?.message?.chat;
+    if (!from || typeof from.id !== 'number' || from.is_bot || (chat && chat.type !== 'private')) return;
+    const chatId = String(from.id), locale = localeFrom(from.language_code), bot: BotOf = { id: ANY, unlinked: oneWelcome, failed: (code) => anySay(code, 'failed') };
+    const reply = (html: string) => sendAll(api, chatId, [{ kind: 'text', html }], appUrl);
+    const command = commandIn(message);
+    if (command?.name === 'start' && LINK_TOKEN.test(command.args)) {
+      const validated = await telegramLink({ action: 'validate', token: command.args, chat_id: chatId }).catch(() => ({ ok: false, result: {} }));
+      const result = validated.result as { ok?: boolean; confirmation_required?: boolean };
+      links.delete(chatId);
+      if (!validated.ok || !result.ok) { await reply(anySay(locale, 'link_failed')); return; }
+      if (result.confirmation_required) { await reply(anySay(locale, 'link_confirm')); return; }
+      await reply(anySay(locale, 'linked'));
+      command.args = '';
+    }
+    const stopTyping = message ? keepTyping(api, chatId) : () => {};
+    try {
+      const linked = await linkedUser(chatId);
+      if (!linked.userId) {
+        const data = String(callback?.data ?? ''), chosen = ANY_LOCALES.find((code) => data === `ul:l:${code}`);
+        if (callback) await api.call('answerCallbackQuery', { callback_query_id: callback.id });
+        if (message || callback) await sendAll(api, chatId, [oneWelcome(chosen ?? locale)], appUrl);
+        return;
+      }
+      const event = await eventOf(update, command, api);
+      if (event === 'too_big') { await reply(anySay(locale, 'type_it')); return; }
+      if (!event) return;
+      await relayEvent(bot, update, linked.userId, chatId, locale, from.first_name, event, api, callback ?? null);
+    } finally { stopTyping(); }
+  }
+
+  /** "typing…" lasts five seconds in Telegram; a lesson can take longer. */
+  function keepTyping(api: Telegram, chatId: string): () => void {
+    const once = () => { void api.call('sendChatAction', { chat_id: chatId, action: 'typing' }); };
+    once();
+    const timer = setInterval(once, 4_500);
+    return () => clearInterval(timer);
+  }
+
+  const place = (message: Update | undefined) => ({ messageId: Number(message?.message_id ?? 0), date: Number(message?.date ?? 0) });
+  /** The Telegram update as the engine's event; media is fetched here, since only this Worker has the bot's token. */
+  async function eventOf(update: Update, command: { name: string; args: string } | null, api: Telegram): Promise<InEvent | 'too_big' | null> {
+    const message = update.message, callback = update.callback_query, pollAnswer = update.poll_answer;
+    if (callback) return { type: 'callback', data: String(callback.data ?? '').slice(0, 64) || 'x', ...place(callback.message) };
+    if (pollAnswer) return { type: 'poll_answer', pollId: String(pollAnswer.poll_id), options: Array.isArray(pollAnswer.option_ids) ? pollAnswer.option_ids : [] };
+    if (command) return { type: 'command', command: command.name, args: command.args.slice(0, 64), ...place(message) };
+    const voice = message?.voice ?? message?.audio ?? message?.video_note;
+    if (voice) {
+      const bytes = await api.file(String(voice.file_id), MAX_VOICE_BYTES);
+      return bytes ? { type: 'voice', audio: toBase64(bytes), mime: String(voice.mime_type || 'audio/ogg'), duration: Number(voice.duration ?? 0), fileId: String(voice.file_id), fileUniqueId: String(voice.file_unique_id ?? voice.file_id), ...place(message) } : 'too_big';
+    }
+    const isImage = message?.document && /^image\/(jpeg|png|webp)$/.test(String(message.document.mime_type ?? ''));
+    if (message?.photo || isImage) {
+      const sizes = Array.isArray(message.photo) ? [...message.photo].sort((a: Update, b: Update) => (b.file_size ?? 0) - (a.file_size ?? 0)) : [message.document];
+      const chosen = sizes.find((size: Update) => (size.file_size ?? 0) <= MAX_PHOTO_BYTES);
+      const bytes = chosen ? await api.file(String(chosen.file_id), MAX_PHOTO_BYTES) : null;
+      return bytes ? { type: 'photo', image: toBase64(bytes), mime: isImage ? String(message.document.mime_type) : 'image/jpeg', caption: typeof message.caption === 'string' ? message.caption : '', ...place(message) } : 'too_big';
+    }
+    const text = typeof message?.text === 'string' ? message.text.trim() : '';
+    return text ? { type: 'text', text: text.slice(0, 12000), ...place(message) } : null;
   }
 
   async function handleUpdate(pack: CoachPack, update: Update, api: Telegram): Promise<void> {
@@ -121,7 +203,7 @@ export function createWorker(deps: WorkerDeps) {
       if (result.confirmation_required) { await reply([{ kind: 'text', html: say(locale, 'link.confirm') }]); return; }
       await reply([{ kind: 'text', html: say(locale, 'link.done', { name: result.name ?? '' }) }]);
       const linked = await linkedUser(chatId);
-      if (linked.userId) await relayEvent(pack, update, linked.userId, chatId, locale, from.first_name, { type: 'command', command: 'start', args: '', messageId: Number(message.message_id), date: Number(message.date) }, api, null);
+      if (linked.userId) await relayEvent(botOf(pack), update, linked.userId, chatId, locale, from.first_name, { type: 'command', command: 'start', args: '', messageId: Number(message.message_id), date: Number(message.date) }, api, null);
       return;
     }
 
@@ -139,7 +221,7 @@ export function createWorker(deps: WorkerDeps) {
       }
       await api.call('editMessageReplyMarkup', { chat_id: chatId, message_id: callback.message?.message_id, reply_markup: { inline_keyboard: [] } });
       const linked = await linkedUser(chatId);
-      if (linked.userId) await relayEvent(pack, update, linked.userId, chatId, tap.locale, from.first_name, { type: 'diagnostic', answers: encodeAnswers(answers), locale: tap.locale }, api, null);
+      if (linked.userId) await relayEvent(botOf(pack), update, linked.userId, chatId, tap.locale, from.first_name, { type: 'diagnostic', answers: encodeAnswers(answers), locale: tap.locale }, api, null);
       else await reply(diagnosticUnlinked(pack, tap.locale, answers, linkUrl(pack.manifest.id)));
       return;
     }
@@ -190,19 +272,19 @@ export function createWorker(deps: WorkerDeps) {
       event = { type: 'text', text: text.slice(0, 12000), messageId: Number(message.message_id), date: Number(message.date) };
     }
     if (!event) { await ack(); return; }
-    await relayEvent(pack, update, linked.userId, chatId, locale, from.first_name, event, api, callback ?? null);
+    await relayEvent(botOf(pack), update, linked.userId, chatId, locale, from.first_name, event, api, callback ?? null);
   }
 
-  async function relayEvent(pack: CoachPack, update: Update, userId: string, chatId: string, locale: Locale, firstName: string | undefined, event: InEvent, api: Telegram, callback: Update | null) {
-    const body: UpdateRequest & { first_name: string | null; update_id: number } = { pack: pack.manifest.id, updateId: Number(update.update_id), update_id: Number(update.update_id), locale, firstName: firstName ?? null, first_name: typeof firstName === 'string' ? firstName.slice(0, 64) : null, event };
+  async function relayEvent(bot: BotOf, update: Update, userId: string, chatId: string, locale: Locale, firstName: string | undefined, event: InEvent, api: Telegram, callback: Update | null) {
+    const body: UpdateRequest & { first_name: string | null; update_id: number } = { pack: bot.id, updateId: Number(update.update_id), update_id: Number(update.update_id), locale, firstName: firstName ?? null, first_name: typeof firstName === 'string' ? firstName.slice(0, 64) : null, event };
     const result = await relay<UpdateResponse & { code?: string }>('update', userId, chatId, body);
     if (callback) await api.call('answerCallbackQuery', { callback_query_id: callback.id, ...(result.data?.toast ? { text: result.data.toast.slice(0, 190) } : {}) });
-    if (result.status === 403 && result.data?.code === 'user_not_linked') { links.delete(chatId); await sendAll(api, chatId, [unlinkedWelcome(pack, locale)], appUrl); return; }
-    if (result.status !== 200 || !result.data) { await sendAll(api, chatId, [{ kind: 'text', html: say(locale, 'error.generic') }], appUrl); return; }
+    if (result.status === 403 && result.data?.code === 'user_not_linked') { links.delete(chatId); await sendAll(api, chatId, [bot.unlinked(locale)], appUrl); return; }
+    if (result.status !== 200 || !result.data) { await sendAll(api, chatId, [{ kind: 'text', html: bot.failed(locale) }], appUrl); return; }
     if (result.data.clearButtons && callback?.message?.message_id) await api.call('editMessageReplyMarkup', { chat_id: chatId, message_id: callback.message.message_id, reply_markup: { inline_keyboard: [] } });
     const report = await sendAll(api, chatId, result.data.messages ?? [], appUrl);
-    for (const voice of report.voices) await relay('media-cached', userId, chatId, { pack: pack.manifest.id, cache_key: voice.cacheKey, file_id: voice.fileId });
-    for (const poll of report.polls) await relay('poll-sent', userId, chatId, { pack: pack.manifest.id, ref: poll.ref, poll_id: poll.pollId });
+    for (const voice of report.voices) await relay('media-cached', userId, chatId, { pack: bot.id, cache_key: voice.cacheKey, file_id: voice.fileId });
+    for (const poll of report.polls) await relay('poll-sent', userId, chatId, { pack: bot.id, ref: poll.ref, poll_id: poll.pollId });
   }
 
   // --- the Mini App sign-in ------------------------------------------------------------------------------------
@@ -288,20 +370,21 @@ export function createWorker(deps: WorkerDeps) {
     async fetch(request: Request, ctx?: Waiter): Promise<Response> {
       const url = new URL(request.url);
       if (url.pathname === '/miniapp/session') return miniappSession(request);
-      if (url.pathname === '/health') return new Response(JSON.stringify({ ok: true, coaches: [...packs.keys()].filter(active) }), { headers: { 'Content-Type': 'application/json' } });
+      if (url.pathname === '/health') return new Response(JSON.stringify({ ok: true, coaches: ids() }), { headers: { 'Content-Type': 'application/json' } });
       const match = /^\/tg\/([a-z][a-z0-9-]{1,15})\/?$/.exec(url.pathname);
       if (!match) return new Response('Not found', { status: 404 });
-      const pack = packs.get(match[1]);
-      if (!pack || !active(pack.manifest.id) || request.method !== 'POST') return new Response('Not found', { status: 404 });
-      const key = envKey(pack.manifest.id);
+      const id = match[1], pack = packs.get(id);
+      if (!active(id) || request.method !== 'POST') return new Response('Not found', { status: 404 });
+      const key = envKey(id);
       const supplied = request.headers.get('x-telegram-bot-api-secret-token') ?? '';
       const secrets = [env[`COACH_WEBHOOK_SECRET_${key}`], env[`COACH_WEBHOOK_SECRET_${key}_PREVIOUS`]].filter((value): value is string => !!value && value.length >= 16);
       if (!secrets.some((secret) => safeEqual(supplied, secret))) return new Response('Unauthorized', { status: 401 });
       const update = await request.json().catch(() => null) as Update | null;
       if (!update || typeof update.update_id !== 'number') return new Response('ok');
-      const work = handleUpdate(pack, update, telegram(tokenOf(pack.manifest.id)!, deps.fetch)).catch((cause) => console.error(JSON.stringify({ event: 'coach_update_failed', pack: pack.manifest.id, error: String(cause).slice(0, 300) })));
+      const api = telegram(tokenOf(id)!, deps.fetch);
+      const work = (pack ? handleUpdate(pack, update, api) : handleOne(update, api)).catch((cause) => console.error(JSON.stringify({ event: 'coach_update_failed', pack: id, error: String(cause).slice(0, 300) })));
       // The engine answers within the request (Telegram waits); a slow model call keeps the webhook open, and a retry is dropped as a duplicate.
-      if (ctx) { ctx.waitUntil(work); await Promise.race([work, new Promise((resolve) => setTimeout(resolve, 25_000))]); } else await work;
+      if (ctx) { ctx.waitUntil(work); await Promise.race([work, new Promise((resolve) => setTimeout(resolve, id === ANY ? ONE_COACH_WAIT : 25_000))]); } else await work;
       return new Response('ok');
     },
   };

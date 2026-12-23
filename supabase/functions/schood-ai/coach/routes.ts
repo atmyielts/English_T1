@@ -1,7 +1,7 @@
 import { quoteCredits } from '../../../../packages/ai-core/src/mod.ts';
 import { formatCertificateCode, normalizeCertificateCode } from '../../_shared/english-certificate.ts';
 import {
-  levelLabel, LOCALES, MIN_COHORT, overallScale, pick, type CoachPack, type InEvent, type Locale, type UpdateRequest,
+  ANY, levelLabel, LOCALES, MIN_COHORT, overallScale, pick, type CoachPack, type InEvent, type Locale, type UpdateRequest,
 } from '../../../../packages/coach-packs/src/mod.ts';
 import { packFor } from '../../../../packages/coach-packs/src/registry.ts';
 import { accessStart } from '../core/views.ts';
@@ -13,6 +13,7 @@ import { activityFacts, factsSummary } from './facts.ts';
 import { Bot } from './bot.ts';
 import { dueDeliveries, recordDelivered, type DeliveryDeps } from './delivery.ts';
 import { handleUpdate } from './engine.ts';
+import { handleOne } from './one/engine.ts';
 import { openMistakes, percentileOf, pollSent, spokenScript } from './flows/quiz.ts';
 import { buildScript } from './flows/script.ts';
 import { setReminders } from './flows/onboard.ts';
@@ -76,6 +77,7 @@ export function coachRoutes(): Record<string, RouteHandler> {
       async POST(ctx) {
         workerOnly(ctx);
         const body = record(await ctx.body());
+        if (body.pack === ANY) return handleOne(ctx, runtime(ctx), parseUpdate(body));
         const { rt } = packOf(ctx, body.pack);
         return handleUpdate(ctx, rt, parseUpdate(body));
       },
@@ -361,8 +363,8 @@ export function coachRoutes(): Record<string, RouteHandler> {
       /** A link that opens this coach's bot with a telegram-link token, so the bot links the same Schood account. */
       async POST(ctx) {
         const body = record(await ctx.body());
-        const { rt, pack } = packOf(ctx, body.pack);
-        const username = rt.config.bots[pack.manifest.id]?.username;
+        const rt = runtime(ctx), id = body.pack === ANY ? ANY : packOf(ctx, body.pack).pack.manifest.id;
+        const username = rt.config.bots[id]?.username;
         if (!username) throw new SchoodAIError('coach_not_configured', 'This coach bot is not set up yet.', 503);
         if (ctx.user.telegramChatId) return { linked: true, url: `https://t.me/${username}` };
         const issued = await ctx.functions.call<{ token?: string; expires_at?: string }>('telegram-link', '', { method: 'POST', body: { action: 'generate' } });

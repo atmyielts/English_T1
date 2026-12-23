@@ -195,6 +195,10 @@ export interface CoachStore {
 
   /** Deletes a person's practice history in one coach (sessions, turns, scores, mastery, cards); certificates stay. */
   erase(userId: string, pack: string): Promise<number>;
+  /** Deletes what belongs to one subject: its sessions (activity id) with their turns, and its cards (`<activity id>.…`). */
+  eraseActivity(userId: string, pack: string, activityId: string): Promise<number>;
+  /** Deletes sessions that started before a time, with their turns, except the named ones. */
+  purgeSessions(userId: string, pack: string, before: string, keep: string[]): Promise<number>;
 
   teamsOf(userId: string): Promise<{ team: Team; member: TeamMember }[]>;
   team(id: string): Promise<Team | null>;
