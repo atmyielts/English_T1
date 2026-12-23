@@ -1,4 +1,4 @@
-import { levelLabel, overallScale, pick, recurringErrors } from '../../../../packages/coach-packs/src/mod.ts';
+import { ANY, levelLabel, overallScale, pick, recurringErrors } from '../../../../packages/coach-packs/src/mod.ts';
 import { PACK_SOURCES } from '../../../../packages/coach-packs/src/registry.ts';
 import { registerContextProvider } from '../context.ts';
 import { registerNotifyKind } from '../registries.ts';
@@ -23,6 +23,8 @@ for (const source of PACK_SOURCES) {
     label: { en: `${name.en ?? source.manifest.id}: reminders and weekly reports`.slice(0, 80), uz: `${name.uz ?? name.en ?? source.manifest.id}: eslatmalar va haftalik hisobotlar`.slice(0, 80), ru: `${name.ru ?? name.en ?? source.manifest.id}: напоминания и еженедельные отчёты`.slice(0, 80) },
   });
 }
+
+registerNotifyKind(`coach.${ANY}`, { area: 'coach', label: { en: 'Schood Coach: lesson reminders', uz: 'Schood Coach: dars eslatmalari', ru: 'Schood Coach: напоминания об уроках' } });
 
 // The tutor (L1) and other assistants may see the caller's own coach progress.
 registerContextProvider('coach_progress', async (ctx) => {

@@ -86,6 +86,9 @@ const TEXT = {
   // --- settings ---
   language: c('Language', 'Til', 'Язык'),
   saved: c('Saved', 'Saqlandi', 'Сохранено'),
+  reminder: c('Remind me to learn', 'Darsni eslatib turish', 'Напоминать об уроке'),
+  reminder_off: c('Do not remind me', 'Eslatmasin', 'Не напоминать'),
+  reminder_hint: c('At most one message a day, only when you have not studied that day. Your time zone: {zone}.', 'Kuniga ko‘pi bilan bitta xabar keladi. O‘sha kuni shug‘ullangan bo‘lsangiz, kelmaydi. Vaqt mintaqangiz: {zone}.', 'Не больше одного сообщения в день и только если вы ещё не занимались. Ваш часовой пояс: {zone}.'),
   data: c('Your data', 'Ma’lumotlaringiz', 'Ваши данные'),
   data_lead: c('The coach keeps your topics, notes, cards and the last 30 days of lesson messages.', 'Coach mavzularingiz, eslatmalaringiz, kartochkalaringiz va oxirgi 30 kundagi dars yozishmalarini saqlaydi.', 'Коуч хранит ваши темы, заметки, карточки и переписку на уроках за последние 30 дней.'),
   erase: c('Delete everything', 'Hammasini o‘chirish', 'Удалить всё'),

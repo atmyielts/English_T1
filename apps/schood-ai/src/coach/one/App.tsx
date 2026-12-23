@@ -84,7 +84,7 @@ function Coach() {
   if (view === 'topic') return <TopicPage data={data} topic={data.subjects.find((topic) => topic.id === id)} reload={load}/>;
   if (view === 'cards') return <CardsPage done={load}/>;
   if (view === 'add') return <AddPage data={data} forTopic={id ?? null} reload={load}/>;
-  if (view === 'settings') return <SettingsPage reload={load}/>;
+  if (view === 'settings') return <SettingsPage data={data} reload={load}/>;
   return <HomePage data={data}/>;
 }
 
@@ -277,8 +277,12 @@ function AddPage({ data, forTopic, reload }: { data: Overview; forTopic: string 
 
 // --- settings -----------------------------------------------------------------------------------------------
 
-function SettingsPage({ reload }: { reload(): Promise<void> }) {
-  const t = useOneT(), { locale, setLocale } = useI18n();
+/** Every half hour of the day outside the quiet hours; Telegram's reminder menu offers a few of them. */
+const TIMES = Array.from({ length: 28 }, (_, index) => `${String(8 + Math.floor(index / 2)).padStart(2, '0')}:${index % 2 ? '30' : '00'}`);
+const here = (fallback: string) => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || fallback; } catch { return fallback; } };
+
+function SettingsPage({ data, reload }: { data: Overview; reload(): Promise<void> }) {
+  const t = useOneT(), { locale, setLocale } = useI18n(), ids = useId(), zone = here(data.time_zone), [reminder, setReminder] = useState(data.reminder ?? '');
   const [status, setStatus] = useState<OneText | null>(null), [asking, setAsking] = useState(false);
   const keep = async (work: () => Promise<unknown>, done: OneText) => {
     setStatus(null);
@@ -289,8 +293,13 @@ function SettingsPage({ reload }: { reload(): Promise<void> }) {
     <fieldset className="one-choice one-inline"><legend>{t('language')}</legend>
       {(['uz', 'ru', 'en'] satisfies Locale[]).filter((code) => SUPPORTED_LOCALES.includes(code)).map((code) => <label key={code} lang={code}><input type="radio" name="one-language" checked={locale === code} onChange={() => { setLocale(code); void keep(() => oneApi.settings({ locale: code }), 'saved'); }}/><span>{LOCALE_NAMES[code]}</span></label>)}
     </fieldset>
+    <div className="one-field"><label htmlFor={ids}>{t('reminder')}</label>
+      <select id={ids} value={reminder} onChange={(event) => { const time = event.target.value; setReminder(time); void keep(() => oneApi.settings({ reminder: time || null, time_zone: zone }), 'saved'); }}>
+        <option value="">{t('reminder_off')}</option>
+        {[...new Set([...TIMES, ...(data.reminder ? [data.reminder] : [])])].sort().map((time) => <option key={time} value={time}>{time}</option>)}
+      </select><small>{t('reminder_hint', { zone: zone.split('/').pop()!.replaceAll('_', ' ') })}</small></div>
     <section><h2>{t('data')}</h2><p className="one-text">{t('data_lead')}</p>
-      {asking ? <Ask text={t('erase_ask')} yes={async () => { await keep(oneApi.removeAll, 'erased'); setAsking(false); }} no={() => setAsking(false)}/> : <button type="button" className="one-line one-danger" onClick={() => { setAsking(true); setStatus(null); }}>{t('erase')}</button>}
+      {asking ? <Ask text={t('erase_ask')} yes={async () => { await keep(oneApi.removeAll, 'erased'); setReminder(''); setAsking(false); }} no={() => setAsking(false)}/> : <button type="button" className="one-line one-danger" onClick={() => { setAsking(true); setStatus(null); }}>{t('erase')}</button>}
     </section>
     <p className="one-foot">{t('mistakes')}</p>
   </>;

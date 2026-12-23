@@ -1,7 +1,8 @@
 import {
-  escapeHtml, fill, levelLabel, overallScale, pick, plain, type CoachPack, type Delivery, type Locale, type OutButton, type ReportRow,
+  ANY, escapeHtml, fill, levelLabel, overallScale, pick, plain, type CoachPack, type Delivery, type Locale, type OutButton, type ReportRow,
 } from '../../../../packages/coach-packs/src/mod.ts';
 import type { NotifyDecision, NotifyPrefs } from '../types.ts';
+import { reminderFor } from './one/reminders.ts';
 import type { CoachConfig } from './runtime.ts';
 import type { Claimed, CoachStore, Enrollment } from './store.ts';
 import { addDays, DEFAULT_TZ, localParts, nextDaily, nextWeekly, weekStart } from './time.ts';
@@ -52,11 +53,12 @@ export async function dueDeliveries(deps: DeliveryDeps, limit = 40): Promise<Del
 
 async function deliver(deps: DeliveryDeps, claim: Claimed, now: Date): Promise<Delivery | null> {
   const pack = deps.packs.get(claim.pack);
-  const enrollment = pack ? await deps.store.enrollment(claim.userId, claim.pack) : null;
+  const enrollment = pack || claim.pack === ANY ? await deps.store.enrollment(claim.userId, claim.pack) : null;
   const tz = claim.timeZone || DEFAULT_TZ, local = localParts(now, tz);
   const slot = claim.kind === 'weekly' ? `w${weekStart(local.day)}` : local.day;
   const next = nextFor(claim, now);
-  if (!pack || !enrollment || enrollment.status !== 'active') { await deps.store.advanceSchedule(claim.id, { nextAt: next.toISOString() }); return null; }
+  const one = claim.pack === ANY && enrollment ? await reminderFor(deps.store, enrollment, now) : null;
+  if ((!pack && !one) || !enrollment || enrollment.status !== 'active') { await deps.store.advanceSchedule(claim.id, { nextAt: next.toISOString() }); return null; }
   if (claim.lastSlot === slot) { await deps.store.advanceSchedule(claim.id, { nextAt: next.toISOString() }); return null; }
   // A daily reminder is skipped on a day the learner already practised.
   if (claim.kind === 'daily' && enrollment.lastActiveDay === local.day) {
@@ -78,9 +80,13 @@ async function deliver(deps: DeliveryDeps, claim: Claimed, now: Date): Promise<D
     await deps.store.advanceSchedule(claim.id, { nextAt: (decision.reason === 'quiet_hours' && sameSlot ? retry : next).toISOString() });
     return null;
   }
-  const messages = claim.kind === 'weekly' ? await weeklyMessage(deps, pack, enrollment, now) : await dailyMessage(deps, pack, enrollment, now);
+  const messages = one ? one.messages : claim.kind === 'weekly' ? await weeklyMessage(deps, pack!, enrollment, now) : await dailyMessage(deps, pack!, enrollment, now);
   const id = await deps.store.logDelivery({ scheduleId: claim.id, userId: claim.userId, pack: claim.pack, kind: claim.kind, slot, status: 'rendered' });
   await deps.store.advanceSchedule(claim.id, { nextAt: next.toISOString(), lastSlot: slot, sent: true });
+  if (one?.last) {
+    await deps.store.saveSchedule({ enrollmentId: enrollment.id, userId: claim.userId, pack: ANY, kind: 'daily', localTime: claim.localTime, weekday: null, timeZone: tz, nextAt: next.toISOString(), lastSlot: slot, enabled: false });
+    await deps.store.updateEnrollment(enrollment.id, enrollment.revision, { settings: { ...enrollment.settings, reminder: null } });
+  }
   return { id: String(id), pack: claim.pack, chatId: claim.chatId, messages };
 }
 

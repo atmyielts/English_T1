@@ -4,11 +4,13 @@ import { integer, oneOf, record, text } from '../../input.ts';
 import { SchoodAIError, type RequestContext, type RouteHandler } from '../../types.ts';
 import type { CoachRuntime } from '../runtime.ts';
 import { learnerSeam } from '../seam.ts';
+import { validReminder, validTimeZone } from '../time.ts';
 import { wayToPay } from './access.ts';
 import { cardOf, daysFor, gradeCard, SITTING, stampOf } from './cards.ts';
 import { Chat } from './chat.ts';
 import { forget, removeSubject } from './engine.ts';
 import { MAX_MATERIAL, saveMaterial } from './material.ts';
+import { setReminder } from './reminders.ts';
 import { byRecent, finished, MAX_SUBJECTS, type Subject } from './state.ts';
 
 // What the Mini App (/coach/any) reads and changes: the learner's topics, today's cards,
@@ -38,7 +40,7 @@ export function oneRoutes(runtime: (ctx: RequestContext) => CoachRuntime): Recor
         const username = rt.config.bots[ANY]?.username;
         return {
           bot: username ? `https://t.me/${username}` : null,
-          locale: chat.locale,
+          locale: chat.locale, reminder: chat.enrollment.settings.reminder ?? null, time_zone: chat.tz,
           access: way.ok ? 'open' : way.reason,
           allowance: mode.kind === 'everyone' ? { used: chat.usedToday, per_day: mode.perDay } : null,
           cards: count(cards),
@@ -102,9 +104,12 @@ export function oneRoutes(runtime: (ctx: RequestContext) => CoachRuntime): Recor
     'one-settings': {
       async PATCH(ctx) {
         const body = record(await ctx.body()), rt = runtime(ctx);
-        return await change(ctx, rt, (chat) => {
+        if (body.reminder !== undefined && body.reminder !== null && !validReminder(body.reminder)) throw new SchoodAIError('invalid_request', 'reminder must be between 08:00 and 21:59.', 400, { field: 'reminder' });
+        if (body.time_zone !== undefined && !validTimeZone(body.time_zone)) throw new SchoodAIError('invalid_request', 'time_zone is invalid.', 400, { field: 'time_zone' });
+        return await change(ctx, rt, async (chat) => {
           if (body.locale !== undefined) { chat.setLocale(oneOf(body.locale, 'locale', ANY_LOCALES)); chat.state.chosen = true; chat.touch(); }
-          return Promise.resolve({ locale: chat.locale });
+          if (body.reminder !== undefined) await setReminder(chat, body.reminder as string | null, body.time_zone as string | undefined);
+          return { locale: chat.locale, reminder: chat.enrollment.settings.reminder ?? null };
         });
       },
     },

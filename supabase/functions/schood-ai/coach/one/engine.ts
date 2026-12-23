@@ -8,6 +8,7 @@ import { clip } from './lesson.ts';
 import { dropMaterial, saveMaterial } from './material.ts';
 import { isActivity, practiceMenu } from './practice.ts';
 import { quizAnswered } from './quiz.ts';
+import { onReminder, reminderMenu, setReminder } from './reminders.ts';
 import { acceptProposal, byRecent, MAX_SUBJECTS, type Subject } from './state.ts';
 import { mayLearn, teach } from './teach.ts';
 import { readPage, wikiAddress } from './wiki.ts';
@@ -96,6 +97,7 @@ async function onCommand(chat: Chat, command: string, args: string): Promise<voi
     case 'plan': return plan(chat);
     case 'practice': return practiceMenu(chat);
     case 'review': return review(chat);
+    case 'reminder': return reminderMenu(chat);
     case 'stop': return stop(chat);
     case 'language': chat.text(chat.say('language'), [languages()]); return;
     case 'forget': chat.text(chat.say('forget_confirm'), [[chat.button('btn_delete_yes', 'f:yes'), chat.button('btn_delete_no', 'f:no')]]); return;
@@ -167,12 +169,13 @@ async function stop(chat: Chat): Promise<void> {
   }
   subject.rested = true;
   chat.touch();
-  chat.text(chat.say('stopped'));
+  chat.text(chat.say('stopped'), chat.enrollment.settings.reminder ? undefined : [[chat.button('btn_reminder', 't')]]);
 }
 
-/** Everything saved about the learner in this coach: transcripts, subjects, plans, notes. */
+/** Everything saved about the learner in this coach: transcripts, subjects, plans, notes, cards, the reminder. */
 export async function forget(chat: Chat): Promise<void> {
   const sessions = await chat.store.erase(chat.enrollment.userId, ANY);
+  await setReminder(chat, null);
   // Only today's count of free messages stays, so deleting does not reset the limit.
   chat.state = { v: 1, active: null, subjects: [], intro: null, material: null, replies: null, chosen: chat.state.chosen, day: chat.state.day };
   chat.touch();
@@ -218,6 +221,7 @@ async function onButton(chat: Chat, data: string): Promise<void> {
       if (!said) { chat.stale(); return; }
       return teach(chat, { text: said, button: true });
     }
+    case 't': return a ? onReminder(chat, a) : reminderMenu(chat);
     case 'n': return startNew(chat);
     case 's': return subjects(chat);
     case 'u': if (!named) { chat.stale(); return; } return resume(chat, named);
