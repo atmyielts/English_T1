@@ -6,6 +6,8 @@ import {
   academyVideoDelete,
   academyVideoSyncStatus,
   academyVideoUploadFile,
+  ACADEMY_VIDEO_MAX_BYTES,
+  readVideoDuration,
   type AcademyVideoAsset,
   type AcademyVideoCapability,
   type TeacherStudioLesson,
@@ -32,7 +34,7 @@ export const ManagedVideoPanel = ({ academyId, lessons }: ManagedVideoPanelProps
   const [maxDurationMinutes, setMaxDurationMinutes] = useState('30');
   const [file, setFile] = useState<File | null>(null);
   const [asset, setAsset] = useState<AcademyVideoAsset | null>(null);
-  const [progress, setProgress] = useState(0);
+  const [progress, setProgress] = useState<number | null>(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
 
@@ -77,20 +79,28 @@ export const ManagedVideoPanel = ({ academyId, lessons }: ManagedVideoPanelProps
     setProgress(0);
     try {
       const maxSeconds = Math.max(60, Math.floor(Number(maxDurationMinutes) * 60));
+      // Say what is wrong before a long upload, not after it.
+      if (file.size > ACADEMY_VIDEO_MAX_BYTES) throw new Error('This upload path supports files up to 200 MB.');
+      const durationSeconds = await readVideoDuration(file);
+      if (!durationSeconds) throw new Error('This file cannot be played in a browser. Save it as an MP4 video and try again.');
+      if (durationSeconds > maxSeconds) throw new Error('This video is longer than the maximum duration above.');
       const reservation = await academyVideoCreateUpload(academyId, {
         lesson_id: lessonId,
         title: title.trim(),
         max_duration_seconds: maxSeconds,
+        content_type: file.type,
       });
       setAsset(reservation.asset);
-      await academyVideoUploadFile(reservation.upload_url, file, setProgress);
-      let current = await academyVideoSyncStatus(academyId, reservation.asset.id);
+      if (reservation.upload_fields) setProgress(null);
+      await academyVideoUploadFile(reservation.upload_url, file, setProgress, reservation.upload_fields);
+      let current = await academyVideoSyncStatus(academyId, reservation.asset.id, durationSeconds);
       setAsset(current);
       for (let attempt = 0; attempt < 10 && ['reserved', 'uploading', 'processing'].includes(current.status); attempt += 1) {
         await new Promise((resolve) => setTimeout(resolve, 3_000));
-        current = await academyVideoSyncStatus(academyId, current.id);
+        current = await academyVideoSyncStatus(academyId, current.id, durationSeconds);
         setAsset(current);
       }
+      if (reservation.upload_fields && current.status === 'uploading') throw new Error('The video did not arrive. Delete this recording and try again.');
       await loadCapability();
     } catch (err) {
       setError(err instanceof Error ? err.message : String(err));
@@ -132,9 +142,9 @@ export const ManagedVideoPanel = ({ academyId, lessons }: ManagedVideoPanelProps
         <label>{translate('Recording title')}<input className="input" value={title} onChange={(event) => setTitle(event.target.value)} disabled={!capability?.can_upload} maxLength={240} required /></label>
         <div className="grid two">
           <label>{translate('Maximum duration (minutes)')}<input className="input" type="number" min="1" max={Math.max(1, Math.floor((capability?.quota.max_asset_duration_seconds ?? 60) / 60))} value={maxDurationMinutes} onChange={(event) => setMaxDurationMinutes(event.target.value)} disabled={!capability?.can_upload} required /></label>
-          <label>{translate('Video file (maximum 200 MB)')}<input className="input" type="file" accept="video/*" onChange={(event) => setFile(event.target.files?.[0] ?? null)} disabled={!capability?.can_upload} required /></label>
+          <label>{translate('MP4 or WebM video (maximum 200 MB)')}<input className="input" type="file" accept="video/mp4,video/webm" onChange={(event) => setFile(event.target.files?.[0] ?? null)} disabled={!capability?.can_upload} required /></label>
         </div>
-        {busy ? <progress max="100" value={progress} aria-label={translate('Video upload progress')}>{progress}%</progress> : null}
+        {busy ? <progress max="100" value={progress ?? undefined} aria-label={translate('Video upload progress')} /> : null}
         <button className="primary-btn" type="submit" disabled={busy || !capability?.can_upload || !file || !lessonId}>{busy ? translate('Uploading and processing…') : translate('Upload recording')}</button>
       </form>
       {asset ? <div className="managed-video-panel__asset"><div><strong>{asset.title}</strong><p className="small muted">{asset.status}{asset.duration_seconds ? ` · ${Math.ceil(asset.duration_seconds / 60)} min` : ''}</p>{asset.failure_message ? <p className="error-text">{asset.failure_message}</p> : null}</div><button className="small-btn" type="button" disabled={busy} onClick={() => void remove()}>{translate('Delete recording')}</button></div> : null}

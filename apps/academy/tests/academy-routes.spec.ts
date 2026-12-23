@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { expect, test, type Page, type Route } from "@playwright/test";
 import { mkdir } from "node:fs/promises";
 import { resolve } from "node:path";
@@ -4096,6 +4097,58 @@ test.describe("Academy routed workspaces with mocked Edge responses", () => {
     await page.getByRole("button", { name: "Move this group to version 2" }).click();
     await expect.poll(() => moves.length).toBe(1);
     expect(moves[0]).toMatchObject({ course_id: course.id, expected_version: 2 });
+  });
+
+  test("teacher uploads a lesson video straight to storage, and a wrong file is stopped first", async ({ page }) => {
+    await seedSessionCookie(page, "teacher-user");
+    await mockAcademyEdge(page, "teacher");
+    const calls: Array<Record<string, unknown>> = [];
+    let uploads = 0;
+    const asset = { id: "video-1", academy_id: academyId, title: "Lesson one", status: "reserved", duration_seconds: null, failure_code: null, failure_message: null, created_at: "2026-12-23T09:00:00Z" };
+    await page.route("**/functions/v1/academy-video**", route => {
+      const body = route.request().postDataJSON() as Record<string, unknown>;
+      calls.push(body);
+      if (body.action === "create-upload") return route.fulfill({ status: 201, json: { asset, upload_url: "https://storage.test/bucket", upload_fields: { key: "academy-video/x.webm", Policy: "signed" }, upload_protocol: "s3_post" } });
+      if (body.action === "sync-status") return route.fulfill({ json: { asset: { ...asset, status: "ready", duration_seconds: body.duration_seconds } } });
+      return route.fulfill({ json: { provider: "s3", provider_configured: true, global_enabled: true, academy_enabled: true, can_upload: true, reason: null, quota: { max_asset_duration_seconds: 600, max_total_stored_minutes: 60, max_monthly_upload_minutes: 60 }, usage: { stored_minutes: 0, monthly_upload_minutes: 0 } } });
+    });
+    await page.route("https://storage.test/**", route => { uploads += 1; return route.fulfill({ status: 204 }); });
+
+    await page.goto(`/academy/teacher/os?academy_id=${academyId}`);
+    await page.getByRole("button", { name: "Learning" }).click();
+    const panel = page.locator(".managed-video-panel");
+    await panel.getByLabel("Recording title").fill("Lesson one");
+    const file = panel.getByLabel("MP4 or WebM video (maximum 200 MB)");
+    const send = panel.getByRole("button", { name: "Upload recording", exact: true });
+
+    await file.setInputFiles({ name: "notes.mp4", mimeType: "video/mp4", buffer: Buffer.from("not a video") });
+    await send.click();
+    await expect(panel.locator(".error-banner")).toContainText("This file cannot be played in a browser");
+    expect(calls.some(call => call.action === "create-upload")).toBe(false);
+
+    await file.setInputFiles({ name: "lesson.webm", mimeType: "video/webm", buffer: readFileSync(new URL("./fixtures/lesson.webm", import.meta.url)) });
+    await send.click();
+    await expect(panel.locator(".managed-video-panel__asset")).toContainText("ready");
+    expect(uploads).toBe(1);
+    expect(calls.find(call => call.action === "create-upload")).toMatchObject({ content_type: "video/webm", lesson_id: lesson.id, max_duration_seconds: 600 });
+    expect(calls.find(call => call.action === "sync-status")).toMatchObject({ asset_id: "video-1", duration_seconds: 2 });
+  });
+
+  test("student watches a stored lesson video in the page", async ({ page }) => {
+    await mockLearnerCourses(page, async body => body.action === "student_curriculum" ? {
+      academy_id: academyId, classroom_id: classroomId, contact_id: studentContactId,
+      courses: [course], modules: [courseModule], lessons: [lesson], progress: [], quizzes: [], questions: [], attempts: [],
+      media: [{ id: "media-1", lesson_id: lesson.id, video_asset_id: "video-1", title: "Lesson one", status: "ready", duration_seconds: 120, position: 0 }], classroom_courses: [],
+    } : undefined);
+    await page.route("**/functions/v1/academy-video**", route => route.fulfill({ json: { asset_id: "video-1", expires_in_seconds: 14400, iframe_url: null, video_url: "https://storage.test/lesson.webm" } }));
+    await page.route("https://storage.test/**", route => route.fulfill({ contentType: "video/webm", body: readFileSync(new URL("./fixtures/lesson.webm", import.meta.url)) }));
+    await page.goto(learnerClassroomPath(classroomId));
+    await page.getByRole("button", { name: "Open lesson", exact: true }).click();
+    await page.getByRole("button", { name: "Watch lesson", exact: true }).click();
+    const video = page.locator(".managed-video__frame video");
+    await expect(video).toHaveAttribute("src", "https://storage.test/lesson.webm");
+    await expect.poll(() => video.evaluate((element: HTMLVideoElement) => element.duration)).toBeGreaterThan(1);
+    await expect(page.locator(".managed-video__frame iframe")).toHaveCount(0);
   });
 
   test("teacher can bulk-mark attendance and edit roster exceptions inline", async ({ page }) => {

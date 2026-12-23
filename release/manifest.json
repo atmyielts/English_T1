@@ -1,51 +1,54 @@
 {
   "schemaVersion": 1,
-  "releaseId": "close-inventory-gaps-dec23",
+  "releaseId": "ielts-pictures-lesson-video-dec23",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
+    "academy",
     "platform"
   ],
   "migrations": [
-    "20261228090000_hide_placeholder_exam_content.sql",
-    "20261228091000_turn_on_today_and_telegram_daily.sql"
+    "20261228092000_redrawn_ielts_writing_pictures.sql",
+    "20261228093000_lesson_video_on_s3.sql"
   ],
   "edgeFunctions": [
-    "corporate-assessment"
+    "academy-video",
+    "platform-settings"
   ],
   "sharedEdgeConsumers": [],
-  "workers": [
-    "assessment-grading",
-    "schood-bot"
-  ],
+  "workers": [],
   "requiredSecrets": [
-    "SITE_URL"
+    "CLOUDFLARE_STREAM_ACCOUNT_ID",
+    "CLOUDFLARE_STREAM_API_TOKEN",
+    "CLOUDFLARE_STREAM_CUSTOMER_CODE",
+    "CLOUDFLARE_STREAM_SIGNING_KEY_ID",
+    "CLOUDFLARE_STREAM_SIGNING_PRIVATE_JWK"
   ],
   "rolloutOrder": [
     "pages",
-    "migration:20261228090000_hide_placeholder_exam_content.sql",
-    "migration:20261228091000_turn_on_today_and_telegram_daily.sql",
-    "secret:SITE_URL",
-    "function:corporate-assessment",
-    "worker:assessment-grading",
-    "worker:schood-bot",
-    "verify:close-inventory-gaps-dec23"
+    "migration:20261228092000_redrawn_ielts_writing_pictures.sql",
+    "migration:20261228093000_lesson_video_on_s3.sql",
+    "secret:CLOUDFLARE_STREAM_ACCOUNT_ID",
+    "secret:CLOUDFLARE_STREAM_API_TOKEN",
+    "secret:CLOUDFLARE_STREAM_CUSTOMER_CODE",
+    "secret:CLOUDFLARE_STREAM_SIGNING_KEY_ID",
+    "secret:CLOUDFLARE_STREAM_SIGNING_PRIVATE_JWK",
+    "function:academy-video",
+    "function:platform-settings",
+    "verify:ielts-pictures-lesson-video-dec23"
   ],
   "manualFollowUps": [
-    "Already in production on 2026-12-23, before this merge: migrations 20261218090000, 20261219100000 and 20261219200000; functions platform-settings, student-center, telegram-app, hub and sat-practice from main; the assessment-grading Worker with its two queues (schood-assessment-grading, schood-assessment-grading-dlq) and ASSESSMENT_GRADING_SECRET set on both sides.",
-    "After Pages, run supabase db push --linked from an isolated migration history whose dry run lists only this release's two files. Keep the nine #220 payment migrations, 20261219300000 and 20261219400000 out of it.",
-    "SITE_URL has a default (https://schood.online) in corporate-assessment and is not set in production; leave it, or: supabase secrets set SITE_URL=https://schood.online.",
-    "Then supabase functions deploy corporate-assessment. It stops creating tests and invitations (410) and still lists stored ones.",
-    "Worker assessment-grading: already deployed with this configuration (wrangler deploy --env production). Worker schood-bot: wrangler deploy in workers/schood-bot. /help offers the Schood AI commands only once SCHOOD_AI_SERVICE_SECRET is set on the bot; that secret is not part of this release."
+    "The 41 new pictures are already in the private ielts-assets bucket under contentgen/ielts/2026-12-23/ (added 2026-12-23).",
+    "After Pages, run supabase db push --linked from an isolated migration history whose dry run lists only this release's two files. Then supabase functions deploy academy-video, then supabase functions deploy platform-settings.",
+    "Lesson video stays off: S3_BUCKET in production names a bucket (schood-project) that Amazon says does not exist. Point S3_BUCKET, S3_REGION, AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY at working storage, press Test connection in Admin settings, then turn on the upload switch and approve an academy.",
+    "The CLOUDFLARE_STREAM secrets are only for the older Cloudflare option and are not needed for S3; leave them unset, or: supabase secrets set CLOUDFLARE_STREAM_ACCOUNT_ID=<value>; supabase secrets set CLOUDFLARE_STREAM_API_TOKEN=<value>; supabase secrets set CLOUDFLARE_STREAM_CUSTOMER_CODE=<value>; supabase secrets set CLOUDFLARE_STREAM_SIGNING_KEY_ID=<value>; supabase secrets set CLOUDFLARE_STREAM_SIGNING_PRIVATE_JWK=<value>."
   ],
   "verification": [
-    "SAT and TOEFL simulators no longer list the three early tests each or the old practice banks; the 125 SAT mocks and the 2026 TOEFL content are unchanged.",
-    "/student-center shows the Today list and the study tools; the home page footer opens /courses and /marketplace.",
-    "/corporate-assessment and /corporate-test?invite=x explain the move and open company.schood.online.",
-    "The bot answers /help and /start; the grading Worker logs assessment.grading.dispatch every minute with no error."
+    "An IELTS Academic mock shows the redrawn Task 1 picture; content_units has 40 mock pictures and the old library table pointing at ielts-assets/contentgen/ielts/2026-12-23.",
+    "Admin settings shows Amazon S3 video controls; Academy still says managed video is disabled."
   ],
   "rollback": {
-    "frontend": "Roll the schood-platform Pages project back to the previous deployment.",
-    "backend": "Placeholder tests: set is_active = true on the ten ids in the migration. Today and Telegram switches: turn them off in Admin settings. Bot: wrangler rollback to version 41a13454. Function: redeploy corporate-assessment from the previous main commit."
+    "frontend": "Roll the schood-academy and schood-platform Pages projects back to the previous deployment.",
+    "backend": "Pictures: set data.storage back from metadata.previous_storage. Video: uploads are off, so set academy_video_provider back to cloudflare_stream and redeploy both functions from the previous main commit."
   }
 }

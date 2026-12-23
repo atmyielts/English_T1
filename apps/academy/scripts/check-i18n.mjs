@@ -23,6 +23,10 @@ const uiMetadataKeys = new Set([
   'subheadline',
 ]);
 const runtimeKeys = [
+  "This file cannot be played in a browser. Save it as an MP4 video and try again.",
+  "This video is longer than the maximum duration above.",
+  "The video did not arrive. Delete this recording and try again.",
+  "This recording could not be opened.",
   "If you are under 18, a parent or guardian turns this on from the parent page.",
   "You are not a learner at this centre.",
   "Your parent access does not include homework.",

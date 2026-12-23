@@ -96,6 +96,8 @@
     "test:academy:sessions": "node scripts/test-academy-session-rescheduling.mjs",
     "test:academy:sessions:native": "node scripts/test-academy-session-rescheduling.mjs --native",
     "test:academy:room-calendar": "deno test --no-lock supabase/functions/academy/room-timetable.test.ts scripts/test-academy-room-timetable-model.ts scripts/test-academy-local-time.ts && node scripts/test-academy-room-timetable.mjs",
+    "test:academy:lesson-video": "deno test --allow-env --allow-read --allow-sys supabase/functions/academy-video/ && node scripts/test-academy-lesson-video.mjs",
+    "test:ielts:writing-pictures": "node scripts/test-ielts-writing-pictures.mjs",
     "test:academy:booking": "deno test --no-lock supabase/functions/academy/timetable-generation.test.ts && node scripts/test-academy-timetable-generation.mjs",
     "test:academy:booking:native": "node scripts/test-academy-timetable-generation.mjs --native",
     "test:academy:booking:rest": "node scripts/test-academy-timetable-generation.mjs --native --rest",
@@ -140,6 +142,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "3.1085.0",
+    "@aws-sdk/s3-presigned-post": "3.1085.0",
     "@aws-sdk/s3-request-presigner": "3.1085.0",
     "@supabase/supabase-js": "^2.89.0",
     "nodemailer": "10.2.1"

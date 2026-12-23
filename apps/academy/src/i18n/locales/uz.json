@@ -1,4 +1,9 @@
 {
+  "This file cannot be played in a browser. Save it as an MP4 video and try again.": "Bu video brauzerda ochilmaydi. Uni MP4 formatida saqlab, qayta urinib ko‘ring.",
+  "This video is longer than the maximum duration above.": "Video yuqorida ko‘rsatilgan vaqtdan uzunroq.",
+  "The video did not arrive. Delete this recording and try again.": "Video yuklanmadi. Bu yozuvni o‘chirib, qayta urinib ko‘ring.",
+  "MP4 or WebM video (maximum 200 MB)": "MP4 yoki WebM video (200 MB gacha)",
+  "This recording could not be opened.": "Yozuvni ochib bo‘lmadi.",
   "Start date": "Boshlanish sanasi",
   "End date": "Tugash sanasi",
   "Decision notes": "Qaror izohi",
@@ -2387,7 +2392,6 @@
   "Verified lesson delivery recorded.": "Tasdiqlangan dars o‘tilishi qayd etildi.",
   "Version": "Versiya",
   "via": "orqali",
-  "Video file (maximum 200 MB)": "Video fayl (ko‘pi bilan 200 MB)",
   "Video is added to a published lesson only when managed hosting is enabled for this academy.": "Video faqat ushbu akademiya uchun boshqariladigan hosting yoqilganda nashr qilingan darsga qo‘shiladi.",
   "Video upload progress": "Video yuklash jarayoni",
   "Videos": "Videolar",
