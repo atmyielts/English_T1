@@ -312,6 +312,7 @@ export const en = {
   'checkout.button.checkStatus': 'Check status',
   'checkout.button.payOnClick': 'Pay with Click',
   'checkout.button.payByCard': 'Pay by card',
+  'account.telegram.connected': 'Your Telegram is connected.',
   'checkout.tribute.title': 'Paying with a card from another country?',
   'checkout.tribute.desc': 'Pay on Tribute with a Visa or Mastercard. The price is set in another currency.',
   'checkout.tribute.safe': "Tribute has Telegram's verified badge. You enter your card there, so Schood never sees it.",

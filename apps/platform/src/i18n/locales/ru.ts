@@ -323,6 +323,7 @@ export const ru: Partial<Record<TranslationKey, string>> = {
   'checkout.button.checkStatus': 'Проверить статус',
   'checkout.button.payOnClick': 'Оплатить через Click',
   'checkout.button.payByCard': 'Оплатить картой',
+  'account.telegram.connected': 'Ваш Telegram подключён.',
   'checkout.tribute.title': 'Платите картой другой страны?',
   'checkout.tribute.desc': 'Оплатите через Tribute картой Visa или Mastercard. Цена указана в другой валюте.',
   'checkout.tribute.safe': "У Tribute есть официальная галочка Telegram. Данные карты вы вводите там, Schood их не видит.",
