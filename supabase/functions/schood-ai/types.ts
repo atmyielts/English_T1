@@ -121,7 +121,7 @@ export interface PlanState {
   workspaceKind: WorkspaceKind;
   /** Plans in force here: personal plans in a personal workspace, workspace plans in a centre. */
   plans: PlanCode[];
-  /** Features granted directly (a coach pass, a team seat). */
+  /** Features granted directly. */
   features: string[];
   /** Schood admin or allowlisted tester (for a centre: its owner is). */
   beta: boolean;
@@ -142,11 +142,10 @@ export interface PlanState {
 // --- Credits ---------------------------------------------------------------------------
 
 /**
- * One source of plan credits in force now: `plan:plus`, `coach-pass:<product id>`,
- * `coach-team:<team id>`, `family:plus`, `beta`. Each has its own 30-day cycle, kept by its key
+ * One source of plan credits in force now: `plan:plus`, `family:plus`, `beta`. Each has its own 30-day cycle, kept by its key
  * (ai_credit_sources), so the key must stay the same when a place is left and taken again.
  * `start` and `end` are the entitlement's own (null: unknown start, no end).
- * `prorate` (Coach Teams, whose orders buy seat-days of any length): each cycle earns the share of
+ * `prorate` (an entitlement of any length, sold by the day): each cycle earns the share of
  * `monthly` the entitlement covers of its 30 days, rounded up, and the difference when the end
  * moves. `start` is then the start of the paid period.
  */

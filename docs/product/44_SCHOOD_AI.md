@@ -123,48 +123,34 @@ A material can be exported to:
 | C15 | Bring your own model key | The centre plugs in its own provider key. Schood charges a platform fee instead of credits for those calls. | Enterprise |
 | C16 | Lesson observation coach | An observer's notes or a lesson plan become structured feedback for the teacher against the centre's standards, tracked over a term. | Centre Pro |
 
-## Schood Coaches: a family of Telegram AI bots `[DECIDED]` 2026-10-30
+## Schood Coach: one Telegram coach for anything `[DECIDED]` 2026-12-23
 
-A small set of standalone Telegram bots, each a deep coach for one skill, from IELTS to sales. People start them in Telegram and use them straight away (plug and play). The set stays small; each coach is meant to go deeper than anything else people can get in Telegram. Each is one "coach pack" running on a single shared engine, so adding a new coach means adding a pack and a bot token, with no new code.
+One Telegram bot that teaches whatever the learner asks for: a school subject, a language, a skill for work, a hobby. It works in Uzbek, Russian and English. It replaces the six subject coaches (IELTS, Speaking, Admission Maths, Sales, Career, Public Speaking) that were built in October 2026 and had no users. Their code, bots, passes, Coach Team and Sales exams are gone; certificates they issued can still be checked at `/coach/verify/<code>`.
 
-### The first six coaches
+**A lesson**
+- The learner writes what they want. The coach makes a plan of 4 to 6 steps and starts step one in the same reply. A vague wish gets one question first.
+- One idea at a time, then a small check. A wrong answer gets hints before the answer. A step is done only when the learner has shown it.
+- It keeps several subjects at once, resumes where the learner stopped, and can stop, change the topic or delete everything.
+- It teaches medical, legal and money subjects but gives no personal advice, and it refuses what could hurt somebody.
 
-| ID | Coach | What makes it deep |
-|---|---|---|
-| B1 | **IELTS Coach** | **Speaking:** a full Parts 1–3 examiner over voice messages, following real test flow and timing (a cue card with a 1-minute prep timer and a 2-minute talk). It gives a band per criterion with quoted evidence, fluency numbers (words per minute, pauses, fillers), and "say it better" upgrades for every answer, then you re-record. **Writing:** Task 1 and Task 2 by photo or text, with a band per criterion, an essay ladder and drills on your recurring errors. **Reading and Listening:** daily timed mini-sets with checked keys and strategy by question type. **Also:** topic vocabulary with spaced-repetition quiz polls, a plan to the exam date, a predicted band and a weekly mock linked to the Schood simulator. |
-| B2 | **English Speaking Partner** | Everyday fluency from A2 to C1 through voice role-plays (work, travel, shops, doctor, small talk) that adapt to your level. You choose gentle or strict correction mode. It has pronunciation shadowing and a phrase bank with spaced repetition. A weekly fluency report tracks words per minute, filler rate, vocabulary range and error types. Beginners get explanations in Uzbek or Russian. |
-| B3 | **Admission Maths Coach** | Daily problem sets chosen by topic mastery, from the `subject-core` topic graph and the Admission bank. Send a photo of a problem for hints, then the worked solution. Also timed mini-mocks, a mistake notebook, a percentile against other users and a predicted score. Uzbek and Russian. |
-| B4 | **Sales Coach** | **Skill tree:** prospecting, cold-call openings, discovery questions, value pitch, objection handling (price, "I'll think about it", a competitor, no budget, "send me info"), closing, follow-up, negotiation, shop-floor selling, and Telegram and Instagram DM selling. **Role-plays:** voice role-plays in Uzbek, Russian or English against buyer personas with a hidden state (budget, pain, decision power, mood) that reacts to what you say. **After each call:** a scorecard (talk ratio, questions asked, objections handled, whether a next step was secured) and a replay with better lines. **Also:** a script builder for your own product, rapid-fire objection drills, and a team mode with a leaderboard and a manager view. |
-| B5 | **Career and Interview Coach** | A CV rewrite in uz/ru/en, cover letters, and LinkedIn and hh.uz profiles. Mock interviews: HR, behavioural (STAR method), role-specific, salary negotiation role-play, and student-visa interview practice. A job-search plan. Visa and legal facts come only from a curated, dated dataset and are marked "check the official site". |
-| B6 | **Public Speaking Coach** | Voice analysis of pace, fillers ("ee", "aa", "типа", "anu"), pauses, structure (hook, points, close) and clarity. Drills: elevator pitch, impromptu topics, storytelling, rehearsing a presentation with a Q&A role-play. Weekly progress. |
+**What it uses while teaching**
 
-Candidate next packs, in validation order: Korean EPS-TOPIK, Russian, Customer Service, Negotiation, Team Leadership.
+| Tool | How it is kept honest |
+|---|---|
+| Exact maths | The answer is worked out by code (`packages/coach-packs/src/calc.ts`), not by the model. A lesson with a wrong sum is not sent. |
+| Quizzes | Telegram quiz polls and buttons, one right answer. |
+| Review cards | Made from the lessons, shown again with the FSRS scheduler the English apps use. No AI. |
+| Facts | A short Wikipedia summary with its link. Without a source the coach says it is not sure. |
+| The learner's own material | Pasted text, a PDF read on the learner's device, a photo of a page or a problem. |
+| Practice | Role play, "explain it back to me", exercises. Code is read, never run. |
 
-### Depth standard every coach must meet
+**Mini App** (`/coach/any` in `apps/schood-ai`): subjects and the steps shown so far, today's cards, lesson notes, adding material, the reminder time, the language, deleting everything. No invented scores.
 
-- **The Schood loop:** placement diagnostic → goal → daily plan → gap tracking → outcome (a mock or assessment), per `00_PRINCIPLES`.
-- **Structured content:** a skill tree with levels; authored lessons, drills, scenarios and rubrics per node; AI-generated variants pass the same checks as T2.
-- **Voice first:** voice messages for role-plays and speaking. Speech-to-text with word timestamps powers the fluency numbers; persona replies can come back as voice when a text-to-speech provider is configured; text works everywhere.
-- **Evidence-based scoring:** every score cites the learner's own words. Each rubric has a calibration set in the repo, and CI checks score agreement and run-to-run consistency against fixtures. A live evaluation script reports the same against real models.
-- **Memory:** a learner model per coach (mastery per skill node, recurring errors, preferences) that shapes every next drill.
-- **Visible results:** a weekly report with before/after numbers, level-ups with a verifiable certificate link people can share, streaks, and reminders at the learner's chosen time.
-- **Rich screens:** a Telegram Mini App (the `/coach/<pack>` routes of `apps/schood-ai`) for the dashboard, charts, reports, long feedback and the plan.
-- **One account:** coaches link to the learner's Schood account through `telegram-link`. One subscription covers web and bots.
+**Reminders**: at most one a day at the learner's time, only on a day without a lesson, never at night, and none after seven quiet days.
 
-### Engine
+**Who may use it** is one server setting, `SCHOOD_AI_ONE_COACH_ACCESS`: `testers` (default), `plans`, or `everyone:<n>` (n free lesson messages a day). The owner chooses. The under-18 consent, the daily AI caps and the owner's AI switches apply to all three. A lesson message costs 1 credit, only when a lesson was delivered; reading, cards and settings are free.
 
-- **Worker:** `workers/schood-coach-bots` (Cloudflare, free plan) receives webhooks for every coach bot at `/tg/<pack>`. It checks each bot's secret-token header, runs a cron for reminders and weekly reports, and relays to the function's `coach` area with a service secret.
-- **Packs** live in `packages/coach-packs/<pack>/`. Each holds a manifest (names in uz/ru/en, audience, skill tree), the diagnostic, lessons and drills, scenarios and personas, rubrics with calibration sets, plan rules, reminder copy, milestones and free sample outputs. The engine validates every pack on load and in CI.
-- **Tables:** `coach_enrollments`, `coach_sessions`, `coach_turns`, `coach_scores` (per criterion, with evidence), `coach_mastery`, `coach_schedules`, `coach_certificates`.
-- **Speech:** through the provider-agnostic gateway (`stt` and `tts` capabilities). A free option to evaluate is Cloudflare Workers AI Whisper on the existing Cloudflare account, within its free daily allowance `[VERIFY]` limits and Uzbek accuracy. Paid options such as OpenAI or Groq Whisper can be added in the admin console.
-
-### Selling the coaches
-
-- **Free users:** the non-AI placement diagnostic (auto-scored, no model calls) and sample reports. Every AI turn needs a plan, per the no-free-usage rule.
-- **Plans:** all six coaches are included in Schood AI Plus and Plus Family. The plan itself opens them; it grants no passes. A single-coach pass costs 29,000 / 30 days `[ASSUMPTION]`. A pass or team seat held next to Plus or Plus Family adds its own credits.
-- **Team plans** for companies and centres (sales teams, HR, call centres) cost 39,000 per seat / 30 days, with at least 5 seats `[ASSUMPTION]`. They include a manager dashboard and leaderboard.
-- **Payment:** through the Schood account (Click on the web). `[VERIFY]` Telegram's current rules for selling digital goods inside bots (Telegram Stars); owner decision on offering Stars.
-- **Owner actions:** create the six bots in BotFather and set their tokens as worker secrets; decide the speech provider.
+**Built in**: `workers/schood-coach-bots` (Telegram), `supabase/functions/schood-ai/coach/one` (the lessons), `packages/coach-packs` (texts and maths), the existing `coach_enrollments`, `coach_sessions` and `coach_turns` tables. Voice is off until a speech provider is set in the model registry.
 
 ## Lifetime engagement layer `[DECIDED]` 2026-10-30
 
@@ -173,17 +159,17 @@ The aim is a daily habit that lasts years and a learner who spends more over tim
 | ID | Feature | Why people come back |
 |---|---|---|
 | E1 | **Journeys** | Multi-month programmes with weekly chapters and a graduation, such as "IELTS 5.5 → 7.0 in 16 weeks", "Sales: first 90 days", "Speaking confidence in 60 days". There is always a next chapter. |
-| E2 | **Lifetime path** | After every outcome, the next goal is ready: admission → IELTS → university essays → visa interview → career coach → sales or public speaking. Schood moves with the person from school to work. |
+| E2 | **Lifetime path** | After every outcome, the next goal is ready: admission → IELTS → university essays → visa interview → a job → skills for work. Schood moves with the person from school to work. |
 | E3 | **Skill Passport** | One verifiable profile: certificates, levels, verified exam results and chosen voice and writing samples, shareable by link with employers, universities and centres. It gains value every year, which makes it hard to leave. |
 | E4 | **Leagues** | Weekly leagues of about 30 people at a similar level. The top go up and the bottom go down. XP comes only from verified learning, never from just opening the app. |
 | E5 | **Streaks, daily quests, weekly challenges** | One small first step in Telegram each day, three daily quests, and a weekly challenge. Streak freezes are earned with XP. |
 | E6 | **Squads and duels** | Squads of up to 5 friends share a weekly goal and a squad streak. Duels (L17) are part of this. Friends keep each other coming back. |
 | E7 | **Then vs now** | Your voice from day 1 played next to today's, and your first essay next to your latest, each with its scores. Progress you can hear is the strongest reason to renew. |
-| E8 | **Story mode** | Serial stories at the learner's level with daily episodes, choices and cliffhangers: an English drama series from A1 to C1, and "your first month as a sales rep" for the Sales Coach. Reading and listening practice people want to continue. Arcs are authored, and AI fills in the episodes within them. |
+| E8 | **Story mode** | Serial stories at the learner's level with daily episodes, choices and cliffhangers: an English drama series from A1 to C1, and "your first month as a sales rep". Reading and listening practice people want to continue. Arcs are authored, and AI fills in the episodes within them. |
 | E9 | **A coach that remembers** | It knows the exam date, the interview on Thursday and the weak spot from last week, and checks in at the right moment: "Your interview is Thursday: 10-minute rehearsal tonight?" |
-| E10 | **Seasons and live events** | Quarterly seasons with new scenarios, topics and rewards; a weekly national mock; monthly speaking and sales tournaments, with prizes sponsored by centres and universities. |
+| E10 | **Seasons and live events** | Quarterly seasons with new scenarios, topics and rewards; a weekly national mock; monthly speaking tournaments, with prizes sponsored by centres and universities. |
 | E11 | **Regional and centre leaderboards** | City, school and centre rankings, and a centre-vs-centre league. Centres promote it because it markets them. |
-| E12 | **Skill Certificates** | Paid certificate exams per coach level (for example "Sales Level 2", "Speaking B2"), proctored with Proctor Lite and verifiable by QR. They become a target to train for. |
+| E12 | **Skill Certificates** | Paid certificate exams per level (for example "Speaking B2"), proctored with Proctor Lite and verifiable by QR. They become a target to train for. |
 | E13 | **Talent pool** (later stage) | Learners who opt in can be found by employers, universities and centres through their Skill Passport. Employers pay. Consent is required and can be withdrawn at any time. |
 | E14 | **Win-back** | When a streak or journey is at risk: a personal message showing the progress they would lose, and a return offer after a lapse. Within quiet hours and a daily message limit. |
 
@@ -230,10 +216,8 @@ The price table lives in `packages/ai-core`, so the app shows the cost before ev
 | Schood AI Centre | 490,000 / 30 days | 5 teacher seats, Student Assistant for up to 100 students, 10,000 pooled credits, C1–C7, T7, T8, C9 |
 | Schood AI Centre Pro | 1,290,000 / 30 days | 15 seats, 400 students, 40,000 pooled credits, everything in Centre plus C8, C10–C14, C16 |
 | Enterprise | By contract | Centre Pro plus C15 bring your own key, an SLA, and custom limits |
-| Coach pass (one Telegram coach) | 29,000 / 30 days | Unlimited fair use of one coach bot (B1–B6). All six are included in Plus and Plus Family. |
-| Coach Team | 39,000 per seat / 30 days, 5 seats minimum | One or more coaches for a company or centre team, with a manager dashboard and leaderboard |
 | Plus Annual / Plus Family Annual | 399,000 / 729,000 per year | About a third off monthly. The main long-term plan, offered at every milestone and graduation. |
-| Skill Certificate exam (E12) | 79,000 per sitting | One sitting of one exam: English Speaking B1 or B2, Sales Level 1 or Level 2 (no other coach has one yet). Proctored, checked by a person, verifiable by QR. A Schood certificate, not an official exam result. |
+| Skill Certificate exam (E12) | 79,000 per sitting | One sitting of one exam: English Speaking B1 or B2. The Sales exams were retired with the Sales Coach; certificates already given stay valid. Proctored, checked by a person, verifiable by QR. A Schood certificate, not an official exam result. |
 | Talent pool access (E13) | By contract, later | For employers, universities and centres searching opted-in learners |
 | Event sponsorship (E10, E11) | By contract | Centres and universities sponsor tournaments, leagues and prizes |
 | Add-ons | Teacher seat 79,000; 100 students 59,000; 1,000 credits 29,000; 10,000 credits 149,000; wholesale per resold student (C9) 9,000 | Add-ons to the plans above |
@@ -247,10 +231,10 @@ The price table lives in `packages/ai-core`, so the app shows the cost before ev
 ### Selling, as built (phase 5, `claude/ai-pricing`)
 
 - **Catalogue:** every row of the table above except Enterprise (a contract on the workspace), talent pool, sponsorship and the C9 wholesale rate is a product and plan in migration `20261030500000`, seeded inactive with deterministic ids (`packages/ai-core/src/catalog.ts`). Coach Team is sold in 5, 10 and 20 seats at 39,000 a seat `[ASSUMPTION]` sizes. Gifts cost what buying for yourself costs.
-- **Launch, one owner decision:** `select public.ai_pricing_launch(true);` in the Supabase SQL editor sets the launch switch (`ai_settings.features['pricing.launch']`) and puts the self-serve plans on sale in one transaction. Plan-based access then applies to everyone and the beta list becomes optional. `ai_pricing_launch(false)` undoes both, and the next launch brings back only what it took off sale: a plan that support withdrew stays withdrawn. While the launch is off nobody but testers and Schood admins can redeem a gift or set up a Coach Team; gifts and orders wait. The "Ask Schood AI" links in the other apps are a separate build flag: they appear when CI builds the seven apps with `VITE_SCHOOD_AI_LINKS=1`. `deploy-pages.yml` does not pass it yet: at launch add `VITE_SCHOOD_AI_LINKS: ${{ vars.VITE_SCHOOD_AI_LINKS || '0' }}` to its build env (as `VITE_ACADEMY_HOMEWORK_OS` is), set the repository variable to `1` and let the next `main` deploy rebuild them.
-- **Checkout:** `/pricing` on ai.schood.online hands off to `schood.online/checkout`. The platform builds the way back itself (`/pricing/done?plan=<slug>` of the plan bought), and that page fulfils credit packs, gift codes, certificate sittings and Coach Team orders once per payment. A paid order that cannot be delivered is kept for support, and its buyer is told to contact support. Centre plans and add-ons say "request through support".
+- **Launch, one owner decision:** `select public.ai_pricing_launch(true);` in the Supabase SQL editor sets the launch switch (`ai_settings.features['pricing.launch']`) and puts the self-serve plans on sale in one transaction. Plan-based access then applies to everyone and the beta list becomes optional. `ai_pricing_launch(false)` undoes both, and the next launch brings back only what it took off sale: a plan that support withdrew stays withdrawn. While the launch is off nobody but testers and Schood admins can redeem a gift; gifts wait. The "Ask Schood AI" links in the other apps are a separate build flag: they appear when CI builds the seven apps with `VITE_SCHOOD_AI_LINKS=1`. `deploy-pages.yml` does not pass it yet: at launch add `VITE_SCHOOD_AI_LINKS: ${{ vars.VITE_SCHOOD_AI_LINKS || '0' }}` to its build env (as `VITE_ACADEMY_HOMEWORK_OS` is), set the repository variable to `1` and let the next `main` deploy rebuild them.
+- **Checkout:** `/pricing` on ai.schood.online hands off to `schood.online/checkout`. The platform builds the way back itself (`/pricing/done?plan=<slug>` of the plan bought), and that page fulfils credit packs, gift codes and certificate sittings once per payment. A paid order that cannot be delivered is kept for support, and its buyer is told to contact support. Centre plans and add-ons say "request through support".
 - **No free AI through other doors:** Schood AI products have no free trial (`trial-claim` refuses them and the launch writes a trial-off override for each), an academy cannot grant them, put them in an offer or mark a payment for such an offer paid, Schood AI ignores every academy entitlement anyway (Schood's own sales and support grants are `entitlements` rows), and no Schood AI plan can be bought as a seat pack or issued as a seat or voucher. Only a Schood sale, a Schood AI gift or a grant by Schood staff counts.
-- **Coach Team orders keep their value in seat-days.** An order added to a team gives seats and days in proportion: the remaining days times the seats plus the ordered days times the ordered seats, spread over the new size. The buyer chooses to extend the time or to add seats, and sees the exact result first. A suspended team is not extended; the order waits. Credits follow the same proportion: each seat earns credits for the days that were paid for, so a quarter of the price brings a quarter of a month's credits.
+- **Coach Team orders** (retired; none can be bought or set up) kept their value in seat-days. An order added to a team gives seats and days in proportion: the remaining days times the seats plus the ordered days times the ordered seats, spread over the new size. The buyer chooses to extend the time or to add seats, and sees the exact result first. A suspended team is not extended; the order waits. Credits follow the same proportion: each seat earns credits for the days that were paid for, so a quarter of the price brings a quarter of a month's credits.
 - **Refunds `[DECIDED]`:** when a payment is refunded, the plan and the unused credits it gave stop at once. A pack loses what is left of it; an unredeemed gift code stops working and a redeemed gift loses its unused days or credits; an exam sitting that was not started is withdrawn; a plan, a pass or a Coach Team order loses exactly its own unused time and seats (time and seat-days are used in the order they were bought, so a used-up order gives nothing back; seats and days support added to a team by hand are used after all the bought ones and stay, and less than a second of a team's time is not taken). A refunded Plus Family stops Plus only for the children linked to that parent now, and not for a child another parent's running Family still covers. A refund recorded while the plan's grant is still being written (or got stuck) waits and takes the days once the grant completes; a grant that stays stuck is for support (admin payments, incomplete grants). What other payments gave always stays, and where the records cannot say exactly what a payment added, the smaller amount is taken. The money is returned by a person in the Click cabinet; nothing in Schood AI moves money. **Two steps for the person who does it:** (1) return the money in Click, (2) open ai.schood.online/admin, Workspaces, "Record a refund", enter the payment ID (Click's `merchant_trans_id`), check what stops, give a reason and confirm. Step 2 is needed every time: Click does not tell Schood about a refund, and a paid Click payment keeps its status `paid`. /pricing says in one sentence that a refund ends the plan and its unused credits; it does not say when a refund is given.
 - **Open owner decisions:** the prices, Telegram Stars `[VERIFY]`, when Schood gives a refund (and a public refund policy), whether bought credits alone should unlock learner features (today they top up a plan, pass or seat), gift and sitting validity (365 days `[ASSUMPTION]`).
 
@@ -351,8 +335,8 @@ supabase/migrations/2026103*_schood_ai_*.sql
 | 3. Teachers | T1–T6, T9–T15 | `claude/ai-teacher` | `20261030300000–399999` |
 | 4. Centres | T7, T8, C1–C16, Academy and Assessment Cloud exports | `claude/ai-centre` | `20261030400000–499999` |
 | 5. Selling | Products, plans, bundles, credit packs, gifts, coach passes, team plans, `/pricing`, platform discovery, plan gates on (ships last) | `claude/ai-pricing` | `20261030500000–599999` |
-| 6. Coach engine | `workers/schood-coach-bots`, the `coach` area, Mini App screens, pack format and validator, calibration harness, B1 IELTS and B2 Speaking Partner | `claude/ai-coach` | `20261030600000–699999` |
-| 7. Coach packs | B3 Admission Maths, B4 Sales, B5 Career and Interview, B6 Public Speaking | `claude/ai-coach-packs` | `20261030700000–799999` |
+| 6. Coach engine (replaced by the one Schood Coach in December 2026) | `workers/schood-coach-bots`, the `coach` area, Mini App screens, pack format and validator, calibration harness, B1 IELTS and B2 Speaking Partner | `claude/ai-coach` | `20261030600000–699999` |
+| 7. Coach packs (retired in December 2026) | B3 Admission Maths, B4 Sales, B5 Career and Interview, B6 Public Speaking | `claude/ai-coach-packs` | `20261030700000–799999` |
 | 8. Lifetime engagement | E1–E14 engine (`engage` area), journeys, story-mode arcs, Skill Passport pages, leagues and squads, seasons, certificates on Proctor Lite. Reuses the existing `user-streak`, `referrals` and `certificates` functions instead of duplicating them. | `claude/ai-engage` | `20261030800000–899999` |
 
 ## Done when
@@ -362,7 +346,7 @@ supabase/migrations/2026103*_schood_ai_*.sql
 - A centre owner creates the centre workspace, invites teachers and students, sets budgets, turns on the admissions agent, and receives the Monday brief.
 - A Schood admin adds a new provider and model in the console, routes a feature to it, and sees its cost per call, with no deploy.
 - Every action shows its credit cost first, charges exactly that, and refunds on failure.
-- Each of the six coach bots runs the full loop (diagnostic, goal, daily plan, voice role-play or practice, evidence-based scores, weekly report, certificate), passes its calibration checks, and works in its languages.
+- Schood Coach takes any subject from the first message to the last step in uz/ru/en, with checked maths, cards, reminders and its Mini App.
 - A learner who finishes a goal is offered the next one on their lifetime path. Their Skill Passport shows every certificate and verified result. They can play their day-1 voice next to today's, and they are in a weekly league and a squad.
 - Plans exist and switch on with one owner decision.
 

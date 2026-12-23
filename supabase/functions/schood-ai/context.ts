@@ -336,7 +336,7 @@ export function createRequestContext(deps: ContextDeps, input: ContextInput): Re
         return session;
       },
       async telegramLink(link) {
-        // The coach bots link Telegram accounts on a system route: the secret alone, never a person.
+        // The coach bot links Telegram accounts on a system route: the secret alone, never a person.
         if (caller !== 'system') throw new SchoodAIError('telegram_link_not_allowed', 'ctx.auth.telegramLink is for system routes.', 500);
         if (!/^[0-9]{1,20}$/.test(link.chatId) || (link.action === 'validate' && !/^[A-Za-z0-9_-]{32,64}$/.test(link.token ?? ''))) throw new SchoodAIError('invalid_request', 'chat_id or token is invalid.', 400);
         if (!deps.telegramLink) throw new SchoodAIError('telegram_link_unavailable', 'Linking is not available right now.', 503);

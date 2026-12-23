@@ -29,7 +29,7 @@ const KIND = /^[a-z][a-z0-9_]{1,30}(\.[a-z][a-z0-9_.-]{1,40})?$/;
 
 /**
  * A kind of message your area sends through ctx.notify (the channel you pass, for
- * example `engage.winback` or `coach.ielts`). Settings lists every registered kind
+ * example `engage.winback` or `coach.any`). Settings lists every registered kind
  * so people can mute it; muting the area prefix (`engage`) mutes all of its kinds.
  */
 export function registerNotifyKind(key: string, definition: { area: Area; label: Record<Locale, string> }): void {

@@ -1,18 +1,16 @@
 import { api, ApiError, type Translate } from '../core/index.ts';
-import type { CatalogPlanView, CatalogView, MineView, RedeemView, TeamOption } from './types.ts';
+import type { CatalogPlanView, CatalogView, MineView, RedeemView } from './types.ts';
 
 // The pricing routes (supabase/functions/schood-ai/pricing/routes.ts) and the handoff to
 // the platform's own checkout (schood.online/checkout). Nothing here takes money.
 
-export type { CatalogPlanView, CatalogView, GiftView, MineView, PurchaseView, RedeemView, TeamOption, TeamOrderView } from './types.ts';
+export type { CatalogPlanView, CatalogView, GiftView, MineView, PurchaseView, RedeemView } from './types.ts';
 
 export const getCatalog = () => api<CatalogView>('pricing/catalog', { anonymous: true });
 export const getMine = () => api<MineView>('pricing/me');
 /** `payment`: the one the checkout return link names; the answer says its plan and status when it is this person's. */
 export const syncMine = (payment?: string | null) => api<MineView>('pricing/sync', { method: 'POST', query: { payment: payment || undefined } });
 export const redeemGift = (code: string) => api<RedeemView>('pricing/gift-redeem', { method: 'POST', body: { code } });
-export const setUpTeam = (body: { payment_id: string } & ({ name: string; packs: string[] } | Pick<TeamOption, 'team_id' | 'mode'>)) =>
-  api<{ team: Record<string, unknown>; replayed: boolean }>('pricing/team-setup', { method: 'POST', body });
 
 /** The translated text of a refusal: the area's own words for the code, core's, or `<prefix>.other`. Never the server's English. */
 export function refusalText(t: Translate, prefix: string, cause: unknown): string {

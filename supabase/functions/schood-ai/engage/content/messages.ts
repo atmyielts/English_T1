@@ -8,12 +8,12 @@ import { fill, type L } from './text.ts';
 
 export type MessageKind =
   | 'checkin_soon' | 'checkin_after' | 'certificate_ready' | 'streak_risk' | 'comeback_open' | 'journey_risk'
-  | 'winback_2' | 'winback_7' | 'winback_21' | 'squad_nudge' | 'league_result' | 'event_mock';
+  | 'winback_2' | 'winback_7' | 'winback_21' | 'squad_nudge' | 'league_result';
 
 /** Higher goes first when the daily limit allows only one or two. */
 export const PRIORITY: Record<MessageKind, number> = {
   checkin_soon: 90, certificate_ready: 85, streak_risk: 80, comeback_open: 75, journey_risk: 70,
-  winback_2: 65, winback_7: 64, winback_21: 63, checkin_after: 60, squad_nudge: 50, league_result: 40, event_mock: 30,
+  winback_2: 65, winback_7: 64, winback_21: 63, checkin_after: 60, squad_nudge: 50, league_result: 40,
 };
 /**
  * The kind each message is sent as (registerNotifyKind), so people can mute it in Settings →
@@ -22,7 +22,7 @@ export const PRIORITY: Record<MessageKind, number> = {
 export const NOTIFY_KIND: Record<MessageKind, string> = {
   checkin_soon: 'engage.checkin', checkin_after: 'engage.checkin', certificate_ready: 'engage.certificate', streak_risk: 'engage.streak',
   comeback_open: 'engage.streak', journey_risk: 'engage.journey', winback_2: 'engage.winback', winback_7: 'engage.winback', winback_21: 'engage.winback',
-  squad_nudge: 'engage.squad', league_result: 'engage.league', event_mock: 'engage.events',
+  squad_nudge: 'engage.squad', league_result: 'engage.league',
 };
 export const NOTIFY_LABELS: Record<string, L> = {
   'engage.checkin': { en: 'Reminders before and after your dates', uz: 'Sanalaringizdan oldin va keyin eslatmalar', ru: 'Напоминания до и после ваших дат' },
@@ -80,10 +80,6 @@ const T: Record<MessageKind, Template> = {
   league_result: {
     text: { en: 'Last week you finished #{rank} in the {tier} league with {xp} XP: {outcome}.', uz: 'O‘tgan hafta {tier} ligasida {xp} XP bilan {rank}-o‘rinni egalladingiz: {outcome}.', ru: 'На прошлой неделе вы заняли {rank}-е место в лиге «{tier}» с {xp} XP: {outcome}.' },
     button: { en: 'See this week’s league', uz: 'Bu haftaning ligasi', ru: 'Лига этой недели' }, path: '/league',
-  },
-  event_mock: {
-    text: { en: 'The weekly national mock is open until Sunday 22:00.', uz: 'Haftalik milliy sinov yakshanba 22:00 gacha ochiq.', ru: 'Еженедельный национальный пробный экзамен открыт до воскресенья, 22:00.' },
-    button: { en: 'Take the mock', uz: 'Sinovni topshirish', ru: 'Пройти пробник' }, path: '/coach/b1',
   },
 };
 

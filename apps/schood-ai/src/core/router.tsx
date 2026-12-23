@@ -29,7 +29,7 @@ export function useLocation(): Location {
   return current;
 }
 
-/** `/coach/:pack` matches `/coach/ielts` with { pack: 'ielts' }. */
+/** `/studio/:id` matches `/studio/42` with { id: '42' }. */
 export function matchPath(pattern: string, path: string): Record<string, string> | null {
   const want = pattern.split('/').filter(Boolean), got = path.split('/').filter(Boolean);
   if (want.length !== got.length) return null;

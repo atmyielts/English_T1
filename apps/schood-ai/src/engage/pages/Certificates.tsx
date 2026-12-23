@@ -6,12 +6,12 @@ import { useAction, useEngage } from '../api.ts';
 import { QrCode } from '../qr.tsx';
 import { EngageError, Loaded, Notice, Page, selectClass } from '../ui.tsx';
 
-// /certificates (E12): Skill Certificate exams per coach level, proctored with Proctor
+// /certificates (E12): Skill Certificate exams, proctored with Proctor
 // Lite and checked by a reviewer, then verifiable by QR. A sitting is bought on its
 // own (the plans page, once pricing opens it); beta testers sit test exams.
 // /certificates/review is the reviewer's queue for Schood admins.
 
-interface Exam { key: string; title: string; lead: string; level: string; coach: string; minutes: number; items: number; tasks: { id: string; kind: string }[]; pass: { itemsRatio: number; rubricRatio: number; minEach: number }; rubric: { id: string; title: string; max: number }[] }
+interface Exam { key: string; title: string; lead: string; level: string; minutes: number; items: number; tasks: { id: string; kind: string }[]; pass: { itemsRatio: number; rubricRatio: number; minEach: number }; rubric: { id: string; title: string; max: number }[] }
 interface Sitting { id: string; exam: string; title: string; status: string; started_at: string; deadline_at: string; submitted_at: string | null; auto_score: number | null; auto_total: number | null; decided_at: string | null; test: boolean }
 interface Certificate { id: string; exam: string; title: string; level: string; score: number; code: string; issued_at: string; revoked: boolean; test: boolean; verify_url: string }
 interface CertificatesView { exams: Exam[]; sittings: Sitting[]; certificates: Certificate[]; available: { sittings: number; exams: string[]; beta: boolean; for_sale: boolean } }

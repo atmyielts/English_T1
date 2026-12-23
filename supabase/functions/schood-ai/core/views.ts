@@ -26,8 +26,7 @@ export const creditTermsJson = (access: WorkspaceAccess, balance: Balance, plan:
   plan_ends_at: plan.endsAt,
 });
 /**
- * What an admin who gives a centre a contract or makes a Coach Team by hand is told: access follows
- * the launch switch. Before launch only beta testers and Schood admins have AI, whatever anyone was
+ * What an admin who gives a centre a contract is told: access follows the launch switch. Before launch only beta testers and Schood admins have AI, whatever anyone was
  * given, while the end date given already counts down.
  */
 export async function accessStart(ctx: RequestContext, until: string | null): Promise<{ starts: 'now' | 'at_launch'; until: string | null; note: string | null }> {

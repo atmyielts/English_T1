@@ -27,16 +27,13 @@ Counts are per fix as each reviewer logged it; a fix repeated across many string
 ("12 × …"), and a uz+ru pair fixed together usually counts once. "Answer" counts items where a right answer
 was marked wrong, two options were defensible, or a hint/solution contradicted the key.
 
-Detail logs: IELTS [core](ai-content-review/ielts-core.md), [reading and listening](ai-content-review/ielts-reading-listening.md),
-[vocabulary and drills](ai-content-review/ielts-vocab-drills.md) · Speaking [core](ai-content-review/speaking-core.md),
-[role-plays and drills](ai-content-review/speaking-roleplays-drills.md) · [Maths](ai-content-review/maths.md) ·
-Sales [role-plays](ai-content-review/sales-roleplays.md), [drills](ai-content-review/sales-drills.md),
-[lessons](ai-content-review/sales-lessons.md) · Career [facts and role-plays](ai-content-review/career-facts-roleplays.md),
-[drills and lessons](ai-content-review/career-drills-lessons.md), [writing](ai-content-review/career-writing.md) ·
-Speech [core](ai-content-review/speech-core.md), [drills](ai-content-review/speech-drills.md) ·
-[Engage content](ai-content-review/engage-content.md) · UI [core and coach](ai-content-review/ui-core-coach.md),
+Detail logs: [Engage content](ai-content-review/engage-content.md) · UI [core and coach](ai-content-review/ui-core-coach.md),
 [engage and learner](ai-content-review/ui-engage-learner.md), [teacher](ai-content-review/ui-teacher.md),
 [centre](ai-content-review/ui-centre.md) · [Telegram](ai-content-review/telegram.md).
+
+The six coach packs (B1–B6) were retired in December 2026. Their content and detail logs were deleted (git history
+has them); this page keeps the counts and findings as they were on the day. The texts of Schood Coach, which
+replaced them, are in `packages/coach-packs/src/any.ts`.
 
 ## The worst issues found
 

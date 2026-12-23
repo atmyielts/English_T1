@@ -1,5 +1,5 @@
 import { equal, ok } from '../fixture.test.ts';
-import { CERT_EXAMS, examProblems } from './content/certificates.ts';
+import { CERT_EXAMS, OFFERED_EXAMS, examProblems } from './content/certificates.ts';
 import { JOURNEYS, journeyProblems } from './content/journeys.ts';
 import { message } from './content/messages.ts';
 import { pathProblems } from './content/path.ts';
@@ -101,12 +101,14 @@ Deno.test('authored content passes its checks: journeys, the lifetime path, stor
   equal(pathProblems(JOURNEYS.map((journey) => journey.key)), []);
   equal(storyProblems(), []);
   equal(examProblems(), []);
-  for (const key of ['ielts_55_70', 'sales_90', 'speaking_60']) ok(JOURNEYS.some((journey) => journey.key === key), `journey ${key}`);
+  equal(JOURNEYS.map((journey) => journey.key), ['ielts_55_70', 'speaking_60']);
+  ok(JOURNEYS.every((journey) => journey.chapters.every((chapter) => chapter.tasks.every((task) => !task.link.startsWith('/coach')))), 'nothing leads to a retired coach');
   const drama = STORY_ARCS.find((arc) => arc.key === 'tashkent_lights')!, sales = STORY_ARCS.find((arc) => arc.key === 'first_month_sales')!;
   equal([...new Set(drama.episodes.map((episode) => episode.level))], ['A1', 'A2', 'B1', 'B2', 'C1'], 'the drama runs from A1 to C1');
   for (const level of ['A1', 'A2', 'B1', 'B2', 'C1']) ok(drama.episodes.filter((episode) => episode.level === level && episode.scene).length >= 2, `${level} has written episodes`);
   ok(sales.episodes.filter((episode) => episode.scene).length >= 8, 'the sales month has eight written days');
   equal(CERT_EXAMS.map((exam) => exam.key), ['speaking_b1', 'speaking_b2', 'sales_l1', 'sales_l2']);
+  equal(OFFERED_EXAMS.map((exam) => exam.key), ['speaking_b1', 'speaking_b2'], 'the Sales exams are known, for their certificates, and no longer offered');
 });
 
 Deno.test('AI-written episodes are checked like T2 keys before anyone sees them', () => {

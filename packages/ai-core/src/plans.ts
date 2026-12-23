@@ -40,11 +40,6 @@ export const PLAN_PRODUCT_ENV: Partial<Record<PlanCode, string>> = {
 export const MONTHLY_CREDITS: Record<PlanCode, number> = {
   plus: 1500, family: 300, teacher: 3000, teacher_pro: 8000, centre: 10000, centre_pro: 40000, enterprise: 40000,
 };
-/**
- * Credits a single-coach pass brings for its coach, and a Coach Team seat for each coach of the
- * team, per 30-day cycle `[ASSUMPTION]` (the function's SCHOOD_AI_COACH_FAIR_USE_CREDITS default).
- */
-export const COACH_FAIR_USE_CREDITS = 1200;
 /** Beta testers (Schood admins and SCHOOD_AI_BETA_USER_IDS) get this per cycle so features can be tested end to end. */
 export const BETA_CREDITS: Record<WorkspaceKind, number> = { personal: 2000, centre: 5000 };
 
@@ -122,9 +117,6 @@ export const FEATURES: Record<string, FeatureRule> = Object.fromEntries([
   ...['C8', 'C10', 'C11', 'C14'].map((id) => rule(id, 'centre', ['centre_pro'], MANAGER_ROLES)),
   ...['C12', 'C13', 'C16'].map((id) => rule(id, 'centre', ['centre_pro'], STAFF_ROLES)),
   rule('C15', 'centre', ['enterprise'], ['owner']),
-  // Schood Coaches (Telegram bots B1–B6): all six come with Plus and Plus Family; a
-  // single-coach pass or a team seat grants one coach directly (see AccessInput.grants).
-  ...['B1', 'B2', 'B3', 'B4', 'B5', 'B6'].map((id) => rule(id, 'coach', ['plus', 'family'], STUDENT_FACING)),
   // Lifetime engagement (E1–E14, `[ASSUMPTION]` owner to confirm). The habit layer comes with
   // every learner plan and reaches centre students by role. The Skill Passport (E3) is the
   // person's own record, so it stays open after a plan ends. Certificate exams (E12) are open
@@ -143,7 +135,7 @@ export interface AccessInput {
   role: Role;
   /** Schood admins and allowlisted testers: every plan, roles still apply in centres. */
   beta?: boolean;
-  /** Features granted directly rather than by a plan (a coach pass, a team seat). */
+  /** Features granted directly rather than by a plan. */
   grants?: Iterable<string>;
 }
 export type AccessDecision =

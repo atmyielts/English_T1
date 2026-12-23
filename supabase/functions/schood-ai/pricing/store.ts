@@ -1,4 +1,4 @@
-import { AI_PLANS, AI_PRODUCTS, COACH_PACK_OF, FULFILLED_KINDS, GIFT_VALID_DAYS, PLAN_PRODUCT_IDS, planById, productOfPlan, SITTING_VALID_DAYS, type CoachFeature } from '../../../../packages/ai-core/src/catalog.ts';
+import { AI_PLANS, AI_PRODUCTS, FULFILLED_KINDS, GIFT_VALID_DAYS, PLAN_PRODUCT_IDS, planById, productOfPlan, SITTING_VALID_DAYS } from '../../../../packages/ai-core/src/catalog.ts';
 import { defineStore, type ServiceDb } from '../stores.ts';
 import type { SchoodAIRepository } from '../types.ts';
 import type { Team } from '../coach/store.ts';
@@ -86,10 +86,6 @@ export interface PricingStore {
   setGiftHash(giftId: string, hash: string): Promise<boolean>;
   /** Refused with `pricing_paused` while the launch is off, unless `allowPaused` (beta testers and admins). */
   redeem(hash: string, userId: string, now: Date, allowPaused: boolean): Promise<RedeemReply>;
-  /** Per order waiting for this buyer (payment id): what adding it to each of their teams would give. */
-  teamOptions(userId: string, now: Date): Promise<Record<string, TeamOption[]>>;
-  /** Paused like `redeem`. With `teamId` the order is added to that team (`mode`), else a new team is made. */
-  teamSetup(input: { paymentId: string; userId: string; name: string | null; packs: string[] | null; teamId: string | null; mode: TeamMode; now: Date; allowPaused: boolean }): Promise<TeamSetupReply>;
 }
 
 // --- Postgres ---------------------------------------------------------------------------
@@ -155,10 +151,6 @@ export function createPostgresPricingStore(db: ServiceDb): PricingStore {
     },
     async setGiftHash(giftId, hash) { return (await rpc<boolean>('ai_pricing_gift_set_hash', { p_gift: giftId, p_hash: hash })) === true; },
     async redeem(hash, userId, now, allowPaused) { return await rpc<RedeemReply>('ai_pricing_redeem', { p_hash: hash, p_user: userId, p_now: now.toISOString(), p_allow_paused: allowPaused }); },
-    async teamOptions(userId, now) { return (await rpc<Record<string, TeamOption[]> | null>('ai_pricing_team_options', { p_user: userId, p_now: now.toISOString() })) ?? {}; },
-    async teamSetup(input) {
-      return await rpc<TeamSetupReply>('ai_pricing_team_setup', { p_payment: input.paymentId, p_user: input.userId, p_name: input.name, p_packs: input.packs, p_team: input.teamId, p_now: input.now.toISOString(), p_mode: input.mode, p_allow_paused: input.allowPaused });
-    },
   };
 }
 
@@ -206,6 +198,13 @@ export interface MemoryPricingStore extends PricingStore {
   setOnSale(on: boolean): void;
   /** A team as this area sees it (the coach twin has no update): support suspends or ends it, time runs out. */
   patchTeam(teamId: string, patch: Partial<Pick<Team, 'seats' | 'status' | 'validUntil'>>): void;
+  // Coach Team is retired: nothing in the app sets a team up any more. The database can still settle
+  // and refund such an order (ai_pricing_team_setup, ai_pricing_refund), and the refund tests compare
+  // this twin with it, so the twin keeps both steps.
+  /** Per order waiting for this buyer (payment id): what adding it to each of their teams would give. */
+  teamOptions(userId: string, now: Date): Promise<Record<string, TeamOption[]>>;
+  /** Paused like `redeem`. With `teamId` the order is added to that team (`mode`), else a new team is made. */
+  teamSetup(input: { paymentId: string; userId: string; name: string | null; packs: string[] | null; teamId: string | null; mode: TeamMode; now: Date; allowPaused: boolean }): Promise<TeamSetupReply>;
   payments: MemoryPayment[];
 }
 const PAID = new Set(['paid', 'success', 'completed']);
@@ -446,6 +445,3 @@ export const pricingStore = defineStore<PricingStore>('pricing', {
   // Other areas' tests and plain dev stacks: an empty twin (no payments, nothing on sale).
   memory: ({ now }) => createMemoryPricingStore({ now }),
 });
-
-/** Coach pack ids a Coach Team may include. */
-export const TEAM_PACKS: readonly string[] = (Object.keys(COACH_PACK_OF) as CoachFeature[]).map((feature) => COACH_PACK_OF[feature]);

@@ -1,4 +1,4 @@
-// When a centre or a Coach Team made by hand really opens, from the `access` the function sends
+// When a centre made by hand really opens, from the `access` the function sends
 // (accessStart in supabase/functions/schood-ai/core/views.ts). Its `note` is English for other
 // callers; the console says the same in its own language.
 

@@ -31,7 +31,7 @@ export function summariseProfile(profile: Record<string, unknown>) {
 
 export function registerLearnerProfile(): void {
   registerContextProvider('learner_profile', async (ctx) => {
-    // The Telegram worker has no learner token; coach packs bring their own context.
+    // The Telegram worker has no learner token; Schood Coach brings its own context.
     if (!ctx.user.token) return null;
     const profile = await ctx.functions.call<Record<string, unknown>>('learning-profile-v3', '', { query: { language_code: 'en', limit: '10' }, timeoutMs: 5_000, maxBytes: 400_000 });
     return { kind: 'learner_profile', title: 'Your Schood results', data: summariseProfile(profile ?? {}) };

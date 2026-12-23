@@ -1,33 +1,30 @@
-import { leagueWeek } from '../../_shared/english-xp.ts';
 import { record, text } from '../input.ts';
 import type { RequestContext } from '../types.ts';
 import { begin, refuse, requireSchoodAdmin, type Engage } from './base.ts';
-import { EVENT_KEY, nationalMock, normalisedScore, seasonOf, SEASON_TIERS, tournaments, tournamentScore, type LiveEvent } from './content/seasons.ts';
+import { EVENT_KEY, seasonOf, SEASON_TIERS, tournaments, tournamentScore, type LiveEvent } from './content/seasons.ts';
 import { pick } from './content/text.ts';
 import { displayName, leaderboardVisibility } from './rules.ts';
 import type { EventRow, EventSponsor } from './types.ts';
 
-// E10 Seasons and live events: the quarterly season (XP standings and badges),
-// the weekly national mock and the monthly speaking and sales tournaments. Ranking
-// uses verified events only. Sponsors are shown with their name, logo and prize
-// text set by a Schood admin under a contract; no money moves here.
+// E10 Seasons and live events: the quarterly season (XP standings and badges)
+// and the monthly speaking tournament. Ranking uses verified events only. Sponsors are
+// shown with their name, logo and prize text set by a Schood admin under a contract; no
+// money moves here.
 
 const sponsorView = (row: EventSponsor | undefined, locale: Engage['locale']) => row ? { name: row.sponsorName, logo_url: row.logoUrl, prize: row.prize[locale] ?? row.prize.en ?? null } : null;
 
-async function standings(e: Engage, event: LiveEvent, joined: string[] | null) {
+async function standings(e: Engage, event: LiveEvent, joined: string[]) {
   const since = new Date(event.opensAt), until = new Date(Math.min(Date.parse(event.closesAt), e.now.getTime()));
   if (until <= since) return [];
-  const rows: EventRow[] = joined ? await e.b.repo.eventsOf(joined, since, until, 20_000) : await e.b.repo.eventsByRef(event.counts.refPrefix ?? '-', since, until, 20_000);
+  const rows: EventRow[] = await e.b.repo.eventsOf(joined, since, until, 20_000);
   const scores = new Map<string, number[]>();
   for (const row of rows) {
     if (!row.verified || row.score === null || !event.counts.features.includes(row.feature)) continue;
-    if (event.counts.refPrefix && !(row.ref ?? '').startsWith(event.counts.refPrefix)) continue;
-    if (event.kind === 'national_mock' && row.kind !== 'mock_finished') continue;
-    if (event.counts.skills && !event.counts.skills.some((skill) => (row.skill ?? '').startsWith(skill))) continue;
-    if (event.kind !== 'national_mock' && row.kind !== 'turn_scored') continue;
+    if (!event.counts.skills.some((skill) => (row.skill ?? '').startsWith(skill))) continue;
+    if (!event.counts.kinds.includes(row.kind)) continue;
     scores.set(row.userId, [...(scores.get(row.userId) ?? []), row.score]);
   }
-  const ranked = [...scores].map(([userId, list]) => ({ userId, score: event.kind === 'national_mock' ? Math.max(...list.map(normalisedScore)) : tournamentScore(list), entries: list.length }))
+  const ranked = [...scores].map(([userId, list]) => ({ userId, score: tournamentScore(list), entries: list.length }))
     .filter((row): row is { userId: string; score: number; entries: number } => row.score !== null)
     .sort((a, b) => b.score - a.score || a.userId.localeCompare(b.userId));
   const ids = ranked.slice(0, 50).map((row) => row.userId).concat(ranked.some((row) => row.userId === e.userId) ? [e.userId] : []);
@@ -43,8 +40,7 @@ export async function getEvents(ctx: RequestContext) {
   const e = await begin(ctx);
   await e.b.repo.ingest(e.userId, e.now);
   const season = seasonOf(e.now);
-  const week = leagueWeek(e.now).start_date;
-  const live = [nationalMock(week), ...tournaments(e.now)];
+  const live = tournaments(e.now);
   const sponsors = new Map((await e.b.repo.sponsors([season.key, ...live.map((event) => event.key)])).map((row) => [row.eventKey, row]));
   const joined = await e.b.repo.joinedEvents(e.userId);
   // Season standings: the person's own XP in the season and the badge thresholds; nothing random, nothing for sale.
@@ -53,7 +49,7 @@ export async function getEvents(ctx: RequestContext) {
   for (const event of live) {
     const open = e.now.getTime() >= Date.parse(event.opensAt) && e.now.getTime() < Date.parse(event.closesAt);
     const entrants = event.join ? (await e.b.repo.eventEntries(event.key)).map((row) => row.userId) : null;
-    const board = event.kind === 'national_mock' ? await standings(e, event, null) : entrants && entrants.length ? await standings(e, event, entrants) : [];
+    const board = entrants?.length ? await standings(e, event, entrants) : [];
     events.push({
       key: event.key, kind: event.kind, title: pick(event.title, e.locale), lead: pick(event.lead, e.locale), opens_at: event.opensAt, closes_at: event.closesAt, open,
       upcoming: e.now.getTime() < Date.parse(event.opensAt), joinable: event.join, joined: !event.join || joined.includes(event.key), link: event.link,

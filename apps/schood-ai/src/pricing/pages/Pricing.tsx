@@ -1,27 +1,24 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { ArrowUpRight, BadgeCheck, Building2, Check, Coins, GraduationCap, HeartHandshake, Info, Lock, MessagesSquare, PenTool, Sparkles } from 'lucide-react';
-import { COACH_FEATURES, planBySlug, type CoachFeature, type GiftTerms } from '../../../../../packages/ai-core/src/catalog.ts';
+import { ArrowUpRight, BadgeCheck, Building2, Check, Coins, GraduationCap, HeartHandshake, Info, Lock, PenTool, Sparkles } from 'lucide-react';
+import { planBySlug, type GiftTerms } from '../../../../../packages/ai-core/src/catalog.ts';
 import { MONTHLY_CREDITS } from '../../../../../packages/ai-core/src/plans.ts';
 import { ApiError, Badge, Button, ButtonLink, Card, CreditTerms, Eyebrow, Link, LoadingState, PageHeader, signInUrl, useI18n, useLocation, useSession, useT, useWorkspace } from '../../core/index.ts';
 import { checkoutUrl, CONTACT_URL, count, getCatalog, getMine, money, type CatalogPlanView, type CatalogView, type MineView, type PurchaseView } from '../api.ts';
 import { fallbackCatalog } from '../catalog.ts';
-import { coachName } from '../coaches.ts';
-import { buyAction, ownPurchases, rememberCheckout, setUpPath, type PurchasesState } from '../purchase.ts';
+import { buyAction, ownPurchases, rememberCheckout, type PurchasesState } from '../purchase.ts';
 import { GiftCard } from './parts.tsx';
 
 // /pricing (and /plans): every Schood AI plan with its real price, for learners, families,
-// coaches and teams, teachers and centres, plus credits, gifts and certificate sittings.
+// teachers and centres, plus credits, gifts and certificate sittings.
 // "Buy" hands off to the platform's own checkout; centres request through support. Honest
 // copy only: no urgency, no invented reviews; plans are paid once and never renew by
 // themselves, so there is nothing to cancel. When the catalogue cannot be read (also before
 // the function that serves it is deployed), the plans still show, with nothing on sale.
 
-type Section = 'learners' | 'families' | 'coaches' | 'teams' | 'teachers' | 'centres' | 'credits' | 'gifts' | 'certificate';
+type Section = 'learners' | 'families' | 'teachers' | 'centres' | 'credits' | 'gifts' | 'certificate';
 const SECTIONS: { id: Section; icon: ReactNode }[] = [
   { id: 'learners', icon: <GraduationCap size={16} aria-hidden="true"/> },
   { id: 'families', icon: <HeartHandshake size={16} aria-hidden="true"/> },
-  { id: 'coaches', icon: <MessagesSquare size={16} aria-hidden="true"/> },
-  { id: 'teams', icon: <MessagesSquare size={16} aria-hidden="true"/> },
   { id: 'teachers', icon: <PenTool size={16} aria-hidden="true"/> },
   { id: 'centres', icon: <Building2 size={16} aria-hidden="true"/> },
   { id: 'credits', icon: <Coins size={16} aria-hidden="true"/> },
@@ -30,8 +27,8 @@ const SECTIONS: { id: Section; icon: ReactNode }[] = [
 ];
 /** How long Buy waits for pricing/me. After that it opens anyway, and the return page claims nothing it cannot prove. */
 const PURCHASES_WAIT_MS = 8_000;
-const CERTIFICATE_EXAMS = ['speaking_b1', 'speaking_b2', 'sales_l1', 'sales_l2'] as const;
-const FEATURE_LINES: Record<string, number> = { plus: 4, family: 3, teacher: 3, teacher_pro: 3, centre: 3, centre_pro: 3, enterprise: 2, team: 2 };
+const CERTIFICATE_EXAMS = ['speaking_b1', 'speaking_b2'] as const;
+const FEATURE_LINES: Record<string, number> = { plus: 3, family: 3, teacher: 3, teacher_pro: 3, centre: 3, centre_pro: 3, enterprise: 2 };
 
 export function PricingPage() {
   const t = useT(), { locale } = useI18n(), session = useSession(), workspace = useWorkspace(), { query } = useLocation();
@@ -42,7 +39,6 @@ export function PricingPage() {
   const [purchases, setPurchases] = useState<PurchasesState>('checking');
   const reads = useRef(0);
   const signedIn = session.status === 'signed_in';
-  const coach = (COACH_FEATURES as readonly string[]).includes(query.get('coach') ?? '') ? query.get('coach') as CoachFeature : null;
   const wanted = query.get('plan');
 
   const load = () => getCatalog().then((next) => { setCatalog(next); setStale(false); }, (cause) => {
@@ -67,10 +63,10 @@ export function PricingPage() {
     addEventListener('pageshow', restored);
     return () => { reads.current++; removeEventListener('pageshow', restored); };
   }, [signedIn]);
-  // Arriving from a coach bot, an offer or a #credits link: bring that part into view.
+  // Arriving from an offer or a #credits link: bring that part into view.
   useEffect(() => {
     if (!catalog) return;
-    const target = location.hash.slice(1) || (coach ? 'coaches' : wanted ? `plan-${wanted}` : '');
+    const target = location.hash.slice(1) || (wanted ? `plan-${wanted}` : '');
     if (target) requestAnimationFrame(() => document.getElementById(target)?.scrollIntoView({ block: 'start' }));
   }, [catalog]);
 
@@ -82,11 +78,10 @@ export function PricingPage() {
 
   const card = (plan: CatalogPlanView, title: string, lines: string[] = [], options: { gift?: boolean } = {}) =>
     <PlanCard key={plan.slug} plan={plan} title={title} lines={lines} action={buyAction(plan, { signedIn, stale, purchases })} onBuy={() => rememberCheckout(plan.slug, purchases === 'known' ? mine : null)} current={!!plan.plan && held.has(plan.plan)}
-      highlighted={plan.slug === wanted || (!!coach && plan.coach === coach)} monthly={plan.days === 365 ? monthlyOf(plan.plan) : null} gift={options.gift}/>;
+      highlighted={plan.slug === wanted} monthly={plan.days === 365 ? monthlyOf(plan.plan) : null} gift={options.gift}/>;
   const credits = (value: number | null) => count(value ?? 0, locale);
   // Only the family line takes a number: the credits each child gets.
   const lines = (code: string) => Array.from({ length: FEATURE_LINES[code] ?? 0 }, (_, i) => t(`pricing.f.${code}.${i + 1}`, { count: credits(MONTHLY_CREDITS.plus) }));
-  const teams = pick((plan) => plan.kind === 'coach_team');
 
   return <>
     <PageHeader eyebrow={<Eyebrow icon={<Sparkles size={14} aria-hidden="true"/>}>{t('pricing.eyebrow')}</Eyebrow>} title={t('pricing.title')} lead={t('pricing.lead')}/>
@@ -107,12 +102,6 @@ export function PricingPage() {
     </Block>
     <Block id="families" lead={t('pricing.section.families.lead')}>
       {pick((plan) => plan.plan === 'family').map((plan) => card(plan, t('pricing.name.family'), [...lines('family'), t('pricing.f.family.parent', { count: credits(plan.monthly_credits) })]))}
-    </Block>
-    <Block id="coaches" lead={t('pricing.section.coaches.lead')}>
-      {pick((plan) => plan.kind === 'coach_pass').map((plan) => card(plan, t('pricing.coach.title', { coach: coachName(plan.coach!, locale) }), [t('pricing.coach.pass'), t('pricing.coach.credits', { count: credits(plan.monthly_credits) })]))}
-    </Block>
-    <Block id="teams" lead={t('pricing.section.teams.lead', { price: teams.length ? money(teams[0].amount / (teams[0].seats || 1), locale) : '' })}>
-      {teams.map((plan) => card(plan, t('pricing.seats', { count: plan.seats ?? 0 }), [t('pricing.perSeat', { price: money(plan.amount / (plan.seats || 1), locale) }), t('pricing.f.team.credits', { count: credits(plan.monthly_credits) }), t('pricing.f.team.creditsDays'), ...lines('team')]))}
     </Block>
     <Block id="teachers" lead={t('pricing.section.teachers.lead')}>
       {pick((plan) => plan.plan === 'teacher' || plan.plan === 'teacher_pro').map((plan) => card(plan, t(`pricing.name.${plan.plan}`), [t('pricing.monthlyCredits', { count: credits(plan.monthly_credits) }), ...lines(String(plan.plan))]))}
@@ -194,25 +183,18 @@ function EnterpriseCard({ lines }: { lines: string[] }) {
   </Card>;
 }
 
-/** What the signed-in person has: their plans and passes with their end, a team to set up, credit packs, sittings and teams, and the gifts they bought (with codes while unused). */
+/** What the signed-in person has: their plans with their end, credit packs and sittings, and the gifts they bought (with codes while unused). */
 function Mine({ mine }: { mine: MineView }) {
-  const t = useT(), { locale } = useI18n();
+  const t = useT();
   const names = mine.plan.plans.map((plan) => t(`pricing.name.${plan}`));
-  // Plus and Plus Family name all six already.
-  const coaches = mine.plan.plans.some((plan) => plan === 'plus' || plan === 'family') ? [] : COACH_FEATURES.filter((coach) => mine.plan.features.includes(coach)).map((coach) => coachName(coach, locale));
   const own = ownPurchases(mine);
   if (!own) return null;
   return <section aria-labelledby="mine-title" className="mb-8">
     <h2 id="mine-title" className="m-0 mb-3 font-display text-2xl font-bold">{t('pricing.mine.title')}</h2>
     <div className="flex flex-col gap-3">
       {names.length > 0 && <p className="m-0 text-sm text-gray-800">{t('pricing.mine.plans', { plans: names.join(', ') })}</p>}
-      {coaches.length > 0 && <p className="m-0 text-sm text-gray-800">{t('pricing.mine.coaches', { coaches: coaches.join(', ') })}</p>}
-      {(names.length > 0 || coaches.length > 0) && <div><CreditTerms view={mine}/></div>}
+      {names.length > 0 && <div><CreditTerms view={mine}/></div>}
       {mine.plan.beta && <p className="m-0 text-sm text-gray-800">{t('pricing.mine.beta')}</p>}
-      {mine.teams_to_set_up.length > 0 && <Card className="flex flex-wrap items-center justify-between gap-3">
-        <p className="m-0 text-sm font-semibold text-gray-900">{t('pricing.mine.teams')}</p>
-        <Link to={setUpPath(mine.teams_to_set_up[0])} className="inline-flex min-h-11 items-center rounded-full bg-navy px-4 text-sm font-semibold text-white no-underline">{t('pricing.mine.setUp')}</Link>
-      </Card>}
       {own.once.length > 0 && <>
         <h3 className="m-0 mt-2 font-display text-lg font-bold">{t('pricing.mine.once')}</h3>
         <ul className="m-0 flex list-none flex-col gap-2 p-0">{own.once.map((row) => <Once key={row.payment_id} row={row}/>)}</ul>
@@ -229,14 +211,14 @@ function Mine({ mine }: { mine: MineView }) {
 const giftName = (t: ReturnType<typeof useT>, gift: GiftTerms | undefined, locale: string) =>
   !gift ? t('pricing.section.gifts') : 'credits' in gift ? t('pricing.gift.credits', { count: count(gift.credits, locale) }) : t('pricing.gift.plus', { count: gift.days });
 
-/** A credit pack, an exam sitting or a team that is set up, with the page where it is used; or a purchase that needs support, or was refunded. */
+/** A credit pack or an exam sitting, with the page where it is used; or a purchase that needs support, or was refunded. */
 function Once({ row }: { row: PurchaseView }) {
   const t = useT(), { date, locale } = useI18n();
-  const plan = planBySlug(row.plan ?? ''), credits = row.credits ?? plan?.credits, seats = row.seats ?? plan?.seats;
+  const plan = planBySlug(row.plan ?? ''), credits = row.credits ?? plan?.credits;
   const [title, to, open] = row.kind === 'credits' ? [credits ? t('pricing.credits', { count: count(credits, locale) }) : t('pricing.name.credits'), '/credits', 'pricing.mine.openCredits']
     : row.kind === 'gift' ? [giftName(t, plan?.gift, locale), '/pricing#gifts', 'pricing.section.gifts']
     : row.kind === 'certificate' ? [t('pricing.name.sitting'), '/certificates', 'pricing.done.sitting.open']
-    : [seats ? `${t('pricing.name.team')} · ${t('pricing.team.seats', { count: seats })}` : t('pricing.name.team'), '/coach/team', 'pricing.team.open'];
+    : [t('pricing.name.team'), '/pricing', 'pricing.done.pricing'];
   return <Card as="li" className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
     <div><p className="m-0 text-sm font-semibold text-gray-900">{title}</p><p className="m-0 text-sm text-gray-700">{t('pricing.mine.bought', { date: date(row.created_at, { dateStyle: 'long' }) })}</p>
       {row.state === 'refused' && <p className="m-0 mt-1 text-sm font-semibold text-amber-900">{t('pricing.mine.refused')}</p>}

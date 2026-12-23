@@ -6,15 +6,22 @@ import { auth } from '../core/session.ts';
 // (and keeps it for the tab), and the sign-in itself (telegram-session.ts) loads on
 // demand, inside Telegram only. Pages import telegram-session.ts.
 
-export interface Launch { initData: string; platform: string }
+export interface Launch { initData: string; platform: string; /** Telegram's own colours are dark. */ dark: boolean }
 const KEY = 'schood-coach.tg';
+
+function isDark(themeParams: string | null): boolean {
+  const color = /"bg_color"\s*:\s*"#([0-9a-f]{6})"/i.exec(themeParams ?? '')?.[1];
+  if (!color) return matchMedia('(prefers-color-scheme: dark)').matches;
+  const [r, g, b] = [0, 2, 4].map((at) => Number.parseInt(color.slice(at, at + 2), 16));
+  return 0.3 * r + 0.59 * g + 0.11 * b < 128;
+}
 
 function readLaunch(): Launch | null {
   try {
     const hash = new URLSearchParams(location.hash.replace(/^#/, ''));
     const fresh = hash.get('tgWebAppData');
     if (fresh) {
-      const launch = { initData: fresh, platform: hash.get('tgWebAppPlatform') ?? 'unknown' };
+      const launch = { initData: fresh, platform: hash.get('tgWebAppPlatform') ?? 'unknown', dark: isDark(hash.get('tgWebAppThemeParams')) };
       sessionStorage.setItem(KEY, JSON.stringify(launch));
       // The fragment carries signed data; keep it out of the address bar and history.
       history.replaceState(null, '', location.pathname + location.search);

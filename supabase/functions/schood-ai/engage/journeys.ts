@@ -121,7 +121,7 @@ async function closeGoalsByOutcome(e: Engage, goals: GoalRow[]): Promise<void> {
 }
 
 export const journeyListView = (journey: Journey, locale: Engage['locale']) => ({
-  key: journey.key, title: pick(journey.title, locale), lead: pick(journey.lead, locale), weeks: journey.weeks, coach: journey.coach, level: journey.level, goal: journey.goalKey,
+  key: journey.key, title: pick(journey.title, locale), lead: pick(journey.lead, locale), weeks: journey.weeks, level: journey.level, goal: journey.goalKey,
 });
 
 export function progressView(progress: JourneyProgress, locale: Engage['locale']) {

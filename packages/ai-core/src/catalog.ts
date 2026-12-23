@@ -1,7 +1,7 @@
 import type { PlanCode } from './plans.ts';
 
-// What Schood AI sells (docs/product/44_SCHOOD_AI.md, "Plans", "Selling the coaches"
-// and the lifetime layer's E12 sittings), owned by the pricing phase. The migration
+// What Schood AI sells (docs/product/44_SCHOOD_AI.md, "Plans" and the lifetime layer's
+// E12 sittings), owned by the pricing phase. The migration
 // 20261030500000_schood_ai_pricing.sql seeds exactly these rows, every one inactive
 // (products `draft`, plans `is_active = false`) until the owner confirms prices.
 //
@@ -13,6 +13,11 @@ import type { PlanCode } from './plans.ts';
 // them. The amounts in `public.plans` are the truth at checkout; these are the seed and
 // the fallback the app shows when the catalogue cannot be read.
 //
+// The six subject coaches were retired in December 2026: their passes and Coach Team are
+// marked `retired`. They keep their ids here so that a payment or a refund that names one can
+// still be read; nothing lists or sells them (SOLD_PLANS), and the migration
+// 20261228110000_retire_subject_coaches.sql keeps them off sale in the database.
+//
 // Imported by path (not from mod.ts), so the catalogue stays out of the app's first download.
 
 /** The owner's launch switch: `ai_settings.features['pricing.launch'] = true`. Off until then. */
@@ -20,10 +25,9 @@ export const LAUNCH_SWITCH = 'pricing.launch';
 /** True only when the switch is set on explicitly (anything else, including the area switch, is off). */
 export const isLaunched = (features: Readonly<Record<string, boolean>> | null | undefined): boolean => features?.[LAUNCH_SWITCH] === true;
 
+/** The retired subject coaches, as their passes named them. */
 export type CoachFeature = 'B1' | 'B2' | 'B3' | 'B4' | 'B5' | 'B6';
 export const COACH_FEATURES: readonly CoachFeature[] = ['B1', 'B2', 'B3', 'B4', 'B5', 'B6'];
-/** Coach pack id (packages/coach-packs) of each coach feature. */
-export const COACH_PACK_OF: Record<CoachFeature, string> = { B1: 'ielts', B2: 'speaking', B3: 'maths', B4: 'sales', B5: 'career', B6: 'speech' };
 
 /**
  * How a product reaches people:
@@ -45,11 +49,8 @@ export interface CatalogProduct {
   coach?: CoachFeature;
   /** Hidden from the platform's service list and pricing page (sold from ai.schood.online/pricing). */
   hidden: boolean;
-  /**
-   * The coaches a plan covers, as their pass products (bundle_product_ids), for display. Buying the
-   * plan grants no pass: the plan matrix opens the coaches, and a pass held is always one bought.
-   */
-  bundle?: readonly string[];
+  /** No longer listed or sold; kept for the history of payments. */
+  retired?: boolean;
 }
 
 export type GiftTerms = { plan: 'plus'; days: number } | { credits: number };
@@ -76,6 +77,8 @@ export interface CatalogPlan {
   addOn?: { teacherSeats?: number; students?: number };
   order: number;
   recommended?: boolean;
+  /** No longer listed or sold; kept for the history of payments. */
+  retired?: boolean;
 }
 
 const COACH_SLUG: Record<CoachFeature, string> = { B1: 'schood-coach-ielts-pass', B2: 'schood-coach-speaking-pass', B3: 'schood-coach-maths-pass', B4: 'schood-coach-sales-pass', B5: 'schood-coach-career-pass', B6: 'schood-coach-speech-pass' };
@@ -88,9 +91,8 @@ const COACH_PLAN_ID: Record<CoachFeature, string> = {
   B1: 'bc706b7a-0a97-190e-c1fe-20ff94b1594b', B2: 'cbcfdc88-917c-b25c-3338-8bd9a743348d', B3: '05569873-faed-b9df-af47-b51e4c49e879',
   B4: '8356bbde-9f6a-8f83-2684-5bf6c3ee8bae', B5: 'c03b19d9-ae33-8c80-097b-14cbde057c8e', B6: '93d6a666-fd2b-77c1-320a-0c657fde5c50',
 };
-/** Coach feature → its single-coach pass product (replaces SCHOOD_AI_COACH_PASS_PRODUCT_IDS). */
+/** Coach feature → its retired pass product. */
 export const COACH_PASS_PRODUCT_IDS: Readonly<Record<CoachFeature, string>> = COACH_PRODUCT_ID;
-const ALL_COACH_PASSES = COACH_FEATURES.map((feature) => COACH_PRODUCT_ID[feature]);
 
 /** Schood AI plan → its product (replaces the SCHOOD_AI_*_PRODUCT_ID settings). Enterprise is a contract on the workspace. */
 export const PLAN_PRODUCT_IDS: Readonly<Record<Exclude<PlanCode, 'enterprise'>, string>> = {
@@ -104,14 +106,14 @@ export const PLAN_PRODUCT_IDS: Readonly<Record<Exclude<PlanCode, 'enterprise'>, 
 
 export const AI_PRODUCTS: readonly CatalogProduct[] = [
   // The one Schood AI card in the platform's service list: everything else is sold from ai.schood.online/pricing.
-  { slug: 'schood-ai-plus', id: PLAN_PRODUCT_IDS.plus, name: 'Schood AI Plus', kind: 'plan', channel: 'checkout', plan: 'plus', hidden: false, bundle: ALL_COACH_PASSES },
-  { slug: 'schood-ai-family', id: PLAN_PRODUCT_IDS.family, name: 'Schood AI Plus Family', kind: 'plan', channel: 'checkout', plan: 'family', hidden: true, bundle: ALL_COACH_PASSES },
+  { slug: 'schood-ai-plus', id: PLAN_PRODUCT_IDS.plus, name: 'Schood AI Plus', kind: 'plan', channel: 'checkout', plan: 'plus', hidden: false },
+  { slug: 'schood-ai-family', id: PLAN_PRODUCT_IDS.family, name: 'Schood AI Plus Family', kind: 'plan', channel: 'checkout', plan: 'family', hidden: true },
   { slug: 'schood-ai-teacher', id: PLAN_PRODUCT_IDS.teacher, name: 'Schood AI Teacher', kind: 'plan', channel: 'checkout', plan: 'teacher', hidden: true },
   { slug: 'schood-ai-teacher-pro', id: PLAN_PRODUCT_IDS.teacher_pro, name: 'Schood AI Teacher Pro', kind: 'plan', channel: 'checkout', plan: 'teacher_pro', hidden: true },
   { slug: 'schood-ai-centre', id: PLAN_PRODUCT_IDS.centre, name: 'Schood AI Centre', kind: 'plan', channel: 'request', plan: 'centre', hidden: true },
   { slug: 'schood-ai-centre-pro', id: PLAN_PRODUCT_IDS.centre_pro, name: 'Schood AI Centre Pro', kind: 'plan', channel: 'request', plan: 'centre_pro', hidden: true },
-  ...COACH_FEATURES.map((coach): CatalogProduct => ({ slug: COACH_SLUG[coach], id: COACH_PRODUCT_ID[coach], name: COACH_NAME[coach], kind: 'coach_pass', channel: 'checkout', coach, hidden: true })),
-  { slug: 'schood-coach-team', id: '89b9ccde-2c5a-f949-384e-588d3dc7b1b4', name: 'Schood Coach Team', kind: 'coach_team', channel: 'checkout', hidden: true },
+  ...COACH_FEATURES.map((coach): CatalogProduct => ({ slug: COACH_SLUG[coach], id: COACH_PRODUCT_ID[coach], name: COACH_NAME[coach], kind: 'coach_pass', channel: 'checkout', coach, hidden: true, retired: true })),
+  { slug: 'schood-coach-team', id: '89b9ccde-2c5a-f949-384e-588d3dc7b1b4', name: 'Schood Coach Team', kind: 'coach_team', channel: 'checkout', hidden: true, retired: true },
   { slug: 'schood-ai-credits', id: 'fbab4318-8490-f802-80ef-97725a882790', name: 'Schood AI credits', kind: 'credits', channel: 'checkout', hidden: true },
   { slug: 'schood-ai-gift', id: '93036732-4b2b-2426-f625-e94c6dcce125', name: 'Schood AI gift', kind: 'gift', channel: 'checkout', hidden: true },
   { slug: 'schood-skill-certificate', id: '1dae30b1-efbf-5ac2-ae9d-dbcbee6fa039', name: 'Schood Skill Certificate exam', kind: 'certificate', channel: 'checkout', hidden: true },
@@ -129,12 +131,12 @@ export const AI_PLANS: readonly CatalogPlan[] = [
   { slug: 'schood-ai-teacher-pro-30', id: '5f1863c8-a94d-9dac-7c97-30c71ab1e653', product: 'schood-ai-teacher-pro', name: 'Schood AI Teacher Pro', amount: 199000, currency: 'UZS', days: 30, kind: 'plan', channel: 'checkout', plan: 'teacher_pro', order: 1 },
   { slug: 'schood-ai-centre-30', id: '6ac0f806-6c35-14f1-9e66-5bdf1b5eae65', product: 'schood-ai-centre', name: 'Schood AI Centre', amount: 490000, currency: 'UZS', days: 30, kind: 'plan', channel: 'request', plan: 'centre', order: 1 },
   { slug: 'schood-ai-centre-pro-30', id: 'e53ff9c2-e8c8-c9a5-97a6-f8364c292243', product: 'schood-ai-centre-pro', name: 'Schood AI Centre Pro', amount: 1290000, currency: 'UZS', days: 30, kind: 'plan', channel: 'request', plan: 'centre_pro', order: 1 },
-  ...COACH_FEATURES.map((coach): CatalogPlan => ({ slug: `${COACH_SLUG[coach]}-30`, id: COACH_PLAN_ID[coach], product: COACH_SLUG[coach], name: COACH_NAME[coach], amount: 29000, currency: 'UZS', days: 30, kind: 'coach_pass', channel: 'checkout', coach, order: 1 })),
+  ...COACH_FEATURES.map((coach): CatalogPlan => ({ slug: `${COACH_SLUG[coach]}-30`, id: COACH_PLAN_ID[coach], product: COACH_SLUG[coach], name: COACH_NAME[coach], amount: 29000, currency: 'UZS', days: 30, kind: 'coach_pass', channel: 'checkout', coach, order: 1, retired: true })),
   // 39,000 per seat / 30 days, at least 5 seats. Sold in fixed team sizes because the
   // checkout buys one plan at a time; the sizes are `[ASSUMPTION]`, the amounts are seats × 39,000.
-  { slug: 'schood-coach-team-5-30', id: '8bb447ba-d36c-12e5-6f42-6e8cf645e8d6', product: 'schood-coach-team', name: 'Schood Coach Team, 5 seats', amount: 195000, currency: 'UZS', days: 30, kind: 'coach_team', channel: 'checkout', seats: 5, order: 1 },
-  { slug: 'schood-coach-team-10-30', id: 'accb72e3-ddda-227a-5a64-5f3e4e116c56', product: 'schood-coach-team', name: 'Schood Coach Team, 10 seats', amount: 390000, currency: 'UZS', days: 30, kind: 'coach_team', channel: 'checkout', seats: 10, order: 2 },
-  { slug: 'schood-coach-team-20-30', id: '25e4b770-fdbd-d019-720c-4081bbf77b8c', product: 'schood-coach-team', name: 'Schood Coach Team, 20 seats', amount: 780000, currency: 'UZS', days: 30, kind: 'coach_team', channel: 'checkout', seats: 20, order: 3 },
+  { slug: 'schood-coach-team-5-30', id: '8bb447ba-d36c-12e5-6f42-6e8cf645e8d6', product: 'schood-coach-team', name: 'Schood Coach Team, 5 seats', amount: 195000, currency: 'UZS', days: 30, kind: 'coach_team', channel: 'checkout', seats: 5, order: 1, retired: true },
+  { slug: 'schood-coach-team-10-30', id: 'accb72e3-ddda-227a-5a64-5f3e4e116c56', product: 'schood-coach-team', name: 'Schood Coach Team, 10 seats', amount: 390000, currency: 'UZS', days: 30, kind: 'coach_team', channel: 'checkout', seats: 10, order: 2, retired: true },
+  { slug: 'schood-coach-team-20-30', id: '25e4b770-fdbd-d019-720c-4081bbf77b8c', product: 'schood-coach-team', name: 'Schood Coach Team, 20 seats', amount: 780000, currency: 'UZS', days: 30, kind: 'coach_team', channel: 'checkout', seats: 20, order: 3, retired: true },
   { slug: 'schood-ai-credits-1000', id: '41c96ab9-313f-ef6e-282a-842b34ace296', product: 'schood-ai-credits', name: '1,000 Schood AI credits', amount: 29000, currency: 'UZS', days: null, kind: 'credits', channel: 'checkout', credits: 1000, order: 1 },
   { slug: 'schood-ai-credits-10000', id: '2656d033-0488-21b3-db2b-a5fce52d5cb6', product: 'schood-ai-credits', name: '10,000 Schood AI credits', amount: 149000, currency: 'UZS', days: null, kind: 'credits', channel: 'checkout', credits: 10000, order: 2 },
   // L18 gifts: the same prices as buying for yourself.
@@ -147,6 +149,9 @@ export const AI_PLANS: readonly CatalogPlan[] = [
   { slug: 'schood-ai-centre-teacher-seat-30', id: '9b0ec384-15d4-268a-c589-9056d1eb71a5', product: 'schood-ai-centre-addons', name: 'Extra teacher seat', amount: 79000, currency: 'UZS', days: 30, kind: 'centre_addon', channel: 'request', addOn: { teacherSeats: 1 }, order: 1 },
   { slug: 'schood-ai-centre-students-100-30', id: 'e53111b3-5290-e719-2e46-5a18d326a2ed', product: 'schood-ai-centre-addons', name: '100 more students', amount: 59000, currency: 'UZS', days: 30, kind: 'centre_addon', channel: 'request', addOn: { students: 100 }, order: 2 },
 ];
+
+/** What the price list shows and the checkout may sell. */
+export const SOLD_PLANS: readonly CatalogPlan[] = AI_PLANS.filter((plan) => !plan.retired);
 
 export const productBySlug = (slug: string): CatalogProduct | null => AI_PRODUCTS.find((product) => product.slug === slug) ?? null;
 export const productById = (id: string): CatalogProduct | null => AI_PRODUCTS.find((product) => product.id === id.toLowerCase()) ?? null;

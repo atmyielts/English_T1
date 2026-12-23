@@ -1,8 +1,7 @@
 import type { L } from './text.ts';
 
 // E2 Lifetime path: school to work on Schood. After every outcome the next goal is
-// ready: admission → IELTS → university essays → visa interview → career coach →
-// sales or public speaking. A goal closes on a journey graduation, on a verified
+// ready: speaking → IELTS → university essays → visa interview → job interviews. A goal closes on a journey graduation, on a verified
 // outcome event that matches it, or on the person's own word (never counted as
 // verified in the Passport).
 
@@ -10,7 +9,7 @@ export interface PathGoal {
   key: string;
   title: L;
   lead: L;
-  /** Where the work happens: coach packs, learner tools, a journey. */
+  /** Where the work happens: learner tools, a journey. */
   features: string[];
   journey: string | null;
   /** Main place to start (in-app path). */
@@ -23,25 +22,18 @@ export interface PathGoal {
 
 export const PATH: PathGoal[] = [
   {
-    key: 'admission_maths', stage: 'school',
-    title: { en: 'University admission maths', uz: 'Oliygohga kirish matematikasi', ru: 'Математика для поступления' },
-    lead: { en: 'Daily sets by topic mastery and timed mini-mocks with the Admission Maths Coach.', uz: 'OTMga kirish bo‘yicha matematika murabbiyi bilan mavzularni o‘zlashtirishingizga qarab kundalik to‘plamlar va vaqt cheklangan mini-sinovlar.', ru: 'Ежедневные задания по темам и мини-пробники на время с коучем по математике для поступления.' },
-    features: ['B3'], journey: null, start: '/coach/b3',
-    closesOn: [{ features: ['B3'], kinds: ['outcome_recorded'] }], next: ['ielts'],
-  },
-  {
     key: 'speaking_confidence', stage: 'study',
     title: { en: 'Speaking confidence', uz: 'Gapirishga ishonch', ru: 'Уверенная речь' },
     lead: { en: 'Sixty days of role-plays and talks before the exam work begins.', uz: 'Imtihonga tayyorgarlikdan oldin oltmish kunlik rolli o‘yinlar va nutq mashqlari.', ru: 'Шестьдесят дней ролевых игр и выступлений перед подготовкой к экзамену.' },
-    features: ['B2', 'B6'], journey: 'speaking_60', start: '/journeys/speaking_60',
+    features: ['L4'], journey: 'speaking_60', start: '/journeys/speaking_60',
     closesOn: [], next: ['ielts'],
   },
   {
     key: 'ielts', stage: 'study',
     title: { en: 'IELTS', uz: 'IELTS', ru: 'IELTS' },
-    lead: { en: 'The sixteen-week journey with the IELTS Coach, mocks included.', uz: 'IELTS murabbiyi bilan o‘n olti haftalik dastur, sinov imtihonlari bilan.', ru: '16-недельная программа с IELTS-коучем, включая пробные экзамены.' },
-    features: ['B1', 'L3', 'L4'], journey: 'ielts_55_70', start: '/journeys/ielts_55_70',
-    closesOn: [{ features: ['B1', 'L4', 'E10'], skill: 'ielts', kinds: ['outcome_recorded'] }], next: ['uni_essays'],
+    lead: { en: 'The sixteen-week programme, speaking mocks included.', uz: 'O‘n olti haftalik dastur, speaking sinovlari bilan.', ru: '16-недельная программа, включая пробные экзамены по Speaking.' },
+    features: ['L3', 'L4', 'L10'], journey: 'ielts_55_70', start: '/journeys/ielts_55_70',
+    closesOn: [{ features: ['L4', 'E10'], skill: 'ielts', kinds: ['outcome_recorded'] }], next: ['uni_essays'],
   },
   {
     key: 'uni_essays', stage: 'study',
@@ -54,29 +46,15 @@ export const PATH: PathGoal[] = [
     key: 'visa_interview', stage: 'abroad',
     title: { en: 'Student visa interview', uz: 'Talabalik vizasi bo‘yicha suhbat', ru: 'Собеседование на студенческую визу' },
     lead: { en: 'Voice mock interviews with a scored report. Visa rules come only from a dated dataset: check the official site.', uz: 'Ovozli sinov suhbatlari va baholangan hisobot. Viza qoidalari faqat sanasi ko‘rsatilgan ma’lumotlardan olinadi: rasmiy saytni tekshiring.', ru: 'Голосовые пробные собеседования с отчётом и оценкой. Визовые правила берутся только из данных с указанной датой: проверяйте официальный сайт.' },
-    features: ['L12', 'B5'], journey: null, start: '/speak',
-    closesOn: [{ features: ['L12', 'B5'], skill: 'interview.visa', kinds: ['outcome_recorded'] }], next: ['career'],
+    features: ['L12'], journey: null, start: '/interview',
+    closesOn: [{ features: ['L12'], skill: 'interview.visa', kinds: ['outcome_recorded'] }], next: ['career'],
   },
   {
     key: 'career', stage: 'work',
-    title: { en: 'Career and interviews', uz: 'Karyera va suhbatlar', ru: 'Карьера и собеседования' },
-    lead: { en: 'CV, cover letters, HR and behavioural interviews, salary negotiation.', uz: 'Rezyume, motivatsion xatlar, HR va xulq-atvor bo‘yicha suhbatlar, maosh bo‘yicha muzokara.', ru: 'Резюме, сопроводительные письма, HR- и поведенческие собеседования, переговоры о зарплате.' },
-    features: ['B5'], journey: null, start: '/coach/b5',
-    closesOn: [{ features: ['B5'], skill: 'career', kinds: ['outcome_recorded'] }], next: ['sales', 'public_speaking'],
-  },
-  {
-    key: 'sales', stage: 'work',
-    title: { en: 'Sales', uz: 'Savdo', ru: 'Продажи' },
-    lead: { en: 'Your first 90 days as a sales rep, then the Sales certificates.', uz: 'Savdo vakili sifatida dastlabki 90 kuningiz, so‘ng savdo sertifikatlari.', ru: 'Ваши первые 90 дней в продажах, затем сертификаты по продажам.' },
-    features: ['B4'], journey: 'sales_90', start: '/journeys/sales_90',
-    closesOn: [], next: ['public_speaking'],
-  },
-  {
-    key: 'public_speaking', stage: 'work',
-    title: { en: 'Public speaking', uz: 'Omma oldida nutq', ru: 'Публичные выступления' },
-    lead: { en: 'Pace, fillers, structure and Q&A, with a weekly progress report.', uz: 'Sur’at, to‘ldiruvchi so‘zlar, tuzilma va savol-javob, haftalik o‘sish hisoboti bilan.', ru: 'Темп, слова-паразиты, структура и ответы на вопросы, с еженедельным отчётом о прогрессе.' },
-    features: ['B6'], journey: null, start: '/coach/b6',
-    closesOn: [{ features: ['B6'], kinds: ['outcome_recorded'] }], next: ['sales'],
+    title: { en: 'Job interviews', uz: 'Ish suhbatlari', ru: 'Собеседования на работу' },
+    lead: { en: 'Practice interviews by voice or in writing, with a scored report.', uz: 'Ovozli yoki yozma sinov suhbatlari va baholangan hisobot.', ru: 'Пробные собеседования голосом или текстом, с отчётом и оценкой.' },
+    features: ['L12'], journey: null, start: '/interview',
+    closesOn: [{ features: ['L12'], skill: 'interview.job', kinds: ['outcome_recorded'] }], next: [],
   },
 ];
 export const goalByKey = (key: string) => PATH.find((goal) => goal.key === key) ?? null;

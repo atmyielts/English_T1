@@ -1,54 +1,46 @@
 {
   "schemaVersion": 1,
-  "releaseId": "ielts-pictures-lesson-video-dec23",
+  "releaseId": "one-schood-coach",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "academy",
-    "platform"
+    "sat-practice",
+    "schood-ai"
   ],
   "migrations": [
-    "20261228092000_redrawn_ielts_writing_pictures.sql",
-    "20261228093000_lesson_video_on_s3.sql"
+    "20261228110000_retire_subject_coaches.sql"
   ],
   "edgeFunctions": [
-    "academy-video",
-    "platform-settings"
+    "schood-ai"
   ],
   "sharedEdgeConsumers": [],
-  "workers": [],
-  "requiredSecrets": [
-    "CLOUDFLARE_STREAM_ACCOUNT_ID",
-    "CLOUDFLARE_STREAM_API_TOKEN",
-    "CLOUDFLARE_STREAM_CUSTOMER_CODE",
-    "CLOUDFLARE_STREAM_SIGNING_KEY_ID",
-    "CLOUDFLARE_STREAM_SIGNING_PRIVATE_JWK"
+  "workers": [
+    "schood-coach-bots"
   ],
+  "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261228092000_redrawn_ielts_writing_pictures.sql",
-    "migration:20261228093000_lesson_video_on_s3.sql",
-    "secret:CLOUDFLARE_STREAM_ACCOUNT_ID",
-    "secret:CLOUDFLARE_STREAM_API_TOKEN",
-    "secret:CLOUDFLARE_STREAM_CUSTOMER_CODE",
-    "secret:CLOUDFLARE_STREAM_SIGNING_KEY_ID",
-    "secret:CLOUDFLARE_STREAM_SIGNING_PRIVATE_JWK",
-    "function:academy-video",
-    "function:platform-settings",
-    "verify:ielts-pictures-lesson-video-dec23"
+    "migration:20261228110000_retire_subject_coaches.sql",
+    "function:schood-ai",
+    "worker:schood-coach-bots",
+    "verify:one-schood-coach"
   ],
   "manualFollowUps": [
-    "The 41 new pictures are already in the private ielts-assets bucket under contentgen/ielts/2026-12-23/ (added 2026-12-23).",
-    "After Pages, run supabase db push --linked from an isolated migration history whose dry run lists only this release's two files. Then supabase functions deploy academy-video, then supabase functions deploy platform-settings.",
-    "Lesson video stays off: S3_BUCKET in production names a bucket (schood-project) that Amazon says does not exist. Point S3_BUCKET, S3_REGION, AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY at working storage, press Test connection in Admin settings, then turn on the upload switch and approve an academy.",
-    "The CLOUDFLARE_STREAM secrets are only for the older Cloudflare option and are not needed for S3; leave them unset, or: supabase secrets set CLOUDFLARE_STREAM_ACCOUNT_ID=<value>; supabase secrets set CLOUDFLARE_STREAM_API_TOKEN=<value>; supabase secrets set CLOUDFLARE_STREAM_CUSTOMER_CODE=<value>; supabase secrets set CLOUDFLARE_STREAM_SIGNING_KEY_ID=<value>; supabase secrets set CLOUDFLARE_STREAM_SIGNING_PRIVATE_JWK=<value>."
+    "After Pages, run supabase db push --linked from an isolated migration history whose dry run lists only 20261228110000. It archives the six coach passes and Coach Team and switches their plans off; it deletes nothing and touches no other product, no price and not the launch switch.",
+    "Then supabase functions deploy schood-ai --project-ref bbjawctnqrufvnesdsel (through Docker, about 6 MB). Two optional settings, neither secret: SCHOOD_AI_ONE_COACH_BOT is set by the connect script, and SCHOOD_AI_ONE_COACH_ACCESS decides who may use the coach (unset: testers only) and is the owner's choice.",
+    "Then wrangler deploy in workers/schood-coach-bots. Without COACH_BOT_TOKEN_ANY the coach stays silent: /health answers coach false, /tg/any answers 404 and the cron sends nothing.",
+    "When the owner has made the bot in BotFather: powershell -ExecutionPolicy Bypass -File workers/schood-coach-bots/scripts/connect-one-coach.ps1. It asks for the token, stores the Worker secrets COACH_BOT_TOKEN_ANY and COACH_WEBHOOK_SECRET_ANY, sets SCHOOD_AI_ONE_COACH_BOT and connects the webhook.",
+    "Before sales are switched on: the Plus product text in the database still promises six Telegram coaches. It is outside this migration on purpose; the owner approves the new words first."
   ],
   "verification": [
-    "An IELTS Academic mock shows the redrawn Task 1 picture; content_units has 40 mock pictures and the old library table pointing at ielts-assets/contentgen/ielts/2026-12-23.",
-    "Admin settings shows Amazon S3 video controls; Academy still says managed video is disabled."
+    "ai.schood.online/pricing lists no coach pass, no Coach Team and no Sales exam; an old certificate link /coach/verify/<code> still shows the certificate.",
+    "GET https://coach-bots.schood.online/health answers coach false before the bot is connected and coach true after.",
+    "With a tester account after connecting: /start, a topic in each language, a wrong and a right answer, /review, /reminder, the Mini App from the menu button, and /forget.",
+    "SAT practice: the calculator gives the same results as before (its engine moved to a shared package).",
+    "Database CPU and connections stay flat for a day after the function is deployed."
   ],
   "rollback": {
-    "frontend": "Roll the schood-academy and schood-platform Pages projects back to the previous deployment.",
-    "backend": "Pictures: set data.storage back from metadata.previous_storage. Video: uploads are off, so set academy_video_provider back to cloudflare_stream and redeploy both functions from the previous main commit."
+    "frontend": "Roll the schood-ai and schood-sat-practice Pages projects back to the previous deployment.",
+    "backend": "To stop only the coach: delete its webhook in Telegram, or remove the Worker secret COACH_BOT_TOKEN_ANY; nothing else depends on it. Function: redeploy schood-ai from the previous main commit. Worker: wrangler rollback. The migration may stay: the products were never on sale. To undo it, set the seven products back to draft and take launch_seen out of their and their plans' metadata."
   }
 }

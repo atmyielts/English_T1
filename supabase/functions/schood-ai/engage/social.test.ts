@@ -93,24 +93,18 @@ Deno.test('E11: a centre board for its students, and the centre-vs-centre league
   equal(league.rows.map((row: { name: string; active: number }) => [row.name, row.active]), [['Registan Centre', 5]]);
 });
 
-Deno.test('E10: the season, the weekly national mock and monthly tournaments rank verified scores; sponsors are admin-set text', async () => {
+Deno.test('E10: the season and monthly tournaments rank verified scores; sponsors are admin-set text', async () => {
   const f = engageFixture();
   await f.adult('tok-plus');
-  f.advance(6 * DAY); // Sunday 2026-11-08 11:00: the mock weekend, and tournament days (8th–21st)
+  f.advance(6 * DAY); // Sunday 2026-11-08 11:00: tournament days (8th–21st)
   const events = (await f.get('events')).body;
   equal(events.season.key, 'season:2026-q4');
-  const mock = events.events.find((event: { kind: string }) => event.kind === 'national_mock');
-  equal(mock.open, true);
-  await f.learn('tok-plus', [{ kind: 'mock_finished', area: 'coach', feature: 'B1', skill: 'ielts.mock', verified_minutes: 30, score: 6.5, ref: `national_mock:2026-11-02:ielts` }]);
-  await f.learn('tok-beta', [{ kind: 'mock_finished', area: 'coach', feature: 'B1', skill: 'ielts.mock', verified_minutes: 30, score: 7, ref: `national_mock:2026-11-02:ielts` }]);
-  const standings = (await f.get('events')).body.events.find((event: { kind: string }) => event.kind === 'national_mock').standings;
-  equal(standings.map((row: { rank: number; me: boolean }) => [row.rank, row.me]), [[1, false], [2, true]]);
-  equal(standings[0].name, 'Learner', 'a minor on a public result is "Learner"');
+  equal(events.events.map((event: { kind: string }) => event.kind).includes('national_mock'), false, 'the national mock belonged to the retired IELTS coach');
   const key = '2026-11';
   equal((await f.post('event-join', { key: `tournament:speaking:${key}` })).status, 200);
-  await f.learn('tok-plus', [6, 6.5, 7, 7.5].map((score) => f.scored('B2', 'speaking.roleplay', 2, { score })));
+  await f.learn('tok-plus', [60, 65, 70, 75].map((score) => f.scored('L4', 'speaking.roleplay', 2, { kind: 'drill_finished', score })));
   const tournament = (await f.get('events')).body.events.find((event: { kind: string }) => event.kind === 'tournament_speaking');
-  equal([tournament.joined, tournament.standings.length, tournament.standings[0].score], [true, 1, 75]);
+  equal([tournament.joined, tournament.standings.length, tournament.standings[0].score], [true, 1, 67.5]);
   equal((await f.post('event-sponsor', { key: `tournament:speaking:${key}`, sponsor_name: 'Registan Centre', prize: { en: 'Free speaking course' } })).body.code, 'admin_required');
   const sponsored = await f.post('event-sponsor', { key: `tournament:speaking:${key}`, sponsor_name: 'Registan Centre', logo_url: 'https://example.org/logo.png', prize: { en: 'Free speaking course', uz: 'Bepul nutq kursi' } }, 'tok-admin');
   equal(sponsored.status, 200);

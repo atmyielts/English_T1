@@ -14,7 +14,7 @@ import type { Me } from './types.ts';
 export type Audience = 'learner' | 'parent' | 'teacher' | 'centre';
 
 export interface AreaRoute {
-  /** `/write`, `/studio/:id`, `/coach/:pack`. Matched before core routes. */
+  /** `/write`, `/studio/:id`. Matched before core routes. */
   path: string;
   component: ComponentType<{ params: Record<string, string> }>;
   /** i18n key for the document title. */
@@ -25,6 +25,8 @@ export interface AreaRoute {
   feature?: string;
   /** Open without signing in (landing pages, shared certificates). */
   public?: boolean;
+  /** Brings its own frame: no header, menu or footer (an app shown inside Telegram). */
+  bare?: boolean;
   /** Full-bleed focus mode (dark navy) for editors and quiz screens. */
   focus?: boolean;
 }
@@ -37,13 +39,16 @@ export interface AreaNavItem {
   icon?: LucideIcon | string;
   audiences: Audience[];
   feature?: string;
+  /** Leaves the item out for people it is not open to yet. */
+  when?: (me: Me) => boolean;
   /** Sidebar group; defaults to the area's audience. */
-  group?: 'core' | 'learner' | 'parent' | 'teacher' | 'centre' | 'coach';
+  group?: 'core' | 'learner' | 'parent' | 'teacher' | 'centre';
 }
 export interface HomeCard {
   id: string;
   audiences: Audience[];
   feature?: string;
+  when?: (me: Me) => boolean;
   /** Renders inline: its code ships in the first download. */
   render?: (me: Me) => ReactNode;
   /** Or loads on demand (`() => import('./WritingCard.tsx')`, default export `({ me }) => …`); a placeholder shows meanwhile. */

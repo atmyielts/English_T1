@@ -17,7 +17,7 @@ function eventsFor(journeyKey: string, chapter: number): { events: LearningEvent
     if (task.match.sample === 'writing') { writing += task.count; continue; }
     for (let i = 0; i < task.count; i++) {
       if (task.match.arc) events.push({ kind: 'check_passed', area: 'engage', feature: 'E8', skill: 'english.reading.story', verified_minutes: 5, ref: `story:${task.match.arc}:x${chapter}${i}` });
-      else events.push({ kind: (task.match.kinds ?? ['turn_scored'])[0], area: 'coach', feature: task.match.features[0], skill: `${task.match.skill ?? 'x.y'}.node`, verified_minutes: 1, score: 7 });
+      else events.push({ kind: (task.match.kinds ?? ['turn_scored'])[0], area: 'learner', feature: task.match.features[0], skill: `${task.match.skill ?? 'x.y'}.node`, verified_minutes: 1, score: 7 });
     }
   }
   return { events, voice, writing };
@@ -38,6 +38,7 @@ Deno.test('E1 + E2: a journey advances chapter by chapter on verified learning, 
     if (events.length) await f.learn('tok-plus', events);
     for (let i = 0; i < voice; i++) equal((await f.post('sample-voice', { audio_base64: b64(WEBM), mime: 'audio/webm', duration_ms: 20_000, transcript: 'I like my city because it is green and calm', prompt_key: 'day' })).status, 200);
     for (let i = 0; i < writing; i++) await f.post('sample-writing', { text: 'My first essay is about the city where I was born and why I love it so much.' });
+    f.advance(1000); // the practice is over before the chapter closes, so it counts once
     view = (await f.get('journey', 'tok-plus', { key: 'speaking_60' })).body;
     if (chapter < 9) equal(view.mine.completed, chapter, `chapter ${chapter} closes`);
   }
@@ -56,7 +57,7 @@ Deno.test('E1 + E2: a journey advances chapter by chapter on verified learning, 
 Deno.test('E2: a verified outcome closes its goal; the person’s own word closes it unverified', async () => {
   const f = engageFixture();
   await f.post('path-goal', { goal: 'ielts', action: 'start' });
-  await f.learn('tok-plus', [{ kind: 'outcome_recorded', area: 'coach', feature: 'B1', skill: 'ielts.overall', score: 7, outcome: 'band_7_0' }]);
+  await f.learn('tok-plus', [{ kind: 'outcome_recorded', area: 'learner', feature: 'L4', skill: 'ielts.overall', score: 7, outcome: 'band_7_0' }]);
   let path = (await f.get('path')).body;
   const goal = (key: string) => path.goals.find((entry: { key: string }) => entry.key === key);
   equal([goal('ielts').status, goal('ielts').done_by], ['done', 'outcome']);

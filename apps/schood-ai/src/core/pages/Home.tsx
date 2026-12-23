@@ -104,7 +104,7 @@ export function HomePage({ cards }: { cards: HomeCard[] }) {
   const t = useT(), workspace = useWorkspace();
   const me = workspace.me!, audience = workspace.audience;
   // Cards show by audience; a card for a locked feature opens a page that shows the plan gate.
-  const visible = cards.filter((card) => card.audiences.includes(audience));
+  const visible = cards.filter((card) => card.audiences.includes(audience) && (!card.when || card.when(me)));
   const name = me.user.name?.split(' ')[0] || '';
   const ws = me.workspace;
   return <>

@@ -6,7 +6,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), camera=(self), microphone=(self)
 
-# Schood Coaches Mini App: Telegram Web (web.telegram.org) shows Mini Apps in an
+# Schood Coach Mini App: Telegram Web (web.telegram.org) shows Mini Apps in an
 # iframe, so the coach pages may be framed by it and nobody else. Rules apply in
 # order and a rule detaches before it attaches: this drops the universal frame
 # headers for /coach pages only and sets the coach policy. Telegram's mobile and

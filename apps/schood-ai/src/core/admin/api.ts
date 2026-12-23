@@ -44,8 +44,6 @@ export const adminApi = {
   refund: (paymentId: string, reason: string) => api<{ refund: RefundAnswer }>('admin/refund', { method: 'POST', body: { payment_id: paymentId, reason, confirm: true } }).then((r) => r.refund),
   createCentre: (body: { name: string; owner_user_id: string; contract_until?: string }) =>
     api<{ workspace: { id: string; name: string }; created: boolean; access?: AccessView }>('centre/create', { method: 'POST', body }),
-  createTeam: (body: { name: string; manager_id: string; packs: string[]; seats: number; days: number }) =>
-    api<{ team: { id: string; name: string }; access?: AccessView }>('coach/team-create', { method: 'POST', body }),
   reports: (status: ReportView['status']) => api<{ reports: ReportView[] }>('admin/reports', { query: { status } }).then((r) => r.reports),
   reviewReport: (id: string, status: 'reviewed' | 'dismissed') => api('admin/reports', { method: 'PATCH', body: { id, status } }),
   audit: (filter: { event?: string; workspace_id?: string; before?: number }) =>

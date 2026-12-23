@@ -5,25 +5,25 @@ import { coachApi } from '../api.ts';
 import { openOutside } from '../telegram-session.ts';
 import { SignedOut } from './common.tsx';
 
-// /coach/<pack>/link: links this Schood account to Telegram through the existing
-// telegram-link flow, so the coach bot (and every Schood bot) knows the person.
+// /coach/any/link: links this Schood account to Telegram through the existing
+// telegram-link flow, so the coach (and every Schood bot) knows the person.
 // The link opens this coach's bot with a one-time token; Telegram does the rest.
 
-export function CoachLink({ params }: { params: Record<string, string> }) {
+export function CoachLink() {
   const t = useT(), session = useSession();
   return <div className="flex min-w-0 flex-col gap-4">
     <PageHeader eyebrow={t('coach.eyebrow')} title={t('coach.link.title')} lead={t('coach.link.webLead')}/>
-    {session.status === 'signed_in' ? <LinkSteps pack={params.pack}/> : <SignedOut pack={params.pack}/>}
+    {session.status === 'signed_in' ? <LinkSteps/> : <SignedOut/>}
   </div>;
 }
 
-function LinkSteps({ pack }: { pack: string }) {
+function LinkSteps() {
   const t = useT();
   const [state, setState] = useState<{ busy: boolean; url: string | null; linked: boolean; error: unknown; token: string | null; confirmed: boolean }>({ busy: false, url: null, linked: false, error: null, token: null, confirmed: false });
   const start = async () => {
     setState((current) => ({ ...current, busy: true, error: null }));
     try {
-      const result = await coachApi.link(pack);
+      const result = await coachApi.link();
       const token = /[?&]start=([A-Za-z0-9_-]+)/.exec(result.url)?.[1] ?? null;
       setState({ busy: false, url: result.url, linked: result.linked, error: null, token, confirmed: false });
       openOutside(result.url);
