@@ -1,5 +1,6 @@
 // What to ask, and in which order. Everything that asks a person something builds its list here.
 import { pick, seeded, shuffle, type Problem } from '../engine/types.ts';
+import { live } from '../brought.ts';
 import { gap } from '../find.ts';
 import { DAY, known, mistakes, today, type Idea, type Kind, type Question } from '../learn.ts';
 import { kindOf } from '../kinds';
@@ -7,7 +8,7 @@ import { t } from '../say.ts';
 import type { Habits, Space } from '../store';
 
 export type Task = { idea: Idea; kind: Kind; why: string; q?: Question; /** An endless problem, made when its turn comes. */ from?: { kind: string; level: number }; problem?: Problem };
-export type Want = { mode?: 'today' | 'mixed' | 'mistake'; idea?: string; kind?: Kind; /** The mistake to work on. */ cause?: string };
+export type Want = { mode?: 'today' | 'mixed' | 'mistake'; idea?: string; kind?: Kind; /** The mistake to work on. */ cause?: string; /** The page of an essay that was brought: its sentences to put right. */ page?: string };
 
 /** The question to ask: a written one when there is one, otherwise made from the idea's own sentence. */
 function written(idea: Idea, kind: Kind, questions: Question[], used: Set<string>): Question {
@@ -21,9 +22,14 @@ function levelFor(s: Space, p: { kind: string; level: number }) {
   const last = s.attempts.filter((a) => a.from === p.kind).slice(-3);
   return Math.max(1, p.level + (last.length === 3 && last.every((a) => a.right && !a.helped) ? 1 : last.length > 1 && last.slice(-2).every((a) => !a.right) ? -1 : 0));
 }
+/** The person's own sentences to put right: the ones not tried or not managed first, then the one that waited longest. */
+export function repairs(s: Space, idea: Idea): Question[] {
+  const last = (q: Question) => s.attempts.filter((a) => a.question === q.id).at(-1), all = s.questions.filter((q) => q.idea === idea.id && q.was).map((q) => ({ q, a: last(q) }));
+  return all.sort((x, y) => Number(!!x.a?.right) - Number(!!y.a?.right) || (x.a?.at ?? 0) - (y.a?.at ?? 0)).map((x) => x.q);
+}
 function task(s: Space, idea: Idea, kind: Kind, why: string, used: Set<string>): Task {
   if (kind === 'use' && idea.problems?.length) { const p = pick(Math.random, idea.problems); return { idea, kind, why, from: { kind: p.kind, level: levelFor(s, p) } }; }
-  const q = written(idea, kind, s.questions, used); return { idea, kind: q.kind, why, q };
+  const q = written(idea, kind, idea.own ? [...repairs(s, idea), ...s.questions.filter((x) => !x.was)] : s.questions, used); return { idea, kind: q.kind, why, q };
 }
 /** What somebody chose, without what no longer exists. */
 export function habits(s: Space): Habits {
@@ -50,15 +56,18 @@ export function chosen(s: Space, h: Habits, count: number, /** Asked already, so
   return out;
 }
 /** Somebody picked an idea or a mistake, so how many and which is settled. */
-export const byHand = (want: Want) => !!want.idea || !!want.mode;
+export const byHand = (want: Want) => !!want.idea || !!want.mode || !!want.page;
 export function tasks(s: Space, want: Want = {}): Task[] {
   const now = Date.now(), used = new Set<string>(), add = (i: Idea, k: Kind, why: string) => task(s, i, k, why, used), can = s.ideas.filter((i) => i.problems?.length || s.questions.some((q) => q.idea === i.id && q.kind === 'use')), h = habits(s), own = !byHand(want), how: Kind = (own && h.how) || 'use';
   if (own && h.from && h.from !== 'mixed') return chosen(s, h, h.count ?? 10);
   if (own && !h.from && h.how) return chosen(s, h, h.count ?? Math.max(1, Math.round(s.minutes / 2.5)));
   if (own && h.from === 'mixed') want = { mode: 'mixed' };
+  if (want.page) { const here = new Set(live(s).filter((b) => b.page === want.page).flatMap((b) => b.items.map((x) => x.id))); return s.ideas.flatMap((i) => repairs(s, i).filter((q) => here.has(q.id)).map((q): Task => ({ idea: i, kind: q.kind, why: i.name, q }))); }
   if (want.idea) {
     const i = s.ideas.find((x) => x.id === want.idea); if (!i) return []; const why = t('You chose this');
     if (want.kind) return i.problems?.length && want.kind === 'use' ? Array.from({ length: 5 }, () => add(i, 'use', why)) : [add(i, want.kind, why)];
+    // What was brought from an essay is worked through whole: each sentence, then new problems if there are any, or the idea in one's own words.
+    const own = repairs(s, i).slice(0, 6); if (own.length) return [...own.map((q): Task => ({ idea: i, kind: q.kind, why, q })), ...(i.problems?.length ? Array.from({ length: 3 }, () => add(i, 'use', why)) : i.text ? [add(i, 'explain', why)] : [])];
     const list = [add(i, 'recall', why), ...Array.from({ length: i.problems?.length ? 3 : Math.min(2, s.questions.filter((q) => q.idea === i.id).length - 1) }, () => add(i, 'use', why))];
     return list.filter((x, n) => x.from || list.findIndex((y) => y.q?.ask === x.q?.ask) === n);
   }
@@ -87,4 +96,4 @@ export async function ready(s: Space, x: Task): Promise<Task> {
 }
 /** A written question in the shape of a problem, so the same screen can ask it. */
 export const asProblem = (q: Question): Problem => ({ ask: q.ask, answer: q.answer, accept: q.accept, check: q.check ?? (/^[−-]?[\d.,/ ]+$/.test(q.answer) ? 'number' : 'text'), work: q.work ?? [q.answer], slips: q.slips, say: q.say, lang: q.lang });
-export const short = (q: Question) => q.kind !== 'explain' && (!!q.check || !!q.say || (q.answer.length < 40 && q.answer.split(/\s+/).length < 6));
+export const short = (q: Question) => !q.was && q.kind !== 'explain' && (!!q.check || !!q.say || (q.answer.length < 40 && q.answer.split(/\s+/).length < 6));
