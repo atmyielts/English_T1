@@ -1,51 +1,46 @@
 {
   "schemaVersion": 1,
-  "releaseId": "close-inventory-gaps-dec23",
+  "releaseId": "one-schood-coach",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "platform"
+    "sat-practice",
+    "schood-ai"
   ],
   "migrations": [
-    "20261228090000_hide_placeholder_exam_content.sql",
-    "20261228091000_turn_on_today_and_telegram_daily.sql"
+    "20261228110000_retire_subject_coaches.sql"
   ],
   "edgeFunctions": [
-    "corporate-assessment"
+    "schood-ai"
   ],
   "sharedEdgeConsumers": [],
   "workers": [
-    "assessment-grading",
-    "schood-bot"
+    "schood-coach-bots"
   ],
-  "requiredSecrets": [
-    "SITE_URL"
-  ],
+  "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261228090000_hide_placeholder_exam_content.sql",
-    "migration:20261228091000_turn_on_today_and_telegram_daily.sql",
-    "secret:SITE_URL",
-    "function:corporate-assessment",
-    "worker:assessment-grading",
-    "worker:schood-bot",
-    "verify:close-inventory-gaps-dec23"
+    "migration:20261228110000_retire_subject_coaches.sql",
+    "function:schood-ai",
+    "worker:schood-coach-bots",
+    "verify:one-schood-coach"
   ],
   "manualFollowUps": [
-    "Already in production on 2026-12-23, before this merge: migrations 20261218090000, 20261219100000 and 20261219200000; functions platform-settings, student-center, telegram-app, hub and sat-practice from main; the assessment-grading Worker with its two queues (schood-assessment-grading, schood-assessment-grading-dlq) and ASSESSMENT_GRADING_SECRET set on both sides.",
-    "After Pages, run supabase db push --linked from an isolated migration history whose dry run lists only this release's two files. Keep the nine #220 payment migrations, 20261219300000 and 20261219400000 out of it.",
-    "SITE_URL has a default (https://schood.online) in corporate-assessment and is not set in production; leave it, or: supabase secrets set SITE_URL=https://schood.online.",
-    "Then supabase functions deploy corporate-assessment. It stops creating tests and invitations (410) and still lists stored ones.",
-    "Worker assessment-grading: already deployed with this configuration (wrangler deploy --env production). Worker schood-bot: wrangler deploy in workers/schood-bot. /help offers the Schood AI commands only once SCHOOD_AI_SERVICE_SECRET is set on the bot; that secret is not part of this release."
+    "After Pages, run supabase db push --linked from an isolated migration history whose dry run lists only 20261228110000. It archives the six coach passes and Coach Team and switches their plans off; it deletes nothing and touches no other product, no price and not the launch switch.",
+    "Then supabase functions deploy schood-ai --project-ref bbjawctnqrufvnesdsel (through Docker, about 6 MB). Two optional settings, neither secret: SCHOOD_AI_ONE_COACH_BOT is set by the connect script, and SCHOOD_AI_ONE_COACH_ACCESS decides who may use the coach (unset: testers only) and is the owner's choice.",
+    "Then wrangler deploy in workers/schood-coach-bots. Without COACH_BOT_TOKEN_ANY the coach stays silent: /health answers coach false, /tg/any answers 404 and the cron sends nothing.",
+    "When the owner has made the bot in BotFather: powershell -ExecutionPolicy Bypass -File workers/schood-coach-bots/scripts/connect-one-coach.ps1. It asks for the token, stores the Worker secrets COACH_BOT_TOKEN_ANY and COACH_WEBHOOK_SECRET_ANY, sets SCHOOD_AI_ONE_COACH_BOT and connects the webhook.",
+    "Before sales are switched on: the Plus product text in the database still promises six Telegram coaches. It is outside this migration on purpose; the owner approves the new words first."
   ],
   "verification": [
-    "SAT and TOEFL simulators no longer list the three early tests each or the old practice banks; the 125 SAT mocks and the 2026 TOEFL content are unchanged.",
-    "/student-center shows the Today list and the study tools; the home page footer opens /courses and /marketplace.",
-    "/corporate-assessment and /corporate-test?invite=x explain the move and open company.schood.online.",
-    "The bot answers /help and /start; the grading Worker logs assessment.grading.dispatch every minute with no error."
+    "ai.schood.online/pricing lists no coach pass, no Coach Team and no Sales exam; an old certificate link /coach/verify/<code> still shows the certificate.",
+    "GET https://coach-bots.schood.online/health answers coach false before the bot is connected and coach true after.",
+    "With a tester account after connecting: /start, a topic in each language, a wrong and a right answer, /review, /reminder, the Mini App from the menu button, and /forget.",
+    "SAT practice: the calculator gives the same results as before (its engine moved to a shared package).",
+    "Database CPU and connections stay flat for a day after the function is deployed."
   ],
   "rollback": {
-    "frontend": "Roll the schood-platform Pages project back to the previous deployment.",
-    "backend": "Placeholder tests: set is_active = true on the ten ids in the migration. Today and Telegram switches: turn them off in Admin settings. Bot: wrangler rollback to version 41a13454. Function: redeploy corporate-assessment from the previous main commit."
+    "frontend": "Roll the schood-ai and schood-sat-practice Pages projects back to the previous deployment.",
+    "backend": "To stop only the coach: delete its webhook in Telegram, or remove the Worker secret COACH_BOT_TOKEN_ANY; nothing else depends on it. Function: redeploy schood-ai from the previous main commit. Worker: wrangler rollback. The migration may stay: the products were never on sale. To undo it, set the seven products back to draft and take launch_seen out of their and their plans' metadata."
   }
 }

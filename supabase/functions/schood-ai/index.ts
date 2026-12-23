@@ -136,7 +136,7 @@ const sendTelegram: NonNullable<Parameters<typeof createSchoodAIHandler>[0]['sen
 };
 
 // ctx.auth.telegramLink: telegram-link takes the service-role bearer from other functions, so the
-// the coach bot never needs the Telegram workers' shared secret. Service-role calls send no `apikey`:
+// coach bots never need the Telegram workers' shared secret. Service-role calls send no `apikey`:
 // the gateway refuses an anon `apikey` beside a service-role bearer ("Conflicting API keys").
 async function telegramLink(input: { action: 'status' | 'validate'; chatId: string; token?: string }) {
   // Status is one read, answered here as telegram-link would (one hop less on every coach message).
