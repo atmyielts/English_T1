@@ -189,9 +189,16 @@ Deno.test('after the age step on the site the bot writes first and starts what w
   await t.s.f.settle();
   equal(t.s.fresh().length, 0, 'saving the same answer again is silent');
   ok(all(await t.send('/start')).includes('All set! You wrote'), '/start offers it too');
+  t.s.knobs.failNext = true;
+  ok(all(await t.tap('go')).includes('No credits were taken'), 'a failure says so');
+  equal((await t.state()).waiting, 'chess <b>from zero</b>', 'and keeps the wish');
   ok(all(await t.tap('go')).includes('A pawn'), 'the lesson starts');
   equal([(await t.state()).waiting, (await t.state()).subjects.length], [null, 1], 'and the wish is used up');
   equal((await t.tap('go')).filter((call) => call.method === 'sendMessage').length, 0, 'an old button does nothing');
+
+  await t.s.f.json('DELETE', 'learner/consent', { token: 'tok-beta' });
+  await t.send('29');
+  equal((await t.state()).waiting, null, 'an answer inside a lesson is not a wish');
 
   const quiet = await start({ consent: false });
   await agree(quiet);
