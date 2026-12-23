@@ -1,6 +1,8 @@
 import { assert, assertEquals } from "https://deno.land/std@0.224.0/assert/mod.ts";
 import { noeosTakesEssays, takeToNoeosUrl } from "../src/lib/noeosLink.ts";
-import { writingCatalog } from "../src/skills/writing/i18n.ts";
+
+// The wording file names its types without ".ts", as the app's own build allows; Deno's type check does not. So it is loaded by address.
+const { writingCatalog } = await import(new URL("../src/skills/writing/i18n.ts", import.meta.url).href) as { writingCatalog: Record<string, Record<string, string>> };
 
 const id = "11111111-1111-4111-8111-111111111111";
 const answer = (status: number, body: string) => (() => Promise.resolve(new Response(body, { status }))) as typeof fetch;
