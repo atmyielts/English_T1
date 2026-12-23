@@ -4,6 +4,7 @@
 
 photo.jpg    the bot's profile photo (Telegram takes a JPG and crops it to a circle)
 welcome.png  the 640 x 360 picture above the description in an empty chat (BotFather only)
+coach-welcome.png  the same at 1280 x 720, above the coach's first message (served by apps/schood-ai)
 """
 import sys
 from pathlib import Path
@@ -42,3 +43,6 @@ x = left + m.width + gap
 draw.text((x - text[0], 180 * S + 14 * S), 'Schood', font=big, fill=PAPER, anchor='ls')
 draw.text((x, 180 * S + 62 * S), 'Coach', font=small, fill=TEAL, anchor='ls')
 wide.resize((640, 360), Image.LANCZOS).save(OUT / 'welcome.png', optimize=True)
+APP = Path(__file__).resolve().parents[3] / 'apps/schood-ai/public/telegram'
+APP.mkdir(parents=True, exist_ok=True)
+wide.resize((1280, 720), Image.LANCZOS).save(APP / 'coach-welcome.png', optimize=True)

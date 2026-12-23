@@ -24,10 +24,15 @@ export function telegramEvent(type: string, data: Record<string, unknown> = {}) 
   } catch { /* outside Telegram */ }
 }
 export const insideTelegram = () => !!launch;
-/** Opens a page outside the Mini App (sign-in on the web, a t.me link). */
+/**
+ * Opens a page outside the Mini App: a t.me link in Telegram, anything else (sign-in, linking the
+ * account) in the person's own browser, where they are usually signed in already. Without
+ * `try_browser` phones use Telegram's built-in browser, which knows none of their logins.
+ */
 export function openOutside(url: string) {
-  if (launch) { telegramEvent(url.startsWith('https://t.me/') ? 'web_app_open_tg_link' : 'web_app_open_link', url.startsWith('https://t.me/') ? { path_full: url.slice('https://t.me'.length) } : { url }); return; }
-  window.open(url, '_blank', 'noopener');
+  if (!launch) window.open(url, '_blank', 'noopener');
+  else if (url.startsWith('https://t.me/')) telegramEvent('web_app_open_tg_link', { path_full: url.slice('https://t.me'.length) });
+  else telegramEvent('web_app_open_link', { url, try_browser: 'chrome' });
 }
 
 export type TelegramLink = { state: 'idle' | 'working' | 'linked' | 'unlinked' | 'failed'; linkUrl: string | null; code: string | null };

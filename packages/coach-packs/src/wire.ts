@@ -9,7 +9,8 @@ import type { Locale } from './types.ts';
 export interface OutButton { text: string; data?: string; url?: string; app?: string }
 
 export type OutMessage =
-  | { kind: 'text'; html: string; buttons?: OutButton[][] }
+  /** `photo` is a picture on the app's own site (a path); the text goes under it. */
+  | { kind: 'text'; html: string; buttons?: OutButton[][]; photo?: string }
   /** A quiz poll; the worker reports the poll id with `ref` (coach/poll-sent). */
   | { kind: 'poll'; question: string; options: string[]; correct: number; explanation?: string; ref: string }
   | { kind: 'action'; action: 'typing' };
