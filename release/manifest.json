@@ -1,42 +1,47 @@
 {
   "schemaVersion": 1,
-  "releaseId": "schood-coach-ready",
+  "releaseId": "tribute-second-provider",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "schood-ai"
+    "platform"
   ],
-  "migrations": [],
+  "migrations": [
+    "20261230090000_tribute_payments.sql"
+  ],
   "edgeFunctions": [
-    "schood-ai"
+    "admin-analytics",
+    "tspay"
   ],
   "sharedEdgeConsumers": [],
-  "workers": [
-    "schood-coach-bots"
-  ],
+  "workers": [],
   "requiredSecrets": [
-    "SCHOOD_AI_SERVICE_SECRET"
+    "PAYMENT_SUCCESS_STATUSES",
+    "TRIBUTE_API_KEY"
   ],
   "rolloutOrder": [
-    "secret:SCHOOD_AI_SERVICE_SECRET",
     "pages",
-    "worker:schood-coach-bots",
-    "function:schood-ai",
-    "verify:schood-coach-ready"
+    "migration:20261230090000_tribute_payments.sql",
+    "secret:PAYMENT_SUCCESS_STATUSES",
+    "secret:TRIBUTE_API_KEY",
+    "function:tspay",
+    "function:admin-analytics",
+    "verify:tribute-second-provider"
   ],
   "manualFollowUps": [
-    "After Pages: wrangler deploy in workers/schood-coach-bots, then supabase functions deploy schood-ai --project-ref bbjawctnqrufvnesdsel. The Worker goes first: the function asks it to write to a learner (POST /ready) as soon as they finish the age step.",
-    "SCHOOD_AI_SERVICE_SECRET is already set with the same value on the function and the Worker, so there is nothing to do. Only if it were ever missing: supabase secrets set SCHOOD_AI_SERVICE_SECRET=<value> --project-ref bbjawctnqrufvnesdsel, and the same value with wrangler secret put.",
-    "The bot's photo goes on with scripts/set-coach-photo.ps1, run by the owner with the bot's token. The welcome picture (profile/welcome.png) can only be set in BotFather."
+    "Run supabase db push --linked from an isolated migration history whose dry run lists only 20261230090000. It adds two tables and their functions and changes nothing that exists.",
+    "Then supabase functions deploy tspay --project-ref bbjawctnqrufvnesdsel and supabase functions deploy admin-analytics --project-ref bbjawctnqrufvnesdsel. click and billing are not deployed: their live versions differ from the repository.",
+    "supabase secrets set PAYMENT_SUCCESS_STATUSES=... --project-ref bbjawctnqrufvnesdsel is optional and not needed for this release: admin-analytics already reads it, so leave it as it is.",
+    "The owner creates the Tribute API key, runs supabase secrets set TRIBUTE_API_KEY=... --project-ref bbjawctnqrufvnesdsel and sets the webhook address https://bbjawctnqrufvnesdsel.supabase.co/functions/v1/tspay/tribute/webhook in Tribute.",
+    "The owner creates each product in Tribute and approves its price; then one row per product goes into tribute_products (docs/architecture/tribute-payments.md). Until then checkout shows Click alone."
   ],
   "verification": [
-    "POST https://coach-bots.schood.online/ready without the secret answers 401.",
-    "A person without the age step writes a topic to the coach, finishes the step on the site, and the bot writes to them by itself with a Start button.",
-    "The coach's window opened by a Schood admin shows the sign-in button, not 'Telegram could not confirm this window'.",
-    "Database connections stay flat after the function is deployed."
+    "GET /functions/v1/tspay still answers 410 tspay_retired; POST /functions/v1/tspay/tribute/webhook answers 503 without the key and 401 with a wrong signature once the key is set; GET /functions/v1/tspay/tribute/checkout answers 401 signed out.",
+    "The Click checkout is unchanged for every plan.",
+    "After the owner's first real purchase: one paid payments row with provider tribute, one entitlement with source tribute, and a refund in Tribute takes the days back."
   ],
   "rollback": {
-    "frontend": "Roll the schood-ai Pages project back to the previous deployment.",
-    "backend": "Function: redeploy schood-ai from the previous main commit. Worker: wrangler rollback. Either can go back alone: the function only logs when the Worker has no /ready."
+    "frontend": "Roll the schood-platform Pages project back to the previous deployment.",
+    "backend": "To hide one plan set its tribute_products row to is_active = false. To stop everything remove the secret TRIBUTE_API_KEY. Functions: redeploy tspay and admin-analytics from the previous main commit. The two tables may stay; they hold records of payments."
   }
 }

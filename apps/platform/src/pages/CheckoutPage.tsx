@@ -8,6 +8,8 @@ import {
   clickCreateTransaction,
   clickReadiness,
   clickStatus,
+  tributeCheckout,
+  type TributeOffer,
   getMe,
   type BillingPlan,
   type BillingQuoteResponse,
@@ -88,7 +90,7 @@ const formatMoney = (amount: number, currency: string): string => {
 export const CheckoutPage: React.FC = () => {
   const navigate = useNavigate();
   const location = useLocation();
-  const { t, say } = useI18n();
+  const { t, say, locale } = useI18n();
   const quoteSeq = useRef(0);
   const checkoutAttemptKey = useRef(crypto.randomUUID());
 
@@ -109,6 +111,8 @@ export const CheckoutPage: React.FC = () => {
   const [clickReady, setClickReady] = useState<boolean | null>(null);
   const [clickReadinessReason, setClickReadinessReason] = useState<string | null>(null);
   const [selectedPlan, setSelectedPlan] = useState<BillingPlan | null>(null);
+  const [tribute, setTribute] = useState<TributeOffer | null>(null);
+  const [tributeOpened, setTributeOpened] = useState(false);
   const [resolvedProductId, setResolvedProductId] = useState<string | null>(productIdParam);
 
   const [couponCode, setCouponCode] = useState<string>('');
@@ -254,6 +258,59 @@ export const CheckoutPage: React.FC = () => {
   const redirectUrl = schoodAiRedirectUrl(selectedPlan) ?? sisterRedirectUrl(selectedPlan, returnTo);
   const finish = (paidTransactionId: string) =>
     continueTo(redirectUrl ? withPaymentReference(redirectUrl, paidTransactionId) : returnTo);
+
+  // Tribute is an extra: if it cannot be reached, the page simply stays with Click.
+  useEffect(() => {
+    if (!planId || loading) return;
+    let current = true;
+    let needsAccount = true;
+    const load = async () => {
+      if (!needsAccount || document.visibilityState !== 'visible') return;
+      const { data } = await supabase.auth.getSession();
+      const offer = data.session ? await tributeCheckout(data.session.access_token, planId).catch(() => null) : null;
+      if (!current) return;
+      needsAccount = Boolean(offer?.offered && !offer.email && !offer.telegram_connected);
+      setTribute(offer);
+    };
+    void load();
+    // Telegram is connected in another tab; the chosen plan stays open here.
+    document.addEventListener('visibilitychange', load);
+    return () => {
+      current = false;
+      document.removeEventListener('visibilitychange', load);
+    };
+  }, [planId, loading]);
+
+  // Tribute cannot send the buyer back here, so while they pay in the other tab this page asks whether the money came.
+  useEffect(() => {
+    if (!tributeOpened || !planId || !tribute) return;
+    let asking = false;
+    let stopped = false;
+    const ask = async () => {
+      if (asking || stopped || document.visibilityState !== 'visible') return;
+      asking = true;
+      try {
+        const { data } = await supabase.auth.getSession();
+        if (!data.session) return;
+        const now = await tributeCheckout(data.session.access_token, planId);
+        if (stopped || !now.last_paid_at || now.last_paid_at === tribute.last_paid_at) return;
+        stopped = true;
+        await loadEntitlement(data.session.access_token, resolvedProductId, true);
+        continueTo(redirectUrl ?? returnTo);
+      } catch {
+        // The next question comes in a few seconds.
+      } finally {
+        asking = false;
+      }
+    };
+    const timer = window.setInterval(() => void ask(), 6000);
+    document.addEventListener('visibilitychange', ask);
+    return () => {
+      stopped = true;
+      window.clearInterval(timer);
+      document.removeEventListener('visibilitychange', ask);
+    };
+  }, [tributeOpened, planId, tribute, resolvedProductId]);
 
   const signInAgain = () => {
     const qs = new URLSearchParams({ plan_id: planId ?? '', returnTo });
@@ -674,6 +731,47 @@ export const CheckoutPage: React.FC = () => {
             </button>
           </div>
         </div>
+
+        {tribute?.offered && tribute.web_link && tribute.amount && tribute.currency ? (
+          <section className="mt-6 border border-gray-200 rounded-2xl p-6" aria-labelledby="tribute-title">
+            <h2 id="tribute-title" className="text-sm font-semibold text-gray-900">{t('checkout.tribute.title')}</h2>
+            <p className="text-sm text-gray-600 mt-1">{t('checkout.tribute.desc')}</p>
+            {tribute.email || tribute.telegram_connected ? (
+              <>
+                <p className="text-sm text-gray-600 mt-3">
+                  {tribute.email ? t('checkout.tribute.email', { email: tribute.email }) : null}{' '}
+                  {tribute.telegram_connected ? t('checkout.tribute.telegram') : null}
+                </p>
+                <p className="text-xs text-gray-500 mt-2">{t('checkout.tribute.noDiscount')}</p>
+                <a
+                  href={tribute.web_link}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={() => setTributeOpened(true)}
+                  className="mt-4 block w-full px-4 text-center border border-gray-900 hover:bg-gray-50 text-gray-900 font-semibold py-2.5 rounded-xl transition-colors"
+                >
+                  {t('checkout.tribute.pay', {
+                    // Browsers have no Uzbek number style and would show the English one; Russian writes it the same way.
+                    amount: new Intl.NumberFormat(locale === 'uz' ? 'ru' : locale, { style: 'currency', currency: tribute.currency }).format(tribute.amount / 100),
+                  })}
+                </a>
+                <p role="status" className="text-sm text-gray-600 mt-3 empty:hidden">{tributeOpened ? t('checkout.tribute.waiting') : ''}</p>
+              </>
+            ) : (
+              <>
+                <p className="text-sm text-gray-600 mt-3">{t('checkout.tribute.connect')}</p>
+                <a
+                  href="/account?telegram=link"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-4 block w-full px-4 text-center border border-gray-900 hover:bg-gray-50 text-gray-900 font-semibold py-2.5 rounded-xl transition-colors"
+                >
+                  {t('checkout.tribute.connectButton')}
+                </a>
+              </>
+            )}
+          </section>
+        ) : null}
       </div>
     </div>
   );

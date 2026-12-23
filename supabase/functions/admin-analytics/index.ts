@@ -24,6 +24,7 @@ type SessionRow = {
 type PaymentRow = {
   product_id: string | null;
   amount: number | null;
+  currency: string | null;
   status: string | null;
   grant_error: string | null;
   created_at: string;
@@ -320,7 +321,7 @@ serve(async (req) => {
       fetchPagedRows<PaymentRow>(async (from, to) => {
         const { data, error } = await sb
           .from("payments")
-          .select("product_id,amount,status,grant_error,created_at")
+          .select("product_id,amount,currency,status,grant_error,created_at")
           .gte("created_at", since30d)
           .order("created_at", { ascending: true })
           .range(from, to);
@@ -550,7 +551,9 @@ serve(async (req) => {
 
       const status = normalizeStatus(row.status);
       if (!successStatuses.has(status)) continue;
-      const amount = Number.isFinite(Number(row.amount)) ? Number(row.amount) : 0;
+      // Revenue is counted in so'm. Tribute payments are euros, dollars or roubles in cents, so they count as payments, not as so'm.
+      const inSoum = String(row.currency ?? "UZS").toUpperCase() === "UZS";
+      const amount = inSoum && Number.isFinite(Number(row.amount)) ? Number(row.amount) : 0;
       const dayAgg = paidByDay.get(day) ?? { count: 0, revenue: 0 };
       dayAgg.count += 1;
       dayAgg.revenue += amount;
