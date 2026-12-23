@@ -72,6 +72,12 @@ export async function sendAll(api: Telegram, chatId: string, messages: OutMessag
   for (const message of messages) {
     let result: TelegramResult<Record<string, unknown>>;
     if (message.kind === 'text') {
+      // Telegram allows 1,024 characters under a picture. If the picture cannot be fetched, the words still go out.
+      if (message.photo?.startsWith('/') && message.html.length <= 1000) {
+        result = await api.call('sendPhoto', { chat_id: chatId, photo: `${appUrl}${message.photo}`, caption: message.html, parse_mode: 'HTML', reply_markup: keyboard(message.buttons, appUrl) });
+        if (result.ok) continue;
+        if (result.blocked) { report.blocked = true; return report; }
+      }
       const pieces = splitHtml(message.html);
       for (const [index, piece] of pieces.entries()) {
         result = await api.call('sendMessage', { chat_id: chatId, text: piece, parse_mode: 'HTML', disable_web_page_preview: true, ...(index === pieces.length - 1 ? { reply_markup: keyboard(message.buttons, appUrl) } : {}) });

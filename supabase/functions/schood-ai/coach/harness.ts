@@ -177,7 +177,7 @@ export async function coachStack(options: { speech?: boolean; /** No model that 
   /** Telegram calls since the last look. */
   let seen = 0;
   const fresh = () => { const out = calls.slice(seen); seen = calls.length; return out; };
-  const texts = (list: TelegramCall[]) => list.filter((call) => call.method === 'sendMessage' || call.method === 'editMessageText').map((call) => String(call.body.text));
+  const texts = (list: TelegramCall[]) => list.filter((call) => ['sendMessage', 'sendPhoto', 'editMessageText'].includes(call.method)).map((call) => String(call.body.text ?? call.body.caption));
   const buttons = (list: TelegramCall[]) => list.flatMap((call) => ((call.body.reply_markup as { inline_keyboard?: { text: string; callback_data?: string; url?: string; web_app?: { url: string } }[][] } | undefined)?.inline_keyboard ?? []).flat());
   const data = (list: TelegramCall[], pattern: RegExp) => buttons(list).map((button) => button.callback_data ?? '').find((value) => pattern.test(value));
 

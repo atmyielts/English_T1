@@ -20,4 +20,4 @@ export async function start(options: { access?: AccessMode; consent?: boolean; s
   s.fresh();
   return { s, send, tap, state, credits };
 }
-export const all = (calls: { method: string; body: Record<string, unknown> }[]) => calls.filter((call) => call.method === 'sendMessage').map((call) => String(call.body.text)).join('\n---\n');
+export const all = (calls: { method: string; body: Record<string, unknown> }[]) => calls.filter((call) => call.method === 'sendMessage' || call.method === 'sendPhoto').map((call) => String(call.body.text ?? call.body.caption)).join('\n---\n');

@@ -1,4 +1,4 @@
-import { ANY, ANY_LANGUAGE_NAMES, ANY_LOCALES, escapeHtml, type InEvent, type Locale, type OutButton, type UpdateRequest, type UpdateResponse } from '../../../../../packages/coach-packs/src/mod.ts';
+import { ANY, ANY_LANGUAGE_NAMES, ANY_LOCALES, ANY_WELCOME_PICTURE, escapeHtml, type InEvent, type Locale, type OutButton, type UpdateRequest, type UpdateResponse } from '../../../../../packages/coach-packs/src/mod.ts';
 import type { RequestContext } from '../../types.ts';
 import type { CoachRuntime } from '../runtime.ts';
 import { Chat } from './chat.ts';
@@ -115,7 +115,7 @@ async function start(chat: Chat, args: string): Promise<void> {
   if (chat.state.waiting) { if (await mayLearn(chat)) await ready(chat); return; }
   const latest = chat.subject ?? byRecent(chat.state)[0];
   if (latest) { await resume(chat, latest); return; }
-  chat.text(chat.say('start'), [languages()]);
+  chat.messages.push({ kind: 'text', html: chat.say('start'), buttons: [languages()], photo: ANY_WELCOME_PICTURE });
 }
 
 /** The age step on the site is done: start what the learner asked for, go on, or ask what to learn. */

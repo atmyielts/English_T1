@@ -49,8 +49,8 @@ function SignIn() {
   const t = useOneT(), link = useTelegramLink();
   if (!insideTelegram()) return <Message title={t('signin_title')}><a className="one-go" href={signInUrl()}>{t('signin_button')}</a></Message>;
   if (link.state === 'failed') {
-    // Telegram alone never opens a Schood staff account; the usual sign-in works in this window too.
-    if (link.code === 'session_not_allowed') return <Message title={t('staff_title')} lead={t('staff_lead')}><a className="one-go" href={signInUrl()}>{t('signin_button')}</a></Message>;
+    // Telegram alone never opens a Schood staff account; their browser does, and usually they are signed in there.
+    if (link.code === 'session_not_allowed') return <Message title={t('staff_title')} lead={t('staff_lead')}><button type="button" className="one-go" onClick={() => openOutside(signInUrl('login', `${location.origin}${HOME}`))}>{t('staff_button')}</button></Message>;
     if (link.code === 'telegram_invalid') return <Message title={t('signin_failed')}/>;
     return <Message title={t('failed')}><button type="button" className="one-go" onClick={retrySignIn}>{t('retry')}</button></Message>;
   }

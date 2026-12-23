@@ -19,6 +19,8 @@ on:
       - 'supabase/migrations/20261217090000*'
       # The retired coach passes and Coach Team.
       - 'supabase/migrations/20261228110000*'
+      # The paid backup model for lessons.
+      - 'supabase/migrations/20261229090000*'
       - 'supabase/tests/schood-ai-*'
       - 'scripts/test-schood-ai-db.mjs'
       # Teacher area: the exam format files the materials package reuses, and its checks.

@@ -114,14 +114,14 @@ Deno.test('worker: engine errors become a short apology; an unlinked account get
   equal(failing.telegramCalls().filter((call) => call === 'sendMessage').length, 1, 'one apology');
   const unlinked = stack({ functionStatus: 403, functionBody: { code: 'user_not_linked' } });
   await unlinked.hook(unlinked.message(LINKED, 'hi'));
-  assert(JSON.stringify(unlinked.sent.find((entry) => entry.url.pathname.endsWith('/sendMessage'))!.body.reply_markup).includes(`${APP}/coach/any/link`), 'the link button');
+  assert(JSON.stringify(unlinked.to('/sendPhoto')[0].body.reply_markup).includes(`${APP}/coach/any/link`), 'the link button');
 });
 
 Deno.test('worker: people who have not linked get the welcome in their language, with no engine call', async () => {
   const s = stack();
   await s.hook(s.message(UNLINKED, 'шахматы'));
   await s.hook(s.tap(UNLINKED, 'ul:l:uz'));
-  const [ru, uz] = s.to('/sendMessage').map((entry) => String(entry.body.text));
+  const ru = String(s.to('/sendPhoto')[0].body.caption), uz = String(s.to('/sendMessage')[0].body.text);
   assert(/[а-я]/.test(ru) && uz.includes('Schood akkauntingizni ulang'), 'their language, then the chosen one');
   await s.hook(s.message(UNLINKED, `/start ${'b'.repeat(64)}`));
   assert(s.to('/schood-ai/coach/system-link').some((entry) => entry.body.action === 'validate'), 'a link token is checked through schood-ai');
@@ -208,4 +208,15 @@ Deno.test('worker: after the age step only schood-ai can make the bot write, and
   equal([message.body.chat_id, message.body.text], [LINKED, 'From the coach'], 'sends the engine\'s words, not the caller\'s');
   const off = stack({ env: { COACH_BOT_TOKEN_ANY: '' } });
   equal([(await ask(off, secret)).status, off.sent.length], [404, 0], 'silent without a bot');
+});
+
+Deno.test('worker: the welcome comes under the picture, and without it when the picture fails', async () => {
+  const w = stack();
+  await w.hook(w.message(UNLINKED, '/start'));
+  const calls = w.sent.filter((call) => /send(Photo|Message)$/.test(call.url.pathname));
+  equal(calls.map((call) => call.url.pathname.split('/').pop()), ['sendPhoto'], 'one message');
+  equal([calls[0].body.photo, String(calls[0].body.caption).includes('Schood Coach'), !!calls[0].body.reply_markup], [`${APP}/telegram/coach-welcome.png`, true, true], 'picture, words and buttons together');
+  const broken = stack({ telegramStatus: (method) => (method === 'sendPhoto' ? 400 : 200) });
+  await broken.hook(broken.message(UNLINKED, '/start'));
+  equal(broken.sent.filter((call) => call.url.pathname.endsWith('/sendMessage')).length, 1, 'the words still arrive');
 });

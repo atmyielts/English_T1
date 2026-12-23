@@ -1,6 +1,6 @@
 import { validateTelegramInitData } from '../../../supabase/functions/_shared/telegram-init-data.ts';
 import {
-  ANY, ANY_LANGUAGE_NAMES, ANY_LOCALES, anyPlain, anySay, localeFrom,
+  ANY, ANY_LANGUAGE_NAMES, ANY_LOCALES, ANY_WELCOME_PICTURE, anyPlain, anySay, localeFrom,
   type Delivery, type InEvent, type Locale, type OutMessage, type UpdateRequest, type UpdateResponse,
 } from '../../../packages/coach-packs/src/mod.ts';
 import { sendAll, splitHtml, telegram, type Fetch, type Telegram } from './telegram.ts';
@@ -98,8 +98,8 @@ export function createWorker(deps: WorkerDeps) {
   }
 
   /** Before the account is linked: what the coach does, the language, and the link. */
-  const welcome = (locale: Locale): OutMessage => ({
-    kind: 'text', html: anySay(locale, 'unlinked'),
+  const welcome = (locale: Locale, picture = true): OutMessage => ({
+    kind: 'text', html: anySay(locale, 'unlinked'), ...(picture ? { photo: ANY_WELCOME_PICTURE } : {}),
     buttons: [ANY_LOCALES.map((code) => ({ text: ANY_LANGUAGE_NAMES[code], data: `ul:l:${code}` })), [{ text: anyPlain(locale, 'btn_link'), url: linkUrl }]],
   });
 
@@ -125,7 +125,7 @@ export function createWorker(deps: WorkerDeps) {
       if (!linked.userId) {
         const data = String(callback?.data ?? ''), chosen = ANY_LOCALES.find((code) => data === `ul:l:${code}`);
         if (callback) await api.call('answerCallbackQuery', { callback_query_id: callback.id });
-        if (message || callback) await sendAll(api, chatId, [welcome(chosen ?? locale)], appUrl);
+        if (message || callback) await sendAll(api, chatId, [welcome(chosen ?? locale, !chosen)], appUrl);
         return;
       }
       const event = await eventOf(update, command, api);

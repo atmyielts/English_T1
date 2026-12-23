@@ -7,6 +7,8 @@ import type { Locale } from './types.ts';
 
 export const ANY = 'any';
 export const ANY_VERSION = '1.0.0';
+/** The picture above the coach's first message (apps/schood-ai/public). */
+export const ANY_WELCOME_PICTURE = '/telegram/coach-welcome.png';
 export const ANY_LOCALES: readonly Locale[] = ['uz', 'ru', 'en'];
 export const ANY_LANGUAGE_NAMES: Record<Locale, string> = { uz: 'O‘zbek', ru: 'Русский', en: 'English' };
 

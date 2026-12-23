@@ -143,6 +143,7 @@ begin
 
   -- Registry seed and its guards.
   assert (select model_keys from public.ai_model_routes where key = 'default') = array['openrouter/google/gemma-4-31b-it:free'], 'default route seeded';
+  assert (select model_keys from public.ai_model_routes where key = 'tutor.reply') = array['openrouter/google/gemma-4-31b-it:free', 'openrouter/google/gemma-4-31b-it'], 'lessons try the free model first, then the paid one';
   assert (select api_key_env from public.ai_providers where key = 'openrouter') = 'OPENROUTER_API_KEY', 'provider names its secret';
   raised := false;
   begin insert into public.ai_providers (key, adapter, display_name, base_url, api_key_env) values ('leak', 'openai_compatible', 'Leak', 'https://evil.example', 'SUPABASE_SERVICE_ROLE_KEY');

@@ -1,34 +1,43 @@
 {
   "schemaVersion": 1,
-  "releaseId": "tribute-words",
+  "releaseId": "schood-coach-browser-sign-in",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "platform"
+    "schood-ai"
   ],
-  "migrations": [],
-  "edgeFunctions": [],
+  "migrations": [
+    "20261229090000_schood_ai_lesson_backup_model.sql"
+  ],
+  "edgeFunctions": [
+    "schood-ai"
+  ],
   "sharedEdgeConsumers": [],
   "workers": [
-    "schood-online-bot"
+    "schood-coach-bots"
   ],
   "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "worker:schood-online-bot",
-    "verify:tribute-words"
+    "migration:20261229090000_schood_ai_lesson_backup_model.sql",
+    "worker:schood-coach-bots",
+    "function:schood-ai",
+    "verify:schood-coach-browser-sign-in"
   ],
   "manualFollowUps": [
-    "After the pages are live, deploy the bot with npx wrangler deploy in workers/schood-online-bot. Its secrets stay as they are.",
-    "Optional: the owner adds /pay to the bot's command menu with npm run setup-commands in workers/schood-online-bot, which needs the bot token. /pay and /help work without it."
+    "supabase db push --linked: already done for this migration on 2026-12-23, after its checks passed and with the owner's approval; nothing on the site depends on it. The nine #220 payment migrations stay out.",
+    "After Pages (the welcome picture must be on the site first): wrangler deploy in workers/schood-coach-bots, then supabase functions deploy schood-ai --project-ref bbjawctnqrufvnesdsel. The Worker goes first: it knows the new `photo` field; an old Worker would send only the words.",
+    "The paid model uses the OpenRouter balance behind OPENROUTER_API_KEY; with no balance lessons depend on the free model alone."
   ],
   "verification": [
-    "The pricing page names Click and Tribute in English, Russian and Uzbek.",
-    "A checkout with a Tribute offer says that the card is entered on Tribute and never seen by Schood.",
-    "@schoodonlinebot answers /pay and lists it in /help."
+    "https://ai.schood.online/telegram/coach-welcome.png is a 1280 x 720 picture.",
+    "/start for a new person shows the picture with the welcome under it.",
+    "A Schood admin's coach window opens the sign-in in the browser, not inside Telegram.",
+    "ai_model_routes has tutor.reply with the free model first and the paid one second.",
+    "Database connections stay flat after the function is deployed."
   ],
   "rollback": {
-    "frontend": "Roll the schood-platform Pages project back to the previous deployment.",
-    "backend": "npx wrangler rollback in workers/schood-online-bot returns the bot to version d70d6039-b3aa-4c9e-8910-c843265080a7."
+    "frontend": "Roll the schood-ai Pages project back to the previous deployment.",
+    "backend": "Function: redeploy schood-ai from the previous main commit. Worker: wrangler rollback. Paid model: set ai_model_routes.enabled = false for tutor.reply."
   }
 }
