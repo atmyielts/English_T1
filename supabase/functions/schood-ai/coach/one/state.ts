@@ -57,6 +57,8 @@ export interface OneState {
   subjects: Subject[];
   /** The conversation before a subject exists: at most one question back. */
   intro: { said: string; asked: string } | null;
+  /** What the learner wrote before the age step on the site; the lesson starts with it afterwards. */
+  waiting: string | null;
   /** Text sent before a subject exists; the subject made from it takes it over. */
   material: Material | null;
   /** The quick replies of the last message, by the update that sent them. */
@@ -115,6 +117,7 @@ export function readState(raw: Record<string, unknown>): OneState {
   return {
     v: 1, subjects, active: subjects.some((subject) => subject.id === raw.active) ? String(raw.active) : null,
     intro: intro && text(intro.said, 1000) ? { said: text(intro.said, 1000), asked: text(intro.asked, 1000) } : null,
+    waiting: text(raw.waiting, 1000) || null,
     material: readMaterial(raw.material),
     replies: replies && Number.isInteger(replies.id) ? { id: Number(replies.id), texts: list(replies.texts).map((entry) => text(entry, 60)).filter(Boolean).slice(0, 4) } : null,
     chosen: raw.chosen === true,

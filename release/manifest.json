@@ -1,15 +1,12 @@
 {
   "schemaVersion": 1,
-  "releaseId": "one-schood-coach",
+  "releaseId": "schood-coach-ready",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "sat-practice",
     "schood-ai"
   ],
-  "migrations": [
-    "20261228110000_retire_subject_coaches.sql"
-  ],
+  "migrations": [],
   "edgeFunctions": [
     "schood-ai"
   ],
@@ -17,30 +14,29 @@
   "workers": [
     "schood-coach-bots"
   ],
-  "requiredSecrets": [],
+  "requiredSecrets": [
+    "SCHOOD_AI_SERVICE_SECRET"
+  ],
   "rolloutOrder": [
+    "secret:SCHOOD_AI_SERVICE_SECRET",
     "pages",
-    "migration:20261228110000_retire_subject_coaches.sql",
-    "function:schood-ai",
     "worker:schood-coach-bots",
-    "verify:one-schood-coach"
+    "function:schood-ai",
+    "verify:schood-coach-ready"
   ],
   "manualFollowUps": [
-    "After Pages, run supabase db push --linked from an isolated migration history whose dry run lists only 20261228110000. It archives the six coach passes and Coach Team and switches their plans off; it deletes nothing and touches no other product, no price and not the launch switch.",
-    "Then supabase functions deploy schood-ai --project-ref bbjawctnqrufvnesdsel (through Docker, about 6 MB). Two optional settings, neither secret: SCHOOD_AI_ONE_COACH_BOT is set by the connect script, and SCHOOD_AI_ONE_COACH_ACCESS decides who may use the coach (unset: testers only) and is the owner's choice.",
-    "Then wrangler deploy in workers/schood-coach-bots. Without COACH_BOT_TOKEN_ANY the coach stays silent: /health answers coach false, /tg/any answers 404 and the cron sends nothing.",
-    "When the owner has made the bot in BotFather: powershell -ExecutionPolicy Bypass -File workers/schood-coach-bots/scripts/connect-one-coach.ps1. It asks for the token, stores the Worker secrets COACH_BOT_TOKEN_ANY and COACH_WEBHOOK_SECRET_ANY, sets SCHOOD_AI_ONE_COACH_BOT and connects the webhook.",
-    "Before sales are switched on: the Plus product text in the database still promises six Telegram coaches. It is outside this migration on purpose; the owner approves the new words first."
+    "After Pages: wrangler deploy in workers/schood-coach-bots, then supabase functions deploy schood-ai --project-ref bbjawctnqrufvnesdsel. The Worker goes first: the function asks it to write to a learner (POST /ready) as soon as they finish the age step.",
+    "SCHOOD_AI_SERVICE_SECRET is already set with the same value on the function and the Worker, so there is nothing to do. Only if it were ever missing: supabase secrets set SCHOOD_AI_SERVICE_SECRET=<value> --project-ref bbjawctnqrufvnesdsel, and the same value with wrangler secret put.",
+    "The bot's photo goes on with scripts/set-coach-photo.ps1, run by the owner with the bot's token. The welcome picture (profile/welcome.png) can only be set in BotFather."
   ],
   "verification": [
-    "ai.schood.online/pricing lists no coach pass, no Coach Team and no Sales exam; an old certificate link /coach/verify/<code> still shows the certificate.",
-    "GET https://coach-bots.schood.online/health answers coach false before the bot is connected and coach true after.",
-    "With a tester account after connecting: /start, a topic in each language, a wrong and a right answer, /review, /reminder, the Mini App from the menu button, and /forget.",
-    "SAT practice: the calculator gives the same results as before (its engine moved to a shared package).",
-    "Database CPU and connections stay flat for a day after the function is deployed."
+    "POST https://coach-bots.schood.online/ready without the secret answers 401.",
+    "A person without the age step writes a topic to the coach, finishes the step on the site, and the bot writes to them by itself with a Start button.",
+    "The coach's window opened by a Schood admin shows the sign-in button, not 'Telegram could not confirm this window'.",
+    "Database connections stay flat after the function is deployed."
   ],
   "rollback": {
-    "frontend": "Roll the schood-ai and schood-sat-practice Pages projects back to the previous deployment.",
-    "backend": "To stop only the coach: delete its webhook in Telegram, or remove the Worker secret COACH_BOT_TOKEN_ANY; nothing else depends on it. Function: redeploy schood-ai from the previous main commit. Worker: wrangler rollback. The migration may stay: the products were never on sale. To undo it, set the seven products back to draft and take launch_seen out of their and their plans' metadata."
+    "frontend": "Roll the schood-ai Pages project back to the previous deployment.",
+    "backend": "Function: redeploy schood-ai from the previous main commit. Worker: wrangler rollback. Either can go back alone: the function only logs when the Worker has no /ready."
   }
 }

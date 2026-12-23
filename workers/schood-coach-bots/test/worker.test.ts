@@ -186,3 +186,26 @@ Deno.test('worker: the setup calls ask Telegram for exactly what the coach uses,
   assert(fits(ANY_PROFILE.name, 64) && fits(ANY_PROFILE.tagline, 120) && fits(ANY_PROFILE.description, 512), 'nothing is cut');
   assert(ANY_PROFILE.commands.every((command) => /^[a-z0-9_]{1,32}$/.test(command.command) && fits(command.description, 256)), 'commands');
 });
+
+Deno.test('the profile photo goes up as a JPG file, the way Telegram asks for it', async () => {
+  const { photoForm } = await import('../scripts/setup-webhooks.ts');
+  const form = photoForm(new Uint8Array([0xff, 0xd8, 0xff]));
+  const file = form.get('file') as File;
+  equal(form.get('photo'), '{"type":"static","photo":"attach://file"}', 'the photo points at the upload');
+  equal(`${file.name} ${file.type} ${file.size}`, 'photo.jpg image/jpeg 3', 'the upload is the JPG');
+});
+
+Deno.test('worker: after the age step only schood-ai can make the bot write, and only what the engine says', async () => {
+  const user = '11111111-1111-4111-8111-111111111111';
+  const ask = (w: ReturnType<typeof stack>, secret: string | null, body: unknown = { user_id: user, chat_id: LINKED, messages: [{ kind: 'text', html: 'From the caller' }] }) =>
+    w.worker.fetch(new Request(`${HOST}/ready`, { method: 'POST', headers: { 'content-type': 'application/json', ...(secret === null ? {} : { 'x-schood-service-secret': secret }) }, body: JSON.stringify(body) }));
+  const w = stack(), secret = 'service-secret-0123456789abcdef';
+  equal([(await ask(w, null)).status, (await ask(w, 'wrong')).status, w.sent.length], [401, 401, 0], 'no secret, nothing happens');
+  equal([(await ask(w, secret, { user_id: 'x', chat_id: LINKED })).status, w.sent.length], [400, 0], 'a person is needed');
+  equal((await ask(w, secret)).status, 202, 'accepted');
+  const engine = w.sent.find((call) => call.url.pathname.endsWith('/coach/ready'))!, message = w.sent.find((call) => call.url.pathname.endsWith('/sendMessage'))!;
+  equal([engine.headers.get('x-schood-user-id'), engine.headers.get('x-schood-telegram-chat-id')], [user, LINKED], 'asked for that person');
+  equal([message.body.chat_id, message.body.text], [LINKED, 'From the coach'], 'sends the engine\'s words, not the caller\'s');
+  const off = stack({ env: { COACH_BOT_TOKEN_ANY: '' } });
+  equal([(await ask(off, secret)).status, off.sent.length], [404, 0], 'silent without a bot');
+});

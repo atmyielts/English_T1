@@ -4,13 +4,15 @@
 //                       the updates the coach uses (message, callback_query, poll_answer);
 //   setMyCommands       the commands, in English (default), Uzbek and Russian;
 //   setMyName / setMyDescription / setMyShortDescription   from packages/coach-packs/src/any.ts;
-//   setChatMenuButton   a short "Open" Mini App button opening https://ai.schood.online/coach/any.
+//   setChatMenuButton   a short "Open" Mini App button opening https://ai.schood.online/coach/any;
+//   setMyProfilePhoto   profile/photo.jpg (scripts/make-profile-pictures.py draws it).
 //
 // Dry run (default, no network):
 //   deno run --no-lock --allow-read --allow-env workers/schood-coach-bots/scripts/setup-webhooks.ts
 // Apply (changes the live bot; scripts/connect-one-coach.ps1 runs it, never CI):
 //   COACH_BOT_TOKEN_ANY=… COACH_WEBHOOK_SECRET_ANY=… deno run --no-lock --allow-read --allow-env --allow-net \
 //     workers/schood-coach-bots/scripts/setup-webhooks.ts --apply
+// Only the profile photo: --photo with COACH_BOT_TOKEN_ANY (scripts/set-coach-photo.ps1).
 // The token and the secret are read from the environment and never printed.
 import { ANY, ANY_PROFILE, pick, type Locale } from '../../../packages/coach-packs/src/mod.ts';
 import { MENU_BUTTON_TEXT } from '../src/worker.ts';
@@ -40,9 +42,30 @@ export function setupCalls(webhookSecret: string, options: { worker?: string; ap
   return calls;
 }
 
+/** Telegram takes the bot's photo only as a new JPG upload, so this one is not JSON. */
+export function photoForm(jpg: Uint8Array<ArrayBuffer>): FormData {
+  const form = new FormData();
+  form.set('photo', JSON.stringify({ type: 'static', photo: 'attach://file' }));
+  form.set('file', new Blob([jpg], { type: 'image/jpeg' }), 'photo.jpg');
+  return form;
+}
+
+async function setPhoto(token: string): Promise<void> {
+  const jpg = await Deno.readFile(new URL('../profile/photo.jpg', import.meta.url));
+  const response = await fetch(`https://api.telegram.org/bot${token}/setMyProfilePhoto`, { method: 'POST', body: photoForm(jpg) });
+  const result = await response.json().catch(() => ({})) as { ok?: boolean; description?: string };
+  console.log(`${result.ok ? 'ok  ' : 'FAIL'} setMyProfilePhoto${result.ok ? '' : ` (${result.description ?? response.status})`}`);
+  if (!result.ok) Deno.exit(1);
+}
+
 if (import.meta.main) {
   const apply = Deno.args.includes('--apply');
   const token = Deno.env.get('COACH_BOT_TOKEN_ANY') ?? '', secret = Deno.env.get('COACH_WEBHOOK_SECRET_ANY') ?? '';
+  if (Deno.args.includes('--photo')) {
+    if (!/^\d+:[A-Za-z0-9_-]{30,}$/.test(token)) { console.error('Set COACH_BOT_TOKEN_ANY first.'); Deno.exit(2); }
+    await setPhoto(token);
+    Deno.exit(0);
+  }
   if (apply && (!/^\d+:[A-Za-z0-9_-]{30,}$/.test(token) || !/^[A-Za-z0-9_-]{16,256}$/.test(secret))) {
     console.error('Set COACH_BOT_TOKEN_ANY (from BotFather) and COACH_WEBHOOK_SECRET_ANY (16+ of A-Z a-z 0-9 _ -) first.');
     Deno.exit(2);
@@ -55,5 +78,7 @@ if (import.meta.main) {
     console.log(`${result.ok ? 'ok  ' : 'FAIL'} ${call.method}${result.ok ? '' : ` (${result.description ?? response.status})`}`);
     if (!result.ok) Deno.exit(1);
   }
+  if (apply) await setPhoto(token);
+  else console.log('[dry run] setMyProfilePhoto profile/photo.jpg');
   if (!apply) console.log('Dry run only. Add --apply to make these calls (this changes the live bot).');
 }

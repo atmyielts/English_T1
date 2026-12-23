@@ -1,6 +1,7 @@
 import { bool, oneOf, record } from '../input.ts';
 import { SchoodAIError, type RequestContext } from '../types.ts';
 import { CONSENT_VERSION, consentState, store, today } from './common.ts';
+import { consentDone } from './consent-done.ts';
 import { scheduleView } from './brief.ts';
 import { streakFrom } from './pronunciation.ts';
 import { loadPrediction, loadProfile } from './tutor.ts';
@@ -28,13 +29,16 @@ export const consentRoutes = {
       const band = oneOf(body.age_band, 'age_band', ['adult', '13_17', 'under_13'] as const) as AgeBand;
       const confirmed = body.guardian_confirmed === undefined ? false : bool(body.guardian_confirmed, 'guardian_confirmed');
       const [parent] = await store(ctx).familyLinks({ childId: ctx.user.id, statuses: ['active'] });
+      const before = consentState(await store(ctx).consent(ctx.user.id));
       await store(ctx).saveConsent({
         userId: ctx.user.id, ageBand: band, textVersion: CONSENT_VERSION, acceptedAt: ctx.now().toISOString(), withdrawnAt: null,
         guardianUserId: band === 'adult' ? null : parent?.parentId ?? null,
         guardianConfirmed: band === 'adult' ? false : band === '13_17' ? confirmed || !!parent : !!parent,
       });
       await ctx.audit('learner.consent_saved', { age_band: band, version: CONSENT_VERSION });
-      return { consent: await consentView(ctx) };
+      const consent = await consentView(ctx);
+      if (before !== 'ok' && consent.state === 'ok') consentDone(ctx);
+      return { consent };
     },
     /** Withdraws consent: the assistant asks again before the next use. */
     async DELETE(ctx: RequestContext) {

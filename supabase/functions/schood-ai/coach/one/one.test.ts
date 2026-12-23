@@ -163,12 +163,52 @@ Deno.test('under-18 consent is asked before any lesson, as on the web', async ()
   const t = await start({ consent: false });
   const out = await t.send('chess');
   ok(all(out).includes('enter your age'), 'asks');
-  equal([t.s.f.upstream.length, t.s.buttons(out)[0].url], [0, 'https://ai.schood.online/consent?next=/coach/any/link'], 'no model call; opens the consent page');
+  equal([t.s.f.upstream.length, t.s.buttons(out)[0].url], [0, 'https://ai.schood.online/consent?next=/coach/any/link%3Fready%3D1'], 'no model call; opens the consent page');
   await t.s.f.json('POST', 'learner/consent', { token: 'tok-beta', body: { age_band: '13_17', accept: true } });
   ok(all(await t.send('chess')).includes('parent or guardian'), 'a teenager needs a guardian');
   await t.s.f.json('POST', 'learner/consent', { token: 'tok-beta', body: { age_band: 'under_13', accept: true } });
   ok(all(await t.send('chess')).includes('under 13'), 'a child needs a linked parent');
   equal(t.s.f.upstream.length, 0, 'still no model call');
+});
+
+Deno.test('after the age step on the site the bot writes first and starts what was asked', async () => {
+  const agree = (t: Awaited<ReturnType<typeof start>>, body: Record<string, unknown> = { age_band: 'adult', accept: true }) => t.s.f.json('POST', 'learner/consent', { token: 'tok-beta', body });
+  const t = await start({ consent: false });
+  t.s.knobs.lesson = () => chess();
+  await t.send('chess <b>from zero</b>');
+  equal((await t.state()).waiting, 'chess <b>from zero</b>', 'the wish is kept');
+  await agree(t, { age_band: '13_17', accept: true });
+  await t.s.f.settle();
+  equal(t.s.fresh().length, 0, 'not while a guardian has to agree');
+  await agree(t);
+  await t.s.f.settle();
+  const told = t.s.fresh();
+  ok(all(told).includes('All set! You wrote: “chess &lt;b&gt;from zero&lt;/b&gt;”'), 'it writes by itself');
+  equal([t.s.f.upstream.length, t.s.buttons(told).map((button) => button.callback_data)], [0, ['go']], 'no model call before the learner taps');
+  await agree(t);
+  await t.s.f.settle();
+  equal(t.s.fresh().length, 0, 'saving the same answer again is silent');
+  ok(all(await t.send('/start')).includes('All set! You wrote'), '/start offers it too');
+  t.s.knobs.failNext = true;
+  ok(all(await t.tap('go')).includes('No credits were taken'), 'a failure says so');
+  equal((await t.state()).waiting, 'chess <b>from zero</b>', 'and keeps the wish');
+  ok(all(await t.tap('go')).includes('A pawn'), 'the lesson starts');
+  equal([(await t.state()).waiting, (await t.state()).subjects.length], [null, 1], 'and the wish is used up');
+  equal((await t.tap('go')).filter((call) => call.method === 'sendMessage').length, 0, 'an old button does nothing');
+
+  await t.s.f.json('DELETE', 'learner/consent', { token: 'tok-beta' });
+  await t.send('29');
+  equal((await t.state()).waiting, null, 'an answer inside a lesson is not a wish');
+
+  const quiet = await start({ consent: false });
+  await agree(quiet);
+  await quiet.s.f.settle();
+  equal(quiet.s.fresh().length, 0, 'someone who never opened the coach hears nothing');
+  await quiet.send('/start');
+  await quiet.s.f.json('DELETE', 'learner/consent', { token: 'tok-beta' });
+  await agree(quiet);
+  await quiet.s.f.settle();
+  ok(all(quiet.s.fresh()).includes('What do you want to learn?'), 'without a wish it asks for one');
 });
 
 Deno.test('failures cost nothing; duplicates are answered once; an unlinked account can link', async () => {
@@ -286,7 +326,7 @@ Deno.test('the pieces: sums, numbers, plans, reading a drifting answer, formatti
   equal([closeStep(subject, '2026-11-02'), closeStep(subject, '2026-11-02'), closeStep(subject, '2026-11-02'), closeStep(subject, '2026-11-02'), closeStep(subject, '2026-11-02')], [1, 2, 3, 4, null], 'steps');
   subject.proposal = PLAN; acceptProposal(subject); subject.step = 8; subject.proposal = PLAN; acceptProposal(subject);
   equal([subject.steps.length, subject.step], [10, 6], 'a long course keeps its last six finished steps');
-  equal(readState({ subjects: [{ id: 'bad id' }, 7, null], active: 'x', day: 'y' }), { v: 1, subjects: [], active: null, intro: null, material: null, replies: null, chosen: false, day: null }, 'a broken state reads as empty');
+  equal(readState({ subjects: [{ id: 'bad id' }, 7, null], active: 'x', day: 'y' }), { v: 1, subjects: [], active: null, intro: null, waiting: null, material: null, replies: null, chosen: false, day: null }, 'a broken state reads as empty');
   const big = readState({ subjects: Array.from({ length: 5 }, (_, i) => ({ ...newSubject({ title: `Т${i}`, steps: PLAN }, new Date()), notes: Array.from({ length: 8 }, (_, n) => `${n}${'ы'.repeat(159)}`), points: Array.from({ length: 12 }, (_, n) => ({ step: 0, text: `${n}${'ы'.repeat(199)}` })) })) });
   ok(new TextEncoder().encode(JSON.stringify(fitState(big))).length < 60_000, 'fits the column');
   ok(anySay('uz', 'start').length > 0, 'texts');

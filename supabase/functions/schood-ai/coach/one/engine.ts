@@ -112,9 +112,26 @@ async function start(chat: Chat, args: string): Promise<void> {
   const held = chat.subject ? chat.subject.material : chat.state.material, named = chat.state.subjects.find((subject) => args === `u_${subject.id}`);
   if (args === 'm' && held) { askMaterial(chat, held.title, false); return; }
   if (named) { await resume(chat, named); return; }
+  if (chat.state.waiting) { if (await mayLearn(chat)) await ready(chat); return; }
   const latest = chat.subject ?? byRecent(chat.state)[0];
   if (latest) { await resume(chat, latest); return; }
   chat.text(chat.say('start'), [languages()]);
+}
+
+/** The age step on the site is done: start what the learner asked for, go on, or ask what to learn. */
+async function ready(chat: Chat): Promise<void> {
+  const latest = chat.subject ?? byRecent(chat.state)[0];
+  if (chat.state.waiting) chat.text(chat.say('ready_topic', { topic: clip(chat.state.waiting, 120) }), [[chat.button('btn_begin', 'go')]]);
+  else if (latest) await resume(chat, latest);
+  else chat.text(chat.say('ready'));
+}
+
+/** Asked by the worker right after the learner agreed on the site (coach/ready). No AI. */
+export async function readyNow(ctx: RequestContext, rt: CoachRuntime): Promise<UpdateResponse> {
+  const chat = await Chat.open(ctx, rt, ctx.locale, null);
+  if (await mayLearn(chat)) await ready(chat);
+  await chat.save();
+  return chat.response();
 }
 
 /** Where the learner stopped: the step, what the coach remembers and its last message. No AI. */
@@ -177,7 +194,7 @@ export async function forget(chat: Chat): Promise<void> {
   const sessions = await chat.store.erase(chat.enrollment.userId, ANY);
   await setReminder(chat, null);
   // Only today's count of free messages stays, so deleting does not reset the limit.
-  chat.state = { v: 1, active: null, subjects: [], intro: null, material: null, replies: null, chosen: chat.state.chosen, day: chat.state.day };
+  chat.state = { v: 1, active: null, subjects: [], intro: null, waiting: null, material: null, replies: null, chosen: chat.state.chosen, day: chat.state.day };
   chat.touch();
   await chat.ctx.audit('coach.history_erased', { pack: ANY, sessions });
 }
@@ -197,6 +214,11 @@ async function onButton(chat: Chat, data: string): Promise<void> {
   const [kind, a = '', b = '', stamp = ''] = data.split(':');
   const named = chat.state.subjects.find((subject) => subject.id === a);
   switch (kind) {
+    case 'go': {
+      const said = chat.state.waiting;
+      if (!said) { chat.stale(); return; }
+      return teach(chat, { text: said, button: true });
+    }
     case 'c':
       if (!chat.subject) { chat.stale(); return; }
       return teach(chat, { text: chat.plain('say_continue'), button: true });

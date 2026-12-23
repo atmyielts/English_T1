@@ -4,7 +4,7 @@ import { LOCALE_NAMES, SUPPORTED_LOCALES, type Locale } from '../../../../../pac
 import { ApiError, Link, navigate, signInUrl, useI18n, useLocation, useSession } from '../../core/index.ts';
 import { useTelegramLink } from '../pages/common.tsx';
 import { launch } from '../telegram.ts';
-import { insideTelegram, openOutside, telegramEvent } from '../telegram-session.ts';
+import { insideTelegram, openOutside, retrySignIn, telegramEvent } from '../telegram-session.ts';
 import { oneApi, type Grade, type Overview, type ReviewCard, type Topic } from './api.ts';
 import { NoText, readFile } from './file.ts';
 import { useOneT, type OneText } from './text.ts';
@@ -48,7 +48,12 @@ const Waiting = ({ label }: { label: string }) => <div className="one-wait" role
 function SignIn() {
   const t = useOneT(), link = useTelegramLink();
   if (!insideTelegram()) return <Message title={t('signin_title')}><a className="one-go" href={signInUrl()}>{t('signin_button')}</a></Message>;
-  if (link.state === 'failed') return <Message title={t('signin_failed')}/>;
+  if (link.state === 'failed') {
+    // Telegram alone never opens a Schood staff account; the usual sign-in works in this window too.
+    if (link.code === 'session_not_allowed') return <Message title={t('staff_title')} lead={t('staff_lead')}><a className="one-go" href={signInUrl()}>{t('signin_button')}</a></Message>;
+    if (link.code === 'telegram_invalid') return <Message title={t('signin_failed')}/>;
+    return <Message title={t('failed')}><button type="button" className="one-go" onClick={retrySignIn}>{t('retry')}</button></Message>;
+  }
   if (link.state !== 'unlinked') return <Waiting label={t('loading')}/>;
   return <Message title={t('link_title')} lead={t('link_lead')}>{link.linkUrl && <button type="button" className="one-go" onClick={() => openOutside(link.linkUrl!)}>{t('link_button')}</button>}</Message>;
 }
