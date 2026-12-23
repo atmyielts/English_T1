@@ -144,8 +144,8 @@ Deno.test("migration: one payment gives one plan, to the right person, once", as
       await send("tribute_refund", { purchase_id: 4, telegram_user_id: 777 });
       assertEquals(await one(`select ends_at, is_active from entitlements where user_id=$1 and resource_id=$2`, [LATE, PRODUCT]), { ends_at: null, is_active: true });
     });
-    await t.step("offered only when switched on, and only for what a learner buys", async () => {
-      for (const [product, sold] of [[PRODUCT, true], [NOEOS, true], [CENTRE, false], [OFFICE, false], [KLEON, false], [AI, false], [TG, false]] as const) {
+    await t.step("offered only when switched on, and only for what Tribute may sell", async () => {
+      for (const [product, sold] of [[PRODUCT, true], [NOEOS, true], [CENTRE, false], [OFFICE, false], [KLEON, true], [AI, false], [TG, false]] as const) {
         assertEquals((await one<{ s: boolean }>("select tribute_sellable($1) s", [product])).s, sold);
       }
       await db.exec("update tribute_products set is_active=true");

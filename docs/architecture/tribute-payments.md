@@ -19,7 +19,10 @@ The code lives in the retired `tspay` function because the project is at its lim
    `insert into tribute_products (product_id, plan_id, amount, currency, web_link, is_active) values (…, true);`
 3. Price in `tribute_products` is only what the page shows. Tribute charges its own price, so change both.
 
-Sold here: exam and English products and Noeos (`tribute_sellable` is the list). Not sold here: centre and teaching plans (they need an owner's rights and more than an entitlement), Kleon (it belongs to a company) and Schood AI (it gives access only for the sources in `GRANTING_SOURCES`).
+Sold here: exam and English products, Noeos and Kleon (`tribute_sellable` is the list). Tribute's highest price is €1,000, so Kleon Network for a year is not. Not sold here: centre and teaching plans (they need an owner's rights and more than an entitlement) and Schood AI (it gives access only for the sources in `GRANTING_SOURCES`).
+
+## Prices
+A Tribute price is the so'm price at the Central Bank's rate, divided by 0.9 and rounded up to the cent, so that after Tribute's 10% the so'm price is left. Set on 2026-12-23 at 12,900.90 so'm for one euro. When the rate moves by more than a few percent, set them again in Tribute and in `tribute_products`. A bank's own fees on payouts are not counted.
 
 ## Money
 Amounts are in the smallest unit (299 = 2.99) and `payments.metadata.amount_unit` is `minor`. The admin dashboard counts these payments but leaves them out of the so'm revenue. Coupons, credit and referrals do not apply. A refund made in Tribute takes back only the days that payment gave.

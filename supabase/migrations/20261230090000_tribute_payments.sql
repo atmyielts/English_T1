@@ -42,12 +42,12 @@ alter table public.tribute_purchases enable row level security;
 revoke all on public.tribute_products, public.tribute_purchases from public, anon, authenticated;
 grant select, insert, update on public.tribute_products, public.tribute_purchases to service_role;
 
--- What Tribute may sell: the plans a learner buys for themselves (exam and English products, and Noeos). Everything
--- else stays with Click until it is added here: centre and teaching plans need an owner's rights and more steps than an
--- entitlement, Kleon belongs to a company, and Schood AI accepts only the payment sources it lists itself.
+-- What Tribute may sell: exam and English products, Noeos, and Kleon, which reads its buyer's payments whoever took
+-- them. Everything else stays with Click until it is added here: centre and teaching plans need an owner's rights and
+-- more steps than an entitlement, and Schood AI accepts only the payment sources it lists itself.
 create function public.tribute_sellable(p_product uuid) returns boolean
 language sql stable security definer set search_path = '' as $$
-  select coalesce((select metadata->>'kind' is null and metadata->>'catalog' is null and coalesce(metadata->>'service', 'noeos') = 'noeos'
+  select coalesce((select metadata->>'kind' is null and metadata->>'catalog' is null and coalesce(metadata->>'service', 'noeos') in ('noeos', 'kleon')
     from public.products where id = p_product), false)
 $$;
 
