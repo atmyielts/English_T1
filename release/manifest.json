@@ -7,7 +7,7 @@
     "platform"
   ],
   "migrations": [
-    "20261229090000_tribute_payments.sql"
+    "20261230090000_tribute_payments.sql"
   ],
   "edgeFunctions": [
     "admin-analytics",
@@ -21,7 +21,7 @@
   ],
   "rolloutOrder": [
     "pages",
-    "migration:20261229090000_tribute_payments.sql",
+    "migration:20261230090000_tribute_payments.sql",
     "secret:PAYMENT_SUCCESS_STATUSES",
     "secret:TRIBUTE_API_KEY",
     "function:tspay",
@@ -29,7 +29,7 @@
     "verify:tribute-second-provider"
   ],
   "manualFollowUps": [
-    "Run supabase db push --linked from an isolated migration history whose dry run lists only 20261229090000. It adds two tables and their functions and changes nothing that exists.",
+    "Run supabase db push --linked from an isolated migration history whose dry run lists only 20261230090000. It adds two tables and their functions and changes nothing that exists.",
     "Then supabase functions deploy tspay --project-ref bbjawctnqrufvnesdsel and supabase functions deploy admin-analytics --project-ref bbjawctnqrufvnesdsel. click and billing are not deployed: their live versions differ from the repository.",
     "supabase secrets set PAYMENT_SUCCESS_STATUSES=... --project-ref bbjawctnqrufvnesdsel is optional and not needed for this release: admin-analytics already reads it, so leave it as it is.",
     "The owner creates the Tribute API key, runs supabase secrets set TRIBUTE_API_KEY=... --project-ref bbjawctnqrufvnesdsel and sets the webhook address https://bbjawctnqrufvnesdsel.supabase.co/functions/v1/tspay/tribute/webhook in Tribute.",

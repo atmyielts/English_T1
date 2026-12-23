@@ -93,7 +93,7 @@ Deno.test("migration: one payment gives one plan, to the right person, once", as
     await db.exec(`insert into products values ('${PRODUCT}','{}'),('${EXTRA}','{}'),('${CENTRE}','{"kind":"institution_service"}'),('${AI}','{"service":"schood-ai"}');
       insert into plans values ('${PLAN}','${PRODUCT}','Plus',39000,'UZS',30,true,'{"included_product_ids":["${EXTRA}"],"limits":{"ai":40}}'),
         ('${CENTRE_PLAN}','${CENTRE}','Centre',490000,'UZS',30,true,'{}'),('${AI_PLAN}','${AI}','AI',49000,'UZS',30,true,'{}');`);
-    await db.exec(await Deno.readTextFile(new URL("../../migrations/20261229090000_tribute_payments.sql", import.meta.url)));
+    await db.exec(await Deno.readTextFile(new URL("../../migrations/20261230090000_tribute_payments.sql", import.meta.url)));
 
     await t.step("an unknown product waits, then is honoured once the product is added", async () => {
       assertEquals(await send("tribute_record"), "waiting");
