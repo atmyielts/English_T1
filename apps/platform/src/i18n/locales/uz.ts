@@ -309,6 +309,7 @@ export const uz: Partial<Record<TranslationKey, string>> = {
   'checkout.button.checkStatus': "Statusni tekshirish",
   'checkout.button.payOnClick': "Click orqali to‘lash",
   'checkout.button.payByCard': "Karta bilan to‘lash",
+  'account.telegram.connected': 'Telegramingiz ulangan.',
   'checkout.tribute.title': 'Kartangiz boshqa davlatnikimi?',
   'checkout.tribute.desc': 'Tribute orqali Visa yoki Mastercard bilan to‘lang. Narxi boshqa valyutada.',
   'checkout.tribute.safe': "Tribute — Telegram tasdiqlagan bot. Karta ma’lumotini o‘sha yerda kiritasiz, Schood uni ko‘rmaydi.",

@@ -14,6 +14,8 @@ const TelegramLinkCard: React.FC<{ acquisitionSessionId?: string | null }> = ({ 
   const [copied, setCopied] = useState(false);
   const [linkError, setLinkError] = useState<string | null>(null);
   const [confirmed, setConfirmed] = useState(false);
+  const [connected, setConnected] = useState(false);
+  const { t } = useI18n();
   const [loginLinked, setLoginLinked] = useState(false);
   const [loginReady, setLoginReady] = useState<boolean | null>(null);
   const [loginBusy, setLoginBusy] = useState(false);
@@ -26,6 +28,11 @@ const TelegramLinkCard: React.FC<{ acquisitionSessionId?: string | null }> = ({ 
       fetchAuthProviderAvailability(controller.signal).catch(() => null),
     ]).then(([userResult, availability]) => {
       if (controller.signal.aborted) return;
+      const userId = userResult.data.user?.id;
+      if (userId) {
+        void supabase.from('users').select('telegram_chat_id').eq('id', userId).maybeSingle()
+          .then(({ data }) => { if (!controller.signal.aborted) setConnected(Boolean(data?.telegram_chat_id)); });
+      }
       setLoginLinked(hasProviderIdentity(userResult.data.user?.identities, TELEGRAM_AUTH_PROVIDER));
       setLoginReady(availability?.telegram ?? null);
     });
@@ -120,7 +127,9 @@ const TelegramLinkCard: React.FC<{ acquisitionSessionId?: string | null }> = ({ 
           ? 'Link once to preserve your plan and continue from the same point tomorrow.'
           : 'Get score results, assignment reminders, certificates, and class schedules directly in Telegram. Also run vocab drills from the chat.'}
       </p>
-      {!linkUrl ? (
+      {connected && !acquisitionSessionId ? (
+        <div className="text-sm text-emerald-700 bg-emerald-50 rounded-xl px-3 py-2">{t('account.telegram.connected')}</div>
+      ) : !linkUrl ? (
         <button onClick={generate} disabled={loading} className="px-4 py-2 rounded-full bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 disabled:opacity-50">
           {loading ? 'Generating…' : 'Link Telegram'}
         </button>

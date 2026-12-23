@@ -590,3 +590,14 @@ test('a buyer Tribute could not recognise is asked to connect Telegram first', a
   await expect(page.getByRole('link', { name: 'Connect Telegram' })).toHaveAttribute('href', '/account?telegram=link');
   await expect(page.getByRole('link', { name: /with Tribute/ })).toHaveCount(0);
 });
+
+for (const [locale, chat, says] of [['en', '1', 'Your Telegram is connected.'], ['ru', '1', 'Ваш Telegram подключён.'], ['uz', '1', 'Telegramingiz ulangan.'], ['en', null, null]] as [string, string | null, string | null][]) {
+  test(`account page ${chat ? 'says Telegram is connected' : 'offers to connect Telegram'} (${locale})`, async ({ page }) => {
+    await mockShop(page, [], { locale });
+    await page.route('**/rest/v1/users?*', (route) => route.fulfill({ json: route.request().headers()['accept']?.includes('object') ? { telegram_chat_id: chat } : [{ telegram_chat_id: chat }] }));
+    await page.goto('/account?telegram=link');
+    const link = page.getByRole('button', { name: 'Link Telegram' });
+    if (says) { await expect(page.getByText(says)).toBeVisible(); await expect(link).toHaveCount(0); }
+    else await expect(link).toBeVisible();
+  });
+}

@@ -49,6 +49,18 @@ const edge = async (env: Env, body: Record<string, unknown>): Promise<ApiResult>
   return { ...payload, http_status: response.status };
 };
 
+/** True only when Schood says this Telegram is connected to an account. If Schood cannot be asked, false. */
+const isConnected = async (env: Env, telegramUserId: number | string): Promise<boolean> => {
+  try {
+    const response = await fetch(`${env.SUPABASE_URL.replace(/\/$/, "")}/functions/v1/telegram-link`, {
+      method: "POST",
+      headers: { "x-worker-secret": env.TELEGRAM_INTERNAL_SECRET, "Content-Type": "application/json" },
+      body: JSON.stringify({ action: "status", chat_id: String(telegramUserId) }),
+    });
+    return response.ok && (await response.json() as ApiResult).linked === true;
+  } catch { return false; }
+};
+
 const validWebhookSecret = (env: Env, supplied: string | null): boolean =>
   Boolean(supplied && (supplied === env.WEBHOOK_SECRET || supplied === env.WEBHOOK_SECRET_PREVIOUS));
 
@@ -153,7 +165,7 @@ const handleMessage = async (env: Env, updateId: number, message: Message) => {
   if (command === "/ielts") return start(env, updateId, message, "ielts_organic_telegram");
   if (command === "/academy") return start(env, updateId, message, "academy_organic_telegram");
   if (command === "/pay") {
-    const pay = payMessage(env.SITE_URL, message.from?.language_code);
+    const pay = payMessage(env.SITE_URL, message.from?.language_code, await isConnected(env, telegramUserId));
     return send(env, chatId, pay.text, pay.rows);
   }
   if (command === "/cancel") {
