@@ -730,10 +730,12 @@ export const HomePage: React.FC = () => {
       <footer className="px-6 md:px-10 pb-10">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-t border-gray-300/70 pt-6 text-sm text-gray-600">
           <div>{t('home.footer.platform')}</div>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <span>{t('home.footer.account')}</span>
             <a href="/noeos" className="underline underline-offset-2">Noeos</a>
             <a href="/kleon" className="underline underline-offset-2">Kleon</a>
+            <a href="/courses" className="underline underline-offset-2">{t('home.footer.courses')}</a>
+            <a href="/marketplace" className="underline underline-offset-2">{t('home.footer.jobs')}</a>
             <button onClick={() => navigate('/contact')} className="underline underline-offset-2">
               {t('common.contactSupport')}
             </button>

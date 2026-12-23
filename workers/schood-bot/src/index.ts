@@ -268,10 +268,13 @@ const handleHelp = async (env: Env, chatId: number, user: LinkedUser | null) => 
     + `/drill - Vocabulary flashcards\n`
     + `/english - English: today, review and the daily quiz\n`
     + `/duel - Challenge a friend to a 60-second vocabulary duel\n`
-    + `/ai - Ask Schood AI, your tutor (Schood AI plan)\n`
-    + `/brief - Schood AI daily brief: /brief on 08:30, /brief off\n`
-    + `/aiduel - A Schood AI duel on any topic\n`
-    + `/child - For parents: your child's brief and questions\n`
+    // Offered only when this bot can reach Schood AI (its service secret is set).
+    + (env.SCHOOD_AI_SERVICE_SECRET
+      ? `/ai - Ask Schood AI, your tutor (Schood AI plan)\n`
+        + `/brief - Schood AI daily brief: /brief on 08:30, /brief off\n`
+        + `/aiduel - A Schood AI duel on any topic\n`
+        + `/child - For parents: your child's brief and questions\n`
+      : "")
     + `/me - Profile and active plans\n`
     + `/unlink - Disconnect Telegram\n`
     + `/help - This message`;

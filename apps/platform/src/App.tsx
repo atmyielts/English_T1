@@ -64,7 +64,7 @@ const LearningPathPage = lazyWithChunkRetry(() => import('./pages/LearningPathPa
 const VocabDrillPage = lazyWithChunkRetry(() => import('./pages/VocabDrillPage').then((m) => ({ default: m.VocabDrillPage })));
 const PeerReviewPage = lazyWithChunkRetry(() => import('./pages/PeerReviewPage').then((m) => ({ default: m.PeerReviewPage })));
 const WhitelabelPage = lazyWithChunkRetry(() => import('./pages/WhitelabelPage').then((m) => ({ default: m.WhitelabelPage })));
-const CorporateAssessmentPage = lazyWithChunkRetry(() => import('./pages/CorporateAssessmentPage').then((m) => ({ default: m.CorporateAssessmentPage })));
+const CompanyEnglishMovedPage = lazyWithChunkRetry(() => import('./pages/CompanyEnglishMovedPage').then((m) => ({ default: m.CompanyEnglishMovedPage })));
 const TeacherMarketplacePage = lazyWithChunkRetry(() => import('./pages/TeacherMarketplacePage').then((m) => ({ default: m.TeacherMarketplacePage })));
 const CoursesCatalogPage = lazyWithChunkRetry(() => import('./pages/CoursesCatalogPage').then((m) => ({ default: m.CoursesCatalogPage })));
 const CenterInitiationPage = lazyWithChunkRetry(() => import('./pages/CenterInitiationPage').then((m) => ({ default: m.CenterInitiationPage })));
@@ -175,6 +175,8 @@ function App() {
           <Route path="/telegram" element={<TelegramAppPage />} />
           <Route path="/telegram/discover" element={<TelegramDiscoverPage />} />
           <Route path="/marketplace" element={<TeacherMarketplacePage />} />
+          <Route path="/corporate-assessment" element={<CompanyEnglishMovedPage />} />
+          <Route path="/corporate-test" element={<CompanyEnglishMovedPage invited />} />
           <Route path="/courses" element={<CoursesCatalogPage />} />
           <Route path="/courses/:slug" element={<CoursesCatalogPage />} />
 
@@ -210,7 +212,6 @@ function App() {
             <Route path="/vocab-drill" element={<VocabDrillPage />} />
             <Route path="/peer-review" element={<PeerReviewPage />} />
             <Route path="/whitelabel" element={<WhitelabelPage />} />
-            <Route path="/corporate-assessment" element={<CorporateAssessmentPage />} />
             <Route path="/education-center" element={<Navigate to="/center-office" replace />} />
             <Route path="/center-admin" element={<Navigate to="/center-office" replace />} />
             <Route path="/teacher" element={<Navigate to="/academy/teacher" replace />} />

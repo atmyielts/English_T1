@@ -46,6 +46,12 @@ serve(async (req) => {
       return json(200, { assessments: data ?? [] });
     }
 
+    // Replaced by Company English: its invitation page never existed, so nothing new is created here.
+    // Lists still answer, so anything stored stays readable.
+    if (action === "create_assessment" || action === "invite_candidates") {
+      return json(410, { error: "Corporate Assessments has moved to Company English", url: "https://company.schood.online" });
+    }
+
     if (action === "create_assessment") {
       const tenantId = normalizeText(body?.tenant_id, 64);
       const title = normalizeText(body?.title, 160);

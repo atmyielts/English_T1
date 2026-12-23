@@ -351,3 +351,13 @@ test.describe('Student Center route and responsive contract', () => {
     });
   }
 });
+
+test('the learner page links to every study tool', async ({ page }) => {
+  await seedSession(page);
+  await mockStudentCenter(page);
+  await page.goto('/student-center');
+  const tools = page.locator('#tools');
+  for (const href of ['/learning-path', '/vocab-drill', '/writing-tutor', '/speaking-coach', '/peer-review']) {
+    await expect(tools.locator(`a[href="${href}"]`)).toBeVisible();
+  }
+});
