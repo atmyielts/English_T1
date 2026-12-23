@@ -4,6 +4,7 @@ import { useT } from '../../i18n';
 import { handbookTopicHref } from '../../lib/handbookSearch';
 import { L1Why } from '../../components/L1Why';
 import { SavePhrase } from '../../components/SavePhrase';
+import { TakeToNoeos } from '../../components/TakeToNoeos';
 import { ProgressBar } from '../../ui/kit';
 import { changedPhrase } from '../../../../../supabase/functions/_shared/english-text-diff.ts';
 import type { WritingCorrection, WritingFeedback } from './api';
@@ -65,7 +66,7 @@ export const CorrectionList = ({ corrections, saveLabel }: { corrections: Writin
 };
 
 /** Criteria, checklist, next step, corrections, model sentences and the highlighted text. */
-export const FeedbackDetail = ({ feedback, text, saveLabel }: { feedback: WritingFeedback; text: string; saveLabel?: string | null }) => {
+export const FeedbackDetail = ({ feedback, text, saveLabel, attemptId }: { feedback: WritingFeedback; text: string; saveLabel?: string | null; /** The saved attempt, when there is one: its corrections can be taken to Noeos. */ attemptId?: string | null }) => {
   const t = useT();
   return (
     <>
@@ -118,6 +119,7 @@ export const FeedbackDetail = ({ feedback, text, saveLabel }: { feedback: Writin
           <>
             <p className="hint" style={{ margin: 0 }}>{t('writing.corrections.lead')}</p>
             <CorrectionList corrections={feedback.corrections} saveLabel={saveLabel} />
+            <TakeToNoeos attemptId={attemptId} />
           </>
         ) : <p style={{ margin: 0 }}>{t('writing.corrections.none')}</p>}
       </div>

@@ -7,6 +7,7 @@ import { change, type Space } from '../store';
 import { Pace } from './Habits';
 import { Times } from './Times';
 import type { Want } from './plan';
+import { Marked } from './Brought';
 import './views.css';
 
 export const day = (at: number, year = false) => dated(at, { year });
@@ -17,6 +18,7 @@ export function Mistakes({ s, onRun }: { s: Space; onRun: (w: Want) => void }) {
   const all = useMemo(() => mistakes(s.attempts, s.ideas), [s.attempts, s.ideas]), open = all.filter((m) => !m.fixed), shut = all.filter((m) => m.fixed), name = (i: string) => s.ideas.find((x) => x.id === i)?.name ?? '';
   return <section className="view"><h1>{t('Your mistakes')}</h1>
     <div className="view-top"><p>{open.length ? t('The same mistake is kept under one name. It closes when you get two right alone.') : all.length ? t('Every mistake here is closed. New ones will appear by themselves.') : t('Nothing here yet. When an answer goes wrong, I keep what happened and why.')}</p>{open.length > 1 && <button className="btn aqua small" onClick={() => onRun({ mode: 'mistake' })}>{t('Work on the first three')}</button>}</div>
+    <Marked s={s} onRun={onRun} />
     <ul className="slips">{open.map((m) => <li key={m.id}><div><strong>{m.says}</strong><span>{[m.times === 1 ? t('Once') : many(m.times, 'time', 'times'), t('last {when}', { when: ago(m.last) })].join(', ')}{m.id.startsWith('idea:') ? '' : `. ${m.ideas.map(name).filter(Boolean).slice(0, 3).join(', ')}`}</span></div><button className="btn pale small" onClick={() => onRun({ mode: 'mistake', cause: m.id })}>{t('Work on it')}</button>
       {m.seen.some((a) => a.ask) && <details><summary>{t('What happened')}</summary><ul>{m.seen.filter((a) => a.ask).slice(0, 5).map((a) => <li key={a.id}><p>{a.ask!.replace(/```/g, '').trim()}</p><p className="soft">{a.said ? t('You wrote {said}. It was {answer}.', { said: a.said, answer: a.want ?? '' }) : t('It was {answer}.', { answer: a.want ?? '' })}</p></li>)}</ul></details>}</li>)}</ul>
     {!!shut.length && <details className="shut"><summary>{t('{n} closed', { n: shut.length })}</summary><ul className="slips">{shut.map((m) => <li key={m.id}><div><strong>{m.says}</strong><span>{t('last {when}', { when: ago(m.last) })}</span></div><Icon name="check" /></li>)}</ul></details>}

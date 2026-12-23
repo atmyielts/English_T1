@@ -92,7 +92,7 @@ export const AcademyVideoSettingsPanel: React.FC<Props> = ({ accessToken, global
     try {
       setHealth(await academyVideoProviderHealth(accessToken, true));
     } catch (nextError) {
-      setError(nextError instanceof Error ? nextError.message : 'Cloudflare Stream could not be reached');
+      setError(nextError instanceof Error ? nextError.message : 'Video storage could not be reached');
     } finally {
       setTesting(false);
     }
@@ -103,7 +103,7 @@ export const AcademyVideoSettingsPanel: React.FC<Props> = ({ accessToken, global
       <div className="p-5 border-b border-gray-200 bg-[#f6f0e4] flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4">
         <div className="max-w-2xl">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.12em] text-[#715943]"><Cloud size={15} /> Managed lesson video</div>
-          <h2 id="academy-video-settings-title" className="mt-2 text-xl font-bold text-[#472f26]">Cloudflare Stream controls</h2>
+          <h2 id="academy-video-settings-title" className="mt-2 text-xl font-bold text-[#472f26]">{health?.provider === 'cloudflare_stream' ? 'Cloudflare Stream controls' : 'Amazon S3 video controls'}</h2>
           <p className="mt-1 text-sm text-[#75665d]">Secrets remain in Supabase. This screen can enable the provider and set hard academy cost limits, but never displays a credential.</p>
         </div>
         <div className="flex flex-wrap gap-2">

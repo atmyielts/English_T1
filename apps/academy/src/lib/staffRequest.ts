@@ -108,7 +108,8 @@ export async function staffRequest<T>(academyId:string,action:string,payload:Rec
   if(financeReads.has(action)?value.actor_id!==actor||value.schema_version!==1||!value.totals||!value.has_more:financeActions.has(action)?value.actor_id!==actor||value.request_key!==requestKey||typeof value.replayed!=='boolean':guardianActions.has(action)?value.actor_id!==actor||!row||typeof row.id!=='string':action==='guardian_claim_link'?!guardianLinkValid:portalReadActions.has(action)?!portalValid:importActions.has(action)?!importValid:action==='remove_staff'?value.ok!==true:(!row||(!linkActions.has(action)&&row.academy_id!==academyId)||(linkActions.has(action)&&!linkValid)||typeof row.id!=='string'
     ||!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(row.id))&&!legacyRevoke)
    throw new StaffRequestError(confirmationError,503,true);
-  if(invitationActions.has(action)&&value.retryable===true)throw new StaffRequestError('Invitation is saved, but email delivery is unconfirmed. Retry the same invitation.',202,true);
+  // A saved invitation with its link is usable even when the email did not go out.
+  if(invitationActions.has(action)&&value.retryable===true&&typeof value.acceptance_url!=='string')throw new StaffRequestError('Invitation is saved, but email delivery is unconfirmed. Retry the same invitation.',202,true);
   await sessionFor(actor); // Do not publish the previous account's result after a switch.
   pending.delete(identity);
   if(financeActions.has(action)){pending.delete(financeReplays.get(slot)?.identity??identity);clearFinance(slot);}

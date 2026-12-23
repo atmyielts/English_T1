@@ -51,7 +51,7 @@ export const StudentCurriculumView = ({ actorId, academyId, classroomId }: Stude
   const quizOpenerRef = useRef<HTMLButtonElement | null>(null);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
-  const [videoFrame, setVideoFrame] = useState<{ assetId: string; url: string } | null>(null);
+  const [videoFrame, setVideoFrame] = useState<{ assetId: string; url: string; file: boolean } | null>(null);
   const [draftError, setDraftError] = useState('');
   const takingQuiz = Boolean(activeQuiz && activeAttempt?.status === 'in_progress');
 
@@ -138,7 +138,9 @@ export const StudentCurriculumView = ({ actorId, academyId, classroomId }: Stude
     try {
       const playback = await academyVideoPlayback(academyId, assetId);
       if (visit !== visitRef.current) return;
-      setVideoFrame({ assetId, url: playback.iframe_url });
+      const url = playback.video_url || playback.iframe_url;
+      if (!url) throw new Error('This recording could not be opened.');
+      setVideoFrame({ assetId, url, file: Boolean(playback.video_url) });
     } catch (err) {
       if (visit === visitRef.current) setError(err instanceof Error ? err.message : String(err));
     } finally {
@@ -294,7 +296,7 @@ export const StudentCurriculumView = ({ actorId, academyId, classroomId }: Stude
                               <p>{lessonText(lesson) || translate('No written lesson content has been published.')}</p>
                               {lessonMedia.map((media) => <div className="managed-video" key={media.id}>
                                 <div className="row between wrap"><div><strong>{media.title}</strong><div className="small muted">{media.duration_seconds ? `${Math.ceil(media.duration_seconds / 60)} ${translate('min')}` : translate('Recorded lesson')}</div></div><button className="small-btn" type="button" disabled={busy} onClick={() => void watchVideo(media.video_asset_id)}>{translate('Watch lesson')}</button></div>
-                                {videoFrame?.assetId === media.video_asset_id ? <div className="managed-video__frame"><iframe src={videoFrame.url} title={media.title} allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture" allowFullScreen /></div> : null}
+                                {videoFrame?.assetId === media.video_asset_id ? <div className="managed-video__frame">{videoFrame.file ? <video src={videoFrame.url} aria-label={media.title} controls playsInline preload="metadata" /> : <iframe src={videoFrame.url} title={media.title} allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture" allowFullScreen />}</div> : null}
                               </div>)}
                             </div> : null}
                           </li>

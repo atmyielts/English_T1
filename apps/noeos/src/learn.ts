@@ -9,8 +9,8 @@ export type Sure = 1 | 2 | 3;
 /** A mistake that is known by name, so the same one can be recognised next time. */
 export type Cause = { id: string; says: string };
 export type Attempt = { id: string; idea: string; question?: string; at: number; kind: Kind; right: boolean; sure?: Sure; helped?: boolean; said?: string; cause?: Cause; /** Kept only when it went wrong, for the mistake book. */ ask?: string; want?: string; /** The kind of endless problem it came from. */ from?: string };
-export type Idea = { id: string; name: string; text: string; needs?: string[]; points?: string[]; page?: string; /** Endless problems that make somebody use it. */ problems?: { kind: string; level: number }[]; /** Another idea it is often taken for. */ mixed?: string; /** From the first check: taken as known until something above it goes wrong. */ likely?: boolean; pack?: string };
-export type Question = { id: string; idea: string; kind: Kind; ask: string; answer: string; work?: string[]; accept?: string[]; held?: boolean; check?: Check; slips?: Slip[]; say?: string; lang?: string };
+export type Idea = { id: string; name: string; text: string; needs?: string[]; points?: string[]; page?: string; /** Endless problems that make somebody use it. */ problems?: { kind: string; level: number }[]; /** Another idea it is often taken for. */ mixed?: string; /** From the first check: taken as known until something above it goes wrong. */ likely?: boolean; pack?: string; /** Made from the person's own work in another service. It is never given to anybody. */ own?: boolean };
+export type Question = { id: string; idea: string; kind: Kind; ask: string; answer: string; work?: string[]; accept?: string[]; held?: boolean; check?: Check; slips?: Slip[]; say?: string; lang?: string; /** The person's own sentence with a mistake in it. The question is to put it right. */ was?: string };
 export type Level = 'met' | 'recalled' | 'used' | 'explained';
 
 export const DAY = 86_400_000;

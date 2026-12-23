@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { expect, test, type Page, type Route } from "@playwright/test";
 import { mkdir } from "node:fs/promises";
 import { resolve } from "node:path";
@@ -170,6 +171,31 @@ test('staff invitation retry keeps its delivery identity and never reports an un
  await expect(page.getByText('Invitation saved. Check its delivery status below.',{exact:true})).toBeVisible();
  expect(commands).toHaveLength(2);expect(commands[1].idempotency_key).toBe(commands[0].idempotency_key);
  expect(commands[1]._delivery_token).toBe(commands[0]._delivery_token);expect(commands[1].classroom_ids).toEqual(['classroom-route-smoke']);
+});
+
+test('a saved invitation shows its link to copy or share, even when the email did not go out',async({page,context})=>{
+ await context.grantPermissions(['clipboard-read','clipboard-write']);
+ await seedSessionCookie(page,'owner-user');
+ const link='https://academy.schood.online/invitations/accept?token='+'a'.repeat(64);
+ await mockAcademyEdge(page,'owner',{respond:async body=>body.action==='create_access_invitation'
+  ?{invitation:{id:'00000000-0000-4000-8000-000000000903',academy_id:academyId,invite_kind:'staff',email:'owned-invite@example.test',role:'teacher',status:'pending',delivery_status:'failed'},acceptance_url:link,retryable:true}:undefined});
+ await page.setViewportSize({width:390,height:900});
+ await page.goto(`/academy/admin/services?academy_id=${academyId}`);
+ await page.getByRole('button',{name:'Access Invitations and student preview',exact:true}).click();
+ await page.getByRole('button',{name:'Send invitation',exact:true}).click();
+ const form=page.locator('form').filter({has:page.getByRole('button',{name:'Send invitation',exact:true})});
+ await form.getByRole('combobox',{name:'Invite for',exact:true}).selectOption('staff');
+ await form.getByRole('combobox',{name:'Assigned classroom',exact:true}).selectOption('classroom-route-smoke');
+ await form.getByLabel('Email',{exact:true}).fill('owned-invite@example.test');
+ await form.getByRole('button',{name:'Send invitation',exact:true}).click();
+ const panel=page.getByRole('region',{name:'Invitation link',exact:true});
+ await expect(panel.getByRole('textbox',{name:'Invitation link',exact:true})).toHaveValue(link);
+ await expect(panel).toContainText('owned-invite@example.test');
+ await expect(panel.getByRole('link',{name:'Share in Telegram',exact:true})).toHaveAttribute('href',new RegExp('^https://t\\.me/share/url\\?url='+encodeURIComponent(link).replaceAll('.','\\.')));
+ await panel.getByRole('button',{name:'Copy link',exact:true}).click();
+ await expect(panel.getByRole('status')).toHaveText('Link copied.');
+ expect(await page.evaluate(()=>navigator.clipboard.readText())).toBe(link);
+ if(process.env.SHOT)await panel.screenshot({path:process.env.SHOT});
 });
 const classroomId = "classroom-route-smoke";
 const studentContactId = "contact-route-smoke";
@@ -4096,6 +4122,58 @@ test.describe("Academy routed workspaces with mocked Edge responses", () => {
     await page.getByRole("button", { name: "Move this group to version 2" }).click();
     await expect.poll(() => moves.length).toBe(1);
     expect(moves[0]).toMatchObject({ course_id: course.id, expected_version: 2 });
+  });
+
+  test("teacher uploads a lesson video straight to storage, and a wrong file is stopped first", async ({ page }) => {
+    await seedSessionCookie(page, "teacher-user");
+    await mockAcademyEdge(page, "teacher");
+    const calls: Array<Record<string, unknown>> = [];
+    let uploads = 0;
+    const asset = { id: "video-1", academy_id: academyId, title: "Lesson one", status: "reserved", duration_seconds: null, failure_code: null, failure_message: null, created_at: "2026-12-23T09:00:00Z" };
+    await page.route("**/functions/v1/academy-video**", route => {
+      const body = route.request().postDataJSON() as Record<string, unknown>;
+      calls.push(body);
+      if (body.action === "create-upload") return route.fulfill({ status: 201, json: { asset, upload_url: "https://storage.test/bucket", upload_fields: { key: "academy-video/x.webm", Policy: "signed" }, upload_protocol: "s3_post" } });
+      if (body.action === "sync-status") return route.fulfill({ json: { asset: { ...asset, status: "ready", duration_seconds: body.duration_seconds } } });
+      return route.fulfill({ json: { provider: "s3", provider_configured: true, global_enabled: true, academy_enabled: true, can_upload: true, reason: null, quota: { max_asset_duration_seconds: 600, max_total_stored_minutes: 60, max_monthly_upload_minutes: 60 }, usage: { stored_minutes: 0, monthly_upload_minutes: 0 } } });
+    });
+    await page.route("https://storage.test/**", route => { uploads += 1; return route.fulfill({ status: 204 }); });
+
+    await page.goto(`/academy/teacher/os?academy_id=${academyId}`);
+    await page.getByRole("button", { name: "Learning" }).click();
+    const panel = page.locator(".managed-video-panel");
+    await panel.getByLabel("Recording title").fill("Lesson one");
+    const file = panel.getByLabel("MP4 or WebM video (maximum 200 MB)");
+    const send = panel.getByRole("button", { name: "Upload recording", exact: true });
+
+    await file.setInputFiles({ name: "notes.mp4", mimeType: "video/mp4", buffer: Buffer.from("not a video") });
+    await send.click();
+    await expect(panel.locator(".error-banner")).toContainText("This file cannot be played in a browser");
+    expect(calls.some(call => call.action === "create-upload")).toBe(false);
+
+    await file.setInputFiles({ name: "lesson.webm", mimeType: "video/webm", buffer: readFileSync(new URL("./fixtures/lesson.webm", import.meta.url)) });
+    await send.click();
+    await expect(panel.locator(".managed-video-panel__asset")).toContainText("ready");
+    expect(uploads).toBe(1);
+    expect(calls.find(call => call.action === "create-upload")).toMatchObject({ content_type: "video/webm", lesson_id: lesson.id, max_duration_seconds: 600 });
+    expect(calls.find(call => call.action === "sync-status")).toMatchObject({ asset_id: "video-1", duration_seconds: 2 });
+  });
+
+  test("student watches a stored lesson video in the page", async ({ page }) => {
+    await mockLearnerCourses(page, async body => body.action === "student_curriculum" ? {
+      academy_id: academyId, classroom_id: classroomId, contact_id: studentContactId,
+      courses: [course], modules: [courseModule], lessons: [lesson], progress: [], quizzes: [], questions: [], attempts: [],
+      media: [{ id: "media-1", lesson_id: lesson.id, video_asset_id: "video-1", title: "Lesson one", status: "ready", duration_seconds: 120, position: 0 }], classroom_courses: [],
+    } : undefined);
+    await page.route("**/functions/v1/academy-video**", route => route.fulfill({ json: { asset_id: "video-1", expires_in_seconds: 14400, iframe_url: null, video_url: "https://storage.test/lesson.webm" } }));
+    await page.route("https://storage.test/**", route => route.fulfill({ contentType: "video/webm", body: readFileSync(new URL("./fixtures/lesson.webm", import.meta.url)) }));
+    await page.goto(learnerClassroomPath(classroomId));
+    await page.getByRole("button", { name: "Open lesson", exact: true }).click();
+    await page.getByRole("button", { name: "Watch lesson", exact: true }).click();
+    const video = page.locator(".managed-video__frame video");
+    await expect(video).toHaveAttribute("src", "https://storage.test/lesson.webm");
+    await expect.poll(() => video.evaluate((element: HTMLVideoElement) => element.duration)).toBeGreaterThan(1);
+    await expect(page.locator(".managed-video__frame iframe")).toHaveCount(0);
   });
 
   test("teacher can bulk-mark attendance and edit roster exceptions inline", async ({ page }) => {
