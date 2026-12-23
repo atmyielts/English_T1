@@ -3225,5 +3225,11 @@
   "Words, evidence and quantities": "Слова, факты и величины",
   "Bring in your class": "Добавьте свою группу",
   "Assign a practice set": "Назначьте набор заданий",
-  "See scores": "Смотрите баллы"
+  "See scores": "Смотрите баллы",
+  "Invitation link": "Ссылка-приглашение",
+  "Send this link to the person. It opens only with the account for {email}.": "Отправьте эту ссылку человеку. Она откроется только в аккаунте {email}.",
+  "Copy link": "Скопировать ссылку",
+  "Share in Telegram": "Отправить в Telegram",
+  "Link copied.": "Ссылка скопирована.",
+  "Could not copy. Select the link and copy it by hand.": "Не удалось скопировать. Выделите ссылку и скопируйте вручную."
 }

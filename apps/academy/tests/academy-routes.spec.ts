@@ -172,6 +172,31 @@ test('staff invitation retry keeps its delivery identity and never reports an un
  expect(commands).toHaveLength(2);expect(commands[1].idempotency_key).toBe(commands[0].idempotency_key);
  expect(commands[1]._delivery_token).toBe(commands[0]._delivery_token);expect(commands[1].classroom_ids).toEqual(['classroom-route-smoke']);
 });
+
+test('a saved invitation shows its link to copy or share, even when the email did not go out',async({page,context})=>{
+ await context.grantPermissions(['clipboard-read','clipboard-write']);
+ await seedSessionCookie(page,'owner-user');
+ const link='https://academy.schood.online/invitations/accept?token='+'a'.repeat(64);
+ await mockAcademyEdge(page,'owner',{respond:async body=>body.action==='create_access_invitation'
+  ?{invitation:{id:'00000000-0000-4000-8000-000000000903',academy_id:academyId,invite_kind:'staff',email:'owned-invite@example.test',role:'teacher',status:'pending',delivery_status:'failed'},acceptance_url:link,retryable:true}:undefined});
+ await page.setViewportSize({width:390,height:900});
+ await page.goto(`/academy/admin/services?academy_id=${academyId}`);
+ await page.getByRole('button',{name:'Access Invitations and student preview',exact:true}).click();
+ await page.getByRole('button',{name:'Send invitation',exact:true}).click();
+ const form=page.locator('form').filter({has:page.getByRole('button',{name:'Send invitation',exact:true})});
+ await form.getByRole('combobox',{name:'Invite for',exact:true}).selectOption('staff');
+ await form.getByRole('combobox',{name:'Assigned classroom',exact:true}).selectOption('classroom-route-smoke');
+ await form.getByLabel('Email',{exact:true}).fill('owned-invite@example.test');
+ await form.getByRole('button',{name:'Send invitation',exact:true}).click();
+ const panel=page.getByRole('region',{name:'Invitation link',exact:true});
+ await expect(panel.getByRole('textbox',{name:'Invitation link',exact:true})).toHaveValue(link);
+ await expect(panel).toContainText('owned-invite@example.test');
+ await expect(panel.getByRole('link',{name:'Share in Telegram',exact:true})).toHaveAttribute('href',new RegExp('^https://t\\.me/share/url\\?url='+encodeURIComponent(link).replaceAll('.','\\.')));
+ await panel.getByRole('button',{name:'Copy link',exact:true}).click();
+ await expect(panel.getByRole('status')).toHaveText('Link copied.');
+ expect(await page.evaluate(()=>navigator.clipboard.readText())).toBe(link);
+ if(process.env.SHOT)await panel.screenshot({path:process.env.SHOT});
+});
 const classroomId = "classroom-route-smoke";
 const studentContactId = "contact-route-smoke";
 

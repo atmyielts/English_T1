@@ -203,6 +203,11 @@ export function OperationalServicesView({ academyId, actorId, access, contacts, 
     void load();
   }, [load]);
 
+  const showInviteLink = (result: unknown) => {
+    const { acceptance_url: url, invitation } = (result ?? {}) as { acceptance_url?: unknown; invitation?: Record<string, unknown> };
+    setInviteLink(typeof url === 'string' && url ? { url, email: value(invitation ?? {}, 'email'), copied: null } : null);
+  };
+
   const run = async <T,>(
     work: () => Promise<T>,
     success: string,
@@ -266,6 +271,7 @@ export function OperationalServicesView({ academyId, actorId, access, contacts, 
     [invitationClassrooms],
   );
 
+  const [inviteLink, setInviteLink] = useState<{ url: string; email: string; copied: boolean | null } | null>(null);
   const [invite, setInvite] = useState({
     invite_kind: 'student',
     email: '',
@@ -585,6 +591,7 @@ export function OperationalServicesView({ academyId, actorId, access, contacts, 
       void run(
         () => teacherStudioOperationalCommand(academyId, 'create_access_invitation', body,actorId),
         'Invitation saved. Check its delivery status below.',
+        showInviteLink,
       );
     };
     return (
@@ -813,6 +820,40 @@ export function OperationalServicesView({ academyId, actorId, access, contacts, 
             ) : null}
           </form>
         ) : null}
+        {inviteLink ? (
+          <section className="panel compact-form operations-form" aria-label={translate('Invitation link')}>
+            <h3>{translate('Invitation link')}</h3>
+            <p>{translate('Send this link to the person. It opens only with the account for {email}.', { email: inviteLink.email })}</p>
+            <input
+              className="input"
+              readOnly
+              value={inviteLink.url}
+              aria-label={translate('Invitation link')}
+              onFocus={(event) => event.currentTarget.select()}
+            />
+            <button
+              className="primary-btn"
+              type="button"
+              onClick={() => {
+                const mark = (copied: boolean) => setInviteLink((current) => (current ? { ...current, copied } : current));
+                void navigator.clipboard.writeText(inviteLink.url).then(() => mark(true), () => mark(false));
+              }}
+            >
+              {translate('Copy link')}
+            </button>
+            <a
+              className="ghost-btn"
+              href={`https://t.me/share/url?url=${encodeURIComponent(inviteLink.url)}&text=${encodeURIComponent(translate('Academy invitation'))}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {translate('Share in Telegram')}
+            </a>
+            {inviteLink.copied === null ? null : (
+              <p role="status">{translate(inviteLink.copied ? 'Link copied.' : 'Could not copy. Select the link and copy it by hand.')}</p>
+            )}
+          </section>
+        ) : null}
         <RecordQueue
           title={translate('Invitation ledger')}
           rows={invitations}
@@ -843,6 +884,7 @@ export function OperationalServicesView({ academyId, actorId, access, contacts, 
                               invitation_id: item.id,
                             },actorId),
                           'Invitation saved. Check its delivery status below.',
+                          showInviteLink,
                         )
                       }
                     >

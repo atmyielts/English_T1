@@ -3225,5 +3225,11 @@
   "Words, evidence and quantities": "So‘zlar, dalillar va miqdorlar",
   "Bring in your class": "Guruhingizni qo‘shing",
   "Assign a practice set": "Mashq to‘plamini bering",
-  "See scores": "Ballarni ko‘ring"
+  "See scores": "Ballarni ko‘ring",
+  "Invitation link": "Taklif havolasi",
+  "Send this link to the person. It opens only with the account for {email}.": "Shu havolani odamga yuboring. U faqat {email} hisobi bilan ochiladi.",
+  "Copy link": "Havolani nusxalash",
+  "Share in Telegram": "Telegram orqali yuborish",
+  "Link copied.": "Havola nusxalandi.",
+  "Could not copy. Select the link and copy it by hand.": "Nusxalab bo‘lmadi. Havolani belgilab, o‘zingiz nusxalang."
 }

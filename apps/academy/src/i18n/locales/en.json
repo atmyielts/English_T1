@@ -3053,5 +3053,11 @@
   "Bring in your class": "Bring in your class",
   "Assign a practice set": "Assign a practice set",
   "See scores": "See scores",
-  "Handed in": "Handed in"
+  "Handed in": "Handed in",
+  "Invitation link": "Invitation link",
+  "Send this link to the person. It opens only with the account for {email}.": "Send this link to the person. It opens only with the account for {email}.",
+  "Copy link": "Copy link",
+  "Share in Telegram": "Share in Telegram",
+  "Link copied.": "Link copied.",
+  "Could not copy. Select the link and copy it by hand.": "Could not copy. Select the link and copy it by hand."
 }
