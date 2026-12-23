@@ -29,7 +29,7 @@ import type { OutboxRow } from './types.ts';
 
 export const MAX_PER_DAY = 2;
 const LAPSE_STAGES: { days: number; kind: MessageKind }[] = [{ days: 2, kind: 'winback_2' }, { days: 7, kind: 'winback_7' }, { days: 21, kind: 'winback_21' }];
-const REHEARSAL: Record<string, string> = { interview: '/speak', exam: '/coach/b1', presentation: '/coach/b6', deadline: '/write', other: '/progress/coach' };
+const REHEARSAL: Record<string, string> = { interview: '/interview', exam: '/speak', presentation: '/speak', deadline: '/write', other: '/progress/coach' };
 const WINBACK: readonly MessageKind[] = ['winback_2', 'winback_7', 'winback_21'];
 
 interface Candidate { kind: MessageKind; dedupe: string; params: Record<string, string | number>; data?: Record<string, unknown> }
@@ -100,9 +100,6 @@ export async function planMessages(e: Engage): Promise<{ queued: number; candida
   if (view.league.last_week && view.league.last_week.weekStart === previousWeekStart(e.week) && localParts(e.now, 'Asia/Tashkent').weekday <= 1) {
     const last = view.league.last_week;
     candidates.push({ kind: 'league_result', dedupe: `league:${e.userId}:${e.week}`, params: { rank: last.rank ?? '-', tier: word(last.tier, locale), xp: last.xp, outcome: word(last.outcome ?? 'stayed', locale) } });
-  }
-  if (journeys.some((entry) => entry.journey.key === 'ielts_55_70' && !entry.graduated) && localParts(e.now, 'Asia/Tashkent').weekday === 5) {
-    candidates.push({ kind: 'event_mock', dedupe: `mock:${e.userId}:${e.week}`, params: {} });
   }
 
   // Never a kind they muted; win-back only where it can reach them (not the in-app inbox they are not opening).

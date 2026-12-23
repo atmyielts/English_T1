@@ -39,6 +39,9 @@ export async function wayToPay(ctx: RequestContext, mode: AccessMode, usedToday:
   return { ok: false, reason: mode.kind === 'everyone' ? 'day_done' : 'no_plan' };
 }
 
+/** Whether to show the coach at all (core/me): the same rule, before today's count. */
+export const openTo = (mode: AccessMode, person: { beta: boolean; tutor: boolean }) => (mode.kind === 'everyone' ? true : mode.kind === 'plans' ? person.tutor : person.beta && person.tutor);
+
 export interface LessonCall { messages: ChatMessage[]; maxTokens: number; temperature: number }
 export interface LessonAI {
   json<T>(input: LessonCall & { schema: Schema<T> }): Promise<T>;

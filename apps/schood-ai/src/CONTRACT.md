@@ -13,7 +13,7 @@ This is the brief for every agent adding screens to `apps/schood-ai` (ai.schood.
   - `src/learner` (learners and parents);
   - `src/teacher`;
   - `src/centre`;
-  - `src/coach` (the `/coach/<pack>` screens, which are also the Telegram Mini App);
+  - `src/coach` (`/coach/any`, Schood Coach's screens, which are also its Telegram Mini App);
   - `src/engage`;
   - `src/pricing` (`/pricing` and `/plans`, `/pricing/done` where checkout returns, `/gift` to redeem a gift).
 - Import from core only through `src/core/index.ts`.
@@ -43,7 +43,7 @@ export const homeCards: HomeCard[] = [
 
 - **Routes:**
   - Area routes match before core routes, so `/tutor`, `/explain`, `/write` and `/speak` are yours to take over. Until then they open the general assistant.
-  - Params use `:name`, for example `/coach/:pack`.
+  - Params use `:name`, for example `/coach/verify/:code`.
   - `feature` wraps the page in `PlanGate`, so a locked feature shows the paywall rather than disappearing.
   - `audiences` hides the page from other audiences (they see not found).
   - `focus: true` gives the dark-navy focus mode (the Studio editor, Live Quiz).
@@ -101,7 +101,7 @@ export const homeCards: HomeCard[] = [
 
 ## Core screens you can link to
 
-- `/pricing` (the pricing area; `/plans` opens the same page): every plan with its catalogue price. Link `/pricing?coach=B4` to highlight a coach pass, `/pricing?plan=<slug>` for one plan, `#credits` for credit packs. Nothing shows as buyable until `me.plan.launched` is true; core's paywall says so. The platform's checkout returns every Schood AI buyer to `/pricing/done?plan=<slug of the plan bought>`, whatever `returnTo` said. That page never calls a plan paid for without proof: with no earlier end date to compare with, it says when the plan ends and goes on checking. It sends the link's `payment` to `pricing/sync`, whose answer says that payment's plan and status; without one it works as before. A purchase that was paid for but `refused` asks the buyer to contact support, here and in "Your purchases". A `refunded` one is shown as refunded there and never as ready here. Schood admins record a refund under Admin, Workspaces, "Record a refund" (`core/admin/AdminRefund.tsx`): first what stops, then a reason and a confirmation. A plan paid for but not open yet, including one whose grant got stuck, answers `waiting` (`admin.refund.waiting`): it ends as soon as it opens, when the buyer next opens the app or the five-minute job runs. What the person had before paying is kept in this tab (`schood-ai.checkout`) for that one purchase: it is removed once the page has its answer and counts for nothing after an hour.
+- `/pricing` (the pricing area; `/plans` opens the same page): every plan with its catalogue price. Link `/pricing?plan=<slug>` for one plan, `#credits` for credit packs. Nothing shows as buyable until `me.plan.launched` is true; core's paywall says so. The platform's checkout returns every Schood AI buyer to `/pricing/done?plan=<slug of the plan bought>`, whatever `returnTo` said. That page never calls a plan paid for without proof: with no earlier end date to compare with, it says when the plan ends and goes on checking. It sends the link's `payment` to `pricing/sync`, whose answer says that payment's plan and status; without one it works as before. A purchase that was paid for but `refused` asks the buyer to contact support, here and in "Your purchases". A `refunded` one is shown as refunded there and never as ready here. Schood admins record a refund under Admin, Workspaces, "Record a refund" (`core/admin/AdminRefund.tsx`): first what stops, then a reason and a confirmation. A plan paid for but not open yet, including one whose grant got stuck, answers `waiting` (`admin.refund.waiting`): it ends as soon as it opens, when the buyer next opens the app or the five-minute job runs. What the person had before paying is kept in this tab (`schood-ai.checkout`) for that one purchase: it is removed once the page has its answer and counts for nothing after an hour.
 
 - `/settings/assistants`: owners and admins tailor the assistants of the workspace (your specialists appear there automatically).
 - `/admin`: the Schood AI console, shown in the sidebar only to Schood admins.

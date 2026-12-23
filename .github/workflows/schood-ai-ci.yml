@@ -17,6 +17,8 @@ on:
       - 'supabase/migrations/2026103*'
       # Credits per source, seat and family rotation: the core, learner, coach and pricing suites apply it.
       - 'supabase/migrations/20261217090000*'
+      # The retired coach passes and Coach Team.
+      - 'supabase/migrations/20261228110000*'
       - 'supabase/tests/schood-ai-*'
       - 'scripts/test-schood-ai-db.mjs'
       # Teacher area: the exam format files the materials package reuses, and its checks.

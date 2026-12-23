@@ -89,7 +89,7 @@ export function App() {
   const audience = workspace.audience;
   const nav: NavEntry[] = [
     ...CORE_NAV.filter((item) => (!item.audiences || item.audiences.includes(audience)) && (!item.adminOnly || workspace.me!.user.is_schood_admin)),
-    ...areaNav.filter((item) => item.audiences.includes(audience)).map((item) => ({ id: item.id, path: item.path, label: item.label, icon: item.icon, group: item.group ?? (audience === 'centre' ? 'centre' : audience) })),
+    ...areaNav.filter((item) => item.audiences.includes(audience) && (!item.when || item.when(workspace.me!))).map((item) => ({ id: item.id, path: item.path, label: item.label, icon: item.icon, group: item.group ?? (audience === 'centre' ? 'centre' : audience) })),
   ];
   let content: React.ReactNode;
   if (!route) content = <NotFoundPage params={{}}/>;

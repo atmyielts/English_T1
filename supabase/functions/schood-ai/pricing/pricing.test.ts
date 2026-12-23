@@ -1,4 +1,4 @@
-import { AI_PLANS, COACH_PASS_PRODUCT_IDS, PLAN_PRODUCT_IDS, planBySlug, planProductIds } from '../../../../packages/ai-core/src/catalog.ts';
+import { AI_PLANS, PLAN_PRODUCT_IDS, planBySlug, planProductIds, SOLD_PLANS } from '../../../../packages/ai-core/src/catalog.ts';
 import { adminModule } from '../admin/mod.ts';
 import { coachStore } from '../coach/runtime.ts';
 import { memoryFor } from '../engage/binding.ts';
@@ -12,6 +12,7 @@ import { codeHash, deriveCode, normaliseCode } from './codes.ts';
 import type { ServiceDb } from '../stores.ts';
 import type { Team } from '../coach/store.ts';
 import { check, FIVE_ORDERS, fifoLeft, histories, seatDays } from '../../../tests/schood-ai-team-refund-histories.mjs';
+import { onSale } from './routes.ts';
 import { createMemoryPricingStore, createPostgresPricingStore, pricingStore } from './store.ts';
 
 // Selling Schood AI end to end, over the real handler and the memory repository, with a
@@ -77,12 +78,13 @@ Deno.test('pricing: a visitor sees every plan at the doc\'s prices, none on sale
   const catalog = await f.json('GET', 'pricing/catalog', { token: null });
   equal(catalog.status, 200);
   equal(catalog.body.launched, false);
-  equal(catalog.body.plans.length, AI_PLANS.length);
+  equal(catalog.body.plans.map((plan: { slug: string }) => plan.slug), SOLD_PLANS.map((plan) => plan.slug));
+  ok(!JSON.stringify(catalog.body).includes('coach'), 'the retired coach passes and Coach Team are not on the list');
   ok(catalog.body.plans.every((plan: { on_sale: boolean }) => !plan.on_sale), 'nothing is on sale');
   const price = (slug: string) => catalog.body.plans.find((plan: { slug: string }) => plan.slug === slug).amount;
   equal([price('schood-ai-plus-30'), price('schood-ai-plus-90'), price('schood-ai-plus-365'), price('schood-ai-family-30'), price('schood-ai-family-365')], [49000, 129000, 399000, 89000, 729000]);
   equal([price('schood-ai-teacher-30'), price('schood-ai-teacher-pro-30'), price('schood-ai-centre-30'), price('schood-ai-centre-pro-30')], [99000, 199000, 490000, 1290000]);
-  equal([price('schood-coach-sales-pass-30'), price('schood-coach-team-5-30'), price('schood-ai-credits-1000'), price('schood-ai-credits-10000'), price('schood-skill-certificate-sitting')], [29000, 195000, 29000, 149000, 79000]);
+  equal([price('schood-ai-credits-1000'), price('schood-ai-credits-10000'), price('schood-skill-certificate-sitting')], [29000, 149000, 79000]);
   equal([price('schood-ai-centre-teacher-seat-30'), price('schood-ai-centre-students-100-30')], [79000, 59000]);
   equal(catalog.body.plans.filter((plan: { channel: string }) => plan.channel === 'request').map((plan: { slug: string }) => plan.slug).sort(),
     ['schood-ai-centre-30', 'schood-ai-centre-pro-30', 'schood-ai-centre-students-100-30', 'schood-ai-centre-teacher-seat-30'], 'centre plans are requested, not bought');
@@ -100,7 +102,7 @@ Deno.test('pricing: with the switch off only admins and beta testers have AI, wh
   await f.settle();
 });
 
-Deno.test('pricing: after launch a free user buys Plus at checkout and uses AI, with all six coaches', async () => {
+Deno.test('pricing: after launch a free user buys Plus at checkout and uses AI', async () => {
   const { f, twin, launch, chat, me } = pricingFixture();
   await launch(true);
   const catalog = (await f.json('GET', 'pricing/catalog', { token: null })).body;
@@ -112,10 +114,7 @@ Deno.test('pricing: after launch a free user buys Plus at checkout and uses AI, 
   f.advance(MINUTE);
   const view = await me('tok-buyer');
   equal(view.plan.plans, ['plus']);
-  equal(view.plan.grant, 1500, 'Plus credits, and no extra coach credits on top');
-  equal(view.plan.features, [], 'no coach pass came with it: Plus opens the coaches');
-  const coaches = (await f.json('GET', 'coach/home', { token: 'tok-buyer' })).body.coaches;
-  equal(coaches.map((coach: { allowed: boolean }) => coach.allowed), [true, true, true, true, true, true], 'all six');
+  equal([view.plan.grant, view.plan.features], [1500, []], 'Plus credits');
   equal((await chat('tok-buyer')).status, 200);
   // Withdrawing the launch withdraws access too.
   await launch(false);
@@ -123,16 +122,14 @@ Deno.test('pricing: after launch a free user buys Plus at checkout and uses AI, 
   await f.settle();
 });
 
-Deno.test('pricing: the catalogue states the coach credits the function really grants', async () => {
-  for (const [env, expected] of [[undefined, 1200], [{ SCHOOD_AI_COACH_FAIR_USE_CREDITS: '900' }, 900]] as const) {
-    const { f, twin, me } = pricingFixture({ launched: true, env });
-    const plans = (await f.json('GET', 'pricing/catalog', { token: null })).body.plans as { slug: string; kind: string; monthly_credits: number | null }[];
-    equal([...new Set(plans.filter((plan) => plan.kind === 'coach_pass' || plan.kind === 'coach_team').map((plan) => plan.monthly_credits))], [expected]);
-    equal(plans.filter((plan) => ['schood-ai-plus-30', 'schood-ai-credits-1000'].includes(plan.slug)).map((plan) => plan.monthly_credits), [1500, null]);
-    twin.pay({ userId: U.coachee, plan: 'schood-coach-sales-pass-30' });
-    f.advance(MINUTE);
-    equal((await me('tok-coachee')).plan.grant, expected, 'a pass grants it');
-  }
+Deno.test('pricing: the retired coach passes and teams are never on sale, whatever the catalogue table says', async () => {
+  const { f, launch } = pricingFixture();
+  await launch(true);
+  const row = { amount: 1, currency: 'UZS', days: 30, planActive: true, productStatus: 'active' };
+  const retired = AI_PLANS.filter((plan) => plan.retired);
+  equal(retired.length, 9);
+  equal(retired.map((plan) => onSale(plan, { planId: plan.id, productId: 'any', ...row }, true)), Array(9).fill(false));
+  equal((await f.json('POST', 'pricing/team-setup', { token: 'tok-manager', body: {} })).status, 404, 'and there is no team to set up');
 });
 
 Deno.test('pricing: a Plus Family holder\'s child gets Plus', async () => {
@@ -165,19 +162,6 @@ Deno.test('pricing: a credit pack grants its credits once, however often and how
   twin.pay({ userId: U.friend, plan: 'schood-ai-credits-10000' });
   equal(await twin.syncDue(100), { fulfilled: 1, failed: 0, refunded: 0 });
   equal(await twin.syncDue(100), { fulfilled: 0, failed: 0, refunded: 0 });
-});
-
-Deno.test('pricing: a coach pass unlocks one coach, with its credits', async () => {
-  const { f, twin, me } = pricingFixture({ launched: true });
-  twin.pay({ userId: U.coachee, plan: 'schood-coach-sales-pass-30' });
-  f.advance(MINUTE);
-  const view = await me('tok-coachee');
-  equal([view.plan.plans, view.plan.features], [[], ['B4']]);
-  equal(view.plan.grant, 1200, 'the coach\'s fair-use credits');
-  equal(view.credits.plan, 1200);
-  equal((await f.json('GET', 'core/me', { token: 'tok-coachee' })).body.specialists.find((s: { key: string }) => s.key === 'assistant')?.available ?? false, false, 'a pass is not Plus');
-  equal(planBySlug('schood-coach-sales-pass-30')!.product, 'schood-coach-sales-pass');
-  ok(view.plan.features.length === 1 && COACH_PASS_PRODUCT_IDS.B4.length === 36, 'one coach');
 });
 
 Deno.test('pricing: a gift is bought, shown to the buyer, and redeemed once before it expires', async () => {
@@ -244,11 +228,11 @@ Deno.test('pricing: a bought certificate sitting unlocks E12', async () => {
   twin.pay({ userId: U.sitter, plan: 'schood-skill-certificate-sitting' });
   const after = (await f.json('GET', 'engage/certificates', { token: 'tok-sitter' })).body;
   equal(after.available.sittings, 1, 'the sitting is there without visiting /pricing first');
-  const started = await f.json('POST', 'engage/sitting-start', { token: 'tok-sitter', body: { exam: 'sales_l1', consent: true, display_name: 'Sitter Example' } });
+  const started = await f.json('POST', 'engage/sitting-start', { token: 'tok-sitter', body: { exam: 'speaking_b1', consent: true, display_name: 'Sitter Example' } });
   equal(started.status, 200, JSON.stringify(started.body));
   equal(started.body.sitting.test, false, 'a real sitting, not a beta test');
   equal((await f.json('POST', 'engage/sitting-submit', { token: 'tok-sitter', body: { sitting: started.body.sitting.id } })).status, 200);
-  const again = await f.json('POST', 'engage/sitting-start', { token: 'tok-sitter', body: { exam: 'sales_l1', consent: true, display_name: 'Sitter Example' } });
+  const again = await f.json('POST', 'engage/sitting-start', { token: 'tok-sitter', body: { exam: 'speaking_b1', consent: true, display_name: 'Sitter Example' } });
   equal(again.body.code, 'sitting_required', 'one payment is one sitting');
   // The seam itself: one reference per payment.
   const refs = await pricingSittings({ store: (handle: unknown) => f.stores.get(handle as typeof pricingStore) } as unknown as RequestContext, U.sitter);
@@ -256,96 +240,25 @@ Deno.test('pricing: a bought certificate sitting unlocks E12', async () => {
   ok(refs[0].ref.startsWith('pricing:sitting:'), 'payment reference');
 });
 
-Deno.test('pricing: a Coach Team order is set up once by its buyer and gives its coaches', async () => {
-  const { f, twin, me } = pricingFixture({ launched: true });
-  const payment = twin.pay({ userId: U.manager, plan: 'schood-coach-team-5-30' });
-  const mine = (await f.json('GET', 'pricing/me', { token: 'tok-manager' })).body;
-  equal(mine.teams_to_set_up.map((row: { payment_id: string; seats: number }) => [row.payment_id, row.seats]), [[payment.id, 5]]);
-  equal((await f.json('POST', 'pricing/team-setup', { token: 'tok-other', body: { payment_id: payment.id, name: 'Not mine', packs: ['sales'] } })).status, 404, 'only the buyer');
-  const refused = async (body: Record<string, unknown>) => { const reply = await f.json('POST', 'pricing/team-setup', { token: 'tok-manager', body: { payment_id: payment.id, ...body } }); return [reply.status, reply.body.code]; };
-  equal(await refused({ name: 'Sales floor', packs: ['karate'] }), [400, 'invalid_packs'], 'real coaches only');
-  equal(await refused({ name: 'Sales floor' }), [400, 'invalid_packs']);
-  equal(await refused({ name: ' S ', packs: ['sales'] }), [400, 'invalid_name']);
-  equal(await refused({ packs: ['sales'] }), [400, 'invalid_name']);
-  const setup = await f.json('POST', 'pricing/team-setup', { token: 'tok-manager', body: { payment_id: payment.id, name: 'Sales floor', packs: ['sales', 'speech'] } });
-  equal(setup.status, 200, JSON.stringify(setup.body));
-  const teams = await f.stores.get(coachStore).teamsOf(U.manager);
-  equal(teams.map(({ team, member }) => [team.name, team.seats, team.source, member.role]), [['Sales floor', 5, 'order', 'manager']]);
-  equal((await f.json('POST', 'pricing/team-setup', { token: 'tok-manager', body: { payment_id: payment.id, name: 'Again', packs: ['sales'] } })).body.replayed, true);
-  equal((await f.stores.get(coachStore).teamsOf(U.manager)).length, 1, 'one team per order');
-  const view = await me('tok-manager');
-  equal([...view.plan.features].sort(), ['B4', 'B6'], 'the manager\'s seat gives the team\'s coaches');
-  equal((await f.json('GET', 'pricing/me', { token: 'tok-manager' })).body.teams_to_set_up, []);
-});
-
-Deno.test('pricing: a further Coach Team order keeps its value in seat-days, exactly as offered', async () => {
-  const { f, twin } = pricingFixture({ launched: true });
-  const DAY = 86_400_000, after = (days: number) => new Date(f.now().getTime() + days * DAY).toISOString();
-  const me = async () => (await f.json('GET', 'pricing/me', { token: 'tok-manager' })).body;
-  const setUp = async (body: Record<string, unknown>, token = 'tok-manager') => { const reply = await f.json('POST', 'pricing/team-setup', { token, body }); return { status: reply.status, body: reply.body }; };
-  const order = (size: 5 | 10 | 20) => twin.pay({ userId: U.manager, plan: `schood-coach-team-${size}-30` }).id;
-  const first = order(20);
-  equal((await me()).teams_to_set_up.map((row: { plan: string; options: unknown }) => [row.plan, row.options]), [['schood-coach-team-20-30', []]], 'no team to add it to');
-  const team = (await setUp({ payment_id: first, name: 'Sales floor', packs: ['sales'] })).body.team.team_id;
-
-  // Five seats for a month cannot renew twenty: 20 x 30 + 5 x 30 seat-days.
-  const small = order(5);
-  const offered = (await me()).teams_to_set_up[0];
-  equal(offered.options, [
-    { team_id: team, name: 'Sales floor', mode: 'extend', seats: 20, valid_until: after(37.5) },
-    { team_id: team, name: 'Sales floor', mode: 'add_seats', seats: 25, valid_until: after(30) },
-  ]);
-  equal((await setUp({ payment_id: small, team_id: team, mode: 'free' })).body.code, 'invalid_request', 'a real mode only');
-  equal((await setUp({ payment_id: small, team_id: crypto.randomUUID() })).body.code, 'team_not_found');
-  equal((await setUp({ payment_id: crypto.randomUUID(), team_id: team })).body.code, 'not_found');
-  const extended = await setUp({ payment_id: small, team_id: team });
-  equal([extended.status, extended.body.team.team_seats, extended.body.team.valid_until], [200, 20, after(37.5)], 'extend is the default and gives what was offered');
-  equal((await setUp({ payment_id: small, team_id: team, mode: 'add_seats' })).body.replayed, true, 'an order is applied once');
-
-  // Support suspended the team: not offered, not extended, not re-activated; the order waits.
-  const waiting = order(10);
-  twin.patchTeam(team, { status: 'suspended' });
-  equal((await me()).teams_to_set_up.map((row: { payment_id: string; options: unknown[] }) => [row.payment_id, row.options.length]), [[waiting, 0]]);
-  const refused = await setUp({ payment_id: waiting, team_id: team });
-  equal([refused.status, refused.body.code], [409, 'team_suspended']);
-  equal((await me()).teams_to_set_up.length, 1, 'still to set up');
-  twin.patchTeam(team, { status: 'active' });
-  const grown = await setUp({ payment_id: waiting, team_id: team, mode: 'add_seats' });
-  equal([grown.body.team.team_seats, grown.body.team.valid_until], [30, after(35)], '(20 x 37.5 + 10 x 30) / 30');
-  // Someone else's team is like one that does not exist.
-  const foreign = twin.pay({ userId: U.other, plan: 'schood-coach-team-5-30' }).id;
-  await f.json('GET', 'pricing/me', { token: 'tok-other' });
-  equal((await setUp({ payment_id: foreign, team_id: team }, 'tok-other')).body.code, 'team_not_found');
-});
-
-Deno.test('pricing: while the launch is off, gifts and team orders wait untouched, except for testers and admins', async () => {
+Deno.test('pricing: while the launch is off, gifts wait untouched, except for testers and admins', async () => {
   const { f, twin, users, launch } = pricingFixture();
   await launch(true);
   twin.pay({ userId: U.buyer, plan: 'schood-ai-gift-plus-30' });
   twin.pay({ userId: U.buyer, plan: 'schood-ai-gift-plus-30' });
-  const order = twin.pay({ userId: U.manager, plan: 'schood-coach-team-5-30' });
   const [one, two] = (await f.json('GET', 'pricing/me', { token: 'tok-buyer' })).body.gifts;
-  await f.json('GET', 'pricing/me', { token: 'tok-manager' });
   await launch(false);
   const redeem = async (token: string, code: string) => { const reply = await f.json('POST', 'pricing/gift-redeem', { token, body: { code } }); return [reply.status, reply.body.code ?? reply.body.gift?.kind]; };
-  const setUp = async () => { const reply = await f.json('POST', 'pricing/team-setup', { token: 'tok-manager', body: { payment_id: order.id, name: 'Sales floor', packs: ['sales'] } }); return [reply.status, reply.body.code ?? reply.body.team?.seats]; };
   for (let i = 0; i < 12; i++) equal(await redeem('tok-friend', one.code), [409, 'pricing_paused'], 'and the tries are not counted');
   equal(users['tok-friend'].products, [], 'no days started');
   equal((await twin.gift(one.id))!.status, 'issued');
-  equal(await setUp(), [409, 'pricing_paused']);
-  equal((await f.json('GET', 'pricing/me', { token: 'tok-manager' })).body.teams_to_set_up.length, 1, 'the order waits');
   // The database refuses on its own too, when the route's view of the switch is out of date.
   equal(await twin.redeem('0'.repeat(64), U.friend, f.now(), false), { ok: false, code: 'pricing_paused' });
 
   // A tester may: AI works for them while the switch is off.
-  twin.pay({ userId: ID.beta, plan: 'schood-coach-team-5-30' });
-  const testers = (await f.json('GET', 'pricing/me', { token: 'tok-beta' })).body.teams_to_set_up[0];
-  equal((await f.json('POST', 'pricing/team-setup', { token: 'tok-beta', body: { payment_id: testers.payment_id, name: 'Testers', packs: ['sales'] } })).status, 200);
   equal((await twin.redeem(await codeHash(two.code), U.other, f.now(), true)).ok, true);
 
   await launch(true);
   equal(await redeem('tok-friend', one.code), [200, 'plus'], 'redeemed after the pause, with all its days');
-  equal(await setUp(), [200, 5]);
 });
 
 Deno.test('pricing: a paid seat pack of something fulfilled once is left for support, not delivered once', async () => {
@@ -357,13 +270,13 @@ Deno.test('pricing: a paid seat pack of something fulfilled once is left for sup
   equal((await twin.fulfilments(U.buyer, 10)).map((row) => [row.state, row.outcome.code]), [['refused', 'not_a_plan_purchase']]);
 });
 
-Deno.test('pricing: pricing/me says when each plan and pass ends, like core/me', async () => {
+Deno.test('pricing: pricing/me says when each plan ends, like core/me', async () => {
   const { f, twin, users, me } = pricingFixture({ launched: true });
   const free = (await f.json('GET', 'pricing/me', { token: 'tok-buyer' })).body;
   equal([free.credit_sources, free.plan_ends_at], [[], null], 'nothing held');
   twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' });
   const end = new Date(f.now().getTime() + 30 * 86_400_000).toISOString();
-  equal(users['tok-buyer'].productEnds, { [PLAN_PRODUCT_IDS.plus!]: end }, 'the plan alone, no passes');
+  equal(users['tok-buyer'].productEnds, { [PLAN_PRODUCT_IDS.plus!]: end }, 'the plan alone');
   f.advance(MINUTE);
   const mine = (await f.json('GET', 'pricing/me', { token: 'tok-buyer' })).body;
   equal(mine.credit_sources, [{ key: 'plan:plus', grant: 1500, balance: 1500, cycle_ends_at: end, ends_at: end, renews: false }], 'no new credits at the end of a plan that ends then');
@@ -372,21 +285,16 @@ Deno.test('pricing: pricing/me says when each plan and pass ends, like core/me',
   equal([core.credit_sources, core.plan_ends_at], [mine.credit_sources, mine.plan_ends_at]);
 });
 
-Deno.test('pricing: pass, Plus, pass, Plus: every purchase adds its own time and credits', async () => {
+Deno.test('pricing: Plus bought again: every purchase adds its own time and credits', async () => {
   const { f, twin, users, me } = pricingFixture({ launched: true });
-  const DAY = 86_400_000, start = f.now().getTime(), day = (at: string | null) => at && Math.round((Date.parse(at) - start) / DAY);
-  const ends = () => [PLAN_PRODUCT_IDS.plus!, COACH_PASS_PRODUCT_IDS.B4].map((id) => day(users['tok-buyer'].productEnds[id] ?? null));
-  const buy = async (plan: string) => { twin.pay({ userId: U.buyer, plan }); f.advance(MINUTE); return (await me('tok-buyer')).plan.grant; };
-  equal(await buy('schood-coach-sales-pass-30'), 1200);
-  f.advance(5 * DAY);
-  equal([await buy('schood-ai-plus-30'), ends()], [2700, [35, 30]], 'Plus adds to the pass, and does not extend it');
-  f.advance(5 * DAY);
-  equal([await buy('schood-coach-sales-pass-30'), ends()], [2700, [35, 60]], 'the pass goes on by the 30 days paid for');
-  f.advance(5 * DAY);
-  equal([await buy('schood-ai-plus-30'), ends()], [2700, [65, 60]], 'and so does Plus');
+  const DAY = 86_400_000, start = f.now().getTime(), end = () => Math.round((Date.parse(users['tok-buyer'].productEnds[PLAN_PRODUCT_IDS.plus!]!) - start) / DAY);
+  const buy = async () => { twin.pay({ userId: U.buyer, plan: 'schood-ai-plus-30' }); f.advance(MINUTE); return (await me('tok-buyer')).plan.grant; };
+  equal([await buy(), end()], [1500, 30]);
+  f.advance(10 * DAY);
+  equal([await buy(), end()], [1500, 60], 'the plan goes on by the 30 days paid for');
   const granted = () => f.memory.ledger.filter((row) => row.bucket === 'plan' && row.kind === 'grant').reduce((sum, row) => sum + row.delta, 0);
   for (let n = 0; n < 12; n++) { f.advance(5 * DAY); await me('tok-buyer'); }
-  equal([(await me('tok-buyer')).plan.grant, granted()], [0, 2 * 1200 + 2 * 1500], 'two passes and two months of Plus were sold, and exactly their credits were given');
+  equal([(await me('tok-buyer')).plan.grant, granted()], [0, 2 * 1500], 'two months were sold, and exactly their credits were given');
 });
 
 Deno.test('pricing: after launch a failed price query says so; before it, the known prices are a true answer', async () => {
@@ -397,7 +305,7 @@ Deno.test('pricing: after launch a failed price query says so; before it, the kn
     console.error = () => {};
     const reply = await f.json('GET', 'pricing/catalog', { token: null }).finally(() => { console.error = log; });
     if (launched) equal([reply.status, reply.body.code, reply.body.plans], [503, 'catalog_unavailable', undefined], 'never "not on sale"');
-    else equal([reply.status, reply.body.launched, reply.body.plans.length, reply.body.plans.some((plan: { on_sale: boolean }) => plan.on_sale)], [200, false, AI_PLANS.length, false]);
+    else equal([reply.status, reply.body.launched, reply.body.plans.length, reply.body.plans.some((plan: { on_sale: boolean }) => plan.on_sale)], [200, false, SOLD_PLANS.length, false]);
     twin.catalog = read;
     equal((await f.json('GET', 'pricing/catalog', { token: null })).body.plans.some((plan: { on_sale: boolean }) => plan.on_sale), launched, 'and the next try works');
   }
@@ -628,22 +536,23 @@ Deno.test('refunds: sittings, teams, families, and orders not delivered yet', as
   await f.json('GET', 'pricing/me', { token: 'tok-sitter' });
   equal((await refund(f, sitting.id)).outcome.sitting, 'withdrawn');
   equal((await f.json('GET', 'engage/certificates', { token: 'tok-sitter' })).body.available.sittings, 0);
-  const start = { exam: 'sales_l1', consent: true, display_name: 'Sitter Example' };
+  const start = { exam: 'speaking_b1', consent: true, display_name: 'Sitter Example' };
   equal((await f.json('POST', 'engage/sitting-start', { token: 'tok-sitter', body: start })).body.code, 'sitting_required');
   const taken = twin.pay({ userId: U.sitter, plan: 'schood-skill-certificate-sitting' });
   equal((await f.json('POST', 'engage/sitting-start', { token: 'tok-sitter', body: start })).status, 200);
   equal((await refund(f, taken.id)).outcome.sitting, 'used');
   // A team order that was not set up can no longer be; a set-up one gives back its own seat-days.
-  const setUp = (body: Record<string, unknown>) => f.json('POST', 'pricing/team-setup', { token: 'tok-manager', body });
+  // Coach Team is retired, but an old order in the books can still be refunded (the twin sets one up).
+  const setUp = (paymentId: string, input: { name?: string; teamId?: string; mode?: 'add_seats' }) => twin.teamSetup({ paymentId, userId: U.manager, name: input.name ?? null, packs: input.name ? ['sales'] : null, teamId: input.teamId ?? null, mode: input.mode ?? 'extend', now: f.now(), allowPaused: false }) as Promise<{ ok: boolean; code?: string; outcome: Record<string, any> }>;
   const unset = twin.pay({ userId: U.manager, plan: 'schood-coach-team-5-30' }), first = twin.pay({ userId: U.manager, plan: 'schood-coach-team-5-30' });
   await f.json('GET', 'pricing/me', { token: 'tok-manager' });
   await refund(f, unset.id);
-  equal((await setUp({ payment_id: unset.id, name: 'Late', packs: ['sales'] })).body.code, 'not_found');
-  const team = (await setUp({ payment_id: first.id, name: 'Sales floor', packs: ['sales'] })).body.team.team_id;
+  equal((await setUp(unset.id, { name: 'Late' })).code, 'not_found');
+  const team = (await setUp(first.id, { name: 'Sales floor' })).outcome.team_id;
   f.advance(10 * DAY);
   const more = twin.pay({ userId: U.manager, plan: 'schood-coach-team-20-30' });
   await f.json('GET', 'pricing/me', { token: 'tok-manager' });
-  equal((await setUp({ payment_id: more.id, team_id: team, mode: 'add_seats' })).body.team.team_seats, 25);
+  equal((await setUp(more.id, { teamId: team, mode: 'add_seats' })).outcome.team_seats, 25);
   const back = await refund(f, more.id);
   equal([back.outcome.seats, back.outcome.ended, Math.round((Date.parse(back.outcome.ends_at) - f.now().getTime()) / DAY)], [5, false, 20], 'five seats and 20 days, as before that order');
   equal((await refund(f, first.id)).outcome.ended, true);

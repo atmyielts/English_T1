@@ -52,14 +52,12 @@ Review log: `ai-content-review.md`.
 | Abbreviated cost | {count} cr. | {count} kr. | кр.: {count} |
 | Pricing plan | plan | tarif | тариф |
 | Study plan | plan, study plan | reja, o‘quv reja | план, учебный план |
-| Single-coach pass | {coach} pass | {coach} abonementi | абонемент «{coach}» |
 | Refund (money returned) | refund | pulni qaytarish | возврат |
 | Exam sitting (certificates) | exam sitting | imtihon urinishi | попытка экзамена |
 | Top up | top up | hisobni to‘ldirish | пополнить баланс |
 | Saved chats | chats | suhbatlar | чаты |
 | Approve & run (button) | Approve & run | Tasdiqlash va bajarish | Подтвердить и выполнить |
-| Coach (Telegram coach, pack) | coach | murabbiy | коуч (коучи, коучинг) |
-| IELTS Coach (B1) | IELTS Coach | IELTS murabbiyi | IELTS-коуч |
+| Schood Coach (the Telegram coach) | Schood Coach; the coach | Schood Coach; coach | Schood Coach; коуч |
 | Tutor (L1) | tutor | repetitor | репетитор |
 | Learner | learner | o‘quvchi | ученик |
 | Teacher | teacher | o‘qituvchi (not "ustoz" in UI) | преподаватель (not «учитель» in UI) |

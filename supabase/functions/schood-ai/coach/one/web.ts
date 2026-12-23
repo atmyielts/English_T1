@@ -37,7 +37,7 @@ export function oneRoutes(runtime: (ctx: RequestContext) => CoachRuntime): Recor
         const [way, rows] = await Promise.all([wayToPay(ctx, mode, chat.usedToday), rt.store.cards(ctx.user.id, ANY)]);
         const cards = rows.map(cardOf).filter((card) => card !== null).map((card) => ({ subject: card.subject, due: Date.parse(card.state.dueAt) <= now }));
         const count = (of: typeof cards) => ({ total: of.length, due: of.filter((card) => card.due).length });
-        const username = rt.config.bots[ANY]?.username;
+        const username = rt.config.bot.username;
         return {
           bot: username ? `https://t.me/${username}` : null,
           locale: chat.locale, reminder: chat.enrollment.settings.reminder ?? null, time_zone: chat.tz,

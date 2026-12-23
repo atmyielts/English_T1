@@ -1,12 +1,11 @@
-import { CalendarDays, Gift, Mic, PartyPopper, Sparkles } from 'lucide-react';
+import { Gift, Mic, PartyPopper, Sparkles } from 'lucide-react';
 import { Badge, Button, Card, Eyebrow, navigate, useI18n } from '../../core/index.ts';
 import { useT } from '../i18n/lazy.ts';
 import { useAction, useEngage } from '../api.ts';
 import { EngageError, Loaded, Meter, Page } from '../ui.tsx';
 
-// /events (E10): the quarterly season with its badges earned by verified XP, the
-// weekly national mock and the monthly speaking and sales tournaments. Prizes come
-// from sponsors named here; nothing is random and nothing is for sale.
+// /events (E10): the quarterly season with its badges earned by verified XP, and
+// the monthly speaking tournament. Prizes come from sponsors named here; nothing is random and nothing is for sale.
 
 interface Sponsor { name: string; logo_url: string | null; prize: string | null }
 interface Standing { rank: number; score: number; entries: number; me: boolean; name: string | null }
@@ -51,7 +50,7 @@ export function EventsPage() {
         <div className="grid gap-4 md:grid-cols-3">
           {data.events.map((event) => <Card key={event.key} className="flex flex-col gap-3">
             <div className="flex flex-wrap items-center gap-2">
-              {event.kind === 'national_mock' ? <CalendarDays size={16} aria-hidden="true"/> : <Mic size={16} aria-hidden="true"/>}
+              <Mic size={16} aria-hidden="true"/>
               {event.open ? <Badge tone="lime">{t('engage.events.open')}</Badge> : event.upcoming ? <Badge>{t('engage.events.opens', { date: date(event.opens_at, { weekday: 'short', day: 'numeric', month: 'short' }) })}</Badge> : <Badge>{t('engage.events.closed')}</Badge>}
             </div>
             <h3 className="m-0 font-display text-lg font-bold">{event.title}</h3>

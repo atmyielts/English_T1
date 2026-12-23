@@ -2,10 +2,10 @@ import { auth, observeAccount } from '../core/session.ts';
 
 // The Telegram Mini App sign-in, loaded only inside Telegram (telegram.ts registers
 // it). The coach pages read the signed launch data (initData, from the URL fragment
-// Telegram opens them with) and exchange it for a Schood session at the coach bots'
+// Telegram opens them with) and exchange it for a Schood session at the coach's
 // Worker:
-//   1. the Worker checks Telegram's HMAC with that coach bot's own token (only it
-//      holds the tokens) and finds the linked Schood account through telegram-link;
+//   1. the Worker checks Telegram's HMAC with the bot's own token (only it
+//      holds it) and finds the linked Schood account through telegram-link;
 //   2. the schood-ai function checks Telegram's Ed25519 signature again with the
 //      bot's public id and signs the person in with a normal Supabase session.
 // The session then lives in the same auth client as on the web. Nothing here needs
@@ -30,14 +30,13 @@ export function openOutside(url: string) {
   window.open(url, '_blank', 'noopener');
 }
 
-export type TelegramLink = { state: 'idle' | 'working' | 'linked' | 'unlinked' | 'failed'; linkUrl: string | null; pack: string | null; code: string | null };
-let link: TelegramLink = { state: 'idle', linkUrl: null, pack: null, code: null };
+export type TelegramLink = { state: 'idle' | 'working' | 'linked' | 'unlinked' | 'failed'; linkUrl: string | null; code: string | null };
+let link: TelegramLink = { state: 'idle', linkUrl: null, code: null };
 const listeners = new Set<() => void>();
 const publish = (next: TelegramLink) => { link = next; for (const listener of listeners) listener(); };
 export const telegramLink = () => link;
 export function onTelegramLink(listener: () => void) { listeners.add(listener); return () => { listeners.delete(listener); }; }
 
-const packFromPath = () => /^\/coach\/([a-z][a-z0-9-]{1,15})(?:\/|$)/.exec(location.pathname)?.[1] ?? null;
 let exchanging: Promise<void> | null = null;
 function exchange(): Promise<void> {
   if (!launch || !auth) return Promise.resolve();
@@ -46,19 +45,18 @@ function exchange(): Promise<void> {
     if (data.session) { publish({ ...link, state: 'linked' }); return; }
     publish({ ...link, state: 'working' });
     try {
-      const pack = packFromPath();
-      const response = await fetch(`${WORKER}/miniapp/session`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...(pack && !['team', 'verify', 'certificates'].includes(pack) ? { pack } : {}), init_data: launch.initData }), signal: AbortSignal.timeout(20_000) });
-      const payload = await response.json().catch(() => ({})) as { linked?: boolean; link_url?: string; pack?: string; code?: string; session?: { access_token: string; refresh_token: string } };
+      const response = await fetch(`${WORKER}/miniapp/session`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pack: 'any', init_data: launch.initData }), signal: AbortSignal.timeout(20_000) });
+      const payload = await response.json().catch(() => ({})) as { linked?: boolean; link_url?: string; code?: string; session?: { access_token: string; refresh_token: string } };
       if (response.ok && payload.linked && payload.session) {
         const { error } = await auth.setSession({ access_token: payload.session.access_token, refresh_token: payload.session.refresh_token });
-        publish({ state: error ? 'failed' : 'linked', linkUrl: null, pack: payload.pack ?? pack, code: error ? 'session_unavailable' : null });
+        publish({ state: error ? 'failed' : 'linked', linkUrl: null, code: error ? 'session_unavailable' : null });
       } else if (response.ok && payload.linked === false) {
-        publish({ state: 'unlinked', linkUrl: payload.link_url ?? null, pack: payload.pack ?? pack, code: null });
+        publish({ state: 'unlinked', linkUrl: payload.link_url ?? null, code: null });
       } else {
-        publish({ state: 'failed', linkUrl: null, pack, code: payload.code ?? 'telegram_invalid' });
+        publish({ state: 'failed', linkUrl: null, code: payload.code ?? 'telegram_invalid' });
       }
     } catch {
-      publish({ state: 'failed', linkUrl: null, pack: packFromPath(), code: 'network' });
+      publish({ state: 'failed', linkUrl: null, code: 'network' });
     } finally {
       exchanging = null;
     }

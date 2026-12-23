@@ -1,7 +1,7 @@
 import type { ProctorPolicy } from '../../../../../packages/assessment-core/src/mod.ts';
 import type { L } from './text.ts';
 
-// E12 Skill Certificates: paid, proctored exams per coach level, verifiable by QR.
+// E12 Skill Certificates: paid, proctored exams, verifiable by QR.
 // An exam is a set of auto-marked items with checked keys plus speaking or
 // writing tasks that a trained reviewer marks against the rubric, the same human
 // review that Proctor Lite uses for integrity. No model marks a certificate, so a
@@ -18,7 +18,8 @@ export interface CertExam {
   lead: L;
   /** What the certificate states, for example `B1` or `Level 1`. */
   level: string;
-  coach: string;
+  /** No longer offered: kept so sittings and certificates already given can still be read, marked and checked. */
+  retired?: boolean;
   minutes: number;
   items: CertItem[];
   tasks: CertTask[];
@@ -51,7 +52,7 @@ const SALES_RUBRIC: RubricCriterion[] = [
 
 export const CERT_EXAMS: CertExam[] = [
   {
-    key: 'speaking_b1', level: 'B1', coach: 'B2', minutes: 30,
+    key: 'speaking_b1', level: 'B1', minutes: 30,
     title: { en: 'English Speaking B1', uz: 'Ingliz tili nutqi B1', ru: 'Разговорный английский B1' },
     lead: { en: 'Ten everyday-communication questions and three recorded speaking tasks that a trained reviewer marks. A Schood certificate, not an official exam result.', uz: 'Kundalik muloqot bo‘yicha o‘nta savol va uchta yozib olinadigan nutq vazifasi; vazifalarni tayyorlangan tekshiruvchi baholaydi. Bu Schood sertifikati, rasmiy imtihon natijasi emas.', ru: 'Десять вопросов на повседневное общение и три записанных устных задания, которые оценивает подготовленный проверяющий. Это сертификат Schood, а не результат официального экзамена.' },
     items: [
@@ -74,7 +75,7 @@ export const CERT_EXAMS: CertExam[] = [
     rubric: SPEAKING_RUBRIC, pass: { itemsRatio: 0.7, rubricRatio: 0.6, minEach: 2 }, policy: policy(true),
   },
   {
-    key: 'speaking_b2', level: 'B2', coach: 'B2', minutes: 35,
+    key: 'speaking_b2', level: 'B2', minutes: 35,
     title: { en: 'English Speaking B2', uz: 'Ingliz tili nutqi B2', ru: 'Разговорный английский B2' },
     lead: { en: 'Ten questions on discussion language and three longer recorded speaking tasks that a trained reviewer marks. A Schood certificate, not an official exam result.', uz: 'Muhokama tili bo‘yicha o‘nta savol va uchta uzunroq, yozib olinadigan nutq vazifasi; vazifalarni tayyorlangan tekshiruvchi baholaydi. Bu Schood sertifikati, rasmiy imtihon natijasi emas.', ru: 'Десять вопросов о языке дискуссии и три более длинных записанных устных задания, которые оценивает подготовленный проверяющий. Это сертификат Schood, а не результат официального экзамена.' },
     items: [
@@ -97,7 +98,7 @@ export const CERT_EXAMS: CertExam[] = [
     rubric: SPEAKING_RUBRIC, pass: { itemsRatio: 0.7, rubricRatio: 0.6, minEach: 3 }, policy: policy(true),
   },
   {
-    key: 'sales_l1', level: 'Level 1', coach: 'B4', minutes: 30,
+    key: 'sales_l1', level: 'Level 1', retired: true, minutes: 30,
     title: { en: 'Sales Level 1', uz: 'Savdo, 1-daraja', ru: 'Продажи, уровень 1' },
     lead: { en: 'Ten call scenarios and one written reply to a price objection that a trained reviewer marks. A Schood certificate, not an official qualification.', uz: 'O‘nta qo‘ng‘iroq vaziyati va narx e’tiroziga bitta yozma javob; javobni tayyorlangan tekshiruvchi baholaydi. Bu Schood sertifikati, rasmiy malaka hujjati emas.', ru: 'Десять сценариев звонков и один письменный ответ на возражение о цене, который оценивает подготовленный проверяющий. Это сертификат Schood, а не официальная квалификация.' },
     items: [
@@ -118,7 +119,7 @@ export const CERT_EXAMS: CertExam[] = [
     rubric: SALES_RUBRIC, pass: { itemsRatio: 0.7, rubricRatio: 0.6, minEach: 1 }, policy: policy(false),
   },
   {
-    key: 'sales_l2', level: 'Level 2', coach: 'B4', minutes: 35,
+    key: 'sales_l2', level: 'Level 2', retired: true, minutes: 35,
     title: { en: 'Sales Level 2', uz: 'Savdo, 2-daraja', ru: 'Продажи, уровень 2' },
     lead: { en: 'Ten negotiation and account scenarios and one written negotiation reply that a trained reviewer marks. A Schood certificate, not an official qualification.', uz: 'O‘nta muzokara va mijoz bilan ishlash vaziyati hamda muzokaradagi bitta yozma javob; javobni tayyorlangan tekshiruvchi baholaydi. Bu Schood sertifikati, rasmiy malaka hujjati emas.', ru: 'Десять сценариев переговоров и работы с клиентами и один письменный ответ в переговорах, который оценивает подготовленный проверяющий. Это сертификат Schood, а не официальная квалификация.' },
     items: [
@@ -139,6 +140,8 @@ export const CERT_EXAMS: CertExam[] = [
     rubric: SALES_RUBRIC, pass: { itemsRatio: 0.7, rubricRatio: 0.6, minEach: 2 }, policy: policy(false),
   },
 ];
+/** The exams people can take now. */
+export const OFFERED_EXAMS: CertExam[] = CERT_EXAMS.filter((exam) => !exam.retired);
 export const examByKey = (key: string) => CERT_EXAMS.find((exam) => exam.key === key) ?? null;
 
 export function examProblems(): string[] {

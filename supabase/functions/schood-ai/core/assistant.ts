@@ -1,7 +1,7 @@
 import { registerSpecialist } from '../specialists.ts';
 
 // The general Schood AI assistant: every paid plan has it. Areas register their own
-// specialists (tutor, student assistant, teacher assistant, coaches) the same way.
+// specialists (tutor, student assistant, teacher assistant) the same way.
 
 export function registerAssistant(): void {
   registerSpecialist({

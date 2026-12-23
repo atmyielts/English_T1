@@ -3,7 +3,7 @@ import { cleanDisplayName, formatCertificateCode, generateCertificateCode, norma
 import { bool, integer, jsonObject, oneOf, optionalText, record, text, uuid } from '../input.ts';
 import type { RequestContext } from '../types.ts';
 import { begin, nameOf, refuse, requireSchoodAdmin, seededShuffle, type Engage } from './base.ts';
-import { CERT_EXAMS, examByKey, type CertExam } from './content/certificates.ts';
+import { examByKey, OFFERED_EXAMS, type CertExam } from './content/certificates.ts';
 import { message } from './content/messages.ts';
 import { queueFor } from './outbox.ts';
 import { pick } from './content/text.ts';
@@ -12,7 +12,7 @@ import { currentSittingSource } from './seams.ts';
 import { audioMime, fromBase64 } from './storage.ts';
 import type { SittingRow, SittingSignal } from './types.ts';
 
-// E12 Skill Certificates: paid, proctored exams per coach level, verified by QR.
+// E12 Skill Certificates: paid, proctored exams, verified by QR.
 //   1. A sitting needs a purchased sitting (registerSittingSource, from the pricing
 //      phase: one purchase is one sitting, enforced by a unique reference) or beta access.
 //   2. The browser runs Proctor Lite's client (packages/proctor-web) against
@@ -59,7 +59,7 @@ async function submit(e: Engage, row: SittingRow, auto: boolean): Promise<Sittin
 }
 
 const examView = (exam: CertExam, locale: Engage['locale']) => ({
-  key: exam.key, title: pick(exam.title, locale), lead: pick(exam.lead, locale), level: exam.level, coach: exam.coach, minutes: exam.minutes,
+  key: exam.key, title: pick(exam.title, locale), lead: pick(exam.lead, locale), level: exam.level, minutes: exam.minutes,
   items: exam.items.length, tasks: exam.tasks.map((task) => ({ id: task.id, kind: task.kind })), pass: exam.pass,
   rubric: exam.rubric.map((criterion) => ({ id: criterion.id, title: pick(criterion.title, locale), max: criterion.max })),
 });
@@ -102,7 +102,7 @@ export async function listCertificates(ctx: RequestContext) {
   const certificates = await e.b.repo.certificates(e.userId);
   const available = await availableSittings(e);
   return {
-    exams: CERT_EXAMS.map((exam) => examView(exam, e.locale)),
+    exams: OFFERED_EXAMS.map((exam) => examView(exam, e.locale)),
     sittings: sittings.sort((a, b) => b.startedAt.localeCompare(a.startedAt)).map((row) => sittingView(row, examByKey(row.examKey)!, e.locale, false)),
     certificates: certificates.map((row) => ({ id: row.id, exam: row.examKey, title: pick(examByKey(row.examKey)?.title ?? { en: row.examKey, uz: row.examKey, ru: row.examKey }, e.locale), level: row.level, score: row.score, code: formatCertificateCode(row.code), issued_at: row.issuedAt, revoked: !!row.revokedAt, test: row.test, verify_url: `${SITE}/verify/${formatCertificateCode(row.code)}` })),
     // A sitting is bought separately (the pricing phase owns the product); until then only beta testers sit test exams.
@@ -120,7 +120,9 @@ export async function startSitting(ctx: RequestContext) {
   const open = (await e.b.repo.sittings(e.userId)).find((row) => isLive(row, e.now));
   if (open) refuse('sitting_in_progress', 'You already have an exam in progress.', 409, { sitting: open.id });
   const available = await availableSittings(e);
-  const chosen = available.refs.find((entry) => !entry.examKey || entry.examKey === exam.key);
+  // A retired exam is only for someone who already holds a sitting for exactly that exam.
+  if (exam.retired && !available.refs.some((entry) => entry.examKey === exam.key)) refuse('not_found', 'Exam not found.', 404);
+  const chosen = available.refs.find((entry) => (exam.retired ? entry.examKey === exam.key : !entry.examKey || entry.examKey === exam.key));
   const reference = chosen?.ref ?? (available.beta ? `beta:${e.userId}:${exam.key}:${e.now.getTime()}` : null);
   if (!reference) refuse('sitting_required', 'A certificate exam needs a sitting. Buy one on the plans page.', 402, { product: 'certificate_exam', exam: exam.key });
   const { row } = await e.b.repo.createSitting({ userId: e.userId, examKey: exam.key, entitlementRef: reference!, startedAt: e.now.toISOString(), deadlineAt: new Date(e.now.getTime() + exam.minutes * 60_000).toISOString() });

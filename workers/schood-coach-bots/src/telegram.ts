@@ -1,7 +1,7 @@
 import type { OutButton, OutMessage } from '../../../packages/coach-packs/src/wire.ts';
 
-// The Telegram Bot API, as the coach bots use it: send text, voice, polls and
-// chat actions, answer button taps, edit buttons, and fetch voice and photo files.
+// The Telegram Bot API, as the coach uses it: send text, polls and chat actions,
+// answer button taps, edit buttons, and fetch voice and photo files.
 // Messages from the function become Telegram calls here; nothing else is decided.
 
 export type Fetch = (input: Request | string | URL, init?: RequestInit) => Promise<Response>;
@@ -9,12 +9,10 @@ export interface TelegramResult<T = unknown> { ok: boolean; status: number; resu
 
 export function telegram(token: string, fetcher: Fetch) {
   const base = `https://api.telegram.org/bot${token}`;
-  async function call<T>(method: string, body: Record<string, unknown> | FormData): Promise<TelegramResult<T>> {
+  async function call<T>(method: string, body: Record<string, unknown>): Promise<TelegramResult<T>> {
     let response: Response;
     try {
-      response = body instanceof FormData
-        ? await fetcher(`${base}/${method}`, { method: 'POST', body })
-        : await fetcher(`${base}/${method}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      response = await fetcher(`${base}/${method}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     } catch {
       return { ok: false, status: 0, blocked: false, description: 'network' };
     }
@@ -66,13 +64,11 @@ export function splitHtml(html: string, max = 3900): string[] {
   return parts;
 }
 
-export interface SendReport { blocked: boolean; failed: boolean; voices: { cacheKey: string; fileId: string }[]; polls: { ref: string; pollId: string }[] }
+export interface SendReport { blocked: boolean; failed: boolean; polls: { ref: string; pollId: string }[] }
 
-const fromBase64 = (base64: string) => { const binary = atob(base64); const out = new Uint8Array(binary.length); for (let i = 0; i < binary.length; i++) out[i] = binary.charCodeAt(i); return out; };
-
-/** Sends the function's messages to one chat, in order; reports new voice file ids and poll ids. */
+/** Sends the function's messages to one chat, in order; reports the ids of new polls. */
 export async function sendAll(api: Telegram, chatId: string, messages: OutMessage[], appUrl: string): Promise<SendReport> {
-  const report: SendReport = { blocked: false, failed: false, voices: [], polls: [] };
+  const report: SendReport = { blocked: false, failed: false, polls: [] };
   for (const message of messages) {
     let result: TelegramResult<Record<string, unknown>>;
     if (message.kind === 'text') {
@@ -81,20 +77,6 @@ export async function sendAll(api: Telegram, chatId: string, messages: OutMessag
         result = await api.call('sendMessage', { chat_id: chatId, text: piece, parse_mode: 'HTML', disable_web_page_preview: true, ...(index === pieces.length - 1 ? { reply_markup: keyboard(message.buttons, appUrl) } : {}) });
         if (!result.ok) break;
       }
-    } else if (message.kind === 'voice') {
-      if (message.fileId) {
-        result = await api.call('sendVoice', { chat_id: chatId, voice: message.fileId, ...(message.caption ? { caption: message.caption, parse_mode: 'HTML' } : {}), reply_markup: keyboard(message.buttons, appUrl) });
-      } else if (message.audio) {
-        const form = new FormData();
-        form.append('chat_id', chatId);
-        form.append('voice', new Blob([fromBase64(message.audio) as BlobPart], { type: message.mime || 'audio/ogg' }), 'voice.ogg');
-        if (message.caption) { form.append('caption', message.caption); form.append('parse_mode', 'HTML'); }
-        const markup = keyboard(message.buttons, appUrl);
-        if (markup) form.append('reply_markup', JSON.stringify(markup));
-        result = await api.call('sendVoice', form);
-        const fileId = (result.result?.voice as { file_id?: string } | undefined)?.file_id;
-        if (result.ok && message.cacheKey && fileId) report.voices.push({ cacheKey: message.cacheKey, fileId });
-      } else continue;
     } else if (message.kind === 'poll') {
       result = await api.call('sendPoll', {
         chat_id: chatId, question: message.question.slice(0, 300), options: message.options.map((option) => ({ text: option.slice(0, 100) })),

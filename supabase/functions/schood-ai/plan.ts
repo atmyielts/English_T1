@@ -16,7 +16,7 @@ import type { CreditSource, HeldProducts, PlanState, RequestUser, Role, SchoodAI
 // centre owner, the rows alone decide.
 // Credits are kept per source (PlanState.sources): each plan, pass, seat and family place has its
 // own start, end and 30-day cycle, so one starting or ending never refills the others.
-// Areas add plan sources (Family children, coach passes, team seats) with registerPlanSource.
+// Areas add plan sources (Family children) with registerPlanSource.
 // The launch switch (`launched`, the pricing phase): until the owner switches plans on, only
 // beta testers have AI, whatever products anyone holds; after, plans apply to everyone and
 // the beta allowlist is optional.

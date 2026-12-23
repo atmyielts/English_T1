@@ -135,7 +135,7 @@ export const CORE_NAV: (NavEntry & { audiences?: Audience[]; adminOnly?: boolean
   { id: 'settings', path: '/settings', label: 'nav.settings', icon: Settings, group: 'core' },
   { id: 'admin', path: '/admin', label: 'nav.admin', icon: ShieldCheck, group: 'core', adminOnly: true },
 ];
-const GROUP_ORDER = ['core', 'learner', 'parent', 'teacher', 'centre', 'coach'];
+const GROUP_ORDER = ['core', 'learner', 'parent', 'teacher', 'centre'];
 
 /** Grouped navigation for the current audience; locked area items still show (their page shows the plan gate). */
 export function NavGroups({ items }: { items: NavEntry[] }) {

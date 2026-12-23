@@ -4,10 +4,10 @@ import { pricingRoutes } from './routes.ts';
 import { pricingStore } from './store.ts';
 
 // Selling Schood AI (phase 5): what is on sale and at what price, fulfilment of what
-// people paid for (credit packs, L18 gift codes, E12 sittings, Coach Team orders) and
+// people paid for (credit packs, L18 gift codes, E12 sittings) and
 // the launch switch. Buying itself goes through the platform's checkout (Click →
 // payments → entitlements), which this area does not change; plans (Plus, Family,
-// Teacher, coach passes) reach people through core's plan resolution from their
+// Teacher) reach people through core's plan resolution from their
 // entitlements. The certificate sittings and the annual offer reach engage through
 // seams/pricing-engage.ts. See docs/product/44_SCHOOD_AI.md and the two CONTRACT.md files.
 

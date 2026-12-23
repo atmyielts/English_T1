@@ -19,6 +19,8 @@ export interface Me extends CreditTermsView {
   ai: { enabled: boolean; switches: Record<string, boolean> };
   specialists: SpecialistView[];
   limits: { message_chars: number };
+  /** Schood Coach is open to this person (its bot is set up and the server setting lets them in). */
+  coach_open?: boolean;
   /** Names of the context sources areas registered (kind → label, in the request language). */
   context_labels?: Record<string, string>;
 }

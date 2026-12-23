@@ -1,5 +1,4 @@
 import { equal, fixture, ID, ok, PRODUCT, START, USERS } from './fixture.test.ts';
-import { createMemoryCoachStore } from './coach/store-memory.ts';
 import { createMemoryLearnerStore } from './learner/store.ts';
 import { createMemoryRepository } from './memory-repository.ts';
 import { createPlanResolver } from './plan.ts';
@@ -153,27 +152,6 @@ Deno.test('admin settings: a save never changes the launch switch; the page can 
   equal((await patch({ 'pricing.launch': true })).launched, false, 'and it cannot be switched on here');
 });
 
-Deno.test('seats: a return keeps the join date; twice as many different people as seats in 30 days', async () => {
-  let clock = START;
-  const { store } = createMemoryCoachStore({ now: () => clock });
-  const team = await store.createTeam({ name: 'Sales', managerId: null, packs: ['ielts'], seats: 5, validUntil: iso(300), source: 'test', createdBy: ID.admin });
-  await store.createInvite({ code: 'CODE', teamId: team.id, createdBy: ID.admin, expiresAt: iso(300), maxUses: 500 });
-  const join = (person: string) => store.joinTeam('CODE', person, clock.toISOString());
-  const first = await join('p0');
-  clock = new Date(iso(1));
-  await store.removeTeamMember(team.id, 'p0');
-  equal((await join('p0')).joinedAt, first.joinedAt);
-  for (let n = 1; n < 10; n++) { if (n > 4) await store.removeTeamMember(team.id, `p${n - 5}`); await join(`p${n}`); }
-  await store.removeTeamMember(team.id, 'p9');
-  let refused = '';
-  try { await join('p10'); } catch (cause) { refused = (cause as Error).message; }
-  equal(refused, 'team_rotation_limit');
-  equal((await join('p9')).status, 'active', 'somebody who had a seat may return');
-  await store.removeTeamMember(team.id, 'p9');
-  clock = new Date(iso(32));
-  equal((await join('p10')).status, 'active', 'and later there is room again');
-});
-
 Deno.test('family: the same limit for children, and one credit source for a child however often they are linked', async () => {
   const links = createMemoryLearnerStore({}, () => START);
   const invite = async (n: number, day: number) => links.familyInvite({ workspaceId: 'w', parentId: 'parent', label: 'Kid', hash: `h${n}`, hint: 'AB', expiresAt: iso(90), consentVersion: 'v1', now: iso(day), limit: 3 });
@@ -188,7 +166,7 @@ Deno.test('family: the same limit for children, and one credit source for a chil
   equal((await links.familyAccept('h7', 'c7', iso(33), 3)).ok, true, 'later there is room again');
 });
 
-Deno.test('family and team routes: leaving and coming back grants nothing new', async () => {
+Deno.test('family routes: leaving and coming back grants nothing new', async () => {
   const FAMILY = '00000000-0000-4000-8000-0000000000f1', KID = '00000000-0000-4000-8000-0000000000f2';
   const f = fixture({ users: {
     'tok-mum': { id: FAMILY, email: 'mum@example.com', products: [PRODUCT.family], productStarts: { [PRODUCT.family]: iso(-3) }, productEnds: { [PRODUCT.family]: iso(27) } }, 'tok-kid': { id: KID, email: 'kid@example.com' },

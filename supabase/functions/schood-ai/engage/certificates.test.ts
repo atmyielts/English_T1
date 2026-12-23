@@ -8,16 +8,17 @@ import { engageFixture } from './test-helpers.ts';
 
 const STREAM = '6f0e6c38-7b7e-4bd2-9f53-2f3d0a1c9b11';
 const correct = (key: string) => Object.fromEntries(examByKey(key)!.items.map((item) => [item.id, item.answer]));
+const marks = (value: number) => Object.fromEntries(examByKey('speaking_b1')!.rubric.map((criterion) => [criterion.id, value]));
 const REPLY = 'I understand, price matters. May I ask what a slow queue costs you at lunchtime? Many owners find that serving faster pays for the app in a week. Could we try it free for fourteen days in your café, and look at the numbers together on Friday at four? If it does not help, you pay nothing and I will remove it myself.';
 
 Deno.test('E12: a sitting needs a purchase or beta access; consent first', async () => {
   const f = engageFixture();
   const list = (await f.get('certificates')).body;
-  equal(list.exams.map((exam: { key: string }) => exam.key), ['speaking_b1', 'speaking_b2', 'sales_l1', 'sales_l2']);
+  equal(list.exams.map((exam: { key: string }) => exam.key), ['speaking_b1', 'speaking_b2']);
   // The pricing phase sells sittings (seams/pricing-engage.ts); this learner has bought none.
   equal([list.available.sittings, list.available.for_sale], [0, true], 'sold by the pricing phase, none bought');
-  equal((await f.post('sitting-start', { exam: 'sales_l1', consent: false, display_name: 'Dilnoza Karimova' })).body.code, 'consent_required');
-  const refused = await f.post('sitting-start', { exam: 'sales_l1', consent: true, display_name: 'Dilnoza Karimova' });
+  equal((await f.post('sitting-start', { exam: 'speaking_b1', consent: false, display_name: 'Dilnoza Karimova' })).body.code, 'consent_required');
+  const refused = await f.post('sitting-start', { exam: 'speaking_b1', consent: true, display_name: 'Dilnoza Karimova' });
   equal([refused.status, refused.body.code, refused.body.product], [402, 'sitting_required', 'certificate_exam']);
 });
 
@@ -27,6 +28,7 @@ Deno.test('E12: nothing is on sale while the launch switch is off', async () => 
   equal((await f.get('certificates', 'tok-beta')).body.available.for_sale, false, 'for a beta tester too');
   await f.memory.repository.updateSettings({ features: { 'pricing.launch': true } }, ID.admin);
   equal((await f.get('certificates')).body.available.for_sale, true);
+  equal((await f.post('sitting-start', { exam: 'sales_l1', consent: true, display_name: 'Dilnoza Karimova' })).body.code, 'not_found', 'the Sales exams are retired');
 });
 
 Deno.test('E12: one purchased sitting is one sitting', async () => {
@@ -36,9 +38,10 @@ Deno.test('E12: one purchased sitting is one sitting', async () => {
     const f = engageFixture();
     equal((await f.get('certificates')).body.available.sittings, 1);
     const started = await f.post('sitting-start', { exam: 'sales_l1', consent: true, display_name: 'Dilnoza Karimova' });
-    equal(started.status, 200);
+    equal(started.status, 200, 'also for an exam that is retired now: it was bought for exactly that one');
+    equal((await f.post('sitting-answers', { sitting: started.body.sitting.id, answers: correct('sales_l1'), writing: { t1: REPLY } })).status, 200);
     await f.post('sitting-submit', { sitting: started.body.sitting.id });
-    equal((await f.post('sitting-start', { exam: 'sales_l1', consent: true, display_name: 'Dilnoza Karimova' })).body.code, 'sitting_required', 'the purchase is used');
+    equal((await f.post('sitting-start', { exam: 'sales_l1', consent: true, display_name: 'Dilnoza Karimova' })).body.code, 'not_found', 'the purchase is used');
   } finally {
     // Back to the real source, which the pricing area registers at load.
     resetSittingSource();
@@ -48,12 +51,12 @@ Deno.test('E12: one purchased sitting is one sitting', async () => {
 
 Deno.test('E12: Proctor Lite signals, human review, a certificate with a QR code, revocation', async () => {
   const f = engageFixture();
-  const start = await f.post('sitting-start', { exam: 'sales_l1', consent: true, display_name: 'Beta Tester' }, 'tok-beta');
+  const start = await f.post('sitting-start', { exam: 'speaking_b1', consent: true, display_name: 'Beta Tester' }, 'tok-beta');
   equal(start.status, 200, JSON.stringify(start.body));
   const sitting = start.body.sitting;
   ok(sitting.items.every((item: Record<string, unknown>) => !('answer' in item)), 'no keys are sent');
   equal([sitting.policy.schema_version, sitting.policy.mode, sitting.policy.camera], ['proctor.policy.v1', 'browser', false]);
-  equal((await f.post('sitting-start', { exam: 'sales_l2', consent: true, display_name: 'Beta Tester' }, 'tok-beta')).body.code, 'sitting_in_progress');
+  equal((await f.post('sitting-start', { exam: 'speaking_b2', consent: true, display_name: 'Beta Tester' }, 'tok-beta')).body.code, 'sitting_in_progress');
 
   // The Proctor Lite runtime's protocol: candidate state, heartbeat, events.append, notice.acknowledge.
   const state = (await f.get('sitting-proctor', 'tok-beta', { id: sitting.id })).body;
@@ -69,23 +72,23 @@ Deno.test('E12: Proctor Lite signals, human review, a certificate with a QR code
   equal((await f.get('sitting-proctor', 'tok-beta', { id: sitting.id })).body.notices[0].acknowledged, true);
   equal((await f.get('sitting-proctor', 'tok-plus', { id: sitting.id })).status, 404, 'nobody else can read it');
 
-  await f.post('sitting-answers', { sitting: sitting.id, answers: correct('sales_l1'), writing: { t1: REPLY } }, 'tok-beta');
+  await f.post('sitting-answers', { sitting: sitting.id, answers: correct('speaking_b1') }, 'tok-beta');
   const submitted = (await f.post('sitting-submit', { sitting: sitting.id }, 'tok-beta')).body.sitting;
   equal([submitted.status, submitted.auto_score, submitted.auto_total], ['submitted', 10, 10]);
 
   equal((await f.get('review-queue', 'tok-beta')).body.code, 'admin_required');
   const queue = (await f.get('review-queue', 'tok-admin')).body.queue;
   equal(queue.length, 1);
-  equal([queue[0].integrity.focus_loss, queue[0].integrity.tab_hidden, queue[0].tasks[0].text], [2, 2, REPLY]);
+  equal([queue[0].integrity.focus_loss, queue[0].integrity.tab_hidden, queue[0].tasks.length], [2, 2, 3]);
   ok(!JSON.stringify(queue).includes(ID.beta), 'the reviewer sees the name to print, not the account');
-  const rubric = { listening: 3, discovery: 3, value: 3, objection: 3, next_step: 3 };
+  const rubric = marks(3);
   const decided = (await f.post('review-decide', { sitting: sitting.id, rubric, integrity: 'clear' }, 'tok-admin')).body;
   equal(decided.status, 'passed');
   ok(/^https:\/\/ai\.schood\.online\/verify\/[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4}$/.test(decided.certificate.verify_url), decided.certificate.verify_url);
   equal((await f.post('review-decide', { sitting: sitting.id, rubric, integrity: 'clear' }, 'tok-admin')).body.code, 'already_decided');
 
   const verified = (await f.get('verify', 'tok-outsider', { code: decided.certificate.code.toLowerCase() })).body.certificate;
-  equal([verified.status, verified.display_name, verified.level, verified.proctored], ['valid', 'Beta Tester', 'Level 1', true]);
+  equal([verified.status, verified.display_name, verified.level, verified.proctored], ['valid', 'Beta Tester', 'B1', true]);
   ok(!JSON.stringify(verified).includes(ID.beta), 'the check shows only what the certificate states');
   const scanned = await f.json('GET', 'engage/verify', { token: null, query: { code: decided.certificate.code } });
   equal([scanned.status, scanned.body.certificate.status], [200, 'valid'], 'the QR check works without signing in');
@@ -104,16 +107,16 @@ Deno.test('E12: Proctor Lite signals, human review, a certificate with a QR code
 
 Deno.test('E12: a confirmed integrity finding voids the sitting; reviewers never mark their own; time runs out on its own', async () => {
   const f = engageFixture();
-  const own = (await f.post('sitting-start', { exam: 'sales_l2', consent: true, display_name: 'Admin Person' }, 'tok-admin')).body.sitting;
+  const own = (await f.post('sitting-start', { exam: 'speaking_b2', consent: true, display_name: 'Admin Person' }, 'tok-admin')).body.sitting;
   await f.post('sitting-submit', { sitting: own.id }, 'tok-admin');
-  equal((await f.post('review-decide', { sitting: own.id, rubric: { listening: 4, discovery: 4, value: 4, objection: 4, next_step: 4 }, integrity: 'clear' }, 'tok-admin')).body.code, 'reviewer_conflict');
+  equal((await f.post('review-decide', { sitting: own.id, rubric: marks(4), integrity: 'clear' }, 'tok-admin')).body.code, 'reviewer_conflict');
 
-  const other = (await f.post('sitting-start', { exam: 'sales_l1', consent: true, display_name: 'Beta Tester' }, 'tok-beta')).body.sitting;
-  await f.post('sitting-answers', { sitting: other.id, answers: correct('sales_l1') }, 'tok-beta');
+  const other = (await f.post('sitting-start', { exam: 'speaking_b1', consent: true, display_name: 'Beta Tester' }, 'tok-beta')).body.sitting;
+  await f.post('sitting-answers', { sitting: other.id, answers: correct('speaking_b1') }, 'tok-beta');
   f.advance(40 * 60_000);
   const late = (await f.get('sitting', 'tok-beta', { id: other.id })).body.sitting;
   equal(late.status, 'submitted', 'after the deadline what was saved is submitted');
-  const voided = (await f.post('review-decide', { sitting: other.id, rubric: { listening: 4, discovery: 4, value: 4, objection: 4, next_step: 4 }, integrity: 'confirmed', note: 'Second person answering' }, 'tok-admin')).body;
+  const voided = (await f.post('review-decide', { sitting: other.id, rubric: marks(4), integrity: 'confirmed', note: 'Second person answering' }, 'tok-admin')).body;
   equal([voided.status, voided.certificate], ['voided', null]);
 });
 

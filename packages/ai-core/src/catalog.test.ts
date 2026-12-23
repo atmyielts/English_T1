@@ -1,5 +1,5 @@
-import { AI_PLANS, AI_PRODUCTS, COACH_FEATURES, COACH_PASS_PRODUCT_IDS, FULFILLED_KINDS, isLaunched, LAUNCH_SWITCH, PLAN_PRODUCT_IDS, planById, planBySlug, planProductIds, productById, productOfPlan } from './catalog.ts';
-import { FEATURES, PLAN_CODES } from './plans.ts';
+import { AI_PLANS, AI_PRODUCTS, COACH_FEATURES, COACH_PASS_PRODUCT_IDS, FULFILLED_KINDS, isLaunched, LAUNCH_SWITCH, PLAN_PRODUCT_IDS, planById, planBySlug, planProductIds, productById, productOfPlan, SOLD_PLANS } from './catalog.ts';
+import { PLAN_CODES } from './plans.ts';
 
 // The catalogue the pricing migration seeds (20261030500000_schood_ai_pricing.sql, whose
 // integration test checks the same numbers in the database).
@@ -77,13 +77,14 @@ Deno.test('catalog: the doc\'s prices in UZS', () => {
   equal(planBySlug('schood-ai-gift-credits-10000')!.amount, planBySlug('schood-ai-credits-10000')!.amount);
 });
 
-Deno.test('catalog: plans, coaches and channels line up with the plan matrix', () => {
+Deno.test('catalog: plans and channels line up with the plan matrix', () => {
   // Every personal and centre plan has a product; Enterprise is a contract.
   equal(Object.keys(PLAN_PRODUCT_IDS).sort(), PLAN_CODES.filter((plan) => plan !== 'enterprise').sort());
   for (const [plan, id] of Object.entries(PLAN_PRODUCT_IDS)) equal(productById(id)?.plan, plan);
-  for (const coach of COACH_FEATURES) { ok(FEATURES[coach], `${coach} is a feature`); equal(productById(COACH_PASS_PRODUCT_IDS[coach])?.coach, coach); }
-  // Plus and Plus Family include the six coach passes.
-  for (const slug of ['schood-ai-plus', 'schood-ai-family']) equal([...(AI_PRODUCTS.find((product) => product.slug === slug)!.bundle ?? [])].sort(), Object.values(COACH_PASS_PRODUCT_IDS).sort(), slug);
+  // The retired coaches: known, so an old payment can be read, and never sold.
+  for (const coach of COACH_FEATURES) equal([productById(COACH_PASS_PRODUCT_IDS[coach])?.coach, productById(COACH_PASS_PRODUCT_IDS[coach])?.retired], [coach, true]);
+  equal(AI_PLANS.filter((plan) => plan.retired).map((plan) => plan.kind), [...Array(6).fill('coach_pass'), ...Array(3).fill('coach_team')]);
+  equal([SOLD_PLANS.length, SOLD_PLANS.some((plan) => plan.retired || productOfPlan(plan).retired)], [19, false]);
   // Centre plans and add-ons are granted by support; everything else sells at checkout.
   equal(AI_PLANS.filter((plan) => plan.channel === 'request').map((plan) => plan.kind).sort(), ['centre_addon', 'centre_addon', 'plan', 'plan']);
   ok(AI_PLANS.filter((plan) => plan.channel === 'request').every((plan) => plan.plan === undefined || plan.plan === 'centre' || plan.plan === 'centre_pro'), 'only centre plans by request');

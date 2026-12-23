@@ -2,7 +2,7 @@
 #   powershell -ExecutionPolicy Bypass -File workers/schood-coach-bots/scripts/connect-one-coach.ps1
 # It asks for the BotFather token with hidden input and checks it (getMe). Then it stores the token
 # and a fresh webhook secret as Worker secrets (wrangler secret bulk), points the bot at
-# coach-bots.schood.online and sets its names, commands and menu button (setup-webhooks.ts any --apply),
+# coach-bots.schood.online and sets its names, commands and menu button (setup-webhooks.ts --apply),
 # and tells schood-ai which bot it is (SCHOOD_AI_ONE_COACH_BOT). The token is never printed or kept.
 # Who may use it is a separate setting (SCHOOD_AI_ONE_COACH_ACCESS, README.md); without it, testers only.
 $ErrorActionPreference = 'Stop'
@@ -48,7 +48,7 @@ try {
 
   Write-Host 'Connecting the bot to Telegram...'
   foreach ($name in $secrets.Keys) { Set-Item -Path "env:$name" -Value $secrets[$name] }
-  deno run --no-lock --allow-read --allow-net --allow-env scripts/setup-webhooks.ts any --apply
+  deno run --no-lock --allow-read --allow-net --allow-env scripts/setup-webhooks.ts --apply
   if ($LASTEXITCODE -ne 0) { throw 'setup-webhooks failed' }
   Write-Host "Done. Open https://t.me/$($me.result.username) and press Start."
 } finally {

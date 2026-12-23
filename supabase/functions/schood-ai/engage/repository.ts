@@ -159,7 +159,6 @@ export function createEngagePostgres(db: EngageDatabase): EngageRepository {
     },
     async xpSince(userId, since) { return (check<Row[]>(await db.from('ai_engage_xp').select('*').eq('user_id', userId).gte('day', since).limit(5000)) ?? []).map(xpRow); },
     events: (userId, since, until, limit = 2000) => events((query) => query.eq('user_id', userId).gte('created_at', since.toISOString()).lte('created_at', until.toISOString()), limit),
-    eventsByRef: (prefix, since, until, limit = 5000) => events((query) => query.eq('verified', true).like('ref', `${prefix.replace(/[%_\\]/g, '\\$&')}%`).gte('created_at', since.toISOString()).lte('created_at', until.toISOString()), limit),
     eventsOf: (userIds, since, until, limit = 5000) => userIds.length ? events((query) => query.in('user_id', [...new Set(userIds)]).eq('verified', true).gte('created_at', since.toISOString()).lte('created_at', until.toISOString()), limit) : Promise.resolve([]),
     async dayTotals(userIds, from, to) {
       if (!userIds.length) return [];

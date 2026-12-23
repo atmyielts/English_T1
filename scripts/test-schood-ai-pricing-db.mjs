@@ -34,6 +34,8 @@ const pricing = pricingFiles.map((name) => read(`supabase/migrations/${name}`)).
 const coach = all.filter((name) => /^20261030[67]\d{5}_.*\.sql$/.test(name)).map((name) => read(`supabase/migrations/${name}`)).join('\n');
 // Credits per source: applied after pricing, as in the release, and changes none of its results.
 const sources = read('supabase/migrations/20261217090000_schood_ai_credit_sources.sql');
+// The subject coaches retired: their passes and Coach Team stay off sale whatever the switch does.
+const retire = read('supabase/migrations/20261228110000_retire_subject_coaches.sql');
 const integration = read('supabase/tests/schood-ai-pricing.integration.sql');
 // Refunds: after it, with people of its own.
 const refunds = read('supabase/tests/schood-ai-pricing-refunds.integration.sql');
@@ -42,7 +44,7 @@ const PLUS_30 = `md5('schood-plan:schood-ai-plus-30')::uuid`;
 
 // --- What orders pay out in credits, through the real SQL ------------------------------
 const T0 = Date.parse('2027-01-01T00:00:00Z'), at = (day) => new Date(T0 + day * 86_400_000).toISOString();
-const SEAT_MONTH = 6 * 1200; // six coaches at COACH_FAIR_USE_CREDITS
+const SEAT_MONTH = 6 * 1200; // six coaches at 1,200 credits each, as the seats were sold
 async function payouts(db) {
   const value = async (sql, params) => Object.values((await db.query(sql, params)).rows[0])[0];
   const person = async () => {
@@ -190,6 +192,41 @@ async function integrate(order) {
   } finally {
     await db.close();
   }
+}
+
+{
+  const db = new PGlite();
+  try {
+    for (const sql of [fixture, core, coach, pricing, sources]) await db.exec(sql);
+    const rows = async (sql) => (await db.query(sql)).rows;
+    const RETIRED = `p.metadata->>'slug' like 'schood-coach-%'`;
+    const state = async () => (await rows(`select p.status, count(*)::int as n from public.products p where ${RETIRED} group by 1 order by 1`)).map((row) => [row.status, row.n]);
+    const live = async () => (await rows(`select p.metadata->>'slug' as slug from public.plans pl join public.products p on p.id = pl.product_id where pl.is_active and p.metadata->>'service' = 'schood-ai' order by 1`)).map((row) => row.slug);
+    const kept = async () => JSON.stringify(await rows(`select pl.id, pl.amount, pl.currency, pl.duration_days, pl.name from public.plans pl join public.products p on p.id = pl.product_id where p.metadata->>'service' = 'schood-ai' order by pl.id`));
+    const others = async () => JSON.stringify(await rows(`select p.id, p.status, p.metadata, pl.id as plan, pl.is_active, pl.metadata as plan_metadata from public.products p left join public.plans pl on pl.product_id = p.id where not (${RETIRED}) order by 1, 4`));
+    // Worst case: everything is on sale when the migration arrives.
+    await db.exec('select public.ai_pricing_launch(true);');
+    assert.ok((await live()).some((slug) => slug.startsWith('schood-coach-')), 'the passes were on sale');
+    const before = await kept(), untouched = await others(), functionBefore = (await rows(`select prosrc from pg_proc where proname = 'ai_pricing_launch'`))[0].prosrc;
+    await db.exec(retire); await db.exec(retire);
+    assert.equal(await others(), untouched, 'no other product or plan is touched');
+    assert.equal(await kept(), before, 'no row deleted, no price changed');
+    assert.equal((await rows(`select prosrc from pg_proc where proname = 'ai_pricing_launch'`))[0].prosrc, functionBefore);
+    for (const step of ['select 1', 'select public.ai_pricing_launch(false)', 'select public.ai_pricing_launch(true)', 'select public.ai_pricing_launch(true)', 'select public.ai_pricing_launch(false)', 'select public.ai_pricing_launch(true)']) {
+      await db.exec(step);
+      assert.deepEqual(await state(), [['archived', 7]], step);
+      assert.ok(!(await live()).some((slug) => slug.startsWith('schood-coach-')), `${step}: nothing of theirs is on sale`);
+    }
+    assert.ok((await live()).includes('schood-ai-plus'), 'the rest is on sale after the switch');
+    // And when sales were never on.
+    const fresh = new PGlite();
+    try {
+      for (const sql of [fixture, core, coach, pricing, sources, retire, 'select public.ai_pricing_launch(true);']) await fresh.exec(sql);
+      assert.equal(Number((await fresh.query(`select count(*) as n from public.plans pl join public.products p on p.id = pl.product_id where ${RETIRED} and pl.is_active`)).rows[0].n), 0);
+      assert.equal(Number((await fresh.query(`select count(*) as n from public.plans where metadata->>'service' = 'schood-ai' and is_active`)).rows[0].n), 15, 'the other self-serve plans');
+    } finally { await fresh.close(); }
+    console.log('Retired subject coaches (20261228110000): applies twice, seven products archived, their plans off whatever ai_pricing_launch does, nothing deleted, no price and no other product changed.');
+  } finally { await db.close(); }
 }
 
 // --- 2. Docker Postgres ------------------------------------------------------------

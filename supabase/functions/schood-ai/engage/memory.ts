@@ -175,7 +175,6 @@ export function createEngageMemory(options: { core: SchoodAIRepository; now: () 
     totalXp: (userId) => Promise.resolve(xp.filter((row) => row.userId === userId).reduce((sum, row) => sum + row.xp, 0)),
     xpSince: (userId, since) => Promise.resolve(clone(xp.filter((row) => row.userId === userId && row.day >= since))),
     events: async (userId, since, until, limit = 2000) => (await sync(userId), clone(eventLog.filter((event) => event.userId === userId && Date.parse(event.createdAt) >= since.getTime() && Date.parse(event.createdAt) <= until.getTime()).slice(-limit))),
-    eventsByRef: async (prefix, since, until, limit = 5000) => (await syncAll([...known, ...profiles.keys()]), clone(eventLog.filter((event) => event.verified && (event.ref ?? '').startsWith(prefix) && Date.parse(event.createdAt) >= since.getTime() && Date.parse(event.createdAt) <= until.getTime()).slice(-limit))),
     eventsOf: async (userIds, since, until, limit = 5000) => (await syncAll(userIds), clone(verifiedIn(new Set(userIds), since, until).slice(-limit))),
     dayTotals(userIds, from, to) {
       const set = new Set(userIds);

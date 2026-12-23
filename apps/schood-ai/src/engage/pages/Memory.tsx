@@ -7,7 +7,7 @@ import { EngageError, Loaded, Page, selectClass } from '../ui.tsx';
 
 // /progress/coach (E9): what the coach remembers. Dated goals (an exam, an interview)
 // with check-ins before and after, the weak spot from the last three weeks, and the
-// journeys in progress. Every coach and tutor chat reads the same facts as context.
+// journeys in progress. The tutor reads the same facts as context.
 
 interface MemoryView { dates: DateItem[]; past: DateItem[]; weak_spot: string | null; streak: number; active_days_last_21: number; journeys: { journey: string; chapter: number }[] }
 const KINDS = ['exam', 'interview', 'presentation', 'deadline', 'other'] as const;

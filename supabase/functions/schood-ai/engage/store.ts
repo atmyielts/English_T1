@@ -38,8 +38,6 @@ export interface EngageRepository {
   xpSince(userId: string, since: string): Promise<XpRow[]>;
   /** Learning events of a person from `since` up to and including `until`, oldest first (verified and not). */
   events(userId: string, since: Date, until: Date, limit?: number): Promise<EventRow[]>;
-  /** Verified events whose ref starts with a prefix (the national mock), across people. */
-  eventsByRef(prefix: string, since: Date, until: Date, limit?: number): Promise<EventRow[]>;
   /** Verified events of several people (squads, tournaments). */
   eventsOf(userIds: string[], since: Date, until: Date, limit?: number): Promise<EventRow[]>;
   /** Verified minutes and XP per person in a range of local days (squad goals, parent usage). */

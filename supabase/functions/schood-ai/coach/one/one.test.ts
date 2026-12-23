@@ -261,9 +261,9 @@ Deno.test('without a token the bot is silent, and the secret is checked', async 
   equal((await t.s.send('any', { message: {} }, 'wrong')).status, 401, 'a wrong secret');
   const { createWorker } = await import('../../../../../workers/schood-coach-bots/src/worker.ts');
   const calls: string[] = [];
-  const bare = createWorker({ env: { APP_URL: '', SUPABASE_URL: 'https://x.invalid', SCHOOD_AI_SERVICE_SECRET: SECRET }, packs: new Map(), fetch: (input) => { calls.push(String(input)); return Promise.resolve(new Response('{}')); } });
+  const bare = createWorker({ env: { APP_URL: '', SUPABASE_URL: 'https://x.invalid', SCHOOD_AI_SERVICE_SECRET: SECRET }, fetch: (input) => { calls.push(String(input)); return Promise.resolve(new Response('{}')); } });
   equal((await bare.fetch(new Request('https://coach-bots.schood.online/tg/any', { method: 'POST', body: '{}' }))).status, 404, 'not found');
-  equal([calls.length, (await (await bare.fetch(new Request('https://coach-bots.schood.online/health'))).json()).coaches], [0, []], 'nothing sent');
+  equal([calls.length, (await (await bare.fetch(new Request('https://coach-bots.schood.online/health'))).json()).coach], [0, false], 'nothing sent');
 });
 
 Deno.test('the pieces: sums, numbers, plans, reading a drifting answer, formatting', () => {
@@ -283,4 +283,18 @@ Deno.test('the pieces: sums, numbers, plans, reading a drifting answer, formatti
   const big = readState({ subjects: Array.from({ length: 5 }, (_, i) => ({ ...newSubject({ title: `Т${i}`, steps: PLAN }, new Date()), notes: Array.from({ length: 8 }, (_, n) => `${n}${'ы'.repeat(159)}`), points: Array.from({ length: 12 }, (_, n) => ({ step: 0, text: `${n}${'ы'.repeat(199)}` })) })) });
   ok(new TextEncoder().encode(JSON.stringify(fitState(big))).length < 60_000, 'fits the column');
   ok(anySay('uz', 'start').length > 0, 'texts');
+});
+
+Deno.test('the coach shows in the app only to people its setting lets in', async () => {
+  const shown = async (access: string) => {
+    const t = await start({ access: parseAccess(access) });
+    const of = async (token: string) => (await t.s.f.json('GET', 'core/me', { token })).body.coach_open as boolean;
+    return [await of('tok-beta'), await of('tok-plus'), await of('tok-free')];
+  };
+  equal(await shown('testers'), [true, false, false], 'testers only, whatever plan somebody holds');
+  equal(await shown('plans'), [true, true, false], 'plan holders (a tester has every plan)');
+  equal(await shown('everyone:5'), [true, true, true]);
+  const off = await start({ access: parseAccess('everyone:5') });
+  off.s.runtime.config.bot = { id: null, username: null };
+  equal((await off.s.f.json('GET', 'core/me', { token: 'tok-beta' })).body.coach_open, false, 'no bot yet: nothing to show');
 });

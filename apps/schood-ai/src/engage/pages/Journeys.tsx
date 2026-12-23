@@ -7,10 +7,10 @@ import { EngageError, Loaded, Meter, Notice, Page } from '../ui.tsx';
 
 // /journeys and /journeys/:key (E1): multi-month programmes with weekly chapters and
 // a graduation. A chapter closes when its tracked tasks are done through verified
-// practice with the coaches, the learner tools or the stories; Schood practice links
+// practice with the learner tools or the stories; Schood practice links
 // are recommendations and never block a chapter.
 
-interface JourneyCard { key: string; title: string; lead: string; weeks: number; coach: string; level: string; goal: string }
+interface JourneyCard { key: string; title: string; lead: string; weeks: number; level: string; goal: string }
 interface JourneyDetail { journey: JourneyCard & { chapters: { week: number; title: string; focus: string; tasks: number }[]; graduation: { title: string; lead: string; certificate: string | null } }; mine: JourneyMine | null; offer: Offer | null }
 
 function TaskList({ tasks }: { tasks: Task[] }) {

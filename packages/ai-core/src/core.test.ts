@@ -58,10 +58,10 @@ Deno.test('no plan means no AI; plans unlock exactly their features', () => {
   equal(centre(['centre'], 'student', 'T1'), { allowed: false, reason: 'role_required', roles: ['owner', 'admin', 'teacher'] });
   equal(centre(['plus'], 'student', 'L1').allowed, false, 'a personal plan does nothing in a centre workspace');
   equal(centre(['centre'], 'parent', 'P1').allowed, true);
-  equal(personal(['family'], 'B4').allowed, true, 'coaches come with Plus Family');
-  equal(personal([], 'B1'), { allowed: false, reason: 'plan_required', plans: ['plus', 'family'] });
-  equal(featureAccess('B4', { plans: [], workspaceKind: 'personal', role: 'owner', grants: ['B4'] }).allowed, true, 'a coach pass grants one coach');
-  equal(featureAccess('B1', { plans: [], workspaceKind: 'personal', role: 'owner', grants: ['B4'] }).allowed, false, 'and only that coach');
+  equal(personal(['family'], 'E1').allowed, true, 'the habit layer comes with Plus Family');
+  equal(personal([], 'E1'), { allowed: false, reason: 'plan_required', plans: ['plus', 'family'] });
+  equal(featureAccess('L3', { plans: [], workspaceKind: 'personal', role: 'owner', grants: ['L3'] }).allowed, true, 'a grant opens one feature');
+  equal(featureAccess('L4', { plans: [], workspaceKind: 'personal', role: 'owner', grants: ['L3'] }).allowed, false, 'and only that one');
   equal(featureAccess('C10', { plans: [], workspaceKind: 'centre', role: 'owner', beta: true }).allowed, true, 'beta unlocks plans');
   equal(featureAccess('C10', { plans: [], workspaceKind: 'centre', role: 'student', beta: true }).allowed, false, 'beta keeps roles');
   equal(featureAccess('X9', { plans: ['plus'], workspaceKind: 'personal', role: 'owner' }), { allowed: false, reason: 'unknown_feature' });

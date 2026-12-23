@@ -1,5 +1,7 @@
 import { cleanSwitches, featureAccess, isCreditKey, MANAGER_ROLES, quoteCredits, STAFF_ROLES } from '../../../../packages/ai-core/src/mod.ts';
 import { switchesOf } from '../ai.ts';
+import { LESSON_KEY, openTo } from '../coach/one/access.ts';
+import { coachServices } from '../coach/runtime.ts';
 import { contextLabels, selfViewKinds } from '../context.ts';
 import { bool, integer, isUuid, jsonObject, oneOf, optionalText, record, stringList, text, uuid } from '../input.ts';
 import { generationApproval, notifyKinds } from '../registries.ts';
@@ -22,6 +24,7 @@ export async function me(ctx: RequestContext) {
   ]);
   const balance = await ctx.repo.creditBalance(access.workspace.id, plan.sources);
   const decide = (feature: string) => featureAccess(feature, { plans: plan.plans, workspaceKind: access.workspace.kind, role: access.role, beta: plan.beta, grants: plan.features });
+  const coach = ctx.store(coachServices).config;
   return {
     user: { id: ctx.user.id, email: ctx.user.email, name: profile?.name ?? null, is_schood_admin: admin },
     workspace: workspaceView(access.workspace, access.role),
@@ -36,6 +39,7 @@ export async function me(ctx: RequestContext) {
       credits: quoteCredits(specialist.creditKey).credits, available: decide(quoteCredits(specialist.creditKey).feature).allowed,
       suggestions: specialist.suggestions[ctx.locale] ?? [], custom: specialist.custom,
     })),
+    coach_open: !!coach.bot.username && openTo(coach.oneAccess, { beta: plan.beta, tutor: decide(quoteCredits(LESSON_KEY).feature).allowed }),
     limits: { message_chars: MAX_MESSAGE_CHARS },
     // Names of the context sources areas registered, for "Used: …" under answers.
     context_labels: contextLabels(ctx.locale),

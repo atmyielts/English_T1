@@ -42,5 +42,5 @@ export function sourceNameKey(key: string): string {
   const [kind, rest = ''] = key.split(':');
   if (kind === 'plan' && rest) return `plans.${rest}.name`;
   if (kind === 'family') return 'plans.family.name';
-  return ['coach-pass', 'coach-team', 'beta'].includes(kind) ? `credits.source.${kind}` : 'credits.source.other';
+  return kind === 'beta' ? 'credits.source.beta' : 'credits.source.other';
 }

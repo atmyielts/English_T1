@@ -1,9 +1,7 @@
 import { escapeHtml, fill } from './text.ts';
 import type { Locale } from './types.ts';
 
-// Schood Coach: the one coach that teaches anything the learner asks for. It is not a
-// CoachPack (no placement test, rubric, menu or level scale), so it is kept out of
-// PACK_SOURCES and copy.ts. This file is what the Telegram worker, the setup script and
+// Schood Coach: the one coach that teaches anything the learner asks for. This file is what the Telegram worker, the setup script and
 // the function share: its id, its public profile and every fixed text. The Uzbek and
 // Russian are written from the meaning, not translated line by line.
 
