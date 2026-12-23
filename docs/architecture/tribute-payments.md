@@ -29,3 +29,8 @@ Amounts are in the smallest unit (299 = 2.99) and `payments.metadata.amount_unit
 
 ## Switching it off
 One plan: `update tribute_products set is_active = false where …`. All of it: remove the secret `TRIBUTE_API_KEY`; note that payments already under way are then refused with 503, and Tribute retries them for about a day.
+
+## What people are told
+Checkout and the pricing page name both ways to pay. @schoodonlinebot answers `/pay` with the same facts and links to the website; it sells nothing itself. Say only what can be checked: Tribute has Telegram's verified badge, and Schood never receives card details. No promises about safety on Tribute's behalf.
+
+Tribute's guide says buyers pay a service fee on top of our price, smaller for larger amounts (wiki.tribute.tg, Fees). Checkout says so. The exact fee has not been seen yet.

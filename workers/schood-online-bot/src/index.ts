@@ -1,5 +1,6 @@
 /** @schoodonlinebot: focused student and academy acquisition journeys. */
 import { englishCheckMenuRow, routeEnglishCheck } from "./english-check.ts";
+import { payMessage } from "./pay.ts";
 
 export interface Env {
   TELEGRAM_BOT_TOKEN: string;
@@ -14,7 +15,7 @@ export interface Env {
 }
 
 type Button = { text: string; url?: string; callback_data?: string; web_app?: { url: string } };
-type Message = { chat?: { id?: number | string }; from?: { id?: number; first_name?: string; username?: string }; text?: string };
+type Message = { chat?: { id?: number | string }; from?: { id?: number; first_name?: string; username?: string; language_code?: string }; text?: string };
 type Callback = { id: string; from: { id: number; first_name?: string; username?: string }; data?: string; message?: { chat?: { id?: number | string } } };
 type ApiResult = Record<string, any>;
 
@@ -151,11 +152,15 @@ const handleMessage = async (env: Env, updateId: number, message: Message) => {
   );
   if (command === "/ielts") return start(env, updateId, message, "ielts_organic_telegram");
   if (command === "/academy") return start(env, updateId, message, "academy_organic_telegram");
+  if (command === "/pay") {
+    const pay = payMessage(env.SITE_URL, message.from?.language_code);
+    return send(env, chatId, pay.text, pay.rows);
+  }
   if (command === "/cancel") {
     const result = await edge(env, { action: "journey_step", bot_name: "schoodonlinebot", telegram_user_id: telegramUserId, step_action: "cancel", update_id: updateId });
     return renderStep(env, chatId, result);
   }
-  if (command === "/help") return send(env, chatId, "<b>Schood Telegram</b>\n\n/login — sign in with Telegram\n/signup — create an email-recoverable account\n/ielts — get a starter study plan\n/check — check my English (rough level and fixes)\n/academy — academy operations consultation\n/student — open private student work\n/cancel — stop the current journey", [[{ text: "Sign in to Schood", url: authUrl(env, 'signin') }], [{ text: "Private student bot", url: env.STUDENT_BOT_URL }]]);
+  if (command === "/help") return send(env, chatId, "<b>Schood Telegram</b>\n\n/login — sign in with Telegram\n/signup — create an email-recoverable account\n/ielts — get a starter study plan\n/check — check my English (rough level and fixes)\n/pay — how to pay for a plan\n/academy — academy operations consultation\n/student — open private student work\n/cancel — stop the current journey", [[{ text: "Sign in to Schood", url: authUrl(env, 'signin') }], [{ text: "Private student bot", url: env.STUDENT_BOT_URL }]]);
   if (command === "/student") return send(env, chatId, "Open your private student command center.", [[{ text: "Open student bot", url: env.STUDENT_BOT_URL }]]);
   if (!raw) return;
   try {

@@ -556,6 +556,8 @@ for (const [locale, title, pay] of [
     await tributePage(page, tributeOffer, locale);
     const box = page.getByRole('region', { name: title });
     await expect(box).toContainText('buyer@example.com');
+    await expect(box).toContainText(locale === 'uz' ? 'Schood uni ko‘rmaydi' : locale === 'ru' ? 'Schood их не видит' : 'Schood never sees it');
+    await expect(box).toContainText(locale === 'uz' ? 'o‘z komissiyasini' : locale === 'ru' ? 'свою комиссию' : 'its own fee');
     await expect(box.getByRole('link', { name: pay })).toHaveAttribute('href', 'https://web.tribute.tg/p/test');
     expect(await noHorizontalOverflow(page)).toBe(true);
     if (process.env.TRIBUTE_SHOTS) await box.screenshot({ path: `${process.env.TRIBUTE_SHOTS}/tribute-${locale}.png` });

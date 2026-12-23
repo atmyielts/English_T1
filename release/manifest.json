@@ -1,47 +1,34 @@
 {
   "schemaVersion": 1,
-  "releaseId": "tribute-second-provider",
+  "releaseId": "tribute-words",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
     "platform"
   ],
-  "migrations": [
-    "20261230090000_tribute_payments.sql"
-  ],
-  "edgeFunctions": [
-    "admin-analytics",
-    "tspay"
-  ],
+  "migrations": [],
+  "edgeFunctions": [],
   "sharedEdgeConsumers": [],
-  "workers": [],
-  "requiredSecrets": [
-    "PAYMENT_SUCCESS_STATUSES",
-    "TRIBUTE_API_KEY"
+  "workers": [
+    "schood-online-bot"
   ],
+  "requiredSecrets": [],
   "rolloutOrder": [
     "pages",
-    "migration:20261230090000_tribute_payments.sql",
-    "secret:PAYMENT_SUCCESS_STATUSES",
-    "secret:TRIBUTE_API_KEY",
-    "function:tspay",
-    "function:admin-analytics",
-    "verify:tribute-second-provider"
+    "worker:schood-online-bot",
+    "verify:tribute-words"
   ],
   "manualFollowUps": [
-    "Run supabase db push --linked from an isolated migration history whose dry run lists only 20261230090000. It adds two tables and their functions and changes nothing that exists.",
-    "Then supabase functions deploy tspay --project-ref bbjawctnqrufvnesdsel and supabase functions deploy admin-analytics --project-ref bbjawctnqrufvnesdsel. click and billing are not deployed: their live versions differ from the repository.",
-    "supabase secrets set PAYMENT_SUCCESS_STATUSES=... --project-ref bbjawctnqrufvnesdsel is optional and not needed for this release: admin-analytics already reads it, so leave it as it is.",
-    "The owner creates the Tribute API key, runs supabase secrets set TRIBUTE_API_KEY=... --project-ref bbjawctnqrufvnesdsel and sets the webhook address https://bbjawctnqrufvnesdsel.supabase.co/functions/v1/tspay/tribute/webhook in Tribute.",
-    "The owner creates each product in Tribute and approves its price; then one row per product goes into tribute_products (docs/architecture/tribute-payments.md). Until then checkout shows Click alone."
+    "After the pages are live, deploy the bot with npx wrangler deploy in workers/schood-online-bot. Its secrets stay as they are.",
+    "Optional: the owner adds /pay to the bot's command menu with npm run setup-commands in workers/schood-online-bot, which needs the bot token. /pay and /help work without it."
   ],
   "verification": [
-    "GET /functions/v1/tspay still answers 410 tspay_retired; POST /functions/v1/tspay/tribute/webhook answers 503 without the key and 401 with a wrong signature once the key is set; GET /functions/v1/tspay/tribute/checkout answers 401 signed out.",
-    "The Click checkout is unchanged for every plan.",
-    "After the owner's first real purchase: one paid payments row with provider tribute, one entitlement with source tribute, and a refund in Tribute takes the days back."
+    "The pricing page names Click and Tribute in English, Russian and Uzbek.",
+    "A checkout with a Tribute offer says that the card is entered on Tribute and never seen by Schood.",
+    "@schoodonlinebot answers /pay and lists it in /help."
   ],
   "rollback": {
     "frontend": "Roll the schood-platform Pages project back to the previous deployment.",
-    "backend": "To hide one plan set its tribute_products row to is_active = false. To stop everything remove the secret TRIBUTE_API_KEY. Functions: redeploy tspay and admin-analytics from the previous main commit. The two tables may stay; they hold records of payments."
+    "backend": "npx wrangler rollback in workers/schood-online-bot returns the bot to version d70d6039-b3aa-4c9e-8910-c843265080a7."
   }
 }
