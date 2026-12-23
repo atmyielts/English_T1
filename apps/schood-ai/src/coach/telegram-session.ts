@@ -64,6 +64,9 @@ function exchange(): Promise<void> {
   return exchanging;
 }
 
+/** Tries the sign-in again after a failure (no connection, or Schood was busy). */
+export const retrySignIn = () => { void exchange(); };
+
 /** The session source's work (telegram.ts delegates here). */
 export async function token(): Promise<string | null> {
   await exchange();

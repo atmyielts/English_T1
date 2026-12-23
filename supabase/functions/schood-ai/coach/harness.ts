@@ -90,6 +90,9 @@ export async function coachStack(options: { speech?: boolean; /** No model that 
   }) as typeof fetch;
   const runtime: CoachRuntime = {
     fetch: wikiFetch,
+    async wakeBot(userId, chatId) {
+      await worker.fetch(new Request('https://coach-bots.schood.online/ready', { method: 'POST', headers: { 'content-type': 'application/json', 'x-schood-service-secret': SECRET }, body: JSON.stringify({ user_id: userId, chat_id: chatId }) }));
+    },
     store: coach.store,
     config: { appUrl: APP, bot: { id: BOT.id, username: BOT.username }, telegramPublicKey: publicHex, oneAccess: options.access ?? { kind: 'testers' } },
   };
@@ -104,7 +107,7 @@ export async function coachStack(options: { speech?: boolean; /** No model that 
   });
   // The coach area's stores: a memory twin that knows the linked chats, and test settings.
   f.stores.use(coachStore, coach.store);
-  f.stores.use(coachServices, { config: runtime.config, fetch: wikiFetch });
+  f.stores.use(coachServices, { config: runtime.config, fetch: wikiFetch, wakeBot: runtime.wakeBot });
   const advance = (ms: number) => { f.advance(ms); current = new Date(current.getTime() + ms); };
   f.setProvider(fakeModel(knobs));
 

@@ -1,6 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { CheckCircle2, Link2, Send } from 'lucide-react';
-import { ApiError, ApiErrorState, Button, Card, PageHeader, useSession, useT } from '../../core/index.ts';
+import { ApiError, ApiErrorState, Button, Card, PageHeader, useLocation, useSession, useT } from '../../core/index.ts';
 import { coachApi } from '../api.ts';
 import { openOutside } from '../telegram-session.ts';
 import { SignedOut } from './common.tsx';
@@ -10,7 +10,20 @@ import { SignedOut } from './common.tsx';
 // The link opens this coach's bot with a one-time token; Telegram does the rest.
 
 export function CoachLink() {
-  const t = useT(), session = useSession();
+  const t = useT(), session = useSession(), { query } = useLocation();
+  // From the age step (`ready=1`): someone whose Telegram is linked only has to go back to the chat.
+  const back = query.get('ready') === '1' && session.status === 'signed_in', [bot, setBot] = useState<string | null | undefined>(undefined);
+  useEffect(() => {
+    if (!back) return;
+    let live = true;
+    coachApi.link().then((result) => { if (live) setBot(result.linked ? result.url : null); }, () => { if (live) setBot(null); });
+    return () => { live = false; };
+  }, [back]);
+  if (back && bot === undefined) return <p role="status" className="m-0 text-sm text-gray-700">{t('coach.link.checking')}</p>;
+  if (back && bot) return <div className="flex min-w-0 flex-col gap-4">
+    <PageHeader eyebrow={t('coach.eyebrow')} title={t('coach.link.readyTitle')} lead={t('coach.link.readyLead')}/>
+    <div><Button onClick={() => openOutside(bot)} icon={<Send size={16} aria-hidden="true"/>}>{t('coach.bot.open')}</Button></div>
+  </div>;
   return <div className="flex min-w-0 flex-col gap-4">
     <PageHeader eyebrow={t('coach.eyebrow')} title={t('coach.link.title')} lead={t('coach.link.webLead')}/>
     {session.status === 'signed_in' ? <LinkSteps/> : <SignedOut/>}

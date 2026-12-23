@@ -115,7 +115,13 @@ const TEXTS = {
   linked: c('Your Schood account is linked.', 'Schood akkauntingiz ulandi.', 'Аккаунт Schood привязан.'),
   link_confirm: c('Your Schood account is linked to another Telegram. To move it here, open Schood in the browser and confirm.', 'Schood akkauntingiz boshqa Telegramga ulangan. Shu yerga ko‘chirish uchun Schood saytini ochib, tasdiqlang.', 'Ваш аккаунт Schood привязан к другому Telegram. Чтобы перенести его сюда, откройте Schood в браузере и подтвердите.'),
   link_failed: c('This link no longer works. Get a new one on the Schood site.', 'Bu havola endi ishlamaydi. Schood saytidan yangisini oling.', 'Эта ссылка больше не работает. Получите новую на сайте Schood.'),
-  consent_required: c('Before we start, enter your age on the Schood site. You do this only once. Then come back here and write to me.', 'Boshlashdan oldin Schood saytida yoshingizni ko‘rsating. Bu faqat bir marta so‘raladi. Keyin shu yerga qaytib, menga yozing.', 'Перед началом укажите возраст на сайте Schood. Это нужно сделать один раз. Потом вернитесь сюда и напишите мне.'),
+  consent_required: c('Before we start, enter your age on the Schood site. You do this only once, and then I will write to you here.', 'Boshlashdan oldin Schood saytida yoshingizni ko‘rsating. Bu faqat bir marta so‘raladi. Keyin o‘zim shu yerga yozaman.', 'Перед началом укажите возраст на сайте Schood. Это нужно сделать один раз, потом я сам напишу вам здесь.'),
+  ready: c(
+    'All set! <b>What do you want to learn?</b>\nWrite it in your own words. For example: “Excel for my job” or “chess from zero”.',
+    'Hammasi tayyor! <b>Nimani o‘rganmoqchisiz?</b>\nO‘z so‘zingiz bilan yozing. Masalan: «ishim uchun Excel» yoki «shaxmatni noldan».',
+    'Всё готово! <b>Чему хотите научиться?</b>\nНапишите своими словами. Например: «Excel для работы» или «шахматы с нуля».',
+  ),
+  ready_topic: c('All set! You wrote: “{topic}”. Shall we start?', 'Hammasi tayyor! Siz «{topic}» deb yozgandingiz. Boshlaymizmi?', 'Всё готово! Вы написали: «{topic}». Начнём?'),
   consent_guardian: c('You are under 18, so a parent or guardian has to agree first. They can do it on the Schood site.', 'Siz hali 18 yoshga to‘lmagansiz. Avval ota-onangiz yoki vasiyingiz rozilik berishi kerak. Buni Schood saytida qilish mumkin.', 'Вам ещё нет 18 лет, поэтому сначала нужно согласие родителя или опекуна. Его можно дать на сайте Schood.'),
   consent_parent: c('You are under 13, so a parent has to connect your account to theirs on the Schood site first.', 'Siz hali 13 yoshga to‘lmagansiz. Avval ota-onangiz Schood saytida akkauntingizni o‘z akkauntiga ulashi kerak.', 'Вам ещё нет 13 лет. Сначала родитель должен привязать ваш аккаунт к своему на сайте Schood.'),
   // --- when a lesson cannot go on -----------------------------------------------------------------------
@@ -177,6 +183,7 @@ const TEXTS = {
   btn_plan_yes: c('Use the new plan', 'Yangi rejaga o‘tish', 'Перейти на новый'),
   btn_plan_no: c('Keep my plan', 'Avvalgisi qolsin', 'Оставить прежний'),
   btn_pdf: c('Add a PDF', 'PDF qo‘shish', 'Добавить PDF'),
+  btn_begin: c('Start', 'Boshlash', 'Начать'),
   btn_site: c('Open the Schood site', 'Schood saytini ochish', 'Открыть сайт Schood'),
   btn_link: c('Link my Schood account', 'Schood akkauntimni ulash', 'Привязать аккаунт Schood'),
   btn_plans: c('See the plans', 'Obunalarni ko‘rish', 'Посмотреть подписки'),

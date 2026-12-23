@@ -185,6 +185,24 @@ export function createWorker(deps: WorkerDeps) {
     for (const poll of report.polls) await relay('poll-sent', userId, chatId, { pack: ANY, ref: poll.ref, poll_id: poll.pollId });
   }
 
+  // --- after the age step on the site -------------------------------------------------------------------------
+  /** schood-ai asks for this with the service secret; what is written comes from coach/ready, never from the caller. */
+  async function ready(request: Request, ctx?: Waiter): Promise<Response> {
+    if (!token || request.method !== 'POST') return new Response('Not found', { status: 404 });
+    const secret = env.SCHOOD_AI_SERVICE_SECRET;
+    if (!secret || !safeEqual(request.headers.get('x-schood-service-secret') ?? '', secret)) return new Response('Unauthorized', { status: 401 });
+    const body = await request.json().catch(() => ({})) as { user_id?: unknown; chat_id?: unknown };
+    const userId = String(body.user_id ?? ''), chatId = String(body.chat_id ?? '');
+    if (!/^[0-9a-f-]{36}$/i.test(userId) || !/^\d{1,20}$/.test(chatId)) return new Response('Bad request', { status: 400 });
+    const work = (async () => {
+      const result = await relay<UpdateResponse>('ready', userId, chatId, { pack: ANY });
+      if (result.status !== 200 || !result.data) throw new Error(`coach/ready ${result.status}`);
+      await sendAll(telegram(token, deps.fetch), chatId, result.data.messages ?? [], appUrl);
+    })().catch((cause) => console.error(JSON.stringify({ event: 'coach_ready_failed', error: String(cause).slice(0, 300) })));
+    if (ctx) ctx.waitUntil(work); else await work;
+    return new Response('ok', { status: 202 });
+  }
+
   // --- the Mini App sign-in ------------------------------------------------------------------------------------
   async function miniappSession(request: Request): Promise<Response> {
     const origin = request.headers.get('origin');
@@ -246,6 +264,7 @@ export function createWorker(deps: WorkerDeps) {
     async fetch(request: Request, ctx?: Waiter): Promise<Response> {
       const url = new URL(request.url);
       if (url.pathname === '/miniapp/session') return miniappSession(request);
+      if (url.pathname === '/ready') return ready(request, ctx);
       if (url.pathname === '/health') return new Response(JSON.stringify({ ok: true, coach: !!token }), { headers: { 'Content-Type': 'application/json' } });
       if (!token || !/^\/tg\/any\/?$/.test(url.pathname) || request.method !== 'POST') return new Response('Not found', { status: 404 });
       const supplied = request.headers.get('x-telegram-bot-api-secret-token') ?? '';

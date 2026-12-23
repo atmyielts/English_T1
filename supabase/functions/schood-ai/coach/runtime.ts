@@ -24,6 +24,8 @@ export interface CoachServices {
   config: CoachConfig;
   /** For Wikipedia (one/wiki.ts), the only site the one coach reads. */
   fetch: typeof fetch;
+  /** Asks the bot's worker to write to a learner who has just agreed on the site (coach/ready says what). */
+  wakeBot(userId: string, chatId: string): Promise<void>;
 }
 export interface CoachRuntime extends CoachServices {
   store: CoachStore;
@@ -48,15 +50,26 @@ export function configFromEnv(read: (name: string) => string | undefined): Coach
   };
 }
 
+const WORKER = 'https://coach-bots.schood.online';
+async function wakeBot(secret: string | undefined, userId: string, chatId: string): Promise<void> {
+  if (!secret) return;
+  const response = await fetch(`${WORKER}/ready`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json', 'x-schood-service-secret': secret },
+    body: JSON.stringify({ user_id: userId, chat_id: chatId }), signal: AbortSignal.timeout(5_000),
+  });
+  await response.body?.cancel();
+  if (!response.ok) throw new Error(`coach worker answered ${response.status}`);
+}
+
 export const coachStore = defineStore<CoachStore>('coach', {
   postgres: (db) => createPostgresCoachStore(db as unknown as CoachDatabase),
   memory: ({ now }) => createMemoryCoachStore({ now }).store,
 });
 
 export const coachServices = defineStore<CoachServices>('coach.services', {
-  postgres: (_db, env) => ({ config: configFromEnv((name) => env.env(name)), fetch: (input, init) => fetch(input, init) }),
+  postgres: (_db, env) => ({ config: configFromEnv((name) => env.env(name)), fetch: (input, init) => fetch(input, init), wakeBot: (userId, chatId) => wakeBot(env.env('SCHOOD_AI_SERVICE_SECRET'), userId, chatId) }),
   // Tests and dev stacks reach no outside site unless they say so.
-  memory: (env) => ({ config: configFromEnv((name) => env.env(name)), fetch: () => Promise.reject(new Error('no network')) }),
+  memory: (env) => ({ config: configFromEnv((name) => env.env(name)), fetch: () => Promise.reject(new Error('no network')), wakeBot: () => Promise.resolve() }),
 });
 
 /** The coach runtime of a request, a plan source or a context provider. */

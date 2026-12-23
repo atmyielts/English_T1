@@ -49,10 +49,15 @@ export interface Said {
 }
 
 /** Access and consent, checked before anything is saved or any model is asked. */
-export async function mayLearn(chat: Chat): Promise<'credits' | 'day' | null> {
+export async function mayLearn(chat: Chat, said = ''): Promise<'credits' | 'day' | null> {
   const way = await wayToPay(chat.ctx, chat.rt.config.oneAccess, chat.usedToday);
   if (!way.ok) { refuse(chat, way.reason); return null; }
-  try { await learnerSeam().consent(chat.ctx, chat.access); } catch (cause) { consentNeeded(chat, cause); return null; }
+  try { await learnerSeam().consent(chat.ctx, chat.access); } catch (cause) {
+    consentNeeded(chat, cause);
+    // Kept for after the step on the site, so nobody has to write it twice.
+    if (said) { chat.state.waiting = said.slice(0, 1000); chat.touch(); }
+    return null;
+  }
   return way.pay;
 }
 
@@ -62,8 +67,9 @@ export async function teach(chat: Chat, input: Said): Promise<void> {
   if (!typed && !input.image && !input.voice) return;
   if (typed.length > MAX_MESSAGE) { chat.text(chat.say('too_long', { max: MAX_MESSAGE })); return; }
   if (input.voice && input.voice.seconds > MAX_VOICE_SECONDS) { chat.text(chat.say('voice_long', { minutes: MAX_VOICE_SECONDS / 60 })); return; }
-  const pay = await mayLearn(chat);
+  const pay = await mayLearn(chat, input.button || input.image || input.voice ? '' : typed);
   if (!pay) return;
+  if (chat.state.waiting) { chat.state.waiting = null; chat.touch(); }
   if (!chat.subject && chat.full) { tooMany(chat); return; }
   if (pay === 'day' && mode.kind === 'everyone' && !(await chat.takeDay(mode.perDay))) { refuse(chat, 'day_done'); return; }
 
@@ -308,7 +314,7 @@ function consentNeeded(chat: Chat, cause: unknown): void {
   if (!(cause instanceof SchoodAIError) || cause.code !== 'consent_required') throw cause;
   const state = cause.details.state;
   chat.text(chat.say(state === 'guardian_required' ? 'consent_guardian' : state === 'parent_link_required' ? 'consent_parent' : 'consent_required'), [
-    [{ text: chat.plain('btn_site'), url: `${chat.rt.config.appUrl}/consent?next=/coach/${ANY}/link` }],
+    [{ text: chat.plain('btn_site'), url: `${chat.rt.config.appUrl}/consent?next=/coach/${ANY}/link%3Fready%3D1` }],
   ]);
 }
 

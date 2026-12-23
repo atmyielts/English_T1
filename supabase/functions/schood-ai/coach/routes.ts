@@ -4,7 +4,7 @@ import { integer, oneOf, record, text, uuid } from '../input.ts';
 import { SchoodAIError, type RequestContext, type RouteHandler } from '../types.ts';
 import { dueDeliveries, recordDelivered, type DeliveryDeps } from './delivery.ts';
 import { OLD_COACHES, resultLabel } from './old-coaches.ts';
-import { handleOne } from './one/engine.ts';
+import { handleOne, readyNow } from './one/engine.ts';
 import { quizSent } from './one/quiz.ts';
 import { oneRoutes } from './one/web.ts';
 import { runtimeOf, type CoachRuntime } from './runtime.ts';
@@ -12,7 +12,7 @@ import { verifyMiniAppData } from './telegram-auth.ts';
 
 // coach/* routes. Four kinds of caller:
 //   - the Telegram worker for a linked person (service secret, `service: true`):
-//     update, poll-sent, miniapp-session;
+//     update, ready, poll-sent, miniapp-session;
 //   - the worker's cron and account links (the secret alone, `system: true`):
 //     system-due, system-delivered, system-link;
 //   - anyone with a certificate link (`anonymous`, rate-limited): verify;
@@ -43,6 +43,15 @@ export function coachRoutes(): Record<string, RouteHandler> {
         const body = record(await ctx.body());
         coachOnly(body.pack);
         return handleOne(ctx, runtime(ctx), parseUpdate(body));
+      },
+    },
+    /** The person has just agreed on the site: what the bot writes to them (notify.ts asked for it). */
+    ready: {
+      service: true,
+      async POST(ctx) {
+        workerOnly(ctx);
+        coachOnly(record(await ctx.body()).pack);
+        return readyNow(ctx, runtime(ctx));
       },
     },
     'poll-sent': {

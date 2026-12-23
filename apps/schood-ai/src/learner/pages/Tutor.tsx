@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { BookOpen, Brain, CalendarCheck, FileText, Globe2, Languages, MessageSquareText, Mic, Camera, PenLine, Swords, Target, UsersRound, Volume2, ClipboardList, Briefcase } from 'lucide-react';
-import { api, Badge, Button, Card, Chat, contextLabel, Link, SparkMark, useLocation, useT, useWorkspace, type ContextBlockView } from '../../core/index.ts';
+import { api, Badge, Button, Card, Chat, contextLabel, Link, navigate, SparkMark, useLocation, useT, useWorkspace, type ContextBlockView } from '../../core/index.ts';
 import { ConsentGate, Failure, Section, ToolHeader, useLearnerApi, useRun } from '../kit.tsx';
 
 // L1 tutor page and the learner hub listing every tool.
@@ -82,10 +82,17 @@ function Knows() {
  * The age step on its own page. Every chat checks it on the server, so a refusal
  * anywhere (the general assistant, the bot) can send the learner here and back.
  */
+function GoOn({ to }: { to: string }) {
+  useEffect(() => navigate(to, { replace: true }), [to]);
+  return null;
+}
+
 export function ConsentPage() {
   const t = useT(), { query } = useLocation();
   const asked = query.get('next') ?? '';
   const next = /^\/(?!\/)[\w\-/?=&%.]*$/.test(asked) ? asked : '/assistant';
+  // Someone who came from the coach's chat goes straight to the way back.
+  if (next.startsWith('/coach/')) return <ConsentGate><GoOn to={next}/></ConsentGate>;
   return <ConsentGate>
     <Card className="mx-auto max-w-2xl">
       <h1 className="m-0 font-display text-2xl font-bold">{t('learner.consent.doneTitle')}</h1>

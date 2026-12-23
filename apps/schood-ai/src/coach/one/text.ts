@@ -103,6 +103,8 @@ const TEXT = {
   link_button: c('Link the account', 'Akkauntni ulash', 'Привязать аккаунт'),
   signin_title: c('Sign in to see your topics', 'Mavzularingizni ko‘rish uchun kiring', 'Войдите, чтобы увидеть свои темы'),
   signin_button: c('Sign in', 'Kirish', 'Войти'),
+  staff_title: c('Sign in to Schood', 'Schood’ga kiring', 'Войдите в Schood'),
+  staff_lead: c('This is a Schood staff account. To keep it safe, Telegram alone cannot open it. The chat with the coach works as usual.', 'Bu Schood xodimining akkaunti. Xavfsizlik uchun uni faqat Telegram orqali ochib bo‘lmaydi. Coach bilan yozishma odatdagidek ishlayveradi.', 'Это аккаунт сотрудника Schood. Ради безопасности одного Telegram для входа мало. Переписка с коучем работает как обычно.'),
   signin_failed: c('Telegram could not confirm this window. Close it and open it again from the chat.', 'Telegram bu oynani tasdiqlay olmadi. Uni yopib, chatdan qaytadan oching.', 'Telegram не подтвердил это окно. Закройте его и откройте снова из чата.'),
 } satisfies Record<string, Record<Locale, string>>;
 export type OneText = keyof typeof TEXT;

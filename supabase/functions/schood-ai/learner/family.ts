@@ -3,7 +3,8 @@ import { switchesOf } from '../ai.ts';
 import { record, text, uuid } from '../input.ts';
 import { registerPlanSource } from '../plan.ts';
 import { SchoodAIError, type Locale, type RequestContext, type SchoodAIRepository, type WorkspaceAccess } from '../types.ts';
-import { CONSENT_VERSION, learnerInput, LANGUAGE, receipt, store, systemFor, today, userActor, type Actor } from './common.ts';
+import { CONSENT_VERSION, consentState, learnerInput, LANGUAGE, receipt, store, systemFor, today, userActor, type Actor } from './common.ts';
+import { consentDone } from './consent-done.ts';
 import { escapeHtml, scheduleView, saveScheduleFrom, type TelegramMessage } from './brief.ts';
 import { APP_URL, learnerStore, type FamilyLink, type LearnerStore } from './store.ts';
 import { recentActivity } from './tutor.ts';
@@ -147,7 +148,11 @@ export async function familyAccept(ctx: RequestContext) {
   }
   // A linked parent counts as the guardian's agreement for the under-18 consent step.
   const consent = await store(ctx).consent(ctx.user.id);
-  if (consent && consent.ageBand !== 'adult') await store(ctx).saveConsent({ ...consent, guardianUserId: result.parentId, guardianConfirmed: true });
+  if (consent && consent.ageBand !== 'adult') {
+    const before = consentState(consent), next = { ...consent, guardianUserId: result.parentId, guardianConfirmed: true };
+    await store(ctx).saveConsent(next);
+    if (before !== 'ok' && consentState(next) === 'ok') consentDone(ctx);
+  }
   await ctx.audit('learner.family_accepted', { link_id: result.id }, { type: 'family_link', id: result.id });
   return { linked: { id: result.id, parent: await store(ctx).displayName(result.parentId).catch(() => null) } };
 }
