@@ -1,4 +1,4 @@
-// Applies the Schood AI core migrations (20261030100000-199999 and 20261217090000, in order) to
+// Applies the Schood AI core migrations (20261030100000-199999, 20261217090000 and 20261229090000, in order) to
 // isolated, throwaway databases (never a linked project) and runs their integration tests:
 //   1. PGlite (PostgreSQL 17 in WASM): always, with the credit scenarios run through the SQL and
 //      through the function's memory repository, which must answer alike.
@@ -17,7 +17,7 @@ import { at, runScenarios } from '../supabase/tests/schood-ai-credit-scenarios.m
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 const fixture = read('supabase/tests/schood-ai-core.fixture.sql');
 const migrations = readdirSync(new URL('../supabase/migrations/', import.meta.url))
-  .filter((name) => /^(202610301\d{5}|20261217090000)_.*\.sql$/.test(name)).sort();
+  .filter((name) => /^(202610301\d{5}|20261217090000|20261229090000)_.*\.sql$/.test(name)).sort();
 const migration = migrations.map((name) => read(`supabase/migrations/${name}`)).join('\n');
 const integration = ['schood-ai-core', 'schood-ai-library', 'schood-ai-polish', 'schood-ai-erasure', 'schood-ai-callers', 'schood-ai-scheduler', 'schood-ai-credit-sources'].map((name) => read(`supabase/tests/${name}.integration.sql`)).join('\n');
 const OK = ['schood ai core: ok', 'schood ai library: ok', 'schood ai polish: ok', 'schood ai erasure: ok', 'schood ai callers: ok', 'schood ai scheduler: ok', 'schood ai credit sources: ok'];
