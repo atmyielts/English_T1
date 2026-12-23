@@ -63,6 +63,7 @@ Deno.test("migration: one payment gives one plan, to the right person, once", as
   const PRODUCT = "33333333-3333-4333-8333-333333333333", EXTRA = "44444444-4444-4444-8444-444444444444";
   const CENTRE = "55555555-5555-4555-8555-555555555555", CENTRE_PLAN = "66666666-6666-4666-8666-666666666666";
   const AI = "77777777-7777-4777-8777-777777777777", AI_PLAN = "88888888-8888-4888-8888-888888888888";
+  const OFFICE = "99999999-9999-4999-8999-999999999991", KLEON = "99999999-9999-4999-8999-999999999992", NOEOS = "99999999-9999-4999-8999-999999999993";
   const one = async <T>(sql: string, args: unknown[] = []) => (await db.query<T>(sql, args)).rows[0];
   const send = async (fn: string, over: Record<string, unknown> = {}) =>
     (await one<{ s: string }>(`select public.${fn}($1::jsonb) s`, [JSON.stringify(readPurchase({ ...payment, ...over }))])).s;
@@ -90,7 +91,8 @@ Deno.test("migration: one payment gives one plan, to the right person, once", as
       await db.exec(`insert into auth.users values ('${u}', '${["tg@x.uz", "Mail@x.uz", "no@x.uz", "late@x.uz"][i]}', ${i === 2 ? "null" : "now()"});
         insert into users values ('${u}', ${i === 0 ? "'5550001'" : "null"}); insert into tenants values ('${u}'); insert into tenant_memberships values ('${u}','${u}','active');`);
     }
-    await db.exec(`insert into products values ('${PRODUCT}','{}'),('${EXTRA}','{}'),('${CENTRE}','{"kind":"institution_service"}'),('${AI}','{"service":"schood-ai"}');
+    await db.exec(`insert into products values ('${PRODUCT}','{}'),('${EXTRA}','{}'),('${CENTRE}','{"kind":"institution_service"}'),('${AI}','{"service":"schood-ai"}'),
+        ('${OFFICE}','{"catalog":"center_tier"}'),('${KLEON}','{"service":"kleon"}'),('${NOEOS}','{"service":"noeos"}');
       insert into plans values ('${PLAN}','${PRODUCT}','Plus',39000,'UZS',30,true,'{"included_product_ids":["${EXTRA}"],"limits":{"ai":40}}'),
         ('${CENTRE_PLAN}','${CENTRE}','Centre',490000,'UZS',30,true,'{}'),('${AI_PLAN}','${AI}','AI',49000,'UZS',30,true,'{}');`);
     await db.exec(await Deno.readTextFile(new URL("../../migrations/20261230090000_tribute_payments.sql", import.meta.url)));
@@ -142,7 +144,10 @@ Deno.test("migration: one payment gives one plan, to the right person, once", as
       await send("tribute_refund", { purchase_id: 4, telegram_user_id: 777 });
       assertEquals(await one(`select ends_at, is_active from entitlements where user_id=$1 and resource_id=$2`, [LATE, PRODUCT]), { ends_at: null, is_active: true });
     });
-    await t.step("offered only when switched on, and never for a centre's plan or Schood AI", async () => {
+    await t.step("offered only when switched on, and only for what a learner buys", async () => {
+      for (const [product, sold] of [[PRODUCT, true], [NOEOS, true], [CENTRE, false], [OFFICE, false], [KLEON, false], [AI, false], [TG, false]] as const) {
+        assertEquals((await one<{ s: boolean }>("select tribute_sellable($1) s", [product])).s, sold);
+      }
       await db.exec("update tribute_products set is_active=true");
       const offer = (await one<{ r: Record<string, unknown> }>("select tribute_checkout($1,$2) r", [MAIL, PLAN])).r;
       assertEquals([offer.offered, offer.amount, offer.currency, offer.telegram_connected, offer.email], [true, 299, "EUR", false, "Mail@x.uz"]);
