@@ -1685,18 +1685,50 @@ export const academyVideoCapability = (academyId: string): Promise<AcademyVideoC
 
 export const academyVideoCreateUpload = (
   academyId: string,
-  body: { lesson_id: string; title: string; max_duration_seconds: number },
-): Promise<{ asset: AcademyVideoAsset; upload_url: string; upload_protocol: 'basic' }> =>
+  body: { lesson_id: string; title: string; max_duration_seconds: number; content_type: string },
+): Promise<{ asset: AcademyVideoAsset; upload_url: string; upload_fields?: Record<string, string> | null; upload_protocol: 'basic' | 's3_post' }> =>
   invokeEdge('academy-video', {
     body: { action: 'create-upload', academy_id: academyId, ...body },
   });
+
+export const ACADEMY_VIDEO_MAX_BYTES = 200 * 1024 * 1024;
+
+/** How long the video is, or null when this browser cannot read the file as a video. */
+export const readVideoDuration = (file: File): Promise<number | null> => new Promise((resolve) => {
+  const video = document.createElement('video');
+  const url = URL.createObjectURL(file);
+  const finish = (seconds: number | null) => {
+    window.clearTimeout(timer);
+    URL.revokeObjectURL(url);
+    resolve(seconds);
+  };
+  const timer = window.setTimeout(() => finish(null), 15_000);
+  video.preload = 'metadata';
+  video.onloadedmetadata = () => finish(Number.isFinite(video.duration) && video.duration > 0 ? Math.ceil(video.duration) : null);
+  video.onerror = () => finish(null);
+  video.src = url;
+});
 
 export const academyVideoUploadFile = async (
   uploadUrl: string,
   file: File,
   onProgress?: (percent: number) => void,
+  uploadFields?: Record<string, string> | null,
 ): Promise<void> => {
-  if (file.size > 200 * 1024 * 1024) throw new Error('This upload path supports files up to 200 MB.');
+  if (file.size > ACADEMY_VIDEO_MAX_BYTES) throw new Error('This upload path supports files up to 200 MB.');
+  if (uploadFields) {
+    // Amazon S3 checks the signed form itself. A plain form post needs no permission on the
+    // storage, but the browser then hides the answer, so the server confirms the file arrived.
+    const form = new FormData();
+    Object.entries(uploadFields).forEach(([name, value]) => form.append(name, value));
+    form.append('file', file, file.name);
+    try {
+      await fetch(uploadUrl, { method: 'POST', body: form, mode: 'no-cors' });
+    } catch {
+      throw new Error('Video upload was interrupted.');
+    }
+    return;
+  }
   await new Promise<void>((resolve, reject) => {
     const request = new XMLHttpRequest();
     request.open('POST', uploadUrl);
@@ -1714,12 +1746,12 @@ export const academyVideoUploadFile = async (
   });
 };
 
-export const academyVideoSyncStatus = (academyId: string, assetId: string): Promise<AcademyVideoAsset> =>
+export const academyVideoSyncStatus = (academyId: string, assetId: string, durationSeconds?: number): Promise<AcademyVideoAsset> =>
   invokeEdge<{ asset: AcademyVideoAsset }>('academy-video', {
-    body: { action: 'sync-status', academy_id: academyId, asset_id: assetId },
+    body: { action: 'sync-status', academy_id: academyId, asset_id: assetId, duration_seconds: durationSeconds },
   }).then((result) => result.asset);
 
-export const academyVideoPlayback = (academyId: string, assetId: string): Promise<{ iframe_url: string; expires_in_seconds: number }> =>
+export const academyVideoPlayback = (academyId: string, assetId: string): Promise<{ iframe_url: string | null; video_url?: string | null; expires_in_seconds: number }> =>
   invokeEdge('academy-video', {
     body: { action: 'playback-token', academy_id: academyId, asset_id: assetId },
   });

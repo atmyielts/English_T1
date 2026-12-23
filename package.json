@@ -38,7 +38,7 @@
     "test:guide:browser": "npm --workspace apps/platform exec -- playwright test tests/guide.spec.ts --reporter=list",
     "test:guide:local": "deno run --no-lock --allow-read --allow-run=supabase.exe,supabase --allow-net=127.0.0.1:60921 scripts/guide-local-smoke.ts",
     "check:guide": "deno check --no-lock supabase/functions/guide/index.ts",
-    "test": "npm run test:platform:return && npm run test:platform:journey && npm run test:result-share:browser && npm run test:telegram:daily-return && npm run test:parent-report:security && npm run test:account:retention && npm run test:candidate:security && npm run test:admin:security && npm run test:payments && npm run test:marketplace && npm run test:peer-review:privacy && npm run test:score-cache:privacy && npm run test:exam && npm run test:sat && npm run test:shared && npm run test:telegram && npm run test:sat:completion && npm run test:sat:bank && npm run test:sat:start && npm run test:ai:security && npm run test:pages:security && npm run test:sat:tutor && npm run test:exam-access && npm run test:pricing:browser && npm run test:sat-playbook && npm run test:ielts-playbook && npm run test:sat:engine && npm run test:sat:routes && npm run test:edge-region && npm run test:toefl && npm run test:toefl-playbook",
+    "test": "npm run test:platform:return && npm run test:platform:journey && npm run test:result-share:browser && npm run test:telegram:daily-return && npm run test:parent-report:security && npm run test:account:retention && npm run test:candidate:security && npm run test:admin:security && npm run test:payments && npm run test:marketplace && npm run test:peer-review:privacy && npm run test:score-cache:privacy && npm run test:exam && npm run test:sat && npm run test:shared && npm run test:telegram && npm run test:sat:completion && npm run test:sat:bank && npm run test:sat:start && npm run test:ai:security && npm run test:pages:security && npm run test:sat:tutor && npm run test:exam-access && npm run test:pricing:browser && npm run test:sat-playbook && npm run test:ielts-playbook && npm run test:sat:engine && npm run test:sat:routes && npm run test:edge-region && npm run test:toefl && npm run test:toefl-playbook && npm run test:academy:lesson-video && npm run test:ielts:writing-pictures",
     "test:shared": "deno test --allow-read supabase/functions/_shared/payment-terms.test.ts supabase/functions/_shared/pricing.test.ts supabase/functions/_shared/entitlements.test.ts supabase/functions/_shared/academy-scoring.test.ts supabase/functions/_shared/academy-curriculum.test.ts supabase/functions/_shared/english-learning.test.ts supabase/functions/_shared/internal-service-auth.test.ts supabase/functions/academy/access-matrix.test.ts supabase/functions/click/webhook-security.test.ts supabase/functions/click/payment-safety.test.ts supabase/functions/click/payment-flow-simulation.test.ts supabase/functions/click/launch-contract.test.ts && npm run test:company",
     "test:academy:centre": "deno test --no-lock --allow-read --allow-env supabase/functions/_shared/academy-score-return.test.ts supabase/functions/academy/calendar-feed.test.ts && deno check --no-lock --import-map=scripts/deno-deploy-import-map.json supabase/functions/academy/index.ts supabase/functions/sat-practice/index.ts supabase/functions/ielts-practice/index.ts supabase/functions/reading-articles/index.ts supabase/functions/platform-settings/index.ts && node scripts/test-academy-centre-switches.mjs",
     "test:today": "deno test --no-lock supabase/functions/_shared/learner-today.test.ts supabase/functions/student-center/goals.test.ts && deno check --no-lock supabase/functions/student-center/index.ts supabase/functions/sat-practice/index.ts && node scripts/test-learner-today.mjs && node scripts/test-learner-today.mjs --with-goals && node scripts/test-learner-goals.mjs",
@@ -96,6 +96,8 @@
     "test:academy:sessions": "node scripts/test-academy-session-rescheduling.mjs",
     "test:academy:sessions:native": "node scripts/test-academy-session-rescheduling.mjs --native",
     "test:academy:room-calendar": "deno test --no-lock supabase/functions/academy/room-timetable.test.ts scripts/test-academy-room-timetable-model.ts scripts/test-academy-local-time.ts && node scripts/test-academy-room-timetable.mjs",
+    "test:academy:lesson-video": "deno test --allow-env --allow-read --allow-sys supabase/functions/academy-video/ && node scripts/test-academy-lesson-video.mjs",
+    "test:ielts:writing-pictures": "node scripts/test-ielts-writing-pictures.mjs",
     "test:academy:booking": "deno test --no-lock supabase/functions/academy/timetable-generation.test.ts && node scripts/test-academy-timetable-generation.mjs",
     "test:academy:booking:native": "node scripts/test-academy-timetable-generation.mjs --native",
     "test:academy:booking:rest": "node scripts/test-academy-timetable-generation.mjs --native --rest",
@@ -140,6 +142,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "3.1085.0",
+    "@aws-sdk/s3-presigned-post": "3.1085.0",
     "@aws-sdk/s3-request-presigner": "3.1085.0",
     "@supabase/supabase-js": "^2.89.0",
     "nodemailer": "10.2.1"

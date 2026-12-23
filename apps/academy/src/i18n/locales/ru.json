@@ -1,4 +1,9 @@
 {
+  "This file cannot be played in a browser. Save it as an MP4 video and try again.": "Это видео не открывается в браузере. Сохраните его в формате MP4 и попробуйте снова.",
+  "This video is longer than the maximum duration above.": "Видео длиннее, чем указано в поле выше.",
+  "The video did not arrive. Delete this recording and try again.": "Видео не загрузилось. Удалите эту запись и попробуйте снова.",
+  "MP4 or WebM video (maximum 200 MB)": "Видео MP4 или WebM (до 200 МБ)",
+  "This recording could not be opened.": "Не удалось открыть запись.",
   "Start date": "Начальная дата",
   "End date": "Конечная дата",
   "Decision notes": "Обоснование решения",
@@ -2387,7 +2392,6 @@
   "Verified lesson delivery recorded.": "Проведение занятия подтверждено и записано.",
   "Version": "Версия",
   "via": "через",
-  "Video file (maximum 200 MB)": "Видеофайл (не более 200 МБ)",
   "Video is added to a published lesson only when managed hosting is enabled for this academy.": "Видео добавляется к опубликованному уроку только после включения управляемого хостинга для этой академии.",
   "Video upload progress": "Ход загрузки видео",
   "Videos": "Видео",
@@ -3221,5 +3225,11 @@
   "Words, evidence and quantities": "Слова, факты и величины",
   "Bring in your class": "Добавьте свою группу",
   "Assign a practice set": "Назначьте набор заданий",
-  "See scores": "Смотрите баллы"
+  "See scores": "Смотрите баллы",
+  "Invitation link": "Ссылка-приглашение",
+  "Send this link to the person. It opens only with the account for {email}.": "Отправьте эту ссылку человеку. Она откроется только в аккаунте {email}.",
+  "Copy link": "Скопировать ссылку",
+  "Share in Telegram": "Отправить в Telegram",
+  "Link copied.": "Ссылка скопирована.",
+  "Could not copy. Select the link and copy it by hand.": "Не удалось скопировать. Выделите ссылку и скопируйте вручную."
 }

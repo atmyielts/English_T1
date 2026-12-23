@@ -22,7 +22,7 @@ type SettingsUpdate = Partial<{
   academy_quick_start_enabled?: boolean;
   academy_calendar_links_enabled?: boolean;
   classroom_v2_enabled: boolean;
-  academy_video_provider: 'cloudflare_stream';
+  academy_video_provider: 'cloudflare_stream' | 's3';
   academy_video_uploads_enabled: boolean;
   anti_sharing_enabled: boolean;
   anti_sharing_max_concurrent_sessions_per_product: number;
@@ -259,19 +259,24 @@ export const handlePlatformSettings = async (req: Request): Promise<Response> =>
       if (typeof body.classroom_v2_enabled === 'boolean') {
         patch.classroom_v2_enabled = body.classroom_v2_enabled;
       }
-      if (body.academy_video_provider === 'cloudflare_stream') {
-        patch.academy_video_provider = 'cloudflare_stream';
+      if (body.academy_video_provider === 'cloudflare_stream' || body.academy_video_provider === 's3') {
+        patch.academy_video_provider = body.academy_video_provider;
       }
       if (typeof body.academy_video_uploads_enabled === 'boolean') {
         if (body.academy_video_uploads_enabled) {
-          const requiredStreamConfig = [
+          const requiredVideoConfig = body.academy_video_provider === 's3' ? [
+            'S3_BUCKET',
+            'S3_REGION',
+            'AWS_ACCESS_KEY_ID',
+            'AWS_SECRET_ACCESS_KEY',
+          ] : [
             'CLOUDFLARE_STREAM_ACCOUNT_ID',
             'CLOUDFLARE_STREAM_API_TOKEN',
             'CLOUDFLARE_STREAM_CUSTOMER_CODE',
             'CLOUDFLARE_STREAM_SIGNING_KEY_ID',
             'CLOUDFLARE_STREAM_SIGNING_PRIVATE_JWK',
           ];
-          if (requiredStreamConfig.some((key) => !String(Deno.env.get(key) ?? '').trim())) {
+          if (requiredVideoConfig.some((key) => !String(Deno.env.get(key) ?? '').trim())) {
             return new Response(
               JSON.stringify({
                 error: 'Video hosting must be fully configured before uploads can be enabled',

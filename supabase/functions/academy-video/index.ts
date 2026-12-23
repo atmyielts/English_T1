@@ -8,6 +8,18 @@ import {
   buildAcademyPermissions,
   type MembershipRow,
 } from "../academy/access.ts";
+import {
+  createS3Upload,
+  deleteS3Video,
+  PLAYBACK_SECONDS,
+  s3Health,
+  s3PlaybackUrl,
+  s3VideoBytes,
+  s3VideoState,
+  testS3,
+  videoExtension,
+  videoKey,
+} from "./s3-video.ts";
 
 type Row = Record<string, unknown>;
 
@@ -39,7 +51,8 @@ const providerConfig = () => ({
   signingPrivateJwk: env("CLOUDFLARE_STREAM_SIGNING_PRIVATE_JWK"),
 });
 
-const providerHealth = () => {
+const providerHealth = (provider: string) => {
+  if (provider === "s3") return s3Health();
   const config = providerConfig();
   const fields = {
     account_id: Boolean(config.accountId),
@@ -49,6 +62,17 @@ const providerHealth = () => {
     signing_private_jwk: Boolean(config.signingPrivateJwk),
   };
   return { provider: "cloudflare_stream", configured: Object.values(fields).every(Boolean), fields };
+};
+
+const loadProvider = async (sb: any): Promise<string> => {
+  const { data, error } = await sb.from("platform_settings").select("academy_video_provider").eq("id", 1).maybeSingle();
+  if (error) throw new Error(error.message);
+  return text(data?.academy_video_provider) || "cloudflare_stream";
+};
+
+const deleteProviderVideo = async (sb: any, provider: unknown, providerAssetId: string): Promise<void> => {
+  if (provider === "s3") await deleteS3Video(sb, providerAssetId);
+  else await cloudflare(`/${encodeURIComponent(providerAssetId)}`, { method: "DELETE" });
 };
 
 const bearer = (req: Request): string | null => {
@@ -138,7 +162,8 @@ const loadCapability = async (sb: any, academyId: string) => {
   ]);
   if (settingsError) throw new Error(settingsError.message);
   if (policyError) throw new Error(policyError.message);
-  const health = providerHealth();
+  const provider = text(settings?.academy_video_provider) || "cloudflare_stream";
+  const health = providerHealth(provider);
   const limits = policy ?? {
     academy_id: academyId,
     upload_enabled: false,
@@ -154,7 +179,7 @@ const loadCapability = async (sb: any, academyId: string) => {
   else if (usage.stored_minutes >= Number(limits.max_total_stored_minutes)) reason = "STORAGE_QUOTA_REACHED";
   else if (usage.monthly_upload_minutes >= Number(limits.max_monthly_upload_minutes)) reason = "MONTHLY_UPLOAD_QUOTA_REACHED";
   return {
-    provider: text(settings?.academy_video_provider) || "cloudflare_stream",
+    provider,
     provider_configured: health.configured,
     global_enabled: settings?.academy_video_uploads_enabled === true,
     academy_enabled: limits.upload_enabled === true,
@@ -284,10 +309,11 @@ serve(async (req) => {
       if (!authz.ok) return authz.response;
 
       if (action === "provider-health") {
-        const health = providerHealth();
+        const health = providerHealth(await loadProvider(sb));
         if (url.searchParams.get("test") !== "true" || !health.configured) return json(200, health);
         const started = Date.now();
-        await cloudflare("?per_page=1");
+        if (health.provider === "s3") await testS3();
+        else await cloudflare("?per_page=1");
         return json(200, { ...health, reachable: true, latency_ms: Date.now() - started });
       }
 
@@ -309,7 +335,7 @@ serve(async (req) => {
           policy: policies.get(text(academy.id, 64)) ?? null,
           usage: calculateUsage(assetsByAcademy.get(text(academy.id, 64)) ?? []),
         }));
-        return json(200, { health: providerHealth(), academies: rows });
+        return json(200, { health: providerHealth(await loadProvider(sb)), academies: rows });
       }
 
       if (!academyId) return json(400, { error: "academy_id is required" });
@@ -357,18 +383,31 @@ serve(async (req) => {
       if (capability.usage.monthly_upload_minutes + reservedMinutes > capability.quota.max_monthly_upload_minutes) return json(409, { error: "Monthly upload quota would be exceeded", code: "MONTHLY_UPLOAD_QUOTA_REACHED" });
       const { data: lesson, error: lessonError } = await sb.from("academy_lessons").select("id,course_id,status").eq("academy_id", academyId).eq("id", lessonId).eq("status", "published").maybeSingle();
       if (lessonError || !lesson?.id) return json(404, { error: "Published lesson not found" });
-      const directUpload = await cloudflare("/direct_upload", {
-        method: "POST",
-        body: JSON.stringify({
-          maxDurationSeconds,
-          requireSignedURLs: true,
-          allowedOrigins: ["academy.schood.online"],
-          meta: { academy_id: academyId, lesson_id: lessonId, created_by: userId, title },
-        }),
-      });
-      const providerAssetId = text(directUpload.uid, 200);
-      const uploadUrl = text(directUpload.uploadURL, 4_000);
-      if (!providerAssetId || !uploadUrl) return json(502, { error: "Cloudflare did not return a direct upload reservation" });
+      let providerAssetId: string;
+      let uploadUrl: string;
+      let uploadFields: Record<string, string> | null = null;
+      if (capability.provider === "s3") {
+        const contentType = text(body.content_type, 100).toLowerCase();
+        const extension = videoExtension(contentType);
+        if (!extension) return json(400, { error: "Upload an MP4 or WebM video", code: "VIDEO_TYPE_UNSUPPORTED" });
+        providerAssetId = videoKey(academyId, extension);
+        const form = await createS3Upload(providerAssetId, contentType);
+        uploadUrl = form.url;
+        uploadFields = form.fields;
+      } else {
+        const directUpload = await cloudflare("/direct_upload", {
+          method: "POST",
+          body: JSON.stringify({
+            maxDurationSeconds,
+            requireSignedURLs: true,
+            allowedOrigins: ["academy.schood.online"],
+            meta: { academy_id: academyId, lesson_id: lessonId, created_by: userId, title },
+          }),
+        });
+        providerAssetId = text(directUpload.uid, 200);
+        uploadUrl = text(directUpload.uploadURL, 4_000);
+        if (!providerAssetId || !uploadUrl) return json(502, { error: "Cloudflare did not return a direct upload reservation" });
+      }
       const { data: asset, error: assetError } = await sb.rpc("academy_reserve_video_asset", {
         p_academy_id: academyId,
         p_lesson_id: lessonId,
@@ -376,13 +415,14 @@ serve(async (req) => {
         p_title: title,
         p_max_duration_seconds: maxDurationSeconds,
         p_created_by: userId,
+        p_provider: capability.provider,
       });
       if (assetError || !asset?.id) {
-        await cloudflare(`/${encodeURIComponent(providerAssetId)}`, { method: "DELETE" }).catch(() => null);
+        if (capability.provider !== "s3") await deleteProviderVideo(sb, capability.provider, providerAssetId).catch(() => null);
         return json(500, { error: "Failed to reserve the video record", detail: assetError?.message });
       }
       await audit(sb, { academyId, userId, role: (await loadAcademyAccess(sb, userId, academyId))?.role, action: "academy.video.upload_reserved", assetId: String(asset.id), lessonId, metadata: { max_duration_seconds: maxDurationSeconds } });
-      return json(201, { asset, upload_url: uploadUrl, upload_protocol: "basic" });
+      return json(201, { asset, upload_url: uploadUrl, upload_fields: uploadFields, upload_protocol: uploadFields ? "s3_post" : "basic" });
     }
 
     if (action === "sync-status" && req.method === "POST") {
@@ -391,25 +431,48 @@ serve(async (req) => {
       if (error || !asset?.id) return json(404, { error: "Video asset not found" });
       const lessonId = text(asRow(asset.metadata).lesson_id, 64);
       await requireManageResources(sb, userId, academyId, lessonId || undefined);
-      const provider = await cloudflare(`/${encodeURIComponent(String(asset.provider_asset_id))}`);
-      const providerStatus = asRow(provider.status);
-      const durationSeconds = Math.max(0, Math.ceil(Number(provider.duration ?? 0)));
-      const ready = provider.readyToStream === true && providerStatus.state === "ready";
-      const failed = providerStatus.state === "error";
-      const nextStatus = failed ? "failed" : ready ? "ready" : providerStatus.state === "inprogress" ? "processing" : "uploading";
       const maxDuration = positiveInt(asRow(asset.metadata).max_duration_seconds) ?? 0;
-      if (durationSeconds && maxDuration && durationSeconds > maxDuration) {
-        await cloudflare(`/${encodeURIComponent(String(asset.provider_asset_id))}`, { method: "DELETE" }).catch(() => null);
-        const { data: blocked } = await sb.from("academy_video_assets").update({ status: "blocked", duration_seconds: durationSeconds, failure_code: "ASSET_DURATION_QUOTA", failure_message: "Uploaded video exceeded its approved duration" }).eq("id", assetId).select("*").single();
-        return json(409, { error: "Uploaded video exceeded its approved duration", code: "ASSET_DURATION_QUOTA", asset: blocked });
+      let durationSeconds: number;
+      let nextStatus: string;
+      let failureCode: string | null = null;
+      let failureMessage: string | null = null;
+      if (asset.provider === "s3") {
+        // A finished recording is settled; asking again must not change it.
+        if (["ready", "failed", "blocked", "deleted"].includes(String(asset.status))) return json(200, { asset });
+        const state = s3VideoState(await s3VideoBytes(String(asset.provider_asset_id)), positiveInt(body.duration_seconds), maxDuration);
+        nextStatus = state.status;
+        durationSeconds = state.status === "ready" ? state.durationSeconds : 0;
+        if (state.status === "failed" || state.status === "blocked") {
+          failureCode = state.code;
+          failureMessage = state.message;
+          await deleteS3Video(sb, String(asset.provider_asset_id)).catch(() => null);
+        }
+      } else {
+        const provider = await cloudflare(`/${encodeURIComponent(String(asset.provider_asset_id))}`);
+        const providerStatus = asRow(provider.status);
+        durationSeconds = Math.max(0, Math.ceil(Number(provider.duration ?? 0)));
+        const ready = provider.readyToStream === true && providerStatus.state === "ready";
+        const failed = providerStatus.state === "error";
+        nextStatus = failed ? "failed" : ready ? "ready" : providerStatus.state === "inprogress" ? "processing" : "uploading";
+        if (failed) {
+          failureCode = text(providerStatus.errorReasonCode, 160) || "PROVIDER_PROCESSING_FAILED";
+          failureMessage = text(providerStatus.errorReasonText, 1000) || "Cloudflare could not process this video";
+        }
+        if (durationSeconds && maxDuration && durationSeconds > maxDuration) {
+          await deleteProviderVideo(sb, asset.provider, String(asset.provider_asset_id)).catch(() => null);
+          nextStatus = "blocked";
+          failureCode = "ASSET_DURATION_QUOTA";
+          failureMessage = "Uploaded video exceeded its approved duration";
+        }
       }
       const { data: updated, error: updateError } = await sb.from("academy_video_assets").update({
         status: nextStatus,
         duration_seconds: durationSeconds || null,
-        failure_code: failed ? text(providerStatus.errorReasonCode, 160) || "PROVIDER_PROCESSING_FAILED" : null,
-        failure_message: failed ? text(providerStatus.errorReasonText, 1000) || "Cloudflare could not process this video" : null,
+        failure_code: failureCode,
+        failure_message: failureMessage,
       }).eq("id", assetId).select("*").single();
       if (updateError) return json(500, { error: "Failed to update video status", detail: updateError.message });
+      if (nextStatus === "blocked") return json(409, { error: failureMessage, code: failureCode, asset: updated });
       if (nextStatus === "ready" || nextStatus === "failed") await audit(sb, { academyId, userId, action: `academy.video.${nextStatus}`, assetId, lessonId, metadata: { duration_seconds: durationSeconds } });
       return json(200, { asset: updated });
     }
@@ -419,6 +482,11 @@ serve(async (req) => {
       const { data: asset, error } = await sb.from("academy_video_assets").select("*").eq("academy_id", academyId).eq("id", assetId).eq("status", "ready").maybeSingle();
       if (error || !asset?.id) return json(404, { error: "Playable video not found" });
       if (!(await canViewAsset(sb, userId, userEmail, asset))) return json(403, { error: "Forbidden" });
+      if (asset.provider === "s3") {
+        const videoUrl = await s3PlaybackUrl(sb, String(asset.provider_asset_id));
+        if (!videoUrl) return json(503, { error: "This recording could not be opened", code: "VIDEO_HOSTING_NOT_CONFIGURED" });
+        return json(200, { asset_id: asset.id, expires_in_seconds: PLAYBACK_SECONDS, iframe_url: null, video_url: videoUrl });
+      }
       const tokenValue = await signPlaybackToken(String(asset.provider_asset_id));
       const config = providerConfig();
       return json(200, {
@@ -434,7 +502,7 @@ serve(async (req) => {
       if (error || !asset?.id) return json(404, { error: "Video asset not found" });
       const lessonId = text(asRow(asset.metadata).lesson_id, 64);
       await requireManageResources(sb, userId, academyId, lessonId || undefined);
-      await cloudflare(`/${encodeURIComponent(String(asset.provider_asset_id))}`, { method: "DELETE" });
+      await deleteProviderVideo(sb, asset.provider, String(asset.provider_asset_id));
       const { data: deleted, error: deleteError } = await sb.from("academy_video_assets").update({ status: "deleted", deleted_by: userId, deleted_at: new Date().toISOString() }).eq("id", assetId).select("*").single();
       if (deleteError) return json(500, { error: "Provider deleted the video but local cleanup failed", detail: deleteError.message });
       await audit(sb, { academyId, userId, action: "academy.video.deleted", assetId, lessonId });

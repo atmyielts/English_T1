@@ -1,4 +1,9 @@
 {
+  "This file cannot be played in a browser. Save it as an MP4 video and try again.": "This file cannot be played in a browser. Save it as an MP4 video and try again.",
+  "This video is longer than the maximum duration above.": "This video is longer than the maximum duration above.",
+  "The video did not arrive. Delete this recording and try again.": "The video did not arrive. Delete this recording and try again.",
+  "MP4 or WebM video (maximum 200 MB)": "MP4 or WebM video (maximum 200 MB)",
+  "This recording could not be opened.": "This recording could not be opened.",
   "· AI status": "· AI status",
   "· cap": "· cap",
   "· consent": "· consent",
@@ -2511,7 +2516,6 @@
   "Verified Schood record": "Verified Schood record",
   "Version": "Version",
   "via": "via",
-  "Video file (maximum 200 MB)": "Video file (maximum 200 MB)",
   "Video is added to a published lesson only when managed hosting is enabled for this academy.": "Video is added to a published lesson only when managed hosting is enabled for this academy.",
   "Video upload progress": "Video upload progress",
   "Videos": "Videos",
@@ -3049,5 +3053,11 @@
   "Bring in your class": "Bring in your class",
   "Assign a practice set": "Assign a practice set",
   "See scores": "See scores",
-  "Handed in": "Handed in"
+  "Handed in": "Handed in",
+  "Invitation link": "Invitation link",
+  "Send this link to the person. It opens only with the account for {email}.": "Send this link to the person. It opens only with the account for {email}.",
+  "Copy link": "Copy link",
+  "Share in Telegram": "Share in Telegram",
+  "Link copied.": "Link copied.",
+  "Could not copy. Select the link and copy it by hand.": "Could not copy. Select the link and copy it by hand."
 }

@@ -62,7 +62,7 @@ export type PlatformSettings = {
   academy_quick_start_enabled?: boolean;
   academy_calendar_links_enabled?: boolean;
   classroom_v2_enabled: boolean;
-  academy_video_provider: 'cloudflare_stream';
+  academy_video_provider: 'cloudflare_stream' | 's3';
   academy_video_uploads_enabled: boolean;
 };
 export type AdminSecurityPolicy = {
@@ -205,7 +205,7 @@ export type StudentCenterDashboard = {
 };
 
 export type AcademyVideoHealth = {
-  provider: 'cloudflare_stream';
+  provider: 'cloudflare_stream' | 's3';
   configured: boolean;
   fields: Record<string, boolean>;
   reachable?: boolean;
