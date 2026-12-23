@@ -319,6 +319,7 @@ export const en = {
   'checkout.tribute.telegram': 'Or pay from the Telegram account connected to Schood.',
   'checkout.tribute.connect': 'Connect Telegram first, so we know the payment is yours.',
   'checkout.tribute.connectButton': 'Connect Telegram',
+  'checkout.tribute.fee': "Tribute may add its own fee before you pay.",
   'checkout.tribute.noDiscount': 'Coupons and credit do not work with this option.',
   'checkout.tribute.pay': 'Pay {amount} with Tribute',
   'checkout.tribute.waiting': 'Waiting for your payment. After paying, open the message from the Tribute bot, then come back here. Your plan switches on by itself.',

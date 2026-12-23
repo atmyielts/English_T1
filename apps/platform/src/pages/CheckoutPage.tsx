@@ -743,7 +743,7 @@ export const CheckoutPage: React.FC = () => {
                   {tribute.email ? t('checkout.tribute.email', { email: tribute.email }) : null}{' '}
                   {tribute.telegram_connected ? t('checkout.tribute.telegram') : null}
                 </p>
-                <p className="text-xs text-gray-500 mt-2">{t('checkout.tribute.noDiscount')}</p>
+                <p className="text-xs text-gray-500 mt-2">{t('checkout.tribute.fee')} {t('checkout.tribute.noDiscount')}</p>
                 <a
                   href={tribute.web_link}
                   target="_blank"

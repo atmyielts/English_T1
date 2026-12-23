@@ -316,6 +316,7 @@ export const uz: Partial<Record<TranslationKey, string>> = {
   'checkout.tribute.telegram': 'Yoki Schoodga ulangan Telegramingizdan to‘lang.',
   'checkout.tribute.connect': 'Avval Telegramni ulang, shunda to‘lov sizniki ekanini bilamiz.',
   'checkout.tribute.connectButton': 'Telegramni ulash',
+  'checkout.tribute.fee': "To‘lovdan oldin Tribute o‘z komissiyasini qo‘shishi mumkin.",
   'checkout.tribute.noDiscount': 'Bu usulda kupon va bonus ishlamaydi.',
   'checkout.tribute.pay': 'Tribute orqali {amount} to‘lash',
   'checkout.tribute.waiting': 'To‘lovni kutyapmiz. To‘lagach, Tribute boti yuborgan xabarni oching va shu sahifaga qayting. Tarif o‘zi yoqiladi.',

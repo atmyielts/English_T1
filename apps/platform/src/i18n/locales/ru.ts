@@ -330,6 +330,7 @@ export const ru: Partial<Record<TranslationKey, string>> = {
   'checkout.tribute.telegram': 'Или платите из Telegram, который подключён к Schood.',
   'checkout.tribute.connect': 'Сначала подключите Telegram, чтобы мы узнали ваш платёж.',
   'checkout.tribute.connectButton': 'Подключить Telegram',
+  'checkout.tribute.fee': "Перед оплатой Tribute может добавить свою комиссию.",
   'checkout.tribute.noDiscount': 'Промокоды и бонусы при этой оплате не действуют.',
   'checkout.tribute.pay': 'Оплатить {amount} через Tribute',
   'checkout.tribute.waiting': 'Ждём оплату. После оплаты откройте сообщение бота Tribute и вернитесь сюда. Тариф включится сам.',
