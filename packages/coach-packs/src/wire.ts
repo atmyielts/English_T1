@@ -23,6 +23,8 @@ export type InEvent =
   /** A voice message (OGG/Opus from Telegram), base64. `fileId` is kept as the clip reference. */
   | { type: 'voice'; audio: string; mime: string; duration: number; fileId: string; fileUniqueId: string; messageId: number; date: number }
   | { type: 'photo'; image: string; mime: string; caption: string; messageId: number; date: number }
+  /** A document. `text` is set for plain text files (cut to 20,000 characters); any other kind arrives with its name only. */
+  | { type: 'file'; name: string; mime: string; text: string | null; caption: string; messageId: number; date: number }
   | { type: 'poll_answer'; pollId: string; options: number[] }
   /** A placement test finished in the worker (answers encoded as in diagnostic.ts). */
   | { type: 'diagnostic'; answers: string; locale: Locale };

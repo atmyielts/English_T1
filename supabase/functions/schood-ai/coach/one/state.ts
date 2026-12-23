@@ -10,7 +10,20 @@ export const PLAN_MIN = 4, PLAN_MAX = 6;
 
 export interface Step { title: string; /** The day it was finished, YYYY-MM-DD. */ done: string | null }
 /** What the coach is waiting for: a number it can check itself, or an answer the model judges. */
-export interface Awaiting { /** The calculated right answer, when the question has a number for an answer. */ number?: string }
+export interface Awaiting {
+  /** The calculated right answer, when the question has a number for an answer. */
+  number?: string;
+  /** The question was sent as a Telegram quiz. */
+  quiz?: Quiz;
+  /** The quiz was answered: Telegram's own check, already counted. */
+  done?: 'right' | 'wrong';
+}
+export interface Quiz { /** The update that sent it. */ id: number; question: string; options: string[]; answer: number; why: string }
+/** Ways to practise besides question and answer. */
+export const ACTIVITIES = ['role_play', 'explain_back', 'code'] as const;
+export type Activity = typeof ACTIVITIES[number];
+/** What the learner sent to learn from; its text is a turn in its own session (activity id = `id`). */
+export interface Material { id: string; sessionId: string; title: string; kind: 'text' | 'page' | 'file'; url: string | null; chars: number; at: string }
 export interface Subject {
   id: string;
   title: string;
@@ -28,6 +41,9 @@ export interface Subject {
   points: { step: number; text: string }[];
   /** Questions answered: right the first time, right after help, and all of them. */
   checks: { asked: number; right: number };
+  /** The practice going on, and how many of the learner's messages it has had. */
+  activity: { kind: Activity; turns: number } | null;
+  material: Material | null;
   /** A new plan for the steps that are left, waiting for the learner's yes. */
   proposal: string[] | null;
   /** The latest transcript; the next message starts a new one when `rested`. */
@@ -41,6 +57,8 @@ export interface OneState {
   subjects: Subject[];
   /** The conversation before a subject exists: at most one question back. */
   intro: { said: string; asked: string } | null;
+  /** Text sent before a subject exists; the subject made from it takes it over. */
+  material: Material | null;
   /** The quick replies of the last message, by the update that sent them. */
   replies: { id: number; texts: string[] } | null;
   /** The learner picked the language; otherwise it follows what they write. */
@@ -53,16 +71,33 @@ const text = (value: unknown, max: number): string => (typeof value === 'string'
 const list = (value: unknown): unknown[] => (Array.isArray(value) ? value : []);
 const rec = (value: unknown): Record<string, unknown> => (value && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {});
 const count = (value: unknown, max = 100_000): number => (typeof value === 'number' && Number.isInteger(value) && value >= 0 ? Math.min(value, max) : 0);
+function readAwaiting(raw: unknown): Awaiting | null {
+  if (!raw) return null;
+  const row = rec(raw), quiz = rec(row.quiz), options = list(quiz.options).map((option) => text(option, 100)).filter(Boolean);
+  return {
+    ...(typeof row.number === 'string' ? { number: row.number.slice(0, 40) } : {}),
+    ...(Number.isInteger(quiz.id) && options.length >= 2 && count(quiz.answer) < options.length ? { quiz: { id: Number(quiz.id), question: text(quiz.question, 300), options, answer: count(quiz.answer), why: text(quiz.why, 200) } } : {}),
+    ...(row.done === 'right' || row.done === 'wrong' ? { done: row.done } : {}),
+  };
+}
+function readMaterial(raw: unknown): Material | null {
+  const row = rec(raw), id = text(row.id, 12), sessionId = String(row.sessionId);
+  if (!/^[a-z0-9]{4,12}$/.test(id) || !/^[0-9a-f-]{36}$/.test(sessionId)) return null;
+  const url = text(row.url, 300);
+  return { id, sessionId, title: text(row.title, 120), kind: row.kind === 'page' || row.kind === 'file' ? row.kind : 'text', url: url.startsWith('https://') ? url : null, chars: count(row.chars), at: iso(row.at) };
+}
 const iso = (value: unknown): string => (typeof value === 'string' && Number.isFinite(Date.parse(value)) ? value : new Date(0).toISOString());
 
 function readSubject(raw: unknown): Subject | null {
   const row = rec(raw), id = text(row.id, 12), title = text(row.title, 80);
   if (!/^[a-z0-9]{4,12}$/.test(id) || !title) return null;
   const steps = list(row.steps).map((entry) => ({ title: text(rec(entry).title, 80), done: /^\d{4}-\d{2}-\d{2}$/.test(String(rec(entry).done)) ? String(rec(entry).done) : null })).filter((step) => step.title).slice(0, PLAN_MAX + PLAN_MAX);
-  const waiting = row.awaiting ? rec(row.awaiting) : null;
+  const activity = rec(row.activity);
   return {
     id, title, why: text(row.why, 160), level: text(row.level, 80), steps, step: Math.min(count(row.step), steps.length),
-    awaiting: waiting ? { ...(typeof waiting.number === 'string' ? { number: waiting.number.slice(0, 40) } : {}) } : null,
+    awaiting: readAwaiting(row.awaiting),
+    activity: (ACTIVITIES as readonly unknown[]).includes(activity.kind) ? { kind: activity.kind as Activity, turns: count(activity.turns, 99) } : null,
+    material: readMaterial(row.material),
     tries: count(row.tries, 9),
     notes: list(row.notes).map((note) => text(note, 160)).filter(Boolean).slice(-MAX_NOTES),
     points: list(row.points).map((point) => ({ step: count(rec(point).step, 20), text: text(rec(point).text, 200) })).filter((point) => point.text).slice(-MAX_POINTS),
@@ -80,6 +115,7 @@ export function readState(raw: Record<string, unknown>): OneState {
   return {
     v: 1, subjects, active: subjects.some((subject) => subject.id === raw.active) ? String(raw.active) : null,
     intro: intro && text(intro.said, 1000) ? { said: text(intro.said, 1000), asked: text(intro.asked, 1000) } : null,
+    material: readMaterial(raw.material),
     replies: replies && Number.isInteger(replies.id) ? { id: Number(replies.id), texts: list(replies.texts).map((entry) => text(entry, 60)).filter(Boolean).slice(0, 4) } : null,
     chosen: raw.chosen === true,
     day: day && /^\d{4}-\d{2}-\d{2}$/.test(String(day.day)) ? { day: String(day.day), used: count(day.used) } : null,
@@ -104,13 +140,14 @@ export const finished = (subject: Subject): boolean => subject.steps.length > 0 
 const same = (a: string, b: string) => a.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() === b.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 export const findTitle = (state: OneState, title: string): Subject | null => state.subjects.find((subject) => same(subject.title, title)) ?? null;
 
+export const newId = (): string => [...crypto.getRandomValues(new Uint8Array(8))].map((byte) => 'abcdefghijkmnpqrstuvwxyz23456789'[byte % 32]).join('');
+
 export function newSubject(input: { title: string; why?: string; level?: string; steps: string[] }, now: Date): Subject {
-  const bytes = crypto.getRandomValues(new Uint8Array(8));
   return {
-    id: [...bytes].map((byte) => 'abcdefghijkmnpqrstuvwxyz23456789'[byte % 32]).join(''),
+    id: newId(),
     title: input.title.slice(0, 80), why: (input.why ?? '').slice(0, 160), level: (input.level ?? '').slice(0, 80),
     steps: input.steps.slice(0, PLAN_MAX).map((title) => ({ title: title.slice(0, 80), done: null })),
-    step: 0, awaiting: null, tries: 0, notes: [], points: [], checks: { asked: 0, right: 0 }, proposal: null, sessionId: null, rested: false, lastAt: now.toISOString(),
+    step: 0, awaiting: null, tries: 0, notes: [], points: [], checks: { asked: 0, right: 0 }, activity: null, material: null, proposal: null, sessionId: null, rested: false, lastAt: now.toISOString(),
   };
 }
 

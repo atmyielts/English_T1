@@ -31,6 +31,8 @@ export interface CoachConfig {
 }
 export interface CoachServices {
   config: CoachConfig;
+  /** For Wikipedia (one/wiki.ts), the only site the one coach reads. */
+  fetch: typeof fetch;
 }
 export interface CoachRuntime extends CoachServices {
   store: CoachStore;
@@ -86,8 +88,9 @@ export const coachStore = defineStore<CoachStore>('coach', {
 });
 
 export const coachServices = defineStore<CoachServices>('coach.services', {
-  postgres: (_db, env) => ({ config: configFromEnv((name) => env.env(name)) }),
-  memory: (env) => ({ config: configFromEnv((name) => env.env(name)) }),
+  postgres: (_db, env) => ({ config: configFromEnv((name) => env.env(name)), fetch: (input, init) => fetch(input, init) }),
+  // Tests and dev stacks reach no outside site unless they say so.
+  memory: (env) => ({ config: configFromEnv((name) => env.env(name)), fetch: () => Promise.reject(new Error('no network')) }),
 });
 
 /** The coach runtime of a request, a plan source or a context provider. */

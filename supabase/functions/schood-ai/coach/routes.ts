@@ -14,6 +14,7 @@ import { Bot } from './bot.ts';
 import { dueDeliveries, recordDelivered, type DeliveryDeps } from './delivery.ts';
 import { handleUpdate } from './engine.ts';
 import { handleOne } from './one/engine.ts';
+import { quizSent } from './one/quiz.ts';
 import { openMistakes, percentileOf, pollSent, spokenScript } from './flows/quiz.ts';
 import { buildScript } from './flows/script.ts';
 import { setReminders } from './flows/onboard.ts';
@@ -87,8 +88,9 @@ export function coachRoutes(): Record<string, RouteHandler> {
       async POST(ctx) {
         workerOnly(ctx);
         const body = record(await ctx.body());
-        const { rt, pack } = packOf(ctx, body.pack);
         const ref = text(body.ref, 'ref', { max: 120 }), pollId = text(body.poll_id, 'poll_id', { max: 64 });
+        if (body.pack === ANY) return { ok: await quizSent(ctx, runtime(ctx), ref, pollId) };
+        const { rt, pack } = packOf(ctx, body.pack);
         const enrollment = await rt.store.enrollment(ctx.user.id, pack.manifest.id);
         if (!enrollment) return { ok: false };
         await pollSent(new Bot(ctx, rt, pack, enrollment, null), ref, pollId);
@@ -693,6 +695,7 @@ function parseUpdate(body: Record<string, unknown>): UpdateRequest {
       parsed = { type: 'photo', image, mime: oneOfPattern(event.mime ?? 'image/jpeg', /^image\/(jpeg|png|webp)$/, 'mime'), caption: typeof event.caption === 'string' ? event.caption.slice(0, 1000) : '', messageId: n(event.messageId, 'messageId'), date: n(event.date, 'date') };
       break;
     }
+    case 'file': parsed = { type: 'file', name: typeof event.name === 'string' ? event.name.slice(0, 200) : '', mime: typeof event.mime === 'string' ? event.mime.slice(0, 100) : '', text: typeof event.text === 'string' && event.text.trim() ? event.text.slice(0, 20_000) : null, caption: typeof event.caption === 'string' ? event.caption.slice(0, 1000) : '', messageId: n(event.messageId, 'messageId'), date: n(event.date, 'date') }; break;
     case 'poll_answer': parsed = { type: 'poll_answer', pollId: text(event.pollId, 'pollId', { max: 64 }), options: Array.isArray(event.options) ? event.options.filter((value): value is number => Number.isInteger(value) && value >= 0 && value < 10).slice(0, 10) : [] }; break;
     case 'diagnostic': parsed = { type: 'diagnostic', answers: oneOfPattern(event.answers, /^[0-9a-z]{1,13}$/, 'answers'), locale: (LOCALES as readonly string[]).includes(String(event.locale)) ? event.locale as Locale : locale }; break;
     default: throw new SchoodAIError('invalid_request', 'Unknown event.', 400, { field: 'event.type' });

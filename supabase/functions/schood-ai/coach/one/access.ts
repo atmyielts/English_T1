@@ -3,6 +3,8 @@ import { failureError, switchesOf } from '../../ai.ts';
 import type { GatewayRequest } from '../../gateway.ts';
 import type { ChatMessage, RequestContext, WorkspaceAccess } from '../../types.ts';
 
+export interface Recording { audio: Uint8Array; mime: string }
+
 // Who may use the one coach, and who pays for a lesson message. One server setting
 // decides (SCHOOD_AI_ONE_COACH_ACCESS):
 //   testers       (default, and for anything unreadable) Schood admins and listed testers;
@@ -38,14 +40,20 @@ export async function wayToPay(ctx: RequestContext, mode: AccessMode, usedToday:
 }
 
 export interface LessonCall { messages: ChatMessage[]; maxTokens: number; temperature: number }
-export interface LessonAI { json<T>(input: LessonCall & { schema: Schema<T> }): Promise<T> }
+export interface LessonAI {
+  json<T>(input: LessonCall & { schema: Schema<T> }): Promise<T>;
+  /** Speech to text; fails with ai_unavailable while no speech provider is set up. */
+  hear(recording: Recording): Promise<string>;
+}
 
 /** Runs `work` with the model paid for once, however many calls it makes; nothing is paid when it throws. */
-export async function withAI<R>(ctx: RequestContext, access: WorkspaceAccess, pay: 'credits' | 'day', reference: string, work: (ai: LessonAI) => Promise<R>): Promise<R> {
-  if (pay === 'credits') return (await ctx.ai.charged({ key: LESSON_KEY, reference, mode: 'json' }, work)).result;
+export async function withAI<R>(ctx: RequestContext, access: WorkspaceAccess, pay: 'credits' | 'day', reference: string, options: { image: boolean }, work: (ai: LessonAI) => Promise<R>): Promise<R> {
+  // Asked for here, because the model is chosen before the photo is attached.
+  const requires = options.image ? { capabilities: ['vision' as const] } : undefined;
+  if (pay === 'credits') return (await ctx.ai.charged({ key: LESSON_KEY, reference, mode: 'json', requires }, (session) => work({ json: (input) => session.json(input), hear: async (recording) => (await session.transcribe(recording)).text }))).result;
   const quote = quoteCredits(LESSON_KEY, []);
   const base: Omit<GatewayRequest, 'messages'> = {
-    feature: quote.key, tier: quote.tier, requires: { capabilities: [...quote.requires] }, userId: ctx.user.id, workspaceId: access.workspace.id, requestId: ctx.requestId, workspaceSwitches: switchesOf(access),
+    feature: quote.key, tier: quote.tier, requires: { capabilities: [...quote.requires, ...(requires?.capabilities ?? [])] }, userId: ctx.user.id, workspaceId: access.workspace.id, requestId: ctx.requestId, workspaceSwitches: switchesOf(access),
   };
   return await work({
     async json(input) {
@@ -53,6 +61,11 @@ export async function withAI<R>(ctx: RequestContext, access: WorkspaceAccess, pa
       const result = await ctx.gateway.json({ ...base, ...request }, schema);
       if (result.status !== 'ok') throw failureError(result, ctx.now());
       return result.data;
+    },
+    async hear(recording) {
+      const result = await ctx.gateway.transcribe({ ...base, ...recording });
+      if (result.status !== 'ok') throw failureError(result, ctx.now());
+      return result.data.text;
     },
   });
 }

@@ -26,6 +26,8 @@ export interface WorkerDeps { env: Env; packs: ReadonlyMap<string, CoachPack>; f
 interface Waiter { waitUntil(promise: Promise<unknown>): void }
 
 const MAX_VOICE_BYTES = 8 * 1024 * 1024, MAX_PHOTO_BYTES = 5 * 1024 * 1024;
+/** Plain text files for the one coach: about what one lesson can use. */
+const MAX_TEXT_BYTES = 200_000;
 /** Cloudflare's free plan: subrequests per invocation. */
 export const SUBREQUESTS = 50;
 /** The Mini App button's text: a long one crowds out the message box. */
@@ -144,7 +146,7 @@ export function createWorker(deps: WorkerDeps) {
         return;
       }
       const event = await eventOf(update, command, api);
-      if (event === 'too_big') { await reply(anySay(locale, 'type_it')); return; }
+      if (event === 'too_big') { await reply(anySay(locale, 'too_big')); return; }
       if (!event) return;
       await relayEvent(bot, update, linked.userId, chatId, locale, from.first_name, event, api, callback ?? null);
     } finally { stopTyping(); }
@@ -176,6 +178,14 @@ export function createWorker(deps: WorkerDeps) {
       const chosen = sizes.find((size: Update) => (size.file_size ?? 0) <= MAX_PHOTO_BYTES);
       const bytes = chosen ? await api.file(String(chosen.file_id), MAX_PHOTO_BYTES) : null;
       return bytes ? { type: 'photo', image: toBase64(bytes), mime: isImage ? String(message.document.mime_type) : 'image/jpeg', caption: typeof message.caption === 'string' ? message.caption : '', ...place(message) } : 'too_big';
+    }
+    if (message?.document) {
+      const name = String(message.document.file_name ?? ''), mime = String(message.document.mime_type ?? '');
+      // Only plain text is read here; anything else goes on with its name, and the coach says what to do.
+      const plain = /^text\//.test(mime) || /\.(txt|md|csv|srt)$/i.test(name);
+      const bytes = plain && Number(message.document.file_size ?? 0) <= MAX_TEXT_BYTES ? await api.file(String(message.document.file_id), MAX_TEXT_BYTES) : null;
+      const text = bytes ? new TextDecoder().decode(bytes).replaceAll('\u0000', '').slice(0, 20_000) : null;
+      return { type: 'file', name: name.slice(0, 200), mime, text, caption: typeof message.caption === 'string' ? message.caption : '', ...place(message) };
     }
     const text = typeof message?.text === 'string' ? message.text.trim() : '';
     return text ? { type: 'text', text: text.slice(0, 12000), ...place(message) } : null;

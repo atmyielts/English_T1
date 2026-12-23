@@ -1,31 +1,15 @@
 import { anyPlain, anySay } from '../../../../../packages/coach-packs/src/mod.ts';
-import { equal, ID, ok, SECRET, USERS } from '../../fixture.test.ts';
-import { coachStack, type LessonAsk } from '../harness.ts';
-import { parseAccess, type AccessMode } from './access.ts';
+import { equal, ID, ok, SECRET } from '../../fixture.test.ts';
+import type { LessonAsk } from '../harness.ts';
+import { parseAccess } from './access.ts';
 import { toHtml } from './format.ts';
 import { clip, readLesson } from './lesson.ts';
 import { fillSums, numberIn, sameNumber, wrongSums } from './maths.ts';
 import { acceptProposal, closeStep, fitState, MAX_SUBJECTS, newSubject, readState } from './state.ts';
+import { all, CHAT, chess, PLAN, reply, start } from './testkit.ts';
 
 // The one coach through the real worker, function and store, with a fake Telegram and a
 // fake model.
-
-const CHAT = '700300';
-const PLAN = ['The board and the pieces', 'How each piece moves', 'Check and checkmate', 'Good first moves'];
-export const reply = (over: Record<string, unknown> = {}) => ({ reply: 'A pawn moves one square forward. Where can a pawn on e2 go?', lang: 'en', steps: [], answer_was: 'no_answer', step_finished: false, asks_question: true, ...over });
-const chess = (over: Record<string, unknown> = {}) => reply({ subject: { title: 'Chess from zero', why: 'for fun', level: 'beginner' }, steps: PLAN, ...over });
-
-export async function start(options: { access?: AccessMode; consent?: boolean; speech?: boolean } = {}) {
-  const s = await coachStack({ speech: options.speech, access: options.access, users: { ...USERS, 'tok-beta': { ...USERS['tok-beta'], telegramChatId: CHAT }, 'tok-free': { ...USERS['tok-free'], telegramChatId: '700400' } } });
-  if (options.consent !== false) for (const token of ['tok-beta', 'tok-free', 'tok-plus']) await s.f.json('POST', 'learner/consent', { token, body: { age_band: 'adult', accept: true } });
-  const send = async (text: string, chat = CHAT, language = 'en') => { await s.user.text('any', chat, text, language); return s.fresh(); };
-  const tap = async (data: string, chat = CHAT) => { await s.user.tap('any', chat, data); return s.fresh(); };
-  const state = async (user = ID.beta) => readState((await s.coach.store.enrollment(user, 'any'))!.state);
-  const credits = async (token = 'tok-beta') => (await s.f.json('GET', 'core/credits', { token })).body.balance.total as number;
-  s.fresh();
-  return { s, send, tap, state, credits };
-}
-const all = (calls: { method: string; body: Record<string, unknown> }[]) => calls.filter((call) => call.method === 'sendMessage').map((call) => String(call.body.text)).join('\n---\n');
 
 Deno.test('the first minute: a free topic becomes a plan with step one in the same message, for one credit', async () => {
   const t = await start();
@@ -295,7 +279,7 @@ Deno.test('the pieces: sums, numbers, plans, reading a drifting answer, formatti
   equal([closeStep(subject, '2026-11-02'), closeStep(subject, '2026-11-02'), closeStep(subject, '2026-11-02'), closeStep(subject, '2026-11-02'), closeStep(subject, '2026-11-02')], [1, 2, 3, 4, null], 'steps');
   subject.proposal = PLAN; acceptProposal(subject); subject.step = 8; subject.proposal = PLAN; acceptProposal(subject);
   equal([subject.steps.length, subject.step], [10, 6], 'a long course keeps its last six finished steps');
-  equal(readState({ subjects: [{ id: 'bad id' }, 7, null], active: 'x', day: 'y' }), { v: 1, subjects: [], active: null, intro: null, replies: null, chosen: false, day: null }, 'a broken state reads as empty');
+  equal(readState({ subjects: [{ id: 'bad id' }, 7, null], active: 'x', day: 'y' }), { v: 1, subjects: [], active: null, intro: null, material: null, replies: null, chosen: false, day: null }, 'a broken state reads as empty');
   const big = readState({ subjects: Array.from({ length: 5 }, (_, i) => ({ ...newSubject({ title: `Т${i}`, steps: PLAN }, new Date()), notes: Array.from({ length: 8 }, (_, n) => `${n}${'ы'.repeat(159)}`), points: Array.from({ length: 12 }, (_, n) => ({ step: 0, text: `${n}${'ы'.repeat(199)}` })) })) });
   ok(new TextEncoder().encode(JSON.stringify(fitState(big))).length < 60_000, 'fits the column');
   ok(anySay('uz', 'start').length > 0, 'texts');

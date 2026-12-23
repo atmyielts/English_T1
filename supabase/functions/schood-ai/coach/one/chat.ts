@@ -42,6 +42,8 @@ export class Chat {
   say(key: AnyText, values: Values = {}) { return anySay(this.locale, key, values); }
   plain(key: AnyText, values: Values = {}) { return anyPlain(this.locale, key, values); }
   text(html: string, buttons?: OutButton[][]) { this.messages.push({ kind: 'text', html, ...(buttons?.length ? { buttons } : {}) }); }
+  /** Whose rows these are, for the store. */
+  get who() { return { userId: this.enrollment.userId, pack: ANY }; }
   button(key: AnyText, data: string): OutButton { return { text: this.plain(key), data }; }
   stale() { this.toast = this.plain('old_button'); }
 

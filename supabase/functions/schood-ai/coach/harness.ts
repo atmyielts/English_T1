@@ -144,7 +144,7 @@ export const ESSAY = 'Some people believe that public transport should be free f
 
 export interface TelegramCall { method: string; body: Record<string, unknown> }
 
-export async function coachStack(options: { speech?: boolean; users?: typeof USERS; access?: CoachRuntime['config']['oneAccess'] } = {}) {
+export async function coachStack(options: { speech?: boolean; /** No model that can see pictures. */ blind?: boolean; users?: typeof USERS; access?: CoachRuntime['config']['oneAccess'] } = {}) {
   const knobs: ModelKnobs = { score: null, cefr: 3.5, corrections: false, failNext: false, prompts: [] };
   const keyPair = await crypto.subtle.generateKey({ name: 'Ed25519' }, true, ['sign', 'verify']) as CryptoKeyPair;
   const publicHex = [...new Uint8Array(await crypto.subtle.exportKey('raw', keyPair.publicKey))].map((byte) => byte.toString(16).padStart(2, '0')).join('');
@@ -153,13 +153,24 @@ export async function coachStack(options: { speech?: boolean; users?: typeof USE
   const now = () => current;
   const chats = new Map<string, string>(Object.values(options.users ?? USERS).filter((user) => user.telegramChatId).map((user) => [user.telegramChatId!, user.id]));
   const coach = createMemoryCoachStore({ now, chatIdOf: (userId) => [...chats.entries()].find(([, id]) => id === userId)?.[0] ?? null });
+  /** Pages of the fake Wikipedia by title; anything else is "not found". */
+  const wiki = new Map<string, string>(), wikiCalls: string[] = [];
+  const wikiFetch = ((input: Request | string | URL) => {
+    const url = new URL(input instanceof Request ? input.url : input);
+    wikiCalls.push(url.href);
+    if (!url.hostname.endsWith('.wikipedia.org')) return Promise.reject(new Error(`unexpected host ${url.hostname}`));
+    const q = url.searchParams, title = q.get('titles') ?? [...wiki.keys()].find((name) => name.toLowerCase().includes(String(q.get('gsrsearch')).toLowerCase())) ?? '';
+    const text = wiki.get(title);
+    return Promise.resolve(Response.json({ query: { pages: text ? [{ title, index: 1, extract: text }] : [{ title, missing: true }] } }));
+  }) as typeof fetch;
   const runtime: CoachRuntime = {
+    fetch: wikiFetch,
     store: coach.store, packs: loadPacks(),
     config: { appUrl: APP, bots: Object.fromEntries(Object.entries(BOT).map(([pack, bot]) => [pack, { id: bot.id, username: bot.username }])), passProducts: { B2: [PASS_PRODUCT] }, fairUseCredits: 1200, telegramPublicKey: publicHex, oneAccess: options.access ?? { kind: 'testers' } },
   };
   // ctx.auth.telegramLink as index.ts sends it: telegram-link with the service-role bearer.
   const f = fixture({
-    registry: options.speech === false ? SEED_REGISTRY : SPEECH_REGISTRY,
+    registry: options.blind ? { ...SEED_REGISTRY, models: SEED_REGISTRY.models.map((model) => ({ ...model, capabilities: model.capabilities.filter((capability) => capability !== 'vision') })) } : options.speech === false ? SEED_REGISTRY : SPEECH_REGISTRY,
     users: options.users,
     async telegramLink(input) {
       const response = await backend(`${SUPABASE}/functions/v1/telegram-link`, { method: 'POST', headers: { Authorization: 'Bearer service-role-key', 'Content-Type': 'application/json' }, body: JSON.stringify({ action: input.action, chat_id: input.chatId, ...(input.token ? { token: input.token } : {}) }) });
@@ -168,7 +179,7 @@ export async function coachStack(options: { speech?: boolean; users?: typeof USE
   });
   // The coach area's stores: a memory twin that knows the linked chats, and test settings.
   f.stores.use(coachStore, coach.store);
-  f.stores.use(coachServices, { config: runtime.config });
+  f.stores.use(coachServices, { config: runtime.config, fetch: wikiFetch });
   const advance = (ms: number) => { f.advance(ms); current = new Date(current.getTime() + ms); };
   f.setProvider(fakeModel(knobs));
 
@@ -234,7 +245,8 @@ export async function coachStack(options: { speech?: boolean; users?: typeof USE
       files.set(fileId, said);
       return send(pack, { message: { message_id: ++messageId, date: date(), chat: { id: Number(chat), type: 'private' }, from: from(chat), voice: { file_id: fileId, file_unique_id: `u-${fileId}`, duration, mime_type: 'audio/ogg' } } });
     },
-    photo: (pack: PackId, chat: string) => { const fileId = `photo-${messageId + 1}`; files.set(fileId, 'jpeg-bytes'); return send(pack, { message: { message_id: ++messageId, date: date(), chat: { id: Number(chat), type: 'private' }, from: from(chat), photo: [{ file_id: fileId, file_unique_id: `u-${fileId}`, width: 800, height: 600, file_size: 2000 }] } }); },
+    document: (pack: PackId, chat: string, name: string, mime: string, content: string) => { const fileId = `doc-${messageId + 1}`; files.set(fileId, content); return send(pack, { message: { message_id: ++messageId, date: date(), chat: { id: Number(chat), type: 'private' }, from: from(chat), document: { file_id: fileId, file_unique_id: `u-${fileId}`, file_name: name, mime_type: mime, file_size: content.length } } }); },
+    photo: (pack: PackId, chat: string, caption?: string) => { const fileId = `photo-${messageId + 1}`; files.set(fileId, 'jpeg-bytes'); return send(pack, { message: { message_id: ++messageId, date: date(), chat: { id: Number(chat), type: 'private' }, from: from(chat), photo: [{ file_id: fileId, file_unique_id: `u-${fileId}`, width: 800, height: 600, file_size: 2000 }], ...(caption ? { caption } : {}) } }); },
     tap: (pack: PackId, chat: string, data: string, message = 1) => send(pack, { callback_query: { id: `cb-${messageId}`, from: from(chat), data, message: { message_id: message, date: date(), chat: { id: Number(chat), type: 'private' } } } }),
     poll: (pack: PackId, chat: string, id: string, option: number) => send(pack, { poll_answer: { poll_id: id, user: from(chat), option_ids: [option] } }),
   };
@@ -256,7 +268,7 @@ export async function coachStack(options: { speech?: boolean; users?: typeof USE
   const restore = () => { USERS['tok-outsider'].telegramChatId = null; };
   /** The public certificate check, as a visitor with no session. */
   const verify = (code: string) => f.json('GET', 'coach/verify', { token: null, query: { code } });
-  return { f, now, advance, restore, knobs, runtime, coach, worker, user, calls, fresh, texts, buttons, data, initData, verify, chats, send };
+  return { wiki, wikiCalls, f, now, advance, restore, knobs, runtime, coach, worker, user, calls, fresh, texts, buttons, data, initData, verify, chats, send };
 }
 
 
