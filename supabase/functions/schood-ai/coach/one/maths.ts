@@ -13,20 +13,21 @@ export function work(expression: string): string | null {
 }
 
 const SUM = /\{\{\s*=\s*([^{}]{1,200}?)\s*\}\}/g;
-/** Puts the results in; `failed` lists what could not be calculated. */
-export function fillSums(text: string): { text: string; failed: string[] } {
+/** Puts the results in, with a decimal comma for Uzbek and Russian; `failed` lists what could not be calculated. */
+export function fillSums(text: string, comma = false): { text: string; failed: string[] } {
   const failed: string[] = [];
   const out = text.replace(SUM, (_whole, expression: string) => {
     const value = work(expression);
     if (value === null) { failed.push(expression.trim()); return expression.trim(); }
-    return value;
+    return comma ? value.replace('.', ',') : value;
   });
   return { text: out, failed };
 }
 
 const NUMBER = String.raw`\d+(?:[.,]\d+)?`;
 // "12 × 7 = 84", "(3 + 4) * 2 = 14": digits and signs only, so algebra ("2x + 3 = 11") is left alone.
-const EQUALITY = new RegExp(String.raw`(?<![\p{L}\d.,^=_)])((?:[-−(]\s*)*${NUMBER}(?:\s*[-+−–*×·÷/^()]\s*(?:[-−(]\s*)*(?:${NUMBER})?)+)\s*=\s*([-−]?${NUMBER})(?![\d.,]*\d|\s*[-+−*×·÷/^(]|\s*\p{L})`, 'gu');
+// A word may follow ("= 120 km", "= 120 bo‘ladi"); a variable ("= 2x", "= 2 x") or a percent sign may not.
+const EQUALITY = new RegExp(String.raw`(?<![\p{L}\d.,^=_)])((?:[-−(]\s*)*${NUMBER}(?:\s*[-+−–*×·÷/^()]\s*(?:[-−(]\s*)*(?:${NUMBER})?)+)\s*=\s*([-−]?${NUMBER})(?![\d.,]*\d|\s*[-+−*×·÷/^(]|\s*%|\p{L}|\s+\p{L}(?!\p{L}))`, 'gu');
 /** Sums written out in the text whose result is wrong (rounded results are fine). */
 export function wrongSums(text: string): { written: string; right: string }[] {
   const out: { written: string; right: string }[] = [];

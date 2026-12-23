@@ -13,8 +13,8 @@ Mini App ──initData──▶ /miniapp/session ── schood-ai/coach/miniapp
 cron */5 ─────────────▶ schood-ai/coach/system-due ──▶ Bot API ──▶ schood-ai/coach/system-delivered
 ```
 
-Until `COACH_BOT_TOKEN_ANY` is set the coach is off: `/tg/any` answers 404, `/health` does not
-list it, the cron does nothing and nothing is sent.
+Until `COACH_BOT_TOKEN_ANY` is set the coach is off: `/tg/any` answers 404, `/health` says
+`"coach": false`, the cron does nothing and nothing is sent.
 
 ## Connecting the bot
 
@@ -24,7 +24,7 @@ list it, the cron does nothing and nothing is sent.
 2. Deploy `schood-ai`, then this Worker. Its custom domain is `coach-bots.schood.online`.
 3. Run the script. It asks for the token, hidden:
    `powershell -ExecutionPolicy Bypass -File workers/schood-coach-bots/scripts/connect-one-coach.ps1`
-4. **Check:** `GET https://coach-bots.schood.online/health` lists `any`. In Telegram, `/start`
+4. **Check:** `GET https://coach-bots.schood.online/health` answers `"coach": true`. In Telegram, `/start`
    shows the welcome. Linking from `ai.schood.online/coach/any/link` works, a lesson starts and
    the menu button opens the Mini App.
 
@@ -125,6 +125,17 @@ updates arrive, then remove `_PREVIOUS`.
 deno test --no-lock workers/schood-coach-bots/test/
 deno check --no-lock workers/schood-coach-bots/src/index.ts workers/schood-coach-bots/scripts/setup-webhooks.ts
 ```
+
+**Evaluation.** `scripts/schood-coach-eval.ts` takes 24 topics (school subjects, languages, skills,
+vague, unsafe and tricky requests) in three languages through the real worker and coach code and
+checks every answer: language, plan, one question, sums, hints before answers, refusals, no
+personal advice, no invented work. Offline it uses hand-written answers, which proves the code and
+the checks, not the teaching. With `--live` a person can run it against a real model before the
+coach opens to more people; the command and its settings are at the top of the file.
+
+**Cost of a lesson.** One lesson message is one model call, sometimes two or three (an article, a wrong sum): about 3,100
+tokens in and 100 to 400 out. The only model whose price is in the repo is the free Gemma
+(0 US dollars). For a paid model run the evaluation with `--price <input>,<output>`.
 
 `scripts/schood-coach-any-dev.ts` runs the function with memory stores and a fake model, for the
 Mini App. Never run `wrangler deploy` for a `schood-*` project from a laptop.

@@ -268,6 +268,7 @@ Deno.test('without a token the bot is silent, and the secret is checked', async 
 
 Deno.test('the pieces: sums, numbers, plans, reading a drifting answer, formatting', () => {
   equal(fillSums('a {{= 2*(3+4) }} b {{=sqrt(144)}} c {{= x+1 }}'), { text: 'a 14 b 12 c x+1', failed: ['x+1'] }, 'fill');
+  equal(fillSums('{{= 480/100 }}', true).text, '4,8', 'a decimal comma in Uzbek and Russian');
   equal(wrongSums('2x + 3 = 11, 12 × 7 = 84, 1/3 = 0.33, 10 - 4 = 7, 5 + 5 = 10 apples'), [{ written: '10 - 4 = 7', right: '6' }], 'only plain sums that are wrong');
   equal([sameNumber('0,33', 1 / 3), sameNumber('0.3', 1 / 3), sameNumber('0', 1 / 3), sameNumber('1/3', 1 / 3), sameNumber('119', 120)], [true, true, false, true, false], 'rounding');
   equal([numberIn('it is 120'), numberIn('x = -4'), numberIn('3 1/2'), numberIn('no idea')], ['120', '-4', '3 1/2', null], 'the number in a sentence');

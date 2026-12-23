@@ -143,12 +143,12 @@ function elsewhere(chat: Chat, lesson: Lesson): Subject | null {
 /** Puts exact results into the answer. A calculation that fails, or a written sum that is wrong, is sent back once. */
 async function exact(ai: LessonAI, messages: Parameters<LessonAI['json']>[0]['messages'], given: Lesson): Promise<Lesson> {
   // Quiz and card numbers are filled in the same way; the reply is where a wrong sum can be corrected.
-  const sums = (text: string) => fillSums(text).text, lesson: Lesson = {
+  const comma = given.lang === 'uz' || given.lang === 'ru', sums = (text: string) => fillSums(text, comma).text, lesson: Lesson = {
     ...given,
     quiz: given.quiz && { ...given.quiz, question: sums(given.quiz.question), options: given.quiz.options.map(sums), why: sums(given.quiz.why) },
     cards: given.cards.map((card) => ({ front: sums(card.front), back: sums(card.back) })),
   };
-  const filled = fillSums(lesson.reply), wrong = wrongSums(filled.text);
+  const filled = fillSums(lesson.reply, comma), wrong = wrongSums(filled.text);
   const badAnswer = lesson.numberAnswer !== null && work(lesson.numberAnswer) === null;
   if (!filled.failed.length && !wrong.length) return { ...lesson, reply: filled.text, numberAnswer: badAnswer ? null : lesson.numberAnswer };
   const problems = [
@@ -160,7 +160,7 @@ async function exact(ai: LessonAI, messages: Parameters<LessonAI['json']>[0]['me
       messages: [...messages, { role: 'assistant', content: JSON.stringify({ reply: lesson.reply }) }, { role: 'user', content: `Check the numbers in your reply: ${problems.join('; ')}. Send the whole JSON again with this put right. Leave a wrong sum only where you are showing the learner their own mistake.` }],
       schema: lessonSchema, maxTokens: 1500, temperature: 0,
     });
-    return { ...lesson, reply: fillSums(second.reply).text, numberAnswer: second.numberAnswer && work(second.numberAnswer) !== null ? second.numberAnswer : null, asksQuestion: second.asksQuestion };
+    return { ...lesson, reply: fillSums(second.reply, comma).text, numberAnswer: second.numberAnswer && work(second.numberAnswer) !== null ? second.numberAnswer : null, asksQuestion: second.asksQuestion };
   } catch {
     return { ...lesson, reply: filled.text, numberAnswer: badAnswer ? null : lesson.numberAnswer };
   }

@@ -2,6 +2,7 @@ import { anyPlain } from '../../../../../packages/coach-packs/src/mod.ts';
 import { equal, ID, ok } from '../../fixture.test.ts';
 import type { LessonAsk } from '../harness.ts';
 import { fitting, outline, partsOf } from './material.ts';
+import { wrongSums } from './maths.ts';
 import { all, CHAT, reply, start } from './testkit.ts';
 import { wikiAddress } from './wiki.ts';
 
@@ -15,6 +16,12 @@ async function learning(options: Parameters<typeof start>[0] = {}) {
   await t.send('spanish');
   return t;
 }
+
+Deno.test('a wrong sum is found when a word follows it; algebra and percent are left alone', () => {
+  const right = (text: string) => wrongSums(text).map((sum) => sum.right);
+  equal([right('0.25 × 480 = 130 bo‘ladi'), right('60 * 3 = 170 км'), right('12 × 7 = 85.')], [['120'], ['180'], ['84']]);
+  for (const fine of ['60 * 3 = 180 км', '2 + 3 = 5x', '10 - 4 = 2 x', '3 / 4 = 75%', '3 / 4 = 75 %', '2x + 3 = 11', '22 / 7 = 3.14']) equal(right(fine), [], fine);
+});
 
 Deno.test('quiz: Telegram checks it, the answer is counted without AI, and a right one can close the step', async () => {
   const t = await learning();
