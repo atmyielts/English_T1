@@ -139,7 +139,9 @@ export function coachRoutes(): Record<string, RouteHandler> {
         }
         if (identity.telegramUserId !== ctx.user.telegramChatId) throw new SchoodAIError('telegram_invalid', 'Telegram could not confirm this session.', 401, { reason: 'telegram_user' });
         // Both Telegram signatures are checked and the chat is this person's: core mints the
-        // session (audited as core.session_issued, rate-limited, never for admins).
+        // session (audited as core.session_issued, rate-limited). A Schood admin gets a pass for the
+        // coach's own pages instead, never a session (coach-pass.ts).
+        if (await ctx.isSchoodAdmin()) return { pass: await ctx.auth.coachPass() };
         const session = await ctx.auth.sessionFor(ctx.user.id, { reason: 'coach.miniapp' });
         return { session };
       },

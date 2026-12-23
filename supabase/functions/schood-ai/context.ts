@@ -1,3 +1,4 @@
+import type { CoachPass } from './coach-pass.ts';
 import { creditPrice, featureAccess, isCreditKey, type AccessDecision } from '../../../packages/ai-core/src/mod.ts';
 import { createActionService } from './actions.ts';
 import { requireAdult } from './age.ts';
@@ -81,6 +82,7 @@ export interface ContextDeps {
   onboardingTaken?: boolean;
   /** Mints a Supabase session for a user (the auth admin API, index.ts); null when it cannot. Absent where nothing can. */
   mintSession?(userId: string): Promise<MintedSession | null>;
+  signCoachPass?(userId: string, chatId: string): Promise<CoachPass>;
   /** telegram-link with the service role (index.ts): a Telegram account's link status, or a web link token. Absent where nothing can. */
   telegramLink?(input: TelegramLinkInput): Promise<{ status: number; data: unknown }>;
   /** Another Edge Function with the person's token: status and parsed JSON. */
@@ -334,6 +336,18 @@ export function createRequestContext(deps: ContextDeps, input: ContextInput): Re
         // Audited before it is handed out; if the audit cannot be written, the session is not returned.
         await deps.repo.audit({ workspaceId: null, actorId: personal ? user.id : null, event: 'core.session_issued', targetType: 'user', targetId: target, details: { reason, area: input.area, caller } });
         return session;
+      },
+      async coachPass() {
+        if (caller !== 'service' || input.area !== 'coach' || !user.telegramChatId) throw new SchoodAIError('session_not_allowed', 'Only the coach bot asks for this.', 403);
+        // One each time the window opens, so more than sessions, which last.
+        for (const [limit, seconds] of [[60, 3600], [300, 86_400]] as const) {
+          const taken = await deps.repo.takeRate(`coach-pass:${user.id}:${seconds}`, limit, seconds);
+          if (!taken.ok) throw new SchoodAIError('rate_limited', 'Too many sign-ins. Try again shortly.', 429, { retry_after: taken.retryAt });
+        }
+        if (!deps.signCoachPass) throw new SchoodAIError('session_unavailable', 'Signing in is not available right now.', 503);
+        const pass = await deps.signCoachPass(user.id, user.telegramChatId);
+        await deps.repo.audit({ workspaceId: null, actorId: user.id, event: 'core.coach_pass_issued', targetType: 'user', targetId: user.id, details: { expires_at: pass.expires_at } });
+        return pass;
       },
       async telegramLink(link) {
         // The coach bot links Telegram accounts on a system route: the secret alone, never a person.

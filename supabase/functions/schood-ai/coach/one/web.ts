@@ -32,6 +32,7 @@ const notFound = () => new SchoodAIError('not_found', 'Not found.', 404);
 export function oneRoutes(runtime: (ctx: RequestContext) => CoachRuntime): Record<string, RouteHandler> {
   return {
     one: {
+      coachPass: true,
       async GET(ctx) {
         const rt = runtime(ctx), chat = await Chat.open(ctx, rt, ctx.locale, null), mode = rt.config.oneAccess, now = ctx.now().getTime();
         const [way, rows] = await Promise.all([wayToPay(ctx, mode, chat.usedToday), rt.store.cards(ctx.user.id, ANY)]);
@@ -59,6 +60,7 @@ export function oneRoutes(runtime: (ctx: RequestContext) => CoachRuntime): Recor
       },
     },
     'one-review': {
+      coachPass: true,
       async GET(ctx) {
         const rt = runtime(ctx), chat = await Chat.open(ctx, rt, ctx.locale, null), now = ctx.now();
         const [due, left] = await Promise.all([rt.store.dueCards(ctx.user.id, ANY, now.toISOString(), SITTING), rt.store.countDue(ctx.user.id, ANY, now.toISOString())]);
@@ -85,6 +87,7 @@ export function oneRoutes(runtime: (ctx: RequestContext) => CoachRuntime): Recor
     },
     /** A text, or what the learner's own device read out of a PDF: kept for one topic, or for a new one when `subject` is null. */
     'one-material': {
+      coachPass: true,
       async POST(ctx) {
         const body = record(await ctx.body()), rt = runtime(ctx), id = body.subject === null || body.subject === undefined ? null : subjectId(body.subject);
         const title = text(body.title, 'title', { max: 120 }), content = text(body.text, 'text', { min: 20, max: MAX_MATERIAL });
@@ -102,6 +105,7 @@ export function oneRoutes(runtime: (ctx: RequestContext) => CoachRuntime): Recor
       },
     },
     'one-settings': {
+      coachPass: true,
       async PATCH(ctx) {
         const body = record(await ctx.body()), rt = runtime(ctx);
         if (body.reminder !== undefined && body.reminder !== null && !validReminder(body.reminder)) throw new SchoodAIError('invalid_request', 'reminder must be between 08:00 and 21:59.', 400, { field: 'reminder' });

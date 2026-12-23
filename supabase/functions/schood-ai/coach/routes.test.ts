@@ -1,4 +1,4 @@
-import { equal, ID, ok, SECRET } from '../fixture.test.ts';
+import { equal, ID, ok, SECRET, USERS } from '../fixture.test.ts';
 import { chess, start } from './one/testkit.ts';
 import { coachStack } from './harness.ts';
 import { OLD_COACHES, resultLabel } from './old-coaches.ts';
@@ -26,6 +26,28 @@ Deno.test('coach routes: worker-only routes, the update body and Mini App sign-i
   equal((await mint('700100', init.replace('Dilnoza', 'Dilnozb'))).status, 401, 'tampered data is refused');
   s.advance(2 * 86_400_000);
   equal((await (await mint('700100', init)).json()).reason, 'telegram_expired', 'old launch data is refused');
+});
+
+Deno.test('coach routes: a Schood admin gets a pass for the coach pages only, never a session', async () => {
+  const token = Object.entries(USERS).find(([, user]) => user.id === ID.admin)![0], CHAT = '700300';
+  const s = await coachStack({ users: { ...USERS, [token]: { ...USERS[token as keyof typeof USERS], telegramChatId: CHAT } } as typeof USERS });
+  const init = await s.initData('any', CHAT);
+  const open = async () => (await (await s.f.worker('coach/miniapp-session', 'POST', ID.admin, CHAT, { pack: 'any', init_data: init })).json()) as { pass?: { token: string; user_id: string; expires_at: number }; session?: unknown };
+  const { pass, session } = await open();
+  equal([session, pass!.user_id, s.f.memory.audit.some((entry) => entry.event === 'core.coach_pass_issued'), s.f.memory.audit.some((entry) => entry.event === 'core.session_issued')], [undefined, ID.admin, true, false], 'a pass, on record, and no session');
+  const use = (method: string, path: string, value = pass!.token, body?: unknown) => s.f.call(method, path, { token: null, headers: { authorization: `Bearer ${value}` }, ...(body === undefined ? {} : { body }) });
+  equal((await use('GET', 'coach/one')).status, 200, 'their topics');
+  equal((await use('PATCH', 'coach/one-settings', pass!.token, { locale: 'uz' })).status, 200, 'their settings');
+  equal((await use('GET', 'coach/one-review')).status, 200, 'their cards');
+  for (const path of ['core/me', 'core/credits', 'coach/certificates', 'learner/consent', 'admin/settings', 'admin/models']) equal((await use('GET', path)).status === 200, false, `${path} stays shut`);
+  equal((await use('GET', 'core/me')).status, 401, 'the rest of Schood does not know the pass');
+  equal((await use('POST', 'coach/update', pass!.token, { pack: 'any' })).status, 401, 'nor do the bot\'s own routes');
+  const [head, body, signature] = pass!.token.split('.');
+  const forged = btoa(JSON.stringify([ID.plus, '700100', pass!.expires_at])).replace(/=+$/, '');
+  equal((await use('GET', 'coach/one', `${head}.${forged}.${signature}`)).status, 401, 'nobody can change whose pass it is');
+  equal((await use('GET', 'coach/one', `${head}.${body}.`)).status, 401, 'an unsigned pass');
+  s.advance(2 * 3_600_000 + 1000);
+  equal((await use('GET', 'coach/one')).status, 401, 'it ends after two hours');
 });
 
 Deno.test('coach routes: the retired coaches answer to nothing', async () => {

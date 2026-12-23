@@ -1,3 +1,4 @@
+import type { CoachPass } from './coach-pass.ts';
 import type {
   AccessDecision, Capability, CreditKey, PlanCode, Registry, RegistryModel, RegistryProvider, RegistryRoute, Role, Schema, Switches, WorkspaceKind,
 } from '../../../packages/ai-core/src/mod.ts';
@@ -52,6 +53,8 @@ export interface RouteHandler {
    * a user throws, ctx.ai included. Only ctx.paidBy(centreWorkspaceId) can pay for AI here.
    */
   anonymous?: boolean | AnonymousOptions;
+  /** Coach area only: also open to a coach pass (coach-pass.ts), the coach window's sign-in for Schood admins. The caller then counts as 'service'. */
+  coachPass?: boolean;
 }
 /** One feature area: `/schood-ai/<area>/<action>`. */
 export interface FeatureModule {
@@ -659,6 +662,11 @@ export interface RequestContext {
      * A signed-in caller may mint only their own. Hand the tokens to that person only; never log or store them.
      */
     sessionFor(userId: string, options: { reason: string }): Promise<MintedSession>;
+    /**
+     * For a Schood admin in the coach's window, where `sessionFor` refuses them: a two-hour pass for the coach's
+     * own routes only. Worker routes of the coach area, after Telegram's signature was checked. Audited; 60 an hour and 300 a day.
+     */
+    coachPass(): Promise<CoachPass>;
     /** System routes only: telegram-link's answer (status and JSON) for a Telegram account's link status or a web link token. */
     telegramLink(input: TelegramLinkInput): Promise<{ status: number; data: unknown }>;
   };

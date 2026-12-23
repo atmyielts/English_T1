@@ -221,9 +221,10 @@ export function createWorker(deps: WorkerDeps) {
     if (!identity) return reply(401, { code: 'telegram_invalid' });
     const linked = await linkedUser(identity.telegram_user_id);
     if (!linked.userId) return reply(200, { linked: false, pack: ANY, link_url: linkUrl });
-    const result = await relay<{ session?: unknown; code?: string }>('miniapp-session', linked.userId, identity.telegram_user_id, { pack: ANY, init_data: initData });
-    if (result.status !== 200 || !result.data?.session) return reply(result.status === 200 ? 502 : result.status, { code: result.data?.code ?? 'session_unavailable' });
-    return reply(200, { linked: true, pack: ANY, session: result.data.session });
+    const result = await relay<{ session?: unknown; pass?: unknown; code?: string }>('miniapp-session', linked.userId, identity.telegram_user_id, { pack: ANY, init_data: initData });
+    if (result.status !== 200 || !(result.data?.session || result.data?.pass)) return reply(result.status === 200 ? 502 : result.status, { code: result.data?.code ?? 'session_unavailable' });
+    // A Schood admin gets a pass for the coach's own pages in place of a session.
+    return reply(200, { linked: true, pack: ANY, ...(result.data.session ? { session: result.data.session } : { pass: result.data.pass }) });
   }
 
   // --- the short menu button, once per isolate ------------------------------------------------------------
@@ -231,7 +232,10 @@ export function createWorker(deps: WorkerDeps) {
   async function profileSync(): Promise<void> {
     if (profiled || !token) return;
     profiled = true;
-    await telegram(token, deps.fetch).call('setChatMenuButton', { menu_button: { type: 'web_app', text: MENU_BUTTON_TEXT, web_app: { url: `${appUrl}/coach/any` } } });
+    const api = telegram(token, deps.fetch), hook = await api.call<{ url?: string; pending_update_count?: number; last_error_date?: number; last_error_message?: string }>('getWebhookInfo', {});
+    // Whether Telegram really delivers people's messages here (wrangler tail shows it).
+    console.log(JSON.stringify({ event: 'coach_webhook', ok: hook.ok, here: hook.result?.url?.endsWith('/tg/any') ?? false, waiting: hook.result?.pending_update_count ?? null, last_error: hook.result?.last_error_message ?? null, last_error_at: hook.result?.last_error_date ?? null }));
+    await api.call('setChatMenuButton', { menu_button: { type: 'web_app', text: MENU_BUTTON_TEXT, web_app: { url: `${appUrl}/coach/any` } } });
   }
 
   // --- the cron ------------------------------------------------------------------------------------------------
@@ -244,8 +248,8 @@ export function createWorker(deps: WorkerDeps) {
     const payload = await due.json().catch(() => ({})) as { deliveries?: Delivery[] };
     if (!due.ok || !Array.isArray(payload.deliveries)) { console.error(JSON.stringify({ event: 'coach_cron_due_failed', status: due.status })); return { sent: 0, failed: 0, blocked: 0 }; }
     const results: { id: string; status: 'sent' | 'failed' | 'blocked'; reason?: string }[] = [];
-    // The free plan allows 50 subrequests per run: the due list, the report and the menu button take three.
-    let budget = SUBREQUESTS - 3;
+    // The free plan allows 50 subrequests per run: the due list, the report, the webhook check and the menu button take four.
+    let budget = SUBREQUESTS - 4;
     for (const delivery of payload.deliveries) {
       if (delivery.pack !== ANY || !/^\d{1,20}$/.test(delivery.chatId)) { results.push({ id: delivery.id, status: 'failed', reason: 'no_bot' }); continue; }
       const cost = delivery.messages.reduce((sum, message) => sum + (message.kind === 'text' ? splitHtml(message.html).length : 1), 0);
