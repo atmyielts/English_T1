@@ -272,6 +272,12 @@ Deno.test('the pieces: sums, numbers, plans, reading a drifting answer, formatti
   equal(wrongSums('2x + 3 = 11, 12 × 7 = 84, 1/3 = 0.33, 10 - 4 = 7, 5 + 5 = 10 apples'), [{ written: '10 - 4 = 7', right: '6' }], 'only plain sums that are wrong');
   equal([sameNumber('0,33', 1 / 3), sameNumber('0.3', 1 / 3), sameNumber('0', 1 / 3), sameNumber('1/3', 1 / 3), sameNumber('119', 120)], [true, true, false, true, false], 'rounding');
   equal([numberIn('it is 120'), numberIn('x = -4'), numberIn('3 1/2'), numberIn('no idea')], ['120', '-4', '3 1/2', null], 'the number in a sentence');
+  // Money is written as 29 000, 5,000 or 5.000 here.
+  equal(['29 000', '29 000 so‘m', 'javob: 1 250 000', '5,000', '5.000', '1,234.56'].map((said) => sameNumber(numberIn(said)!, { '29 000': 29000, '29 000 so‘m': 29000, 'javob: 1 250 000': 1250000, '5,000': 5000, '5.000': 5000, '1,234.56': 1234.56 }[said]!)), [true, true, true, true, true, true], 'thousands');
+  equal([sameNumber('2,5', 2.5), sameNumber('2.500', 2.5), sameNumber('5,000', 50), sameNumber('0,125', 125), sameNumber('12', 12000)], [true, true, false, false, false], 'decimals stay decimals');
+  equal(wrongSums('29 000 × 3 = 87 000, 1,000 + 500 = 1,500, 29.000 + 500 = 29.500, 1,250 + 1 = 2,250'), [], 'right sums with thousands are left alone');
+  equal(wrongSums('29 000 × 3 = 90 000'), [{ written: '29000 × 3 = 90000', right: '87000' }], 'a wrong one is found');
+  equal(fillSums('{{= 1,000*5}} {{= 29 000*3}} {{= 0,25*480}}').text, '5000 87000 120', 'and the calculator reads them');
   equal(readLesson({ reply: ' hi ', steps: ['1. One', '- Two', { title: 'Three' }, 'Four', 'Five', 'Six', 'Seven'], subject: { title: 'T' }, answer_was: 'maybe', lang: 'fr' }).steps, ['One', 'Two', 'Three', 'Four', 'Five', 'Six'], 'cleaned');
   let failed = ''; try { readLesson({ reply: 'x', steps: ['a', 'b'] }); } catch (cause) { failed = String(cause); } ok(failed.includes('4 to 6 steps'), 'a short plan is sent back');
   equal(clip('One. Two. Three.', 10), 'One. Two.', 'cut at a sentence');
