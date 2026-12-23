@@ -1,6 +1,7 @@
 import { adminModule } from './admin/mod.ts';
 import { centreModule } from './centre/mod.ts';
 import { coachModule } from './coach/mod.ts';
+import { isCoachPass, readCoachPass, signCoachPass } from './coach-pass.ts';
 import { createRequestContext, type ContextDeps } from './context.ts';
 import type { SystemJob } from './registries.ts';
 import { runSystemTick } from './scheduler.ts';
@@ -141,6 +142,7 @@ export function createSchoodAIHandler(deps: HandlerDeps, options: HandlerOptions
       if (module.area === 'admin' && !handler.adminPermission) throw new Error(`admin/${action} needs an admin permission`);
       if (module.area === 'admin' && handler.service) throw new Error(`admin/${action} cannot accept the worker`);
       if (module.area === 'admin' && (handler.system || handler.anonymous)) throw new Error(`admin/${action} cannot be a system or anonymous route`);
+      if (handler.coachPass && (module.area !== 'coach' || handler.service || handler.system || handler.anonymous)) throw new Error(`${module.area}/${action}: a coach pass opens only the coach's own signed-in routes`);
       if ([handler.service, handler.system, handler.anonymous].filter(Boolean).length > 1) throw new Error(`${module.area}/${action}: service, system and anonymous are separate kinds of route`);
       if (handler.anonymous && typeof handler.anonymous === 'object') {
         const { perMinute = ANONYMOUS_DEFAULTS.perMinute, perDay = ANONYMOUS_DEFAULTS.perDay, rateKey, cors, ipLimit, unkeyedLimit } = handler.anonymous;
@@ -170,7 +172,7 @@ export function createSchoodAIHandler(deps: HandlerDeps, options: HandlerOptions
 
   const contextDeps = (responseHeaders: Record<string, string>): ContextDeps => ({
     repo: deps.repository, gateway: deps.gateway, plans: deps.plans, stores, isAdmin: deps.isAdmin, callFunction: deps.callFunction,
-    sendTelegram: deps.sendTelegram, mintSession: deps.mintSession, telegramLink: deps.telegramLink, onboardingTaken: deps.onboardingTaken, after, now, responseHeaders,
+    sendTelegram: deps.sendTelegram, mintSession: deps.mintSession, ...(secret ? { signCoachPass: (userId: string, chatId: string) => signCoachPass(secret, userId, chatId, now()) } : {}), telegramLink: deps.telegramLink, onboardingTaken: deps.onboardingTaken, after, now, responseHeaders,
   });
   // The scheduler (scheduler.ts): answers at once and runs the due jobs after the response.
   if (routes.has('core/system-tick')) throw new Error('route core/system-tick is built in');
@@ -287,12 +289,22 @@ export function createSchoodAIHandler(deps: HandlerDeps, options: HandlerOptions
         caller = 'service';
       } else {
         const token = (req.headers.get('authorization') ?? '').replace(/^Bearer\s+/i, '').trim();
-        const authed = token ? await deps.repository.user(token) : null;
-        if (!authed) return fail(401, 'unauthorized', 'Sign in to continue.');
-        const profile = await deps.repository.profile(authed.id);
-        if (profile && !profile.isActive) return fail(403, 'account_inactive', 'This account is not active.');
-        user = { id: authed.id, email: authed.email, token, via: 'jwt', telegramChatId: profile?.telegramChatId ?? null };
-        caller = 'user';
+        if (isCoachPass(token)) {
+          // A Schood admin in the coach's window: this person, on the coach's own routes, while the chat stays linked.
+          const pass = secret && handler.coachPass ? await readCoachPass(secret, token, now()) : null;
+          if (!pass) return fail(401, 'unauthorized', 'Sign in to continue.');
+          const profile = await deps.repository.profile(pass.userId);
+          if (!profile?.isActive || profile.telegramChatId !== pass.chatId) return fail(403, 'user_not_linked', 'This Telegram chat is not linked to that Schood account.');
+          user = { id: profile.id, email: null, token: null, via: 'service', telegramChatId: pass.chatId };
+          caller = 'service';
+        } else {
+          const authed = token ? await deps.repository.user(token) : null;
+          if (!authed) return fail(401, 'unauthorized', 'Sign in to continue.');
+          const profile = await deps.repository.profile(authed.id);
+          if (profile && !profile.isActive) return fail(403, 'account_inactive', 'This account is not active.');
+          user = { id: authed.id, email: authed.email, token, via: 'jwt', telegramChatId: profile?.telegramChatId ?? null };
+          caller = 'user';
+        }
       }
       if (area === 'admin') {
         const gate = await deps.adminGate(req, handler.adminPermission!);

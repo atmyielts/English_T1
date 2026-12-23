@@ -8,7 +8,8 @@ import { auth, observeAccount } from '../core/session.ts';
 //      holds it) and finds the linked Schood account through telegram-link;
 //   2. the schood-ai function checks Telegram's Ed25519 signature again with the
 //      bot's public id and signs the person in with a normal Supabase session.
-// The session then lives in the same auth client as on the web. Nothing here needs
+// The session then lives in the same auth client as on the web. A Schood admin gets a pass
+// for the coach's own pages instead; it is kept only in this window's memory. Nothing here needs
 // Telegram's script: the two calls the app makes to the Telegram client are posted
 // directly.
 
@@ -42,19 +43,26 @@ const publish = (next: TelegramLink) => { link = next; for (const listener of li
 export const telegramLink = () => link;
 export function onTelegramLink(listener: () => void) { listeners.add(listener); return () => { listeners.delete(listener); }; }
 
+interface Pass { token: string; user_id: string; expires_at: number }
+let pass: Pass | null = null;
+const passNow = () => (pass && pass.expires_at * 1000 > Date.now() + 60_000 ? pass : null);
+
 let exchanging: Promise<void> | null = null;
 function exchange(): Promise<void> {
-  if (!launch || !auth) return Promise.resolve();
+  if (!launch || !auth || passNow()) return Promise.resolve();
   exchanging ??= (async () => {
     const { data } = await auth.getSession();
     if (data.session) { publish({ ...link, state: 'linked' }); return; }
     publish({ ...link, state: 'working' });
     try {
       const response = await fetch(`${WORKER}/miniapp/session`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pack: 'any', init_data: launch.initData }), signal: AbortSignal.timeout(20_000) });
-      const payload = await response.json().catch(() => ({})) as { linked?: boolean; link_url?: string; code?: string; session?: { access_token: string; refresh_token: string } };
+      const payload = await response.json().catch(() => ({})) as { linked?: boolean; link_url?: string; code?: string; session?: { access_token: string; refresh_token: string }; pass?: Pass };
       if (response.ok && payload.linked && payload.session) {
         const { error } = await auth.setSession({ access_token: payload.session.access_token, refresh_token: payload.session.refresh_token });
         publish({ state: error ? 'failed' : 'linked', linkUrl: null, code: error ? 'session_unavailable' : null });
+      } else if (response.ok && payload.linked && payload.pass) {
+        pass = payload.pass;
+        publish({ state: 'linked', linkUrl: null, code: null });
       } else if (response.ok && payload.linked === false) {
         publish({ state: 'unlinked', linkUrl: payload.link_url ?? null, code: null });
       } else {
@@ -70,19 +78,24 @@ function exchange(): Promise<void> {
 }
 
 /** Tries the sign-in again after a failure (no connection, or Schood was busy). */
-export const retrySignIn = () => { void exchange(); };
+export const retrySignIn = () => { void exchange().then(() => reached?.()); };
+let reached: (() => void) | null = null;
 
 /** The session source's work (telegram.ts delegates here). */
 export async function token(): Promise<string | null> {
   await exchange();
+  const held = passNow();
+  if (held) return held.token;
   const { data } = await auth!.getSession();
   return data.session?.access_token ?? null;
 }
 export function observe(changed: (userId: string) => void): () => void {
   let stop = () => {};
   let closed = false;
-  void exchange().then(() => { if (!closed) stop = observeAccount(changed); });
-  return () => { closed = true; stop(); };
+  const start = () => { if (closed) return; stop(); stop = () => {}; const held = passNow(); if (held) changed(held.user_id); else stop = observeAccount(changed); };
+  reached = start;
+  void exchange().then(start);
+  return () => { closed = true; reached = null; stop(); };
 }
 export function signIn() { if (link.linkUrl) openOutside(link.linkUrl); }
-export async function signOut() { await auth?.signOut({ scope: 'local' }); }
+export async function signOut() { pass = null; await auth?.signOut({ scope: 'local' }); }

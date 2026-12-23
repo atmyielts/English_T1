@@ -1,33 +1,37 @@
 {
   "schemaVersion": 1,
-  "releaseId": "telegram-connected",
+  "releaseId": "schood-coach-admin-pass",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "platform"
+    "schood-ai"
   ],
   "migrations": [],
-  "edgeFunctions": [],
+  "edgeFunctions": [
+    "schood-ai"
+  ],
   "sharedEdgeConsumers": [],
   "workers": [
-    "schood-online-bot"
+    "schood-coach-bots"
   ],
   "requiredSecrets": [],
   "rolloutOrder": [
-    "worker:schood-online-bot",
     "pages",
-    "verify:telegram-connected"
+    "worker:schood-coach-bots",
+    "function:schood-ai",
+    "verify:schood-coach-admin-pass"
   ],
   "manualFollowUps": [
-    "Deploy the bot with npx wrangler deploy in workers/schood-online-bot. It asks the live telegram-link function whether the Telegram is connected; that function is not changed.",
-    "The worker secret SUPABASE_URL was missing until 2026-12-23 and has been set; the bot could not answer anyone without it."
+    "After Pages: wrangler deploy in workers/schood-coach-bots, then supabase functions deploy schood-ai --project-ref bbjawctnqrufvnesdsel. The function goes last: an older Worker or page does not know the pass."
   ],
   "verification": [
-    "/pay in @schoodonlinebot does not offer to connect a Telegram that is already connected.",
-    "The account page says that Telegram is connected instead of offering to link it again."
+    "A Schood admin opens the coach's window from the bot and sees their topics, with no sign-in.",
+    "The same pass is refused by core/me and every admin route.",
+    "wrangler tail shows coach_webhook with here: true and no fresh last_error.",
+    "Database connections stay flat after the function is deployed."
   ],
   "rollback": {
-    "frontend": "Roll the schood-platform Pages project back to the previous deployment.",
-    "backend": "npx wrangler rollback in workers/schood-online-bot returns the bot to its previous version."
+    "frontend": "Roll the schood-ai Pages project back to the previous deployment.",
+    "backend": "Function: redeploy schood-ai from the previous main commit; passes already given stop working. Worker: wrangler rollback."
   }
 }
