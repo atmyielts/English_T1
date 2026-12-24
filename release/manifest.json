@@ -1,37 +1,32 @@
 {
   "schemaVersion": 1,
-  "releaseId": "schood-coach-admin-pass",
+  "releaseId": "tribute-pause",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "schood-ai"
+    "platform"
   ],
   "migrations": [],
-  "edgeFunctions": [
-    "schood-ai"
-  ],
+  "edgeFunctions": [],
   "sharedEdgeConsumers": [],
   "workers": [
-    "schood-coach-bots"
+    "schood-online-bot"
   ],
   "requiredSecrets": [],
   "rolloutOrder": [
+    "worker:schood-online-bot",
     "pages",
-    "worker:schood-coach-bots",
-    "function:schood-ai",
-    "verify:schood-coach-admin-pass"
+    "verify:tribute-pause"
   ],
   "manualFollowUps": [
-    "After Pages: wrangler deploy in workers/schood-coach-bots, then supabase functions deploy schood-ai --project-ref bbjawctnqrufvnesdsel. The function goes last: an older Worker or page does not know the pass."
+    "Tribute refused all 27 products until support is told what a buyer gets. tribute_products.is_active is false for all of them. When Tribute approves: check every web link opens, save new product ids if they changed, set is_active, then set TRIBUTE_OPEN to true in workers/schood-online-bot/src/pay.ts and apps/platform/src/pages/PricingPage.tsx."
   ],
   "verification": [
-    "A Schood admin opens the coach's window from the bot and sees their topics, with no sign-in.",
-    "The same pass is refused by core/me and every admin route.",
-    "wrangler tail shows coach_webhook with here: true and no fresh last_error.",
-    "Database connections stay flat after the function is deployed."
+    "Pricing and checkout do not mention Tribute.",
+    "/pay in @schoodonlinebot names Click only."
   ],
   "rollback": {
-    "frontend": "Roll the schood-ai Pages project back to the previous deployment.",
-    "backend": "Function: redeploy schood-ai from the previous main commit; passes already given stop working. Worker: wrangler rollback."
+    "frontend": "Roll the schood-platform Pages project back to the previous deployment.",
+    "backend": "Worker: wrangler rollback."
   }
 }
