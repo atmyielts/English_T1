@@ -22,7 +22,8 @@ import { useI18n } from '../i18n';
 import { inWords } from '../content/serviceTexts';
 import { SisterDot, SisterEdge } from '../lib/sister';
 import { homeOf, inLanguage, sisterOf, SISTERS } from '../lib/sisterServices';
-import { guideRequest } from '../lib/guideClient';
+import { guideStatus } from '../lib/guideClient';
+import { readRemembered, remember } from '../lib/remembered';
 import { guideCopy } from '../components/guide/copy';
 
 type ProductRow = {
@@ -69,10 +70,10 @@ export const HomePage: React.FC = () => {
   const navigate = useNavigate();
   const location = useLocation();
   const { t, locale, say } = useI18n();
-  const [guideEnabled, setGuideEnabled] = useState(false);
+  const [guideEnabled, setGuideEnabled] = useState(() => readRemembered<boolean>('guide.enabled') ?? false);
   useEffect(() => {
     let mounted = true;
-    void guideRequest<{ enabled: boolean }>('/status').then(result => { if (mounted) setGuideEnabled(result.enabled); }).catch(() => { /* Keep existing browsing when the guide is unavailable. */ });
+    void guideStatus().then(result => { remember('guide.enabled', result.enabled); if (mounted) setGuideEnabled(result.enabled); }).catch(() => { /* Keep existing browsing when the guide is unavailable. */ });
     return () => { mounted = false; };
   }, []);
 
@@ -90,9 +91,11 @@ export const HomePage: React.FC = () => {
     platformJourney.track('platform_home_viewed', { once: true });
   }, []);
 
-  const [loading, setLoading] = useState(true);
+  // The public service list from the last visit shows at once; the fresh list replaces it.
+  const [rememberedProducts] = useState(() => readRemembered<ProductRow[]>('home.products') ?? []);
+  const [loading, setLoading] = useState(rememberedProducts.length === 0);
   const [error, setError] = useState<string | null>(null);
-  const [products, setProducts] = useState<ProductRow[]>([]);
+  const [products, setProducts] = useState<ProductRow[]>(rememberedProducts);
   const [entitlements, setEntitlements] = useState<Set<string>>(new Set());
   const [email, setEmail] = useState<string | null>(null);
   const [role, setRole] = useState<string>('user');
@@ -183,7 +186,6 @@ export const HomePage: React.FC = () => {
   useEffect(() => {
     let cancelled = false;
     const run = async () => {
-      setLoading(true);
       setError(null);
 
       try {
@@ -206,8 +208,12 @@ export const HomePage: React.FC = () => {
         });
 
         if (!cancelled) setProducts(sorted);
+        // Only a signed-out visitor's list is kept: it is the one anybody may see.
+        const { data: sessionData } = await supabase.auth.getSession();
+        if (!sessionData.session) remember('home.products', sorted);
       } catch (e) {
-        if (!cancelled) setError(e instanceof Error ? e.message : t('home.error.load'));
+        // A failed refresh leaves the remembered list in place.
+        if (!cancelled && rememberedProducts.length === 0) setError(e instanceof Error ? e.message : t('home.error.load'));
       } finally {
         if (!cancelled) setLoading(false);
       }

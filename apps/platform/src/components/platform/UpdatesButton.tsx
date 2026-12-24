@@ -13,6 +13,7 @@ import {
   readSeenUpdateIds,
 } from '../../lib/updates';
 import { useI18n } from '../../i18n';
+import { readRemembered, remember } from '../../lib/remembered';
 
 const HIDDEN_PREFIXES = ['/auth', '/admin', '/candidate', '/peer-review', '/marketplace', '/writing-tutor', '/speaking-coach'];
 
@@ -21,16 +22,23 @@ export const UpdatesButton: React.FC = () => {
   const location = useLocation();
   const { t } = useI18n();
   const [accessToken, setAccessToken] = useState<string | null>(null);
+  const [sessionKnown, setSessionKnown] = useState(false);
   const [unreadCount, setUnreadCount] = useState(0);
   const [currentItemIds, setCurrentItemIds] = useState<string[]>([]);
-  const [announcements, setAnnouncements] = useState<PlatformAnnouncement[]>([]);
+  // The public updates from the last visit show at once; the fresh list replaces them.
+  const [announcements, setAnnouncements] = useState<PlatformAnnouncement[]>(
+    () => readRemembered<PlatformAnnouncement[]>('updates.public') ?? [],
+  );
 
   const isUpdatesPage = location.pathname.startsWith('/updates');
   const isHidden = HIDDEN_PREFIXES.some((prefix) => location.pathname.startsWith(prefix));
   const hasUnread = unreadCount > 0;
 
   useEffect(() => {
-    supabase.auth.getSession().then(({ data }) => setAccessToken(data.session?.access_token ?? null));
+    supabase.auth.getSession().then(({ data }) => {
+      setAccessToken(data.session?.access_token ?? null);
+      setSessionKnown(true);
+    });
     const { data: sub } = supabase.auth.onAuthStateChange((_event, session) => setAccessToken(session?.access_token ?? null));
     return () => sub.subscription.unsubscribe();
   }, []);
@@ -39,6 +47,7 @@ export const UpdatesButton: React.FC = () => {
     try {
       const res = await supportAnnouncementsList({ limit: 100, accessToken });
       setAnnouncements(res.announcements ?? []);
+      if (!accessToken) remember('updates.public', res.announcements ?? []);
     } catch {
       // Keep updates button non-blocking if announcements endpoint is temporarily unavailable.
       setAnnouncements([]);
@@ -86,8 +95,9 @@ export const UpdatesButton: React.FC = () => {
   }, [accessToken]);
 
   useEffect(() => {
-    void loadAnnouncements();
-  }, [loadAnnouncements]);
+    // Wait until we know whether someone is signed in, so a signed-in visitor is not asked twice.
+    if (sessionKnown) void loadAnnouncements();
+  }, [loadAnnouncements, sessionKnown]);
 
   useEffect(() => {
     let cancelled = false;

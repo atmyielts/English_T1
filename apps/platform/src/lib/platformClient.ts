@@ -2332,8 +2332,16 @@ export const supportAnnouncementsList = async (
 ): Promise<{ announcements: PlatformAnnouncement[] }> => {
   const qs = new URLSearchParams({ action: 'announcements' });
   if (typeof opts?.limit === 'number' && Number.isFinite(opts.limit)) qs.set('limit', String(Math.floor(opts.limit)));
+  const url = `${edgeBase}/support-center?${qs.toString()}`;
+  if (!opts?.accessToken) {
+    // A signed-out visitor asks with no headers: a plain GET needs no permission round trip first.
+    try {
+      const plain = await fetch(url);
+      if (plain.ok) return (await plain.json()) as { announcements: PlatformAnnouncement[] };
+    } catch { /* Ask again the full way. */ }
+  }
   const headers = opts?.accessToken ? apiHeaders(opts.accessToken) : publicApiHeaders;
-  const res = await fetch(`${edgeBase}/support-center?${qs.toString()}`, { method: 'GET', headers });
+  const res = await fetch(url, { method: 'GET', headers });
   if (!res.ok) {
     const details = await readJsonOrText(res);
     throw new Error(`GET /support-center?action=announcements failed (${res.status}): ${JSON.stringify(details)}`);
