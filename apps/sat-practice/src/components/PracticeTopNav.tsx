@@ -60,7 +60,7 @@ export const PracticeTopNav = (props: { streakDays?: number; xp?: number }) => {
       if (event.relatedTarget instanceof Node && !event.currentTarget.contains(event.relatedTarget)) setOpen(false);
     }}>
     <Link to="/dashboard" className="brand">
-      <img src="/schood-logo.png" alt="Schood" />
+      <img src="/schood-logo-128.png" alt="Schood" />
       <div>
         <strong>{t('app.name')}</strong>
         <span>{t('app.tagline')}</span>

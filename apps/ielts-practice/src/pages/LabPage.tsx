@@ -781,7 +781,7 @@ export const LabPage = () => {
     <div className="practice-root lab-root">
       <header className="lab-topbar">
         <Link className="brand" to={backPath}>
-          <img src="/schood-logo.png" alt="Schood" />
+          <img src="/schood-logo-128.png" alt="Schood" />
           <div>
             <strong>{t('lab.brand')}</strong>
             <span>{labKind}</span>

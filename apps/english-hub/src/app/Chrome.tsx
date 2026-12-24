@@ -27,7 +27,7 @@ export const HubHeader = () => {
       onKeyDown={(event) => { if (event.key === 'Escape') setOpen(false); }}
     >
       <Link className="en-brand" to={session ? '/today' : '/'}>
-        <img src="/schood-logo.png" alt="" width={46} height={46} />
+        <img src="/schood-logo-128.png" alt="" width={46} height={46} />
         <span className="en-brand-copy">
           <strong>Schood English</strong>
           <small>{t('app.tagline')}</small>

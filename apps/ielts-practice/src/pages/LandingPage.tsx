@@ -72,7 +72,7 @@ export const LandingPage = () => {
   return <div className="practice-root ielts-practice-landing">
     <PublicExamHeader tone="ielts"
       labels={{ sections: t('shell.nav.label'), menu: t('shell.menu'), more: t('shell.nav.more') }}
-      brand={<Link to="/"><img src="/schood-logo.png" alt="" />{t('shell.brand')}</Link>}
+      brand={<Link to="/"><img src="/schood-logo-128.png" alt="" />{t('shell.brand')}</Link>}
       primary={<>
         <Link to="/today">{t('shell.nav.today')}</Link>
         <Link to="/library">{t('library.title')}</Link>

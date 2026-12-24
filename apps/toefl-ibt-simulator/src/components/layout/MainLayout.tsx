@@ -112,7 +112,7 @@ export const MainLayout: React.FC<MainLayoutProps> = ({ children }) => {
           title={t('nav.schood_home')}
           aria-label={t('nav.schood_home')}
         >
-          <img src="/schood-logo.png" alt="" aria-hidden="true" className="h-7 w-7 rounded-lg object-contain" />
+          <img src="/schood-logo-128.png" alt="" aria-hidden="true" className="h-7 w-7 rounded-lg object-contain" />
         </a>
 
         <div className="mt-5 flex flex-col items-center gap-4">

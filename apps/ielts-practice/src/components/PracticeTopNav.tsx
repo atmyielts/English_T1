@@ -119,7 +119,7 @@ export const PracticeTopNav: React.FC<PracticeTopNavProps> = ({
 
   const brandContent = (
     <>
-      <img src="/schood-logo.png" alt="Schood" />
+      <img src="/schood-logo-128.png" alt="Schood" />
       <div>
         <strong>{title}</strong>
         <span>{subtitle}</span>

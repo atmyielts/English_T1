@@ -64,7 +64,7 @@ export const WorkspaceNavigation = ({
       if (event.key === 'Escape' && mobileOpen) { event.preventDefault(); closeMenu(); }
     }}>
       <div className="brand" title={subtitle}>
-        <span className="workspace-brand-logo" aria-hidden="true"><img src="/schood-logo.png" width="40" height="40" alt="" /></span>
+        <span className="workspace-brand-logo" aria-hidden="true"><img src="/schood-logo-128.png" width="40" height="40" alt="" /></span>
         <div className="brand-copy">
           <strong>{translate("Schood")}</strong>
           <p>{translate(title)}</p>

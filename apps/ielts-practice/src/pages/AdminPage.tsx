@@ -527,7 +527,7 @@ export const AdminPage = () => {
     <div className="practice-root admin-root">
       <header className="admin-header">
         <Link className="brand admin-brand" to="/dashboard">
-          <img src="/schood-logo.png" alt="Schood" />
+          <img src="/schood-logo-128.png" alt="Schood" />
           <div>
             <strong>IELTS Practice Admin</strong>
             <span>Content factory, publishing, and recommendation controls</span>

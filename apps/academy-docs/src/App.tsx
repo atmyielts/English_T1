@@ -1148,7 +1148,7 @@ const App = () => {
       <header className="hero">
         <nav className="topbar" aria-label="Primary">
           <a className="brand" href="#top" aria-label="Schood Academy Docs home">
-            <img src="/schood-logo.png" alt="" />
+            <img src="/schood-logo-128.png" alt="" />
             <span>{copy.docsLabel}</span>
           </a>
           <div className="topbar-actions">
