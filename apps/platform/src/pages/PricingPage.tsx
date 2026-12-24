@@ -15,8 +15,8 @@ import type { TranslationKey } from '../i18n/locales/en';
 import { platformJourney } from '../lib/journeyAnalytics';
 import { EXAM_FAMILIES, examFamilyForSlug } from '../content/examFamilies';
 
-// Tribute is reviewing our products and nobody can buy there. Set to true when it opens again.
-const TRIBUTE_OPEN = false;
+// Set to false whenever nobody can buy on Tribute, so nobody is sent there.
+const TRIBUTE_OPEN: boolean = true;
 
 const ENGLISH_BUNDLE_SLUG = 'english-all';
 

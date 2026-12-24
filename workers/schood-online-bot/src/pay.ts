@@ -1,6 +1,6 @@
 /** /pay: explains how to pay on schood.online. Nothing is sold in the bot: Telegram allows only Stars for that. */
-/** Tribute is reviewing our products and nobody can buy there, so nobody is sent there. Set to true when it opens again. */
-const TRIBUTE_OPEN = false;
+/** Set to false whenever nobody can buy on Tribute, so nobody is sent there. */
+const TRIBUTE_OPEN: boolean = true;
 const clickOnly = {
   en: "<b>How to pay for Schood</b>\n\nChoose a plan on schood.online and pay there with Click.",
   ru: "<b>Как оплатить Schood</b>\n\nВыберите тариф на schood.online и оплатите там через Click.",
