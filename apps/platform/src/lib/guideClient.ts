@@ -70,6 +70,19 @@ export function forgetGuideCredential() {
     localStorage.removeItem(storageKey);
   } catch { /* No storage permission. */ }
 }
+/**
+ * Whether the guide is switched on. The answer is the same for everyone, so it is asked
+ * with no headers: a plain GET needs no permission round trip first.
+ */
+export async function guideStatus(): Promise<{ enabled: boolean }> {
+  try {
+    const response = await fetch(`${edgeBase}/guide/status`, {
+      signal: AbortSignal.timeout(15000),
+    });
+    if (response.ok) return await response.json() as { enabled: boolean };
+  } catch { /* Ask again the full way. */ }
+  return guideRequest<{ enabled: boolean }>("/status");
+}
 export async function guideRequest<T>(
   path: string,
   options: {
