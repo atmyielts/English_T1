@@ -1,4 +1,12 @@
 /** /pay: explains how to pay on schood.online. Nothing is sold in the bot: Telegram allows only Stars for that. */
+/** Tribute is reviewing our products and nobody can buy there, so nobody is sent there. Set to true when it opens again. */
+const TRIBUTE_OPEN = false;
+const clickOnly = {
+  en: "<b>How to pay for Schood</b>\n\nChoose a plan on schood.online and pay there with Click.",
+  ru: "<b>Как оплатить Schood</b>\n\nВыберите тариф на schood.online и оплатите там через Click.",
+  uz: "<b>Schood uchun qanday to‘lanadi</b>\n\nTarifni schood.online saytida tanlang va o‘sha yerda Click orqali to‘lang.",
+} as const;
+
 const words = {
   en: {
     text: "<b>How to pay for Schood</b>\n\nChoose a plan on schood.online and pay there.\n\n<b>Card from Uzbekistan:</b> Click.\n<b>Card from another country:</b> Tribute, for most plans. It has Telegram's verified badge, and Schood never sees your card.",
@@ -22,8 +30,10 @@ const words = {
 
 export const payMessage = (siteUrl: string, languageCode: string | undefined, connected: boolean): { text: string; rows: { text: string; url: string }[][] } => {
   const code = String(languageCode ?? "").slice(0, 2).toLowerCase();
-  const w = code === "ru" || code === "uz" ? words[code] : words.en;
+  const lang = code === "ru" || code === "uz" ? code : "en";
+  const w = words[lang];
   const rows = [[{ text: w.plans, url: `${siteUrl}/pricing` }]];
+  if (!TRIBUTE_OPEN) return { text: clickOnly[lang], rows };
   if (!connected) rows.push([{ text: w.connect, url: `${siteUrl}/account?telegram=link` }]);
   return { text: `${w.text}\n\n${connected ? w.connected : w.notConnected}`, rows };
 };

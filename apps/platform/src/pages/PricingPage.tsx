@@ -15,6 +15,9 @@ import type { TranslationKey } from '../i18n/locales/en';
 import { platformJourney } from '../lib/journeyAnalytics';
 import { EXAM_FAMILIES, examFamilyForSlug } from '../content/examFamilies';
 
+// Tribute is reviewing our products and nobody can buy there. Set to true when it opens again.
+const TRIBUTE_OPEN = false;
+
 const ENGLISH_BUNDLE_SLUG = 'english-all';
 
 type ProductRow = {
@@ -691,7 +694,7 @@ export const PricingPage: React.FC = () => {
             <p className="text-gray-700 mt-2 max-w-2xl">
               {selectedProduct ? t('pricing.subtitle') : t('pricing.overview.desc')}
             </p>
-            <p className="text-sm text-gray-600 mt-2 max-w-2xl">{t('pricing.waysToPay')}</p>
+            {TRIBUTE_OPEN ? <p className="text-sm text-gray-600 mt-2 max-w-2xl">{t('pricing.waysToPay')}</p> : null}
             {selectedProduct ? (
               <div className="mt-3 text-sm text-gray-700 flex items-center gap-2">
                 <Layers size={16} className="text-gray-500 shrink-0" />
