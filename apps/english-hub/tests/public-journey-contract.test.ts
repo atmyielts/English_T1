@@ -48,7 +48,8 @@ Deno.test("the public English journey speaks to learners and preserves a context
 
 Deno.test("the English app keeps its own responsive, accessible look", async () => {
   const styles = await Deno.readTextFile(new URL("../src/english.css", import.meta.url));
-  assertStringIncludes(styles, "family=Outfit");
+  const page = await Deno.readTextFile(new URL("../index.html", import.meta.url));
+  assertStringIncludes(page, "family=Outfit");
   assertStringIncludes(styles, ".en-rail");
   assertStringIncludes(styles, "@media (max-width: 720px)");
   assertStringIncludes(styles, "prefers-reduced-motion");
