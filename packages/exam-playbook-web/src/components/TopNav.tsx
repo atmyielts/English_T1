@@ -58,7 +58,7 @@ export const TopNav = () => {
       }}
     >
       <Link to="/" className="brand">
-        <img src="/schood-logo.png" alt="" width={40} height={40} />
+        <img src="/schood-logo-128.png" alt="" width={40} height={40} />
         <div>
           <strong>{config.serviceName}</strong>
           <span>{t('brand.tagline')}</span>
@@ -138,7 +138,7 @@ const LandingHeader = () => {
     : access.status === 'anonymous' ? <a href={signInUrl(config.productSlug)}>{t('nav.signIn')}</a> : null;
   return <PublicExamHeader tone={config.exam}
     labels={{ sections: config.serviceName, menu: t('nav.openMenu'), more: t('nav.more') }}
-    brand={<Link to="/"><img src="/schood-logo.png" alt="" />{config.serviceName}</Link>}
+    brand={<Link to="/"><img src="/schood-logo-128.png" alt="" />{config.serviceName}</Link>}
     primary={<>
       <Link to="/modules">{t('nav.modules')}</Link>
       <Link to="/plans">{t('nav.plans')}</Link>

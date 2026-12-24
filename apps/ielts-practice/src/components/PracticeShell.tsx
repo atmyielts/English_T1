@@ -92,7 +92,7 @@ export const PracticeShell = ({ children, reviewsDueCount = 0, extraLinks = [], 
         }}>
           <div className="practice-sidebar-head">
             <Link to="/today" className="practice-sidebar-brand" onClick={closeSidebar}>
-              <img src="/schood-logo.png" alt="Schood" />
+              <img src="/schood-logo-128.png" alt="Schood" />
               <div>
                 <strong>{t('shell.brand')}</strong>
                 <span>{t('shell.workspace')}</span>

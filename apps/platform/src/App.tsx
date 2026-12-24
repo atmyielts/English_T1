@@ -1,4 +1,5 @@
 import React, { Suspense, lazy, useEffect } from 'react';
+import { HomePage } from './pages/HomePage';
 import { observeGuideArrival } from '../../../packages/journey-analytics/src/guide-arrival';
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { RequireAuth } from './components/platform/RequireAuth';
@@ -37,7 +38,6 @@ const lazyWithChunkRetry = <T extends React.ComponentType<any>>(factory: () => P
   });
 
 const AuthPage = lazyWithChunkRetry(() => import('./pages/AuthPage').then((m) => ({ default: m.AuthPage })));
-const HomePage = lazyWithChunkRetry(() => import('./pages/HomePage').then((m) => ({ default: m.HomePage })));
 const AboutPage = lazyWithChunkRetry(() => import('./pages/AboutPage').then((m) => ({ default: m.AboutPage })));
 const FAQPage = lazyWithChunkRetry(() => import('./pages/FAQPage').then((m) => ({ default: m.FAQPage })));
 const ContactPage = lazyWithChunkRetry(() => import('./pages/ContactPage').then((m) => ({ default: m.ContactPage })));

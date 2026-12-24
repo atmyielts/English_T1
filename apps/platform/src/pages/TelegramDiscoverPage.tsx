@@ -366,7 +366,7 @@ export const TelegramDiscoverPage: React.FC = () => {
                 Find the right Schood path for exams, English, academy learning, center operations, payments, certificates, and support.
               </p>
             </div>
-            <img src="/schood-logo.png" alt="Schood" className="h-14 w-14 shrink-0 rounded-2xl border border-gray-200 object-contain bg-white p-1" />
+            <img src="/schood-logo-128.png" alt="Schood" className="h-14 w-14 shrink-0 rounded-2xl border border-gray-200 object-contain bg-white p-1" />
           </div>
           <div className="mt-4 grid grid-cols-2 gap-2">
             <button

@@ -60,7 +60,7 @@ export const LandingPage = () => {
   return <div className="landing-page sat-practice-landing">
     <PublicExamHeader tone="sat"
       labels={{ sections: t('nav.label'), menu: t('nav.openMenu'), more: t('nav.more') }}
-      brand={<Link to="/"><img src="/schood-logo.png" alt="" />{t('app.name')}</Link>}
+      brand={<Link to="/"><img src="/schood-logo-128.png" alt="" />{t('app.name')}</Link>}
       primary={<>
         <Link to="/short-sets">{t('shortSets.title')}</Link>
         <Link to="/modules">{t('landing.f2.title')}</Link>

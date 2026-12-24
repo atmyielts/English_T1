@@ -64,7 +64,7 @@ export const LandingChrome: React.FC<React.PropsWithChildren> = ({ children }) =
       <a className="skip-link" href="#main">{t('header.skip')}</a>
       <PublicExamHeader tone="ielts"
         labels={{ sections: t('header.primaryNav'), menu: t('header.menu'), more: t('header.more') }}
-        brand={<Link to="/"><img src="/schood-logo.png" alt="" />IELTS Playbook</Link>}
+        brand={<Link to="/"><img src="/schood-logo-128.png" alt="" />IELTS Playbook</Link>}
         primary={<>
           <Link to="/essentials">{t('nav.essentials')}</Link>
           <Link to="/test-types-booking">{t('nav.testPath')}</Link>

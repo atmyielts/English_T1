@@ -1137,7 +1137,7 @@ const defaultClassroomResourceForm = (): ClassroomResourceFormState => ({
 
 const AcademyPublicBrand = () => (
   <a className="academy-public-brand" href="/">
-    <img src="/schood-logo.png" width="32" height="32" alt="" />
+    <img src="/schood-logo-128.png" width="32" height="32" alt="" />
     <span>{translate('Schood Academy')}</span>
   </a>
 );

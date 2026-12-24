@@ -1,4 +1,5 @@
 import React, { Suspense, lazy } from 'react';
+import { LandingPage } from './pages/LandingPage';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { RequireAdmin } from './components/platform/RequireAdmin';
 import { RequireProductEntitlement } from './components/platform/RequireProductEntitlement';
@@ -8,7 +9,6 @@ import { UpdatesButton } from './components/platform/UpdatesButton';
 import { LoadingScreen } from './components/platform/LoadingScreen';
 
 const Dashboard = lazy(() => import('./pages/Dashboard').then((m) => ({ default: m.Dashboard })));
-const LandingPage = lazy(() => import('./pages/LandingPage').then((m) => ({ default: m.LandingPage })));
 const PracticePage = lazy(() => import('./pages/PracticePage').then((m) => ({ default: m.PracticePage })));
 const FullExamPage = lazy(() => import('./pages/FullExamPage').then((m) => ({ default: m.FullExamPage })));
 const StatsPage = lazy(() => import('./pages/StatsPage').then((m) => ({ default: m.StatsPage })));
