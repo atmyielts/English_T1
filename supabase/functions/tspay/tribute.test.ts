@@ -44,7 +44,7 @@ Deno.test("webhook: refuses unsigned, forged and malformed calls and never reach
   assertEquals(calls.length, 0);
   assertEquals(await post(event("new_digital_product", payment)), 200);
   assertEquals(await post(event("digital_product_refunded", payment)), 200);
-  assertEquals(calls.map(([n]) => n), ["tribute_record", "tribute_refund"]);
+  assertEquals(calls.map(([n]) => n), ["tribute_mailbox_put", "tribute_record", "tribute_mailbox_put", "tribute_refund"]);
   failing = true;
   assertEquals(await post(event("new_digital_product", payment)), 500);
   failing = false;

@@ -68,9 +68,10 @@ const webhook = async (req: Request, deps: TributeDeps): Promise<Response> => {
   if (body.length > MAX_BODY) return reply(413, { error: "Too large" });
   if (!await signatureIsValid(body, req.headers.get("trbt-signature"), deps.apiKey)) return reply(401, { error: "Invalid signature" });
 
+  const text = new TextDecoder().decode(body);
   let event: Record<string, unknown>;
   try {
-    event = JSON.parse(new TextDecoder().decode(body));
+    event = JSON.parse(text);
   } catch {
     return reply(400, { error: "Invalid JSON" });
   }
@@ -81,6 +82,17 @@ const webhook = async (req: Request, deps: TributeDeps): Promise<Response> => {
   if (!call) return reply(200, { ok: true, ignored: true });
   const purchase = readPurchase(event.payload);
   if (!purchase) return reply(400, { error: "Invalid purchase" });
+
+  // The same Tribute account sells for the owner's other services. Their payments wait in a mailbox and are not Schood's.
+  const post = await deps.rpc("tribute_mailbox_put", { p_event_name: name, p_product_id: purchase.product_id, p_purchase_id: purchase.purchase_id, p_body: text });
+  if (post.error) {
+    deps.log?.("tribute_mailbox_failed", { name, purchase_id: purchase.purchase_id, error: post.error.message });
+    return reply(500, { error: "Try again" });
+  }
+  if (post.data === true) {
+    deps.log?.("tribute_mailbox_stored", { name, purchase_id: purchase.purchase_id });
+    return reply(200, { ok: true, state: "stored" });
+  }
 
   const { data, error } = await deps.rpc(call, { p_purchase: purchase });
   if (error) {
@@ -105,9 +117,35 @@ const checkout = async (req: Request, url: URL, deps: TributeDeps): Promise<Resp
   return reply(200, deps.apiKey ? offer : { offered: false, last_paid_at: offer.last_paid_at ?? null });
 };
 
+const MAX_DONE = 200;
+
+// Another of the owner's services collects its payments here. It cannot be called from outside, so it asks.
+const outbox = async (req: Request, deps: TributeDeps): Promise<Response> => {
+  const key = req.headers.get("authorization")?.match(/^Bearer ([\x21-\x7e]{32,200})$/i)?.[1];
+  if (!key) return reply(401, { error: "Unauthorized" });
+  const raw = await req.text();
+  if (raw.length > MAX_BODY) return reply(413, { error: "Too large" });
+  let done: unknown;
+  try {
+    done = raw.trim() ? JSON.parse(raw)?.done ?? [] : [];
+  } catch {
+    return reply(400, { error: "Invalid JSON" });
+  }
+  if (!Array.isArray(done) || done.length > MAX_DONE || !done.every((id) => whole(id))) return reply(400, { error: "done must be a list of event ids" });
+  const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(key)));
+  const fingerprint = [...digest].map((b) => b.toString(16).padStart(2, "0")).join("");
+  const { data, error } = await deps.rpc("tribute_mailbox_collect", { p_key_sha256: fingerprint, p_done: done });
+  if (error) {
+    deps.log?.("tribute_outbox_failed", { error: error.message });
+    return reply(503, { error: "Try again" });
+  }
+  return Array.isArray(data) ? reply(200, { events: data }) : reply(401, { error: "Unauthorized" });
+};
+
 export const handleTribute = async (req: Request, deps: TributeDeps): Promise<Response> => {
   const url = new URL(req.url);
   if (url.pathname.endsWith("/tribute/webhook")) return req.method === "POST" ? await webhook(req, deps) : reply(405, { error: "POST only" });
   if (url.pathname.endsWith("/tribute/checkout")) return req.method === "GET" ? await checkout(req, url, deps) : reply(405, { error: "GET only" });
+  if (url.pathname.endsWith("/tribute/outbox")) return req.method === "POST" ? await outbox(req, deps) : reply(405, { error: "POST only" });
   return reply(404, { error: "Not found" });
 };
