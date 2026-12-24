@@ -34,3 +34,13 @@ One plan: `update tribute_products set is_active = false where …`. All of it: 
 Checkout and the pricing page name both ways to pay. @schoodonlinebot answers `/pay` with the same facts and links to the website; it sells nothing itself. Say only what can be checked: Tribute has Telegram's verified badge, and Schood never receives card details. No promises about safety on Tribute's behalf.
 
 Tribute's guide says buyers pay a service fee on top of our price, smaller for larger amounts (wiki.tribute.tg, Fees). Checkout says so. The exact fee has not been seen yet.
+
+## Other services on the same Tribute account
+Tribute calls one address per account, and it is Schood's. Payments for another service (first: the Afterhours bot, @blicko_bot) wait in a mailbox:
+1. The webhook checks the signature as always. If the product is listed in `tribute_mailbox_products`, the event is stored word for word in `tribute_mailbox_events` and Schood does nothing else with it. A product in `tribute_products` always stays with Schood.
+2. The service asks `POST /functions/v1/tspay/tribute/outbox` with `Authorization: Bearer <its key>` and `{"done":[ids it has dealt with]}`. It gets up to 50 events, oldest first: `{"events":[{"id":1,"body":"<the exact text Tribute sent>"}]}`. An event comes again until its id is in `done`.
+3. Only the SHA-256 of the key is stored. Collected events are erased after 30 days.
+
+Adding a service: insert its name and fingerprint into `tribute_mailboxes`, then its product numbers into `tribute_mailbox_products`, both before anything is on sale. Switch off with `update tribute_mailboxes set is_active = false`; its events are still stored.
+
+Release order: the migration first, then the function. The new function without the tables answers 500 to every payment, Schood's too.
