@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "releaseId": "tribute-pause",
+  "releaseId": "tribute-open",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
@@ -14,19 +14,21 @@
   ],
   "requiredSecrets": [],
   "rolloutOrder": [
+    "database:tribute_products.is_active",
     "worker:schood-online-bot",
     "pages",
-    "verify:tribute-pause"
+    "verify:tribute-open"
   ],
   "manualFollowUps": [
-    "Tribute refused all 27 products until support is told what a buyer gets. tribute_products.is_active is false for all of them. When Tribute approves: check every web link opens, save new product ids if they changed, set is_active, then set TRIBUTE_OPEN to true in workers/schood-online-bot/src/pay.ts and apps/platform/src/pages/PricingPage.tsx."
+    "Tribute approved all 27 products on 2026-12-24. Before this release: every payment page opened with the right name and price, then is_active was set to true for all 27."
   ],
   "verification": [
-    "Pricing and checkout do not mention Tribute.",
-    "/pay in @schoodonlinebot names Click only."
+    "Pricing names Click and Tribute in en, ru and uz.",
+    "Checkout offers Tribute beside Click.",
+    "/pay in @schoodonlinebot explains both."
   ],
   "rollback": {
-    "frontend": "Roll the schood-platform Pages project back to the previous deployment.",
+    "frontend": "Set tribute_products.is_active to false: checkout hides Tribute at once. Then roll the platform Pages project back.",
     "backend": "Worker: wrangler rollback."
   }
 }

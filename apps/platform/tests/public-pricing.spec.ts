@@ -565,11 +565,11 @@ for (const [locale, title, pay] of [
 }
 
 for (const locale of ['en', 'ru', 'uz']) {
-  test(`while Tribute is closed, the ${locale} pricing page does not send anyone there`, async ({ page }) => {
+  test(`the ${locale} pricing page names both ways to pay`, async ({ page }) => {
     await page.addInitScript((value) => localStorage.setItem('schood.locale', value), locale);
     await page.goto('/pricing');
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    await expect(page.getByText('Tribute')).toHaveCount(0);
+    await expect(page.getByText(/Click.*Tribute/)).toBeVisible();
   });
 }
 
