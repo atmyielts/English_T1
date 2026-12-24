@@ -4,7 +4,7 @@
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "schood-platform"
+    "platform"
   ],
   "migrations": [],
   "edgeFunctions": [],
