@@ -1,0 +1,212 @@
+{
+  "item": {
+    "slug": "b1-four-people-one-presentation",
+    "title": "Four people, one presentation",
+    "level": "B1",
+    "mission_type": "study",
+    "context_text": "You and three other students have to give a presentation on Thursday. The question is: “Why are the night buses in our city half empty?” It is Sunday evening. There is a lot of material, but nobody has made a plan yet.",
+    "objective_text": "Divide the work fairly, set a time limit that works for everybody and help a nervous partner.",
+    "target_vocabulary": [
+      "slide",
+      "survey",
+      "timetable",
+      "introduction",
+      "mark",
+      "nervous",
+      "practise"
+    ],
+    "cultural_note": "A plan for group work is easier to accept when every line has a name and a day. “Someone should do the slides” usually means that nobody will.",
+    "success_conditions": [
+      "Find the teacher’s rules",
+      "Give every member a part",
+      "Set a day for the slides",
+      "Help a partner who is afraid of speaking"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the teacher’s email and the group chat",
+      "instructions": "First comes an email from the teacher, then the group chat. One offer in the chat breaks one of the teacher’s rules. Can you find it?",
+      "estimated_minutes": 4,
+      "prompt_text": "FROM: Ms Brandt\nDear groups, here are the rules for Thursday. You have twelve minutes altogether, and three of these are for questions. Every member of the group has to speak. Half of your mark is for the whole group, and the other half is for you personally. Please send me your slides by Wednesday at noon.\n\nGROUP CHAT, SUNDAY EVENING\nTimur: I’ll make all the slides if nobody makes me speak.\nEwa: I’m working tonight, and also in the evening on Monday and Tuesday, but I can read and write notes on the bus.\nLin: I’ve got answers from forty students. Do you know what’s interesting? Most of them aren’t afraid of night buses. They just don’t know when the buses leave!\nTimur: Great, that’s our main point.\nEwa: I found an article about a city that put big timetables in its cafés. Is that useful?\nLin: Yes! That could be our idea for the end.\nTimur: So who says what?\nEwa: Can somebody please make a plan? I have to start work in ten minutes.",
+      "questions": [
+        {
+          "prompt": "How long can the group talk before the questions?",
+          "options": [
+            "Three minutes",
+            "Twelve minutes",
+            "Nine minutes"
+          ],
+          "answer_index": 2,
+          "explanation": "There are twelve minutes altogether, and three of them are for questions. 12 − 3 = 9."
+        },
+        {
+          "prompt": "Why can’t the group accept Timur’s offer?",
+          "options": [
+            "Ms Brandt wants every member to speak",
+            "Ms Brandt wants four people to make the slides",
+            "Ewa has already started on the slides"
+          ],
+          "answer_index": 0,
+          "explanation": "Timur wants to make the slides and say nothing, but “every member of the group has to speak”."
+        },
+        {
+          "prompt": "What did Lin find out from the survey?",
+          "options": [
+            "Many students think that night buses are dangerous",
+            "Many students don’t know the timetable",
+            "Many students would rather walk home from a café"
+          ],
+          "answer_index": 1,
+          "explanation": "“Most of them aren’t afraid of night buses. They just don’t know when the buses leave!”"
+        },
+        {
+          "prompt": "When is Ewa free in the evening?",
+          "options": [
+            "On Monday",
+            "On Tuesday",
+            "On Wednesday"
+          ],
+          "answer_index": 2,
+          "explanation": "She works tonight and in the evening on Monday and Tuesday, so Wednesday is her first free evening."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write the plan",
+      "instructions": "Give each of the four people a part, yourself too. Set a day for the slides: they must reach Ms Brandt by Wednesday at noon. Suggest a time to practise together.",
+      "prompt_text": "Group chat: Can somebody please make a plan? Who says what, and what do we need by when?",
+      "estimated_minutes": 6,
+      "min_words": 45,
+      "goal": "Everyone knows what to do, when it must be ready and when the group will practise.",
+      "model_answer": "OK, here is a plan. Timur makes the slides and gives the short introduction. Lin presents the survey. Ewa talks about the city with the timetables in cafés, and I’ll finish with our idea. Please send Timur your notes by Monday evening, so the slides are ready on Tuesday. Let’s practise on Wednesday evening, when Ewa is free.",
+      "points": [
+        {
+          "label": "Give Timur a part",
+          "any": [
+            "timur"
+          ]
+        },
+        {
+          "label": "Give Lin and Ewa their parts",
+          "any": [
+            "lin",
+            "ewa",
+            "survey",
+            "article"
+          ]
+        },
+        {
+          "label": "Say what you will do",
+          "any": [
+            "i'll",
+            "i will",
+            "i can",
+            "i could",
+            "me",
+            "i would",
+            "i'd",
+            "i am going to",
+            "i'm going to",
+            "my part"
+          ]
+        },
+        {
+          "label": "Set a day for the slides",
+          "any": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "noon",
+            "tomorrow"
+          ]
+        },
+        {
+          "label": "Suggest a time to practise",
+          "any": [
+            "practise",
+            "practice",
+            "rehears*",
+            "try it",
+            "meet",
+            "go through it",
+            "run through"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Help Timur",
+      "instructions": "Show Timur that you understand him. Remind him of Ms Brandt’s rule in a friendly way. Then offer him two things that would make it easier, for example a short part, cards or practice.",
+      "prompt_text": "Timur: I really can’t speak in front of thirty people. I’ll forget everything!",
+      "estimated_minutes": 3,
+      "min_words": 25,
+      "goal": "Timur feels understood, knows why he has to speak and accepts help.",
+      "model_answer": "I know how you feel. I get nervous too. But Ms Brandt wants everybody to speak, and it’s part of your mark. You could just do the introduction. It’s only one minute, and you can write it on a card. We’ll practise it together tomorrow.",
+      "points": [
+        {
+          "label": "Show that you understand",
+          "any": [
+            "i know",
+            "understand",
+            "nervous",
+            "me too",
+            "normal",
+            "same",
+            "don't worry",
+            "afraid",
+            "scared",
+            "sorry",
+            "hate it too",
+            "how you feel",
+            "not easy",
+            "difficult"
+          ]
+        },
+        {
+          "label": "Remind him of the rule",
+          "any": [
+            "everybody",
+            "everyone",
+            "every member",
+            "all of us",
+            "each of us",
+            "have to",
+            "has to",
+            "must",
+            "mark",
+            "marks",
+            "rule",
+            "ms brandt",
+            "four of us"
+          ]
+        },
+        {
+          "label": "Offer real help",
+          "any": [
+            "card",
+            "cards",
+            "short",
+            "one minute",
+            "practise",
+            "practice",
+            "together",
+            "first",
+            "read",
+            "notes",
+            "introduction",
+            "slide",
+            "next to you",
+            "help you",
+            "two sentences",
+            "look at me",
+            "write it down"
+          ]
+        }
+      ]
+    }
+  ]
+}

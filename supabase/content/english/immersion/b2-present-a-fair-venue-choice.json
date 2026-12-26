@@ -1,118 +1,247 @@
 {
   "item": {
     "slug": "b2-present-a-fair-venue-choice",
-    "title": "Present a fair venue choice",
+    "title": "Forty-one to thirty-eight",
     "level": "B2",
     "mission_type": "workplace",
-    "context_text": "You help a student society select a venue for an evening event. Both choices have a trade-off that matters to the audience.",
-    "objective_text": "Make a defensible recommendation involving access, capacity, and cost.",
+    "context_text": "Your student club is planning its big end-of-year party. The members voted for the venue, and the Garden Loft won by three votes. You’re on the organising committee, and tonight the contract has to be signed. This afternoon you found out something that the voters didn’t know.",
+    "objective_text": "Recommend a decision after a close vote, protect a member’s privacy and face someone who disagrees.",
     "target_vocabulary": [
-      "capacity",
-      "step-free",
-      "overflow",
-      "quote",
-      "venue"
+      "venue",
+      "deposit",
+      "accessible",
+      "to overrule",
+      "to be fair to",
+      "turnout",
+      "to single somebody out"
     ],
     "success_conditions": [
-      "Make a defensible recommendation involving access, capacity, and cost."
-    ]
+      "See what the vote did and didn’t decide",
+      "Check whether a change can be paid for",
+      "Recommend a solution without naming anyone",
+      "Answer an objection calmly"
+    ],
+    "cultural_note": "If a person hasn’t asked for special treatment, don’t make them the reason in public. Speak about the condition (“there’s no lift”), and about everyone it affects, and leave the name out."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "VENUE QUOTES\nRiverside Room: seventy seats, step-free access, 320,000 som. Garden Loft: ninety seats, stairs only, 280,000 som. Sixty-five people have confirmed, and up to twelve more may come. One confirmed guest needs step-free access. The committee can hire eight overflow seats for Riverside at 3,000 som each. Its budget is 350,000 som.",
-      "estimated_minutes": 4,
+      "title": "Read the papers before the meeting",
+      "instructions": "On the table there are the offers, a returned ticket and a chat. Do the sums as you read, and ask yourself what the voters should have known.",
+      "estimated_minutes": 6,
+      "prompt_text": "THE OFFERS\nGarden Loft: 280,000 som, up to 100 guests. Third floor, wonderful view, no lift. A deposit of 90,000 som has been paid and won’t be returned.\nRiverside Room: 320,000 som, up to 78 guests. Ground floor. No view to speak of.\nOur budget for the venue is 400,000 som. About 75 members are expected.\n\nTHE VOTE\nGarden Loft 41, Riverside Room 38. On the voting page there were four photos of each place, the price and the address.\n\nA NOTE ON A TICKET THAT CAME BACK TODAY\n“Something’s come up, so please give my place to somebody else. Have a great evening! Aziza”\n\nCHAT BETWEEN YOU AND NODIRA, AZIZA’S FRIEND\nNodira: Nothing’s come up. She saw the stairs in the photos of last year’s party.\nYou: Oh no. Nobody thought of that.\nNodira: She doesn’t want a fuss. She said, “Forty-one people want the view. I’m not going to be the girl who took it away from them.” So you didn’t hear it from me.\n\nRUSTAM, COMMITTEE\nI’ve heard rumours. If there’s a problem with the stairs, four of us can carry her up, easy! We asked everybody, and everybody answered. A vote is a vote. If we change it now, why should anyone vote next time?\n\nDILOROM, TREASURER\nIf it costs more than our budget, either the guests pay the difference or we cut the music. And please decide tonight. Both owners are keeping the date for us only until ten o’clock.",
       "questions": [
         {
-          "prompt": "What would Riverside cost with the overflow seats?",
+          "prompt": "Why did Aziza return her ticket?",
           "options": [
-            "344,000 som",
-            "356,000 som",
-            "323,000 som"
+            "She couldn’t get into the venue by herself",
+            "She had already planned something else that evening",
+            "She had voted for the other venue"
           ],
           "answer_index": 0,
-          "explanation": "Eight seats cost 24,000 som, bringing Riverside's total to 344,000."
+          "explanation": "Aziza uses a wheelchair or can’t climb stairs: the Loft is on the third floor and has no lift. “Nothing’s come up,” writes Nodira."
         },
         {
-          "prompt": "Which selection accommodates both the expected maximum and the access need?",
+          "prompt": "What was missing on the voting page?",
           "options": [
-            "Garden Loft",
-            "Riverside with overflow seats",
-            "Riverside with the standard layout alone"
+            "The number of guests",
+            "The price of each place",
+            "The fact that there is no lift"
+          ],
+          "answer_index": 2,
+          "explanation": "The page showed photos, the price and the address, but said nothing about stairs or a lift."
+        },
+        {
+          "prompt": "The club loses its deposit if it changes the venue. Can it still pay for the Riverside Room?",
+          "options": [
+            "Yes, exactly, with nothing left over",
+            "No, it would be 10,000 som short",
+            "Yes, and 80,000 som would be left"
           ],
           "answer_index": 1,
-          "explanation": "Riverside has step-free access and reaches 78 seats, one above the potential group of 77."
+          "explanation": "320,000 for the Riverside Room and the lost 90,000 make 410,000. The budget is 400,000."
+        },
+        {
+          "prompt": "What does Rustam overlook when he offers to carry Aziza?",
+          "options": [
+            "She wants to come as a guest like all the others",
+            "Four people might not be strong enough",
+            "The guests would have to wait for them on the stairs"
+          ],
+          "answer_index": 0,
+          "explanation": "She doesn’t want a fuss. Being carried up in front of everybody would be exactly that."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send the committee a recommendation",
-      "prompt_text": "Committee: Which venue should we book and why?",
-      "instructions": "Recommend the option that meets access, capacity, and budget. Name the amount.",
-      "goal": "Justify your choice with numbers.",
-      "estimated_minutes": 5,
-      "min_words": 36,
-      "model_answer": "I recommend Riverside with the eight overflow seats. It provides step-free access and has space for up to seventy-eight people, which covers the full expected attendance. The total is 344,000 som, leaving 6,000 som in the budget.",
+      "title": "Write your recommendation",
+      "instructions": "The committee will read this before the meeting. Say what you recommend: change the venue, vote again with all the facts, or something else. Explain what the voters didn’t know, and deal with the money. Don’t name Aziza, and don’t say that somebody has complained.",
+      "prompt_text": "Committee chat: Ten minutes until we sign. Any last comments on the Garden Loft?",
+      "estimated_minutes": 8,
+      "min_words": 70,
+      "goal": "The committee can decide on the basis of facts, and nobody is singled out.",
+      "model_answer": "Please don’t sign yet. The Garden Loft is on the third floor and has no lift, and we didn’t mention that on the voting page. So some of our members can’t get in, and the voters didn’t know it. I recommend the Riverside Room. With the lost deposit it costs 410,000 som, which is 10,000 more than we have. We could cover that if every guest paid 150 som more. If you’d rather not decide this without the members, let’s hold a new vote tonight with all the information.",
       "points": [
         {
-          "label": "Recommend Riverside",
+          "label": "Say what you recommend",
           "any": [
-            "Riverside"
+            "recommend*",
+            "riverside",
+            "vote again",
+            "new vote",
+            "second vote",
+            "suggest*",
+            "don’t sign",
+            "do not sign",
+            "not sign",
+            "wait",
+            "change the venue",
+            "should",
+            "propose"
           ]
         },
         {
-          "label": "Address step-free access",
+          "label": "Say what the voters didn’t know",
           "any": [
-            "step-free",
-            "step free"
+            "lift",
+            "stairs",
+            "third floor",
+            "elevator",
+            "didn’t know",
+            "did not know",
+            "didn’t mention",
+            "not mentioned",
+            "accessible",
+            "wheelchair*",
+            "ground floor",
+            "step free",
+            "forgot to"
           ]
         },
         {
-          "label": "Give the revised cost",
+          "label": "Deal with the money",
           "any": [
-            "344,000",
-            "344000",
-            "344 000"
+            "410",
+            "10 000",
+            "90 000",
+            "deposit",
+            "budget",
+            "320",
+            "cost*",
+            "money",
+            "pay",
+            "som",
+            "expensive",
+            "ticket price"
           ]
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Respond to a cheaper suggestion",
-      "prompt_text": "Treasurer: Can we save money by using the loft?",
-      "instructions": "Acknowledge the price advantage, then explain the deciding requirement.",
-      "goal": "Trade off cost and access diplomatically.",
+      "title": "Answer Rustam",
+      "instructions": "Rustam stops you in the corridor. He isn’t a bad person; he believes in votes. Take his argument seriously, then say why this vote is a special case, and why carrying somebody isn’t the answer. Finish with what you’d like him to do.",
+      "prompt_text": "Rustam: So forty-one people don’t count any more? And I said we’d carry her, no problem!",
       "estimated_minutes": 3,
-      "min_words": 23,
-      "model_answer": "I agree the loft is cheaper, but stairs would exclude one confirmed guest. Riverside with the extra seats is within budget and gives everyone a way in.",
+      "min_words": 42,
+      "goal": "Rustam feels heard, and he understands why the result can’t simply stand.",
+      "model_answer": "They do count, and you’re right that a vote has to mean something. But we asked people a question and left out the most important fact. That’s our mistake, not theirs. And about carrying: would you like to arrive at a party on four people’s arms, with everyone watching? I wouldn’t. Help me explain it to the members. They’ll listen to you.",
       "points": [
         {
-          "label": "Acknowledge the lower price",
+          "label": "Take his argument seriously",
           "any": [
-            "cheaper",
-            "costs less",
-            "lower price",
-            "saves money"
+            "you’re right",
+            "you are right",
+            "i understand",
+            "of course",
+            "they do count",
+            "they count",
+            "vote*",
+            "i agree",
+            "good point",
+            "i know",
+            "important",
+            "it’s kind",
+            "kind of you",
+            "i see"
           ]
         },
         {
-          "label": "Identify the access problem",
+          "label": "Say why this vote is special",
           "any": [
+            "didn’t know",
+            "did not know",
+            "didn’t tell",
+            "not told",
+            "never told",
+            "left out",
+            "forgot",
+            "missing",
+            "information",
+            "fact",
+            "facts",
+            "lift",
             "stairs",
-            "step-free",
-            "step free"
+            "mistake",
+            "our fault",
+            "didn’t mention",
+            "elevator"
           ]
         },
         {
-          "label": "Keep the budget in view",
+          "label": "Say why carrying is no answer",
           "any": [
-            "budget",
-            "afford",
-            "within"
+            "carried",
+            "watching",
+            "everybody looks",
+            "everyone looks",
+            "stare*",
+            "embarrass*",
+            "dignity",
+            "like a",
+            "would you like",
+            "how would you",
+            "her own",
+            "herself",
+            "themselves",
+            "by yourself",
+            "independent*",
+            "home",
+            "toilet",
+            "safe",
+            "dangerous",
+            "not a parcel",
+            "feel",
+            "walk in",
+            "like you and me",
+            "like everyone else",
+            "like everybody else",
+            "entertainment",
+            "show",
+            "attention",
+            "fuss",
+            "come in"
+          ]
+        },
+        {
+          "label": "Say what you want him to do",
+          "any": [
+            "help me",
+            "help us",
+            "could you",
+            "can you",
+            "would you",
+            "please",
+            "let’s",
+            "explain",
+            "talk to",
+            "support",
+            "new vote",
+            "vote again",
+            "ask them",
+            "tell them",
+            "join"
           ]
         }
       ]

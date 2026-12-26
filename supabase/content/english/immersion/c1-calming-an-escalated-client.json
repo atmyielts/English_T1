@@ -35,11 +35,11 @@
         {
           "prompt": "What made the impact especially serious, according to Ravshan?",
           "options": [
-            "It happened during the busiest weekend of the season",
-            "Guests left bad online reviews",
-            "The system deleted existing bookings"
+            "Guests left angry reviews of the guesthouses online",
+            "It was the busiest weekend of the season",
+            "The system deleted bookings that had already been made"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"During our busiest weekend of the season, not a single guest could complete a payment.\""
         },
         {
@@ -71,7 +71,7 @@
     {
       "title": "Listen to your CTO's briefing",
       "instructions": "Your CTO briefs you before you reply. Listen and answer the questions.",
-      "prompt_text": "Right, here's what we know. The update itself was fine. The problem was a payment security certificate that expired at the same time, and our monitoring didn't flag it because the alert was going to an old email address. That's on us. It's fixed now, and we've added a second, independent alert. What I can't do is promise it'll never happen again; no one honestly can. But I can commit to notifying clients forty-eight hours before every update. Commercially, I've been cleared to offer one month's fees waived.",
+      "prompt_text": "Right, here's what we know. The update itself was fine. The problem was a payment security certificate that expired at the same time, and our monitoring didn't flag it because the alert was going to an old email address. That's on us. The page that shows free rooms gets its data through the same connection, so it froze as well. That's why their staff couldn't see availability. It's fixed now, and we've added a second, independent alert. What I can't do is promise it'll never happen again; no one honestly can. But I can commit to notifying clients forty-eight hours before every update. Commercially, I've been cleared to offer one month's fees waived.",
       "estimated_minutes": 4,
       "target_skill_key": "listening.detail",
       "kind": "listen",
@@ -81,30 +81,30 @@
           "prompt": "What actually caused the outage?",
           "options": [
             "The software update was faulty",
-            "A payment certificate expired unnoticed",
-            "The client's staff made an error"
+            "The client's staff made an error",
+            "A payment certificate expired unnoticed"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"The update itself was fine. The problem was a payment security certificate that expired.\""
         },
         {
           "prompt": "Why didn't the team notice in time?",
           "options": [
+            "The monitoring system had been switched off for the update",
             "The alert went to an outdated email address",
-            "Nobody was working that night",
-            "The monitoring system was switched off"
+            "Nobody was working that night"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"The alert was going to an old email address.\""
         },
         {
           "prompt": "What is the CTO's position on a guarantee?",
           "options": [
-            "He can guarantee it completely",
-            "He can't honestly promise it, but can commit to advance notice of updates",
-            "He refuses to discuss future risks"
+            "He won’t give one, but offers notice of updates",
+            "He will give one now that a second alert is in place",
+            "He refuses to discuss any future risks with the client"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"What I can't do is promise it'll never happen again… But I can commit to notifying clients forty-eight hours before every update.\""
         }
       ],
@@ -115,7 +115,7 @@
     },
     {
       "title": "Reply to the client",
-      "instructions": "Reply to Ravshan. Acknowledge the impact without being defensive, explain the cause honestly, set out what has changed, and make the compensation offer. Don't promise what you can't deliver.",
+      "instructions": "The facts: a security certificate expired during the update, and the alert went to an old email address. The page with the free rooms uses the same connection, so it stopped working too. It is fixed, and there is now a second alert. You can promise notice of 48 hours before every update and one month without fees. Reply to Ravshan. Acknowledge the impact without being defensive, explain the cause honestly, set out what has changed, and make the compensation offer. Don't promise what you can't deliver.",
       "prompt_text": "To: Ravshan Aliev\nSubject: Re: Completely unacceptable",
       "estimated_minutes": 12,
       "target_skill_key": "writing.task_completion",
@@ -125,14 +125,19 @@
       "goal": "Rebuild trust with an honest, well-structured reply that answers all three demands.",
       "points": [
         {
-          "label": "acknowledge the impact and apologise",
+          "label": "apologise for what happened",
           "any": [
             "apolog*",
             "sorry",
             "regret",
             "frustrat*",
             "impact",
-            "understand"
+            "understand",
+            "our fault",
+            "our mistake",
+            "we failed",
+            "let you down",
+            "responsib*"
           ]
         },
         {
@@ -153,7 +158,16 @@
             "forty eight hours",
             "notify",
             "in advance",
-            "advance notice"
+            "advance notice",
+            "two days",
+            "new alert",
+            "second warning",
+            "two alerts",
+            "another alert",
+            "tell you before",
+            "inform you",
+            "warn you",
+            "independent"
           ]
         },
         {
@@ -164,7 +178,12 @@
             "waive*",
             "free of charge",
             "credit",
-            "compensat*"
+            "compensat*",
+            "free",
+            "no charge",
+            "not charge",
+            "not pay",
+            "refund*"
           ]
         }
       ],
@@ -183,15 +202,38 @@
       "goal": "Be candid about the limits of any guarantee while giving concrete reassurance.",
       "points": [
         {
-          "label": "be honest about what can be promised",
+          "label": "say honestly that you cannot guarantee it",
           "any": [
             "honest*",
             "can't promise",
             "cannot promise",
             "won't pretend",
-            "no one can",
             "nobody can",
-            "absolute*"
+            "absolute*",
+            "can’t guarantee",
+            "cannot guarantee",
+            "can’t give you",
+            "no guarantee",
+            "a lie",
+            "nobody could",
+            "no company",
+            "no system",
+            "can’t say that",
+            "empty promise",
+            "won’t promise",
+            "things can break",
+            "things break",
+            "saying yes",
+            "say yes",
+            "can’t rule out",
+            "cannot rule out",
+            "never say never",
+            "afraid not",
+            "unfortunately not",
+            "impossible",
+            "not possible",
+            "don’t make promises",
+            "no one"
           ]
         },
         {
@@ -203,19 +245,19 @@
             "forty eight",
             "notif*",
             "in advance",
-            "checks"
-          ]
-        },
-        {
-          "label": "commit to the relationship",
-          "any": [
-            "value",
-            "relationship",
-            "personally",
-            "meet",
+            "second alert",
+            "certificate",
+            "two days",
+            "before any update",
+            "before every update",
+            "before each",
+            "warn*",
+            "tell you",
+            "test*",
+            "new alert",
+            "monthly report",
             "report",
-            "monthly",
-            "update you"
+            "check*"
           ]
         }
       ],

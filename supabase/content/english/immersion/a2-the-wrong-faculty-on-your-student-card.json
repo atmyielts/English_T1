@@ -1,0 +1,242 @@
+{
+  "item": {
+    "slug": "a2-the-wrong-faculty-on-your-student-card",
+    "title": "The wrong faculty on your student card",
+    "level": "A2",
+    "mission_type": "study",
+    "context_text": "You study music at a university in Vienna. Your new student card says “Faculty of Law”, so the doors of the music rooms do not open for you. You have an exam on the piano in two weeks and need to practise every day.",
+    "objective_text": "Find out the rules, report the mistake and make sure that you do not pay for it.",
+    "target_vocabulary": [
+      "faculty",
+      "mistake",
+      "collect",
+      "working day",
+      "canteen",
+      "paper card",
+      "practise"
+    ],
+    "cultural_note": "At a university office, start with the fact and not with your feelings: “My card says Law, but I study Music.” Then say what you need. The person at the window can help faster.",
+    "success_conditions": [
+      "Find out what a new card costs and who pays",
+      "Report the mistake by email",
+      "Ask how you can practise until the new card comes",
+      "Explain politely why you should not pay"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the notice about cards",
+      "instructions": "The notice is on the office door. The mistake on your card isn’t your fault. What do the rules say about that?",
+      "estimated_minutes": 3,
+      "prompt_text": "STUDENT CARDS\n\nWindow 3, Monday to Thursday, 9:00 to 12:30\n\nCheck your name, your photo and your faculty before you leave the window.\n\nDid we make a mistake? The new card is free. Bring the wrong card and your passport.\nDid you lose your card, or do you want a different photo? A new card costs 8 euros.\n\nA new card takes three working days. Until then we can give you a paper card. You can use it in the library and the canteen. It does not open any doors.",
+      "questions": [
+        {
+          "prompt": "The office wrote the wrong faculty. What does the new card cost?",
+          "options": [
+            "Nothing",
+            "Eight euros",
+            "Three euros"
+          ],
+          "answer_index": 0,
+          "explanation": "“Did we make a mistake? The new card is free.”"
+        },
+        {
+          "prompt": "What do you take to Window 3?",
+          "options": [
+            "Your passport and a new photo",
+            "Your passport and the wrong card",
+            "The wrong card and eight euros"
+          ],
+          "answer_index": 1,
+          "explanation": "“Bring the wrong card and your passport.”"
+        },
+        {
+          "prompt": "Why is the paper card not enough for you?",
+          "options": [
+            "It costs more than a normal card",
+            "It isn’t accepted in the library",
+            "It doesn’t open the music rooms"
+          ],
+          "answer_index": 2,
+          "explanation": "You need the music rooms, and the paper card “does not open any doors”."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to the office",
+      "instructions": "It is Thursday afternoon and the window is closed. Write an email. Say what is wrong with the card and why it is a problem for you. Ask when you can get the new one.",
+      "prompt_text": "To: Student Office\nSubject: My student card",
+      "estimated_minutes": 5,
+      "min_words": 24,
+      "goal": "The office knows what the mistake is, why it matters and what the student is asking.",
+      "model_answer": "Hello. There is a mistake on my new card. It says “Faculty of Law”, but I study Music. I can’t open the music rooms, and I have a piano exam in two weeks. When can I get the right card? Thank you.",
+      "points": [
+        {
+          "label": "Say what is wrong",
+          "any": [
+            "law",
+            "wrong",
+            "mistake",
+            "not correct",
+            "incorrect",
+            "isn't right",
+            "error"
+          ]
+        },
+        {
+          "label": "Say why it is a problem",
+          "any": [
+            "room",
+            "rooms",
+            "door",
+            "doors",
+            "practise",
+            "practice",
+            "piano",
+            "exam",
+            "can't open",
+            "cannot open"
+          ]
+        },
+        {
+          "label": "Ask about the new card",
+          "any": [
+            "when",
+            "how long",
+            "how soon",
+            "what time",
+            "which day",
+            "how many",
+            "how much time",
+            "can i collect",
+            "can i get",
+            "can i come",
+            "could you",
+            "can you"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read the answer",
+      "instructions": "The office answers on Friday morning. Read the email and answer the questions.",
+      "estimated_minutes": 2,
+      "prompt_text": "Hello,\n\nWe are sorry about the mistake on your card. We are making the new one now. It will be ready on Wednesday, so you can collect it at Window 3 from nine o’clock on that day. Please bring the old card, because we must keep it.\n\nUntil then you can use the music rooms with a teacher or with another student who has a card. We have also told Mr Berger, who looks after the building. He is there every afternoon until six and can open a room for you.\n\nBest wishes,\nHanne Vogel",
+      "questions": [
+        {
+          "prompt": "When can you collect the new card?",
+          "options": [
+            "On Wednesday morning",
+            "On Monday afternoon",
+            "On Friday morning"
+          ],
+          "answer_index": 0,
+          "explanation": "It will be ready on Wednesday, and Window 3 is open from 9:00 to 12:30."
+        },
+        {
+          "prompt": "You want to practise on Monday at four. What can you do?",
+          "options": [
+            "Use the paper card at the door",
+            "Ask Mr Berger to open a room",
+            "Collect a key at Window 3"
+          ],
+          "answer_index": 1,
+          "explanation": "Mr Berger is in the building every afternoon until six and can open a room."
+        },
+        {
+          "prompt": "What happens to the wrong card?",
+          "options": [
+            "You can keep it as a second card",
+            "You must send it to Mr Berger",
+            "You must give it back"
+          ],
+          "answer_index": 2,
+          "explanation": "“Please bring the old card, because we must keep it.”"
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Talk to the officer at Window 3",
+      "instructions": "It is Wednesday. A different officer is at the window. Explain politely why you don’t have to pay. You can show the wrong card and the email from Hanne Vogel.",
+      "prompt_text": "Officer: Here is your new card. That’s eight euros, please.",
+      "estimated_minutes": 2,
+      "min_words": 18,
+      "goal": "The officer understands that the mistake was the office’s and gives the card without payment.",
+      "model_answer": "Excuse me, I think it’s free. It wasn’t my mistake. The office wrote the wrong faculty on it. Here is the old card, and here is the email from Hanne Vogel.",
+      "points": [
+        {
+          "label": "Say that it is free",
+          "any": [
+            "free",
+            "don't have to pay",
+            "do not have to pay",
+            "don't need to pay",
+            "not pay",
+            "shouldn't pay",
+            "nothing to pay",
+            "no money",
+            "without paying",
+            "don't think i should",
+            "do not think i should",
+            "why should i",
+            "don't want to pay",
+            "need to pay",
+            "have to pay",
+            "must pay",
+            "pay nothing",
+            "for free",
+            "not eight",
+            "doesn’t cost",
+            "costs nothing"
+          ]
+        },
+        {
+          "label": "Say whose mistake it was",
+          "any": [
+            "mistake",
+            "wrong",
+            "law",
+            "you wrote",
+            "office wrote",
+            "not my fault",
+            "the office",
+            "error",
+            "not my mistake",
+            "not mine",
+            "your colleague",
+            "somebody here",
+            "wrote law"
+          ]
+        },
+        {
+          "label": "Show or explain something",
+          "any": [
+            "email",
+            "look",
+            "see",
+            "hanne",
+            "vogel",
+            "notice",
+            "this is",
+            "show",
+            "sign",
+            "old card",
+            "says",
+            "i study",
+            "here are",
+            "written here",
+            "as you can see",
+            "this email",
+            "mrs vogel",
+            "ms vogel",
+            "piano"
+          ]
+        }
+      ]
+    }
+  ]
+}

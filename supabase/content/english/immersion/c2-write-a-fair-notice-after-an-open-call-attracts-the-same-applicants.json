@@ -4,78 +4,99 @@
     "title": "Write a fair notice after an open call attracts the same applicants",
     "level": "C2",
     "mission_type": "workplace",
-    "context_text": "An arts organisation published an open call, yet most completed applications came from people it had previously funded. The director wants the evaluation to explain what remains unknown.",
+    "context_text": "An arts organisation published an open call, yet most of the completed applications came from people who had applied before. The director wants the evaluation to explain what remains unknown.",
     "objective_text": "Distinguish open publication from effective reach and propose a demonstrable improvement for the next round.",
     "target_vocabulary": [
-      "reach",
-      "self-selection",
-      "accountability",
-      "nomination",
-      "access"
+      "open call",
+      "newcomer",
+      "remedy",
+      "proportion",
+      "anonymous",
+      "whatsoever"
     ],
     "success_conditions": [
-      "Distinguish open publication from effective reach and propose a demonstrable improvement for the next round.",
-      "State the observed composition",
-      "Extend distribution",
-      "Test comprehension",
-      "Use anonymous measurement"
+      "Report the result",
+      "Say what is not known",
+      "Say how more people will hear about it",
+      "Say how the form will be checked",
+      "Explain how you will count without names"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the evaluation extract",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "The call was posted on the organisation’s site for four weeks. Of 80 completed applications, 54 came from previous applicants. No data were collected on people who saw the call and did not start the form. A dozen applicants said they first heard about it directly from a staff member.",
-      "estimated_minutes": 4,
+      "instructions": "The director calls the competition “open to everyone”, and nothing in this report proves him wrong. Read it, and work out what it doesn’t prove either.",
+      "prompt_text": "EVALUATION EXTRACT: SMALL GRANTS FOR NEW WORK\n\nThe call was on our website for four weeks. We received 80 completed applications, 54 of them from people who had applied before and 26 from people who had not. The director’s summary is that the call was “open to everyone”, and in one sense it was.\n\nWe asked the applicants how they had heard about it. Thirty-one read our newsletter. Twenty-three were told by an earlier applicant. Twelve heard directly from a member of staff. Fourteen found the page by searching.\n\nWhat we did not record. We do not know how many people opened the page, or how many began the form and gave up. The form cannot be saved, so anyone who closes it loses everything. We know this because four people rang us about it. We do not know how many did not ring.\n\nTwo explanations that look the same. Perhaps few newcomers ever heard of the call. Or perhaps many did, opened the form, met the question “Describe your practice in relation to our strategic themes” and closed it again. Either story would leave us with exactly the result we have. The first would call for a better way of spreading the news. The second would call for a better form.\n\nWhat we should not say. A board member has suggested the sentence “New artists show little interest in our programme.” We have no evidence for it whatsoever. Nor do the figures show that newcomers were treated unfairly once they had applied: 9 of the 26 received a grant, and so did 18 of the other 54, which is nearly the same proportion.\n\nWhat could be done. The public library and two art colleges have offered to pass the call on to people who do not know us. And it would take one afternoon to sit down with six people who have never seen the form and ask them to read it aloud.",
+      "estimated_minutes": 7,
       "questions": [
         {
-          "prompt": "What is missing from the organisation’s evidence?",
+          "prompt": "Why does it matter which of the two explanations is true?",
           "options": [
-            "Who saw the call but did not begin an application",
-            "The number of completed applications",
-            "Whether staff ever contacted an applicant"
+            "Only one blames the applicants",
+            "Each would need a different remedy",
+            "The director has already chosen one of them"
           ],
-          "answer_index": 0,
-          "explanation": "The evaluation describes completions but lacks data about non-starters."
+          "answer_index": 1,
+          "explanation": "The first calls for a better way of spreading the news, the second for a better form."
         },
         {
-          "prompt": "What is established about repeat applicants?",
+          "prompt": "What do the figures on grants suggest?",
           "options": [
-            "They submitted more than half of the complete forms",
-            "They alone were eligible",
-            "They all heard about the call from staff"
+            "Newcomers did about as well as the others",
+            "Newcomers sent in the stronger projects",
+            "Newcomers were less likely to succeed"
           ],
           "answer_index": 0,
-          "explanation": "Fifty-four out of eighty completed applications came from previous applicants."
+          "explanation": "9 of 26 and 18 of 54 are nearly the same proportion, about a third."
+        },
+        {
+          "prompt": "What do the four telephone calls prove?",
+          "options": [
+            "Only four people were unable to finish the form",
+            "Four people were refused help by the staff",
+            "At least four people had trouble with the form"
+          ],
+          "answer_index": 2,
+          "explanation": "“We do not know how many did not ring.” Four is a minimum, not a total."
+        },
+        {
+          "prompt": "Why does the writer add “in one sense it was”?",
+          "options": [
+            "Being allowed to apply isn’t the same as being reached",
+            "The call was closed before the four weeks were over",
+            "Staff had kept some places for people they knew"
+          ],
+          "answer_index": 0,
+          "explanation": "Anyone could apply, but the organisation cannot say who found the page or could use the form."
         }
       ]
     },
     {
       "kind": "listen",
       "title": "Hear the panel’s discussion",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "The panel is talking about the next round. Listen for the difference between publishing something and reaching somebody, and for two practical suggestions.",
       "prompt_text": "The director says an open call gives everyone the same chance. A panel member points out that posting a page and being able to use it are different things. They suggest recruiting community partners to circulate the call, then asking a separate group of first-time readers to talk through the requirements on screen.",
       "estimated_minutes": 4,
       "questions": [
         {
           "prompt": "What distinction is the panel member making?",
           "options": [
-            "Public availability differs from practical reach and usability",
-            "Applicants should be invited only by a panel member",
-            "Everyone who sees the page must be funded"
+            "A panel is fairer than an open call",
+            "An application can be complete and still not be good",
+            "A page can be public and still not reach people"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "The panel member separates whether a page is public from who encounters and can use it."
         },
         {
           "prompt": "Why involve first-time readers?",
           "options": [
-            "To identify barriers invisible to experienced applicants",
-            "To make existing applicants ineligible",
-            "To estimate how many awards were given"
+            "They can replace the applicants who have already had a grant",
+            "They can spot what experienced applicants no longer see",
+            "They can tell the panel how many grants should be given out"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "Fresh readers can show where directions or requirements are unclear without relying on prior knowledge."
         }
       ]
@@ -83,32 +104,72 @@
     {
       "kind": "speak",
       "title": "Answer a stakeholder in the hallway",
-      "prompt_text": "A partner asks if the numbers prove the call discriminated against new applicants.",
-      "instructions": "Identify what the figures establish, what comparison is missing and one way to gather evidence.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Partner: So the numbers prove that you discriminate against new artists, don’t they?",
+      "instructions": "Say what the numbers do show and what nobody recorded. Then name one thing you will do to find out more.",
+      "goal": "The partner hears an honest answer that neither admits something unproven nor hides the problem.",
       "estimated_minutes": 6,
       "min_words": 40,
       "model_answer": "Repeat applicants submitted most of the complete forms. We do not know who saw the call or who stopped before starting, so the numbers cannot establish why that happened. Working with community partners and testing the form with first-time readers would give us better evidence.",
       "points": [
         {
-          "label": "Describe the completed forms",
+          "label": "Say what the numbers show",
           "any": [
-            "most of the complete forms",
-            "most completed applications"
+            "54",
+            "fifty four",
+            "two thirds",
+            "most",
+            "more than half",
+            "majority",
+            "26",
+            "twenty six",
+            "a third",
+            "same proportion",
+            "nine",
+            "9"
           ]
         },
         {
-          "label": "Name missing data",
+          "label": "Say what nobody recorded",
           "any": [
-            "who saw the call",
-            "who stopped"
+            "don't know",
+            "do not know",
+            "didn't record",
+            "did not record",
+            "no record",
+            "never counted",
+            "didn't count",
+            "did not count",
+            "can't tell",
+            "cannot tell",
+            "gave up",
+            "missing",
+            "haven't got",
+            "no data",
+            "not measured",
+            "didn't measure",
+            "how many people",
+            "can't say",
+            "cannot say"
           ]
         },
         {
-          "label": "Propose a fresh-user test",
+          "label": "Name a way to find out",
           "any": [
-            "first-time readers",
-            "new readers"
+            "test*",
+            "librar*",
+            "college*",
+            "count",
+            "counting",
+            "ask people",
+            "ask six",
+            "read it aloud",
+            "read the form",
+            "watch",
+            "first time",
+            "never seen",
+            "record",
+            "save*",
+            "sit down with"
           ]
         }
       ]
@@ -116,39 +177,100 @@
     {
       "kind": "reply",
       "title": "Publish a note about the next round",
-      "prompt_text": "Write for current applicants and people who may apply for the first time.",
-      "instructions": "Acknowledge the result accurately. Name one distribution change, one comprehension check and one anonymous way to learn where the process loses people.",
-      "goal": "Distinguish open publication from effective reach and propose a demonstrable improvement for the next round.",
+      "prompt_text": "Website: a note for people who applied last time and people who have never applied",
+      "instructions": "Report the result accurately and say what you do not know. Name one new way of spreading the call, one check of the form, and one way to see where people stop without knowing who they are.",
+      "goal": "Both groups of readers can see what happened, what is unknown and what will be different next time.",
       "estimated_minutes": 15,
       "min_words": 70,
-      "model_answer": "More than half of completed applications came from people who had applied before. We do not yet know whether this reflects who heard about the call or how easy the form was to use. Next round, community partners will share it beyond our own mailing list, and first-time readers will test the instructions before opening day. We will also count anonymous form starts and completions by referral route, so we can see where people stop without collecting their names.",
+      "model_answer": "Of the 80 applications we received last time, 54 came from people who had applied before. We do not know whether others never heard about the call or gave up on the form. Next time the public library and two art colleges will share the call as well. Before it opens, six people who have never seen the form will test it with us. We will also count, anonymously, how many forms are started and where people stop. Newcomers who applied last time did as well as everybody else, so please try.",
       "points": [
         {
-          "label": "State the observed composition",
+          "label": "Report the result",
           "any": [
-            "more than half of completed applications",
-            "most completed applications"
+            "54",
+            "fifty four",
+            "two thirds",
+            "most of",
+            "more than half",
+            "majority",
+            "26",
+            "twenty six",
+            "most applications",
+            "most forms"
           ]
         },
         {
-          "label": "Extend distribution",
+          "label": "Say what is not known",
           "any": [
-            "community partners",
-            "mailing list"
+            "don't know",
+            "do not know",
+            "didn't record",
+            "did not record",
+            "can't tell",
+            "cannot tell",
+            "cannot say",
+            "can't say",
+            "not know",
+            "unknown",
+            "never counted",
+            "did not count",
+            "didn't count",
+            "no record",
+            "not sure"
           ]
         },
         {
-          "label": "Test comprehension",
+          "label": "Say how more people will hear about it",
           "any": [
-            "first-time readers will test",
-            "test the instructions"
+            "librar*",
+            "college*",
+            "partner*",
+            "share",
+            "spread",
+            "pass it on",
+            "pass the call",
+            "posters",
+            "beyond our newsletter",
+            "other organisations",
+            "advertis*"
           ]
         },
         {
-          "label": "Use anonymous measurement",
+          "label": "Say how the form will be checked",
           "any": [
-            "anonymous form starts",
-            "without collecting their names"
+            "test*",
+            "read it aloud",
+            "never seen",
+            "try the form",
+            "try it",
+            "trying",
+            "first time readers",
+            "check the form",
+            "saved",
+            "save",
+            "newcomers will",
+            "plain*",
+            "simpler",
+            "aloud",
+            "go through"
+          ]
+        },
+        {
+          "label": "Explain how you will count without names",
+          "any": [
+            "anonymous*",
+            "without names",
+            "without recording names",
+            "without collecting",
+            "no names",
+            "not names",
+            "not your name",
+            "not ask for your name",
+            "without asking",
+            "without knowing who",
+            "not record who",
+            "nobody will know who",
+            "not who"
           ]
         }
       ]

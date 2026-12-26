@@ -1,0 +1,325 @@
+{
+  "item": {
+    "slug": "c2-word-a-fraud-warning-for-a-bank-app",
+    "title": "Word a fraud warning for a bank app",
+    "level": "C2",
+    "mission_type": "service",
+    "context_text": "You write the texts in a bank’s app. Fraudsters have been telephoning customers, pretending to be the bank’s security team and persuading them to move their savings to a “safe account”. The bank wants a warning that appears at the moment of a transfer. The first version has been tested, with disappointing results.",
+    "objective_text": "Use the evidence from the test to write a warning that reaches a person who trusts the caller, and defend it against a colleague who wants it stronger.",
+    "target_vocabulary": [
+      "impersonate",
+      "plausible",
+      "coach",
+      "dismiss",
+      "deter",
+      "complicit",
+      "liability"
+    ],
+    "cultural_note": "People who have been deceived by a caller are rarely careless. They are usually trying hard to do the right thing, quickly, because someone convincing has told them what the right thing is. A text that calls them careless will be read as a message for someone else.",
+    "success_conditions": [
+      "Explain why the first warning failed",
+      "Write a warning that contradicts the caller’s story",
+      "Give the reader one thing to do",
+      "Resist a stronger but less effective wording"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the test report",
+      "instructions": "The first warning was correct, clear and almost useless. Read the report and find out at which moment the caller had already won, because that’s where your text has to begin.",
+      "estimated_minutes": 8,
+      "prompt_text": "WHAT WE TESTED\nTwo hundred volunteers were asked to make a transfer in a copy of the app while an actor on the telephone, playing “Mr Lang from security”, told them that their account was under attack. All of them knew that they were taking part in a study. None of them knew what it was about. Half saw Version A, half saw a screen without any warning.\n\nVERSION A\n“ATTENTION! Fraud is a serious crime. Never transfer money to people you do not trust. The bank accepts no liability for payments that you have authorised.”\nButtons: Cancel / I understand the risk\n\nWHAT HAPPENED\nWithout a warning, 41 of 100 completed the transfer. With Version A, it was 38. We would not call that a difference.\n\nWHAT PEOPLE TOLD US AFTERWARDS\n“I did trust him. That was the point.”\n“I thought the warning was about the criminals he was protecting me from.”\n“He said, ‘You will now see a message about fraud. That’s quite normal. Press the button on the right.’ And there it was, just as he had said. It made me trust him more.”\n“The bit about liability sounded as if the bank was covering itself. So I stopped reading.”\n\nWHAT WE CONCLUDE\nThe people we need to reach do not believe that they are taking a risk. They believe that they are escaping one. Advice against trusting strangers does not touch them, because the caller is no longer a stranger. The caller has the first word and can announce our text before it appears. We cannot prevent that. We can, however, say something that he cannot explain away: for example, that he would tell them to ignore this very message. A sentence that exposes his next move is worth more than one that condemns his profession.\n\nWe also noticed that the volunteers who stopped did so for a simple reason. They ended the call. Not one person abandoned the transfer while the actor was still talking.\n\nLIMITS\nThese were volunteers with invented money. Real fear is stronger, and real callers are better. Please do not quote our percentages outside the bank.",
+      "questions": [
+        {
+          "prompt": "What do the figures of 41 and 38 suggest?",
+          "options": [
+            "Version A was worse than no warning at all",
+            "Version A persuaded a third of the volunteers",
+            "Version A made practically no difference"
+          ],
+          "answer_index": 2,
+          "explanation": "Out of a hundred people in each group, three fewer completed the transfer. “We would not call that a difference.”"
+        },
+        {
+          "prompt": "Why did the warning about people “you do not trust” miss its target?",
+          "options": [
+            "The volunteers did not read as far as that sentence",
+            "The volunteers trusted the caller by then",
+            "The volunteers knew that he was an actor"
+          ],
+          "answer_index": 1,
+          "explanation": "“I did trust him. That was the point.” The caller “is no longer a stranger”."
+        },
+        {
+          "prompt": "How did the caller turn Version A to his own advantage?",
+          "options": [
+            "He predicted the message and so seemed honest",
+            "He persuaded people to switch the message off",
+            "He claimed that he had written the message himself"
+          ],
+          "answer_index": 0,
+          "explanation": "“And there it was, just as he had said. It made me trust him more.”"
+        },
+        {
+          "prompt": "What does the last observation in the conclusion imply for the new text?",
+          "options": [
+            "It should make the reader argue with the caller",
+            "It should appear before the caller can speak",
+            "It should above all get the reader to hang up"
+          ],
+          "answer_index": 2,
+          "explanation": "Those who stopped had ended the call. Nobody abandoned the transfer while the actor was still talking."
+        },
+        {
+          "prompt": "Which limit does the report admit?",
+          "options": [
+            "The actor followed a different script each time",
+            "The study had less at stake than a real call",
+            "The two groups were of different sizes"
+          ],
+          "answer_index": 1,
+          "explanation": "“These were volunteers with invented money. Real fear is stronger.”"
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write Version B and a note on it",
+      "instructions": "Write the warning first, in no more than sixty words. Contradict the caller’s story, expose what he will say next, and give the reader one thing to do. Then explain to the product team, in two or three sentences, why it differs from Version A.",
+      "prompt_text": "Product team: Please send us the new text for the screen, plus the reasoning behind it.",
+      "estimated_minutes": 10,
+      "min_words": 75,
+      "goal": "The warning speaks to someone who trusts the caller, and the note ties each choice to the evidence.",
+      "model_answer": "Warning: Is somebody on the phone with you now? If they say they are from the bank, they are lying. We never ask customers to move their money to a safe account. The caller may have told you to ignore this message. Hang up and ring the number on the back of your card. Note: Version A warned people about strangers, but by this point they trust the caller. The new text says what he will say before he can use it, and it leaves out liability, which made people stop reading. It asks for one action only, because everyone who stopped in the test had ended the call.",
+      "points": [
+        {
+          "label": "Contradict the caller’s story",
+          "any": [
+            "we never",
+            "never ask*",
+            "never call*",
+            "would never",
+            "will never",
+            "not from the bank",
+            "not from us",
+            "no such thing",
+            "does not exist",
+            "doesn't exist",
+            "there is no",
+            "lying",
+            "we do not",
+            "we don't",
+            "not your bank",
+            "is a criminal",
+            "a thief",
+            "don’t have",
+            "do not have",
+            "fraud*",
+            "the bank never",
+            "bank doesn’t",
+            "bank does not",
+            "no safe accounts",
+            "a trick",
+            "a lie",
+            "not a real"
+          ]
+        },
+        {
+          "label": "Expose his next move",
+          "any": [
+            "ignore",
+            "told you to",
+            "tell you to",
+            "has told you",
+            "may have told",
+            "told you that",
+            "may say",
+            "will say",
+            "he may",
+            "they may",
+            "normal",
+            "press the button",
+            "warned you",
+            "told you about this",
+            "ignore this",
+            "tell* you",
+            "say* that",
+            "next",
+            "predict*",
+            "warned",
+            "he will",
+            "he’ll",
+            "he’s told"
+          ]
+        },
+        {
+          "label": "Give one thing to do",
+          "any": [
+            "hang up",
+            "end the call",
+            "put the phone down",
+            "put down the phone",
+            "ring the number",
+            "call the number",
+            "number on your card",
+            "on the back of your card",
+            "finish the call",
+            "hang* up",
+            "end* the call",
+            "ring us",
+            "call us",
+            "stop the call",
+            "close the call"
+          ]
+        },
+        {
+          "label": "Explain what was wrong with Version A",
+          "any": [
+            "version a",
+            "the old",
+            "first version",
+            "the first",
+            "liability",
+            "strangers",
+            "trust",
+            "trusted",
+            "the old text",
+            "old warning",
+            "old version",
+            "previous*",
+            "trusted him",
+            "trusted the caller",
+            "a sentence about"
+          ]
+        },
+        {
+          "label": "Tie the choice to the test",
+          "any": [
+            "test",
+            "volunteer*",
+            "study",
+            "participants",
+            "in the report",
+            "people who stopped",
+            "ended the call",
+            "those who stopped",
+            "evidence",
+            "nobody stopped",
+            "everyone who",
+            "tested",
+            "testing",
+            "tests",
+            "people who",
+            "thirty eight",
+            "38",
+            "41",
+            "forty one",
+            "took part",
+            "results",
+            "only those"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Defend the text",
+      "instructions": "A colleague from the legal department wants to change your draft. Take the concern seriously. Use the results of the test to show what the two changes would do to the reader, and suggest another place for what the legal department needs.",
+      "prompt_text": "Legal: It’s far too gentle. Put “FRAUD” at the top in red, and we need the sentence about liability back.",
+      "estimated_minutes": 5,
+      "min_words": 40,
+      "goal": "The colleague sees that stronger does not mean more effective and gets a workable alternative.",
+      "model_answer": "I understand that you have to protect the bank, and the sentence should exist somewhere. But we’ve tried it on this screen. People told us that it sounded as if we were covering ourselves, and they stopped reading. The word in red doesn’t help either, because they think it’s about somebody else. Could we put your sentence into the terms, and in the email we send after the transfer? Then this screen can do one job, and that’s to end the call.",
+      "points": [
+        {
+          "label": "Use the results of the test",
+          "any": [
+            "test*",
+            "tried",
+            "told us",
+            "study",
+            "participants",
+            "stopped reading",
+            "38",
+            "41",
+            "no difference",
+            "three people",
+            "result*",
+            "evidence",
+            "tried it",
+            "volunteer*",
+            "people told",
+            "people said",
+            "half of",
+            "the first version",
+            "version a",
+            "numbers",
+            "the report",
+            "we saw"
+          ]
+        },
+        {
+          "label": "Explain the effect on the reader",
+          "any": [
+            "covering ourselves",
+            "somebody else",
+            "someone else",
+            "not about them",
+            "trust*",
+            "the caller",
+            "expect*",
+            "stop reading",
+            "stopped reading",
+            "scare*",
+            "panic",
+            "protecting them",
+            "on their side",
+            "his story",
+            "they think",
+            "protect ourselves",
+            "think that",
+            "meant for",
+            "believe*",
+            "ignore*",
+            "skip*",
+            "against them",
+            "thought that",
+            "care about",
+            "cared about"
+          ]
+        },
+        {
+          "label": "Suggest another place",
+          "any": [
+            "terms",
+            "conditions",
+            "another screen",
+            "next screen",
+            "separate",
+            "after the transfer",
+            "elsewhere",
+            "below",
+            "link",
+            "later",
+            "help page",
+            "confirmation",
+            "somewhere else",
+            "different place",
+            "contract",
+            "letter",
+            "website",
+            "page",
+            "afterwards",
+            "after the",
+            "second screen",
+            "instead",
+            "email*",
+            "later on",
+            "in the app"
+          ]
+        }
+      ]
+    }
+  ]
+}

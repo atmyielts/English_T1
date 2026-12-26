@@ -132,7 +132,7 @@
     },
     {
       "title": "Send your new number",
-      "instructions": "Your friend Aziz cannot call you. Write a short message. Say your phone is OK, say you have a new SIM card, and give him your new number.",
+      "instructions": "Your friend Aziz can’t call you. Write a short message. Say that your phone is OK and that you have a new SIM card. Your new number is 07700 900123. Give it to him.",
       "prompt_text": "Aziz: Hi! I can't call you. Is your phone OK?",
       "estimated_minutes": 3,
       "target_skill_key": "writing.task_completion",
@@ -172,7 +172,17 @@
             "yes",
             "all right",
             "alright",
-            "no problem"
+            "no problem",
+            "is ok",
+            "is okay",
+            "it’s ok",
+            "it’s okay",
+            "ok now",
+            "okay now",
+            "works",
+            "working",
+            "not broken",
+            "great"
           ]
         }
       ],

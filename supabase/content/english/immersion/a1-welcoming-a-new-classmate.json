@@ -34,31 +34,31 @@
         {
           "prompt": "Where is Lena from?",
           "options": [
-            "Germany",
             "Canada",
+            "Germany",
             "Spain"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "The message says \"From: Hamburg, Germany\"."
         },
         {
           "prompt": "What does Lena want to learn?",
           "options": [
-            "English",
             "Uzbek",
+            "English",
             "Cooking"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"She wants to learn Uzbek.\""
         },
         {
           "prompt": "How long is she in Tashkent?",
           "options": [
             "Six weeks",
-            "Six months",
-            "One year"
+            "One year",
+            "Six months"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"She is in Tashkent for six months.\""
         }
       ],
@@ -79,11 +79,11 @@
         {
           "prompt": "What does Lena ask about?",
           "options": [
-            "A good place for plov",
             "A football club",
+            "A good place for plov",
             "The bus to school"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "Lena asks \"Is there a good place for plov near the school?\""
         }
       ],
@@ -95,7 +95,7 @@
     {
       "title": "Write a welcome",
       "instructions": "Write to Lena in the group chat. Say welcome, say your name and one thing you like, and answer her question.",
-      "prompt_text": "Lena: Hi, I'm Lena! Is there a good place for plov near the school?",
+      "prompt_text": "Lena: Is there a good place for plov near the school?",
       "estimated_minutes": 3,
       "target_skill_key": "writing.task_completion",
       "kind": "reply",
@@ -108,7 +108,9 @@
           "any": [
             "welcome",
             "nice to meet",
-            "hello"
+            "hello",
+            "hi",
+            "hey"
           ]
         },
         {
@@ -116,7 +118,9 @@
           "any": [
             "my name",
             "name is",
+            "name's",
             "i am",
+            "i'm",
             "call me"
           ]
         },
@@ -129,7 +133,14 @@
             "street",
             "metro",
             "let's go",
-            "come with"
+            "come with",
+            "there is",
+            "there's",
+            "bazaar",
+            "plov centre",
+            "plov center",
+            "next to",
+            "close to"
           ]
         }
       ],

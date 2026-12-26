@@ -36,20 +36,20 @@
           "prompt": "Which document is NOT on the list?",
           "options": [
             "A passport",
-            "A rental contract",
-            "A driving licence"
+            "A driving licence",
+            "A rental contract"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "The list has a passport, a student card or letter, and proof of address. A driving licence is not on it."
         },
         {
           "prompt": "Can you open an account without an appointment?",
           "options": [
-            "Yes, any time",
-            "No, you need an appointment",
-            "Only on Fridays"
+            "Yes, if you bring all three documents",
+            "Yes, but only before 16:00",
+            "No, you need an appointment"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"We do not open accounts without an appointment.\""
         }
       ],
@@ -80,9 +80,9 @@
         {
           "prompt": "When does the PIN arrive?",
           "options": [
-            "With the card",
+            "In the same envelope as the card",
             "A day or two after the card",
-            "On the same day"
+            "On the day you open the account"
           ],
           "answer_index": 1,
           "explanation": "\"The PIN comes in a separate letter, a day or two after the card.\""
@@ -91,10 +91,10 @@
           "prompt": "What can you use on the first day?",
           "options": [
             "The debit card",
-            "The mobile app",
-            "A cheque book"
+            "A cheque book",
+            "The mobile app"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"You can use the mobile app on the same day.\""
         }
       ],
@@ -117,24 +117,37 @@
         {
           "label": "say who you are",
           "any": [
-            "student",
             "my name",
             "i am",
             "i'm",
             "university",
             "master's",
-            "masters"
+            "masters",
+            "i study",
+            "i’ve just",
+            "i started",
+            "i have just",
+            "dear"
           ]
         },
         {
           "label": "ask for an appointment",
           "any": [
-            "appointment",
             "book",
             "meeting",
             "open an account",
             "open a student account",
-            "account"
+            "come to",
+            "make an",
+            "make a",
+            "visit*",
+            "can i come",
+            "could i come",
+            "possible to come",
+            "get an",
+            "see someone",
+            "open a",
+            "opening"
           ]
         },
         {
@@ -148,7 +161,18 @@
             "morning",
             "afternoon",
             "o'clock",
-            "am"
+            "am",
+            "tomorrow",
+            "next week",
+            "9 00",
+            "10 00",
+            "11 00",
+            "14 00",
+            "15 00",
+            "at ten",
+            "at nine",
+            "at eleven",
+            "at two"
           ]
         }
       ],

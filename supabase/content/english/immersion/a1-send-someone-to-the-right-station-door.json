@@ -1,145 +1,196 @@
 {
   "item": {
     "slug": "a1-send-someone-to-the-right-station-door",
-    "title": "Send someone to the right station door",
+    "title": "“I can give you a lift”",
     "level": "A1",
     "mission_type": "travel",
-    "context_text": "A friend is coming to meet you at a station with two entrances. They have a large suitcase.",
-    "objective_text": "Give your friend a route and a meeting point they can use with a suitcase.",
+    "context_text": "You arrive at Hill Road station. Your suitcase is very heavy, and one wheel is broken. You write to Tom, an English friend. He lives near the station. He wants to help you, but you don’t understand one of his words.",
+    "objective_text": "Understand Tom’s offer, tell him where you are and thank him.",
     "target_vocabulary": [
-      "entrance",
-      "stairs",
-      "meet",
       "lift",
-      "crossing"
+      "suitcase",
+      "wheel",
+      "heavy",
+      "car park",
+      "to mean"
     ],
     "success_conditions": [
-      "Give your friend a route and a meeting point they can use with a suitcase.",
-      "Give the step-free entrance",
-      "Set the meeting point",
-      "Help identify each other"
-    ]
+      "Read the station sign",
+      "Understand a word with two meanings",
+      "Say where you can meet",
+      "Say thank you for the help"
+    ],
+    "cultural_note": "A lift takes you up and down in a building. But “to give somebody a lift” means “to take somebody in your car”. In the USA people say “elevator” for the first one and “a ride” for the second."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the station map",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "North entrance: stairs only. South entrance: lift and ticket machines. From the south doors, go left for the café and right for the toilets.",
-      "estimated_minutes": 3,
+      "title": "Read the station sign",
+      "instructions": "You are down at the trains with your heavy suitcase. Read the sign. Which way is good for you?",
+      "estimated_minutes": 2,
+      "prompt_text": "HILL ROAD STATION\n\nNORTH DOOR\nStairs only\nTaxis\n\nSOUTH DOOR\nLift\nCafé\nCar park\n\nThe lift is open from 6 in the morning to 10 at night.\nToilets are next to the café.",
       "questions": [
         {
-          "prompt": "Which entrance has a lift?",
+          "prompt": "You have a heavy suitcase. Which door is better?",
           "options": [
-            "South",
-            "North",
-            "Neither"
+            "The south door",
+            "Both are fine",
+            "The north door"
           ],
           "answer_index": 0,
-          "explanation": "The lift is marked at the south entrance."
+          "explanation": "There is a lift at the south door. At the north door there are only stairs."
         },
         {
-          "prompt": "Which way from the south doors leads to the café?",
+          "prompt": "Where can a friend wait with a car?",
           "options": [
-            "Left",
-            "Right",
-            "Straight to the stairs"
+            "Next to the trains",
+            "At the north door",
+            "At the south door"
           ],
-          "answer_index": 0,
-          "explanation": "The map puts the café to the left."
+          "answer_index": 2,
+          "explanation": "The car park is at the south door."
+        },
+        {
+          "prompt": "It is eleven at night. What can you not use?",
+          "options": [
+            "The stairs",
+            "The lift",
+            "The north door"
+          ],
+          "answer_index": 1,
+          "explanation": "The lift is open until 10 at night."
         }
       ]
     },
     {
-      "kind": "listen",
-      "title": "Hear your friend’s update",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "Hello! I am on the number six bus. It stops by the north entrance. I can walk along Station Road to the other side. I have my large red suitcase.",
-      "estimated_minutes": 3,
+      "kind": "read",
+      "title": "Read the chat with Tom",
+      "instructions": "Tom has a good idea, but you think of the wrong thing. Read the chat and find out why.",
+      "estimated_minutes": 2,
+      "prompt_text": "Tom: Hi! Are you at the station?\nYou: Yes. My suitcase is so heavy, and one wheel is broken.\nTom: No problem. I can give you a lift.\nYou: Thank you, but they have a lift here. I can see it.\nTom: Ha ha, not that lift! I mean my car. “I can give you a lift” means “You can come with me in my car”.\nYou: Oh! I looked at the lift and thought, “How can he give it to me?”\nTom: You can’t put it in your suitcase, that’s for sure.\nTom: OK, I need ten minutes. My car is small and blue.",
       "questions": [
         {
-          "prompt": "Where does the bus stop?",
+          "prompt": "What does Tom want to do?",
           "options": [
-            "By the north entrance",
-            "By the south entrance",
-            "Outside the café"
+            "Take you in his car",
+            "Show you the way to the lift",
+            "Repair your suitcase"
           ],
           "answer_index": 0,
-          "explanation": "The friend names the north entrance."
+          "explanation": "He says that “I can give you a lift” means “You can come with me in my car”."
         },
         {
-          "prompt": "What can you look for when your friend arrives?",
+          "prompt": "What did you think at first?",
           "options": [
-            "A red suitcase",
-            "A red bus pass",
-            "A red coat"
+            "Tom doesn’t want to come today",
+            "Tom wants to buy me a new suitcase",
+            "Tom wants to give me the station lift"
           ],
-          "answer_index": 0,
-          "explanation": "They say they have a large red suitcase."
-        }
-      ]
-    },
-    {
-      "kind": "speak",
-      "title": "Give spoken directions",
-      "prompt_text": "Your friend calls from the north bus stop and asks which way to go.",
-      "instructions": "Say the street, the door and one useful reason to take that route. Repeat slowly with a pause before the meeting point.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 4,
-      "min_words": 16,
-      "model_answer": "Walk along Station Road to the south entrance. Go through the doors and take the lift. I will meet you by the café.",
-      "points": [
-        {
-          "label": "Say the street",
-          "any": [
-            "Station Road"
-          ]
+          "answer_index": 2,
+          "explanation": "“I looked at the lift and thought, ‘How can he give it to me?’”"
         },
         {
-          "label": "Name the south entrance",
-          "any": [
-            "south entrance",
-            "south doors"
-          ]
-        },
-        {
-          "label": "Mention the lift",
-          "any": [
-            "lift",
-            "elevator"
-          ]
+          "prompt": "What do you look for in ten minutes?",
+          "options": [
+            "A big blue bus",
+            "A small blue car",
+            "A small red car"
+          ],
+          "answer_index": 1,
+          "explanation": "“My car is small and blue.”"
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Write one message for the trip",
-      "prompt_text": "Your friend’s phone battery is nearly empty. Write one message they can read at the bus stop.",
-      "instructions": "Put the door and the reason first. Include what to do when they reach the café. Read the note as if you have never visited this station.",
-      "goal": "Give your friend a route and a meeting point they can use with a suitcase.",
-      "estimated_minutes": 10,
-      "min_words": 35,
-      "model_answer": "Use the south entrance because it has a lift. Walk along Station Road from the bus stop. Go left when you come in. I will wait at the café and look for your red suitcase.",
+      "title": "Tell Tom where you are",
+      "instructions": "Now you are down at the trains. Choose the best door. Tell Tom which door it is, how you go up with your suitcase and where you wait for him.",
+      "prompt_text": "Tom: I’m in the car now. Where can I find you?",
+      "estimated_minutes": 4,
+      "min_words": 15,
+      "goal": "Tom drives to the right door and sees you at once.",
+      "model_answer": "Hi Tom! Please come to the south door. I am taking the lift with my suitcase. I can wait for you in front of the café.",
       "points": [
         {
-          "label": "Give the step-free entrance",
+          "label": "Say which door",
           "any": [
-            "south entrance",
-            "south doors"
+            "south"
           ]
         },
         {
-          "label": "Set the meeting point",
+          "label": "Say how you go up",
           "any": [
+            "lift",
+            "elevator",
+            "go up",
+            "going up",
+            "come up",
+            "coming up"
+          ]
+        },
+        {
+          "label": "Say where you wait",
+          "any": [
+            "car park",
+            "parking",
             "café",
-            "cafe"
+            "cafe",
+            "outside",
+            "in front",
+            "next to",
+            "near",
+            "by the",
+            "at the door",
+            "street",
+            "toilets",
+            "inside",
+            "wait"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Arrive at Tom’s house",
+      "instructions": "Thank Tom for the lift. Then say what you want to do first, for example eat something or sleep a little. Say why.",
+      "prompt_text": "Tom: Here we are! This is my house. What do you want to do now?",
+      "estimated_minutes": 3,
+      "min_words": 10,
+      "goal": "Tom hears a thank-you and knows what you need.",
+      "model_answer": "Thank you for the lift, Tom! Can I drink some tea first? I am very tired after the train.",
+      "points": [
+        {
+          "label": "Say thank you",
+          "any": [
+            "thank*",
+            "so kind",
+            "very kind"
           ]
         },
         {
-          "label": "Help identify each other",
+          "label": "Say what you want",
           "any": [
-            "red suitcase",
-            "red bag"
+            "eat",
+            "food",
+            "hungry",
+            "sleep*",
+            "tired",
+            "rest",
+            "tea",
+            "water",
+            "drink*",
+            "coffee",
+            "shower",
+            "bed",
+            "dinner",
+            "lunch",
+            "sit",
+            "wash",
+            "call",
+            "phone",
+            "suitcase",
+            "walk",
+            "talk"
           ]
         }
       ]

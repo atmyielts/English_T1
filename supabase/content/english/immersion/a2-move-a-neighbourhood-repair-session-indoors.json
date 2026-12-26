@@ -4,8 +4,8 @@
     "title": "Move a neighbourhood repair session indoors",
     "level": "A2",
     "mission_type": "problem_solving",
-    "context_text": "You help at a free event where neighbours bring small broken household items. The rain is starting.",
-    "objective_text": "Move the event indoors and tell booked visitors what they need to know.",
+    "context_text": "You help at a free event where neighbours bring small broken household items. It is usually in the garden, but the forecast for tomorrow is heavy rain.",
+    "objective_text": "Move the event indoors and tell everybody where and when to come.",
     "target_vocabulary": [
       "hall",
       "entrance",
@@ -14,18 +14,18 @@
       "sign"
     ],
     "success_conditions": [
-      "Move the event indoors and tell booked visitors what they need to know.",
-      "Explain the venue change",
+      "Say why the plan changed",
+      "Say where it is now",
       "Name the entrance",
-      "Give visitor opening time",
-      "Address existing bookings"
+      "Say when visitors can go in",
+      "Say what happens to bookings"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the two booking offers",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "It’s going to rain, so you need a room. Eight people will repair things, and each of them needs a table. Which room is right?",
       "prompt_text": "Main hall: free at ten, twelve tables, entrance on Oak Street. Small room: free at nine, four tables, entrance by the car park. Eight repairers need one table each.",
       "estimated_minutes": 3,
       "questions": [
@@ -33,10 +33,10 @@
           "prompt": "Which room has enough tables?",
           "options": [
             "Small room",
-            "Main hall",
-            "Neither"
+            "Neither",
+            "Main hall"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "Eight repairers can use the twelve tables in the main hall."
         },
         {
@@ -54,99 +54,138 @@
     {
       "kind": "listen",
       "title": "Hear what the caretaker can do",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "The caretaker has the keys. Listen. Who can go in early, and who has to wait?",
       "prompt_text": "I can open the main hall at half past nine, but visitors must wait until ten. Please put a sign on the old outside gate. You can bring tools in through the Oak Street door.",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "Who can go in at half past nine?",
           "options": [
-            "All visitors",
             "The team setting up",
-            "Nobody"
+            "Only the visitors",
+            "Anyone with a booking"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "The caretaker distinguishes setup from the visitor opening time."
         },
         {
           "prompt": "Where does a sign need to go?",
           "options": [
             "On each repair table",
-            "On the old outside gate",
-            "Inside the locked small room"
+            "Inside the locked small room",
+            "On the old outside gate"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "A sign at the old gate helps arrivals who have not seen the update."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Brief the first repairer",
-      "prompt_text": "A repairer calls from their car with a bag of tools.",
-      "instructions": "Say when to arrive for setup and which door will be open. Ask for help with one practical job.",
-      "goal": "Give an actionable response to what you just learned.",
+      "title": "Explain the plan to a helper",
+      "prompt_text": "Repairer: I’m putting my tools in the car for tomorrow. Where do I go, and what time?",
+      "instructions": "The caretaker opens the main hall for your team at half past nine. He wants a sign on the old garden gate. Say when to come and which street the door is on. Ask for help with the sign.",
+      "goal": "The repairer comes to the right door in time to set up, and helps with the sign.",
       "estimated_minutes": 4,
-      "min_words": 22,
+      "min_words": 16,
       "model_answer": "Please come to the Oak Street door at half past nine with your tools. Could you help me put a sign on the old outside gate?",
       "points": [
         {
-          "label": "Give setup time",
+          "label": "Give the setup time",
           "any": [
             "half past nine",
-            "9:30"
+            "half past 9",
+            "half nine",
+            "nine thirty",
+            "9 30",
+            "9 30pm",
+            "9 30am",
+            "21 30"
           ]
         },
         {
-          "label": "Name the equipment entrance",
+          "label": "Say where the door is",
           "any": [
-            "Oak Street"
+            "oak street",
+            "oak st",
+            "oak"
           ]
         },
         {
-          "label": "Ask them to help with the sign",
+          "label": "Ask for help with the sign",
           "any": [
-            "put a sign",
-            "help with the sign"
+            "sign",
+            "notice",
+            "poster"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send the visitors a change notice",
-      "prompt_text": "Write a message for people who booked a repair slot.",
-      "instructions": "Explain why the venue changed, name the entrance, and distinguish setup from public opening. Tell people whether to keep their booking.",
-      "goal": "Move the event indoors and tell booked visitors what they need to know.",
+      "title": "Tell the visitors",
+      "prompt_text": "Visitors’ group chat: Is tomorrow’s repair session still in the garden?",
+      "instructions": "Say why the plan changed and where the session is now. Name the entrance and the time when visitors can go in (ten o’clock). Many visitors have booked a time. Tell them that these times stay the same.",
+      "goal": "Visitors go to the right place, do not come too early and keep their bookings.",
       "estimated_minutes": 11,
-      "min_words": 40,
-      "model_answer": "Hello! Because of the rain, tomorrow’s repair session is moving to the main hall. Please enter from Oak Street. We will open the doors to visitors at ten, so keep your booked time if it is ten or later. Look for a sign at the old outside gate.",
+      "min_words": 30,
+      "model_answer": "Hello! Because of the rain, tomorrow’s repair session is moving to the main hall. Please enter from Oak Street. We will open the doors to visitors at ten. Your booked time stays the same. If you see the sign at the old garden gate, just follow it.",
       "points": [
         {
-          "label": "Explain the venue change",
+          "label": "Say why the plan changed",
           "any": [
-            "moving to the main hall",
-            "main hall instead"
+            "rain*",
+            "weather",
+            "wet",
+            "storm"
+          ]
+        },
+        {
+          "label": "Say where it is now",
+          "any": [
+            "main hall",
+            "hall",
+            "inside",
+            "indoors"
           ]
         },
         {
           "label": "Name the entrance",
           "any": [
-            "Oak Street"
+            "oak street",
+            "oak st",
+            "oak"
           ]
         },
         {
-          "label": "Give visitor opening time",
+          "label": "Say when visitors can go in",
           "any": [
-            "at ten",
-            "10 a.m."
+            "ten",
+            "10",
+            "10pm",
+            "10am",
+            "22 00"
           ]
         },
         {
-          "label": "Address existing bookings",
+          "label": "Say what happens to bookings",
           "any": [
-            "keep your booked time",
-            "keep your booking"
+            "book*",
+            "appointment*",
+            "same time",
+            "your time",
+            "your place",
+            "slot*",
+            "times stay",
+            "time stays",
+            "stay* the same",
+            "not change",
+            "don’t change",
+            "doesn’t change",
+            "the same as",
+            "same as before",
+            "no change*",
+            "keep your"
           ]
         }
       ]

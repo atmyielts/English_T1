@@ -1,96 +1,218 @@
 {
   "item": {
     "slug": "a1-return-a-library-umbrella",
-    "title": "Return a library umbrella",
+    "title": "The wrong green umbrella",
     "level": "A1",
     "mission_type": "service",
-    "context_text": "You borrowed a green umbrella. Today your sister can take it back to the library.",
-    "objective_text": "Find the return desk and tell your sister when to go.",
+    "context_text": "Yesterday it rained, and you took your green umbrella home from the library. This morning you open it. There is a name inside: Maria Orlova. This is not your umbrella!",
+    "objective_text": "Find the owner, say sorry and give her umbrella back.",
     "target_vocabulary": [
       "umbrella",
-      "return",
-      "desk",
-      "card"
+      "mistake",
+      "owner",
+      "present",
+      "to look the same",
+      "sorry"
     ],
     "success_conditions": [
-      "Find the return desk and tell your sister when to go."
-    ]
+      "Find out whose umbrella you have",
+      "Say sorry for your mistake",
+      "Agree when and where you can meet",
+      "Give the umbrella back in a friendly way"
+    ],
+    "cultural_note": "For a small mistake, one “I’m so sorry” is enough. Then say how you want to put it right. People remember the second part."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "LIBRARY HALL\nUmbrellas: return to the blue desk by the front door before six. Books go to the red desk by the lift. Bring the small loan card with the umbrella.",
-      "estimated_minutes": 4,
+      "title": "Read the library page",
+      "instructions": "You look at the page “Lost and found” on your phone. Read both notes.",
+      "estimated_minutes": 2,
+      "prompt_text": "LIBRARY: LOST AND FOUND\n\nLOST\nA green umbrella. My name is inside. It was at the front door yesterday at five o’clock. My daughter gave it to me for my birthday. I had to walk home in the rain, and it was a long walk. Please help me!\nMaria Orlova\n\nFOUND\nA green umbrella. No name. It was at the front door yesterday evening. It is now at the blue desk. We are open from 9 to 6.",
       "questions": [
         {
-          "prompt": "Where does the umbrella go?",
+          "prompt": "Whose umbrella did you take home?",
           "options": [
-            "The red desk",
-            "The blue desk",
-            "The lift"
+            "Maria’s",
+            "A library worker’s",
+            "Maria’s daughter’s"
           ],
-          "answer_index": 1,
-          "explanation": "The sign sends umbrellas to the blue desk."
+          "answer_index": 0,
+          "explanation": "Maria’s name is inside the umbrella."
         },
         {
-          "prompt": "Which item goes back with the umbrella?",
+          "prompt": "Why does Maria love her umbrella?",
           "options": [
-            "A book",
-            "A bag",
-            "The loan card"
+            "It is new and very big",
+            "It is from her daughter",
+            "It is the only one she has"
+          ],
+          "answer_index": 1,
+          "explanation": "“My daughter gave it to me for my birthday.”"
+        },
+        {
+          "prompt": "Where is your umbrella now?",
+          "options": [
+            "At Maria’s house",
+            "At the front door",
+            "At the blue desk"
           ],
           "answer_index": 2,
-          "explanation": "The sign says to bring the loan card."
+          "explanation": "The umbrella without a name is at the blue desk."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Text your sister",
-      "prompt_text": "Sister: Where do I go?",
-      "instructions": "Give the desk and the closing time.",
-      "goal": "Tell her how to return it.",
-      "estimated_minutes": 5,
-      "min_words": 12,
-      "model_answer": "Please take it to the blue desk by the front door before six today.",
+      "title": "Write to Maria",
+      "instructions": "Say that you have her umbrella and that it was a mistake. Say sorry. Say when you can bring it. The library is open from 9 to 6.",
+      "prompt_text": "To: Maria Orlova",
+      "estimated_minutes": 4,
+      "min_words": 18,
+      "goal": "Maria knows that her umbrella is safe and when she can have it.",
+      "model_answer": "Dear Maria, I have your green umbrella. It was my mistake, because my umbrella is green too. I am very sorry! I can bring it to the library today at three.",
       "points": [
         {
-          "label": "Name the blue desk",
+          "label": "Say that you have her umbrella",
           "any": [
-            "blue desk"
+            "have your",
+            "your umbrella",
+            "your green",
+            "i took",
+            "have it",
+            "with me",
+            "at my home",
+            "at my house",
+            "at home",
+            "wrong umbrella"
           ]
         },
         {
-          "label": "Give the cutoff",
+          "label": "Say sorry",
           "any": [
-            "before six",
-            "before 6"
+            "sorry",
+            "apolog*",
+            "my mistake",
+            "a mistake"
+          ]
+        },
+        {
+          "label": "Say when you can bring it",
+          "any": [
+            "today",
+            "tomorrow",
+            "o’clock",
+            "at nine",
+            "at ten",
+            "at three",
+            "at four",
+            "at five",
+            "morning",
+            "afternoon",
+            "evening",
+            "after school",
+            "after work",
+            "after lunch",
+            "monday",
+            "friday",
+            "saturday",
+            "now",
+            "at 2",
+            "at 3",
+            "at 4",
+            "at 10"
           ]
         }
       ]
     },
     {
+      "kind": "read",
+      "title": "Read Maria’s answer",
+      "instructions": "Maria answers after five minutes. Read her message. How do you find her?",
+      "estimated_minutes": 2,
+      "prompt_text": "Dear friend,\n\nThank you for your message! Yesterday I was sad, and today I am happy again. Please don’t worry. Two green umbrellas at one door! They look the same.\n\nI am in the library every day at three, because I read stories to small children there. Come to the children’s room and wait for the end of the story. I have white hair and a red bag.\n\nDo you like tea? There is a nice little café next door.\n\nMaria",
+      "questions": [
+        {
+          "prompt": "Is Maria angry with you?",
+          "options": [
+            "No, not at all",
+            "Yes, very angry",
+            "Yes, a little"
+          ],
+          "answer_index": 0,
+          "explanation": "“Today I am happy again. Please don’t worry.”"
+        },
+        {
+          "prompt": "What does she do in the library every day?",
+          "options": [
+            "She looks for old books",
+            "She works at the desk",
+            "She reads to children"
+          ],
+          "answer_index": 2,
+          "explanation": "“I read stories to small children there.”"
+        },
+        {
+          "prompt": "What does she want to do after the story?",
+          "options": [
+            "Walk home with you",
+            "Have tea with you",
+            "Buy a red bag"
+          ],
+          "answer_index": 1,
+          "explanation": "She asks, “Do you like tea?” and tells you about the café next door."
+        }
+      ]
+    },
+    {
       "kind": "speak",
-      "title": "Talk to the library worker",
-      "prompt_text": "Worker: Hello! Can I help?",
-      "instructions": "Name the thing you are returning and offer the card.",
-      "goal": "Return it politely.",
+      "title": "Meet Maria",
+      "instructions": "The story is over, and Maria comes to you. Say who you are. Give her the umbrella. Then answer her question about tea: say yes, or say no in a kind way.",
+      "prompt_text": "Maria: Good afternoon! Are you waiting for me?",
       "estimated_minutes": 3,
-      "min_words": 8,
-      "model_answer": "Hello, I'd like to return this umbrella. Here is the card.",
+      "min_words": 12,
+      "goal": "Maria has her umbrella and a friendly answer about tea.",
+      "model_answer": "Hello, Maria! My name is Jasur. Here is your umbrella. I am sorry about yesterday. Yes, I like tea very much!",
       "points": [
         {
-          "label": "Name the umbrella",
+          "label": "Say who you are",
           "any": [
-            "umbrella"
+            "my name",
+            "i’m",
+            "i am",
+            "it’s me",
+            "i wrote",
+            "this is",
+            "yes"
           ]
         },
         {
-          "label": "Mention the card",
+          "label": "Give her the umbrella",
           "any": [
-            "card"
+            "here is",
+            "here’s",
+            "here you are",
+            "here it is",
+            "this is your",
+            "your green",
+            "i have your",
+            "take it",
+            "umbrella",
+            "this is yours",
+            "it’s yours",
+            "for you"
+          ]
+        },
+        {
+          "label": "Answer about tea",
+          "any": [
+            "tea",
+            "coffee",
+            "café",
+            "cafe",
+            "drink",
+            "love to",
+            "like to"
           ]
         }
       ]

@@ -35,11 +35,11 @@
         {
           "prompt": "What should you say at stand-up?",
           "options": [
-            "Only your problems",
-            "Yesterday's work, today's plan and any problems",
-            "A summary of the whole week"
+            "Only the problems that stop you from finishing a task",
+            "A summary of your whole first week",
+            "Yesterday’s work, today’s plan and any problems"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"Say what you did yesterday, what you'll do today, and any problems.\""
         },
         {
@@ -142,10 +142,10 @@
           "prompt": "Where does the contact form problem happen?",
           "options": [
             "Only on computers",
-            "Only on mobile phones",
-            "On all devices"
+            "On all devices",
+            "Only on mobile phones"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"The contact form problem only happens on mobile phones, not on computers.\""
         },
         {

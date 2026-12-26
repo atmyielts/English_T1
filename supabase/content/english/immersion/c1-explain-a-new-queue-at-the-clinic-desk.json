@@ -1,0 +1,254 @@
+{
+  "item": {
+    "slug": "c1-explain-a-new-queue-at-the-clinic-desk",
+    "title": "Explain a new queue at the clinic desk",
+    "level": "C1",
+    "mission_type": "service",
+    "context_text": "You work at the reception desk of a walk-in clinic. Since Monday patients have no longer been called in the order in which they arrive. A nurse speaks to everybody first and decides who has to be seen soonest. The system works, but the waiting room is angry.",
+    "objective_text": "Explain a fair but unpopular system in plain words, in writing and face to face, without revealing anything about other patients.",
+    "target_vocabulary": [
+      "walk-in",
+      "urgent",
+      "assess",
+      "in order of",
+      "confidential",
+      "reassess",
+      "perceive"
+    ],
+    "cultural_note": "People accept a long wait more easily than an unexplained one. A sign that says “This may take up to two hours, and this is why” causes fewer arguments than one that says “Please be patient”.",
+    "success_conditions": [
+      "Find out what patients really object to",
+      "Describe the system without technical words",
+      "Say what waiting patients can do",
+      "Protect the privacy of other patients"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the report on the first week",
+      "instructions": "The figures in this report look good, and yet the complaints keep coming. Read it with one question in mind: what exactly are people angry about?",
+      "estimated_minutes": 6,
+      "prompt_text": "RECEPTION REPORT, WEEK 1 OF THE NEW SYSTEM\n\nWhat has changed. Until last week we called people in the order in which they had arrived. Now a nurse talks to each patient within fifteen minutes and gives the case one of three colours. Red is seen at once, yellow within an hour, green when nobody in red or yellow is waiting. The colours are written on our screen. Patients are not told their colour.\n\nWhat has improved. Nobody with a red card waited longer than six minutes. Under the old system the longest such wait last month was fifty.\n\nWhat has not. We received thirty-one complaints, against four in a normal week. I have read them all. Only five are about the length of the wait. In fact, the average patient waited three minutes less than before. Nineteen say, in different words, “Someone who came after me went in before me, and nobody would tell me why.” The remaining seven are about the coffee machine, which is another matter.\n\nWhat we have been saying at the desk. Mostly “The nurse decides” and “Please be patient”. One colleague tried to help by explaining that the man in the grey coat had a problem with his heart. She meant well. She also told a whole room something that he had told a nurse in private.\n\nWhat patients do not know. A colour is not final. If someone feels worse, the nurse will see them again and may change it. We have never said this in public. On Thursday a woman sat for forty minutes with a fever that was rising, because she did not want to “push in”.\n\nWhat I suggest. A notice that explains the system in words a tired person can read. And at the desk, a sentence that is true, says something about the system and says nothing about anybody else.",
+      "questions": [
+        {
+          "prompt": "What are most of the complaints really about?",
+          "options": [
+            "Having to wait longer than in the past",
+            "Being overtaken without an explanation",
+            "Having to describe a problem to a nurse"
+          ],
+          "answer_index": 1,
+          "explanation": "Nineteen of the thirty-one say that someone who came later went in first “and nobody would tell me why”."
+        },
+        {
+          "prompt": "What does the figure of six minutes show?",
+          "options": [
+            "The average wait has been cut to six minutes",
+            "The nurse speaks to patients sooner than planned",
+            "The most urgent patients are now seen quickly"
+          ],
+          "answer_index": 2,
+          "explanation": "Nobody with a red card waited longer than six minutes. Before, it had been up to fifty."
+        },
+        {
+          "prompt": "What was wrong with the colleague’s explanation?",
+          "options": [
+            "It revealed private information",
+            "It made the other patients more impatient",
+            "It gave a false reason for the order"
+          ],
+          "answer_index": 0,
+          "explanation": "She “told a whole room something that he had told a nurse in private”."
+        },
+        {
+          "prompt": "What does the case of the woman with the fever show?",
+          "options": [
+            "Patients prefer to be called in the old order",
+            "Patients with a fever should always be red",
+            "Patients need to know that they can speak up"
+          ],
+          "answer_index": 2,
+          "explanation": "She did not want to “push in”, because nobody had told her that a colour can be changed."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write the notice for the waiting room",
+      "instructions": "Use short, friendly sentences. Say who decides the order and on what basis. Warn people that someone who came later may go in first. Say what to do if they feel worse. Be honest about the time.",
+      "prompt_text": "WHY WAS SOMEBODY ELSE CALLED BEFORE ME?",
+      "estimated_minutes": 8,
+      "min_words": 60,
+      "goal": "A tired patient understands the order after one reading and knows when to speak up.",
+      "model_answer": "We see the most urgent patients first. A nurse talks to everyone within fifteen minutes and decides who needs a doctor soonest. That is why a person who arrives after you may go in earlier. It does not mean that we have forgotten you. If your problem is less urgent, you may wait for an hour or longer on a busy day. Do you feel worse? Please tell us at the desk straight away. The nurse will see you again, and you are not pushing in.",
+      "points": [
+        {
+          "label": "Say who decides",
+          "any": [
+            "nurse*"
+          ]
+        },
+        {
+          "label": "Explain what the order depends on",
+          "any": [
+            "urgent*",
+            "most serious",
+            "how serious",
+            "seriously ill",
+            "need*",
+            "soonest",
+            "cannot wait",
+            "can't wait",
+            "emergency",
+            "how ill",
+            "sickest"
+          ]
+        },
+        {
+          "label": "Warn that others may go first",
+          "any": [
+            "after you",
+            "later than you",
+            "came later",
+            "come later",
+            "arrive later",
+            "arrived later",
+            "before you",
+            "earlier than you",
+            "order of arrival",
+            "order in which",
+            "first come"
+          ]
+        },
+        {
+          "label": "Say what to do if you feel worse",
+          "any": [
+            "worse",
+            "change*",
+            "tell us",
+            "come to the desk",
+            "come back to",
+            "let us know",
+            "speak to us",
+            "speak to the nurse"
+          ]
+        },
+        {
+          "label": "Be honest about the time",
+          "any": [
+            "hour",
+            "hours",
+            "minutes",
+            "long wait",
+            "wait longer",
+            "busy day",
+            "how long"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Answer an angry patient",
+      "instructions": "A man has been waiting for fifty minutes. Take his complaint seriously. Explain the system, but say nothing about the woman. Ask whether his condition has changed, and tell him what you can do for him now.",
+      "prompt_text": "Man: That woman walked in ten minutes ago, and she’s already inside! What’s wrong with her that isn’t wrong with me?",
+      "estimated_minutes": 4,
+      "min_words": 35,
+      "goal": "The man understands the principle, learns nothing about the other patient and is asked how he is.",
+      "model_answer": "I can see why that’s annoying after fifty minutes. I can’t talk about another patient, and I’d never talk about you either. What I can tell you is that the nurse puts the most urgent cases first, not the earliest. How are you feeling now? If it’s got worse, I’ll ask the nurse to see you again. If not, I’ll find out roughly how long it’ll be.",
+      "points": [
+        {
+          "label": "Keep the other patient’s case private",
+          "any": [
+            "can't talk about",
+            "cannot talk about",
+            "can't tell you about",
+            "cannot tell you about",
+            "can't discuss",
+            "cannot discuss",
+            "can't say anything about",
+            "other patient*",
+            "another patient",
+            "private",
+            "confidential",
+            "not allowed to",
+            "anybody else",
+            "anyone else",
+            "can't tell you why",
+            "won’t talk about",
+            "don’t talk about",
+            "never talk about",
+            "other people*",
+            "another person",
+            "others",
+            "her case",
+            "about her",
+            "not tell you",
+            "can’t say",
+            "cannot say",
+            "may not",
+            "i may tell you",
+            "can tell you"
+          ]
+        },
+        {
+          "label": "Explain what decides the order",
+          "any": [
+            "urgent*",
+            "nurse",
+            "most serious",
+            "how serious",
+            "order",
+            "need*",
+            "soonest",
+            "not by time",
+            "who came first",
+            "urgen*",
+            "seriou*",
+            "danger*",
+            "colour",
+            "color",
+            "green",
+            "yellow",
+            "not the time",
+            "longest",
+            "most ill",
+            "sickest"
+          ]
+        },
+        {
+          "label": "Ask about him or offer something",
+          "any": [
+            "how are you",
+            "how do you feel",
+            "are you feeling",
+            "do you feel",
+            "feel worse",
+            "got worse",
+            "any worse",
+            "worse",
+            "changed",
+            "find out",
+            "check how long",
+            "i'll ask",
+            "i will ask",
+            "let me ask",
+            "let me check",
+            "are you",
+            "has anything",
+            "have you",
+            "pain",
+            "better or",
+            "would you like",
+            "i can",
+            "i could",
+            "come back",
+            "tell me",
+            "water"
+          ]
+        }
+      ]
+    }
+  ]
+}

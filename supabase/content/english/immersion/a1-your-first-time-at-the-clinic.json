@@ -1,0 +1,216 @@
+{
+  "item": {
+    "slug": "a1-your-first-time-at-the-clinic",
+    "title": "Your first time at the clinic",
+    "level": "A1",
+    "mission_type": "service",
+    "context_text": "You are a student in Prague. You played football yesterday, and now your foot hurts. At ten o’clock you go to a small clinic near your home. It is your first time there.",
+    "objective_text": "Read the sign, answer the questions at the desk and tell a friend that you will be late.",
+    "target_vocabulary": [
+      "clinic",
+      "form",
+      "desk",
+      "hurt",
+      "student card",
+      "wait"
+    ],
+    "cultural_note": "In many clinics you go to the desk first. The person there does not need a long story. One sentence about the problem is enough; you can tell the doctor more.",
+    "success_conditions": [
+      "Find the right desk",
+      "Say what the problem is",
+      "Say when it started",
+      "Tell a friend about a new time"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the sign at the door",
+      "instructions": "You are at the door of the clinic. It is your first time here. What must you do?",
+      "estimated_minutes": 2,
+      "prompt_text": "GREEN STREET CLINIC\n\nAre you new here?\n1. Take a yellow form from the table.\n2. Write your name, your phone number and your problem.\n3. Give the form to Petra at desk 2.\n\nWere you here before? Please go to desk 1.\n\nPlease turn off the sound on your phone.",
+      "questions": [
+        {
+          "prompt": "You are new. What do you take first?",
+          "options": [
+            "A seat near desk 1",
+            "A blue card",
+            "A yellow form"
+          ],
+          "answer_index": 2,
+          "explanation": "New people start with number 1: “Take a yellow form from the table.”"
+        },
+        {
+          "prompt": "Who is at desk 2?",
+          "options": [
+            "Petra",
+            "The doctor",
+            "People who were here before"
+          ],
+          "answer_index": 0,
+          "explanation": "“Give the form to Petra at desk 2.”"
+        },
+        {
+          "prompt": "What must you do with your phone?",
+          "options": [
+            "Leave it on the table",
+            "Turn off the sound",
+            "Give it to Petra"
+          ],
+          "answer_index": 1,
+          "explanation": "The last line says: “Please turn off the sound on your phone.”"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read the talk before you",
+      "instructions": "A man is at the desk before you. Read what he and Petra say. Then answer the questions.",
+      "estimated_minutes": 2,
+      "prompt_text": "Petra: Good morning. Do you have your passport or your student card with you?\nMan: My passport is at home. Here is my student card.\nPetra: That’s fine, thank you. The doctor can see you at half past ten.\nMan: It’s ten o’clock now. Where can I wait?\nPetra: Over there, near the window. There is water next to the door.\nMan: Do I pay now?\nPetra: No, you pay after you see the doctor.",
+      "questions": [
+        {
+          "prompt": "What does the man give Petra?",
+          "options": [
+            "His passport",
+            "His phone",
+            "His student card"
+          ],
+          "answer_index": 2,
+          "explanation": "His passport is at home. He says: “Here is my student card.”"
+        },
+        {
+          "prompt": "How long does he wait for the doctor?",
+          "options": [
+            "Ten minutes",
+            "Thirty minutes",
+            "One hour"
+          ],
+          "answer_index": 1,
+          "explanation": "It is ten o’clock now, and the doctor can see him at half past ten."
+        },
+        {
+          "prompt": "When does he pay?",
+          "options": [
+            "After he sees the doctor",
+            "Before he sits down",
+            "When he comes next time"
+          ],
+          "answer_index": 0,
+          "explanation": "“You pay after you see the doctor.”"
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Talk to Petra",
+      "instructions": "Now it is your turn. Tell Petra that you are new. Say what the problem is and when it started.",
+      "prompt_text": "Petra: Hello! Were you here before? How can I help you?",
+      "estimated_minutes": 2,
+      "min_words": 10,
+      "goal": "Petra knows that the learner is new, what hurts and since when.",
+      "model_answer": "Hello. No, this is my first time. My foot hurts. I played football yesterday. Here is my form.",
+      "points": [
+        {
+          "label": "Say that you are new",
+          "any": [
+            "no",
+            "first time",
+            "new",
+            "never",
+            "first visit"
+          ]
+        },
+        {
+          "label": "Say what the problem is",
+          "any": [
+            "foot",
+            "feet",
+            "hurt*",
+            "pain*",
+            "leg",
+            "ankle",
+            "toe",
+            "walk"
+          ]
+        },
+        {
+          "label": "Say when it started",
+          "any": [
+            "yesterday",
+            "last night",
+            "last evening",
+            "since",
+            "today",
+            "this morning",
+            "one day",
+            "a day ago"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to your friend",
+      "instructions": "You see the doctor at half past ten, so you will be late. Tell Tomas where you are and why. Then give him a new time for lunch.",
+      "prompt_text": "Tomas: Are you at home? Let’s have lunch at eleven!",
+      "estimated_minutes": 3,
+      "min_words": 14,
+      "goal": "Tomas knows where his friend is and when they can meet.",
+      "model_answer": "Hi Tomas! I am not at home. I am at the clinic because my foot hurts. I see the doctor at half past ten. Can we meet at one?",
+      "points": [
+        {
+          "label": "Say where you are",
+          "any": [
+            "clinic",
+            "doctor*",
+            "hospital"
+          ]
+        },
+        {
+          "label": "Say why",
+          "any": [
+            "foot",
+            "hurt*",
+            "pain*",
+            "leg",
+            "football",
+            "ankle",
+            "problem",
+            "walk"
+          ]
+        },
+        {
+          "label": "Give a new time",
+          "any": [
+            "twelve",
+            "12",
+            "12 00",
+            "12pm",
+            "noon",
+            "midday",
+            "one",
+            "1",
+            "1pm",
+            "13 00",
+            "two",
+            "2",
+            "2pm",
+            "14 00",
+            "later",
+            "tomorrow",
+            "afternoon",
+            "half past",
+            "11 30",
+            "12 30",
+            "evening",
+            "dinner",
+            "quarter",
+            "3",
+            "three"
+          ]
+        }
+      ]
+    }
+  ]
+}

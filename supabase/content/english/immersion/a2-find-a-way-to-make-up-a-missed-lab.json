@@ -5,7 +5,7 @@
     "level": "A2",
     "mission_type": "study",
     "context_text": "You missed a class experiment. Your partner cannot attend the usual catch-up slot.",
-    "objective_text": "Arrange a safe replacement session and keep your project on schedule.",
+    "objective_text": "Find a day when you and your partner can do the experiment, and plan the report.",
     "target_vocabulary": [
       "session",
       "handout",
@@ -14,18 +14,18 @@
       "report"
     ],
     "success_conditions": [
-      "Arrange a safe replacement session and keep your project on schedule.",
-      "Give confirmed session",
-      "Name the handout",
-      "Explain laptop availability",
-      "Give report deadline"
+      "Give the day of the session",
+      "Give the time",
+      "Say what to get from Mo",
+      "Explain about the laptop",
+      "Say when the report is due"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the lab note",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "You missed the experiment. When can you do it again, and what do you need for it?",
       "prompt_text": "Missed experiments can be repeated on Tuesday or Thursday at four. A teacher must be present. Bring the yellow handout. Reports are due on Monday.",
       "estimated_minutes": 3,
       "questions": [
@@ -42,11 +42,11 @@
         {
           "prompt": "Can learners repeat the experiment without a teacher?",
           "options": [
-            "Yes, on Thursday",
+            "No",
             "Yes, with another learner",
-            "No"
+            "Yes, on Thursday"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "The note requires a teacher."
         }
       ]
@@ -54,28 +54,28 @@
     {
       "kind": "listen",
       "title": "Hear your partner’s message",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "Your partner sends you a voice message. Listen. Which day is possible for both of you? Where is the handout?",
       "prompt_text": "I work on Tuesday, but I can get to the school by three fifty on Thursday. I left my handout with Mo. Ask if we need to bring our own laptop for the report.",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "When can your partner come?",
           "options": [
-            "Tuesday",
-            "Monday",
-            "Thursday"
+            "On Tuesday",
+            "On Thursday",
+            "On Monday"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "They work on Tuesday and are available on Thursday."
         },
         {
           "prompt": "Who has your partner’s handout?",
           "options": [
-            "The science teacher",
+            "Mo",
             "Your partner",
-            "Mo"
+            "The science teacher"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "They left it with Mo."
         }
       ]
@@ -83,25 +83,38 @@
     {
       "kind": "speak",
       "title": "Call the teacher",
-      "prompt_text": "The teacher asks why you want the Thursday slot.",
-      "instructions": "Request the slot and confirm a teacher will be there. Ask about a laptop.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Teacher: So you missed the experiment. When would you like to do it?",
+      "instructions": "Your partner works on Tuesday but is free on the other day. Ask for the right day and say why. Ask if you need to bring a laptop.",
+      "goal": "The teacher gives you the right day and tells you about the laptop.",
       "estimated_minutes": 4,
-      "min_words": 22,
+      "min_words": 16,
       "model_answer": "Could we use the Thursday session at four? My partner works on Tuesday. Will a teacher be there, and do we need to bring a laptop?",
       "points": [
         {
-          "label": "Request Thursday at four",
+          "label": "Ask for the right day",
           "any": [
-            "Thursday session at four",
-            "Thursday at four"
+            "thursday",
+            "thursdays"
           ]
         },
         {
-          "label": "Check about the laptop",
+          "label": "Say why",
           "any": [
-            "bring a laptop",
-            "need a laptop"
+            "partner",
+            "friend",
+            "classmate",
+            "work*",
+            "job",
+            "tuesday",
+            "busy"
+          ]
+        },
+        {
+          "label": "Ask about a laptop",
+          "any": [
+            "laptop*",
+            "computer*",
+            "notebook*"
           ]
         }
       ]
@@ -109,38 +122,52 @@
     {
       "kind": "reply",
       "title": "Send a plan to your partner",
-      "prompt_text": "The teacher has confirmed Thursday. Laptops can be borrowed at school.",
-      "instructions": "Write where your partner should go first, what to collect, and when the report is due. Remind them of the session time.",
-      "goal": "Arrange a safe replacement session and keep your project on schedule.",
+      "prompt_text": "Your partner: What did the teacher say? What do I have to do?",
+      "instructions": "The teacher says yes to Thursday at four. The school can lend you a laptop. Your partner’s yellow handout is with Mo. Tell your partner the day and time, what to get from Mo, what you can borrow and when the report is due.",
+      "goal": "Your partner comes to the right session with the handout and knows the report date.",
       "estimated_minutes": 11,
-      "min_words": 40,
+      "min_words": 30,
       "model_answer": "Hi! Thursday at four is confirmed. Please pick up the yellow handout from Mo before you come to the lab. We can borrow a laptop at school. The report is due on Monday, so let’s leave time on Friday to write it together.",
       "points": [
         {
-          "label": "Give confirmed session",
+          "label": "Give the day of the session",
           "any": [
-            "Thursday at four",
-            "Thursday at 4"
+            "thursday"
           ]
         },
         {
-          "label": "Name the handout",
+          "label": "Give the time",
           "any": [
-            "yellow handout"
+            "four",
+            "4",
+            "4pm",
+            "4am",
+            "16 00"
           ]
         },
         {
-          "label": "Explain laptop availability",
+          "label": "Say what to get from Mo",
           "any": [
-            "borrow a laptop",
-            "school laptop"
+            "handout",
+            "hand out",
+            "yellow",
+            "paper",
+            "papers",
+            "sheet",
+            "worksheet"
           ]
         },
         {
-          "label": "Give report deadline",
+          "label": "Explain about the laptop",
           "any": [
-            "due on Monday",
-            "due Monday"
+            "laptop*",
+            "computer*"
+          ]
+        },
+        {
+          "label": "Say when the report is due",
+          "any": [
+            "monday"
           ]
         }
       ]

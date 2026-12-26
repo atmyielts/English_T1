@@ -1,147 +1,250 @@
 {
   "item": {
     "slug": "b2-clarify-reuse-permission-for-a-class-recording",
-    "title": "Clarify reuse permission for a class recording",
+    "title": "Four minutes on the radio",
     "level": "B2",
     "mission_type": "study",
-    "context_text": "You are producing a first-person audio piece about moving to a new town. One speaker agreed to classroom playback, and the school now wants to share an excerpt on its website.",
-    "objective_text": "Ask clearly for a separate decision about public use and offer an option that honours the classroom agreement.",
+    "context_text": "Your class made a twelve-minute podcast about your street at night. Derya’s mother, who has cleaned trains on the night shift for nine years, talks in it for almost four minutes. Now a radio station would like to broadcast the podcast, but not all of it.",
+    "objective_text": "Negotiate about a shortened version, when everybody in your own group wants something different.",
     "target_vocabulary": [
-      "consent",
-      "excerpt",
-      "audience",
-      "withdraw",
-      "caption"
+      "to broadcast",
+      "to edit",
+      "version",
+      "night shift",
+      "credit",
+      "to agree unanimously",
+      "to be left out"
     ],
     "success_conditions": [
-      "Ask clearly for a separate decision about public use and offer an option that honours the classroom agreement.",
-      "Name the proposed audience",
-      "Give a real choice",
-      "Preserve classroom conditions"
-    ]
+      "Find out what the station wants and what it hasn’t said",
+      "See why the class isn’t ready to say yes",
+      "Make a counter-offer",
+      "Explain it to a classmate who is afraid of losing the chance"
+    ],
+    "cultural_note": "The first offer from a company is often a suggestion, even when it sounds like a decision. You can thank them for it and still ask for something different. Say what matters most to you, and leave them room for the rest."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the permissions sheet",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Speaker permits playback to enrolled learners during class. The form leaves public web sharing blank. Classroom captions are allowed. The recording includes a relative’s first name, which the speaker asked you to omit from anything public.",
-      "estimated_minutes": 4,
-      "questions": [
-        {
-          "prompt": "What use has the speaker agreed to?",
-          "options": [
-            "Playback in class",
-            "Public web sharing",
-            "Publication of the whole transcript"
-          ],
-          "answer_index": 0,
-          "explanation": "Only enrolled learners in class are specified."
-        },
-        {
-          "prompt": "What should be omitted from anything public?",
-          "options": [
-            "A relative’s first name",
-            "Any captions",
-            "The audio itself in every case"
-          ],
-          "answer_index": 0,
-          "explanation": "The speaker has asked that the name stay out of public versions."
-        }
-      ]
-    },
-    {
-      "kind": "listen",
-      "title": "Hear the school producer’s request",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "I’d like to use fifteen seconds on the website, with captions. The best clip contains the relative’s name. There’s another clip about the bus route that works without identifying anyone. We can put the web audio together later if the speaker wants time to decide.",
-      "estimated_minutes": 4,
-      "questions": [
-        {
-          "prompt": "Which clip avoids identifying the relative?",
-          "options": [
-            "The best clip mentioned first",
-            "The clip about the bus route",
-            "Any fifteen seconds from the talk"
-          ],
-          "answer_index": 1,
-          "explanation": "The producer says the alternative about the bus route identifies no one."
-        },
-        {
-          "prompt": "What does the producer offer if the speaker needs time?",
-          "options": [
-            "Share the first clip today",
-            "Put the web clip together later",
-            "Drop classroom captions"
-          ],
-          "answer_index": 1,
-          "explanation": "The website edit can wait."
-        }
-      ]
-    },
-    {
-      "kind": "speak",
-      "title": "Explain the limit to a producer",
-      "prompt_text": "A colleague thinks classroom consent can cover a short public excerpt.",
-      "instructions": "State the difference in audience. Put forward a usable alternative and identify its prerequisite.",
-      "goal": "Give an actionable response to what you just learned.",
+      "title": "Read the offer and the class chat",
+      "instructions": "The station is friendly, and the money would pay for a new microphone. What is the price that isn’t mentioned in the offer?",
       "estimated_minutes": 5,
-      "min_words": 30,
-      "model_answer": "The form covers classroom playback, and the website has a wider audience. Let's use the bus route clip only if the speaker makes a separate choice about public sharing. We can wait for a decision.",
-      "points": [
+      "prompt_text": "FROM: LISA BRANDNER, CITY RADIO\nWe loved your podcast! We’d like to broadcast it on Sunday morning at nine, in a version of about four minutes. The bakery, the taxi driver and the owl in the car park are wonderful, and people can listen to them over breakfast. The part about the trains is rather long and a little heavy for that time of day, so we’d leave it out. We can pay 300 euros. Could you let me know by Thursday?\n\nFROM OUR CLASS AGREEMENT IN SEPTEMBER\nWe only publish something if everybody who worked on it says yes. If we use a guest’s voice, we ask the guest again before we use it in a different way.\n\nCLASS CHAT\nMalik: THE RADIO! Say yes before they change their minds!\nJo: 300 euros! We could finally buy a microphone that doesn’t sound like a bathroom.\nDerya: My mother told everyone at work about this. She practised her sentences in front of the mirror. So the street at night is a bakery and an owl, and the woman who cleans it is too heavy for breakfast?\nMalik: That’s not what they mean, Derya.\nDerya: I know what they mean.\nOlim: I did the editing, so I can tell you: it’s only cutting. Every programme cuts.\nMs Ward: I’m your teacher, not your agent, so I’ll only say one thing. She wrote “about four minutes” and “we’d leave it out”. I don’t see the word “must” anywhere.",
+      "questions": [
         {
-          "label": "Separate the two audiences",
-          "any": [
-            "classroom playback",
-            "wider audience"
-          ]
+          "prompt": "Why does the station want to leave out Derya’s mother?",
+          "options": [
+            "The sound in that part isn’t good enough",
+            "They haven’t got her permission to use her voice",
+            "They think that her part doesn’t suit the time of day"
+          ],
+          "answer_index": 2,
+          "explanation": "The part is “a little heavy” for a Sunday morning, in their opinion."
         },
         {
-          "label": "Keep a separate choice",
-          "any": [
-            "separate choice",
-            "separate permission"
-          ]
+          "prompt": "What hurts Derya most about the offer?",
+          "options": [
+            "The person who does the work disappears from the story",
+            "The people at the station didn’t really like the podcast",
+            "The rest of the class will get all the money"
+          ],
+          "answer_index": 0,
+          "explanation": "The street would be “a bakery and an owl”, without the woman who works there at night."
         },
         {
-          "label": "Name the safer excerpt",
-          "any": [
-            "bus route clip",
-            "clip about the bus"
-          ]
+          "prompt": "What does Ms Ward want to tell the class?",
+          "options": [
+            "They should refuse the offer",
+            "There is room for negotiation",
+            "The email contains a mistake"
+          ],
+          "answer_index": 1,
+          "explanation": "“About four minutes”, “we’d”, and no “must”: the station has made a suggestion, and the class can answer with another one."
+        },
+        {
+          "prompt": "Why can’t Malik simply say yes for the class?",
+          "options": [
+            "He didn’t work on the podcast himself",
+            "Only Ms Ward may sign for the class",
+            "Every one of them has to agree"
+          ],
+          "answer_index": 2,
+          "explanation": "The agreement says that everybody who worked on it has to say yes, and Derya clearly hasn’t."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Write to the contributor",
-      "prompt_text": "Ask about a specific fifteen-second clip and give the speaker a genuine way to decline or delay.",
-      "instructions": "Describe the clip and where it would appear. Address captions. State what will happen to the classroom version if they say no.",
-      "goal": "Ask clearly for a separate decision about public use and offer an option that honours the classroom agreement.",
-      "estimated_minutes": 13,
-      "min_words": 55,
-      "model_answer": "Would you be happy for us to share the fifteen-second section about the bus route on the school website with captions? It does not name your relative, and I can send the exact clip first. You can say no or take time to think. Classroom playback will stay as agreed whether or not we publish the excerpt.",
+      "title": "Write to Lisa Brandner",
+      "instructions": "The class has asked you to answer. Thank her, but say what you can’t accept and why. Make a counter-offer: a longer version, a shorter part about the trains, another time of day, or something of your own. Mention one more thing that you’d like, for example the names of everyone who took part.",
+      "prompt_text": "Lisa Brandner: Hello! It’s Wednesday. Have you had a chance to talk about it?",
+      "estimated_minutes": 8,
+      "min_words": 65,
+      "goal": "Ms Brandner knows your condition and has an offer that she can work with.",
+      "model_answer": "Dear Ms Brandner, thank you, we’re very happy about your offer. But we can’t agree to a version without the night shift. The street is only clean in the morning because somebody has worked there all night, and that’s the heart of our story. Could you give us six minutes instead of four? We’d shorten the part about the trains to ninety seconds ourselves, and we’d ask our guest whether she’s happy with it. We’d also like all our names to be mentioned.",
       "points": [
         {
-          "label": "Name the proposed audience",
+          "label": "Say what you can’t accept",
           "any": [
-            "school website",
-            "website with captions"
+            "can’t agree",
+            "cannot agree",
+            "can’t accept",
+            "cannot accept",
+            "without",
+            "not leave out",
+            "don’t want",
+            "do not want",
+            "must stay",
+            "has to stay",
+            "needs to stay",
+            "should stay",
+            "stays in",
+            "only if",
+            "only say yes",
+            "condition",
+            "not happy",
+            "like to keep",
+            "want to keep",
+            "keep the",
+            "too important"
           ]
         },
         {
-          "label": "Give a real choice",
+          "label": "Say why that part matters",
           "any": [
-            "say no",
-            "decline",
-            "take time"
+            "night",
+            "train",
+            "trains",
+            "clean*",
+            "mother",
+            "heart",
+            "important",
+            "story",
+            "work*",
+            "most",
+            "street",
+            "true",
+            "real",
+            "people who",
+            "because"
           ]
         },
         {
-          "label": "Preserve classroom conditions",
+          "label": "Make a counter-offer",
           "any": [
-            "classroom playback will stay",
-            "classroom playback stays"
+            "minutes",
+            "seconds",
+            "shorten",
+            "shorter",
+            "longer",
+            "evening",
+            "another time",
+            "other time",
+            "afternoon",
+            "later",
+            "instead",
+            "could you",
+            "would it be possible",
+            "we suggest",
+            "we could",
+            "two parts",
+            "online"
+          ]
+        },
+        {
+          "label": "Ask for one more thing",
+          "any": [
+            "names",
+            "name",
+            "credit*",
+            "mention*",
+            "listen to",
+            "hear the",
+            "before it is",
+            "before you",
+            "final version",
+            "check",
+            "link",
+            "also like",
+            "also want",
+            "announce*",
+            "in return",
+            "website",
+            "date"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Talk to Malik",
+      "instructions": "Malik has seen your email, and he isn’t pleased. He thinks you’ve thrown the chance away. Say that you understand him, explain why the class couldn’t simply say yes, and tell him what you’ll do if the station refuses.",
+      "prompt_text": "Malik: You told the radio NO? Do you know how many people get an offer like that?",
+      "estimated_minutes": 3,
+      "min_words": 40,
+      "goal": "Malik sees that you’ve made an offer, and he’s ready to wait for the answer.",
+      "model_answer": "I didn’t say no, Malik. I’ve made them an offer: six minutes, with a shorter part about the trains. I want this as much as you do. But we agreed in September that everybody has to say yes, and how should Derya say yes to a street without her mother? If they refuse, we’ll sit down together and decide again.",
+      "points": [
+        {
+          "label": "Show that you understand him",
+          "any": [
+            "i want*",
+            "i understand",
+            "i know",
+            "me too",
+            "as much as",
+            "you’re right",
+            "you are right",
+            "great chance",
+            "big chance",
+            "i’d love",
+            "excited",
+            "i get it",
+            "also want",
+            "see your point"
+          ]
+        },
+        {
+          "label": "Explain why you couldn’t just say yes",
+          "any": [
+            "agreement",
+            "agreed",
+            "everybody",
+            "everyone",
+            "derya*",
+            "mother",
+            "mum",
+            "rule",
+            "all of us",
+            "promise*",
+            "september",
+            "trains",
+            "night shift",
+            "fair"
+          ]
+        },
+        {
+          "label": "Say what you have offered or what happens next",
+          "any": [
+            "offer*",
+            "six",
+            "minutes",
+            "short*",
+            "didn’t say no",
+            "haven’t said no",
+            "suggest*",
+            "if they",
+            "wait",
+            "tomorrow",
+            "thursday",
+            "other station",
+            "another station",
+            "publish",
+            "online",
+            "ourselves",
+            "decide",
+            "answer",
+            "evening"
           ]
         }
       ]

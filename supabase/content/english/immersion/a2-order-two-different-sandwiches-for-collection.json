@@ -1,151 +1,238 @@
 {
   "item": {
     "slug": "a2-order-two-different-sandwiches-for-collection",
-    "title": "Order two different sandwiches for collection",
+    "title": "Who ate my lunch?",
     "level": "A2",
     "mission_type": "service",
-    "context_text": "You need lunch for two coworkers. Their orders are easy to confuse and one ingredient is sold out.",
-    "objective_text": "Confirm a workable substitution and leave a receipt-style message.",
+    "context_text": "You are Ana, and you work in a small office. Every Tuesday somebody brings sandwiches from Nino’s Café. You can’t eat tomatoes, because they make you ill. It is one o’clock. You open the fridge, and your lunch isn’t there. There is only one bag, and the name on it is Tom.",
+    "objective_text": "Ask about your lunch without calling anyone a thief, and find a quick solution.",
     "target_vocabulary": [
-      "filling",
-      "order",
-      "pickup",
-      "substitution",
-      "receipt"
+      "fridge",
+      "wrap",
+      "bag",
+      "ingredient",
+      "to be missing",
+      "by mistake",
+      "client"
     ],
     "success_conditions": [
-      "Confirm a workable substitution and leave a receipt-style message.",
-      "Include the egg wrap",
-      "Include the chicken order",
-      "Get the drinks right",
-      "Direct payment to the right place"
-    ]
+      "Check who ordered what",
+      "Describe the problem without blaming anyone",
+      "Compare three ways to get lunch",
+      "Accept an apology"
+    ],
+    "cultural_note": "In a group chat, “My wrap is missing. Has anybody seen it?” is much better than “Who took my lunch?” Most lunches disappear by mistake, and you’ll meet all these people again tomorrow."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the lunch orders",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Ana: egg sandwich on brown bread, no tomato. Tom: chicken sandwich on white bread, extra tomato. Both want still water.",
-      "estimated_minutes": 3,
+      "title": "Read the order list",
+      "instructions": "The list is on the fridge. Compare it with the bag that you have found.",
+      "estimated_minutes": 2,
+      "prompt_text": "TUESDAY LUNCH FROM NINO’S CAFÉ\n\nAna: egg wrap, NO tomato\nTom: chicken sandwich with extra tomato\nPriya: cheese sandwich\n\nEverything is paid.\n\nNino’s Café makes hot and cold food until 2:30. If you call them, they need 15 minutes for a sandwich.\n\nKitchen rule: please read the name on the bag before you open it!",
       "questions": [
         {
-          "prompt": "Who wants extra tomato?",
+          "prompt": "What is in the bag that is still there?",
           "options": [
-            "Tom",
-            "Ana",
-            "Both"
+            "A cheese sandwich",
+            "An egg wrap",
+            "A chicken sandwich"
           ],
-          "answer_index": 0,
-          "explanation": "Tom’s order asks for extra tomato."
+          "answer_index": 2,
+          "explanation": "The name on the bag is Tom, and Tom ordered a chicken sandwich."
         },
         {
-          "prompt": "What drink suits both orders?",
+          "prompt": "Why can’t Ana eat it?",
           "options": [
-            "Still water",
-            "Sparkling water",
-            "Orange juice"
+            "It isn’t fresh any more",
+            "It has tomato in it",
+            "She doesn’t eat chicken"
           ],
-          "answer_index": 0,
-          "explanation": "Both chose still water."
-        }
-      ]
-    },
-    {
-      "kind": "listen",
-      "title": "Hear the café’s update",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "We still have egg and chicken, but there is no brown bread today. We have white bread or wraps. Orders placed now are ready at twelve twenty. Pay at the pickup window, not at the till inside.",
-      "estimated_minutes": 3,
-      "questions": [
-        {
-          "prompt": "What has sold out?",
-          "options": [
-            "Brown bread",
-            "Chicken",
-            "Wraps"
-          ],
-          "answer_index": 0,
-          "explanation": "The café is out of brown bread."
+          "answer_index": 1,
+          "explanation": "It has extra tomato, and tomatoes make Ana ill."
         },
         {
-          "prompt": "Where should you pay?",
+          "prompt": "What probably happened to Ana’s wrap?",
           "options": [
-            "At the pickup window",
-            "At the till inside",
-            "At the main entrance"
+            "Somebody took the wrong bag",
+            "The café forgot to make it",
+            "It fell out of the fridge"
           ],
           "answer_index": 0,
-          "explanation": "The update directs customers to the pickup window."
-        }
-      ]
-    },
-    {
-      "kind": "speak",
-      "title": "Ask for the right substitute",
-      "prompt_text": "You know Ana prefers a wrap to white bread. Check the order with the café.",
-      "instructions": "Give her revised order and repeat Tom’s unchanged order. Check the pickup time.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 4,
-      "min_words": 22,
-      "model_answer": "Could Ana have the egg in a wrap with no tomato? Tom still wants chicken on white bread with extra tomato. Are both ready at twelve twenty?",
-      "points": [
-        {
-          "label": "Get Ana’s substitution right",
-          "any": [
-            "egg in a wrap",
-            "egg wrap"
-          ]
-        },
-        {
-          "label": "Specify Tom’s extra ingredient",
-          "any": [
-            "extra tomato"
-          ]
-        },
-        {
-          "label": "Confirm the pickup time",
-          "any": [
-            "twelve twenty",
-            "12:20"
-          ]
+          "explanation": "Tom’s bag is still there and Ana’s is gone, so somebody has probably mixed them up."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Text the coworker collecting lunch",
-      "prompt_text": "Your coworker has five minutes to collect lunch and pay.",
-      "instructions": "Write both revised orders in full, include the drinks and say where to pay. Make the two names easy to spot.",
-      "goal": "Confirm a workable substitution and leave a receipt-style message.",
-      "estimated_minutes": 11,
-      "min_words": 40,
-      "model_answer": "Ana has an egg wrap with no tomato. Tom has chicken on white bread with extra tomato. There are two still waters. Please go to the pickup window at twelve twenty. You can collect and pay there, so do not wait at the till inside.",
+      "title": "Write in the office chat",
+      "instructions": "Say what the problem is and why you can’t eat the other sandwich. Don’t blame anybody. Finish with a question.",
+      "prompt_text": "Priya: Lunch is in the fridge, everybody! Enjoy!",
+      "estimated_minutes": 4,
+      "min_words": 20,
+      "goal": "Your colleagues look in their bags, and nobody feels accused.",
+      "model_answer": "Thanks, Priya! I can’t find my egg wrap. Only Tom’s chicken sandwich is still here, and I can’t eat it because of the tomato. Has anybody seen a bag with my name on it?",
       "points": [
         {
-          "label": "Include the egg wrap",
+          "label": "Say what the problem is",
           "any": [
+            "my wrap",
             "egg wrap",
-            "egg in a wrap"
+            "my egg",
+            "my lunch",
+            "my bag",
+            "my sandwich",
+            "my food",
+            "missing",
+            "can’t find",
+            "not here",
+            "isn’t here",
+            "not there",
+            "isn’t there",
+            "gone",
+            "mix up",
+            "only one bag"
           ]
         },
         {
-          "label": "Include the chicken order",
+          "label": "Say why you can’t eat the other one",
           "any": [
-            "chicken on white bread"
+            "tomato*",
+            "ill",
+            "allerg*",
+            "sick"
           ]
         },
         {
-          "label": "Get the drinks right",
+          "label": "Ask a question",
           "any": [
-            "two still waters",
-            "two bottles of still water"
+            "has anybody",
+            "has anyone",
+            "did anybody",
+            "did anyone",
+            "did somebody",
+            "did someone",
+            "does anybody",
+            "does anyone",
+            "can somebody",
+            "can someone",
+            "can you",
+            "could you",
+            "who has",
+            "do you know",
+            "where is",
+            "maybe somebody",
+            "perhaps"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read the answers",
+      "instructions": "It is five past one. Three people answer. Who can help you, and how quickly?",
+      "estimated_minutes": 3,
+      "prompt_text": "Tom: Oh no. It was me.\nTom: I was on the phone, and I took the first bag that I saw. I thought, “Strange, where’s my chicken?” and ate it anyway. I’m so sorry, Ana!\nPriya: Tom! How can you eat a whole wrap and not notice?\nTom: It was a long phone call.\nTom: Ana, I’ll go to Nino’s and buy you a new one. It takes five minutes to walk there and five minutes back. Or I can call them, and then I only have to pick it up.\nPriya: You can have half of my cheese sandwich right now, Ana. No tomato in it!\nMr Lang: Sorry to interrupt. Ana, please don’t forget our client. He’ll be here at half past one, and I need you from the first minute.",
+      "questions": [
+        {
+          "prompt": "How did Tom make the mistake?",
+          "options": [
+            "He read the wrong name",
+            "He forgot what he ordered",
+            "He didn’t look at the bag"
+          ],
+          "answer_index": 2,
+          "explanation": "He was on the phone and “took the first bag” that he saw."
+        },
+        {
+          "prompt": "Why should Tom call the café before he goes?",
+          "options": [
+            "The café is closing soon",
+            "They can make the wrap while he’s walking",
+            "It’s cheaper to order by phone"
+          ],
+          "answer_index": 1,
+          "explanation": "The café needs 15 minutes for a sandwich, so a call saves time."
+        },
+        {
+          "prompt": "Why does Mr Lang write?",
+          "options": [
+            "Ana has very little time",
+            "Ana must buy lunch for the client",
+            "Ana is late for the meeting"
+          ],
+          "answer_index": 0,
+          "explanation": "The client comes at half past one, so Ana has only 25 minutes."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Talk to Tom",
+      "instructions": "Show Tom that you aren’t angry. Then choose: half of Priya’s sandwich, a new wrap, or both. Say why.",
+      "prompt_text": "Tom: Ana, I feel terrible. What can I do?",
+      "estimated_minutes": 3,
+      "min_words": 18,
+      "goal": "Tom feels better, and you have something to eat before the meeting.",
+      "model_answer": "Don’t worry, Tom, it can happen to anybody. I’ll take half of Priya’s sandwich now, because the client is coming at half past one. But you can buy me a coffee tomorrow!",
+      "points": [
+        {
+          "label": "Accept his apology",
+          "any": [
+            "don’t worry",
+            "no problem",
+            "it’s ok",
+            "it’s okay",
+            "it’s fine",
+            "it’s all right",
+            "that’s ok",
+            "that’s okay",
+            "that’s all right",
+            "not angry",
+            "can happen",
+            "happens",
+            "never mind",
+            "forget it",
+            "not so bad",
+            "it’s not a",
+            "ha ha",
+            "thank*",
+            "relax"
           ]
         },
         {
-          "label": "Direct payment to the right place",
+          "label": "Choose your lunch",
           "any": [
-            "pickup window"
+            "wrap",
+            "priya*",
+            "half",
+            "cheese",
+            "new one",
+            "café",
+            "cafe",
+            "nino*",
+            "call them",
+            "egg",
+            "both",
+            "other one"
+          ]
+        },
+        {
+          "label": "Say why",
+          "any": [
+            "because",
+            "client",
+            "meeting",
+            "half past",
+            "1 30",
+            "one thirty",
+            "hungry",
+            "time",
+            "minutes",
+            "quick*",
+            "soon",
+            "long day",
+            "only have"
           ]
         }
       ]

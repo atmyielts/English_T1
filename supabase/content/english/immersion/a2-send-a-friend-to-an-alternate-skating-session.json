@@ -5,7 +5,7 @@
     "level": "A2",
     "mission_type": "social",
     "context_text": "A skating rink has cancelled your chosen session. Your friend has rented skates and has a bus home at six.",
-    "objective_text": "Choose an alternative with enough time to skate and return the equipment.",
+    "objective_text": "Choose a new time that leaves enough time for the skates and the bus.",
     "target_vocabulary": [
       "entry",
       "skates",
@@ -14,17 +14,18 @@
       "register"
     ],
     "success_conditions": [
-      "Choose an alternative with enough time to skate and return the equipment.",
-      "Include the registration time",
-      "Mention the rental return",
-      "Name the finish time"
+      "Say what happened to the old session",
+      "Say when to meet",
+      "Give the new session",
+      "Say when it ends",
+      "Say what to do with the skates"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the new timetable",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "Your session at three isn’t possible any more, and your friend’s bus leaves at six. Which new time is better?",
       "prompt_text": "Saturday’s three o’clock session has been cancelled. Your ticket works at four or at half past five. Each session lasts one hour. Rental skates must be returned by six.",
       "estimated_minutes": 3,
       "questions": [
@@ -32,10 +33,10 @@
           "prompt": "Which session can finish before six?",
           "options": [
             "Half past five",
-            "Both",
-            "Four o’clock"
+            "Four o’clock",
+            "Both"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "The four o’clock session ends at five, and the later one ends at half past six."
         },
         {
@@ -53,7 +54,7 @@
     {
       "kind": "listen",
       "title": "Hear the attendant’s instructions",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "A man at the desk explains how to change your ticket. Listen. When do you have to be there? What if you don’t want to come at all?",
       "prompt_text": "If you change to four, register at the desk fifteen minutes before. You can keep your rental receipt. If you can’t come at either time, bring your unused ticket to the desk for a refund.",
       "estimated_minutes": 3,
       "questions": [
@@ -81,26 +82,31 @@
     },
     {
       "kind": "speak",
-      "title": "Confirm a replacement ticket",
-      "prompt_text": "The attendant is waiting to hear which session you want.",
-      "instructions": "Ask to transfer to four o’clock. Check that your current rental receipt can be used.",
-      "goal": "Give an actionable response to what you just learned.",
+      "title": "Change your ticket",
+      "prompt_text": "Attendant: I’m sorry about your three o’clock session. What would you like to do?",
+      "instructions": "You already have skates and a rental receipt. Ask to change to the session that ends before your friend’s bus at six. Ask if you can use the same receipt.",
+      "goal": "The attendant moves you to the right session and tells you about the receipt.",
       "estimated_minutes": 4,
-      "min_words": 22,
+      "min_words": 16,
       "model_answer": "Could we change our tickets to the four o’clock session? We have already rented skates. Can we keep the same rental receipt for the new time?",
       "points": [
         {
-          "label": "Ask for the earlier replacement",
+          "label": "Ask for the right session",
           "any": [
-            "four o’clock",
-            "four o'clock",
-            "4 p.m."
+            "four",
+            "4",
+            "4pm",
+            "4am",
+            "16 00"
           ]
         },
         {
-          "label": "Mention the rental receipt",
+          "label": "Ask about the receipt",
           "any": [
-            "rental receipt"
+            "receipt",
+            "receipts",
+            "rental",
+            "same paper"
           ]
         }
       ]
@@ -108,32 +114,65 @@
     {
       "kind": "reply",
       "title": "Write the plan to your friend",
-      "prompt_text": "Your friend has not yet heard about the cancellation.",
-      "instructions": "Include the meeting deadline and why the four o’clock slot works. Give your friend time to return the skates before the bus.",
-      "goal": "Choose an alternative with enough time to skate and return the equipment.",
+      "prompt_text": "Your friend: I’ll be at the rink at three, OK?",
+      "instructions": "You have to register fifteen minutes before the new session. Tell your friend what happened, when to meet at the desk and when the session ends. Say what to do with the skates before the bus.",
+      "goal": "Your friend comes at the right time and has time to return the skates before the six o’clock bus.",
       "estimated_minutes": 11,
-      "min_words": 40,
+      "min_words": 30,
       "model_answer": "The three o’clock slot was cancelled. Let’s meet at the rink desk at 3:45 and register for four. That session finishes at five, so we can return our rental skates before your six o’clock bus. Keep your rental receipt for the desk.",
       "points": [
         {
-          "label": "Include the registration time",
+          "label": "Say what happened to the old session",
           "any": [
-            "3:45",
-            "quarter to four"
+            "cancel*",
+            "no session",
+            "not at three",
+            "no three",
+            "isn't at three",
+            "closed",
+            "can't skate at three",
+            "changed",
+            "new time"
           ]
         },
         {
-          "label": "Mention the rental return",
+          "label": "Say when to meet",
           "any": [
-            "return our rental skates",
-            "return the skates"
+            "3 45",
+            "3 45pm",
+            "3 45am",
+            "15 45",
+            "quarter to four",
+            "quarter to 4",
+            "three forty five",
+            "fifteen minutes",
+            "15 minutes"
           ]
         },
         {
-          "label": "Name the finish time",
+          "label": "Give the new session",
           "any": [
-            "finishes at five",
-            "ends at five"
+            "four",
+            "4",
+            "4pm",
+            "4am",
+            "16 00"
+          ]
+        },
+        {
+          "label": "Say when it ends",
+          "any": [
+            "five",
+            "5",
+            "5pm",
+            "5am",
+            "17 00"
+          ]
+        },
+        {
+          "label": "Say what to do with the skates",
+          "any": [
+            "skates"
           ]
         }
       ]

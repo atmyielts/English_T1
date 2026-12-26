@@ -26,7 +26,7 @@
     {
       "title": "Read the tour advert",
       "instructions": "Your friend sends this advert to the group. Read it. Then answer the questions.",
-      "prompt_text": "MOUNTAIN DAY TRIP – EVERY SATURDAY\nLeave: 7:30 am from the car park near Buyuk Ipak Yoli metro station\nBack in Tashkent: about 7 pm\nPrice: 250,000 sum per person (bus and guide)\nThe cable car ticket is not in the price.\nBring: water, snacks, comfortable shoes and a warm jacket.",
+      "prompt_text": "MOUNTAIN DAY TRIP – EVERY SATURDAY\nLeave: 7:30 am from the car park near Buyuk Ipak Yoli metro station\nBack in Tashkent: about 7 pm\nPrice: 250,000 som per person (bus and guide)\nThe cable car ticket is not in the price.\nBring: water, snacks, comfortable shoes and a warm jacket.",
       "estimated_minutes": 3,
       "target_skill_key": "reading.detail",
       "kind": "read",
@@ -35,18 +35,18 @@
         {
           "prompt": "Where does the bus leave from?",
           "options": [
-            "The train station",
             "A car park near a metro station",
-            "The city centre hotel"
+            "The main train station in Tashkent",
+            "The bottom of the cable car"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"from the car park near Buyuk Ipak Yoli metro station\"."
         },
         {
           "prompt": "What is not in the price?",
           "options": [
-            "The bus",
-            "The guide",
+            "The bus to the mountains",
+            "The guide for the day",
             "The cable car ticket"
           ],
           "answer_index": 2,
@@ -70,21 +70,21 @@
         {
           "prompt": "What does Tom want to do?",
           "options": [
+            "Meet at 7:30 in the car park",
             "Meet at seven at the metro station",
-            "Go on Sunday",
-            "Take a taxi to the mountains"
+            "Take a taxi from his house to the car park"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"Can we meet at seven at the station, and walk to the car park together?\""
         },
         {
           "prompt": "What is Tom going to bring?",
           "options": [
-            "Tea",
             "Apples and bread",
-            "Warm jackets"
+            "Hot tea for everyone",
+            "Water and snacks"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"I'm going to bring a big bag of apples and some bread.\""
         }
       ],

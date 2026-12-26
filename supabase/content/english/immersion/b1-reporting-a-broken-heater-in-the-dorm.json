@@ -36,31 +36,31 @@
         {
           "prompt": "How must students report repairs?",
           "options": [
-            "At reception",
             "With the online form",
-            "By calling a technician"
+            "At the reception desk",
+            "By phoning a technician"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"All repairs must be reported using the online maintenance form. Reception cannot create requests.\""
         },
         {
           "prompt": "Why is your problem urgent?",
           "options": [
-            "There is no heating in winter",
             "There is no water",
+            "There is no heating in winter",
             "It is an electrical danger"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"No heating in winter\" is listed as an urgent problem."
         },
         {
           "prompt": "What should you include in the form?",
           "options": [
-            "Your bank details",
-            "When a technician can come in",
-            "A photo of your student card"
+            "The name of the receptionist you spoke to",
+            "A photo of the broken heater",
+            "When a technician can come in"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"Please say when a technician can enter your room.\""
         }
       ],
@@ -81,19 +81,19 @@
         {
           "prompt": "Why did nothing happen after your first report?",
           "options": [
-            "The technician was ill",
-            "Reception can't send repair requests any more",
-            "Your room number was wrong"
+            "Reception can’t send repair requests any more",
+            "The technician came while you were at your lessons",
+            "Your room number was wrong on the form"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"I can't send repair requests from here any more. They changed the system last month.\""
         },
         {
           "prompt": "What can you do tonight?",
           "options": [
-            "Sleep in another room",
+            "Move to a warmer room for one night",
             "Borrow a small electric heater",
-            "Get a refund for the night"
+            "Sleep in the storage room"
           ],
           "answer_index": 1,
           "explanation": "\"We have a few small electric heaters... You can borrow one.\""

@@ -5,7 +5,7 @@
     "level": "A1",
     "mission_type": "service",
     "context_text": "You are going to collect a parcel for your flat. Read the text and speak to the shop assistant.",
-    "objective_text": "Pick up the correct parcel or find a simple way to collect it later.",
+    "objective_text": "Get your parcel, or ask a friend to get it tomorrow.",
     "target_vocabulary": [
       "parcel",
       "code",
@@ -14,18 +14,18 @@
       "counter"
     ],
     "success_conditions": [
-      "Pick up the correct parcel or find a simple way to collect it later.",
-      "Name the pickup shop",
-      "Give a code and reminder",
-      "Give tomorrow’s opening time",
-      "Mention ID"
+      "Say which shop",
+      "Give the code",
+      "Say when to go",
+      "Say what to bring",
+      "Say why you are here"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the parcel text",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "You have a message from the shop. Find the code, the time and the place.",
       "prompt_text": "Parcel ready at King Street Shop. Collection code: 642. Come before six. Bring ID. Go to the counter at the back.",
       "estimated_minutes": 3,
       "questions": [
@@ -42,11 +42,11 @@
         {
           "prompt": "Which code should you give?",
           "options": [
-            "642",
             "624",
+            "642",
             "462"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "The text shows 642."
         }
       ]
@@ -54,7 +54,7 @@
     {
       "kind": "listen",
       "title": "Hear the shop’s new hours",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "The shop calls you. Listen. What is different today?",
       "prompt_text": "Hello. The shop will shut at five today. If you cannot come by five, your parcel will still be here tomorrow. We open at nine.",
       "estimated_minutes": 3,
       "questions": [
@@ -62,10 +62,10 @@
           "prompt": "When does the shop shut today?",
           "options": [
             "Six",
-            "Five",
-            "Nine"
+            "Nine",
+            "Five"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "Today the shop is shutting at five."
         },
         {
@@ -83,65 +83,95 @@
     {
       "kind": "speak",
       "title": "Ask at the counter",
-      "prompt_text": "You made it to the shop before five. Tell the assistant what you need.",
-      "instructions": "Give the collection code in clear, separate digits. Offer to show your ID.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Shop assistant: Hello, can I help you?",
+      "instructions": "Say why you are here. Say the code slowly, number by number. Say that you have your ID.",
+      "goal": "The assistant can find your parcel and check who you are.",
       "estimated_minutes": 4,
-      "min_words": 16,
+      "min_words": 12,
       "model_answer": "Hello, I am here for a parcel. My code is six four two. I have my ID here if you need it.",
       "points": [
         {
-          "label": "State the right code",
+          "label": "Say why you are here",
           "any": [
-            "six four two",
-            "642"
+            "parcel*",
+            "package*",
+            "packet",
+            "collect*",
+            "pick up",
+            "delivery"
           ]
         },
         {
-          "label": "Offer ID",
+          "label": "Give the right code",
           "any": [
-            "my id",
-            "show my id"
+            "six four two",
+            "642",
+            "6 4 2",
+            "six forty two",
+            "six hundred and forty two",
+            "six hundred forty two"
+          ]
+        },
+        {
+          "label": "Offer your ID",
+          "any": [
+            "id",
+            "i d",
+            "passport",
+            "identity",
+            "document*",
+            "id card"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send a fallback plan",
-      "prompt_text": "Imagine you miss today’s closing time after all. Your flatmate asks what to do tomorrow.",
-      "instructions": "Tell them where to go, the earliest time, and what to take. Use a greeting so it reads like a real message.",
-      "goal": "Pick up the correct parcel or find a simple way to collect it later.",
+      "title": "Ask your flatmate to go",
+      "prompt_text": "Jo: You missed the shop! What do I do tomorrow?",
+      "instructions": "You could not go today, so your flatmate Jo will collect the parcel. The shop opens at nine tomorrow. Tell Jo where to go, when, and what to take.",
+      "goal": "Jo can collect the parcel tomorrow without asking you anything else.",
       "estimated_minutes": 10,
-      "min_words": 35,
+      "min_words": 25,
       "model_answer": "Hi Jo, please go to King Street Shop tomorrow. It opens at nine. Ask for the parcel at the back counter. The code is 642. Please bring your ID. I can meet you there if you like.",
       "points": [
         {
-          "label": "Name the pickup shop",
+          "label": "Say which shop",
           "any": [
-            "King Street Shop"
+            "king street",
+            "king st",
+            "king's street",
+            "street shop"
           ]
         },
         {
-          "label": "Give a code and reminder",
+          "label": "Give the code",
           "any": [
             "642",
-            "six four two"
+            "six four two",
+            "6 4 2",
+            "six forty two"
           ]
         },
         {
-          "label": "Give tomorrow’s opening time",
+          "label": "Say when to go",
           "any": [
-            "opens at nine",
-            "from nine",
-            "at 9"
+            "nine",
+            "9",
+            "9pm",
+            "9am",
+            "21 00",
+            "in the morning"
           ]
         },
         {
-          "label": "Mention ID",
+          "label": "Say what to bring",
           "any": [
-            "bring your id",
-            "take your id"
+            "id",
+            "i d",
+            "passport",
+            "identity",
+            "document*"
           ]
         }
       ]

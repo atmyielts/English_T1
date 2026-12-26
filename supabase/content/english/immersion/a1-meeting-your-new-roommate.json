@@ -80,21 +80,21 @@
         {
           "prompt": "What does she study?",
           "options": [
-            "Computer science",
+            "Business",
             "Medicine",
-            "Business"
+            "Computer science"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "\"I study computer science.\""
         },
         {
           "prompt": "Why does she get up early?",
           "options": [
             "She has early classes",
-            "She works in a café",
-            "She goes to the gym"
+            "She goes to the gym",
+            "She works in a café"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "\"I get up very early, at six, because I go to the gym.\""
         }
       ],
@@ -106,7 +106,7 @@
     {
       "title": "Introduce yourself",
       "instructions": "Answer Lina. Say your name, where you are from and what you study. Then answer her question about dinner.",
-      "prompt_text": "Lina: So, tell me about you!",
+      "prompt_text": "Lina: So, tell me about you! And do you want to have dinner in the kitchen later?",
       "estimated_minutes": 2,
       "target_skill_key": "speaking.task_completion",
       "kind": "speak",
@@ -149,14 +149,30 @@
         {
           "label": "answer about dinner",
           "any": [
-            "dinner",
             "yes",
             "sure",
             "great",
             "sorry",
-            "later",
             "ok",
-            "okay"
+            "okay",
+            "love to",
+            "good idea",
+            "great idea",
+            "hungry",
+            "what time",
+            "at seven",
+            "at six",
+            "at eight",
+            "let’s",
+            "i can’t",
+            "i can cook",
+            "cook",
+            "eat",
+            "of course",
+            "why not",
+            "not today",
+            "i do",
+            "happy to"
           ]
         }
       ],

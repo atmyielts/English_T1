@@ -35,31 +35,31 @@
         {
           "prompt": "Who can request flexible hours?",
           "options": [
-            "Only managers",
-            "Anyone who has worked there for at least six months",
-            "Only part-time staff"
+            "Only line managers, after a three-month trial period",
+            "Only staff who already work part-time or from home",
+            "Anyone who has worked there for at least six months"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"Any employee with at least six months' service may request flexible hours.\""
         },
         {
           "prompt": "What must a written request include?",
           "options": [
-            "A note from your university",
             "The proposed schedule and how your work will be covered",
-            "A doctor's letter"
+            "A letter from your university with the dates of your classes",
+            "The name of a colleague who wants the same hours"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Explaining the proposed schedule and how your work will be covered.\""
         },
         {
           "prompt": "What can happen before a permanent change?",
           "options": [
-            "A trial period",
             "A pay cut",
+            "A trial period",
             "A meeting with the director"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"A trial period of up to three months may be agreed before a permanent change.\""
         }
       ],
@@ -81,20 +81,20 @@
           "prompt": "What is the manager's concern?",
           "options": [
             "The cost of the course",
-            "The weekly client calls on Tuesday afternoons",
-            "Your performance last year"
+            "Your performance last year",
+            "The weekly client calls on Tuesday afternoons"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"My only worry is Tuesday afternoons. That's when we do the weekly client calls.\""
         },
         {
           "prompt": "What does she ask you to do next?",
           "options": [
-            "Talk to HR yourself",
             "Put the request in writing",
+            "Talk to HR yourself",
             "Change your class days"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Put it in writing and I'll take it to HR.\""
         }
       ],
@@ -105,7 +105,7 @@
     },
     {
       "title": "Write your request",
-      "instructions": "Write your formal request to Nilufar. Propose a new schedule for Tuesdays and Thursdays that respects core hours, give the reason, explain how the client calls will be covered, and suggest a trial period.",
+      "instructions": "Nilufar’s only worry is the client calls on Tuesday afternoons, which often last until half past five. Write your formal request to Nilufar. Propose a new schedule for Tuesdays and Thursdays that respects core hours, give the reason, explain how the client calls will be covered, and suggest a trial period.",
       "prompt_text": "To: Nilufar Saidova\nSubject: Flexible working request",
       "estimated_minutes": 10,
       "target_skill_key": "writing.task_completion",
@@ -176,26 +176,33 @@
         {
           "label": "explain the cover arrangement",
           "any": [
-            "colleague",
             "aziz",
             "handover",
             "hand over",
             "cover",
-            "take over",
             "notes",
-            "brief*"
-          ]
-        },
-        {
-          "label": "show flexibility",
-          "any": [
-            "move",
-            "reschedul*",
+            "brief*",
+            "takes over",
+            "colleague*",
+            "stand in",
+            "replace*",
+            "instead of me",
+            "be there for",
+            "someone else",
+            "share*",
+            "join the",
+            "lead the",
+            "start the",
+            "first half",
+            "first part",
+            "until four",
+            "prepare*",
+            "will do",
+            "will join",
+            "will be there",
+            "i’ll be there",
             "morning",
-            "remotely",
-            "online",
-            "dial in",
-            "from my phone"
+            "moved"
           ]
         },
         {
@@ -203,10 +210,34 @@
           "any": [
             "trial",
             "review",
-            "check in",
             "after a month",
-            "feedback",
-            "doesn't work"
+            "doesn't work",
+            "check",
+            "look at it again",
+            "after two months",
+            "in a month",
+            "one month",
+            "first month",
+            "how it’s going",
+            "how it is going",
+            "how it works",
+            "see if",
+            "if it doesn’t",
+            "if it does not",
+            "try it",
+            "test",
+            "talk again",
+            "go back to",
+            "see how",
+            "until the end",
+            "end of the month",
+            "for a month",
+            "four weeks",
+            "a few weeks",
+            "let me know",
+            "if there are problems",
+            "if there’s a problem",
+            "look back"
           ]
         }
       ],

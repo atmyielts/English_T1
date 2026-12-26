@@ -1,0 +1,217 @@
+{
+  "item": {
+    "slug": "b2-get-your-deposit-back",
+    "title": "Get your deposit back",
+    "level": "B2",
+    "mission_type": "problem_solving",
+    "context_text": "You rented a furnished flat for a year and moved out three weeks ago. You had paid a deposit of 600 euros. The landlord, Mr Novak, has now written that you will get only part of it back. Before you answer, you look at your papers.",
+    "objective_text": "Check each deduction against the documents, admit what is fair and ask for the rest with good reasons.",
+    "target_vocabulary": [
+      "deposit",
+      "deduct",
+      "wear and tear",
+      "inventory",
+      "blind",
+      "receipt",
+      "in good condition"
+    ],
+    "cultural_note": "You are more convincing when you accept the one thing that really is your responsibility. It shows that you have read the list and are not simply refusing to pay.",
+    "success_conditions": [
+      "Compare the deductions with the documents",
+      "Use the inventory and the photos as evidence",
+      "Accept what is fair and ask for a receipt",
+      "Stay calm on the telephone"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the landlord’s email and your papers",
+      "instructions": "Lay the landlord’s email next to your own papers and go through it amount by amount. In one case your position is weaker than you would like. Which one?",
+      "estimated_minutes": 5,
+      "prompt_text": "EMAIL FROM MR NOVAK\nI have now checked the flat. From your deposit of 600 euros I will keep the following amounts: 120 euros for painting the bedroom, because there are marks on the wall next to the window; 80 euros for the broken blind in the kitchen; and 60 euros for cleaning the oven. I will transfer the remaining 340 euros next week. I hope you are enjoying your new home.\n\nINVENTORY, SIGNED BY BOTH OF YOU ON THE DAY YOU MOVED IN\nBedroom: walls in fair condition, several marks near the window.\nKitchen: blind in good condition. Oven works; not cleaned by the previous tenant.\nLiving room: everything in good condition.\n\nFROM THE CONTRACT\n“The tenant pays for damage that he or she has caused. The tenant does not pay for normal wear and tear. The landlord shall provide a receipt for any work that is paid for from the deposit.”\n\nYOUR OWN NOTES\nMarch: pulled the kitchen blind too hard and broke it. Told Mr N. the same day. He wrote back, “Don’t worry, these things happen.” He never mentioned money.\nLast day: cleaned the whole flat with Ines. Took photos of every room and of the oven, inside and outside. The photos show the date.",
+      "questions": [
+        {
+          "prompt": "Which deduction does the inventory make difficult to defend?",
+          "options": [
+            "The one for the painting",
+            "The one for the kitchen blind",
+            "None of the three"
+          ],
+          "answer_index": 0,
+          "explanation": "The marks near the bedroom window were already on the list when you moved in."
+        },
+        {
+          "prompt": "What is your best evidence about the oven?",
+          "options": [
+            "The entry in the inventory",
+            "The sentence in the contract",
+            "The photos from the last day"
+          ],
+          "answer_index": 2,
+          "explanation": "The inventory only says that it was dirty at the beginning. The dated photos show how you left it."
+        },
+        {
+          "prompt": "Why is the case of the blind less clear?",
+          "options": [
+            "The blind was already damaged when you moved in",
+            "You broke it, but he seemed not to mind",
+            "He was told about the damage only in his last week"
+          ],
+          "answer_index": 1,
+          "explanation": "You caused the damage, but he answered “Don’t worry” and never mentioned money."
+        },
+        {
+          "prompt": "What has Mr Novak not sent you, although the contract requires it?",
+          "options": [
+            "Receipts for the work",
+            "A list of the amounts",
+            "A copy of the inventory"
+          ],
+          "answer_index": 0,
+          "explanation": "The landlord has to provide a receipt for any work that is paid for from the deposit."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Answer Mr Novak",
+      "instructions": "Go through the three deductions and use your documents. Decide what you are ready to accept for the blind. Finish with a clear request.",
+      "prompt_text": "To: Mr Novak\nSubject: Deposit, flat 12",
+      "estimated_minutes": 8,
+      "min_words": 60,
+      "goal": "Mr Novak sees which deductions the documents do not support, what the tenant accepts and what should happen now.",
+      "model_answer": "Dear Mr Novak, thank you for your email. I would like to comment on the three amounts. The marks in the bedroom were already there when I moved in; please see the inventory that we both signed. I cleaned the oven on my last day, and I am attaching a photo with the date. I did break the blind, so I am willing to pay for it if you send me the receipt. Could you please transfer the remaining 520 euros by the end of next week? Kind regards",
+      "points": [
+        {
+          "label": "Explain about the bedroom wall",
+          "any": [
+            "marks",
+            "inventory",
+            "already there",
+            "already",
+            "before i moved",
+            "when i moved",
+            "list",
+            "signed"
+          ]
+        },
+        {
+          "label": "Explain about the oven",
+          "any": [
+            "oven",
+            "photo*",
+            "picture*",
+            "cleaned"
+          ]
+        },
+        {
+          "label": "Take a position on the blind",
+          "any": [
+            "blind"
+          ]
+        },
+        {
+          "label": "Ask for a receipt",
+          "any": [
+            "receipt*",
+            "invoice",
+            "bill",
+            "proof"
+          ]
+        },
+        {
+          "label": "Make a clear request",
+          "any": [
+            "could you",
+            "please transfer",
+            "please send",
+            "please pay",
+            "please return",
+            "i would ask",
+            "i'd ask",
+            "520",
+            "600",
+            "180",
+            "540",
+            "560",
+            "by friday",
+            "by the end",
+            "within",
+            "i expect",
+            "i would like you",
+            "transfer",
+            "look forward",
+            "full amount",
+            "the rest",
+            "could we",
+            "please let me"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Take his call",
+      "instructions": "Mr Novak rings you. Stay polite. Answer his argument with the contract or the inventory, show that you are ready to pay for something, and suggest the next step.",
+      "prompt_text": "Mr Novak: Look, I’ve been letting flats for twenty years, and everybody pays for the painting when they leave.",
+      "estimated_minutes": 3,
+      "min_words": 30,
+      "goal": "The conversation returns to the documents and ends with a step both can accept.",
+      "model_answer": "I understand that, Mr Novak, but our contract says that I don’t pay for normal wear, and the marks are on the list we signed. I’m happy to pay for the blind. Shall I send you the list and my photos today, so that you can check them again?",
+      "points": [
+        {
+          "label": "Answer with the documents",
+          "any": [
+            "contract",
+            "inventory",
+            "signed",
+            "the list",
+            "our list",
+            "wear",
+            "marks",
+            "already",
+            "when i moved in",
+            "agreement"
+          ]
+        },
+        {
+          "label": "Show what you will pay for",
+          "any": [
+            "blind",
+            "my fault",
+            "i broke",
+            "happy to pay",
+            "ready to pay",
+            "willing to pay",
+            "pay for the",
+            "my responsibility"
+          ]
+        },
+        {
+          "label": "Suggest the next step",
+          "any": [
+            "send you",
+            "photo*",
+            "shall i",
+            "shall we",
+            "could you",
+            "could we",
+            "why don't",
+            "meet",
+            "look at",
+            "check",
+            "receipt",
+            "email",
+            "suggest",
+            "by friday",
+            "this week",
+            "transfer",
+            "how about",
+            "what if"
+          ]
+        }
+      ]
+    }
+  ]
+}

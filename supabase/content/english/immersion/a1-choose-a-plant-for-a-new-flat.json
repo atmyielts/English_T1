@@ -14,38 +14,39 @@
       "leaves"
     ],
     "success_conditions": [
-      "Choose a plant for the shelf and explain how to look after it.",
-      "Explain the need for shade",
-      "Give the watering schedule",
-      "Keep the plate under it"
+      "Name the plant",
+      "Say why it is right for this shelf",
+      "Say how often to water it",
+      "Say what stays under the pot",
+      "Say where it will go"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the plant labels",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "Your shelf is not near the window. Which plant is good for it?",
       "prompt_text": "Daisy: Needs sun. Water three times a week. Ivy: Grows in shade. Water once a week. Both pots cost five pounds.",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "Which plant can grow away from the window?",
           "options": [
-            "The daisy",
             "Ivy",
+            "The daisy",
             "Neither"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "The ivy grows in shade."
         },
         {
           "prompt": "How many times a week does the daisy need water?",
           "options": [
             "One",
-            "Three",
-            "Five"
+            "Five",
+            "Three"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "The daisy label says three times a week."
         }
       ]
@@ -53,7 +54,7 @@
     {
       "kind": "listen",
       "title": "Hear the shop assistant’s advice",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "You want to buy the ivy. Listen to the shop assistant. What does she say about the pot?",
       "prompt_text": "Some people put the ivy in a bigger pot. You can keep it in this small pot for one month. Put a plate under it to keep water off the shelf.",
       "estimated_minutes": 3,
       "questions": [
@@ -71,22 +72,22 @@
           "prompt": "How long can you keep the small pot?",
           "options": [
             "One week",
-            "One month",
-            "Five weeks"
+            "Five weeks",
+            "One month"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "The assistant says the current pot is fine for a month."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Ask one care question",
-      "prompt_text": "You have chosen your plant but want to double-check the watering rule.",
-      "instructions": "Name the plant and where it will go. Ask the assistant how often it needs water.",
-      "goal": "Give an actionable response to what you just learned.",
+      "title": "Ask about the water",
+      "prompt_text": "Shop assistant: Hello! Can I help you?",
+      "instructions": "Say which plant you want and where it will go. Ask how often it needs water.",
+      "goal": "The assistant knows which plant you want and where it will stand, and can answer your question about water.",
       "estimated_minutes": 4,
-      "min_words": 16,
+      "min_words": 12,
       "model_answer": "I would like the ivy for a shelf away from the window. How often should I water it? Is once a week enough?",
       "points": [
         {
@@ -96,43 +97,88 @@
           ]
         },
         {
-          "label": "Ask how often to water",
+          "label": "Say where it will go",
           "any": [
-            "how often should i water",
-            "once a week"
+            "shelf",
+            "window",
+            "shade",
+            "dark",
+            "not much sun",
+            "no sun",
+            "not near the window",
+            "in my room",
+            "in the kitchen",
+            "in the flat"
+          ]
+        },
+        {
+          "label": "Ask how often it needs water",
+          "any": [
+            "how often",
+            "how many times",
+            "how much water",
+            "when do i",
+            "when should i",
+            "once a week",
+            "one time a week",
+            "every week",
+            "every day"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Leave a care note",
-      "prompt_text": "Your flatmate will be at home while you are away.",
-      "instructions": "Say why you chose the plant and how often to water it. Add how to protect the shelf.",
-      "goal": "Choose a plant for the shelf and explain how to look after it.",
+      "title": "Write about the plant",
+      "prompt_text": "Your flatmate: I’m at home all week! Is that green thing on the shelf yours? What do I do with it?",
+      "instructions": "Say which plant you chose and why. Say how often to water it. Water can run out of the pot, so it stands on a plate. Tell your flatmate about the plate too.",
+      "goal": "Your flatmate can look after the plant and keep the shelf dry while you are away.",
       "estimated_minutes": 10,
-      "min_words": 35,
+      "min_words": 25,
       "model_answer": "I bought an ivy for the shelf. It likes shade, so it does not need to be by the window. Water it once a week. Please leave the plate under the pot to keep the shelf dry.",
       "points": [
         {
-          "label": "Explain the need for shade",
+          "label": "Name the plant",
+          "any": [
+            "ivy"
+          ]
+        },
+        {
+          "label": "Say why it is right for this shelf",
           "any": [
             "shade",
-            "away from the window"
+            "shadow",
+            "dark",
+            "window",
+            "sun",
+            "light"
           ]
         },
         {
-          "label": "Give the watering schedule",
+          "label": "Say how often to water it",
           "any": [
             "once a week",
-            "one time a week"
+            "one time a week",
+            "1 time a week",
+            "every week",
+            "one time every week",
+            "once every week",
+            "weekly",
+            "once in a week",
+            "one day a week",
+            "every seven days",
+            "every monday",
+            "every sunday",
+            "every saturday",
+            "every friday"
           ]
         },
         {
-          "label": "Keep the plate under it",
+          "label": "Say what stays under the pot",
           "any": [
-            "plate under the pot",
-            "plate under it"
+            "plate",
+            "saucer",
+            "dish"
           ]
         }
       ]

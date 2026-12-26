@@ -7,75 +7,96 @@
     "context_text": "A research group combines results from three studies for a public briefing. One large study dominates the overall estimate.",
     "objective_text": "Report the aggregate result along with the limits on what it says about each setting.",
     "target_vocabulary": [
-      "heterogeneity",
-      "pooled estimate",
-      "qualification",
-      "uncertainty",
-      "summary"
+      "weighted",
+      "range",
+      "plausible",
+      "inconclusive",
+      "overall",
+      "estimate"
     ],
     "success_conditions": [
-      "Report the aggregate result along with the limits on what it says about each setting.",
-      "Report the pooled direction",
-      "Identify the dominant site",
-      "Do not overstate the declines",
-      "Do not claim scheduling caused differences"
+      "Report the overall result",
+      "Say which study dominates",
+      "Describe the small studies fairly",
+      "Mention booking without calling it the cause",
+      "Keep the overall result"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the synthesis note",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Study A followed 900 users at one site and found higher completion after the change. Studies B and C followed 55 and 65 users at other sites and estimated small drops, with wide uncertainty. The pooled estimate weights the large study most heavily. The studies scheduled visits differently.",
-      "estimated_minutes": 4,
+      "instructions": "One number is about to appear in a headline. Read how it was produced, and decide what it would make people believe about the two smaller centres.",
+      "prompt_text": "SYNTHESIS NOTE FOR THE BRIEFING TEAM\n\nThe question. Three learning centres made the same change: learners now receive a message on the evening before each tutoring visit. Do more of them complete the eight-week course?\n\nThe results. The group sizes are the numbers of learners in each of the two periods we compared.\nStudy A, large city centre, 900 learners: completion up by 7 points (range: up 3 to up 11).\nStudy B, small town, 55 learners: down by 3 points (range: down 21 to up 15).\nStudy C, small town, 65 learners: down by 2 points (range: down 19 to up 15).\nWeighted together: up by 6 points (range: up 2 to up 10).\n\nWhat “weighted together” means. A larger study tells us more, so it counts for more. Nearly nine tenths of the weight here belongs to Study A. When we say “overall”, we are therefore mostly describing one big centre in one city.\n\nWhat the small studies do not say. It is tempting to report that the messages did harm in two places. Look at the ranges. Each of them has room for a serious fall and for a rise twice as large as the one in the city. These two studies have asked the question and not answered it.\n\nWhat else was different. In Study A learners came twice a week at fixed times. In B and C they booked every visit themselves, sometimes only a few hours ahead, so a message on the evening before could easily come too early to be of use. That is a plausible explanation. It is also one that occurred to us after we had seen the results, and none of the three studies was set up to test it.\n\nFor the table. Please print all three results next to the weighted one, each with its range. A reader who is shown only “up by 6 points” will take it for a description of every centre, and for two of the three it is nothing of the kind.",
+      "estimated_minutes": 8,
       "questions": [
         {
-          "prompt": "What drives most of the pooled estimate?",
+          "prompt": "What does the phrase “up by 6 points” mostly describe?",
           "options": [
-            "The average of only the two smaller studies",
-            "A measure of how visits were scheduled",
-            "The large site in Study A"
+            "The change at the large city centre",
+            "The change at a typical small centre",
+            "The change at all the centres"
           ],
-          "answer_index": 2,
-          "explanation": "The note says the largest study receives most of the aggregate weight."
+          "answer_index": 0,
+          "explanation": "Nearly nine tenths of the weight belongs to Study A."
         },
         {
-          "prompt": "What else varies beyond sample size?",
+          "prompt": "What do the ranges for Studies B and C show?",
           "options": [
-            "Whether all sites measured completion",
-            "Which studies happened last",
-            "How the sites scheduled visits"
+            "That the messages made no difference there",
+            "That the effect there is still unknown",
+            "That the messages did some harm there"
+          ],
+          "answer_index": 1,
+          "explanation": "Each range includes a serious fall and a large rise, so the two studies leave the question open."
+        },
+        {
+          "prompt": "Why are the writers careful about the booking explanation?",
+          "options": [
+            "It does not agree with the results of Study A",
+            "It would only make sense for the city centre",
+            "It was thought of after the results were known"
           ],
           "answer_index": 2,
-          "explanation": "The note names a difference in visit scheduling."
+          "explanation": "It is plausible, but it occurred to them afterwards and none of the studies was set up to test it."
+        },
+        {
+          "prompt": "Why should the table show each centre separately?",
+          "options": [
+            "So that nobody applies the overall figure to each of them",
+            "So that readers can work out the weights for themselves",
+            "So that the two small studies can be left out of the text"
+          ],
+          "answer_index": 0,
+          "explanation": "Shown alone, the overall figure would be taken “for a description of every centre”."
         }
       ]
     },
     {
       "kind": "listen",
       "title": "Hear a briefing rehearsal",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "Listen to the rehearsal. Two groups want different sentences. Note what each of them could defend if a journalist asked, “How do you know?”",
       "prompt_text": "Communications wants to write, ‘The change improves completion.’ The researchers agree the combined estimate points up, but an improvement at every site is a separate claim. The small studies do not establish damage. Their size leaves a range of possibilities open. We can show the site results alongside the overall estimate.",
       "estimated_minutes": 4,
       "questions": [
         {
           "prompt": "What claim does the evidence support most directly?",
           "options": [
-            "The weighted estimate points to higher completion overall",
+            "Both small sites definitely declined",
             "Every site improved",
-            "Both small sites definitely declined"
+            "The weighted estimate points to higher completion overall"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "The central result concerns the combined estimate."
         },
         {
           "prompt": "What does wide uncertainty mean here?",
           "options": [
-            "The apparent small declines fail to settle the sites’ effects",
-            "Both sites definitely experienced no effect",
-            "Their data were intentionally excluded"
+            "The change had no effect at the two sites",
+            "The small declines settle nothing",
+            "The two sites were left out on purpose"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "Wide uncertainty leaves their effects unsettled rather than proving harm or no effect."
         }
       ]
@@ -83,32 +104,70 @@
     {
       "kind": "speak",
       "title": "Respond to a request for a shorter headline",
-      "prompt_text": "Your collaborator wants to say ‘worked everywhere on average’.",
-      "instructions": "Explain why averaging and everywhere cannot support the same inference here. Offer a plain headline.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Colleague: Can’t we just write “It worked everywhere, on average”?",
+      "instructions": "Explain why “everywhere” and “on average” do not fit together here. Say where most of the result comes from, and offer a headline that is short and accurate.",
+      "goal": "The colleague gives up “everywhere” and accepts an accurate headline.",
       "estimated_minutes": 6,
       "min_words": 40,
       "model_answer": "The aggregate estimate suggests higher completion overall. The largest site drives most of that estimate, so it cannot tell us whether the improvement occurred everywhere. A better headline would be ‘Overall estimate suggests higher completion, with results varying by site’.",
       "points": [
         {
-          "label": "Keep the overall estimate",
+          "label": "Keep the overall result",
           "any": [
-            "aggregate estimate",
-            "overall estimate"
+            "overall",
+            "six points",
+            "6 points",
+            "up by",
+            "higher",
+            "rose",
+            "rise",
+            "increase*",
+            "improve*",
+            "more learners",
+            "combined",
+            "taken together",
+            "went up"
           ]
         },
         {
-          "label": "Explain the dominant site",
+          "label": "Say where most of it comes from",
           "any": [
-            "largest site drives",
-            "largest site carries"
+            "one centre",
+            "one site",
+            "one large",
+            "one big",
+            "large centre",
+            "large site",
+            "largest",
+            "big centre",
+            "biggest",
+            "city centre",
+            "study a",
+            "nine tenths",
+            "90",
+            "dominat*",
+            "the city",
+            "single centre",
+            "single site"
           ]
         },
         {
-          "label": "Limit the scope",
+          "label": "Say what we do not know about the others",
           "any": [
-            "whether the improvement occurred everywhere",
-            "results varying by site"
+            "small*",
+            "other two",
+            "two others",
+            "each site",
+            "each centre",
+            "every site",
+            "every centre",
+            "don't know",
+            "do not know",
+            "uncertain*",
+            "unclear",
+            "var*",
+            "elsewhere",
+            "differ*"
           ]
         }
       ]
@@ -116,39 +175,89 @@
     {
       "kind": "reply",
       "title": "Write the briefing paragraph",
-      "prompt_text": "The briefing can carry four or five sentences alongside a small results table.",
-      "instructions": "State what is observed, identify the dominant study, and qualify both the wide intervals and possible scheduling differences without asserting a cause.",
-      "goal": "Report the aggregate result along with the limits on what it says about each setting.",
+      "prompt_text": "Editor: You have four or five sentences next to a small table.",
+      "instructions": "Report the overall result. Say which study carries most of the weight. Describe the two small studies without claiming harm, and mention the different ways of booking without calling them the cause.",
+      "goal": "A reader learns the overall result and also what it cannot say about each centre.",
       "estimated_minutes": 15,
       "min_words": 70,
       "model_answer": "The pooled results point to higher completion after the change, and the largest site accounts for most of the estimate’s weight. The two smaller sites reported small declines, with considerable uncertainty, so their results neither confirm harm nor show what would happen in another setting. Visit schedules differed across sites and could help explain the variation, but the studies do not isolate that factor. The accompanying table shows the site estimates as well as the overall figure.",
       "points": [
         {
-          "label": "Report the pooled direction",
+          "label": "Report the overall result",
           "any": [
-            "pooled results point to higher completion",
-            "overall improvement"
+            "overall",
+            "combined",
+            "taken together",
+            "together",
+            "pooled",
+            "weighted",
+            "six points",
+            "6 points"
           ]
         },
         {
-          "label": "Identify the dominant site",
+          "label": "Say which study dominates",
           "any": [
-            "largest site accounts",
-            "largest study contributes"
+            "one centre",
+            "one site",
+            "one large",
+            "one big",
+            "large centre",
+            "large site",
+            "largest",
+            "larger",
+            "big centre",
+            "biggest",
+            "city centre",
+            "study a",
+            "nine tenths",
+            "90",
+            "dominat*",
+            "single centre",
+            "city"
           ]
         },
         {
-          "label": "Do not overstate the declines",
+          "label": "Describe the small studies fairly",
           "any": [
-            "considerable uncertainty",
-            "wide uncertainty"
+            "uncertain*",
+            "wide",
+            "range*",
+            "cannot tell",
+            "can't tell",
+            "too small",
+            "neither",
+            "inconclusive",
+            "unclear",
+            "not enough",
+            "open",
+            "too low",
+            "too few",
+            "do not show",
+            "don't show",
+            "does not show",
+            "do not prove",
+            "no conclusion*"
           ]
         },
         {
-          "label": "Do not claim scheduling caused differences",
+          "label": "Mention booking without calling it the cause",
           "any": [
-            "do not isolate",
-            "cannot identify scheduling"
+            "may",
+            "might",
+            "could",
+            "possib*",
+            "not tested",
+            "did not test",
+            "didn't test",
+            "not designed",
+            "cannot say whether",
+            "can't say whether",
+            "do not know whether",
+            "don't know whether",
+            "plausible",
+            "not isolate*",
+            "perhaps"
           ]
         }
       ]

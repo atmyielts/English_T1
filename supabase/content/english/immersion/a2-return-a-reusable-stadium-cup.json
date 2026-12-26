@@ -1,98 +1,310 @@
 {
   "item": {
     "slug": "a2-return-a-reusable-stadium-cup",
-    "title": "Return a reusable stadium cup",
+    "title": "Somebody is in your seat",
     "level": "A2",
     "mission_type": "service",
-    "context_text": "You borrowed a cup at a match. You want to tell a friend where to return it and get the deposit back.",
-    "objective_text": "Find a return station and explain how the deposit works.",
+    "context_text": "You and your sister have saved money for two months to see the big match. When you find Block 12, Row 8, an old man and a small boy are sitting in your seats. The match starts in five minutes.",
+    "objective_text": "Clear up a mistake politely, make a quick decision and explain it to a friend.",
     "target_vocabulary": [
-      "cup",
-      "deposit",
-      "refund",
-      "ticket",
-      "exit"
+      "seat",
+      "row",
+      "block",
+      "steward",
+      "grandson",
+      "to swap",
+      "stairs"
     ],
     "success_conditions": [
-      "Find a return station and explain how the deposit works."
-    ]
+      "Find the mistake on the tickets",
+      "Speak politely to the old man",
+      "Decide what to do about the seats",
+      "Explain your decision"
+    ],
+    "cultural_note": "When a stranger has made a mistake, “I think there’s a mix-up with the seats” is a good first sentence. It doesn’t say whose mistake it is. That makes it easy for the other person to look again."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the information",
-      "instructions": "Read the note and use its details to answer both questions.",
-      "prompt_text": "STADIUM CUP RETURN\nA reusable cup costs a 10,000 som deposit. You get it back when you return the cup and show the small deposit ticket. Return booths beside Gates A and C are open until 21:30. After 21:00, Gate A is exit-only and staff direct visitors to the booth at Gate C. Your group will leave at 21:10.",
-      "estimated_minutes": 4,
+      "title": "Compare the tickets",
+      "instructions": "The old man has put his tickets on his knee, and you can read them. Compare them with yours. Then read the stadium rules.",
+      "estimated_minutes": 2,
+      "prompt_text": "YOUR TICKETS\nGate C, Block 12, Row 8, Seats 21 and 22\n\nTHE OLD MAN’S TICKETS\nGate C, Block 21, Row 8, Seats 21 and 22\n\nSTADIUM RULES\nPlease sit in the seat that is on your ticket. If you want to swap seats with other visitors, everybody has to agree.\nIs somebody in your seat? Talk to them first, or ask a steward. Our stewards wear orange jackets.\nDon’t stand on the stairs. It’s dangerous.",
       "questions": [
         {
-          "prompt": "Which booth should your group use?",
+          "prompt": "What is different on the old man’s tickets?",
           "options": [
-            "Gate C",
-            "Gate A",
-            "Any gate without a return booth"
+            "The gate",
+            "The block",
+            "The row"
           ],
-          "answer_index": 0,
-          "explanation": "After 21:00 visitors must use the Gate C booth. Your group leaves later."
+          "answer_index": 1,
+          "explanation": "Your tickets say Block 12 and his say Block 21. The gate and the row are the same."
         },
         {
-          "prompt": "What else should you show with the cup?",
+          "prompt": "When may you sit in somebody else’s seat?",
           "options": [
-            "A bank card",
-            "A photo of the match",
-            "The small deposit ticket"
+            "When the block is half empty",
+            "When the match has started",
+            "When all of you want it"
           ],
           "answer_index": 2,
-          "explanation": "The rules require the deposit ticket along with the cup."
-        }
-      ]
-    },
-    {
-      "kind": "reply",
-      "title": "Explain the return to a friend",
-      "prompt_text": "Friend: Can I get my money back after the match?",
-      "instructions": "Name the gate and the document to show.",
-      "goal": "Give the return instructions.",
-      "estimated_minutes": 5,
-      "min_words": 17,
-      "model_answer": "Yes, take the cup to the booth at Gate C before half past nine. Keep the small deposit ticket to show them.",
-      "points": [
-        {
-          "label": "Use Gate C",
-          "any": [
-            "Gate C"
-          ]
+          "explanation": "“If you want to swap seats with other visitors, everybody has to agree.”"
         },
         {
-          "label": "Show the deposit ticket",
-          "any": [
-            "deposit ticket",
-            "small ticket"
-          ]
+          "prompt": "Who can help you?",
+          "options": [
+            "Somebody in an orange jacket",
+            "A visitor in the next row",
+            "The person at Gate C"
+          ],
+          "answer_index": 0,
+          "explanation": "The stewards wear orange jackets."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Request the refund",
-      "prompt_text": "Worker: Good evening. What can I do for you?",
-      "instructions": "Hand back the cup and ask for the deposit.",
-      "goal": "Complete a simple transaction.",
+      "title": "Talk to the old man",
+      "instructions": "Be polite. Say that these are your seats and what the mistake is. Offer him your help.",
+      "prompt_text": "Old man: Good evening! What a wonderful place! Look, my grandson can see everything from here!",
       "estimated_minutes": 3,
-      "min_words": 13,
-      "model_answer": "I am returning this cup and here is my ticket. Could I have my deposit back, please?",
+      "min_words": 18,
+      "goal": "The old man sees the mistake and doesn’t feel stupid.",
+      "model_answer": "Good evening! I’m sorry, but I think these are our seats. This is Block 12, and your tickets are for Block 21. It’s an easy mistake! Can I help you find the right place?",
       "points": [
         {
-          "label": "Return the cup",
+          "label": "Say that these are your seats",
           "any": [
-            "cup"
+            "our seat*",
+            "my seat*",
+            "our place*",
+            "seat",
+            "seats",
+            "wrong place",
+            "sit here",
+            "our ticket*",
+            "my ticket*",
+            "we have ticket*",
+            "this is block"
           ]
         },
         {
-          "label": "Ask for the deposit",
+          "label": "Say what the mistake is",
           "any": [
-            "deposit",
-            "money back"
+            "block",
+            "twelve",
+            "12",
+            "twenty one",
+            "21",
+            "ticket",
+            "tickets",
+            "number",
+            "mistake",
+            "mix up",
+            "wrong"
+          ]
+        },
+        {
+          "label": "Offer your help",
+          "any": [
+            "help",
+            "show you",
+            "steward",
+            "orange",
+            "ask",
+            "go with you",
+            "come with you",
+            "find",
+            "together",
+            "look for",
+            "can i",
+            "we can",
+            "let me"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Listen to everybody",
+      "instructions": "Now everybody is talking at the same time. Read what they say. You have only two minutes.",
+      "estimated_minutes": 3,
+      "prompt_text": "Old man: Oh no, you’re right. It says 21! Without my glasses I can’t read these small numbers. I’m so sorry.\nSteward: Block 21 is up there, at the very top. It’s two hundred steps, sir.\nBoy: Grandad, the players will look like ants from there!\nOld man: Never mind, Timur. We’ll go slowly. It’s his first match, you know. He’s seven today.\nSteward: Or these two could swap with you. But only if they want to. They have the better seats, and they’ve paid more.\nYour sister (quietly): Two months, remember? I didn’t buy a single coffee.\nSteward: You have to decide now, please. The players are coming!",
+      "questions": [
+        {
+          "prompt": "Why did the old man sit in the wrong block?",
+          "options": [
+            "He wanted a better seat",
+            "A steward sent him there",
+            "He couldn’t read the ticket"
+          ],
+          "answer_index": 2,
+          "explanation": "“Without my glasses I can’t read these small numbers.”"
+        },
+        {
+          "prompt": "What do you learn about Timur?",
+          "options": [
+            "He is afraid of the stairs",
+            "It’s his birthday",
+            "He often goes to matches"
+          ],
+          "answer_index": 1,
+          "explanation": "“He’s seven today” means that it is his birthday."
+        },
+        {
+          "prompt": "What does your sister want to say?",
+          "options": [
+            "She doesn’t want to lose her seat",
+            "She has forgotten the price",
+            "She would like a coffee first"
+          ],
+          "answer_index": 0,
+          "explanation": "She saved money for two months and didn’t buy any coffee, so the seat is important to her."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Decide",
+      "instructions": "What do you want to do? You can swap, you can keep your seats, or you can find another idea, for example for the boy. Say why, and say something kind to Timur.",
+      "prompt_text": "Steward: Well? What are you going to do?",
+      "estimated_minutes": 3,
+      "min_words": 18,
+      "goal": "Everybody knows where to sit, and nobody feels bad about it.",
+      "model_answer": "We’ll swap for the first half, and then we’ll change back. We’ve saved for a long time, but it’s his birthday, and those stairs are hard for his grandad. Happy birthday, Timur!",
+      "points": [
+        {
+          "label": "Say what you will do",
+          "any": [
+            "swap*",
+            "change*",
+            "keep",
+            "stay",
+            "half",
+            "sit with",
+            "sit here",
+            "take our",
+            "have our",
+            "give",
+            "go up",
+            "their seats",
+            "our seats",
+            "between us",
+            "my knee",
+            "your seats",
+            "help them"
+          ]
+        },
+        {
+          "label": "Say why",
+          "any": [
+            "because",
+            "birthday",
+            "first match",
+            "see",
+            "saved",
+            "two months",
+            "sister",
+            "stairs",
+            "steps",
+            "old",
+            "paid",
+            "waited",
+            "can’t",
+            "difficult",
+            "young",
+            "so he",
+            "so you"
+          ]
+        },
+        {
+          "label": "Say something kind to Timur",
+          "any": [
+            "happy birthday",
+            "enjoy",
+            "have fun",
+            "good luck",
+            "have a",
+            "hope",
+            "for you",
+            "best seat",
+            "don’t worry",
+            "you can",
+            "great day",
+            "congratulations"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Explain it to a friend",
+      "instructions": "Your friend is watching the match on TV. Tell him who was in your seats, what you decided and how you feel about it now.",
+      "prompt_text": "Sardor: I can see Block 12 on TV, but I can’t see you! What’s going on?",
+      "estimated_minutes": 4,
+      "min_words": 24,
+      "goal": "Sardor understands the whole story and your decision.",
+      "model_answer": "An old man and his grandson were in our seats by mistake. Their real seats were at the very top. It was the boy’s birthday, so we swapped for the first half. My sister was a bit angry, but now she’s laughing with him. I’m happy that we did it.",
+      "points": [
+        {
+          "label": "Say who was in your seats",
+          "any": [
+            "old man",
+            "a man",
+            "boy",
+            "grandson",
+            "grandfather",
+            "grandad",
+            "child",
+            "kid",
+            "somebody",
+            "someone",
+            "people"
+          ]
+        },
+        {
+          "label": "Say what you decided",
+          "any": [
+            "swap*",
+            "chang*",
+            "kept",
+            "keep",
+            "stay*",
+            "gave",
+            "give",
+            "half",
+            "our seats",
+            "sit",
+            "sitting",
+            "at the top",
+            "with us",
+            "between",
+            "went up",
+            "block 21",
+            "moved"
+          ]
+        },
+        {
+          "label": "Say how you feel",
+          "any": [
+            "happy",
+            "glad",
+            "sorry",
+            "sad",
+            "good",
+            "great",
+            "nice",
+            "fun",
+            "bad",
+            "angry",
+            "tired",
+            "love",
+            "proud",
+            "like",
+            "best",
+            "wonderful",
+            "right"
           ]
         }
       ]

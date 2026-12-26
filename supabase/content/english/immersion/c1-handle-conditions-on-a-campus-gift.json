@@ -7,78 +7,148 @@
     "context_text": "A donor offers equipment to a campus club and asks for influence over how participants are selected. The club has already published its selection criteria.",
     "objective_text": "Propose a fair acceptance process and explain the boundary with tact.",
     "target_vocabulary": [
-      "anonymous",
-      "selection",
+      "refurbished",
+      "formality",
+      "criteria",
+      "panel",
+      "donor",
       "condition",
-      "conflict of interest",
-      "acknowledgment"
+      "frankly"
     ],
     "success_conditions": [
-      "Propose a fair acceptance process and explain the boundary with tact."
+      "Show that you value the gift",
+      "Explain who chooses the participants",
+      "Offer something the rules allow",
+      "Keep the gift apart from the places",
+      "Say that the terms must be recorded"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the information",
-      "instructions": "Read the note and use its details to answer both questions.",
-      "prompt_text": "CLUB FUNDING RULE\nThe club may accept anonymous equipment donations. Selection for supported places remains with a panel that applies the published criteria. A donor can choose whether the club acknowledges the gift publicly, but cannot see applications or choose participants. The donor asks to nominate two applicants and reserve places for them. The equipment can run the workshop even if the number of supported places stays the same.",
-      "estimated_minutes": 4,
+      "title": "Read the donor’s email and the secretary’s note",
+      "instructions": "The donor is generous, polite and used to getting his way. Read his email and find the sentence in which the gift turns into a deal. Then see what the secretary makes of it.",
+      "prompt_text": "EMAIL FROM THE DONOR\n\nDear friends,\n\nFurther to our conversation at the open day, I am pleased to confirm that my company will give the club six refurbished laptops and a 3D printer. We have had no use for them since we moved offices, and I was impressed by what your members had built with far less.\n\nI do not need a ceremony. In fact, I would rather you said nothing about the gift until our own staff have heard about it. One thing does matter to me. Your spring workshop has fifteen supported places, and I would like two of them to be kept for the children of a former colleague. They are bright, they live nearby and they would never push themselves forward. If it helps, I could also look through the applications and tell you frankly which of the others seem serious.\n\nI hope this is a formality. The van is free on Thursday.\n\nWith warm regards,\nR. Castellan\n\nNOTE FROM THE CLUB SECRETARY\n\nBefore anyone replies, here is what our funding rules say. We may accept equipment from anybody, with or without a name attached, and donors decide whether we thank them in public. Supported places are a separate matter. A panel of three reads the applications without names and scores them against the criteria on our website. No donor may see an application, choose a participant or be told a score. The closing date is still nine days away, so nobody has been given a place yet.\n\nI should add that the workshop can go ahead with the equipment we already own. The laptops would let people work alone instead of in pairs. That is a real improvement, but we do not need it to open the doors.",
+      "estimated_minutes": 6,
       "questions": [
         {
-          "prompt": "Which donor request conflicts with the funding rule?",
+          "prompt": "Which of these wishes would break the club’s rules?",
           "options": [
-            "Remaining anonymous",
-            "Reserving places for nominated applicants",
-            "Giving equipment only"
+            "Keeping two places for particular children",
+            "Saying nothing until the company’s staff know",
+            "Giving the equipment without any ceremony"
           ],
-          "answer_index": 1,
-          "explanation": "The panel must apply the published criteria and donors cannot choose participants."
+          "answer_index": 0,
+          "explanation": "No donor may choose a participant. How and when the gift is mentioned is the donor’s own decision."
         },
         {
-          "prompt": "Which concession could the club make?",
+          "prompt": "What does “I hope this is a formality” suggest?",
           "options": [
-            "Letting the donor read the applications",
-            "Replacing the panel with a private meeting",
-            "Agreeing whether to acknowledge the donation publicly"
+            "He wants the club to sign an official contract first",
+            "He is no longer sure that he wants to give anything",
+            "He expects the club to agree without discussion"
           ],
           "answer_index": 2,
-          "explanation": "Public acknowledgement is expressly within the donor's choice."
+          "explanation": "He sees his request as a detail that nobody will question; the van is already free on Thursday."
+        },
+        {
+          "prompt": "What can the two children still do?",
+          "options": [
+            "Ask the panel to read their applications first",
+            "Apply themselves before the closing date",
+            "Take part if they agree to share a laptop"
+          ],
+          "answer_index": 1,
+          "explanation": "The closing date is nine days away and no places have been given, so they can apply like everyone else."
+        },
+        {
+          "prompt": "Why does the secretary mention the equipment the club already owns?",
+          "options": [
+            "To show that the club is free to say no",
+            "To show that the laptops would change nothing",
+            "To suggest that the van should come later"
+          ],
+          "answer_index": 0,
+          "explanation": "The workshop does not depend on the gift, so the club need not accept the condition in order to run it."
         }
       ]
     },
     {
       "kind": "reply",
       "title": "Reply to the donor",
-      "prompt_text": "Donor: Could we reserve two places for people I nominate?",
+      "prompt_text": "Donor: So, can we agree on the two places? Then the van can come on Thursday.",
       "instructions": "Thank the donor, separate giving from selection, and offer a permitted alternative.",
-      "goal": "Keep the relationship while preserving the published criteria.",
+      "goal": "The donor still feels welcome, but understands that the places cannot be part of the gift.",
       "estimated_minutes": 5,
       "min_words": 51,
       "model_answer": "Thank you for offering the equipment. It would make a real difference to the workshop. The panel has to assess everyone against the published criteria, so we cannot reserve places or share applications. The people you have in mind are welcome to apply through the same process, and we can acknowledge the gift publicly or keep it anonymous as you prefer.",
       "points": [
         {
-          "label": "Recognise the gift",
+          "label": "Thank him for the gift",
           "any": [
             "grateful",
-            "appreciate",
-            "thank"
+            "appreciat*",
+            "thank*",
+            "generous",
+            "generosity",
+            "kind",
+            "delighted"
           ]
         },
         {
-          "label": "Confirm independent selection",
+          "label": "Explain who chooses the participants",
           "any": [
             "panel",
-            "published criteria"
+            "criteria",
+            "same process",
+            "rules",
+            "everyone",
+            "everybody",
+            "equal*",
+            "fair*",
+            "cannot reserve",
+            "can't reserve",
+            "cannot keep",
+            "can't keep",
+            "committee",
+            "without names",
+            "selection",
+            "selected",
+            "select",
+            "chosen",
+            "choose",
+            "decide*",
+            "places",
+            "without knowing",
+            "names"
           ]
         },
         {
-          "label": "Offer an allowed alternative",
+          "label": "Offer something the rules allow",
           "any": [
-            "acknowledge",
-            "anonymous",
-            "same process",
-            "apply through"
+            "apply",
+            "application form",
+            "closing date",
+            "nine days",
+            "announce*",
+            "anonymous*",
+            "acknowledg*",
+            "in public",
+            "publicly",
+            "say nothing",
+            "quiet",
+            "can apply",
+            "children apply",
+            "invite*",
+            "mention*",
+            "your name",
+            "your company",
+            "name of",
+            "opening",
+            "visit*",
+            "website",
+            "thank you in",
+            "sign on"
           ]
         }
       ]
@@ -88,25 +158,42 @@
       "title": "Explain your recommendation to the chair",
       "prompt_text": "Chair: Would accepting the equipment put us in a difficult position?",
       "instructions": "Explain when acceptance is possible and what should be recorded.",
-      "goal": "Give a condition that staff can apply.",
+      "goal": "The chair knows on what condition the club can accept, and that it must be on paper.",
       "estimated_minutes": 3,
       "min_words": 27,
       "model_answer": "We can accept it if selection stays independent and there are no reserved places. I'd document those terms in writing and confirm whether the donor wants public acknowledgement.",
       "points": [
         {
-          "label": "Separate the donation from allocation",
+          "label": "Keep the gift apart from the places",
           "any": [
-            "independent",
-            "separate",
-            "no reserved places"
+            "independent*",
+            "separate*",
+            "no reserved places",
+            "no condition*",
+            "without condition*",
+            "no strings",
+            "not connected",
+            "nothing to do with",
+            "panel",
+            "selection",
+            "as long as",
+            "provided",
+            "only if"
           ]
         },
         {
-          "label": "Record the agreed terms",
+          "label": "Say that the terms must be recorded",
           "any": [
-            "record",
+            "record*",
             "written",
-            "document"
+            "writing",
+            "write",
+            "document*",
+            "email",
+            "letter",
+            "minutes",
+            "on paper",
+            "sign*"
           ]
         }
       ]

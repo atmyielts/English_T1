@@ -5,7 +5,7 @@
     "level": "B2",
     "mission_type": "problem_solving",
     "context_text": "A theatre group has lost the larger rehearsal hall and must change its movement plan before a preview.",
-    "objective_text": "Retain an accessible route while keeping a crucial stage movement readable.",
+    "objective_text": "Find a new way onto the stage that respects the rules of the hall and still lets the audience see the most important moment.",
     "target_vocabulary": [
       "sightline",
       "access",
@@ -14,36 +14,37 @@
       "cue"
     ],
     "success_conditions": [
-      "Retain an accessible route while keeping a crucial stage movement readable.",
-      "Keep the access rule",
-      "Preserve the scene’s meaning",
-      "Clear the platform on time"
+      "Give the new entrance",
+      "Record the pause",
+      "Say what the audience must see",
+      "Remind the crew about the aisle",
+      "Remind the crew about the platform"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the venue’s marked floor plan",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "The new stage has a narrow entrance at the back. The left aisle has a step-free route to the first row. Nothing can be placed in that aisle. Performers may use the side platform before the show, but it must be clear once the doors open.",
+      "title": "Read the notes on the new stage",
+      "instructions": "The play begins with a silent moment that everybody in the audience has to see. Find out what the group has always done there, and which rule of the new hall makes that impossible.",
+      "prompt_text": "THE OPENING SCENE\nThe play begins without a word. A letter passes from one character to the other, and if the audience miss it, they won’t understand the rest. So far the first actor has come down the left aisle, right past the spectators.\n\nRULES OF THE NEW HALL\nThere is one entrance to the stage. It’s narrow, and it’s at the back.\nThe left aisle is the step-free route to the first row. Nothing may be placed there, and performers may no longer use it, neither during the show nor for their entrance.\nPerformers may use the side platform before the show, but it must be clear once the doors open.",
       "estimated_minutes": 4,
       "questions": [
         {
-          "prompt": "Which route cannot be narrowed by equipment?",
+          "prompt": "What do the actors have to give up in the new hall?",
           "options": [
-            "The left aisle",
-            "The back of the stage",
-            "The closed rehearsal hall"
+            "Waiting on the side platform before the show",
+            "Coming in past the audience on the left",
+            "Beginning the play without any words"
           ],
-          "answer_index": 0,
-          "explanation": "The left aisle provides the step-free route."
+          "answer_index": 1,
+          "explanation": "Performers may no longer use the left aisle. That was the way the first actor used to come in."
         },
         {
           "prompt": "When must the side platform be cleared?",
           "options": [
             "Before the audience comes in",
-            "After the show",
-            "Only during rehearsal"
+            "When the last performer has gone home",
+            "As soon as the rehearsal begins"
           ],
           "answer_index": 0,
           "explanation": "It must be clear once the doors open."
@@ -53,28 +54,28 @@
     {
       "kind": "listen",
       "title": "Hear the director’s note",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "The director explains why the opening matters so much and what she would like to try. Listen for the one movement that would solve the problem.",
       "prompt_text": "The silent entrance matters because the audience needs to see the letter pass between the two characters. The old plan comes down the left aisle. Try the back entrance instead, then have the first actor pause in the centre to make the exchange visible.",
       "estimated_minutes": 4,
       "questions": [
         {
           "prompt": "Why does the entrance matter to the story?",
           "options": [
-            "The audience has to see a letter change hands",
+            "Two actors need somewhere to wait",
             "The characters read a letter aloud",
-            "Two actors need somewhere to wait"
+            "The audience has to see a letter change hands"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "The movement reveals an exchange without speech."
         },
         {
           "prompt": "What adjustment would make a route from the back readable?",
           "options": [
-            "Pause at centre stage",
             "Leave the side platform occupied",
+            "Pause at centre stage",
             "Walk faster through the left aisle"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "The pause gives the audience time to see the exchange."
         }
       ]
@@ -82,26 +83,66 @@
     {
       "kind": "speak",
       "title": "Discuss the rehearsal plan",
-      "prompt_text": "A cast member suggests keeping the old aisle route just for rehearsal.",
-      "instructions": "Explain why rehearsing the replacement matters. Offer a practical way to test the audience’s view.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Cast member: Can’t we just rehearse with the old route down the left aisle? Everyone knows it already.",
+      "instructions": "Say why the old route is impossible in the new hall and which entrance you will use. Suggest a way to check that the audience can see the letter.",
+      "goal": "The cast member agrees to practise the route you will really use and helps you test it.",
       "estimated_minutes": 5,
-      "min_words": 30,
+      "min_words": 28,
       "model_answer": "Let's rehearse from the back entrance now rather than practise a route we can't use. Can someone watch from the first row and check whether the centre pause makes the letter exchange clear?",
       "points": [
         {
-          "label": "Rehearse the back entrance",
+          "label": "Explain why the old route is impossible",
           "any": [
-            "back entrance",
-            "enter from the back"
+            "can't use",
+            "cannot use",
+            "can't go",
+            "not allowed",
+            "aren't allowed",
+            "must be clear",
+            "must stay clear",
+            "stay clear",
+            "be clear",
+            "stay free",
+            "be free",
+            "be empty",
+            "step free",
+            "wheelchair*",
+            "block*",
+            "won't have",
+            "won't be able",
+            "not possible",
+            "impossible",
+            "keep it clear",
+            "keep it free",
+            "have to keep",
+            "different hall",
+            "new hall",
+            "on the night",
+            "nothing may",
+            "nothing can",
+            "must not",
+            "may not"
           ]
         },
         {
-          "label": "Check a sightline",
+          "label": "Name the new entrance",
           "any": [
-            "watch from the first row",
-            "sightline",
-            "first row view"
+            "back"
+          ]
+        },
+        {
+          "label": "Suggest a way to check the view",
+          "any": [
+            "row",
+            "watch*",
+            "sit",
+            "see if",
+            "see whether",
+            "can see",
+            "check*",
+            "audience",
+            "film it",
+            "record"
           ]
         }
       ]
@@ -109,32 +150,46 @@
     {
       "kind": "reply",
       "title": "Send the new blocking note",
-      "prompt_text": "The cast has tried the movement. It works when the first actor stops just before speaking.",
-      "instructions": "Record the replacement route, check the scene’s purpose, and remind crew when the side platform has to clear.",
-      "goal": "Retain an accessible route while keeping a crucial stage movement readable.",
+      "prompt_text": "Stage manager: I’m updating my notes for tonight. What has changed?",
+      "instructions": "The cast has tried the new movement, and it works when the first actor stops in the centre before speaking. Record the new entrance and the pause, and say that the audience must be able to see the letter. Remind the crew about the left aisle and about the side platform.",
+      "goal": "The stage manager can run the scene and keep the aisle and the platform clear without asking again.",
       "estimated_minutes": 13,
-      "min_words": 55,
+      "min_words": 45,
       "model_answer": "Use the back entrance for the silent arrival instead of the left aisle. Pause in the centre before the first line so the audience can see the letter exchange. The left aisle remains clear for step-free access. Move any rehearsal props from the side platform before the doors open and check the first-row sightline once more.",
       "points": [
         {
-          "label": "Keep the access rule",
+          "label": "Give the new entrance",
           "any": [
-            "left aisle remains clear",
-            "keep the left aisle clear"
+            "back"
           ]
         },
         {
-          "label": "Preserve the scene’s meaning",
+          "label": "Record the pause",
           "any": [
-            "see the letter exchange",
-            "see the letter change hands"
+            "pause*",
+            "stop*",
+            "centre",
+            "center",
+            "middle",
+            "wait*"
           ]
         },
         {
-          "label": "Clear the platform on time",
+          "label": "Say what the audience must see",
           "any": [
-            "before the doors open",
-            "before opening the doors"
+            "letter"
+          ]
+        },
+        {
+          "label": "Remind the crew about the aisle",
+          "any": [
+            "aisle"
+          ]
+        },
+        {
+          "label": "Remind the crew about the platform",
+          "any": [
+            "platform"
           ]
         }
       ]

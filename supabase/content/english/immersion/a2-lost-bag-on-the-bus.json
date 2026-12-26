@@ -35,10 +35,10 @@
           "prompt": "How long does the office keep lost items?",
           "options": [
             "One week",
-            "30 days",
-            "Three months"
+            "Three months",
+            "30 days"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"We keep lost items for 30 days.\""
         },
         {
@@ -54,11 +54,11 @@
         {
           "prompt": "What must you bring?",
           "options": [
-            "Your bus ticket",
             "An ID card or passport",
-            "A photo of the item"
+            "Your ticket from the same bus",
+            "A photo of the lost item"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Please bring an ID card or passport.\""
         }
       ],
@@ -69,7 +69,7 @@
     },
     {
       "title": "Fill in the online report",
-      "instructions": "Fill in the online report. Describe your bag, say what was in it, and say when and where you lost it.",
+      "instructions": "Fill in the online report. Your backpack is blue. Two books, a notebook and your laptop charger are in it. Describe the bag, say what is inside, and say when and where you lost it.",
       "prompt_text": "Lost Property — online report\nWhat did you lose?\nPlease describe it.\nWhen and where did you lose it?",
       "estimated_minutes": 5,
       "target_skill_key": "writing.task_completion",
@@ -140,9 +140,9 @@
         {
           "prompt": "When can you collect the bag?",
           "options": [
-            "Only today",
+            "Only today, before nine o’clock",
             "Today or tomorrow before five",
-            "On Saturday"
+            "Any day, including Saturday"
           ],
           "answer_index": 1,
           "explanation": "\"You can collect it today or tomorrow before five.\""
@@ -155,7 +155,7 @@
     },
     {
       "title": "At the office",
-      "instructions": "You are at the Lost Property Office. Tell the worker why you are there and describe your bag.",
+      "instructions": "The office has found your backpack and called you. You are at the Lost Property Office. Tell the worker why you are there and describe your bag.",
       "prompt_text": "Office worker: Good morning. How can I help you?",
       "estimated_minutes": 3,
       "target_skill_key": "speaking.task_completion",

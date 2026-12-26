@@ -5,7 +5,7 @@
     "level": "A1",
     "mission_type": "service",
     "context_text": "You need a blue rain jacket for a class walk. You can spend no more than twenty pounds.",
-    "objective_text": "Confirm the best option and leave a message that someone else can use to buy it.",
+    "objective_text": "Find the right jacket, ask the shop to keep it and tell your brother what to buy.",
     "target_vocabulary": [
       "size",
       "price",
@@ -14,18 +14,18 @@
       "receipt"
     ],
     "success_conditions": [
-      "Confirm the best option and leave a message that someone else can use to buy it.",
-      "Specify the right jacket",
+      "Say which jacket to buy",
       "Give the price",
-      "Give the reservation details",
-      "Ask for proof of purchase"
+      "Give the name",
+      "Say when the shop stops keeping it",
+      "Ask for the receipt"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the three tags",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "You have twenty pounds, and you want a blue jacket. Look at the three jackets.",
       "prompt_text": "Blue size M: £18. Blue size L: £22. Green size M: £16. Ask at the desk if you need a different size.",
       "estimated_minutes": 3,
       "questions": [
@@ -42,11 +42,11 @@
         {
           "prompt": "What is the cheapest jacket?",
           "options": [
-            "Green medium",
+            "Blue large",
             "Blue medium",
-            "Blue large"
+            "Green medium"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "The green medium costs sixteen pounds."
         }
       ]
@@ -54,7 +54,7 @@
     {
       "kind": "listen",
       "title": "Hear the shop worker",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "Listen to the shop worker. Where is your jacket? How long can it wait for you?",
       "prompt_text": "The blue medium is on the rail beside the desk. It is the last one in that size. We can hold it until four if you give me a name.",
       "estimated_minutes": 3,
       "questions": [
@@ -72,80 +72,123 @@
           "prompt": "Until when can the shop hold it?",
           "options": [
             "Until five",
-            "Until four",
-            "Until tomorrow"
+            "Until tomorrow",
+            "Until four"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "The shop can hold the jacket until four today."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Ask the worker to hold it",
-      "prompt_text": "You cannot pay right now. Your name is Kay and your brother will collect the jacket.",
-      "instructions": "Give the worker the size, colour and name. Confirm the last time your brother can arrive.",
-      "goal": "Give an actionable response to what you just learned.",
+      "title": "Ask the worker to keep it",
+      "prompt_text": "Shop worker: Hello! Do you need any help?",
+      "instructions": "You cannot pay now. Your name is Kay. Your brother can come at half past three, and the shop can keep a jacket until four. Ask the worker to keep the blue jacket in your size, M. Give your name and say when your brother will come.",
+      "goal": "The worker keeps the right jacket and knows whose name it is under and when it will be collected.",
       "estimated_minutes": 4,
-      "min_words": 16,
+      "min_words": 14,
       "model_answer": "Could you hold the blue medium jacket under the name Kay? Can my brother come at half past three? He can be here before four.",
       "points": [
         {
-          "label": "Specify the jacket",
+          "label": "Say which jacket",
           "any": [
-            "blue medium"
+            "medium",
+            "size m",
+            "m size",
+            "blue m",
+            "in m"
           ]
         },
         {
-          "label": "Give the reservation name",
+          "label": "Ask the worker to keep it",
           "any": [
-            "name Kay"
+            "hold",
+            "keep",
+            "reserve",
+            "save",
+            "put it",
+            "leave it",
+            "wait"
           ]
         },
         {
-          "label": "Check the deadline",
+          "label": "Give your name",
           "any": [
-            "before four",
-            "until four"
+            "kay",
+            "kaye",
+            "kai"
+          ]
+        },
+        {
+          "label": "Say when your brother will come",
+          "any": [
+            "half past three",
+            "half past 3",
+            "half three",
+            "three thirty",
+            "3 30",
+            "3 30pm",
+            "3 30am",
+            "15 30",
+            "four",
+            "4",
+            "4pm",
+            "4am",
+            "16 00"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Text your brother the exact purchase",
-      "prompt_text": "Your brother is going to the shop for you and can pay up to twenty pounds.",
-      "instructions": "State the desired item, correct price, reservation name and pickup deadline. Ask for the receipt.",
-      "goal": "Confirm the best option and leave a message that someone else can use to buy it.",
+      "title": "Tell your brother what to buy",
+      "prompt_text": "Your brother: I’m going to the shop now. What do I buy, exactly?",
+      "instructions": "The shop has the jacket under your name, Kay, until four o’clock. Say which jacket to buy and the price. Give the name and the time. Ask for the receipt.",
+      "goal": "Your brother can buy the right jacket at the right price without calling you.",
       "estimated_minutes": 10,
-      "min_words": 35,
+      "min_words": 25,
       "model_answer": "Please buy the blue medium rain jacket for me. It costs eighteen pounds. It is on hold at the desk under the name Kay until four today. Please do not buy the blue large one. Keep the receipt for me.",
       "points": [
         {
-          "label": "Specify the right jacket",
+          "label": "Say which jacket to buy",
           "any": [
-            "blue medium"
+            "medium",
+            "size m",
+            "m size",
+            "blue m",
+            "in m"
           ]
         },
         {
           "label": "Give the price",
           "any": [
-            "eighteen pounds",
-            "£18"
+            "eighteen",
+            "18"
           ]
         },
         {
-          "label": "Give the reservation details",
+          "label": "Give the name",
           "any": [
-            "name Kay until four",
-            "Kay until four"
+            "kay"
           ]
         },
         {
-          "label": "Ask for proof of purchase",
+          "label": "Say when the shop stops keeping it",
           "any": [
-            "keep the receipt",
-            "get the receipt"
+            "four",
+            "4",
+            "4pm",
+            "4am",
+            "16 00"
+          ]
+        },
+        {
+          "label": "Ask for the receipt",
+          "any": [
+            "receipt",
+            "bill",
+            "check"
           ]
         }
       ]

@@ -1,0 +1,230 @@
+{
+  "item": {
+    "slug": "b2-get-your-exchange-credits-counted",
+    "title": "Get your exchange credits counted",
+    "level": "B2",
+    "mission_type": "study",
+    "context_text": "You spent the autumn semester at a university in Tartu, Estonia. Now you are back and hope to graduate in July. An email from the credit office says that one of your courses will not count. Part of the problem is your own mistake.",
+    "objective_text": "Work out what went wrong, admit your part and convince the committee to accept the course.",
+    "target_vocabulary": [
+      "credits",
+      "recognise",
+      "coordinator",
+      "approve",
+      "appeal",
+      "in writing",
+      "exceptional"
+    ],
+    "cultural_note": "Universities read many appeals that begin with “It is not my fault”. One that says “I forgot the form, and here is the approval I received” is rarer and easier to accept.",
+    "success_conditions": [
+      "Find the exact reason for the refusal",
+      "Name the approval you received",
+      "Admit your own mistake",
+      "Ask for a decision before the deadline"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the email and your file",
+      "instructions": "Your file contains both the problem and the way out of it. Find the rule that you broke, and the rule that can still help you.",
+      "estimated_minutes": 5,
+      "prompt_text": "FROM THE CREDIT OFFICE\nWe cannot recognise “Data and Society” (5 credits). Your learning agreement lists “Statistics II” instead, and we have no form for a change. Without these credits you have 235 of the 240 that you need, so you would have to take another course in the autumn. You may appeal to the committee by 20 June.\n\nFROM THE UNIVERSITY’S RULES\n§ 8. A change to the learning agreement must be approved in writing by the coordinator. The student then sends the change form to the credit office within 30 days.\n§ 11. In exceptional cases the committee may accept a form that arrives late.\n\nFROM YOUR OWN MAILBOX\n9 September, University of Tartu: “We are sorry to tell you that Statistics II will not take place this semester, because the lecturer is ill. Data and Society covers similar methods and still has free places.”\n12 September, you, to your coordinator, Dr Aliyeva: “May I take Data and Society instead?”\n14 September, Dr Aliyeva: “Yes, that is a sensible replacement. Please don’t forget the change form.”\n\nFROM YOUR DRAFTS FOLDER\nChange form, filled in on 15 September. Never sent.\n\nYou passed Data and Society with the second-highest grade.",
+      "questions": [
+        {
+          "prompt": "Why did the credit office refuse the course?",
+          "options": [
+            "It is not on the right subject",
+            "It was not approved by your coordinator",
+            "It was never reported as a change"
+          ],
+          "answer_index": 2,
+          "explanation": "The learning agreement still lists Statistics II, “and we have no form for a change”."
+        },
+        {
+          "prompt": "Which condition of § 8 did you fulfil?",
+          "options": [
+            "You sent the form within thirty days",
+            "You had approval in writing",
+            "You asked the credit office in advance"
+          ],
+          "answer_index": 1,
+          "explanation": "Dr Aliyeva wrote “Yes, that is a sensible replacement”. Only the form is missing."
+        },
+        {
+          "prompt": "What does § 11 make possible?",
+          "options": [
+            "The committee can accept your form now",
+            "The committee can give you five extra credits",
+            "The committee can change your grade"
+          ],
+          "answer_index": 0,
+          "explanation": "In exceptional cases the committee may accept a form that arrives late."
+        },
+        {
+          "prompt": "Why did you change the course in the first place?",
+          "options": [
+            "Statistics II was full",
+            "Statistics II was too difficult",
+            "Statistics II was cancelled"
+          ],
+          "answer_index": 2,
+          "explanation": "The university in Tartu wrote that it “will not take place this semester”."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write the appeal",
+      "instructions": "Explain why you changed the course and who approved it. Admit what you did not do. Refer to the rule that can help you, and say what you are asking for.",
+      "prompt_text": "To: The committee\nSubject: Appeal, 5 credits, autumn semester",
+      "estimated_minutes": 8,
+      "min_words": 65,
+      "goal": "The committee can follow the facts in order, sees an honest admission and knows exactly what it may decide.",
+      "model_answer": "Dear members of the committee, I am writing about the course Data and Society, which I took in Tartu. Statistics II was cancelled in September because the lecturer was ill. My coordinator, Dr Aliyeva, approved the replacement in writing on 14 September; her email is attached. However, I forgot to send the change form, and I apologise for that. The rules allow you to accept a late form in exceptional cases. I would like to ask you to do so, as I could otherwise not graduate in July. The completed form is attached. Yours faithfully",
+      "points": [
+        {
+          "label": "Explain why the course was changed",
+          "any": [
+            "cancelled",
+            "canceled",
+            "not take place",
+            "didn't take place",
+            "did not take place",
+            "ill",
+            "not offered",
+            "statistics",
+            "lecturer"
+          ]
+        },
+        {
+          "label": "Say who approved it",
+          "any": [
+            "aliyeva",
+            "coordinator",
+            "approved",
+            "approval",
+            "agreed",
+            "14 september",
+            "permission"
+          ]
+        },
+        {
+          "label": "Admit your mistake",
+          "any": [
+            "forgot",
+            "my mistake",
+            "my fault",
+            "did not send",
+            "didn't send",
+            "never sent",
+            "apologi*",
+            "sorry",
+            "failed to",
+            "should have",
+            "my own",
+            "responsib*",
+            "not sent"
+          ]
+        },
+        {
+          "label": "Use the rule about late forms",
+          "any": [
+            "late",
+            "exceptional",
+            "11",
+            "exception",
+            "rule",
+            "rules",
+            "paragraph",
+            "section"
+          ]
+        },
+        {
+          "label": "Say what you are asking for",
+          "any": [
+            "ask you",
+            "would like to ask",
+            "please",
+            "request",
+            "would be grateful",
+            "accept",
+            "recognise",
+            "recognize",
+            "hope that you",
+            "kindly"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Answer the committee",
+      "instructions": "You are invited to a short meeting. Do not argue against rules in general. Say what the rule is for and why its purpose was met, and use the paragraph about exceptional cases.",
+      "prompt_text": "Chair: You knew about the form, and you didn’t send it. If we accept yours, why should anybody else respect the thirty days?",
+      "estimated_minutes": 4,
+      "min_words": 35,
+      "goal": "The committee sees that an exception here would not weaken the rule.",
+      "model_answer": "That’s a fair question. I should have sent it, and I’m not asking you to change the rule. But the rule is there so that a coordinator checks every change, and Dr Aliyeva did that in September. The course was cancelled, which I couldn’t influence. That’s why I think it’s an exceptional case, and you can see all the dates in writing.",
+      "points": [
+        {
+          "label": "Accept your part",
+          "any": [
+            "should have",
+            "my mistake",
+            "my fault",
+            "fair question",
+            "you're right",
+            "you are right",
+            "forgot",
+            "sorry",
+            "careless",
+            "no excuse",
+            "i admit",
+            "i know that i",
+            "a mistake",
+            "understand your point",
+            "i was wrong"
+          ]
+        },
+        {
+          "label": "Show that the purpose of the rule was met",
+          "any": [
+            "coordinator",
+            "aliyeva",
+            "approved",
+            "approval",
+            "agreed",
+            "checked",
+            "in writing",
+            "email",
+            "purpose",
+            "permission"
+          ]
+        },
+        {
+          "label": "Explain why this case is exceptional",
+          "any": [
+            "cancelled",
+            "canceled",
+            "exception*",
+            "ill",
+            "not take place",
+            "didn't take place",
+            "no choice",
+            "unusual",
+            "not my decision",
+            "couldn't influence",
+            "different from",
+            "not everybody",
+            "rare",
+            "similar course",
+            "similar methods",
+            "different case",
+            "ignored the rule*"
+          ]
+        }
+      ]
+    }
+  ]
+}

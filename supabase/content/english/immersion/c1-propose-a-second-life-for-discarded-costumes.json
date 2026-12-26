@@ -5,7 +5,7 @@
     "level": "C1",
     "mission_type": "problem_solving",
     "context_text": "A local theatre clears costumes after a production. One school wants whole costumes, while a repair class wants material from damaged pieces.",
-    "objective_text": "Sort the offer by condition, record a fair response deadline, and avoid promising duplicates.",
+    "objective_text": "Share out the costumes fairly, and promise nobody a coat that you may not have.",
     "target_vocabulary": [
       "inventory",
       "reuse",
@@ -14,18 +14,18 @@
       "storage"
     ],
     "success_conditions": [
-      "Sort the offer by condition, record a fair response deadline, and avoid promising duplicates.",
-      "Allocate six wearable pieces",
-      "Keep the matching items together",
-      "List faults for the repair class",
-      "Respect the storage limit"
+      "Say what the school gets",
+      "Say what is on hold",
+      "Say what must be written on the damaged pieces",
+      "Say what happens at the end of the storage time",
+      "Say what you can promise"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the stock list",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "Two groups are interested, and they don’t want the same things. Compare what is in the store with what each of them can use.",
       "prompt_text": "There are eight wearable coats, two coats with broken fastenings, and six damaged canvas aprons. The school asks for six wearable coats. The sewing class accepts items that can be taken apart. The theatre can store everything for two more weeks.",
       "estimated_minutes": 4,
       "questions": [
@@ -33,10 +33,10 @@
           "prompt": "Which items could fill the school’s request straight away?",
           "options": [
             "The canvas aprons",
-            "The two coats with broken fastenings",
-            "Six of the wearable coats"
+            "Six of the wearable coats",
+            "The two coats with broken fastenings"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "The school requested wearable coats and eight are available."
         },
         {
@@ -54,28 +54,28 @@
     {
       "kind": "listen",
       "title": "Hear the wardrobe manager",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "The wardrobe manager knows something that isn’t on the list. Listen for the detail that changes how many coats you can give away today.",
       "prompt_text": "Two of the wearable coats actually match a complete set, and an amateur group might need it. We can offer six other wearable coats to the school first. Keep matching pieces together for one week. Offer damaged aprons and coats to the repair class now, but list the faults.",
       "estimated_minutes": 4,
       "questions": [
         {
           "prompt": "How many wearable coats can the school get without breaking the set?",
           "options": [
-            "Eight",
+            "Six",
             "Two",
-            "Six"
+            "Eight"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "The eight wearable items include two matching ones, leaving six."
         },
         {
           "prompt": "What information do repair learners need before accepting the donations?",
           "options": [
-            "The original ticket sales",
-            "What the school plans to do",
-            "Which items have faults and what they are"
+            "Which production each of the costumes was made for",
+            "Which items are damaged and how",
+            "Which pieces the school has decided not to take"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "The manager asks for a fault list so the class can judge whether it can use the items."
         }
       ]
@@ -83,25 +83,45 @@
     {
       "kind": "speak",
       "title": "Respond to the teacher by phone",
-      "prompt_text": "The teacher asks whether all eight coats can be reserved immediately.",
-      "instructions": "Explain what can be promised, why the other coats are temporarily separate and when you can give a final answer.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Teacher: Could you keep all eight coats for us, please?",
+      "instructions": "The school’s first letter asked for six coats. Now the teacher wants all eight. Two of the eight belong to a complete set that another group may want, so the wardrobe manager is keeping them for one week. Say what you can promise today, why the other coats must wait, and when the teacher will have a final answer.",
+      "goal": "The teacher can plan with a definite number of coats and knows when the rest will be decided.",
       "estimated_minutes": 6,
-      "min_words": 35,
+      "min_words": 32,
       "model_answer": "We can reserve six wearable coats today. The other two form a matching set, and we are holding them together for a week. I’ll confirm after that whether the set is still available. I can email the confirmed allocation today.",
       "points": [
         {
-          "label": "Confirm six coats",
+          "label": "Say what you can promise",
           "any": [
-            "six wearable coats",
-            "six coats"
+            "six",
+            "6"
           ]
         },
         {
-          "label": "Explain temporary hold",
+          "label": "Explain why the others must wait",
           "any": [
-            "matching set",
-            "hold for a week"
+            "set",
+            "match*",
+            "belong*",
+            "another group",
+            "other group",
+            "pair",
+            "together"
+          ]
+        },
+        {
+          "label": "Say when you will know",
+          "any": [
+            "week",
+            "weeks",
+            "days",
+            "by tuesday",
+            "on tuesday",
+            "by friday",
+            "next monday",
+            "let you know",
+            "call you",
+            "confirm"
           ]
         }
       ]
@@ -109,38 +129,59 @@
     {
       "kind": "reply",
       "title": "Send the sorting plan to volunteers",
-      "prompt_text": "The volunteer team collects the items next Tuesday.",
-      "instructions": "Write a practical inventory note. State the current destinations, the condition information to record, and what to do if nobody takes the set before storage ends.",
-      "goal": "Sort the offer by condition, record a fair response deadline, and avoid promising duplicates.",
+      "prompt_text": "Volunteer: We’re collecting on Tuesday. Can you tell us what goes where?",
+      "instructions": "Write a practical note. Say which coats go to the school, what is still on hold and why, and what goes to the repair class. Say what must be written on the damaged pieces. The theatre can store things for two more weeks, so say what happens if nobody takes the set.",
+      "goal": "The volunteers can sort everything on Tuesday without giving away the set or a damaged coat by mistake.",
       "estimated_minutes": 14,
-      "min_words": 65,
+      "min_words": 60,
       "model_answer": "Mark six wearable coats for the school and keep the matching set of two on hold until next Tuesday. Offer both coats with broken fastenings and the six damaged canvas aprons to the sewing class, with a note about each fault. If the matching set is released and still unclaimed near the two-week storage limit, offer it as a pair before arranging another destination with the theatre manager.",
       "points": [
         {
-          "label": "Allocate six wearable pieces",
+          "label": "Say what the school gets",
           "any": [
-            "six wearable coats"
+            "school",
+            "teacher"
           ]
         },
         {
-          "label": "Keep the matching items together",
+          "label": "Say what is on hold",
           "any": [
-            "matching set",
-            "offer it as a pair"
+            "set",
+            "match*",
+            "on hold",
+            "pair",
+            "keep together"
           ]
         },
         {
-          "label": "List faults for the repair class",
+          "label": "Say what must be written on the damaged pieces",
           "any": [
-            "note about each fault",
-            "broken fastenings"
+            "fault*",
+            "label*",
+            "broken",
+            "what is wrong",
+            "what's wrong",
+            "note",
+            "list",
+            "damage",
+            "describe",
+            "tear*",
+            "tag*"
           ]
         },
         {
-          "label": "Respect the storage limit",
+          "label": "Say what happens at the end of the storage time",
           "any": [
-            "two-week storage limit",
-            "two weeks"
+            "two weeks",
+            "2 weeks",
+            "two more weeks",
+            "fortnight",
+            "storage",
+            "nobody",
+            "no one",
+            "unclaimed",
+            "deadline",
+            "end of the month"
           ]
         }
       ]

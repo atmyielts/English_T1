@@ -5,7 +5,7 @@
     "level": "B1",
     "mission_type": "problem_solving",
     "context_text": "A club accidentally gave two people the same equipment booking. One task can be split into short visits.",
-    "objective_text": "Find a fair plan that respects time, equipment and drying constraints.",
+    "objective_text": "Find a plan that is fair to both people and leaves the bench clean.",
     "target_vocabulary": [
       "booking",
       "workbench",
@@ -14,17 +14,18 @@
       "hold"
     ],
     "success_conditions": [
-      "Find a fair plan that respects time, equipment and drying constraints.",
-      "Reserve Dev’s first half hour",
-      "Reserve the later slot for gluing",
-      "Preserve the wet-work rule"
+      "Say when Dev uses the bench",
+      "Say when Iris comes back",
+      "Say which job uses glue",
+      "Say how to leave the bench",
+      "Admit the mistake"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the workshop calendar",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "Two people were promised the same bench at the same time. Look at the calendar, and find the rule that makes glue a special problem.",
       "prompt_text": "Bench A has a clamp. Sessions are 4:00–4:45, 4:45–5:30 and 5:30–6:15. Both Iris and Dev received a confirmation for 4:00. No wet glue may stay on a shared bench.",
       "estimated_minutes": 4,
       "questions": [
@@ -41,11 +42,11 @@
         {
           "prompt": "What prevents someone from leaving during a gluing job?",
           "options": [
-            "The bench has no clamp",
-            "The club never allows breaks",
-            "Wet glue cannot stay on the shared bench"
+            "The bench has no clamp to hold the work",
+            "Wet glue cannot stay on the shared bench",
+            "The club does not allow breaks in a session"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "The rule applies to unattended wet work."
         }
       ]
@@ -53,18 +54,18 @@
     {
       "kind": "listen",
       "title": "Hear what the users need",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "Dev and Iris have explained what they need. Listen to the summary. Who has to leave first, and whose job can be done in two parts?",
       "prompt_text": "Dev can only stay until five. He needs thirty minutes to fit a shelf without glue. Iris needs a dry fit for fifteen minutes and a full forty minutes with glue later. She can come back after five.",
       "estimated_minutes": 4,
       "questions": [
         {
           "prompt": "Who has the earlier finish limit?",
           "options": [
-            "Iris",
+            "Dev",
             "Neither",
-            "Dev"
+            "Iris"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "Dev can stay only until five."
         },
         {
@@ -82,66 +83,113 @@
     {
       "kind": "speak",
       "title": "Open the conversation",
-      "prompt_text": "Both members are at the desk and are expecting the first slot.",
-      "instructions": "Acknowledge the booking mistake. Explain briefly why you propose that Dev go first. Offer Iris a specific place in the schedule.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Iris: I’ve got a confirmation for this bench. Dev: Me too! Who made this booking?",
+      "instructions": "The club sent both confirmations by mistake. Dev must leave by five and needs thirty minutes. Iris needs fifteen minutes for a dry fit and can come back later to glue. Say what went wrong, suggest that Dev goes first and explain why, and offer Iris a time.",
+      "goal": "Both members feel the plan is fair, and each knows when they get the bench.",
       "estimated_minutes": 5,
-      "min_words": 25,
+      "min_words": 22,
       "model_answer": "We sent both of you the same confirmation. Could Dev start at four, since he needs to leave by five? Iris can use the last fifteen minutes for the dry fit, then come back after five.",
       "points": [
         {
-          "label": "Own the error",
+          "label": "Admit the mistake",
           "any": [
-            "the same confirmation",
-            "double booked",
-            "booking mistake"
+            "mistake*",
+            "our fault",
+            "my fault",
+            "error",
+            "sorry",
+            "apologi*",
+            "both of you",
+            "double",
+            "twice",
+            "mix up",
+            "wrong"
           ]
         },
         {
-          "label": "Explain the priority",
+          "label": "Explain why Dev goes first",
           "any": [
-            "leave by five",
-            "has to leave by five"
+            "five",
+            "5",
+            "5pm",
+            "5am",
+            "17 00",
+            "leave",
+            "less time",
+            "has to go",
+            "needs to go",
+            "in a hurry"
           ]
         },
         {
-          "label": "Offer time to fit",
+          "label": "Offer Iris a time",
           "any": [
             "dry fit",
-            "last fifteen minutes"
+            "fifteen",
+            "15",
+            "half past four",
+            "half past 4",
+            "half four",
+            "four thirty",
+            "4 30",
+            "4 30pm",
+            "4 30am",
+            "16 30",
+            "later",
+            "come back",
+            "after him",
+            "after dev"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Record the agreed allocations",
-      "prompt_text": "Both users agree, and Iris chooses the full slot starting at 5:30.",
-      "instructions": "Write one note the evening supervisor can follow. Give times, distinguish which task uses glue and say how to leave the bench at the end.",
-      "goal": "Find a fair plan that respects time, equipment and drying constraints.",
+      "title": "Write down the plan",
+      "prompt_text": "Evening supervisor: Who is using Bench A today, and is there anything I should check?",
+      "instructions": "Dev starts at four for half an hour, and Iris does her dry fit straight after him. She comes back at 5:30 for the full slot with glue. Write one note with the times. Say which job uses glue and how the bench must look at the end.",
+      "goal": "The supervisor can follow the plan without asking the members anything.",
       "estimated_minutes": 12,
-      "min_words": 45,
+      "min_words": 35,
       "model_answer": "Bench A is for Dev from four to four thirty for the shelf fitting. Iris will do her dry fit from four thirty to four forty-five. She will return for the full five thirty slot to glue and finish. Please check the bench is clean and no wet glue is left when she goes.",
       "points": [
         {
-          "label": "Reserve Dev’s first half hour",
+          "label": "Say when Dev uses the bench",
           "any": [
-            "four to four thirty",
-            "4:00 to 4:30"
+            "dev"
           ]
         },
         {
-          "label": "Reserve the later slot for gluing",
+          "label": "Say when Iris comes back",
           "any": [
-            "five thirty slot",
-            "5:30 slot"
+            "half past five",
+            "half past 5",
+            "half five",
+            "five thirty",
+            "5 30",
+            "5 30pm",
+            "5 30am",
+            "17 30"
           ]
         },
         {
-          "label": "Preserve the wet-work rule",
+          "label": "Say which job uses glue",
           "any": [
-            "no wet glue",
-            "clean bench"
+            "glue*",
+            "gluing",
+            "glueing"
+          ]
+        },
+        {
+          "label": "Say how to leave the bench",
+          "any": [
+            "clean*",
+            "wet",
+            "empty",
+            "dry",
+            "clear",
+            "wipe*",
+            "nothing on"
           ]
         }
       ]

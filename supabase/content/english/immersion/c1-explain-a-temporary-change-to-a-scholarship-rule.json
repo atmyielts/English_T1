@@ -4,66 +4,87 @@
     "title": "Explain a temporary change to a scholarship rule",
     "level": "C1",
     "mission_type": "study",
-    "context_text": "A small college fund usually asks for twelve weeks of residence. Scheduled building repairs moved some students out of their rooms for three weeks.",
+    "context_text": "A small college fund usually asks for twelve weeks of residence in a row. This winter the heating failed in one building, and some students were moved out of their rooms for three weeks.",
     "objective_text": "Communicate a narrowly defined adjustment and make an appeal route clear.",
     "target_vocabulary": [
-      "eligibility",
-      "cohort",
-      "fairness",
+      "consecutive",
+      "literally",
+      "eligible",
       "exception",
-      "review"
+      "relax a rule",
+      "on their own initiative"
     ],
     "success_conditions": [
-      "Communicate a narrowly defined adjustment and make an appeal route clear.",
-      "Retain the threshold",
-      "Clarify the official relocation",
-      "Offer an individual review",
-      "Ask for dates and explanation"
+      "Explain the rule",
+      "Say whom the decision covers",
+      "Offer a review",
+      "Say what information helps",
+      "Avoid promising a result"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the current guidance",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "To qualify, an applicant must usually have occupied a college room for twelve consecutive weeks. The relocation notice covers students whom Housing moved at its request. Utilities records can show when a room was occupied but do not state why someone moved out.",
-      "estimated_minutes": 4,
+      "title": "Read the guidance for staff",
+      "instructions": "Students are already asking questions at the desk. Read the guidance the way a member of staff would: what is certain, what is still open, and what must you not say yet?",
+      "prompt_text": "COLLEGE RESIDENCE FUND: GUIDANCE FOR STAFF, SPRING TERM\n\n1. Purpose. The fund helps students who live in college with the cost of books and equipment. It is small, and there are always more applications than money, so the residence rule decides many cases.\n\n2. The rule. By the closing date, 28 March, an applicant must have occupied a college room for twelve consecutive weeks. “Consecutive” has always been read strictly. Two years ago a student who spent ten days at home with a broken leg was told that she did not qualify and had to apply again in the autumn.\n\n3. What happened this winter. In January the heating failed in the East Building, and Housing moved fifty-three students to a hotel in town for three weeks. This was Housing’s decision and nobody could refuse it. Housing has a list of the names and dates. A smaller number of students in other buildings heard the news, left on their own initiative and stayed with friends or family.\n\n4. What our records show. Staff may look up the water and electricity used in each room. These records are good evidence that a room was or was not in use in a particular week. They say nothing about the cause. An empty room in the East Building and an empty room anywhere else look identical.\n\n5. Where this leaves us. Read literally, the rule now excludes all fifty-three students who were moved, although they only did as they were told. The chair of the committee will decide this week how their three weeks should be treated. Until then, please do not tell any applicant that the rule has been relaxed, and do not suggest that the figure of twelve weeks is going to change. If people ask, tell them that a decision is coming and that the closing date is still 28 March.",
+      "estimated_minutes": 6,
       "questions": [
         {
-          "prompt": "What does the record fail to prove on its own?",
+          "prompt": "What do the water and electricity records fail to show?",
           "options": [
-            "Whether utilities were used",
-            "Why a student was away",
-            "Whether an application was filed"
+            "Why a room was empty",
+            "Whether a room was in use",
+            "Which weeks a room was empty"
           ],
-          "answer_index": 1,
-          "explanation": "The utility record can show occupation without identifying the reason for a gap."
+          "answer_index": 0,
+          "explanation": "They are good evidence of use in a particular week, but “they say nothing about the cause”."
         },
         {
-          "prompt": "Who is covered by the relocation notice?",
+          "prompt": "Why does the text mention the student with the broken leg?",
           "options": [
-            "Everyone who moved out privately",
-            "Students moved at Housing’s request",
-            "All international students"
+            "To explain why there is less money this year",
+            "To show that illness has always been an exception",
+            "To show how strictly the rule has been applied"
+          ],
+          "answer_index": 2,
+          "explanation": "Even an absence with a good reason led to a refusal, which shows that “consecutive” was read strictly."
+        },
+        {
+          "prompt": "How do the fifty-three students differ from the others who left?",
+          "options": [
+            "They were away for a shorter time",
+            "They had no choice about leaving",
+            "They stayed with friends or family"
           ],
           "answer_index": 1,
-          "explanation": "The notice applies specifically to the Housing-directed relocations."
+          "explanation": "Housing made the decision and nobody could refuse it. The others left on their own initiative."
+        },
+        {
+          "prompt": "What may staff tell applicants at this point?",
+          "options": [
+            "That a decision has not been made yet",
+            "That the three weeks in the hotel will be counted",
+            "That fewer than twelve weeks may soon be enough"
+          ],
+          "answer_index": 0,
+          "explanation": "Staff should say that a decision is coming, and must not suggest that the rule or the figure will change."
         }
       ]
     },
     {
       "kind": "listen",
       "title": "Hear the committee chair’s decision",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "The committee has met. Listen to the chair, and pay attention to who benefits from the decision and who has to take a different route.",
       "prompt_text": "Count the official relocation period as continuous residence for those moved by Housing. Keep the twelve-week figure. Applicants with other interruptions can ask for an individual review. We must avoid promising them the same outcome before we see their evidence.",
       "estimated_minutes": 4,
       "questions": [
         {
-          "prompt": "What changes for the official relocation cohort?",
+          "prompt": "What changes for the students who were moved out of their rooms by the college?",
           "options": [
-            "The requirement drops to nine weeks",
-            "Their assigned time away counts as if their occupation continued",
-            "All documentation becomes unnecessary"
+            "The requirement drops from twelve weeks to nine",
+            "Their time away counts as time in college",
+            "They no longer need to send any documents"
           ],
           "answer_index": 1,
           "explanation": "The adjustment affects how residence is counted, while the threshold stays."
@@ -72,10 +93,10 @@
           "prompt": "What can people with other interruptions request?",
           "options": [
             "The exception automatically",
-            "An individual review",
-            "Replacement utilities records only"
+            "Replacement utilities records only",
+            "An individual review"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "The chair opens a review route without guaranteeing the result."
         }
       ]
@@ -83,31 +104,42 @@
     {
       "kind": "speak",
       "title": "Brief a colleague who answers applicants",
-      "prompt_text": "A colleague is about to announce that everyone’s requirement dropped to nine weeks.",
-      "instructions": "Explain the distinction between the threshold and the adjustment. Give the correct answer for people outside the official cohort.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Colleague: I’m putting up a notice to say that everyone needs only nine weeks this year. All right?",
+      "instructions": "The chair has now decided. The weeks in the hotel count as residence for the students whom Housing moved. The rule itself stays as it was. Anyone else with a gap can ask for an individual review, without any promise about the result. Stop the notice and explain what it should say.",
+      "goal": "The colleague corrects the notice and can answer students from both groups.",
       "estimated_minutes": 6,
       "min_words": 35,
       "model_answer": "Keep the twelve-week requirement in the announcement. We count an official Housing relocation as part of that period. If an applicant had a different interruption, invite them to request an individual review without promising the same outcome.",
       "points": [
         {
-          "label": "Keep the threshold",
+          "label": "Keep the length of residence",
           "any": [
-            "twelve-week requirement",
-            "twelve weeks"
+            "twelve",
+            "12"
           ]
         },
         {
-          "label": "Name the cohort",
+          "label": "Say whom the decision covers",
           "any": [
-            "official housing relocation",
-            "moved by housing"
+            "housing",
+            "moved",
+            "hotel",
+            "relocat*",
+            "fifty three",
+            "53",
+            "east building",
+            "had to move"
           ]
         },
         {
-          "label": "Explain the review route",
+          "label": "Say what the others can do",
           "any": [
-            "individual review"
+            "review*",
+            "case by case",
+            "individual*",
+            "each case",
+            "separately",
+            "own case"
           ]
         }
       ]
@@ -115,38 +147,76 @@
     {
       "kind": "reply",
       "title": "Write an applicant-facing update",
-      "prompt_text": "An applicant was away for one week for another reason and asks whether they are automatically eligible.",
-      "instructions": "Give the official change, identify the available next step, and explain what information helps under individual review. Maintain a straightforward tone.",
-      "goal": "Communicate a narrowly defined adjustment and make an appeal route clear.",
+      "prompt_text": "Applicant: I was away for a week in February for a family wedding. Am I still eligible?",
+      "instructions": "This student was not moved by Housing. Explain the rule and whom the new decision covers. Say what this student can do next and what information would help. Be friendly, but do not promise a result.",
+      "goal": "The student understands that the change does not cover this absence and knows exactly how to ask for a review.",
       "estimated_minutes": 14,
-      "min_words": 65,
+      "min_words": 60,
       "model_answer": "The fund still requires twelve weeks of residence. If Housing officially moved you for the repairs, that period counts towards your twelve weeks. An absence for another reason does not automatically qualify under this change. You can request an individual review and provide the dates, the reason you were away, and any information that confirms it. The committee will consider your circumstances before making a decision.",
       "points": [
         {
-          "label": "Retain the threshold",
+          "label": "Explain the rule",
           "any": [
-            "twelve weeks of residence",
-            "requirement of twelve weeks"
+            "twelve",
+            "12"
           ]
         },
         {
-          "label": "Clarify the official relocation",
+          "label": "Say whom the decision covers",
           "any": [
-            "Housing officially moved you",
-            "official relocation"
+            "housing",
+            "moved",
+            "had to move",
+            "made to move",
+            "hotel",
+            "relocat*",
+            "east building",
+            "heating"
           ]
         },
         {
-          "label": "Offer an individual review",
+          "label": "Offer a review",
           "any": [
-            "individual review"
+            "review*",
+            "individual*",
+            "case by case",
+            "your case",
+            "own case"
           ]
         },
         {
-          "label": "Ask for dates and explanation",
+          "label": "Say what information helps",
           "any": [
-            "the dates, the reason",
-            "dates and reasons"
+            "date*",
+            "reason",
+            "document*",
+            "proof",
+            "evidence",
+            "letter",
+            "invitation",
+            "ticket*",
+            "information",
+            "confirm*",
+            "explain*"
+          ]
+        },
+        {
+          "label": "Avoid promising a result",
+          "any": [
+            "not automatic*",
+            "automatically",
+            "can't promise",
+            "cannot promise",
+            "can't guarantee",
+            "cannot guarantee",
+            "no guarantee",
+            "depend*",
+            "will decide",
+            "decision",
+            "consider*",
+            "not certain",
+            "might",
+            "may not"
           ]
         }
       ]

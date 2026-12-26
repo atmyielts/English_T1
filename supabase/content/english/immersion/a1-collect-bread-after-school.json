@@ -1,98 +1,206 @@
 {
   "item": {
     "slug": "a1-collect-bread-after-school",
-    "title": "Collect bread after school",
+    "title": "The price on the sign",
     "level": "A1",
     "mission_type": "service",
-    "context_text": "Your father ordered two loaves. He asks you to collect them after school.",
-    "objective_text": "Find the collection time and give the order number.",
+    "context_text": "It is ten past four. Your father gave you ten euros for bread, and he wants to have the rest of the money back. You are at Rosa’s Bakery after school. You pay, and then you look at the receipt.",
+    "objective_text": "Find the mistake, talk about it in a friendly way and tell your father what happened.",
     "target_vocabulary": [
-      "bread",
       "loaf",
-      "collect",
-      "order"
+      "sign",
+      "receipt",
+      "price",
+      "mistake",
+      "change (money)"
     ],
     "success_conditions": [
-      "Find the collection time and give the order number."
-    ]
+      "Read the price on the sign",
+      "Find the mistake on the receipt",
+      "Say what is wrong in a friendly way",
+      "Tell your father what happened"
+    ],
+    "cultural_note": "You can start with “Excuse me, I think there is a mistake.” The words “I think” make the sentence softer. Nobody is angry, and you still get your money."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the information",
-      "instructions": "Read the note and use its details to answer both questions.",
-      "prompt_text": "BAKERY MESSAGE\nOrder twelve is ready at four. Collect it at the back counter. The large bag has two loaves. The café counter only takes drink orders.",
-      "estimated_minutes": 4,
+      "title": "Read the message and the sign",
+      "instructions": "Read your father’s message first. Then look at the sign in the bakery window. How much is the bread today?",
+      "estimated_minutes": 2,
+      "prompt_text": "DAD\nHi! Please buy two white loaves at Rosa’s Bakery after school. They have a good price today. You have my ten euros. Please bring me the rest of the money!\n\nROSA’S BAKERY\nOnly today!\nWhite bread: one loaf 3 euros, two loaves 5 euros\nBrown bread: one loaf 4 euros\nSmall cakes: 2 euros\nOur bread is warm at four o’clock.",
       "questions": [
         {
-          "prompt": "When is order twelve ready?",
+          "prompt": "How much are two white loaves today?",
           "options": [
-            "At three",
-            "At four",
-            "At six"
+            "3 euros",
+            "5 euros",
+            "6 euros"
           ],
           "answer_index": 1,
-          "explanation": "The message says it is ready at four."
+          "explanation": "The sign says: “two loaves 5 euros”."
         },
         {
-          "prompt": "Where should you go for the order?",
+          "prompt": "What does your father want?",
           "options": [
-            "The café counter",
-            "The front door",
-            "The back counter"
+            "Two loaves and the rest of the money",
+            "Two loaves and a small cake",
+            "One white loaf and one brown loaf"
+          ],
+          "answer_index": 0,
+          "explanation": "He writes: “Please buy two white loaves” and “bring me the rest of the money”."
+        },
+        {
+          "prompt": "When is the bread warm?",
+          "options": [
+            "In the morning",
+            "In the evening",
+            "At four o’clock"
           ],
           "answer_index": 2,
-          "explanation": "The back counter is named for collection. The café counter serves drinks."
+          "explanation": "“Our bread is warm at four o’clock.”"
         }
       ]
     },
     {
-      "kind": "reply",
-      "title": "Send your father a text",
-      "prompt_text": "Father: When will you go, and where?",
-      "instructions": "Include the time and which counter.",
-      "goal": "Confirm the collection details.",
-      "estimated_minutes": 5,
-      "min_words": 12,
-      "model_answer": "I will go at four after school. I will get the bread at the back counter.",
-      "points": [
+      "kind": "read",
+      "title": "Read the receipt",
+      "instructions": "You have the bread and this piece of paper. Look at every line. Is everything right?",
+      "estimated_minutes": 2,
+      "prompt_text": "ROSA’S BAKERY\n16:10\n\n1 white loaf     3.00\n1 white loaf     3.00\nTotal            6.00\nYou gave us     10.00\nYour change      4.00\n\nIs something wrong? Please tell us before you leave the shop.\nThank you!",
+      "questions": [
         {
-          "label": "Say four",
-          "any": [
-            "four",
-            "4 pm"
-          ]
+          "prompt": "How much did you pay for the bread?",
+          "options": [
+            "5 euros",
+            "6 euros",
+            "10 euros"
+          ],
+          "answer_index": 1,
+          "explanation": "The total is 6.00."
         },
         {
-          "label": "Say back counter",
-          "any": [
-            "back counter"
-          ]
+          "prompt": "What is the mistake?",
+          "options": [
+            "The price is one euro too high",
+            "There is only one loaf in the bag",
+            "The bread is brown and not white"
+          ],
+          "answer_index": 0,
+          "explanation": "The sign says 5 euros for two loaves, but you paid 6."
+        },
+        {
+          "prompt": "When is it best to speak to the baker?",
+          "options": [
+            "Tomorrow after school",
+            "After you talk to your father",
+            "Now, in the shop"
+          ],
+          "answer_index": 2,
+          "explanation": "“Please tell us before you leave the shop.”"
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Ask for the bag",
-      "prompt_text": "Worker: Hello, how can I help?",
-      "instructions": "Say what you want to collect and give the number.",
-      "goal": "Ask politely for your order.",
+      "title": "Talk to the baker",
+      "instructions": "Be friendly. Say what the sign says and how much you paid. Then ask him to help you.",
+      "prompt_text": "Baker: Here is your bread. Have a nice day!",
       "estimated_minutes": 3,
-      "min_words": 8,
-      "model_answer": "Hello, I would like to collect the bread for order twelve, please.",
+      "min_words": 12,
+      "goal": "The baker understands the mistake and is not angry.",
+      "model_answer": "Excuse me, I think there is a mistake. The sign says five euros for two loaves, but I paid six. Can you look at it, please?",
       "points": [
         {
-          "label": "Name bread or loaves",
+          "label": "Say what the sign says",
           "any": [
-            "bread",
-            "loaves"
+            "sign",
+            "window",
+            "five",
+            "5",
+            "only today",
+            "special",
+            "today’s price",
+            "two loaves are"
           ]
         },
         {
-          "label": "Give the order number",
+          "label": "Say how much you paid",
           "any": [
-            "twelve",
-            "12"
+            "six",
+            "6",
+            "paid",
+            "pay",
+            "receipt",
+            "one euro",
+            "1 euro",
+            "three euros",
+            "total",
+            "too much"
+          ]
+        },
+        {
+          "label": "Ask for help",
+          "any": [
+            "please",
+            "can you",
+            "could you",
+            "can i",
+            "could i",
+            "may i",
+            "excuse me",
+            "mistake",
+            "look at",
+            "check",
+            "sorry",
+            "is it right",
+            "is this right",
+            "i want",
+            "i would like",
+            "i’d like"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Answer your father",
+      "instructions": "The baker says sorry. He gives you one euro and a small cake for free. Tell your father what happened and how much the bread was. Say who can have the cake.",
+      "prompt_text": "Dad: Hi! Do you have the bread? Is everything OK?",
+      "estimated_minutes": 4,
+      "min_words": 18,
+      "goal": "Your father knows about the mistake and the right price, and he hears about the cake.",
+      "model_answer": "Hi Dad! Yes, I have it. First I paid six euros, but the sign said five. The baker was nice and gave me one euro back. I also have a small cake for free. You can have it!",
+      "points": [
+        {
+          "label": "Say what happened",
+          "any": [
+            "mistake",
+            "wrong",
+            "sorry",
+            "sign",
+            "six",
+            "6",
+            "first",
+            "back",
+            "too much",
+            "not right",
+            "problem",
+            "gave me"
+          ]
+        },
+        {
+          "label": "Say how much the bread was",
+          "any": [
+            "five",
+            "5"
+          ]
+        },
+        {
+          "label": "Say who can have the cake",
+          "any": [
+            "cake",
+            "cakes"
           ]
         }
       ]

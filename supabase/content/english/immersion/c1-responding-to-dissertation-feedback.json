@@ -35,31 +35,31 @@
         {
           "prompt": "What is the supervisor's view of the 12 interviews?",
           "options": [
-            "Too few to be acceptable",
             "Acceptable, but the choice must be justified",
-            "They should be replaced by a survey"
+            "Too few to be acceptable at master’s level",
+            "Less useful than the answers to the online survey"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Your sample of 12 interviews is defensible… but you need to justify it explicitly.\""
         },
         {
           "prompt": "What is the problem with the survey?",
           "options": [
             "It was too long",
-            "Its respondents may not be representative",
-            "It was not anonymous"
+            "It was not anonymous",
+            "Its respondents may not be representative"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "It \"was answered mainly by your own former classmates, which raises obvious questions about bias\"."
         },
         {
           "prompt": "How would you describe the overall tone?",
           "options": [
-            "Broadly positive but demanding",
             "Entirely negative",
+            "Broadly positive but demanding",
             "Indifferent"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "Point 4 is positive, while points 1–3 ask for significant work."
         }
       ],
@@ -80,21 +80,21 @@
         {
           "prompt": "Under what conditions can the survey stay?",
           "options": [
-            "If more people answer it",
-            "If it adds something the interviews can't and its limits are made clear",
+            "If it adds something new and its limits are made clear",
+            "If many more people who are not your friends answer it",
             "If it is moved to an appendix"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"If you can show it tells us something the interviews can't… and you're upfront about who actually answered it.\""
         },
         {
           "prompt": "What is the top priority?",
           "options": [
-            "The ethics section",
             "The survey",
+            "The ethics section",
             "The interview sample"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"Please, sort out the ethics section before anything else.\""
         }
       ],
@@ -105,7 +105,7 @@
     },
     {
       "title": "Make your case in the meeting",
-      "instructions": "Respond to Dr Harris. Accept the points you agree with, and make a reasoned case for keeping the survey while acknowledging its limitations.",
+      "instructions": "Dr Harris would accept the survey as a secondary source if you showed what it adds to the interviews and were open about who answered it. Respond to Dr Harris. Accept the points you agree with, and make a reasoned case for keeping the survey while acknowledging its limitations.",
       "prompt_text": "Dr Harris: So, what's your plan for the chapter?",
       "estimated_minutes": 5,
       "target_skill_key": "speaking.task_completion",
@@ -120,7 +120,11 @@
             "ethics",
             "ethical",
             "consent",
-            "anonymi*"
+            "anonymi*",
+            "permission",
+            "agreed to take part",
+            "protected",
+            "anonymous*"
           ]
         },
         {
@@ -130,7 +134,10 @@
             "twelve",
             "12",
             "justif*",
-            "saturation"
+            "saturation",
+            "interviews",
+            "why i chose",
+            "small number"
           ]
         },
         {
@@ -142,18 +149,45 @@
             "complement*",
             "secondary",
             "triangulat*",
-            "breadth"
+            "breadth",
+            "keep it",
+            "numbers",
+            "wider",
+            "how common",
+            "how many",
+            "support*",
+            "adds",
+            "second source"
           ]
         },
         {
-          "label": "acknowledge its limitations",
+          "label": "say what the survey cannot show",
           "any": [
             "limitation*",
             "bias",
             "not representative",
             "upfront",
             "transparent",
-            "acknowledge"
+            "acknowledge",
+            "limit*",
+            "isn’t representative",
+            "not be representative",
+            "representative",
+            "classmates",
+            "friends",
+            "not typical",
+            "generali*",
+            "weak*",
+            "only shows",
+            "don’t speak for",
+            "doesn’t speak for",
+            "can’t speak for",
+            "cannot speak for",
+            "open about",
+            "people i know",
+            "knew me",
+            "doesn’t prove",
+            "can’t prove"
           ]
         }
       ],

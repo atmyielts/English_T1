@@ -1,0 +1,243 @@
+{
+  "item": {
+    "slug": "b1-your-suitcase-stayed-behind",
+    "title": "Your suitcase stayed behind",
+    "level": "B1",
+    "mission_type": "travel",
+    "context_text": "You have landed in Warsaw at ten in the evening, after changing planes in Istanbul. You are here for a three-day student conference that starts tomorrow. Everybody else has collected their luggage. Your suitcase has not come.",
+    "objective_text": "Report the missing suitcase, find out what you can claim and arrange a delivery that really works.",
+    "target_vocabulary": [
+      "boarding pass",
+      "reference number",
+      "receipt",
+      "reasonable",
+      "deliver",
+      "reception",
+      "sign for"
+    ],
+    "cultural_note": "A baggage desk hears “a black suitcase” a hundred times a day. Mention the size, the material and something that only your bag has, such as a sticker or a ribbon.",
+    "success_conditions": [
+      "Report the bag before you leave the airport",
+      "Describe the suitcase and your journey",
+      "Find a delivery time and place that work",
+      "Ask the airline to confirm"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the information at the baggage desk",
+      "instructions": "It’s late, and you’d like to go to bed. What do you have to do here first, and what will the airline pay for?",
+      "estimated_minutes": 3,
+      "prompt_text": "HAS YOUR BAG NOT ARRIVED?\n\n1. Please don’t leave the airport yet. Report the missing bag at this desk first. You will need your boarding pass and the small sticker with the number of your bag. You will probably find it on the back of the boarding pass.\n\n2. We will give you a report with a reference number. Use it to follow your bag on our website.\n\n3. Most bags arrive on one of the next flights. We bring them to your address free of charge between 8 a.m. and 8 p.m. Somebody has to be there and sign for the bag.\n\n4. While you are waiting, you may buy the things you really need, for example a toothbrush or a clean shirt. Keep the receipts. We pay back up to 60 euros for the first two days. Without a receipt we can’t pay anything.\n\n5. A tip for your next trip: put keys, chargers and documents in your hand luggage.",
+      "questions": [
+        {
+          "prompt": "What should you do before you leave the airport?",
+          "options": [
+            "Buy the things you need",
+            "Report the bag at the desk",
+            "Check the airline’s website"
+          ],
+          "answer_index": 1,
+          "explanation": "The first point is: “Please don’t leave the airport yet. Report the missing bag at this desk first.”"
+        },
+        {
+          "prompt": "You buy a shirt for 20 euros, but you lose the receipt. How much will the airline pay back?",
+          "options": [
+            "Nothing",
+            "20 euros",
+            "60 euros"
+          ],
+          "answer_index": 0,
+          "explanation": "“Without a receipt we can’t pay anything.”"
+        },
+        {
+          "prompt": "When the suitcase is delivered, what is necessary?",
+          "options": [
+            "You pay the driver for the journey",
+            "You show the driver your boarding pass",
+            "Somebody is there to sign for it"
+          ],
+          "answer_index": 2,
+          "explanation": "Delivery is free, but “somebody has to be there and sign for the bag”."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Report the suitcase",
+      "instructions": "Your suitcase is dark green and quite small, with hard sides and a red ribbon on the handle. In Istanbul you had only forty minutes between your two flights. Describe the bag and say what happened. Then ask one question.",
+      "prompt_text": "Clerk: Good evening. What does it look like, and which way did you travel?",
+      "estimated_minutes": 3,
+      "min_words": 25,
+      "goal": "The clerk can recognise the bag and guess where it was left behind.",
+      "model_answer": "Good evening. It’s a small, dark green suitcase with hard sides, and there’s a red ribbon on the handle. I changed planes in Istanbul, and I only had forty minutes there. When do you think it will arrive?",
+      "points": [
+        {
+          "label": "Describe the suitcase",
+          "any": [
+            "green",
+            "small",
+            "hard",
+            "plastic",
+            "medium"
+          ]
+        },
+        {
+          "label": "Say how you can recognise it",
+          "any": [
+            "ribbon",
+            "red",
+            "handle"
+          ]
+        },
+        {
+          "label": "Explain the journey",
+          "any": [
+            "istanbul",
+            "changed",
+            "forty",
+            "40",
+            "two flights",
+            "connection",
+            "second flight",
+            "first flight",
+            "short time",
+            "transfer"
+          ]
+        },
+        {
+          "label": "Ask a question",
+          "any": [
+            "when",
+            "how long",
+            "how soon",
+            "where",
+            "how will",
+            "do i",
+            "can i",
+            "can you",
+            "could you",
+            "will you",
+            "what should",
+            "is it",
+            "how do",
+            "what happens"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read the message from the airline",
+      "instructions": "It is the next morning. You have received this message. Read it and look at your plans below. Then answer the questions.",
+      "estimated_minutes": 2,
+      "prompt_text": "10:20 GOOD NEWS! Your bag (reference WAW 4471) came with the morning flight.\nDelivery: today, between 2 p.m. and 6 p.m.\nAddress: Hotel Wisła, Długa Street\nThe driver does not have your phone number.\nIf nobody can sign for the bag, the driver takes it back to the airport and tries again tomorrow afternoon.\nIs there a problem? Reply to this message before noon.\n\nYOUR PLANS\nToday: conference from 9:00, my talk at 4:00, back at the hotel at about 7:00\nTomorrow: leave Hotel Wisła at 8:00 in the morning, move to a friend’s flat on the other side of the city\nThe hotel reception is open all day and all night.",
+      "questions": [
+        {
+          "prompt": "Why is today’s delivery a problem for you?",
+          "options": [
+            "The bag will be sent to the wrong hotel",
+            "You will be at the conference all afternoon",
+            "The driver can’t come before six o’clock"
+          ],
+          "answer_index": 1,
+          "explanation": "The driver comes between 2 and 6, and you will be back at about 7."
+        },
+        {
+          "prompt": "What would happen if nobody signed today?",
+          "options": [
+            "The bag would come when you have left the hotel",
+            "The bag would stay at the reception for a night",
+            "The bag would be sent back to Istanbul"
+          ],
+          "answer_index": 0,
+          "explanation": "The driver would try again tomorrow afternoon, but you leave the hotel at 8 in the morning."
+        },
+        {
+          "prompt": "Why can’t the driver call you?",
+          "options": [
+            "He won’t work after six o’clock",
+            "The hotel has not answered him",
+            "Nobody has given him your number"
+          ],
+          "answer_index": 2,
+          "explanation": "“The driver does not have your phone number.”"
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Reply to the airline",
+      "instructions": "It is 10:30. Explain the problem and suggest a simple solution. Say why tomorrow is not possible. Ask the airline to confirm.",
+      "prompt_text": "To: Baggage Service\nReference WAW 4471",
+      "estimated_minutes": 5,
+      "min_words": 32,
+      "goal": "The driver can deliver today without the passenger, and the airline confirms it.",
+      "model_answer": "Hello. I won’t be at the hotel this afternoon because I’m giving a talk at a conference. Could the driver leave the bag with the reception, please? Someone there can sign for it. Tomorrow is too late, as I’m leaving at 8 a.m. Please confirm that this is possible.",
+      "points": [
+        {
+          "label": "Explain the problem",
+          "any": [
+            "conference",
+            "talk",
+            "won't be",
+            "will not be",
+            "not at the hotel",
+            "can't be",
+            "cannot be",
+            "not there",
+            "back at",
+            "seven",
+            "7",
+            "busy",
+            "until"
+          ]
+        },
+        {
+          "label": "Suggest a solution",
+          "any": [
+            "reception*",
+            "hotel staff",
+            "someone at the hotel",
+            "somebody at the hotel",
+            "leave it",
+            "after seven",
+            "after 7",
+            "friend"
+          ]
+        },
+        {
+          "label": "Say why tomorrow is not possible",
+          "any": [
+            "tomorrow",
+            "leaving",
+            "leave the hotel",
+            "moving",
+            "check out",
+            "checking out",
+            "next day"
+          ]
+        },
+        {
+          "label": "Ask for an answer",
+          "any": [
+            "confirm*",
+            "let me know",
+            "reply",
+            "answer",
+            "is that",
+            "is this",
+            "would that",
+            "tell me",
+            "write back",
+            "call me",
+            "text me",
+            "is it possible",
+            "would it"
+          ]
+        }
+      ]
+    }
+  ]
+}

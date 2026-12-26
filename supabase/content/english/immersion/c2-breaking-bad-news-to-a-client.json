@@ -37,19 +37,19 @@
         {
           "prompt": "Has any real customer data been exposed?",
           "options": [
+            "The reviewer was unable to check this",
             "Yes, phone numbers were leaked",
-            "No evidence of that, as only test accounts were used",
-            "It is impossible to say"
+            "No evidence of that has been found"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"No evidence was found that any real customer data has been exposed, as the app has only been used with test accounts.\""
         },
         {
           "prompt": "What does the report suggest about responsibility?",
           "options": [
-            "The client's requirements were unclear",
-            "A shortcut by the development team was never revisited",
-            "The reviewer missed it earlier"
+            "The client kept changing the requirements during the project",
+            "The team never went back to a shortcut it had taken",
+            "The reviewer ought to have found the flaw much earlier"
           ],
           "answer_index": 1,
           "explanation": "\"The flaw stems from a shortcut taken... which was not revisited before final testing.\""
@@ -57,11 +57,11 @@
         {
           "prompt": "How long is the delay likely to be?",
           "options": [
-            "About one week",
             "About four weeks",
+            "About one week",
             "About three months"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "Three weeks of remediation plus one week of re-testing."
         }
       ],
@@ -82,19 +82,19 @@
         {
           "prompt": "Why, according to Kamila, will Rustam be especially upset?",
           "options": [
-            "He has already lost money",
-            "He announced the date publicly and personally",
-            "He dislikes the agency"
+            "He suspects that the agency lied to him",
+            "He heard the news from someone outside the agency",
+            "He personally announced the date to his board"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"He told his whole board the launch date himself, and there are posters in every shop.\""
         },
         {
           "prompt": "What does she advise you NOT to do?",
           "options": [
-            "Be honest about the delay",
+            "Admit openly that the launch is delayed",
             "Begin with the technical explanation",
-            "Offer a new date at all"
+            "Mention any new date during the call"
           ],
           "answer_index": 1,
           "explanation": "\"Don't lead with the technical detail; he'll hear it as excuses.\""
@@ -102,11 +102,11 @@
         {
           "prompt": "What is her view on the new launch date?",
           "options": [
-            "Give the earliest possible date",
-            "Choose a cautious date you are sure you can meet",
-            "Let the client choose"
+            "Choose one you are certain to meet",
+            "Offer the earliest possible",
+            "Leave it to the client to suggest one"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"I'd rather we under-promise and he's pleasantly surprised.\""
         }
       ],
@@ -192,18 +192,6 @@
       "goal": "De-escalate with empathy and accountability, then agree a next step.",
       "points": [
         {
-          "label": "acknowledge the personal impact",
-          "any": [
-            "board",
-            "position",
-            "i understand",
-            "you're right",
-            "put you",
-            "embarrass*",
-            "how it looks"
-          ]
-        },
-        {
           "label": "restate responsibility",
           "any": [
             "our fault",
@@ -212,7 +200,21 @@
             "on us",
             "our mistake",
             "i take",
-            "we let you down"
+            "we let you down",
+            "my fault",
+            "my responsibility",
+            "responsib*",
+            "we failed",
+            "we let",
+            "not yours",
+            "ours",
+            "we should",
+            "we didn’t",
+            "we did not",
+            "our side",
+            "we got it wrong",
+            "our error",
+            "we missed"
           ]
         },
         {
@@ -221,12 +223,25 @@
             "meet",
             "tomorrow",
             "come to",
-            "board",
             "explain",
             "plan",
             "timeline",
             "this afternoon",
-            "in person"
+            "in person",
+            "call",
+            "visit",
+            "in an hour",
+            "at your office",
+            "come over",
+            "sit down",
+            "talk to them",
+            "speak to them",
+            "present",
+            "letter",
+            "show you",
+            "within",
+            "on monday",
+            "today"
           ]
         }
       ],

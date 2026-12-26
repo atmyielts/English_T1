@@ -35,21 +35,21 @@
         {
           "prompt": "Which days do you work next week?",
           "options": [
-            "Monday, Thursday and Friday",
             "Tuesday, Thursday and Friday",
+            "Monday, Thursday and Friday",
             "Tuesday, Wednesday and Friday"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "The rota has \"You\" on Tuesday, Thursday and Friday."
         },
         {
           "prompt": "What must you do first to swap a shift?",
           "options": [
-            "Tell the manager",
-            "Find a person to swap with",
-            "Write to the university"
+            "Tell the manager before Friday",
+            "Change your name on the rota",
+            "Find a person to swap with"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"First find a person to swap with, then tell the manager.\""
         }
       ],
@@ -111,7 +111,14 @@
             "change",
             "could you",
             "can you",
-            "would you"
+            "would you",
+            "work for me",
+            "take my",
+            "my shift",
+            "instead of me",
+            "work instead",
+            "please work",
+            "are you free"
           ]
         },
         {
@@ -149,7 +156,14 @@
           "any": [
             "swap",
             "change",
-            "switch"
+            "switch",
+            "work for me",
+            "take my",
+            "instead of me",
+            "works for me",
+            "his shift",
+            "my shift",
+            "will work"
           ]
         },
         {

@@ -35,9 +35,9 @@
         {
           "prompt": "What is one financial argument for Option B?",
           "options": [
-            "It costs nothing this year",
-            "It leaves money set aside for future lift work",
-            "It includes a new lift"
+            "It brings in extra money from the families",
+            "It leaves money aside for future lift work",
+            "It costs nothing until the lift is replaced"
           ],
           "answer_index": 1,
           "explanation": "\"The remaining 18 million som would be set aside towards lift modernisation next year.\""
@@ -45,21 +45,21 @@
         {
           "prompt": "What do the engineers say about the lift?",
           "options": [
-            "It is unsafe and must close",
-            "It is safe for now, but spare parts are getting harder to find",
-            "It must be replaced this month"
+            "It is safe now, but parts are hard to find",
+            "It is unsafe and should be closed until it is repaired",
+            "It has to be replaced before the end of the year"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Engineers say it is currently safe, but spare parts are increasingly hard to find.\""
         },
         {
           "prompt": "How will the decision be made?",
           "options": [
             "Everyone must agree",
-            "A simple majority of households present",
-            "The chair decides"
+            "The chair decides",
+            "A simple majority of households present"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"The decision requires a simple majority of the households present.\""
         }
       ],
@@ -90,11 +90,11 @@
         {
           "prompt": "How does Mr Brown respond?",
           "options": [
-            "He dismisses her concern",
-            "He acknowledges it but argues the playground is more urgent now",
-            "He agrees to drop Option B"
+            "He accepts it but sees the playground as more urgent",
+            "He says the engineers have proved that she is wrong",
+            "He agrees to drop Option B if the lift breaks down again"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"I'm not dismissing it… meanwhile our children are playing on broken equipment right now.\""
         }
       ],
@@ -121,29 +121,29 @@
             "access",
             "ninth floor",
             "broke*",
-            "breakdown*"
+            "breakdown*",
+            "upper floor*",
+            "high floor*",
+            "stairs",
+            "get home",
+            "leave their",
+            "elderly",
+            "older people"
           ]
         },
         {
           "label": "summarise the case for the courtyard",
           "any": [
-            "playground",
             "children",
             "kids",
             "equipment",
-            "courtyard"
-          ]
-        },
-        {
-          "label": "stay neutral",
-          "any": [
-            "both",
-            "on the one hand",
-            "on the other hand",
-            "valid",
-            "fair point*",
-            "concerns",
-            "understand"
+            "courtyard",
+            "play*",
+            "benches",
+            "lighting",
+            "families",
+            "parents",
+            "young"
           ]
         },
         {
@@ -156,7 +156,15 @@
             "households",
             "proposal",
             "option a",
-            "option b"
+            "option b",
+            "one vote",
+            "per household",
+            "hands",
+            "paper",
+            "decide by",
+            "each flat",
+            "every flat",
+            "raise your"
           ]
         }
       ],
@@ -178,8 +186,11 @@
           "label": "state the decision",
           "any": [
             "option b",
-            "playground",
-            "courtyard"
+            "courtyard",
+            "play*",
+            "benches",
+            "b won",
+            "for b"
           ]
         },
         {
@@ -188,7 +199,9 @@
             "23",
             "17",
             "majority",
-            "vote*"
+            "vote*",
+            "twenty three",
+            "seventeen"
           ]
         },
         {
@@ -200,16 +213,12 @@
             "inspect*",
             "monthly",
             "every month",
-            "priority"
-          ]
-        },
-        {
-          "label": "thank people and keep the tone inclusive",
-          "any": [
-            "thank*",
-            "everyone",
-            "respect*",
-            "appreciat*"
+            "priority",
+            "every four weeks",
+            "once a month",
+            "check*",
+            "upper floors",
+            "repair*"
           ]
         }
       ],

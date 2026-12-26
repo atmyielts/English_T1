@@ -48,8 +48,8 @@
           "prompt": "If your parents pay for your studies, what do you need?",
           "options": [
             "A letter from them with their bank statements",
-            "Their passports",
-            "Nothing extra"
+            "Copies of their passports and their work contracts",
+            "Nothing extra, as long as they live with you"
           ],
           "answer_index": 0,
           "explanation": "\"A letter from your sponsor with their bank statements.\""
@@ -82,21 +82,21 @@
         {
           "prompt": "According to the adviser, what is the officer checking?",
           "options": [
-            "Your English accent",
-            "That your choice makes sense, you can afford it, and your plan is realistic",
-            "How many universities you applied to"
+            "That your choice, your money and your plans make sense",
+            "That your English is good enough for the course",
+            "That you haven’t applied to any other universities abroad"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Each question checks one thing: that your choice makes sense, that you can afford it, and that you have a realistic plan.\""
         },
         {
           "prompt": "What should you do if you don't know an exact number?",
           "options": [
             "Give your best guess",
-            "Change the subject",
-            "Say you will check the document"
+            "Say you will check the document",
+            "Change the subject"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "\"Never guess at a number you don't know. It's fine to say, 'Let me check the document.'\""
         }
       ],
@@ -191,8 +191,20 @@
             "my mother",
             "sponsor*",
             "savings",
-            "pay*",
-            "cover*"
+            "cover*",
+            "paid",
+            "paying",
+            "parents",
+            "father",
+            "mother",
+            "family",
+            "uncle",
+            "brother",
+            "sister",
+            "my own money",
+            "saved",
+            "bank loan",
+            "fund*"
           ]
         },
         {
@@ -203,7 +215,15 @@
             "document*",
             "here is",
             "i have",
-            "copy"
+            "copy",
+            "letters",
+            "bank",
+            "paper*",
+            "proof",
+            "certificate*",
+            "contract",
+            "show you",
+            "with me"
           ]
         },
         {
@@ -212,11 +232,24 @@
             "return",
             "go back",
             "after",
-            "plan to",
             "work",
             "job",
             "career",
-            "home"
+            "home",
+            "going back",
+            "come back",
+            "coming back",
+            "open my",
+            "start my",
+            "teach",
+            "company",
+            "uzbekistan",
+            "tashkent",
+            "master*",
+            "apply for",
+            "become",
+            "i’d like to",
+            "i want to"
           ]
         }
       ],

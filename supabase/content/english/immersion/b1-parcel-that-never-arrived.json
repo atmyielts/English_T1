@@ -35,31 +35,31 @@
         {
           "prompt": "According to the email, where is the parcel?",
           "options": [
-            "In your post box",
             "With a neighbour in Flat 5",
+            "In your post box",
             "At the post office"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Left with: neighbour (Flat 5)\"."
         },
         {
           "prompt": "What should you do before contacting the shop?",
           "options": [
             "Wait seven days",
-            "Ask your neighbours",
-            "Call the delivery driver"
+            "Call the delivery driver",
+            "Ask your neighbours"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"Please check with your neighbours first.\""
         },
         {
           "prompt": "What is the time limit for contacting the shop?",
           "options": [
-            "7 days after delivery",
             "14 days after ordering",
+            "7 days after delivery",
             "There is no limit"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"Contact us within 7 days of the delivery date.\""
         }
       ],
@@ -80,21 +80,21 @@
         {
           "prompt": "Why couldn't the neighbour have taken the parcel?",
           "options": [
-            "She was at work",
             "She was away on holiday",
-            "She was asleep"
+            "She was at work until six",
+            "She was asleep when it came"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"I was away on holiday all last week.\""
         },
         {
           "prompt": "What does the neighbour suggest?",
           "options": [
-            "Calling the police",
-            "Asking the woman in flat 15",
-            "Ordering the shoes again"
+            "Calling the driver who brought it",
+            "Waiting at home until six",
+            "Asking the woman in flat 15"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"The woman in flat fifteen often takes parcels for people. You could ask her.\""
         }
       ],
@@ -105,7 +105,7 @@
     },
     {
       "title": "Write to customer service",
-      "instructions": "You asked in flat 15 too, but she doesn't have the parcel either. Write to the shop's customer service. Explain what happened and say what you want them to do.",
+      "instructions": "The neighbour in Flat 5 was on holiday that week and did not take your parcel. You asked in flat 15 too, but she doesn't have the parcel either. Write to the shop's customer service. Explain what happened and say what you want them to do.",
       "prompt_text": "To: Customer Service\nSubject: Order #48213 — parcel not received",
       "estimated_minutes": 7,
       "target_skill_key": "writing.task_completion",

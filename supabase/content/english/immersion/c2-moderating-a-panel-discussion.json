@@ -48,8 +48,8 @@
           "prompt": "Which panellist's caution concerns the evidence base?",
           "options": [
             "Dr Haydarova",
-            "Ms Okafor",
-            "Mr Laine"
+            "Mr Laine",
+            "Ms Okafor"
           ],
           "answer_index": 0,
           "explanation": "\"Dr Haydarova cautions that most evidence so far comes from well-resourced schools.\""
@@ -57,11 +57,11 @@
         {
           "prompt": "What can be inferred from the final note?",
           "options": [
-            "Mr Laine may need to be kept to time",
-            "Mr Laine will not attend",
-            "The panel will finish early"
+            "The opening statements should be shortened",
+            "The other two speakers will need more time",
+            "Mr Laine may need to be kept to time"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "He \"overran by four minutes at rehearsal\", so the moderator should expect to manage his time."
         }
       ],
@@ -92,21 +92,21 @@
         {
           "prompt": "What does the red card mean?",
           "options": [
-            "One minute left",
             "The speaker's time is up",
+            "One minute left",
             "Audience questions can begin"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"A yellow card at one minute left and a red card at time.\""
         },
         {
           "prompt": "Why does the organiser mention the researcher?",
           "options": [
-            "She tends to overrun",
-            "She is unlikely to claim the floor herself",
-            "She has cancelled"
+            "She is likely to run over her time",
+            "She dislikes panels",
+            "She may not get a word in"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"She'll just wait politely and never get the floor\", so the moderator must bring her in."
         }
       ],
@@ -117,7 +117,7 @@
     },
     {
       "title": "Write your opening",
-      "instructions": "Draft the words you will say in your three-minute opening. Frame the question so that it feels genuinely open, introduce the three speakers briefly, explain the format and the timing signals, and invite the audience to submit questions.",
+      "instructions": "A timekeeper in the front row will show a yellow card when one minute is left and a red card when time is up. Draft the words you will say in your three-minute opening. Frame the question so that it feels genuinely open, introduce the three speakers briefly, explain the format and the timing signals, and invite the audience to submit questions.",
       "prompt_text": "Moderator's opening – script draft",
       "estimated_minutes": 10,
       "target_skill_key": "writing.task_completion",
@@ -127,28 +127,21 @@
       "goal": "Write a crisp, balanced opening that frames the debate and sets expectations.",
       "points": [
         {
-          "label": "frame the question as genuinely open",
-          "any": [
-            "widen",
-            "narrow",
-            "gap",
-            "question",
-            "both",
-            "promise",
-            "risk*",
-            "evidence"
-          ]
-        },
-        {
           "label": "introduce the speakers briefly",
           "any": [
             "haydarova",
             "okafor",
             "laine",
-            "researcher",
             "headteacher",
             "founder",
-            "joined by"
+            "joined by",
+            "doctor",
+            "head teacher",
+            "head of a",
+            "entrepreneur",
+            "research*",
+            "on my left",
+            "on my right"
           ]
         },
         {
@@ -160,7 +153,15 @@
             "card*",
             "timekeeper",
             "strict",
-            "discussion"
+            "discussion",
+            "three",
+            "yellow",
+            "red",
+            "minute",
+            "minutes",
+            "each speaker",
+            "each of them",
+            "time"
           ]
         },
         {
@@ -171,7 +172,12 @@
             "q&a",
             "submit",
             "send in",
-            "audience"
+            "audience",
+            "your turn",
+            "write to us",
+            "on your phone*",
+            "type",
+            "ask"
           ]
         }
       ],
@@ -190,43 +196,6 @@
       "goal": "Interrupt diplomatically, steer away from the pitch and rebalance the panel.",
       "points": [
         {
-          "label": "interrupt politely",
-          "any": [
-            "if i could",
-            "let me stop you",
-            "can i just",
-            "sorry to interrupt",
-            "i'm going to jump in",
-            "conscious of time",
-            "pause you there"
-          ]
-        },
-        {
-          "label": "acknowledge his point",
-          "any": [
-            "access",
-            "you've made",
-            "your point",
-            "thank you",
-            "clearly",
-            "reach",
-            "fair"
-          ]
-        },
-        {
-          "label": "steer away from product detail",
-          "any": [
-            "rather than",
-            "not about",
-            "bigger question",
-            "step back",
-            "beyond",
-            "features",
-            "product",
-            "specific tool"
-          ]
-        },
-        {
           "label": "bring in the researcher with a question",
           "any": [
             "dr haydarova",
@@ -235,7 +204,17 @@
             "evidence",
             "research",
             "what does",
-            "does the evidence"
+            "does the evidence",
+            "dr h",
+            "your research",
+            "your view",
+            "your studies",
+            "studies",
+            "do we know",
+            "what do you",
+            "would you",
+            "is there any",
+            "doctor"
           ]
         }
       ],

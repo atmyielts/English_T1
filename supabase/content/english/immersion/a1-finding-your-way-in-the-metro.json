@@ -34,11 +34,11 @@
         {
           "prompt": "Which station is near the museum?",
           "options": [
-            "Park Street",
             "Museum Square",
+            "Park Street",
             "River Bridge"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "The station for the museum is Museum Square."
         },
         {
@@ -112,10 +112,10 @@
           "prompt": "How many stops is it?",
           "options": [
             "Two",
-            "Three",
-            "Four"
+            "Four",
+            "Three"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"It is three stops: Park Street, River Bridge, then Museum Square.\""
         }
       ],
@@ -126,7 +126,7 @@
     },
     {
       "title": "Tell your friend the way",
-      "instructions": "Timur is at Central station too. Write a message. Tell him the line, the platform and where to get off.",
+      "instructions": "You take the green line from platform three. Timur is at Central station too. Write a message. Tell him the line, the platform and where to get off.",
       "prompt_text": "Timur: I'm at Central station too. How do I get to the museum?",
       "estimated_minutes": 3,
       "target_skill_key": "writing.task_completion",
@@ -157,7 +157,12 @@
             "museum square",
             "three stops",
             "3 stops",
-            "get off"
+            "get off",
+            "third stop",
+            "third station",
+            "museum station",
+            "stop at the museum",
+            "get out"
           ]
         }
       ],

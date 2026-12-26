@@ -1,0 +1,259 @@
+{
+  "item": {
+    "slug": "c2-tell-an-internal-candidate-no",
+    "title": "Tell an internal candidate no",
+    "level": "C2",
+    "mission_type": "workplace",
+    "context_text": "You chaired a selection panel at a publishing house. An outside candidate has been chosen as head of the rights department. Farida Yusupova, who has worked there for nine years and has been doing the job for five months while it was vacant, has not. You now have to tell her, first in writing and then in person.",
+    "objective_text": "Give a colleague a refusal that is truthful, specific and kind, without passing on what was said in confidence.",
+    "target_vocabulary": [
+      "acting head",
+      "panel",
+      "unanimous",
+      "candour",
+      "platitude",
+      "in good faith",
+      "retain"
+    ],
+    "cultural_note": "Phrases such as “It was a very close decision” are heard as comfort by the person who says them and as evidence by the person who hears them. Use them only if they are true, and if you could explain what the difference was.",
+    "success_conditions": [
+      "Separate the reasons that decided the matter from the remarks that did not",
+      "State the decision early and without ambiguity",
+      "Give a reason she can use",
+      "Admit what the organisation did badly"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read your notes from the panel",
+      "instructions": "These notes will never be shown to Farida, but you will have to answer for them. Separate the one reason that decided the matter from everything else that was said in the room.",
+      "estimated_minutes": 8,
+      "prompt_text": "CHAIR’S NOTES, NOT FOR CIRCULATION\n\nThe decision. Three votes to one for the outside candidate, who has run a rights department twice the size of ours. All four of us thought that F. Y. could do the job. She has been doing it since May.\n\nWhat decided it. We asked both candidates the same question: our largest partner abroad wants to renew at a third less; what do you do? The other candidate took the position apart, asked for two figures we had not given and arrived at three possible answers with a preference. F. Y. said that she would consult the managing director. Pressed twice, she said it again. The post exists so that the managing director need not be consulted. For three of us, that was the difference.\n\nWhat did not decide it, but was said. One member remarked that she was “perhaps a little too nice for negotiations”. I asked for an example, and there was none. It should not have been said, and it must not reach her in some softened form, such as “we were looking for a slightly different personality”.\n\nWhat we got wrong. When she took over in May, she was told by my predecessor that it was “more or less a formality”. It was not his to promise. No one corrected it, and I learned of it only yesterday. She has every reason to feel misled. We also paid her at her old grade for five months. The personnel office agrees that this must be put right whatever happens next.\n\nWhat I should like. For her to stay, naturally. The new head will need her, and will say so. But I have promised myself not to begin with that. A person who has just been refused does not want to hear how useful she will be to whoever was preferred.\n\nWhat I can offer. The difference in pay for the five months, from this month’s salary. Two of the four foreign markets to run in her own right, with authority to sign. This has been approved. What I cannot offer is a guarantee about the next vacancy. It would be the same mistake in a better suit.",
+      "questions": [
+        {
+          "prompt": "What counted most against her in the interview?",
+          "options": [
+            "She asked for figures the panel did not have",
+            "She lacked foreign contacts",
+            "She would not take a decision herself"
+          ],
+          "answer_index": 2,
+          "explanation": "Asked about the renewal, she said three times that she would consult the managing director. “The post exists so that the managing director need not be consulted.”"
+        },
+        {
+          "prompt": "Why must the remark about her being “too nice” be kept out altogether?",
+          "options": [
+            "It had no evidence behind it and played no part",
+            "It would show how the individual members had voted",
+            "It would sound harsher in writing than in the room"
+          ],
+          "answer_index": 0,
+          "explanation": "There was no example to support it, and the chair lists it under “what did not decide it”."
+        },
+        {
+          "prompt": "What does the phrase “the same mistake in a better suit” refer to?",
+          "options": [
+            "Choosing somebody from outside for a second time",
+            "Promising her something that is not certain",
+            "Paying her less than she is worth"
+          ],
+          "answer_index": 1,
+          "explanation": "The predecessor called the post “more or less a formality”. A guarantee about the next vacancy would mislead her again."
+        },
+        {
+          "prompt": "Why does the chair not want to begin with how much she is needed?",
+          "options": [
+            "It would serve the organisation’s interests, not hers",
+            "It would suggest that the vote had been very close",
+            "It would reveal the plans of the new head too early"
+          ],
+          "answer_index": 0,
+          "explanation": "Someone who has just been refused “does not want to hear how useful she will be to whoever was preferred”."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to Farida",
+      "instructions": "Give the decision in the first two sentences. Give the reason that really decided it, in words she could use in a future interview. Admit both of the organisation’s mistakes and say what will be done. Leave out the votes, the stray remark and any promise about the future.",
+      "prompt_text": "To: Farida Yusupova\nSubject: Head of Rights",
+      "estimated_minutes": 10,
+      "min_words": 80,
+      "goal": "She learns the decision at once, understands the real reason, sees the mistakes admitted and is given no false hope.",
+      "model_answer": "Dear Farida, I am sorry to tell you that we have not chosen you as head of the department. I wanted you to hear it from me before anyone else. The panel had no doubt that you know the work. What decided it was the question about the partner who wanted to pay a third less. We were looking for your own decision, and you told us that you would consult the managing director. In that post, you would have to answer it alone. We have also made mistakes. In May you were told that the post was practically yours. That was wrong, and I apologise for it. You will receive the difference in pay for the five months with this month’s salary. I would like to talk to you tomorrow, at a time that suits you. Yours, Nargiza",
+      "points": [
+        {
+          "label": "State the decision clearly",
+          "any": [
+            "not chosen",
+            "not been chosen",
+            "not offer",
+            "not been selected",
+            "not selected",
+            "not be appointed",
+            "another candidate",
+            "someone else",
+            "somebody else",
+            "other candidate",
+            "will not be",
+            "have decided",
+            "not been successful",
+            "did not choose",
+            "another person",
+            "someone from outside",
+            "not get the",
+            "not been appointed",
+            "not appoint*",
+            "external",
+            "outside candidate",
+            "from outside",
+            "gone to",
+            "given to",
+            "offered to",
+            "decided against",
+            "not you",
+            "won’t be"
+          ]
+        },
+        {
+          "label": "Give the real reason",
+          "any": [
+            "managing director",
+            "consult*",
+            "decision of your own",
+            "own decision",
+            "your own",
+            "renew*",
+            "a third",
+            "on your own",
+            "decide",
+            "partner",
+            "authority",
+            "independent*",
+            "hardest decision",
+            "what you would do",
+            "by yourself",
+            "own judg*",
+            "ask first",
+            "responsib*",
+            "check with"
+          ]
+        },
+        {
+          "label": "Admit the promise that should not have been made",
+          "any": [
+            "formality",
+            "in may",
+            "were told",
+            "was told",
+            "mislead*",
+            "misled",
+            "promise*",
+            "led to believe",
+            "led to expect",
+            "should not have been told",
+            "my predecessor",
+            "gave you the impression",
+            "told you",
+            "somebody told",
+            "someone told",
+            "should never have",
+            "as good as yours",
+            "practically yours",
+            "wrong to"
+          ]
+        },
+        {
+          "label": "Put the pay right",
+          "any": [
+            "pay",
+            "paid",
+            "grade",
+            "difference",
+            "five months",
+            "salar*",
+            "money",
+            "back pay"
+          ]
+        },
+        {
+          "label": "Offer a conversation",
+          "any": [
+            "talk",
+            "speak",
+            "meet",
+            "conversation",
+            "discuss",
+            "see you",
+            "my office",
+            "questions",
+            "in person",
+            "come and",
+            "come to",
+            "call me",
+            "my door",
+            "sit down",
+            "listen to"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Meet her the next morning",
+      "instructions": "Do not defend yourself and do not hurry to the good news. Acknowledge what the five months must look like to her, stand by the decision and its reason, and only then say what you can offer. Be clear about what you cannot promise.",
+      "prompt_text": "Farida: So for five months I was good enough to do the job, just not good enough to have it. Is that about right?",
+      "estimated_minutes": 5,
+      "min_words": 40,
+      "goal": "She feels heard, the decision stays firm, and the offer sounds neither like a bribe nor like a promise.",
+      "model_answer": "I can see why it looks like that, and I don’t think I’d see it differently in your place. You kept the department going, and we let you believe that the rest was settled. That was our failure. The decision stands, and so does the reason I gave you. What I can offer isn’t a consolation prize: two of the four markets would be yours, and you’d sign the contracts yourself. I can’t promise you the next post. You don’t have to answer today.",
+      "points": [
+        {
+          "label": "Stand by the decision",
+          "any": [
+            "decision",
+            "stands",
+            "won't change",
+            "will not change",
+            "the reason",
+            "interview",
+            "managing director",
+            "on your own",
+            "the answer you gave",
+            "your answer",
+            "that question",
+            "still think",
+            "decided",
+            "not going to change",
+            "one answer",
+            "that answer",
+            "final",
+            "partner",
+            "on that question",
+            "would not change"
+          ]
+        },
+        {
+          "label": "Make the offer",
+          "any": [
+            "two of",
+            "two markets",
+            "sign",
+            "authority",
+            "your own",
+            "yours",
+            "two of the",
+            "spain",
+            "contracts",
+            "contract",
+            "responsib*",
+            "market*",
+            "offer you",
+            "decide alone"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -45,11 +45,11 @@
         {
           "prompt": "How can you save money?",
           "options": [
-            "Buy tickets online",
             "Buy your return ticket at the same time",
-            "Travel in the evening"
+            "Buy economy tickets on the internet",
+            "Take the fast train early in the morning"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Buy your return ticket at the same time and save 10%.\""
         }
       ],
@@ -70,21 +70,21 @@
         {
           "prompt": "What is the problem with the 7:28 train?",
           "options": [
-            "It is cancelled",
-            "Economy class is full",
-            "It is late"
+            "It arrives in the evening",
+            "There is no business class",
+            "Economy class is full"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"The 7:28 is full in economy.\""
         },
         {
           "prompt": "What does the clerk ask at the end?",
           "options": [
+            "How you would like to pay",
             "When you want to come back",
-            "How you want to pay",
-            "How old you are"
+            "If you can show your passport"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"And when do you want to come back?\""
         }
       ],
@@ -95,7 +95,7 @@
     },
     {
       "title": "Buy your tickets",
-      "instructions": "Answer the clerk out loud. Choose a train with free seats, say which class, and say when you want to come back.",
+      "instructions": "There are no economy seats left on the 7:28. Answer the clerk out loud. Choose a train with free seats, say which class, and say when you want to come back.",
       "prompt_text": "Clerk: So, which one would you like?",
       "estimated_minutes": 3,
       "target_skill_key": "speaking.task_completion",
@@ -129,7 +129,13 @@
             "sunday",
             "come back",
             "return",
-            "monday"
+            "monday",
+            "saturday",
+            "friday",
+            "tuesday",
+            "one way",
+            "in two days",
+            "next week"
           ]
         }
       ],
@@ -154,7 +160,17 @@
             "eight",
             "regular",
             "slow",
-            "morning"
+            "slower",
+            "morning",
+            "fast",
+            "evening",
+            "7 28",
+            "07 28",
+            "08 00",
+            "18 30",
+            "6 30",
+            "business",
+            "economy"
           ]
         },
         {
@@ -163,7 +179,15 @@
             "11 45",
             "quarter to twelve",
             "eleven",
-            "arriv*"
+            "9 40",
+            "09 40",
+            "20 42",
+            "8 42",
+            "nine forty",
+            "arriv*",
+            "get there",
+            "get to",
+            "be there"
           ]
         },
         {

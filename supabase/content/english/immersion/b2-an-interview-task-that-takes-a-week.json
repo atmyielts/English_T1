@@ -1,0 +1,241 @@
+{
+  "item": {
+    "slug": "b2-an-interview-task-that-takes-a-week",
+    "title": "An interview task that takes a week",
+    "level": "B2",
+    "mission_type": "workplace",
+    "context_text": "You have applied for your first job in marketing, at a small company that sells camping equipment. The first interview went well. Now the company wants you to do a task at home. It is much bigger than you expected, and you are still finishing your degree.",
+    "objective_text": "Judge whether the task is fair, suggest a smaller one without losing the job, and explain your decision in the second interview.",
+    "target_vocabulary": [
+      "candidate",
+      "campaign",
+      "budget",
+      "unpaid",
+      "property",
+      "sample",
+      "priority"
+    ],
+    "cultural_note": "Asking about a task is not the same as refusing it. Employers usually react well to “Here is what I can do by Monday” and less well to “This is too much”.",
+    "success_conditions": [
+      "Find the conditions that need a question",
+      "Show that you still want the job",
+      "Suggest a smaller task",
+      "Explain your decision as a strength"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the email and a friend’s advice",
+      "instructions": "The email sounds friendly, and your friend is not impressed by it. Work out which of his objections are worth raising and which are only suspicions.",
+      "estimated_minutes": 5,
+      "prompt_text": "FROM: Clara Weiss, People Team\nWe enjoyed meeting you, and we would like to see how you work. Please plan our complete spring campaign: a calendar for twelve weeks, ten finished posts with text and pictures, and a budget. Most candidates need about twenty-five hours. Please send everything by Monday at 9 a.m. We are unable to pay for this task. All the material that you send us becomes the property of the company. You will then present your ideas to our head of marketing, Ms Hartmann.\n\nFROM: Rustam (works for an advertising agency)\nTwenty-five hours? Mine took three. That doesn’t mean that they’re dishonest. Small companies often copy these tasks from each other without counting the hours. I wouldn’t refuse, and I wouldn’t do it all either. Offer them a slice: one week of the calendar and two finished posts tell them as much about you as twelve weeks and ten. And ask what they want to find out. If it’s your writing, they don’t need a budget.\nWhat worries me more is the line about property. They could use your campaign and hire somebody else, or nobody. Ask about that in a neutral way. A decent company will have a decent answer.",
+      "questions": [
+        {
+          "prompt": "What does Rustam think is the likely reason for the size of the task?",
+          "options": [
+            "The company has not thought about how long it takes",
+            "The company hopes to get free work from the candidates",
+            "The company wants to know who can work under pressure"
+          ],
+          "answer_index": 0,
+          "explanation": "“Small companies often copy these tasks from each other without counting the hours.”"
+        },
+        {
+          "prompt": "What does he mean by “a slice”?",
+          "options": [
+            "A short summary of the whole",
+            "A small part that is finished",
+            "A first version of every part"
+          ],
+          "answer_index": 1,
+          "explanation": "He suggests one week of the calendar and two finished posts."
+        },
+        {
+          "prompt": "Which condition does he find most worrying?",
+          "options": [
+            "The task has to be sent in by Monday",
+            "Candidates are not paid",
+            "The company may keep what you send"
+          ],
+          "answer_index": 2,
+          "explanation": "“What worries me more is the line about property.”"
+        },
+        {
+          "prompt": "Why should you ask what they want to find out?",
+          "options": [
+            "The answer would show whether they have a budget",
+            "The answer could make some parts unnecessary",
+            "The answer might give you more time for the task"
+          ],
+          "answer_index": 1,
+          "explanation": "If they want to see your writing, for example, “they don’t need a budget”."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to Clara Weiss",
+      "instructions": "Show that you want the job. Explain the problem with the size of the task, offer something smaller that you can send by Monday, and ask about the use of your material.",
+      "prompt_text": "Clara Weiss: Do you have any questions about the task before you start?",
+      "estimated_minutes": 7,
+      "min_words": 60,
+      "goal": "The company receives a realistic offer and a neutral question, and still sees an interested candidate.",
+      "model_answer": "Dear Ms Weiss, thank you for inviting me to the next stage. I would really like to work with you. I am finishing my degree at the moment, so I cannot spend twenty-five hours on the task before Monday. Could I send you one week of the calendar and two finished posts instead? That would show you how I plan and how I write. I also have a question about the last point: would you use the material if you chose another candidate? Best regards",
+      "points": [
+        {
+          "label": "Explain the problem",
+          "any": [
+            "hours",
+            "twenty five",
+            "25",
+            "too much",
+            "time",
+            "degree",
+            "university",
+            "not realistic",
+            "can't finish",
+            "cannot finish",
+            "too long",
+            "too big",
+            "too large",
+            "full time",
+            "working",
+            "a week",
+            "weekend",
+            "deadline",
+            "busy",
+            "stud*",
+            "exam*",
+            "as much"
+          ]
+        },
+        {
+          "label": "Offer something smaller",
+          "any": [
+            "one week",
+            "two posts",
+            "two finished",
+            "smaller",
+            "part of",
+            "sample",
+            "instead",
+            "three hours",
+            "shorter",
+            "one post",
+            "three posts",
+            "two weeks",
+            "first week",
+            "one part",
+            "part",
+            "a few",
+            "two",
+            "three",
+            "four weeks",
+            "fewer",
+            "less",
+            "smaller version",
+            "limit*",
+            "focus on"
+          ]
+        },
+        {
+          "label": "Ask about the use of your material",
+          "any": [
+            "use the",
+            "use my",
+            "used",
+            "using",
+            "property",
+            "belong*",
+            "rights",
+            "permission",
+            "happens to",
+            "my work",
+            "own the",
+            "use it",
+            "use them",
+            "use these",
+            "using it",
+            "keep",
+            "copyright",
+            "own*",
+            "who will",
+            "publish*",
+            "happen to",
+            "become of",
+            "if you don’t choose",
+            "if i’m not"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Explain yourself in the second interview",
+      "instructions": "The company accepted your smaller task, and now you are talking to Ms Hartmann. Explain why you asked. Connect it with the way you would work in the job, and give one example from what you sent.",
+      "prompt_text": "Ms Hartmann: You were the only candidate who questioned the task. Why should I see that as a good thing?",
+      "estimated_minutes": 4,
+      "min_words": 35,
+      "goal": "Ms Hartmann sees the question as good judgement and not as laziness.",
+      "model_answer": "I wanted to give you something I could be proud of. If I had tried to do everything in one weekend, the quality would have been poor. In a job it’s the same: I’d tell you early if a deadline wasn’t realistic, and suggest what we could do first. That’s why I sent two finished posts with a plan and not ten quick ones.",
+      "points": [
+        {
+          "label": "Connect it with the job",
+          "any": [
+            "job",
+            "client*",
+            "customer*",
+            "team",
+            "deadline*",
+            "boss",
+            "manager",
+            "colleague*",
+            "at work",
+            "working",
+            "priorit*",
+            "project*",
+            "tell you",
+            "the company",
+            "real campaign",
+            "in this job",
+            "on the job",
+            "with clients",
+            "if i worked",
+            "work here",
+            "for you",
+            "your company",
+            "campaign*",
+            "say so early",
+            "warn you"
+          ]
+        },
+        {
+          "label": "Give an example from your work",
+          "any": [
+            "two",
+            "three",
+            "post",
+            "posts",
+            "one week",
+            "first week",
+            "calendar",
+            "example",
+            "i sent",
+            "budget",
+            "the text",
+            "pictures",
+            "sample",
+            "four",
+            "plan",
+            "month",
+            "what you got",
+            "you received",
+            "you saw",
+            "post about"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
     "level": "B1",
     "mission_type": "workplace",
     "context_text": "Your student group has one afternoon to film two interviews for a class project. One speaker needs an earlier time.",
-    "objective_text": "Propose a room and schedule that satisfy both the venue rules and the speakers.",
+    "objective_text": "Choose the right room for each interview and tell everybody where to be and what to bring.",
     "target_vocabulary": [
       "background",
       "permission",
@@ -14,17 +14,18 @@
       "lighting"
     ],
     "success_conditions": [
-      "Propose a room and schedule that satisfy both the venue rules and the speakers.",
-      "Confirm first booking",
-      "Confirm second booking",
-      "Avoid corridor cables"
+      "Give the first speaker a time",
+      "Give the second speaker a time",
+      "Name the second room",
+      "Say how you will film without a cable",
+      "Explain why you cannot start in Room B"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the facilities notes",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "You can use two rooms, and neither of them is perfect. What is good and what is bad about each one?",
       "prompt_text": "Room A has power and good light, and is free 1–3. It has no carpet. Room B is quiet and free 2–5 but has no power sockets. A separate form is required to place cables across a corridor.",
       "estimated_minutes": 4,
       "questions": [
@@ -32,20 +33,20 @@
           "prompt": "Which room is available at one?",
           "options": [
             "Room B",
-            "Both",
-            "Room A"
+            "Room A",
+            "Both"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "Only Room A is free before two."
         },
         {
           "prompt": "What needs separate permission?",
           "options": [
-            "Using power inside Room A",
-            "Recording in a quiet room",
-            "Putting a cable across a corridor"
+            "Putting a cable across a corridor",
+            "Filming both people in a quiet room",
+            "Using the power sockets in Room A"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "The cable rule applies specifically to the corridor."
         }
       ]
@@ -53,28 +54,28 @@
     {
       "kind": "listen",
       "title": "Hear the producer’s update",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "The producer has news about the speakers, the camera and the noise. Listen and make short notes, because you’ll need them for the plan.",
       "prompt_text": "Our first speaker can only do one thirty. The second can do three fifteen. The camera battery will last past both interviews if we charge it at lunch. We can use a small rug to reduce sound from the floor in Room A.",
       "estimated_minutes": 4,
       "questions": [
         {
           "prompt": "How can the crew avoid a power issue in Room B?",
           "options": [
-            "Charge the camera at lunch",
+            "Move the first speaker to three",
             "Use a cable across the corridor automatically",
-            "Move the first speaker to three"
+            "Charge the camera at lunch"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "The battery will last if the crew charges in advance."
         },
         {
-          "prompt": "What helps with sound in Room A?",
+          "prompt": "What can the crew put in Room A to make it quieter?",
           "options": [
+            "A second microphone",
             "A small rug",
-            "An extra power socket",
-            "Filming after three"
+            "A thick curtain"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "The producer suggests a rug to reduce floor sound."
         }
       ]
@@ -82,65 +83,109 @@
     {
       "kind": "speak",
       "title": "Explain the order to the crew",
-      "prompt_text": "Two crew members wanted to use the quiet room for both speakers.",
-      "instructions": "Say where the first session has to happen. Propose a sound fix and explain the charging plan.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Crew member: Room B is much quieter. Why don’t we film both people there?",
+      "instructions": "The camera has a battery that you can charge at lunch. The first speaker can only come at one thirty. There is a small rug you can use in Room A to reduce the noise. Room B has no sockets. Explain where you must film first and why. Suggest how to improve the sound, and say how the camera will have enough power.",
+      "goal": "The crew agrees to start in Room A and knows what to prepare.",
       "estimated_minutes": 5,
-      "min_words": 25,
+      "min_words": 20,
       "model_answer": "We need Room A at one thirty because Room B isn't free yet. Put the small rug under the speaker’s chair. Please charge the camera at lunch.",
       "points": [
         {
-          "label": "Name the early room and time",
+          "label": "Explain why you cannot start in Room B",
           "any": [
-            "Room A at one thirty",
-            "Room A at 1:30"
+            "half past one",
+            "half past 1",
+            "half one",
+            "one thirty",
+            "1 30",
+            "1 30pm",
+            "1 30am",
+            "13 30",
+            "not free",
+            "isn't free",
+            "free from two",
+            "free from 2",
+            "free at two",
+            "free at 2",
+            "from two",
+            "from 2",
+            "until two",
+            "until 2",
+            "not available",
+            "isn't available",
+            "before two",
+            "before 2",
+            "busy"
           ]
         },
         {
-          "label": "Suggest the rug",
+          "label": "Suggest a way to improve the sound",
           "any": [
-            "small rug",
-            "rug under"
+            "rug",
+            "carpet"
           ]
         },
         {
-          "label": "Mention battery preparation",
+          "label": "Say how the camera gets power",
           "any": [
-            "charge the camera",
-            "charge the battery"
+            "charge*",
+            "charging",
+            "battery",
+            "batteries"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send confirmations to both interviewees",
-      "prompt_text": "You can send one schedule to the team with instructions to pass the right line to each speaker.",
-      "instructions": "Name both rooms and times, tell the crew what to move, and say how they can avoid running a corridor cable.",
-      "goal": "Propose a room and schedule that satisfy both the venue rules and the speakers.",
+      "title": "Tell everybody the plan",
+      "prompt_text": "Project chat (speakers and crew): Where do we need to be, and when? Is there anything to prepare?",
+      "instructions": "The first speaker comes at 1:30, and the second one at 3:15. Give each person a room and a time. Then tell the crew two things: they must charge the camera at lunch, because you can’t use a cable in the second room, and they must carry the camera and the recorder to Room B after the first interview.",
+      "goal": "Both speakers go to the right room at the right time, and the crew does not need a cable.",
       "estimated_minutes": 12,
-      "min_words": 45,
+      "min_words": 35,
       "model_answer": "Please confirm Room A at one thirty with the first speaker and Room B at three fifteen with the second. Bring a small rug to Room A. Charge the camera over lunch, then move it and the recorder to Room B after the first interview. We won't need to run a cable across the corridor.",
       "points": [
         {
-          "label": "Confirm first booking",
+          "label": "Give the first speaker a time",
           "any": [
-            "Room A at one thirty",
-            "Room A at 1:30"
+            "half past one",
+            "half past 1",
+            "half one",
+            "one thirty",
+            "1 30",
+            "1 30pm",
+            "1 30am",
+            "13 30"
           ]
         },
         {
-          "label": "Confirm second booking",
+          "label": "Give the second speaker a time",
           "any": [
-            "Room B at three fifteen",
-            "Room B at 3:15"
+            "3 15",
+            "3 15pm",
+            "3 15am",
+            "15 15",
+            "three fifteen",
+            "quarter past three",
+            "quarter past 3",
+            "fifteen past three"
           ]
         },
         {
-          "label": "Avoid corridor cables",
+          "label": "Name the second room",
           "any": [
-            "won't need to run a cable",
-            "avoid a cable"
+            "room b"
+          ]
+        },
+        {
+          "label": "Say how you will film without a cable",
+          "any": [
+            "cable*",
+            "charge*",
+            "charging",
+            "battery",
+            "batteries"
           ]
         }
       ]
