@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "releaseId": "english-words-writing-speaking-exam",
+  "releaseId": "marra-first-topic",
   "status": "code_ready",
   "backwardCompatible": true,
-  "frontends": [],
-  "migrations": [
-    "20270101120000_english_exam_papers_4_to_10.sql",
-    "20270101120100_english_words_writing_speaking.sql",
-    "20270101120200_english_writing_models.sql"
+  "frontends": [
+    "admission"
   ],
-  "edgeFunctions": [],
+  "migrations": [],
+  "edgeFunctions": [
+    "admission"
+  ],
   "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
-    "migration:20270101120000_english_exam_papers_4_to_10.sql",
-    "migration:20270101120100_english_words_writing_speaking.sql",
-    "migration:20270101120200_english_writing_models.sql",
-    "verify:english-words-writing-speaking-exam"
+    "function:admission",
+    "pages",
+    "verify:marra-closed"
   ],
   "manualFollowUps": [
-    "Not released by the merge. Run supabase db push --linked from an isolated copy that holds only these three migrations, so the deliberately pending payment migrations stay pending. Nothing here changes a table's shape except one private backup table for IELTS."
+    "supabase functions deploy admission --project-ref bbjawctnqrufvnesdsel. The service stays switched off (ADMISSION_ENABLED is not set).",
+    "The 45 questions are drafts: a Maths teacher approves each one in Assessment Cloud before learners see any."
   ],
   "verification": [
-    "Vocabulary lists 192 word sets, Writing and Speaking 168 tasks each, the national exam 10 papers.",
-    "A new B2 writing task shows its model answer after a first draft."
+    "admission.schood.online shows the name Marra.",
+    "The admission function still answers 503 not_enabled."
   ],
   "rollback": {
-    "frontend": "None changed.",
-    "backend": "Set status = 'archived' on the new decks, prompts and papers (their slugs are in the migrations); learners' own work stays."
+    "frontend": "Roll schood-admission back to the previous deployment.",
+    "backend": "Redeploy admission from the previous main commit; no data changes."
   }
 }

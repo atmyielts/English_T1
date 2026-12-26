@@ -47,7 +47,7 @@ jobs:
       - name: Admission API contracts (keys hidden, grading, replay, conflicts, goals, coverage)
         run: deno test --no-lock supabase/functions/admission/handler.test.ts packages/assessment-core/src/core.test.ts
       - name: Starter question bank imports cleanly, keys score, formulas balanced
-        run: deno test --no-lock scripts/admission-starter-bank.test.ts
+        run: deno test --no-lock scripts/admission-starter-bank.test.ts scripts/admission-topic-bank.test.ts
       - name: Function and dev stack type checks
         run: deno check --no-lock supabase/functions/admission/index.ts scripts/admission-dev-stack.ts
       - name: Learner state migration on an isolated database

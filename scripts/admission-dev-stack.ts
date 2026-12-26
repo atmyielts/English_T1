@@ -1,6 +1,7 @@
-// Local stand-in for trying Schood Admission in a browser: serves a built app
+// Local stand-in for trying Schood Marra in a browser: serves a built app
 // (apps/admission built with VITE_SUPABASE_URL pointing here) and runs the real
-// admission handler over an in-memory store filled with the starter question bank.
+// admission handler over an in-memory store filled with the written topics, and the
+// starter question bank for the topics that are not written yet.
 // Sign in with any email and the password "synthetic". Nothing leaves this machine.
 //
 //   deno run --no-lock --allow-net=127.0.0.1 --allow-read scripts/admission-dev-stack.ts <dist> [port] [--free]
@@ -8,14 +9,20 @@ import { createAdmissionHandler } from '../supabase/functions/admission/handler.
 import { createMemoryRepository } from '../supabase/functions/admission/memory-repository.ts';
 import { weekOf } from '../packages/subject-core/src/mod.ts';
 import { starterBank } from './admission-starter-bank.ts';
+import { TOPIC_DRAFTS, topicBank } from './admission-topic-bank.ts';
 
 const dist = Deno.args[0] ?? 'apps/admission/dist';
 const port = Number(Deno.args[1] ?? 4793);
 const free = Deno.args.includes('--free');
 const origin = `http://127.0.0.1:${port}`;
 
-// The starter bank as if approved in the content workspace.
-const bank = starterBank(4).rows.map((row, index) => ({ id: `40000000-0000-4000-8000-${String(index + 1).padStart(12, '0')}`, ...row }));
+// The questions as if approved in the content workspace.
+const written = new Set(TOPIC_DRAFTS.map((draft) => draft.topic));
+const rows = [
+  ...TOPIC_DRAFTS.flatMap(topicBank).map(({ item, key }) => ({ item, key })),
+  ...starterBank(4).rows.filter((row) => !row.item.classification?.topics.some((topic) => written.has(topic))),
+];
+const bank = rows.map((row, index) => ({ id: `40000000-0000-4000-8000-${String(index + 1).padStart(12, '0')}`, ...row }));
 const learner = '00000000-0000-4000-8000-0000000000d1';
 const memory = createMemoryRepository({ bank, users: {} });
 memory.repository.user = (token) => Promise.resolve(token.startsWith('fixture.') ? learner : null);
@@ -58,4 +65,4 @@ Deno.serve({ hostname: '127.0.0.1', port }, async (req) => {
     return new Response(await Deno.readFile(`${dist}/index.html`), { headers: { 'Content-Type': 'text/html' } });
   }
 });
-console.log(`Schood Admission dev stack on ${origin} (password: synthetic)`);
+console.log(`Schood Marra dev stack on ${origin} (password: synthetic)`);

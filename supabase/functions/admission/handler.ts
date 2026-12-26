@@ -240,6 +240,9 @@ function revealedAnswer(key: AnswerKey): unknown {
   return key.numeric ? key.numeric.value : key.correct ?? null;
 }
 
+/** Learners write long numbers with spaces between the thousands, the way the questions show them. */
+const plainNumber = (item: Item, response: unknown) => item.type === 'numeric' && typeof response === 'string' ? response.replace(/\s/g, '') : response;
+
 export function createAdmissionHandler(repository: AdmissionRepository, allowedOrigins: string[], options: AdmissionOptions) {
   const format = options.format ?? UZ_ADMISSION_2026, taxonomy = options.taxonomy ?? UZ_MATH_TOPICS, certificate = options.certificate ?? UZ_MATH_CERTIFICATE_2026;
   const now = options.now ?? (() => new Date()), random = options.random ?? Math.random;
@@ -373,7 +376,7 @@ export function createAdmissionHandler(repository: AdmissionRepository, allowedO
 
   /** Grades one answer, records it and moves the topic's mastery (retrying on a concurrent update). */
   async function grade(user: string, input: { clientId: string; itemId: string; topic: string; mode: Mode; response: unknown; seconds: number | null; hints: number }, found: { item: Item; key: AnswerKey }) {
-    const score = scoreResponse(found.item, found.key, input.response);
+    const score = scoreResponse(found.item, found.key, plainNumber(found.item, input.response));
     const correct = score.status === 'scored' && score.score === score.max_score;
     const difficulty = DIFFICULTY_LOGIT[found.item.classification?.estimated_difficulty ?? 'medium'];
     for (let attempt = 0; ; attempt++) {
