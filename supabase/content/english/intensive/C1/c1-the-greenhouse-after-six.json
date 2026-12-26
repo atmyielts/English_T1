@@ -2,7 +2,7 @@
   "slug": "c1-the-greenhouse-after-six",
   "title": "The Greenhouse after Six",
   "level": "C1",
-  "summary": "Design a greenhouse handover that catches an overnight heating fault without treating incomplete readings as proof.\n\nReading: Rebuild the known sequence from the six o’clock closing check to the following morning using only details you can support from the written sources. Mark where the device log, manual check or spoken report provides different information. Choose and justify the two most useful unknowns for the next handover.\n\nVocabulary: Write four specific notes for a supervisor. Use four unit collocations to separate the instrument, observation, suspected cause and action. Read them back with the technical nouns blanked out and see which reader can still identify exactly what to do.",
+  "summary": "On Thursday morning, six trays of young plants in the greenhouse have wilted. A sensor was silent for part of the night, the heating stopped for eleven minutes, and one door won’t close properly. What do we really know, and what should one group write down for the next?\n\nReading: Read the report and the proposal. Write down the times from six in the evening to seven in the morning, and what is known for each. Leave a gap where nobody knows. Which two gaps would you most like to fill?\n\nVocabulary: Choose five words from the list and write a note of three sentences for the morning staff: what you checked, what you saw, and what somebody has to do next. Read it again tomorrow. Is everything still clear?",
   "documents": [
     {
       "title": "Internal incident report",

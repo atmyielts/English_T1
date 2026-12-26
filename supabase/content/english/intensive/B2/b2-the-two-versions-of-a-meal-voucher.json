@@ -1,8 +1,8 @@
 {
   "slug": "b2-the-two-versions-of-a-meal-voucher",
-  "title": "The Two Versions of a Meal Voucher",
+  "title": "One Lunch, Two Vouchers",
   "level": "B2",
-  "summary": "Design a small pilot that measures access as well as completed transactions.",
+  "summary": "A centre offered the same lunch in two ways: eighty people got a code by email, and sixty got a paper card. Now somebody has counted the meals and wants to know which way is better. Do the numbers really tell us that?",
   "documents": [
     {
       "title": "Centre memo after the pilot",
