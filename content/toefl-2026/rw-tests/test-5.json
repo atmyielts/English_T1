@@ -1,0 +1,951 @@
+{
+ "test": 5,
+ "complete_the_words": [
+  {
+   "slug": "t5-cw-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "agriculture",
+   "text": "On steep mountain slopes, heavy rain can quickly wash good soil away. To prevent this, farmers in many parts of Asia have cut the hillsides into wide, flat steps called terraces. Each step holds water long enough for rice plants to grow, and the extra water then flows gently down to the next level. Building such a landscape by hand may take several generations, and the low walls need constant repair. If people stop looking after them, a few wet seasons are enough to destroy the work of centuries."
+  },
+  {
+   "slug": "t5-cw-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "technology",
+   "text": "A smartphone screen can tell exactly where a finger is touching it. Beneath the glass lies a grid of thin, transparent lines that hold a small electric charge. Human skin conducts electricity, so when a fingertip comes close, it changes the charge at that point, and the phone calculates the position many times each second. Ordinary gloves block this effect, which explains why people often have to remove them in winter before they can answer a call."
+  },
+  {
+   "slug": "t5-cw-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "topic": "daily life",
+   "text": "My brother Karim is learning to cook. Every Sunday he chooses a new recipe and writes a list of the things he needs. We walk to the shop together, and I help him find the right rice, beans, and spices. Last week he made vegetable soup for six people. It was a little too salty, but everyone finished it and asked for more. Next time he wants to bake a pie with apples from our garden."
+  },
+  {
+   "slug": "t5-cw-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "topic": "psychology",
+   "text": "When people estimate an unknown quantity, their judgments are often distorted by whatever number they happen to encounter first. Shoppers who see a jacket reduced from three hundred dollars to ninety may consider it a bargain, although the same price would have seemed excessive if the original figure had never been displayed. Psychologists call this tendency anchoring, and it influences experienced professionals as well as beginners. Even when participants are warned in advance, the effect usually weakens only slightly, which suggests that it operates largely outside conscious control."
+  }
+ ],
+ "read_daily_life": [
+  {
+   "slug": "t5-rdl-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "notice",
+   "title": "Read a notice.",
+   "heading": "Elevator Out of Service: Linden Tower",
+   "body": "The elevator in Linden Tower will be modernized from Monday, October 6, to Friday, October 17. During these two weeks it will not run at all, not even on weekends. The stairs at both ends of the building will stay open and will be lit at night.\n\nPlease arrange any furniture deliveries for before or after these dates. If you have difficulty using the stairs, speak to Mr. Osei at the front desk by October 1. He can arrange for a helper to carry your groceries and packages to your door.",
+   "questions": [
+    {
+     "prompt": "What is the notice mainly about?",
+     "options": [
+      "The closing of the stairs during repair work",
+      "New opening hours for the front desk",
+      "A period when residents will have to use the stairs",
+      "A rule against leaving furniture in the hallways"
+     ],
+     "answer": "C",
+     "explanation": "The elevator 'will not run at all' for two weeks and the stairs will stay open, so residents will have to walk up and down (C). The stairs are not closing (A). The front desk is only where residents can find Mr. Osei (B), and furniture is mentioned because of deliveries, not hallways (D)."
+    },
+    {
+     "prompt": "Why might a resident speak to Mr. Osei?",
+     "options": [
+      "To get help bringing packages upstairs",
+      "To reserve the elevator for a delivery",
+      "To report that a light is broken",
+      "To complain about noise from the work"
+     ],
+     "answer": "A",
+     "explanation": "Mr. Osei can arrange for a helper to carry 'groceries and packages to your door', so A is correct. The elevator cannot be reserved because it will not run (B). The notice says the stairs will be lit but mentions no broken light (C), and it says nothing about noise (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t5-rdl-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "email",
+   "title": "Read an email.",
+   "email": {
+    "from": "Marek, Fine Stitch Tailors",
+    "to": "Nilufar Karimova",
+    "subject": "Your winter coat: we need your decision"
+   },
+   "body": "Hello Nilufar,\n\nWe have looked at the coat you left with us on Tuesday. We can replace the broken zipper for $22, as we agreed. However, when our tailor opened the front seam, she saw that the lining behind it is badly torn. You can still wear the coat, but loose threads from the lining could catch in the new zipper and break it.\n\nWe recommend repairing the lining at the same time. This would add $15 to your bill, and the coat would be ready on Friday instead of Thursday. If you prefer to replace only the zipper, we can do that, but our six-month guarantee would then not cover it.\n\nWe will not start until we hear from you. Please reply to this email or call before 6 p.m. today.\n\nBest regards,\nMarek",
+   "questions": [
+    {
+     "prompt": "What is the main purpose of the email?",
+     "options": [
+      "To say that a coat is ready to collect",
+      "To apologize for tearing a lining",
+      "To explain why a zipper cannot be replaced",
+      "To ask for approval of an additional repair"
+     ],
+     "answer": "D",
+     "explanation": "Marek recommends repairing the lining as well and says 'We will not start until we hear from you', so he is asking for approval (D). Nothing has been repaired yet (A). The lining was already torn when the tailor opened the seam (B). The zipper can be replaced for $22 (C)."
+    },
+    {
+     "prompt": "What will happen if Nilufar chooses to replace only the zipper?",
+     "options": [
+      "The work will take one day longer.",
+      "The new zipper will not be covered by the guarantee.",
+      "She will have to pay an extra $15.",
+      "The shop will refuse to do the work."
+     ],
+     "answer": "B",
+     "explanation": "Marek writes that in this case 'our six-month guarantee would then not cover it', so B is correct. The extra day (A) and the extra $15 (C) belong to the lining repair. He also says 'we can do that', so the shop would not refuse (D)."
+    },
+    {
+     "prompt": "What can be inferred about the problem with the lining?",
+     "options": [
+      "It was caused by the broken zipper.",
+      "It has made the coat impossible to wear.",
+      "It was not noticed until the coat was opened up.",
+      "It will cost more to repair than the zipper."
+     ],
+     "answer": "C",
+     "explanation": "The tailor saw the torn lining 'when [she] opened the front seam', after a price for the zipper alone had been agreed, so C is correct. No cause is given (A). 'You can still wear the coat' (B), and the lining costs $15, less than the $22 zipper (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t5-rdl-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "schedule",
+   "title": "Read a schedule.",
+   "heading": "Northside Swimming Pool: Weekday Hours",
+   "body": "Please bring a swimming cap. Lockers need a $1 coin. You get the coin back when you open the locker again.",
+   "table": {
+    "headers": [
+     "Time",
+     "Big Pool",
+     "Small Pool"
+    ],
+    "rows": [
+     [
+      "6:30-9:00",
+      "Adults only",
+      "Closed"
+     ],
+     [
+      "9:00-12:00",
+      "School groups",
+      "Parents with babies"
+     ],
+     [
+      "12:00-15:00",
+      "Open to everyone",
+      "Open to everyone"
+     ],
+     [
+      "15:00-18:00",
+      "Swimming lessons",
+      "Open to everyone"
+     ],
+     [
+      "18:00-21:00",
+      "Adults only",
+      "Closed"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "prompt": "When are both pools open to everyone?",
+     "options": [
+      "6:30-9:00",
+      "9:00-12:00",
+      "12:00-15:00",
+      "15:00-18:00"
+     ],
+     "answer": "C",
+     "explanation": "From 12:00 to 15:00 both columns say 'Open to everyone', so C is correct. At 6:30-9:00 the big pool is for adults and the small pool is closed (A). At 9:00-12:00 the pools are for school groups and for parents with babies (B). At 15:00-18:00 the big pool is used for lessons (D)."
+    },
+    {
+     "prompt": "What is true about the lockers?",
+     "options": [
+      "Only adults can use them.",
+      "The coin is returned after use.",
+      "They cost $1 for each hour.",
+      "Visitors must bring their own key."
+     ],
+     "answer": "B",
+     "explanation": "The schedule says 'You get the coin back when you open the locker again', so B is correct. 'Adults only' describes the pools, not the lockers (A). The $1 coin is returned, so there is no price per hour (C). Visitors must bring a cap; no key is mentioned (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t5-rdl-lower-2",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "text_messages",
+   "title": "Read a chain of text messages.",
+   "body": "",
+   "messages": [
+    {
+     "sender": "Madina",
+     "time": "17:20",
+     "text": "Are you still in town? Mom's cake is ready at the bakery on Park Street."
+    },
+    {
+     "sender": "Kamron",
+     "time": "17:22",
+     "text": "Yes, I'm buying the candles now. When does the bakery close?"
+    },
+    {
+     "sender": "Madina",
+     "time": "17:23",
+     "text": "At 6. Please go soon! I already paid for it."
+    },
+    {
+     "sender": "Kamron",
+     "time": "17:25",
+     "text": "OK, going now. Is the cake under your name?"
+    },
+    {
+     "sender": "Madina",
+     "time": "17:26",
+     "text": "No, Dad's. And don't put it on the back seat of the taxi. Last year it fell!"
+    },
+    {
+     "sender": "Kamron",
+     "time": "17:27",
+     "text": "Haha, I remember. This time I'll hold it myself."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What does Madina want Kamron to do?",
+     "options": [
+      "Bake a cake at home",
+      "Pay for some candles",
+      "Take their mother to town",
+      "Collect a cake from a shop"
+     ],
+     "answer": "D",
+     "explanation": "Madina says the cake 'is ready at the bakery' and tells Kamron to 'go soon', so she wants him to collect it (D). The bakery made the cake (A). Kamron was already buying candles (B), and nobody mentions taking their mother anywhere (C)."
+    },
+    {
+     "prompt": "Why should Kamron hurry?",
+     "options": [
+      "The bakery closes at 6.",
+      "His taxi is waiting outside.",
+      "The cake is not paid for yet.",
+      "The candles are almost sold out."
+     ],
+     "answer": "A",
+     "explanation": "The bakery closes 'At 6' and it is already 17:23, so A is correct. No taxi is waiting in the messages (B). Madina 'already paid' for the cake (C), and nothing is said about how many candles are left (D)."
+    },
+    {
+     "prompt": "What happened to the cake last year?",
+     "options": [
+      "It was too small.",
+      "It was ordered too late.",
+      "It fell inside a car.",
+      "It had the wrong name on it."
+     ],
+     "answer": "C",
+     "explanation": "Madina says not to put the cake on the back seat of the taxi because 'Last year it fell', so it fell inside a car (C). Its size (A) and the time of the order (B) are not mentioned. The name is only the name the order is under (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t5-rdl-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "social_post",
+   "title": "Read a social media post.",
+   "heading": "Paper Lantern Books",
+   "body": "So the rumors are true: after eleven years on Mill Lane, we're packing up. Before anyone panics, we are NOT closing for good! The building is being turned into offices and our lease is up in June, so we've found a new home two streets away on Harbor Road. It's half the size, which means a painful amount of weeding out between now and then.\n\nThat's where you come in. From this Saturday, anything with a yellow sticker goes for whatever you think it's worth. Yes, really. The signed first editions are coming with us, so don't even ask Theo. Our Thursday story hour will take a breather in June and pick up again once the new shelves are in place.",
+   "questions": [
+    {
+     "prompt": "What does 'weeding out' most likely refer to in the post?",
+     "options": [
+      "Repairing the old bookshelves",
+      "Getting rid of part of the stock",
+      "Tidying the garden behind the shop",
+      "Choosing between two new locations"
+     ],
+     "answer": "B",
+     "explanation": "The new shop is 'half the size', so the shop has to reduce the number of books it owns, which is why it is selling some cheaply (B). The shelves in the post are new ones, not repairs (A). There is no garden (C), and the new location has already been found (D)."
+    },
+    {
+     "prompt": "What can be inferred about the books with yellow stickers?",
+     "options": [
+      "They include the signed first editions.",
+      "They have been set aside for Theo.",
+      "They will be moved to Harbor Road.",
+      "Buyers decide how much to pay for them."
+     ],
+     "answer": "D",
+     "explanation": "These books go 'for whatever you think [they are] worth', so the buyer sets the price (D). The signed first editions are not for sale: they are 'coming with us' (A). Theo is someone customers might ask, not the owner of the books (B). The shop is selling these books so that it does not have to move them (C)."
+    }
+   ]
+  },
+  {
+   "slug": "t5-rdl-upper-2",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "web_page",
+   "title": "Read a web page.",
+   "heading": "Coastline Rail: Changing or Returning a Ticket",
+   "body": "Can I change the time of my journey?\nFlexible tickets may be changed at any time before departure. Saver tickets may be changed once only, no later than 24 hours before departure. If the new train is more expensive, you pay the difference; if it is cheaper, the difference is not returned.\n\nCan I get my money back?\nFlexible tickets are fully refundable before departure. Saver tickets are not refundable, except when Coastline Rail cancels the train or it departs more than 60 minutes late and you decide not to travel.\n\nWhat if I miss my train?\nA Flexible ticket remains valid on any later train the same day. A Saver ticket loses its value, unless you missed the train because another Coastline service arrived late. In that case, our staff will place you on the next train with free seats.",
+   "questions": [
+    {
+     "prompt": "Two days before departure, a passenger moves a Saver ticket to a cheaper train for the first time. What will happen?",
+     "options": [
+      "The passenger will receive the price difference.",
+      "The change will be refused.",
+      "The change will be made, but no money will be returned.",
+      "The ticket will become fully refundable."
+     ],
+     "answer": "C",
+     "explanation": "A Saver ticket may be changed once, at least 24 hours before departure, so this change is allowed; but if the new train is cheaper, 'the difference is not returned' (C). That rules out A and B. Only Flexible tickets are fully refundable, and changing a Saver ticket does not turn it into one (D)."
+    },
+    {
+     "prompt": "In which situation could a Saver passenger get a refund?",
+     "options": [
+      "The train departs 75 minutes late, and the passenger stays home.",
+      "The passenger oversleeps and reaches the station after the train has left.",
+      "The passenger cancels the trip a full week in advance.",
+      "The train departs on time but arrives over an hour late."
+     ],
+     "answer": "A",
+     "explanation": "Saver tickets are refundable if the train 'departs more than 60 minutes late and you decide not to travel', which matches A. A passenger who misses the train through his or her own fault loses the value of the ticket (B). Cancelling early does not make a Saver ticket refundable (C), and the rule concerns a late departure, not a late arrival (D)."
+    },
+    {
+     "prompt": "A Saver passenger misses a train because another company's bus was late. What can be inferred?",
+     "options": [
+      "Staff will offer a seat on the next train.",
+      "The passenger will have to buy a new ticket.",
+      "The old ticket can be used until midnight.",
+      "Both companies will share the cost."
+     ],
+     "answer": "B",
+     "explanation": "The exception applies only when 'another Coastline service arrived late'. A bus run by a different company does not count, so the Saver ticket 'loses its value' and a new one is needed (B). The offer of a later seat covers only Coastline delays (A). Use on later trains the same day is for Flexible tickets (C), and sharing costs is never mentioned (D)."
+    }
+   ]
+  }
+ ],
+ "read_academic_passage": [
+  {
+   "slug": "t5-ap-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "subject": "earth science",
+   "title": "Why Some Volcanoes Explode",
+   "text": "Volcanic eruptions can look like two entirely different events. On the island of Hawaii, streams of lava often flow down gentle slopes so slowly that people can walk away from them. When Mount St. Helens in the northwestern United States erupted in 1980, however, it blew off the top of the mountain and sent ash over a wide area. The difference begins underground, in the chemistry of the melted rock known as magma.\n\nMagma contains dissolved gases, mainly water vapor and carbon dioxide. While it is deep below the surface, great pressure keeps these gases in the liquid. As the magma rises, the pressure drops and bubbles form, much as they do when a bottle of soda is opened. What happens next depends on how easily the bubbles can escape. Magma that is low in silica is runny, so gas passes through it and leaves quietly. Magma rich in silica is thick and sticky. Bubbles become trapped, pressure builds, and the mixture may finally burst apart into ash and broken rock.\n\nThe same property helps to determine a volcano's shape. Runny lava spreads far before it cools, and over a long time it forms a broad mountain with gentle sides. Thick lava piles up close to the opening, so volcanoes that produce it tend to be steep. A steep outline is therefore a useful, though not perfect, warning sign.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 2, why do bubbles form in rising magma?",
+     "options": [
+      "The magma becomes hotter.",
+      "Silica enters it from the surrounding rock.",
+      "The pressure on it decreases.",
+      "It mixes with water at the surface."
+     ],
+     "answer": "C",
+     "skill": "factual",
+     "explanation": "Paragraph 2 says that as magma rises, 'the pressure drops and bubbles form', so C is correct. The passage does not say that the magma gets hotter (A) or picks up silica on its way (B). The water vapor is already dissolved in the magma; it does not come from the surface (D)."
+    },
+    {
+     "prompt": "The word 'determine' in the passage is closest in meaning to",
+     "options": [
+      "decide",
+      "discover",
+      "measure",
+      "improve"
+     ],
+     "answer": "A",
+     "skill": "vocabulary",
+     "explanation": "The thickness of the lava 'helps to determine a volcano's shape', meaning it decides, or controls, what shape forms, so A is correct. 'Discover' (B) and 'measure' (C) are things a person does when studying a shape, and nothing says the shape becomes better (D)."
+    },
+    {
+     "prompt": "What can be inferred about the magma that erupted at Mount St. Helens in 1980?",
+     "options": [
+      "It contained no carbon dioxide.",
+      "It was richer in silica than typical Hawaiian magma.",
+      "It flowed a long way before it cooled.",
+      "It lost most of its gas before reaching the surface."
+     ],
+     "answer": "B",
+     "skill": "inference",
+     "explanation": "The 1980 eruption was explosive, and paragraph 2 explains that explosions come from thick magma rich in silica, while quiet flows like those in Hawaii come from runny magma low in silica, so B is correct. Explosive magma contains gas (A), traps that gas instead of losing it (D), and does not flow far (C)."
+    },
+    {
+     "prompt": "Why does the author mention a bottle of soda?",
+     "options": [
+      "To give an example of a liquid rich in silica",
+      "To show that volcanic gases are harmless",
+      "To suggest that magma cools as it rises",
+      "To compare a familiar event with what happens in magma"
+     ],
+     "answer": "D",
+     "skill": "purpose",
+     "explanation": "Opening a bottle lowers the pressure and lets bubbles form, 'much as' happens in rising magma, so the author uses a familiar event to explain an unfamiliar one (D). Nothing is said about silica in soda (A), about whether the gases are harmless (B), or about cooling (C)."
+    },
+    {
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How the thickness of magma affects volcanoes",
+      "How scientists predict the date of an eruption",
+      "Why Hawaii has more volcanoes than other places",
+      "How a mountain recovered after a major eruption"
+     ],
+     "answer": "A",
+     "skill": "main_idea",
+     "explanation": "The passage explains how thick or runny magma leads to explosive or quiet eruptions and to steep or gentle mountains, so A is correct. A 'warning sign' is mentioned, but not the prediction of dates (B). The number of volcanoes in Hawaii (C) and recovery after 1980 (D) are not discussed."
+    }
+   ]
+  },
+  {
+   "slug": "t5-ap-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "subject": "engineering",
+   "title": "The Bridge That Wobbled",
+   "text": "In June 2000, a new footbridge opened across the River Thames in London. The Millennium Bridge was long, thin, and beautiful, and about 90,000 people walked across it on the first day. Then something strange happened. The bridge began to move slowly from side to side. It was not going to fall, but some people had to hold the rails or stop walking. Two days later, the bridge was closed.\n\nEngineers studied the problem and found that the walkers themselves were part of it. At first, the bridge moved only a little. When the ground moves under us, we naturally change our steps to keep our balance, just as we do on a boat. On the bridge, many people changed their steps to keep their balance. Each step pushed the bridge a little to the side, and together these small pushes made it move more. Then even more people had to walk in this way.\n\nTo solve the problem, the engineers did not ask people to walk differently. Instead, they added dampers under the bridge. A damper takes in the energy of movement, a little like the parts that make a car ride smoothly on a bad road. The bridge opened again in 2002, and the strange movement was gone. Today, engineers think carefully about walkers when they design new footbridges.",
+   "questions": [
+    {
+     "prompt": "Why was the bridge closed two days after it opened?",
+     "options": [
+      "Too few people used it.",
+      "It moved from side to side.",
+      "One of its rails was broken.",
+      "Its dampers did not work."
+     ],
+     "answer": "B",
+     "skill": "factual",
+     "explanation": "Paragraph 1 says the bridge 'began to move slowly from side to side' and was then closed, so B is correct. About 90,000 people used it on the first day (A). People held the rails, but no rail broke (C). The dampers were added later to fix the problem (D)."
+    },
+    {
+     "prompt": "The word 'strange' in the passage is closest in meaning to",
+     "options": [
+      "dangerous",
+      "wonderful",
+      "sudden",
+      "unusual"
+     ],
+     "answer": "D",
+     "skill": "vocabulary",
+     "explanation": "Something 'strange' is something people do not expect, so 'unusual' (D) is correct. The passage says the bridge 'was not going to fall', so the word does not mean dangerous (A). It was a problem, not something wonderful (B), and the bridge moved 'slowly', not suddenly (C)."
+    },
+    {
+     "prompt": "In 2000, what would probably have happened if only five people had crossed the bridge?",
+     "options": [
+      "The bridge would have moved very little.",
+      "The five people would have lost their balance.",
+      "The bridge would have closed on the first day.",
+      "The five people would have walked faster."
+     ],
+     "answer": "A",
+     "skill": "inference",
+     "explanation": "Paragraph 2 explains that the movement grew because the small pushes of 'many people' were added together. Five people would push much less, so the bridge would hardly move (A). Without strong movement, people would not lose their balance (B) and the bridge would not need to close (C). Walking speed is not discussed (D)."
+    },
+    {
+     "prompt": "Why does the author mention a boat in paragraph 2?",
+     "options": [
+      "To explain how people crossed the river before 2000",
+      "To describe the shape of the new bridge",
+      "To give an example of walking on a moving surface",
+      "To suggest that boats are safer than bridges"
+     ],
+     "answer": "C",
+     "skill": "purpose",
+     "explanation": "The author says we change our steps when the ground moves, 'just as we do on a boat', so the boat is a familiar example of a moving surface (C). The passage does not discuss earlier ways to cross the river (A), compare the bridge's shape to a boat (B), or compare safety (D)."
+    },
+    {
+     "prompt": "How does paragraph 3 relate to paragraph 2?",
+     "options": [
+      "It gives a second cause of the problem in paragraph 2.",
+      "It explains how the problem in paragraph 2 was solved.",
+      "It says that the explanation in paragraph 2 was wrong.",
+      "It describes the same problem on a different bridge."
+     ],
+     "answer": "B",
+     "skill": "relationship",
+     "explanation": "Paragraph 2 explains why the bridge moved, and paragraph 3 begins 'To solve the problem' and describes the dampers, so B is correct. It gives no new cause (A), does not disagree with paragraph 2 (C), and is still about the Millennium Bridge (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t5-ap-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "subject": "social history",
+   "title": "Business over Coffee",
+   "text": "The first coffeehouse in London opened in 1652, and within half a century the city had hundreds. For the price of a penny, a customer could drink a cup of coffee, read the newspapers lying on the tables, and join whatever conversation was in progress. Later writers have often portrayed these rooms as remarkably open places in which a shopkeeper might debate with a lord.\n\nTheir economic influence is easier to demonstrate than their social openness. In an era when reliable news traveled slowly, gathering people with a common trade under one roof made information cheaper to obtain. Particular coffeehouses therefore became associated with particular occupations. Sailors, merchants, and shipowners met at the establishment of Edward Lloyd, who supplied his customers with shipping news; the insurance market that grew out of those meetings still bears his name. Dealers in company shares, similarly, favored Jonathan's, where their trading laid the foundations of what eventually became the London Stock Exchange.\n\nHistorians nevertheless advise caution. Women rarely attended as customers, though some ran such businesses, and regulars could make an unfamiliar visitor feel thoroughly unwelcome without any written rule. During the eighteenth century, moreover, many prosperous customers withdrew into private clubs, where admission could be controlled. The penny at the door, it seems, admitted people to the room more readily than to the circle around the table.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 2, why did people of the same trade gather in one coffeehouse?",
+     "options": [
+      "Owners charged them less than other customers.",
+      "City rules divided coffeehouses by occupation.",
+      "Newspapers could be read nowhere else.",
+      "It reduced the cost of finding useful news."
+     ],
+     "answer": "D",
+     "skill": "factual",
+     "explanation": "Paragraph 2 says that bringing people with a common trade together 'made information cheaper to obtain', so D is correct. Everyone paid a penny; no discount is mentioned (A). The link between trades and coffeehouses developed naturally, not by regulation (B), and the passage does not claim that newspapers were unavailable elsewhere (C)."
+    },
+    {
+     "prompt": "The word 'bears' in the passage is closest in meaning to",
+     "options": [
+      "tolerates",
+      "carries",
+      "supports",
+      "conceals"
+     ],
+     "answer": "B",
+     "skill": "vocabulary",
+     "explanation": "The insurance market 'still bears his name', meaning that it carries, or is known by, the name Lloyd (B). 'Tolerates' (A) and 'supports' (C) are other senses of 'bear' that do not fit a name, and a name that is concealed (D) would be the opposite of what is meant."
+    },
+    {
+     "prompt": "What does the author imply about the picture of coffeehouses that later writers have given?",
+     "options": [
+      "It is more generous than the evidence allows.",
+      "It was first created by Edward Lloyd.",
+      "It is accurate only for the eighteenth century.",
+      "It has been confirmed by business records."
+     ],
+     "answer": "A",
+     "skill": "inference",
+     "explanation": "Later writers described 'remarkably open places', but the author says openness is harder to demonstrate and lists limits on it in paragraph 3, so the picture is too generous (A). Lloyd owned a coffeehouse and did not create the picture (B). In the eighteenth century coffeehouses became less mixed, not more (C), and the economic evidence concerns business, not openness (D)."
+    },
+    {
+     "prompt": "Why does the author mention private clubs?",
+     "options": [
+      "To explain how the trade in shares began",
+      "To show that coffee had become unaffordable",
+      "To support the claim that openness had limits",
+      "To identify places where women were welcome"
+     ],
+     "answer": "C",
+     "skill": "purpose",
+     "explanation": "Prosperous customers moved to clubs 'where admission could be controlled', which supports the paragraph's warning against exaggerating how open this world was (C). Share dealing is linked to Jonathan's, not to clubs (A). The price of coffee is not given as a reason (B), and the clubs are not said to have welcomed women (D)."
+    },
+    {
+     "prompt": "Which statement best expresses the idea of the final sentence?",
+     "options": [
+      "Regular customers refused to pay the entrance fee.",
+      "Coffeehouses earned little money from new visitors.",
+      "The entrance fee was too high for most Londoners.",
+      "Paying to enter did not guarantee being accepted."
+     ],
+     "answer": "D",
+     "skill": "main_idea",
+     "explanation": "A penny let a person into 'the room' but not so easily into 'the circle around the table', meaning that anyone could enter but not everyone was accepted (D). The sentence is not about regulars avoiding the fee (A) or about profits (B), and it presents the penny as an easy way in, not as a barrier (C)."
+    }
+   ]
+  }
+ ],
+ "build_sentence": [
+  {
+   "slug": "t5-bs-1",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Where did you leave my umbrella?",
+   "frame": [
+    "I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "door."
+   ],
+   "answer": [
+    "left",
+    "it",
+    "next to",
+    "the",
+    "kitchen"
+   ],
+   "tiles": [
+    "next to",
+    "kitchen",
+    "left",
+    "the",
+    "it"
+   ]
+  },
+  {
+   "slug": "t5-bs-2",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "What time does your train get in tomorrow?",
+   "frame": [
+    "It",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "evening."
+   ],
+   "answer": [
+    "should",
+    "arrive",
+    "around",
+    "seven",
+    "in",
+    "the"
+   ],
+   "tiles": [
+    "seven",
+    "the",
+    "arrive",
+    "in",
+    "should",
+    "around"
+   ]
+  },
+  {
+   "slug": "t5-bs-3",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Why are you carrying two coats?",
+   "frame": [
+    "One of",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "sister."
+   ],
+   "answer": [
+    "them",
+    "belongs",
+    "to",
+    "my",
+    "little"
+   ],
+   "tiles": [
+    "to",
+    "little",
+    "them",
+    "my",
+    "belongs"
+   ]
+  },
+  {
+   "slug": "t5-bs-4",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Have you chosen a topic for your presentation?",
+   "frame": [
+    "I still can't",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "on."
+   ],
+   "answer": [
+    "decide",
+    "which",
+    "of",
+    "the two",
+    "to",
+    "focus"
+   ],
+   "tiles": [
+    "the two",
+    "focusing",
+    "which",
+    "to",
+    "decide",
+    "focus",
+    "of"
+   ]
+  },
+  {
+   "slug": "t5-bs-5",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Is the ice rink open this week?",
+   "frame": [
+    "No, it",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "Monday."
+   ],
+   "answer": [
+    "has",
+    "been",
+    "closed",
+    "for repairs",
+    "since"
+   ],
+   "tiles": [
+    "since",
+    "closed",
+    "was",
+    "has",
+    "for repairs",
+    "been"
+   ]
+  },
+  {
+   "slug": "t5-bs-6",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "How did you like the documentary?",
+   "frame": [
+    "It was",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "imagined."
+   ],
+   "answer": [
+    "much",
+    "more",
+    "interesting",
+    "than",
+    "I",
+    "had"
+   ],
+   "tiles": [
+    "had",
+    "interesting",
+    "interested",
+    "than",
+    "much",
+    "I",
+    "more"
+   ]
+  },
+  {
+   "slug": "t5-bs-7",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Who repaired your guitar in the end?",
+   "frame": [
+    "A friend",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "did it for free."
+   ],
+   "answer": [
+    "whose",
+    "brother",
+    "works",
+    "at",
+    "the music",
+    "shop"
+   ],
+   "tiles": [
+    "works",
+    "shop",
+    "who",
+    "the music",
+    "whose",
+    "at",
+    "brother"
+   ]
+  },
+  {
+   "slug": "t5-bs-8",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Did Marta end up taking the job in Seoul?",
+   "frame": [
+    "She",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "closer to home."
+   ],
+   "answer": [
+    "would",
+    "have",
+    "taken",
+    "it",
+    "had",
+    "the office",
+    "been"
+   ],
+   "tiles": [
+    "been",
+    "taken",
+    "had",
+    "it",
+    "would",
+    "the office",
+    "have"
+   ]
+  },
+  {
+   "slug": "t5-bs-9",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "What did the landlord say about the broken heater?",
+   "frame": [
+    "He promised",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "weekend."
+   ],
+   "answer": [
+    "that",
+    "it",
+    "would",
+    "be",
+    "replaced",
+    "before",
+    "the"
+   ],
+   "tiles": [
+    "be",
+    "before",
+    "replacing",
+    "it",
+    "the",
+    "would",
+    "that",
+    "replaced"
+   ]
+  },
+  {
+   "slug": "t5-bs-10",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Was the exam as bad as everyone said?",
+   "frame": [
+    "Not at all; only",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "trouble."
+   ],
+   "answer": [
+    "one",
+    "of",
+    "the",
+    "questions",
+    "gave",
+    "me",
+    "any"
+   ],
+   "tiles": [
+    "gave",
+    "questions",
+    "any",
+    "give",
+    "of",
+    "one",
+    "me",
+    "the"
+   ]
+  }
+ ],
+ "write_email": [
+  {
+   "slug": "t5-email-1",
+   "use": "test",
+   "scenario": "Since the new timetable started on Monday, bus 14 has reached the stop near your college at 8:35 instead of 8:20. Your first class begins at 8:30, so you have been late every day this week. Many other students have the same problem. Write to Helen Marsh, who plans the timetables at the bus company.",
+   "to": "Helen Marsh",
+   "to_address": "h.marsh@citybuses.example",
+   "subject": "New timetable for bus 14",
+   "goals": [
+    "Describe the problem with the new timetable.",
+    "Explain how it is affecting you and other students.",
+    "Suggest a change to the timetable."
+   ],
+   "review": {
+    "model_response": "Dear Ms. Marsh,\n\nI take bus 14 from Garden Street to the Technical College every weekday. Until last week it reached the college at 8:20. Under the new timetable it arrives at 8:35, but our first class starts at 8:30. The bus before it leaves Garden Street more than an hour earlier.\n\nI have been late every day this week, and I am not the only one. This morning I counted twenty-three students running from the stop to the main entrance. Our teachers have been patient so far, but from Monday three late arrivals will count as one absence.\n\nWould it be possible for this bus to leave ten minutes earlier on weekdays? We would then arrive at 8:25, which is just enough time to walk to class. If that is difficult to arrange, one extra bus between the two would also help us a great deal.\n\nThank you for considering this.\n\nYours sincerely,\nAziza Rahimova",
+    "annotations": [
+     {
+      "excerpt": "Under the new timetable it arrives at 8:35, but our first class starts at 8:30.",
+      "point": "Problem made clear with facts",
+      "note": "Two times placed side by side show the problem in one sentence. The reader does not have to work out why the change matters."
+     },
+     {
+      "excerpt": "This morning I counted twenty-three students running from the stop to the main entrance.",
+      "point": "Evidence about other people",
+      "note": "The task asks about other students too. A real number and a small scene are more convincing than \"many students are unhappy\"."
+     },
+     {
+      "excerpt": "If that is difficult to arrange, one extra bus between the two would also help us a great deal.",
+      "point": "Second option, politely worded",
+      "note": "The writer first makes one exact request and then offers another possibility. The tone stays respectful toward someone the student has never met."
+     }
+    ]
+   }
+  }
+ ],
+ "write_academic_discussion": [
+  {
+   "slug": "t5-disc-1",
+   "use": "test",
+   "course": "economics",
+   "professor": {
+    "name": "Professor Tanaka",
+    "text": "We have been discussing how people pay for everyday goods. In many cities, a growing number of cafes, buses, and shops accept only cards or phone payments and turn away customers who offer cash. Business owners say that this saves time, reduces mistakes, and means that no money has to be counted or guarded at night. Critics answer that some people, for different reasons, still depend on coins and notes. In your opinion, should businesses be allowed to refuse cash? Why or why not?"
+   },
+   "students": [
+    {
+     "name": "Mateo",
+     "text": "I think each business should decide for itself. I worked in a small cafe last summer, and we spent half an hour every night counting coins and looking for missing change. When the owner stopped taking cash, we went home earlier and the line moved faster. Customers who dislike it can go next door."
+    },
+    {
+     "name": "Ingrid",
+     "text": "That sounds easy until next door does the same thing. My grandfather does not use a smartphone, and my little brother is too young for a bank card, but both of them need to take the bus. A payment system should work for everybody, not only for the customers who are convenient to serve."
+    }
+   ],
+   "review": {
+    "model_response": "I believe the answer should depend on what a business sells. A cafe that refuses cash is a small inconvenience, and Mateo's story shows that the time saved is real. If I cannot pay for a coffee there, I lose nothing important. Buses, pharmacies, and food shops are different, because people cannot simply decide to do without them. There, I agree with Ingrid that everyone must be able to pay. I would also add a practical reason that nobody has mentioned: machines fail. Last winter the electricity went off in my district for an evening, and the only shop that could still sell bread and candles was the one with a cash box. A city in which nobody accepts notes has no plan for a night like that. So I would let cafes choose, but I would require essential services to keep accepting cash.",
+    "annotations": [
+     {
+      "excerpt": "I believe the answer should depend on what a business sells.",
+      "point": "Clear position with its own idea",
+      "note": "The first sentence answers the question and draws a line that neither student drew. The reader knows at once how the post will be organized."
+     },
+     {
+      "excerpt": "There, I agree with Ingrid that everyone must be able to pay.",
+      "point": "Real reply to a classmate",
+      "note": "The writer accepts Ingrid's point, but only for essential services. This joins the discussion without copying her sentences."
+     },
+     {
+      "excerpt": "Last winter the electricity went off in my district for an evening, and the only shop that could still sell bread and candles was the one with a cash box.",
+      "point": "Concrete support",
+      "note": "A short, specific example supports the claim that machines fail. It is much stronger than a general statement such as \"technology is not always reliable\"."
+     }
+    ]
+   }
+  }
+ ]
+}

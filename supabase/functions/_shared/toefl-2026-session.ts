@@ -94,9 +94,11 @@ export const computeToefl2026Session = async (
   }
 
   const allowed = Array.isArray(input.sessionMetadata.allowed_section_ids) && input.sessionMetadata.allowed_section_ids.length > 0;
-  const mode = String(input.experienceMetadata.catalog ?? "") === "practice_bank_2026"
+  const catalog = String(input.experienceMetadata.catalog ?? "");
+  // A Reading and Writing test gives a band for each of its skills, but no overall score.
+  const mode = catalog === "practice_bank_2026"
     ? "practice"
-    : allowed
+    : allowed || catalog === "reading_writing_test"
       ? "section"
       : "full_test";
 

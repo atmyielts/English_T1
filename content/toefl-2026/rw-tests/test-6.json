@@ -1,0 +1,952 @@
+{
+ "test": 6,
+ "complete_the_words": [
+  {
+   "slug": "t6-cw-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "zoology",
+   "text": "Many people think that a camel stores water in its hump. In fact, the hump is made mostly of fat, which the animal can use for energy when food is hard to find. Camels survive in dry places for other reasons. They lose very little water when they breathe, and their body temperature can rise by several degrees during the day, so they do not need to sweat much. When water is finally available, a thirsty camel can drink a hundred liters in a short time."
+  },
+  {
+   "slug": "t6-cw-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "architecture",
+   "text": "Before the elevator became common, few buildings had more than six floors. Tenants did not want to climb so many stairs, and the rooms at the top were usually the cheapest in the building. In 1854, an American inventor named Elisha Otis showed the public a device that stopped an elevator from falling if its rope broke. Passengers slowly began to trust the machines, architects designed much taller buildings, and the upper floors, with their light and quiet, became the most expensive ones."
+  },
+  {
+   "slug": "t6-cw-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "topic": "neighbors",
+   "text": "Our neighbor has a big brown dog called Bruno. Every morning he waits at the gate and looks for the school bus. When the children get off the bus in the afternoon, he runs to meet them and carries a small ball in his mouth. He is very strong, but he is always gentle with little children. In winter he likes to sleep near the kitchen door, because the floor there is warm and he can smell the food."
+  },
+  {
+   "slug": "t6-cw-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "topic": "statistics",
+   "text": "People often claim that the music of earlier decades was better than the music of today. The comparison is misleading, because the songs we still hear from the past have already been filtered by time. Countless mediocre recordings were released in every period, but radio stations gradually stopped playing them, and listeners forgot that they existed. Current music, in contrast, reaches us without any such selection. Statisticians describe this error as survivorship bias: conclusions are drawn only from the cases that happened to remain visible."
+  }
+ ],
+ "read_daily_life": [
+  {
+   "slug": "t6-rdl-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "advertisement",
+   "title": "Read an advertisement.",
+   "heading": "Weekend Help Wanted: Polar Bear Ice Cream",
+   "body": "Our stand in Lakeside Park is looking for two people to serve customers on Saturdays and Sundays from May to August. You can choose the early shift (11:00-17:00) or the late one (14:00-20:00). Experience isn't necessary, because we will train you for one paid day before the season starts. You do need to be at least 16 and able to stay friendly when the line is long.\n\nWe pay $9 an hour, and every shift ends with a free ice cream. Please don't send us a resume. Just come to the stand on Saturday, April 20, any time before noon, and talk to Greta for five minutes.",
+   "questions": [
+    {
+     "prompt": "What is true about the people who get the job?",
+     "options": [
+      "They must have served customers before.",
+      "They will work both shifts each day.",
+      "They will be paid for a day of training.",
+      "They will receive a free lunch every day."
+     ],
+     "answer": "C",
+     "explanation": "The advertisement promises to 'train you for one paid day', so C is correct. It says that experience 'isn't necessary' (A). Workers can choose the early shift or the late one (B), and the free item is an ice cream at the end of the shift, not lunch (D)."
+    },
+    {
+     "prompt": "How should people apply for the job?",
+     "options": [
+      "By going to the stand in person",
+      "By sending a resume to Greta",
+      "By calling the stand before noon",
+      "By completing an online form"
+     ],
+     "answer": "A",
+     "explanation": "People should 'come to the stand on Saturday, April 20' and talk to Greta, so A is correct. The advertisement asks them not to send a resume (B). 'Before noon' is the time to visit, not to call (C), and no online form is mentioned (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t6-rdl-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "email",
+   "title": "Read an email.",
+   "email": {
+    "from": "Rosa Delgado, Hillside Guesthouse",
+    "to": "Ismail Demir",
+    "subject": "Your arrival on Friday"
+   },
+   "body": "Dear Mr. Demir,\n\nThank you for telling us that your flight lands at 10 p.m. on Friday. Our reception closes at nine, so you will find your key in the small gray box to the left of the front door. The code is 4170, and the same key opens the front door.\n\nWe have also moved you from Room 2 to Room 8. A school group has just booked the whole ground floor, and we think you will sleep better upstairs. The price stays the same, although Room 8 is larger and has a balcony.\n\nBreakfast is served from 7:30 to 10:00. You mentioned a meeting at 8:00 on Saturday. If you like, I can leave a breakfast bag outside your door; just answer this email by Friday noon.\n\nSafe travels,\nRosa Delgado",
+   "questions": [
+    {
+     "prompt": "Why will Mr. Demir have to take his key from a box?",
+     "options": [
+      "His room will not be ready on time.",
+      "Reception will be closed when he arrives.",
+      "He asked not to meet the other guests.",
+      "The staff will be busy with a school group."
+     ],
+     "answer": "B",
+     "explanation": "His flight lands at 10 p.m. and 'reception closes at nine', so nobody will be there to give him the key (B). Nothing suggests that the room will not be ready (A). He makes no request about other guests (C), and the school group explains the change of room, not the box (D)."
+    },
+    {
+     "prompt": "What should Mr. Demir do if he wants an early breakfast on Saturday?",
+     "options": [
+      "Come downstairs at 7:30",
+      "Leave a note outside his door",
+      "Call reception on Friday night",
+      "Reply to the email before Friday noon"
+     ],
+     "answer": "D",
+     "explanation": "Rosa can leave a breakfast bag at his door if he answers 'this email by Friday noon', so D is correct. Coming down at 7:30 is the normal breakfast time, and he did not need an email for that (A). The bag, not a note, would be left outside his door (B), and reception closes at nine on Friday (C)."
+    },
+    {
+     "prompt": "What can be inferred about Room 2?",
+     "options": [
+      "It is on the ground floor.",
+      "It is larger than Room 8.",
+      "It has its own balcony.",
+      "It is being repaired."
+     ],
+     "answer": "A",
+     "explanation": "Mr. Demir was moved out of Room 2 because a school group booked 'the whole ground floor', and he will now sleep upstairs, so Room 2 must be on the ground floor (A). Room 8 is the larger room (B) and the one with the balcony (C). The reason for the change is the school group, not repairs (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t6-rdl-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "receipt",
+   "title": "Read a receipt.",
+   "heading": "Harbor Cinema: Receipt",
+   "body": "Film: The Lost Lighthouse\nDate: 9 September    Time: 18:45    Screen: 4\nSeats: F7, F8, F9\nPaid by: cash\nShow this receipt at the parking desk to get two hours of free parking.",
+   "table": {
+    "headers": [
+     "Item",
+     "Qty",
+     "Price"
+    ],
+    "rows": [
+     [
+      "Adult ticket",
+      "1",
+      "$9.00"
+     ],
+     [
+      "Student tickets",
+      "2",
+      "$12.00"
+     ],
+     [
+      "Large popcorn",
+      "1",
+      "$5.50"
+     ],
+     [
+      "Bottles of water",
+      "3",
+      "$4.50"
+     ],
+     [
+      "Total",
+      "",
+      "$31.00"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "prompt": "How much did each student ticket cost?",
+     "options": [
+      "$4.50",
+      "$6.00",
+      "$9.00",
+      "$12.00"
+     ],
+     "answer": "B",
+     "explanation": "Two student tickets cost $12.00 together, so each one cost $6.00 (B). $4.50 is the price of the water (A), $9.00 is the price of the adult ticket (C), and $12.00 is the price of both student tickets (D)."
+    },
+    {
+     "prompt": "What can the customers do with the receipt?",
+     "options": [
+      "Change their seats",
+      "Get a free drink",
+      "See another film",
+      "Park for free for two hours"
+     ],
+     "answer": "D",
+     "explanation": "The receipt says to show it at the parking desk 'to get two hours of free parking', so D is correct. Changing seats (A) and seeing another film (C) are not mentioned, and the customers paid $4.50 for their water (B)."
+    }
+   ]
+  },
+  {
+   "slug": "t6-rdl-lower-2",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "notice",
+   "title": "Read a notice.",
+   "heading": "Lost Cat: Have You Seen Pepper?",
+   "body": "Our cat Pepper has been missing since Sunday night. She is small and gray, and she has one white foot. She is wearing a green collar, but our phone number is not on it.\n\nPepper is afraid of strangers, so please don't try to catch her. If you see her, call us, and we will come right away. She loves to sleep under cars, so please look under yours before you drive.\n\nThank you!\nThe Morales family, 18 Rose Street\n555-0119",
+   "questions": [
+    {
+     "prompt": "What does Pepper look like?",
+     "options": [
+      "She is large and gray.",
+      "She is white with one gray foot.",
+      "She is gray with one white foot.",
+      "She is small and green."
+     ],
+     "answer": "C",
+     "explanation": "The notice says she is 'small and gray, and she has one white foot', so C is correct. She is not large (A), and B changes the two colors around. Green is the color of her collar (D)."
+    },
+    {
+     "prompt": "What should people do if they see Pepper?",
+     "options": [
+      "Call the family",
+      "Catch her quickly",
+      "Give her some food",
+      "Take her to Rose Street"
+     ],
+     "answer": "A",
+     "explanation": "The notice says 'If you see her, call us', so A is correct. It asks people not to catch her because she is afraid of strangers (B), so they should not try to carry her to Rose Street either (D). Food is not mentioned (C)."
+    },
+    {
+     "prompt": "Why should drivers look under their cars?",
+     "options": [
+      "Pepper may have lost her collar there.",
+      "Pepper may be asleep there.",
+      "The family may have left food there.",
+      "The street may be dirty there."
+     ],
+     "answer": "B",
+     "explanation": "The family writes that Pepper 'loves to sleep under cars', so she could be there when somebody wants to drive (B). The notice says she is wearing her collar (A), and it does not mention food (C) or a dirty street (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t6-rdl-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "text_messages",
+   "title": "Read a chain of text messages.",
+   "body": "",
+   "messages": [
+    {
+     "sender": "Noor",
+     "time": "19:02",
+     "text": "Just opened the electricity bill. Are you sitting down?"
+    },
+    {
+     "sender": "Felix",
+     "time": "19:04",
+     "text": "Oh no. How bad?"
+    },
+    {
+     "sender": "Noor",
+     "time": "19:05",
+     "text": "Nearly double last month's. And before you say it, no, it isn't my hair dryer."
+    },
+    {
+     "sender": "Felix",
+     "time": "19:07",
+     "text": "I wasn't going to say a word! It's that old heater in the hall. The thing eats electricity."
+    },
+    {
+     "sender": "Noor",
+     "time": "19:08",
+     "text": "Then let's bite the bullet and get a new one. My cousin swears by hers."
+    },
+    {
+     "sender": "Felix",
+     "time": "19:10",
+     "text": "Could it wait till the 15th? I'm a bit stretched until I get paid."
+    },
+    {
+     "sender": "Noor",
+     "time": "19:11",
+     "text": "It's freezing in here! I'll cover it tomorrow and you can settle up with me then."
+    },
+    {
+     "sender": "Felix",
+     "time": "19:12",
+     "text": "Deal. You pick the color."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why does Noor ask, 'Are you sitting down?'",
+     "options": [
+      "To check whether Felix has come home",
+      "To suggest that Felix needs a rest",
+      "To invite Felix to eat with her",
+      "To prepare Felix for unwelcome news"
+     ],
+     "answer": "D",
+     "explanation": "People say this before giving surprising or bad news, and Noor then reveals that the bill has nearly doubled, so D is correct. Felix's answer, 'Oh no. How bad?', shows that he understands it this way and not as a question about where he is (A), about rest (B), or about a meal (C)."
+    },
+    {
+     "prompt": "What will most likely happen next?",
+     "options": [
+      "Noor will buy a heater, and Felix will repay his part later.",
+      "Noor's cousin will sell them her old heater.",
+      "They will turn the heating off until the 15th.",
+      "Felix will pay the whole electricity bill."
+     ],
+     "answer": "A",
+     "explanation": "Noor says 'I'll cover it tomorrow and you can settle up with me then', meaning she will pay for the new heater now and Felix will give her his part after he is paid (A). The cousin only recommends her own heater (B). Noor does not want to wait because it is 'freezing' (C). Nobody says who will pay the bill (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t6-rdl-upper-2",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "web_page",
+   "title": "Read a web page.",
+   "heading": "Meridian Air: What Can I Take on Board?",
+   "body": "Small bag\nEvery passenger may bring one small bag free of charge. It must fit under the seat in front of you.\n\nCabin suitcase\nOne suitcase of up to 10 kg may be added for $18 when you book, or for $25 later in our app until two hours before departure. At the gate the price is $45, and the suitcase will travel in the hold.\n\nAirport shopping\nItems bought after security must fit inside your small bag or cabin suitcase. If they do not, our staff will charge for them as a suitcase added at the gate.\n\nMusical instruments\nAn instrument within the size and weight limits for a cabin suitcase may be brought instead of one, at the same price. Larger instruments need a seat of their own, which can be booked only by phone.",
+   "questions": [
+    {
+     "prompt": "A passenger adds a cabin suitcase in the app on the day before the flight. How much does it cost?",
+     "options": [
+      "Nothing",
+      "$18",
+      "$25",
+      "$45"
+     ],
+     "answer": "C",
+     "explanation": "A suitcase added after booking, 'in our app until two hours before departure', costs $25 (C). Only the small bag is free (A). $18 is the price at the time of booking (B), and $45 is the price at the gate (D)."
+    },
+    {
+     "prompt": "What happens to a suitcase that is paid for at the gate?",
+     "options": [
+      "It has to stay at the airport.",
+      "It does not travel in the cabin.",
+      "It must be placed under a seat.",
+      "It is charged for by the kilogram."
+     ],
+     "answer": "B",
+     "explanation": "At the gate the suitcase costs $45 and 'will travel in the hold', so it is not taken into the cabin (B). It still flies with the passenger (A). The space under the seat is for the small bag (C), and the price at the gate is a fixed $45 (D)."
+    },
+    {
+     "prompt": "A passenger has only one small bag, which is already full, and buys a large box of sweets after security. What will most likely happen?",
+     "options": [
+      "The box will be refused at the gate.",
+      "The box will be carried free of charge.",
+      "The passenger will have to call the airline.",
+      "The passenger will have to pay for the box."
+     ],
+     "answer": "D",
+     "explanation": "Shopping that does not fit inside the passenger's bag is charged 'as a suitcase added at the gate', so the passenger will have to pay (D). The rule describes a charge, not a refusal (A) or free transport (B). Calling the airline is necessary only for the seat of a large instrument (C)."
+    }
+   ]
+  }
+ ],
+ "read_academic_passage": [
+  {
+   "slug": "t6-ap-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "subject": "history of technology",
+   "title": "How a Breath of Air Changed Glass",
+   "text": "For more than a thousand years, glass vessels were a luxury. Craftsmen in Egypt and Mesopotamia usually made a small bottle by shaping a core of clay and other materials on the end of a metal rod and covering it with hot, soft glass. After the glass had cooled, the core had to be scraped out piece by piece. The method was slow, and most of the objects it produced were tiny containers for perfumes and oils.\n\nIn the first century BCE, workers near the eastern coast of the Mediterranean discovered something far quicker. If they gathered melted glass on the end of a tube and blew into it, the glass swelled like a balloon. A vessel could now be shaped in minutes, and its walls could be thin and light. Later, workers also blew glass into molds, which allowed them to repeat the same shape again and again.\n\nThe Roman Empire helped the technique to travel. Its roads and ports carried both finished goods and skilled workers, and workshops appeared as far away as the Rhine. Prices fell sharply. The geographer Strabo, who lived at about this time, reported that in Rome a glass drinking cup could be bought for a copper coin. Within a few generations, a material once reserved for the wealthy had become part of ordinary meals.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 1, what had to be done after the glass cooled?",
+     "options": [
+      "The inner core had to be removed.",
+      "The bottle had to be filled with oil.",
+      "The metal rod had to be melted.",
+      "The surface had to be heated again."
+     ],
+     "answer": "A",
+     "skill": "factual",
+     "explanation": "Paragraph 1 says that 'the core had to be scraped out piece by piece' after cooling, so A is correct. Oil was what many finished bottles were used for, not a step in making them (B). The rod was not melted (C), and no second heating is described (D)."
+    },
+    {
+     "prompt": "The word 'swelled' in the passage is closest in meaning to",
+     "options": [
+      "cracked",
+      "expanded",
+      "cooled",
+      "floated"
+     ],
+     "answer": "B",
+     "skill": "vocabulary",
+     "explanation": "The glass 'swelled like a balloon' when air was blown into it, so it grew larger, or expanded (B). It did not crack (A), because a useful vessel was the result. The blowing was done while the glass was hot (C). A balloon may float, but the comparison here is about how it fills with air (D)."
+    },
+    {
+     "prompt": "What can be inferred about glass vessels made before the first century BCE?",
+     "options": [
+      "Most of them were used at meals.",
+      "Most of them were made in Rome.",
+      "They were often repeated in exactly the same shape.",
+      "Most people could not afford them."
+     ],
+     "answer": "D",
+     "skill": "inference",
+     "explanation": "Paragraph 1 calls glass vessels 'a luxury' and paragraph 3 says the material was 'once reserved for the wealthy', so most people could not afford them (D). Everyday use at meals came later (A). The early makers named were in Egypt and Mesopotamia (B), and repeating a shape became possible with molds (C)."
+    },
+    {
+     "prompt": "Why does the author mention Strabo?",
+     "options": [
+      "To show who first brought glass to Rome",
+      "To compare Roman coins with those used in Egypt",
+      "To give evidence that glass had become cheap",
+      "To explain how drinking cups were shaped"
+     ],
+     "answer": "C",
+     "skill": "purpose",
+     "explanation": "Just after stating that 'Prices fell sharply', the author gives Strabo's report that a cup cost a copper coin, so it serves as evidence of low prices (C). Strabo is not said to have brought glass to Rome (A). Egyptian coins (B) and the shaping of cups (D) are not part of his report."
+    },
+    {
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Roman roads were built to carry fragile goods.",
+      "Glass was first used for perfumes and oils.",
+      "Glassmaking stayed the same for a thousand years.",
+      "A new method made glass an everyday material."
+     ],
+     "answer": "D",
+     "skill": "main_idea",
+     "explanation": "The passage moves from slow, costly glassmaking to blowing and then to cheap cups for ordinary people, so this idea covers the whole text (D). The roads helped the technique to spread but were not built for glass (A). Perfume bottles are only a detail (B), and the passage is about a great change, not about glassmaking staying the same (C)."
+    }
+   ]
+  },
+  {
+   "slug": "t6-ap-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "subject": "geography",
+   "title": "Why Greenland Looks So Big",
+   "text": "Look at a map of the world and find Greenland and Africa. On many maps, they seem to be about the same size. In fact, Africa is about fourteen times larger. The map is not the result of a careless mistake. It shows a problem that every mapmaker has.\n\nThe Earth is round, but a map is flat. Imagine that you take the skin off an orange and try to press it flat on a table. It will tear or stretch. In the same way, a flat map of the whole world must change something: the shapes of places, their sizes, or the distances between them.\n\nIn 1569, Gerardus Mercator made a world map that was very useful for sailors. On his map, a straight line between two ports showed one compass direction. A sailor could follow that direction for the whole trip. However, to make this work, Mercator had to stretch the places near the top and bottom of the map. Countries near the middle, such as Kenya and Indonesia, kept almost their true size, but Greenland became huge. The map is still a good tool for finding directions. It is not a good tool for comparing the sizes of countries.",
+   "questions": [
+    {
+     "prompt": "Why was Mercator's map useful to sailors?",
+     "options": [
+      "It showed the true size of every country.",
+      "It helped them follow one direction.",
+      "It was small enough to carry on a ship.",
+      "It showed which ports were safe."
+     ],
+     "answer": "B",
+     "skill": "factual",
+     "explanation": "Paragraph 3 says a straight line on the map 'showed one compass direction' that a sailor could follow 'for the whole trip', so B is correct. The map does not show true sizes (A). The passage says nothing about how big the paper map was (C) or about safe ports (D)."
+    },
+    {
+     "prompt": "The word 'tear' in the passage is closest in meaning to",
+     "options": [
+      "break apart",
+      "cry",
+      "dry out",
+      "roll up"
+     ],
+     "answer": "A",
+     "skill": "vocabulary",
+     "explanation": "When you press a round orange skin flat, it breaks into pieces at the edges, so 'tear' means 'break apart' (A). 'Cry' is connected with the other word 'tear', the drop of water from an eye (B). The skin may dry out (C) or roll up (D) later, but pressing it flat does not cause this."
+    },
+    {
+     "prompt": "Which place would look much larger than it really is on Mercator's map?",
+     "options": [
+      "An island near the middle of the map",
+      "A city in Kenya",
+      "A country near the top of the map",
+      "A port in Indonesia"
+     ],
+     "answer": "C",
+     "skill": "inference",
+     "explanation": "Mercator had to stretch 'the places near the top and bottom of the map', so a country near the top would look too large (C). Places near the middle (A), such as Kenya (B) and Indonesia (D), 'kept almost their true size'."
+    },
+    {
+     "prompt": "Why does the author talk about the skin of an orange?",
+     "options": [
+      "To explain what sailors ate on long trips",
+      "To show that the Earth is not quite round",
+      "To describe how the color of old maps changes",
+      "To help readers see why flat maps change things"
+     ],
+     "answer": "D",
+     "skill": "purpose",
+     "explanation": "The orange skin tears or stretches when it is pressed flat, and 'In the same way' a flat map must change something, so the example makes the problem easy to picture (D). Food for sailors (A) and the color of maps (C) are not discussed, and the author simply says that the Earth is round (B)."
+    },
+    {
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How sailors learned to use a compass",
+      "Why a flat map cannot show everything correctly",
+      "How Mercator traveled around the world",
+      "Why Greenland is larger than most other countries"
+     ],
+     "answer": "B",
+     "skill": "main_idea",
+     "explanation": "The passage explains that turning a round Earth into a flat map always changes something, and Mercator's map is the main example, so B is correct. Learning to use a compass (A) and travels by Mercator (C) are not described. Greenland is an example of a place that only looks huge (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t6-ap-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "subject": "biology",
+   "title": "Learning to Sing",
+   "text": "A young white-crowned sparrow does not hatch knowing the song of its species. During a sensitive period that lasts roughly from the tenth to the fiftieth day of life, it memorizes the songs of adult males nearby. Only months later does it begin to produce soft, disorganized sounds of its own, which it gradually refines until they match what it heard. The process depends on hearing at both stages: a bird must listen first to a model and afterward to itself.\n\nExperiments in which young sparrows were raised out of earshot of adults clarified what is inherited and what is acquired. Such birds eventually sang, but their songs were abnormal, preserving only a rough outline of the usual pattern. When recordings of several species were played to them during the sensitive period, however, they tended to learn from their own kind and disregard the others. Evidently, the young sparrow is not a blank tape; it inherits a bias about what deserves to be copied.\n\nBecause songs are passed from one generation to the next, small copying differences can accumulate, and populations only a few kilometers apart may sing recognizably different dialects. Not every species works this way. The eastern phoebe, for instance, develops a normal song even if it has never heard one. Learning, it appears, is one evolutionary route to a song rather than the only one.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 1, what does a young sparrow do during the sensitive period?",
+     "options": [
+      "It practices soft, disorganized sounds.",
+      "It compares its own song with those of adults.",
+      "It stores songs without yet producing them.",
+      "It teaches itself to recognize other species."
+     ],
+     "answer": "C",
+     "skill": "factual",
+     "explanation": "During this period the bird 'memorizes the songs of adult males nearby', and 'Only months later' does it make sounds of its own, so C is correct. Practice (A) and comparing its own sounds with the memorized model (B) belong to the later stage. Paragraph 1 does not mention other species (D)."
+    },
+    {
+     "prompt": "The word 'disregard' in the passage is closest in meaning to",
+     "options": [
+      "ignore",
+      "confuse",
+      "fear",
+      "imitate"
+     ],
+     "answer": "A",
+     "skill": "vocabulary",
+     "explanation": "The birds learned from their own kind but paid no attention to the songs of other species, so 'ignore' (A) is correct. 'Imitate' (D) is the opposite of what they did with those songs, and nothing suggests that they mixed the songs up (B) or were frightened by them (C)."
+    },
+    {
+     "prompt": "What can be inferred about the eastern phoebe?",
+     "options": [
+      "It learns its song later in life than the white-crowned sparrow.",
+      "Copying differences are unlikely to give it local dialects.",
+      "It sings only when adults of its species are nearby.",
+      "It can acquire the songs of several other species."
+     ],
+     "answer": "B",
+     "skill": "inference",
+     "explanation": "Dialects arise 'Because songs are passed from one generation to the next' with small copying differences. The phoebe sings normally without ever hearing a song, so it does not copy, and dialects should not arise in this way (B). It does not learn its song at all, early or late (A) or from others (D), and it needs no adults nearby (C)."
+    },
+    {
+     "prompt": "Why does the author say that the young sparrow is 'not a blank tape'?",
+     "options": [
+      "To criticize the use of sound recordings in experiments",
+      "To suggest that it cannot store unfamiliar sounds",
+      "To deny that experience shapes the final song",
+      "To stress that it is born with certain preferences"
+     ],
+     "answer": "D",
+     "skill": "purpose",
+     "explanation": "The sentence continues 'it inherits a bias about what deserves to be copied', so the image stresses an inborn preference (D). The author relies on the recordings and does not criticize them (A). The bird does store new songs (B), and birds raised without a model sing abnormally, so experience clearly matters (C)."
+    },
+    {
+     "prompt": "How does paragraph 2 relate to paragraph 1?",
+     "options": [
+      "It presents a species that contradicts paragraph 1.",
+      "It describes the stage that follows those in paragraph 1.",
+      "It separates inborn from learned parts of the process.",
+      "It replaces the account in paragraph 1 with a newer one."
+     ],
+     "answer": "C",
+     "skill": "relationship",
+     "explanation": "Paragraph 1 describes how the song develops, and paragraph 2 uses experiments that 'clarified what is inherited and what is acquired', so C is correct. The species is the same; the phoebe appears only in paragraph 3 (A). No later stage is described (B), and the experiments add to the account without replacing it (D)."
+    }
+   ]
+  }
+ ],
+ "build_sentence": [
+  {
+   "slug": "t6-bs-1",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Why are you taking a photo of the parking lot?",
+   "frame": [
+    "So that I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "car."
+   ],
+   "answer": [
+    "can",
+    "remember",
+    "where",
+    "I parked",
+    "my"
+   ],
+   "tiles": [
+    "where",
+    "my",
+    "can",
+    "I parked",
+    "remember"
+   ]
+  },
+  {
+   "slug": "t6-bs-2",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "How long have you been playing the violin?",
+   "frame": [
+    "I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "ago."
+   ],
+   "answer": [
+    "started",
+    "learning",
+    "it",
+    "about eighteen",
+    "months"
+   ],
+   "tiles": [
+    "about eighteen",
+    "it",
+    "started",
+    "months",
+    "learning"
+   ]
+  },
+  {
+   "slug": "t6-bs-3",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Would you like some more soup?",
+   "frame": [
+    "No, thanks, I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "already."
+   ],
+   "answer": [
+    "have",
+    "had",
+    "more",
+    "than",
+    "enough"
+   ],
+   "tiles": [
+    "than",
+    "had",
+    "enough",
+    "have",
+    "more"
+   ]
+  },
+  {
+   "slug": "t6-bs-4",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Why did you buy your plane ticket so early?",
+   "frame": [
+    "The longer",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "gets."
+   ],
+   "answer": [
+    "you",
+    "wait,",
+    "the",
+    "more",
+    "expensive",
+    "it"
+   ],
+   "tiles": [
+    "expensive",
+    "the",
+    "most",
+    "wait,",
+    "it",
+    "you",
+    "more"
+   ]
+  },
+  {
+   "slug": "t6-bs-5",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Why isn't the projector working?",
+   "frame": [
+    "Somebody",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "in."
+   ],
+   "answer": [
+    "must",
+    "have",
+    "forgotten",
+    "to",
+    "plug",
+    "it"
+   ],
+   "tiles": [
+    "to",
+    "forgot",
+    "have",
+    "it",
+    "must",
+    "plug",
+    "forgotten"
+   ]
+  },
+  {
+   "slug": "t6-bs-6",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Can I move this suitcase?",
+   "frame": [
+    "Not yet. Its owner",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "it."
+   ],
+   "answer": [
+    "asked",
+    "me",
+    "to",
+    "keep",
+    "an eye",
+    "on"
+   ],
+   "tiles": [
+    "keep",
+    "on",
+    "asked",
+    "keeping",
+    "an eye",
+    "me",
+    "to"
+   ]
+  },
+  {
+   "slug": "t6-bs-7",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Which of these phones would you recommend for reading?",
+   "frame": [
+    "I'd go for",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "screen."
+   ],
+   "answer": [
+    "the one",
+    "that",
+    "has",
+    "the",
+    "clearest"
+   ],
+   "tiles": [
+    "has",
+    "clearest",
+    "have",
+    "the one",
+    "the",
+    "that"
+   ]
+  },
+  {
+   "slug": "t6-bs-8",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Did you find out when the museum will open again?",
+   "frame": [
+    "No, nobody could tell us",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "closed."
+   ],
+   "answer": [
+    "how long",
+    "the museum",
+    "was",
+    "going",
+    "to",
+    "stay"
+   ],
+   "tiles": [
+    "going",
+    "was",
+    "stay",
+    "did",
+    "how long",
+    "to",
+    "the museum"
+   ]
+  },
+  {
+   "slug": "t6-bs-9",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Was the new store busy on its opening day?",
+   "frame": [
+    "Hardly",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "in."
+   ],
+   "answer": [
+    "had",
+    "the doors",
+    "opened",
+    "when",
+    "people",
+    "started",
+    "rushing"
+   ],
+   "tiles": [
+    "people",
+    "opened",
+    "then",
+    "rushing",
+    "had",
+    "when",
+    "the doors",
+    "started"
+   ]
+  },
+  {
+   "slug": "t6-bs-10",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Your new roommate doesn't talk much, does he?",
+   "frame": [
+    "No, he seems to be",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "himself."
+   ],
+   "answer": [
+    "the",
+    "kind",
+    "of person",
+    "who",
+    "keeps",
+    "to"
+   ],
+   "tiles": [
+    "who",
+    "to",
+    "kind",
+    "keeps",
+    "the",
+    "of person"
+   ]
+  }
+ ],
+ "write_email": [
+  {
+   "slug": "t6-email-1",
+   "use": "test",
+   "scenario": "Last spring your former chemistry teacher wrote a letter of recommendation for you. You have now been offered a place in a science program at a university abroad. The teacher still runs the after-school science club that you used to attend.",
+   "to": "Robert Ellison",
+   "to_address": "r.ellison@school.example",
+   "subject": "Good news and thank you",
+   "goals": [
+    "Tell your teacher the news and thank him.",
+    "Explain how something you learned from him helped you.",
+    "Offer to do something for the science club."
+   ],
+   "review": {
+    "model_response": "Dear Mr. Ellison,\n\nI have some wonderful news: I have been offered a place in the environmental science program at a university in Finland, and I start in September. Thank you for the letter you wrote last spring. I know you did it during your busiest month.\n\nWhat helped me most, though, was something from your lessons. You never let us write \"it didn't work\" in a lab report; we had to say what we would change next time. In my interview I was asked about a project that had failed, and I talked for five minutes about our terrible homemade battery. The interviewer laughed, but she also wrote a lot down.\n\nI would like to do something in return. I am free every Wednesday until the end of July, so I could help the club build its water filters or answer questions about applying abroad. Would either of these be useful?\n\nBest wishes,\nSardor",
+    "annotations": [
+     {
+      "excerpt": "I have been offered a place in the environmental science program at a university in Finland, and I start in September.",
+      "point": "News stated early",
+      "note": "The reader learns the main news in the first sentence, with the subject, place, and start date. There is no long introduction before it."
+     },
+     {
+      "excerpt": "You never let us write \"it didn't work\" in a lab report; we had to say what we would change next time.",
+      "point": "Personal, specific detail",
+      "note": "One real habit from the lessons is far more convincing than \"you taught me a lot\". It also prepares the story about the interview."
+     },
+     {
+      "excerpt": "I am free every Wednesday until the end of July, so I could help the club build its water filters or answer questions about applying abroad.",
+      "point": "Offer the reader can act on",
+      "note": "The writer names a day, a period, and two tasks, so the teacher can simply choose one. \"Could\" keeps the offer polite."
+     }
+    ]
+   }
+  }
+ ],
+ "write_academic_discussion": [
+  {
+   "slug": "t6-disc-1",
+   "use": "test",
+   "course": "engineering and society",
+   "professor": {
+    "name": "Dr. Haugen",
+    "text": "Many modern products, from headphones to washing machines, are difficult or impossible to repair. Parts are glued together, and replacing one can cost almost as much as buying a new machine. Some people believe that companies should be required to design products that owners can open and fix, and to sell spare parts for many years. Others warn that such rules would make products heavier, more expensive, and slower to improve. What is your opinion? Should companies have to make their products easy to repair? Explain your view."
+   },
+   "students": [
+    {
+     "name": "Omar",
+     "text": "Yes, they should. My washing machine stopped last year because of one small plastic part, but the company only sold it as part of a complete motor. I ended up throwing away a machine that was in perfect condition otherwise. That is a waste of money for me and a waste of material for everybody."
+    },
+    {
+     "name": "Beatriz",
+     "text": "I am not convinced. I chose my phone because it is thin and survives a fall into water, and that is only possible because it is sealed. Most people never open their devices anyway. If customers really wanted products they could repair, companies would already be competing to sell them."
+    }
+   ],
+   "review": {
+    "model_response": "I support a rule, but it should be about information, not about design. Beatriz makes a fair point: a sealed phone survives water, and I would not want a law that forbids that. What bothers me is that buyers cannot see the difference before they pay. When my mother chose a kettle, two models looked identical, and nothing on the box told her that only one of them could be opened. If every product had to show a simple repair score and the price of its three most common spare parts, people like Omar could avoid a machine whose smallest part is sold only with the motor. Companies would remain free to make sealed products, but they would have to admit it. I suspect many of them would then improve their designs without being ordered to, because nobody wants the lowest score on the shelf.",
+    "annotations": [
+     {
+      "excerpt": "I support a rule, but it should be about information, not about design.",
+      "point": "Precise position",
+      "note": "The writer does not stop at \"yes\" or \"no\" but says exactly what kind of rule is needed. This gives the post an idea that neither student has offered."
+     },
+     {
+      "excerpt": "Beatriz makes a fair point: a sealed phone survives water, and I would not want a law that forbids that.",
+      "point": "Fair use of the other side",
+      "note": "Accepting the strongest part of the opposite view makes the writer sound thoughtful and explains why the rule is limited."
+     },
+     {
+      "excerpt": "If every product had to show a simple repair score and the price of its three most common spare parts, people like Omar could avoid a machine whose smallest part is sold only with the motor.",
+      "point": "Complex sentence under control",
+      "note": "A conditional clause and a \"whose\" clause connect the proposal to Omar's problem in one clear sentence. This range of grammar supports a high score."
+     }
+    ]
+   }
+  }
+ ]
+}
