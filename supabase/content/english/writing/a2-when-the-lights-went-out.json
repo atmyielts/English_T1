@@ -1,0 +1,87 @@
+{
+  "item": {
+    "slug": "a2-when-the-lights-went-out",
+    "title": "When the Lights Went Out",
+    "level": "A2",
+    "prompt_text": "A website for English learners is collecting short stories. Your story must begin with this sentence: ‘It was my sister's birthday, and suddenly all the lights went out.’ Say where you were, say what people did, describe one problem and how you solved it, and give the story an ending.",
+    "genre": "story",
+    "audience": "Readers of a website for English learners",
+    "target_grammar": "Past simple and past continuous: we were singing when…",
+    "target_structure": "First sentence + where we were + the problem + what we did + the end",
+    "target_vocabulary": [
+      "dark",
+      "candle",
+      "torch",
+      "neighbour",
+      "cake",
+      "laugh",
+      "light",
+      "suddenly"
+    ],
+    "expected_length_min": 75,
+    "expected_length_max": 110,
+    "checklist": [
+      {
+        "point": "Begin with the sentence from the task",
+        "keywords": [
+          "lights went out"
+        ]
+      },
+      {
+        "point": "Say where you were and who was there",
+        "keywords": [
+          "at home",
+          "in the kitchen",
+          "in our flat",
+          "living room",
+          "guests",
+          "friends",
+          "family",
+          "grandmother",
+          "restaurant",
+          "cousins"
+        ]
+      },
+      {
+        "point": "Describe one problem",
+        "keywords": [
+          "dark",
+          "couldn't",
+          "could not",
+          "nobody",
+          "problem",
+          "can't see",
+          "no light"
+        ]
+      },
+      {
+        "point": "Say how you solved it",
+        "keywords": [
+          "candle",
+          "torch",
+          "phone",
+          "neighbour",
+          "found",
+          "idea",
+          "used"
+        ]
+      },
+      {
+        "point": "Give the story an ending",
+        "keywords": [
+          "in the end",
+          "at last",
+          "finally",
+          "came back",
+          "when the lights",
+          "best birthday"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 397
+  },
+  "children": []
+}

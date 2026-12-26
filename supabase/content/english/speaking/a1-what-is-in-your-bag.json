@@ -1,0 +1,76 @@
+{
+  "item": {
+    "slug": "a1-what-is-in-your-bag",
+    "title": "What Is in Your Bag?",
+    "level": "A1",
+    "prompt_text": "Describe the bag you use every day. Say what colour and size it is, name four things in it, say one thing that isn't in it today, and say which thing is the most important for you.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 45,
+    "target_grammar": "there is / there are; some and any",
+    "fluency_objective": "Name the things in groups with 'and', then stop. Don't pause after every word.",
+    "pronunciation_objective": "Say 'there are some' as one smooth group, with a short, weak 'some'.",
+    "target_vocabulary": [
+      "my bag is",
+      "there is",
+      "there are some",
+      "a bottle of water",
+      "keys",
+      "there aren't any",
+      "very important"
+    ],
+    "cues": [
+      {
+        "text": "the colour and size",
+        "keywords": [
+          "green",
+          "black",
+          "blue",
+          "brown",
+          "red",
+          "grey",
+          "white",
+          "big",
+          "small"
+        ]
+      },
+      {
+        "text": "things in the bag",
+        "keywords": [
+          "there is",
+          "there's",
+          "there are",
+          "notebook",
+          "pen",
+          "water",
+          "keys",
+          "wallet",
+          "phone",
+          "books"
+        ]
+      },
+      {
+        "text": "one thing that isn't there",
+        "keywords": [
+          "aren't any",
+          "isn't any",
+          "there isn't",
+          "isn't in",
+          "there is no",
+          "there are no",
+          "don't have"
+        ]
+      },
+      {
+        "text": "the most important thing",
+        "keywords": [
+          "important"
+        ]
+      }
+    ],
+    "model_opening": "My bag is dark green, and it isn't very big.",
+    "model_answer": "My bag is dark green, and it isn't very big. I carry it on my back. There is a notebook, and there are some pens in a yellow case. There is a bottle of water, and there are my keys, with a little wooden fish on them. There's also half a biscuit. That's for later! There aren't any books today because it's Saturday. My keys are very important. My parents work late, and I open the door at home.",
+    "sort_order": 412
+  },
+  "children": []
+}

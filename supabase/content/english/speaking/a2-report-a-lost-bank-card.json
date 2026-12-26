@@ -1,0 +1,77 @@
+{
+  "item": {
+    "slug": "a2-report-a-lost-bank-card",
+    "title": "Report a Lost Bank Card",
+    "level": "A2",
+    "prompt_text": "You can't find your bank card. Call the bank. Say what happened, when and where you last used the card, ask them to stop the card, ask how to get a new one, and check one payment you don't remember.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 60,
+    "target_grammar": "past simple with time phrases: I last used it…; indirect request: I'd like to…, please",
+    "fluency_objective": "Say the most important thing in the first two sentences. The bank must act quickly.",
+    "pronunciation_objective": "Stress the action word: 'Please BLOCK my card', 'I didn't MAKE that payment'.",
+    "target_vocabulary": [
+      "I've lost my card",
+      "I last used it",
+      "block my card",
+      "a new card",
+      "how long does it take",
+      "I don't remember",
+      "check my account"
+    ],
+    "cues": [
+      {
+        "text": "what happened",
+        "keywords": [
+          "lost",
+          "can't find",
+          "didn't find",
+          "wasn't in"
+        ]
+      },
+      {
+        "text": "when and where you last used it",
+        "keywords": [
+          "last used",
+          "yesterday",
+          "supermarket",
+          "shop",
+          "i paid",
+          "this morning",
+          "cash machine"
+        ]
+      },
+      {
+        "text": "stopping the card",
+        "keywords": [
+          "block",
+          "stop my card",
+          "stop the card",
+          "cancel"
+        ]
+      },
+      {
+        "text": "getting a new card",
+        "keywords": [
+          "new card",
+          "new one",
+          "how long"
+        ]
+      },
+      {
+        "text": "the payment you don't remember",
+        "keywords": [
+          "payment",
+          "don't remember",
+          "don't know",
+          "didn't buy",
+          "didn't make"
+        ]
+      }
+    ],
+    "model_opening": "Hello. I've lost my card. Can you block my card now, please?",
+    "model_answer": "Hello. I've lost my card. Can you block my card now, please? I last used it yesterday at about six, in a supermarket near my house. I paid for some milk and bread. This morning I wanted to buy a coffee, and it wasn't in my wallet. I looked in my coat and in the car, but I didn't find it. Thank you. And how can I get a new card? How long does it take? Five days? OK. One more thing, please. I opened the app to check my account, and there's a payment for last night at ten. I don't remember that. I was at home then. Could you look at it?",
+    "sort_order": 413
+  },
+  "children": []
+}

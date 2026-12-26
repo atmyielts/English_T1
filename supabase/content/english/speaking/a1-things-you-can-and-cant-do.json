@@ -1,0 +1,59 @@
+{
+  "item": {
+    "slug": "a1-things-you-can-and-cant-do",
+    "title": "Things You Can and Can't Do",
+    "level": "A1",
+    "prompt_text": "You are in a new class and everybody says what they can do. Say two things you can do well, one thing you can't do, and one thing you want to learn. Then ask your classmates one question.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 40,
+    "target_grammar": "can / can't + verb; want to + verb",
+    "fluency_objective": "Give one small extra fact after each 'I can' sentence, so it isn't only a list.",
+    "pronunciation_objective": "Say 'can' short and weak in 'I can swim', but say 'can't' long and strong in 'I can't drive'.",
+    "target_vocabulary": [
+      "I can",
+      "very well",
+      "a little",
+      "I can't",
+      "I want to learn",
+      "it's difficult",
+      "can you"
+    ],
+    "cues": [
+      {
+        "text": "two things you can do",
+        "keywords": [
+          "i can"
+        ]
+      },
+      {
+        "text": "one thing you can't do",
+        "keywords": [
+          "can't",
+          "cannot",
+          "can not"
+        ]
+      },
+      {
+        "text": "one thing you want to learn",
+        "keywords": [
+          "want to learn",
+          "want to"
+        ]
+      },
+      {
+        "text": "a question for your classmates",
+        "keywords": [
+          "can you",
+          "what about you",
+          "do you",
+          "and you"
+        ]
+      }
+    ],
+    "model_opening": "Hi, everyone. I'm Sardor. I can cook, and I can make very good soup.",
+    "model_answer": "Hi, everyone. I'm Sardor. I can cook, and I can make very good soup. My sister asks for it every week! I can speak Russian very well, and I can speak a little Korean. But I can't swim. I know, it's strange, because my house is near a lake. I want to learn this summer. It's difficult for me because I'm afraid of deep water. What about you? Can you swim?",
+    "sort_order": 406
+  },
+  "children": []
+}

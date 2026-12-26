@@ -1,0 +1,74 @@
+{
+  "item": {
+    "slug": "c1-explain-two-short-jobs-in-an-interview",
+    "title": "Interview: Two Short Jobs in One Year",
+    "level": "C1",
+    "prompt_text": "You are at a final interview. The interviewer looks at your CV and says: 'You left two jobs within a year. Why should I believe you'll stay here?' Answer honestly without criticising your former employers. Explain each departure, say what you misjudged, show what you have learned about the work that suits you, and turn the answer into evidence that you've chosen this job carefully.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 140,
+    "target_grammar": "past perfect and past modals for reflection: I should have asked, I hadn't realised; emphatic do: I do think…",
+    "fluency_objective": "Answer the hardest part of the question first. Don't make the interviewer ask it twice.",
+    "pronunciation_objective": "Avoid rushing the uncomfortable facts: give each departure its own calm sentence with a clear falling tone.",
+    "target_vocabulary": [
+      "I'd be asking the same",
+      "in fairness",
+      "I hadn't realised",
+      "I should have asked",
+      "a poor fit",
+      "with hindsight",
+      "that's precisely why"
+    ],
+    "cues": [
+      {
+        "text": "why you left each job",
+        "keywords": [
+          "ended",
+          "left after",
+          "closed",
+          "i left",
+          "because the",
+          "contract"
+        ]
+      },
+      {
+        "text": "what you misjudged",
+        "keywords": [
+          "mistake was mine",
+          "hadn't realised",
+          "hadn't realized",
+          "should have asked",
+          "misjudged",
+          "poor fit"
+        ]
+      },
+      {
+        "text": "what you have learned about yourself",
+        "keywords": [
+          "taught me",
+          "learned",
+          "learnt",
+          "hindsight",
+          "i need",
+          "at my best",
+          "suits me"
+        ]
+      },
+      {
+        "text": "why this job is a careful choice",
+        "keywords": [
+          "that's precisely why",
+          "this time",
+          "i asked to",
+          "i've checked",
+          "i've spoken",
+          "carefully"
+        ]
+      }
+    ],
+    "model_opening": "I'd be asking the same question in your chair, so let me take them one at a time.",
+    "model_answer": "I'd be asking the same question in your chair, so let me take them one at a time. The first job, at the logistics company, ended after five months because the office closed. They moved the whole team to another city, and they did offer me a place, which was generous, but my father was recovering from an operation and I couldn't go. That one I'd do again. The second is less flattering. I joined a sales agency, and I left after four months, and in fairness to them, the mistake was mine. I'd been told the role was 'client-facing analysis', and I hadn't realised that meant nine calls a day and an hour of analysis on Friday. I should have asked what a normal Tuesday looked like. I didn't, because I'd been out of work for six weeks and I wanted it to be the right job. It was a poor fit, and once I knew, I told my manager early, finished the project I was on, and helped to train the person who replaced me. She still writes to me with questions. With hindsight, those four months taught me something useful about myself. I do like working with people, but I need to have something worth telling them. I'm at my best when I've had a morning with the numbers and then have to explain them to somebody who's in a hurry. That's precisely why I've been a bit of a nuisance to you. You may have noticed that I asked to meet two people from the team before today, and I asked Olga what she'd done the day before, hour by hour. It sounded like this job. I can't promise you what I'll want in ten years, and I'd be suspicious of anyone who did. What I can tell you is that this time I've checked, and I'm not here because I was in a rush.",
+    "sort_order": 447
+  },
+  "children": []
+}

@@ -1,0 +1,83 @@
+{
+  "item": {
+    "slug": "b2-essay-a-trial-week-at-work",
+    "title": "Essay: A Trial Week Instead of an Interview",
+    "level": "B2",
+    "prompt_text": "Write an essay for your writing tutor on this topic:\n\nSome companies have stopped choosing new staff through interviews. Instead, they ask candidates to work for a trial week and then decide. Do the advantages of this method outweigh the disadvantages?\n\nSay what you think and support it with reasons and with examples from work or study.",
+    "genre": "essay",
+    "audience": "Your writing tutor",
+    "target_grammar": "Concession: although, while, even if; conditionals; passive",
+    "target_structure": "Introduction with a clear position → advantages → disadvantages → conclusion",
+    "target_vocabulary": [
+      "candidate",
+      "employer",
+      "trial",
+      "outweigh",
+      "confident",
+      "unpaid",
+      "current job",
+      "suitable",
+      "fair"
+    ],
+    "expected_length_min": 250,
+    "expected_length_max": 290,
+    "checklist": [
+      {
+        "point": "Introduce the topic and give your position",
+        "keywords": [
+          "in my view",
+          "i believe",
+          "i would argue",
+          "in my opinion",
+          "this essay"
+        ]
+      },
+      {
+        "point": "Discuss the advantages with an example",
+        "keywords": [
+          "advantage",
+          "benefit",
+          "for example",
+          "for instance",
+          "allows"
+        ]
+      },
+      {
+        "point": "Discuss the disadvantages with an example",
+        "keywords": [
+          "disadvantage",
+          "drawback",
+          "however",
+          "on the other hand",
+          "problem"
+        ]
+      },
+      {
+        "point": "Weigh the two sides against each other",
+        "keywords": [
+          "outweigh",
+          "although",
+          "while",
+          "depends",
+          "even so",
+          "as long as",
+          "provided"
+        ]
+      },
+      {
+        "point": "Finish with a conclusion that matches your position",
+        "keywords": [
+          "in conclusion",
+          "to conclude",
+          "to sum up",
+          "overall"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 397
+  },
+  "children": []
+}

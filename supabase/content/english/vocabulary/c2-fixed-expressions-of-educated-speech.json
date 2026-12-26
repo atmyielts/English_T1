@@ -1,0 +1,189 @@
+{
+  "item": {
+    "title": "Fixed Expressions of Educated Speech",
+    "description": "Follow and join a serious conversation, where phrases such as \"per se\" and \"be that as it may\" pass by without explanation.",
+    "slug": "c2-fixed-expressions-of-educated-speech",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 510,
+    "topic": "fixed expressions"
+  },
+  "children": [
+    {
+      "word": "be that as it may",
+      "part_of_speech": "phrase",
+      "definition": "Used to accept a point but say that it does not change your main idea.",
+      "example": "\"He was tired.\" \"Be that as it may, he had no right to shout.\"",
+      "translation_ru": "как бы то ни было",
+      "translation_uz": "shunday boʻlsa ham, har holda",
+      "collocations": [
+        "be that as it may, the fact remains",
+        "be that as it may, we must decide"
+      ]
+    },
+    {
+      "word": "to all intents and purposes",
+      "part_of_speech": "phrase",
+      "definition": "In every way that matters, even if not officially.",
+      "example": "The two companies are, to all intents and purposes, one business.",
+      "translation_ru": "по сути, фактически",
+      "translation_uz": "amalda, aslini olganda",
+      "collocations": [
+        "to all intents and purposes, finished",
+        "to all intents and purposes the same"
+      ]
+    },
+    {
+      "word": "with hindsight",
+      "part_of_speech": "phrase",
+      "definition": "Knowing now what you did not know when something happened.",
+      "example": "With hindsight, we should have booked the earlier train.",
+      "translation_ru": "задним числом, оглядываясь назад",
+      "translation_uz": "endi oʻylab qarasak",
+      "collocations": [
+        "with the benefit of hindsight",
+        "easy to say with hindsight"
+      ],
+      "word_family": [
+        {
+          "word": "hindsight",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "per se",
+      "part_of_speech": "adverb",
+      "definition": "In itself, without considering anything connected with it.",
+      "example": "It isn't the price per se that worries me but the lack of a guarantee.",
+      "translation_ru": "как таковой",
+      "translation_uz": "aynan oʻzi, oʻz-oʻzicha",
+      "collocations": [
+        "not a problem per se",
+        "not bad per se"
+      ]
+    },
+    {
+      "word": "for want of a better word",
+      "part_of_speech": "phrase",
+      "definition": "Used when you know that the term you are using is not quite right.",
+      "example": "The room had, for want of a better word, a soul.",
+      "translation_ru": "за неимением лучшего слова",
+      "translation_uz": "boshqa soʻz topolmaganim uchun",
+      "collocations": [
+        "a sort of magic, for want of a better word",
+        "call it luck, for want of a better word"
+      ]
+    },
+    {
+      "word": "vice versa",
+      "part_of_speech": "adverb",
+      "definition": "Also true in the opposite order.",
+      "example": "Teachers learn from their pupils every day, and vice versa.",
+      "translation_ru": "и наоборот",
+      "translation_uz": "va aksincha",
+      "collocations": [
+        "and vice versa",
+        "or vice versa"
+      ]
+    },
+    {
+      "word": "suffice it to say",
+      "part_of_speech": "phrase",
+      "definition": "Used to say that you could give more details but do not need to.",
+      "example": "I won't describe the whole journey; suffice it to say that we arrived without our luggage.",
+      "translation_ru": "достаточно сказать, что",
+      "translation_uz": "shuni aytishning oʻzi kifoya",
+      "collocations": [
+        "suffice it to say that",
+        "suffice it to say, we were late"
+      ]
+    },
+    {
+      "word": "all things considered",
+      "part_of_speech": "phrase",
+      "definition": "After thinking about every side of a situation.",
+      "example": "We had two punctures and no map, but all things considered it was a good trip.",
+      "translation_ru": "если принять всё во внимание",
+      "translation_uz": "hammasini hisobga olganda",
+      "collocations": [
+        "all things considered, it was a success",
+        "not bad, all things considered"
+      ]
+    },
+    {
+      "word": "ad hoc",
+      "part_of_speech": "adjective",
+      "definition": "Arranged for one particular purpose when it is needed, and not planned in advance.",
+      "example": "An ad hoc committee of parents was formed on the day the roof collapsed.",
+      "translation_ru": "созданный для конкретного случая",
+      "translation_uz": "aynan bir ish uchun maxsus tuzilgan",
+      "collocations": [
+        "an ad hoc committee",
+        "on an ad hoc basis",
+        "an ad hoc arrangement"
+      ]
+    },
+    {
+      "word": "in its own right",
+      "part_of_speech": "phrase",
+      "definition": "Because of its own qualities, not because of a connection with something else.",
+      "example": "The film's soundtrack became a classic in its own right.",
+      "translation_ru": "сам по себе, независимо от другого",
+      "translation_uz": "mustaqil ravishda, boshqa narsaga bogʻliq boʻlmagan holda",
+      "collocations": [
+        "a work of art in its own right",
+        "a subject in its own right"
+      ]
+    },
+    {
+      "word": "the lesser of two evils",
+      "part_of_speech": "phrase",
+      "definition": "The less unpleasant of two bad choices.",
+      "example": "Waiting six hours at the station seemed the lesser of two evils.",
+      "translation_ru": "меньшее из двух зол",
+      "translation_uz": "ikki yomonning yaxshirogʻi",
+      "collocations": [
+        "choose the lesser of two evils",
+        "be the lesser of two evils"
+      ]
+    },
+    {
+      "word": "par for the course",
+      "part_of_speech": "phrase",
+      "definition": "What you would normally expect, especially when it is not very good.",
+      "example": "Long delays are par for the course on this line in winter.",
+      "translation_ru": "обычное дело",
+      "translation_uz": "odatiy hol",
+      "collocations": [
+        "be par for the course",
+        "pretty much par for the course"
+      ]
+    },
+    {
+      "word": "the status quo",
+      "part_of_speech": "noun phrase",
+      "definition": "The situation as it is now.",
+      "example": "Those who gain from the present system will always defend the status quo.",
+      "translation_ru": "существующее положение дел",
+      "translation_uz": "mavjud holat, status-kvo",
+      "collocations": [
+        "maintain the status quo",
+        "challenge the status quo",
+        "upset the status quo"
+      ]
+    },
+    {
+      "word": "needless to say",
+      "part_of_speech": "phrase",
+      "definition": "As you would expect.",
+      "example": "I left my umbrella at home and, needless to say, it poured all day.",
+      "translation_ru": "само собой разумеется",
+      "translation_uz": "aytmasa ham tushunarli, tabiiyki",
+      "collocations": [
+        "needless to say, he was late",
+        "needless to say, I refused"
+      ]
+    }
+  ]
+}

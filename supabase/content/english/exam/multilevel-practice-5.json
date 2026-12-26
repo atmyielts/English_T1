@@ -1,0 +1,872 @@
+{
+  "id": "multilevel-practice-5",
+  "title": "Practice paper 5",
+  "level_focus": "B2",
+  "reading": {
+    "parts": [
+      {
+        "id": "r1",
+        "type": "gap_fill",
+        "level": "B1",
+        "title": "Part 1. Complete the text. Each missing word appears somewhere else in the text.",
+        "text": "Every December the sports field by the river is covered with water, and after two cold nights it becomes a skating rink. Most people rent their skates from a small wooden hut. When I first went there, I held on to the wall and moved like an old man. I was sure that the {{1}} would break under my feet, although my sister told me it was as hard as stone. She made me fall on purpose, again and again, to show me that it did not hurt much to {{2}}. By the end of the week I could let go of the {{3}} and go round without help. In the evenings somebody puts a loudspeaker on the roof of the {{4}} and plays old songs. Last January a man of eighty came every day. He had learned to skate on the river when he was a boy. Most of us were faster than him, but nobody was as calm as that old {{5}}. In March the ice melts, and my friends complain because it is too wet for football. I do not, because I would much rather skate than play {{6}}.",
+        "answers": {
+          "1": "ice",
+          "2": "fall",
+          "3": "wall",
+          "4": "hut",
+          "5": "man",
+          "6": "football"
+        }
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "level": "B1",
+        "title": "Part 2. Read the article and choose the correct answer.",
+        "text": "Sevara Nazarova could play the dutar, the long-necked instrument with two strings, for years before she wondered how one was made. In her second year at music college, the neck of hers cracked. The man who repaired it, a seventy-year-old craftsman called Rahim, let her stay and watch. 'I had played that thing since I was nine,' she says, 'and I had never once looked inside it.'\n\nShe came back the following Saturday, and the one after that. Rahim had already taught his two sons, who now drive lorries, and he was not looking for another student. He did not say no, but he did not explain much either. When Sevara made a mistake, he simply handed her a new piece of wood. In her first year she finished nothing that could be played.\n\nThe body of a dutar is usually made from mulberry wood, which has to dry slowly. Some of the pieces in the workshop were cut before Sevara was born, and she has begun to put aside wood that she will not use for fifteen years. Friends suggested that she should speed things up with a drying machine. She tried it once. The instrument looked beautiful and sounded like a box.\n\nToday she sells about ten instruments a year, mostly to music students, and gives lessons in the evenings to pay the rent. What surprises her is how her own playing has changed. 'I used to press hard to get a bigger sound,' she says. 'Now I know where the sound comes from, so I leave it alone.'",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "How did Sevara become interested in making instruments?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Her teacher sent her to a craftsman."
+              },
+              {
+                "id": "B",
+                "text": "She wanted to earn some extra money as a student."
+              },
+              {
+                "id": "C",
+                "text": "Her own instrument needed to be repaired."
+              },
+              {
+                "id": "D",
+                "text": "Her family already owned a workshop."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "2",
+            "prompt": "What do we learn about Rahim as a teacher?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He taught without saying very much."
+              },
+              {
+                "id": "B",
+                "text": "He wanted his sons to teach her."
+              },
+              {
+                "id": "C",
+                "text": "He refused to let her visit at first."
+              },
+              {
+                "id": "D",
+                "text": "He got angry when she made mistakes."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "3",
+            "prompt": "What had Sevara achieved after a year?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She had sold her first instrument."
+              },
+              {
+                "id": "B",
+                "text": "She had learned to repair her own dutar."
+              },
+              {
+                "id": "C",
+                "text": "She had become as skilled as Rahim's sons."
+              },
+              {
+                "id": "D",
+                "text": "She had not made an instrument that worked."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "4",
+            "prompt": "Why is Sevara keeping wood now?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Good wood is getting more expensive."
+              },
+              {
+                "id": "B",
+                "text": "It needs many years before it can be used."
+              },
+              {
+                "id": "C",
+                "text": "She is planning to make more dutars this year."
+              },
+              {
+                "id": "D",
+                "text": "Music students have asked her for it."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "5",
+            "prompt": "What happened when she tried a quicker method?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The wood broke in the machine."
+              },
+              {
+                "id": "B",
+                "text": "The instrument looked ugly."
+              },
+              {
+                "id": "C",
+                "text": "The result did not sound good."
+              },
+              {
+                "id": "D",
+                "text": "The work took longer than usual."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "prompt": "How has making instruments changed the way she plays?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She uses less force than before."
+              },
+              {
+                "id": "B",
+                "text": "She plays more loudly than before."
+              },
+              {
+                "id": "C",
+                "text": "She practises more often than before."
+              },
+              {
+                "id": "D",
+                "text": "She prefers other instruments now."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      {
+        "id": "r3",
+        "type": "headings",
+        "level": "B2",
+        "title": "Part 3. Choose the best heading for each paragraph. There are two headings you do not need.",
+        "headings": [
+          {
+            "id": "i",
+            "text": "Food for the months without fresh food"
+          },
+          {
+            "id": "ii",
+            "text": "A danger to health"
+          },
+          {
+            "id": "iii",
+            "text": "Two ways of collecting it"
+          },
+          {
+            "id": "iv",
+            "text": "Its biggest customer is not the kitchen"
+          },
+          {
+            "id": "v",
+            "text": "Beauty made by tired hands"
+          },
+          {
+            "id": "vi",
+            "text": "The secret of a good soup"
+          },
+          {
+            "id": "vii",
+            "text": "A story about wages that may not be true"
+          },
+          {
+            "id": "viii",
+            "text": "Worth a long and dangerous journey"
+          }
+        ],
+        "paragraphs": [
+          {
+            "id": "1",
+            "text": "Nearly all the salt we use has the same origin: the sea. Sometimes that sea is still there, and workers let the water into shallow pools where the sun and wind do the rest. Sometimes it dried up millions of years ago and left a thick white layer far below the surface, which has to be dug out, or dissolved and pumped up.",
+            "answer": "iii"
+          },
+          {
+            "id": "2",
+            "text": "Bacteria need water, and salt takes it away from them. Long before there were refrigerators, this made it possible to eat in February a fish that had been caught in October. Ships could stay at sea for months because their barrels were full of salted meat. A family without salt ate well in autumn and badly in spring.",
+            "answer": "i"
+          },
+          {
+            "id": "3",
+            "text": "In the fourteenth century the traveller Ibn Battuta described Taghaza, a village in the Sahara where even the houses were built from blocks of salt, because there was nothing else to build with. Few people lived there by choice. Yet camels carried its salt south for weeks, to markets where gold was easier to find than salt, and traders thought the risk reasonable.",
+            "answer": "viii"
+          },
+          {
+            "id": "4",
+            "text": "You may have read that Roman soldiers were paid in salt and that this is why we say 'salary'. The word does go back to the Latin for salt, but no ancient writer actually describes soldiers receiving bags of it. Historians suspect that the explanation was added much later by people who wanted the word to make sense.",
+            "answer": "vii"
+          },
+          {
+            "id": "5",
+            "text": "At Wieliczka in southern Poland, miners worked underground for some seven hundred years. In the time left over from digging, some of them carved what surrounded them. Visitors who walk down the wooden stairs today find statues, pictures cut into the walls and a huge hall whose lamps are hung with crystals of salt.",
+            "answer": "v"
+          },
+          {
+            "id": "6",
+            "text": "Ask people what salt is for and they will mention soup. In fact the chemical industry takes a far larger share, because salt is the starting point for materials used in making glass, paper and soap. Cold countries also spread millions of tonnes of it on their roads in winter, since salty water freezes at a lower temperature. The amount that reaches our plates is small by comparison.",
+            "answer": "iv"
+          }
+        ]
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Read the text and choose the correct answer.",
+        "text": "To earn a licence, the driver of a traditional black taxi in London must memorise the layout of some twenty-five thousand streets, a task that usually takes three or four years. In 2000 a team of neuroscientists compared the brains of such drivers with those of other people and reported that the rear part of the hippocampus, a structure involved in memory and navigation, was larger in the drivers. One obvious objection was that people born with a large hippocampus might simply be more likely to choose the job. A later study, which followed trainees over several years, largely answered it: growth appeared only in those who passed, and none of the groups had differed at the beginning.\n\nFindings of this kind are often quoted in articles warning that satellite navigation is making us stupid. The argument runs as follows: if heavy use enlarges this part of the brain, neglect must shrink it. That does not follow. What has been shown is more modest. In one experiment, volunteers found their way through a film of the streets of central London. Activity in the hippocampus rose when they entered a new street and had to consider their options; when a device gave them the directions, no such rise occurred. The brain, in other words, did not bother to do work that had already been done. Nobody has demonstrated that it thereby forgot how.\n\nStill, something is lost when we follow the blue arrow, even if it is not brain tissue. A person who has worked out a route knows what lies to either side of it and can improvise when a bridge is closed. A person who has been led along it knows a sequence of turns. The first has a map; the second has a string, and a string is of little use once it is cut.\n\nThe sensible response is hardly to throw the phone away, least of all in an unfamiliar city at midnight. It is to notice when we have nothing to lose by getting slightly lost. On a free afternoon, a wrong turning costs twenty minutes and may be the only part of the walk we can still describe a week later.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "What doubt was raised about the study published in 2000?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The drivers might have been tested too soon after their training."
+              },
+              {
+                "id": "B",
+                "text": "The number of streets in London might have been exaggerated."
+              },
+              {
+                "id": "C",
+                "text": "The wrong part of the brain might have been measured."
+              },
+              {
+                "id": "D",
+                "text": "The drivers' brains might have been different from the start."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "2",
+            "prompt": "What does the writer think of the argument that satellite navigation shrinks the brain?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It has been confirmed by several experiments."
+              },
+              {
+                "id": "B",
+                "text": "It goes further than the evidence allows."
+              },
+              {
+                "id": "C",
+                "text": "It is true only of professional drivers."
+              },
+              {
+                "id": "D",
+                "text": "It is based on incorrect measurements."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "3",
+            "prompt": "In the film experiment, the hippocampus was less active when the volunteers",
+            "options": [
+              {
+                "id": "A",
+                "text": "did not have to choose the way themselves."
+              },
+              {
+                "id": "B",
+                "text": "turned into a street which they had not seen before."
+              },
+              {
+                "id": "C",
+                "text": "realised that they were lost."
+              },
+              {
+                "id": "D",
+                "text": "had to remember the names of the streets."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "prompt": "What does the writer mean by comparing some knowledge to a string?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It gets longer and stronger each time it is used."
+              },
+              {
+                "id": "B",
+                "text": "It connects places that are a long way from one another."
+              },
+              {
+                "id": "C",
+                "text": "It is easier to remember than the lines on a map."
+              },
+              {
+                "id": "D",
+                "text": "It works only as long as nothing on the route changes."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "5",
+            "prompt": "Which of these would the writer probably recommend?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Learning all the streets of your own city by heart."
+              },
+              {
+                "id": "B",
+                "text": "Exploring without directions when you are in no hurry."
+              },
+              {
+                "id": "C",
+                "text": "Leaving your phone at home when you travel abroad."
+              },
+              {
+                "id": "D",
+                "text": "Checking the route twice before you leave the house."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "6",
+            "prompt": "In paragraph 3, a person who can 'improvise' is able to",
+            "options": [
+              {
+                "id": "A",
+                "text": "repeat the turns in the right order."
+              },
+              {
+                "id": "B",
+                "text": "remember the names of the streets."
+              },
+              {
+                "id": "C",
+                "text": "think of another way on the spot."
+              },
+              {
+                "id": "D",
+                "text": "persuade other people to help."
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "type": "dialogues",
+        "level": "B1",
+        "title": "Part 1. Listen to six short conversations. Choose the correct answer for each.",
+        "items": [
+          {
+            "id": "1",
+            "script": "Woman: I'd like to send this parcel to Turkey, please.\nMan: By air it takes five days. By road it takes three weeks, but it costs half as much.\nWoman: It's a birthday present, and the birthday's next Friday, so I haven't got much choice.",
+            "prompt": "What will the woman probably do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Keep the parcel for another week."
+              },
+              {
+                "id": "B",
+                "text": "Send the parcel by road."
+              },
+              {
+                "id": "C",
+                "text": "Send the parcel by air."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "2",
+            "script": "Man: Did the interview go badly? You look terrible.\nWoman: The interview was fine, they were really friendly. But I'd been awake since four because of the neighbour's dog.",
+            "prompt": "Why does the woman look unwell?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She was nervous about the interview."
+              },
+              {
+                "id": "B",
+                "text": "She did not get enough sleep."
+              },
+              {
+                "id": "C",
+                "text": "She has caught a cold."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "3",
+            "script": "Woman: Excuse me, this soup is cold.\nMan: I'm sorry, madam, I should have told you. It's a summer soup, we serve it like that. But I can bring you the tomato one, that's hot.\nWoman: Oh! No, leave it. I'll try it.",
+            "prompt": "What does the woman decide to do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Eat the soup she has."
+              },
+              {
+                "id": "B",
+                "text": "Order a different soup."
+              },
+              {
+                "id": "C",
+                "text": "Leave the restaurant."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "script": "Man: Can I borrow your calculator for the test?\nWoman: You can, but we're not allowed to use them this time. It was on the board yesterday.\nMan: I was at the dentist's. What else did I miss?\nWoman: Only that, and the room. We're upstairs.",
+            "prompt": "What has the man just learned about the test?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It has been moved to another day."
+              },
+              {
+                "id": "B",
+                "text": "It will be harder than the last one."
+              },
+              {
+                "id": "C",
+                "text": "Calculators are not permitted."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "script": "Woman: The washing machine's making that noise again.\nMan: Shall I ring the man who came in March?\nWoman: He charged us a lot, and it lasted two months. My brother says a new one would be cheaper in the end.\nMan: All right, let's look at some this evening.",
+            "prompt": "What are they planning to do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Buy another washing machine."
+              },
+              {
+                "id": "B",
+                "text": "Ask her brother to repair the machine."
+              },
+              {
+                "id": "C",
+                "text": "Call the same repairman again."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "6",
+            "script": "Man: How's the new flat?\nWoman: Lovely in the daytime. The kitchen's bigger than I thought, and there's a park opposite. But there's a café downstairs, and they stack the chairs at midnight.",
+            "prompt": "What is the disadvantage of the flat?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The kitchen is too small."
+              },
+              {
+                "id": "B",
+                "text": "There is noise at night."
+              },
+              {
+                "id": "C",
+                "text": "The park is a long way off."
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "type": "notes",
+        "level": "B1",
+        "title": "Part 2. Listen to a guide at an observatory. Complete the notes with ONE word or a number.",
+        "script": "Good evening, everybody, and welcome to the hill observatory. I'm Laura. We're lucky, because the clouds have gone and there's no moon tonight, which means we can see many more stars. The evening has three parts. First we'll spend twenty minutes in the lecture room, where I'll show you what to look for. Then we'll go up to the roof in groups of eight, because the platform is small. The big telescope will be pointing at Saturn, so you'll be able to see its rings. While one group is upstairs, the others can use the binoculars in the garden. It gets cold up there even in summer, so if you didn't bring a jacket, take a blanket from the box near the stairs. Now, one very important rule. Please don't switch on your phone, or a torch with a white light. Your eyes need almost half an hour to get used to the dark, and one bright screen spoils it for everyone. We've given you small red lamps instead, because red light disturbs the eyes much less. There's tea and juice in the kitchen, but no drinks on the roof, please, as the equipment is expensive. We finish at eleven, and the last bus back to town leaves at a quarter past. If you enjoy yourselves, write your name in the visitors' book, and we'll invite you to the next evening.",
+        "notes": [
+          {
+            "id": "1",
+            "before": "Good night for stars: no clouds and no",
+            "after": "",
+            "answers": [
+              "moon"
+            ]
+          },
+          {
+            "id": "2",
+            "before": "Groups on the roof:",
+            "after": "people each",
+            "answers": [
+              "eight",
+              "8"
+            ]
+          },
+          {
+            "id": "3",
+            "before": "The big telescope will show",
+            "after": "and its rings",
+            "answers": [
+              "saturn"
+            ]
+          },
+          {
+            "id": "4",
+            "before": "If you are cold, borrow a",
+            "after": "from the box",
+            "answers": [
+              "blanket"
+            ]
+          },
+          {
+            "id": "5",
+            "before": "Use only the small",
+            "after": "lamps",
+            "answers": [
+              "red"
+            ]
+          },
+          {
+            "id": "6",
+            "before": "To hear about the next evening, write your name in the visitors'",
+            "after": "",
+            "answers": [
+              "book"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "level": "B2",
+        "title": "Part 3. Listen to two friends talking about renting a flat. Choose the correct answer.",
+        "script": "Dina: I've just been to see the flat on Garden Street. I took pictures.\nOmar: It looks huge. What's the catch?\nDina: The owner wants six months' rent before we move in. My half of that would take nearly all my savings.\nOmar: Could we ask him to accept three?\nDina: I did. He said he'd been unlucky with his last tenants and didn't want to go through that again.\nOmar: That makes me wonder what happened. Did you speak to any of the neighbours?\nDina: The woman next door. She was very chatty, actually. Apparently the last people left because the hot water kept disappearing every evening, and he wouldn't replace the boiler.\nOmar: So he was unlucky, was he?\nDina: Exactly. I'd have signed at once if she hadn't opened her door.\nOmar: What about the smaller one, near the university? I know it's on the fifth floor with no lift.\nDina: The stairs don't bother me. It's the living room, or rather, there isn't one. Where would we study together?\nOmar: The library's across the road, and it's open until ten. To be honest, I work better there anyway.\nDina: That's a point. And the owner's happy to be paid every month.\nOmar: Shall we see it again tomorrow? In the evening this time, and we'll turn on every tap.\nDina: Good thinking. And I'll knock on a few doors.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "What worries Dina about paying six months' rent?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Other owners in that area never ask for so much."
+              },
+              {
+                "id": "B",
+                "text": "She would have very little money left."
+              },
+              {
+                "id": "C",
+                "text": "Omar cannot pay his half of it."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "prompt": "What does Omar suggest when he says 'So he was unlucky, was he?'",
+            "options": [
+              {
+                "id": "A",
+                "text": "The owner deserves some sympathy."
+              },
+              {
+                "id": "B",
+                "text": "The neighbour must have made a mistake."
+              },
+              {
+                "id": "C",
+                "text": "The owner did not tell the whole truth."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "3",
+            "prompt": "Why did the previous tenants leave?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The owner would not solve a problem."
+              },
+              {
+                "id": "B",
+                "text": "The neighbours were too noisy."
+              },
+              {
+                "id": "C",
+                "text": "The rent went up every month."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "prompt": "What is Dina's objection to the smaller flat?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It is too far from the library."
+              },
+              {
+                "id": "B",
+                "text": "There are too many stairs to climb."
+              },
+              {
+                "id": "C",
+                "text": "It has no room they could share."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "prompt": "How does Omar answer her objection?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They can look for a third flat."
+              },
+              {
+                "id": "B",
+                "text": "They can work in another place."
+              },
+              {
+                "id": "C",
+                "text": "They can study at different times."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "6",
+            "prompt": "Why does Omar want to go back in the evening?",
+            "options": [
+              {
+                "id": "A",
+                "text": "To check for the same kind of fault."
+              },
+              {
+                "id": "B",
+                "text": "To talk to the owner after work."
+              },
+              {
+                "id": "C",
+                "text": "To sign the agreement before others do."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Listen to a short talk. Choose the correct answer.",
+        "script": "Here is a small experiment you can try at home. Think of a piece of work you have to finish, and write down the day on which you honestly expect to complete it. Then wait. If you're like most people, you'll be late, and here's the interesting part. You have been late before, you remember being late, and you still didn't take it into account.\nPsychologists call this the planning fallacy. In one well-known study, university students who were writing a long final paper were asked when they would finish. On average they said thirty-four days. The real average was more than fifty-five. They had also been asked to imagine that everything went as badly as it possibly could, and even then, many of them named a date that was too early. The mistake isn't limited to students. When work began on the Sydney Opera House, it was expected to open in nineteen sixty-three. It opened ten years later, at about fourteen times the original cost.\nWhy does it happen? When we plan, we tell ourselves a story about this particular job. First I'll do this, then I'll do that. The story is sensible, but it has no room for the day the computer breaks, or a friend needs help. None of those events is likely on its own. Something of the kind, however, nearly always turns up.\nOddly, we are far less hopeful about other people. Ask a classmate when you'll finish, and her guess will probably be later than yours, because she doesn't know your lovely plan. She only knows what happened last time.\nAnd that's the cure, as far as there is one. Don't ask how long this should take. Ask how long the last three took. It feels rather insulting, as if your experience counted for everything and your good intentions for nothing. But the calendar has never shown much respect for good intentions.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "What does the speaker find most interesting about people who are late?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They ignore what they know about themselves."
+              },
+              {
+                "id": "B",
+                "text": "They seldom write down the date they have in mind."
+              },
+              {
+                "id": "C",
+                "text": "They do not mind disappointing others."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "2",
+            "prompt": "What happened when the students imagined the worst possible case?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They refused to name a date."
+              },
+              {
+                "id": "B",
+                "text": "They began to work much faster than the others."
+              },
+              {
+                "id": "C",
+                "text": "Many still gave a date that was too early."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "3",
+            "prompt": "According to the speaker, what is wrong with the 'story' we tell ourselves?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It contains too many separate steps."
+              },
+              {
+                "id": "B",
+                "text": "It leaves out unexpected problems."
+              },
+              {
+                "id": "C",
+                "text": "It is copied from other people's plans."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "4",
+            "prompt": "Why might a classmate name a later date than you do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She has seen the details of your plan."
+              },
+              {
+                "id": "B",
+                "text": "She does not want you to succeed."
+              },
+              {
+                "id": "C",
+                "text": "She thinks only of your past behaviour."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "prompt": "What does the speaker advise us to do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Look at how long similar jobs have taken."
+              },
+              {
+                "id": "B",
+                "text": "Add ten days to every plan we make."
+              },
+              {
+                "id": "C",
+                "text": "Ask a friend to check our progress every few days."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "6",
+            "prompt": "Why might this advice feel 'insulting'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It allows other people to decide for us."
+              },
+              {
+                "id": "B",
+                "text": "It trusts our record more than our intentions."
+              },
+              {
+                "id": "C",
+                "text": "It suggests that the work we do is not very important."
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "input": {
+      "from": "Rustam Qodirov, Manager, Greenline Fitness Centre",
+      "subject": "Changes at the centre this autumn",
+      "body": "Dear members,\n\nFrom 1 October the centre will open at 8 a.m. instead of 6 a.m., and you will need to book every group class through our new phone app. The swimming pool will be closed for six weeks for repairs. As an apology, you may choose either a free month or ten free visits for a guest. Please tell us how the new hours affect you, which gift you prefer, and what else we could improve.\n\nRustam Qodirov, Manager"
+    },
+    "task11": "Write an email to your friend, who goes to the same fitness centre. Tell your friend how you feel about the changes and what you are going to do. Write about 50 words.",
+    "task12": "Write an email to the manager. Explain how the changes affect you, answer his questions and suggest one improvement. Write 120-150 words.",
+    "part2": "You are writing an article for an online magazine about education. The topic is: 'Schools should teach teenagers how to manage money.' Say how far you agree, explain what such lessons could or could not achieve, and give examples. Write 180-200 words."
+  },
+  "speaking": {
+    "part11": [
+      "Do you prefer hot or cold weather, and why?",
+      "What do you usually do on your way to school, university or work?",
+      "Tell me about a present you were very happy to receive."
+    ],
+    "part12": {
+      "scene": "Picture A: a girl at a kitchen table, making a birthday card with coloured paper and scissors. Picture B: a young man in a large shop, looking at a shelf full of expensive perfumes.",
+      "questions": [
+        "Describe and compare the two pictures. What do you see?",
+        "Why do some people prefer to make presents themselves?",
+        "What makes it difficult to choose a good present?"
+      ]
+    },
+    "part2": {
+      "scene": "A picture of a young woman with a large suitcase, waving goodbye to her parents at an airport.",
+      "questions": [
+        "Tell me about a time when you were away from your family.",
+        "What are the advantages and disadvantages of studying in another country?",
+        "Should people who study abroad return home to work? Why or why not?"
+      ]
+    },
+    "part3": {
+      "statement": "Homework should be abolished in primary schools.",
+      "for": [
+        "Small children need time to play and rest",
+        "Parents often end up doing it",
+        "Children without help at home fall behind"
+      ],
+      "against": [
+        "It teaches children to work on their own",
+        "Practice helps them to remember lessons",
+        "Parents can see what their children are learning"
+      ]
+    }
+  }
+}

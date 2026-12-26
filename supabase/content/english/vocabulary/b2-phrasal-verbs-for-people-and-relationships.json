@@ -1,0 +1,203 @@
+{
+  "item": {
+    "title": "Phrasal Verbs for People and Relationships",
+    "description": "Describe how people treat, disappoint, admire and influence each other with common phrasal verbs.",
+    "slug": "b2-phrasal-verbs-for-people-and-relationships",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 460,
+    "topic": "phrasal verbs about people"
+  },
+  "children": [
+    {
+      "word": "look up to",
+      "part_of_speech": "phrasal verb",
+      "definition": "To admire and respect somebody, especially somebody older or more experienced.",
+      "example": "Many young swimmers look up to her because she trained in an ordinary public pool.",
+      "translation_ru": "равняться на кого-либо, уважать",
+      "translation_uz": "havas qilmoq, oʻrnak deb bilmoq",
+      "collocations": [
+        "look up to your parents",
+        "look up to a teacher",
+        "somebody to look up to"
+      ]
+    },
+    {
+      "word": "look down on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To think that you are better or more important than somebody else.",
+      "example": "Nobody should look down on people who work with their hands.",
+      "translation_ru": "смотреть свысока на",
+      "translation_uz": "past nazar bilan qaramoq",
+      "collocations": [
+        "look down on others",
+        "look down on a job"
+      ]
+    },
+    {
+      "word": "let down",
+      "part_of_speech": "phrasal verb",
+      "definition": "To disappoint somebody by not doing what you promised or what they expected.",
+      "example": "I promised to bring the ball, and I don't want to let down my team.",
+      "translation_ru": "подвести",
+      "translation_uz": "ishonchini oqlamaslik",
+      "collocations": [
+        "let down your friends",
+        "let down the team",
+        "feel let down"
+      ],
+      "word_family": [
+        {
+          "word": "letdown",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "put up with",
+      "part_of_speech": "phrasal verb",
+      "definition": "To accept something unpleasant without complaining or trying to change it.",
+      "example": "How do you put up with that noise from the building site every morning?",
+      "translation_ru": "терпеть, мириться с",
+      "translation_uz": "chidamoq, toqat qilmoq",
+      "collocations": [
+        "put up with noise",
+        "put up with bad behaviour",
+        "have to put up with something"
+      ]
+    },
+    {
+      "word": "open up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To start to talk freely about your feelings.",
+      "example": "It took weeks before the new boy began to open up about his old school.",
+      "translation_ru": "раскрыться, разговориться",
+      "translation_uz": "koʻnglidagini aytmoq, dardini ochmoq",
+      "collocations": [
+        "open up to a friend",
+        "open up about a problem",
+        "find it hard to open up"
+      ]
+    },
+    {
+      "word": "stand up for",
+      "part_of_speech": "phrasal verb",
+      "definition": "To defend or support a person or an idea when others attack it.",
+      "example": "When the older boys laughed at Aziz, his sister was the first to stand up for him.",
+      "translation_ru": "заступиться за",
+      "translation_uz": "yonini olmoq, himoya qilmoq",
+      "collocations": [
+        "stand up for yourself",
+        "stand up for your rights",
+        "stand up for a friend"
+      ]
+    },
+    {
+      "word": "get away with",
+      "part_of_speech": "phrasal verb",
+      "definition": "To do something wrong and not be punished for it.",
+      "example": "He copies his homework every week and somehow gets away with it.",
+      "translation_ru": "остаться безнаказанным",
+      "translation_uz": "jazosiz qutulib qolmoq",
+      "collocations": [
+        "get away with cheating",
+        "get away with it",
+        "get away with a lie"
+      ]
+    },
+    {
+      "word": "bring up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To look after a child and teach them how to behave until they are an adult.",
+      "example": "It isn't easy to bring up four children in a two-room flat.",
+      "translation_ru": "растить, воспитывать",
+      "translation_uz": "tarbiyalab voyaga yetkazmoq",
+      "collocations": [
+        "bring up a child",
+        "bring up a family",
+        "be well brought up"
+      ],
+      "word_family": [
+        {
+          "word": "upbringing",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "grow apart",
+      "part_of_speech": "phrasal verb",
+      "definition": "To slowly become less close to somebody over time.",
+      "example": "School friends often grow apart when they move to different cities.",
+      "translation_ru": "отдалиться друг от друга",
+      "translation_uz": "bir-biridan uzoqlashib ketmoq",
+      "collocations": [
+        "slowly grow apart",
+        "grow apart over the years"
+      ]
+    },
+    {
+      "word": "show off",
+      "part_of_speech": "phrasal verb",
+      "definition": "To behave in a way that is meant to make people notice how good, rich or clever you are.",
+      "example": "He only ordered in French to show off in front of his colleagues.",
+      "translation_ru": "хвастаться, рисоваться",
+      "translation_uz": "maqtanmoq, oʻzini koʻrsatmoq",
+      "collocations": [
+        "show off your skills",
+        "show off a new car",
+        "stop showing off"
+      ],
+      "word_family": [
+        {
+          "word": "show-off",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "back down",
+      "part_of_speech": "phrasal verb",
+      "definition": "To stop demanding something or accept that you have lost an argument.",
+      "example": "Neither of the brothers would back down, so they did not speak for a week.",
+      "translation_ru": "уступить, пойти на попятную",
+      "translation_uz": "shashtidan tushmoq, yon bermoq",
+      "collocations": [
+        "refuse to back down",
+        "back down from a demand",
+        "finally back down"
+      ]
+    },
+    {
+      "word": "talk into",
+      "part_of_speech": "phrasal verb",
+      "definition": "To persuade somebody to do something that they did not plan to do.",
+      "example": "I never wanted a dog, but I was talked into getting one by my children.",
+      "translation_ru": "уговорить",
+      "translation_uz": "gap bilan koʻndirmoq, avramoq",
+      "collocations": [
+        "talk somebody into something",
+        "be talked into something"
+      ]
+    },
+    {
+      "word": "tell off",
+      "part_of_speech": "phrasal verb",
+      "definition": "To speak angrily to somebody because they have done something wrong.",
+      "example": "Our coach never tells off a player in front of the others; he waits until training is over.",
+      "translation_ru": "отругать",
+      "translation_uz": "urishib bermoq, koyimoq",
+      "collocations": [
+        "tell off a child",
+        "get told off",
+        "tell somebody off for being late"
+      ],
+      "word_family": [
+        {
+          "word": "telling-off",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

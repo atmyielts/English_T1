@@ -1,0 +1,89 @@
+{
+  "item": {
+    "slug": "c1-scholarship-statement",
+    "title": "Scholarship Statement for a Master's Degree",
+    "level": "C1",
+    "prompt_text": "You are applying for a scholarship that pays for a master's degree abroad. The committee reads hundreds of statements and asks four things: What problem or question do you want to work on, and where does your interest come from? What have you already done about it? Why can't you do this at home? What will you do when you return? Write your statement. Choose your own subject, be concrete, and avoid sentences that any applicant could write.",
+    "genre": "personal statement",
+    "audience": "A committee that awards scholarships for study abroad",
+    "target_grammar": "Tense control across past, present and future; cleft sentences; precise nouns",
+    "target_structure": "A specific starting point → what I have done → what is missing → why abroad → return",
+    "target_vocabulary": [
+      "dissertation",
+      "data",
+      "compare",
+      "pattern",
+      "limitation",
+      "programme",
+      "expertise",
+      "intend",
+      "contribute"
+    ],
+    "expected_length_min": 250,
+    "expected_length_max": 320,
+    "checklist": [
+      {
+        "point": "Name a specific problem and where your interest comes from",
+        "keywords": [
+          "problem",
+          "question",
+          "my father",
+          "my mother",
+          "grew up",
+          "interest"
+        ]
+      },
+      {
+        "point": "Show what you have already done",
+        "keywords": [
+          "i have",
+          "i collected",
+          "i worked",
+          "my dissertation",
+          "my thesis",
+          "for two years",
+          "i tested",
+          "i organised"
+        ]
+      },
+      {
+        "point": "Admit what you still cannot do or do not know",
+        "keywords": [
+          "cannot",
+          "could not",
+          "do not know",
+          "limit",
+          "lack",
+          "missing",
+          "not enough"
+        ]
+      },
+      {
+        "point": "Explain why you need to study abroad",
+        "keywords": [
+          "abroad",
+          "programme",
+          "laborator",
+          "course",
+          "at home",
+          "no department"
+        ]
+      },
+      {
+        "point": "Say what you will do when you return",
+        "keywords": [
+          "return",
+          "when i come back",
+          "on my return",
+          "intend",
+          "plan to"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 403
+  },
+  "children": []
+}

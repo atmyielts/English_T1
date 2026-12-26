@@ -1,0 +1,70 @@
+{
+  "item": {
+    "slug": "a1-a-good-friend",
+    "title": "Talk About a Good Friend",
+    "level": "A1",
+    "prompt_text": "Your teacher asks about your friends. Talk about one good friend. Say his or her name and age, where he or she lives, what he or she does, and what you two do together.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 40,
+    "target_grammar": "present simple with he / she: lives, works, likes, doesn't",
+    "fluency_objective": "Say two short sentences about each point before you stop to think.",
+    "pronunciation_objective": "Say the -s at the end of 'lives', 'works' and 'talks'. Don't drop it when you speak faster.",
+    "target_vocabulary": [
+      "my friend",
+      "years old",
+      "she lives",
+      "she works",
+      "she doesn't like",
+      "she's funny",
+      "we play",
+      "every Sunday"
+    ],
+    "cues": [
+      {
+        "text": "your friend's name and age",
+        "keywords": [
+          "called",
+          "name is",
+          "years old",
+          "same age"
+        ]
+      },
+      {
+        "text": "where your friend lives",
+        "keywords": [
+          "lives",
+          "live in",
+          "live near",
+          "flat",
+          "house"
+        ]
+      },
+      {
+        "text": "what your friend does",
+        "keywords": [
+          "works",
+          "studies",
+          "student",
+          "job",
+          "goes to"
+        ]
+      },
+      {
+        "text": "what you do together",
+        "keywords": [
+          "we play",
+          "we go",
+          "we watch",
+          "we eat",
+          "we talk",
+          "together"
+        ]
+      }
+    ],
+    "model_opening": "My friend is called Kamola. She's nineteen years old.",
+    "model_answer": "My friend is called Kamola. She's nineteen years old. She lives near my school, in a flat with her mother and two cats. She works in a small flower shop, and she studies in the evening. She's funny and she talks a lot, but she doesn't like early mornings! We play table tennis every Sunday. Kamola always wins. After that, we eat ice cream and talk about our week.",
+    "sort_order": 403
+  },
+  "children": []
+}

@@ -1,0 +1,206 @@
+{
+  "item": {
+    "title": "Linking Words for Essays",
+    "description": "Connect your sentences clearly: add a point, show contrast, name a result or say it another way.",
+    "slug": "b2-linking-words-for-essays",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 520,
+    "topic": "linking words"
+  },
+  "children": [
+    {
+      "word": "nevertheless",
+      "part_of_speech": "adverb",
+      "definition": "In spite of what has just been said.",
+      "example": "The exam was harder than usual. Nevertheless, most of the class passed.",
+      "translation_ru": "тем не менее",
+      "translation_uz": "shunga qaramay",
+      "collocations": [
+        "but nevertheless",
+        "it is nevertheless true that"
+      ]
+    },
+    {
+      "word": "therefore",
+      "part_of_speech": "adverb",
+      "definition": "For that reason; used to introduce a logical result.",
+      "example": "The museum is closed on Mondays; we will therefore go on Tuesday.",
+      "translation_ru": "поэтому",
+      "translation_uz": "shuning uchun",
+      "collocations": [
+        "and therefore",
+        "it is therefore important to"
+      ]
+    },
+    {
+      "word": "apart from",
+      "part_of_speech": "preposition",
+      "definition": "Not including; except for.",
+      "example": "Apart from a small scratch on the back, the phone looks new.",
+      "translation_ru": "кроме, за исключением",
+      "translation_uz": "-dan tashqari",
+      "collocations": [
+        "apart from that",
+        "quite apart from"
+      ]
+    },
+    {
+      "word": "whereas",
+      "part_of_speech": "conjunction",
+      "definition": "Used to compare two facts and show how they are different.",
+      "example": "My sister loves big cities, whereas I feel happier in a village.",
+      "translation_ru": "тогда как",
+      "translation_uz": "... esa (ikki narsa qiyoslanganda)",
+      "collocations": [
+        "whereas others",
+        "whereas in the past"
+      ]
+    },
+    {
+      "word": "moreover",
+      "part_of_speech": "adverb",
+      "definition": "Used to add another, often stronger, point to what you have said.",
+      "example": "Cycling is cheap. Moreover, it keeps you fit.",
+      "translation_ru": "более того",
+      "translation_uz": "bundan tashqari, buning ustiga",
+      "collocations": [
+        "and moreover",
+        "moreover, it is"
+      ]
+    },
+    {
+      "word": "above all",
+      "part_of_speech": "phrase",
+      "definition": "Used to introduce the most important thing.",
+      "example": "A good guide needs patience, a loud voice and, above all, comfortable shoes.",
+      "translation_ru": "прежде всего, самое главное",
+      "translation_uz": "eng muhimi, birinchi navbatda",
+      "collocations": [
+        "and above all",
+        "above all else"
+      ]
+    },
+    {
+      "word": "in other words",
+      "part_of_speech": "phrase",
+      "definition": "Used to explain the same thing again more simply.",
+      "example": "The bus runs every two days; in other words, if you miss it, you have a long wait.",
+      "translation_ru": "другими словами",
+      "translation_uz": "boshqacha qilib aytganda",
+      "collocations": [
+        "or, in other words",
+        "in other words, it failed"
+      ]
+    },
+    {
+      "word": "subsequently",
+      "part_of_speech": "adverb",
+      "definition": "Later, after something else has happened.",
+      "example": "He trained as a chef and subsequently opened two restaurants.",
+      "translation_ru": "впоследствии",
+      "translation_uz": "keyinchalik, soʻngra",
+      "collocations": [
+        "subsequently become",
+        "subsequently discover",
+        "and subsequently"
+      ],
+      "word_family": [
+        {
+          "word": "subsequent",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "for instance",
+      "part_of_speech": "phrase",
+      "definition": "Used to introduce one case that shows what you mean.",
+      "example": "Some fruits, for instance bananas, continue to ripen after they are picked.",
+      "translation_ru": "например",
+      "translation_uz": "masalan",
+      "collocations": [
+        "take, for instance",
+        "for instance, in my country"
+      ]
+    },
+    {
+      "word": "meanwhile",
+      "part_of_speech": "adverb",
+      "definition": "During the time that something else is happening.",
+      "example": "Boil the potatoes. Meanwhile, cut the onions and heat the oil.",
+      "translation_ru": "тем временем",
+      "translation_uz": "shu orada",
+      "collocations": [
+        "but meanwhile",
+        "meanwhile, back at home"
+      ]
+    },
+    {
+      "word": "on the contrary",
+      "part_of_speech": "phrase",
+      "definition": "Used to say that the opposite of what has just been said is true.",
+      "example": "\"You must be tired.\" \"On the contrary, I have never felt better.\"",
+      "translation_ru": "напротив, наоборот",
+      "translation_uz": "aksincha",
+      "collocations": [
+        "quite the contrary",
+        "on the contrary, it helped"
+      ],
+      "word_family": [
+        {
+          "word": "contrary",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "the latter",
+      "part_of_speech": "phrase",
+      "definition": "The second of two people or things that you have just mentioned.",
+      "example": "They offered me tea or coffee, and I chose the latter.",
+      "translation_ru": "последний из двух названных",
+      "translation_uz": "(aytilgan ikkitadan) ikkinchisi",
+      "collocations": [
+        "in the latter case",
+        "the former and the latter",
+        "choose the latter"
+      ]
+    },
+    {
+      "word": "regardless of",
+      "part_of_speech": "preposition",
+      "definition": "Without being influenced by a particular fact; no matter what it is.",
+      "example": "The club is open to everyone, regardless of age or experience.",
+      "translation_ru": "независимо от",
+      "translation_uz": "-dan qatʼi nazar",
+      "collocations": [
+        "regardless of age",
+        "regardless of the cost",
+        "regardless of whether"
+      ]
+    },
+    {
+      "word": "to sum up",
+      "part_of_speech": "phrase",
+      "definition": "Used to introduce a short statement of your main points at the end.",
+      "example": "To sum up, working from home saves time, but it does not suit everyone.",
+      "translation_ru": "подводя итог",
+      "translation_uz": "xulosa qilib aytganda",
+      "collocations": [
+        "to sum up, I believe",
+        "to sum up briefly"
+      ],
+      "word_family": [
+        {
+          "word": "summary",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "summarise",
+          "part_of_speech": "verb"
+        }
+      ]
+    }
+  ]
+}

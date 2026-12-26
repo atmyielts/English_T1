@@ -1,0 +1,213 @@
+{
+  "item": {
+    "title": "Useful phrases with take and have",
+    "description": "Everyday phrases for taking a break, having a look and taking care of people.",
+    "slug": "b1-useful-phrases-with-take-and-have",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 510,
+    "topic": "phrases with take and have"
+  },
+  "children": [
+    {
+      "word": "take part in",
+      "part_of_speech": "phrase",
+      "definition": "To join an activity with other people.",
+      "example": "More than 500 runners will take part in the city marathon.",
+      "translation_ru": "участвовать в",
+      "translation_uz": "qatnashmoq, ishtirok etmoq",
+      "collocations": [
+        "take part in a competition",
+        "take part in a discussion",
+        "take part in a project"
+      ]
+    },
+    {
+      "word": "take care of",
+      "part_of_speech": "phrase",
+      "definition": "To give a person or thing the help and attention they need.",
+      "example": "Who will take care of your cat when you're on holiday?",
+      "translation_ru": "заботиться о",
+      "translation_uz": "qaramoq, gʻamxoʻrlik qilmoq",
+      "collocations": [
+        "take care of a child",
+        "take care of yourself",
+        "take good care of something"
+      ],
+      "word_family": [
+        {
+          "word": "careful",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "caring",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "take place",
+      "part_of_speech": "phrase",
+      "definition": "To happen at a certain time, usually after being planned.",
+      "example": "The opening ceremony will take place on 1 September in the main hall.",
+      "translation_ru": "состояться, проходить",
+      "translation_uz": "boʻlib oʻtmoq",
+      "collocations": [
+        "take place in summer",
+        "take place every year",
+        "take place online"
+      ]
+    },
+    {
+      "word": "take a break",
+      "part_of_speech": "phrase",
+      "definition": "To stop what you are doing for a short time.",
+      "example": "You've been studying for three hours. Let's take a break and have some tea.",
+      "translation_ru": "сделать перерыв",
+      "translation_uz": "tanaffus qilmoq",
+      "collocations": [
+        "take a short break",
+        "take a break from work",
+        "time to take a break"
+      ]
+    },
+    {
+      "word": "take notes",
+      "part_of_speech": "phrase",
+      "definition": "To write down the important points while someone is speaking.",
+      "example": "I always take notes in lectures so I can read them again later.",
+      "translation_ru": "делать записи, конспектировать",
+      "translation_uz": "yozib bormoq, konspekt qilmoq",
+      "collocations": [
+        "take notes in class",
+        "take notes during a meeting",
+        "take detailed notes"
+      ]
+    },
+    {
+      "word": "take up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To start doing a new hobby or sport.",
+      "example": "I've decided to take up tennis to get more exercise.",
+      "translation_ru": "начать заниматься (чем-то)",
+      "translation_uz": "(biror mashgʻulotni) boshlamoq",
+      "collocations": [
+        "take up tennis",
+        "take up a hobby",
+        "take up painting"
+      ]
+    },
+    {
+      "word": "take after",
+      "part_of_speech": "phrasal verb",
+      "definition": "To look or be like an older person in your family.",
+      "example": "You really take after your mother. You have the same eyes and the same laugh.",
+      "translation_ru": "быть похожим на (родственника)",
+      "translation_uz": "(ota-onasiga) tortmoq, oʻxshamoq",
+      "collocations": [
+        "take after your father",
+        "take after your grandmother"
+      ]
+    },
+    {
+      "word": "take responsibility",
+      "part_of_speech": "phrase",
+      "definition": "To accept that something is your job or your fault.",
+      "example": "You broke the window, so you should take responsibility for it.",
+      "translation_ru": "взять на себя ответственность",
+      "translation_uz": "masʼuliyatni oʻz zimmasiga olmoq",
+      "collocations": [
+        "take responsibility for a mistake",
+        "take full responsibility",
+        "take responsibility for your actions"
+      ],
+      "word_family": [
+        {
+          "word": "responsible",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "irresponsible",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "have a look",
+      "part_of_speech": "phrase",
+      "definition": "To see or check something quickly.",
+      "example": "My laptop is making a strange sound. Can you have a look at it?",
+      "translation_ru": "взглянуть, посмотреть",
+      "translation_uz": "bir koʻrib qoʻymoq",
+      "collocations": [
+        "have a look at a photo",
+        "have a quick look",
+        "have a look around"
+      ]
+    },
+    {
+      "word": "have no idea",
+      "part_of_speech": "phrase",
+      "definition": "To not know at all.",
+      "example": "I have no idea where my keys are. I've looked everywhere!",
+      "translation_ru": "понятия не иметь",
+      "translation_uz": "mutlaqo bilmaslik",
+      "collocations": [
+        "have no idea why",
+        "have no idea what to do",
+        "have no idea how it works"
+      ]
+    },
+    {
+      "word": "have trouble",
+      "part_of_speech": "phrase",
+      "definition": "To find something difficult to do.",
+      "example": "I sometimes have trouble sleeping when it's hot.",
+      "translation_ru": "испытывать трудности с",
+      "translation_uz": "qiynalmoq",
+      "collocations": [
+        "have trouble sleeping",
+        "have trouble with maths",
+        "have trouble finding a job"
+      ],
+      "word_family": [
+        {
+          "word": "troublesome",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "have a chat",
+      "part_of_speech": "phrase",
+      "definition": "To talk with someone in a friendly, relaxed way.",
+      "example": "Come round for a cup of tea and we can have a chat.",
+      "translation_ru": "поболтать",
+      "translation_uz": "gaplashib oʻtirmoq, suhbatlashmoq",
+      "collocations": [
+        "have a chat with a friend",
+        "have a quick chat",
+        "have a long chat"
+      ],
+      "word_family": [
+        {
+          "word": "chatty",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "in common",
+      "part_of_speech": "phrase",
+      "definition": "Shared by two or more people, such as interests or experiences.",
+      "example": "Malika and I have a lot in common: we both love films and hate cooking.",
+      "translation_ru": "(иметь) общее",
+      "translation_uz": "umumiy, oʻxshash (jihat)",
+      "collocations": [
+        "have a lot in common",
+        "have nothing in common",
+        "one thing in common"
+      ]
+    }
+  ]
+}

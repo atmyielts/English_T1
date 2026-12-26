@@ -1,0 +1,91 @@
+{
+  "item": {
+    "slug": "b1-new-or-second-hand-clothes",
+    "title": "New or Second-Hand Clothes?",
+    "level": "B1",
+    "prompt_text": "Your college magazine has a page called ‘Yes or No?’. This month the sentence is: ‘It is better to buy second-hand clothes than new ones.’ Write a short text for the page. Say if you agree or disagree, give two reasons, support one of them with an example, and say something about the other side of the question.",
+    "genre": "opinion text",
+    "audience": "Readers of a college magazine",
+    "target_grammar": "Comparatives; first conditional; however and although",
+    "target_structure": "Opinion + reason 1 + example + reason 2 + the other side + final opinion",
+    "target_vocabulary": [
+      "second-hand",
+      "quality",
+      "price",
+      "waste",
+      "fashion",
+      "agree",
+      "however",
+      "choose"
+    ],
+    "expected_length_min": 120,
+    "expected_length_max": 160,
+    "checklist": [
+      {
+        "point": "Say if you agree or disagree",
+        "keywords": [
+          "i agree",
+          "i disagree",
+          "i don't agree",
+          "i do not agree",
+          "in my opinion",
+          "i think"
+        ]
+      },
+      {
+        "point": "Give two reasons",
+        "keywords": [
+          "first",
+          "another reason",
+          "also",
+          "secondly",
+          "second reason",
+          "because"
+        ]
+      },
+      {
+        "point": "Support a reason with an example",
+        "keywords": [
+          "for example",
+          "for instance",
+          "last year",
+          "last month",
+          "last winter",
+          "last autumn",
+          "i bought",
+          "i found",
+          "my friend",
+          "my sister"
+        ]
+      },
+      {
+        "point": "Mention the other side",
+        "keywords": [
+          "however",
+          "on the other hand",
+          "although",
+          "it is true",
+          "some people"
+        ]
+      },
+      {
+        "point": "Finish with your final opinion",
+        "keywords": [
+          "so my",
+          "so i",
+          "that is why",
+          "that's why",
+          "in the end",
+          "for me",
+          "therefore",
+          "to sum up"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 401
+  },
+  "children": []
+}

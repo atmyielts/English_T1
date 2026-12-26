@@ -1,0 +1,91 @@
+{
+  "item": {
+    "slug": "c1-discussion-machine-translation",
+    "title": "Class Discussion: Let the Machine Translate?",
+    "level": "C1",
+    "prompt_text": "You are taking a university course on language and society. Your professor has posted this question:\n\n‘A city council cannot afford human translators, so it plans to use machine translation to publish its whole website, including pages about school places, permits and fines, in eight languages. Is this a good decision?’\n\nAigerim: ‘Yes. An imperfect text in your own language is more useful than a perfect one you can't read.’\n\nJonas: ‘I'm not convinced. If a page about a fine is wrong, who is responsible? The resident will be the one who pays.’\n\nWrite a post that moves the discussion forward. Make your own position clear, engage with what your classmates actually say, and add a distinction or an example they have missed.",
+    "genre": "online discussion post",
+    "audience": "Your professor and classmates on a course about language and society",
+    "target_grammar": "Hedged claims; reference to others' views; conditional structures",
+    "target_structure": "Position → engagement with both posts → new distinction → example → implication",
+    "target_vocabulary": [
+      "accurate",
+      "resident",
+      "liable",
+      "consequence",
+      "distinguish",
+      "review",
+      "low-stakes",
+      "misleading",
+      "original"
+    ],
+    "expected_length_min": 140,
+    "expected_length_max": 210,
+    "checklist": [
+      {
+        "point": "Make your own position clear",
+        "keywords": [
+          "i would",
+          "i think",
+          "in my view",
+          "i agree",
+          "i side",
+          "my position",
+          "i'd"
+        ]
+      },
+      {
+        "point": "Engage with a classmate's actual argument",
+        "keywords": [
+          "aigerim",
+          "jonas"
+        ]
+      },
+      {
+        "point": "Add a distinction or a point they have missed",
+        "keywords": [
+          "distinguish",
+          "distinction",
+          "difference between",
+          "depends on",
+          "both",
+          "neither",
+          "what matters",
+          "some pages",
+          "other pages"
+        ]
+      },
+      {
+        "point": "Support it with an example",
+        "keywords": [
+          "for example",
+          "for instance",
+          "suppose",
+          "imagine",
+          "once",
+          "such as",
+          "my aunt",
+          "my friend",
+          "my mother",
+          "my father"
+        ]
+      },
+      {
+        "point": "Say what the council should do in practice",
+        "keywords": [
+          "council",
+          "should",
+          "could",
+          "label",
+          "check",
+          "human"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 400
+  },
+  "children": []
+}

@@ -1,0 +1,84 @@
+{
+  "item": {
+    "slug": "c2-refuse-a-friends-request",
+    "title": "Refuse a Favour That Crosses a Line",
+    "level": "C2",
+    "prompt_text": "A close friend is applying for a master's degree abroad and asks you to 'polish' her personal statement. When you open it, you find three rough notes and the message: 'You write so much better than me. Just make it sound good.' Talk to her. Refuse to write it, without preaching or implying that she's lazy, find out what lies behind the request, offer help that is more demanding of your time than doing it for her would be, and keep the friendship intact.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 165,
+    "target_grammar": "indirectness and mitigation between friends; mixed conditionals: If I wrote it, you'd have to…; were you to…",
+    "fluency_objective": "Alternate between speaking and drawing her out: ask, wait, pick up her words, and build the refusal from them.",
+    "pronunciation_objective": "Keep an affectionate, teasing melody through the refusal, then drop it for the one sentence you mean most seriously.",
+    "target_vocabulary": [
+      "I'm on your side",
+      "polish",
+      "put words in your mouth",
+      "I'd be lying if",
+      "sound like yourself",
+      "what's really bothering you",
+      "in your corner"
+    ],
+    "cues": [
+      {
+        "text": "a clear refusal",
+        "keywords": [
+          "not going to do that",
+          "i can't write",
+          "i won't write",
+          "i'm saying no",
+          "i can't do",
+          "not going to write"
+        ]
+      },
+      {
+        "text": "your reason, without preaching",
+        "keywords": [
+          "suppose i",
+          "if i wrote",
+          "speech",
+          "my paragraph",
+          "your words",
+          "your voice"
+        ]
+      },
+      {
+        "text": "what lies behind the request",
+        "keywords": [
+          "really bothering you",
+          "what's wrong",
+          "worried about",
+          "afraid",
+          "who told you",
+          "is it the"
+        ]
+      },
+      {
+        "text": "the help you can offer",
+        "keywords": [
+          "here's my offer",
+          "i'll read",
+          "i'll ask",
+          "saturday",
+          "i can help",
+          "questions",
+          "sit down with you"
+        ]
+      },
+      {
+        "text": "reassurance about the friendship",
+        "keywords": [
+          "on your side",
+          "in your corner",
+          "always have been",
+          "believe in you",
+          "proud of you"
+        ]
+      }
+    ],
+    "model_opening": "Right, I've opened your file, and I've got good news and bad news.",
+    "model_answer": "Right, I've opened your file, and I've got good news and bad news. The good news is that there isn't much to correct. Zuhra, it's three lines! One of them just says 'water???'. No, listen, I'm laughing because it's you. But I can't polish this, because there's nothing here yet to polish. I'd have to write it, and I'm not going to do that. Before you hang up, I'm not about to give you a speech on academic honesty. You know the rules, you signed the form. I'm thinking of something more selfish. Suppose I wrote it, and it worked. In April you'd be sitting in front of some professor who says, 'Tell me more about this wonderful paragraph on page one,' and it'd be my paragraph. You'd have to spend two years being somebody I'd invented. I don't want to put words in your mouth, not when you're about to be asked to defend them. So what's really bothering you? It isn't the grammar, is it? You write to me every day, and you're funnier in English than I am. Ah. Well, no, I don't think it's boring. Who told you that? You grew up in a village where the water came for two hours a day, and at thirteen you drew a map of every pipe, because you wanted to know who was getting yours. Do you honestly think the other applicants have got that? I'd be lying if I said I hadn't been jealous of that map. That's the 'water???', isn't it? You had it all along. OK, here's my offer, and it's a worse deal for me than writing the thing, so appreciate it. I'm coming over on Saturday with food. You talk, I ask annoying questions, and I write down exactly what you say, your words, not improved. Then you make a draft out of it, however ugly. After that I'll read it as many times as you like, and I'll put a line under every sentence where you don't sound like yourself. You won't enjoy it. I'm on your side in this, I always have been, and that's the reason I'm saying no. Being in your corner doesn't mean I get in the ring and take your place. So, Saturday. What do you want, manti or pizza? And bring the map.",
+    "sort_order": 530
+  },
+  "children": []
+}

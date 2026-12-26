@@ -1,0 +1,70 @@
+{
+  "item": {
+    "slug": "a2-jobs-and-rules-at-home",
+    "title": "Jobs and Rules at Home",
+    "level": "A2",
+    "prompt_text": "A student from another country is going to live with your family for a month. Explain how your home works: who does which jobs, two rules everyone follows, and one thing the student doesn't have to do.",
+    "prompt_type": "guided_response",
+    "task_type": "explain",
+    "target_duration_seconds": 65,
+    "target_grammar": "have to, don't have to, mustn't / can't for rules",
+    "fluency_objective": "Sound welcoming. After a rule, give the reason so it doesn't sound like an order.",
+    "pronunciation_objective": "Don't say the first 't' in 'mustn't': /ˈmʌsnt/. Make the difference between 'mustn't' and 'don't have to' very clear.",
+    "target_vocabulary": [
+      "take turns",
+      "do the washing-up",
+      "you have to",
+      "you mustn't",
+      "you don't have to",
+      "take off your shoes",
+      "let us know"
+    ],
+    "cues": [
+      {
+        "text": "who does which jobs",
+        "keywords": [
+          "cook",
+          "shopping",
+          "washing",
+          "clean",
+          "takes out",
+          "take turns",
+          "does the"
+        ]
+      },
+      {
+        "text": "the rules",
+        "keywords": [
+          "have to",
+          "mustn't",
+          "must",
+          "can't",
+          "rule",
+          "not allowed"
+        ]
+      },
+      {
+        "text": "a reason for a rule",
+        "keywords": [
+          "because",
+          "so that",
+          "goes to bed",
+          "sleep",
+          "that's why"
+        ]
+      },
+      {
+        "text": "what the student doesn't have to do",
+        "keywords": [
+          "don't have to",
+          "don't need to",
+          "needn't"
+        ]
+      }
+    ],
+    "model_opening": "Welcome! Let me tell you how our home works.",
+    "model_answer": "Welcome! Let me tell you how our home works. My mother and I cook, and my father does the shopping. My brother and I take turns to do the washing-up. This week it's him, and he isn't happy! There are two important rules. First, you have to take off your shoes at the door. There are some blue slippers for you. Second, you mustn't make noise after ten, because my grandmother goes to bed early and her room is next to yours. If you want to come home late, no problem, but please let us know. You don't have to cook or clean. But if you want to make us a dish from your country, we'd love that.",
+    "sort_order": 408
+  },
+  "children": []
+}

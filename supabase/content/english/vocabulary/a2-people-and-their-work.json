@@ -1,0 +1,256 @@
+{
+  "item": {
+    "title": "People and their work",
+    "description": "Say what people do, where they work and who they work for.",
+    "slug": "a2-people-and-their-work",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 570,
+    "topic": "jobs and companies"
+  },
+  "children": [
+    {
+      "word": "company",
+      "part_of_speech": "noun",
+      "definition": "A business that makes or sells things.",
+      "example": "She works for a big company that makes phones.",
+      "translation_ru": "компания, фирма",
+      "translation_uz": "kompaniya",
+      "collocations": [
+        "a big company",
+        "work for a company",
+        "start a company"
+      ]
+    },
+    {
+      "word": "boss",
+      "part_of_speech": "noun",
+      "definition": "The person who tells others at work what to do.",
+      "example": "I asked my boss for a free day on Friday.",
+      "translation_ru": "начальник",
+      "translation_uz": "boshliq",
+      "collocations": [
+        "a good boss",
+        "ask your boss",
+        "my new boss"
+      ],
+      "word_family": [
+        {
+          "word": "bossy",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "factory",
+      "part_of_speech": "noun",
+      "definition": "A big building where people and machines make things.",
+      "example": "My father works in a factory that makes cars.",
+      "translation_ru": "завод, фабрика",
+      "translation_uz": "zavod, fabrika",
+      "collocations": [
+        "a car factory",
+        "work in a factory",
+        "a factory worker"
+      ]
+    },
+    {
+      "word": "part-time",
+      "part_of_speech": "adjective",
+      "definition": "For only some hours of the day or week.",
+      "example": "I'm a student, so I have a part-time job: only ten hours a week.",
+      "translation_ru": "на неполный день",
+      "translation_uz": "yarim kunlik, toʻliqsiz ish kunli",
+      "collocations": [
+        "a part-time job",
+        "part-time work",
+        "a part-time worker"
+      ]
+    },
+    {
+      "word": "mechanic",
+      "part_of_speech": "noun",
+      "definition": "Someone whose job is to repair cars and other machines.",
+      "example": "The mechanic repaired our car in two hours.",
+      "translation_ru": "механик",
+      "translation_uz": "mexanik, avtousta",
+      "collocations": [
+        "a car mechanic",
+        "call a mechanic",
+        "work as a mechanic"
+      ],
+      "word_family": [
+        {
+          "word": "mechanical",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "lawyer",
+      "part_of_speech": "noun",
+      "definition": "Someone who knows the rules of a country and speaks for people in court.",
+      "example": "You should ask a lawyer before you sign this paper.",
+      "translation_ru": "юрист, адвокат",
+      "translation_uz": "advokat, yurist",
+      "collocations": [
+        "a good lawyer",
+        "talk to a lawyer",
+        "become a lawyer"
+      ],
+      "word_family": [
+        {
+          "word": "law",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "scientist",
+      "part_of_speech": "noun",
+      "definition": "Someone who studies nature or space and does tests.",
+      "example": "The scientist is studying water from a lake under a microscope.",
+      "translation_ru": "учёный",
+      "translation_uz": "olim",
+      "collocations": [
+        "a famous scientist",
+        "a computer scientist",
+        "a young scientist"
+      ],
+      "word_family": [
+        {
+          "word": "science",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "scientific",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "photographer",
+      "part_of_speech": "noun",
+      "definition": "Someone who takes pictures as a job.",
+      "example": "The photographer took 600 pictures at our wedding.",
+      "translation_ru": "фотограф",
+      "translation_uz": "fotograf, suratkash",
+      "collocations": [
+        "a wedding photographer",
+        "a famous photographer",
+        "work as a photographer"
+      ],
+      "word_family": [
+        {
+          "word": "photograph",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "photography",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "cleaner",
+      "part_of_speech": "noun",
+      "definition": "Someone who washes floors and windows as a job.",
+      "example": "The cleaner washes the office floors every evening.",
+      "translation_ru": "уборщик, уборщица",
+      "translation_uz": "farrosh",
+      "collocations": [
+        "an office cleaner",
+        "a school cleaner",
+        "work as a cleaner"
+      ],
+      "word_family": [
+        {
+          "word": "clean",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "electrician",
+      "part_of_speech": "noun",
+      "definition": "Someone who repairs lights and wires in houses.",
+      "example": "None of our lights work, so we called an electrician.",
+      "translation_ru": "электрик",
+      "translation_uz": "elektrik",
+      "collocations": [
+        "call an electrician",
+        "a good electrician",
+        "work as an electrician"
+      ],
+      "word_family": [
+        {
+          "word": "electric",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "electricity",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "actor",
+      "part_of_speech": "noun",
+      "definition": "Someone who plays people in films or in the theatre.",
+      "example": "He is a famous actor. He was in three films last year.",
+      "translation_ru": "актёр",
+      "translation_uz": "aktyor",
+      "collocations": [
+        "a famous actor",
+        "a film actor",
+        "become an actor"
+      ],
+      "word_family": [
+        {
+          "word": "act",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "acting",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "vet",
+      "part_of_speech": "noun",
+      "definition": "A doctor for animals.",
+      "example": "Our cat is ill, so we are taking her to the vet.",
+      "translation_ru": "ветеринар",
+      "translation_uz": "veterinar",
+      "collocations": [
+        "take a dog to the vet",
+        "call the vet",
+        "become a vet"
+      ]
+    },
+    {
+      "word": "artist",
+      "part_of_speech": "noun",
+      "definition": "Someone who paints or draws pictures.",
+      "example": "The artist painted this picture of the old city in one day.",
+      "translation_ru": "художник",
+      "translation_uz": "rassom",
+      "collocations": [
+        "a famous artist",
+        "a young artist",
+        "a street artist"
+      ],
+      "word_family": [
+        {
+          "word": "art",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "artistic",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

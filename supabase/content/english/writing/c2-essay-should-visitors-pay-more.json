@@ -1,0 +1,90 @@
+{
+  "item": {
+    "slug": "c2-essay-should-visitors-pay-more",
+    "title": "Essay: Should Foreign Visitors Pay More?",
+    "level": "C2",
+    "prompt_text": "Write an essay for your writing tutor on this topic:\n\nMany historic sites charge foreign visitors several times as much as local residents. Some people consider this perfectly fair, while others call it discrimination. Examine both positions and argue for your own.\n\nDo justice to the better version of each argument, and make sure that your own view does more than choose the middle.",
+    "genre": "essay",
+    "audience": "Your writing tutor",
+    "target_grammar": "Concession and rebuttal; nominal clauses as subjects; precise hedging",
+    "target_structure": "Reframed question → case for → case against → own principle → what follows from it",
+    "target_vocabulary": [
+      "discriminate",
+      "maintenance",
+      "taxpayer",
+      "subsidise",
+      "resident",
+      "proxy",
+      "transparent",
+      "resentment",
+      "justify"
+    ],
+    "expected_length_min": 270,
+    "expected_length_max": 340,
+    "checklist": [
+      {
+        "point": "Present the case for higher prices",
+        "keywords": [
+          "taxpayer",
+          "taxes",
+          "already paid",
+          "maintenance",
+          "afford",
+          "subsid"
+        ]
+      },
+      {
+        "point": "Present the case against them",
+        "keywords": [
+          "discriminat",
+          "passport",
+          "nationality",
+          "resent",
+          "unwelcome",
+          "unfair"
+        ]
+      },
+      {
+        "point": "Test at least one argument and do not simply report it",
+        "keywords": [
+          "however",
+          "and yet",
+          "on closer",
+          "breaks down",
+          "weak",
+          "does not follow",
+          "does not justify",
+          "overlook",
+          "crude"
+        ]
+      },
+      {
+        "point": "State your own principle clearly",
+        "keywords": [
+          "in my view",
+          "i would argue",
+          "my own view",
+          "i believe",
+          "seems to me",
+          "principle"
+        ]
+      },
+      {
+        "point": "Draw a practical conclusion from the principle",
+        "keywords": [
+          "in practice",
+          "should",
+          "would mean",
+          "ought to",
+          "therefore",
+          "it follows"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 401
+  },
+  "children": []
+}

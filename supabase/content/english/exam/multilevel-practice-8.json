@@ -1,0 +1,874 @@
+{
+  "id": "multilevel-practice-8",
+  "title": "Practice paper 8",
+  "level_focus": "B1",
+  "reading": {
+    "parts": [
+      {
+        "id": "r1",
+        "type": "gap_fill",
+        "level": "B1",
+        "title": "Part 1. Complete the text. Each missing word appears somewhere else in the text.",
+        "text": "My grandfather left his village last autumn and came to live with us on the fifth floor. He missed his garden, and all winter he stood at the window and said nothing. In March he carried six wooden boxes up the stairs and filled them with soil. My mother said that a balcony was for drying clothes, but nobody can stop my {{1}} when he has an idea. He planted tomatoes, onions and mint. Every morning he gave the plants water and talked to them as if they could hear him. The neighbours began to look up from the yard, and now three of our {{2}} have boxes like his. In July we picked the first {{3}}. They were small and not very red, but they tasted wonderful. When we go away in August, my sister will stay at home and give the plants enough {{4}}. Grandfather has written her two pages of instructions, but he will probably ring her every {{5}} before she has even had breakfast. Next year he wants to keep bees. My mother says that our balcony is too small for that, and he has not answered. He just stands at the {{6}} again, but this time he is looking at the roof.",
+        "answers": {
+          "1": "grandfather",
+          "2": "neighbours",
+          "3": "tomatoes",
+          "4": "water",
+          "5": "morning",
+          "6": "window"
+        }
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "level": "B1",
+        "title": "Part 2. Read the article and choose the correct answer.",
+        "text": "Shahnoza Karimova and her brother Bobur wanted to open a café. Then they added up the rent, the furniture and the repairs, and put the idea away. A few weeks later Bobur saw a photograph of a man selling ice cream from a three-wheeled bicycle. They bought an old delivery bike from a bakery for less than the price of a good phone, and their uncle, who repairs cars, fitted a small coffee machine on it.\n\nThey expected students to be their best customers, so for the first month they stood outside the university. Students loved taking pictures of the bike, but most of them walked on without buying anything. One rainy morning, on the way home, the chain came off outside the city hospital. While Bobur was putting it back, Shahnoza sold nineteen cups to nurses and drivers who had been working all night. The next day they went straight there.\n\nThe bike has its limits. It cannot go out in a strong wind, and the water tank is empty after eighty cups. The two also disagree about the future. Bobur wants a second bike with a hired seller. Shahnoza is not against earning more, but she says their customers come because she remembers who takes sugar and whose daughter has an exam.\n\nFor the moment they have found something in between. Since September they have been selling their own coffee beans in small paper bags, with a drawing of the bike on the front. The bags were meant for the regular customers, but people who have never seen the bike now order them online. 'Last week somebody asked me for our address,' says Bobur. 'I had to say it depends on the wind.'",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why didn't Shahnoza and Bobur open a café?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They could not find a good building."
+              },
+              {
+                "id": "B",
+                "text": "Their uncle advised them not to."
+              },
+              {
+                "id": "C",
+                "text": "They had never worked in one."
+              },
+              {
+                "id": "D",
+                "text": "It would have cost too much."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "2",
+            "prompt": "What did they learn outside the university?",
+            "options": [
+              {
+                "id": "A",
+                "text": "People may like a thing without buying it."
+              },
+              {
+                "id": "B",
+                "text": "Students prefer tea to coffee."
+              },
+              {
+                "id": "C",
+                "text": "Good photographs are the best way to find customers."
+              },
+              {
+                "id": "D",
+                "text": "It is better to start work later."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "3",
+            "prompt": "How did they find out that the hospital was a good place?",
+            "options": [
+              {
+                "id": "A",
+                "text": "A nurse told them about it."
+              },
+              {
+                "id": "B",
+                "text": "They asked their customers."
+              },
+              {
+                "id": "C",
+                "text": "It happened by accident."
+              },
+              {
+                "id": "D",
+                "text": "Bobur had once worked there."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "4",
+            "prompt": "What problem do they have with the bike?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The coffee machine often breaks."
+              },
+              {
+                "id": "B",
+                "text": "They can make only a certain number of cups."
+              },
+              {
+                "id": "C",
+                "text": "It is not allowed to stand in the city centre for long."
+              },
+              {
+                "id": "D",
+                "text": "It is too heavy to ride in the rain."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "5",
+            "prompt": "Why is Shahnoza unsure about a second bike?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Customers might miss the personal contact."
+              },
+              {
+                "id": "B",
+                "text": "They do not have the money to buy one."
+              },
+              {
+                "id": "C",
+                "text": "It would be hard to find a seller."
+              },
+              {
+                "id": "D",
+                "text": "She would like to earn less and rest more."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "6",
+            "prompt": "What was surprising about the bags of coffee?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Regular customers did not want them."
+              },
+              {
+                "id": "B",
+                "text": "They were more popular than the drinks."
+              },
+              {
+                "id": "C",
+                "text": "People who did not know the bike bought them."
+              },
+              {
+                "id": "D",
+                "text": "The drawing on them had to be changed."
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "id": "r3",
+        "type": "headings",
+        "level": "B2",
+        "title": "Part 3. Choose the best heading for each paragraph. There are two headings you do not need.",
+        "headings": [
+          {
+            "id": "i",
+            "text": "Get down to their level"
+          },
+          {
+            "id": "ii",
+            "text": "Use the zoom for distant things"
+          },
+          {
+            "id": "iii",
+            "text": "Clean the lens first"
+          },
+          {
+            "id": "iv",
+            "text": "Notice where the light is"
+          },
+          {
+            "id": "v",
+            "text": "Print the pictures you like"
+          },
+          {
+            "id": "vi",
+            "text": "Use your feet to get closer"
+          },
+          {
+            "id": "vii",
+            "text": "Look at what is behind them"
+          },
+          {
+            "id": "viii",
+            "text": "Keep the best and lose the rest"
+          }
+        ],
+        "paragraphs": [
+          {
+            "id": "1",
+            "text": "A phone lives in pockets, bags and kitchens, and its camera is touched by greasy fingers all day. If your evening pictures look as if they were taken in fog, the reason may be nothing more mysterious than that. A soft cotton cloth, or the corner of a clean T-shirt, takes three seconds.",
+            "answer": "iii"
+          },
+          {
+            "id": "2",
+            "text": "Spreading two fingers on the screen seems to bring a faraway tree nearer. On most phones, beyond a certain point, the camera simply cuts out part of the picture and enlarges it, and the details turn to porridge. Where it is possible and safe, walk towards the thing you want to photograph.",
+            "answer": "vi"
+          },
+          {
+            "id": "3",
+            "text": "Midday sun draws black shadows under people's eyes, and a lamp behind somebody's head turns them into a dark shape. Before you press the button, look around you. A face turned towards a window, or a street photographed an hour before sunset, needs no filter at all.",
+            "answer": "iv"
+          },
+          {
+            "id": "4",
+            "text": "Small children and cats look rather alike when they are photographed from above: a big head, two tiny feet and a lot of carpet. Sit on the floor, or lie on it if you must. From there the child is no longer a small thing in a room but the main character.",
+            "answer": "i"
+          },
+          {
+            "id": "5",
+            "text": "Your friend is smiling, but there may be a rubbish bin beside her shoulder, or a tree that seems to grow out of her head. We do not notice such things at the time because we are looking at her face. Take one step to the left, or ask her to move, and check the edges of the screen before you shoot.",
+            "answer": "vii"
+          },
+          {
+            "id": "6",
+            "text": "Forty nearly identical pictures of one cake are not forty memories. On the bus home, pick the two you like and delete the others at once, while you still remember why you took them. An album of thirty photographs is looked at by the whole family; one of three thousand is opened by no one.",
+            "answer": "viii"
+          }
+        ]
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Read the text and choose the correct answer.",
+        "text": "Tall buildings are usually explained by steel. Certainly, once a metal frame could carry the weight, walls no longer needed to be metres thick at the bottom. But a frame alone would have produced towers whose upper half nobody wanted. Before the middle of the nineteenth century, few houses rose above five or six storeys, and the main reason was neither engineering nor law. It was the human leg.\n\nMachines for lifting goods had existed since ancient times, yet people were reluctant to ride in them, and sensibly so, for if the rope broke, everything fell. In 1854, at an exhibition in New York, Elisha Otis stood on a platform high above the crowd and had the rope cut. The platform dropped a short way and stopped, held by a brake that worked without anybody's help. Other people could already sell the public a way of going up. Otis was selling the confidence that one would not come down too quickly.\n\nThe effect on cities went beyond their height. In the apartment houses of Paris, the wealthy had traditionally lived just above the street, while servants and students climbed to cold rooms under the roof. The lift gradually turned this arrangement on its head. What had been the least desirable part of a house acquired a view, clean air and a distance from the noise of the street, and could eventually be advertised under the flattering name of penthouse. The same number of stairs that had once lowered a rent now raised it, provided that no one had to use them.\n\nIt is tempting to conclude that inventions change what we want. More often, perhaps, they change what we are willing to put up with, and the rest follows. Nobody in 1850 had been complaining about the lack of skyscrapers. People merely disliked stairs, and a device that solved this small and unglamorous problem ended by redrawing the skyline.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "According to paragraph 1, what was the main thing that kept houses low before the middle of the nineteenth century?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The weight of the metal frames."
+              },
+              {
+                "id": "B",
+                "text": "The effort of climbing stairs."
+              },
+              {
+                "id": "C",
+                "text": "The laws of the larger cities."
+              },
+              {
+                "id": "D",
+                "text": "The high price of building land."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "prompt": "Why did people avoid riding in lifting machines?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They had never seen one working."
+              },
+              {
+                "id": "B",
+                "text": "They found them slow and noisy."
+              },
+              {
+                "id": "C",
+                "text": "They thought them suitable only for servants."
+              },
+              {
+                "id": "D",
+                "text": "They were afraid that they might fall."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "3",
+            "prompt": "What did Otis's demonstration show?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The platform was safe even if the rope failed."
+              },
+              {
+                "id": "B",
+                "text": "The platform could carry more than any other."
+              },
+              {
+                "id": "C",
+                "text": "A new kind of rope could not be broken."
+              },
+              {
+                "id": "D",
+                "text": "A lift could reach the top of any building."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "prompt": "How did the lift affect apartment houses in Paris?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Rents became lower on every floor."
+              },
+              {
+                "id": "B",
+                "text": "Servants moved to the ground floor."
+              },
+              {
+                "id": "C",
+                "text": "The streets around them became quieter and cleaner."
+              },
+              {
+                "id": "D",
+                "text": "The top floors became the most attractive."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "5",
+            "prompt": "What does 'turned this arrangement on its head' mean?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Made it more dangerous."
+              },
+              {
+                "id": "B",
+                "text": "Made it more complicated than it had been."
+              },
+              {
+                "id": "C",
+                "text": "Made it the opposite of what it was."
+              },
+              {
+                "id": "D",
+                "text": "Made it known in other cities."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "prompt": "What does the writer suggest about inventions in the last paragraph?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They succeed only when the public demands them."
+              },
+              {
+                "id": "B",
+                "text": "They can have large effects by removing small annoyances."
+              },
+              {
+                "id": "C",
+                "text": "They usually make people want far more than they really need."
+              },
+              {
+                "id": "D",
+                "text": "They are seldom understood by those who create them."
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "type": "dialogues",
+        "level": "B1",
+        "title": "Part 1. Listen to six short conversations. Choose the correct answer for each.",
+        "items": [
+          {
+            "id": "1",
+            "script": "Woman: Are you going to eat that last piece of pizza?\nMan: I was saving it for my brother, he's coming home late. But he said he'd eat at work, so go ahead.",
+            "prompt": "Who will probably eat the pizza?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The man."
+              },
+              {
+                "id": "B",
+                "text": "The woman."
+              },
+              {
+                "id": "C",
+                "text": "The man's brother."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "script": "Man: Excuse me, I bought these headphones here yesterday, and only one side works.\nWoman: Do you have the receipt?\nMan: It's on my phone, somewhere. My battery's dead.\nWoman: You can use our charger while you wait.",
+            "prompt": "What does the man need to do first?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Choose another pair of headphones."
+              },
+              {
+                "id": "B",
+                "text": "Go home and look for the receipt."
+              },
+              {
+                "id": "C",
+                "text": "Get his phone working again."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "3",
+            "script": "Woman: What did you think of the new teacher?\nMan: I was nervous when she said we'd have homework every day. But it only takes ten minutes, and she explains things twice if we don't understand.\nWoman: So better than last year.",
+            "prompt": "What is the man's opinion of the teacher?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She is helpful."
+              },
+              {
+                "id": "B",
+                "text": "She is too strict."
+              },
+              {
+                "id": "C",
+                "text": "She gives too much homework."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "script": "Man: The lift's broken again.\nWoman: I know, I met the engineer. He says the part is coming from abroad, so it'll be at least a week.\nMan: And I've got a new fridge arriving tomorrow!\nWoman: Can't they bring it when the lift's working?",
+            "prompt": "What does the woman suggest?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Changing the delivery date."
+              },
+              {
+                "id": "B",
+                "text": "Calling the engineer again."
+              },
+              {
+                "id": "C",
+                "text": "Carrying the fridge upstairs."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "5",
+            "script": "Woman: I'd love to come skiing with you, but I've never done it.\nMan: Nor had my wife until last winter. There's a teacher for beginners, and you can rent everything there.\nWoman: Then I've got no excuse, have I?",
+            "prompt": "What does the woman mean at the end?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She would rather stay at home."
+              },
+              {
+                "id": "B",
+                "text": "She has to buy some equipment."
+              },
+              {
+                "id": "C",
+                "text": "She is willing to go skiing."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "script": "Man: Is it me, or is the picture crooked?\nWoman: It's the wall, I think. The house is two hundred years old. Nothing is straight.\nMan: I like it. Everything in my flat is straight, and it's got no character at all.",
+            "prompt": "What does the man think of the house?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It needs to be repaired as soon as possible."
+              },
+              {
+                "id": "B",
+                "text": "It is more interesting than his flat."
+              },
+              {
+                "id": "C",
+                "text": "It is not safe to live in."
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "type": "notes",
+        "level": "B1",
+        "title": "Part 2. Listen to a man who rents out bicycles. Complete the notes with ONE word or a number.",
+        "script": "Right, here are your bikes. Let me explain how it works before you ride off. You've paid for the whole day, so please bring them back by eight this evening. We lock the door soon after that, and then we have to charge you for a second day. The green line on your map is the route round the lake. It's twenty-two kilometres long, and it's flat nearly all the way. There's one hill, just after the old mill, and most people get off and push. Go round with the lake on your left, because then you'll have the wind behind you on the way home. There's free drinking water at the campsite, but you can't buy food anywhere until you reach the village, so take some sandwiches. The village bakery is good, but it closes at two. You'll find a pump and a small repair kit in the bag under the seat. If something serious happens, don't try to fix it yourselves. Phone us, and tell us the number on the nearest wooden post. There's one every kilometre, and we'll come out with the van. Helmets are included. Oh, and one more thing. I need to keep a document from one of you. A student card is fine. I don't need a passport.",
+        "notes": [
+          {
+            "id": "1",
+            "before": "Return the bikes by",
+            "after": "in the evening",
+            "answers": [
+              "eight",
+              "8"
+            ]
+          },
+          {
+            "id": "2",
+            "before": "Length of the route:",
+            "after": "kilometres",
+            "answers": [
+              "twenty-two",
+              "22",
+              "twenty two"
+            ]
+          },
+          {
+            "id": "3",
+            "before": "There is a hill after the old",
+            "after": "",
+            "answers": [
+              "mill"
+            ]
+          },
+          {
+            "id": "4",
+            "before": "Free water: at the",
+            "after": "",
+            "answers": [
+              "campsite"
+            ]
+          },
+          {
+            "id": "5",
+            "before": "If you need help, give the number on the nearest",
+            "after": "",
+            "answers": [
+              "post"
+            ]
+          },
+          {
+            "id": "6",
+            "before": "Leave one",
+            "after": "card with the man",
+            "answers": [
+              "student"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "level": "B2",
+        "title": "Part 3. Listen to two cousins talking about a summer job. Choose the correct answer.",
+        "script": "Farid: Have you answered the hotel yet?\nAnna: No. They want to know by tomorrow, and I keep changing my mind.\nFarid: It's a summer by the lake, and they pay you for it. What's there to think about?\nAnna: My German. I've got the language exam in September, and I'd planned to spend July and August on it.\nFarid: You told me half the guests there are German.\nAnna: They are, but I'd be in the kitchen. The only people I'd speak to are the other people washing plates.\nFarid: Did you ask about reception?\nAnna: They've already got somebody. The manager did say that the breakfast team needs help, and they're in the dining room with the guests.\nFarid: Well, that's your answer. Say yes, but only for breakfasts. You'd be free by eleven, and then you'd have the whole day for your books.\nAnna: And get up at five every morning for two months?\nFarid: You get up at five before every exam anyway. I've seen you.\nAnna: That's panic, it's different. The other problem is the money. The breakfast team earn less, because the hours are shorter.\nFarid: How much do you need?\nAnna: Enough for the exam fee and a new laptop. With breakfasts only, I could pay the fee, but the laptop would have to wait until winter.\nFarid: Your old one still switches on, doesn't it?\nAnna: Most days.\nFarid: Then I think you know what to write to them.\nAnna: I do. But I'm going to ask for Sundays off as well. The worst they can say is no.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why hasn't Anna answered the hotel yet?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She is worried about preparing for an exam."
+              },
+              {
+                "id": "B",
+                "text": "She does not want to spend her summer by the lake."
+              },
+              {
+                "id": "C",
+                "text": "She is waiting for a better offer."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "2",
+            "prompt": "What does Anna see as the disadvantage of the kitchen job?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The work would make her tired."
+              },
+              {
+                "id": "B",
+                "text": "The working day would be too long."
+              },
+              {
+                "id": "C",
+                "text": "She could not practise her German."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "3",
+            "prompt": "What does Farid say about getting up early?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He will ring her every morning."
+              },
+              {
+                "id": "B",
+                "text": "Anna has shown that she can do it."
+              },
+              {
+                "id": "C",
+                "text": "Nobody can do it for two months."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "4",
+            "prompt": "What will Anna have to do if she works only at breakfast?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Borrow the money for the exam fee."
+              },
+              {
+                "id": "B",
+                "text": "Take the exam later in the year."
+              },
+              {
+                "id": "C",
+                "text": "Buy a laptop later than she wanted."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "prompt": "What does Anna mean by 'Most days'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She uses her computer very often."
+              },
+              {
+                "id": "B",
+                "text": "Her computer sometimes does not work."
+              },
+              {
+                "id": "C",
+                "text": "She has lent her computer to someone."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "6",
+            "prompt": "What will Anna probably write to the hotel?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She will accept, but on certain conditions."
+              },
+              {
+                "id": "B",
+                "text": "She will come if she can work at reception."
+              },
+              {
+                "id": "C",
+                "text": "She cannot work there this summer."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Listen to a short talk. Choose the correct answer.",
+        "script": "I'd like you to think about a sound: the short beep at the supermarket checkout. It's such an ordinary noise that it's hard to imagine it had to be invented, and harder still to believe that it took a quarter of a century.\nThe idea goes back to the late nineteen forties. A young American engineer named Joseph Woodland was sitting on a beach, wondering how a shop could read information automatically. He'd learned Morse code as a boy, so he drew some dots and dashes in the sand, and then, almost without thinking, he pulled his fingers towards him and stretched them into lines. Thick lines, thin lines. He and a colleague received a patent for their bar code in nineteen fifty-two. And then nothing happened.\nWhy not? For one thing, reading the lines needed a strong, narrow beam of light, and the laser hadn't been invented. But there was a second obstacle, which I find more interesting, because no engineer could remove it. A shop had no reason to buy an expensive scanner until most products carried a code, and a factory had no reason to print a code until shops had scanners. Each side was waiting for the other.\nWhat broke the circle was a committee. In the early seventies, representatives of the big food companies and supermarkets sat down and agreed on one single code for everybody. In June nineteen seventy-four, in a small town in Ohio, the first product was scanned. It was a packet of chewing gum.\nEven then, it spread slowly. Customers complained, because shops had stopped printing the price on every packet, and they didn't trust the machine. What finally convinced the shops was something they hadn't expected. The speed at the checkout was welcome, but the real treasure was the information. For the first time, a shop knew each evening exactly what it had sold and what it had to order.\nSo next time you hear that beep, remember what you're listening to. It's partly a price, and partly an agreement.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why does the speaker begin with the sound of the checkout?",
+            "options": [
+              {
+                "id": "A",
+                "text": "To complain about the amount of noise in supermarkets."
+              },
+              {
+                "id": "B",
+                "text": "To show that a familiar thing has a long history."
+              },
+              {
+                "id": "C",
+                "text": "To explain how a scanner produces a beep."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "prompt": "Where did Woodland get the idea of using lines?",
+            "options": [
+              {
+                "id": "A",
+                "text": "From a code he had learned when he was young."
+              },
+              {
+                "id": "B",
+                "text": "From the marks that the waves had left on the beach."
+              },
+              {
+                "id": "C",
+                "text": "From a machine used in his local shop."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "3",
+            "prompt": "What was the second obstacle?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The laser was considered too dangerous."
+              },
+              {
+                "id": "B",
+                "text": "The first scanners made too many mistakes."
+              },
+              {
+                "id": "C",
+                "text": "Neither side wanted to spend money first."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "4",
+            "prompt": "What finally made the bar code possible?",
+            "options": [
+              {
+                "id": "A",
+                "text": "An agreement between the companies."
+              },
+              {
+                "id": "B",
+                "text": "A better and cheaper scanner."
+              },
+              {
+                "id": "C",
+                "text": "A new law about the packaging of food."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "5",
+            "prompt": "Why were some customers unhappy with the new system?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The queues at the checkout became longer."
+              },
+              {
+                "id": "B",
+                "text": "They could not see the price on each item."
+              },
+              {
+                "id": "C",
+                "text": "They had to scan the products themselves."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "6",
+            "prompt": "What advantage had the shops not expected?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Shorter queues at the checkout."
+              },
+              {
+                "id": "B",
+                "text": "Lower wages for their staff."
+              },
+              {
+                "id": "C",
+                "text": "Exact knowledge of what was sold."
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "input": {
+      "from": "Akmal Tashev, Customer Service Manager, City Bus Company",
+      "subject": "Changes to bus route 18",
+      "body": "Dear passengers,\n\nFrom 1 September bus 18 will no longer stop at the university. The nearest stop will be outside the post office, ten minutes away on foot. Buses will come every fifteen minutes instead of every thirty, and a travel card will replace paper tickets. Please tell us how you use this route, what you think of the changes, and what information you need about the new card.\n\nAkmal Tashev, Customer Service Manager"
+    },
+    "task11": "Write an email to your friend, who takes the same bus. Tell your friend how you feel about the changes and what you are going to do. Write about 50 words.",
+    "task12": "Write an email to the customer service manager. Explain how the changes affect you, answer his questions and suggest one improvement. Write 120-150 words.",
+    "part2": "You are writing a post for an online discussion forum for young people. The topic is: 'Everyone should learn to cook and look after a home before they become an adult.' Give your opinion, think about what people could gain and lose, and support your ideas with examples. Write 180-200 words."
+  },
+  "speaking": {
+    "part11": [
+      "Which room in your home do you like best, and why?",
+      "What do you usually buy when you go shopping?",
+      "Tell me about a person in your family you are close to."
+    ],
+    "part12": {
+      "scene": "Picture A: an old shoemaker repairing a boot by hand in a small workshop. Picture B: a factory hall where machines and a few workers in uniform produce hundreds of identical shoes.",
+      "questions": [
+        "Describe and compare the two pictures. What do you see?",
+        "Why do people often throw things away instead of repairing them?",
+        "Would you like a job in which you work with your hands? Why or why not?"
+      ]
+    },
+    "part2": {
+      "scene": "A picture of a grandmother and her teenage grandson laughing together over an old photograph album.",
+      "questions": [
+        "Tell me about something you have learned from an older person.",
+        "What are the advantages and disadvantages of several generations living in one house?",
+        "Do young people respect the experience of older people enough today? Why or why not?"
+      ]
+    },
+    "part3": {
+      "statement": "Private cars should be banned from city centres.",
+      "for": [
+        "The air would be cleaner",
+        "Streets would be safer for children and cyclists",
+        "Buses would move faster"
+      ],
+      "against": [
+        "Some people cannot walk far or use public transport",
+        "Shops might lose customers",
+        "Traffic would move to other districts"
+      ]
+    }
+  }
+}

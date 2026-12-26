@@ -1,0 +1,242 @@
+{
+  "item": {
+    "title": "University Life",
+    "description": "Talk about courses, people and rules at university, at home or abroad.",
+    "slug": "b2-university-life",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 510,
+    "topic": "higher education"
+  },
+  "children": [
+    {
+      "word": "tutor",
+      "part_of_speech": "noun",
+      "definition": "A teacher who helps one student or a small group with their studies.",
+      "example": "My tutor reads my essays and meets me every second Thursday.",
+      "translation_ru": "преподаватель-наставник",
+      "translation_uz": "tyutor, murabbiy oʻqituvchi",
+      "collocations": [
+        "a personal tutor",
+        "a private tutor",
+        "meet your tutor"
+      ],
+      "word_family": [
+        {
+          "word": "tutorial",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "tutoring",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "seminar",
+      "part_of_speech": "noun",
+      "definition": "A class in which a small group discusses a topic with a teacher.",
+      "example": "In a seminar you are expected to speak, not just take notes.",
+      "translation_ru": "семинар",
+      "translation_uz": "seminar mashgʻuloti",
+      "collocations": [
+        "attend a seminar",
+        "lead a seminar",
+        "a weekly seminar"
+      ]
+    },
+    {
+      "word": "campus",
+      "part_of_speech": "noun",
+      "definition": "The buildings of a university and the land around them.",
+      "example": "There are three cafés and a swimming pool on campus.",
+      "translation_ru": "университетский городок, кампус",
+      "translation_uz": "universitet shaharchasi",
+      "collocations": [
+        "live on campus",
+        "a university campus",
+        "off campus"
+      ]
+    },
+    {
+      "word": "undergraduate",
+      "part_of_speech": "noun",
+      "definition": "A student who is studying for a first degree.",
+      "example": "As an undergraduate, he studied chemistry, but his master's was in design.",
+      "translation_ru": "студент бакалавриата",
+      "translation_uz": "bakalavr talabasi",
+      "collocations": [
+        "an undergraduate course",
+        "an undergraduate student",
+        "first-year undergraduates"
+      ],
+      "word_family": [
+        {
+          "word": "postgraduate",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "graduate",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "tuition fees",
+      "part_of_speech": "plural noun",
+      "definition": "The money that you pay to be taught at a school or university.",
+      "example": "She works in the summer to pay part of her tuition fees.",
+      "translation_ru": "плата за обучение",
+      "translation_uz": "oʻqish uchun toʻlov, kontrakt puli",
+      "collocations": [
+        "pay tuition fees",
+        "high tuition fees",
+        "cover your tuition fees"
+      ]
+    },
+    {
+      "word": "dissertation",
+      "part_of_speech": "noun",
+      "definition": "A long piece of writing on one subject that you do for a university degree.",
+      "example": "His dissertation is 12,000 words long and it is about bees in cities.",
+      "translation_ru": "дипломная работа, диссертация",
+      "translation_uz": "diplom ishi, dissertatsiya",
+      "collocations": [
+        "write a dissertation",
+        "a dissertation on",
+        "submit your dissertation"
+      ]
+    },
+    {
+      "word": "plagiarism",
+      "part_of_speech": "noun",
+      "definition": "The act of using somebody else's words or ideas and pretending that they are your own.",
+      "example": "Copying a paragraph from a website without naming the source is plagiarism.",
+      "translation_ru": "плагиат",
+      "translation_uz": "koʻchirmachilik, plagiat",
+      "collocations": [
+        "be accused of plagiarism",
+        "avoid plagiarism",
+        "check for plagiarism"
+      ],
+      "word_family": [
+        {
+          "word": "plagiarise",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "extracurricular",
+      "part_of_speech": "adjective",
+      "definition": "Done at school or university in addition to your normal classes.",
+      "example": "Drama club was the only extracurricular activity that fitted my timetable.",
+      "translation_ru": "внеучебный",
+      "translation_uz": "darsdan tashqari",
+      "collocations": [
+        "extracurricular activities",
+        "extracurricular interests"
+      ],
+      "word_family": [
+        {
+          "word": "curriculum",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "enrol",
+      "part_of_speech": "verb",
+      "definition": "To put your name on the official list of students for a course.",
+      "example": "You can enrol on the free programming course until Friday.",
+      "translation_ru": "записаться (на курс)",
+      "translation_uz": "kursga yozilmoq",
+      "collocations": [
+        "enrol on a course",
+        "enrol at a university",
+        "enrol online"
+      ],
+      "word_family": [
+        {
+          "word": "enrolment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "curriculum",
+      "part_of_speech": "noun",
+      "definition": "The subjects that are taught at a school or on a course.",
+      "example": "Computer science has been part of the school curriculum for many years.",
+      "translation_ru": "учебная программа",
+      "translation_uz": "oʻquv dasturi",
+      "collocations": [
+        "the school curriculum",
+        "the national curriculum",
+        "be on the curriculum"
+      ],
+      "word_family": [
+        {
+          "word": "curricular",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "extracurricular",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "coursework",
+      "part_of_speech": "noun",
+      "definition": "Written or practical work that you do during the term and that counts towards your final mark.",
+      "example": "Half of the final grade comes from coursework and half from the exam.",
+      "translation_ru": "текущие письменные работы (идущие в зачёт)",
+      "translation_uz": "semestr davomidagi baholanadigan ishlar",
+      "collocations": [
+        "hand in coursework",
+        "finish your coursework",
+        "marks for coursework"
+      ]
+    },
+    {
+      "word": "faculty",
+      "part_of_speech": "noun",
+      "definition": "A department or a group of departments in a university.",
+      "example": "The law faculty is in the old building next to the river.",
+      "translation_ru": "факультет",
+      "translation_uz": "fakultet",
+      "collocations": [
+        "the faculty of medicine",
+        "the law faculty",
+        "a member of the faculty"
+      ]
+    },
+    {
+      "word": "gap year",
+      "part_of_speech": "noun phrase",
+      "definition": "A break of about twelve months between school and university, spent working or travelling.",
+      "example": "During her gap year, Laylo taught Russian to children at a summer camp.",
+      "translation_ru": "год перерыва перед поступлением в вуз",
+      "translation_uz": "maktab bilan universitet orasidagi bir yillik tanaffus",
+      "collocations": [
+        "take a gap year",
+        "spend a gap year abroad",
+        "during your gap year"
+      ]
+    },
+    {
+      "word": "semester",
+      "part_of_speech": "noun",
+      "definition": "One of the two periods into which a year at university is divided.",
+      "example": "We have five subjects this semester and only four after the winter break.",
+      "translation_ru": "семестр",
+      "translation_uz": "semestr, yarim yillik",
+      "collocations": [
+        "the first semester",
+        "at the end of the semester",
+        "the autumn semester"
+      ]
+    }
+  ]
+}

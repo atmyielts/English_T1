@@ -1,0 +1,75 @@
+{
+  "item": {
+    "slug": "b2-charged-twice-call-the-bank",
+    "title": "Charged Twice: Call Your Bank",
+    "level": "B2",
+    "prompt_text": "You paid for a plane ticket online, the page froze, and you tried again. Now the money has left your account twice, but you only have one ticket. The airline told you to speak to the bank. Call the bank, explain the sequence of events, say what the airline told you, answer the suggestion that you should 'just wait', and make sure you know what happens next.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 125,
+    "target_grammar": "past perfect for order of events: the page had frozen before…; reported speech: they told me that…",
+    "fluency_objective": "Keep the sequence of events exact, using 'at ten past nine', 'a minute later' and 'by then'.",
+    "pronunciation_objective": "Pause before and after times, amounts and reference numbers so that the listener can write them down.",
+    "target_vocabulary": [
+      "I've been charged twice",
+      "the page froze",
+      "by then",
+      "according to the airline",
+      "I appreciate that",
+      "a reference number",
+      "just to confirm"
+    ],
+    "cues": [
+      {
+        "text": "what happened, in order",
+        "keywords": [
+          "charged twice",
+          "froze",
+          "paid again",
+          "twice",
+          "second time",
+          "waited"
+        ]
+      },
+      {
+        "text": "what the airline said",
+        "keywords": [
+          "according to",
+          "airline",
+          "they told me",
+          "they said",
+          "on their side"
+        ]
+      },
+      {
+        "text": "why you can't just wait",
+        "keywords": [
+          "rent",
+          "appreciate",
+          "the trouble is",
+          "can't wait",
+          "need the money",
+          "unfortunately",
+          "fee"
+        ]
+      },
+      {
+        "text": "what happens next",
+        "keywords": [
+          "reference",
+          "confirm",
+          "by thursday",
+          "when will",
+          "how long",
+          "contact me",
+          "complaint",
+          "hear"
+        ]
+      }
+    ],
+    "model_opening": "Good afternoon. I've been charged twice for the same plane ticket, and I'd like to sort it out today if possible.",
+    "model_answer": "Good afternoon. I've been charged twice for the same plane ticket, and I'd like to sort it out today if possible. Here's what happened. Yesterday evening, at about ten past nine, I was paying on the airline's website when the page froze. I waited for a couple of minutes, but I hadn't received a confirmation, so I went back and paid again. The second time it worked, and I got one ticket by email. By then, though, the money had left my account twice. Both payments are for one million, eight hundred and forty thousand soums, and they're three minutes apart. I called this morning, and according to the airline, they can only see one payment on their side, so the other one must be with you. I appreciate that these things sometimes correct themselves after a few days, and I'd normally be happy to wait. The trouble is that my rent goes out on Friday, and if that money isn't back, the payment will fail and I'll be charged a fee for it. So could you check whether the first payment is still pending, or whether it's actually gone through? Pending. OK, that's good news. Can you cancel it from your side, or does the airline have to release it? I see. Then I'd like to open a complaint now, please, and I'd like it noted that I called before Friday. Could you give me a reference number? Thank you. Just to confirm, you'll contact the airline today, and I'll have an answer by text message by Thursday at noon. And if I don't hear anything, I can call this number and give that reference. Perfect. Thanks for your help.",
+    "sort_order": 415
+  },
+  "children": []
+}

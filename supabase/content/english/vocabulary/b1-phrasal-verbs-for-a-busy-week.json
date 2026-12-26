@@ -1,0 +1,182 @@
+{
+  "item": {
+    "title": "Phrasal verbs for a busy week",
+    "description": "Talk about plans, delays, evenings out and nights without enough sleep.",
+    "slug": "b1-phrasal-verbs-for-a-busy-week",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 520,
+    "topic": "everyday phrasal verbs"
+  },
+  "children": [
+    {
+      "word": "look forward to",
+      "part_of_speech": "phrasal verb",
+      "definition": "To feel happy about something that is going to happen.",
+      "example": "I always look forward to the weekend, especially Friday evening.",
+      "translation_ru": "ждать с нетерпением",
+      "translation_uz": "orziqib kutmoq",
+      "collocations": [
+        "look forward to a trip",
+        "look forward to seeing you",
+        "look forward to the holidays"
+      ]
+    },
+    {
+      "word": "set off",
+      "part_of_speech": "phrasal verb",
+      "definition": "To start a journey.",
+      "example": "If we set off at five, we'll be in the mountains by nine.",
+      "translation_ru": "отправиться в путь",
+      "translation_uz": "yoʻlga chiqmoq",
+      "collocations": [
+        "set off early",
+        "set off for the airport",
+        "set off at dawn"
+      ]
+    },
+    {
+      "word": "put off",
+      "part_of_speech": "phrasal verb",
+      "definition": "To move something to a later time because you don't want to do it now.",
+      "example": "I often put off going to the dentist because I'm afraid.",
+      "translation_ru": "откладывать (на потом)",
+      "translation_uz": "kechiktirmoq, paysalga solmoq",
+      "collocations": [
+        "put off a meeting",
+        "put off doing homework",
+        "put off a decision"
+      ]
+    },
+    {
+      "word": "call off",
+      "part_of_speech": "phrasal verb",
+      "definition": "To decide that a planned event will not happen.",
+      "example": "They decided to call off the wedding. They are not getting married any more.",
+      "translation_ru": "отменить",
+      "translation_uz": "bekor qilmoq",
+      "collocations": [
+        "call off a match",
+        "call off a wedding",
+        "call off a trip"
+      ]
+    },
+    {
+      "word": "carry on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To continue doing something.",
+      "example": "Don't stop! Carry on reading. I'm listening.",
+      "translation_ru": "продолжать",
+      "translation_uz": "davom ettirmoq",
+      "collocations": [
+        "carry on working",
+        "carry on as normal",
+        "carry on with your work"
+      ]
+    },
+    {
+      "word": "stay up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To not go to bed until late.",
+      "example": "Don't stay up all night. You have an exam in the morning.",
+      "translation_ru": "не ложиться спать",
+      "translation_uz": "(kechasi) uxlamay oʻtirmoq",
+      "collocations": [
+        "stay up late",
+        "stay up all night",
+        "stay up to watch a match"
+      ]
+    },
+    {
+      "word": "eat out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To have a meal in a restaurant instead of at home.",
+      "example": "We usually cook at home, but we eat out on Fridays.",
+      "translation_ru": "есть вне дома, в кафе",
+      "translation_uz": "kafe yoki restoranda ovqatlanmoq",
+      "collocations": [
+        "eat out at weekends",
+        "eat out with friends",
+        "eat out once a week"
+      ]
+    },
+    {
+      "word": "hang out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To spend time with friends without doing anything special.",
+      "example": "After lessons we often hang out in the park and just talk.",
+      "translation_ru": "тусоваться, проводить время",
+      "translation_uz": "(doʻstlar bilan) vaqt oʻtkazmoq",
+      "collocations": [
+        "hang out with friends",
+        "hang out at the mall",
+        "a place to hang out"
+      ]
+    },
+    {
+      "word": "look after",
+      "part_of_speech": "phrasal verb",
+      "definition": "To make sure that a child, pet or old person is safe and has everything they need.",
+      "example": "I have to look after my little brother while our parents are at work.",
+      "translation_ru": "присматривать за",
+      "translation_uz": "qarab turmoq, boqmoq",
+      "collocations": [
+        "look after children",
+        "look after a pet",
+        "look after your health"
+      ]
+    },
+    {
+      "word": "fill in",
+      "part_of_speech": "phrasal verb",
+      "definition": "To write information in the empty spaces on a form.",
+      "example": "Please fill in this form with your name and address.",
+      "translation_ru": "заполнить (бланк)",
+      "translation_uz": "(anketani) toʻldirmoq",
+      "collocations": [
+        "fill in a form",
+        "fill in your details",
+        "fill in the gaps"
+      ]
+    },
+    {
+      "word": "turn down",
+      "part_of_speech": "phrasal verb",
+      "definition": "To say no to an offer or request.",
+      "example": "It's a great job. Why did you turn down their offer?",
+      "translation_ru": "отклонить, отказаться от",
+      "translation_uz": "rad etmoq",
+      "collocations": [
+        "turn down an offer",
+        "turn down a job",
+        "turn down an invitation"
+      ]
+    },
+    {
+      "word": "look up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To find information in a dictionary or on the internet.",
+      "example": "If you don't know a word, look up its meaning in a dictionary.",
+      "translation_ru": "посмотреть (в словаре, интернете)",
+      "translation_uz": "(lugʻatdan, internetdan) qarab topmoq",
+      "collocations": [
+        "look up a word",
+        "look up an address",
+        "look up information"
+      ]
+    },
+    {
+      "word": "end up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To finally be in a place or situation that you did not plan.",
+      "example": "If you follow his directions, you will end up in the wrong city!",
+      "translation_ru": "в итоге оказаться",
+      "translation_uz": "oxiri ... boʻlib qolmoq",
+      "collocations": [
+        "end up in hospital",
+        "end up paying more",
+        "end up alone"
+      ]
+    }
+  ]
+}

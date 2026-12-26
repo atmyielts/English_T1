@@ -1,0 +1,85 @@
+{
+  "item": {
+    "slug": "c1-reply-to-an-unfair-review",
+    "title": "Reply to an Unfair Review",
+    "level": "C1",
+    "prompt_text": "You own a small guesthouse. A guest has left this public review: ‘One star. Freezing room, rude owner, and breakfast was a joke. Stay away!’ These are the facts: the heating failed for one night in the whole street; you brought an extra heater and offered half of the price back, which the guest accepted. Breakfast is from 7 to 10; the guests came at 10.40 and were given tea, bread and fruit. You did speak sharply to them when you found them smoking in the room. Write a public reply. Correct the facts without sounding bitter, admit what you did wrong, and remember that the most important readers are people who have not booked yet.",
+    "genre": "public reply to a review",
+    "audience": "The guest who wrote the review, and future guests who will read your reply",
+    "target_grammar": "Neutral reporting of facts; concession; softened contradiction",
+    "target_structure": "Thanks → the cold night → breakfast → my own mistake → a word to future guests",
+    "target_vocabulary": [
+      "regret",
+      "heating",
+      "discount",
+      "accept",
+      "tone",
+      "in fairness",
+      "apologise",
+      "welcome",
+      "policy"
+    ],
+    "expected_length_min": 190,
+    "expected_length_max": 250,
+    "checklist": [
+      {
+        "point": "Open politely and without sarcasm",
+        "keywords": [
+          "thank you",
+          "dear",
+          "i am sorry",
+          "i'm sorry",
+          "hello"
+        ]
+      },
+      {
+        "point": "Explain the problem with the heating and what you did",
+        "keywords": [
+          "heating",
+          "heater",
+          "half"
+        ]
+      },
+      {
+        "point": "Correct the point about breakfast",
+        "keywords": [
+          "10.40",
+          "10:40",
+          "until 10",
+          "7 to 10",
+          "tea",
+          "after ten",
+          "late"
+        ]
+      },
+      {
+        "point": "Admit your own mistake",
+        "keywords": [
+          "sharply",
+          "my tone",
+          "i should",
+          "i was wrong",
+          "apologise",
+          "apologize",
+          "rude"
+        ]
+      },
+      {
+        "point": "Speak to future guests",
+        "keywords": [
+          "future guests",
+          "anyone",
+          "if you",
+          "guests who",
+          "other guests",
+          "welcome"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 410
+  },
+  "children": []
+}

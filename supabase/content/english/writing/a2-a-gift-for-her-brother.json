@@ -1,0 +1,89 @@
+{
+  "item": {
+    "slug": "a2-a-gift-for-her-brother",
+    "title": "A Gift for Her Brother",
+    "level": "A2",
+    "prompt_text": "Your friend Kamola writes: ‘Help! It's my brother's birthday on Saturday. He is going to be sixteen. He likes basketball and drawing, and I have only 150,000 so'm. What can I buy?’ Write a reply to Kamola. Suggest two different gifts, say why each one is good for him, say where she can buy one of them, and end in a friendly way.",
+    "genre": "reply to a friend",
+    "audience": "Your friend Kamola",
+    "target_grammar": "You could…; why don't you…?; cheaper, better",
+    "target_structure": "Hi + first idea and why + second idea and why + where to buy + friendly ending",
+    "target_vocabulary": [
+      "gift",
+      "you could",
+      "why don't you",
+      "cheap",
+      "pencils",
+      "basketball",
+      "near",
+      "good luck"
+    ],
+    "expected_length_min": 65,
+    "expected_length_max": 100,
+    "checklist": [
+      {
+        "point": "Suggest one gift",
+        "keywords": [
+          "you could",
+          "why don't you",
+          "what about",
+          "how about",
+          "buy him",
+          "get him"
+        ]
+      },
+      {
+        "point": "Suggest a second gift",
+        "keywords": [
+          "another",
+          "also",
+          "second",
+          "or you could",
+          "or you can",
+          "or buy",
+          "or get",
+          "the other"
+        ]
+      },
+      {
+        "point": "Say why the gifts are good for him",
+        "keywords": [
+          "because",
+          "he likes",
+          "he loves",
+          "he can",
+          "every day",
+          "useful"
+        ]
+      },
+      {
+        "point": "Say where she can buy one",
+        "keywords": [
+          "shop",
+          "bazaar",
+          "market",
+          "online",
+          "centre",
+          "center",
+          "mall",
+          "near"
+        ]
+      },
+      {
+        "point": "End in a friendly way",
+        "keywords": [
+          "let me know",
+          "good luck",
+          "tell me",
+          "see you",
+          "say happy birthday"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 401
+  },
+  "children": []
+}

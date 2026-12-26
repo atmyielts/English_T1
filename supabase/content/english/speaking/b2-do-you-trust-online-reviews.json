@@ -1,0 +1,78 @@
+{
+  "item": {
+    "slug": "b2-do-you-trust-online-reviews",
+    "title": "Do You Trust Online Reviews?",
+    "level": "B2",
+    "prompt_text": "An older relative wants to book a hotel and asks if the reviews on the internet can be trusted. Explain how you read reviews yourself, what makes you suspicious, give an example of a review that helped or misled you, and tell your relative what to do.",
+    "prompt_type": "guided_response",
+    "task_type": "explain",
+    "target_duration_seconds": 110,
+    "target_grammar": "modals of deduction: it must be, it can't have been, it might have been",
+    "fluency_objective": "Think aloud: show how you move from a clue in the review to a conclusion about the person who wrote it.",
+    "pronunciation_objective": "Stress the modal when you are sure: 'He CAN'T have stayed there', 'That MUST be the owner'.",
+    "target_vocabulary": [
+      "with a pinch of salt",
+      "it can't have been",
+      "suspiciously similar",
+      "somewhere in the middle",
+      "misleading",
+      "a red flag",
+      "read between the lines"
+    ],
+    "cues": [
+      {
+        "text": "how you read reviews",
+        "keywords": [
+          "i look at",
+          "i start",
+          "i go to",
+          "i check",
+          "i read",
+          "middle",
+          "dates",
+          "stars"
+        ]
+      },
+      {
+        "text": "what makes you suspicious",
+        "keywords": [
+          "suspicious",
+          "red flag",
+          "fake",
+          "similar",
+          "paid to",
+          "too good"
+        ]
+      },
+      {
+        "text": "an example of a review that helped or misled you",
+        "keywords": [
+          "last summer",
+          "once",
+          "last year",
+          "i booked",
+          "nearly",
+          "misleading",
+          "fooled",
+          "when we"
+        ]
+      },
+      {
+        "text": "your advice",
+        "keywords": [
+          "choose",
+          "you should",
+          "i'd recommend",
+          "pay attention",
+          "ring them",
+          "call them",
+          "make sure"
+        ]
+      }
+    ],
+    "model_opening": "You can trust them a bit, Grandad, but take every single one with a pinch of salt.",
+    "model_answer": "You can trust them a bit, Grandad, but take every single one with a pinch of salt. I never start with the best reviews or the worst ones. I go to the ones somewhere in the middle, the three-star people, because they usually liked the place and they still tell you that the shower was cold. Then I look at the dates. If a hotel has had one review a month for two years and then twenty in one weekend, all saying 'amazing staff, will come again', that's a red flag. They're suspiciously similar, and somebody might have been paid to write them. You also need to read between the lines. Last summer, I nearly didn't book a guest house in the mountains because a man had given it one star. He was furious that there was 'nothing to do'. Then I noticed he'd stayed there for one night, in November, in the rain. It can't have been the hotel's fault! We went in July, and it was wonderful. On the other hand, I was once fooled by a beautiful photo of a sea view. The sea was there, but you had to stand on a chair to see it. So the review wasn't a lie, exactly. It was just misleading. For your trip, choose two hotels, read ten reviews of each, and only pay attention to complaints that come up more than once. After that, ring them up. You'll learn more from how they answer the phone than from a hundred stars.",
+    "sort_order": 412
+  },
+  "children": []
+}

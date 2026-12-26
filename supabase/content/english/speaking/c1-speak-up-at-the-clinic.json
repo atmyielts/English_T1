@@ -1,0 +1,82 @@
+{
+  "item": {
+    "slug": "c1-speak-up-at-the-clinic",
+    "title": "Speak Up for a Relative at the Clinic",
+    "level": "C1",
+    "prompt_text": "You've taken your grandmother to a specialist. He speaks quickly, uses technical words and talks to you instead of to her. She is nodding, but you can tell she hasn't understood. Interrupt politely. Ask him to speak to her directly and explain again in plain language, check two practical points, raise a worry that she's too polite to mention, and make sure you leave with something in writing.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 140,
+    "target_grammar": "polite interruption and indirect requests: I hope you don't mind my…, would you mind explaining…, what I'm unsure about is…",
+    "fluency_objective": "Interrupt briefly, credit the doctor's time and ask one clear thing at a time. Leave space for your grandmother.",
+    "pronunciation_objective": "Use a warm fall-rise on 'Sorry, could I just stop you there?' so that the interruption sounds cooperative.",
+    "target_vocabulary": [
+      "could I just stop you there",
+      "in plain language",
+      "speak to her directly",
+      "to make sure we've understood",
+      "she won't tell you this",
+      "what should we do if",
+      "write that down"
+    ],
+    "cues": [
+      {
+        "text": "a polite interruption",
+        "keywords": [
+          "stop you there",
+          "sorry",
+          "hope you don't mind",
+          "could i just",
+          "excuse me"
+        ]
+      },
+      {
+        "text": "speaking to her, in plain language",
+        "keywords": [
+          "plain language",
+          "speak to her",
+          "directly",
+          "simple words",
+          "explain",
+          "face her"
+        ]
+      },
+      {
+        "text": "checking practical points",
+        "keywords": [
+          "is that right",
+          "make sure we",
+          "say it back",
+          "does she need",
+          "how often",
+          "in the morning"
+        ]
+      },
+      {
+        "text": "the worry she hasn't mentioned",
+        "keywords": [
+          "won't tell you",
+          "dizzy",
+          "worried",
+          "hasn't mentioned",
+          "she's been",
+          "one more thing"
+        ]
+      },
+      {
+        "text": "something in writing",
+        "keywords": [
+          "write that down",
+          "write it down",
+          "in writing",
+          "written",
+          "number to ring"
+        ]
+      }
+    ],
+    "model_opening": "Sorry, doctor, could I just stop you there for a moment?",
+    "model_answer": "Sorry, doctor, could I just stop you there for a moment? I know you've got a full waiting room, and I'm grateful for the time. It's just that my grandmother's nodding, and I've known her for thirty years, and that's the nod she uses when she's being polite. Would you mind going back a step and explaining it in plain language? And if you don't mind, could you speak to her directly? Her hearing's fine as long as you face her, and she ran a school for most of her life, so she'll ask you better questions than I will. Thank you. Yes, that's much clearer. Let me say it back, to make sure we've understood. The new tablets replace the white ones, they're not in addition to them, and she takes one in the morning with food. Is that right? Good, because we'd both heard it the other way round, and we'd have gone home and done the wrong thing. The second point is the next test. Does she need to come here for it, or can our local clinic do it? It takes us two hours on the bus, you see, and she won't sleep the night before. There's one more thing. Grandma, I'm going to mention it, I'm sorry. She won't tell you this, but she's been feeling dizzy when she stands up, and last week she had to hold on to the kitchen door. She said it was the weather. I'm not suggesting it's connected. What I'm unsure about is whether you'd want to know before you change anything. I thought so. And what should we do if it happens again over the weekend, when you're closed? Could you write that down for us, please, with the names of the tablets and the number to ring? Large letters, if possible. She'll want to read it herself on the way home, and she'll correct your spelling.",
+    "sort_order": 449
+  },
+  "children": []
+}

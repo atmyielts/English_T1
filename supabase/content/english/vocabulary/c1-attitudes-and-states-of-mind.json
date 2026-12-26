@@ -1,0 +1,351 @@
+{
+  "item": {
+    "title": "Attitudes and States of Mind",
+    "description": "Name attitudes and feelings precisely when you describe people, characters or your own reactions.",
+    "slug": "c1-attitudes-and-states-of-mind",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 560,
+    "topic": "attitudes"
+  },
+  "children": [
+    {
+      "word": "apprehensive",
+      "part_of_speech": "adjective",
+      "definition": "Worried that something unpleasant may happen.",
+      "example": "She was apprehensive about her first flight and read the safety card twice.",
+      "translation_ru": "испытывающий опасения",
+      "translation_uz": "xavotirda, xavotirlangan",
+      "collocations": [
+        "apprehensive about",
+        "feel apprehensive",
+        "slightly apprehensive"
+      ],
+      "word_family": [
+        {
+          "word": "apprehension",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "apprehensively",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "indifferent",
+      "part_of_speech": "adjective",
+      "definition": "Not caring about something at all.",
+      "example": "He was indifferent to fashion and wore the same grey jumper all winter.",
+      "translation_ru": "безразличный",
+      "translation_uz": "befarq, loqayd",
+      "collocations": [
+        "indifferent to",
+        "remain indifferent",
+        "an indifferent shrug"
+      ],
+      "word_family": [
+        {
+          "word": "indifference",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "indifferently",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "reluctant",
+      "part_of_speech": "adjective",
+      "definition": "Not wanting to do something and therefore slow to do it.",
+      "example": "Farmers were reluctant to sell land that their families had worked for generations.",
+      "translation_ru": "делающий неохотно, не желающий",
+      "translation_uz": "istar-istamas, xohlamaydigan",
+      "collocations": [
+        "be reluctant to",
+        "a reluctant hero",
+        "deeply reluctant"
+      ],
+      "word_family": [
+        {
+          "word": "reluctance",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "reluctantly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "assertive",
+      "part_of_speech": "adjective",
+      "definition": "Saying what you want or think with confidence, but without being rude.",
+      "example": "Be more assertive: ask for the pay rise instead of hinting at it.",
+      "translation_ru": "уверенно отстаивающий своё мнение",
+      "translation_uz": "fikrini dadil ayta oladigan",
+      "collocations": [
+        "assertive behaviour",
+        "become more assertive",
+        "an assertive tone"
+      ],
+      "word_family": [
+        {
+          "word": "assert",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "assertiveness",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "assertively",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "pragmatic",
+      "part_of_speech": "adjective",
+      "definition": "Solving problems in a practical way instead of following fixed ideas.",
+      "example": "We took a pragmatic view: the old van was ugly, but it worked.",
+      "translation_ru": "прагматичный",
+      "translation_uz": "amaliy, vaziyatdan kelib chiqib ish tutadigan",
+      "collocations": [
+        "a pragmatic approach",
+        "a pragmatic solution",
+        "a pragmatic decision"
+      ],
+      "word_family": [
+        {
+          "word": "pragmatism",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "pragmatically",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "pragmatist",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "cynical",
+      "part_of_speech": "adjective",
+      "definition": "Believing that people only do things to help themselves.",
+      "example": "Years of false promises have made customers cynical about \"special offers\".",
+      "translation_ru": "циничный, не верящий в искренность людей",
+      "translation_uz": "odamlarning samimiyatiga ishonmaydigan",
+      "collocations": [
+        "cynical about",
+        "a cynical view",
+        "become cynical"
+      ],
+      "word_family": [
+        {
+          "word": "cynic",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "cynicism",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "cynically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "nostalgic",
+      "part_of_speech": "adjective",
+      "definition": "Thinking about happy times in the past with pleasure and a little sadness.",
+      "example": "The smell of chalk makes me nostalgic for my village school.",
+      "translation_ru": "ностальгический",
+      "translation_uz": "oʻtgan kunlarni qoʻmsaydigan",
+      "collocations": [
+        "feel nostalgic for",
+        "nostalgic memories",
+        "a nostalgic look at"
+      ],
+      "word_family": [
+        {
+          "word": "nostalgia",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "nostalgically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "overwhelmed",
+      "part_of_speech": "adjective",
+      "definition": "Having so much to deal with that you do not know what to do.",
+      "example": "With three exams in one week, even the best students felt overwhelmed.",
+      "translation_ru": "перегруженный, не справляющийся",
+      "translation_uz": "gangib qolgan, uddalay olmay qolgan",
+      "collocations": [
+        "feel overwhelmed",
+        "overwhelmed with work",
+        "overwhelmed by"
+      ],
+      "word_family": [
+        {
+          "word": "overwhelm",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "overwhelming",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "overwhelmingly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "resentful",
+      "part_of_speech": "adjective",
+      "definition": "Angry because you think you have been treated unfairly.",
+      "example": "Hassan grew resentful when his younger colleague got the job he had wanted.",
+      "translation_ru": "обиженный, затаивший обиду",
+      "translation_uz": "ichida alami bor, ranjigan",
+      "collocations": [
+        "resentful of",
+        "feel resentful",
+        "a resentful look"
+      ],
+      "word_family": [
+        {
+          "word": "resent",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "resentment",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "resentfully",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "meticulous",
+      "part_of_speech": "adjective",
+      "definition": "Paying great attention to every detail.",
+      "example": "The watchmaker kept meticulous notes about every repair he had ever done.",
+      "translation_ru": "скрупулёзный, дотошный",
+      "translation_uz": "har bir mayda narsaga eʼtibor beradigan, puxta",
+      "collocations": [
+        "meticulous planning",
+        "meticulous attention to detail",
+        "a meticulous record"
+      ],
+      "word_family": [
+        {
+          "word": "meticulously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "compassionate",
+      "part_of_speech": "adjective",
+      "definition": "Feeling sorry for people who suffer and wanting to help them.",
+      "example": "A compassionate nurse stayed with the boy until his parents arrived.",
+      "translation_ru": "сострадательный",
+      "translation_uz": "rahmdil, mehr-shafqatli",
+      "collocations": [
+        "a compassionate person",
+        "compassionate care",
+        "a compassionate response"
+      ],
+      "word_family": [
+        {
+          "word": "compassion",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "compassionately",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "preoccupied",
+      "part_of_speech": "adjective",
+      "definition": "Thinking about one thing so much that you do not notice others.",
+      "example": "He was so preoccupied with his speech that he put salt in his coffee.",
+      "translation_ru": "поглощённый мыслями",
+      "translation_uz": "xayoli band",
+      "collocations": [
+        "preoccupied with",
+        "seem preoccupied",
+        "a preoccupied look"
+      ],
+      "word_family": [
+        {
+          "word": "preoccupation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "preoccupy",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "disillusioned",
+      "part_of_speech": "adjective",
+      "definition": "Disappointed because something is not as good as you once believed.",
+      "example": "Many volunteers became disillusioned when they saw how little had changed.",
+      "translation_ru": "разочарованный, утративший иллюзии",
+      "translation_uz": "ixlosi qaytgan",
+      "collocations": [
+        "disillusioned with",
+        "become disillusioned",
+        "a disillusioned fan"
+      ],
+      "word_family": [
+        {
+          "word": "disillusion",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "disillusionment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "self-conscious",
+      "part_of_speech": "adjective",
+      "definition": "Uncomfortable because you think that other people are looking at you and judging you.",
+      "example": "She felt self-conscious about her accent until a colleague said he loved it.",
+      "translation_ru": "стесняющийся, скованный",
+      "translation_uz": "oʻzidan uyalib, tortinadigan",
+      "collocations": [
+        "self-conscious about",
+        "feel self-conscious",
+        "a self-conscious smile"
+      ],
+      "word_family": [
+        {
+          "word": "self-consciousness",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "self-consciously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    }
+  ]
+}

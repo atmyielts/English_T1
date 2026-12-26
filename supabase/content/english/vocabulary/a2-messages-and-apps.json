@@ -1,0 +1,230 @@
+{
+  "item": {
+    "title": "Messages and apps",
+    "description": "Understand the words on your phone and tell a friend what to press.",
+    "slug": "a2-messages-and-apps",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 470,
+    "topic": "phone and internet"
+  },
+  "children": [
+    {
+      "word": "reply",
+      "part_of_speech": "verb",
+      "definition": "To write or say something back to a person.",
+      "example": "I wrote to him two hours ago, but he didn't reply.",
+      "translation_ru": "отвечать",
+      "translation_uz": "javob yozmoq, javob bermoq",
+      "collocations": [
+        "reply to a message",
+        "reply quickly",
+        "reply by email"
+      ],
+      "word_family": [
+        {
+          "word": "reply",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "app",
+      "part_of_speech": "noun",
+      "definition": "A small program on your phone, for example for maps, music or taxis.",
+      "example": "I use an app on my phone to learn Spanish.",
+      "translation_ru": "приложение",
+      "translation_uz": "ilova",
+      "collocations": [
+        "open an app",
+        "a free app",
+        "a taxi app"
+      ]
+    },
+    {
+      "word": "search",
+      "part_of_speech": "verb",
+      "definition": "To look carefully for information or for a lost thing.",
+      "example": "If you don't know the word, search for it on Google.",
+      "translation_ru": "искать (информацию)",
+      "translation_uz": "(maʼlumot) izlamoq",
+      "collocations": [
+        "search for information",
+        "search online",
+        "search the internet"
+      ],
+      "word_family": [
+        {
+          "word": "search",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "link",
+      "part_of_speech": "noun",
+      "definition": "Words or an address that you click to open another page.",
+      "example": "Click on the link in my email to see the photos.",
+      "translation_ru": "ссылка",
+      "translation_uz": "havola",
+      "collocations": [
+        "click on a link",
+        "send a link",
+        "open a link"
+      ],
+      "word_family": [
+        {
+          "word": "link",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "file",
+      "part_of_speech": "noun",
+      "definition": "A document, song or picture that you keep on a computer.",
+      "example": "The file is too big, so I can't send it by email.",
+      "translation_ru": "файл",
+      "translation_uz": "fayl",
+      "collocations": [
+        "open a file",
+        "send a file",
+        "a music file"
+      ]
+    },
+    {
+      "word": "copy",
+      "part_of_speech": "verb",
+      "definition": "To make another one that is exactly the same.",
+      "example": "Copy this address and send it to your brother.",
+      "translation_ru": "копировать",
+      "translation_uz": "nusxa koʻchirmoq",
+      "collocations": [
+        "copy a text",
+        "copy a file",
+        "copy and paste"
+      ],
+      "word_family": [
+        {
+          "word": "copy",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "print",
+      "part_of_speech": "verb",
+      "definition": "To put a text or picture from a computer onto paper.",
+      "example": "Can you print this ticket for me? I need it on paper.",
+      "translation_ru": "печатать (на принтере)",
+      "translation_uz": "(printerda) chop etmoq",
+      "collocations": [
+        "print a ticket",
+        "print a document",
+        "print two pages"
+      ],
+      "word_family": [
+        {
+          "word": "printer",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "post",
+      "part_of_speech": "verb",
+      "definition": "To put a photo or text on Instagram, Telegram or another site for others to see.",
+      "example": "She posts a new photo on Instagram every day.",
+      "translation_ru": "публиковать, выкладывать",
+      "translation_uz": "(internetga) joylamoq",
+      "collocations": [
+        "post a photo",
+        "post a video",
+        "post online"
+      ],
+      "word_family": [
+        {
+          "word": "post",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "comment",
+      "part_of_speech": "noun",
+      "definition": "A short text where you say what you think about a photo or video.",
+      "example": "My aunt wrote a very kind comment under my photo.",
+      "translation_ru": "комментарий",
+      "translation_uz": "izoh",
+      "collocations": [
+        "write a comment",
+        "read the comments",
+        "a funny comment"
+      ],
+      "word_family": [
+        {
+          "word": "comment",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "follow",
+      "part_of_speech": "verb",
+      "definition": "To choose to see everything that a person puts on a social media page.",
+      "example": "I follow three football players on Instagram.",
+      "translation_ru": "подписываться (на кого-то)",
+      "translation_uz": "obuna boʻlmoq, kuzatib bormoq",
+      "collocations": [
+        "follow a page",
+        "follow someone on Instagram",
+        "follow the news"
+      ],
+      "word_family": [
+        {
+          "word": "follower",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "missed call",
+      "part_of_speech": "noun",
+      "definition": "When someone phones you but you don't answer in time.",
+      "example": "I had a missed call from my sister because my phone was in my bag.",
+      "translation_ru": "пропущенный звонок",
+      "translation_uz": "javobsiz qoʻngʻiroq",
+      "collocations": [
+        "a missed call from Mum",
+        "have a missed call",
+        "three missed calls"
+      ]
+    },
+    {
+      "word": "call back",
+      "part_of_speech": "phrasal verb",
+      "definition": "To phone someone who phoned you before.",
+      "example": "I'm in a lesson now. Can I call back in an hour?",
+      "translation_ru": "перезвонить",
+      "translation_uz": "qayta qoʻngʻiroq qilmoq",
+      "collocations": [
+        "call back later",
+        "call back tomorrow",
+        "ask someone to call back"
+      ]
+    },
+    {
+      "word": "signal",
+      "part_of_speech": "noun",
+      "definition": "Your phone needs this to work, and it is often weak in the mountains.",
+      "example": "There was no signal in the mountains, so I couldn't phone you.",
+      "translation_ru": "сигнал, связь",
+      "translation_uz": "signal, aloqa",
+      "collocations": [
+        "no signal",
+        "a weak signal",
+        "a strong signal"
+      ]
+    }
+  ]
+}

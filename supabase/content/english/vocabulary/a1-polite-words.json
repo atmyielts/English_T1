@@ -1,0 +1,165 @@
+{
+  "item": {
+    "title": "Polite words",
+    "description": "Short phrases to meet people, ask nicely and say thank you.",
+    "slug": "a1-polite-words",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 540,
+    "topic": "polite phrases"
+  },
+  "children": [
+    {
+      "word": "hello",
+      "part_of_speech": "interjection",
+      "definition": "You say this when you meet someone, at any time of the day.",
+      "example": "Hello, Jasur! Come in and sit down.",
+      "translation_ru": "привет, здравствуйте",
+      "translation_uz": "salom",
+      "collocations": [
+        "say hello",
+        "hello, everyone",
+        "hello again"
+      ]
+    },
+    {
+      "word": "goodbye",
+      "part_of_speech": "interjection",
+      "definition": "You say this when you leave.",
+      "example": "Goodbye, Anna! See you on Monday.",
+      "translation_ru": "до свидания",
+      "translation_uz": "xayr",
+      "collocations": [
+        "say goodbye",
+        "wave goodbye",
+        "goodbye, everyone"
+      ]
+    },
+    {
+      "word": "please",
+      "part_of_speech": "adverb",
+      "definition": "You say this when you ask for something in a nice way.",
+      "example": "Can I have a glass of water, please?",
+      "translation_ru": "пожалуйста (просьба)",
+      "translation_uz": "iltimos",
+      "collocations": [
+        "yes, please",
+        "please sit down",
+        "please help me"
+      ]
+    },
+    {
+      "word": "thank you",
+      "part_of_speech": "phrase",
+      "definition": "You say this when someone gives you something or helps you.",
+      "example": "Thank you for the beautiful flowers!",
+      "translation_ru": "спасибо",
+      "translation_uz": "rahmat",
+      "collocations": [
+        "thank you very much",
+        "say thank you",
+        "no, thank you"
+      ]
+    },
+    {
+      "word": "you're welcome",
+      "part_of_speech": "phrase",
+      "definition": "You say this after someone thanks you.",
+      "example": "\"Thanks for your help!\" \"You're welcome.\"",
+      "translation_ru": "не за что (ответ на «спасибо»)",
+      "translation_uz": "arzimaydi",
+      "collocations": [
+        "you're very welcome",
+        "you're welcome, any time"
+      ]
+    },
+    {
+      "word": "excuse me",
+      "part_of_speech": "phrase",
+      "definition": "You say this to a person you don't know, before you ask something.",
+      "example": "Excuse me, where is the bus station?",
+      "translation_ru": "извините (чтобы обратиться)",
+      "translation_uz": "kechirasiz (murojaat qilganda)",
+      "collocations": [
+        "excuse me, please",
+        "excuse me, sir",
+        "say excuse me"
+      ]
+    },
+    {
+      "word": "sorry",
+      "part_of_speech": "interjection",
+      "definition": "You say this when you do something wrong.",
+      "example": "I'm ten minutes late. Sorry! The bus was slow.",
+      "translation_ru": "прости, простите",
+      "translation_uz": "uzr",
+      "collocations": [
+        "I'm so sorry",
+        "say sorry",
+        "sorry I'm late"
+      ]
+    },
+    {
+      "word": "nice to meet you",
+      "part_of_speech": "phrase",
+      "definition": "You say this to a new person when you learn their name.",
+      "example": "\"Hi, I'm Sara.\" \"Nice to meet you, Sara. I'm Bek.\"",
+      "translation_ru": "приятно познакомиться",
+      "translation_uz": "tanishganimdan xursandman",
+      "collocations": [
+        "nice to meet you too",
+        "very nice to meet you"
+      ]
+    },
+    {
+      "word": "how are you",
+      "part_of_speech": "phrase",
+      "definition": "You ask this to know if someone is well.",
+      "example": "\"How are you?\" \"I'm fine, thanks. And you?\"",
+      "translation_ru": "как дела?",
+      "translation_uz": "qalaysiz? ishlaringiz yaxshimi?",
+      "collocations": [
+        "how are you today?",
+        "how are you feeling?"
+      ]
+    },
+    {
+      "word": "good morning",
+      "part_of_speech": "phrase",
+      "definition": "You say this when you meet someone before lunch.",
+      "example": "Good morning! Did you sleep well?",
+      "translation_ru": "доброе утро",
+      "translation_uz": "xayrli tong",
+      "collocations": [
+        "good morning, everyone",
+        "say good morning"
+      ]
+    },
+    {
+      "word": "good night",
+      "part_of_speech": "phrase",
+      "definition": "You say this before you go to bed.",
+      "example": "It's eleven o'clock and I'm tired. Good night, Mum!",
+      "translation_ru": "спокойной ночи",
+      "translation_uz": "xayrli tun",
+      "collocations": [
+        "say good night",
+        "good night, everyone",
+        "good night, sleep well"
+      ]
+    },
+    {
+      "word": "of course",
+      "part_of_speech": "phrase",
+      "definition": "You say this for a strong \"yes\".",
+      "example": "\"Can I use your pen?\" \"Of course! Here you are.\"",
+      "translation_ru": "конечно",
+      "translation_uz": "albatta",
+      "collocations": [
+        "yes, of course",
+        "of course you can",
+        "of course not"
+      ]
+    }
+  ]
+}

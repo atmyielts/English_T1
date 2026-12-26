@@ -1,0 +1,71 @@
+{
+  "item": {
+    "slug": "b2-buy-cheap-or-buy-once",
+    "title": "Buy Cheap or Buy Once?",
+    "level": "B2",
+    "prompt_text": "Some people say: 'I'm not rich enough to buy cheap things.' Explain what this saying means, give an example that supports it and one that doesn't, and say how you decide when quality is worth paying for.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 120,
+    "target_grammar": "third conditional: If I'd bought…, I would have saved…; the more…, the more…",
+    "fluency_objective": "Explain the saying in your own words first. Then let your two examples do most of the arguing.",
+    "pronunciation_objective": "In third conditionals, reduce 'would have' to /ˈwʊdəv/ and link it: 'I would've saved'.",
+    "target_vocabulary": [
+      "in other words",
+      "end up paying",
+      "fell apart",
+      "if I'd bought",
+      "to be fair",
+      "not everyone can afford",
+      "it comes down to"
+    ],
+    "cues": [
+      {
+        "text": "what the saying means",
+        "keywords": [
+          "in other words",
+          "it means",
+          "the idea is",
+          "end up paying",
+          "buy them again"
+        ]
+      },
+      {
+        "text": "an example that supports it",
+        "keywords": [
+          "fell apart",
+          "broke",
+          "lasted",
+          "if i'd bought",
+          "if i had bought",
+          "would have saved"
+        ]
+      },
+      {
+        "text": "an example against it",
+        "keywords": [
+          "to be fair",
+          "on the other hand",
+          "doesn't always",
+          "however",
+          "cheap one"
+        ]
+      },
+      {
+        "text": "how you decide",
+        "keywords": [
+          "comes down to",
+          "i decide",
+          "how often",
+          "prepared to",
+          "worth",
+          "depends on"
+        ]
+      }
+    ],
+    "model_opening": "It sounds like a joke, but there's some sense in it.",
+    "model_answer": "It sounds like a joke, but there's some sense in it. In other words, cheap things break, so you buy them again, and you end up paying more than if you'd chosen something decent in the first place. My best evidence is winter boots. In my first year at university, I bought a pair at the market for almost nothing. They fell apart in January, in the middle of a puddle. I bought another cheap pair, and those lasted until the following winter. If I'd bought good leather ones at the start, I would have saved money by my third year, and I'd have had dry feet as well. My father's boots are eleven years old, and he's only had the soles replaced. To be fair, though, the saying doesn't always hold. I once spent a week's wages on an expensive blender because the reviews promised it would last for ever. I've used it perhaps six times. A cheap one would have made exactly the same six smoothies. There's another problem as well. Not everyone can afford to pay for quality at the moment they need it. If your shoes break and you have only a little money until the end of the month, you buy the bad ones, and it isn't because you're foolish. So for me, it comes down to how often I'll use the thing. The more hours a day something touches me, like boots, a mattress or a chair, the more I'm prepared to spend. For everything else, I borrow it first and see whether I miss it when I give it back.",
+    "sort_order": 413
+  },
+  "children": []
+}

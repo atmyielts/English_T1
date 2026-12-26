@@ -1,0 +1,213 @@
+{
+  "item": {
+    "title": "Getting around the city",
+    "description": "Talk about how you travel and tell a driver where to go.",
+    "slug": "a1-getting-around-the-city",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 550,
+    "topic": "transport"
+  },
+  "children": [
+    {
+      "word": "car",
+      "part_of_speech": "noun",
+      "definition": "It has four wheels and a driver, and a family can go in it.",
+      "example": "My father takes the whole family to the mountains in his car.",
+      "translation_ru": "машина",
+      "translation_uz": "mashina",
+      "collocations": [
+        "drive a car",
+        "a new car",
+        "by car"
+      ]
+    },
+    {
+      "word": "bus",
+      "part_of_speech": "noun",
+      "definition": "It is long and carries many people around the city, and it has a number.",
+      "example": "I take bus number 67 to school.",
+      "translation_ru": "автобус",
+      "translation_uz": "avtobus",
+      "collocations": [
+        "take the bus",
+        "by bus",
+        "a school bus"
+      ]
+    },
+    {
+      "word": "train",
+      "part_of_speech": "noun",
+      "definition": "It goes on two long metal lines from city to city.",
+      "example": "The fast train from Tashkent to Samarkand takes about two hours.",
+      "translation_ru": "поезд",
+      "translation_uz": "poyezd",
+      "collocations": [
+        "a fast train",
+        "take a train",
+        "by train"
+      ]
+    },
+    {
+      "word": "plane",
+      "part_of_speech": "noun",
+      "definition": "It has wings and takes people to other countries in the sky.",
+      "example": "I can see our house from the window of the plane!",
+      "translation_ru": "самолёт",
+      "translation_uz": "samolyot",
+      "collocations": [
+        "a big plane",
+        "by plane",
+        "get on a plane"
+      ]
+    },
+    {
+      "word": "taxi",
+      "part_of_speech": "noun",
+      "definition": "You call it with your phone, and you pay the driver.",
+      "example": "It's late and there are no buses. Let's call a taxi.",
+      "translation_ru": "такси",
+      "translation_uz": "taksi",
+      "collocations": [
+        "take a taxi",
+        "call a taxi",
+        "a taxi driver"
+      ]
+    },
+    {
+      "word": "bike",
+      "part_of_speech": "noun",
+      "definition": "It has two wheels, and you use your feet to move it.",
+      "example": "My bike has two wheels, and I ride it to school.",
+      "translation_ru": "велосипед",
+      "translation_uz": "velosiped",
+      "collocations": [
+        "ride a bike",
+        "by bike",
+        "a new bike"
+      ]
+    },
+    {
+      "word": "station",
+      "part_of_speech": "noun",
+      "definition": "Trains stop here, and you can get on.",
+      "example": "The train is at the station now. Let's get on!",
+      "translation_ru": "вокзал, станция",
+      "translation_uz": "vokzal, bekat",
+      "collocations": [
+        "a train station",
+        "a metro station",
+        "at the station"
+      ]
+    },
+    {
+      "word": "drive",
+      "part_of_speech": "verb",
+      "definition": "To make a car go where you want.",
+      "example": "My mum can drive, but she doesn't have a car.",
+      "translation_ru": "водить машину",
+      "translation_uz": "mashina haydamoq",
+      "collocations": [
+        "drive a car",
+        "drive to work",
+        "drive slowly"
+      ],
+      "word_family": [
+        {
+          "word": "driver",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "walk",
+      "part_of_speech": "verb",
+      "definition": "To go somewhere on your feet, but not fast.",
+      "example": "The shop is very near, so we can walk there.",
+      "translation_ru": "ходить пешком",
+      "translation_uz": "piyoda yurmoq",
+      "collocations": [
+        "walk home",
+        "walk to school",
+        "walk in the park"
+      ],
+      "word_family": [
+        {
+          "word": "walk",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "fast",
+      "part_of_speech": "adjective",
+      "definition": "Going many kilometres in a short time.",
+      "example": "This car is very fast: 250 kilometres an hour!",
+      "translation_ru": "быстрый",
+      "translation_uz": "tez",
+      "collocations": [
+        "a fast car",
+        "a fast train",
+        "very fast"
+      ]
+    },
+    {
+      "word": "slow",
+      "part_of_speech": "adjective",
+      "definition": "Taking a lot of time to go somewhere.",
+      "example": "This bus is very slow. I can walk and get there first!",
+      "translation_ru": "медленный",
+      "translation_uz": "sekin",
+      "collocations": [
+        "a slow bus",
+        "a slow walk",
+        "very slow"
+      ],
+      "word_family": [
+        {
+          "word": "slowly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "left",
+      "part_of_speech": "adverb",
+      "definition": "To the side where you start to read an English word.",
+      "example": "Don't turn right here. Turn left at the bank.",
+      "translation_ru": "налево",
+      "translation_uz": "chapga",
+      "collocations": [
+        "turn left",
+        "go left",
+        "look left and right"
+      ]
+    },
+    {
+      "word": "right",
+      "part_of_speech": "adverb",
+      "definition": "To the side where an English word ends.",
+      "example": "Turn right, not left, and you can see the school.",
+      "translation_ru": "направо",
+      "translation_uz": "oʻngga",
+      "collocations": [
+        "turn right",
+        "go right",
+        "look right"
+      ]
+    },
+    {
+      "word": "near",
+      "part_of_speech": "preposition",
+      "definition": "Not far from.",
+      "example": "I live near the school. I can walk there in two minutes.",
+      "translation_ru": "рядом с, недалеко от",
+      "translation_uz": "yaqinida",
+      "collocations": [
+        "near the school",
+        "near my house",
+        "near here"
+      ]
+    }
+  ]
+}

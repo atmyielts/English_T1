@@ -1,0 +1,871 @@
+{
+  "id": "multilevel-practice-7",
+  "title": "Practice paper 7",
+  "level_focus": "B2",
+  "reading": {
+    "parts": [
+      {
+        "id": "r1",
+        "type": "gap_fill",
+        "level": "B1",
+        "title": "Part 1. Complete the text. Each missing word appears somewhere else in the text.",
+        "text": "In March our class performed a play about a king who could not sleep. I am shy, so I did not want a role. I offered to help my aunt with the costumes instead. We made the {{1}} a long royal cloak out of an old red curtain. Ten minutes before the start, the boy who played the doctor fell down the stairs and hurt his ankle. Everybody looked at me, because I had been at every rehearsal. My {{2}} quickly made the doctor's white coat shorter, and the teacher pushed me onto the stage. For a few seconds I could not remember my first line. Then the king, who is my best friend, whispered the {{3}} to me, and suddenly I heard my own voice. People laughed when I told him to count his sheep instead of his money. At the end the boy with the bad {{4}} was carried in on a chair. My teacher has already asked me to take a bigger role next year. I told her that I was still too {{5}}, but she only smiled. My aunt wants to turn the cloak back into a {{6}}, but I will not let her.",
+        "answers": {
+          "1": "king",
+          "2": "aunt",
+          "3": "line",
+          "4": "ankle",
+          "5": "shy",
+          "6": "curtain"
+        }
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "level": "B2",
+        "title": "Part 2. Read the article and choose the correct answer.",
+        "text": "Kamila Tursunova began looking for her great-grandfather because of a mistake in a school project. Asked to draw a family tree, she wrote down the name everybody used at home, Yakub the engineer, and added that he had built railway bridges. Her grandmother looked at the drawing and laughed. He had never built anything, she said. He had driven trains. Somewhere between one generation and the next, an engine driver had become an engineer.\n\nKamila wanted to know what else the family had got wrong. The railway museum had no list of staff, but one of the guides suggested that she should try the newspapers. For two months she spent her Saturday mornings in the reading room of a library, going through copies of a railway workers' paper from the 1930s. She found advertisements, football results and a surprising number of poems. She found no Yakub.\n\nWhat she needed turned out to be at home. In a box of old school certificates that nobody had opened for years, her grandmother came across a photograph of eleven men in front of a steam engine. On the back somebody had written the men's names and a date, and the number of the engine could be read quite clearly. With that number, the museum could tell her within a day which line the engine had served and where it had been repaired. The engine had left more traces than the man.\n\nKamila still does not know what Yakub was like. She knows that he was the shortest of the eleven, and that he was the only one who was not looking at the camera. Her grandmother is sure that he was watching his engine. Kamila thinks he may simply have moved. She has written both explanations under the photograph in the new family tree, with a question mark after each, and her history teacher has told her that the question marks are the best part.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "What had the family got wrong about Yakub?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The name he was given."
+              },
+              {
+                "id": "B",
+                "text": "The kind of work he did."
+              },
+              {
+                "id": "C",
+                "text": "The place where he lived."
+              },
+              {
+                "id": "D",
+                "text": "The number of children he had."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "prompt": "What was the result of Kamila's Saturdays in the library?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She learned that Yakub had written poems."
+              },
+              {
+                "id": "B",
+                "text": "She found a picture of a steam engine."
+              },
+              {
+                "id": "C",
+                "text": "She proved that the museum was mistaken."
+              },
+              {
+                "id": "D",
+                "text": "She did not find the person she was looking for."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "3",
+            "prompt": "Why was the photograph so useful?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It showed a detail that the museum could trace."
+              },
+              {
+                "id": "B",
+                "text": "It had been printed in the railway newspaper."
+              },
+              {
+                "id": "C",
+                "text": "It was older than anything in the museum's own records."
+              },
+              {
+                "id": "D",
+                "text": "It showed the town where Yakub had worked."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "prompt": "What does 'The engine had left more traces than the man' mean?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The engine had damaged part of the railway line."
+              },
+              {
+                "id": "B",
+                "text": "The engine was easier to see in the photograph."
+              },
+              {
+                "id": "C",
+                "text": "The engine was better recorded than its driver."
+              },
+              {
+                "id": "D",
+                "text": "Yakub had tried to hide some facts about his life."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "prompt": "Why did Kamila write two explanations under the photograph?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Her grandmother had asked her to do so."
+              },
+              {
+                "id": "B",
+                "text": "She could not be certain which one was true."
+              },
+              {
+                "id": "C",
+                "text": "Her teacher had disagreed with the first one."
+              },
+              {
+                "id": "D",
+                "text": "She wanted to make the story more amusing."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "6",
+            "prompt": "What does the history teacher seem to value most?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The quality of the drawing."
+              },
+              {
+                "id": "B",
+                "text": "The number of relatives in the tree."
+              },
+              {
+                "id": "C",
+                "text": "The amount of time Kamila spent."
+              },
+              {
+                "id": "D",
+                "text": "Honesty about what is not known."
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      {
+        "id": "r3",
+        "type": "headings",
+        "level": "B2",
+        "title": "Part 3. Choose the best heading for each paragraph. There are two headings you do not need.",
+        "headings": [
+          {
+            "id": "i",
+            "text": "Measure before you pack"
+          },
+          {
+            "id": "ii",
+            "text": "Leave some space for the way home"
+          },
+          {
+            "id": "iii",
+            "text": "Buy a suitcase with better wheels"
+          },
+          {
+            "id": "iv",
+            "text": "Wear the heavy things"
+          },
+          {
+            "id": "v",
+            "text": "Arrive at the airport early"
+          },
+          {
+            "id": "vi",
+            "text": "Keep what you cannot replace beside you"
+          },
+          {
+            "id": "vii",
+            "text": "Plan your clothes, then take fewer"
+          },
+          {
+            "id": "viii",
+            "text": "Have your liquids ready to show"
+          }
+        ],
+        "paragraphs": [
+          {
+            "id": "1",
+            "text": "Airlines do not agree on what 'cabin size' means. A bag that one company accepts without a glance may cost you an unpleasant fee with another, and handles and wheels are included in the figures. Look up the rules of the exact airline on your ticket, including the one operating the return flight, and trust a tape rather than your eyes.",
+            "answer": "i"
+          },
+          {
+            "id": "2",
+            "text": "Boots, a thick jumper and a winter coat can fill half a bag, yet on your body they take up no space at all. You may feel warm in the queue, but a coat becomes a pillow or a blanket once you have sat down. Its pockets are useful, too, since hardly anybody asks you to weigh them.",
+            "answer": "iv"
+          },
+          {
+            "id": "3",
+            "text": "Lay everything you intend to take on the bed and imagine each day of the trip. Most travellers find that they have prepared for a wedding, a flood and a job interview. If every top goes with every pair of trousers, three of one and two of the other already give you six combinations. Whatever you have added 'just in case' can normally go back into the cupboard.",
+            "answer": "vii"
+          },
+          {
+            "id": "4",
+            "text": "At many airports shampoo, cream and toothpaste must still be in containers of no more than 100 millilitres, placed together in a clear bag, and you may be asked to take that bag out. If it is at the bottom, under your shoes, you will be unpacking on the floor with forty people watching. The top of the bag or an outside pocket is a better place.",
+            "answer": "viii"
+          },
+          {
+            "id": "5",
+            "text": "On a full flight the staff may ask for your bag at the gate and send it to the hold. This is usually free and harmless, as long as your passport, medicine, phone charger and keys are not inside. Carry these in something small and flat, so that you can hand over the big bag without opening it in a hurry.",
+            "answer": "vi"
+          },
+          {
+            "id": "6",
+            "text": "Almost nobody returns with less than they took. There will be a present for your mother, a book, a jar of something your cousin insisted on. A folded cotton bag weighs almost nothing, and if you finish the old toothpaste and leave your worn-out slippers behind, you gain room without any effort.",
+            "answer": "ii"
+          }
+        ]
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Read the text and choose the correct answer.",
+        "text": "Russian has no single word for what English calls blue. A speaker must choose between one term for dark blue and another for light blue, and the two are no more interchangeable than 'red' and 'pink' are in English. Does this mean that Russian speakers see something that English speakers do not?\n\nIn 2007 a group of researchers put the question to the test. Volunteers were shown three squares in shades of blue and had to decide as fast as possible which of the lower two matched the one above. English speakers' speed depended only on how similar the shades were. Russian speakers, however, were quicker when the two shades had different names in Russian than when both belonged to the same category. More telling still was what happened when the volunteers had to repeat a string of numbers silently while they worked, a task which keeps the language system busy. The advantage vanished.\n\nIt would be easy to make too much of this. The difference amounted to a fraction of a second, and nobody had failed to see anything. English speakers distinguish the shades perfectly well; they merely do not get any help from their vocabulary in doing so. The result is also a long way from the claim, popular in the last century and still heard at dinner parties, that people are unable to think what their language cannot say. If that were true, it would be impossible to learn a new word for a new idea, which children do several times a day.\n\nWhat the experiment does suggest is that words behave less like a pair of coloured glasses than like an over-eager assistant, who is constantly sorting what the eyes deliver and whispering the label before we have asked for it. Take the assistant away for a moment, and we still see everything there is to see. We are simply a little slower to notice the difference that the label would have pointed out.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why does the writer mention 'red' and 'pink'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "To help readers understand how distinct the two Russian words are."
+              },
+              {
+                "id": "B",
+                "text": "To show that English has more words for colours than Russian has."
+              },
+              {
+                "id": "C",
+                "text": "To suggest that some colours are harder to name than others."
+              },
+              {
+                "id": "D",
+                "text": "To explain why Russian speakers sometimes confuse two shades."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "2",
+            "prompt": "In the experiment, when did Russian speakers answer faster?",
+            "options": [
+              {
+                "id": "A",
+                "text": "When the shades were very similar."
+              },
+              {
+                "id": "B",
+                "text": "When all three squares were dark blue."
+              },
+              {
+                "id": "C",
+                "text": "When their language gave the shades separate names."
+              },
+              {
+                "id": "D",
+                "text": "When they were allowed to say the names of the shades aloud."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "3",
+            "prompt": "What did the task of repeating numbers help to show?",
+            "options": [
+              {
+                "id": "A",
+                "text": "That the volunteers were getting tired."
+              },
+              {
+                "id": "B",
+                "text": "That the original task had been too easy."
+              },
+              {
+                "id": "C",
+                "text": "That Russian speakers remember numbers well."
+              },
+              {
+                "id": "D",
+                "text": "That the advantage depended on language."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "4",
+            "prompt": "What does the writer think of the idea that we cannot think what our language cannot say?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The experiment has at last shown that it is right."
+              },
+              {
+                "id": "B",
+                "text": "Everyday learning shows that it is false."
+              },
+              {
+                "id": "C",
+                "text": "It may be true of very young children."
+              },
+              {
+                "id": "D",
+                "text": "It deserves to be tested more carefully."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "5",
+            "prompt": "According to paragraph 3, English speakers",
+            "options": [
+              {
+                "id": "A",
+                "text": "often fail to see small differences between shades."
+              },
+              {
+                "id": "B",
+                "text": "need longer descriptions to talk about shades."
+              },
+              {
+                "id": "C",
+                "text": "can tell the shades apart without help from words."
+              },
+              {
+                "id": "D",
+                "text": "learn the names of colours later than Russian speakers."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "prompt": "The comparison with an 'over-eager assistant' suggests that language",
+            "options": [
+              {
+                "id": "A",
+                "text": "supports what we see without controlling it."
+              },
+              {
+                "id": "B",
+                "text": "prevents us from seeing clearly."
+              },
+              {
+                "id": "C",
+                "text": "is slower to react than our eyes."
+              },
+              {
+                "id": "D",
+                "text": "must be trained for years before it is useful."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "type": "dialogues",
+        "level": "B1",
+        "title": "Part 1. Listen to six short conversations. Choose the correct answer for each.",
+        "items": [
+          {
+            "id": "1",
+            "script": "Man: Could I speak to Doctor Green, please?\nWoman: She's with a patient. Can I take a message?\nMan: It's about my daughter's ear. Actually, is there a free appointment today?\nWoman: There's one at twenty to five.\nMan: That's perfect. I'll tell her in person, then.",
+            "prompt": "What will the man do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Ring the doctor again later."
+              },
+              {
+                "id": "B",
+                "text": "Leave a message for the doctor."
+              },
+              {
+                "id": "C",
+                "text": "Go to see the doctor today."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "2",
+            "script": "Woman: Why have you bought so much paint?\nMan: It was on offer, three tins for the price of two.\nWoman: But we're only painting the bathroom.\nMan: I know. My sister's doing her kitchen next month, so the rest won't be wasted.",
+            "prompt": "What will happen to the extra paint?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The man will give it to his sister."
+              },
+              {
+                "id": "B",
+                "text": "The man will take it back to the shop."
+              },
+              {
+                "id": "C",
+                "text": "They will use it in their own kitchen."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "3",
+            "script": "Man: How was the walking tour?\nWoman: The guide knew everything, but he spoke so quietly that only the people at the front could hear.\nMan: Did you complain?\nWoman: No, I just walked faster.",
+            "prompt": "How did the woman solve her problem?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She asked the guide to speak up."
+              },
+              {
+                "id": "B",
+                "text": "She moved closer to the guide."
+              },
+              {
+                "id": "C",
+                "text": "She left the tour early."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "4",
+            "script": "Woman: You haven't touched your cake.\nMan: It looks delicious, but nuts make me ill, and I can see some on the top.\nWoman: Oh no, I completely forgot! There's fruit. Would you like that?",
+            "prompt": "Why isn't the man eating the cake?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He is no longer hungry."
+              },
+              {
+                "id": "B",
+                "text": "He does not like sweet things."
+              },
+              {
+                "id": "C",
+                "text": "It would be bad for him."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "script": "Man: Your English has got so much better. Did you go to that expensive course?\nWoman: For a month. What really helped was the tennis club. Half the players are from abroad, and nobody speaks my language.",
+            "prompt": "What has improved the woman's English most?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Taking an expensive course."
+              },
+              {
+                "id": "B",
+                "text": "Talking to people she plays with."
+              },
+              {
+                "id": "C",
+                "text": "Spending time in another country."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "6",
+            "script": "Woman: I'm afraid the park won't be possible.\nMan: Because of the rain? It's supposed to stop by ten.\nWoman: The grass will still be wet, though, and your mother's got a cold. Let's have our picnic on our own balcony instead.",
+            "prompt": "Where will they have their picnic?",
+            "options": [
+              {
+                "id": "A",
+                "text": "At home."
+              },
+              {
+                "id": "B",
+                "text": "In the park."
+              },
+              {
+                "id": "C",
+                "text": "At his mother's house."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "type": "notes",
+        "level": "B1",
+        "title": "Part 2. Listen to a recorded message about a book fair. Complete the notes with ONE word or a number.",
+        "script": "Hello, and thank you for calling the information line of the city book fair. The fair is open from Thursday to Sunday in the old tram station, which is five minutes on foot from the central square. Tickets cost nothing this year, but you do need to register online, because there's a limit on the number of visitors each hour. The quietest time is Thursday morning. The busiest is Saturday afternoon, when the writer of the detective series Black River will be signing copies. If you want to hear her speak, come to the small stage at three. For families, there's a drawing workshop every day at noon. Paper and pencils are provided, and each child makes a short comic to take home. Do you have books you no longer want? Bring up to five of them to the exchange table near the exit, and take the same number away. Please note that textbooks are not accepted, as we had several hundred left over last year. Big bags must be left at the entrance. The café sells sandwiches and soup, and it takes cards only, so don't rely on cash. We hope to see you there, and if you can't come, all the talks will be available as podcasts from the following Monday.",
+        "notes": [
+          {
+            "id": "1",
+            "before": "Place: the old",
+            "after": "station",
+            "answers": [
+              "tram"
+            ]
+          },
+          {
+            "id": "2",
+            "before": "Tickets are free, but visitors must",
+            "after": "online",
+            "answers": [
+              "register"
+            ]
+          },
+          {
+            "id": "3",
+            "before": "Quietest day:",
+            "after": "",
+            "answers": [
+              "thursday"
+            ]
+          },
+          {
+            "id": "4",
+            "before": "At the family workshop, each child makes a",
+            "after": "",
+            "answers": [
+              "comic"
+            ]
+          },
+          {
+            "id": "5",
+            "before": "The exchange table does not take",
+            "after": "",
+            "answers": [
+              "textbooks"
+            ]
+          },
+          {
+            "id": "6",
+            "before": "In the café you cannot pay with",
+            "after": "",
+            "answers": [
+              "cash"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "level": "B2",
+        "title": "Part 3. Listen to a radio interview with a translator. Choose the correct answer.",
+        "script": "Presenter: Marta, you write subtitles for films. I imagine you watch the film, translate what you hear, and that's it.\nMarta: I wish. The first thing I do is throw away about a third of the words.\nPresenter: Throw them away?\nMarta: People speak faster than they can read, and you want the audience to look at the actors, not at my work. So if a character says, well, you know, I was sort of wondering whether you might possibly help me, I write, could you help me?\nPresenter: But then he sounds more confident than he is.\nMarta: Exactly, and that's what keeps me awake at night. The hesitation is the character. Sometimes I'll keep one little word, like perhaps, and let the actor's face do the rest.\nPresenter: What's the hardest thing to translate? Jokes?\nMarta: Everyone says jokes. With a joke you're allowed to invent a new one, as long as people laugh at the right moment. For me it's politeness. In a lot of languages, two people change from the formal word for you to the friendly one, and the whole story turns on it. Modern English has nothing like that.\nPresenter: So what do you do?\nMarta: I might have her use his first name for the first time. It isn't the same, but the viewer feels that something has shifted.\nPresenter: Do you worry that computers will take over?\nMarta: They've already taken over the boring half. I get a first version from a machine, and it's fine for, pass the salt. It can't see that the woman who's asking for the salt is furious.\nPresenter: And do people ever thank you?\nMarta: They only notice me when something's wrong. My mother watched one of my films last week and told me she'd forgotten that she was reading. That's the best review I've ever had.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why does Marta leave out so many words?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The actors do not speak clearly."
+              },
+              {
+                "id": "B",
+                "text": "Viewers need time to watch the picture."
+              },
+              {
+                "id": "C",
+                "text": "The film company has asked her to save money."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "prompt": "What worries Marta about shortening what people say?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The audience may complain about it."
+              },
+              {
+                "id": "B",
+                "text": "The actors may be unhappy with the way they sound."
+              },
+              {
+                "id": "C",
+                "text": "A character may seem like a different person."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "3",
+            "prompt": "Why does she find jokes easier than politeness?",
+            "options": [
+              {
+                "id": "A",
+                "text": "She is free to replace a joke with another."
+              },
+              {
+                "id": "B",
+                "text": "She can leave a joke out of the film."
+              },
+              {
+                "id": "C",
+                "text": "She finds that all people laugh at the same things."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "prompt": "Why might Marta use someone's first name in the subtitles?",
+            "options": [
+              {
+                "id": "A",
+                "text": "To make a long sentence shorter."
+              },
+              {
+                "id": "B",
+                "text": "To show that a relationship has changed."
+              },
+              {
+                "id": "C",
+                "text": "To remind viewers who the person is."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "5",
+            "prompt": "What does Marta say about machine translation?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It misses the feeling behind the words."
+              },
+              {
+                "id": "B",
+                "text": "It makes mistakes with simple sentences."
+              },
+              {
+                "id": "C",
+                "text": "It has been of no help to her so far."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "6",
+            "prompt": "Why was Marta pleased with her mother's comment?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Her mother had enjoyed the story."
+              },
+              {
+                "id": "B",
+                "text": "Her mother had laughed at the jokes."
+              },
+              {
+                "id": "C",
+                "text": "Her mother had not noticed the subtitles."
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Listen to part of a lecture. Choose the correct answer.",
+        "script": "In January nineteen ninety-two, a ship crossing the Pacific met a storm, and several containers fell into the sea. One of them burst open, and out came almost twenty-nine thousand plastic bath toys: yellow ducks, green frogs, blue turtles and red beavers. The company no doubt thought of it as a loss. For the scientists who study ocean currents, it turned out to be a gift.\nNormally, if you want to know how the surface of the sea moves, you throw in bottles or special floats and wait for somebody to find them. It's slow, and only a small fraction is ever reported. Nobody would have been given permission, or money, to throw in thirty thousand at one point on one day. The storm did it for nothing.\nSome ten months later the first toys came ashore in Alaska, over three thousand kilometres away. Two researchers asked beachcombers, that is, people who walk along the coast collecting things, to write down where and when each toy was found. They fed the reports into a computer model of the ocean, which helped them to predict where others would land. They saw that many of the toys were travelling round and round the North Pacific in one huge circle.\nNow, this story is usually told with a smile, and I enjoy it too. But the same circle that carried the ducks is carrying fishing nets, bottle tops and bags, and those don't have friendly faces. A duck can still be recognised after years in salt water. Most plastic can't, because it breaks into pieces too small to pick up and far too many to count.\nSo I'd ask you to keep two pictures in mind. One is the duck on the beach, cheerful and slightly faded. The other is everything that arrived with it, and that nobody bothered to write down.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why does the speaker call the accident 'a gift' to scientists?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The company let them have all the toys without paying."
+              },
+              {
+                "id": "B",
+                "text": "The toys were worth a good deal of money."
+              },
+              {
+                "id": "C",
+                "text": "It gave them information they could not have paid for."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "2",
+            "prompt": "What does the speaker say about the usual method of study?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It is no longer permitted in most parts of the Pacific."
+              },
+              {
+                "id": "B",
+                "text": "Only a few of the floats are ever reported."
+              },
+              {
+                "id": "C",
+                "text": "It works only close to the coast."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "3",
+            "prompt": "How did ordinary people help the researchers?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They noted the place and time of each find."
+              },
+              {
+                "id": "B",
+                "text": "They returned the toys to the company."
+              },
+              {
+                "id": "C",
+                "text": "They paid for the computer model."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "prompt": "What did the reports help to show?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Many toys were going round in a huge circle."
+              },
+              {
+                "id": "B",
+                "text": "The storm had changed the direction of the currents."
+              },
+              {
+                "id": "C",
+                "text": "Most of the toys had sunk within months."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "5",
+            "prompt": "Why does the speaker say that nets and bags 'don't have friendly faces'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "To explain why children liked the toys so much."
+              },
+              {
+                "id": "B",
+                "text": "To suggest that they are more dangerous for ships than toys."
+              },
+              {
+                "id": "C",
+                "text": "To point out that nobody finds this waste charming."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "prompt": "What is the main message of the ending?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Beaches should be cleaned more often."
+              },
+              {
+                "id": "B",
+                "text": "The most serious waste attracts little attention."
+              },
+              {
+                "id": "C",
+                "text": "Toys should no longer be made of plastic."
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "input": {
+      "from": "Olga Kim, School Canteen Manager",
+      "subject": "Changes to the school canteen",
+      "body": "Dear students,\n\nFrom 1 June the canteen will serve only vegetarian meals on Mondays and Thursdays. Lunch will be available from 12.00 to 1.30 instead of 12.00 to 3.00, and we will no longer provide paper cups, so please bring your own. Please tell us how these changes will affect you, which dishes you would like to see on the menu, and how we could avoid long queues.\n\nOlga Kim"
+    },
+    "task11": "Write an email to a friend who is in another class at your school. Tell your friend how you feel about the changes and what you are going to do. Write about 50 words.",
+    "task12": "Write an email to the canteen manager. Explain how the changes will affect you, answer her questions and make one other suggestion. Write 120-150 words.",
+    "part2": "You are writing a post for a blog about modern life. The topic is: 'It is better to own a few good clothes than a lot of cheap ones.' Say what you think, look at the question from more than one side and give examples. Write 180-200 words."
+  },
+  "speaking": {
+    "part11": [
+      "What kind of music do you listen to, and when?",
+      "Tell me about a school subject you liked or did not like.",
+      "What do you do when the weather is bad?"
+    ],
+    "part12": {
+      "scene": "Picture A: a large orchestra playing in a concert hall, with a full audience. Picture B: a teenager on a bus, listening to music through headphones and looking out of the window.",
+      "questions": [
+        "Describe and compare the two pictures. What do you see?",
+        "Why do people pay to hear live music when they can listen at home?",
+        "How can music change the way a person feels?"
+      ]
+    },
+    "part2": {
+      "scene": "A picture of a runner crossing the finish line with her arms in the air, just ahead of two others.",
+      "questions": [
+        "Tell me about a competition you took part in or watched.",
+        "What are the advantages and disadvantages of competition between young people?",
+        "Do people achieve more when they compete or when they work together? Why?"
+      ]
+    },
+    "part3": {
+      "statement": "All payments should be digital, and cash should disappear.",
+      "for": [
+        "Paying by phone or card is quick",
+        "It is harder to steal than banknotes",
+        "Printing and moving cash is expensive"
+      ],
+      "against": [
+        "Some older people cannot use the technology",
+        "Nothing works when the electricity or the internet fails",
+        "People spend more when they do not see the money"
+      ]
+    }
+  }
+}

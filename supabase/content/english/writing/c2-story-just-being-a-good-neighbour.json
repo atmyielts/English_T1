@@ -1,0 +1,95 @@
+{
+  "item": {
+    "slug": "c2-story-just-being-a-good-neighbour",
+    "title": "Story: Just Being a Good Neighbour",
+    "level": "C2",
+    "prompt_text": "A literary magazine is preparing an issue called ‘Unreliable’. Write a short story told in the first person by a narrator who insists that he or she is simply being a good neighbour. The narrator must never admit to anything, or even notice it, but the reader should gradually understand something quite different. Decide what the truth is before you begin, and give the reader enough evidence to find it.",
+    "genre": "story",
+    "audience": "Readers of a literary magazine",
+    "target_grammar": "First-person voice; self-correction and denial; free use of modality for false certainty",
+    "target_structure": "Reasonable opening → helpful acts → details that don't fit → the closest the narrator comes to the truth → ending",
+    "target_vocabulary": [
+      "merely",
+      "entirely",
+      "curious",
+      "spare key",
+      "immediately",
+      "naturally",
+      "coincidence",
+      "concerned",
+      "misunderstand"
+    ],
+    "expected_length_min": 280,
+    "expected_length_max": 360,
+    "checklist": [
+      {
+        "point": "Establish the narrator's voice and claim",
+        "keywords": [
+          "neighbour",
+          "neighbor",
+          "i only",
+          "merely",
+          "simply",
+          "i am not the kind",
+          "i'm not the kind"
+        ]
+      },
+      {
+        "point": "Describe acts that the narrator calls helpful",
+        "keywords": [
+          "help",
+          "parcel",
+          "key",
+          "water",
+          "plants",
+          "carried",
+          "kept"
+        ]
+      },
+      {
+        "point": "Plant details that do not fit the claim",
+        "keywords": [
+          "notebook",
+          "window",
+          "curtain",
+          "every night",
+          "at 7",
+          "times",
+          "list",
+          "heard",
+          "wall"
+        ]
+      },
+      {
+        "point": "Show how other people really react",
+        "keywords": [
+          "she said",
+          "he said",
+          "she asked",
+          "moved",
+          "lock",
+          "didn't answer",
+          "did not answer",
+          "changed"
+        ]
+      },
+      {
+        "point": "End without the narrator understanding",
+        "keywords": [
+          "of course",
+          "naturally",
+          "surely",
+          "i shall",
+          "i will",
+          "i expect",
+          "i have"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 409
+  },
+  "children": []
+}

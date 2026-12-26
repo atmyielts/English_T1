@@ -1,0 +1,321 @@
+{
+  "item": {
+    "title": "Adjectives with Prepositions",
+    "description": "Learn useful adjectives together with the small word that must follow them, so that you stop guessing.",
+    "slug": "b2-adjectives-with-prepositions",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 530,
+    "topic": "dependent prepositions"
+  },
+  "children": [
+    {
+      "word": "aware of",
+      "part_of_speech": "adjective phrase",
+      "definition": "Knowing that something exists or is happening.",
+      "example": "Were you aware of the new rules before you parked here?",
+      "translation_ru": "осведомлённый о, знающий о",
+      "translation_uz": "xabardor",
+      "collocations": [
+        "be aware of the risk",
+        "become aware of",
+        "well aware of"
+      ],
+      "word_family": [
+        {
+          "word": "awareness",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unaware",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "capable of",
+      "part_of_speech": "adjective phrase",
+      "definition": "Having the ability to do something.",
+      "example": "This small car is capable of climbing very steep mountain roads.",
+      "translation_ru": "способный на",
+      "translation_uz": "qodir, qoʻlidan keladigan",
+      "collocations": [
+        "be capable of anything",
+        "perfectly capable of",
+        "capable of doing better"
+      ],
+      "word_family": [
+        {
+          "word": "capability",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "incapable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "familiar with",
+      "part_of_speech": "adjective phrase",
+      "definition": "Knowing something well because you have seen or used it before.",
+      "example": "Are you familiar with this program, or should I show you how it works?",
+      "translation_ru": "знакомый с чем-либо",
+      "translation_uz": "yaxshi biladigan, tanish",
+      "collocations": [
+        "be familiar with the area",
+        "become familiar with",
+        "familiar with the rules"
+      ],
+      "word_family": [
+        {
+          "word": "familiarity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unfamiliar",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "keen on",
+      "part_of_speech": "adjective phrase",
+      "definition": "Liking something very much or very interested in it.",
+      "example": "I love tea, but I'm not very keen on coffee.",
+      "translation_ru": "увлекающийся чем-либо",
+      "translation_uz": "ishqiboz, qiziqadigan",
+      "collocations": [
+        "be keen on sport",
+        "not very keen on",
+        "keen on the idea"
+      ],
+      "word_family": [
+        {
+          "word": "keenness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "addicted to",
+      "part_of_speech": "adjective phrase",
+      "definition": "Unable to stop doing or taking something, even when it harms you.",
+      "example": "He says he isn't addicted to his phone, but he checks it at red lights.",
+      "translation_ru": "зависимый от чего-либо, подсевший на",
+      "translation_uz": "mukkasidan ketgan, qaram boʻlib qolgan",
+      "collocations": [
+        "become addicted to",
+        "addicted to gaming",
+        "addicted to sugar"
+      ],
+      "word_family": [
+        {
+          "word": "addiction",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "addictive",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "addict",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "short of",
+      "part_of_speech": "adjective phrase",
+      "definition": "Not having enough of something.",
+      "example": "We are short of chairs, so could some of you sit on the floor?",
+      "translation_ru": "испытывающий нехватку",
+      "translation_uz": "yetishmayotgan, kam",
+      "collocations": [
+        "be short of money",
+        "short of time",
+        "run short of"
+      ],
+      "word_family": [
+        {
+          "word": "shortage",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "suitable for",
+      "part_of_speech": "adjective phrase",
+      "definition": "Right for a particular person, purpose or situation.",
+      "example": "Is this film suitable for children under ten?",
+      "translation_ru": "подходящий для",
+      "translation_uz": "mos, toʻgʻri keladigan",
+      "collocations": [
+        "suitable for beginners",
+        "suitable for all ages",
+        "not suitable for"
+      ],
+      "word_family": [
+        {
+          "word": "suitability",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unsuitable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "suit",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "accustomed to",
+      "part_of_speech": "adjective phrase",
+      "definition": "Used to something, so that it no longer seems strange.",
+      "example": "After a month in the north, she was accustomed to getting up in the dark.",
+      "translation_ru": "привыкший к",
+      "translation_uz": "koʻnikkan, oʻrgangan",
+      "collocations": [
+        "become accustomed to",
+        "grow accustomed to",
+        "accustomed to the heat"
+      ],
+      "word_family": [
+        {
+          "word": "unaccustomed",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "typical of",
+      "part_of_speech": "adjective phrase",
+      "definition": "Showing the usual features or behaviour of a person, place or thing.",
+      "example": "Forgetting his own birthday party is typical of my uncle.",
+      "translation_ru": "типичный для",
+      "translation_uz": "-ga xos",
+      "collocations": [
+        "typical of the region",
+        "typical of him",
+        "typical of this age"
+      ],
+      "word_family": [
+        {
+          "word": "typically",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "type",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "involved in",
+      "part_of_speech": "adjective phrase",
+      "definition": "Taking part in an activity or an event.",
+      "example": "More than a hundred students were involved in yesterday's science fair.",
+      "translation_ru": "вовлечённый в, участвующий в",
+      "translation_uz": "ishtirok etayotgan",
+      "collocations": [
+        "get involved in",
+        "be involved in an accident",
+        "actively involved in"
+      ],
+      "word_family": [
+        {
+          "word": "involve",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "involvement",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "fed up with",
+      "part_of_speech": "adjective phrase",
+      "definition": "Annoyed or bored because something has continued for too long.",
+      "example": "I'm fed up with this slow internet; the page has been loading for five minutes.",
+      "translation_ru": "сыт по горло чем-либо",
+      "translation_uz": "jonidan toʻygan, bezor boʻlgan",
+      "collocations": [
+        "get fed up with",
+        "fed up with waiting",
+        "be fed up with somebody"
+      ]
+    },
+    {
+      "word": "sceptical about",
+      "part_of_speech": "adjective phrase",
+      "definition": "Having doubts that something is true or will work.",
+      "example": "Grandmother was sceptical about online doctors until one helped her in ten minutes.",
+      "translation_ru": "скептически настроенный по отношению к",
+      "translation_uz": "shubha bilan qaraydigan",
+      "collocations": [
+        "be sceptical about claims",
+        "highly sceptical about",
+        "remain sceptical about"
+      ],
+      "word_family": [
+        {
+          "word": "sceptic",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "scepticism",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "superior to",
+      "part_of_speech": "adjective phrase",
+      "definition": "Better than something else in quality.",
+      "example": "Fresh bread from the clay oven is far superior to anything in a plastic bag.",
+      "translation_ru": "превосходящий что-либо",
+      "translation_uz": "-dan ustun, yaxshiroq",
+      "collocations": [
+        "far superior to",
+        "superior to others",
+        "technically superior to"
+      ],
+      "word_family": [
+        {
+          "word": "superiority",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "inferior",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "worthy of",
+      "part_of_speech": "adjective phrase",
+      "definition": "Good or important enough to deserve something.",
+      "example": "The school's idea of planting fruit trees is worthy of support.",
+      "translation_ru": "достойный чего-либо",
+      "translation_uz": "loyiq, arzigulik",
+      "collocations": [
+        "worthy of respect",
+        "worthy of attention",
+        "worthy of note"
+      ],
+      "word_family": [
+        {
+          "word": "worth",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "worthwhile",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

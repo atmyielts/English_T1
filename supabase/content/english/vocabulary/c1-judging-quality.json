@@ -1,0 +1,331 @@
+{
+  "item": {
+    "title": "Judging Quality",
+    "description": "Say exactly how good, useful or reliable something is in a review, a report or an essay.",
+    "slug": "c1-judging-quality",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 480,
+    "topic": "evaluation"
+  },
+  "children": [
+    {
+      "word": "adequate",
+      "part_of_speech": "adjective",
+      "definition": "Good enough for a particular purpose, but not better than that.",
+      "example": "The hall is adequate for a small concert, but not for an orchestra.",
+      "translation_ru": "достаточный, удовлетворительный",
+      "translation_uz": "yetarli, talabga javob beradigan",
+      "collocations": [
+        "adequate preparation",
+        "adequate time",
+        "barely adequate"
+      ],
+      "word_family": [
+        {
+          "word": "adequately",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "inadequate",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "adequacy",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "outstanding",
+      "part_of_speech": "adjective",
+      "definition": "Much better than others of the same kind.",
+      "example": "She received the prize for outstanding work in mathematics.",
+      "translation_ru": "выдающийся",
+      "translation_uz": "aʼlo darajadagi, ajoyib",
+      "collocations": [
+        "an outstanding achievement",
+        "outstanding results",
+        "an outstanding student"
+      ],
+      "word_family": [
+        {
+          "word": "outstandingly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "mediocre",
+      "part_of_speech": "adjective",
+      "definition": "Of only average quality and rather disappointing.",
+      "example": "The food was mediocre, but the view from the terrace saved the evening.",
+      "translation_ru": "посредственный",
+      "translation_uz": "oʻrtamiyona",
+      "collocations": [
+        "a mediocre performance",
+        "mediocre results",
+        "distinctly mediocre"
+      ],
+      "word_family": [
+        {
+          "word": "mediocrity",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "superficial",
+      "part_of_speech": "adjective",
+      "definition": "Looking only at the surface of a subject, without depth.",
+      "example": "After a superficial look at the contract, he missed the sentence about extra fees.",
+      "translation_ru": "поверхностный",
+      "translation_uz": "yuzaki",
+      "collocations": [
+        "a superficial knowledge of",
+        "superficial similarities",
+        "a superficial analysis"
+      ],
+      "word_family": [
+        {
+          "word": "superficially",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "superficiality",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "rigorous",
+      "part_of_speech": "adjective",
+      "definition": "Done very carefully and with strict attention to method.",
+      "example": "The journal has rigorous standards and rejects nine articles out of ten.",
+      "translation_ru": "строгий, тщательный",
+      "translation_uz": "qatʼiy va puxta",
+      "collocations": [
+        "rigorous testing",
+        "rigorous standards",
+        "a rigorous analysis"
+      ],
+      "word_family": [
+        {
+          "word": "rigour",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "rigorously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "coherent",
+      "part_of_speech": "adjective",
+      "definition": "Organised so that the parts fit together logically and are easy to follow.",
+      "example": "His ideas are interesting, but the essay lacks a coherent structure.",
+      "translation_ru": "связный, логичный",
+      "translation_uz": "mantiqan izchil",
+      "collocations": [
+        "a coherent argument",
+        "a coherent strategy",
+        "a coherent whole"
+      ],
+      "word_family": [
+        {
+          "word": "coherence",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "coherently",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "incoherent",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "comprehensive",
+      "part_of_speech": "adjective",
+      "definition": "Including everything, or nearly everything, that is needed.",
+      "example": "The website offers a comprehensive list of scholarships for students from Asia.",
+      "translation_ru": "всеобъемлющий, полный",
+      "translation_uz": "toʻliq, har tomonlama",
+      "collocations": [
+        "a comprehensive guide",
+        "comprehensive coverage",
+        "a comprehensive review"
+      ],
+      "word_family": [
+        {
+          "word": "comprehensively",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "innovative",
+      "part_of_speech": "adjective",
+      "definition": "Using new ideas or methods.",
+      "example": "An innovative roof design collects rainwater for the school garden.",
+      "translation_ru": "новаторский",
+      "translation_uz": "yangicha, innovatsion",
+      "collocations": [
+        "an innovative solution",
+        "innovative design",
+        "an innovative approach"
+      ],
+      "word_family": [
+        {
+          "word": "innovation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "innovate",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "innovator",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "questionable",
+      "part_of_speech": "adjective",
+      "definition": "Possibly not true, honest or right.",
+      "example": "The advert makes some questionable promises about learning a language in a month.",
+      "translation_ru": "сомнительный",
+      "translation_uz": "shubhali",
+      "collocations": [
+        "of questionable value",
+        "a questionable decision",
+        "questionable quality"
+      ],
+      "word_family": [
+        {
+          "word": "question",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "unquestionable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "valid",
+      "part_of_speech": "adjective",
+      "definition": "Based on good reasons or facts, so that others should accept it.",
+      "example": "You raise a valid point: we never asked the drivers what they think.",
+      "translation_ru": "обоснованный, веский",
+      "translation_uz": "asosli, oʻrinli",
+      "collocations": [
+        "a valid point",
+        "a valid argument",
+        "a valid reason"
+      ],
+      "word_family": [
+        {
+          "word": "validity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "validate",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "invalid",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "subjective",
+      "part_of_speech": "adjective",
+      "definition": "Based on personal feelings or taste rather than on facts.",
+      "example": "Judging a singing contest is always partly subjective.",
+      "translation_ru": "субъективный",
+      "translation_uz": "subyektiv, shaxsiy fikrga asoslangan",
+      "collocations": [
+        "a subjective opinion",
+        "highly subjective",
+        "subjective judgement"
+      ],
+      "word_family": [
+        {
+          "word": "subjectivity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "objective",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "detrimental",
+      "part_of_speech": "adjective",
+      "definition": "Causing harm.",
+      "example": "Bright screens late at night can be detrimental to sleep.",
+      "translation_ru": "вредный, пагубный",
+      "translation_uz": "zararli",
+      "collocations": [
+        "detrimental to health",
+        "a detrimental effect",
+        "potentially detrimental"
+      ],
+      "word_family": [
+        {
+          "word": "detriment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "invaluable",
+      "part_of_speech": "adjective",
+      "definition": "Extremely useful.",
+      "example": "His knowledge of local roads proved invaluable when the satellite navigation failed.",
+      "translation_ru": "неоценимый",
+      "translation_uz": "bebaho, nihoyatda foydali",
+      "collocations": [
+        "invaluable experience",
+        "invaluable advice",
+        "prove invaluable"
+      ],
+      "word_family": [
+        {
+          "word": "value",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "valuable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "futile",
+      "part_of_speech": "adjective",
+      "definition": "Having no chance of success and therefore pointless.",
+      "example": "It is futile to argue with a ticket machine.",
+      "translation_ru": "тщетный, бесполезный",
+      "translation_uz": "befoyda, behuda",
+      "collocations": [
+        "a futile attempt",
+        "futile efforts",
+        "prove futile"
+      ],
+      "word_family": [
+        {
+          "word": "futility",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "item": {
+    "slug": "c2-in-defence-of-small-talk",
+    "title": "Defend a Position: In Praise of Small Talk",
+    "level": "C2",
+    "prompt_text": "You are taking part in a light-hearted but serious debate. Defend the motion 'Small talk is the most underrated skill of our time.' Reframe what small talk is for, anticipate the charge that it is shallow, use an observation from your own life, admit the weakest point in your case, and close with a line the audience will remember.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 150,
+    "target_grammar": "rhetorical structures: rhetorical question + answer, anaphora, fronting (Shallow it may be, but…)",
+    "fluency_objective": "Vary the pace as a debater does: quick for the comic examples, slow for the claim you want remembered.",
+    "pronunciation_objective": "In fronted phrases such as 'Shallow it may be', stress the first word and lift your voice before 'but'.",
+    "target_vocabulary": [
+      "underrated",
+      "miss the point",
+      "shallow it may be",
+      "the stakes are low",
+      "a dress rehearsal",
+      "I'll concede",
+      "breaks the ice"
+    ],
+    "cues": [
+      {
+        "text": "what small talk is really for",
+        "keywords": [
+          "what she's actually",
+          "really about",
+          "never about",
+          "the point of",
+          "purpose",
+          "the function",
+          "what small talk"
+        ]
+      },
+      {
+        "text": "the charge that it is shallow",
+        "keywords": [
+          "shallow",
+          "superficial",
+          "pointless",
+          "trivial",
+          "nobody really cares"
+        ]
+      },
+      {
+        "text": "an observation from your own life",
+        "keywords": [
+          "my neighbour",
+          "my neighbor",
+          "last winter",
+          "i once",
+          "my father",
+          "a colleague",
+          "in my own"
+        ]
+      },
+      {
+        "text": "the weakest point in your case",
+        "keywords": [
+          "concede",
+          "admit",
+          "granted",
+          "opponents",
+          "weakest"
+        ]
+      },
+      {
+        "text": "a memorable close",
+        "keywords": [
+          "support the motion",
+          "i ask you",
+          "you never know",
+          "on your way out",
+          "leave you with"
+        ]
+      }
+    ],
+    "model_opening": "Ladies and gentlemen, it's rather warm in here, isn't it?",
+    "model_answer": "Ladies and gentlemen, it's rather warm in here, isn't it? There. Some of you nodded, one of you sighed, and nobody was harmed. I've just established that we share a room, and it cost me seven words. People who say they hate small talk tend to miss the point of it. They complain that nobody really cares about the weather. Of course nobody cares about the weather! It was never about the weather. When my neighbour says, 'Cold again,' what she's actually asking is, 'Are we all right, you and I?' And when I say, 'Freezing,' I'm answering, 'Yes, we are.' We've been having that same conversation for nine years, and I doubt it contains twenty different words. Then last winter my father was taken ill at two in the morning, and hers was the door I knocked on. I didn't have to introduce myself. That's what nine years of 'Cold again' had bought me. Shallow it may be, but so is the end of the swimming pool where everyone learns. Consider what small talk demands. You've got to read a stranger's face, find something the two of you have in common in about four seconds, take turns, and get out gracefully. The stakes are low, which is precisely why it's such good practice and so badly underrated. It's a dress rehearsal for every hard conversation you'll ever have. And we're getting out of practice, since there's always a screen to hide behind in the lift. Now, my opponents will tell you that it can be a way of never saying anything, and I'll concede that. I've got a cousin with whom I've discussed traffic for a decade, and I'm fairly sure he's unhappy, and I've never asked. That isn't small talk doing its job. That's small talk being used as a locked door. But it breaks the ice, and the fact that some people then refuse to swim is hardly the ice's fault. So I ask you to support the motion. And on your way out, do say something pointless to the person beside you. You never know whose door you'll be knocking on.",
+    "sort_order": 522
+  },
+  "children": []
+}

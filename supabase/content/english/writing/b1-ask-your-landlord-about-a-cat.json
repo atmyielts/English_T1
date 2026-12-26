@@ -1,0 +1,87 @@
+{
+  "item": {
+    "slug": "b1-ask-your-landlord-about-a-cat",
+    "title": "Ask Your Landlord About a Cat",
+    "level": "B1",
+    "prompt_text": "You have rented a flat from Mrs Abdullaeva for a year. Your contract says that you must ask before you keep a pet. A friend is moving abroad and cannot take her cat, a quiet four-year-old called Shoko, and you would like to have it. Mrs Abdullaeva is proud of her furniture and may worry about it. Write an email to her. Ask for permission, tell her about the cat, explain what you will do to protect the flat, and suggest a way for her to feel sure before she decides.",
+    "genre": "email to a landlord",
+    "audience": "Your landlord, Mrs Abdullaeva",
+    "target_grammar": "Would it be possible…?; first conditional; will for promises",
+    "target_structure": "Polite opening + the request + the cat + her worries and my promises + a suggestion + ending",
+    "target_vocabulary": [
+      "permission",
+      "contract",
+      "furniture",
+      "damage",
+      "scratch",
+      "promise",
+      "deposit",
+      "decide"
+    ],
+    "expected_length_min": 110,
+    "expected_length_max": 150,
+    "checklist": [
+      {
+        "point": "Ask for permission clearly",
+        "keywords": [
+          "permission",
+          "would like to",
+          "may i",
+          "could i",
+          "would it be possible",
+          "would you mind",
+          "allow"
+        ]
+      },
+      {
+        "point": "Tell her about the cat",
+        "keywords": [
+          "quiet",
+          "four years old",
+          "four-year-old",
+          "shoko",
+          "clean"
+        ]
+      },
+      {
+        "point": "Say why the cat needs a home",
+        "keywords": [
+          "abroad",
+          "friend",
+          "moving",
+          "cannot take",
+          "can't take"
+        ]
+      },
+      {
+        "point": "Explain how you will protect the flat",
+        "keywords": [
+          "damage",
+          "furniture",
+          "scratch",
+          "pay for",
+          "clean",
+          "cover",
+          "deposit",
+          "promise"
+        ]
+      },
+      {
+        "point": "Suggest something that helps her decide",
+        "keywords": [
+          "meet",
+          "visit",
+          "trial",
+          "month",
+          "come and see",
+          "photo"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 398
+  },
+  "children": []
+}

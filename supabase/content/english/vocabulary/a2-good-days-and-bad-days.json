@@ -1,0 +1,264 @@
+{
+  "item": {
+    "title": "Good days and bad days",
+    "description": "Tell a friend about your day and how it made you feel.",
+    "slug": "a2-good-days-and-bad-days",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 530,
+    "topic": "feelings"
+  },
+  "children": [
+    {
+      "word": "worried",
+      "part_of_speech": "adjective",
+      "definition": "Thinking about bad things that might happen.",
+      "example": "It's midnight and he isn't home yet. I'm worried about him.",
+      "translation_ru": "обеспокоенный",
+      "translation_uz": "xavotirda, xavotirlangan",
+      "collocations": [
+        "worried about an exam",
+        "look worried",
+        "a bit worried"
+      ],
+      "word_family": [
+        {
+          "word": "worry",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "upset",
+      "part_of_speech": "adjective",
+      "definition": "Unhappy because something bad happened or someone hurt your feelings.",
+      "example": "She was upset because nobody remembered her birthday.",
+      "translation_ru": "расстроенный",
+      "translation_uz": "xafa boʻlgan, koʻngli ogʻrigan",
+      "collocations": [
+        "upset about something",
+        "get upset",
+        "look upset"
+      ]
+    },
+    {
+      "word": "glad",
+      "part_of_speech": "adjective",
+      "definition": "Pleased about something.",
+      "example": "I'm so glad you came! It's great to see you again.",
+      "translation_ru": "рад",
+      "translation_uz": "xursand, mamnun",
+      "collocations": [
+        "glad to see you",
+        "glad to help",
+        "glad about the news"
+      ],
+      "word_family": [
+        {
+          "word": "gladly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "stressed",
+      "part_of_speech": "adjective",
+      "definition": "Tired and not relaxed because you have too much to do.",
+      "example": "He has three exams and two jobs, so he is very stressed.",
+      "translation_ru": "в стрессе, перегруженный",
+      "translation_uz": "stressga tushgan, asabi taranglashgan",
+      "collocations": [
+        "feel stressed",
+        "stressed about work",
+        "really stressed"
+      ],
+      "word_family": [
+        {
+          "word": "stress",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "stressful",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "enjoy",
+      "part_of_speech": "verb",
+      "definition": "To get pleasure from doing something.",
+      "example": "I really enjoy cooking for my friends at weekends.",
+      "translation_ru": "получать удовольствие",
+      "translation_uz": "zavqlanmoq, maza qilmoq",
+      "collocations": [
+        "enjoy a film",
+        "enjoy cooking",
+        "enjoy your meal"
+      ],
+      "word_family": [
+        {
+          "word": "enjoyable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "enjoyment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "wonderful",
+      "part_of_speech": "adjective",
+      "definition": "Very, very good.",
+      "example": "Thank you for a wonderful evening! The food and the music were perfect.",
+      "translation_ru": "чудесный",
+      "translation_uz": "ajoyib",
+      "collocations": [
+        "a wonderful day",
+        "a wonderful idea",
+        "look wonderful"
+      ],
+      "word_family": [
+        {
+          "word": "wonderfully",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "terrible",
+      "part_of_speech": "adjective",
+      "definition": "Very, very bad.",
+      "example": "I had a terrible day: I lost my keys and missed my train.",
+      "translation_ru": "ужасный",
+      "translation_uz": "dahshatli, juda yomon",
+      "collocations": [
+        "a terrible day",
+        "a terrible mistake",
+        "feel terrible"
+      ],
+      "word_family": [
+        {
+          "word": "terribly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "lucky",
+      "part_of_speech": "adjective",
+      "definition": "Having good things happen to you by chance.",
+      "example": "I was lucky: I got the last ticket!",
+      "translation_ru": "удачливый, везучий",
+      "translation_uz": "omadli",
+      "collocations": [
+        "a lucky number",
+        "very lucky",
+        "lucky to be here"
+      ],
+      "word_family": [
+        {
+          "word": "luck",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "luckily",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "unlucky",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "alone",
+      "part_of_speech": "adverb",
+      "definition": "Without any other people.",
+      "example": "He lives alone, but his children visit him every weekend.",
+      "translation_ru": "один, в одиночестве",
+      "translation_uz": "yolgʻiz, bir oʻzi",
+      "collocations": [
+        "live alone",
+        "travel alone",
+        "leave me alone"
+      ]
+    },
+    {
+      "word": "mood",
+      "part_of_speech": "noun",
+      "definition": "The way you feel at a certain time, for example happy or angry.",
+      "example": "Don't ask Dad now. He's in a bad mood.",
+      "translation_ru": "настроение",
+      "translation_uz": "kayfiyat",
+      "collocations": [
+        "in a good mood",
+        "in a bad mood",
+        "a strange mood"
+      ],
+      "word_family": [
+        {
+          "word": "moody",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "joke",
+      "part_of_speech": "noun",
+      "definition": "A short story that makes people laugh.",
+      "example": "He told us a joke about a talking fish, and we all laughed.",
+      "translation_ru": "шутка, анекдот",
+      "translation_uz": "hazil, latifa",
+      "collocations": [
+        "tell a joke",
+        "a funny joke",
+        "understand a joke"
+      ],
+      "word_family": [
+        {
+          "word": "joke",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "fun",
+      "part_of_speech": "noun",
+      "definition": "A good time that you have when you play or do nice things.",
+      "example": "We had a lot of fun at the water park yesterday.",
+      "translation_ru": "веселье, удовольствие",
+      "translation_uz": "vaqtichogʻlik, maza qilish",
+      "collocations": [
+        "have fun",
+        "a lot of fun",
+        "just for fun"
+      ],
+      "word_family": [
+        {
+          "word": "funny",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "cheer up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To start to feel happier.",
+      "example": "Cheer up! You can take the test again next month.",
+      "translation_ru": "повеселеть, не унывать",
+      "translation_uz": "kayfiyati koʻtarilmoq (cheer up! – xafa boʻlma!)",
+      "collocations": [
+        "cheer up a bit",
+        "cheer up, it's Friday",
+        "try to cheer up"
+      ],
+      "word_family": [
+        {
+          "word": "cheerful",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

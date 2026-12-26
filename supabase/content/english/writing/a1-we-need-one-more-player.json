@@ -1,0 +1,73 @@
+{
+  "item": {
+    "slug": "a1-we-need-one-more-player",
+    "title": "We Need One More Player",
+    "level": "A1",
+    "prompt_text": "You play football with your friends every Sunday at 8 a.m. behind School 12. This Sunday one player is on holiday, so you need one more person. Write a message to your classmate Ali. Ask him to play, say why you need him, say when and where the game is, and tell him what to bring.",
+    "genre": "message",
+    "audience": "Your classmate Ali",
+    "target_grammar": "Can you…?; at, on, behind; imperatives",
+    "target_structure": "Question + why + time and place + what to bring + please answer",
+    "target_vocabulary": [
+      "football",
+      "play",
+      "player",
+      "on holiday",
+      "bring",
+      "behind",
+      "Sunday"
+    ],
+    "expected_length_min": 25,
+    "expected_length_max": 50,
+    "checklist": [
+      {
+        "point": "Ask Ali to play football with you",
+        "keywords": [
+          "can you play",
+          "do you want to play",
+          "come and play",
+          "play with us",
+          "can you come",
+          "would you like to play",
+          "play football"
+        ]
+      },
+      {
+        "point": "Say why you need him",
+        "keywords": [
+          "one more",
+          "on holiday",
+          "a player",
+          "need"
+        ]
+      },
+      {
+        "point": "Say when and where the game is",
+        "keywords": [
+          "school 12",
+          "8 a.m",
+          "8 am",
+          "at 8",
+          "at eight",
+          "eight o'clock"
+        ]
+      },
+      {
+        "point": "Tell him what to bring",
+        "keywords": [
+          "bring",
+          "water",
+          "trainers",
+          "football shoes",
+          "boots",
+          "t-shirt"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 396
+  },
+  "children": []
+}

@@ -1,0 +1,194 @@
+{
+  "item": {
+    "title": "Understatement and Emphasis",
+    "description": "Turn the volume of a statement up or down with the phrases that skilled speakers use.",
+    "slug": "c2-understatement-and-emphasis",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 500,
+    "topic": "emphasis"
+  },
+  "children": [
+    {
+      "word": "to say the least",
+      "part_of_speech": "phrase",
+      "definition": "Used to show that you could have described something much more strongly.",
+      "example": "The hotel was disappointing, to say the least: there was a goat in the shower.",
+      "translation_ru": "мягко говоря",
+      "translation_uz": "yumshoq qilib aytganda",
+      "collocations": [
+        "surprised, to say the least",
+        "unusual, to say the least"
+      ]
+    },
+    {
+      "word": "by no means",
+      "part_of_speech": "phrase",
+      "definition": "Not at all; in no way.",
+      "example": "The championship is by no means over; six teams can still win it.",
+      "translation_ru": "отнюдь не, никоим образом",
+      "translation_uz": "aslo, hech ham",
+      "collocations": [
+        "by no means certain",
+        "by no means the first",
+        "by no means easy"
+      ]
+    },
+    {
+      "word": "nothing short of",
+      "part_of_speech": "phrase",
+      "definition": "Used to stress that something really is as great or as bad as you say.",
+      "example": "The way he learned to walk again was nothing short of a miracle.",
+      "translation_ru": "не что иное, как; просто-таки",
+      "translation_uz": "... desa mubolagʻa boʻlmaydi, chinakam",
+      "collocations": [
+        "nothing short of miraculous",
+        "nothing short of a disaster",
+        "nothing short of remarkable"
+      ]
+    },
+    {
+      "word": "if anything",
+      "part_of_speech": "phrase",
+      "definition": "Used to suggest that the opposite of what was said may be true.",
+      "example": "The new software isn't faster; if anything, it is slightly slower.",
+      "translation_ru": "скорее уж, если на то пошло",
+      "translation_uz": "toʻgʻrirogʻi, aksincha",
+      "collocations": [
+        "if anything, it got worse",
+        "if anything, the reverse is true"
+      ]
+    },
+    {
+      "word": "leave a lot to be desired",
+      "part_of_speech": "verb phrase",
+      "definition": "To be of a much lower standard than it should be.",
+      "example": "The view is superb, but the plumbing leaves a lot to be desired.",
+      "translation_ru": "оставлять желать лучшего",
+      "translation_uz": "koʻngildagidek boʻlmaslik",
+      "collocations": [
+        "service leaves a lot to be desired",
+        "his manners leave a lot to be desired"
+      ]
+    },
+    {
+      "word": "no mean feat",
+      "part_of_speech": "phrase",
+      "definition": "An achievement that deserves admiration because it was difficult.",
+      "example": "Feeding ninety guests from one small kitchen is no mean feat.",
+      "translation_ru": "немалое достижение",
+      "translation_uz": "oson ish emas, tahsinga loyiq ish",
+      "collocations": [
+        "no mean feat for",
+        "which is no mean feat"
+      ]
+    },
+    {
+      "word": "something of a",
+      "part_of_speech": "phrase",
+      "definition": "To some degree; used to make a description less strong.",
+      "example": "He is something of a legend among the taxi drivers of the old town.",
+      "translation_ru": "в некотором роде",
+      "translation_uz": "maʼlum maʼnoda",
+      "collocations": [
+        "something of a mystery",
+        "something of a surprise",
+        "something of an expert"
+      ]
+    },
+    {
+      "word": "every bit as",
+      "part_of_speech": "phrase",
+      "definition": "Just as much as something else, in case you doubt it.",
+      "example": "The homemade version is every bit as good as the one from the shop.",
+      "translation_ru": "ничуть не менее",
+      "translation_uz": "-dan aslo qolishmaydigan",
+      "collocations": [
+        "every bit as good as",
+        "every bit as important as"
+      ]
+    },
+    {
+      "word": "in the slightest",
+      "part_of_speech": "phrase",
+      "definition": "Used with a negative to mean \"not even a little\".",
+      "example": "It didn't bother me in the slightest that they had started without us.",
+      "translation_ru": "нисколько, ни капли",
+      "translation_uz": "zarracha ham",
+      "collocations": [
+        "not in the slightest",
+        "not worried in the slightest"
+      ]
+    },
+    {
+      "word": "sheer",
+      "part_of_speech": "adjective",
+      "definition": "Used to emphasise how great the size, amount or degree of something is.",
+      "example": "What struck us first was the sheer size of the reservoir.",
+      "translation_ru": "сам по себе, один только (масштаб)",
+      "translation_uz": "birgina (kattaligi, soni)ning oʻzi",
+      "collocations": [
+        "sheer size",
+        "sheer luck",
+        "the sheer number of"
+      ]
+    },
+    {
+      "word": "unequivocally",
+      "part_of_speech": "adverb",
+      "definition": "In a way that leaves no doubt about what you mean.",
+      "example": "The head teacher unequivocally denied that the school would close.",
+      "translation_ru": "недвусмысленно, однозначно",
+      "translation_uz": "uzil-kesil, ikkilanmasdan",
+      "collocations": [
+        "unequivocally state",
+        "unequivocally deny",
+        "support unequivocally"
+      ],
+      "word_family": [
+        {
+          "word": "unequivocal",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "equivocal",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "equivocate",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "so much as",
+      "part_of_speech": "phrase",
+      "definition": "Even; used with a negative to stress that somebody did not do a very small thing.",
+      "example": "She walked past without so much as a nod.",
+      "translation_ru": "даже (не), хотя бы",
+      "translation_uz": "hatto ... ham (inkor gapda)",
+      "collocations": [
+        "without so much as",
+        "not so much as a word"
+      ]
+    },
+    {
+      "word": "first and foremost",
+      "part_of_speech": "phrase",
+      "definition": "More importantly than anything else.",
+      "example": "A good nurse must, first and foremost, care about people.",
+      "translation_ru": "прежде всего",
+      "translation_uz": "eng avvalo",
+      "collocations": [
+        "first and foremost, we need",
+        "be first and foremost a teacher"
+      ],
+      "word_family": [
+        {
+          "word": "foremost",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

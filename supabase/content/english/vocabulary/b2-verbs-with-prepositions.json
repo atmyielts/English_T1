@@ -1,0 +1,315 @@
+{
+  "item": {
+    "title": "Verbs with Prepositions",
+    "description": "Learn common verbs as whole units with their prepositions: insist on, cope with, consist of and more.",
+    "slug": "b2-verbs-with-prepositions",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 540,
+    "topic": "dependent prepositions"
+  },
+  "children": [
+    {
+      "word": "insist on",
+      "part_of_speech": "verb phrase",
+      "definition": "To say firmly that something must happen or that you will do it.",
+      "example": "My aunt always insists on paying when we eat out together.",
+      "translation_ru": "настаивать на",
+      "translation_uz": "turib olmoq, oyoq tirab turmoq",
+      "collocations": [
+        "insist on paying",
+        "insist on quality",
+        "insist on doing something yourself"
+      ],
+      "word_family": [
+        {
+          "word": "insistence",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "insistent",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "approve of",
+      "part_of_speech": "verb phrase",
+      "definition": "To think that somebody or something is good or right.",
+      "example": "My grandmother doesn't approve of eating in the street: she says it is bad manners.",
+      "translation_ru": "одобрять",
+      "translation_uz": "maʼqullamoq",
+      "collocations": [
+        "approve of a decision",
+        "approve of an idea",
+        "strongly approve of"
+      ],
+      "word_family": [
+        {
+          "word": "approval",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "disapprove",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "consist of",
+      "part_of_speech": "verb phrase",
+      "definition": "To be made of certain parts or members.",
+      "example": "The test consists of four sections with a short break in the middle.",
+      "translation_ru": "состоять из",
+      "translation_uz": "-dan iborat boʻlmoq",
+      "collocations": [
+        "consist of several parts",
+        "mainly consist of",
+        "consist entirely of"
+      ]
+    },
+    {
+      "word": "cope with",
+      "part_of_speech": "verb phrase",
+      "definition": "To manage a difficult situation successfully.",
+      "example": "How do nurses cope with working through the night?",
+      "translation_ru": "справляться с",
+      "translation_uz": "eplamoq, uddalamoq",
+      "collocations": [
+        "cope with stress",
+        "cope with change",
+        "cope with pressure"
+      ]
+    },
+    {
+      "word": "succeed in",
+      "part_of_speech": "verb phrase",
+      "definition": "To achieve what you tried to do.",
+      "example": "After four attempts they succeeded in reaching the top of the mountain.",
+      "translation_ru": "преуспеть в, суметь сделать",
+      "translation_uz": "muvaffaqiyatga erishmoq, uddasidan chiqmoq",
+      "collocations": [
+        "succeed in doing something",
+        "succeed in business",
+        "succeed in life"
+      ],
+      "word_family": [
+        {
+          "word": "success",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "successful",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "successfully",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "refer to",
+      "part_of_speech": "verb phrase",
+      "definition": "To mention or speak about somebody or something.",
+      "example": "In her speech, the director referred to the new library several times.",
+      "translation_ru": "упоминать, ссылаться на",
+      "translation_uz": "tilga olmoq, nazarda tutmoq",
+      "collocations": [
+        "refer to an article",
+        "refer to somebody by name",
+        "often referred to as"
+      ],
+      "word_family": [
+        {
+          "word": "reference",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "referral",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "benefit from",
+      "part_of_speech": "verb phrase",
+      "definition": "To get an advantage or help from something.",
+      "example": "Small farms will benefit from the new road to the city.",
+      "translation_ru": "получать пользу от, выигрывать от",
+      "translation_uz": "foyda koʻrmoq, naf koʻrmoq",
+      "collocations": [
+        "benefit from experience",
+        "benefit from a change",
+        "greatly benefit from"
+      ],
+      "word_family": [
+        {
+          "word": "benefit",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "beneficial",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "accuse of",
+      "part_of_speech": "verb phrase",
+      "definition": "To say that somebody has done something wrong.",
+      "example": "He was accused of copying his essay, but he had written every word himself.",
+      "translation_ru": "обвинять в",
+      "translation_uz": "ayblamoq",
+      "collocations": [
+        "accuse somebody of lying",
+        "be accused of a crime",
+        "wrongly accuse somebody of"
+      ],
+      "word_family": [
+        {
+          "word": "accusation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "accused",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "specialise in",
+      "part_of_speech": "verb phrase",
+      "definition": "To know a lot about one subject or offer mainly one type of product or service.",
+      "example": "This small restaurant specialises in fish from the local lake.",
+      "translation_ru": "специализироваться на",
+      "translation_uz": "ixtisoslashmoq",
+      "collocations": [
+        "specialise in design",
+        "specialise in repairing watches",
+        "a lawyer who specialises in"
+      ],
+      "word_family": [
+        {
+          "word": "specialist",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "speciality",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "specialised",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "object to",
+      "part_of_speech": "verb phrase",
+      "definition": "To say that you do not like or agree with something.",
+      "example": "Several neighbours objected to the loud music after midnight.",
+      "translation_ru": "возражать против",
+      "translation_uz": "eʼtiroz bildirmoq",
+      "collocations": [
+        "object to a plan",
+        "strongly object to",
+        "object to being treated badly"
+      ],
+      "word_family": [
+        {
+          "word": "objection",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "objectionable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "react to",
+      "part_of_speech": "verb phrase",
+      "definition": "To behave in a particular way because of something that has happened.",
+      "example": "How did your brother react to the news that you were moving out?",
+      "translation_ru": "реагировать на",
+      "translation_uz": "munosabat bildirmoq, javob qaytarmoq",
+      "collocations": [
+        "react to criticism",
+        "react to the news",
+        "react badly to"
+      ],
+      "word_family": [
+        {
+          "word": "reaction",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "reactive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "devote to",
+      "part_of_speech": "verb phrase",
+      "definition": "To give all or most of your time, attention or energy to something.",
+      "example": "The whole top floor of the bookshop is devoted to children's stories.",
+      "translation_ru": "посвящать",
+      "translation_uz": "bagʻishlamoq",
+      "collocations": [
+        "devote time to",
+        "devote your life to",
+        "devote energy to"
+      ],
+      "word_family": [
+        {
+          "word": "devotion",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "devoted",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "remind of",
+      "part_of_speech": "verb phrase",
+      "definition": "To make somebody think of a person, place or time from the past.",
+      "example": "Whenever I smell wet earth, I am reminded of my grandparents' garden.",
+      "translation_ru": "напоминать о",
+      "translation_uz": "esga solmoq, yodga tushirmoq",
+      "collocations": [
+        "remind somebody of home",
+        "remind somebody of their childhood",
+        "remind me of you"
+      ],
+      "word_family": [
+        {
+          "word": "reminder",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "interfere with",
+      "part_of_speech": "verb phrase",
+      "definition": "To stop something from working or happening as it should.",
+      "example": "Don't let video games interfere with your sleep.",
+      "translation_ru": "мешать чему-либо",
+      "translation_uz": "xalaqit bermoq",
+      "collocations": [
+        "interfere with your work",
+        "interfere with sleep",
+        "interfere with a signal"
+      ],
+      "word_family": [
+        {
+          "word": "interference",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "item": {
+    "title": "Ways of speaking",
+    "description": "Say exactly how people speak: did they warn, remind, refuse or whisper?",
+    "slug": "b1-ways-of-speaking",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 560,
+    "topic": "communication"
+  },
+  "children": [
+    {
+      "word": "explain",
+      "part_of_speech": "verb",
+      "definition": "To make something clear so that others understand it.",
+      "example": "Can you explain this grammar rule again? I still don't understand.",
+      "translation_ru": "объяснять",
+      "translation_uz": "tushuntirmoq",
+      "collocations": [
+        "explain a rule",
+        "explain why",
+        "explain something to someone"
+      ],
+      "word_family": [
+        {
+          "word": "explanation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "mention",
+      "part_of_speech": "verb",
+      "definition": "To say something quickly, without giving many details.",
+      "example": "Did he mention where he was going, or did he just leave?",
+      "translation_ru": "упомянуть",
+      "translation_uz": "eslatib oʻtmoq, tilga olmoq",
+      "collocations": [
+        "mention a name",
+        "mention a problem",
+        "forget to mention"
+      ],
+      "word_family": [
+        {
+          "word": "mention",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "interrupt",
+      "part_of_speech": "verb",
+      "definition": "To start talking while another person is still talking.",
+      "example": "Please don't interrupt me. Let me finish my sentence.",
+      "translation_ru": "перебивать",
+      "translation_uz": "gapini boʻlmoq",
+      "collocations": [
+        "interrupt a speaker",
+        "interrupt a lesson",
+        "sorry to interrupt"
+      ],
+      "word_family": [
+        {
+          "word": "interruption",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "refuse",
+      "part_of_speech": "verb",
+      "definition": "To say that you will not do something.",
+      "example": "I asked him to turn off the music, but he refused.",
+      "translation_ru": "отказываться",
+      "translation_uz": "bosh tortmoq, unamaslik",
+      "collocations": [
+        "refuse to help",
+        "refuse to answer",
+        "refuse an offer"
+      ],
+      "word_family": [
+        {
+          "word": "refusal",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "admit",
+      "part_of_speech": "verb",
+      "definition": "To say that something bad about you or your actions is true.",
+      "example": "He finally admitted that he had broken the window.",
+      "translation_ru": "признавать(ся)",
+      "translation_uz": "tan olmoq, iqror boʻlmoq",
+      "collocations": [
+        "admit a mistake",
+        "admit the truth",
+        "admit doing something"
+      ],
+      "word_family": [
+        {
+          "word": "admission",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "warn",
+      "part_of_speech": "verb",
+      "definition": "To tell someone about a danger before it happens.",
+      "example": "My friends warned me not to swim there because the river is deep.",
+      "translation_ru": "предупреждать",
+      "translation_uz": "ogohlantirmoq",
+      "collocations": [
+        "warn someone about a danger",
+        "warn people not to go",
+        "warn drivers"
+      ],
+      "word_family": [
+        {
+          "word": "warning",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "remind",
+      "part_of_speech": "verb",
+      "definition": "To help someone not to forget something.",
+      "example": "Please remind me to call the bank tomorrow morning.",
+      "translation_ru": "напоминать",
+      "translation_uz": "esiga solmoq",
+      "collocations": [
+        "remind someone to call",
+        "remind me about the meeting",
+        "remind you of someone"
+      ],
+      "word_family": [
+        {
+          "word": "reminder",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "whisper",
+      "part_of_speech": "verb",
+      "definition": "To speak very quietly so that others can't hear.",
+      "example": "\"The baby is sleeping,\" she whispered.",
+      "translation_ru": "шептать",
+      "translation_uz": "shivirlamoq",
+      "collocations": [
+        "whisper in someone's ear",
+        "whisper a secret",
+        "whisper softly"
+      ],
+      "word_family": [
+        {
+          "word": "whisper",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "shout",
+      "part_of_speech": "verb",
+      "definition": "To speak very loudly.",
+      "example": "You don't have to shout! I'm right next to you.",
+      "translation_ru": "кричать",
+      "translation_uz": "baqirmoq",
+      "collocations": [
+        "shout at someone",
+        "shout for help",
+        "shout loudly"
+      ],
+      "word_family": [
+        {
+          "word": "shout",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "misunderstand",
+      "part_of_speech": "verb",
+      "definition": "To get the wrong idea about what someone said.",
+      "example": "People often misunderstand my jokes and think that I'm being serious.",
+      "translation_ru": "неправильно понять",
+      "translation_uz": "notoʻgʻri tushunmoq",
+      "collocations": [
+        "misunderstand a question",
+        "misunderstand someone",
+        "easy to misunderstand"
+      ],
+      "word_family": [
+        {
+          "word": "misunderstanding",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "pretend",
+      "part_of_speech": "verb",
+      "definition": "To act as if something is true when it isn't.",
+      "example": "He sometimes pretends to be asleep when his mother calls him.",
+      "translation_ru": "притворяться",
+      "translation_uz": "oʻzini ...ga solmoq",
+      "collocations": [
+        "pretend to be asleep",
+        "pretend not to hear",
+        "pretend that nothing happened"
+      ],
+      "word_family": [
+        {
+          "word": "pretence",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "encourage",
+      "part_of_speech": "verb",
+      "definition": "To give someone hope and confidence to do something.",
+      "example": "My teacher encouraged me to enter the competition when I didn't believe in myself.",
+      "translation_ru": "ободрять, подбадривать",
+      "translation_uz": "ruhlantirmoq, dalda bermoq",
+      "collocations": [
+        "encourage a child",
+        "encourage someone to try",
+        "encourage students to speak"
+      ],
+      "word_family": [
+        {
+          "word": "encouragement",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "encouraging",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "describe",
+      "part_of_speech": "verb",
+      "definition": "To say what someone or something is like.",
+      "example": "Can you describe the bag you lost? What colour was it?",
+      "translation_ru": "описывать",
+      "translation_uz": "tasvirlab bermoq",
+      "collocations": [
+        "describe a person",
+        "describe a picture",
+        "hard to describe"
+      ],
+      "word_family": [
+        {
+          "word": "description",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "descriptive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

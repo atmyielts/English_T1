@@ -1,0 +1,73 @@
+{
+  "item": {
+    "slug": "c1-answer-a-sceptical-senior-colleague",
+    "title": "Respond to a Challenge: The No-Meeting Day",
+    "level": "C1",
+    "prompt_text": "You've just proposed that your department keep Wednesdays free of meetings. A senior colleague says in front of everyone: 'With respect, this sounds like an excuse to be unavailable.' Respond on the spot. Acknowledge what is fair in the comment, correct what isn't, answer with something concrete, and offer a way to test your proposal.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 125,
+    "target_grammar": "softened disagreement: I can see why…, I'd put it slightly differently; inversion after 'nor' and 'only'",
+    "fluency_objective": "Buy yourself a moment with a genuine acknowledgement, not a filler, and then answer in three moves.",
+    "pronunciation_objective": "Keep your pitch low and your pace even. Under challenge, a rising voice makes statements sound like apologies.",
+    "target_vocabulary": [
+      "that's a fair challenge",
+      "I can see why",
+      "I'd put it slightly differently",
+      "unavailable",
+      "nor am I suggesting",
+      "hold me to",
+      "a trial run"
+    ],
+    "cues": [
+      {
+        "text": "what is fair in the comment",
+        "keywords": [
+          "fair challenge",
+          "fair point",
+          "i can see why",
+          "you're right",
+          "you're also right",
+          "i understand"
+        ]
+      },
+      {
+        "text": "what isn't accurate",
+        "keywords": [
+          "slightly differently",
+          "i'm not asking",
+          "nor am i",
+          "not suggesting",
+          "isn't about",
+          "misunderstood"
+        ]
+      },
+      {
+        "text": "something concrete",
+        "keywords": [
+          "example",
+          "last week",
+          "report",
+          "for instance",
+          "meetings"
+        ]
+      },
+      {
+        "text": "a way to test the proposal",
+        "keywords": [
+          "trial",
+          "test",
+          "try",
+          "measure",
+          "pilot",
+          "six weeks",
+          "review"
+        ]
+      }
+    ],
+    "model_opening": "That's a fair challenge, Anvar, and I can see why it sounds like that.",
+    "model_answer": "That's a fair challenge, Anvar, and I can see why it sounds like that. If somebody had told me five years ago that they wanted a day without meetings, I'd have assumed they were planning to go fishing. You're also right about one thing: if a client rings on a Wednesday and nobody answers, this idea has failed, and I'd be the first to say so. But I'd put it slightly differently. I'm not asking for a day when we're unavailable. I'm asking for a day when we're not all in the same room. Let me give you last week as an example. I had eleven meetings. In two of them I was needed for the whole time, and in four I didn't say a word. Meanwhile, the report you were waiting for took me from Monday to Friday, in pieces of forty minutes, and you'll remember there was an error on page six. I made that mistake at the end of a gap between two calls. Nor am I suggesting that everyone disappears. Phones stay on, urgent things stay urgent, and one person from each team is on duty and says so on the shared calendar. Perhaps I should have put that on the first slide, because I think it answers most of your worry. What I'd propose is a trial run of six Wednesdays. Before we begin, you choose the measure, since you're the one who's sceptical. It could be response times, it could be complaints, it could be how many reports come back with mistakes. Then hold me to it. If the numbers get worse, I'll book the first Wednesday meeting myself, and I'll bring the biscuits. Would that be enough for you to let us try?",
+    "sort_order": 443
+  },
+  "children": []
+}

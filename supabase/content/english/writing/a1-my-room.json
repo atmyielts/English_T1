@@ -1,0 +1,81 @@
+{
+  "item": {
+    "slug": "a1-my-room",
+    "title": "My Room",
+    "level": "A1",
+    "prompt_text": "Your class is making a web page called ‘My Room’. Every student writes a few sentences and adds one photo. Write about your room for your classmates. Say if it is big or small, say what is in it, give the colour of one thing, and say what you like best about it.",
+    "genre": "short description",
+    "audience": "Your classmates, on a class web page",
+    "target_grammar": "There is / there are; in, on, next to, under; adjectives",
+    "target_structure": "Size + things in the room + a colour + my favourite thing",
+    "target_vocabulary": [
+      "small",
+      "bed",
+      "desk",
+      "window",
+      "wall",
+      "shelf",
+      "next to",
+      "favourite"
+    ],
+    "expected_length_min": 30,
+    "expected_length_max": 55,
+    "checklist": [
+      {
+        "point": "Say if your room is big or small",
+        "keywords": [
+          "big",
+          "small",
+          "large",
+          "tiny"
+        ]
+      },
+      {
+        "point": "Name some things in the room",
+        "keywords": [
+          "bed",
+          "desk",
+          "table",
+          "chair",
+          "lamp",
+          "shelf",
+          "carpet",
+          "computer",
+          "wardrobe"
+        ]
+      },
+      {
+        "point": "Give the colour of one thing",
+        "keywords": [
+          "blue",
+          "red",
+          "green",
+          "white",
+          "black",
+          "yellow",
+          "brown",
+          "grey",
+          "gray",
+          "orange",
+          "pink",
+          "purple"
+        ]
+      },
+      {
+        "point": "Say what you like best",
+        "keywords": [
+          "favourite",
+          "favorite",
+          "i like",
+          "i love",
+          "best"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 393
+  },
+  "children": []
+}

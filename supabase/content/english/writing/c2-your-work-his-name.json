@@ -1,0 +1,86 @@
+{
+  "item": {
+    "slug": "c2-your-work-his-name",
+    "title": "Your Work, His Name",
+    "level": "C2",
+    "prompt_text": "You spent three weeks on an analysis of your company's prices. Your colleague Timur, who joined two months ago, presented it to the board on Monday with only his own name on the slides. You were not in the room; a friend told you. You don't know whether it was deliberate: Timur asked you for the file ‘to check a few numbers’, and he may not know how things are done here. You will go on working with him every day. Write to your head of department, Ms Rakhimova. Establish the facts, say what you want and what you do not want, and avoid accusing Timur of something you cannot prove.",
+    "genre": "sensitive workplace email",
+    "audience": "Your head of department, Ms Rakhimova",
+    "target_grammar": "Distancing and attribution: as I understand it, it may be that; conditionals; neutral verbs",
+    "target_structure": "Reason for writing → what is established → what is not known → what I would like → what I would like to avoid",
+    "target_vocabulary": [
+      "analysis",
+      "acknowledge",
+      "attribute",
+      "assume",
+      "oversight",
+      "board",
+      "draft",
+      "clarify",
+      "going forward"
+    ],
+    "expected_length_min": 240,
+    "expected_length_max": 310,
+    "checklist": [
+      {
+        "point": "Establish the facts with evidence",
+        "keywords": [
+          "three weeks",
+          "file",
+          "version",
+          "draft",
+          "slides",
+          "monday"
+        ]
+      },
+      {
+        "point": "Say what you do not know",
+        "keywords": [
+          "do not know",
+          "don't know",
+          "cannot say",
+          "may have",
+          "may be",
+          "as i understand",
+          "i was not there",
+          "not in the room"
+        ]
+      },
+      {
+        "point": "Say what you would like to happen",
+        "keywords": [
+          "i would like",
+          "i would ask",
+          "could you",
+          "my request",
+          "would appreciate"
+        ]
+      },
+      {
+        "point": "Say what you do not want",
+        "keywords": [
+          "not asking",
+          "do not want",
+          "don't want",
+          "not looking",
+          "would rather not",
+          "no wish"
+        ]
+      },
+      {
+        "point": "Suggest a rule or habit for the future",
+        "keywords": [
+          "in future",
+          "from now on",
+          "going forward",
+          "names of"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 407
+  },
+  "children": []
+}

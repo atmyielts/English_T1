@@ -1,0 +1,278 @@
+{
+  "item": {
+    "title": "What is he like?",
+    "description": "Describe the people you know: what they are like at home, at school and with friends.",
+    "slug": "a2-what-is-he-like",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 520,
+    "topic": "personality"
+  },
+  "children": [
+    {
+      "word": "friendly",
+      "part_of_speech": "adjective",
+      "definition": "Easy to talk to and nice to new people.",
+      "example": "The new girl is very friendly. She smiles at everyone and makes friends easily.",
+      "translation_ru": "приветливый, дружелюбный",
+      "translation_uz": "samimiy, kirishimli",
+      "collocations": [
+        "a friendly person",
+        "friendly to everyone",
+        "a friendly smile"
+      ],
+      "word_family": [
+        {
+          "word": "friend",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unfriendly",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "funny",
+      "part_of_speech": "adjective",
+      "definition": "Making people laugh.",
+      "example": "My uncle is so funny that we can't stop laughing.",
+      "translation_ru": "смешной, забавный",
+      "translation_uz": "kulgili, hazilkash",
+      "collocations": [
+        "a funny story",
+        "a funny joke",
+        "very funny"
+      ],
+      "word_family": [
+        {
+          "word": "fun",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "shy",
+      "part_of_speech": "adjective",
+      "definition": "Not comfortable when you have to speak to new people.",
+      "example": "He is shy and doesn't like speaking in front of the class.",
+      "translation_ru": "застенчивый",
+      "translation_uz": "uyatchan, tortinchoq",
+      "collocations": [
+        "a shy child",
+        "too shy to ask",
+        "shy with strangers"
+      ],
+      "word_family": [
+        {
+          "word": "shyness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "polite",
+      "part_of_speech": "adjective",
+      "definition": "Using nice words like \"please\", and showing respect.",
+      "example": "She is always polite. She says \"please\" and \"thank you\" to everyone.",
+      "translation_ru": "вежливый",
+      "translation_uz": "odobli, xushmuomala",
+      "collocations": [
+        "a polite answer",
+        "polite to older people",
+        "very polite"
+      ],
+      "word_family": [
+        {
+          "word": "politely",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "impolite",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "rude",
+      "part_of_speech": "adjective",
+      "definition": "Speaking or acting in a bad way that hurts others.",
+      "example": "It is rude to look at your phone when someone is talking to you.",
+      "translation_ru": "грубый, невежливый",
+      "translation_uz": "qoʻpol, odobsiz",
+      "collocations": [
+        "a rude answer",
+        "rude to someone",
+        "a rude person"
+      ],
+      "word_family": [
+        {
+          "word": "rudely",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "rudeness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "lazy",
+      "part_of_speech": "adjective",
+      "definition": "Not wanting to work or do anything.",
+      "example": "My brother is lazy. He never washes his plate.",
+      "translation_ru": "ленивый",
+      "translation_uz": "dangasa",
+      "collocations": [
+        "a lazy student",
+        "too lazy to cook",
+        "a lazy day"
+      ],
+      "word_family": [
+        {
+          "word": "laziness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "hard-working",
+      "part_of_speech": "adjective",
+      "definition": "Always doing a lot at your job or in your lessons.",
+      "example": "Nodira is very hard-working. She studies for four hours every evening.",
+      "translation_ru": "трудолюбивый",
+      "translation_uz": "mehnatkash",
+      "collocations": [
+        "a hard-working student",
+        "hard-working people",
+        "honest and hard-working"
+      ]
+    },
+    {
+      "word": "helpful",
+      "part_of_speech": "adjective",
+      "definition": "Always ready to do things for others when they need it.",
+      "example": "The man at the station was helpful. He showed us the right train.",
+      "translation_ru": "готовый помочь, отзывчивый",
+      "translation_uz": "yordam berishga tayyor",
+      "collocations": [
+        "a helpful person",
+        "very helpful",
+        "helpful neighbours"
+      ],
+      "word_family": [
+        {
+          "word": "help",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "helpfully",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "unhelpful",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "serious",
+      "part_of_speech": "adjective",
+      "definition": "Not joking or laughing often; thinking a lot.",
+      "example": "Our teacher is very serious. I have never seen him laugh.",
+      "translation_ru": "серьёзный",
+      "translation_uz": "jiddiy",
+      "collocations": [
+        "a serious person",
+        "look serious",
+        "a serious talk"
+      ],
+      "word_family": [
+        {
+          "word": "seriously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "brave",
+      "part_of_speech": "adjective",
+      "definition": "Not afraid to do dangerous things.",
+      "example": "The brave boy jumped into the river and saved a child.",
+      "translation_ru": "смелый",
+      "translation_uz": "jasur, qoʻrqmas",
+      "collocations": [
+        "a brave girl",
+        "brave enough to try",
+        "a brave thing to do"
+      ],
+      "word_family": [
+        {
+          "word": "bravely",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "bravery",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "calm",
+      "part_of_speech": "adjective",
+      "definition": "Quiet inside, not angry or afraid, also when there is a problem.",
+      "example": "When the lift stopped, my mother stayed calm and called for help.",
+      "translation_ru": "спокойный",
+      "translation_uz": "xotirjam, vazmin",
+      "collocations": [
+        "stay calm",
+        "keep calm",
+        "a calm voice"
+      ],
+      "word_family": [
+        {
+          "word": "calmly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "popular",
+      "part_of_speech": "adjective",
+      "definition": "Liked by many people.",
+      "example": "He is the most popular boy in school. Everyone wants to sit with him.",
+      "translation_ru": "популярный",
+      "translation_uz": "mashhur, koʻpchilikka yoqadigan",
+      "collocations": [
+        "a popular singer",
+        "popular with students",
+        "very popular"
+      ],
+      "word_family": [
+        {
+          "word": "popularity",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "talkative",
+      "part_of_speech": "adjective",
+      "definition": "Always having a lot to say.",
+      "example": "My sister is so talkative that nobody else can say a word.",
+      "translation_ru": "разговорчивый",
+      "translation_uz": "sergap, gapdon",
+      "collocations": [
+        "a talkative child",
+        "a talkative neighbour",
+        "very talkative"
+      ],
+      "word_family": [
+        {
+          "word": "talk",
+          "part_of_speech": "verb"
+        }
+      ]
+    }
+  ]
+}

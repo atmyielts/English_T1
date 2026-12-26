@@ -1,0 +1,86 @@
+{
+  "item": {
+    "slug": "c2-is-nostalgia-a-trap",
+    "title": "Nostalgia: Comfort or Trap?",
+    "level": "C2",
+    "prompt_text": "You're asked to speak for two or three minutes on this question: 'Is longing for the past harmless?' Explore what nostalgia selects and leaves out, what it can be good for, who might exploit it, and how you tell the difference between remembering and hiding. Ground your thinking in something personal.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 160,
+    "target_grammar": "dense noun phrases balanced with short spoken clauses; as though / as if + unreal past",
+    "fluency_objective": "Let a concrete memory open and close the talk, so the abstract middle has something to stand on.",
+    "pronunciation_objective": "Use tempo to separate memory from analysis: slower and softer for the memory, crisper for the argument.",
+    "target_vocabulary": [
+      "through rose-tinted glasses",
+      "edit out",
+      "a longing for",
+      "as though",
+      "sell it back to us",
+      "a yardstick",
+      "by the same token"
+    ],
+    "cues": [
+      {
+        "text": "a personal memory",
+        "keywords": [
+          "my grandmother",
+          "my childhood",
+          "when i was",
+          "aged",
+          "i remember",
+          "back in",
+          "my father"
+        ]
+      },
+      {
+        "text": "what nostalgia leaves out",
+        "keywords": [
+          "edit",
+          "crops",
+          "leaves out",
+          "forget",
+          "rose tinted",
+          "selective",
+          "left out"
+        ]
+      },
+      {
+        "text": "what it can be good for",
+        "keywords": [
+          "better than harmless",
+          "yardstick",
+          "reminding",
+          "comfort",
+          "identity",
+          "good for",
+          "connect"
+        ]
+      },
+      {
+        "text": "who might exploit it",
+        "keywords": [
+          "exploit",
+          "sell",
+          "advertis",
+          "politician",
+          "manipulat",
+          "brand"
+        ]
+      },
+      {
+        "text": "remembering versus hiding",
+        "keywords": [
+          "hiding",
+          "escape",
+          "what i do next",
+          "the difference",
+          "avoid the present"
+        ]
+      }
+    ],
+    "model_opening": "There's a smell, a mixture of melon rind and hot dust, that puts me straight back in my grandmother's yard, aged eight, on an August evening.",
+    "model_answer": "There's a smell, a mixture of melon rind and hot dust, that puts me straight back in my grandmother's yard, aged eight, on an August evening. I'm lying on a wooden platform, someone's laughing in the kitchen, and nothing's wrong anywhere in the world. It's the happiest place I know. It's also, I have to say, heavily edited. That was a year when there was often no electricity in the evenings. My father was working abroad, and I now know that my mother cried a good deal that summer. I didn't make any of the memory up. I just wasn't told, and since then I've quietly gone on not telling myself. So nostalgia doesn't lie, exactly. It crops. We see the past through rose-tinted glasses because, unlike the present, it can't surprise us any more. We already know we survived it. Is that harmless? Most of the time it's better than harmless. When my cousins and I tell the same six stories every New Year, we aren't collecting historical evidence. We're reminding one another whose we are. And memory gives you a yardstick. If I long for that yard, perhaps what I'm really missing is having neighbours who came in without ringing, and that's something I could do something about. By the same token, a longing for the past is terribly easy to exploit. Somebody notices what we've edited out, prints the rest on a biscuit tin, and sells it back to us at three times the price. I bought that tin, incidentally. It's when people begin to talk as though the cropped photograph were a plan for the future that I get uneasy, because someone always has to be left out of the picture to make it look like that. So how do I tell remembering from hiding? I ask what I do next. If the memory sends me to the phone to ring my mother, it's remembering. If it makes me sigh at everyone under thirty and turn up the old songs, I'm hiding. Last August I went back to the yard. The platform's gone, and the melon tasted of melon. But my mother told me about that summer, all of it, and what surprised me is that I like the memory more now. There are more people in it.",
+    "sort_order": 526
+  },
+  "children": []
+}

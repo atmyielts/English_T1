@@ -1,0 +1,87 @@
+{
+  "item": {
+    "slug": "b1-move-me-to-the-morning-group",
+    "title": "Ask to Change Your Study Group",
+    "level": "B1",
+    "prompt_text": "You are a second-year university student in Group B. Your classes are from 2 to 6 p.m. You have found a part-time job at a translation office. It starts at 3 p.m. every day and will give you useful experience for your degree. Group A studies the same subjects from 9 a.m. to 1 p.m., and its tutor has told you that there is one free place. Write an email to Ms Norova in the student office. Ask to move to Group A, give your reasons, tell her what you have already done, and ask what documents you need and when you could change.",
+    "genre": "formal email",
+    "audience": "Ms Norova in the student office",
+    "target_grammar": "Present perfect: I have found, I have spoken; indirect questions: could you tell me…",
+    "target_structure": "Who I am + the request + reasons + what I have done + questions + polite ending",
+    "target_vocabulary": [
+      "group",
+      "timetable",
+      "part-time",
+      "experience",
+      "degree",
+      "place",
+      "documents",
+      "request"
+    ],
+    "expected_length_min": 120,
+    "expected_length_max": 160,
+    "checklist": [
+      {
+        "point": "Say who you are and ask to change groups",
+        "keywords": [
+          "group a",
+          "group b",
+          "second-year",
+          "second year",
+          "move to",
+          "change"
+        ]
+      },
+      {
+        "point": "Explain your reasons",
+        "keywords": [
+          "job",
+          "work",
+          "translation",
+          "experience",
+          "because"
+        ]
+      },
+      {
+        "point": "Say what you have already done",
+        "keywords": [
+          "have spoken",
+          "have already",
+          "tutor",
+          "free place",
+          "spoke to",
+          "talked to"
+        ]
+      },
+      {
+        "point": "Ask about the documents and the date",
+        "keywords": [
+          "documents",
+          "form",
+          "could you tell me",
+          "what do i need",
+          "when can",
+          "when could",
+          "when i can",
+          "when i could",
+          "what date"
+        ]
+      },
+      {
+        "point": "End politely",
+        "keywords": [
+          "regards",
+          "yours sincerely",
+          "thank you",
+          "look forward",
+          "grateful"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 405
+  },
+  "children": []
+}

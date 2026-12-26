@@ -1,0 +1,84 @@
+{
+  "item": {
+    "slug": "b1-summer-school-tell-us-about-you",
+    "title": "Summer School: Tell Us About You",
+    "level": "B1",
+    "prompt_text": "You are applying for a free two-week summer school in Almaty called ‘Design for Small Spaces’. There are only twenty places. The form says: ‘Tell us about yourself in 120–150 words. We want to know who you are, why you are interested in this course, and what other students could learn from you.’ Write your text. Include one example of something you have made, changed or organised.",
+    "genre": "application text",
+    "audience": "The team that chooses summer school students",
+    "target_grammar": "Present perfect for experience; would like to; -ing after interested in",
+    "target_structure": "Who I am + where my interest comes from + an example + what I can give + what I hope to learn",
+    "target_vocabulary": [
+      "apply",
+      "interested in",
+      "design",
+      "experience",
+      "I have made",
+      "share",
+      "hope",
+      "skill"
+    ],
+    "expected_length_min": 120,
+    "expected_length_max": 150,
+    "checklist": [
+      {
+        "point": "Say who you are",
+        "keywords": [
+          "i am a",
+          "i'm a",
+          "years old",
+          "student",
+          "i live",
+          "i study",
+          "i work"
+        ]
+      },
+      {
+        "point": "Explain why the course interests you",
+        "keywords": [
+          "interested",
+          "interest",
+          "this course",
+          "summer school",
+          "would like"
+        ]
+      },
+      {
+        "point": "Give an example of something you did",
+        "keywords": [
+          "built",
+          "made",
+          "changed",
+          "organised",
+          "organized",
+          "designed",
+          "painted",
+          "started a"
+        ]
+      },
+      {
+        "point": "Say what others could learn from you",
+        "keywords": [
+          "teach",
+          "show",
+          "share",
+          "learn from me",
+          "help others"
+        ]
+      },
+      {
+        "point": "Say what you hope to learn",
+        "keywords": [
+          "hope",
+          "want to learn",
+          "would like to learn"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 399
+  },
+  "children": []
+}

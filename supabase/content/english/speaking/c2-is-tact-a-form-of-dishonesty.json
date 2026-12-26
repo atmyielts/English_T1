@@ -1,0 +1,88 @@
+{
+  "item": {
+    "slug": "c2-is-tact-a-form-of-dishonesty",
+    "title": "Is Tact a Form of Dishonesty?",
+    "level": "C2",
+    "prompt_text": "'Tact is just lying with good manners.' Respond to this claim. Draw a line between tact and deception that would survive a difficult example, test it on a case where you aren't sure which side it falls on, consider who benefits from tact, and arrive at a position you would be willing to live by.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 150,
+    "target_grammar": "fine-grained hedging and definition: insofar as, which is not to say that, inasmuch as; ellipsis in spoken argument",
+    "fluency_objective": "Offer a definition, then attack it yourself. Let the listener hear you revise it aloud.",
+    "pronunciation_objective": "Use a fall-rise to mark reservations ('up to a point', 'in most cases') and save the full fall for your settled view.",
+    "target_vocabulary": [
+      "a neat line",
+      "which is not to say that",
+      "the acid test",
+      "spare someone's feelings",
+      "a convenient alibi",
+      "err on the side of",
+      "withhold"
+    ],
+    "cues": [
+      {
+        "text": "your response to the claim",
+        "keywords": [
+          "two thirds true",
+          "neat line",
+          "partly true",
+          "i agree",
+          "i disagree",
+          "up to a point",
+          "oversimplif",
+          "the claim"
+        ]
+      },
+      {
+        "text": "a line between tact and deception",
+        "keywords": [
+          "a lie",
+          "deception",
+          "the difference",
+          "definition",
+          "distinction",
+          "whereas",
+          "tactful"
+        ]
+      },
+      {
+        "text": "a case you aren't sure about",
+        "keywords": [
+          "not sure",
+          "attack my own",
+          "suppose",
+          "borderline",
+          "harder case",
+          "grey area",
+          "what if"
+        ]
+      },
+      {
+        "text": "who benefits from tact",
+        "keywords": [
+          "benefits",
+          "sparing",
+          "our own",
+          "convenient",
+          "for whose",
+          "ourselves"
+        ]
+      },
+      {
+        "text": "a position you could live by",
+        "keywords": [
+          "live by",
+          "my rule",
+          "err on the side",
+          "i try to",
+          "position",
+          "i'd settle"
+        ]
+      }
+    ],
+    "model_opening": "It's a neat line, and like most neat lines it's about two thirds true.",
+    "model_answer": "It's a neat line, and like most neat lines it's about two thirds true. Let me try to find the other third. My first attempt would be this: a lie changes what you believe, and tact changes when and how you find out. If I tell a friend, five minutes before she goes on stage, that her dress is lovely when I think it's hideous, I've lied. If I say, 'Go on, they're waiting,' and tell her about the dress on Thursday, I've been tactful. She ends up knowing what I think, just not at the moment when it could only hurt. Now let me attack my own definition, because it's too comfortable. My grandfather sang, badly, at every family gathering for forty years. We all said, 'Thank you, that was wonderful,' and there was never going to be a Thursday. By my rule, that was deception. I'm still not sure it was wrong. Everyone in that room, probably including him, understood that 'wonderful' referred to him and not to the singing. So perhaps the acid test is whether the person would feel cheated if they found out. He'd have laughed. But suppose he'd been about to spend his savings on recording an album. The very same sentence would have become a betrayal, which is not to say that the words had changed, only what was resting on them. Then there's the question of who benefits. We like to think we're being tactful to spare someone's feelings, when quite often the feelings we're sparing are our own. I once let a trainee believe her reports were fine for three months, and called it kindness. It was a convenient alibi for not wanting an awkward conversation. She found out from somebody else. So here's the position I try to live by, with mixed success. If they've got a decision to make, I tell them, and I put all my tact into the how. If nothing depends on it, I err on the side of the singing. And whenever I notice that I'm withholding something and feeling rather noble about it, I assume I've got it wrong.",
+    "sort_order": 521
+  },
+  "children": []
+}

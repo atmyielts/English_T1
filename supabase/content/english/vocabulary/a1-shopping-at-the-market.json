@@ -1,0 +1,195 @@
+{
+  "item": {
+    "title": "Shopping at the market",
+    "description": "Buy vegetables, meat and cheese, and say how much you need.",
+    "slug": "a1-shopping-at-the-market",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 530,
+    "topic": "food and amounts"
+  },
+  "children": [
+    {
+      "word": "potato",
+      "part_of_speech": "noun",
+      "definition": "A round vegetable with brown skin; people make chips from it.",
+      "example": "I want to make chips. I need one more big potato.",
+      "translation_ru": "картофель, картошка",
+      "translation_uz": "kartoshka",
+      "collocations": [
+        "a big potato",
+        "potato soup",
+        "a kilo of potatoes"
+      ]
+    },
+    {
+      "word": "tomato",
+      "part_of_speech": "noun",
+      "definition": "A soft red thing that people put in salads and on pizza.",
+      "example": "I need one soft red tomato for the pizza.",
+      "translation_ru": "помидор",
+      "translation_uz": "pomidor",
+      "collocations": [
+        "a red tomato",
+        "tomato juice",
+        "tomato soup"
+      ]
+    },
+    {
+      "word": "onion",
+      "part_of_speech": "noun",
+      "definition": "A round vegetable that makes you cry when you cut it.",
+      "example": "My eyes hurt when I cut an onion.",
+      "translation_ru": "лук",
+      "translation_uz": "piyoz",
+      "collocations": [
+        "cut an onion",
+        "a red onion",
+        "onion soup"
+      ]
+    },
+    {
+      "word": "carrot",
+      "part_of_speech": "noun",
+      "definition": "A long orange vegetable that grows under the ground.",
+      "example": "Rabbits love this long orange carrot.",
+      "translation_ru": "морковь",
+      "translation_uz": "sabzi",
+      "collocations": [
+        "a fresh carrot",
+        "carrot juice",
+        "a kilo of carrots"
+      ]
+    },
+    {
+      "word": "chicken",
+      "part_of_speech": "noun",
+      "definition": "Meat from a hen.",
+      "example": "We don't eat beef. Can we have chicken with rice?",
+      "translation_ru": "курица (мясо)",
+      "translation_uz": "tovuq goʻshti",
+      "collocations": [
+        "chicken soup",
+        "fried chicken",
+        "chicken and rice"
+      ]
+    },
+    {
+      "word": "cheese",
+      "part_of_speech": "noun",
+      "definition": "A white or yellow food that people make from milk and put in sandwiches.",
+      "example": "My grandmother makes cheese from milk.",
+      "translation_ru": "сыр",
+      "translation_uz": "pishloq",
+      "collocations": [
+        "white cheese",
+        "a cheese sandwich",
+        "a piece of cheese"
+      ]
+    },
+    {
+      "word": "kilo",
+      "part_of_speech": "noun",
+      "definition": "1,000 grams.",
+      "example": "How much is one kilo of apples?",
+      "translation_ru": "килограмм",
+      "translation_uz": "kilo, kilogramm",
+      "collocations": [
+        "a kilo of apples",
+        "two kilos",
+        "per kilo"
+      ]
+    },
+    {
+      "word": "half",
+      "part_of_speech": "noun",
+      "definition": "One of two equal parts; 50 per cent.",
+      "example": "I can't eat a full melon. Can I have only half?",
+      "translation_ru": "половина",
+      "translation_uz": "yarim, yarmi",
+      "collocations": [
+        "half a kilo",
+        "cut in half",
+        "half of it"
+      ]
+    },
+    {
+      "word": "hundred",
+      "part_of_speech": "number",
+      "definition": "The number 100.",
+      "example": "Ten times ten is one hundred.",
+      "translation_ru": "сто",
+      "translation_uz": "yuz",
+      "collocations": [
+        "one hundred",
+        "two hundred people",
+        "a hundred times"
+      ]
+    },
+    {
+      "word": "thousand",
+      "part_of_speech": "number",
+      "definition": "The number 1,000.",
+      "example": "There are one thousand metres in a kilometre.",
+      "translation_ru": "тысяча",
+      "translation_uz": "ming",
+      "collocations": [
+        "one thousand",
+        "ten thousand soums",
+        "a thousand people"
+      ]
+    },
+    {
+      "word": "some",
+      "part_of_speech": "determiner",
+      "definition": "Not all, but more than zero.",
+      "example": "There are some eggs in the fridge, but only three.",
+      "translation_ru": "немного, несколько",
+      "translation_uz": "biroz, bir nechta",
+      "collocations": [
+        "some water",
+        "some bread",
+        "some people"
+      ]
+    },
+    {
+      "word": "many",
+      "part_of_speech": "determiner",
+      "definition": "A big number of.",
+      "example": "There are so many people at the market on Sunday!",
+      "translation_ru": "много (о том, что считают)",
+      "translation_uz": "koʻp",
+      "collocations": [
+        "many people",
+        "how many",
+        "too many"
+      ]
+    },
+    {
+      "word": "enough",
+      "part_of_speech": "determiner",
+      "definition": "As much as you need.",
+      "example": "We have enough bread for everyone, so don't buy more.",
+      "translation_ru": "достаточно",
+      "translation_uz": "yetarli",
+      "collocations": [
+        "enough food",
+        "enough time",
+        "not enough money"
+      ]
+    },
+    {
+      "word": "more",
+      "part_of_speech": "determiner",
+      "definition": "A bigger number or amount than now.",
+      "example": "This is only one kilo. I need two more kilos.",
+      "translation_ru": "больше, ещё",
+      "translation_uz": "yana, koʻproq",
+      "collocations": [
+        "more tea",
+        "one more",
+        "some more bread"
+      ]
+    }
+  ]
+}

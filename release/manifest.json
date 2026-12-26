@@ -1,34 +1,33 @@
 {
   "schemaVersion": 1,
-  "releaseId": "tribute-mailbox",
+  "releaseId": "english-words-writing-speaking-exam",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [],
   "migrations": [
-    "20261231090000_tribute_mailbox.sql"
+    "20270101120000_english_exam_papers_4_to_10.sql",
+    "20270101120100_english_words_writing_speaking.sql",
+    "20270101120200_english_writing_models.sql"
   ],
-  "edgeFunctions": [
-    "tspay"
-  ],
+  "edgeFunctions": [],
   "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
-    "migration:20261231090000_tribute_mailbox.sql",
-    "function:tspay",
-    "verify:tribute-mailbox"
+    "migration:20270101120000_english_exam_papers_4_to_10.sql",
+    "migration:20270101120100_english_words_writing_speaking.sql",
+    "migration:20270101120200_english_writing_models.sql",
+    "verify:english-words-writing-speaking-exam"
   ],
   "manualFollowUps": [
-    "Not released by the merge. Migration first (supabase db push --linked, from the isolated copy that holds only this migration, so the deliberately pending ones stay pending), then supabase functions deploy tspay --project-ref bbjawctnqrufvnesdsel. The new function without the tables answers 500 to every Tribute payment.",
-    "The mailbox row and its product numbers are added when the owner has approved the bot's products."
+    "Not released by the merge. Run supabase db push --linked from an isolated copy that holds only these three migrations, so the deliberately pending payment migrations stay pending. Nothing here changes a table's shape except one private backup table for IELTS."
   ],
   "verification": [
-    "Unsigned webhook call answers 401; outbox without a key answers 401.",
-    "Schood's checkout still offers Tribute.",
-    "tribute_mailbox tables are empty and closed to visitors."
+    "Vocabulary lists 192 word sets, Writing and Speaking 168 tasks each, the national exam 10 papers.",
+    "A new B2 writing task shows its model answer after a first draft."
   ],
   "rollback": {
     "frontend": "None changed.",
-    "backend": "Redeploy tspay from the previous main commit; the tables can stay."
+    "backend": "Set status = 'archived' on the new decks, prompts and papers (their slugs are in the migrations); learners' own work stays."
   }
 }

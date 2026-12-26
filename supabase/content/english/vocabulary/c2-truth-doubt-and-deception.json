@@ -1,0 +1,282 @@
+{
+  "item": {
+    "title": "Truth, Doubt and Deception",
+    "description": "Talk about lies, half-truths and hidden reasons, in detective stories, news reports and critical reading.",
+    "slug": "c2-truth-doubt-and-deception",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 560,
+    "topic": "truth and deception"
+  },
+  "children": [
+    {
+      "word": "feign",
+      "part_of_speech": "verb",
+      "definition": "To pretend to have a feeling or an illness.",
+      "example": "He feigned surprise when we shouted \"Happy birthday\", though he had seen the cake.",
+      "translation_ru": "притворяться, изображать",
+      "translation_uz": "oʻzini ... qilib koʻrsatmoq",
+      "collocations": [
+        "feign surprise",
+        "feign illness",
+        "feign interest"
+      ],
+      "word_family": [
+        {
+          "word": "feigned",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "unfeigned",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "insinuate",
+      "part_of_speech": "verb",
+      "definition": "To suggest something unpleasant without saying it directly.",
+      "example": "Are you insinuating that I copied her work?",
+      "translation_ru": "намекать (на что-то дурное)",
+      "translation_uz": "shama qilmoq",
+      "collocations": [
+        "insinuate that",
+        "what are you insinuating"
+      ],
+      "word_family": [
+        {
+          "word": "insinuation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "disingenuous",
+      "part_of_speech": "adjective",
+      "definition": "Not fully honest, especially when you pretend to know less than you do.",
+      "example": "It is disingenuous of him to say he forgot; I reminded him twice this morning.",
+      "translation_ru": "неискренний, лукавый",
+      "translation_uz": "nosamimiy, bilib bilmaslikka oladigan",
+      "collocations": [
+        "a disingenuous argument",
+        "it is disingenuous to",
+        "slightly disingenuous"
+      ],
+      "word_family": [
+        {
+          "word": "disingenuously",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "ingenuous",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "spurious",
+      "part_of_speech": "adjective",
+      "definition": "Seeming to be true or real, but in fact false.",
+      "example": "The advert supports its claim with a spurious link between chocolate and intelligence.",
+      "translation_ru": "ложный, мнимый",
+      "translation_uz": "soxta, asossiz",
+      "collocations": [
+        "a spurious argument",
+        "spurious claims",
+        "a spurious link"
+      ],
+      "word_family": [
+        {
+          "word": "spuriously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "fabricate",
+      "part_of_speech": "verb",
+      "definition": "To invent false information in order to trick people.",
+      "example": "The journalist was dismissed because he had fabricated an interview with a man who did not exist.",
+      "translation_ru": "сфабриковать, выдумать",
+      "translation_uz": "toʻqib chiqarmoq",
+      "collocations": [
+        "fabricate evidence",
+        "fabricate a story",
+        "completely fabricated"
+      ],
+      "word_family": [
+        {
+          "word": "fabrication",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "veracity",
+      "part_of_speech": "noun",
+      "definition": "The quality of being true.",
+      "example": "Nobody doubted the veracity of her story after they saw the photographs.",
+      "translation_ru": "правдивость, достоверность",
+      "translation_uz": "haqqoniylik, rostlik",
+      "collocations": [
+        "doubt the veracity of",
+        "confirm the veracity of",
+        "question the veracity of"
+      ],
+      "word_family": [
+        {
+          "word": "veracious",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "embellish",
+      "part_of_speech": "verb",
+      "definition": "To make a story more interesting by adding details that may not be true.",
+      "example": "Grandfather embellished the tale a little each time, until the dog had become a wolf.",
+      "translation_ru": "приукрашивать",
+      "translation_uz": "bezab gapirmoq, qoʻshib-chatmoq",
+      "collocations": [
+        "embellish a story",
+        "embellish the truth",
+        "richly embellished"
+      ],
+      "word_family": [
+        {
+          "word": "embellishment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "ulterior motive",
+      "part_of_speech": "noun phrase",
+      "definition": "A secret reason for doing something.",
+      "example": "When my brother offers to wash the dishes, I suspect an ulterior motive.",
+      "translation_ru": "скрытый мотив",
+      "translation_uz": "yashirin maqsad, gʻaraz",
+      "collocations": [
+        "have an ulterior motive",
+        "suspect an ulterior motive",
+        "without any ulterior motive"
+      ]
+    },
+    {
+      "word": "facade",
+      "part_of_speech": "noun",
+      "definition": "A false appearance that hides how things really are.",
+      "example": "Behind the facade of calm, the team was close to panic.",
+      "translation_ru": "видимость, личина",
+      "translation_uz": "soxta koʻrinish, niqob",
+      "collocations": [
+        "behind the facade",
+        "keep up a facade",
+        "a facade of"
+      ]
+    },
+    {
+      "word": "incontrovertible",
+      "part_of_speech": "adjective",
+      "definition": "So clearly true that nobody can disagree.",
+      "example": "The camera recorded everything and gave us incontrovertible proof of who took the bicycle.",
+      "translation_ru": "неопровержимый",
+      "translation_uz": "inkor etib boʻlmaydigan",
+      "collocations": [
+        "incontrovertible evidence",
+        "incontrovertible proof",
+        "an incontrovertible fact"
+      ],
+      "word_family": [
+        {
+          "word": "incontrovertibly",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "controvert",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "ostensibly",
+      "part_of_speech": "adverb",
+      "definition": "According to what is said or seen, though perhaps not in reality.",
+      "example": "He went to the capital ostensibly to see a dentist, but he came back with a new job.",
+      "translation_ru": "якобы, для виду",
+      "translation_uz": "goʻyoki, bahona qilib",
+      "collocations": [
+        "ostensibly because",
+        "ostensibly to help",
+        "ostensibly independent"
+      ],
+      "word_family": [
+        {
+          "word": "ostensible",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "divulge",
+      "part_of_speech": "verb",
+      "definition": "To give people information that was meant to stay secret.",
+      "example": "The baker refused to divulge what he puts in his honey cake.",
+      "translation_ru": "разглашать",
+      "translation_uz": "oshkor qilmoq (sirni)",
+      "collocations": [
+        "divulge a secret",
+        "refuse to divulge",
+        "divulge information"
+      ],
+      "word_family": [
+        {
+          "word": "divulgence",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "covert",
+      "part_of_speech": "adjective",
+      "definition": "Done secretly.",
+      "example": "A wildlife team used covert cameras to film the snow leopard.",
+      "translation_ru": "тайный, скрытый",
+      "translation_uz": "yashirin tarzda qilinadigan, maxfiy",
+      "collocations": [
+        "a covert operation",
+        "covert surveillance",
+        "covert recording"
+      ],
+      "word_family": [
+        {
+          "word": "covertly",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "overt",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "dupe",
+      "part_of_speech": "verb",
+      "definition": "To trick somebody into believing or doing something.",
+      "example": "Hundreds of tourists were duped into paying for a tour that did not exist.",
+      "translation_ru": "одурачить",
+      "translation_uz": "laqillatmoq",
+      "collocations": [
+        "dupe somebody into",
+        "be duped by",
+        "easily duped"
+      ],
+      "word_family": [
+        {
+          "word": "dupe",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

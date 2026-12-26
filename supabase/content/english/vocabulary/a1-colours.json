@@ -1,0 +1,188 @@
+{
+  "item": {
+    "title": "Colours",
+    "description": "Say what colour things are, from your clothes to the sky.",
+    "slug": "a1-colours",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 450,
+    "topic": "colours"
+  },
+  "children": [
+    {
+      "word": "colour",
+      "part_of_speech": "noun",
+      "definition": "Red, blue and green are examples of this.",
+      "example": "What colour is your new car?",
+      "translation_ru": "цвет",
+      "translation_uz": "rang",
+      "collocations": [
+        "what colour",
+        "a bright colour",
+        "my favourite colour"
+      ],
+      "word_family": [
+        {
+          "word": "colourful",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "red",
+      "part_of_speech": "adjective",
+      "definition": "Like a ripe tomato or a strawberry.",
+      "example": "The light is red, so the cars stop.",
+      "translation_ru": "красный",
+      "translation_uz": "qizil",
+      "collocations": [
+        "a red apple",
+        "a red light",
+        "bright red"
+      ]
+    },
+    {
+      "word": "blue",
+      "part_of_speech": "adjective",
+      "definition": "Like the sky on a sunny day.",
+      "example": "The sky is blue today, and there are no clouds.",
+      "translation_ru": "синий, голубой",
+      "translation_uz": "koʻk",
+      "collocations": [
+        "blue eyes",
+        "blue sky",
+        "blue jeans"
+      ]
+    },
+    {
+      "word": "green",
+      "part_of_speech": "adjective",
+      "definition": "Like fresh grass and leaves.",
+      "example": "After the rain, the grass is very green.",
+      "translation_ru": "зелёный",
+      "translation_uz": "yashil",
+      "collocations": [
+        "green tea",
+        "green grass",
+        "a green light"
+      ]
+    },
+    {
+      "word": "yellow",
+      "part_of_speech": "adjective",
+      "definition": "Like a lemon or a ripe banana.",
+      "example": "In autumn, the leaves on this tree turn yellow, like lemons.",
+      "translation_ru": "жёлтый",
+      "translation_uz": "sariq",
+      "collocations": [
+        "a yellow taxi",
+        "yellow flowers",
+        "bright yellow"
+      ]
+    },
+    {
+      "word": "black",
+      "part_of_speech": "adjective",
+      "definition": "Like the sky late at night.",
+      "example": "This is an old film, so it is in black and white.",
+      "translation_ru": "чёрный",
+      "translation_uz": "qora",
+      "collocations": [
+        "black tea",
+        "black hair",
+        "a black cat"
+      ]
+    },
+    {
+      "word": "white",
+      "part_of_speech": "adjective",
+      "definition": "Like snow or milk.",
+      "example": "In winter, the mountains are white with snow.",
+      "translation_ru": "белый",
+      "translation_uz": "oq",
+      "collocations": [
+        "a white shirt",
+        "white snow",
+        "white bread"
+      ]
+    },
+    {
+      "word": "brown",
+      "part_of_speech": "adjective",
+      "definition": "Like chocolate or wood.",
+      "example": "My dog is brown, like chocolate.",
+      "translation_ru": "коричневый",
+      "translation_uz": "jigarrang",
+      "collocations": [
+        "brown eyes",
+        "brown bread",
+        "a brown bag"
+      ]
+    },
+    {
+      "word": "grey",
+      "part_of_speech": "adjective",
+      "definition": "Like rain clouds; between black and white.",
+      "example": "Elephants are big grey animals.",
+      "translation_ru": "серый",
+      "translation_uz": "kulrang",
+      "collocations": [
+        "grey clouds",
+        "grey hair",
+        "a grey suit"
+      ]
+    },
+    {
+      "word": "pink",
+      "part_of_speech": "adjective",
+      "definition": "The colour you make when you mix red and white.",
+      "example": "Mix red and white, and you have pink.",
+      "translation_ru": "розовый",
+      "translation_uz": "pushti",
+      "collocations": [
+        "a pink dress",
+        "pink flowers",
+        "light pink"
+      ]
+    },
+    {
+      "word": "purple",
+      "part_of_speech": "adjective",
+      "definition": "The colour you make when you mix red and blue.",
+      "example": "This flower is purple, a colour between red and blue.",
+      "translation_ru": "фиолетовый",
+      "translation_uz": "binafsharang",
+      "collocations": [
+        "purple grapes",
+        "a purple flower",
+        "dark purple"
+      ]
+    },
+    {
+      "word": "light",
+      "part_of_speech": "adjective",
+      "definition": "With a lot of white in it; not strong.",
+      "example": "The walls are light blue, almost white.",
+      "translation_ru": "светлый",
+      "translation_uz": "och (rang)",
+      "collocations": [
+        "light blue",
+        "light green",
+        "a light colour"
+      ]
+    },
+    {
+      "word": "dark",
+      "part_of_speech": "adjective",
+      "definition": "With a lot of black in it; not bright.",
+      "example": "His suit is dark blue, almost black.",
+      "translation_ru": "тёмный",
+      "translation_uz": "toʻq (rang)",
+      "collocations": [
+        "dark blue",
+        "dark hair",
+        "a dark colour"
+      ]
+    }
+  ]
+}

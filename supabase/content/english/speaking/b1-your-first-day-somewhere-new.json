@@ -1,0 +1,72 @@
+{
+  "item": {
+    "slug": "b1-your-first-day-somewhere-new",
+    "title": "Your First Day Somewhere New",
+    "level": "B1",
+    "prompt_text": "Tell the story of your first day at a new school, university or job. Say what you expected, what was different, one awkward or funny moment, and how you felt by the end of the day.",
+    "prompt_type": "storytelling",
+    "task_type": "story",
+    "target_duration_seconds": 90,
+    "target_grammar": "past simple; expected + to; thought + would: I thought it would be…",
+    "fluency_objective": "Compare what you expected with what really happened, using 'I thought… but actually…'.",
+    "pronunciation_objective": "Use contrast stress: 'I thought it would be QUIet, but it was incredibly LOUD.'",
+    "target_vocabulary": [
+      "I expected",
+      "I thought it would be",
+      "nobody told me",
+      "awkward",
+      "luckily",
+      "by the end of the day",
+      "it wasn't as bad as"
+    ],
+    "cues": [
+      {
+        "text": "what you expected",
+        "keywords": [
+          "expected",
+          "i thought",
+          "imagined",
+          "i was afraid"
+        ]
+      },
+      {
+        "text": "what was different",
+        "keywords": [
+          "actually",
+          "but it was",
+          "in fact",
+          "different",
+          "wasn't as",
+          "completely"
+        ]
+      },
+      {
+        "text": "an awkward or funny moment",
+        "keywords": [
+          "awkward",
+          "funny",
+          "laughed",
+          "embarrass",
+          "looked at",
+          "wrong"
+        ]
+      },
+      {
+        "text": "how you felt at the end",
+        "keywords": [
+          "end of the day",
+          "proud",
+          "tired",
+          "happy",
+          "felt",
+          "relieved",
+          "hurt"
+        ]
+      }
+    ],
+    "model_opening": "My first job was at a big hotel, in the kitchen, and I was nineteen.",
+    "model_answer": "My first job was at a big hotel, in the kitchen, and I was nineteen. I expected everyone to shout, because that's what happens in cooking programmes. I thought it would be hot, loud and frightening. Actually, it was completely silent at six in the morning. There was one man making bread with a radio next to him, and he gave me a hot roll and said, 'Eat first, work later.' The awkward moment came at about ten. The chef asked me to bring the 'fish kettle' from the store room. I'd never heard those words, so I came back with a normal kettle, the kind you use for tea. Everybody stopped and looked at it. Luckily, the chef laughed too. A fish kettle is a long pan, but nobody told me that! By the end of the day, I had cut about four hundred carrots, and my feet hurt so much that I took my shoes off on the bus. But I was proud. It wasn't as bad as I'd imagined, and I stayed there for two years.",
+    "sort_order": 417
+  },
+  "children": []
+}

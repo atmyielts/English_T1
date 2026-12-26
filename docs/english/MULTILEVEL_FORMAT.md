@@ -47,6 +47,22 @@ Everything else is "practice in the style of" and is labelled that way in the ap
 - Rounding of the average is not stated in the sources. **ASSUMED:** the app rounds to the
   nearest whole point.
 
+## Times and numbers set by law (VERIFIED December 2026)
+
+Cabinet of Ministers resolution No. 73 of 16 February 2022, as amended up to 29 July 2026
+(https://lex.uz/mact/-5863626), clauses 25 and 27, for the B1-C1 Multilevel exam:
+
+| Section | Time | Size |
+|---|---|---|
+| Listening | 45 min | 35 questions |
+| Reading | 60 min | 35 questions |
+| Writing | 60 min | 2 tasks (100-150 and 200-250 words) |
+| Speaking | 15 min | 3 task types |
+
+The app's listening and reading sections are shorter practice versions (24 questions each).
+The word counts here differ from the October 2025 writing format below, which the Agency
+published later for the exam itself; the papers follow the October 2025 format.
+
 ## Listening (partly verified)
 
 - VERIFIED: 35 items; Rasch-scored; split into smaller sections ("testlets"), each aimed at a

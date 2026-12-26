@@ -1,0 +1,84 @@
+{
+  "item": {
+    "slug": "b2-report-the-student-canteen",
+    "title": "Report: The Student Canteen",
+    "level": "B2",
+    "prompt_text": "The student council asked 80 students about the university canteen and measured the queue on five days. The results:\n- 52 students eat there at least three times a week.\n- 61 say the queue between 12 and 1 is too long. The average wait was 17 minutes.\n- 48 are happy with the prices.\n- 29 would like more dishes without meat.\nThe kitchen cannot be made bigger this year, but there is an unused coffee counter with electricity near the entrance. Write a report for the head of student services. Present the main findings, explain what the biggest problem seems to be, and make two practical recommendations.",
+    "genre": "report",
+    "audience": "The head of student services",
+    "target_grammar": "Reporting numbers: just over half, three quarters; passive; should and could",
+    "target_structure": "Purpose → findings → main problem → recommendations",
+    "target_vocabulary": [
+      "survey",
+      "respondents",
+      "majority",
+      "average",
+      "queue",
+      "counter",
+      "recommend",
+      "reduce",
+      "findings"
+    ],
+    "expected_length_min": 180,
+    "expected_length_max": 230,
+    "checklist": [
+      {
+        "point": "State the purpose of the report",
+        "keywords": [
+          "purpose",
+          "aim",
+          "this report",
+          "based on"
+        ]
+      },
+      {
+        "point": "Present the main findings with figures",
+        "keywords": [
+          "52",
+          "61",
+          "48",
+          "29",
+          "per cent",
+          "percent",
+          "three quarters",
+          "majority"
+        ]
+      },
+      {
+        "point": "Identify the biggest problem",
+        "keywords": [
+          "biggest problem",
+          "main problem",
+          "main concern",
+          "most serious",
+          "waiting",
+          "queue"
+        ]
+      },
+      {
+        "point": "Make a first recommendation that is possible this year",
+        "keywords": [
+          "coffee counter",
+          "recommend",
+          "counter",
+          "could be used"
+        ]
+      },
+      {
+        "point": "Make a second recommendation",
+        "keywords": [
+          "second",
+          "also",
+          "in addition",
+          "another",
+          "further"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 400
+  },
+  "children": []
+}

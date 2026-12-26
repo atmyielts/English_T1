@@ -1,0 +1,78 @@
+{
+  "item": {
+    "slug": "a2-a-teacher-you-remember",
+    "title": "A Teacher You Remember",
+    "level": "A2",
+    "prompt_text": "Describe a teacher you remember from school. Say what subject he or she taught, what he or she looked like and was like, one thing this teacher often did, and why you remember him or her.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 60,
+    "target_grammar": "past simple and used to for repeated past actions",
+    "fluency_objective": "Give one small true picture, such as a word, a coat or a habit, and don't only use 'good' and 'kind'.",
+    "pronunciation_objective": "Say 'used to' as /ˈjuːstə/, all together, with no 'd' sound.",
+    "target_vocabulary": [
+      "she taught us",
+      "she was strict but",
+      "she always wore",
+      "she used to",
+      "in front of",
+      "thanks to her",
+      "I still remember"
+    ],
+    "cues": [
+      {
+        "text": "the subject",
+        "keywords": [
+          "taught",
+          "subject",
+          "maths",
+          "history",
+          "geography",
+          "english",
+          "biology",
+          "physics",
+          "literature",
+          "music"
+        ]
+      },
+      {
+        "text": "what the teacher looked like and was like",
+        "keywords": [
+          "hair",
+          "tall",
+          "wore",
+          "strict",
+          "kind",
+          "funny",
+          "patient",
+          "fair",
+          "glasses",
+          "young"
+        ]
+      },
+      {
+        "text": "something the teacher often did",
+        "keywords": [
+          "used to",
+          "always",
+          "often",
+          "every lesson",
+          "every week"
+        ]
+      },
+      {
+        "text": "why you remember the teacher",
+        "keywords": [
+          "remember",
+          "thanks to",
+          "helped me",
+          "never forget"
+        ]
+      }
+    ],
+    "model_opening": "I remember my geography teacher, Mrs Petrova.",
+    "model_answer": "I remember my geography teacher, Mrs Petrova. She taught us for four years. She was small, with short grey hair, and she always wore the same green jacket. She was strict but fair. If you were late, you had to stand in front of the class and name five rivers! She used to bring things from her trips. Once, she put a black stone from a volcano on my desk, and I held it for the whole lesson. Other teachers said I was lazy, but she gave me extra maps and asked me questions about them. Thanks to her, I work for a travel company now. And I still remember the five rivers, too.",
+    "sort_order": 416
+  },
+  "children": []
+}

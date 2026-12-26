@@ -1,0 +1,76 @@
+{
+  "item": {
+    "slug": "c1-describe-someone-hard-to-describe",
+    "title": "Someone Who Is Hard to Describe",
+    "level": "C1",
+    "prompt_text": "Describe a person you know who doesn't fit a simple label, someone who is generous and difficult, for instance, or shy and fearless. Avoid lists of adjectives. Show the contradiction through two or three things the person has said or done, suggest an explanation for it, and say what other people usually get wrong.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 140,
+    "target_grammar": "concessive structures: for all his…, as stubborn as she is…, the same man who…; relative clauses for characterisation",
+    "fluency_objective": "Let actions carry the description: follow each claim about the person with a scene, not another claim.",
+    "pronunciation_objective": "In 'for all his bluntness', stress 'ALL' and 'BLUNTness' and keep your voice up, because the main point is still coming.",
+    "target_vocabulary": [
+      "for all his",
+      "the same man who",
+      "blunt",
+      "make a fuss",
+      "mistake it for",
+      "my own theory is",
+      "he'd be horrified"
+    ],
+    "cues": [
+      {
+        "text": "the contradiction in this person",
+        "keywords": [
+          "and yet",
+          "for all",
+          "the same man who",
+          "the same woman who",
+          "the same person",
+          "on the one hand",
+          "at the same time"
+        ]
+      },
+      {
+        "text": "things the person has said or done",
+        "keywords": [
+          "he said",
+          "she said",
+          "he told",
+          "she told",
+          "drove",
+          "when i",
+          "repaired"
+        ]
+      },
+      {
+        "text": "a possible explanation",
+        "keywords": [
+          "my own theory",
+          "goes back to",
+          "perhaps",
+          "maybe",
+          "i think",
+          "i suspect",
+          "because of"
+        ]
+      },
+      {
+        "text": "what others get wrong",
+        "keywords": [
+          "get wrong",
+          "mistake it for",
+          "people think",
+          "assume",
+          "misunderstand",
+          "you'd probably"
+        ]
+      }
+    ],
+    "model_opening": "If you met my uncle Rahim, you'd probably come away thinking he didn't like you.",
+    "model_answer": "If you met my uncle Rahim, you'd probably come away thinking he didn't like you. He's a car mechanic, he's sixty-one, and he's the most blunt person I've ever met. When I showed him my first car, which I'd saved for three years to buy, he walked round it once and said, 'Well, it's red.' At my wedding, he told the photographer to hurry up. And yet he's the same man who drove four hours through the snow, at night, because my sister had mentioned on the phone that her heating sounded strange. She hadn't asked him to come. He repaired it, refused tea, criticised her curtains and drove home. For all his bluntness, I've never once heard him say anything unkind about a person who wasn't in the room. He'll say it to your face or he won't say it. There's a customer of his, an elderly widow, who's been bringing him the same ancient Lada for years, and he charges her so little that I once asked if he'd made a mistake with the bill. He was furious with me. It was the only time I've seen him embarrassed, and that's when I understood the rule. You're allowed to notice that Rahim is rude, but you're not allowed to notice that he's kind. My own theory is that it goes back to his father, who was charming to everybody and, by all accounts, never did a thing for any of them. I think Rahim decided quite early that warm words were what people gave you when they weren't going to help. So he gives you the help and leaves out the words. What people get wrong is that they mistake it for coldness and then they're polite to him, which he can't stand. If you want him to like you, don't thank him, and don't make a fuss. Just say his soup needs salt. He'd be horrified to know I've told you any of this.",
+    "sort_order": 452
+  },
+  "children": []
+}

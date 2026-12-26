@@ -1,0 +1,81 @@
+{
+  "item": {
+    "slug": "b1-one-photo-one-story",
+    "title": "One Photo, One Story",
+    "level": "B1",
+    "prompt_text": "Your college is preparing an exhibition called ‘One Photo, One Story’. Each student chooses a photo from their phone and writes a short text to hang next to it. Choose a real photo or imagine one. Describe what visitors can see, say when and where you took it, tell them what happened just before or just after, and explain why you have kept it.",
+    "genre": "photo caption text",
+    "audience": "Visitors to a student photo exhibition",
+    "target_grammar": "Present continuous for the picture; past simple for the story",
+    "target_structure": "What you see + when and where + what the photo doesn't show + why I keep it",
+    "target_vocabulary": [
+      "in the photo",
+      "behind",
+      "smiling",
+      "took",
+      "a moment later",
+      "remember",
+      "keep",
+      "delete"
+    ],
+    "expected_length_min": 120,
+    "expected_length_max": 160,
+    "checklist": [
+      {
+        "point": "Describe what visitors can see",
+        "keywords": [
+          "in the photo",
+          "you can see",
+          "in this picture",
+          "standing",
+          "sitting",
+          "behind",
+          "is holding",
+          "on the left"
+        ]
+      },
+      {
+        "point": "Say when and where you took it",
+        "keywords": [
+          "i took",
+          "summer",
+          "winter",
+          "years ago",
+          "last year",
+          "last month",
+          "last week",
+          "spring",
+          "autumn",
+          "yesterday"
+        ]
+      },
+      {
+        "point": "Say what happened before or after",
+        "keywords": [
+          "next moment",
+          "just before",
+          "just after",
+          "a minute later",
+          "a moment later",
+          "after that",
+          "afterwards"
+        ]
+      },
+      {
+        "point": "Explain why you have kept it",
+        "keywords": [
+          "keep",
+          "kept",
+          "remember",
+          "reminds",
+          "never delete"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 406
+  },
+  "children": []
+}

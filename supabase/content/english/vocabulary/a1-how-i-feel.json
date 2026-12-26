@@ -1,0 +1,261 @@
+{
+  "item": {
+    "title": "How I feel",
+    "description": "Say how you feel and what you want to do about it.",
+    "slug": "a1-how-i-feel",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 460,
+    "topic": "feelings"
+  },
+  "children": [
+    {
+      "word": "happy",
+      "part_of_speech": "adjective",
+      "definition": "Feeling good because something nice is happening.",
+      "example": "Dilshod is happy because his team is winning.",
+      "translation_ru": "счастливый, радостный",
+      "translation_uz": "xursand",
+      "collocations": [
+        "a happy child",
+        "feel happy",
+        "happy with something"
+      ],
+      "word_family": [
+        {
+          "word": "happiness",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unhappy",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "sad",
+      "part_of_speech": "adjective",
+      "definition": "Feeling bad, for example when a good friend goes away.",
+      "example": "She is sad because her best friend is moving to Canada.",
+      "translation_ru": "грустный",
+      "translation_uz": "xafa, gʻamgin",
+      "collocations": [
+        "feel sad",
+        "a sad story",
+        "a sad face"
+      ],
+      "word_family": [
+        {
+          "word": "sadness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "angry",
+      "part_of_speech": "adjective",
+      "definition": "Feeling bad and wanting to shout because someone did something wrong.",
+      "example": "My mother is angry because I never clean my room.",
+      "translation_ru": "сердитый, злой",
+      "translation_uz": "jahli chiqqan",
+      "collocations": [
+        "get angry",
+        "angry with someone",
+        "an angry voice"
+      ],
+      "word_family": [
+        {
+          "word": "anger",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "angrily",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "afraid",
+      "part_of_speech": "adjective",
+      "definition": "Thinking that something bad can happen to you.",
+      "example": "My little brother is afraid of big dogs.",
+      "translation_ru": "бояться (be afraid of)",
+      "translation_uz": "qoʻrqmoq (be afraid of)",
+      "collocations": [
+        "afraid of dogs",
+        "afraid of the dark",
+        "don't be afraid"
+      ]
+    },
+    {
+      "word": "hungry",
+      "part_of_speech": "adjective",
+      "definition": "Needing food.",
+      "example": "I'm hungry. Is there any soup?",
+      "translation_ru": "голодный",
+      "translation_uz": "qorni och",
+      "collocations": [
+        "feel hungry",
+        "a hungry child",
+        "very hungry"
+      ],
+      "word_family": [
+        {
+          "word": "hunger",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "thirsty",
+      "part_of_speech": "adjective",
+      "definition": "Needing water.",
+      "example": "It's very hot and I'm thirsty. Can I have some water?",
+      "translation_ru": "хотеть пить (be thirsty)",
+      "translation_uz": "chanqagan",
+      "collocations": [
+        "feel thirsty",
+        "hot and thirsty",
+        "very thirsty"
+      ],
+      "word_family": [
+        {
+          "word": "thirst",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "tired",
+      "part_of_speech": "adjective",
+      "definition": "Needing to rest, for example after a long day.",
+      "example": "I'm tired after ten hours at work.",
+      "translation_ru": "уставший",
+      "translation_uz": "charchagan",
+      "collocations": [
+        "feel tired",
+        "tired after work",
+        "look tired"
+      ]
+    },
+    {
+      "word": "ill",
+      "part_of_speech": "adjective",
+      "definition": "Not healthy; needing a doctor.",
+      "example": "Karim is ill today, so he is not at school.",
+      "translation_ru": "больной",
+      "translation_uz": "kasal",
+      "collocations": [
+        "feel ill",
+        "very ill",
+        "ill in bed"
+      ],
+      "word_family": [
+        {
+          "word": "illness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "eat",
+      "part_of_speech": "verb",
+      "definition": "To put food in your mouth and have it.",
+      "example": "We eat rice with our hands at my grandmother's house.",
+      "translation_ru": "есть, кушать",
+      "translation_uz": "yemoq",
+      "collocations": [
+        "eat breakfast",
+        "eat fruit",
+        "eat a lot"
+      ]
+    },
+    {
+      "word": "drink",
+      "part_of_speech": "verb",
+      "definition": "To take water, tea or juice into your mouth.",
+      "example": "I always drink two cups of tea in the morning.",
+      "translation_ru": "пить",
+      "translation_uz": "ichmoq",
+      "collocations": [
+        "drink water",
+        "drink tea",
+        "drink some juice"
+      ]
+    },
+    {
+      "word": "sleep",
+      "part_of_speech": "verb",
+      "definition": "To close your eyes and rest all night.",
+      "example": "The baby sleeps for three hours every afternoon.",
+      "translation_ru": "спать",
+      "translation_uz": "uxlamoq",
+      "collocations": [
+        "sleep well",
+        "sleep for eight hours",
+        "sleep late"
+      ],
+      "word_family": [
+        {
+          "word": "sleepy",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "asleep",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "laugh",
+      "part_of_speech": "verb",
+      "definition": "To make a happy sound because something is funny.",
+      "example": "We always laugh at my uncle's funny stories.",
+      "translation_ru": "смеяться",
+      "translation_uz": "kulmoq (ovoz chiqarib)",
+      "collocations": [
+        "laugh at a joke",
+        "laugh a lot",
+        "laugh out loud"
+      ],
+      "word_family": [
+        {
+          "word": "laughter",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "cry",
+      "part_of_speech": "verb",
+      "definition": "To have water come from your eyes when you are sad.",
+      "example": "Don't cry! Your mother is coming back soon.",
+      "translation_ru": "плакать",
+      "translation_uz": "yigʻlamoq",
+      "collocations": [
+        "start to cry",
+        "cry a lot",
+        "a baby cries"
+      ]
+    },
+    {
+      "word": "smile",
+      "part_of_speech": "verb",
+      "definition": "To move your mouth up at the ends because you are happy.",
+      "example": "Look at the camera and smile, please.",
+      "translation_ru": "улыбаться",
+      "translation_uz": "jilmaymoq",
+      "collocations": [
+        "smile at someone",
+        "smile for the camera",
+        "always smiling"
+      ],
+      "word_family": [
+        {
+          "word": "smile",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

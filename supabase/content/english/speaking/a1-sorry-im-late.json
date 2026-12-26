@@ -1,0 +1,62 @@
+{
+  "item": {
+    "slug": "a1-sorry-im-late",
+    "title": "Say Sorry to Your Teacher",
+    "level": "A1",
+    "prompt_text": "You are fifteen minutes late for an English lesson. Say sorry to your teacher, say why you are late, ask where you can sit, and ask what page the class is on.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 40,
+    "target_grammar": "I'm sorry, I'm…; Can I…?; What page…?",
+    "fluency_objective": "Say sorry, give the reason in one or two sentences, and then ask your questions.",
+    "pronunciation_objective": "Say 'sorry' with a falling, soft voice, and link 'What page are we on?' as one smooth question.",
+    "target_vocabulary": [
+      "I'm sorry",
+      "I'm late",
+      "the number nine bus",
+      "there is a problem with",
+      "can I sit",
+      "what page",
+      "I don't have"
+    ],
+    "cues": [
+      {
+        "text": "sorry",
+        "keywords": [
+          "sorry"
+        ]
+      },
+      {
+        "text": "why you are late",
+        "keywords": [
+          "bus",
+          "metro",
+          "traffic",
+          "alarm",
+          "car",
+          "problem",
+          "because"
+        ]
+      },
+      {
+        "text": "where you can sit",
+        "keywords": [
+          "sit",
+          "seat",
+          "chair",
+          "next to"
+        ]
+      },
+      {
+        "text": "the page",
+        "keywords": [
+          "page"
+        ]
+      }
+    ],
+    "model_opening": "Good morning, Mr Carter. I'm sorry I'm late.",
+    "model_answer": "Good morning, Mr Carter. I'm sorry I'm late. There is a problem with the number nine bus today. It's very slow, and there are a lot of people. I usually come on time! Can I sit here, next to Laziz? Thank you. What page are we on? Page thirty-two? OK. Oh no, I don't have a pen. Laziz, can I have your blue pen, please? Thanks. I'm ready now.",
+    "sort_order": 411
+  },
+  "children": []
+}

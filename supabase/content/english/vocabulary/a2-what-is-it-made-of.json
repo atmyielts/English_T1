@@ -1,0 +1,273 @@
+{
+  "item": {
+    "title": "What is it made of?",
+    "description": "Describe the shape, feel and material of the things you use.",
+    "slug": "a2-what-is-it-made-of",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 550,
+    "topic": "describing objects"
+  },
+  "children": [
+    {
+      "word": "round",
+      "part_of_speech": "adjective",
+      "definition": "Having the shape of a ball or a circle.",
+      "example": "We sat at a round table, like a big circle.",
+      "translation_ru": "круглый",
+      "translation_uz": "dumaloq, yumaloq",
+      "collocations": [
+        "a round table",
+        "a round face",
+        "a round window"
+      ]
+    },
+    {
+      "word": "square",
+      "part_of_speech": "adjective",
+      "definition": "Having four equal sides, like the spaces on a chessboard.",
+      "example": "The room is square: four metres by four metres.",
+      "translation_ru": "квадратный",
+      "translation_uz": "kvadrat shaklidagi",
+      "collocations": [
+        "a square table",
+        "a square box",
+        "a square room"
+      ],
+      "word_family": [
+        {
+          "word": "square",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "soft",
+      "part_of_speech": "adjective",
+      "definition": "Nice to touch and easy to press, like a pillow or a cat.",
+      "example": "This pillow is so soft that I fell asleep in a minute.",
+      "translation_ru": "мягкий",
+      "translation_uz": "yumshoq",
+      "collocations": [
+        "a soft pillow",
+        "soft hands",
+        "soft bread"
+      ],
+      "word_family": [
+        {
+          "word": "softly",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "softness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "hard",
+      "part_of_speech": "adjective",
+      "definition": "Difficult to press or break, like a stone.",
+      "example": "The bread is three days old and as hard as a stone.",
+      "translation_ru": "твёрдый",
+      "translation_uz": "qattiq",
+      "collocations": [
+        "a hard chair",
+        "as hard as a stone",
+        "a hard floor"
+      ],
+      "word_family": [
+        {
+          "word": "harden",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "thick",
+      "part_of_speech": "adjective",
+      "definition": "With a big distance between its two sides, like a dictionary.",
+      "example": "It's a very thick book: more than 900 pages.",
+      "translation_ru": "толстый",
+      "translation_uz": "qalin",
+      "collocations": [
+        "a thick book",
+        "thick walls",
+        "a thick coat"
+      ],
+      "word_family": [
+        {
+          "word": "thickness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "thin",
+      "part_of_speech": "adjective",
+      "definition": "With only a small distance between its two sides, like paper.",
+      "example": "The walls are so thin that I can hear our neighbours.",
+      "translation_ru": "тонкий",
+      "translation_uz": "yupqa, ingichka",
+      "collocations": [
+        "thin paper",
+        "thin walls",
+        "a thin jacket"
+      ]
+    },
+    {
+      "word": "wide",
+      "part_of_speech": "adjective",
+      "definition": "Having a long way from one side to the other, like a big river.",
+      "example": "The street is so wide that six cars can drive side by side.",
+      "translation_ru": "широкий",
+      "translation_uz": "keng",
+      "collocations": [
+        "a wide street",
+        "a wide river",
+        "two metres wide"
+      ],
+      "word_family": [
+        {
+          "word": "width",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "widely",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "widen",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "narrow",
+      "part_of_speech": "adjective",
+      "definition": "With very little space from one side to the other.",
+      "example": "The street is so narrow that no car can go through.",
+      "translation_ru": "узкий",
+      "translation_uz": "tor",
+      "collocations": [
+        "a narrow street",
+        "a narrow bed",
+        "a narrow bridge"
+      ]
+    },
+    {
+      "word": "sharp",
+      "part_of_speech": "adjective",
+      "definition": "With a point or side that cuts easily.",
+      "example": "Be careful with that knife. It's very sharp.",
+      "translation_ru": "острый",
+      "translation_uz": "oʻtkir",
+      "collocations": [
+        "a sharp knife",
+        "sharp teeth",
+        "a sharp pencil"
+      ],
+      "word_family": [
+        {
+          "word": "sharpen",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "sharply",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "made of",
+      "part_of_speech": "phrase",
+      "definition": "You use this to say which material something has.",
+      "example": "My ring is made of gold.",
+      "translation_ru": "сделанный из",
+      "translation_uz": "...dan yasalgan",
+      "collocations": [
+        "made of gold",
+        "made of wood",
+        "what is it made of?"
+      ]
+    },
+    {
+      "word": "metal",
+      "part_of_speech": "noun",
+      "definition": "Iron, gold and silver are examples of this.",
+      "example": "These chairs are made of metal, so they get hot in the sun.",
+      "translation_ru": "металл",
+      "translation_uz": "metall",
+      "collocations": [
+        "made of metal",
+        "a metal box",
+        "a piece of metal"
+      ],
+      "word_family": [
+        {
+          "word": "metallic",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "leather",
+      "part_of_speech": "noun",
+      "definition": "Material from animal skin, for shoes and bags.",
+      "example": "These boots are real leather, so they are expensive.",
+      "translation_ru": "кожа (материал)",
+      "translation_uz": "charm, teri",
+      "collocations": [
+        "a leather jacket",
+        "leather shoes",
+        "real leather"
+      ]
+    },
+    {
+      "word": "useful",
+      "part_of_speech": "adjective",
+      "definition": "Helping you to do something.",
+      "example": "A small torch is very useful when the lights go out.",
+      "translation_ru": "полезный",
+      "translation_uz": "foydali",
+      "collocations": [
+        "a useful tool",
+        "useful information",
+        "very useful"
+      ],
+      "word_family": [
+        {
+          "word": "use",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "useless",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "usefully",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "modern",
+      "part_of_speech": "adjective",
+      "definition": "Using the newest ideas; not in an old style.",
+      "example": "Their kitchen is very modern: you can turn on the oven with your phone.",
+      "translation_ru": "современный",
+      "translation_uz": "zamonaviy",
+      "collocations": [
+        "a modern building",
+        "modern art",
+        "a modern kitchen"
+      ],
+      "word_family": [
+        {
+          "word": "modernise",
+          "part_of_speech": "verb"
+        }
+      ]
+    }
+  ]
+}

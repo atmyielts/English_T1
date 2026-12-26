@@ -1,0 +1,79 @@
+{
+  "item": {
+    "slug": "b2-discussion-shops-without-cash",
+    "title": "Class Discussion: Shops Without Cash",
+    "level": "B2",
+    "prompt_text": "You are taking an online business course. Your professor has posted this question:\n\n‘Some shops and cafés now accept only cards and phone payments. Is refusing cash a good decision for a small business? Why or why not?’\n\nElif: ‘I think it is. The queue moves faster, and nobody has to count money at midnight or carry it to the bank.’\n\nMateo: ‘I disagree. My grandmother still pays in cash, and so do many tourists. A shop that sends them away looks unfriendly.’\n\nWrite a post that adds to the discussion. Give your own opinion, respond to at least one classmate, and bring in an idea that nobody has mentioned yet.",
+    "genre": "online discussion post",
+    "audience": "Your professor and classmates in an online business course",
+    "target_grammar": "Agreeing and disagreeing politely; conditionals; hedging with tend to and probably",
+    "target_structure": "Opinion → reply to a classmate → new idea with an example → short final point",
+    "target_vocabulary": [
+      "cash",
+      "queue",
+      "customer",
+      "commission",
+      "refuse",
+      "as Elif says",
+      "a further point",
+      "depend on"
+    ],
+    "expected_length_min": 120,
+    "expected_length_max": 170,
+    "checklist": [
+      {
+        "point": "Give your own opinion",
+        "keywords": [
+          "i think",
+          "in my view",
+          "i believe",
+          "in my opinion",
+          "i would",
+          "i agree",
+          "i disagree"
+        ]
+      },
+      {
+        "point": "Respond to a classmate by name",
+        "keywords": [
+          "elif",
+          "mateo"
+        ]
+      },
+      {
+        "point": "Bring in a new idea",
+        "keywords": [
+          "commission",
+          "internet",
+          "nobody has mentioned",
+          "no one has mentioned",
+          "another point",
+          "power cut",
+          "small amounts",
+          "system",
+          "data",
+          "a fee",
+          "fees"
+        ]
+      },
+      {
+        "point": "Support your idea with an example or a reason",
+        "keywords": [
+          "for example",
+          "for instance",
+          "because",
+          "last month",
+          "last week",
+          "last year",
+          "suppose",
+          "imagine"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 398
+  },
+  "children": []
+}

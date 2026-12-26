@@ -1,0 +1,98 @@
+{
+  "item": {
+    "slug": "b2-review-a-live-event",
+    "title": "Review a Live Event",
+    "level": "B2",
+    "prompt_text": "A city events website publishes reviews by local people. Write a review of a live event you have been to: a concert, a play, a sports match, a comedy night or something similar. Give the basic information, describe the atmosphere so that readers can imagine it, say what worked and what did not, and tell readers whether the next one is worth their time and money.",
+    "genre": "review",
+    "audience": "People who use a city events website",
+    "target_grammar": "Past tenses; participle clauses; adverbs of degree: slightly, completely",
+    "target_structure": "Event and expectations → atmosphere → strengths → weaknesses → verdict",
+    "target_vocabulary": [
+      "audience",
+      "performance",
+      "stage",
+      "atmosphere",
+      "disappointing",
+      "worth",
+      "ticket",
+      "highlight",
+      "sound"
+    ],
+    "expected_length_min": 180,
+    "expected_length_max": 230,
+    "checklist": [
+      {
+        "point": "Give the basic information about the event",
+        "keywords": [
+          "concert",
+          "play",
+          "match",
+          "show",
+          "performance",
+          "festival",
+          "theatre",
+          "stadium",
+          "ticket"
+        ]
+      },
+      {
+        "point": "Describe the atmosphere",
+        "keywords": [
+          "audience",
+          "crowd",
+          "atmosphere",
+          "silence",
+          "clapp",
+          "noise"
+        ]
+      },
+      {
+        "point": "Say what worked well",
+        "keywords": [
+          "best",
+          "highlight",
+          "impressive",
+          "brilliant",
+          "excellent",
+          "strength",
+          "enjoyed"
+        ]
+      },
+      {
+        "point": "Say what did not work",
+        "keywords": [
+          "however",
+          "unfortunately",
+          "disappoint",
+          "weak",
+          "only problem",
+          "not work",
+          "too long",
+          "too loud",
+          "too expensive",
+          "too hot",
+          "failed",
+          "not everything"
+        ]
+      },
+      {
+        "point": "Give a clear recommendation",
+        "keywords": [
+          "worth",
+          "recommend",
+          "next time",
+          "book",
+          "miss",
+          "don't go",
+          "go and see"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 405
+  },
+  "children": []
+}

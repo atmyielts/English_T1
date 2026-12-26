@@ -1,0 +1,83 @@
+{
+  "item": {
+    "slug": "a2-a-free-room-in-our-flat",
+    "title": "A Free Room in Our Flat",
+    "level": "A2",
+    "prompt_text": "You share a flat with a friend. The third person has moved out, so one room is free from 1 September. Write an advert for a student housing group. Use these facts: the room is small but sunny; it costs 1,200,000 so'm a month with internet; the flat is ten minutes on foot from the university; you like it quiet after 11 p.m. Also say what kind of person you are looking for and how to contact you.",
+    "genre": "advert",
+    "audience": "Students in an online housing group",
+    "target_grammar": "There is / there are; must and can for rules; adjectives",
+    "target_structure": "The room + price + place + rules + the person you want + contact",
+    "target_vocabulary": [
+      "free",
+      "sunny",
+      "a month",
+      "share",
+      "on foot",
+      "quiet",
+      "tidy",
+      "contact"
+    ],
+    "expected_length_min": 65,
+    "expected_length_max": 95,
+    "checklist": [
+      {
+        "point": "Describe the room",
+        "keywords": [
+          "small",
+          "sunny",
+          "room is",
+          "bed",
+          "desk",
+          "window"
+        ]
+      },
+      {
+        "point": "Give the price and say what it includes",
+        "keywords": [
+          "1,200,000",
+          "1.2 million",
+          "so'm",
+          "internet"
+        ]
+      },
+      {
+        "point": "Say where the flat is",
+        "keywords": [
+          "ten minutes",
+          "10 minutes",
+          "university",
+          "on foot"
+        ]
+      },
+      {
+        "point": "Give a rule and say who you are looking for",
+        "keywords": [
+          "quiet",
+          "after 11",
+          "tidy",
+          "clean",
+          "looking for",
+          "friendly",
+          "smoke"
+        ]
+      },
+      {
+        "point": "Say how to contact you",
+        "keywords": [
+          "write to me",
+          "call me",
+          "message me",
+          "contact",
+          "send me",
+          "telegram"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 393
+  },
+  "children": []
+}

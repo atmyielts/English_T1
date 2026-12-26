@@ -1,0 +1,270 @@
+{
+  "item": {
+    "title": "A Changing Society",
+    "description": "Discuss how populations, cities and living conditions change, a favourite theme of essay questions.",
+    "slug": "c1-a-changing-society",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 540,
+    "topic": "society"
+  },
+  "children": [
+    {
+      "word": "globalisation",
+      "part_of_speech": "noun",
+      "definition": "The way economies and cultures around the world become more closely connected.",
+      "example": "Thanks to globalisation, a T-shirt may cross five borders before you buy it.",
+      "translation_ru": "глобализация",
+      "translation_uz": "globallashuv",
+      "collocations": [
+        "the effects of globalisation",
+        "economic globalisation",
+        "the age of globalisation"
+      ],
+      "word_family": [
+        {
+          "word": "global",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "globally",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "globalise",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "demographic",
+      "part_of_speech": "adjective",
+      "definition": "Connected with the size and structure of a population.",
+      "example": "Demographic change means that some villages now have more pensioners than children.",
+      "translation_ru": "демографический",
+      "translation_uz": "demografik",
+      "collocations": [
+        "demographic change",
+        "demographic data",
+        "demographic trends"
+      ],
+      "word_family": [
+        {
+          "word": "demography",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "demographics",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "urbanisation",
+      "part_of_speech": "noun",
+      "definition": "The process in which more and more people move to cities and towns grow.",
+      "example": "Rapid urbanisation has turned the orchards around the capital into housing estates.",
+      "translation_ru": "урбанизация",
+      "translation_uz": "urbanizatsiya, shaharlarning kengayishi",
+      "collocations": [
+        "rapid urbanisation",
+        "the pace of urbanisation",
+        "the effects of urbanisation"
+      ],
+      "word_family": [
+        {
+          "word": "urban",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "urbanised",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "infrastructure",
+      "part_of_speech": "noun",
+      "definition": "The basic systems that a country needs, such as roads, power and water supply.",
+      "example": "The region has beautiful mountains but lacks the infrastructure for winter tourism.",
+      "translation_ru": "инфраструктура",
+      "translation_uz": "infratuzilma",
+      "collocations": [
+        "transport infrastructure",
+        "invest in infrastructure",
+        "poor infrastructure"
+      ]
+    },
+    {
+      "word": "ageing population",
+      "part_of_speech": "noun phrase",
+      "definition": "The people of a country when more and more of them are old.",
+      "example": "Countries with an ageing population need more nurses and fewer primary schools.",
+      "translation_ru": "стареющее население",
+      "translation_uz": "qarib borayotgan aholi",
+      "collocations": [
+        "cope with an ageing population",
+        "a rapidly ageing population"
+      ]
+    },
+    {
+      "word": "welfare",
+      "part_of_speech": "noun",
+      "definition": "The health, comfort and safety of people or animals.",
+      "example": "The school has a counsellor who looks after the welfare of the pupils.",
+      "translation_ru": "благополучие, забота о ком-либо",
+      "translation_uz": "farovonlik, gʻamxoʻrlik",
+      "collocations": [
+        "child welfare",
+        "animal welfare",
+        "concern for the welfare of"
+      ]
+    },
+    {
+      "word": "marginalised",
+      "part_of_speech": "adjective",
+      "definition": "Treated as unimportant and kept out of the main part of society.",
+      "example": "The project offers free art classes to teenagers who feel marginalised.",
+      "translation_ru": "маргинализированный, вытесненный на обочину общества",
+      "translation_uz": "jamiyatdan chetda qolib ketgan",
+      "collocations": [
+        "marginalised groups",
+        "feel marginalised",
+        "marginalised communities"
+      ],
+      "word_family": [
+        {
+          "word": "marginalise",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "marginal",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "marginalisation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "prosperity",
+      "part_of_speech": "noun",
+      "definition": "The state of being rich and successful.",
+      "example": "The silk trade brought prosperity to towns along the route.",
+      "translation_ru": "процветание",
+      "translation_uz": "gullab-yashnash, toʻkinlik",
+      "collocations": [
+        "economic prosperity",
+        "a period of prosperity",
+        "bring prosperity to"
+      ],
+      "word_family": [
+        {
+          "word": "prosper",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "prosperous",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "social mobility",
+      "part_of_speech": "noun phrase",
+      "definition": "The chance to move to a higher or lower position in society than the one you were born into.",
+      "example": "Good free schools are one of the surest ways to increase social mobility.",
+      "translation_ru": "социальная мобильность",
+      "translation_uz": "ijtimoiy mobillik, jamiyatdagi mavqeni oʻzgartirish imkoni",
+      "collocations": [
+        "increase social mobility",
+        "a lack of social mobility",
+        "upward social mobility"
+      ],
+      "word_family": [
+        {
+          "word": "mobile",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "standard of living",
+      "part_of_speech": "noun phrase",
+      "definition": "The level of comfort and wealth that a person or group has.",
+      "example": "Rents rose so fast that the standard of living of many young families fell.",
+      "translation_ru": "уровень жизни",
+      "translation_uz": "turmush darajasi",
+      "collocations": [
+        "a high standard of living",
+        "improve the standard of living",
+        "a decent standard of living"
+      ]
+    },
+    {
+      "word": "disparity",
+      "part_of_speech": "noun",
+      "definition": "A large and often unfair difference between two groups.",
+      "example": "There is a clear disparity between internet speeds in the city and in the mountains.",
+      "translation_ru": "неравенство, разрыв",
+      "translation_uz": "nomutanosiblik, katta farq",
+      "collocations": [
+        "a wide disparity",
+        "a disparity between",
+        "regional disparities"
+      ],
+      "word_family": [
+        {
+          "word": "disparate",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "indigenous",
+      "part_of_speech": "adjective",
+      "definition": "Having lived in or belonged to a place from the earliest times.",
+      "example": "The Sami are an indigenous people of northern Scandinavia.",
+      "translation_ru": "коренной",
+      "translation_uz": "tub, azaliy",
+      "collocations": [
+        "indigenous peoples",
+        "indigenous languages",
+        "indigenous to the region"
+      ]
+    },
+    {
+      "word": "social cohesion",
+      "part_of_speech": "noun phrase",
+      "definition": "The strong connections that hold the members of a community together.",
+      "example": "Street festivals may look like simple fun, but they strengthen social cohesion.",
+      "translation_ru": "сплочённость общества",
+      "translation_uz": "jamiyat jipsligi",
+      "collocations": [
+        "promote social cohesion",
+        "strengthen social cohesion",
+        "a lack of social cohesion"
+      ],
+      "word_family": [
+        {
+          "word": "cohesive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "heritage",
+      "part_of_speech": "noun",
+      "definition": "The traditions, buildings and art that a society has received from earlier generations.",
+      "example": "Carpet weaving is an important part of the region's heritage.",
+      "translation_ru": "наследие",
+      "translation_uz": "meros",
+      "collocations": [
+        "cultural heritage",
+        "a rich heritage",
+        "protect our heritage"
+      ]
+    }
+  ]
+}

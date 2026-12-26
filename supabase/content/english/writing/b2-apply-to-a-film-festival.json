@@ -1,0 +1,88 @@
+{
+  "item": {
+    "slug": "b2-apply-to-a-film-festival",
+    "title": "Apply to Work at a Film Festival",
+    "level": "B2",
+    "prompt_text": "An international film festival in your city is looking for paid guest assistants for six days in October. The advert says: ‘You will meet foreign directors at the airport, interpret at short question-and-answer sessions and solve small problems quickly. We need people with good English who stay calm under pressure and can work in the evening.’ Write an email to the coordinator, Ms Carter, to apply. Show with examples that you have what they need, say when you are available, and ask one sensible question about the job.",
+    "genre": "application email",
+    "audience": "Ms Carter, the festival coordinator",
+    "target_grammar": "Present perfect and past simple for experience; relative clauses; would be able to",
+    "target_structure": "Position → background → proof for each requirement → availability → question → closing",
+    "target_vocabulary": [
+      "position",
+      "advertisement",
+      "interpret",
+      "under pressure",
+      "available",
+      "experience",
+      "guest",
+      "deal with"
+    ],
+    "expected_length_min": 180,
+    "expected_length_max": 230,
+    "checklist": [
+      {
+        "point": "Say which job you are applying for",
+        "keywords": [
+          "guest assistant",
+          "apply",
+          "advert",
+          "position"
+        ]
+      },
+      {
+        "point": "Give evidence of your English or interpreting",
+        "keywords": [
+          "english",
+          "interpret",
+          "translat"
+        ]
+      },
+      {
+        "point": "Give an example of staying calm or solving a problem",
+        "keywords": [
+          "calm",
+          "pressure",
+          "problem",
+          "solved",
+          "solve",
+          "missed",
+          "delayed"
+        ]
+      },
+      {
+        "point": "Say when you are available",
+        "keywords": [
+          "available",
+          "evening",
+          "october",
+          "all six",
+          "free"
+        ]
+      },
+      {
+        "point": "Ask a question about the job",
+        "keywords": [
+          "?",
+          "could you tell me",
+          "i would like to know",
+          "would like to ask"
+        ]
+      },
+      {
+        "point": "Close politely",
+        "keywords": [
+          "look forward",
+          "sincerely",
+          "regards",
+          "thank you"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 402
+  },
+  "children": []
+}

@@ -1,0 +1,264 @@
+{
+  "item": {
+    "title": "Numbers and Data",
+    "description": "Read and describe charts, surveys and figures, as you do in IELTS Writing Task 1 and in everyday news.",
+    "slug": "b2-numbers-and-data",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 500,
+    "topic": "statistics"
+  },
+  "children": [
+    {
+      "word": "proportion",
+      "part_of_speech": "noun",
+      "definition": "A part of a whole group, seen in relation to the whole.",
+      "example": "What proportion of your income do you spend on food?",
+      "translation_ru": "доля",
+      "translation_uz": "ulush, qism",
+      "collocations": [
+        "a large proportion of",
+        "a small proportion of",
+        "a growing proportion"
+      ],
+      "word_family": [
+        {
+          "word": "proportional",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "disproportionate",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "majority",
+      "part_of_speech": "noun",
+      "definition": "More than half of the people or things in a group.",
+      "example": "The majority of passengers buy their tickets online now.",
+      "translation_ru": "большинство",
+      "translation_uz": "koʻpchilik, aksariyat",
+      "collocations": [
+        "the vast majority",
+        "the majority of people",
+        "a clear majority"
+      ],
+      "word_family": [
+        {
+          "word": "major",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "average",
+      "part_of_speech": "adjective",
+      "definition": "Calculated by adding several amounts and dividing the total by how many there are.",
+      "example": "The average age of the players in our team is only nineteen.",
+      "translation_ru": "средний",
+      "translation_uz": "oʻrtacha",
+      "collocations": [
+        "the average age",
+        "the average price",
+        "above-average results"
+      ],
+      "word_family": [
+        {
+          "word": "average",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "averagely",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "roughly",
+      "part_of_speech": "adverb",
+      "definition": "Not exactly, but close to a particular number.",
+      "example": "The two cities are roughly 300 kilometres apart.",
+      "translation_ru": "примерно",
+      "translation_uz": "taxminan",
+      "collocations": [
+        "roughly half",
+        "roughly the same",
+        "roughly equal"
+      ],
+      "word_family": [
+        {
+          "word": "rough",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "estimate",
+      "part_of_speech": "verb",
+      "definition": "To guess an amount or a cost after thinking about the information you have.",
+      "example": "The builders estimate that the repairs will take three weeks.",
+      "translation_ru": "оценивать, прикидывать",
+      "translation_uz": "chamalamoq, taxminiy hisoblamoq",
+      "collocations": [
+        "estimate the cost",
+        "estimate that",
+        "an estimated 500 people"
+      ],
+      "word_family": [
+        {
+          "word": "estimate",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "estimation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "underestimate",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "exceed",
+      "part_of_speech": "verb",
+      "definition": "To be more than a particular number or limit.",
+      "example": "Your hand luggage must not exceed eight kilograms.",
+      "translation_ru": "превышать",
+      "translation_uz": "oshib ketmoq",
+      "collocations": [
+        "exceed the limit",
+        "exceed expectations",
+        "far exceed"
+      ],
+      "word_family": [
+        {
+          "word": "excess",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "excessive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "figure",
+      "part_of_speech": "noun",
+      "definition": "A number, especially one that is given in an official document.",
+      "example": "The company has published its sales figures for the last three months.",
+      "translation_ru": "цифра, показатель",
+      "translation_uz": "raqam, koʻrsatkich",
+      "collocations": [
+        "official figures",
+        "the latest figures",
+        "sales figures"
+      ]
+    },
+    {
+      "word": "respectively",
+      "part_of_speech": "adverb",
+      "definition": "In the same order as the people or things you have just mentioned.",
+      "example": "Malika and Jasur came first and third respectively.",
+      "translation_ru": "соответственно (в том же порядке)",
+      "translation_uz": "mos ravishda",
+      "collocations": [
+        "20% and 35% respectively",
+        "first and second respectively"
+      ],
+      "word_family": [
+        {
+          "word": "respective",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "overall",
+      "part_of_speech": "adverb",
+      "definition": "When everything is considered together.",
+      "example": "Some months were difficult, but overall it was a good year for the farm.",
+      "translation_ru": "в целом",
+      "translation_uz": "umuman olganda",
+      "collocations": [
+        "overall, the chart shows",
+        "overall better"
+      ],
+      "word_family": [
+        {
+          "word": "overall",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "survey",
+      "part_of_speech": "noun",
+      "definition": "A set of questions that you ask many people to find out what they think or do.",
+      "example": "According to our survey, half of the class would like longer breaks.",
+      "translation_ru": "опрос",
+      "translation_uz": "soʻrovnoma",
+      "collocations": [
+        "carry out a survey",
+        "take part in a survey",
+        "a survey of customers"
+      ],
+      "word_family": [
+        {
+          "word": "survey",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "rank",
+      "part_of_speech": "verb",
+      "definition": "To have a particular position in a list ordered by quality, size or importance.",
+      "example": "Which football club ranks highest in the world this season?",
+      "translation_ru": "занимать место (в рейтинге)",
+      "translation_uz": "(reytingda) oʻrin egallamoq",
+      "collocations": [
+        "rank first",
+        "rank among the best",
+        "highly ranked"
+      ],
+      "word_family": [
+        {
+          "word": "ranking",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "rank",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "decade",
+      "part_of_speech": "noun",
+      "definition": "A period of ten years.",
+      "example": "In the last decade the number of tourists here has doubled.",
+      "translation_ru": "десятилетие",
+      "translation_uz": "oʻn yillik",
+      "collocations": [
+        "the past decade",
+        "over a decade",
+        "for decades"
+      ]
+    },
+    {
+      "word": "a handful of",
+      "part_of_speech": "phrase",
+      "definition": "A very small number of people or things.",
+      "example": "Only a handful of people knew the answer to the last question.",
+      "translation_ru": "горстка, единицы",
+      "translation_uz": "sanoqli, barmoq bilan sanarli",
+      "collocations": [
+        "a handful of people",
+        "a handful of times",
+        "only a handful of"
+      ]
+    }
+  ]
+}

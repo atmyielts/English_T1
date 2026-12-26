@@ -1,0 +1,84 @@
+{
+  "item": {
+    "slug": "c1-defend-compulsory-attendance",
+    "title": "Defend a Position: Compulsory Lectures",
+    "level": "C1",
+    "prompt_text": "In a university debate you have to defend this position, whether or not you personally agree: 'Attendance at lectures should be compulsory.' Present your strongest argument, support it with a concrete case, deal with the objection that adults should decide for themselves, and define a limit that keeps your position reasonable.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 125,
+    "target_grammar": "cleft sentences for focus (What a recording can't do is…); concession before rebuttal",
+    "fluency_objective": "State the thesis in one sentence, then let each paragraph answer the question 'Why should I believe that?'",
+    "pronunciation_objective": "In cleft sentences, pause very slightly after the first half: 'What a recording can't do | is notice you.'",
+    "target_vocabulary": [
+      "the case for",
+      "what a recording can't do is",
+      "drift away",
+      "by the time anyone noticed",
+      "I'd turn that argument round",
+      "within reason",
+      "at stake"
+    ],
+    "cues": [
+      {
+        "text": "your position and strongest argument",
+        "keywords": [
+          "the case for",
+          "should be compulsory",
+          "compulsory attendance",
+          "argument",
+          "my position"
+        ]
+      },
+      {
+        "text": "a concrete case",
+        "keywords": [
+          "for example",
+          "for instance",
+          "student called",
+          "in my own",
+          "take the case",
+          "a friend",
+          "think about"
+        ]
+      },
+      {
+        "text": "the objection that adults should decide",
+        "keywords": [
+          "objection",
+          "adults",
+          "let us decide",
+          "decide for themselves",
+          "you might"
+        ]
+      },
+      {
+        "text": "your answer to it",
+        "keywords": [
+          "turn that argument",
+          "obligation",
+          "affects",
+          "what a recording",
+          "but that",
+          "in fact"
+        ]
+      },
+      {
+        "text": "a reasonable limit",
+        "keywords": [
+          "within reason",
+          "three quarters",
+          "limit",
+          "exception",
+          "not all of",
+          "percent",
+          "arrangement"
+        ]
+      }
+    ],
+    "model_opening": "The case for compulsory attendance is usually made badly, as if it were about obedience.",
+    "model_answer": "The case for compulsory attendance is usually made badly, as if it were about obedience. I'd like to make it on different grounds: attendance is how a university finds out that something's wrong. Think about how students actually drop out. Very few of them decide to leave. They miss one lecture because of a cold, another because they didn't understand the last one, and then they drift away, embarrassed, until coming back feels harder than staying in bed. In my own year there was a student called Timur, probably the best mathematician among us, who vanished in November. Our department didn't take registers, so by the time anyone noticed, it was February and he'd failed two modules. A register wouldn't have solved his problems. It would have started a conversation three months earlier. Now, I know the objection, because I've used it myself: we're adults, so let us decide. I'd turn that argument round. Adults accept obligations to other people all the time. If I join an orchestra, I can't skip rehearsals and claim it only affects me, and a seminar with four people in it is a worse seminar for those four. You might add that everything's recorded now. True, and recordings are wonderful for revision. What a recording can't do is notice you, or change direction when the whole room looks lost. I'd keep the rule within reason, though. Ask for three quarters of the sessions, not all of them. Let people with jobs, children or an illness agree their own arrangement, and make the consequence of missing too many a meeting instead of a lower mark. Forget discipline. What's at stake is whether anybody would notice if you stopped coming.",
+    "sort_order": 441
+  },
+  "children": []
+}

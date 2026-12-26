@@ -1,0 +1,72 @@
+{
+  "item": {
+    "slug": "b2-a-misunderstanding",
+    "title": "A Misunderstanding You Can Laugh About Now",
+    "level": "B2",
+    "prompt_text": "Tell the story of a misunderstanding, for example about a message, a word in another language or a meeting place. Explain what each person thought was happening, how the truth came out, and what you still say or do because of it.",
+    "prompt_type": "storytelling",
+    "task_type": "story",
+    "target_duration_seconds": 125,
+    "target_grammar": "past perfect and past continuous: I'd assumed…, she'd been waiting…; it turned out (that)",
+    "fluency_objective": "Let the listener know more than the characters did. Hold back the explanation until both sides are clear.",
+    "pronunciation_objective": "Stress the two words that were confused, and say them in exactly the same way each time.",
+    "target_vocabulary": [
+      "I'd assumed",
+      "as far as I knew",
+      "meanwhile",
+      "it turned out",
+      "it finally dawned on me",
+      "at cross purposes",
+      "to this day"
+    ],
+    "cues": [
+      {
+        "text": "what you thought was happening",
+        "keywords": [
+          "i'd assumed",
+          "i assumed",
+          "i thought",
+          "as far as i knew",
+          "i expected",
+          "i was sure"
+        ]
+      },
+      {
+        "text": "what the other person thought",
+        "keywords": [
+          "meanwhile",
+          "he thought",
+          "she thought",
+          "they thought",
+          "at cross purposes"
+        ]
+      },
+      {
+        "text": "how the truth came out",
+        "keywords": [
+          "turned out",
+          "dawned on me",
+          "realised",
+          "realized",
+          "found out",
+          "then i understood"
+        ]
+      },
+      {
+        "text": "what you still say or do",
+        "keywords": [
+          "to this day",
+          "ever since",
+          "still",
+          "i never",
+          "i always",
+          "since then"
+        ]
+      }
+    ],
+    "model_opening": "This one still gets told at family dinners.",
+    "model_answer": "This one still gets told at family dinners. A few years ago, my friend Jasur, who'd just moved to London, invited me to stay, and he told me to meet him at the station by the big clock at five. As far as I knew, there was only one possible station, the one my train was going to. So at five, I was standing under a very big clock, feeling proud of myself. By half past, I was less proud. I had no signal, because I hadn't bought a local SIM card yet, and I'd assumed he was stuck in traffic. Meanwhile, Jasur was at a completely different station on the other side of the city, also under a clock, telling a security guard that his friend was never late and something must have happened. We'd been at cross purposes from the beginning. He'd told me the name of the station in a voice message, but there'd been a bus going past, and I'd heard what I expected to hear. It finally dawned on me when I borrowed a phone from a woman with a cello. I rang him and said, 'I'm under the clock.' He said, 'So am I.' There was a long silence, and then we both said the name of our station at the same time. It turned out that we'd each bought the other one a coffee, and by the time he reached me, he was holding two cold cups and I was holding two more. To this day, when we arrange anything, even a video call, one of us says, 'Which clock?' And I never trust a voice message with a bus in it.",
+    "sort_order": 418
+  },
+  "children": []
+}

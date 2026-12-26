@@ -1,0 +1,175 @@
+{
+  "item": {
+    "title": "How often and when",
+    "description": "Say how often you do things and what comes first.",
+    "slug": "a1-how-often-and-when",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 520,
+    "topic": "frequency and time words"
+  },
+  "children": [
+    {
+      "word": "always",
+      "part_of_speech": "adverb",
+      "definition": "Every time; on all days.",
+      "example": "She always gets up at six, even on Sundays.",
+      "translation_ru": "всегда",
+      "translation_uz": "har doim",
+      "collocations": [
+        "always early",
+        "always at home",
+        "almost always"
+      ]
+    },
+    {
+      "word": "usually",
+      "part_of_speech": "adverb",
+      "definition": "On most days, but not on all days.",
+      "example": "I usually walk to school, but today I'm on the bus.",
+      "translation_ru": "обычно",
+      "translation_uz": "odatda",
+      "collocations": [
+        "usually at home",
+        "usually early",
+        "I usually go"
+      ],
+      "word_family": [
+        {
+          "word": "usual",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "sometimes",
+      "part_of_speech": "adverb",
+      "definition": "On some days, but not on others.",
+      "example": "Sometimes I drink coffee, but on most days I drink tea.",
+      "translation_ru": "иногда",
+      "translation_uz": "baʼzan",
+      "collocations": [
+        "sometimes late",
+        "sometimes at home",
+        "only sometimes"
+      ]
+    },
+    {
+      "word": "never",
+      "part_of_speech": "adverb",
+      "definition": "Not on any day; zero times.",
+      "example": "He never eats meat. He eats only vegetables.",
+      "translation_ru": "никогда",
+      "translation_uz": "hech qachon",
+      "collocations": [
+        "never late",
+        "never eat meat",
+        "almost never"
+      ]
+    },
+    {
+      "word": "now",
+      "part_of_speech": "adverb",
+      "definition": "At this moment.",
+      "example": "I can't talk now because I'm in a lesson.",
+      "translation_ru": "сейчас",
+      "translation_uz": "hozir",
+      "collocations": [
+        "right now",
+        "from now on",
+        "just now"
+      ]
+    },
+    {
+      "word": "later",
+      "part_of_speech": "adverb",
+      "definition": "Not at this moment, but in some time.",
+      "example": "I'm driving, so I can't talk. I can call you later.",
+      "translation_ru": "позже",
+      "translation_uz": "keyinroq",
+      "collocations": [
+        "see you later",
+        "two hours later",
+        "call later"
+      ]
+    },
+    {
+      "word": "early",
+      "part_of_speech": "adverb",
+      "definition": "A short time after the day starts, or sooner than other people.",
+      "example": "I go to bed early, at nine, because I start work at six.",
+      "translation_ru": "рано",
+      "translation_uz": "erta, barvaqt",
+      "collocations": [
+        "get up early",
+        "go to bed early",
+        "come home early"
+      ]
+    },
+    {
+      "word": "late",
+      "part_of_speech": "adverb",
+      "definition": "Not at the right time, but after it.",
+      "example": "The film starts at six. Don't come late!",
+      "translation_ru": "поздно, с опозданием",
+      "translation_uz": "kech, kechikib",
+      "collocations": [
+        "come late",
+        "ten minutes late",
+        "get up late"
+      ]
+    },
+    {
+      "word": "before",
+      "part_of_speech": "preposition",
+      "definition": "Not after; at a time that comes first.",
+      "example": "Wash your hands before dinner, not when you finish.",
+      "translation_ru": "до, перед",
+      "translation_uz": "oldin (...dan oldin)",
+      "collocations": [
+        "before dinner",
+        "before school",
+        "before work"
+      ]
+    },
+    {
+      "word": "after",
+      "part_of_speech": "preposition",
+      "definition": "When something else is finished.",
+      "example": "After school, I go home and have lunch.",
+      "translation_ru": "после",
+      "translation_uz": "keyin (...dan keyin)",
+      "collocations": [
+        "after school",
+        "after lunch",
+        "after work"
+      ]
+    },
+    {
+      "word": "again",
+      "part_of_speech": "adverb",
+      "definition": "One more time.",
+      "example": "I don't understand. Can you say it again, please?",
+      "translation_ru": "снова, ещё раз",
+      "translation_uz": "yana, qaytadan",
+      "collocations": [
+        "try again",
+        "say it again",
+        "see you again"
+      ]
+    },
+    {
+      "word": "first",
+      "part_of_speech": "adverb",
+      "definition": "At the start; when nothing else is done yet.",
+      "example": "First, open the box. Then take out the phone.",
+      "translation_ru": "сначала",
+      "translation_uz": "avval, birinchi navbatda",
+      "collocations": [
+        "come first",
+        "go first",
+        "first of all"
+      ]
+    }
+  ]
+}

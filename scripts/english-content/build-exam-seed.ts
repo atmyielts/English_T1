@@ -5,7 +5,8 @@
 //
 // Every <id>.json goes through validatePaper (the same validator the hub uses),
 // so anything that builds can be scored. The migration upserts by id, so it is
-// safe to run again. With --check nothing is written and the command fails when
+// safe to run again. Papers already in production live in the first migration; later
+// ones go in their own (--from=4 --to=10), so a new paper never rewrites an applied file. With --check nothing is written and the command fails when
 // the migration is out of date.
 import { validatePaper } from "../../supabase/functions/_shared/english-exam.ts";
 
@@ -14,11 +15,13 @@ const TAG = "$seed$";
 const sqlText = (value: string): string => `'${value.replace(/'/g, "''")}'`;
 
 /** The migration text for every paper in `dir` (sorted by file name). */
-export const buildExamSeedSql = (dir: string): { sql: string; problems: string[]; count: number } => {
+export const buildExamSeedSql = (dir: string, range: { from: number; to: number } = { from: 1, to: 3 }): { sql: string; problems: string[]; count: number } => {
   const problems: string[] = [];
   const names = [...Deno.readDirSync(dir)].filter((entry) => entry.isFile && entry.name.endsWith(".json")).map((entry) => entry.name).sort();
   const statements: string[] = [];
   for (const name of names) {
+    const number = Number(/-(\d+)\.json$/.exec(name)?.[1] ?? 0);
+    if (number < range.from || number > range.to) continue;
     let raw: unknown;
     try {
       raw = JSON.parse(Deno.readTextFileSync(`${dir}/${name}`));
@@ -59,7 +62,8 @@ if (import.meta.main) {
     console.error("usage: build-exam-seed.ts <content-dir> <migration-file> [--check]");
     Deno.exit(2);
   }
-  const { sql, problems, count } = buildExamSeedSql(dir);
+  const flag = (name: string, fallback: number) => Number(flags.find((value) => value.startsWith(`--${name}=`))?.split("=")[1] ?? fallback);
+  const { sql, problems, count } = buildExamSeedSql(dir, { from: flag("from", 1), to: flag("to", 3) });
   if (problems.length) {
     console.error(problems.join("\n"));
     Deno.exit(1);

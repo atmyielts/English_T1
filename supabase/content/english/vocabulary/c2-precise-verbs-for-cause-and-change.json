@@ -1,0 +1,274 @@
+{
+  "item": {
+    "title": "Precise Verbs for Cause and Change",
+    "description": "Replace \"make\", \"stop\" and \"increase\" with verbs that say exactly how one thing acts on another.",
+    "slug": "c2-precise-verbs-for-cause-and-change",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 450,
+    "topic": "cause and change"
+  },
+  "children": [
+    {
+      "word": "exacerbate",
+      "part_of_speech": "verb",
+      "definition": "To make a bad situation worse.",
+      "example": "Closing one lane of the bridge only exacerbated the morning traffic.",
+      "translation_ru": "усугублять",
+      "translation_uz": "battar ogʻirlashtirmoq",
+      "collocations": [
+        "exacerbate a problem",
+        "exacerbate tensions",
+        "further exacerbate"
+      ],
+      "word_family": [
+        {
+          "word": "exacerbation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "mitigate",
+      "part_of_speech": "verb",
+      "definition": "To make something harmful less serious.",
+      "example": "Trees planted along the avenue mitigate the summer heat.",
+      "translation_ru": "смягчать (последствия)",
+      "translation_uz": "yumshatmoq, zararini kamaytirmoq",
+      "collocations": [
+        "mitigate the effects",
+        "mitigate risk",
+        "mitigate the impact of"
+      ],
+      "word_family": [
+        {
+          "word": "mitigation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "mitigating",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "unmitigated",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "engender",
+      "part_of_speech": "verb",
+      "definition": "To cause a feeling or a situation to exist.",
+      "example": "Shared meals engender trust more quickly than any formal meeting.",
+      "translation_ru": "порождать, вызывать (чувство)",
+      "translation_uz": "uygʻotmoq, tugʻdirmoq",
+      "collocations": [
+        "engender trust",
+        "engender a sense of",
+        "engender hostility"
+      ]
+    },
+    {
+      "word": "curtail",
+      "part_of_speech": "verb",
+      "definition": "To limit something or cut it short.",
+      "example": "A sudden illness curtailed his career as a pianist.",
+      "translation_ru": "урезать, прервать раньше срока",
+      "translation_uz": "qisqartirmoq, cheklab qoʻymoq",
+      "collocations": [
+        "curtail spending",
+        "curtail freedom",
+        "severely curtail"
+      ],
+      "word_family": [
+        {
+          "word": "curtailment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "preclude",
+      "part_of_speech": "verb",
+      "definition": "To make something impossible in advance.",
+      "example": "A sore throat did not preclude him from singing, but it certainly lowered his voice.",
+      "translation_ru": "исключать возможность, не допускать",
+      "translation_uz": "imkon bermaslik, yoʻl qoʻymaslik",
+      "collocations": [
+        "preclude the possibility of",
+        "preclude somebody from doing something"
+      ],
+      "word_family": [
+        {
+          "word": "preclusion",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "galvanise",
+      "part_of_speech": "verb",
+      "definition": "To shock or excite people so much that they start to act.",
+      "example": "News of the library's closure galvanised the whole district into action.",
+      "translation_ru": "побудить к действию, всколыхнуть",
+      "translation_uz": "harakatga undamoq, oyoqqa turgʻazmoq",
+      "collocations": [
+        "galvanise into action",
+        "galvanise support",
+        "galvanise public opinion"
+      ],
+      "word_family": [
+        {
+          "word": "galvanising",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "supplant",
+      "part_of_speech": "verb",
+      "definition": "To take the place of something older or less modern.",
+      "example": "Email has largely supplanted the handwritten letter in most people's lives.",
+      "translation_ru": "вытеснить, занять место",
+      "translation_uz": "siqib chiqarmoq, oʻrnini egallamoq",
+      "collocations": [
+        "gradually supplant",
+        "largely supplant",
+        "be supplanted by"
+      ]
+    },
+    {
+      "word": "erode",
+      "part_of_speech": "verb",
+      "definition": "To slowly weaken or destroy something, such as trust or land.",
+      "example": "Every broken promise erodes public confidence a little further.",
+      "translation_ru": "подрывать, размывать",
+      "translation_uz": "asta-sekin yemirmoq",
+      "collocations": [
+        "erode confidence",
+        "erode trust",
+        "slowly erode"
+      ],
+      "word_family": [
+        {
+          "word": "erosion",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "perpetuate",
+      "part_of_speech": "verb",
+      "definition": "To cause something, usually something bad, to continue for a long time.",
+      "example": "Jokes like that perpetuate the idea that girls cannot do maths.",
+      "translation_ru": "закреплять, увековечивать (предрассудок)",
+      "translation_uz": "yashab qolishiga sabab boʻlmoq",
+      "collocations": [
+        "perpetuate a myth",
+        "perpetuate a stereotype",
+        "perpetuate inequality"
+      ],
+      "word_family": [
+        {
+          "word": "perpetual",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "perpetuation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "perpetually",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "stifle",
+      "part_of_speech": "verb",
+      "definition": "To stop something from developing or being expressed.",
+      "example": "A fear of making mistakes can stifle creativity in young designers.",
+      "translation_ru": "подавлять, душить",
+      "translation_uz": "boʻgʻmoq, rivojlanishiga yoʻl bermaslik",
+      "collocations": [
+        "stifle creativity",
+        "stifle a yawn",
+        "stifle debate"
+      ],
+      "word_family": [
+        {
+          "word": "stifling",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "bolster",
+      "part_of_speech": "verb",
+      "definition": "To support something and make it stronger.",
+      "example": "Two good exam results bolstered her confidence before the interview.",
+      "translation_ru": "укреплять, поддерживать",
+      "translation_uz": "mustahkamlamoq, quvvatlamoq",
+      "collocations": [
+        "bolster confidence",
+        "bolster an argument",
+        "bolster support for"
+      ]
+    },
+    {
+      "word": "permeate",
+      "part_of_speech": "verb",
+      "definition": "To spread through every part of something.",
+      "example": "The smell of fresh bread permeated the entire building.",
+      "translation_ru": "пронизывать, пропитывать",
+      "translation_uz": "hamma yoqqa singib ketmoq",
+      "collocations": [
+        "permeate every aspect of",
+        "permeate society",
+        "permeate the air"
+      ],
+      "word_family": [
+        {
+          "word": "permeable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "permeation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "dwindle",
+      "part_of_speech": "verb",
+      "definition": "To become gradually smaller or fewer until almost nothing is left.",
+      "example": "The crowd dwindled as the rain grew heavier.",
+      "translation_ru": "сокращаться, таять",
+      "translation_uz": "kamayib bormoq, tobora ozaymoq",
+      "collocations": [
+        "dwindling numbers",
+        "dwindling supplies",
+        "dwindle to nothing"
+      ],
+      "word_family": [
+        {
+          "word": "dwindling",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "avert",
+      "part_of_speech": "verb",
+      "definition": "To act just in time so that something bad does not happen.",
+      "example": "A quick-thinking driver averted a serious accident near the school.",
+      "translation_ru": "предотвратить, отвести (беду)",
+      "translation_uz": "oldini olib qolmoq, daf qilmoq",
+      "collocations": [
+        "avert a crisis",
+        "avert disaster",
+        "narrowly avert"
+      ]
+    }
+  ]
+}

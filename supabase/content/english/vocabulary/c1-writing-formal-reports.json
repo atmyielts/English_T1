@@ -1,0 +1,293 @@
+{
+  "item": {
+    "title": "Writing Formal Reports",
+    "description": "Describe plans, problems and results in the clear, formal language of workplace and exam reports.",
+    "slug": "c1-writing-formal-reports",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 500,
+    "topic": "reports"
+  },
+  "children": [
+    {
+      "word": "feasible",
+      "part_of_speech": "adjective",
+      "definition": "Possible to do with the time, money and tools you have.",
+      "example": "Building a tunnel under the square is technically feasible but far too expensive.",
+      "translation_ru": "осуществимый",
+      "translation_uz": "amalga oshirsa boʻladigan",
+      "collocations": [
+        "a feasible plan",
+        "economically feasible",
+        "technically feasible"
+      ],
+      "word_family": [
+        {
+          "word": "feasibility",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unfeasible",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "stakeholder",
+      "part_of_speech": "noun",
+      "definition": "A person or group with an interest in the success of a plan or an organisation.",
+      "example": "Drivers, shop owners and residents are all stakeholders in the new parking plan.",
+      "translation_ru": "заинтересованная сторона",
+      "translation_uz": "manfaatdor tomon",
+      "collocations": [
+        "key stakeholders",
+        "consult stakeholders",
+        "a meeting of stakeholders"
+      ],
+      "word_family": [
+        {
+          "word": "stake",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "implement",
+      "part_of_speech": "verb",
+      "definition": "To start using a plan, a system or a decision.",
+      "example": "The school will implement the new timetable in September.",
+      "translation_ru": "внедрять, осуществлять",
+      "translation_uz": "joriy etmoq",
+      "collocations": [
+        "implement a policy",
+        "implement changes",
+        "fully implement"
+      ],
+      "word_family": [
+        {
+          "word": "implementation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "streamline",
+      "part_of_speech": "verb",
+      "definition": "To make a process simpler and faster by removing unnecessary steps.",
+      "example": "We streamlined the application form from nine pages to two.",
+      "translation_ru": "упростить, оптимизировать (процесс)",
+      "translation_uz": "soddalashtirmoq, ixchamlashtirmoq",
+      "collocations": [
+        "streamline a process",
+        "streamline procedures",
+        "streamline operations"
+      ],
+      "word_family": [
+        {
+          "word": "streamlined",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "expenditure",
+      "part_of_speech": "noun",
+      "definition": "The total amount of money that an organisation or a person spends.",
+      "example": "Expenditure on repairs fell by a third after the new pipes were fitted.",
+      "translation_ru": "расходы, затраты",
+      "translation_uz": "xarajatlar, sarf",
+      "collocations": [
+        "public expenditure",
+        "expenditure on",
+        "reduce expenditure"
+      ],
+      "word_family": [
+        {
+          "word": "expend",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "expense",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "shortcoming",
+      "part_of_speech": "noun",
+      "definition": "A fault that makes something or somebody less effective.",
+      "example": "The main shortcoming of the app is that it does not work offline.",
+      "translation_ru": "недостаток, недочёт",
+      "translation_uz": "nuqson, kamchilik",
+      "collocations": [
+        "a serious shortcoming",
+        "despite its shortcomings",
+        "point out the shortcomings"
+      ]
+    },
+    {
+      "word": "preliminary",
+      "part_of_speech": "adjective",
+      "definition": "Happening before the main part and preparing for it.",
+      "example": "Preliminary results suggest that the new lighting saves energy, but testing continues.",
+      "translation_ru": "предварительный",
+      "translation_uz": "dastlabki",
+      "collocations": [
+        "preliminary results",
+        "a preliminary study",
+        "preliminary talks"
+      ]
+    },
+    {
+      "word": "oversee",
+      "part_of_speech": "verb",
+      "definition": "To watch a job or an activity in order to be sure that it is done correctly.",
+      "example": "A senior engineer will oversee the work from start to finish.",
+      "translation_ru": "осуществлять надзор, руководить",
+      "translation_uz": "nazorat qilib turmoq",
+      "collocations": [
+        "oversee a project",
+        "oversee the work",
+        "be appointed to oversee"
+      ],
+      "word_family": [
+        {
+          "word": "oversight",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "overseer",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "appendix",
+      "part_of_speech": "noun",
+      "definition": "A section at the end of a book or a report that gives extra information.",
+      "example": "The full list of questions can be found in the appendix.",
+      "translation_ru": "приложение (к отчёту, книге)",
+      "translation_uz": "ilova",
+      "collocations": [
+        "see the appendix",
+        "in the appendix",
+        "a detailed appendix"
+      ]
+    },
+    {
+      "word": "comply with",
+      "part_of_speech": "verb phrase",
+      "definition": "To do what a rule, a law or a request says you must do.",
+      "example": "All toys sold here must comply with safety standards.",
+      "translation_ru": "соблюдать, соответствовать (требованиям)",
+      "translation_uz": "rioya qilmoq, amal qilmoq",
+      "collocations": [
+        "comply with the rules",
+        "comply with a request",
+        "fail to comply with"
+      ],
+      "word_family": [
+        {
+          "word": "compliance",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "compliant",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "discontinue",
+      "part_of_speech": "verb",
+      "definition": "To stop making or providing something.",
+      "example": "The company discontinued this model in spring, so spare parts are hard to find.",
+      "translation_ru": "прекратить (выпуск)",
+      "translation_uz": "toʻxtatmoq (ishlab chiqarishni)",
+      "collocations": [
+        "discontinue a service",
+        "discontinue production",
+        "a discontinued model"
+      ],
+      "word_family": [
+        {
+          "word": "discontinuation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "discontinued",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "efficiency",
+      "part_of_speech": "noun",
+      "definition": "The quality of working well without wasting time, money or energy.",
+      "example": "Replacing the old boiler improved the efficiency of the whole heating system.",
+      "translation_ru": "эффективность, производительность",
+      "translation_uz": "samaradorlik",
+      "collocations": [
+        "improve efficiency",
+        "energy efficiency",
+        "increase efficiency"
+      ],
+      "word_family": [
+        {
+          "word": "efficient",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "efficiently",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "inefficient",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "benchmark",
+      "part_of_speech": "noun",
+      "definition": "A level of quality that others can be measured against.",
+      "example": "Her speed on this route became the benchmark for every new courier.",
+      "translation_ru": "эталон, ориентир",
+      "translation_uz": "taqqoslash mezoni, etalon",
+      "collocations": [
+        "set a benchmark",
+        "a benchmark for quality",
+        "use as a benchmark"
+      ],
+      "word_family": [
+        {
+          "word": "benchmark",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "remedy",
+      "part_of_speech": "noun",
+      "definition": "A way of putting right a problem.",
+      "example": "There is no quick remedy for a shortage of trained teachers.",
+      "translation_ru": "средство решения, способ исправить",
+      "translation_uz": "chora, yechim",
+      "collocations": [
+        "a simple remedy",
+        "find a remedy",
+        "an effective remedy"
+      ],
+      "word_family": [
+        {
+          "word": "remedy",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "remedial",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "item": {
+    "title": "Joining your ideas",
+    "description": "Give a reason, add an example and join two ideas in one sentence.",
+    "slug": "a2-joining-your-ideas",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 510,
+    "topic": "connecting words"
+  },
+  "children": [
+    {
+      "word": "because",
+      "part_of_speech": "conjunction",
+      "definition": "You use this before the answer to the question \"Why?\".",
+      "example": "I'm tired because I went to bed at two.",
+      "translation_ru": "потому что",
+      "translation_uz": "chunki",
+      "collocations": [
+        "because of the rain",
+        "because it's late",
+        "just because"
+      ]
+    },
+    {
+      "word": "so",
+      "part_of_speech": "conjunction",
+      "definition": "You use this before the result of something.",
+      "example": "My phone was dead, so I couldn't call you.",
+      "translation_ru": "поэтому",
+      "translation_uz": "shuning uchun",
+      "collocations": [
+        "so I went home",
+        "so we stayed at home"
+      ]
+    },
+    {
+      "word": "but",
+      "part_of_speech": "conjunction",
+      "definition": "You use this before something different or surprising.",
+      "example": "The flat is small but very comfortable.",
+      "translation_ru": "но",
+      "translation_uz": "lekin, ammo",
+      "collocations": [
+        "small but nice",
+        "tired but happy"
+      ]
+    },
+    {
+      "word": "or",
+      "part_of_speech": "conjunction",
+      "definition": "You use this between two things when only one is possible.",
+      "example": "Do you want tea or coffee?",
+      "translation_ru": "или",
+      "translation_uz": "yoki",
+      "collocations": [
+        "tea or coffee",
+        "yes or no",
+        "two or three days"
+      ]
+    },
+    {
+      "word": "if",
+      "part_of_speech": "conjunction",
+      "definition": "You use this to talk about something that is possible and what comes after it.",
+      "example": "If it rains tomorrow, we will stay at home.",
+      "translation_ru": "если",
+      "translation_uz": "agar",
+      "collocations": [
+        "if you want",
+        "if possible",
+        "if not"
+      ]
+    },
+    {
+      "word": "also",
+      "part_of_speech": "adverb",
+      "definition": "You use this to add one more thing.",
+      "example": "He plays the guitar, and he also sings very well.",
+      "translation_ru": "также, ещё и",
+      "translation_uz": "ham, shuningdek",
+      "collocations": [
+        "also want",
+        "can also help",
+        "but also"
+      ]
+    },
+    {
+      "word": "for example",
+      "part_of_speech": "phrase",
+      "definition": "You use this before you name one or two things of the same type.",
+      "example": "I like hot countries, for example Egypt and India.",
+      "translation_ru": "например",
+      "translation_uz": "masalan",
+      "collocations": [
+        "for example, my brother",
+        "many sports, for example tennis"
+      ]
+    },
+    {
+      "word": "reason",
+      "part_of_speech": "noun",
+      "definition": "The fact that tells you why something happens.",
+      "example": "The reason I'm late is simple: I missed the bus.",
+      "translation_ru": "причина",
+      "translation_uz": "sabab",
+      "collocations": [
+        "a good reason",
+        "the main reason",
+        "the reason for something"
+      ],
+      "word_family": [
+        {
+          "word": "reasonable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "sure",
+      "part_of_speech": "adjective",
+      "definition": "Knowing that something is right, with no question in your mind.",
+      "example": "I'm sure this is the right house. I was here last week.",
+      "translation_ru": "уверенный",
+      "translation_uz": "ishonchi komil",
+      "collocations": [
+        "are you sure?",
+        "make sure",
+        "not sure"
+      ],
+      "word_family": [
+        {
+          "word": "surely",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "probably",
+      "part_of_speech": "adverb",
+      "definition": "When something is almost certain to happen or be right.",
+      "example": "It's very cloudy. It will probably rain this evening.",
+      "translation_ru": "вероятно, скорее всего",
+      "translation_uz": "katta ehtimol bilan, ehtimol",
+      "collocations": [
+        "probably late",
+        "will probably come",
+        "probably not"
+      ],
+      "word_family": [
+        {
+          "word": "probable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "probability",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "wrong",
+      "part_of_speech": "adjective",
+      "definition": "Not correct.",
+      "example": "You have the wrong number. There is no Kamol here.",
+      "translation_ru": "неправильный, не тот",
+      "translation_uz": "notoʻgʻri",
+      "collocations": [
+        "the wrong answer",
+        "the wrong number",
+        "go the wrong way"
+      ],
+      "word_family": [
+        {
+          "word": "wrongly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "opinion",
+      "part_of_speech": "noun",
+      "definition": "What you think about something.",
+      "example": "In my opinion, books are better than films.",
+      "translation_ru": "мнение",
+      "translation_uz": "fikr (shaxsiy fikr)",
+      "collocations": [
+        "in my opinion",
+        "have an opinion",
+        "ask someone's opinion"
+      ]
+    },
+    {
+      "word": "different",
+      "part_of_speech": "adjective",
+      "definition": "Not the same.",
+      "example": "My twin sisters look the same, but their voices are different.",
+      "translation_ru": "разный, другой",
+      "translation_uz": "boshqacha, har xil",
+      "collocations": [
+        "a different colour",
+        "different from",
+        "very different"
+      ],
+      "word_family": [
+        {
+          "word": "difference",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "differently",
+          "part_of_speech": "adverb"
+        }
+      ]
+    }
+  ]
+}

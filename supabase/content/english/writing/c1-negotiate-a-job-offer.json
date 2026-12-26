@@ -1,0 +1,88 @@
+{
+  "item": {
+    "slug": "c1-negotiate-a-job-offer",
+    "title": "Reply to a Job Offer and Negotiate",
+    "level": "C1",
+    "prompt_text": "A software company has offered you a job as a project coordinator. The HR manager, Ms Petrenko, has written that the salary is 9 million so'm a month, the start date is 1 September, and all work is done in the office. You want the job, but you have three years of experience and a professional certificate and hoped for 11 million. Your present contract requires a month's notice, so you cannot start before 15 September. You would also like to work from home one day a week. Reply to Ms Petrenko. Show that you want the job, make your requests with reasons, show where you can be flexible, and leave the door open.",
+    "genre": "professional email",
+    "audience": "Ms Petrenko, the HR manager of a software company",
+    "target_grammar": "Diplomatic requests: I was hoping, would there be any room for…; conditionals",
+    "target_structure": "Thanks and enthusiasm → main request with reasons → practical points → flexibility → next step",
+    "target_vocabulary": [
+      "offer",
+      "salary",
+      "notice period",
+      "flexible",
+      "certificate",
+      "reflect",
+      "in light of",
+      "would there be room",
+      "reach an agreement"
+    ],
+    "expected_length_min": 210,
+    "expected_length_max": 270,
+    "checklist": [
+      {
+        "point": "Thank her and show that you want the job",
+        "keywords": [
+          "thank you",
+          "delighted",
+          "pleased",
+          "look forward to",
+          "excited"
+        ]
+      },
+      {
+        "point": "Ask for a higher salary and justify it",
+        "keywords": [
+          "11 million",
+          "higher salary",
+          "closer to",
+          "increase"
+        ]
+      },
+      {
+        "point": "Explain the start date",
+        "keywords": [
+          "15 september",
+          "notice"
+        ]
+      },
+      {
+        "point": "Ask about working from home",
+        "keywords": [
+          "from home",
+          "remotely"
+        ]
+      },
+      {
+        "point": "Show where you can be flexible",
+        "keywords": [
+          "flexible",
+          "open to",
+          "alternatively",
+          "if that is not possible",
+          "after three months",
+          "understand if",
+          "happy to"
+        ]
+      },
+      {
+        "point": "Suggest how to move forward",
+        "keywords": [
+          "call",
+          "speak",
+          "discuss",
+          "let me know",
+          "meet",
+          "confirm"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 404
+  },
+  "children": []
+}

@@ -1,0 +1,226 @@
+{
+  "item": {
+    "title": "People around me",
+    "description": "Talk about the people you know: who they are and what they are like.",
+    "slug": "a1-people-around-me",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 480,
+    "topic": "people"
+  },
+  "children": [
+    {
+      "word": "person",
+      "part_of_speech": "noun",
+      "definition": "One man, woman or child.",
+      "example": "One ticket is for one person, so we need four tickets.",
+      "translation_ru": "человек",
+      "translation_uz": "odam, kishi",
+      "collocations": [
+        "a young person",
+        "one person",
+        "a nice person"
+      ],
+      "word_family": [
+        {
+          "word": "people",
+          "part_of_speech": "plural noun"
+        },
+        {
+          "word": "personal",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "man",
+      "part_of_speech": "noun",
+      "definition": "Your father or your grandfather is an example of this.",
+      "example": "The man in the grey suit is my father.",
+      "translation_ru": "мужчина",
+      "translation_uz": "erkak",
+      "collocations": [
+        "a tall man",
+        "an old man",
+        "a young man"
+      ],
+      "word_family": [
+        {
+          "word": "men",
+          "part_of_speech": "plural noun"
+        }
+      ]
+    },
+    {
+      "word": "woman",
+      "part_of_speech": "noun",
+      "definition": "Your mother or your grandmother is an example of this.",
+      "example": "The woman at the bank is my friend's mother.",
+      "translation_ru": "женщина",
+      "translation_uz": "ayol",
+      "collocations": [
+        "a young woman",
+        "an old woman",
+        "a woman doctor"
+      ],
+      "word_family": [
+        {
+          "word": "women",
+          "part_of_speech": "plural noun"
+        }
+      ]
+    },
+    {
+      "word": "boy",
+      "part_of_speech": "noun",
+      "definition": "A child who becomes a man when he grows.",
+      "example": "Their new baby is a boy. His name is Amir.",
+      "translation_ru": "мальчик",
+      "translation_uz": "oʻgʻil bola",
+      "collocations": [
+        "a little boy",
+        "a school for boys",
+        "a ten-year-old boy"
+      ]
+    },
+    {
+      "word": "girl",
+      "part_of_speech": "noun",
+      "definition": "A child who becomes a woman when she grows.",
+      "example": "The girl in this photo is my little sister.",
+      "translation_ru": "девочка",
+      "translation_uz": "qiz bola",
+      "collocations": [
+        "a little girl",
+        "a teenage girl",
+        "boys and girls"
+      ]
+    },
+    {
+      "word": "baby",
+      "part_of_speech": "noun",
+      "definition": "A very little child who can't walk or talk.",
+      "example": "The baby is only two months old.",
+      "translation_ru": "младенец, малыш",
+      "translation_uz": "chaqaloq",
+      "collocations": [
+        "a new baby",
+        "a baby boy",
+        "the baby is sleeping"
+      ]
+    },
+    {
+      "word": "friend",
+      "part_of_speech": "noun",
+      "definition": "Someone you know well and like to spend time with.",
+      "example": "Aziz is my best friend. We play chess after school.",
+      "translation_ru": "друг, подруга",
+      "translation_uz": "doʻst, dugona",
+      "collocations": [
+        "my best friend",
+        "an old friend",
+        "make a friend"
+      ],
+      "word_family": [
+        {
+          "word": "friendly",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "friendship",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "neighbour",
+      "part_of_speech": "noun",
+      "definition": "Someone who lives next to your home.",
+      "example": "Our neighbour lives at number 14, and we live at number 12.",
+      "translation_ru": "сосед, соседка",
+      "translation_uz": "qoʻshni",
+      "collocations": [
+        "a good neighbour",
+        "my next-door neighbour",
+        "a new neighbour"
+      ],
+      "word_family": [
+        {
+          "word": "neighbourhood",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "young",
+      "part_of_speech": "adjective",
+      "definition": "Only a few years old; not old.",
+      "example": "She is too young for school. She is only four.",
+      "translation_ru": "молодой, маленький (о ребёнке)",
+      "translation_uz": "yosh",
+      "collocations": [
+        "young people",
+        "a young child",
+        "too young"
+      ]
+    },
+    {
+      "word": "tall",
+      "part_of_speech": "adjective",
+      "definition": "Like a basketball player: two metres from head to feet, for example.",
+      "example": "My brother is very tall. He is 1 metre 92.",
+      "translation_ru": "высокий",
+      "translation_uz": "baland boʻyli",
+      "collocations": [
+        "a tall man",
+        "tall and thin",
+        "how tall are you?"
+      ]
+    },
+    {
+      "word": "kind",
+      "part_of_speech": "adjective",
+      "definition": "Good to other people and ready to help them.",
+      "example": "The nurse is very kind. She always helps the old people.",
+      "translation_ru": "добрый",
+      "translation_uz": "mehribon",
+      "collocations": [
+        "a kind person",
+        "kind to children",
+        "very kind of you"
+      ],
+      "word_family": [
+        {
+          "word": "kindness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "clever",
+      "part_of_speech": "adjective",
+      "definition": "Quick to learn and understand things.",
+      "example": "Laylo is very clever. She learns new words in one minute.",
+      "translation_ru": "умный",
+      "translation_uz": "aqlli",
+      "collocations": [
+        "a clever student",
+        "a clever idea",
+        "clever with numbers"
+      ]
+    },
+    {
+      "word": "hair",
+      "part_of_speech": "noun",
+      "definition": "It grows on your head, and you brush it every day.",
+      "example": "She has long black hair and brown eyes.",
+      "translation_ru": "волосы",
+      "translation_uz": "soch",
+      "collocations": [
+        "long hair",
+        "short hair",
+        "wash your hair"
+      ]
+    }
+  ]
+}
