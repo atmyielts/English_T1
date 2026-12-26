@@ -25,7 +25,7 @@
     {
       "title": "Read Malika's invitation",
       "instructions": "Read Malika's message. Then answer the questions.",
-      "prompt_text": "Malika: Hi! Can you come to dinner at my house on Saturday? My mum is making plov! Dinner is at 7 pm. My dad can meet you at the bus stop.",
+      "prompt_text": "Malika: Hi! Can you come to dinner at my house on Saturday? My mum is making plov! Dinner is at 7 pm. Our house is near the bus stop.",
       "estimated_minutes": 2,
       "target_skill_key": "reading.detail",
       "kind": "read",

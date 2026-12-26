@@ -187,7 +187,7 @@
     {
       "kind": "speak",
       "title": "Call Farhod",
-      "instructions": "Say who you are and say something nice about the baby. Tell him what will happen with the money. Then talk about the book: do you want it back, or can he keep it?",
+      "instructions": "The company has answered: you pay the 16.50 euros for the trip, and nobody has to pay the fee. Say who you are and say something nice about the baby. Tell Farhod what the company says, and how you would like to share the price. Then talk about the book: do you want it back, or can he keep it?",
       "prompt_text": "Farhod: Hello? Sorry, I have to speak quietly. Somebody very small has just fallen asleep on my arm.",
       "estimated_minutes": 3,
       "min_words": 28,

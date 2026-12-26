@@ -130,7 +130,7 @@
       "kind": "reply",
       "title": "Send the sorting plan to volunteers",
       "prompt_text": "Volunteer: We’re collecting on Tuesday. Can you tell us what goes where?",
-      "instructions": "Write a practical note. Say which coats go to the school, what is still on hold and why, and what goes to the repair class. Say what must be written on the damaged pieces. The theatre can store things for two more weeks, so say what happens if nobody has taken the set by then.",
+      "instructions": "Write a practical note. Say which coats go to the school, what is still on hold and why, and what goes to the repair class. The repair class wants to know what is wrong with each piece, so ask the volunteers to write it on a label. The theatre can store things for two more weeks, so say what happens if nobody has taken the set by then.",
       "goal": "The volunteers can sort everything on Tuesday without giving away the set or a damaged coat by mistake.",
       "estimated_minutes": 14,
       "min_words": 60,

@@ -29,7 +29,7 @@
       "title": "Read what has come in since yesterday",
       "instructions": "Everybody is trying to help you, but not every suggestion is a good one. Look for the one that would get you into trouble later.",
       "estimated_minutes": 5,
-      "prompt_text": "RANGER’S NOTICE\nThe lake path is closed until the end of June. Cranes give up their nest if people come closer than about 300 metres, and they may not try again this year. No exceptions, not even for staff.\n\nIDA SOMMER, ARTIST\nI’m sad, but the birds were there first. I’d be happy to teach in the old orchard. The light under the trees is lovely in the afternoon, and there’s plenty to paint. But please write to people honestly. I won’t stand under an apple tree and pretend that it’s a lake.\n\nBEN, YOUR COLLEAGUE\nCan’t we just say “near the lake”? The orchard is only 900 metres away, so it’s true, sort of. If we write “no lake”, half of them will want their money back. That’s up to 540 euros! And once they’re here, they’ll love it.\n\nFRONT DESK\nTwo of the twelve called this morning. One of them is travelling for three hours because of the lake. The other one only wants to learn how to paint light and doesn’t mind where.\n\nMR HOLM, PARTICIPANT\nI heard about the birds. I’ve been painting that lake every May for twenty years, and this time it’s important: my wife and I met there, and the picture is for our anniversary in June. I know a way behind the boathouse. I’m seventy, I’m quiet, and I’d be alone. Nobody would ever know. You could just forget to lock the little gate.",
+      "prompt_text": "RANGER’S NOTICE\nThe lake path is closed until the end of June. Cranes give up their nest if people come closer than about 300 metres, and they may not try again this year. No exceptions, not even for staff.\n\nIDA SOMMER, ARTIST\nI’m sad, but the birds were there first. I’d be happy to teach in the old orchard. The light under the trees is lovely in the afternoon, and there’s plenty to paint. But please write to people honestly. I won’t stand under an apple tree and pretend that it’s a lake.\n\nBEN, YOUR COLLEAGUE\nCan’t we just say “near the lake”? The orchard is only 900 metres away, so it’s true, sort of. If we write “no lake”, half of them will want their money back. That’s six people, and 540 euros! And once they’re here, they’ll love it.\n\nFRONT DESK\nTwo of the twelve called this morning. One of them is travelling for three hours because of the lake. The other one only wants to learn how to paint light and doesn’t mind where.\n\nMR HOLM, PARTICIPANT\nI heard about the birds. I’ve been painting that lake every May for twenty years, and this time it’s important: my wife and I met there, and the picture is for our anniversary in June. I know a way behind the boathouse. I’m seventy, I’m quiet, and I’d be alone. Nobody would ever know. You could just forget to lock the little gate.",
       "questions": [
         {
           "prompt": "Why did the ranger close the whole path at once?",
@@ -59,7 +59,7 @@
             "90 euros"
           ],
           "answer_index": 2,
-          "explanation": "Ben says that half of them, so six people, might want their money back, and that would be 540 euros. 540 divided by six is 90."
+          "explanation": "Ben says that if six people want their money back, that’s 540 euros. 540 divided by six is 90."
         },
         {
           "prompt": "Which of Mr Holm’s arguments misses the point?",

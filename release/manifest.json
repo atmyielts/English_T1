@@ -1,33 +1,46 @@
 {
   "schemaVersion": 1,
-  "releaseId": "marra-first-topic",
+  "releaseId": "content-round-two",
   "status": "code_ready",
   "backwardCompatible": true,
   "frontends": [
-    "admission"
+    "english-hub",
+    "noeos",
+    "toefl-ibt-simulator"
   ],
-  "migrations": [],
+  "migrations": [
+    "20270102100000_ielts_playbook_modules.sql",
+    "20270103100000_more_english_lessons.sql",
+    "20270103110000_correct_english_lessons.sql",
+    "20270103120000_sat_science_score.sql"
+  ],
   "edgeFunctions": [
-    "admission"
+    "company"
   ],
   "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
-    "function:admission",
     "pages",
-    "verify:marra-closed"
+    "migration:20270102100000_ielts_playbook_modules.sql",
+    "migration:20270103100000_more_english_lessons.sql",
+    "migration:20270103110000_correct_english_lessons.sql",
+    "migration:20270103120000_sat_science_score.sql",
+    "function:company",
+    "verify:content-live"
   ],
   "manualFollowUps": [
-    "supabase functions deploy admission --project-ref bbjawctnqrufvnesdsel. The service stays switched off (ADMISSION_ENABLED is not set).",
-    "The 45 questions are drafts: a Maths teacher approves each one in Assessment Cloud before learners see any."
+    "supabase db push --linked, from an isolated copy that holds only these four new migrations: nine payment migrations (202610101620 to 740) are deliberately still pending and must stay out.",
+    "supabase functions deploy company --project-ref bbjawctnqrufvnesdsel, after comparing the live version with main."
   ],
   "verification": [
-    "admission.schood.online shows the name Marra.",
-    "The admission function still answers 503 not_enabled."
+    "180 reading lessons, 175 grammar units and 133 immersion missions are published, and the correction step reports 265 corrected, 0 left alone.",
+    "A new grammar unit shows its rule in paragraphs, and an intensive C1 lesson shows its new introduction.",
+    "The IELTS Playbook shows its new sections with self-checks, and the SAT Playbook shows the science score paragraph.",
+    "A Company English track lists 16 lessons; Noeos shows the longer JavaScript, Turkish, Korean and German subjects."
   ],
   "rollback": {
-    "frontend": "Roll schood-admission back to the previous deployment.",
-    "backend": "Redeploy admission from the previous main commit; no data changes."
+    "frontend": "Roll schood-english, schood-noeos and schood-toefl back to the previous deployment in Cloudflare Pages.",
+    "backend": "Corrected lessons: run scripts/english-content/undo/20270103110000_correct_english_lessons.sql, which restores the saved originals. New lessons: set status to archived for the slugs in 20270103100000 (no learner work is lost). IELTS Playbook and SAT Playbook: run the UNDO block at the top of each migration. Company English: redeploy company from the previous main commit."
   }
 }

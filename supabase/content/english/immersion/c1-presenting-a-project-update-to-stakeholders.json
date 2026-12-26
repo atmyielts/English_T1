@@ -58,7 +58,7 @@
           "prompt": "What is the downside of option 2, according to the lead?",
           "options": [
             "Patients would see nothing on the promised date",
-            "It costs more licences",
+            "It needs more licences",
             "It increases the workload for support"
           ],
           "answer_index": 2,

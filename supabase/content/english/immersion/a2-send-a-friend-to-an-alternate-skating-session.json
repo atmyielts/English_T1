@@ -156,7 +156,7 @@
       "title": "Read the group chat again",
       "instructions": "Ten minutes later Rustam writes to everybody. Read the answers. Who else has a secret?",
       "estimated_minutes": 3,
-      "prompt_text": "Rustam: OK, listen. I can’t skate. I’ve never tried it. I’m sorry.\nBek: WHAT? And your silver cup?\nRustam: It’s my cousin’s cup. He got it for swimming.\nLena: Oh, thank you, Rustam! I can’t skate either! You all sounded so good, and I was afraid to say it.\nBek: So I’m the only one? I learned it when I was four. My grandfather made ice in our garden every winter.\nLena: You had ice in your GARDEN?\nBek: OK, no Fast Ice. We’ll all go to First Steps. I want to see Rustam with a penguin.\nLena: Two penguins, please!",
+      "prompt_text": "Rustam: OK, listen. I can’t skate. I’ve never tried it. I’m sorry.\nBek: WHAT? And your silver cup?\nRustam: It’s my cousin’s cup. He got it for swimming.\nLena: Oh, thank you, Rustam! I can’t skate either! You all sounded so good, and I was afraid to say it.\nBek: So I’m the only one? I learned when I was four. My grandfather made ice in our garden every winter.\nLena: You had ice in your GARDEN?\nBek: OK, no Fast Ice. We’ll all go to First Steps. I want to see Rustam with a penguin.\nLena: Two penguins, please!",
       "questions": [
         {
           "prompt": "What is true about the silver cup?",
