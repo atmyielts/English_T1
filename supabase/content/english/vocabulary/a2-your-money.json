@@ -1,0 +1,238 @@
+{
+  "item": {
+    "title": "Your money",
+    "description": "Talk about what things cost, how you save and where your money goes.",
+    "slug": "a2-your-money",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 480,
+    "topic": "money"
+  },
+  "children": [
+    {
+      "word": "spend",
+      "part_of_speech": "verb",
+      "definition": "To use your money to buy things.",
+      "example": "I spend too much money on coffee every week.",
+      "translation_ru": "тратить",
+      "translation_uz": "sarflamoq",
+      "collocations": [
+        "spend money on clothes",
+        "spend too much",
+        "spend a lot"
+      ],
+      "word_family": [
+        {
+          "word": "spending",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "save",
+      "part_of_speech": "verb",
+      "definition": "To keep your money and not use it now.",
+      "example": "I want to save some money every month for a new laptop.",
+      "translation_ru": "копить, откладывать",
+      "translation_uz": "(pul) yigʻmoq, tejamoq",
+      "collocations": [
+        "save money",
+        "save for a holiday",
+        "save a little every month"
+      ],
+      "word_family": [
+        {
+          "word": "savings",
+          "part_of_speech": "plural noun"
+        }
+      ]
+    },
+    {
+      "word": "earn",
+      "part_of_speech": "verb",
+      "definition": "To get money for the work you do.",
+      "example": "They pay me well: I earn eight million soums a month.",
+      "translation_ru": "зарабатывать",
+      "translation_uz": "(pul) ishlab topmoq",
+      "collocations": [
+        "earn money",
+        "earn a lot",
+        "earn a good salary"
+      ],
+      "word_family": [
+        {
+          "word": "earnings",
+          "part_of_speech": "plural noun"
+        }
+      ]
+    },
+    {
+      "word": "cost",
+      "part_of_speech": "verb",
+      "definition": "To have a price of a certain amount.",
+      "example": "These trainers cost 900,000 soums. That's too expensive!",
+      "translation_ru": "стоить",
+      "translation_uz": "turmoq (narx haqida)",
+      "collocations": [
+        "cost a lot",
+        "cost nothing",
+        "how much does it cost?"
+      ],
+      "word_family": [
+        {
+          "word": "cost",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "costly",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "cash machine",
+      "part_of_speech": "noun",
+      "definition": "It is in the wall of a bank, and you use a card to get your money from it.",
+      "example": "I have no cash. Is there a cash machine near here?",
+      "translation_ru": "банкомат",
+      "translation_uz": "bankomat",
+      "collocations": [
+        "find a cash machine",
+        "use a cash machine",
+        "a cash machine near here"
+      ]
+    },
+    {
+      "word": "credit card",
+      "part_of_speech": "noun",
+      "definition": "A small piece of plastic from a bank that you use to pay in shops.",
+      "example": "You can pay by credit card or with cash.",
+      "translation_ru": "кредитная карта",
+      "translation_uz": "kredit karta",
+      "collocations": [
+        "pay by credit card",
+        "a credit card number",
+        "use a credit card"
+      ]
+    },
+    {
+      "word": "free",
+      "part_of_speech": "adjective",
+      "definition": "You don't have to pay for it.",
+      "example": "The museum is free on Sundays, so you don't need a ticket.",
+      "translation_ru": "бесплатный",
+      "translation_uz": "bepul, tekin",
+      "collocations": [
+        "free Wi-Fi",
+        "a free lesson",
+        "free for children"
+      ]
+    },
+    {
+      "word": "rich",
+      "part_of_speech": "adjective",
+      "definition": "Having a lot of money.",
+      "example": "He is so rich that he has four houses and a plane.",
+      "translation_ru": "богатый",
+      "translation_uz": "boy",
+      "collocations": [
+        "a rich family",
+        "rich and famous",
+        "get rich"
+      ],
+      "word_family": [
+        {
+          "word": "riches",
+          "part_of_speech": "plural noun"
+        }
+      ]
+    },
+    {
+      "word": "poor",
+      "part_of_speech": "adjective",
+      "definition": "Having very little money.",
+      "example": "Her family was poor, and they couldn't buy new shoes.",
+      "translation_ru": "бедный",
+      "translation_uz": "kambagʻal",
+      "collocations": [
+        "a poor family",
+        "poor people",
+        "a poor country"
+      ],
+      "word_family": [
+        {
+          "word": "poverty",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "sale",
+      "part_of_speech": "noun",
+      "definition": "A time when a shop has lower prices than before.",
+      "example": "I got this coat for half price in the winter sale.",
+      "translation_ru": "распродажа",
+      "translation_uz": "chegirmali savdo",
+      "collocations": [
+        "a winter sale",
+        "in the sale",
+        "have a sale"
+      ],
+      "word_family": [
+        {
+          "word": "sell",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "total",
+      "part_of_speech": "noun",
+      "definition": "The number you get when you put all the numbers together.",
+      "example": "The coffee is 20,000 and the cake is 30,000, so the total is 50,000.",
+      "translation_ru": "итог, общая сумма",
+      "translation_uz": "jami summa",
+      "collocations": [
+        "the total is",
+        "in total",
+        "a total of ten"
+      ],
+      "word_family": [
+        {
+          "word": "total",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "totally",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "pay back",
+      "part_of_speech": "phrasal verb",
+      "definition": "To return money to the person who gave it to you.",
+      "example": "He promised to pay back all the money on Friday.",
+      "translation_ru": "вернуть деньги, отдать долг",
+      "translation_uz": "qarzini qaytarmoq",
+      "collocations": [
+        "pay back the money",
+        "pay back a friend",
+        "pay back everything"
+      ]
+    },
+    {
+      "word": "pocket money",
+      "part_of_speech": "noun",
+      "definition": "A small amount that parents give their children every week.",
+      "example": "My parents give me pocket money every Monday.",
+      "translation_ru": "карманные деньги",
+      "translation_uz": "choʻntak puli",
+      "collocations": [
+        "get pocket money",
+        "weekly pocket money",
+        "save your pocket money"
+      ]
+    }
+  ]
+}

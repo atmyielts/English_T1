@@ -1,0 +1,213 @@
+{
+  "item": {
+    "title": "Hours and seasons",
+    "description": "Talk about the parts of the day, the week and the year.",
+    "slug": "a1-hours-and-seasons",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 510,
+    "topic": "time"
+  },
+  "children": [
+    {
+      "word": "minute",
+      "part_of_speech": "noun",
+      "definition": "Sixty seconds.",
+      "example": "Wait one minute, please. I'm putting on my shoes.",
+      "translation_ru": "минута",
+      "translation_uz": "daqiqa",
+      "collocations": [
+        "five minutes",
+        "wait a minute",
+        "ten minutes late"
+      ]
+    },
+    {
+      "word": "hour",
+      "part_of_speech": "noun",
+      "definition": "Sixty minutes.",
+      "example": "The film is two hours long.",
+      "translation_ru": "час",
+      "translation_uz": "soat",
+      "collocations": [
+        "half an hour",
+        "two hours",
+        "an hour later"
+      ]
+    },
+    {
+      "word": "morning",
+      "part_of_speech": "noun",
+      "definition": "The first part of the day, when you have breakfast.",
+      "example": "I have breakfast at seven in the morning.",
+      "translation_ru": "утро",
+      "translation_uz": "ertalab, tong",
+      "collocations": [
+        "in the morning",
+        "this morning",
+        "every morning"
+      ]
+    },
+    {
+      "word": "afternoon",
+      "part_of_speech": "noun",
+      "definition": "The part of the day after lunch.",
+      "example": "My lessons finish at two in the afternoon.",
+      "translation_ru": "вторая половина дня",
+      "translation_uz": "tushdan keyin, tushdan keyingi vaqt",
+      "collocations": [
+        "in the afternoon",
+        "this afternoon",
+        "on Friday afternoon"
+      ]
+    },
+    {
+      "word": "evening",
+      "part_of_speech": "noun",
+      "definition": "The part of the day when people have dinner.",
+      "example": "We have dinner together at seven in the evening.",
+      "translation_ru": "вечер",
+      "translation_uz": "kechqurun, oqshom",
+      "collocations": [
+        "in the evening",
+        "this evening",
+        "every evening"
+      ]
+    },
+    {
+      "word": "night",
+      "part_of_speech": "noun",
+      "definition": "The time when it is dark and people sleep.",
+      "example": "I can see the moon from my bed at night.",
+      "translation_ru": "ночь",
+      "translation_uz": "tun",
+      "collocations": [
+        "at night",
+        "late at night",
+        "all night"
+      ]
+    },
+    {
+      "word": "week",
+      "part_of_speech": "noun",
+      "definition": "Seven days.",
+      "example": "There are five school days in a week.",
+      "translation_ru": "неделя",
+      "translation_uz": "hafta",
+      "collocations": [
+        "this week",
+        "next week",
+        "twice a week"
+      ],
+      "word_family": [
+        {
+          "word": "weekly",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "month",
+      "part_of_speech": "noun",
+      "definition": "January or May, for example; about thirty days.",
+      "example": "May is my favourite month because it is warm.",
+      "translation_ru": "месяц",
+      "translation_uz": "oy",
+      "collocations": [
+        "this month",
+        "next month",
+        "last month"
+      ],
+      "word_family": [
+        {
+          "word": "monthly",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "year",
+      "part_of_speech": "noun",
+      "definition": "Twelve months.",
+      "example": "There are 365 days in a year.",
+      "translation_ru": "год",
+      "translation_uz": "yil",
+      "collocations": [
+        "this year",
+        "last year",
+        "a new year"
+      ],
+      "word_family": [
+        {
+          "word": "yearly",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "spring",
+      "part_of_speech": "noun",
+      "definition": "The time when the first flowers come, after the cold months.",
+      "example": "In spring, the first flowers open and birds come back.",
+      "translation_ru": "весна",
+      "translation_uz": "bahor",
+      "collocations": [
+        "in spring",
+        "spring flowers",
+        "a warm spring"
+      ]
+    },
+    {
+      "word": "summer",
+      "part_of_speech": "noun",
+      "definition": "The hottest time, when schools are closed.",
+      "example": "In summer, we swim in the river because it is so hot.",
+      "translation_ru": "лето",
+      "translation_uz": "yoz",
+      "collocations": [
+        "in summer",
+        "summer holidays",
+        "a hot summer"
+      ]
+    },
+    {
+      "word": "autumn",
+      "part_of_speech": "noun",
+      "definition": "The time when leaves fall and school starts again.",
+      "example": "In autumn, the leaves turn yellow and fall from the trees.",
+      "translation_ru": "осень",
+      "translation_uz": "kuz",
+      "collocations": [
+        "in autumn",
+        "autumn leaves",
+        "a rainy autumn"
+      ]
+    },
+    {
+      "word": "winter",
+      "part_of_speech": "noun",
+      "definition": "The coldest time, often with snow.",
+      "example": "In winter, I wear a warm coat because it is very cold.",
+      "translation_ru": "зима",
+      "translation_uz": "qish",
+      "collocations": [
+        "in winter",
+        "a cold winter",
+        "winter clothes"
+      ]
+    },
+    {
+      "word": "birthday",
+      "part_of_speech": "noun",
+      "definition": "The day when you become one year older.",
+      "example": "Today is her birthday. She is ten years old now.",
+      "translation_ru": "день рождения",
+      "translation_uz": "tugʻilgan kun",
+      "collocations": [
+        "a birthday cake",
+        "a birthday party",
+        "happy birthday"
+      ]
+    }
+  ]
+}

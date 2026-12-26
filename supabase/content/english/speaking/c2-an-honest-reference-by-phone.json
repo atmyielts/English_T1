@@ -1,0 +1,83 @@
+{
+  "item": {
+    "slug": "c2-an-honest-reference-by-phone",
+    "title": "Give an Honest Reference by Phone",
+    "level": "C2",
+    "prompt_text": "A company rings you about Kamron, who used to work for you and has applied for a job managing people. He was brilliant at the technical work and poor at handling his team, though he improved. The caller asks: 'So, would you recommend him?' Give a reference that is fair to both sides. Be specific about his strengths, honest about the problem, clear about what you can't know, and answer the question.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 160,
+    "target_grammar": "calibrated evaluation: I wouldn't go so far as to…, that said, to the best of my knowledge; reported evidence vs opinion",
+    "fluency_objective": "Keep facts and judgements apart. Say what you saw, then what you make of it, and flag each move.",
+    "pronunciation_objective": "Avoid a meaningful pause before the difficult part. In a reference, silence is heard as a warning.",
+    "target_vocabulary": [
+      "in all fairness",
+      "second to none",
+      "I wouldn't go so far as to",
+      "I'd be doing you a disservice",
+      "on his own initiative",
+      "to the best of my knowledge",
+      "with the right support"
+    ],
+    "cues": [
+      {
+        "text": "his strengths, with evidence",
+        "keywords": [
+          "second to none",
+          "brilliant",
+          "found the",
+          "strength",
+          "initiative",
+          "excellent",
+          "as an engineer"
+        ]
+      },
+      {
+        "text": "the problem, honestly",
+        "keywords": [
+          "disservice",
+          "asked to be moved",
+          "problem",
+          "struggled",
+          "mistake",
+          "found it difficult",
+          "weakness"
+        ]
+      },
+      {
+        "text": "how he changed",
+        "keywords": [
+          "began",
+          "improved",
+          "stopped",
+          "by the end of",
+          "since then",
+          "worked on"
+        ]
+      },
+      {
+        "text": "what you can't know",
+        "keywords": [
+          "to the best of my knowledge",
+          "can't tell you",
+          "you'd have to ask",
+          "i can't speak",
+          "i don't know"
+        ]
+      },
+      {
+        "text": "a clear answer to the question",
+        "keywords": [
+          "would i recommend",
+          "i'd recommend",
+          "without hesitation",
+          "i would recommend"
+        ]
+      }
+    ],
+    "model_opening": "Yes, of course, he told me you might ring, and I should say that everything I'm about to tell you I've also said to him.",
+    "model_answer": "Yes, of course, he told me you might ring, and I should say that everything I'm about to tell you I've also said to him. That seems only right. Let me begin with what I can speak about with complete confidence. As an engineer, Kamron's second to none. In his second year with us, our payment system failed on the last working day of December, and he found the fault in about ninety minutes after two outside specialists had spent a day on it. Then, on his own initiative, he wrote up what had happened in language that our sales people could follow. I've still got that document, and we use it for training. Now, you're hiring somebody to manage people, and I'd be doing you a disservice if I stopped there. We made him a team leader when he was twenty-six, probably a year too early, and that was my decision, not his. In the first six months, two people asked to be moved. He wasn't unkind. He'd see a mistake in someone's work and simply fix it, overnight, without a word, and they'd come in to find that their work had been replaced. He honestly thought he was being helpful. When I explained how it felt from the other side, he was mortified, and what he did about it impressed me. He stopped correcting things and began sitting down with people, and by the end of the year one of the two had asked to come back. I wouldn't go so far as to say it comes naturally to him, even now. When he's under pressure, I'd expect the old habit to show. In all fairness, though, he left us three years ago, and to the best of my knowledge he's been leading a small group since then. You'd have to ask them about that, I can't tell you. So, would I recommend him? For this job, with four people and somebody senior he can talk to every week, yes, and without hesitation. With the right support, I think he'll be good. If you were planning to give him thirty people and leave him to it, I'd say not yet. And if I were you, I'd ask him about the overnight corrections. How he answers will tell you more than I can.",
+    "sort_order": 527
+  },
+  "children": []
+}

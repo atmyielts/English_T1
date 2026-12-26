@@ -1,0 +1,81 @@
+{
+  "item": {
+    "slug": "a2-my-first-day-at-work",
+    "title": "My First Day at Work",
+    "level": "A2",
+    "prompt_text": "A website called ‘First Jobs’ publishes true stories for teenagers who want to work. Write about your first day in a job. It can be a paid job, work in your family's business or practice for your studies. Say what the job was, say what you did that day, describe one mistake or difficult moment, and say how you felt at the end.",
+    "genre": "personal story",
+    "audience": "Teenagers who are looking for a first job",
+    "target_grammar": "Past simple; had to; because and so",
+    "target_structure": "The job + the first hours + a mistake + the end of the day",
+    "target_vocabulary": [
+      "shop",
+      "customer",
+      "nervous",
+      "mistake",
+      "boss",
+      "had to",
+      "tired",
+      "proud"
+    ],
+    "expected_length_min": 75,
+    "expected_length_max": 110,
+    "checklist": [
+      {
+        "point": "Say what the job was",
+        "keywords": [
+          "shop",
+          "cafe",
+          "café",
+          "restaurant",
+          "office",
+          "worked in",
+          "worked as",
+          "job",
+          "bakery",
+          "market",
+          "farm"
+        ]
+      },
+      {
+        "point": "Say what you did that day",
+        "keywords": [
+          "had to",
+          "i cleaned",
+          "i helped",
+          "i carried",
+          "customers",
+          "i made",
+          "i sold",
+          "my boss"
+        ]
+      },
+      {
+        "point": "Describe a mistake or a difficult moment",
+        "keywords": [
+          "mistake",
+          "wrong",
+          "difficult",
+          "forgot",
+          "dropped",
+          "problem"
+        ]
+      },
+      {
+        "point": "Say how you felt at the end",
+        "keywords": [
+          "tired",
+          "happy",
+          "proud",
+          "felt",
+          "at the end"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 398
+  },
+  "children": []
+}

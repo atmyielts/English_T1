@@ -1,0 +1,285 @@
+{
+  "item": {
+    "title": "Verbs of Thought and Argument",
+    "description": "Report how writers think, argue, agree and explain with the verbs used in serious criticism.",
+    "slug": "c2-verbs-of-thought-and-argument",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 460,
+    "topic": "thinking and arguing"
+  },
+  "children": [
+    {
+      "word": "elucidate",
+      "part_of_speech": "verb",
+      "definition": "To explain something difficult so that it becomes clear.",
+      "example": "The notes at the back elucidate the poem's many references to mythology.",
+      "translation_ru": "разъяснять",
+      "translation_uz": "oydinlashtirmoq, tushuntirib bermoq",
+      "collocations": [
+        "elucidate the meaning",
+        "elucidate a concept",
+        "fully elucidate"
+      ],
+      "word_family": [
+        {
+          "word": "lucid",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "elucidation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "espouse",
+      "part_of_speech": "verb",
+      "definition": "To support a belief or a cause publicly.",
+      "example": "He never lived by the simple values that he espoused in his books.",
+      "translation_ru": "быть приверженцем, поддерживать (идею)",
+      "translation_uz": "yoqlab chiqmoq (gʻoyani)",
+      "collocations": [
+        "espouse a cause",
+        "espouse values",
+        "espouse the view that"
+      ],
+      "word_family": [
+        {
+          "word": "espousal",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "repudiate",
+      "part_of_speech": "verb",
+      "definition": "To say firmly that you do not accept an idea or have no connection with it.",
+      "example": "Late in life, the painter repudiated his early work and burned several canvases.",
+      "translation_ru": "отречься от, отвергнуть",
+      "translation_uz": "butunlay rad etmoq, voz kechmoq",
+      "collocations": [
+        "repudiate a claim",
+        "repudiate violence",
+        "publicly repudiate"
+      ],
+      "word_family": [
+        {
+          "word": "repudiation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "vindicate",
+      "part_of_speech": "verb",
+      "definition": "To prove that somebody was right when others doubted or blamed them.",
+      "example": "The discovery of water vindicated the old farmer, whom everyone had laughed at.",
+      "translation_ru": "доказать правоту, оправдать",
+      "translation_uz": "haqligini isbotlamoq",
+      "collocations": [
+        "be vindicated by events",
+        "feel vindicated",
+        "fully vindicate"
+      ],
+      "word_family": [
+        {
+          "word": "vindication",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "contend",
+      "part_of_speech": "verb",
+      "definition": "To state firmly that something is true in an argument.",
+      "example": "Critics contend that the scheme wastes money, while its supporters point to the new jobs.",
+      "translation_ru": "утверждать, отстаивать мнение",
+      "translation_uz": "qatʼiy taʼkidlamoq, daʼvo qilmoq",
+      "collocations": [
+        "contend that",
+        "critics contend"
+      ],
+      "word_family": [
+        {
+          "word": "contention",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "contentious",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "concur",
+      "part_of_speech": "verb",
+      "definition": "To have the same opinion.",
+      "example": "Two independent experts examined the bridge and concurred that it was safe.",
+      "translation_ru": "соглашаться, сходиться во мнении",
+      "translation_uz": "fikrga qoʻshilmoq",
+      "collocations": [
+        "concur with",
+        "fully concur",
+        "concur that"
+      ],
+      "word_family": [
+        {
+          "word": "concurrence",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "surmise",
+      "part_of_speech": "verb",
+      "definition": "To guess from the few facts that you have.",
+      "example": "From the mud on his boots, she surmised that he had walked across the fields.",
+      "translation_ru": "предположить, догадываться",
+      "translation_uz": "taxmin qilmoq",
+      "collocations": [
+        "surmise that",
+        "one can only surmise"
+      ],
+      "word_family": [
+        {
+          "word": "surmise",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "ponder",
+      "part_of_speech": "verb",
+      "definition": "To think about something slowly and seriously.",
+      "example": "He stood at the map for a while, pondering which road to take.",
+      "translation_ru": "размышлять, обдумывать",
+      "translation_uz": "mulohaza yuritmoq, chuqur oʻylamoq",
+      "collocations": [
+        "ponder a question",
+        "ponder the future",
+        "ponder over"
+      ]
+    },
+    {
+      "word": "reconcile",
+      "part_of_speech": "verb",
+      "definition": "To find a way for two opposite ideas or facts to exist together.",
+      "example": "It is hard to reconcile his gentle manner with the cruelty of his novels.",
+      "translation_ru": "примирить, совместить",
+      "translation_uz": "bir-biriga muvofiqlashtirmoq, kelishtirmoq",
+      "collocations": [
+        "reconcile differences",
+        "reconcile the two views",
+        "reconcile something with"
+      ],
+      "word_family": [
+        {
+          "word": "reconciliation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "irreconcilable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "scrutinise",
+      "part_of_speech": "verb",
+      "definition": "To examine something very carefully, looking for faults.",
+      "example": "Border officers scrutinised every page of her passport.",
+      "translation_ru": "тщательно изучать, проверять",
+      "translation_uz": "sinchiklab tekshirmoq",
+      "collocations": [
+        "scrutinise the details",
+        "closely scrutinise",
+        "scrutinise a document"
+      ],
+      "word_family": [
+        {
+          "word": "scrutiny",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "discern",
+      "part_of_speech": "verb",
+      "definition": "To see or recognise something that is not obvious.",
+      "example": "Through the fog we could just discern the outline of a tower.",
+      "translation_ru": "различить, распознать",
+      "translation_uz": "ilgʻamoq, farqlay olmoq",
+      "collocations": [
+        "discern a pattern",
+        "discern a difference",
+        "barely discern"
+      ],
+      "word_family": [
+        {
+          "word": "discernible",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "discerning",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "discernment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "delineate",
+      "part_of_speech": "verb",
+      "definition": "To describe or show exactly where the limits of something are.",
+      "example": "The contract clearly delineates the duties of each partner.",
+      "translation_ru": "чётко очертить, определить границы",
+      "translation_uz": "chegarasini aniq belgilab bermoq",
+      "collocations": [
+        "clearly delineate",
+        "delineate the boundaries",
+        "delineate responsibilities"
+      ],
+      "word_family": [
+        {
+          "word": "delineation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "encapsulate",
+      "part_of_speech": "verb",
+      "definition": "To express the most important part of something in a few words or a single image.",
+      "example": "One photograph of an empty playground encapsulates the mood of that winter.",
+      "translation_ru": "заключать в себе суть, ёмко выражать",
+      "translation_uz": "mohiyatini qisqa ifodalamoq",
+      "collocations": [
+        "encapsulate the spirit of",
+        "encapsulate an idea",
+        "perfectly encapsulate"
+      ],
+      "word_family": [
+        {
+          "word": "encapsulation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "gloss over",
+      "part_of_speech": "phrasal verb",
+      "definition": "To mention a problem only quickly, hoping that nobody will notice it.",
+      "example": "The brochure glosses over the fact that the beach is an hour away.",
+      "translation_ru": "обойти молчанием, замять",
+      "translation_uz": "nomigagina aytib, silliqlab oʻtib ketmoq",
+      "collocations": [
+        "gloss over the facts",
+        "gloss over a problem",
+        "gloss over the details"
+      ]
+    }
+  ]
+}

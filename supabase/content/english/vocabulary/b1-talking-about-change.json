@@ -1,0 +1,197 @@
+{
+  "item": {
+    "title": "Talking about change",
+    "description": "Describe how your life, your town and your habits are different from before.",
+    "slug": "b1-talking-about-change",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 460,
+    "topic": "change"
+  },
+  "children": [
+    {
+      "word": "improve",
+      "part_of_speech": "verb",
+      "definition": "To get better or make something better.",
+      "example": "Your pronunciation will improve if you speak every day.",
+      "translation_ru": "улучшать(ся)",
+      "translation_uz": "yaxshilamoq, yaxshilanmoq",
+      "collocations": [
+        "improve your English",
+        "improve quickly",
+        "improve the service"
+      ],
+      "word_family": [
+        {
+          "word": "improvement",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "increase",
+      "part_of_speech": "verb",
+      "definition": "To become larger in number or amount.",
+      "example": "The number of students increased from 200 to 350.",
+      "translation_ru": "увеличиваться, расти",
+      "translation_uz": "koʻpaymoq, oshmoq",
+      "collocations": [
+        "increase by ten per cent",
+        "increase the price",
+        "increase slowly"
+      ],
+      "word_family": [
+        {
+          "word": "increase",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "increasingly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "used to",
+      "part_of_speech": "phrase",
+      "definition": "This shows that something was true in the past but isn't true today.",
+      "example": "We used to live in a village, but we moved to the city in 2019.",
+      "translation_ru": "раньше (делал, был)",
+      "translation_uz": "ilgari ...ar edi",
+      "collocations": [
+        "used to live here",
+        "used to play",
+        "used to be shy"
+      ]
+    },
+    {
+      "word": "get used to",
+      "part_of_speech": "phrase",
+      "definition": "To start to find something normal after a time.",
+      "example": "At first the food was too spicy for me, but you get used to it.",
+      "translation_ru": "привыкнуть к",
+      "translation_uz": "koʻnikmoq",
+      "collocations": [
+        "get used to the cold",
+        "get used to living alone",
+        "hard to get used to"
+      ]
+    },
+    {
+      "word": "no longer",
+      "part_of_speech": "adverb",
+      "definition": "Not any more.",
+      "example": "She no longer works here. She left in March.",
+      "translation_ru": "больше не",
+      "translation_uz": "endi ... emas, ortiq ...maydi",
+      "collocations": [
+        "no longer available",
+        "no longer work",
+        "no longer need"
+      ]
+    },
+    {
+      "word": "gradually",
+      "part_of_speech": "adverb",
+      "definition": "Slowly, in small steps, over a long time.",
+      "example": "My grandfather's health is gradually getting better, a little every week.",
+      "translation_ru": "постепенно",
+      "translation_uz": "asta-sekin",
+      "collocations": [
+        "gradually improve",
+        "gradually become",
+        "change gradually"
+      ],
+      "word_family": [
+        {
+          "word": "gradual",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "recently",
+      "part_of_speech": "adverb",
+      "definition": "Not long ago, for example in the last few weeks.",
+      "example": "They have recently opened a cinema near us, so everything inside is new.",
+      "translation_ru": "недавно",
+      "translation_uz": "yaqinda",
+      "collocations": [
+        "until recently",
+        "recently opened",
+        "only recently"
+      ],
+      "word_family": [
+        {
+          "word": "recent",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "nowadays",
+      "part_of_speech": "adverb",
+      "definition": "In the present time, compared with the past.",
+      "example": "Nowadays most people read the news on their phones, not in newspapers.",
+      "translation_ru": "в наши дни",
+      "translation_uz": "hozirgi kunda",
+      "collocations": [
+        "nowadays most people",
+        "life nowadays",
+        "young people nowadays"
+      ]
+    },
+    {
+      "word": "turn into",
+      "part_of_speech": "phrasal verb",
+      "definition": "To become a completely different thing.",
+      "example": "In winter the lake turns into a giant ice rink.",
+      "translation_ru": "превратиться в",
+      "translation_uz": "...ga aylanmoq",
+      "collocations": [
+        "turn into ice",
+        "turn into a problem",
+        "turn into a butterfly"
+      ]
+    },
+    {
+      "word": "stay the same",
+      "part_of_speech": "phrase",
+      "definition": "To not become different.",
+      "example": "Prices went up last year, but my salary stayed the same.",
+      "translation_ru": "оставаться прежним",
+      "translation_uz": "oʻzgarmay qolmoq",
+      "collocations": [
+        "prices stay the same",
+        "stay the same for years",
+        "nothing stays the same"
+      ]
+    },
+    {
+      "word": "change your mind",
+      "part_of_speech": "phrase",
+      "definition": "To make a new decision that is different from your first one.",
+      "example": "You can return the shoes within 14 days if you change your mind.",
+      "translation_ru": "передумать",
+      "translation_uz": "fikridan qaytmoq",
+      "collocations": [
+        "change your mind about something",
+        "change your mind later",
+        "suddenly change your mind"
+      ]
+    },
+    {
+      "word": "so far",
+      "part_of_speech": "adverb",
+      "definition": "Up to this moment.",
+      "example": "I've read 80 pages of the book so far, and I like it.",
+      "translation_ru": "пока, до сих пор",
+      "translation_uz": "hozirgacha, shu paytgacha",
+      "collocations": [
+        "so far, so good",
+        "the best so far",
+        "three times so far"
+      ]
+    }
+  ]
+}

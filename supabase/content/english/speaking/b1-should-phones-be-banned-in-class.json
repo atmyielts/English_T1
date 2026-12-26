@@ -1,0 +1,75 @@
+{
+  "item": {
+    "slug": "b1-should-phones-be-banned-in-class",
+    "title": "Should Phones Be Banned in Class?",
+    "level": "B1",
+    "prompt_text": "Your school or college is thinking about collecting all phones at the start of lessons. The head teacher asks students for their views. Say if you agree, give two reasons, answer one thing the other side might say, and suggest a rule that could work.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 90,
+    "target_grammar": "should / shouldn't, be allowed to; some people say… but…",
+    "fluency_objective": "Mention what the other side says, then answer it straight away, so your opinion stays clear.",
+    "pronunciation_objective": "Stress 'allowed' on the second part, which sounds exactly like the word 'loud'.",
+    "target_vocabulary": [
+      "I'm in favour of",
+      "be allowed to",
+      "the main reason",
+      "it's true that",
+      "in an emergency",
+      "I'd suggest",
+      "at the end of the lesson"
+    ],
+    "cues": [
+      {
+        "text": "whether you agree",
+        "keywords": [
+          "in favour",
+          "in favor",
+          "i agree",
+          "i don't agree",
+          "i disagree",
+          "i'm against",
+          "good idea",
+          "bad idea"
+        ]
+      },
+      {
+        "text": "your reasons",
+        "keywords": [
+          "reason",
+          "because",
+          "distract",
+          "concentrate",
+          "also"
+        ]
+      },
+      {
+        "text": "an answer to the other side",
+        "keywords": [
+          "it's true that",
+          "some people",
+          "but they",
+          "however",
+          "parents",
+          "emergency",
+          "although"
+        ]
+      },
+      {
+        "text": "a rule that could work",
+        "keywords": [
+          "suggest",
+          "rule",
+          "we could",
+          "should be allowed",
+          "box",
+          "only when"
+        ]
+      }
+    ],
+    "model_opening": "Thank you for asking us. I'm in favour of collecting phones, although I know I'm not very popular for saying that.",
+    "model_answer": "Thank you for asking us. I'm in favour of collecting phones, although I know I'm not very popular for saying that. The main reason is that a phone is a distraction even when nobody is using it. If mine is on the desk, I look at it every time the screen lights up. The second reason is group work. When we didn't have our phones on the school trip, people actually talked to each other. I learned that a boy in my class keeps bees! It's true that parents worry, and they want to be able to call us in an emergency. But they can phone the office, and somebody can come to the classroom in two minutes. I'd suggest a simple rule. We put our phones in a box by the door, and we get them back at the end of the lesson. If a teacher wants us to use a dictionary or a quiz app, we should be allowed to take them out for that. Maybe we could try it for a month and then vote.",
+    "sort_order": 410
+  },
+  "children": []
+}

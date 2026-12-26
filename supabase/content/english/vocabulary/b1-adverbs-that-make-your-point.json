@@ -1,0 +1,239 @@
+{
+  "item": {
+    "title": "Adverbs that make your point",
+    "description": "Small words that show how much, how often and how sure you are.",
+    "slug": "b1-adverbs-that-make-your-point",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 580,
+    "topic": "adverbs"
+  },
+  "children": [
+    {
+      "word": "especially",
+      "part_of_speech": "adverb",
+      "definition": "More than others; most of all.",
+      "example": "I love fruit, especially peaches and melons.",
+      "translation_ru": "особенно",
+      "translation_uz": "ayniqsa",
+      "collocations": [
+        "especially in summer",
+        "especially for you",
+        "not especially"
+      ],
+      "word_family": [
+        {
+          "word": "special",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "exactly",
+      "part_of_speech": "adverb",
+      "definition": "With the number, time or detail completely correct; no more and no less.",
+      "example": "The train left at exactly 9:00, not a second later.",
+      "translation_ru": "ровно, точно",
+      "translation_uz": "aynan, roppa-rosa",
+      "collocations": [
+        "exactly the same",
+        "exactly right",
+        "at exactly ten o'clock"
+      ],
+      "word_family": [
+        {
+          "word": "exact",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "definitely",
+      "part_of_speech": "adverb",
+      "definition": "Without any question.",
+      "example": "I'll definitely come to your wedding. I wouldn't miss it for anything!",
+      "translation_ru": "обязательно, непременно",
+      "translation_uz": "albatta, shubhasiz",
+      "collocations": [
+        "definitely not",
+        "definitely true",
+        "definitely worth it"
+      ],
+      "word_family": [
+        {
+          "word": "definite",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "hardly ever",
+      "part_of_speech": "adverb",
+      "definition": "Almost never.",
+      "example": "I hardly ever watch TV, maybe once or twice a year.",
+      "translation_ru": "почти никогда",
+      "translation_uz": "deyarli hech qachon",
+      "collocations": [
+        "hardly ever late",
+        "hardly ever eat meat",
+        "hardly ever go out"
+      ]
+    },
+    {
+      "word": "actually",
+      "part_of_speech": "adverb",
+      "definition": "You use this to say what is really true, often when it is surprising.",
+      "example": "He looks about thirty, but he's actually forty-five.",
+      "translation_ru": "на самом деле",
+      "translation_uz": "aslida",
+      "collocations": [
+        "actually true",
+        "not actually",
+        "what actually happened"
+      ],
+      "word_family": [
+        {
+          "word": "actual",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "immediately",
+      "part_of_speech": "adverb",
+      "definition": "Now, without waiting.",
+      "example": "If you smell gas, leave the building immediately.",
+      "translation_ru": "немедленно, сразу",
+      "translation_uz": "darhol",
+      "collocations": [
+        "leave immediately",
+        "answer immediately",
+        "immediately after lunch"
+      ],
+      "word_family": [
+        {
+          "word": "immediate",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "eventually",
+      "part_of_speech": "adverb",
+      "definition": "After a long time or a lot of trying.",
+      "example": "It took three hours, but eventually we found the right house.",
+      "translation_ru": "в конце концов, наконец",
+      "translation_uz": "nihoyat, pirovardida",
+      "collocations": [
+        "eventually find",
+        "eventually agree",
+        "eventually become"
+      ]
+    },
+    {
+      "word": "properly",
+      "part_of_speech": "adverb",
+      "definition": "In the right way.",
+      "example": "The door doesn't close properly. You have to push it hard.",
+      "translation_ru": "как следует, правильно",
+      "translation_uz": "toʻgʻri, yaxshilab",
+      "collocations": [
+        "work properly",
+        "eat properly",
+        "dress properly"
+      ],
+      "word_family": [
+        {
+          "word": "proper",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "mostly",
+      "part_of_speech": "adverb",
+      "definition": "In general; for the biggest part.",
+      "example": "The visitors are mostly students, but there are a few families too.",
+      "translation_ru": "в основном",
+      "translation_uz": "asosan",
+      "collocations": [
+        "mostly young people",
+        "mostly sunny",
+        "mostly at home"
+      ]
+    },
+    {
+      "word": "slightly",
+      "part_of_speech": "adverb",
+      "definition": "A little, but not much.",
+      "example": "This shirt is slightly too big, but I can still wear it.",
+      "translation_ru": "слегка, чуть",
+      "translation_uz": "sal, picha",
+      "collocations": [
+        "slightly different",
+        "slightly better",
+        "slightly late"
+      ],
+      "word_family": [
+        {
+          "word": "slight",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "completely",
+      "part_of_speech": "adverb",
+      "definition": "In every way; 100 per cent.",
+      "example": "I'm so sorry! I completely forgot about your birthday.",
+      "translation_ru": "совершенно, полностью",
+      "translation_uz": "butunlay, mutlaqo",
+      "collocations": [
+        "completely different",
+        "completely forget",
+        "completely empty"
+      ],
+      "word_family": [
+        {
+          "word": "complete",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "unfortunately",
+      "part_of_speech": "adverb",
+      "definition": "You say this when you give bad news or are sorry about something.",
+      "example": "Unfortunately, all the tickets have been sold.",
+      "translation_ru": "к сожалению",
+      "translation_uz": "afsuski",
+      "collocations": [
+        "unfortunately not",
+        "unfortunately, it's too late"
+      ],
+      "word_family": [
+        {
+          "word": "unfortunate",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "fortunately",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "on purpose",
+      "part_of_speech": "phrase",
+      "definition": "Because you wanted to and planned it, not by accident.",
+      "example": "I'm sure he didn't break your cup on purpose. It was an accident.",
+      "translation_ru": "нарочно, специально",
+      "translation_uz": "ataylab",
+      "collocations": [
+        "do it on purpose",
+        "on purpose or by accident",
+        "not on purpose"
+      ]
+    }
+  ]
+}

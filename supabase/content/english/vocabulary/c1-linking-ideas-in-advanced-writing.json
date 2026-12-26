@@ -1,0 +1,198 @@
+{
+  "item": {
+    "title": "Linking Ideas in Advanced Writing",
+    "description": "Connect clauses with precision and variety once \"however\" and \"because\" are no longer enough.",
+    "slug": "c1-linking-ideas-in-advanced-writing",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 580,
+    "topic": "advanced linking"
+  },
+  "children": [
+    {
+      "word": "albeit",
+      "part_of_speech": "conjunction",
+      "definition": "Although; used to add a fact that makes a statement weaker.",
+      "example": "He agreed to help, albeit without much enthusiasm.",
+      "translation_ru": "хотя и, пусть и",
+      "translation_uz": "garchi ... boʻlsa ham",
+      "collocations": [
+        "albeit briefly",
+        "albeit slowly",
+        "albeit with some doubts"
+      ]
+    },
+    {
+      "word": "thereby",
+      "part_of_speech": "adverb",
+      "definition": "As a result of the action just mentioned.",
+      "example": "She moved closer to the office, thereby saving two hours a day.",
+      "translation_ru": "тем самым",
+      "translation_uz": "shu bilan, shu orqali",
+      "collocations": [
+        "thereby reducing",
+        "thereby allowing",
+        "thereby creating"
+      ]
+    },
+    {
+      "word": "conversely",
+      "part_of_speech": "adverb",
+      "definition": "Used to introduce a statement that is the opposite of the one before.",
+      "example": "Hot air rises; conversely, cold air sinks towards the floor.",
+      "translation_ru": "и наоборот, напротив",
+      "translation_uz": "aksincha",
+      "collocations": [
+        "or conversely",
+        "conversely, a lower price"
+      ]
+    },
+    {
+      "word": "likewise",
+      "part_of_speech": "adverb",
+      "definition": "In the same way.",
+      "example": "The hotel was spotless; likewise, the kitchen was in perfect order.",
+      "translation_ru": "точно так же, равным образом",
+      "translation_uz": "xuddi shunday",
+      "collocations": [
+        "do likewise",
+        "likewise, the second group"
+      ]
+    },
+    {
+      "word": "namely",
+      "part_of_speech": "adverb",
+      "definition": "Used to say exactly who or what you mean.",
+      "example": "Two subjects gave him trouble, namely physics and geometry.",
+      "translation_ru": "а именно",
+      "translation_uz": "yaʼni, aynan",
+      "collocations": [
+        "namely that",
+        "one problem, namely"
+      ]
+    },
+    {
+      "word": "in light of",
+      "part_of_speech": "phrase",
+      "definition": "Taking a particular fact into account.",
+      "example": "In light of the weather warning, the hike has been moved to next weekend.",
+      "translation_ru": "в свете, принимая во внимание",
+      "translation_uz": "-ni hisobga olib",
+      "collocations": [
+        "in light of recent events",
+        "in light of this evidence"
+      ]
+    },
+    {
+      "word": "with regard to",
+      "part_of_speech": "phrase",
+      "definition": "About; used to introduce the subject you want to discuss.",
+      "example": "I am writing with regard to the room you advertised on Tuesday.",
+      "translation_ru": "относительно, по поводу",
+      "translation_uz": "xususida, boʻyicha",
+      "collocations": [
+        "with regard to your letter",
+        "questions with regard to"
+      ],
+      "word_family": [
+        {
+          "word": "regarding",
+          "part_of_speech": "preposition"
+        }
+      ]
+    },
+    {
+      "word": "on the grounds that",
+      "part_of_speech": "phrase",
+      "definition": "Used to give the official reason for a decision.",
+      "example": "His complaint was rejected on the grounds that it had arrived too late.",
+      "translation_ru": "на том основании, что",
+      "translation_uz": "... degan asos bilan",
+      "collocations": [
+        "refuse on the grounds that",
+        "object on the grounds that"
+      ]
+    },
+    {
+      "word": "provided that",
+      "part_of_speech": "conjunction",
+      "definition": "Only if a particular thing happens or is true.",
+      "example": "You may take photographs, provided that you do not use a flash.",
+      "translation_ru": "при условии, что",
+      "translation_uz": "sharti bilan",
+      "collocations": [
+        "provided that you agree",
+        "always provided that"
+      ]
+    },
+    {
+      "word": "let alone",
+      "part_of_speech": "phrase",
+      "definition": "Used after a negative to say that something else is even less likely.",
+      "example": "I can't boil an egg, let alone cook dinner for twelve.",
+      "translation_ru": "не говоря уже о том, чтобы",
+      "translation_uz": "u yoqda tursin",
+      "collocations": [
+        "let alone pay for",
+        "hardly walk, let alone run"
+      ]
+    },
+    {
+      "word": "in terms of",
+      "part_of_speech": "phrase",
+      "definition": "Used to show which side of a subject you are talking about.",
+      "example": "In terms of price, the two phones are almost equal; in quality, they are worlds apart.",
+      "translation_ru": "с точки зрения, в плане",
+      "translation_uz": "jihatidan, nuqtayi nazaridan",
+      "collocations": [
+        "in terms of cost",
+        "in terms of quality",
+        "think in terms of"
+      ]
+    },
+    {
+      "word": "ultimately",
+      "part_of_speech": "adverb",
+      "definition": "In the end, after everything else has been done or considered.",
+      "example": "Friends can give advice, but ultimately the decision is yours.",
+      "translation_ru": "в конечном счёте",
+      "translation_uz": "pirovardida, oxir-oqibat",
+      "collocations": [
+        "ultimately responsible",
+        "ultimately lead to",
+        "ultimately fail"
+      ],
+      "word_family": [
+        {
+          "word": "ultimate",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "by means of",
+      "part_of_speech": "phrase",
+      "definition": "Using a particular method or tool.",
+      "example": "The stones were moved by means of ropes and wooden rollers.",
+      "translation_ru": "посредством, при помощи",
+      "translation_uz": "yordamida, vositasida",
+      "collocations": [
+        "communicate by means of signs",
+        "by means of a simple test"
+      ]
+    },
+    {
+      "word": "whereby",
+      "part_of_speech": "adverb",
+      "definition": "By which or according to which.",
+      "example": "They have an agreement whereby one cooks and the other washes up.",
+      "translation_ru": "согласно которому, при котором",
+      "translation_uz": "unga koʻra",
+      "collocations": [
+        "a system whereby",
+        "a scheme whereby",
+        "an arrangement whereby"
+      ]
+    }
+  ]
+}

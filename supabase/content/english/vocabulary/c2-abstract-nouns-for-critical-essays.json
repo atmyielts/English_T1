@@ -1,0 +1,270 @@
+{
+  "item": {
+    "title": "Abstract Nouns for Critical Essays",
+    "description": "Discuss books, ideas and arguments at a high level with nouns that critics and philosophers favour.",
+    "slug": "c2-abstract-nouns-for-critical-essays",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 530,
+    "topic": "critical vocabulary"
+  },
+  "children": [
+    {
+      "word": "dichotomy",
+      "part_of_speech": "noun",
+      "definition": "A division between two things that are completely different or opposed.",
+      "example": "The novel questions the simple dichotomy between city and countryside.",
+      "translation_ru": "дихотомия, противопоставление",
+      "translation_uz": "bir-biriga zid ikki qismga ajratish, dixotomiya",
+      "collocations": [
+        "a false dichotomy",
+        "a dichotomy between",
+        "a simple dichotomy"
+      ],
+      "word_family": [
+        {
+          "word": "dichotomous",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "connotation",
+      "part_of_speech": "noun",
+      "definition": "A feeling or an idea that a word suggests in addition to its main meaning.",
+      "example": "\"Cheap\" has a negative connotation that \"inexpensive\" lacks.",
+      "translation_ru": "оттенок значения, коннотация",
+      "translation_uz": "soʻzning qoʻshimcha maʼnosi",
+      "collocations": [
+        "a negative connotation",
+        "have connotations of",
+        "cultural connotations"
+      ],
+      "word_family": [
+        {
+          "word": "connote",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "paradox",
+      "part_of_speech": "noun",
+      "definition": "A statement or situation that seems impossible because it contains two opposite facts.",
+      "example": "It is a paradox that the more choices we have, the less satisfied we may feel.",
+      "translation_ru": "парадокс",
+      "translation_uz": "paradoks, gʻalati ziddiyat",
+      "collocations": [
+        "an apparent paradox",
+        "the paradox of",
+        "a strange paradox"
+      ],
+      "word_family": [
+        {
+          "word": "paradoxical",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "paradoxically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "hubris",
+      "part_of_speech": "noun",
+      "definition": "Too much pride and confidence, which leads to failure.",
+      "example": "Calling the ship \"unsinkable\" now looks like pure hubris.",
+      "translation_ru": "гордыня, самонадеянность",
+      "translation_uz": "haddan oshgan manmanlik",
+      "collocations": [
+        "an act of hubris",
+        "pure hubris",
+        "punished for his hubris"
+      ],
+      "word_family": [
+        {
+          "word": "hubristic",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "zeal",
+      "part_of_speech": "noun",
+      "definition": "Great energy and enthusiasm for something you believe in.",
+      "example": "She cleaned out the cupboards with the zeal of somebody avoiding her thesis.",
+      "translation_ru": "рвение, пыл",
+      "translation_uz": "gʻayrat, jonkuyarlik",
+      "collocations": [
+        "with great zeal",
+        "missionary zeal",
+        "a zeal for reform"
+      ],
+      "word_family": [
+        {
+          "word": "zealous",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "zealot",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "zealously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "apathy",
+      "part_of_speech": "noun",
+      "definition": "A lack of interest and of any wish to act.",
+      "example": "It was not anger but apathy that kept people away from the meeting.",
+      "translation_ru": "апатия, безразличие",
+      "translation_uz": "loqaydlik",
+      "collocations": [
+        "public apathy",
+        "widespread apathy",
+        "a sense of apathy"
+      ],
+      "word_family": [
+        {
+          "word": "apathetic",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "apathetically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "juxtaposition",
+      "part_of_speech": "noun",
+      "definition": "The placing of two different things side by side so that people notice the contrast.",
+      "example": "The juxtaposition of a glass tower and a clay wall makes the photograph memorable.",
+      "translation_ru": "сопоставление, соседство контрастов",
+      "translation_uz": "yonma-yon qoʻyib qiyoslash",
+      "collocations": [
+        "a striking juxtaposition",
+        "the juxtaposition of old and new"
+      ],
+      "word_family": [
+        {
+          "word": "juxtapose",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "plight",
+      "part_of_speech": "noun",
+      "definition": "A sad and difficult situation that somebody is in.",
+      "example": "The documentary drew attention to the plight of stray dogs in winter.",
+      "translation_ru": "бедственное положение",
+      "translation_uz": "ogʻir ahvol",
+      "collocations": [
+        "the plight of refugees",
+        "draw attention to the plight of",
+        "a desperate plight"
+      ]
+    },
+    {
+      "word": "tenet",
+      "part_of_speech": "noun",
+      "definition": "One of the main beliefs on which a theory or a way of life is based.",
+      "example": "Respect for every living thing is a central tenet of Buddhism.",
+      "translation_ru": "догмат, основополагающий принцип",
+      "translation_uz": "asosiy aqida, bosh qoida",
+      "collocations": [
+        "a central tenet",
+        "a basic tenet",
+        "the tenets of"
+      ]
+    },
+    {
+      "word": "premise",
+      "part_of_speech": "noun",
+      "definition": "A statement that you accept as true and on which you build an argument.",
+      "example": "The film starts from the premise that machines can fall in love.",
+      "translation_ru": "посылка, исходное положение",
+      "translation_uz": "dastlabki faraz, asos qilib olingan fikr",
+      "collocations": [
+        "the basic premise",
+        "a false premise",
+        "on the premise that"
+      ]
+    },
+    {
+      "word": "impetus",
+      "part_of_speech": "noun",
+      "definition": "Something that gives a process new energy or makes it start.",
+      "example": "A visit from a famous chef gave fresh impetus to the village's cheese festival.",
+      "translation_ru": "импульс, толчок",
+      "translation_uz": "turtki",
+      "collocations": [
+        "give impetus to",
+        "provide the impetus for",
+        "fresh impetus"
+      ]
+    },
+    {
+      "word": "fallacy",
+      "part_of_speech": "noun",
+      "definition": "A false idea that many people believe, or a mistake in reasoning.",
+      "example": "It is a fallacy that lightning never strikes the same place twice.",
+      "translation_ru": "заблуждение, логическая ошибка",
+      "translation_uz": "notoʻgʻri tasavvur, yanglish fikr",
+      "collocations": [
+        "a common fallacy",
+        "a logical fallacy",
+        "expose a fallacy"
+      ],
+      "word_family": [
+        {
+          "word": "fallacious",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "ramifications",
+      "part_of_speech": "plural noun",
+      "definition": "The many, often unexpected, results of an action or a decision.",
+      "example": "Few people considered the wider ramifications of banning cars from the centre.",
+      "translation_ru": "последствия (далеко идущие)",
+      "translation_uz": "keng koʻlamli oqibatlar",
+      "collocations": [
+        "serious ramifications",
+        "the wider ramifications",
+        "legal ramifications"
+      ],
+      "word_family": [
+        {
+          "word": "ramify",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "crux",
+      "part_of_speech": "noun",
+      "definition": "The most important or most difficult part of a problem.",
+      "example": "The crux of the matter is that nobody wants to pay for the repairs.",
+      "translation_ru": "суть, главный вопрос",
+      "translation_uz": "masalaning magʻzi, eng muhim joyi",
+      "collocations": [
+        "the crux of the matter",
+        "the crux of the problem",
+        "get to the crux of"
+      ],
+      "word_family": [
+        {
+          "word": "crucial",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

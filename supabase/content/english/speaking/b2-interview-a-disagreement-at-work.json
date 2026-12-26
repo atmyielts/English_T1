@@ -1,0 +1,89 @@
+{
+  "item": {
+    "slug": "b2-interview-a-disagreement-at-work",
+    "title": "Interview: A Disagreement at Work",
+    "level": "B2",
+    "prompt_text": "You are being interviewed for a job in an international company. The interviewer says: 'Tell me about a time you disagreed with someone you worked or studied with.' Describe the situation, explain both points of view fairly, say what you did, and what the result was. Finish with what you would do differently.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 115,
+    "target_grammar": "reported speech and reporting verbs: he insisted that, I pointed out that, we agreed to",
+    "fluency_objective": "Follow a clear order: situation, two views, action, result. Spend most of your time on what you did.",
+    "pronunciation_objective": "Keep your tone neutral when you report the other person's opinion. Don't let your voice make fun of it.",
+    "target_vocabulary": [
+      "we disagreed about",
+      "he insisted that",
+      "from his point of view",
+      "I pointed out",
+      "I suggested",
+      "in the end",
+      "looking back"
+    ],
+    "cues": [
+      {
+        "text": "the situation",
+        "keywords": [
+          "disagreed",
+          "we had to",
+          "project",
+          "team",
+          "at university",
+          "in my last",
+          "colleague"
+        ]
+      },
+      {
+        "text": "both points of view",
+        "keywords": [
+          "point of view",
+          "insisted",
+          "he thought",
+          "she thought",
+          "i thought",
+          "he wanted",
+          "she wanted",
+          "to be fair",
+          "believed"
+        ]
+      },
+      {
+        "text": "what you did",
+        "keywords": [
+          "i suggested",
+          "i asked",
+          "i pointed out",
+          "i offered",
+          "i proposed",
+          "i decided",
+          "we met"
+        ]
+      },
+      {
+        "text": "the result",
+        "keywords": [
+          "in the end",
+          "as a result",
+          "result",
+          "eventually",
+          "agreed",
+          "we got"
+        ]
+      },
+      {
+        "text": "what you would do differently",
+        "keywords": [
+          "looking back",
+          "differently",
+          "next time",
+          "should have",
+          "i'd go",
+          "i would"
+        ]
+      }
+    ],
+    "model_opening": "Sure. In my last year at university, four of us had to design a website for a real client, a small bakery.",
+    "model_answer": "Sure. In my last year at university, four of us had to design a website for a real client, a small bakery. One of my teammates was called Farrukh, and we disagreed about the home page. He insisted that we needed animation and video, because we were going to be marked on technical skill. I thought the page should be very plain, since most of the bakery's customers were ordering on old phones. From his point of view, I was making our project look boring, and to be fair, he had a point about the marks. We argued about it in the group chat for two days, which was a mistake, because everything sounds ruder in writing. So I asked him to meet me at the bakery. We bought tea and watched people try both versions on their own phones. His took eleven seconds to load for one woman, and she gave up. I pointed out that she'd also ignored the menu button on my version, so neither of us was completely right. I suggested keeping one short video, but lower down the page, and he offered to redesign the menu. In the end, the client used the site for real, and we got a good mark, including for the video. Looking back, I'd go to the users much sooner. We wasted two days defending our own taste when a cup of tea and three customers could have told us the answer. I'd also pick up the phone the moment a chat starts to feel like a fight.",
+    "sort_order": 414
+  },
+  "children": []
+}

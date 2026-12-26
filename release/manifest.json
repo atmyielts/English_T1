@@ -1,40 +1,33 @@
 {
   "schemaVersion": 1,
-  "releaseId": "toefl-reading-writing-tests",
+  "releaseId": "english-words-writing-speaking-exam",
   "status": "code_ready",
   "backwardCompatible": true,
-  "frontends": [
-    "toefl-ibt-simulator"
-  ],
+  "frontends": [],
   "migrations": [
-    "20270101110000_toefl_2026_reading_writing_tests.sql"
+    "20270101120000_english_exam_papers_4_to_10.sql",
+    "20270101120100_english_words_writing_speaking.sql",
+    "20270101120200_english_writing_models.sql"
   ],
   "edgeFunctions": [],
-  "sharedEdgeConsumers": [
-    "score-session",
-    "score-session-v2"
-  ],
+  "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
-    "pages",
-    "function:score-session",
-    "function:score-session-v2",
-    "migration:20270101110000_toefl_2026_reading_writing_tests.sql",
-    "verify:toefl-reading-writing-tests"
+    "migration:20270101120000_english_exam_papers_4_to_10.sql",
+    "migration:20270101120100_english_words_writing_speaking.sql",
+    "migration:20270101120200_english_writing_models.sql",
+    "verify:english-words-writing-speaking-exam"
   ],
   "manualFollowUps": [
-    "Not released by the merge. Run supabase db push --linked from an isolated copy that holds only this migration, so the deliberately pending payment migrations stay pending. Nothing here changes a table's shape except one private backup table for IELTS.",
-    "supabase functions deploy score-session --project-ref bbjawctnqrufvnesdsel",
-    "supabase functions deploy score-session-v2 --project-ref bbjawctnqrufvnesdsel",
-    "Deploy both scoring functions before the migration, so the new tests never look like a full test with two skills missing. The model answers after a test need the review-session release from the IELTS pull request."
+    "Not released by the merge. Run supabase db push --linked from an isolated copy that holds only these three migrations, so the deliberately pending payment migrations stay pending. Nothing here changes a table's shape except one private backup table for IELTS."
   ],
   "verification": [
-    "Six Reading and Writing tests are listed under the full test, 53 minutes each.",
-    "A finished one gives a Reading and a Writing band and no overall score."
+    "Vocabulary lists 192 word sets, Writing and Speaking 168 tasks each, the national exam 10 papers.",
+    "A new B2 writing task shows its model answer after a first draft."
   ],
   "rollback": {
-    "frontend": "Roll back the app on Cloudflare Pages.",
-    "backend": "update public.experiences set is_active = false where metadata->>'catalog' = 'reading_writing_test'; hides the tests and keeps finished attempts."
+    "frontend": "None changed.",
+    "backend": "Set status = 'archived' on the new decks, prompts and papers (their slugs are in the migrations); learners' own work stays."
   }
 }

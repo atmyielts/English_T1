@@ -1,0 +1,295 @@
+{
+  "item": {
+    "title": "Finding your first job",
+    "description": "Write about your skills, apply for a job and get ready for the interview.",
+    "slug": "b1-finding-your-first-job",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 530,
+    "topic": "jobs"
+  },
+  "children": [
+    {
+      "word": "CV",
+      "part_of_speech": "noun",
+      "definition": "A document that lists your education and past jobs, which you send to employers.",
+      "example": "Keep your CV short: one page is enough for your first job.",
+      "translation_ru": "резюме",
+      "translation_uz": "rezyume",
+      "collocations": [
+        "write a CV",
+        "send your CV",
+        "update your CV"
+      ]
+    },
+    {
+      "word": "skill",
+      "part_of_speech": "noun",
+      "definition": "Something that you can do well because you have practised it.",
+      "example": "Typing fast is a useful skill in any office.",
+      "translation_ru": "навык, умение",
+      "translation_uz": "koʻnikma, mahorat",
+      "collocations": [
+        "a useful skill",
+        "learn a new skill",
+        "computer skills"
+      ],
+      "word_family": [
+        {
+          "word": "skilled",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "skilful",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "hire",
+      "part_of_speech": "verb",
+      "definition": "To give someone a job.",
+      "example": "The café wants to hire two new waiters for the summer.",
+      "translation_ru": "нанимать (на работу)",
+      "translation_uz": "ishga olmoq",
+      "collocations": [
+        "hire a worker",
+        "hire new people",
+        "hire someone for the summer"
+      ]
+    },
+    {
+      "word": "staff",
+      "part_of_speech": "noun",
+      "definition": "All the people who work for an organisation.",
+      "example": "The hotel has a staff of thirty, and they all speak English.",
+      "translation_ru": "персонал, сотрудники",
+      "translation_uz": "xodimlar, jamoa",
+      "collocations": [
+        "hotel staff",
+        "a member of staff",
+        "friendly staff"
+      ],
+      "word_family": [
+        {
+          "word": "understaffed",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "training",
+      "part_of_speech": "noun",
+      "definition": "Lessons that teach you how to do a job.",
+      "example": "New drivers get two weeks of training before they start.",
+      "translation_ru": "обучение, подготовка",
+      "translation_uz": "(ishga) oʻqitish, tayyorgarlik",
+      "collocations": [
+        "a training course",
+        "on-the-job training",
+        "two weeks of training"
+      ],
+      "word_family": [
+        {
+          "word": "train",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "trainer",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "trainee",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "well-paid",
+      "part_of_speech": "adjective",
+      "definition": "Giving you a good salary.",
+      "example": "She has a well-paid job, so she can help her parents.",
+      "translation_ru": "хорошо оплачиваемый",
+      "translation_uz": "yaxshi maosh toʻlanadigan",
+      "collocations": [
+        "a well-paid job",
+        "well-paid work",
+        "very well-paid"
+      ],
+      "word_family": [
+        {
+          "word": "badly-paid",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "in charge of",
+      "part_of_speech": "phrase",
+      "definition": "Having control of a group or activity and making the decisions.",
+      "example": "While the manager is away, Sevara is in charge of the shop.",
+      "translation_ru": "отвечающий за, главный в",
+      "translation_uz": "...ga masʼul, boshliq",
+      "collocations": [
+        "in charge of a team",
+        "in charge of the money",
+        "the person in charge of sales"
+      ]
+    },
+    {
+      "word": "unemployed",
+      "part_of_speech": "adjective",
+      "definition": "Without a job.",
+      "example": "He was unemployed for six months before he found work at a bank.",
+      "translation_ru": "безработный",
+      "translation_uz": "ishsiz",
+      "collocations": [
+        "unemployed people",
+        "become unemployed",
+        "unemployed for a year"
+      ],
+      "word_family": [
+        {
+          "word": "employ",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "employment",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unemployment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "application form",
+      "part_of_speech": "noun",
+      "definition": "A paper or web page with questions that you answer when you want a job or a course.",
+      "example": "Write your name in capital letters at the top of the application form.",
+      "translation_ru": "анкета-заявка",
+      "translation_uz": "anketa, ariza shakli",
+      "collocations": [
+        "complete an application form",
+        "an online application form",
+        "send an application form"
+      ],
+      "word_family": [
+        {
+          "word": "apply",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "applicant",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "strength",
+      "part_of_speech": "noun",
+      "definition": "Something that you are good at.",
+      "example": "My biggest strength is that I learn quickly.",
+      "translation_ru": "сильная сторона",
+      "translation_uz": "kuchli tomon",
+      "collocations": [
+        "my greatest strength",
+        "strengths and weaknesses",
+        "a real strength"
+      ],
+      "word_family": [
+        {
+          "word": "strong",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "strengthen",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "weakness",
+      "part_of_speech": "noun",
+      "definition": "Something that you are not good at.",
+      "example": "My main weakness is that I'm often late with paperwork.",
+      "translation_ru": "слабая сторона",
+      "translation_uz": "zaif tomon",
+      "collocations": [
+        "my main weakness",
+        "a small weakness",
+        "admit a weakness"
+      ],
+      "word_family": [
+        {
+          "word": "weak",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "weaken",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "suitable",
+      "part_of_speech": "adjective",
+      "definition": "Right for a certain person, job or situation.",
+      "example": "Jeans are not suitable for a job interview at a bank.",
+      "translation_ru": "подходящий",
+      "translation_uz": "mos, munosib",
+      "collocations": [
+        "suitable for children",
+        "a suitable job",
+        "suitable clothes"
+      ],
+      "word_family": [
+        {
+          "word": "suit",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "unsuitable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "opportunity",
+      "part_of_speech": "noun",
+      "definition": "A chance to do something good or useful.",
+      "example": "This summer job is a great opportunity to practise my English.",
+      "translation_ru": "возможность, шанс",
+      "translation_uz": "imkoniyat",
+      "collocations": [
+        "a great opportunity",
+        "miss an opportunity",
+        "an opportunity to travel"
+      ]
+    },
+    {
+      "word": "nervous",
+      "part_of_speech": "adjective",
+      "definition": "Worried and a little afraid before something important.",
+      "example": "I was so nervous before the interview that my hands were shaking.",
+      "translation_ru": "нервничающий, взволнованный",
+      "translation_uz": "hayajonlangan, hayajonda",
+      "collocations": [
+        "nervous about an interview",
+        "feel nervous",
+        "nervous before an exam"
+      ],
+      "word_family": [
+        {
+          "word": "nervously",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "nerves",
+          "part_of_speech": "plural noun"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "item": {
+    "title": "Power and Authority",
+    "description": "Discuss how decisions are made, shared and questioned in companies, schools and public life.",
+    "slug": "c2-power-and-authority",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 540,
+    "topic": "power and authority"
+  },
+  "children": [
+    {
+      "word": "legitimacy",
+      "part_of_speech": "noun",
+      "definition": "The quality of being accepted by people as right, fair or legal.",
+      "example": "A leader chosen in secret will always struggle for legitimacy.",
+      "translation_ru": "легитимность, законность",
+      "translation_uz": "qonuniylik, tan olinganlik",
+      "collocations": [
+        "question the legitimacy of",
+        "gain legitimacy",
+        "lend legitimacy to"
+      ],
+      "word_family": [
+        {
+          "word": "legitimate",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "legitimately",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "legitimise",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "illegitimate",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "accountability",
+      "part_of_speech": "noun",
+      "definition": "The duty to explain your actions and accept the results of them.",
+      "example": "Publishing every receipt online brought real accountability to the student council.",
+      "translation_ru": "подотчётность",
+      "translation_uz": "hisobdorlik, javobgarlik",
+      "collocations": [
+        "greater accountability",
+        "public accountability",
+        "a lack of accountability"
+      ],
+      "word_family": [
+        {
+          "word": "accountable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "unaccountable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "clout",
+      "part_of_speech": "noun",
+      "definition": "The power to make others listen or do what you want; an informal word.",
+      "example": "A small shop has little clout when it argues with an international supplier.",
+      "translation_ru": "вес, влияние (разг.)",
+      "translation_uz": "soʻzi oʻtadigan mavqe, nufuz",
+      "collocations": [
+        "political clout",
+        "financial clout",
+        "have the clout to"
+      ]
+    },
+    {
+      "word": "bureaucracy",
+      "part_of_speech": "noun",
+      "definition": "A complicated official system with too many rules, forms and offices.",
+      "example": "It took four stamps and a month of bureaucracy to put up one bench.",
+      "translation_ru": "бюрократия",
+      "translation_uz": "rasmiyatchilik, byurokratiya",
+      "collocations": [
+        "unnecessary bureaucracy",
+        "cut through bureaucracy",
+        "government bureaucracy"
+      ],
+      "word_family": [
+        {
+          "word": "bureaucrat",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "bureaucratic",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "mandate",
+      "part_of_speech": "noun",
+      "definition": "The official power to do something, given by people who voted or by a higher authority.",
+      "example": "The new captain said that the players had given him a clear mandate to change the training.",
+      "translation_ru": "мандат, полномочия",
+      "translation_uz": "vakolat",
+      "collocations": [
+        "a clear mandate",
+        "have a mandate to",
+        "give somebody a mandate"
+      ],
+      "word_family": [
+        {
+          "word": "mandatory",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "mandate",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "nepotism",
+      "part_of_speech": "noun",
+      "definition": "The practice of unfairly giving jobs or advantages to members of your own family.",
+      "example": "When the director's nephew was promoted twice in a month, people began to talk about nepotism.",
+      "translation_ru": "кумовство",
+      "translation_uz": "qarindosh-urugʻchilik",
+      "collocations": [
+        "be accused of nepotism",
+        "nepotism and corruption",
+        "a case of nepotism"
+      ],
+      "word_family": [
+        {
+          "word": "nepotistic",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "coercion",
+      "part_of_speech": "noun",
+      "definition": "The use of force or threats to make somebody do something.",
+      "example": "He insisted that he had signed freely and without any coercion.",
+      "translation_ru": "принуждение",
+      "translation_uz": "majburlash, zoʻrlash",
+      "collocations": [
+        "physical coercion",
+        "without coercion",
+        "use coercion"
+      ],
+      "word_family": [
+        {
+          "word": "coerce",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "coercive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "relinquish",
+      "part_of_speech": "verb",
+      "definition": "To give up control, a position or a right, often unwillingly.",
+      "example": "At eighty-one, the founder finally relinquished control of the bakery to her daughters.",
+      "translation_ru": "отказаться от (власти), уступить",
+      "translation_uz": "(hokimiyatdan, huquqdan) voz kechmoq, topshirmoq",
+      "collocations": [
+        "relinquish control",
+        "relinquish power",
+        "reluctant to relinquish"
+      ]
+    },
+    {
+      "word": "delegate",
+      "part_of_speech": "verb",
+      "definition": "To give part of your work or authority to somebody in a lower position.",
+      "example": "A head chef who cannot delegate ends up chopping every onion himself.",
+      "translation_ru": "делегировать, поручать",
+      "translation_uz": "ishni boshqaga topshirmoq, vakolat bermoq",
+      "collocations": [
+        "delegate tasks",
+        "delegate responsibility",
+        "learn to delegate"
+      ],
+      "word_family": [
+        {
+          "word": "delegation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "delegate",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "autonomy",
+      "part_of_speech": "noun",
+      "definition": "The right or ability to make your own decisions without outside control.",
+      "example": "Teachers here enjoy real autonomy: they choose their own books and plan their own lessons.",
+      "translation_ru": "автономия, самостоятельность",
+      "translation_uz": "muxtoriyat, oʻzi qaror qabul qilish erki",
+      "collocations": [
+        "personal autonomy",
+        "greater autonomy",
+        "professional autonomy"
+      ],
+      "word_family": [
+        {
+          "word": "autonomous",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "dissent",
+      "part_of_speech": "noun",
+      "definition": "Open disagreement with an official or widely held opinion.",
+      "example": "The plan was approved without a single voice of dissent.",
+      "translation_ru": "несогласие, инакомыслие",
+      "translation_uz": "norozilik, qarshi fikr",
+      "collocations": [
+        "voice dissent",
+        "a voice of dissent",
+        "tolerate dissent"
+      ],
+      "word_family": [
+        {
+          "word": "dissenter",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "dissenting",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "dissent",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "appease",
+      "part_of_speech": "verb",
+      "definition": "To give somebody what they want in order to stop them being angry.",
+      "example": "To appease the angry customers, the airline offered free meals and hotel rooms.",
+      "translation_ru": "умиротворить, задобрить",
+      "translation_uz": "koʻnglini olmoq, tinchlantirmoq",
+      "collocations": [
+        "appease critics",
+        "try to appease",
+        "appease the public"
+      ],
+      "word_family": [
+        {
+          "word": "appeasement",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "entrenched",
+      "part_of_speech": "adjective",
+      "definition": "So firmly established that it is very hard to change.",
+      "example": "Entrenched habits, such as printing every email, survive long after the reason has gone.",
+      "translation_ru": "укоренившийся",
+      "translation_uz": "chuqur ildiz otgan",
+      "collocations": [
+        "deeply entrenched",
+        "entrenched attitudes",
+        "an entrenched belief"
+      ],
+      "word_family": [
+        {
+          "word": "entrench",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "entrenchment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "arbitrary",
+      "part_of_speech": "adjective",
+      "definition": "Based on chance or on somebody's wish, not on a reason or a rule.",
+      "example": "The limit of eleven guests seemed completely arbitrary.",
+      "translation_ru": "произвольный",
+      "translation_uz": "asossiz, istaganicha belgilangan",
+      "collocations": [
+        "an arbitrary decision",
+        "an arbitrary limit",
+        "seem arbitrary"
+      ],
+      "word_family": [
+        {
+          "word": "arbitrarily",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "arbitrariness",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

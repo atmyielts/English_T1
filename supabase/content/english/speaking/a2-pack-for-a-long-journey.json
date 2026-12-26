@@ -1,0 +1,76 @@
+{
+  "item": {
+    "slug": "a2-pack-for-a-long-journey",
+    "title": "What You Take on a Long Journey",
+    "level": "A2",
+    "prompt_text": "Your friend is going to travel for fifteen hours by bus for the first time. Say three things to take and why, one thing not to take, and what to do when the bus stops for a break.",
+    "prompt_type": "guided_response",
+    "task_type": "explain",
+    "target_duration_seconds": 60,
+    "target_grammar": "should / shouldn't; to + verb for purpose; in case",
+    "fluency_objective": "Name the thing first, then give the reason straight away with 'because', 'to' or 'in case'.",
+    "pronunciation_objective": "In 'should take' and 'shouldn't take', don't say the 'l', and keep 'should' short.",
+    "target_vocabulary": [
+      "you should take",
+      "a neck pillow",
+      "in case",
+      "you shouldn't",
+      "too heavy",
+      "to charge your phone",
+      "remember the number"
+    ],
+    "cues": [
+      {
+        "text": "things to take",
+        "keywords": [
+          "bring",
+          "pillow",
+          "water",
+          "jumper",
+          "charger",
+          "power bank",
+          "headphones",
+          "snacks",
+          "take a",
+          "should take"
+        ]
+      },
+      {
+        "text": "the reasons",
+        "keywords": [
+          "because",
+          "in case",
+          "so you",
+          "so that",
+          "to charge",
+          "to sleep"
+        ]
+      },
+      {
+        "text": "one thing not to take",
+        "keywords": [
+          "shouldn't",
+          "don't take",
+          "don't bring",
+          "too heavy",
+          "don't pack"
+        ]
+      },
+      {
+        "text": "what to do at a stop",
+        "keywords": [
+          "when the bus stops",
+          "get off",
+          "walk around",
+          "break",
+          "toilet",
+          "the number"
+        ]
+      }
+    ],
+    "model_opening": "Fifteen hours is long, but you'll be fine!",
+    "model_answer": "Fifteen hours is long, but you'll be fine! You should take three things. First, a neck pillow, because the seats don't go back very far. Second, a warm jumper, in case it gets cold at night. And take a power bank to charge your phone. The sockets on the bus often don't work. You shouldn't take food with a strong smell. My uncle once took fried fish, and nobody talked to him after that! Don't pack a bag that's too heavy, either. When the bus stops, get off, walk around and buy some water. But first, look at the bus and remember the number. At night, they all look the same.",
+    "sort_order": 409
+  },
+  "children": []
+}

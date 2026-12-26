@@ -1,0 +1,84 @@
+{
+  "item": {
+    "slug": "a2-two-more-days-please",
+    "title": "Ask for Two More Days",
+    "level": "A2",
+    "prompt_text": "You must give your history essay to Mr Olimov tomorrow, on Wednesday. Your laptop stopped working on Sunday and you lost the second half of the essay. A friend is lending you a laptop this evening. Write an email to Mr Olimov. Explain the problem, say what you have already done, ask for two more days, and thank him.",
+    "genre": "email to a teacher",
+    "audience": "Your history teacher, Mr Olimov",
+    "target_grammar": "Past simple for the problem; could I…?; going to for a plan",
+    "target_structure": "Greeting + problem + what I have + my plan + polite request + thanks",
+    "target_vocabulary": [
+      "essay",
+      "laptop",
+      "stopped working",
+      "lost",
+      "borrow",
+      "until Friday",
+      "finish"
+    ],
+    "expected_length_min": 65,
+    "expected_length_max": 95,
+    "checklist": [
+      {
+        "point": "Explain what happened",
+        "keywords": [
+          "laptop",
+          "stopped working",
+          "lost",
+          "broke",
+          "computer"
+        ]
+      },
+      {
+        "point": "Say what part of the work is ready",
+        "keywords": [
+          "first half",
+          "first part",
+          "first page",
+          "i have written",
+          "i have already",
+          "i wrote",
+          "first two pages",
+          "still have"
+        ]
+      },
+      {
+        "point": "Say how you will finish it",
+        "keywords": [
+          "friend",
+          "borrow",
+          "lend",
+          "this evening",
+          "tonight",
+          "finish"
+        ]
+      },
+      {
+        "point": "Ask politely for two more days",
+        "keywords": [
+          "two more days",
+          "until friday",
+          "on friday",
+          "two days",
+          "could i",
+          "can i",
+          "could you"
+        ]
+      },
+      {
+        "point": "Thank him",
+        "keywords": [
+          "thank you",
+          "thanks",
+          "grateful"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 394
+  },
+  "children": []
+}

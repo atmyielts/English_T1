@@ -1,0 +1,232 @@
+{
+  "item": {
+    "title": "Feeling unwell",
+    "description": "Say what is wrong, talk about small accidents and wish someone well.",
+    "slug": "a2-feeling-unwell",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 460,
+    "topic": "health"
+  },
+  "children": [
+    {
+      "word": "headache",
+      "part_of_speech": "noun",
+      "definition": "A pain above your eyes, often when you are tired or ill.",
+      "example": "I looked at my screen for ten hours, and now I have a headache.",
+      "translation_ru": "головная боль",
+      "translation_uz": "bosh ogʻrigʻi",
+      "collocations": [
+        "have a headache",
+        "a bad headache",
+        "give someone a headache"
+      ]
+    },
+    {
+      "word": "stomach ache",
+      "part_of_speech": "noun",
+      "definition": "A pain in the middle of your body, often after bad food.",
+      "example": "I ate too many green apples and got a stomach ache.",
+      "translation_ru": "боль в животе",
+      "translation_uz": "qorin ogʻrigʻi",
+      "collocations": [
+        "have a stomach ache",
+        "a bad stomach ache",
+        "get a stomach ache"
+      ]
+    },
+    {
+      "word": "sore throat",
+      "part_of_speech": "noun",
+      "definition": "A pain in your neck that makes it hard to eat or speak.",
+      "example": "I can't sing today because I have a sore throat.",
+      "translation_ru": "боль в горле",
+      "translation_uz": "tomoq ogʻrigʻi",
+      "collocations": [
+        "have a sore throat",
+        "a bad sore throat",
+        "tea for a sore throat"
+      ]
+    },
+    {
+      "word": "runny nose",
+      "part_of_speech": "noun",
+      "definition": "When you have a cold and need tissues all the time.",
+      "example": "Take some tissues with you if you have a runny nose.",
+      "translation_ru": "насморк",
+      "translation_uz": "burun oqishi, tumov",
+      "collocations": [
+        "have a runny nose",
+        "a runny nose and a cough"
+      ]
+    },
+    {
+      "word": "tablet",
+      "part_of_speech": "noun",
+      "definition": "A small, hard, round piece of medicine that you swallow with water.",
+      "example": "Take one tablet with water after breakfast.",
+      "translation_ru": "таблетка",
+      "translation_uz": "tabletka",
+      "collocations": [
+        "take a tablet",
+        "swallow a tablet",
+        "one tablet a day"
+      ]
+    },
+    {
+      "word": "rest",
+      "part_of_speech": "verb",
+      "definition": "To stop working and sit or lie quietly for a time.",
+      "example": "You worked all day. Sit down and rest for an hour.",
+      "translation_ru": "отдыхать",
+      "translation_uz": "dam olmoq",
+      "collocations": [
+        "rest for an hour",
+        "rest at home",
+        "need to rest"
+      ],
+      "word_family": [
+        {
+          "word": "rest",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "get better",
+      "part_of_speech": "phrase",
+      "definition": "To become healthy again.",
+      "example": "Stay in bed, and I'm sure you will get better soon.",
+      "translation_ru": "выздоравливать",
+      "translation_uz": "tuzalmoq",
+      "collocations": [
+        "get better soon",
+        "get better slowly",
+        "start to get better"
+      ]
+    },
+    {
+      "word": "ambulance",
+      "part_of_speech": "noun",
+      "definition": "A special car that takes people to hospital very fast.",
+      "example": "A man fell in the street, so we called an ambulance.",
+      "translation_ru": "скорая помощь (машина)",
+      "translation_uz": "tez yordam mashinasi",
+      "collocations": [
+        "call an ambulance",
+        "wait for an ambulance",
+        "an ambulance driver"
+      ]
+    },
+    {
+      "word": "accident",
+      "part_of_speech": "noun",
+      "definition": "Something bad that happens when nobody wants it, and people can be hurt.",
+      "example": "There was an accident on the main road: two cars hit each other.",
+      "translation_ru": "несчастный случай, авария",
+      "translation_uz": "baxtsiz hodisa, avariya",
+      "collocations": [
+        "a car accident",
+        "have an accident",
+        "a bad accident"
+      ],
+      "word_family": [
+        {
+          "word": "accidental",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "accidentally",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "blood",
+      "part_of_speech": "noun",
+      "definition": "The red liquid inside your body.",
+      "example": "He cut his finger, and there was blood on his shirt.",
+      "translation_ru": "кровь",
+      "translation_uz": "qon",
+      "collocations": [
+        "a blood test",
+        "lose blood",
+        "a drop of blood"
+      ],
+      "word_family": [
+        {
+          "word": "bleed",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "bloody",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "cut",
+      "part_of_speech": "verb",
+      "definition": "To open your skin or divide something with a knife.",
+      "example": "Be careful! Don't cut your finger with that knife.",
+      "translation_ru": "порезать, резать",
+      "translation_uz": "kesmoq, kesib olmoq",
+      "collocations": [
+        "cut your finger",
+        "cut some bread",
+        "cut yourself"
+      ],
+      "word_family": [
+        {
+          "word": "cut",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "burn",
+      "part_of_speech": "verb",
+      "definition": "To hurt your skin or damage something with fire or heat.",
+      "example": "Don't touch that hot pan, or you will burn your hand.",
+      "translation_ru": "обжечь, сжечь",
+      "translation_uz": "kuydirmoq",
+      "collocations": [
+        "burn your hand",
+        "burn the rice",
+        "burn yourself"
+      ],
+      "word_family": [
+        {
+          "word": "burn",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "fall over",
+      "part_of_speech": "phrasal verb",
+      "definition": "To go down to the ground by accident when you are standing or running.",
+      "example": "Children often fall over when they learn to skate.",
+      "translation_ru": "упасть",
+      "translation_uz": "yiqilib tushmoq",
+      "collocations": [
+        "fall over on the ice",
+        "fall over in the street",
+        "trip and fall over"
+      ]
+    },
+    {
+      "word": "plaster",
+      "part_of_speech": "noun",
+      "definition": "A small piece of sticky material that you put on a cut.",
+      "example": "It's only a small cut. Put a plaster on it.",
+      "translation_ru": "пластырь",
+      "translation_uz": "plastir",
+      "collocations": [
+        "put on a plaster",
+        "a small plaster",
+        "need a plaster"
+      ]
+    }
+  ]
+}

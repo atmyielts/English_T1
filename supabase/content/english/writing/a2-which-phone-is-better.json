@@ -1,0 +1,83 @@
+{
+  "item": {
+    "slug": "a2-which-phone-is-better",
+    "title": "Which Phone Is Better?",
+    "level": "A2",
+    "prompt_text": "Your friend Bek wants to buy a second-hand phone and sends you two adverts. Phone A costs 1,500,000 so'm. It is two years old, the battery is good, and there is a scratch on the back. Phone B costs 1,100,000 so'm. It is four years old, it looks new, but the battery works for only half a day. Bek is out all day and takes a lot of photos. Write him a message. Compare the two phones, say which one is better for him and why, and tell him one thing to check before he pays.",
+    "genre": "advice message",
+    "audience": "Your friend Bek",
+    "target_grammar": "Comparatives: cheaper, newer, better than; should; before",
+    "target_structure": "My answer + compare + why for Bek + what to check",
+    "target_vocabulary": [
+      "cheaper",
+      "newer",
+      "battery",
+      "scratch",
+      "better",
+      "check",
+      "before you pay"
+    ],
+    "expected_length_min": 75,
+    "expected_length_max": 105,
+    "checklist": [
+      {
+        "point": "Compare the prices or the ages",
+        "keywords": [
+          "cheaper",
+          "more expensive",
+          "newer",
+          "older",
+          "cost"
+        ]
+      },
+      {
+        "point": "Compare the batteries or how they look",
+        "keywords": [
+          "battery",
+          "scratch",
+          "looks"
+        ]
+      },
+      {
+        "point": "Say which phone is better for Bek",
+        "keywords": [
+          "should buy",
+          "buy phone",
+          "choose phone",
+          "take phone",
+          "better for you",
+          "phone a is better",
+          "phone b is better",
+          "i like phone"
+        ]
+      },
+      {
+        "point": "Say why it is right for him",
+        "keywords": [
+          "because",
+          "all day",
+          "photos",
+          "you are out",
+          "you're out"
+        ]
+      },
+      {
+        "point": "Tell him what to check before he pays",
+        "keywords": [
+          "check",
+          "test",
+          "before you pay",
+          "try",
+          "ask him",
+          "ask the seller",
+          "make a call"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 404
+  },
+  "children": []
+}

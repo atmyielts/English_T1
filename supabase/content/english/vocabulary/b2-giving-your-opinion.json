@@ -1,0 +1,295 @@
+{
+  "item": {
+    "title": "Giving Your Opinion",
+    "description": "Agree, disagree and explain where you stand in a discussion, a speaking exam or an opinion essay.",
+    "slug": "b2-giving-your-opinion",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 470,
+    "topic": "opinion and argument"
+  },
+  "children": [
+    {
+      "word": "viewpoint",
+      "part_of_speech": "noun",
+      "definition": "The way a particular person or group thinks about a subject.",
+      "example": "A good essay also explains the viewpoint of people who disagree with you.",
+      "translation_ru": "точка зрения",
+      "translation_uz": "nuqtayi nazar",
+      "collocations": [
+        "from a different viewpoint",
+        "share a viewpoint",
+        "an opposing viewpoint"
+      ]
+    },
+    {
+      "word": "in favour of",
+      "part_of_speech": "phrase",
+      "definition": "Supporting an idea, a plan or a person.",
+      "example": "Most parents at the meeting were in favour of a later start to the school day.",
+      "translation_ru": "за, в поддержку",
+      "translation_uz": "tarafdori",
+      "collocations": [
+        "be in favour of a change",
+        "argue in favour of",
+        "vote in favour of"
+      ]
+    },
+    {
+      "word": "convinced",
+      "part_of_speech": "adjective",
+      "definition": "Completely sure that something is true.",
+      "example": "I'm convinced that I locked the door, but let's go back and check.",
+      "translation_ru": "убеждённый, уверенный",
+      "translation_uz": "toʻliq ishongan, amin",
+      "collocations": [
+        "firmly convinced",
+        "be convinced that",
+        "far from convinced"
+      ],
+      "word_family": [
+        {
+          "word": "convince",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "convincing",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "conviction",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "oppose",
+      "part_of_speech": "verb",
+      "definition": "To disagree with a plan or an idea and try to stop it.",
+      "example": "Hundreds of residents oppose the new airport and have signed a petition to stop it.",
+      "translation_ru": "выступать против",
+      "translation_uz": "qarshi chiqmoq",
+      "collocations": [
+        "oppose a plan",
+        "strongly oppose",
+        "oppose a change"
+      ],
+      "word_family": [
+        {
+          "word": "opposition",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "opponent",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "opposed",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "controversial",
+      "part_of_speech": "adjective",
+      "definition": "Causing a lot of public disagreement.",
+      "example": "The decision to cut down the old trees was so controversial that hundreds of people wrote to the mayor.",
+      "translation_ru": "вызывающий споры, неоднозначный",
+      "translation_uz": "bahsli, qizgʻin tortishuvlarga sabab boʻlgan",
+      "collocations": [
+        "a controversial decision",
+        "a controversial topic",
+        "highly controversial"
+      ],
+      "word_family": [
+        {
+          "word": "controversy",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "one-sided",
+      "part_of_speech": "adjective",
+      "definition": "Showing only one part of an argument and ignoring the rest, in an unfair way.",
+      "example": "The article was one-sided: it never asked the farmers what they thought.",
+      "translation_ru": "односторонний, необъективный",
+      "translation_uz": "bir tomonlama",
+      "collocations": [
+        "a one-sided argument",
+        "a one-sided report",
+        "a one-sided view"
+      ]
+    },
+    {
+      "word": "criticise",
+      "part_of_speech": "verb",
+      "definition": "To say what you think is wrong or bad about somebody or something.",
+      "example": "It's easy to criticise a plan and much harder to suggest a better one.",
+      "translation_ru": "критиковать",
+      "translation_uz": "tanqid qilmoq",
+      "collocations": [
+        "criticise a decision",
+        "openly criticise",
+        "criticise somebody for"
+      ],
+      "word_family": [
+        {
+          "word": "criticism",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "critic",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "critical",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "claim",
+      "part_of_speech": "verb",
+      "definition": "To say that something is true although you have not proved it.",
+      "example": "The company claims that its cream works in a week, but it shows no evidence.",
+      "translation_ru": "утверждать, заявлять",
+      "translation_uz": "daʼvo qilmoq",
+      "collocations": [
+        "claim that",
+        "claim to be",
+        "falsely claim"
+      ],
+      "word_family": [
+        {
+          "word": "claim",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "assume",
+      "part_of_speech": "verb",
+      "definition": "To think that something is true although you have no proof.",
+      "example": "I assumed that the shop was open on Sundays, and I was wrong.",
+      "translation_ru": "предполагать, полагать",
+      "translation_uz": "deb oʻylamoq, faraz qilmoq",
+      "collocations": [
+        "assume that",
+        "wrongly assume",
+        "it is safe to assume"
+      ],
+      "word_family": [
+        {
+          "word": "assumption",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "assumed",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "debate",
+      "part_of_speech": "noun",
+      "definition": "A serious discussion in which people give different opinions.",
+      "example": "There was a long debate about whether phones should be allowed in class.",
+      "translation_ru": "дискуссия, спор",
+      "translation_uz": "munozara, bahs",
+      "collocations": [
+        "a heated debate",
+        "a public debate",
+        "take part in a debate"
+      ],
+      "word_family": [
+        {
+          "word": "debate",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "debatable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "drawback",
+      "part_of_speech": "noun",
+      "definition": "A feature that makes something less good or useful.",
+      "example": "The flat is bright and cheap; its only drawback is the noise from the road.",
+      "translation_ru": "недостаток, минус",
+      "translation_uz": "kamchilik, noqulay tomon",
+      "collocations": [
+        "a major drawback",
+        "the main drawback",
+        "have its drawbacks"
+      ]
+    },
+    {
+      "word": "persuade",
+      "part_of_speech": "verb",
+      "definition": "To make somebody agree to do something by giving them good reasons.",
+      "example": "My cousin persuaded me to apply to a university I thought was too good for me.",
+      "translation_ru": "убедить, уговорить",
+      "translation_uz": "koʻndirmoq",
+      "collocations": [
+        "persuade somebody to do something",
+        "try to persuade",
+        "easily persuaded"
+      ],
+      "word_family": [
+        {
+          "word": "persuasion",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "persuasive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "compromise",
+      "part_of_speech": "noun",
+      "definition": "An agreement in which each side gives up part of what it wanted.",
+      "example": "She wanted the sea and I wanted mountains, so a lake was a good compromise.",
+      "translation_ru": "компромисс",
+      "translation_uz": "murosa, kelishuv",
+      "collocations": [
+        "reach a compromise",
+        "agree on a compromise",
+        "a fair compromise"
+      ],
+      "word_family": [
+        {
+          "word": "compromise",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "exaggerate",
+      "part_of_speech": "verb",
+      "definition": "To say that something is bigger, better or worse than it really is.",
+      "example": "Don't exaggerate: you waited ten minutes, not two hours.",
+      "translation_ru": "преувеличивать",
+      "translation_uz": "oshirib gapirmoq, boʻrttirmoq",
+      "collocations": [
+        "exaggerate the problem",
+        "greatly exaggerate",
+        "slightly exaggerated"
+      ],
+      "word_family": [
+        {
+          "word": "exaggeration",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "exaggerated",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

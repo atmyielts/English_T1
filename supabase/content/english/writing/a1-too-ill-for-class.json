@@ -1,0 +1,75 @@
+{
+  "item": {
+    "slug": "a1-too-ill-for-class",
+    "title": "Too Ill for Class Today",
+    "level": "A1",
+    "prompt_text": "You have an English class at 10 o'clock today, but you are ill. You have a headache and a temperature. Write a message to your teacher, Ms Rahimova. Say that you cannot come and say why. Ask about the homework and say when you will be back.",
+    "genre": "message",
+    "audience": "Your English teacher, Ms Rahimova",
+    "target_grammar": "can / can't; have for illness; questions with what",
+    "target_structure": "Hello + I can't come + why + homework question + when I will be back + thank you",
+    "target_vocabulary": [
+      "ill",
+      "headache",
+      "temperature",
+      "homework",
+      "page",
+      "sorry",
+      "come back"
+    ],
+    "expected_length_min": 25,
+    "expected_length_max": 50,
+    "checklist": [
+      {
+        "point": "Say that you cannot come today",
+        "keywords": [
+          "can't come",
+          "cannot come",
+          "can not come",
+          "not coming",
+          "can't be in class",
+          "miss the class",
+          "stay at home"
+        ]
+      },
+      {
+        "point": "Say what is wrong",
+        "keywords": [
+          "headache",
+          "temperature",
+          "ill",
+          "sick"
+        ]
+      },
+      {
+        "point": "Ask about the homework",
+        "keywords": [
+          "homework",
+          "page",
+          "exercise"
+        ]
+      },
+      {
+        "point": "Say when you will be back",
+        "keywords": [
+          "come back",
+          "be back",
+          "back on",
+          "tomorrow",
+          "on monday",
+          "on tuesday",
+          "on wednesday",
+          "on thursday",
+          "on friday",
+          "next class",
+          "next week"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 391
+  },
+  "children": []
+}

@@ -1,0 +1,335 @@
+{
+  "item": {
+    "title": "Verbs for Writing About Research",
+    "description": "Report what researchers do and find without repeating \"show\" and \"say\" in every sentence.",
+    "slug": "c1-verbs-for-writing-about-research",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 460,
+    "topic": "research writing"
+  },
+  "children": [
+    {
+      "word": "establish",
+      "part_of_speech": "verb",
+      "definition": "To discover facts that prove something is true.",
+      "example": "The police are still trying to establish when the man left the building.",
+      "translation_ru": "установить (факт)",
+      "translation_uz": "aniqlamoq, isbotlamoq",
+      "collocations": [
+        "establish a link",
+        "establish the facts",
+        "firmly establish that"
+      ],
+      "word_family": [
+        {
+          "word": "establishment",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "established",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "investigate",
+      "part_of_speech": "verb",
+      "definition": "To examine a question carefully in order to discover the truth.",
+      "example": "The team is investigating why the birds no longer visit the lake.",
+      "translation_ru": "исследовать, расследовать",
+      "translation_uz": "tadqiq qilmoq, tekshirmoq",
+      "collocations": [
+        "investigate a claim",
+        "investigate the causes",
+        "thoroughly investigate"
+      ],
+      "word_family": [
+        {
+          "word": "investigation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "investigator",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "investigative",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "propose",
+      "part_of_speech": "verb",
+      "definition": "To put forward an idea or a plan for others to consider.",
+      "example": "At the end of the article, the authors propose two ways to reduce noise in classrooms.",
+      "translation_ru": "предлагать (идею, теорию)",
+      "translation_uz": "taklif etmoq, ilgari surmoq",
+      "collocations": [
+        "propose a solution",
+        "propose a theory",
+        "propose changes"
+      ],
+      "word_family": [
+        {
+          "word": "proposal",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "proposition",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "proposed",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "acknowledge",
+      "part_of_speech": "verb",
+      "definition": "To accept openly that something is true or exists.",
+      "example": "The writers acknowledge that their survey reached very few people in rural areas.",
+      "translation_ru": "признавать",
+      "translation_uz": "eʼtirof etmoq",
+      "collocations": [
+        "acknowledge the limitations",
+        "widely acknowledged",
+        "acknowledge the fact that"
+      ],
+      "word_family": [
+        {
+          "word": "acknowledgement",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "generate",
+      "part_of_speech": "verb",
+      "definition": "To produce something, such as energy, ideas or income.",
+      "example": "A single large wind turbine can generate enough electricity for hundreds of homes.",
+      "translation_ru": "создавать, порождать",
+      "translation_uz": "hosil qilmoq, yuzaga keltirmoq",
+      "collocations": [
+        "generate electricity",
+        "generate interest",
+        "generate income"
+      ],
+      "word_family": [
+        {
+          "word": "generation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "generator",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "reveal",
+      "part_of_speech": "verb",
+      "definition": "To make known something that was hidden or unknown.",
+      "example": "X-rays revealed an older painting under the portrait.",
+      "translation_ru": "выявить, обнаружить",
+      "translation_uz": "oshkor qilmoq, ochib bermoq",
+      "collocations": [
+        "reveal a pattern",
+        "reveal the truth",
+        "the study revealed that"
+      ],
+      "word_family": [
+        {
+          "word": "revelation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "revealing",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "facilitate",
+      "part_of_speech": "verb",
+      "definition": "To make an action or a process easier.",
+      "example": "Clear headings facilitate reading, especially on a small screen.",
+      "translation_ru": "облегчать, содействовать",
+      "translation_uz": "osonlashtirmoq",
+      "collocations": [
+        "facilitate learning",
+        "facilitate communication",
+        "facilitate access to"
+      ],
+      "word_family": [
+        {
+          "word": "facilitation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "facilitator",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "enhance",
+      "part_of_speech": "verb",
+      "definition": "To improve the quality, value or beauty of something.",
+      "example": "A pinch of salt can enhance the flavour of chocolate.",
+      "translation_ru": "улучшать, усиливать",
+      "translation_uz": "yaxshilamoq, kuchaytirmoq",
+      "collocations": [
+        "enhance performance",
+        "enhance the quality",
+        "greatly enhance"
+      ],
+      "word_family": [
+        {
+          "word": "enhancement",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "enhanced",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "acquire",
+      "part_of_speech": "verb",
+      "definition": "To gain knowledge or a skill, or to get something by your own efforts.",
+      "example": "Children acquire their first language without studying a single rule.",
+      "translation_ru": "приобретать",
+      "translation_uz": "egallamoq, orttirmoq",
+      "collocations": [
+        "acquire a skill",
+        "acquire knowledge",
+        "newly acquired"
+      ],
+      "word_family": [
+        {
+          "word": "acquisition",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "acquired",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "exclude",
+      "part_of_speech": "verb",
+      "definition": "To leave somebody or something out deliberately.",
+      "example": "The researchers excluded anyone who had taken the test before.",
+      "translation_ru": "исключать",
+      "translation_uz": "chiqarib tashlamoq, kiritmaslik",
+      "collocations": [
+        "exclude the possibility",
+        "exclude somebody from",
+        "deliberately exclude"
+      ],
+      "word_family": [
+        {
+          "word": "exclusion",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "exclusive",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "excluding",
+          "part_of_speech": "preposition"
+        }
+      ]
+    },
+    {
+      "word": "incorporate",
+      "part_of_speech": "verb",
+      "definition": "To include something so that it becomes part of a larger whole.",
+      "example": "The second edition incorporates suggestions from more than fifty teachers.",
+      "translation_ru": "включать в состав",
+      "translation_uz": "tarkibiga kiritmoq",
+      "collocations": [
+        "incorporate changes",
+        "incorporate ideas into",
+        "incorporate feedback"
+      ],
+      "word_family": [
+        {
+          "word": "incorporation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "classify",
+      "part_of_speech": "verb",
+      "definition": "To put things into groups according to their features.",
+      "example": "Librarians classify books by subject so that readers can find them easily.",
+      "translation_ru": "классифицировать",
+      "translation_uz": "turkumlarga ajratmoq",
+      "collocations": [
+        "classify according to",
+        "be classified as",
+        "classify data"
+      ],
+      "word_family": [
+        {
+          "word": "classification",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "classified",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "anticipate",
+      "part_of_speech": "verb",
+      "definition": "To expect something and prepare for it.",
+      "example": "The organisers had not anticipated such a long queue at the gate.",
+      "translation_ru": "предвидеть",
+      "translation_uz": "oldindan koʻra bilmoq",
+      "collocations": [
+        "anticipate problems",
+        "widely anticipated",
+        "anticipate changes"
+      ],
+      "word_family": [
+        {
+          "word": "anticipation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unanticipated",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "allocate",
+      "part_of_speech": "verb",
+      "definition": "To officially give time, money or space to a particular person or purpose.",
+      "example": "The university allocated two rooms to the robotics club.",
+      "translation_ru": "выделять, распределять",
+      "translation_uz": "ajratmoq, taqsimlamoq",
+      "collocations": [
+        "allocate resources",
+        "allocate time",
+        "allocate funds to"
+      ],
+      "word_family": [
+        {
+          "word": "allocation",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

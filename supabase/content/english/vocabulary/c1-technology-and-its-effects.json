@@ -1,0 +1,277 @@
+{
+  "item": {
+    "title": "Technology and Its Effects",
+    "description": "Write and speak about new technology: what it can do, what it replaces and what worries people about it.",
+    "slug": "c1-technology-and-its-effects",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 550,
+    "topic": "technology"
+  },
+  "children": [
+    {
+      "word": "automation",
+      "part_of_speech": "noun",
+      "definition": "The use of machines and computers to do work that people used to do.",
+      "example": "Automation has removed many dull jobs from the warehouse, and a few good ones.",
+      "translation_ru": "автоматизация",
+      "translation_uz": "avtomatlashtirish",
+      "collocations": [
+        "industrial automation",
+        "increased automation",
+        "the threat of automation"
+      ],
+      "word_family": [
+        {
+          "word": "automate",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "automated",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "automatic",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "obsolete",
+      "part_of_speech": "adjective",
+      "definition": "No longer used because something newer and better exists.",
+      "example": "Smartphones made pocket cameras almost obsolete within a few years.",
+      "translation_ru": "вышедший из употребления",
+      "translation_uz": "isteʼmoldan chiqqan",
+      "collocations": [
+        "become obsolete",
+        "obsolete technology",
+        "make something obsolete"
+      ],
+      "word_family": [
+        {
+          "word": "obsolescence",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "cutting-edge",
+      "part_of_speech": "adjective",
+      "definition": "Using the newest and most advanced ideas or methods.",
+      "example": "The laboratory is full of cutting-edge equipment that few students are allowed to touch.",
+      "translation_ru": "передовой, новейший",
+      "translation_uz": "eng ilgʻor, eng zamonaviy",
+      "collocations": [
+        "cutting-edge technology",
+        "cutting-edge research",
+        "cutting-edge design"
+      ]
+    },
+    {
+      "word": "surveillance",
+      "part_of_speech": "noun",
+      "definition": "The careful watching of people or places, often with cameras.",
+      "example": "The car park is under surveillance twenty-four hours a day.",
+      "translation_ru": "наблюдение, слежка",
+      "translation_uz": "kuzatuv",
+      "collocations": [
+        "under surveillance",
+        "surveillance cameras",
+        "video surveillance"
+      ]
+    },
+    {
+      "word": "disrupt",
+      "part_of_speech": "verb",
+      "definition": "To stop something from continuing in its usual way.",
+      "example": "Cheap taxi apps disrupted the business of traditional drivers.",
+      "translation_ru": "нарушать привычный ход",
+      "translation_uz": "odatiy tartibni izdan chiqarmoq",
+      "collocations": [
+        "disrupt an industry",
+        "disrupt traffic",
+        "seriously disrupt"
+      ],
+      "word_family": [
+        {
+          "word": "disruption",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "disruptive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "autonomous",
+      "part_of_speech": "adjective",
+      "definition": "Able to work or act without being controlled by anyone.",
+      "example": "An autonomous bus with no driver now runs between the terminals.",
+      "translation_ru": "автономный, самоуправляемый",
+      "translation_uz": "avtonom, mustaqil boshqariladigan",
+      "collocations": [
+        "an autonomous vehicle",
+        "fully autonomous",
+        "autonomous systems"
+      ],
+      "word_family": [
+        {
+          "word": "autonomously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "prototype",
+      "part_of_speech": "noun",
+      "definition": "The first model of a new machine or product, used for testing.",
+      "example": "Their first prototype was made of cardboard, tape and two bicycle wheels.",
+      "translation_ru": "прототип, опытный образец",
+      "translation_uz": "dastlabki namuna, prototip",
+      "collocations": [
+        "build a prototype",
+        "test a prototype",
+        "a working prototype"
+      ]
+    },
+    {
+      "word": "glitch",
+      "part_of_speech": "noun",
+      "definition": "A small fault that stops a machine or a program from working properly for a time.",
+      "example": "A glitch in the booking system gave forty people the same seat.",
+      "translation_ru": "сбой",
+      "translation_uz": "nosozlik, texnik uzilish",
+      "collocations": [
+        "a technical glitch",
+        "a minor glitch",
+        "a software glitch"
+      ]
+    },
+    {
+      "word": "digital divide",
+      "part_of_speech": "noun phrase",
+      "definition": "The difference between people who have good access to computers and the internet and those who do not.",
+      "example": "Lessons moved online, and the digital divide between town and village became impossible to ignore.",
+      "translation_ru": "цифровое неравенство",
+      "translation_uz": "raqamli tengsizlik",
+      "collocations": [
+        "widen the digital divide",
+        "narrow the digital divide"
+      ]
+    },
+    {
+      "word": "encryption",
+      "part_of_speech": "noun",
+      "definition": "The process of changing information into a secret code so that others cannot read it.",
+      "example": "Without encryption, anyone on the café's network could read your messages.",
+      "translation_ru": "шифрование",
+      "translation_uz": "shifrlash",
+      "collocations": [
+        "strong encryption",
+        "end-to-end encryption",
+        "data encryption"
+      ],
+      "word_family": [
+        {
+          "word": "encrypt",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "encrypted",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "decrypt",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "reliance",
+      "part_of_speech": "noun",
+      "definition": "The state of needing somebody or something in order to manage.",
+      "example": "Our reliance on maps in the phone means that few of us can read a paper one.",
+      "translation_ru": "зависимость от чего-либо",
+      "translation_uz": "suyanib qolish, bogʻliqlik",
+      "collocations": [
+        "heavy reliance on",
+        "growing reliance on",
+        "reduce reliance on"
+      ],
+      "word_family": [
+        {
+          "word": "rely",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "reliant",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "reliable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "tech-savvy",
+      "part_of_speech": "adjective",
+      "definition": "Knowing a lot about computers and modern devices.",
+      "example": "My tech-savvy grandmother set up video calls for the whole building.",
+      "translation_ru": "технически подкованный",
+      "translation_uz": "texnikani yaxshi tushunadigan",
+      "collocations": [
+        "tech-savvy teenagers",
+        "a tech-savvy generation"
+      ]
+    },
+    {
+      "word": "intuitive",
+      "part_of_speech": "adjective",
+      "definition": "So easy to use that you understand it without instructions.",
+      "example": "The menu is so intuitive that my four-year-old found the games by himself.",
+      "translation_ru": "интуитивно понятный",
+      "translation_uz": "oʻz-oʻzidan tushunarli",
+      "collocations": [
+        "an intuitive design",
+        "an intuitive interface",
+        "highly intuitive"
+      ],
+      "word_family": [
+        {
+          "word": "intuition",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "intuitively",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "counterintuitive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "unprecedented",
+      "part_of_speech": "adjective",
+      "definition": "Never having happened or existed before.",
+      "example": "The video spread at an unprecedented speed and reached a million people overnight.",
+      "translation_ru": "беспрецедентный",
+      "translation_uz": "misli koʻrilmagan",
+      "collocations": [
+        "on an unprecedented scale",
+        "an unprecedented increase",
+        "unprecedented demand"
+      ],
+      "word_family": [
+        {
+          "word": "precedent",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

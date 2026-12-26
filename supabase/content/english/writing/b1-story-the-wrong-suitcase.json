@@ -1,0 +1,88 @@
+{
+  "item": {
+    "slug": "b1-story-the-wrong-suitcase",
+    "title": "The Wrong Suitcase",
+    "level": "B1",
+    "prompt_text": "A student website has a story page. This month every story must begin with this sentence: ‘When I opened the suitcase, nothing inside was mine.’ Write your story. Say where you were, describe what you found in the suitcase, tell the reader what you did to find the owner, and finish with something the reader does not expect.",
+    "genre": "story",
+    "audience": "Readers of a student story page",
+    "target_grammar": "Past simple and past continuous; past perfect: had taken, had left",
+    "target_structure": "First sentence + what was inside + the search + the meeting + the surprise",
+    "target_vocabulary": [
+      "suitcase",
+      "inside",
+      "wrong",
+      "pack",
+      "card",
+      "owner",
+      "label",
+      "realise",
+      "exactly the same"
+    ],
+    "expected_length_min": 130,
+    "expected_length_max": 170,
+    "checklist": [
+      {
+        "point": "Begin with the sentence from the task",
+        "keywords": [
+          "nothing inside was mine"
+        ]
+      },
+      {
+        "point": "Say where you were",
+        "keywords": [
+          "hotel",
+          "home",
+          "airport",
+          "room",
+          "flat",
+          "station",
+          "hostel"
+        ]
+      },
+      {
+        "point": "Describe what was in the suitcase",
+        "keywords": [
+          "there was",
+          "there were",
+          "full of",
+          "i found",
+          "clothes",
+          "books",
+          "shoes"
+        ]
+      },
+      {
+        "point": "Say how you looked for the owner",
+        "keywords": [
+          "called",
+          "phone number",
+          "label",
+          "asked",
+          "airport",
+          "address",
+          "message",
+          "rang"
+        ]
+      },
+      {
+        "point": "Finish with a surprise",
+        "keywords": [
+          "strangest",
+          "surprise",
+          "turned out",
+          "couldn't believe",
+          "could not believe",
+          "didn't know",
+          "did not know",
+          "only then"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 397
+  },
+  "children": []
+}

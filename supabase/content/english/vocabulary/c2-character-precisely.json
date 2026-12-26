@@ -1,0 +1,322 @@
+{
+  "item": {
+    "title": "Character, Precisely",
+    "description": "Sum up a person in one well-chosen adjective, whether you admire them or not.",
+    "slug": "c2-character-precisely",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 490,
+    "topic": "character"
+  },
+  "children": [
+    {
+      "word": "magnanimous",
+      "part_of_speech": "adjective",
+      "definition": "Kind and forgiving, especially towards somebody you have beaten.",
+      "example": "Magnanimous in victory, she praised every one of her opponents by name.",
+      "translation_ru": "великодушный",
+      "translation_uz": "olijanob, bagʻri keng",
+      "collocations": [
+        "a magnanimous gesture",
+        "magnanimous in victory",
+        "be magnanimous enough to"
+      ],
+      "word_family": [
+        {
+          "word": "magnanimity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "magnanimously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "gregarious",
+      "part_of_speech": "adjective",
+      "definition": "Loving the company of other people.",
+      "example": "He is so gregarious that a train journey alone feels like a punishment to him.",
+      "translation_ru": "компанейский",
+      "translation_uz": "davrani, ulfatchilikni yaxshi koʻradigan",
+      "collocations": [
+        "a gregarious person",
+        "gregarious by nature",
+        "a gregarious host"
+      ],
+      "word_family": [
+        {
+          "word": "gregariousness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "fastidious",
+      "part_of_speech": "adjective",
+      "definition": "Wanting everything to be clean and correct in every small detail.",
+      "example": "Fastidious about his shoes, he polished them even before a walk in the rain.",
+      "translation_ru": "привередливый, крайне аккуратный",
+      "translation_uz": "oʻta sarishta, injiq",
+      "collocations": [
+        "fastidious about",
+        "a fastidious dresser",
+        "fastidious attention to"
+      ],
+      "word_family": [
+        {
+          "word": "fastidiously",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "fastidiousness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "aloof",
+      "part_of_speech": "adjective",
+      "definition": "Unfriendly and keeping a distance from other people.",
+      "example": "She seems aloof at parties, but the truth is that she can't hear well in crowds.",
+      "translation_ru": "отчуждённый, держащийся особняком",
+      "translation_uz": "oʻzini chetga oladigan, sovuq",
+      "collocations": [
+        "remain aloof",
+        "keep yourself aloof from",
+        "seem aloof"
+      ],
+      "word_family": [
+        {
+          "word": "aloofness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "unassuming",
+      "part_of_speech": "adjective",
+      "definition": "Quiet about your own abilities and not wanting to be noticed.",
+      "example": "The unassuming man who served our tea turned out to own the hotel.",
+      "translation_ru": "непритязательный, скромный",
+      "translation_uz": "oʻzini koʻz-koʻz qilmaydigan, kamsuqum",
+      "collocations": [
+        "an unassuming manner",
+        "quiet and unassuming",
+        "an unassuming person"
+      ],
+      "word_family": [
+        {
+          "word": "unassumingly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "capricious",
+      "part_of_speech": "adjective",
+      "definition": "Changing your mood or opinion suddenly, for no clear reason.",
+      "example": "Working for a capricious director means rewriting the same scene every morning.",
+      "translation_ru": "капризный, непостоянный",
+      "translation_uz": "beqaror, kayfiyati tez oʻzgaradigan",
+      "collocations": [
+        "a capricious ruler",
+        "capricious weather",
+        "capricious behaviour"
+      ],
+      "word_family": [
+        {
+          "word": "caprice",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "capriciously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "intrepid",
+      "part_of_speech": "adjective",
+      "definition": "Not afraid of danger, especially when travelling or exploring.",
+      "example": "A few intrepid travellers crossed the desert by bicycle.",
+      "translation_ru": "бесстрашный",
+      "translation_uz": "qoʻrqmas, jasur",
+      "collocations": [
+        "an intrepid explorer",
+        "an intrepid traveller",
+        "an intrepid reporter"
+      ],
+      "word_family": [
+        {
+          "word": "intrepidly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "stoical",
+      "part_of_speech": "adjective",
+      "definition": "Accepting pain or trouble without complaining.",
+      "example": "My stoical grandmother mentioned her broken wrist only when we asked about dinner.",
+      "translation_ru": "стойкий, терпеливо переносящий",
+      "translation_uz": "matonatli, nolimaydigan",
+      "collocations": [
+        "a stoical attitude",
+        "stoical about",
+        "remain stoical"
+      ],
+      "word_family": [
+        {
+          "word": "stoicism",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "stoically",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "stoic",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "frugal",
+      "part_of_speech": "adjective",
+      "definition": "Careful to spend and use only what you really need.",
+      "example": "They led a frugal life and travelled every summer on what they saved.",
+      "translation_ru": "бережливый",
+      "translation_uz": "tejamkor",
+      "collocations": [
+        "a frugal life",
+        "frugal habits",
+        "a frugal meal"
+      ],
+      "word_family": [
+        {
+          "word": "frugality",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "frugally",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "tenacious",
+      "part_of_speech": "adjective",
+      "definition": "Refusing to give up or let go.",
+      "example": "The tenacious reporter called the same office forty times until somebody answered.",
+      "translation_ru": "упорный, настойчивый",
+      "translation_uz": "boʻsh kelmaydigan, tirishqoq",
+      "collocations": [
+        "a tenacious opponent",
+        "a tenacious grip",
+        "a tenacious defender"
+      ],
+      "word_family": [
+        {
+          "word": "tenacity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "tenaciously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "shrewd",
+      "part_of_speech": "adjective",
+      "definition": "Good at judging people and situations, and able to use this to gain an advantage.",
+      "example": "A shrewd buyer never shows the seller which carpet he likes best.",
+      "translation_ru": "проницательный, расчётливый",
+      "translation_uz": "ziyrak, ishning koʻzini biladigan",
+      "collocations": [
+        "a shrewd businesswoman",
+        "a shrewd move",
+        "a shrewd judge of character"
+      ],
+      "word_family": [
+        {
+          "word": "shrewdly",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "shrewdness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "taciturn",
+      "part_of_speech": "adjective",
+      "definition": "Tending to say very little.",
+      "example": "The taciturn fisherman answered all our questions with a nod.",
+      "translation_ru": "неразговорчивый, молчаливый",
+      "translation_uz": "kamgap, indamas",
+      "collocations": [
+        "a taciturn man",
+        "notoriously taciturn"
+      ],
+      "word_family": [
+        {
+          "word": "taciturnity",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "unscrupulous",
+      "part_of_speech": "adjective",
+      "definition": "Ready to do dishonest things to get what you want.",
+      "example": "Unscrupulous sellers wound back the mileage on old taxis.",
+      "translation_ru": "беспринципный, недобросовестный",
+      "translation_uz": "vijdonsiz, insofsiz",
+      "collocations": [
+        "unscrupulous dealers",
+        "an unscrupulous landlord",
+        "unscrupulous methods"
+      ],
+      "word_family": [
+        {
+          "word": "scruple",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "scrupulous",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "unscrupulously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "affable",
+      "part_of_speech": "adjective",
+      "definition": "Pleasant, relaxed and easy to talk to.",
+      "example": "The new boss turned out to be so affable that even the shyest trainees chatted to him freely.",
+      "translation_ru": "приветливый, обходительный",
+      "translation_uz": "xushmuomala, ochiqkoʻngil",
+      "collocations": [
+        "an affable manner",
+        "an affable host",
+        "affable and relaxed"
+      ],
+      "word_family": [
+        {
+          "word": "affability",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "affably",
+          "part_of_speech": "adverb"
+        }
+      ]
+    }
+  ]
+}

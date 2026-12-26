@@ -1,0 +1,94 @@
+{
+  "item": {
+    "slug": "c2-column-in-praise-of-doing-it-badly",
+    "title": "Column: In Praise of Doing It Badly",
+    "level": "C2",
+    "prompt_text": "A weekend newspaper wants a humorous column in praise of having a hobby you are bad at. The editor writes: ‘Make people laugh, but let there be a real argument underneath. And please, no list of tips.’ Write the column. Use an example of your own incompetence, take on the modern habit of turning every interest into self-improvement or income, and allow at least one serious thought to come through.",
+    "genre": "humorous column",
+    "audience": "Readers of a weekend newspaper",
+    "target_grammar": "Comic exaggeration and understatement; parallelism; shifts of register",
+    "target_structure": "Confession → the scene → the argument → the serious thought → comic return",
+    "target_vocabulary": [
+      "hopeless",
+      "amateur",
+      "progress",
+      "judged",
+      "competence",
+      "attention",
+      "productive",
+      "mastery",
+      "dignity"
+    ],
+    "expected_length_min": 260,
+    "expected_length_max": 330,
+    "checklist": [
+      {
+        "point": "Confess to something you do badly",
+        "keywords": [
+          "badly",
+          "bad at",
+          "terrible",
+          "worst",
+          "hopeless",
+          "cannot",
+          "can't"
+        ]
+      },
+      {
+        "point": "Make it concrete with a scene or detail",
+        "keywords": [
+          "my teacher",
+          "my neighbour",
+          "neighbours",
+          "on tuesday",
+          "the dog",
+          "one evening",
+          "once"
+        ]
+      },
+      {
+        "point": "Take on the habit of turning hobbies into work",
+        "keywords": [
+          "sell",
+          "money",
+          "income",
+          "progress",
+          "improve",
+          "productive",
+          "followers",
+          "goal"
+        ]
+      },
+      {
+        "point": "Let one serious thought come through",
+        "keywords": [
+          "freedom",
+          "child",
+          "fail",
+          "attention",
+          "afraid",
+          "worth",
+          "nobody",
+          "mark",
+          "judged"
+        ]
+      },
+      {
+        "point": "Return to the joke at the end",
+        "keywords": [
+          "again",
+          "still",
+          "meanwhile",
+          "next",
+          "as for",
+          "on tuesday"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 410
+  },
+  "children": []
+}

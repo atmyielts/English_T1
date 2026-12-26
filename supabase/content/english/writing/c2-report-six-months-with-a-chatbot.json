@@ -1,0 +1,93 @@
+{
+  "item": {
+    "slug": "c2-report-six-months-with-a-chatbot",
+    "title": "Report: Six Months With a Chatbot",
+    "level": "C2",
+    "prompt_text": "An online bookshop introduced a customer service chatbot six months ago. The director is pleased with it and now wants to end human chat after 6 p.m. You have been asked for a report. These are the facts:\n- The chatbot closes 64% of chats without a human.\n- The average time to a first reply fell from 11 minutes to a few seconds.\n- Customer satisfaction fell from 4.3 to 3.9 out of 5.\n- Customers who wrote again within 48 hours rose from 12% to 21%.\n- Staff say the chats that reach them are longer and angrier than before.\n- The shop did not need its usual two temporary workers in December.\nWrite the report. Interpret the figures together and not one by one, separate what is known from what is likely, and advise the director on the evening plan.",
+    "genre": "report",
+    "audience": "The director of an online bookshop",
+    "target_grammar": "Interpretive hedging; contrastive linking; nominalisation; impersonal recommendations",
+    "target_structure": "Question and answer in brief → what has improved → what the figures hide → evening plan → what to measure",
+    "target_vocabulary": [
+      "resolve",
+      "satisfaction",
+      "repeat contact",
+      "misleading",
+      "escalate",
+      "correlate",
+      "saving",
+      "interim",
+      "metric"
+    ],
+    "expected_length_min": 270,
+    "expected_length_max": 340,
+    "checklist": [
+      {
+        "point": "Give the main conclusion early",
+        "keywords": [
+          "summary",
+          "in short",
+          "conclusion",
+          "this report",
+          "recommend"
+        ]
+      },
+      {
+        "point": "Acknowledge what has improved",
+        "keywords": [
+          "seconds",
+          "first reply",
+          "temporary",
+          "saving",
+          "faster",
+          "december"
+        ]
+      },
+      {
+        "point": "Combine figures to question the 64 per cent",
+        "keywords": [
+          "64",
+          "repeat",
+          "21",
+          "48 hours",
+          "closed"
+        ]
+      },
+      {
+        "point": "Separate what is known from what is likely",
+        "keywords": [
+          "likely",
+          "probably",
+          "we do not know",
+          "cannot be certain",
+          "suggests",
+          "may",
+          "no evidence"
+        ]
+      },
+      {
+        "point": "Advise the director on the evening plan",
+        "keywords": [
+          "evening",
+          "6 p.m",
+          "after six"
+        ]
+      },
+      {
+        "point": "Say what should be measured next",
+        "keywords": [
+          "measure",
+          "record",
+          "track",
+          "compare",
+          "review"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 403
+  },
+  "children": []
+}

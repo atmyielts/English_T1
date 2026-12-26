@@ -1,0 +1,76 @@
+{
+  "item": {
+    "slug": "b1-a-time-you-helped-a-stranger",
+    "title": "A Time You Helped a Stranger",
+    "level": "B1",
+    "prompt_text": "Tell a story about a time you helped someone you didn't know, or a time a stranger helped you. Say where you were and what was happening, what the problem was, what you or the other person did, and how it ended.",
+    "prompt_type": "storytelling",
+    "task_type": "story",
+    "target_duration_seconds": 95,
+    "target_grammar": "past continuous for background, past simple for events; so … that",
+    "fluency_objective": "Begin with the scene (place, weather, what people were doing) before the problem appears.",
+    "pronunciation_objective": "Make the turning point clear: pause before 'suddenly' or 'then', and say the next few words more quickly.",
+    "target_vocabulary": [
+      "I was waiting for",
+      "looked worried",
+      "it turned out that",
+      "I offered to",
+      "so nervous that",
+      "to my surprise",
+      "I've never forgotten"
+    ],
+    "cues": [
+      {
+        "text": "the place and what was happening",
+        "keywords": [
+          "was waiting",
+          "was walking",
+          "was going",
+          "was raining",
+          "was sitting",
+          "were looking"
+        ]
+      },
+      {
+        "text": "the problem",
+        "keywords": [
+          "worried",
+          "lost",
+          "problem",
+          "broke",
+          "opened",
+          "fell",
+          "couldn't"
+        ]
+      },
+      {
+        "text": "what you or the other person did",
+        "keywords": [
+          "offered",
+          "helped",
+          "carry",
+          "gave",
+          "showed",
+          "caught",
+          "called"
+        ]
+      },
+      {
+        "text": "how it ended",
+        "keywords": [
+          "when we got",
+          "in the end",
+          "finally",
+          "to my surprise",
+          "said",
+          "thanked",
+          "never forgotten"
+        ]
+      }
+    ],
+    "model_opening": "Last spring, I was waiting for a bus outside the hospital in my town.",
+    "model_answer": "Last spring, I was waiting for a bus outside the hospital in my town. It was raining, and most people were looking at their phones. Next to me, there was an old man with a big birthday cake in a box, and he looked worried. Then the bottom of the box opened. I put out my hands and caught the cake, and there was cream up to my elbows! It turned out that he was taking it to his wife, who was on the third floor. It was her seventieth birthday, and they'd been married for fifty years. The box was too wet to use, so I offered to carry the cake with him. We walked through the hospital very slowly, and he was so nervous that he counted the steps out loud. A nurse gave us a tray and tried not to laugh. When we got to the room, half of the writing was on my jacket. To my surprise, his wife looked at me, not at the cake, and said, 'Sit down, you're having the first piece.' I missed two buses, and I've never forgotten the taste of that cake.",
+    "sort_order": 416
+  },
+  "children": []
+}

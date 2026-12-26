@@ -1,0 +1,72 @@
+{
+  "item": {
+    "slug": "a2-ask-a-neighbour-to-be-quieter",
+    "title": "Ask a Neighbour to Be Quieter",
+    "level": "A2",
+    "prompt_text": "It is ten in the evening. Your upstairs neighbour is playing loud music, and you have an exam in the morning. Knock on the door. Introduce yourself, explain the problem politely, ask for what you want, and say something friendly before you go.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 65,
+    "target_grammar": "polite requests: Could you…? Would you mind…? present continuous for now",
+    "fluency_objective": "Start softly with 'Sorry to bother you' and don't rush to the complaint.",
+    "pronunciation_objective": "Use a gentle voice that starts high and falls in 'Could you turn it down a little?' A flat voice sounds angry.",
+    "target_vocabulary": [
+      "sorry to bother you",
+      "I live downstairs",
+      "I'm trying to",
+      "could you turn it down",
+      "just for tonight",
+      "I don't mind",
+      "good luck with"
+    ],
+    "cues": [
+      {
+        "text": "who you are",
+        "keywords": [
+          "i live",
+          "i'm your neighbour",
+          "i'm your neighbor",
+          "downstairs",
+          "my name"
+        ]
+      },
+      {
+        "text": "the problem",
+        "keywords": [
+          "exam",
+          "study",
+          "sleep",
+          "i can hear",
+          "loud",
+          "noise"
+        ]
+      },
+      {
+        "text": "your polite request",
+        "keywords": [
+          "could you",
+          "would you mind",
+          "can you",
+          "turn it down",
+          "please"
+        ]
+      },
+      {
+        "text": "something friendly",
+        "keywords": [
+          "thank you",
+          "thanks",
+          "kind",
+          "good music",
+          "good luck",
+          "have a good",
+          "good night"
+        ]
+      }
+    ],
+    "model_opening": "Hi, sorry to bother you. I'm Jamshid.",
+    "model_answer": "Hi, sorry to bother you. I'm Jamshid. I live downstairs, in number eight. I think we met by the lift last week. You were carrying a guitar! Listen, I have a chemistry exam at eight tomorrow morning, and I'm trying to study. The walls here are very thin, so I can hear every song. Could you turn it down a little, please? It's just for tonight. At the weekend I don't mind at all, and actually you play some really good music. What was that last song? Oh, it was you? Wow, you're good! OK, I have to go back to my chemistry. Thank you, that's really kind. And good luck with your concert. Can I buy a ticket?",
+    "sort_order": 412
+  },
+  "children": []
+}

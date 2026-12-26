@@ -1,0 +1,66 @@
+{
+  "item": {
+    "slug": "a2-call-the-dentist",
+    "title": "Call the Dentist for an Appointment",
+    "level": "A2",
+    "prompt_text": "You have toothache. Call the dentist's reception. Explain the problem and when it started, ask for an appointment this week, say one day you can't come and why, and give your name and phone number.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 60,
+    "target_grammar": "past simple and present simple together: it started…, it hurts when…; can / can't for times",
+    "fluency_objective": "Speak in phone-call order: greeting, problem, day and time, your details, thanks.",
+    "pronunciation_objective": "Give your phone number in small groups, with a short stop after each group.",
+    "target_vocabulary": [
+      "I'm calling because",
+      "a toothache",
+      "it hurts when",
+      "make an appointment",
+      "are you free",
+      "I can't come",
+      "my number is"
+    ],
+    "cues": [
+      {
+        "text": "the problem and when it started",
+        "keywords": [
+          "tooth",
+          "hurts",
+          "pain",
+          "started",
+          "since"
+        ]
+      },
+      {
+        "text": "asking for an appointment",
+        "keywords": [
+          "appointment",
+          "see the dentist",
+          "are you free",
+          "can i come"
+        ]
+      },
+      {
+        "text": "a day you can't come and why",
+        "keywords": [
+          "can't come",
+          "i'm not free",
+          "i'm busy",
+          "i can't"
+        ]
+      },
+      {
+        "text": "your name and number",
+        "keywords": [
+          "my name",
+          "my number",
+          "phone number",
+          "this is"
+        ]
+      }
+    ],
+    "model_opening": "Good morning. I'm calling because I have a toothache.",
+    "model_answer": "Good morning. I'm calling because I have a toothache. It started on Sunday when I was eating nuts, and now it hurts when I drink something cold. Can I make an appointment for this week, please? I can't come on Wednesday because I have an exam. Are you free on Thursday afternoon? Half past three is perfect. How long does it usually take? I have to pick up my little sister from school at five. OK, good. My name is Nilufar Karimova, and my number is ninety, one two three, forty-five, sixty-seven. Do I have to bring anything? Just my passport? Great. Thank you, see you on Thursday.",
+    "sort_order": 410
+  },
+  "children": []
+}

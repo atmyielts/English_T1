@@ -1,0 +1,72 @@
+{
+  "item": {
+    "slug": "c1-turn-down-an-offer-gracefully",
+    "title": "Turn Down an Offer Without Closing the Door",
+    "level": "C1",
+    "prompt_text": "A former manager you respect has offered you a senior role in her new company. After two weeks of thought, you've decided to say no. Call her. Give your decision early, explain it honestly without making her feel judged, resist one attempt to change your mind, and keep the relationship open with something more specific than 'let's stay in touch'.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 145,
+    "target_grammar": "distancing past and tentative forms: I wanted to tell you, I was hoping; much as I'd like to",
+    "fluency_objective": "Don't bury the 'no' under compliments. Say it within the first thirty seconds, then be warm.",
+    "pronunciation_objective": "Say 'I'm going to say no' with a clear, gentle fall. If it rises, she'll hear an invitation to negotiate.",
+    "target_vocabulary": [
+      "I didn't want to keep you waiting",
+      "I'm going to say no",
+      "much as I",
+      "it's not a question of",
+      "it wouldn't be fair",
+      "tempting",
+      "point them in your direction"
+    ],
+    "cues": [
+      {
+        "text": "your decision, early and clearly",
+        "keywords": [
+          "say no",
+          "turn it down",
+          "i can't accept",
+          "decided not to",
+          "i won't be"
+        ]
+      },
+      {
+        "text": "the honest reason",
+        "keywords": [
+          "real reason",
+          "degree",
+          "family",
+          "it wouldn't be fair",
+          "commit"
+        ]
+      },
+      {
+        "text": "resisting an attempt to change your mind",
+        "keywords": [
+          "not a question of",
+          "wouldn't work",
+          "that's very generous",
+          "even if",
+          "if you'd offered",
+          "honestly"
+        ]
+      },
+      {
+        "text": "something specific for the future",
+        "keywords": [
+          "what i can do",
+          "i'd happily",
+          "point them",
+          "introduce",
+          "in eighteen months",
+          "recommend",
+          "next year"
+        ]
+      }
+    ],
+    "model_opening": "Hi, Gulnora, is this a good moment?",
+    "model_answer": "Hi, Gulnora, is this a good moment? I said I'd ring by Friday, and I didn't want to keep you waiting, so I'll tell you straight away: I'm going to say no. I know. I've been putting off this call since breakfast. It was an extraordinary offer, and the fact that you thought of me means more than I can sensibly say on the phone. Let me give you the real reason, because you'd see through a polite one. You need someone who'll live and breathe this for two years. I remember what the first two years looked like last time, I was there, and I loved it. But I started my evening degree in September, and I've already missed one exam in my life for a product launch. Much as I admire what you're building, I'd be doing one of the two things badly, and it wouldn't be fair to you to find out in March which one. No, honestly, it's not a question of money. That's very generous, and if you say a number again I'll have to hang up. If you'd offered me twice as much, I'd simply have felt twice as guilty. And part time wouldn't work either. You'd be kind about it, and the team would quietly do the rest of my job. Here's what I can do, though, if it's any use. You said the hardest part would be the first three hires. I'd happily sit in on those interviews with you, as a friend, on Saturday mornings. And there are two people I worked with last year who are better at operations than I am. If you like, I'll ask them this week and point them in your direction. Then in eighteen months, when I've got my piece of paper, I'd love you to ask me again, though I'll understand if the chair's taken. Is it still tempting? Of course it is. That's why I'm doing this by phone and not in your office.",
+    "sort_order": 448
+  },
+  "children": []
+}

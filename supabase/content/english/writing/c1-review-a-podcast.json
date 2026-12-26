@@ -1,0 +1,95 @@
+{
+  "item": {
+    "slug": "c1-review-a-podcast",
+    "title": "Review a Podcast Series",
+    "level": "C1",
+    "prompt_text": "A weekly culture newsletter asks readers to review a podcast or audio series that deserves a bigger audience, or that has a bigger audience than it deserves. Choose a series you know well, or invent one that you can describe in detail. Say what it sets out to do, judge whether it succeeds by looking closely at one episode, comment on the presenter and the sound as well as the content, and say who should listen and who should not.",
+    "genre": "review",
+    "audience": "Readers of a weekly culture newsletter",
+    "target_grammar": "Evaluative language; participle clauses; comparison and contrast",
+    "target_structure": "Hook and premise → one episode in close-up → presenter and sound → weakness → who it is for",
+    "target_vocabulary": [
+      "episode",
+      "presenter",
+      "premise",
+      "pace",
+      "narrator",
+      "engaging",
+      "overlook",
+      "indulgent",
+      "listener",
+      "subtle"
+    ],
+    "expected_length_min": 230,
+    "expected_length_max": 300,
+    "checklist": [
+      {
+        "point": "Say what the series sets out to do",
+        "keywords": [
+          "each episode",
+          "series",
+          "premise",
+          "sets out",
+          "idea is",
+          "aims"
+        ]
+      },
+      {
+        "point": "Look closely at one episode",
+        "keywords": [
+          "third episode",
+          "second episode",
+          "first episode",
+          "fourth episode",
+          "fifth episode",
+          "one episode",
+          "best episode",
+          "episode about",
+          "episode in which"
+        ]
+      },
+      {
+        "point": "Comment on the presenter and the sound",
+        "keywords": [
+          "presenter",
+          "voice",
+          "sound",
+          "music",
+          "silence",
+          "recorded",
+          "microphone"
+        ]
+      },
+      {
+        "point": "Point out a weakness",
+        "keywords": [
+          "however",
+          "weakness",
+          "less convincing",
+          "unfortunately",
+          "my only",
+          "frustrat",
+          "trouble",
+          "disappoint",
+          "too often"
+        ]
+      },
+      {
+        "point": "Say who should listen and who should not",
+        "keywords": [
+          "if you",
+          "anyone who",
+          "listeners who",
+          "recommend",
+          "not for",
+          "avoid"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 406
+  },
+  "children": []
+}

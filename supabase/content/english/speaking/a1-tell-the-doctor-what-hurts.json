@@ -1,0 +1,71 @@
+{
+  "item": {
+    "slug": "a1-tell-the-doctor-what-hurts",
+    "title": "Tell the Doctor What Hurts",
+    "level": "A1",
+    "prompt_text": "You are at a clinic. The doctor says: 'Hello. What's the problem?' Say hello, say what hurts and how you feel, say when it started, and ask if you can go to work or school tomorrow.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 40,
+    "target_grammar": "I have a…; my … hurts; Can I…?",
+    "fluency_objective": "Speak slowly and leave a small stop between the problems, so the doctor can write them down.",
+    "pronunciation_objective": "Say 'hurts' with a clear /ts/ at the end, and say the /h/ in 'hurts', 'have' and 'head'.",
+    "target_vocabulary": [
+      "my throat hurts",
+      "I have a headache",
+      "a cough",
+      "I feel tired",
+      "it started on",
+      "can I go",
+      "thank you, doctor"
+    ],
+    "cues": [
+      {
+        "text": "hello to the doctor",
+        "keywords": [
+          "hello",
+          "good morning",
+          "good afternoon",
+          "hi"
+        ]
+      },
+      {
+        "text": "what hurts and how you feel",
+        "keywords": [
+          "hurts",
+          "headache",
+          "cough",
+          "tired",
+          "stomach",
+          "temperature",
+          "feel"
+        ]
+      },
+      {
+        "text": "when it started",
+        "keywords": [
+          "started",
+          "monday",
+          "yesterday",
+          "this morning",
+          "two days",
+          "last night",
+          "on sunday"
+        ]
+      },
+      {
+        "text": "a question about tomorrow",
+        "keywords": [
+          "can i go",
+          "tomorrow",
+          "can i work",
+          "stay at home"
+        ]
+      }
+    ],
+    "model_opening": "Hello, doctor. I'm not very well.",
+    "model_answer": "Hello, doctor. I'm not very well. My throat hurts, and I have a headache. I have a cough too, and it's bad at night, so I don't sleep well. I feel tired all day. It started on Monday, after a football game in the rain. Today is Wednesday, and I'm not better. I drink hot tea with honey, but my throat still hurts. Can I go to work tomorrow? OK, I can stay at home. Thank you, doctor.",
+    "sort_order": 408
+  },
+  "children": []
+}

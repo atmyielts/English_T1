@@ -1,0 +1,77 @@
+{
+  "item": {
+    "slug": "b1-a-skill-school-did-not-teach-you",
+    "title": "A Useful Skill School Didn't Teach You",
+    "level": "B1",
+    "prompt_text": "Think of something useful that school didn't teach you, such as cooking, repairing things, talking on the phone or managing your time. Explain how you learned it, why it is useful, and whether schools should teach it.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 85,
+    "target_grammar": "past simple vs present perfect; had to; I wish I had learned…",
+    "fluency_objective": "Tell the short story of how you learned it before you give your opinion about schools.",
+    "pronunciation_objective": "Say 'learned' and 'taught' clearly: /lɜːnd/ ends in /nd/, and /tɔːt/ has no /g/ and rhymes with 'sport' in British English.",
+    "target_vocabulary": [
+      "nobody taught me",
+      "I had no idea how to",
+      "step by step",
+      "it comes in useful",
+      "I wish",
+      "instead of",
+      "a couple of hours"
+    ],
+    "cues": [
+      {
+        "text": "the skill",
+        "keywords": [
+          "how to",
+          "skill",
+          "cook",
+          "repair",
+          "money",
+          "drive",
+          "speak",
+          "on the phone"
+        ]
+      },
+      {
+        "text": "how you learned it",
+        "keywords": [
+          "learned",
+          "learnt",
+          "helped me",
+          "showed me",
+          "told me",
+          "video",
+          "practised",
+          "practiced",
+          "step by step"
+        ]
+      },
+      {
+        "text": "why it is useful",
+        "keywords": [
+          "useful",
+          "helps me",
+          "all the time",
+          "need",
+          "now i can"
+        ]
+      },
+      {
+        "text": "whether schools should teach it",
+        "keywords": [
+          "at school",
+          "schools should",
+          "school should",
+          "students",
+          "lessons",
+          "i wish"
+        ]
+      }
+    ],
+    "model_opening": "Nobody taught me how to talk to strangers on the phone.",
+    "model_answer": "Nobody taught me how to talk to strangers on the phone. It sounds silly, but when I was eighteen, I got a summer job at a furniture shop, and on my first day the manager gave me a list of thirty customers to call. I had no idea how to begin. I called the first one and said, 'Hello, your sofa,' and then I forgot everything. After that, an older colleague helped me step by step. She told me to write down my first sentence, to smile while I was speaking, and to repeat the important information at the end. By August, I wasn't scared any more. It comes in useful all the time. I've called banks, landlords and even a professor abroad. My friends send ten messages instead of making one call, and then they wait three days for an answer. I wish we had practised this at school. It wouldn't take long, just a couple of hours with some role-plays, and I think it would help shy students the most.",
+    "sort_order": 411
+  },
+  "children": []
+}

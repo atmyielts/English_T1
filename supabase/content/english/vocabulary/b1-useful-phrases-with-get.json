@@ -1,0 +1,187 @@
+{
+  "item": {
+    "title": "Useful phrases with get",
+    "description": "Everyday phrases with the verb \"get\" about people, places and feelings.",
+    "slug": "b1-useful-phrases-with-get",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 500,
+    "topic": "phrases with get"
+  },
+  "children": [
+    {
+      "word": "get to know",
+      "part_of_speech": "phrase",
+      "definition": "To learn more and more about a person until you are friends.",
+      "example": "He seems cold at first, but he's very kind when you get to know him.",
+      "translation_ru": "узнать поближе",
+      "translation_uz": "yaqindan tanib olmoq",
+      "collocations": [
+        "get to know someone",
+        "get to know each other",
+        "get to know a city"
+      ]
+    },
+    {
+      "word": "get back",
+      "part_of_speech": "phrasal verb",
+      "definition": "To return to a place.",
+      "example": "It's a long drive, so we won't get back home before midnight.",
+      "translation_ru": "вернуться",
+      "translation_uz": "qaytib kelmoq",
+      "collocations": [
+        "get back home",
+        "get back late",
+        "get back from a trip"
+      ]
+    },
+    {
+      "word": "get together",
+      "part_of_speech": "phrasal verb",
+      "definition": "To meet as a group and spend time with each other.",
+      "example": "All my cousins get together at our house every New Year.",
+      "translation_ru": "собираться вместе",
+      "translation_uz": "yigʻilishmoq, bir joyga toʻplanmoq",
+      "collocations": [
+        "get together with friends",
+        "get together for dinner",
+        "get together once a month"
+      ],
+      "word_family": [
+        {
+          "word": "get-together",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "get over",
+      "part_of_speech": "phrasal verb",
+      "definition": "To feel well or happy again after something bad.",
+      "example": "It took her a month to get over the flu.",
+      "translation_ru": "оправиться от",
+      "translation_uz": "oʻziga kelmoq, (kasallikdan) tuzalib ketmoq",
+      "collocations": [
+        "get over an illness",
+        "get over a shock",
+        "get over the flu"
+      ]
+    },
+    {
+      "word": "get stuck",
+      "part_of_speech": "phrase",
+      "definition": "To be in a place or situation that you can't move out of.",
+      "example": "Don't use the old lift. People often get stuck in it.",
+      "translation_ru": "застрять",
+      "translation_uz": "tiqilib qolmoq",
+      "collocations": [
+        "get stuck in a lift",
+        "get stuck in traffic",
+        "get stuck on a question"
+      ]
+    },
+    {
+      "word": "get in touch with",
+      "part_of_speech": "phrase",
+      "definition": "To call or write to someone.",
+      "example": "You can get in touch with us by phone or email.",
+      "translation_ru": "связаться с",
+      "translation_uz": "bogʻlanmoq",
+      "collocations": [
+        "get in touch with a friend",
+        "get in touch with the office",
+        "get in touch with us"
+      ]
+    },
+    {
+      "word": "get involved in",
+      "part_of_speech": "phrase",
+      "definition": "To begin to take an active role in something.",
+      "example": "I'd like to get involved in the school theatre club.",
+      "translation_ru": "включиться в, принять участие в",
+      "translation_uz": "...da faol qatnasha boshlamoq, ...ga aralashmoq",
+      "collocations": [
+        "get involved in a project",
+        "get involved in sport",
+        "get involved in an argument"
+      ],
+      "word_family": [
+        {
+          "word": "involvement",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "get through",
+      "part_of_speech": "phrasal verb",
+      "definition": "To reach the end of a hard time.",
+      "example": "It was a difficult winter, but we helped each other to get through it.",
+      "translation_ru": "пережить (трудное время)",
+      "translation_uz": "(qiyin kunlarni) yengib oʻtmoq",
+      "collocations": [
+        "get through a hard time",
+        "get through the winter",
+        "get through the day"
+      ]
+    },
+    {
+      "word": "get away",
+      "part_of_speech": "phrasal verb",
+      "definition": "To escape from a person or place.",
+      "example": "The cat ran under the car to get away from the dog.",
+      "translation_ru": "убежать, вырваться",
+      "translation_uz": "qochib qutulmoq",
+      "collocations": [
+        "get away from the city",
+        "get away from the police",
+        "get away for a few days"
+      ]
+    },
+    {
+      "word": "get dark",
+      "part_of_speech": "phrase",
+      "definition": "To lose the light of the sun at the end of the day.",
+      "example": "We should go home before it starts to get dark.",
+      "translation_ru": "темнеть",
+      "translation_uz": "qorongʻi tushmoq",
+      "collocations": [
+        "get dark early",
+        "before it gets dark",
+        "start to get dark"
+      ],
+      "word_family": [
+        {
+          "word": "darkness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "get tired of",
+      "part_of_speech": "phrase",
+      "definition": "To become bored or annoyed with something after too much of it.",
+      "example": "I love this song. I never get tired of listening to it.",
+      "translation_ru": "устать от (надоело)",
+      "translation_uz": "bezor boʻlmoq",
+      "collocations": [
+        "get tired of waiting",
+        "get tired of the same food",
+        "never get tired of it"
+      ]
+    },
+    {
+      "word": "get ready",
+      "part_of_speech": "phrase",
+      "definition": "To do the things you need to do before going out or starting something.",
+      "example": "It takes my sister two hours to get ready for a party.",
+      "translation_ru": "собираться, готовиться",
+      "translation_uz": "tayyorlanmoq, otlanmoq",
+      "collocations": [
+        "get ready for school",
+        "get ready to leave",
+        "get ready quickly"
+      ]
+    }
+  ]
+}

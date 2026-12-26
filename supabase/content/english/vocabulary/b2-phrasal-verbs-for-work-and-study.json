@@ -1,0 +1,199 @@
+{
+  "item": {
+    "title": "Phrasal Verbs for Work and Study",
+    "description": "Say what happens to tasks, problems and offers at work or university with the phrasal verbs people use every day.",
+    "slug": "b2-phrasal-verbs-for-work-and-study",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 450,
+    "topic": "phrasal verbs at work"
+  },
+  "children": [
+    {
+      "word": "carry out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To do and complete a task, a plan or a piece of research.",
+      "example": "The students carried out a small survey about how people travel to work.",
+      "translation_ru": "проводить, выполнять",
+      "translation_uz": "oʻtkazmoq, amalga oshirmoq",
+      "collocations": [
+        "carry out research",
+        "carry out an experiment",
+        "carry out instructions"
+      ]
+    },
+    {
+      "word": "set up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To start a business, an organisation or a system.",
+      "example": "Two of my classmates set up a small company that repairs old laptops.",
+      "translation_ru": "основать, открыть (дело)",
+      "translation_uz": "tashkil qilmoq, ochmoq (ish, korxona)",
+      "collocations": [
+        "set up a business",
+        "set up a club",
+        "set up a website"
+      ],
+      "word_family": [
+        {
+          "word": "set-up",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "brush up on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To practise and improve a skill or knowledge that you have partly forgotten.",
+      "example": "I need to brush up on my French before the conference in Lyon.",
+      "translation_ru": "освежить (знания)",
+      "translation_uz": "(bilimni) yangilab olmoq, takrorlab olmoq",
+      "collocations": [
+        "brush up on your English",
+        "brush up on the grammar",
+        "brush up on your skills"
+      ]
+    },
+    {
+      "word": "keep up with",
+      "part_of_speech": "phrasal verb",
+      "definition": "To move or learn at the same speed as other people or things.",
+      "example": "He speaks so fast that I can hardly keep up with him.",
+      "translation_ru": "успевать за, не отставать от",
+      "translation_uz": "ortda qolmaslik, ulgurib yurmoq",
+      "collocations": [
+        "keep up with the class",
+        "keep up with the news",
+        "keep up with changes"
+      ]
+    },
+    {
+      "word": "look into",
+      "part_of_speech": "phrasal verb",
+      "definition": "To try to find out the facts about a problem or a situation.",
+      "example": "The police are looking into why the alarm did not ring that night.",
+      "translation_ru": "разобраться в чём-либо, изучить вопрос",
+      "translation_uz": "tekshirib koʻrmoq, surishtirmoq",
+      "collocations": [
+        "look into a problem",
+        "look into a complaint",
+        "look into the matter"
+      ]
+    },
+    {
+      "word": "take on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To accept extra work or a new duty.",
+      "example": "She can't take on another project this month because she is already working late every night.",
+      "translation_ru": "брать на себя",
+      "translation_uz": "zimmasiga olmoq",
+      "collocations": [
+        "take on extra work",
+        "take on responsibility",
+        "take on a role"
+      ]
+    },
+    {
+      "word": "sort out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To deal with a problem successfully or put a confusing situation in order.",
+      "example": "There was a mistake in my visa application, but one phone call sorted out the whole mess.",
+      "translation_ru": "уладить",
+      "translation_uz": "hal qilmoq, tartibga keltirmoq",
+      "collocations": [
+        "sort out a problem",
+        "sort out the paperwork",
+        "sort out the details"
+      ]
+    },
+    {
+      "word": "run into",
+      "part_of_speech": "phrasal verb",
+      "definition": "To meet somebody by chance.",
+      "example": "I often run into my first teacher at the market on Sundays.",
+      "translation_ru": "случайно встретить",
+      "translation_uz": "tasodifan uchratib qolmoq",
+      "collocations": [
+        "run into a friend",
+        "run into an old classmate"
+      ]
+    },
+    {
+      "word": "cut back on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To use, do or spend less of something.",
+      "example": "The office is trying to cut back on paper, so the reports are now sent by email.",
+      "translation_ru": "сократить (расходы, потребление)",
+      "translation_uz": "kamaytirmoq, tejamoq",
+      "collocations": [
+        "cut back on spending",
+        "cut back on sugar",
+        "cut back on staff"
+      ],
+      "word_family": [
+        {
+          "word": "cutback",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "point out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To tell somebody a fact or a mistake that they have not noticed.",
+      "example": "My teacher pointed out that I had spelled the title of my own essay wrong.",
+      "translation_ru": "указать на что-либо, обратить внимание",
+      "translation_uz": "koʻrsatib oʻtmoq, eʼtiborini qaratmoq",
+      "collocations": [
+        "point out a mistake",
+        "point out the difference",
+        "as he pointed out"
+      ]
+    },
+    {
+      "word": "drop out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To leave school, university or a course before you have finished it.",
+      "example": "Two students dropped out after the first term because the course was not what they expected.",
+      "translation_ru": "бросить учёбу",
+      "translation_uz": "oʻqishni tashlab ketmoq",
+      "collocations": [
+        "drop out of school",
+        "drop out of university",
+        "drop out of a course"
+      ],
+      "word_family": [
+        {
+          "word": "dropout",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "get down to",
+      "part_of_speech": "phrasal verb",
+      "definition": "To start doing something seriously, especially after wasting time.",
+      "example": "Let's finish our tea and get down to work, or we'll be here all night.",
+      "translation_ru": "взяться за что-либо всерьёз",
+      "translation_uz": "jiddiy kirishmoq",
+      "collocations": [
+        "get down to work",
+        "get down to business",
+        "get down to studying"
+      ]
+    },
+    {
+      "word": "fall behind",
+      "part_of_speech": "phrasal verb",
+      "definition": "To make less progress than other people or do less than you should by a certain time.",
+      "example": "If you miss three lessons in a row, you will fall behind and find the next unit hard.",
+      "translation_ru": "отстать",
+      "translation_uz": "orqada qolib ketmoq",
+      "collocations": [
+        "fall behind with your work",
+        "fall behind schedule",
+        "fall behind the rest of the class"
+      ]
+    }
+  ]
+}

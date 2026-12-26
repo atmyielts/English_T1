@@ -1,0 +1,295 @@
+{
+  "item": {
+    "title": "Vivid Words for Places",
+    "description": "Paint a place in a single adjective, for descriptive writing, travel stories and literary analysis.",
+    "slug": "c2-vivid-words-for-places",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 580,
+    "topic": "places and atmosphere"
+  },
+  "children": [
+    {
+      "word": "serene",
+      "part_of_speech": "adjective",
+      "definition": "Peaceful and calm.",
+      "example": "At dawn the lake was serene, without a single boat to break its surface.",
+      "translation_ru": "безмятежный",
+      "translation_uz": "osoyishta",
+      "collocations": [
+        "a serene landscape",
+        "a serene smile",
+        "calm and serene"
+      ],
+      "word_family": [
+        {
+          "word": "serenity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "serenely",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "desolate",
+      "part_of_speech": "adjective",
+      "definition": "Empty, lonely and sad to look at.",
+      "example": "We drove for hours through a desolate plain without a tree or a house.",
+      "translation_ru": "пустынный, унылый",
+      "translation_uz": "huvillagan, kimsasiz",
+      "collocations": [
+        "a desolate landscape",
+        "a desolate place",
+        "feel desolate"
+      ],
+      "word_family": [
+        {
+          "word": "desolation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "desolately",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "opulent",
+      "part_of_speech": "adjective",
+      "definition": "Decorated in an expensive way that shows great wealth.",
+      "example": "The opulent ballroom had gold on the ceiling and silk on every wall.",
+      "translation_ru": "роскошный",
+      "translation_uz": "hashamatli",
+      "collocations": [
+        "an opulent palace",
+        "opulent surroundings",
+        "an opulent lifestyle"
+      ],
+      "word_family": [
+        {
+          "word": "opulence",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "opulently",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "dilapidated",
+      "part_of_speech": "adjective",
+      "definition": "Old and in very bad condition; used about buildings and vehicles.",
+      "example": "They bought a dilapidated farmhouse and spent ten years repairing it.",
+      "translation_ru": "ветхий, полуразрушенный",
+      "translation_uz": "toʻkilib yotgan, nuragan",
+      "collocations": [
+        "a dilapidated building",
+        "a dilapidated car",
+        "badly dilapidated"
+      ],
+      "word_family": [
+        {
+          "word": "dilapidation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "secluded",
+      "part_of_speech": "adjective",
+      "definition": "Quiet, private and away from other people.",
+      "example": "They wanted privacy, so they chose a secluded corner of the garden.",
+      "translation_ru": "уединённый, укромный",
+      "translation_uz": "xilvat, odamlardan pana",
+      "collocations": [
+        "a secluded garden",
+        "a secluded spot",
+        "a secluded beach"
+      ],
+      "word_family": [
+        {
+          "word": "seclusion",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "seclude",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "teeming",
+      "part_of_speech": "adjective",
+      "definition": "Full of people or animals that are moving around.",
+      "example": "By seven the bazaar was teeming with porters, shoppers and small boys selling bread.",
+      "translation_ru": "кишащий, переполненный",
+      "translation_uz": "gʻuj-gʻuj, qaynab yotgan",
+      "collocations": [
+        "teeming with life",
+        "teeming with people",
+        "teeming streets"
+      ],
+      "word_family": [
+        {
+          "word": "teem",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "austere",
+      "part_of_speech": "adjective",
+      "definition": "Very plain, without any decoration or comfort.",
+      "example": "The monk's austere room held a bed, a lamp and one book.",
+      "translation_ru": "аскетичный, строгий",
+      "translation_uz": "bezaksiz, gʻoyat sodda",
+      "collocations": [
+        "an austere room",
+        "an austere style",
+        "an austere life"
+      ],
+      "word_family": [
+        {
+          "word": "austerity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "austerely",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "eerie",
+      "part_of_speech": "adjective",
+      "definition": "Strange and frightening in a mysterious way.",
+      "example": "An eerie silence filled the school during the holidays; even our footsteps sounded wrong.",
+      "translation_ru": "жутковатый",
+      "translation_uz": "vahimali, sirli",
+      "collocations": [
+        "an eerie silence",
+        "an eerie feeling",
+        "an eerie glow"
+      ],
+      "word_family": [
+        {
+          "word": "eerily",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "eeriness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "labyrinthine",
+      "part_of_speech": "adjective",
+      "definition": "Having so many paths and turns that you easily get lost.",
+      "example": "I lost my hotel twice in the labyrinthine lanes of the old city.",
+      "translation_ru": "похожий на лабиринт, запутанный",
+      "translation_uz": "labirintga oʻxshash",
+      "collocations": [
+        "labyrinthine streets",
+        "labyrinthine corridors",
+        "labyrinthine rules"
+      ],
+      "word_family": [
+        {
+          "word": "labyrinth",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "squalid",
+      "part_of_speech": "adjective",
+      "definition": "Extremely dirty and unpleasant because of neglect or lack of money.",
+      "example": "The workers slept in squalid rooms with broken windows and no running water.",
+      "translation_ru": "грязный, убогий",
+      "translation_uz": "iflos, xarob ahvoldagi",
+      "collocations": [
+        "squalid conditions",
+        "a squalid room",
+        "squalid housing"
+      ],
+      "word_family": [
+        {
+          "word": "squalor",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "pristine",
+      "part_of_speech": "adjective",
+      "definition": "So clean and perfect that it seems untouched.",
+      "example": "Overnight the snow had turned the yard into a pristine white sheet.",
+      "translation_ru": "нетронутый, первозданный",
+      "translation_uz": "top-toza, qoʻl tegmagan",
+      "collocations": [
+        "in pristine condition",
+        "pristine beaches",
+        "a pristine forest"
+      ]
+    },
+    {
+      "word": "imposing",
+      "part_of_speech": "adjective",
+      "definition": "Large and impressive in appearance.",
+      "example": "An imposing gate, twenty metres high, guards the entrance to the fortress.",
+      "translation_ru": "внушительный, величественный",
+      "translation_uz": "salobatli, mahobatli",
+      "collocations": [
+        "an imposing building",
+        "an imposing figure",
+        "an imposing entrance"
+      ]
+    },
+    {
+      "word": "quaint",
+      "part_of_speech": "adjective",
+      "definition": "Attractive in an old-fashioned way.",
+      "example": "We had tea in a quaint little shop with lace curtains and a wooden cash desk.",
+      "translation_ru": "милый своей старомодностью",
+      "translation_uz": "eskichasiga yoqimtoy",
+      "collocations": [
+        "a quaint village",
+        "a quaint custom",
+        "quaint old houses"
+      ],
+      "word_family": [
+        {
+          "word": "quaintly",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "quaintness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "arid",
+      "part_of_speech": "adjective",
+      "definition": "Having so little rain that very few plants can grow.",
+      "example": "Only thorn bushes survive in this arid region between the two rivers.",
+      "translation_ru": "засушливый",
+      "translation_uz": "qurgʻoqchil",
+      "collocations": [
+        "an arid climate",
+        "an arid region",
+        "arid land"
+      ],
+      "word_family": [
+        {
+          "word": "aridity",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

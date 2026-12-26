@@ -1,0 +1,99 @@
+{
+  "item": {
+    "slug": "b1-a-guest-at-a-wedding",
+    "title": "Your Friend's First Uzbek Wedding",
+    "level": "B1",
+    "prompt_text": "Your friend Emma from New Zealand is visiting Uzbekistan, and your family has invited her to your cousin's wedding party on Friday evening. She writes: ‘I'm so excited, but I don't know anything! What should I wear? Do I bring a present? What will happen, and how long does it last?’ Write an email to Emma. Answer all her questions, warn her about one thing that may surprise her, and tell her where to meet you.",
+    "genre": "email to a friend",
+    "audience": "Your friend Emma from New Zealand",
+    "target_grammar": "Should and don't have to; will for what happens; if clauses",
+    "target_structure": "Friendly start + clothes + present + what will happen + a warning + where to meet",
+    "target_vocabulary": [
+      "wedding",
+      "guest",
+      "dress",
+      "envelope",
+      "dance",
+      "last",
+      "should",
+      "don't have to",
+      "pick you up"
+    ],
+    "expected_length_min": 130,
+    "expected_length_max": 170,
+    "checklist": [
+      {
+        "point": "Tell her what to wear",
+        "keywords": [
+          "wear",
+          "dress",
+          "clothes",
+          "shoes"
+        ]
+      },
+      {
+        "point": "Answer her question about a present",
+        "keywords": [
+          "present",
+          "gift",
+          "envelope",
+          "money",
+          "flowers"
+        ]
+      },
+      {
+        "point": "Say what will happen at the party",
+        "keywords": [
+          "dance",
+          "dancing",
+          "music",
+          "food",
+          "dishes",
+          "speeches",
+          "bride",
+          "guests"
+        ]
+      },
+      {
+        "point": "Say how long it lasts",
+        "keywords": [
+          "hours",
+          "until",
+          "midnight",
+          "starts",
+          "finish",
+          "last"
+        ]
+      },
+      {
+        "point": "Warn her about something surprising",
+        "keywords": [
+          "surprise",
+          "be ready",
+          "loud",
+          "warn",
+          "strange"
+        ]
+      },
+      {
+        "point": "Tell her where to meet you",
+        "keywords": [
+          "meet you",
+          "meet me",
+          "meet at",
+          "meet outside",
+          "meet in",
+          "meet near",
+          "pick you up",
+          "i'll come",
+          "your hotel"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 402
+  },
+  "children": []
+}

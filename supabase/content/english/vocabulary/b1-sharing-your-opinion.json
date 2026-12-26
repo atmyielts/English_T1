@@ -1,0 +1,291 @@
+{
+  "item": {
+    "title": "Sharing your opinion",
+    "description": "Say what you think, answer other people's points and reach a fair decision.",
+    "slug": "b1-sharing-your-opinion",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 480,
+    "topic": "opinions and discussion"
+  },
+  "children": [
+    {
+      "word": "disagree",
+      "part_of_speech": "verb",
+      "definition": "To have another view on something.",
+      "example": "I like my brother, but we disagree about almost everything.",
+      "translation_ru": "не соглашаться",
+      "translation_uz": "rozi boʻlmaslik, fikriga qoʻshilmaslik",
+      "collocations": [
+        "disagree with someone",
+        "disagree about money",
+        "strongly disagree"
+      ],
+      "word_family": [
+        {
+          "word": "disagreement",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "agree",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "it depends",
+      "part_of_speech": "phrase",
+      "definition": "You say this when the answer is not always the same.",
+      "example": "\"Do you walk to work?\" \"It depends. If it's raining, I take the bus.\"",
+      "translation_ru": "смотря как, зависит от ситуации",
+      "translation_uz": "vaziyatga qarab",
+      "collocations": [
+        "it depends on the weather",
+        "it depends on the price",
+        "well, it depends"
+      ],
+      "word_family": [
+        {
+          "word": "dependent",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "make sense",
+      "part_of_speech": "phrase",
+      "definition": "To be clear and easy to understand, or to be a good idea.",
+      "example": "This sentence doesn't make sense. I think a word is missing.",
+      "translation_ru": "иметь смысл, быть понятным",
+      "translation_uz": "mantiqli boʻlmoq, tushunarli boʻlmoq",
+      "collocations": [
+        "make sense to me",
+        "make no sense",
+        "it makes sense to wait"
+      ],
+      "word_family": [
+        {
+          "word": "sensible",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "discuss",
+      "part_of_speech": "verb",
+      "definition": "To talk about a subject with someone and share ideas.",
+      "example": "We need to discuss the plan before we start.",
+      "translation_ru": "обсуждать",
+      "translation_uz": "muhokama qilmoq",
+      "collocations": [
+        "discuss a problem",
+        "discuss the details",
+        "discuss it with your parents"
+      ],
+      "word_family": [
+        {
+          "word": "discussion",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "suggest",
+      "part_of_speech": "verb",
+      "definition": "To give someone an idea about what to do.",
+      "example": "We don't know what to do this weekend. Can you suggest something?",
+      "translation_ru": "предлагать",
+      "translation_uz": "taklif qilmoq",
+      "collocations": [
+        "suggest an idea",
+        "suggest a place",
+        "suggest going out"
+      ],
+      "word_family": [
+        {
+          "word": "suggestion",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "convince",
+      "part_of_speech": "verb",
+      "definition": "To make someone believe that something is true or right.",
+      "example": "He tried to convince me that his story was true, but I didn't believe him.",
+      "translation_ru": "убедить",
+      "translation_uz": "ishontirmoq",
+      "collocations": [
+        "convince your parents",
+        "convince someone to stay",
+        "hard to convince"
+      ],
+      "word_family": [
+        {
+          "word": "convincing",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "convinced",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "fair",
+      "part_of_speech": "adjective",
+      "definition": "Treating everyone in the same way.",
+      "example": "It's not fair! She got two pieces of cake and I got only one.",
+      "translation_ru": "справедливый",
+      "translation_uz": "adolatli",
+      "collocations": [
+        "a fair decision",
+        "a fair price",
+        "fair to everyone"
+      ],
+      "word_family": [
+        {
+          "word": "fairly",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "fairness",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unfair",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "to be honest",
+      "part_of_speech": "phrase",
+      "definition": "You say this before you tell someone what you really think.",
+      "example": "To be honest, I didn't enjoy the concert very much.",
+      "translation_ru": "честно говоря",
+      "translation_uz": "rostini aytsam",
+      "collocations": [
+        "to be honest with you",
+        "well, to be honest"
+      ],
+      "word_family": [
+        {
+          "word": "honesty",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "honestly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "advantage",
+      "part_of_speech": "noun",
+      "definition": "A good side of something that helps you more than other choices.",
+      "example": "The main advantage of this flat is that it's near the metro.",
+      "translation_ru": "преимущество",
+      "translation_uz": "afzallik",
+      "collocations": [
+        "a big advantage",
+        "an advantage over others",
+        "take advantage of"
+      ],
+      "word_family": [
+        {
+          "word": "advantageous",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "disadvantage",
+      "part_of_speech": "noun",
+      "definition": "A bad side of something that makes it less useful or attractive.",
+      "example": "One disadvantage of living here is the noise from the road.",
+      "translation_ru": "недостаток",
+      "translation_uz": "kamchilik, salbiy tomoni",
+      "collocations": [
+        "a serious disadvantage",
+        "the main disadvantage",
+        "at a disadvantage"
+      ],
+      "word_family": [
+        {
+          "word": "disadvantaged",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "prefer",
+      "part_of_speech": "verb",
+      "definition": "To like one thing more than another.",
+      "example": "I prefer tea to coffee, especially in the evening.",
+      "translation_ru": "предпочитать",
+      "translation_uz": "afzal koʻrmoq",
+      "collocations": [
+        "prefer tea to coffee",
+        "prefer to walk",
+        "prefer staying at home"
+      ],
+      "word_family": [
+        {
+          "word": "preference",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "preferable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "topic",
+      "part_of_speech": "noun",
+      "definition": "A subject that people talk or write about.",
+      "example": "Football is his favourite topic. He can talk about it for hours.",
+      "translation_ru": "тема",
+      "translation_uz": "mavzu",
+      "collocations": [
+        "an interesting topic",
+        "a topic of conversation",
+        "change the topic"
+      ],
+      "word_family": [
+        {
+          "word": "topical",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "doubt",
+      "part_of_speech": "verb",
+      "definition": "To think that something is probably not true or will not happen.",
+      "example": "It's already nine, so I doubt that she will come.",
+      "translation_ru": "сомневаться",
+      "translation_uz": "shubha qilmoq, gumon qilmoq",
+      "collocations": [
+        "doubt it",
+        "doubt that",
+        "I doubt he'll come"
+      ],
+      "word_family": [
+        {
+          "word": "doubt",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "doubtful",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "undoubtedly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    }
+  ]
+}

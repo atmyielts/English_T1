@@ -1,0 +1,230 @@
+{
+  "item": {
+    "title": "Making plans with friends",
+    "description": "Suggest an idea, agree on a time and decide what to do together.",
+    "slug": "a2-making-plans-with-friends",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 450,
+    "topic": "making plans"
+  },
+  "children": [
+    {
+      "word": "plan",
+      "part_of_speech": "verb",
+      "definition": "To think about what you are going to do and how.",
+      "example": "We are planning a trip to the mountains for next weekend.",
+      "translation_ru": "планировать",
+      "translation_uz": "rejalashtirmoq",
+      "collocations": [
+        "plan a trip",
+        "plan a party",
+        "plan to do something"
+      ],
+      "word_family": [
+        {
+          "word": "plan",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "planner",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "decide",
+      "part_of_speech": "verb",
+      "definition": "To choose one thing after thinking about it.",
+      "example": "We can't decide between pizza and sushi for tonight.",
+      "translation_ru": "решать",
+      "translation_uz": "qaror qilmoq",
+      "collocations": [
+        "decide to go",
+        "decide what to do",
+        "can't decide"
+      ],
+      "word_family": [
+        {
+          "word": "decision",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "idea",
+      "part_of_speech": "noun",
+      "definition": "A thought about what to do.",
+      "example": "I have an idea! Let's cook together instead of going out.",
+      "translation_ru": "идея",
+      "translation_uz": "fikr, gʻoya",
+      "collocations": [
+        "a good idea",
+        "have an idea",
+        "any ideas?"
+      ]
+    },
+    {
+      "word": "maybe",
+      "part_of_speech": "adverb",
+      "definition": "You use this when something is possible but you don't know for certain.",
+      "example": "Maybe I'll come, but I have to ask my parents first.",
+      "translation_ru": "может быть",
+      "translation_uz": "balki",
+      "collocations": [
+        "maybe later",
+        "maybe not",
+        "maybe next week"
+      ]
+    },
+    {
+      "word": "join",
+      "part_of_speech": "verb",
+      "definition": "To come and do something with other people.",
+      "example": "We're going to play volleyball. Do you want to join us?",
+      "translation_ru": "присоединяться",
+      "translation_uz": "qoʻshilmoq",
+      "collocations": [
+        "join us",
+        "join a club",
+        "join a group"
+      ]
+    },
+    {
+      "word": "ready",
+      "part_of_speech": "adjective",
+      "definition": "Having done everything you need before you start or leave.",
+      "example": "Are you ready? The taxi is waiting outside.",
+      "translation_ru": "готовый",
+      "translation_uz": "tayyor",
+      "collocations": [
+        "get ready",
+        "ready to go",
+        "dinner is ready"
+      ]
+    },
+    {
+      "word": "agree",
+      "part_of_speech": "verb",
+      "definition": "To have the same opinion as someone else.",
+      "example": "I think the film is too long, and my friends agree.",
+      "translation_ru": "соглашаться",
+      "translation_uz": "rozi boʻlmoq, fikriga qoʻshilmoq",
+      "collocations": [
+        "agree with someone",
+        "agree on a time",
+        "I agree"
+      ],
+      "word_family": [
+        {
+          "word": "agreement",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "disagree",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "promise",
+      "part_of_speech": "verb",
+      "definition": "To tell someone that you will certainly do something.",
+      "example": "I promise I won't be late this time.",
+      "translation_ru": "обещать",
+      "translation_uz": "vaʼda bermoq",
+      "collocations": [
+        "promise to call",
+        "promise to help",
+        "I promise"
+      ],
+      "word_family": [
+        {
+          "word": "promise",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "together",
+      "part_of_speech": "adverb",
+      "definition": "With each other, not one by one.",
+      "example": "We live in the same street, so we always walk to school together.",
+      "translation_ru": "вместе",
+      "translation_uz": "birga",
+      "collocations": [
+        "work together",
+        "go together",
+        "live together"
+      ]
+    },
+    {
+      "word": "hope",
+      "part_of_speech": "verb",
+      "definition": "To want something to happen and think that it can.",
+      "example": "I hope it doesn't rain on Saturday.",
+      "translation_ru": "надеяться",
+      "translation_uz": "umid qilmoq",
+      "collocations": [
+        "hope so",
+        "hope to see you",
+        "hope for good weather"
+      ],
+      "word_family": [
+        {
+          "word": "hope",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "hopeful",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "instead",
+      "part_of_speech": "adverb",
+      "definition": "In the place of another thing or person.",
+      "example": "The pool was closed, so we went bowling instead.",
+      "translation_ru": "вместо этого",
+      "translation_uz": "buning oʻrniga",
+      "collocations": [
+        "go by bus instead",
+        "tea instead of coffee",
+        "do something else instead"
+      ]
+    },
+    {
+      "word": "meet",
+      "part_of_speech": "verb",
+      "definition": "To come to the same place as another person at a time you chose.",
+      "example": "Let's meet outside the metro station at six.",
+      "translation_ru": "встречаться",
+      "translation_uz": "uchrashmoq",
+      "collocations": [
+        "meet a friend",
+        "meet at six",
+        "meet for lunch"
+      ],
+      "word_family": [
+        {
+          "word": "meeting",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "hurry up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To do something faster because there is not much time.",
+      "example": "Hurry up! The film starts in five minutes.",
+      "translation_ru": "поторопиться",
+      "translation_uz": "shoshilmoq, tezroq boʻlmoq",
+      "collocations": [
+        "hurry up and get dressed",
+        "hurry up, please",
+        "tell him to hurry up"
+      ]
+    }
+  ]
+}

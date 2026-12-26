@@ -1,0 +1,75 @@
+{
+  "item": {
+    "slug": "b2-a-tradition-that-is-changing",
+    "title": "A Tradition That Is Changing",
+    "level": "B2",
+    "prompt_text": "Describe a tradition in your family or community that is not done in the same way any more, such as a wedding, a holiday or a visit. Explain how it used to be done, what has changed and why, how different generations feel about it, and which part you would like to keep.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 125,
+    "target_grammar": "would for past habits (My grandmother would start…); present perfect continuous for change: has been getting smaller",
+    "fluency_objective": "Organise the talk by generation: grandparents, parents, you. Give each one a clear opening phrase.",
+    "pronunciation_objective": "Use a light, quick 'would' for past habits, 'she'd start', so that it doesn't sound like a condition.",
+    "target_vocabulary": [
+      "back then",
+      "she'd start",
+      "has been getting",
+      "partly because",
+      "the older generation",
+      "let go of",
+      "hold on to"
+    ],
+    "cues": [
+      {
+        "text": "how it used to be done",
+        "keywords": [
+          "back then",
+          "used to",
+          "when my grand",
+          "in the past",
+          "traditionally",
+          "she'd",
+          "they'd"
+        ]
+      },
+      {
+        "text": "what has changed and why",
+        "keywords": [
+          "has been getting",
+          "has changed",
+          "partly because",
+          "nowadays",
+          "these days",
+          "smaller"
+        ]
+      },
+      {
+        "text": "how different generations feel",
+        "keywords": [
+          "generation",
+          "grandmother",
+          "grandparents",
+          "cousins",
+          "younger",
+          "older",
+          "parents"
+        ]
+      },
+      {
+        "text": "the part you would keep",
+        "keywords": [
+          "hold on to",
+          "keep",
+          "i'd like to",
+          "what matters",
+          "let go of",
+          "most important"
+        ]
+      }
+    ],
+    "model_opening": "I'd like to talk about how my family makes sumalak in spring.",
+    "model_answer": "I'd like to talk about how my family makes sumalak in spring. It's a sweet paste made from sprouted wheat, and the important thing about it is that it has to be stirred all night. Back then, when my grandmother was in charge, the whole street took part. She'd start growing the wheat about a week before, and nobody was allowed to look at it without asking. On the night itself, there'd be an enormous pot over a fire in the yard, small stones at the bottom to stop it burning, and thirty women taking turns with a spoon as long as my arm. We children would fall asleep on carpets and wake up smelling of smoke. In our family, the gathering has been getting smaller every year. That's partly because my relatives live in flats now, and you can't light a fire on a balcony. It's also because people have work the next morning. Two years ago, we made it at my aunt's on a gas cooker, with eight of us and a playlist. The older generation aren't happy about it. My grandmother tasted it and said, 'It's good,' in a voice that meant the opposite. My cousins, on the other hand, think buying a jar from the shop is perfectly fine. I'm somewhere between the two. I can let go of the fire, the yard and even the big pot. What I'd like to hold on to is the night. At three in the morning, when it's your turn to stir and everybody's too tired to be polite, people tell you things they'd never say at lunch. I learned how my grandparents met that way. You don't get that from a jar.",
+    "sort_order": 419
+  },
+  "children": []
+}

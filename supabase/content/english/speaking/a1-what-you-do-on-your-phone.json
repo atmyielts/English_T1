@@ -1,0 +1,76 @@
+{
+  "item": {
+    "slug": "a1-what-you-do-on-your-phone",
+    "title": "What You Do on Your Phone",
+    "level": "A1",
+    "prompt_text": "Talk about your phone. Say what phone you have, two things you often do on it, one thing you never do on it, and when you turn it off or put it away.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 40,
+    "target_grammar": "often, sometimes, never with the present simple",
+    "fluency_objective": "Put 'often', 'sometimes' and 'never' in the middle of the sentence without stopping before them.",
+    "pronunciation_objective": "Say 'often' and 'never' a little stronger than the other words, because they carry the new information.",
+    "target_vocabulary": [
+      "I have a",
+      "I often",
+      "sometimes",
+      "I never",
+      "send messages",
+      "take photos",
+      "before I go to bed",
+      "turn it off"
+    ],
+    "cues": [
+      {
+        "text": "what phone you have",
+        "keywords": [
+          "have a",
+          "my phone is",
+          "it's not new",
+          "it's new",
+          "it's old",
+          "black",
+          "white",
+          "blue"
+        ]
+      },
+      {
+        "text": "two things you often do on it",
+        "keywords": [
+          "often",
+          "usually",
+          "every day",
+          "send messages",
+          "take photos",
+          "listen to",
+          "watch"
+        ]
+      },
+      {
+        "text": "one thing you never do on it",
+        "keywords": [
+          "never",
+          "don't play",
+          "don't watch",
+          "don't use"
+        ]
+      },
+      {
+        "text": "when you put it away",
+        "keywords": [
+          "turn it off",
+          "before i go",
+          "put my phone",
+          "put it",
+          "at night",
+          "when i sleep",
+          "in class"
+        ]
+      }
+    ],
+    "model_opening": "I have a black phone. It's not new, but it's good.",
+    "model_answer": "I have a black phone. It's not new, but it's good. I often send messages to my brother because he lives in Turkey. I also take photos of food and my cat. Sometimes I listen to music on the bus. I never play games on my phone. They're boring for me! I put my phone on the kitchen table before I go to bed, and I turn it off. My alarm is a real clock.",
+    "sort_order": 404
+  },
+  "children": []
+}

@@ -1,0 +1,75 @@
+{
+  "item": {
+    "slug": "a1-is-the-bike-for-sale",
+    "title": "Is the Bike Still for Sale?",
+    "level": "A1",
+    "prompt_text": "You see this advert online: ‘Bike for sale. Good condition. Write to Sergey.’ There is no price and no photo. Write a message to Sergey. Say that you are interested in the bike, ask the price, ask one more question about the bike, and say when you can come and see it.",
+    "genre": "message to a seller",
+    "audience": "Sergey, who is selling a bike",
+    "target_grammar": "Is it…?; how much…?; can for possibility",
+    "target_structure": "Hello + why I am writing + questions + when I can come",
+    "target_vocabulary": [
+      "bike",
+      "for sale",
+      "price",
+      "colour",
+      "how much",
+      "photo",
+      "come and see"
+    ],
+    "expected_length_min": 25,
+    "expected_length_max": 50,
+    "checklist": [
+      {
+        "point": "Say that you are interested in the bike",
+        "keywords": [
+          "interested",
+          "for sale",
+          "want to buy",
+          "i like",
+          "need a bike"
+        ]
+      },
+      {
+        "point": "Ask the price",
+        "keywords": [
+          "how much",
+          "price"
+        ]
+      },
+      {
+        "point": "Ask one more question about the bike",
+        "keywords": [
+          "what colour",
+          "what color",
+          "how old",
+          "how big",
+          "is it big",
+          "is it new",
+          "is it for",
+          "photo",
+          "what size"
+        ]
+      },
+      {
+        "point": "Say when you can come and see it",
+        "keywords": [
+          "i can come",
+          "can i come",
+          "come and see",
+          "see it",
+          "tomorrow",
+          "on saturday",
+          "on sunday",
+          "after work",
+          "after school"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 401
+  },
+  "children": []
+}

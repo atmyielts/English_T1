@@ -1,0 +1,281 @@
+{
+  "item": {
+    "title": "What I like to do",
+    "description": "Say what you like to do when you have no lessons or work.",
+    "slug": "a1-what-i-like-to-do",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 490,
+    "topic": "free time"
+  },
+  "children": [
+    {
+      "word": "like",
+      "part_of_speech": "verb",
+      "definition": "To think that something is nice.",
+      "example": "I like chocolate ice cream, but my sister hates it.",
+      "translation_ru": "нравиться, любить",
+      "translation_uz": "yoqtirmoq",
+      "collocations": [
+        "like football",
+        "like to read",
+        "really like"
+      ]
+    },
+    {
+      "word": "play",
+      "part_of_speech": "verb",
+      "definition": "To do something for fun, such as chess or football.",
+      "example": "We play basketball in the park every Saturday.",
+      "translation_ru": "играть",
+      "translation_uz": "oʻynamoq",
+      "collocations": [
+        "play football",
+        "play a game",
+        "play with friends"
+      ],
+      "word_family": [
+        {
+          "word": "player",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "sing",
+      "part_of_speech": "verb",
+      "definition": "To make music with your voice.",
+      "example": "My grandmother sings old songs when she cooks.",
+      "translation_ru": "петь",
+      "translation_uz": "qoʻshiq aytmoq",
+      "collocations": [
+        "sing a song",
+        "sing well",
+        "sing together"
+      ],
+      "word_family": [
+        {
+          "word": "singer",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "song",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "dance",
+      "part_of_speech": "verb",
+      "definition": "To move your body to music.",
+      "example": "My feet hurt because I always dance at weddings.",
+      "translation_ru": "танцевать",
+      "translation_uz": "raqs tushmoq",
+      "collocations": [
+        "dance to music",
+        "dance well",
+        "dance together"
+      ],
+      "word_family": [
+        {
+          "word": "dance",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "dancer",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "draw",
+      "part_of_speech": "verb",
+      "definition": "To make a picture with a pencil or a pen.",
+      "example": "Can you draw a cat? Here is a pencil.",
+      "translation_ru": "рисовать (карандашом)",
+      "translation_uz": "rasm chizmoq",
+      "collocations": [
+        "draw a picture",
+        "draw a map",
+        "draw a line"
+      ],
+      "word_family": [
+        {
+          "word": "drawing",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "read",
+      "part_of_speech": "verb",
+      "definition": "To look at words and understand them.",
+      "example": "I read a book in bed every night.",
+      "translation_ru": "читать",
+      "translation_uz": "oʻqimoq (kitob)",
+      "collocations": [
+        "read a book",
+        "read the news",
+        "read a message"
+      ],
+      "word_family": [
+        {
+          "word": "reader",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "reading",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "listen",
+      "part_of_speech": "verb",
+      "definition": "To hear something because you want to.",
+      "example": "I listen to English songs on the bus.",
+      "translation_ru": "слушать",
+      "translation_uz": "tinglamoq",
+      "collocations": [
+        "listen to music",
+        "listen to the teacher",
+        "listen carefully"
+      ],
+      "word_family": [
+        {
+          "word": "listener",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "run",
+      "part_of_speech": "verb",
+      "definition": "To move very fast on your feet.",
+      "example": "I run five kilometres in the park every morning.",
+      "translation_ru": "бегать",
+      "translation_uz": "yugurmoq",
+      "collocations": [
+        "run fast",
+        "run in the park",
+        "run for a bus"
+      ],
+      "word_family": [
+        {
+          "word": "runner",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "music",
+      "part_of_speech": "noun",
+      "definition": "Songs and other nice sounds that people make with guitars and pianos.",
+      "example": "My brother plays loud music in his room.",
+      "translation_ru": "музыка",
+      "translation_uz": "musiqa",
+      "collocations": [
+        "loud music",
+        "pop music",
+        "listen to music"
+      ],
+      "word_family": [
+        {
+          "word": "musical",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "musician",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "game",
+      "part_of_speech": "noun",
+      "definition": "Chess, cards and hide-and-seek are examples of this.",
+      "example": "Chess is a game for two people.",
+      "translation_ru": "игра",
+      "translation_uz": "oʻyin",
+      "collocations": [
+        "a computer game",
+        "a card game",
+        "win a game"
+      ]
+    },
+    {
+      "word": "football",
+      "part_of_speech": "noun",
+      "definition": "A sport with a ball and two teams of eleven players.",
+      "example": "You need twenty-two players for a full match of football.",
+      "translation_ru": "футбол",
+      "translation_uz": "futbol",
+      "collocations": [
+        "play football",
+        "a football match",
+        "a football team"
+      ],
+      "word_family": [
+        {
+          "word": "footballer",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "favourite",
+      "part_of_speech": "adjective",
+      "definition": "The one you like best.",
+      "example": "My favourite day is Saturday because I don't work.",
+      "translation_ru": "любимый",
+      "translation_uz": "eng yaxshi koʻrgan, sevimli",
+      "collocations": [
+        "my favourite food",
+        "my favourite song",
+        "her favourite colour"
+      ]
+    },
+    {
+      "word": "interesting",
+      "part_of_speech": "adjective",
+      "definition": "Making you want to know more.",
+      "example": "This film about space is very interesting. I want to know more.",
+      "translation_ru": "интересный",
+      "translation_uz": "qiziqarli",
+      "collocations": [
+        "an interesting book",
+        "an interesting person",
+        "very interesting"
+      ],
+      "word_family": [
+        {
+          "word": "interested",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "interest",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "boring",
+      "part_of_speech": "adjective",
+      "definition": "Not fun at all; making you want to stop.",
+      "example": "This film is so boring that my dad is sleeping.",
+      "translation_ru": "скучный",
+      "translation_uz": "zerikarli",
+      "collocations": [
+        "a boring film",
+        "a boring lesson",
+        "a bit boring"
+      ],
+      "word_family": [
+        {
+          "word": "bored",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

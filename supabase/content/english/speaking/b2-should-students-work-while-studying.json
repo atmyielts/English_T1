@@ -1,0 +1,77 @@
+{
+  "item": {
+    "slug": "b2-should-students-work-while-studying",
+    "title": "Should Full-Time Students Have a Job?",
+    "level": "B2",
+    "prompt_text": "A university is thinking about limiting how many hours full-time students may work. You are asked for your view as a student or former student. Say whether you support a limit, discuss what students gain from working and what they risk, and explain what the university should do instead of, or as well as, a limit.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 105,
+    "target_grammar": "concession: although, even though, while; would rather + past simple (I'd rather they asked…)",
+    "fluency_objective": "State your position, move to the strongest point against you, then come back with a condition or an alternative.",
+    "pronunciation_objective": "In sentences with 'although', let your voice stay up at the comma, then fall at the end of the main point.",
+    "target_vocabulary": [
+      "I'm not convinced that",
+      "make ends meet",
+      "at the expense of",
+      "a blanket limit",
+      "even though",
+      "I'd rather they",
+      "falling behind"
+    ],
+    "cues": [
+      {
+        "text": "your position on a limit",
+        "keywords": [
+          "not convinced",
+          "i support",
+          "i'm in favour",
+          "i'm in favor",
+          "i'm against",
+          "i don't think",
+          "limit"
+        ]
+      },
+      {
+        "text": "what students gain from working",
+        "keywords": [
+          "gain",
+          "taught me",
+          "experience",
+          "earn",
+          "money",
+          "skills",
+          "learn"
+        ]
+      },
+      {
+        "text": "what they risk",
+        "keywords": [
+          "risk",
+          "falling behind",
+          "at the expense of",
+          "miss",
+          "tired",
+          "exhausted",
+          "marks"
+        ]
+      },
+      {
+        "text": "what the university should do",
+        "keywords": [
+          "instead of",
+          "i'd rather",
+          "timetable",
+          "tutor",
+          "should",
+          "grant",
+          "flexible"
+        ]
+      }
+    ],
+    "model_opening": "I understand the worry behind this idea, but I'm not convinced that a limit is the answer.",
+    "model_answer": "I understand the worry behind this idea, but I'm not convinced that a limit is the answer. Let me start with what's true. I've seen what happens when work takes over. A friend of mine did night shifts at a petrol station in our second year, and he used to sleep through the nine o'clock lecture with his eyes open. He was earning at the expense of his degree, and he knew it. So yes, there's a real risk of falling behind. What a limit ignores, though, is why he was doing it. He needed the money to make ends meet. If the university had told him to stop at fifteen hours, he wouldn't have studied more. He would have found a job that paid cash and kept quiet about it. Students also gain things from work that a course can't easily offer. Even though my own job in a phone shop had nothing to do with economics, it taught me how to deal with an angry person without becoming one. So instead of a blanket limit, I'd rather they looked at the timetable. Our lectures were spread over six days with two-hour gaps, which made a sensible part-time job almost impossible. Put them into four days, and people could work without missing class. And if somebody's marks suddenly drop, a tutor should sit down with them and ask what's going on before anyone mentions rules.",
+    "sort_order": 409
+  },
+  "children": []
+}

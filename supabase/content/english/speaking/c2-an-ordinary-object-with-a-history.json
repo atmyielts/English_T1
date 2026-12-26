@@ -1,0 +1,90 @@
+{
+  "item": {
+    "slug": "c2-an-ordinary-object-with-a-history",
+    "title": "An Ordinary Object With a History",
+    "level": "C2",
+    "prompt_text": "Describe an ordinary object you own or see every day that means more than it appears to. Make the listener see it before you explain it. Trace what its marks, repairs or missing parts reveal, connect it to something larger than your own story, and resist ending on a neat moral.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 165,
+    "target_grammar": "precise descriptive noun phrases; reduced relatives and participles: worn smooth by, held together with, long since replaced",
+    "fluency_objective": "Begin with exact physical detail and delay the significance. The listener should be curious for at least twenty seconds.",
+    "pronunciation_objective": "Give texture words room: lengthen the vowels in 'smooth' and 'worn', and keep the consonants crisp in 'chipped' and 'cracked'.",
+    "target_vocabulary": [
+      "worn smooth",
+      "held together with",
+      "to the untrained eye",
+      "long since",
+      "bears the marks of",
+      "handed down",
+      "make do"
+    ],
+    "cues": [
+      {
+        "text": "what the object looks like",
+        "keywords": [
+          "made of",
+          "handle",
+          "as long as",
+          "colour",
+          "color",
+          "shape",
+          "wood",
+          "metal",
+          "glass"
+        ]
+      },
+      {
+        "text": "what its marks or repairs reveal",
+        "keywords": [
+          "worn",
+          "crack",
+          "burn",
+          "scratch",
+          "repair",
+          "marks",
+          "wire",
+          "faded"
+        ]
+      },
+      {
+        "text": "the people behind it",
+        "keywords": [
+          "grandmother",
+          "grandfather",
+          "mother",
+          "father",
+          "aunt",
+          "belonged to",
+          "handed down"
+        ]
+      },
+      {
+        "text": "something larger than your own story",
+        "keywords": [
+          "generation",
+          "at a time when",
+          "people in",
+          "society",
+          "in those days",
+          "make do",
+          "nowadays"
+        ]
+      },
+      {
+        "text": "an ending that leaves something open",
+        "keywords": [
+          "last month",
+          "i'm not sure",
+          "i still",
+          "i wonder",
+          "as if"
+        ]
+      }
+    ],
+    "model_opening": "It's about as long as my forearm, it's made of apricot wood, and at one end it's thicker than it ought to be.",
+    "model_answer": "It's about as long as my forearm, it's made of apricot wood, and at one end it's thicker than it ought to be. The handle's been worn smooth on one side only, the left. Near the tip there's a dark crescent, a burn, and just above it a crack, held together with copper wire wound round eleven times. I've counted. To the untrained eye, it's a wooden spoon that somebody should've thrown away. In our kitchen it hangs on its own nail. The left side is worn because my great-grandmother was left-handed, at a time when that was treated as a bad habit. At school they made her write with her right hand, and she did, neatly, all her life. But nobody was inspecting her at the stove. So as far as I know, this spoon's the only place where you can see which hand was really hers. The burn's from my aunt, who was fourteen, and reading. The wire was my grandfather's work. He could've carved a new spoon in an evening. He was good with wood, he'd made the first one. When I asked him why he hadn't, he looked at me as though I'd suggested carving a new aunt. I think about that whenever I'm about to replace something. I don't want to be sentimental about it, because people in that generation repaired things chiefly because they had to. They'd learned to make do, and I suspect most of them would've been delighted with a drawer full of new spoons. My mother certainly was. She bought a set of six, in plastic, as soon as she could, and they've long since melted or vanished. Still, there's something you can read in an object that bears the marks of the people who used it, and I'm not sure what anybody will be able to read in mine. My phone's been through everything with me for four years, and it doesn't have a scratch on it, because I keep it in a case. The spoon was handed down to me when I moved out. I'm right-handed, so it's awkward to use. It turns slightly in my grip, as if it were waiting for somebody else. I use it on Sundays, badly. Last month I noticed that there's a very faint shine beginning on the other side.",
+    "sort_order": 532
+  },
+  "children": []
+}

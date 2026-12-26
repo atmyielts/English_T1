@@ -1,0 +1,84 @@
+{
+  "item": {
+    "slug": "c2-a-family-story-with-two-versions",
+    "title": "A Family Story With Two Versions",
+    "level": "C2",
+    "prompt_text": "Tell a story that your family (or group of friends) remembers in two different ways. Give both versions with equal conviction, let the details that don't match do the work, say what each teller needs the story to mean, and explain why you have, or haven't, tried to find out what really happened.",
+    "prompt_type": "storytelling",
+    "task_type": "story",
+    "target_duration_seconds": 170,
+    "target_grammar": "evidential and distancing language: the way she tells it, he'll have you believe, supposedly; historic present for vividness",
+    "fluency_objective": "Give each version its own rhythm. Return to one shared detail, so listeners can measure the differences.",
+    "pronunciation_objective": "Mark the switch between versions with a pause and a new pitch level, then return to your own voice for the comment.",
+    "target_vocabulary": [
+      "the way my grandmother tells it",
+      "he'll have you believe",
+      "supposedly",
+      "the one thing they agree on",
+      "without batting an eyelid",
+      "set the record straight",
+      "take both with me"
+    ],
+    "cues": [
+      {
+        "text": "the first version",
+        "keywords": [
+          "the way she tells",
+          "the way he tells",
+          "in her version",
+          "according to",
+          "she says",
+          "my grandmother"
+        ]
+      },
+      {
+        "text": "the second version",
+        "keywords": [
+          "he'll have you believe",
+          "in his version",
+          "now my",
+          "the other version",
+          "my grandfather",
+          "whereas"
+        ]
+      },
+      {
+        "text": "the details that don't match",
+        "keywords": [
+          "agree on",
+          "no snow",
+          "can't both be true",
+          "contradict",
+          "don't match",
+          "different"
+        ]
+      },
+      {
+        "text": "what each teller needs it to mean",
+        "keywords": [
+          "hers is about",
+          "his is about",
+          "when one of us",
+          "for her",
+          "for him",
+          "wants us to"
+        ]
+      },
+      {
+        "text": "why you have or haven't looked for the truth",
+        "keywords": [
+          "set the record straight",
+          "decided not to",
+          "not to ask",
+          "find out",
+          "found out",
+          "the truth"
+        ]
+      }
+    ],
+    "model_opening": "In my family there's a story about a samovar, and there are two of them, and they can't both be true.",
+    "model_answer": "In my family there's a story about a samovar, and there are two of them, and they can't both be true. The one thing they agree on is that in the autumn of the year my parents married, a large brass samovar left my grandparents' house and never came back. The way my grandmother tells it, a young couple had just moved in across the road with a baby and nothing else, not even a kettle. She sees the light on, she looks at the samovar, which had been her own mother's, and she picks it up and carries it over, still warm. She doesn't ask anyone. 'What was there to ask?' she says, without batting an eyelid. In her version the snow has come early, and the young woman cries. Now my grandfather. He'll have you believe that he sold it. He supposedly needed the last part of the money for my parents' wedding, he took it to the bazaar on a Sunday, he got a poor price, and he told my grandmother it had gone to be repaired. In his version there's no snow. It's hot, he remembers the flies, and he remembers walking home with nothing in his hands and not knowing what to do with them. For years I took these for two attempts at the same facts, and I was determined to set the record straight. I even found a photograph, and it settled nothing. Then I started listening to when they told it. She tells it when one of us has been mean. He told it to me only once, the night before my own wedding, while I was worrying about the cost of the flowers. So hers is about what you do when somebody has less than you, and his is about what you don't tell your wife. She heard him, by the way. She was in the doorway. She said, 'That was the other samovar,' and went to bed. There was no other samovar. At least, I don't think so, and I've decided not to ask. He died two winters ago, and I could probably still find that couple if I tried. But if I found out, I'd have to give one of the stories back, and I'd rather take both with me. My daughter wants to know which is the real one. I tell her it depends on what she's done that day.",
+    "sort_order": 531
+  },
+  "children": []
+}

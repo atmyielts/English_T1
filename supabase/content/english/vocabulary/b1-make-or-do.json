@@ -1,0 +1,226 @@
+{
+  "item": {
+    "title": "Make or do",
+    "description": "Choose between \"make\" and \"do\" in the phrases English speakers use every day.",
+    "slug": "b1-make-or-do",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 490,
+    "topic": "phrases with make and do"
+  },
+  "children": [
+    {
+      "word": "make a decision",
+      "part_of_speech": "phrase",
+      "definition": "To choose what you will do after thinking carefully.",
+      "example": "Take your time. You don't have to make a decision today.",
+      "translation_ru": "принять решение",
+      "translation_uz": "qaror qabul qilmoq, bir qarorga kelmoq",
+      "collocations": [
+        "make a decision about your future",
+        "make a quick decision",
+        "make the right decision"
+      ],
+      "word_family": [
+        {
+          "word": "decide",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "decisive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "make an effort",
+      "part_of_speech": "phrase",
+      "definition": "To try hard to do something.",
+      "example": "He never says hello. He doesn't even make an effort to be polite.",
+      "translation_ru": "приложить усилия",
+      "translation_uz": "harakat qilmoq, kuch sarflamoq",
+      "collocations": [
+        "make an effort to help",
+        "make a real effort",
+        "make no effort"
+      ],
+      "word_family": [
+        {
+          "word": "effortless",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "make friends",
+      "part_of_speech": "phrase",
+      "definition": "To get to know new people and start to like each other.",
+      "example": "It's easy to make friends when you join a sports club.",
+      "translation_ru": "подружиться, завести друзей",
+      "translation_uz": "doʻst orttirmoq",
+      "collocations": [
+        "make friends with someone",
+        "make friends at school",
+        "find it hard to make friends"
+      ],
+      "word_family": [
+        {
+          "word": "friendship",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "make a noise",
+      "part_of_speech": "phrase",
+      "definition": "To produce a sound, often a loud one.",
+      "example": "Don't make a noise. The baby has just fallen asleep.",
+      "translation_ru": "шуметь",
+      "translation_uz": "shovqin qilmoq",
+      "collocations": [
+        "make a loud noise",
+        "make a strange noise",
+        "try not to make a noise"
+      ],
+      "word_family": [
+        {
+          "word": "noisy",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "noisily",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "make an excuse",
+      "part_of_speech": "phrase",
+      "definition": "To give a reason, often a false one, for something you did or didn't do.",
+      "example": "He didn't want to go to the party, so he had to make an excuse.",
+      "translation_ru": "придумать отговорку",
+      "translation_uz": "bahona qilmoq",
+      "collocations": [
+        "make an excuse for being late",
+        "make an excuse and leave",
+        "stop making excuses"
+      ],
+      "word_family": [
+        {
+          "word": "excuse",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "make fun of",
+      "part_of_speech": "phrase",
+      "definition": "To laugh at someone in an unkind way.",
+      "example": "The other children make fun of his accent, and it hurts him.",
+      "translation_ru": "смеяться над, дразнить",
+      "translation_uz": "ustidan kulmoq, masxara qilmoq",
+      "collocations": [
+        "make fun of someone's clothes",
+        "make fun of an accent",
+        "never make fun of others"
+      ]
+    },
+    {
+      "word": "make a living",
+      "part_of_speech": "phrase",
+      "definition": "To get enough money to pay for the things you need in life.",
+      "example": "Is it possible to make a living as a street musician?",
+      "translation_ru": "зарабатывать на жизнь",
+      "translation_uz": "tirikchilik qilmoq",
+      "collocations": [
+        "make a living from art",
+        "make a living as a writer",
+        "hard to make a living"
+      ]
+    },
+    {
+      "word": "make room",
+      "part_of_speech": "phrase",
+      "definition": "To move things or people so that there is space.",
+      "example": "Can you move your bag, please, and make room for my mother?",
+      "translation_ru": "освободить место",
+      "translation_uz": "joy boʻshatmoq",
+      "collocations": [
+        "make room for one more",
+        "make room in the fridge",
+        "make room on the shelf"
+      ]
+    },
+    {
+      "word": "do your best",
+      "part_of_speech": "phrase",
+      "definition": "To work as hard and as well as you can.",
+      "example": "Don't worry about the result. Just do your best.",
+      "translation_ru": "сделать всё возможное",
+      "translation_uz": "qoʻlidan kelganini qilmoq",
+      "collocations": [
+        "do your best to help",
+        "always do your best",
+        "do your best in the exam"
+      ]
+    },
+    {
+      "word": "do a favour",
+      "part_of_speech": "phrase",
+      "definition": "To help someone by doing something they ask for.",
+      "example": "Could you do a favour for me and post this letter?",
+      "translation_ru": "сделать одолжение",
+      "translation_uz": "bir yaxshilik qilmoq",
+      "collocations": [
+        "do a favour for a friend",
+        "do a big favour",
+        "do a favour for someone"
+      ]
+    },
+    {
+      "word": "do the shopping",
+      "part_of_speech": "phrase",
+      "definition": "To buy food and other things that you need at home.",
+      "example": "We do the shopping on Saturday and fill the fridge for the week.",
+      "translation_ru": "ходить за покупками",
+      "translation_uz": "bozor-oʻchar qilmoq",
+      "collocations": [
+        "do the shopping on Saturday",
+        "do the weekly shopping",
+        "do the shopping online"
+      ],
+      "word_family": [
+        {
+          "word": "shopper",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "do well",
+      "part_of_speech": "phrase",
+      "definition": "To be successful.",
+      "example": "She did well in all her exams: every mark was over 90.",
+      "translation_ru": "успешно справиться",
+      "translation_uz": "yaxshi natija koʻrsatmoq",
+      "collocations": [
+        "do well in an exam",
+        "do well at school",
+        "do well in business"
+      ]
+    },
+    {
+      "word": "do without",
+      "part_of_speech": "phrasal verb",
+      "definition": "To live or manage when you don't have something.",
+      "example": "There's no sugar left, so we'll have to do without.",
+      "translation_ru": "обходиться без",
+      "translation_uz": "...siz kun koʻrmoq, ...siz eplamoq",
+      "collocations": [
+        "do without a car",
+        "do without help",
+        "can't do without coffee"
+      ]
+    }
+  ]
+}

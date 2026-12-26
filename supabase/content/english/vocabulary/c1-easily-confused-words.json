@@ -1,0 +1,329 @@
+{
+  "item": {
+    "title": "Easily Confused Words",
+    "description": "Tell apart seven pairs that even advanced learners mix up, such as \"historic\" and \"historical\".",
+    "slug": "c1-easily-confused-words",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 510,
+    "topic": "confusing pairs"
+  },
+  "children": [
+    {
+      "word": "economic",
+      "part_of_speech": "adjective",
+      "definition": "Connected with trade, industry and the money of a country or region.",
+      "example": "The factory's closure caused serious economic problems for the whole region.",
+      "translation_ru": "экономический",
+      "translation_uz": "iqtisodiy",
+      "collocations": [
+        "economic growth",
+        "an economic crisis",
+        "economic policy"
+      ],
+      "word_family": [
+        {
+          "word": "economy",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "economist",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "economics",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "economical",
+      "part_of_speech": "adjective",
+      "definition": "Using little money, fuel or time; not wasteful.",
+      "example": "A smaller car would be more economical for city driving.",
+      "translation_ru": "экономичный",
+      "translation_uz": "tejamli",
+      "collocations": [
+        "economical to run",
+        "an economical car",
+        "an economical use of space"
+      ],
+      "word_family": [
+        {
+          "word": "economise",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "economically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "historic",
+      "part_of_speech": "adjective",
+      "definition": "So important that people will remember it in the future.",
+      "example": "The first landing on the Moon was a historic moment.",
+      "translation_ru": "эпохальный, имеющий историческое значение",
+      "translation_uz": "tarixiy ahamiyatga ega",
+      "collocations": [
+        "a historic moment",
+        "a historic victory",
+        "a historic decision"
+      ]
+    },
+    {
+      "word": "historical",
+      "part_of_speech": "adjective",
+      "definition": "Connected with the past or with the study of the past.",
+      "example": "She writes historical novels set in medieval Samarkand.",
+      "translation_ru": "исторический, связанный с прошлым",
+      "translation_uz": "tarixga oid",
+      "collocations": [
+        "historical research",
+        "a historical novel",
+        "historical evidence"
+      ],
+      "word_family": [
+        {
+          "word": "history",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "historian",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "historically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "continual",
+      "part_of_speech": "adjective",
+      "definition": "Happening again and again, often in an annoying way.",
+      "example": "I can't concentrate with these continual interruptions every five minutes.",
+      "translation_ru": "постоянно повторяющийся",
+      "translation_uz": "qayta-qayta takrorlanadigan",
+      "collocations": [
+        "continual interruptions",
+        "continual complaints",
+        "continual changes"
+      ],
+      "word_family": [
+        {
+          "word": "continually",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "continuous",
+      "part_of_speech": "adjective",
+      "definition": "Going on without any break.",
+      "example": "The machine makes one continuous sheet of glass, day and night.",
+      "translation_ru": "непрерывный",
+      "translation_uz": "uzluksiz",
+      "collocations": [
+        "a continuous line",
+        "continuous growth",
+        "continuous rain"
+      ],
+      "word_family": [
+        {
+          "word": "continuously",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "continuity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "continue",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "imminent",
+      "part_of_speech": "adjective",
+      "definition": "Going to happen very soon.",
+      "example": "Dark clouds and a sudden wind told the fishermen that a storm was imminent.",
+      "translation_ru": "надвигающийся, неминуемый",
+      "translation_uz": "yaqinlashib kelayotgan",
+      "collocations": [
+        "imminent danger",
+        "an imminent threat",
+        "seem imminent"
+      ],
+      "word_family": [
+        {
+          "word": "imminently",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "imminence",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "eminent",
+      "part_of_speech": "adjective",
+      "definition": "Famous and respected within a profession.",
+      "example": "The lecture will be given by an eminent heart surgeon.",
+      "translation_ru": "выдающийся, видный (о специалисте)",
+      "translation_uz": "taniqli, atoqli",
+      "collocations": [
+        "an eminent scientist",
+        "an eminent scholar",
+        "eminent guests"
+      ],
+      "word_family": [
+        {
+          "word": "eminence",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "eminently",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "discreet",
+      "part_of_speech": "adjective",
+      "definition": "Careful not to attract attention or give away private information.",
+      "example": "You can trust her with the news; she is very discreet.",
+      "translation_ru": "осмотрительный, умеющий хранить тайну",
+      "translation_uz": "sir saqlay oladigan, ehtiyotkor",
+      "collocations": [
+        "a discreet question",
+        "discreet inquiries",
+        "make a discreet exit"
+      ],
+      "word_family": [
+        {
+          "word": "discretion",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "discreetly",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "indiscreet",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "discrete",
+      "part_of_speech": "adjective",
+      "definition": "Separate and clearly different from other things of the same type.",
+      "example": "The course is divided into six discrete units, and you may take them in any order.",
+      "translation_ru": "отдельный, самостоятельный",
+      "translation_uz": "alohida, mustaqil",
+      "collocations": [
+        "discrete units",
+        "discrete categories",
+        "discrete steps"
+      ],
+      "word_family": [
+        {
+          "word": "discretely",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "complement",
+      "part_of_speech": "verb",
+      "definition": "To go well with something and make it better or complete.",
+      "example": "A squeeze of lemon complements grilled fish perfectly.",
+      "translation_ru": "дополнять, хорошо сочетаться с",
+      "translation_uz": "toʻldirmoq, juda mos tushmoq",
+      "collocations": [
+        "complement each other",
+        "perfectly complement",
+        "complement the design"
+      ],
+      "word_family": [
+        {
+          "word": "complementary",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "complement",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "compliment",
+      "part_of_speech": "verb",
+      "definition": "To tell somebody that you like or admire something about them.",
+      "example": "Several guests complimented the cook on her pumpkin dumplings.",
+      "translation_ru": "сделать комплимент, похвалить",
+      "translation_uz": "maqtov aytmoq",
+      "collocations": [
+        "compliment somebody on their work",
+        "compliment the cook",
+        "compliment somebody warmly"
+      ],
+      "word_family": [
+        {
+          "word": "complimentary",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "compliment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "disinterested",
+      "part_of_speech": "adjective",
+      "definition": "Fair, because you have nothing to gain from a situation.",
+      "example": "We need a disinterested person to settle this argument, not one of your friends.",
+      "translation_ru": "беспристрастный, не имеющий личной выгоды",
+      "translation_uz": "xolis, begʻaraz",
+      "collocations": [
+        "disinterested advice",
+        "a disinterested observer",
+        "a disinterested party"
+      ],
+      "word_family": [
+        {
+          "word": "disinterest",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "uninterested",
+      "part_of_speech": "adjective",
+      "definition": "Not wanting to know about something because it seems boring.",
+      "example": "He seemed completely uninterested in our holiday photos and kept looking at the clock.",
+      "translation_ru": "равнодушный, не проявляющий интереса",
+      "translation_uz": "qiziqmaydigan, befarq",
+      "collocations": [
+        "uninterested in",
+        "completely uninterested",
+        "seem uninterested"
+      ],
+      "word_family": [
+        {
+          "word": "interest",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "uninteresting",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "item": {
+    "title": "Careful Claims: Hedging",
+    "description": "Soften your statements so that they are accurate and hard to attack, as good academic writers do.",
+    "slug": "c1-careful-claims-hedging",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 470,
+    "topic": "hedging"
+  },
+  "children": [
+    {
+      "word": "arguably",
+      "part_of_speech": "adverb",
+      "definition": "Used when you think there are good reasons for an opinion, though others may disagree.",
+      "example": "Chess is arguably the best game ever invented, although football fans will not agree.",
+      "translation_ru": "пожалуй, можно утверждать, что",
+      "translation_uz": "aytish mumkinki, balki",
+      "collocations": [
+        "arguably the best",
+        "arguably more important",
+        "arguably the most influential"
+      ],
+      "word_family": [
+        {
+          "word": "argue",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "arguable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "argument",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "presumably",
+      "part_of_speech": "adverb",
+      "definition": "Used when you think something is probably true, although you have not checked it.",
+      "example": "The lights are off, so presumably they have gone to bed.",
+      "translation_ru": "по всей вероятности, надо полагать",
+      "translation_uz": "aftidan, chamasi",
+      "collocations": [
+        "presumably because",
+        "presumably not"
+      ],
+      "word_family": [
+        {
+          "word": "presume",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "presumption",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "to some extent",
+      "part_of_speech": "phrase",
+      "definition": "Partly, but not completely.",
+      "example": "Success in chess depends to some extent on memory, but memory alone wins nothing.",
+      "translation_ru": "в некоторой степени",
+      "translation_uz": "maʼlum darajada",
+      "collocations": [
+        "true to some extent",
+        "to some extent, this explains"
+      ],
+      "word_family": [
+        {
+          "word": "extent",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "extensive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "seemingly",
+      "part_of_speech": "adverb",
+      "definition": "Appearing to be so, though the reality may be different.",
+      "example": "A seemingly simple question kept the whole class busy for an hour.",
+      "translation_ru": "казалось бы, на вид",
+      "translation_uz": "bir qarashda, koʻrinishidan",
+      "collocations": [
+        "seemingly simple",
+        "seemingly endless",
+        "seemingly impossible"
+      ],
+      "word_family": [
+        {
+          "word": "seem",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "seeming",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "tentative",
+      "part_of_speech": "adjective",
+      "definition": "Not certain or final, because it may be changed later.",
+      "example": "We have a tentative date for the trip, but nothing has been booked.",
+      "translation_ru": "предварительный",
+      "translation_uz": "dastlabki, hali aniq emas",
+      "collocations": [
+        "a tentative agreement",
+        "tentative conclusions",
+        "a tentative step"
+      ],
+      "word_family": [
+        {
+          "word": "tentatively",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "virtually",
+      "part_of_speech": "adverb",
+      "definition": "So nearly that any difference is not important.",
+      "example": "By midnight the station was virtually empty; I counted two people and a pigeon.",
+      "translation_ru": "практически, почти полностью",
+      "translation_uz": "deyarli",
+      "collocations": [
+        "virtually impossible",
+        "virtually identical",
+        "virtually all"
+      ],
+      "word_family": [
+        {
+          "word": "virtual",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "by and large",
+      "part_of_speech": "phrase",
+      "definition": "In most cases, though with some exceptions.",
+      "example": "By and large, the passengers were patient, apart from one man at the back.",
+      "translation_ru": "в общем и целом",
+      "translation_uz": "asosan, umuman olganda",
+      "collocations": [
+        "by and large, the plan worked",
+        "by and large true"
+      ]
+    },
+    {
+      "word": "conceivably",
+      "part_of_speech": "adverb",
+      "definition": "In a way that you can imagine, even if it is not likely.",
+      "example": "If the snow stops, we could conceivably reach the village before dark.",
+      "translation_ru": "теоретически, не исключено, что",
+      "translation_uz": "ehtimoldan xoli emas, boʻlishi mumkin",
+      "collocations": [
+        "could conceivably",
+        "might conceivably"
+      ],
+      "word_family": [
+        {
+          "word": "conceive",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "conceivable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "inconceivable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "tend to",
+      "part_of_speech": "verb phrase",
+      "definition": "To usually do a particular thing or behave in a particular way.",
+      "example": "People tend to remember the first and last items on a list.",
+      "translation_ru": "иметь склонность, как правило (делать)",
+      "translation_uz": "moyil boʻlmoq, odatda shunday qilmoq",
+      "collocations": [
+        "tend to forget",
+        "tend to agree",
+        "tend to be"
+      ],
+      "word_family": [
+        {
+          "word": "tendency",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "allegedly",
+      "part_of_speech": "adverb",
+      "definition": "Used when somebody says something is true but it has not been proved.",
+      "example": "The cashier allegedly stole the money, but nothing has been proved in court.",
+      "translation_ru": "якобы, как утверждается",
+      "translation_uz": "aytishlaricha, goʻyo",
+      "collocations": [
+        "allegedly stolen",
+        "allegedly involved in"
+      ],
+      "word_family": [
+        {
+          "word": "allege",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "allegation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "alleged",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "it remains to be seen",
+      "part_of_speech": "phrase",
+      "definition": "Used to say that nobody knows yet what will happen.",
+      "example": "It remains to be seen whether the new timetable will reduce the queues.",
+      "translation_ru": "время покажет, пока неясно",
+      "translation_uz": "buni vaqt koʻrsatadi",
+      "collocations": [
+        "it remains to be seen whether",
+        "it remains to be seen how"
+      ]
+    },
+    {
+      "word": "insofar as",
+      "part_of_speech": "conjunction",
+      "definition": "To the degree that.",
+      "example": "The map is useful only insofar as it shows the main roads.",
+      "translation_ru": "в той мере, в какой",
+      "translation_uz": "qay darajada ... boʻlsa, shu darajada",
+      "collocations": [
+        "insofar as possible",
+        "only insofar as"
+      ]
+    },
+    {
+      "word": "not necessarily",
+      "part_of_speech": "phrase",
+      "definition": "Used to say that something is possible but not always true.",
+      "example": "Expensive headphones are not necessarily better than cheap ones.",
+      "translation_ru": "не обязательно",
+      "translation_uz": "har doim ham unday emas",
+      "collocations": [
+        "not necessarily true",
+        "not necessarily the case",
+        "not necessarily better"
+      ],
+      "word_family": [
+        {
+          "word": "necessary",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "necessity",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

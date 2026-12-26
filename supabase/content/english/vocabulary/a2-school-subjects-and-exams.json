@@ -1,0 +1,271 @@
+{
+  "item": {
+    "title": "School subjects and exams",
+    "description": "Talk about what you study, your exams and your student life.",
+    "slug": "a2-school-subjects-and-exams",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 490,
+    "topic": "school"
+  },
+  "children": [
+    {
+      "word": "subject",
+      "part_of_speech": "noun",
+      "definition": "Something you study at school, such as biology or English.",
+      "example": "My favourite subject at school is biology.",
+      "translation_ru": "предмет (учебный)",
+      "translation_uz": "fan (maktabda)",
+      "collocations": [
+        "a school subject",
+        "a favourite subject",
+        "a difficult subject"
+      ]
+    },
+    {
+      "word": "maths",
+      "part_of_speech": "noun",
+      "definition": "The study of numbers.",
+      "example": "I like maths because I'm good with numbers.",
+      "translation_ru": "математика",
+      "translation_uz": "matematika",
+      "collocations": [
+        "a maths lesson",
+        "good at maths",
+        "a maths teacher"
+      ],
+      "word_family": [
+        {
+          "word": "mathematics",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "mathematician",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "history",
+      "part_of_speech": "noun",
+      "definition": "The study of things that happened in the past.",
+      "example": "In history, we are reading about life 500 years ago.",
+      "translation_ru": "история",
+      "translation_uz": "tarix",
+      "collocations": [
+        "a history lesson",
+        "the history of Samarkand",
+        "study history"
+      ],
+      "word_family": [
+        {
+          "word": "historical",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "historian",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "geography",
+      "part_of_speech": "noun",
+      "definition": "The study of countries, seas, rivers and mountains.",
+      "example": "We learned the names of all the oceans in geography.",
+      "translation_ru": "география",
+      "translation_uz": "geografiya",
+      "collocations": [
+        "a geography lesson",
+        "a geography book",
+        "study geography"
+      ],
+      "word_family": [
+        {
+          "word": "geographical",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "science",
+      "part_of_speech": "noun",
+      "definition": "The study of the natural world, often with tests in a special room.",
+      "example": "In science, we heated ice and watched it change to water.",
+      "translation_ru": "естественные науки",
+      "translation_uz": "tabiiy fanlar",
+      "collocations": [
+        "a science lesson",
+        "a science teacher",
+        "computer science"
+      ],
+      "word_family": [
+        {
+          "word": "scientist",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "scientific",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "art",
+      "part_of_speech": "noun",
+      "definition": "Drawing, painting and other beautiful things that people make.",
+      "example": "We painted pictures of flowers in art today.",
+      "translation_ru": "искусство, рисование",
+      "translation_uz": "sanʼat, tasviriy sanʼat",
+      "collocations": [
+        "an art lesson",
+        "modern art",
+        "an art gallery"
+      ],
+      "word_family": [
+        {
+          "word": "artist",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "artistic",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "exam",
+      "part_of_speech": "noun",
+      "definition": "An important test at the end of a course.",
+      "example": "I can't go out because I have an important exam tomorrow.",
+      "translation_ru": "экзамен",
+      "translation_uz": "imtihon",
+      "collocations": [
+        "take an exam",
+        "pass an exam",
+        "an English exam"
+      ],
+      "word_family": [
+        {
+          "word": "examine",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "mark",
+      "part_of_speech": "noun",
+      "definition": "A number or letter that shows how good your work is.",
+      "example": "I got a very good mark for my essay: 95 out of 100.",
+      "translation_ru": "оценка",
+      "translation_uz": "baho",
+      "collocations": [
+        "a good mark",
+        "get a low mark",
+        "full marks"
+      ],
+      "word_family": [
+        {
+          "word": "mark",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "textbook",
+      "part_of_speech": "noun",
+      "definition": "You read this in lessons to learn about one thing, and it often has exercises.",
+      "example": "Open your textbook at page 40 and do exercise 3.",
+      "translation_ru": "учебник",
+      "translation_uz": "darslik",
+      "collocations": [
+        "an English textbook",
+        "open your textbook",
+        "a new textbook"
+      ]
+    },
+    {
+      "word": "student",
+      "part_of_speech": "noun",
+      "definition": "A person who studies at a college or university.",
+      "example": "My cousin is a student at a medical university.",
+      "translation_ru": "студент, студентка",
+      "translation_uz": "talaba",
+      "collocations": [
+        "a university student",
+        "a good student",
+        "a student card"
+      ],
+      "word_family": [
+        {
+          "word": "study",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "university",
+      "part_of_speech": "noun",
+      "definition": "A place where people go to study after they finish school.",
+      "example": "She finished school and now she studies law at university.",
+      "translation_ru": "университет",
+      "translation_uz": "universitet",
+      "collocations": [
+        "go to university",
+        "at university",
+        "finish university"
+      ]
+    },
+    {
+      "word": "study",
+      "part_of_speech": "verb",
+      "definition": "To spend time learning, for example by reading.",
+      "example": "I have to study tonight because I have a test in the morning.",
+      "translation_ru": "учиться, заниматься",
+      "translation_uz": "oʻqimoq, dars qilmoq",
+      "collocations": [
+        "study hard",
+        "study English",
+        "study for an exam"
+      ],
+      "word_family": [
+        {
+          "word": "student",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "course",
+      "part_of_speech": "noun",
+      "definition": "A number of lessons about one thing, for example for three months.",
+      "example": "I'm doing a three-month computer course.",
+      "translation_ru": "курс",
+      "translation_uz": "kurs",
+      "collocations": [
+        "an English course",
+        "take a course",
+        "a summer course"
+      ]
+    },
+    {
+      "word": "absent",
+      "part_of_speech": "adjective",
+      "definition": "Not at school or work on a day when you should be there.",
+      "example": "Bobur is absent today because he is ill.",
+      "translation_ru": "отсутствующий",
+      "translation_uz": "darsga kelmagan, yoʻq",
+      "collocations": [
+        "absent from school",
+        "absent today",
+        "often absent"
+      ],
+      "word_family": [
+        {
+          "word": "absence",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

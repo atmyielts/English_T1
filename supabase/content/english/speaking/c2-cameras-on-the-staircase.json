@@ -1,0 +1,85 @@
+{
+  "item": {
+    "slug": "c2-cameras-on-the-staircase",
+    "title": "Explain a Trade-Off: Cameras on the Staircase",
+    "level": "C2",
+    "prompt_text": "After two bicycles were stolen, the residents of your building want cameras on every landing. You have been asked to set out the trade-off before they vote, without telling them how to vote. Explain what cameras would and wouldn't achieve, who pays a price that isn't obvious, which questions must be settled first, and why this decision is harder to reverse than it looks.",
+    "prompt_type": "guided_response",
+    "task_type": "explain",
+    "target_duration_seconds": 165,
+    "target_grammar": "impersonal and neutral framing: it could be argued that, what tends to get overlooked is; subjunctive after 'propose' and 'insist'",
+    "fluency_objective": "Keep your own preference out of your word choice. Give each consideration one clear sentence before you elaborate.",
+    "pronunciation_objective": "Aim for even, unhurried delivery: don't let extra stress on words like 'watched' or 'stolen' reveal your side.",
+    "target_vocabulary": [
+      "set out",
+      "a deterrent",
+      "what tends to get overlooked",
+      "who has access to",
+      "by default",
+      "the thin end of the wedge",
+      "on balance"
+    ],
+    "cues": [
+      {
+        "text": "what cameras would achieve",
+        "keywords": [
+          "deterrent",
+          "police",
+          "would do",
+          "evidence",
+          "protection",
+          "feel safe",
+          "feeling safe"
+        ]
+      },
+      {
+        "text": "what they wouldn't achieve",
+        "keywords": [
+          "wouldn't do",
+          "wouldn't stop",
+          "won't stop",
+          "not prevent",
+          "limits"
+        ]
+      },
+      {
+        "text": "a price that isn't obvious",
+        "keywords": [
+          "overlooked",
+          "films us",
+          "privacy",
+          "real cost",
+          "watched",
+          "hidden cost"
+        ]
+      },
+      {
+        "text": "questions to settle first",
+        "keywords": [
+          "access to",
+          "how long",
+          "who has",
+          "settled",
+          "what are they for",
+          "rules"
+        ]
+      },
+      {
+        "text": "why it is hard to reverse",
+        "keywords": [
+          "take one down",
+          "easier to put",
+          "reverse",
+          "by default",
+          "undo",
+          "thin end",
+          "removed"
+        ]
+      }
+    ],
+    "model_opening": "I've been asked to set out what we'd be choosing between, and I'll do my best to keep my own opinion out of it.",
+    "model_answer": "I've been asked to set out what we'd be choosing between, and I'll do my best to keep my own opinion out of it. You can tease me about that afterwards. Let's begin with what cameras would do. They'd probably act as a deterrent to somebody who wanders in to see what's lying around, and they'd give us something to show the police. What they wouldn't do is stop a person with a hood and forty seconds. Both bicycles, by the way, went from the ground floor, on nights when the front door had been propped open with a brick. So part of what we'd be buying is protection, and part of it is the feeling of having done something, and I don't say that dismissively. Feeling safe on your own stairs is worth paying for. Now for the other side. What tends to get overlooked is that a camera on a landing doesn't film thieves. It films us. It would know that Mrs Karimova's son visits on Tuesdays, that somebody's been coming home at four in the morning, that a couple on the third floor had an argument by the lift. For most of you that's nothing. For one or two households it may be a real cost, and they're the ones least likely to stand up tonight and explain why. So before anybody raises a hand, I'd propose that three things be settled. Who has access to the recordings, and does that person have to say when they've looked? How long are they kept? And what are they for? If they're for theft, can they be used to find out who left a pram in the corridor? I'd urge you to write the answers down, because it's much easier to put a camera up than to take one down. If it's ever removed and a bicycle goes missing the week after, whoever voted for that will hear about it for years. Some of you have called this the thin end of the wedge, one camera today and ten tomorrow. I'd simply say that it will be the arrangement by default for whoever lives here after us. There's also a middle way on the sheet: one camera at the entrance, and a door that closes by itself. On balance, you may prefer that, or you may not. I've got my own view, and I'll be writing it on the same piece of paper as everyone else.",
+    "sort_order": 523
+  },
+  "children": []
+}

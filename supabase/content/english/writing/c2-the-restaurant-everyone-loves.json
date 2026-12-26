@@ -1,0 +1,92 @@
+{
+  "item": {
+    "slug": "c2-the-restaurant-everyone-loves",
+    "title": "The Restaurant Everyone Loves",
+    "level": "C2",
+    "prompt_text": "A food magazine runs a page called ‘The Other Opinion’, where a writer disagrees with everybody. Write a review of a popular restaurant or café (real or invented) that you think is overrated. Your readers have probably eaten there and enjoyed it. Be fair about what is good, make your criticism precise enough to be tested on their next visit, explain why you think people love the place anyway, and be entertaining without being cruel to the people who work there.",
+    "genre": "critical review",
+    "audience": "Readers of a food magazine, many of whom love the restaurant",
+    "target_grammar": "Irony and understatement; parenthesis; evaluative precision",
+    "target_structure": "Admission → what is truly good → precise criticism → why we love it anyway → verdict",
+    "target_vocabulary": [
+      "overrated",
+      "reputation",
+      "waiter",
+      "portion",
+      "texture",
+      "charming",
+      "nostalgia",
+      "verdict",
+      "to be fair"
+    ],
+    "expected_length_min": 250,
+    "expected_length_max": 320,
+    "checklist": [
+      {
+        "point": "Admit that you are in a minority",
+        "keywords": [
+          "everyone",
+          "everybody",
+          "unpopular",
+          "i know",
+          "minority",
+          "friends"
+        ]
+      },
+      {
+        "point": "Be fair about what is good",
+        "keywords": [
+          "to be fair",
+          "good",
+          "excellent",
+          "the bread",
+          "best",
+          "generous",
+          "kind"
+        ]
+      },
+      {
+        "point": "Criticise something specific that readers can check",
+        "keywords": [
+          "the soup",
+          "the rice",
+          "the meat",
+          "the sauce",
+          "minutes",
+          "menu",
+          "cold",
+          "dry",
+          "salt",
+          "order"
+        ]
+      },
+      {
+        "point": "Explain why people love the place anyway",
+        "keywords": [
+          "why",
+          "because",
+          "love",
+          "remember",
+          "nostalgia",
+          "photograph"
+        ]
+      },
+      {
+        "point": "Give a verdict without cruelty to the staff",
+        "keywords": [
+          "verdict",
+          "next time",
+          "staff",
+          "waiter",
+          "kitchen",
+          "recommend"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 408
+  },
+  "children": []
+}

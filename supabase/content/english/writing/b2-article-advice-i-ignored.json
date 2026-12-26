@@ -1,0 +1,87 @@
+{
+  "item": {
+    "slug": "b2-article-advice-i-ignored",
+    "title": "Article: The Best Advice I Ignored",
+    "level": "B2",
+    "prompt_text": "You see this announcement in an international youth magazine: ‘Everybody loves giving advice to young people. We want articles about good advice that you did not follow. What was it, who gave it to you, and why didn't you listen? What happened? Would you follow it today?’ Write your article. Give it a title, answer all the questions and keep your readers interested to the end.",
+    "genre": "article",
+    "audience": "Readers of an international youth magazine",
+    "target_grammar": "Past perfect; third conditional: if I had listened…; reported speech",
+    "target_structure": "Title → the advice → why I ignored it → what happened → what I think now",
+    "target_vocabulary": [
+      "advice",
+      "ignore",
+      "warn",
+      "convinced",
+      "regret",
+      "at the time",
+      "if I had",
+      "looking back"
+    ],
+    "expected_length_min": 180,
+    "expected_length_max": 230,
+    "checklist": [
+      {
+        "point": "Say what the advice was and who gave it",
+        "keywords": [
+          "told me",
+          "advice",
+          "said",
+          "warned",
+          "used to say"
+        ]
+      },
+      {
+        "point": "Explain why you did not listen",
+        "keywords": [
+          "because",
+          "convinced",
+          "didn't listen",
+          "did not listen",
+          "ignored",
+          "thought",
+          "sure"
+        ]
+      },
+      {
+        "point": "Say what happened as a result",
+        "keywords": [
+          "result",
+          "turned out",
+          "in the end",
+          "later",
+          "instead",
+          "a month later",
+          "a week later",
+          "as a result"
+        ]
+      },
+      {
+        "point": "Say what you think about it today",
+        "keywords": [
+          "today",
+          "now",
+          "looking back",
+          "if i had",
+          "these days"
+        ]
+      },
+      {
+        "point": "Speak to the reader or use a lively opening or ending",
+        "keywords": [
+          "?",
+          "!",
+          "imagine",
+          "believe me",
+          "do you",
+          "have you"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 399
+  },
+  "children": []
+}

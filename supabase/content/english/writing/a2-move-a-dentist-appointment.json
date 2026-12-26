@@ -1,0 +1,68 @@
+{
+  "item": {
+    "slug": "a2-move-a-dentist-appointment",
+    "title": "Move a Dentist Appointment",
+    "level": "A2",
+    "prompt_text": "You have an appointment with Dr Kim, the dentist, next Tuesday at 11 a.m. Yesterday your university gave you an exam at the same time. You are free on Wednesday after 2 p.m. and all day on Thursday. Write a message to the receptionist. Give your name and the time of your appointment, explain why you can't come, say when you are free, and ask for a new time.",
+    "genre": "message",
+    "audience": "The receptionist at the dentist's",
+    "target_grammar": "Present simple for timetables; can / can't; could you…?",
+    "target_structure": "Name and appointment + the problem + free times + request + thanks",
+    "target_vocabulary": [
+      "appointment",
+      "exam",
+      "at the same time",
+      "free",
+      "change",
+      "possible",
+      "sorry"
+    ],
+    "expected_length_min": 50,
+    "expected_length_max": 80,
+    "checklist": [
+      {
+        "point": "Give the day and time of your appointment",
+        "keywords": [
+          "tuesday",
+          "11 a.m",
+          "11 am",
+          "at 11"
+        ]
+      },
+      {
+        "point": "Explain why you can't come",
+        "keywords": [
+          "exam",
+          "university",
+          "same time"
+        ]
+      },
+      {
+        "point": "Say when you are free",
+        "keywords": [
+          "wednesday",
+          "thursday",
+          "after 2",
+          "all day"
+        ]
+      },
+      {
+        "point": "Ask for a new time",
+        "keywords": [
+          "another time",
+          "new time",
+          "change",
+          "move",
+          "new appointment",
+          "is it possible",
+          "do you have"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 395
+  },
+  "children": []
+}

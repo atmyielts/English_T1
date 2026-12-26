@@ -1,0 +1,78 @@
+{
+  "item": {
+    "slug": "a2-my-suitcase-did-not-arrive",
+    "title": "My Suitcase Did Not Arrive",
+    "level": "A2",
+    "prompt_text": "You have just landed, but your suitcase isn't there. Go to the baggage desk. Say what happened and which flight you were on, describe the suitcase, say what important things are in it, and tell them where to send it.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 65,
+    "target_grammar": "past simple: I waited, it didn't come; adjectives in order: a medium-sized dark blue suitcase",
+    "fluency_objective": "Stay calm and give one fact in each sentence, so the clerk can type it.",
+    "pronunciation_objective": "Stress the words the clerk needs: the flight number, the colour, the hotel name.",
+    "target_vocabulary": [
+      "excuse me",
+      "my suitcase didn't",
+      "I was on the flight from",
+      "medium-sized",
+      "with a yellow ribbon",
+      "I'm staying at",
+      "as soon as possible"
+    ],
+    "cues": [
+      {
+        "text": "what happened and your flight",
+        "keywords": [
+          "didn't arrive",
+          "didn't come",
+          "isn't here",
+          "lost",
+          "flight",
+          "missing"
+        ]
+      },
+      {
+        "text": "what the suitcase looks like",
+        "keywords": [
+          "blue",
+          "black",
+          "red",
+          "grey",
+          "green",
+          "big",
+          "small",
+          "medium",
+          "wheels",
+          "ribbon"
+        ]
+      },
+      {
+        "text": "the important things in it",
+        "keywords": [
+          "clothes",
+          "suit",
+          "medicine",
+          "in it",
+          "inside",
+          "important",
+          "documents",
+          "presents"
+        ]
+      },
+      {
+        "text": "where to send it",
+        "keywords": [
+          "send it",
+          "hotel",
+          "address",
+          "staying at",
+          "bring it to"
+        ]
+      }
+    ],
+    "model_opening": "Excuse me, can you help me?",
+    "model_answer": "Excuse me, can you help me? My suitcase didn't arrive. I was on the flight from Istanbul, number three seven oh. I waited for forty minutes, and now the belt is empty. It's a medium-sized dark blue suitcase, with a yellow ribbon on the handle. One wheel is broken, so it's easy to recognise. Here is my baggage ticket. My clothes are in it, and my suit too. That's important, because my brother is getting married on Saturday! I'm staying at the Garden Hotel on Station Street until Monday. Could you send it there as soon as possible? And can you call me when you find it? My number is on this form. Thank you.",
+    "sort_order": 411
+  },
+  "children": []
+}

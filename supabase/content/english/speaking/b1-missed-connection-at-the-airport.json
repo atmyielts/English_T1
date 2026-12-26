@@ -1,0 +1,74 @@
+{
+  "item": {
+    "slug": "b1-missed-connection-at-the-airport",
+    "title": "You Missed Your Connecting Flight",
+    "level": "B1",
+    "prompt_text": "Your first flight was late, so you missed your next one. You are at the airline's transfer desk. Explain what happened, say why you must arrive soon, ask about the next flight and your luggage, and ask what the airline can offer while you wait.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 95,
+    "target_grammar": "past simple for events; indirect questions: Could you tell me when…? Do you know if…?",
+    "fluency_objective": "Ask one question at a time and react to the answer with 'I see' or 'in that case' before the next one.",
+    "pronunciation_objective": "In 'Could you tell me when the next one leaves?', keep the first half quick and stress 'NEXT' and 'LEAVES'.",
+    "target_vocabulary": [
+      "connecting flight",
+      "by the time we landed",
+      "could you tell me",
+      "in that case",
+      "what happens to my luggage",
+      "somewhere to sleep",
+      "boarding pass"
+    ],
+    "cues": [
+      {
+        "text": "what happened",
+        "keywords": [
+          "missed",
+          "late",
+          "delayed",
+          "landed",
+          "gate"
+        ]
+      },
+      {
+        "text": "why you must arrive soon",
+        "keywords": [
+          "have to",
+          "must",
+          "need to be",
+          "tomorrow",
+          "register",
+          "interview",
+          "wedding"
+        ]
+      },
+      {
+        "text": "the next flight and your luggage",
+        "keywords": [
+          "next flight",
+          "next one",
+          "luggage",
+          "suitcase",
+          "bags",
+          "seat"
+        ]
+      },
+      {
+        "text": "what the airline can offer",
+        "keywords": [
+          "hotel",
+          "something to eat",
+          "food",
+          "sleep",
+          "voucher",
+          "meal",
+          "airline give"
+        ]
+      }
+    ],
+    "model_opening": "Hello, I hope you can help me.",
+    "model_answer": "Hello, I hope you can help me. I've just missed my connecting flight to Warsaw. Our plane left Tashkent two hours late because of fog, and by the time we landed here, the gate was already closed. I ran all the way, but I was five minutes too late. The problem is that I have to register at my university tomorrow before four, so I can't wait two days for another flight. Could you tell me when the next flight leaves? Six in the morning? OK, that's fine, as long as there's a seat. Could you give me the new boarding pass now, please? And what happens to my luggage? I see, so it goes to the new plane and I don't need to collect it. In that case, I'll keep only my backpack. One last question. It's nine in the evening, and I don't have any local money. Does the airline give passengers something to eat, or somewhere to sleep? A hotel would be wonderful, but a quiet place with a socket is OK too. My phone is nearly dead, and I need to tell my roommate not to wait for me.",
+    "sort_order": 414
+  },
+  "children": []
+}

@@ -1,0 +1,70 @@
+{
+  "item": {
+    "slug": "b1-tell-your-manager-about-a-mistake",
+    "title": "Tell Your Manager About a Mistake",
+    "level": "B1",
+    "prompt_text": "You work in a small company. This morning you sent a customer the wrong price. Tell your manager before he or she hears about it from someone else. Say exactly what happened, apologise, explain what you have done so far, and suggest how to avoid it next time.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 90,
+    "target_grammar": "past simple and present perfect: I sent…, I haven't heard…; could for suggestions",
+    "fluency_objective": "Say the mistake in one clear sentence near the start. Don't hide it behind a long introduction.",
+    "pronunciation_objective": "Say the two prices slowly and stress the part that is different, so the mistake is easy to hear.",
+    "target_vocabulary": [
+      "I've made a mistake",
+      "instead of",
+      "it was my fault",
+      "as soon as I noticed",
+      "I haven't heard back",
+      "from now on",
+      "double-check"
+    ],
+    "cues": [
+      {
+        "text": "what happened",
+        "keywords": [
+          "mistake",
+          "wrong price",
+          "instead of",
+          "i sent",
+          "i wrote"
+        ]
+      },
+      {
+        "text": "an apology",
+        "keywords": [
+          "sorry",
+          "my fault",
+          "apologise",
+          "apologize"
+        ]
+      },
+      {
+        "text": "what you have done so far",
+        "keywords": [
+          "i called",
+          "i've called",
+          "second email",
+          "left a message",
+          "i've also",
+          "as soon as",
+          "explained"
+        ]
+      },
+      {
+        "text": "how to avoid it next time",
+        "keywords": [
+          "from now on",
+          "double check",
+          "next time",
+          "in future",
+          "check"
+        ]
+      }
+    ],
+    "model_opening": "Hi, Rustam, can I tell you something before the meeting?",
+    "model_answer": "Hi, Rustam, can I tell you something before the meeting? I've made a mistake with the order for the Green Tea café. This morning, I sent them a price for forty chairs, and I wrote two hundred thousand soums for each chair instead of two hundred and twenty thousand. I copied the number from last year's list. It was my fault, and I'm really sorry. As soon as I noticed, I called the owner, but she was busy, so I left a message and sent a second email with the right price. I explained that the first one was wrong. I haven't heard back yet. I think she'll understand, but she may ask us to keep the lower price, and I didn't want to promise anything without talking to you. What would you like me to say if she calls? I've also deleted the old price list from my computer, so I can't open it again. From now on, I could ask Zarina to double-check any order for more than twenty pieces. It only takes a minute, and I'll do the same for her.",
+    "sort_order": 415
+  },
+  "children": []
+}

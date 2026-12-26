@@ -1,0 +1,307 @@
+{
+  "item": {
+    "title": "Describing Change",
+    "description": "Explain how places, people, habits and technology change: quickly or slowly, for better or for worse.",
+    "slug": "b2-describing-change",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 490,
+    "topic": "change"
+  },
+  "children": [
+    {
+      "word": "adapt",
+      "part_of_speech": "verb",
+      "definition": "To change your behaviour so that you can live or work in a new situation.",
+      "example": "Exchange students usually adapt to a new country faster than their parents expect.",
+      "translation_ru": "приспосабливаться",
+      "translation_uz": "moslashmoq",
+      "collocations": [
+        "adapt to change",
+        "adapt quickly",
+        "find it hard to adapt"
+      ],
+      "word_family": [
+        {
+          "word": "adaptation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "adaptable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "transform",
+      "part_of_speech": "verb",
+      "definition": "To change something completely, usually so that it is much better.",
+      "example": "Two cans of paint and some plants transformed the dark hallway.",
+      "translation_ru": "преобразить, полностью изменить",
+      "translation_uz": "butunlay oʻzgartirib yubormoq",
+      "collocations": [
+        "completely transform",
+        "transform a city",
+        "transform somebody's life"
+      ],
+      "word_family": [
+        {
+          "word": "transformation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "gradual",
+      "part_of_speech": "adjective",
+      "definition": "Happening slowly, in small steps.",
+      "example": "There was no sudden jump in her English, just gradual improvement month after month.",
+      "translation_ru": "постепенный",
+      "translation_uz": "asta-sekin sodir boʻladigan, bosqichma-bosqich",
+      "collocations": [
+        "a gradual change",
+        "a gradual increase",
+        "gradual improvement"
+      ],
+      "word_family": [
+        {
+          "word": "gradually",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "rapid",
+      "part_of_speech": "adjective",
+      "definition": "Happening in a very short time.",
+      "example": "The rapid growth of online shopping forced many small stores to close.",
+      "translation_ru": "быстрый, стремительный",
+      "translation_uz": "tez, jadal",
+      "collocations": [
+        "rapid growth",
+        "rapid change",
+        "a rapid increase"
+      ],
+      "word_family": [
+        {
+          "word": "rapidly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "stable",
+      "part_of_speech": "adjective",
+      "definition": "Not likely to change, move or get worse.",
+      "example": "After a difficult year, he finally has a stable income.",
+      "translation_ru": "стабильный",
+      "translation_uz": "barqaror",
+      "collocations": [
+        "a stable job",
+        "stable prices",
+        "remain stable"
+      ],
+      "word_family": [
+        {
+          "word": "stability",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unstable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "stabilise",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "vary",
+      "part_of_speech": "verb",
+      "definition": "To be different in different cases.",
+      "example": "Prices vary from shop to shop, so compare a few before you buy.",
+      "translation_ru": "различаться, варьироваться",
+      "translation_uz": "har xil boʻlmoq, farq qilmoq",
+      "collocations": [
+        "vary widely",
+        "vary from place to place",
+        "vary in size"
+      ],
+      "word_family": [
+        {
+          "word": "variety",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "various",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "variable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "variation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "expand",
+      "part_of_speech": "verb",
+      "definition": "To become larger or make something larger.",
+      "example": "The café became so popular that the owners decided to expand into the shop next door.",
+      "translation_ru": "расширять(ся)",
+      "translation_uz": "kengaytirmoq, kengaymoq",
+      "collocations": [
+        "expand a business",
+        "expand rapidly",
+        "expand your vocabulary"
+      ],
+      "word_family": [
+        {
+          "word": "expansion",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "expansive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "shrink",
+      "part_of_speech": "verb",
+      "definition": "To become smaller.",
+      "example": "Wash this sweater in cold water, or it will shrink.",
+      "translation_ru": "сжиматься, уменьшаться",
+      "translation_uz": "kichrayib qolmoq, kirishmoq",
+      "collocations": [
+        "shrink in the wash",
+        "shrink in size",
+        "a shrinking market"
+      ],
+      "word_family": [
+        {
+          "word": "shrinkage",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "evolve",
+      "part_of_speech": "verb",
+      "definition": "To develop naturally over a long period into a new form.",
+      "example": "Languages evolve all the time, and new words appear every year.",
+      "translation_ru": "развиваться, эволюционировать",
+      "translation_uz": "asta-sekin rivojlanib bormoq",
+      "collocations": [
+        "evolve over time",
+        "evolve into",
+        "constantly evolve"
+      ],
+      "word_family": [
+        {
+          "word": "evolution",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "evolutionary",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "modify",
+      "part_of_speech": "verb",
+      "definition": "To make small changes to something so that it works better.",
+      "example": "The engineers modified the brakes slightly, and the noise stopped.",
+      "translation_ru": "слегка изменить, доработать",
+      "translation_uz": "biroz oʻzgartirmoq",
+      "collocations": [
+        "modify a plan",
+        "slightly modify",
+        "modify a design"
+      ],
+      "word_family": [
+        {
+          "word": "modification",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "modified",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "transition",
+      "part_of_speech": "noun",
+      "definition": "The process of moving from one state or stage to another.",
+      "example": "The transition from school to university is hard for many teenagers.",
+      "translation_ru": "переход",
+      "translation_uz": "bir bosqichdan boshqasiga oʻtish",
+      "collocations": [
+        "a smooth transition",
+        "the transition from school to work",
+        "a period of transition"
+      ],
+      "word_family": [
+        {
+          "word": "transitional",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "sharply",
+      "part_of_speech": "adverb",
+      "definition": "By a large amount and very quickly.",
+      "example": "House prices rose sharply after the metro station opened.",
+      "translation_ru": "резко",
+      "translation_uz": "keskin",
+      "collocations": [
+        "rise sharply",
+        "fall sharply",
+        "increase sharply"
+      ],
+      "word_family": [
+        {
+          "word": "sharp",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "sharpen",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "outdated",
+      "part_of_speech": "adjective",
+      "definition": "Old and no longer useful or modern.",
+      "example": "The guidebook was so outdated that half of the hotels in it had closed.",
+      "translation_ru": "устаревший",
+      "translation_uz": "eskirgan",
+      "collocations": [
+        "outdated equipment",
+        "outdated information",
+        "an outdated idea"
+      ]
+    },
+    {
+      "word": "turning point",
+      "part_of_speech": "noun phrase",
+      "definition": "The moment when an important change starts.",
+      "example": "Meeting that teacher was a turning point in her life.",
+      "translation_ru": "поворотный момент",
+      "translation_uz": "burilish nuqtasi",
+      "collocations": [
+        "mark a turning point",
+        "reach a turning point",
+        "a turning point in history"
+      ]
+    }
+  ]
+}

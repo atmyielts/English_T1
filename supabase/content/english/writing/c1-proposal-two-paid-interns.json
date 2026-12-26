@@ -1,0 +1,90 @@
+{
+  "item": {
+    "slug": "c1-proposal-two-paid-interns",
+    "title": "Proposal: Two Paid Interns Instead of Six Unpaid",
+    "level": "C1",
+    "prompt_text": "You work for a design agency with 15 employees. Every summer it takes six unpaid interns for two months. Last summer three of them left early, several strong applicants refused because there was no pay, and staff complained that looking after six people took too much time. You want to propose two paid interns for three months at 3 million so'm each per month. The director is worried about the cost and thinks that six people do more work than two. Write the proposal. Set out the problem, describe your plan with its total cost, answer the director's two worries, and explain how the agency would judge the result.",
+    "genre": "proposal",
+    "audience": "The director of a small design agency",
+    "target_grammar": "Persuasive but measured language; conditionals; nominalisation",
+    "target_structure": "The present situation → the plan → cost → likely objections → how to evaluate",
+    "target_vocabulary": [
+      "intern",
+      "unpaid",
+      "supervise",
+      "recruit",
+      "commitment",
+      "objection",
+      "worthwhile",
+      "evaluate",
+      "invest"
+    ],
+    "expected_length_min": 240,
+    "expected_length_max": 310,
+    "checklist": [
+      {
+        "point": "Describe what is wrong with the present system",
+        "keywords": [
+          "left early",
+          "unpaid",
+          "refused",
+          "turned us down",
+          "complain",
+          "last summer"
+        ]
+      },
+      {
+        "point": "Set out the plan clearly",
+        "keywords": [
+          "two paid",
+          "two interns",
+          "three months",
+          "propose"
+        ]
+      },
+      {
+        "point": "Give the total cost",
+        "keywords": [
+          "18 million"
+        ]
+      },
+      {
+        "point": "Answer the worry about cost",
+        "keywords": [
+          "cost",
+          "expens",
+          "cheaper",
+          "hours",
+          "worth"
+        ]
+      },
+      {
+        "point": "Answer the worry that six people do more than two",
+        "keywords": [
+          "than six",
+          "six people",
+          "fewer people",
+          "do less",
+          "do more than two"
+        ]
+      },
+      {
+        "point": "Explain how the result would be judged",
+        "keywords": [
+          "judge",
+          "judging",
+          "evaluat",
+          "measure",
+          "success",
+          "in september",
+          "trial"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 402
+  },
+  "children": []
+}

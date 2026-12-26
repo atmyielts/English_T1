@@ -1,0 +1,74 @@
+{
+  "item": {
+    "slug": "b1-ask-to-retake-a-missed-test",
+    "title": "Ask to Retake a Missed Test",
+    "level": "B1",
+    "prompt_text": "You missed an important test last week. Speak to your teacher after class. Explain why you weren't there and why you didn't tell anyone earlier, ask if you can take the test another day, suggest a time, and say how you will prepare.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 85,
+    "target_grammar": "past simple and past continuous for reasons; Would it be possible to…? I was wondering if…",
+    "fluency_objective": "Take responsibility early, then spend more time on the solution than on the excuse.",
+    "pronunciation_objective": "Link the words in 'would it be possible to' into one smooth phrase, with the main stress on 'POSsible'.",
+    "target_vocabulary": [
+      "do you have a minute",
+      "I should have",
+      "I was wondering if",
+      "would it be possible",
+      "another day",
+      "catch up",
+      "I've brought"
+    ],
+    "cues": [
+      {
+        "text": "why you missed the test",
+        "keywords": [
+          "because",
+          "hospital",
+          "ill",
+          "sick",
+          "family",
+          "was the only",
+          "wasn't there"
+        ]
+      },
+      {
+        "text": "why you didn't tell anyone earlier",
+        "keywords": [
+          "should have",
+          "forgot",
+          "didn't write",
+          "didn't tell",
+          "didn't call",
+          "my mistake"
+        ]
+      },
+      {
+        "text": "your request and a possible time",
+        "keywords": [
+          "wondering",
+          "would it be possible",
+          "could i",
+          "another day",
+          "tuesday",
+          "tomorrow"
+        ]
+      },
+      {
+        "text": "how you will prepare",
+        "keywords": [
+          "notes",
+          "catch up",
+          "practice questions",
+          "revise",
+          "study",
+          "i've done"
+        ]
+      }
+    ],
+    "model_opening": "Excuse me, Ms Lee, do you have a minute?",
+    "model_answer": "Excuse me, Ms Lee, do you have a minute? It's about the biology test last Thursday. I wasn't there, and I'm sorry I didn't write to you. My grandmother fell in the garden that morning, and I was the only person at home. I went to the hospital with her and waited until my father arrived. She's fine now, thank you. She only hurt her wrist. But I should have sent you a message that evening, and I forgot because everything was so busy. That's my mistake. I was wondering if I could take the test another day. I know you can't use the same questions, so maybe that means extra work for you. Would it be possible to do it on Tuesday after the last lesson? I'm free then, and I can also come early on Wednesday. I've borrowed Amir's notes to catch up on the part about cells, and I've done the practice questions on page ninety. I've brought a letter from the hospital too, in case the office needs it.",
+    "sort_order": 413
+  },
+  "children": []
+}

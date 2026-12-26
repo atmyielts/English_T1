@@ -1,0 +1,77 @@
+{
+  "item": {
+    "slug": "a1-find-a-language-partner",
+    "title": "Find a Language Partner",
+    "level": "A1",
+    "prompt_text": "You want to practise English on a language app. People all over the world read the profiles and choose a partner. Write your profile. Say your name and where you live, say which languages you speak, say what you like to talk about, and say when you are free.",
+    "genre": "app profile",
+    "audience": "People on a language app who want a partner",
+    "target_grammar": "Present simple; can speak; like + -ing",
+    "target_structure": "Name and city + languages + topics + free time",
+    "target_vocabulary": [
+      "speak",
+      "a little",
+      "practise",
+      "talk about",
+      "free",
+      "evening",
+      "can help"
+    ],
+    "expected_length_min": 30,
+    "expected_length_max": 55,
+    "checklist": [
+      {
+        "point": "Say your name and where you live",
+        "keywords": [
+          "i live in",
+          "i'm from",
+          "i am from"
+        ]
+      },
+      {
+        "point": "Say which languages you speak",
+        "keywords": [
+          "i speak",
+          "can speak",
+          "russian",
+          "uzbek",
+          "english",
+          "speak"
+        ]
+      },
+      {
+        "point": "Say what you like to talk about",
+        "keywords": [
+          "talk about",
+          "i like",
+          "i love",
+          "films",
+          "music",
+          "football",
+          "sport",
+          "books",
+          "food",
+          "games",
+          "travel"
+        ]
+      },
+      {
+        "point": "Say when you are free",
+        "keywords": [
+          "free",
+          "evening",
+          "weekend",
+          "after 7",
+          "morning",
+          "on sunday",
+          "at night"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 400
+  },
+  "children": []
+}

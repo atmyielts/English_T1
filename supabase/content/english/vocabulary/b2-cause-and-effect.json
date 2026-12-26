@@ -1,0 +1,241 @@
+{
+  "item": {
+    "title": "Cause and Effect",
+    "description": "Explain why things happen and what follows from them, a skill you need in almost every essay and report.",
+    "slug": "b2-cause-and-effect",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 480,
+    "topic": "cause and effect"
+  },
+  "children": [
+    {
+      "word": "lead to",
+      "part_of_speech": "phrasal verb",
+      "definition": "To have something as a result, often after some time.",
+      "example": "Forgetting one small payment can lead to a large fine.",
+      "translation_ru": "приводить к",
+      "translation_uz": "olib kelmoq (natijaga)",
+      "collocations": [
+        "lead to problems",
+        "lead to an increase",
+        "eventually lead to"
+      ]
+    },
+    {
+      "word": "inevitable",
+      "part_of_speech": "adjective",
+      "definition": "Certain to happen and impossible to stop.",
+      "example": "With so many cars on such a narrow road, accidents are almost inevitable.",
+      "translation_ru": "неизбежный",
+      "translation_uz": "muqarrar",
+      "collocations": [
+        "an inevitable result",
+        "seem inevitable",
+        "almost inevitable"
+      ],
+      "word_family": [
+        {
+          "word": "inevitably",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "inevitability",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "affect",
+      "part_of_speech": "verb",
+      "definition": "To cause a change in somebody or something.",
+      "example": "The price of petrol affects almost everything we buy.",
+      "translation_ru": "влиять на, затрагивать",
+      "translation_uz": "taʼsir qilmoq",
+      "collocations": [
+        "badly affect",
+        "directly affect",
+        "be affected by"
+      ],
+      "word_family": [
+        {
+          "word": "effect",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "effective",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "outcome",
+      "part_of_speech": "noun",
+      "definition": "The way that a situation, a meeting or an event ends.",
+      "example": "Whatever the outcome of the match, both teams have earned our respect.",
+      "translation_ru": "исход, итог",
+      "translation_uz": "yakun, natija",
+      "collocations": [
+        "a positive outcome",
+        "the final outcome",
+        "predict the outcome"
+      ]
+    },
+    {
+      "word": "contribute to",
+      "part_of_speech": "verb phrase",
+      "definition": "To be one of several reasons why something happens.",
+      "example": "Cheap tickets and good weather both contributed to the success of the festival.",
+      "translation_ru": "способствовать, быть одной из причин",
+      "translation_uz": "hissa qoʻshmoq, sabablaridan biri boʻlmoq",
+      "collocations": [
+        "contribute to success",
+        "contribute to a problem",
+        "contribute to pollution"
+      ],
+      "word_family": [
+        {
+          "word": "contribution",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "contributor",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "prevent",
+      "part_of_speech": "verb",
+      "definition": "To stop something from happening.",
+      "example": "A simple cover would prevent the rain from damaging the bikes.",
+      "translation_ru": "предотвращать",
+      "translation_uz": "oldini olmoq",
+      "collocations": [
+        "prevent accidents",
+        "prevent damage",
+        "prevent somebody from doing something"
+      ],
+      "word_family": [
+        {
+          "word": "prevention",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "preventable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "consequently",
+      "part_of_speech": "adverb",
+      "definition": "For this reason; used to introduce a result, mostly in writing.",
+      "example": "The bridge was closed for repairs; consequently, the journey took twice as long.",
+      "translation_ru": "следовательно, вследствие этого",
+      "translation_uz": "shu sababli, natijada",
+      "collocations": [
+        "and consequently",
+        "consequently decide"
+      ],
+      "word_family": [
+        {
+          "word": "consequence",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "consequent",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "influence",
+      "part_of_speech": "noun",
+      "definition": "The power to change how somebody thinks or behaves.",
+      "example": "My older brother had a strong influence on the music I listen to.",
+      "translation_ru": "влияние (на взгляды, поведение)",
+      "translation_uz": "taʼsir, nufuz",
+      "collocations": [
+        "a strong influence on",
+        "under the influence of friends",
+        "a good influence"
+      ],
+      "word_family": [
+        {
+          "word": "influence",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "influential",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "side effect",
+      "part_of_speech": "noun phrase",
+      "definition": "An extra and usually unwanted result, for example of a medicine.",
+      "example": "One side effect of the new road was that the village became much noisier.",
+      "translation_ru": "побочный эффект",
+      "translation_uz": "nojoʻya taʼsir",
+      "collocations": [
+        "an unexpected side effect",
+        "suffer side effects",
+        "a side effect of"
+      ]
+    },
+    {
+      "word": "arise",
+      "part_of_speech": "verb",
+      "definition": "To begin to exist or be noticed; used about problems, questions or chances.",
+      "example": "Call this number if any problems arise while I am away.",
+      "translation_ru": "возникать",
+      "translation_uz": "yuzaga kelmoq, paydo boʻlmoq",
+      "collocations": [
+        "problems arise",
+        "a question arises",
+        "if the need arises"
+      ]
+    },
+    {
+      "word": "to blame",
+      "part_of_speech": "phrase",
+      "definition": "Responsible for something bad that has happened.",
+      "example": "Nobody is to blame for the power cut; a tree fell on the line.",
+      "translation_ru": "виноват",
+      "translation_uz": "aybdor",
+      "collocations": [
+        "be to blame for",
+        "partly to blame",
+        "not entirely to blame"
+      ]
+    },
+    {
+      "word": "chain reaction",
+      "part_of_speech": "noun phrase",
+      "definition": "A series of events in which each one makes the next one happen.",
+      "example": "One driver braked suddenly and started a chain reaction that involved nine cars.",
+      "translation_ru": "цепная реакция",
+      "translation_uz": "zanjirli reaksiya",
+      "collocations": [
+        "set off a chain reaction",
+        "start a chain reaction",
+        "cause a chain reaction"
+      ]
+    },
+    {
+      "word": "factor",
+      "part_of_speech": "noun",
+      "definition": "One of the things that has to be considered because it helps to decide what happens.",
+      "example": "For many families, price is the most important factor when they choose a school.",
+      "translation_ru": "фактор",
+      "translation_uz": "omil",
+      "collocations": [
+        "a key factor",
+        "a deciding factor",
+        "an important factor in"
+      ]
+    }
+  ]
+}

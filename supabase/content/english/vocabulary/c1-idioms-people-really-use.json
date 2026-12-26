@@ -1,0 +1,189 @@
+{
+  "item": {
+    "title": "Idioms People Really Use",
+    "description": "Understand and use idioms that you will actually hear from friends, classmates and podcast hosts.",
+    "slug": "c1-idioms-people-really-use",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 530,
+    "topic": "everyday idioms"
+  },
+  "children": [
+    {
+      "word": "get cold feet",
+      "part_of_speech": "idiom",
+      "definition": "To suddenly become too nervous to do something you had planned.",
+      "example": "Some singers get cold feet minutes before the show and refuse to go on stage.",
+      "translation_ru": "струсить в последний момент",
+      "translation_uz": "oxirgi daqiqada yuragi dov bermay qolmoq",
+      "collocations": [
+        "get cold feet about",
+        "get cold feet at the last minute"
+      ]
+    },
+    {
+      "word": "hit the nail on the head",
+      "part_of_speech": "idiom",
+      "definition": "To say exactly the right thing about a situation.",
+      "example": "You hit the nail on the head when you said that we need fewer meetings, not longer ones.",
+      "translation_ru": "попасть в точку",
+      "translation_uz": "aynan oʻzini aytmoq, aniq topib gapirmoq",
+      "collocations": [
+        "really hit the nail on the head",
+        "hit the nail on the head with that remark"
+      ]
+    },
+    {
+      "word": "play it by ear",
+      "part_of_speech": "idiom",
+      "definition": "To decide what to do as a situation develops, without a fixed plan.",
+      "example": "We don't know when the train gets in, so let's play it by ear.",
+      "translation_ru": "действовать по обстоятельствам",
+      "translation_uz": "vaziyatga qarab ish tutmoq",
+      "collocations": [
+        "just play it by ear",
+        "have to play it by ear"
+      ]
+    },
+    {
+      "word": "cost an arm and a leg",
+      "part_of_speech": "idiom",
+      "definition": "To be extremely expensive.",
+      "example": "Fresh berries cost an arm and a leg in January.",
+      "translation_ru": "стоить целое состояние",
+      "translation_uz": "juda qimmatga tushmoq, narxi osmonda boʻlmoq",
+      "collocations": [
+        "not cost an arm and a leg",
+        "must cost an arm and a leg"
+      ]
+    },
+    {
+      "word": "sit on the fence",
+      "part_of_speech": "idiom",
+      "definition": "To avoid saying which side you support in an argument.",
+      "example": "You can't sit on the fence any longer; the vote is tomorrow.",
+      "translation_ru": "занимать выжидательную позицию",
+      "translation_uz": "betaraf boʻlib turmoq, na u yoqli, na bu yoqli boʻlmoq",
+      "collocations": [
+        "sit on the fence about",
+        "prefer to sit on the fence"
+      ]
+    },
+    {
+      "word": "see eye to eye",
+      "part_of_speech": "idiom",
+      "definition": "To have the same opinion as somebody else.",
+      "example": "My father and I don't see eye to eye on music, but we agree about food.",
+      "translation_ru": "сходиться во взглядах",
+      "translation_uz": "fikri bir joydan chiqmoq",
+      "collocations": [
+        "not see eye to eye",
+        "see eye to eye on",
+        "see eye to eye with"
+      ]
+    },
+    {
+      "word": "the last straw",
+      "part_of_speech": "idiom",
+      "definition": "The latest in a series of problems, which makes you finally lose patience.",
+      "example": "The lift broke again, and for the family on the ninth floor that was the last straw.",
+      "translation_ru": "последняя капля",
+      "translation_uz": "sabr kosasini toʻldirgan oxirgi tomchi",
+      "collocations": [
+        "that was the last straw",
+        "the last straw came when"
+      ]
+    },
+    {
+      "word": "spill the beans",
+      "part_of_speech": "idiom",
+      "definition": "To tell people a secret, often by accident.",
+      "example": "We planned a surprise party, but my little brother managed to spill the beans at breakfast.",
+      "translation_ru": "проболтаться",
+      "translation_uz": "sirni ochib qoʻymoq",
+      "collocations": [
+        "spill the beans about",
+        "don't spill the beans"
+      ]
+    },
+    {
+      "word": "under the weather",
+      "part_of_speech": "idiom",
+      "definition": "Slightly ill.",
+      "example": "I'm feeling a bit under the weather, so I'll stay in tonight.",
+      "translation_ru": "нездоровится",
+      "translation_uz": "sal tobi yoʻq",
+      "collocations": [
+        "feel under the weather",
+        "look under the weather",
+        "a bit under the weather"
+      ]
+    },
+    {
+      "word": "go the extra mile",
+      "part_of_speech": "idiom",
+      "definition": "To make more effort than people expect of you.",
+      "example": "Good hotels go the extra mile and remember how you like your tea.",
+      "translation_ru": "сделать больше, чем требуется",
+      "translation_uz": "kutilganidan ham koʻproq harakat qilmoq",
+      "collocations": [
+        "go the extra mile for",
+        "willing to go the extra mile"
+      ]
+    },
+    {
+      "word": "with a pinch of salt",
+      "part_of_speech": "idiom",
+      "definition": "Without completely believing something you are told.",
+      "example": "Take his fishing stories with a pinch of salt; the fish grows every year.",
+      "translation_ru": "с долей скептицизма",
+      "translation_uz": "uncha ishonqiramay",
+      "collocations": [
+        "take it with a pinch of salt",
+        "take a story with a pinch of salt"
+      ]
+    },
+    {
+      "word": "in the same boat",
+      "part_of_speech": "idiom",
+      "definition": "In the same difficult situation as other people.",
+      "example": "Nobody in the group has started revising, so we are all in the same boat.",
+      "translation_ru": "в одинаковом положении",
+      "translation_uz": "bir xil ahvolda",
+      "collocations": [
+        "all in the same boat",
+        "be in the same boat as"
+      ]
+    },
+    {
+      "word": "miss the boat",
+      "part_of_speech": "idiom",
+      "definition": "To lose a chance because you act too slowly.",
+      "example": "Apply this week or you'll miss the boat; the last date is Friday.",
+      "translation_ru": "упустить шанс",
+      "translation_uz": "fursatni boy bermoq",
+      "collocations": [
+        "miss the boat on",
+        "you've missed the boat"
+      ]
+    },
+    {
+      "word": "break the ice",
+      "part_of_speech": "idiom",
+      "definition": "To make people who have just met feel relaxed.",
+      "example": "A silly game helped to break the ice on the first day of the camp.",
+      "translation_ru": "растопить лёд, снять неловкость",
+      "translation_uz": "orada iliq muhit yaratmoq, begonasirashni yoʻqotmoq",
+      "collocations": [
+        "help to break the ice",
+        "a joke to break the ice"
+      ],
+      "word_family": [
+        {
+          "word": "icebreaker",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

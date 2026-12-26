@@ -1,0 +1,74 @@
+{
+  "item": {
+    "slug": "b1-how-you-handle-your-money",
+    "title": "How You Handle Your Money",
+    "level": "B1",
+    "prompt_text": "A friend says: 'I never know where my money goes.' Talk about how you handle your own money. Say what you spend most on, how you save or keep track, one thing you regret buying, and what you would like to save for.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 85,
+    "target_grammar": "first conditional for habits and plans (If I spend less, I'll…); verbs + -ing: regret buying, stop spending",
+    "fluency_objective": "Move from the general habit to one real purchase, with its price or date, before you talk about the future.",
+    "pronunciation_objective": "In 'spend', 'spent' and 'spending', start with /sp/ and don't add a vowel before it: not 'espend'.",
+    "target_vocabulary": [
+      "most of my money goes on",
+      "keep track of",
+      "put aside",
+      "I regret buying",
+      "a waste of money",
+      "save up for",
+      "if I manage to"
+    ],
+    "cues": [
+      {
+        "text": "what you spend most on",
+        "keywords": [
+          "goes on",
+          "spend most",
+          "spend a lot",
+          "spend it on",
+          "transport",
+          "food",
+          "clothes",
+          "rent"
+        ]
+      },
+      {
+        "text": "how you save or keep track",
+        "keywords": [
+          "keep track",
+          "write",
+          "app",
+          "put aside",
+          "save",
+          "budget",
+          "list"
+        ]
+      },
+      {
+        "text": "something you regret buying",
+        "keywords": [
+          "regret",
+          "waste of money",
+          "shouldn't have",
+          "never used",
+          "mistake"
+        ]
+      },
+      {
+        "text": "what you would like to save for",
+        "keywords": [
+          "save up for",
+          "saving for",
+          "saving up",
+          "i'll have enough",
+          "i'd like to buy"
+        ]
+      }
+    ],
+    "model_opening": "I used to be exactly like you!",
+    "model_answer": "I used to be exactly like you! Now I'm a bit better, but I'm not perfect. Most of my money goes on transport and lunch, because I'm out all day. To keep track of everything, I write each payment in a note on my phone. It takes ten seconds, and at the end of the month I can see that I've bought twenty-six coffees. When I get paid, I put aside a small amount on the first day, before I can spend it. If I wait until the end of the month, there's nothing left. I do make mistakes, of course. I regret buying an electric guitar last year. I played it for two weeks, and now it's just an expensive place to hang my jacket. It was a waste of money, really. At the moment, I'm trying to save up for a laptop, because mine is seven years old. If I manage to save the same amount every month, I'll have enough by September.",
+    "sort_order": 407
+  },
+  "children": []
+}

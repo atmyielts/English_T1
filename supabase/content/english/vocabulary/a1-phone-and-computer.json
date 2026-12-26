@@ -1,0 +1,211 @@
+{
+  "item": {
+    "title": "Phone and computer",
+    "description": "Talk about the things you do on your phone and computer every day.",
+    "slug": "a1-phone-and-computer",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 570,
+    "topic": "phone and internet"
+  },
+  "children": [
+    {
+      "word": "phone",
+      "part_of_speech": "noun",
+      "definition": "You carry it in your pocket and call people with it.",
+      "example": "My phone is ringing. It's my mum.",
+      "translation_ru": "телефон",
+      "translation_uz": "telefon",
+      "collocations": [
+        "a new phone",
+        "a phone number",
+        "on the phone"
+      ]
+    },
+    {
+      "word": "computer",
+      "part_of_speech": "noun",
+      "definition": "It has a big screen and a keyboard, and people work on it.",
+      "example": "She works at her computer all day in the office.",
+      "translation_ru": "компьютер",
+      "translation_uz": "kompyuter",
+      "collocations": [
+        "a home computer",
+        "a computer game",
+        "use a computer"
+      ]
+    },
+    {
+      "word": "internet",
+      "part_of_speech": "noun",
+      "definition": "You need it to watch YouTube or to send an email.",
+      "example": "I can't send this email because there is no internet here.",
+      "translation_ru": "интернет",
+      "translation_uz": "internet",
+      "collocations": [
+        "on the internet",
+        "fast internet",
+        "use the internet"
+      ]
+    },
+    {
+      "word": "website",
+      "part_of_speech": "noun",
+      "definition": "A place with pages that you open on your phone, such as Wikipedia.",
+      "example": "The school has a website with photos and news.",
+      "translation_ru": "сайт",
+      "translation_uz": "veb-sayt",
+      "collocations": [
+        "a news website",
+        "visit a website",
+        "a school website"
+      ]
+    },
+    {
+      "word": "photo",
+      "part_of_speech": "noun",
+      "definition": "A picture that you make with your phone.",
+      "example": "This is a photo of my family. I'm on the left.",
+      "translation_ru": "фотография",
+      "translation_uz": "surat, rasm",
+      "collocations": [
+        "take a photo",
+        "a family photo",
+        "a photo of my cat"
+      ],
+      "word_family": [
+        {
+          "word": "photography",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "photographer",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "video",
+      "part_of_speech": "noun",
+      "definition": "Pictures that move, with sound.",
+      "example": "Watch this funny video of a dancing cat!",
+      "translation_ru": "видео",
+      "translation_uz": "video",
+      "collocations": [
+        "a short video",
+        "watch a video",
+        "make a video"
+      ]
+    },
+    {
+      "word": "TV",
+      "part_of_speech": "noun",
+      "definition": "You watch films, news and football on it in the living room.",
+      "example": "There is a football match on TV tonight.",
+      "translation_ru": "телевизор",
+      "translation_uz": "televizor",
+      "collocations": [
+        "watch TV",
+        "on TV",
+        "a big TV"
+      ]
+    },
+    {
+      "word": "radio",
+      "part_of_speech": "noun",
+      "definition": "You can only hear music and news from it, with no pictures.",
+      "example": "My father listens to the radio in his car.",
+      "translation_ru": "радио",
+      "translation_uz": "radio",
+      "collocations": [
+        "listen to the radio",
+        "on the radio",
+        "a car radio"
+      ]
+    },
+    {
+      "word": "camera",
+      "part_of_speech": "noun",
+      "definition": "You use it to take pictures.",
+      "example": "Look at the camera and smile!",
+      "translation_ru": "камера, фотоаппарат",
+      "translation_uz": "kamera, fotoapparat",
+      "collocations": [
+        "a phone camera",
+        "a good camera",
+        "look at the camera"
+      ]
+    },
+    {
+      "word": "call",
+      "part_of_speech": "verb",
+      "definition": "To speak to someone who is in another place, using a phone.",
+      "example": "I call my grandmother every evening and we talk for an hour.",
+      "translation_ru": "звонить",
+      "translation_uz": "qoʻngʻiroq qilmoq",
+      "collocations": [
+        "call a friend",
+        "call a doctor",
+        "call me later"
+      ],
+      "word_family": [
+        {
+          "word": "call",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "turn on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To make a light or a machine start.",
+      "example": "It's dark in here. Please turn on the light.",
+      "translation_ru": "включать",
+      "translation_uz": "yoqmoq",
+      "collocations": [
+        "turn on the light",
+        "turn on the TV",
+        "turn on your phone"
+      ]
+    },
+    {
+      "word": "turn off",
+      "part_of_speech": "phrasal verb",
+      "definition": "To make a light or a machine stop.",
+      "example": "Please turn off your phones before the lesson starts.",
+      "translation_ru": "выключать",
+      "translation_uz": "oʻchirmoq",
+      "collocations": [
+        "turn off the light",
+        "turn off the TV",
+        "turn off your phone"
+      ]
+    },
+    {
+      "word": "type",
+      "part_of_speech": "verb",
+      "definition": "To write with a keyboard.",
+      "example": "I can type fast with ten fingers.",
+      "translation_ru": "печатать (на клавиатуре)",
+      "translation_uz": "klaviaturada yozmoq",
+      "collocations": [
+        "type a message",
+        "type your name",
+        "type fast"
+      ]
+    },
+    {
+      "word": "click",
+      "part_of_speech": "verb",
+      "definition": "To press a button on a mouse one time.",
+      "example": "Click here with the mouse to open the page.",
+      "translation_ru": "кликать, нажимать",
+      "translation_uz": "(tugmani) bosmoq",
+      "collocations": [
+        "click here",
+        "click the button",
+        "click on a picture"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "item": {
+    "slug": "c2-discussion-when-experts-simplify",
+    "title": "Class Discussion: When Experts Simplify",
+    "level": "C2",
+    "prompt_text": "You are taking a university course in science communication. Your professor has posted this:\n\n‘Whenever an expert explains something to the public, something true is left out. At what point does a useful simplification become a misleading one?’\n\nHana: ‘It's fine as long as people can act on it. “A 70 per cent chance of rain” leaves out almost everything, but I know to take an umbrella.’\n\nTomás: ‘For me, the line is uncertainty. If experts hide their doubts, people feel cheated when the advice changes.’\n\nWrite a post that takes the discussion further. Propose a test of your own, show how it relates to what Hana and Tomás say, and try it on an example of your choice.",
+    "genre": "online discussion post",
+    "audience": "Your professor and classmates on a course in science communication",
+    "target_grammar": "Abstract noun phrases; precise conditionals; tentative and assertive modality",
+    "target_structure": "A test of my own → relation to both posts → worked example → its limit",
+    "target_vocabulary": [
+      "simplification",
+      "misleading",
+      "omit",
+      "memorable",
+      "criterion",
+      "uncertainty",
+      "hold up",
+      "assume",
+      "strict"
+    ],
+    "expected_length_min": 150,
+    "expected_length_max": 230,
+    "checklist": [
+      {
+        "point": "Propose a test or criterion of your own",
+        "keywords": [
+          "test",
+          "criterion",
+          "line",
+          "i would ask",
+          "the question",
+          "i would draw"
+        ]
+      },
+      {
+        "point": "Relate it to Hana's post",
+        "keywords": [
+          "hana"
+        ]
+      },
+      {
+        "point": "Relate it to Tomás's post",
+        "keywords": [
+          "tomás",
+          "tomas"
+        ]
+      },
+      {
+        "point": "Try it on an example",
+        "keywords": [
+          "take",
+          "consider",
+          "for example",
+          "for instance",
+          "suppose",
+          "the example"
+        ]
+      },
+      {
+        "point": "Say where your test might fail or stop",
+        "keywords": [
+          "limit",
+          "fail",
+          "admit",
+          "does not",
+          "doesn't",
+          "hard",
+          "depends",
+          "not always"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 402
+  },
+  "children": []
+}

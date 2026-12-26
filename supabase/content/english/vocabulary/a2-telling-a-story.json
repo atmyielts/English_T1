@@ -1,0 +1,216 @@
+{
+  "item": {
+    "title": "Telling a story",
+    "description": "Tell friends what happened to you, step by step, with a good ending.",
+    "slug": "a2-telling-a-story",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 500,
+    "topic": "telling a story"
+  },
+  "children": [
+    {
+      "word": "one day",
+      "part_of_speech": "phrase",
+      "definition": "You use this at the start of a story, when you don't say the exact time.",
+      "example": "One day, a small dog followed me home from school.",
+      "translation_ru": "однажды",
+      "translation_uz": "bir kuni",
+      "collocations": [
+        "one day last summer",
+        "one day at school"
+      ]
+    },
+    {
+      "word": "at first",
+      "part_of_speech": "phrase",
+      "definition": "In the beginning, but not later.",
+      "example": "At first I didn't like him, but now we are good friends.",
+      "translation_ru": "поначалу",
+      "translation_uz": "avvaliga, boshida",
+      "collocations": [
+        "at first I was afraid",
+        "difficult at first",
+        "not at first"
+      ]
+    },
+    {
+      "word": "suddenly",
+      "part_of_speech": "adverb",
+      "definition": "Quickly, when nobody is waiting for it.",
+      "example": "We were having dinner when suddenly all the lights went out.",
+      "translation_ru": "вдруг, внезапно",
+      "translation_uz": "toʻsatdan, birdan",
+      "collocations": [
+        "suddenly stop",
+        "stop suddenly",
+        "suddenly remember"
+      ],
+      "word_family": [
+        {
+          "word": "sudden",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "while",
+      "part_of_speech": "conjunction",
+      "definition": "During the time that something else is happening.",
+      "example": "Someone took my bike while I was buying bread.",
+      "translation_ru": "пока, в то время как",
+      "translation_uz": "...ayotgan paytda",
+      "collocations": [
+        "while I was sleeping",
+        "while you wait",
+        "while we were talking"
+      ]
+    },
+    {
+      "word": "until",
+      "part_of_speech": "preposition",
+      "definition": "Up to a certain time, and then no more.",
+      "example": "We waited until midnight, and then we went home.",
+      "translation_ru": "до (какого-то времени)",
+      "translation_uz": "...gacha",
+      "collocations": [
+        "until midnight",
+        "wait until Friday",
+        "not until tomorrow"
+      ]
+    },
+    {
+      "word": "ago",
+      "part_of_speech": "adverb",
+      "definition": "Before now; you say it after a number of days or years.",
+      "example": "I lost my first phone three years ago.",
+      "translation_ru": "назад (о времени)",
+      "translation_uz": "oldin, avval (vaqt haqida)",
+      "collocations": [
+        "two days ago",
+        "a long time ago",
+        "ten minutes ago"
+      ]
+    },
+    {
+      "word": "luckily",
+      "part_of_speech": "adverb",
+      "definition": "You say this when something good happens by chance.",
+      "example": "It started to rain, but luckily I had an umbrella.",
+      "translation_ru": "к счастью",
+      "translation_uz": "baxtimizga, xayriyat",
+      "collocations": [
+        "luckily for me",
+        "luckily, nobody was hurt"
+      ],
+      "word_family": [
+        {
+          "word": "luck",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "lucky",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "unluckily",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "in the end",
+      "part_of_speech": "phrase",
+      "definition": "After a lot of time or after many problems.",
+      "example": "We looked everywhere for the cat, and in the end we found her in a cupboard.",
+      "translation_ru": "в конце концов",
+      "translation_uz": "oxir-oqibat",
+      "collocations": [
+        "in the end we won",
+        "in the end it was fine"
+      ]
+    },
+    {
+      "word": "happen",
+      "part_of_speech": "verb",
+      "definition": "To take place, often when nobody planned it.",
+      "example": "What happened to your arm? Did you fall?",
+      "translation_ru": "случаться, происходить",
+      "translation_uz": "yuz bermoq, sodir boʻlmoq",
+      "collocations": [
+        "what happened?",
+        "happen to someone",
+        "happen again"
+      ]
+    },
+    {
+      "word": "strange",
+      "part_of_speech": "adjective",
+      "definition": "Not normal; making you ask why.",
+      "example": "I heard a strange noise in the empty house.",
+      "translation_ru": "странный",
+      "translation_uz": "gʻalati",
+      "collocations": [
+        "a strange noise",
+        "a strange dream",
+        "look strange"
+      ],
+      "word_family": [
+        {
+          "word": "stranger",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "strangely",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "true",
+      "part_of_speech": "adjective",
+      "definition": "Real; not invented.",
+      "example": "This is not a joke. It's a true story about my grandfather.",
+      "translation_ru": "правдивый, настоящий",
+      "translation_uz": "haqiqiy, rost",
+      "collocations": [
+        "a true story",
+        "is it true?",
+        "come true"
+      ],
+      "word_family": [
+        {
+          "word": "truth",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "truly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "secret",
+      "part_of_speech": "noun",
+      "definition": "Something that you know but must not tell other people.",
+      "example": "Don't tell anyone about the party. It's a secret!",
+      "translation_ru": "секрет, тайна",
+      "translation_uz": "sir",
+      "collocations": [
+        "keep a secret",
+        "tell a secret",
+        "a big secret"
+      ],
+      "word_family": [
+        {
+          "word": "secret",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "secretly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    }
+  ]
+}

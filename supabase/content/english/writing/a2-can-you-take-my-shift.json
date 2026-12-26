@@ -1,0 +1,71 @@
+{
+  "item": {
+    "slug": "a2-can-you-take-my-shift",
+    "title": "Can You Take My Shift?",
+    "level": "A2",
+    "prompt_text": "You work in a café. Your next shift is on Saturday from 8 a.m. to 2 p.m., but your cousin is getting married that day. Your colleague Rustam works on Sunday from 4 to 10 p.m. Your manager, Ms Lee, needs to know about any changes by Thursday. Write a message to Rustam. Ask him to change shifts with you, explain why, give the times clearly, and say what you both need to do before Thursday.",
+    "genre": "message to a colleague",
+    "audience": "Your colleague Rustam at the café",
+    "target_grammar": "Could you…?; present continuous for plans; if + will",
+    "target_structure": "Request + reason + times of both shifts + tell the manager + thanks",
+    "target_vocabulary": [
+      "shift",
+      "swap",
+      "cousin",
+      "wedding",
+      "instead",
+      "manager",
+      "by Thursday"
+    ],
+    "expected_length_min": 60,
+    "expected_length_max": 90,
+    "checklist": [
+      {
+        "point": "Ask him to change shifts",
+        "keywords": [
+          "swap",
+          "change shifts",
+          "take my shift",
+          "work for me",
+          "work my shift",
+          "can you work",
+          "could you work"
+        ]
+      },
+      {
+        "point": "Explain why",
+        "keywords": [
+          "cousin",
+          "wedding",
+          "married"
+        ]
+      },
+      {
+        "point": "Give the times of the shifts",
+        "keywords": [
+          "8 a.m",
+          "8 am",
+          "from 8",
+          "2 p.m",
+          "4 to 10",
+          "from 4",
+          "10 p.m"
+        ]
+      },
+      {
+        "point": "Say what to do before Thursday",
+        "keywords": [
+          "ms lee",
+          "thursday",
+          "manager",
+          "tell"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 402
+  },
+  "children": []
+}

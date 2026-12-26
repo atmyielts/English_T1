@@ -1,0 +1,81 @@
+{
+  "item": {
+    "slug": "b2-a-question-about-my-mark",
+    "title": "Ask About a Disappointing Mark",
+    "level": "B2",
+    "prompt_text": "Your last sociology essay got 58 per cent. The only comment was ‘argument unclear’. Your two earlier essays for the same lecturer, Dr Salimova, got 74 and 77. There is an exam in three weeks. You do not want to complain or demand a higher mark; you want to understand what went wrong. Write an email to Dr Salimova. Explain the situation, show that you have already thought about it yourself, ask for a short meeting, and make it easy for her to say yes.",
+    "genre": "email to a lecturer",
+    "audience": "Your sociology lecturer, Dr Salimova",
+    "target_grammar": "Indirect questions; hedging: I wonder whether, it seems; present perfect",
+    "target_structure": "Which essay → what I am asking for → what I think went wrong → meeting request → thanks",
+    "target_vocabulary": [
+      "essay",
+      "feedback",
+      "argument",
+      "unclear",
+      "improve",
+      "office hours",
+      "I wonder",
+      "appreciate"
+    ],
+    "expected_length_min": 150,
+    "expected_length_max": 200,
+    "checklist": [
+      {
+        "point": "Identify the essay and the mark",
+        "keywords": [
+          "58",
+          "essay on"
+        ]
+      },
+      {
+        "point": "Make it clear that you are not asking for a higher mark",
+        "keywords": [
+          "not asking",
+          "not to ask",
+          "don't want to",
+          "do not want to",
+          "rather than",
+          "not complaining",
+          "not writing to complain"
+        ]
+      },
+      {
+        "point": "Show that you have thought about the problem",
+        "keywords": [
+          "i have read",
+          "re-read",
+          "reread",
+          "i suspect",
+          "it seems",
+          "my introduction"
+        ]
+      },
+      {
+        "point": "Ask for a short meeting",
+        "keywords": [
+          "meet",
+          "office hours",
+          "minutes",
+          "appointment"
+        ]
+      },
+      {
+        "point": "Make it easy to say yes",
+        "keywords": [
+          "any time",
+          "bring",
+          "questions",
+          "convenient",
+          "if you prefer",
+          "suits you"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 404
+  },
+  "children": []
+}

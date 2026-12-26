@@ -1,0 +1,96 @@
+{
+  "item": {
+    "slug": "b2-no-to-a-friends-business",
+    "title": "Say No to a Friend's Business Idea",
+    "level": "B2",
+    "prompt_text": "Your friend Farrukh wants to open a shop that cleans and repairs sports shoes. He has asked you to be his partner. He needs 15 million so'm from your savings and wants you to leave your job by June. You think the idea is good, but you are saving for a master's degree, he has not worked out the rent yet, and you are afraid of losing a friend. Write an email to Farrukh. Say no clearly but kindly, give your real reasons, and offer a different kind of help.",
+    "genre": "email to a friend",
+    "audience": "Your friend Farrukh",
+    "target_grammar": "Softening: I'm afraid, to be honest, I'd rather; second conditional",
+    "target_structure": "Warm opening → clear answer → reasons → honest concern → what I can offer → friendly ending",
+    "target_vocabulary": [
+      "partner",
+      "savings",
+      "rent",
+      "risk",
+      "honest",
+      "rather",
+      "invest",
+      "friendship",
+      "weekend"
+    ],
+    "expected_length_min": 170,
+    "expected_length_max": 220,
+    "checklist": [
+      {
+        "point": "Say something genuine about the idea",
+        "keywords": [
+          "good idea",
+          "great idea",
+          "like the idea",
+          "like your idea",
+          "idea is",
+          "you're right"
+        ]
+      },
+      {
+        "point": "Say no clearly",
+        "keywords": [
+          "can't be your partner",
+          "cannot be your partner",
+          "have to say no",
+          "my answer is no",
+          "i can't join",
+          "not going to",
+          "i'm going to say no",
+          "can't do it"
+        ]
+      },
+      {
+        "point": "Explain your own reasons",
+        "keywords": [
+          "master's",
+          "savings",
+          "saving",
+          "my job",
+          "degree"
+        ]
+      },
+      {
+        "point": "Raise your worry about the plan",
+        "keywords": [
+          "rent",
+          "numbers",
+          "worked out",
+          "calculate",
+          "costs"
+        ]
+      },
+      {
+        "point": "Offer a different kind of help",
+        "keywords": [
+          "help you",
+          "logo",
+          "website",
+          "weekend",
+          "introduce",
+          "happy to",
+          "i can help",
+          "i could"
+        ]
+      },
+      {
+        "point": "Protect the friendship",
+        "keywords": [
+          "friend",
+          "friendship"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 407
+  },
+  "children": []
+}

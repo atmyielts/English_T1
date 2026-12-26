@@ -1,0 +1,64 @@
+{
+  "item": {
+    "slug": "a1-cats-or-dogs",
+    "title": "Cats or Dogs?",
+    "level": "A1",
+    "prompt_text": "Your friend asks: 'Do you like cats or dogs?' Say which animal you like more, give two reasons, and say if you have a pet at home.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 40,
+    "target_grammar": "I like… because…; adjectives after 'is' and 'are'",
+    "fluency_objective": "Answer the question in your first sentence. Then use 'because' and 'and' to keep going.",
+    "pronunciation_objective": "Say the plural endings clearly: 'cats' ends in /s/, but 'dogs' ends in /z/.",
+    "target_vocabulary": [
+      "I like dogs",
+      "because",
+      "friendly",
+      "always happy",
+      "go for a walk",
+      "I don't have",
+      "at home"
+    ],
+    "cues": [
+      {
+        "text": "which animal you like more",
+        "keywords": [
+          "like dogs",
+          "like cats",
+          "favourite",
+          "favorite",
+          "love dogs",
+          "love cats",
+          "like both"
+        ]
+      },
+      {
+        "text": "your reasons",
+        "keywords": [
+          "because",
+          "friendly",
+          "quiet",
+          "funny",
+          "clean",
+          "clever",
+          "beautiful"
+        ]
+      },
+      {
+        "text": "if you have a pet",
+        "keywords": [
+          "have a pet",
+          "don't have",
+          "have a cat",
+          "have a dog",
+          "at home",
+          "no pet"
+        ]
+      }
+    ],
+    "model_opening": "I like dogs. Cats are nice too, but dogs are my favourite.",
+    "model_answer": "I like dogs. Cats are nice too, but dogs are my favourite. I like them because they are friendly. My uncle has a big brown dog, and it's always happy to see me. Dogs also like to go outside, and I love that. In the morning, my uncle and I go for a walk with his dog. I don't have a pet at home because our flat is small. My mother says, 'One day!'",
+    "sort_order": 407
+  },
+  "children": []
+}

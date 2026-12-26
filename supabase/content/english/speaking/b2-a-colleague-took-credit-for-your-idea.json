@@ -1,0 +1,86 @@
+{
+  "item": {
+    "slug": "b2-a-colleague-took-credit-for-your-idea",
+    "title": "A Colleague Took Credit for Your Idea",
+    "level": "B2",
+    "prompt_text": "In a meeting this morning, a colleague you like presented your idea as if it were hers. Speak to her privately. Open the conversation without accusing her, say what you noticed and how it affected you, leave room for her side of the story, and ask for something specific.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 120,
+    "target_grammar": "hedging: I may have got this wrong, it seemed to me that…; past modals: you could have mentioned…",
+    "fluency_objective": "Speak in short, calm turns. After the main point, stop talking and give her space to answer.",
+    "pronunciation_objective": "Use a fall-rise on 'I may have got this wrong' so it sounds open, then a steady fall on what you want.",
+    "target_vocabulary": [
+      "have you got a second",
+      "I may have got this wrong",
+      "it felt as if",
+      "I'm sure you didn't mean",
+      "could have mentioned",
+      "what I'd like is",
+      "clear the air"
+    ],
+    "cues": [
+      {
+        "text": "a gentle opening",
+        "keywords": [
+          "have you got",
+          "do you have a",
+          "can we talk",
+          "may have got this wrong",
+          "maybe i",
+          "a second",
+          "a minute"
+        ]
+      },
+      {
+        "text": "what you noticed",
+        "keywords": [
+          "meeting",
+          "you said",
+          "my idea",
+          "presented",
+          "when you showed",
+          "noticed"
+        ]
+      },
+      {
+        "text": "how it affected you",
+        "keywords": [
+          "it felt",
+          "i felt",
+          "disappeared",
+          "hurt",
+          "disappointed",
+          "uncomfortable",
+          "upset"
+        ]
+      },
+      {
+        "text": "room for her side",
+        "keywords": [
+          "how did you see it",
+          "didn't mean",
+          "tell me if",
+          "what do you think",
+          "your side",
+          "believe you"
+        ]
+      },
+      {
+        "text": "a specific request",
+        "keywords": [
+          "what i'd like",
+          "could you",
+          "add my name",
+          "next time",
+          "i'd like to",
+          "notes"
+        ]
+      }
+    ],
+    "model_opening": "Hey, Madina, have you got a second?",
+    "model_answer": "Hey, Madina, have you got a second? It's nothing terrible, I'd just prefer to say it to you than carry it around all day. It's about the meeting. I may have got this wrong, so tell me if I have. When you showed the plan for moving the training sessions online, that was the plan I'd told you about on Tuesday, over lunch. You explained it really well, better than I would have, honestly. But you said 'my idea', and when Mr Brooks said how clever it was, he was looking at you. It felt as if I'd disappeared from my own work. I'm sure you didn't mean it like that. We talk about everything, and after a while it's hard to remember who said what first. How did you see it? OK. No, I believe you. I know you were nervous, and I know he'd changed the order at the last minute. I just think you could have mentioned my name once, and I should probably have spoken up myself instead of sitting there going red. What I'd like is quite simple. When you send the notes round this afternoon, could you add that we worked on it together? That's true, after all. You did the budget part, and I couldn't have done that. And I'd like to present the next stage with you in March, half each. Is that all right? Great. Thanks for not getting defensive about it. I wanted to clear the air quickly, because I like working with you, and I'd have been strange and quiet for a week otherwise. Come on, I'll buy the coffee.",
+    "sort_order": 417
+  },
+  "children": []
+}

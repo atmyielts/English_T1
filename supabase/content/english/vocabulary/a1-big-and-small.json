@@ -1,0 +1,226 @@
+{
+  "item": {
+    "title": "Big and small",
+    "description": "Describe the things around you with simple words and their opposites.",
+    "slug": "a1-big-and-small",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 470,
+    "topic": "describing things"
+  },
+  "children": [
+    {
+      "word": "big",
+      "part_of_speech": "adjective",
+      "definition": "Not little; taking a lot of space.",
+      "example": "We need a big table for ten people.",
+      "translation_ru": "большой",
+      "translation_uz": "katta",
+      "collocations": [
+        "a big house",
+        "a big family",
+        "too big"
+      ]
+    },
+    {
+      "word": "small",
+      "part_of_speech": "adjective",
+      "definition": "Not large; taking only a little space.",
+      "example": "This jacket is too small for you. Try a bigger one.",
+      "translation_ru": "маленький",
+      "translation_uz": "kichik",
+      "collocations": [
+        "a small room",
+        "a small child",
+        "too small"
+      ]
+    },
+    {
+      "word": "long",
+      "part_of_speech": "adjective",
+      "definition": "Having a lot of centimetres, metres or kilometres from one end to the other.",
+      "example": "The river is 2,000 kilometres long.",
+      "translation_ru": "длинный",
+      "translation_uz": "uzun",
+      "collocations": [
+        "long hair",
+        "a long road",
+        "a long way"
+      ]
+    },
+    {
+      "word": "short",
+      "part_of_speech": "adjective",
+      "definition": "Having only a few centimetres or metres from one end to the other.",
+      "example": "This pencil is very short. I need a new one.",
+      "translation_ru": "короткий",
+      "translation_uz": "qisqa, kalta",
+      "collocations": [
+        "short hair",
+        "a short walk",
+        "short trousers"
+      ]
+    },
+    {
+      "word": "new",
+      "part_of_speech": "adjective",
+      "definition": "Bought or made a short time ago.",
+      "example": "I have a new phone. I got it yesterday.",
+      "translation_ru": "новый",
+      "translation_uz": "yangi",
+      "collocations": [
+        "a new phone",
+        "brand new",
+        "a new word"
+      ]
+    },
+    {
+      "word": "old",
+      "part_of_speech": "adjective",
+      "definition": "Bought or made many years ago.",
+      "example": "This car is old. It is from 1985.",
+      "translation_ru": "старый",
+      "translation_uz": "eski",
+      "collocations": [
+        "an old car",
+        "an old photo",
+        "very old"
+      ]
+    },
+    {
+      "word": "clean",
+      "part_of_speech": "adjective",
+      "definition": "Washed; with nothing bad on it.",
+      "example": "Wash your hands. Good, now they are clean.",
+      "translation_ru": "чистый",
+      "translation_uz": "toza",
+      "collocations": [
+        "clean hands",
+        "a clean plate",
+        "keep it clean"
+      ],
+      "word_family": [
+        {
+          "word": "clean",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "cleaner",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "dirty",
+      "part_of_speech": "adjective",
+      "definition": "With mud, food or dust on it; needing a wash.",
+      "example": "His football shoes are dirty. There is mud on them.",
+      "translation_ru": "грязный",
+      "translation_uz": "iflos, kir",
+      "collocations": [
+        "dirty hands",
+        "dirty clothes",
+        "a dirty floor"
+      ],
+      "word_family": [
+        {
+          "word": "dirt",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "heavy",
+      "part_of_speech": "adjective",
+      "definition": "Hard to lift, like a box full of books.",
+      "example": "This box is heavy: it is 30 kilos!",
+      "translation_ru": "тяжёлый",
+      "translation_uz": "ogʻir",
+      "collocations": [
+        "a heavy bag",
+        "a heavy box",
+        "too heavy"
+      ]
+    },
+    {
+      "word": "good",
+      "part_of_speech": "adjective",
+      "definition": "Nice; right; the way you want it.",
+      "example": "The food here is very good, so many people come.",
+      "translation_ru": "хороший",
+      "translation_uz": "yaxshi",
+      "collocations": [
+        "good food",
+        "a good idea",
+        "a good friend"
+      ],
+      "word_family": [
+        {
+          "word": "well",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "bad",
+      "part_of_speech": "adjective",
+      "definition": "Not nice; giving you problems.",
+      "example": "The internet is very bad here. Nothing works.",
+      "translation_ru": "плохой",
+      "translation_uz": "yomon",
+      "collocations": [
+        "bad weather",
+        "bad news",
+        "a bad day"
+      ],
+      "word_family": [
+        {
+          "word": "badly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "beautiful",
+      "part_of_speech": "adjective",
+      "definition": "Very nice to look at.",
+      "example": "The city is beautiful at night with all its lights.",
+      "translation_ru": "красивый",
+      "translation_uz": "chiroyli, goʻzal",
+      "collocations": [
+        "a beautiful city",
+        "a beautiful song",
+        "a beautiful view"
+      ],
+      "word_family": [
+        {
+          "word": "beauty",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "beautifully",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "strong",
+      "part_of_speech": "adjective",
+      "definition": "Able to lift or move big things.",
+      "example": "My brother is strong. He can carry two big boxes.",
+      "translation_ru": "сильный",
+      "translation_uz": "kuchli, baquvvat",
+      "collocations": [
+        "a strong man",
+        "strong arms",
+        "strong hands"
+      ],
+      "word_family": [
+        {
+          "word": "strength",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

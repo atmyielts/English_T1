@@ -1,0 +1,86 @@
+{
+  "item": {
+    "slug": "c1-the-trade-off-behind-fast-delivery",
+    "title": "Explain a Trade-Off: Next-Day Delivery",
+    "level": "C1",
+    "prompt_text": "A small online shop that you advise wants to promise next-day delivery to everyone. Explain to the owners what they would gain and what they would give up. Cover costs, staff and customers' expectations, say which kinds of product justify the speed, and recommend a way forward.",
+    "prompt_type": "guided_response",
+    "task_type": "explain",
+    "target_duration_seconds": 130,
+    "target_grammar": "comparative correlatives and trade-off language: the faster…, the less…; at the cost of; in exchange for",
+    "fluency_objective": "Move back and forth between gain and price, and name the trade-off explicitly at least once.",
+    "pronunciation_objective": "In 'the faster you promise, the less room you have', give both comparatives equal weight and pause in the middle.",
+    "target_vocabulary": [
+      "the trade-off",
+      "on the face of it",
+      "in exchange for",
+      "no room for error",
+      "the faster",
+      "raise expectations",
+      "phase it in"
+    ],
+    "cues": [
+      {
+        "text": "what the shop would gain",
+        "keywords": [
+          "gain",
+          "more orders",
+          "more completed",
+          "customers love",
+          "competitors",
+          "advantage",
+          "sales"
+        ]
+      },
+      {
+        "text": "what it would give up",
+        "keywords": [
+          "giving up",
+          "give up",
+          "cost",
+          "price",
+          "at the expense of",
+          "no room for error",
+          "slack"
+        ]
+      },
+      {
+        "text": "customers' expectations",
+        "keywords": [
+          "expect",
+          "promise",
+          "review",
+          "disappoint"
+        ]
+      },
+      {
+        "text": "which products justify the speed",
+        "keywords": [
+          "worth it",
+          "birthday",
+          "party",
+          "urgent",
+          "gifts",
+          "fresh",
+          "can wait",
+          "useless"
+        ]
+      },
+      {
+        "text": "your recommendation",
+        "keywords": [
+          "recommend",
+          "i'd suggest",
+          "phase it in",
+          "i'd advise",
+          "start with",
+          "offer"
+        ]
+      }
+    ],
+    "model_opening": "On the face of it, next-day delivery is an easy yes.",
+    "model_answer": "On the face of it, next-day delivery is an easy yes. Customers love it, your competitors have it, and people abandon a basket when they see the words 'five to seven days'. So let me be clear about what you'd gain: more completed orders, mostly from people buying in a hurry. Now the price. At the moment, Nodira packs everything twice a week, so a courier collects forty parcels in one go. Promise next day, and that courier comes six times a week for a dozen parcels. You'd be paying for a lot of empty van. More importantly, there'd be no room for error. The faster you promise, the less time you have to discover that the blue one's out of stock. If something goes wrong today, you've got two days to fix it quietly. With next-day delivery, you'd already be apologising. There's also a subtler cost. Once you raise expectations, you can't easily lower them again. Nobody thanks you for the twentieth parcel that arrives on time, but they'll certainly write a review about the twenty-first that doesn't. So the trade-off isn't really speed against money. You'd be giving up slack, in exchange for a promise you then have to keep every single day, including the week when Nodira's ill. Is it ever worth it? For some things, yes. A birthday cake topper is useless on Thursday if the party was on Wednesday. Your handmade shelves, on the other hand, are something people have been thinking about for a month. They can wait until Tuesday. What I'd recommend is that you phase it in. Offer next day on party goods only, in this city only, and charge for it. Run that until the new year, count the late parcels as well as the sales, and then we'll talk about everyone else.",
+    "sort_order": 442
+  },
+  "children": []
+}

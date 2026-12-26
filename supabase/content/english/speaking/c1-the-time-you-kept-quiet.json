@@ -1,0 +1,75 @@
+{
+  "item": {
+    "slug": "c1-the-time-you-kept-quiet",
+    "title": "The Time You Kept Quiet",
+    "level": "C1",
+    "prompt_text": "Tell the story of an occasion when you should have spoken up and didn't, or when you spoke up and wished you hadn't. Recreate the scene, make the listener understand why silence (or speaking) felt reasonable at the time, describe the consequences, and reflect on it without excusing yourself.",
+    "prompt_type": "storytelling",
+    "task_type": "story",
+    "target_duration_seconds": 140,
+    "target_grammar": "past modals of regret and inversion: I could have said…, Had I spoken…, Not once did I…",
+    "fluency_objective": "Hold the story at the moment of decision. Give the listener your thoughts in real time before moving on.",
+    "pronunciation_objective": "Let silence do some work: pause fully before and after the shortest sentence in your story.",
+    "target_vocabulary": [
+      "I told myself",
+      "none of my business",
+      "had I spoken",
+      "not once did",
+      "to her credit",
+      "what stays with me",
+      "caught my eye"
+    ],
+    "cues": [
+      {
+        "text": "the scene",
+        "keywords": [
+          "i was",
+          "there were",
+          "round a table",
+          "meeting",
+          "office",
+          "it was my"
+        ]
+      },
+      {
+        "text": "why it felt reasonable at the time",
+        "keywords": [
+          "told myself",
+          "none of my business",
+          "i was new",
+          "it seemed",
+          "i was afraid",
+          "reasons",
+          "i thought"
+        ]
+      },
+      {
+        "text": "the consequences",
+        "keywords": [
+          "lost",
+          "cost",
+          "as a result",
+          "consequence",
+          "afterwards",
+          "the following week",
+          "had i spoken"
+        ]
+      },
+      {
+        "text": "your reflection now",
+        "keywords": [
+          "stays with me",
+          "looking back",
+          "i regret",
+          "i should have",
+          "could have said",
+          "i still"
+        ]
+      }
+    ],
+    "model_opening": "I was twenty-three, and it was my second week in an accounts office.",
+    "model_answer": "I was twenty-three, and it was my second week in an accounts office. There were nine of us round a table, and the director was asking why a payment to a supplier had gone out twice. He'd already decided it was Sevara. She was the quietest person in the department, she'd been off sick that week, and he said, in a tone I can still hear, 'Some of us check our work.' Now, I knew it wasn't her. I'd seen the second form. It had been on my colleague Daniyor's desk, with his signature, on the very afternoon she was at home with a fever. I could have said it in six words. Instead, I looked at my notebook, and I started building reasons. I told myself I might be mistaken. I told myself it was none of my business, that I was new, that somebody senior would surely say something. Daniyor caught my eye across the table, and I understood that he knew that I knew. I looked away first. Sevara said, 'I'll look into it.' That was all. Had I spoken then, it would have cost me an awkward afternoon. She lost her bonus over it. I did go to the director the following week, on my own, with the door closed, and he corrected the record in an email that nobody read. Not once did he mention it in front of the people who'd heard the original. When I finally told Sevara, I was hoping, I think, to be forgiven. To her credit, she didn't let me have that so easily. She said, 'Thank you for telling me. I did wonder why you'd stopped saying good morning.' I hadn't noticed that I had. What stays with me isn't the director, or even Daniyor. It's how sensible I sounded inside my own head. Every one of those reasons was perfectly good, and I was using all of them to look at a notebook.",
+    "sort_order": 451
+  },
+  "children": []
+}

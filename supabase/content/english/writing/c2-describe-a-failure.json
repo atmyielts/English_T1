@@ -1,0 +1,87 @@
+{
+  "item": {
+    "slug": "c2-describe-a-failure",
+    "title": "Fellowship Application: Describe a Failure",
+    "level": "C2",
+    "prompt_text": "A fellowship for young professionals asks every applicant the same question: ‘Describe a failure for which you were responsible. Please do not send us a success in disguise. We are interested in how precisely you can see your own part in it, what it cost other people, and what you still find hard to do.’ Write your answer. Choose a real or invented situation from work, study or community life.",
+    "genre": "application essay",
+    "audience": "The selection panel of a fellowship for young professionals",
+    "target_grammar": "Past perfect and past conditional; active voice for responsibility; restrained evaluation",
+    "target_structure": "What happened → what I did and failed to do → who paid for it → what I understand now → what remains difficult",
+    "target_vocabulary": [
+      "immediate cause",
+      "withdraw",
+      "incomplete",
+      "on the strength of",
+      "reassurance",
+      "impulse",
+      "oversight",
+      "in hindsight",
+      "budget"
+    ],
+    "expected_length_min": 260,
+    "expected_length_max": 330,
+    "checklist": [
+      {
+        "point": "Say plainly what failed",
+        "keywords": [
+          "fail",
+          "closed",
+          "collapsed",
+          "cancel",
+          "lost",
+          "did not"
+        ]
+      },
+      {
+        "point": "Describe your own part without excuses",
+        "keywords": [
+          "i had",
+          "i did not",
+          "i told",
+          "i ignored",
+          "my mistake",
+          "i knew",
+          "i decided"
+        ]
+      },
+      {
+        "point": "Say what it cost other people",
+        "keywords": [
+          "cost",
+          "lost",
+          "they",
+          "families",
+          "students",
+          "had to"
+        ]
+      },
+      {
+        "point": "Show what you now understand about it",
+        "keywords": [
+          "i understand",
+          "i see now",
+          "looking back",
+          "i had assumed",
+          "i learned",
+          "realise",
+          "what i"
+        ]
+      },
+      {
+        "point": "Admit what you still find hard",
+        "keywords": [
+          "still",
+          "even now",
+          "hard",
+          "difficult"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 405
+  },
+  "children": []
+}

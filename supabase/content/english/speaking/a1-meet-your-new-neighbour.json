@@ -1,0 +1,70 @@
+{
+  "item": {
+    "slug": "a1-meet-your-new-neighbour",
+    "title": "Meet Your New Neighbour",
+    "level": "A1",
+    "prompt_text": "A new neighbour is carrying boxes up the stairs. Say hello, say your name and which flat you live in, ask the neighbour's name, offer to help with a box, and tell them one useful thing about the building.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 45,
+    "target_grammar": "I'm… / I live in…; What's your…?; Can I help…?",
+    "fluency_objective": "Sound friendly: say hello, then ask a question quickly, without a long silence.",
+    "pronunciation_objective": "Let your voice go up at the end of 'Can I help you?' and down at the end of 'What's your name?'",
+    "target_vocabulary": [
+      "nice to meet you",
+      "I live in flat",
+      "what's your name",
+      "can I help you",
+      "the lift",
+      "on the ground floor",
+      "see you soon"
+    ],
+    "cues": [
+      {
+        "text": "your name and your flat",
+        "keywords": [
+          "i'm",
+          "my name",
+          "live in",
+          "flat",
+          "my door"
+        ]
+      },
+      {
+        "text": "the neighbour's name",
+        "keywords": [
+          "your name",
+          "nice to meet you",
+          "and you"
+        ]
+      },
+      {
+        "text": "an offer to help",
+        "keywords": [
+          "can i help",
+          "i can take",
+          "i can carry",
+          "help you",
+          "let me"
+        ]
+      },
+      {
+        "text": "something useful about the building",
+        "keywords": [
+          "lift",
+          "shop",
+          "floor",
+          "door",
+          "opens",
+          "stairs",
+          "garden",
+          "quiet"
+        ]
+      }
+    ],
+    "model_opening": "Hello! Are you new here? I'm Dina.",
+    "model_answer": "Hello! Are you new here? I'm Dina. I live in flat twelve, with my husband and our son. What's your name? Nice to meet you, Bek! That box is very big. Can I help you? I can take the small box and the lamp. The lift is slow, but it's OK. There is a good bread shop on the ground floor. It opens at seven, and the bread is hot! OK, here is your door. See you soon!",
+    "sort_order": 410
+  },
+  "children": []
+}

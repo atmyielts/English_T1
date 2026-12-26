@@ -1,0 +1,339 @@
+{
+  "item": {
+    "title": "Tone and Attitude in a Text",
+    "description": "Answer \"What is the author's tone?\" with confidence: name the attitude behind the words.",
+    "slug": "c2-tone-and-attitude-in-a-text",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 480,
+    "topic": "tone"
+  },
+  "children": [
+    {
+      "word": "sardonic",
+      "part_of_speech": "adjective",
+      "definition": "Mocking in a cold, bitter and humorous way.",
+      "example": "\"Another triumph,\" was his sardonic comment as the cake slid to the floor.",
+      "translation_ru": "сардонический, язвительный",
+      "translation_uz": "zaharxandali, achchiq kinoyali",
+      "collocations": [
+        "a sardonic smile",
+        "a sardonic comment",
+        "sardonic humour"
+      ],
+      "word_family": [
+        {
+          "word": "sardonically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "contemptuous",
+      "part_of_speech": "adjective",
+      "definition": "Showing that you think somebody or something deserves no respect.",
+      "example": "She gave the forged ticket a contemptuous glance and handed it back.",
+      "translation_ru": "презрительный",
+      "translation_uz": "mensimaydigan, nafrat bilan qaraydigan",
+      "collocations": [
+        "contemptuous of",
+        "a contemptuous look",
+        "openly contemptuous"
+      ],
+      "word_family": [
+        {
+          "word": "contempt",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "contemptuously",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "contemptible",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "wistful",
+      "part_of_speech": "adjective",
+      "definition": "Thinking sadly about something you would like to have, or about the past.",
+      "example": "His letters grow wistful whenever he mentions the sea he left behind.",
+      "translation_ru": "тоскливо-мечтательный",
+      "translation_uz": "armonli, oʻychan",
+      "collocations": [
+        "a wistful smile",
+        "a wistful tone",
+        "sound wistful"
+      ],
+      "word_family": [
+        {
+          "word": "wistfully",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "wistfulness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "impassioned",
+      "part_of_speech": "adjective",
+      "definition": "Full of strong feeling and meant to move people.",
+      "example": "The lawyer ended with an impassioned plea for a second chance.",
+      "translation_ru": "пылкий, страстный",
+      "translation_uz": "otashin, ehtirosli",
+      "collocations": [
+        "an impassioned speech",
+        "an impassioned plea",
+        "an impassioned defence of"
+      ],
+      "word_family": [
+        {
+          "word": "passion",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "passionate",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "detached",
+      "part_of_speech": "adjective",
+      "definition": "Not emotionally involved; looking at things from the outside.",
+      "example": "The report describes the disaster in a detached tone, listing times and temperatures.",
+      "translation_ru": "отстранённый, беспристрастный",
+      "translation_uz": "hissiyotga berilmaydigan, betaraf",
+      "collocations": [
+        "a detached observer",
+        "a detached tone",
+        "remain detached"
+      ],
+      "word_family": [
+        {
+          "word": "detachment",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "detach",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "condescending",
+      "part_of_speech": "adjective",
+      "definition": "Behaving as if you are cleverer or more important than the person you are talking to.",
+      "example": "She explained the joke slowly in a condescending tone, as if we were small children.",
+      "translation_ru": "снисходительный, высокомерный",
+      "translation_uz": "oʻzini yuqori tutib gapiradigan",
+      "collocations": [
+        "a condescending tone",
+        "sound condescending",
+        "a condescending smile"
+      ],
+      "word_family": [
+        {
+          "word": "condescend",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "condescension",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "exasperated",
+      "part_of_speech": "adjective",
+      "definition": "Extremely annoyed because a problem keeps happening.",
+      "example": "The exasperated teacher put down her chalk and waited for silence for the fifth time.",
+      "translation_ru": "доведённый до отчаяния, раздражённый",
+      "translation_uz": "toqati toq boʻlgan",
+      "collocations": [
+        "an exasperated sigh",
+        "sound exasperated",
+        "exasperated by"
+      ],
+      "word_family": [
+        {
+          "word": "exasperate",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "exasperation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "exasperating",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "ominous",
+      "part_of_speech": "adjective",
+      "definition": "Suggesting that something bad is going to happen.",
+      "example": "There was an ominous crack, and everyone stepped back from the ice.",
+      "translation_ru": "зловещий",
+      "translation_uz": "yomonlikdan darak beruvchi, mashʼum",
+      "collocations": [
+        "an ominous silence",
+        "an ominous sign",
+        "sound ominous"
+      ],
+      "word_family": [
+        {
+          "word": "ominously",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "omen",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "jubilant",
+      "part_of_speech": "adjective",
+      "definition": "Extremely happy because of a success.",
+      "example": "Jubilant fans filled the square until four in the morning.",
+      "translation_ru": "ликующий",
+      "translation_uz": "shod-xurram, quvonchi ichiga sigʻmagan",
+      "collocations": [
+        "jubilant crowds",
+        "a jubilant mood",
+        "jubilant scenes"
+      ],
+      "word_family": [
+        {
+          "word": "jubilation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "jubilantly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "sombre",
+      "part_of_speech": "adjective",
+      "definition": "Sad and serious.",
+      "example": "The mood on the bus was sombre after the 5–0 defeat.",
+      "translation_ru": "мрачный, подавленный",
+      "translation_uz": "maʼyus, gʻamgin",
+      "collocations": [
+        "a sombre mood",
+        "a sombre occasion",
+        "in sombre tones"
+      ],
+      "word_family": [
+        {
+          "word": "sombrely",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "flippant",
+      "part_of_speech": "adjective",
+      "definition": "Not showing enough respect because you joke about something serious.",
+      "example": "A flippant remark about the accident cost the presenter his job.",
+      "translation_ru": "легкомысленный, неуместно шутливый",
+      "translation_uz": "jiddiy narsaga yengil qaraydigan, oʻrinsiz hazil qiladigan",
+      "collocations": [
+        "a flippant remark",
+        "a flippant answer",
+        "sound flippant"
+      ],
+      "word_family": [
+        {
+          "word": "flippancy",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "flippantly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "bemused",
+      "part_of_speech": "adjective",
+      "definition": "Slightly confused, and perhaps a little amused as well.",
+      "example": "The bemused tourist watched forty people argue over a single watermelon.",
+      "translation_ru": "озадаченный",
+      "translation_uz": "hayron boʻlgan, ajablangan",
+      "collocations": [
+        "a bemused expression",
+        "a bemused smile",
+        "look bemused"
+      ],
+      "word_family": [
+        {
+          "word": "bemusement",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "bemusedly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "deferential",
+      "part_of_speech": "adjective",
+      "definition": "Polite in a way that shows great respect for somebody's position.",
+      "example": "The young doctor was deferential towards the professor, but he did not change his opinion.",
+      "translation_ru": "почтительный",
+      "translation_uz": "izzat-ikrom koʻrsatadigan, ehtiromli",
+      "collocations": [
+        "deferential to",
+        "a deferential manner",
+        "a deferential bow"
+      ],
+      "word_family": [
+        {
+          "word": "defer",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "deference",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "deferentially",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "earnest",
+      "part_of_speech": "adjective",
+      "definition": "Serious and sincere, without any joking.",
+      "example": "An earnest young man asked us to sign a petition about hedgehogs.",
+      "translation_ru": "серьёзный и искренний",
+      "translation_uz": "jiddiy va samimiy",
+      "collocations": [
+        "an earnest attempt",
+        "an earnest discussion",
+        "in earnest"
+      ],
+      "word_family": [
+        {
+          "word": "earnestly",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "earnestness",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}
