@@ -1,0 +1,137 @@
+{
+  "item": {
+    "slug": "c2-burn-everything",
+    "title": "Burn Everything",
+    "level": "C2",
+    "summary": "What do we owe to a writer who asked for his unpublished work to be destroyed?",
+    "content_markdown": "After Franz Kafka died in June 1924, his friend Max Brod went through his desk and found a note addressed to himself. Everything that Kafka left behind, it said, the diaries, the manuscripts, the letters, was to be burned, completely and unread. Brod read it, and began to prepare the manuscripts for publication. *The Trial* came out in the following year and *The Castle* the year after that. In 1939, when he left Prague hours ahead of the German army, he took the papers with him in a suitcase. It is likely that no act of disobedience has ever done more for modern literature, and I have never met a reader who wished that he had obeyed.\n\nThat ought to make us uneasy. We are the beneficiaries of a broken trust, and beneficiaries are seldom asked to serve on the jury.\n\nBrod did offer a defence. He said that he had told Kafka to his face, while there was still time to do something about it, that he would not carry out any such wish; and that if Kafka had been in earnest he would have appointed another executor. There is something in this. To hand your papers to the one man who has announced that he will never burn them is an odd way of having them burned. But notice who tells us about the conversation. We have it from the survivor, who needed it to be true. I believe him, as it happens. I also notice that I should very much like to.\n\nThe commoner defence is simpler: look at the books. It is usually delivered with a wave towards the shelf, as if that closed the matter, and it can’t. The value of *The Trial* was not a reason available to Kafka’s friend in quite the way it is available to us. More to the point, it proves too much. If greatness cancels a promise, then a promise to a great writer is worth less than a promise to a bad one, and the better you are the less you may decide about your own desk. I doubt whether many writers would sign up to that.\n\nAnd there is a flaw in the evidence, which I was slow to see. The cases we know are the cases in which somebody disobeyed. Virgil is said to have wanted the *Aeneid* burned; the emperor Augustus overruled him, and we have the *Aeneid*. Emily Dickinson’s sister burned the letters she had been asked to burn, came upon hundreds of poems, and decided that the instruction did not extend to them. Every such story ends with a masterpiece being held up in the light like a rescued child. Obedience leaves nothing to hold up. When Philip Larkin died in 1985 his diaries were fed by his former secretary, page after page, into a shredding machine at the library where he had worked. It took an afternoon. Were they any good? She did not read them, beyond a phrase or two that caught her eye, so nobody knows, and nobody can be found to miss them in particular. A faithful executor destroys the very thing that would have made us blame her for being faithful. We learn about these matters from a sample with one half missing, and it is no surprise that the half we have is in favour of disobedience.\n\nSo should Brod have lit the stove? I find that I can’t say yes, and I have tried to discover whether this is anything more than greed. The best I can do is as follows. A promise to the dead is a real promise; I have no patience with the view that nobody is left to be wronged. But what it protects is a person’s say over his own life, and the work of a writer is an odd kind of property, half of which is turned outwards from the beginning. Kafka did not burn the manuscripts himself, though he had burned others and knew how it was done. He left the decision, with instructions attached, to somebody else. One may hand over a decision or one may make it, and it is hard to do both.\n\nI hold this view with less confidence than I should like. It has the suspicious property of allowing me to keep all my books. What it does not allow is the wave towards the shelf. If Brod was right, he was right on the evening he read the note, with the lamp lit and no idea what the world would say; and had the novels turned out to be worthless, he would have been exactly as right as he is now.",
+    "category": "Literature",
+    "theme": "last wishes and literary remains",
+    "tone": "sand",
+    "read_time_minutes": 5,
+    "is_hot": false,
+    "metadata": {
+      "genre": "essay",
+      "word_count": 778
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the writer chiefly trying to do in this essay?",
+        "options": [
+          "To show that Max Brod invented the conversation with which he defended himself",
+          "To prove that a writer’s last wishes should be respected in every circumstance",
+          "To find out whether Brod can be defended without appealing to the books’ greatness",
+          "To compare the literary value of works that were saved with that of works destroyed"
+        ],
+        "answer_index": 2,
+        "explanation": "The writer rejects the argument from the books’ value and looks for a defence that would hold “had the novels turned out to be worthless”."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What is implied by “beneficiaries are seldom asked to serve on the jury”?",
+        "options": [
+          "Readers who gained from the decision may not be able to judge it fairly.",
+          "Readers are rarely consulted when a writer’s papers are being published.",
+          "Lawyers should decide what happens to the papers a writer leaves behind.",
+          "People who receive something valuable ought to be more grateful than they are."
+        ],
+        "answer_index": 0,
+        "explanation": "Someone who profits from an act has an interest in approving of it, so that person’s verdict is suspect."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the writer add, “I also notice that I should very much like to”?",
+        "options": [
+          "To make it clear that the writer has evidence supporting Brod’s account",
+          "To suggest that Brod’s account was accepted by most of his friends",
+          "To express regret that Kafka never replied to what Brod had told him",
+          "To admit that wanting to believe Brod may be influencing the judgement"
+        ],
+        "answer_index": 3,
+        "explanation": "The writer believes Brod but recognises a personal interest in doing so, just as Brod himself “needed it to be true”."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the writer mean by saying that the commoner defence “proves too much”?",
+        "options": [
+          "It relies on examples that have been repeated too many times.",
+          "It would lead to a rule that few people would be ready to accept.",
+          "It shows that Brod had understood the books better than Kafka had.",
+          "It gives more reasons than are needed to settle the question."
+        ],
+        "answer_index": 1,
+        "explanation": "If greatness cancels promises, the best writers would have the least control over their own papers, which is an unwelcome result."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is the “flaw in the evidence”?",
+        "options": [
+          "Many of the stories about last wishes were made up long afterwards.",
+          "Executors who disobey are unwilling to explain what they have done.",
+          "When the wish is obeyed, nothing remains to show what was lost.",
+          "Scholars have studied the famous writers and neglected all the others."
+        ],
+        "answer_index": 2,
+        "explanation": "We hear of rescued masterpieces, but “obedience leaves nothing to hold up”. The sample is one-sided."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why can nobody say whether Larkin’s diaries were any good?",
+        "options": [
+          "The library has refused to answer questions about them.",
+          "They were shredded before he had finished writing them.",
+          "Those who had read them disagreed about their value.",
+          "The woman who destroyed them chose not to read them."
+        ],
+        "answer_index": 3,
+        "explanation": "“She did not read them, beyond a phrase or two that caught her eye, so nobody knows”."
+      },
+      {
+        "id": "q7",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the writer mention that Kafka had burned other papers himself?",
+        "options": [
+          "To show that he could have destroyed the novels but chose not to",
+          "To suggest that he was too ill to understand what he was asking",
+          "To explain why Brod found so little of value in his friend’s desk",
+          "To prove that he had regretted the loss of his earlier manuscripts"
+        ],
+        "answer_index": 0,
+        "explanation": "He was able to destroy work and had done so before, yet he left the decision about these manuscripts to someone else."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "The writer thinks that promises to the dead do not really bind us.",
+        "answer": "false",
+        "explanation": "“A promise to the dead is a real promise; I have no patience with the view that nobody is left to be wronged.”",
+        "variant": "yes_no"
+      },
+      {
+        "id": "q9",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "In the writer’s view, Brod’s decision would have been no less right if the novels had been poor.",
+        "answer": "true",
+        "explanation": "The closing sentence says that he would then have been “exactly as right as he is now”, provided he was right at all.",
+        "variant": "yes_no"
+      }
+    ]
+  },
+  "children": []
+}

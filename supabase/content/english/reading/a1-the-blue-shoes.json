@@ -22,7 +22,7 @@
         "prompt": "Why does Lola go back to the shop?",
         "options": [
           "To buy shoes for a friend",
-          "To look for work",
+          "To get her money back for the blue shoes",
           "To get another receipt",
           "To change her shoes for a larger pair"
         ],
@@ -64,7 +64,7 @@
         "prompt": "Why does Lola plan to come back on Tuesday?",
         "options": [
           "She can get the larger blue shoes then.",
-          "Her black shoes will be ready then.",
+          "The black shoes in her size will be ready.",
           "The shop is closed on Saturday.",
           "She forgot the receipt."
         ],

@@ -23,7 +23,7 @@
           "How to repair a bicycle",
           "The reasons why cycling to work is growing, and its problems",
           "Why cars are dangerous",
-          "How bike-sharing apps make money"
+          "How cities can earn money from bike lanes and bike-sharing schemes"
         ],
         "answer_index": 1,
         "explanation": "The article asks \"why are more people choosing two wheels\" and also covers \"What still stops people\"."
@@ -49,7 +49,7 @@
           "Someone with a long or hilly journey who isn't very fit",
           "A professional racing cyclist",
           "Someone who lives next to their office",
-          "A person who wants to save electricity"
+          "Someone who wants more exercise than a normal bike gives"
         ],
         "answer_index": 0,
         "explanation": "\"Electric bikes have also made longer or hillier journeys possible for people who aren't very fit.\""
@@ -59,7 +59,7 @@
         "skill": "reading.vocabulary",
         "prompt": "In a \"bike-sharing scheme\", you…",
         "options": [
-          "buy a bike with a friend",
+          "buy a bike together with friends and take turns",
           "teach other people to ride",
           "repair other people's bikes",
           "rent a bike with an app for a short trip"

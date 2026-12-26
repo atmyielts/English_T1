@@ -9,19 +9,23 @@
     "theme": "water and planning",
     "tone": "sand",
     "is_hot": false,
-    "metadata": { "genre": "explainer", "writing_tone": "reflective", "word_count": 510 },
+    "metadata": {
+      "genre": "explainer",
+      "writing_tone": "reflective",
+      "word_count": 510
+    },
     "questions": [
       {
         "id": "q1",
         "skill": "reading.main_idea",
         "prompt": "What is the writer's central argument?",
         "options": [
-          "The Aral Sea was destroyed by a single natural disaster.",
-          "The planners of the irrigation schemes were careless and incompetent.",
-          "The Aral Sea shows how reasonable decisions within narrow goals can cause wide damage, and why humility is needed.",
-          "The Aral Sea will soon return to its original size."
+          "The planners of the irrigation schemes were careless and poorly qualified.",
+          "The loss of the sea was the kind of mistake that modern societies no longer make.",
+          "Large projects to control nature succeed if they are given enough time.",
+          "Decisions that are reasonable within narrow goals can add up to wide damage."
         ],
-        "answer_index": 2,
+        "answer_index": 3,
         "explanation": "The writer argues \"each decision is reasonable, and the sum of them is not\" and concludes that \"the most useful lesson ... is about humility\"."
       },
       {
@@ -29,10 +33,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the writer say the famous photograph \"can also mislead\"?",
         "options": [
-          "It was taken in a different country.",
-          "It suggests a sudden disaster, while the change was slow and planned.",
-          "It exaggerates how much water has disappeared.",
-          "It shows a boat that never belonged to fishermen."
+          "It makes the reader forget how much water the region once contained.",
+          "It suggests a sudden disaster when the change was slow and planned.",
+          "It exaggerates the distance between the old port and the nearest water.",
+          "It shows a boat that had stopped working before the sea withdrew."
         ],
         "answer_index": 1,
         "explanation": "\"It suggests a sudden catastrophe, when what happened was slow, deliberate and, for a long time, regarded as a success.\""
@@ -42,10 +46,10 @@
         "skill": "reading.vocabulary",
         "prompt": "In the second section, \"stranded\" is closest in meaning to:",
         "options": [
-          "Left in a difficult position, cut off from something needed",
-          "Moved to a new and better location",
-          "Flooded by rising water",
-          "Officially closed by the government"
+          "Left cut off from something they needed",
+          "Moved to a new place with better conditions",
+          "Flooded by water from a nearby river",
+          "Closed by order of the local government"
         ],
         "answer_index": 0,
         "explanation": "Fishing towns were \"stranded far from the shore\": left behind, without the sea they relied on."
@@ -55,10 +59,10 @@
         "skill": "reading.inference",
         "prompt": "What is the purpose of the paragraph beginning \"It would be comforting...\"?",
         "options": [
-          "To praise modern methods of managing water",
-          "To argue that the Aral Sea problem has been fully solved",
-          "To warn readers not to think that similar mistakes belong only to the past",
-          "To describe the history of cotton farming"
+          "To praise the more careful methods now used for managing water",
+          "To argue that the problem of the Aral Sea has been fully solved",
+          "To warn readers that similar mistakes do not belong only to the past",
+          "To explain why cotton farming expanded in such a dry region"
         ],
         "answer_index": 2,
         "explanation": "The writer calls that view \"a misreading\" because \"modern societies still divert rivers, drain wetlands and redesign landscapes\"."
@@ -68,9 +72,9 @@
         "skill": "reading.detail",
         "prompt": "How does the writer describe the repair projects?",
         "options": [
-          "As having restored the whole sea",
-          "As useless and too expensive",
-          "As planned but not yet started",
+          "As a complete return of the sea to its old shape",
+          "As expensive attempts that have achieved nothing so far",
+          "As plans that nobody has yet started to carry out",
           "As limited but proof that damage can be reduced"
         ],
         "answer_index": 3,

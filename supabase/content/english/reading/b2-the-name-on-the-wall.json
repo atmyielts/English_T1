@@ -21,10 +21,10 @@
         "skill": "reading.main_idea",
         "prompt": "What is the article mainly about?",
         "options": [
-          "How the committee chose the first mural design",
+          "Why a committee decided that one artist’s name was enough for a mural",
           "How a committee found a clearer way to credit different kinds of work",
-          "Why rough walls are difficult to paint",
-          "Why the bakery owners opposed the picture"
+          "How a sign painter solved the problem of painting on a rough wall",
+          "How former bakers persuaded an artist to start her mural all over again"
         ],
         "answer_index": 1,
         "explanation": "The article follows the change from a single name to specific credits and a longer account of contributions."
@@ -38,7 +38,7 @@
           "Turning interview extracts into blue lettering",
           "Drawing the first outline of the loaf",
           "Extending the image across the building’s doors",
-          "Reversing the angle of the cuts in the loaf"
+          "Correcting the angle of the cuts in the painted loaf"
         ],
         "answer_index": 2,
         "explanation": "Dene suggested stretching the image across the doors so that the building became part of it."
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "Why did Sethi object to a single long list?",
         "options": [
-          "A list could include more names but still fail to explain what each person did.",
-          "She thought only people who worked for the bakery should be named.",
-          "The committee could not fit any more names on a plate.",
-          "She did not agree that the first drawing had changed."
+          "It could name more people without explaining what each of them had done.",
+          "It would leave out everyone who had not worked for the old bakery.",
+          "It would be too long to fit on the plate the committee had ordered.",
+          "It would suggest that her first drawing had never been changed."
         ],
         "answer_index": 0,
         "explanation": "Her concern was that a list of equal-looking entries would hide differences between design, local knowledge and technical work."
@@ -63,10 +63,10 @@
         "skill": "reading.vocabulary",
         "prompt": "What does “informed the piece” mean here?",
         "options": [
-          "Announced that the mural would be ready",
-          "Explained how people could find the hall",
+          "Announced that the mural would soon be ready",
+          "Explained to visitors how they could find the hall",
           "Helped shape details in the final artwork",
-          "Corrected a written name on the plate"
+          "Corrected a name that was written on the plate"
         ],
         "answer_index": 2,
         "explanation": "The former bakers’ accounts and knowledge shaped the lines and words in the mural."

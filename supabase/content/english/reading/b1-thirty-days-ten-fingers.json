@@ -1,0 +1,115 @@
+{
+  "item": {
+    "slug": "b1-thirty-days-ten-fingers",
+    "title": "Thirty Days, Ten Fingers",
+    "level": "B1",
+    "summary": "A writer who types with two fingers tries a free course and gets worse before getting better.",
+    "content_markdown": "I write for a living, and until last month I typed with two fingers and a thumb. I was not slow. I could manage forty words a minute if I looked at the keys. But my neck hurt at the end of each day, and I often noticed mistakes three lines too late, because I had been watching my hands and not the screen. So I tried a free online course that promised results in thirty days.\n\nThe lessons take about fifteen minutes. You begin with eight keys and nothing else. A picture on the screen shows which finger to use, and you cannot go on until you have typed the whole line correctly. There are no games, no music and no prizes. I thought I would miss them, but I didn’t.\n\nWhat the course should tell you is how bad the second week will be. My speed fell to fourteen words a minute. A simple email took so long that I went back to two fingers whenever I was in a hurry. This was a mistake, and a friend who teaches the piano told me why. My hands were trying to learn a new habit while I was still practising the old one. From day twelve, I typed everything with ten fingers, even when people had to wait for my answers.\n\nBy day thirty I had reached thirty-eight words a minute. Yes, that is slower than before. But I was looking at the screen, my neck felt better and I was making half as many mistakes. Three weeks later, without any more lessons, I passed forty-five.\n\nWould I recommend the course? If you have exams or a big project this month, wait. If the next few weeks are quiet, choose a date, start, and don’t go back to your old way “just this once”. My only real complaint is that the course teaches almost nothing about numbers and symbols. I still have to look down whenever I need a question mark. Where is it on your keyboard? You see: you don’t know either.",
+    "category": "Study",
+    "theme": "learning to type",
+    "tone": "mint",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "review",
+      "word_count": 344
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What was the main problem with the writer’s old way of typing?",
+        "options": [
+          "The writer had to keep looking at the keys.",
+          "It was too slow for somebody who writes at work.",
+          "The writer could not type any words without help.",
+          "It made the writer’s fingers hurt every evening."
+        ],
+        "answer_index": 0,
+        "explanation": "The writer was “not slow”, but watching the keys caused a sore neck and mistakes that were noticed too late."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What is true about the lessons?",
+        "options": [
+          "You win a prize at the end of each week.",
+          "You learn all the letters on the first day.",
+          "You must get a line right before you continue.",
+          "You listen to music while you are typing."
+        ],
+        "answer_index": 2,
+        "explanation": "The writer says you cannot go on until the whole line is correct."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What mistake did the writer make in the second week?",
+        "options": [
+          "Doing more than one lesson each day",
+          "Using two fingers again to save time",
+          "Starting piano lessons at the same time",
+          "Sending emails without checking them"
+        ],
+        "answer_index": 1,
+        "explanation": "The writer went back to two fingers when in a hurry, so the old habit stayed strong."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "How was the writer typing on day thirty, compared with before the course?",
+        "options": [
+          "More quickly, but with more mistakes",
+          "More quickly, and with fewer mistakes",
+          "At the same speed, but without any pain",
+          "More slowly, but with fewer mistakes"
+        ],
+        "answer_index": 3,
+        "explanation": "The speed was thirty-eight words a minute instead of forty, but there were half as many mistakes."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “I write for a living” mean?",
+        "options": [
+          "Writing is my job.",
+          "I write every day at home.",
+          "Writing makes me feel alive.",
+          "I am learning to write well."
+        ],
+        "answer_index": 0,
+        "explanation": "The writer earns money by writing, which is why typing is so important."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The writer’s speed continued to improve after the course.",
+        "answer": "true",
+        "explanation": "Three weeks later, without more lessons, the writer passed forty-five words a minute."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The writer thinks that a busy month is a good time to start.",
+        "answer": "false",
+        "explanation": "People with exams or a big project should wait."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The writer’s friend had taken the same typing course.",
+        "answer": "not_given",
+        "explanation": "We know only that the friend teaches the piano and explained the problem."
+      }
+    ]
+  },
+  "children": []
+}

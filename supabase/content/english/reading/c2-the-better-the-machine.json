@@ -1,0 +1,149 @@
+{
+  "item": {
+    "slug": "c2-the-better-the-machine",
+    "title": "The Better the Machine, the Harder the Moment",
+    "level": "C2",
+    "summary": "An essay on what is left for people to do when machines do nearly everything well.",
+    "content_markdown": "Last autumn I was driven home over a mountain pass by my own car. I had my hands near the wheel, as the manual requires, and for forty minutes it steered, slowed and accelerated with a good deal more tact than I do. Then, at dusk, in thin rain, on a bend where the white line had worn away, it sounded two soft notes and gave the job back to me. Nothing bad happened. But I should like to describe the second and a half that followed, because I have been thinking about it since. I did not know what gear I was in. I did not know how fast I was going. I had been sitting in that seat the whole way, and I had to arrive.\n\nIn 1983 a British psychologist, Lisanne Bainbridge, published a paper of a few pages entitled “Ironies of Automation”. It dealt with factories and power stations, and it might have been written about my car. Her central observation was that engineers automate the parts of a task that they know how to automate and leave the operator the rest. The rest is not chosen because people do it well. It is what remained. And it consists for the most part of two duties, watching the machine to see that it behaves, and taking over when it doesn’t.\n\nConsider what this asks of anybody. As to the watching, it had been known since the 1940s that even a willing observer cannot keep his attention for more than about half an hour on something where almost nothing happens. As to taking over, skill is kept in good order by use, and the machine has seen to it that there is no use. So the operator sits, a little sleepy, in front of a process that he understands less intimately every year, until the day when it does something so odd that its designers had not foreseen it. At that point it is handed to him. He is given the hardest problem that the system has ever produced, at the worst moment, with the least practice. The better the machine, the rarer such days will be, and the less ready he will be for them.\n\nThe reply to this is a strong one, and people who enjoy the irony tend to hurry past it. Look at the results. Flying has become far safer over the decades in which cockpits have been filling up with automatic systems, and it would be perverse to regard that as a coincidence. A tired driver is worse than a machine that never tires. If automation prevents a hundred ordinary accidents and makes one extraordinary one more likely, we ought to accept the bargain, and be ashamed of preferring the hundred because each of them had a human being to blame. I accept it. I drove home the next week in the same way.\n\nBut a bargain has terms, and it is the terms that Bainbridge was writing about. She did not say that we should automate less. She said that we were deceiving ourselves about what we had bought. The person at the end of the line is generally treated as a saving that has not yet been made, the last expensive component, to be trained a little less each year as he is needed a little less often. Her conclusion was the reverse. It is the most successful systems, those that hardly ever call for help, that may need the greatest investment in the people who will be called.\n\nWhat would it look like to take that seriously? Some professions know. Airline pilots are sent regularly to simulators, to have engines fail on them which in the whole of a career will probably never fail in the air. They are paid, in other words, to practise what the machine has made unnecessary. Nobody has proposed anything of the kind to me. I was sold the car by a man who demonstrated the seat heating. In offices, where programs now write the first draft of nearly everything, the arrangement is stranger still, since the beginner is asked to check work that she has never learned to do. We used to give the dull drafts to the young, partly because they were cheap and partly, though we rarely said so, because it was how they turned into people who could tell a good draft from a bad one. That second purpose does not appear in any budget. When the task goes, it goes too, and we shall notice it in about fifteen years.\n\nI am not nostalgic for the dull drafts, or for the worn bends of that road. What I should like is more candour. When a system is offered to us with the assurance that a human being will always be in control, it is fair to ask which one, how long ago that person last did the thing in question, and what will be going on in that person’s head in the second and a half after the notes sound.",
+    "category": "Technology",
+    "theme": "human skill in automated systems",
+    "tone": "peach",
+    "read_time_minutes": 5,
+    "is_hot": false,
+    "metadata": {
+      "genre": "argument with a counter-view",
+      "word_count": 841
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What does the writer want readers to accept?",
+        "options": [
+          "Machines should be given fewer of the tasks that people used to do.",
+          "Drivers should not be allowed to use cars that can steer themselves.",
+          "Relying on machines obliges us to keep up the skills of those in reserve.",
+          "Accidents caused by machines are worse than those caused by people."
+        ],
+        "answer_index": 2,
+        "explanation": "The writer accepts automation but insists on its “terms”: the people who will be called on need more investment, not less."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “I had been sitting in that seat the whole way, and I had to arrive” express?",
+        "options": [
+          "The writer was anxious to reach home before it became too dark.",
+          "The writer had been present in body but not mentally engaged.",
+          "The writer had not expected the journey to take so much time.",
+          "The writer felt responsible for the safety of the other drivers."
+        ],
+        "answer_index": 1,
+        "explanation": "After forty minutes without driving, the writer did not know the gear or the speed. The mind had to “arrive” at the task."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What criticism is contained in the words “It is what remained”?",
+        "options": [
+          "Operators are given tasks that machines could already do better.",
+          "Engineers fail to finish the work that they have been paid to do.",
+          "Few tasks are left in factories that are worth doing by hand.",
+          "Nobody has asked whether the operator’s tasks suit human beings."
+        ],
+        "answer_index": 3,
+        "explanation": "The operator’s part is “not chosen because people do it well”; it is simply whatever could not be automated."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why, according to the third paragraph, do improvements in a machine make things harder for its operator?",
+        "options": [
+          "Emergencies become so rare that he has no chance to prepare for them.",
+          "The controls of a better machine are more difficult for him to understand.",
+          "He is expected to watch several machines where he used to watch only one.",
+          "The designers are less willing to listen to him when something goes wrong."
+        ],
+        "answer_index": 0,
+        "explanation": "Rarer failures mean less practice, so “the less ready he will be for them”."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "How does the writer respond to the argument about safety?",
+        "options": [
+          "By questioning whether flying has really become safer",
+          "By saying that it applies to aircraft but not to private cars",
+          "By agreeing with it but claiming that it leaves something out",
+          "By pointing out that machines are never blamed for accidents"
+        ],
+        "answer_index": 2,
+        "explanation": "“I accept it,” the writer says, and goes on, “But a bargain has terms”."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why is the man who sold the car mentioned?",
+        "options": [
+          "To show that the writer had not listened to his instructions",
+          "To contrast his priorities with the training that pilots receive",
+          "To suggest that he had concealed a serious fault in the car",
+          "To explain why the writer had chosen that particular model"
+        ],
+        "answer_index": 1,
+        "explanation": "Pilots practise for failures. The writer was shown the seat heating, and nothing about the moment of taking over."
+      },
+      {
+        "id": "q7",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the writer say will be lost when programs produce first drafts?",
+        "options": [
+          "The pleasure that young people used to take in simple tasks",
+          "The money that offices saved by employing young people",
+          "The variety that came from having many different writers",
+          "The means by which beginners learned to judge good work"
+        ],
+        "answer_index": 3,
+        "explanation": "Doing dull drafts was “how they turned into people who could tell a good draft from a bad one”."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Bainbridge thought that a system which rarely fails may call for more investment in its operators.",
+        "answer": "true",
+        "explanation": "Systems “that hardly ever call for help” are the ones that “may need the greatest investment in the people who will be called”."
+      },
+      {
+        "id": "q9",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Bainbridge thought that operators were left with two duties, watching the machine and taking ___. Pilots practise in ___ for failures that they will probably never meet.",
+        "answers": [
+          [
+            "over"
+          ],
+          [
+            "simulators"
+          ]
+        ],
+        "word_bank": [
+          "over",
+          "simulators",
+          "offices",
+          "off"
+        ],
+        "explanation": "The second paragraph names the two duties, and the sixth describes how pilots are trained."
+      }
+    ]
+  },
+  "children": []
+}

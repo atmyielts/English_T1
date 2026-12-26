@@ -1,0 +1,158 @@
+{
+  "item": {
+    "slug": "c1-the-same-temple-every-twenty-years",
+    "title": "The Same Temple, Every Twenty Years",
+    "level": "C1",
+    "summary": "What makes an old building old: its material, its shape, or the people who know how to make it?",
+    "content_markdown": "The most sacred shrine in Japan, at Ise, is over thirteen hundred years old, and none of its main buildings has ever been allowed to grow old. Roughly every twenty years, carpenters put up new ones on an empty plot beside the old, to the same design, in fresh cypress wood. When they are ready the old buildings are taken apart, and the plot where they stood is left empty for the next time. The custom goes back to the seventh century, with some interruptions, chiefly because of war. The rebuilding completed in 2013 was the sixty-second.\n\nShow this to visitors from Europe and many of them will ask, a little anxiously, where the original is. It is a fair question from people who have been taught to value old stones. In that tradition a building is a witness. These are the steps that were worn down by those feet; this is the mark of that chisel. Replace the stones, however skilfully, and you have a portrait of the witness instead of the witness herself. Ise replies that the original is right in front of you. What has been kept is the form, together with something no stone could preserve, the knowledge of how to make it. Twenty years is a convenient interval. A carpenter can help as a beginner, lead the work in middle age, and advise the next generation when he is old.\n\nI used to think of these as two opposite ideas, one western, one eastern, and to feel broad-minded for admiring both. Warsaw spoiled that arrangement for me. By the beginning of 1945 more than 85 per cent of its historic centre had been destroyed, and destroyed on purpose, by an occupying army that intended the city to vanish. The Poles rebuilt it. They used old photographs, measured drawings that architecture students had made before the war, and the street scenes painted in the eighteenth century by Bernardo Bellotto. Where they could, they put fragments of the old houses back into the new walls. In 1980 the result was added to UNESCO’s list of world heritage sites, though the houses on it were younger than many of the people who came to look at them.\n\nBy the standard of the worn step, this is a copy, and in places not even a careful one, for Bellotto had been known to improve a façade when he thought it needed it. Yet I have never heard anyone in Warsaw’s old market square ask where the original is. What the buildings bear witness to is not the century in which they were designed. It is the decade in which people who were short of everything, including food, decided that this was worth doing.\n\nThe objection to all this is obvious, and I don’t want to hide from it. If a good copy is as good as the thing itself, no owner of an awkward old house need ever repair it. Knock it down; keep the drawings; we can always put up another when there is money. Developers have been heard to talk in just this way, and what they put up tends to be a new hotel with an old face. If authenticity can mean anything, it will be made to mean whatever is cheapest.\n\nBut look at what the honourable cases have in common. In neither was the old building got rid of because it was in someone’s way. In both, the rebuilding cost more trouble than any alternative, and was done by people to whom the place already mattered. An international meeting of specialists held at Nara, Japan, in 1994 concluded that authenticity could not be judged by one fixed set of criteria, and had to be considered in the context of the culture concerned. That is sometimes quoted as if it meant that no judgement was possible. I read it as a demand for a harder one. We cannot settle the matter by testing the age of the timber. We have to ask who rebuilt it, what for, and whether they would be ashamed if you knew.",
+    "category": "Culture",
+    "theme": "authenticity and rebuilding",
+    "tone": "lime",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "essay",
+      "word_count": 681
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the essay mainly arguing?",
+        "options": [
+          "Old buildings should be replaced regularly so that skills are not lost.",
+          "Only buildings that keep their first materials can be called authentic.",
+          "Rebuilding can be authentic, depending on who does it and for what reason.",
+          "Different cultures will never be able to agree about what is worth keeping."
+        ],
+        "answer_index": 2,
+        "explanation": "The writer accepts Ise and Warsaw, rejects convenient copies, and ends with the questions that should decide each case."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why does the writer call twenty years “a convenient interval”?",
+        "options": [
+          "It is about as long as cypress wood can be expected to last.",
+          "It allows one person to take part at different stages of a working life.",
+          "It gives the shrine enough time to collect money for the next rebuilding.",
+          "It means that every visitor can see both the old and the new buildings."
+        ],
+        "answer_index": 1,
+        "explanation": "A carpenter can be a beginner at one rebuilding, a leader at the next and an adviser at a third."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “a portrait of the witness instead of the witness herself” express?",
+        "options": [
+          "The view that a copy cannot give the evidence the original could",
+          "The idea that old buildings are more beautiful than new ones",
+          "The belief that a building should remind us of its architect",
+          "The fear that skilled builders may deceive the public on purpose"
+        ],
+        "answer_index": 0,
+        "explanation": "In the tradition described, the actual stones carry traces of the past. New stones can only show what the old ones looked like."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why did Warsaw “spoil that arrangement” for the writer?",
+        "options": [
+          "It showed that eastern customs had influenced European builders.",
+          "It proved that the rebuilding at Ise had been wrongly understood.",
+          "It made the writer less willing to admire buildings that are new.",
+          "It was a European case in which rebuilding was accepted as genuine."
+        ],
+        "answer_index": 3,
+        "explanation": "The writer had divided the two ideas into western and eastern. Warsaw is a European city that values a reconstruction."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the writer think the buildings in Warsaw are evidence of?",
+        "options": [
+          "The skill of the painter who had recorded the streets",
+          "The way ordinary people lived in the eighteenth century",
+          "The determination of the people who built them again",
+          "The mistakes that were made in the years after the war"
+        ],
+        "answer_index": 2,
+        "explanation": "They bear witness to “the decade in which people who were short of everything … decided that this was worth doing”."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "How does the writer interpret the conclusion reached at Nara?",
+        "options": [
+          "As a sign that specialists had given up trying to define authenticity",
+          "As a call for careful judgement, not as permission to accept anything",
+          "As a warning that western standards were being used too widely",
+          "As support for owners who would prefer to replace their old houses"
+        ],
+        "answer_index": 1,
+        "explanation": "Some quote it “as if it meant that no judgement was possible”; the writer reads it “as a demand for a harder one”."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Bellotto’s paintings showed every building exactly as it had been.",
+        "answer": "false",
+        "explanation": "He “had been known to improve a façade when he thought it needed it”."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The writer has visited the shrine at Ise.",
+        "answer": "not_given",
+        "explanation": "The essay describes the shrine and the questions visitors ask, but never says whether the writer has been there."
+      },
+      {
+        "id": "q9",
+        "type": "headings",
+        "skill": "reading.main_idea",
+        "prompt": "Choose the best heading for each numbered paragraph.",
+        "options": [
+          "Two ideas of what is being preserved",
+          "How a loophole could be abused",
+          "A shrine that is always new",
+          "Questions that the age of the wood cannot answer",
+          "A city that broke a neat division",
+          "Why visitors prefer the older plot"
+        ],
+        "items": [
+          {
+            "paragraph": 1,
+            "answer_index": 2
+          },
+          {
+            "paragraph": 2,
+            "answer_index": 0
+          },
+          {
+            "paragraph": 3,
+            "answer_index": 4
+          },
+          {
+            "paragraph": 5,
+            "answer_index": 1
+          },
+          {
+            "paragraph": 6,
+            "answer_index": 3
+          }
+        ],
+        "explanation": "The paragraphs move from the custom at Ise, through the two traditions and the case of Warsaw, to the danger of cheap copies and the judgement that is needed."
+      }
+    ]
+  },
+  "children": []
+}

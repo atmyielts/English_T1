@@ -50,7 +50,7 @@
         "prompt": "Why should students rinse that sponge in the grey bucket?",
         "options": [
           "They need hot water from the teacher.",
-          "The clay from the sponge needs to go into the bucket rather than the sink.",
+          "The clay on it should not go into the sink.",
           "The smaller sponge is already in the bucket.",
           "The sink has too many clean tools in it."
         ],
@@ -65,7 +65,7 @@
         "options": [
           "A handle that has just been painted",
           "A handle that is hard to lift",
-          "A handle that can move because it is not fixed tightly",
+          "A handle that is not fixed tightly",
           "A handle that belongs in the grey bucket"
         ],
         "answer_index": 2,
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The text says how long the next class will last.",
+        "prompt": "The next class will last two hours.",
         "answer": "not_given",
         "explanation": "It mentions the next class as a deadline for checking tools, but gives no duration."
       },

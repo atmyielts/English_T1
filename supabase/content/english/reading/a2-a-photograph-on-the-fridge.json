@@ -22,7 +22,7 @@
         "prompt": "What changes for Adam during the story?",
         "options": [
           "He learns how to use a camera.",
-          "He decides the picture is of someone else.",
+          "He finds out that the girl in the picture is a neighbour.",
           "He decides to buy a dog.",
           "He understands what was happening in an old photo."
         ],
@@ -64,7 +64,7 @@
         "prompt": "In the story, what does “looked at it closely” mean?",
         "options": [
           "Looked carefully at its small details",
-          "Looked at it from outside",
+          "Looked at it quickly, for the first time",
           "Looked from very far away",
           "Looked at it with a camera"
         ],

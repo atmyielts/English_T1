@@ -4,7 +4,7 @@
     "title": "When the Instructions Follow the Guitar",
     "level": "B2",
     "summary": "A guitar-loan project changes where it puts its instructions after borrowers make a reasonable mistake.",
-    "content_markdown": "Kilton Music Circle ran a loan scheme with six guitars and a small box of ordinary repair supplies. Each borrower received a printed page asking them to replace a broken string before returning the instrument. It gave the names of the strings and one phone number to call if a part was missing. Two months after the launch, the circle’s equipment volunteer noticed that three cases contained a new set of strings of the wrong type.\n\nIt looked at first as though the borrowers had not read the page. Two borrowers showed her their copies. They had carefully followed the instructions, but the page had been written when all the guitars were of the same kind. A donated model had subsequently gone into an older case. When somebody took that case from the shelf, there was nothing to tell them the correct string had changed. The names of the notes printed on the page were the same for both kinds of guitar, so the mistake was easy to miss.\n\nThe volunteer tried putting a notice above the loan shelf. It told borrowers to check whether they had the donated model. The notice worked when the room was open and a volunteer could point out the guitar. It did little for people whose friends had collected instruments for them. Another person later brought a case to a session without the guitar that had first gone with it, which made the case an unreliable place to attach the identifying information.\n\nThe circle printed a short card for each guitar and tied it to the same cord as the instrument’s inventory tag. The card says which supplies belong to that particular instrument and gives the shared number as before. Borrowers still get a general information sheet about returning instruments. The smaller card deals only with details that can change when a case and a guitar get separated. After several weeks the equipment volunteer checked the cases again. She could find fewer stray strings, but she did not take that as proof the new system was complete. She asked the next group of borrowers to say how they had found the right information without being told where to look.",
+    "content_markdown": "Kilton Music Circle ran a loan scheme with six guitars and a small box of ordinary repair supplies. Each borrower received a printed page asking them to replace a broken string before returning the instrument. It gave the names of the strings and one phone number to call if a part was missing. Two months after the launch, the circle’s equipment volunteer noticed that the same case had come back three times with a new set of strings of the wrong type.\n\nIt looked at first as though the borrowers had not read the page. Two borrowers showed her their copies. They had carefully followed the instructions, but the page had been written when all the guitars were of the same kind. A donated model had subsequently gone into an older case. When somebody took that case from the shelf, there was nothing to tell them the correct string had changed. The names of the notes printed on the page were the same for both kinds of guitar, so the mistake was easy to miss.\n\nThe volunteer tried putting a notice above the loan shelf. It told borrowers to check whether they had the donated model. The notice worked when the room was open and a volunteer could point out the guitar. It did little for people whose friends had collected instruments for them. Another person later brought a case to a session without the guitar that had first gone with it, which made the case an unreliable place to attach the identifying information.\n\nThe circle printed a short card for each guitar and tied it to the same cord as the instrument’s inventory tag. The card says which supplies belong to that particular instrument and gives the shared number as before. Borrowers still get a general information sheet about returning instruments. The smaller card deals only with details that can change when a case and a guitar get separated. After several weeks the equipment volunteer checked the cases again. She could find fewer stray strings, but she did not take that as proof the new system was complete. She asked the next group of borrowers to say how they had found the right information without being told where to look.",
     "category": "Community",
     "theme": "maintaining information for a guitar loan",
     "tone": "sky",
@@ -12,7 +12,7 @@
     "is_hot": false,
     "metadata": {
       "genre": "reported case study",
-      "word_count": 365
+      "word_count": 371
     },
     "questions": [
       {
@@ -21,10 +21,10 @@
         "skill": "reading.main_idea",
         "prompt": "What does the case study show?",
         "options": [
-          "An equipment scheme should use only one guitar model.",
-          "Only a volunteer can keep information accurate for a borrower.",
-          "Information needed for a particular object should stay with the object.",
-          "Old supplies must be thrown out whenever a new model arrives."
+          "A loan scheme should use only one model of each instrument it lends.",
+          "Only a volunteer can keep a borrower’s information accurate.",
+          "Details about an object should stay attached to that object.",
+          "Old supplies should be thrown out whenever a new model arrives."
         ],
         "answer_index": 2,
         "explanation": "The new card stays with the guitar, unlike a case or shelf notice that may later separate from it."
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "Why did the shelf notice help only some borrowers?",
         "options": [
-          "People who did not collect a guitar in person might never see the shelf.",
-          "The print could only be read at night.",
-          "The instruments it named were eventually sold.",
-          "The volunteer posted it on a separate website."
+          "Some never saw the shelf because friends had collected for them.",
+          "Some had been told that they could ignore the notices in the room.",
+          "The notice named strings that the circle no longer kept in its box.",
+          "The notice was put up only after most of the guitars had been lent."
         ],
         "answer_index": 0,
         "explanation": "Borrowers whose friends collected the instrument did not see the room or benefit from the volunteer pointing out the model."
@@ -91,16 +91,16 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The passage lists the name of the company that donated the guitar.",
+        "prompt": "The donated guitar was more valuable than the others.",
         "answer": "not_given",
-        "explanation": "A donor gave a different model, but the passage does not identify that donor."
+        "explanation": "We learn that it needed a different kind of string. Nothing is said about its value."
       },
       {
         "id": "q8",
         "type": "gap",
         "skill": "reading.detail",
         "prompt": "Complete the sentences with words from the passage.",
-        "text": "The volunteers first put a notice above the loan ___. Later they tie an individual ___ to each guitar’s tag.",
+        "text": "The equipment volunteer first put a notice above the loan ___. Later the circle tied an individual ___ to each guitar’s tag.",
         "answers": [
           [
             "shelf"

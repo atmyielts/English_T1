@@ -51,8 +51,8 @@
         "options": [
           "It told people it had stopped raining.",
           "It showed the fastest way to Wren.",
-          "It asked people to take the bin outside.",
-          "People could tell that the box was for returning umbrellas."
+          "It told people to use the box at the other station.",
+          "It showed that the box was for umbrellas."
         ],
         "answer_index": 3,
         "explanation": "Some passengers overlooked it because they mistook it for a bin."
@@ -66,7 +66,7 @@
           "People could use the return box at either station.",
           "Both boxes were expensive to make.",
           "A passenger had to use both boxes.",
-          "Staff had to repair the box at North Road."
+          "Umbrellas had to go back to the box they came from."
         ],
         "answer_index": 0,
         "explanation": "The new label says riders can return an umbrella to Wren or to North Road."
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The passage gives the number of umbrellas that the workers started with.",
+        "prompt": "The workers started with fifty umbrellas.",
         "answer": "not_given",
         "explanation": "It gives the number remaining after two weeks, but no starting count."
       },

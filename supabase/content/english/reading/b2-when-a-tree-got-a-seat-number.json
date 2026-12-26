@@ -4,7 +4,7 @@
     "title": "When a Tree Got a Seat Number",
     "level": "B2",
     "summary": "A school learns to label seedlings by the decisions people need to make later.",
-    "content_markdown": "After a heavy delivery, the school grounds team found that several young trees now had labels reading only “new tree”. The old labels had been cut off with the wrapping. The trees had been supplied as two different batches, and the planting plan treated the groups differently. One group would go along the open path and the other against a brick wall. A photograph of the delivery van would not tell the team which tree had come out of which wrapping.\n\nThe nursery sent two batch photographs showing bands of different colours around the stems. Those bands were still on the trees. The groundskeeper used them to tell the batches apart and then marked each pot with a number. In her first list, each number identified a tree. The pupils helping her said the numbers looked like places in an audience, especially once the pots were lined up by the gate. They used the pot numbers to find trees in that first row and carried each tree to the place they had been given.\n\nLater, during the first term, the school replaced one tree beside the wall. A committee member asked whether the replacement needed the care given to the tree that used to be there. On the list, number sixteen still referred to the tree that had been taken away. It would have been easy to write over the row with a new note. That would remove the record of what had happened to the first tree, just when the school wanted to understand how well the space worked.\n\nThe groundskeeper kept the original number with each tree and gave each planting position its own letter. A, B and C were fixed places on the plan, and trees could come and go there. Now the pupils can ask about a tree's history or about every tree that has occupied a position by the wall. Nobody has yet collected a long record for every spot. The new labels make such a record possible. The school had started by listing what it owned. It ended up needing a way to follow what changed in the grounds.",
+    "content_markdown": "After a heavy delivery, the school grounds team found that several young trees now had labels reading only “new tree”. The old labels had been cut off with the wrapping. The trees had been supplied as two different batches, and the planting plan treated the groups differently. One group would go along the open path and the other against a brick wall. A photograph of the delivery van would not tell the team which tree had come out of which wrapping.\n\nThe nursery sent two batch photographs showing bands of different colours around the stems. Those bands were still on the trees. The groundskeeper used them to tell the batches apart and then marked each pot with a number. In her first list, each number identified a tree. The pupils helping her said the numbers looked like places in an audience, especially once the pots were lined up by the gate. They used the pot numbers to find trees in that first row and carried each tree to the place it had been given.\n\nLater, during the first term, the school replaced one tree beside the wall. A committee member asked whether the replacement needed the care given to the tree that used to be there. On the list, number sixteen still referred to the tree that had been taken away. It would have been easy to write over the row with a new note. That would remove the record of what had happened to the first tree, just when the school wanted to understand how well the space worked.\n\nThe groundskeeper kept the original number with each tree and gave each planting position its own letter. A, B and C were fixed places on the plan, and trees could come and go there. Now the pupils can ask about a tree's history or about every tree that has occupied a position by the wall. Nobody has yet collected a long record for every spot. The new labels make such a record possible. The school had started by listing what it owned. It ended up needing a way to follow what changed in the grounds.",
     "category": "Science",
     "theme": "keeping plant records attached to planting sites",
     "tone": "lavender",
@@ -23,7 +23,7 @@
         "options": [
           "The names of trees bought in different seasons",
           "A tree's identity and the place where it happens to stand",
-          "The plots the school planted and those a builder will use",
+          "The trees chosen by the pupils and those chosen by the staff",
           "The branches that are healthy and those that need cutting"
         ],
         "answer_index": 1,
@@ -49,7 +49,7 @@
         "skill": "reading.inference",
         "prompt": "Why did the groundskeeper keep the entry for the removed tree?",
         "options": [
-          "The next pupil might find the same tree inside the delivery van.",
+          "The pupils had already learned to find the tree by its number.",
           "The school wanted to plant it in position sixteen again.",
           "The replacement had already been included in the first delivery photo.",
           "The record might help people understand the history of the spot."
@@ -91,9 +91,9 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The article says why the tree beside the wall was replaced.",
+        "prompt": "The tree that was replaced beside the wall had died from lack of water.",
         "answer": "not_given",
-        "explanation": "It reports a replacement, but no cause for removing the earlier tree is given."
+        "explanation": "The school replaced one tree there, but the reason is not given."
       },
       {
         "id": "q8",
@@ -123,7 +123,7 @@
         "skill": "reading.main_idea",
         "prompt": "Choose the best heading for each numbered paragraph.",
         "options": [
-          "An omission becomes important when a tree is replaced",
+          "An old entry causes trouble when a tree is replaced",
           "A delivery with missing labels",
           "Two references for two histories",
           "Making a list of the individual trees",

@@ -20,10 +20,10 @@
         "skill": "reading.main_idea",
         "prompt": "What is the main idea of the article?",
         "options": [
-          "Students should study only in the morning.",
-          "Sleep plays an important role in helping us remember what we learn.",
-          "Drinking tea at night improves concentration.",
-          "Scientists have proved that sleep can replace studying."
+          "Revision is most effective when it is done early in the morning.",
+          "Sleep plays an important part in helping us remember what we learn.",
+          "Students who revise late at night are bound to fail their exams.",
+          "Scientists have proved that sleep can take the place of studying."
         ],
         "answer_index": 1,
         "explanation": "The article explains consolidation during sleep and ends: \"if you want to remember what you learn, the hours you spend asleep may be among the most productive of your day.\""
@@ -34,9 +34,9 @@
         "prompt": "What does \"consolidation\" refer to in the article?",
         "options": [
           "Making a new memory stable and stronger",
-          "Forgetting unimportant information",
-          "Reading the same notes many times",
-          "Falling asleep very quickly"
+          "Forgetting information the brain finds unimportant",
+          "Reading the same notes again before going to bed",
+          "Moving from light sleep into a deeper stage"
         ],
         "answer_index": 0,
         "explanation": "A fragile memory \"has to be stabilised, a process researchers call consolidation\"."
@@ -46,10 +46,10 @@
         "skill": "reading.detail",
         "prompt": "According to the article, what may some stages of sleep help us do?",
         "options": [
-          "Learn completely new languages",
-          "Wake up earlier",
+          "Take in new information that we have not studied",
+          "Concentrate for longer without feeling tired",
           "Connect new knowledge with what we already know",
-          "Study without feeling tired"
+          "Recall the events of the day in the order they happened"
         ],
         "answer_index": 2,
         "explanation": "\"Other stages of sleep are thought to help us connect new knowledge with what we already know.\""
@@ -59,10 +59,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the writer say that sleep cannot replace studying?",
         "options": [
-          "Because sleep has no effect on memory",
-          "Because exams test only what you learn the night before",
-          "Because scientists disagree about sleep",
-          "Because the brain can only strengthen information that was learned first"
+          "Because scientists do not yet agree that sleep affects memory",
+          "Because exams mostly test what was learned the night before",
+          "Because tired students tend to fall asleep over their notes",
+          "Because the brain can only strengthen what has been learned"
         ],
         "answer_index": 3,
         "explanation": "\"A brain cannot consolidate information that was never learned in the first place.\""
@@ -72,10 +72,10 @@
         "skill": "reading.inference",
         "prompt": "How does the writer present the scientific evidence?",
         "options": [
-          "As complete and certain in every detail",
+          "As complete and certain, even in its smallest details",
           "As strong in general, but with details still being debated",
-          "As too weak to be useful for students",
-          "As based on a single famous experiment"
+          "As too weak at present to be of any practical use to students",
+          "As the result of one famous experiment on sleeping students"
         ],
         "answer_index": 1,
         "explanation": "The writer uses \"suggests\", \"appears\" and \"is thought to\", and says \"scientists are still debating many of the details\" while \"the general message is clear enough\"."

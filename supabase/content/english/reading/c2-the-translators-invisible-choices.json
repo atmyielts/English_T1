@@ -9,17 +9,21 @@
     "theme": "translation",
     "tone": "lavender",
     "is_hot": false,
-    "metadata": { "genre": "essay", "writing_tone": "argumentative", "word_count": 710 },
+    "metadata": {
+      "genre": "essay",
+      "writing_tone": "argumentative",
+      "word_count": 710
+    },
     "questions": [
       {
         "id": "q1",
         "skill": "reading.main_idea",
         "prompt": "What is the central claim of the essay?",
         "options": [
-          "Translation inevitably destroys the meaning of literary works.",
-          "Translators should add footnotes to explain every difficult phrase.",
-          "Translation consists of unavoidable, conscious judgements, and praising translators for being invisible misunderstands their work.",
-          "Software will soon replace human translators."
+          "Translation inevitably destroys a large part of what makes a literary work valuable.",
+          "Translators should make their presence felt by explaining each of the difficult phrases.",
+          "Translating means making judgements, and to praise a translator’s invisibility is to miss this.",
+          "Readers should prefer literal translations because they bring them closer to the author."
         ],
         "answer_index": 2,
         "explanation": "The writer argues \"there is no neutral option\" and that praising invisibility \"starts to look less like a compliment and more like a misunderstanding\"."
@@ -29,10 +33,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the writer mention architects in the first paragraph?",
         "options": [
-          "To show that translation is easier than architecture",
-          "To highlight how strange it is to praise a creative professional for leaving no visible sign of their work",
-          "To argue that translators should design books",
-          "To criticise modern buildings"
+          "To show that a translator has to follow a plan as strictly as a builder does",
+          "To show how odd it is to praise a maker for leaving no sign of the making",
+          "To argue that buildings, like books, are rarely the work of one person alone",
+          "To suggest that good design in any field ought to pass without being noticed"
         ],
         "answer_index": 1,
         "explanation": "\"We do not congratulate architects on buildings that look as though nobody designed them\", yet translators are praised for invisibility, which the writer calls \"a peculiar compliment\"."
@@ -42,10 +46,10 @@
         "skill": "reading.detail",
         "prompt": "What does the writer find misleading about the \"arithmetic of loss\"?",
         "options": [
-          "It treats meaning as a fixed quantity inside the text, whereas meaning arises between a text and its readers.",
-          "It exaggerates how often puns are lost.",
-          "It ignores the cost of publishing translations.",
-          "It assumes translators are always careless."
+          "It treats meaning as something fixed inside a text, quite apart from its readers.",
+          "It exaggerates how often a pun or a line of verse fails to survive translation.",
+          "It ignores the fact that some translations are more careful than others.",
+          "It assumes that translators care less about sense than they do about music."
         ],
         "answer_index": 0,
         "explanation": "\"Meaning is not a substance stored inside a text. It arises between a text and its readers.\""
@@ -55,10 +59,10 @@
         "skill": "reading.vocabulary",
         "prompt": "In the section \"Fidelity to what?\", the word \"quirk\" most nearly means:",
         "options": [
-          "A serious grammatical error",
-          "A typical feature shared by all languages",
+          "A serious mistake in grammar",
+          "A feature shared by all languages",
           "A peculiar or unusual feature",
-          "A hidden meaning"
+          "A meaning that is hidden from readers"
         ],
         "answer_index": 2,
         "explanation": "Reproducing \"every grammatical quirk\" means copying every unusual, idiosyncratic feature of the sentence."
@@ -68,10 +72,10 @@
         "skill": "reading.inference",
         "prompt": "What is the writer's attitude to the idea that all translation choices are equally valid?",
         "options": [
-          "The writer fully accepts it.",
-          "The writer has no opinion on it.",
-          "The writer thinks only literal translations are valid.",
-          "The writer rejects it, insisting that some translations are careless or simply wrong."
+          "The writer accepts it, since there is no neutral way to translate anything.",
+          "The writer leaves it open, since readers will always disagree about the results.",
+          "The writer rejects it, believing that only literal versions can be called faithful.",
+          "The writer rejects it, holding that some choices are careless or plainly wrong."
         ],
         "answer_index": 3,
         "explanation": "\"The point is not that every choice is equally defensible. Some translations are careless, and some are simply wrong.\""

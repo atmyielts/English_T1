@@ -1,0 +1,115 @@
+{
+  "item": {
+    "slug": "a2-forty-metres-above-the-street",
+    "title": "Forty Metres Above the Street",
+    "level": "A2",
+    "summary": "Gulnora works alone in a crane, high above the city. She talks about ladders, wind and one important voice.",
+    "content_markdown": "Gulnora works on a tall crane at a building site in the city centre.\n\n**How do you get to work?**\n\nBy bus, and then by ladder! My cab is forty metres above the street. The climb takes about ten minutes, and I stop twice to rest.\n\n**What do you take with you?**\n\nLunch, water and a warm jacket. I stay up there at lunchtime, because one climb a day is enough for me.\n\n**Can you see the people you work with?**\n\nThey look like ants! Sometimes there’s a wall between us and I can’t see them at all. So Anvar stands on the ground and talks to me on the radio. “Left. Slowly. Stop.” If I can’t hear him, I don’t move anything.\n\n**What’s the hardest part?**\n\nPeople always say, “The height!” For me it’s the wind. When it’s too strong, I have to stop. The builders aren’t happy, because they lose time, but I don’t change my mind.\n\n**Do you feel lonely?**\n\nA little. But I worked in a school office before this, and the phone rang all day. Now I hear the wind and one voice. And in the evening, when the lights come on, I have the best view in the city.\n\n**Would you like your daughter to do this job?**\n\nShe’s eight, and she’s afraid of standing on a chair. Let’s wait!",
+    "category": "Work",
+    "theme": "a crane operator’s day",
+    "tone": "mint",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "interview",
+      "word_count": 226
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the interview mainly about?",
+        "options": [
+          "How builders make a tall building safe",
+          "Why it is hard to find a job in an office",
+          "How to learn to drive a crane in a short time",
+          "What it is like to work high above a city"
+        ],
+        "answer_index": 3,
+        "explanation": "Gulnora talks about her climb, her lunch, the radio, the wind and the view."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why does Gulnora have lunch in her cab?",
+        "options": [
+          "She has to listen to the radio while she eats.",
+          "She doesn’t want to climb the ladder again.",
+          "It is warmer there than on the ground.",
+          "Her break is only ten minutes long."
+        ],
+        "answer_index": 1,
+        "explanation": "She stays up there because “one climb a day is enough for me”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "The radio stops working. What does Gulnora do?",
+        "options": [
+          "She shouts to the builders.",
+          "She follows what she can see.",
+          "She stops moving things.",
+          "She works more slowly than before."
+        ],
+        "answer_index": 2,
+        "explanation": "She says, “If I can’t hear him, I don’t move anything.”"
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What is the hardest thing for Gulnora?",
+        "options": [
+          "Strong wind",
+          "The height",
+          "The long climb",
+          "Angry builders"
+        ],
+        "answer_index": 0,
+        "explanation": "Other people think it is the height, but she says, “For me it’s the wind.”"
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "“I don’t change my mind” means that Gulnora…",
+        "options": [
+          "feels very sorry",
+          "forgets the problem",
+          "asks the builders to help",
+          "still says no"
+        ],
+        "answer_index": 3,
+        "explanation": "The builders are not happy when she stops, but her decision stays the same."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Gulnora had a quieter job before this one.",
+        "answer": "false",
+        "explanation": "In the school office, the phone rang all day."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Gulnora enjoys what she can see from her crane in the evening.",
+        "answer": "true",
+        "explanation": "She says she has the best view in the city when the lights come on."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Anvar can drive a crane, too.",
+        "answer": "not_given",
+        "explanation": "We know that he talks to her on the radio from the ground, but not if he can drive a crane."
+      }
+    ]
+  },
+  "children": []
+}

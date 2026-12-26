@@ -49,9 +49,9 @@
         "skill": "reading.inference",
         "prompt": "Why does Lian prefer not to add blue material?",
         "options": [
-          "The yellow cloth is too heavy already.",
+          "The blue material is too heavy for the line above the window.",
           "The blue material belongs to Grandad.",
-          "A second piece would not help with the current need to shade one side while using the other.",
+          "They need to shade one side and leave the other clear.",
           "Hana cannot come before the family has tea."
         ],
         "answer_index": 2,
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "Lian says what kind of material the yellow cloth is made from.",
+        "prompt": "The yellow cloth is made of cotton.",
         "answer": "not_given",
         "explanation": "Lian gives the colour and describes how it is hung, but does not name the fabric."
       },

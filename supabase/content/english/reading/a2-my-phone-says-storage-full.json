@@ -1,0 +1,129 @@
+{
+  "item": {
+    "slug": "a2-my-phone-says-storage-full",
+    "title": "My Phone Says “Storage Full”",
+    "level": "A2",
+    "summary": "Laylo has deleted twenty apps, but her phone is still full. People in a forum help her.",
+    "content_markdown": "**Laylo:** Help! My phone says “storage full” every day. I can’t take photos or add new apps. I’ve already deleted twenty apps, but the message came back the next morning. Do I need a new phone?\n\n**Ismoil:** Don’t buy anything yet! Open Settings and then Storage. There you can see what takes the most space. On my phone, the apps were small. The videos were the problem. One long video can be bigger than hundreds of photos.\n\n**Petra:** Look at your chat apps, too. On my phone, every picture from every group was saved automatically. I’m in a family group with sixty people, and they send “Good morning” pictures all day! I turned this off, and now I choose what to save.\n\n**Ismoil:** Good idea. And before you delete your own photos, copy them to a computer. Then open the copies and check them. I made copies but I didn’t check them, and I lost all my pictures from Bukhara.\n\n**Laylo:** You were right! It wasn’t the apps. I had 900 videos from our class group, and most of them were of the same school dance. I’ve deleted them, and now half my phone is empty. I’m keeping my old phone and my money!",
+    "category": "Technology",
+    "theme": "free space on a phone",
+    "tone": "lime",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "forum posts",
+      "word_count": 204
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What does Laylo learn from the forum?",
+        "options": [
+          "Videos were filling her phone.",
+          "Her phone was too old for new apps.",
+          "Twenty apps are too many for one phone.",
+          "Class groups are bad for students."
+        ],
+        "answer_index": 0,
+        "explanation": "She writes, “It wasn’t the apps. I had 900 videos from our class group.”"
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What does Ismoil tell Laylo to do first?",
+        "options": [
+          "Delete the longest videos",
+          "Buy a phone with more space",
+          "Find out what is using the space",
+          "Send her photos to a friend"
+        ],
+        "answer_index": 2,
+        "explanation": "He tells her to open Settings and Storage and see what takes the most space."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does Petra write about her family group?",
+        "options": [
+          "To explain why she left the group",
+          "To show how chats can fill a phone",
+          "To invite Laylo to join the group",
+          "To say that she misses her family"
+        ],
+        "answer_index": 1,
+        "explanation": "Sixty people sent pictures all day, and her phone saved every one of them."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "How did Ismoil lose his pictures from Bukhara?",
+        "options": [
+          "He deleted them before he made any copies.",
+          "He forgot which computer they were on.",
+          "His phone was full, so he could not save them.",
+          "He did not check that his copies were good."
+        ],
+        "answer_index": 3,
+        "explanation": "He writes, “I made copies but I didn’t check them.”"
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "Pictures were saved “automatically” on Petra’s phone. This means…",
+        "options": [
+          "the phone did it without asking her",
+          "she saved each picture by herself",
+          "her family used her phone to save them",
+          "the phone saved only the best pictures"
+        ],
+        "answer_index": 0,
+        "explanation": "Petra did not choose the pictures. Later she turned this off, and now she chooses what to save."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Laylo’s problem was solved when she deleted twenty apps.",
+        "answer": "false",
+        "explanation": "The message came back the next morning."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Laylo is in the dance videos from her class group.",
+        "answer": "not_given",
+        "explanation": "We know the videos show a school dance, but not who is in them."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Ismoil says that one long video can be bigger than hundreds of ___. At the end, ___ of Laylo’s phone is empty.",
+        "answers": [
+          [
+            "photos"
+          ],
+          [
+            "half"
+          ]
+        ],
+        "word_bank": [
+          "half",
+          "apps",
+          "photos",
+          "most"
+        ],
+        "explanation": "Ismoil compares a video with hundreds of photos, and Laylo writes, “Now half my phone is empty.”"
+      }
+    ]
+  },
+  "children": []
+}

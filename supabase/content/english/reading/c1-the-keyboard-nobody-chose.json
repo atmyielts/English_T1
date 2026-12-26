@@ -1,0 +1,131 @@
+{
+  "item": {
+    "slug": "c1-the-keyboard-nobody-chose",
+    "title": "The Keyboard Nobody Chose",
+    "level": "C1",
+    "summary": "The strange order of the letters under our fingers has produced two good stories, and both need checking.",
+    "content_markdown": "Look down at the nearest keyboard and you will see an arrangement that nobody would invent today. The letters follow neither the alphabet nor the frequency with which we use them. In English the commonest letter of all, E, sits above the row where the fingers rest, while that comfortable middle row gives a place to J, which is hardly ever needed. Two well-known stories explain how we came to be stuck with this. The first is about its birth and the second about its survival. Both are satisfying, and neither has come through close inspection undamaged.\n\nThe first story says that the layout was designed to slow us down. The American inventor Christopher Latham Sholes developed his typewriter in the late 1860s and early 1870s, and the machine went on sale in 1874, made by the Remington company. Its metal arms were liable to jam when neighbouring ones were struck in quick succession. Sholes is supposed to have separated the pairs of letters that commonly occur together, so that typists would trip over themselves less often. There is one awkward detail. E and R make one of the commonest pairs in English, and they are side by side.\n\nIn 2011 two researchers at Kyoto University, Koichi and Motoko Yasuoka, offered a less tidy account. They followed the changes in the keyboard from one early version to the next and set them beside what is known of the machine’s first professional users. Many of these were telegraph operators, who had to turn a stream of Morse code into letters as it arrived and who had opinions about where the letters should be. On this view no single principle lies behind the layout. It is the residue of a series of requests, some of which contradicted one another.\n\nThe second story belongs to economics. In 1936 August Dvorak, an American professor of education, patented a rival keyboard with the vowels and the most useful consonants on the middle row. It was claimed that typists learned it faster and tired less easily. Hardly anyone adopted it. In a famous article of 1985 the economist Paul David used the older keyboard to illustrate a general point: a standard can win because it happened to be early, and then hold its place because everybody has already learned it. Typists train on the machines that offices own; offices buy the machines that typists know. No one in the circle has a reason to move first, even if all of them would be better off somewhere else.\n\nIt is an elegant argument, and the example travelled so well that few people asked whether it was true. In 1990 two other economists, Stan Liebowitz and Stephen Margolis, went back to the evidence. The most impressive tests in favour of the new keyboard, they pointed out, had involved Dvorak himself, who stood to gain from the results. A study made for the American government in 1956 found that retraining experienced typists brought no advantage that would justify the expense. That study has its own critics, who consider its author hostile to Dvorak from the outset. What remains, after both sides have finished, is that the rival layout may be slightly better, that nobody has shown it to be dramatically so, and that the prize for switching is therefore small.\n\nDavid’s general point can be kept even if his example is retired. Early choices do harden. Anyone who has carried a bag of plug adaptors across three countries knows that a standard can outlive every reason for it. As for the keyboard itself, the likeliest history is that a number of practical people made small adjustments, and stopped when the result was good enough. A history like that has no hero and no villain, so it gets told less often than the other two. I learned to type on a borrowed machine with an E that stuck. It took me six weeks, and I have never once wished the letters anywhere else, which proves nothing, except that I am now one of the people keeping them where they are.",
+    "category": "Technology",
+    "theme": "standards and why they last",
+    "tone": "sky",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "analytical feature",
+      "word_count": 680
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the writer’s main purpose?",
+        "options": [
+          "To persuade readers that they should learn a more efficient keyboard",
+          "To show that the inventor of the typewriter has been unfairly criticised",
+          "To examine two popular explanations and show how much of each survives",
+          "To argue that economists should not use examples taken from technology"
+        ],
+        "answer_index": 2,
+        "explanation": "The writer announces two stories, tests each against the evidence, and keeps the general idea behind the second while doubting the example."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the writer mention that E and R are side by side?",
+        "options": [
+          "To point out a fact that the first story does not explain",
+          "To show that Sholes made a mistake he later wanted to correct",
+          "To suggest that the two letters were moved by telegraph operators",
+          "To give an example of a pair that often caused early machines to jam"
+        ],
+        "answer_index": 0,
+        "explanation": "If common pairs had been deliberately separated, E and R should not be neighbours. It is an “awkward detail” for the story."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “the residue of a series of requests” suggest about the layout?",
+        "options": [
+          "It was agreed after a long and careful process of consultation.",
+          "It was a compromise that satisfied nobody who had asked for changes.",
+          "It contains several letters that were added at the very last moment.",
+          "It is what was left after many separate changes, not the result of a plan."
+        ],
+        "answer_index": 3,
+        "explanation": "The Yasuokas’ account denies that a “single principle” lies behind the layout; it is simply what remained after various demands."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "According to Paul David’s argument, why does a standard remain in place?",
+        "options": [
+          "Companies are unwilling to admit that they chose the wrong product.",
+          "Each group has a reason to go on doing what the other group expects.",
+          "People who have learned a skill believe that it is better than any other.",
+          "The owners of an early invention can prevent rivals from selling theirs."
+        ],
+        "answer_index": 1,
+        "explanation": "Typists learn what offices own and offices buy what typists know, so nobody “has a reason to move first”."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "How does the writer treat the study of 1956?",
+        "options": [
+          "As proof that Dvorak’s keyboard had no advantages at all",
+          "As a report too badly made to be worth discussing further",
+          "As evidence worth weighing, though it may not be impartial",
+          "As the reason why Paul David decided to write his article"
+        ],
+        "answer_index": 2,
+        "explanation": "The writer reports its result and immediately adds that critics consider its author hostile to Dvorak."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why, in the writer’s view, is the likeliest history told less often?",
+        "options": [
+          "It would embarrass the companies that still make keyboards.",
+          "It depends on documents that very few people are able to read.",
+          "It has been hidden by economists who prefer simple examples.",
+          "It gives people nobody to admire and nobody to blame."
+        ],
+        "answer_index": 3,
+        "explanation": "The last paragraph says that such a history “has no hero and no villain, so it gets told less often than the other two”."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "The writer thinks David’s general idea is still worth keeping.",
+        "answer": "true",
+        "explanation": "“David’s general point can be kept even if his example is retired.”",
+        "variant": "yes_no"
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The Yasuokas interviewed the families of early telegraph operators.",
+        "answer": "not_given",
+        "explanation": "They compared versions of the keyboard with what is known about its users. No interviews are mentioned."
+      },
+      {
+        "id": "q9",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "The writer believes that changing to Dvorak’s keyboard would bring large benefits.",
+        "answer": "false",
+        "explanation": "The writer concludes that “the prize for switching is therefore small”.",
+        "variant": "yes_no"
+      }
+    ]
+  },
+  "children": []
+}

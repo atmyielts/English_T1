@@ -1,0 +1,135 @@
+{
+  "item": {
+    "slug": "c2-the-sealed-move",
+    "title": "The Sealed Move",
+    "level": "C2",
+    "summary": "In the days when a chess game could be stopped for the night, a boy is given an envelope to look after.",
+    "content_markdown": "In those days, if a game had not finished by ten o’clock, it was put to bed. The player whose turn it was did not make his move on the board. He wrote it down where nobody could see, sealed it in an envelope and gave the envelope to the arbiter, and in the morning the arbiter opened it and played the move for him. That way neither man had the advantage of the night. Each could sit up until dawn over the position, but one of them did not know what had been played, and the other could no longer change it.\n\nThe arbiter of our town championship was my uncle, who had gone down that evening with a fever. So the envelope was given to me. I was fifteen, I kept the score sheets, and I was thought to be reliable because I seldom spoke. It had two signatures across the flap. I took it home inside my shirt and put it in the tin where my mother kept the receipts.\n\nAt about eleven there was a knock. It was Mr Reiss, who repaired trams, and who had written the move.\n\nHe would not sit down at first. He stood in our kitchen turning his cap round by its edge and asked whether the envelope was safe. I said that it was. He asked whether it was in the house. I said I would rather not say, and he nodded, as though I had given the right answer to a question in an examination.\n\n“I can’t remember what I wrote,” he said.\n\nHe knew what he had meant to write. He had meant to bring his rook to the seventh rank. But on the way home, on the bridge, he had seen his own hand making the figure, and the figure it made was an eight. He had been awake since four for the early shift. He was not asking to change it, he said, he knew that it couldn’t be changed. He only wanted to know. If the rook was on the seventh he was winning, and if it was on the eighth he was lost, and he would have liked to know which of these two men to be until the morning.\n\nI must have looked towards the tin. I have gone over it many times and I am almost sure that I did. He saw it, and he moved round the table and sat down with his back to the shelf.\n\n“Do you have a set?” he said.\n\nWe put the position up on the kitchen table, between the sugar and the lamp. First he played it through with the rook on the seventh, slowly, showing me how it went, and it was beautiful; I had not known that he thought in such long sentences. Then he put everything back, moved the rook one square further, and began to look for a way of not losing. I made tea. He found something at half past one, and took it apart himself by two. At a quarter to three he found something else. It was an ugly little defence, all knees and elbows, with his king shuffling to and fro in a corner, and I could not break it, and by then I was trying as hard as I could. “That may hold,” he said. “It may not, against him.” He rinsed his cup and went home across the bridge. He had not once turned his head.\n\nIn the morning Dr Lindqvist was at the board before anybody else. He was a dentist, a neat, dry man who had won the championship six times and was not liked for it. I saw that he had not slept either. I set the envelope down by the clock and was feeling for the paper-knife when he laid one finger on it, quite lightly.\n\n“Mr Reiss,” he said, “I wonder whether you would accept a draw.”\n\nIf the players agree to a draw before the game is resumed, then the game is over, and the envelope is so much stationery. I looked at Reiss. He could not have known what the doctor had found in the night that frightened him, whether it was the seventh rank or the ugly little fortress on the eighth, or merely the prospect of not knowing for one more minute. He looked at the envelope for what seemed to me a long time. Then he held out his hand across the board.\n\nThey shared the title. It was the only year that anyone did. As they were putting on their coats I ran after them and asked who ought to have the envelope, and each of them, with great politeness, offered it to the other. So it came home again inside my shirt.\n\nI have it still. The gum has gone brown and I dare say it would open at a touch. My son, who plays on his telephone against people in Brazil, held it up to the window last summer and said that you could practically read it from outside; and wasn’t I curious? I told him that I was, very. Then I took it from him and put it back in the tin.",
+    "category": "Fiction",
+    "theme": "a chess game left unfinished",
+    "tone": "peach",
+    "read_time_minutes": 5,
+    "is_hot": false,
+    "metadata": {
+      "genre": "short story",
+      "word_count": 871
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What was the purpose of sealing a move overnight?",
+        "options": [
+          "It gave the arbiter time to check that the move was allowed.",
+          "It let both players discuss the position with their friends.",
+          "It prevented either player from gaining by the interruption.",
+          "It made sure that the game would be finished in the morning."
+        ],
+        "answer_index": 2,
+        "explanation": "“That way neither man had the advantage of the night”: one did not know the move, and the other could not change it."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does Mr Reiss nod when the boy will not say where the envelope is?",
+        "options": [
+          "He respects the boy for guarding it even from him.",
+          "He has already guessed where it has been hidden.",
+          "He is trying to conceal how annoyed he has become.",
+          "He can see that the boy does not understand the rules."
+        ],
+        "answer_index": 0,
+        "explanation": "He reacts “as though I had given the right answer to a question in an examination”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does he mean by wanting to know “which of these two men to be until the morning”?",
+        "options": [
+          "Whether to come to the hall as a player or as a spectator",
+          "Whether to tell his opponent the truth or to keep silent",
+          "Whether to be proud of his age or ashamed of his mistake",
+          "Whether to spend the night as a winner or as a loser"
+        ],
+        "answer_index": 3,
+        "explanation": "One rook move wins and the other loses. He would like to know which situation he is in."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does Mr Reiss sit with his back to the shelf?",
+        "options": [
+          "He is too tired to notice where he is sitting.",
+          "He has understood where the envelope is and removes the temptation.",
+          "He wants the boy to feel that he is no longer being watched.",
+          "He needs the light of the lamp to fall on the chessboard."
+        ],
+        "answer_index": 1,
+        "explanation": "He sees the boy glance at the tin, moves so that he cannot look at it, and “had not once turned his head”."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the night’s analysis show about Mr Reiss?",
+        "options": [
+          "He would rather trust the boy’s judgement than his own.",
+          "He has given up any hope of winning the championship.",
+          "He works hardest on the possibility he would least like.",
+          "He is already sure that he wrote down the wrong number."
+        ],
+        "answer_index": 2,
+        "explanation": "He quickly shows the winning line, then spends hours looking for a way to survive if he has written the losing move."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is left uncertain about Dr Lindqvist’s offer?",
+        "options": [
+          "Whether it was made in accordance with the rules of the game",
+          "Whether he had been told about Mr Reiss’s visit to the kitchen",
+          "Whether he realised how much the title meant to his opponent",
+          "Whether he feared a strong move or could not bear the suspense"
+        ],
+        "answer_index": 3,
+        "explanation": "The narrator lists the winning move, the defence, and “merely the prospect of not knowing for one more minute”."
+      },
+      {
+        "id": "q7",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the ending suggest about the narrator?",
+        "options": [
+          "He is afraid of finding that Mr Reiss had cheated.",
+          "He values what the closed envelope stands for above the answer.",
+          "He has never quite understood why the two men agreed to a draw.",
+          "He is waiting for his son to become a better player."
+        ],
+        "answer_index": 1,
+        "explanation": "He admits to being “very” curious, but returns the envelope unopened to the tin, as both players once declined to learn its contents."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Mr Reiss accepted that the move he had sealed could not be altered.",
+        "answer": "true",
+        "explanation": "“He was not asking to change it, he said, he knew that it couldn’t be changed.”"
+      },
+      {
+        "id": "q9",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Mr Reiss and Dr Lindqvist played each other again in a later championship.",
+        "answer": "not_given",
+        "explanation": "The story says that it was the only year the title was shared, but does not mention later games between them."
+      }
+    ]
+  },
+  "children": []
+}

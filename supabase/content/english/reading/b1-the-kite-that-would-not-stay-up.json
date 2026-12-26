@@ -38,7 +38,7 @@
           "They replaced the wooden frame.",
           "They cut a smaller blue diamond.",
           "They added another ribbon to extend the tail.",
-          "They put short strips side by side."
+          "They tied several short strips side by side as a tail."
         ],
         "answer_index": 2,
         "explanation": "They tied a second ribbon to the original without changing the shape or frame."
@@ -50,7 +50,7 @@
         "prompt": "Why did Mina prefer the ribbon change to Pavel’s suggestion?",
         "options": [
           "A new shopping bag was not allowed on the hill.",
-          "They could easily return to their first design for another comparison.",
+          "They could go back to the first design later.",
           "They knew a smaller shape would work best the following day.",
           "The coloured ribbon was easier to see than the blue bag."
         ],

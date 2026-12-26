@@ -4,7 +4,7 @@
     "title": "How to Count a Crowd Twice",
     "level": "B2",
     "summary": "An organiser discovers why counting crossings and counting people answer different questions.",
-    "content_markdown": "For its first street festival, the North Strand events team put an electronic counter on the footbridge leading from the station. The counter registered 1,860 movements towards the festival during the afternoon. The next morning a poster described the festival as having had 1,860 visitors. That sounded reasonable until a volunteer pointed out that she had used the bridge three times, once on arrival and twice more to fetch supplies. The counter had registered her movements accurately. The poster had given the number a different meaning.\n\nThe team tried two measurements at the following festival. It kept the bridge counter because the town needed to know how busy the approach had become. At the festival entrance, volunteers also gave each arriving person a paper wristband and recorded each new band. The fitted bands could not be removed and put back on. Returning visitors showed their original band, and the team did not issue replacements. The count of new bands was lower than the bridge total. The smaller number did not show that the equipment on the bridge was unreliable. It reflected a different unit being counted.\n\nNeither measure answered every planning question. Some people arrived by a path that did not cross the bridge, so the counter was never meant to describe all ways into the festival. The wristbands gave a closer estimate of the number of different visitors, but one group entered before that desk opened, and volunteers did not record how many were in it. The team described the wristband total as a lower bound, meaning that at least that many people entered under the measurement scheme. It did not quietly add a guessed number for the early group.\n\nFor the next year, the team planned to compare bridge traffic during the same hours as before and to publish the wristband method beside the attendance figure. The bridge data would help it decide when to put another steward on the approach; the attendance estimate would help stallholders judge how much stock to bring. The trouble with the first poster was not its use of a number. It was treating a count made for one purpose as an answer to a different question.",
+    "content_markdown": "For its first street festival, the North Strand events team put an electronic counter on the footbridge leading from the station. The counter registered 1,860 movements towards the festival during the afternoon. The next morning a poster described the festival as having had 1,860 visitors. That sounded reasonable until a volunteer pointed out that she had used the bridge three times, once on arrival and twice more to fetch supplies. The counter had registered her movements accurately. The poster had given the number a different meaning.\n\nThe team tried two measurements at the following festival. It kept the bridge counter because the town needed to know how busy the approach had become. At the festival entrance, volunteers also gave each arriving person a paper wristband and recorded each new band. The fitted bands could not be removed and put back on. Returning visitors showed their original band, and the team did not issue replacements. The count of new bands was lower than the bridge total. The smaller number did not show that the equipment on the bridge was unreliable. It reflected a different unit being counted.\n\nNeither measure answered every planning question. Some people arrived by a path that did not cross the bridge, so the counter was never meant to describe all ways into the festival. The wristbands gave a closer estimate of the number of different visitors, but one group entered before the wristband desk opened, and volunteers did not record how many were in it. The team described the wristband total as a lower bound, meaning that at least that many people entered under the measurement scheme. It did not quietly add a guessed number for the early group.\n\nFor the next year, the team planned to compare bridge traffic during the same hours as before and to publish the wristband method beside the attendance figure. The bridge data would help it decide when to put another steward on the approach; the attendance estimate would help stallholders judge how much stock to bring. The trouble with the first poster was not its use of a number. It was treating a count made for one purpose as an answer to a different question.",
     "category": "Research",
     "theme": "festival entry counts",
     "tone": "lime",
@@ -12,7 +12,7 @@
     "is_hot": false,
     "metadata": {
       "genre": "data explainer",
-      "word_count": 364
+      "word_count": 365
     },
     "questions": [
       {
@@ -21,10 +21,10 @@
         "skill": "reading.main_idea",
         "prompt": "What mistake did the first poster make?",
         "options": [
-          "It rounded a small number to the nearest hundred.",
-          "It described arrivals as though no one had crossed the bridge more than once.",
-          "It reported a total from the wrong afternoon.",
-          "It used the wristband estimate instead of the bridge total."
+          "It rounded the counter’s figure up to make the festival look busier.",
+          "It treated every movement across the bridge as a different person.",
+          "It reported the movements recorded on a different afternoon.",
+          "It used the wristband estimate instead of the total from the bridge."
         ],
         "answer_index": 1,
         "explanation": "The poster labelled movements as visitors, even though one person could make several movements."
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "Why did the team keep the bridge counter?",
         "options": [
-          "It was the only way to measure visitors who came from the other path.",
-          "Its figures could help decide when the approach needed another steward.",
-          "It could determine how much each stall had sold.",
-          "It could check which wristband holders had gone home."
+          "It could count the visitors who came by a path that avoided the bridge.",
+          "Its figures could show when the approach to the festival needed another steward.",
+          "It could show stallholders how much stock each of them had sold.",
+          "It could check the wristband total and correct any mistakes in it."
         ],
         "answer_index": 1,
         "explanation": "The final paragraph gives bridge traffic as evidence for staffing the approach."

@@ -4,7 +4,7 @@
     "title": "The Spare Ending",
     "level": "C2",
     "summary": "A short story follows an understudy whose alternative last scene changes what the company has to ask of an audience.",
-    "content_markdown": "In my first month with the theatre, I learned to distrust anything marked spare. A spare coat was the one whose sleeve came off when you took it by the shoulder. Spare keys opened a cupboard that had been replaced the year before. When I was asked to carry a copy of the spare ending to the last rehearsal, I tucked it under my arm without reading it. I thought it was one of those things people wanted to know they had, like a torch behind a radiator.\n\nThe play concerned two sisters running a boarding house. One had bought a train ticket and kept it in the sugar bowl. In the ending we had been rehearsing, she took it out, told the other sister that she was leaving and set her cup on its saucer without a noise. The other sister said she understood. Then the lights went down. Members of the company had praised the restraint of the scene. I had never heard a saucer in a boarding house make so little noise.\n\nOur leading actor was late that afternoon, so I stood in for her. At the last line Ida, playing the sister who stayed, lifted the empty sugar bowl and asked what she was supposed to tell the lodgers. This had not happened before. I looked at the director. He was looking at the paper I had brought. That version had a short exchange in which the departing sister offered to write down what was owed for the week. I could give Ida that answer, tell her I had already made a list, or say nothing and leave as I had been taught. I said, “You could tell them I’ll be back on Thursday.” It was the first thing that occurred to me. I did not know whether it was true.\n\nWhen our leading actor arrived, both endings were still lying on the table. The director wanted to know why I had made a promise. I said I had not meant it as a promise, which sounded poor even to me. Ida said that my answer was the first one that made her want to know what her character would do next. The director asked if she meant on Thursday. She said she meant when the lights came up and she had to open the door for the lodgers. Afterwards nobody said whether the sister would come back. They talked about how long Ida needed to look at the bowl.\n\nThe opening night finally used the printed spare ending. No one spoke of Thursday. Before the lights went down, Ida took the list of the week’s payments and ran a finger down it until she reached a blank space. The person beside me moved as though he had remembered something he had agreed to do. I had expected to hear the line I had invented. Instead I heard the cup touch the saucer. It made the small, quite ordinary sound that the other ending had kept out of the room. Walking home, I tried to decide whether the company had used any of my answer at all. By the time I reached the station, I could think of three reasons why that was the wrong question.",
+    "content_markdown": "In my first month with the theatre, I learned to distrust anything marked spare. A spare coat was the one whose sleeve came off when you took it by the shoulder. Spare keys opened a cupboard that had been replaced the year before. When I was asked to carry a copy of the spare ending to the last rehearsal, I tucked it under my arm without reading it. I thought it was one of those things people wanted to know they had, like a torch behind a radiator.\n\nThe play concerned two sisters running a boarding house. One had bought a train ticket and kept it in the sugar bowl. In the ending we had been rehearsing, she took it out, told the other sister that she was leaving and set her cup on its saucer without a noise. The other sister said she understood. Then the lights went down. Members of the company had praised the restraint of the scene. I had never heard a saucer in a boarding house make so little noise.\n\nOur leading actor was late that afternoon, so I stood in for her. At the last line Ida, playing the sister who stayed, lifted the empty sugar bowl and asked what she was supposed to tell the lodgers. This had not happened before. I looked at the director. He was looking at the paper I had brought, which lay open on the prompt table. That version had a short exchange in which the departing sister offered to write down what was owed for the week. I could give Ida that answer, tell her I had already made a list, or say nothing and leave as I had been taught. I said, “You could tell them I’ll be back on Thursday.” It was the first thing that occurred to me. I did not know whether it was true.\n\nWhen our leading actor arrived, both endings were still lying on the table. The director wanted to know why I had made a promise. I said I had not meant it as a promise, which sounded poor even to me. Ida said that my answer was the first one that made her want to know what her character would do next. The director asked if she meant on Thursday. She said she meant when the lights came up and she had to open the door for the lodgers. Afterwards nobody said whether the sister would come back. They talked about how long Ida needed to look at the bowl.\n\nThe opening night finally used the printed spare ending. No one spoke of Thursday. Before the lights went down, Ida took the list of the week’s payments and ran a finger down it until she reached a blank space. The person beside me moved as though he had remembered something he had agreed to do. I had expected to hear the line I had invented. Instead I heard the cup touch the saucer. It made the small, quite ordinary sound that the other ending had kept out of the room. Walking home, I tried to decide whether the company had used any of my answer at all. By the time I reached the station, I could think of three reasons why that was the wrong question.",
     "category": "Fiction",
     "theme": "rehearsal and a disputed ending",
     "tone": "lavender",
@@ -12,7 +12,7 @@
     "is_hot": false,
     "metadata": {
       "genre": "short story",
-      "word_count": 540
+      "word_count": 547
     },
     "questions": [
       {
@@ -21,10 +21,10 @@
         "skill": "reading.main_idea",
         "prompt": "What connection between the rehearsal and the final performance is best supported?",
         "options": [
-          "Both end with a promise that the departing sister will return on Thursday.",
-          "Both remove the routine details and keep the stage entirely silent.",
-          "Both reveal that the sugar bowl held the week’s payments rather than a ticket.",
-          "Both draw attention to the sister who stays and what she still has to do, though the promise to return is omitted on opening night."
+          "Both end with a promise that the departing sister will come back to the boarding house on Thursday.",
+          "Both remove the routine details of the house and keep the stage entirely silent until the lights go down.",
+          "Both reveal that the sugar bowl had held the week’s payments rather than a train ticket.",
+          "Both turn attention to the sister who stays and to what she still has to deal with."
         ],
         "answer_index": 3,
         "explanation": "Ida says the rehearsal made her consider what she must do when the lodgers arrive. The opening-night scene focuses on her response to the payments list without including the improvised promise."
@@ -35,10 +35,10 @@
         "skill": "reading.detail",
         "prompt": "Which action belongs to the ending the company had originally rehearsed?",
         "options": [
-          "The sister who stays asks what to tell the lodgers.",
-          "The sister who stays studies a list of weekly payments.",
-          "The departing sister says she will be back on Thursday.",
-          "The departing sister sets her cup down quietly after announcing her departure."
+          "The sister who stays asks what she is to tell the lodgers.",
+          "The sister who stays studies a list of the week’s payments.",
+          "The departing sister says that she will be back on Thursday.",
+          "The departing sister puts down her cup without a sound."
         ],
         "answer_index": 3,
         "explanation": "Paragraph 2 describes the quiet cup and saucer in the rehearsed ending. The other actions emerge later."
@@ -50,8 +50,8 @@
         "prompt": "What does Ida mean when she says she wants to know what her character will do next?",
         "options": [
           "She wants the writer to explain whether everyone will be present on Thursday.",
-          "She is asking the company to go back to the original ending.",
-          "She is thinking about the immediate work her character still faces at the boarding house.",
+          "She is asking the company to go back to the ending they had first rehearsed.",
+          "She is thinking of what her character must face at the door when the lights come up.",
           "She wants the director to say which actress will play the departing sister."
         ],
         "answer_index": 2,
@@ -63,10 +63,10 @@
         "skill": "reading.vocabulary",
         "prompt": "What is the point of comparing the extra ending to “a torch behind a radiator”?",
         "options": [
-          "The understudy thinks the paper could be destroyed accidentally.",
-          "The company often performs without the stage lights it needs.",
-          "The understudy assumes its presence is reassuring but that nobody expects to use it.",
-          "The understudy wants to keep the alternative ready for use on opening night."
+          "The narrator thinks that the paper could easily be destroyed by accident.",
+          "The company often has to perform without the stage lights that it needs.",
+          "The narrator assumes that it reassures people but will never be needed.",
+          "The narrator wants to keep the alternative ready for use on opening night."
         ],
         "answer_index": 2,
         "explanation": "The narrator carries the paper unread and expects it to remain an unused backup."
@@ -75,9 +75,9 @@
         "id": "q5",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The audience member who moves beside the narrator explains what he was reminded of.",
+        "prompt": "The director had written the spare ending himself.",
         "answer": "not_given",
-        "explanation": "The narrator compares his movement to remembering a responsibility, but the man does not say why he moved."
+        "explanation": "The director looks at the paper and discusses both endings, but nobody is named as the author of the spare one."
       },
       {
         "id": "q6",

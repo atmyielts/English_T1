@@ -22,7 +22,7 @@
         "prompt": "What principle about invitations does the essay develop?",
         "options": [
           "Personal service should be restricted to people who have already decided to buy.",
-          "An offer is easier to decline when its arrangement lets people leave without a public refusal.",
+          "An offer is freer when its arrangement lets people leave without having to refuse it in public.",
           "Shop owners have greater obligations to current customers than to people who accept samples.",
           "Sales figures should determine where people can collect their samples."
         ],
@@ -33,7 +33,7 @@
         "id": "q2",
         "type": "mcq",
         "skill": "reading.detail",
-        "prompt": "Why are the first arrangement’s changed sales figures inconclusive?",
+        "prompt": "Why do the higher sales tell the owner so little on their own?",
         "options": [
           "Nobody kept a count of people who walked into the shop.",
           "The owner changed the price at the same time she moved the tray.",
@@ -63,10 +63,10 @@
         "skill": "reading.vocabulary",
         "prompt": "What does ‘performance’ mean in the third paragraph?",
         "options": [
-          "A noticeable social act a person may feel obliged to carry out",
-          "A planned demonstration of how different teas are made",
-          "A shop’s ability to sell successfully over a period",
-          "An employee’s fulfilment of a stated service requirement"
+          "A visible social act that a person may feel obliged to carry out",
+          "A planned demonstration of how the different teas are prepared",
+          "A shop’s ability to go on selling successfully over a long period",
+          "An employee’s fulfilment of what a job officially requires"
         ],
         "answer_index": 0,
         "explanation": "To leave, a person may feel forced to explain or enact refusal in front of others. The visibility and social burden motivate the word."

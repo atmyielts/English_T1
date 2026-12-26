@@ -22,7 +22,7 @@
         "prompt": "What is unusual about this game?",
         "options": [
           "A player can stop the game by hiding the boat.",
-          "The group tries to finish together rather than beat another player.",
+          "The players work together to finish.",
           "Players have to carry bowls across a room.",
           "The last person to take a card is the winner."
         ],
@@ -51,7 +51,7 @@
         "options": [
           "Move the boat one circle back.",
           "Show all the cards to the group.",
-          "Ask the same player for another clue.",
+          "Give the same player thirty more seconds for a new clue.",
           "Put the card under the bag and keep the boat in place."
         ],
         "answer_index": 3,
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The instructions give a maximum number of players.",
+        "prompt": "Up to six people can play the game.",
         "answer": "not_given",
         "explanation": "They describe turns and materials, but no limit on the size of the group."
       },

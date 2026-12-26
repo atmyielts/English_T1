@@ -1,0 +1,136 @@
+{
+  "item": {
+    "slug": "c2-the-camera-that-stayed",
+    "title": "The Camera That Stayed",
+    "level": "C2",
+    "summary": "A critic admires a patient documentary about a railway signalman and distrusts its idea of honesty.",
+    "content_markdown": "*The film reviewed here is imaginary, and so are its director and its signalman.*\n\nThere is a shot in *The Last Winter at Orsa Junction* that lasts for six minutes and forty seconds, during which a man eats an egg. He is Tore, a signalman, and the box in which he has worked for thirty-eight years will be shut in the spring, when a computer two hundred kilometres away takes over the points. He peels the egg over a sheet of newspaper. A bell rings; he wipes his fingers, pulls a lever, writes a time in a book, sits down again and looks for the salt. A goods train goes by, and the egg trembles. By the end of it I knew more about the man’s working life than a page of commentary could have told me, and two people behind me had left.\n\nThe director, Ingrid Vael, spent four months in that box with one camera, no crew and, she has said in interviews, no plan. There is no narrator. No music tells us when to be sorry. Vael’s declared principle is that she does not interfere. She puts the camera down, and what happens in front of it happens. The film has been praised for this almost everywhere as an act of humility. I think that it is a very fine film, and that the principle is nonsense, and that the film knows it.\n\nConsider the telephone call. In February, late in the evening, Tore’s daughter rings. We hear his half of it. She has evidently been offered work abroad and is evidently asking whether she ought to stay near him, now that he will be at home all day. He tells her that he has plans. He mentions a boat. He is cheerful for some three minutes, puts the receiver down, and remains with his hand on it while a signal lamp changes from red to green behind his head. Then, for about a second, he looks directly into the lens.\n\nIt is an extraordinary look, neither reproachful nor embarrassed. It says that there were three people on that call. If the camera did not interfere, whom was he being cheerful for? He may have lied to his daughter because he loves her, or because a stranger was recording how a father behaves; very likely he could not have told you. Somebody who sits in the corner of a small room for four months is not absent. She is the most unusual thing that has happened there since the war. And the second in question might easily have been cut. A director who truly believed in her own invisibility would have cut it, for it is the one moment that gives her away. Vael has kept it, and by keeping it she has told the truth about her method more plainly than she does in her interviews.\n\nI dwell on this because the modesty of such films can be a way of avoiding questions. “I only watched” sounds like the opposite of vanity. But three or four hundred hours of watching have been reduced here to ninety-four minutes, and it was not the winter that did the reducing. Somebody decided that we should see the egg and the telephone. Somebody else, or the same person on a different evening, decided that we need not see the union official who, according to the closing credits, visited the box five times. What did he want? Was there a dispute? A film with a narrator would have been forced to mention him, if only to be rude about him. This one lets him pass in silence, and silence, in a film as quiet as this, is easily mistaken for there having been nothing to say.\n\nNone of that spoils the last quarter of an hour, which I should be sorry to describe too fully. The levers are disconnected by two polite young men who have brought cake. Tore shows one of them a trick for closing the stove. Afterwards he goes on writing in his book the times of the trains he can hear and no longer has anything to do with, and he is, we notice, still accurate to the minute. The camera does not move closer. For once I was grateful for the principle, whatever I may think of it as philosophy. Restraint is a choice like any other, and here it is the right one.\n\nSee it in a cinema if you can, where you are not able to pause it and find out whether you have any messages. It asks for an amount of patience that it does not always repay. When it does, it does so with interest. But stay for the credits, and read them as you would read the small print.",
+    "category": "Culture",
+    "theme": "what a documentary leaves out",
+    "tone": "lavender",
+    "read_time_minutes": 5,
+    "is_hot": false,
+    "metadata": {
+      "genre": "film review",
+      "word_count": 798
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the critic’s overall judgement?",
+        "options": [
+          "The film is too slow to succeed, although its subject deserves attention.",
+          "The film is excellent, but not for the reason its director gives.",
+          "The film is honest in its method but tells us too little about its subject.",
+          "The film is admirable because the director has kept herself out of it."
+        ],
+        "answer_index": 1,
+        "explanation": "The critic calls it “a very fine film” and the principle of non-interference “nonsense”, adding that “the film knows it”."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is the effect of the remark that “two people behind me had left”?",
+        "options": [
+          "It shows that the critic had been distracted during the scene.",
+          "It suggests that the film had been shown to the wrong audience.",
+          "It proves that the scene fails to say anything about Tore’s work.",
+          "It admits that what the critic found rewarding others found dull."
+        ],
+        "answer_index": 3,
+        "explanation": "The critic learned a great deal from the long shot, but honestly notes that it did not hold everybody."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the look into the lens matter so much to the critic?",
+        "options": [
+          "It reveals that Tore was aware of being watched during the call.",
+          "It shows that Tore regretted having agreed to be in the film.",
+          "It is the only time that the audience sees his face clearly.",
+          "It suggests that he had been told what to say to his daughter."
+        ],
+        "answer_index": 0,
+        "explanation": "The look “says that there were three people on that call”, so the camera cannot have been a mere absence."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the critic conclude from the fact that the look was not cut?",
+        "options": [
+          "The director had failed to notice it when she was editing the film.",
+          "The director wanted to show how poor the signalman’s acting was.",
+          "The finished film is more honest about her role than her own statements are.",
+          "The director had changed her mind about including the telephone call."
+        ],
+        "answer_index": 2,
+        "explanation": "“By keeping it she has told the truth about her method more plainly than she does in her interviews.”"
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What is the point of saying that “it was not the winter that did the reducing”?",
+        "options": [
+          "The bad weather had made filming more difficult than expected.",
+          "The film would have been better if it had covered the whole year.",
+          "The hours of film had been shortened by someone other than Vael.",
+          "A person chose what to show, although the film hides the fact."
+        ],
+        "answer_index": 3,
+        "explanation": "Hundreds of hours became ninety-four minutes through somebody’s decisions, which “I only watched” conceals."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the critic bring up the union official?",
+        "options": [
+          "To argue that Tore had been treated badly by the railway company over the years",
+          "To give an example of something possibly important that was left out",
+          "To show that the film’s closing credits contain a number of errors",
+          "To suggest that the director was afraid of saying what she thought"
+        ],
+        "answer_index": 1,
+        "explanation": "He came five times, but the film never mentions him; its quiet manner makes the omission hard to notice."
+      },
+      {
+        "id": "q7",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is meant by the advice to read the credits “as you would read the small print”?",
+        "options": [
+          "They may reveal what the rest of the film does not say openly.",
+          "They contain legal information that the audience ought to know.",
+          "They pass so quickly that it is difficult to read all of them.",
+          "They give the names of people whose work is usually ignored."
+        ],
+        "answer_index": 0,
+        "explanation": "It was in the credits that the critic discovered the visits of the union official."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "The critic approves of the way in which the closing scenes were filmed.",
+        "answer": "true",
+        "explanation": "For the last part the critic was “grateful for the principle” and calls the restraint “the right” choice.",
+        "variant": "yes_no"
+      },
+      {
+        "id": "q9",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Tore’s daughter accepted the job that she had been offered abroad.",
+        "answer": "not_given",
+        "explanation": "We hear only her father’s half of the call, and the review does not say what she decided."
+      }
+    ]
+  },
+  "children": []
+}

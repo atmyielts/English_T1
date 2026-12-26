@@ -21,7 +21,7 @@
         "skill": "reading.main_idea",
         "prompt": "Who is this card most useful for?",
         "options": [
-          "Someone opening the front desk",
+          "Someone working at the front desk until one",
           "A customer buying a mixer",
           "A volunteer making lunch for a small group",
           "A farmer growing potatoes"
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "Why should one bowl stay off the long table?",
         "options": [
-          "It is for a volunteer who cannot come to the table until one.",
+          "It is for the volunteer at the front desk.",
           "It has to cool before anyone eats it.",
           "It is the only bowl without potatoes.",
-          "The cook is keeping it for the next day."
+          "The cook wants to try it with beans the next week."
         ],
         "answer_index": 0,
         "explanation": "The card asks the cook to keep a bowl for the person who is still working at the front desk."

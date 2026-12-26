@@ -20,10 +20,10 @@
         "skill": "reading.main_idea",
         "prompt": "Which statement best summarises the writer's opinion?",
         "options": [
-          "Talent is the only real explanation for success with languages.",
-          "Circumstances and consistent habits matter far more than natural talent.",
-          "Adults cannot learn languages as well as children.",
-          "Language classrooms are the best place to become a polyglot."
+          "Talent explains why some people succeed and others give up in the end.",
+          "Circumstances and consistent habits matter far more than talent.",
+          "Adults cannot expect to learn languages as well as children do.",
+          "Classrooms offer the best conditions for learning several languages."
         ],
         "answer_index": 1,
         "explanation": "The writer says the striking thing \"is their circumstances and, above all, their habits\" and ends: \"Habits decide who finishes the race.\""
@@ -33,12 +33,12 @@
         "skill": "reading.inference",
         "prompt": "What does the writer mean by saying the talent explanation \"lets the rest of us off the hook\"?",
         "options": [
-          "It frees less successful learners from responsibility for their own progress.",
-          "It helps teachers to plan better lessons.",
-          "It makes gifted students feel guilty.",
-          "It encourages everyone to study harder."
+          "It allows teachers to plan lessons around the strongest students.",
+          "It makes gifted students feel guilty about their easy progress.",
+          "It persuades ordinary learners that a little more effort would be enough.",
+          "It frees less successful learners from blame for their own progress."
         ],
-        "answer_index": 0,
+        "answer_index": 3,
         "explanation": "If success is just \"talent\", others need not examine their own effort or habits; that is why the writer calls it \"convenient\"."
       },
       {
@@ -46,10 +46,10 @@
         "skill": "reading.detail",
         "prompt": "Why does the writer describe the girl from Tashkent?",
         "options": [
-          "To prove that she is unusually gifted",
-          "To show that she learned three languages mainly through classroom study",
-          "To show that her environment gave her thousands of hours of contact with each language",
-          "To criticise schools in Tashkent"
+          "To prove that she had an unusual gift for imitating other accents",
+          "To show that classroom study had prepared her to use three languages",
+          "To show that her rich contact with languages came from her environment",
+          "To suggest that children should learn one language at a time"
         ],
         "answer_index": 2,
         "explanation": "\"She simply had thousands of hours of meaningful contact with each of them... Talent did not create those hours; her environment did.\""
@@ -59,10 +59,10 @@
         "skill": "reading.vocabulary",
         "prompt": "\"Accepting that mistakes are the price of admission\" means accepting that mistakes are:",
         "options": [
-          "Something learners should pay a teacher to correct",
+          "Something that learners should pay a good teacher to correct",
           "An unavoidable part of taking part and making progress",
-          "A sign that a learner should give up",
-          "Too expensive for most learners"
+          "A sign that the learner has started at too high a level",
+          "A cost that most learners cannot afford for very long"
         ],
         "answer_index": 1,
         "explanation": "The \"price of admission\" is what you must pay to enter; here, mistakes are what you must accept in order to speak and improve."
@@ -72,10 +72,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the writer think the talent myth is harmful?",
         "options": [
-          "It makes successful learners lazy.",
-          "It causes teachers to spend too much time on weaker students.",
-          "It can make learners give up early, which then seems to prove the myth right.",
-          "It makes language courses more expensive."
+          "It makes successful learners careless about practising every day.",
+          "It leads teachers to give too much attention to weaker students.",
+          "It can make learners give up, which then seems to prove it right.",
+          "It encourages people to start courses that are too hard for them."
         ],
         "answer_index": 2,
         "explanation": "\"A learner who decides early that she is 'bad at languages' gives up at the first difficulty, and her failure then seems to confirm the diagnosis.\""

@@ -1,0 +1,123 @@
+{
+  "item": {
+    "slug": "a1-three-breakfasts",
+    "title": "Three Breakfasts",
+    "level": "A1",
+    "summary": "People from Japan, Turkey and Uzbekistan say what they eat in the morning.",
+    "content_markdown": "We asked three people one question: what do you eat in the morning?\n\n**Yuki, Japan.** On weekdays I only have toast. But on Sundays my father makes a real Japanese breakfast: rice, fish and hot soup. We don’t use spoons for the soup. We drink it from small bowls!\n\n**Emre, Turkey.** Breakfast is my favourite meal. We have bread, white cheese, tomatoes, eggs and black olives. At weekends we sit at the table for two hours and drink many glasses of tea. Coffee comes later. Our word for breakfast, *kahvaltı*, means “before coffee”.\n\n**Zarina, Uzbekistan.** I leave home at seven, so I eat fast. I have warm bread with cream, and green tea. In autumn I eat grapes with my bread. My friend from London says it’s strange, but then she always takes more!",
+    "category": "Food",
+    "theme": "breakfast in three countries",
+    "tone": "sand",
+    "read_time_minutes": 2,
+    "is_hot": false,
+    "metadata": {
+      "genre": "short interviews",
+      "word_count": 134
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What do the three people talk about?",
+        "options": [
+          "Their first meal of the day",
+          "Their favourite restaurants",
+          "Food for a birthday party",
+          "Food they cook for friends"
+        ],
+        "answer_index": 0,
+        "explanation": "They all answer the question, “What do you eat in the morning?”"
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "How does Yuki’s family eat the soup?",
+        "options": [
+          "They eat it with big spoons.",
+          "They put toast in it.",
+          "They drink it from small bowls.",
+          "They have it with olives."
+        ],
+        "answer_index": 2,
+        "explanation": "Yuki says, “We don’t use spoons for the soup. We drink it from small bowls!”"
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "When does Emre’s family usually drink coffee?",
+        "options": [
+          "Before breakfast",
+          "With their eggs",
+          "Early in the morning",
+          "After breakfast"
+        ],
+        "answer_index": 3,
+        "explanation": "They drink tea at breakfast, and “coffee comes later”."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does Zarina’s friend think about bread with grapes?",
+        "options": [
+          "She never eats it.",
+          "She likes it.",
+          "She wants more cream.",
+          "She makes it in London."
+        ],
+        "answer_index": 1,
+        "explanation": "She says it is strange, but she always takes more."
+      },
+      {
+        "id": "q5",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Yuki eats rice and fish every morning.",
+        "answer": "false",
+        "explanation": "On weekdays Yuki only has toast. The rice and fish are for Sundays."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Emre’s family has a long breakfast at weekends.",
+        "answer": "true",
+        "explanation": "They sit at the table for two hours."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Zarina makes the bread at home.",
+        "answer": "not_given",
+        "explanation": "She says the bread is warm, but not who makes it."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Emre eats ___ olives. Zarina drinks ___ tea.",
+        "answers": [
+          [
+            "black"
+          ],
+          [
+            "green"
+          ]
+        ],
+        "word_bank": [
+          "green",
+          "white",
+          "black",
+          "small"
+        ],
+        "explanation": "Emre names black olives, and Zarina has green tea."
+      }
+    ]
+  },
+  "children": []
+}

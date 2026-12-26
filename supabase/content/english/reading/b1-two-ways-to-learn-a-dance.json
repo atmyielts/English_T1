@@ -22,7 +22,7 @@
         "prompt": "What does the writer mainly learn?",
         "options": [
           "How to give a class without using sound",
-          "Why knowing a step and taking a cue from a partner are separate skills",
+          "Why dancing with a partner needs a separate skill",
           "Why dancers should always stay in two rows",
           "How to choose the easiest partner in a large class"
         ],
@@ -51,8 +51,8 @@
         "options": [
           "The turn is only allowed in pairs.",
           "She wants people to face the exit.",
-          "The four steps are easier when nobody sees her.",
-          "People in back cannot see her feet properly in the rows."
+          "The dancers make fewer mistakes when they cannot see her.",
+          "People at the back cannot see her feet in the rows."
         ],
         "answer_index": 3,
         "explanation": "She changes the arrangement after noticing that dancers in the back cannot see the movements of her feet."
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The passage names the music used at the first meeting.",
+        "prompt": "The class danced to piano music at the first meeting.",
         "answer": "not_given",
         "explanation": "It explains the steps and signals without identifying music."
       },

@@ -1,0 +1,135 @@
+{
+  "item": {
+    "slug": "c2-a-word-with-no-speakers",
+    "title": "A Word with No Speakers",
+    "level": "C2",
+    "summary": "A dictionary editor on invented words, dying words and the letters she gets about both.",
+    "content_markdown": "*Harriet Osgood has edited dictionaries for thirty-four years. She answers questions as she must answer them at work, by first asking what you mean. (She is an invented editor. The two false entries she talks about were real.)*\n\n**How does a word get into the dictionary?**\n\nPeople use it. That’s the disappointing answer. They imagine a committee with a hammer. What we have is evidence, an enormous heap of printed and spoken English, and we look for a word that turns up in different places, over some length of time, written by people who don’t know one another and who don’t stop to explain it. The last part is the best sign. When a newspaper no longer puts a word in inverted commas, it has moved in and unpacked.\n\n**Has a word ever got in without being used by anybody?**\n\nOh, yes. In 1934 a very great American dictionary, Webster’s Second, came out with an entry for “dord”. It was a noun, from physics and chemistry, and it meant density. Nobody had ever said it. A slip of paper had been sent in to say that the letter D, capital or small, could be an abbreviation for density. “D or d.” Somebody closed up the spaces, and the slip was put in the wrong pile, the pile for words. After that it was treated with the greatest respect. It was given a pronunciation.\n\n**How was it discovered?**\n\nAn editor noticed, in 1939, that it had no etymology. Everything comes from somewhere, and this came from nowhere. What I like is that the mistake was spotted by a gap. If some helpful person had filled in “origin unknown”, I dare say we’d have it still. And even then it went on being printed for years, because correcting a plate is a nuisance and nobody was writing in to complain. Who would? You would have to look it up first.\n\n**Some false entries are put in deliberately, aren’t they?**\n\nThey’re traps. If you’ve spent millions on a dictionary you would like to know when somebody has copied it, so you plant a word that exists nowhere else and wait to see whether it comes up in someone else’s garden. The *New Oxford American Dictionary* had “esquivalience”, the wilful avoidance of one’s official responsibilities. It was exposed in 2005. And you’ll have seen the difficulty already.\n\n**It’s a useful word.**\n\nIt’s a terribly useful word! People began to use it, half as a joke, and a joke is a perfectly respectable way for a word to be born. So there’s an editor somewhere who made up a word in order to prove that it wasn’t one, and I am obliged to keep an eye on it. If it goes on turning up, without the wink, then one morning it will be English, and the only false thing about it will be its birth certificate.\n\n**What about the other end? When does a word die?**\n\nWe never sign the certificate. We have labels, “dated”, “archaic”, and I have sat in a room for forty minutes while grown men and women discussed which of the two a certain sort of hat should have. But I won’t say dead. All I can report is that nobody has been heard using it lately, which is also true of several of my relations. A word needs only one reader to be got out of bed.\n\n**Do you ever remove words?**\n\nIn print, constantly, because paper has edges. For every word that came in, something had to be let go, and we let it go quietly, on the understanding that no one would notice. There was a public fuss some years ago when a children’s dictionary dropped a number of words for plants and birds. I had great sympathy with the people who were upset. I thought, though, that they were writing to the wrong address. The word had been taken out because the children weren’t meeting it. If you want the word back, you must take the child to the bird.\n\n**You must receive a good deal of angry post.**\n\nIt comes in two sorts. One sort says that we have let in something vulgar and that the language is finished. They’ve been writing that letter since there were dictionaries, and I find it rather steadying. The other sort breaks my heart a little. They want permission. They’ve used a word all their lives, their mother used it, and somebody at the office has told them that it isn’t a real word because it isn’t in the book.\n\n**What do you say to them?**\n\nI ask them to write down who else says it, and where, and to send me a sentence. That is usually a surprise to them. They had thought that I was the one with the evidence.",
+    "category": "Language",
+    "theme": "how words enter and leave a dictionary",
+    "tone": "mint",
+    "read_time_minutes": 5,
+    "is_hot": false,
+    "metadata": {
+      "genre": "interview",
+      "word_count": 802
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What view of dictionaries emerges from the interview?",
+        "options": [
+          "They protect a language from changes that its speakers would come to regret.",
+          "They record what speakers do and have no power to make a word real.",
+          "They are less reliable than the public has generally been led to believe.",
+          "They ought to be made by the public and not by professional editors."
+        ],
+        "answer_index": 1,
+        "explanation": "Osgood relies on evidence of use, and tells people who want “permission” that they themselves can supply it."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does she mean when she says that a word “has moved in and unpacked”?",
+        "options": [
+          "It has been given more than one meaning.",
+          "It has been borrowed from another language.",
+          "It is used as if everyone already knows it.",
+          "It has replaced a word with the same meaning."
+        ],
+        "answer_index": 2,
+        "explanation": "The sign is that writers no longer explain the word or put it in inverted commas; it is at home."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does she say of “dord”, “It was given a pronunciation”?",
+        "options": [
+          "To explain how the mistake was finally brought to light",
+          "To show that scientists had started to use it in lectures",
+          "To point out that the editors had consulted an expert",
+          "To show how thoroughly a mistake can be made to look correct"
+        ],
+        "answer_index": 3,
+        "explanation": "The entry was “treated with the greatest respect”: a word nobody had said was told how it should be said."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does she suggest would have happened if someone had written “origin unknown”?",
+        "options": [
+          "The mistake might never have been noticed at all.",
+          "Scholars would have tried to trace the word’s history.",
+          "Readers would have written in with their own suggestions.",
+          "The entry would have been removed from the next printing."
+        ],
+        "answer_index": 0,
+        "explanation": "The missing etymology was what caught an editor’s eye: “the mistake was spotted by a gap”."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is ironic about “esquivalience”?",
+        "options": [
+          "It was copied by the very people it had been designed to catch.",
+          "It describes what its own inventor had been accused of doing.",
+          "It was meant to be a false word but may end up as a real one.",
+          "It is used most often by those who do not know what it means."
+        ],
+        "answer_index": 2,
+        "explanation": "An editor “made up a word in order to prove that it wasn’t one”, and people have begun to use it."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does she think of those who protested about the children’s dictionary?",
+        "options": [
+          "Their feelings were right, but the dictionary was not the cause.",
+          "They were more interested in birds than in children’s reading.",
+          "Their protest succeeded because it had been made so publicly.",
+          "They had not taken the trouble to look at the book themselves."
+        ],
+        "answer_index": 0,
+        "explanation": "She had “great sympathy” but felt “they were writing to the wrong address”: the children were no longer meeting the birds."
+      },
+      {
+        "id": "q7",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does she find the first sort of angry letter “rather steadying”?",
+        "options": [
+          "It usually contains evidence that she is able to use.",
+          "It shows that people still care about good manners.",
+          "It is less common now than when she began her work.",
+          "It has always been written and the language has survived."
+        ],
+        "answer_index": 3,
+        "explanation": "People have been announcing the end of the language “since there were dictionaries”, so the complaint is reassuringly familiar."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The false entry “dord” disappeared from the dictionary as soon as the mistake had been found.",
+        "answer": "false",
+        "explanation": "“Even then it went on being printed for years.”"
+      },
+      {
+        "id": "q9",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Osgood has invented a trap word for one of her own dictionaries.",
+        "answer": "not_given",
+        "explanation": "She explains why such words are planted, but does not say whether she has ever planted one."
+      }
+    ]
+  },
+  "children": []
+}

@@ -4,7 +4,7 @@
     "title": "The Cost of a False Alarm",
     "level": "C2",
     "summary": "An essay asks how to judge a warning that changes the circumstances in which its accuracy is later measured.",
-    "content_markdown": "The last line of the Harbour Street committee’s annual report congratulates its stewards on the reduction in trouble beside the lower arch. It is followed by a footnote counting six occasions on which the stewards closed the riverside path and no one got wet. At the next meeting a member called those closures false alarms. He proposed keeping the warning in place but making it harder to trigger. The proposal was sensible enough to deserve a better argument than his count.\n\nWhether the path would flood and whether people would be on it were separate questions. In three of the six cases, water did spread over the stones after the path closed. Nobody got wet because the stewards had sent the afternoon walkers up the next street. If a warning is supposed to prevent people coming into contact with water, the absence of wet shoes can look much the same after a useful closure as it does after an unnecessary one. The warning has changed the circumstances in which its apparent accuracy is measured.\n\nThe other three closures cannot be defended by that argument. Water never reached the path. In one case the gauge was overdue for inspection, and its rising readings turned out to be a result of a fault. In another, a rise that looked likely at noon slowed by the time it passed the station upstream. The steward who acted at noon had the earlier report, not the later one. Those two closures both stopped walkers for no immediate benefit, but they do not point to the same repair. One gives a reason to maintain the instrument. The other gives a reason to ask whether the best information available in the moment justified acting.\n\nThere is a cost to putting up a barrier, even one that works. The higher route adds ten minutes for somebody walking home with shopping and considerably more for somebody who has to find a crossing with a dropped kerb. A resident who has made that journey three times can reasonably ask how much extra evidence was needed before the steward closed the arch. To defend a particular decision, the committee should be able to say why the information at the time was good enough to justify that cost. Pointing to a later photograph of a dry path will rarely settle the matter; nor will saying that it is always better to be careful.\n\nThe committee’s next report divided the footnote into three columns. One recorded what the stewards knew, one what happened to the water and one what the detour required of the people using it. The columns made little difference to the total number of closures. They made a considerable difference to the discussion that followed. A useful warning could be recognised without making all the other warnings respectable by association. An unnecessary one could become a reason to improve the gauge or to rethink when it was reasonable to ask people to walk another way. A review worth having begins when such choices remain open.",
+    "content_markdown": "The last line of the Harbour Street committee’s annual report congratulates its stewards on the reduction in trouble beside the lower arch. It is followed by a footnote counting six occasions on which the stewards closed the riverside path and no one got wet. At the next meeting a member called those closures false alarms. He proposed keeping the warning in place but making it harder to trigger. The proposal was sensible enough to deserve a better argument than his count.\n\nWhether the path would flood and whether people would be on it were separate questions. In three of the six cases, water did spread over the stones after the path closed. Nobody got wet because the stewards had sent the afternoon walkers up the next street. If a warning is supposed to prevent people coming into contact with water, the absence of wet shoes can look much the same after a useful closure as it does after an unnecessary one. The warning has changed the circumstances in which its apparent accuracy is measured.\n\nThe other three closures cannot be defended by that argument. Water never reached the path. In one case the gauge was overdue for inspection, and its rising readings turned out to be a result of a fault. In another, a rise that looked likely at noon slowed by the time it passed the station upstream. The steward who acted at noon had the earlier report, not the later one. The log entry for the third was too short to judge. The first two closures both stopped walkers for no immediate benefit, but they do not point to the same repair. One gives a reason to maintain the instrument. The other gives a reason to ask whether the best information available in the moment justified acting.\n\nThere is a cost to putting up a barrier, even one that works. The higher route adds ten minutes for somebody walking home with shopping and considerably more for somebody who has to find a crossing with a dropped kerb. A resident who has made that journey three times can reasonably ask how much extra evidence was needed before the steward closed the arch. To defend a particular decision, the committee should be able to say why the information at the time was good enough to justify that cost. Pointing to a later photograph of a dry path will rarely settle the matter; nor will saying that it is always better to be careful.\n\nThe committee’s next report divided the footnote into three columns. One recorded what the stewards knew, one what happened to the water and one what the detour required of the people using it. The columns made little difference to the total number of closures. They made a considerable difference to the discussion that followed. A useful warning could be recognised without making all the other warnings respectable by association. An unnecessary one could become a reason to improve the gauge or to rethink when it was reasonable to ask people to walk another way. A review worth having begins when such choices remain open.",
     "category": "Society",
     "theme": "how warnings should be assessed",
     "tone": "lime",
@@ -12,7 +12,7 @@
     "is_hot": false,
     "metadata": {
       "genre": "argumentative essay",
-      "word_count": 505
+      "word_count": 517
     },
     "questions": [
       {
@@ -21,9 +21,9 @@
         "skill": "reading.main_idea",
         "prompt": "Which claim best expresses the essay’s argument?",
         "options": [
-          "Closure records should be used only to investigate the condition of equipment.",
+          "Records of closures should be used to investigate the condition of the equipment and nothing else.",
           "When a precaution can be defended in one case, all apparently similar decisions should be treated as reasonable.",
-          "Reviewing a warning requires separating the evidence at the time, the event that followed and the burden of the response.",
+          "A warning should be judged by what was known at the time, what followed and what it cost people.",
           "A decision to issue a warning can be judged by its later outcome alone, provided the outcome is measured reliably."
         ],
         "answer_index": 2,
@@ -35,10 +35,10 @@
         "skill": "reading.detail",
         "prompt": "What happened in three of the six cases mentioned in the first report?",
         "options": [
-          "Water covered part of the path after stewards sent walkers away.",
-          "The upstream station failed to send a report.",
-          "Residents stayed on the path after the arch closed.",
-          "The gauge was found to be overdue for inspection."
+          "Water covered part of the path after walkers had been sent away.",
+          "The station upstream failed to send its report to the stewards.",
+          "Residents went on using the path after the arch had been closed.",
+          "The gauge was found to be overdue for its regular inspection."
         ],
         "answer_index": 0,
         "explanation": "Paragraph 2 says three closures were followed by water spreading over the stones. There were no walkers there because the path had been closed."
@@ -63,10 +63,10 @@
         "skill": "reading.vocabulary",
         "prompt": "What does “respectable by association” suggest in the last paragraph?",
         "options": [
-          "Remembered fondly by stewards who worked together",
-          "Known to residents because they happened in the same street",
-          "Treating other warnings as justified because some warnings were useful",
-          "Judged to be equally difficult to organise"
+          "Remembered fondly by the stewards who had worked together on them",
+          "Known to residents because they had all happened in the same street",
+          "Accepted as justified because other warnings had proved useful",
+          "Judged to have been equally difficult for the committee to organise"
         ],
         "answer_index": 2,
         "explanation": "Recognising a successful warning should not automatically lend credibility to the other warnings."
