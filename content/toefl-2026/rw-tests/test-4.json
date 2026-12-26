@@ -1,0 +1,944 @@
+{
+ "test": 4,
+ "complete_the_words": [
+  {
+   "slug": "t4-cw-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "chemistry",
+   "text": "Water alone cannot easily remove oil from a dirty plate. Oil and water do not mix, so the grease simply stays where it is. Soap solves this problem because each of its molecules has two different ends. One end is attracted to water, while the other is attracted to fat. When you wash a plate, many soap molecules surround each tiny drop of oil and lift it from the surface, and the moving water then carries the drops away."
+  },
+  {
+   "slug": "t4-cw-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "earth science",
+   "text": "Soil may look like simple dirt, but it is full of life. A single handful can contain billions of bacteria, along with fungi, tiny worms, and insects. They all break down dead leaves and other plant material, which releases the minerals that new plants need in order to grow. Earthworms also make small tunnels as they move, and these allow air and water to reach the roots. Without this hidden activity, most farmland would soon become poor and hard."
+  },
+  {
+   "slug": "t4-cw-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "topic": "daily life",
+   "text": "Long train trips are easier when you prepare well. Bring some food and a bottle of water, because snacks on the train often cost more. A warm sweater is useful too, since the cars can get cold at night. Try to charge your phone before you leave home, and keep your ticket in a pocket that you can reach quickly. Many travelers also take a good book, and some of them make new friends on the way."
+  },
+  {
+   "slug": "t4-cw-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "topic": "ecology",
+   "text": "The importance of a species to its ecosystem cannot always be judged by its abundance. Some relatively rare animals exert an influence far greater than their numbers would suggest, and ecologists refer to them as keystone species. When sea otters disappeared from parts of the North Pacific coast, for instance, the sea urchins they normally ate multiplied and destroyed extensive underwater forests of kelp. Fish and other creatures that had relied on the kelp for shelter then declined as well, revealing how deeply the community depended on a single predator."
+  }
+ ],
+ "read_daily_life": [
+  {
+   "slug": "t4-rdl-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "form",
+   "title": "Read a form.",
+   "heading": "Highland Sports Club: Equipment Loan Form",
+   "body": "Borrower: Otabek Rahimov\nMembership number: 4417\nItem: Two-person tent (four pegs missing)\nCollected: Friday, July 12\nDue back: Monday, July 15, before 18:00\nDeposit paid: $30 (cash)\nPurpose: [x] Personal trip   [ ] Club event\nStaff initials: R.K.\n\nNote: Equipment for club events is lent without a deposit. The deposit is returned in full if the item comes back clean and on time; $5 is kept for each day it is late. Borrowers are not charged for damage or missing parts already recorded on this form.",
+   "questions": [
+    {
+     "prompt": "Why did Otabek have to pay a deposit?",
+     "options": [
+      "He wants the tent for his own trip.",
+      "He is not a member of the club.",
+      "He borrowed a tent with missing parts.",
+      "He plans to return the tent late."
+     ],
+     "answer": "A",
+     "explanation": "Equipment for club events needs no deposit, but the box marked is 'Personal trip', so A is correct. He has a membership number (B). The missing pegs were recorded, but they are not the reason for the deposit (C), and the form gives a normal return date (D)."
+    },
+    {
+     "prompt": "Otabek returns the tent on Wednesday, July 17. It is clean but still has four pegs missing. How much of his deposit will he get back?",
+     "options": [
+      "$10",
+      "$20",
+      "$25",
+      "$30"
+     ],
+     "answer": "B",
+     "explanation": "The tent is two days late, so 2 x $5 is kept and he gets $20 (B). $25 would be right for one late day (C), and $30 only if he were on time (D). $10 (A) would mean paying for the pegs too, but they were already recorded on the form."
+    }
+   ]
+  },
+  {
+   "slug": "t4-rdl-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "web_page",
+   "title": "Read a web page.",
+   "heading": "Star Nights at the Observatory",
+   "body": "Star Nights take place every Friday and Saturday from October to March. Doors open at 8:00 p.m. and close at 8:30, because light from the entrance spoils the view for everyone inside.\n\nCloudy sky?\nWe decide by 5:00 p.m. and post the decision on this page. If we cancel, your ticket is good for any other night that season. If you simply cannot come, please pass your ticket on to a friend, as we do not give refunds.\n\nWhat to wear\nThe dome is not heated, since warm air would blur the image in the telescope. Even in October, dress as you would for a winter walk.\n\nLights\nPlease keep your phone in your pocket. We will give you a small red flashlight at the door.",
+   "questions": [
+    {
+     "prompt": "Why do the doors close at 8:30?",
+     "options": [
+      "To keep warm air inside the dome",
+      "To give staff time to check the sky",
+      "To keep the inside of the building dark",
+      "To stop visitors from leaving early"
+     ],
+     "answer": "C",
+     "explanation": "The doors close 'because light from the entrance spoils the view', so C is correct. The dome is not heated, and warm air is not wanted there (A). Staff decide about the weather by 5:00 p.m. (B), and leaving early is not mentioned (D)."
+    },
+    {
+     "prompt": "What can a visitor do if a night is canceled because of clouds?",
+     "options": [
+      "Ask for the money back",
+      "Get a cheaper ticket next time",
+      "Look for a decision after 8:00 p.m.",
+      "Come on a different date"
+     ],
+     "answer": "D",
+     "explanation": "After a cancellation 'your ticket is good for any other night that season', so D is correct. The page says 'we do not give refunds' (A) and offers no lower price (B). The decision is posted by 5:00 p.m., not in the evening (C)."
+    },
+    {
+     "prompt": "What does the page suggest about the red flashlights?",
+     "options": [
+      "They disturb the view less than phone screens do.",
+      "They can be bought at the entrance.",
+      "They help visitors to find the building.",
+      "They are used to point at the stars."
+     ],
+     "answer": "A",
+     "explanation": "Visitors must put their phones away but are given red flashlights in a place that has to stay dark, which suggests that red light causes less trouble (A). The flashlights are handed out, not sold (B), and visitors get them only after they have found the door (C). Pointing at stars is not mentioned (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t4-rdl-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "schedule",
+   "title": "Read a schedule.",
+   "heading": "School Football Cup: Saturday",
+   "body": "Please come 20 minutes before your match. Bring your own water.\nIf it rains, we will play in the sports hall.",
+   "table": {
+    "headers": [
+     "Time",
+     "Match",
+     "Place"
+    ],
+    "rows": [
+     [
+      "9:00",
+      "Lions and Eagles",
+      "Field 1"
+     ],
+     [
+      "10:30",
+      "Sharks and Tigers",
+      "Field 2"
+     ],
+     [
+      "12:00",
+      "Lunch",
+      "School yard"
+     ],
+     [
+      "13:00",
+      "Two winning teams",
+      "Field 1"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "prompt": "What time should the Tigers arrive?",
+     "options": [
+      "8:40",
+      "9:40",
+      "10:10",
+      "10:30"
+     ],
+     "answer": "C",
+     "explanation": "The Tigers play at 10:30 and teams should come 20 minutes before, so they should arrive at 10:10 (C). 8:40 is right for the Lions and the Eagles (A), 9:40 is 50 minutes before the match (B), and 10:30 is when the match starts (D)."
+    },
+    {
+     "prompt": "What will happen if it rains?",
+     "options": [
+      "The matches will start later.",
+      "The players will go home.",
+      "The lunch will be longer.",
+      "The teams will play inside."
+     ],
+     "answer": "D",
+     "explanation": "The schedule says 'If it rains, we will play in the sports hall', so the teams will play inside (D). It does not say that the times will change (A), that the players will go home (B) or that lunch will be longer (C)."
+    }
+   ]
+  },
+  {
+   "slug": "t4-rdl-lower-2",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "email",
+   "title": "Read an email.",
+   "email": {
+    "from": "Aunt Gulnora",
+    "to": "Malika",
+    "subject": "Grandfather's birthday"
+   },
+   "body": "Hi Malika,\n\nGrandfather will be 70 on Saturday! We are having a family dinner at my house at 6 p.m. It is a surprise, so please do not say anything to him.\n\nCan you come at 4 and help me make the salads? Your brother is bringing extra chairs, and Uncle Rustam will pick up the cake.\n\nDon't buy a present. We are all giving him one big gift, a new television. But please bring your guitar. He loves it when you play.\n\nSee you soon,\nAunt Gulnora",
+   "questions": [
+    {
+     "prompt": "What should Malika not do?",
+     "options": [
+      "Come to the house before 6 p.m.",
+      "Tell her grandfather about the dinner",
+      "Help her aunt with the salads",
+      "Bring her guitar to the dinner"
+     ],
+     "answer": "B",
+     "explanation": "The dinner is a surprise, and her aunt writes 'please do not say anything to him', so B is correct. Her aunt asks her to come at 4 (A), to help with the salads (C) and to bring her guitar (D)."
+    },
+    {
+     "prompt": "Who will get the cake?",
+     "options": [
+      "Uncle Rustam",
+      "Malika's brother",
+      "Aunt Gulnora",
+      "Malika"
+     ],
+     "answer": "A",
+     "explanation": "The email says 'Uncle Rustam will pick up the cake', so A is correct. Malika's brother is bringing chairs (B), and Aunt Gulnora and Malika will make the salads (C, D)."
+    },
+    {
+     "prompt": "Why should Malika bring her guitar?",
+     "options": [
+      "It is a present for her grandfather.",
+      "Her brother wants to play it.",
+      "Her grandfather likes her music.",
+      "Her aunt wants to learn a song."
+     ],
+     "answer": "C",
+     "explanation": "Aunt Gulnora writes 'He loves it when you play', so C is correct. The present is a television (A). The email does not say that her brother or her aunt wants to use the guitar (B, D)."
+    }
+   ]
+  },
+  {
+   "slug": "t4-rdl-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "social_post",
+   "title": "Read a social media post.",
+   "heading": "Zarina, Saturday 11:52",
+   "body": "Twelve weeks ago I couldn't run for a bus. This morning I finished my first 10K.\n\nFull disclosure: I was overtaken by a man dressed as a teapot and, near the end, by the same teapot again, because he had gone back to look for his lid. My time was nothing to write home about. I don't care. I've already signed up for October.\n\nThank you to the lady at kilometer eight who was handing out orange slices and shouting \"It's all downhill from here!\" It was not. It was very much uphill. But I believed you for four whole minutes, and that was enough.",
+   "questions": [
+    {
+     "prompt": "What does Zarina mean when she says that her time was 'nothing to write home about'?",
+     "options": [
+      "It was not officially recorded.",
+      "It was too personal to share.",
+      "It was better than she had expected.",
+      "It was not particularly good."
+     ],
+     "answer": "D",
+     "explanation": "Slower runners are overtaken, as she was twice, and she adds 'I don't care', so she means that her time was not impressive (D). Nothing suggests that the time was not recorded (A). She tells everyone about the race, so it is not private (B), and the phrase is never used for a pleasant surprise (C)."
+    },
+    {
+     "prompt": "What can be inferred about the lady at kilometer eight?",
+     "options": [
+      "She did not know the route of the race.",
+      "What she shouted was untrue but encouraging.",
+      "She had already finished the race herself.",
+      "She was trying to make the runners laugh."
+     ],
+     "answer": "B",
+     "explanation": "The road was 'very much uphill', but Zarina believed her for four minutes 'and that was enough' to keep her going, so B is correct. The post does not tell us whether the lady knew the route (A), whether she had run (C) or whether she was joking (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t4-rdl-upper-2",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "invoice",
+   "title": "Read an invoice.",
+   "heading": "Invoice 0386: Steppe Movers",
+   "body": "Customer: R. Ismailov\nDate of move: August 3\nTime is charged from the moment the truck leaves our garage and is rounded up to the next full hour. Undamaged boxes returned within 30 days are credited at $1.00 each.\nBalance due by August 17. Pay by bank transfer within 7 days of the move and take 5% off the balance.",
+   "table": {
+    "headers": [
+     "Service",
+     "Details",
+     "Amount"
+    ],
+    "rows": [
+     [
+      "Truck and two workers",
+      "5 hours at $38.00",
+      "$190.00"
+     ],
+     [
+      "Extra worker for piano",
+      "1 hour",
+      "$22.00"
+     ],
+     [
+      "Packing boxes",
+      "30 at $1.50",
+      "$45.00"
+     ],
+     [
+      "Boxes returned",
+      "18 at $1.00",
+      "-$18.00"
+     ],
+     [
+      "Total",
+      "",
+      "$239.00"
+     ],
+     [
+      "Deposit paid",
+      "",
+      "-$60.00"
+     ],
+     [
+      "Balance due",
+      "",
+      "$179.00"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "prompt": "The truck was away from the garage for 4 hours and 20 minutes. Why was the customer charged for 5 hours?",
+     "options": [
+      "Part of an hour is charged as a whole hour.",
+      "Moving the piano took one extra hour.",
+      "The workers had to come back for the boxes.",
+      "Five hours is the shortest time a customer can book."
+     ],
+     "answer": "A",
+     "explanation": "Time 'is rounded up to the next full hour', so 4 hours and 20 minutes becomes 5 hours (A). The extra worker for the piano is charged on a separate line (B). The invoice does not say that anyone came back for the boxes (C) or that there is a minimum booking (D)."
+    },
+    {
+     "prompt": "For how many of the boxes had the customer not received a credit when the invoice was written?",
+     "options": [
+      "5",
+      "7",
+      "12",
+      "18"
+     ],
+     "answer": "C",
+     "explanation": "The customer took 30 boxes and was given a credit for 18, so 12 were left without one (C). 18 is the number that was credited (D). 5 is the number of hours charged for the truck (A), and 7 is the number of days in the rule about the discount (B)."
+    },
+    {
+     "prompt": "Which action would reduce the amount that the customer has to pay now?",
+     "options": [
+      "Paying the balance in cash on August 9",
+      "Paying by bank transfer on August 8",
+      "Paying by bank transfer on August 16",
+      "Returning a damaged box on August 10"
+     ],
+     "answer": "B",
+     "explanation": "A bank transfer on August 8 is within 7 days of the move on August 3, so 5% comes off the balance (B). The discount is only for bank transfers, not for cash (A). August 16 is before the final date but too late for the discount (C), and only undamaged boxes are credited (D)."
+    }
+   ]
+  }
+ ],
+ "read_academic_passage": [
+  {
+   "slug": "t4-ap-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "subject": "business and economics",
+   "title": "The Box That Changed Shipping",
+   "text": "Until the 1950s, loading a cargo ship was slow, heavy work. Sacks, barrels, and wooden crates of every size were carried aboard piece by piece and packed into place by teams of dockworkers. A ship could easily spend as much time tied up in port as it did at sea, and goods were often damaged or stolen along the way.\n\nMalcom McLean, who had built up a large American trucking company, thought that this was wasteful. Why unload a truck piece by piece if the whole container could be lifted onto the ship? In April 1956 a converted oil tanker, the Ideal X, left Newark for Houston with 58 metal boxes on its deck. According to one often-quoted estimate, loading loose cargo at that time cost nearly six dollars a ton. Loading the Ideal X cost less than sixteen cents a ton.\n\nThe savings did not spread everywhere at once. One company's boxes did not always fit another company's ships and cranes, and years of negotiation were needed before standard international sizes were agreed on. Ports changed as well. Container ships needed deep water, giant cranes, and wide open spaces for thousands of boxes, so many old docks near city centers, including those in London, lost their trade to new terminals farther out. Some of the empty docks were later turned into offices and apartments.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 1, what was true of cargo ships until the 1950s?",
+     "options": [
+      "They carried crates of one standard size.",
+      "They were usually loaded by machines.",
+      "They made fewer stops than later ships.",
+      "They spent long periods in port."
+     ],
+     "answer": "D",
+     "skill": "factual",
+     "explanation": "A ship 'could easily spend as much time tied up in port as it did at sea', so D is correct. The crates were 'of every size' (A), and teams of dockworkers loaded them by hand (B). The number of stops is not mentioned (C)."
+    },
+    {
+     "prompt": "The word 'converted' in the passage is closest in meaning to",
+     "options": [
+      "bought from another company",
+      "filled to the top",
+      "changed for a new purpose",
+      "built very quickly"
+     ],
+     "answer": "C",
+     "skill": "vocabulary",
+     "explanation": "The Ideal X had been an oil tanker and now carried metal boxes, so it had been changed for a new purpose (C). The passage does not say where the ship was bought (A), that it was full (B) or how fast it was built (D)."
+    },
+    {
+     "prompt": "Why does the author give the cost of loading a ton of cargo in two different ways?",
+     "options": [
+      "To show how much money containers could save",
+      "To explain why McLean's trucking company grew",
+      "To prove that dockworkers were poorly paid",
+      "To compare the prices of trucks and ships"
+     ],
+     "answer": "A",
+     "skill": "purpose",
+     "explanation": "Nearly six dollars against less than sixteen cents shows how large the saving was, and paragraph 3 goes on to call this 'the savings' (A). The figures are about loading ships, not about the growth of the trucking company (B), the pay of dockworkers (C) or the prices of vehicles (D)."
+    },
+    {
+     "prompt": "What can be inferred about the old docks in London?",
+     "options": [
+      "They were too far from the center of the city.",
+      "They were not well suited to container ships.",
+      "They refused to accept standard sizes.",
+      "They were used mainly by oil tankers."
+     ],
+     "answer": "B",
+     "skill": "inference",
+     "explanation": "Container ships needed deep water, giant cranes and open space, and 'so' docks like those in London lost their trade, which implies that they could not offer these things (B). They were near the center, not far from it (A). Nothing says that they refused standard sizes (C) or served mainly oil tankers (D)."
+    },
+    {
+     "prompt": "How does paragraph 3 relate to paragraph 2?",
+     "options": [
+      "It gives evidence that the idea in paragraph 2 was a mistake.",
+      "It explains how the idea in paragraph 2 first occurred to McLean.",
+      "It compares the ship in paragraph 2 with the ships that came before it.",
+      "It describes problems and changes that followed the event in paragraph 2."
+     ],
+     "answer": "D",
+     "skill": "relationship",
+     "explanation": "Paragraph 2 describes the first voyage, and paragraph 3 tells what came afterward: the argument over sizes and the move to new ports (D). The idea succeeded in the end, so it was not a mistake (A). McLean's original thinking is in paragraph 2 itself (B), and earlier ships are described in paragraph 1 (C)."
+    }
+   ]
+  },
+  {
+   "slug": "t4-ap-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "subject": "history",
+   "title": "An Army Under the Ground",
+   "text": "In 1974, some farmers in northwest China were digging a well. The land was dry, and they needed water for their fields. Instead of water, they found pieces of a clay soldier. When archaeologists came to look, they discovered thousands more. The soldiers had been under the ground for more than two thousand years.\n\nThe clay army was made for Qin Shi Huang, the first emperor of China, and it was placed near his tomb. Experts think that there may be as many as eight thousand soldiers, together with horses and chariots. The figures are about the size of real people. Workers made the arms, legs, and heads separately and then put them together. They added details such as ears, hair, and mustaches by hand, so the soldiers do not all look the same.\n\nToday most of the soldiers are the brown-gray color of clay, but they were once painted in bright red, green, blue, and purple. Sadly, much of the paint that was left came off soon after the figures were dug up, because it dried out in the air. For this reason, archaeologists are in no hurry. They now know better ways to protect the colors, but many soldiers are still covered with earth, and some experts think that this is the safest place for them.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 1, why were the farmers digging?",
+     "options": [
+      "They were looking for clay.",
+      "They wanted to find water.",
+      "They were helping archaeologists.",
+      "They had seen part of a statue."
+     ],
+     "answer": "B",
+     "skill": "factual",
+     "explanation": "The farmers 'were digging a well' because they 'needed water for their fields', so B is correct. They found clay by chance (A). The archaeologists came later (C), and the farmers saw the pieces only after they had started to dig (D)."
+    },
+    {
+     "prompt": "The word 'separately' in the passage is closest in meaning to",
+     "options": [
+      "not joined together",
+      "without much care",
+      "with the help of machines",
+      "in a secret place"
+     ],
+     "answer": "A",
+     "skill": "vocabulary",
+     "explanation": "The workers made the parts 'separately and then put them together', so the parts were not made as one piece (A). The passage does not say that the work was poor (B), done by machines (C) or done in secret (D)."
+    },
+    {
+     "prompt": "What can be inferred from paragraph 2 about how the soldiers were made?",
+     "options": [
+      "Each soldier was made by only one worker.",
+      "The emperor chose the face of every soldier.",
+      "The horses were finished before the soldiers.",
+      "Some of the work was different for each figure."
+     ],
+     "answer": "D",
+     "skill": "inference",
+     "explanation": "Details were added by hand, 'so the soldiers do not all look the same', which means that this work was not identical for every figure (D). The passage does not say how many workers made each soldier (A), what the emperor chose (B) or which figures were finished first (C)."
+    },
+    {
+     "prompt": "Why does the author mention that the paint dried out in the air?",
+     "options": [
+      "To explain why the farmers needed a well",
+      "To show how the workers painted the figures",
+      "To explain why much of the color was lost",
+      "To show that the soldiers were made in summer"
+     ],
+     "answer": "C",
+     "skill": "purpose",
+     "explanation": "The paint 'came off soon after the figures were dug up, because it dried out in the air', so C is correct. The dry land in paragraph 1 is the reason for the well (A). The author is describing what happened after 1974, not how the figures were painted (B) or in which season they were made (D)."
+    },
+    {
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "The life of the first emperor of China",
+      "The discovery, making, and care of a clay army",
+      "The daily work of farmers in northwest China",
+      "The use of bright colors in Chinese art"
+     ],
+     "answer": "B",
+     "skill": "main_idea",
+     "explanation": "Paragraph 1 is about finding the army, paragraph 2 about how it was made, and paragraph 3 about protecting it, so B is correct. The emperor (A), the farmers (C) and the colors (D) each appear in only one part of the passage."
+    }
+   ]
+  },
+  {
+   "slug": "t4-ap-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "subject": "life science",
+   "title": "Counting to Seventeen",
+   "text": "The periodical cicadas of eastern North America spend nearly their entire lives underground, feeding on fluid from tree roots. Then, after 13 or 17 years, depending on the species, an entire local population digs its way to the surface within a few weeks, sometimes in densities of more than a million insects per acre. The adults sing, mate, lay their eggs, and die before the summer is over.\n\nThe advantage of emerging together is reasonably well understood. Individually, the insects are almost defenseless: they are clumsy, conspicuous, and nutritious. Birds and other predators gorge themselves, but they can eat only so much, and most of the cicadas survive to reproduce. An individual that surfaced alone a year early would enjoy no such protection.\n\nThe length of the cycle is harder to account for. Both 13 and 17 are prime numbers, divisible only by themselves and one. Some biologists have therefore argued that a predator whose own population peaked every two, three, or four years would seldom be at its peak when the cicadas emerged. Another proposal holds that prime cycles make it less likely that populations with different cycles will emerge in the same year and interbreed, producing offspring whose timing is disrupted. Both ideas are elegant, yet neither is easy to test on insects whose generations are so long. Skeptics also point out that most of the world's cicadas manage perfectly well without such long, synchronized cycles.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 2, what protects most cicadas when they emerge?",
+     "options": [
+      "They have a taste that most birds dislike.",
+      "They hide until the predators have left.",
+      "There are far too many of them to be eaten.",
+      "They move too quickly to be caught."
+     ],
+     "answer": "C",
+     "skill": "factual",
+     "explanation": "Predators 'can eat only so much, and most of the cicadas survive', so their numbers protect them (C). They are called 'nutritious', and birds gorge on them (A). They are also 'conspicuous' and 'clumsy', which contradicts hiding (B) and moving quickly (D)."
+    },
+    {
+     "prompt": "The word 'conspicuous' in the passage is closest in meaning to",
+     "options": [
+      "slow to react",
+      "rich in food value",
+      "unusually noisy",
+      "easy to notice"
+     ],
+     "answer": "D",
+     "skill": "vocabulary",
+     "explanation": "The word is one of three reasons why a single insect is 'almost defenseless': predators can see it easily (D). Being slow is closer to 'clumsy' (A), and food value is expressed by 'nutritious' (B). The adults do sing, but the word itself is not limited to sound (C)."
+    },
+    {
+     "prompt": "According to the first idea in paragraph 3, why might a 12-year cycle be worse for cicadas than a 13-year cycle?",
+     "options": [
+      "It would give young cicadas less time to feed underground.",
+      "It would match the peaks of predator numbers more often.",
+      "It would bring fewer adults to the surface in each emergence.",
+      "It would prevent different populations from interbreeding."
+     ],
+     "answer": "B",
+     "skill": "inference",
+     "explanation": "Twelve can be divided by two, three and four, so predators with those cycles would often be at their peak when the cicadas emerged, whereas 13 avoids this (B). The idea does not concern feeding time (A) or the number of adults (C). Interbreeding belongs to the second proposal, where preventing it is an advantage (D)."
+    },
+    {
+     "prompt": "Why does the author include the last sentence of the passage?",
+     "options": [
+      "To cast some doubt on the need for prime-numbered cycles",
+      "To argue that periodical cicadas are likely to disappear",
+      "To show that predators are found only in North America",
+      "To introduce an insect with an even longer cycle"
+     ],
+     "answer": "A",
+     "skill": "purpose",
+     "explanation": "If most cicadas live well without such cycles, then these cycles may not give the advantage that the theories describe, so the sentence raises doubt (A). It does not say that periodical cicadas are in danger (B) or that other regions have no predators (C), and the other cicadas do not have longer cycles (D)."
+    },
+    {
+     "prompt": "How does paragraph 3 differ from paragraph 2?",
+     "options": [
+      "It describes a later stage in the life of the insects.",
+      "It rejects the explanation given in paragraph 2.",
+      "It deals with a question that has not been settled.",
+      "It relies on experiments, not on observation."
+     ],
+     "answer": "C",
+     "skill": "relationship",
+     "explanation": "Paragraph 2 covers something 'reasonably well understood', while paragraph 3 presents competing ideas that are not 'easy to test' (C). It is about the length of the cycle, not a later stage of life (A). It does not argue against emerging together (B), and it reports no experiments (D)."
+    }
+   ]
+  }
+ ],
+ "build_sentence": [
+  {
+   "slug": "t4-bs-1",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Do you know whose jacket this is?",
+   "frame": [
+    "I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "Azamat."
+   ],
+   "answer": [
+    "think",
+    "it",
+    "might",
+    "belong",
+    "to"
+   ],
+   "tiles": [
+    "belong",
+    "it",
+    "to",
+    "think",
+    "might"
+   ]
+  },
+  {
+   "slug": "t4-bs-2",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "How can I get to the airport from here?",
+   "frame": [
+    "There",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "every hour."
+   ],
+   "answer": [
+    "is",
+    "an express",
+    "train",
+    "that",
+    "leaves"
+   ],
+   "tiles": [
+    "that",
+    "leave",
+    "an express",
+    "leaves",
+    "is",
+    "train"
+   ]
+  },
+  {
+   "slug": "t4-bs-3",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Why haven't you left yet?",
+   "frame": [
+    "I'm",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "to finish his breakfast."
+   ],
+   "answer": [
+    "waiting",
+    "for",
+    "my",
+    "little",
+    "brother"
+   ],
+   "tiles": [
+    "my",
+    "brother",
+    "waiting",
+    "little",
+    "for"
+   ]
+  },
+  {
+   "slug": "t4-bs-4",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Which of these jackets should I buy?",
+   "frame": [
+    "The blue one",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "one does."
+   ],
+   "answer": [
+    "suits",
+    "you",
+    "far",
+    "more",
+    "than",
+    "the green"
+   ],
+   "tiles": [
+    "than",
+    "most",
+    "you",
+    "the green",
+    "more",
+    "suits",
+    "far"
+   ]
+  },
+  {
+   "slug": "t4-bs-5",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "What happened to your phone?",
+   "frame": [
+    "I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "a taxi."
+   ],
+   "answer": [
+    "dropped it",
+    "while",
+    "I",
+    "was",
+    "getting",
+    "out of"
+   ],
+   "tiles": [
+    "was",
+    "out of",
+    "I",
+    "dropped it",
+    "getting",
+    "while"
+   ]
+  },
+  {
+   "slug": "t4-bs-6",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Can we pick up the package tomorrow?",
+   "frame": [
+    "I have",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "ready."
+   ],
+   "answer": [
+    "no idea",
+    "whether",
+    "it",
+    "will",
+    "be"
+   ],
+   "tiles": [
+    "it",
+    "is",
+    "be",
+    "whether",
+    "will",
+    "no idea"
+   ]
+  },
+  {
+   "slug": "t4-bs-7",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Why are you wearing a coat indoors?",
+   "frame": [
+    "The heating",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "weekend."
+   ],
+   "answer": [
+    "has not",
+    "been",
+    "working",
+    "since",
+    "the"
+   ],
+   "tiles": [
+    "since",
+    "been",
+    "the",
+    "has not",
+    "working"
+   ]
+  },
+  {
+   "slug": "t4-bs-8",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Didn't the referee notice that foul?",
+   "frame": [
+    "He can't",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "on."
+   ],
+   "answer": [
+    "have",
+    "seen it",
+    "because",
+    "he",
+    "let us",
+    "carry"
+   ],
+   "tiles": [
+    "let us",
+    "has",
+    "because",
+    "carry",
+    "have",
+    "he",
+    "seen it"
+   ]
+  },
+  {
+   "slug": "t4-bs-9",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Did you answer every question on the test?",
+   "frame": [
+    "No, it was",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "finish."
+   ],
+   "answer": [
+    "so",
+    "long",
+    "that",
+    "hardly anyone",
+    "managed",
+    "to"
+   ],
+   "tiles": [
+    "hardly anyone",
+    "such",
+    "to",
+    "so",
+    "managed",
+    "that",
+    "long"
+   ]
+  },
+  {
+   "slug": "t4-bs-10",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "What was the biggest surprise about living alone?",
+   "frame": [
+    "What surprised me",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "cook."
+   ],
+   "answer": [
+    "was",
+    "how much",
+    "I",
+    "enjoyed",
+    "learning",
+    "to"
+   ],
+   "tiles": [
+    "learning",
+    "I",
+    "were",
+    "was",
+    "to",
+    "how much",
+    "enjoyed"
+   ]
+  }
+ ],
+ "write_email": [
+  {
+   "slug": "t4-email-1",
+   "use": "test",
+   "scenario": "Yesterday you took an evening train home and left a blue folder on the seat next to you. It contains your original school certificate, which you must show at a university office on Friday. The train company has a lost and found office.",
+   "to": "Lost Property Office",
+   "to_address": "lostproperty@cityrail.example",
+   "subject": "Blue folder left on an evening train",
+   "goals": [
+    "Describe the folder and say where you left it.",
+    "Explain why you need it back quickly.",
+    "Ask how you can collect it if it is found."
+   ],
+   "review": {
+    "model_response": "Dear Sir or Madam,\n\nI am writing about a folder that I left on one of your trains yesterday, Tuesday. It is a dark blue plastic folder, about the size of a notebook, with a white sticker showing my name, Sevara Tosheva. I was on the 18:40 train to Riverside, in the second car, and I think I left it on the window seat beside me.\n\nThe folder contains my original school certificate. I have to show it at the university admissions office this Friday, and a copy is not accepted. If I do not have it by then, I may lose my place in the program.\n\nIf someone has handed the folder in, could you please tell me where I can collect it and what identification I should bring? I can come to any station at any time tomorrow. You can also reach me by phone at 555-0138.\n\nThank you very much for your help.\n\nSincerely,\nSevara Tosheva",
+    "annotations": [
+     {
+      "point": "Details that help the search",
+      "excerpt": "I was on the 18:40 train to Riverside, in the second car",
+      "note": "The scenario gives only \"an evening train\". The writer invents exact details that a lost and found office would really need."
+     },
+     {
+      "point": "The urgency is explained",
+      "excerpt": "If I do not have it by then, I may lose my place in the program.",
+      "note": "The writer states the result of a delay calmly. This works better than writing \"very urgent\" several times."
+     },
+     {
+      "point": "A two-part question in correct order",
+      "excerpt": "could you please tell me where I can collect it and what identification I should bring?",
+      "note": "Both parts keep the word order of a statement after \"tell me\", and together they save a second email."
+     }
+    ]
+   }
+  }
+ ],
+ "write_academic_discussion": [
+  {
+   "slug": "t4-disc-1",
+   "use": "test",
+   "course": "applied linguistics",
+   "professor": {
+    "name": "Dr. Castellanos",
+    "text": "Translation apps have improved quickly. A traveler can now point a phone at a menu, or speak into it, and get a usable translation within seconds. This has started a debate in education. Some people say that schools could spend less time on foreign languages and more on other subjects. Others argue that learning a language gives students something that no app can provide. What is your opinion? Now that translation apps are widely available, should schools reduce the time they give to foreign languages? Why or why not?"
+   },
+   "students": [
+    {
+     "name": "Felix",
+     "text": "I think a reduction makes sense. I studied French for six years, and I still use my phone when I visit Paris because it is faster and makes fewer mistakes than I do. Most students will never reach a high level. Those hours could go to science or programming, and students who love languages could still choose them."
+    },
+    {
+     "name": "Shahnoza",
+     "text": "I disagree with cutting the hours. When my grandmother was in the hospital, the nurse and I shared only a little Russian, but talking directly made both of us calmer. Nobody would have wanted a phone between us. A language class also teaches you to listen carefully, and you cannot download that skill."
+    }
+   ],
+   "review": {
+    "model_response": "I would not reduce the time, but I would change what happens in it. Felix is right that a phone is faster than most students when the task is to read a menu or a sign, so it makes little sense to spend whole lessons on translating single sentences. However, his example is about visiting a place for a few days. Living or working with people is different. In my first summer job at a hotel, guests often made small jokes while they checked in, and by the time an app had translated one, the moment was gone. I could answer only because I had practiced real conversations at school. For this reason, I would let students use apps for simple reading tasks and give the hours that are saved to speaking. That would also protect the careful listening that Shahnoza describes, which seems to me the most valuable part of a language class.",
+    "annotations": [
+     {
+      "point": "A third position",
+      "excerpt": "I would not reduce the time, but I would change what happens in it.",
+      "note": "The first sentence answers the question and immediately goes beyond the simple yes or no of the two classmates."
+     },
+     {
+      "point": "It limits the opposite argument",
+      "excerpt": "However, his example is about visiting a place for a few days.",
+      "note": "The writer first accepts part of Felix's view and then shows exactly where it stops being true."
+     },
+     {
+      "point": "A personal example with a purpose",
+      "excerpt": "by the time an app had translated one, the moment was gone",
+      "note": "One small scene explains why speed matters in conversation. The past perfect \"had translated\" puts the two events in the correct order."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,930 @@
+{
+ "test": 2,
+ "complete_the_words": [
+  {
+   "slug": "t2-cw-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "food history",
+   "text": "Before refrigerators existed, salt was one of the most useful substances in any kitchen. Fresh fish and meat that had been rubbed with it could stay safe for months, because salt pulls out the water that bacteria need in order to grow. Merchants carried it across deserts and seas, and some towns became rich simply because they stood near a mine or a salty lake. Even the English word \"salary\" has its roots in the Latin word for salt."
+  },
+  {
+   "slug": "t2-cw-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "life science",
+   "text": "Spiders can produce several kinds of silk, each suited to a different job. The strong threads that form the frame of a web must hold its weight in the wind, and the sticky spiral in the middle has to stretch when an insect flies into it. Another type is used to wrap eggs and keep them safe from damage. Because making silk costs energy, many spiders eat their old webs and use the material again."
+  },
+  {
+   "slug": "t2-cw-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "topic": "daily life",
+   "text": "Many children learn to swim when they are in primary school. At first, they stand in shallow water and hold the side of the pool. The teacher shows them how to kick their legs and how to breathe out under the water. After a few lessons, most children can float on their backs without any help. Learning to swim takes time, but it is a skill that people keep for the rest of their lives."
+  },
+  {
+   "slug": "t2-cw-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "topic": "linguistics",
+   "text": "When groups without a common language must trade or work together, a simplified form of speech called a pidgin may emerge. Its vocabulary is usually drawn from one dominant language, whereas its grammar remains limited and highly variable. If children subsequently grow up using the pidgin as their primary means of communication, it can develop into a creole, with a stable structure and a vocabulary sufficient for every aspect of life. Linguists value such languages because they offer rare evidence of how grammatical systems originate."
+  }
+ ],
+ "read_daily_life": [
+  {
+   "slug": "t2-rdl-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "notice",
+   "title": "Read a notice.",
+   "heading": "Charging Lockers: How They Work",
+   "body": "Leave your phone, headphones or laptop to charge in one of the lockers beside Platform 4. The first 30 minutes are free; after that, each hour costs $1. Choose your own four-digit code and write it down, because our staff cannot see it.\n\nForgotten your code? The desk at Gate 2 can open a locker, but you must describe what is inside and show photo identification. Anything still in a locker at 11:30 p.m. is moved to the Lost and Found and can be collected the next day for a $5 fee.",
+   "questions": [
+    {
+     "prompt": "Why are users told to write down their code?",
+     "options": [
+      "It has to be shown at Gate 2.",
+      "It is needed to pay the hourly charge.",
+      "Staff have no way of looking it up.",
+      "It changes every 30 minutes."
+     ],
+     "answer": "C",
+     "explanation": "The notice says to write the code down 'because our staff cannot see it', so C is correct. At Gate 2 people show photo identification, not the code (A). The notice does not connect the code with payment (B), and 30 minutes is the free charging period, not the life of a code (D)."
+    },
+    {
+     "prompt": "What will happen to a laptop that is left in a locker until the next morning?",
+     "options": [
+      "It will be taken to a different place.",
+      "It will be returned without a fee.",
+      "It will stay locked until its owner comes.",
+      "It will be sent to the owner by mail."
+     ],
+     "answer": "A",
+     "explanation": "Anything still inside at 11:30 p.m. 'is moved to the Lost and Found', so A is correct. That also means it does not stay in the locker (C). Collecting it costs $5 (B), and nothing is said about sending items by mail (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t2-rdl-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "email",
+   "title": "Read an email.",
+   "email": {
+    "from": "Farida Mansurova, Office Manager",
+    "to": "Timur Aliev",
+    "subject": "Your first day on Monday"
+   },
+   "body": "Dear Timur,\n\nWe are looking forward to having you with us for the summer. Your working day will normally start at 9:00, but on Monday please come at 10:30. The whole design team has a call with a client first thing, and nobody would be free to show you around.\n\nWhen you arrive, ask at reception for Lola. She will give you a temporary pass and take you up to the fourth floor. Your own pass will be ready on Wednesday, as long as you send me a photo by tomorrow evening. A phone picture against a plain wall is fine.\n\nYou don't need to bring a laptop, since we'll lend you one. Do bring headphones if you have them, though: the office is open-plan and gets noisy after lunch.\n\nBest wishes,\nFarida",
+   "questions": [
+    {
+     "prompt": "Why is Timur asked to come later on Monday?",
+     "options": [
+      "The reception desk does not open until 10:30.",
+      "The people he will work with are busy early that day.",
+      "His temporary pass will not be ready before then.",
+      "Lola has to set up his laptop first."
+     ],
+     "answer": "B",
+     "explanation": "The design team has a client call 'first thing' and 'nobody would be free to show you around', so B is correct. The email does not give reception hours (A) or say that the pass or the laptop causes the delay (C, D)."
+    },
+    {
+     "prompt": "What does Farida need Timur to send her?",
+     "options": [
+      "A copy of his old pass",
+      "A list of his equipment",
+      "A signed contract",
+      "A picture of himself"
+     ],
+     "answer": "D",
+     "explanation": "His pass will be ready 'as long as you send me a photo by tomorrow evening', so D is correct. The email never asks for an old pass (A), a list of equipment (B) or a contract (C)."
+    },
+    {
+     "prompt": "What can be inferred about the office?",
+     "options": [
+      "Many people work in the same large room.",
+      "It is quieter in the afternoon than in the morning.",
+      "Staff are expected to use their own computers.",
+      "New staff can enter it without a pass."
+     ],
+     "answer": "A",
+     "explanation": "Farida calls the office 'open-plan', which means that people share one space without separate rooms, so A is correct. It 'gets noisy after lunch', the opposite of B. Timur will be lent a laptop (C), and he gets a temporary pass as soon as he arrives (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t2-rdl-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "receipt",
+   "title": "Read a receipt.",
+   "heading": "Golden Wheat Bakery: Receipt",
+   "body": "Date: 9 October    Time: 08:14\nPaid by: cash\nBuy five loaves of round bread and get the sixth one free. Keep your receipts and show them to us.",
+   "table": {
+    "headers": [
+     "Item",
+     "Qty",
+     "Price"
+    ],
+    "rows": [
+     [
+      "Cheese pastry",
+      "4",
+      "$6.00"
+     ],
+     [
+      "Round bread",
+      "2",
+      "$3.00"
+     ],
+     [
+      "Honey cake (slice)",
+      "1",
+      "$2.50"
+     ],
+     [
+      "Black tea",
+      "2",
+      "$2.00"
+     ],
+     [
+      "Total",
+      "",
+      "$13.50"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "prompt": "How much does one cheese pastry cost?",
+     "options": [
+      "$6.00",
+      "$3.00",
+      "$2.50",
+      "$1.50"
+     ],
+     "answer": "D",
+     "explanation": "Four cheese pastries cost $6.00, so one costs $1.50 (D). $6.00 is the price of all four (A), $3.00 is the price of two loaves of bread (B), and $2.50 is the price of the honey cake (C)."
+    },
+    {
+     "prompt": "How can a customer get free bread?",
+     "options": [
+      "By paying for the bread in cash",
+      "By showing receipts for five loaves",
+      "By coming to the bakery before 9:00",
+      "By buying bread and cake together"
+     ],
+     "answer": "B",
+     "explanation": "The sixth loaf is free after five, and customers must keep their receipts and show them, so B is correct. This customer paid in cash (A) and came at 08:14 (C), but the offer does not depend on either of these. Cake is not part of the offer (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t2-rdl-lower-2",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "text_messages",
+   "title": "Read a chain of text messages.",
+   "body": "",
+   "messages": [
+    {
+     "sender": "Nodira",
+     "time": "18:20",
+     "text": "We just landed! But my suitcase isn't here yet."
+    },
+    {
+     "sender": "Sam",
+     "time": "18:21",
+     "text": "OK. I'm in the parking lot, Level 2, near the stairs."
+    },
+    {
+     "sender": "Nodira",
+     "time": "18:34",
+     "text": "Got it! Do I turn left or right after the doors?"
+    },
+    {
+     "sender": "Sam",
+     "time": "18:35",
+     "text": "Right. Walk to the flower shop and wait. I'll come and help you with your bags."
+    },
+    {
+     "sender": "Nodira",
+     "time": "18:36",
+     "text": "Thank you! I'm so hungry. The food on the plane was terrible."
+    },
+    {
+     "sender": "Sam",
+     "time": "18:37",
+     "text": "My mom made soup for you. We'll be home in half an hour."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What is Nodira waiting for at 18:20?",
+     "options": [
+      "A taxi",
+      "Her dinner",
+      "Her suitcase",
+      "A plane"
+     ],
+     "answer": "C",
+     "explanation": "Nodira writes that her suitcase 'isn't here yet', so C is correct. Sam has come to meet her, so she does not need a taxi (A). She talks about food later (B), and her plane has already landed (D)."
+    },
+    {
+     "prompt": "Where will Sam and Nodira meet?",
+     "options": [
+      "At the flower shop",
+      "Near the stairs",
+      "At Sam's car",
+      "At the airplane door"
+     ],
+     "answer": "A",
+     "explanation": "Sam tells her to walk to the flower shop and wait there for him, so A is correct. The stairs show where his car is, not where they will meet (B, C). The airplane door is not mentioned (D)."
+    },
+    {
+     "prompt": "What will Nodira probably do at Sam's home?",
+     "options": [
+      "Cook a meal",
+      "Buy some flowers",
+      "Look for her bag",
+      "Eat some soup"
+     ],
+     "answer": "D",
+     "explanation": "Nodira is hungry, and Sam's mother has made soup for her, so D is correct. The food is ready, so she does not need to cook (A). The flower shop is only a meeting place (B), and she already has her suitcase (C)."
+    }
+   ]
+  },
+  {
+   "slug": "t2-rdl-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "social_post",
+   "title": "Read a social media post.",
+   "heading": "Station Road Phone Repair",
+   "body": "Confession time. Last week we told a customer that her water-damaged phone was a lost cause. She shrugged, left it with us for spare parts and went off to buy a new one. Our apprentice, Bek, wouldn't let it go. He stayed late three evenings in a row, cleaned the board with a toothbrush, and yesterday morning the thing lit up as if nothing had happened. We called her. She laughed so hard she could barely speak, then told us to give the phone to Bek.\n\nSo, two announcements. Bek now has a very nice phone. And from Monday, \"beyond repair\" needs two signatures here, one of them his.",
+   "questions": [
+    {
+     "prompt": "What does the phrase 'wouldn't let it go' mean in the post?",
+     "options": [
+      "Bek did not want to sell the phone.",
+      "Bek refused to give up on the phone.",
+      "Bek kept the phone in his hands.",
+      "Bek would not return the phone to its owner."
+     ],
+     "answer": "B",
+     "explanation": "After the shop called the phone 'a lost cause', Bek worked on it for three evenings, so the phrase means that he refused to give up (B). Nobody was trying to sell it (A). C takes 'let go' literally. The owner had left the phone at the shop herself, so Bek was not keeping it from her (D)."
+    },
+    {
+     "prompt": "What can be inferred about the shop from the last sentence?",
+     "options": [
+      "It will stop accepting water-damaged phones.",
+      "It wants customers to sign a form before repairs.",
+      "It will not reject a phone unless Bek agrees.",
+      "It will charge more for difficult repairs."
+     ],
+     "answer": "C",
+     "explanation": "To call a phone 'beyond repair' the shop now needs two signatures, 'one of them his', so Bek has to agree (C). The story shows that a water-damaged phone can be saved, so A does not fit. The signatures are from staff, not customers (B), and prices are not mentioned (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t2-rdl-upper-2",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "web_page",
+   "title": "Read a web page.",
+   "heading": "Marlow Shoes: Returns and Exchanges",
+   "body": "How long do I have?\nYou may send back unworn shoes within 45 days of delivery. Sale items must reach us within 14 days and can be exchanged for store credit only.\n\nWho pays for postage?\nExchanges for a different size are free both ways. If you want your money back, we deduct $6 for the return label, unless the shoes arrived faulty or we sent the wrong pair.\n\nI tried them on outside. Is that a problem?\nUnfortunately, yes. Marks on the sole count as wear, so walk on carpet until you are sure.\n\nWhen will I see my refund?\nWe inspect returns within three working days of receiving them. After that, your bank may need up to a week to show the payment.",
+   "questions": [
+    {
+     "prompt": "A customer changes his mind and returns a full-price pair, unworn, after ten days. He asks for his money back. What will he receive?",
+     "options": [
+      "The full price of the shoes",
+      "Store credit for the full price",
+      "A free pair in another size",
+      "The price of the shoes minus $6"
+     ],
+     "answer": "D",
+     "explanation": "He is within 45 days, and nothing was wrong with the shoes, so he gets his money back but '$6 for the return label' is deducted (D). A refund without the deduction is only for faulty or wrong shoes (A). Store credit applies to sale items (B), and he did not ask for an exchange (C)."
+    },
+    {
+     "prompt": "Why does the page advise customers to walk on carpet?",
+     "options": [
+      "Shoes with marked soles cannot be sent back.",
+      "Carpet makes it easier to notice a fault.",
+      "New shoes may damage a hard floor.",
+      "Carpet helps new shoes keep their shape."
+     ],
+     "answer": "A",
+     "explanation": "Only unworn shoes can be returned, and 'marks on the sole count as wear', so walking on carpet keeps the shoes returnable (A). The page says nothing about finding faults (B), protecting floors (C) or keeping the shape of the shoes (D)."
+    },
+    {
+     "prompt": "Which customer would get a refund with nothing deducted?",
+     "options": [
+      "One who thinks the color looks dull in daylight",
+      "One who found the same shoes cheaper in another store",
+      "One who ordered black shoes and was sent brown ones",
+      "One who wore the shoes outside for a single day"
+     ],
+     "answer": "C",
+     "explanation": "The $6 is not deducted if 'we sent the wrong pair', which is what happened in C. Disliking the color (A) and finding a better price (B) are changes of mind, so the label is charged. Shoes worn outside count as worn and may not be returned at all (D)."
+    }
+   ]
+  }
+ ],
+ "read_academic_passage": [
+  {
+   "slug": "t2-ap-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "subject": "life science",
+   "title": "Color Change in Octopuses",
+   "text": "An octopus resting on a reef can turn from pale gray to mottled brown in less than a second. The change begins in its skin, which contains thousands of tiny elastic sacs filled with pigment. Each sac is surrounded by small muscles. When the muscles contract, they pull the sac open and its color spreads into a visible spot; when they relax, the sac shrinks to a dot that is almost too small to see.\n\nBecause these muscles are controlled directly by nerves, an octopus can change much faster than animals whose color depends on chemicals carried in the blood. Deeper layers of skin add to the effect. They reflect the light that falls on them, so the animal takes on some of the color of its surroundings.\n\nThere is a puzzle, however. The eyes of most octopuses contain only one type of light-detecting cell, which suggests that the animals cannot see color in the way humans do. How, then, do they match it so well? Some scientists believe that brightness and pattern are enough, since a good copy of light and dark areas will fool most predators. Others point to light-sensitive proteins found in the skin itself and ask whether the skin might play some part. The question remains open.",
+   "questions": [
+    {
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "Why octopuses are harder to see than other animals on a reef",
+      "How octopuses change color and what is still unknown about it",
+      "How octopuses use color to recognize different predators",
+      "Why scientists disagree about the structure of octopus skin"
+     ],
+     "answer": "B",
+     "skill": "main_idea",
+     "explanation": "Paragraphs 1 and 2 explain how the color change works, and paragraph 3 presents a question that 'remains open', so B covers the whole passage. Other reef animals are not compared (A), and octopuses are not said to recognize predators by color (C). Scientists disagree about how octopuses match colors, not about how the skin is built (D)."
+    },
+    {
+     "prompt": "According to paragraph 1, what happens when the muscles around a sac contract?",
+     "options": [
+      "The sac shrinks to a tiny dot.",
+      "New pigment flows into the skin.",
+      "The whole animal turns pale gray.",
+      "A spot of color becomes visible."
+     ],
+     "answer": "D",
+     "skill": "factual",
+     "explanation": "The muscles 'pull the sac open and its color spreads into a visible spot', so D is correct. The sac shrinks when the muscles relax (A). The pigment is already in the sac (B), and pale gray is only the starting color in the example (C)."
+    },
+    {
+     "prompt": "The word 'fool' in the passage is closest in meaning to",
+     "options": [
+      "frighten",
+      "amuse",
+      "deceive",
+      "attract"
+     ],
+     "answer": "C",
+     "skill": "vocabulary",
+     "explanation": "A good copy of light and dark areas makes predators believe that they are looking at the reef, so 'fool' means 'deceive' (C). Camouflage hides the animal; it does not frighten (A), amuse (B) or attract (D) its enemies."
+    },
+    {
+     "prompt": "What can be inferred from paragraph 3 about octopuses?",
+     "options": [
+      "They may imitate colors that they are unable to see.",
+      "They copy patterns less accurately than colors.",
+      "They see more colors with their skin than with their eyes.",
+      "They avoid predators that have good color vision."
+     ],
+     "answer": "A",
+     "skill": "inference",
+     "explanation": "They match colors well although their eyes suggest that they 'cannot see color in the way humans do', so they may imitate colors they do not see (A). Brightness and pattern are said to be copied well (B). Scientists only ask whether the skin plays a part (C), and nothing is said about avoiding certain predators (D)."
+    },
+    {
+     "prompt": "Why does the author mention animals whose color depends on chemicals in the blood?",
+     "options": [
+      "To give another example of very fast color change",
+      "To show the advantage of control by nerves",
+      "To explain where the pigment of an octopus is made",
+      "To suggest that octopuses once changed color slowly"
+     ],
+     "answer": "B",
+     "skill": "purpose",
+     "explanation": "The comparison explains why direct control by nerves makes the octopus 'much faster', so B is correct. The other animals are slower, not another fast example (A). The author does not say where pigment is made (C) or discuss octopuses in the past (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t2-ap-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "subject": "technology",
+   "title": "The Lines on Every Package",
+   "text": "Today, almost everything in a supermarket carries a barcode, a small box of black lines. Before barcodes, a worker had to type the price of every item by hand. This was slow, and mistakes were common. Stores also had no quick way to know how many items were left on the shelves.\n\nIn the late 1940s, a young American named Norman Joseph Woodland was trying to solve this problem. One day he was sitting on a beach and thinking about Morse code, which uses dots and dashes to send messages. He pushed his fingers into the sand and pulled them toward him. The lines they left gave him an idea: wide and narrow lines could carry information, just as dots and dashes do.\n\nThe idea was good, but it had to wait. Stores needed a cheap, safe machine that could read the lines, and they also had to agree on one system. More than twenty years passed. Then, on a June morning in 1974, a worker at a supermarket in Ohio passed a pack of chewing gum over a scanner, and the price appeared at once. It was the first sale with the type of barcode we use today. Even then, barcodes spread slowly, because the machines were expensive and many products did not have the lines yet.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 1, what was a problem in stores before barcodes?",
+     "options": [
+      "Workers often typed the wrong price.",
+      "There were too few items on the shelves.",
+      "Workers did not want to use machines.",
+      "The prices of many items were too high."
+     ],
+     "answer": "A",
+     "skill": "factual",
+     "explanation": "Workers typed prices by hand and 'mistakes were common', so A is correct. The problem with the shelves was that stores could not quickly count the items, not that there were too few (B). Workers' feelings about machines (C) and high prices (D) are not mentioned."
+    },
+    {
+     "prompt": "The word 'narrow' in the passage is closest in meaning to",
+     "options": [
+      "short",
+      "dark",
+      "thin",
+      "straight"
+     ],
+     "answer": "C",
+     "skill": "vocabulary",
+     "explanation": "The passage puts 'narrow' next to its opposite, 'wide', so narrow lines are thin ones (C). The lines may also be dark (B) and straight (D), but the contrast with 'wide' is about how thick they are, not how long they are (A)."
+    },
+    {
+     "prompt": "What can be inferred about Woodland's idea?",
+     "options": [
+      "It was first tried in a supermarket in the 1940s.",
+      "It came before stores were able to use it.",
+      "It was not useful because people knew Morse code.",
+      "It worked only for small products like gum."
+     ],
+     "answer": "B",
+     "skill": "inference",
+     "explanation": "Stores still needed a cheap, safe machine to read the lines, and 'more than twenty years passed', so the idea came too early to be used (B). The first sale was in 1974, not in the 1940s (A). Morse code helped him to find the idea (C), and gum was simply the first product (D)."
+    },
+    {
+     "prompt": "Why does the author mention Morse code?",
+     "options": [
+      "To show how stores sent messages to each other",
+      "To describe the job Woodland had at the time",
+      "To explain why the first scanners were slow",
+      "To explain where Woodland's idea came from"
+     ],
+     "answer": "D",
+     "skill": "purpose",
+     "explanation": "Woodland was thinking about dots and dashes when he drew lines in the sand and saw that lines could carry information too, so D is correct. The passage does not say that stores used Morse code (A) or that Woodland worked with it (B), and it does not call the scanners slow (C)."
+    },
+    {
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How scanners find the price of a product",
+      "Why supermarkets sell so many products",
+      "How barcodes were invented and came into use",
+      "Why Woodland became a famous inventor"
+     ],
+     "answer": "C",
+     "skill": "main_idea",
+     "explanation": "The passage goes from the problem in stores, to Woodland's idea, to the first sale with a barcode, so C is correct. It does not explain how a scanner works inside (A) or why stores have many products (B), and it does not discuss whether Woodland was famous (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t2-ap-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "subject": "history",
+   "title": "Reading Erased Books",
+   "text": "Before paper became widely available in Europe, most books were copied onto parchment, a writing surface made from animal skin. Since a single volume could require the hides of dozens of animals, parchment was too valuable to discard. When a text was no longer wanted, its ink might be washed or scraped away and the sheets reused. A manuscript recycled in this manner is known as a palimpsest.\n\nErasure was seldom complete. Traces of ink had sunk into the skin, and faint outlines of the earlier writing often remained beneath the later. The most celebrated example is a tenth-century copy of works by the Greek mathematician Archimedes, which was overwritten with prayers in the thirteenth century. Among its contents is a treatise, the Method, that survives in no other known manuscript. Ironically, the scribe who erased these pages may also have preserved them: a prayer book remained in use, whereas an unread mathematical text might simply have been lost.\n\nSome nineteenth-century scholars tried to revive erased writing by brushing pages with chemicals, which yielded brief clarity and lasting stains. Modern researchers prefer methods that leave the parchment untouched. They photograph it under light of many different wavelengths and combine the images by computer until the lower text stands out. Where later paintings hid parts of the Archimedes manuscript, powerful X-rays were used to detect iron, an ingredient of the original ink.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 1, why were some texts erased?",
+     "options": [
+      "Their ink had become too faint to read.",
+      "Paper had replaced parchment in most of Europe.",
+      "Their contents were considered inaccurate.",
+      "The material they were written on was costly."
+     ],
+     "answer": "D",
+     "skill": "factual",
+     "explanation": "Parchment was 'too valuable to discard', so unwanted texts were removed and the sheets reused (D). Faint writing is a result of erasure, not its cause (A). The practice belongs to the time before paper was widely available (B), and the texts are called unwanted, not inaccurate (C)."
+    },
+    {
+     "prompt": "The word 'yielded' in the passage is closest in meaning to",
+     "options": [
+      "surrendered",
+      "produced",
+      "required",
+      "concealed"
+     ],
+     "answer": "B",
+     "skill": "vocabulary",
+     "explanation": "The chemicals gave two results, 'brief clarity and lasting stains', so 'yielded' means 'produced' (B). 'Surrendered' is another meaning of 'yield' that does not fit results (A). The stains were not something the chemicals required (C), and clarity is the opposite of concealing (D)."
+    },
+    {
+     "prompt": "What can be inferred about the scribe mentioned in paragraph 2?",
+     "options": [
+      "He helped to save a work that he meant to remove.",
+      "He recognized the importance of the Method.",
+      "He copied the mathematics into another book.",
+      "He chose an ink that would not contain iron."
+     ],
+     "answer": "A",
+     "skill": "inference",
+     "explanation": "The author says 'ironically' because erasing the pages 'may also have preserved them', although the scribe's aim was to reuse them (A). Someone who saw their importance would hardly have erased them (B). The Method 'survives in no other known manuscript' (C), and the iron is in the original ink, not in a choice made by this scribe (D)."
+    },
+    {
+     "prompt": "How do the modern methods in paragraph 3 differ from the nineteenth-century ones?",
+     "options": [
+      "They make the writing clear for only a short time.",
+      "They remove the later text before the earlier one is read.",
+      "They do not cause damage to the pages.",
+      "They work only on pages that have been painted."
+     ],
+     "answer": "C",
+     "skill": "relationship",
+     "explanation": "The chemicals left 'lasting stains', whereas modern methods 'leave the parchment untouched' (C). Brief clarity describes the older method (A). The later text is not removed; the images are combined 'until the lower text stands out' (B). X-rays were used for painted pages, but photography works on others (D)."
+    },
+    {
+     "prompt": "Why does the author mention that the Method survives in no other known manuscript?",
+     "options": [
+      "To explain why the book was copied so often",
+      "To show how much could have been lost",
+      "To question whether Archimedes was its author",
+      "To prove that few people studied mathematics"
+     ],
+     "answer": "B",
+     "skill": "purpose",
+     "explanation": "If this one copy had disappeared, the work would have disappeared with it, so the detail shows what was at stake (B). A text with a single known copy was not, as far as we can tell, copied often (A). The author does not doubt who wrote it (C) and makes no general claim about how many people studied mathematics (D)."
+    }
+   ]
+  }
+ ],
+ "build_sentence": [
+  {
+   "slug": "t2-bs-1",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Is there anywhere to eat near the station?",
+   "frame": [
+    "Yes, there",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "corner."
+   ],
+   "answer": [
+    "is",
+    "a good",
+    "noodle bar",
+    "around",
+    "the"
+   ],
+   "tiles": [
+    "around",
+    "is",
+    "the",
+    "noodle bar",
+    "a good"
+   ]
+  },
+  {
+   "slug": "t2-bs-2",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Why do you look so tired this morning?",
+   "frame": [
+    "We",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "delay."
+   ],
+   "answer": [
+    "landed",
+    "at midnight",
+    "because of",
+    "a",
+    "long"
+   ],
+   "tiles": [
+    "because",
+    "a",
+    "landed",
+    "long",
+    "because of",
+    "at midnight"
+   ]
+  },
+  {
+   "slug": "t2-bs-3",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "What are you looking for?",
+   "frame": [
+    "I can't",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "my desk."
+   ],
+   "answer": [
+    "find the",
+    "keys",
+    "I",
+    "left",
+    "on"
+   ],
+   "tiles": [
+    "I",
+    "on",
+    "find the",
+    "left",
+    "keys"
+   ]
+  },
+  {
+   "slug": "t2-bs-4",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Why is Dilnoza learning Korean?",
+   "frame": [
+    "She",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "Seoul."
+   ],
+   "answer": [
+    "has",
+    "been",
+    "offered",
+    "a job",
+    "in"
+   ],
+   "tiles": [
+    "offered",
+    "in",
+    "was",
+    "a job",
+    "been",
+    "has"
+   ]
+  },
+  {
+   "slug": "t2-bs-5",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Can you recommend a good dentist?",
+   "frame": [
+    "The one",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "excellent."
+   ],
+   "answer": [
+    "my",
+    "sister",
+    "goes",
+    "to",
+    "is"
+   ],
+   "tiles": [
+    "goes",
+    "is",
+    "my",
+    "to",
+    "sister"
+   ]
+  },
+  {
+   "slug": "t2-bs-6",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Did the technician manage to fix your laptop?",
+   "frame": [
+    "Yes, but it",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "expected."
+   ],
+   "answer": [
+    "took",
+    "longer",
+    "than",
+    "I",
+    "had"
+   ],
+   "tiles": [
+    "than",
+    "long",
+    "had",
+    "took",
+    "I",
+    "longer"
+   ]
+  },
+  {
+   "slug": "t2-bs-7",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Is there anything I can do while you pack?",
+   "frame": [
+    "Could you",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "leaves?"
+   ],
+   "answer": [
+    "find out",
+    "what",
+    "time",
+    "the",
+    "train"
+   ],
+   "tiles": [
+    "the",
+    "time",
+    "does",
+    "find out",
+    "train",
+    "what"
+   ]
+  },
+  {
+   "slug": "t2-bs-8",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "You missed a fantastic concert last night.",
+   "frame": [
+    "I wish I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "playing."
+   ],
+   "answer": [
+    "had",
+    "known",
+    "which bands",
+    "were",
+    "going",
+    "to be"
+   ],
+   "tiles": [
+    "going",
+    "known",
+    "would",
+    "to be",
+    "were",
+    "had",
+    "which bands"
+   ]
+  },
+  {
+   "slug": "t2-bs-9",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "What did the interviewer want to know?",
+   "frame": [
+    "She",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "team before."
+   ],
+   "answer": [
+    "asked",
+    "if",
+    "I",
+    "had ever",
+    "led",
+    "a"
+   ],
+   "tiles": [
+    "had ever",
+    "a",
+    "if",
+    "did",
+    "I",
+    "asked",
+    "led"
+   ]
+  },
+  {
+   "slug": "t2-bs-10",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Who is that woman talking to the coach?",
+   "frame": [
+    "She is",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "marathon."
+   ],
+   "answer": [
+    "the runner",
+    "whose",
+    "photo",
+    "was used",
+    "to advertise",
+    "the"
+   ],
+   "tiles": [
+    "photo",
+    "to advertise",
+    "the runner",
+    "the",
+    "was used",
+    "whose"
+   ]
+  }
+ ],
+ "write_email": [
+  {
+   "slug": "t2-email-1",
+   "use": "test",
+   "scenario": "Your friend Elena let you stay in her apartment for a week while she was traveling. On your last evening, you knocked over a lamp in the living room, and it no longer works. Elena will be home in two days.",
+   "to": "Elena Petrova",
+   "to_address": "elena.petrova@mail.example",
+   "subject": "Your apartment and the lamp",
+   "goals": [
+    "Thank Elena for letting you stay in her apartment.",
+    "Explain what happened to the lamp.",
+    "Offer a way to put the situation right."
+   ],
+   "review": {
+    "model_response": "Hi Elena,\n\nThank you so much for letting me stay at your place this week. It was wonderful to wake up five minutes from the park, and your notes about the shower saved me a lot of time.\n\nUnfortunately, I have some bad news. On my last evening I was carrying my suitcase through the living room and knocked over the tall lamp by the sofa. The shade is fine, but the lamp won't turn on, even with a new bulb. I'm really sorry. I should have been more careful.\n\nI'd like to put this right before you get back. I could take the lamp to a repair shop tomorrow, or I could buy you a new one if you tell me where it came from. Which would you prefer?\n\nI'll leave the keys with your neighbor, and I've watered the plants.\n\nLove,\nKamila",
+    "annotations": [
+     {
+      "point": "The thanks are specific",
+      "excerpt": "It was wonderful to wake up five minutes from the park",
+      "note": "One real detail about the stay makes the first goal sound sincere. A bare \"Thank you for everything\" would answer the goal but not develop it."
+     },
+     {
+      "point": "The accident is clear and complete",
+      "excerpt": "The shade is fine, but the lamp won't turn on, even with a new bulb.",
+      "note": "The reader learns what is broken, what is not, and what has already been tried, so she does not have to write back with questions."
+     },
+     {
+      "point": "The offer gives a real choice",
+      "excerpt": "I could take the lamp to a repair shop tomorrow, or I could buy you a new one",
+      "note": "\"Could\" keeps the offer polite, and two practical options followed by a question show the reader exactly what to answer."
+     }
+    ]
+   }
+  }
+ ],
+ "write_academic_discussion": [
+  {
+   "slug": "t2-disc-1",
+   "use": "test",
+   "course": "tourism management",
+   "professor": {
+    "name": "Dr. Halvorsen",
+    "text": "This week we are looking at places that have become almost too popular. Some old towns, beaches and mountain trails now receive so many visitors in the high season that local people struggle to move around. One response is to set a daily limit, so that visitors must book a place in advance and some are turned away. Others say that a limit is unfair to travelers and harmful to local businesses. In your view, should very popular places limit the number of visitors each day? Why or why not?"
+   },
+   "students": [
+    {
+     "name": "Marta",
+     "text": "I am in favor of limits. I grew up near a famous beach, and by August the path to it was so worn that plants had stopped growing beside it. A place can be damaged simply by the number of feet on it. If people have to book, they will still come, just not all on the same day."
+    },
+    {
+     "name": "Oybek",
+     "text": "I don't think limits are the answer. My uncle runs a small guesthouse, and he earns most of his money in ten busy weeks. Turning visitors away would hurt families like his first. It would be better to improve transportation and to advertise quieter places nearby, so that people spread out by choice."
+    }
+   ],
+   "review": {
+    "model_response": "I agree with Marta that some places need a daily limit, although I think the way it is designed matters more than the number itself. Oybek worries that guesthouses would lose money, but overcrowding can hurt them too. Last summer my family waited two hours to enter an old fortress, and we were so tired afterward that we skipped lunch in the town and went straight home. If we had booked a time, we would have had lunch in a local restaurant. A limit can also move visitors to quieter months, which would give owners like Oybek's uncle a longer season. To keep the system fair, I would save some places each day for people who arrive without a booking and let anyone staying overnight in the town enter first. In that way, the visitors who support local families most would not be the ones turned away.",
+    "annotations": [
+     {
+      "point": "A clear position with a condition",
+      "excerpt": "some places need a daily limit, although I think the way it is designed matters more than the number itself",
+      "note": "The first sentence answers the question and adds an idea that neither student has mentioned."
+     },
+     {
+      "point": "It answers the other side",
+      "excerpt": "Oybek worries that guesthouses would lose money, but overcrowding can hurt them too.",
+      "note": "The writer reports a classmate fairly and then replies to him, so the post belongs to this discussion and could not be used for another one."
+     },
+     {
+      "point": "The example does some work",
+      "excerpt": "If we had booked a time, we would have had lunch in a local restaurant.",
+      "note": "The family story is short, and this sentence links it to the argument. The third conditional is used accurately to imagine a different result."
+     }
+    ]
+   }
+  }
+ ]
+}

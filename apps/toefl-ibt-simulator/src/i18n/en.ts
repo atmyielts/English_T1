@@ -240,7 +240,7 @@ export const en = {
   'overview.adaptive': 'Two-stage adaptive: Module 2 is chosen from your Module 1 result.',
   'overview.intro': 'Reading, Listening, Writing and Speaking in the 2026 order. Your answers are saved automatically.',
   'full.heading': 'Full TOEFL iBT test',
-  'full.intro': 'The 2026 format: about 1 hour 30 minutes, scored on the 1-6 band scale.',
+  'full.intro': 'The 2026 format, scored on the 1-6 band scale. The full test takes about 1 hour 30 minutes. A Reading and Writing test takes 53 minutes and gives a band for each of the two skills, without an overall score.',
   'full.open': 'Open',
   'full.continue': 'Continue',
   'full.resume_available': 'Resume available',

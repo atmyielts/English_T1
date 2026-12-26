@@ -240,7 +240,7 @@ export const uz: Record<AppKey, string> = {
   'overview.adaptive': 'Ikki bosqichli moslashuvchan test: 2-modul 1-modul natijangizga qarab tanlanadi.',
   'overview.intro': 'Reading, Listening, Writing va Speaking 2026 tartibida. Javoblaringiz avtomatik saqlanadi.',
   'full.heading': 'To‘liq TOEFL iBT testi',
-  'full.intro': '2026 formati: taxminan 1 soat 30 daqiqa, 1–6 band shkalasida baholanadi.',
+  'full.intro': '2026 formati, natija 1 dan 6 gacha ballda chiqadi. To‘liq test taxminan 1 soat 30 daqiqa davom etadi. Reading va Writing testi 53 daqiqa: ikki bo‘limning har biriga alohida ball qo‘yiladi, umumiy ball chiqmaydi.',
   'full.open': 'Ochish',
   'full.continue': 'Davom etish',
   'full.resume_available': 'Davom ettirish mumkin',

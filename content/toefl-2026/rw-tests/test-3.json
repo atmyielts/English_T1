@@ -1,0 +1,967 @@
+{
+ "test": 3,
+ "complete_the_words": [
+  {
+   "slug": "t3-cw-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "history of mathematics",
+   "text": "The ten digits that most of the world uses today were first developed in India. Scholars in the Middle East adopted them, and later Arabic books carried the system to Europe. Many officials there were slow to accept the new signs, because they trusted the older Roman numerals. What made the system so powerful was zero, a sign that marks an empty place. With it, ten simple symbols are enough to write any number, however large, and long calculations can be done quickly on paper."
+  },
+  {
+   "slug": "t3-cw-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "life science",
+   "text": "The trunk of an elephant works as both a nose and an extra arm. It contains no bones, but it has thousands of small muscles that let it bend in any direction. An elephant can use it to lift a heavy log or to pick up a single leaf from the ground. The trunk is also useful for greeting other elephants and for smelling water from a great distance. A young calf needs many months to learn how to control it, and at first may even step on it by accident."
+  },
+  {
+   "slug": "t3-cw-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "topic": "daily life",
+   "text": "Moving to a new apartment can be a lot of work. First, you need to put your things into strong boxes and write on each one what is inside. Heavy things like books should go into small boxes so that they are easy to lift. It is a good idea to ask friends for help on the day of the move. When everything is in the new place, many people like to cook a simple dinner and eat it on the floor."
+  },
+  {
+   "slug": "t3-cw-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "topic": "history of science",
+   "text": "A unit of measurement is useful only if everyone agrees on exactly what it represents. For much of its history, the meter itself was defined by the distance between two marks on a metal bar stored near Paris. Because even a carefully protected object can change slightly over time, scientists eventually sought a definition based on nature itself. Today the meter is defined by the distance that light travels through a vacuum in a tiny fixed fraction of a second, so any properly equipped laboratory can reproduce it independently."
+  }
+ ],
+ "read_daily_life": [
+  {
+   "slug": "t3-rdl-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "schedule",
+   "title": "Read a schedule.",
+   "heading": "Ferry Timetable: Harbor Town to Gull Island",
+   "body": "Last ferry back from the island: 18:00 (21:15 on Friday, Saturday and Sunday).\nTickets are sold on board. Please bring cash, as cards do not work during the crossing.\nIn strong wind, the 07:30 and 20:15 crossings are the first to be canceled.",
+   "table": {
+    "headers": [
+     "Leaves harbor",
+     "Arrives island",
+     "Days"
+    ],
+    "rows": [
+     [
+      "07:30",
+      "08:10",
+      "Monday to Saturday"
+     ],
+     [
+      "10:00",
+      "10:40",
+      "Daily"
+     ],
+     [
+      "13:30",
+      "14:25",
+      "Daily (stops at Stone Point)"
+     ],
+     [
+      "17:00",
+      "17:40",
+      "Daily"
+     ],
+     [
+      "20:15",
+      "20:55",
+      "Friday to Sunday"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "prompt": "A visitor wants to arrive on the island before 9:00 on a Sunday. What will she find?",
+     "options": [
+      "The first ferry reaches the island at 8:10.",
+      "She has to change ferries at Stone Point.",
+      "The early ferry accepts only card payments.",
+      "There is no ferry early enough on that day."
+     ],
+     "answer": "D",
+     "explanation": "The 07:30 ferry runs from Monday to Saturday, so on Sunday the first arrival is at 10:40 (D). The 8:10 arrival is not available on Sunday (A). Stone Point is a stop on the 13:30 crossing, not a place to change (B), and tickets must be paid for in cash (C)."
+    },
+    {
+     "prompt": "Which crossing takes the longest?",
+     "options": [
+      "The one at 10:00",
+      "The one at 13:30",
+      "The one at 17:00",
+      "The one at 20:15"
+     ],
+     "answer": "B",
+     "explanation": "The 13:30 ferry arrives at 14:25, so it takes 55 minutes because it stops at Stone Point (B). The crossings at 10:00 (A), 17:00 (C) and 20:15 (D) each take 40 minutes."
+    }
+   ]
+  },
+  {
+   "slug": "t3-rdl-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "text_messages",
+   "title": "Read a chain of text messages.",
+   "body": "",
+   "messages": [
+    {
+     "sender": "Jasur",
+     "time": "19:02",
+     "text": "Quick favor? My interview got moved up to tomorrow, and my suit is still at the cleaner's."
+    },
+    {
+     "sender": "Emil",
+     "time": "19:04",
+     "text": "Ha, you can have my gray one. It might be a bit long in the leg, though."
+    },
+    {
+     "sender": "Jasur",
+     "time": "19:05",
+     "text": "Long is fine, I can pin it. Could I swing by around nine to pick it up?"
+    },
+    {
+     "sender": "Emil",
+     "time": "19:07",
+     "text": "I'm at training till ten, but my sister's in. Don't ring the bell, the baby will be asleep. Just knock."
+    },
+    {
+     "sender": "Jasur",
+     "time": "19:08",
+     "text": "Got it. You're a lifesaver. What do I owe you?"
+    },
+    {
+     "sender": "Emil",
+     "time": "19:09",
+     "text": "Get the job, then buy me lunch."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why does Jasur need to borrow a suit?",
+     "options": [
+      "His own will not be back in time.",
+      "His own is too long in the leg.",
+      "His own was damaged at the cleaner's.",
+      "His own is not a suitable color."
+     ],
+     "answer": "A",
+     "explanation": "The interview was moved to tomorrow while his suit 'is still at the cleaner's', so A is correct. It is Emil's suit that may be too long (B). Jasur does not say that his suit was damaged (C) or that its color is a problem (D)."
+    },
+    {
+     "prompt": "What does Jasur mean by 'swing by'?",
+     "options": [
+      "Try something on",
+      "Make a phone call",
+      "Make a short visit",
+      "Prepare for a meeting"
+     ],
+     "answer": "C",
+     "explanation": "Jasur wants to come 'around nine to pick it up', so 'swing by' means to visit for a short time (C). He does not say that he will try the suit on there (A). Emil's reply about the bell shows that they mean a visit, not a call (B), and the interview is on another day (D)."
+    },
+    {
+     "prompt": "What is Jasur asked to do at Emil's home?",
+     "options": [
+      "Wait until Emil gets back",
+      "Look after the baby",
+      "Pay Emil's sister for the suit",
+      "Be quiet when he arrives"
+     ],
+     "answer": "D",
+     "explanation": "Emil tells him not to ring the bell because the baby will be asleep and to 'just knock', so D is correct. Emil's sister will be there, so he does not have to wait for Emil (A). Nobody asks him to look after the baby (B), and Emil jokes that lunch will be the only payment (C)."
+    }
+   ]
+  },
+  {
+   "slug": "t3-rdl-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "notice",
+   "title": "Read a notice.",
+   "heading": "Wet Paint! Please Use the Side Door",
+   "body": "We are painting the front door of the dental clinic this week. Please use the green side door on Lime Street. Walk past the parking lot and ring the bell, and we will let you in.\n\nThe clinic is open as usual. If you have an appointment, please come five minutes early. The front door will be ready again on Thursday morning.",
+   "questions": [
+    {
+     "prompt": "Why should visitors not use the front door?",
+     "options": [
+      "It is too heavy to open.",
+      "It is being painted.",
+      "It is locked in the morning.",
+      "It belongs to another clinic."
+     ],
+     "answer": "B",
+     "explanation": "The heading says 'Wet Paint!' and the notice explains 'We are painting the front door', so B is correct. It does not say that the door is heavy (A) or locked in the morning (C), and it is the door of this same clinic (D)."
+    },
+    {
+     "prompt": "What should people with an appointment do?",
+     "options": [
+      "Arrive a little early",
+      "Call the clinic first",
+      "Wait in the parking lot",
+      "Come back on Thursday"
+     ],
+     "answer": "A",
+     "explanation": "The notice asks them to 'come five minutes early', so A is correct. They ring a bell at the side door, but they do not have to call first (B). They should walk past the parking lot, not wait there (C). Thursday is when the front door will be ready, but the clinic is open now (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t3-rdl-lower-2",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "menu",
+   "title": "Read a menu.",
+   "heading": "Mei's Kitchen: Lunch Menu",
+   "body": "Lunch is from 12:00 to 15:00. Students pay $1.00 less for any noodle dish. Please tell us if you cannot eat nuts.",
+   "table": {
+    "headers": [
+     "Dish",
+     "What is in it",
+     "Price"
+    ],
+    "rows": [
+     [
+      "Beef Soup Noodles",
+      "Beef, carrot and herbs",
+      "$7.00"
+     ],
+     [
+      "Fried Noodles",
+      "Egg, cabbage and peanuts",
+      "$6.00"
+     ],
+     [
+      "Cold Noodles",
+      "Cucumber and lemon sauce",
+      "$5.50"
+     ],
+     [
+      "Chicken Dumplings",
+      "Eight pieces with chili sauce",
+      "$6.50"
+     ],
+     [
+      "Green Tea",
+      "One pot for two people",
+      "$2.00"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "prompt": "Which dish is not safe for a person who cannot eat peanuts?",
+     "options": [
+      "Beef Soup Noodles",
+      "Cold Noodles",
+      "Chicken Dumplings",
+      "Fried Noodles"
+     ],
+     "answer": "D",
+     "explanation": "Only the Fried Noodles have peanuts in the list, so D is correct. The menu lists beef, carrot and herbs for A, cucumber and lemon sauce for B, and chili sauce for C."
+    },
+    {
+     "prompt": "How much does a student pay for Beef Soup Noodles?",
+     "options": [
+      "$5.00",
+      "$5.50",
+      "$6.00",
+      "$7.00"
+     ],
+     "answer": "C",
+     "explanation": "The dish costs $7.00 and students pay $1.00 less, so the price is $6.00 (C). $5.00 is the student price of the Fried Noodles (A), $5.50 is the normal price of the Cold Noodles (B), and $7.00 is the price without the discount (D)."
+    },
+    {
+     "prompt": "What is true about the green tea?",
+     "options": [
+      "It is free with a noodle dish.",
+      "It is enough for two people.",
+      "It is cheaper for students.",
+      "It is served after lunch."
+     ],
+     "answer": "B",
+     "explanation": "The menu describes the tea as 'one pot for two people', so B is correct. It costs $2.00 and is not free (A). Students pay less only for noodle dishes (C). The tea is on the lunch menu, so it is served at lunch (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t3-rdl-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "advertisement",
+   "title": "Read an advertisement.",
+   "heading": "For Sale: One Camera, Barely Traveled",
+   "body": "Mirrorless camera, four years old, with one 35 mm lens. I bought it to document my adventures and then discovered that I take every picture on my phone. It has seen three countries and, mostly, the inside of a drawer.\n\nThere is a hairline scratch on the screen that vanishes once it is switched on, and the original strap is long gone. Everything else is as it left the box, which I still have.\n\n$420. I've looked up what these go for, so please, no \"what's your lowest price?\" messages. That said, I'd happily knock $40 off for a student on a photography course; bring proof. Meet me in person and test it for as long as you like.",
+   "questions": [
+    {
+     "prompt": "Why is the owner selling the camera?",
+     "options": [
+      "The owner has stopped traveling.",
+      "The screen no longer works well.",
+      "The owner hardly ever uses it.",
+      "The owner has bought a newer model."
+     ],
+     "answer": "C",
+     "explanation": "The owner takes 'every picture' on a phone, and the camera has mostly been in a drawer, so C is correct. The ad does not say that the travel has stopped (A). The scratch disappears when the screen is on (B), and no newer camera is mentioned, only the phone (D)."
+    },
+    {
+     "prompt": "What can be inferred about the owner's view of the price?",
+     "options": [
+      "It is already fair for a camera like this.",
+      "It may be lowered for anyone who asks politely.",
+      "It is high because the box is included.",
+      "It should fall if the camera is not sold soon."
+     ],
+     "answer": "A",
+     "explanation": "The owner has 'looked up what these go for' and refuses messages about a lower price, which shows that $420 seems fair (A). The only reduction is for photography students with proof, not for anyone who asks (B). The box is not linked to the price (C), and no later price is suggested (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t3-rdl-upper-2",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "email",
+   "title": "Read an email.",
+   "email": {
+    "from": "Orbis Mobile Customer Care",
+    "to": "Madina Yusupova",
+    "subject": "Changes to your Traveler plan"
+   },
+   "body": "Dear Ms. Yusupova,\n\nFrom March 1, the Traveler plan will include 25 GB of data a month instead of 15 GB, and the monthly price will rise from $12 to $14.\n\nYou do not need to do anything to keep the plan. If the new price does not suit you, you can move to Basic ($8 for 6 GB) at no cost until February 28. After that date, the usual $5 switching fee applies.\n\nOne detail is easy to miss: data saved from earlier months does not survive a change of plan. You currently have 9 GB saved. Should you decide to switch, it would make sense to use it up first.\n\nBoth plans will continue to include free roaming in neighboring countries.\n\nKind regards,\nOrbis Mobile Customer Care",
+   "questions": [
+    {
+     "prompt": "What will happen if Madina does not respond to the email?",
+     "options": [
+      "She will be moved to the Basic plan.",
+      "She will pay more and receive more data.",
+      "She will be charged a fee of $5.",
+      "She will lose the 9 GB she has saved."
+     ],
+     "answer": "B",
+     "explanation": "She does 'not need to do anything to keep the plan', so she will stay on Traveler with the new price and the larger amount of data (B). Customers move to Basic only if they choose to (A). Both the $5 fee (C) and the loss of saved data (D) apply to people who switch plans."
+    },
+    {
+     "prompt": "What does the email suggest doing before a change of plan?",
+     "options": [
+      "Waiting until the end of February has passed",
+      "Paying the switching fee in advance",
+      "Turning off roaming in neighboring countries",
+      "Using the data that is left from earlier months"
+     ],
+     "answer": "D",
+     "explanation": "Saved data 'does not survive a change of plan', so 'it would make sense to use it up first' (D). Waiting until March would add a $5 fee (A), and before then there is no fee to pay (B). Roaming is free on both plans, so there is no reason to turn it off (C)."
+    },
+    {
+     "prompt": "Which statement about the Basic plan is supported by the email?",
+     "options": [
+      "It includes roaming in nearby countries.",
+      "It will be offered for the first time in March.",
+      "It costs half as much as the new Traveler plan.",
+      "It allows unused data to be kept after switching."
+     ],
+     "answer": "A",
+     "explanation": "'Both plans will continue to include free roaming in neighboring countries', so A is correct. Customers can already move to Basic before March (B). Basic costs $8, which is more than half of $14 (C), and saved data is lost when a customer switches (D)."
+    }
+   ]
+  }
+ ],
+ "read_academic_passage": [
+  {
+   "slug": "t3-ap-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "subject": "art history",
+   "title": "The Blue That Crossed Mountains",
+   "text": "In Renaissance Europe, the finest blue paint had a name that hinted at its origin. \"Ultramarine\" comes from Latin words meaning \"beyond the sea,\" and lapis lazuli, the stone from which it was made, did travel a very long way. Nearly all of it came from mines in the mountains of Badakhshan, in what is now Afghanistan.\n\nTurning the stone into paint took skill and patience. Simply grinding it produced a dull, grayish powder, because lapis also contains white and gold-colored minerals. Workshops therefore mixed the powder with wax, resin, and oil, and then kneaded the dough in a weak alkaline liquid. The blue particles slowly washed out, while most of the other minerals stayed behind in the dough. The result could cost as much as gold, so a customer's contract sometimes stated what quality of ultramarine a painter had to use, and in which part of the picture.\n\nThis changed in the nineteenth century. In 1824 a French society offered a prize for a cheap way of making the same pigment artificially, and four years later the prize was awarded. The factory version was almost identical chemically, yet it cost a fraction of the price. A color once saved for the most important figure in a painting could now be used on wallpaper and in laundry products.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 2, why was it not enough simply to grind the stone?",
+     "options": [
+      "The stone was too hard to break.",
+      "The blue particles were too large.",
+      "Other minerals in it spoiled the color.",
+      "The powder would not mix with oil."
+     ],
+     "answer": "C",
+     "skill": "factual",
+     "explanation": "Grinding gave 'a dull, grayish powder, because lapis also contains white and gold-colored minerals', so C is correct. The stone could be ground (A), the size of the particles is not mentioned as a problem (B), and the powder was in fact mixed with wax, resin and oil (D)."
+    },
+    {
+     "prompt": "The phrase 'a fraction of' in the passage is closest in meaning to",
+     "options": [
+      "a small part of",
+      "exactly half of",
+      "slightly more than",
+      "about the same as"
+     ],
+     "answer": "A",
+     "skill": "vocabulary",
+     "explanation": "The prize was for 'a cheap way' of making the pigment, and it became cheap enough for wallpaper, so it cost only a small part of the old price (A). 'Exactly half' is more precise than the phrase allows (B), and C and D would mean that the color was still expensive."
+    },
+    {
+     "prompt": "What can be inferred about customers whose contracts mentioned ultramarine?",
+     "options": [
+      "They usually supplied the stone to the painter themselves.",
+      "They wanted control over the use of a costly material.",
+      "They preferred the artificial pigment to the natural one.",
+      "They had little interest in the subject of the picture."
+     ],
+     "answer": "B",
+     "skill": "inference",
+     "explanation": "The author links the contracts to the fact that the paint 'could cost as much as gold', so these customers wanted to decide how it was used (B). Nothing says that they supplied the stone (A). The artificial pigment did not exist yet (C), and choosing a part of the picture shows interest in it, not a lack of interest (D)."
+    },
+    {
+     "prompt": "Why does the author mention wallpaper and laundry products?",
+     "options": [
+      "To explain how the artificial pigment was discovered",
+      "To suggest that the factory version was of poor quality",
+      "To describe what the French society wanted to produce",
+      "To show how ordinary the color had become"
+     ],
+     "answer": "D",
+     "skill": "purpose",
+     "explanation": "The sentence contrasts a color 'once saved for the most important figure in a painting' with everyday goods, so D is correct. These goods came after the discovery (A). The factory version was 'almost identical chemically' (B), and the prize was for the pigment, not for such products (C)."
+    },
+    {
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How a rare and costly color became widely available",
+      "Why Renaissance painters preferred blue to other colors",
+      "How mining changed the mountains of Badakhshan",
+      "How chemists learned to clean natural stones"
+     ],
+     "answer": "A",
+     "skill": "main_idea",
+     "explanation": "The passage follows ultramarine from a stone brought from distant mines, through difficult preparation, to cheap factory production (A). It does not compare blue with other colors (B) or describe the effects of mining (C). The chemists made an artificial pigment; they did not clean stones (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t3-ap-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "subject": "physical science",
+   "title": "Why Popcorn Pops",
+   "text": "Put a few kernels of popcorn in a hot pan and wait. For some time nothing seems to happen. Then, one after another, the hard yellow seeds jump into the air and turn into soft white shapes. What causes this sudden change? The answer is water.\n\nEvery kernel holds a small amount of water inside a very strong shell. As the kernel gets hotter, the water turns into steam. The steam has no way out, so it pushes harder and harder against the shell. At the same time, the hard starch inside becomes soft, almost like jelly. When the temperature reaches about 180 degrees Celsius, the shell can no longer hold the steam, and it breaks. The soft starch bursts out, fills with tiny bubbles, and quickly cools. The white part that we eat is this starch.\n\nNot every kernel pops. If the shell has a small crack, the steam escapes slowly and never pushes hard enough. If the kernel is too dry, there is not enough steam. This is why people are told to keep popcorn in a closed container. Most other kinds of corn do not pop well either, because their shells let the steam out too easily.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 2, what breaks the shell of a kernel?",
+     "options": [
+      "The other kernels that hit it in the pan",
+      "The hard starch that grows inside it",
+      "The cold air that enters through a crack",
+      "The steam that pushes from inside it"
+     ],
+     "answer": "D",
+     "skill": "factual",
+     "explanation": "The steam 'pushes harder and harder against the shell' until the shell breaks, so D is correct. The passage does not say that kernels break each other (A). The starch becomes soft, not hard, before the shell breaks (B), and a crack stops a kernel from popping well (C)."
+    },
+    {
+     "prompt": "The word 'escapes' in the passage is closest in meaning to",
+     "options": [
+      "cools down",
+      "gets out",
+      "comes back",
+      "grows larger"
+     ],
+     "answer": "B",
+     "skill": "vocabulary",
+     "explanation": "Steam passes through a small crack in the shell, so 'escapes' means 'gets out' (B). The sentence is about steam leaving the kernel, not about its temperature (A). C is the opposite direction, and steam that leaves the kernel is not growing inside it (D)."
+    },
+    {
+     "prompt": "What can be inferred about popcorn that is left in an open bowl for many months?",
+     "options": [
+      "It will pop at a lower temperature.",
+      "Its shell will become much stronger.",
+      "It will probably not pop well.",
+      "Its starch will turn soft and white."
+     ],
+     "answer": "C",
+     "skill": "inference",
+     "explanation": "People should keep popcorn in a closed container because a dry kernel does not have enough steam. In an open bowl it can dry out, so it will probably not pop well (C). The passage does not say that dry kernels need less heat (A) or get stronger shells (B), and the starch becomes soft only when it is hot (D)."
+    },
+    {
+     "prompt": "How does paragraph 3 relate to paragraph 2?",
+     "options": [
+      "It explains why the process sometimes fails.",
+      "It gives a different reason why popcorn pops.",
+      "It describes the process in the past.",
+      "It lists the steps for cooking popcorn."
+     ],
+     "answer": "A",
+     "skill": "relationship",
+     "explanation": "Paragraph 2 explains how a kernel pops, and paragraph 3 begins 'Not every kernel pops' and gives the reasons (A). It uses the same explanation about steam, not a different one (B). It does not talk about the past (C) or give cooking steps (D)."
+    },
+    {
+     "prompt": "Why does the author ask a question in paragraph 1?",
+     "options": [
+      "To show that scientists do not know the answer",
+      "To invite readers to do an experiment",
+      "To prepare readers for the explanation that follows",
+      "To suggest that popcorn is hard to cook"
+     ],
+     "answer": "C",
+     "skill": "purpose",
+     "explanation": "The question 'What causes this sudden change?' is answered at once with 'water', and paragraph 2 explains how, so C is correct. The answer is known (A). The author describes a pan of popcorn as an example, but the question itself does not ask for an experiment (B), and cooking is not called difficult (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t3-ap-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "subject": "economics",
+   "title": "The Rebound Effect",
+   "text": "It seems self-evident that machines requiring less fuel will reduce the amount of fuel a country burns. In 1865, however, the English economist William Stanley Jevons argued that the reverse could occur. He observed that improved steam engines, which extracted far more work from each ton of coal, had been followed in Britain not by a fall in the demand for coal but by a dramatic rise. Engines that were cheaper to run had become worth installing in places where steam had previously been uneconomical.\n\nEconomists now describe this mechanism as a rebound effect. When efficiency lowers the cost of a service, such as heating a room, people tend to use more of it, offsetting part of the expected saving. How large the effect is remains contested. For home heating in wealthy countries, many estimates suggest that only a portion of the saving is lost, partly because there is a limit to how warm anyone wants a room to be. Where demand is far from satisfied, by contrast, the rebound could in principle be much larger, and total consumption might even grow.\n\nThe lesson is not that efficiency is futile. People who travel farther or live in warmer homes have gained something of value. What the rebound effect does imply is that efficiency alone cannot be counted on to shrink the use of a resource; governments may need other measures as well, such as higher prices or explicit limits.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 1, why did better engines lead to greater use of coal?",
+     "options": [
+      "Steam power became affordable in more places.",
+      "Each engine burned more coal than earlier ones had.",
+      "The new engines made coal cheaper to dig.",
+      "Old engines had to be replaced more frequently."
+     ],
+     "answer": "A",
+     "skill": "factual",
+     "explanation": "Engines that were 'cheaper to run' were installed 'in places where steam had previously been uneconomical', so A is correct. Each engine got more work out of a ton of coal, not less (B). The passage does not mention the cost of digging coal (C) or how often engines were replaced (D)."
+    },
+    {
+     "prompt": "The word 'offsetting' in the passage is closest in meaning to",
+     "options": [
+      "adding to",
+      "carefully measuring",
+      "canceling out",
+      "leading directly to"
+     ],
+     "answer": "C",
+     "skill": "vocabulary",
+     "explanation": "When people use more of a service, some of the expected saving disappears, so 'offsetting' means 'canceling out' (C). 'Adding to' is the opposite (A). Extra use does not measure the saving (B), and it reduces the saving instead of causing it (D)."
+    },
+    {
+     "prompt": "According to the reasoning in paragraph 2, where would a rebound effect in heating probably be largest?",
+     "options": [
+      "Where most homes are already kept at a comfortable temperature",
+      "Where the price of fuel rises as heaters become more efficient",
+      "Where the government limits how much fuel a home may use",
+      "Where most families cannot yet afford to heat their homes well"
+     ],
+     "answer": "D",
+     "skill": "inference",
+     "explanation": "The rebound could be larger 'where demand is far from satisfied', which describes families who still want much more heating than they can afford (D). In homes that are already comfortable, demand has nearly reached its limit (A). Higher prices (B) and limits (C) are named in paragraph 3 as ways of holding consumption down."
+    },
+    {
+     "prompt": "Why does the author mention that there is a limit to how warm anyone wants a room to be?",
+     "options": [
+      "To suggest that estimates of heating costs are unreliable",
+      "To help explain why some rebound effects are only partial",
+      "To show that Jevons misunderstood the behavior of families",
+      "To recommend that people in wealthy countries use less heat"
+     ],
+     "answer": "B",
+     "skill": "purpose",
+     "explanation": "The limit is given as a reason why 'only a portion of the saving is lost': once a room is warm enough, people stop using more heat (B). It supports the estimates and does not question them (A). Jevons is not criticized here (C), and the author describes behavior without giving advice about it (D)."
+    },
+    {
+     "prompt": "What is the main point of the passage?",
+     "options": [
+      "Efficient machines always cause people to use more fuel.",
+      "Jevons's argument applies only to the age of steam.",
+      "Efficiency has brought few real benefits to ordinary people.",
+      "Greater efficiency does not guarantee lower consumption."
+     ],
+     "answer": "D",
+     "skill": "main_idea",
+     "explanation": "The passage shows how savings can be partly or fully lost and concludes that 'efficiency alone cannot be counted on' to reduce use (D). 'Always' is too strong, because often only part of the saving is lost (A). The idea is applied to heating and driving today (B), and the author says that people 'have gained something of value' (C)."
+    }
+   ]
+  }
+ ],
+ "build_sentence": [
+  {
+   "slug": "t3-bs-1",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Have you seen the car keys?",
+   "frame": [
+    "They",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "door."
+   ],
+   "answer": [
+    "are",
+    "hanging",
+    "on the",
+    "back",
+    "of the"
+   ],
+   "tiles": [
+    "on the",
+    "back",
+    "are",
+    "of the",
+    "hanging"
+   ]
+  },
+  {
+   "slug": "t3-bs-2",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Do you need anything from the store?",
+   "frame": [
+    "Could you",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "of milk?"
+   ],
+   "answer": [
+    "get",
+    "me",
+    "a",
+    "small",
+    "carton"
+   ],
+   "tiles": [
+    "small",
+    "me",
+    "carton",
+    "a",
+    "get"
+   ]
+  },
+  {
+   "slug": "t3-bs-3",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "How long have you lived in this city?",
+   "frame": [
+    "I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "school."
+   ],
+   "answer": [
+    "have",
+    "lived",
+    "here",
+    "since",
+    "I",
+    "finished"
+   ],
+   "tiles": [
+    "since",
+    "I",
+    "lived",
+    "for",
+    "finished",
+    "have",
+    "here"
+   ]
+  },
+  {
+   "slug": "t3-bs-4",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Is the old fortress worth visiting?",
+   "frame": [
+    "Yes, it",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "ever visited."
+   ],
+   "answer": [
+    "is",
+    "one",
+    "of the",
+    "most unusual",
+    "places",
+    "I have"
+   ],
+   "tiles": [
+    "most unusual",
+    "I have",
+    "one",
+    "place",
+    "is",
+    "places",
+    "of the"
+   ]
+  },
+  {
+   "slug": "t3-bs-5",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Did you manage to get tickets for the match?",
+   "frame": [
+    "No, they",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "arrived."
+   ],
+   "answer": [
+    "had already",
+    "been",
+    "sold",
+    "by the time",
+    "we"
+   ],
+   "tiles": [
+    "sold",
+    "by the time",
+    "been",
+    "we",
+    "had already"
+   ]
+  },
+  {
+   "slug": "t3-bs-6",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "What should I do with these old batteries?",
+   "frame": [
+    "There is",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "them."
+   ],
+   "answer": [
+    "a",
+    "special",
+    "box",
+    "where",
+    "you can",
+    "leave"
+   ],
+   "tiles": [
+    "where",
+    "box",
+    "which",
+    "you can",
+    "a",
+    "leave",
+    "special"
+   ]
+  },
+  {
+   "slug": "t3-bs-7",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Why didn't you answer your phone this morning?",
+   "frame": [
+    "Sorry, I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "rang."
+   ],
+   "answer": [
+    "was",
+    "taking",
+    "a shower",
+    "when",
+    "it"
+   ],
+   "tiles": [
+    "a shower",
+    "it",
+    "was",
+    "when",
+    "taking"
+   ]
+  },
+  {
+   "slug": "t3-bs-8",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Will they still show the movie outdoors tonight?",
+   "frame": [
+    "They will cancel it",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "by six."
+   ],
+   "answer": [
+    "unless",
+    "the wind",
+    "has",
+    "died",
+    "down"
+   ],
+   "tiles": [
+    "died",
+    "will",
+    "the wind",
+    "down",
+    "unless",
+    "has"
+   ]
+  },
+  {
+   "slug": "t3-bs-9",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "What did your teacher say about your essay?",
+   "frame": [
+    "She suggested",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "shorter."
+   ],
+   "answer": [
+    "that",
+    "I",
+    "make",
+    "the introduction",
+    "a little"
+   ],
+   "tiles": [
+    "make",
+    "to",
+    "the introduction",
+    "that",
+    "a little",
+    "I"
+   ]
+  },
+  {
+   "slug": "t3-bs-10",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Are you enjoying your new job?",
+   "frame": [
+    "Definitely! Never",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "so friendly."
+   ],
+   "answer": [
+    "have",
+    "I",
+    "worked",
+    "with",
+    "people",
+    "who are"
+   ],
+   "tiles": [
+    "worked",
+    "who are",
+    "I",
+    "did",
+    "with",
+    "have",
+    "people"
+   ]
+  }
+ ],
+ "write_email": [
+  {
+   "slug": "t3-email-1",
+   "use": "test",
+   "scenario": "A month ago you joined an evening English conversation class at a language center. You like the teacher, but most of the topics and exercises are too easy for you. You have heard that there is a more advanced group on the same evenings.",
+   "to": "Ms. Ingrid Solberg, Course Coordinator",
+   "to_address": "i.solberg@languagecenter.example",
+   "subject": "Changing my conversation group",
+   "goals": [
+    "Say what you have enjoyed about the class.",
+    "Explain why your present group is not the right level for you.",
+    "Ask what you need to do to move to the advanced group."
+   ],
+   "review": {
+    "model_response": "Dear Ms. Solberg,\n\nMy name is Rustam Karimov, and I joined the Tuesday and Thursday conversation class a month ago. I have really enjoyed it so far. Mr. Bennett makes everyone feel comfortable, and I especially liked the lesson in which we interviewed each other for imaginary jobs.\n\nHowever, I am afraid the group is not quite the right level for me. We often practice the past tense and basic travel phrases, which I studied at school, and I usually finish the exercises long before the others. I would like more chances to discuss news and to explain my opinions in detail.\n\nI have heard that an advanced group meets on the same evenings. Could you tell me what I need to do to join it? I would be happy to take a level test or to visit one lesson first. I would also like to know whether the price is different.\n\nThank you for your help.\n\nKind regards,\nRustam Karimov",
+    "annotations": [
+     {
+      "point": "Praise before the problem",
+      "excerpt": "I especially liked the lesson in which we interviewed each other for imaginary jobs",
+      "note": "A specific memory answers the first goal and makes it clear that the request is not a complaint about the teacher."
+     },
+     {
+      "point": "Evidence for the reason",
+      "excerpt": "I usually finish the exercises long before the others",
+      "note": "The writer does not just say \"It is too easy\". This detail lets the coordinator judge the level for herself."
+     },
+     {
+      "point": "A polite, exact question",
+      "excerpt": "Could you tell me what I need to do to join it?",
+      "note": "The indirect question uses the correct word order (\"what I need\", not \"what do I need\") and suits an email to someone the writer does not know."
+     }
+    ]
+   }
+  }
+ ],
+ "write_academic_discussion": [
+  {
+   "slug": "t3-disc-1",
+   "use": "test",
+   "course": "business ethics",
+   "professor": {
+    "name": "Professor Okonjo",
+    "text": "When companies advertise a job, many of them leave out the salary or write only \"competitive pay.\" In some places the law now requires employers to state a salary range in every advertisement. Supporters say that this saves time and helps people know what their work is worth. Opponents reply that it makes negotiation harder and can cause bad feeling among employees who are already there. Do you think that companies should have to publish the salary in every job advertisement? Explain your view."
+   },
+   "students": [
+    {
+     "name": "Ines",
+     "text": "Yes, I think they should. Last year I went through three interviews for a job before I learned that the pay would not even cover my rent. Everyone lost time, including the company. When the salary is hidden, people who are new to the job market are the ones who guess wrong and ask for too little."
+    },
+    {
+     "name": "Daniyar",
+     "text": "I see the problem, but I would leave the decision to each company. My father has a small repair business, and he pays more when someone turns out to have rare skills. If he had to print a figure, the best people might not apply, and his present workers would start comparing. Pay depends on the person as well as on the job."
+    }
+   ],
+   "review": {
+    "model_response": "In my opinion, companies should have to publish a salary range, though not an exact figure. Daniyar's point about his father's business is a reasonable one, because an employer cannot know in advance how skilled the applicants will be. A range solves that problem: the repair shop could print a lower and an upper amount and explain that rare skills are paid at the top. I also think that comparison among workers is not always harmful. When my cousin found out that new employees at her store earned more than she did, she was upset, but the conversation with her manager led to a fair increase. If the numbers had been public, she would not have had to wait two years for it. Ines mentioned people who are new to the job market, and I would add those who move from another city, since they often have no idea what is normal there. For them, a printed range is the only honest starting point.",
+    "annotations": [
+     {
+      "point": "A position with a clear limit",
+      "excerpt": "companies should have to publish a salary range, though not an exact figure",
+      "note": "The writer answers the question directly and defines the position precisely, which makes the rest of the post easy to follow."
+     },
+     {
+      "point": "It solves a classmate's problem",
+      "excerpt": "the repair shop could print a lower and an upper amount and explain that rare skills are paid at the top",
+      "note": "The writer accepts Daniyar's example and shows how the rule could work in it. This is stronger than simply saying that he is wrong."
+     },
+     {
+      "point": "It adds a new group",
+      "excerpt": "I would add those who move from another city",
+      "note": "The writer builds on Ines's idea with a group that nobody has mentioned and gives the reason in the same sentence."
+     }
+    ]
+   }
+  }
+ ]
+}
