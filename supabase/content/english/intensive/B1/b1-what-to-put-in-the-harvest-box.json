@@ -6,7 +6,7 @@
   "documents": [
     {
       "title": "Instructions on the garden gate",
-      "text": "This Friday, the school garden will give out eight free harvest boxes to families. Six families have chosen the standard box. Two asked for a box without onions. The volunteer making each box should start with two cucumbers and four tomatoes. Then add one bunch of onions to each standard box. Use a white label for the standard box and a yellow label for the box with no onions. Write the collection name on the label, whichever color you use. Put the ready boxes on the long table in the shade of the gate. They can be collected from three until a quarter to four. If a family cannot come during that time, ask them to reply by two to make a new plan. There is no need to pick extra vegetables just in case. The small tomatoes next to the shed need another week to grow. If we run short, speak to the garden lead before promising that a box is ready."
+      "text": "This Friday, the school garden will give out eight free harvest boxes to families. Six families have chosen the standard box. Two asked for a box without onions. The volunteer making each box should start with two cucumbers and four tomatoes. Then add one bunch of onions to each standard box. Use a white label for the standard box and a yellow label for the box with no onions. Write the collection name on the label, whichever colour you use. Put the ready boxes on the long table in the shade of the gate. They can be collected from three until a quarter to four. If a family cannot come during that time, ask them to reply by two to make a new plan. There is no need to pick extra vegetables just in case. The small tomatoes next to the shed need another week to grow. If we run short, speak to the garden lead before promising that a box is ready."
     },
     {
       "title": "Marta checks the harvest",
@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. What should be on all eight labels?",
+      "prompt": "What should be on all eight labels?",
       "options": [
         "An onion symbol",
         "A time for each family",
@@ -33,10 +33,10 @@
         "A message saying what is missing"
       ],
       "answer": 2,
-      "explanation": "Both label colors need the name of the person collecting."
+      "explanation": "Both label colours need the name of the person collecting."
     },
     {
-      "prompt": "1. How many tomatoes are needed for the planned boxes?",
+      "prompt": "How many tomatoes are needed for the planned boxes?",
       "options": [
         "30",
         "32",
@@ -47,7 +47,7 @@
       "explanation": "Eight boxes with four tomatoes each require 32."
     },
     {
-      "prompt": "1. What should a volunteer do if there is not enough produce?",
+      "prompt": "What should a volunteer do if there is not enough produce?",
       "options": [
         "Pick all of the small tomatoes immediately.",
         "Leave families to divide vegetables on the table.",
@@ -58,7 +58,7 @@
       "explanation": "A lead must be consulted before a box is promised."
     },
     {
-      "prompt": "2. What should a family be told if older cucumbers are added?",
+      "prompt": "What should a family be told if older cucumbers are added?",
       "options": [
         "Bring them back if they are split.",
         "Store them at the gate until next week.",
@@ -69,7 +69,7 @@
       "explanation": "The reserve cucumbers are usable but should be eaten ahead of the fresh ones."
     },
     {
-      "prompt": "2. What does the note about the Karim family indicate?",
+      "prompt": "What does the note about the Karim family indicate?",
       "options": [
         "A ninth box must be prepared immediately.",
         "Their label was moved to the drawer.",
@@ -80,22 +80,22 @@
       "explanation": "A note and a name from last month do not confirm a booking this week."
     },
     {
-      "prompt": "2. How could the eight-box tomato count be met before damage is noticed?",
+      "prompt": "How does Marta expect to have enough tomatoes for eight boxes?",
       "options": [
-        "Find two tomatoes in the reserve box.",
-        "Return the small tomatoes to the garden next week.",
-        "Ask two of the families to share a box.",
-        "Use the 30 counted and two more that ripen by morning."
+        "Use the 30 she counted and two from the reserve box.",
+        "Use the 30 she counted and two of the small ones by the shed.",
+        "Ask two of the families to share one box.",
+        "Use the 30 she counted and two that will soon be ripe."
       ],
       "answer": 3,
-      "explanation": "The tray has 30 and two more may become ready, with no tomatoes in reserve."
+      "explanation": "She counted 30, and two more will probably be ready in the morning. There are no tomatoes in the reserve box."
     }
   ],
   "listening": [
     {
-      "prompt": "1. What problem does the parent raise at the start?",
+      "prompt": "What problem does the parent raise at the start?",
       "options": [
-        "A box was labeled with the wrong family name.",
+        "A box was labelled with the wrong family name.",
         "Nora did not order onions but received them.",
         "The school office is closing at three fifteen.",
         "Nora could arrive after the collection period."
@@ -104,7 +104,7 @@
       "explanation": "Her music lesson could delay her until ten to four, five minutes after the usual end."
     },
     {
-      "prompt": "1. Which possible solution still has to be checked?",
+      "prompt": "Which idea does the parent still have to check?",
       "options": [
         "Nora goes to her lesson with the box already packed.",
         "The garden lead gives Nora a different label.",
@@ -115,7 +115,7 @@
       "explanation": "The parent suggests Ilya could collect, then says she must check with him."
     },
     {
-      "prompt": "1. What will happen to the collection label for now?",
+      "prompt": "What will happen to the label on Nora’s box for now?",
       "options": [
         "It will be switched to white.",
         "It will show a time of 3:50.",
@@ -126,18 +126,18 @@
       "explanation": "The volunteer explicitly keeps the current name on the yellow label until a reply."
     },
     {
-      "prompt": "2. Why does the final box have only three tomatoes?",
+      "prompt": "Why does the eighth box have only three tomatoes?",
       "options": [
         "One tomato in the earlier count was split.",
         "One family took a box before it was finished.",
         "The two tomatoes on the plant were not ripe.",
-        "Lee used the fourth to mark the next list."
+        "Lee gave its fourth tomato to another family."
       ],
       "answer": 0,
       "explanation": "The two new tomatoes were picked, but one of the original thirty became unusable."
     },
     {
-      "prompt": "2. What does Marta want Lee to check in the messages?",
+      "prompt": "What does Marta want Lee to check in the messages?",
       "options": [
         "Whether the first seven boxes have been placed in the shade",
         "Which family volunteered to take a smaller share",
@@ -148,7 +148,7 @@
       "explanation": "A green-star message records which standard-box family had offered to take less."
     },
     {
-      "prompt": "2. What should the volunteer say if the change is not agreed by collection time?",
+      "prompt": "What should Lee do if nobody has agreed to the cucumber before the family comes?",
       "options": [
         "Say there is an extra tomato in the next box.",
         "Promise a cucumber replacement without asking.",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Countable quantities and enough",
-    "explanation": "Use many or a number with countable plural items like tomatoes. Use much with uncountable amounts like space or time. Enough works before a noun. Place enough after an adjective such as ripe.",
+    "focus": "How many and how much: many, much, a few, enough",
+    "explanation": "“How many tomatoes have we got?” We can count tomatoes: one, two, three.\n“How much time have we got?” We don’t count time like that.\n\nThings that we count: many, a few: many boxes, a few names.\nThings that we don’t count: much, a little: much space, a little water.\n\nEnough comes before a noun and after an adjective: enough boxes, but big enough.\n\nUsual mistake: “enough big”. Say “big enough”.\n\nRussian много and Uzbek ko‘p work for both many and much, so ask yourself: can I count it? In Russian, достаточно also comes before the adjective, so be careful with “big enough”.",
     "examples": [
       {
         "before": "There aren't much tomatoes in the reserve box.",
         "after": "There aren't many tomatoes in the reserve box.",
-        "why": "Tomatoes are countable plural items."
+        "why": "We can count tomatoes, so we need many."
       },
       {
         "before": "Are there boxes enough for eight shares?",
         "after": "Are there enough boxes for eight shares?",
-        "why": "Enough usually comes before the noun."
+        "why": "Boxes is a noun, so enough comes before it: enough boxes."
       },
       {
         "before": "The tomatoes are not enough ripe yet.",
         "after": "The tomatoes are not ripe enough yet.",
-        "why": "Enough follows the adjective ripe."
+        "why": "Ripe is an adjective, so enough comes after it: ripe enough."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "enough of"
         ],
         "answer": 1,
-        "explanation": "Use how many for a number of countable boxes."
+        "explanation": "We can count boxes, so we use how many."
       },
       {
         "prompt": "There isn't ___ space on the short table for all eight boxes.",
@@ -200,7 +200,7 @@
           "several"
         ],
         "answer": 0,
-        "explanation": "Space has an uncountable meaning here."
+        "explanation": "We don’t count space, so we use much."
       },
       {
         "prompt": "The vegetables are fresh ___ to give to someone today.",
@@ -211,7 +211,7 @@
           "much of"
         ],
         "answer": 0,
-        "explanation": "Enough follows the adjective fresh."
+        "explanation": "Enough comes after an adjective: fresh enough."
       },
       {
         "prompt": "We have thirty good tomatoes, but that is not ___ for eight standard shares of four.",
@@ -222,10 +222,10 @@
           "several of"
         ],
         "answer": 1,
-        "explanation": "Enough means the amount needed for the planned use."
+        "explanation": "Eight shares of four need thirty-two tomatoes, so thirty is not enough."
       },
       {
-        "prompt": "Which phrase means a small number of names?",
+        "prompt": "There are three or four names on the list. How do you say this?",
         "options": [
           "A little names",
           "A name many",
@@ -233,7 +233,7 @@
           "A few names"
         ],
         "answer": 3,
-        "explanation": "A few modifies a plural count noun."
+        "explanation": "We can count names, so we use a few."
       },
       {
         "prompt": "We have ___ cucumbers from Wednesday, so we can complete this box.",
@@ -244,10 +244,10 @@
           "any much"
         ],
         "answer": 1,
-        "explanation": "Cucumbers are countable, and a few is a usable small amount."
+        "explanation": "We can count cucumbers, so we use a few."
       },
       {
-        "prompt": "Which asks about the amount of time before the list closes?",
+        "prompt": "The list closes soon, and you want to know if you have to hurry. Which question is correct?",
         "options": [
           "How many time is left?",
           "How much time is left?",
@@ -255,7 +255,7 @@
           "Is it much the time left?"
         ],
         "answer": 1,
-        "explanation": "How much asks about an uncountable amount of time."
+        "explanation": "We don’t count time here, so we use how much."
       },
       {
         "prompt": "There is ___ room in the second drawer for the two labels.",
@@ -266,10 +266,10 @@
           "enough"
         ],
         "answer": 3,
-        "explanation": "Enough can modify the uncountable noun room."
+        "explanation": "We don’t count room here. It means space. Enough can go with it."
       }
     ],
-    "transfer": "Add three things to a box inventory and make up four counts. Write a 100-word handover using many, much, enough before a noun, and enough after an adjective. Ask a partner to identify each shortage."
+    "transfer": "Look into your fridge or a cupboard. Write about 100 words about what is there and what you need to buy. Use many, much and a few, enough before a noun and enough after an adjective. Then underline these words and check: can you count it?"
   },
   "vocabulary": [
     {
@@ -349,9 +349,9 @@
     "audience": "A new volunteer preparing the remaining family boxes",
     "first": "Give a two-minute handover using the notice and the harvest figures. Explain what goes in each kind of box, how to label it and what to say about an older cucumber.",
     "change": "One tomato is unusable and a family has said they can take a smaller share, but you cannot find that reply.",
-    "second": "Make a second one-minute handover and role-play a polite question to the garden lead. Explain what you will tell the family if its box is short.",
+    "second": "Make a second handover of one minute, and then ask the garden lead a polite question. Explain what you will tell the family if there is too little in its box. For the second part, play both people: ask your question, and then answer it as the garden lead. Listen and check two things: is the question polite, and are the numbers right?",
     "checklist": [
-      "Use the correct label colors",
+      "Use the correct label colours",
       "Give quantities without guessing",
       "State the normal collection end",
       "Suggest a next step for the shortage"
@@ -377,12 +377,12 @@
       "No more than 31 good tomatoes are available after the damage",
       "The gate team takes normal collection only until 3:45"
     ],
-    "change": "Two families arrive together. One person knows the correct name but not the label color, and another asks to collect a neighbor's box.",
+    "change": "Two families arrive together. One person knows the correct name but not the label colour, and another asks to collect a neighbour's box.",
     "deliverables": [
       "Make a box-count and actual-content table and mark the shortage",
       "Write a label key and a 60-word table sign",
       "Build a three-question collection check that does not reveal private details on the sign",
-      "Role-play two handovers and revise one confusing question"
+      "Write two short conversations at the table, both sides each time. Read them aloud, find one confusing question and make it better"
     ],
     "checklist": [
       "The table total matches actual contents",

@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. Why should a visitor be shown just one example turn?",
+      "prompt": "According to the instructions, why should a visitor be shown just one example turn?",
       "options": [
         "Equipment will be taken away at three.",
         "The teams may run out of counters.",
@@ -36,7 +36,7 @@
       "explanation": "The notice prioritises one clear turn and a short game."
     },
     {
-      "prompt": "1. Which boxes can be cut up?",
+      "prompt": "Which boxes can be cut up?",
       "options": [
         "The four with a blue mark",
         "The six in the store",
@@ -47,18 +47,18 @@
       "explanation": "The colour mark identifies the four boxes available for cutting."
     },
     {
-      "prompt": "1. Who should test a game at three?",
+      "prompt": "Who should test a game at three?",
       "options": [
         "The person who wrote its rules",
-        "Somebody outside the team",
         "The visitor with the most points",
+        "Somebody outside the team",
         "The supervisor who buys supplies"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "An outside tester has to play without relying on its makers' notes."
     },
     {
-      "prompt": "2. What was unclear about the marble course?",
+      "prompt": "What was unclear about the marble course?",
       "options": [
         "How many people could play",
         "Whether the marble had to finish in one space",
@@ -69,7 +69,7 @@
       "explanation": "The tester could not distinguish stopping in the space from passing through it."
     },
     {
-      "prompt": "2. Why did the next picture-toss player wait?",
+      "prompt": "Why did the next picture-toss player wait?",
       "options": [
         "The picture of a turn had been removed.",
         "The previous player could not see where to put the counters.",
@@ -80,9 +80,9 @@
       "explanation": "The tester picked up counters and searched for somewhere to put them."
     },
     {
-      "prompt": "2. How could a picture of the finished table help?",
+      "prompt": "How could a picture of the finished table help?",
       "options": [
-        "It could show how to cut a blue box.",
+        "It could show makers how to build a second game.",
         "A volunteer could reset it without asking the maker.",
         "Visitors could record a score before playing.",
         "It could replace the first example turn."
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. Why can Asha not cut the first box?",
+      "prompt": "Why can Asha not cut the first box?",
       "options": [
         "It is too heavy to turn over.",
         "It is marked for the marble course.",
@@ -104,7 +104,7 @@
       "explanation": "Pavel says it has no blue mark and is needed at the end."
     },
     {
-      "prompt": "1. How will the ball show it has scored?",
+      "prompt": "How will the ball show it has scored?",
       "options": [
         "It will stop inside a painted line.",
         "It will reach the game behind it.",
@@ -115,7 +115,7 @@
       "explanation": "The added strip makes a sound when the ball reaches it."
     },
     {
-      "prompt": "1. What will Asha make?",
+      "prompt": "What does Asha offer to make at the end of the conversation?",
       "options": [
         "A small card ramp",
         "A tray for the three balls",
@@ -126,7 +126,7 @@
       "explanation": "Asha offers to make the tray at the end."
     },
     {
-      "prompt": "2. Where should the line form?",
+      "prompt": "Before opening, where does the supervisor want the queue to go?",
       "options": [
         "By the middle aisle",
         "Inside the hall",
@@ -137,7 +137,7 @@
       "explanation": "Keeping the middle free lets people pass."
     },
     {
-      "prompt": "2. Which game is too long to turn on its table?",
+      "prompt": "Which game is too long to turn on its table?",
       "options": [
         "The picture toss",
         "The game with the shortest list",
@@ -148,10 +148,10 @@
       "explanation": "The volunteer says the course ramp would stick out."
     },
     {
-      "prompt": "2. What should be checked from a visitor's position?",
+      "prompt": "What should the volunteer check from a visitor’s position?",
       "options": [
         "Whether balls roll through the goal",
-        "Whether the hall still needs a table",
+        "Whether the ramp of the marble course is straight",
         "Whether both games last two minutes",
         "Whether they can see the instruction card from the right"
       ],
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Purpose with to and so that",
-    "explanation": "Use to + verb for the aim of an action when the same person does both. Use so that + subject + verb when naming a separate person or result. Use for with a noun to name intended use, such as a tray for the balls.",
+    "focus": "Saying why: to, so that, for",
+    "explanation": "“I put a tray here to hold the balls.” To + a plain verb gives the reason.\n“I put a tray here so that people can find the balls.” After so that we need a person or a thing and a verb.\n“This is a tray for the balls.” For + a noun tells us what the thing is used for.\n\nWhen do we use so that? Mostly when one person does something and another person can then do something: I put it here, and people can find it.\n\nUsual mistake: “for hold the balls” or “for to hold”. To give a reason, use to: “to hold the balls”.\n\nIn Russian, чтобы is used in both cases. In English, choose between to and so that.",
     "examples": [
       {
         "before": "We drew a line for show the start.",
         "after": "We drew a line to show the start.",
-        "why": "Use to before the purpose verb show."
+        "why": "We drew the line for a reason, and show is a verb, so we need to."
       },
       {
         "before": "Put a tray here so find it.",
         "after": "Put a tray here so that visitors can find it.",
-        "why": "Name the person after so that."
+        "why": "After so that we need a person and a verb: visitors can find it."
       },
       {
         "before": "A tray to the counters sits there.",
         "after": "A tray for the counters sits there.",
-        "why": "For introduces the intended objects."
+        "why": "The tray is there to keep counters in. Counters is a noun, so we use for."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "because of"
         ],
         "answer": 1,
-        "explanation": "Hold is a purpose verb after to."
+        "explanation": "To and a verb tell us why we did it."
       },
       {
         "prompt": "Move the card _____ people can read it from the right.",
@@ -200,7 +200,7 @@
           "despite"
         ],
         "answer": 1,
-        "explanation": "So that introduces a separate subject and result."
+        "explanation": "After so that we have a new subject, people, and a verb."
       },
       {
         "prompt": "We kept two boxes _____ transport.",
@@ -211,10 +211,10 @@
           "until of"
         ],
         "answer": 0,
-        "explanation": "Transport here is a noun."
+        "explanation": "Transport is a noun here, so we use for."
       },
       {
-        "prompt": "Which sentence properly names the volunteer's purpose?",
+        "prompt": "Why did she make the picture? To make things easier for new volunteers. Which sentence is correct?",
         "options": [
           "She made a picture for help new volunteers.",
           "She made a picture to new volunteers can help.",
@@ -222,7 +222,7 @@
           "She made a picture to help new volunteers."
         ],
         "answer": 3,
-        "explanation": "To help is a clear purpose clause."
+        "explanation": "To and a verb give the reason: to help."
       },
       {
         "prompt": "Mark the wall _____ players know that they have scored.",
@@ -233,7 +233,7 @@
           "so that"
         ],
         "answer": 3,
-        "explanation": "The clause has the subject players and verb know."
+        "explanation": "After so that we have a subject, players, and a verb, know."
       },
       {
         "prompt": "There is a shelf _____ spare cards.",
@@ -244,7 +244,7 @@
           "in order"
         ],
         "answer": 2,
-        "explanation": "For links the shelf to its contents."
+        "explanation": "Spare cards is a noun, so we use for."
       },
       {
         "prompt": "We tested the game _____ whether the turn was too long.",
@@ -255,10 +255,10 @@
           "for saw"
         ],
         "answer": 1,
-        "explanation": "The same people tested and wanted to see the result."
+        "explanation": "To and a verb tell us why we tested the game."
       },
       {
-        "prompt": "Which instruction makes the purpose explicit?",
+        "prompt": "Which instruction tells you why you have to move the line?",
         "options": [
           "Move the line when the centre is clear.",
           "Move the line past the centre door.",
@@ -266,10 +266,10 @@
           "Move the line and count the people."
         ],
         "answer": 2,
-        "explanation": "To keep names the reason for moving the line."
+        "explanation": "To keep the centre clear is the reason."
       }
     ],
-    "transfer": "Write two signs using to for one instruction and so that for an instruction addressed to somebody else. Ask a second reader to name the purpose from each sign."
+    "transfer": "Write three small signs for a games table: one with to, one with so that and one with for. Read each sign again after a short break. Does it say clearly why the thing is there?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "The volunteer who takes your place",
     "first": "Use the report to prepare a two-minute explanation of one chosen game. Explain a turn, its ending and the reset. Record two versions, one for a visitor and one for a helper.",
     "change": "You lose the long table and have to welcome people from the right side.",
-    "second": "Give the helper a second handover. Say which game changes direction and what is checked from the new position.",
+    "second": "Give the helper a second handover. Say which game changes direction and what is checked from the new position. Record it. Then follow your own words with real objects on a table. Which step was missing?",
     "checklist": [
       "Explains the turn without a long story",
       "Names both the goal and the reset",
@@ -385,7 +385,7 @@
     "checklist": [
       "Every position works from the marked approach",
       "The boxes needed later stay whole",
-      "The test includes a reset by somebody new"
+      "You have reset the game yourself, one day later, using only the card"
     ]
   }
 }

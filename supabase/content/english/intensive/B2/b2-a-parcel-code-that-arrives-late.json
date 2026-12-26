@@ -20,12 +20,12 @@
     },
     {
       "title": "Parcel team voice memo after closing",
-      "text": "I have checked the two records with the courier. Please do not close K84 as a customer error. The terminal can give the same expired message after entering a code for a different order, so the log entry at 19:51 is not enough to tell us whose code was used. Meanwhile, a later attempt at 20:08 terminal time appears in the maintenance log. If the eleven-minute difference stayed the same, that would be 19:57 network time, which is closer to the customer's estimate. Even so, we need to check the record before drawing a firm conclusion. V31 is easier to explain: the customer says 'number two' came from the sign in the old photo, not the text in the message. I have put the new map in the help page queue. For the next two days, if a customer calls before leaving home, give the bank number first and name the east ticket-hall entrance. Do not describe a locker by its color. Some of the doors are being repainted tonight."
+      "text": "I have checked the two records with the courier. Please do not close K84 as a customer error. The terminal can give the same expired message after entering a code for a different order, so the log entry at 19:51 is not enough to tell us whose code was used. Meanwhile, a later attempt at 20:08 terminal time appears in the maintenance log. If the eleven-minute difference stayed the same, that would be 19:57 network time, which is closer to the customer's estimate. Even so, we need to check the record before drawing a firm conclusion. V31 is easier to explain: the customer says 'number two' came from the sign in the old photo, not the text in the message. I have put the new map in the help page queue. For the next two days, if a customer calls before leaving home, give the bank number first and name the east ticket-hall entrance. Do not describe a locker by its colour. Some of the doors are being repainted tonight."
     }
   ],
   "reading": [
     {
-      "prompt": "1. What information should a desk worker request in public?",
+      "prompt": "What information should a desk worker request in public?",
       "options": [
         "The customer's full code",
         "The terminal's administrator number",
@@ -36,7 +36,7 @@
       "explanation": "The procedure says to use the reference and avoid asking for the full code publicly."
     },
     {
-      "prompt": "1. What determines whether the terminal can open a locker during collection?",
+      "prompt": "What determines whether the terminal can open a locker during collection?",
       "options": [
         "The instant the courier sent the first text only",
         "Whether the customer's phone is online at the terminal",
@@ -47,10 +47,10 @@
       "explanation": "The locally timed window controls whether a valid code can open a door."
     },
     {
-      "prompt": "1. When is supervised collection no longer available?",
+      "prompt": "When is supervised collection no longer available?",
       "options": [
-        "As soon as the mobile notification appears late",
-        "Before the station desk reaches six in the evening",
+        "As soon as a customer reports that the text was late",
+        "When the terminal’s clock is found to be running fast",
         "If the customer first went to the wrong bank",
         "Once the locker has been assigned to the returning courier"
       ],
@@ -58,7 +58,7 @@
       "explanation": "The service note gives assignment for return as the limit on supervised collection."
     },
     {
-      "prompt": "2. With an eleven-minute clock difference, what is 19:51 on the terminal in network time?",
+      "prompt": "If the terminal is eleven minutes fast, what is 19:51 on its clock in network time?",
       "options": [
         "19:51",
         "20:02",
@@ -69,42 +69,42 @@
       "explanation": "A fast terminal shows eleven minutes later than the real network reading, so subtract eleven."
     },
     {
-      "prompt": "2. What does the supervisor warn readers not to assume?",
+      "prompt": "What does the supervisor warn readers not to assume?",
       "options": [
-        "That the text for K84 contained any deadline.",
-        "That V31 had a different order reference.",
-        "That a second entrance existed before last month.",
-        "That the earlier log entry came from the person who reported the problem."
+        "That the text for K84 was sent before 19:00.",
+        "That the V31 customer read the message before going to the bank.",
+        "That Bank Twelve is near a different entrance.",
+        "That the K84 customer made the 19:51 attempt."
       ],
       "answer": 3,
-      "explanation": "The person and source of the entered code are unverified."
+      "explanation": "It is not confirmed who made the attempt or where the code came from."
     },
     {
-      "prompt": "2. How does the issue for V31 differ from K84?",
+      "prompt": "How does the issue for V31 differ from K84?",
       "options": [
         "The correct bank was locked because its notification was never sent.",
-        "The case concerns finding the right bank rather than uncertainty about expiry.",
         "The customer entered two codes into the same terminal.",
+        "The V31 customer had trouble with the place, not with the time.",
         "The station did not load V31 until the desk had closed."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The text arrived on time, but the person went to the wrong location."
     }
   ],
   "listening": [
     {
-      "prompt": "1. How does the customer say they identified Bank Twelve?",
+      "prompt": "How does the customer say they identified Bank Twelve?",
       "options": [
-        "From the old map",
         "From the text message",
+        "From the old map",
         "From the other person at the terminal",
-        "From the yellow color of the doors"
+        "From the yellow colour of the doors"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "They remember checking the bank number from the text."
     },
     {
-      "prompt": "1. What detail is recorded as an estimate?",
+      "prompt": "Which detail does the desk worker keep as an estimate?",
       "options": [
         "The written deadline printed in the message",
         "The time on the customer's phone before entering the hall",
@@ -115,29 +115,29 @@
       "explanation": "The customer recalls 7:56 or a minute later; the worker logs that as approximate."
     },
     {
-      "prompt": "1. What has to be checked before supervised pickup can be offered?",
+      "prompt": "What has to be checked before supervised collection can be offered for K84?",
       "options": [
         "Whether the locker has been assigned for return",
         "Whether Bank Two has been repainted",
         "Whether the earlier customer read a different code",
-        "Whether the person can like the new map online"
+        "Whether the customer has seen the new map online"
       ],
       "answer": 0,
       "explanation": "Being on site does not rule out assignment for return."
     },
     {
-      "prompt": "2. Why does the team keep the later attempt under review?",
+      "prompt": "Why does the team keep the later attempt under review?",
       "options": [
         "It happened before the parcel was loaded and so must be an error.",
-        "It proves that the earlier lock time was from Bank Two.",
-        "The time fits the customer's account more closely but does not establish who tried.",
-        "It shows the real time clock in the help page was eleven minutes fast."
+        "It proves that the 19:51 attempt was made by the V31 customer at Bank Two.",
+        "Its time fits the customer’s story, but it does not show who tried.",
+        "It shows that the terminal’s clock had been corrected by then."
       ],
       "answer": 2,
       "explanation": "20:08 terminal time would be 19:57 on the network, a closer but incomplete match."
     },
     {
-      "prompt": "2. Where did the V31 customer say they got the wrong bank number?",
+      "prompt": "Where did the V31 customer say they got the wrong bank number?",
       "options": [
         "The current text",
         "An outdated picture of the sign",
@@ -148,40 +148,40 @@
       "explanation": "The customer links number two to the old image."
     },
     {
-      "prompt": "2. What temporary directions should staff emphasize?",
+      "prompt": "What temporary directions should staff emphasise?",
       "options": [
-        "The courier name and the color of the doors",
+        "The courier name and the colour of the doors",
         "The station reopening schedule and the order code",
         "The address of the returning courier",
         "The bank number and the east ticket-hall entrance"
       ],
       "answer": 3,
-      "explanation": "The voice memo asks staff to use the number, name the east entrance and avoid color."
+      "explanation": "The voice memo asks staff to use the number, name the east entrance and avoid colour."
     }
   ],
   "grammar": {
-    "focus": "Degrees of certainty about past events",
-    "explanation": "Use must have plus a past participle for a strong deduction from evidence. Use may or might have for a possible explanation. Use can't have for a deduction that conflicts with reliable evidence. A confused timeline seldom justifies certainty about who acted.",
+    "focus": "How sure are you about the past? must have, might have, can’t have",
+    "explanation": "“He must have used the wrong code.” I’m almost certain, because I have a good reason.\n“He might have used another phone.” It’s possible. May have means the same.\n“He can’t have read it at 19:40. It arrived at 19:54.” It was impossible.\n\nHow to build them: must, might, may or can’t + have + past participle: must have seen, might have been.\nIf something was done by somebody, add been: “The log must have been changed.”\n\nUsual mistake: “must been”, or “can’t have saw”. We need have, and then seen.\n\nBefore you write must have, ask yourself: is any other explanation possible? If so, use might have.",
     "examples": [
       {
         "before": "The first attempt must been someone else.",
         "after": "The first attempt might have been someone else.",
-        "why": "May or might have been expresses a live possibility; it also repairs the verb construction."
+        "why": "We need have before been. Might fits too, because we only know that this is possible."
       },
       {
         "before": "The worker can't have saw the message at 19:40.",
         "after": "The worker can't have seen the 19:54 message at 19:40 if the receipt time is correct.",
-        "why": "After have, choose the participle seen. Give the condition that supports the negative deduction."
+        "why": "After have we need the past participle seen. The new sentence also gives the reason: the message came later."
       },
       {
         "before": "If the clock offset was fixed, the attempt should have happened at 19:57 exactly.",
         "after": "If the clock offset was fixed at eleven minutes, the 20:08 attempt must have happened at 19:57 network time.",
-        "why": "The number follows from the stated condition. It says nothing about who entered the code."
+        "why": "If the clock was exactly eleven minutes fast, there is only one possible time, so we can say must have."
       }
     ],
     "questions": [
       {
-        "prompt": "The notice arrived at 19:54. Without an earlier copy, the customer ___ read that notice at 19:40.",
+        "prompt": "The notice arrived at 19:54, and there was no earlier copy. So the customer ___ read it at 19:40.",
         "options": [
           "must have",
           "can't have",
@@ -189,10 +189,10 @@
           "might has"
         ],
         "answer": 1,
-        "explanation": "The stated receipt time makes that earlier reading impossible under the given condition."
+        "explanation": "At 19:40 there was nothing to read yet, so it was impossible: can’t have read."
       },
       {
-        "prompt": "The record could match this customer or a different one. It ___ come from someone else.",
+        "prompt": "We don’t know whose record this is. It may be this customer’s, but it ___ come from someone else.",
         "options": [
           "must have",
           "can't have",
@@ -200,10 +200,10 @@
           "might has"
         ],
         "answer": 2,
-        "explanation": "Might have leaves the identity uncertain."
+        "explanation": "We don’t know, so we need a possibility: might have come."
       },
       {
-        "prompt": "Choose the grammatically correct possibility.",
+        "prompt": "Perhaps the customer saw an error for another order. Which sentence is correct?",
         "options": [
           "The screen may have showed an error for another order.",
           "The screen may shown an error for another order.",
@@ -211,21 +211,21 @@
           "The screen may have shown an error for another order."
         ],
         "answer": 3,
-        "explanation": "May takes have, followed by the participle shown."
+        "explanation": "After may we need have and the past participle shown."
       },
       {
-        "prompt": "Which states a strong deduction rather than a possibility?",
+        "prompt": "Two people checked the clocks, and the difference was clear. You are almost certain about the reason. Which sentence says this?",
         "options": [
           "The terminal might have been fast.",
           "The terminal could have been fast.",
           "The terminal may have been fast.",
-          "The terminal must have been fast if the checked clocks differed this way."
+          "The terminal must have been fast."
         ],
         "answer": 3,
-        "explanation": "Must have marks the strongest affirmative conclusion in the choices."
+        "explanation": "Must have been is for something you are almost certain about. The others show only a possibility."
       },
       {
-        "prompt": "The doors were painted only after closing. If the customer arrived before closing, they ___ seen the new color then.",
+        "prompt": "The doors were painted after closing. The customer came before closing, so they ___ seen the new colour then.",
         "options": [
           "can't have",
           "must have",
@@ -233,10 +233,10 @@
           "can't has"
         ],
         "answer": 0,
-        "explanation": "The earlier arrival rules out seeing the later color."
+        "explanation": "The new colour wasn’t there yet, so it was impossible: can’t have seen."
       },
       {
-        "prompt": "Rewrite 'Perhaps the map sent them to Bank Two' as a past possibility.",
+        "prompt": "“Perhaps the map sent them to Bank Two.” Which sentence means the same?",
         "options": [
           "The map may has sent them to Bank Two.",
           "The map may have sent them to Bank Two.",
@@ -244,10 +244,10 @@
           "The map must have send them to Bank Two."
         ],
         "answer": 1,
-        "explanation": "May have plus sent conveys an uncertain past cause."
+        "explanation": "May have sent means perhaps it sent. Must have would mean that we are almost certain."
       },
       {
-        "prompt": "Which observation should remain tentative until the order is matched?",
+        "prompt": "Nobody has matched the order yet, so you can’t be sure about the later attempt. Which sentence is right?",
         "options": [
           "The later attempt must have used K84's code.",
           "The later attempt can't have used K84's code.",
@@ -255,21 +255,21 @@
           "The later attempt might have used K84's code."
         ],
         "answer": 3,
-        "explanation": "Might have keeps open the other possible identities."
+        "explanation": "Might have used is correct in form and leaves other explanations open."
       },
       {
-        "prompt": "Which report uses a strong deduction with complete verb forms?",
+        "prompt": "The clock hadn’t changed, so you are almost certain about the time of the earlier log. Which sentence is correct?",
         "options": [
           "The earlier log must been recorded at 19:40.",
           "The earlier log must have be recorded at 19:40.",
           "The earlier log must have recording at 19:40.",
-          "The earlier log must have been recorded at 19:40 if the offset was unchanged."
+          "The earlier log must have been recorded at 19:40."
         ],
         "answer": 3,
-        "explanation": "The passive past deduction uses must have been followed by the participle."
+        "explanation": "The log didn’t record itself, so we need must have been and the past participle recorded."
       }
     ],
-    "transfer": "Write five lines for a supervisor. Make one firm timing deduction with its assumption, two possible explanations and one impossible interpretation. In the final line, say what next observation could change one guess into a supported finding."
+    "transfer": "Something small has disappeared at home, for example your keys. Write five lines: one thing that must have happened, two that might have happened and one that can’t have happened. In the last line, say what you could check to find out."
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "A supervisor handling a complaint and a colleague covering the ticket desk",
     "first": "Give a 2–3 minute handover. Convert both terminal times, distinguish the confirmed clock observation from an inferred match, and present what you can offer to the customer now.",
     "change": "The courier has just locked in the return route for K84. V31 is still in a locker, and a parent is collecting it after the desk closes.",
-    "second": "Record a new two-minute handover. Say which action is still possible for each parcel, what directions the parent can use, and what response needs a different team.",
+    "second": "Record a new two-minute handover. Say which action is still possible for each parcel, what directions the parent can use, and what response needs a different team. Listen to it as the parent. Check two things: do you know which door to use and when, and was anything promised that may not happen?",
     "checklist": [
       "Use both reference numbers correctly",
       "Avoid asking for the full private code",
@@ -382,7 +382,7 @@
       "Create a two-case timeline with normalized times and one unknown for each case",
       "Draft a readable counter notice with bank and entrance information",
       "Build a one-page exception tree with the first person, record and decision for each route",
-      "Role-play the closing announcement, then write a paper fallback that avoids a promise to reopen lockers"
+      "Record the closing announcement and listen to it once as a tired traveller. Then write a paper version that doesn’t promise to open the lockers again"
     ],
     "checklist": [
       "Any converted time follows the stated offset assumption",

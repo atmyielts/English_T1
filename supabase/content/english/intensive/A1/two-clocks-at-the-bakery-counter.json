@@ -2,402 +2,477 @@
   "slug": "two-clocks-at-the-bakery-counter",
   "title": "Two clocks at the bakery counter",
   "level": "A1",
-  "summary": "It is your first day at the bakery counter. Use a job card and a tea-break note to find out who puts each bag on the pickup shelf. Check which clock works. Then tell a customer where and when to get their bread, and write a four-line card for a helper.",
+  "summary": "Jasmin starts her first job in a bakery. There are two clocks on the wall, and they show different times! Read about her day and the people she works with. Use he, she and they to talk about what people do every day.",
   "documents": [
     {
-      "title": "Morning Job Card",
-      "text": "Nina opens the door at 9:00. Customers wait by the door before it opens. The pickup shelf is next to the counter. There are two bags for pickup this morning. The white bag has rye bread. Nina puts it on the shelf at 9:10. The blue bag has oat bread. Ben puts it on the shelf at 9:20. These are the first times customers can get the bags. Customers can also come later, before 10:00. Use the shelf clock for the pickup times. At the counter, ask each customer for the name of their bread. Then show them the pickup shelf."
+      "title": "Jasmin’s first job",
+      "text": "Jasmin is nineteen, and today is her first day at the bakery. She gets up at five o’clock. It is dark, and the streets are empty. But the bakery is warm, and it smells wonderful.\n\nHer boss is Mr Bruno. He makes the bread at night, and he sings when he works. Jasmin puts the bread on the shelves. She sells it at the counter.\n\nThere are two clocks on the wall. One clock says 6:50, and the other says 7:00. “Which one is right?” asks Jasmin.\n\nMr Bruno laughs. “The small clock is right. The big clock is ten minutes fast. My son Marco works here too, and he always comes late. He looks at the big clock, and then he runs! I keep it fast because of Marco.”"
     },
     {
-      "title": "Note for the Tea Break",
-      "text": "Hi Jo,\nI start my tea break at 9:15. I come back to the counter at 9:30. Ben stays at the counter with you. The white bag is on the pickup shelf before I go. The blue bag is still behind the counter when I leave. Ben puts it on the shelf at the time on the job card. If someone comes early for the blue bag, show them the chair by the window. They can wait there. There is a small card and a pen next to the chair. Write the bread name on the card if a customer wants a note.\nThanks,\nNina"
+      "title": "Who does what?",
+      "text": "BRUNO’S BAKERY: OUR DAY\n\nMr Bruno makes the bread. He starts at midnight and finishes at 7 in the morning. Then he goes home and sleeps.\n\nMarco drives the van. He takes bread to two schools and a hotel. He leaves at 7:30 and comes back at 9:30.\n\nJasmin works at the counter from 7 to 1. She has a break at 10. She doesn’t work on Sunday.\n\nMrs Bruno makes the cakes. She works in the afternoon. She answers the phone too.\n\nOur customers like fresh bread! We don’t sell old bread. In the evening we give it to people who need it."
     }
   ],
   "recordings": [
     {
-      "title": "Nina Shows Jo the Counter",
-      "text": "Hi, Jo. Come to the counter with me. I open the door at nine. Look, the first two customers are here. They wait by the door while I open it. Now look at the shelf clock. It says nine ten. I have the white bag in my hand. This bag has rye bread. I put it on the pickup shelf now. See the shelf next to the counter? That is where the customers get it. The blue bag is for oat bread. It stays behind the counter for now. Leave that bag there. Ben comes to put it out later."
+      "title": "Mr Bruno talks to Jasmin",
+      "text": "Good morning, Jasmin! Are you ready? Listen. The first customers come at seven. The old man in the grey hat is Mr Popov. He comes every day, and he always buys the same thing: one small white loaf. He doesn’t hear very well, so speak slowly. Then the students come. They want coffee and something sweet, and they never have a lot of time. At eight o’clock a woman comes with her two dogs. The dogs stay outside! She takes three brown loaves for her café. OK, I’m tired. I’m going home to bed. Marco is here until half past seven. Good luck!"
     },
     {
-      "title": "Ben's Message for Jo",
-      "text": "Hi, Jo. It's Ben. Here's a quick message about the clocks. I check the two clocks before I put out the blue bag. First the shelf clock says nine fifteen. Five minutes later it says nine twenty. The door clock says eight fifty both times. The door clock has stopped. Use the shelf clock today. It is nine twenty now. I put the blue bag on the pickup shelf now. It has the oat bread. A customer is in the chair by the window. Please tell her the oat bread is ready. She can come to the shelf and get it."
+      "title": "A customer at the counter",
+      "text": "Woman: Good morning. Is Mr Bruno here?\nJasmin: No, sorry. He sleeps in the morning. Can I help you?\nWoman: Yes, please. My daughter has a birthday on Saturday. She wants a cake with strawberries.\nJasmin: Mrs Bruno makes the cakes. She comes at one o’clock.\nWoman: Oh, I work in the afternoon.\nJasmin: No problem. Write your number here. She can call you.\nWoman: Thank you. Is that clock right? Is it nine o’clock?\nJasmin: No, look at the small clock. It’s ten to nine.\nWoman: Great! Then I have time for a coffee."
     }
   ],
   "reading": [
     {
-      "prompt": "In Morning Job Card, what time does Nina open the door?",
+      "prompt": "Read “Jasmin’s first job”. What time of day does the story start?",
       "options": [
-        "9:10",
-        "9:20",
-        "9:00",
-        "10:00"
+        "In the afternoon",
+        "At midnight",
+        "Early in the morning",
+        "In the evening"
       ],
       "answer": 2,
-      "explanation": "The first line says Nina opens the door at 9:00."
+      "explanation": "Jasmin gets up at five o’clock, and it is dark."
     },
     {
-      "prompt": "In Morning Job Card, which line tells you what to do when a customer comes to the counter?",
+      "prompt": "What does Jasmin do in the bakery?",
       "options": [
-        "Ask for the name of their bread.",
-        "Put the blue bag behind the counter.",
-        "Sit in the chair by the window.",
-        "Write the time on the white bag."
-      ],
-      "answer": 0,
-      "explanation": "Near the end, the card tells the helper to ask each customer for the bread name."
-    },
-    {
-      "prompt": "You read 9:12 on the shelf clock. In Morning Job Card, which bag can a customer get now?",
-      "options": [
-        "Only the blue bag",
-        "Both bags",
-        "Neither bag",
-        "Only the white bag"
-      ],
-      "answer": 3,
-      "explanation": "The white bag goes on the shelf at 9:10 and the blue bag goes out at 9:20."
-    },
-    {
-      "prompt": "In Note for the Tea Break, how long is Nina away from the counter?",
-      "options": [
-        "Five minutes",
-        "Fifteen minutes",
-        "Ten minutes",
-        "Thirty minutes"
+        "She sings to people.",
+        "She sells the bread.",
+        "She drives the van.",
+        "She makes the bread."
       ],
       "answer": 1,
-      "explanation": "Nina leaves at 9:15 and says she comes back at 9:30, fifteen minutes later."
+      "explanation": "She puts the bread on the shelves and sells it at the counter."
     },
     {
-      "prompt": "What does Note for the Tea Break help Jo do?",
+      "prompt": "The big clock says 7:00. What time is it?",
       "options": [
-        "Find out how to open the bakery door",
-        "Learn how to check the two clocks",
-        "Help customers while Nina is away",
-        "Choose a new pickup time for both bags"
+        "7:00",
+        "6:00",
+        "7:10",
+        "6:50"
       ],
-      "answer": 2,
-      "explanation": "Nina gives her break times and tells Jo where early customers can wait."
+      "answer": 3,
+      "explanation": "The big clock is ten minutes fast, so it is 6:50."
     },
     {
-      "prompt": "In Note for the Tea Break, someone comes early for the blue bag and wants a note. What does Jo write?",
+      "prompt": "Why is the big clock fast?",
       "options": [
-        "The bread name",
-        "Ben's name",
-        "Nina's return time",
-        "The bag color"
+        "The clock is very old.",
+        "Jasmin can’t see the small one.",
+        "Mr Bruno gets up early.",
+        "Marco always comes late."
+      ],
+      "answer": 3,
+      "explanation": "Marco looks at the big clock and then he runs. It helps him to be on time."
+    },
+    {
+      "prompt": "Read “Who does what?”. When does Mr Bruno sleep?",
+      "options": [
+        "Before he makes the bread",
+        "In the morning",
+        "He doesn’t sleep.",
+        "At midnight"
+      ],
+      "answer": 1,
+      "explanation": "He finishes at 7 in the morning. Then he goes home and sleeps."
+    },
+    {
+      "prompt": "Where does Marco take the bread?",
+      "options": [
+        "To two schools and a hotel",
+        "To people’s homes",
+        "To a school and two hotels",
+        "To a hospital and a school"
       ],
       "answer": 0,
-      "explanation": "Nina says to write the bread name on the small card."
+      "explanation": "The text says he takes bread to two schools and a hotel."
+    },
+    {
+      "prompt": "You want to order a birthday cake. Who can help you best?",
+      "options": [
+        "Mrs Bruno",
+        "Marco",
+        "Mr Bruno",
+        "Jasmin"
+      ],
+      "answer": 0,
+      "explanation": "Mrs Bruno makes the cakes."
+    },
+    {
+      "prompt": "What do they do with old bread?",
+      "options": [
+        "They make cakes with it.",
+        "They sell it the next day.",
+        "They give it to people.",
+        "They take it to the hotel."
+      ],
+      "answer": 2,
+      "explanation": "The text says, “We give it to people who need it.”"
     }
   ],
   "listening": [
     {
-      "prompt": "In Nina Shows Jo the Counter, where do the first two customers wait?",
+      "prompt": "Listen to “Mr Bruno talks to Jasmin”. What does he talk about?",
       "options": [
-        "By the window",
-        "By the door",
-        "At the pickup shelf",
-        "Behind the counter"
-      ],
-      "answer": 1,
-      "explanation": "Nina says the first two customers wait by the door while she opens it."
-    },
-    {
-      "prompt": "In Nina Shows Jo the Counter, what does Nina put on the pickup shelf?",
-      "options": [
-        "The blue bag",
-        "A clock",
-        "A name card",
-        "The white bag"
-      ],
-      "answer": 3,
-      "explanation": "Nina says she has the white bag in her hand and puts it on the shelf now."
-    },
-    {
-      "prompt": "In Nina Shows Jo the Counter, where should Jo leave the oat bread for now?",
-      "options": [
-        "Behind the counter",
-        "On the pickup shelf",
-        "In the chair",
-        "By the door"
-      ],
-      "answer": 0,
-      "explanation": "Nina says the blue bag has oat bread and stays behind the counter for now."
-    },
-    {
-      "prompt": "In Ben's Message for Jo, what does Ben do first?",
-      "options": [
-        "He puts the blue bag on the shelf.",
-        "He speaks to the customer in the chair.",
-        "He checks the two clocks.",
-        "He takes the white bag to the counter."
+        "Jasmin’s money",
+        "The clocks",
+        "The customers",
+        "The cakes"
       ],
       "answer": 2,
-      "explanation": "Ben says he checks the two clocks before he puts out the blue bag."
+      "explanation": "He tells Jasmin who comes to the shop and what they buy."
     },
     {
-      "prompt": "In Ben's Message for Jo, how does Ben know the door clock has stopped?",
+      "prompt": "What does Mr Popov buy?",
       "options": [
-        "It reads 9:15 when he first looks.",
-        "It says 8:50 both times he looks.",
-        "It shows the same time as the shelf clock.",
-        "It moves five minutes ahead of the shelf clock."
+        "One small white loaf",
+        "A different thing every day",
+        "Three brown loaves",
+        "A coffee and a cake"
       ],
-      "answer": 1,
-      "explanation": "The shelf clock moves from 9:15 to 9:20 while the door clock stays at 8:50."
+      "answer": 0,
+      "explanation": "He always buys the same thing: one small white loaf."
     },
     {
-      "prompt": "In Ben's Message for Jo, what can Jo tell the customer in the chair?",
+      "prompt": "Why does Jasmin need to speak slowly to Mr Popov?",
       "options": [
-        "Your rye bread is ready by the door.",
-        "Your oat bread is still behind the counter.",
-        "Your oat bread is ready at 9:30.",
-        "Your oat bread is ready now on the pickup shelf."
+        "He is always tired.",
+        "He doesn’t speak English.",
+        "He doesn’t like young people.",
+        "He doesn’t hear very well."
       ],
       "answer": 3,
-      "explanation": "Ben puts the blue bag on the shelf at 9:20 and says the oat bread is ready."
+      "explanation": "Mr Bruno says, “He doesn’t hear very well, so speak slowly.”"
+    },
+    {
+      "prompt": "Who has a café?",
+      "options": [
+        "Mr Bruno’s son",
+        "The woman with the dogs",
+        "The man in the hat",
+        "One of the students"
+      ],
+      "answer": 1,
+      "explanation": "She takes three brown loaves for her café."
+    },
+    {
+      "prompt": "Listen to “A customer at the counter”. What does the woman want?",
+      "options": [
+        "A new clock",
+        "A job for her daughter",
+        "Three loaves of bread",
+        "A birthday cake"
+      ],
+      "answer": 3,
+      "explanation": "Her daughter has a birthday on Saturday and wants a cake."
+    },
+    {
+      "prompt": "Why can’t the woman speak to Mrs Bruno at the bakery?",
+      "options": [
+        "The bakery is closed on Saturday.",
+        "Mrs Bruno is on holiday.",
+        "The woman works in the afternoon.",
+        "Mrs Bruno sleeps in the afternoon."
+      ],
+      "answer": 2,
+      "explanation": "Mrs Bruno comes at one o’clock, but the woman works in the afternoon."
+    },
+    {
+      "prompt": "What does Jasmin ask the woman to write?",
+      "options": [
+        "Her phone number",
+        "Her daughter’s name",
+        "The time",
+        "Her address"
+      ],
+      "answer": 0,
+      "explanation": "Jasmin says, “Write your number here. She can call you.”"
+    },
+    {
+      "prompt": "What time is it?",
+      "options": [
+        "9:10",
+        "8:50",
+        "9:00",
+        "8:10"
+      ],
+      "answer": 1,
+      "explanation": "Jasmin says, “Look at the small clock. It’s ten to nine.”"
     }
   ],
   "grammar": {
-    "focus": "Present simple for one person and for two or more people",
-    "explanation": "Use the present simple to say what people do at work or on a plan. When the subject is one person’s name, he or she, add s to verbs like open, start, put and wait. Say “Nina opens the door” and “Ben puts the bag on the shelf.” With two names, a plural noun like customers, or they, use the verb with no s. Say “Nina and Ben open the door” and “Customers wait by the door.” When you change the person in a sentence, look at the verb again. Circle who does the action. Underline the verb. Then read the whole line with its time or place.",
+    "focus": "He works, she works, they work",
+    "explanation": "Use the present simple to say what people do every day.\n\nWith he, she and it, add s: “Marco drives.” “She works.”\nWith they, there is no s: “They work.”\n\nAfter s, sh, ch, x and o, add es: finishes, goes. Study changes to studies. Have changes to has.\n\nNegative: “He doesn’t work on Sunday.” “They don’t work on Sunday.” After doesn’t, the verb has no s.\n\nQuestions: “Does she work here?” “Yes, she does.” “No, she doesn’t.” “Do they work here?” “Yes, they do.”",
     "examples": [
       {
-        "before": "Nina and Ben open the door at nine.",
-        "after": "Nina opens the door at nine.",
-        "why": "Nina is one person, so open changes to opens."
+        "before": "Marco drive the van.",
+        "after": "Marco drives the van.",
+        "why": "Marco is he, so the verb needs an s."
       },
       {
-        "before": "Jo starts work at nine.",
-        "after": "Jo and Ben start work at nine.",
-        "why": "Jo and Ben are two people, so starts changes to start."
+        "before": "She doesn’t works on Sunday.",
+        "after": "She doesn’t work on Sunday.",
+        "why": "Doesn’t has the s. The verb has no s."
       },
       {
-        "before": "The customers put their cards on the table.",
-        "after": "The customer puts her card on the table.",
-        "why": "The customer is one person, so put changes to puts."
+        "before": "The students wants coffee.",
+        "after": "The students want coffee.",
+        "why": "Students are they, so there is no s."
       },
       {
-        "before": "The helper waits by the door.",
-        "after": "The helpers wait by the door.",
-        "why": "The helpers are two or more people, so waits changes to wait."
+        "before": "Do he sleep in the morning?",
+        "after": "Does he sleep in the morning?",
+        "why": "With he, the question starts with does."
       }
     ],
     "questions": [
       {
-        "prompt": "A job card gives Kim's usual first job. Which line is correct?",
+        "prompt": "“Mrs Bruno ___ the cakes.”",
         "options": [
-          "Kim open the side door at eight.",
-          "Kim opening the side door at eight.",
-          "Kim opens the side door at eight.",
-          "Kim to open the side door at eight."
-        ],
-        "answer": 2,
-        "explanation": "Kim is one person, so the present simple verb is opens."
-      },
-      {
-        "prompt": "Eva and Sam have the same break time every day. Which line is correct?",
-        "options": [
-          "Eva and Sam start their break at ten.",
-          "Eva and Sam starts their break at ten.",
-          "Eva and Sam starting their break at ten.",
-          "Eva and Sam to start their break at ten."
-        ],
-        "answer": 0,
-        "explanation": "Eva and Sam are two people, so use start without s."
-      },
-      {
-        "prompt": "A note says “Mila puts the name cards on the table.” Now Mila and Dan do the job together. Which new line is correct?",
-        "options": [
-          "Mila and Dan puts the name cards on the table.",
-          "Mila and Dan putting the name cards on the table.",
-          "Mila and Dan to put the name cards on the table.",
-          "Mila and Dan put the name cards on the table."
-        ],
-        "answer": 3,
-        "explanation": "The new subject has two names, so puts changes to put."
-      },
-      {
-        "prompt": "Use she for Rosa. Which line says where Rosa usually waits?",
-        "options": [
-          "She wait by the stairs.",
-          "She waits by the stairs.",
-          "She waiting by the stairs.",
-          "She to wait by the stairs."
+          "making",
+          "makes",
+          "make",
+          "is make"
         ],
         "answer": 1,
-        "explanation": "The subject she means one person, so wait takes an s."
+        "explanation": "Mrs Bruno is she, so we add s."
       },
       {
-        "prompt": "A sign says where people wait each morning. Which line is correct?",
+        "prompt": "“The customers ___ fresh bread.”",
         "options": [
-          "The visitors wait by the gate.",
-          "The visitors waits by the gate.",
-          "The visitors waiting by the gate.",
-          "The visitors to wait by the gate."
-        ],
-        "answer": 0,
-        "explanation": "The visitors means more than one person, so use wait without s."
-      },
-      {
-        "prompt": "The old line says “Lee and Pat start at eight.” Today only Lee starts at eight. Which line fits?",
-        "options": [
-          "Lee starting at eight.",
-          "Lee start at eight.",
-          "Lee to start at eight.",
-          "Lee starts at eight."
+          "likes",
+          "liking",
+          "is like",
+          "like"
         ],
         "answer": 3,
-        "explanation": "The new subject is Lee alone, so start changes to starts."
+        "explanation": "Customers are they. There is no s."
       },
       {
-        "prompt": "Choose the correct pair of lines for a work plan.",
+        "prompt": "“Mr Bruno ___ work in the afternoon.”",
         "options": [
-          "Amir open the door. The helpers waits outside.",
-          "Amir opens the door. The helpers waits outside.",
-          "Amir opens the door. The helpers wait outside.",
-          "Amir open the door. The helpers wait outside."
+          "doesn’t",
+          "don’t",
+          "not",
+          "isn’t"
+        ],
+        "answer": 0,
+        "explanation": "With he, we say doesn’t."
+      },
+      {
+        "prompt": "“He ___ at seven in the morning.”",
+        "options": [
+          "finishes",
+          "finishies",
+          "finish",
+          "finishs"
+        ],
+        "answer": 0,
+        "explanation": "After sh we add es."
+      },
+      {
+        "prompt": "“___ Marco drive a van?” “Yes, he does.”",
+        "options": [
+          "Has",
+          "Is",
+          "Does",
+          "Do"
         ],
         "answer": 2,
-        "explanation": "Amir takes opens because he is one person, and the helpers takes wait because it is plural."
+        "explanation": "The answer is he does, so the question starts with does."
       },
       {
-        "prompt": "A note says “Omar puts the pens by the sign.” Replace Omar with he and keep the same job. Which line fits?",
+        "prompt": "“My brother ___ two jobs.”",
         "options": [
-          "He put the pens by the sign.",
-          "He puts the pens by the sign.",
-          "He putting the pens by the sign.",
-          "He to put the pens by the sign."
+          "have",
+          "has",
+          "haves",
+          "is"
         ],
         "answer": 1,
-        "explanation": "He still means one person, so the verb stays puts."
+        "explanation": "With he, have changes to has."
+      },
+      {
+        "prompt": "Which sentence is right?",
+        "options": [
+          "She not likes coffee.",
+          "She don’t like coffee.",
+          "She doesn’t likes coffee.",
+          "She doesn’t like coffee."
+        ],
+        "answer": 3,
+        "explanation": "Doesn’t comes first, and like has no s."
+      },
+      {
+        "prompt": "“Anna and Tim ___ in a bakery. Tim ___ the bread.”",
+        "options": [
+          "works / makes",
+          "work / make",
+          "work / makes",
+          "works / make"
+        ],
+        "answer": 2,
+        "explanation": "Anna and Tim are they: work. Tim is he: makes."
+      },
+      {
+        "prompt": "A: “Where ___ your mother work?” B: “In a school.”",
+        "options": [
+          "has",
+          "is",
+          "do",
+          "does"
+        ],
+        "answer": 3,
+        "explanation": "Your mother is she, so we need does."
+      },
+      {
+        "prompt": "“My father ___ to bed early because he ___ up at four.”",
+        "options": [
+          "goes / gets",
+          "go / get",
+          "goes / get",
+          "gos / gets"
+        ],
+        "answer": 0,
+        "explanation": "My father is he. Go changes to goes, and get changes to gets."
       }
     ],
-    "transfer": "Make a two-line plan for a meeting room. Ava opens the room at six. The visitors wait by the stairs. Now write a new plan for two changes. Ava and Leo open the room, and only one visitor waits. Keep the time and place. Circle each subject and check both verbs. Read the new plan aloud."
+    "transfer": "Choose one person in your family or a friend with a job. Write four sentences about this person’s day: “My aunt gets up at ___. She works ___. She doesn’t ___.” Then write two sentences about two people together with they. Check every s."
   },
   "vocabulary": [
     {
+      "word": "bakery",
+      "meaning": "a shop or place where people make and sell bread",
+      "example": "The bakery near us opens at six.",
+      "pair": "work in a bakery"
+    },
+    {
       "word": "counter",
-      "meaning": "a long table where people can ask for or get things",
-      "example": "Please leave your key on the counter.",
-      "pair": "front counter"
+      "meaning": "a long table in a shop between you and the person who sells",
+      "example": "Please pay at the counter.",
+      "pair": "at the counter"
     },
     {
-      "word": "pickup shelf",
-      "meaning": "a shelf where people get things that are ready for them",
-      "example": "My book is on the pickup shelf.",
-      "pair": "check the pickup shelf"
+      "word": "customer",
+      "meaning": "a person who buys things in a shop",
+      "example": "The shop has a lot of customers on Saturday.",
+      "pair": "a new customer"
     },
     {
-      "word": "bag",
-      "meaning": "something you can carry things in",
-      "example": "I put my phone in my bag.",
-      "pair": "paper bag"
+      "word": "loaf",
+      "meaning": "one big piece of bread; two are loaves",
+      "example": "Buy a loaf of bread, please.",
+      "pair": "a loaf of bread"
     },
     {
-      "word": "ready",
-      "meaning": "there for you to get or use now",
-      "example": "Your room is ready.",
-      "pair": "ready for pickup"
+      "word": "sell",
+      "meaning": "give a thing to someone for money",
+      "example": "They sell fruit at the market.",
+      "pair": "sell bread"
     },
     {
-      "word": "tea break",
-      "meaning": "a short rest from work when you can have tea",
-      "example": "We sit outside on our tea break.",
-      "pair": "take a tea break"
+      "word": "boss",
+      "meaning": "the person who tells you what to do at work",
+      "example": "My boss is very kind.",
+      "pair": "a good boss"
     },
     {
-      "word": "wait",
-      "meaning": "stay in a place until something happens",
-      "example": "We wait for the bus near the park.",
-      "pair": "wait in line"
+      "word": "break",
+      "meaning": "a short time when you stop work",
+      "example": "We have a break at eleven.",
+      "pair": "have a break"
     },
     {
-      "word": "next to",
-      "meaning": "at the side of something and very close to it",
-      "example": "My shoes are next to the bed.",
-      "pair": "sit next to me"
+      "word": "midnight",
+      "meaning": "twelve o’clock at night",
+      "example": "The film finishes at midnight.",
+      "pair": "at midnight"
     },
     {
-      "word": "behind",
-      "meaning": "at the back of something",
-      "example": "The bike is behind the house.",
-      "pair": "behind the door"
+      "word": "fast",
+      "meaning": "ahead of the right time (for a clock)",
+      "example": "My watch is five minutes fast.",
+      "pair": "ten minutes fast"
     },
     {
-      "word": "early",
-      "meaning": "before the given or usual time",
-      "example": "I get to class early on Mondays.",
-      "pair": "arrive early"
+      "word": "always",
+      "meaning": "every time, every day",
+      "example": "She always drinks tea with milk.",
+      "pair": "always late"
     },
     {
-      "word": "come back",
-      "meaning": "return to a place",
-      "example": "Please come back after lunch.",
-      "pair": "come back tomorrow"
+      "word": "never",
+      "meaning": "not one time, not any day",
+      "example": "I never eat meat.",
+      "pair": "never have time"
     },
     {
-      "word": "put out",
-      "meaning": "put something where people can see it or take it",
-      "example": "They put out cups for the meeting.",
-      "pair": "put out chairs"
-    },
-    {
-      "word": "clock",
-      "meaning": "a thing that shows the time",
-      "example": "The clock on my desk says seven.",
-      "pair": "wall clock"
+      "word": "tired",
+      "meaning": "you need to sleep or rest",
+      "example": "He is tired after work.",
+      "pair": "very tired"
     }
   ],
   "speaking": {
-    "audience": "A bakery customer at the counter who wants oat bread",
-    "first": "Read Morning Job Card. Ben will put the blue oat-bread bag on the pickup shelf at 9:20. The door clock is stopped, so use the shelf clock. Make four short notes: bread, color, time and place. It is 9:15 on the shelf clock. Read each customer question and say a short answer aloud. “Is my oat bread ready now?” “Where do I get it?” “What color is my bag?” In your first answer, say what Ben does and when.",
-    "change": "The customer comes back at 9:20 on the shelf clock. Today a new volunteer, Ana, puts the blue bag on the pickup shelf at 9:25. The oat bread is still behind the counter.",
-    "second": "Answer these customer questions aloud: “Can I get it now?” “Who puts it out?” “Where do I go at 9:25?” Use Ana and 9:25 in your new answers. Keep the bread, bag color and pickup place from your notes. Listen to your own answer or say it again slowly. Use “puts” when you say what Ana does.",
+    "audience": "A friend who asks about your family",
+    "first": "Talk about one person who works: your mother, your brother, a neighbour or a friend. Say the job, the place and the time. Say three things this person does every day and one thing he or she doesn’t do. Say six short sentences: “My mother is a ___. She works ___.”",
+    "change": "Your friend asks, “Is it a good job? Do you want this job too?”",
+    "second": "Answer your friend. Say one good thing and one difficult thing about the job. Say if you want this job, and why. Then ask your friend: “What does your ___ do?”",
     "checklist": [
-      "I answer each question in one or two short sentences.",
-      "In my first take I say Ben puts out the bag at 9:20.",
-      "In my second take I say Ana puts out the bag at 9:25 and it is still early.",
-      "I say the oat bread is in the blue bag and pickup is at the shelf next to the counter."
+      "I say the job, the place and the time.",
+      "I use s with he and she.",
+      "I say one thing with doesn’t.",
+      "The second time, I say one good thing and one difficult thing.",
+      "I ask a question with does."
     ]
   },
   "writing": {
-    "audience": "A substitute helper who starts at the bakery counter tomorrow",
-    "first": "Read the job card once for the order of the morning. Read it again and note who opens the door, who puts out each bag and which clock to use. Write a four-line briefing card of about 25 to 45 words. Give one line each for the door, the white bag, the blue bag and the clock. Name the pickup shelf on the card.",
-    "change": "Tomorrow, Ravi puts the white bag with rye bread on the pickup shelf at 9:05. Nina still opens the door at 9:00.",
-    "second": "Write the whole four-line card again. Change the white bag line to name Ravi and give 9:05. Keep the door, blue bag and clock details. Check that each bag line gives a person, an action and a time. Circle the verb after each name and read the card once as the new helper.",
+    "audience": "Your boss and the people you work with",
+    "first": "It is your first week in a job: a bakery, a café, a phone shop or a school. Write a short plan for the wall: “Who does what?” Write about three people. Say what they do and when. Write about 35 to 45 words.",
+    "change": "One person is ill this week and doesn’t work. You have her job too, but you can’t do everything!",
+    "second": "Write a message to your boss. Say who is ill. Say what this person does every day. Say what you can do and what you can’t do. Ask for help. Write about 40 to 55 words.",
     "checklist": [
-      "My card has four short lines and about 25 to 45 words.",
-      "My door line says Nina opens the door at 9:00.",
-      "My new card says Ravi puts the white rye bag on the pickup shelf at 9:05.",
-      "I keep Ben, the blue oat bag and 9:20 together.",
-      "My card tells the helper to use the shelf clock."
+      "My plan has three people and three times.",
+      "I use s with he and she, and no s with they.",
+      "My message says who is ill.",
+      "I say what I can do and what I can’t do.",
+      "I ask for help and say please."
     ]
   },
   "immersion": {
-    "role": "Bakery counter helper while Nina is on her tea break",
-    "goal": "Set up pickup so two customers know where to wait and when they can get their bread. Leave Ben a short note he can use when he gets to the pickup table.",
+    "role": "You start a new job in Bruno’s Bakery. Saturday is a busy day, so you work with Jasmin.",
+    "goal": "Make the plan for Saturday morning so that every customer has bread on time.",
     "constraints": [
-      "It is 9:18 on the shelf clock. Use that clock for all times.",
-      "Both customers are already inside. One wants rye and one wants oat.",
-      "The rye bag is white and ready now. You can move it to the new pickup place now.",
-      "The oat bag is blue and stays behind the counter until the new pickup time.",
-      "Customers can wait in two chairs by the window."
+      "Mr Bruno finishes the bread at 7.",
+      "Three orders are ready at 7. The hotel needs 20 loaves at 7:45. Mr Popov wants one white loaf at 8. The café wants three brown loaves at 8:30.",
+      "Marco drives to the hotel. It takes 15 minutes. Mr Popov and the woman from the café come to the counter.",
+      "The small clock is right. The big clock is ten minutes fast."
     ],
-    "change": "At 9:18, a box blocks the pickup shelf. Use the small table by the window for both bags until 10:00. A new volunteer, Lila, puts the blue bag on that table at 9:28. The white bag can go there now.",
+    "change": "Marco looks at the wrong clock. He thinks it is 7:30, and he wants to go now with only 15 loaves. But it is only 7:20! You have time to put the other five loaves in the van. And Mr Popov calls. His grandchildren are at his home today, so he can’t come to the counter. He lives near the hotel.",
     "deliverables": [
-      "Make two short plan lines, one per bag. Give each bag's bread name, color, pickup place and first pickup time at the table.",
-      "Write a two-line sign for the old shelf. Give the new pickup place and the time the table closes.",
-      "Say one short reply to each customer. Tell the rye customer where to go and tell the oat customer where to wait and when to come to the table.",
-      "Write two short lines for Ben. Say what Lila does and where the two customers can wait."
+      "A plan with three lines: the time, the customer and the bread",
+      "A short talk with Marco about the two clocks",
+      "A new note for Marco with two places to go",
+      "A friendly card for Mr Popov and his grandchildren, two or three sentences"
     ],
     "checklist": [
-      "I send both customers to the small table by the window for pickup.",
-      "I say the rye bread is ready now at 9:18 and the oat bread is ready at 9:28.",
-      "My sign gives 10:00 as the end time for pickup at the table.",
-      "My note to Ben uses “Lila puts” and “customers wait” or “customers can wait.”",
-      "I compare all four pieces of work and check that the times and places match."
+      "Marco leaves at half past seven or before.",
+      "My talk tells Marco the right time and the number of loaves.",
+      "The note for Marco has the hotel and Mr Popov’s home.",
+      "The café still has three brown loaves on my plan.",
+      "I use s with he and she."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Do you get up early? Say the time. Step 2. Read “Jasmin’s first job”. Draw two clocks: the big one and the small one. Write the times. Step 3. Read “Who does what?”. In the first box, write four names, one job and one time for each. Step 4. Answer the questions. In the second box, write why the big clock is fast. Use your own words. Step 5. Find six verbs with s in the texts. Read those sentences aloud. Step 6. In the last box, write four sentences for a friend about Jasmin’s new job. Is it a good job? Why?",
+    "listening": "Step 1. Listen to Mr Bruno. How many customers does he talk about? Step 2. Listen again. In the first box, write: Mr Popov, the students, the woman with the dogs. What do they buy? Step 3. Listen to the talk at the counter. Write the day and the time you hear. Step 4. Answer the questions. Step 5. Write two of Jasmin’s sentences in the second box. Check them with the text. Step 6. Read the talk aloud with two voices. In the last box, write Jasmin’s note to Mrs Bruno about the cake.",
+    "grammar": "Step 1. Read the rule. Say one thing your friend does every day. Do you hear the s? Step 2. Look at “Who does what?”. Find four verbs with s and one with doesn’t. Step 3. Do the questions. In the first box, write he, she or they for three questions. Step 4. Write about your person in the second box. Step 5. Now write the same sentences with I: “My aunt works.” “I work.” What changes? Write three pairs in the last box.",
+    "vocabulary": "Step 1. Which words are about a shop? Which words are about time? Write two lists in the first box. Step 2. Open the cards and check. Step 3. In the second box, write six sentences. Use always in one and never in one. Step 4. Find four words in the texts. Step 5. In the last box, write a talk between a customer and a new worker. Use six words. Step 6. Close the cards. Tell a friend about a shop near your home. Use three words.",
+    "speaking": "Step 1. Choose your person. In the first box, write the job, the place, the time and two verbs. Step 2. Say it aloud and record it. Step 3. Listen for the s: works, gets, goes. Write one correction in the second box. Step 4. Open the new situation. Think: what is good, and what is difficult? Say it again with the new answer. Step 5. In the last box, write your question for your friend. Say all of it one more time.",
+    "writing": "Step 1. Choose the job. In the first box, write three names and one job for each. Step 2. Write your plan in the second box. “Who does what?” can help you. Step 3. Check: do he and she have an s? Step 4. Open the new situation. What can you do? What can’t you do? Write to your boss in the last box. Step 5. Read the message as the boss. Do you know how to help?",
+    "immersion": "Step 1. Read about the orders. In the first box, write the customers, the times and the bread. Step 2. When does Marco leave? Write your plan in the second box. Step 3. Look at the two clocks. It is really 7:20. What does each clock say? Step 4. Open the new situation. Talk to Marco about the time. Say it aloud. Step 5. In the last box, write the new note for Marco and the card for Mr Popov."
   }
 }

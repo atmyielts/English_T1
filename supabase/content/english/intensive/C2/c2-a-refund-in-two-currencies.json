@@ -2,25 +2,25 @@
   "slug": "c2-a-refund-in-two-currencies",
   "title": "A Refund in Two Currencies",
   "level": "C2",
-  "summary": "Negotiate a rural arts festival refund that distinguishes monetary value, transferable credit and actual opportunity to attend.\n\nReading: Trace three model customers with different prospective bookings through the cash and credit offers. Acknowledge what nobody can know about future use. Write two differently scoped claims that a treasurer could put beside the nominal increase.\n\nVocabulary: Write a refund explanation and then a fiscal memo about the same example. Retrieve the appropriate words for the face amount, actual use and a future cash risk, and point out which pairs would be awkward in the simpler notice.",
+  "summary": "The footbridge is closed, the festival is off, and everybody can choose: twenty pounds back, or twenty-five pounds to spend next year. It sounds generous. Find out for whom it is, and for whom it isn’t.\n\nReading: Invent three ticket holders: one with a car, one who takes the bus, and one who never opens letters. Follow the offer through each of their lives. What does twenty-five pounds buy them?\n\nVocabulary: Explain the offer twice: first to a neighbour over the fence, and then to the festival’s accountant. Use three words from the list for the accountant. Which of them would make the neighbour close the window?",
   "documents": [
     {
       "title": "Festival treasurer’s proposal to ticket holders",
-      "text": "The riverside programme was abandoned on Saturday after the footbridge was inspected. The Festival Trust is able to pay cash refunds, but doing so would leave less money available for booking acts next spring. We therefore propose giving customers a choice. A person who bought a twenty-pound ticket may request twenty pounds back or accept a credit of twenty-five pounds. The credit can be split across bookings. It cannot be transferred to another customer and expires at the end of next summer.\n\nWe can make twenty-five pounds of credit available because we are not paying twenty-five pounds into a bank account. We expect some people to choose performances they would not otherwise have booked. We have not counted all credits as income or predicted that every credit will be redeemed. The provisional budget includes a range for the eventual cost.\n\nOur notification could say that the credit is worth a quarter more than the refund. That is accurate if a person can use all the credit on tickets they want. It tells somebody less if the programme they can travel to costs fifteen pounds. We ask the committee whether the notice should headline the percentage or provide an ordinary ten-pound example of part-use."
+      "text": "The riverside programme was abandoned on Saturday after the footbridge was inspected. The Festival Trust is able to pay cash refunds, but doing so would leave less money available for booking acts next spring. We therefore propose giving customers a choice. A person who bought a twenty-pound ticket may request twenty pounds back or accept a credit of twenty-five pounds. The credit can be split across bookings. It cannot be transferred to another customer and expires at the end of next summer.\n\nWe can make twenty-five pounds of credit available because we are not paying twenty-five pounds into a bank account. We expect some people to choose performances they would not otherwise have booked. We have not counted all credits as income or predicted that every credit will be redeemed. In the budget we have put a lowest and a highest figure, because nobody knows yet what it will cost us.\n\nOur notice could say that the credit is worth a quarter more than the refund. That is true for anybody who can spend all of it on tickets they want. It means much less to somebody who can only get to one show, at fifteen pounds. We ask the committee whether the notice should headline the percentage or provide an ordinary ten-pound example of part-use."
     },
     {
       "title": "Column in the district arts bulletin",
-      "text": "An invitation is valuable partly because of the arrangements somebody can make around it. For a spectator with access to a car, a credit can be a chance to try a performance in a village she has never visited. For a spectator who uses the community bus, the nearest suitable performance may be an afternoon in the same hall as last year. Attaching another five pounds to the credit makes no extra bus journeys possible. An option generous to one person can be nearly useless to another.\n\nAll existing refund choices should remain open. I would first ask ticket holders whether they wished to be repaid. In a second, separate question I would ask whether they wished to donate any part of that repayment. That is a decision about the festival’s needs. It should not be hidden inside an apparent calculation of which offer has the larger number.\n\nA transfer rule might help, but it does not turn credit into cash. There are good reasons to allow a gift without creating a second-hand market. Let somebody give a named person an unused balance once. Publish how that changes the cost assumptions before you call it free."
+      "text": "An invitation is only worth something if you can get there. For a spectator with access to a car, a credit can be a chance to try a performance in a village she has never visited. For a spectator who uses the community bus, the nearest suitable performance may be an afternoon in the same hall as last year. Attaching another five pounds to the credit makes no extra bus journeys possible. An option generous to one person can be nearly useless to another.\n\nAll existing refund choices should remain open. I would first ask ticket holders whether they wished to be repaid. In a second, separate question I would ask whether they wished to donate any part of that repayment. Giving money to a festival is a kind thing to do. Nobody should do it by accident, because one number on a leaflet was bigger than another.\n\nA transfer rule might help, but it does not turn credit into cash. There are good reasons to allow a gift without creating a second-hand market. Let somebody give a named person an unused balance once. But work out what it will cost, and tell us, before you call it free."
     }
   ],
   "recordings": [
     {
       "title": "Budget officer and front desk coordinator",
-      "text": "Almas: Automatically give a credit if we hear nothing for ten days. We can still offer repayment on request for the following month. People who want to support us need do nothing.\n\nRuth: There are people we may not reach at all. Silence would put their money into the one option with an expiry date. We will learn little about whether they wanted it.\n\nAlmas: If cash is the default, we have to reserve more before we know what next year's programme is.\n\nRuth: True, and clearer terms won't remove that uncertainty. You could ask people to choose now without promising more than the budget can support. Send a second reminder to anyone who hasn’t selected, then keep the obligation open while we deal with failed contact details.\n\nAlmas: Could I report the money reclaimed as a vote of confidence if a lot of people take credits?\n\nRuth: You can report the choice, but somebody choosing a larger credit may expect to spend it entirely. A separate donation is better evidence of support.\n\nAlmas: I’ll send both figures to the committee. I need one more scenario in the budget for what happens if credits can be given away."
+      "text": "Almas: Automatically give a credit if we hear nothing for ten days. We can still offer repayment on request for the following month. People who want to support us need do nothing.\n\nRuth: There are people we may not reach at all. Silence would put their money into the one option with an expiry date. We will learn little about whether they wanted it.\n\nAlmas: If cash is the default, we have to reserve more before we know what next year's programme is.\n\nRuth: True, and no leaflet will change that. But ask people to choose now. Send a second reminder to anyone who hasn’t, and keep their money safe while we look for an address that works.\n\nAlmas: Could I report the money left with us as a vote of confidence if a lot of people take credits?\n\nRuth: You can report the choice, but somebody choosing a larger credit may expect to spend it entirely. A separate donation is better evidence of support.\n\nAlmas: I’ll send both figures to the committee. And I’ll work out what it costs us if people can give their credits away."
     },
     {
       "title": "Account from a ticket holder after a trial credit",
-      "text": "I chose the renewal voucher because my son plays there and I usually try to go twice a year. At the time there was enough credit for a workshop and part of a matinee. By the time I could make it, the last bus on the workshop route had changed. My son offered to use the credit for a concert he was not playing in. The desk said I could not give him my login or move the balance, but suggested I use my remaining credit to buy a ticket in his name. That would have been useful if he could attend the performance I wanted to book.\n\nI am not claiming the voucher never had value. For several weeks I had a perfectly good use for it. When that changed, the face value was the same and my chances of using it were much smaller. A leaflet describing my first choice as ‘taking a bigger refund’ would therefore tell half of my story.\n\nIf a future voucher could make one named transfer, I would want to know whether the new holder had the same expiry date. I might still pick cash. I would like the decision to belong to me rather than to the system that sends the first reminder."
+      "text": "I chose the renewal voucher because my son plays there and I usually try to go twice a year. At the time there was enough credit for a workshop and part of a matinee. By the time I could make it, the last bus on the workshop route had changed. My son offered to use the credit for a concert he was not playing in. The desk said I could not give him my login or move the balance, but suggested I use my remaining credit to buy a ticket in his name. That would have been useful if he could attend the performance I wanted to book.\n\nI am not claiming the voucher never had value. For several weeks I had a perfectly good use for it. When that changed, the face value was the same and my chances of using it were much smaller. So if a leaflet says that I ‘took a bigger refund’, it tells only half of my story.\n\nIf a future voucher could make one named transfer, I would want to know whether the new holder had the same expiry date. I might still pick cash. I would like the decision to belong to me rather than to the system that sends the first reminder."
     }
   ],
   "reading": [
@@ -38,7 +38,7 @@
     {
       "prompt": "Which detail conditions the ‘quarter more’ claim?",
       "options": [
-        "The holder must use credit in one booking.",
+        "The holder must use the whole of the credit on one single booking in the same season.",
         "The customer must be able to use the full balance on wanted bookings.",
         "The next performance must have no other seats available.",
         "The expiry date must fall before the next season."
@@ -61,7 +61,7 @@
       "prompt": "What problem would transfer partly address?",
       "options": [
         "The expense of the original bridge inspection.",
-        "The lack of a stable percentage formula.",
+        "The lack of a stable formula for setting the percentage added to credits.",
         "The need to refund all parts with cash.",
         "A different person may have usable access to desired events."
       ],
@@ -108,7 +108,7 @@
       "options": [
         "All transport operators would stop running.",
         "Reserving cash limits forward planning while choices remain uncertain.",
-        "A credit has to be paid into a bank immediately.",
+        "Every credit would have to be paid into a bank before any planning could begin.",
         "Separate donations will be impossible to account for."
       ],
       "answer": 1,
@@ -119,7 +119,7 @@
       "options": [
         "That more than one customer actively answered",
         "That recipients chose it mainly to support the festival",
-        "That selectors may want to attend a show",
+        "That people who select credit may want to attend a later show",
         "That vouchers can be represented as a budget range"
       ],
       "answer": 1,
@@ -130,10 +130,10 @@
       "options": [
         "It made the voucher expire several months earlier.",
         "It automatically reduced the balance.",
-        "It narrowed practical ways to use the same amount.",
-        "It disabled the option of any booking in another name."
+        "It disabled the option of any booking in another name.",
+        "It narrowed practical ways to use the same amount."
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "The face amount stayed fixed even as the feasible trips changed."
     },
     {
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Mixed conditionals and implicit counterfactuals",
-    "explanation": "Present results may be tied to imagined past choices, and past results to enduring conditions. Choose the tense relationship by identifying where the premise and result sit on a timeline. Conditional forms can describe a case without asserting the opposite from evidence alone.",
+    "focus": "If I had asked then, I would have it now: joining past and present",
+    "explanation": "“If I had asked for cash last week, I would have the money now.”\nI didn’t ask, so I don’t have it. The first part is about last week, and the second is about today.\n\nIt also works the other way: “If she could drive, she would have come yesterday.” She can’t drive, so she didn’t come.\n\nAsk about each part: when is it?\nUnreal past: if + had asked; result: would have come.\nUnreal present: if + could, had or were; result: would have the money.\nStill possible: “If you ask today, we will help.”\n\nIn formal English, had can replace if: “Had I asked, I would have the money now.”\n\nUsual mistake: using the same time in both parts out of habit. Russian если бы has the same form for the past and the present, so in English check the time of each part.",
     "examples": [
       {
         "before": "If the bus had a later departure, I would have attended yesterday.",
         "after": "If the bus ran later, I could have attended yesterday.",
-        "why": "An ongoing timetable can be the unreal present condition for a past opportunity."
+        "why": "Both sentences are possible, but the second is clearer. Ran describes the timetable in general, and could have attended shows the chance that was lost."
       },
       {
-        "before": "If she had requested cash, she would have cash now.",
-        "after": "If she had requested cash, she would have the refund now.",
-        "why": "Had requested marks unreal past choice; would have is a present result here, where have is the main verb."
+        "before": "If she requested cash last week, she would have the refund now.",
+        "after": "If she had requested cash last week, she would have the refund now.",
+        "why": "She made her choice last week, so the first part needs had requested. Would have … now is the imagined result today."
       },
       {
         "before": "Had the credit been portable, it would still usable.",
         "after": "Had the credit been portable, it would still be usable.",
-        "why": "Had the credit been inverts the past condition; would still be expresses its present result."
+        "why": "Had the credit been means if the credit had been. After would still, we need be before usable."
       }
     ],
     "questions": [
       {
-        "prompt": "Which imagines a past refund choice with a present result?",
+        "prompt": "A customer took credit last month. Now she needs the money, and she is sorry about her choice. What would she say?",
         "options": [
           "If I were travelling tonight, I would request cash tomorrow.",
           "If I had requested cash, I would have had only one opportunity last year.",
@@ -189,10 +189,10 @@
           "If I had requested cash, I would have the money now."
         ],
         "answer": 3,
-        "explanation": "Had requested marks an earlier unreal choice; now fixes the imagined present result."
+        "explanation": "Had requested goes back to last month’s choice, which she can’t change. Would have … now gives the imagined result today."
       },
       {
-        "prompt": "Which gives a continuing inability as the reason for a lost past chance?",
+        "prompt": "She couldn’t drive last summer, and she still can’t. That is why her voucher was never used. Which sentence says this?",
         "options": [
           "If she drives tomorrow, she can book next summer.",
           "If she could drive, she might have used last summer’s voucher.",
@@ -200,10 +200,10 @@
           "If she could drive last summer, she will have used the voucher."
         ],
         "answer": 1,
-        "explanation": "Could drive describes an enduring ability; might have used puts the result in the past."
+        "explanation": "If she could drive describes something that is still not true. Might have used puts the lost chance in the past."
       },
       {
-        "prompt": "Which paraphrases ‘Had everyone responded, we would know the cost today’?",
+        "prompt": "“Had everyone responded, we would know the cost today.” Which sentence means the same?",
         "options": [
           "If everyone responds, we would have known the cost today.",
           "Unless everyone had responded, we would know the cost today.",
@@ -211,10 +211,10 @@
           "If everyone would respond, we had known the cost today."
         ],
         "answer": 2,
-        "explanation": "The initial inverted had stands for if plus past perfect."
+        "explanation": "Had everyone responded is a formal way to say if everyone had responded. The second part stays the same."
       },
       {
-        "prompt": "Which expresses only a live future condition?",
+        "prompt": "The fund hasn’t decided about transfers yet. Which sentence talks about something that can still happen?",
         "options": [
           "If the fund permits transfers, some holders may give away unused credit.",
           "If the fund permitted transfers in those days, it would operate otherwise now.",
@@ -222,10 +222,10 @@
           "Had the fund permitted transfers, holders could have passed them on."
         ],
         "answer": 0,
-        "explanation": "The present permits and modal may refer to a live choice and possible future effect."
+        "explanation": "Permits and may keep the future open. The other sentences imagine a past or a present that isn’t real."
       },
       {
-        "prompt": "Which wording contrasts an option no longer available with a present ability?",
+        "prompt": "The credit had an expiry date, and that date has passed. Which sentence imagines what she could do today if there were no such date?",
         "options": [
           "If the date had expired tomorrow, she would have been able to book yesterday.",
           "If there was a booking, the credit will expire today.",
@@ -233,10 +233,10 @@
           "Without an expiry date, she made a booking yesterday."
         ],
         "answer": 2,
-        "explanation": "Without introduces an unreal absence and still ties its consequence to the present."
+        "explanation": "The date is real, so without an expiry date is imagined. Could … today puts the imagined booking in the present."
       },
       {
-        "prompt": "They did not extend the bus, and we cannot establish who would use it. Which is cautious?",
+        "prompt": "The bus route was never extended, and nobody knows who would have used it. Which sentence is careful enough?",
         "options": [
           "Had they extended the route, every customer would have used the balance.",
           "They extended the route, so some customers spent the balance.",
@@ -244,32 +244,32 @@
           "Had they extended the route, more customers might have used their credit."
         ],
         "answer": 3,
-        "explanation": "Might have avoids turning an untested past scenario into certainty."
+        "explanation": "Had they extended the route is an imagined past. Might have used shows that the result is only a possibility."
       },
       {
-        "prompt": "Which separates a past missed reply from a policy now under consideration?",
+        "prompt": "She didn’t reply last week, so her credit isn’t in use. The organisers can still give her a refund. Which sentence says this correctly?",
         "options": [
           "Had she replied last week, we gave no cash yesterday or today.",
           "If she had replied last week, her credit would be in use now, but we can still offer a refund.",
-          "If she replied tomorrow, she would have used the credit yesterday.",
+          "If she had replied last week, her credit would have been in use tomorrow, so we offered a refund next week.",
           "If she replies last week, her credit would be in use now, so we offered one."
         ],
         "answer": 1,
-        "explanation": "The past perfect introduces the unreal earlier reply while the other clauses describe present options."
+        "explanation": "If she had replied belongs to last week and isn’t real. Would be … now and can still offer belong to the present."
       },
       {
-        "prompt": "Which reply offers a realistic open choice while preserving the accurate tense?",
+        "prompt": "A customer can still ask for her money back today. Which sentence would you put in your reply?",
         "options": [
           "If you ask for repayment today, we will confirm whether we have your booking record.",
           "If you ask today, we would have confirmed last month.",
           "If you would have asked, the record arrived tomorrow.",
-          "If you had asked for repayment today, we would have had a record last year."
+          "If you had asked for repayment today, we would have confirmed next month whether we had your booking record."
         ],
         "answer": 0,
-        "explanation": "The present conditional and future confirmation keep the action available."
+        "explanation": "If you ask … we will confirm describes a real choice that is still open."
       }
     ],
-    "transfer": "Prepare two contrasting cash-flow scenarios. Give one unreal earlier choice with a present effect, one enduring condition with a lost earlier outcome, and one open condition for a future change."
+    "transfer": "Choose a decision about money and imagine different results. Write one sentence about a past choice that would change today, one about a general fact that would have changed the past if it were different, and one about a change that can still happen."
   },
   "vocabulary": [
     {
@@ -323,7 +323,7 @@
     {
       "word": "reserve",
       "meaning": "keep resources for an expected obligation",
-      "example": "The Trust reserves cash for unreturned requests.",
+      "example": "The Trust keeps a cash reserve for refunds that nobody has requested yet.",
       "pair": "reserve funds"
     },
     {
@@ -346,32 +346,32 @@
     }
   ],
   "speaking": {
-    "audience": "Ticket holders with different transport options and a finance volunteer",
-    "first": "Present both choices in five minutes with a worked example of a split balance. Ask two contrasting audience members to tell you what they would do and why.",
-    "change": "One holder cannot check their email reliably and a community operator withdraws the last bus.",
-    "second": "Deliver a new phone briefing and propose a default for failed contact. Explain one effect on usability and one effect on the cash reserve.",
+    "audience": "Ticket holders in the village hall, some with cars and some without",
+    "first": "Record a talk of four minutes. Explain both choices with one example in real money. Then change your voice twice: be a woman who wants the credit and a man who wants his money back, and let each of them say why.",
+    "change": "One ticket holder can hardly ever read her email, and the last bus to the village has just been cancelled.",
+    "second": "Record a telephone message for her, one minute at the most. Say what happens to her money if she does nothing. Then listen and check two things: did you give a date for everything that ends, and did you say cash or credit each time you named a sum?",
     "checklist": [
-      "Separate a cash amount from a credit amount.",
-      "Explain when silence is uninformative.",
-      "Include a concrete expiry example.",
-      "Give a fair statement of the budget concern."
+      "Say which sum is money and which is only credit.",
+      "Explain why no answer isn’t the same as yes.",
+      "Give one example of a credit that ends before it can be used.",
+      "Be fair to the treasurer, who has to pay for next year."
     ]
   },
   "writing": {
-    "audience": "Committee allocating scarce next-season booking funds",
-    "first": "Write a one-page paper with a compact decision matrix and two cost scenarios. Treat acceptance, spending and donation as different actions.",
-    "change": "The committee may allow one transfer but insists it imposes no extra cost.",
-    "second": "Draft a distinct qualification and a revised confirmation notice that specifies what happens to date, balance and ownership after transfer.",
+    "audience": "The festival committee, which has to pay the first artists in January",
+    "first": "Write a page of about 400 words. Show what the offer costs the festival in a good year and in a bad one, with simple numbers of your own. Make clear that taking the credit, spending it and giving money away are three different things.",
+    "change": "The committee will let people pass their credit on once. One member says: “That can’t cost us anything.”",
+    "second": "Answer that member in about 80 words, politely and with an example. Then write the message that a new owner of the credit will get: how much it is, whose it is now and when it ends.",
     "checklist": [
-      "Distinguish budget risk from known payment.",
-      "Address the beneficiary’s access.",
-      "Use two accurately timed conditional clauses.",
-      "Make donor consent separate from acceptance."
+      "Separate what you know from what you fear.",
+      "Think of the person who gets the credit. Can she get to a show?",
+      "Use two sentences with if, one about the past and one about the future.",
+      "Never call a credit a gift to the festival."
     ]
   },
   "immersion": {
     "role": "Rural festival refunds chair",
-    "goal": "Offer a choice people understand before committing next season’s funds.",
+    "goal": "Give people a choice that they really understand, before the festival spends the money for next year.",
     "constraints": [
       "Cash repayment stays available.",
       "The larger credit expires next summer.",
@@ -380,15 +380,15 @@
     ],
     "change": "A late artist cancellation removes the only afternoon event accessible by the community bus.",
     "deliverables": [
-      "Prepare two versions of the notice for print and telephone.",
-      "Explain two independent definitions of success to the board.",
-      "Submit a revised rule and role-play a negotiation with a reluctant finance officer."
+      "Write the notice twice: once to be printed and once to be read aloud on the telephone.",
+      "Write to the board: how will you know next summer that the offer was good for the ticket holders, and how will you know that it was good for the festival?",
+      "Write a conversation of about fifteen lines with a finance officer who would like to say no. Play both parts, record it and change your rule afterwards."
     ],
     "checklist": [
-      "Do not count unspent balances as donations.",
-      "Distinguish option, consent and measured use.",
-      "Show how the changed schedule alters available value.",
-      "Name the group that bears the cost of the chosen default."
+      "Credit that nobody has spent isn’t called a gift.",
+      "You ask people; you don’t decide for them.",
+      "The cancelled afternoon show changes your example.",
+      "You say who loses if nobody answers."
     ]
   }
 }

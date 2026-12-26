@@ -2,15 +2,15 @@
   "slug": "c2-larch-yard-has-two-clocks",
   "title": "Larch Yard Has Two Clocks",
   "level": "C2",
-  "summary": "Make a public interpretation of two reconstructed clocks that served different kinds of coordination in an invented factory district.\n\nReading: Extract a dated action, a repeated event and an undecided causal explanation from the historical texts. Design a worked example in which following the dial gives one correct answer and attending to the bell gives another.\n\nVocabulary: Write one anecdote and one interpretive label about the same wait. Use the words for the measured interval, an instruction and a contemporary record where they belong. Let a reader distinguish the genres without headings.",
+  "summary": "In 1911 Larch Yard got a fine new clock, and everybody went on listening to the old bell. Why does anyone need both? Help a small museum to tell the story without making things up.\n\nReading: Find one thing that has a date, one thing that people did again and again, and one thing that nobody knows. Then invent a morning on which the clock and the bell say different things and both are right.\n\nVocabulary: Tell the story of one long wait at the gate twice: as an angry driver in the evening, and as a museum label. Put three words from the list into the label. Would the driver use any of them?",
   "documents": [
     {
       "title": "Historical society draft for an anniversary booklet",
-      "text": "The stone tower at Larch Yard received its electric clock in 1911. A diary entry written by a clerk that spring says the yard’s manager had for some years wanted a reliable time that customers could read from the gate. A ledger of dispatches begins taking the same time from the week of the opening. Some orders are recorded to the minute. Others still say ‘before carts’, which probably refers to a loading round rather than a position on the dial.\n\nA previous anniversary booklet called the older bell unreliable and the electric clock an improvement. The tower clock clearly served a useful purpose. It gave staff a common figure to put on invoices. It did not remove the bell beside the loading ramp. A former driver recorded that carts were sent round the yard after that bell in the first year of the new clock. It may have continued to indicate when the measured work was ready rather than what the time was.\n\nFor the display we have collected two photographs, a copy of the work ledger and a clockmaker’s scale drawing. The scale drawing confirms the size of the dial, not that the dial could be read across the whole yard."
+      "text": "The stone tower at Larch Yard received its electric clock in 1911. A diary entry written by a clerk that spring says the yard’s manager had for some years wanted a reliable time that customers could read from the gate. A ledger of dispatches begins taking the same time from the week of the opening. Some orders are recorded to the minute. Others still say ‘before carts’, which probably refers to a loading round rather than a position on the dial.\n\nA previous anniversary booklet called the older bell unreliable and the electric clock an improvement. The tower clock clearly served a useful purpose. It gave staff a common figure to put on invoices. It did not remove the bell beside the loading ramp. A former driver recorded that carts were sent round the yard after that bell in the first year of the new clock. Perhaps the bell went on saying ‘The load is ready’, and left it to the clock to say ‘It’s two’.\n\nFor the display we have collected two photographs, a copy of the work ledger and a clockmaker’s scale drawing. The scale drawing confirms the size of the dial, not that the dial could be read across the whole yard."
     },
     {
       "title": "Interpretive proposal from an industrial historian",
-      "text": "A loading bell might be rung every day at two, or it might mean that a load was ready after the right carts had been assembled. A device of the second sort could be excellent at its own job and very poor at telling somebody outside the yard when a delivery would reach a shop. We should be able to tell a visitor why some records keep the two points of coordination separate.\n\nThere is a risk of making every earlier practice sound collaborative. Someone working near the gate might see the carts being assembled and estimate a pause. A temporary worker at the ramp might be unable to leave until the bell and have no way of knowing whether it would be late. A public time could improve the worker’s position if it made a promise across the fence enforceable. Saying the two systems coexisted does not commit us to saying their distribution of authority was neutral.\n\nThe test I would propose for the display is small. Ask visitors to perform one role that requires a known time and then one that requires a sign of completion. Let them explain why substituting one for the other leaves something uncertain."
+      "text": "A loading bell might be rung every day at two, or it might mean that a load was ready after the right carts had been assembled. A device of the second sort could be excellent at its own job and very poor at telling somebody outside the yard when a delivery would reach a shop. We should tell visitors why some of the old papers give a time and others say only ‘before carts’.\n\nWe shouldn’t pretend that the old yard was one big happy family. Someone working near the gate might see the carts being assembled and estimate a pause. A temporary worker at the ramp might be unable to leave until the bell and have no way of knowing whether it would be late. A clock that everybody could see might help that worker. If the manager promised two o’clock, anyone could look up and check. The bell and the clock worked side by side, but that doesn’t mean that they served everybody equally well.\n\nFor the display I suggest a small test. Let visitors play two parts: first a customer who has to be there at two, and then a driver who can’t leave until the cart is full. Then swap the two signals, and ask them what goes wrong."
     }
   ],
   "recordings": [
@@ -20,7 +20,7 @@
     },
     {
       "title": "Volunteer remembers learning the two signals",
-      "text": "I arrived at the yard in the year they stopped using horses. The tower face was visible from the bicycle shed if you stood on the low wall. From the office we could see it quite clearly. In a different job I would have treated a bell as enough to put the end of the shift in my pocket. At Larch Yard it meant I should make room by the ramp. I had to observe others first because nobody had time to tell me what it did not mean.\n\nMy supervisor kept a small watch. She used it to record how long I had waited for a van, starting when she asked me to fetch it. A man from the next building could point to the tower clock and tell me we had been waiting much less. He remembered when he had arrived, not when she had started my wait. Both instruments could agree and still produce two durations.\n\nI wouldn't reconstruct that argument from clocks alone. Give visitors a start event to write down before you show them how a minute is measured. A shared dial is useful precisely when people can also say what period or task the reading belongs to."
+      "text": "I arrived at the yard in the year they stopped using horses. The tower face was visible from the bicycle shed if you stood on the low wall. From the office we could see it quite clearly. In a different job, a bell would have meant that I could go home. At Larch Yard it meant I should make room by the ramp. I had to observe others first because nobody had time to tell me what it did not mean.\n\nMy supervisor kept a small watch. She used it to record how long I had waited for a van, starting when she asked me to fetch it. A man from the next building could point to the tower clock and tell me we had been waiting much less. He remembered when he had arrived, not when she had started my wait. Both instruments could agree and still produce two durations.\n\nYou can’t explain that argument with clocks alone. Give visitors a start event to write down before you show them how a minute is measured. A clock that everybody can see is a great help, but only if people also say what they are timing."
     }
   ],
   "reading": [
@@ -51,17 +51,17 @@
       "options": [
         "The visibility of the dial from the entire yard",
         "The position of each loading round",
-        "The size of the clock dial",
-        "The accuracy of individual ledgers"
+        "The accuracy of individual ledgers",
+        "The size of the clock dial"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "The document explicitly distinguishes size from visibility."
     },
     {
       "prompt": "Why does the historian question an idealised view of the older system?",
       "options": [
         "Different workers may not have been equally able to anticipate the signal.",
-        "The earlier system recorded all commitments precisely.",
+        "The earlier system recorded every commitment more precisely than the electric clock did.",
         "The bell could be heard only by customers.",
         "Carts were legally compelled to run every quarter hour."
       ],
@@ -71,7 +71,7 @@
     {
       "prompt": "What two roles does the historian want to contrast?",
       "options": [
-        "Two workers both using times from invoices",
+        "Two workers who both depended on numbered times copied from the same set of invoices",
         "One dependent on a known time and one dependent on a completed task",
         "A clockmaker and a person who draws photographs",
         "One visitor who refuses a bell and a paid photographer"
@@ -84,7 +84,7 @@
       "options": [
         "A bell can coexist with recorded minute times.",
         "Once the tower clock was installed, event-based coordination ceased to matter.",
-        "A shared time can help make a fact verifiable.",
+        "A time that several people share can help to make a disputed fact easier to verify.",
         "The clock made a common record useful to some people."
       ],
       "answer": 1,
@@ -107,7 +107,7 @@
       "prompt": "Why qualify the model wagon activity as ‘one possible use’?",
       "options": [
         "The society has no evidence whatsoever that there was a bell.",
-        "The original bell always rang before a cart could be loaded.",
+        "The original bell is known to have rung every time before a cart could be loaded or moved.",
         "The historical record does not fully establish how a particular ringing was triggered.",
         "The instructor has confused the electric clock’s model with a cart."
       ],
@@ -119,7 +119,7 @@
       "options": [
         "Knowing readiness and appointment times still leaves an operational rule undecided.",
         "The loading order always overrules an agreed appointment.",
-        "Customers do not need to be told when they can collect goods.",
+        "Customers do not need to be told at what time they will be able to collect their goods.",
         "Ringing the bell makes a cart ready whether it is loaded or not."
       ],
       "answer": 0,
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Past habits, expected futures and implied regularity",
-    "explanation": "Used to describes an earlier state or recurring action, usually with a contrast to now. In an established past setting, would can describe repeated actions, but normally does not express a static state there. Was to can indicate a planned later event. What eventually happened needs independent evidence.",
+    "focus": "Old habits and old plans: used to, would, was to",
+    "explanation": "“There used to be a bell here.” It was here for a time. Now it isn’t.\n“Every Friday they would ring it.” They did this again and again.\n“The bell was to ring at two.” That was the plan. We don’t know whether it rang.\n\nUsed to works for actions and for states, such as be, have and belong. Would works only for repeated actions, and the reader must know when: every Friday, when carts arrived.\n\nUsual mistake: would with a state. Not “The yard would belong to them in those days”, but “The yard used to belong to them.”\n\nAnother mistake is to think that was to means that it happened. If it did, say so: “It was to ring at two, and it did.”\n\nIn Russian, the ordinary past can express both used to and would, so in English ask: is it an action or a state?",
     "examples": [
       {
         "before": "The dial would be visible from the office in those days.",
         "after": "The dial used to be visible from the office in those days.",
-        "why": "Visibility is presented as a state, not an action repeated on specific occasions."
+        "why": "Be visible is a state. Nobody repeats it, so we need used to."
       },
       {
         "before": "Every loading day he used to ring once. He would have waited at the gate.",
         "after": "Every loading day he would ring once and wait at the gate.",
-        "why": "Would describes two repeated actions; would have waited can invite an inference or a counterfactual."
+        "why": "Both actions happened every loading day, so would ring and wait is right. Would have waited is different: it only imagines or guesses that he waited."
       },
       {
         "before": "The bell was to ring at two, so we know it rang.",
         "after": "The bell was to ring at two, but the log does not confirm that it did.",
-        "why": "The planned future from a past point is not evidence of completion."
+        "why": "Was to ring gives only the plan. A plan doesn’t show what really happened."
       }
     ],
     "questions": [
       {
-        "prompt": "Which expresses an old state with an implied contrast to the present?",
+        "prompt": "Once there was a second ramp at the platform. Today there isn’t. Which sentence says this?",
         "options": [
           "The old platform has had a second ramp every day this month.",
           "The old platform would have had a second ramp if needed.",
@@ -189,21 +189,21 @@
           "The old platform is to have a second ramp."
         ],
         "answer": 2,
-        "explanation": "Used to have describes an earlier state from the present viewpoint."
+        "explanation": "Used to have describes something that was true for a time and isn’t true now."
       },
       {
-        "prompt": "Which natural reading of ‘When carts arrived, the hand would ring the bell’ uses would?",
+        "prompt": "“When carts arrived, the hand would ring the bell.” (A hand is a worker.) What does this tell us?",
         "options": [
-          "A single recorded action with a precise time",
-          "An unperformed duty stated in past form",
-          "A counterfactual result that could never happen",
-          "A repeated action under a recurring past condition"
+          "The worker rang the bell once, at a time that somebody wrote down.",
+          "The worker’s duty was to ring the bell, but he never did it.",
+          "The worker wanted to ring the bell, but no carts came.",
+          "The worker rang the bell each time that carts arrived."
         ],
         "answer": 3,
-        "explanation": "The recurring time clause gives would a habitual interpretation."
+        "explanation": "When carts arrived gives a situation that came back again and again, so would describes a habit."
       },
       {
-        "prompt": "Which wording records a plan without claiming that it happened?",
+        "prompt": "There was a plan for the first cart, but nobody knows whether it left. Which sentence says this correctly?",
         "options": [
           "The first cart always left at two with a trace in the log.",
           "The first cart was to leave at two, but no departure was logged.",
@@ -211,32 +211,32 @@
           "The first cart used to leave at two, so it must be gone now."
         ],
         "answer": 1,
-        "explanation": "Was to names an expected future seen from a past point."
+        "explanation": "Was to leave gives only the plan. The second part says that there is no record of the departure."
       },
       {
-        "prompt": "Which version avoids a static habitual-would reading outside any event frame?",
+        "prompt": "The gate belonged to the workshop for years. It no longer does. Which sentence says this correctly?",
         "options": [
-          "The gate would belong to the workshop in the absence of an agreement.",
+          "The gate would belong to the workshop in those days.",
           "The gate was to have belonged to a workshop, so we know it did.",
           "The gate would be belonging to the workshop each hour.",
           "The gate used to belong to the workshop."
         ],
         "answer": 3,
-        "explanation": "Used to is the clear choice for a former condition of ownership."
+        "explanation": "Belong describes a state, not a repeated action, so we need used to and not would."
       },
       {
-        "prompt": "Without an established sequence of recurring events, what can ‘The old bell would have rung by then’ express?",
+        "prompt": "You find one line on a loose page: “The old bell would have rung by then.” What is the writer probably doing?",
         "options": [
-          "An unambiguous description of a repeated habit",
-          "A rule forbidding anyone from ringing",
-          "An inference or imagined result about the past, depending on context",
-          "A guaranteed event independently established by the clock"
+          "Describing something that happened every single day",
+          "Telling people that they must not ring the bell",
+          "Guessing or imagining something about the past",
+          "Giving the exact time that the electric clock recorded"
         ],
         "answer": 2,
-        "explanation": "Would have plus a participle needs context to distinguish inference and counterfactuality."
+        "explanation": "Would have rung is a guess about the past, or an imagined result. We need more of the text to know which one."
       },
       {
-        "prompt": "Which distinguishes the intended and actual order of actions?",
+        "prompt": "The plan was: first the bell, then the cart. But the cart was at the gate before the bell rang. Which sentence says this?",
         "options": [
           "The cart was to move after the bell, but it had already reached the gate.",
           "The cart had moved after the bell before it rang initially.",
@@ -244,10 +244,10 @@
           "The cart moved after the bell, as was planned when it reached the gate first."
         ],
         "answer": 0,
-        "explanation": "The plan concerns the future at that point, while the past perfect reports an earlier actual arrival."
+        "explanation": "Was to move gives the plan, and had already reached shows what really happened earlier."
       },
       {
-        "prompt": "Which supports repeated events without alleging every past occurrence?",
+        "prompt": "On busy Fridays, somebody often had to clear the ramp. You don’t want to say that it happened every single time. Which sentence is best?",
         "options": [
           "The supervisor will be at the ramp if Fridays resume.",
           "On busy Fridays, the supervisor would send a hand to clear the ramp.",
@@ -255,21 +255,21 @@
           "The supervisor was to send a hand only once that year."
         ],
         "answer": 1,
-        "explanation": "The specified recurring condition supports a habit, with no claim about all days."
+        "explanation": "On busy Fridays … would send describes a habit. It doesn’t promise that there were no exceptions."
       },
       {
-        "prompt": "Which sentence separates an earlier habit from a single documented change?",
+        "prompt": "For years, workers waited for the bell. Then a notice changed the first round. Which sentence shows both the old habit and the change?",
         "options": [
           "Workers used to wait for the bell; a notice on 5 June set a time for the first round.",
-          "Workers usually knew the date and therefore it never changed.",
+          "Workers used to wait for the bell on 5 June, when a notice had always set the time of the first round.",
           "Workers were to wait last summer, so we know they always did.",
           "Workers would have waited on 5 June, so a date was not needed."
         ],
         "answer": 0,
-        "explanation": "Used to holds the past habit separate from the dated intervention."
+        "explanation": "Used to wait gives the habit. The date and set give the one change."
       }
     ],
-    "transfer": "Construct two historical exhibit labels from the same three clues. Mark the recurring pattern, one intended later event and one independently established event. Notice where the claims would become stronger if the modals were removed."
+    "transfer": "Choose three facts about an old place and write two labels for a museum. In each label, include a habit, a plan and one thing that really happened. Then read your labels again. Which words tell the visitor that something was only planned?"
   },
   "vocabulary": [
     {
@@ -311,7 +311,7 @@
     {
       "word": "divergence",
       "meaning": "difference increasing or becoming apparent",
-      "example": "The two durations diverged after the new driver arrived.",
+      "example": "There is a clear divergence between the two accounts of the wait.",
       "pair": "divergence of accounts"
     },
     {
@@ -346,49 +346,49 @@
     }
   ],
   "speaking": {
-    "audience": "Visitors to an industrial history exhibition",
-    "first": "Lead a five-minute role-play. Let one person announce the time and another announce the cart is ready. State how each narrator can be right even when their instructions conflict.",
-    "change": "The audience takes the model as a fully confirmed reconstruction and thinks every loading round began at two.",
-    "second": "Give a fresh interpretation that separates documented practice from your simplified example, then present a different possible use of the same signals.",
+    "audience": "Visitors on a Sunday tour of the yard",
+    "first": "Record a scene of three or four minutes and play both people: a customer who looks at the clock and a driver who listens for the bell. They are both right, and they are both annoyed. Let the visitors understand why.",
+    "change": "After your scene, a visitor says: “So every cart left at two o’clock. How interesting!”",
+    "second": "Record your answer, about ninety seconds. Say what we know, what you invented for the scene and what nobody can know any more. Then listen and check two things: did you use used to or would only for real habits, and did you make clear what was only planned?",
     "checklist": [
-      "Identify the role each signal serves.",
-      "Report one historical uncertainty.",
-      "Keep planned and observed actions apart.",
-      "Ask listeners which extra rule would settle a real case."
+      "Say what the clock was good for and what the bell was good for.",
+      "Admit one thing that nobody knows.",
+      "Keep plans and facts apart.",
+      "End with a question that visitors will take home."
     ]
   },
   "writing": {
-    "audience": "Curator finalising a 400-word display and introductory panel",
-    "first": "Write a display text interpreting both instruments. Include a short case about an elapsed wait, name the earlier event from which it is measured and identify a competing interpretation.",
-    "change": "A programme sponsor wants the headline ‘When we finally learnt to tell time’. You can change the title but must retain a strong narrative arc.",
-    "second": "Write a new headline and lead paragraph with a persuasive alternative arc. Add a concise correction to the sponsor’s proposed interpretation.",
+    "audience": "The head of the museum, who hates long labels",
+    "first": "Write a text of about 350 words for the wall about the clock and the bell. Include one short story about a long wait, and say from which moment the time was counted. Mention one thing on which people disagree.",
+    "change": "The company that pays for the room wants this headline: “When we finally learnt to tell time”.",
+    "second": "Write a better headline and a first paragraph that people will want to read. Then write a polite note of about 80 words to the company: what is wrong with its headline?",
     "checklist": [
-      "Explain evidence of historical change precisely.",
-      "Do not flatten distinct tasks into a single improvement.",
-      "Make a former habit and a plan grammatically distinct.",
-      "Retain a readable story for non-specialists."
+      "Say how we know each fact.",
+      "Don’t make the bell look stupid.",
+      "Use used to for a habit and was to for a plan.",
+      "Read it aloud. Would a child of ten stay until the end?"
     ]
   },
   "immersion": {
-    "role": "Interpretive designer at the historical association",
-    "goal": "Make two historical coordination systems observable without treating reconstructed actions as certain.",
+    "role": "Designer of a small room in the museum",
+    "goal": "Let visitors feel why the yard needed both a clock and a bell, and show them honestly where the evidence ends.",
     "constraints": [
-      "The earlier bell’s exact trigger is not fully documented.",
-      "The tower clock offered a common numerical reading.",
-      "Visitor roles may receive different information.",
-      "No one witness describes every working position."
+      "Nobody knows exactly when the old bell was rung.",
+      "The clock could be seen from the gate.",
+      "Not everyone in the yard knew the same things.",
+      "No single person tells the whole story."
     ],
-    "change": "A recovered invoice records a promised time and an actual round described only as ‘after bell’.",
+    "change": "An old bill turns up. It promises a delivery at two, and next to that somebody has written: “after bell”.",
     "deliverables": [
-      "Create a timed scenario with four witness cards.",
-      "Design two explanatory labels distinguishing evidence from possible reconstructions.",
-      "Perform a twenty-line interpretation and revise it after viewers infer two different waiting times."
+      "Write four cards of about 40 words each, for four people in the yard on the same morning. Each of them knows something that the others don’t.",
+      "Write two labels: one for what we know and one for what we imagine.",
+      "Record the four cards in four voices. Listen, and write down how long each person waited, and from when. Then change one card that was unclear."
     ],
     "checklist": [
-      "Keep printed time distinct from job status.",
-      "Identify the start event for each duration.",
-      "Do not imply the clock is faulty when measurements differ.",
-      "Use the invoice to refine rather than erase historical uncertainty."
+      "A time and a signal are never mixed up.",
+      "For every wait, we know when it began.",
+      "Nobody says that the clock was wrong.",
+      "The old bill adds something, but it doesn’t answer everything."
     ]
   }
 }

@@ -6,7 +6,7 @@
   "documents": [
     {
       "title": "Science club activity guide",
-      "text": "The bridge hall has a marked line at one end and a smooth floor where paper aircraft can land. The first version of our programme gave every group six throws and recorded the greatest distance. We asked participants to alter only one feature between designs. Some groups tried a wider wing and compared the result with a narrower one. Others changed where they clipped a small clip onto the nose. We cannot compare the groups directly when their starting designs were different.\n\nThe next club session begins with a demonstration of two aims. A performance carrier must go beyond a broad line. An instrument carrier must land inside a marked square. In the first, we count distance from launch to first contact with the floor. In the second, we count six first contacts and note how many were inside the square. A plane that slides after landing does not move its contact point.\n\nWe can make a single table for both aims, but the distance column will not tell a pilot whether the plane is suitable for the target. Give each team a base plane, a sample record and one invitation to explain why a useful result came from a flight that looked poor."
+      "text": "The bridge hall has a marked line at one end and a smooth floor where paper aircraft can land. The first version of our programme gave every group six throws and recorded the greatest distance. We asked participants to alter only one feature between designs. Some groups tried a wider wing and compared the result with a narrower one. Others changed where they clipped a small clip onto the nose. We cannot compare the groups directly when their starting designs were different.\n\nThe next club session begins with a demonstration of two aims. A distance plane must go beyond a broad line. A target plane must land inside a marked square. In the first, we measure distance from launch to first contact with the floor. In the second, we count six first contacts and note how many were inside the square. A plane that slides after landing does not move its contact point.\n\nWe can make a single table for both aims, but the distance column will not tell a pilot whether the plane is suitable for the target. Give each team a base plane, a sample record and one invitation to explain why a useful result came from a flight that looked poor."
     },
     {
       "title": "Tutor’s proposal for an open demonstration",
@@ -28,7 +28,7 @@
       "prompt": "Which two outcomes does the guide use?",
       "options": [
         "Distance to first contact and frequency of contacts in a square",
-        "Time in the air and length of slide after landing",
+        "Distance to the final resting place and number of throws in a session",
         "Number of designs and maximum launch height",
         "Distance between wings and angle of the first turn"
       ],
@@ -62,7 +62,7 @@
       "options": [
         "Every throw made by the audience must count toward distance.",
         "The teacher wants six different starting designs.",
-        "The distance from launch to contact is otherwise unknown.",
+        "The average of six landings is needed to decide how far a plane can travel.",
         "The best landing cannot show how regularly a plane reaches the target."
       ],
       "answer": 3,
@@ -73,7 +73,7 @@
       "options": [
         "An illustration, interpreted alongside the larger trial record",
         "Proof of a wing’s general advantage",
-        "A complete substitute for the target table",
+        "A final result, used when there is no time for the full set of trials",
         "A way to remove all differences in grip"
       ],
       "answer": 0,
@@ -83,11 +83,11 @@
       "prompt": "What principle do both sources support?",
       "options": [
         "Judge the whole test by the most dramatic flight.",
-        "Choose a performance measure appropriate to the use at issue.",
         "Discard any first landing outside a target.",
-        "Give every team the same overall rank across aims."
+        "Choose a performance measure appropriate to the use at issue.",
+        "Use one combined table so that every team can be ranked for both aims."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Both separate different purposes and the evidence relevant to each."
     }
   ],
@@ -142,7 +142,7 @@
         "A separate experiment rather than the comparison already planned",
         "Taking a plane to a longer-distance hall on open day",
         "Replacing one of the samples midway through the test",
-        "Making both wings bend in the same direction"
+        "Showing the audience what happens when a plane has too many changes"
       ],
       "answer": 0,
       "explanation": "The team retains a clear comparison and postpones the extra change."
@@ -152,7 +152,7 @@
       "options": [
         "An audience should be told which design wins before launching.",
         "Longer flights always show steadier aircraft.",
-        "A good test requires physically identical throws.",
+        "A good test is impossible unless every throw is made in a physically identical way each time.",
         "A striking demonstration has narrower evidential value than a controlled comparison."
       ],
       "answer": 3,
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Participle adjectives and precise comparisons",
-    "explanation": "An -ed adjective often describes an affected person or object, whereas its -ing counterpart describes what has that effect. Degree and comparison also matter: more reliable is meaningful only if the relevant outcome and comparator are clear. Some participles retain their literal passive or active sense.",
+    "focus": "Confusing or confused? Describing effects and comparing clearly",
+    "explanation": "“The rule was confusing, so the pilots were confused.”\nThe -ing word describes the thing that has the effect. The -ed word describes the person who feels it. Other pairs: surprising and surprised, convincing and convinced, disappointing and disappointed.\n\nSome -ed words simply tell us what was done to a thing: “the flights recorded by Ana” means that Ana recorded them.\n\nWhen you compare two things, say what you measured and what you are comparing with. “The new plane is better” isn’t clear. “The new plane hit the target more often than the old one” is clear.\n\nUsual mistake: “I am confusing” means that other people don’t understand you! If you have the problem, say “I am confused”.",
     "examples": [
       {
         "before": "The team was confusing by the success rule.",
         "after": "The team was confused by the success rule.",
-        "why": "Confused describes the people affected by the wording."
+        "why": "The rule had the effect, and the team felt it. So the team was confused."
       },
       {
         "before": "The unexpected pattern was surprised.",
         "after": "The unexpected pattern was surprising.",
-        "why": "The pattern surprised someone; it did not experience surprise."
+        "why": "A pattern can’t feel surprise. It surprises people, so it is surprising."
       },
       {
         "before": "The design is more successful.",
         "after": "The design hit the target more often than the original did.",
-        "why": "The claim now names the comparator and tested outcome."
+        "why": "Now we know what was measured, hitting the target, and what the design was compared with."
       }
     ],
     "questions": [
       {
-        "prompt": "Which says a rule caused people to be puzzled?",
+        "prompt": "New pilots read the rule and didn’t understand it. Which sentence says this correctly?",
         "options": [
           "The rule was confusing for new pilots.",
           "The rule was confused for new pilots.",
@@ -189,10 +189,10 @@
           "The new pilots were confusing by the rule."
         ],
         "answer": 0,
-        "explanation": "Confusing describes the source of the puzzlement."
+        "explanation": "The rule causes the problem, so it is confusing. The pilots are confused."
       },
       {
-        "prompt": "Which describes a group's response to its results?",
+        "prompt": "All the scores were close together, and the group had hoped for something else. Which sentence is correct?",
         "options": [
           "The group was disappointing by the narrow spread of scores.",
           "The group was disappointed by the narrow spread of scores.",
@@ -200,10 +200,10 @@
           "The group disappointed by the spread before hearing it."
         ],
         "answer": 1,
-        "explanation": "Disappointed describes the group experiencing the outcome."
+        "explanation": "The group has the feeling, so the group is disappointed. The spread is disappointing."
       },
       {
-        "prompt": "Which attributes the change in impressions to the demonstration?",
+        "prompt": "People believed the demonstration, although there were only a few trials behind it. Which sentence says this correctly?",
         "options": [
           "The demonstration convinced itself that trials were limited.",
           "The demonstration was convinced, although there were limited trials.",
@@ -211,10 +211,10 @@
           "The trials were convinced of their own demonstration."
         ],
         "answer": 2,
-        "explanation": "Convincing describes an impression produced in the observer."
+        "explanation": "The demonstration had an effect on people, so it was convincing. The people were convinced."
       },
       {
-        "prompt": "A volunteer recorded all the trials. Which identifies the affected objects?",
+        "prompt": "A volunteer wrote down the result of every trial. Which sentence is correct?",
         "options": [
           "The trials recorded by the volunteer are in the table.",
           "The trials recording the volunteer are in the table.",
@@ -222,21 +222,21 @@
           "The trials recorded the volunteer is in the table."
         ],
         "answer": 0,
-        "explanation": "Recorded acts as a passive participle for the trials that were logged."
+        "explanation": "The trials didn’t record anything. The volunteer recorded them, so we say the trials recorded by the volunteer."
       },
       {
-        "prompt": "Which distinguishes spectator reaction from reliability?",
+        "prompt": "One flight made everybody cheer, but the other design worked more often. Which sentence keeps these two things apart?",
         "options": [
-          "The excited flight had to occur all four times.",
+          "The exciting flight occurred once, so its design must be the more reliable of the two.",
           "The exciting flight occurred once; the steadier design reached the target four times.",
           "The flight's excitement proves it was always reliable.",
           "The more exciting pilot was automatically the steadier design."
         ],
         "answer": 1,
-        "explanation": "One adjective describes the audience's likely reaction; the comparative has a concrete outcome."
+        "explanation": "Exciting is about how people felt. Reached the target four times is about how well the design worked."
       },
       {
-        "prompt": "Which appropriately describes results a changed launcher could affect?",
+        "prompt": "The launcher changed too, so the results can’t tell you much about the design. Which sentence says this correctly?",
         "options": [
           "Those results are exciting, so they provide enough control.",
           "Those results are limiting the launcher as a design.",
@@ -244,10 +244,10 @@
           "Those results are limited as evidence of a design effect."
         ],
         "answer": 3,
-        "explanation": "Limited describes the evidentiary reach rather than general appeal."
+        "explanation": "Limited as evidence means that the results can support only a small claim."
       },
       {
-        "prompt": "Which compares reproducibility instead of maximum distance?",
+        "prompt": "You want to know which plane reaches the target more often, not which one flies farther. Which sentence helps you?",
         "options": [
           "The orange plane had the most attractive colour.",
           "The orange plane went farther once than every green flight.",
@@ -255,21 +255,21 @@
           "The orange plane reached the square on more launches than the green plane did."
         ],
         "answer": 3,
-        "explanation": "More launches reaching the target is a frequency comparison."
+        "explanation": "On more launches compares how often each plane reached the square."
       },
       {
-        "prompt": "What ambiguity remains in ‘The newer plane was better’?",
+        "prompt": "“The newer plane was better.” What should a careful reader ask?",
         "options": [
-          "What adjective inflection newer uses",
-          "Whether the plane was made of paper",
-          "What outcome and comparator ‘better’ refers to",
-          "Whether the word plane is singular"
+          "Who gave the newer plane its name, and when?",
+          "Was the newer plane made of paper?",
+          "Better at what, and better than which plane?",
+          "Is it newer than all the other planes in the hall?"
         ],
         "answer": 2,
-        "explanation": "A better outcome must be identified and relevant comparison supported."
+        "explanation": "Better is clear only if we know what was measured and what the plane was compared with."
       }
     ],
-    "transfer": "Write a five-sentence trial account separating what an observer felt from what the flight record establishes. Use four participle adjectives and two comparisons whose metrics and comparators are explicit."
+    "transfer": "Write five sentences about a test that you have seen or can imagine. Say what people felt, and then say what the results show. Use four words like exciting or disappointed, and two comparisons. In each comparison, say what was measured and what you are comparing with."
   },
   "vocabulary": [
     {
@@ -347,9 +347,9 @@
   ],
   "speaking": {
     "audience": "A visiting family choosing a plane for one of two purposes",
-    "first": "Demonstrate a model with two stated outcomes. Report one imaginary sample flight for each, ask two short questions and give the family the evidence table they need before deciding.",
+    "first": "Make or draw a paper plane, and record a demonstration with two aims. Describe one flight for each. Then play a family that has to choose: ask two short questions in their voice, and answer them with your results.",
     "change": "The event moves to a smaller room and targets cannot be placed as far away as planned.",
-    "second": "Create a second live explanation and propose a revised goal. Tell the family which previous results can inform their choice and which need repeating.",
+    "second": "Create a second live explanation and propose a revised goal. Tell the family which previous results can inform their choice and which need repeating. Listen to both recordings and check two things: can you hear which results still count, and did you compare the planes in the same way each time?",
     "checklist": [
       "Explain when a boundary point counts.",
       "Separate the demonstration from comparative evidence.",
@@ -360,7 +360,7 @@
   "writing": {
     "audience": "Science club assistant writing the next instructor guide",
     "first": "Write a one-page instruction sheet, a blank table and a brief paragraph interpreting two invented lines of data. Identify an avoidable confound.",
-    "change": "One team’s best distance is much larger than the others but it cannot reproduce it with a second launcher.",
+    "change": "One team’s best distance is much larger than the others’, but they cannot reproduce it with a second launcher.",
     "second": "Write a separate results note with one follow-up trial. Keep the largest observation visible without treating it as typical.",
     "checklist": [
       "State exactly which outcomes are measured.",

@@ -28,11 +28,11 @@
       "prompt": "What problem is the paired loan meant to reduce?",
       "options": [
         "The need for a technician to inspect instruments",
-        "Long delays for beginners on the waiting list",
+        "The cost of individual practice items",
         "The number of pupils allowed to join the ensemble",
-        "The cost of individual practice items"
+        "Long delays for beginners on the waiting list"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The previous full-term loan delayed first access until places opened."
     },
     {
@@ -40,7 +40,7 @@
       "options": [
         "Three instruments have already been sold.",
         "Staff need temporary use of a room occupied by another programme.",
-        "The ensemble must check instruments at home first.",
+        "The technician inspects instruments on the same afternoon every week.",
         "Thursday’s rehearsal has no fixed day."
       ],
       "answer": 1,
@@ -52,7 +52,7 @@
         "A pupil’s travel and other rehearsal needs change practical practice evenings.",
         "Only beginners play at home.",
         "Parents refuse alternating transfers outright.",
-        "The department has no equipment records."
+        "The first pupil in each pair keeps the instrument for longer than the second one."
       ],
       "answer": 0,
       "explanation": "The letter asks planners to count playable evenings rather than nominal dates."
@@ -62,7 +62,7 @@
       "options": [
         "Charging families for delayed returns each week",
         "Forcing both musicians to practise on the same evenings",
-        "Keeping a permanent first borrower",
+        "Giving the pupil with the longer journey first choice of evenings every week",
         "Spotting conflicts between practice, transport and handover in advance"
       ],
       "answer": 3,
@@ -72,7 +72,7 @@
       "prompt": "What is the parent’s concern about the proposed record?",
       "options": [
         "It gives the technician an extra evening at school.",
-        "It cannot record the names of both borrowers.",
+        "It leaves out scratches that were already present when the instrument arrived.",
         "It could discourage reporting a playing problem if it is treated as damage.",
         "It makes every existing scratch automatically the borrower's fault."
       ],
@@ -85,7 +85,7 @@
         "Wider participation and a handover that provides usable practice time",
         "Which instrument can take a personal mouthpiece",
         "Who owns the school’s existing instruments",
-        "Whether all instruments must be at school all week"
+        "The cost of repairs and the number of times a technician visits each term"
       ],
       "answer": 0,
       "explanation": "The department addresses access while the learner identifies what effective time requires."
@@ -95,7 +95,7 @@
     {
       "prompt": "Why give rehearsal cases different identifying tags?",
       "options": [
-        "So the cases can leave unrecorded.",
+        "So that volunteers can lock the side room without checking every case first.",
         "So short rehearsal access cannot be confused with take-home borrowing.",
         "So volunteers can read a musician’s full name from the corridor.",
         "So the two learners can start swapping on Thursday."
@@ -119,7 +119,7 @@
       "options": [
         "It transfers responsibility to the first player.",
         "It falsely suggests the physical return has already happened.",
-        "It makes the case remain overnight.",
+        "It gives the volunteer no way to know which learner had the case.",
         "It reveals differences in player experience."
       ],
       "answer": 1,
@@ -141,7 +141,7 @@
       "options": [
         "Eligible borrow dates need no separate record.",
         "A defect is irrelevant unless staff can see it from the corridor.",
-        "A musician should always be responsible for repairing the key.",
+        "A young player can usually tell a repair problem from an assembly problem.",
         "A player can describe an experience without prematurely assigning fault."
       ],
       "answer": 3,
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "What-clefts for contrast and priorities",
-    "explanation": "A what-clause can introduce the shared topic and the clause after be can highlight the contrast. Use what we need is a plan for a requirement and what they did was check the seal for an action. Ensure the source describes that action and avoid transferring emphasis into a stronger claim.",
+    "focus": "Making one thing stand out: What we need is a plan",
+    "explanation": "“What we need is a quiet room.”\nIt means “We need a quiet room”, but the important part comes at the end and sounds stronger.\n\nHow to build it: what + subject + verb + is or was + the important part.\nFor an action, use do and then a plain verb: “What they did was check the seal.”\nFor a person, begin with it: “It was Suri who called.” Suri called, not somebody else.\n\nUsual mistake: an extra it: “What we need it is a room.” In Russian you can say это here. In English, add nothing.\n\nThese sentences make an idea stronger, but they don’t prove it. “What broke the key was the journey” sounds sure, so you still need evidence.",
     "examples": [
       {
         "before": "What we need it is a space to practise.",
         "after": "What we need is a space to practise.",
-        "why": "The what-clause is already the subject."
+        "why": "What we need is already the subject, so there is no place for it."
       },
       {
         "before": "What we did was checked the joint.",
         "after": "What we did was check the joint.",
-        "why": "After what we did was, a plain action verb is idiomatic."
+        "why": "Did already shows the past. After was, we use the plain verb: check."
       },
       {
         "before": "What the log records is that the case arrived at four.",
         "after": "What the log records is the arrival time.",
-        "why": "The single focused noun is enough when the time is printed alongside."
+        "why": "Both sentences are correct. If the time is printed next to it, the short one is enough."
       }
     ],
     "questions": [
       {
-        "prompt": "Which focuses on the actual requirement rather than who provided it?",
+        "prompt": "“We need a verified return time.” You want to make the need stand out. Which sentence is correct?",
         "options": [
           "What we need is a verified return time.",
           "What we needing is a verified return time.",
@@ -189,10 +189,10 @@
           "It was Joel who verified the time."
         ],
         "answer": 0,
-        "explanation": "What we need introduces the topic and verified return time gives the focus."
+        "explanation": "What we need introduces the topic, and the part after is gives the important information."
       },
       {
-        "prompt": "Which highlights a completed action without a tense error?",
+        "prompt": "“They checked the three cases together.” You want to make the action stand out. Which sentence is correct?",
         "options": [
           "What did they do was check the three cases together.",
           "What they did was checked the three cases together.",
@@ -200,10 +200,10 @@
           "What they did was check the three cases together."
         ],
         "answer": 3,
-        "explanation": "Did supplies past tense and the focused action follows as a plain verb."
+        "explanation": "What they did already shows the past, so the verb after was is plain: check."
       },
       {
-        "prompt": "Which sentence contrasts two possible accounts of a playing problem?",
+        "prompt": "She said that one key was difficult to play. She never said that it was damaged. Which sentence makes this clear?",
         "options": [
           "What she damages a key is what she reported.",
           "She reported damage, which confirmed what we thought.",
@@ -211,21 +211,21 @@
           "It was a reported diagnosis that caused the reported difficulty."
         ],
         "answer": 2,
-        "explanation": "The clause focuses the exact distinction she made."
+        "explanation": "What she reported was … gives her real words, and not a diagnosis of damage removes the wrong idea."
       },
       {
-        "prompt": "Which question does ‘What worried Suri was an unverified return’ primarily answer?",
+        "prompt": "“What worried Suri was an unverified return.” Which question does this sentence answer?",
         "options": [
           "What worried Suri?",
-          "How much did the repair cost?",
+          "What did Suri return?",
           "When did Suri get worried?",
           "Who returned the instrument?"
         ],
         "answer": 0,
-        "explanation": "The slot highlighted after was identifies her worry."
+        "explanation": "The part after was gives the new information: the thing that worried her."
       },
       {
-        "prompt": "Which contrasts the object needed with an unnecessary location detail?",
+        "prompt": "They didn’t ask for another room. They asked for an instrument that nobody was using. Which sentence makes the contrast correctly?",
         "options": [
           "What they wanted it was a different room.",
           "It was under the stairs that they wanted an instrument.",
@@ -233,10 +233,10 @@
           "Where they wanted was a different room."
         ],
         "answer": 2,
-        "explanation": "A what-cleft can contrast alternatives explicitly."
+        "explanation": "What they wanted was … gives the real wish, and not … removes the other idea."
       },
       {
-        "prompt": "Choose the matching emphasis for ‘the technician, rather than the pupil, decided the cause’.",
+        "prompt": "Somebody writes that the pupil decided the cause. In fact, the technician did. Which sentence corrects this?",
         "options": [
           "What the pupil did was decide the cause.",
           "It was the technician who decided the cause.",
@@ -244,10 +244,10 @@
           "What the technician decided was a case colour."
         ],
         "answer": 1,
-        "explanation": "It was the technician puts contrast on the person who performed the action."
+        "explanation": "It was the technician who … puts the stress on the person."
       },
       {
-        "prompt": "Which cleft stays within evidence that the home rehearsal opportunity was lost?",
+        "prompt": "The pupil couldn’t practise at home. That is all you know for certain. Which sentence says no more than that?",
         "options": [
           "What the pupil caused was a faulty key.",
           "What the pupil missed was a chance to practise at home.",
@@ -255,21 +255,21 @@
           "What the pupil believed proves the instrument cannot work."
         ],
         "answer": 1,
-        "explanation": "The stated fact supports lost practice, not responsibility or diagnosis."
+        "explanation": "The sentence names only the lost chance. The others add a cause, a place or a belief that you can’t prove."
       },
       {
-        "prompt": "Which rewrite highlights an action that has yet to happen?",
+        "prompt": "Nobody has asked the two borrowers about the seal yet. Which sentence suggests doing it?",
         "options": [
           "What we did next was ask both borrowers about the seal.",
           "What we found was that both had already fixed the seal.",
-          "What we should did next was ask both buyers about the seal.",
+          "What we should did next was ask both borrowers about the seal.",
           "What we should do next is ask both borrowers about the seal."
         ],
         "answer": 3,
-        "explanation": "The should construction identifies a next action rather than claiming it is done."
+        "explanation": "What we should do next is about the future, so we use is and the plain verb ask."
       }
     ],
-    "transfer": "Record a ninety-second recommendation contrasting access, custody and working condition. Use two different clefts, then paraphrase them without emphasis. Check whether the emphasis adds information or merely marks it."
+    "transfer": "Record a talk of about ninety seconds. Give your advice about three things: who can use an instrument, who looks after it and what condition it is in. Use two sentences like “What we need is …” or “It was … who …”. Then say the same ideas in the ordinary way. Which version is better, and why?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "Two beginners and a busy equipment volunteer",
     "first": "Use a simulated first week to show the difference between check-out, expected return and verified return. Give a reassuring explanation of how to report a suspect key.",
     "change": "A performer has a changed Thursday rehearsal and one learner cannot travel to school on Tuesday.",
-    "second": "Negotiate a separate two-week plan aloud. Explain the trade-off with requested practice slots, then give a handover each learner can repeat accurately.",
+    "second": "Negotiate a separate two-week plan aloud. Explain the trade-off with requested practice slots, then give a handover each learner can repeat accurately. Play both players yourself: let each of them ask for one more evening. Then listen and check two things: could each of them say when the clarinet is theirs, and does it ever have to be in two places?",
     "checklist": [
       "Explain two workable alternatives.",
       "Distinguish condition from custody.",
@@ -382,7 +382,7 @@
     "deliverables": [
       "Produce a full week of bookings and a two-person contingency plan.",
       "Create three worked sample records and show their differences.",
-      "Teach a new volunteer to route a disputed case without blocking the rehearsal."
+      "Write and record what you tell a new volunteer about one difficult case, so that the rehearsal can start on time"
     ],
     "checklist": [
       "Keep Thursday reserve and paired loan identifiers distinct.",

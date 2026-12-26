@@ -30,7 +30,7 @@
         "A loom drawing, two mill names and a recognisable river form",
         "Two views of a tram wheel and the number of a bridge",
         "All names of woodworkers and the route number",
-        "A cross-section of the river and one announcement"
+        "A loom drawing, a view of the tram stop and the name of the bridge"
       ],
       "answer": 0,
       "explanation": "The opening lists the machine drawing, named mills and a river form."
@@ -39,7 +39,7 @@
       "prompt": "What is artificial about the tender image?",
       "options": [
         "It removes the old mills from the river.",
-        "It makes colours darker than painters can reproduce.",
+        "It shows the wall as it looked when the old mills were still working.",
         "It shows only the lower footpath section.",
         "It uses an uninterrupted view unavailable to actual visitors."
       ],
@@ -52,7 +52,7 @@
         "A pedestrian can see the whole mural without moving.",
         "The tram window hides the low shuttle required to interpret the line.",
         "The best printed design leaves both mill names out.",
-        "The tram passes the wall from a direction never used."
+        "The blue line is too low for people on the path to follow as far as the river."
       ],
       "answer": 1,
       "explanation": "The printing shows everything at once; a seated traveller cannot see the low reference point."
@@ -72,7 +72,7 @@
       "prompt": "What does the illustrator mean by a plausible partial reading?",
       "options": [
         "A meaningful early view that can be related to details seen later.",
-        "A deliberately unrelated second design.",
+        "A simplified second design made for people who see the wall only once.",
         "A design that makes separate audiences draw identical pictures.",
         "A complete account of the entire mural based on one section."
       ],
@@ -85,7 +85,7 @@
         "Require every person to start from the west end.",
         "Provide one position from which it is always fully visible.",
         "Keep a single work intelligible across different routes and partial views.",
-        "Replace tram views with a single high-quality photograph."
+        "Make sure that the loom and the river can be seen together from every route."
       ],
       "answer": 2,
       "explanation": "Both accept incomplete views and seek meaningful relationships across them."
@@ -152,7 +152,7 @@
       "options": [
         "Give the audience a published answer key on the tram.",
         "Have users sketch persistent features without first identifying the loom for them.",
-        "Tell every traveller which shape is the shuttle before observing them.",
+        "Ask users to sketch the loom from memory once its parts have been explained to them.",
         "Ask an artist to stand beneath the intended label."
       ],
       "answer": 1,
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Adverbials of place, route and viewpoint",
-    "explanation": "A viewpoint phrase tells the reader where an observer is. A route phrase tells them how someone or something moves. Across can span a surface, through describes a path in an opening, and along follows an extended line. Link a dependent phrase to a clear subject when a physical view matters.",
+    "focus": "Where you look from and how you move: from, along, across, through",
+    "explanation": "“From the window, I can see the river.”\nFrom + a place tells us where the person who is looking is.\n\nFor movement:\nalong: following something long, “along the wall”\nacross: from one side to the other, “across the road”\nthrough: in at one side and out at the other, “through the gate”\ntowards: in that direction. Perhaps you never get there.\n\nIf you begin with Looking or Walking, the next subject must be the person who looks or walks: “Looking through the window, I saw the wall.”\n\nUsual mistake: “Looking through the window, the wall disappeared.” A wall can’t look! Say “As we looked through the window, the wall disappeared.”\n\nIn Russian, через can mean both across and through. In English, we go across a surface and through an opening.",
     "examples": [
       {
         "before": "The shuttle looks higher by a passenger.",
         "after": "The shuttle looks higher from a passenger’s seat.",
-        "why": "From supplies the point from which the view is taken."
+        "why": "From gives the place of the person who is looking. By doesn’t do this."
       },
       {
         "before": "A person walks across beside the wall.",
         "after": "A person walks along the wall.",
-        "why": "Along describes a route following its length."
+        "why": "The person follows the length of the wall, so we need along. Across would mean going to the other side."
       },
       {
         "before": "Looking through the window, the work disappeared behind a pillar.",
         "after": "As we looked through the window, part of the work disappeared behind a pillar.",
-        "why": "The finite clause assigns the looking to people rather than the work."
+        "why": "The work didn’t look through the window. We did, so we need we as the subject."
       }
     ],
     "questions": [
       {
-        "prompt": "Which identifies a viewpoint rather than a route?",
+        "prompt": "Three of these sentences describe a movement. Which one tells us where somebody is looking from?",
         "options": [
           "Across the ramp, the heavy cart reached the quay.",
           "Along the pavement, the runner went from west to east.",
@@ -189,10 +189,10 @@
           "From the front seat, only the top of the arch is visible."
         ],
         "answer": 3,
-        "explanation": "The first phrase gives the station from which they can see."
+        "explanation": "From the front seat gives the place of the person who is looking. Nothing moves in that sentence."
       },
       {
-        "prompt": "Which describes lettering extending from one side of a section to the other?",
+        "prompt": "The words begin at the left side of the panel and end at the right side. Which sentence says this?",
         "options": [
           "The lettering stands from the starting point.",
           "The lettering shifts towards the painter.",
@@ -200,10 +200,10 @@
           "The lettering runs across the panel."
         ],
         "answer": 3,
-        "explanation": "Across describes span over a surface."
+        "explanation": "Across means from one side to the other."
       },
       {
-        "prompt": "Which means a person follows the wall rather than crossing it?",
+        "prompt": "The test visitor walked beside the wall, from one end towards the other. Which sentence says this?",
         "options": [
           "The test visitor stood above the wall.",
           "The test visitor moved along the wall.",
@@ -211,21 +211,21 @@
           "The test visitor went through the wall."
         ],
         "answer": 1,
-        "explanation": "Along follows the extended length."
+        "explanation": "Along means following the length of something."
       },
       {
-        "prompt": "What observation do readers attribute to whom in ‘Looking from the path, I could see the river first’?",
+        "prompt": "“Looking from the path, I could see the river first.” Who was looking from the path?",
         "options": [
-          "The first panel looked from the path.",
-          "Somebody else looked before me.",
-          "I looked from the path.",
-          "The river looked from the path."
+          "The painter of the first panel",
+          "Somebody who came before me",
+          "The person who says “I”",
+          "The sentence doesn’t tell us"
         ],
         "answer": 2,
-        "explanation": "The introductory phrase shares its subject with I could see."
+        "explanation": "The first part has no subject of its own, so it belongs to the subject of the main part: I."
       },
       {
-        "prompt": "Which keeps an obstacle separate from the viewing position?",
+        "prompt": "You stood on the path, and there was a cart between you and the painted name. Which sentence says this clearly?",
         "options": [
           "The cart was painted behind the looking path.",
           "The painted name was hidden from a cart behind which we watched the path.",
@@ -233,10 +233,10 @@
           "The name hid because it looked through the carts."
         ],
         "answer": 2,
-        "explanation": "Behind places the cart in the relevant line of sight; from identifies where the people stood."
+        "explanation": "Behind a cart tells us what was in the way, and from the path tells us where we stood."
       },
       {
-        "prompt": "Which sentence has two distinct observers with different positions?",
+        "prompt": "I was on the path, and Jem was on the tram. Which sentence makes it clear who looked from where?",
         "options": [
           "While I watched from the path, Jem looked through the tram window.",
           "Watching from the path, the tram window obscured my view of Jem.",
@@ -244,10 +244,10 @@
           "The tram window watched us from above the path."
         ],
         "answer": 0,
-        "explanation": "The two clauses use separate subjects and viewpoint phrases."
+        "explanation": "Each part has its own subject and its own place: I from the path, Jem through the window."
       },
       {
-        "prompt": "Which marks a move that creates a new vantage point?",
+        "prompt": "You climbed up to a higher place, and then you had a new view. Which sentence says this?",
         "options": [
           "After we stepped onto the platform, we could see the mill sign from above.",
           "We stepped from the platform and also remained below it.",
@@ -255,21 +255,21 @@
           "We walked above the sign without gaining or losing any height in the view."
         ],
         "answer": 0,
-        "explanation": "Onto marks reaching the platform and from above specifies the resulting view."
+        "explanation": "Onto shows the move to the new place, and from above describes the new view."
       },
       {
-        "prompt": "Which interpretation is forced by ‘towards the bridge’ alone?",
+        "prompt": "“The shuttle moved towards the bridge.” What do you know for certain?",
         "options": [
-          "Movement directly down from the bridge",
-          "Movement in the bridge’s direction, with no guarantee of arrival",
-          "Movement that necessarily ends under the bridge",
-          "Arrival at the bridge and crossing it"
+          "It came down from the bridge.",
+          "It went in the direction of the bridge.",
+          "It stopped somewhere under the bridge.",
+          "It arrived at the bridge and then crossed it."
         ],
         "answer": 1,
-        "explanation": "Towards gives direction without an endpoint guarantee."
+        "explanation": "Towards gives only the direction. We don’t know if the shuttle got there."
       }
     ],
-    "transfer": "Plan a sequence of four sketches from one spot and then along a route. Write directions that let somebody reproduce the exact position and route without seeing your sketches first."
+    "transfer": "Choose a place and plan four drawings: some from one spot, and some while you walk along a route. Write directions for a stranger. The next day, follow them word by word, in the real place or on a map. Do you get to the same spot?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "Painters, a transport worker and a visitor arriving on foot",
     "first": "Pitch one layout using four numbered views, then speak as if you were the visitor moving through each. Describe what a central illustrated preview would leave out.",
     "change": "A new timetable means a typical tram will stop against the central pillar, and a group approaches the path from the east instead.",
-    "second": "Deliver a revised visual tour and defend the new order of information. Ask the audience to give the association they now make between two details.",
+    "second": "Record a new tour and defend the new order. At the end, name two details that the visitor should now connect, and say why. Record the tour, wait a day, and draw what you hear. Check two things: is everything in the right order, and what does the visitor connect that wasn’t said?",
     "checklist": [
       "Locate the observer before describing what appears.",
       "Keep two travel directions distinguishable.",

@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. At the beginners' table, when do partners exchange jobs?",
+      "prompt": "At the beginners' table, when do partners exchange jobs?",
       "options": [
         "After a player touches a piece",
         "Before anyone can take a break",
@@ -36,55 +36,55 @@
       "explanation": "The instructions ask players to switch the set-up and reading roles with each card."
     },
     {
-      "prompt": "1. What does the other player do during a thinking break?",
+      "prompt": "What does the other player do during a thinking break?",
       "options": [
-        "Stops moving pieces too",
-        "Turns the timer over",
         "Checks the answer independently",
+        "Turns the timer over",
+        "Stops moving pieces too",
         "Begins to play with a third person"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Both players leave the board unchanged during a break."
     },
     {
-      "prompt": "1. What should a beginner do when Table Three has no space?",
+      "prompt": "What should a beginner do when Table Three has no space?",
       "options": [
         "Start a game at Table Four immediately.",
-        "Put a name on the board by the window.",
+        "Move a timed game to the window.",
         "Take home an answer sheet and return later.",
-        "Move a timed game to the window."
+        "Put a name on the board by the window."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The notice says to join the waiting list rather than take an unrelated free seat."
     },
     {
-      "prompt": "2. What kind of help does a blue card give?",
+      "prompt": "What kind of help does a blue card give?",
       "options": [
         "It directs attention to part of the board.",
         "It tells both players the correct move.",
         "It gives the exact name of the move.",
-        "It changes which player moves first."
+        "It explains how the timer works."
       ],
       "answer": 0,
       "explanation": "The clue guides a second look, while answers are in a different place."
     },
     {
-      "prompt": "2. When should players use the full answer sheet?",
+      "prompt": "When should players use the full answer sheet?",
       "options": [
         "Whenever the white player moves first",
-        "After both have offered a move",
+        "Only once the room gets too full",
         "As soon as either one takes a blue card",
-        "Only once the room gets too full"
+        "After both have offered a move"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The author wants everyone to propose a move before checking."
     },
     {
-      "prompt": "2. Why should someone undo a move made to explain an idea?",
+      "prompt": "Why should someone undo a move made to explain an idea?",
       "options": [
         "The timer will not work after a first move.",
         "The other player should start with the same positions.",
-        "The answer sheet needs to be removed.",
+        "A piece may be moved only once on each card.",
         "There are only enough pieces for one card."
       ],
       "answer": 1,
@@ -93,9 +93,9 @@
   ],
   "listening": [
     {
-      "prompt": "1. What does Rina need Ben to repeat?",
+      "prompt": "What does Rina need Ben to repeat?",
       "options": [
-        "The color of the piece",
+        "The colour of the piece",
         "The number of the square",
         "The instructions for a thinking break",
         "The details on the clue card"
@@ -104,7 +104,7 @@
       "explanation": "She heard the letter D but missed the number five."
     },
     {
-      "prompt": "1. What is Rina doing during the thinking break?",
+      "prompt": "What is Rina doing during the thinking break?",
       "options": [
         "Looking for the answer in the drawer",
         "Deciding whether to change tables",
@@ -115,10 +115,10 @@
       "explanation": "She postpones the blue hint to consider the reply first."
     },
     {
-      "prompt": "1. What does Ben do after showing a reply move?",
+      "prompt": "What does Ben do after showing a reply move?",
       "options": [
         "Replaces the card with the next puzzle",
-        "Puts his piece back to its original square",
+        "Puts his piece back on its original square",
         "Asks to take the timer",
         "Tells Rina to start over from the window"
       ],
@@ -126,7 +126,7 @@
       "explanation": "He resets his piece to let Rina give another idea."
     },
     {
-      "prompt": "2. What does Ben want to do before playing a timed game?",
+      "prompt": "What does Ben want to do before playing a timed game?",
       "options": [
         "Finish a game with the helper",
         "See and try the timer",
@@ -137,7 +137,7 @@
       "explanation": "He is interested in the timer but is unsure about committing to a full match."
     },
     {
-      "prompt": "2. When can Ben have a go at pressing it?",
+      "prompt": "When can Ben have a go at pressing it?",
       "options": [
         "Immediately, during the current pair's game",
         "During a brief demonstration at two",
@@ -148,7 +148,7 @@
       "explanation": "The helper says the demo starts at two."
     },
     {
-      "prompt": "2. Why might Rina still be able to play if Ben changes tables?",
+      "prompt": "Why might Rina still be able to play if Ben changes tables?",
       "options": [
         "The helper will cancel the timed game.",
         "Another player is waiting.",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Verb patterns for game instructions",
-    "explanation": "Use stop + -ing to say an action ends. Use stop + to + verb when someone pauses one action in order to do another. Need, want and decide often take a to-infinitive. Finish and avoid take an -ing form.",
+    "focus": "Stop to think, stop thinking: verbs with to and -ing",
+    "explanation": "“She stopped talking.” She didn’t talk any more.\n“She stopped to talk.” She stopped doing something else because she wanted to talk.\n\nAfter want, need and decide, use to + verb: “I want to try.”\nAfter finish, avoid and enjoy, use the -ing form: “I finished reading.”\n\nWith another person: “I need you to help me.”\n\nUsual mistake: “I finished to read the card.” Say “I finished reading the card.”\n\nThere is no simple rule that tells you which verb takes which form. Learn them in pairs: want to do, enjoy doing.",
     "examples": [
       {
         "before": "Please stop to move pieces during the break.",
         "after": "Please stop moving pieces during the break.",
-        "why": "Players should end the action of moving pieces."
+        "why": "We don’t want the players to move the pieces now, so stop and the -ing form is right: stop moving."
       },
       {
         "before": "He stopped checking the number before he placed the piece.",
         "after": "He stopped to check the number before he placed the piece.",
-        "why": "The revised version shows that he paused in order to check."
+        "why": "He stopped because he wanted to check the number, so we need to check."
       },
       {
         "before": "We finished to set up the board.",
         "after": "We finished setting up the board.",
-        "why": "Finish takes an -ing form."
+        "why": "After finish we use the -ing form: setting up."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "to trying"
         ],
         "answer": 0,
-        "explanation": "Want takes a to-infinitive here."
+        "explanation": "After want we use to and the verb."
       },
       {
         "prompt": "I avoid ___ an answer until both players have a go.",
@@ -200,7 +200,7 @@
           "to checking"
         ],
         "answer": 2,
-        "explanation": "Avoid takes checking, the -ing form."
+        "explanation": "After avoid we use the -ing form."
       },
       {
         "prompt": "I need you ___ the letter and number slowly.",
@@ -211,7 +211,7 @@
           "say"
         ],
         "answer": 2,
-        "explanation": "Need plus an object can take a to-infinitive."
+        "explanation": "After need and a person we use to and the verb."
       },
       {
         "prompt": "Rina finished ___ the pieces before she read the clue.",
@@ -222,10 +222,10 @@
           "placing"
         ],
         "answer": 3,
-        "explanation": "Finish takes the -ing form."
+        "explanation": "After finish we use the -ing form."
       },
       {
-        "prompt": "Which explains that Rina paused because she wanted to think?",
+        "prompt": "Rina took a break because she wanted time for her next move. Which sentence says this?",
         "options": [
           "Rina stopped to think.",
           "Rina stopped thinking.",
@@ -233,7 +233,7 @@
           "Rina finished to think."
         ],
         "answer": 0,
-        "explanation": "Stop to think gives the purpose of the pause."
+        "explanation": "Stopped to think means that she stopped so that she could think."
       },
       {
         "prompt": "Do you enjoy ___ without a timer?",
@@ -244,7 +244,7 @@
           "play"
         ],
         "answer": 0,
-        "explanation": "Enjoy takes -ing after it."
+        "explanation": "After enjoy we use the -ing form."
       },
       {
         "prompt": "The partners decided ___ a third card.",
@@ -255,10 +255,10 @@
           "tried"
         ],
         "answer": 0,
-        "explanation": "Decide takes a to-infinitive."
+        "explanation": "After decide we use to and the verb."
       },
       {
-        "prompt": "Which means Ben no longer touched the pieces?",
+        "prompt": "Ben was moving the pieces. Then he didn’t move them any more. Which sentence says this?",
         "options": [
           "Ben stopped to move the pieces.",
           "Ben moved the pieces to stop.",
@@ -266,10 +266,10 @@
           "Ben decided moving the pieces."
         ],
         "answer": 2,
-        "explanation": "Stop plus moving means that he ended that action."
+        "explanation": "Stopped moving means that he didn’t move them any more."
       }
     ],
-    "transfer": "Write a paragraph about a new pair. Use stop to check once, stop moving with a different meaning, plus need to, finish -ing and avoid -ing. Read it aloud and ask where each participant pauses or resumes."
+    "transfer": "Write a paragraph about two people who are playing a game for the first time. Use stop to check, stop moving, finish and avoid. Read it aloud. Each time you say stop, ask: does something end, or does somebody stop to do something new?"
   },
   "vocabulary": [
     {
@@ -347,9 +347,9 @@
   ],
   "speaking": {
     "audience": "A new participant and their partner at Table Three",
-    "first": "Give a two-minute introduction and then act out the first three exchanges. Explain reading and placing roles, make the thinking break rule clear, and point out the difference between the clue and the answer.",
+    "first": "Record an introduction of two minutes. Then play both people and act out the first three turns in two voices. Explain who reads and who moves the pieces, make the rule about the thinking break clear, and show the difference between a clue and the answer.",
     "change": "The new participant says a countdown makes them nervous. They would still like to see the clock used before they leave.",
-    "second": "Make a second take for the same pair. Explain what they can watch, where they can continue, and how to change tables without leaving their partner alone.",
+    "second": "Make a second take for the same pair. Explain what they can watch, where they can continue, and how to change tables without leaving their partner alone. Listen again and check two things: do both people know their first job, and does anybody have to sit alone?",
     "checklist": [
       "Tell both people their first role",
       "Model a polite request to pause",
@@ -379,13 +379,13 @@
     ],
     "change": "Only one blue clue card is available for the whole room, and three pairs want help at once.",
     "deliverables": [
-      "Draw a simple grid with labeled practice squares and two movable markers",
+      "Draw a simple grid with labelled practice squares and two movable markers",
       "Write one brief observation question and a clue that points at a square without giving a full answer",
       "Build a four-step welcome sign and a waiting list with roles",
       "Give a second spoken welcome showing how you share the single clue"
     ],
     "checklist": [
-      "The labels on the example grid can be said and understood",
+      "You can say every label on your practice grid without looking",
       "The clue hints rather than answers",
       "Players know when to reset and switch jobs",
       "The revised help plan can serve all three pairs"

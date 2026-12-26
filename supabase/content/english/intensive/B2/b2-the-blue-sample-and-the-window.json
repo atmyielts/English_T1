@@ -5,12 +5,12 @@
   "summary": "Determine which of two paint samples matches a sample pack by evaluating inconsistent observation conditions.",
   "documents": [
     {
-      "title": "Studio brief for a repeatable color sample",
+      "title": "Studio brief for a repeatable colour sample",
       "text": "The studio will make fifty small paper sample packs for a weekend course. Each pack needs a blue strip like the reference card in the drawer by the sink. Two makers have offered to prepare the batch; each uses paint from a different supplier. Before we choose, make three test strips for each mixture on paper from the same stack. A strip should be judged when dry, beside the reference card. Our first set was photographed while still damp. One maker tagged the image 'matched' after checking it against a photo of the reference on her phone. Such comparisons can be useful when discussing which version looks promising, but the final choice should be made with the physical cards together. Check at the window and under the demonstration table light. Both lighting conditions matter because the finished packs will be compared while people move between those places. Keep the source of each paint in the record, but use letters A and B on the strips while they are being judged."
     },
     {
       "title": "Maker's note after the first round",
-      "text": "Two of my strips looked slightly gray under the demonstration lamp and blue at the window. The reference card also looked gray under the lamp, but the difference was less noticeable. All three strips were painted on the same paper. The third strip received a second coat because the surface was uneven along one side. I forgot to record that before laying the strips on the tray. None of the people who looked at them from the window knew which had a second coat. All three preferred the darker strip, although they were asked to choose which they liked instead of which best matched the reference card. The lamp light wasn't tested with those readers. I would like to compare new strips with one coat each under both lights before asking for preferences again. I would also keep the first darker strip in the record as a useful example of an uneven procedure, clearly labeled with what was done."
+      "text": "Two of my strips looked slightly grey under the demonstration lamp and blue at the window. The reference card also looked grey under the lamp, but the difference was less noticeable. All three strips were painted on the same paper. The third strip received a second coat because the surface was uneven along one side. I forgot to record that before laying the strips on the tray. None of the people who looked at them from the window knew which had a second coat. All three preferred the darker strip, although they were asked to choose which they liked instead of which best matched the reference card. The lamp light wasn't tested with those readers. I would like to compare new strips with one coat each under both lights before asking for preferences again. I would also keep the first darker strip in the record as a useful example of an uneven procedure, clearly labelled with what was done."
     }
   ],
   "recordings": [
@@ -20,14 +20,14 @@
     },
     {
       "title": "Feedback from a course tutor",
-      "text": "I walked between the two stations this morning with the reference and the sample labeled B. One participant said B looked like the reference under the lamp but looked a little cooler near the window. By cooler, I asked her to say what she meant rather than assume. She said it looked closer to purple. I'm glad I asked, because another person used cooler to describe the paper itself. For the second trial, give people two options for each light: can you see a difference or can't you see one? For those who see a difference, record the specific color difference they describe. Then ask which sample is closer to the reference under that light. Use the same three questions for both samples. I'd also ask people to move from the lamp to the window in alternating order over the whole trial. That will help us see whether the first light affects their second comparison."
+      "text": "I walked between the two stations this morning with the reference and the sample labelled B. One participant said B looked like the reference under the lamp but looked a little cooler near the window. I asked what she meant by 'cooler'. She said it looked closer to purple. I'm glad I asked, because another person used cooler to describe the paper itself. For the second trial, give people two options for each light: can you see a difference or can't you see one? For those who see a difference, record the specific colour difference they describe. Then ask which sample is closer to the reference under that light. Use the same three questions for both samples. I'd also ask people to move from the lamp to the window in alternating order over the whole trial. That will help us see whether the first light affects their second comparison."
     }
   ],
   "reading": [
     {
-      "prompt": "1. Why should the final comparison use the real strips and card together?",
+      "prompt": "Why should the final comparison use the real strips and card together?",
       "options": [
-        "The paint slips off the paper when shown on a phone.",
+        "A phone screen always makes blue paint look darker.",
         "Separately viewed images can give a different impression.",
         "Both makers own the same phone model.",
         "The source of each paint would be easier to guess on paper."
@@ -36,10 +36,10 @@
       "explanation": "The first comparisons were damp or photo-based, and the brief requires comparable actual samples."
     },
     {
-      "prompt": "1. What does the brief keep separate?",
+      "prompt": "Which two things does the studio brief keep separate?",
       "options": [
         "The supplier record and the visible sample labels",
-        "The strip color and the stack of paper used for it",
+        "The strip colour and the stack of paper used for it",
         "The source of the reference card and its storage place",
         "The window photograph and the first sample maker's work"
       ],
@@ -47,7 +47,7 @@
       "explanation": "Supplier identity is retained in the record, while strips display letters during judging."
     },
     {
-      "prompt": "1. Why do both lighting settings matter?",
+      "prompt": "According to the brief, why do both kinds of light matter?",
       "options": [
         "Only the window and lamp photos are approved for public use.",
         "The strips take longer to dry at the window.",
@@ -58,53 +58,53 @@
       "explanation": "The finished course materials are intended to be used in both light conditions."
     },
     {
-      "prompt": "2. What is wrong with using the first three people's choices to judge a match?",
+      "prompt": "What is wrong with using the first three people's choices to judge a match?",
       "options": [
         "They had all seen the supplier label before deciding.",
         "They handled the strips only under the lamp.",
         "They each tested a different reference card.",
-        "Their task was to pick what they liked, not what was closest to the card."
+        "They were asked what they liked, not what matched."
       ],
       "answer": 3,
-      "explanation": "The preference question collected a different judgment than the required comparison."
+      "explanation": "The preference question collected a different judgement than the required comparison."
     },
     {
-      "prompt": "2. Which inconsistent preparation detail matters?",
+      "prompt": "What was different about one of the maker’s three strips?",
       "options": [
-        "Every strip was made from another kind of paper.",
-        "One strip had an extra coat.",
-        "Two of the sample colors had been bought that morning.",
-        "The reference card was painted again during the test."
+        "It was made on a different kind of paper.",
+        "It had an extra coat of paint.",
+        "It was painted with a colour from a different supplier.",
+        "It was dried under the demonstration lamp."
       ],
       "answer": 1,
-      "explanation": "One strip received a second coat after the maker noticed an uneven side."
+      "explanation": "The third strip received a second coat because one side was uneven."
     },
     {
-      "prompt": "2. What is the purpose of keeping the darker strip?",
+      "prompt": "What is the purpose of keeping the darker strip?",
       "options": [
         "It automatically becomes the new reference.",
-        "It shows that all three readers preferred blue to gray under both lights.",
+        "It shows that all three readers preferred blue to grey under both lights.",
         "It preserves a documented example of the initial procedure problem.",
         "It can be packed without any further comparison."
       ],
       "answer": 2,
-      "explanation": "The author wants it labeled as evidence of what was done, despite procedure inconsistency."
+      "explanation": "The author wants it labelled as evidence of what was done, despite procedure inconsistency."
     }
   ],
   "listening": [
     {
-      "prompt": "1. Why does Kim want to add a note about drying?",
+      "prompt": "Why does Kim want to add a note about drying?",
       "options": [
         "Both were made at nearly the same time but took different times to dry.",
         "Elise forgot which person brought each paint.",
-        "The colors were read in different orders by every participant.",
+        "One of the two strips was painted later than the other and had to wait.",
         "One strip was brought to the room the previous day."
       ],
       "answer": 0,
       "explanation": "The note prevents slower drying from being read as late arrival."
     },
     {
-      "prompt": "1. Which reference will be used?",
+      "prompt": "Which reference card does Kim use for the comparison?",
       "options": [
         "The wall card that had stood in a window",
         "A phone image from the first maker",
@@ -115,10 +115,10 @@
       "explanation": "Kim checked the drawer card and identifies the wall card as an older display sample."
     },
     {
-      "prompt": "1. Why should they take two separate photographs?",
+      "prompt": "Why should they take two separate photographs?",
       "options": [
         "They need one version for each maker's personal collection.",
-        "The active sample changes color as soon as it is removed from the rack.",
+        "The active sample changes colour as soon as it is removed from the rack.",
         "The same photo cannot contain more than two sample strips.",
         "They want a record of how the cards look in each light independently."
       ],
@@ -126,7 +126,7 @@
       "explanation": "Using both lights for one picture would obscure the difference between the settings."
     },
     {
-      "prompt": "2. What does the tutor learn about the word cooler?",
+      "prompt": "What does the tutor learn about the word cooler?",
       "options": [
         "Different speakers have used it for different kinds of impressions.",
         "People agree it always means the paper looks purple.",
@@ -134,12 +134,12 @@
         "Every learner uses it when a sample is close to the reference."
       ],
       "answer": 0,
-      "explanation": "One speaker means a color near purple and another is describing the paper itself."
+      "explanation": "One speaker means a colour near purple and another is describing the paper itself."
     },
     {
-      "prompt": "2. What does the tutor want readers to decide first under each light?",
+      "prompt": "What does the tutor want readers to decide first under each light?",
       "options": [
-        "Which supplier is their favorite",
+        "Which supplier is their favourite",
         "Whether they can see a difference at all",
         "Whether they want to finish near the window",
         "Which shade is hardest to paint"
@@ -148,7 +148,7 @@
       "explanation": "The visible-difference check comes before a description or a closest-match decision."
     },
     {
-      "prompt": "2. Why does the tutor want to vary the station order?",
+      "prompt": "Why does the tutor want to vary the station order?",
       "options": [
         "The first light may influence the comparison at the next one.",
         "The sample packs have to end up in alphabetical order.",
@@ -156,27 +156,27 @@
         "The reference should be viewed only by people who have visited the lamp."
       ],
       "answer": 0,
-      "explanation": "Alternating orders can reveal whether one viewing condition affects the next judgment."
+      "explanation": "Alternating orders can reveal whether one viewing condition affects the next judgement."
     }
   ],
   "grammar": {
-    "focus": "Active and passive forms in a test report",
-    "explanation": "Use passive forms to focus on what was done to the sample, especially in procedures. Use active forms when the actor matters. Keep agent responsibility clear when changing voice.",
+    "focus": "Describing a test: The strips are cut, Kim cut the strips",
+    "explanation": "“The strips are cut from the same paper.” This is how it’s always done, so we use is or are + past participle.\n“The strips were cut yesterday.” This happened once, in the past.\n“Kim cut the strips.” Now it matters who did it.\n\nAfter will, should or can, use be: “They will be cut.” “The photo should be taken later.”\n\nUse the first kind, the passive, for the steps of a test. Name the person when somebody has to answer for it, or when you found something out: “Kim noticed the mistake.”\n\nUsual mistake: “The strips labelled before they dry.” Strips can’t write! Say “The strips are labelled.”",
     "examples": [
       {
         "before": "The strips labels A and B before they dry.",
-        "after": "The strips are labeled A and B before they dry.",
-        "why": "Use a form of be and the past participle to describe what is done to the strips."
+        "after": "The strips are labelled A and B before they dry.",
+        "why": "Somebody labels the strips, so we need are and the past participle."
       },
       {
         "before": "The reference was compare with both strips.",
         "after": "The reference was compared with both strips.",
-        "why": "The passive uses a past participle after was."
+        "why": "After was we need the past participle: compared."
       },
       {
         "before": "The sheet was changed last night.",
         "after": "Elise changed the sheet last night.",
-        "why": "The active sentence gives responsibility when the maker needs to know who changed it."
+        "why": "Both sentences are correct. The second is better if people need to know who did it."
       }
     ],
     "questions": [
@@ -189,10 +189,10 @@
           "has cut"
         ],
         "answer": 2,
-        "explanation": "A present passive needs is plus the past participle."
+        "explanation": "Somebody cuts the strip, so we say is and the past participle cut."
       },
       {
-        "prompt": "The labels ___ last night. Use the past simple passive.",
+        "prompt": "Somebody put new labels on the strips. The labels ___ last night.",
         "options": [
           "are replaced",
           "were replacing them",
@@ -200,10 +200,10 @@
           "replacing"
         ],
         "answer": 2,
-        "explanation": "Were replaced shows work completed on the labels in the past."
+        "explanation": "Labels is plural, and it happened last night: were replaced."
       },
       {
-        "prompt": "Which version makes the instructor responsible?",
+        "prompt": "The report has to show that recording the light was the instructor’s job. Which sentence shows who did it?",
         "options": [
           "The light conditions were recorded.",
           "The instructor recorded the light conditions.",
@@ -211,7 +211,7 @@
           "A record was made last night."
         ],
         "answer": 1,
-        "explanation": "Only the active subject tells us who made the record."
+        "explanation": "Here the instructor is the subject, so we know who did it."
       },
       {
         "prompt": "The photo should ___ after all the paint is dry.",
@@ -222,10 +222,10 @@
           "is taken"
         ],
         "answer": 1,
-        "explanation": "A modal passive uses be followed by a past participle."
+        "explanation": "After should we need be and the past participle taken."
       },
       {
-        "prompt": "Which sentence correctly places extra attention on the test result rather than on the observer?",
+        "prompt": "In your report, the result is important. It isn’t important who saw it. Which sentence is best?",
         "options": [
           "An observer under the lamp was the one who looked.",
           "The tutor evaluated a slight difference under the lamp.",
@@ -233,7 +233,7 @@
           "A slight difference was observed under the lamp."
         ],
         "answer": 3,
-        "explanation": "The passive begins with the difference and does not require naming an observer."
+        "explanation": "The sentence begins with the difference, and it doesn’t name the person who saw it."
       },
       {
         "prompt": "For the repeat trial, the same three questions will ___ about each strip.",
@@ -244,10 +244,10 @@
           "be ask"
         ],
         "answer": 0,
-        "explanation": "Will be asked is the full future passive form."
+        "explanation": "Somebody will ask the questions, so we say will be asked."
       },
       {
-        "prompt": "Which converts 'Kim photographed the drawer card' to passive and keeps Kim's role?",
+        "prompt": "“Kim photographed the drawer card.” You want to begin with the card and still name Kim. Which sentence is correct?",
         "options": [
           "The drawer card was photographed by Kim.",
           "The drawer card was photographing Kim.",
@@ -255,26 +255,26 @@
           "The drawer card had photographed Kim."
         ],
         "answer": 0,
-        "explanation": "The original object becomes the passive subject, with Kim named in a by phrase."
+        "explanation": "The card comes first, and by Kim tells us who took the photo."
       },
       {
-        "prompt": "The reference is stored in the drawer. Which says where it was kept earlier this week?",
+        "prompt": "The reference is on the desk today, but on Monday it was in the drawer. Which sentence tells us about Monday?",
         "options": [
-          "It is stored in the drawer tomorrow.",
-          "It stores the drawer itself.",
+          "It is stored in the drawer every day.",
+          "It stored the drawer on Monday.",
           "It was store in the drawer.",
           "It was stored in the drawer."
         ],
         "answer": 3,
-        "explanation": "Was stored puts the otherwise same passive statement in the past."
+        "explanation": "Was stored is about the past."
       }
     ],
-    "transfer": "Write a short three-stage test procedure in the passive. Then add two active statements naming who discovered and recorded an exception. Check that the tenses separate planned procedure and what already happened."
+    "transfer": "Describe how something is made in your kitchen, in three steps, without naming anybody: “The onions are cut …”. Then add two sentences about yesterday, and say who did what. Check the times: is or are for how it’s always done, was or were for yesterday."
   },
   "vocabulary": [
     {
       "word": "swatch",
-      "meaning": "a small piece that shows the color or texture of a material",
+      "meaning": "a small piece that shows the colour or texture of a material",
       "example": "The instructor set two paint swatches beside the reference.",
       "pair": "a blue swatch"
     },
@@ -349,11 +349,11 @@
     "audience": "Two volunteer makers and the instructor who needs finished packs",
     "first": "Give a 2–3 minute meeting brief. Explain why the preference and match results could differ, assign repeat trial roles, and demonstrate the first two neutral questions.",
     "change": "A window blind breaks and half the group can only use the lamp today. The pack deadline stays the same.",
-    "second": "Record a revised two-minute brief. State which decision can be made now and which comparison needs a later check, propose how to avoid conflating them, and give a small production contingency.",
+    "second": "Record a revised two-minute brief. State which decision can be made now and which comparison needs a later check, propose how to avoid conflating them, and give a small production contingency. Listen again and write down only the decisions that you hear. Are they the ones that you wanted to make?",
     "checklist": [
       "Report distinct light settings",
       "Assign a maker and an observer to separate tasks",
-      "Use neutral questions rather than color suggestions",
+      "Use neutral questions rather than colour suggestions",
       "Qualify any choice made on partial evidence"
     ]
   },
@@ -361,7 +361,7 @@
     "audience": "The instructor reviewing preparation for the weekend",
     "first": "Write a 180–220 word method note with equal coat and paper conditions, meaningful drying checks, and an ordered comparison under both lights. Add a short statement of what the earlier trial did not establish.",
     "change": "You learn that one reader compared an old wall card while the other two used the drawer card.",
-    "second": "Write a 120–150 word addendum stating which result has to be set aside or labeled, why, and how to ensure the repeat comparison uses the same standard.",
+    "second": "Write a 120–150 word addendum stating which result has to be set aside or labelled, why, and how to ensure the repeat comparison uses the same standard.",
     "checklist": [
       "Specify the reference card",
       "Use passive where the materials matter and active where responsibility matters",
@@ -371,7 +371,7 @@
   },
   "immersion": {
     "role": "Course sample quality lead",
-    "goal": "Prepare a repeatable color comparison and enough evidence to defend a production choice.",
+    "goal": "Prepare a repeatable colour comparison and enough evidence to defend a production choice.",
     "constraints": [
       "The paper and number of coats must match",
       "Judges compare dry strips in both lights",
@@ -382,7 +382,7 @@
       "Draw three cards at each of two light stations and show two visit orders",
       "Prepare a six-column data sheet recording letter, light, visible difference, description, closest match and observer order",
       "Write a decision note with separate choices if results agree or disagree",
-      "Role-play a two-minute explanation of the split deadline and revise your card labels"
+      "Record a two-minute explanation of the two deadlines. Listen again, and change every card label that you had to explain twice"
     ],
     "checklist": [
       "Each test condition is controlled or explicitly recorded",

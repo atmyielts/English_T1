@@ -20,12 +20,12 @@
     },
     {
       "title": "A call about a wet morning",
-      "text": "Ruth: We watched the stretch for ten minutes each morning. On Tuesday I wrote two landings. On Thursday I wrote five, but I think one bird returned several times. The same white mark showed on its wing each time.\n\nJosef: The site manager wants to know whether the new lamp attracted more birds. Can we give her five and say that three more birds came?\n\nRuth: We can report three more landing events in the observed window. We cannot turn those events into a number of different birds. We also need to compare more mornings before connecting the difference with the lamp.\n\nJosef: Would it help if we watched from the bridge?\n\nRuth: We might see longer flights from there, but we would have to start a new series. Keep the count of landings separate from any notes about recognizable birds. Add the observation point each day so people can check which mornings belong in the same series. A drawing of the exact stretch would help."
+      "text": "Ruth: We watched the stretch for ten minutes each morning. On Tuesday I wrote two landings. On Thursday I wrote five, but I think one bird returned several times. The same white mark showed on its wing each time.\n\nJosef: The site manager wants to know whether the new lamp attracted more birds. Can we give her five and say that three more birds came?\n\nRuth: We can report three more landing events in the observed window. We cannot turn those events into a number of different birds. We also need to compare more mornings before connecting the difference with the lamp.\n\nJosef: Would it help if we watched from the bridge?\n\nRuth: We might see longer flights from there, but we would have to start a new series. Keep the count of landings separate from any notes about recognisable birds. Add the observation point each day so people can check which mornings belong in the same series. A drawing of the exact stretch would help."
     }
   ],
   "reading": [
     {
-      "prompt": "1. Why is the group trying a shield?",
+      "prompt": "Why will a shield be tried on the existing lamp?",
       "options": [
         "To keep more light on the path and less on the water",
         "To prevent the lamp from dimming",
@@ -36,20 +36,20 @@
       "explanation": "The river group wants the spill of light across the water reduced."
     },
     {
-      "prompt": "1. Where will staff note problems with the light?",
+      "prompt": "Where will staff look for problems with the light?",
       "options": [
         "Near the stone steps during a walk before the first bus",
         "At the bus stop after morning service",
         "From the bank opposite the boat store",
-        "Along the whole main road at midday"
+        "On the main road while its lamps are still lit in the morning"
       ],
       "answer": 0,
       "explanation": "The notice says staff will walk early and check visibility at the steps."
     },
     {
-      "prompt": "1. What remains unchanged during the trial?",
+      "prompt": "What remains unchanged during the trial?",
       "options": [
-        "The wake time of each worker",
+        "The direction of the light on the path",
         "The bus timetable and the main road lamps",
         "The brightness of the covered path",
         "The way every path lamp detects visitors"
@@ -58,18 +58,18 @@
       "explanation": "The last two clauses name the normal service that continues."
     },
     {
-      "prompt": "2. Why is an observation on the steps particularly useful?",
+      "prompt": "Why is an observation made at the top of the steps especially useful?",
       "options": [
         "It shows how many people use the river at night.",
-        "It shows who needs to report a bird landing.",
+        "It shows which volunteer should count the birds.",
         "It makes cloud conditions easier to record.",
-        "It evaluates what a walker needs to see at that point."
+        "It shows whether a walker sees the step in time."
       ],
       "answer": 3,
       "explanation": "The note connects sight of a step with the ability to reach it."
     },
     {
-      "prompt": "2. Why restrict the bird count to the same bank and the same ten minutes?",
+      "prompt": "Why restrict the bird count to the same bank and the same ten minutes?",
       "options": [
         "To calculate the whole river's bird population",
         "To make the observations easier to compare",
@@ -80,11 +80,11 @@
       "explanation": "Keeping place and time fixed reduces differences in how the view is sampled."
     },
     {
-      "prompt": "2. What should a recommendation do if the bird evidence stays limited?",
+      "prompt": "What should a recommendation do if the bird evidence stays limited?",
       "options": [
         "Treat a blank count as zero.",
         "Explain a supported path change without claiming a result about the birds.",
-        "Assume the workers found the lighting too dim.",
+        "Say that the new lamp has no effect on birds because so few were counted.",
         "Stop using staff route observations."
       ],
       "answer": 1,
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. When was brightening particularly late?",
+      "prompt": "When did the lamp brighten too late for the worker?",
       "options": [
         "When coming along the straight path from the road",
         "When the worker stopped at the detector",
@@ -104,7 +104,7 @@
       "explanation": "The worker contrasts two approaches to the same steps."
     },
     {
-      "prompt": "1. Why mark the location where the light became useful?",
+      "prompt": "Why does the engineer want marks on the plan?",
       "options": [
         "To track the time of the first bus",
         "To replace a photograph of the tree",
@@ -115,7 +115,7 @@
       "explanation": "The engineer asks for a position on each walk because direction may matter."
     },
     {
-      "prompt": "1. What would moving the detector be unable to solve by itself?",
+      "prompt": "What would moving the detector be unable to solve by itself?",
       "options": [
         "Late brightening of the second light",
         "The tree shadow under the fixed lamp",
@@ -126,7 +126,7 @@
       "explanation": "The discussion distinguishes the trigger from a separate obstruction to the existing light."
     },
     {
-      "prompt": "2. What can Ruth safely report about Thursday compared with Tuesday?",
+      "prompt": "What can Ruth safely report about Thursday compared with Tuesday?",
       "options": [
         "Exactly three more individual birds used the river.",
         "Three more landings were recorded.",
@@ -137,22 +137,22 @@
       "explanation": "Five minus two gives three more events. The number of distinct birds and reason for the difference are still unknown."
     },
     {
-      "prompt": "2. Why would using the bridge need a new series?",
+      "prompt": "Why would using the bridge need a new series?",
       "options": [
-        "It changes the viewing position and what flights the observers may see.",
-        "Volunteers can count birds only from a bridge with a light.",
-        "Nobody has ever seen a bird with a white mark from the bank.",
+        "It changes the viewing position and what the observers may see.",
+        "The bridge is too far away for anyone to count the landings at all.",
+        "The birds would be disturbed by people on the bridge.",
         "The manager has changed the ten-minute time limit."
       ],
       "answer": 0,
       "explanation": "A new position can alter the set of flights that are visible."
     },
     {
-      "prompt": "2. What two kinds of observations should stay separate?",
+      "prompt": "What two kinds of observations should stay separate?",
       "options": [
         "Light readings and drawings of the bus stop",
         "Birds from Tuesday and all the next flights in one count",
-        "Landing events and signs that a bird might be recognizable",
+        "Landing events and signs that a bird might be recognisable",
         "Time of day and direction of approach to the steps"
       ],
       "answer": 2,
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Passive wording and explicit agency",
-    "explanation": "Use be plus a past participle to report an action when the thing affected matters more than the actor. Include by or use active voice if a recommendation requires a person to take responsibility. Passive reports describe who or what was measured without creating an explanation.",
+    "focus": "What was done, and who has to do it: The lamp was tested",
+    "explanation": "“The lamp was tested on Monday.” The lamp is important here. We don’t need to know who did it.\n“Omar tested the lamp on Monday.” Now we know who did it.\n\nHow to build the first kind, the passive: be + past participle: is tested, was tested, will be tested, has been tested, should be tested. If you want to add the person, use by: “It was tested by Omar.”\n\nIn a plan, it’s often better to name the person. “The lamp should be moved” is weak, because perhaps nobody will do it. “Omar should move the lamp” is clear.\n\nUsual mistake: “The lamp tested on Monday.” The lamp didn’t do anything, so we need was.",
     "examples": [
       {
         "before": "The count was wrote down at six.",
         "after": "The count was written down at six.",
-        "why": "A past participle follows was."
+        "why": "After was we need the past participle: written."
       },
       {
         "before": "Two lamps tested by a volunteer tomorrow.",
         "after": "Two lamps will be tested by a volunteer tomorrow.",
-        "why": "Keep will be and a past participle for a future passive."
+        "why": "The lamps don’t test anything. Somebody will test them: will be tested."
       },
       {
         "before": "The notes should check before a decision.",
         "after": "The observations lead should check the notes before a decision.",
-        "why": "Active wording names the person who needs to act."
+        "why": "Notes can’t check anything. The new sentence says who has to do it."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "was test"
         ],
         "answer": 2,
-        "explanation": "Was tested is a singular past passive."
+        "explanation": "One lamp and a finished action that somebody did to it: was tested."
       },
       {
         "prompt": "Both approaches _____ at the same time tomorrow.",
@@ -200,7 +200,7 @@
           "will be checked"
         ],
         "answer": 3,
-        "explanation": "Will be checked gives a future passive with the approaches as objects of the action."
+        "explanation": "The approaches don’t check anything. Somebody will check them, so we say will be checked."
       },
       {
         "prompt": "The birds _____ counted while the far edge was hidden.",
@@ -211,10 +211,10 @@
           "were not count"
         ],
         "answer": 0,
-        "explanation": "The plural subject takes were not counted."
+        "explanation": "Birds is plural, and nobody counted them: were not counted."
       },
       {
-        "prompt": "Which sentence assigns a clear follow-up responsibility?",
+        "prompt": "Somebody has to move the detector, and it should be clear who. Which sentence is best?",
         "options": [
           "The detector should be moved sometime.",
           "The engineer should move the detector after testing it.",
@@ -222,7 +222,7 @@
           "A test will be done by somebody."
         ],
         "answer": 1,
-        "explanation": "The active subject names who should act."
+        "explanation": "The sentence names the person: the engineer. The others don’t say who has to act."
       },
       {
         "prompt": "A new position has _____ agreed for both pairs.",
@@ -233,7 +233,7 @@
           "been"
         ],
         "answer": 3,
-        "explanation": "Present perfect passive uses has been plus a past participle."
+        "explanation": "After has we need been: has been agreed."
       },
       {
         "prompt": "The lamp _____ moved until the approach has been checked.",
@@ -244,10 +244,10 @@
           "will not has"
         ],
         "answer": 0,
-        "explanation": "The main clause needs a modal passive."
+        "explanation": "Nobody should move it yet: should not be moved."
       },
       {
-        "prompt": "Which sentence reports an observation without claiming its cause?",
+        "prompt": "You want to report only what you saw, and not say why the birds acted as they did. Which sentence does this?",
         "options": [
           "No birds landed because the lamp was bright.",
           "The lamp made the bird count fall.",
@@ -255,7 +255,7 @@
           "The far bank was not visible through the rain."
         ],
         "answer": 3,
-        "explanation": "Only the first reports what could be seen."
+        "explanation": "It says what people could see. The other sentences give a reason for what the birds did."
       },
       {
         "prompt": "Two late brightening points have _____ on the plan.",
@@ -266,10 +266,10 @@
           "was marked"
         ],
         "answer": 0,
-        "explanation": "Have been marked is the plural present perfect passive."
+        "explanation": "Somebody marked the points, so we say have been marked."
       }
     ],
-    "transfer": "Write a short paired report with a passive sentence for each observation, then rewrite your two recommended actions to name who should carry them out."
+    "transfer": "Write three sentences about work that was done in your home or street, without naming anybody. Then write three about work that still has to be done, and name the person each time. Which kind would make you get up and do it?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "The lighting trial team",
     "first": "Use the two documents and these field notes: a worker could see the steps from the main road before reaching them, but the light came on late from the boat store. Observers counted two landing events on Tuesday and five on Thursday; the same bird may have landed more than once. Give a three-minute briefing separating the two findings and proposing one action.",
     "change": "The bridge becomes the only place from which volunteers can see the whole test stretch.",
-    "second": "Record a follow-up for the resident meeting explaining whether and how a new observation series can begin.",
+    "second": "Record a follow-up for the resident meeting explaining whether and how a new observation series can begin. Listen again and check two things: can people hear what was seen and what is only an idea, and do they know who does the next thing?",
     "checklist": [
       "Separates the two purposes",
       "Distinguishes recorded landings from distinct birds",
@@ -371,7 +371,7 @@
     "role": "Trial coordinator",
     "goal": "Assemble a defensible trial update from evidence that was gathered under different conditions.",
     "constraints": [
-      "Record landing events separately from notes about recognizable birds",
+      "Record landing events separately from notes about recognisable birds",
       "Keep both directions on the route plan",
       "The main road lighting and bus timetable remain unchanged"
     ],

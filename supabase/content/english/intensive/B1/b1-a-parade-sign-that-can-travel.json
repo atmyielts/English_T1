@@ -2,11 +2,11 @@
   "slug": "b1-a-parade-sign-that-can-travel",
   "title": "A Parade Sign That Can Travel",
   "level": "B1",
-  "summary": "Adapt a neighborhood parade sign when two parts of the route impose different limits.",
+  "summary": "Adapt a neighbourhood parade sign when two parts of the route impose different limits.",
   "documents": [
     {
       "title": "The route note",
-      "text": "This year's Spring Parade starts in Elm Square at eleven. There is room for groups to line up from ten thirty. Please put a sign with your group's name near the front. Signs can be any shape, but they must fit between the posts at the covered entrance to Market Lane. The space between those posts is one meter and twenty centimeters. Measure the whole sign, including any handles at the sides. A volunteer will be there to help groups pass through one at a time. After Market Lane, the parade stops for ten minutes outside the community center. There is a wide entrance and a dry room where groups may leave heavy items until the end of the day. Only the items already on our storage list can go in that room. If you did not request a place when you registered, ask the volunteer at the door about the small outside rack. It has a cover, but it is not locked. The last part of the parade ends back in Elm Square."
+      "text": "This year's Spring Parade starts in Elm Square at eleven. There is room for groups to line up from ten thirty. Please put a sign with your group's name near the front. Signs can be any shape, but they must fit between the posts at the covered entrance to Market Lane. The space between those posts is one meter and twenty centimeters. Measure the whole sign, including any handles at the sides. A volunteer will be there to help groups pass through one at a time. After Market Lane, the parade stops for ten minutes outside the community centre. There is a wide entrance and a dry room where groups may leave heavy items until the end of the day. Only the items already on our storage list can go in that room. If you did not request a place when you registered, ask the volunteer at the door about the small outside rack. It has a cover, but it is not locked. The last part of the parade ends back in Elm Square."
     },
     {
       "title": "Art club group message",
@@ -25,18 +25,18 @@
   ],
   "reading": [
     {
-      "prompt": "1. What width should a group check before arriving?",
+      "prompt": "According to the route note, what width should a group check before arriving?",
       "options": [
         "The width of the painted area",
-        "The width from one volunteer to another",
+        "The width of the sign without its handles",
         "The width of the doorway into the dry room",
-        "The width including the handles"
+        "The width of the sign with its handles"
       ],
       "answer": 3,
       "explanation": "The instructions say to measure the whole sign and count the handles."
     },
     {
-      "prompt": "1. What must people do to use the dry room?",
+      "prompt": "What must people do to use the dry room?",
       "options": [
         "Write the group name on it at the entrance",
         "Wait ten minutes after their group leaves",
@@ -47,29 +47,29 @@
       "explanation": "The dry room is for listed items; the outside rack is the option for unlisted ones."
     },
     {
-      "prompt": "1. What can a group infer about collecting a listed heavy item?",
+      "prompt": "What does the route note suggest about a heavy item on the storage list?",
       "options": [
-        "Group members must carry it to Elm Square twice.",
-        "Someone can leave it there during the final part of the parade.",
-        "It goes on the rack with all small items.",
-        "A volunteer delivers it to the end of the parade."
+        "Group members must carry it back to Elm Square themselves.",
+        "The group can leave it in the dry room until the parade is over.",
+        "It has to go on the outside rack with the small items.",
+        "A volunteer will take it to the end of the parade."
       ],
       "answer": 1,
       "explanation": "It can stay there until the end of the day, after the return to the square."
     },
     {
-      "prompt": "2. Why does taking off one handle solve the problem?",
+      "prompt": "In the group message, why will taking off one handle solve the problem?",
       "options": [
-        "The painted area becomes 110 centimeters.",
+        "The width becomes 120 centimeters.",
         "The width becomes 115 centimeters.",
-        "The opening grows to 130 centimeters.",
-        "The last part of the sign turns flat."
+        "The width becomes 100 centimeters.",
+        "The width becomes 130 centimeters."
       ],
       "answer": 1,
       "explanation": "130 minus 15 leaves 115, below the 120-centimeter entrance limit."
     },
     {
-      "prompt": "2. Why should the plain back face the carrier?",
+      "prompt": "Why does the writer want the plain back of the sign to face the person carrying it?",
       "options": [
         "It makes the club name easier for carriers to read.",
         "It shows the volunteer which item is listed.",
@@ -80,7 +80,7 @@
       "explanation": "The writer connects the sign's orientation to avoiding paint on jackets."
     },
     {
-      "prompt": "2. Which item can the club leave inside?",
+      "prompt": "Use both texts. Which item can the art club leave in the dry room?",
       "options": [
         "The loose handle and bag",
         "The sign",
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. What should the sign carriers do first?",
+      "prompt": "At the side door, what should the sign carriers do first?",
       "options": [
         "Turn the sign sideways immediately.",
         "Remove the remaining handle.",
@@ -104,7 +104,7 @@
       "explanation": "The volunteer says the width is fine and asks them to let the dance group pass."
     },
     {
-      "prompt": "1. What would the tag on the outside rack do?",
+      "prompt": "What would the tag on the outside rack do?",
       "options": [
         "Identify the group that owns the sign",
         "Reserve an inside space for the sign",
@@ -115,7 +115,7 @@
       "explanation": "The volunteer says other groups can tell whose item it is."
     },
     {
-      "prompt": "1. What choice does the volunteer give the member?",
+      "prompt": "What choice does the volunteer give the member?",
       "options": [
         "Watch the sign in turns or keep it with the group",
         "Use the dry room now or carry the paint box later",
@@ -126,7 +126,7 @@
       "explanation": "Those are the two options the volunteer suggests for the sign."
     },
     {
-      "prompt": "2. Why does Mei decide to look for Pat?",
+      "prompt": "Why does Mei decide to look for Pat?",
       "options": [
         "She thinks she picked up a different bag.",
         "She wants Pat to move the sign.",
@@ -137,7 +137,7 @@
       "explanation": "Their bag would have red tape, and the one she is holding is plain."
     },
     {
-      "prompt": "2. What problem will the bench help solve?",
+      "prompt": "What problem will the bench help solve?",
       "options": [
         "Paint is rubbing off on people's clothes.",
         "There is no room on the outside rack.",
@@ -148,7 +148,7 @@
       "explanation": "Dario says the bench will keep the sign above the damp ground."
     },
     {
-      "prompt": "2. How will Mei know if she has to come back soon?",
+      "prompt": "How will Mei know if she has to come back soon?",
       "options": [
         "Pat will bring the correct bag to the sign.",
         "Dario will call if a volunteer signals.",
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Before, after and until",
-    "explanation": "Use before and after to order events. Use until for a state or action that continues up to a time or event. In a future time clause, use the present simple for the event that marks the time.",
+    "focus": "Putting things in order: before, after, until",
+    "explanation": "“Before we leave, we’ll check the sign.” “We’ll wait until the music starts.”\nBefore and after tell us which thing comes first. Until tells us when the waiting ends.\n\nAre you talking about the future? After before, after, when and until, use the present simple: “before we leave”, not “before we will leave”. Put will in the other part: “We’ll check the sign before we leave.”\n\nUsual mistake: by for until. “I’ll wait until five” means that I wait all the time and stop at five. “I’ll finish by five” means at five or earlier.\n\nIn Russian you use the future after когда and после того как. In English, use the present.",
     "examples": [
       {
         "before": "We will take off a handle before we will line up.",
         "after": "We'll take off a handle before we line up.",
-        "why": "Use the present simple after before when the clause gives the time of a future action."
+        "why": "We are talking about the future, but after before we use the present simple: line up."
       },
       {
-        "before": "We stayed at the rack after the music started, and then we left at the first sound.",
-        "after": "We stayed at the rack until the music started, then we left.",
-        "why": "Until gives the point when waiting ended."
+        "before": "We stayed at the rack by the music started.",
+        "after": "We stayed at the rack until the music started.",
+        "why": "They waited, and the waiting ended when the music started. For that we need until."
       },
       {
         "before": "After the dance group pass, we can move.",
         "after": "After the dance group passes, we can move.",
-        "why": "The group is the singular subject of the time clause."
+        "why": "The group is one group, so the verb has -es: passes."
       }
     ],
     "questions": [
       {
-        "prompt": "Keep the paint box in the room ___ four o'clock.",
+        "prompt": "Keep the paint box in the room ___ four o'clock. After that, you can take it outside.",
         "options": [
           "until",
           "before",
@@ -189,7 +189,7 @@
           "by the time"
         ],
         "answer": 0,
-        "explanation": "Until tells us how long it can stay there."
+        "explanation": "Until tells us when the time ends."
       },
       {
         "prompt": "Put the handle in the bag before you ___ the route.",
@@ -200,7 +200,7 @@
           "are start"
         ],
         "answer": 2,
-        "explanation": "The present simple start gives the future time condition here."
+        "explanation": "We are talking about the future, but after before we use the present simple: start."
       },
       {
         "prompt": "We should measure the sign ___ we paint it, so we can still change the size.",
@@ -211,7 +211,7 @@
           "once it will be"
         ],
         "answer": 2,
-        "explanation": "Measuring needs to happen first."
+        "explanation": "We measure first and paint later."
       },
       {
         "prompt": "I will text you ___ Pat gets back, so you know she has the bag.",
@@ -222,7 +222,7 @@
           "as of"
         ],
         "answer": 0,
-        "explanation": "The text will be sent at the time Pat gets back."
+        "explanation": "Pat comes back, and at that time I will text you."
       },
       {
         "prompt": "Please stand still until the second group ___.",
@@ -233,10 +233,10 @@
           "pass it tomorrow"
         ],
         "answer": 2,
-        "explanation": "The simple present works in this future time clause."
+        "explanation": "After until we use the present simple: passes."
       },
       {
-        "prompt": "Which means the group waited from ten thirty to eleven?",
+        "prompt": "The group waited from half past ten, and at eleven the waiting ended. Which sentence says this?",
         "options": [
           "We waited after eleven.",
           "We waited before eleven only.",
@@ -244,7 +244,7 @@
           "We waited from eleven."
         ],
         "answer": 2,
-        "explanation": "Until marks the endpoint of a continuing action."
+        "explanation": "Until eleven tells us when the waiting ended."
       },
       {
         "prompt": "Once the yellow bib waves us forward, we ___ moving.",
@@ -255,21 +255,21 @@
           "will starting"
         ],
         "answer": 2,
-        "explanation": "The main clause uses a suitable future form."
+        "explanation": "The bib hasn’t waved yet, so this is the future: will start."
       },
       {
-        "prompt": "Which gives the correct order?",
+        "prompt": "First we leave Market Lane, and then we stop at the centre. Which sentence is correct?",
         "options": [
-          "Until we will leave Market Lane, we stopped at the center.",
-          "After leave Market Lane, we will stop at the center.",
-          "After we will leave Market Lane, we stop at the center.",
-          "After we leave Market Lane, we'll stop at the center."
+          "Until we will leave Market Lane, we stopped at the centre.",
+          "After leave Market Lane, we will stop at the centre.",
+          "After we will leave Market Lane, we stop at the centre.",
+          "After we leave Market Lane, we'll stop at the centre."
         ],
         "answer": 3,
-        "explanation": "The time clause uses leave, and the main clause describes the next future action."
+        "explanation": "After after we use the present simple, leave. The other part has will."
       }
     ],
-    "transfer": "Write a six-step sequence for moving the sign. Include two things that must happen before entering Market Lane, one action that continues until the signal, and two steps after the first stop. Read it aloud, and check that each person could act in the right order."
+    "transfer": "Write six steps for moving something big, for example a table or a sign. Use before twice, until once and after once. Read your steps aloud and do each one with your hands. Is anything in the wrong order?"
   },
   "vocabulary": [
     {
@@ -347,9 +347,9 @@
   ],
   "speaking": {
     "audience": "Two new art club volunteers",
-    "first": "Take five minutes to check source details, then give a 2-minute briefing. Explain where to line up, which handle comes off and why, and what to do at the stop. Ask one listener to repeat the width rule back.",
+    "first": "Take five minutes to check the details in the texts. Then record a briefing of two minutes. Explain where to line up, which handle comes off and why, and what to do at the stop. Listen to your recording and write down the width rule exactly as you hear it. Is it correct?",
     "change": "The volunteer has closed the outside rack. The club has to keep its paint box inside as planned and move the sign with it.",
-    "second": "Give a second 90-second briefing. Assign who will carry the bag and sign from the stop, replace your earlier rack advice, and give the signal for moving again.",
+    "second": "Give a second 90-second briefing. Assign who will carry the bag and sign from the stop, replace your earlier rack advice, and give the signal for moving again. Record it. Then listen as Dario: do you know who carries what, and when to start moving again?",
     "checklist": [
       "Use two accurate numbers",
       "Say which item goes inside",

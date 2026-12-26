@@ -25,9 +25,9 @@
   ],
   "reading": [
     {
-      "prompt": "1. Why is there tape on the floor?",
+      "prompt": "What is the tape on the floor for?",
       "options": [
-        "It shows which tray must be turned.",
+        "It marks the trays that must be turned.",
         "It covers water that reached the floor.",
         "It helps people take pictures from the same spot.",
         "It indicates when to bring the trays out."
@@ -36,7 +36,7 @@
       "explanation": "The tape is a fixed place to stand when taking the pictures."
     },
     {
-      "prompt": "1. What should an observer do if a detail is hard to see?",
+      "prompt": "What should an observer do if a detail is hard to see?",
       "options": [
         "Write a note at that time.",
         "Move the tray around to the light.",
@@ -47,7 +47,7 @@
       "explanation": "The instructions say to note unclear details rather than move the setup."
     },
     {
-      "prompt": "1. When should the trays be moved to the middle table?",
+      "prompt": "When should the trays be moved to the middle table?",
       "options": [
         "After the final photograph",
         "Before the 10:30 photos",
@@ -58,7 +58,7 @@
       "explanation": "The tray is moved only after the scheduled series ends."
     },
     {
-      "prompt": "2. Why is a photo missing at 10:30?",
+      "prompt": "Why is the cube’s photo missing at 10:30?",
       "options": [
         "Nilo was helping a visitor.",
         "The camera fell on the tray.",
@@ -69,9 +69,9 @@
       "explanation": "The observer was directing someone to the welcome desk."
     },
     {
-      "prompt": "2. What had changed in the star by 10:45?",
+      "prompt": "What had changed in the star by 10:45?",
       "options": [
-        "The center hole had closed.",
+        "The centre hole had closed.",
         "Two corners were gone.",
         "A white patch took the shape of a cube.",
         "There was already only water on its tray."
@@ -80,11 +80,11 @@
       "explanation": "The two lost corners are recorded at 10:45; the water-only observation is at 11:00."
     },
     {
-      "prompt": "2. Why does Nilo request a note in the cube row?",
+      "prompt": "Why does Nilo request a note in the cube row?",
       "options": [
         "The other photos show the wrong shape.",
         "A visitor put the late picture in the first position.",
-        "The tray name has fallen under the table.",
+        "The name card for the cube has been lost.",
         "A missing record can be mistaken for no change."
       ],
       "answer": 3,
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. What did Nilo notice when looking from the side?",
+      "prompt": "What did Nilo notice when looking from the side?",
       "options": [
         "The tray slid toward the window.",
         "The white mark grew into a cube.",
@@ -101,10 +101,10 @@
         "The bright mark moved, but the ice did not."
       ],
       "answer": 3,
-      "explanation": "Nilo describes different behavior of a reflection and a visible piece of ice."
+      "explanation": "Nilo describes different behaviour of a reflection and a visible piece of ice."
     },
     {
-      "prompt": "1. Why didn't Nilo take the missing picture after returning?",
+      "prompt": "Why didn't Nilo take the missing picture after returning?",
       "options": [
         "The camera was in another room.",
         "The tray was too heavy to photograph.",
@@ -115,7 +115,7 @@
       "explanation": "Nilo says it was already past 10:30 when they looked from the side."
     },
     {
-      "prompt": "1. What does Mira say they can display between photos?",
+      "prompt": "What does Mira suggest adding for the time between the photos?",
       "options": [
         "A written observation",
         "A close view of the new shape",
@@ -126,7 +126,7 @@
       "explanation": "Mira suggests adding a note without treating it as an on-time picture."
     },
     {
-      "prompt": "2. What words should go in the empty cube spot?",
+      "prompt": "What words should go in the empty cube spot?",
       "options": [
         "Photo not taken",
         "Ice not visible",
@@ -137,7 +137,7 @@
       "explanation": "The proposed label records the missing action, not a claim about the ice."
     },
     {
-      "prompt": "2. How can the display show rows more clearly?",
+      "prompt": "How can the display show rows more clearly?",
       "options": [
         "Put each time where the tray name was.",
         "Give the star two spaces in every row.",
@@ -148,7 +148,7 @@
       "explanation": "The lead recommends moving the tray labels to the left side."
     },
     {
-      "prompt": "2. What wording stays within the evidence?",
+      "prompt": "Which sentence says only what the photos can show?",
       "options": [
         "The star dissolved faster because it was always thinner.",
         "Only water was visible on the star tray at eleven.",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Past simple and past continuous in an observation log",
-    "explanation": "Use past continuous for an action in progress at a point in the past. Use past simple for a completed event or a change. Both can appear together with when or while.",
+    "focus": "What was happening and what happened: a story with times",
+    "explanation": "“At 10:45 the ice was melting, and I took a photo.”\nThe ice was melting: it had started and it wasn’t finished. I took a photo: this was one short action.\n\nIn the middle of an action: was or were + -ing.\nA finished action: past simple: took, came, moved.\n\nWith while we often use the longer action: “While I was wiping the floor, she came back.” With when we often use the short one: “I was wiping the floor when she came back.”\n\nUsual mistakes: “I was took a photo” and “While she was move the table”. After was, use the -ing form for the longer action. For the short one, use took with no was.",
     "examples": [
       {
         "before": "I helped a visitor when the ten-thirty photo was due, and I was coming back afterward.",
         "after": "I was helping a visitor when the ten-thirty photo was due, and I came back afterward.",
-        "why": "The help was in progress at that time. The return was a later completed action."
+        "why": "I was in the middle of helping at that time: was helping. Coming back was one finished action: came."
       },
       {
         "before": "While Mira was move the tape, I held the camera.",
         "after": "While Mira was moving the tape, I held the camera.",
-        "why": "Use was followed by the -ing form."
+        "why": "After was we need the -ing form: was moving."
       },
       {
         "before": "At eleven I was took the final photograph.",
         "after": "At eleven I took the final photograph.",
-        "why": "The completed action is expressed with the past simple."
+        "why": "This was one finished action, so we use took with no was."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "was helping"
         ],
         "answer": 3,
-        "explanation": "Was helping gives an action that was in progress when another event happened."
+        "explanation": "I was in the middle of helping when the light changed."
       },
       {
         "prompt": "At 10:45, I ___ the last image of the star with any ice visible.",
@@ -200,10 +200,10 @@
           "took"
         ],
         "answer": 3,
-        "explanation": "Took is the completed past action."
+        "explanation": "This happened once, at a clear time, so we use the past simple."
       },
       {
-        "prompt": "The sunlight ___ while we were moving the paper times. Use the past continuous to describe the background change.",
+        "prompt": "The sunlight ___ slowly all the time while we were moving the paper times.",
         "options": [
           "has shifted",
           "will shift",
@@ -211,7 +211,7 @@
           "was shifting"
         ],
         "answer": 3,
-        "explanation": "Was plus shifting shows a change already in progress."
+        "explanation": "Slowly all the time shows that the change was going on, so we use was shifting."
       },
       {
         "prompt": "When I came back, Mira ___ on a fresh piece of tape. She wasn't finished.",
@@ -222,10 +222,10 @@
           "will write"
         ],
         "answer": 2,
-        "explanation": "The last sentence makes the writing an unfinished action in progress."
+        "explanation": "She wasn’t finished, so she was in the middle of it: was writing."
       },
       {
-        "prompt": "Which says the return interrupted an action in progress?",
+        "prompt": "You came back, and I was in the middle of cleaning. Which sentence says this?",
         "options": [
           "I was wiping the floor when you returned.",
           "I wiped the floor after you returned.",
@@ -233,7 +233,7 @@
           "I returned after you wiped the floor."
         ],
         "answer": 0,
-        "explanation": "Was wiping forms the background action at the time of the return."
+        "explanation": "Was wiping shows that the work wasn’t finished."
       },
       {
         "prompt": "While the water ___ dripping, Nilo put down the camera.",
@@ -244,10 +244,10 @@
           "has"
         ],
         "answer": 2,
-        "explanation": "With water as the subject, use was before dripping."
+        "explanation": "Water is singular, so we use was."
       },
       {
-        "prompt": "Which sentence makes the photo the completed event?",
+        "prompt": "Mira was talking. During that time, I took one photo and finished. Which sentence is correct?",
         "options": [
           "I was taking the picture when Mira spoke.",
           "I took the picture while Mira was speaking.",
@@ -255,7 +255,7 @@
           "I was take the picture while Mira spoke."
         ],
         "answer": 1,
-        "explanation": "Took expresses the completed photo, while was speaking gives the background."
+        "explanation": "Took is the short finished action, and was speaking is the longer one around it."
       },
       {
         "prompt": "Two visitors ___ the table as I moved the last card.",
@@ -266,10 +266,10 @@
           "will watched"
         ],
         "answer": 1,
-        "explanation": "The plural subject two visitors takes were plus the -ing form."
+        "explanation": "Two visitors is plural, so we use were."
       }
     ],
-    "transfer": "Write a six-sentence log for a different observation that runs from 2:00 to 2:30. Include two things that happened, two ongoing actions, and one time when no photograph was taken. Underline the words that show the order."
+    "transfer": "Watch something for half an hour, for example a street, a cat or a pan on the cooker. Write six sentences with times. Use two verbs for things that were happening and two for things that happened. Say honestly when you weren’t looking."
   },
   "vocabulary": [
     {
@@ -347,9 +347,9 @@
   ],
   "speaking": {
     "audience": "Visitors of different ages at the photo table",
-    "first": "Give a two-minute explanation using a drawn timeline. Point out how the star and ring changed and tell visitors how to read the empty cube space. Invite one question about what happened between pictures.",
+    "first": "Draw a timeline and give a two-minute explanation. Record yourself. Point out how the star and the ring changed, and tell visitors how to read the empty space for the cube. Then ask yourself one question that a visitor could ask about the time between two pictures, and answer it.",
     "change": "A visitor points to the bright mark and says it proves the cube split in half at ten thirty.",
-    "second": "Make a second one-minute explanation. Acknowledge what can be seen, explain what the observer saw when moving, and separate that report from a missing image.",
+    "second": "Make a second one-minute explanation. Acknowledge what can be seen, explain what the observer saw when moving, and separate that report from a missing image. Listen again and check two things: did you say who saw what, and did you make clear that one picture is missing?",
     "checklist": [
       "Use precise times and shape names",
       "Separate what happened and what was happening",

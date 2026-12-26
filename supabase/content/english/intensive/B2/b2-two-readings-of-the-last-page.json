@@ -25,9 +25,9 @@
   ],
   "reading": [
     {
-      "prompt": "1. What happens on the page itself?",
+      "prompt": "What happens on the last page of The Window Seat?",
       "options": [
-        "She says she is moving back permanently.",
+        "She says that she is moving back permanently.",
         "The clock stops while she considers leaving.",
         "She calls another person inside the room.",
         "The traveller sets a suitcase down and opens a window."
@@ -36,7 +36,7 @@
       "explanation": "The note lists actions and states that the decision is not given."
     },
     {
-      "prompt": "1. Why should the introduction describe actions before interpretations?",
+      "prompt": "Why should the introduction describe actions before interpretations?",
       "options": [
         "The publisher wants everyone to reach the same conclusion.",
         "The traveller's destination is shown only in the introduction.",
@@ -47,7 +47,7 @@
       "explanation": "The note warns against converting an interpretation into an event."
     },
     {
-      "prompt": "1. Which claim does the publisher treat as too certain?",
+      "prompt": "Which claim does the publisher treat as too certain?",
       "options": [
         "She opens the window.",
         "The traveller has definitely returned home.",
@@ -55,12 +55,12 @@
         "Her coat remains on a chair."
       ],
       "answer": 1,
-      "explanation": "The three latter details appear in the account of what happens."
+      "explanation": "The other three details appear in the account of what happens."
     },
     {
-      "prompt": "2. How do Fin and Tara disagree about the window?",
+      "prompt": "How do Fin and Tara disagree about the window?",
       "options": [
-        "Fin thinks it is shut, while Tara thinks it is open.",
+        "Fin thinks it shows that she will leave, while Tara thinks it shows she will stay.",
         "Tara says the clock matters more than all other details.",
         "Fin sees a change to the room, while Tara sees a practical action.",
         "They disagree about where the traveller put her suitcase."
@@ -69,22 +69,22 @@
       "explanation": "Fin's interpretation sees the action as settling in. Tara suggests getting air."
     },
     {
-      "prompt": "2. Why revise the scoring rule?",
+      "prompt": "Why does the group’s note criticise the scoring rule?",
       "options": [
         "It accepts answers that do not mention the last paragraph.",
-        "It rewards describing the room rather than the window.",
+        "It rewards readers who describe the room rather than the window.",
         "It keeps the group from finding the author's original draft.",
-        "It would reward one outcome even when a different reading has evidence."
+        "It rewards only one reading, even if another has support."
       ],
       "answer": 3,
       "explanation": "The draft credits staying instead of an evidence-based explanation."
     },
     {
-      "prompt": "2. What should happen before participants defend their view?",
+      "prompt": "In the practice discussion, what should happen before people defend their first answer?",
       "options": [
         "They should choose one detail without looking.",
         "They should list all the narrator's statements.",
-        "They should locate the station clock on a map.",
+        "They should compare their answers with the publisher’s.",
         "They should read the final paragraph again."
       ],
       "answer": 3,
@@ -93,29 +93,29 @@
   ],
   "listening": [
     {
-      "prompt": "1. What concerns Fin about calling the ending open?",
+      "prompt": "What concerns Fin about calling the ending open?",
       "options": [
         "The host may forget to describe the suitcase.",
         "Readers may copy two different expressions.",
-        "People may find the ending harder to hear.",
+        "People may not want to read the whole story.",
         "People may think evidence no longer matters."
       ],
       "answer": 3,
       "explanation": "Fin still wants readers to judge the strength of support."
     },
     {
-      "prompt": "1. Why is the window stronger evidence for Fin than the coat?",
+      "prompt": "Why is the window stronger evidence for Fin than the coat?",
       "options": [
         "It changes the room rather than just occupying a place.",
         "It shows the time when the traveller entered.",
-        "It proves she will stay all night.",
+        "It proves that she is going to stay in the room all night.",
         "It was mentioned earlier by another traveller."
       ],
       "answer": 0,
       "explanation": "Fin sees it as a choice affecting the room."
     },
     {
-      "prompt": "1. What does Fin's hypothetical version help test?",
+      "prompt": "Fin imagines a different version of the scene. What does it help to test?",
       "options": [
         "Whether the original action matters to his reading",
         "Whether the reader can remember every object",
@@ -126,7 +126,7 @@
       "explanation": "Changing the details demonstrates what would weaken the claim."
     },
     {
-      "prompt": "2. What did two trial participants repeat?",
+      "prompt": "What did two trial participants repeat?",
       "options": [
         "The full wording about the clock",
         "An alternative offered by the editor",
@@ -137,7 +137,7 @@
       "explanation": "The host had shown the sample position before they selected evidence."
     },
     {
-      "prompt": "2. What will participants do before seeing sample claims?",
+      "prompt": "In the new plan, what will people do before they see the sample claims?",
       "options": [
         "Vote for arrival or departure.",
         "Read again and name an action they noticed.",
@@ -148,7 +148,7 @@
       "explanation": "The new sequence starts with separate individual evidence gathering."
     },
     {
-      "prompt": "2. What if a reader prefers a different interpretation?",
+      "prompt": "What if a reader prefers a different interpretation?",
       "options": [
         "They must still choose one of the two sample claims.",
         "They should wait for the next group to read the ending.",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Modal verbs for cautious interpretation",
-    "explanation": "Use might or may + verb to present an interpretation as one possibility. Use could + verb to show which alternative a detail allows. Must gives a much stronger inference. Add a condition or an example of evidence when the claim needs it.",
+    "focus": "What could it mean? might, may, could, must",
+    "explanation": "“She takes her coat. She might come back later.” It’s possible, and other ideas are possible too.\nMay and could mean nearly the same here. Must is much stronger: “She must be tired” means that I’m almost certain.\n\nAfter might, may, could and must, use the plain verb, with no to and no s: “it might show”.\n\nFor the past, add have + past participle: “She must have left early.”\n\nIf you only imagine something, use would: “If the window were shut, I would read it differently.”\n\nUsual mistake: “It may to mean …” Say “It may mean …”\n\nWhen you write about a story, might and could are honest. They tell the reader, “This is my idea, and here’s my reason.”",
     "examples": [
       {
         "before": "The window might showed that she plans to stay.",
         "after": "The window might show that she plans to stay.",
-        "why": "A modal takes the base form show."
+        "why": "After might we use the plain verb: show."
       },
       {
         "before": "It may to mean she is just waiting.",
         "after": "It may mean she is just waiting.",
-        "why": "Do not use to after may."
+        "why": "After may there is no to: may mean."
       },
       {
         "before": "The clock proves she must left in a hurry.",
         "after": "The clock could suggest that she notices the time.",
-        "why": "Use an appropriately cautious modal when evidence leaves two readings open."
+        "why": "A clock can’t prove how she felt. Could suggest gives one idea and leaves room for others."
       }
     ],
     "questions": [
@@ -189,10 +189,10 @@
           "could has"
         ],
         "answer": 1,
-        "explanation": "Might is followed by the plain verb suggest."
+        "explanation": "After might we use the plain verb, with no to: might suggest."
       },
       {
-        "prompt": "Which sentence leaves other readings available?",
+        "prompt": "You think the room is only temporary for her, but another reader may disagree. Which sentence leaves space for other ideas?",
         "options": [
           "She definitely sees the room as a temporary place.",
           "She must see the room that way and no other.",
@@ -200,7 +200,7 @@
           "She sees every room the same way."
         ],
         "answer": 2,
-        "explanation": "May presents a possible interpretation."
+        "explanation": "May see gives one possible reading."
       },
       {
         "prompt": "The coat _____ be a sign that she expects to return.",
@@ -211,10 +211,10 @@
           "might has"
         ],
         "answer": 2,
-        "explanation": "Could takes be without to."
+        "explanation": "After could we use the plain verb be, with no to."
       },
       {
-        "prompt": "Which line makes the strongest inference?",
+        "prompt": "Which sentence shows that the reader is almost certain?",
         "options": [
           "She might have set it down before opening the window.",
           "She could have set it down earlier.",
@@ -222,7 +222,7 @@
           "She may have set it down first."
         ],
         "answer": 2,
-        "explanation": "Must have signals the most confident deduction."
+        "explanation": "Must have shows that we are almost certain. Might, could and may show only a possibility."
       },
       {
         "prompt": "The writer leaves the clock running, so the sound _____ affect how we read the pause.",
@@ -233,10 +233,10 @@
           "must to"
         ],
         "answer": 1,
-        "explanation": "May is grammatical and leaves room for variation."
+        "explanation": "After may we use the plain verb affect, with no to."
       },
       {
-        "prompt": "Which response acknowledges a counterexample?",
+        "prompt": "A friend says, “But she could also leave again.” Which answer accepts that your friend may be right?",
         "options": [
           "The coat could suggest a return, although she might leave again later.",
           "The coat is there, so there is no other possible reading.",
@@ -244,7 +244,7 @@
           "The coat must show every future event."
         ],
         "answer": 0,
-        "explanation": "The first uses a cautious claim and recognises what remains possible."
+        "explanation": "Could suggest and she might leave again both leave the question open."
       },
       {
         "prompt": "If the window stayed shut, my reading _____ be harder to defend.",
@@ -255,10 +255,10 @@
           "were"
         ],
         "answer": 2,
-        "explanation": "Would gives the consequence of an imagined condition."
+        "explanation": "If the window stayed shut is only imagined, so we use would."
       },
       {
-        "prompt": "What phrasing best fits limited evidence?",
+        "prompt": "You have only one small detail from the story. Which sentence is careful enough?",
         "options": [
           "This action must prove she will stay forever.",
           "The clock should mean she has left already.",
@@ -266,10 +266,10 @@
           "There can no other event occur."
         ],
         "answer": 2,
-        "explanation": "Could puts the interpretation at the right level of certainty."
+        "explanation": "Could be significant gives an idea without saying that it is certain."
       }
     ],
-    "transfer": "Write two plausible readings of one action. Rewrite each once with too much certainty, then explain aloud what the stronger verb wrongly adds."
+    "transfer": "Choose the last scene of a film or a book. Write two different ideas about what it means, with might, may or could. Then write one of them again with must. What would you need to see in the scene before you could say must?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "A group of readers who have not yet discussed the ending",
     "first": "Record a three-minute introduction that describes the actions, presents two claims, and asks what detail would weaken one claim.",
     "change": "The first cohort repeats your sample claim instead of using its own evidence.",
-    "second": "Record a second introduction with the sample claims moved later. Demonstrate one independent reading task before giving either claim.",
+    "second": "Record a second introduction with the sample claims moved later. Demonstrate one independent reading task before giving either claim. Listen again and check two things: did you give the task before your own idea, and did you use might or could where you aren’t sure?",
     "checklist": [
       "Facts come before conclusions",
       "A modal matches the strength of evidence",

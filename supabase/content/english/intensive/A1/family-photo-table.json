@@ -2,421 +2,477 @@
   "slug": "family-photo-table",
   "title": "The family photo table",
   "level": "A1",
-  "summary": "Help set up a family photo table for a small community exhibition. Read the approved card list and a signed note. Use the bags and cups in the photos to match people with cards. Ask for help with two cards, then change your plan when one photo is private. All photo details are in the texts.",
+  "summary": "Kamila’s family has a table with old and new photos. Read about the people in the photos: their clothes, their jobs and the things they love. Use his, her and their. Then talk and write about a photo of your family or friends.",
   "documents": [
     {
-      "title": "Approved card list",
-      "text": "Family photo table. Set up on Saturday at 10:00. The exhibition opens at 11:00. This list gives the words for three cards. Write one name and one short line on each card. The first card is for Tom. Write Tom on the top line and With his red bag below it. The second card is for Lina. Write Lina and With her blue bag. The third card is for Ben and Jo. Write Ben and Jo and With their yellow cups. The card for Ben and Jo is a spare. Keep it in the green box until you need it. The cards for Tom and Lina are ready on the table."
+      "title": "The photo in our living room",
+      "text": "There is an old photo on the table in our living room. It is from my grandmother’s birthday. She is in the middle, in her blue dress. Her cake is on the table in front of her.\n\nMy grandfather is on the left. He has one hand on her shoulder and a cup of tea in his other hand. On the right is my uncle Rustam with his wife, Nigora. Their sons are on the floor. They are five years old, and they have chocolate on their faces!\n\nAnd where am I? I am the small girl behind the door. You can only see my eyes and my hair. I don’t like photos, but I love this one. Everyone in it is happy."
     },
     {
-      "title": "Lina’s signed note",
-      "text": "Hello, table helper. Please take my photo off the table before the exhibition opens. It is the photo with my blue bag. My sister gave me this photo. I want to keep it at home. Please put the photo and my name card in the white envelope. Leave the envelope in the drawer under the table. You can put the photo of Ben and Jo on the table in its place. Their card is in the green box. Tom’s photo can stay on the table. I can pick up my envelope from 12:00 to 12:15 on Saturday. Thank you for your help. Signed, Lina."
+      "title": "Four cards for four photos",
+      "text": "Photo 1\nThis is my aunt Nigora. She is a doctor. Her hospital is near the station. She drives to work in her small red car.\n\nPhoto 2\nThis is my uncle Rustam. He is a bus driver. His bus is number 12. He loves football and loud music.\n\nPhoto 3\nThese are my cousins, Ali and Vali. They are ten years old now. Their school is new and very big. Their favourite lesson is sport.\n\nPhoto 4\nThis is my grandfather, Anvar. He doesn’t work now. His garden is full of apple trees, and he gives apples to all his neighbours."
     }
   ],
   "recordings": [
     {
-      "title": "A visitor points out two photos",
-      "text": "Excuse me. I know the two people in these photos. Both photos show a garden and a long bench. Look at the photo on the left. Tom is next to the bench. His red bag is on the bench. Now look at the photo on the right. That’s Lina. She is at the back of the garden, by the wall. Her blue bag is on the ground by her feet. There’s a tree in each photo, so the tree doesn’t help much. The bags are easy to see. A friend is coming at 11:10. I’d like to show him where to find the family table."
+      "title": "Emma looks at the photo",
+      "text": "Emma: Is this your family, Kamila?\nKamila: Yes, it is. Look, this is my grandmother.\nEmma: Her dress is beautiful! And who is this man with the tea?\nKamila: That’s my grandfather. His name is Anvar.\nEmma: And the two boys? Are they your brothers?\nKamila: No, they’re my cousins. Ali is on the left and Vali is on the right.\nEmma: Oh, their faces! Is that chocolate?\nKamila: Yes! It’s their grandmother’s birthday cake.\nEmma: And where are you?\nKamila: Look at the door.\nEmma: I can see some hair. Is that you?\nKamila: Yes, that’s me!"
     },
     {
-      "title": "A volunteer’s voice message",
-      "text": "Hello, this is Eva, the table volunteer. I can bring two stands to the family table at 10:15. One stand is tall and one is short. They are both white. Please put the tall stand at the back of the table and the short one at the front. Put one photo on each stand. The name cards can lie flat in front of the stands. There is a space by the door for the green box. Please leave it there after you take out any card you need. I leave the room at 10:30. You can tell me your plan when I bring the stands."
+      "title": "Grandfather Anvar and his favourite photo",
+      "text": "Come here, Kamila. This is my favourite photo. It’s me and your grandmother on our wedding day. I’m twenty-three in this photo, and she is twenty-one. Look at her long black hair! Her dress is from her mother. And look at me. I have a new black jacket, but my shoes are not my shoes. They are my brother’s, and they are too small for me! I’m smiling in the photo, but my feet are not happy. These people behind us are our friends. Their names are Olim and Zuhra. They live in our street now, and we drink tea together every Sunday."
     }
   ],
   "reading": [
     {
-      "prompt": "First read Approved card list to see what it is for. What does the list help you do?",
+      "prompt": "Read “The photo in our living room”. Why are the people together in the photo?",
       "options": [
-        "Find the room for the exhibition",
-        "Write the cards for the photos",
-        "Choose clothes for a family photo",
-        "Pick up a photo after the exhibition"
+        "It is a wedding.",
+        "It is a birthday.",
+        "It is a football game.",
+        "It is the first day of school."
       ],
       "answer": 1,
-      "explanation": "The list gives a name and a short line for each card."
+      "explanation": "The photo is from her grandmother’s birthday."
     },
     {
-      "prompt": "Read Approved card list again. Make three columns for the names, the things and the card locations. Which short line goes under Lina?",
+      "prompt": "Who has a blue dress?",
       "options": [
-        "With their yellow cups",
-        "With his red bag",
-        "With her yellow cup",
-        "With her blue bag"
+        "Nigora’s daughter",
+        "Nigora",
+        "Kamila",
+        "The grandmother"
       ],
       "answer": 3,
-      "explanation": "The second card has Lina’s name above the line With her blue bag."
+      "explanation": "“She is in the middle, in her blue dress.” She is the grandmother."
     },
     {
-      "prompt": "In Approved card list, where can you get the card for Ben and Jo if you need it?",
+      "prompt": "Where is the grandfather?",
       "options": [
-        "In the green box",
-        "On the table beside Tom’s card",
-        "In a bag under the bench",
-        "At the door with the visitor"
+        "On the left",
+        "On the floor",
+        "On the right",
+        "Behind the door"
       ],
       "answer": 0,
-      "explanation": "The list tells you to keep their spare card in the green box."
+      "explanation": "The text says, “My grandfather is on the left.”"
     },
     {
-      "prompt": "Read Lina’s signed note. What is Lina’s main request?",
+      "prompt": "Why aren’t the boys’ faces clean?",
       "options": [
-        "Put her photo next to Tom’s photo",
-        "Write a new card for her sister",
-        "Take her photo off the table before opening",
-        "Move her photo to the back of the table"
-      ],
-      "answer": 2,
-      "explanation": "Lina asks the table helper to take her photo off the table before opening."
-    },
-    {
-      "prompt": "Read Lina’s signed note again. Make brief notes under Photo, Card and Envelope. Where does the envelope go?",
-      "options": [
-        "On the table with the spare card",
-        "In the drawer under the table",
-        "In the green box near the table",
-        "At home with Lina’s sister"
+        "They play football.",
+        "They have chocolate on them.",
+        "They play in the garden.",
+        "The photo is very old."
       ],
       "answer": 1,
-      "explanation": "The note says to leave the white envelope in the drawer under the table."
+      "explanation": "Kamila writes that they have chocolate on their faces."
     },
     {
-      "prompt": "In Lina’s signed note, when can Lina collect her envelope? Add the pickup time to your notes.",
+      "prompt": "What can we see of Kamila in the photo?",
       "options": [
-        "At 10:00 on Saturday",
-        "From 11:00 to 11:15 on Saturday",
-        "At 10:15 on Saturday",
-        "From 12:00 to 12:15 on Saturday"
-      ],
-      "answer": 3,
-      "explanation": "Lina gives a Saturday pickup window from 12:00 to 12:15."
-    },
-    {
-      "prompt": "Put these three events in order in your notes. Use Approved card list and Lina’s signed note. Which order is correct?",
-      "options": [
-        "Opening, setup, Lina’s pickup",
-        "Lina’s pickup, opening, setup",
-        "Setup, opening, Lina’s pickup",
-        "Opening, Lina’s pickup, setup"
+        "Only her dress",
+        "Nothing",
+        "Her eyes and hair",
+        "Her hands and feet"
       ],
       "answer": 2,
-      "explanation": "Setup is at 10:00, opening is at 11:00, and pickup starts at 12:00."
+      "explanation": "She is behind the door. We can only see her eyes and her hair."
+    },
+    {
+      "prompt": "Read “Four cards for four photos”. Who works in a hospital?",
+      "options": [
+        "Vali",
+        "Rustam",
+        "Nigora",
+        "Anvar"
+      ],
+      "answer": 2,
+      "explanation": "Nigora is a doctor, and her hospital is near the station."
+    },
+    {
+      "prompt": "What is number 12?",
+      "options": [
+        "The boys’ school",
+        "Anvar’s house",
+        "Nigora’s car",
+        "Rustam’s bus"
+      ],
+      "answer": 3,
+      "explanation": "The card says, “His bus is number 12.”"
+    },
+    {
+      "prompt": "The boys are five in the old photo. How old are they in the new photo?",
+      "options": [
+        "Ten",
+        "Seven",
+        "Twelve",
+        "Five"
+      ],
+      "answer": 0,
+      "explanation": "Photo 3 says, “They are ten years old now.”"
     }
   ],
   "listening": [
     {
-      "prompt": "Listen to A visitor points out two photos once. What does the visitor help you do?",
+      "prompt": "Listen to “Emma looks at the photo”. What do we know about Emma?",
       "options": [
-        "Know which garden photo shows each person",
-        "Plan a visit to the garden",
-        "Choose where to put the stands",
-        "Pack the photo table at the end"
-      ],
-      "answer": 0,
-      "explanation": "The visitor points out Tom in one garden photo and Lina in the other."
-    },
-    {
-      "prompt": "Listen to A visitor points out two photos again. Write one clue under Left and one under Right. What is on the bench in the left photo?",
-      "options": [
-        "Lina’s blue bag",
-        "A pair of yellow cups",
-        "A white envelope",
-        "Tom’s red bag"
-      ],
-      "answer": 3,
-      "explanation": "The visitor says Tom is in the left photo and his red bag is on the bench."
-    },
-    {
-      "prompt": "In A visitor points out two photos, which clue helps you find Lina in her photo?",
-      "options": [
-        "She is by the bench at the front.",
-        "She is by the wall at the back.",
-        "She is next to Tom’s red bag.",
-        "She is on the left with yellow cups."
+        "The cake is from her.",
+        "The family is new to her.",
+        "She is behind the door.",
+        "She is Kamila’s cousin."
       ],
       "answer": 1,
-      "explanation": "The visitor says Lina is at the back of the garden by the wall."
+      "explanation": "Emma asks, “Is this your family?” She doesn’t know the people in the photo."
     },
     {
-      "prompt": "Listen to A volunteer’s voice message once. What should you be ready to tell Eva when she brings the stands?",
+      "prompt": "What does Emma like about the grandmother?",
       "options": [
-        "Where the visitor lives",
-        "When Lina took her photo",
-        "Your plan for the table",
-        "How to get to the garden"
+        "Her hair",
+        "Her cake",
+        "Her house",
+        "Her dress"
+      ],
+      "answer": 3,
+      "explanation": "Emma says, “Her dress is beautiful!”"
+    },
+    {
+      "prompt": "Who are the two boys?",
+      "options": [
+        "Emma’s friends",
+        "Kamila’s cousins",
+        "Emma’s brothers",
+        "Kamila’s brothers"
+      ],
+      "answer": 1,
+      "explanation": "Kamila says, “No, they’re my cousins.”"
+    },
+    {
+      "prompt": "Which boy is on the right?",
+      "options": [
+        "Rustam",
+        "Ali",
+        "Anvar",
+        "Vali"
+      ],
+      "answer": 3,
+      "explanation": "Ali is on the left and Vali is on the right."
+    },
+    {
+      "prompt": "Listen to “Grandfather Anvar and his favourite photo”. What day is it in the photo?",
+      "options": [
+        "His wedding day",
+        "A Sunday with friends",
+        "His birthday",
+        "His first day at work"
+      ],
+      "answer": 0,
+      "explanation": "He says it is a photo of their wedding day."
+    },
+    {
+      "prompt": "How old is Anvar in the photo?",
+      "options": [
+        "Seventy",
+        "Thirty-two",
+        "Twenty-three",
+        "Twenty-one"
       ],
       "answer": 2,
-      "explanation": "Eva says you can tell her your plan when she brings the stands."
+      "explanation": "He says, “I’m twenty-three in this photo, and she is twenty-one.”"
     },
     {
-      "prompt": "Listen to A volunteer’s voice message again. Draw two spaces called Back and Front. Where does the short stand go?",
+      "prompt": "What is the problem with his shoes?",
       "options": [
-        "At the back of the table",
-        "By the door",
-        "Under the table",
-        "At the front of the table"
+        "They are not black.",
+        "They are old and dirty.",
+        "They are too small.",
+        "They are too big."
       ],
-      "answer": 3,
-      "explanation": "Eva asks for the short stand at the front of the table."
+      "answer": 2,
+      "explanation": "The shoes are his brother’s, and they are too small for him."
     },
     {
-      "prompt": "In A volunteer’s voice message, where do the name cards go? Add two small marks to your drawing.",
+      "prompt": "Who are Olim and Zuhra?",
       "options": [
-        "Flat in front of the stands",
-        "Behind the photos on the stands",
-        "Under the green box",
-        "On the floor by the door"
+        "Friends from their street",
+        "Kamila’s mother and father",
+        "Anvar’s brother and sister",
+        "The people with the camera"
       ],
       "answer": 0,
-      "explanation": "Eva says the name cards can lie flat in front of the stands."
-    },
-    {
-      "prompt": "Listen to A volunteer’s voice message one more time. Write Bring and Leave by the two times you hear. When does Eva leave the room?",
-      "options": [
-        "At 10:00",
-        "At 10:30",
-        "At 10:15",
-        "At 11:10"
-      ],
-      "answer": 1,
-      "explanation": "Eva brings the stands at 10:15 and says she leaves at 10:30."
+      "explanation": "They are friends. They live in the same street now."
     }
   ],
   "grammar": {
-    "focus": "His, her and their before a thing word",
-    "explanation": "Use his, her or their before a word for a thing. These small words tell us who the thing belongs to. Use his for Tom, a man. Say his bag. Use her for Lina, a woman. Say her bag. Use their when the thing belongs to Ben and Jo together. Say their card for one card or their cups for two cups. Look at the people first. One person can have two bags. Two people can have one card. Read the three photo cards again. Mark his, her and their. Then say the name or names for each word.",
+    "focus": "His, her and their",
+    "explanation": "Look at the person first. Who has the thing?\n\nOne man or boy: his. “Rustam has a bus. His bus is number 12.”\nOne woman or girl: her. “Nigora has a car. Her car is red.”\nTwo or more people: their. “The boys have a school. Their school is new.”\n\nThe thing doesn’t change the word. We say her brother and her sister, his mother and his father.\n\nHis, her and their always come before a thing or a person: his garden, her dress, their faces.",
     "examples": [
       {
-        "before": "Tom has a red bag. Her bag is on the bench.",
-        "after": "Tom has a red bag. His bag is on the bench.",
-        "why": "The bag belongs to Tom, so use his before bag."
+        "before": "Nigora is a doctor. His hospital is near the station.",
+        "after": "Nigora is a doctor. Her hospital is near the station.",
+        "why": "Nigora is a woman, so we say her."
       },
       {
-        "before": "Lina has an envelope. His envelope is in the drawer.",
-        "after": "Lina has an envelope. Her envelope is in the drawer.",
-        "why": "The envelope is for Lina, so use her before envelope."
+        "before": "Anvar loves her garden. It is Anvar’s garden.",
+        "after": "Anvar loves his garden. It is Anvar’s garden.",
+        "why": "Anvar is a man, so we say his."
       },
       {
-        "before": "Ben and Jo share a card. Her card is in the box.",
-        "after": "Ben and Jo share a card. Their card is in the box.",
-        "why": "Both people share one card, so use their before card."
+        "before": "Ali and Vali like his school.",
+        "after": "Ali and Vali like their school.",
+        "why": "Ali and Vali are two people, so we say their."
+      },
+      {
+        "before": "My cousins are ten. Theirs favourite lesson is sport.",
+        "after": "My cousins are ten. Their favourite lesson is sport.",
+        "why": "Before a thing we say their, with no s."
       }
     ],
     "questions": [
       {
-        "prompt": "Eva has two pens for the cards. Which line tells us where Eva’s pens are?",
+        "prompt": "“Rustam loves ___ job.” It is Rustam’s job.",
         "options": [
-          "His pens are by the box.",
-          "Their pens are by the box.",
-          "Her pens are by the box.",
-          "She pens are by the box."
-        ],
-        "answer": 2,
-        "explanation": "Both pens belong to Eva, so use her before the plural word pens."
-      },
-      {
-        "prompt": "Ben has a coat. Eva hangs the coat by the door. What can Eva write about Ben?",
-        "options": [
-          "His coat is by the door.",
-          "Her coat is by the door.",
-          "He coat is by the door.",
-          "Their coat is by the door."
+          "his",
+          "he",
+          "their",
+          "her"
         ],
         "answer": 0,
-        "explanation": "The coat belongs to Ben, so use his even though Eva hangs it up."
+        "explanation": "Rustam is one man, so we say his."
       },
       {
-        "prompt": "Lina and Tom have one box for their family cards. Which words can you put under both names on the box?",
+        "prompt": "“This is my aunt. ___ name is Nigora.”",
         "options": [
-          "Her card box",
-          "His card box",
-          "They card box",
-          "Their card box"
+          "Their",
+          "His",
+          "She",
+          "Her"
         ],
         "answer": 3,
-        "explanation": "Lina and Tom share the box, so use their for the one box."
+        "explanation": "An aunt is a woman, so we say her."
       },
       {
-        "prompt": "Tom brings a bag for Lina. The bag belongs to Lina. Finish the line about the bag. Tom puts ___ bag on a chair.",
+        "prompt": "“My cousins have a dog. ___ dog is very small.”",
         "options": [
-          "their",
-          "her",
+          "Their",
+          "They",
+          "Her",
+          "His"
+        ],
+        "answer": 0,
+        "explanation": "Cousins are two or more people, so we say their."
+      },
+      {
+        "prompt": "“Kamila loves ___ brother.” It is Kamila’s brother.",
+        "options": [
           "his",
+          "her",
+          "their",
           "she"
         ],
         "answer": 1,
-        "explanation": "Lina owns the bag, so use her even though Tom puts it down."
+        "explanation": "Kamila is a girl. Look at Kamila, not at the brother."
       },
       {
-        "prompt": "Ben and Jo have four photos in one folder. What can Eva say about the photos?",
+        "prompt": "“Sardor is in the photo with ___ mother.” It is Sardor’s mother.",
         "options": [
-          "He photos are in the folder.",
-          "Her photos are in the folder.",
-          "Their photos are in the folder.",
-          "His photos are in the folder."
-        ],
-        "answer": 2,
-        "explanation": "The photos belong to Ben and Jo together, so use their before photos."
-      },
-      {
-        "prompt": "Tom has a green pen and a black pen. Which question asks about both of Tom’s pens?",
-        "options": [
-          "Where are her pens?",
-          "Where are his pens?",
-          "Where are their pens?",
-          "Where are he pens?"
-        ],
-        "answer": 1,
-        "explanation": "Tom owns both pens, so his comes before pens in the question."
-      },
-      {
-        "prompt": "The note belongs to Eva. Choose the sentence that shows it is Eva’s note.",
-        "options": [
-          "Eva wrote their note.",
-          "Eva wrote his note.",
-          "Eva wrote she note.",
-          "Eva wrote her note."
+          "he",
+          "their",
+          "her",
+          "his"
         ],
         "answer": 3,
-        "explanation": "Eva writes and signs the note herself, so her note refers to Eva."
+        "explanation": "Sardor is a boy. The mother is a woman, but the word is about Sardor."
       },
       {
-        "prompt": "Tom and Ben share a table. Eva has a chair. Fill the two spaces in order. This is ___ table. That is ___ chair.",
+        "prompt": "Which sentence is about two people?",
         "options": [
-          "their, her",
-          "his, her",
-          "their, his",
-          "her, their"
+          "Her house is old.",
+          "Their house is old.",
+          "His house is old.",
+          "My house is old."
+        ],
+        "answer": 1,
+        "explanation": "Their is for two or more people."
+      },
+      {
+        "prompt": "Which sentence is right?",
+        "options": [
+          "Her is in the kitchen with her sons.",
+          "She is in the kitchen with hers sons.",
+          "She is in the kitchen with her sons.",
+          "Her is in the kitchen with she sons."
+        ],
+        "answer": 2,
+        "explanation": "She comes before is. Her comes before sons."
+      },
+      {
+        "prompt": "“Mr and Mrs Lee are teachers. I know ___ daughter.”",
+        "options": [
+          "her",
+          "their",
+          "they",
+          "his"
+        ],
+        "answer": 1,
+        "explanation": "The daughter has two parents here, so we say their."
+      },
+      {
+        "prompt": "A: “Whose jacket is this? Is it Omar’s?” B: “Yes, it’s ___ jacket.”",
+        "options": [
+          "her",
+          "their",
+          "his",
+          "him"
+        ],
+        "answer": 2,
+        "explanation": "Omar is a man. Before jacket we say his."
+      },
+      {
+        "prompt": "“This is Olga and this is ___ husband, Ivan. ___ children are at school.”",
+        "options": [
+          "her / Their",
+          "their / Her",
+          "her / His",
+          "his / Their"
         ],
         "answer": 0,
-        "explanation": "Tom and Ben share the table, and the chair belongs to Eva."
+        "explanation": "Olga is a woman: her husband. The children are Olga’s and Ivan’s: their children."
       }
     ],
-    "transfer": "Make a short lost property list for Eva. Tom has a black hat. Lina has a red scarf. Ben and Jo share one blue umbrella. Write each name or set of names, then write a line about the thing with his, her or their. Cover the names, read the lines, then uncover the names and check each word."
+    "transfer": "Find a photo of two or more people. Write one sentence about a man or a boy with his. Write one sentence about a woman or a girl with her. Write one sentence about two people with their. Write about clothes, hair, jobs or favourite things. Then change one sentence from his to her. Who is the new sentence about?"
   },
   "vocabulary": [
     {
-      "word": "photo",
-      "meaning": "a picture taken with a camera",
-      "example": "I keep a photo of my dad by my bed.",
-      "pair": "take a photo"
+      "word": "grandmother",
+      "meaning": "the mother of your mother or father",
+      "example": "My grandmother has nine grandchildren.",
+      "pair": "my grandmother’s house"
     },
     {
-      "word": "name card",
-      "meaning": "a small card with a name on it",
-      "example": "My name card is beside my plate.",
-      "pair": "read a name card"
+      "word": "uncle",
+      "meaning": "the brother of your mother or father",
+      "example": "My uncle lives in Moscow.",
+      "pair": "my uncle Rustam"
     },
     {
-      "word": "stand",
-      "meaning": "something that holds a thing up",
-      "example": "I put my phone on a stand.",
-      "pair": "a phone stand"
+      "word": "aunt",
+      "meaning": "the sister of your mother or father, or your uncle’s wife",
+      "example": "My aunt makes very good cakes.",
+      "pair": "my aunt Nigora"
+    },
+    {
+      "word": "cousin",
+      "meaning": "the child of your uncle or aunt",
+      "example": "I play games with my cousin.",
+      "pair": "my little cousin"
+    },
+    {
+      "word": "wife",
+      "meaning": "the woman a man is married to",
+      "example": "His wife is a teacher.",
+      "pair": "with his wife"
+    },
+    {
+      "word": "wedding",
+      "meaning": "the day when two people marry",
+      "example": "My sister’s wedding is in June.",
+      "pair": "a wedding day"
+    },
+    {
+      "word": "neighbour",
+      "meaning": "a person who lives next to you",
+      "example": "Our neighbour has a loud dog.",
+      "pair": "a good neighbour"
+    },
+    {
+      "word": "driver",
+      "meaning": "a person who drives a bus, a car or a taxi",
+      "example": "The taxi driver knows our street.",
+      "pair": "a bus driver"
+    },
+    {
+      "word": "in the middle",
+      "meaning": "with people or things on two sides",
+      "example": "I sit in the middle, between my sisters.",
+      "pair": "the girl in the middle"
     },
     {
       "word": "on the left",
-      "meaning": "on the side of your left hand",
-      "example": "Our door is on the left as you come in.",
-      "pair": "the door on the left"
+      "meaning": "on this side: ←",
+      "example": "The bathroom is on the left.",
+      "pair": "the man on the left"
     },
     {
-      "word": "on the right",
-      "meaning": "on the side of your right hand",
-      "example": "You can sit in the chair on the right.",
-      "pair": "the chair on the right"
+      "word": "behind",
+      "meaning": "at the back of",
+      "example": "The cat is behind the sofa.",
+      "pair": "behind the door"
     },
     {
-      "word": "at the back",
-      "meaning": "in the part far from the front",
-      "example": "There is a small window at the back.",
-      "pair": "sit at the back"
-    },
-    {
-      "word": "at the front",
-      "meaning": "in the part opposite the back",
-      "example": "We stand at the front for the class photo.",
-      "pair": "stand at the front"
-    },
-    {
-      "word": "spare",
-      "meaning": "extra and ready to use if needed",
-      "example": "We keep a spare key in the kitchen.",
-      "pair": "a spare key"
-    },
-    {
-      "word": "envelope",
-      "meaning": "a paper cover for a letter or card",
-      "example": "I put the birthday card in a yellow envelope.",
-      "pair": "open an envelope"
-    },
-    {
-      "word": "drawer",
-      "meaning": "a box that slides out of a table or cupboard",
-      "example": "The clean socks are in the top drawer.",
-      "pair": "close a drawer"
-    },
-    {
-      "word": "pick up",
-      "meaning": "go somewhere and get a person or thing",
-      "example": "I pick up my son from school on Fridays.",
-      "pair": "pick up a parcel"
-    },
-    {
-      "word": "lie flat",
-      "meaning": "rest level on a surface",
-      "example": "The wet pages lie flat on the kitchen table.",
-      "pair": "lie flat on the floor"
+      "word": "favourite",
+      "meaning": "the one you like best",
+      "example": "Blue is my favourite colour.",
+      "pair": "my favourite photo"
     }
   ],
   "speaking": {
-    "audience": "Eva, the volunteer who brings the stands",
-    "first": "Both photos show a garden bench. On the left, Tom’s red bag is on the bench. On the right, Lina is by the wall with her blue bag at her feet. Write one clue for the left photo and one for the right photo. Say to Eva, “Can you match these two cards?” Pause. Read Eva’s practice question aloud, “Which card goes on the left?” Answer in one or two short sentences. Then read and answer, “What about the right?”",
-    "change": "At 10:20, you find Lina’s signed note. A helper puts the photo of Ben and Jo beside the green box in a clear sleeve. Their name card is in the box.",
-    "second": "Take a second turn as yourself. First ask Eva for the card from the green box. Then answer her practice question, “Which two photos go on the stands now?” Keep Tom in your plan. Say which stand you want for each photo and where Lina’s envelope goes.",
+    "audience": "A new friend at your home",
+    "first": "Show a photo of your family or friends to a new friend. You can use a photo on your phone or a picture in your head. Say who is in the photo and where they are: in the middle, on the left, on the right. Say one more thing about two people: “This is my brother. His job is ___.” Say six short sentences.",
+    "change": "Your friend looks at one person and asks, “Who is that? Tell me more!” Choose one person in the photo.",
+    "second": "Now talk about only this person. Say the name and the age. Say what this person does every day and what this person loves. Say why you like him or her. Then ask your friend, “Do you have ___?”",
     "checklist": [
-      "Use the red bag and blue bag to match the first two cards.",
-      "Pause after the request and answer each practice question in a short turn.",
-      "Say his bag or her bag in the first take and their card in the second take.",
-      "Name Tom and Ben and Jo as the two photos for the stands.",
-      "Say where Eva can find the spare card and where Lina’s envelope goes."
+      "I say where the people are in the photo.",
+      "I use his, her and their.",
+      "The second time, I say four things about one person.",
+      "I say why I like this person.",
+      "I ask my friend one question."
     ]
   },
   "writing": {
-    "audience": "The volunteer who checks the table before the exhibition opens",
-    "first": "Read Approved card list. Eva has a tall stand for the back and a short stand for the front. Each card lies flat in front of its photo. Copy the exact words for Tom’s and Lina’s cards. Put each name on its own line above its short line. Make a small two-line plan with Back and Front. Put Tom at the back and Lina at the front. Add a line with the opening time.",
-    "change": "At 10:20, you read Lina’s note. The helper puts the photo of Ben and Jo beside the green box. The white envelope is ready in the drawer under the table.",
-    "second": "Write a clean set of labels and a new table plan in about 25 to 45 words across several lines. Keep Tom at the back and keep the opening time. Change the front photo and card. Add a short reminder about the drawer and Lina’s pickup window.",
+    "audience": "People who look at your family photo table",
+    "first": "Write three cards for three photos of people you know. Write the name and two sentences on every card. Look at Kamila’s cards for help. Use his, her or their on every card. Write about 35 to 45 words in total.",
+    "change": "One card is for a bigger photo now. This photo is from a special day: a wedding, a birthday or a holiday.",
+    "second": "Write a longer card for the special photo. Say what day it is, who is there, what they have on, and how they feel. Write about 40 to 55 words.",
     "checklist": [
-      "Give each public card a name line and the exact short line from the list.",
-      "Put Tom on the tall back stand and Ben and Jo on the short front stand.",
-      "Include 11:00 as the opening time.",
-      "Put Lina’s photo and card in the white envelope in the drawer.",
-      "Give Lina’s pickup window as 12:00 to 12:15."
+      "Every card has a name.",
+      "I use his for a man, her for a woman and their for two people.",
+      "The long card says what day it is.",
+      "I write how the people feel.",
+      "Names start with a big letter."
     ]
   },
   "immersion": {
-    "role": "Family photo table helper just before opening",
-    "goal": "Set up the table for the first visitors. Make a plan that a new helper can follow, with the right cards and a short private note for Lina’s pickup.",
+    "role": "Your grandmother is seventy next week. You make a photo table for her party.",
+    "goal": "Choose the photos, write the cards and help the guests find the right person in each photo.",
     "constraints": [
-      "The exhibition opens at 11:00 on Saturday.",
-      "The public photos are Tom and Ben and Jo. Use their approved card words.",
-      "Use the card clues to match Tom with his red bag and Ben and Jo with their yellow cups.",
-      "Lina’s photo and card go in the white envelope in the drawer. Keep her pickup details on the helper’s note.",
-      "There is space for one flat photo on the left of the table. Leave room beside it for its card."
+      "The table is small. There is space for only four photos.",
+      "Your grandmother wants to see everyone: her husband, her two children and her four grandchildren.",
+      "Some guests don’t know the family, so the cards need names.",
+      "Use easy words. A child can read the cards."
     ],
-    "change": "At 10:55, the tall stand breaks. You still have the short stand at the front. Tom’s photo can lie flat on the left. Ben and Jo’s photo must stand up because their clear sleeve is wet underneath. In the photo, Ben and Jo each hold a yellow cup.",
+    "change": "Your cousin sends a new photo from her home in another country. She can’t come to the party. Your grandmother misses her very much. You want this photo on the table too, but there are only four places.",
     "deliverables": [
-      "Make one small plan with three spaces marked Back, Front and Left. Show where the two photos and their cards go. Mark the back space empty.",
-      "Write two public cards with two lines each. Then cover the approved list and match each card to a photo using its bag or cups clue.",
-      "Write one private helper note with the envelope color, its two contents, the place to find it and Lina’s full pickup window.",
-      "Read your plan aloud in two short turns. First tell the helper where the photos go. Then tell the helper where to put the two public cards."
+      "A list of four photos and the people in each one",
+      "Two cards with a name and two sentences",
+      "A short message to your cousin: say thank you and tell her where her photo is",
+      "A talk of four sentences for a guest at the table"
     ],
     "checklist": [
-      "Show Ben and Jo on the only working stand at the front.",
-      "Show Tom flat on the left with his card beside his photo.",
-      "Put the card for Ben and Jo flat in front of the short stand.",
-      "Check that his goes with Tom and their goes with Ben and Jo.",
-      "Keep Lina’s photo and name card out of the public plan and in the white envelope.",
-      "Check that the helper’s note gives 12:00 to 12:15 for pickup."
+      "There are four photos on my list, not five.",
+      "Everyone in the family is in one or more photos.",
+      "My cousin’s photo is on the table.",
+      "I use his, her and their on the cards or in the talk.",
+      "My message to my cousin is warm and friendly."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Read “The photo in our living room” one time. Draw the photo: a table, a door and seven people. Step 2. Read it again and write the names or family words on your picture. Step 3. Read the four cards. In the first box, write one job, one number and one favourite thing. Step 4. Answer the questions. In the second box, write why one wrong answer is wrong. Step 5. Who is in the old photo and on the cards too? Step 6. In the last box, write four sentences about Kamila’s family. Start: “Kamila has a big family. Her uncle ___.”",
+    "listening": "Step 1. Listen to Emma and Kamila. Look at your drawing of the photo and point to each person. Step 2. Listen again. In the first box, write three questions Emma asks. Step 3. Listen to the grandfather. Is his story sad or funny? Write two clothes words. Step 4. Answer the questions. Step 5. Write two sentences from his story in the second box and check them with the text. Step 6. Tell his story to someone at home. In the last box, write three sentences: “He is ___. His shoes are ___. Her hair is ___.”",
+    "grammar": "Step 1. Read the rule. Look at three people near you or in a photo. Say his, her or their and one thing they have. Step 2. Read Kamila’s cards. Find his, her and their. Step 3. Do the questions. In the first box, write the person for three questions: “his = Rustam”. Step 4. Write your sentences about your photo in the second box. Step 5. Change two sentences to a different person. Write them in the last box and read them aloud.",
+    "vocabulary": "Step 1. Which seven words are for people? Which three words tell you where? Write two lists in the first box. Step 2. Open the cards. Step 3. In the second box, write six sentences about your real family: “My uncle is ___.” Step 4. Find four words on Kamila’s cards or in her story. Step 5. In the last box, write a short talk about a wedding or a birthday photo. Use six words. Step 6. Close the cards. Draw a small family tree and write the English words on it.",
+    "speaking": "Step 1. Choose your photo. In the first box, write the names and left, right or middle. Step 2. Say it aloud to your friend and record it. Step 3. Listen. Is his for a man and her for a woman? Write one correction in the second box. Step 4. Open the new situation. Choose one person and write four words about this person. Say it again. Step 5. In the last box, write the best thing you say about this person.",
+    "writing": "Step 1. Choose three people. In the first box, write a name, a job and a favourite thing for each person. Step 2. Write your three cards in the second box. Step 3. Read them. Can a guest find the right person? Step 4. Open the new situation. Think of the special day. What do you see in the photo? Write the long card in the last box. Step 5. Check his, her and their. Then change one easy word for a better one.",
+    "immersion": "Step 1. Write the family in the first box: one husband, two children, four grandchildren. Give everyone a name. Step 2. Choose four photos. Who is in each one? Step 3. Write the list and the cards in the second box. Step 4. Open the new situation. Which photo can you take away? Is everyone still on the table? Step 5. In the last box, write the message to your cousin and your talk for a guest. Say the talk aloud."
   }
 }

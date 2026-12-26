@@ -25,32 +25,32 @@
   ],
   "reading": [
     {
-      "prompt": "1. Why must the message begin with 16?",
+      "prompt": "According to the brief, why must the display message begin with 16?",
       "options": [
         "It tells riders the time is in the evening.",
         "It reduces the letter count of River Street.",
         "It helps riders identify the relevant route before acting.",
-        "It matches the name of the route on the poster."
+        "It leaves more space for the street name."
       ],
       "answer": 2,
       "explanation": "Putting the route at the beginning helps readers decide who the warning applies to."
     },
     {
-      "prompt": "1. What distinction must the message preserve?",
+      "prompt": "What must the message make clear to riders?",
       "options": [
         "Both routes move but depart at different times.",
         "The late change is for the 16 and the 61 stays at its usual stop.",
-        "The notice moves the 61 on Fridays before dinner.",
+        "Both the 16 and the 61 leave from River Street after 9:30 on Fridays.",
         "The 16 uses River Street all day Friday."
       ],
       "answer": 1,
       "explanation": "Only the 16 changes stop after 9:30 on Friday."
     },
     {
-      "prompt": "1. Why does the team intend to avoid abbreviations?",
+      "prompt": "Why does the team intend to avoid abbreviations?",
       "options": [
-        "All visible signs display street names in full.",
-        "A short form has caused a different transport meaning to be inferred.",
+        "The street signs near the stop never use any shortened names.",
+        "Some riders misunderstood a short form in an earlier trial.",
         "The printed poster must use fewer characters than the screen.",
         "The screen will not accept shortened words."
       ],
@@ -58,9 +58,9 @@
       "explanation": "Earlier readers interpreted R. as a vehicle replacement code."
     },
     {
-      "prompt": "2. Why is it difficult to single out the effect of the phrase 'board on'?",
+      "prompt": "Why is it difficult to single out the effect of the phrase 'board on'?",
       "options": [
-        "Riders were not invited to say what they would do.",
+        "Some riders did not understand that 16 was a route number.",
         "The same people saw both versions at once.",
         "The two messages were viewed from different distances.",
         "Nobody read the first version on a screen."
@@ -69,18 +69,18 @@
       "explanation": "Moving the cart changed the viewing conditions along with wording."
     },
     {
-      "prompt": "2. What error remained among people who could point toward the right street?",
+      "prompt": "What mistake was still made by some people who pointed to the right street?",
       "options": [
-        "Some thought they could still board at the usual stop.",
+        "They thought they could still board at the usual stop.",
         "They read 16 as 61 when looking from the bench.",
-        "They thought there was no service before 9:30.",
-        "Some expected to find the cart there."
+        "They thought that the 16 did not run at all before 9:30.",
+        "They expected the bus to stop beside the bench."
       ],
       "answer": 0,
-      "explanation": "Two participants recognized the street but misunderstood its function."
+      "explanation": "Two participants recognised the street but misunderstood its function."
     },
     {
-      "prompt": "2. What two pieces of evidence should be captured separately?",
+      "prompt": "For the next trial, which two things should be recorded separately?",
       "options": [
         "A reader's named street and pointed direction",
         "The route number and character count",
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. What would Ella do just after a reader's answer?",
+      "prompt": "What would Ella do just after a reader's answer?",
       "options": [
         "Show the same person a new route without recording.",
         "Invite the reader beside them to confirm the first answer.",
@@ -104,7 +104,7 @@
       "explanation": "Ella separates the test response from ordinary rider assistance after it."
     },
     {
-      "prompt": "1. How will the team handle people who walk nearer?",
+      "prompt": "How will the team handle people who walk nearer?",
       "options": [
         "Exclude anyone who moves.",
         "Bring the screen closer to the bench.",
@@ -115,7 +115,7 @@
       "explanation": "The observer should log the viewing position instead of making people sit."
     },
     {
-      "prompt": "1. Why do observers alternate messages that night?",
+      "prompt": "Why do observers alternate messages that night?",
       "options": [
         "To give them comparable lighting conditions",
         "To explain why the route has changed",
@@ -126,7 +126,7 @@
       "explanation": "Ella connects alternating versions with similar light during the run."
     },
     {
-      "prompt": "2. What does Daniel plan to do tonight given his time of arrival?",
+      "prompt": "What does Daniel plan to do tonight given his time of arrival?",
       "options": [
         "Walk to River Street immediately.",
         "Board the 61 because the 16 is unavailable.",
@@ -137,10 +137,10 @@
       "explanation": "Daniel says he is early, so the late change does not yet apply."
     },
     {
-      "prompt": "2. How did Daniel resolve the ambiguity of the first number?",
+      "prompt": "How did Daniel work out what the first number on the display meant?",
       "options": [
         "He used the words later in the display message.",
-        "He recognized it from the previous Friday.",
+        "He recognised it from the previous Friday.",
         "He looked at the printed poster.",
         "He compared a second version of the display."
       ],
@@ -148,35 +148,35 @@
       "explanation": "He says the wording at the end made the meaning clear."
     },
     {
-      "prompt": "2. What does Daniel's remark about his phone show?",
+      "prompt": "What does Daniel's remark about his phone show?",
       "options": [
-        "The screen is readable only to people with large phones.",
-        "Reading a clear message when asked differs from noticing it unaided.",
+        "The message is too small to read from the bench without getting closer to it.",
         "Phone use caused all earlier readers to identify the wrong street.",
+        "Reading a clear message when asked differs from noticing it unaided.",
         "The earlier distance problem has been solved."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "He reads without moving, but he had not looked up before being asked."
     }
   ],
   "grammar": {
-    "focus": "Contrast and concession",
-    "explanation": "Use although to make a dependent contrast, whereas to set parallel facts against each other, and despite before a noun phrase or -ing form. A sentence-level however can introduce a separate statement, with appropriate punctuation.",
+    "focus": "But in four ways: although, despite, whereas, however",
+    "explanation": "“Although it was dark, he saw the sign.”\n“Despite the dark, he saw the sign.”\nBoth mean that it was dark, but he saw it all the same.\n\nAlthough + subject + verb. Despite + noun or -ing: “despite the rain”, “despite having a map”.\nWhereas compares two things: “The 16 is full, whereas the 61 is empty.”\nHowever begins a new sentence, with a comma after it: “It was dark. However, he saw the sign.” Yet is similar, but without a comma.\n\nUsual mistakes: “Despite it was dark” and “despite of the dark”. In Russian there’s a на in несмотря на, but despite has no of.",
     "examples": [
       {
         "before": "Despite the screen was closer, not all readers looked up.",
         "after": "Although the screen was closer, not all readers looked up.",
-        "why": "A full subject and verb follow although. Despite takes a noun phrase or -ing form."
+        "why": "After despite we can’t use the screen was closer, because it has a subject and a verb. We need although."
       },
       {
         "before": "The 16 moved, whereas the 61 stays on King Street during the same Friday trial.",
         "after": "The 16 moves, whereas the 61 stays on King Street during the same Friday trial.",
-        "why": "Match the tense for a recurring pair of contrasting arrangements."
+        "why": "Both parts describe what the buses do, so both verbs should be in the same form: moves and stays."
       },
       {
-        "before": "Readers recognized the street, however two stayed put.",
-        "after": "Readers recognized the street. However, two stayed put.",
-        "why": "However can introduce a separate statement. A comma alone cannot join those two independent clauses."
+        "before": "Readers recognised the street, however two stayed put.",
+        "after": "Readers recognised the street. However, two stayed put.",
+        "why": "However can’t join two sentences with only a comma. Begin a new sentence."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "In spite of"
         ],
         "answer": 1,
-        "explanation": "A complete clause follows the blank and introduces contrast."
+        "explanation": "Both texts fit is a full sentence part with a verb, so we need although."
       },
       {
         "prompt": "Five riders saw the first version, ___ only three saw the second.",
@@ -200,7 +200,7 @@
           "although of"
         ],
         "answer": 0,
-        "explanation": "Whereas contrasts the two numbers of readers."
+        "explanation": "Whereas compares the two numbers."
       },
       {
         "prompt": "___ the shorter viewing distance, Daniel did not look up unaided.",
@@ -211,10 +211,10 @@
           "Despite"
         ],
         "answer": 3,
-        "explanation": "The following words form a noun phrase, not a full clause."
+        "explanation": "The shorter viewing distance is a noun with no verb, so we need despite."
       },
       {
-        "prompt": "Which sentence joins a concession correctly?",
+        "prompt": "They knew the street, but they still went to the wrong stop. Which sentence is correct?",
         "options": [
           "Despite they knew the street, they went to the wrong stop.",
           "Although they knew the street, they went to the wrong stop.",
@@ -222,7 +222,7 @@
           "Even knowing the street, but they went to the wrong stop."
         ],
         "answer": 1,
-        "explanation": "Although introduces the first clause. The second stands on its own."
+        "explanation": "Although comes before a subject and a verb. We don’t need but, and however can’t join two sentences like this."
       },
       {
         "prompt": "The message fits the display. ___, it leaves out a walking direction.",
@@ -233,18 +233,18 @@
           "Despite"
         ],
         "answer": 1,
-        "explanation": "However starts a separate sentence that contrasts with the previous one."
+        "explanation": "However begins a new sentence, and a comma follows it."
       },
       {
-        "prompt": "Which version sets two matching outcomes against each other?",
+        "prompt": "You want to compare the stops of two buses, the 16 and the 61. Which sentence is correct?",
         "options": [
           "Despite the 16 boards on River Street, whereas the 61 boards on King Street.",
           "The 16 on River Street, although the 61 on King Street.",
-          "The 16 boarded on River Street, whereas the 61 will board on King Street at the same time each Friday.",
+          "The 16 boards on River Street, whereas the 61 boarding on King Street.",
           "The 16 boards on River Street, whereas the 61 boards on King Street."
         ],
         "answer": 3,
-        "explanation": "The parallel clauses are complete and share a present schedule frame."
+        "explanation": "Both parts have a subject and the same verb form, and whereas compares them."
       },
       {
         "prompt": "___ having the correct route number, one rider missed its significance.",
@@ -255,7 +255,7 @@
           "Even though"
         ],
         "answer": 1,
-        "explanation": "Despite can take the -ing phrase and connects it with a contrasting outcome."
+        "explanation": "Having is an -ing form, so we need despite."
       },
       {
         "prompt": "Both phrases initially seemed clear. ___ neither prompted everybody to look up unasked.",
@@ -266,10 +266,10 @@
           "In spite"
         ],
         "answer": 0,
-        "explanation": "Yet links the contrast as a coordinating conjunction at the start of the second sentence."
+        "explanation": "Yet can begin a sentence and means but. The other words can’t stand here before a complete sentence."
       }
     ],
-    "transfer": "Write a five-sentence evaluation of the results. Use although for an apparent success with a limitation, whereas for two rider behaviors, and despite for a contrast about the viewing conditions. Read it aloud and repair any clause that is left unfinished."
+    "transfer": "Write five sentences about a sign or a message that you’ve seen in the street. Say what works well and what doesn’t. Use although, despite, whereas and however. Then check what comes after each of them: a noun, or a subject and a verb?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "A transport operations lead and the person who drafted the first trial message",
     "first": "Give a 2–3 minute briefing. Recommend a display message within 46 characters. State the one result that supports your recommendation and the two reasons the trial cannot settle the issue. Then demonstrate a neutral question.",
     "change": "The display now has room for 36 characters. No poster will be ready for the first hour.",
-    "second": "Record a second 2-minute take. Prioritize which information must stay, explain how staff could fill any gaps, and describe a check for both riders who read and riders who never look up.",
+    "second": "Record a second 2-minute take. Prioritise which information must stay, explain how staff could fill any gaps, and describe a check for both riders who read and riders who never look up. Listen again and check two things: does your message fit into 46 characters, and what happens to a rider who never looks up?",
     "checklist": [
       "Read each proposed message aloud",
       "Keep both routes straight",

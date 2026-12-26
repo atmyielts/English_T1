@@ -25,10 +25,10 @@
   ],
   "reading": [
     {
-      "prompt": "1. What does the network especially want to learn?",
+      "prompt": "What does the network especially want to learn?",
       "options": [
         "Whether the applicant knows every room already",
-        "Whether the applicant wrote a reference alone",
+        "How many of the visitors’ questions the applicant can answer from memory",
         "How the applicant handles a question they cannot answer immediately",
         "How many visitor questions the fair expects"
       ],
@@ -36,18 +36,18 @@
       "explanation": "The request explicitly asks about how people respond to uncertainty."
     },
     {
-      "prompt": "1. What should a reference say about an attached document?",
+      "prompt": "According to the request, what should a reference say about an attached document?",
       "options": [
-        "Only how many pages it contains",
         "Who wrote it and whether the writer saw the applicant use it",
+        "Only how many pages it contains",
         "Which person manages the fair",
         "Whether the organiser sent a copy"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The writer should identify authorship and use as separate matters."
     },
     {
-      "prompt": "1. How can the organiser respond to an area the writer cannot assess?",
+      "prompt": "How can the organiser respond to an area the writer cannot assess?",
       "options": [
         "Delete the whole reference.",
         "Give a position immediately.",
@@ -58,10 +58,10 @@
       "explanation": "The request presents a practice session as a next check."
     },
     {
-      "prompt": "2. What did the team leader observe firsthand?",
+      "prompt": "What did the team leader observe firsthand?",
       "options": [
         "Soraya wrote every question on the new sheet.",
-        "She settled a disagreement about admission.",
+        "Soraya settled a disagreement about who could enter a room.",
         "She designed every field on the final page.",
         "Soraya checked the timetable before giving information."
       ],
@@ -69,22 +69,22 @@
       "explanation": "The first night supplies a direct observation about the timetable."
     },
     {
-      "prompt": "2. What can the leader say about the page?",
+      "prompt": "What can the team leader say about the page of questions?",
       "options": [
-        "Soraya prepared the page alone on the first night.",
+        "Soraya prepared the whole page alone on the second evening.",
         "Staff refused to use it when it was finished.",
-        "The finished page was useful, but authorship of its layout is uncertain.",
+        "It was useful, but it is not clear who planned its layout.",
         "A visitor wrote the staff names at the top."
       ],
       "answer": 2,
       "explanation": "The notes explain both the practical value and the limits of observation."
     },
     {
-      "prompt": "2. Why is the example about disagreement incomplete?",
+      "prompt": "Why can the team leader not comment on how Soraya handles a disagreement?",
       "options": [
-        "The question sheet left out two dates.",
-        "The advice fair has no entrance.",
-        "Soraya did not relay a timetable question.",
+        "Soraya always worked at a different desk.",
+        "The visitors at the evenings never disagreed.",
+        "Another reference already describes this.",
         "The leader did not see her manage one."
       ],
       "answer": 3,
@@ -93,9 +93,9 @@
   ],
   "listening": [
     {
-      "prompt": "1. What did the team leader see Soraya do?",
+      "prompt": "What did the team leader see Soraya do?",
       "options": [
-        "Give the visitor a confirmed appointment time.",
+        "Give the visitor the right appointment time from the timetable.",
         "Call the visitor from the second desk.",
         "Ask the visitor to wait while she checked the schedule.",
         "Write a new timetable during the visit."
@@ -104,7 +104,7 @@
       "explanation": "The witnessed action was a check before giving a reply."
     },
     {
-      "prompt": "1. What part of the final result remains unknown?",
+      "prompt": "What part of the final result remains unknown?",
       "options": [
         "Whether the promised call gave the correct time",
         "Whether the visitor ever approached the desk",
@@ -115,29 +115,29 @@
       "explanation": "The leader heard a promise but did not hear the call."
     },
     {
-      "prompt": "1. Why suggest a practice session for a fresh question?",
+      "prompt": "Why does the team leader suggest a practice session?",
       "options": [
         "The new fair has no need for written records.",
+        "The staff did not find the shared sheet useful on either of the two evenings.",
         "The shared sheet cannot show exactly how she takes a question herself.",
-        "The recorded sheet was not useful to staff.",
-        "The visitor spoke to the wrong person."
+        "The leader has never seen Soraya talk to a visitor."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The finished group document does not reveal an individual process."
     },
     {
-      "prompt": "2. Why change independently prepared to helped prepare?",
+      "prompt": "Why does the reviewer want “helped prepare” instead of “independently prepared”?",
       "options": [
         "The evidence supports participation in shared work.",
         "The reference needs a more complicated verb.",
-        "Nobody knows whether the page exists.",
+        "The first phrase sounds too formal for a short reference.",
         "Soraya had no involvement in the page."
       ],
       "answer": 0,
       "explanation": "The reviewer distinguishes adding to an existing record from creating it alone."
     },
     {
-      "prompt": "2. What does the first-night example demonstrate?",
+      "prompt": "What does the first-night example demonstrate?",
       "options": [
         "Knowing the correct timetable without help",
         "Checking with someone before giving a definite time",
@@ -148,7 +148,7 @@
       "explanation": "The reviewer keeps the example for its narrow observable strength."
     },
     {
-      "prompt": "2. How should the reference handle a tense conversation?",
+      "prompt": "How should the reference handle a tense conversation?",
       "options": [
         "Describe it as a strength already proved.",
         "Leave it out and imply all tasks are similar.",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Reported speech and careful source attribution",
-    "explanation": "Use said that and told me that for past accounts. Use according to with a person or record. Add a reporting phrase when you need to preserve who claims something. Use a plain past verb when you directly describe something you saw.",
+    "focus": "Who says so? said, told me, according to, I saw",
+    "explanation": "“She said that she had written the notes.” I heard it from her. I didn’t see it.\n“I saw her write the notes.” I was there.\n“According to the timetable, she worked on Monday.” The timetable is where I got it from.\n\nSay and tell: “She said that …” but “She told me that …” After told, we need the person.\n\nWhen you report something that happened even earlier, use had: “She said she had finished.”\n\nUsual mistakes: “She told that …”, “She said me …” and “according to she”. Say according to her.\n\nBe careful with praise, too. “She helped with the plan” and “She made the plan” aren’t the same thing.",
     "examples": [
       {
         "before": "Soraya told that she added questions.",
         "after": "Soraya said that she added questions.",
-        "why": "Told needs a person as its object."
+        "why": "After told we need a person: told me. If you don’t want to name one, use said."
       },
       {
         "before": "According to she, the page was shared.",
         "after": "According to Soraya, the page was shared.",
-        "why": "Use a name or a suitable object form after to."
+        "why": "After to we can’t use she. Use the name, or her."
       },
       {
         "before": "I saw that she had produced all the notes, because she said she added some.",
         "after": "She told me she had added some notes.",
-        "why": "The revised sentence attributes only the limited claim to the correct speaker."
+        "why": "The writer didn’t see it, so I saw is wrong. The new sentence says who told us, and only what she told us."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "told"
         ],
         "answer": 3,
-        "explanation": "Told takes the person me before the that clause."
+        "explanation": "After told comes the person: told me."
       },
       {
         "prompt": "_____ the notes, two people used the page.",
@@ -200,7 +200,7 @@
           "Reported by it"
         ],
         "answer": 1,
-        "explanation": "Use according to before a record."
+        "explanation": "According to comes before the person or the thing that gives the information."
       },
       {
         "prompt": "Soraya said she _____ a few questions before handing over the page.",
@@ -211,10 +211,10 @@
           "had adds"
         ],
         "answer": 1,
-        "explanation": "The past perfect can show action before the handover."
+        "explanation": "She added the questions first and gave the page away later, so we use had added."
       },
       {
-        "prompt": "Which line attributes the claim rather than certifying it?",
+        "prompt": "You didn’t see who added the notes. You only heard it from the applicant. Which sentence is honest?",
         "options": [
           "The applicant added all the notes.",
           "I confirmed she wrote the sheet independently.",
@@ -222,10 +222,10 @@
           "The applicant said she added the last three notes."
         ],
         "answer": 3,
-        "explanation": "The first explicitly reports what she said."
+        "explanation": "The applicant said tells the reader where the information comes from."
       },
       {
-        "prompt": "Which gives direct observation in a plain past verb?",
+        "prompt": "In a reference, you want to write about something you saw yourself. Which sentence does this?",
         "options": [
           "I watched her check the schedule.",
           "She might have written the sheet.",
@@ -233,7 +233,7 @@
           "We believe she can help anyone."
         ],
         "answer": 0,
-        "explanation": "Watched names what the referee directly observed."
+        "explanation": "I watched her says that the writer was there and saw it."
       },
       {
         "prompt": "He told _____ the note was shared.",
@@ -244,10 +244,10 @@
           "ours"
         ],
         "answer": 1,
-        "explanation": "The reporting verb uses an object pronoun."
+        "explanation": "After told we use us, not we."
       },
       {
-        "prompt": "Which line reports a yes/no question in standard order?",
+        "prompt": "“Have you seen the call?” she asked. Which report is correct?",
         "options": [
           "She asked whether had we seen the call.",
           "She asked whether we had seen the call.",
@@ -255,10 +255,10 @@
           "She asked if saw we the call."
         ],
         "answer": 1,
-        "explanation": "A reported question uses whether and statement order."
+        "explanation": "After whether, the word order is normal: we had seen."
       },
       {
-        "prompt": "Which edit limits the claim to available evidence?",
+        "prompt": "You know only that she worked on the question sheet with other people. Which sentence says no more than that?",
         "options": [
           "She independently managed all recorded enquiries.",
           "She must have designed the whole form.",
@@ -266,10 +266,10 @@
           "She helped prepare a shared question sheet."
         ],
         "answer": 3,
-        "explanation": "Helped prepare describes participation without inferring sole authorship."
+        "explanation": "Helped and shared show that she wasn’t alone. The other sentences say more than you know."
       }
     ],
-    "transfer": "Label the source of eight claims in a draft reference. Read a selection aloud, then rewrite two so another person can tell which facts were directly observed."
+    "transfer": "Write eight sentences about a person whom you know well. After each one, write how you know it: I saw it, he told me, or somebody else told me. Choose two sentences and rewrite them so that the reader can hear the difference."
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "An organiser who has asked for a quick reference",
     "first": "Give a three-minute verbal reference that names two things the leader knows and one they cannot assess. Model one question to ask the applicant later.",
     "change": "A colleague remembers Soraya answering the visitor but cannot find the call record.",
-    "second": "Record a reply that includes the colleague's recollection with clear attribution, and keeps the question open.",
+    "second": "Record a reply that includes the colleague's recollection with clear attribution, and keeps the question open. Listen again and check two things: can you hear who said what, and did you promise anything that you don’t know?",
     "checklist": [
       "Uses observed and reported evidence separately",
       "Offers a concrete next check",
