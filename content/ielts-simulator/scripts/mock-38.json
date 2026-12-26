@@ -1,0 +1,325 @@
+{
+ "mock": "38",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Riverside Leisure Centre. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to enquire about private swimming lessons for an adult beginner."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Riverside Leisure Centre. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to enquire about private swimming lessons for an adult beginner."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Mark. And could you give me your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me just note that down. Great. And what's your address, Mark?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm currently living at 14 Dunstan Road."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Is that D-U-N-S-T-A-N?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's right. It's just past the library."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. And what is your postcode?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's PL4 8XT. Oh, sorry, actually I just moved last week. It's PL4 9XT. I'm still getting used to it."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Not to worry, I've updated that. Now, you mentioned you're a beginner. Do you have any specific goals for the lessons?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I can float okay, and I'm not afraid of the water, but I really struggle with my breathing. I'd like to focus on that if possible."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's very common, and our instructors are well trained to help you build confidence with that."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We have a few instructors who specialise in adult beginners. David is excellent, but he's fully booked. So I'd recommend Elena. She has a lot of experience."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Elena sounds perfect. Let's go with her. I've heard good things about the instructors here."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. For beginners, we suggest starting with a 30-minute lesson. We offer 45-minute and hour-long sessions, but they can be tiring at first."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yeah, an hour would definitely be too much for me right now. Let's stick to the 30 minutes to start with."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay. When would you like to come in? Elena works on Tuesdays and Thursdays in the evenings."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Tuesday is no good for me because I work late, so put me down for Thursday. Around 6 p.m. would be ideal."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thursday at 6 p.m. is available. Let's talk about the cost. A single private lesson is £25. If you book a block of five, it's £22 per lesson."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I think I'll just pay for one initially to see how it goes, so I'll pay the £25 for now. I can always buy a block later."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's fine. Just a quick note on pool rules. We provide floats, but you will need to bring your own towel. We don't hire those out anymore."
+   },
+   {
+    "speaker": "Customer",
+    "text": "No problem, I always pack one in my gym bag anyway. Do I need to wear a swimming cap?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Only if your hair is past your shoulders. Finally, to keep track of your improvement, we do a formal progress check every four weeks."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds very thorough. I'm really looking forward to getting started next week. Thanks for your help."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Head Lifeguard",
+    "text": "Welcome everyone to the seasonal lifeguard training briefing for Silver Lake Beach. I'm glad to see so many returning faces, as well as our new recruits. First, let's talk about the rescue equipment. We've upgraded some of our gear this year. You'll notice the new rescue boards stacked by the main shed. In the past, we used heavy plastic boards, but the new ones are constructed entirely from foam, making them much lighter and easier to maneuver in the surf. Next, regarding first aid supplies. We have a comprehensive medical kit. Previously, we kept this in the observation tower, but it gets far too hot up there during the day. So, you must now store the medical kit in the cabin, where it's climate-controlled. Now, let's review our emergency signals. It's vital that everyone reacts instantly to whistle commands. A series of short blasts means you need assistance from another lifeguard. However, if you blow one long, continuous blast, that signals everyone to evacuate the water immediately. Make sure you don't confuse the two. We also use a flag system to communicate with the public. A yellow flag indicates strong currents, so swimmers should be cautious. But if we receive reports of poor water quality, perhaps due to algae, you need to raise the red flag to close the beach entirely. Finally, for the morning equipment checks. Obviously, you'll look for any hazards on the beach. But one specific thing we've had issues with lately is vandalism of our warning notices. So, if you notice any damaged nets—sorry, I mean damaged signs—you must report them immediately so maintenance can replace them before the crowds arrive. The safety nets are checked by the boat crew, not us."
+   },
+   {
+    "speaker": "Head Lifeguard",
+    "text": "Moving on to administrative duties and fitness. Let's discuss accident reports. If you treat an injury, you must fill out a report form. We used to require these within an hour of the incident, but now you can just submit them at the end of your shift. A witness statement is helpful but not mandatory. What is absolutely required, however, is that you complete the form using a black pen. All reports are scanned digitally into our system, and other colors just don't show up clearly. Regarding physical conditioning, the standard five-hundred-metre swim is still a basic requirement. We considered introducing a monthly running test on the sand, but decided against it. Instead, the new requirement for this season is a weekly rescue simulation. You'll practice pulling a simulated victim from the water every Tuesday. Now, concerning first-response duties. You'll deal with a lot of minor injuries, mostly scrapes. If someone has a minor cut, don't send them all the way to the main office. Treat it right there using your personal pack. The main office is strictly for severe emergencies requiring a senior medical officer. When you arrive for morning setup, the maintenance crew will have already swept the sand for glass, so you don't need to worry about that. Your absolute priority is to check the radio batteries. Without communication, the whole system fails. Arranging the sun loungers can wait until after the radios are confirmed working. Lastly, regarding marine wildlife. We occasionally get seals or large jellyfish near the swimming area. If you spot a marine animal, don't sound the alarm unless it's a confirmed shark, as it causes unnecessary panic. Also, phones aren't allowed on duty, so taking photos isn't an option. Just quietly inform the patrol captain, who will decide on the appropriate action. Alright, let's head down to the beach."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Hi Dr. Smith, thanks for meeting with us to discuss our sports science research project."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "No problem, Alice. It's good to see you and Ben. So, you're looking at water confidence in adults. Why this specific topic?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, originally, we thought about looking at children's swimming programs, since we both teach kids on weekends."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we realised there's already so much data on that. When we searched for adult water confidence, there was hardly anything published."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. A previous master's student did suggest looking at elite swimmers, but filling the gap in adult beginners felt more useful."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent rationale. And how are you planning to find your participants?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "For recruitment, I was initially planning to ask the university sports centre to email their members."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, they said they can't share mailing lists due to privacy rules. Instead, we could put flyers up at local swimming clubs?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, people at clubs are usually already confident in the water. Let's just run a targeted ad on social media to reach true beginners."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Good point, that should reach the right demographic much faster."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I agree. Now, how did you get on with the literature review?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "It was interesting. I expected to see really high numbers of adults who completely avoid the water."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, that wasn't too shocking to me. What really stood out was how deeply past trauma affects them psychologically, even decades later."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, I hadn't anticipated that emotional weight. The physical benefits of aquatic therapy were mentioned in the texts, but they were definitely secondary."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That psychological aspect is crucial. Let's look at your draft questionnaire. It's a good length, certainly not too long."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks. We tried really hard to avoid using technical jargon so it's accessible."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "The language is fine, but you're diving into very sensitive territory too quickly. It feels a bit intrusive for a first contact."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, you mean it asks overly personal questions right away? We should definitely soften that introduction."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Yes, build trust first. Also, where are you planning to hold the follow-up interviews?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We thought about doing them at the poolside, to keep participants in the context of the study."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That might be too noisy. A quiet room on campus is standard practice, but given the anxiety some participants might feel, holding them online via video call from their own homes might make them more comfortable."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Online? That makes a lot of sense. Let's do that instead of making them travel."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Now, let's look at the specific interview questions you've drafted."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Great. We were a bit unsure about the first one, regarding their childhood experiences with water."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It's a valid topic, but the way it's currently written is a bit blunt."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Should we just remove it completely then?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "No, keep the topic, but you need to change the wording so it sounds less intimidating."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, we'll rephrase that. What about the next one, asking about their current swimming ability?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Well, you've got a very similar question later on about their specific technical skills. You don't really need both of them."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So, we should combine it with that later question to save time?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Exactly, merge them together. Now, for the question on their motivation to learn..."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We thought that was straightforward. People usually want to get fit or go on holiday."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "True, but those answers are too vague. You need to ask for an example of a specific situation where they felt they needed to swim."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, that will give us much richer data."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I'm a bit worried about the question on fear triggers. It might upset some of the more anxious participants."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It might indeed. You shouldn't force anyone to answer it if they're visibly uncomfortable during the interview."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Good point. We'll add a note making it optional for them to answer."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Finally, we have the question about their support systems, like friends or family who encourage them."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It's a great question, but having it right at the start breaks the flow of the interview."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Should we put it after the section on physical challenges?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Actually, it leaves the participant on a really positive note, so I'd suggest you move it to the end."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's a great idea. Thanks for all the feedback, Dr. Smith."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to look at the physiology of breathing, specifically how our respiratory system adapts when we engage in physical exercise. It's a fascinating topic because breathing is something we do automatically, yet it undergoes profound changes the moment we transition from resting to moving.\n\nFirst, let's briefly review the basic respiratory mechanics. When you take a breath in at rest, the main muscle doing the heavy lifting is the diaphragm, a dome-shaped sheet of muscle sitting just below your lungs. But it certainly doesn't work alone. While many people assume the abdominal muscles are the primary assistants here, inhalation actually relies heavily on the intercostal muscles—that is, the muscles surrounding the rib cage. So, as the diaphragm pulls down, the rib cage expands outward, creating a vacuum that pulls air into the lungs. Once that air is drawn in, it travels down the trachea, through the bronchi, and eventually reaches millions of tiny, balloon-like structures called alveoli. This is where the crucial process of gas exchange happens. Oxygen crosses the incredibly thin membranes of these sacs to pass directly into the bloodstream. From there, it's pumped to the heart and distributed to the rest of the body.\n\nMoving on to what happens when we actually start exercising. The immediate responses of the body are quite dramatic. Your muscles are working significantly harder, which means they demand a lot more oxygen. But equally importantly, they are producing metabolic byproducts. The respiratory system has to work overtime to get rid of the carbon dioxide that builds up in the active tissues. Now, you'll often hear athletes talking about lactic acid, and while that does accumulate, it's actually the rising levels of carbon dioxide that primarily trigger your lungs to work harder.\n\nInterestingly, if you monitor a runner on a starting block, you'll notice their breathing rate actually spikes a few seconds before the starting gun even fires. You might logically think this early increase is due to their physical warm-up routine, but physiological studies show it is driven purely by anticipation of the physical effort. The brain sends preemptive signals to the respiratory center, preparing the body for the work ahead.\n\nOnce you're actually moving, how does the body know exactly how much to increase the depth and rate of breathing? Well, the brain doesn't just guess. Instead, it relies on tiny sensors located in the major arteries, specifically the carotid arteries in your neck and the aorta. These constantly monitor the chemical makeup of your blood. If they detect a drop in pH or a rise in carbon dioxide, they instantly signal the brain to increase ventilation.\n\nDuring particularly intense or prolonged workouts, especially running, you might feel incredibly breathless during the first ten minutes, as if you simply can't go on. But if you manage to push through that discomfort, you often experience a sudden sense of relief where breathing suddenly becomes much easier and more rhythmic. Physiologists and athletes alike refer to this transition as a second wind. It's a well-documented phenomenon where the body finally balances oxygen supply and demand, effectively overcoming the initial oxygen debt that made you feel so terrible at the start.\n\nFinally, let's examine the long-term training adaptations. What happens to your respiratory system if you exercise regularly over months or years? Well, just like your biceps or quadriceps, your respiratory muscles get stronger with consistent use. This increased strength is absolutely crucial because it helps to push back the point of fatigue during prolonged activity. When your breathing muscles get tired, your body actually steals blood flow away from your legs to keep your diaphragm working, which slows you down. So, stronger breathing muscles mean you can run or cycle for longer.\n\nFurthermore, elite athletes don't necessarily breathe faster than novices at maximum effort, but they are much more efficient. Specifically, they develop a remarkable capability for oxygen extraction. In other words, they pull a significantly higher percentage of oxygen out of every single breath they take compared to an untrained person. Their cellular machinery simply becomes better at grabbing the oxygen as it flows past.\n\nHowever, there is a very common misconception about what endurance training can actually change physically. Many people believe that years of aerobic exercise will physically expand their lungs. But surprisingly, while your heart muscle definitely gets larger and stronger with training, your actual lung volume remains exactly the same. It is determined entirely by your genetics, your age, and your physical height, not by your fitness level.\n\nLooking ahead to the future of sports science, current research is moving beyond just measuring these physiological changes during activity. Researchers are now investigating how conscious control of breathing patterns might be utilized post-exercise. Specifically, they are looking at how specific rhythms might speed up recovery after intense training sessions, helping to clear waste products and lower heart rates faster, rather than just focusing on breathing for performance during the event itself. This could revolutionize how athletes cool down."
+   }
+  ]
+ }
+}

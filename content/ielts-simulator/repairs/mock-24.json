@@ -1,0 +1,119 @@
+{
+ "mock": "24",
+ "repairs": [
+  {
+   "unit": "ffe24790-5474-52f6-a7f0-1c80755ba9ad",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "strong glue"
+   ],
+   "reason": "The recording's exact words."
+  },
+  {
+   "unit": "passage-1",
+   "q": "3",
+   "op": "replace_text",
+   "old": "adopted by the automotive sector was refined in these bustling bicycle factories.",
+   "new": "adopted by the automotive sector was not invented by bicycle makers, although it was refined in these bustling bicycle factories.",
+   "reason": "Makes FALSE clearly right."
+  },
+  {
+   "unit": "66d867b0-9982-540f-b929-c1d91e21a28c",
+   "q": "7",
+   "op": "replace_text",
+   "old": "was developed within bicycle factories",
+   "new": "was refined within bicycle factories",
+   "reason": "Agrees with the corrected passage."
+  },
+  {
+   "unit": "f47bf89d-efe4-5158-a106-5d4369c7b26c",
+   "q": "10",
+   "op": "replace_text",
+   "old": "was developed in bicycle factories",
+   "new": "was refined in bicycle factories",
+   "reason": "Agrees with the corrected passage."
+  },
+  {
+   "unit": "f47bf89d-efe4-5158-a106-5d4369c7b26c",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "assembly line"
+   ],
+   "reason": "The usual answer within the limit."
+  },
+  {
+   "unit": "passage-1",
+   "q": "8",
+   "op": "replace_text",
+   "old": "Some early figures in the car industry, including Henry Ford, began as bicycle mechanics, applying",
+   "new": "Some early figures in the car industry had a background in bicycles, applying",
+   "reason": "Henry Ford did not begin as a bicycle mechanic."
+  },
+  {
+   "unit": "passage-1",
+   "q": "6",
+   "op": "replace_text",
+   "old": "two wheels of the same size",
+   "new": "two wheels of similar size",
+   "reason": "The 1885 Rover's wheels were not exactly equal."
+  },
+  {
+   "unit": "66d867b0-9982-540f-b929-c1d91e21a28c",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "fitness"
+   ],
+   "reason": "Completes 'a new focus on ___'."
+  },
+  {
+   "unit": "f47bf89d-efe4-5158-a106-5d4369c7b26c",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "oil crisis",
+    "the oil crisis"
+   ],
+   "reason": "The question already gives 1973."
+  },
+  {
+   "unit": "e8835f76-fa4f-5ced-897b-03e82438159b",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "root-to-stem",
+    "nose-to-tail"
+   ],
+   "reason": "The passage gives these names for the same approach."
+  },
+  {
+   "unit": "e8835f76-fa4f-5ced-897b-03e82438159b",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "culture"
+   ],
+   "reason": "Completes 'a positive ___'."
+  },
+  {
+   "unit": "f47bf89d-efe4-5158-a106-5d4369c7b26c",
+   "q": "10",
+   "op": "replace_text",
+   "old": "10. What manufacturing process, later adopted by car makers, was refined in bicycle factories? {{10}}",
+   "new": "10. Which bicycle components were refined to make rotation smoother? {{10}}",
+   "reason": "The old question repeated question 7."
+  },
+  {
+   "unit": "f47bf89d-efe4-5158-a106-5d4369c7b26c",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "ball bearings",
+    "bearings"
+   ],
+   "reason": "Answer to the new question."
+  }
+ ]
+}

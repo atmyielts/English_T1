@@ -1,0 +1,321 @@
+{
+ "mock": "02",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Appliance Repairs. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling because my refrigerator has broken down, and I need to book a repair as soon as possible."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Appliance Repairs. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling because my refrigerator has broken down, and I need to book a repair as soon as possible."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Mark. And could you give me your surname as well?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Boulton. Let me spell that for you. It's B-O-U-L-T-O-N."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "B-O-U-L-T-O-N. Great, I've got that. And what is your home address?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm currently living at 14 Bridge Road. That's in the north suburbs."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "14 Bridge Road. Okay. And could you tell me the postcode for that area?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, it's PA12 7QG. I always get the last two letters mixed up, but yes, 7QG."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me just note that down... PA12 7QG. Now, about the refrigerator itself. Do you happen to know the make and model?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I initially thought it was the Eco model, but looking at the front panel right now, it's actually the Classic."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, the Classic. I'll put that in the system."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "So, what exactly seems to be the problem with the refrigerator? Is it not cooling properly?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "The main fridge section is fine, but there's a huge amount of ice building up in the freezer. I've tried defrosting it, but it just comes back."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I see, that's quite a common issue. Is the appliance still under warranty? Do you know exactly when you bought it?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Let me check my receipt. I originally thought it was in July, but the receipt says the 12th of August. So it should be covered."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "12th of August. Yes, it's covered for parts, but there is a standard call-out fee for the engineer's visit."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, right. How much is that? My friend paid sixty pounds for a repair recently, so I was expecting something similar."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Our standard fee is usually fifty pounds, but since you're located in the north suburbs, it's actually 45 pounds for that specific zone."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's a relief. When can you send someone out to take a look at it?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let's look at the schedule. We have an available slot on Wednesday afternoon if that works for you."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Wednesday is no good for me, I'm at work all day. Put me down for Thursday instead, as I'm working from home then."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thursday it is. Would you prefer a morning or an afternoon appointment for the engineer?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Morning, please. The earlier the better, so I can get it sorted before my meetings."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We can do 9.30 or 11.00. Which of those would you prefer?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Let's go with 9.30. That gives me plenty of time."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. Just one more thing, based on the ice issue, the engineer might need to replace the water filter. If it's not that, it could be the thermostat, but he'll check the filter first."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, that sounds good. Thanks for all your help getting this booked."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Facility Manager",
+    "text": "Welcome everyone to the Riverside Sports Centre. I'm glad to see so many new members here for the orientation. Let's start with arriving at the centre. When you come in, you'll need to check in at the reception desk. We used to ask everyone to bring a photo ID, but we've upgraded our system. Now, you just need to scan your membership card at the turnstiles. If you've booked a court, you don't need to show your booking confirmation either, the system already knows. Next, regarding fitness classes. They are very popular. You can book these through our mobile app. Previously, members could book up to seven days in advance, but to make it fairer for everyone, we've recently changed this to three days. So keep that in mind. Now, about the changing rooms. We have separate male and female facilities, and also family changing rooms. A quick note on the family ones: they are specifically reserved for parents or guardians with children under eight. Older children should use the main changing areas. If you want to play tennis but don't have your own gear, you can hire rackets. You might see the equipment desk near the courts, but they only handle maintenance now. You actually need to pick up and pay for your hired rackets at the main reception before you head to the courts. Finally, for the pool area, safety is our priority. We strongly recommend wearing a swimming cap, though it's not strictly enforced. However, the one rule everyone must follow is to shower before entering the water. We have signs up about no running, but hygiene is our absolute mandatory requirement."
+   },
+   {
+    "speaker": "Facility Manager",
+    "text": "Before we finish the tour, let's look at the schedule and some specific facility rules. For our early birds, the Yoga Class starts at 6:30 AM in Studio 1. We do provide mats, but for hygiene reasons, we ask that you bring your own towel to place over it. You won't be allowed in without one. Moving on to the Swimming Pool, it's open from 6:00 AM on weekdays. On weekends, it opens a bit later at 8:00 AM and closes at 7:00 PM, which is earlier than the weekday closing time of 10:00 PM. During the weekend hours, it's lane swimming only. If you're interested in the Spin Studio, classes run throughout the day. Please note that the pedals on our new bikes require specialized cycling shoes. You can't just wear standard trainers. Also, make sure you arrive ten minutes early to set up your bike. For those wanting to use the Weights Room, you cannot just walk in and start lifting. An induction session is mandatory for all new members to ensure you know how to use the machines safely. You can book this session at the kiosk located just outside the gym doors. Don't ask at reception, as they can't book it for you. Lastly, our Cafe is a great place to relax. It's open all day, but if you want a full meal, please note it only serves hot food until 8:30 PM. After that, it's just drinks and cold snacks until closing. And remember, your membership card gets you a ten percent discount there."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "So, we need to finalize our case study on supermarket customer loyalty. I'm glad we settled on FreshMart."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Me too. Originally, I thought we should look at MegaStore because of their sheer size."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yeah, but everyone researches them. FreshMart is much more interesting right now."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. They completely overhauled their reward system last month. That gives us a perfect 'before and after' scenario to analyze."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. Now, looking at the literature review, I expected to find endless studies on how price discounts drive loyalty."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I assumed the same. But actually, most recent papers argue that financial incentives only work short-term."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, the real driver is how emotionally connected the customer feels to the brand values. That was quite a revelation."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Hello you two. How is the loyalty project shaping up? I had a look at your draft survey questions."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, hi Dr. Aris. We were just discussing that. Do you think the questionnaire is too lengthy?"
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "The length is actually fine. My concern is who will actually fill it out."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "What do you mean? We plan to hand them out right at the checkout."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Exactly. That means you're only capturing people who already shop there regularly. You're missing the occasional visitors entirely, which skews your data."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Ah, right. It's biased. So, should we conduct exit interviews instead to catch everyone?"
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Interviews take too much time. Have you considered asking the store manager for anonymized transaction records?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "You mean the till receipts? That would give us objective behavioral data across all customer types, rather than just opinions."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Precisely. It's much more reliable."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That's a brilliant idea. We'll scrap the survey and request the transaction data instead."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But wait, if we get thousands of receipts, won't the sheer volume of data be overwhelming to process?"
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "The software can handle the volume easily. Your real headache will be grouping the thousands of individual items into meaningful categories."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Like separating 'essentials' from 'luxury' goods?"
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Exactly. You'll need a solid coding framework for that."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, we'll start building a categorization spreadsheet then."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, let's plan the data analysis section. We need to identify the primary loyalty driver for different demographic groups."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Let's start with young professionals. I assumed they'd care most about exclusive premium brands."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I looked at some preliminary data on that. It turns out they aren't that bothered about brands."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Really? What is it then that keeps them coming back?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "They just want to get in and out quickly. The self-service tills and efficient store navigation are what keep them loyal."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, so we'll highlight the speed of checkout for them. What about large families? They buy in bulk, so maybe store layout matters to them too?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, with the rising cost of living, the data shows they are highly responsive to targeted digital coupons."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So, if the app gives them offers on their regular purchases, they stay loyal? Personalized discounts it is."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Now, retirees. You'd think they'd want discounts too, being on fixed incomes."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "True, but the research highlights something else entirely. They tend to visit during quieter hours and really value a chat with the cashiers."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "If the employees are friendly, they won't go anywhere else. Right, so staff interaction is the key metric there."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "What about university students? They are notoriously disloyal, just chasing the cheapest deals."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, our case study shows a weird trend. They are surprisingly loyal to FreshMart's own-label budget range."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Because they can't get those specific cheap products anywhere else? I see, so it's the exclusive brands that hook them, just at the budget end of the scale."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. Finally, we have high-income shoppers. They aren't price-sensitive at all, but they care deeply about where the food comes from."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So they stay loyal to FreshMart because of its strong commitment to fair-trade and local farmers? Perfect, we'll link them to ethical sourcing."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I think we have a really solid analytical plan now. Let's draft the methodology chapter next."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine a pivotal development in human history: the invention of the printing press and its profound influence on education and public communication. To understand the magnitude of this shift, we first need to look at early book production. Before the mid-fifteenth century, texts in Europe were reproduced entirely by hand. This was a painstaking process, usually undertaken by monks. Now, you might assume the main drawback of this method was simply the time it took to produce a single volume. While that was certainly an issue, the most significant problem was that as scribes grew tired, errors inevitably crept into the texts. Every copy of a book was slightly different from the last. Furthermore, the materials used were highly restrictive. Paper had not yet become widely available in Europe. Instead, scribes wrote on vellum. While some ancient cultures relied on plant-based papyrus, medieval European manuscripts were almost exclusively written on prepared animal skin, which was incredibly expensive and limited the number of books that could physically be produced. Moving on to the printing revolution itself. In the 1440s, Johannes Gutenberg introduced the mechanical movable-type printing press to Europe. Many people focus on the mechanical press itself, which was actually just an adaptation of a traditional agricultural wine press. However, his truly revolutionary breakthrough was chemical. Gutenberg developed a completely new, oil-based ink that would stick to his metal type without smudging, unlike the water-based alternatives used previously. This allowed for crisp, clear reproduction of letters. Once the technology was perfected, the question was what to print. While we might think of the printing press as a catalyst for scientific discovery, the very first mass-produced items were not academic treatises or philosophical works. The initial focus was overwhelmingly on religious texts, most famously the Gutenberg Bible, because this was where the guaranteed financial market lay. Now, let's consider the effects on education, which were absolutely transformative. Before printing, university lectures literally consisted of a professor reading from the institution's single, precious copy of a book, while students took frantic notes. Because they couldn't take the text home, students had to rely almost entirely on their memory to succeed in their studies. The availability of printed books shifted the educational focus from rote learning to critical analysis, as students could finally consult the texts for themselves. This mass production of texts also highlighted a new problem: linguistic inconsistency. Because people were reading the same texts across different regions, the wild variations in spelling and grammar became obvious. This created a massive new market demand, leading to the widespread publication of dictionaries to standardize the language. Furthermore, the sheer volume of books being produced changed the physical landscape of educational institutions. Previously, a university's entire book collection might be kept in a single wooden chest. But as collections expanded rapidly, institutions were forced to construct dedicated libraries to organize and store these vast amounts of information safely. Finally, let's look at how printing affected public communication and society at large. The printing press didn't just produce heavy, expensive books for scholars. It also enabled the rapid spread of news and contemporary debate. This was largely achieved through the production of cheap, easily distributed pamphlets. These short, unbound booklets became the primary vehicle for political and social commentary, allowing ideas to spread at an unprecedented rate. The scientific community also benefited immensely, but not just from the text. When scientists made discoveries, they could now share them across borders. Crucially, the printing process allowed for the exact replication of illustrations. This meant that an anatomist in Italy and a physician in England could look at the precise same anatomical diagram, which was vital for the advancement of accurate scientific knowledge. Of course, this free flow of information alarmed those in power. Both the church and the state realized that controlling the spread of ideas was becoming impossible. While some governments attempted to control the printing industry by imposing heavy taxes on paper, the most common strategy they introduced was rigorous censorship, requiring official approval before anything could legally go to press. So, as we can see, the shift from manuscript to print..."
+   }
+  ]
+ }
+}

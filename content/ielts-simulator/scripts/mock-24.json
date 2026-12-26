@@ -1,0 +1,301 @@
+{
+ "mock": "24",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Apex Locksmiths. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to book someone to come and replace a front-door lock, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you set up an appointment for that. Could I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Arthur."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Arthur. Arthur has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Apex Locksmiths. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to book someone to come and replace a front-door lock, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you set up an appointment for that. Could I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Arthur."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Arthur. And what is your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Garnett. That's spelled G-A-R-N-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Sorry, did you say one T or two at the end?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Two T's."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, thank you. And what is the address we'll be visiting?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's 14 Marlowe Road. That's M-A-R-L-O-W-E."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Got it. And could I have your postcode, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's PE8 3RX. Oh, actually sorry, I just moved in. The new postcode is PE8 4RX."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "PE8 4RX. Okay, noted. Now, what type of lock do you need replacing?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, the front door is wooden and it currently has a basic cylinder lock, but my insurance company said I need to upgrade it to a mortice lock for better security."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "A mortice lock. Yes, that's definitely more secure for a wooden door."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, those locks come in different security ratings. We have standard, 1-star, or our maximum security 3-star rating."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I definitely want the highest level of protection, so put me down for the 3-star one, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent choice. The new lock comes with two keys as standard. Will you be needing any extra copies cut?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I will. I have three teenagers who all need their own, plus I want a spare for the cleaner. So I'll need four extra keys altogether."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Four extra keys. I'll add that to the work order. Now, let's look at appointment times. I have a locksmith available today at 1.15 or 2.30."
+   },
+   {
+    "speaker": "Customer",
+    "text": "1.15 is a bit of a rush because I'm working from the office this morning. Let's go with 2.30, as I'll definitely be home by then."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. Just to let you know about our pricing, the standard call-out charge is usually 60 pounds, but because your postcode is in our local zone, it's reduced to 45 pounds."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's good to hear. And how do I pay the locksmith? Do I need to have cash ready?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Our technicians don't carry change for safety reasons, so we ask that you pay by debit card once the job is finished."
+   },
+   {
+    "speaker": "Customer",
+    "text": "A debit card is fine. I can do that."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. Finally, we like to track our marketing. Did you find us through an online search?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "No, I didn't actually. My neighbour used your company last month to fix a broken window lock and highly recommended you."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's wonderful to hear. Well, the locksmith will see you later today, Arthur."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Coordinator",
+    "text": "Hello everyone, and welcome to the Oakville Repair Café orientation session. I'm Sarah, the lead coordinator, and I'm thrilled to see so many new faces today. Before we get into the specific roles, I want to give you a brief overview of how we operate. As you know, we moved into this larger community hall last year to accommodate more people. While we are always trying to recruit more volunteers to join our team, our primary objective for the next twelve months is to significantly reduce electronic waste in the local area. Too many appliances are thrown away when they just need a simple fix. Now, regarding how the public uses our service. We used to let people just turn up on the day, but the queues got completely out of hand. These days, visitors can go to our website to read about what we do, but to actually secure a repair slot, they must phone the centre in advance. Please remind your friends of this rule if they want to visit. Another common question is about spare parts. We do keep a small stock of basic screws and fuses here, which we provide for free. However, if a specific component is broken, like a blender motor or a special cable, visitors are required to bring their own replacement parts with them. We simply don't have the budget to buy them. Finally, a quick word on electrical safety. If you're volunteering at the electrical station, you don't need to pass a formal exam, and protective gloves are really only necessary for the woodworking team. But it is absolutely mandatory that every electrical item is checked by the head supervisor before it is plugged into the mains power. We cannot risk any accidents."
+   },
+   {
+    "speaker": "Coordinator",
+    "text": "Right, let's move on to the specific volunteer roles we need to fill today. If you look at the sign-up sheets, you'll see three main stations. First is the Receptionist role. This is vital for our workflow. You'll be greeting visitors, offering them tea or coffee, and crucially, updating the database with details of what items have been brought in. Some people think they need to update the website, but that's handled by our IT guy. For the receptionist position, you don't need any technical repair skills, but you must have a friendly attitude to make people feel welcome right from the start. Next, we have the General Fixers. This team handles mostly wooden items. They spend a lot of time repairing furniture like wobbly chairs, and also fixing broken toys that children bring in. We used to repair bicycles too, but they took up too much space in the hall. If you want to be a general fixer, we will provide all the consumables like glue, screws, and sandpaper, but you do need to bring your own tools from home, such as screwdrivers and hammers. Finally, we have the Clothing Repairers. This is always a very popular station. Our volunteers here do a lot of patching up holes, fixing tears, and replacing missing buttons on coats and shirts. We generally don't replace zippers because it just takes too long for a single session. For this role, we have plenty of sewing machines you can use, but you really should have good eyesight, because the needlework can be quite fine and detailed. So, those are the main roles. If you'd like to sign up, please come to the front..."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Hi Liam. Have you had a chance to review Dr. Aris's feedback on our product durability project?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, I just read his email. Originally, we thought about focusing entirely on planned obsolescence in electronics, right?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, actually, we changed it to consumer attitudes towards warranties before we submitted the proposal."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, right, I forgot. But anyway, Dr. Aris suggested we pivot instead to comparing repairable and disposable items directly."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, he did. I assumed he wanted us to do that because data on disposable goods is easier to find."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's what I thought at first, but he mentioned in his notes that a direct comparison highlights the environmental impact much more clearly."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, that makes sense. It gives us a stronger angle for the sustainability module."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. I started looking into the literature on disposable items yesterday. I expected to find that people buy them purely because they're cheap to produce."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Isn't that the main reason though?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, what surprised me was how often consumers actively prefer disposable options for hygiene reasons, especially personal care items."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Wow, I hadn't considered that. So, what product category should we focus on for our primary research?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, I was leaning towards smartphones or other small electronics, since they're notoriously hard to repair."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we realised earlier that technology changes so fast, it might skew our results. What about small kitchen appliances? They have clear repair dilemmas."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Good point. Let's go with kitchen appliances then."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Great. Now, for gathering our initial data, we need to decide on a method. We could just send out an online survey."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "A survey would be quick, but I don't think it'll give us the depth we need to understand people's motivations."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "You're right. We should probably run focus groups instead. That way we can show them the products and get their immediate reactions."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Perfect. I'll book a seminar room for next Thursday."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, so before we run the focus groups, we need to select the specific products we're going to use as examples, and identify the main design challenge for making each repairable."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Let's start with electric toothbrushes. The obvious issue is that they're completely sealed units."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. If a user opens it up to replace the battery, maintaining water resistance becomes a massive problem. Once broken, it's ruined."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, so that's the primary challenge there. What about standard desk lamps?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "They're pretty simple mechanically, but the issue is aesthetic. If you design a lamp with visible screws and clips for easy repair, it ruins the sleek look."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So preserving the visual appeal is the main hurdle. I agree. Now, hair dryers. They draw a lot of power and get hot."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Um, I was thinking the challenge is sourcing standardized parts, since every brand uses different internal motors."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, I think ensuring user safety is the bigger issue. If someone repairs a hair dryer incorrectly, the combination of high heat and electricity is a fire risk."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, you're absolutely right. Safety has to be the top priority there. What about smart watches?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, they're tiny, so keeping the product lightweight is tough if you add modular, repairable hardware components."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That's true, but isn't the bigger problem accommodating software updates? Even if you fix the hardware, the software often becomes obsolete."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Mm, good point. The hardware repair is useless if the software isn't supported. Let's list software."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Finally, blenders. They have powerful motors and very sharp blades."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I read a paper on this. The main issue manufacturers cite isn't the blades, it's actually the vibration causing modular parts to shake loose."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Wait, I don't think we have vibration on our list of standard challenges. Let's look at the criteria again."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, you're right. Looking at the standard manufacturing challenges... it's about the components. Because there are so many cheap variations, sourcing standardized parts is incredibly difficult for repair shops."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, that makes more sense. Standardized parts it is."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine a concept that profoundly shapes our modern consumer habits, often without us even realizing it. I'm talking about planned obsolescence, which is the deliberate designing of products with a limited useful life. We'll look at how this practice originated, the various ways it is implemented today, and finally, the severe environmental consequences it brings, along with some potential solutions. Let's start by looking back at the historical background. You might think planned obsolescence is a recent phenomenon, a byproduct of the digital age. But it actually dates back to the early twentieth century. One of the earliest documented cases occurred in the 1920s. A group of prominent electrical manufacturers formed a global cartel. While they publicly claimed to be standardizing products, their internal, hidden objective was to intentionally reduce the operational life of lightbulbs. They engineered them to burn out after a thousand hours, forcing consumers to buy replacements much more frequently. Following this, the automotive industry adopted similar strategies, though in a slightly different manner. In the mid-twentieth century, a prominent American car executive realized that mechanical reliability wasn't enough to sustain long-term sales. Rather than upgrading the engine or safety features, the company began introducing superficial, annual changes to a vehicle's design. By altering the tailfins or the shape of the headlights every year, older cars suddenly looked outdated, prompting owners to purchase the latest model. Interestingly, in its early days, planned obsolescence wasn't always viewed negatively. In fact, during the severe economic downturn of the 1930s, the period known as the Depression, some economists actually championed the idea. They argued that forcing people to buy goods repeatedly would stimulate factory production and create jobs, effectively pulling the country out of financial ruin. Moving on to the present day, the mechanisms of obsolescence have become far more sophisticated. Let's look at how manufacturers ensure we keep buying. The first method is technological or physical obsolescence. Have you ever tried to open up a modern smartphone or laptop to replace a dying battery? It's nearly impossible. That's because, instead of using easily removable screws, companies now predominantly assemble these devices using strong glue. This makes independent repair incredibly difficult and expensive, meaning it's often cheaper just to buy a brand new device. Then there is systemic obsolescence. This is particularly common in the tech industry. Your computer's hardware might be functioning perfectly well, but eventually, the manufacturer will stop providing updates for it. Soon, you find that your perfectly capable machine can no longer run the newest software. It's not broken, but it becomes virtually useless because it can't interact with modern programs or security protocols. Another powerful mechanism is psychological obsolescence. This relies entirely on marketing and consumer perception. Tech companies and fashion brands spend billions convincing us that last year's model is obsolete. People are driven to upgrade not because they actually need to, but simply to maintain their social status. Having the newest gadget or the latest trend becomes a symbol of success, making perfectly functional older items feel socially unacceptable. Now, let's turn to the most critical part of today's lecture: the environmental consequences of this relentless cycle of consumption, and what we can do about it. The most visible impact is the sheer volume of garbage we produce. The constant discarding of electronics leads to mountains of highly toxic e-waste. While some people assume this is safely recycled domestically, the reality is that a vast percentage of it is exported to developing nations, where it contaminates local soil and water supplies. Furthermore, manufacturing new products constantly doesn't just create waste; it depletes the earth at the very beginning of the supply chain. We are rapidly exhausting critical natural resources. While the media often focuses on the overuse of plastics, in the realm of electronics, it is the aggressive mining of metals that is causing the most severe ecological damage. These materials are finite, and their extraction destroys habitats and generates immense pollution. So, what are the solutions? How do we break this cycle? One significant movement gaining traction globally is the push for legislative change. Consumer advocates are lobbying governments to pass comprehensive repair laws. The idea is to legally mandate that companies provide spare parts, manuals, and diagnostic tools to the public, rather than monopolizing the repair process. Ultimately, though, we need a fundamental shift in our entire economic model. We currently operate on a linear system: we extract resources, make a product, use it briefly, and throw it away. To survive, we must transition to a circular economy. In this system, products are designed from the outset to be easily disassembled, so their components can be continuously fed back into the manufacturing process. By keeping materials in use for as long as possible, we can finally begin to reverse the damage caused by a century of planned obsolescence."
+   }
+  ]
+ }
+}

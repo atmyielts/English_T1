@@ -1,0 +1,381 @@
+{
+ "mock": "28",
+ "units": {
+  "8fa74785-fde1-5060-8ea4-1bcf59d5e7a4": {
+   "1": {
+    "why": "The caller gives this family name after his first name and spells it out, with two Ts at the end.",
+    "where": "It's Fawcett. I'll spell that for you"
+   },
+   "2": {
+    "why": "The assistant repeats the address back after him. The missing word is the street name, between the number and Road.",
+    "where": "It's 14 Riverside Road."
+   },
+   "3": {
+    "why": "He first gives a number ending in 321, then corrects himself because he changed it recently. Only the last digit differs.",
+    "where": "Sorry, wait, I recently changed it. It's 07789 554 322."
+   },
+   "4": {
+    "why": "Roof insulation is suggested first, but he says it seems fine. The cold air is coming in somewhere else.",
+    "where": "I'm feeling quite a few draughts coming from the windows"
+   },
+   "5": {
+    "why": "The radiators work well enough. What he wants advice about replacing is the very old equipment that heats the water.",
+    "where": "I really need some advice on upgrading the boiler"
+   },
+   "6": {
+    "why": "One hundred and twenty pounds is for the comprehensive package. He chooses the cheaper standard report with basic recommendations.",
+    "where": "That one is £75"
+   },
+   "7": {
+    "why": "A heat pump is offered as an example, but he doubts it suits the house and asks about his south-facing roof instead.",
+    "where": "seeing if there are grants available for solar panels"
+   },
+   "8": {
+    "why": "Tuesday is impossible because he will be at work, so he asks for another day, which the schedule allows.",
+    "where": "Yes, Thursday is fine."
+   },
+   "9": {
+    "why": "Ten o'clock is offered first, but he has a meeting then, so the visit is moved an hour and a half later.",
+    "where": "Could we make it 11.30?"
+   },
+   "10": {
+    "why": "A letting agent is suggested, but the agent does not handle repairs, so the copy goes to the property's owner.",
+    "where": "so I'll need a copy sent to the landlord"
+   }
+  },
+  "720e0230-2759-5a64-99b5-b70dd802fbc4": {
+   "11": {
+    "why": "Many think the meter itself cuts use, but he says it does not. Its value is showing what you spend as it happens.",
+    "where": "provide accurate, real-time data on a digital display"
+   }
+  },
+  "0c80b92b-d65a-5c9d-b0e0-7e3f2bc6a33a": {
+   "12": {
+    "why": "Leaving heating on low is called a myth and a new boiler unnecessary. His best advice is a slightly lower temperature setting.",
+    "where": "turning the thermostat down by one degree"
+   }
+  },
+  "7136e4c8-c627-5a07-a7da-a427e3de071e": {
+   "13": {
+    "why": "Decorative panels trap the heat, so he advises the opposite: clear the space in front so warm air can move.",
+    "where": "you should move furniture away from them"
+   }
+  },
+  "669232a3-2c47-5172-bcaa-8ada33641987": {
+   "14": {
+    "why": "Cooler washing uses much less electricity. A special detergent was once needed, but modern powders clean even very dirty items.",
+    "where": "saves a significant amount of electricity"
+   }
+  },
+  "3b96cb74-37ab-59b3-937c-843c2c115b6a": {
+   "15": {
+    "why": "No professional is needed: you buy this sticky material at a hardware shop and fit it around the window frames.",
+    "where": "buy some self-adhesive tape"
+   },
+   "16": {
+    "why": "He mentions 100 and then 150 millimetres as too thin. The thickness you should reach is the larger figure.",
+    "where": "ensure it is at least 270 millimetres thick"
+   },
+   "17": {
+    "why": "Remembering to switch things off at the wall is unreliable, so he suggests a device that does it automatically at night.",
+    "where": "I recommend using a timer"
+   },
+   "18": {
+    "why": "Households struggling with winter bills are told to apply for this scheme, which pays money once to their electricity company.",
+    "where": "you should apply for the Discount Scheme"
+   },
+   "19": {
+    "why": "Do not go to a private plumber first, he says. Ask the council team that deals with homes.",
+    "where": "contact the housing team at the council"
+   },
+   "20": {
+    "why": "The free assessment is a home visit, and the gap needs the job title of the person who comes.",
+    "where": "You can book a visit from an energy champion."
+   }
+  },
+  "ed6c6fac-2774-515b-8642-864889261d7f": {
+   "21": {
+    "why": "Their own dormitory is closer but too similar throughout. The library is new, yet has several kinds of glass windows.",
+    "where": "it features several different styles of glazing"
+   }
+  },
+  "be5331e3-5e83-5ac7-ba93-4edfd30aa6c7": {
+   "22": {
+    "why": "They expected the doors to leak, so that was no surprise. The flat roof unexpectedly lost almost no heat.",
+    "where": "it's actually incredibly well-insulated"
+   }
+  },
+  "f72fc9a1-6835-583c-9705-2cec02f78341": {
+   "23": {
+    "why": "Hourly handheld readings would be inconsistent and staff feelings unscientific, so devices placed high and low will record automatically.",
+    "where": "we'll place automated sensors at various heights"
+   }
+  },
+  "f93597f8-55eb-59c1-9433-680b93bd812c": {
+   "24": {
+    "why": "Setting up the loggers was easy. The trouble was that they stopped working after only six hours overnight.",
+    "where": "the battery life was way too short"
+   }
+  },
+  "39990b24-7497-57b1-8951-d922f002b15b": {
+   "25": {
+    "why": "Recording tomorrow is rejected because the weather is mild. First they will find next week's coldest day.",
+    "where": "we're going to check the weather forecast"
+   }
+  },
+  "d675c485-f2fb-5177-b061-ab122d54f478": {
+   "26": {
+    "why": "A camera cannot show exactly where air enters around the sliding doors, so they choose a tool that makes it visible.",
+    "where": "I think we should apply smoke pencils instead."
+   },
+   "27": {
+    "why": "A pressure test would disturb students. The large glass panels are better studied with a camera that maps heat.",
+    "where": "it's best to use an infrared camera"
+   },
+   "28": {
+    "why": "Wall probes were the first plan, but staff complain of damp, so they will monitor the moisture in the air.",
+    "where": "we should install humidity monitors down there instead"
+   },
+   "29": {
+    "why": "Old complaint records give no current figures. Because air rises up the stairs, they need to know how fast it moves.",
+    "where": "We need to measure air velocity"
+   },
+   "30": {
+    "why": "Diaries are too personal to count as data. Each office has radiators, so wall devices will measure heat transfer there.",
+    "where": "We'll use the surface probes for the offices."
+   }
+  },
+  "b8b1fac9-6d6c-547e-9550-3e314c437224": {
+   "31": {
+    "why": "Stone is tempting because old monuments survive, but ordinary homes had thick walls of another material that stored the sun's heat.",
+    "where": "they actually built substantial barriers using mud"
+   },
+   "32": {
+    "why": "To stay cool, people placed their buildings so that moving air passed through, using no artificial power.",
+    "where": "This dependence on natural ventilation was a crucial strategy"
+   },
+   "33": {
+    "why": "The lecturer's example of conduction is structural parts made of this material, which lets heat escape fast. Wood slows it.",
+    "where": "structural elements made of metal"
+   },
+   "34": {
+    "why": "The lecturer says fluids in physics include liquids and one other state, and both move as they warm.",
+    "where": "that means liquids, and also gases"
+   },
+   "35": {
+    "why": "Radiation needs no physical material. The lecturer says the energy travels as electromagnetic ones, as sunlight does through space.",
+    "where": "transmitted via electromagnetic waves"
+   },
+   "36": {
+    "why": "The glass threads matter less than what they hold: small pockets that cannot move and carry heat.",
+    "where": "capture tiny pockets of air"
+   },
+   "37": {
+    "why": "Wrapping the outside walls sounds likely, but the foils go almost always at the top, to reflect summer sun.",
+    "where": "they are almost exclusively installed in the roof"
+   },
+   "38": {
+    "why": "Aerogels resist heat extremely well, but their price keeps them for aerospace and industry rather than ordinary houses.",
+    "where": "they are incredibly expensive"
+   },
+   "39": {
+    "why": "The panel works only while the vacuum lasts. If damp gets through the protective outer seal, the vacuum is lost.",
+    "where": "If the protective outer seal is compromised by dampness, the vacuum is lost"
+   },
+   "40": {
+    "why": "The next aim is not simply thinner material but material made from renewable sources with little harm to nature.",
+    "where": "The primary goal for the next generation of insulation is ensuring that the products are sustainable."
+   }
+  },
+  "2c049b57-befe-5bce-91fd-c75b52079fb6": {
+   "1": {
+    "why": "Traditional colour is mixed into the glass while it is made. Painting clear glass is described as a different, simpler method.",
+    "where": "fused into the glass during its creation"
+   },
+   "2": {
+    "why": "Before the full-size drawing, the artist makes a little colour sketch on paper, so the first design is smaller.",
+    "where": "The artist first creates a small-scale colour sketch."
+   },
+   "3": {
+    "why": "Good designers build the lead lines into the picture to shape and stress it, instead of seeing them as a nuisance.",
+    "where": "rather than seeing them as a necessary structural evil"
+   },
+   "4": {
+    "why": "The passage says the lead is soft and flexible, but gives no price for either the lead or the glass.",
+    "where": "These cames are made of soft, flexible lead"
+   },
+   "5": {
+    "why": "The basic methods are said to have changed very little since medieval times, although some modern tools are now used.",
+    "where": "have changed remarkably little since they were perfected"
+   }
+  },
+  "e8b865eb-4973-5029-b176-a4be04d990b4": {
+   "6": {
+    "why": "Colour comes from adding these substances to the hot glass; cobalt and gold compounds are given as examples.",
+    "where": "adding specific metallic oxides to the molten glass mixture"
+   },
+   "7": {
+    "why": "The small sketch is developed into a life-size drawing, and the passage gives its special name in quotation marks.",
+    "where": "a full-scale drawing known as a 'cartoon'"
+   },
+   "8": {
+    "why": "Each cut piece slides into the grooves of soft metal strips with an H-shaped section.",
+    "where": "fitted into the channels of the lead cames"
+   },
+   "9": {
+    "why": "A waterproof paste is pushed into the gaps between glass and lead to keep out weather and add strength.",
+    "where": "a special waterproof cement"
+   }
+  },
+  "035df819-61d9-5a03-8e73-20e67ee55b6f": {
+   "10": {
+    "why": "This kind has colour in the whole sheet, unlike clear glass that is only painted on the surface.",
+    "where": "This method of creating 'pot metal' glass, where the colour permeates the entire sheet"
+   },
+   "11": {
+    "why": "The craftsperson marks the shape with this tool and then carefully breaks the piece away.",
+    "where": "Using a glass cutter, they score the shape onto the glass surface"
+   },
+   "12": {
+    "why": "Fine details such as faces are painted on, and strong heat in this oven joins the paint to the glass.",
+    "where": "then fired in a kiln to fuse the paint permanently onto the surface"
+   },
+   "13": {
+    "why": "The passage dates the perfecting of the basic methods to the medieval period and names the century.",
+    "where": "perfected in the medieval era, around the 12th century"
+   }
+  },
+  "6ee188ea-e5d6-54f2-a56e-7fba2c1266b4": {
+   "14": {
+    "why": "Paragraph B contrasts experienced hires, whose old habits need undoing, with apprentices who can be taught from the start.",
+    "where": "Apprentices, by contrast, are a relatively blank slate."
+   },
+   "15": {
+    "why": "Paragraph C says many governments give subsidies or tax relief to firms that invest in approved apprenticeship schemes.",
+    "where": "many governments offer fiscal incentives"
+   },
+   "16": {
+    "why": "Paragraph D warns that training mainly inside one firm may give skills that are hard to use anywhere else.",
+    "where": "narrower skill sets less transferable outside the firm"
+   },
+   "17": {
+    "why": "Paragraph E suggests community, belonging and a clear career path, none of which involves paying more money.",
+    "where": "Building a strong sense of community and belonging"
+   }
+  },
+  "103397ea-3e64-504e-ba27-163819a31364": {
+   "18": {
+    "why": "Apprentices have no fixed habits, so employers can teach their own skills and values. They do not arrive already knowing them.",
+    "where": "Employers can mould them from an early stage"
+   }
+  },
+  "42871959-8c53-52b3-8b26-5dc32fdeea89": {
+   "19": {
+    "why": "Lower wages save money, but mentoring time, courses and fees cost a lot, which balances the saving.",
+    "where": "this saving is often balanced by significant investment"
+   }
+  },
+  "874b66ae-705c-509f-a9ed-f0f392a5518d": {
+   "20": {
+    "why": "The paragraph says in-house training is flexible for employers but may teach skills of little use in other companies.",
+    "where": "less transferable outside the firm"
+   }
+  },
+  "1bfe494e-a2be-51f3-9be9-5b26d9fcd21b": {
+   "21": {
+    "why": "Belonging and a visible career ladder are said to build loyalty better than penalty clauses, so legal threats are weaker.",
+    "where": "foster loyalty more effectively than any penalty clause"
+   }
+  },
+  "7fb8f439-d1fb-5de9-88ce-f6ba349e2887": {
+   "22": {
+    "why": "The summary pairs this word with belonging, as the passage does when describing what keeps trained apprentices loyal.",
+    "where": "Building a strong sense of community and belonging"
+   },
+   "23": {
+    "why": "Firms should show apprentices a clear and ambitious route upwards, and the passage names it with these two words.",
+    "where": "providing a transparent and ambitious career ladder"
+   },
+   "24": {
+    "why": "One long-term measure is how much more the team produces once apprentices become able to contribute.",
+    "where": "can lead to measurable productivity gains"
+   },
+   "25": {
+    "why": "Young trainees are said to bring new thinking that questions old habits and encourages innovation.",
+    "where": "the infusion of new ideas and fresh perspectives"
+   },
+   "26": {
+    "why": "The most valuable result, though hard to measure, is that staff feel more attached and fewer of them leave.",
+    "where": "the enhancement of overall employee loyalty and the reduction in staff turnover"
+   }
+  },
+  "5b1a41f3-2d13-5f1d-905e-e4bfc8dc9291": {
+   "27": {
+    "why": "The first paragraph introduces the idea of lending objects and shows how it pushes past the library's usual book-based job.",
+    "where": "testing the traditional boundaries of this mission"
+   },
+   "28": {
+    "why": "This paragraph lists savings, less waste, new skills and stronger neighbour links, so it covers benefits for people and nature.",
+    "where": "strengthening community bonds"
+   },
+   "29": {
+    "why": "Here the writer lists storage, maintenance, injury risk and legal liability, which are the practical and safety difficulties.",
+    "where": "The logistical challenges alone are immense."
+   },
+   "30": {
+    "why": "The paragraph worries that tool spending takes money and staff away from books, literacy and access to information.",
+    "where": "should these limited funds be diverted"
+   },
+   "31": {
+    "why": "Separate sections with their own funding and partners are described as the form of tool library that works best.",
+    "where": "the most viable implementations are those"
+   },
+   "32": {
+    "why": "The last paragraph contrasts profit-driven sharing platforms with libraries, which are built on equal access and public trust.",
+    "where": "Commercial sharing platforms are transactional, driven by profit motives"
+   }
+  },
+  "857df0c9-9a14-539d-b11e-db9abc985beb": {
+   "33": {
+    "why": "The writer reports money, environmental and community benefits from supporters, but never weighs social ones against financial ones.",
+    "where": "Beyond the economic and environmental benefits"
+   },
+   "34": {
+    "why": "Storage is only one problem in the list: the writer also stresses maintenance, trained staff, injury risk and legal responsibility.",
+    "where": "a rigorous maintenance and inspection regime"
+   },
+   "35": {
+    "why": "Partnerships with housing non-profits are one of several ways mentioned. The writer never says which partner works best.",
+    "where": "frequently established through partnerships with municipal sustainability departments"
+   },
+   "36": {
+    "why": "The writer says pushing the library into a technology trend ignores its character and could turn a public good into merchandise.",
+    "where": "overlooks its fundamental character and risks commodifying"
+   }
+  },
+  "0a511d3b-19f7-5bf2-ab5e-adefbf839263": {
+   "37": {
+    "why": "Injury from faulty tools brings insurance and court risks that the writer calls a big departure from how libraries work.",
+    "where": "assuming this level of risk is a profound departure"
+   }
+  },
+  "427f03c2-c6b3-5796-9a12-1183fa6b0b41": {
+   "38": {
+    "why": "The worry is that every dollar and staff hour spent on tools cannot go to books, licences or workshops.",
+    "where": "is a resource not allocated to new books"
+   }
+  },
+  "ca2de777-3a4e-5376-9edc-006fae7c3a1d": {
+   "39": {
+    "why": "The writer favours a distinct section with its own money and skilled staff, protecting the main library's budget.",
+    "where": "operating with their own specific funding streams"
+   }
+  },
+  "273442ed-dcd0-5fb2-99b9-e378e7f0dde9": {
+   "40": {
+    "why": "The writer neither rejects the idea nor praises it blindly: success needs careful planning that respects public service principles.",
+    "where": "a deliberate and carefully resourced strategy"
+   }
+  }
+ }
+}

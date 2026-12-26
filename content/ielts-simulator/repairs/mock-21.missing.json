@@ -1,0 +1,56 @@
+{
+ "mock": "21",
+ "options": {
+  "c940f14d-dd0f-5b53-b879-6f25f61f75b1": [
+   "The view from a patient's window could influence recovery",
+   "Patients recovered faster when fewer nurses looked after them",
+   "Staff preferred to work in rooms that looked out on trees",
+   "Patients with a view of nature no longer needed painkillers"
+  ],
+  "f3560e40-6cca-53d6-9e88-8fd7e9e68c44": [
+   "The lack of evidence that it helps patients",
+   "The difficulty of finding suitable natural materials",
+   "The expense of installing and looking after it",
+   "The risk that plants and water may spread infection"
+  ],
+  "de737f8c-238b-5be4-8745-ad2172bf3784": [
+   "Works by famous artists are the most likely to calm patients",
+   "Pictures need to be chosen with patients' reactions in mind",
+   "Patients should be allowed to select the pictures in their rooms",
+   "Any picture is better than none for patients in pain"
+  ],
+  "b6e29b23-6ae7-5afe-a218-1fcabc4da2d9": [
+   "To reduce the amount that hospitals spend on building",
+   "To make it easier for nurses to observe patients",
+   "To make infection control the first concern of hospital design",
+   "To give patients more power over their own surroundings"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "c940f14d-dd0f-5b53-b879-6f25f61f75b1": {
+   "18": {
+    "why": "Patients who saw trees went home sooner than patients who saw a wall. They needed fewer strong painkillers, but the study does not say that they needed none.",
+    "where": "Patients with the nature view had shorter postoperative stays, required fewer potent painkillers"
+   }
+  },
+  "f3560e40-6cca-53d6-9e88-8fd7e9e68c44": {
+   "19": {
+    "why": "The paragraph names two problems: the high price at the start and the care that plants and water need. It says the evidence of benefits is growing, so the first option is wrong.",
+    "where": "The initial financial outlay can be substantial, and the ongoing maintenance demands of living plants and water systems must also be factored in."
+   }
+  },
+  "de737f8c-238b-5be4-8745-ad2172bf3784": {
+   "20": {
+    "why": "Some art calms patients, but some makes them more anxious, so it must be chosen with care. Abstract works by famous artists sometimes had a bad effect.",
+    "where": "The selection of artwork in a healthcare context, therefore, requires careful judgement to avoid inadvertently causing additional stress."
+   }
+  },
+  "b6e29b23-6ae7-5afe-a218-1fcabc4da2d9": {
+   "21": {
+    "why": "The principle in this paragraph is giving patients control over their environment, and single rooms are the main example. Better infection control is only mentioned as an extra benefit.",
+    "where": "The widespread shift towards single-patient rooms is a primary example of this principle in action."
+   }
+  }
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "mock": "27",
+ "units": {
+  "e1386149-01bf-5424-a037-9ccbd3f3f859": {
+   "1": {
+    "why": "After giving his first name, the caller says his family name and spells it letter by letter for the record.",
+    "where": "My surname is Barclay."
+   },
+   "2": {
+    "why": "The Apex was his earlier phone. He upgraded last year, so the newer model is the one on his account now.",
+    "where": "but I upgraded to the Nova last year"
+   },
+   "3": {
+    "why": "The assistant repeats the last letters as BL, but the caller corrects this: the letter before L is P for Papa.",
+    "where": "it's P for Papa, L at the end, not B"
+   },
+   "4": {
+    "why": "Twenty-five pounds was the original price. It rose after the first year, and the higher amount is what he pays today.",
+    "where": "it went up to 35 after the first twelve months"
+   },
+   "5": {
+    "why": "He has twenty gigabytes now, which runs out too quickly, so the figure he wants is the larger one.",
+    "where": "I think I need to increase it to 50 gigabytes."
+   },
+   "6": {
+    "why": "International calls are not included, which is the trap. What he does get in Europe at no charge is using his phone abroad.",
+    "where": "it does include free roaming across Europe"
+   },
+   "7": {
+    "why": "He cannot upgrade the phone in the middle of his contract, but the special offer gives him a different device.",
+    "where": "we have a special offer on a tablet"
+   },
+   "8": {
+    "why": "Forty pounds is the usual fee. Because he is staying and taking a new device, it is cut to a smaller amount.",
+    "where": "that fee is reduced to just 15 pounds"
+   },
+   "9": {
+    "why": "He suggests the first of August, but the assistant says there is no need to wait until the next month.",
+    "where": "We can activate the new data limit on the 22nd July."
+   },
+   "10": {
+    "why": "He pays by direct debit now, but would rather change for the new contract so that he earns rewards points.",
+    "where": "I'd actually prefer to switch to a credit card"
+   }
+  },
+  "fb1ea44c-edb8-50af-97ee-8dcff2145437": {
+   "11": {
+    "why": "Finding IT jobs and teaching programming are what other centres do. This one wants people to feel relaxed with daily technology.",
+    "where": "to improve your everyday tech confidence"
+   }
+  },
+  "26a866f4-6696-5607-a984-8287befedc67": {
+   "12": {
+    "why": "Birthdays and anniversaries are easy to guess, so she warns against them. Long phrases and special characters are recommended.",
+    "where": "It can be very tempting to use memorable dates"
+   }
+  },
+  "488bbca1-3833-530c-af31-49c86a3209c3": {
+   "13": {
+    "why": "Forwarding the message or replying may seem sensible, but she asks people to do neither and to remove it at once.",
+    "where": "Just delete it immediately."
+   }
+  },
+  "c8ad5926-690c-509a-84bb-45035d025139": {
+   "14": {
+    "why": "The booths used to be beside the cafe, which became too noisy. They have now moved close to the front desk.",
+    "where": "they are now situated near the reception desk"
+   }
+  },
+  "75875f80-37ea-563f-a1a3-20942f861fa6": {
+   "15": {
+    "why": "A tablet cannot receive the verification text message, so students need to bring this kind of phone to the email class.",
+    "where": "you must bring a smartphone with you"
+   },
+   "16": {
+    "why": "The browsing class teaches people to check that a page on the internet is safe before typing in personal details.",
+    "where": "how to identify a secure website"
+   },
+   "17": {
+    "why": "The workshop helps people chat with relatives, concentrating on the two tools needed to be seen and to be heard.",
+    "where": "focusing on using your camera and microphone effectively"
+   },
+   "18": {
+    "why": "The centre has some equipment, but for hygiene reasons learners should bring this item of their own.",
+    "where": "we ask that you bring your own headphones"
+   },
+   "19": {
+    "why": "The session is not about editing; it teaches people to sort their pictures into digital places for finding and sharing.",
+    "where": "organizing them into digital folders so you can easily find and share them"
+   },
+   "20": {
+    "why": "Tuesday is the usual day, which is the trap. Staff availability has moved the class to another day this term.",
+    "where": "it is only available on a Thursday"
+   }
+  },
+  "ffe65819-71da-5930-ab35-79e2ab23991e": {
+   "21": {
+    "why": "They expected the studies to disagree, but most did not. The surprise was how much research looks at companies, not ordinary users.",
+    "where": "almost all the research focuses on corporate environments"
+   }
+  },
+  "a9820b72-10c2-5b66-b0ca-aece79d7b017": {
+   "23": {
+    "why": "Twenty was the first draft and fifteen the shorter one, but even that may tire people, so the advice is fewer.",
+    "where": "limit it to just ten questions"
+   }
+  },
+  "9588e100-ec11-5295-83e3-d1dcb2ed573a": {
+   "24": {
+    "why": "Cash is not allowed under funding rules, and not everyone wants antivirus software, so they chose something with wider appeal.",
+    "where": "we settled on a gift voucher for an online store"
+   }
+  },
+  "a672e7a4-9420-5d83-bd8c-a03cf31985a1": {
+   "25": {
+    "why": "Tech forums reach experts, and university email reaches only staff and students, so they choose paid targeted advertising online.",
+    "where": "Let's just use social media."
+   }
+  },
+  "330c647a-4728-5bc9-ab48-8fd52d86113a": {
+   "26": {
+    "why": "The reluctance to admit habits belongs to the next section. Here the problem is that some people stay logged in permanently.",
+    "where": "it may not be applicable to all users"
+   },
+   "27": {
+    "why": "People know that using one password everywhere is wrong, so they may not want to say that they do it.",
+    "where": "people are often reluctant to admit to this"
+   },
+   "28": {
+    "why": "Detailed questions about text messages and authenticator apps were dropped because special terms would confuse the people answering.",
+    "where": "participants might not understand the terminology"
+   },
+   "29": {
+    "why": "Explaining the tool is mentioned first, but a short definition solves that. A recent data breach could change what people answer.",
+    "where": "responses might be influenced by recent news"
+   },
+   "30": {
+    "why": "Privacy is suggested, but testing showed something else: some people thought the questions were about physical protection, like a padlock.",
+    "where": "people might confuse it with something else"
+   }
+  },
+  "3adca53c-ae12-5bdd-9f35-23f78fee66c3": {
+   "31": {
+    "why": "Invisible ink was used later. Spartans wound a strip of leather tightly round this wooden object to write their messages.",
+    "where": "wind it tightly around a wooden cylinder"
+   },
+   "32": {
+    "why": "Caesar changed the letters by moving the whole alphabet forward three places, so A became D.",
+    "where": "taking the standard alphabet and moving it forward by three positions"
+   },
+   "33": {
+    "why": "Early codes were weak because an enemy who discovered how they worked could read every later message.",
+    "where": "the underlying method had to be concealed from the enemy"
+   },
+   "34": {
+    "why": "Earlier ciphers used one fixed substitution. Vigenère's system used a special word that kept changing the code through the text.",
+    "where": "relied on a keyword to continuously change the cipher"
+   },
+   "35": {
+    "why": "Codebreakers counted how often letters appeared. The new cipher hid these patterns, so simply counting letters helped them much less.",
+    "where": "effectively disguised the natural patterns of the language"
+   },
+   "36": {
+    "why": "The cipher was invented in the 16th century, but a reliable way to break it was published much later.",
+    "where": "only in the 19th century that a reliable technique"
+   },
+   "37": {
+    "why": "Pen and paper gave way to devices such as the German Enigma, which used electrical rotors to scramble messages.",
+    "where": "The process was now being carried out by complex machines"
+   },
+   "38": {
+    "why": "Government and military secrets are the tempting idea, but the lecturer says this method mainly guards people's money online.",
+    "where": "the foundation that protects everyday online banking"
+   },
+   "39": {
+    "why": "Ordinary supercomputers would need millions of years, but these machines, still being developed, could break the codes in seconds.",
+    "where": "they are highly vulnerable to quantum computers"
+   },
+   "40": {
+    "why": "Researchers turn to physics, using how light behaves: any attempt to spy on the message changes it.",
+    "where": "how the fundamental characteristics of light can be used to transmit data securely"
+   }
+  },
+  "9428f000-0a1b-58a8-a462-db090e707272": {
+   "1": {
+    "why": "The Roman network served only the government and the army, so ordinary people could not use it to send letters.",
+    "where": "exclusively for government and military correspondence"
+   },
+   "2": {
+    "why": "The old fee depended on how far the letter travelled and how many sheets it had, not on how heavy it was.",
+    "where": "calculated based on the distance the letter had travelled"
+   },
+   "3": {
+    "why": "Hill found that carrying a letter cost very little. The expense came from working out fees and collecting money.",
+    "where": "the actual cost of transporting a letter was minimal"
+   },
+   "4": {
+    "why": "The envelope was laughed at and soon taken out of use, while the stamp idea went on to be copied worldwide.",
+    "where": "it was widely mocked and proved so unpopular"
+   },
+   "5": {
+    "why": "The union set standard rates for international mail, but nothing says whether a country's size affected what it paid.",
+    "where": "with standardised rates and regulations"
+   }
+  },
+  "e8977802-9119-52ae-9942-b395909610aa": {
+   "6": {
+    "why": "The receiver had to pay on delivery, and the passage describes this fee as often far too high.",
+    "where": "unwilling or unable to pay the often-exorbitant charge"
+   },
+   "7": {
+    "why": "Transport was cheap, according to Hill. The costly part was the office work of calculating charges and collecting payment.",
+    "where": "the high expense came from the complex administrative tasks"
+   },
+   "8": {
+    "why": "Besides the Penny Black, people could prepay with a decorated, pre-printed item that was mocked and soon removed.",
+    "where": "An alternative, the Mulready envelope"
+   },
+   "9": {
+    "why": "National services raised a new problem: what to do with letters going from one country to another.",
+    "where": "how to handle mail that crossed international borders"
+   }
+  },
+  "f9df41ab-42c1-52ba-8473-f7d5bdd73d8f": {
+   "10": {
+    "why": "Before the reform the sender did not pay in advance; the person getting the letter paid when it arrived.",
+    "where": "the recipient was responsible for the fee upon delivery"
+   },
+   "11": {
+    "why": "The passage introduces Rowland Hill by saying that he taught at a school and worked for social change.",
+    "where": "an English schoolmaster and social reformer named Rowland Hill"
+   },
+   "12": {
+    "why": "The stamp itself was black, so it was marked in a different colour to stop people using it again.",
+    "where": "it was cancelled with a postmark in red ink"
+   },
+   "13": {
+    "why": "Representatives of 22 nations met in Bern, and the question asks for the country that city is in.",
+    "where": "met in Bern, Switzerland"
+   }
+  },
+  "b66d4e97-07e1-5ccc-8f76-9001979fd63c": {
+   "14": {
+    "why": "Paragraph E shows studios wanting films on their own platforms quickly while cinemas want to keep their exclusive period.",
+    "where": "This creates a direct conflict."
+   },
+   "15": {
+    "why": "Paragraph C lists operas, theatre, football finals and classic film nights, none of which are newly released films.",
+    "where": "The screening of live cultural and sporting events"
+   },
+   "16": {
+    "why": "Paragraph F predicts big cinemas for spectacle existing alongside small community ones with carefully chosen programmes.",
+    "where": "The long-term landscape may see a divergence in the market"
+   },
+   "17": {
+    "why": "Paragraph B describes soft reclining chairs with more space and better food brought straight to the seat.",
+    "where": "replacing cramped seating with luxurious, reclining armchairs"
+   }
+  },
+  "22b6c29f-4c68-54a0-bdb2-de6715cba5d9": {
+   "18": {
+    "why": "The passage reasons that home already offers convenience, so cinemas must give something a sofa cannot. Adding seats was not the aim.",
+    "where": "an indulgent, high-value experience that cannot be replicated"
+   }
+  },
+  "436a8bdd-1e5b-550f-b772-4e6076334424": {
+   "19": {
+    "why": "Special nights and question sessions are said to create community and occasion. No comparison of profit with blockbusters is made.",
+    "where": "are fostering a sense of community and occasion"
+   }
+  },
+  "ce70b852-3c98-5e53-8e66-cb22c26a2e4b": {
+   "20": {
+    "why": "Studios see a business advantage in putting expensive films on their own paid streaming services without a long wait.",
+    "where": "moving expensive assets to their subscription platforms quickly"
+   }
+  },
+  "bfcae58c-3801-5701-aefc-fa76a9329928": {
+   "21": {
+    "why": "The author expects large event cinemas and smaller local ones to exist side by side, each serving different needs.",
+    "where": "a more varied and responsive ecosystem of venues"
+   }
+  },
+  "a028e22e-e909-5491-964e-6167a40fb116": {
+   "22": {
+    "why": "Cinemas have swapped tight seating for soft reclining chairs that give each person much more space.",
+    "where": "replacing cramped seating with luxurious, reclining armchairs"
+   },
+   "23": {
+    "why": "Instead of popcorn alone, audiences can order high-quality meals and drinks brought straight to their seats.",
+    "where": "audiences can now order gourmet food"
+   },
+   "24": {
+    "why": "The gap completes a pair: cinemas show live events from the arts and from sport, such as football finals.",
+    "where": "The screening of live cultural and sporting events"
+   },
+   "25": {
+    "why": "Classic film nights and director talks are said to create a feeling of belonging together among the people attending.",
+    "where": "fostering a sense of community and occasion"
+   },
+   "26": {
+    "why": "The passage names this airline-style model, where prices rise and fall with demand, time of day and popularity.",
+    "where": "are also experimenting with dynamic pricing"
+   }
+  },
+  "c5d58c19-5bea-546c-ba8a-6643a31c1073": {
+   "27": {
+    "why": "The first paragraph sets out the argument about restricting adverts and introduces the two sides, so it presents a disputed topic.",
+    "where": "a recurring and often emotional topic of public debate"
+   },
+   "28": {
+    "why": "This paragraph gives research showing children are slow to recognise persuasion. Food and health is only one example inside it.",
+    "where": "children are a uniquely vulnerable audience"
+   },
+   "29": {
+    "why": "The paragraph questions the idea that parents simply give in, and stresses how families talk about spending and set limits.",
+    "where": "presents a rather passive view of the parent-child relationship"
+   },
+   "30": {
+    "why": "A television ban looks neat, but children now meet influencers and in-game products, so this old solution is losing its force.",
+    "where": "traditional media like television commercials, which are becoming less dominant"
+   },
+   "31": {
+    "why": "Here the writer warns that losing advertising money could reduce local children's programmes and the jobs of people making them.",
+    "where": "decline in the quality and availability of locally produced"
+   },
+   "32": {
+    "why": "The final paragraph suggests teaching children to think critically about adverts instead of trying to keep the adverts out.",
+    "where": "focus on developing media literacy and critical thinking skills"
+   }
+  },
+  "2577e261-2d8f-5097-9fc4-0265c2e7d45d": {
+   "33": {
+    "why": "The writer agrees there is much evidence that children are especially open to marketing and calls the health argument compelling.",
+    "where": "There is, of course, a substantial body of evidence"
+   },
+   "34": {
+    "why": "The writer says this idea wrongly treats parents as people who only pay, and ignores their power to guide children.",
+    "where": "This model arguably underestimates the importance of parental guidance."
+   },
+   "35": {
+    "why": "Sweden is mentioned only as a place with a ban on television adverts. Nothing is said about its programme quality.",
+    "where": "similar to those in places like Sweden and Quebec"
+   },
+   "36": {
+    "why": "The writer argues the reverse: teaching children to question adverts gives longer protection than laws that try to block them.",
+    "where": "offers a more lasting form of protection"
+   }
+  },
+  "9560cb8e-bfc0-5b46-93d4-3365b21b3b1e": {
+   "37": {
+    "why": "The writer says the idea forgets that parents can discuss spending, set limits and explain how selling works.",
+    "where": "It overlooks the ability of parents to talk about spending"
+   }
+  },
+  "f1047cc8-87b2-528f-9834-16fadd4f65b2": {
+   "38": {
+    "why": "Because influencers and games now carry advertising, a ban on ordinary adverts would miss the strongest influences.",
+    "where": "would therefore probably miss the most powerful commercial influences"
+   }
+  },
+  "d2971f39-32fb-5692-9ae1-cda263ea1d61": {
+   "39": {
+    "why": "Advertising money pays for children's shows, so removing it could mean fewer good local programmes made for their culture.",
+    "where": "locally produced, culturally specific content for children"
+   }
+  },
+  "2d61e70d-060a-5503-85ff-3502405ab119": {
+   "40": {
+    "why": "Schools alone and total bans are both rejected. The writer wants children, with parents' help, to learn to analyse adverts.",
+    "where": "Teaching children how to analyse and question the commercial messages"
+   }
+  },
+  "2ca1b53a-02ec-560e-bdae-36af580190d8": {
+   "22": {
+    "why": "The students first meant to ask university students and thought about older adults, then settled on people of many ages.",
+    "where": "we need a broader age range"
+   }
+  }
+ }
+}

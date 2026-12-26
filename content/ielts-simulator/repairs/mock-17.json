@@ -1,0 +1,178 @@
+{
+ "mock": "17",
+ "repairs": [
+  {
+   "unit": "288b17e0-deaf-5d18-9d44-22d6d385c484",
+   "q": "17",
+   "op": "add_answers",
+   "values": [
+    "mask-making workshop"
+   ],
+   "reason": "Exact words of the recording, within two words."
+  },
+  {
+   "unit": "674dd220-9941-5037-a8f8-50b444cfc95b",
+   "q": "40",
+   "op": "replace_text",
+   "old": "The adoption of a global standard time helped to organise international {{40}} .",
+   "new": "The most urgent purpose of the global time zones was to synchronise global {{40}} .",
+   "reason": "'communication' also fitted the old sentence."
+  },
+  {
+   "unit": "1e04fbfb-ffec-57a7-99b0-bce24900c9e4",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "more than 50 metres",
+    "50 meters",
+    "more than 50 meters",
+    "50 m"
+   ],
+   "reason": "Equivalent forms of the passage answer within the limit."
+  },
+  {
+   "unit": "1e04fbfb-ffec-57a7-99b0-bce24900c9e4",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "organic acid",
+    "malic acid"
+   ],
+   "reason": "Both name the storage substance in the passage."
+  },
+  {
+   "unit": "1e04fbfb-ffec-57a7-99b0-bce24900c9e4",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "95 percent",
+    "95 per cent"
+   ],
+   "reason": "Normal ways of writing the percentage."
+  },
+  {
+   "unit": "1e04fbfb-ffec-57a7-99b0-bce24900c9e4",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "sugars",
+    "trehalose"
+   ],
+   "reason": "Both answer what kind of substance forms the shield."
+  },
+  {
+   "unit": "90109f1f-764c-58aa-8956-e875859976b6",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "movements"
+   ],
+   "reason": "Fits the gap naturally and is in the passage."
+  },
+  {
+   "unit": "90109f1f-764c-58aa-8956-e875859976b6",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "delays"
+   ],
+   "reason": "Plural of the passage word; fits the sentence."
+  },
+  {
+   "unit": "90109f1f-764c-58aa-8956-e875859976b6",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "fluidity"
+   ],
+   "reason": "Fits the gap; taken from the passage."
+  },
+  {
+   "unit": "674dd220-9941-5037-a8f8-50b444cfc95b",
+   "q": "31",
+   "op": "replace_text",
+   "old": "Sundials were unreliable because they depended on the {{31}} .",
+   "new": "Sundials were useless at night and in bad {{31}} .",
+   "reason": "\"Sun\" fitted the old line."
+  },
+  {
+   "unit": "674dd220-9941-5037-a8f8-50b444cfc95b",
+   "q": "40",
+   "op": "replace_text",
+   "old": "The most urgent purpose of the global time zones was to synchronise global {{40}} .",
+   "new": "A standard world time was needed most urgently to synchronise global {{40}} .",
+   "reason": "The 1884 conference did not set up time zones."
+  },
+  {
+   "unit": "passage-1",
+   "q": "0",
+   "op": "replace_text",
+   "old": "can survive near-total dehydration, a state called poikilohydry.",
+   "new": "can survive near-total dehydration, an ability called desiccation tolerance.",
+   "reason": "Poikilohydry means something else."
+  },
+  {
+   "unit": "passage-1",
+   "q": "13",
+   "op": "replace_text",
+   "old": "protective sugars like trehalose",
+   "new": "protective sugars like sucrose",
+   "reason": "This plant stores mainly sucrose."
+  },
+  {
+   "unit": "f733e09f-4082-563d-b10c-819fec5df2f8",
+   "q": "4",
+   "op": "replace_text",
+   "old": "The ability of resurrection plants to recover from dehydration depends on protective sugars within their cells.",
+   "new": "Resurrection plants can start to function again soon after rain falls.",
+   "reason": "The old wording gave away Q13."
+  },
+  {
+   "unit": "1e04fbfb-ffec-57a7-99b0-bce24900c9e4",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What substance is CO2 converted into for storage in CAM plants at night?",
+   "new": "Apart from waxy coatings, what can help the leaves of xerophytes to reflect sunlight?",
+   "reason": "Q9 asked for the same answer."
+  },
+  {
+   "unit": "1e04fbfb-ffec-57a7-99b0-bce24900c9e4",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "fine hairs",
+    "hairs"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "1e04fbfb-ffec-57a7-99b0-bce24900c9e4",
+   "q": "13",
+   "op": "set_answers",
+   "values": [
+    "protective sugars",
+    "sugars",
+    "sucrose"
+   ],
+   "reason": "Follows the corrected passage."
+  },
+  {
+   "unit": "90109f1f-764c-58aa-8956-e875859976b6",
+   "q": "24",
+   "op": "replace_text",
+   "old": "required later on.",
+   "new": "required.",
+   "reason": "\"Future ... later on\" said the same thing twice."
+  },
+  {
+   "unit": "90109f1f-764c-58aa-8956-e875859976b6",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "efficiency",
+    "terminal efficiency"
+   ],
+   "reason": "The passage also uses this phrase for the same idea."
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "mock": "23",
+ "units": {
+  "617d99af-1ab4-50e1-992c-2b659768c989": {
+   "1": {
+    "why": "Mark gives the surname and offers to spell it, so listen for each letter: H-A-Y-W-A-R-D.",
+    "where": "It's Hayward. Let me spell that for you."
+   },
+   "2": {
+    "why": "His son had a birthday last month. The age of 10 belongs to the daughter, who plays the flute.",
+    "where": "He turned 8 last month."
+   },
+   "3": {
+    "why": "The boy has had no formal teaching, as the family has only just bought a keyboard.",
+    "where": "He's a complete beginner."
+   },
+   "4": {
+    "why": "Longer 45-minute classes exist, but Mark agrees that the shorter one suits a child who gets restless.",
+    "where": "30 minutes is best for his age"
+   },
+   "5": {
+    "why": "He first thinks of a classical teacher, then changes his mind because of the style his son loves.",
+    "where": "he really loves jazz music"
+   },
+   "6": {
+    "why": "The teacher usually asks for five days, but Mark says school makes that hard and suggests one fewer.",
+    "where": "Could we aim for 4 days instead?"
+   },
+   "7": {
+    "why": "Thursday the 15th is free, but Mark will be travelling, so the trial moves to Saturday two days later.",
+    "where": "Let's make it the 17th instead, that's the Saturday."
+   },
+   "8": {
+    "why": "A single lesson costs £25, while booking ten brings each lesson down to a lower price.",
+    "where": "but a block of ten is £22 per lesson"
+   },
+   "9": {
+    "why": "The centre has no car park of its own, so the administrator recommends a place two minutes' walk away.",
+    "where": "It's much easier to park behind the library."
+   },
+   "10": {
+    "why": "Sheet music is provided by the centre; the only thing the boy must carry is for writing practice tasks.",
+    "where": "Just make sure he brings a notebook for his practice tasks."
+   }
+  },
+  "324d47bd-ca31-5ce9-b923-720520778aa6": {
+   "11": {
+    "why": "The old lounge-only rule has gone. Members may eat anywhere as long as their rubbish goes in the bins.",
+    "where": "making sure you clean up after yourself is the main rule now"
+   }
+  },
+  "7e47a303-1761-59e4-9784-02495eaf2efb": {
+   "12": {
+    "why": "The sign-out sheet used to be the method. Now a staff member holds your card while you use the gear.",
+    "where": "leave your membership card with the staff member at the front desk"
+   }
+  },
+  "9bee8416-557a-5878-b997-735806d42903": {
+   "13": {
+    "why": "Calling parents or suspending happens only in serious cases; the usual first step is a spoken warning.",
+    "where": "our first step is to give you a verbal warning"
+   }
+  },
+  "024fd556-90b8-5ab5-97f5-b19ab737520f": {
+   "14": {
+    "why": "Some older members talk about careers, but the director says the main reason for mentoring is schoolwork.",
+    "where": "actually to help you with your school homework"
+   }
+  },
+  "df19219e-f0c6-5a07-b763-914dc0270afc": {
+   "15": {
+    "why": "Balls are supplied, but street shoes damage the floor, so players need suitable ones on the court.",
+    "where": "please ensure you wear proper footwear"
+   },
+   "16": {
+    "why": "There is no need to buy paint, because the club gives members everything for the art workshop.",
+    "where": "all materials are provided by the club"
+   },
+   "17": {
+    "why": "There are only fifteen computers, so anyone who wants to attend Coding Club has to reserve a place early.",
+    "where": "you must book in advance if you want to attend"
+   },
+   "18": {
+    "why": "The drama group is not just playing games; it is getting ready for an event next month.",
+    "where": "preparing for a festival that will take place next month"
+   },
+   "19": {
+    "why": "The lounge was the old film room, but it became too crowded, so films are now shown elsewhere.",
+    "where": "now we screen the films in the library"
+   },
+   "20": {
+    "why": "Members must be at this spot by 9:00 am so that everyone can catch the bus together.",
+    "where": "make sure you meet at the entrance by 9:00 am"
+   }
+  },
+  "26f80c93-6ee8-5748-a619-1a8bf45d3301": {
+   "21": {
+    "why": "School grades have been studied a lot already, so they will measure how young people feel about themselves and socially.",
+    "where": "measure changes in participants' self-esteem and social confidence"
+   }
+  },
+  "cbf122bb-43e7-5b2e-a084-dbaa8edd8d59": {
+   "22": {
+    "why": "Schools take months to give approval, so they chose local centres that are much easier to reach.",
+    "where": "we've decided to partner with local community youth centres"
+   }
+  },
+  "41beb4df-6e6f-58c5-984f-38c11f0a9b73": {
+   "23": {
+    "why": "False names are normal practice, but Dr. Patel's main concern is where the recording files are kept.",
+    "where": "kept on an encrypted, password-protected drive"
+   }
+  },
+  "4fad2896-b419-58d5-a0f0-917884f922de": {
+   "24": {
+    "why": "Liam says there is plenty to read; the trouble is that most major studies are over ten years old.",
+    "where": "most of the major studies were published over a decade ago"
+   }
+  },
+  "b7fd5408-f19e-5182-9a6b-357e1b9336b1": {
+   "25": {
+    "why": "Thirty interviews is too many for one term, so they accept the advice to halve the number.",
+    "where": "Let's go with fifteen then."
+   }
+  },
+  "f2c4542c-2379-532a-adb4-f8df67b42a59": {
+   "26": {
+    "why": "The pilot data shows teenagers open up to mentors fastest during sport, more than when sitting in a room.",
+    "where": "It builds trust most rapidly compared to sitting in a room."
+   },
+   "27": {
+    "why": "Centres like offering it, but young people see it as extra schoolwork and often do not come.",
+    "where": "the feedback shows it often suffers from low attendance"
+   },
+   "28": {
+    "why": "There are always waiting lists, so it is popular, but costly materials make the budget a constant struggle.",
+    "where": "materials are expensive, and they constantly struggle to find the budget"
+   },
+   "29": {
+    "why": "Organising it was expected to be hard, but the real issue is that adult volunteers need guidance first.",
+    "where": "It requires specialized volunteer training before they can start."
+   },
+   "30": {
+    "why": "Long-term change is slow, yet communication skills in these groups improve after only a few meetings.",
+    "where": "these groups show the most measurable short-term results"
+   }
+  },
+  "916cb747-2b10-5c35-9f18-a42a03b85460": {
+   "31": {
+    "why": "Early psychologists paid little attention to friends and believed the body itself drove teenage behaviour.",
+    "where": "the primary driver of adolescent behaviour was simply biology"
+   },
+   "32": {
+    "why": "Adults then saw teenage groups as leading to rebellion and arguments, not as support.",
+    "where": "viewed them as a primary source of conflict"
+   },
+   "33": {
+    "why": "Researchers studied Western societies and took the patterns as universal, missing how traditions change the teenage years.",
+    "where": "What they completely overlooked was how culture shapes the transition to adulthood."
+   },
+   "34": {
+    "why": "Teenagers write down each day's social contacts, which is more accurate than remembering a month later.",
+    "where": "requires teenagers to maintain daily diaries"
+   },
+   "35": {
+    "why": "Cafeterias and parks have too many unpredictable factors, so reliable data comes from a controlled setting.",
+    "where": "when we bring the participants into a laboratory"
+   },
+   "36": {
+    "why": "MRI machines watch this organ while teenagers play games about being included or left out.",
+    "where": "we use MRI machines to monitor their brain"
+   },
+   "37": {
+    "why": "Peers do not only encourage bad habits; friends also push each other to try brave, useful things.",
+    "where": "friends frequently push each other towards positive risk-taking"
+   },
+   "38": {
+    "why": "One close friendship helps a teenager recover from setbacks, though it does not necessarily raise grades.",
+    "where": "significantly boosts their resilience"
+   },
+   "39": {
+    "why": "Feeling excluded lowers mood, and the lecturer says it also sharply reduces the drive to keep trying.",
+    "where": "We actually see a sharp decline in their motivation."
+   },
+   "40": {
+    "why": "Friends and parents have been studied widely, so the team's next project turns to brothers and sisters.",
+    "where": "will examine the role of siblings"
+   }
+  },
+  "1bb877eb-332a-5d45-b64c-aa3439cd580b": {
+   "1": {
+    "why": "The passage names two main species, one from the Mojave and one from the Sonoran desert.",
+    "where": "Two primary species, the Mojave desert tortoise"
+   },
+   "2": {
+    "why": "Inside the burrow conditions stay fairly steady, while outside there is fierce summer heat and freezing winter nights.",
+    "where": "where temperature and humidity remain relatively constant"
+   },
+   "3": {
+    "why": "Besides handling waste, the bladder stores water that the body can take back when it is needed.",
+    "where": "does not merely serve to excrete waste but functions as an internal storage tank"
+   },
+   "4": {
+    "why": "Spring activity is compared with summer only. Nothing is said about how active tortoises are in autumn.",
+    "where": "between its behaviour in the mild spring months and the peak of summer"
+   },
+   "5": {
+    "why": "Predators take many eggs and hatchlings, and only a few young tortoises grow up, not most.",
+    "where": "only a small fraction surviving to adulthood"
+   }
+  },
+  "e1729d0d-d395-5834-a358-80f11accf81a": {
+   "6": {
+    "why": "Their front legs are shaped like spades, which makes them good tools for digging long shelters.",
+    "where": "Using their powerful, spade-like front limbs"
+   },
+   "7": {
+    "why": "To save water, the waste is not passed as liquid but in a half-solid form, named here.",
+    "where": "tortoises excrete waste as a semi-solid uric acid"
+   },
+   "8": {
+    "why": "After winter rain the desert flowers, and these short-lived plants are what tortoises feed on heavily.",
+    "where": "the desert blooms with annual plants"
+   },
+   "9": {
+    "why": "Many young tortoises die, mostly taken by ravens, foxes and coyotes.",
+    "where": "mortality rates for young tortoises are very high"
+   }
+  },
+  "3715813b-dbad-588c-8d63-18aa9d148952": {
+   "10": {
+    "why": "This very large organ works as a tank, holding water the tortoise can absorb again later.",
+    "where": "They also possess an exceptionally large urinary bladder"
+   },
+   "11": {
+    "why": "In hot, dry months the tortoise rests in its cool burrow, and the passage gives this state a name.",
+    "where": "a state of inactivity known as estivation"
+   },
+   "12": {
+    "why": "Wild desert tortoises often live between 50 years and this upper figure.",
+    "where": "with lifespans often reaching 50 to 80 years in the wild"
+   },
+   "13": {
+    "why": "Building these is said to split the habitat, and they also kill tortoises directly.",
+    "where": "roads acting as both barriers and direct sources of mortality"
+   }
+  },
+  "f9d71835-819d-56a7-89f1-c72b2b7d61f1": {
+   "14": {
+    "why": "Paragraph B says criminals can learn a system's fixed limits and plan their schemes to stay just under them.",
+    "where": "design their schemes to operate just below them"
+   },
+   "15": {
+    "why": "Paragraph D says a machine learning model's reasons are often so complex that they cannot be explained.",
+    "where": "the reasoning behind an ML model's decision is so complex"
+   },
+   "16": {
+    "why": "Paragraph E describes peer group analysis, which judges a payment against what similar customers usually do.",
+    "where": "compares an individual’s financial activities against those of anonymised ‘peer groups’"
+   },
+   "17": {
+    "why": "Paragraph F says technology assists people and an investigator must still use judgement to decide.",
+    "where": "to function as powerful assistants to, not replacements for, human analysts"
+   }
+  },
+  "61888511-1bfb-5f42-b228-536bfd510fde": {
+   "18": {
+    "why": "Fixed limits can be learned and avoided by clever criminals. Cost to small banks and foreign countries are not the weakness.",
+    "where": "Sophisticated criminals can learn these thresholds"
+   }
+  },
+  "b83b92a3-12df-5df6-bbf0-c7b6161add78": {
+   "19": {
+    "why": "These methods compare each payment with that person's own usual pattern, though sudden honest changes can still confuse them.",
+    "where": "creating a ‘behavioural baseline’ for each individual account holder"
+   }
+  },
+  "4b1f8ffd-4408-541b-97ac-718420e78f29": {
+   "20": {
+    "why": "The term refers to not being able to see why the model reached its decision, even when it is accurate.",
+    "where": "so complex that it is virtually unexplainable"
+   }
+  },
+  "49fee088-ab5d-585e-aca6-bfb16cbb6200": {
+   "21": {
+    "why": "Software alerts are only a starting point; the investigator checks further and makes the final call.",
+    "where": "to make a final determination"
+   }
+  },
+  "dcc5e5b9-dae4-5556-b970-997392e43081": {
+   "22": {
+    "why": "Rule-based systems often flagged honest payments as suspicious, annoying customers and costing banks time.",
+    "where": "generating a high volume of ‘false positives’"
+   },
+   "23": {
+    "why": "The statistical method records what is normal for each client and raises an alert when activity differs greatly.",
+    "where": "creating a ‘behavioural baseline’ for each individual account holder"
+   },
+   "24": {
+    "why": "Supervised models learn from millions of earlier payments, both honest ones and confirmed frauds.",
+    "where": "they are ‘trained’ on vast historical datasets"
+   },
+   "25": {
+    "why": "The hard-to-explain reasoning is given this nickname, in quotation marks, in paragraph D.",
+    "where": "comes with a significant trade-off: the 'black box' problem"
+   },
+   "26": {
+    "why": "Paragraph F says current best practice mixes several systems and keeps people involved.",
+    "where": "The current best practice involves a hybrid approach"
+   }
+  },
+  "f1de0e88-d2f2-594c-ac6a-1de4a7ebd90a": {
+   "27": {
+    "why": "Paragraph A sets the old picture of lone geniuses against today's picture of huge research teams.",
+    "where": "Today, the prevailing story has inverted."
+   },
+   "28": {
+    "why": "Paragraph B argues that modern questions need more money, skills and equipment than any one person has.",
+    "where": "the scale and complexity of many frontier research questions demand a collaborative approach"
+   },
+   "29": {
+    "why": "Paragraph C warns that large teams drift towards agreement and may smooth away daring ideas.",
+    "where": "foster a kind of intellectual inertia"
+   },
+   "30": {
+    "why": "Paragraph D joins the two sides: one person supplies the spark and the team tests and develops it.",
+    "where": "providing the conceptual catalyst that sets the collective machinery in motion"
+   },
+   "31": {
+    "why": "Paragraph E shows that Newton and Darwin depended on many other people, which changes the usual story.",
+    "where": "even the archetypal lone geniuses were less solitary than the legends suggest"
+   },
+   "32": {
+    "why": "Paragraph F describes the danger when funders and universities reward large projects far more than independent work.",
+    "where": "runs the hazard of becoming too efficient at producing expected results"
+   }
+  },
+  "21564d1c-63ca-514e-98ba-fd34fe925f62": {
+   "33": {
+    "why": "The writer says pressure to agree in big teams can weaken bold ideas in favour of small, safe steps.",
+    "where": "radical, high-risk hypotheses may be smoothed over"
+   },
+   "34": {
+    "why": "The writer says the opposite: the individual still often provides the key idea that starts the team's work.",
+    "where": "The critical contribution of the individual"
+   },
+   "35": {
+    "why": "Funding for projects is discussed, but the pay of scientists in teams or alone is never mentioned.",
+    "where": "Funding agencies, university promotion committees, and scientific journals"
+   },
+   "36": {
+    "why": "Funders, universities and journals are said to judge in ways that reward big joint projects over lone researchers.",
+    "where": "favours the safety of the collective and can marginalise the lone investigator"
+   }
+  },
+  "e5e687b2-9325-5499-8d8a-ea4a15cd32b9": {
+   "37": {
+    "why": "The paragraph's central worry is that teams prefer safe progress to risky ideas. Meetings are only an added problem.",
+    "where": "may be smoothed over in favour of more predictable, incremental advances"
+   }
+  },
+  "90a18b11-4508-5c26-9f79-38c577f84976": {
+   "38": {
+    "why": "Both men are shown relying on letters and data from others, which challenges the image of working alone.",
+    "where": "less solitary than the legends suggest"
+   }
+  },
+  "2144cf16-6f07-5445-823d-e7abede7ff63": {
+   "39": {
+    "why": "Rewarding safe team projects may push aside unusual ideas that could change science but lack early agreement.",
+    "where": "systematically sideline the disruptive, transformative ideas"
+   }
+  },
+  "8e8d2cf2-61f5-54f0-8c1c-96820899a08c": {
+   "40": {
+    "why": "The writer values both teamwork and individual insight, and ends by asking for a variety of approaches.",
+    "where": "a healthy scientific one needs a diversity of approaches"
+   }
+  }
+ }
+}

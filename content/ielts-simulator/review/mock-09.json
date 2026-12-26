@@ -1,0 +1,381 @@
+{
+ "mock": "09",
+ "units": {
+  "3fa3f6a1-9961-54ae-b260-9f9ef7491584": {
+   "1": {
+    "why": "The caller spells his surname letter by letter, B-O-W-D-E-N, and confirms it when the worker repeats it back.",
+    "where": "Yes, it's Bowden. That's B-O-W-D-E-N."
+   },
+   "2": {
+    "why": "He first says Station Road, then apologises because that is his old home. The current address is on Mill Road.",
+    "where": "I'm now at 14 Mill Road."
+   },
+   "3": {
+    "why": "A house with a big garden is only his wish for the future. Right now he lives on the ground floor in a flat.",
+    "where": "right now I'm in a ground-floor flat"
+   },
+   "4": {
+    "why": "The dog died last year, so it is not a current pet. The only animal he has at the moment is a rabbit.",
+    "where": "At the moment, I just have a rabbit."
+   },
+   "5": {
+    "why": "He says most people want a kitten, but because he works in the daytime, an adult cat would suit him better.",
+    "where": "I think an adult would suit my lifestyle much better"
+   },
+   "6": {
+    "why": "Ninety-five pounds is the standard fee. The price for adult cats, which he wants, is lower: 85 pounds.",
+    "where": "for adult cats it's reduced to 85 pounds"
+   },
+   "7": {
+    "why": "The fee covers a health check, first vaccinations and a microchip, which helps identify a cat that gets lost.",
+    "where": "initial vaccinations, and a microchip so they can be identified"
+   },
+   "8": {
+    "why": "Two dates are offered. He chooses Tuesday the 12th of May, because he works from home that day, not Thursday.",
+    "where": "Tuesday the 12th is perfect."
+   },
+   "9": {
+    "why": "A passport is what people often expect to show, but the shelter only asks for something that proves where you live.",
+    "where": "we actually just require proof of your address"
+   },
+   "10": {
+    "why": "The phone call comes after one week. The visit in person, which the form asks about, happens after three weeks.",
+    "where": "an in-person follow-up visit after 3 weeks"
+   }
+  },
+  "ee70045c-be27-5c23-b649-67e4ea1769ea": {
+   "11": {
+    "why": "The new thing is booking same-day slots on the website. Longer opening hours were tried last year, and calling at 8 am is the old way.",
+    "where": "you can now book same-day slots directly through our website"
+   }
+  },
+  "1af6b4dc-1c8b-59bd-8965-917834a1035f": {
+   "12": {
+    "why": "The waiting room was used in earlier years but became too crowded, so this autumn the clinics move next door to the community hall.",
+    "where": "all flu clinics will actually be held in the community hall next door"
+   }
+  },
+  "896c9fe8-d5b0-5753-9947-29c516c08fbd": {
+   "13": {
+    "why": "A paper form still works, but the app is described as quickest and most recommended. Requests by phone are no longer accepted.",
+    "where": "request them via the pharmacy app on your smartphone"
+   }
+  },
+  "691e4db3-ef08-5078-8ddc-9e362c1e6228": {
+   "14": {
+    "why": "Patients are told not to go to the emergency department unless it is a real emergency; nurses on the regional helpline give advice instead.",
+    "where": "Instead, you should call the regional helpline."
+   }
+  },
+  "786ace52-b252-5761-9163-9b6fdf60210d": {
+   "15": {
+    "why": "The speaker tells patients aged over 65 to bring this with them so their details can be checked quickly.",
+    "where": "you must bring your identity card with you"
+   },
+   "16": {
+    "why": "The pregnant women's session is in the afternoon. It starts at half past two and ends at half past four.",
+    "where": "It starts at 2.30 pm and finishes at 4.30 pm."
+   },
+   "17": {
+    "why": "Every child must come with a parent. An older brother or sister, or a childminder, is not allowed instead.",
+    "where": "every child must be accompanied by a parent"
+   },
+   "18": {
+    "why": "The healthcare workers' clinic is in the late afternoon and evening, starting at 4 pm and finishing at 7 pm.",
+    "where": "running from 4 pm until 7 pm"
+   },
+   "19": {
+    "why": "Appointments are not strictly needed, but booking online is advised so you do not spend a long time waiting.",
+    "where": "book online to avoid a long wait"
+   },
+   "20": {
+    "why": "The last session needs no appointment at all: people simply turn up, and the speaker calls it a drop-in clinic.",
+    "where": "This will be a drop-in clinic"
+   }
+  },
+  "06ba415e-1d3b-545e-a46d-d58cf9058f47": {
+   "21": {
+    "why": "They dropped fast fashion because so much had already been studied; online grocery shopping filled a gap in the research. No supervisor suggested it.",
+    "where": "felt like a better gap in the literature"
+   }
+  },
+  "1328b11a-d76a-5091-a6af-e2c5ed658461": {
+   "22": {
+    "why": "The students worry about length, but Dr. Evans says that is fine. Some questions are leading, so they push people towards answers.",
+    "where": "so you don't influence the respondents' answers"
+   }
+  },
+  "abcad372-f76c-5feb-aad6-362201ea610d": {
+   "23": {
+    "why": "Fifty was their first plan and 150 is called too ambitious. They agree on the number Dr. Evans suggests, one hundred.",
+    "where": "Let's go with 100 then."
+   }
+  },
+  "774e8871-826d-5f9a-9f3e-0c2bd00f702c": {
+   "24": {
+    "why": "University students were the first idea, but the pair switched to young professionals, who usually have more money to spend on deliveries.",
+    "where": "we decided young professionals would be more relevant"
+   }
+  },
+  "7c70f570-30a4-5ead-8dbc-b9e36cc0a8ea": {
+   "25": {
+    "why": "General social media was considered and rejected because of irrelevant replies. The link will go on professional networking sites.",
+    "where": "we're going to post the link on professional networking sites"
+   }
+  },
+  "93b9b523-a05e-5ff2-8730-3125167e072e": {
+   "26": {
+    "why": "The review said the sources are too old. A full rewrite is not needed; they need newer academic work added.",
+    "where": "we definitely need to include more recent academic sources"
+   },
+   "27": {
+    "why": "Readers found it too detailed. Rather than writing it again, they will make it shorter by removing technical descriptions.",
+    "where": "Let's just reduce the length"
+   },
+   "28": {
+    "why": "Adding charts is suggested, but the other student thinks there are already enough and the section might look cluttered, so nothing changes.",
+    "where": "Let's just leave it unchanged for now."
+   },
+   "29": {
+    "why": "Cutting the demographic data is mentioned first, but they decide to put it at the end of the report, where examiners can still see it.",
+    "where": "why don't we move it to an appendix at the end"
+   },
+   "30": {
+    "why": "Small changes would not be enough for this section, because it was rushed and does not sum up the findings, so it needs writing again.",
+    "where": "We need to rewrite it completely."
+   }
+  },
+  "81620a14-b94f-5ed5-ac08-648bda29e734": {
+   "31": {
+    "why": "The lecturer contrasts the old negative view with the modern one: forgetting is not a fault but something highly adaptive.",
+    "where": "Instead, it is a highly adaptive process."
+   },
+   "32": {
+    "why": "Throwing away unimportant details stops the brain from being overwhelmed, which the lecturer describes as preventing cognitive overload.",
+    "where": "the brain prevents cognitive overload"
+   },
+   "33": {
+    "why": "A memory that is not practised gets weaker. The lecturer's word for this practice is \"rehearsed\"; ageing is the older explanation.",
+    "where": "Unless a memory is actively rehearsed, the neural pathway gradually weakens"
+   },
+   "34": {
+    "why": "You might expect physical skills such as playing an instrument, but data shows interference most often affects learning a new language.",
+    "where": "it most frequently disrupts the acquisition of a new language"
+   },
+   "35": {
+    "why": "In proactive interference, older knowledge blocks what you have only just memorised. The lecturer calls that newer information recent data.",
+    "where": "your ability to retrieve recent data"
+   },
+   "36": {
+    "why": "The memory is still stored safely, but the person lacks the specific cues needed to find and use it.",
+    "where": "the specific cues required to locate and access it are missing"
+   },
+   "37": {
+    "why": "Emotional state was once thought most important, but studies show that recalling something in a setting unlike where you learned it matters far more.",
+    "where": "being in a mismatched environment is a far stronger factor"
+   },
+   "38": {
+    "why": "Many people think exercise matters most, but recent trials show that missing sleep speeds up forgetting more than anything else.",
+    "where": "a lack of sleep is what most drastically accelerates forgetting rates"
+   },
+   "39": {
+    "why": "Mild nerves can help attention, but severe stress releases a flood of cortisol that stops the memory centre working for a while.",
+    "where": "severe stress floods the brain with a hormone called cortisol"
+   },
+   "40": {
+    "why": "Drug companies are studying genetics, but this department's future study will look at whether what people eat helps protect memory.",
+    "where": "investigate the impact of diet on memory preservation"
+   }
+  },
+  "46ba7e5c-202e-5bb1-8d3c-ea9670766b34": {
+   "1": {
+    "why": "The passage presents the trade as very old: bark has been harvested for centuries, and Portugal's connection with these forests is deep, so its economic value is not recent.",
+    "where": "For centuries, the bark of these trees has been harvested"
+   },
+   "2": {
+    "why": "The passage gives exactly this name to the layer of bark taken at a tree's first stripping.",
+    "where": "This initial harvest yields a layer of bark known as 'virgin cork'."
+   },
+   "3": {
+    "why": "The writer describes a specially designed axe used today, but says nothing about whether the tools were different in the past.",
+    "where": "Using a specially designed harvesting axe"
+   },
+   "4": {
+    "why": "A tree aged 25 gives only virgin cork. Amadia quality comes from the third harvest onwards, when the tree is at least 43.",
+    "where": "third harvest onwards, when the tree is at least 43 years old"
+   },
+   "5": {
+    "why": "Boiling is said to increase the cork's elasticity and thickness; being more elastic means it is more flexible.",
+    "where": "removes tannins, and increases its elasticity and thickness"
+   }
+  },
+  "9fc197e0-83c2-5880-99c6-52dc19204b6f": {
+   "6": {
+    "why": "Among the environmental roles of cork oaks, the passage lists stopping soil from being worn away.",
+    "where": "by preventing soil erosion, regulating the water cycle"
+   },
+   "7": {
+    "why": "Virgin cork is too uneven for wine stoppers, so it becomes other goods. Flooring materials are named together with insulation panels.",
+    "where": "such as insulation panels and flooring materials"
+   },
+   "8": {
+    "why": "The cuts are made by a skilled worker with a tool designed for the job, a harvesting axe.",
+    "where": "Using a specially designed harvesting axe"
+   },
+   "9": {
+    "why": "Because amadia cork is elastic and does not let liquid through, it closes a bottle with what the passage calls a perfect seal.",
+    "where": "as its elasticity and impermeability create a perfect seal"
+   }
+  },
+  "b68fd1a3-524e-50da-8398-9dbb818ce214": {
+   "10": {
+    "why": "Two conditions come before the first stripping: a trunk of 70 centimetres around and an age of at least 25 years.",
+    "where": "A tree must be at least 25 years old"
+   },
+   "11": {
+    "why": "The passage gives the name straight after saying the work is highly skilled: these workers are called tiradores.",
+    "where": "performed by specialized workers called tiradores"
+   },
+   "12": {
+    "why": "Workers must not cut too deep, because one delicate layer inside the tree makes the bark grow again. The passage gives its scientific name.",
+    "where": "the phellogen, which is responsible for bark regeneration"
+   },
+   "13": {
+    "why": "Boiling does several things: it cleans the cork, makes it thicker and more elastic, and takes these substances out.",
+    "where": "This step cleans the cork, removes tannins"
+   }
+  },
+  "e6119e17-7ba8-587b-a00d-2598d321dbef": {
+   "14": {
+    "why": "This paragraph describes what happens to money straight after a supermarket opens: stallholders report fewer customers and a sharp fall in revenue.",
+    "where": "sharp decline in customer numbers and revenue in the first few months"
+   },
+   "15": {
+    "why": "Official actions appear here: planning rules that protect market districts, help with stall rents and spending on sanitation and shelter.",
+    "where": "local governments might provide direct support through subsidies for stall rentals"
+   },
+   "16": {
+    "why": "Loyalty here comes from personal things rather than price: vendors know names, lend informally and give personal service.",
+    "where": "This loyalty, built on relationships rather than just price"
+   },
+   "17": {
+    "why": "This part explains how a new supermarket may draw more shoppers to the area, some of whom then visit the market without that being planned.",
+    "where": "can inadvertently generate new customers for the very businesses"
+   }
+  },
+  "b954944d-9852-5e14-b17e-eb4ad6cee07f": {
+   "18": {
+    "why": "Cheaper basic foods are called a powerful draw. Convenience is an added challenge, and closures are a result of the drop, not its cause.",
+    "where": "offer staple goods like rice, flour, and cooking oil at significantly lower prices"
+   }
+  },
+  "14ea28ee-f09d-5efb-b103-95f651a16afb": {
+   "19": {
+    "why": "Vendors stop competing on price and sell things with local character or higher quality, including products that supermarkets do not stock.",
+    "where": "or are simply not stocked on supermarket shelves"
+   }
+  },
+  "83042f77-f108-552d-ae5c-d90972986f7a": {
+   "20": {
+    "why": "The paragraph says relationships create loyalty that protects markets. Informal credit is one example only, and supermarkets are described as anonymous, not as copying this.",
+    "where": "forms a defensive barrier for the traditional market"
+   }
+  },
+  "caa63205-3f40-5d46-beff-04f13710a12e": {
+   "21": {
+    "why": "The supermarket works as a 'destination anchor', bringing more shoppers to the district. Infrastructure money comes from local government, not from the supermarket.",
+    "where": "drawing a high volume of shoppers to a commercial area"
+   }
+  },
+  "0d8db388-a914-5150-b5d0-e2b71155c408": {
+   "22": {
+    "why": "The last paragraph opens by saying that the long-term change in a market area shows a process in which traders adapt selectively.",
+    "where": "reflects a process of selective adaptation"
+   },
+   "23": {
+    "why": "Successful sellers rethink what they offer and also improve this for shoppers: the overall customer experience.",
+    "where": "enhance the overall customer experience often find new paths"
+   },
+   "24": {
+    "why": "Making produce look clearly fresher than packaged supermarket food is described as improving its 'freshness perception'.",
+    "where": "improving the 'freshness perception' of their produce"
+   },
+   "25": {
+    "why": "Special prepared meals and local preserves are the examples the passage gives of value-added products.",
+    "where": "the development of value-added products"
+   },
+   "26": {
+    "why": "The market changes its role from selling basics to being a centre for quality food, which the passage calls a new market identity.",
+    "where": "frequently results in a new market identity"
+   }
+  },
+  "638a7d87-f70b-5c18-a175-2f56b5e6bcfd": {
+   "27": {
+    "why": "Paragraph B gives supporters' reasons for teaching budgeting, taxes and rental agreements: they are skills students will definitely use.",
+    "where": "teaching a student a skill they will definitely use"
+   },
+   "28": {
+    "why": "Paragraph C challenges the idea that people must choose between academic and practical learning, calling that choice a false dichotomy.",
+    "where": "framed as a false dichotomy"
+   },
+   "29": {
+    "why": "The focus is that narrow techniques, such as tax procedures, can soon become out of date or stop applying, so their value does not last.",
+    "where": "risk teaching transient techniques at the expense of durable intellectual power"
+   },
+   "30": {
+    "why": "Here the writer reports what hiring managers really want: communication, analysis and adaptability, not ready-taught vocational skills.",
+    "where": "they consistently prioritise candidates with demonstrated abilities"
+   },
+   "31": {
+    "why": "Project-based learning is offered as a way to use academic knowledge on real tasks, joining theory with practice.",
+    "where": "bridging the perceived gap between theory and practice"
+   },
+   "32": {
+    "why": "The final paragraph states what the most practical education is: one producing a mind that can learn, adapt and solve new problems.",
+    "where": "The most practical education of all is one that cultivates a mind"
+   }
+  },
+  "31a152a7-d5a2-5d52-ad3f-e2e5726b3cdd": {
+   "33": {
+    "why": "The writer says the most basic life skills are not taught separately but are left behind by long study of complex subjects.",
+    "where": "they are the cognitive residue of a sustained engagement"
+   },
+   "34": {
+    "why": "The writer does not reject all practical teaching: direct lessons in things nearly everyone needs, such as first aid, are accepted as useful.",
+    "where": "such as basic first aid, can be beneficial"
+   },
+   "35": {
+    "why": "Employers and careers are discussed, but the passage never mentions university entry or a student's chances of getting into a top one.",
+    "where": "many employers tell a different story"
+   },
+   "36": {
+    "why": "The writer argues that whether something feels academic or practical depends mostly on how it is taught, more than on the subject.",
+    "where": "more a product of how they are taught"
+   }
+  },
+  "5dba6ba2-1f26-5687-8c53-1eb97930c1de": {
+   "37": {
+    "why": "Geometry and history are only examples. The point is that studying hard subjects builds reasoning that everyday tasks depend on.",
+    "where": "develops a capacity for rigorous reasoning that is the bedrock"
+   }
+  },
+  "8fabfd27-5830-5e7e-a424-f79d6245eb21": {
+   "38": {
+    "why": "Tax lessons are the example: the procedures may soon change with new laws, or not apply after a move or self-employment.",
+    "where": "obsolete within a few years due to legislative changes"
+   }
+  },
+  "d32abbfa-7797-5c3b-a5b5-efca90c43769": {
+   "39": {
+    "why": "Employers value a person who can learn a new system quickly above one who knows only a particular old one.",
+    "where": "The employee who can learn a new system quickly is more valuable"
+   }
+  },
+  "8d93d357-f7e5-51b2-8208-660e9067ab9d": {
+   "40": {
+    "why": "Following one city's map is fixed knowledge; being able to read any map is a skill that can be used in new situations.",
+    "where": "teaching someone to follow a map of one city instead of"
+   }
+  }
+ }
+}

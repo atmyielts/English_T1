@@ -220,6 +220,9 @@ jobs:
       - name: IELTS Practice mocked route tests (phone widths, en/uz/ru)
         if: matrix.group == 'practice-and-playbooks'
         run: npx playwright install --with-deps chromium && npm --workspace apps/ielts-practice run test:routes
+      - name: IELTS Simulator mocked exam and review tests
+        if: matrix.group == 'simulators'
+        run: npx playwright install --with-deps chromium && npm --workspace apps/ielts-simulator run test:routes
 
   validate:
     runs-on: ubuntu-latest

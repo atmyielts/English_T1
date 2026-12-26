@@ -1,0 +1,357 @@
+{
+ "mock": "21",
+ "units": {
+  "53187609-6e40-51c0-baa9-d4c898299c22": {
+   "1": {
+    "why": "Oliver gives his family name and spells it for the booking, ending with C-E-T-T.",
+    "where": "My surname is Fawcett. Let me spell that for you"
+   },
+   "2": {
+    "why": "He used to give his home landline, but he is never there, so the mobile number is the one to write down.",
+    "where": "it's better to use my mobile. That's 07789 954 321."
+   },
+   "3": {
+    "why": "He removed the mark from the silk tie himself, so the tie stays at home. Besides the suit he brings one other piece.",
+    "where": "So it's just the suit, plus a matching waistcoat."
+   },
+   "4": {
+    "why": "The mark looks like ink because it is dark, but Oliver explains what really caused it at a meeting.",
+    "where": "actually I spilled some coffee on it during a meeting"
+   },
+   "5": {
+    "why": "Besides saying dry clean only, the label forbids something else, which Oliver finds unusual for a suit.",
+    "where": "it also explicitly says no steam"
+   },
+   "6": {
+    "why": "The Standard clean is mentioned first, but he chooses the other level to be sure the stain comes out.",
+    "where": "I think I'd better go with your Premium service"
+   },
+   "7": {
+    "why": "£25 is only the suit's price. Adding the extra item gives the final amount the receptionist states.",
+    "where": "the total comes to £28.50"
+   },
+   "8": {
+    "why": "Wednesday would be normal, but there is a backlog this week, so collection moves one day later.",
+    "where": "it won't be finished until Thursday"
+   },
+   "9": {
+    "why": "The receptionist offers to deliver to his home, but he will be working late and asks for his workplace instead.",
+    "where": "Could you deliver it to my office instead?"
+   },
+   "10": {
+    "why": "He gives his home postcode by mistake, ending 7LY, then corrects it to the one for his workplace.",
+    "where": "The office is DW4 7YL."
+   }
+  },
+  "9264f466-d7f8-5926-801a-334bcd976ff7": {
+   "11": {
+    "why": "Raising money and finding volunteers were more important in other years or are only welcome extras. Today is about safety at home.",
+    "where": "the main focus of today's event is actually promoting home safety awareness"
+   }
+  },
+  "4f43e81f-a79f-5e5c-b5ad-2276ae66ad85": {
+   "12": {
+    "why": "Most people fit alarms correctly and change batteries, but they forget to press the test button every month.",
+    "where": "what most people fail to do is test them on a regular basis"
+   }
+  },
+  "d227ef4d-87cb-58fb-88e7-e314230b6ef4": {
+   "13": {
+    "why": "Water makes a grease fire explode and open windows feed it with oxygen. The advice is to get out and call.",
+    "where": "leave the building immediately and call us from outside"
+   }
+  },
+  "b4c1d0f1-b0a4-5cce-b4f4-1dea1e595640": {
+   "14": {
+    "why": "The station garage is too noisy and the school has no weekend space, so the sessions move down the road.",
+    "where": "take place at the community centre just down the road"
+   }
+  },
+  "b6cd9b8a-e2ab-50fd-9006-22e8fe573a0c": {
+   "15": {
+    "why": "Besides smoke alarms, firefighters look at this because faulty heaters often start fires in winter.",
+    "where": "a major part of the visit involves checking the heating system"
+   },
+   "16": {
+    "why": "The firefighters sit down with residents and help them plan how to get out of their own house.",
+    "where": "assist in providing a free escape plan"
+   },
+   "17": {
+    "why": "Children practise how to leave the classroom calmly and quickly, which the speaker names just before describing it.",
+    "where": "A key activity is practising an evacuation."
+   },
+   "18": {
+    "why": "In class, pupils learn to spot dangers such as overloaded sockets or things left too near a stove.",
+    "where": "learning to identify hazards"
+   },
+   "19": {
+    "why": "Business owners get hands-on practice with the right way to use this in a kitchen or workshop.",
+    "where": "the correct technique for using a fire blanket safely"
+   },
+   "20": {
+    "why": "Owners are helped to write a list of closing-time jobs so that equipment is off before they lock up.",
+    "where": "the process of creating a checklist for their daily closing routines"
+   }
+  },
+  "01b01f49-5c6d-5e1f-83d1-3e5dd65f635d": {
+   "21": {
+    "why": "Arch bridges interested them first, but the council had little data. Suspension bridges have plenty of reports online.",
+    "where": "there's an absolute wealth of inspection reports available online"
+   }
+  },
+  "9e0ea900-006b-5809-a3b5-de92b4b5c435": {
+   "22": {
+    "why": "Liam worried the topic was too wide, but the real problem was that most surveys dated from the nineties.",
+    "where": "most of the structural surveys we found were published in the nineties"
+   }
+  },
+  "24d3ba52-db16-55d1-8c1b-232192083f9d": {
+   "23": {
+    "why": "They planned to group by material, but Dr. Aris prefers groups such as fatigue or corrosion.",
+    "where": "categorise everything by failure mechanism"
+   }
+  },
+  "ffb1a63e-1a62-5477-b9de-54805e68cbd2": {
+   "24": {
+    "why": "A drone was suggested, but flight permits will not arrive in time, so they will use another tool.",
+    "where": "We'll have to rely on the laser scanner instead"
+   }
+  },
+  "c24fbad2-516a-5bbe-bcc7-606ff3c854b2": {
+   "25": {
+    "why": "The projector is Emma's guess. Liam's real worry is fitting a large amount of data into fifteen minutes.",
+    "where": "condensing it into exactly fifteen minutes is going to be incredibly tough"
+   }
+  },
+  "11f4f32d-02ff-5562-b73b-46fff2c3bfb2": {
+   "26": {
+    "why": "Heavy traffic is suggested, but lorries are already restricted; the costly repainting against rust is chosen.",
+    "where": "Let's focus on paint degradation."
+   },
+   "27": {
+    "why": "Cable corrosion comes up first, but the whistling caused by the new railing gives a more unusual example.",
+    "where": "use it to illustrate wind-induced vibration"
+   },
+   "28": {
+    "why": "Joints are suggested, then the tutor mentions currents washing away sediment around the piers, which they accept.",
+    "where": "foundation scouring! Yes, that's a critical issue for marine bridges"
+   },
+   "29": {
+    "why": "Cracking is not yet a problem on this new bridge, but big temperature changes damage the joints between deck sections.",
+    "where": "Let's highlight expansion joint failure."
+   },
+   "30": {
+    "why": "Traffic is the obvious guess, but walkers take much of that strain; the hidden danger is water getting into the cables.",
+    "where": "moisture getting inside the main suspension lines"
+   }
+  },
+  "ae913325-f88e-5c70-a460-42857e107db3": {
+   "31": {
+    "why": "Cast iron could bear heavy loads but could not bend under sudden stress, so it snapped.",
+    "where": "What it really lacked was elasticity."
+   },
+   "32": {
+    "why": "The metal was good, but making it burned huge amounts, and that cost more than paying skilled workers.",
+    "where": "demanded an enormous amount of fuel"
+   },
+   "33": {
+    "why": "Making steel was so slow that it was kept for a few valuable goods, not bridges or buildings.",
+    "where": "it was primarily crafted into weapons"
+   },
+   "34": {
+    "why": "The method was designed to take unwanted substances, especially extra carbon, out of the melted pig iron.",
+    "where": "extract impurities—specifically excess carbon—from molten pig iron"
+   },
+   "35": {
+    "why": "The cold air did not cool the metal; oxygen set the carbon burning and heated it, throwing out sparks.",
+    "where": "This triggered a massive chemical reaction"
+   },
+   "36": {
+    "why": "The time saved was impressive, but the lecturer says the fall of over eighty percent in this mattered most.",
+    "where": "Bessemer slashed the cost of production by over eighty percent"
+   },
+   "37": {
+    "why": "Builders were slow to use the new steel. Railway companies bought it first to replace worn iron ones.",
+    "where": "They desperately needed durable rails"
+   },
+   "38": {
+    "why": "Before steel frames, tall buildings needed thick bases because the heavy stone and brick above set the height limit.",
+    "where": "limit on a building's height was dictated by the sheer weight of masonry"
+   },
+   "39": {
+    "why": "The inner steel grid carried the weight, so these no longer held the building up and only kept weather out.",
+    "where": "This effectively removed the structural burden from the walls."
+   },
+   "40": {
+    "why": "More stone decoration was possible, but the biggest change was fitting wide openings that let in daylight.",
+    "where": "they could now fit expansive windows into the facades"
+   }
+  },
+  "c4f19a4f-6862-56bc-a0df-0917d22596c5": {
+   "1": {
+    "why": "The passage says the techniques have stayed largely the same for centuries, which is the opposite of major change.",
+    "where": "techniques that have remained largely unchanged for centuries"
+   },
+   "2": {
+    "why": "Two clays are blended, and the coarse one is there to give the pot body and strength.",
+    "where": "a coarse variety for body and strength"
+   },
+   "3": {
+    "why": "Raku is said to be unpredictable, but the passage never compares how hard the two styles are to learn.",
+    "where": "the Raku technique is built on unpredictability"
+   },
+   "4": {
+    "why": "A national body helped potters reach bigger markets and promoted their work in other countries as well as at home.",
+    "where": "promoting their work at home and abroad"
+   },
+   "5": {
+    "why": "The clay sources are called limited and in need of careful management, so future supply is not certain.",
+    "where": "the specific clay sources are finite"
+   }
+  },
+  "7eee2829-0ab9-5072-89eb-d534367040a5": {
+   "6": {
+    "why": "The tradition has been at the centre of who the villagers are for over three hundred years.",
+    "where": "has been central to the village’s identity"
+   },
+   "7": {
+    "why": "The finer of the two clays is included to make the outside of the pot feel even.",
+    "where": "a finer one for a smooth surface"
+   },
+   "8": {
+    "why": "In the last stage the pots are covered in plant and animal matter, such as dung, and the smoke turns them black.",
+    "where": "the pottery is smothered in organic materials such as dried manure"
+   },
+   "9": {
+    "why": "Skills are handed down directly because production is often arranged in these places run by relatives.",
+    "where": "Production is often organised within family workshops"
+   }
+  },
+  "58fe64ad-e2e5-5709-b524-b32feca4b4b6": {
+   "10": {
+    "why": "Before firing, potters rub each dry piece with river stones, which presses the surface and makes it shine.",
+    "where": "carefully polished with semi-precious stones"
+   },
+   "11": {
+    "why": "Unlike the controlled Chamba method, this style removes red-hot pots and welcomes surprising patterns.",
+    "where": "the Raku technique is built on unpredictability"
+   },
+   "12": {
+    "why": "Artesanías de Colombia is described with these words, and it helped artisans reach wider markets.",
+    "where": "National bodies, such as Artesanías de Colombia, have offered crucial support"
+   },
+   "13": {
+    "why": "Low-priced copies from factories that look like Chamba Ware put constant pressure on the potters.",
+    "where": "competition from cheaper, factory-made imitations"
+   }
+  },
+  "9103b1f7-9fe7-59cb-bb0f-17c0b4f4179f": {
+   "14": {
+    "why": "Paragraph C says biophilic design can be expensive at the start and that plants and water features need looking after.",
+    "where": "The initial financial outlay can be substantial"
+   },
+   "15": {
+    "why": "Paragraph E says confusing corridors in old hospitals leave people lost and make their worry worse.",
+    "where": "This sense of disorientation can exacerbate anxiety"
+   },
+   "16": {
+    "why": "Paragraph B reports Ulrich's comparison of patients who saw trees with patients who saw a brick wall.",
+    "where": "the first to rigorously quantify the therapeutic effect"
+   },
+   "17": {
+    "why": "Paragraph F says control over lighting, temperature and blinds helps patients feel less powerless.",
+    "where": "granting patients a degree of control over their immediate environment"
+   }
+  },
+  "b0733a0b-2c69-52fe-832c-1f50f1dd94e0": {
+   "22": {
+    "why": "People who could see trees left hospital sooner after their operation than those facing a wall.",
+    "where": "had shorter postoperative stays"
+   },
+   "23": {
+    "why": "The passage warns that setting up gardens and water features costs a lot of money at the start.",
+    "where": "The initial financial outlay can be substantial"
+   },
+   "24": {
+    "why": "Abstract art was sometimes read negatively and made this feeling stronger instead of calming patients.",
+    "where": "negative interpretations that actually increased feelings of anxiety"
+   },
+   "25": {
+    "why": "To help people find their way, designers arrange spaces sensibly so that visitors can see where they are going.",
+    "where": "This involves creating logical layouts with clear sightlines"
+   },
+   "26": {
+    "why": "Choosing lighting, temperature and blinds gives patients back the feeling that they can decide things for themselves.",
+    "where": "A final key element in reducing patient stress is the restoration of personal agency."
+   }
+  },
+  "08157d95-5160-5010-88ee-b0c962702646": {
+   "27": {
+    "why": "Paragraph A says asking simply whether homework works is itself the problem, because it hides the details.",
+    "where": "this binary perspective is itself a fundamental problem"
+   },
+   "28": {
+    "why": "Paragraph B gives the usual arguments in favour, such as practice and independence, with Cooper's research behind them.",
+    "where": "Proponents of homework have long argued that it fulfils several essential educational functions."
+   },
+   "29": {
+    "why": "Paragraph C lists stress, lost free time and the unfair advantage some pupils have at home.",
+    "where": "This can transform homework from a tool of learning into an engine of inequality."
+   },
+   "30": {
+    "why": "Paragraph D questions the research itself, since a link between homework and grades does not prove a cause.",
+    "where": "targets not homework itself but the research used to evaluate it"
+   },
+   "31": {
+    "why": "Paragraph E contrasts drills with projects and says different kinds of task should not be treated as one.",
+    "where": "Treating all out-of-school assignments as a single category is a critical flaw"
+   },
+   "32": {
+    "why": "Paragraph F says homework does little for young children but matters for older teenagers preparing for university.",
+    "where": "The developmental stage of the student is another vital"
+   }
+  },
+  "92ba766c-8602-56c0-9281-c588342553b0": {
+   "33": {
+    "why": "The writer explains that the studies show a connection only and cannot prove homework produces better grades.",
+    "where": "cannot definitively prove that homework *causes* better grades"
+   },
+   "34": {
+    "why": "The writer says the opposite: the academic reason for homework is particularly weak for the youngest pupils.",
+    "where": "the academic case for homework is especially weak"
+   },
+   "35": {
+    "why": "Calculation drills and research projects are compared as task types, but maths and creative subjects are never ranked.",
+    "where": "A worksheet filled with repetitive calculation drills"
+   },
+   "36": {
+    "why": "The last paragraph says clearly that the evidence gives no support to getting rid of homework completely.",
+    "where": "The evidence does not support the complete abolition of homework"
+   }
+  },
+  "a13ec186-6eef-5564-a8cc-92ea2f0119d0": {
+   "37": {
+    "why": "The writer's complaint is the for-or-against framing, which hides how complicated the question is.",
+    "where": "It obscures the nuances of a complex issue"
+   }
+  },
+  "27e64034-7fc6-5669-8885-3165103a22e7": {
+   "38": {
+    "why": "Much of the evidence is correlational, so motivated pupils may simply do more. Cooper's work is an example, not the problem.",
+    "where": "cannot definitively prove that homework *causes* better grades"
+   }
+  },
+  "7e52e465-4868-5deb-a022-700a7e55800d": {
+   "39": {
+    "why": "The two tasks show that one kind of homework may do very little while another is extremely useful.",
+    "where": "One type of homework might yield minimal benefits"
+   }
+  },
+  "985d5921-a723-5a3b-9b7a-4511241c60fc": {
+   "40": {
+    "why": "The writer wants people to ask how particular tasks can serve clear goals for particular pupils.",
+    "where": "how* specific assignments can be designed to support clear learning goals"
+   }
+  }
+ }
+}

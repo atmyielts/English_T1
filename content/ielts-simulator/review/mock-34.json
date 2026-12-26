@@ -1,0 +1,351 @@
+{
+ "mock": "34",
+ "units": {
+  "9d11c340-4c40-5483-9270-a266b700f183": {
+   "1": {
+    "why": "He gives the name and spells it out after being asked for his surname.",
+    "where": "It's Barclay. That's B-A-R-C-L-A-Y"
+   },
+   "2": {
+    "why": "The firm has dropped the second word of its name, so only the first part should go on the form.",
+    "where": "we just dropped the 'Medical' part of our name"
+   },
+   "3": {
+    "why": "A large conference hall is suggested, but he only has a small team and needs a smaller room.",
+    "where": "We just need the Boardroom, if that's available"
+   },
+   "4": {
+    "why": "The 12th was the first plan; because some directors are away, the meeting moved three days later.",
+    "where": "we've pushed it back to the 15th of October"
+   },
+   "5": {
+    "why": "Eighteen people were invited, but four said no, which leaves this number on the day.",
+    "where": "we'll definitely be fourteen on the day"
+   },
+   "6": {
+    "why": "Theatre style is rejected as poor for discussion; he chooses the shape that lets everyone see each other.",
+    "where": "let's go with the U-shape, please"
+   },
+   "7": {
+    "why": "A flipchart comes free and is useful, but what they mainly need is something to show their slides.",
+    "where": "the main thing we'll need is a projector"
+   },
+   "8": {
+    "why": "Tea and coffee are already mentioned. He asks for one extra and turns down lunch because they are eating out.",
+    "where": "Could we also get some biscuits?"
+   },
+   "9": {
+    "why": "Fifty-five pounds is the normal hourly price; the weekday special reduces it.",
+    "where": "It brings it down to forty-five pounds an hour"
+   },
+   "10": {
+    "why": "Cancelling is free with a week's notice. The 48 hours mentioned is when a fee applies.",
+    "where": "you let us know at least 7 days before the booking"
+   }
+  },
+  "86e1e52e-e953-5944-bfc3-d5245dc49b3a": {
+   "11": {
+    "why": "From the entrance, turn right into the East corridor and walk to the large room at its far end.",
+    "where": "The Registration Desk is the large room at the very end"
+   },
+   "12": {
+    "why": "In the West corridor, this is the second room on the left, just after a storage cupboard.",
+    "where": "the second one, just past it, is Speaker Support"
+   },
+   "13": {
+    "why": "Attendees find it as soon as they come in: it is the first room on their left at the Main Entrance.",
+    "where": "there's a room immediately on their left"
+   },
+   "14": {
+    "why": "Walk straight past the central foyer into the North corridor; it is the large room on the right.",
+    "where": "There's a large room on the right-hand side"
+   },
+   "15": {
+    "why": "It is on the right side of the West corridor, facing the storage cupboard across the way.",
+    "where": "directly opposite the storage closet"
+   }
+  },
+  "5e2ce2e5-a527-5110-984d-2a3a106ac729": {
+   "16": {
+    "why": "On arrival, volunteers collect two things in the staff room: this item and a yellow t-shirt.",
+    "where": "pick up your badge and your volunteer t-shirt"
+   },
+   "17": {
+    "why": "After check-in, each person receives one of these, holding the schedule and gifts from sponsors.",
+    "where": "you need to hand out the conference bags"
+   },
+   "18": {
+    "why": "Caterers deal with food and drink, so the volunteers' job at the break is tidying these off the tables.",
+    "where": "ensure all cups are cleared from the tables"
+   },
+   "19": {
+    "why": "Attendees use the main dining hall, which is crowded; volunteers have a quieter room to themselves.",
+    "where": "we've arranged for you to eat in the library"
+   },
+   "20": {
+    "why": "In an emergency people should be guided to the closest way out, and lifts must not be used.",
+    "where": "direct attendees to the nearest exit"
+   }
+  },
+  "d2e3a760-afad-5d77-93b1-00b24e1a1a67": {
+   "21": {
+    "why": "Music festivals were too hard to access, but the university hosts many conferences, so participants are guaranteed.",
+    "where": "we have a guaranteed pool of participants"
+   }
+  },
+  "b84b69fe-0a3b-508e-8e06-12eead811152": {
+   "22": {
+    "why": "There is plenty of research, but mostly about medical conferences, so little matched their technology focus.",
+    "where": "hard to find studies relevant to our specific focus"
+   }
+  },
+  "44c21329-5a20-5446-97d4-fe1d31fa59b0": {
+   "23": {
+    "why": "Personal details first might make people quit, so the lecturer wants an opening about how they found the event.",
+    "where": "start with a broad question about their overall impression"
+   }
+  },
+  "8ff7dcfb-431c-52d9-9e21-c1af46898a90": {
+   "24": {
+    "why": "Paper copies and email both have problems. They settle on a code people can scan while still seated.",
+    "where": "put a large QR code on the final presentation slide"
+   }
+  },
+  "4fee6a40-4551-5941-a1fd-0eb1a4e433bf": {
+   "25": {
+    "why": "The prize voucher cannot be funded, but organisers agree to share recordings and slides early with people who answer.",
+    "where": "give respondents early access to the presentation recordings and slides"
+   }
+  },
+  "7f13bae8-d8b6-5e78-a17d-b37a65bc45f8": {
+   "26": {
+    "why": "\"How were the facilities?\" is too vague, so people need to know exactly what is being asked about.",
+    "where": "You need to clarify the wording"
+   },
+   "27": {
+    "why": "Five written answers would take too long on a phone; scoring from one to five is much quicker.",
+    "where": "use a rating scale from one to five instead"
+   },
+   "28": {
+    "why": "Company names may be private or sensitive, so people should not be forced to answer this part.",
+    "where": "You should make that part optional"
+   },
+   "29": {
+    "why": "A separate contractor runs the food and organisers cannot change it, so the question has no use.",
+    "where": "just delete it completely"
+   },
+   "30": {
+    "why": "People find it hard to think of topics on the spot, so a sample idea would help them.",
+    "where": "It would really help if you provide an example"
+   }
+  },
+  "8a47b8a6-a4f0-54e7-b926-164436bf6fe2": {
+   "31": {
+    "why": "Members did not give prepared speeches; they read out what other scientists had written to them.",
+    "where": "members would simply read out letters they had received"
+   },
+   "32": {
+    "why": "Coaches were slow and dangerous; trains finally let professionals from distant cities meet regularly.",
+    "where": "the expansion of the railway across the country"
+   },
+   "33": {
+    "why": "Cold War research money gave academics budgets to pay for registration and travel.",
+    "where": "With this sudden availability of funding"
+   },
+   "34": {
+    "why": "To get permanent jobs in a competitive market, researchers had to become known and respected in their field.",
+    "where": "actively build a professional reputation"
+   },
+   "35": {
+    "why": "Trains served national meetings and the telephone is a distraction; cheap flights made worldwide gatherings practical.",
+    "where": "the introduction of affordable jet travel in the nineteen sixties"
+   },
+   "36": {
+    "why": "A forty-five-minute talk leaves only a few minutes afterwards, too little to examine the data critically.",
+    "where": "it rarely leaves sufficient time for debate"
+   },
+   "37": {
+    "why": "Organisers expect keynotes to be the highlight, but attendees say ideas start over coffee.",
+    "where": "sparked during the coffee breaks"
+   },
+   "38": {
+    "why": "Researchers stand by their posters so that passers-by can question and criticise work that is not yet published.",
+    "where": "generate immediate feedback on unpublished or preliminary research"
+   },
+   "39": {
+    "why": "People leave with a set of contacts that later helps with joint projects, grants and jobs.",
+    "where": "they leave having formed a network"
+   },
+   "40": {
+    "why": "Regional drive-to events were predicted, but the industry chose a mix of attending in person and watching online.",
+    "where": "the industry has rapidly embraced hybrid formats"
+   }
+  },
+  "a0f7ecb1-9250-5cca-9899-1b2a5788b93a": {
+   "1": {
+    "why": "Though they live at sea and breathe air, reproduction forces the females to come ashore to lay.",
+    "where": "mature female turtles undertake an immense journey back to shore"
+   },
+   "2": {
+    "why": "These two are only examples: \"many species, including\" them, return to their birth beach.",
+    "where": "Many species, including the well-known Loggerhead"
+   },
+   "3": {
+    "why": "False crawls are mentioned as something she does before choosing a spot, but no reason about confusing predators is given.",
+    "where": "sometimes making several false crawls on different nights"
+   },
+   "4": {
+    "why": "All four flippers make the shallow pit, but only the back pair dig the deeper chamber.",
+    "where": "using only her rear flippers with surprising dexterity"
+   },
+   "5": {
+    "why": "The statement swaps the sexes: sand above 31 degrees gives mainly females, and cooler sand gives males.",
+    "where": "Warmer sand, typically above 31°C, produces mostly females"
+   }
+  },
+  "5166b225-80fd-5e96-9481-67b48660244d": {
+   "6": {
+    "why": "The passage names this ability just before describing it: going back decades later to the beach of birth.",
+    "where": "exhibit a behaviour called natal homing"
+   },
+   "7": {
+    "why": "These are attempts across the sand, on different nights, that end without a nest being made.",
+    "where": "sometimes making several false crawls on different nights"
+   },
+   "8": {
+    "why": "With her rear flippers she digs out a deep space shaped like a flask to hold the eggs.",
+    "where": "she excavates a much deeper, flask-shaped egg chamber"
+   },
+   "9": {
+    "why": "Sand above 31 degrees mostly produces females; cooler sand mostly produces males.",
+    "where": "Warmer sand, typically above 31°C, produces mostly females"
+   }
+  },
+  "201127a0-770d-52a0-9e5d-fb75f3a36431": {
+   "14": {
+    "why": "This paragraph sets fixed prices for a type of item against judging each piece one by one.",
+    "where": "Pricing strategies vary considerably between different charity retail chains"
+   },
+   "15": {
+    "why": "It goes step by step through what happens to unsold goods: price cuts, outlet stores, recycling and export.",
+    "where": "The lifecycle of a donated item does not end"
+   },
+   "16": {
+    "why": "Broken or dirty goods cost money, because charities must pay a company to take them away.",
+    "where": "a direct cost to charities, which have to pay"
+   },
+   "17": {
+    "why": "Goods are moved to specialist shops or listed online, where they can earn more than in the local branch.",
+    "where": "to ensure items reach the market where they will achieve"
+   }
+  },
+  "d9420d78-045e-5572-a44a-95771f303f82": {
+   "22": {
+    "why": "Cutting the price, often by a lot, is meant to make someone buy the item soon.",
+    "where": "to encourage a quick sale"
+   },
+   "23": {
+    "why": "Items that still do not sell after a price cut may go to a shop with deep discounts.",
+    "where": "moved to an outlet store"
+   },
+   "24": {
+    "why": "For clothes staying in the country, the last step is sending the fabric to be processed again.",
+    "where": "the final option within the country is often textile recycling"
+   },
+   "25": {
+    "why": "Some charities bundle unsold goods for export, where merchants in other countries buy them.",
+    "where": "sold to merchants in overseas markets"
+   },
+   "26": {
+    "why": "The unsold goods are described as sitting still and earning nothing, until exporting turns them into money.",
+    "where": "provides income from otherwise stagnant stock"
+   }
+  },
+  "3e9456f9-5103-58f0-a234-b4e13c10d4af": {
+   "27": {
+    "why": "The opening says both sides' assumptions may be flawed and the uniform stands in for bigger worries.",
+    "where": "the core assumptions underpinning these familiar arguments may be flawed"
+   },
+   "28": {
+    "why": "This paragraph tests whether uniforms really reduce differences between rich and poor students.",
+    "where": "A central pillar of the pro-uniform argument"
+   },
+   "29": {
+    "why": "The writer doubts that the clothes cause better behaviour; a strong school culture may explain both.",
+    "where": "difficult to establish a direct causal link between the attire"
+   },
+   "30": {
+    "why": "Here the claim that uniforms crush individuality is questioned, since teenage fashion is itself shaped by others.",
+    "where": "tends to romanticise the notion of adolescent self-expression"
+   },
+   "31": {
+    "why": "Not having to choose an outfit each morning is presented as a relief that reduces anxiety.",
+    "where": "a uniform can act as a welcome reprieve"
+   },
+   "32": {
+    "why": "The final paragraph moves beyond clothing and asks schools to decide together with students and parents.",
+    "where": "developed in collaboration with the students and parents"
+   }
+  },
+  "52616d71-e31f-5d09-8906-4286f9989f0f": {
+   "33": {
+    "why": "The writer says competition moves to shoes, bags and phones, so it does not stop.",
+    "where": "status competition does not simply vanish"
+   },
+   "34": {
+    "why": "Good order may come from the school's existing culture, with the uniform only a sign of it.",
+    "where": "a symptom of an underlying institutional ethos"
+   },
+   "35": {
+    "why": "The writer doubts this, calling teenage fashion a kind of conformity driven by friends, influencers and adverts.",
+    "where": "may not be the authentic expression of individuality"
+   },
+   "36": {
+    "why": "Cultural values are mentioned, but the writer never compares how well uniforms work in different countries.",
+    "where": "deeply ingrained cultural values about individualism"
+   }
+  },
+  "1c3feea3-8668-5170-915c-12abc473384c": {
+   "37": {
+    "why": "Both sides sound sensible, yet the writer calls the usual framing too simple and its assumptions possibly wrong.",
+    "where": "the debate is frequently framed in overly simplistic terms"
+   }
+  },
+  "05028507-6e56-557f-aaec-3b59b837a405": {
+   "38": {
+    "why": "Schools able to introduce uniforms well may already have had better discipline, so the clothes need not be the cause.",
+    "where": "already predisposed to better discipline"
+   }
+  },
+  "18d584a0-b8a2-55b3-8c84-10a3c41aabb6": {
+   "39": {
+    "why": "The writer points out that peers, influencers and marketing push teenagers to dress alike even without a uniform.",
+    "where": "teenage fashion choices are themselves a form of conformity"
+   }
+  },
+  "8dbe069b-129d-5f7f-a31f-7e4eea6828f4": {
+   "40": {
+    "why": "No single verdict is offered; each school community should talk the matter through for itself.",
+    "where": "for individual school communities to engage in a more nuanced conversation"
+   }
+  },
+  "cd282083-eb14-5eb0-883a-ae095a11c24b": {
+   "10": {
+    "why": "The nest must not be washed away, so she goes further up the beach than the sea normally reaches.",
+    "where": "she selects an area well above the high-tide line"
+   },
+   "11": {
+    "why": "The number of soft, leathery eggs is given as an average.",
+    "where": "which number approximately 110 on average"
+   },
+   "12": {
+    "why": "Sex is not fixed at fertilisation; how warm the sand is decides it.",
+    "where": "but by the temperature of the sand around the nest"
+   },
+   "13": {
+    "why": "Lights from buildings and streets confuse hatchlings, so they head inland.",
+    "where": "artificial lighting from buildings and streets can disorient hatchlings"
+   }
+  }
+ }
+}

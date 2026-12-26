@@ -1,0 +1,146 @@
+{
+ "mock": "13",
+ "repairs": [
+  {
+   "unit": "b6b43bf1-d657-5ac0-84d5-9bde26b0cd51",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "zones"
+   ],
+   "reason": "The lecture says \"These safe zones\"."
+  },
+  {
+   "unit": "41e9dfd5-40eb-59f1-8ae4-4463ee783deb",
+   "q": "5",
+   "op": "replace_text",
+   "old": "The hive tool is mainly used to collect propolis for commercial sale.",
+   "new": "Beekeepers can sell the propolis that they remove with a hive tool.",
+   "reason": "The old statement could be judged False as well as Not Given."
+  },
+  {
+   "unit": "20d1f850-fa45-57d3-9b43-06a5bce1b02b",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "syrup"
+   ],
+   "reason": "Complete answer from the passage."
+  },
+  {
+   "unit": "20d1f850-fa45-57d3-9b43-06a5bce1b02b",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "maximum",
+    "peak"
+   ],
+   "reason": "Both complete the sentence with the passage's meaning."
+  },
+  {
+   "unit": "20d1f850-fa45-57d3-9b43-06a5bce1b02b",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "cluster"
+   ],
+   "reason": "\"cluster\" alone is complete."
+  },
+  {
+   "unit": "e72ddb1c-333c-54b5-91f9-f74dbc067eaa",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "smoker",
+    "a smoker"
+   ],
+   "reason": "The smoker is what masks the signals."
+  },
+  {
+   "unit": "abb26612-c8c4-534e-8f57-989747eff390",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "trust"
+   ],
+   "reason": "\"trust\" alone is complete."
+  },
+  {
+   "unit": "abb26612-c8c4-534e-8f57-989747eff390",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "debriefings"
+   ],
+   "reason": "\"debriefings\" alone is complete."
+  },
+  {
+   "unit": "b6b43bf1-d657-5ac0-84d5-9bde26b0cd51",
+   "q": "31",
+   "op": "replace_text",
+   "old": "Bird Navigation during Long-Distance Migration\nWrite",
+   "new": "Write",
+   "reason": "The title was printed twice."
+  },
+  {
+   "unit": "b6b43bf1-d657-5ac0-84d5-9bde26b0cd51",
+   "q": "34",
+   "op": "replace_text",
+   "old": "Magnetic field: Evidence suggests a biological compass is located in the bird's {{34}}.",
+   "new": "Magnetic field: A built-in compass may help birds when the sky is {{34}}.",
+   "reason": "Later research did not support a compass in the beak. This detail is spoken and true."
+  },
+  {
+   "unit": "b6b43bf1-d657-5ac0-84d5-9bde26b0cd51",
+   "q": "34",
+   "op": "set_answers",
+   "values": [
+    "cloudy",
+    "overcast"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "41e9dfd5-40eb-59f1-8ae4-4463ee783deb",
+   "q": "4",
+   "op": "replace_text",
+   "old": "Beekeepers should avoid opening the hive during winter.",
+   "new": "Beekeepers interfere with the hive as little as possible during winter.",
+   "reason": "The passage never speaks of opening the hive."
+  },
+  {
+   "unit": "41e9dfd5-40eb-59f1-8ae4-4463ee783deb",
+   "q": "5",
+   "op": "replace_text",
+   "old": "Beekeepers can sell the propolis that they remove with a hive tool.",
+   "new": "A hive tool costs less than the other equipment that a beekeeper needs.",
+   "reason": "The old wording gave away Q13."
+  },
+  {
+   "unit": "abb26612-c8c4-534e-8f57-989747eff390",
+   "q": "25",
+   "op": "replace_text",
+   "old": "developing {{blank_25}} is crucial",
+   "new": "developing cognitive {{blank_25}} is crucial",
+   "reason": "\"Mental readiness\" fitted the old line."
+  },
+  {
+   "unit": "abb26612-c8c4-534e-8f57-989747eff390",
+   "q": "25",
+   "op": "set_answers",
+   "values": [
+    "resilience",
+    "cognitive resilience"
+   ],
+   "reason": "Follows the new line."
+  },
+  {
+   "unit": "abb26612-c8c4-534e-8f57-989747eff390",
+   "q": "24",
+   "op": "replace_text",
+   "old": "this method cannot replicate the genuine",
+   "new": "this method cannot easily create the",
+   "reason": "In the passage 'genuine' belongs to a different noun."
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "mock": "35",
+ "repairs": [
+  {
+   "unit": "2715b9a9-18be-5ddd-b2ce-70cc50f23e1c",
+   "q": "36",
+   "op": "add_answers",
+   "values": [
+    "lifting machinery",
+    "machinery"
+   ],
+   "reason": "The lecturer says \"specialized lifting machinery had to be engineered\"."
+  },
+  {
+   "unit": "2715b9a9-18be-5ddd-b2ce-70cc50f23e1c",
+   "q": "37",
+   "op": "add_answers",
+   "values": [
+    "transport",
+    "shipping"
+   ],
+   "reason": "The lecture says cheap transport replaced expensive shipping."
+  },
+  {
+   "unit": "080dd49a-7430-51f6-bce6-09e2b3ab5255",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "flavour",
+    "flavor",
+    "flavor profile"
+   ],
+   "reason": "\"the milk's flavour\" completes the sentence; American spelling."
+  },
+  {
+   "unit": "080dd49a-7430-51f6-bce6-09e2b3ab5255",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "bacteria"
+   ],
+   "reason": "\"unwanted bacteria\" completes the sentence."
+  },
+  {
+   "unit": "bb076fef-13d3-530c-9db4-8415f10f5d8a",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "3 cm",
+    "3cm",
+    "3 centimetres",
+    "3 centimeters",
+    "three centimeters"
+   ],
+   "reason": "Digits, abbreviation and American spelling."
+  },
+  {
+   "unit": "bb076fef-13d3-530c-9db4-8415f10f5d8a",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "animals"
+   ],
+   "reason": "Answers what was given the whey."
+  },
+  {
+   "unit": "bb076fef-13d3-530c-9db4-8415f10f5d8a",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "10-13",
+    "10-13 C",
+    "10 to 13",
+    "10-13 degrees"
+   ],
+   "reason": "Same range written in normal ways."
+  },
+  {
+   "unit": "d82b38ce-7938-5253-bcd3-12dd73c62548",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "engagement",
+    "outreach"
+   ],
+   "reason": "Both complete \"proactive ...\" with passage words."
+  },
+  {
+   "unit": "d82b38ce-7938-5253-bcd3-12dd73c62548",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "workshops"
+   ],
+   "reason": "Completes the sentence with the passage word."
+  },
+  {
+   "unit": "d82b38ce-7938-5253-bcd3-12dd73c62548",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "projections"
+   ],
+   "reason": "\"dynamic projections\" completes the sentence."
+  },
+  {
+   "unit": "d82b38ce-7938-5253-bcd3-12dd73c62548",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "talks"
+   ],
+   "reason": "\"talks with the director before the performance\" is complete."
+  },
+  {
+   "unit": "2715b9a9-18be-5ddd-b2ce-70cc50f23e1c",
+   "q": "32",
+   "op": "replace_text",
+   "old": "- regular {{32}} of cargo",
+   "new": "- regular {{32}} of cargo, the biggest drain on profits",
+   "reason": "\"Breakages\" also fitted the old note."
+  },
+  {
+   "unit": "2715b9a9-18be-5ddd-b2ce-70cc50f23e1c",
+   "q": "38",
+   "op": "replace_text",
+   "old": "- production shifted to regions offering cheaper {{38}}",
+   "new": "- production shifted to regions where {{38}} were lower",
+   "reason": "The old answer was the same as in question 31."
+  },
+  {
+   "unit": "2715b9a9-18be-5ddd-b2ce-70cc50f23e1c",
+   "q": "38",
+   "op": "set_answers",
+   "values": [
+    "wages"
+   ],
+   "reason": "The only word that fits the new note."
+  },
+  {
+   "unit": "bb076fef-13d3-530c-9db4-8415f10f5d8a",
+   "q": "10",
+   "op": "replace_text",
+   "old": "10. What substance is created when bacteria convert the sugar in milk? {{10}}",
+   "new": "10. From which part of young animals was rennet obtained in the past? {{10}}",
+   "reason": "The old question repeated question 7."
+  },
+  {
+   "unit": "bb076fef-13d3-530c-9db4-8415f10f5d8a",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "stomachs",
+    "the stomachs",
+    "stomach",
+    "the stomach"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "bb076fef-13d3-530c-9db4-8415f10f5d8a",
+   "q": "12",
+   "op": "replace_text",
+   "old": "12. Historically, what were often given the whey that was drained from the curds? {{12}}",
+   "new": "12. For many centuries, which creatures were fed the whey drained from the curds? {{12}}",
+   "reason": "Clearer English."
+  },
+  {
+   "unit": "989b97fd-d3cc-577a-84e5-650827dc89d7",
+   "q": "37",
+   "op": "replace_text",
+   "old": "In the third paragraph, what does the writer suggest about the financial aspects of gap years?",
+   "new": "In the third paragraph, what does the writer say about students from poorer families?",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "989b97fd-d3cc-577a-84e5-650827dc89d7",
+   "q": "37",
+   "op": "replace_text",
+   "old": "They primarily benefit students who need to earn money for their studies.",
+   "new": "They usually borrow money in order to travel abroad.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "989b97fd-d3cc-577a-84e5-650827dc89d7",
+   "q": "37",
+   "op": "replace_text",
+   "old": "They can highlight and potentially increase existing social inequalities.",
+   "new": "They may have to take low-paid work near home.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "989b97fd-d3cc-577a-84e5-650827dc89d7",
+   "q": "37",
+   "op": "replace_text",
+   "old": "The most valuable experiences are usually the most expensive ones.",
+   "new": "They are often given free places on volunteer programmes.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "989b97fd-d3cc-577a-84e5-650827dc89d7",
+   "q": "37",
+   "op": "replace_text",
+   "old": "Most students can afford a gap year with careful financial planning.",
+   "new": "They tend to use the year better than wealthier students.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "1077b36e-cd9a-5064-8fb0-a8d637c37fb9",
+   "q": "38",
+   "op": "replace_text",
+   "old": "What is the writer's main criticism of the 'gap year industry' in the fifth paragraph?",
+   "new": "According to the fifth paragraph, what may happen to people who buy a ready-made gap year trip?",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "1077b36e-cd9a-5064-8fb0-a8d637c37fb9",
+   "q": "38",
+   "op": "replace_text",
+   "old": "It offers experiences that are often inauthentic and overly controlled.",
+   "new": "They may spend most of their time with other travellers.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "1077b36e-cd9a-5064-8fb0-a8d637c37fb9",
+   "q": "38",
+   "op": "replace_text",
+   "old": "It fails to provide adequate safety and support for young travellers.",
+   "new": "They may be given too little protection from danger.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "1077b36e-cd9a-5064-8fb0-a8d637c37fb9",
+   "q": "38",
+   "op": "replace_text",
+   "old": "Its primary goal is to ensure travellers benefit local economies.",
+   "new": "They may bring great benefits to the places they visit.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "1077b36e-cd9a-5064-8fb0-a8d637c37fb9",
+   "q": "38",
+   "op": "replace_text",
+   "old": "It has made taking a gap year more difficult for most students.",
+   "new": "They may have to pay more than they expected.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "2e2b5471-a521-5949-8f0b-0cd55fd9d3c6",
+   "q": "39",
+   "op": "replace_text",
+   "old": "In the sixth paragraph, the writer suggests that the benefits of a gap year",
+   "new": "In the sixth paragraph, what extra advantage of the alternatives to travel does the writer mention?",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "2e2b5471-a521-5949-8f0b-0cd55fd9d3c6",
+   "q": "39",
+   "op": "replace_text",
+   "old": "Are mainly found in experiences outside of one's home country.",
+   "new": "Returning to education sooner than planned",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "2e2b5471-a521-5949-8f0b-0cd55fd9d3c6",
+   "q": "39",
+   "op": "replace_text",
+   "old": "Can be achieved without travelling internationally.",
+   "new": "Building contacts that are useful for a career",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "2e2b5471-a521-5949-8f0b-0cd55fd9d3c6",
+   "q": "39",
+   "op": "replace_text",
+   "old": "Depend on working in a professional internship.",
+   "new": "Finishing a university degree in less time",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "2e2b5471-a521-5949-8f0b-0cd55fd9d3c6",
+   "q": "39",
+   "op": "replace_text",
+   "old": "Are only available to those who take a full year off.",
+   "new": "Avoiding pressure from friends and family",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  }
+ ]
+}

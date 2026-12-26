@@ -1,0 +1,44 @@
+{
+ "mock": "10",
+ "options": {
+  "a2ec35a1-b745-5027-a5d0-b880ef153bb3": [
+   "Weaknesses in the evidence for lasting benefits",
+   "Learning from the process of disagreement",
+   "Ways in which household tasks can do harm",
+   "The traditional case for giving children jobs at home",
+   "Choosing tasks that suit a child's age",
+   "Research suggesting that attitude matters more than the task",
+   "Dividing housework fairly between parents",
+   "Strengthening the family unit rather than the individual child"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "a2ec35a1-b745-5027-a5d0-b880ef153bb3": {
+   "27": {
+    "why": "The paragraph explains the old and popular belief that chores make children responsible adults. The writer expresses doubt only in the last sentence.",
+    "where": "championed for generations as a vital tool for instilling responsibility, diligence, and a sound work ethic"
+   },
+   "28": {
+    "why": "The writer says there is little firm proof that chores lead to success as an adult. Other things, such as involved parents, may be the real cause.",
+    "where": "The presumed causal link between childhood chores and adult success is not as robustly supported by empirical evidence as its proponents often suggest."
+   },
+   "29": {
+    "why": "After describing a long study, the writer argues that chores help most when children see them as a way to help the family. Age three is only a detail, so the heading about age is wrong.",
+    "where": "The pedagogical value, it seems, lies less in the task itself and more in the framing."
+   },
+   "30": {
+    "why": "The writer moves away from the idea of improving one child's character. Chores are described as something that holds the whole family together.",
+    "where": "shift the focus from individual character-building to familial cohesion"
+   },
+   "31": {
+    "why": "The paragraph describes two kinds of damage: arguments at home and old ideas about the roles of boys and girls. It does not discuss how parents share the housework.",
+    "where": "their potential to become a significant source of domestic friction"
+   },
+   "32": {
+    "why": "The writer says that arguing about chores can teach children to manage time, negotiate and find a compromise. So the disagreement itself has value.",
+    "where": "the negotiation, and even the conflict, surrounding them can be a valuable learning experience in itself"
+   }
+  }
+ }
+}

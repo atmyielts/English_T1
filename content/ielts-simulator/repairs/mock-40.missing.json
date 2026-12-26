@@ -1,0 +1,63 @@
+{
+ "mock": "40",
+ "options": {
+  "1cb5df71-8283-54fc-96a4-26e85b20d9ad": [
+   "The ability to describe every detail that appears on the stage",
+   "The ability to imitate the voices of the actors",
+   "The ability to fit short descriptions between spoken lines",
+   "The ability to operate the theatre's sound equipment"
+  ],
+  "26f4c0cc-b24c-5fa1-8d54-e1041ba82c08": [
+   "allow theatres to spend less on special equipment",
+   "offer a more reliable signal than radio systems",
+   "work equally well on every type of smartphone and tablet",
+   "require no technical knowledge from the audience"
+  ],
+  "ba97f613-3a9b-5e36-b67b-2655e1e26bbd": [
+   "Changing the story so that it is easier to follow",
+   "Creating a comfortable setting in which nobody is judged",
+   "Providing the latest technical aids for people with disabilities",
+   "Keeping the audience quiet so that nobody is disturbed"
+  ],
+  "65a7dacf-0ddd-516e-90bf-eec761f7a480": [
+   "It costs less than employing trained interpreters",
+   "It has been accepted by everyone in the theatre world",
+   "It keeps interpreters away from the main action",
+   "It makes support for disabled people part of the artwork"
+  ]
+ },
+ "keys": {
+  "26f4c0cc-b24c-5fa1-8d54-e1041ba82c08": {
+   "option_id": "f3g4h5i6-j7k8-4l9m-n0o1-p2q3r4s5t6u7-opt-1"
+  },
+  "65a7dacf-0ddd-516e-90bf-eec761f7a480": {
+   "option_id": "l3m4n5o6-p7q8-4r9s-t0u1-v2w3x4y5z6a7-opt-4"
+  }
+ },
+ "notes": {
+  "1cb5df71-8283-54fc-96a4-26e85b20d9ad": {
+   "18": {
+    "why": "The describer must speak in the short breaks when actors are silent. Descriptions have to be brief and cover only the important things, so describing every detail is wrong.",
+    "where": "a skilled audio describer must artfully weave their descriptions into the pauses in dialogue"
+   }
+  },
+  "26f4c0cc-b24c-5fa1-8d54-e1041ba82c08": {
+   "19": {
+    "why": "People use their own phones, so the theatre can buy fewer devices. Reliability, suitable phones and technical skill are all described as problems of the new system.",
+    "where": "This approach offers greater flexibility and can reduce hardware costs for the theatre"
+   }
+  },
+  "ba97f613-3a9b-5e36-b67b-2655e1e26bbd": {
+   "20": {
+    "why": "The most important thing is a friendly atmosphere where people can move and make noise. The passage says this matters more than technical aids and that the show itself is not greatly changed.",
+    "where": "This model prioritises a welcoming and non-judgmental atmosphere over technical aids."
+   }
+  },
+  "65a7dacf-0ddd-516e-90bf-eec761f7a480": {
+   "21": {
+    "why": "In creative access, an interpreter can become part of the show instead of a separate service. Only some people praise it and the debate continues, so 'everyone' is too strong.",
+    "where": "seeks to embed accessibility into the aesthetic of the production itself"
+   }
+  }
+ }
+}

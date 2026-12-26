@@ -1,0 +1,313 @@
+{
+ "mock": "13",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Highfield Dental Clinic. How can I help you today?"
+   },
+   {
+    "speaker": "Patient",
+    "text": "Hello there. I'd like to register as a new patient and book an appointment, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Let's get your details first. What's your first name?"
+   },
+   {
+    "speaker": "Patient",
+    "text": "Yes, my first name is Oliver."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his first name is Oliver. Oliver has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Highfield Dental Clinic. How can I help you today?"
+   },
+   {
+    "speaker": "Patient",
+    "text": "Hello there. I'd like to register as a new patient and book an appointment, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Let's get your details first. What's your first name?"
+   },
+   {
+    "speaker": "Patient",
+    "text": "Yes, my first name is Oliver."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great, thanks Oliver. And could you give me your surname, please?"
+   },
+   {
+    "speaker": "Patient",
+    "text": "Yes, my surname is Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thank you. Now, I need your current home address for our records."
+   },
+   {
+    "speaker": "Patient",
+    "text": "I've just moved to 14 Willow Road. Actually, sorry, it's Willow Avenue. I'm still getting used to the new place."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Not a problem, Willow Avenue. And what is the best contact number to reach you on?"
+   },
+   {
+    "speaker": "Patient",
+    "text": "I think my mobile phone is probably the best way to reach me. The number is 07988 456 221."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Got that. Before we look at appointments, do you have any existing medical conditions we should be aware of?"
+   },
+   {
+    "speaker": "Patient",
+    "text": "Well, I used to have a mild allergy to penicillin when I was younger, but the doctor cleared that years ago. I do have asthma though, so I always carry an inhaler."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, I'll make a note of the asthma on your file just so the dentist is aware."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "So, what seems to be the trouble today?"
+   },
+   {
+    "speaker": "Patient",
+    "text": "I chipped a tooth over the weekend. It's not causing me any pain right now, but I'd like to get it sorted before it gets worse."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I see. Let me check our availability. We have an emergency slot tomorrow, the 15th of April, if you can make it."
+   },
+   {
+    "speaker": "Patient",
+    "text": "Tomorrow is quite difficult with my work schedule. Do you have anything on Thursday the 17th of April instead?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me check... Yes, we do. I have a slot at 4.30 in the afternoon."
+   },
+   {
+    "speaker": "Patient",
+    "text": "That's a bit late for me to get back for the school run. Is there an earlier one, maybe around 4.15?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, 4.15 is perfectly fine. You'll be seeing Dr. Green. She specializes in restorative work."
+   },
+   {
+    "speaker": "Patient",
+    "text": "That sounds good. Could you tell me how much the initial consultation will be?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "The standard examination is £60, but we will likely need to take an X-ray, which is an additional £45."
+   },
+   {
+    "speaker": "Patient",
+    "text": "Okay, that sounds reasonable enough. I'll make sure to bring my card to pay on the day."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. We usually send out an appointment reminder a day before. We can do that by email or send a text message."
+   },
+   {
+    "speaker": "Patient",
+    "text": "A text message is definitely more convenient for me. I rarely check my personal emails during the day."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "All booked in, Oliver. We'll see you on Thursday."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Director of Studies",
+    "text": "Hello everyone, and welcome to the Oakwood English Language School. I'm Sarah, the Director of Studies. First things first, the placement tests. You'll take these shortly to determine your class level. Now, before you head into the exam room, you will need to show your passport to the invigilator. We used to ask you to pay outstanding fees at this point, but since payments are handled online, don't worry about that. And you'll have your photo taken for your ID card after the test is finished. Moving on to school policies. The most important is our attendance rule. To receive your certificate, it is essential that students attend eighty percent of classes. If you're unwell, please send an email rather than trying to call the office. Also, be punctual. If you are more than fifteen minutes late—not ten as it says in the old handbook—you will not be allowed into the classroom. Regarding study materials, you're probably wondering how to get your textbooks. In the past, students bought them from the reception desk, causing massive queues. Now, you will simply collect them from the teacher in the first class tomorrow morning. You can order extra grammar books online, but the main coursebook is provided in class. Finally, our social programme. Our Friday conversation club is very popular. While Wednesdays are dedicated to exam preparation, the Friday sessions are much more relaxed. The focus is entirely on local culture and history, which is a great way to learn about the city. We did run a session on job interview skills recently, but that won't be repeated until next month."
+   },
+   {
+    "speaker": "Director of Studies",
+    "text": "Now, let's talk about the self-study resources available to you outside of regular class hours. First, in the library on the second floor, we have a large collection of graded readers. These are simplified novels that are excellent for improving your vocabulary. You are welcome to take these home, and you can borrow up to three books at a time. If you want to work on your speaking, we have specialized pronunciation software. This isn't available on your personal devices; it's installed on the machines in the Computer Lab on the ground floor. Because it's very popular, you do need to book a slot in advance. For reading practice, we provide daily newspapers. We keep them down in the Student Lounge so you can read them while you have your coffee. Please note that these cannot be removed from the room. If you need extra practice with your tenses, head over to the self-access centre. There are filing cabinets full of grammar worksheets. To make it easy for you to find what you need, they are all organised by level, from beginner right up to advanced. For those of you planning to take exams, we have plenty of exam practice papers. These are kept securely in the main office. You can't just help yourself to them; you need to ask the receptionist for a copy. Lastly, we have extra listening exercises available digitally. These are hosted on the school website. To access them, just use your student password to log in. So, those are the main resources to help you study independently."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "Come in, Chloe and Liam. Have a seat. I understand you want to discuss the progress of your geography project on coastal erosion?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, thanks Dr. Harrison. We've collected most of our data, but we want to make sure we're on the right track before we start writing up the analysis."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Of course. So, remind me, why did you choose this specific topic?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, originally, we thought about looking at urban heat islands. But you suggested we focus on a physical geography topic."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, but we actually settled on coastal erosion because of the massive damage from last month's storm right here in town. It felt much more relevant to study a significant local issue."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Mm, a very practical choice. How did you get on with the background reading?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I struggled a bit with the literature review. At first, I thought there weren't enough academic papers available on our specific coastline."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But there were actually loads of papers! The real issue was that most of the data was from the 1990s. We needed recent figures, and the studies were just too old to be useful."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Yes, coastal dynamics change rapidly. What about your methodology? How did you measure the beach profiles?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, we really wanted to use a drone for aerial mapping. We thought it would give us a perfect 3D model."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but the department's drone was booked out for the whole month. So instead, we had to rely on a theodolite to measure the angles and distances manually."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Actually, traditional surveying equipment like a theodolite is often more reliable in windy coastal conditions anyway. What did you find at East Beach?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Looking at East Beach, I expected a huge volume of sand to be missing after the winter storms."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, the total amount of sand lost wasn't that shocking. What really caught me off guard was the rate at which it occurred. Most of the beach disappeared in just one weekend!"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a crucial observation. Looking at your draft here, your graphs are excellent, so visualising the data clearly isn't a problem."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Do you think we need to compare different types of waves?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Not necessarily. However, you've barely mentioned storm frequency. You really need to link the erosion rates to specific weather events to make your analysis robust."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, I see. We can definitely add a section correlating the erosion spikes with the meteorological data."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Now, let's look at the second part of your project, where you propose coastal defense strategies for different locations."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. We looked at five different sites. First is West Bay. The local council recently proposed building a concrete sea wall there."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But that would completely destroy the natural look of the bay, which relies on tourism. I think adding more sand, you know, beach nourishment, is a much better approach."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "True, it's softer and keeps the beach intact. Let's recommend that instead of the wall."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good reasoning. What about Sandy Point? The dunes there are collapsing quite badly."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Sandy Point is tricky. We could use rock armour at the base of the dunes to absorb the wave energy?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I'm not sure. The cheapest and most effective way to stabilize dunes is actually planting vegetation. The roots hold the sand together naturally."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, you're right. Marram grass would work perfectly there. Let's go with that."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. And North Cliff? That's a high-risk area."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, North Cliff has houses right on the edge. They need something solid at the base to stop the undercutting."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Have you considered an offshore breakwater to reduce the wave power before it hits the cliff?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We did look into that, but the water is too deep offshore. A sea wall built directly against the cliff base is really the only viable way to protect those homes."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Agreed. Now, Pine Cove is mostly low-lying farmland, and it's flooding constantly during high tides."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Maybe we could install groynes to trap the sand and build up the beach?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, fighting nature there is just too expensive given the low land value. It might be better to just let it flood. Managed retreat makes the most economic sense."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, we just move the defenses further inland. That makes sense for agricultural land."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Very pragmatic. And your final location, Silver Beach?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "The main issue at Silver Beach is longshore drift. The current is pulling all the sand down the coast, leaving the beach bare."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So we need wooden barriers stretching out into the sea to catch the sediment as it moves along."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. Groynes are definitely the best choice to interrupt that drift and rebuild the beach profile."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It sounds like you both have a very solid grasp of the management strategies. Just make sure you justify each choice clearly in your final report."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We will. Thanks for your help, Dr. Harrison!"
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Welcome to this week’s biology lecture. Today, we’re going to look at one of the most remarkable phenomena in the natural world: how birds navigate during long-distance migration. When we consider that species like the Arctic Tern travel from pole to pole every year, the sheer mechanics of how they find their way are truly astounding. First, I want to briefly touch on early theories and observations. For centuries, humanity was baffled by the sudden disappearance of birds in winter. Aristotle even proposed that they simply hibernated underground. It wasn't until the late nineteenth century that we began to gather empirical data. Historically, researchers didn't have access to the satellite tracking tags we use today. Instead, their primary method involved capturing a bird and fastening a tiny metal ring around its lower limb. If that bird was later caught or found dead thousands of miles away, scientists could finally map the route. Another early observation concerned juvenile birds. A major question was: how do first-time migrants know where to go? Many assumed they simply followed older, more experienced flock members. However, displacement experiments—where young birds were transported away from their normal route and released alone—proved otherwise. Even in isolation, these juveniles headed in the correct migratory direction. This demonstrated that they depend entirely on instinct, passed down through generations, rather than any learned behaviour, to complete their initial journey. Moving on, let's examine the actual sensory mechanisms that make this incredible navigation possible. Visual cues are, of course, crucial. Diurnal migrants—those flying during the day—use the position of the sun to orient themselves. But a vast number of species actually travel in the dark to avoid predators and overheating. For decades, people assumed these nocturnal flyers relied on the illumination of the moon. But planetarium experiments in the 1960s revealed that it is, in fact, the stars that provide a reliable celestial map. Birds learn the rotation of the night sky around the pole star while still in the nest. But what happens on overcast days or cloudy nights? This brings us to the earth's magnetic field. Evidence strongly suggests that birds possess a built-in biological compass. Initially, biologists hypothesized that this magnetic receptor was located in the brain or perhaps the inner ear. However, more recent anatomical studies have pinpointed this complex sensory system within the upper part of the beak. It appears that specific nerve endings there detect the angle and intensity of magnetic fields. Then there is olfactory mapping. While most birds have a poor sense of smell, certain species, particularly tube-nosed seabirds, are an exception. These birds travel thousands of miles over featureless oceans where visual landmarks simply don't exist. They don't use the sun or stars for fine-scale targeting; instead, they navigate by scent, picking up the unique chemical signature of their nesting sites from miles away. Another fascinating, and somewhat newly understood, ability is the detection of infrasound. This is extremely low-frequency noise, well below the range of human hearing. Birds can hear the deep rumbling produced by natural geographical features. For instance, they might detect the crashing of distant ocean waves, or the wind deflecting off a massive mountain range. By hearing these low frequencies, birds can build a topographical map of the landscape hundreds of miles ahead of them. Finally, I want to discuss some recent discoveries regarding environmental threats to bird navigation. Human activity is drastically altering the migratory landscape. Artificial light is a major problem. When nocturnal migrants pass over brightly lit urban areas, you might think they'd just be temporarily blinded. In reality, the glare causes profound confusion. The birds lose their stellar cues and end up circling illuminated buildings endlessly, often until they drop from exhaustion. Climate change is another critical factor. Because spring temperatures are rising, plants and insects are emerging earlier in the year. However, birds are timing their departures from their wintering grounds based on daylight hours, which remain unchanged. Consequently, they arrive at their northern breeding destinations too late to capitalize on the maximum abundance of insects, which they desperately need to feed their growing chicks. What can be done about this? Conservationists are working hard to mitigate these threats. While protecting isolated wetlands is certainly helpful, what's urgently required is the establishment of continuous corridors that span multiple countries. These safe zones would provide reliable habitat and dark skies along the entire migratory flyway. Looking ahead, future research is shifting its focus. We already know that chemical pollution and habitat loss are devastating, but scientists are now looking into the invisible spectrum. Specifically, they are designing large-scale studies to see if ambient radio waves from our telecommunications networks might interfere with the birds' internal magnetic compass. Understanding this could be the next great frontier in avian conservation. Alright, next week we will look at..."
+   }
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "mock": "19",
+ "repairs": [
+  {
+   "unit": "eab89ac3-a407-57a9-96fb-72de891269bf",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "pumped hydro"
+   ],
+   "reason": "The recording names it as the dominant storage approach."
+  },
+  {
+   "unit": "eab89ac3-a407-57a9-96fb-72de891269bf",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "terrain",
+    "mountainous terrain",
+    "landscape"
+   ],
+   "reason": "Same requirement as stated in the recording."
+  },
+  {
+   "unit": "eab89ac3-a407-57a9-96fb-72de891269bf",
+   "q": "37",
+   "op": "add_answers",
+   "values": [
+    "fluids"
+   ],
+   "reason": "The recording says the fluids are stored in tanks."
+  },
+  {
+   "unit": "eab89ac3-a407-57a9-96fb-72de891269bf",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "ceramic alternative",
+    "solid layer"
+   ],
+   "reason": "Both are the recording's words for the replacement."
+  },
+  {
+   "unit": "8539aca0-ab59-5728-a4d2-449d048d29a1",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "protein fibers"
+   ],
+   "reason": "American spelling."
+  },
+  {
+   "unit": "b0af746c-57b0-5889-8f0b-0415d05af5f5",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "80-90",
+    "80-90 C",
+    "80 to 90",
+    "80 to 90 degrees",
+    "80-90 degrees",
+    "80 to 90°C"
+   ],
+   "reason": "Normal ways of writing the range."
+  },
+  {
+   "unit": "b0af746c-57b0-5889-8f0b-0415d05af5f5",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "cellulose",
+    "cellulose-based",
+    "cellulose fibers"
+   ],
+   "reason": "Answers 'which type of fibres'."
+  },
+  {
+   "unit": "99783b93-bcbe-58bd-9a8a-0244bbed5eab",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "nuanced understanding"
+   ],
+   "reason": "The passage's own words for what technology cannot replace."
+  },
+  {
+   "unit": "99783b93-bcbe-58bd-9a8a-0244bbed5eab",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "academic performance"
+   ],
+   "reason": "Named beside attendance rates as a simple measure."
+  },
+  {
+   "unit": "passage-1",
+   "q": "0",
+   "op": "replace_text",
+   "old": "placed in a non-reactive pot, covered with water, and heated.",
+   "new": "placed in a non-reactive pot and covered with water.",
+   "reason": "The next sentence repeated the heating."
+  },
+  {
+   "unit": "8539aca0-ab59-5728-a4d2-449d048d29a1",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "dull"
+   ],
+   "reason": "The passage gives both words."
+  }
+ ]
+}

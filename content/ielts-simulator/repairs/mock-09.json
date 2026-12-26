@@ -1,0 +1,120 @@
+{
+ "mock": "09",
+ "repairs": [
+  {
+   "unit": "786ace52-b252-5761-9163-9b6fdf60210d",
+   "q": "15",
+   "op": "replace_text",
+   "old": "ONE WORD AND/OR A NUMBER",
+   "new": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+   "reason": "The only answer in the recording, \"identity card\", is two words."
+  },
+  {
+   "unit": "81620a14-b94f-5ed5-ac08-648bda29e734",
+   "q": "37",
+   "op": "add_answers",
+   "values": [
+    "context",
+    "physical context"
+   ],
+   "reason": "The lecture says \"the physical context doesn't match\"."
+  },
+  {
+   "unit": "81620a14-b94f-5ed5-ac08-648bda29e734",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "cortisol"
+   ],
+   "reason": "The lecture names cortisol as the stress hormone that blocks retrieval."
+  },
+  {
+   "unit": "b68fd1a3-524e-50da-8398-9dbb818ce214",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "amadia"
+   ],
+   "reason": "The term the passage introduces is 'amadia'."
+  },
+  {
+   "unit": "b68fd1a3-524e-50da-8398-9dbb818ce214",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "boiling",
+    "boiling in water"
+   ],
+   "reason": "Same procedure in noun form, within the limit."
+  },
+  {
+   "unit": "46ba7e5c-202e-5bb1-8d3c-ea9670766b34",
+   "q": "3",
+   "op": "replace_text",
+   "old": "The tools used by tiradores have changed",
+   "new": "The tools used to cut cork have changed",
+   "reason": "The old wording gave away Q11."
+  },
+  {
+   "unit": "passage-1",
+   "q": "0",
+   "op": "replace_text",
+   "old": "the endangered Iberian Lynx",
+   "new": "the rare Iberian Lynx",
+   "reason": "The lynx was moved from Endangered to Vulnerable in 2024."
+  },
+  {
+   "unit": "b68fd1a3-524e-50da-8398-9dbb818ce214",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "25",
+    "25 years old"
+   ],
+   "reason": "Same answer."
+  },
+  {
+   "unit": "b68fd1a3-524e-50da-8398-9dbb818ce214",
+   "q": "12",
+   "op": "replace_text",
+   "old": "What is the term for the high-grade cork that is produced from the third harvest?",
+   "new": "What is the name of the inner layer from which new bark grows?",
+   "reason": "Statement 4 and Q9 gave the old answer away."
+  },
+  {
+   "unit": "b68fd1a3-524e-50da-8398-9dbb818ce214",
+   "q": "12",
+   "op": "set_answers",
+   "values": [
+    "phellogen",
+    "the phellogen"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "b68fd1a3-524e-50da-8398-9dbb818ce214",
+   "q": "13",
+   "op": "replace_text",
+   "old": "After being cured, what procedure makes the cork thicker and more flexible?",
+   "new": "Which substances does boiling remove from the cork?",
+   "reason": "Statement 5 gave the old answer away."
+  },
+  {
+   "unit": "b68fd1a3-524e-50da-8398-9dbb818ce214",
+   "q": "13",
+   "op": "set_answers",
+   "values": [
+    "tannins"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "46ba7e5c-202e-5bb1-8d3c-ea9670766b34",
+   "q": "4",
+   "op": "replace_text",
+   "old": "Cork of 'amadia' quality is harvested when the tree is 25 years old.",
+   "new": "Cork of 'amadia' quality is obtained from the second harvest onwards.",
+   "reason": "The old wording gave away question 10."
+  }
+ ]
+}

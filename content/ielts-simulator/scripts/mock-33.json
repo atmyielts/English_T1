@@ -1,0 +1,277 @@
+{
+ "mock": "33",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Good morning, Bloom and Grow Florists. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'd like to place an order for a corporate event we're having next week."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Certainly, I can help with that. First of all, could I take your name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Julian."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Julian. Julian has been written in the answer space."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Good morning, Bloom and Grow Florists. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'd like to place an order for a corporate event we're having next week."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Certainly, I can help with that. First of all, could I take your name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Julian."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Thanks, Julian. And what is your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my surname is Fawcett. I'll spell that for you, it's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Great, I've got that written down. Are you calling on behalf of a specific company?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I'm from the HR department at Bridges. We are located just down the street from your shop."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Oh yes, I know it well. And what kind of office event are the flowers for? An anniversary?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, we usually do order for anniversaries, but this time it's for a retirement. One of our senior directors is leaving."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Oh, how lovely. So when would you need the delivery to be made?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "The party is on Friday the 26th of May, but we'd actually like the flowers delivered a bit earlier, on the 24th, so we can set them up."
+   },
+   {
+    "speaker": "Florist",
+    "text": "That is absolutely fine. Where should our driver bring them when they arrive at the building?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Normally they go to the main reception, but the receptionist will be away. Could you have them taken directly to the boardroom instead?"
+   },
+   {
+    "speaker": "Florist",
+    "text": "Not a problem, I will make a note of that. Now, what sort of floral arrangement were you thinking of?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm not entirely sure. I know she really dislikes lilies, so definitely avoid those. I was thinking perhaps some yellow roses, as they're her absolute favorite."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Yellow roses are beautiful and very popular right now. We offer three sizes for our bouquets: small, medium, and large."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The large might take up too much space on the table. Let's go with the medium one, that should be just right."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Excellent choice. Would you like a message card included with the flowers?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, please. Just a short note saying 'Thank you for your outstanding leadership' over the years."
+   },
+   {
+    "speaker": "Florist",
+    "text": "That's a very nice message. Let's look at the cost. The medium rose bouquet is usually fifty-five pounds, but since you're a local business, I can offer a discount, bringing it down to forty-five pounds."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's very generous of you, thank you. I will pay by card over the phone in a moment."
+   },
+   {
+    "speaker": "Florist",
+    "text": "Perfect. Finally, I just need a contact number for the delivery driver, just in case they get lost."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, my mobile number is 07789 554 321. Sorry, wait, that's my personal one. The work mobile is 07789 554 333."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Volunteer Coordinator",
+    "text": "Hello everyone, and welcome to the Oakwood Botanical Garden. I'm Sarah, the volunteer coordinator, and we're thrilled to have you join our team. Now, before we head out into the gardens, I want to go over a few key things. First, regarding your main priority this week. I know many of you are eager to help with the watering schedules, but the maintenance staff are handling that due to the recent dry spell. We also won't start the new greenhouse routines until next month. So, for this week, your primary focus will be plant labelling. We have hundreds of new specimens that need proper identification tags before the weekend. Next, you'll inevitably get visitor questions while you're out there. If you don't know the answer, please don't just guess. In the past, we asked volunteers to direct visitors to the main office, but that's quite a long walk for some people. Instead, we now want you to use the garden app on your smartphones. We've loaded it with a comprehensive plant database, so you can look up answers right on the spot. As for the dress code, you might have noticed the permanent staff wearing green shirts. You don't need to wear those, and while we strongly recommend sturdy boots, they aren't strictly mandatory. However, you must wear your name badges at all times so visitors know who you are. Finally, for your breaks, you'll need to know where the volunteer break room is. It used to be located right next to the public cafe, but it got far too noisy. We've recently moved it behind the glasshouses. It's much quieter there. Just don't confuse it with the staff room near the East Gate."
+   },
+   {
+    "speaker": "Volunteer Coordinator",
+    "text": "Okay, let's look at the specific tasks and areas you'll be assigned to. I've put together a table for you to follow. Starting with the Herb Garden, your task here is plant labelling. When you're writing out the new labels, the most important thing is to ensure the spelling is correct. We've had a few embarrassing mistakes on our Latin names recently, so please double-check that before you put the signs in the ground. Moving on to the Tropical House, you'll be helping with the daily greenhouse routines. Your main job isn't watering, but rather checking the humidity levels. The automated misters sometimes fail, so we need a manual check every morning to keep the tropical plants happy. Now, some of you will be stationed at the Information Desk to handle visitor questions. We've just printed a completely updated map of the gardens. Please make sure you hand out the new map to everyone who asks for directions, as the old ones show paths that are currently closed for maintenance. For those assigned to pruning tasks, you'll be working down at the Rose Walk. The bushes have grown quite wild over the summer. Because the thorns are particularly sharp this year, it is absolutely essential that you wear thick gloves. We have spares in the shed if you forget yours. Regarding watering schedules, a few of you will assist in the Nursery. When you're watering the seedlings there, aim the hose directly at the soil. It's crucial that you avoid getting the leaves wet, as this can encourage fungal diseases in the young plants. Lastly, if you're helping at the Main Entrance with ticket checks, punctuality is key. The gates open to the public at 10 am, but we need you at your station, ready to go, by 9.30 am at the latest. That gives us time to brief you on any large tour groups arriving that day. Right, if you'd all like to follow me, we'll head out to the gardens."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Dr. Aris, thanks for meeting with us to discuss our drought-resistant plant project. We've made some progress, but we've hit a few snags."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Happy to help. I see you started with Aloe vera. Was that because it's so readily available in the university greenhouse?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, we thought about that, but we picked it because, um, there's a wealth of existing literature on its water retention. It gave us a really solid baseline."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good reasoning. And how is the experimental setup going so far?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, we prepared a custom soil mix, but we noticed an issue. I initially worried the pH was, you know, too acidic for succulents."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but the pH tested fine in the end. The real problem was that it just retained moisture for too long. It didn't drain fast enough, which completely defeats the purpose of a drought stress test."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Ah, right. Root rot is a major risk there. Have you considered adjusting your artificial lighting to increase evaporation?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We did look into that, but wouldn't it be better to just alter the watering schedule instead?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Actually, Emma, you're right. Extending the dry periods between watering will simulate drought much more accurately than messing with the lamps. Let's go with that."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Makes sense. Even with the current setup, the preliminary data was interesting. I fully expected the leaves to turn yellow or brown under stress."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But they stayed totally green, didn't they?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly! What really shocked me was when we checked below the surface. The root growth was completely stunted. I just didn't anticipate that happening so quickly."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So, moving into phase two, we need a new variable. I was originally thinking we could manipulate temperature variations in the greenhouse."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But the climate control system is broken, remember? We can't reliably change the temperature in there right now."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, true. In that case, let's look at humidity levels instead. We can easily use moisture domes to control how dry the air gets around the leaves."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent pivot. Now, let's talk about the specific plant groups you're testing next."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, we have five different species for the next phase. Let's figure out the specific modifications for each. Starting with the Agave plants."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "They're growing faster than expected. Should we add some liquid fertilizer to support them?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I don't think they need nutrients. They're actually getting root-bound. We really need to move them into larger containers."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Fair point. Let's change the pot size for the Agave then."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "What about the Sedum? They looked a bit droopy yesterday afternoon."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, they're suffering from that drainage issue we mentioned earlier. I think we should mix in a lot more grit and use a sandier soil for them."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good idea. Now, the Lavender is an interesting one. It's supposed to be drought-tolerant, but the leaves are crisping up under the grow lights."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Maybe we should spray them with water?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "No, that might cause fungal issues on the foliage. Instead, let's just increase the shade they get by moving them to the lower shelf."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, I'll note that down. And the Sage plants? They've gotten really bushy, which means they're losing a lot of water through transpiration."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. To reduce that water loss during the drought simulation, we should probably cut them back a bit."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Agreed. Pruning the leaves will definitely help them conserve energy."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Finally, the Haworthia. I noticed a few tiny pests on one of them this morning."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh no, really? We can't risk an infestation spreading to the whole greenhouse. We need to get them away from the other groups immediately."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. We'll isolate them in the quarantine tent until we're absolutely sure they're clean."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That sounds like a very solid plan, you two. Just make sure you document all these modifications carefully in your methodology section."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Will do, Dr. Aris. Thanks for the guidance!"
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to continue our module on plant ecology by looking at how vegetation survives in some of the most inhospitable environments on Earth: arid and semi-arid deserts. When we think of deserts, we often picture completely barren landscapes, but they are actually home to a diverse range of flora that have evolved remarkable strategies to cope with severe moisture deficits. We'll examine these adaptations by looking at three main areas: root system strategies, physical modifications to leaves and stems, and finally, reproductive behaviors. Let's start by looking below ground at root system strategies. A common misconception is that all desert plants possess incredibly deep taproots to reach hidden underground aquifers. While it's true that some species, like the mesquite tree, do send roots down dozens of meters, a surprisingly large number of desert plants take the opposite approach. They develop extensive, highly branched, shallow root networks. The primary advantage here is that these roots can quickly absorb moisture right at the surface the moment a rare rain shower occurs, before the intense heat causes evaporation. Now, for those plants that do invest energy in growing deep taproots, water isn't the only reward. By penetrating deep into the subsoil, these plants are also extracting essential minerals that are often depleted in the topsoil due to wind erosion. This dual function is critical for their survival. Furthermore, in certain species, the root system takes on an entirely different role. Instead of just gathering resources, the roots act as a massive storage facility. They swell up like underground tubers, holding onto water and nutrients for months or even years, allowing the plant to survive prolonged droughts when the above-ground parts die back completely. Moving on to the second area, let's consider the visible parts of the plant: the leaf and stem modifications. The biggest challenge for a desert plant is preventing water loss through a process called transpiration. To combat this, the epidermis, or outer skin, of many desert plants is covered in a thick, waxy layer. You might initially think this coating is just accumulated dust from the environment, but it's actually a specialized lipid secretion that seals moisture inside the plant tissues. Another fascinating adaptation is the presence of fine, white hairs covering the stems and leaves of many arid species, such as the brittlebush. Early botanists hypothesized that these hairs evolved to capture morning dew. However, modern thermal imaging has shown that they actually provide crucial shade. By reflecting sunlight, these tiny hairs significantly lower the internal temperature of the plant, reducing heat stress. You'll also notice that desert plants generally have very small leaves, or sometimes no true leaves at all. While this obviously reduces the surface area available for evaporation, it serves another vital physical purpose. Small leaves drastically reduce the damage caused by wind. Desert environments are notoriously windy, and large leaves would be quickly shredded or cause the plant to be uprooted. And speaking of physical damage, because these plants are full of stored water, they are highly attractive to thirsty herbivores. To defend themselves, many plants have leaves that have been evolutionarily modified into spines. These sharp structures make it incredibly difficult for animals to graze on them without sustaining injury. Finally, let's examine reproductive adaptations. Survival isn't just about the individual plant living through a drought; it's about ensuring the next generation succeeds. Desert annuals have a particularly interesting approach to this. They produce seeds that do not germinate immediately after dropping to the ground. Instead, they remain dormant in the soil. They can stay in this state of suspended animation for decades. They contain chemical inhibitors that must be completely washed away by a heavy, soaking rain—not just a light sprinkle—before they will sprout. When these plants do finally bloom, their flowers are often bright red and tubular in shape. This specific design is no accident. In these harsh environments, insect populations can be highly unpredictable. Therefore, many desert plants have evolved to be pollinated by birds, which are more mobile and reliable visitors than bees or butterflies. The tubular flowers are perfectly shaped for a beak. Lastly, a major part of reproductive success is ensuring your offspring don't have to fight for scarce resources. The creosote bush employs a ruthless strategy known as allelopathy. The roots of this bush release specific chemicals into the surrounding soil. These compounds act as a natural herbicide, effectively preventing any other seeds from germinating within a several-meter radius. This ensures the parent plant and its established offspring have exclusive access to whatever little water is available. So, as you can see, surviving in the desert requires a complex combination of physiological and structural adaptations."
+   }
+  ]
+ }
+}

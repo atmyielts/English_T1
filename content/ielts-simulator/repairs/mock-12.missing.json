@@ -1,0 +1,66 @@
+{
+ "mock": "12",
+ "options": {
+  "54874519-1c77-5a85-b433-d528b0901038": [
+   "their earlier schooling has left them with gaps in subject knowledge",
+   "their lecturers refuse to explain what is expected of them",
+   "their families have not been able to pass on this kind of knowledge",
+   "their part-time jobs leave them too little time to learn the rules"
+  ],
+  "db34bd88-06ac-5a58-8af8-584ac31d686e": [
+   "The people who give the advice also develop useful abilities",
+   "New students receive help from someone close to their own age",
+   "Former students gain access to talented young employees",
+   "First-year students learn how to lead and communicate with others"
+  ],
+  "b7183b2a-ebfe-5ac4-b5f6-d7148b4ea555": [
+   "They help only those students who are already highly motivated",
+   "They take money away from students who do not qualify",
+   "They pay too little attention to students' real disadvantages",
+   "They can make students feel more separate from everyone else"
+  ],
+  "543ff89f-13fb-5d58-8ae4-050ad1ca897e": [
+   "first-generation students learn best when they are taught separately",
+   "teaching that is clear to newcomers will benefit everybody else too",
+   "regular small tests give a fairer picture than graduation rates",
+   "all students should be expected to manage without extra help"
+  ]
+ },
+ "keys": {
+  "54874519-1c77-5a85-b433-d528b0901038": {
+   "option_id": "a1b2c3d4-q18-opt3"
+  },
+  "db34bd88-06ac-5a58-8af8-584ac31d686e": {
+   "option_id": "a1b2c3d4-q19-opt1"
+  },
+  "b7183b2a-ebfe-5ac4-b5f6-d7148b4ea555": {
+   "option_id": "a1b2c3d4-q20-opt4"
+  }
+ },
+ "notes": {
+  "54874519-1c77-5a85-b433-d528b0901038": {
+   "18": {
+    "why": "Other students learn these unwritten rules from parents who went to university, but first-generation students cannot. Part-time work is mentioned later as a separate practical difficulty, not as the reason.",
+    "where": "Lacking the 'cultural capital' that many peers absorb from university-educated parents"
+   }
+  },
+  "db34bd88-06ac-5a58-8af8-584ac31d686e": {
+   "19": {
+    "why": "The writer says people often forget that mentors gain too. The last option is tempting, but it is the mentors, not the first-year students, who improve in leadership and communication.",
+    "where": "The student mentors themselves report significant gains in leadership, communication, and empathy."
+   }
+  },
+  "b7183b2a-ebfe-5ac4-b5f6-d7148b4ea555": {
+   "20": {
+    "why": "Critics fear that choosing one group for help marks its members as different. Motivated students are mentioned in the next paragraph, but about measuring results, not as the critics' main worry.",
+    "where": "by singling out a specific group for 'support', institutions may inadvertently stigmatize them, reinforcing the very sense of being different that they seek to alleviate"
+   }
+  },
+  "543ff89f-13fb-5d58-8ae4-050ad1ca897e": {
+   "21": {
+    "why": "The idea is that a course made clear for first-generation students is better for everyone. It removes the need for separate programmes, but this does not mean that students get no help.",
+    "where": "an environment designed to be clear for a first-generation student is simply a better-designed environment for all students"
+   }
+  }
+ }
+}

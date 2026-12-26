@@ -1,0 +1,321 @@
+{
+ "mock": "06",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Training Services. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi, I'm calling to enquire about booking a first-aid course for my staff."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I can certainly help with that. Could I take your name first?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Oliver. Oliver has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Training Services. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi, I'm calling to enquire about booking a first-aid course for my staff."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I can certainly help with that. Could I take your name first?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Oliver. And your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great, I've got that. And what's the best phone number to reach you on?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "You can use my mobile, which is 07895 221 443. Actually, sorry, let me give you the office number instead, as I'm booking for the company. It's 01632 960 884."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "01632 960 884. Perfect. So, you're looking for a first-aid course. We have a basic one-day course running on the 12th of May."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The 12th is a Tuesday, which isn't great for our shift patterns. Do you have anything later in the month?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me check. Yes, the following week we have a session on the 19th of May. That's a Thursday."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Thursday the 19th is perfect. Put me down for that one. What exactly does the syllabus cover?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "It's quite comprehensive. We always cover CPR and how to manage severe bleeding. And recently, we've added a new module on treating burns, as that's highly requested by catering businesses."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's exactly what we need, as we run a commercial kitchen."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent. Now, at the end of the day, there is an assessment to make sure everyone is competent."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, some of my staff get quite nervous about written exams. Is it a long paper?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "No, don't worry. They just have to do a practical demonstration of the recovery position, and then complete a quick quiz. It's very straightforward."
+   },
+   {
+    "speaker": "Customer",
+    "text": "A quiz sounds much less intimidating. And how long does the qualification last? I know our old ones expired after a year."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That used to be the standard, but the new certificates are valid for 3 years before you need a refresher."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Three years is great value. Where are the classes held? Is it at the main hospital?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We used to run them there, but parking was a nightmare. So now all our training takes place at the community centre. It's just down the road and has plenty of free parking."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's much more convenient. Now, you mentioned I'm booking for my staff. Do you offer any group discounts?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We do. If you book for five people, it's the standard rate, but if you have a minimum of 6 people, we apply a ten percent discount."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I have eight staff members who need the training, so we'll definitely qualify for that."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. The standard price is £50 per person, but with your group discount, it comes down to £45 each."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds very reasonable. How do I go about paying? Do I need to give you a credit card over the phone?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "You can, but since you're a business customer booking a group, it's usually easier if we just send you an invoice. You can pay it via bank transfer within 14 days."
+   },
+   {
+    "speaker": "Customer",
+    "text": "An invoice would be perfect. I'll give you our company email address so you can send it over."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Front of House Manager",
+    "text": "Hello everyone, and welcome to the Royal Oak Theatre. I'm Sarah, the Front of House Manager. Before we head into the auditorium, I'd like to explain the layout of the foyer, to help you find your way around when you come to see a show. Right now, we're standing just inside the main entrance. You'll see the main reception desk straight ahead of you, but if you need to pick up tickets you've already booked, don't go there. Instead, look to your immediate right as you enter. That area against the wall is the Box Office, which handles all ticket collection. Now, especially in winter, you'll probably want to drop off your coats. The cloakroom used to be located downstairs in the basement, but we found that caused too much congestion. So, we've moved it. It's now tucked in the corner just behind the main staircase on the left-hand side. During the interval, the bars get very busy. To avoid the rush, we highly recommend pre-ordering your interval drinks. You can do this at the dedicated desk, which is located right next to the cafe at the back of the foyer, on the right-hand side. For those needing step-free access to the upper levels, we have a newly installed accessible lift. From where we are at the main entrance, the lift is located on the left wall, exactly halfway between the entrance doors and the cafe. Finally, if you want to buy a programme or a souvenir, you'll need the merchandise stand. This is situated right in the middle of the open foyer space, just in front of the cafe seating area. It's very easy to spot."
+   },
+   {
+    "speaker": "Front of House Manager",
+    "text": "Right, so now that you know your way around, let me give you some details about the upcoming performances for our summer season. We have a fantastic variety of shows lined up. First up, we have a beautiful modern ballet production called 'The Blue Bird', which will be running from the 12th to the 18th of May. Tickets for our ballet performances are usually twenty-five pounds, but we have a special rate of twenty-one pounds for this particular run, which is excellent value. And a great bonus is that your ticket includes a post-show discussion with the director on the opening night, so do stick around for that. Next on the schedule is 'City Lights', running from the 20th to the 25th of May. Tickets for this are eighteen pounds. This is a really fantastic, fast-paced comedy. Now, we often restrict our evening comedy shows to adults only due to the content, but I'm pleased to say this one is entirely suitable for families, so feel free to bring the kids along. Moving into June, we have the hit musical 'Summer Echoes' from the 1st to the 10th. Tickets are twenty-two pounds. This is expected to be a sell-out. If you want to save some money, make sure you book by Friday—oh, sorry, looking at my notes, I mean Thursday—to get a ten percent early-bird discount. After that, they go back to full price. Finally, our big dramatic thriller 'Midnight Mystery' runs from the 15th to the 30th of June. Tickets are twenty-five pounds. It's a gripping play, but just a quick note for this one: the performance contains loud explosions during the second act, so it might not be suitable for very nervous viewers or those sensitive to sudden noise. So, those are the highlights. Now, if you'd like to follow me, we'll head inside..."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks for meeting with us, Dr. Aris. We wanted to go over our research proposal on remote working."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Of course. I see you've made some changes since your initial draft. What's the exact focus now?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, originally, we thought about looking at productivity levels, but we realised there's already so much data on that."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. Instead, we want to focus on informal communication. We're interested in how the lack of spontaneous office chats affects team cohesion."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That's a much stronger angle. And what about your target demographic? Are you still focusing on new graduates?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, we changed that. We were going to, but then we found a massive study from last year that covered them extensively."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. So we're targeting mid-career professionals now. They're actually easier to find anyway, though avoiding duplicated research was the main reason."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Sensible. Now, how many participants are you planning to interview?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We were planning to interview forty people to get a broad range of views."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Um, that might be too many for a qualitative study. You'll be completely overwhelmed by the data analysis."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, I see. Well, we could drop it to twenty?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Hmm, twenty is a bit light for this level of research. Aim for thirty. That gives you a solid data set without being unmanageable."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, thirty it is. We'll update the proposal."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good. Now, regarding ethics. You've mentioned anonymising the transcripts, which is standard. Have you thought about data storage?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, we'll use the university's secure server for all the audio files."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good. But what I'm actually more concerned about is the potential for psychological distress. Some people found remote work during lockdowns deeply isolating. You need a clear protocol if a participant becomes upset during the interview."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, right. We hadn't considered that. We'll add a section on providing mental health resources."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Please do. Finally, for this section, how will you recruit these professionals?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "At first, we thought about using the university alumni mailing list."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we realised that might skew the results towards a specific educational background. I suggested social media ads, but they cost money."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So we've decided to use professional networking sites. We can target specific industries and reach out directly for free."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Excellent strategy. Let's move on to your interview questions."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "So, I've had a look at your draft interview questions. Some are great, but a few need tweaking."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We appreciate the feedback. Let's start with the first one, where we ask them to list their daily routine."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Yes, asking them to just list tasks is a bit dry. It won't give you the rich data you need."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Should we delete it entirely?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "No, just reword it. Ask them how their routine has changed since leaving the office. It'll prompt much better answers."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Makes sense. What about the second question, on management surveillance? You know, things like keystroke tracking software."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "It's a fascinating topic, but honestly, it's too sensitive for this particular study. It might make participants defensive or unwilling to share."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So we should probably remove it completely?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Yes, I'd say delete it. Keep the focus on team dynamics."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, gone. Question three is about whether they feel remote work has harmed their career progression."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That one is perfectly pitched. It's clear and directly relates to your core theme. Don't change a thing."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Great. Then we have the mental health question. We ask if they've experienced depression or severe anxiety."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Mm, that's too clinical. Remember, you aren't psychologists. You need to soften the language significantly."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So we should ask about their general wellbeing instead?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Exactly. Rephrase it to focus on everyday stress and wellbeing."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Will do. Finally, question five asks if they would refuse a mandate to return to the office full-time."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That's highly relevant right now. It's a direct question, but a necessary one. Leave it exactly as you've written it."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Brilliant. Thanks, Dr. Aris. This has been incredibly helpful."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. In today's lecture, we're going to examine a technological breakthrough that fundamentally reshaped how we see and understand the world: the invention of photography. Specifically, we'll look at its profound impacts across three distinct areas: scientific research, the field of journalism, and the art world. Let's begin by looking at its early development and its application in science. The basic concept of projecting light through a lens had been known for centuries, via a device called the camera obscura. However, the real breakthrough in the 1830s, by pioneers like Louis Daguerre and William Henry Fox Talbot, wasn't just capturing the light. Rather, the challenge was finding the correct chemical processes to actually fix the image so it wouldn't fade when exposed to further light. Many early attempts simply turned completely black after a few hours. Once this permanence was achieved, the scientific community was quick to realize its potential. Prior to this, scientists had to rely on hand-drawn illustrations to record their findings. This was a slow process and, naturally, prone to human error. Photography changed this entirely. While you might assume that astronomy was the first to benefit—and indeed, photos of the moon were taken quite early on—it was actually fields dealing with complex organic structures, such as... well, botany, to be precise, that experienced the most immediate transformation. Researchers could suddenly share exact visual records of plant species with colleagues globally. Furthermore, as shutter speeds improved and lenses became more sophisticated, photography allowed scientists to observe the world in entirely new ways. By the late 19th century, researchers were using high-speed photography to freeze the motion of a galloping horse, and micro-photography to capture cellular structures. Essentially, it allowed researchers to document phenomena that were completely invisible to the human eye. This objective visual evidence became a cornerstone of modern scientific methodology. Moving on, let's consider the transformation of journalism. Before the advent of the photograph, the public's understanding of global events was heavily mediated. Newspapers relied almost exclusively on written accounts, and if any visual representation was provided, it was usually in the form of sketches produced by artists who were often not even present at the event. These were then turned into wood engravings for printing. The introduction of the camera to the battlefield changed the nature of news forever. There is a common misconception that the American Civil War was the first heavily photographed conflict. However, it was actually the Crimean War in the 1850s where photographers like Roger Fenton first brought back extensive visual records. For the first time, the general public was confronted with the harsh reality of combat, rather than romanticized paintings of heroic cavalry charges. This shift had a massive psychological impact on readers. Because a photograph was created by a machine rather than a human hand, people believed it couldn't lie. Er, despite the fact that early photographers often posed their subjects or moved items around for a better composition, the Victorian public developed a profound sense of trust in photographic evidence. They viewed these images as absolute, unvarnished facts. Finally, let's turn our attention to the influence of photography on the art world. When photography first emerged, the reaction from the artistic community was highly polarized. Many traditional painters, particularly those who made their living painting portraits for the wealthy, were deeply alarmed. While some critics claimed painters were worried about the degradation of art itself, the truth was much more practical: they feared a devastating loss of income. A photographic portrait was cheaper and faster to produce, threatening their primary livelihood. However, rather than destroying painting, photography actually liberated it. Because the camera could now handle the job of documenting the world with perfect accuracy, painters were freed from the obligation to do so. This realization prompted a massive shift in the art world. Artists began to move away from strict realism, choosing instead to explore emotion, light, and abstract forms—a shift that directly paved the way for movements like Impressionism and Cubism. At the same time, photography itself began to fight for recognition as a legitimate art form. Initially dismissed as a mere mechanical operation, it took decades for critics to acknowledge that the choices made by the photographer—framing, lighting, focus, and timing—meant that creating a truly great photograph required highly specific skills. It wasn't just about operating a machine; it was about artistic vision. To wrap up, it's fascinating to look at where we are today. In the digital age, where images can be seamlessly altered or entirely generated by artificial intelligence, that initial Victorian belief in the absolute objectivity of the photograph has been shattered. Today, digital manipulation constantly challenges our perception of truth, forcing us to question the very nature of visual evidence in the modern world. Next week, we will look at..."
+   }
+  ]
+ }
+}

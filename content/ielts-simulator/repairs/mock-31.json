@@ -1,0 +1,250 @@
+{
+ "mock": "31",
+ "repairs": [
+  {
+   "unit": "bf636fea-2dce-5271-87f0-43952cac0fa3",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "Thursday 3 pm",
+    "Thursday 3pm",
+    "Thursday 3",
+    "Thursday at 3"
+   ],
+   "reason": "The day with the time is also a full answer."
+  },
+  {
+   "unit": "e65e90ff-7641-5818-a9bd-d5f2a609bbf0",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "purpose-built factories"
+   ],
+   "reason": "Fuller form within two words."
+  },
+  {
+   "unit": "e65e90ff-7641-5818-a9bd-d5f2a609bbf0",
+   "q": "38",
+   "op": "add_answers",
+   "values": [
+    "enslaved people"
+   ],
+   "reason": "The script names the enslaved people forced to work."
+  },
+  {
+   "unit": "3bdbcd1a-2a40-5074-83b8-90e16111bcd7",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "drawings"
+   ],
+   "reason": "Drawings alone completes the sentence."
+  },
+  {
+   "unit": "3bdbcd1a-2a40-5074-83b8-90e16111bcd7",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "gels",
+    "specialized gels"
+   ],
+   "reason": "Gels alone, and the American spelling."
+  },
+  {
+   "unit": "306390d3-d648-5071-8d5c-73a0b619f434",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "synthetic",
+    "stable synthetic",
+    "stable synthetic resins"
+   ],
+   "reason": "Other normal forms of the same answer."
+  },
+  {
+   "unit": "1cc60a9c-3cbf-53f4-85f1-d5b2eabfc8b8",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "effortless attention"
+   ],
+   "reason": "The passage defines soft fascination as effortless attention."
+  },
+  {
+   "unit": "1cc60a9c-3cbf-53f4-85f1-d5b2eabfc8b8",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "shared identity",
+    "social bonds"
+   ],
+   "reason": "The same paragraph says parks build both."
+  },
+  {
+   "unit": "passage-1",
+   "q": "4",
+   "op": "replace_text",
+   "old": "In fact, for a painting to be considered for this kind of treatment, the total area of damage should generally not exceed 15 percent of the entire surface.",
+   "new": "In general, the larger the area of loss, the harder it is to decide how much can be rebuilt without guesswork.",
+   "reason": "There is no 15 percent rule in conservation."
+  },
+  {
+   "unit": "1fae1a2f-26a1-5157-b8ae-ea7cdf76be34",
+   "q": "4",
+   "op": "replace_text",
+   "old": "Conservators will not perform inpainting if the damage covers more than 15% of the artwork.",
+   "new": "The size of a damaged area affects how hard it is to decide what to rebuild.",
+   "reason": "Matches the corrected passage; key stays TRUE."
+  },
+  {
+   "unit": "3bdbcd1a-2a40-5074-83b8-90e16111bcd7",
+   "q": "9",
+   "op": "replace_text",
+   "old": "9. Inpainting is usually only considered if the damaged area is no more than {{9}} of the painting's total surface.",
+   "new": "9. Conservators only paint inside the {{9}} of a damaged area, never over the artist's own work.",
+   "reason": "Old question rested on an invented 15 percent rule."
+  },
+  {
+   "unit": "3bdbcd1a-2a40-5074-83b8-90e16111bcd7",
+   "q": "9",
+   "op": "set_answers",
+   "values": [
+    "boundaries",
+    "boundary"
+   ],
+   "reason": "New question on the same paragraph."
+  },
+  {
+   "unit": "306390d3-d648-5071-8d5c-73a0b619f434",
+   "q": "11",
+   "op": "replace_text",
+   "old": "11. What is the maximum percentage of a painting's surface that can be damaged for inpainting to be considered?",
+   "new": "11. What name, apart from retouching, is given to the work of dealing with areas of lost paint?",
+   "reason": "Old question rested on an invented 15 percent rule."
+  },
+  {
+   "unit": "306390d3-d648-5071-8d5c-73a0b619f434",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "inpainting"
+   ],
+   "reason": "New question on the same paragraph."
+  },
+  {
+   "unit": "e65e90ff-7641-5818-a9bd-d5f2a609bbf0",
+   "q": "31",
+   "op": "replace_text",
+   "old": "- early cotton was primarily used to make {{31}}",
+   "new": "- ancient cotton threads have been found that are over {{31}} years old",
+   "reason": "The old note taught a doubtful claim about fishing nets."
+  },
+  {
+   "unit": "e65e90ff-7641-5818-a9bd-d5f2a609bbf0",
+   "q": "31",
+   "op": "set_answers",
+   "values": [
+    "5,000",
+    "5000",
+    "five thousand"
+   ],
+   "reason": "Answer to the new note."
+  },
+  {
+   "unit": "3bdbcd1a-2a40-5074-83b8-90e16111bcd7",
+   "q": "7",
+   "op": "replace_text",
+   "old": "7. To apply cleaning solvents with greater precision, conservators now use materials like {{7}}.",
+   "new": "7. Cleaning is such careful work that conservators often treat just one {{7}} of the surface at a time.",
+   "reason": "Statement 2 printed the old answer."
+  },
+  {
+   "unit": "3bdbcd1a-2a40-5074-83b8-90e16111bcd7",
+   "q": "7",
+   "op": "set_answers",
+   "values": [
+    "square centimetre",
+    "square centimeter"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "306390d3-d648-5071-8d5c-73a0b619f434",
+   "q": "10",
+   "op": "replace_text",
+   "old": "10. What less invasive alternative to full lining reinforces only the canvas edges?",
+   "new": "10. What is used to rejoin the broken threads of a small tear?",
+   "reason": "The old question repeated question 8."
+  },
+  {
+   "unit": "306390d3-d648-5071-8d5c-73a0b619f434",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "adhesive",
+    "an adhesive"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "306390d3-d648-5071-8d5c-73a0b619f434",
+   "q": "13",
+   "op": "replace_text",
+   "old": "13. What kind of resins are used by modern conservators for varnishing?",
+   "new": "13. What does the final coat of varnish make richer and deeper?",
+   "reason": "Statement 5 printed the old answer."
+  },
+  {
+   "unit": "306390d3-d648-5071-8d5c-73a0b619f434",
+   "q": "13",
+   "op": "set_answers",
+   "values": [
+    "colours",
+    "the colours",
+    "colors",
+    "the colors"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "1cc60a9c-3cbf-53f4-85f1-d5b2eabfc8b8",
+   "q": "22",
+   "op": "replace_text",
+   "old": "nature engages our [BLANK], allowing mental recovery from the fatigue of city life. {{22}}",
+   "new": "nature engages our {{22}}, allowing mental recovery from the fatigue of city life.",
+   "reason": "Puts the box in the gap."
+  },
+  {
+   "unit": "1cc60a9c-3cbf-53f4-85f1-d5b2eabfc8b8",
+   "q": "23",
+   "op": "replace_text",
+   "old": "leading to beneficial [BLANK] like lower blood pressure. {{23}}",
+   "new": "leading to beneficial {{23}} like lower blood pressure.",
+   "reason": "Puts the box in the gap."
+  },
+  {
+   "unit": "1cc60a9c-3cbf-53f4-85f1-d5b2eabfc8b8",
+   "q": "24",
+   "op": "replace_text",
+   "old": "perform an important [BLANK]. {{24}}",
+   "new": "perform an important {{24}}.",
+   "reason": "Puts the box in the gap."
+  },
+  {
+   "unit": "1cc60a9c-3cbf-53f4-85f1-d5b2eabfc8b8",
+   "q": "25",
+   "op": "replace_text",
+   "old": "helps to build [BLANK] and reduce feelings of isolation. {{25}}",
+   "new": "helps to build {{25}} and reduce feelings of isolation.",
+   "reason": "Puts the box in the gap."
+  },
+  {
+   "unit": "1cc60a9c-3cbf-53f4-85f1-d5b2eabfc8b8",
+   "q": "26",
+   "op": "replace_text",
+   "old": "is often [BLANK] in modern city living. {{26}}",
+   "new": "is often {{26}} in modern city living.",
+   "reason": "Puts the box in the gap."
+  }
+ ]
+}

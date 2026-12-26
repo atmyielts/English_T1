@@ -1,0 +1,305 @@
+{
+ "mock": "03",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The manager is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Good morning, Sunflower Nursery. How can I help you?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Hi, I'm looking to enrol my son and wanted to get some details."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Of course. I can take down some preliminary information. What's your first name?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "It's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Good morning, Sunflower Nursery. How can I help you?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Hi, I'm looking to enrol my son and wanted to get some details."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Of course. I can take down some preliminary information. What's your first name?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "It's Mark."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Thanks, Mark. And what is your son's surname? Is it the same as yours?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Yes, it's Carter. That's C-A-R-T-E-R."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Got it. And how old is he? We take children from six months up to five years."
+   },
+   {
+    "speaker": "Parent",
+    "text": "Well, he just turned three last month, so he'd be in the older toddler group."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Perfect. The toddler room is great. When were you hoping to start?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "I initially thought about the 1st of September, but my wife is taking some extra leave, so the 15th of September would actually be better for us."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Okay, I'll note that down. And how many days a week are you looking for?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Just two days for now. We were thinking Monday and Wednesday, but my work schedule changed, so put me down for Tuesday and Thursday instead."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Now, regarding our daily routine, we open at 8.00 am. What time would you typically drop him off?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "I have to catch the train at 8.30, so I'd aim to drop him off at 8.15 if that's alright."
+   },
+   {
+    "speaker": "Manager",
+    "text": "That's absolutely fine. We serve breakfast until 8.30. Does he have any specific dietary requirements we should know about?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "He doesn't have any allergies, like to dairy or nuts, but we do keep a vegetarian diet at home, so we'd want him to have that for his meals."
+   },
+   {
+    "speaker": "Manager",
+    "text": "Not a problem, our chef prepares plant-based options every day. What does he enjoy doing during playtime?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "He likes building with blocks, but if you put some paper and colors in front of him, he'll sit there for hours. Painting is definitely his absolute favorite thing to do."
+   },
+   {
+    "speaker": "Manager",
+    "text": "That's wonderful. Now, I should mention our fees. There is a standard registration fee to join the waiting list."
+   },
+   {
+    "speaker": "Parent",
+    "text": "Right. A friend of mine paid £50 when she registered her daughter last year."
+   },
+   {
+    "speaker": "Manager",
+    "text": "It's actually slightly cheaper now because we removed the admin charge. It's just £45 to secure a spot on the list."
+   },
+   {
+    "speaker": "Parent",
+    "text": "That's good to know. Are there any specific items we need to supply ourselves?"
+   },
+   {
+    "speaker": "Manager",
+    "text": "We provide snacks and toys. You just need to bring a blanket for his afternoon nap, as children settle better with something familiar."
+   },
+   {
+    "speaker": "Parent",
+    "text": "Makes sense. So, how will I know when a place becomes available? Will you give me a call?"
+   },
+   {
+    "speaker": "Manager",
+    "text": "We used to phone parents, but messages got missed. So now we always send an email when a spot opens up."
+   },
+   {
+    "speaker": "Parent",
+    "text": "I'll definitely keep an eye out for that. Thanks for your help."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Radio Presenter",
+    "text": "Welcome back to City Radio. I’m here to give you the latest updates on the Summer Sounds Festival happening this weekend. First, let’s talk about what’s different. We’ve had a local band stage for years, and while we considered adding an extra day, we decided against it. However, we are thrilled to introduce a brand-new camping area, so you don't have to leave when the music stops. Now, regarding tickets. If you’ve pre-booked, you need to know where to go. In previous years, everyone picked them up at the Town Hall. That’s changed. This year, please head to the North Gate to collect them. The South Gate is strictly for VIP ticket holders. Getting to the festival can be tricky. We strongly advise against bringing your private car as parking is severely limited. Also, the public train service is undergoing weekend maintenance. Therefore, your best option is to take the dedicated festival shuttle bus, which runs every twenty minutes from the city centre. Once you arrive, there are a few rules to keep in mind. You are welcome to bring your own outside food, and while alcohol is available to purchase on-site, absolutely no glass bottles are permitted anywhere on the grounds for safety reasons. Finally, a quick note for our wonderful volunteers. When you get to the site, don't head straight to the main stage. Instead, you must attend a mandatory safety briefing at the volunteer tent. You'll collect your uniform right after that."
+   },
+   {
+    "speaker": "Radio Presenter",
+    "text": "Moving on to the schedule and some highlights you won't want to miss. If you look at the programme, on Saturday, things kick off at noon on the Main Stage. We originally scheduled a rock group, but they had to cancel, so instead, a fantastic jazz band will be opening the festival. By 2:00 PM, you'll probably be hungry. Head over to the area near the lake. There are lots of options, but I highly recommend the new seafood stall. It’s run by a famous local chef and is expected to be very popular. Later on Saturday, at 6:00 PM, we have a spectacular fireworks display. The best place to view this isn't the main field, but actually from the bridge. Get there a bit early to secure a good spot. On Sunday, the pace changes a bit. At 11:00 AM, the Comedy Tent opens. We have a great lineup, so if you want a good laugh, make sure you catch the comedy show then. Finally, at 3:00 PM on Sunday, make your way to the Food Village. You can watch the annual dessert competition. It's always a lot of fun, and you might even get to taste some of the entries!"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Supervisor",
+    "text": "Come in, Chloe, Mark. Have a seat. I see you've submitted your initial proposal for the river pollution fieldwork."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, thanks for seeing us, Dr. Aris. We started by looking at the literature on the River Cray."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. At first, I assumed we'd struggle to find recent data, but there's actually been a lot published in the last five years."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "What really stood out, though, was looking at the historical records from the 1990s. The reports from the environment agency and the local council completely contradicted each other regarding pollution levels."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Yes, that's a known anomaly. Good that you spotted it. Now, about your sampling locations. You mentioned the old textile factory."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We thought that would be a prime spot for industrial runoff."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "It is, and access is perfectly fine despite the fences. However, a team of postgraduate students is already running a year-long study there. You'll need to pick another site to avoid duplicating their work."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, I see. We originally wanted to test the water there, but we can move further downstream where the water flow is faster anyway."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good idea. So, how many sampling sites are we looking at in total?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, originally we planned for five, but we realised that would take too much time on the day."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I was thinking three would be manageable."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But if we only have three, we won't get a proper upstream and downstream comparison for both the agricultural and urban zones. We really need four to make the data meaningful."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, actually, you're right. Let's go with four."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Four is sensible. Now, what about equipment? Have you sorted that out?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mostly. We've got the flow meters from the geography department."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "And we need digital thermometers. I thought we'd have to borrow those from biology, but the chemistry lab has plenty we can use."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We do need to go to the biology department for the water filtration kits, though. The standard ones in our lab aren't fine enough for the sediment we're expecting."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Make sure you book those in advance. Finally, looking at your schedule, are you worried about the weather? It's notoriously unpredictable this time of year."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We've got good waterproofs, so the rain won't stop us. And transport is all arranged."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "The real headache is the lab booking times. We only have a two-hour window to process the samples once we get back, and they're completely inflexible. If we're delayed, we lose our slot."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Right, you'll need to manage your time very strictly."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Let's move on to the specific testing methods you'll be using, and any potential issues. What's your plan for nitrate testing?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, the procedure itself is quite straightforward. We just add the powder to the sample and wait for the colour change."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "The problem is the cost. The specific reagents we need for high-precision nitrate testing are really expensive, and our budget is pretty tight."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "You'll have to be careful not to waste any. What about pH measurement?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We'll use the portable electronic probes. It's just a matter of dipping them in the water."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "True, but remember that those probes are highly sensitive to temperature variations. If the water is particularly cold, it can throw off the calibration completely."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, I hadn't thought of that. We'll make sure to calibrate them on-site."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good. And for heavy metal analysis?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That's the most complex one. We have to prep the samples and send them to the central facility for mass spectrometry."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, we originally thought it would be hard to do, but the technicians handle the actual analysis. The downside is that it takes up to three weeks to get the results back, which really delays our data interpretation."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That's standard for mass spec, unfortunately. Now, dissolved oxygen monitoring."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "For that, we can't just collect the water and bring it back. The oxygen levels change as soon as the sample is exposed to air."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. It requires immediate analysis right there on the riverbank, otherwise the data is completely useless."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Spot on. Lastly, you mentioned microplastics sampling. That's quite ambitious."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "It is. At first, I was worried that the results would be ambiguous, you know, confusing natural debris with plastics."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But the protocol we're using clears that up. The real risk is that it's easily contaminated by researchers. If a tiny fiber from my fleece jacket falls into the jar, it ruins the whole sample."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Yes, you'll need to wear 100 percent cotton gear and be extremely careful."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine a topic that affects every single one of us: sleep cycles, and specifically, how our modern environment—particularly our exposure to light—impacts human health. First, let's look at the background of what we call the circadian rhythm. You can think of this as a 24-hour internal clock running in the background of your brain. It cycles between sleepiness and alertness at regular intervals. Now, what actually controls this? Many people assume it's purely driven by fluctuations in body temperature, but in fact, it is managed internally by the secretion of particular hormones. These chemical messengers tell our organs when it's time to rest and when to be active. From an evolutionary standpoint, this internal clock was absolutely vital. Hundreds of thousands of years ago, it ensured early humans were active during the day when they could see to gather food, and safely hidden away asleep at night to stay clear of predators. So, our bodies evolved to sync perfectly with the rising and setting of the sun. Moving on to the modern era, things have changed dramatically. The introduction of artificial light has completely disrupted this natural cycle. But not all light is equal. We hear a lot about 'blue light' these days. Blue light is particularly problematic because its wavelength closely mimics natural daylight. When your eyes detect blue light in the evening, it tricks the brain into thinking the sun is still up. As a result, it halts the generation of melatonin, which is the crucial chemical that makes us feel sleepy and prepares the body for rest. So where is all this blue light coming from? Well, we all know that our smartphones and tablets emit high levels of it. However, researchers point out that a massive, often ignored outdoor contributor is the widespread installation of modern street lamps in our urban areas. These new LED fixtures are much more energy-efficient, but they bathe our neighborhoods in blue-rich light all night long. The health consequences of this constant exposure go far beyond simply feeling groggy the next day. Chronic disruption of the circadian rhythm is heavily linked to metabolic issues. While heart disease was initially suspected by early researchers as the primary outcome of this disruption, long-term data actually shows a much stronger correlation with weight gain. And this is often seen alongside other known metabolic risks, such as diabetes. Let's turn now to some recent research that highlights these issues. A major study conducted last year at the university looked at populations particularly vulnerable to light disruption. They didn't focus on teenagers—though their screen habits are well documented—but rather directed their attention to the wellbeing of shift workers. These are nurses, factory workers, and emergency responders whose schedules are completely out of sync with natural light and dark cycles. To gather accurate data, the research team needed to track both light exposure and sleep quality continuously. Instead of relying on subjective sleep diaries, which can be highly inaccurate, they had each person attach a small sensor to their wrist. They wore these devices twenty-four hours a day for a period of four weeks, providing a massive dataset on their physical states. The findings from this study were quite revealing. We already knew that irregular sleep impacts cognitive function and reaction times. But the researchers found that these disrupted sleep patterns severely damaged the subjects' mood. The lack of proper circadian alignment led to significantly higher rates of irritability and clinical depression among the group. So, what practical solutions can we implement? Well, you can't always change your work hours or replace all the streetlights in your town. However, experts advise that if you must use screens late at night, you should install specific software on your phones and computers. These programs automatically adjust the screen's color temperature as the evening progresses, filtering out the harmful blue wavelengths. Finally, looking ahead, there is still much to learn in this field. While the study I just mentioned focused primarily on emotional well-being and metabolic health, the next phase of the project will explore how this artificial light exposure influences memory. Understanding this could have huge implications for education and how we structure learning environments in the future. Alright, next week we will..."
+   }
+  ]
+ }
+}

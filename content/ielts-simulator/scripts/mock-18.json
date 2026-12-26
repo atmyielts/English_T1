@@ -1,0 +1,309 @@
+{
+ "mock": "18",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Green Leaf Gardening Service, this is Sarah speaking. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'm calling to enquire about getting some regular gardening work done at my property."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I can certainly help with that. Let me just take down some basic details first. What's your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Thomas."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Thomas. Thomas has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Green Leaf Gardening Service, this is Sarah speaking. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'm calling to enquire about getting some regular gardening work done at my property."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I can certainly help with that. Let me just take down some basic details first. What's your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Thomas."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Thomas. And could I get your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My surname is Haworth. That's spelled H-A-W-O-R-T-H."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "H-A-W-O-R-T-H. Great. And what is the address we'd be visiting?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm at 42 Farnham Road. That's F-A-R-N-H-A-M."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Got it. And could you give me the postcode?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's PL2 8HT."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "PL2 8HT."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, wait, sorry, I always do that since we just moved. It's actually PL2 9HT."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "PL2 9HT. Okay, I've updated that. So, what kind of gardening work are you looking for?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, the main thing is lawn care."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Just the mowing, or treatments as well?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Just mowing for now. The grass has gotten completely out of control since we moved in. I was thinking about getting some new planting done in the front borders, but let's just stick to getting the grass sorted first."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We can definitely manage your lawn care. Do you have any other specific tasks in mind for the garden?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, um, there's a large tree at the back that needs some attention."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "What kind of tree is it?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's an apple tree, and the branches are hanging right over the neighbour's fence. So some pruning would be great."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We have a tree specialist who can handle that. How often would you like us to come round for the regular maintenance?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I originally thought a weekly visit would be best, but my wife thinks that's a bit too frequent for the size of the garden. So let's go with every two weeks instead."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Every two weeks is our most popular schedule. Now, regarding waste removal, we can take the green waste away, but you'll need to provide the bags for us to pack it into. We bring all our own tools and equipment, of course."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's fine, I have plenty of heavy-duty plastic bags in the shed. What day of the week usually suits you best for the visits?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We have availability on Wednesdays or Fridays in your area."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I work from home on Wednesdays, so that would be convenient, though Fridays would actually be better so the garden is neat and ready for the weekend. Let's put me down for Friday."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Friday it is. When would you like us to start? Could you manage the 12th of May?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Let me check my calendar... um, I'm actually away that week. Could we start the following week, on the 19th of May?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "The 19th is fine. I'll pencil that in. For the regular visits, if you wanted us to take away the waste ourselves, it would be £45. But since you're supplying the bags, it comes down to £35 per visit."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds very reasonable. I'd like to go ahead and book that in, please."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Events Coordinator",
+    "text": "Hello everyone, and welcome to this information session about the Oakville Summer Programme. I’m Sarah, the events coordinator for the town council. First of all, I’m thrilled to announce a major change this year. In the past, our summer programme was exclusively designed for children. However, after reviewing community feedback, we’ve expanded the schedule to include adult activities as well. We considered making all events free, but we still need to cover material costs for some sessions, so there are small fees for certain things. The programme kicks off with our opening concert. Traditionally, we’ve held this outdoors in Central Park. But, due to unpredictable weather, and because the Riverside Theatre is currently closed for renovations, this year the concert will take place in the Town Hall. We’ve set up a fantastic stage there, so it should be a great night. When it comes to booking, the process depends on the activity. For sports sessions, you can simply register via the town website. However, for the craft workshops, the online system isn't set up for limited class sizes. So, you will need to secure your place by calling the community centre directly. Please don’t try to book in person at the library, as the staff there won't have access to the booking system. Finally, for those joining the sports sessions, a quick requirement. We provide all the necessary gear, so there's no need to bring your own equipment. Standard trainers are perfectly fine—no special footwear is required. However, you absolutely must bring a water bottle, as the drinking fountains at the sports ground are currently out of order."
+   },
+   {
+    "speaker": "Events Coordinator",
+    "text": "Right, let’s move on to the specific events. If you look at the schedule, you’ll see a variety of activities. Starting on the 12th of July, we have a photography walk. We originally planned to meet at the river, but we’ve changed the location to the Botanical Gardens, as the flowers are in full bloom right now. Just remember to bring your camera. Then, on the 15th of July, we’re hosting a painting class at the Community Centre. We’ll be using acrylics, which can be messy, so the instructor has asked that everyone wear old clothes. Moving on to sports, we have a friendly tennis tournament on the 20th of July. This won't be held at the main leisure centre, but rather at the courts in South Park. Please note this tournament is strictly for beginners, so don't worry if you haven't played much before. For those interested in heritage, there’s a local history talk at the Library. We had to shift the date slightly. It was supposed to be on the 19th, but it will now take place on the 22nd of July. Space is limited in the reading room, so you must book in advance. On the 28th of July, we’re setting up an outdoor cinema in the Market Square. We are providing some seating, but it gets chilly in the evening, so we highly recommend you bring a blanket to keep warm. Finally, our closing festival is on the 31st of August. The High Street will be closed for food stalls and performers. The event wraps up at 9 PM, and it ends with fireworks, which should be a spectacular way to close out the summer. So, those are the main highlights. Does anyone have any questions?"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Lecturer",
+    "text": "Welcome, both of you. Let's discuss your upcoming poster presentation on hand hygiene. Why did you decide to focus on this particular topic?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, originally, we thought about looking at hospital infection rates generally, because there's so much literature available. But during our recent clinical placement, we noticed that staff compliance with washing hands was really inconsistent. So we went with that instead."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, it felt much more relevant to our daily practice. And for the specific focus, we initially considered evaluating surgical scrubbing techniques in the operating theatre."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but we realised that's too narrow for a general audience. Instead, we're comparing the use of alcohol-based hand rubs with traditional soap and water on the general medical wards."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That's a very practical choice. How did you get on with the literature search?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, um, we found plenty of articles straight away, which was a relief. We thought we might struggle to find enough material to review."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, the real issue was that most of the highly cited papers were published over a decade ago. We had to dig quite deep to find recent studies that reflect current guidelines."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "I see. Now, looking at your draft introduction... you really need to set the scene for the reader."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Should we make it shorter? It feels a bit wordy at the moment, and I know space is tight on a poster."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "The length is actually fine. What's missing is the context. You must include a clear definition of the specific clinical setting you're investigating right at the start."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, right. We'll definitely add that in. What about our primary data collection?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We were planning to observe nurses on the ward to see if they wash their hands between patients."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "I wouldn't recommend that. Covert observation requires very complex ethical approval, which you don't have time for."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "True, we hadn't thought of that. So we changed our minds. We're going to interview patients about their perceptions of staff hand hygiene instead."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That's much more feasible for a student project. Let's pause there and look at the layout."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Now, let's talk about the visual design of the poster sections. Starting with the Methodology section."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We thought a bulleted list would be the clearest way to present the steps we took for our research."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I disagree, actually. A list can look a bit boring on a poster. What if we use a flowchart instead? It shows the whole process visually."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, you're right. A visual representation will break up the text better. Let's go with the flowchart."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Good decision. And how are you planning to display the Results section?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We have quite a lot of statistical data. I was thinking of just putting it all in a large table so everything is there."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But tables are notoriously hard to read from a distance. I think a pie chart would make the main findings stand out immediately to anyone walking past."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Fair point. A chart is much more eye-catching. We'll do that."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "What about the Discussion? This is where you interpret your findings."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Since this is the most important part, maybe we should highlight all the key points in bold text?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Bold text might look messy if there's too much of it. How about we place the main discussion points in a separate box with a lightly shaded background?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, that will draw the eye nicely without looking cluttered. Let's do the box."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Excellent idea. And what are your thoughts on the Conclusion?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We want this to be punchy. Just three or four main takeaways that summarise the whole project."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So a bulleted list would work perfectly here, rather than writing a dense concluding paragraph."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Agreed. It keeps things concise and easy to read."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Finally, the References section. You have quite a few citations."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We do. Should we just print them on a separate handout to save space on the poster?"
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "No, university guidelines state they must be printed on the poster itself. Just keep them to a minimum font size so they don't take up valuable space."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, we'll shrink the text down as much as allowed. Thanks for the advice, Dr. Carter."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine a fascinating kingdom of life that often goes unnoticed, yet underpins the survival of almost all terrestrial ecosystems. I'm talking, of course, about fungi. We'll look at their ecological functions first, before moving on to their historical and modern roles in food production. First, let's consider their role in nature. Fungi are the world's primary decomposers. When leaves fall or trees die, fungi get to work. Many people assume they just clean up debris, but their true value lies in how they recycle organic matter. By breaking down complex molecules, they release vital nutrients back into the soil, making them available for new plant growth. Furthermore, fungi form incredibly complex symbiotic relationships with most plant species, creating what we call mycorrhizal networks. These are essentially vast underground webs of fungal threads connected to plant roots. Through these networks, plants provide fungi with sugars produced through photosynthesis. In return, the fungi act as an extension of the plant's root system, helping the host plant absorb water, alongside vital inorganic compounds. While you might think they primarily supply nitrogen, studies show they are actually most critical for providing minerals that are otherwise hard for the plant to access. Another crucial benefit of these networks is defensive. The soil environment can be quite hostile. While some researchers initially believed the fungi physically blocked pests, we now know their primary defensive mechanism is chemical. They effectively shield the underground structures against harmful poisons found in the earth, ensuring the plant remains healthy. By neutralising these toxins, the fungi ensure the plant's survival. Moving on to human applications, fungi have been intertwined with our food systems for millennia. The most famous example is yeast, a single-celled fungus responsible for fermentation. Historically, before refrigeration, fermentation wasn't just about making bread rise or brewing alcohol; it was a primary method of preservation. Interestingly, while early cooks valued yeast for preservation, making food last longer, they also prized it because it could significantly improve the physical consistency of the food. In other words, it altered the texture, making tough ingredients much more palatable. Fungi also play a starring role in dairy. If you look at traditional methods, specific fungal strains are deliberately introduced as dairy products age. This is done to create distinct, sharp tastes during the production of cheese. Varieties like Roquefort and Camembert rely entirely on these specific fungi for their unique characteristics. Now, let's turn to modern applications and future potential, where fungi are truly revolutionising food technology and sustainability. One major innovation is the development of mycoprotein, which is derived from fungal biomass. In recent years, this has been heavily utilised to create high-quality alternatives to beef and poultry. So, it's used to produce meat substitutes for vegetarians and vegans. The environmental benefits of this are staggering. Traditional livestock farming is incredibly resource-intensive. While reducing water usage is often highlighted as a key benefit of mycoprotein, what really makes it revolutionary is that it requires a mere fraction of the acreage. Producing these fungal proteins uses much less land compared to raising cattle or sheep. Beyond what we eat, fungi are changing how we handle goods. The vegetative part of fungi, called mycelium, grows in a dense, fibrous network. Scientists have discovered that by growing mycelium in specific moulds, it can be formed into custom shapes. This is now being used to substitute synthetic wrapping and boxes. It's an incredible, environmentally friendly replacement for standard packaging. Furthermore, fungi possess powerful enzymes capable of degrading tough materials. Environmental scientists are currently testing specific fungal strains for their ability to dismantle complex chemical by-products from factories. The goal is to use them to safely break down waste from manufacturing sites, cleaning up contaminated areas. Finally, looking to the future of agriculture, researchers are exploring how fungi can reduce our reliance on synthetic chemicals. While much funding has gone into developing fungal pesticides, the most promising current research aims to formulate sustainable soil additives to boost crop yields. The hope is to create highly effective fertiliser that works in harmony with the local ecosystem rather than degrading it. So, as you can see, the fungal kingdom offers extraordinary solutions to some of our most pressing environmental and agricultural challenges."
+   }
+  ]
+ }
+}

@@ -1,0 +1,349 @@
+{
+ "mock": "10",
+ "units": {
+  "7217537a-7d83-5c35-bc85-91923bc3336d": {
+   "1": {
+    "why": "The caller gives the surname and then spells it, F-A-W-C-E-T-T, so note the double T at the end.",
+    "where": "It's Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "He starts a number, stops because he changed it recently, and then gives the new one in full. Write the second version.",
+    "where": "It's actually 07964 882 155."
+   },
+   "3": {
+    "why": "The worker asks for the postcode for registration, and the caller answers with two letters and a number, then a number and two letters.",
+    "where": "Yes, it's PE9 4JB."
+   },
+   "4": {
+    "why": "He did ceramics at school, but that was more than ten years ago, so he asks to be listed as a beginner.",
+    "where": "I think it's safest if you put me down as a beginner."
+   },
+   "5": {
+    "why": "Tuesday would normally suit him, but work gets in the way for a few weeks, so he chooses the other evening.",
+    "where": "so I'd better go for Thursday"
+   },
+   "6": {
+    "why": "The 7th of May was the original plan. Because of the bank holiday, the first class moves a week later.",
+    "where": "the first class will actually be on the 14th of May"
+   },
+   "7": {
+    "why": "Clay and tools are provided by the centre. The one thing students must bring protects their clothes from mess.",
+    "where": "we ask everyone to bring an apron to protect their clothes"
+   },
+   "8": {
+    "why": "The beginner course, which he is booking, costs £85. The £100 price belongs to the advanced class.",
+    "where": "For the beginner course, it's £85 for the six weeks."
+   },
+   "9": {
+    "why": "Cash is no longer accepted and his debit card is in the car, so he pays with the other card.",
+    "where": "I'll just put it on my credit card"
+   },
+   "10": {
+    "why": "For a full refund the centre needs warning two days ahead, which the speaker gives in hours: 48.",
+    "where": "We require 48 hours' notice for a full refund."
+   }
+  },
+  "7afb0b48-ffc3-57fd-828e-6aee8848c8ac": {
+   "11": {
+    "why": "From the Main Gate, walk straight towards the Manor House. Tickets are sold in a small building on the left, just before the house.",
+    "where": "You’ll see a small building on your left, just before the main house."
+   },
+   "12": {
+    "why": "Go behind the Manor House and through the central courtyard. Of the two buildings, the cafe is the right-hand one; the left one is for staff.",
+    "where": "The cafe is the one on the right-hand side."
+   },
+   "13": {
+    "why": "From the Manor House, follow the path going east to its end, where the museum is inside a large circular building.",
+    "where": "large circular building at the end of that path"
+   },
+   "14": {
+    "why": "The gardens are west of the Manor House. The speaker corrects \"past the bridge\" to before it, as the far side is closed.",
+    "where": "they are just before the bridge"
+   },
+   "15": {
+    "why": "From the cafe, head north to the lake. The benches are on the eastern shore, because the western one is being replanted.",
+    "where": "You'll find the benches on the eastern shore of the lake."
+   }
+  },
+  "e9fe8b25-832c-54ab-90ab-952e210cc83e": {
+   "16": {
+    "why": "Age was the first assumption about the roof, but the real damage came from a bad storm in 2018.",
+    "where": "it actually suffered severe damage during a heavy storm in 2018"
+   },
+   "17": {
+    "why": "The team hoped for jewellery under the floorboards. What they actually found belonged to the first Lord Ashwood: his diary.",
+    "where": "instead, we discovered a diary belonging to the first Lord Ashwood"
+   },
+   "18": {
+    "why": "On Tuesdays the old kitchen shows how bread was traditionally made, and visitors can taste it. The gap needs one word.",
+    "where": "you can watch a demonstration of traditional baking"
+   },
+   "19": {
+    "why": "The speaker says the festival is changing this year, with a main feature of bands playing on the South Lawn.",
+    "where": "the main feature will be live music on the South Lawn"
+   },
+   "20": {
+    "why": "There are already plenty of tour guides. The shortage is outdoors, where volunteers are wanted for work in the garden.",
+    "where": "if anyone is interested in helping with gardening"
+   }
+  },
+  "5e717f0c-3bda-5106-bdd9-029a8f38422b": {
+   "21": {
+    "why": "The idea that city foxes are easy to watch is called a myth. What caught their attention was a rise in newspaper reports.",
+    "where": "the recent rise in local reports about sightings in the newspaper"
+   }
+  },
+  "4e8e2a59-c05e-507d-b937-e1db4fb30575": {
+   "22": {
+    "why": "There is plenty to read, but most studies look at foxes outside cities, so data on urban ones is hard to find.",
+    "where": "most of the research focuses on non-urban environments"
+   }
+  },
+  "8efa8a2d-68ae-5da3-b135-f85bdbe9ab45": {
+   "23": {
+    "why": "Camera traps are in short supply and interviews are called subjective. The tutor recommends footprints and droppings as far more reliable evidence.",
+    "where": "look for physical traces, like footprints and scat"
+   }
+  },
+  "2e215aae-2ddd-5748-a3f3-fd8ae488ca3a": {
+   "24": {
+    "why": "Four sites meant too much walking and two might give too little data, so they compromise in the middle.",
+    "where": "Let's compromise and go with three."
+   }
+  },
+  "875076d8-6811-573c-986c-049c6c953798": {
+   "25": {
+    "why": "Late night feels unsafe and foxes are not active in the late afternoon, so they settle on sunrise, which is dawn.",
+    "where": "Let's do it at dawn, just as the sun comes up."
+   }
+  },
+  "a05d4a31-9469-5aa1-841c-15dd8b5ff0e0": {
+   "26": {
+    "why": "Dog walkers could walk over the tracks in City Park, which the students call the risk of people interfering.",
+    "where": "a high risk of human interference is definitely the main drawback"
+   },
+   "27": {
+    "why": "The students cannot enter private gardens whenever they like, so their access to these places would be limited at times.",
+    "where": "we can't just walk into people's gardens whenever we want"
+   },
+   "28": {
+    "why": "Large supermarket buildings behind the estate mean plenty of thrown-away food, which attracts foxes.",
+    "where": "it's a prime spot for abundant food waste"
+   },
+   "29": {
+    "why": "The school's overgrown woodland is rarely disturbed, so the students think foxes may have dens there, possibly with cubs.",
+    "where": "we think it has good potential for finding dens"
+   },
+   "30": {
+    "why": "Good visibility was only a first guess; thick bushes block the view. The real issue is the busy road alongside.",
+    "where": "heavy traffic danger is a real concern for the foxes"
+   }
+  },
+  "5c0fcb92-7ca3-5516-8ef7-aef4601d2f14": {
+   "31": {
+    "why": "A lack of timber is mentioned, but what really started the boom was Britain's large supply of coal that was easy to reach.",
+    "where": "vast, easily reachable deposits of coal"
+   },
+   "32": {
+    "why": "The lecturer introduces this factor by name and then explains that the growing empire gave British factories markets abroad.",
+    "where": "Another crucial factor was trade."
+   },
+   "33": {
+    "why": "Canals are mentioned as something that easily distracts us; the lecturer says developments in this financial sector mattered just as much.",
+    "where": "crucial developments in the sphere of banking"
+   },
+   "34": {
+    "why": "People left farming villages in huge numbers and moved to the new industrial cities for factory wages.",
+    "where": "flocked to the new industrial cities"
+   },
+   "35": {
+    "why": "Before, society was mainly landowners and peasants. The new group, living on wages from labour, was the working class.",
+    "where": "We see the definitive rise of the working class"
+   },
+   "36": {
+    "why": "Factories took parents and older children away from home into different mills, which broke apart the usual family roles.",
+    "where": "This fundamentally fractured traditional family roles."
+   },
+   "37": {
+    "why": "Owners wanted small, quick fingers, so they hired the very young. The lecturer calls this the exploitation of child labour.",
+    "where": "This led to the pervasive exploitation of child labour."
+   },
+   "38": {
+    "why": "A boom might suggest longer lives, but the opposite happened at first: average life expectancy fell in crowded, polluted towns.",
+    "where": "a shocking decrease in average life expectancy"
+   },
+   "39": {
+    "why": "After cholera epidemics, local governments were forced to spend large sums on public sanitation such as sewers.",
+    "where": "began directing significant funds toward public sanitation"
+   },
+   "40": {
+    "why": "Complaining one by one did not work, so workers joined together, and this led to the first trade unions.",
+    "where": "This collective action led to the creation of the first trade unions."
+   }
+  },
+  "d8e93988-c380-5d53-b261-fa0594da2477": {
+   "1": {
+    "why": "The passage says umbrellas began as shade from the sun, and the first parasols were used for ceremony and sun protection, not rain.",
+    "where": "its origins lie in providing shade from the sun"
+   },
+   "2": {
+    "why": "The statement says all classes owned them, but the passage says parasols showed rank and were held over royalty and religious figures.",
+    "where": "the parasol was not a personal accessory but a symbol of rank"
+   },
+   "3": {
+    "why": "Hanway is said to have made umbrellas popular among men by carrying one, but no law case or legal trouble is mentioned.",
+    "where": "publicly carrying one around the streets of London"
+   },
+   "4": {
+    "why": "Fox's model succeeded because of steel ribs. Whalebone belonged to the old frames that it replaced, which broke easily.",
+    "where": "replaced the traditional, bulky frames made of whalebone or cane"
+   },
+   "5": {
+    "why": "Nylon is described as exceptionally lightweight and very quick to dry, while oiled silk had made umbrellas heavy and hard to dry.",
+    "where": "did not need a heavy coating to be water-resistant and it dried"
+   }
+  },
+  "91215840-8211-5237-a9fd-4da41937394d": {
+   "6": {
+    "why": "The passage says women in these two cultures used parasols for style, to keep their skin pale.",
+    "where": "used by women as a fashion accessory to preserve their pale complexions"
+   },
+   "7": {
+    "why": "Fox's new frame was built with ribs made of steel, which were light but strong.",
+    "where": "devised a new frame that used lightweight but strong steel ribs"
+   },
+   "8": {
+    "why": "Nylon resisted the thing that damaged older natural fabrics, which the passage names as mildew.",
+    "where": "resistant to the mildew that plagued earlier organic fabrics"
+   },
+   "9": {
+    "why": "Hans Haupt introduced a folding umbrella small enough for a pocket. The passage calls it a collapsible umbrella and also gives its name, Knirps.",
+    "where": "introduced a pocket-sized collapsible umbrella, which became known as the \"Knirps\""
+   }
+  },
+  "9d39aa11-2926-5f9c-86a5-8e19861da877": {
+   "10": {
+    "why": "Before Fox's steel design, frames were bulky, made from whalebone or cane, and broke easily.",
+    "where": "bulky frames made of whalebone or cane"
+   },
+   "11": {
+    "why": "Before nylon was adopted for canopies, it was already in wide use during the Second World War by the armed forces.",
+    "where": "Widely used by the military during the Second World War"
+   },
+   "12": {
+    "why": "The passage gives this year for the pocket-sized umbrella that Hans Haupt introduced.",
+    "where": "In 1928, a German inventor named Hans Haupt"
+   },
+   "13": {
+    "why": "Modern makers use fiberglass ribs, which bend more and resist wind better than steel ones.",
+    "where": "fiberglass for the ribs, which offers greater flexibility"
+   }
+  },
+  "ce517815-16a4-5c21-846c-942a614d3238": {
+   "14": {
+    "why": "Alongside environmental reasons, this paragraph gives the money side: cheaper than landfill, less spending on fertiliser and possible sales of compost.",
+    "where": "volume of waste sent there translates into direct cost savings"
+   },
+   "15": {
+    "why": "Participation by people in tall apartment blocks is compared here with that of people living in single-family homes.",
+    "where": "lower participation rates than those in single-family homes"
+   },
+   "16": {
+    "why": "Two ways of gathering food scraps are set side by side: bins collected from homes, and central points residents visit.",
+    "where": "The most common approaches are kerbside collection and community drop-off points."
+   },
+   "17": {
+    "why": "This paragraph on public education says one leaflet is seldom enough, and that councils use campaigns through several channels.",
+    "where": "A one-time leaflet drop is rarely sufficient."
+   }
+  },
+  "220d6d97-b0a2-5264-b5b5-dee29f023651": {
+   "18": {
+    "why": "Landfill is expensive, so sending less there saves money. Selling compost brings only modest income, and fertiliser spending is reduced, not ended.",
+    "where": "translates into direct cost savings"
+   }
+  },
+  "046e6bad-9a8c-517e-98cf-ccb4edf93dab": {
+   "19": {
+    "why": "Home collection is so convenient that more people take part. It is the drop-off sites that are cheaper and simpler to run.",
+    "where": "offer maximum convenience and tend to achieve higher participation rates"
+   }
+  },
+  "2a55bbd6-0c35-5114-8651-ddcb4fe59b1a": {
+   "20": {
+    "why": "Contamination, meaning plastic, glass or packaging mixed with food, is called one of the most persistent operational issues.",
+    "where": "One of the most persistent operational issues is contamination."
+   }
+  },
+  "3e5180f0-72a4-53f3-8067-69eb67016ed1": {
+   "21": {
+    "why": "Controlling heat, moisture and oxygen speeds up decay, and the process is described as much quicker and more reliable than composting at home.",
+    "where": "far quicker and more reliable than backyard composting"
+   }
+  },
+  "0dcb1dc6-8a5b-592a-91ee-fefd0e53ff51": {
+   "22": {
+    "why": "Free compost is one reward; the other one that families who follow the rules can win entry to is prize draws.",
+    "where": "entering compliant households into prize draws"
+   },
+   "23": {
+    "why": "Under pay-as-you-throw, the bill depends on how much ordinary rubbish a home creates, so separating food scraps saves money.",
+    "where": "charged based on the amount of general waste they produce"
+   },
+   "24": {
+    "why": "The word for unwanted items such as plastic bags or glass getting into the food waste is contamination.",
+    "where": "persistent operational issues is contamination"
+   },
+   "25": {
+    "why": "People living in tall apartment blocks tend to take part less, partly because they have little room to store food waste.",
+    "where": "residents in high-rise apartment blocks often exhibit lower participation rates"
+   },
+   "26": {
+    "why": "Pictures with clear instructions, called visual guides, on bins have been shown to work especially well against contamination.",
+    "where": "use of simple visual guides on bins and information packets"
+   }
+  },
+  "4f4d3a41-5e12-511a-93b9-30c9d66f70bf": {
+   "33": {
+    "why": "The writer says the link is not as strongly supported as people claim, since much of the proof is stories or correlations.",
+    "where": "is not as robustly supported by empirical evidence"
+   },
+   "34": {
+    "why": "The writer concludes that the value for learning comes less from the job itself and more from how it is presented.",
+    "where": "lies less in the task itself and more in the framing"
+   },
+   "35": {
+    "why": "Conflict over chores is discussed at length, but paying children or giving them money for tasks is never mentioned.",
+    "where": "marked by nagging, resistance, and conflict"
+   },
+   "36": {
+    "why": "Even arguments about chores are called useful practice in negotiating and compromising, which parents can guide.",
+    "where": "can be a valuable learning experience in itself"
+   }
+  },
+  "5fae5743-18b1-5499-93dc-ed60b93640d7": {
+   "37": {
+    "why": "Families with chore routines may differ in other ways too, so later success cannot be credited to the chores alone.",
+    "where": "methodologically difficult to credit one single element for later success"
+   }
+  },
+  "97f4eea1-f0ce-5409-b3bd-b86353ad0fe0": {
+   "38": {
+    "why": "The writer adds that gains are likely to be greatest when tasks feel like helping the family. Age three is a detail, not the main point.",
+    "where": "viewed not as odious burdens but as contributions"
+   }
+  },
+  "ccb5abe8-e37d-59c6-9564-2c674991cfed": {
+   "39": {
+    "why": "Giving boys and girls different jobs may carry old gender roles into adult life. Strain on relationships is mentioned as friction, not as the long-term risk.",
+    "where": "it perpetuates outdated notions about gender roles"
+   }
+  },
+  "0db68d6d-2296-538c-b052-f9c1eaaf5469": {
+   "40": {
+    "why": "The writer ends by asking how chores can build a feeling of contributing, not mere obedience; conflict is not presented as the main aim.",
+    "where": "shift from an economy of obedience to a culture of contribution"
+   }
+  }
+ }
+}

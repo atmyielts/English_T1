@@ -1324,7 +1324,7 @@ export const ExamPlayer: React.FC = () => {
                   const range = questionMeta.ranges[u.id];
                   const flagged = isQuestionUnit(u) ? isUnitFlagged(u.id) : false;
                   return (
-                    <div key={u.id} id={`unit-${u.id}`} className="scroll-mt-16 relative">
+                    <div key={u.id} id={`unit-${u.id}`} className="scroll-mt-16 relative [&_p.font-bold]:pr-12">
                       {isQuestionUnit(u) ? (
                         <button
                           type="button"
@@ -1364,7 +1364,7 @@ export const ExamPlayer: React.FC = () => {
                 const range = questionMeta.ranges[u.id];
                 const flagged = isQuestionUnit(u) ? isUnitFlagged(u.id) : false;
                 return (
-                  <div key={u.id} id={`unit-${u.id}`} className="scroll-mt-16 relative">
+                  <div key={u.id} id={`unit-${u.id}`} className="scroll-mt-16 relative [&_p.font-bold]:pr-12">
                     {isQuestionUnit(u) ? (
                       <button
                         type="button"

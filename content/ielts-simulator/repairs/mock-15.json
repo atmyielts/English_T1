@@ -1,0 +1,120 @@
+{
+ "mock": "15",
+ "repairs": [
+  {
+   "unit": "ed546883-e46b-5422-9da3-edb69bfcf54f",
+   "q": "31",
+   "op": "add_answers",
+   "values": [
+    "intense friction"
+   ],
+   "reason": "Exact words of the recording."
+  },
+  {
+   "unit": "ed546883-e46b-5422-9da3-edb69bfcf54f",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "bricks",
+    "unreinforced bricks",
+    "masonry"
+   ],
+   "reason": "Plural, and the recording's \"masonry\"."
+  },
+  {
+   "unit": "b246c13d-5207-5840-a59a-e2fc7f2d2679",
+   "q": "5",
+   "op": "replace_text",
+   "old": "Wire fencing is now a more popular choice than dry-stone walls for all farming purposes.",
+   "new": "Farmers usually find wire fencing more expensive than building walls.",
+   "reason": "The old statement could be Not Given as well as False."
+  },
+  {
+   "unit": "495fe44c-43c4-5dec-871c-c9cf0bbc272d",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "boulders"
+   ],
+   "reason": "\"boulders\" alone is complete."
+  },
+  {
+   "unit": "d58980ea-7f4b-5005-a237-6905c46447b6",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What do the walls create that can help less hardy plants to grow?",
+   "new": "Besides sheltering livestock from the wind, what do the walls give them shade from?",
+   "reason": "Question 11 repeated Question 8."
+  },
+  {
+   "unit": "d58980ea-7f4b-5005-a237-6905c46447b6",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "sun",
+    "the sun"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "d58980ea-7f4b-5005-a237-6905c46447b6",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "limestone",
+    "layered limestone",
+    "flat limestone"
+   ],
+   "reason": "The type of stone is limestone."
+  },
+  {
+   "unit": "b246c13d-5207-5840-a59a-e2fc7f2d2679",
+   "q": "3",
+   "op": "replace_text",
+   "old": "A 'dyker' must train",
+   "new": "A professional waller must train",
+   "reason": "The statement gave away the answer to Question 10."
+  },
+  {
+   "unit": "ea85a306-91f4-5e47-bf45-519f321460b9",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "strong pressure"
+   ],
+   "reason": "The passage says aerators create \"a sensation of strong pressure\"."
+  },
+  {
+   "unit": "495fe44c-43c4-5dec-871c-c9cf0bbc272d",
+   "q": "6",
+   "op": "replace_text",
+   "old": "[6]{{",
+   "new": "{{",
+   "reason": "Stray number before the box."
+  },
+  {
+   "unit": "495fe44c-43c4-5dec-871c-c9cf0bbc272d",
+   "q": "7",
+   "op": "replace_text",
+   "old": "[7]{{",
+   "new": "{{",
+   "reason": "Stray number before the box."
+  },
+  {
+   "unit": "495fe44c-43c4-5dec-871c-c9cf0bbc272d",
+   "q": "8",
+   "op": "replace_text",
+   "old": "[8]{{",
+   "new": "{{",
+   "reason": "Stray number before the box."
+  },
+  {
+   "unit": "495fe44c-43c4-5dec-871c-c9cf0bbc272d",
+   "q": "9",
+   "op": "replace_text",
+   "old": "[9]{{",
+   "new": "{{",
+   "reason": "Stray number before the box."
+  }
+ ]
+}

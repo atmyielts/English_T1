@@ -1,0 +1,349 @@
+{
+ "mock": "04",
+ "units": {
+  "07aa4546-7223-5584-8673-2e9533db058c": {
+   "1": {
+    "why": "Oliver gives his family name and then spells it, so the letters after the H matter.",
+    "where": "It's Hawley. That's H-A-W-L-E-Y."
+   },
+   "2": {
+    "why": "He first says a number ending in 816, then corrects himself because he has just changed it.",
+    "where": "Oh, wait, sorry, I just changed it. It's 07955 234 818."
+   },
+   "3": {
+    "why": "Term starts on the 28th and he first thought of the 1st, but his lease ending decides the date.",
+    "where": "my current lease runs until the 14th of September"
+   },
+   "4": {
+    "why": "He was first accepted for Architecture, then changed subjects before the summer. Only the new course should be written.",
+    "where": "I actually switched my enrollment to Engineering before the summer"
+   },
+   "5": {
+    "why": "Around 500 pounds is what he has been looking at; the word \"cap\" signals his real monthly limit.",
+    "where": "I need to cap it at 450 pounds"
+   },
+   "6": {
+    "why": "Electricity is usually extra, he admits, but he hopes the rent can at least include one other service.",
+    "where": "if the rent could at least cover the water"
+   },
+   "7": {
+    "why": "He rejects the noisy centre and spells out the quieter area where he would like to live.",
+    "where": "Sure, that's N-O-R-T-H-M-I-N-S-T-E-R."
+   },
+   "8": {
+    "why": "Bed and wardrobe are standard and he will buy a chair himself, so the one thing he needs provided is for computer work.",
+    "where": "a proper desk is essential"
+   },
+   "9": {
+    "why": "Twelve months is the standard contract, but he goes home for the summer and asks for a shorter one.",
+    "where": "a 9-month contract would be much better for me"
+   },
+   "10": {
+    "why": "The officer suggests 4.30, but his lecture ends at 4.00 and he asks for a slightly earlier time.",
+    "where": "so 4.15 would actually be better"
+   }
+  },
+  "7c2f91f2-c0ff-5639-b133-37221cef3033": {
+   "11": {
+    "why": "The circular area behind the Main Building looks like a garden waste spot, but it is where electronics go now.",
+    "where": "Just behind the Main Building, there's a circular area."
+   },
+   "12": {
+    "why": "Garden waste goes to the fenced section in the top right corner, not to the staff storage shed by the entrance.",
+    "where": "If you look at the top right corner of the map"
+   },
+   "13": {
+    "why": "Coming in through the main gates, the first large open space on the left side is for glass.",
+    "where": "the first thing you'll see on your left is a large open space"
+   },
+   "14": {
+    "why": "The workshop is the building joined to the right-hand side of the Main Building, sharing its power supply.",
+    "where": "directly attached to the right side of the Main Building"
+   },
+   "15": {
+    "why": "Look to the left of the map, beyond the glass area, for the building right beside the car park.",
+    "where": "there is a building situated right next to the car park"
+   }
+  },
+  "ff5fa0e6-5d52-5c44-aef3-c170cd33c568": {
+   "16": {
+    "why": "The centre lends tools, but it does not stock items such as brake pads, so cyclists supply these themselves.",
+    "where": "you do need to bring your own parts"
+   },
+   "17": {
+    "why": "Wednesday was the first plan, but the instructor had a clash, so the class moved to the next day.",
+    "where": "so it now runs every Thursday instead"
+   },
+   "18": {
+    "why": "Paint and varnish will get everywhere, so although aprons are provided, people should not risk their good things.",
+    "where": "please remember to wear old clothes"
+   },
+   "19": {
+    "why": "Bags of compost were given out in the past; now each person who attends takes home a container for kitchen scraps.",
+    "where": "will receive a free bucket to take home"
+   },
+   "20": {
+    "why": "Items cannot simply be left on the pavement; you have to register on the website before the collection day.",
+    "where": "you must book in advance through our website"
+   }
+  },
+  "073db042-d01f-5f76-831a-5b6270cd57a9": {
+   "21": {
+    "why": "Economic causes had too much data for a twenty-minute talk, so they chose the effects on the receiving cities.",
+    "where": "we've decided to focus on the social impacts on destination cities"
+   }
+  },
+  "ade6b5fc-0081-5e5d-8ec2-40bdf84265c6": {
+   "22": {
+    "why": "They expected missing pages, but the lists were mostly complete. The trouble was making out the old writing.",
+    "where": "the handwriting was incredibly difficult to read"
+   }
+  },
+  "4c421a79-84cf-5f32-92bb-61cb8856f286": {
+   "23": {
+    "why": "Comparing three countries is too broad, the tutor says, and one port would allow a deeper analysis.",
+    "where": "You'd be better off focusing on a single port city"
+   }
+  },
+  "9c54a53d-783b-5ee7-ba18-725a29665d28": {
+   "24": {
+    "why": "Homesickness was what they expected. The surprise was how much of the letters dealt with land, work and other useful advice.",
+    "where": "what really surprised me was the focus on practical matters"
+   }
+  },
+  "bd4df96d-9ce5-5eb1-b65e-d26ab3173522": {
+   "25": {
+    "why": "A chronological plan starting in the 1840s was suggested first, but both now prefer to organise by themes.",
+    "where": "We'll go with a thematic approach"
+   }
+  },
+  "40871b28-8159-5c70-865f-384ad2a0bce5": {
+   "26": {
+    "why": "Family structures are mentioned first, but with social impact in mind the students value what census data shows about jobs.",
+    "where": "their main value is showing occupational shifts"
+   },
+   "27": {
+    "why": "Some editorials were friendly, yet most show how people felt about newcomers, especially their hostility.",
+    "where": "clearly demonstrate the public attitudes of the time"
+   },
+   "28": {
+    "why": "The guides made the destination sound better than it was, promising plenty of land and high pay.",
+    "where": "They're filled with exaggerated promises about the availability of land and high wages"
+   },
+   "29": {
+    "why": "Posters in several languages, placed in chosen rural areas, show companies aiming advertising at particular groups.",
+    "where": "their use of targeted marketing to attract specific demographic groups"
+   },
+   "30": {
+    "why": "Quotas came later, so for this period the documents are mainly about health rules enforced at the ports.",
+    "where": "these documents mainly explain the new health regulations"
+   }
+  },
+  "a4a1ef0a-822b-550f-a370-fdfebe21f3df": {
+   "31": {
+    "why": "Where plates move apart, a crack or space opens in the crust and magma rises into it.",
+    "where": "they create a fracture, or a gap, in the Earth's crust"
+   },
+   "32": {
+    "why": "Two kinds of plate meet: a lighter continental one and a dense one from under the sea, which is pushed down.",
+    "where": "When a dense oceanic plate collides with a lighter continental plate"
+   },
+   "33": {
+    "why": "A hotspot stays still while the plate drifts over it, leaving a line of islands instead of one mountain.",
+    "where": "it leaves behind a chain of volcanic islands"
+   },
+   "34": {
+    "why": "Before modern tools, people watched birds fleeing and farm animals acting strangely, which was not very reliable.",
+    "where": "initial warnings often relied on observing changes in animal behaviour"
+   },
+   "35": {
+    "why": "The first seismographs picked up shaking in the ground, not changes in the air, showing magma was on the move.",
+    "where": "rather to capture vibrations in the ground"
+   },
+   "36": {
+    "why": "GPS shows how much the ground has risen, while tiltmeters show whether the slope of the mountain is changing.",
+    "where": "tell us if the angle of the mountainside is altering"
+   },
+   "37": {
+    "why": "Water vapour and carbon dioxide are common, but the warning sign scientists watch for is a jump in another gas.",
+    "where": "scientists specifically look for spikes in sulphur dioxide"
+   },
+   "38": {
+    "why": "People once climbed to the crater; drones now fly into the cloud of ash and gas, which scientists call the plume.",
+    "where": "we send drones directly into the ash and gas cloud"
+   },
+   "39": {
+    "why": "Orbiting instruments can pick up unusual warmth coming from a volcano long before anything can be seen.",
+    "where": "detect anomalous heat radiating from a volcano"
+   },
+   "40": {
+    "why": "Ground cameras suit local checks, while satellites matter most for volcanoes far from people and hard to reach.",
+    "where": "an absolute game-changer for monitoring peaks situated in remote regions"
+   }
+  },
+  "f3f52144-af8d-5183-934b-e61011562f7b": {
+   "1": {
+    "why": "The passage says bridges may block large ships, which matches the idea of getting in the way of tall vessels.",
+    "where": "they can obstruct the passage of large ships"
+   },
+   "2": {
+    "why": "Men in separate cells dug the clay by hand, so the shield was far from working on its own.",
+    "where": "The workers would manually dig out the clay in front of them"
+   },
+   "3": {
+    "why": "Pressurised air kept out water and mud, but it brought decompression sickness for workers who came out too fast.",
+    "where": "this solution introduced a new danger for the workforce"
+   },
+   "4": {
+    "why": "The Øresund Link is given as a famous large example, but its length is never ranked against other tunnels.",
+    "where": "includes a famous example of a large-scale immersed tube tunnel"
+   },
+   "5": {
+    "why": "The passage links immersed tubes with wide, shallow water and soft beds, where a trench is easy to dredge.",
+    "where": "more cost-effective for wide, relatively shallow waterways with soft riverbeds"
+   }
+  },
+  "9189f801-8ef7-5d1f-981d-d5933985bd42": {
+   "6": {
+    "why": "Floods and deaths are blamed on the dangerous state of the earth being dug; two words describe it.",
+    "where": "dangerously unstable ground conditions led to multiple floods and fatalities"
+   },
+   "7": {
+    "why": "Workers who left the high pressure too quickly could become very ill, and the passage gives the condition two names.",
+    "where": "decompression sickness, or ‘the bends’"
+   },
+   "8": {
+    "why": "The passage gives a one-word name for dug-out material that travels back on a conveyor belt.",
+    "where": "The excavated material, or spoil, is transported back"
+   },
+   "9": {
+    "why": "Cost and disruption matter, but the passage says the rock and soil under the river often decide the method.",
+    "where": "is often the deciding factor in selecting the appropriate technology"
+   }
+  },
+  "214c81d1-5d7e-5abd-bd4c-7e1210a7a2c5": {
+   "14": {
+    "why": "Paragraph B shows that fees of up to 35% against tiny margins can make delivery orders impossible to sustain.",
+    "where": "can transform a seemingly successful stream of new orders"
+   },
+   "15": {
+    "why": "Paragraph D explains that the platform handles the order and keeps the information, so the restaurant cannot see it.",
+    "where": "Restaurants lose access to valuable customer data"
+   },
+   "16": {
+    "why": "Paragraph F describes owners joining together to bargain and lobbying for limits on what platforms may charge.",
+    "where": "independent restaurant owners have formed collectives"
+   },
+   "17": {
+    "why": "Paragraph E mentions new workflows, such as separate assembly lines so delivery orders do not slow down table service.",
+    "where": "creating dedicated assembly lines for delivery orders"
+   }
+  },
+  "7084f3cd-cfa5-5b58-ad10-f0d21bf9ecf5": {
+   "18": {
+    "why": "A cut of 20 to 35 percent is huge when many independent places earn only about 3 to 5 percent.",
+    "where": "profit margins in the hospitality industry are notoriously slender"
+   }
+  },
+  "35951f55-66b7-5509-af57-714c45ab7fbb": {
+   "19": {
+    "why": "With the platform in the middle, it owns the contact with customers, which makes loyalty hard to build.",
+    "where": "the erosion of the direct relationship between a restaurant and its patrons"
+   }
+  },
+  "85c4ae99-f0e6-528e-984d-932ce7d8796e": {
+   "20": {
+    "why": "Dishes have to stay good and warm on the journey, as well as earn enough to cover the commission.",
+    "where": "maintaining their quality and temperature during transit"
+   }
+  },
+  "c5843a72-c634-51da-bcdc-4bfc1beac2a3": {
+   "21": {
+    "why": "The group action mentioned is winning legal limits on fees. Discounts on websites are something single businesses do.",
+    "where": "successfully lobbied local governments to introduce commission caps"
+   }
+  },
+  "d9139617-8915-5de5-b4aa-9f2efb64eeed": {
+   "22": {
+    "why": "The writer says these are very thin in hospitality, so the fees hurt badly; the gap needs two words.",
+    "where": "profit margins in the hospitality industry are notoriously slender"
+   },
+   "23": {
+    "why": "The summary repeats paragraph D, where outsourcing wears away the close link between a restaurant and its patrons.",
+    "where": "the erosion of the direct relationship between a restaurant and its patrons"
+   },
+   "24": {
+    "why": "The platforms, not the restaurants, keep the information about who orders what, which paragraph D calls valuable.",
+    "where": "Restaurants lose access to valuable customer data"
+   },
+   "25": {
+    "why": "Restaurants redesign what they offer so that dishes travel well and make money; the passage names this practice.",
+    "where": "restaurants are compelled to engage in sophisticated menu engineering"
+   },
+   "26": {
+    "why": "Some businesses mix platform orders with orders through their own websites, and the writer gives this mixture a name.",
+    "where": "some establishments are adopting a hybrid model"
+   }
+  },
+  "ca5b8ecd-61a4-5b27-814c-2dbc838b5e51": {
+   "33": {
+    "why": "The writer says these tests rest on a doubtful idea and misread how creativity works, which agrees with the statement.",
+    "where": "It reflects a misunderstanding of how creativity functions"
+   },
+   "34": {
+    "why": "A modest link exists, but it is weak and leaves most real achievement unexplained, so the tests are not reliable predictors.",
+    "where": "this correlation is typically weak"
+   },
+   "35": {
+    "why": "The writer warns that expert panels might defend current norms and mark down ideas that challenge them, so cannot be relied on.",
+    "where": "This could penalise truly disruptive ideas"
+   },
+   "36": {
+    "why": "The two methods are compared for scale, effort and how true to life they are, but students' own preferences never appear.",
+    "where": "The tension between the efficiency of psychometric tests"
+   }
+  },
+  "b706b835-5cbf-5ef1-90d5-53cf516c6b69": {
+   "37": {
+    "why": "The main complaint is that creativity depends on a particular field, while these tests treat it as one general skill.",
+    "where": "meaningful creativity is almost always domain-specific"
+   }
+  },
+  "974159d3-9f2e-5168-a0cb-266eda57e589": {
+   "38": {
+    "why": "The writer calls the tests a useful but rough filter, with real limits, and never says to abandon them.",
+    "where": "They can serve as a useful, if coarse, filter"
+   }
+  },
+  "6bd74fe2-fbdc-5941-a5f8-85452493c81f": {
+   "39": {
+    "why": "Expert panels may prefer work that fits current norms and so mark down ideas that break with them.",
+    "where": "act as gatekeepers of convention, favouring works that align"
+   }
+  },
+  "01dca86e-77dc-5daa-95b8-1f79daca8a5d": {
+   "40": {
+    "why": "Instead of ranking people, the writer wants assessment that helps identify and grow the way students create.",
+    "where": "to diagnose and foster the creative process"
+   }
+  },
+  "07cf25c8-a024-571a-9ea6-1307d24bb10f": {
+   "10": {
+    "why": "For the Thames Tunnel, Brunel designed a large iron frame with separate cells that protected the diggers.",
+    "where": "engineer Marc Brunel invented the tunnelling shield"
+   },
+   "11": {
+    "why": "After the shield moved forward, a second team followed behind it and covered the walls of the new section with this material.",
+    "where": "line the newly excavated section with brick"
+   },
+   "12": {
+    "why": "The turning head at the front of the machine carries two kinds of tool that grind rock and soil.",
+    "where": "a rotating cutting head equipped with discs and scrapers"
+   },
+   "13": {
+    "why": "When all the sections have been joined on the riverbed, the tunnel is buried under two materials that keep it safe.",
+    "where": "the structure is covered with rock and soil to protect it"
+   }
+  }
+ }
+}

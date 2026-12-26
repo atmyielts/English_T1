@@ -3,7 +3,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { signStorageRef } from "../_shared/media-storage.ts";
 import { scoreToefl2026Unit } from "../_shared/toefl-2026.ts";
 import { toefl2026TierFilterFor } from "../_shared/toefl-2026-session.ts";
-import { productIdsGrantingAccess, TOEFL_SIMULATOR_PRODUCT_ID } from "../_shared/product-bundles.ts";
+import { IELTS_SIMULATOR_PRODUCT_ID, productIdsGrantingAccess, TOEFL_SIMULATOR_PRODUCT_ID } from "../_shared/product-bundles.ts";
 import { SAT_SIMULATOR_PRODUCT_ID, satNumericAnswerMatches } from "../_shared/sat-numeric-answer.ts";
 
 type Json = Record<string, unknown>;
@@ -461,6 +461,7 @@ serve(async (req) => {
       });
     }
 
+    const isToefl2026 = productId === TOEFL_SIMULATOR_PRODUCT_ID && experienceRow.metadata?.format === "toefl-2026";
     const isToeflPractice = productId === TOEFL_SIMULATOR_PRODUCT_ID &&
       experienceRow.metadata?.catalog === "practice_bank_2026";
     const practiceScope = sessionRow.metadata?.allowed_section_ids;
@@ -606,9 +607,13 @@ serve(async (req) => {
       const answer = latestAnswers[u.id] ?? null;
       const key = keyByUnitId.get(u.id);
       const correct = (key?.correct ?? null) as Json | null;
-      const feedback = isToeflPractice && u.metadata?.toefl_task
+      const feedback = isToefl2026 && u.metadata?.toefl_task
         ? key?.metadata?.feedback
         : undefined;
+      // IELTS mocks: why each answer is right, and the script of each recording. Both live beside the
+      // private answer keys, so they only ever leave the server with a completed session.
+      const review = productId === IELTS_SIMULATOR_PRODUCT_ID ? key?.metadata?.review : undefined;
+      const transcript = productId === IELTS_SIMULATOR_PRODUCT_ID && u.type === "audio" ? key?.metadata?.transcript : undefined;
       const scored = correct ? scoreUnit(u.type, correct, answer, satMathSections.has(section_id)) : null;
       const score = scored ? scored.score : null;
       const max_score = scored ? scored.max : null;
@@ -627,6 +632,8 @@ serve(async (req) => {
         answer,
         correct,
         ...(feedback && typeof feedback === "object" && !Array.isArray(feedback) ? { review_feedback: feedback } : {}),
+        ...(review && typeof review === "object" && !Array.isArray(review) ? { review_notes: review } : {}),
+        ...(Array.isArray(transcript) ? { transcript } : {}),
         is_correct,
         score,
         max_score,

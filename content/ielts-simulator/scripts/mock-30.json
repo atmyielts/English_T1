@@ -1,0 +1,309 @@
+{
+ "mock": "30",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Paw Perfect Grooming. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to book my dog in for a grooming session, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Absolutely. Can I start by taking your name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Arthur."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his first name is Arthur. Arthur has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Paw Perfect Grooming. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to book my dog in for a grooming session, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Absolutely. Can I start by taking your name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Arthur."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Arthur. And could you give me your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Bowden. Let me spell that for you. It's B-O-W-D-E-N."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "B-O-W-D-E-N. Got it. And what kind of dog do you have?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "He's a poodle. A miniature one, actually. He's got quite a lot of fur right now, so he really needs a good trim."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Oh, they definitely need regular maintenance to keep their coats healthy. What sort of trim were you looking for? We do a standard teddy bear cut, or a shorter summer clip."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, he usually gets the teddy bear cut, but since it's getting warmer, I think the summer clip would be much better for him this time."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That makes sense. Do you need his nails clipped as well while he's here?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "No, I manage to do that myself at home. But I would like to add a flea treatment, if possible. We walk in the woods a lot and I want to be safe."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Sure, we can certainly add that to his appointment."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, when would you like to bring him in? We have some slots available next week."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I was hoping for Wednesday morning, if you have any availability then."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me check the schedule... sorry, Wednesday is fully booked up. I can do Thursday morning, or Friday afternoon."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Thursday works perfectly for me. Let's go with that day."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. For the morning slot, we ask people to drop off their dogs at 9.15 am."
+   },
+   {
+    "speaker": "Customer",
+    "text": "9.15 is absolutely fine. I can do that just after the school run."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. And it usually takes about three hours. So if you drop him at 9.15, he'll be ready for collection at 12.15. Actually, my mistake, the groomer takes her lunch break at noon, so she'll finish him up just before. You can pick him up at 11.45."
+   },
+   {
+    "speaker": "Customer",
+    "text": "11.45. That's even better. How much will the total cost be?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let's go over the cost. The standard grooming is £40, plus the flea treatment which is an extra £10, so it comes to £50 altogether. Wait, we have a mid-week special right now, which takes £5 off. So your total will just be £45."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's a nice surprise. I'll pay by card when I come in. Is there anything I need to bring with me?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Just a couple of final things. Because it's his first time with us, you'll need to bring his vaccination record. We need to see that before we can admit him."
+   },
+   {
+    "speaker": "Customer",
+    "text": "No problem, I have that in his folder. I'll make sure to pack it."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent."
+   },
+   {
+    "speaker": "Customer",
+    "text": "One last question. What's the parking situation like? I know the high street gets quite busy."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "It does. Don't park in front of the salon, as it's a loading zone. There's a small car park right behind the bank next door. You can use that for free."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Behind the bank. Excellent. Thanks for all your help, I'll see you next week."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Volunteer Coordinator",
+    "text": "Welcome, everyone, to the Pine Valley Riding Centre. My name is Sarah, and I'm the volunteer coordinator here. We are absolutely thrilled to have you join our team. Before we get into the specifics of your daily tasks, I'd like to give you a brief tour of the site on the map I've handed out, just so you know where everything is. Right now, we are standing at the Main Entrance at the bottom of your map. Straight ahead of you is the Main Arena, where all our riding lessons take place. Now, you'll need to know where the Feed Room is, as you'll be spending quite a bit of time there. If you walk past the Main Arena on your right, you'll see a small building just before the Paddock. That's the Feed Room. It actually used to be located right next to the stables, but we moved it last year to keep the mice away from the horses. For lesson preparation, you'll need to fetch saddles and bridles from the Tack Room. From the Main Entrance, take the path to the left. The Tack Room is the long building immediately on your left, directly opposite the Stables. After lessons, the horses will be hot and need a wash. The Wash Bays are tucked away to keep the water drainage clear. To find them, go straight through the Stables; they are up in the top left corner of the site, just above the Stables themselves. Of course, you'll want a place to relax and eat your lunch. The Volunteer Lounge is the circular building right in the middle of the site, situated between the Main Arena and the Stables. It's got a fridge and a kettle for you to use. Finally, for rider safety, the First Aid Station is crucial. It's attached directly to the Main Arena. If you look at the Arena on your map, it's the small square room on the bottom right corner, closest to the entrance. Please make sure you know exactly where this is."
+   },
+   {
+    "speaker": "Volunteer Coordinator",
+    "text": "Now that you know your way around, let's talk about your daily routines and duties. We'll start with the morning feeding routines. When you arrive for the morning feed, please don't just hand out hay to every horse. You must check the white board in the feed room for the correct diet for each horse. Some of our older horses have specific allergies or need supplements, so getting this right is absolutely vital. Next is stable cleaning, or 'mucking out' as we call it. This is quite heavy physical work. It must be completely finished before 9.30 am. I know your volunteer handbook says 10 am, but lessons are starting earlier this summer due to the heat, so we've had to bring the schedule forward. When it comes to lesson preparation, you'll be responsible for grooming the horses and tacking them up. Pay special attention to their backs. You must ensure there is no mud under the saddle area. A little bit of dust on their legs is okay, but anything wet or caked on their back will cause painful sores once the saddle is on. Regarding rider safety, you'll often help our beginner riders with their helmets. The most important thing you can do is check the strap is secure under their chin. Don't worry about adjusting the sizing dial at the back of the helmet—our qualified instructors will do that—but that chin fastening must be tight before they mount. Finally, equipment care. At the end of the day, all the leather saddles and bridles need cleaning to keep them supple. Wipe them down with a damp sponge, and make sure you use the special soap provided in the green tubs. Please don't use regular washing liquid, as it completely ruins the leather over time."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "Come in, Emma, Liam. Have a seat. I see you've submitted your initial proposal for the veterinary research project."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, thanks Dr. Aris. We've decided to focus on animal stress during transport."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Originally, I thought we'd choose this topic because of that farm visit we did last month. The conditions were quite eye-opening."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, but actually, when we looked at the literature, there's been hardly anything published on it in the last five years. That's what really decided it for us."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "A very valid rationale. Now, which species are you looking at?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, we were planning to look at pigs at first."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but they're notoriously difficult to handle. I suggested cattle, but the transport costs for cattle are just huge."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So we settled on sheep instead. They fit our budget and handling requirements much better."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Sensible choice. And how will you measure their stress levels?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We could use heart rate monitors, though I'm worried they might slip off during transit."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Um, what about tracking core body temperature?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Have you considered cortisol levels? You can test that quite easily through saliva swabs."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, that's much less invasive than our other ideas. Let's go with the saliva tests then."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Perfect. Now, for the methodology, we want to track the sheep over a twelve-hour journey to see the long-term stress impact."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I have to stop you there. Ethically, keeping them in transit that long for a student study won't pass the review board. You need to cap the journey at six hours maximum."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, I hadn't thought of the ethical limits on journey time. We'll definitely adjust that to six hours."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. Finally, for this section, we need to record their physical behaviour."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I thought I could travel in the back of the truck to observe them directly."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "There's no space for a passenger in there, Liam. And we can't exactly ask the driver to take notes while driving."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "True. I suppose we'll have to mount video cameras inside the trailer and review the footage later."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That sounds like a solid plan. Let's look at your timeline next."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, let's finalise the timeline for the actual day of the study. First, weighing the sheep."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We should do that immediately after unloading, right? To see how much weight they lost."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, we need their baseline weight first to make any comparisons. So it has to happen before the journey begins."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, good point. I'll update the schedule. What about taking blood samples?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, we discussed this earlier. Since we're using saliva swabs for cortisol now, blood tests are unnecessary and just add extra stress."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Exactly. The ethics board will be pleased you've dropped that idea entirely."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, scratched from the list. Now, checking hydration levels. We obviously can't do that while the truck is moving."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "No, so we'll do it the moment they step off the ramp. Immediately after unloading makes the most sense."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Agreed. And what about providing water for the sheep?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Since the journey is six hours now, we should ask the driver to stop at the three-hour mark to offer water."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, doing it at the halfway point of the journey is a good compromise. I'll note that down."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Finally, reviewing the video footage from the trailer cameras."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I'll probably be too exhausted to do it immediately after unloading. Can we just do it the day after transport?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, that makes sense. We'll be back at the university by then anyway, so we can use the lab computers."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It sounds like you have a very robust plan now. Well done, both of you."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine the fascinating history of animal domestication, and specifically, how the practice of selective breeding has fundamentally changed the livestock we rely on today. First, let's look at early domestication. When early humans first began interacting with wild animals, you might assume their primary goal was to secure a reliable source of meat, or perhaps to find strong animals to help pull heavy loads. However, archaeological evidence suggests that the very first objective was actually to minimise the natural hostility of these creatures. In other words, early humans were actively trying to breed out aggression. They needed animals that wouldn't attack them or flee at the first sign of movement, making them manageable to keep near human settlements. As humans continued to breed the tamest individuals, some fascinating physical changes began to occur—a phenomenon evolutionary biologists now call the 'domestication syndrome'. For instance, because these animals no longer needed to constantly scan for predators, hunt for survival, or navigate complex social hierarchies in the wild, the physical dimensions of their nervous systems changed. Most notably, researchers have found that the brain shrank considerably across almost all domesticated species when compared directly to their wild counterparts. Another interesting physical change was largely aesthetic. In the wild, animals typically have strict camouflage patterns to blend into their environment. But under human protection, this camouflage was no longer necessary for survival. As a result, genetic mutations survived, and animals began to display a wide variety of coat colours. You see this in the spotted patterns of modern cows or the varied hues of domestic dogs and horses, which would have been a distinct disadvantage in the wild. Moving on to the next major phase: the shift to intentional selective breeding. For thousands of years, domestication was largely a passive process. But eventually, humans began to actively manipulate livestock to enhance specific, useful traits. Take sheep, for example. Originally, early domesticated sheep looked very much like wild goats, with a coarse, hairy outer coat. While they were occasionally eaten, by the time we reach the Bronze Age, the main priority for keeping these animals had shifted entirely. Breeders focused on developing their fleece, meaning they were primarily cultivated for their wool. This had become a crucial commodity for making textiles and clothing, far more valuable than the meat they provided. Similarly, the management of cattle underwent a major transformation. Early cows produced just enough dairy to feed their calves for a few months. However, human breeders began selecting cows that lactated for much longer periods. The ultimate goal was to maximize the amount of milk that could be extracted on a daily basis. This slow process eventually transformed early cattle into the highly productive dairy breeds we rely on today. Pigs were also subjected to intense selective breeding, but for a slightly different reason. Early domestic pigs would typically forage in forests for acorns and roots. But as human settlements grew into dense, urban towns, space for foraging became severely limited. Therefore, breeders selected for pigs that could grow rapidly and survive entirely on food waste generated by these growing human populations. This adaptation made them incredibly efficient converters of human scraps into usable protein. Now, the real acceleration in selective breeding occurred much later, during the agricultural revolution in the eighteenth century. Before this time, farmers relied heavily on memory and oral traditions to keep track of which animal was related to which. But the creation of written records changed everything. By keeping detailed logs of pedigrees in studbooks, breeders could accurately track lineage over multiple generations and make highly calculated decisions about which animals to pair together. Finally, let's consider the unintended consequences of this intense selective breeding. While we have certainly created highly efficient, productive livestock, there has been a significant biological cost. Because modern commercial breeds are often descended from a very small number of highly prized 'champion' animals, there has been a dramatic decline in genetic diversity. The gene pool for many commercial breeds is now incredibly narrow, which worries many biologists. This lack of variation leads to a major vulnerability. While these farm animals are generally protected from natural predators, their uniform genetic makeup means they are much more susceptible to infectious diseases. If a new virus mutates and infects one animal, it is highly likely to spread rapidly through the entire herd, simply because none of the animals possess a natural genetic resistance to it. To address this growing problem, modern geneticists and agricultural researchers are actually looking backwards. The current focus of many breeding programs is on trying to reintroduce specific characteristics from their wild ancestors. By cross-breeding modern, highly productive livestock with these older, hardier lineages, scientists hope to restore some of the natural resilience and immune strength that was inadvertently lost during centuries of selective breeding."
+   }
+  ]
+ }
+}

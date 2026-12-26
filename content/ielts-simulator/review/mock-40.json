@@ -1,0 +1,359 @@
+{
+ "mock": "40",
+ "units": {
+  "718f0823-593f-59e7-bf56-fe105b950758": {
+   "1": {
+    "why": "Asked to spell it, he gives the letters of his surname, ending in a double T.",
+    "where": "Sure. That's F-A-W-C-E-T-T"
+   },
+   "2": {
+    "why": "He gives his mobile number and confirms it when it is read back to him.",
+    "where": "my mobile is 07723 884 199"
+   },
+   "3": {
+    "why": "Tuesday is when he plays tennis, so the other evening group suits him.",
+    "where": "Thursday would be much better for me"
+   },
+   "4": {
+    "why": "The fee used to be twenty pounds, but it has been lowered this year.",
+    "where": "we've actually reduced it to 15 pounds"
+   },
+   "5": {
+    "why": "Last month was a historical novel; the question asks about the current book.",
+    "where": "for this month's book, we've chosen a biography"
+   },
+   "6": {
+    "why": "When he asks what the group concentrates on, she names the people in the story and their development.",
+    "where": "main focus of our debate is usually the characters"
+   },
+   "7": {
+    "why": "Buying is optional, because copies can be borrowed for free from this place nearby.",
+    "where": "we have an arrangement with the local library"
+   },
+   "8": {
+    "why": "The 12th is the usual date, but a public holiday has moved this meeting a week later.",
+    "where": "the next one is on the 19th of May"
+   },
+   "9": {
+    "why": "Drinks are provided, but to cut down on disposable cups members are asked to carry this.",
+    "where": "if you could bring your own mug"
+   },
+   "10": {
+    "why": "The main hall was the old venue and felt chilly, so they now meet just next door.",
+    "where": "So now we gather at the cafe just next door"
+   }
+  },
+  "c5cd0060-c0cb-562d-82a8-f14af0537732": {
+   "11": {
+    "why": "Work and money advice were added later; the centre's \"roots\" are in helping with accommodation.",
+    "where": "designed to help people with housing issues"
+   }
+  },
+  "3550b116-c4fb-5565-b4a0-80eb664eb92f": {
+   "12": {
+    "why": "Longer hours were not funded and redecoration is next month, so only one change has happened.",
+    "where": "we've just implemented is a brand-new booking system"
+   }
+  },
+  "0a2c72f3-6d84-5e30-ad3e-5c185eec9361": {
+   "13": {
+    "why": "A team already serves refreshments and a company updates the website; greeters are what is missing.",
+    "where": "friendly people to welcome visitors as they arrive"
+   }
+  },
+  "5c71d8ac-a269-5322-a9db-0c843128d2d8": {
+   "14": {
+    "why": "Daytime slots were added and booking ahead is optional. Nobody pays, whatever they earn.",
+    "where": "they are free for everyone, regardless of income"
+   }
+  },
+  "6ff1c865-4b70-5d43-b70a-cc50cba95ba1": {
+   "15": {
+    "why": "A utility bill is no longer needed and a bank statement is not needed yet. ID with a picture is essential.",
+    "where": "you must bring some form of photo identification"
+   }
+  },
+  "cc5a1205-6774-5233-b989-9ad3b5c2e539": {
+   "16": {
+    "why": "Tuesdays were the old day; bill help now runs early in the week and later on.",
+    "where": "in the Main Hall on Mondays and Thursdays"
+   },
+   "17": {
+    "why": "Room 4 is along the corridor beside this; Room 3 is for staff meetings.",
+    "where": "just down the corridor, right next to the kitchen"
+   },
+   "18": {
+    "why": "Do not just sit and wait: this person checks your documents and gives you a ticket first.",
+    "where": "You need to speak to the receptionist first"
+   },
+   "19": {
+    "why": "Interpreters cannot help much without the actual document, so bring it with you.",
+    "where": "please remember to bring the letter you need help with"
+   },
+   "20": {
+    "why": "Saturdays need no appointment, but problems that can wait until Monday should wait.",
+    "where": "this weekend service is only for emergencies"
+   }
+  },
+  "fa216dd5-002e-5ed4-99b9-bdde2a07d0a4": {
+   "21": {
+    "why": "The lecture covered a different technique. What hooked them is that readers must work out the truth themselves.",
+    "where": "it forces the reader to actively interpret the text"
+   }
+  },
+  "6ce14f84-85e3-5fe2-9441-afc1a1d2997e": {
+   "22": {
+    "why": "Library copies were a worry but turned out fine; the trouble was that critics disagree about the term.",
+    "where": "classify 'unreliability' in completely contradictory ways"
+   }
+  },
+  "fc7da348-fdb0-59da-b40c-59e146a8484e": {
+   "23": {
+    "why": "History is ruled out and reader psychology gets \"Not exactly\"; he wants analysis of how authors do it.",
+    "where": "Focus on the specific narrative techniques authors use"
+   }
+  },
+  "dfd6447e-e10d-51d9-8023-64bcdf74c44e": {
+   "24": {
+    "why": "The first idea seemed overdone and Gone Girl may not count as classic, so they settle on Christie.",
+    "where": "I think we should go with Agatha Christie's"
+   }
+  },
+  "ece81ef0-e43d-5d44-86ed-dd26a1d0a070": {
+   "25": {
+    "why": "Liam takes over the slides, and Emma agrees to finish this other item by the end of the week.",
+    "where": "I'll get the handout finished by Friday"
+   }
+  },
+  "b1c00cd3-3cb1-5017-af33-5b434d8c5dd0": {
+   "26": {
+    "why": "It looks like an ordinary ghost story, but the governess may be imagining things.",
+    "where": "Her sanity is highly questionable"
+   },
+   "27": {
+    "why": "Jack does not lie; he is only five and cannot understand what is happening to him.",
+    "where": "he simply lacks the maturity to comprehend"
+   },
+   "28": {
+    "why": "Dr. Sheppard hides the truth on purpose so that nobody suspects him.",
+    "where": "he deliberately conceals his own guilt"
+   },
+   "29": {
+    "why": "Lockwood mostly passes on what Nelly Dean has told him, not what he saw.",
+    "where": "he relies entirely on second-hand accounts"
+   },
+   "30": {
+    "why": "Nick says he is objective, but how much he looks up to Gatsby colours what he reports.",
+    "where": "his judgment is totally clouded by his intense admiration"
+   }
+  },
+  "a5c8609c-0806-58f4-94cb-c3ff4f8b6ab3": {
+   "31": {
+    "why": "Griots served elite families and gave counsel to rulers, using their knowledge of the past.",
+    "where": "They acted as trusted advisors to monarchs"
+   },
+   "32": {
+    "why": "Being born a griot was not enough; young ones trained for years, even decades, before performing alone.",
+    "where": "had to complete a rigorous apprenticeship"
+   },
+   "33": {
+    "why": "Because they held history and laws in their heads, scholars describe them with this image.",
+    "where": "scholars frequently liken a griot to a human library"
+   },
+   "34": {
+    "why": "Music was not just for enjoyment: its rhythms helped the storyteller remember the words accurately.",
+    "where": "a mnemonic device that actively aided recall"
+   },
+   "35": {
+    "why": "In land arguments the griot was called because he remembered exactly where the lines lay.",
+    "where": "memorized the exact historical placement of borders"
+   },
+   "36": {
+    "why": "Old stories were chosen on purpose so that two sides could agree without losing face.",
+    "where": "strategically recited to settle a dispute"
+   },
+   "37": {
+    "why": "Sets and costumes were not used; body movements, with changes of voice, kept listeners interested.",
+    "where": "they heavily utilized gestures"
+   },
+   "38": {
+    "why": "Phones and the internet are the easy explanation, but moving to cities broke up village audiences first.",
+    "where": "it was rapid urbanisation that first fractured the system"
+   },
+   "39": {
+    "why": "Instead of performing under a village tree, many storytellers now reach scattered listeners this way.",
+    "where": "broadcasting their historical tales on local radio"
+   },
+   "40": {
+    "why": "Writing alone loses music and performance, so audio and video recordings are being gathered into this.",
+    "where": "currently compiling a comprehensive digital database"
+   }
+  },
+  "3439ec19-4ff2-56dc-95c4-0cc276473948": {
+   "1": {
+    "why": "Flax is pulled up with its root, not cut, which keeps the fibres at their full length.",
+    "where": "flax plants are pulled up from the ground by the root"
+   },
+   "2": {
+    "why": "The statement reverses it: dew retting took several weeks, while water retting often took one.",
+    "where": "This method was much faster, often taking only a week"
+   },
+   "3": {
+    "why": "Scutching is called dusty and hard work, but nothing is said about protection against the dust.",
+    "where": "This was a dusty and physically demanding task"
+   },
+   "4": {
+    "why": "Combing sorts the fibres by quality into long \"line\" flax and short \"tow\".",
+    "where": "but also separates them by quality"
+   },
+   "5": {
+    "why": "Belgian weavers are described as famous experts, not as the people who invented the techniques.",
+    "where": "regions like Belgium became renowned for their expert linen weavers"
+   }
+  },
+  "696eb81c-b39c-5e7b-8581-abe327680f6d": {
+   "6": {
+    "why": "Cutting would shorten the fibres, so the whole plant is pulled out of the soil.",
+    "where": "pulled up from the ground by the root"
+   },
+   "7": {
+    "why": "Moisture and bacteria rot away the material around the fibres in a managed way.",
+    "where": "Retting is essentially a controlled decomposition"
+   },
+   "8": {
+    "why": "Crushing breaks the hard middle of the stalk so it can be knocked away from the fibres.",
+    "where": "This shatters the woody core, known as the shive"
+   },
+   "9": {
+    "why": "The passage gives this name to the coarse fibres left in the combs.",
+    "where": "are called 'tow', which was used for making"
+   }
+  },
+  "f8e792ca-f021-573f-98f0-fa560130fb57": {
+   "10": {
+    "why": "Water retting was quick, but it could harm rivers and ponds by using up what was dissolved in them.",
+    "where": "negatively impact the water quality by depleting oxygen"
+   },
+   "11": {
+    "why": "The worker struck a bunch of fibres with a long flat wooden blade.",
+    "where": "a long, flat wooden blade called a scutching knife"
+   },
+   "12": {
+    "why": "Combing sorts the fibres. The best ones are long and smooth, and the passage gives their name in quotation marks.",
+    "where": "The long, smooth, and most desirable fibres are known as 'line' flax"
+   },
+   "13": {
+    "why": "Linen yarn hardly stretches, so the loom tension must be exact or threads snap.",
+    "where": "Because linen yarn has very little elasticity"
+   }
+  },
+  "d5bbad52-1e33-50a9-a627-b62b1a68afc9": {
+   "14": {
+    "why": "The last paragraph names the cost of technology and the shortage of trained describers and interpreters.",
+    "where": "requires a significant financial investment in technology and infrastructure"
+   },
+   "15": {
+    "why": "Older infrared and radio systems are compared with newer Wi-Fi streaming to people's own phones.",
+    "where": "A newer trend involves leveraging Wi-Fi networks"
+   },
+   "16": {
+    "why": "Softer noises, gentler lights and freedom to move describe a performance adjusted for comfort.",
+    "where": "This initiative is designed primarily for individuals with autism spectrum conditions"
+   },
+   "17": {
+    "why": "The first paragraph says change is driven both by equality laws and by ethical commitment.",
+    "where": "stemming from both legislative requirements for equality"
+   }
+  },
+  "22e1971d-1132-57e9-9a31-e659a72b1b15": {
+   "22": {
+    "why": "The show is not radically changed; only small changes are made to sound and light.",
+    "where": "subtle adjustments are made to the sensory stimuli"
+   },
+   "23": {
+    "why": "Besides softening loud noises, harsh changes in the stage light are toned down.",
+    "where": "jarring lighting effects are reduced"
+   },
+   "24": {
+    "why": "People who need a break have somewhere calm to go outside the performance space.",
+    "where": "a designated 'quiet area' is often provided"
+   },
+   "25": {
+    "why": "Information sent before the visit is meant to help people prepare and feel less worried.",
+    "where": "To help attendees prepare and reduce anxiety"
+   },
+   "26": {
+    "why": "Pictures of the venue and cast are put together so that visitors know what to expect.",
+    "where": "often including a 'visual story' with pictures"
+   }
+  },
+  "e2b7d083-3a78-5f8e-b8e6-49f9881f6595": {
+   "27": {
+    "why": "The opening says that the popular call to repair things is too simple, because the problem is large and structural.",
+    "where": "The debate is far more nuanced than a simple moral choice between fixing and discarding"
+   },
+   "28": {
+    "why": "Here the prices are compared: a technician's work can cost more than a new machine.",
+    "where": "the logic of replacement is brutally economic"
+   },
+   "29": {
+    "why": "E-waste, mining and manufacturing emissions make up this paragraph about harm to nature.",
+    "where": "The ecological consequences of the replacement cycle are severe"
+   },
+   "30": {
+    "why": "Sealed devices, software locks and lost practical knowledge mean many people simply cannot repair things.",
+    "where": "a profound and growing skills deficit"
+   },
+   "31": {
+    "why": "Asking shoppers to choose repair is not enough; laws should make manufacturers supply parts and manuals.",
+    "where": "advocates for legislation compelling manufacturers"
+   },
+   "32": {
+    "why": "Modular design, repair cafes and service models are new ideas offered for the years ahead.",
+    "where": "These innovative approaches suggest a pathway forward"
+   }
+  },
+  "a85b6af6-f121-5f95-be45-816fbbc03aac": {
+   "33": {
+    "why": "The writer calls the choice to buy new \"straightforward and rational\" given what repairs cost.",
+    "where": "the calculation is straightforward and rational"
+   },
+   "34": {
+    "why": "The writer stresses the damage, calling its consequences severe and the need to act undeniable.",
+    "where": "The ecological consequences of the replacement cycle are severe"
+   },
+   "35": {
+    "why": "People grew up without knowing how things work, so the writer says capability is part of the problem.",
+    "where": "it is also a matter of capability"
+   },
+   "36": {
+    "why": "Laws on parts and manuals are discussed, but giving money to repair shops is never mentioned.",
+    "where": "make spare parts, diagnostic tools, and repair manuals available"
+   }
+  },
+  "dc6ed77b-d1c9-58a2-a314-7bace5e8aec8": {
+   "37": {
+    "why": "The writer keeps returning to costs, design and manufacturers: asking individuals to repair misses these causes.",
+    "where": "To place the burden of change squarely on the shoulders"
+   }
+  },
+  "0567c9bf-99a1-518e-af73-1b0753b6735e": {
+   "38": {
+    "why": "A new machine comes with a warranty and better features for a similar price, so buying one makes sense.",
+    "where": "a new model offers guaranteed performance"
+   }
+  },
+  "ae10a2d9-5bbc-527c-8aac-a777f37bf354": {
+   "39": {
+    "why": "The movement wants laws, so repair stops being only a personal duty and becomes something people are entitled to.",
+    "where": "seeing it as a consumer right that requires regulatory protection"
+   }
+  },
+  "76777938-dae0-5de6-9f0a-1c868cdd8f31": {
+   "40": {
+    "why": "Modular products, repair cafes and service models all try to make fixing things workable in today's economy.",
+    "where": "integrates the principles of sustainability with the realities"
+   }
+  }
+ }
+}

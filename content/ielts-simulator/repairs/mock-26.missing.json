@@ -1,0 +1,92 @@
+{
+ "mock": "26",
+ "options": {
+  "4efd4e47-14de-57ca-8f84-a8d49e294754": [
+   "Sharing the wealth that technology creates",
+   "Promising trials that leave major questions unanswered",
+   "Why extra income might prolong the problem of bad jobs",
+   "A political choice disguised as a technical answer",
+   "Reasons to doubt a future without jobs",
+   "The most effective way to fund a basic income",
+   "The need to retrain workers for new industries",
+   "A limited role within a broader vision"
+  ],
+  "84cb9817-e742-590d-bd9f-c284da0efac0": [
+   "It could encourage large numbers of people to stop working",
+   "It could make it easier for firms to keep pay low",
+   "It could speed up the replacement of workers by robots",
+   "It could cost more than governments are able to afford"
+  ],
+  "717694f4-b67d-5472-b360-705fc9fa64e2": [
+   "They have been carried out in too few countries",
+   "They cannot show how a national scheme would affect the economy",
+   "They have failed to improve the health of participants",
+   "They give participants too little money to change their behaviour"
+  ],
+  "ad45d241-d061-5e80-abb8-0a43a02a6bf3": [
+   "The belief that it has nothing to do with politics",
+   "The belief that it should replace existing welfare payments",
+   "The belief that it must be high enough to live on",
+   "The belief that automation will cause people to lose jobs"
+  ],
+  "37a162b5-9b64-51b8-b44b-f63166596e08": [
+   "It is an unrealistic idea that should be abandoned",
+   "It is the most practical response to the rise of robots",
+   "It may be useful as one part of a wider policy",
+   "It should be introduced once larger trials have been completed"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "4efd4e47-14de-57ca-8f84-a8d49e294754": {
+   "27": {
+    "why": "The paragraph explains the plan: machines will make a few people very rich, and UBI would pass part of this money to everyone else.",
+    "where": "It channels a portion of the productivity gains from automation back to the general populace"
+   },
+   "28": {
+    "why": "The writer accepts that some jobs are disappearing but says that new technology has often created more jobs than it removed. Training workers is not discussed.",
+    "where": "the assumption that this trend inevitably leads to a 'workless future' deserves closer scrutiny"
+   },
+   "29": {
+    "why": "Low pay and insecure contracts are the real problem now. UBI could help firms to continue offering such jobs, because they would feel less pressure to improve them.",
+    "where": "It risks becoming a palliative for a dysfunctional labour market rather than a catalyst for its reform."
+   },
+   "30": {
+    "why": "The small tests of UBI gave good results, but they were short and small. They cannot tell us what would happen to a whole economy.",
+    "where": "They offer a glimpse into individual and community effects, but they cannot, by their nature, answer the most critical questions about long-term economic impact."
+   },
+   "31": {
+    "why": "UBI is presented as a simple technical fix, but every decision about it depends on political values. The writer asks how to pay for it but does not choose a best way.",
+    "where": "The implementation of any UBI scheme is an intensely political act."
+   },
+   "32": {
+    "why": "The writer concludes that UBI could be useful as one of several measures in a larger plan, but that it cannot solve everything alone.",
+    "where": "will not be solved by a single policy instrument, however elegant"
+   }
+  },
+  "84cb9817-e742-590d-bd9f-c284da0efac0": {
+   "37": {
+    "why": "If the state adds to people's income, companies feel less need to pay well. The writer does not say here that people would stop working.",
+    "where": "it might also inadvertently subsidise low-paying, insecure employment models, reducing the pressure on firms to offer better wages and working conditions"
+   }
+  },
+  "717694f4-b67d-5472-b360-705fc9fa64e2": {
+   "38": {
+    "why": "The trials are too small to show effects such as rising prices across a country. The number of countries is not criticised, and health actually improved.",
+    "where": "They are also too small to generate the macroeconomic feedback loops"
+   }
+  },
+  "ad45d241-d061-5e80-abb8-0a43a02a6bf3": {
+   "39": {
+    "why": "The writer says it is wrong to see UBI as only a technical fix, because it is a political decision. The level of payment and welfare are open questions here, not false beliefs.",
+    "where": "its presentation as a purely technical, post-ideological solution"
+   }
+  },
+  "37a162b5-9b64-51b8-b44b-f63166596e08": {
+   "40": {
+    "why": "The writer thinks UBI may have a place beside other measures. The writer rejects it as a quick answer to robots, so the second option is wrong.",
+    "where": "UBI may well have a place in a future social security framework, perhaps as one tool among many"
+   }
+  }
+ }
+}
