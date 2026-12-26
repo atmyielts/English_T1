@@ -35,29 +35,29 @@
         {
           "prompt": "What is the reviewer's main methodological objection?",
           "options": [
-            "The sample is too small",
-            "The comparison seems to be with the previous season, not a control group",
-            "The data were collected by the farmers themselves"
+            "There seems to be no control group",
+            "There seem to be too few farms in the sample",
+            "The data seem to be out of date"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"The comparison appears to be with the previous season rather than with a control group.\""
         },
         {
           "prompt": "Given your actual design, which point is based on a misreading?",
           "options": [
-            "The missing control group",
+            "The choice of literature",
             "The missing discussion of cost",
-            "The choice of literature"
+            "The missing control group"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "Your study did include 14 control farms (Section 3.2) and adjusted for rainfall."
         },
         {
           "prompt": "What does \"As it stands\" signal?",
           "options": [
-            "The reviewer rejects the paper outright",
-            "In its current form the conclusions are unsupported, but revision could change that",
-            "The reviewer agrees with the conclusions"
+            "The paper has been rejected and should be sent elsewhere",
+            "The verdict applies to this version and could change",
+            "The reviewer accepts the conclusions but not the style"
           ],
           "answer_index": 1,
           "explanation": "\"As it stands\" refers to the present version, leaving room for revision."
@@ -80,29 +80,29 @@
         {
           "prompt": "How does the co-author interpret the misreading?",
           "options": [
-            "As evidence the reviewer is careless",
-            "As a sign the design wasn't presented clearly enough",
-            "As grounds for complaining to the editor"
+            "As a sign that the design was not explained clearly",
+            "As proof that the reviewer read the paper carelessly",
+            "As a good reason to complain to the editor of the journal"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Clearly we didn't make the design prominent enough. If they missed it, other readers will too.\""
         },
         {
           "prompt": "On which point does the co-author concede fully?",
           "options": [
             "The control group",
-            "The cost discussion",
-            "The literature review"
+            "The literature review",
+            "The cost discussion"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"On cost, they're simply right; we should add a short section.\""
         },
         {
           "prompt": "What is the planned approach to the literature point?",
           "options": [
-            "Add many new European studies",
-            "Politely defend the existing choice",
-            "Remove the literature review"
+            "Add more studies from Israel and Spain",
+            "Defend the present choice politely",
+            "Take the review out"
           ],
           "answer_index": 1,
           "explanation": "\"On the literature, I'd push back politely.\""
@@ -115,7 +115,7 @@
     },
     {
       "title": "Write the response to Reviewer 2",
-      "instructions": "Draft your response to Reviewer 2. Thank them, clarify the control-group point without scolding, show what you have changed, accept the cost point, and respectfully defend your choice of literature.",
+      "instructions": "You and your co-author have moved a summary of the design into the abstract, added a figure and written a short section on cost. You already cite the few studies that exist on Central Asia. Draft your response to Reviewer 2. Thank them, clarify the control-group point without scolding, show what you have changed, accept the cost point, and respectfully defend your choice of literature.",
       "prompt_text": "Response to Reviewer 2",
       "estimated_minutes": 15,
       "target_skill_key": "writing.task_completion",
@@ -189,13 +189,23 @@
       "goal": "Brief the editor concisely, showing a constructive, non-defensive approach.",
       "points": [
         {
-          "label": "explain the control-group misunderstanding tactfully",
+          "label": "explain the control-group misunderstanding",
           "any": [
             "control",
             "misunderst*",
             "misread*",
             "clarif*",
-            "design"
+            "design",
+            "overlook*",
+            "missed",
+            "didn’t see",
+            "did not see",
+            "compar*",
+            "not clear enough",
+            "unclear",
+            "abstract",
+            "hidden",
+            "figure"
           ]
         },
         {
@@ -206,7 +216,17 @@
             "right",
             "valid",
             "agree",
-            "accept"
+            "expens*",
+            "price",
+            "money",
+            "section",
+            "he’s right",
+            "she’s right",
+            "they’re right",
+            "we’ve added",
+            "we have added",
+            "accept*",
+            "take that"
           ]
         },
         {
@@ -215,17 +235,15 @@
             "literature",
             "central asia*",
             "studies",
-            "respectfully"
-          ]
-        },
-        {
-          "label": "show a constructive outcome",
-          "any": [
-            "revision*",
-            "weeks",
-            "resubmit*",
-            "stronger",
-            "improve*"
+            "respectfully",
+            "sources",
+            "papers",
+            "articles",
+            "cite*",
+            "citation*",
+            "region",
+            "references",
+            "reading"
           ]
         }
       ],

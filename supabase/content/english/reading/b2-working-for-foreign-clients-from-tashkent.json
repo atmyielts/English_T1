@@ -9,17 +9,21 @@
     "theme": "remote work",
     "tone": "sky",
     "is_hot": false,
-    "metadata": { "genre": "feature", "writing_tone": "informative", "word_count": 422 },
+    "metadata": {
+      "genre": "feature",
+      "writing_tone": "informative",
+      "word_count": 422
+    },
     "questions": [
       {
         "id": "q1",
         "skill": "reading.main_idea",
         "prompt": "What is the article mainly about?",
         "options": [
-          "Why developers in Uzbekistan should move to Germany",
+          "The reasons why so many developers in Uzbekistan move to Germany",
           "The practical challenges of working remotely for clients abroad",
-          "How to find a cheap flat with a good view in Tashkent",
-          "Why freelance platforms charge high fees"
+          "The best ways to find a well-paid job in an office in Berlin",
+          "The high fees that freelance platforms charge their users"
         ],
         "answer_index": 1,
         "explanation": "The article describes \"everything around the work\": time zones, contracts, payments and trust."
@@ -29,10 +33,10 @@
         "skill": "reading.detail",
         "prompt": "What did Jasur do about the time difference after the first month?",
         "options": [
-          "He started working only at night.",
-          "He asked the team to move to his time zone.",
-          "He agreed fixed shared hours and did independent tasks outside them.",
-          "He stopped joining video calls."
+          "He made himself available all day so that clients would trust him.",
+          "He asked his team to move its meetings to suit the time in Tashkent.",
+          "He agreed shared hours and did independent tasks outside them.",
+          "He stopped joining video calls and sent written reports instead."
         ],
         "answer_index": 2,
         "explanation": "\"Now he agrees a fixed window of shared hours with his team, and outside that window he works on tasks that do not need anyone else.\""
@@ -42,10 +46,10 @@
         "skill": "reading.inference",
         "prompt": "Why does Jasur now insist that the scope is written down before he starts?",
         "options": [
-          "Because his first client changed the project and he had no written agreement to rely on",
-          "Because foreign law requires contracts to be long",
-          "Because he wants to charge more for small jobs",
-          "Because his clients asked him to write their contracts"
+          "Because a client once changed a project and he had nothing to show in writing",
+          "Because clients abroad will not pay for work without a long contract",
+          "Because he wants to charge more when a small job becomes larger",
+          "Because his clients expect him to prepare their contracts for them"
         ],
         "answer_index": 0,
         "explanation": "\"My first contract was one paragraph long... When the client changed the project twice, I had nothing to point to.\""
@@ -55,9 +59,9 @@
         "skill": "reading.vocabulary",
         "prompt": "In the section \"Getting paid\", what does \"sets aside\" mean?",
         "options": [
-          "Spends quickly",
-          "Refuses to accept",
-          "Sends to another person",
+          "Spends as soon as the money arrives",
+          "Refuses to accept from certain clients",
+          "Sends to a friend who looks after his money",
           "Keeps for a particular purpose later"
         ],
         "answer_index": 3,
@@ -68,10 +72,10 @@
         "skill": "reading.inference",
         "prompt": "What does Jasur mean by \"They don't forgive silence\"?",
         "options": [
-          "Clients prefer calls to written messages.",
-          "Not telling a client about problems damages trust more than the problem itself.",
-          "Clients expect him to work without speaking in meetings.",
-          "He should never admit that a task will be late."
+          "Clients prefer a phone call to a short message in writing.",
+          "Hiding a problem damages trust more than the problem does.",
+          "Clients expect him to speak up more often in video meetings.",
+          "Clients who are kept waiting will always look for someone else."
         ],
         "answer_index": 1,
         "explanation": "He recommends \"honest warnings when something is going to be late\"; a delay can be forgiven, but saying nothing cannot."

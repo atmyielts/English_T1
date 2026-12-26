@@ -1,0 +1,267 @@
+{
+  "item": {
+    "slug": "b1-locked-out-of-the-bank-app",
+    "title": "Locked out of the bank app",
+    "level": "B1",
+    "mission_type": "service",
+    "context_text": "You bought a new phone at the weekend and gave the old one to your cousin, who lives in another city. Today you typed the wrong PIN three times, and now the app of your bank is locked. You have to pay your share of the rent tomorrow evening.",
+    "objective_text": "Find out what is possible, get help from the real support team and protect your account.",
+    "target_vocabulary": [
+      "locked",
+      "PIN",
+      "code",
+      "register",
+      "balance",
+      "branch",
+      "hang up"
+    ],
+    "cultural_note": "A real bank does not mind if you end a call and ring back. Use the number on your card or on the bank’s own website, never one that the caller gives you.",
+    "success_conditions": [
+      "Find out how long the app stays locked",
+      "Explain the problem to the support team",
+      "Recognise a message that is not from the bank",
+      "Refuse to give anybody a code"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the help page",
+      "instructions": "The rent has to be paid tomorrow evening. Read the help page. What still works, and what will take too long?",
+      "estimated_minutes": 3,
+      "prompt_text": "HELP: USING THE APP ON A NEW PHONE\n\nDo you still have your old phone? Open the app there, choose “Add a phone” and follow the steps. It takes a minute.\n\nYou don’t have it any more? Then register the new phone with your passport and a short video of your face. We check them within one working day. During this time you can see your balance, but you can’t send money.\n\nTHREE WRONG PINS\nAfter three wrong PINs the app is locked for 24 hours, on every phone. Nobody can open it earlier, and that includes our own staff. Your card still works in shops and at cash machines, and you can send money at any branch if you bring your passport.\n\nSTAY SAFE\nWe sometimes send you a code by text message. We never ask you to tell it to us. If somebody does, they are not from the bank, even if they know your name.",
+      "questions": [
+        {
+          "prompt": "Imagine that the app isn’t locked and that you still have your old phone. What’s the quickest way to add the new one?",
+          "options": [
+            "Use the app on the old phone",
+            "Send a video of your face",
+            "Ask at the nearest branch"
+          ],
+          "answer_index": 0,
+          "explanation": "With the old phone it takes a minute. The video is for people who don’t have it any more."
+        },
+        {
+          "prompt": "What can the staff not do for you?",
+          "options": [
+            "Send money when you come to a branch",
+            "Open the locked app before 24 hours are over",
+            "Check your passport within one working day"
+          ],
+          "answer_index": 1,
+          "explanation": "“Nobody can open it earlier, and that includes our own staff.”"
+        },
+        {
+          "prompt": "The app is locked. Which of these still works?",
+          "options": [
+            "Changing your PIN in the app",
+            "Sending money from your phone",
+            "Paying with your card in a shop"
+          ],
+          "answer_index": 2,
+          "explanation": "“Your card still works in shops and at cash machines.”"
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to the support team",
+      "instructions": "You are in the chat on the bank’s own website. Say what happened and what you did with your old phone. Then ask how you can pay the rent by tomorrow evening.",
+      "prompt_text": "Support: Good morning! How can we help you today?",
+      "estimated_minutes": 5,
+      "min_words": 32,
+      "goal": "The support team understands both problems, the locked app and the new phone, and the deadline for the rent.",
+      "model_answer": "Good morning. I have a new phone, and I typed the wrong PIN three times, so the app is locked. I gave my old phone to my cousin. I have to pay my rent by tomorrow evening. What is the best way to do that?",
+      "points": [
+        {
+          "label": "Say what happened",
+          "any": [
+            "locked",
+            "pin",
+            "wrong",
+            "blocked",
+            "three times",
+            "forgot*"
+          ]
+        },
+        {
+          "label": "Explain about the phones",
+          "any": [
+            "new phone",
+            "old phone",
+            "cousin",
+            "another phone",
+            "different phone",
+            "new one",
+            "old one"
+          ]
+        },
+        {
+          "label": "Mention the payment",
+          "any": [
+            "rent",
+            "pay",
+            "send money",
+            "payment",
+            "landlord",
+            "transfer"
+          ]
+        },
+        {
+          "label": "Ask what you can do",
+          "any": [
+            "can i",
+            "could i",
+            "is there",
+            "should i",
+            "do i",
+            "where",
+            "do you know",
+            "what*",
+            "the best way",
+            "any way",
+            "a way to",
+            "help me",
+            "how*",
+            "is it",
+            "will i",
+            "could you",
+            "can you",
+            "would it",
+            "where’s"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read two messages",
+      "instructions": "Later that day two messages arrive. Only one of them is from the bank. Read both and answer the questions.",
+      "estimated_minutes": 3,
+      "prompt_text": "MESSAGE 1, in the chat on the bank’s website, 11:40\nHello again. The app will open for you tomorrow at 9:15. After that you can register your new phone, but we need one working day to check your video. So the app will not be ready in time for your rent. Our branch in Garden Street is open tomorrow from 9 to 5. Please bring your passport.\nAgnes, Support\n\nMESSAGE 2, text message from an unknown number, 14:05\nBANK SECURITY: Dear customer, your account will be closed today because of a problem with your new phone. To keep it open, send us the 6 numbers that you receive in the next minute. Do not call the branch. It takes too long.",
+      "questions": [
+        {
+          "prompt": "How should you pay the rent?",
+          "options": [
+            "At the branch, with your passport",
+            "In the app, after 9:15 tomorrow",
+            "By message, with the six numbers"
+          ],
+          "answer_index": 0,
+          "explanation": "The app will open at 9:15, but the new phone has to be checked first. Agnes suggests the branch."
+        },
+        {
+          "prompt": "What shows most clearly that message 2 is not from the bank?",
+          "options": [
+            "It mentions your new phone",
+            "It asks you for a code",
+            "It arrives in the afternoon"
+          ],
+          "answer_index": 1,
+          "explanation": "The help page says: “We never ask you to tell it to us. If somebody does, they are not from the bank.”"
+        },
+        {
+          "prompt": "Why does message 2 say, “Do not call the branch”?",
+          "options": [
+            "The branch is closed in the afternoon",
+            "The branch can’t help with phones",
+            "The branch would tell you the truth"
+          ],
+          "answer_index": 2,
+          "explanation": "The writer wants you to act fast and alone. One call to the real bank would end the trick."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Answer a strange call",
+      "instructions": "Now your phone rings. Refuse politely but clearly. Give your reason, and say what you are going to do next.",
+      "prompt_text": "Caller: Good afternoon, I’m calling from the security team. I see that you’re locked out. Just read me the six numbers on your screen, and I’ll open everything for you.",
+      "estimated_minutes": 3,
+      "min_words": 22,
+      "goal": "The caller gets no numbers, hears why, and the learner says how they will check with the real bank.",
+      "model_answer": "No, I’m sorry, I won’t give you the code. The bank says that it never asks for it. I’m going to hang up now and call the number on my card.",
+      "points": [
+        {
+          "label": "Refuse",
+          "any": [
+            "won't",
+            "will not",
+            "can't",
+            "cannot",
+            "no",
+            "don't want",
+            "not going to",
+            "i'm not",
+            "never give",
+            "refuse",
+            "don't give",
+            "do not give",
+            "can not",
+            "do not want",
+            "i am not"
+          ]
+        },
+        {
+          "label": "Give your reason",
+          "any": [
+            "bank never",
+            "never ask*",
+            "doesn't ask",
+            "does not ask",
+            "website",
+            "help page",
+            "don't know you",
+            "do not know you",
+            "don't believe",
+            "not from the bank",
+            "safe",
+            "secret",
+            "rule*",
+            "real bank",
+            "trust",
+            "nobody can",
+            "staff can",
+            "not allowed",
+            "can't be sure",
+            "who you are",
+            "do not believe",
+            "cannot be sure",
+            "can not be sure",
+            "who you’re"
+          ]
+        },
+        {
+          "label": "Say what you will do",
+          "any": [
+            "call the",
+            "call my",
+            "call back",
+            "ring the",
+            "hang up",
+            "number on my card",
+            "go to the",
+            "going to the",
+            "branch",
+            "report",
+            "tell the bank",
+            "tell my bank",
+            "ask the bank",
+            "ask my bank",
+            "contact",
+            "write to",
+            "goodbye",
+            "end this call",
+            "finish this call",
+            "phone my bank",
+            "phone the bank",
+            "stop this call",
+            "i have asked",
+            "visit",
+            "i’ve asked"
+          ]
+        }
+      ]
+    }
+  ]
+}

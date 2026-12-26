@@ -1,0 +1,200 @@
+{
+  "item": {
+    "title": "It’s high time, suppose, would sooner: past forms for unreal situations",
+    "explanation_text": "In several patterns English uses a past verb form to show distance from reality, not past time. You know this from wish and from second conditionals. Here are the others that an advanced learner meets.\n\nIt’s time, it’s about time and it’s high time + subject + past simple say that something should already be happening: “It’s high time we left.” The meaning is present, and there is usually some impatience. When you only mean that the right moment has come, use the infinitive: “It’s time to leave.” The two differ: a parent who says “It’s time for bed” states a fact, while “It’s time you were in bed” is a criticism. The negative past is not used after it’s time.\n\nSuppose, supposing, imagine and what if invite the listener to consider an unreal case: “Suppose you won the prize. What would you do?” With a present verb, the case becomes more likely: “Suppose we miss the train?” The past perfect moves the unreal case into the past: “Imagine you had been born in 1800.”\n\nWould sooner and would just as soon behave like would rather. With the same subject, use a base verb: “I’d sooner walk.” With a different subject, use the past: “I’d sooner you didn’t tell him.” When the verb is be, careful English often has were for every person after suppose and imagine (“Imagine he were here”). After it’s time, was is normal and were is rare: “It’s time he was in bed.”",
+    "contrast_text": "“It’s time to buy a new phone” says that the moment is right. “It’s time you bought a new phone” suggests that you have waited too long. “It’s high time you bought a new phone” says it with even more impatience.",
+    "common_error_pattern": "Russian тебе пора идти and Uzbek vaqti keldi produce “It’s time that you go” or “It’s high time to you to go”. The past form feels wrong to learners because the meaning is present, so they write “It’s high time we go”. Use went.",
+    "tags": [
+      "c1",
+      "unreal-past",
+      "hypothetical-meaning",
+      "its-time"
+    ],
+    "examples": [
+      {
+        "bad": "It’s high time you tidy your desk.",
+        "good": "It’s high time you tidied your desk."
+      },
+      {
+        "bad": "Imagine you are born two hundred years ago.",
+        "good": "Imagine you had been born two hundred years ago."
+      },
+      {
+        "bad": "I’d sooner you don’t smoke in the car.",
+        "good": "I’d sooner you didn’t smoke in the car."
+      },
+      {
+        "bad": "It’s time for you went home.",
+        "good": "It’s time you went home."
+      }
+    ],
+    "slug": "c1-high-time-suppose-and-imagine",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 540,
+    "focus_area": "unreal-past"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "An old password",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "It’s high time we ___ the office password; it hasn’t changed since 2015. (change)",
+      "accepted_answers": [
+        "changed"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The right moment",
+      "instructions": "Complete the sentence with two words, using the verb in brackets.",
+      "prompt_text": "The oven is hot, so it’s time ___ the bread in. (put)",
+      "accepted_answers": [
+        "to put"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A polite objection",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets. Use a negative.",
+      "prompt_text": "I’d sooner you ___ my name in the article. (not / mention)",
+      "accepted_answers": [
+        "didn’t mention",
+        "did not mention"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Another century",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets. Write three words.",
+      "prompt_text": "Imagine you ___ in a desert town before there were any roads. What work would you have done? (be born)",
+      "accepted_answers": [
+        "had been born"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The same subject",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "Thanks for the offer of a lift, but I’d sooner ___ after such a heavy meal. (walk)",
+      "accepted_answers": [
+        "walk"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A tired manager",
+      "instructions": "One verb form is wrong. Correct it and keep the other words.",
+      "prompt_text": "It’s about time the council repairs that staircase.",
+      "accepted_answers": [
+        "It’s about time the council repaired that staircase.",
+        "It is about time the council repaired that staircase."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A question about luck",
+      "instructions": "The question is about an imaginary prize now. One verb form is wrong. Correct it.",
+      "prompt_text": "Suppose you win a million tomorrow, how would you spend it?",
+      "accepted_answers": [
+        "Suppose you won a million tomorrow, how would you spend it?",
+        "Suppose you were to win a million tomorrow, how would you spend it?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "You are late already",
+      "instructions": "Rewrite the criticism. Begin with “It’s time” and use “you” and a past form of “get”.",
+      "prompt_text": "You should be getting ready for the wedding by now.",
+      "accepted_answers": [
+        "It’s time you got ready for the wedding.",
+        "It’s time you were getting ready for the wedding.",
+        "It is time you got ready for the wedding.",
+        "It is time you were getting ready for the wedding."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A different person acts",
+      "instructions": "Rewrite the sentence with “I’d sooner”. Begin with “I’d sooner you” and use the verb “ring”.",
+      "prompt_text": "I would prefer you to ring me at work.",
+      "accepted_answers": [
+        "I’d sooner you rang me at work.",
+        "I would sooner you rang me at work."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Imagine it gone",
+      "instructions": "Rewrite the condition as an instruction to the reader. Begin with “Imagine” and make the first sentence complete. Keep the question.",
+      "prompt_text": "If there were no mirrors, how would you know your own face?",
+      "accepted_answers": [
+        "Imagine there were no mirrors. How would you know your own face?",
+        "Imagine that there were no mirrors. How would you know your own face?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Time for a change",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "more seriously / somebody / high time / their complaints / took / It’s",
+      "accepted_answers": [
+        "It’s high time somebody took their complaints more seriously."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A speech at a residents’ meeting",
+      "instructions": "Rewrite the whole passage. Put the verbs in brackets into the correct form and change nothing else.",
+      "prompt_text": "It’s high time this building (have) a working lift. Suppose an old man (break) his leg tomorrow: how would he get upstairs? I’d sooner we (pay) a little more every month than (wait) for an accident.",
+      "accepted_answers": [
+        "It’s high time this building had a working lift. Suppose an old man broke his leg tomorrow: how would he get upstairs? I’d sooner we paid a little more every month than waited for an accident.",
+        "It’s high time this building had a working lift. Suppose an old man broke his leg tomorrow: how would he get upstairs? I would sooner we paid a little more every month than waited for an accident.",
+        "It is high time this building had a working lift. Suppose an old man broke his leg tomorrow: how would he get upstairs? I’d sooner we paid a little more every month than waited for an accident.",
+        "It is high time this building had a working lift. Suppose an old man broke his leg tomorrow: how would he get upstairs? I would sooner we paid a little more every month than waited for an accident."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Notes for a creative writing class",
+      "instructions": "Three verb forms are wrong. Rewrite the whole passage, correcting only those forms.",
+      "prompt_text": "Imagine you wake up tomorrow and could not read. What would you miss first? It’s time writers ask this question. I’d sooner a student tries and failed than copied a safe answer.",
+      "accepted_answers": [
+        "Imagine you woke up tomorrow and could not read. What would you miss first? It’s time writers asked this question. I’d sooner a student tried and failed than copied a safe answer.",
+        "Imagine you woke up tomorrow and couldn’t read. What would you miss first? It’s time writers asked this question. I’d sooner a student tried and failed than copied a safe answer.",
+        "Imagine you woke up tomorrow and could not read. What would you miss first? It’s time writers asked this question. I would sooner a student tried and failed than copied a safe answer.",
+        "Imagine you woke up tomorrow and couldn’t read. What would you miss first? It’s time writers asked this question. I would sooner a student tried and failed than copied a safe answer.",
+        "Imagine you woke up tomorrow and could not read. What would you miss first? It is time writers asked this question. I’d sooner a student tried and failed than copied a safe answer.",
+        "Imagine you woke up tomorrow and couldn’t read. What would you miss first? It is time writers asked this question. I’d sooner a student tried and failed than copied a safe answer.",
+        "Imagine you woke up tomorrow and could not read. What would you miss first? It is time writers asked this question. I would sooner a student tried and failed than copied a safe answer.",
+        "Imagine you woke up tomorrow and couldn’t read. What would you miss first? It is time writers asked this question. I would sooner a student tried and failed than copied a safe answer."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.unreal-past"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "slug": "c1-what-the-correction-has-to-reach",
   "title": "What the Correction Has to Reach",
   "level": "C1",
-  "summary": "Develop a local paper’s correction policy after a short story travelled farther than its source.\n\nReading: Follow the closure claim from the paper to a swimmer who never saw the article. In three versions, show what changes as the claim is copied and how responsibility or the booking advice survives. Quote the minimum evidence that should be retained in each.\n\nVocabulary: Use six terms to describe the route of an erroneous message and a correction. Then write what the same person would say in a conversation, an accountability note and a public sign. Check which register sounds natural for each collocation.",
+  "summary": "A local paper wrote that the swimming pool was going to close. It had misread a notice, and it corrected the story the next day. But three groups had already copied it onto their noticeboards. How do you catch a mistake that has run ahead of you?\n\nReading: Read the editor’s memo and the organiser’s note. Follow the mistake from the office to somebody who never reads the paper, and write down what was lost at each step. Then write the two sentences that the organiser asks for.\n\nVocabulary: Choose six words from the list. Use three of them to tell a friend at the pool what happened, and the other three in a short note from the editor. Which words would sound strange if you changed them round?",
   "documents": [
     {
       "title": "Editor’s incident memorandum",
@@ -30,7 +30,7 @@
         "It confused the number of teaching lessons with visitor numbers.",
         "It treated a closure of the teaching pool as closure of the main pool.",
         "It reported tiling in the wrong district.",
-        "It used the wrong date for closing the entire building."
+        "It gave the right pool but the wrong dates for the four days of tiling work."
       ],
       "answer": 1,
       "explanation": "The tiling affects the teaching pool; the main pool stays open."
@@ -38,7 +38,7 @@
     {
       "prompt": "What remedy does the editor identify as still missing?",
       "options": [
-        "A note under the original article accessed from search",
+        "A first line in the online article saying that it was corrected",
         "A print notice in the Bulletin itself",
         "A full online explanation identifying what was wrong",
         "A standalone short correction suitable for sharing elsewhere"
@@ -52,7 +52,7 @@
         "A teacher had sent her independent confirmation.",
         "Several notices agreed, and she took them as separate confirmation.",
         "She had already seen the dates on the building sign.",
-        "A duty manager personally approved the newspaper story."
+        "The Bulletin said that a duty manager had already confirmed the closure."
       ],
       "answer": 1,
       "explanation": "She treated repeated material as corroboration without knowing it shared a source."
@@ -61,7 +61,7 @@
       "prompt": "What does the organiser need the extra spoken line to distinguish?",
       "options": [
         "Teaching-pool use from booking fees at the main pool",
-        "Printed dates from online dates",
+        "The dates of the tiling work from the usual opening hours of the pool",
         "A published policy from a private discussion about fees",
         "A mistake in the earlier report from a change in a real plan"
       ],
@@ -85,7 +85,7 @@
         "The only reliable correction is a full published article.",
         "Original notices must be preserved beside corrected ones in identical type.",
         "The corrected claim should remain understandable when it leaves the article.",
-        "A visible link is enough for all group members."
+        "The full explanation should be read aloud to every group that repeated the story."
       ],
       "answer": 2,
       "explanation": "Both propose standalone information for audiences who do not revisit the story."
@@ -128,7 +128,7 @@
     {
       "prompt": "What limitation does the desk interview illustrate?",
       "options": [
-        "A prominently placed correction prevents people asking a question.",
+        "People who see a correction usually remember it better than the original story.",
         "Interviewees can never give meaningful information in small groups.",
         "Placement does not ensure readers can tell which notice supersedes the other.",
         "The two groups knowingly rejected the whole correction."
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Reported speech and deictic reference",
-    "explanation": "In reported speech, adjust time and place references according to the later speaker’s viewpoint. Keep the original words in a direct quotation. Backshift can report what a speaker said without implying that the situation has since changed. Use if or whether for indirect yes/no questions.",
+    "focus": "Reporting what people said, later and in another place",
+    "explanation": "On Monday Ana says, “I will call tomorrow.” On Friday you write, “Ana said she would call on Tuesday.”\n\nTime has passed, so some words change: will to would, is to was, has closed to had closed. Tomorrow and here change too. The name of the day or the place is the clearest.\n\nAfter “He asked”, a yes or no question needs whether or if and normal word order: “He asked whether the pool was open.”\n\nFor exact words, use quotation marks and change nothing.\n\nUsual mistake: “He asked was the pool open.”\n\n“She said the pool was open” doesn’t tell us that it is closed now. We changed the verb only because she spoke in the past.\n\nRussian normally keeps the original tense, and Uzbek often keeps the exact words before deb, so watch the verb in English.",
     "examples": [
       {
         "before": "On Tuesday she said the work began tomorrow.",
         "after": "On Tuesday she said the work would begin on Wednesday.",
-        "why": "Name the actual day when the reporting times differ."
+        "why": "She spoke on Tuesday, so her tomorrow was Wednesday. For a later reader, the name of the day is clear. Her plan was still in the future, so we need would begin."
       },
       {
         "before": "I asked did the main pool close.",
         "after": "I asked whether the main pool was closing.",
-        "why": "An indirect yes/no question takes declarative order after whether."
+        "why": "After asked, we need whether and normal word order: the main pool was closing."
       },
       {
         "before": "Last Friday the office said that the sign had changed yesterday.",
         "after": "Last Friday the office said that the sign had changed on Thursday.",
-        "why": "A named day removes ambiguity about whose yesterday is meant."
+        "why": "Yesterday could be the day before the office spoke or the day before you read this. The name of the day is always clear."
       }
     ],
     "questions": [
       {
-        "prompt": "On Monday Mara said ‘We will post it tomorrow’. Written on Friday, which report anchors the day correctly?",
+        "prompt": "On Monday Mara said, “We will post it tomorrow.” You write about it on Friday. Which sentence is right?",
         "options": [
           "On Friday Mara said they would post it tomorrow.",
           "On Monday Mara said they would post it on Saturday.",
@@ -189,10 +189,10 @@
           "On Monday Mara said they would post it on Tuesday."
         ],
         "answer": 3,
-        "explanation": "Tomorrow was Tuesday from Mara's Monday point of view."
+        "explanation": "Mara’s tomorrow was Tuesday. On Friday, the word tomorrow would mean Saturday."
       },
       {
-        "prompt": "Which turns ‘Are the lessons cancelled?’ into an indirect question?",
+        "prompt": "“Are the lessons cancelled?” he asked. Which sentence reports his question correctly?",
         "options": [
           "He asked whether were the lessons cancelled.",
           "He asked whether the lessons were cancelled.",
@@ -200,10 +200,10 @@
           "He asked were the lessons cancelled."
         ],
         "answer": 1,
-        "explanation": "Whether plus subject before verb is the ordinary indirect construction."
+        "explanation": "After whether, the word order is normal: the lessons were, not were the lessons."
       },
       {
-        "prompt": "Which is safest in a record written outside the venue?",
+        "prompt": "The manager stood by the teaching pool and said, “The signs here will change.” Your reader is in another town. Which report is clear?",
         "options": [
           "The manager said to change the signs over there.",
           "The manager said these signs over here would change.",
@@ -211,10 +211,10 @@
           "The manager said the signs by the teaching pool would change."
         ],
         "answer": 3,
-        "explanation": "Naming the place keeps the statement usable when the reader is elsewhere."
+        "explanation": "Here and over there mean nothing to a reader in another place, so the report names the place."
       },
       {
-        "prompt": "Which explicitly quotes the manager's exact words ‘There is no general closure’?",
+        "prompt": "The manager said, “There is no general closure.” Your report has to give the exact words. Which sentence does this?",
         "options": [
           "The manager denied that anyone had confirmed a general closure.",
           "The manager said, ‘There is no general closure.’",
@@ -222,10 +222,10 @@
           "The manager said there was no general closure."
         ],
         "answer": 1,
-        "explanation": "The marked direct quotation preserves the precise wording and tense."
+        "explanation": "Quotation marks show the exact words, so the verb stays as it was: is."
       },
       {
-        "prompt": "The reporter relayed an earlier prediction without confirming what happened. Which sentence fits?",
+        "prompt": "A reporter said, “The pool will reopen on Friday.” You don’t know what happened after that. Which sentence can you write?",
         "options": [
           "The reporter said the pool would reopen on Friday.",
           "The reporter had discovered that the pool was still shut.",
@@ -233,10 +233,10 @@
           "The pool reopened exactly as the reporter promised."
         ],
         "answer": 0,
-        "explanation": "Would reopen in the report conveys the projected event without verification."
+        "explanation": "Would reopen reports what was said. It doesn’t say that the pool really opened."
       },
       {
-        "prompt": "Which makes a Monday notice usable the following Thursday?",
+        "prompt": "A notice from Monday says, “Work starts in two days.” You write about it on Thursday. Which sentence is clear and correct?",
         "options": [
           "The Monday notice said work starts in two days, as it will now.",
           "The Monday notice says work began a day ago.",
@@ -244,10 +244,10 @@
           "The Monday notice said work would start tomorrow."
         ],
         "answer": 2,
-        "explanation": "Named days match the timing and survive being copied later."
+        "explanation": "Two days after Monday is Wednesday. The name of the day is clear whenever somebody reads it."
       },
       {
-        "prompt": "Which keeps the note indirect and attributes a belief without endorsing it?",
+        "prompt": "A reader believed that there was a new plan. You don’t want to say if the reader was right. Which sentence do you write?",
         "options": [
           "The plan changed, the reader said correctly.",
           "The reader knew the plan had changed.",
@@ -255,10 +255,10 @@
           "The reader verified the new plan by checking the notice."
         ],
         "answer": 2,
-        "explanation": "Thought reports a belief; knew and verified introduce stronger claims."
+        "explanation": "Thought reports a belief. Knew, verified and correctly all say that it was true."
       },
       {
-        "prompt": "Which reports an instruction without an indirect-question word order error?",
+        "prompt": "“Use the label ‘teaching pool’,” the manager said to us. Which sentence reports this correctly?",
         "options": [
           "The manager told us to use the label ‘teaching pool’.",
           "The manager said us to use the label ‘teaching pool’.",
@@ -266,10 +266,10 @@
           "The manager asked would we use the label ‘teaching pool’."
         ],
         "answer": 0,
-        "explanation": "Told takes a recipient and to-infinitive for this instruction."
+        "explanation": "For an instruction we say told, then the person, then to and the verb: told us to use."
       }
     ],
-    "transfer": "Create a four-column audit of a shared notice: original words, who said them and when, safely reported wording, and what a later reader might misunderstand."
+    "transfer": "Take a notice that many people have copied, or imagine one. Make a table with four columns: the exact words, who said them and when, how you would report them today, and what a later reader could get wrong."
   },
   "vocabulary": [
     {
@@ -347,14 +347,14 @@
   ],
   "speaking": {
     "audience": "Venue attendants and exercise group leaders",
-    "first": "Deliver a two-minute correction followed by a live test: ask two listeners, one who heard the old story and one who did not, to explain the next action for a booking. Respond to their questions.",
+    "first": "Record a correction of two minutes. Then play two callers: one heard the old story, and one heard nothing. Let each of them ask you a question about a booking, and answer both. Listen again: does each caller know what to do next?",
     "change": "A new caller reads you a printed card with no date and asks whether tomorrow’s lesson is cancelled.",
-    "second": "Run a separate mock phone call and an announcement for a person without internet access. Resolve the exact issue you can settle and direct them to the right answer for the rest.",
+    "second": "Run a separate mock phone call and an announcement for a person without internet access. Resolve the exact issue you can settle and direct them to the right answer for the rest. Play both people in the telephone call. Then listen and check two things: does the caller know what to do next, and did you say honestly what you couldn’t answer?",
     "checklist": [
       "Clearly distinguish the correction from a changed plan.",
       "Use the name people see at the venue.",
       "Do not extrapolate a general rule for lessons.",
-      "Check whether a listener can give the instruction back."
+      "Listen again and write the instruction down word for word. Is it clear?"
     ]
   },
   "writing": {

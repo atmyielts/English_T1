@@ -21,10 +21,10 @@
         "skill": "reading.main_idea",
         "prompt": "What does the nursery’s experience mainly show?",
         "options": [
-          "Shade cloth is usually less useful than watering in every nursery.",
-          "A small local test can distinguish factors that were mixed together in an earlier comparison.",
-          "Tomato plants of different ages should always be tested together.",
-          "Watering records give a more direct measure of plant health than leaf colour."
+          "Shade cloth is generally less useful to a nursery than extra watering.",
+          "A small local test can separate causes that were mixed up in an earlier one.",
+          "Plants of different ages should always be tested in the same trial.",
+          "Watering records tell a gardener more about plants than leaf colour does."
         ],
         "answer_index": 1,
         "explanation": "The first trial changed shade and watering together. Four combinations let workers tell when shade mattered."
@@ -35,10 +35,10 @@
         "skill": "reading.detail",
         "prompt": "Why did the team put each group on both sides of the yard?",
         "options": [
-          "To make the group numbers easier to read",
-          "To give half the plants more water without changing records",
-          "To reduce the chance that local warmth affected only one treatment",
-          "To check whether older plants needed less light"
+          "To make the group numbers easier for the workers to read",
+          "To give half of the plants more water without changing the records",
+          "To reduce the chance that a warm spot favoured one treatment",
+          "To check whether the older plants needed less light"
         ],
         "answer_index": 2,
         "explanation": "The work was spread across the yard so that a warmer corner would not favour just one treatment."

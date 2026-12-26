@@ -21,10 +21,10 @@
         "skill": "reading.main_idea",
         "prompt": "Why does the narrator choose the wider photograph?",
         "options": [
-          "It removes the empty chair from the centre of the picture.",
-          "It offers a less direct way to show who owned the chair.",
-          "It lets the editor identify every person who now sits near the field.",
-          "It keeps Irena’s absence in view while showing how other people have responded to it."
+          "It takes the empty chair out of the centre of the picture and so makes it less obvious.",
+          "It offers the editor a less direct way to show who the owner of the chair had been.",
+          "It lets the editor identify every person who now sits near the field on Saturdays.",
+          "It shows Irena’s absence together with what other people have since done about it."
         ],
         "answer_index": 3,
         "explanation": "The wider photograph retains the green chair and includes a boy moving another. The narrator explicitly wants the picture to show what others did with the space."
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "Why does the narrator dislike the first two pictures?",
         "options": [
-          "Their simplicity was achieved by removing evidence of how the space had changed.",
-          "They accidentally show the tripod blocking the gate.",
-          "They fail to make the chair look as worn as it does in person.",
-          "They were taken before the light became bright enough."
+          "They looked simple only because signs of change had been cleared away.",
+          "They accidentally showed the tripod standing in the way of the gate.",
+          "They failed to make the chair look as worn as it did in real life.",
+          "They had been taken before the light became bright enough to be useful."
         ],
         "answer_index": 0,
         "explanation": "The narrator removed the other chairs to make both pictures. Those chairs were part of the scene and later reveal a change in how people use the field."
@@ -75,9 +75,9 @@
         "id": "q5",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The editor explicitly agrees to print the wider photograph.",
+        "prompt": "The wider photograph was the one that was finally printed.",
         "answer": "not_given",
-        "explanation": "She asks how to spell Irena’s name after hearing the request. Her final choice is not stated."
+        "explanation": "The editor hears the request and asks how to spell Irena’s name. What she printed is not stated."
       },
       {
         "id": "q6",

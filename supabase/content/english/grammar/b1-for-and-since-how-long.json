@@ -1,0 +1,212 @@
+{
+  "item": {
+    "slug": "b1-for-and-since-how-long",
+    "title": "For two years, since 2022: how long?",
+    "level": "B1",
+    "focus_area": "present-perfect-for-since",
+    "explanation_text": "Use the present perfect for something that began in the past and is still true now: “I've lived here for two years.” “She's had that car since 2019.” The question is “How long have you lived here?”\n\nUse for with a length of time: for ten minutes, for three months, for a long time. Use since with the starting point: since Monday, since 2019, since I was a child.\n\nIf the situation is finished, use the past simple: “I lived in Seoul for a year, and then I came home.” So for can go with both tenses, but the meaning is different. Since nearly always needs the perfect.\n\nUse the negative to say how much time has passed: “I haven't seen him for a week.”\n\nWith actions such as work, live and study, you can also say “I've been working here for a year.” With know, be, have and like, use only the simple form: “I've known her since school.”\n\nIn Uzbek (“ikki yildan beri yashayman”) and in Russian (“живу здесь два года”), the verb is in the present. So “I live here for two years” feels right. But English looks back from now to the beginning, and it needs have: “I've lived here for two years.”",
+    "contrast_text": "“He has worked there for five years” – he still works there. “He worked there for five years” – he has left.",
+    "common_error_pattern": "Using the present tense with for or since (“I am here since Monday”, “I know her for years”), exactly as Uzbek and Russian do. If it started in the past and is still true, use have or has: “I've been here since Monday.”",
+    "tags": [
+      "B1",
+      "present perfect",
+      "for and since",
+      "how long"
+    ],
+    "examples": [
+      {
+        "bad": "I live here since 2020.",
+        "good": "I've lived here since 2020."
+      },
+      {
+        "bad": "How long do you know her?",
+        "good": "How long have you known her?"
+      },
+      {
+        "bad": "We've been married since ten years.",
+        "good": "We've been married for ten years."
+      },
+      {
+        "bad": "I have lived in Rome for a year when I was a student.",
+        "good": "I lived in Rome for a year when I was a student."
+      }
+    ],
+    "status": "published",
+    "sort_order": 510
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Old friends",
+      "instructions": "Choose the right word.",
+      "prompt_text": "I've known Otabek ___ ten years. (since / for)",
+      "accepted_answers": [
+        "for"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Ill in bed",
+      "instructions": "Choose the right word.",
+      "prompt_text": "She's been ill ___ Sunday. (since / for)",
+      "accepted_answers": [
+        "since"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The family car",
+      "instructions": "Choose the right word.",
+      "prompt_text": "We've had this car ___ I was a child. (for / since)",
+      "accepted_answers": [
+        "since"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A teacher's life",
+      "instructions": "Choose the right form.",
+      "prompt_text": "He ___ a teacher since 2016, and he still loves his job. (has been / is)",
+      "accepted_answers": [
+        "has been"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Back from Seoul",
+      "instructions": "Choose the right form.",
+      "prompt_text": "I ___ in Seoul for a year, but I came home in June. (lived / have lived)",
+      "accepted_answers": [
+        "lived"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The same flat",
+      "instructions": "Write the present perfect form of the verb in brackets.",
+      "prompt_text": "I ___ in this flat since March. (live)",
+      "accepted_answers": [
+        "have lived",
+        "'ve lived",
+        "have been living",
+        "'ve been living"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A question for a colleague",
+      "instructions": "Make a present perfect question with the words in brackets.",
+      "prompt_text": "How long ___ this laptop? It looks really old. (you / have)",
+      "accepted_answers": [
+        "have you had"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A long week",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "I am here since Monday.",
+      "accepted_answers": [
+        "I have been here since Monday.",
+        "I've been here since Monday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Five years",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "We have been friends since five years.",
+      "accepted_answers": [
+        "We have been friends for five years.",
+        "We've been friends for five years."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "How you met",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "How long do you know Shahlo?",
+      "accepted_answers": [
+        "How long have you known Shahlo?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Where is he?",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "a long time / for / haven't / I / seen / him",
+      "accepted_answers": [
+        "I haven't seen him for a long time.",
+        "For a long time I haven't seen him."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An old laptop",
+      "instructions": "Write one sentence. Start with “I've had” and use since.",
+      "prompt_text": "I bought this laptop in 2021, and I still have it.",
+      "accepted_answers": [
+        "I've had this laptop since 2021.",
+        "I have had this laptop since 2021."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "At the clinic",
+      "instructions": "Write one sentence with for. Start with “She has worked”.",
+      "prompt_text": "She started work at the clinic three months ago, and she still works there.",
+      "accepted_answers": [
+        "She has worked at the clinic for three months.",
+        "She has worked there for three months.",
+        "She's worked at the clinic for three months.",
+        "She's worked there for three months."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A long silence",
+      "instructions": "Write one negative sentence. Start with “I haven't” and use since.",
+      "prompt_text": "The last time I spoke to Aziz was on Friday.",
+      "accepted_answers": [
+        "I haven't spoken to Aziz since Friday.",
+        "I haven't spoken with Aziz since Friday.",
+        "I haven't talked to Aziz since Friday.",
+        "I haven't talked with Aziz since Friday.",
+        "I haven't spoken to Aziz since last Friday.",
+        "I have not spoken to Aziz since Friday.",
+        "I have not spoken with Aziz since Friday.",
+        "I have not talked to Aziz since Friday.",
+        "I have not talked with Aziz since Friday.",
+        "I have not spoken to Aziz since last Friday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.present-perfect-for-since"
+    }
+  ]
+}

@@ -1,98 +1,239 @@
 {
   "item": {
     "slug": "a1-meet-at-the-puppet-show",
-    "title": "Meet at the puppet show",
+    "title": "Two minutes without Ali",
     "level": "A1",
     "mission_type": "social",
-    "context_text": "Your cousin is going to a puppet show with you. He has the old time and does not know where to wait.",
-    "objective_text": "Give the right time and arrange a meeting place.",
+    "context_text": "You are at the puppet theatre with your little cousin Ali. He is five. The show starts in ten minutes. You buy a bottle of water. Then you turn round, and Ali is not there.",
+    "objective_text": "Stay calm, get help quickly and tell Ali’s mother the truth in a good way.",
     "target_vocabulary": [
-      "show",
-      "start",
-      "ticket",
-      "outside"
+      "cousin",
+      "lost",
+      "puppet",
+      "shorts",
+      "desk",
+      "to look for"
     ],
     "success_conditions": [
-      "Give the right time and arrange a meeting place."
-    ]
+      "Find the right place for help",
+      "Say the name, the age and the clothes",
+      "Tell his mother the good news first"
+    ],
+    "cultural_note": "When a child is lost, short sentences are best: the name, the age and the clothes. Nobody needs a long story."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "PUPPET SHOW\nNew start time: Saturday at two, not one. Doors open at half past one. Meet your group outside the shop next to the theatre. The theatre is closed on Sunday.",
-      "estimated_minutes": 4,
+      "title": "Read the sign in the hall",
+      "instructions": "You must be quick. Read the sign and find out where to go.",
+      "estimated_minutes": 2,
+      "prompt_text": "PUPPET THEATRE\nThe show starts at 2:00.\n\nYOU CAN’T FIND YOUR CHILD?\n1. Don’t go out to the street.\n2. Go to the blue desk. It is next to the stairs.\n3. Tell us the child’s name, age and clothes.\n\nWe say the name on the microphone. All our doors stay closed until the child is back.",
       "questions": [
         {
-          "prompt": "When does the show now start?",
+          "prompt": "Where do you go for help?",
           "options": [
-            "Saturday at one",
-            "Sunday at two",
-            "Saturday at two"
-          ],
-          "answer_index": 2,
-          "explanation": "The notice changes the start to Saturday at two."
-        },
-        {
-          "prompt": "Where should groups wait?",
-          "options": [
-            "Outside the shop",
-            "Inside the theatre",
-            "At the bus stop"
+            "To the blue desk",
+            "To the street",
+            "To the ticket window"
           ],
           "answer_index": 0,
-          "explanation": "The notice names the shop beside the theatre."
+          "explanation": "“Go to the blue desk. It is next to the stairs.”"
+        },
+        {
+          "prompt": "What do they want to know?",
+          "options": [
+            "His age, his seat and his ticket",
+            "His name, his school and his street",
+            "His name, his age and his clothes"
+          ],
+          "answer_index": 2,
+          "explanation": "“Tell us the child’s name, age and clothes.”"
+        },
+        {
+          "prompt": "Can Ali leave the theatre now?",
+          "options": [
+            "Yes, with a ticket",
+            "No, the doors are closed",
+            "Yes, after the show starts"
+          ],
+          "answer_index": 1,
+          "explanation": "“All our doors stay closed until the child is back.”"
         }
       ]
     },
     {
-      "kind": "reply",
-      "title": "Correct the time",
-      "prompt_text": "Cousin: Is the start still at one?",
-      "instructions": "Send the new time and meeting place.",
-      "goal": "Give the corrected plan.",
-      "estimated_minutes": 5,
-      "min_words": 12,
-      "model_answer": "It starts at two on Saturday. Please meet me outside the shop by the theatre.",
-      "points": [
+      "kind": "read",
+      "title": "Read this morning’s messages",
+      "instructions": "Your aunt sent you these messages this morning. What do they tell you about Ali?",
+      "estimated_minutes": 2,
+      "prompt_text": "Aunt Dina: Ali is ready! He has his red T-shirt and his green shorts.\nYou: Great. I am at your door in five minutes.\nAunt Dina: He has his toy rabbit too. Please don’t lose it!\nYou: OK!\nAunt Dina: He doesn’t talk to new people. But he knows his name.\nAunt Dina: And he loves animals. Last year he saw the big puppet horse near the café. He didn’t want to go home!\nYou: Ha ha! We can say hello to the horse again.",
+      "questions": [
         {
-          "label": "Say two",
-          "any": [
-            "two",
-            "2 pm"
-          ]
+          "prompt": "What is Ali wearing today?",
+          "options": [
+            "A red T-shirt and green shorts",
+            "A red T-shirt and red shorts",
+            "A green T-shirt and red shorts"
+          ],
+          "answer_index": 0,
+          "explanation": "“He has his red T-shirt and his green shorts.”"
         },
         {
-          "label": "Name the shop",
-          "any": [
-            "shop"
-          ]
+          "prompt": "A woman asks Ali, “Where is your family?” What does he do?",
+          "options": [
+            "He goes home with her",
+            "He tells her everything",
+            "He says nothing"
+          ],
+          "answer_index": 2,
+          "explanation": "“He doesn’t talk to new people.”"
+        },
+        {
+          "prompt": "Where is a good place to look for him?",
+          "options": [
+            "On the stairs",
+            "Near the puppet horse",
+            "At the bus stop"
+          ],
+          "answer_index": 1,
+          "explanation": "He loves the big puppet horse near the café."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Ask about the doors",
-      "prompt_text": "Ticket seller: Hello!",
-      "instructions": "Say you are here for the puppet show and ask when you can go in.",
-      "goal": "Ask a clear question.",
+      "title": "Ask for help at the desk",
+      "instructions": "Say what the problem is. Then tell the woman Ali’s name, how old he is and what he is wearing.",
+      "prompt_text": "Woman at the blue desk: Hello! What can I do for you?",
       "estimated_minutes": 3,
-      "min_words": 8,
-      "model_answer": "Hello, I'm here for the puppet show. What time do the doors open?",
+      "min_words": 12,
+      "goal": "The woman knows who is lost and what he looks like.",
+      "model_answer": "Please help me! I can’t find my cousin. His name is Ali and he is five. He has a red T-shirt and green shorts.",
       "points": [
         {
-          "label": "Name the show",
+          "label": "Say what the problem is",
           "any": [
-            "puppet show"
+            "can’t find",
+            "cannot find",
+            "can not find",
+            "don’t find",
+            "lost",
+            "not here",
+            "isn’t here",
+            "where he is",
+            "where is",
+            "not with me",
+            "can’t see",
+            "don’t see",
+            "looking for",
+            "gone",
+            "missing",
+            "find my",
+            "find him",
+            "where’s",
+            "do not find",
+            "where he’s",
+            "cannot see",
+            "can not see",
+            "do not see"
           ]
         },
         {
-          "label": "Ask about opening",
+          "label": "Say his name",
           "any": [
-            "open",
-            "go in",
-            "doors"
+            "ali"
+          ]
+        },
+        {
+          "label": "Say how old he is",
+          "any": [
+            "five",
+            "5"
+          ]
+        },
+        {
+          "label": "Say what he is wearing",
+          "any": [
+            "red",
+            "green",
+            "t shirt",
+            "shirt",
+            "shorts",
+            "rabbit"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Answer your aunt",
+      "instructions": "Ali is back! He was near the puppet horse, and he was very happy. Now you are in your seats. Tell your aunt how Ali is. Then tell her what happened, and say what you do now so that you don’t lose him again.",
+      "prompt_text": "Aunt Dina: Hi! Is everything all right? What are you doing?",
+      "estimated_minutes": 4,
+      "min_words": 18,
+      "goal": "His mother knows that Ali is safe, and she also knows the truth.",
+      "model_answer": "Hi! Ali is fine and he is sitting next to me. I lost him for two minutes, and I am sorry. He was near the puppet horse! Now I am holding his hand.",
+      "points": [
+        {
+          "label": "Say how Ali is",
+          "any": [
+            "fine",
+            "ok",
+            "okay",
+            "good",
+            "happy",
+            "safe",
+            "well",
+            "with me",
+            "next to me",
+            "is back",
+            "is here",
+            "great",
+            "smiling"
+          ]
+        },
+        {
+          "label": "Say what happened",
+          "any": [
+            "lost",
+            "couldn’t find",
+            "could not find",
+            "can’t find",
+            "didn’t find",
+            "horse",
+            "minutes",
+            "he went",
+            "went to",
+            "not there",
+            "wasn’t there",
+            "desk",
+            "ran",
+            "didn’t see",
+            "find him",
+            "found him",
+            "cannot find",
+            "can not find",
+            "did not find",
+            "did not see"
+          ]
+        },
+        {
+          "label": "Say what you do now",
+          "any": [
+            "hand",
+            "hold*",
+            "stay*",
+            "next to",
+            "sit*",
+            "watch*",
+            "look at him",
+            "with him",
+            "with me",
+            "don’t let",
+            "not let",
+            "seat*",
+            "never go",
+            "close to"
           ]
         }
       ]

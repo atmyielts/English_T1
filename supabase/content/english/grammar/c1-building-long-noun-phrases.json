@@ -1,0 +1,188 @@
+{
+  "item": {
+    "title": "Building long noun phrases that still read well",
+    "explanation_text": "Academic and professional English packs information into noun phrases. A head noun can be described from both sides: “a cheap solar-powered pump for small farms”. Words before the head move from general description towards type. Opinion and size come early, and the word that names the kind of thing stands right next to the noun: “a surprisingly cheap portable water filter”. A noun used in this way is normally singular, even if the idea is plural: a car park, a ticket office, a five-person team. Exceptions exist where the plural has its own meaning, as in sports club or savings account.\n\nAfter the head come prepositional phrases, infinitives, participles and relative clauses: “the decision to close the road”, “samples collected in May”, “the woman in charge of repairs”. Shorter ones usually go first, so that each phrase stands beside the word it describes. Compare “a photo of a dog in a gold frame” and “a photo in a gold frame of a dog”.\n\nThere are limits. A row of four or five nouns forces the reader to guess the relations: “hospital staff training budget review” can be understood in several ways. Open it with prepositions: “a review of the budget for training hospital staff”. The verb agrees with the head noun, not with the noun closest to it: “The results of the last test were clear.”",
+    "contrast_text": "“Water damage” is damage by water, “a water pump” moves water, and “a water bottle” holds it. The first noun gives a type and leaves the relation unstated. “Damage caused by water” states it, which is slower but safer when the reader does not know the topic.",
+    "common_error_pattern": "Uzbek and Russian show relations inside a noun phrase with endings, which English lacks. Learners add plural or possessive endings to the first noun (“a shoes shop”, “a car’s park”) or place long participle phrases before the noun, as Russian does: “the collected in May samples”.",
+    "tags": [
+      "c1",
+      "noun-phrases",
+      "pre-modification",
+      "post-modification"
+    ],
+    "examples": [
+      {
+        "bad": "The collected in May samples were lost.",
+        "good": "The samples collected in May were lost."
+      },
+      {
+        "bad": "She works in a shoes shop.",
+        "good": "She works in a shoe shop."
+      },
+      {
+        "bad": "The quality of the photos were poor.",
+        "good": "The quality of the photos was poor."
+      },
+      {
+        "bad": "We need a wooden big round table.",
+        "good": "We need a big round wooden table."
+      },
+      {
+        "bad": "He bought a car with four doors of his neighbour.",
+        "good": "He bought his neighbour’s four-door car."
+      }
+    ],
+    "slug": "c1-building-long-noun-phrases",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 470,
+    "focus_area": "complex-noun-phrases"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Type next to the noun",
+      "instructions": "Complete the phrase with the words “plastic” and “cheap” in the correct order.",
+      "prompt_text": "I left my ___ sunglasses on the bus and did not go back for them.",
+      "accepted_answers": [
+        "cheap plastic"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Agreement at a distance",
+      "instructions": "Choose “was” or “were”.",
+      "prompt_text": "The condition of the old photographs ___ better than we had feared.",
+      "accepted_answers": [
+        "was"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Nouns as labels",
+      "instructions": "Put the noun in brackets into the form that is needed before another noun.",
+      "prompt_text": "Leave the car behind the ___ office on Navoi Street. (tickets)",
+      "accepted_answers": [
+        "ticket"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After the head noun",
+      "instructions": "Complete the phrase with the correct form of the verb in brackets.",
+      "prompt_text": "The letters ___ under the floorboards in 1950 are now in the town museum. (hide)",
+      "accepted_answers": [
+        "hidden"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A Russian-style phrase",
+      "instructions": "The words before the noun must move after it. Rewrite the sentence and keep all the words.",
+      "prompt_text": "The painted by the children wall has become a local attraction.",
+      "accepted_answers": [
+        "The wall painted by the children has become a local attraction."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The wrong verb",
+      "instructions": "The verb agrees with the wrong noun. Correct it.",
+      "prompt_text": "The list of missing items are on the back of the door.",
+      "accepted_answers": [
+        "The list of missing items is on the back of the door."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A strange order",
+      "instructions": "The four words before “scarf” are in an unnatural order. Rewrite the sentence with “beautiful” first.",
+      "prompt_text": "She was wearing a silk long beautiful scarf.",
+      "accepted_answers": [
+        "She was wearing a beautiful long silk scarf."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Clause into phrase",
+      "instructions": "Rewrite the words after “We visited” as one noun phrase with “village” as its head. Use “small” and “fishing” before it and “on the north coast” after it.",
+      "prompt_text": "We visited a village. It was small, it lived by fishing, and it was on the north coast.",
+      "accepted_answers": [
+        "We visited a small fishing village on the north coast."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Open the noun chain",
+      "instructions": "Rewrite the subject so that no noun stands directly before another noun. Begin with “The committee for”, and use “the safety of” and “children”.",
+      "prompt_text": "The child safety committee meets on Tuesdays.",
+      "accepted_answers": [
+        "The committee for the safety of children meets on Tuesdays."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Close it up again",
+      "instructions": "Rewrite the sentence. Turn “a machine that sells tickets” into a phrase of three words including “a”.",
+      "prompt_text": "There is a machine that sells tickets by the entrance.",
+      "accepted_answers": [
+        "There is a ticket machine by the entrance.",
+        "There’s a ticket machine by the entrance."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Keep the phrases with their nouns",
+      "instructions": "Make one sentence from all the tiles. The lid is scratched, and the brass handles are on the box.",
+      "prompt_text": "of the box / was / The lid / scratched / with the brass handles",
+      "accepted_answers": [
+        "The lid of the box with the brass handles was scratched."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From five sentences to two",
+      "instructions": "Rewrite the passage as two sentences. Begin the first with “We are testing” and make one noun phrase with “lamp” as its head, using “small” and “solar-powered”. Begin the second with “The lamp” and keep its wording.",
+      "prompt_text": "We are testing a lamp. It is small. It is powered by the sun. It is for night markets. The lamp costs less than a bus ticket.",
+      "accepted_answers": [
+        "We are testing a small solar-powered lamp for night markets. The lamp costs less than a bus ticket.",
+        "We’re testing a small solar-powered lamp for night markets. The lamp costs less than a bus ticket."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An abstract that needs editing",
+      "instructions": "Rewrite the whole passage. Move each phrase in brackets to the place directly after the noun that follows it, remove the brackets, and change nothing else.",
+      "prompt_text": "The (recorded at night) sounds came from two owls. A (written by a local teacher) report describes their nest, and the (to protect it) decision was made in June.",
+      "accepted_answers": [
+        "The sounds recorded at night came from two owls. A report written by a local teacher describes their nest, and the decision to protect it was made in June."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.complex-noun-phrases"
+    }
+  ]
+}

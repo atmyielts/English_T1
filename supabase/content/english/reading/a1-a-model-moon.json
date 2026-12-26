@@ -24,7 +24,7 @@
           "To ask a class to bring in newspapers",
           "To tell people about the model and how to handle it",
           "To sell a cup and a pen",
-          "To ask the teacher to change the classroom table"
+          "To ask visitors for paper and tape to make more moons"
         ],
         "answer_index": 1,
         "explanation": "The writer describes making the moon, bringing it to school and where it goes after someone holds it."
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The note says what size shoes the box once held.",
+        "prompt": "The shoe box was for size 38 shoes.",
         "answer": "not_given",
         "explanation": "It mentions a shoe box, but there is no shoe size."
       },

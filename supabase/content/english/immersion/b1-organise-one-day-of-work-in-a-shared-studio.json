@@ -1,139 +1,262 @@
 {
   "item": {
     "slug": "b1-organise-one-day-of-work-in-a-shared-studio",
-    "title": "Organise one day of work in a shared studio",
+    "title": "She used my drawing",
     "level": "B1",
     "mission_type": "workplace",
-    "context_text": "A print studio has a hallway delivery at noon and two members with different tasks.",
-    "objective_text": "Arrange the day without exposing wet prints to dust or blocking a shared route.",
+    "context_text": "You share a studio with four other artists. On Friday you go to the shop in the entrance hall to buy a postcard. On one of the cards there are three herons, standing in the rain. You know these birds very well, because you drew them. But the name on the back is Elif Demir.",
+    "objective_text": "Clear up a possible theft without accusing anyone too early, and agree on something fair.",
     "target_vocabulary": [
-      "booking",
-      "ventilation",
-      "delivery",
-      "dust",
-      "drying"
+      "drawing",
+      "to print",
+      "to belong to",
+      "permission",
+      "heron",
+      "to earn",
+      "to share"
     ],
     "success_conditions": [
-      "Arrange the day without exposing wet prints to dust or blocking a shared route.",
-      "State the order",
-      "Name the internal route",
-      "Give the delivery window"
-    ]
+      "Find the rule that matters here",
+      "Ask Elif for an explanation",
+      "Understand how the mistake happened",
+      "Agree on the name, the money and the next cards"
+    ],
+    "cultural_note": "It’s hard to take back an accusation. Start with what you can see and ask for the other side of the story: “I’ve found my herons on your card. Can you tell me how that happened?”"
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the room notes",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "The studio can print from 9 to 1. The cutting machine must not run while prints are drying in the same room. Cart deliveries use the main hallway from noon to 12:30. Leave the hallway clear.",
-      "estimated_minutes": 4,
+      "title": "Read the studio rules",
+      "instructions": "Before you say anything, you want to know what all five of you have agreed on. The rules hang next to the big table.",
+      "estimated_minutes": 3,
+      "prompt_text": "HOW WE WORK TOGETHER\n\n1. The big table belongs to everybody. Clear it before you go home.\n\n2. Paper in the green box is free for everybody. Take what you need. So never put your own work in there!\n\n3. A picture belongs to the person who made it. If you want to use someone else’s work, ask first, and get the answer in writing.\n\n4. Write your name on the back of everything you make. We can’t look after things if we don’t know whose they are.\n\n5. Our shop sells cards and prints. The artist gets 60 per cent of the price, and 40 per cent goes to the studio.\n\n6. If there’s a problem, talk to each other first. If that doesn’t work, we’ll talk about it at the Monday meeting. Please don’t discuss problems in the shop, in front of customers.",
       "questions": [
         {
-          "prompt": "What cannot run beside drying prints?",
+          "prompt": "Which rule was probably broken if Elif took your drawing without asking?",
           "options": [
-            "The cutting machine",
-            "The delivery cart",
-            "The printer afterwards"
+            "The rule about other people’s work",
+            "The rule about the big table",
+            "The rule about the price of the cards"
           ],
           "answer_index": 0,
-          "explanation": "The notes separate cutting from drying."
+          "explanation": "Rule 3: ask first, and get the answer in writing."
         },
         {
-          "prompt": "When must the main hallway remain clear for deliveries?",
+          "prompt": "When would it not be Elif’s fault alone?",
           "options": [
-            "Noon to 12:30",
-            "9 to noon",
-            "12:30 to 1"
+            "If you hadn’t seen the card in the shop before",
+            "If the card had already been sold to a customer",
+            "If your drawing was in the green box without a name"
           ],
-          "answer_index": 0,
-          "explanation": "The cart is expected during the half-hour delivery window."
-        }
-      ]
-    },
-    {
-      "kind": "listen",
-      "title": "Hear the technician’s update",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "The print table by the window needs extra drying time this morning. The stockroom has a clean shelf somebody can clear. We can carry prints inside the studio to the stockroom without using the delivery hallway.",
-      "estimated_minutes": 4,
-      "questions": [
-        {
-          "prompt": "Where could prints dry away from the cutter?",
-          "options": [
-            "On a clean shelf in the stockroom",
-            "In the delivery hallway",
-            "By the cutter"
-          ],
-          "answer_index": 0,
-          "explanation": "The shelf offers a separate place to dry the prints."
+          "answer_index": 2,
+          "explanation": "Everything in the green box is free, and you should write your name on the back of your work."
         },
         {
-          "prompt": "Why is the stockroom useful during a delivery?",
+          "prompt": "What should you do first?",
           "options": [
-            "It can be reached without entering the main hallway",
-            "It is where the cart is stored",
-            "It shortens the delivery window"
+            "Bring it up at the Monday meeting",
+            "Speak to Elif in private",
+            "Take the cards out of the shop"
           ],
-          "answer_index": 0,
-          "explanation": "An internal route avoids interfering with the delivery."
+          "answer_index": 1,
+          "explanation": "Rule 6: talk to each other first, and not in front of customers."
+        },
+        {
+          "prompt": "A card costs 4 euros. How much does the artist get?",
+          "options": [
+            "1.60 euros",
+            "2.40 euros",
+            "4 euros"
+          ],
+          "answer_index": 1,
+          "explanation": "The artist gets 60 per cent, and 60 per cent of 4 euros is 2.40."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Suggest the immediate task",
-      "prompt_text": "You have just finished a batch. A member wants to start cutting in five minutes.",
-      "instructions": "Tell the member what must happen first. Ask them to help clear the right shelf.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 5,
+      "title": "Talk to Elif",
+      "instructions": "You meet Elif in the kitchen. You don’t know yet what happened. Tell her what you’ve found, say that the drawing is yours, and ask her to explain. Don’t accuse her.",
+      "prompt_text": "Elif: Hi! Have you seen my new cards? They’re selling really well. The birds are everybody’s favourite!",
+      "estimated_minutes": 3,
       "min_words": 25,
-      "model_answer": "Can you clear the clean shelf in the stockroom before starting the cutting machine? We need to move all the wet prints there first. Let's use the route inside the studio.",
+      "goal": "Elif knows that the herons are yours, and she can tell her side of the story.",
+      "model_answer": "Yes, I’ve just seen them, and I got a bit of a shock. The card with the three herons is my drawing. I made it last autumn. I’m sure there’s an explanation, but I’d like to hear it. Where did you find the picture?",
       "points": [
         {
-          "label": "Clear the right shelf",
+          "label": "Say that the drawing is yours",
           "any": [
-            "clean shelf",
-            "shelf in the stockroom"
+            "my drawing",
+            "my picture",
+            "my birds",
+            "my heron*",
+            "my work",
+            "mine",
+            "i drew",
+            "i made",
+            "i painted",
+            "by me",
+            "drawn by me",
+            "belong* to me"
           ]
         },
         {
-          "label": "Move prints before cutting",
+          "label": "Say where you saw it",
           "any": [
-            "wet prints there first",
-            "move the wet prints first"
+            "shop",
+            "postcard*",
+            "saw",
+            "found",
+            "noticed",
+            "i’ve just",
+            "that card",
+            "the card",
+            "one of the cards",
+            "one of them",
+            "on your card",
+            "in the rain",
+            "just now",
+            "this morning",
+            "today",
+            "the one with",
+            "i have just"
+          ]
+        },
+        {
+          "label": "Ask for an explanation",
+          "any": [
+            "where did",
+            "how did",
+            "why did",
+            "can you",
+            "could you",
+            "did you",
+            "explain*",
+            "tell me",
+            "do you know",
+            "where do",
+            "how come",
+            "what happened",
+            "where was",
+            "where is it from",
+            "where’s it from"
           ]
         }
       ]
     },
     {
+      "kind": "read",
+      "title": "Read Elif’s letter",
+      "instructions": "Elif went pale and left the kitchen. An hour later you find this letter on your chair. What does she admit, and what does she ask for?",
+      "estimated_minutes": 3,
+      "prompt_text": "I’m so ashamed that I can’t say this to your face, so I’m writing it down.\n\nI found the herons in the green box in December. There was no name on the sheet. I thought somebody had thrown it away, and I couldn’t understand why, because it was better than anything I’d done all year. I should have asked everybody. I didn’t, because I was afraid that somebody would say, “That’s mine.” So I did know, a little, that it was wrong.\n\nI printed thirty cards, and eighteen have been sold at four euros each. I’ve worked out that my share was 43 euros and 20 cents. The money is in this envelope. The printing cost me 15 euros, but that’s my problem.\n\nThere are twelve cards left. I can throw them away, or we can put a sticker with your name on the back. You decide. I could also tell everyone on Monday, if you want me to.\n\nI hope that we can still share a table.\nElif",
+      "questions": [
+        {
+          "prompt": "How did your drawing get into Elif’s hands?",
+          "options": [
+            "It was lying in a box with free paper",
+            "She took it from your place in the studio",
+            "Somebody gave it to her as a present"
+          ],
+          "answer_index": 0,
+          "explanation": "She found it in the green box, and there was no name on it."
+        },
+        {
+          "prompt": "What does Elif admit?",
+          "options": [
+            "She threw the original drawing away",
+            "She knew from the start that you drew it",
+            "She had a feeling that she should ask"
+          ],
+          "answer_index": 2,
+          "explanation": "She didn’t ask because she was afraid of the answer. “So I did know, a little, that it was wrong.”"
+        },
+        {
+          "prompt": "What is in the envelope?",
+          "options": [
+            "The full price of all the cards that were sold",
+            "Everything she earned with the cards",
+            "Everything she earned, less the cost of printing"
+          ],
+          "answer_index": 1,
+          "explanation": "Eighteen cards at 4 euros make 72 euros, and 60 per cent of that is 43.20. She paid for the printing herself."
+        },
+        {
+          "prompt": "What was your own mistake?",
+          "options": [
+            "You didn’t write your name on the sheet",
+            "You didn’t come to the last Monday meeting",
+            "You didn’t clear the big table"
+          ],
+          "answer_index": 0,
+          "explanation": "There was no name on the back, and that is against rule 4."
+        }
+      ]
+    },
+    {
       "kind": "reply",
-      "title": "Write the shared plan",
-      "prompt_text": "Leave a message for the delivery and studio teams so they know which route must be kept free.",
-      "instructions": "Give the sequence of drying and cutting, name the internal route and state the delivery window.",
-      "goal": "Arrange the day without exposing wet prints to dust or blocking a shared route.",
-      "estimated_minutes": 12,
+      "title": "Answer Elif",
+      "instructions": "Decide what is fair. What should happen with the twelve cards? What about the money? Should she tell the others? Say also what you think about your own part in it, and whether you can still share a table.",
+      "prompt_text": "Elif: Have you read my letter?",
+      "estimated_minutes": 6,
       "min_words": 45,
-      "model_answer": "Please move the wet prints to the clean shelf in the stockroom before anyone starts the cutting machine. Use the route inside the studio. The main hallway must stay clear from noon until twelve thirty for the delivery cart. Use the small trolley only inside the studio, and bring it back afterwards.",
+      "goal": "Elif knows what you expect from her, and the two of you can go on working together.",
+      "model_answer": "Yes, and thank you for being so honest. I was angry, but I’ve made a mistake too: I didn’t write my name on the drawing. Please put stickers with my name on the twelve cards. Keep 15 euros for the printing, and I’ll take the rest of the money. You don’t have to tell everyone on Monday. But next time, just ask me. Of course we can share a table.",
       "points": [
         {
-          "label": "State the order",
+          "label": "Decide about the twelve cards",
           "any": [
-            "before anyone starts",
-            "before cutting"
+            "sticker*",
+            "my name",
+            "twelve",
+            "12",
+            "cards",
+            "throw them",
+            "sell them",
+            "both names",
+            "new cards",
+            "print*"
           ]
         },
         {
-          "label": "Name the internal route",
+          "label": "Decide about the money",
           "any": [
-            "inside the studio",
-            "internal route"
+            "money",
+            "euros",
+            "euro",
+            "envelope",
+            "pay*",
+            "share",
+            "half",
+            "keep",
+            "cost*",
+            "15",
+            "43"
           ]
         },
         {
-          "label": "Give the delivery window",
+          "label": "Say how you want to go on",
           "any": [
-            "noon until twelve thirty",
-            "noon to 12:30"
+            "table",
+            "together",
+            "next time",
+            "monday",
+            "friends",
+            "ask me",
+            "still",
+            "forget it",
+            "trust",
+            "the others",
+            "everybody",
+            "everyone",
+            "in future",
+            "in the future",
+            "work with",
+            "it’s ok",
+            "it’s fine",
+            "fair",
+            "it is ok",
+            "it is fine"
           ]
         }
       ]

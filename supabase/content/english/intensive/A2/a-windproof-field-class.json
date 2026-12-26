@@ -1,405 +1,478 @@
 {
   "slug": "a-windproof-field-class",
-  "title": "A windproof field class",
+  "title": "A drawing class on a windy day",
   "level": "A2",
-  "summary": "Help an outdoor sketching class meet, find a good place to draw and keep its paper safe in the wind. Use the artist’s note and equipment notice to plan a welcome for a student. Use one and ones to make clear choices. Give directions, revise a class message and make a supply plan when two activities need the same shelter.",
+  "summary": "Mara teaches drawing in the park, and tomorrow will be windy. Read her note to the class and the list of things you can borrow. Use one and ones so that you don’t repeat the same word. Then plan a windy day out with a friend.",
   "documents": [
     {
-      "title": "Mara’s three-spot notebook",
-      "text": "I tried three places in the square this morning. The Lime Tree gives good shade, and I can see the clock clearly from there. There is only one short bench, with room for two people. At Garden Corner there are three long benches. It is a good place to sit and draw the flower beds, but a strong wind comes along the open side. Under the Market Roof, the low wall keeps most of the wind out. The light is fine for drawing objects on the table, but you cannot see the clock from there. I would use the roof for a paper test before asking people to draw outside."
+      "title": "Mara’s note to the class",
+      "text": "Hello, everyone!\n\nOur next drawing class is on Saturday at ten o’clock, and this time we are going to draw outside. We’re meeting in Hill Park, at the wooden gate near the lake. There are two gates, so be careful. The big metal one is on the other side of the park, and it’s a twenty-minute walk from there!\n\nWe’ll start with the old trees by the water. Choose one that you like and look at it for five minutes before you pick up a pencil. It sounds boring, but it helps. After that, we’ll draw the boats. The small ones are easier, so begin with those.\n\nThe weather forecast says it will be dry but very windy. Last year the wind took three drawings into the lake! So please wear a warm jacket, and don’t bring loose paper. A drawing book is much better. If you don’t have one, look at the notice in our classroom. You can borrow some things from the school.\n\nWe’ll finish at twelve with hot tea.\n\nMara"
     },
     {
-      "title": "Saturday route and equipment notice",
-      "text": "For Saturday’s sketching class, enter the square at the West Gate. Follow the wide, level path past the drinking fountain. Garden Corner is on the left. For the Market Roof, keep going past Garden Corner and turn right at the blue sign. There are steps at the East Gate. You can pick up boards and clips at the table under the Market Roof between 9:40 and 10:00. Use the flat rubber weights on the table to hold down loose paper indoors or under the roof. Leave stones on the ground. If you draw away from the table, use clips to hold your paper on your board. Return the boards and clips to the same table by 11:15."
+      "title": "Things you can borrow",
+      "text": "ART SCHOOL: THINGS YOU CAN BORROW\n\nYou can borrow these things for a class outside. Please ask at the office before Friday at 6 p.m.\n\nDrawing books: We have small ones and large ones. The large ones are heavy, so take a small one if you are walking to the park.\n\nWooden boards: Put your paper on a board when you draw. Each board has two clips. On a windy day, use four. You can find extra ones in the red tin.\n\nFolding chairs: There are only six. The green ones are for people who can’t sit on the ground or stand for a long time.\n\nPencils: Take as many as you need, but we don’t have any coloured ones at the moment.\n\nPlease write your name and phone number on the list. Bring everything back by Monday evening. If something is wet, dry it before you return it. If you lose or break something, just tell us. We won’t be angry, but we need to buy a new one for the next class."
     }
   ],
   "recordings": [
     {
-      "title": "Lena’s voice message",
-      "text": "Hi Mara, it’s Lena. I’m walking to class from Bridge Street. I’ll reach the West Gate at about 9:55. My bag is heavy today, so I’d like to put it down as soon as I get there. I’ve got my own board and two pencils, but I left my clips at home. Can I borrow two? I can come a little earlier next week, but today I need to leave the square at 10:45 to meet my sister. I’d love to draw the clock before I go. If there’s time for only one drawing, I’ll do the clock and save the flowers for next week."
+      "title": "Lena calls the art school",
+      "text": "Tim: Art School, good afternoon.\nLena: Hi, it’s Lena from the Saturday class. I’d like to borrow some things for the park.\nTim: Sure. What do you need?\nLena: A drawing book, please.\nTim: A small one or a large one?\nLena: I’m coming by bus, and then I have to walk, so a small one, please. Oh, and are there any chairs?\nTim: We have two left. A blue one and a green one.\nLena: I hurt my knee last week, so I can’t sit on the ground.\nTim: Then take the green one. It’s higher, and it’s easier to get up from.\nLena: Great. Can I get them tomorrow?\nTim: Tomorrow’s Friday. We’re open until six.\nLena: I finish work at half past five. I’ll run!\nTim: Don’t run with that knee! I’ll leave them at the front desk with your name on them. Someone is there until eight.\nLena: Oh, thank you! That’s very kind. Should I bring my own pencils?\nTim: Only if you want coloured ones. We have lots of grey ones."
     },
     {
-      "title": "Mara’s welcome announcement",
-      "text": "Good morning, everyone. We’re starting under the Market Roof at ten today. I know I said Garden Corner yesterday, but the wind is stronger now. First, clip a sheet to your board and see if the paper stays flat when you lift the board. After the test, we’ll go to the Lime Tree at 10:15 to draw the clock. Please leave the two places on the short bench for people who need to sit. If you’re happy to stand, stand beside the tree and keep the path clear. We’ll go to Garden Corner at 10:35. You’ll have ten minutes there to draw the flowers."
+      "title": "Karim talks about the class",
+      "text": "So, how was the drawing class? Well, it was a very funny morning. First, I went to the wrong gate. I waited at the big metal one for ten minutes, and nobody came. Then I remembered Mara’s note, and I had to run around the lake!\n\nWhen I arrived, everybody was looking at the trees. I chose a really old one with a big hole in it. I started to draw, and then the wind came. My hat flew into the water. A man in a boat, one of the small ones, caught it and threw it back to me. Everybody laughed, and Mara said, “Draw that!” So I did. I drew the man, the boat and my wet hat.\n\nIt isn’t a perfect picture. The boat is too big, and the man has three arms, I think. But it’s my favourite one. Mara put it on the classroom wall. Next week we’re drawing inside, and this time I know which door to use."
     }
   ],
   "reading": [
     {
-      "prompt": "In “Mara’s three-spot notebook”, how many people can sit on the bench at the Lime Tree?",
+      "prompt": "Read “Mara’s note to the class”. What is different about this class?",
       "options": [
-        "One",
-        "Two",
-        "Three",
-        "Four"
-      ],
-      "answer": 1,
-      "explanation": "Mara says the Lime Tree has one short bench with room for two people."
-    },
-    {
-      "prompt": "In “Mara’s three-spot notebook”, what makes Garden Corner a good place for a seated drawing of the flower beds?",
-      "options": [
-        "There is a table for drawing small objects.",
-        "The tree gives shade across the whole area.",
-        "The low wall keeps most of the wind out.",
-        "There are three long benches."
-      ],
-      "answer": 3,
-      "explanation": "Mara mentions three long benches and says people can sit there to draw the flower beds."
-    },
-    {
-      "prompt": "What is the main purpose of “Mara’s three-spot notebook”?",
-      "options": [
-        "To compare what works well at three drawing spots",
-        "To tell learners when to collect drawing equipment",
-        "To explain how to make a sketch of the clock",
-        "To give walking directions between the three spots"
+        "It is outside.",
+        "It is in the evening.",
+        "It has a new teacher.",
+        "It is longer than usual."
       ],
       "answer": 0,
-      "explanation": "Mara compares shade, seats, wind and what people can see from different places."
+      "explanation": "Mara writes, “this time we are going to draw outside.”"
     },
     {
-      "prompt": "According to “Saturday route and equipment notice”, what should you do after you pass Garden Corner on the way to the Market Roof?",
+      "prompt": "Where should the students meet?",
       "options": [
-        "Go through the East Gate.",
-        "Turn left at the next bench.",
-        "Turn right at the blue sign.",
-        "Stop beside the drinking fountain."
-      ],
-      "answer": 2,
-      "explanation": "The notice says to keep going past Garden Corner and turn right at the blue sign."
-    },
-    {
-      "prompt": "According to “Saturday route and equipment notice”, which plan follows both the pickup and return times for borrowed boards and clips?",
-      "options": [
-        "Pick them up at 9:30 and return them at 11:00.",
-        "Pick them up at 9:50 and return them at 11:10.",
-        "Pick them up at 10:05 and return them at 11:10.",
-        "Pick them up at 9:55 and return them at 11:20."
-      ],
-      "answer": 1,
-      "explanation": "Pickup runs from 9:40 to 10:00, and the return deadline is 11:15."
-    },
-    {
-      "prompt": "According to “Saturday route and equipment notice”, what should you use to hold paper on your board when you draw away from the table?",
-      "options": [
-        "Flat rubber weights",
-        "Small stones",
-        "A spare board",
-        "Clips"
+        "In the classroom at ten o’clock",
+        "Next to the old trees and boats",
+        "At the metal gate near the lake",
+        "At the wooden gate near the lake"
       ],
       "answer": 3,
-      "explanation": "The notice says to clip paper to your board when you draw away from the table."
+      "explanation": "They meet at the wooden gate near the lake. The metal one is on the other side of the park."
+    },
+    {
+      "prompt": "What should students do before they start to draw a tree?",
+      "options": [
+        "Look at it for a while",
+        "Take a photo of it",
+        "Drink some hot tea",
+        "Draw a small boat"
+      ],
+      "answer": 0,
+      "explanation": "Mara asks them to look at the tree for five minutes first."
+    },
+    {
+      "prompt": "Why does Mara write about three drawings in the lake?",
+      "options": [
+        "To explain why the class finishes early",
+        "To show why loose paper is a bad idea",
+        "To invite people to an art show",
+        "To say that drawing water is difficult"
+      ],
+      "answer": 1,
+      "explanation": "The wind took the drawings last year. That is why she says not to bring loose paper."
+    },
+    {
+      "prompt": "Read “Things you can borrow”. When is the last time to ask for things for Saturday?",
+      "options": [
+        "Saturday before 10 a.m.",
+        "Friday before 6 p.m.",
+        "Monday in the evening",
+        "Friday after 6 p.m."
+      ],
+      "answer": 1,
+      "explanation": "The notice says to ask at the office before Friday at 6 p.m."
+    },
+    {
+      "prompt": "Use both texts. How many clips should a student use on a board on Saturday?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Six"
+      ],
+      "answer": 2,
+      "explanation": "Mara says it will be very windy. The notice says to use four clips on a windy day."
+    },
+    {
+      "prompt": "Use both texts. Dina has no drawing book, and she is walking to the park. What is the best thing to borrow?",
+      "options": [
+        "Some loose paper",
+        "A large drawing book",
+        "A folding chair",
+        "A small drawing book"
+      ],
+      "answer": 3,
+      "explanation": "Mara wants a drawing book, not loose paper. The notice says to take a small one if you are walking."
+    },
+    {
+      "prompt": "What does the notice say about lost things?",
+      "options": [
+        "Buy a new one yourself.",
+        "Write it in your drawing book.",
+        "Tell the school about it.",
+        "Pay for them on Monday."
+      ],
+      "answer": 2,
+      "explanation": "The notice says, “If you lose or break something, just tell us.”"
     }
   ],
   "listening": [
     {
-      "prompt": "In “Lena’s voice message”, when does Lena expect to reach the West Gate?",
+      "prompt": "Listen to “Lena calls the art school”. Why does Lena choose a small drawing book?",
       "options": [
-        "At about 9:45",
-        "At about 9:50",
-        "At about 9:55",
-        "At about 10:05"
+        "She draws small pictures.",
+        "It costs less money.",
+        "She has to walk with it.",
+        "The large ones are gone."
       ],
       "answer": 2,
-      "explanation": "Lena says she is walking from Bridge Street and will reach the West Gate at about 9:55."
+      "explanation": "Lena takes a bus and then walks, so she wants a small one."
     },
     {
-      "prompt": "In “Lena’s voice message”, which items does Lena ask to borrow?",
+      "prompt": "Why is the green chair better for Lena?",
       "options": [
-        "Two clips",
-        "Two pencils",
-        "A board",
-        "A bag"
-      ],
-      "answer": 0,
-      "explanation": "Lena says she left her clips at home and asks if she can borrow two."
-    },
-    {
-      "prompt": "In “Lena’s voice message”, what does Lena plan to do if she has time for only one drawing?",
-      "options": [
-        "Draw the flowers today and the clock next week.",
-        "Draw both subjects on the same sheet today.",
-        "Save both drawings for next week.",
-        "Draw the clock today and the flowers next week."
-      ],
-      "answer": 3,
-      "explanation": "Lena says she will draw the clock and save the flowers for next week if time is short."
-    },
-    {
-      "prompt": "Why does Mara mention yesterday’s plan in “Mara’s welcome announcement”?",
-      "options": [
-        "To explain why the class will finish earlier today",
-        "To explain why the class is starting in a different place",
-        "To remind people where they left their boards yesterday",
-        "To explain why the flower drawing has been cancelled"
+        "It is the last one they have.",
+        "It is easier for her knee.",
+        "It is lighter than the blue one.",
+        "It is her favourite colour."
       ],
       "answer": 1,
-      "explanation": "Mara named Garden Corner yesterday, but today’s stronger wind makes her start under the Market Roof."
+      "explanation": "Her knee hurts. The green chair is higher, so it is easier to get up."
     },
     {
-      "prompt": "In “Mara’s welcome announcement”, what do learners do just before going to the Lime Tree?",
+      "prompt": "What is the problem with Friday?",
       "options": [
-        "Draw the flowers for ten minutes.",
-        "Find a seat on the short bench.",
-        "Lift their boards to check that the clipped paper stays flat.",
-        "Put their pencils away for the next activity."
+        "Tim doesn’t work on Friday.",
+        "Lena finishes work late.",
+        "The front desk is closed.",
+        "There are no buses after six."
       ],
-      "answer": 2,
-      "explanation": "Mara tells learners to lift their boards during the paper test before they go to the Lime Tree."
+      "answer": 1,
+      "explanation": "The office is open until six, and Lena finishes at half past five."
     },
     {
-      "prompt": "In “Mara’s welcome announcement”, what should someone do at the Lime Tree if they are happy to stand?",
+      "prompt": "How does Tim help her?",
       "options": [
-        "Stand beside the tree and leave the path clear.",
-        "Sit on the short bench until someone needs it.",
-        "Stand on the path in front of the bench.",
-        "Walk ahead to Garden Corner and wait there."
+        "He brings the things to the park.",
+        "He gives the things to Mara.",
+        "He opens the office at eight.",
+        "He leaves the things at the front desk."
+      ],
+      "answer": 3,
+      "explanation": "Tim says he will leave them at the front desk, and someone is there until eight."
+    },
+    {
+      "prompt": "Listen to “Karim talks about the class”. Why was Karim late?",
+      "options": [
+        "He missed his bus.",
+        "He stopped to draw a tree.",
+        "He looked for his hat.",
+        "He waited in the wrong place."
+      ],
+      "answer": 3,
+      "explanation": "He waited at the metal gate for ten minutes, but the class was at the other one."
+    },
+    {
+      "prompt": "What happened to Karim’s hat?",
+      "options": [
+        "It flew into the lake.",
+        "A friend sat on it.",
+        "It broke in the wind.",
+        "He left it on a tree."
       ],
       "answer": 0,
-      "explanation": "Mara tells people who can stand to stand beside the tree and keep the path clear."
+      "explanation": "He says, “My hat flew into the water.”"
+    },
+    {
+      "prompt": "What did Mara want Karim to draw?",
+      "options": [
+        "The students at the lake",
+        "The big metal gate",
+        "The man, the boat and the hat",
+        "The oldest tree in the park"
+      ],
+      "answer": 2,
+      "explanation": "Mara said, “Draw that!” Karim drew the man, the boat and his wet hat."
+    },
+    {
+      "prompt": "How does Karim feel about his picture?",
+      "options": [
+        "He likes it, but it has mistakes.",
+        "He wants to draw it again.",
+        "He hates it because it is bad.",
+        "He thinks that it is perfect."
+      ],
+      "answer": 0,
+      "explanation": "It isn’t perfect, but he says it is his favourite one."
     }
   ],
   "grammar": {
-    "focus": "Using one and ones to avoid repeating the names of things",
-    "explanation": "Use one in place of a singular countable noun, such as board, bench or spot. Use ones in place of a plural countable noun, such as boards, benches or spots. First name the thing so the reader or listener knows what you mean. Say a small one when you want any small board. Say the small one when you mean a particular board. Use which one to ask someone to choose a single item and which ones to ask about several items. If you talk about boards and clips together, name the item again when the choice is unclear. Reread the examples and underline the noun each one or ones replaces.",
+    "focus": "One and ones",
+    "explanation": "We often use one or ones when we don’t want to say the same word again.\n\nOne thing: one. “I need a chair. Is there one in the office?”\nTwo or more things: ones. “These pencils are old. Do you have any new ones?”\n\nAfter a word like big, red or new, we need a or the: “a small one”, “the green one”, “the large ones”.\n\nWe can ask: “Which one do you want?” “Which ones do you like?”\n\nWe don’t use one or ones for things we can’t count, such as water, bread or paper: “I don’t like cold tea. I like hot tea.”",
     "examples": [
       {
-        "before": "There is a long bench and a short bench. Use the short bench.",
-        "after": "There is a long bench and a short bench. Use the short one.",
-        "why": "One replaces bench. The word short tells us which bench to use."
+        "before": "I need a drawing book. Do you have small?",
+        "after": "I need a drawing book. Do you have a small one?",
+        "why": "After small we need one, and before it we need a."
       },
       {
-        "before": "We have large clips and small clips. Take the small clips.",
-        "after": "We have large clips and small clips. Take the small ones.",
-        "why": "Ones replaces clips. The word small tells us which clips to take."
+        "before": "The blue chairs are old. The green one are new.",
+        "after": "The blue chairs are old. The green ones are new.",
+        "why": "We are talking about two or more chairs, so we say ones."
       },
       {
-        "before": "I need a board. Is there a board by the door?",
-        "after": "I need a board. Is there one by the door?",
-        "why": "One replaces a board here. Any board by the door will do."
+        "before": "This pencil is too short. I want long one.",
+        "after": "This pencil is too short. I want a long one.",
+        "why": "With one thing we say a long one."
       },
       {
-        "before": "Some paths have steps. Which paths are level?",
-        "after": "Some paths have steps. Which ones are level?",
-        "why": "Ones replaces paths. The question asks about more than one possible path."
+        "before": "I don’t want cold water. I want a hot one.",
+        "after": "I don’t want cold water. I want hot water.",
+        "why": "We can’t count water, so we don’t use one."
       }
     ],
     "questions": [
       {
-        "prompt": "You want a particular bench. Complete the reply. “There is a bench in the sun and a bench in the shade.” “Let’s sit on ___ in the shade.”",
+        "prompt": "“There are two gates. We’re meeting at the wooden one.” What does “one” mean?",
         "options": [
-          "the ones",
-          "one bench ones",
-          "the one",
-          "a ones"
+          "wood",
+          "meeting",
+          "park",
+          "gate"
         ],
-        "answer": 2,
-        "explanation": "The one replaces the bench and identifies the particular bench in the shade."
+        "answer": 3,
+        "explanation": "One is used in place of the word gate."
       },
       {
-        "prompt": "Ask for any spare pencil without repeating pencil. “I dropped my pencil. Has anyone got ___?”",
+        "prompt": "“I don’t have a jacket. I need to buy ___.”",
         "options": [
-          "one",
-          "the ones",
           "a one",
-          "ones"
-        ],
-        "answer": 0,
-        "explanation": "One alone means a pencil here, and any spare pencil is fine."
-      },
-      {
-        "prompt": "Mara needs both flat weights. Which reply clearly offers them to her? “There are two flat weights and two round weights.”",
-        "options": [
-          "You can have the round ones.",
-          "You can have the flat one.",
-          "You can have a round one.",
-          "You can have the flat ones."
-        ],
-        "answer": 3,
-        "explanation": "The flat ones refers to both weights with the shape Mara needs."
-      },
-      {
-        "prompt": "Ask Lena to choose a single drawing spot from two. Avoid repeating spot. “We can use the shady spot or the sheltered spot. ___ do you prefer?”",
-        "options": [
-          "Which ones",
-          "Which one",
-          "Which one spot",
-          "Which a one"
-        ],
-        "answer": 1,
-        "explanation": "Which one asks Lena to pick a single spot from the two she knows about."
-      },
-      {
-        "prompt": "Two of six boards are ready. Ask which two without repeating boards. “Two boards are ready for the next group. ___ are ready?”",
-        "options": [
-          "Which ones",
-          "Which one",
-          "Which one board",
-          "Which a one"
-        ],
-        "answer": 0,
-        "explanation": "Which ones asks the listener to identify the two boards that are ready."
-      },
-      {
-        "prompt": "There are everyday pencils and two pencils for dark lines. Which instruction asks for both pencils for dark lines without repeating pencils?",
-        "options": [
-          "Bring a pencil for dark lines.",
-          "Bring the one for dark lines.",
-          "Bring the ones for dark lines.",
-          "Bring the everyday ones."
+          "ones",
+          "one",
+          "it one"
         ],
         "answer": 2,
-        "explanation": "The ones refers to the two pencils used for making dark lines."
+        "explanation": "He needs one jacket. There is no other word before it, so there is no a."
       },
       {
-        "prompt": "Read the note. “Large boards and large clips are on the table. Bring the large ones to the tree.” You mean only the clips. Which edit makes that clear?",
+        "prompt": "“These shoes are too small. Do you have any bigger ___?”",
         "options": [
-          "Bring the large one to the tree.",
-          "Bring the large clips to the tree.",
-          "Bring the ones on the table to the tree.",
-          "Bring a large one to the tree."
+          "them",
+          "ones",
+          "one",
+          "shoe"
         ],
         "answer": 1,
-        "explanation": "Both boards and clips are large, so naming the clips makes the instruction clear."
+        "explanation": "Shoes are two or more things, so we say ones."
       },
       {
-        "prompt": "Any small board will do. Complete the reply without repeating board. “There are several large boards and several small boards. Can I take ___?”",
+        "prompt": "“Which cake would you like?” “___, please.”",
         "options": [
-          "the large ones",
-          "the small ones",
-          "a large one",
-          "a small one"
+          "The chocolate ones",
+          "The chocolate one",
+          "One chocolate the",
+          "Chocolate one"
+        ],
+        "answer": 1,
+        "explanation": "One cake, and we know which cakes: the chocolate one."
+      },
+      {
+        "prompt": "“I like the red bag, but the blue ___ is cheaper.”",
+        "options": [
+          "bags",
+          "ones",
+          "it",
+          "one"
         ],
         "answer": 3,
-        "explanation": "A small one asks for any single small board from the group."
+        "explanation": "There is one blue bag, and the verb is is."
+      },
+      {
+        "prompt": "Which sentence is right?",
+        "options": [
+          "My old phone was slow, but this new one is fast.",
+          "My old phone was slow, but this new ones is fast.",
+          "My old phone was slow, but this new is fast.",
+          "My old phone was slow, but this new it is fast."
+        ],
+        "answer": 0,
+        "explanation": "One phone: this new one."
+      },
+      {
+        "prompt": "“Can I have a clean glass? ___ is dirty.”",
+        "options": [
+          "This ones",
+          "These one",
+          "This one",
+          "This it"
+        ],
+        "answer": 2,
+        "explanation": "One glass, near you: this one."
+      },
+      {
+        "prompt": "When can’t we use one?",
+        "options": [
+          "“I don’t like brown bread. I like ___.”",
+          "“I don’t need this book. I need ___.”",
+          "“I don’t like this hat. I like ___.”",
+          "“I don’t want this chair. I want ___.”"
+        ],
+        "answer": 0,
+        "explanation": "We can’t count bread, so we say white bread, not a white one."
+      },
+      {
+        "prompt": "“___ boots are yours?” “The black ones.”",
+        "options": [
+          "Which",
+          "What one",
+          "Which one",
+          "Who"
+        ],
+        "answer": 0,
+        "explanation": "Boots are two or more. We say which boots or which ones."
+      },
+      {
+        "prompt": "“We saw three films last week. The first ___ was funny, but the other ___ were sad.”",
+        "options": [
+          "ones / ones",
+          "one / one",
+          "ones / one",
+          "one / ones"
+        ],
+        "answer": 3,
+        "explanation": "The first film is one film. The other two are ones."
       }
     ],
-    "transfer": "Make a four-line loan desk conversation for a learner who needs one board and two clips. Offer large and small boards, then offer long and short clips. Write the learner’s choices using one and ones. Read both parts aloud. Underline the word each one or ones replaces and check that your choices are clear."
+    "transfer": "Look at your clothes, bags or pens. Choose a type of thing that you have two or more of. Write four sentences to compare them: “The old one is ___, but the new one is ___.” “The black ones are ___.” Then write a short talk in a shop with two questions: “Which one ___?” and “Do you have any ___ ones?”"
   },
   "vocabulary": [
     {
-      "word": "shade",
-      "meaning": "a place where direct sunlight does not reach",
-      "example": "We ate lunch in the shade of a tree.",
-      "pair": "sit in the shade"
-    },
-    {
-      "word": "bench",
-      "meaning": "a long seat for two or more people",
-      "example": "We waited on a bench outside the shop.",
-      "pair": "a park bench"
-    },
-    {
-      "word": "shelter",
-      "meaning": "protection from wind, rain or sun",
-      "example": "We found shelter under the bridge when it began to rain.",
-      "pair": "take shelter"
-    },
-    {
-      "word": "level path",
-      "meaning": "a walking route with no slope or steps",
-      "example": "The level path beside the river was easy to walk along.",
-      "pair": "follow the level path"
-    },
-    {
-      "word": "clip",
-      "meaning": "a small object that holds things together",
-      "example": "I used a clip to hold the three receipts together.",
-      "pair": "a metal clip"
-    },
-    {
-      "word": "weight",
-      "meaning": "a heavy object used to keep something in place",
-      "example": "I put a weight on the tablecloth so it would stay in place.",
-      "pair": "a rubber weight"
-    },
-    {
-      "word": "loose",
-      "meaning": "free to move because nothing is holding it in place",
-      "example": "A loose page fell out of my notebook.",
-      "pair": "a loose sheet"
-    },
-    {
-      "word": "keep clear",
-      "meaning": "leave an area open so people can use it",
-      "example": "Keep the doorway clear so we can carry the chairs inside.",
-      "pair": "keep the entrance clear"
-    },
-    {
-      "word": "pick up",
-      "meaning": "go to a place and collect something",
-      "example": "I’ll pick up my keys from the front desk after lunch.",
-      "pair": "pick up a parcel"
-    },
-    {
-      "word": "pass",
-      "meaning": "go by a place and continue past it",
-      "example": "You’ll pass a bakery on your way to the station.",
-      "pair": "pass the entrance"
-    },
-    {
       "word": "borrow",
-      "meaning": "use something for a short time and give it back",
-      "example": "Can I borrow your ruler to draw this line?",
+      "meaning": "take something, use it and give it back later",
+      "example": "Can I borrow your bike for an hour?",
       "pair": "borrow a book"
     },
     {
-      "word": "sketch",
-      "meaning": "a quick drawing with few details",
-      "example": "I made a sketch of my kitchen before I moved the table.",
-      "pair": "make a quick sketch"
+      "word": "weather forecast",
+      "meaning": "news about the weather for the next days",
+      "example": "The weather forecast says it will snow.",
+      "pair": "check the weather forecast"
+    },
+    {
+      "word": "windy",
+      "meaning": "with a lot of wind",
+      "example": "It’s too windy to play badminton.",
+      "pair": "a windy day"
+    },
+    {
+      "word": "gate",
+      "meaning": "a door in a garden wall or a park",
+      "example": "Please close the gate. The dog can get out.",
+      "pair": "the school gate"
+    },
+    {
+      "word": "wooden",
+      "meaning": "made of wood",
+      "example": "My grandfather made this wooden box.",
+      "pair": "a wooden table"
+    },
+    {
+      "word": "loose",
+      "meaning": "not fixed; it can move or fall",
+      "example": "One button on my coat is loose.",
+      "pair": "loose paper"
+    },
+    {
+      "word": "clip",
+      "meaning": "a small thing that holds papers together",
+      "example": "Put a clip on these pages.",
+      "pair": "a paper clip"
+    },
+    {
+      "word": "heavy",
+      "meaning": "difficult to lift or carry",
+      "example": "This suitcase is very heavy.",
+      "pair": "a heavy bag"
+    },
+    {
+      "word": "boring",
+      "meaning": "not interesting",
+      "example": "The film was boring, so we left.",
+      "pair": "a boring lesson"
+    },
+    {
+      "word": "return",
+      "meaning": "give back or bring back",
+      "example": "I have to return these books today.",
+      "pair": "return it on Monday"
+    },
+    {
+      "word": "choose",
+      "meaning": "decide which one you want",
+      "example": "Choose a card and don’t show me.",
+      "pair": "choose a seat"
+    },
+    {
+      "word": "angry",
+      "meaning": "feeling bad because someone did something wrong",
+      "example": "My sister was angry because I was late.",
+      "pair": "angry with me"
     }
   ],
   "speaking": {
-    "audience": "Lena, a learner walking to the square with her own board",
-    "first": "Lena reaches the West Gate around 9:55 and needs to leave at 10:45. Her bag is heavy. She has a board and pencils and needs two clips. If there is time for only one drawing, she wants to draw the clock. Mara starts the paper test under the Market Roof at 10:00. The group draws the clock at the Lime Tree at 10:15 and the flowers at Garden Corner at 10:35. Make short notes for Lena’s needs and put the three activities in order. Use the equipment notice for the route. Draft a small cue card with the route, clips and clock time. Record a short reply that guides Lena from the West Gate and helps her get ready before the 10:00 start. Tell her that loose clips and clips in pairs are on the table. Use ones to tell her to take the clips in pairs.",
-    "change": "Rain starts at 9:50. The clip box moves to a chair beside the blue sign from 9:55 until 10:05. The two types of clips are still in the box. The class starts under the Market Roof at 10:05, and the clock drawing still starts at 10:15.",
-    "second": "Cross out the old clip pickup point and class start time on your cue card. Make a new recording with three short connected parts covering the walk, the stop for clips and what happens next. Keep Lena’s gate, her own board and the clock time. Play back both takes and check that the new pickup point is easy to hear.",
+    "audience": "Dina, a new student in the drawing class",
+    "first": "Dina calls you. She missed Mara’s note, and she has nothing for the class. Tell her where and when to meet, and warn her about the two gates. Tell her what she can borrow and which one is best for her. Use one or ones three times. Speak for about 40 seconds.",
+    "change": "The weather forecast changes. Now it says heavy rain on Saturday morning. Mara moves the class to the classroom, and the students will draw a bowl of fruit. They still need drawing books, but they don’t need chairs or clips.",
+    "second": "Leave Dina a voice message. Tell her what is different, what is the same and what she should bring now. Give a reason. Finish with something friendly, because she was looking forward to the park.",
     "checklist": [
-      "I started at the West Gate and named the fountain, Garden Corner and the blue sign in order.",
-      "I told Lena to bring her own board and pick up two clips.",
-      "In my second take I named the chair by the blue sign and gave its pickup window.",
-      "I gave the updated 10:05 class start and the 10:15 clock drawing as different events.",
-      "I said clips before using ones and made the choice clear."
+      "I tell Dina which gate is the right one.",
+      "I use one or ones, and I don’t repeat the same word many times.",
+      "In the second message, I say the new place first.",
+      "I say what Dina doesn’t need now.",
+      "I sound friendly."
     ]
   },
   "writing": {
-    "audience": "Saturday sketching group members who need a message they can read before leaving home",
-    "first": "Read Mara’s notebook for the best use of each spot. Reread the equipment notice and sort its details into route, pickup, use and return. Sort the vocabulary cards into places and route details, supplies, and actions. Write a short direction with pass and an equipment rule with clip. Use your notes to draft a 50–90-word message with a subject line, the level route to the Market Roof, the pickup window, the 10:00 paper test and the return time. Explain where people use clips and where they use weights.",
-    "change": "The wind gets stronger, so the 10:35 flower drawing moves from Garden Corner to the Market Roof. The table has two chairs and four rubber weights. Anyone who needs to sit can bring a folding stool. People who will stand must bring a board and two clips to the roof. Mara brings flowers to the roof for the group to draw.",
-    "second": "Revise your 50–90-word message so readers can see where to go at 10:35 and what to bring if they need a seat or plan to stand. Keep the West Gate route, pickup window, 10:00 paper test and return deadline. Read your first draft and revision side by side. Check that Garden Corner appears only as a point on the walking route in the revised message.",
+    "audience": "Friends who are going out with you",
+    "first": "Plan a day outside with two or three friends: a walk, a picnic, football or taking photos. Write a message. Say where and when you will meet, what the weather will be like and what each person should bring. Mara’s note can help you. Write 60 to 80 words.",
+    "change": "One friend answers: “It sounds great, but I don’t have a warm jacket, and I can’t carry heavy things because my arm hurts. Also, is there a café if it rains?”",
+    "second": "Write back to your friend. Offer something you have two of: “I have two jackets. You can take the ___ one.” Give your friend an easy job. Answer the question about rain. Write 60 to 80 words.",
     "checklist": [
-      "I included a subject line and kept the message body within 50–90 words.",
-      "My revised message gives the 10:35 activity and places it under the Market Roof.",
-      "I distinguish a folding stool for someone who needs a seat from a board and two clips for someone who stands.",
-      "I kept the level route, pickup window, paper test time and return deadline.",
-      "I said to use clips on boards and weights for loose sheets on the table."
+      "My first message says where, when and what to bring.",
+      "I write about the weather with will or going to.",
+      "I answer both problems and the question.",
+      "I use one or ones two times.",
+      "I check my spelling and big letters."
     ]
   },
   "immersion": {
-    "role": "Class helper planning equipment in a separate version of the field class",
-    "goal": "Make a supply plan and a short set of directions so eight learners can draw at 10:50. Decide who sits at the roof table, who can stand, and how each person can keep a sheet of paper flat.",
+    "role": "You help Mara. Two groups are coming on Saturday, so she takes one, and you take the other.",
+    "goal": "Decide what to take to the park for your five students, and tell them what to do.",
     "constraints": [
-      "Four learners are in the leaf group and four are in the square group. Two people in each group need to sit.",
-      "In the first plan, all four leaf group learners sit at the Market Roof table. The four square group learners use boards at Garden Corner, with two sitting on a bench and two standing.",
-      "Everyone has a pencil and a sheet of paper. There are six boards and eight clips to share. A learner drawing away from the table needs one board and two clips.",
-      "The Market Roof has one table, four chairs, room for four people at the table and six flat rubber weights. A sheet on the table needs one weight and no board.",
-      "Standing learners can use the open space beside the roof table if they keep the path clear. All borrowed equipment is due back at the roof table by 11:15."
+      "The office gives you three small drawing books, two large ones, five boards, twenty clips and two chairs (one green and one blue).",
+      "Lena’s knee hurts. Olim is coming by car. Dina, Karim and Sara are walking.",
+      "It will be very windy, so every board needs four clips.",
+      "You can carry only one heavy bag. Olim has space in his car."
     ],
-    "change": "At 10:45 rain closes Garden Corner, so the square group must move under the Market Roof for its 10:50 drawing. The four chairs and table places must now serve both groups. Give seats to the four learners who need them. The two groups can still draw different things. The leaf group has leaves on the table, and the square group can draw the blue sign, which they can see from under the roof.",
+    "change": "On Saturday at nine o’clock, Olim calls. His car doesn’t start, so he is coming by bus. He can carry only one thing. The students can’t all have a board now.",
     "deliverables": [
-      "Make a first supply plan with one row for each group. List the spot, how many people sit or stand, and the number of boards, clips and weights each group needs.",
-      "Make a revised plan with four rows, covering the seated and standing learners in each group. Give each row a place, a drawing subject and exact counts of chairs, boards, clips and weights. Add a line with the spare supplies.",
-      "Write a 50–90-word instruction card for both groups. Give the 10:50 start, where each group should sit or stand, what each person should take and where and when to return it.",
-      "Read your card aloud once. Record a second take after checking it against the four rows. Name two choices, such as the chairs near the leaves and the chairs facing the sign, and use one or ones once to refer to a choice you have named."
+      "A list: each student and the things for him or her",
+      "A message to Olim on Friday about what to carry in his car",
+      "A new plan for Saturday morning after Olim’s call",
+      "A welcome talk of five or six sentences at the gate"
     ],
     "checklist": [
-      "My revised plan gives two seats to each group and places all eight learners under the Market Roof.",
-      "Four learners use one weight each at the table, and four learners standing away from it use one board and two clips each.",
-      "My revised plan leaves two spare boards, two spare weights and zero spare clips.",
-      "My instructions keep the path clear and tell each group what to draw.",
-      "My card gives 10:50 as the start time and 11:15 as the deadline to return the equipment to the roof table.",
-      "A listener can tell which item or items I mean when I say one or ones."
+      "Lena has the green chair in both plans.",
+      "I count the clips: every board I take has four.",
+      "In the new plan, people share boards or use drawing books.",
+      "I explain one hard choice and say why.",
+      "I use one and ones in my message or talk."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Look at the two titles. What will each text tell you? Read quickly and check. Step 2. Read Mara’s note again. In the first box, write the day, the time, the place and one warning. Step 3. Read the notice. Write three things you can borrow and one rule. Step 4. Some questions need both texts. Answer them, and write in the second box which sentence from each text helped you. Step 5. Find four examples of one or ones. What word is behind each one? Step 6. In the last box, write 50 words to a friend who has seen neither text: what is the plan, and what does your friend need?",
+    "listening": "Step 1. Listen to Lena’s call without the text. What does she want? Is Tim helpful? Step 2. Listen again and write in the first box: the thing, the problem, the answer. Step 3. Listen to Karim. Put these in order: hat, wrong gate, boat, tree. Step 4. Answer the questions. Step 5. Choose fifteen seconds of Karim’s story. Write what you hear in the second box, and then check the text. Step 6. Tell Karim’s story to someone in one minute. In the last box, write the five words you need to remember it.",
+    "grammar": "Step 1. Read the rule and the four corrections. Cover the right sentences. Can you correct them yourself? Step 2. Do the questions. In the first box, write the full word behind one or ones for three questions. Step 3. Do the task about your own things in the second box. Step 4. Add one sentence about water, bread or money. Why can’t you use one there? Step 5. In the last box, write your shop talk with no mistakes. Read it aloud and act both people.",
+    "vocabulary": "Step 1. Read the words and say what you think they mean. Write the difficult ones in the first box. Step 2. Open the cards and compare. Step 3. In the second box, write six new sentences about a day outside. Step 4. Read the notice again. Where can you use four of the words? Step 5. In the last box, write a message to a friend who borrowed something from you two months ago! Use six words and be polite. Step 6. Close the cards. Say the opposites: heavy, boring, fixed, borrow.",
+    "speaking": "Step 1. What does Dina need to know first? In the first box, put four points in order. Step 2. Speak for about 40 seconds and record it. Step 3. Listen. How many times do you say book or gate? Can one help? Write two changes in the second box. Step 4. Open the new situation. Cross out the things that are not true now. Record the new message. Step 5. In the last box, write how your second message is better. Give one example.",
+    "writing": "Step 1. In the first box, plan: place, time, weather, things to bring. Give each friend one job. Step 2. Write the message in the second box. Step 3. Read it as a friend. Is there anything you still want to ask? Step 4. Open the new situation. Find two problems and one question. Write your answer in the last box. Step 5. Underline one and ones. Check that the reader can see which thing you mean. Change one sentence and write why.",
+    "immersion": "Step 1. Read about the five students. In the first box, write what each person can carry and what each person needs. Step 2. Think of two ways to move everything. Which one is easier? Step 3. Write your list and your message to Olim in the second box. Step 4. Open the new situation. What stays at the school now? Who shares? Step 5. In the last box, write the new plan and your welcome talk. Say the talk aloud. Would the students know what to do?"
   }
 }

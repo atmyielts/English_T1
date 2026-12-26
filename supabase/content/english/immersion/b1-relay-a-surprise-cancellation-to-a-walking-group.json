@@ -1,144 +1,245 @@
 {
   "item": {
     "slug": "b1-relay-a-surprise-cancellation-to-a-walking-group",
-    "title": "Relay a surprise cancellation to a walking group",
+    "title": "The man who walks slowly",
     "level": "B1",
     "mission_type": "travel",
-    "context_text": "You are helping a group of six organise a guided walk. One member is already on the bus.",
-    "objective_text": "Keep the group together and share an accessible alternative with clear next steps.",
+    "context_text": "You organise a walking group that meets every Sunday. Mr Brandt is seventy-four, and he walks more slowly than the others. Last Sunday the group came back an hour late, and one person missed the last bus. On Monday morning there are a lot of messages on your phone.",
+    "objective_text": "Answer a difficult question honestly, find a plan that works for everybody and keep a private message private.",
     "target_vocabulary": [
-      "forecast",
-      "route",
-      "cover",
-      "café",
-      "postpone"
+      "pace",
+      "to hold somebody up",
+      "to miss",
+      "to complain",
+      "to turn back",
+      "private",
+      "to stand up for somebody"
     ],
     "success_conditions": [
-      "Keep the group together and share an accessible alternative with clear next steps.",
-      "State the replacement meeting",
-      "Address step-free access",
-      "Clarify tomorrow’s status"
-    ]
+      "Understand what each person in the group wants",
+      "Be honest with Mr Brandt and make him welcome",
+      "Suggest a change to the walks",
+      "Tell Ken your decision without passing on a private message"
+    ],
+    "cultural_note": "If somebody asks, “Am I a problem?”, a quick “No, of course not!” sounds kind, but it isn’t always believed. It’s better to name the real problem, make it smaller, and then say clearly that you want the person to stay."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the walk notice",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Normal start: bridge gate at eleven. If the river path closes, meet at the town museum. Admission there is free with the walk ticket. The museum has a lift.",
-      "estimated_minutes": 4,
+      "title": "Read the group chat",
+      "instructions": "Three people have written since Sunday evening. Read quickly to see who is annoyed. Then read again: what does each person really need?",
+      "estimated_minutes": 3,
+      "prompt_text": "ZARA\nGot home at half past ten last night. My mother had to come and get me, because I’d missed the last bus. I’m not angry with anyone. But I can’t do that again, she’s got work at six.\n\nKEN\nLet’s be honest about the reason. We waited nine times. I counted. The walk should take three hours, and it took four. I love this group, but I come here to walk, not to stand around. Maybe there should be a rule about speed?\n\nLUCY\nA rule about speed? Listen to yourself, Ken! Last week it was his knee. Next year it might be mine. And who showed us the owl? Who knew the name of every bird we heard? I’d have walked straight past all of it.\n\nKEN\nI like him too, Lucy. I’m only saying what the others are thinking. If nobody says it, people will just stop coming, and then there won’t be a group at all.\n\nZARA\nPlease don’t fight. Could we start earlier, maybe? Then I’d get my bus.",
       "questions": [
         {
-          "prompt": "Where does a normal walk start?",
+          "prompt": "Why was Sunday evening a real problem for Zara?",
           "options": [
-            "The museum",
-            "The bus stop",
-            "The bridge gate"
+            "She had to walk home alone in the dark",
+            "Somebody else had to help her get home",
+            "She was too tired to go to work at six"
           ],
-          "answer_index": 2,
-          "explanation": "The normal meeting point is the bridge gate."
+          "answer_index": 1,
+          "explanation": "She missed the last bus, so her mother had to come and get her, although her mother starts work at six."
         },
         {
-          "prompt": "How can a walker enter the museum for free?",
+          "prompt": "What is Ken afraid of?",
           "options": [
-            "Show a bus ticket",
-            "Arrive after eleven",
-            "Show the walk ticket"
+            "The group could fall apart over it",
+            "Mr Brandt could hurt his knee even more",
+            "Lucy could decide to leave the group"
+          ],
+          "answer_index": 0,
+          "explanation": "“If nobody says it, people will just stop coming, and then there won’t be a group at all.”"
+        },
+        {
+          "prompt": "What does Lucy mean when she says, “Next year it might be mine”?",
+          "options": [
+            "She has got a problem with her knee",
+            "She would like to organise the walks",
+            "Anybody in the group could become slow one day"
           ],
           "answer_index": 2,
-          "explanation": "The walk ticket covers museum admission."
+          "explanation": "She is telling Ken that a rule against slow walkers could be used against any of them later."
+        },
+        {
+          "prompt": "Whose message contains a suggestion that doesn’t shut anybody out?",
+          "options": [
+            "Ken’s",
+            "Zara’s",
+            "Lucy’s"
+          ],
+          "answer_index": 1,
+          "explanation": "Zara suggests an earlier start. Ken wants a rule about speed, and Lucy doesn’t suggest anything."
         }
       ]
     },
     {
-      "kind": "listen",
-      "title": "Hear the tour guide",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "The river path is closed this morning. The guide can meet people at the museum at eleven thirty. We won't know about tomorrow’s walk until the river is checked at nine. Keep your ticket today.",
-      "estimated_minutes": 4,
+      "kind": "read",
+      "title": "Read a private message",
+      "instructions": "This message came only to you, not to the group. How does Mr Brandt feel, and what does he ask you to do?",
+      "estimated_minutes": 3,
+      "prompt_text": "Good morning,\n\nI don’t read the group chat, because the letters are too small for me. But I have eyes. I saw how Ken looked at his watch yesterday, and I saw that girl running for the bus.\n\nI’ve walked on these hills since I was a boy. After my wife died, I didn’t go out for a whole winter. Your group got me out of the house again, and on Sundays I’m a happy man from the moment I put on my boots.\n\nBut I don’t want to be the stone in everybody’s shoe. So please tell me the truth, as you would tell your own grandfather: should I stop coming?\n\nWhatever you decide, I won’t be offended. Only please don’t tell the others that I asked.\n\nYours,\nWalter Brandt",
       "questions": [
         {
-          "prompt": "When will the group meet the guide today?",
+          "prompt": "How did Mr Brandt find out that there was a problem?",
           "options": [
-            "Eleven thirty",
-            "Nine",
-            "Eleven"
+            "He read about it in the chat",
+            "Ken spoke to him after the walk",
+            "He noticed it himself during the walk"
+          ],
+          "answer_index": 2,
+          "explanation": "“I don’t read the group chat … But I have eyes.” He saw Ken’s watch and Zara running."
+        },
+        {
+          "prompt": "What does he mean by “the stone in everybody’s shoe”?",
+          "options": [
+            "A small thing that spoils the walk for all",
+            "A person who knows the hills better than the others",
+            "Something you bring home from every walk"
           ],
           "answer_index": 0,
-          "explanation": "The guide gives a delayed time at the museum."
+          "explanation": "A stone in your shoe hurts a little with every step. He is afraid that he does this to the group."
         },
         {
-          "prompt": "What is still unknown?",
+          "prompt": "What must you not do?",
           "options": [
-            "Whether tomorrow’s walk will go ahead",
-            "Whether the museum is open today",
-            "Whether tickets should be kept"
+            "Tell him what you really think",
+            "Let the others know about his question",
+            "Answer him before next Sunday"
           ],
-          "answer_index": 0,
-          "explanation": "The path will be reassessed at nine tomorrow."
-        }
-      ]
-    },
-    {
-      "kind": "speak",
-      "title": "Call the member already travelling",
-      "prompt_text": "The walker says their bus stops by the bridge, and they are worried about missing the new group.",
-      "instructions": "Correct the place and time and reassure them with one useful ticket detail.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 5,
-      "min_words": 25,
-      "model_answer": "Please get off in town and go to the museum instead of the bridge gate. We meet the guide at eleven thirty. Your walk ticket gets you in for free.",
-      "points": [
-        {
-          "label": "Give new venue",
-          "any": [
-            "museum"
-          ]
-        },
-        {
-          "label": "Give new time",
-          "any": [
-            "eleven thirty",
-            "11:30"
-          ]
-        },
-        {
-          "label": "Clarify ticket use",
-          "any": [
-            "walk ticket gets you in",
-            "walk ticket for free"
-          ]
+          "answer_index": 1,
+          "explanation": "“Only please don’t tell the others that I asked.”"
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Post the group message",
-      "prompt_text": "One member uses stairs with difficulty. Another asks whether to wait for tomorrow instead.",
-      "instructions": "Give the confirmed plan for today and tell the group what remains uncertain for tomorrow. Include useful details without guessing at the path condition.",
-      "goal": "Keep the group together and share an accessible alternative with clear next steps.",
-      "estimated_minutes": 12,
+      "title": "Answer Mr Brandt",
+      "instructions": "He has asked for the truth. Tell him whether you want him to come. Be open about what went wrong on Sunday, and suggest something that would make it easier: another starting time, a shorter way for some people, or an idea of your own.",
+      "prompt_text": "Mr Brandt: Well? Don’t be too polite with me!",
+      "estimated_minutes": 6,
       "min_words": 45,
-      "model_answer": "Today's river walk is cancelled because the path is closed. Meet at the town museum at eleven thirty. The museum has a lift and accepts your walk ticket for free admission. Please keep the ticket. Tomorrow’s walk is still uncertain until the river is checked at nine, so wait for the next update.",
+      "goal": "Mr Brandt knows that he is wanted, and that the problem has a practical solution.",
+      "model_answer": "Dear Mr Brandt, no, please don’t stop! We want you to stay. You asked for the truth, so here it is: on Sunday we were an hour late, and Zara missed her bus. But that was my fault, because I planned a walk that was too long. From now on we’ll start an hour earlier, and there’ll be a shorter path for anyone who wants it. Will you show us the owl again?",
       "points": [
         {
-          "label": "State the replacement meeting",
+          "label": "Be open about what went wrong",
           "any": [
-            "town museum"
+            "late",
+            "bus",
+            "slow*",
+            "wait*",
+            "too long",
+            "an hour",
+            "missed",
+            "speed",
+            "pace",
+            "longer",
+            "annoyed",
+            "problem",
+            "complain*"
           ]
         },
         {
-          "label": "Address step-free access",
+          "label": "Suggest a practical change",
           "any": [
-            "has a lift",
-            "there is a lift"
+            "earlier",
+            "start",
+            "short*",
+            "two groups",
+            "two routes",
+            "path",
+            "slower group",
+            "break*",
+            "every two weeks",
+            "half way",
+            "halfway",
+            "easier",
+            "meet at",
+            "lift",
+            "drive",
+            "route",
+            "i’ll walk with",
+            "walk with you",
+            "in front",
+            "lead",
+            "i will walk with"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Talk to Ken",
+      "instructions": "Ken calls you. Tell him what you have decided about the walks and about Mr Brandt. Take his worry seriously: he wants to walk fast, and people have to catch their bus. Don’t tell him about the private message.",
+      "prompt_text": "Ken: Look, I don’t want to be the bad guy. But somebody has to talk to the old man, don’t you think?",
+      "estimated_minutes": 3,
+      "min_words": 25,
+      "goal": "Ken accepts the plan, and he doesn’t find out what Mr Brandt wrote to you.",
+      "model_answer": "You’re not the bad guy, Ken. You’re right about the bus. But Mr Brandt stays in the group, that’s clear for me. We’ll start an hour earlier, and at the bridge the fast walkers can take the longer path. Then nobody has to wait, and we all meet at the bus stop.",
+      "points": [
+        {
+          "label": "Say that Mr Brandt stays",
+          "any": [
+            "stay*",
+            "brandt",
+            "he can",
+            "he will",
+            "he’ll",
+            "he’s part",
+            "he is part",
+            "won’t ask him",
+            "not going to",
+            "everybody is welcome",
+            "everyone is welcome",
+            "with us",
+            "he belongs",
+            "keep him",
+            "not send",
+            "he comes",
+            "he should",
+            "will not ask him"
           ]
         },
         {
-          "label": "Clarify tomorrow’s status",
+          "label": "Explain what will change",
           "any": [
-            "still uncertain",
-            "wait for the next update"
+            "earlier",
+            "start",
+            "short*",
+            "long*",
+            "two groups",
+            "split",
+            "fast*",
+            "path",
+            "route",
+            "break*",
+            "meet",
+            "lead",
+            "leave at",
+            "set off",
+            "go ahead",
+            "walk ahead",
+            "at eight",
+            "at nine",
+            "at seven",
+            "next sunday",
+            "from now on",
+            "quick ones",
+            "change"
+          ]
+        },
+        {
+          "label": "Show that nobody will miss the bus or wait",
+          "any": [
+            "bus",
+            "wait*",
+            "on time",
+            "time",
+            "in time",
+            "home",
+            "speed",
+            "your own pace"
           ]
         }
       ]

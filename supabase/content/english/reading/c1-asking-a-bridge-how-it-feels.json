@@ -1,0 +1,136 @@
+{
+  "item": {
+    "slug": "c1-asking-a-bridge-how-it-feels",
+    "title": "Asking a Bridge How It Feels",
+    "level": "C1",
+    "summary": "An engineer who inspects old bridges talks about cracks, paperwork and the value of being bored.",
+    "content_markdown": "*Teresa Almagro has spent twenty-six years hanging underneath bridges. She is a structural inspector, and on the morning we met she had already been up to her waist in a river. (She is also an invented character, though the work she describes is real.)*\n\n**What are you actually looking for down there?**\n\nChange. People imagine that I’m looking for cracks, and I do look at cracks, but nearly every old bridge has some. A crack that has been the same length since 1985 is practically a member of the family. A crack that was nine centimetres last spring and is eleven now is a conversation we need to have. The difficulty is that you can’t see change. You can only see today, and then you need somebody’s honest account of last spring.\n\n**So the paperwork matters as much as the climbing.**\n\nIt matters more, and it’s the part nobody wants to photograph. I have opened files where the last inspector wrote “some rust, acceptable”. How much is some? Where? Acceptable to whom? I’d rather have a bad drawing with a coin in it for scale. When I train people, I make them describe a stain to someone who’s standing with his back to it, and he has to draw it. They hate that. After a day or two they stop writing “some”.\n\n**You’re known for tapping things.**\n\n(*Laughs*) I have a hammer, yes. Sound concrete rings. If the surface has started to come away from what’s beneath, you get a dull note, like knocking on a cupboard. There are instruments that do the same job with radar, and I use them, and they’re very good. But an instrument answers the question you’ve set it. When I walk along tapping, I also smell damp where there shouldn’t be any, or I notice that the pigeons have moved. I once found a blocked drain because of pigeons. I wouldn’t put that in a textbook.\n\n**Nowadays sensors can be fixed to a bridge permanently. Will they replace you?**\n\nThey have replaced part of me, and good riddance to it. A sensor doesn’t get cold and it doesn’t skip a day. On a large bridge I’d fight to have them. My worry is about what happens on the four hundred small ones that nobody will ever buy sensors for, once the people who hold the budget have got used to seeing a graph. A bridge without a graph begins to look like a bridge without a problem.\n\n**Have you ever closed one?**\n\nTwice. The first time I was thirty-one. It was a little road bridge, two lanes, the only quick way to a school and a cheese factory. I’d found that one of the supports had been losing its footing; the river had been taking the ground out from under it. From above it looked perfect. They had painted it that summer. I telephoned at ten in the morning and said it must be shut by noon, and for about a week I was the most unpopular person in the valley. A man came to my hotel to tell me that he’d driven over that bridge for forty years.\n\n**What did you say to him?**\n\nThat I believed him. It’s a perfectly good argument, you see. It’s just an argument about the bridge he drove over, and I was talking about the one that was there on Tuesday.\n\n**And were you right? Did they find that it would have fallen?**\n\nEveryone asks that, and I understand why. I don’t know. They put new foundations under it. It’s fine; I drove over it last month. If you do this work properly, you spend your life preventing things, and you never get to meet them. You have to be able to live without the photograph of the collapse. Some of my colleagues can’t, and they begin to exaggerate. Then the next time they say “noon”, somebody says “let’s wait until Friday”.\n\n**What do you look for in a young inspector?**\n\nSomebody who can be bored without becoming careless. Ninety-five days out of a hundred, nothing has changed. The whole job is to arrive at the ninety-sixth in the same state of mind.",
+    "category": "Work",
+    "theme": "inspecting old bridges",
+    "tone": "sand",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "interview",
+      "word_count": 696
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What does Almagro regard as the heart of her job?",
+        "options": [
+          "Finding cracks that earlier inspectors have failed to notice",
+          "Persuading the authorities to spend more money on old bridges",
+          "Comparing what she sees with a reliable record of the past",
+          "Using her experience to predict when a bridge is going to fall"
+        ],
+        "answer_index": 2,
+        "explanation": "She looks for change, which can be judged only with “somebody’s honest account of last spring”."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does she have trainees describe a stain to someone who cannot see it?",
+        "options": [
+          "To teach them to be exact in what they write down",
+          "To show them how easily two people can disagree",
+          "To find out which of them are able to draw well",
+          "To prepare them for working in places without light"
+        ],
+        "answer_index": 0,
+        "explanation": "The exercise makes vague words useless: “After a day or two they stop writing ‘some’.”"
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What point does the example of the pigeons make?",
+        "options": [
+          "Animals usually leave a bridge shortly before it becomes unsafe.",
+          "Textbooks should give more space to the experience of inspectors.",
+          "Instruments are unreliable in places where birds have built nests.",
+          "Being there in person may reveal things nobody thought to measure."
+        ],
+        "answer_index": 3,
+        "explanation": "An instrument “answers the question you’ve set it”, whereas she notices things she was not looking for."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What worries her about permanent sensors?",
+        "options": [
+          "They may break down without anyone being aware of it.",
+          "Bridges without them may be assumed to be in good order.",
+          "They cost more than the inspections that they replace.",
+          "Young inspectors may never learn to use a hammer."
+        ],
+        "answer_index": 1,
+        "explanation": "Once people are used to graphs, “a bridge without a graph begins to look like a bridge without a problem”."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is her answer to the man who had used the bridge for forty years?",
+        "options": [
+          "His memory of the bridge was less accurate than he believed.",
+          "He had been lucky that it had not fallen while he was on it.",
+          "Past safety did not show that the bridge was safe that day.",
+          "He should have reported the damage a long time before."
+        ],
+        "answer_index": 2,
+        "explanation": "She accepts his experience but says it concerns “the bridge he drove over”, not “the one that was there on Tuesday”."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does she mean by “the photograph of the collapse”?",
+        "options": [
+          "Proof that a warning had been necessary",
+          "A record kept for the training of inspectors",
+          "Evidence that somebody else had been careless",
+          "A picture that newspapers would like to print"
+        ],
+        "answer_index": 0,
+        "explanation": "When a danger has been prevented, nobody can show what would have happened. Inspectors have to do without that proof."
+      },
+      {
+        "id": "q7",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does she think it is harmful for inspectors to exaggerate?",
+        "options": [
+          "They frighten people who use the bridges every day.",
+          "They spend money that is needed for other bridges.",
+          "They stop being able to judge the danger for themselves.",
+          "They will not be believed when a danger is urgent."
+        ],
+        "answer_index": 3,
+        "explanation": "After an exaggeration, the next urgent warning is met with “let’s wait until Friday”."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "Almagro would be glad to have sensors on a large bridge.",
+        "answer": "true",
+        "explanation": "She says that on a large bridge she would “fight to have them”.",
+        "variant": "yes_no"
+      },
+      {
+        "id": "q9",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The second bridge that she closed was later taken down.",
+        "answer": "not_given",
+        "explanation": "She says she has closed two, but describes only the first."
+      }
+    ]
+  },
+  "children": []
+}

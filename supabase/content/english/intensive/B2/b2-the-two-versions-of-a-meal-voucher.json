@@ -1,8 +1,8 @@
 {
   "slug": "b2-the-two-versions-of-a-meal-voucher",
-  "title": "The Two Versions of a Meal Voucher",
+  "title": "One Lunch, Two Vouchers",
   "level": "B2",
-  "summary": "Design a small pilot that measures access as well as completed transactions.",
+  "summary": "A centre offered the same lunch in two ways: eighty people got a code by email, and sixty got a paper card. Now somebody has counted the meals and wants to know which way is better. Do the numbers really tell us that?",
   "documents": [
     {
       "title": "Centre memo after the pilot",
@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. What do the counts leave out?",
+      "prompt": "What do the pilot’s numbers leave out?",
       "options": [
         "Attempts that did not result in a meal",
         "Digital codes that were sent",
@@ -36,7 +36,7 @@
       "explanation": "The counts are for recorded uses, not unsuccessful attempts."
     },
     {
-      "prompt": "1. Why did the paper list sometimes take longer to check?",
+      "prompt": "At Hill Café, why did the paper list sometimes take longer to check?",
       "options": [
         "A first name appeared more than once.",
         "The scanner was in a drawer.",
@@ -47,18 +47,18 @@
       "explanation": "The manager reported this issue with repeated first names."
     },
     {
-      "prompt": "1. What would the manager need to learn before choosing?",
+      "prompt": "What does the memo say should be considered before choosing a format?",
       "options": [
         "Whether the pilot recorded any completed meals",
-        "How to make the formats cost the same",
-        "How staff and visitors manage each format in less convenient conditions",
+        "How to bring the costs of the two formats closer together",
+        "How each format works when visitors have problems",
         "Which format was first offered at Hill Café"
       ],
       "answer": 2,
       "explanation": "The final paragraph raises questions about access and simultaneous arrivals."
     },
     {
-      "prompt": "2. Why do different distribution routes matter?",
+      "prompt": "Why does it matter that the two forms were offered through different routes?",
       "options": [
         "The two groups could differ in habits beyond voucher format.",
         "It explains why all users opened email at the café.",
@@ -69,23 +69,23 @@
       "explanation": "How people contact the centre is a possible additional difference."
     },
     {
-      "prompt": "2. When is a reason recorded?",
+      "prompt": "In the coordinator’s plan, when do staff record a reason?",
       "options": [
         "At the start of any normal sale",
-        "After an interrupted transaction and after the customer leaves",
-        "When the customer picks a format",
+        "After the customer leaves, if a sale was restarted",
+        "As soon as a customer chooses one of the formats at a session",
         "Only when the main scanner is replaced"
       ],
       "answer": 1,
       "explanation": "Staff flag an interruption and choose a reason after the guest leaves."
     },
     {
-      "prompt": "2. What makes the fallback applicable?",
+      "prompt": "When can a visitor show the printed booking reference instead?",
       "options": [
-        "An already-used code",
-        "A digital code that cannot be displayed",
-        "A request for a second meal",
-        "A paper list with missing names"
+        "When a code has already been used",
+        "When a digital code will not load",
+        "When a visitor asks for a second meal",
+        "When the paper list has missing names"
       ],
       "answer": 1,
       "explanation": "Its purpose is to handle a code that will not load."
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. Why was the scanner in a drawer?",
+      "prompt": "At the weekend café, why was the scanner in a drawer?",
       "options": [
         "It had stopped working.",
         "Only the coordinator could use it.",
@@ -104,10 +104,10 @@
       "explanation": "The worker identifies the route for carrying drinks as the constraint."
     },
     {
-      "prompt": "1. What can we conclude about the man who left?",
+      "prompt": "What can we conclude about the man who left?",
       "options": [
         "He left after a voucher was rejected.",
-        "He had already redeemed his voucher.",
+        "He had a voucher but did not want to wait for the scanner.",
         "His reason and whether he had a voucher are unknown.",
         "His digital code was later accepted."
       ],
@@ -115,7 +115,7 @@
       "explanation": "The till worker saw him leave but does not know his situation."
     },
     {
-      "prompt": "1. What would staff need at the end table?",
+      "prompt": "What would staff need at the end table?",
       "options": [
         "A sign to prevent confusion about where to queue",
         "A second receipt for every sale",
@@ -126,18 +126,18 @@
       "explanation": "The sign would help prevent people forming two lines unexpectedly."
     },
     {
-      "prompt": "2. Why keep paper according to Mina?",
+      "prompt": "Why does Mina want to keep the paper cards?",
       "options": [
-        "It avoids evening checks.",
-        "It can be collected for somebody else.",
-        "A paper list can verify digital uses.",
-        "All café staff prefer it."
+        "They make the evening checks shorter.",
+        "People can collect them for somebody else.",
+        "They can be used to check digital codes.",
+        "All the café staff prefer them to email codes."
       ],
       "answer": 1,
       "explanation": "She describes people collecting cards for family members."
     },
     {
-      "prompt": "2. What risk does she raise?",
+      "prompt": "What problem with the shared reference does Mina mention?",
       "options": [
         "A reference may have been used at a different café.",
         "A worker might issue the wrong café name.",
@@ -148,9 +148,9 @@
       "explanation": "Mina asks how they would identify prior use elsewhere."
     },
     {
-      "prompt": "2. Which change do they agree to test?",
+      "prompt": "Which change do Mina and Colin agree to test?",
       "options": [
-        "All cafés move to paper immediately.",
+        "All the cafés use one shared reference and stop using paper.",
         "One café tries shared references while retaining paper.",
         "Email codes are removed at the morning session.",
         "Two cafés test picking up new scanners."
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Concession and contrast",
-    "explanation": "Although introduces a concession before or after a main claim. Whereas contrasts two facts. While can also set facts beside each other, and can introduce an -ing phrase when both actions belong to the same subject. Avoid adding but after an although clause.",
+    "focus": "Two facts side by side: although, whereas, while",
+    "explanation": "“Although the scanner was slow, it worked.” The first fact makes us expect something bad, but the second is a surprise.\n“The cards were slow, whereas the phones were quick.” We compare two different things. Neither of them is a surprise.\n\nWhile can do the same as whereas: “The cards were slow, while the phones were quick.” It can also mean at the same time: “She talked while scanning the codes.”\n\nAfter although and whereas, use a subject and a verb.\n\nUsual mistake: although and but together: “Although it was slow, but it worked.” Use only one of them. In Russian you can say хотя …, но. In English you can’t.",
     "examples": [
       {
         "before": "Although the scanner worked, but it took time.",
         "after": "Although the scanner worked, it took time.",
-        "why": "Although already connects the concession to its main clause."
+        "why": "Although already joins the two parts, so we take out but."
       },
       {
         "before": "The list was slow whereas it, codes closed fast.",
         "after": "The paper check took longer, whereas the code record was ready at closing.",
-        "why": "Whereas links two complete claims."
+        "why": "After whereas we need a complete part with a subject and a verb: the code record was ready."
       },
       {
         "before": "While codes were used. Attempts were not counted.",
         "after": "While codes were used, attempts were not counted.",
-        "why": "Keep the concession joined to the contrasting finding."
+        "why": "The part with while can’t stand alone here. A comma joins it to the main part."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "Because of"
         ],
         "answer": 1,
-        "explanation": "Although introduces a finite clause."
+        "explanation": "The café logged each meal is a full sentence part with a verb, so we need although. Despite needs a noun."
       },
       {
         "prompt": "Paper cards arrive in person, _____ digital codes are sent by email.",
@@ -200,10 +200,10 @@
           "whereas"
         ],
         "answer": 3,
-        "explanation": "Whereas contrasts delivery routes."
+        "explanation": "Whereas puts two different facts side by side."
       },
       {
-        "prompt": "Which sentence is standard?",
+        "prompt": "Which sentence is correct?",
         "options": [
           "Although the reference can be printed, but staff must check it.",
           "Although the reference can be printed, staff must check it.",
@@ -211,7 +211,7 @@
           "The reference although can be printed, staff must check it."
         ],
         "answer": 1,
-        "explanation": "Only the first uses one suitable connector."
+        "explanation": "Although joins the two parts on its own. We don’t add but, and despite can’t come before a subject and a verb."
       },
       {
         "prompt": "Staff handled the till _____ checking codes.",
@@ -222,10 +222,10 @@
           "because of"
         ],
         "answer": 1,
-        "explanation": "While introduces the simultaneous -ing action."
+        "explanation": "The two actions happened at the same time: while checking."
       },
       {
-        "prompt": "Which sentence qualifies a result?",
+        "prompt": "The costs were nearly the same, but that doesn’t answer the question about access. Which sentence says this?",
         "options": [
           "Because costs were similar, access was equal.",
           "Staff checked access because all results were equal.",
@@ -233,7 +233,7 @@
           "As costs were low, nobody left the queue."
         ],
         "answer": 2,
-        "explanation": "The concession separates observed cost from an unknown."
+        "explanation": "Although accepts the first fact, and the second part shows what we still don’t know."
       },
       {
         "prompt": "_____ both formats use one reference, the sheets stay separate for now.",
@@ -244,7 +244,7 @@
           "Yet of"
         ],
         "answer": 2,
-        "explanation": "The opening introduces a full clause."
+        "explanation": "Both formats use one reference is a full sentence part, so we need although."
       },
       {
         "prompt": "The list was quick on Tuesday, _____ Saturday took longer.",
@@ -255,10 +255,10 @@
           "before that"
         ],
         "answer": 0,
-        "explanation": "The connector contrasts two days."
+        "explanation": "Whereas compares the two days."
       },
       {
-        "prompt": "Which sentence keeps the evidence and its limit distinct?",
+        "prompt": "The till accepted the code. But some people had left the queue, and nobody knows why. Which sentence is fair?",
         "options": [
           "The till accepted the code because nobody left.",
           "The till accepted the code, so everyone was served.",
@@ -266,10 +266,10 @@
           "Although everyone was served, the code was rejected."
         ],
         "answer": 2,
-        "explanation": "The first keeps the recorded sale and the unknown outcome separate."
+        "explanation": "It gives the fact about the till, and although adds what we don’t know."
       }
     ],
-    "transfer": "Make four claims from the sources. Mark two contrasts and two concessions. Check that no concession quietly turns an unknown cause into a known one."
+    "transfer": "Compare two ways of paying or two ways of going to work. Write two sentences with whereas and two with although. Then check: in the sentences with although, is the second fact really a surprise?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "Till staff and the coordinator",
     "first": "Give a two-minute briefing using one observed interruption, one unknown and one possible fix. Include a line a worker can say to a customer.",
     "change": "The café can contact the centre by phone before noon only.",
-    "second": "Redo the briefing with a time limit on the fallback. Say exactly what the worker should offer outside that window.",
+    "second": "Redo the briefing with a time limit on the fallback. Say exactly what the worker should offer outside that window. Then play both people at the till: the worker and a hungry customer. Record it and check two things: is the time limit clear, and does the worker stay friendly?",
     "checklist": [
       "Observation and assumption stay distinct",
       "Uses one concession and one contrast",

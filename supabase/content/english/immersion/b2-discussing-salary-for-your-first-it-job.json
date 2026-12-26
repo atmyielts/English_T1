@@ -37,19 +37,19 @@
         {
           "prompt": "What happens at the end of the probation period?",
           "options": [
-            "The contract ends automatically",
             "The salary is reviewed",
+            "The contract ends automatically",
             "The remote days are removed"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Probation period: three months, after which your salary will be reviewed.\""
         },
         {
           "prompt": "Which benefit could help Sardor's career development?",
           "options": [
-            "Health insurance",
+            "The private health insurance",
             "The learning budget",
-            "The start date"
+            "The two remote days"
           ],
           "answer_index": 1,
           "explanation": "\"A learning budget for courses and conferences\" supports professional development."
@@ -57,11 +57,11 @@
         {
           "prompt": "What is the deadline for his decision?",
           "options": [
-            "Five working days",
-            "Three months",
-            "1 March"
+            "The day he starts work, 1 March",
+            "The end of the three-month probation",
+            "Five working days from the offer"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "\"Please let us know your decision within five working days.\""
         }
       ],
@@ -82,31 +82,31 @@
         {
           "prompt": "According to Jamshid, how flexible is the base salary?",
           "options": [
-            "Not at all",
             "A little, but not a lot",
-            "Completely flexible"
+            "Not flexible at all for junior staff",
+            "Completely flexible if you insist"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"They can usually move a little, but not a lot.\""
         },
         {
           "prompt": "What did Jamshid get written into his contract?",
           "options": [
+            "A higher starting salary than other juniors",
             "A raise after a good three-month review",
-            "Four remote days a week",
-            "A higher starting salary"
+            "Payment for a professional certification"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"My salary would go up after three months if my review went well, and they agreed.\""
         },
         {
           "prompt": "What does he warn against?",
           "options": [
             "Asking about the learning budget",
-            "Sounding as if you are giving an ultimatum",
-            "Replying too slowly"
+            "Replying too slowly",
+            "Sounding as if you are giving an ultimatum"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"Just don't make it sound like an ultimatum.\""
         }
       ],
@@ -127,7 +127,7 @@
       "goal": "Make a polite, reasoned counter-proposal while showing commitment.",
       "points": [
         {
-          "label": "thank them and show enthusiasm",
+          "label": "thank her for the offer",
           "any": [
             "thank*",
             "delighted",
@@ -135,7 +135,12 @@
             "pleased",
             "keen",
             "look forward",
-            "happy to"
+            "happy to",
+            "grateful",
+            "glad",
+            "happy",
+            "honoured",
+            "kind offer"
           ]
         },
         {
@@ -147,7 +152,16 @@
             "slightly higher",
             "reconsider",
             "was wondering",
-            "possible to"
+            "possible to",
+            "room for",
+            "negotia*",
+            "higher",
+            "base pay",
+            "increase",
+            "raise",
+            "the pay",
+            "figure",
+            "possible"
           ]
         },
         {
@@ -160,7 +174,15 @@
             "project*",
             "skills",
             "market",
-            "course"
+            "course",
+            "because of",
+            "studied",
+            "worked",
+            "built",
+            "internship",
+            "cost of living",
+            "two years",
+            "other offer*"
           ]
         },
         {
@@ -173,7 +195,13 @@
             "contract",
             "alternatively",
             "learning budget",
-            "certification"
+            "certification",
+            "after three months",
+            "after six months",
+            "bonus",
+            "written",
+            "instead",
+            "if not"
           ]
         }
       ],
@@ -183,7 +211,7 @@
     {
       "title": "Negotiate on the call",
       "instructions": "Nilufar calls you. She says the base salary can only go up slightly. Respond: accept or discuss the small increase, ask for the review to be written in the contract, and confirm the next step.",
-      "prompt_text": "Nilufar: Thanks for your email, Sardor. I've spoken to the team lead. We can raise the base salary a little, but not to the level you mentioned. How do you feel about that?",
+      "prompt_text": "Nilufar: Thanks for your email, Sardor. I've spoken to the team lead. We can raise the base salary a little, but there isn’t much room. How do you feel about that?",
       "estimated_minutes": 4,
       "target_skill_key": "speaking.task_completion",
       "kind": "speak",
@@ -192,18 +220,6 @@
       "goal": "Reach a fair agreement politely and confirm the next step.",
       "points": [
         {
-          "label": "respond positively to the increase",
-          "any": [
-            "thank*",
-            "appreciate",
-            "that's fair",
-            "sounds good",
-            "i understand",
-            "that works",
-            "happy with"
-          ]
-        },
-        {
           "label": "ask for the review in the contract",
           "any": [
             "review",
@@ -211,7 +227,14 @@
             "in writing",
             "contract",
             "written",
-            "three months"
+            "three months",
+            "after three months",
+            "after the probation",
+            "after six months",
+            "look at it again",
+            "paper",
+            "document",
+            "written down"
           ]
         },
         {
@@ -224,7 +247,24 @@
             "next step",
             "look forward",
             "new offer",
-            "revised"
+            "revised",
+            "when will",
+            "when can",
+            "by friday",
+            "this week",
+            "on monday",
+            "tomorrow",
+            "start on",
+            "email me",
+            "will you",
+            "get the",
+            "shall i",
+            "new version",
+            "wait for",
+            "let me know",
+            "what happens next",
+            "by email",
+            "get back"
           ]
         }
       ],

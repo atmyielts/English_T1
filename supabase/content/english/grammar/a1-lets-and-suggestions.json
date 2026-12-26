@@ -1,0 +1,196 @@
+{
+  "item": {
+    "slug": "a1-lets-and-suggestions",
+    "title": "Let's go! Making suggestions",
+    "level": "A1",
+    "focus_area": "making-suggestions",
+    "explanation_text": "Use let's when you want to do something together with another person. Let's is short for let us. Put the basic verb after it: “Let's go home.” “Let's order a pizza.” For the negative, put not after let's: “Let's not wait.”\n\nYou can also ask. “Shall we go home?” and “Why don't we go home?” mean almost the same as let's, but they are softer, because the other person can easily say no. “Why don't we…?” is not a real question about a reason. After how about, use -ing: “How about going home?”\n\nGood answers are “Good idea!”, “Yes, let's” and “Sorry, I can't.”\n\nDo not use let's to tell another person what to do. The speaker is always in the group. For help only from the other person, say “Can you…?”\n\nIn Russian, you say давай and often a basic verb, and in Uzbek one ending does the job (boraylik). English needs two parts, let's and the verb, with no to between them. “Let's to go” is a very common mistake.",
+    "contrast_text": "“Let's open the window” means you and I decide together. “Open the window, please” asks only you to do it.",
+    "common_error_pattern": "Adding to or -ing after let's (“Let's to go”, “Let's going”). Russian давай often stands next to a basic verb, and learners translate that verb as to go. In English, let's takes the verb alone: “Let's go.”",
+    "tags": [
+      "A1",
+      "let's",
+      "suggestions",
+      "shall we"
+    ],
+    "examples": [
+      {
+        "bad": "Let's to play tennis.",
+        "good": "Let's play tennis."
+      },
+      {
+        "bad": "Let's going by bus.",
+        "good": "Let's go by bus."
+      },
+      {
+        "bad": "Let's don't sit here.",
+        "good": "Let's not sit here."
+      },
+      {
+        "bad": "Why we don't call Anna?",
+        "good": "Why don't we call Anna?"
+      }
+    ],
+    "status": "published",
+    "sort_order": 490
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Dinner time",
+      "instructions": "Choose the right form.",
+      "prompt_text": "I'm hungry. Let's ___ a pizza. (order / to order)",
+      "accepted_answers": [
+        "order"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Rain outside",
+      "instructions": "Choose the right words.",
+      "prompt_text": "It's raining. Let's ___ out now. (not go / don't go)",
+      "accepted_answers": [
+        "not go"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Dad's birthday",
+      "instructions": "Choose the right word.",
+      "prompt_text": "It's Dad's birthday tomorrow. ___ make him a cake. (Let / Let's)",
+      "accepted_answers": [
+        "Let's"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Where to meet",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Shall ___ meet at the metro station? (we / us)",
+      "accepted_answers": [
+        "we"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The last bus",
+      "instructions": "Choose the right word.",
+      "prompt_text": "Why ___ we take a taxi? The last bus is gone. (not / don't)",
+      "accepted_answers": [
+        "don't"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Free evening",
+      "instructions": "Write the right form of the verb in brackets.",
+      "prompt_text": "How about ___ a film tonight? (watch)",
+      "accepted_answers": [
+        "watching"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Nice weather",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "Let's to walk to the river.",
+      "accepted_answers": [
+        "Let's walk to the river."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A big match",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "Let's watching the match at my house.",
+      "accepted_answers": [
+        "Let's watch the match at my house."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "We need help",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Why we don't ask the teacher?",
+      "accepted_answers": [
+        "Why don't we ask the teacher?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "How to travel",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "by / go / let's / train",
+      "accepted_answers": [
+        "Let's go by train."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Saving money",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "don't / we / why / share / a taxi / to the airport",
+      "accepted_answers": [
+        "Why don't we share a taxi to the airport?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A place to study",
+      "instructions": "Make a suggestion with Let's.",
+      "prompt_text": "I want to study in the library with you.",
+      "accepted_answers": [
+        "Let's study in the library.",
+        "Let's study in the library together.",
+        "Let's study together in the library."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A cold table",
+      "instructions": "You think this is a bad idea. Make a negative suggestion with Let's.",
+      "prompt_text": "(sit / near the door)",
+      "accepted_answers": [
+        "Let's not sit near the door."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Bored friends",
+      "instructions": "Make a suggestion. Start with Why and use we.",
+      "prompt_text": "Your friends are bored. (play cards)",
+      "accepted_answers": [
+        "Why don't we play cards?",
+        "Why do we not play cards?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.making-suggestions"
+    }
+  ]
+}

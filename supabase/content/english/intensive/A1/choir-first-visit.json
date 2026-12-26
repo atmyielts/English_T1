@@ -2,442 +2,492 @@
   "slug": "choir-first-visit",
   "title": "First visit to the choir",
   "level": "A1",
-  "summary": "You are Alex. You want to try the choir. Find the right door, choose what to bring, and make a plan with your friend Mia. When Mia has to leave early, send her a new plan.",
+  "summary": "Alex loves music and goes to a choir for the first time. Read a message from Rosa and a page from Alex’s diary. Use me, him, her, us and them. Then invite a friend to do something you like.",
   "documents": [
     {
-      "title": "An invitation from Rosa",
-      "text": "Hi Alex,\n\nCome and sing with us on Thursday at Oak Hall. Please arrive at 6:15. Use the side door on Bell Street. It is green. The big front door on Park Road is closed in the evening. I will meet you just inside the green door.\n\nBring a bottle of water and a pencil. You do not need to bring a song sheet. I have one for you. We start our first song at 6:30. We stop for a short break at 7:00. We sing the last song at 7:15 and finish at 7:30.\n\nSee you soon,\nRosa"
+      "title": "A message from Rosa",
+      "text": "Hi Alex,\n\nDo you like singing? Come and sing with us! We are a small choir. There are fifteen of us. Some people are young and some people are old. My grandmother sings with us too, and she is seventy-four!\n\nWe meet every Thursday at six o’clock in Oak School. It is on Bell Street, opposite the park. Go in through the green door and come to Room 5. I can meet you at the door at ten to six.\n\nBring some water. You don’t need any money, and you don’t need to read music. We sing easy songs in English and in other languages.\n\nCan you come this week? Please call me or write to me.\n\nRosa"
     },
     {
-      "title": "A sign inside Oak Hall",
-      "text": "CHOIR ON THURSDAY\n\nCoats\nPut your coat on a hook next to the green door. Put any wet umbrella in the blue box under the hooks.\n\nSeats\nThere are two rows of chairs. If you are new, please sit in the back row. You can see and hear the singers from there. The front row is for the singers who show us the songs. Leave the chair with the white card free. Ben uses that chair to play the piano.\n\nBags and water\nPut your bag under your chair. Keep your water bottle next to your bag. The small table by the chairs is for song sheets."
+      "title": "Alex’s diary",
+      "text": "Thursday\n\nToday is a good day. I am in a choir!\n\nAt six o’clock I am in Room 5 with Rosa and fourteen other people. I don’t know them, and I am a little afraid. But Rosa’s grandmother smiles at me. “Sit next to me,” she says. Her name is Vera. I like her very much.\n\nOur teacher is Mr Silva. He plays the piano. We listen to him, and then we sing with him. The first song is slow and easy. The second song is fast, and I sing the wrong words! Everyone laughs, and I laugh too.\n\nAt seven o’clock we drink tea and eat biscuits. Vera makes them for us every week. Now I am at home, and the song is still in my head."
     }
   ],
   "recordings": [
     {
-      "title": "Rosa’s message about the warm-up",
-      "text": "Hi Alex, it’s Rosa. Before the first song, we warm up our voices. Most singers do this in the big room at 6:20. It can be loud in there. On your first visit, you can try a quiet warm-up with me. Meet me by the small room at 6:20. The small room is next to the coat hooks. You can sit and hum with me. You can also just listen. You do not need a song sheet for this. At 6:25, come with me to the big room. We can pick up your sheet there before the first song."
+      "title": "Mr Silva talks to the choir",
+      "text": "Good evening, everybody. Please stand up. Today we have a new singer. His name is Alex. Please say hello to him! Alex, don’t be afraid. We are all friends here. First, open your mouth and say “Ah”. Very good! Now listen to me. I sing one line, and then you sing it with me. Vera has the words on paper. Take one and give the others to your friends. Are you ready? The song is called “Good Morning, Sun”. It’s slow, so we have a lot of time. One, two, three!"
     },
     {
-      "title": "Mia’s call about her bus",
-      "text": "Hi Alex. Can you hear me? Good. I’m on the bus. It’s late today. Does the first song end at 6:35? Oh, yes? Good. My bus gets to Bell Street at 6:40, so I can be at the green door at 6:45. Can I sing next to you then? I know you have a seat in the back row. Is there a free chair there? If there is no free chair, I can ask Rosa for one. I have a pencil, but I left my water at home. Can you tell me where to put my bag when I get there?"
+      "title": "Alex calls Mia",
+      "text": "Alex: Hi, Mia. Are you free on Thursday evening?\nMia: Yes, I am. Why?\nAlex: I sing in a choir now. It’s great! Come with me.\nMia: Me? I can’t sing, Alex!\nAlex: You can! I hear you in the kitchen every morning.\nMia: Oh no! Is it difficult?\nAlex: No. Mr Silva helps us. We all like him.\nMia: What time is it?\nAlex: At six. But the bus is slow, so meet me at half past five.\nMia: OK. Where?\nAlex: At the bus stop near the bank.\nMia: Great. My sister likes music too. Can I ask her?\nAlex: Yes, of course. Bring her with you!"
     }
   ],
   "reading": [
     {
-      "prompt": "Read An invitation from Rosa once. What is the email mainly for?",
+      "prompt": "Read “A message from Rosa”. Why does Rosa write to Alex?",
       "options": [
-        "To ask Alex to bring chairs",
-        "To tell Alex how to come to choir practice",
-        "To ask Alex to choose the last song",
-        "To tell Alex how to get home by bus"
-      ],
-      "answer": 1,
-      "explanation": "Rosa invites Alex to practice and gives a door, an arrival time, and a list of things to bring."
-    },
-    {
-      "prompt": "Reread An invitation from Rosa and underline the door words. Where can Alex go in on Thursday evening?",
-      "options": [
-        "Through the big front door on Park Road",
-        "Through a front door on Bell Street",
-        "Through a side door on Park Road",
-        "Through the green side door on Bell Street"
-      ],
-      "answer": 3,
-      "explanation": "Rosa says to use the green side door on Bell Street because the big front door is closed."
-    },
-    {
-      "prompt": "In An invitation from Rosa, what two things does Rosa ask Alex to bring? Write a short list before you choose.",
-      "options": [
-        "A water bottle and a pencil",
-        "A water bottle and a song sheet",
-        "A pencil and a song sheet",
-        "A bag and a song sheet"
-      ],
-      "answer": 0,
-      "explanation": "Rosa asks for a bottle of water and a pencil. She has a song sheet for Alex."
-    },
-    {
-      "prompt": "In An invitation from Rosa, which note gives the arrival time and the finish time in that order?",
-      "options": [
-        "6:30 arrive, 7:30 finish",
-        "6:15 arrive, 7:00 finish",
-        "6:15 arrive, 7:30 finish",
-        "6:30 arrive, 7:15 finish"
+        "To tell him about her new school",
+        "To ask him for some music",
+        "To ask him to sing with her choir",
+        "To say thank you for a song"
       ],
       "answer": 2,
-      "explanation": "Rosa asks Alex to arrive at 6:15 and says practice finishes at 7:30."
+      "explanation": "Rosa writes, “Come and sing with us!”"
     },
     {
-      "prompt": "Scan A sign inside Oak Hall. Which part tells Alex what to do with a wet umbrella?",
+      "prompt": "What do we know about Rosa’s grandmother?",
       "options": [
-        "Bags and water",
-        "Coats",
-        "Seats",
-        "The main heading, Choir on Thursday"
+        "She doesn’t like music.",
+        "She teaches at Oak School.",
+        "She sings in the choir.",
+        "She lives opposite the park."
       ],
-      "answer": 1,
-      "explanation": "The Coats part tells Alex to put any wet umbrella in the blue box under the hooks."
+      "answer": 2,
+      "explanation": "Rosa says her grandmother sings with them, and she is seventy-four."
     },
     {
-      "prompt": "Reread A sign inside Oak Hall. Alex is new. The chair with the white card is empty. What can Alex do?",
+      "prompt": "What does Alex need to bring?",
       "options": [
-        "Sit in the front row with the singers who show the songs",
-        "Sit on the chair with the white card",
-        "Stand by the song sheet table for practice",
-        "Choose a chair in the back row without a white card"
+        "Biscuits",
+        "Money",
+        "Music books",
+        "Water"
       ],
       "answer": 3,
-      "explanation": "New singers sit in the back row, and Ben needs the chair with the white card."
+      "explanation": "Rosa says, “Bring some water.” Alex doesn’t need money or music."
     },
     {
-      "prompt": "Use A sign inside Oak Hall. Sort these things in your notes first. Where do Alex’s coat and bag go?",
+      "prompt": "When does Rosa meet Alex at the door?",
       "options": [
-        "The coat goes on a hook, and the bag goes under the chair.",
-        "The coat goes in the blue box, and the bag goes on the table.",
-        "The coat goes under the chair, and the bag goes on a hook.",
-        "The coat goes on the table, and the bag goes in the blue box."
+        "At 6:00",
+        "At 6:10",
+        "At 5:10",
+        "At 5:50"
+      ],
+      "answer": 3,
+      "explanation": "Ten to six is 5:50. The choir starts at 6:00."
+    },
+    {
+      "prompt": "Read “Alex’s diary”. How does Alex feel at first?",
+      "options": [
+        "A little afraid",
+        "Very hungry",
+        "Very angry",
+        "A little ill"
       ],
       "answer": 0,
-      "explanation": "The hooks by the green door are for coats, and the bag goes under the chair."
+      "explanation": "Alex doesn’t know the people and is “a little afraid”."
+    },
+    {
+      "prompt": "What happens with the second song?",
+      "options": [
+        "Alex goes home before it.",
+        "Alex sings the wrong words.",
+        "Mr Silva stops the piano.",
+        "Vera sings it with Rosa."
+      ],
+      "answer": 1,
+      "explanation": "The second song is fast, and Alex sings the wrong words."
+    },
+    {
+      "prompt": "“Vera makes them for us every week.” What are “them”?",
+      "options": [
+        "The biscuits",
+        "The chairs",
+        "The people",
+        "The songs"
+      ],
+      "answer": 0,
+      "explanation": "The sentence before says they eat biscuits. Vera makes the biscuits."
+    },
+    {
+      "prompt": "Which sentence is true about both texts?",
+      "options": [
+        "The choir has a piano and a guitar.",
+        "The choir is on Thursday at six.",
+        "The choir sings only fast songs.",
+        "The choir is only for young people."
+      ],
+      "answer": 1,
+      "explanation": "Rosa says every Thursday at six o’clock. Alex is there on Thursday at six."
     }
   ],
   "listening": [
     {
-      "prompt": "Listen to Rosa’s message about the warm-up once. Why does Rosa send the message?",
+      "prompt": "Listen to “Mr Silva talks to the choir”. Who is new?",
       "options": [
-        "To ask Alex to help with the piano",
-        "To ask Alex to sing the first song alone",
-        "To give Alex a quiet choice before the first song",
-        "To tell Alex to come after the break"
-      ],
-      "answer": 2,
-      "explanation": "Rosa offers Alex a quiet warm-up on the first visit before the group sings."
-    },
-    {
-      "prompt": "Listen again to Rosa’s message about the warm-up. Where and when can Alex meet Rosa for the quiet warm-up?",
-      "options": [
-        "By the small room at 6:20",
-        "In the big room at 6:20",
-        "By the small room at 6:25",
-        "In the big room at 6:25"
+        "Alex",
+        "Rosa",
+        "Mr Silva",
+        "Vera"
       ],
       "answer": 0,
-      "explanation": "Rosa says to meet her by the small room at 6:20 for the quiet warm-up."
+      "explanation": "Mr Silva says, “We have a new singer. His name is Alex.”"
     },
     {
-      "prompt": "In Rosa’s message about the warm-up, what can Alex do in the small room if Alex wants to stay quiet?",
+      "prompt": "What do people do first?",
       "options": [
-        "Pick up a song sheet",
-        "Play the piano",
-        "Sing the first song",
-        "Listen to Rosa"
-      ],
-      "answer": 3,
-      "explanation": "Rosa says Alex can hum with her or just listen in the small room."
-    },
-    {
-      "prompt": "Listen once more to Rosa’s message about the warm-up. Write three short notes in order. Which order does Rosa give?",
-      "options": [
-        "Get a sheet, go to the small room, move to the big room",
-        "Try the quiet warm-up, move to the big room, get a sheet",
-        "Move to the big room, get a sheet, try the quiet warm-up",
-        "Try the quiet warm-up, get a sheet, move to the big room"
-      ],
-      "answer": 1,
-      "explanation": "Rosa gives the warm-up first, the move at 6:25 next, and the sheet in the big room after that."
-    },
-    {
-      "prompt": "Listen to Mia’s call about her bus once. What does Mia want to do at practice?",
-      "options": [
-        "Sing next to Alex",
-        "Play the piano with Ben",
-        "Warm up with Rosa in the small room",
-        "Show the front row a new song"
-      ],
-      "answer": 0,
-      "explanation": "Mia asks if she can sing next to Alex when she gets there."
-    },
-    {
-      "prompt": "Listen again to Mia’s call about her bus. Note the end of the first song, the bus time, and the time at the door. When does Mia say she can be at the green door?",
-      "options": [
-        "At 6:35, when the first song ends",
-        "At 6:40, when the bus gets to Bell Street",
-        "At 6:45, after the first song",
-        "At 6:30, before the bus gets to Bell Street"
+        "They drink some tea.",
+        "They take a paper.",
+        "They stand up.",
+        "They sing a song."
       ],
       "answer": 2,
-      "explanation": "Mia says the bus gets to Bell Street at 6:40 and she can reach the green door at 6:45."
+      "explanation": "He says, “Please stand up,” at the start."
     },
     {
-      "prompt": "In Mia’s call about her bus, what can Mia do if there is no free chair beside Alex?",
+      "prompt": "What does Vera have?",
       "options": [
-        "Take the piano chair",
-        "Bring a chair from the bus",
-        "Ask Alex to move to the front row",
-        "Ask Rosa for a chair"
-      ],
-      "answer": 3,
-      "explanation": "Mia says she can ask Rosa for a chair if there is no free chair."
-    },
-    {
-      "prompt": "In Mia’s call about her bus, what does Mia ask Alex to tell her?",
-      "options": [
-        "Who has her pencil",
-        "Where she can put her bag",
-        "How to get to Bell Street",
-        "Which song comes after the break"
+        "Some water",
+        "The words of the song",
+        "A new piano",
+        "The biscuits"
       ],
       "answer": 1,
-      "explanation": "At the end, Mia asks where to put her bag when she arrives."
+      "explanation": "Vera has the words on paper."
+    },
+    {
+      "prompt": "What is the song like?",
+      "options": [
+        "Sad",
+        "Long",
+        "Fast",
+        "Slow"
+      ],
+      "answer": 3,
+      "explanation": "Mr Silva says, “It’s slow, so we have a lot of time.”"
+    },
+    {
+      "prompt": "Listen to “Alex calls Mia”. What does Alex want?",
+      "options": [
+        "To meet Mia’s teacher",
+        "To go to the choir with Mia",
+        "To cook dinner with Mia",
+        "To buy a ticket for Mia"
+      ],
+      "answer": 1,
+      "explanation": "Alex says, “Come with me.”"
+    },
+    {
+      "prompt": "Alex knows Mia can sing. How?",
+      "options": [
+        "She tells him about her songs.",
+        "She is in his choir.",
+        "She sings in the kitchen.",
+        "She sings at school."
+      ],
+      "answer": 2,
+      "explanation": "Alex says, “I hear you in the kitchen every morning.”"
+    },
+    {
+      "prompt": "What time do they meet?",
+      "options": [
+        "At 5:30",
+        "At 5:00",
+        "At 6:00",
+        "At 6:30"
+      ],
+      "answer": 0,
+      "explanation": "Alex says, “Meet me at half past five.” The choir is at six."
+    },
+    {
+      "prompt": "Who comes with Mia?",
+      "options": [
+        "Her teacher",
+        "Her friend from work",
+        "Her mother",
+        "Her sister"
+      ],
+      "answer": 3,
+      "explanation": "Mia asks about her sister, and Alex says, “Bring her with you!”"
+    },
+    {
+      "prompt": "Where do Alex and Mia meet?",
+      "options": [
+        "At the bank door",
+        "At Oak School",
+        "At Mia’s home",
+        "At the bus stop"
+      ],
+      "answer": 3,
+      "explanation": "They meet at the bus stop near the bank."
     }
   ],
   "grammar": {
-    "focus": "Object pronouns me, us, him, her, and them",
-    "explanation": "An object pronoun can take the place of a name or a group of names. Rosa sees Mia. Rosa sees her. Mia and her are the same person here. Use me for the person who is speaking. Use us for that person and one or more other people. Use him for a boy or a man, her for a girl or a woman, and them for two or more people. Put these words after action words like see, help, and call. You can also put them after with or next to. Read the examples. Point to the person or people each small word means. Then say each new sentence aloud.",
+    "focus": "Me, you, him, her, us and them",
+    "explanation": "Some words come before the verb: I, you, he, she, it, we, they. “I like Vera.”\n\nOther words come after the verb: me, you, him, her, it, us, them. “Vera likes me.”\n\nI: me. You: you. He: him. She: her. It: it. We: us. They: them.\n\nWe also use the second group after little words like to, with, for and at: “Listen to him.” “Come with me.” “She smiles at us.”\n\nUse them for two or more people and for two or more things: “These biscuits are good. I like them.”",
     "examples": [
       {
-        "before": "I am Alex. Rosa can help Alex.",
-        "after": "I am Alex. Rosa can help me.",
-        "why": "Alex is speaking about Alex. Me goes after help."
+        "before": "Rosa is nice. I like she.",
+        "after": "Rosa is nice. I like her.",
+        "why": "The word comes after the verb like, so we say her."
       },
       {
-        "before": "I am Mia. Ben can sit with Mia and Alex.",
-        "after": "I am Mia. Ben can sit with us.",
-        "why": "Us means Mia and Alex. Mia is the speaker."
+        "before": "Come with I!",
+        "after": "Come with me!",
+        "why": "After with we say me."
       },
       {
-        "before": "Ben is at the piano. Please give Ben the pencil.",
-        "after": "Ben is at the piano. Please give him the pencil.",
-        "why": "Him means Ben. It goes after give."
+        "before": "Mr Silva is our teacher. We listen to he.",
+        "after": "Mr Silva is our teacher. We listen to him.",
+        "why": "After to we say him."
       },
       {
-        "before": "Rosa is by the door. Say hello to Rosa.",
-        "after": "Rosa is by the door. Say hello to her.",
-        "why": "Her means Rosa. It goes after to."
+        "before": "Those songs are old, but I like it.",
+        "after": "Those songs are old, but I like them.",
+        "why": "Songs are two or more things, so we say them."
       },
       {
-        "before": "Mia and Ben are ready. Wait for Mia and Ben.",
-        "after": "Mia and Ben are ready. Wait for them.",
-        "why": "Them means Mia and Ben. It goes after for."
+        "before": "They invite we to dinner.",
+        "after": "They invite us to dinner.",
+        "why": "After the verb invite we say us."
       }
     ],
     "questions": [
       {
-        "prompt": "Ben is at the piano. Which note means “Take this pencil to Ben”?",
+        "prompt": "Find the word for one man after a verb: “I know ___.”",
         "options": [
-          "Take this pencil to her.",
-          "Take this pencil to them.",
-          "Take this pencil to him.",
-          "Take this pencil to us."
-        ],
-        "answer": 2,
-        "explanation": "Him means Ben and goes after to in this note."
-      },
-      {
-        "prompt": "Rosa says, “I am by the door. Please come and find ___.”",
-        "options": [
-          "me",
-          "her",
           "him",
-          "them"
+          "his",
+          "her",
+          "he"
         ],
         "answer": 0,
-        "explanation": "Rosa is speaking, and she asks someone to find her, so she says me."
+        "explanation": "Him is for one man, and it comes after the verb."
       },
       {
-        "prompt": "Alex says, “Mia and I are in the back row. You can sit with ___.” The missing word must refer to Alex and Mia.",
+        "prompt": "“This is Vera. Sit next to ___.”",
+        "options": [
+          "she",
+          "him",
+          "her",
+          "it"
+        ],
+        "answer": 2,
+        "explanation": "Vera is a woman. After next to we say her."
+      },
+      {
+        "prompt": "“I can’t open the door. Can you help ___?”",
         "options": [
           "me",
+          "we",
+          "my",
+          "I"
+        ],
+        "answer": 0,
+        "explanation": "The person who talks needs help. After help we say me."
+      },
+      {
+        "prompt": "“We don’t know the song. Please help ___.”",
+        "options": [
+          "our",
+          "we",
           "them",
-          "her",
           "us"
         ],
         "answer": 3,
-        "explanation": "Us means Alex and Mia because Alex is speaking and names both people."
+        "explanation": "We changes to us after the verb."
       },
       {
-        "prompt": "Mia says, “I have a question for Rosa. I want to ask ___ now.”",
+        "prompt": "“These biscuits are good. Do you want ___?”",
         "options": [
-          "him",
+          "they",
+          "it",
+          "them",
+          "him"
+        ],
+        "answer": 2,
+        "explanation": "Biscuits are two or more things, so we say them."
+      },
+      {
+        "prompt": "“That’s my new phone. Do you like ___?”",
+        "options": [
           "her",
-          "us",
-          "me"
+          "it",
+          "them",
+          "him"
         ],
         "answer": 1,
-        "explanation": "Her means Rosa, the person Mia wants to ask."
+        "explanation": "One thing is it."
       },
       {
-        "prompt": "You are Alex. Ben and Rosa are in the big room. Which line means you can see both Ben and Rosa?",
+        "prompt": "“___ sings very well. I like to listen to her.”",
         "options": [
-          "I can see him.",
-          "I can see me.",
-          "I can see them.",
-          "I can see us."
+          "Her",
+          "He",
+          "They",
+          "She"
+        ],
+        "answer": 3,
+        "explanation": "This word comes before the verb, and her in the next sentence is for a woman."
+      },
+      {
+        "prompt": "Which sentence is right?",
+        "options": [
+          "Him calls me every day.",
+          "He calls I every day.",
+          "He calls me every day.",
+          "Him calls I every day."
         ],
         "answer": 2,
-        "explanation": "Them stands for Ben and Rosa, the two people Alex can see."
+        "explanation": "He comes before the verb, and me comes after it."
       },
       {
-        "prompt": "Ben says to Alex, “I have your sheet. Can you take it from ___?”",
+        "prompt": "“Tom and Ann are at the bus stop. Can you see ___?”",
         "options": [
           "him",
           "us",
-          "her",
-          "me"
-        ],
-        "answer": 3,
-        "explanation": "Ben is the speaker and has the sheet, so he says from me."
-      },
-      {
-        "prompt": "Rosa says to Mia, “Alex and I are ready. Please wait for ___ at the door.” The missing word must refer to Rosa and Alex.",
-        "options": [
-          "us",
-          "me",
           "her",
           "them"
         ],
-        "answer": 0,
-        "explanation": "Rosa includes herself and Alex, so she uses us after for."
+        "answer": 3,
+        "explanation": "Tom and Ann are two people, so we say them."
       },
       {
-        "prompt": "Ben has a bag. Mia has a red coat. Alex tells Rosa, “The red coat is for Mia. Please give it to ___.”",
+        "prompt": "A: “Is Mr Silva here?” B: “Yes. I can see ___ at the piano.”",
         "options": [
+          "me",
           "him",
           "them",
-          "her",
-          "us"
+          "he"
         ],
-        "answer": 2,
-        "explanation": "Her means Mia, the person who should get the red coat."
+        "answer": 1,
+        "explanation": "Mr Silva is one man. After see we say him."
       }
     ],
-    "transfer": "Write a three-line note from Alex to Rosa. Say where Rosa can meet Alex and Mia, ask Rosa to show both of you the seat, and say you can give Ben his pencil. Use us and him. Circle each pronoun and write the names it means beside your note. Read the note again. Check who is speaking."
+    "transfer": "Think of three people: a friend, a teacher and someone in your family. Write two sentences about each person. In the first sentence, use the name. In the second sentence, use him, her or them. For example: “Karim is my friend. I meet him every day.” Then write one sentence with me and one with us."
   },
   "vocabulary": [
     {
-      "word": "invitation",
-      "meaning": "a message that asks you to come",
-      "example": "I got an invitation to Jo’s dinner.",
-      "pair": "send an invitation"
+      "word": "choir",
+      "meaning": "a group of people who sing together",
+      "example": "There is a children’s choir at our school.",
+      "pair": "sing in a choir"
     },
     {
-      "word": "side door",
-      "meaning": "a door at the side of a building",
-      "example": "We use the side door when the shop opens.",
-      "pair": "knock on the side door"
+      "word": "sing",
+      "meaning": "make music with your mouth",
+      "example": "My father sings in the car.",
+      "pair": "sing a song"
     },
     {
-      "word": "arrive",
-      "meaning": "get to a place you are going to",
-      "example": "I arrive at work at eight.",
-      "pair": "arrive early"
+      "word": "song",
+      "meaning": "music with words",
+      "example": "What is your favourite song?",
+      "pair": "an easy song"
     },
     {
-      "word": "coat hook",
-      "meaning": "a small thing you hang a coat on",
-      "example": "My jacket is on the coat hook.",
-      "pair": "a coat hook by the door"
+      "word": "meet",
+      "meaning": "come to the same place as another person",
+      "example": "I meet my friends after class.",
+      "pair": "meet at the door"
     },
     {
-      "word": "back row",
-      "meaning": "the last line of seats in a room",
-      "example": "We sat in the back row at the cinema.",
-      "pair": "sit in the back row"
+      "word": "opposite",
+      "meaning": "on the other side of the street",
+      "example": "The bank is opposite the school.",
+      "pair": "opposite the park"
     },
     {
-      "word": "free chair",
-      "meaning": "a chair that nobody is using and that you can sit on",
-      "example": "There is a free chair at our table.",
-      "pair": "look for a free chair"
+      "word": "afraid",
+      "meaning": "you feel bad because you think something is dangerous or difficult",
+      "example": "My little brother is afraid of dogs.",
+      "pair": "don’t be afraid"
     },
     {
-      "word": "song sheet",
-      "meaning": "a page with the words of a song",
-      "example": "I read the words on my song sheet.",
-      "pair": "hand out song sheets"
+      "word": "smile",
+      "meaning": "make a happy face",
+      "example": "The baby smiles at everyone.",
+      "pair": "smile at me"
     },
     {
-      "word": "warm up",
-      "meaning": "get your body or voice ready",
-      "example": "We warm up our voices before we sing.",
-      "pair": "warm up before a run"
+      "word": "laugh",
+      "meaning": "you do this when something is funny",
+      "example": "We laugh a lot in this class.",
+      "pair": "laugh at a joke"
     },
     {
-      "word": "hum",
-      "meaning": "sing a tune with your mouth closed",
-      "example": "I hum a tune when I wash the cups.",
-      "pair": "hum a tune"
+      "word": "wrong",
+      "meaning": "not right",
+      "example": "This is the wrong bus. We need number 5.",
+      "pair": "the wrong word"
     },
     {
-      "word": "pick up",
-      "meaning": "go and get something or someone",
-      "example": "I pick up my bread from the shop at five.",
-      "pair": "pick up a parcel"
+      "word": "biscuit",
+      "meaning": "a small, dry, sweet thing to eat",
+      "example": "I have a biscuit with my tea.",
+      "pair": "a chocolate biscuit"
     },
     {
-      "word": "break",
-      "meaning": "a short time when you stop an activity",
-      "example": "We have a break after our first class.",
-      "pair": "take a break"
+      "word": "slow",
+      "meaning": "not fast",
+      "example": "The old lift is very slow.",
+      "pair": "a slow song"
     },
     {
-      "word": "beside",
-      "meaning": "at the side of someone or something",
-      "example": "I put my keys beside my phone.",
-      "pair": "stand beside the window"
+      "word": "bring",
+      "meaning": "come to a place with something",
+      "example": "Please bring your book tomorrow.",
+      "pair": "bring some water"
     }
   ],
   "speaking": {
-    "audience": "Rosa, the choir organizer, and Mia, a friend coming to choir",
-    "first": "You are Alex. Read the invitation. Rosa can do a quiet warm-up with you at 6:20 by the small room next to the coat hooks. At 6:25, go to the big room with her to pick up your song sheet. Make two lists of short notes. One list is for the door and arrival time. The other is for what to bring and the warm-up. Do both parts yourself. Read one question as Rosa, then answer as Alex. Use these questions. Which door will you use, and what time will you arrive? What will you bring? Who will you warm up with? Give one short answer at a time. Then tell Mia who will warm up with you. Use her for Rosa when you speak to Mia.",
-    "change": "Rosa has a new plan. The small room is busy. The quiet warm-up is now by the song sheet table in the big room at 6:20. Meet Rosa at the green door at 6:15 as before.",
-    "second": "Take the questions again. Keep the arrival time, the green door, and what you bring. Change where you warm up. Say where you meet Rosa first and where you go next. Finish with one short question to Rosa about when to pick up your song sheet. Listen to your own words as you say them and try one answer again if a place or time is hard to hear.",
+    "audience": "Mia, your friend",
+    "first": "Call Mia. Invite her to do something you like: singing, football, dancing or drawing. Tell her what it is, what day and what time it is, and who is there. Say why you like it. Say six short sentences. You can start: “Hi, Mia! Are you free on ___? Come with me to ___.”",
+    "change": "Mia says, “I want to come, but I am afraid. I don’t know the people.” She also finishes work at six, so she is late.",
+    "second": "Talk to Mia again. Help her feel good. Tell her about one nice person there: “You can sit with him.” or “You can sit with her.” Give her a new time and place to meet. Finish with a friendly sentence.",
     "checklist": [
-      "I said the green side door on Bell Street and 6:15.",
-      "I said water and a pencil. I left the song sheet off my packing list.",
-      "I gave the song sheet table in the big room and 6:20 for the warm-up.",
-      "I used her for Rosa in a line I said to Mia.",
-      "I asked about the song sheet and kept my answers short."
+      "I say the day, the time and the place.",
+      "I say why I like it.",
+      "The second time, I tell Mia about one nice person.",
+      "I use him or her the right way.",
+      "I give a new time after six o’clock."
     ]
   },
   "writing": {
-    "audience": "Mia, your friend on the bus",
-    "first": "Mia will reach the green door at 6:45. She wants to sit beside you in the back row. If all the seats there are taken, she can ask Rosa for a chair. Read the hall sign for the rule about bags. Write three short notes for yourself about her time at the door, the seat, and her bag. Then write a text to Mia in 25 to 45 words across several short lines. Offer her a place beside you if there is a free chair. Say what she can do if there is no free chair, and tell her where her bag goes.",
-    "change": "Mia sends a new text. She can still reach the green door at 6:45, but she must leave at 7:00 when the break starts. Her brother Leo will wait outside the green door.",
-    "second": "Write the text again in 25 to 45 words. Keep the time at the green door and your offer to sit together if there is a free chair. Keep the bag note. Add the time to leave and where Leo will wait. Use him to mean Leo after you name him. Read the text as Mia and underline the two times.",
+    "audience": "A friend who likes music or sport",
+    "first": "Write a message to a friend. Invite your friend to your choir, club or class. Say when it is, where it is and what to bring. Look at Rosa’s message for help. Write about 35 to 45 words.",
+    "change": "Your friend writes back: “Thank you! Can my brother come with me? He is ten. And is there any food?”",
+    "second": "Write an answer to your friend. Say yes or no about the brother, and use him. Answer the question about food. Tell them where to meet you. Write about 40 to 55 words.",
     "checklist": [
-      "My new text has 25 to 45 words across several short lines.",
-      "I gave 6:45 as Mia’s arrival at the green door.",
-      "I offered a seat beside me if a chair is free and said where the bag goes.",
-      "I gave 7:00 as Mia’s leaving time and put Leo outside the green door.",
-      "I named Leo before I used him."
+      "I start with “Hi” and my friend’s name.",
+      "I write the day, the time and the place.",
+      "I answer both questions.",
+      "I use him, them or us the right way.",
+      "I write my name at the end."
     ]
   },
   "immersion": {
-    "role": "You are Alex. Rosa asks you to make a tiny welcome card and a practice plan for a new singer named Sam.",
-    "goal": "Help Sam find the right door, get a song sheet, and sing from the back row. Make the plan work for Mia too, so Sam knows when Mia can sing with the group and when she needs to go.",
+    "role": "You are in the choir. This week there are three new people, and you help them.",
+    "goal": "Give each new person a friend for the first evening, and make a small plan for the evening.",
     "constraints": [
-      "Use Thursday’s times from the invitation. Practice starts with the first song at 6:30.",
-      "The front door on Park Road is closed. Send Sam to the green side door on Bell Street.",
-      "Sam needs water and a pencil. Rosa has a song sheet for Sam.",
-      "Keep the chair with the white card free for Ben. Give Sam a place in the back row.",
-      "Use Mia’s new leaving time from the writing task. Mia arrives at 6:45 and leaves at 7:00."
+      "Mia is nineteen and she is afraid of new places. Tom is thirty and speaks only a little English. Olga is seventy and can’t stand for a long time.",
+      "Vera is old and friendly. Rosa is good at languages. Alex is Mia’s friend.",
+      "The evening is from 6:00 to 7:30. There are two songs and some tea."
     ],
-    "change": "Sam can get to the green door only at 6:25. The quiet warm-up is over then. Rosa can meet Sam just inside the door at 6:25 or by the piano at 6:35. Sam wants to sing in the first song.",
+    "change": "Alex calls you. His bus is very late, and he can’t come before 7:15. And there are only two chairs in the room. The other people stand.",
     "deliverables": [
-      "Make two short notes before you write. Give one thing Sam can do at 6:25 and one thing Sam would miss by waiting until 6:35.",
-      "Make a tiny welcome card of 25 to 35 words on three or four lines. Say hello to Sam. Give the door and time, say what to bring, and say who has a song sheet.",
-      "Make a six-line rehearsal plan. Use one line each for 6:25, 6:30, 6:45, 7:00, 7:15, and 7:30. Put the sheet pickup and Sam’s seat on the first line.",
-      "Write a two-line note from Alex to Rosa. Name Sam and Mia, then use them to mean both singers in a thank-you for helping them."
+      "Three pairs of names, with one reason for each pair",
+      "A plan with four lines: the time and what people do",
+      "A message to Mia about her new partner",
+      "A welcome of four sentences for the three new people"
     ],
     "checklist": [
-      "The card says 6:25 at the green side door on Bell Street and gives the two things Sam should bring.",
-      "The plan puts Sam with Rosa at 6:25 and gives Sam time to get a sheet and sit before the first song.",
-      "Sam sits in the back row, and Ben’s chair stays free.",
-      "The plan shows Mia arriving after the first song and leaving at the break.",
-      "The plan gives 7:15 for the last song and 7:30 for the finish.",
-      "My note names Sam and Mia before I use them."
+      "Everyone new has a partner.",
+      "Olga has a chair.",
+      "My message to Mia says that Alex is late.",
+      "I use him, her or them three times.",
+      "I say the welcome aloud, slowly and with a smile."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Do you like singing? Where do you sing? Say two sentences. Step 2. Read Rosa’s message. In the first box, write the day, the time, the place and one thing to bring. Step 3. Read Alex’s diary. Write three things Alex does. Step 4. Answer the questions. In the second box, copy one sentence with me, him, her or them. Who is that person? Step 5. Read the diary again. Alex feels different at the start and at the end. How? Step 6. In the last box, write a short answer from Alex to Rosa: thank her and say what you like about the choir.",
+    "listening": "Step 1. Listen to Mr Silva. Stand up and do what he says! Step 2. Listen again. In the first box, write three things he asks people to do. Step 3. Listen to Alex and Mia. Write the time and the place where they meet. Step 4. Answer the questions. Step 5. Write two of Mia’s questions in the second box. Then open the text and check them. Step 6. Read the call aloud: first you are Alex, then you are Mia. In the last box, write why Mia says yes.",
+    "grammar": "Step 1. Read the rule. Point to a person or a picture and say “I see him” or “I see her”. Step 2. Look at Alex’s diary and find four words from the second group. Step 3. Do the questions. In the first box, write the name behind the word for three questions: “him is Mr Silva”. Step 4. Write about your three people in the second box. Step 5. Read your sentences. Circle me, him, her, us and them. In the last box, write your two best sentences again and make them a little longer.",
+    "vocabulary": "Step 1. Which words are about music? Which words are about feelings? Write two lists in the first box. Step 2. Open the cards and check. Step 3. In the second box, write six sentences about you: “I sing in ___.” “I am afraid of ___.” Step 4. Find four of the words in the diary. Step 5. In the last box, write a message to a friend about a funny evening. Use six words. Step 6. Say the opposites: slow and ___, wrong and ___, laugh and ___.",
+    "speaking": "Step 1. What do you like doing? In the first box, write the day, the time, the place and one reason. Step 2. Call Mia. Say it aloud and record it. Step 3. Listen. Is it friendly? In the second box, write one word to say better. Step 4. Open the new situation. What is Mia’s problem? What is the new time? Talk to her again. Step 5. In the last box, write the nicest sentence for Mia. Say it with a smile. You can hear a smile!",
+    "writing": "Step 1. In the first box, answer in short words: what, when, where, bring what? Step 2. Write your message in the second box. Step 3. Read it as your friend. Do you know where to go? Step 4. Open the new situation. There are two questions. Put a number 1 and a number 2 next to them. Answer both in the last box. Step 5. Check him, them, us and me. Change one sentence to make it more friendly.",
+    "immersion": "Step 1. Read about the three new people. In the first box, write what each person needs. Step 2. Find a good partner for each one. Write the pairs and your reasons in the second box. Step 3. Write the plan for the evening. Step 4. Open the new situation. Who needs a new partner? Who gets the chairs? Step 5. In the last box, write your message to Mia and your welcome. Say the welcome aloud two times."
   }
 }

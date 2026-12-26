@@ -1,0 +1,189 @@
+{
+  "item": {
+    "title": "The fact that, the claim that, a chance to",
+    "explanation_text": "Nouns such as fact, idea, claim, belief, news, evidence, risk and possibility can be followed by that and a complete clause. The clause gives the content of the noun: “the news that the bridge had reopened” tells you what the news was. This that is a conjunction. It has no role inside its clause, so nothing is missing after it, and it cannot be replaced by which.\n\nA relative clause looks similar but does a different job. In “the news that we heard on the bus”, that stands for the news and is the object of heard. The clause identifies which news is meant and is incomplete without the noun. Here which is possible, and that can be dropped.\n\nThe fact that is useful where a clause cannot stand alone, above all after a preposition: “despite the fact that he had no ticket”, “owing to the fact that …”. Used too often, it makes sentences heavy; “although he had no ticket” is lighter.\n\nOther nouns prefer an infinitive: ability, attempt, decision, failure, refusal, right, tendency, willingness. “Her refusal to answer surprised them.” Some take of + -ing: risk of, habit of, possibility of, way of. Chance changes its meaning: a chance to swim is an opportunity, while a chance of rain is a probability.",
+    "contrast_text": "“The suggestion that we should leave early was sensible” gives the content of the suggestion. “The suggestion that she made was sensible” only identifies it. Try to replace that with which: it works in the second sentence and fails in the first.",
+    "common_error_pattern": "Russian новость о том, что and Uzbek … degan xabar tempt learners to write “the news about that the bridge reopened” or “despite that he had no ticket”. Say the news that …, despite the fact that …. Another common mistake is which after fact: “the fact which he lied”.",
+    "tags": [
+      "c1",
+      "noun-complement-clauses",
+      "that-clauses",
+      "academic-style"
+    ],
+    "examples": [
+      {
+        "bad": "The fact which he had lied upset us.",
+        "good": "The fact that he had lied upset us."
+      },
+      {
+        "bad": "Despite of that the hall was cold, everyone stayed.",
+        "good": "Despite the fact that the hall was cold, everyone stayed."
+      },
+      {
+        "bad": "Her refusal of answering annoyed the judge.",
+        "good": "Her refusal to answer annoyed the judge."
+      },
+      {
+        "bad": "There is a chance to snow tonight.",
+        "good": "There is a chance of snow tonight."
+      },
+      {
+        "bad": "We heard the news about that the school would close.",
+        "good": "We heard the news that the school would close."
+      }
+    ],
+    "slug": "c1-noun-plus-that-clause",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 490,
+    "focus_area": "noun-complement-clauses"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "The rumour in the staff room",
+      "instructions": "Choose “that” or “which”. Only one of them is possible here.",
+      "prompt_text": "The rumour ___ the canteen was closing turned out to be false.",
+      "accepted_answers": [
+        "that"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After a preposition",
+      "instructions": "Complete the sentence with three words so that a clause can follow “despite”.",
+      "prompt_text": "The orchestra played on despite ___ half the lights had gone out.",
+      "accepted_answers": [
+        "the fact that"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Opportunity",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets. Write two words.",
+      "prompt_text": "The exchange gave our students a chance ___ a different school system from the inside. (see)",
+      "accepted_answers": [
+        "to see",
+        "of seeing"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Probability",
+      "instructions": "Write the missing preposition.",
+      "prompt_text": "The forecast says there is little chance ___ fog on the pass tomorrow.",
+      "accepted_answers": [
+        "of"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A stubborn witness",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets. Write two words.",
+      "prompt_text": "The goalkeeper’s refusal ___ the medal made more news than the match. (accept)",
+      "accepted_answers": [
+        "to accept"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The fact in question",
+      "instructions": "One word is wrong. Correct it and keep the other words.",
+      "prompt_text": "The fact which the door was open does not prove that anyone went in.",
+      "accepted_answers": [
+        "The fact that the door was open does not prove that anyone went in.",
+        "The fact that the door was open doesn’t prove that anyone went in."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Good news, badly joined",
+      "instructions": "Remove one word so that the clause can follow the noun.",
+      "prompt_text": "We were delighted by the news about that the library would stay open.",
+      "accepted_answers": [
+        "We were delighted by the news that the library would stay open."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From verb to noun",
+      "instructions": "Rewrite the sentence. Begin with “The director’s decision” and end with “surprised the cast”.",
+      "prompt_text": "The director decided to cut the last scene. This surprised the cast.",
+      "accepted_answers": [
+        "The director’s decision to cut the last scene surprised the cast."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Name the claim",
+      "instructions": "Rewrite the two sentences as one. Begin with “The claim that” and leave out “It is said that”.",
+      "prompt_text": "It is said that the well never runs dry. This claim is easy to test.",
+      "accepted_answers": [
+        "The claim that the well never runs dry is easy to test."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Make it lighter",
+      "instructions": "Rewrite the sentence with “although” in place of the first six words. Keep the order of the clauses.",
+      "prompt_text": "In spite of the fact that the road was closed, the doctor arrived on time.",
+      "accepted_answers": [
+        "Although the road was closed, the doctor arrived on time."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Evidence in the snow",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "that / There was / had used / a fox / no evidence / the gap / in the fence",
+      "accepted_answers": [
+        "There was no evidence that a fox had used the gap in the fence."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Notes on an experiment",
+      "instructions": "Rewrite the whole passage. Put each verb in brackets into the correct pattern, using “to” or “of”, and change nothing else.",
+      "prompt_text": "Our first attempt (grow) crystals failed. There was a risk (break) the glass, so we lost the ability (heat) the water quickly.",
+      "accepted_answers": [
+        "Our first attempt to grow crystals failed. There was a risk of breaking the glass, so we lost the ability to heat the water quickly.",
+        "Our first attempt at growing crystals failed. There was a risk of breaking the glass, so we lost the ability to heat the water quickly."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A letter to a newspaper",
+      "instructions": "Rewrite the passage as two sentences. Begin the first with “The idea that” and the second with “The fact that”. Use “is wrong” in the first and “proves nothing” in the second.",
+      "prompt_text": "Some people think that young people never read. This is wrong. They read on screens. This proves nothing.",
+      "accepted_answers": [
+        "The idea that young people never read is wrong. The fact that they read on screens proves nothing."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.noun-complement-clauses"
+    }
+  ]
+}

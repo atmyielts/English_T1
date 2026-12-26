@@ -37,7 +37,7 @@
         "options": [
           "The spray head did not fit.",
           "The handle needed attention before it could be hung.",
-          "It did not hold water between the tap and the bed.",
+          "It did not hold water for the walk from the tap to the beds.",
           "Its owner wanted the paint removed."
         ],
         "answer_index": 1,
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "What does the added sentence on the form change?",
         "options": [
-          "It rules out more than one possible technique.",
-          "It requires the owner to understand how a repair will be done.",
-          "It lets volunteers agree on the result even if they might fix it in different ways.",
-          "It shows that only the owner should carry out the last test."
+          "It limits every volunteer to a single technique for each object.",
+          "It requires the owner to choose how the repair will be carried out.",
+          "It lets volunteers agree on a result without fixing the way to achieve it.",
+          "It makes the owner responsible for carrying out the final test."
         ],
         "answer_index": 2,
         "explanation": "The form records how success should look without specifying which method a volunteer must follow."
@@ -91,9 +91,9 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The passage says how much the workshop charges for a repair.",
+        "prompt": "Repairs at the Salt Lane table are free of charge.",
         "answer": "not_given",
-        "explanation": "It explains the form and the work, but does not mention prices."
+        "explanation": "The passage explains the form and the work, but payment is never mentioned."
       },
       {
         "id": "q8",

@@ -1,0 +1,200 @@
+{
+  "item": {
+    "title": "Twice as many, far better, by far the best",
+    "explanation_text": "A plain comparative says which is bigger. To say how much bigger, put a measuring word before it. Much, far, a lot and considerably show a large difference; slightly, a little and a bit show a small one: “far cheaper”, “slightly older”. Very never goes before a comparative. With plural nouns, use many, far or a lot before more: “many more people”; with uncountable nouns use much: “much more noise”. Exact amounts also go first: “two centimetres longer”, “ten minutes later”.\n\nFor multiples, use twice, three times and so on before as … as: “twice as heavy as”, “three times as many seats as”. Half works in the same way: “half as much sugar as”. A noun of measurement is another option: “three times the size of our flat”, “twice the price”. Many people also say “three times bigger than”; careful writers often avoid it, because it can be read in two ways.\n\nAs … as can be weakened or strengthened: nearly as good as, just as good as, not nearly as good as. The negative may use so: “not so warm as”.\n\nBefore a superlative, use by far or easily: “by far the best”. The second and other ordinal numbers go after the: “the second largest city”.",
+    "contrast_text": "“The new road is twice as long as the old one” gives a ratio. “The new road is twelve kilometres longer than the old one” gives the difference. “The new road is far longer” gives only an impression of the difference.",
+    "common_error_pattern": "Russian в два раза больше, чем and Uzbek ikki baravar ko‘p give “in two times more” or “two times as more”. Use twice as many … as. Another frequent slip is than after as: “twice as big than”. In Russian, намного corresponds to much, never to very: “very better” is impossible.",
+    "tags": [
+      "b2",
+      "comparisons",
+      "multipliers",
+      "degree-adverbs"
+    ],
+    "examples": [
+      {
+        "bad": "This road is very longer than the other one.",
+        "good": "This road is much longer than the other one."
+      },
+      {
+        "bad": "Their garden is twice as big than ours.",
+        "good": "Their garden is twice as big as ours."
+      },
+      {
+        "bad": "She earns in three times more than me.",
+        "good": "She earns three times as much as me."
+      },
+      {
+        "bad": "There were much more visitors this year.",
+        "good": "There were many more visitors this year."
+      },
+      {
+        "bad": "It was by far worst film of the festival.",
+        "good": "It was by far the worst film of the festival."
+      }
+    ],
+    "slug": "b2-measuring-comparisons",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 540,
+    "focus_area": "comparison-degree"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Two suitcases",
+      "instructions": "Choose “as” or “than”.",
+      "prompt_text": "Your suitcase is twice as heavy ___ mine.",
+      "accepted_answers": [
+        "as"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Before a comparative",
+      "instructions": "Choose “very” or “far”.",
+      "prompt_text": "The second question was ___ harder than the first.",
+      "accepted_answers": [
+        "far"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Visitors on Sunday",
+      "instructions": "Choose “much” or “many”.",
+      "prompt_text": "The puppet theatre sells ___ more tickets on Sundays than on weekdays.",
+      "accepted_answers": [
+        "many"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In first place",
+      "instructions": "Complete the sentence with two words that make the superlative stronger. The first is “by”.",
+      "prompt_text": "This is ___ the longest tunnel on the whole route.",
+      "accepted_answers": [
+        "by far"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A small difference",
+      "instructions": "Choose “slightly” or “considerably”.",
+      "prompt_text": "The two brothers are almost the same height; Anvar is only ___ taller.",
+      "accepted_answers": [
+        "slightly"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Speed test",
+      "instructions": "One word is wrong. Correct it and keep the other words.",
+      "prompt_text": "The new printer is three times as fast than the old one.",
+      "accepted_answers": [
+        "The new printer is three times as fast as the old one."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The cheaper café",
+      "instructions": "One word cannot stand before a comparative. Replace it with “much”.",
+      "prompt_text": "Lunch is very cheaper in the side streets.",
+      "accepted_answers": [
+        "Lunch is much cheaper in the side streets."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Twice the number",
+      "instructions": "Rewrite the comparison with “twice as many”. Begin with “The blue team” and use “scored” once only.",
+      "prompt_text": "The red team scored twelve points. The blue team scored twenty-four.",
+      "accepted_answers": [
+        "The blue team scored twice as many points as the red team.",
+        "The blue team scored twice as many points as the red one.",
+        "The blue team scored twice as many points as the red team did.",
+        "The blue team scored twice as many as the red team."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Half the sugar",
+      "instructions": "Rewrite the comparison with “half as much”. Begin with “This recipe uses” and end with “that one”.",
+      "prompt_text": "This recipe uses 100 grams of sugar. That one uses 200 grams.",
+      "accepted_answers": [
+        "This recipe uses half as much sugar as that one."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The other way round",
+      "instructions": "Rewrite the sentence with “not nearly as” and the adjective “comfortable”. Begin with “The bus” and use “is not” or “isn’t”.",
+      "prompt_text": "The train is far more comfortable than the bus.",
+      "accepted_answers": [
+        "The bus is not nearly as comfortable as the train.",
+        "The bus isn’t nearly as comfortable as the train.",
+        "The bus is not nearly as comfortable as the train is.",
+        "The bus isn’t nearly as comfortable as the train is."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "City sizes",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "second / is / largest / city / Khujand / the / in Tajikistan",
+      "accepted_answers": [
+        "Khujand is the second largest city in Tajikistan.",
+        "The second largest city in Tajikistan is Khujand."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Comparing two flats",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “as”, “than”, “much” or “twice”, using each once and changing nothing else.",
+      "prompt_text": "The flat by the park costs (…) as much as the one by the station. It is also (…) quieter, but it is darker (…) I expected, and the kitchen is not so modern (…) the photos suggest.",
+      "accepted_answers": [
+        "The flat by the park costs twice as much as the one by the station. It is also much quieter, but it is darker than I expected, and the kitchen is not so modern as the photos suggest.",
+        "The flat by the park costs twice as much as the one by the station. It is also much quieter, but it is darker than I expected, and the kitchen isn’t so modern as the photos suggest.",
+        "The flat by the park costs twice as much as the one by the station. It’s also much quieter, but it’s darker than I expected, and the kitchen is not so modern as the photos suggest.",
+        "The flat by the park costs twice as much as the one by the station. It’s also much quieter, but it’s darker than I expected, and the kitchen isn’t so modern as the photos suggest.",
+        "The flat by the park costs twice as much as the one by the station. It is also much quieter, but it’s darker than I expected, and the kitchen is not so modern as the photos suggest.",
+        "The flat by the park costs twice as much as the one by the station. It is also much quieter, but it’s darker than I expected, and the kitchen isn’t so modern as the photos suggest.",
+        "The flat by the park costs twice as much as the one by the station. It’s also much quieter, but it is darker than I expected, and the kitchen is not so modern as the photos suggest.",
+        "The flat by the park costs twice as much as the one by the station. It’s also much quieter, but it is darker than I expected, and the kitchen isn’t so modern as the photos suggest."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A runner’s diary",
+      "instructions": "Three comparisons contain a mistake. Rewrite the whole passage. In each comparison, change or add only one word. Replace “very” with “much”.",
+      "prompt_text": "Today was by far hardest run of the month. The hill is twice as steep than the one near my house. Still, I felt very stronger at the end.",
+      "accepted_answers": [
+        "Today was by far the hardest run of the month. The hill is twice as steep as the one near my house. Still, I felt much stronger at the end."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.comparison-degree"
+    }
+  ]
+}

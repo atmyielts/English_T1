@@ -1,146 +1,227 @@
 {
   "item": {
     "slug": "a1-organise-a-key-for-a-late-visitor",
-    "title": "Organise a key for a late visitor",
+    "title": "No party in my flat",
     "level": "A1",
     "mission_type": "social",
-    "context_text": "A friend arrives after you leave for work. A café owner can help with the keys, but the café shuts early.",
-    "objective_text": "Give the visitor a safe pickup plan and a fallback.",
+    "context_text": "You live in a small flat next to the Corner Café. This weekend you visit your parents. Your friend Sam gets your key from Mrs Bell, the owner of the café, and gives your cat some food. Now Sam wants one more thing.",
+    "objective_text": "Say no to a friend in a kind way, give him a better idea and stay friends.",
     "target_vocabulary": [
       "key",
-      "door",
-      "bell",
-      "late",
-      "café"
+      "guest",
+      "party",
+      "quiet",
+      "neighbour",
+      "to feed"
     ],
     "success_conditions": [
-      "Give the visitor a safe pickup plan and a fallback.",
-      "Explain the café closure",
-      "Name a meeting point",
-      "Specify the time"
-    ]
+      "Understand what Sam wants",
+      "Find two good reasons",
+      "Say no in a kind way",
+      "Offer him another idea"
+    ],
+    "cultural_note": "A kind “no” has three parts: “I’m sorry”, a true reason and another idea. You don’t need five reasons. One good one is enough."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the café hours",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Corner Café: Open 8 a.m. to 5 p.m. The owner can hand the key to Sam after three. Ask at the counter.",
-      "estimated_minutes": 3,
+      "title": "Read the chat with Sam",
+      "instructions": "What does Sam want? Read to the end.",
+      "estimated_minutes": 2,
+      "prompt_text": "Sam: Hi! I can feed Milo on Saturday and Sunday. No problem!\nYou: Great! Mrs Bell at the café has my key.\nSam: Good. One question. It’s my birthday on Saturday.\nYou: I know! Happy birthday!\nSam: My room is so small. There is a bed and one chair. Can I have my party in your flat?\nYou: How many people?\nSam: Only fifteen! And music, of course. We can finish at one or two at night.\nSam: Please! You are my best friend.",
       "questions": [
         {
-          "prompt": "Which visitor is named?",
+          "prompt": "Why does Sam have your key this weekend?",
           "options": [
-            "The owner",
-            "Sam",
-            "Nobody"
+            "He feeds your cat",
+            "He lives with you",
+            "He works at the café"
           ],
-          "answer_index": 1,
-          "explanation": "The note authorises Sam to collect the key."
+          "answer_index": 0,
+          "explanation": "He says, “I can feed Milo on Saturday and Sunday.”"
         },
         {
-          "prompt": "When is the pickup window today?",
+          "prompt": "What is the problem with Sam’s room?",
           "options": [
-            "Eight to three",
-            "Three to five",
-            "Five to eight"
+            "It is dirty",
+            "It is too far away",
+            "It is too small"
+          ],
+          "answer_index": 2,
+          "explanation": "“My room is so small. There is a bed and one chair.”"
+        },
+        {
+          "prompt": "When does Sam want to finish the party?",
+          "options": [
+            "At six in the evening",
+            "After twelve at night",
+            "Before ten at night"
           ],
           "answer_index": 1,
-          "explanation": "The owner can give it after three, and the café closes at five."
+          "explanation": "“We can finish at one or two at night.”"
         }
       ]
     },
     {
-      "kind": "listen",
-      "title": "Hear your friend’s travel update",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "Hi! My bus is late. I can get to your street at half past five. I can wait in the park until you come home at six. My phone is still working.",
-      "estimated_minutes": 3,
+      "kind": "read",
+      "title": "Read two notes",
+      "instructions": "These two notes are on the door of your house. Which parts are important for Sam’s party?",
+      "estimated_minutes": 2,
+      "prompt_text": "HOUSE RULES\nQuiet time is from 10 at night to 7 in the morning.\nYou can have six guests in your flat, not more.\n\nDEAR NEIGHBOURS,\nMy baby daughter is ill, and she can’t sleep. She is only four months old. Can you please be very quiet this weekend? You are all so nice!\nThere is free coffee for you in my café next week.\nThank you!\nAnna Bell",
       "questions": [
         {
-          "prompt": "When will Sam reach the street?",
+          "prompt": "How many of Sam’s fifteen guests are OK in your flat?",
           "options": [
-            "3:30",
-            "6:30",
-            "5:30"
+            "Six",
+            "Ten",
+            "All fifteen"
+          ],
+          "answer_index": 0,
+          "explanation": "“You can have six guests in your flat, not more.”"
+        },
+        {
+          "prompt": "Why does Mrs Bell need a quiet weekend?",
+          "options": [
+            "She works at night",
+            "She has a birthday party",
+            "Her baby is ill"
           ],
           "answer_index": 2,
-          "explanation": "Sam says half past five."
+          "explanation": "“My baby daughter is ill, and she can’t sleep.”"
         },
         {
-          "prompt": "Why is the café plan now a problem?",
+          "prompt": "When must the music stop?",
           "options": [
-            "It opens at eight",
-            "Sam cannot use a phone",
-            "It shuts at five"
+            "At seven",
+            "At ten",
+            "At one"
           ],
-          "answer_index": 2,
-          "explanation": "Sam arrives half an hour after closing."
-        }
-      ]
-    },
-    {
-      "kind": "speak",
-      "title": "Call the café",
-      "prompt_text": "You want to cancel the handover. The owner answers your call.",
-      "instructions": "Say who will be late, ask the café to keep the key, and say when you will collect it.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 4,
-      "min_words": 16,
-      "model_answer": "Hi, this is Mel. Sam will be late today. Please keep the key. I will pick it up tomorrow morning. Thank you for your help.",
-      "points": [
-        {
-          "label": "Cancel Sam’s pickup",
-          "any": [
-            "Sam will be late",
-            "Sam is late"
-          ]
-        },
-        {
-          "label": "Ask the café to keep the key",
-          "any": [
-            "keep the key"
-          ]
-        },
-        {
-          "label": "Say when you will collect it",
-          "any": [
-            "tomorrow morning",
-            "tomorrow"
-          ]
+          "answer_index": 1,
+          "explanation": "Quiet time starts at 10 at night."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Confirm where to meet",
-      "prompt_text": "Text Sam before they get off the bus.",
-      "instructions": "Explain why they should skip the café. Confirm what time and where you can meet, and ask for a text if the bus changes again.",
-      "goal": "Give the visitor a safe pickup plan and a fallback.",
-      "estimated_minutes": 10,
-      "min_words": 35,
-      "model_answer": "Hi Sam, the café shuts at five, so please go to the park. I can meet you by the park gate at six. Send me a text if your bus is late again. I will bring another key.",
+      "title": "Say no to Sam",
+      "instructions": "Say no in a kind way. Give him one or two reasons. Then give him another idea: where or when can he have his party?",
+      "prompt_text": "Sam: So, what do you think? Can I tell my friends?",
+      "estimated_minutes": 4,
+      "min_words": 20,
+      "goal": "Sam understands that the answer is no, and why, and he has a new idea for his birthday.",
+      "model_answer": "I’m sorry, Sam, but you can’t have the party in my flat. Mrs Bell’s baby is ill, and she needs to sleep. What about the park? You can have a picnic there with all your friends.",
       "points": [
         {
-          "label": "Explain the café closure",
+          "label": "Say no",
           "any": [
-            "shuts at five",
-            "closes at five"
+            "sorry",
+            "can’t",
+            "cannot",
+            "can not",
+            "no",
+            "not",
+            "don’t",
+            "isn’t"
           ]
         },
         {
-          "label": "Name a meeting point",
+          "label": "Give a reason",
           "any": [
-            "park gate",
-            "gate at the park"
+            "baby",
+            "ill",
+            "sleep*",
+            "quiet",
+            "rule*",
+            "six",
+            "fifteen",
+            "too many",
+            "music",
+            "neighbour*",
+            "neighbor*",
+            "mrs bell",
+            "ten",
+            "noise",
+            "loud",
+            "house"
           ]
         },
         {
-          "label": "Specify the time",
+          "label": "Give another idea",
           "any": [
-            "at six",
-            "6 p.m.",
-            "6pm"
+            "park",
+            "café",
+            "cafe",
+            "restaurant",
+            "cinema",
+            "pizza",
+            "picnic",
+            "next week",
+            "next weekend",
+            "sunday",
+            "afternoon",
+            "help you",
+            "what about",
+            "how about",
+            "another day",
+            "another place",
+            "small party",
+            "small dinner",
+            "six friends",
+            "you can",
+            "we can",
+            "let’s",
+            "river",
+            "outside",
+            "school",
+            "let us"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Talk to Sam on the phone",
+      "instructions": "Sam sounds a little sad. Answer his question. Tell him again where the key is. Then say something nice about his birthday.",
+      "prompt_text": "Sam: OK, I understand. Do you still want me to feed Milo?",
+      "estimated_minutes": 3,
+      "min_words": 12,
+      "goal": "Sam knows what to do and feels that you are still friends.",
+      "model_answer": "Yes, please! Milo loves you. Mrs Bell has the key. Happy birthday, Sam! I have a present for you. Let’s eat a cake together on Monday.",
+      "points": [
+        {
+          "label": "Answer his question",
+          "any": [
+            "yes",
+            "please",
+            "of course",
+            "sure",
+            "he loves",
+            "likes you",
+            "loves you",
+            "he needs",
+            "you can"
+          ]
+        },
+        {
+          "label": "Say where the key is",
+          "any": [
+            "mrs bell",
+            "café",
+            "cafe",
+            "key",
+            "anna"
+          ]
+        },
+        {
+          "label": "Say something about his birthday",
+          "any": [
+            "birthday",
+            "present",
+            "cake",
+            "party",
+            "saturday",
+            "gift",
+            "dinner"
           ]
         }
       ]

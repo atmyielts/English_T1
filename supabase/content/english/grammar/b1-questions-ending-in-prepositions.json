@@ -1,0 +1,204 @@
+{
+  "item": {
+    "slug": "b1-questions-ending-in-prepositions",
+    "title": "Who are you waiting for? Questions with prepositions",
+    "level": "B1",
+    "focus_area": "questions-with-prepositions",
+    "explanation_text": "Many English verbs and adjectives need a preposition: wait for someone, listen to music, be afraid of dogs, be good at maths. In a question, the preposition does not disappear. In everyday English, it stays at the end: “Who are you waiting for?” “What are you afraid of?” “Where are you from?”\n\nBuild the question in the normal way (question word, auxiliary, subject, verb) and then ask yourself: does the answer need a preposition? “I'm waiting for Bek” has for, so the question has for too.\n\nA few useful fixed questions end in this way: “What's it like?” (describe it), “What's it for?” (what is its use), “What are you looking at?”\n\nYou can put the preposition first in very formal writing: “To whom did you send the letter?” In conversation, this sounds stiff.\n\nDo not add a preposition that the verb does not need: “What did you discuss?”, not “What did you discuss about?”\n\nIn Russian, the preposition always comes first: О чём ты думаешь? С кем ты говорил? In Uzbek, the job is done by an ending (nimadan) or a word after it (kim bilan). So learners finish the question and leave the preposition out: “What are you listening?” An English listener feels that something is missing.",
+    "contrast_text": "“What are you looking at?” asks what your eyes are on. “What are you looking for?” asks what you have lost. Only the last word tells them apart.",
+    "common_error_pattern": "Dropping the preposition (“Who are you waiting?”). In Russian it stands at the start (о чём), and in Uzbek it is an ending (nimadan), so the end of the question feels complete without it. Check the answer: “I'm waiting for Bek” means the question needs for.",
+    "tags": [
+      "B1",
+      "questions",
+      "prepositions",
+      "verb patterns"
+    ],
+    "examples": [
+      {
+        "bad": "What are you listening?",
+        "good": "What are you listening to?"
+      },
+      {
+        "bad": "Who you went with?",
+        "good": "Who did you go with?"
+      },
+      {
+        "bad": "What is she afraid?",
+        "good": "What is she afraid of?"
+      },
+      {
+        "bad": "What did you discuss about?",
+        "good": "What did you discuss?"
+      }
+    ],
+    "status": "published",
+    "sort_order": 470
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Outside the station",
+      "instructions": "Choose the right word.",
+      "prompt_text": "A: Who are you waiting ___? B: My sister. Her bus is late. (to / on / for)",
+      "accepted_answers": [
+        "for"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Headphones",
+      "instructions": "Choose the right word.",
+      "prompt_text": "A: What are you listening ___? B: A podcast about space. (at / to / for)",
+      "accepted_answers": [
+        "to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Under the sofa",
+      "instructions": "Choose the right word.",
+      "prompt_text": "A: What are you looking ___? B: My other sock. (at / for / after)",
+      "accepted_answers": [
+        "for"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Fears",
+      "instructions": "Write one word.",
+      "prompt_text": "A: What are you afraid ___? B: Spiders. I can't even look at a picture of one.",
+      "accepted_answers": [
+        "of"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Lost and found",
+      "instructions": "Write one word.",
+      "prompt_text": "A: Who does this jacket belong ___? B: It's mine, thank you!",
+      "accepted_answers": [
+        "to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A good book",
+      "instructions": "Write one word.",
+      "prompt_text": "A: What is the book ___? B: It's the story of a lost dog.",
+      "accepted_answers": [
+        "about"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the cinema",
+      "instructions": "Write one word.",
+      "prompt_text": "A: Who did you go to the cinema ___? B: My cousins.",
+      "accepted_answers": [
+        "with"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Music",
+      "instructions": "One word is missing. Write the whole question.",
+      "prompt_text": "What kind of music do you listen?",
+      "accepted_answers": [
+        "What kind of music do you listen to?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The concert",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Who you went to the concert with?",
+      "accepted_answers": [
+        "Who did you go to the concert with?",
+        "Whom did you go to the concert with?",
+        "With whom did you go to the concert?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Your strong side",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "What you are good at?",
+      "accepted_answers": [
+        "What are you good at?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Job hunting",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "for / job / did / which / apply / you",
+      "accepted_answers": [
+        "Which job did you apply for?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A worried face",
+      "instructions": "Write a question. Ask about the words in CAPITAL LETTERS.",
+      "prompt_text": "She is worried about HER EXAM.",
+      "accepted_answers": [
+        "What is she worried about?",
+        "What's she worried about?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Pocket money",
+      "instructions": "Write a question. Ask about the words in CAPITAL LETTERS.",
+      "prompt_text": "He spends his money on TRAINERS.",
+      "accepted_answers": [
+        "What does he spend his money on?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A new flat",
+      "instructions": "Write a question to your friend. Ask about the words in CAPITAL LETTERS.",
+      "prompt_text": "I share a flat with MY COUSIN.",
+      "accepted_answers": [
+        "Who do you share a flat with?",
+        "Who do you share the flat with?",
+        "Who do you share your flat with?",
+        "Whom do you share a flat with?",
+        "Whom do you share the flat with?",
+        "Whom do you share your flat with?",
+        "With whom do you share a flat?",
+        "With whom do you share the flat?",
+        "With whom do you share your flat?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.questions-with-prepositions"
+    }
+  ]
+}

@@ -22,8 +22,8 @@
         "prompt": "What does the writer learn by helping at the run?",
         "options": [
           "Only Alex can put up a route sign.",
-          "People prefer running past the picnic tables.",
-          "The route needs checking from the runner’s point of view.",
+          "Most people would rather run past the picnic tables.",
+          "Signs should be checked as a runner sees them.",
           "The long route is always easier to mark."
         ],
         "answer_index": 2,
@@ -50,7 +50,7 @@
         "prompt": "Why did the writer move the sign?",
         "options": [
           "Alex needed the sign at the gate.",
-          "The original sign pointed runners towards the wrong path.",
+          "It pointed to the wrong path.",
           "The narrow path was too crowded before the start.",
           "The route sheet had changed the time of the race."
         ],

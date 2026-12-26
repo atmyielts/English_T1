@@ -1,0 +1,123 @@
+{
+  "item": {
+    "slug": "a1-its-two-in-the-morning-here",
+    "title": "It’s Two in the Morning Here",
+    "level": "A1",
+    "summary": "Timur wants to call his sister in Tokyo, but he forgets about the time.",
+    "content_markdown": "**Timur:** Hi, Sevara! How is Tokyo? My homework is finished and I want to talk. Can I call you now?\n\n**Sevara:** Timur, it’s two in the morning here! I was asleep.\n\n**Timur:** Oh no, sorry! It’s ten in the evening in Tashkent. Mum and Dad are watching TV.\n\n**Sevara:** Tokyo is four hours ahead of you. When you eat lunch at one, it’s five o’clock here.\n\n**Timur:** So when can I call?\n\n**Sevara:** I have work today, but I’m home at four. That’s twelve o’clock for you.\n\n**Timur:** At twelve I’m usually at school. But tomorrow is Sunday, so it’s OK!\n\n**Sevara:** Great. And put Mum on the phone, too. I want to ask her about her soup. I made it on Friday, and it was terrible!\n\n**Timur:** Ha ha! Good night, Sevara. Or good morning?",
+    "category": "Everyday",
+    "theme": "time in two cities",
+    "tone": "sky",
+    "read_time_minutes": 2,
+    "is_hot": false,
+    "metadata": {
+      "genre": "messages",
+      "word_count": 136
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the problem at the start?",
+        "options": [
+          "Timur writes when his sister is asleep.",
+          "Sevara cannot find her phone in Tokyo.",
+          "Timur cannot finish his homework.",
+          "Sevara does not want to talk to her family."
+        ],
+        "answer_index": 0,
+        "explanation": "Timur wants to call, but Sevara says, “It’s two in the morning here! I was asleep.”"
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "It is one o’clock in the afternoon in Tashkent. What time is it in Tokyo?",
+        "options": [
+          "Nine in the morning",
+          "One in the afternoon",
+          "Four in the afternoon",
+          "Five in the afternoon"
+        ],
+        "answer_index": 3,
+        "explanation": "Sevara says, “When you eat lunch at one, it’s five o’clock here.”"
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why can Timur call at twelve tomorrow?",
+        "options": [
+          "His lunch is always at twelve.",
+          "He does not have school that day.",
+          "Sevara does not have work that day.",
+          "His mother comes home at twelve."
+        ],
+        "answer_index": 1,
+        "explanation": "At twelve he is usually at school, but tomorrow is Sunday."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "“Tokyo is four hours ahead of you” means…",
+        "options": [
+          "Tokyo is near Tashkent",
+          "the days are longer in Tokyo",
+          "it is later in Tokyo",
+          "you can fly there in four hours"
+        ],
+        "answer_index": 2,
+        "explanation": "It is ten in the evening in Tashkent and already two in the morning in Tokyo, so the time in Tokyo is later."
+      },
+      {
+        "id": "q5",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Timur’s parents are asleep when he writes to Sevara.",
+        "answer": "false",
+        "explanation": "Timur says, “Mum and Dad are watching TV.”"
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Sevara wants to speak to her mother.",
+        "answer": "true",
+        "explanation": "She asks Timur to put their mother on the phone because she has a question about soup."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Sevara lives in Tokyo with a friend.",
+        "answer": "not_given",
+        "explanation": "She writes about her work and her soup, but she does not say who lives with her."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Sevara is home from work at ___. She made her mother’s ___ on Friday.",
+        "answers": [
+          [
+            "four"
+          ],
+          [
+            "soup"
+          ]
+        ],
+        "word_bank": [
+          "soup",
+          "one",
+          "four",
+          "lunch"
+        ],
+        "explanation": "Sevara says, “I’m home at four,” and she tells Timur about the terrible soup."
+      }
+    ]
+  },
+  "children": []
+}

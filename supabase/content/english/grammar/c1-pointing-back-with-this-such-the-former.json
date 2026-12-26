@@ -1,0 +1,185 @@
+{
+  "item": {
+    "title": "Pointing back: this delay, such cases, the former",
+    "explanation_text": "Good writing keeps telling the reader what each sentence refers to. It normally continues talking about one thing already named: “The bridge was closed. It had been damaged by ice.” This can take a whole idea and move it forward: “The bridge was closed. This surprised nobody.” If more than one idea is available, add a summary noun, which also shows how you see the idea: this delay, this claim, this advantage. That often places an idea at a distance, sometimes because the writer doubts it: “That argument no longer convinces anyone.”\n\nSuch means “of the kind just described”. It goes before a plural or uncountable noun directly, and before a/an with a singular countable noun: “such cases”, “such behaviour”, “such a mistake”. Numbers and words like one, no, any and many go before it: “no such rule”, “many such villages”.\n\nThe former and the latter choose between two items named immediately before, in the same order. They belong to formal writing. With three or more items, repeat the noun or use the first and the last. In speech, people simply repeat the name. All these words fail in the same way: when the reader has to search for the item. If two nouns could match, name the one you mean.",
+    "contrast_text": "“Sales fell in May. It worried the owners” is possible, but it points back weakly, and the reader may look for a single noun. “Sales fell in May. This worried the owners” takes the whole event more clearly. “Sales fell in May. This fall worried the owners” leaves no doubt.",
+    "common_error_pattern": "Russian это and Uzbek bu match both it and this, so learners often choose it for a whole situation, where this would be clearer. With such, transfer from такой gives “a such problem” or “such problem” without an article. Do not use the latter for the last of three or more items.",
+    "tags": [
+      "c1",
+      "cohesion",
+      "reference-words",
+      "summary-nouns"
+    ],
+    "examples": [
+      {
+        "bad": "She interrupts everybody. A such behaviour is hard to forgive.",
+        "good": "She interrupts everybody. Such behaviour is hard to forgive."
+      },
+      {
+        "bad": "I have never heard of a such rule.",
+        "good": "I have never heard of such a rule."
+      },
+      {
+        "bad": "We grow apples, pears and plums, and the latter sell best.",
+        "good": "We grow apples, pears and plums, and the plums sell best."
+      },
+      {
+        "bad": "There is not such law in this country.",
+        "good": "There is no such law in this country."
+      }
+    ],
+    "slug": "c1-pointing-back-with-this-such-the-former",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 430,
+    "focus_area": "text-reference"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "An honest seller",
+      "instructions": "Choose “it” or “this”. The word goes with a noun that sums up the first sentence.",
+      "prompt_text": "The stallholder ran after us with our forgotten change. ___ honesty impressed us.",
+      "accepted_answers": [
+        "this"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One object, two sentences",
+      "instructions": "Choose “it” or “this”. The word simply continues talking about the clock.",
+      "prompt_text": "My aunt left me a wall clock. ___ has not worked since 1994, but I like the painted flowers around the numbers.",
+      "accepted_answers": [
+        "it"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The kind already described",
+      "instructions": "Complete the sentence with two words that mean “a … of this kind”.",
+      "prompt_text": "The lift stopped between floors for an hour. Nobody had prepared us for ___ situation.",
+      "accepted_answers": [
+        "such a"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two routes",
+      "instructions": "Choose “former” or “latter”.",
+      "prompt_text": "You can go by the coast road or the tunnel. The ___ has sea views; the other is simply faster.",
+      "accepted_answers": [
+        "former"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A noun that sums up",
+      "instructions": "Choose the noun that fits what the first sentence describes: “refusal”, “promise” or “invitation”.",
+      "prompt_text": "The landlord said he would mend the roof before the rains. This ___ has been made every year since 2019.",
+      "accepted_answers": [
+        "promise"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A complaint about a queue",
+      "instructions": "The words before the noun are in the wrong order. Correct them.",
+      "prompt_text": "I have never seen a such long queue for bread.",
+      "accepted_answers": [
+        "I have never seen such a long queue for bread."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Three hobbies",
+      "instructions": "“The latter” cannot be used here. Replace it with the name of the activity.",
+      "prompt_text": "She paints, swims and collects stamps, and the latter takes up most of her evenings.",
+      "accepted_answers": [
+        "She paints, swims and collects stamps, and collecting stamps takes up most of her evenings.",
+        "She paints, swims and collects stamps, and stamp collecting takes up most of her evenings.",
+        "She paints, swims and collects stamps, and the stamp collecting takes up most of her evenings."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "No rule at all",
+      "instructions": "Rewrite the second sentence with “no such”. Begin with “There is”. Write only the second sentence.",
+      "prompt_text": "My cousin says you must tip the bus driver. A rule of this kind does not exist.",
+      "accepted_answers": [
+        "There is no such rule.",
+        "There’s no such rule."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Give the idea a name",
+      "instructions": "Rewrite the second sentence. Replace “This” with “This” and a noun formed from the verb “decide”. Write only the second sentence.",
+      "prompt_text": "The club decided to admit beginners. This doubled its membership.",
+      "accepted_answers": [
+        "This decision doubled its membership."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "One pair, two answers",
+      "instructions": "Rewrite the second sentence, using “the former” and “the latter” in place of the two names. Write only the second sentence.",
+      "prompt_text": "The choir has two soloists, Aziza and Kamron. Aziza sings from memory, while Kamron needs the score.",
+      "accepted_answers": [
+        "The former sings from memory, while the latter needs the score."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Villages like this one",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "lost / Many / have / their only shop / such villages",
+      "accepted_answers": [
+        "Many such villages have lost their only shop."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A paragraph for a town guide",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “it”, “such” or “this”, using each once and changing nothing else.",
+      "prompt_text": "The old mill was turned into a library in one summer. (…) speed amazed the town, because (…) projects usually take years. Today the building is full every evening, and (…) even has a tea room.",
+      "accepted_answers": [
+        "The old mill was turned into a library in one summer. This speed amazed the town, because such projects usually take years. Today the building is full every evening, and it even has a tea room."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A student’s essay",
+      "instructions": "The words in brackets are vague or wrong. Rewrite the whole passage, replacing each pair of brackets with “the former”, “such a” or “This habit” and using each once.",
+      "prompt_text": "Many students reread their notes, while a few test themselves. Rereading feels productive. (It) is hard to break, although (a such) method wastes time. If you compare rereading and testing, only the latter shows what you have forgotten; (it) merely makes the page look familiar.",
+      "accepted_answers": [
+        "Many students reread their notes, while a few test themselves. Rereading feels productive. This habit is hard to break, although such a method wastes time. If you compare rereading and testing, only the latter shows what you have forgotten; the former merely makes the page look familiar."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.text-reference"
+    }
+  ]
+}

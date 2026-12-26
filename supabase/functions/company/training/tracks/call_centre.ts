@@ -66,14 +66,14 @@ export const track = buildTrack({
     {
       slug: 'apology-email', kind: 'email',
       title: ['An apology email after a complaint', 'Письмо с извинениями после жалобы', 'Shikoyatdan keyingi uzr xati'],
-      situation: ["Mr. Farhod Ergashev was charged twice for order 88213 at Bozor24 and called three times. The extra 65,000 soums will be returned within five working days. Write to him: apologise, confirm the refund, give the reference number R-5521 and say how to contact you.", "С господина Фарходa Эргашева дважды списали оплату за заказ 88213 в Bozor24, и он звонил три раза. Лишние 65 000 сумов вернутся в течение пяти рабочих дней. Напишите ему: извинитесь, подтвердите возврат, укажите номер обращения R-5521 и способ связи.", "Janob Farhod Ergashevdan Bozor24 dagi 88213-buyurtma uchun ikki marta pul yechilgan va u uch marta qo‘ng‘iroq qilgan. Ortiqcha 65 000 so‘m besh ish kunida qaytariladi. Unga yozing: uzr so‘rang, qaytarishni tasdiqlang, R-5521 murojaat raqamini va bog‘lanish yo‘lini ayting."],
+      situation: ["Mr. Farhod Ergashev was charged twice for order 88213 at Bozor24 and called three times. The extra 65,000 soums will be returned within five working days. Write to him: apologise, confirm the refund, give the reference number R-5521 and say how to contact you.", "С господина Фарходa Эргашева дважды списали оплату за заказ 88213 в Bozor24, и он звонил три раза. Лишние 65 000 сумов вернутся в течение пяти рабочих дней. Напишите ему: извинитесь, подтвердите возврат, укажите номер обращения R-5521 и способ связи.", "Janob Farhod Ergashevdan Bozor24dagi 88213-buyurtma uchun ikki marta pul yechilgan va u uch marta qo‘ng‘iroq qilgan. Ortiqcha 65 000 so‘m besh ish kunida qaytariladi. Unga yozing: uzr so‘rang, qaytarishni tasdiqlang, R-5521 murojaat raqamini va bog‘lanish yo‘lini ayting."],
       starter: "Subject: Your refund for order 88213\n\nDear Mr Ergashev,\n\nI am very sorry that …\n\nWe have …\n\nYour reference number is …\n\nKind regards,",
       check: ["Apologises clearly once", "Confirms the amount and the time", "Gives the reference number", "Has a polite, calm tone"],
     },
     {
       slug: 'shift-handover', kind: 'report',
       title: ['A shift handover report', 'Отчёт при передаче смены', 'Smena topshirish hisoboti'],
-      situation: ["You are a shift lead ending the evening shift. 412 calls were answered, average wait 3 minutes (target 2), a network outage in Chilonzor caused about 90 calls and is still open, two agents went home sick. Write the handover for the night shift lead.", "Вы старший вечерней смены. Принято 412 звонков, среднее ожидание 3 минуты (цель 2), авария сети в Чиланзаре вызвала около 90 звонков и ещё не устранена, два оператора ушли домой по болезни. Напишите передачу смены для старшего ночной смены.", "Siz kechki smena rahbarisiz. 412 ta qo‘ng‘iroq qabul qilindi, o‘rtacha kutish 3 daqiqa (maqsad 2), Chilonzordagi tarmoq nosozligi 90 ga yaqin qo‘ng‘iroqqa sabab bo‘ldi va hali bartaraf etilmagan, ikki operator kasal bo‘lib uyiga ketdi. Tungi smena rahbari uchun smena topshirish hisobotini yozing."],
+      situation: ["You are a shift lead ending the evening shift. 412 calls were answered, average wait 3 minutes (target 2), a network outage in Chilonzor caused about 90 calls and is still open, two agents went home sick. Write the handover for the night shift lead.", "Вы старший вечерней смены. Принято 412 звонков, среднее ожидание 3 минуты (цель 2), авария сети в Чиланзаре вызвала около 90 звонков и ещё не устранена, два оператора ушли домой по болезни. Напишите передачу смены для старшего ночной смены.", "Siz kechki smena rahbarisiz. 412 ta qo‘ng‘iroq qabul qilindi, o‘rtacha kutish 3 daqiqa (reja — 2), Chilonzordagi tarmoq nosozligi 90 ga yaqin qo‘ng‘iroqqa sabab bo‘ldi va hali bartaraf etilmagan, ikki operator kasal bo‘lib uyiga ketdi. Tungi smena rahbari uchun smena topshirish hisobotini yozing."],
       starter: "Evening shift handover\n\nNumbers:\nOpen issues:\nStaff:\nPlease watch:",
       check: ["Gives the key numbers against the target", "Explains the open issue and what callers should be told", "Mentions staffing", "Says clearly what the next lead must do"],
     },
@@ -91,7 +91,7 @@ export const track = buildTrack({
       title: ['Opening a call', 'Как начать разговор', 'Qo‘ng‘iroqni boshlash'],
       goal: ["By the end you can answer a call, say who you are and find out what the caller needs.", "В конце урока вы сможете ответить на звонок, представиться и узнать, что нужно клиенту.", "Dars oxirida qo‘ng‘iroqqa javob berib, o‘zingizni tanishtira olasiz va mijozga nima kerakligini bilib olasiz."],
       phrases: [
-        ["Thank you for calling TezNet. This is Dilshod.", "Спасибо, что позвонили в TezNet. Меня зовут Дильшод.", "TezNet ga qo‘ng‘iroq qilganingiz uchun rahmat. Men Dilshodman."],
+        ["Thank you for calling TezNet. This is Dilshod.", "Спасибо, что позвонили в TezNet. Меня зовут Дильшод.", "TezNetga qo‘ng‘iroq qilganingiz uchun rahmat. Men Dilshodman."],
         ["How can I help you today?", "Чем могу помочь?", "Bugun sizga qanday yordam bera olaman?"],
         ["May I have your name, please?", "Подскажите, пожалуйста, ваше имя.", "Ismingizni aytib yuborasizmi?"],
         ["Could you spell that for me, please?", "Не могли бы вы продиктовать по буквам?", "Harflab aytib bera olasizmi?"],
@@ -110,7 +110,7 @@ export const track = buildTrack({
         ["queue", "очередь", "navbat"],
         ["headset", "гарнитура", "quloqchin-mikrofon"],
       ],
-      setting: ["An inbound call at TezNet, a fictional internet provider in Tashkent.", "Входящий звонок в TezNet, вымышленного интернет-провайдера в Ташкенте.", "Toshkentdagi to‘qima internet provayderi TezNet ga kelgan qo‘ng‘iroq."],
+      setting: ["An inbound call at TezNet, a fictional internet provider in Tashkent.", "Входящий звонок в TezNet, вымышленный интернет-провайдер в Ташкенте.", "Toshkentdagi xayoliy internet provayderi TezNetga kelgan qo‘ng‘iroq."],
       who: ['Agent', 'Caller'],
       lines: [
         "Thank you for calling TezNet. This is Dilshod. How can I help you today?",
@@ -128,10 +128,10 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What do you say first when you answer a call?", ["What do you want?", "Thank you for calling TezNet. This is Dilshod.", "Hello, who are you?"], 1],
-          ["You did not hear the caller. What do you say?", ["Sorry, could you say that again?", "Speak louder!", "I don't understand you."], 0],
-          ["You want to end the call politely. What do you ask?", ["Are you finished?", "Can I go now?", "Is there anything else I can help you with?"], 2],
-          ["Choose the correct sentence.", ["May I have your name, please?", "May I your name, please?", "May have I your name, please?"], 0],
+          ["What do you say first when you answer a call?", ['Thank you for calling TezNet. This is Dilshod.', 'Hello, this is TezNet. Who are you, please?', "Hello, I'm listening. What happened?"], 0],
+          ["You did not hear the caller. What do you say?", ['Sorry, could you say me that again?', "Sorry, you don't speak clearly.", 'Sorry, could you say that again?'], 2],
+          ["You want to end the call politely. What do you ask?", ['Is that all, or do you want to talk?', 'Is there anything else I can help you with?', 'Can I close the call now, please?'], 1],
+          ["Choose the correct sentence.", ['May I to have your name, please?', 'May I have your name, please?', 'May have I your name, please?'], 1],
         ),
         gap(["spell", "check", "help", "line", "queue"],
           ["How can I ___ you today?", "help"],
@@ -197,10 +197,10 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Why do you ask two questions?", ["For security.", "To make the call longer.", "To sell something."], 0],
-          ["The details are wrong. What do you say?", ["You are lying.", "I'm sorry, those details don't match.", "Call later."], 1],
-          ["How do you check a number?", ["Forget it.", "Ask the caller to call again.", "Read it back to the caller."], 2],
-          ["Choose the correct question.", ["What your date of birth is?", "What is your date of birth?", "What date of birth you have?"], 1],
+          ["Why do you ask two questions?", ['To check that the caller owns the account', 'To find out how much the caller pays', 'To help the caller remember the number'], 0],
+          ["The details are wrong. What do you say?", ["I'm sorry, you gave me a false name and date.", "No problem, I can see that you're nervous today.", "I'm sorry, those details don't match."], 2],
+          ["How do you check a number?", ['Ask another agent to write it down.', 'Tell the caller to send it by email.', 'Read it back to the caller.'], 2],
+          ["Choose the correct question.", ['What is your date of birth?', 'What your date of birth is?', 'When is your date of born?'], 0],
         ),
         gap(["security", "read", "match", "confirming", "share"],
           ["For ___, I need to ask you two questions.", "security"],
@@ -249,7 +249,7 @@ export const track = buildTrack({
         ["call back", "перезванивать", "qayta qo‘ng‘iroq qilmoq", "phrasal verb"],
         ["moment", "момент, минута", "lahza, daqiqa"],
       ],
-      setting: ["A caller needs help from another department of TezNet.", "Клиенту нужна помощь другого отдела TezNet.", "Mijozga TezNet ning boshqa bo‘limi yordami kerak."],
+      setting: ["A caller needs help from another department of TezNet.", "Клиенту нужна помощь другого отдела TezNet.", "Mijozga TezNetning boshqa bo‘limi yordami kerak."],
       who: ['Agent', 'Caller'],
       lines: [
         "Could you hold for a moment, please? I need to check your payment.",
@@ -265,9 +265,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["You need time to check something. What do you say?", ["Wait.", "Could you hold for a moment, please?", "Stop talking, please."], 1],
-          ["You come back to the caller. What do you say first?", ["Thank you for holding.", "Are you still there or not?", "OK. So."], 0],
-          ["The caller needs another team. What do you say?", ["I can't do that. Goodbye.", "It's not my job.", "I'll transfer you to our billing department."], 2],
+          ["You need time to check something. What do you say?", ['Could you hold me for a moment, please?', 'Could you hold for a moment, please?', "Don't hang up, I'm busy with something."], 1],
+          ["You come back to the caller. What do you say first?", ['Thank you for holding.', 'Thank you for calling.', 'Are you still there?'], 0],
+          ["The caller needs another team. What do you say?", ['You should find the number of our billing team.', "I'll transfer you to our billing department.", "I'll transfer our billing department to you."], 1],
         ),
         gap(["hold", "transfer", "back", "keep", "off"],
           ["Could you ___ for a moment, please?", "hold", "wait"],
@@ -334,10 +334,10 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which question finds out when the problem began?", ["Where is your router?", "When did this start?", "Who are you?"], 1],
-          ["What is the best instruction?", ["First, please turn off the router.", "Router off now.", "You must to turn off router."], 0],
-          ["A technician will come. What do you tell the customer?", ["Maybe someone comes.", "We'll see.", "He will come tomorrow between ten and twelve."], 2],
-          ["Choose the correct sentence.", ["Have you tried restart the router?", "Have you tried restarting the router?", "Did you tried restarting the router?"], 1],
+          ["Which question finds out when the problem began?", ['How long does it take?', 'Where is the router?', 'When did this start?'], 2],
+          ["What is the best instruction?", ['First, please turn off the router.', 'First, please to turn off router.', 'Do something with the router.'], 0],
+          ["A technician will come. What do you tell the customer?", ['He will come when he has some time.', 'He came yesterday between ten and twelve.', 'He will come tomorrow between ten and twelve.'], 2],
+          ["Choose the correct sentence.", ['Have you tried restart the router?', 'Have you tried restarting the router?', 'Did you tried restarting the router?'], 1],
         ),
         gap(["tell", "turn", "wait", "book", "tried"],
           ["Can you ___ me exactly what happened?", "tell"],
@@ -384,7 +384,7 @@ export const track = buildTrack({
         ["escalate", "передавать выше", "yuqoriga yetkazmoq"],
         ["calm down", "успокаиваться", "tinchlanmoq", "phrasal verb; do not say this to a caller"],
       ],
-      setting: ["A customer of the fictional online shop Bozor24 was charged twice and is angry.", "С клиента вымышленного интернет-магазина Bozor24 списали деньги дважды, и он возмущён.", "To‘qima Bozor24 onlayn do‘koni mijozidan ikki marta pul yechilgan va uning jahli chiqqan."],
+      setting: ["A customer of the fictional online shop Bozor24 was charged twice and is angry.", "С клиента вымышленного интернет-магазина Bozor24 списали деньги дважды, и он возмущён.", "Xayoliy Bozor24 onlayn do‘koni mijozidan ikki marta pul yechilgan va uning jahli chiqqan."],
       who: ['Agent', 'Caller'],
       lines: [
         "Thank you for calling Bozor24. This is Nodira. How can I help you?",
@@ -402,10 +402,10 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which phrase shows understanding?", ["Calm down, please.", "I understand why you're upset.", "That's not my problem."], 1],
-          ["What should you do first with an angry caller?", ["Listen and let them explain.", "Explain the company rules.", "Put them on hold at once."], 0],
-          ["Which sentence offers a solution?", ["There is nothing to do.", "You should read the rules.", "Here's what I can do for you."], 2],
-          ["The caller wants a manager. What is the best answer?", ["No. Managers are busy.", "I'd be happy to ask my manager to call you today.", "Call the head office yourself."], 1],
+          ["Which phrase shows understanding?", ["I understand why you're upset.", "I understand, but it's only 65,000 soums.", "You don't need to be upset about this."], 0],
+          ["What should you do first with an angry caller?", ['Explain the refund rules.', 'Ask for the reference number.', 'Listen and let them explain.'], 2],
+          ["Which sentence offers a solution?", ["Here's what you did wrong at the start.", "Here's what I can do for you.", "Here's the number of our head office."], 1],
+          ["The caller wants a manager. What is the best answer?", ["I'm afraid my manager will only say the same thing to you.", "I can't do that, but you can write a complaint on our website.", "I'd be happy to ask my manager to call you today."], 2],
         ),
         gap(["upset", "sorry", "understand", "personally", "refund"],
           ["I understand why you're ___.", "upset", "angry"],
@@ -472,9 +472,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What should you ask early in an outbound call?", ["Why don't you buy more?", "Is this a good time to talk?", "How much do you earn?"], 1],
-          ["The customer says no. What is the best reply?", ["I understand. Thank you for your time.", "You are making a mistake.", "I will call you every day."], 0],
-          ["Which sentence links the offer to the customer's need?", ["This is our newest plan.", "Everyone is buying this.", "Based on what you said, this plan could suit you."], 2],
+          ["What should you ask early in an outbound call?", ['Is your internet slow because of us?', 'Is this a good time to talk?', 'Do you want to pay by card today?'], 1],
+          ["The customer says they are not interested. What is the best reply?", ['I understand. Thank you for your time.', "I understand, but you'll be sorry later.", "Then I'll call again tomorrow."], 0],
+          ["Which sentence links the offer to the customer's need?", ['This is our newest plan, and a lot of people have bought it already.', "If you buy this plan today, I'll be very happy.", 'Based on what you said, this plan could suit you.'], 2],
         ),
         gap(["time", "suit", "cancel", "free", "because"],
           ["Is this a good ___ to talk?", "time"],
@@ -523,7 +523,7 @@ export const track = buildTrack({
         ["resolve", "решать, устранять", "hal qilmoq"],
         ["expectation", "ожидание", "kutilgan natija"],
       ],
-      setting: ["Two agents at Bozor24 discuss a reply to a customer who was charged twice.", "Два оператора Bozor24 обсуждают ответ клиенту, с которого дважды списали деньги.", "Bozor24 ning ikki operatori ikki marta pul yechilgan mijozga javobni muhokama qilmoqda."],
+      setting: ["Two agents at Bozor24 discuss a reply to a customer who was charged twice.", "Два оператора Bozor24 обсуждают ответ клиенту, с которого дважды списали деньги.", "Bozor24ning ikki operatori ikki marta pul yechilgan mijozga javobni muhokama qilmoqda."],
       who: ['Senior agent', 'Agent'],
       lines: [
         "Have you written to Mr Ergashev yet? He has called three times, so the email matters.",
@@ -539,9 +539,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which sentence sets a clear expectation?", ["The refund will come soon.", "You should see the money within five working days.", "We are looking at it."], 1],
-          ["Which is the most professional apology?", ["Please accept our apologies for the inconvenience.", "Sorry, these things happen.", "It was not our fault, but sorry."], 0],
-          ["Why ask for a reference number in replies?", ["To make the email longer.", "To stop customers replying.", "So any agent can find the case quickly."], 2],
+          ["Which sentence sets a clear expectation?", ['You should see the money within five working days.', 'You should see the money soon, if our system works.', "We're looking at your problem, so please wait a little longer."], 0],
+          ["Which is the most professional apology?", ['Please accept that mistakes like this sometimes happen.', 'Please accept our apologies for the inconvenience.', "We're sorry if you think that there was a problem."], 1],
+          ["Why ask for a reference number in replies?", ['So any agent can find the case quickly', 'So the customer can see the money sooner', "So the customer doesn't write again"], 0],
         ),
         gap(["further", "issued", "quote", "prevent", "patience"],
           ["___ to our conversation today, I am writing to confirm your refund.", "further"],
@@ -573,9 +573,9 @@ export const track = buildTrack({
       goal: ["By the end you can give fair feedback on a call, discuss service targets and hand over a shift.", "В конце урока вы сможете давать объективную обратную связь по звонку, обсуждать показатели и передавать смену.", "Dars oxirida qo‘ng‘iroq bo‘yicha xolis fikr bera olasiz, xizmat ko‘rsatkichlarini muhokama qilasiz va smenani topshira olasiz."],
       phrases: [
         ["Your tone was excellent throughout the call.", "Ваш тон был отличным на протяжении всего звонка.", "Butun qo‘ng‘iroq davomida ohangingiz a’lo edi."],
-        ["One thing to work on is verification.", "Над чем стоит поработать, так это проверка личности.", "Ustida ishlash kerak bo‘lgan narsa — shaxsni tekshirish."],
+        ["One thing to work on is verification.", "Над проверкой личности клиента ещё нужно поработать.", "Mijoz shaxsini tekshirish ustida hali ishlash kerak."],
         ["How did you feel the call went?", "Как, по-вашему, прошёл звонок?", "Sizningcha, qo‘ng‘iroq qanday o‘tdi?"],
-        ["Our average wait time is above target.", "Наше среднее время ожидания выше цели.", "O‘rtacha kutish vaqtimiz maqsaddan yuqori."],
+        ["Our average wait time is above target.", "Среднее время ожидания у нас больше планового.", "O‘rtacha kutish vaqtimiz rejadagidan uzoqroq."],
         ["We answered eighty percent of calls within twenty seconds.", "Мы ответили на восемьдесят процентов звонков в течение двадцати секунд.", "Qo‘ng‘iroqlarning sakson foiziga yigirma soniya ichida javob berdik."],
         ["The outage in Chilonzor is still open.", "Авария в Чиланзаре ещё не устранена.", "Chilonzordagi uzilish hali bartaraf etilmagan."],
         ["Please tell callers the engineers expect to finish by midnight.", "Сообщайте клиентам, что инженеры планируют закончить к полуночи.", "Mijozlarga muhandislar yarim tungacha tugatishni rejalashtirayotganini ayting."],
@@ -609,9 +609,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which feedback is about behaviour and is specific?", ["You are careless.", "You skipped verification in the second call.", "Your calls are bad."], 1],
-          ["What is an abandoned call?", ["A caller hangs up while waiting.", "A call with bad sound.", "A call that lasts too long."], 0],
-          ["What should a good handover include?", ["Only good news.", "Personal opinions about colleagues.", "Numbers, open issues and what the next lead must do."], 2],
+          ["Which feedback is about behaviour and is specific?", ['You should be more careful with calls.', 'You skipped verification in the second call.', "You didn't sound interested this week."], 1],
+          ["What is an abandoned call?", ['The agent ends the call too early', 'The caller is sent to the wrong team', 'The caller hangs up while waiting'], 2],
+          ["What should a good handover include?", ['The names of the agents who made mistakes', 'Only the problems that are already solved', 'Numbers, open issues and the next steps'], 2],
         ),
         gap(["target", "open", "feel", "agree", "work"],
           ["Our average wait time is above ___.", "target"],

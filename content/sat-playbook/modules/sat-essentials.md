@@ -137,6 +137,8 @@ The report also gives **percentiles** and a **score range** based on the standar
 
 For a sense of scale, College Board's published user-group percentiles place a total of **1000 at about the 47th percentile, 1200 at about the 75th and 1400 at about the 93rd**. The module [Score Goals and Study Plans](https://playbook.sat.schood.online/score-goals-and-study-plans) uses these tables to help you set a target.
 
+**New in spring 2027: a science score.** Score reports from spring 2027 also show a Science Practices and Foundations score, from 65 to 95. It is worked out from Reading and Writing and Math questions you already answer, so there is no science section, no extra time and nothing extra to study. It does not count towards your 400–1600 total, and College Board does not send it to colleges. Students who take the SAT under some US state contracts will not see it.
+
 ## No Penalty for Wrong Answers
 
 There is no deduction for a wrong answer. College Board's own guidance is that for most students it is better to guess than to leave a question blank, especially after eliminating one or two choices.

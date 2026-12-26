@@ -2,400 +2,477 @@
   "slug": "returning-a-sweater",
   "title": "Returning a sweater",
   "level": "A1",
-  "summary": "You want to exchange a green sweater at Willow Lane Charity Shop. Read a desk sign and an item receipt. Work out what the customer wants to exchange and what she wants to keep. Use is and it for one sweater, and are and they for two items. Ask for an exchange and leave a clear note when the shop has no green sweater in your size. The shop is fictional.",
+  "summary": "Dilfuza has some new clothes, but the green sweater is too small. Read her message and the sign in the shop. Learn how to talk about size and colour with is, are, it and they. Then ask a shop to change one thing and say what you want to keep.",
   "documents": [
     {
-      "title": "Care Sale and Return Desk",
-      "text": "Welcome to Willow Lane Charity Shop. Our Care Sale is on Saturday. The return desk is by the front door. It is open from 10 a.m. to 2 p.m. Bring your receipt to this desk for an exchange. Keep the tag on the item. The clerk checks the line on the receipt and looks for the size you need. If your size is not here, you can take your item home or ask the clerk to hold it. The repair table is at the back. The repair volunteer can sew on a button. Ask at the return desk before you leave anything at the shop."
+      "title": "Dilfuza writes to her aunt",
+      "text": "Dear Aunt Malika,\n\nThank you for the birthday box! There are four things in it, and I love them.\n\nThe jeans are perfect. They are blue, and they are my size. The two white T-shirts are nice too. They are soft, and I can wear them at school.\n\nThe green sweater is beautiful, and it is very warm. But I have a small problem. It is too small for me! I am taller this year. My sister is ten, and she wants it, but it is too big for her.\n\nIs there a shop with this sweater in my city? I want the same colour, but in a bigger size.\n\nWith love,\nDilfuza"
     },
     {
-      "title": "Friday Item Receipt",
-      "text": "Willow Lane Charity Shop\nFriday, 4:10 p.m.\nReceipt number 218\n\nItem 1: Green sweater, size M, £6. It has a round neck and a white tag.\nItem 2: Blue sweater, size M, £6. It has a round neck and a yellow tag.\n\nTwo items. Total paid: £12. Paid by card.\n\nBring this receipt if you want to exchange an item. Point to the line for the sweater you bring back. Bring both sweaters only if you want to exchange both. The price and size are the same, so check the color and tag. The return desk is open on Saturday. Keep this receipt with your things."
+      "title": "The sign in the clothes shop",
+      "text": "SUNNY CLOTHES\nIs it too big? Is it too small? Is it the wrong colour? No problem! You can change it.\n\n• Come to the desk near the front door.\n• Bring the clothes and the receipt.\n• The clothes must be clean and new.\n• You have 14 days.\n\nSorry, you can’t change socks or hats.\n\nWe don’t have your size today? Write your name and phone number for us. We call you when it is here.\n\nWe are open every day from 10 to 8. On Sunday we are open from 11 to 5."
     }
   ],
   "recordings": [
     {
-      "title": "Clerk at the Desk",
-      "text": "Hi. I’m Sam. I work at the return desk on Saturday. Let’s look at your receipt first. The receipt shows that you paid for the sweater. Tell me which sweater is too small. I can check the shelf for a larger one. If we have your size, I can do the exchange here. Jo is our repair volunteer. Jo works at the back table from eleven to one. You can ask Jo about a button or a small hole. Come to me for an exchange. If I hold your sweater here, I write your name and a pickup time on a card. You take the small copy home."
+      "title": "At the desk",
+      "text": "Dilfuza: Hello. Can you help me, please?\nMan: Of course. What’s the problem?\nDilfuza: It’s this sweater. It’s too small.\nMan: I see. What size is it?\nDilfuza: It’s a small. I need a medium.\nMan: And the jeans in your bag? Are they too small too?\nDilfuza: No, they’re fine. I want to keep them.\nMan: OK. Do you have the receipt?\nDilfuza: Yes, here it is.\nMan: Thank you. We have a medium in blue and in red.\nDilfuza: Do you have it in green?\nMan: Not today, sorry. But we have some new green sweaters on Friday."
     },
     {
-      "title": "Mia’s Voice Message",
-      "text": "Hello, this is Mia. I bought two sweaters on Friday. The green sweater is too small. It is a medium. The blue sweater is fine. I wear it to work, so I want to keep it. Can I have a large green sweater, please? I wear green a lot. I can get to the shop at half past ten on Saturday. I have to leave at eleven. I have a bus to catch. I can come back between half past twelve and one if you hold my sweater. I have the receipt in my bag. The white tag is still on the green sweater."
+      "title": "A call from the shop",
+      "text": "Hello, this is a message for Dilfuza. It’s Bobur from Sunny Clothes. Your green sweater is here! It’s a medium, and it’s on the desk with your name on it. You can come today or tomorrow. We are open from ten to eight. Please bring the small sweater and your receipt. One more thing: we have some green gloves too. They are the same colour as the sweater, and they are very warm. They’re not expensive. Do you want to see them? Thank you, and see you soon. Goodbye!"
     }
   ],
   "reading": [
     {
-      "prompt": "Skim Care Sale and Return Desk. What does the sign help you do?",
+      "prompt": "Read “Dilfuza writes to her aunt”. Why does she write?",
       "options": [
-        "Find the bus stop after the sale",
-        "Find the right desk or table for your item",
-        "Choose which color to buy",
-        "See how much you paid on Friday"
+        "To tell her aunt about a new school",
+        "To say thank you and ask for help",
+        "To invite her aunt to a party",
+        "To ask for more birthday clothes"
       ],
       "answer": 1,
-      "explanation": "The sign gives the return desk location and the repair table location."
+      "explanation": "She says thank you for the box. Then she asks about a shop with a bigger sweater."
     },
     {
-      "prompt": "Read Care Sale and Return Desk again. Mark the two desk times. When is the return desk open?",
+      "prompt": "How many T-shirts are in the box?",
       "options": [
-        "Friday from 10 a.m. to 2 p.m.",
-        "Saturday from 10 a.m. to noon",
-        "Saturday from noon to 2 p.m.",
-        "Saturday from 10 a.m. to 2 p.m."
+        "Four",
+        "One",
+        "Three",
+        "Two"
       ],
       "answer": 3,
-      "explanation": "The sign gives Saturday as the sale day and lists the desk hours as 10 a.m. to 2 p.m."
+      "explanation": "She writes about “the two white T-shirts”."
     },
     {
-      "prompt": "Use Care Sale and Return Desk. Your size is missing, and you want to keep the item with you today. What can you do?",
+      "prompt": "Which clothes have a problem?",
       "options": [
-        "Take the item home",
-        "Ask the clerk to hold the item",
-        "Leave the item at the repair table",
-        "Leave the item by the front door"
+        "The T-shirts",
+        "The sweater",
+        "The socks",
+        "The jeans"
       ],
-      "answer": 0,
-      "explanation": "The sign says you can take your item home if your size is missing."
+      "answer": 1,
+      "explanation": "The sweater is too small for Dilfuza."
     },
     {
-      "prompt": "Skim Friday Item Receipt. Which detail tells you what the two sweaters cost together?",
+      "prompt": "Can Dilfuza’s sister wear the sweater?",
       "options": [
-        "Receipt number 218",
-        "Friday at 4:10 p.m.",
-        "Total paid £12",
-        "Paid by card"
+        "Yes, but she doesn’t like green.",
+        "Yes, it is her size.",
+        "No, it is too small for her.",
+        "No, it is too big for her."
+      ],
+      "answer": 3,
+      "explanation": "Her sister wants it, but it is too big for her."
+    },
+    {
+      "prompt": "What does Dilfuza want?",
+      "options": [
+        "A bigger blue sweater",
+        "A smaller green sweater",
+        "A bigger green sweater",
+        "Some money from her aunt"
       ],
       "answer": 2,
-      "explanation": "The receipt lists two items and gives £12 as the total paid."
+      "explanation": "She wants the same colour in a bigger size."
     },
     {
-      "prompt": "Read Friday Item Receipt again. Make two short rows with item number, color, size and tag. Which row is correct for Item 2?",
+      "prompt": "Read “The sign in the clothes shop”. What do you need to bring?",
       "options": [
-        "Green, M, white tag",
-        "Blue, M, yellow tag",
-        "Blue, L, white tag",
-        "Green, L, yellow tag"
+        "The clothes and the receipt",
+        "Only the receipt",
+        "Your phone and a bag",
+        "The clothes and a photo"
       ],
-      "answer": 1,
-      "explanation": "The line for Item 2 says the sweater is blue, size M, with a yellow tag."
+      "answer": 0,
+      "explanation": "The sign says, “Bring the clothes and the receipt.”"
     },
     {
-      "prompt": "Use Friday Item Receipt. You want to exchange only the green sweater. What do you take and point to?",
+      "prompt": "You have a new hat, but you don’t like it. What does the sign say?",
       "options": [
-        "Both sweaters and the total paid",
-        "The blue sweater and Item 2",
-        "The green sweater and the payment time",
-        "The green sweater and Item 1 on the receipt"
+        "You can change it for socks.",
+        "You have 14 days to change it.",
+        "You can’t change it.",
+        "You can only change it on Sunday."
       ],
-      "answer": 3,
-      "explanation": "The receipt lists the green sweater as Item 1 and says to point to its line."
+      "answer": 2,
+      "explanation": "The sign says, “Sorry, you can’t change socks or hats.”"
+    },
+    {
+      "prompt": "It is Sunday. When does the shop close?",
+      "options": [
+        "At 5",
+        "At 8",
+        "At 10",
+        "At 11"
+      ],
+      "answer": 0,
+      "explanation": "On Sunday it is open from 11 to 5."
     }
   ],
   "listening": [
     {
-      "prompt": "Listen to Clerk at the Desk once. What is Sam mainly telling the customer?",
+      "prompt": "Listen to “At the desk”. What does Dilfuza want to change?",
       "options": [
-        "How to pay for two sweaters",
-        "When to take a bus home",
-        "Who helps with an exchange and who helps with a repair",
-        "Which sweater to wear to work"
-      ],
-      "answer": 2,
-      "explanation": "Sam explains that he handles exchanges and Jo helps with buttons or small holes."
-    },
-    {
-      "prompt": "Listen to Clerk at the Desk again. Put receipt, shelf and exchange in the order you hear. What does Sam look at first?",
-      "options": [
+        "The sweater",
+        "The jeans",
         "The receipt",
-        "The shelf",
-        "The pickup card",
-        "The repair table"
+        "The T-shirts"
       ],
       "answer": 0,
-      "explanation": "Sam says to look at the receipt first, before checking the shelf for a larger sweater."
+      "explanation": "She says, “It’s this sweater. It’s too small.”"
     },
     {
-      "prompt": "Listen to the end of Clerk at the Desk. Put hold details in one group and repair details in another. What do you take home if Sam holds the sweater?",
+      "prompt": "What size does she need?",
       "options": [
-        "A green sweater in a larger size",
-        "A button from the repair table",
-        "The shop’s shelf list",
-        "The small copy of the card"
+        "Small",
+        "Very large",
+        "Large",
+        "Medium"
       ],
       "answer": 3,
-      "explanation": "Sam writes a name and pickup time on a card and gives you the small copy."
+      "explanation": "Her sweater is a small. She says, “I need a medium.”"
     },
     {
-      "prompt": "Listen to Mia’s Voice Message once. Which sweater does Mia want to keep?",
+      "prompt": "What does she want to keep?",
       "options": [
-        "The green medium sweater",
-        "The blue medium sweater",
-        "A large green sweater",
-        "A large blue sweater"
-      ],
-      "answer": 1,
-      "explanation": "Mia says the blue sweater is fine and she wears it to work."
-    },
-    {
-      "prompt": "Listen to Mia’s Voice Message again. Make three notes for arrival, leaving and coming back. When does Mia have to leave the first time?",
-      "options": [
-        "At 10:30 a.m.",
-        "At 12:30 p.m.",
-        "At 11 a.m.",
-        "At 1 p.m."
+        "The sweater",
+        "The gloves",
+        "The jeans",
+        "The bag"
       ],
       "answer": 2,
-      "explanation": "Mia says she has to leave at eleven because she has a bus to catch."
+      "explanation": "The jeans are fine. She says, “I want to keep them.”"
     },
     {
-      "prompt": "Use Mia’s Voice Message. If the shop holds her sweater, which pickup time can Mia use?",
+      "prompt": "Why can’t she have a new sweater today?",
       "options": [
-        "12:45 p.m.",
-        "11:15 a.m.",
-        "Noon",
-        "1:30 p.m."
+        "The shop is closed today.",
+        "There isn’t a green one in her size.",
+        "The blue sweater is too small for her.",
+        "She doesn’t have the receipt with her."
+      ],
+      "answer": 1,
+      "explanation": "The shop has blue and red in medium, but no green today."
+    },
+    {
+      "prompt": "Listen to “A call from the shop”. Where is the sweater now?",
+      "options": [
+        "In the window",
+        "In a bag at the door",
+        "On the desk",
+        "At Dilfuza’s home"
+      ],
+      "answer": 2,
+      "explanation": "Bobur says it is on the desk with her name on it."
+    },
+    {
+      "prompt": "When can Dilfuza come?",
+      "options": [
+        "Only today",
+        "Today or tomorrow",
+        "Only on Friday",
+        "Next week"
+      ],
+      "answer": 1,
+      "explanation": "Bobur says, “You can come today or tomorrow.”"
+    },
+    {
+      "prompt": "What does she need to bring?",
+      "options": [
+        "The small sweater and the receipt",
+        "The gloves and the small sweater",
+        "The jeans and the receipt",
+        "Only her name and phone number"
       ],
       "answer": 0,
-      "explanation": "Mia can come back between half past twelve and one, so 12:45 fits."
+      "explanation": "He says, “Please bring the small sweater and your receipt.”"
+    },
+    {
+      "prompt": "What does he say about the gloves?",
+      "options": [
+        "They are blue and very soft.",
+        "They are warm but very expensive.",
+        "They are for her sister.",
+        "They are warm and green."
+      ],
+      "answer": 3,
+      "explanation": "The gloves are the same colour as the sweater, and they are very warm."
     }
   ],
   "grammar": {
-    "focus": "Is and it for one thing. Are and they for two or more things.",
-    "explanation": "Look at the thing or things you mean. Say The sweater is green for one sweater. Say The sweaters are green for two or more sweaters. You can use it for one thing after you name it. You can use they for two or more things after you name them. Read these examples aloud to hear the difference. Here is the receipt. It is in my bag. Here are the tags. They are on the table. In these yes-or-no questions, put is or are first. Is it yours? Are they yours? Read the After sentences twice. Mark one or two beside the sweater or sweaters in each. Say each corrected sentence aloud.",
+    "focus": "It is and they are",
+    "explanation": "One thing: it is. “The sweater is green. It is warm.”\nTwo or more things: they are. “The gloves are green. They are warm.”\n\nIn everyday English we say it’s and they’re.\n\nSome clothes are always they in English: jeans, trousers, shorts, glasses. “I like these jeans. They are blue.”\n\nNegative: “It isn’t my size.” “They aren’t my size.”\nQuestions: “Is it too small?” “Are they too small?”\nShort answers: “Yes, it is.” “No, they aren’t.”",
     "examples": [
       {
-        "before": "This sweater are too small.",
-        "after": "This sweater is too small.",
-        "why": "This sweater means one sweater, so use is."
+        "before": "The T-shirts is white.",
+        "after": "The T-shirts are white.",
+        "why": "T-shirts are two or more things, so we use are."
       },
       {
-        "before": "The tags are on the table. It is white.",
-        "after": "The tags are on the table. They are white.",
-        "why": "The second sentence is about both tags, so use they are."
+        "before": "This sweater is nice, but they are too small.",
+        "after": "This sweater is nice, but it is too small.",
+        "why": "There is one sweater, so we say it."
       },
       {
-        "before": "The receipt is here. Are it yours?",
-        "after": "The receipt is here. Is it yours?",
-        "why": "There is one receipt. Start the question with is and use it."
+        "before": "I love my new jeans. It is very soft.",
+        "after": "I love my new jeans. They are very soft.",
+        "why": "In English, jeans are always they."
+      },
+      {
+        "before": "Are the hat your size?",
+        "after": "Is the hat your size?",
+        "why": "There is one hat, so the question starts with is."
       }
     ],
     "questions": [
       {
-        "prompt": "You show the clerk one sweater. Which sentence can you say?",
+        "prompt": "“The sweater ___ very warm.”",
         "options": [
-          "This sweater are too big.",
-          "These sweater are too big.",
-          "This sweater is too big.",
-          "This sweater too big."
+          "am",
+          "be",
+          "is",
+          "are"
         ],
         "answer": 2,
-        "explanation": "This sweater names one garment, so the sentence needs is before too big."
+        "explanation": "One sweater: is."
       },
       {
-        "prompt": "A customer points to two coats. Finish the reply. ‘Yes, ___ for sale.’",
+        "prompt": "“The gloves ___ in the bag.”",
         "options": [
-          "they are",
-          "it is",
-          "they is",
-          "it are"
-        ],
-        "answer": 0,
-        "explanation": "The reply is about two coats, so use they with are."
-      },
-      {
-        "prompt": "You have one jacket in your hand. Ask the clerk about its size.",
-        "options": [
-          "Are they a medium?",
-          "Are it a medium?",
-          "Is they a medium?",
-          "Is it a medium?"
-        ],
-        "answer": 3,
-        "explanation": "You mean one jacket, so the question starts with Is it."
-      },
-      {
-        "prompt": "A volunteer opens a box with two hats. Which label goes on the box?",
-        "options": [
-          "The hats is clean.",
-          "The hats are clean.",
-          "The hat are clean.",
-          "The hats clean."
-        ],
-        "answer": 1,
-        "explanation": "The label is about two hats, so use hats and are."
-      },
-      {
-        "prompt": "Finish the note about one slip of paper. ‘The receipt is in my pocket. ___ still there.’",
-        "options": [
-          "They are",
-          "It are",
-          "They is",
-          "It is"
-        ],
-        "answer": 3,
-        "explanation": "The second sentence means the one receipt, so it takes It is."
-      },
-      {
-        "prompt": "You want to know if both bags are ready. Which question can you ask?",
-        "options": [
-          "Is the bags ready?",
-          "Are the bag ready?",
-          "Are the bags ready?",
-          "The bags is ready?"
+          "be",
+          "am",
+          "are",
+          "is"
         ],
         "answer": 2,
-        "explanation": "You ask about both bags, so start with Are and keep bags plural."
+        "explanation": "Gloves are two things, so we use are."
       },
       {
-        "prompt": "You see one white tag and two yellow tags. Which pair of sentences fits?",
+        "prompt": "“I like this hat. ___ is blue.”",
         "options": [
-          "The white tag is here. The yellow tags are here.",
-          "The white tag are here. The yellow tags are here.",
-          "The white tag is here. The yellow tags is here.",
-          "The white tag are here. The yellow tags is here."
+          "It",
+          "They",
+          "This hats",
+          "He"
         ],
         "answer": 0,
-        "explanation": "Use is for the one white tag and are for the two yellow tags."
+        "explanation": "One hat is it."
       },
       {
-        "prompt": "Leo asks, ‘Is the blue sweater in this bag?’ Answer yes. The bag has one blue sweater.",
+        "prompt": "“Where are my shoes?” “___ are under the bed.”",
         "options": [
-          "Yes, it are.",
-          "Yes, it is.",
-          "Yes, they are.",
-          "Yes, they is."
+          "We",
+          "It",
+          "These is",
+          "They"
+        ],
+        "answer": 3,
+        "explanation": "Shoes are two things, so we say they."
+      },
+      {
+        "prompt": "“These jeans are nice, but ___ too long.”",
+        "options": [
+          "they’re",
+          "is",
+          "he’s",
+          "it’s"
+        ],
+        "answer": 0,
+        "explanation": "Jeans are always they in English."
+      },
+      {
+        "prompt": "Make a question. “___ the T-shirts in my size?”",
+        "options": [
+          "Are",
+          "Am",
+          "Do",
+          "Is"
+        ],
+        "answer": 0,
+        "explanation": "T-shirts are two or more things. The question starts with are."
+      },
+      {
+        "prompt": "“Is the jacket expensive?” “No, ___.”",
+        "options": [
+          "isn’t",
+          "it isn’t",
+          "they aren’t",
+          "it is"
         ],
         "answer": 1,
-        "explanation": "Leo asks about one blue sweater, so the short answer is Yes, it is."
+        "explanation": "The question is about one jacket, and the answer is no."
+      },
+      {
+        "prompt": "Which sentence is right?",
+        "options": [
+          "The socks is clean, but they are small.",
+          "The socks are clean, but it is small.",
+          "The socks is clean, but it is small.",
+          "The socks are clean, but they are small."
+        ],
+        "answer": 3,
+        "explanation": "Socks are two or more things: they are."
+      },
+      {
+        "prompt": "“I want to keep the shirt. ___ my size.”",
+        "options": [
+          "Its are",
+          "Are",
+          "They’re",
+          "It’s"
+        ],
+        "answer": 3,
+        "explanation": "One shirt: it’s."
+      },
+      {
+        "prompt": "In the shop you say, “Can I change this skirt? ___ too big.” Which words are right?",
+        "options": [
+          "They’re",
+          "It’s",
+          "It",
+          "These are"
+        ],
+        "answer": 1,
+        "explanation": "This skirt is one thing. We need it and is: it’s."
       }
     ],
-    "transfer": "Make a label for a bag with one green scarf and two blue hats. Write one line for the scarf and one for the hats. Then say two short lines to a volunteer. Use it in one line and they in the other. Check that each word points to the right thing or group."
+    "transfer": "Take four things from your clothes: two things that are one (a shirt, a hat) and two things that are always two or more (shoes, socks, jeans). Write two sentences about each thing: the colour and the size. Use it is and they are. Then write one question that a person in a shop can ask you."
   },
   "vocabulary": [
     {
-      "word": "exchange",
-      "meaning": "give one item back and get another",
-      "example": "Can I exchange these shoes for a bigger pair?",
-      "pair": "exchange a sweater"
+      "word": "sweater",
+      "meaning": "warm clothing for the top of your body",
+      "example": "It’s cold today. Take a sweater.",
+      "pair": "a warm sweater"
     },
     {
-      "word": "receipt",
-      "meaning": "paper that shows what you paid for",
-      "example": "I put my lunch receipt in my pocket.",
-      "pair": "keep the receipt"
+      "word": "jeans",
+      "meaning": "strong blue trousers",
+      "example": "I wear jeans at the weekend.",
+      "pair": "a pair of jeans"
     },
     {
-      "word": "return desk",
-      "meaning": "place in a shop where you take things back",
-      "example": "I took the broken lamp to the return desk.",
-      "pair": "go to the return desk"
-    },
-    {
-      "word": "tag",
-      "meaning": "small label on an item",
-      "example": "The tag on my new hat says £4.",
-      "pair": "price tag"
+      "word": "gloves",
+      "meaning": "you wear them on your hands when it is cold",
+      "example": "My gloves are in my pocket.",
+      "pair": "warm gloves"
     },
     {
       "word": "size",
-      "meaning": "how big or small an item of clothing is",
-      "example": "This shirt is the right size for me.",
-      "pair": "a larger size"
-    },
-    {
-      "word": "shelf",
-      "meaning": "flat board for holding things",
-      "example": "My cups are on the top shelf.",
-      "pair": "top shelf"
-    },
-    {
-      "word": "repair",
-      "meaning": "fix something that is broken or has a hole",
-      "example": "I can repair the hole in my sock.",
-      "pair": "repair a zip"
-    },
-    {
-      "word": "volunteer",
-      "meaning": "person who helps without pay",
-      "example": "A volunteer reads books to children at the library.",
-      "pair": "shop volunteer"
-    },
-    {
-      "word": "hold",
-      "meaning": "keep something for someone for a short time",
-      "example": "Can you hold this bag for me until four?",
-      "pair": "hold an item"
-    },
-    {
-      "word": "pick up",
-      "meaning": "go to a place to get something",
-      "example": "I pick up my books after work.",
-      "pair": "pick up an order"
+      "meaning": "how big or small something is",
+      "example": "What size are your shoes?",
+      "pair": "my size"
     },
     {
       "word": "too small",
       "meaning": "smaller than you need",
-      "example": "This box is too small for the boots.",
+      "example": "This bag is too small for my books.",
       "pair": "too small for me"
     },
     {
-      "word": "come back",
-      "meaning": "go to the same place again",
-      "example": "I can come back after lunch.",
-      "pair": "come back tomorrow"
+      "word": "medium",
+      "meaning": "not small and not large",
+      "example": "A medium coffee, please.",
+      "pair": "a medium size"
+    },
+    {
+      "word": "receipt",
+      "meaning": "a small paper from the shop that says what you bought and the price",
+      "example": "Here is your receipt. Keep it.",
+      "pair": "bring the receipt"
+    },
+    {
+      "word": "change",
+      "meaning": "give one thing and take a different thing",
+      "example": "Can I change this shirt for a blue one?",
+      "pair": "change the size"
+    },
+    {
+      "word": "keep",
+      "meaning": "have something and not give it back",
+      "example": "This pen is for you. You can keep it.",
+      "pair": "keep the jeans"
+    },
+    {
+      "word": "same",
+      "meaning": "not different",
+      "example": "We have the same phone.",
+      "pair": "the same colour"
+    },
+    {
+      "word": "soft",
+      "meaning": "nice to touch, not hard",
+      "example": "My cat is very soft.",
+      "pair": "a soft T-shirt"
+    },
+    {
+      "word": "expensive",
+      "meaning": "it costs a lot of money",
+      "example": "This hotel is expensive.",
+      "pair": "not very expensive"
     }
   ],
   "speaking": {
-    "audience": "Sam and then Lee at the Willow Lane Charity Shop return desk",
-    "first": "Be Mia at 10:30 a.m. on Saturday. Your green sweater in size M is too small, and you want a green sweater in size L. The blue one fits, so keep it. Use the receipt to identify the green one. Make a cue card with the sweater, the receipt line and the size you want. Say hello and ask Sam for an exchange. Pause. Read Sam’s question aloud, ‘Which sweater is too small?’ Answer in one short turn. Then answer ‘Which size would you like?’ Use ‘It is’ once when you talk about the sweater. Try the three turns again with the cue card face down.",
-    "change": "Sam leaves at 10:45 a.m. Lee takes over at the return desk by the front door. There is a large blue sweater and no large green sweater. Lee can hold Mia’s green sweater at the desk until 12:45 p.m. and give her a copy of the hold card.",
-    "second": "Start again with Lee. Keep the green medium sweater, Item 1 and your wish for a large green sweater in your reply. Read Lee’s question, ‘Would you like the large blue one?’ Answer politely. Ask Lee to hold your sweater until 12:45 p.m. Say where you will pick it up and ask for a copy of the card. Listen to your own second take or say it again from memory.",
+    "audience": "The man at the desk in the clothes shop",
+    "first": "You have two new things: a shirt and shoes. The shoes are too small, but the shirt is perfect. Go to the desk. Say hello. Say what the problem is. Ask to change the shoes. Say you want to keep the shirt. Say six short sentences. You can start: “Hello. Can you help me, please? These shoes ___.”",
+    "change": "The man says, “Sorry, we don’t have your size in black. We have your size in brown and in white. Or you can wait: the black shoes come on Monday.”",
+    "second": "Talk to the man again. Choose: brown, white or wait for Monday. Say why. Ask one question about the price, the time or the receipt. Say thank you and goodbye.",
     "checklist": [
-      "I say hello and use please in a request.",
-      "I name the green medium sweater and point to Item 1.",
-      "I use It is to talk about one sweater.",
-      "I give short answers to the clerk’s questions.",
-      "I say 12:45 p.m. as the pickup time at the return desk.",
-      "I ask for a copy of the hold card."
+      "I say hello and ask for help.",
+      "I say the shoes are too small.",
+      "I say I want to keep the shirt.",
+      "The second time, I choose one thing and say why.",
+      "I use it for the shirt and they for the shoes."
     ]
   },
   "writing": {
-    "audience": "Lee, the volunteer taking over at the return desk",
-    "first": "Look at Friday Item Receipt. Mia wants to keep the blue sweater and exchange the green one for size L. If the shop holds the green sweater, she can come back between 12:30 and 1:00 p.m. Make two columns on scrap paper called Leave and Take home. Put the two sweaters in the right columns for a hold. Draft a note for Lee on four or five short lines, about 25–45 words. Use Mia’s name, receipt 218, the item, its color and size, and a pickup time in Mia’s return window.",
-    "change": "At 10:50 a.m. Lee checks the shelf again. The only large sweater is blue. Mia asks to collect it at 12:50 p.m. Lee agrees to extend the hold and changes the card. Lee will put the green sweater in a paper bag under the return desk by the front door. Mia takes a small copy of the card.",
-    "second": "Revise the same note for the paper bag. Change the pickup time to 12:50 p.m. and add where the bag goes. Keep Mia’s name, receipt number and the green sweater’s size. Use it once for the sweater. Give a short instruction to give the sweater back to Mia. Read the note as Lee and check that you can find the right bag.",
+    "audience": "The shop Sunny Clothes",
+    "first": "Write a short message to the shop. You have a new jacket from them. It is the wrong size. Say your name, what you have, what the problem is and what you want. Ask if they have your size. Write about 30 to 40 words.",
+    "change": "The shop answers: “We have your size, but only in grey. When can you come? Please tell us your phone number.”",
+    "second": "Write an answer. Say if grey is OK for you and why. Say what day and time you can come. Look at the opening times on the sign. Use this number: 555-0142. Write about 35 to 50 words.",
     "checklist": [
-      "My note has four or five short lines and about 25–45 words.",
-      "Mia’s name and receipt 218 are easy to find.",
-      "I name one green medium sweater and use it for that sweater.",
-      "I write 12:50 p.m. as the pickup time.",
-      "I give the paper bag’s place under the return desk.",
-      "The note tells Lee to give the sweater back to Mia."
+      "I write what is wrong with the jacket.",
+      "I write what I want.",
+      "The shop is open at the time I write.",
+      "I use it for the jacket.",
+      "I say please and thank you."
     ]
   },
   "immersion": {
-    "role": "You are Alex, the volunteer at the Willow Lane Charity Shop return desk on another Saturday.",
-    "goal": "Help Noor choose what to do with a red sweater when the shop has the wrong color in her size. Make a hold card and a copy Noor can use to get her own sweater back.",
+    "role": "You help your family with new clothes for a cousin’s wedding.",
+    "goal": "Look at the clothes, find the problems and tell the shop what to change.",
     "constraints": [
-      "Noor brings one red sweater, size S, with a white tag. It is Item 1 on receipt 307.",
-      "Item 2 on receipt 307 is a red sweater, size S, with a yellow tag. Noor keeps it in her bag.",
-      "Noor wants a red sweater in size M. She wants to keep her own sweater if there is no red one in that size.",
-      "Noor gets to the desk at 11:20 a.m. and must leave at 11:35 a.m. She can come back from 1:15 to 1:30 p.m.",
-      "Noor says, ‘Please hold my sweater if I can pick it up at 1:20. If I can’t, I’ll take it home now.’"
+      "There are four things. Father’s shoes are too big. Mother’s blue dress is perfect. Your brother’s new white shirt has a small hole in it. The green socks are too small for you.",
+      "The shop does not change socks or hats.",
+      "The clothes must be clean and new, and you need the receipt.",
+      "The wedding is on Saturday. Today is Wednesday."
     ],
-    "change": "At 11:25 a.m., Pat takes over from Alex. Pat finds two gray sweaters, both size M. The shop has no red sweater in size M. Pat can hold Noor’s sweater in the small basket behind the return desk until 1:30 p.m. Noor can take a paper copy of the hold card.",
+    "change": "You can’t find the receipt! Your mother has a photo of it on her phone. And the shop has Father’s size only on Friday evening.",
     "deliverables": [
-      "Make a two-row list from receipt 307. Give the item number and tag color in each row. Mark the sweater Noor leaves and the sweater she keeps.",
-      "Speak as Pat after the handover. Say three short turns aloud. Say what is on the shelf using they are. Ask if Noor wants the hold at 1:20 p.m. Read Noor’s words in the instructions and answer them. Use it is once for her sweater.",
-      "Write a four- to six-line hold card. Include Noor, receipt 307, Item 1, red, size S, white tag, the small basket behind the return desk and pickup at 1:20 p.m.",
-      "Write a two- or three-line copy for Noor. Give the receipt number, the pickup place and time, and say she gets her own red sweater back."
+      "A table with four lines: the thing, the problem, change or keep",
+      "A talk of four or five sentences at the desk",
+      "A message to Father about his shoes: what day and what time",
+      "A question to the shop about the photo of the receipt"
     ],
     "checklist": [
-      "I marked Item 1 with the white tag for the hold and Item 2 with the yellow tag for Noor to keep.",
-      "I used they are for the two gray sweaters and it is for one sweater.",
-      "I chose a hold using Noor’s words and checked that 1:20 p.m. is before 1:30 p.m.",
-      "The hold card tells Pat which sweater to give back and where to find it.",
-      "Noor’s copy gives the same receipt number and pickup time as the hold card."
+      "I keep the dress.",
+      "The socks are not on my change list. The sign says no.",
+      "I say what is wrong with the white shirt.",
+      "Father’s message says Friday.",
+      "I use it is and they are the right way."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Look at your clothes. Say the colour and the size of two things. Step 2. Read Dilfuza’s message. In the first box, make four lines: jeans, T-shirts, sweater, and one word about each. Step 3. Read the sign in the shop. Write two things you must do and one thing you can’t do. Step 4. Answer the questions. In the second box, copy the words from the text that helped you with two questions. Step 5. Can Dilfuza change her sweater in this shop? What does she need? Step 6. In the last box, write four sentences to help Dilfuza: “Go to ___. Bring ___.”",
+    "listening": "Step 1. Listen to the two people at the desk. Who has a problem? Step 2. Listen again. In the first box, write two clothes words, two sizes and three colours. Step 3. Listen to Bobur’s message. Write what Dilfuza needs to bring. Step 4. Answer the questions. Step 5. Listen to one part and write three short sentences in the second box. Check them with the text. Step 6. Be Dilfuza. Read her part aloud. In the last box, write what she says on the phone to her aunt after the shop.",
+    "grammar": "Step 1. Read the rule. Touch one thing you wear and say “It is ___.” Touch your shoes and say “They are ___.” Step 2. Do the questions. In the first box, write one or two or more for three questions. Step 3. Write your eight sentences about your clothes in the second box. Step 4. Make them short: it is, it’s; they are, they’re. Step 5. In the last box, write a small talk in a shop: two questions and two answers. Read it aloud.",
+    "vocabulary": "Step 1. Say the words. Which words are clothes? Which words can you say about clothes? Write two lists in the first box. Step 2. Open the cards and check. Step 3. In the second box, write six sentences about your clothes or shoes. Step 4. Find four words on the sign or in the message. Step 5. In the last box, write a talk at a shop desk. Use six words. Step 6. Close the cards. What is the opposite: small, cheap, different? Find one word for each on the cards or in your head.",
+    "speaking": "Step 1. What do you want to change? What do you want to keep? Write four words in the first box. Step 2. Say it to the man at the desk. Record it. Step 3. Listen. Are you polite? In the second box, write one sentence to say better. Step 4. Open the new situation. Choose one answer and one reason. Talk to the man again. Step 5. In the last box, write your question for him. Now say all of it one more time.",
+    "writing": "Step 1. In the first box, write: the jacket, the problem, what I want. Step 2. Write your message in the second box. Start with “Hello” and finish with your name. Step 3. Read it. Does the shop know what to do? Step 4. Open the new situation. There are two questions from the shop. Answer both in the last box. Step 5. Check it, is and your day and time. Is the shop open then?",
+    "immersion": "Step 1. Read about the four things. In the first box, write the problem for each one. Step 2. Look at the shop’s sign again. What can the shop change? What can’t it change? Step 3. Write the table in the second box. Say your talk at the desk aloud. Step 4. Open the new situation. What is the new problem with the receipt? Step 5. In the last box, write the message to Father and the question to the shop. Is it all ready before Saturday?"
   }
 }

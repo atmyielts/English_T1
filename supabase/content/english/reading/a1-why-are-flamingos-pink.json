@@ -1,0 +1,123 @@
+{
+  "item": {
+    "slug": "a1-why-are-flamingos-pink",
+    "title": "Why Are Flamingos Pink?",
+    "level": "A1",
+    "summary": "Flamingos are not pink when they are babies. Their colour comes from an unusual place.",
+    "content_markdown": "A baby flamingo is not pink. It is grey or white. Its parents are pink, so where does the colour come from?\n\nThe answer is in the water. Flamingos live by lakes and near the sea. They eat very small animals and plants there. This food has a natural orange-red colour in it. Day after day, the colour goes into the birds’ feathers. After two or three years, a young flamingo is pink too.\n\nWhat about flamingos in a zoo? In the past, many of them slowly became white, because their food was different. Now zoos give them special food with the right colour in it, and the birds stay pink.\n\nFlamingos are also funny at dinner. A flamingo eats with its head upside down! The top of its head is near the water, and its feet are in the mud.",
+    "category": "Nature",
+    "theme": "the colour of flamingos",
+    "tone": "peach",
+    "read_time_minutes": 2,
+    "is_hot": false,
+    "metadata": {
+      "genre": "short article",
+      "word_count": 141
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What does the text explain?",
+        "options": [
+          "How zoos choose their birds",
+          "Why young flamingos cannot fly",
+          "How flamingos get their colour",
+          "Where flamingos sleep at night"
+        ],
+        "answer_index": 2,
+        "explanation": "The text asks where the pink colour comes from and then gives the answer: their food."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What colour is a baby flamingo?",
+        "options": [
+          "Grey or white",
+          "Pink and white",
+          "Orange and red",
+          "Pink and grey"
+        ],
+        "answer_index": 0,
+        "explanation": "The first lines say, “It is grey or white.”"
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "A zoo stops giving its flamingos the special food. What happens next?",
+        "options": [
+          "They eat with their heads up.",
+          "They fly away to find a lake.",
+          "They become more orange.",
+          "They slowly become white."
+        ],
+        "answer_index": 3,
+        "explanation": "In the past, zoo flamingos became white because their food did not have the right colour in it."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "A flamingo eats with its head “upside down”. This means…",
+        "options": [
+          "its head is behind its long back",
+          "the top of its head is at the bottom",
+          "its eyes are closed all the time",
+          "it holds its head high above the water"
+        ],
+        "answer_index": 1,
+        "explanation": "The text says the top of its head is near the water."
+      },
+      {
+        "id": "q5",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "A flamingo is pink one month after it is born.",
+        "answer": "false",
+        "explanation": "It takes two or three years."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Flamingos eat both animals and plants.",
+        "answer": "true",
+        "explanation": "They eat very small animals and plants in the water."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Flamingos in zoos live longer than other flamingos.",
+        "answer": "not_given",
+        "explanation": "The text compares their food and colour, but it does not say how long they live."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "The colour in the food goes into the birds’ ___. When a flamingo eats, its feet are in the ___.",
+        "answers": [
+          [
+            "feathers"
+          ],
+          [
+            "mud"
+          ]
+        ],
+        "word_bank": [
+          "zoo",
+          "mud",
+          "feathers",
+          "sea"
+        ],
+        "explanation": "The second paragraph names the feathers. The last sentence says the feet are in the mud."
+      }
+    ]
+  },
+  "children": []
+}

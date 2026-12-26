@@ -1,112 +1,245 @@
 {
   "item": {
     "slug": "a2-book-a-library-study-room",
-    "title": "Book a library study room",
+    "title": "The loud group next door",
     "level": "A2",
     "mission_type": "study",
-    "context_text": "You and two friends need a room to practise for a presentation. Check the library's rules and message your group.",
-    "objective_text": "Choose a time that works and explain how to keep the booking.",
-    "target_grammar": "Can for rules and requests. Before and after for times.",
+    "context_text": "You have booked Study Room 2 in the library. From 5:00 to 5:30 you have an online interview for a summer job. It is now twenty to five. The people in Room 3 are shouting, laughing and jumping.",
+    "objective_text": "Ask strangers to be quieter without starting a quarrel, and choose the better of two solutions.",
+    "target_grammar": "Could you … for a request; until and after for time.",
     "target_vocabulary": [
-      "booking",
-      "desk",
-      "available",
-      "cancel",
-      "library card"
+      "interview",
+      "wall",
+      "noise",
+      "stage",
+      "to shout",
+      "to disturb",
+      "solution"
     ],
     "success_conditions": [
-      "Choose a time that works and explain how to keep the booking.",
-      "Give the 4:30 time",
-      "Mention the library card",
-      "Say there are three people",
-      "Request the 4:30 slot"
-    ]
+      "Find out what the library rules say",
+      "Explain your problem in a friendly way",
+      "Compare two offers",
+      "Choose one and give a reason"
+    ],
+    "cultural_note": "When you ask strangers for quiet, start with your own situation (“I have an interview at five”) and not with their mistake (“You are too loud”). People help more quickly when they know why."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Check the details",
-      "instructions": "Read the message and use its details to answer the questions.",
-      "prompt_text": "LIBRARY STUDY ROOM\nThursday slots: 3:00–3:45 or 4:30–5:15. A room holds up to four people. Book at the desk with your library card. If you are ten minutes late, staff may give your room to another group. The three of you finish class at 4:00.",
-      "target_skill_key": "reading.detail",
+      "title": "Read the rules for the study rooms",
+      "instructions": "You want to do this in the right order. Find out what you should do about the noise, and what your other choices are.",
       "estimated_minutes": 3,
+      "prompt_text": "STUDY ROOMS: GOOD TO KNOW\n\nYou can talk in the study rooms, but the walls are thin. Please don’t play music or films.\n\nYou can book a room for 45 minutes. If nobody is waiting, you can stay longer.\n\nIs the group next door too loud? Talk to them first. If that doesn’t help, come to the front desk and we will speak to them.\n\nRoom 5 in the basement is our quietest room. It is often free, but the internet doesn’t work well down there.",
       "questions": [
         {
-          "prompt": "Which slot fits the group's schedule?",
+          "prompt": "What should you do first?",
           "options": [
-            "3:00–3:45",
-            "4:30–5:15",
-            "4:00–4:45"
+            "Tell the person at the front desk",
+            "Talk to the people in Room 3",
+            "Wait until they have finished"
           ],
           "answer_index": 1,
-          "explanation": "The group finishes class at 4:00. Of the two listed slots, only 4:30 starts after class."
+          "explanation": "“Talk to them first. If that doesn’t help, come to the front desk.”"
         },
         {
-          "prompt": "By what time should the group arrive to avoid losing the 4:30 booking?",
+          "prompt": "Why is Room 5 not a good place for your interview?",
           "options": [
-            "After 5:15",
-            "By 4:45",
-            "Before 4:40"
+            "It is usually full at this time",
+            "You can hear music there",
+            "You need good internet"
           ],
           "answer_index": 2,
-          "explanation": "Staff may give the room away when a group is ten minutes late, so arrive before 4:40."
+          "explanation": "The interview is online, and “the internet doesn’t work well down there”."
+        },
+        {
+          "prompt": "Which of these is against the rules?",
+          "options": [
+            "Playing a song on your phone",
+            "Staying longer than 45 minutes",
+            "Talking in a study room"
+          ],
+          "answer_index": 0,
+          "explanation": "“Please don’t play music or films.”"
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Knock on the door of Room 3",
+      "instructions": "Be friendly. Say what you can hear in your room and why the next hour is important for you. Then ask for something.",
+      "prompt_text": "Dana: Hi! Do you need something? We’re practising a play. We’re on stage tomorrow, and nobody knows the words yet!",
+      "estimated_minutes": 3,
+      "min_words": 18,
+      "goal": "Dana understands the problem and wants to help.",
+      "model_answer": "Hi! Sorry to disturb you. I’m next door in Room 2, and I can hear every word. I have an online interview for a job at five. Could you be a little quieter until half past five, please?",
+      "points": [
+        {
+          "label": "Say what the problem is",
+          "any": [
+            "hear",
+            "loud*",
+            "noise",
+            "noisy",
+            "walls",
+            "wall",
+            "voices",
+            "shout*",
+            "sound",
+            "jump*",
+            "difficult to",
+            "can’t think",
+            "disturb*",
+            "cannot think",
+            "can not think"
+          ]
+        },
+        {
+          "label": "Say why it is important",
+          "any": [
+            "interview",
+            "job",
+            "five",
+            "5",
+            "half past five",
+            "important"
+          ]
+        },
+        {
+          "label": "Ask for something",
+          "any": [
+            "could you",
+            "can you",
+            "would you",
+            "please",
+            "quiet*",
+            "is it possible",
+            "may i ask",
+            "other room",
+            "another room",
+            "would it be"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read the paper under your door",
+      "instructions": "Dana’s group has talked about it. They offer you two plans. Read both and think about your interview.",
+      "estimated_minutes": 3,
+      "prompt_text": "Hi, neighbour!\n\nWe talked about it, and we have two ideas.\n\nPLAN A. We stay here and only whisper until 5:30. But then we need your room as well, because there are six of us and Room 3 is really too small. So please leave Room 2 at 5:30.\n\nPLAN B. We go out into the garden now. We can shout there as much as we like! But it’s wet outside, and we can’t take our bags and costumes with us. Could they stay in your room? There are eight bags, and somebody will come in at about a quarter past five to get the hats.\n\nWhich one is better for you? Good luck with the job!\nDana",
+      "questions": [
+        {
+          "prompt": "How long will the group be quiet in Plan A?",
+          "options": [
+            "Only until your interview starts",
+            "Until the end of your interview",
+            "Until the library closes"
+          ],
+          "answer_index": 1,
+          "explanation": "They whisper until 5:30, and your interview is from 5:00 to 5:30."
+        },
+        {
+          "prompt": "What does the group want from you in Plan A?",
+          "options": [
+            "Your laptop for the play",
+            "Your help with their words",
+            "Your room after half past five"
+          ],
+          "answer_index": 2,
+          "explanation": "“We need your room as well … please leave Room 2 at 5:30.”"
+        },
+        {
+          "prompt": "What could go wrong in Plan B?",
+          "options": [
+            "Somebody could come in during your interview",
+            "The garden could be closed",
+            "The group could forget the hats"
+          ],
+          "answer_index": 0,
+          "explanation": "Somebody will come in at about a quarter past five, in the middle of the interview."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Message your group",
-      "instructions": "Send a group message with the time and the item you need at the desk.",
-      "prompt_text": "Nodira: Can we still book a room after class?",
-      "target_skill_key": "writing.task_completion",
+      "title": "Choose a plan",
+      "instructions": "Tell Dana which plan you want and why. You can also change something in the plan. Finish with a friendly wish for their play.",
+      "prompt_text": "Dana: So, which one do you want? We’re all waiting!",
       "estimated_minutes": 4,
-      "goal": "Confirm the slot and tell the group what to bring.",
+      "min_words": 22,
+      "goal": "The group knows what to do now, why, and that you like them.",
+      "model_answer": "Plan A is better for me, because nobody will open my door during the interview. I’ll leave the room at half past five. Thank you so much, and good luck on stage tomorrow!",
       "points": [
         {
-          "label": "Give the 4:30 time",
+          "label": "Choose a plan",
           "any": [
-            "4:30",
-            "half past four",
-            "four thirty"
+            "plan a",
+            "plan b",
+            "the first",
+            "the second",
+            "first one",
+            "second one",
+            "first plan",
+            "second plan",
+            "garden",
+            "outside",
+            "whisper",
+            "stay in room",
+            "bags",
+            "hats"
           ]
         },
         {
-          "label": "Mention the library card",
+          "label": "Give a reason",
           "any": [
-            "library card",
-            "library cards"
-          ]
-        }
-      ],
-      "model_answer": "Yes! We can book the room at 4:30 on Thursday. I'll bring my library card so we can book it at the desk."
-    },
-    {
-      "kind": "speak",
-      "title": "Ask the librarian to book it",
-      "instructions": "Make a polite request and give your group size and preferred slot.",
-      "prompt_text": "Librarian: Hello! How can I help?",
-      "target_skill_key": "speaking.task_completion",
-      "estimated_minutes": 3,
-      "goal": "Request the correct booking for three people.",
-      "points": [
-        {
-          "label": "Say there are three people",
-          "any": [
-            "three",
-            "3 people",
-            "three of us"
+            "because",
+            "so i",
+            "interview",
+            "door",
+            "nobody",
+            "need",
+            "better for",
+            "quiet",
+            "can’t",
+            "don’t want",
+            "come in",
+            "it’s wet",
+            "rain",
+            "cold",
+            "i’ll",
+            "i will",
+            "i can",
+            "then you",
+            "ready at",
+            "leave",
+            "cannot",
+            "can not",
+            "do not want",
+            "it is wet"
           ]
         },
         {
-          "label": "Request the 4:30 slot",
+          "label": "Finish with a friendly wish",
           "any": [
-            "4:30",
-            "half past four",
-            "four thirty"
+            "luck",
+            "thank*",
+            "have fun",
+            "enjoy",
+            "hope",
+            "great play",
+            "see you",
+            "break a leg",
+            "all the best",
+            "great show",
+            "good show",
+            "have a great",
+            "have a good",
+            "nice play",
+            "wish you"
           ]
         }
-      ],
-      "model_answer": "Could I book the study room for three people at 4:30 on Thursday, please?"
+      ]
     }
   ]
 }

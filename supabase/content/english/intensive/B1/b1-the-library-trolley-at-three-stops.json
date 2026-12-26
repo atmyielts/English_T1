@@ -2,7 +2,7 @@
   "slug": "b1-the-library-trolley-at-three-stops",
   "title": "A Library Trolley at Three Stops",
   "level": "B1",
-  "summary": "Make book borrowing work on a moving route with a shorter stop and a missed return.",
+  "summary": "Every Wednesday, a trolley takes library books to people in three buildings. Last week one stop ran late, and at another, a visitor missed a book that was on the trolley all the time. How can this Wednesday go better?",
   "documents": [
     {
       "title": "Route card for the library trolley",
@@ -25,40 +25,40 @@
   ],
   "reading": [
     {
-      "prompt": "1. Why should a visitor request a title by Monday evening?",
+      "prompt": "Why should a visitor request a title by Monday evening?",
       "options": [
         "The trolley leaves on Monday night.",
         "The title sheet closes at the last stop.",
         "Staff can mark it for collection.",
-        "The worker returns the book to its author."
+        "The date cards are printed on Monday evening."
       ],
       "answer": 2,
       "explanation": "The deadline gives staff time to add the band."
     },
     {
-      "prompt": "1. What happens if a stop is cancelled?",
+      "prompt": "What can a borrower do if a weekly stop is cancelled?",
       "options": [
-        "The borrower has to travel to the first stop.",
-        "The card has to be put back in the book.",
-        "The book can be kept until the next visit or left at the main library.",
-        "The book can only be returned the following month."
+        "Take the book to the first stop on the route",
+        "Put the date card in the book and leave it outside",
+        "Keep the book until the next visit",
+        "Give the book to the next person on the list"
       ],
       "answer": 2,
-      "explanation": "The notice gives two alternatives."
+      "explanation": "The borrower can keep the book until the next visit. The return box at the main library is another choice."
     },
     {
-      "prompt": "1. Why is the title printed on a date card?",
+      "prompt": "Why is the book’s title printed on a date card?",
       "options": [
         "It tells passengers which stop is next.",
-        "It helps people distinguish cards for different books.",
-        "It makes the trolley carry fewer books.",
-        "It shows which books are easy to read."
+        "It shows which books are easy to read.",
+        "It reminds people which building they were in.",
+        "It helps people distinguish cards for different books."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The final sentence explains the identification purpose."
     },
     {
-      "prompt": "2. What helped children find shorter books?",
+      "prompt": "What helped children find shorter books?",
       "options": [
         "Moving them and showing sample covers",
         "Holding every book until the last stop",
@@ -69,7 +69,7 @@
       "explanation": "The first paragraph describes a location change and a sign."
     },
     {
-      "prompt": "2. Why was one last-stop book never lent?",
+      "prompt": "Last Wednesday, why did nobody borrow one of the books at the last stop?",
       "options": [
         "Its original borrower arrived too early.",
         "Staff did not know the reservation was no longer wanted.",
@@ -80,7 +80,7 @@
       "explanation": "The team held it because there was no cancellation note."
     },
     {
-      "prompt": "2. What change is proposed to the title sheet?",
+      "prompt": "What change is proposed to the title sheet?",
       "options": [
         "Make one card for every stop.",
         "Add a cancellation column.",
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. What book does Mara actually want?",
+      "prompt": "Which book does the visitor in the dining room want?",
       "options": [
         "The edition with a few short stories",
         "The longer edition of River Stories",
@@ -101,10 +101,10 @@
         "One without a card"
       ],
       "answer": 1,
-      "explanation": "Mara gives a distinct edition clue."
+      "explanation": "She asks for the longer edition because the other one has only a few short stories."
     },
     {
-      "prompt": "1. Why mark the reservation as collected?",
+      "prompt": "Why mark the reservation as collected?",
       "options": [
         "The last-stop worker will not search for it.",
         "The band can stay on the book.",
@@ -115,7 +115,7 @@
       "explanation": "The worker explains the effect on a later colleague."
     },
     {
-      "prompt": "1. What will Mara get for today's book?",
+      "prompt": "What will the worker give Mara for today’s book?",
       "options": [
         "A second copy of the book",
         "A new date card",
@@ -126,18 +126,18 @@
       "explanation": "The last line gives the new card and a date check."
     },
     {
-      "prompt": "2. What limits the music room stop?",
+      "prompt": "Why will this week’s stop near the music room be different?",
       "options": [
-        "A rehearsal and only ten available minutes",
-        "A delayed delivery of short books",
-        "No return box in the library",
-        "Too many staff at the north door"
+        "There is a rehearsal, and time is short.",
+        "The delivery of short books is late.",
+        "The library has no return box to lend.",
+        "Too many people are waiting at the north door."
       ],
       "answer": 0,
       "explanation": "The teacher wants a different location and the worker cannot stay long."
     },
     {
-      "prompt": "2. What will the temporary stop mainly handle?",
+      "prompt": "What will this week’s stop near the music room mainly handle?",
       "options": [
         "Finding and reading new books",
         "Long individual advice sessions",
@@ -148,7 +148,7 @@
       "explanation": "The teacher suggests a returns-only visit with requests for the next one."
     },
     {
-      "prompt": "2. What will point people to the side door?",
+      "prompt": "What will point people to the side door?",
       "options": [
         "Names on the trolley band",
         "A notice at the north door",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Reported requests with ask and tell",
-    "explanation": "Use ask + person + to + verb for a request. Use tell + person + to + verb for an instruction. When reporting a yes/no question, use ask + if or whether and normal statement order.",
+    "focus": "Reporting what people asked and told: She asked me to wait",
+    "explanation": "“Please wait,” she said. She asked me to wait.\n“Wait here!” he said. He told me to wait there.\n\nFor a request: ask + person + to + verb. When somebody tells you what you have to do: tell + person + to + verb.\n\nFor a question with a yes or no answer, use if or whether: “Is it open?” He asked if it was open. The word order is normal: it was open, not was it open.\n\nWill often becomes would: “Will you come?” She asked if I would come.\n\nUsual mistake: “He told to me” or “He said me to wait”. Say “He told me to wait.”\n\nIn Russian you can say сказал мне. In English, it is told me, or said to me.",
     "examples": [
       {
         "before": "I asked her could I get it early.",
         "after": "I asked her whether I could get it early.",
-        "why": "An indirect question uses whether and statement order."
+        "why": "This was a question with a yes or no answer, so we use whether and normal word order: I could get."
       },
       {
         "before": "He told to me wait here.",
         "after": "He told me to wait here.",
-        "why": "Put the person directly after told."
+        "why": "After told comes the person, with no to before me. Then we use to and the verb."
       },
       {
         "before": "She asked I mark the title.",
         "after": "She asked me to mark the title.",
-        "why": "Use me and to mark for a reported request."
+        "why": "She wanted me to do something, so we say asked, then me, then to mark."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "will confirm"
         ],
         "answer": 2,
-        "explanation": "The request uses ask someone to do something."
+        "explanation": "After ask and a person we use to and the verb."
       },
       {
         "prompt": "Mara asked _____ she could collect it early.",
@@ -200,7 +200,7 @@
           "whether"
         ],
         "answer": 3,
-        "explanation": "Whether introduces a yes/no question."
+        "explanation": "“Can I collect it early?” is a question with a yes or no answer, so we use whether."
       },
       {
         "prompt": "The teacher told _____ to put the box by the chair.",
@@ -211,10 +211,10 @@
           "our"
         ],
         "answer": 1,
-        "explanation": "The object form us follows told."
+        "explanation": "After told we use us, not we."
       },
       {
-        "prompt": "Which version reports a question correctly?",
+        "prompt": "“Will the side door be open?” he asked. Which report is correct?",
         "options": [
           "He asked if the side door would be open.",
           "He asked would the side door be open.",
@@ -222,7 +222,7 @@
           "He asked that is the side door open."
         ],
         "answer": 0,
-        "explanation": "A reported question uses if and statement order."
+        "explanation": "After if, the word order is normal: the side door would be open."
       },
       {
         "prompt": "They asked the worker _____ the reminder where people usually wait.",
@@ -233,7 +233,7 @@
           "to leave"
         ],
         "answer": 3,
-        "explanation": "To leave gives the action requested."
+        "explanation": "After ask and a person we use to and the verb."
       },
       {
         "prompt": "Our teacher _____ us to return the book.",
@@ -244,10 +244,10 @@
           "told"
         ],
         "answer": 3,
-        "explanation": "Told takes a person plus to."
+        "explanation": "Told comes before a person and to. We can’t say said us to."
       },
       {
-        "prompt": "Which reports an instruction about a card?",
+        "prompt": "“Keep the card,” she said to him. Which report is correct?",
         "options": [
           "She told him to keep the card.",
           "She told him keep the card.",
@@ -255,10 +255,10 @@
           "She said him to keep the card."
         ],
         "answer": 0,
-        "explanation": "Use told + him + to keep."
+        "explanation": "We say told, then him, then to keep."
       },
       {
-        "prompt": "The visitor asked if the other books _____ available next week.",
+        "prompt": "“Will the other books be available next week?” The visitor asked if the other books _____ available next week.",
         "options": [
           "would be",
           "would are",
@@ -266,10 +266,10 @@
           "have be"
         ],
         "answer": 0,
-        "explanation": "Would be fits an earlier question about a future time."
+        "explanation": "In the report, will changes to would."
       }
     ],
-    "transfer": "Turn three lines from the conversations into reported requests. Pass the resulting note to a partner who has not read the conversation and ask them to explain the plan."
+    "transfer": "Choose three lines from the two conversations and report them in a short note: who asked or told whom to do what. Leave the note for an hour. Then read only the note, and check it against the conversations. Is everything clear and correct?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "A visitor who planned to borrow at the music room",
     "first": "Give a 90-second route explanation using both written sources. Explain the cancellation and request rules with an example.",
     "change": "The music room becomes a return and request stop for one week.",
-    "second": "Record a short announcement for visitors and an extra answer for somebody who reserved a title.",
+    "second": "Record a short announcement for visitors and an extra answer for somebody who reserved a title. Listen to both again. Check two things: do people know that they can’t borrow this week, and do they know where to collect a reserved book?",
     "checklist": [
       "Distinguishes borrowing from requesting",
       "Gives the temporary location",
@@ -378,7 +378,7 @@
     "change": "A visitor reserved the long version of a title but receives a short one in the same cover.",
     "deliverables": [
       "A corrected route card",
-      "Two named claims from the source with records",
+      "Records for two readers who reserved a book",
       "A 90-second helper script",
       "A sample title sheet entry and date card"
     ],

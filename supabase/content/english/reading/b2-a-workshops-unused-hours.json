@@ -22,9 +22,9 @@
         "prompt": "What had the committee initially misunderstood?",
         "options": [
           "Evening tables were booked by the same handful of people every week.",
-          "Time without a booking could still be occupied by work needed to run the workshop.",
-          "Its technicians were asking newcomers to do repair work.",
-          "The booking system did not let people choose an evening table."
+          "Time without a booking could still be taken up by necessary work.",
+          "The technicians were asking newcomers to do some of the repair work.",
+          "The booking system did not let first-time users choose an evening table."
         ],
         "answer_index": 1,
         "explanation": "The chart showed unreserved time, but periods without bookings could still be used for maintenance or need more staff."
@@ -33,12 +33,12 @@
         "id": "q2",
         "type": "mcq",
         "skill": "reading.detail",
-        "prompt": "Why could the staff not promise to set aside the first three mornings?",
+        "prompt": "Why could the staff not promise to keep the three mornings with technicians free for new members?",
         "options": [
-          "The front desk was always closed in the morning.",
-          "Technicians could not guarantee when tool checks and restocking would finish.",
-          "New members had asked to work only on Saturdays.",
-          "Experienced members already had every table reserved."
+          "One person had to look after the workshop and the front desk together.",
+          "Nobody could say when the checks and the restocking would be finished.",
+          "New members had said that they could only come in the evening.",
+          "Experienced members had already reserved the tables for those hours."
         ],
         "answer_index": 1,
         "explanation": "Three mornings were used to check tools and replenish materials, and the technicians could not give a fixed end time."
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "What benefit became visible only after several weeks?",
         "options": [
-          "Returning learners needed less staff time on the introductory process.",
-          "The staff began to finish all morning checks at the same time.",
-          "Several tables could be removed from the workshop.",
-          "The first evening sessions had doubled the number of weekly bookings."
+          "Returning learners needed less staff time for the introduction.",
+          "Technicians could finish all their morning checks at the same time.",
+          "Several tables could be taken out of the workshop altogether.",
+          "The evening sessions had doubled the number of weekly bookings."
         ],
         "answer_index": 0,
         "explanation": "Most first-time users returned without needing the whole introduction again, leaving time for other newcomers."

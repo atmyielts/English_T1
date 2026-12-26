@@ -1,0 +1,202 @@
+{
+  "item": {
+    "title": "Verbs that report: admit, remind, accuse, suggest",
+    "explanation_text": "Say and tell report words. More exact verbs report what somebody did by speaking: they admitted it, refused it or warned you about it. Each verb brings its own pattern, and a similar meaning does not guarantee a similar pattern.\n\nVerb + to-infinitive: offer, refuse, agree, promise, threaten. “She offered to drive us.” Verb + person + to-infinitive: remind, warn, advise, encourage, persuade, invite. “He reminded me to lock up.” The negative goes before to: “They warned us not to swim there.” Verb + -ing: admit, deny, suggest, recommend. “He denied taking the keys.” Verb + person + preposition + -ing: accuse somebody of, congratulate somebody on, blame somebody for, thank somebody for. “She accused me of cheating.” Verb + preposition + -ing: apologise for, insist on. “He insisted on paying.”\n\nMany of these verbs also take a that-clause: admit, deny, promise, agree, suggest, insist. Remind and persuade need a person first: “She reminded me that the shop closed early.” Warn usually has one, but it can also stand alone in reports: “Experts warned that the ice was thin.” Suggest never takes person + infinitive; say “He suggested that I take the bus” or “He suggested taking the bus.” Use having + past participle when you want to make it clear that the action came first: “He denied having seen the letter.” After admit and deny, the plain -ing form normally carries the same meaning.",
+    "contrast_text": "“She suggested going by train” includes a proposal that may cover the speaker as well. “She advised us to go by train” gives advice to other people. “She insisted on going by train” leaves little room for another plan.",
+    "common_error_pattern": "Uzbek menga taklif qildi and Russian предложил мне lead to “He suggested me to stay”. English suggest cannot take person + to-infinitive. Check the preposition as well: accuse somebody of (обвинять в), congratulate somebody on (поздравлять с), apologise to somebody for something.",
+    "tags": [
+      "b2",
+      "reporting-verbs",
+      "verb-patterns",
+      "gerund-and-infinitive"
+    ],
+    "examples": [
+      {
+        "bad": "The guide suggested us to leave before noon.",
+        "good": "The guide suggested leaving before noon."
+      },
+      {
+        "bad": "He refused giving me his real name.",
+        "good": "He refused to give me his real name."
+      },
+      {
+        "bad": "She accused me in reading her messages.",
+        "good": "She accused me of reading her messages."
+      },
+      {
+        "bad": "Mum reminded that the oven was still on.",
+        "good": "Mum reminded me that the oven was still on."
+      },
+      {
+        "bad": "They warned us to not feed the monkeys.",
+        "good": "They warned us not to feed the monkeys."
+      }
+    ],
+    "slug": "b2-verb-patterns-for-reporting",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 460,
+    "focus_area": "reporting-verb-patterns"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "The last slice",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "After a long silence, Bekzod admitted ___ the last slice of the cake. (eat)",
+      "accepted_answers": [
+        "eating",
+        "to eating",
+        "having eaten",
+        "to having eaten"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A lift to the airport",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "Our neighbour offered ___ us to the airport at four in the morning. (take)",
+      "accepted_answers": [
+        "to take"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A win on the mat",
+      "instructions": "Write the missing preposition.",
+      "prompt_text": "The whole village congratulated Malika ___ winning the judo final.",
+      "accepted_answers": [
+        "on",
+        "upon"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Who pays",
+      "instructions": "Write the missing preposition.",
+      "prompt_text": "My uncle insisted ___ paying for everyone’s tickets.",
+      "accepted_answers": [
+        "on",
+        "upon"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A message before the exam",
+      "instructions": "Choose “reminded”, “suggested” or “offered”. Look at the pattern after the gap.",
+      "prompt_text": "The invigilator ___ us to write our names on every page.",
+      "accepted_answers": [
+        "reminded"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The broken vase",
+      "instructions": "Correct the pattern after the reporting verb. Keep the verb “apologised” and the same meaning.",
+      "prompt_text": "The boy apologised to break the vase.",
+      "accepted_answers": [
+        "The boy apologised for breaking the vase.",
+        "The boy apologised for having broken the vase."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Which phone to buy",
+      "instructions": "Correct the pattern after “suggested” by using a that-clause with “I” and the verb “wait”. Keep the other words.",
+      "prompt_text": "The shop assistant suggested me to wait for the sales.",
+      "accepted_answers": [
+        "The shop assistant suggested that I wait for the sales.",
+        "The shop assistant suggested that I waited for the sales.",
+        "The shop assistant suggested that I should wait for the sales.",
+        "The shop assistant suggested I wait for the sales.",
+        "The shop assistant suggested I waited for the sales.",
+        "The shop assistant suggested I should wait for the sales."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A sign by the river",
+      "instructions": "Correct the order of the words. Use all the words in the sentence.",
+      "prompt_text": "The fisherman warned the children to not stand on the ice.",
+      "accepted_answers": [
+        "The fisherman warned the children not to stand on the ice."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Never again",
+      "instructions": "Report the words. Begin with “Rustam promised” and use a to-infinitive.",
+      "prompt_text": "“I won’t be late again,” said Rustam.",
+      "accepted_answers": [
+        "Rustam promised not to be late again.",
+        "Rustam promised never to be late again."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A false charge",
+      "instructions": "Report the words. Begin with “The coach accused Otabek” and use an -ing form. Refer to the bus as “the bus”.",
+      "prompt_text": "“You missed the bus on purpose, Otabek,” said the coach.",
+      "accepted_answers": [
+        "The coach accused Otabek of missing the bus on purpose.",
+        "The coach accused Otabek of having missed the bus on purpose."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Advice about a contract",
+      "instructions": "Make one sentence from all the tiles.",
+      "prompt_text": "before signing / advised / to read / My aunt / me / every page",
+      "accepted_answers": [
+        "My aunt advised me to read every page before signing."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Notes from a meeting",
+      "instructions": "Rewrite the whole passage. Put the verbs in brackets into the correct form and change nothing else.",
+      "prompt_text": "Lola suggested (hold) the party outdoors. Akmal refused (carry) the tables again, and Nodira reminded everyone (bring) a coat.",
+      "accepted_answers": [
+        "Lola suggested holding the party outdoors. Akmal refused to carry the tables again, and Nodira reminded everyone to bring a coat."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A quarrel in the flat",
+      "instructions": "Rewrite the dialogue as two sentences of reported speech. Begin the first with “Sanjar denied” and the second with “Umid blamed him”. Use -ing forms, write “the milk” in both sentences, and add nothing else.",
+      "prompt_text": "Sanjar: “I didn’t finish the milk.” Umid: “It’s your fault. You left the milk out of the fridge.”",
+      "accepted_answers": [
+        "Sanjar denied finishing the milk. Umid blamed him for leaving the milk out of the fridge.",
+        "Sanjar denied finishing the milk. Umid blamed him for having left the milk out of the fridge.",
+        "Sanjar denied having finished the milk. Umid blamed him for leaving the milk out of the fridge.",
+        "Sanjar denied having finished the milk. Umid blamed him for having left the milk out of the fridge."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.reporting-verb-patterns"
+    }
+  ]
+}

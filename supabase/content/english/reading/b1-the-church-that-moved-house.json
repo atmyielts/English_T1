@@ -1,0 +1,144 @@
+{
+  "item": {
+    "slug": "b1-the-church-that-moved-house",
+    "title": "The Church That Moved House",
+    "level": "B1",
+    "summary": "In August 2025, a town in northern Sweden moved a wooden church five kilometres without taking it apart.",
+    "content_markdown": "Kiruna is a town in the far north of Sweden, where the sun does not rise for a few weeks every winter. Beside it lies one of the largest iron mines in the world. More than a hundred years ago, the mine was the reason for building the town. Now it is the reason why a large part of the town has to move. As the workers dig deeper, the ground above them slowly changes shape, and some streets will not be safe in the future.\n\nFor years, homes, shops and offices have been moving to a new centre to the east. Many of the old buildings have been pulled down. The wooden church, which opened in 1912, was a different matter. It was one of the best-loved buildings in the country, and a copy would not have been the same. So a much stranger plan was made, and the mining company paid for it. The church would travel to its new home in one piece.\n\nIt took years to prepare for a journey of five kilometres. The road was only nine metres wide in some places, and it had to become twenty-four. Traffic lights and even a bridge were taken away. Inside the church, workers protected a large painting and a very large organ. Finally the building, which weighed more than 600 tonnes, was lifted onto special trailers with rows of small wheels.\n\nThe church set off on 19 August 2025 and arrived the next day. For much of the way it moved at about half a kilometre an hour, so a small child could easily have walked past it. Thousands of people came to watch, and the King of Sweden was among them.\n\nNot everything can be put on wheels. Some people in Kiruna are glad to have modern homes, but they miss streets that are no longer there. For them, the church may be a comfort. It is the same building as before. Only the view has changed.",
+    "category": "Society",
+    "theme": "moving a town and its church",
+    "tone": "sand",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "news feature",
+      "word_count": 339
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why does part of Kiruna have to move?",
+        "options": [
+          "There is no more iron left in the mine.",
+          "The old buildings are too cold in winter.",
+          "The mine is changing the ground under it.",
+          "The mine needs new homes for its workers."
+        ],
+        "answer_index": 2,
+        "explanation": "As the workers dig deeper, the ground above slowly changes shape, and some streets will not be safe."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why was the church moved and not replaced with a copy?",
+        "options": [
+          "The original building mattered to people.",
+          "A new wooden church would have been too heavy.",
+          "The King of Sweden had asked for it to be saved.",
+          "Moving it was cheaper than building a new one."
+        ],
+        "answer_index": 0,
+        "explanation": "It was one of the best-loved buildings in the country, and a copy “would not have been the same”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What was done to the road before the move?",
+        "options": [
+          "It was closed to cars for several years.",
+          "It was given new traffic lights and a bridge.",
+          "It was made shorter by five kilometres.",
+          "It was made more than twice as wide."
+        ],
+        "answer_index": 3,
+        "explanation": "It had to grow from nine metres to twenty-four. The traffic lights and a bridge were taken away."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “pulled down” mean in the second paragraph?",
+        "options": [
+          "Moved to a lower part of the town",
+          "Destroyed so that they no longer exist",
+          "Sold to people from another place",
+          "Repaired so that they look like new"
+        ],
+        "answer_index": 1,
+        "explanation": "The town is moving, so many old buildings are not kept. The church is different because it was saved."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "How do some local people feel, according to the last paragraph?",
+        "options": [
+          "Angry that the church is in a different place",
+          "Worried that the new homes are not modern",
+          "Pleased with some changes but sad about others",
+          "Sure that the old streets will be built again"
+        ],
+        "answer_index": 2,
+        "explanation": "They are glad to have modern homes, but they miss streets that no longer exist."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The church was taken apart and built again in the new centre.",
+        "answer": "false",
+        "explanation": "It travelled “in one piece” on special trailers."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The organ was played during the journey.",
+        "answer": "not_given",
+        "explanation": "We read only that workers protected the organ before the move."
+      },
+      {
+        "id": "q8",
+        "type": "headings",
+        "skill": "reading.main_idea",
+        "prompt": "Choose the best heading for each numbered paragraph.",
+        "options": [
+          "A building that could not simply be replaced",
+          "Clearing the way",
+          "A new mine for a new town",
+          "The town and the mine",
+          "What stays and what is lost",
+          "Slower than a child"
+        ],
+        "items": [
+          {
+            "paragraph": 1,
+            "answer_index": 3
+          },
+          {
+            "paragraph": 2,
+            "answer_index": 0
+          },
+          {
+            "paragraph": 3,
+            "answer_index": 1
+          },
+          {
+            "paragraph": 4,
+            "answer_index": 5
+          },
+          {
+            "paragraph": 5,
+            "answer_index": 4
+          }
+        ],
+        "explanation": "The paragraphs explain why the town is moving, why the church was saved, how the route was prepared, how the journey went and what people feel now."
+      }
+    ]
+  },
+  "children": []
+}

@@ -7,54 +7,75 @@
     "context_text": "A company promised that local news subscribers would get a print insert with their delivery. A supplier can print half the copies in time.",
     "objective_text": "Offer feasible choices without giving some subscribers an unsupported guarantee.",
     "target_vocabulary": [
-      "commitment",
-      "substitute",
-      "delay",
-      "refund",
-      "confirmation"
+      "insert",
+      "subscriber",
+      "credit",
+      "dispatch",
+      "press",
+      "in place of"
     ],
     "success_conditions": [
-      "Offer feasible choices without giving some subscribers an unsupported guarantee.",
-      "Acknowledge what was missing",
-      "Offer a postal copy",
+      "Admit what was missing",
+      "Offer a paper copy by post",
       "Offer a credit",
-      "Keep the PDF optional"
+      "Leave the choice to the subscriber",
+      "Offer the PDF as an extra"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the delivery agreement",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Print inserts are included with the Saturday delivery. If the promised insert is unavailable, a subscriber can choose a paper copy by post when ready or request a delivery credit. A PDF can be offered in addition to either choice.",
-      "estimated_minutes": 4,
+      "title": "Read the terms and the manager’s message",
+      "instructions": "Your company has promised something that it can’t deliver on time. What are subscribers entitled to, and why would the obvious quick solution be a mistake?",
+      "prompt_text": "FROM THE SUBSCRIPTION TERMS\n“The Neighbourhood Guide, a printed insert of 24 pages, is included with the Saturday paper four times a year. If we cannot supply it on the advertised date, subscribers may choose either (a) a paper copy by post when copies are ready or (b) a credit equal to one Saturday delivery. The choice belongs to the subscriber. We may offer a digital version as well, but not in place of (a) or (b).”\n\nFROM THE OPERATIONS MANAGER, FRIDAY, 17:20\n\nTeam,\n\nOur printer lost a press this afternoon. Half the run is finished and will go out tonight with tomorrow’s papers. The other half will not.\n\nPlease note what we do not know. The finished copies will be loaded in the order in which the vans arrive, so I cannot tell you which streets will get the Guide. Dispatch has to check the van lists against the packs. Only then will we have addresses.\n\nI have seen a draft from marketing that says “Your Guide will arrive on Monday”. Please do not send it. The printer hopes to have an engineer there on Monday. That is all anybody has said.\n\nI have also seen a suggestion that we simply email everyone the PDF and consider the matter closed. It is a good PDF, and some people will prefer it. But a fifth of our subscribers have never given us an email address, and the terms are quite clear about who chooses.\n\nOne last thing. About 400 of the people affected are in their first month with us. Many of them told us that they had signed up because of the Guide. Let’s write to them as if we would like to keep them.\n\nDana",
+      "estimated_minutes": 6,
       "questions": [
         {
-          "prompt": "What alternatives does the agreement leave open?",
+          "prompt": "Who decides how a missing Guide is made good?",
           "options": [
-            "Only a PDF or nothing",
-            "A posted paper copy or a delivery credit",
-            "An automatic yearly subscription refund"
+            "The operations manager",
+            "The dispatch team",
+            "The subscriber"
           ],
-          "answer_index": 1,
-          "explanation": "The two options apply when the insert is unavailable."
+          "answer_index": 2,
+          "explanation": "“The choice belongs to the subscriber.”"
         },
         {
-          "prompt": "Can a PDF replace a subscriber’s choice automatically?",
+          "prompt": "What is wrong with the draft from marketing?",
           "options": [
-            "Yes, it is always the required remedy",
-            "No, it can be offered in addition",
-            "Yes, but only if no more than half are missing"
+            "It is addressed to the wrong subscribers",
+            "It turns a hope into a promise",
+            "It blames the printer for the delay"
           ],
           "answer_index": 1,
-          "explanation": "The agreement allows an optional digital copy alongside either choice."
+          "explanation": "The printer only hopes to have an engineer on Monday; nobody has said that copies will arrive then."
+        },
+        {
+          "prompt": "Why does Dana reject the idea of simply sending the PDF?",
+          "options": [
+            "It would take away a choice that subscribers have",
+            "Nearly all the subscribers have asked for paper",
+            "The digital version is worse than the printed one"
+          ],
+          "answer_index": 0,
+          "explanation": "The terms allow a digital version as an extra, but not in place of the paper copy or the credit."
+        },
+        {
+          "prompt": "Why does she mention the 400 new subscribers?",
+          "options": [
+            "They are the only ones who can ask for a credit",
+            "They might leave if this is handled badly",
+            "They have not given the paper an email address"
+          ],
+          "answer_index": 1,
+          "explanation": "Many signed up because of the Guide, and she wants to write “as if we would like to keep them”."
         }
       ]
     },
     {
       "kind": "listen",
       "title": "Hear the printer’s update",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "It’s Friday evening, and the printer is on the phone. Listen for what is certain, what is only hoped for, and when you’ll know more.",
       "prompt_text": "We can deliver one short run tonight, but I can't promise which routes it will cover until dispatch has sorted the packs. The rest of the run cannot start until Monday. We will know by nine tomorrow which addresses missed the insert.",
       "estimated_minutes": 4,
       "questions": [
@@ -71,11 +92,11 @@
         {
           "prompt": "What is known about the remaining copies?",
           "options": [
-            "They will reach everyone on Monday",
-            "They cannot ever be sent",
-            "Printing them cannot start before Monday"
+            "They can’t be printed before Monday",
+            "Nobody will print them now",
+            "They will reach every subscriber on Monday"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "The printer gives the earliest start, not a delivery promise."
         }
       ]
@@ -83,25 +104,62 @@
     {
       "kind": "speak",
       "title": "Tell customer support what to say today",
-      "prompt_text": "Support wants to send personalised messages before dispatch reconciliation.",
-      "instructions": "Say what they can disclose now, when to confirm individual cases, and why they should avoid promising a postal arrival date.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Support agent: Customers are already calling. Can I tell each of them if they’ll get the Guide, and when?",
+      "instructions": "Dispatch will have the addresses by nine tomorrow morning. The printer cannot start again before Monday. Tell the agent what to say to callers now, when you will know more about each address, and what not to promise.",
+      "goal": "The agent can answer callers honestly tonight without promising a delivery date.",
       "estimated_minutes": 6,
       "min_words": 35,
       "model_answer": "Tell subscribers that part of the print run is delayed. We'll confirm affected addresses by nine tomorrow. The printer cannot restart production until Monday, so we should avoid giving an arrival date for posted copies.",
       "points": [
         {
-          "label": "Use a confirmed update deadline",
+          "label": "Say what callers can be told now",
           "any": [
-            "by nine tomorrow",
-            "by 9 tomorrow"
+            "half",
+            "some",
+            "part of",
+            "delay*",
+            "not all",
+            "printer",
+            "printing",
+            "sorry",
+            "apologi*",
+            "not everyone",
+            "not everybody",
+            "problem"
           ]
         },
         {
-          "label": "Do not assume a delivery date",
+          "label": "Say when you will know more",
           "any": [
-            "avoid giving an arrival date",
-            "cannot give an arrival date"
+            "nine",
+            "9",
+            "9pm",
+            "9am",
+            "21 00",
+            "tomorrow"
+          ]
+        },
+        {
+          "label": "Say what must not be promised",
+          "any": [
+            "promise",
+            "don't give",
+            "do not give",
+            "no date",
+            "avoid",
+            "can't say when",
+            "cannot say when",
+            "don't know when",
+            "not say when",
+            "don't mention",
+            "monday",
+            "any date",
+            "delivery date",
+            "as soon as we have",
+            "until we know",
+            "do not know when",
+            "do not mention",
+            "as soon as we’ve"
           ]
         }
       ]
@@ -109,37 +167,95 @@
     {
       "kind": "reply",
       "title": "Write to affected subscribers",
-      "prompt_text": "It is now after the dispatch check. Write to a subscriber whose delivery definitely lacks the insert.",
-      "instructions": "Acknowledge what was missed, give the subscriber two choices, and offer the PDF without taking either choice away.",
-      "goal": "Offer feasible choices without giving some subscribers an unsupported guarantee.",
+      "prompt_text": "To: a subscriber whose paper arrived without the insert\nSubject: Your Neighbourhood Guide",
+      "instructions": "It is Saturday, and dispatch has confirmed that this address was missed. Say what went wrong, give the two choices from the terms, and offer the PDF as an extra. Do not give a date you are not sure of.",
+      "goal": "The subscriber knows what happened, can choose freely and is not given a false date.",
       "estimated_minutes": 14,
-      "min_words": 65,
-      "model_answer": "Your Saturday delivery went out without the print insert we promised. We can send a paper copy by post once the remaining copies are ready, or apply a delivery credit. Please reply with the option you prefer. The remaining print run cannot start before Monday, and we will confirm the postal date once it is available. We can also send a PDF whichever option you choose.",
+      "min_words": 60,
+      "model_answer": "Your Saturday paper should have included the Neighbourhood Guide, and it did not. A press broke down at our printer’s and half of the copies could not be finished. We are sorry. You can choose what happens next: we can send you a paper copy by post once the rest are printed, or give you a credit for one Saturday delivery. Just reply with the option you prefer. We cannot give you a date for the post yet and will write again when we have one. If you would like the PDF in the meantime, we will send it whichever option you choose.",
       "points": [
         {
-          "label": "Acknowledge what was missing",
+          "label": "Admit what was missing",
           "any": [
-            "without the print insert",
-            "missing print insert"
+            "missing",
+            "did not include",
+            "didn't include",
+            "not included",
+            "was not in",
+            "wasn't in",
+            "not receive*",
+            "didn't receive",
+            "should have",
+            "left out",
+            "did not arrive",
+            "didn't arrive",
+            "did not get",
+            "didn't get",
+            "not there",
+            "wasn't there",
+            "no guide",
+            "half were",
+            "only half",
+            "half of",
+            "broke down",
+            "not in your",
+            "not been",
+            "not be printed",
+            "couldn’t print",
+            "couldn’t be",
+            "failed",
+            "promised",
+            "could not print",
+            "could not be"
           ]
         },
         {
-          "label": "Offer a postal copy",
+          "label": "Offer a paper copy by post",
           "any": [
-            "paper copy by post"
+            "post",
+            "posted",
+            "by mail",
+            "mail",
+            "paper copy",
+            "printed copy",
+            "send you the guide",
+            "send you a copy",
+            "deliver it later",
+            "in the post"
           ]
         },
         {
           "label": "Offer a credit",
           "any": [
-            "delivery credit"
+            "credit*"
           ]
         },
         {
-          "label": "Keep the PDF optional",
+          "label": "Leave the choice to the subscriber",
           "any": [
-            "PDF whichever option",
-            "also send a PDF"
+            "choose",
+            "choice",
+            "prefer",
+            "let us know",
+            "tell us",
+            "either",
+            "which",
+            "up to you",
+            "decide",
+            "decision",
+            "whichever",
+            "reply",
+            "or would you",
+            "let’s know"
+          ]
+        },
+        {
+          "label": "Offer the PDF as an extra",
+          "any": [
+            "pdf",
+            "digital",
+            "electronic*",
+            "online version"
           ]
         }
       ]

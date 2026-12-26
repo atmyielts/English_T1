@@ -4,8 +4,8 @@
     "title": "Reserve seats for a subtitled film",
     "level": "A2",
     "mission_type": "social",
-    "context_text": "You are booking for four people and two need English subtitles. The only group of four seats is split across rows.",
-    "objective_text": "Find a clear booking plan and check who can sit together.",
+    "context_text": "You are booking seats for four people, and two of them need English subtitles. The film with subtitles has only four seats left, and they are in two different rows.",
+    "objective_text": "Choose the right film, keep the seats and tell your friends where they will sit.",
     "target_vocabulary": [
       "subtitles",
       "row",
@@ -14,28 +14,29 @@
       "booking"
     ],
     "success_conditions": [
-      "Find a clear booking plan and check who can sit together.",
-      "Confirm subtitles",
-      "Explain arrangement",
-      "Set meeting point"
+      "Say that the film has subtitles",
+      "Explain how you will sit",
+      "Say where to meet",
+      "Ask people to answer",
+      "Say which film you want"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the cinema listing",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "There are four of you, and two of your friends need subtitles. Compare the two films and the free seats.",
       "prompt_text": "Film at 6:30 in Screen 1 with English subtitles. Four seats remain: C3, C4, D3 and D4. Film at 7:00 in Screen 2 without subtitles: four seats together in row B.",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "Which screen works for people who need English subtitles?",
           "options": [
-            "Screen 1",
             "Screen 2",
+            "Screen 1",
             "Both screens"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "Only the 6:30 showing has subtitles."
         },
         {
@@ -53,7 +54,7 @@
     {
       "kind": "listen",
       "title": "Hear the booking assistant",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "You call the cinema. Listen. How long will they keep the seats? And where can you meet your friends?",
       "prompt_text": "You can hold the seats for ten minutes while you check with your friends. After you pay, we can move your seat only if another seat is free. The café is closed, so meet next to the ticket machines instead.",
       "estimated_minutes": 3,
       "questions": [
@@ -61,18 +62,18 @@
           "prompt": "How much time do you have before the seats are released?",
           "options": [
             "Twenty minutes",
-            "Ten minutes",
-            "Until 6:30"
+            "Until 6:30",
+            "Ten minutes"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "The assistant can hold them for ten minutes."
         },
         {
           "prompt": "Where is a better meeting place than the café?",
           "options": [
-            "Outside Screen 2",
+            "Outside the door of Screen 2",
             "By the ticket machines",
-            "At the café door"
+            "At a table inside the café"
           ],
           "answer_index": 1,
           "explanation": "The café is closed and the assistant suggests the machines."
@@ -81,34 +82,52 @@
     },
     {
       "kind": "speak",
-      "title": "Check the hold with the assistant",
-      "prompt_text": "You want the subtitled film but need to hear from the group first.",
-      "instructions": "Name the screen and times. Ask the assistant to hold both pairs and say when you will decide.",
-      "goal": "Give an actionable response to what you just learned.",
+      "title": "Ask the cinema to keep the seats",
+      "prompt_text": "Assistant: Hello! Which film would you like to see?",
+      "instructions": "You want the film with subtitles, but you have to ask your friends first. The cinema can hold seats for ten minutes. Say which film you want, ask the assistant to hold all four seats and say when you will answer.",
+      "goal": "The assistant holds the right four seats and knows when you will decide.",
       "estimated_minutes": 4,
-      "min_words": 22,
+      "min_words": 16,
       "model_answer": "Please hold C3 and C4, and D3 and D4 in Screen One for the six thirty film. I’ll confirm within ten minutes after I call my friends.",
       "points": [
         {
-          "label": "Identify the subtitled showing",
+          "label": "Say which film you want",
           "any": [
-            "Screen One",
-            "Screen 1"
+            "screen one",
+            "screen 1",
+            "half past six",
+            "half past 6",
+            "half six",
+            "six thirty",
+            "6 30",
+            "6 30pm",
+            "6 30am",
+            "18 30",
+            "subtitle*"
           ]
         },
         {
-          "label": "Ask for both pairs",
+          "label": "Ask for all four seats",
           "any": [
-            "c3 and c4, and d3 and d4",
+            "four",
+            "4",
+            "c3",
+            "d3",
             "both pairs",
-            "c3 and c4 and d3 and d4"
+            "two pairs",
+            "row c"
           ]
         },
         {
-          "label": "Confirm the deadline",
+          "label": "Say when you will answer",
           "any": [
-            "within ten minutes",
-            "in ten minutes"
+            "ten minutes",
+            "10 minutes",
+            "10 min",
+            "10 mins",
+            "ten min",
+            "five minutes",
+            "5 minutes"
           ]
         }
       ]
@@ -116,31 +135,54 @@
     {
       "kind": "reply",
       "title": "Send a booking update",
-      "prompt_text": "The group agrees that subtitles matter more than sitting in one row.",
-      "instructions": "Tell them what you booked, that they can sit in pairs, and where and when to meet. Ask them to reply if someone needs a particular seat.",
-      "goal": "Find a clear booking plan and check who can sit together.",
+      "prompt_text": "Your group: Did you get the seats? Are we together?",
+      "instructions": "You have the seats. Say that the film has subtitles and explain how you will sit (two in row C and two in row D). The café is closed, so say where to meet: next to the ticket machines. Ask people to tell you if they need a special seat.",
+      "goal": "Everybody knows how the seats work and where to meet.",
       "estimated_minutes": 11,
-      "min_words": 40,
+      "min_words": 30,
       "model_answer": "I booked the six thirty film in Screen One because it has English subtitles. We have two seats in row C and two in row D. Meet by the ticket machines at six fifteen. Please reply if you need an aisle seat, so we can check before the film.",
       "points": [
         {
-          "label": "Confirm subtitles",
+          "label": "Say that the film has subtitles",
           "any": [
-            "English subtitles",
-            "has subtitles"
+            "subtitle*"
           ]
         },
         {
-          "label": "Explain arrangement",
+          "label": "Explain how you will sit",
           "any": [
-            "two seats in row c and two in row d",
-            "two in row c and two in row d"
+            "pair*",
+            "two seats",
+            "2 seats",
+            "two and two",
+            "two in",
+            "2 in",
+            "two of us",
+            "row",
+            "rows",
+            "c3",
+            "split",
+            "two people"
           ]
         },
         {
-          "label": "Set meeting point",
+          "label": "Say where to meet",
           "any": [
-            "ticket machines"
+            "machine*"
+          ]
+        },
+        {
+          "label": "Ask people to answer",
+          "any": [
+            "tell me",
+            "let me know",
+            "reply",
+            "write",
+            "message",
+            "text me",
+            "call me",
+            "answer",
+            "say"
           ]
         }
       ]

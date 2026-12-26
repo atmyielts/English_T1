@@ -1,0 +1,193 @@
+{
+  "item": {
+    "title": "Prepositions after nouns and adjectives",
+    "explanation_text": "Many nouns and adjectives choose the preposition that follows them, and the choice has to be learned with the word. The verb is not a safe guide. We say “demand a refund” but “a demand for a refund”, “discuss the plan” but “a discussion about the plan”, “affect sleep” but “an effect on sleep”.\n\nSome groups help the memory. Nouns for rising and falling take in for the thing that changes: a rise in prices, a drop in temperature. The amount takes of: a rise of ten per cent. Nouns for connection or contact often take to or with: access to, damage to, a solution to, a relationship with, contact with. Reason takes for, cause takes of: “the reason for the delay”, “the cause of the fire”.\n\nAdjectives form similar groups. Of follows many that describe knowledge or feeling: aware of, afraid of, proud of, jealous of, capable of. At follows skill: good at, hopeless at. For follows responsibility and suitability: responsible for, suitable for. Some allow two prepositions with a difference: angry with a person, angry about a situation; good at chess, good for your back, good with children.\n\nA verb after any of these prepositions takes -ing: “capable of lifting it”, “the reason for leaving”. Before a that-clause the preposition disappears: “aware that the road was closed”.",
+    "contrast_text": "“There was a rise in rents” names the thing that went up. “There was a rise of eight per cent” gives the size of the change. Both can appear together: “a rise of eight per cent in rents”.",
+    "common_error_pattern": "Prepositions are often carried over from Russian: “the reason of the delay” (причина чего), “proud by” (гордиться чем), “angry on” (сердиться на кого). In Uzbek, one case ending may match several English prepositions, so learn the word and its preposition as one unit.",
+    "tags": [
+      "b2",
+      "dependent-prepositions",
+      "noun-patterns",
+      "adjective-patterns"
+    ],
+    "examples": [
+      {
+        "bad": "What was the reason of the delay?",
+        "good": "What was the reason for the delay?"
+      },
+      {
+        "bad": "The flood caused serious damage of the bridge.",
+        "good": "The flood caused serious damage to the bridge."
+      },
+      {
+        "bad": "My parents are very proud with my sister.",
+        "good": "My parents are very proud of my sister."
+      },
+      {
+        "bad": "There has been an increase of online shopping since last year.",
+        "good": "There has been an increase in online shopping since last year."
+      },
+      {
+        "bad": "This old laptop isn’t capable to run the game.",
+        "good": "This old laptop isn’t capable of running the game."
+      }
+    ],
+    "slug": "b2-prepositions-after-nouns-and-adjectives",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 480,
+    "focus_area": "dependent-prepositions"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Late departure",
+      "instructions": "Write the missing preposition.",
+      "prompt_text": "Nobody at the desk could tell us the reason ___ the delay.",
+      "accepted_answers": [
+        "for",
+        "behind"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Paint on the car",
+      "instructions": "Write the missing preposition.",
+      "prompt_text": "The hailstorm did a lot of damage ___ the roof of our car.",
+      "accepted_answers": [
+        "to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Strong enough",
+      "instructions": "Complete the sentence with the correct preposition and the correct form of the verb in brackets. Write two words.",
+      "prompt_text": "This small motor is capable ___ a loaded cart uphill. (pull)",
+      "accepted_answers": [
+        "of pulling"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Rents in the centre",
+      "instructions": "Write the missing preposition.",
+      "prompt_text": "Students have noticed a sharp rise ___ the cost of rooms near the metro.",
+      "accepted_answers": [
+        "in"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Good with a needle",
+      "instructions": "Write the missing preposition. The sentence is about skill.",
+      "prompt_text": "My grandfather was surprisingly good ___ sewing on buttons.",
+      "accepted_answers": [
+        "at"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The door code",
+      "instructions": "One preposition is wrong. Correct it and keep the other words.",
+      "prompt_text": "Only the caretaker has access for the roof.",
+      "accepted_answers": [
+        "Only the caretaker has access to the roof."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Who feeds the fish?",
+      "instructions": "One preposition is wrong. Correct it and keep the other words.",
+      "prompt_text": "Who is responsible of feeding the fish this week?",
+      "accepted_answers": [
+        "Who is responsible for feeding the fish this week?",
+        "Who’s responsible for feeding the fish this week?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The closed road",
+      "instructions": "Remove one word that cannot stand before a that-clause.",
+      "prompt_text": "The driver was not aware of that the mountain road had closed.",
+      "accepted_answers": [
+        "The driver was not aware that the mountain road had closed.",
+        "The driver wasn’t aware that the mountain road had closed."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From verb to noun",
+      "instructions": "Rewrite the sentence, using “effect” in place of the verb. Begin with “The new lamps had”, add the adjective “noticeable”, and keep “the plants”.",
+      "prompt_text": "The new lamps noticeably affected the plants.",
+      "accepted_answers": [
+        "The new lamps had a noticeable effect on the plants."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Prices and lemons",
+      "instructions": "Rewrite the sentence with “demand” as a noun. Begin with “There was a huge”, end with “last week” and leave out the customers.",
+      "prompt_text": "Last week, a huge number of customers wanted lemons.",
+      "accepted_answers": [
+        "There was a huge demand for lemons last week."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A proud coach",
+      "instructions": "Make one sentence from all the tiles. Begin with “The coach”.",
+      "prompt_text": "of / for staying calm / The coach / the youngest player / was proud",
+      "accepted_answers": [
+        "The coach was proud of the youngest player for staying calm."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A letter to the landlord",
+      "instructions": "The three prepositions in brackets are wrong. Rewrite the whole passage, replacing each with the correct one.",
+      "prompt_text": "I am writing about the damage (of) the kitchen floor. The cause (for) the leak is still unknown, but we need a solution (of) the problem soon.",
+      "accepted_answers": [
+        "I am writing about the damage to the kitchen floor. The cause of the leak is still unknown, but we need a solution to the problem soon.",
+        "I’m writing about the damage to the kitchen floor. The cause of the leak is still unknown, but we need a solution to the problem soon.",
+        "I am writing about the damage to the kitchen floor. The cause of the leak is still unknown, but we need a solution for the problem soon.",
+        "I’m writing about the damage to the kitchen floor. The cause of the leak is still unknown, but we need a solution for the problem soon."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A reference for a colleague",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with the correct preposition and the -ing form of the verb given.",
+      "prompt_text": "Gulnora is good (explain) things to nervous customers. She was responsible (train) four new cashiers, and she is quite capable (run) the shop alone.",
+      "accepted_answers": [
+        "Gulnora is good at explaining things to nervous customers. She was responsible for training four new cashiers, and she is quite capable of running the shop alone.",
+        "Gulnora is good at explaining things to nervous customers. She was responsible for training four new cashiers, and she’s quite capable of running the shop alone."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.dependent-prepositions"
+    }
+  ]
+}

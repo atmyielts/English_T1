@@ -2,7 +2,7 @@
   "slug": "c1-a-parcel-at-number-eight",
   "title": "A Parcel at Number Eight",
   "level": "C1",
-  "summary": "Develop a two-voice short story about a parcel that two neighbours are equally sure belongs somewhere else.\n\nReading: Re-read both extracts in reverse order. Annotate what each narrator saw, heard from the niece, or inferred. Identify two true observations that seem to fit an unconfirmed story and describe what would require changing if both parcels had looked different.\n\nVocabulary: Write two versions of a paragraph with the same events. Use a different set of unit words to make one voice certain and the other provisional, then point out which vocabulary changed viewpoint without adding a fact.",
+  "summary": "A wet parcel lies on the wall between two cottages that were both once number eight. Tomas carries it inside, and before long it’s gone. Next door, Mrs Vale is expecting something from her son. What does each of them know, and what do they only believe?\n\nReading: Read both stories and make two lists for each neighbour: what they saw themselves, and what they only heard or guessed. Then find one sentence that is true and still leads the reader the wrong way.\n\nVocabulary: Choose five words from the list and describe the parcel twice: once as somebody who is sure whose it is, and once as somebody who isn’t. Which words did you have to change?",
   "documents": [
     {
       "title": "Fiction extract: Tomas's side of the fence",
@@ -29,7 +29,7 @@
       "options": [
         "He hears something inside that is about to break.",
         "He can read an address naming his house.",
-        "He agreed to collect a plate from the hotel.",
+        "He has promised to look after deliveries for the hotel on wet days.",
         "He thinks it may be exposed to rain and Mrs Vale might need it."
       ],
       "answer": 3,
@@ -62,7 +62,7 @@
       "options": [
         "Tomas had brought a parcel inside before lunch.",
         "The white plate carries the name of her street.",
-        "Tomas sees the number eight on the wet label.",
+        "Tomas could read the number eight on the wet label of the parcel.",
         "A postman delivered the plate packet to her kitchen door."
       ],
       "answer": 3,
@@ -72,11 +72,11 @@
       "prompt": "What remains unresolved by both extracts?",
       "options": [
         "Which door had a white plate fixed to it",
-        "How the parcel Tomas brought inside disappeared",
         "Who sent Mrs Vale the plate",
+        "How the parcel Tomas brought inside disappeared",
         "What the first visible label digit was"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Both stories explain the plate and observations, not the missing packet’s fate."
     },
     {
@@ -85,7 +85,7 @@
         "An action can feel addressed to someone who was never directly consulted.",
         "Mrs Vale cannot remember what the summer visitor did.",
         "The son has agreed to change the family address.",
-        "Tomas believes Mrs Vale can open his packages."
+        "Tomas thinks that Mrs Vale should have asked the council before fixing the plate."
       ],
       "answer": 0,
       "explanation": "The sign seems public and personal to Tomas even though Mrs Vale associates it with a recurring problem."
@@ -107,7 +107,7 @@
       "prompt": "What distinction must Sima's delivery retain?",
       "options": [
         "The niece's sight of one parcel is not knowledge about either label.",
-        "The same parcel is taken to both doors by the postman.",
+        "The niece knew whose parcel it was but chose not to mention it to Mrs Vale.",
         "The niece delivers the second plate to Tomas.",
         "Mrs Vale tests two signs using photographs."
       ],
@@ -120,7 +120,7 @@
         "To make the listener forget who has the screwdriver.",
         "To invite a tentative inference the other voice will qualify.",
         "To show the actors should exchange dialogue mid-scene.",
-        "To supply definitive evidence about the packet’s removal."
+        "To give the audience firm evidence about who removed the packet."
       ],
       "answer": 1,
       "explanation": "Juxtaposition can suggest a causal story before the evidence for it is examined."
@@ -140,7 +140,7 @@
       "prompt": "Which ending does the director prefer?",
       "options": [
         "Use the postman to account for all routes.",
-        "Have Mrs Vale remove the sign and never mention why.",
+        "Have the neighbours discover together who took the parcel, so that no question is left open.",
         "State which actor understands the missing parcel best.",
         "Resolve a practical question between the neighbours and keep the package mystery open."
       ],
@@ -151,7 +151,7 @@
       "prompt": "What is the purpose of the proposed additional sentence?",
       "options": [
         "Make the separate kitchen delivery clear while preserving deliberate ambiguity.",
-        "Confirm that the plate was inside Tomas’s parcel.",
+        "Confirm that the plate Mrs Vale put up had been inside the parcel Tomas first found.",
         "Give the audience another official suspect.",
         "Identify a witness who arranged both deliveries."
       ],
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Narrative time and the past perfect",
-    "explanation": "The past perfect can move the reader to a time before an already past point of view. Past simple usually carries the present line of past events. Past continuous helps set activity in progress rather than completed before the viewpoint. Mark viewpoint shifts only where the order is not clear.",
+    "focus": "What had already happened: had moved, was moving, moved",
+    "explanation": "“When I came home, somebody had moved the parcel.”\nFirst somebody moved the parcel, and then I came home. Had moved (the past perfect) takes us back to a time before the moment we are talking about.\n\nHow to build it: had + past participle: had seen, had taken, had been sent.\n\nCompare: “When I came in, she was reading.” She was in the middle of it. “I came in and sat down.” One thing came after the other, so the past simple is enough.\n\nUsual mistake: using had for every past action. If you tell things in order, you don’t need it: “He knocked. I opened the door.” Use had only when you go back in time.\n\nRussian has no special form for this, so Russian speakers often forget had when the order isn’t clear.",
     "examples": [
       {
         "before": "When I came back, someone moved it.",
         "after": "When I came back, someone had moved it.",
-        "why": "The change was complete before the return."
+        "why": "Somebody moved it before I came back, so we go one step further into the past: had moved. Moved could mean that it happened as I arrived."
       },
       {
         "before": "She thought he puts it aside.",
         "after": "She thought he had put it aside.",
-        "why": "The putting aside preceded her past thought."
+        "why": "She thought is already in the past, and he put it aside even earlier: had put."
       },
       {
         "before": "He knocked. I had opened the door.",
         "after": "He knocked. I opened the door.",
-        "why": "If the opening follows the knock, keep the past sequence."
+        "why": "He knocked first, and I opened the door after that. With had opened, the door was open before he knocked."
       }
     ],
     "questions": [
       {
-        "prompt": "I noticed an empty shelf, and the removal was already complete. Which fits?",
+        "prompt": "The shelf was already empty when I came in. Which sentence says this?",
         "options": [
           "When I came in, somebody had cleared the shelf.",
           "When I came in, somebody cleared the shelf.",
@@ -189,10 +189,10 @@
           "When I came in, somebody will clear the shelf."
         ],
         "answer": 0,
-        "explanation": "Had cleared makes the removal complete before the viewing point."
+        "explanation": "Had cleared puts the clearing before I came in."
       },
       {
-        "prompt": "The action is incomplete when Tomas sees it. Choose correctly.",
+        "prompt": "Tomas looks out and sees Mrs Vale in the middle of her work. Which sentence says this?",
         "options": [
           "When Tomas looked out, Mrs Vale had tightened the screw.",
           "After Tomas looked out, Mrs Vale would have tightened it.",
@@ -200,10 +200,10 @@
           "Tomas looked out because Mrs Vale had finished tightening it."
         ],
         "answer": 2,
-        "explanation": "Was tightening brings the observer into an ongoing action."
+        "explanation": "Was tightening shows an action that had started and wasn’t finished."
       },
       {
-        "prompt": "Which word order helps explain an earlier promise from the niece’s viewpoint?",
+        "prompt": "The niece thought of a promise she had made earlier. Which sentence is correct?",
         "options": [
           "She remembered that she has promise to bring the pot.",
           "She remembered that she had promised to bring the pot.",
@@ -211,10 +211,10 @@
           "She remembered that she would promise it yesterday."
         ],
         "answer": 1,
-        "explanation": "The remembered promise precedes the viewpoint at remembered."
+        "explanation": "The promise came before the moment when she remembered it, so we need had promised."
       },
       {
-        "prompt": "Tomas lifted the parcel and then carried it to the umbrella stand. Which tells the chronology naturally?",
+        "prompt": "First Tomas lifted the parcel, and then he carried it inside. Which sentence tells this in the natural way?",
         "options": [
           "Tomas had carried it inside before lifting it.",
           "Tomas had lifted and would carry it before he saw it.",
@@ -222,10 +222,10 @@
           "After carrying it inside, Tomas lifted it off the wall."
         ],
         "answer": 2,
-        "explanation": "The pair of simple past verbs puts actions in the given order."
+        "explanation": "When we tell events in order, two past simple verbs are enough."
       },
       {
-        "prompt": "Which marks unverified suspicion about earlier time?",
+        "prompt": "Tomas thinks that somebody may have taken the parcel, but he isn’t sure. Which sentence shows this?",
         "options": [
           "Tomas wondered whether someone had taken it.",
           "Tomas knew why someone took it.",
@@ -233,10 +233,10 @@
           "Tomas saw somebody take it."
         ],
         "answer": 0,
-        "explanation": "Wondered plus whether keeps the earlier act as a possibility."
+        "explanation": "Wondered whether shows that he had a question, not an answer."
       },
       {
-        "prompt": "Which would make the plate’s installation prior to the visitor’s arrival?",
+        "prompt": "The plate was already on the wall when the visitor arrived. Which sentence says this?",
         "options": [
           "After our visitor came, we fixed the plate.",
           "When our visitor came, he watched us fix it.",
@@ -244,10 +244,10 @@
           "By the time our visitor came, the plate had been fixed."
         ],
         "answer": 3,
-        "explanation": "Had been fixed is a completed earlier passive action."
+        "explanation": "By the time and had been fixed show that the work was finished before the visit."
       },
       {
-        "prompt": "Which sentence indicates a recurring past state before the changes?",
+        "prompt": "The road was split, and after that the numbers changed. Which sentence tells us about the time before the split?",
         "options": [
           "Each cottage is now number eight Willow Rise.",
           "Both cottages are renumbered next month.",
@@ -255,21 +255,21 @@
           "Both cottages had been called number eight before the road split."
         ],
         "answer": 3,
-        "explanation": "Had been called places the shared name before the split."
+        "explanation": "Had been called describes how things were before another past event."
       },
       {
-        "prompt": "Why use ‘My son had sent it’ rather than ‘My son sent it’ after ‘I found the envelope’?",
+        "prompt": "“I found the envelope. My son had sent it.” Why does the speaker say “had sent” and not “sent”?",
         "options": [
-          "It makes sending later than discovery.",
-          "It explicitly shifts back before that discovery.",
-          "It states the son was still writing as the envelope opened.",
-          "It makes the claim less true than a past simple claim."
+          "To show that he sent it after I found it",
+          "To show that he sent it before I found it",
+          "To show that he was still writing when I opened it",
+          "To show that I’m not sure who sent it"
         ],
         "answer": 1,
-        "explanation": "The perfect signals prior time; it does not express uncertainty."
+        "explanation": "Had sent goes back to a time before I found it. It has nothing to do with being unsure."
       }
     ],
-    "transfer": "Lay out the known actions on two parallel timelines. Draft a 110-word narration from the niece's point of view, using one past perfect to distinguish an earlier event and one past continuous for a visible action."
+    "transfer": "Make two short lists, in the right order: what Tomas did and what the niece did. Then write about 110 words as the niece. Use had once for something that happened earlier, and was or were with -ing once for something that she can see happening."
   },
   "vocabulary": [
     {
@@ -347,14 +347,14 @@
   ],
   "speaking": {
     "audience": "A small cast about to rehearse both viewpoints",
-    "first": "Perform the two short extracts with your own transitions. Use a four-minute directors' discussion to defend what the audience can infer after each voice.",
+    "first": "Read the two short extracts aloud, with your own words between them. Then play two directors for about four minutes, and record it. They disagree about what the audience knows after each voice. Give each of them one good argument.",
     "change": "Your audience cannot see the screw and the wet mark; they hear the piece without staging.",
-    "second": "Make a new staged reading that uses explicit verbal cues for observable events without making the actors accuse somebody of taking the parcel.",
+    "second": "Make a new staged reading that uses explicit verbal cues for observable events without making the actors accuse somebody of taking the parcel. Read all the parts yourself and record them in different voices. Listen with your eyes closed. Check two things: do you know who is speaking, and does anybody sound guilty too early?",
     "checklist": [
       "Give the two voices distinct attitudes.",
       "Make event order recoverable after one performance.",
       "Keep one plausible inference unconfirmed.",
-      "Ask listeners to separate a clue from a conclusion."
+      "Listen again and separate each clue from a conclusion."
     ]
   },
   "writing": {

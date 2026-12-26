@@ -7,54 +7,76 @@
     "context_text": "A community sports group wants to reserve the same court every Wednesday. Walk-in players have historically used that evening.",
     "objective_text": "Keep a workable reservation schedule and ensure walk-in users can still use the court.",
     "target_vocabulary": [
-      "allocation",
-      "demand",
-      "pilot",
       "walk-in",
+      "reservation",
+      "unused",
+      "compromise",
+      "caretaker",
+      "trial",
       "review"
     ],
     "success_conditions": [
-      "Keep a workable reservation schedule and ensure walk-in users can still use the court.",
-      "Publish the walk-in window",
-      "Publish the league window",
-      "Record unmet demand",
-      "Retain a timed trial"
+      "Say when anyone can play",
+      "Say when the league plays",
+      "Say what to do if the hour is full",
+      "Say when and how it will be reviewed",
+      "Keep the first hour for walk-in players"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the booking proposal",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "The league requests all Wednesdays from 6 to 9. The previous rota left this entire evening open for walk-ins. Usage records count bookings but cannot show how many people came without a booking. The facility can split the three-hour slot.",
-      "estimated_minutes": 4,
+      "title": "Read the paper for the meeting",
+      "instructions": "Both sides have a fair claim to the same three hours. Before you chair the meeting, check the figure that the league is relying on. What does it really count?",
+      "prompt_text": "AGENDA ITEM 3: WEDNESDAY EVENINGS ON COURT 2\nPrepared by the bookings office\n\nThe request. The Northside Volleyball League asks to reserve Court 2 every Wednesday from 6 to 9 p.m., starting next month. It has forty-one registered players, pays the standard hourly rate and needs a fixed evening because its referees have to be booked a season ahead.\n\nThe current position. Wednesday has been a walk-in evening for six years. Walk-in players never book. They turn up, write their names on the board by the door and play in that order. The board is wiped clean every night, and no one has ever copied it.\n\nWhat the figures show. Over the last twelve Wednesdays the booking system lists the court as “unused” for 31 of 36 hours, and the league quotes this number in its request. Members should know how it is produced. The system records reservations. An hour in which twenty people played without booking and an hour in which the lights were off look exactly the same. The five hours that do appear were school groups.\n\nComments received. Nine messages oppose the request. Seven of them are from people who finish work at five and say that six o’clock is the only hour they can use. Two parents support it, because it would give teenagers a regular team. One member asks why the league could not use Friday; the league replies that its referees are not available then.\n\nOptions. The evening can be divided into blocks of one hour. We cannot open a second court, and the caretaker must lock the building at 9.15. Any arrangement for longer than three months has to go to the annual meeting in May.",
+      "estimated_minutes": 6,
       "questions": [
         {
-          "prompt": "What demand is missing from the current figures?",
+          "prompt": "Why is the figure of 31 unused hours misleading?",
           "options": [
-            "The number of league bookings",
-            "Use by people without reservations",
-            "The court’s capacity"
+            "It leaves out the hours that school groups had reserved",
+            "It covers a period when the court was closed for repairs",
+            "It counts reservations only, so walk-in play is invisible"
           ],
-          "answer_index": 1,
-          "explanation": "Walk-in players are not represented in by-booking records."
+          "answer_index": 2,
+          "explanation": "The system records reservations. An hour with twenty walk-in players looks the same as an empty one."
         },
         {
-          "prompt": "What practical compromise is available?",
+          "prompt": "What do most of the objections have in common?",
           "options": [
-            "Give every Wednesday to the league",
-            "Divide the three-hour window",
-            "Stop taking bookings altogether"
+            "The writers can only play straight after work",
+            "The writers would like the league to move to Friday",
+            "The writers think the league pays too little for the court"
+          ],
+          "answer_index": 0,
+          "explanation": "Seven of the nine finish work at five and say six o’clock is the only hour they can use. Only one member asks about Friday."
+        },
+        {
+          "prompt": "Which practical compromise does the paper leave open?",
+          "options": [
+            "Opening a second court on Wednesday evenings",
+            "Dividing the evening into one-hour blocks",
+            "Keeping the building open until ten"
           ],
           "answer_index": 1,
-          "explanation": "The facility can split the slot."
+          "explanation": "The evening can be divided. The paper rules out a second court, and the building must be locked at 9.15."
+        },
+        {
+          "prompt": "Why can the meeting not give the league a permanent answer?",
+          "options": [
+            "The referees have already been booked for another evening",
+            "The league has not confirmed that it can pay the hourly rate",
+            "Anything over three months must go to the annual meeting"
+          ],
+          "answer_index": 2,
+          "explanation": "Any arrangement for longer than three months has to go to the annual meeting in May."
         }
       ]
     },
     {
       "kind": "listen",
       "title": "Hear the caretaker’s suggestion",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "The caretaker sees every evening who comes and when. Listen to his suggestion, and note which hour belongs to whom.",
       "prompt_text": "The league says it can play from seven to nine if the setup can start fifteen minutes early. Walk-ins tell me many of them come around six. Let's put the equipment beside the court ahead of time and record whether the walk-in hour reaches capacity.",
       "estimated_minutes": 4,
       "questions": [
@@ -62,20 +84,20 @@
           "prompt": "When must the league’s setup begin?",
           "options": [
             "At 6:15",
-            "At 7:15",
-            "At 6:45"
+            "At 6:45",
+            "At 7:15"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "Fifteen minutes before seven is 6:45."
         },
         {
           "prompt": "What should the club record during the trial?",
           "options": [
-            "Only how many matches are won",
+            "Whether the walk-in period fills",
             "How long booking has existed",
-            "Whether the walk-in period fills"
+            "Only how many matches are won"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "Actual walk-in use can indicate demand the old records omit."
         }
       ]
@@ -83,31 +105,73 @@
     {
       "kind": "speak",
       "title": "Propose the trial at the meeting",
-      "prompt_text": "The league asks for a permanent answer. Another resident wants to refuse all bookings.",
-      "instructions": "Suggest a split with a defined review. Address equipment setup without taking away all walk-in time.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "League secretary: We need a permanent answer tonight. — Resident: And I say there should be no bookings at all on Wednesdays!",
+      "instructions": "You are in the chair. The league can manage with seven to nine if it may prepare its equipment beside the court a little earlier, and many walk-in players come at about six. Propose a trial that divides the evening, say how the equipment is prepared without taking walk-in time, and say when the meeting will look at it again.",
+      "goal": "Both sides can accept a divided evening for a limited time, with a fixed moment to review it.",
       "estimated_minutes": 6,
       "min_words": 35,
       "model_answer": "Let's trial open play at six, followed by league matches at seven. The league can prepare its equipment off the court before seven. Record whether open play reaches capacity, then review the split after four weeks.",
       "points": [
         {
-          "label": "Retain open play",
+          "label": "Keep the first hour for walk-in players",
           "any": [
-            "open play at six",
-            "walk-in at six"
+            "six",
+            "6",
+            "6pm",
+            "6am",
+            "18 00",
+            "first hour",
+            "walk in*",
+            "open play"
           ]
         },
         {
-          "label": "Protect playing space during setup",
+          "label": "Give the league the later hours",
           "any": [
-            "off the court"
+            "seven",
+            "7",
+            "7pm",
+            "7am",
+            "19 00",
+            "nine",
+            "9",
+            "9pm",
+            "9am",
+            "21 00",
+            "later hours",
+            "other two hours",
+            "two hours"
           ]
         },
         {
-          "label": "Define a review",
+          "label": "Deal with the equipment",
           "any": [
-            "after four weeks",
-            "four-week review"
+            "equipment",
+            "net",
+            "nets",
+            "set up",
+            "setup",
+            "setting up",
+            "off the court",
+            "beside the court",
+            "next to the court",
+            "prepare"
+          ]
+        },
+        {
+          "label": "Fix a review",
+          "any": [
+            "review*",
+            "four weeks",
+            "month",
+            "three months",
+            "weeks",
+            "look at it again",
+            "look again",
+            "evaluat*",
+            "until may",
+            "in may",
+            "annual meeting"
           ]
         }
       ]
@@ -115,39 +179,63 @@
     {
       "kind": "reply",
       "title": "Post the trial decision",
-      "prompt_text": "The club has agreed a four-week trial. Give residents an update they can act on now.",
-      "instructions": "Include times and say how someone can respond if the walk-in hour is already full. Explain what will be reviewed before making a longer commitment.",
-      "goal": "Keep a workable reservation schedule and ensure walk-in users can still use the court.",
+      "prompt_text": "Residents’ page. Question from a member: What did the meeting decide about Wednesday evenings?",
+      "instructions": "The meeting agreed a trial of four weeks: open play from six to seven, the league from seven to nine. Give the times. Say what people should do if the first hour is already full when they arrive, and explain what will be looked at before anyone makes a longer decision.",
+      "goal": "Residents know when they can play, what to do if there is no room, and that nothing is permanent yet.",
       "estimated_minutes": 14,
-      "min_words": 65,
+      "min_words": 60,
       "model_answer": "For four Wednesdays, the court will be open to walk-in players from six to seven and reserved for the league from seven to nine. League equipment will be set up off the court before seven. If the walk-in hour is already full when you arrive, tell the caretaker so we can record unmet demand. We will review those numbers and how both groups use the court after four weeks.",
       "points": [
         {
-          "label": "Publish the walk-in window",
+          "label": "Say when anyone can play",
           "any": [
-            "from six to seven",
-            "6 to 7"
+            "six",
+            "6",
+            "6pm",
+            "6am",
+            "18 00"
           ]
         },
         {
-          "label": "Publish the league window",
+          "label": "Say when the league plays",
           "any": [
-            "from seven to nine",
-            "7 to 9"
+            "nine",
+            "9",
+            "9pm",
+            "9am",
+            "21 00"
           ]
         },
         {
-          "label": "Record unmet demand",
+          "label": "Say what to do if the hour is full",
           "any": [
-            "unmet demand",
-            "tell the caretaker"
+            "caretaker",
+            "name",
+            "names",
+            "board",
+            "write",
+            "tell",
+            "let us know",
+            "report",
+            "note",
+            "sign",
+            "count",
+            "counted",
+            "let’s know"
           ]
         },
         {
-          "label": "Retain a timed trial",
+          "label": "Say when and how it will be reviewed",
           "any": [
-            "after four weeks",
-            "four Wednesdays"
+            "review*",
+            "four weeks",
+            "4 weeks",
+            "four wednesdays",
+            "month",
+            "trial",
+            "numbers",
+            "look at",
+            "evaluat*"
           ]
         }
       ]

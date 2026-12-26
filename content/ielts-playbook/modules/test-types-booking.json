@@ -1,0 +1,401 @@
+{
+  "slug": "test-types-booking",
+  "checked_on": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+      "title": "IELTS: updates to test delivery",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts",
+      "title": "IELTS: ways to take the test",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration",
+      "title": "IELTS: tests for UK Visas and Immigration",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
+      "title": "GOV.UK: Secure English Language Tests",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake",
+      "title": "IELTS: One Skill Retake",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.idp.com/prepare/article-difference-between-eor-osr",
+      "title": "IDP IELTS: Enquiry on Results and One Skill Retake compared",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
+      "title": "Canada.ca: Express Entry language test results",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language",
+      "title": "Australian Home Affairs: English language requirements",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.britishcouncil.uz/en/exam/ielts/faq",
+      "title": "British Council Uzbekistan: IELTS questions",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.britishcouncil.uz/en/exam/ielts/book-test",
+      "title": "British Council Uzbekistan: book IELTS",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.idp.com/uzbekistan/about/ielts-on-computer",
+      "title": "IDP IELTS Uzbekistan: IELTS on computer",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/your-results/getting-and-sharing-your-results",
+      "title": "IELTS: getting and sharing your results",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://kun.uz/en/news/2025/07/09/ielts-in-uzbekistan-temporarily-shifts-to-computer-only-format-after-suspected-answer-leaks-in-paper-based-tests",
+      "title": "Kun.uz (press report): IELTS in Uzbekistan moves to computer only",
+      "checked_on": "2026-12-27",
+      "type": "press"
+    }
+  ],
+  "answer_key": "BCABCABCAC",
+  "corrections": [
+    {
+      "replaces": {
+        "id": "51af9ae6-7ac5-43b0-afeb-133778488f35",
+        "heading": "Key Outcomes",
+        "sort_order": 2,
+        "content_md5": "50753feb80002e08e09cff71619e4611"
+      },
+      "block_type": "checklist",
+      "heading": "Key Outcomes",
+      "content": {
+        "items": [
+          "Understand the difference between IELTS Academic and IELTS General Training.",
+          "Know when IELTS for UKVI may be required.",
+          "Understand what IELTS Life Skills is and how it differs from full IELTS.",
+          "Decide whether IELTS Online is suitable for your purpose.",
+          "Choose between typing your Writing answers and handwriting them where Writing on Paper is offered.",
+          "Identify the exact test type requested by a university, employer, professional body, or immigration authority.",
+          "Avoid booking a test that your receiving organisation may not accept.",
+          "Create a final pre-booking checklist before paying for your test."
+        ]
+      }
+    },
+    {
+      "replaces": {
+        "id": "20f7dfc4-6881-4200-bd01-29e3caa04981",
+        "heading": "The Main Decision",
+        "sort_order": 3,
+        "content_md5": "a732a64d9477a6d5d79d3bc3fb195882"
+      },
+      "block_type": "rich_text",
+      "heading": "The Main Decision",
+      "content": {
+        "markdown": "Most candidates need to answer three questions before booking IELTS:\n\n1. What is my purpose?\n2. Which test type does the receiving organisation require?\n3. Which delivery mode is accepted for that purpose?\n\nThe first question is about your goal. Are you applying for university, migration, a visa, professional registration, work, or citizenship? The second question is about the exact IELTS version: Academic, General Training, UKVI, Life Skills, or another accepted form. The third question is about how you take the test: on computer in a test centre, on computer with Writing on Paper, or online from home.\n\nDo not choose based only on convenience. Choose based on acceptance."
+      }
+    },
+    {
+      "replaces": {
+        "id": "f7df9e48-302a-45f9-9a5d-c61ddcb73a25",
+        "heading": "Quick Decision Summary",
+        "sort_order": 4,
+        "content_md5": "d67dcdba063c6a3f79cdb76137b223ef"
+      },
+      "block_type": "rich_text",
+      "heading": "Quick Decision Summary",
+      "content": {
+        "markdown": "Use this as a starting point, not as a final booking decision.\n\n### Choose IELTS Academic if:\n\n- You are applying for undergraduate study.\n- You are applying for postgraduate study.\n- You are applying for professional registration and the regulator asks for Academic.\n- Your university, college, or professional body specifically says IELTS Academic.\n\n### Choose IELTS General Training if:\n\n- You are applying for migration and the immigration authority asks for General Training.\n- You are applying for some work or training routes where General Training is accepted.\n- You are applying for study below degree level and the institution asks for General Training.\n\n### Choose IELTS for UKVI if:\n\n- Your UK visa route specifically requires a Secure English Language Test.\n- The official UK visa instructions say IELTS for UKVI Academic or IELTS for UKVI General Training.\n- Your sponsor, university, or immigration adviser confirms that a UKVI-approved IELTS test is required.\n\n### Choose IELTS Life Skills if:\n\n- You need to prove Speaking and Listening ability only for a specific UK visa, settlement, or citizenship purpose.\n- The official requirement says IELTS Life Skills A1, A2, or B1.\n\n### Consider IELTS Online if:\n\n- You need IELTS Academic for higher education or a similar non-immigration purpose.\n- Your receiving organisation accepts IELTS Online.\n- You do not need the test for visa or immigration purposes.\n\n### Type your Writing answers if:\n\n- You type at a comfortable speed without many errors.\n- You like to move and correct sentences as you go.\n- You need an IELTS for UKVI test, which is fully on computer.\n\n### Choose Writing on Paper if:\n\n- You want to take Listening and Reading on computer but write the Writing section by hand.\n- The option is available in your country, test centre, and test type.\n- You have confirmed that the receiving organisation accepts the result."
+      }
+    },
+    {
+      "replaces": {
+        "id": "5bd02c7c-cb12-463e-a979-c6fd30b62613",
+        "heading": "IELTS on Paper",
+        "sort_order": 12,
+        "content_md5": "a669a3d88dc86e70277790dcc4346697"
+      },
+      "block_type": "rich_text",
+      "heading": "What Happened to IELTS on Paper",
+      "content": {
+        "markdown": "Until 2026 many countries offered a version in which Listening, Reading and Writing were all done with a question paper and an answer sheet. IELTS announced that this would end from the middle of 2026 and that every test would move to computer. Each country has its own date for the change. In Uzbekistan, local news reported that paper tests stopped earlier, on 11 July 2025.\n\nIf you prepared with older books, three things are different now:\n\n- You type or click Listening answers while the recording plays. There are no ten minutes at the end for copying them to a sheet. You have about two minutes to check.\n- Reading texts and questions sit side by side on the screen. You can highlight and make notes with the on-screen tools.\n- Writing is typed, unless your centre offers Writing on Paper and you choose it when you book.\n\nA result from a paper test is still a normal IELTS result for as long as the organisation accepts results of that age. The tasks, the timing of the papers and the scoring have not changed.\n\nSome older web pages, including pages for individual cities, still mention paper tests. Trust what the booking system lets you choose today. If it shows something you did not expect, ask the centre before you pay."
+      }
+    },
+    {
+      "replaces": {
+        "id": "58db55de-38ec-4ce1-80cf-5969f6e5049f",
+        "heading": "Writing on Paper",
+        "sort_order": 13,
+        "content_md5": "b32c9d31d3a26935d165f06a5c6d9433"
+      },
+      "block_type": "rich_text",
+      "heading": "Writing on Paper",
+      "content": {
+        "markdown": "Writing on Paper is a newer delivery option in which candidates take IELTS on computer but complete the Writing component by hand. In this format, Listening and Reading are completed on computer, while Writing is handwritten on an IELTS Writing Answer Sheet.\n\nOfficial IELTS guidance describes Writing on Paper as an option for candidates who prefer handwriting but still want to take other components on computer. It is offered in selected countries, so check the booking page for your city. IELTS says it is not available for IELTS for UKVI tests.\n\n### What Changes?\n\nIn Writing on Paper:\n\n- Listening is on computer.\n- Reading is on computer.\n- Writing is handwritten.\n- Speaking remains with an examiner.\n\nThe Writing task types, scoring, and time allocation remain the same. Academic Writing still has Academic Task 1 and Task 2. General Training Writing still has a letter for Task 1 and an essay for Task 2.\n\n### Who Might Benefit?\n\nWriting on Paper may be useful if:\n\n- You prefer handwriting essays.\n- You think more clearly when writing by hand.\n- You dislike typing long responses.\n- You make many typing errors.\n- You still want computer-based Listening and Reading.\n\n### Who Might Avoid It?\n\nYou may avoid Writing on Paper if:\n\n- You type much faster than you write.\n- Your handwriting is unclear.\n- You want the editing flexibility of typed Writing.\n- You have not practised handwritten essays.\n- Your chosen test centre does not offer it.\n\n### One Skill Retake Consideration\n\nIf you are thinking about One Skill Retake, check the current rule for your test centre and delivery mode. IELTS says the retake must be in the same delivery mode as the original test. If you handwrote Writing the first time, a Writing retake is handwritten too.\n\nBecause policies can change and availability can vary, always verify this before booking.\n\n### Main Risk\n\nThe biggest risk is assuming Writing on Paper is available everywhere. It is not necessarily available in every country, test centre, or test session."
+      }
+    },
+    {
+      "replaces": {
+        "id": "cd62d724-ed17-467c-abcc-1e77624abffe",
+        "heading": "Computer vs Paper vs Writing on Paper",
+        "sort_order": 14,
+        "content_md5": "19f22e6437bffa988c1801b84bd9e505"
+      },
+      "block_type": "rich_text",
+      "heading": "Typing or Handwriting: How to Decide",
+      "content": {
+        "markdown": "Listening and Reading are on computer for everyone, so the only real choice is how you do Writing. Decide with a test and not with a feeling.\n\n**Try both.** Take one Task 2 question and give yourself 40 minutes to type an answer. Three days later, take a different question and handwrite it in the same time. Then compare:\n\n| Check | Typed | Handwritten |\n|---|---|---|\n| Did you finish, including the conclusion? | | |\n| How many words? | | |\n| How many spelling mistakes did you leave? | | |\n| Could a stranger read every word? | Yes | |\n| Did you change the order of ideas, and did it help? | | |\n\nIf the two are close, choose typing. You can use your computer practice for all three papers, moving a sentence takes seconds, and the screen counts your words. Handwriting makes sense if you clearly write more, or more accurately, by hand and your writing is easy to read.\n\nThen practise in that form only. Switching in the last two weeks costs more than either choice gains."
+      }
+    },
+    {
+      "replaces": {
+        "id": "da7c21c5-d8da-4b14-a996-a6542fffffab",
+        "heading": "The Seven-Step Test-Type Decision Process",
+        "sort_order": 18,
+        "content_md5": "3b5663d4d0a453c7d2c526ac048aaeef"
+      },
+      "block_type": "rich_text",
+      "heading": "The Seven-Step Test-Type Decision Process",
+      "content": {
+        "markdown": "Use this process before you book.\n\n### Step 1: Define Your Exact Goal\n\nWrite one sentence:\n\n“I need IELTS for ______.”\n\nExamples:\n\n- “I need IELTS for a Master’s application in Canada.”\n- “I need IELTS for Australian skilled migration.”\n- “I need IELTS for UK spouse visa.”\n- “I need IELTS for nursing registration.”\n- “I need IELTS for undergraduate admission.”\n\nA vague goal creates a vague test choice.\n\n### Step 2: Identify the Receiving Organisation\n\nThe receiving organisation is the institution or authority that will use your result.\n\nIt may be:\n\n- A university.\n- A government immigration department.\n- A professional regulator.\n- An employer.\n- A scholarship body.\n- A visa sponsor.\n\nThe receiving organisation decides what it accepts.\n\n### Step 3: Find the Exact Test Name\n\nLook for the exact wording in the requirement.\n\nPossible wording includes:\n\n- IELTS Academic\n- IELTS General Training\n- IELTS for UKVI Academic\n- IELTS for UKVI General Training\n- IELTS Life Skills A1\n- IELTS Life Skills A2\n- IELTS Life Skills B1\n- IELTS Online accepted\n- IELTS Online not accepted\n- IELTS Academic, in a single sitting\n\nDo not rely on abbreviations unless you understand them.\n\n### Step 4: Check Minimum Scores\n\nFind the required overall score and individual skill scores.\n\nA requirement may say:\n\n- Overall 6.5\n- No band below 6.0\n- Writing minimum 6.5\n- Speaking minimum 7.0\n- At least 4.0 in each component\n- Pass at Life Skills B1\n\nYour study plan depends on these numbers.\n\n### Step 5: Check Delivery Mode Acceptance\n\nAsk whether the organisation accepts:\n\n- Test-centre IELTS\n- IELTS Online\n- IELTS on computer\n- Writing on Paper\n- IELTS for UKVI\n- One Skill Retake results\n\nDo not assume all official IELTS formats are accepted equally by every organisation.\n\n### Step 6: Check Availability in Your Location\n\nEven if a test type exists, it may not be available in your city or country.\n\nCheck:\n\n- Test centre availability\n- Dates\n- Fees\n- UKVI availability\n- Life Skills availability\n- Writing on Paper availability\n- IELTS Online availability\n- Identification requirements\n\n### Step 7: Save Proof Before Booking\n\nBefore paying, save screenshots or notes showing:\n\n- The receiving organisation’s requirement.\n- The exact test type.\n- Minimum scores.\n- Accepted delivery modes.\n- Any special visa or UKVI condition.\n\nThis protects you if rules change or if you need to ask support for clarification."
+      }
+    },
+    {
+      "replaces": {
+        "id": "0a796abf-1303-4f7f-a735-7420e8256ed7",
+        "heading": "Common Candidate Scenarios",
+        "sort_order": 19,
+        "content_md5": "7722e48c47365182ebc93e090f6fe7f2"
+      },
+      "block_type": "rich_text",
+      "heading": "Common Candidate Scenarios",
+      "content": {
+        "markdown": "### Scenario 1: Master’s Degree Abroad\n\nA candidate wants to apply for a Master’s degree in an English-speaking country.\n\nMost likely test: IELTS Academic.\n\nWhat to verify:\n\n- Minimum overall score.\n- Minimum skill scores.\n- Whether IELTS Online is accepted.\n- Whether the department has higher requirements than the university minimum.\n\nCommon mistake: Taking General Training because it seems easier.\n\n### Scenario 2: Skilled Migration\n\nA candidate wants to apply for skilled migration.\n\nMost likely test: IELTS General Training, depending on the country and pathway.\n\nWhat to verify:\n\n- Whether IELTS is accepted for that pathway.\n- Whether Academic or General Training is required.\n- Minimum scores for eligibility or points.\n- Whether One Skill Retake is accepted.\n\nCommon mistake: Assuming Academic is accepted because it is “higher level.”\n\n### Scenario 3: UK Student Visa\n\nA candidate wants to study in the UK.\n\nPossible test: IELTS Academic or IELTS for UKVI Academic, depending on the institution and visa route.\n\nWhat to verify:\n\n- Whether the university accepts standard IELTS Academic.\n- Whether the visa route requires a UKVI-approved test.\n- Whether a pathway or pre-sessional course has different rules.\n\nCommon mistake: Booking standard IELTS when UKVI is required.\n\n### Scenario 4: UK Spouse or Family Visa\n\nA candidate needs English proof for a UK family-related visa.\n\nPossible test: IELTS Life Skills A1, A2, or B1, depending on the route.\n\nWhat to verify:\n\n- Exact CEFR level required.\n- Whether Life Skills is required or another approved test is accepted.\n- Whether the test must be taken at an approved SELT centre.\n\nCommon mistake: Booking full IELTS General Training instead of the required Life Skills level.\n\n### Scenario 5: Professional Registration\n\nA candidate is applying for professional registration as a nurse, doctor, teacher, engineer, or other regulated professional.\n\nPossible test: Often IELTS Academic, but this depends on the regulator.\n\nWhat to verify:\n\n- Required test type.\n- Required overall score.\n- Required score in each skill.\n- Whether scores must be achieved in one sitting.\n- Whether retakes or combined scores are accepted.\n- Whether IELTS Online is accepted.\n\nCommon mistake: Looking only at the overall band and ignoring individual skill minimums.\n\n### Scenario 6: Candidate Who Types Slowly\n\nA candidate needs IELTS Academic but types slowly and makes errors on screen.\n\nPossible choice: Writing on Paper, if the test centre offers it.\n\nWhat to verify:\n\n- Whether Writing on Paper is available for this test type and city.\n- Whether the receiving organisation accepts the selected delivery mode.\n- Whether the candidate can write clearly and fast enough by hand.\n\nCommon mistake: Booking a typed test and doing no typing practice.\n\n### Scenario 7: Candidate Who Needs Fast Convenience\n\nA candidate wants flexible booking and is comfortable using a computer.\n\nPossible choice: Computer IELTS, or IELTS Online if Academic and accepted for the purpose.\n\nWhat to verify:\n\n- Whether the result will be accepted.\n- Whether the candidate can meet technical requirements for IELTS Online.\n- Whether the test is needed for immigration.\n\nCommon mistake: Taking IELTS Online for a visa-related purpose."
+      }
+    },
+    {
+      "replaces": {
+        "id": "d86e85bd-eba6-4785-9161-6c6395816602",
+        "heading": "Pre-Booking Checklist",
+        "sort_order": 21,
+        "content_md5": "91f88ae3c9d13604b63bb79e27da19f7"
+      },
+      "block_type": "rich_text",
+      "heading": "Pre-Booking Checklist",
+      "content": {
+        "markdown": "Before you book, answer these questions.\n\n### Purpose\n\n- What do I need IELTS for?\n- Which organisation will receive my result?\n- Is this for study, work, migration, visa, registration, settlement, or citizenship?\n\n### Test Type\n\n- Does the organisation require Academic?\n- Does it require General Training?\n- Does it require IELTS for UKVI?\n- Does it require IELTS Life Skills?\n- If Life Skills is needed, which level: A1, A2, or B1?\n\n### Delivery Mode\n\n- Is IELTS Online accepted?\n- Is test-centre IELTS required?\n- Will I type the Writing paper or handwrite it?\n- If I want to handwrite, does my centre offer Writing on Paper?\n\n### Scores\n\n- What overall score is required?\n- What minimum score is required in each skill?\n- Are half bands accepted?\n- Are older results accepted?\n- How long is the result valid for the purpose?\n\n### Retake and Reporting\n\n- Is One Skill Retake accepted?\n- Are combined scores accepted?\n- Does the organisation require direct electronic score reporting?\n- Do you need a Test Report Form or electronic result?\n\n### Practical Booking\n\n- Is the test available in your city?\n- Are the dates suitable?\n- Is the fee clear?\n- Do you have the correct ID document?\n- Does your name match your ID exactly?"
+      }
+    },
+    {
+      "replaces": {
+        "id": "cd8de47c-d1c9-4860-9d05-98992c377136",
+        "heading": "Recommended Decision Rules",
+        "sort_order": 22,
+        "content_md5": "3d7e479a78013505bde9c347792d94e9"
+      },
+      "block_type": "rich_text",
+      "heading": "Recommended Decision Rules",
+      "content": {
+        "markdown": "Use these rules to avoid most errors.\n\n### Rule 1: Requirement First, Preference Second\n\nDo not start with “I prefer computer” or “I prefer online.” Start with “What does my receiving organisation accept?” After that, choose the most comfortable accepted format.\n\n### Rule 2: Exact Wording Matters\n\nIELTS Academic, IELTS General Training, IELTS for UKVI Academic, IELTS for UKVI General Training, and IELTS Life Skills are not the same label. Read the requirement carefully.\n\n### Rule 3: Visa Rules Are High-Risk\n\nFor visas, immigration, settlement, and citizenship, always check official government guidance. These rules are too important to guess.\n\n### Rule 4: Online Does Not Mean Universal\n\nIELTS Online can be suitable for some Academic uses, but online delivery does not automatically mean universal acceptance.\n\n### Rule 5: Delivery Mode Can Affect Experience\n\nTyping and Writing on Paper test the same skills, but your performance can change depending on the mode. Practise in the format you plan to take.\n\n### Rule 6: Availability Is Local\n\nA test type may exist globally but not be available in your location or on your preferred date.\n\n### Rule 7: Keep Evidence\n\nSave the requirement page before booking. This is especially important for visa, UKVI, professional registration, and IELTS Online acceptance."
+      }
+    },
+    {
+      "replaces": {
+        "id": "e603dc25-3b82-4279-9cba-775ec462e362",
+        "heading": "How to Prepare After Choosing Your Test Type",
+        "sort_order": 23,
+        "content_md5": "9cf525dc2c31ea81e525b5a7bf63328b"
+      },
+      "block_type": "rich_text",
+      "heading": "How to Prepare After Choosing Your Test Type",
+      "content": {
+        "markdown": "Once you choose the correct test type, adjust your preparation.\n\n### If You Choose Academic\n\nFocus on:\n\n- Academic Reading passages.\n- Academic Writing Task 1 visuals.\n- Essay structure for Task 2.\n- Formal and semi-formal vocabulary.\n- Paraphrase recognition.\n- Data description language.\n\n### If You Choose General Training\n\nFocus on:\n\n- Everyday and workplace Reading texts.\n- Letter writing for Task 1.\n- Essay structure for Task 2.\n- Practical vocabulary.\n- Time control across shorter and longer texts.\n\n### If You Choose UKVI\n\nFocus on:\n\n- The same test skills as Academic or General Training, depending on your route.\n- Booking through an approved UKVI route.\n- ID and test-centre requirements.\n- Score requirements for your visa category.\n\n### If You Choose Life Skills\n\nFocus on:\n\n- Speaking clearly in everyday situations.\n- Listening and responding appropriately.\n- Asking and answering simple questions.\n- Explaining basic personal information, opinions, and experiences.\n- Practising the correct CEFR level.\n\n### If You Choose Computer IELTS\n\nFocus on:\n\n- Typing speed and accuracy.\n- Screen-based Reading practice.\n- Using official computer sample tests.\n- Planning essays before typing.\n- Checking spelling and punctuation on screen.\n\n### If You Choose Writing on Paper\n\nFocus on:\n\n- Computer practice for Listening and Reading.\n- Handwritten essay practice for Writing.\n- Changing from screen to pen for the last hour of the session.\n- Confirming current availability and retake rules."
+      }
+    },
+    {
+      "replaces": {
+        "id": "9231a732-5c20-4e00-baaa-6bbab52d053a",
+        "heading": "FAQ",
+        "sort_order": 24,
+        "content_md5": "d7f5341a01d2367d376f93d0e5cb886f"
+      },
+      "block_type": "faq",
+      "heading": "FAQ",
+      "content": {
+        "items": [
+          {
+            "answer": "Most degree-level university applications require IELTS Academic. However, you must check the exact university and programme requirement because minimum scores and accepted delivery modes can vary.",
+            "question": "Which IELTS should I take for university?"
+          },
+          {
+            "answer": "Many migration pathways require IELTS General Training, but this depends on the country and immigration route. Always check the official immigration authority website.",
+            "question": "Which IELTS should I take for migration?"
+          },
+          {
+            "answer": "Academic and General Training are different in Reading and Writing. Academic uses more academic reading texts and requires visual data description in Writing Task 1. General Training uses more everyday and workplace texts and requires letter writing in Task 1. Difficulty depends on your skills and purpose.",
+            "question": "Is IELTS Academic harder than General Training?"
+          },
+          {
+            "answer": "Yes. The Listening and Speaking components are the same for IELTS Academic and IELTS General Training. The Reading and Writing components are different.",
+            "question": "Are Listening and Speaking the same in Academic and General Training?"
+          },
+          {
+            "answer": "Usually, degree-level study requires IELTS Academic, but each institution sets its own rules. Check the admissions requirement before booking.",
+            "question": "Can I use IELTS General Training for university?"
+          },
+          {
+            "answer": "Some authorities may accept Academic for certain purposes, but many migration pathways require General Training. Do not assume. Check the exact immigration requirement.",
+            "question": "Can I use IELTS Academic for migration?"
+          },
+          {
+            "answer": "IELTS for UKVI is an IELTS test taken under arrangements approved for UK Visas and Immigration. It may be required for certain UK visa routes.",
+            "question": "What is IELTS for UKVI?"
+          },
+          {
+            "answer": "The important difference is not usually test difficulty but administrative acceptance. IELTS for UKVI is designed to meet UKVI requirements. If your route requires it, standard IELTS may not be accepted.",
+            "question": "Is IELTS for UKVI harder than standard IELTS?"
+          },
+          {
+            "answer": "IELTS Life Skills is a Speaking and Listening test for certain UK visa and immigration purposes. It is not the same as full IELTS Academic or General Training.",
+            "question": "What is IELTS Life Skills?"
+          },
+          {
+            "answer": "That depends on your visa, settlement, or citizenship route. Check the official requirement. Do not choose a level based on guesswork.",
+            "question": "Do I need Life Skills A1, A2, or B1?"
+          },
+          {
+            "answer": "Some institutions may accept IELTS Online for Academic purposes. You must check with the receiving organisation before booking.",
+            "question": "Is IELTS Online accepted by universities?"
+          },
+          {
+            "answer": "For visa and immigration purposes, official IELTS guidance says candidates should continue to take the test in an authorised IELTS test centre. Check the relevant immigration authority before booking.",
+            "question": "Can I use IELTS Online for immigration?"
+          },
+          {
+            "answer": "IELTS says scores from the different forms are comparable. The practical question now is whether to type the Writing paper or handwrite it, and that depends on which you do faster and more accurately.",
+            "question": "Is it easier to type the Writing paper or to handwrite it?"
+          },
+          {
+            "answer": "No. IELTS is moving every country to computer, with different dates in different places. In Uzbekistan, local news reported that paper tests stopped on 11 July 2025. Some centres offer Writing on Paper, where only the Writing tasks are handwritten. The booking page for your city shows what you can choose.",
+            "question": "Can I still take IELTS on paper?"
+          },
+          {
+            "answer": "Writing on Paper allows you to take IELTS on computer for Listening and Reading while completing the Writing component by hand. It is offered in selected countries.",
+            "question": "What is Writing on Paper?"
+          },
+          {
+            "answer": "Official IELTS guidance says Writing on Paper is available for both IELTS Academic and IELTS General Training where the option is offered.",
+            "question": "Can I take Writing on Paper for both Academic and General Training?"
+          },
+          {
+            "answer": "No. The Writing task types, scoring, and time allocation remain the same. The difference is that you write by hand instead of typing.",
+            "question": "Does Writing on Paper change the Writing tasks?"
+          },
+          {
+            "answer": "Only if it is the correct test type and accepted delivery mode. A fast date is not useful if the result is not accepted.",
+            "question": "Should I choose the test with the fastest date?"
+          },
+          {
+            "answer": "The receiving organisation decides. This may be a university, employer, professional body, immigration authority, visa sponsor, or government department.",
+            "question": "Who decides whether my IELTS result is accepted?"
+          },
+          {
+            "answer": "Contact the receiving organisation directly and ask for written confirmation. Ask which IELTS test type and delivery modes they accept.",
+            "question": "What should I do if the requirement page is unclear?"
+          }
+        ]
+      }
+    }
+  ],
+  "retire": [],
+  "sections": [
+    {
+      "block_type": "rich_text",
+      "heading": "Every version side by side",
+      "content": {
+        "markdown": "| Version | What you sit | Where | Usually for | Watch out for |\n|---|---|---|---|---|\n| IELTS Academic | Four papers | Test centre, on computer | Degrees, professional registration | Some courses want a UK visa version instead |\n| IELTS General Training | Four papers | Test centre, on computer | Work, migration, study below degree level | Rarely accepted for degree entry |\n| Academic or General Training with Writing on Paper | Same papers, Writing by hand | Selected countries | People who write faster than they type | A One Skill Retake has to be in the same form |\n| IELTS for UKVI, Academic or General Training | Four papers | Approved centres, fully on computer | UK visa routes that ask for a Secure English Language Test | Ordinary IELTS will not replace it on those routes |\n| IELTS Life Skills A1, A2 or B1 | Speaking and Listening together | Approved centres | Some UK family, settlement and citizenship routes | Pass or fail at one level, with no bands |\n| IELTS Online | Four papers, Academic only | Home, in some countries | Universities that say they accept it | Not for visas. No One Skill Retake |\n\nFor UK visas the scale is translated into levels. IELTS lists B1 as 4.0 in every skill, B2 as 5.5 in every skill and C1 as 7.0 in every skill. \"Every\" is the important word: an average does not count. GOV.UK sets the level for each route and can change it, so read the page for your route in the week you book."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Worked example: three requirements, read slowly",
+      "content": {
+        "markdown": "All three notices are invented, but the wording is typical.\n\n**Notice 1, a university.** *\"IELTS Academic 6.5 with at least 6.0 in each component, achieved in a single sitting within two years of the course start date. IELTS Online is not accepted.\"*\n\nYou can be sure of the version, both score conditions and the age limit. You also know the home version is out. \"In a single sitting\" is the phrase to stop at. A One Skill Retake puts together scores from two test days, so an office using these words may refuse it. Ask before you count on it.\n\n**Notice 2, a hospital group.** *\"English: IELTS 7.0 or equivalent.\"*\n\nThis leaves almost everything open: Academic or General Training, 7.0 overall or in each skill, how recent. Do not fill the gaps with your best guess. One email with three short questions settles it.\n\n**Notice 3, a friend's message.** *\"For the UK you need UKVI IELTS, everyone knows that.\"*\n\nIt is true for some routes and wrong for others. Many universities check English themselves for degree courses and accept ordinary IELTS Academic, while other visa routes insist on an approved test. The university or the GOV.UK page for your route can answer this. A friend who applied for something else cannot.",
+        "exercise": {
+          "prompt": "Read this invented notice and answer the questions.\n\n*\"Applicants to the foundation year must hold a Secure English Language Test at CEFR level B1 in all four skills. Results must reach us by 30 June.\"*\n\n1. Would an ordinary IELTS Academic result with 6.5 in every skill meet it?\n2. If you take IELTS for UKVI, what is the lowest score allowed in each skill?\n3. What date matters more than the test date?",
+          "answer": "**1. No, not as written.** The scores are high enough, but the notice asks for a Secure English Language Test, and ordinary IELTS Academic is not one. The type of test fails even though the English does not.\n\n**2. 4.0 in each skill.** That is the band IELTS gives for B1 across the four skills. One skill at 3.5 would miss it.\n\n**3. The date the result reaches the college.** Count back from 30 June through the result time and any delivery time before you choose a test day."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Counting back from a deadline",
+      "content": {
+        "markdown": "Choose the test date last. Start from the day the result must arrive and work backwards.\n\n**The case.** Sevara's application closes on Friday 14 May 2027. She needs 6.5 with nothing below 6.0, and her Writing is the uncertain part.\n\n| Step | Working | Date |\n|---|---|---|\n| Deadline | Result must be with the university | Friday 14 May |\n| Safety margin | One week for an administrative check or a public holiday | Friday 7 May |\n| Room for one more attempt | If she needs a One Skill Retake: a few weeks to prepare, the test, then 3 to 5 days for the result | Retake by about Friday 30 April |\n| First test | Computer results usually take 1 to 5 days | Saturday 20 March |\n\nIf she sits the test on 20 March, the 60 days for a One Skill Retake run out on 19 May. That is after her deadline, so the rule is not what limits her. The application date is. She has about five weeks between the first result and the last useful retake.\n\nA test on 8 May would still give a result in time if everything went well. It would leave no second chance, and that is the real cost of booking late."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Your name, your document and your booking",
+      "content": {
+        "markdown": "The identity document you book with is the one you must bring. A different document on the day can mean no test, even if it is genuine and also yours.\n\n**In Uzbekistan**, the British Council says you may register with a valid passport or a national ID card, and recommends the international passport if you are applying to a university abroad. The document must be the original and must be valid when you book and when you sit the test. Your name has to match it exactly, including apostrophes: if your card says *G‘ulomova*, that is what you enter. Rules can differ between the British Council and IDP and between countries, so read the instructions on your own booking page.\n\nThree problems are easy to avoid at this stage:\n\n- **A passport due for renewal.** If it will expire or be replaced before the test, renew first and book afterwards.\n- **Two spellings of one name.** Admissions offices match the test result with your passport. Choose the document you will apply with.\n- **A provider chosen without thinking about a retake.** IDP says a One Skill Retake must be taken with the same company as the full test, and that your original centre must offer it. If you may need one, ask before you book the full test."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Can I use a One Skill Retake for this?",
+      "content": {
+        "markdown": "Sometimes. The retake can be available at your centre and still be refused by the organisation you are applying to, so there are two questions to answer.\n\n**May I take it?** You need a full test on computer at a centre that offers the retake, and no more than 60 days may have passed.\n\n**Will it be accepted?** That depends on the purpose:\n\n- **A university or professional body** decides for itself. Ask admissions for a written answer.\n- **Canada, Express Entry:** not accepted. Plan every attempt as a full test.\n- **Australia:** Home Affairs lists IELTS Academic and General Training, including One Skill Retake, among the tests it accepts, and tells you to check the requirement of your own visa. Open the page of your exact visa before you book a retake.\n\nThe full table, with the UK and the rules for the retake itself, is in [Updates and Policy](/updates-policy). We checked it on 27 December 2026."
+      }
+    },
+    {
+      "block_type": "checklist",
+      "heading": "Ready to pay for a test",
+      "content": {
+        "items": [
+          "I have the requirement in writing from the organisation that will read my result.",
+          "The name of the test on the booking page is the same as the name in the requirement.",
+          "I know the lowest score allowed in each skill, as well as the overall band.",
+          "I have asked whether results from a One Skill Retake are accepted.",
+          "I have counted back from the deadline and left at least a week of margin.",
+          "My document is valid on the test day, and my name matches it letter by letter.",
+          "I have chosen between typing and handwriting the Writing paper, if my centre offers both.",
+          "I have read the provider's rules on changing or cancelling the date."
+        ]
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 1 to 5",
+      "content": {
+        "markdown": "Choose one answer for each question before you open the worked answers. The explanations matter more than the score, so read them for the ones you got right as well.",
+        "exercise": {
+          "prompt": "**1.** A nursing regulator asks for \"IELTS Academic, 7.0 in each component\". Botir holds General Training with 7.5 in every skill. What is his position?\n\n- **A** He meets it, because 7.5 is higher than the 7.0 asked for\n- **B** He does not meet it, because the version is wrong\n- **C** He meets it for Listening and Speaking only\n\n**2.** A visa page asks for \"IELTS Life Skills B1\". Which sentence is accurate?\n\n- **A** A full IELTS result with 4.0 overall counts as the same test\n- **B** It is the General Training test with easier texts\n- **C** It tests Speaking and Listening and gives pass or fail\n\n**3.** A UK route requires B2 in all four skills. Which IELTS for UKVI result meets it?\n\n- **A** 5.5, 5.5, 6.0, 5.5\n- **B** 7.0, 6.5, 5.0, 6.5\n- **C** 6.0, 6.0, 6.0, 5.0\n\n**4.** Kamron writes much faster by hand than he types. What should he look for on the booking page?\n\n- **A** IELTS Online\n- **B** Writing on Paper\n- **C** IELTS for UKVI\n\n**5.** Zuhra took Writing on Paper and now wants to retake only Writing. What does IELTS say about the form of the retake?\n\n- **A** It is always typed on computer\n- **B** She may choose either form again\n- **C** It must also be Writing on Paper",
+          "answer": "**1. B.** Listening and Speaking are the same papers in both versions, but the regulator asks for one Academic result. A higher number on a different test does not answer the requirement.\n\n**2. C.** Life Skills has no Reading or Writing paper and no band score. Band 4.0 in each skill is the four-skill match for B1, but a page that names Life Skills is asking for a different test.\n\n**3. A.** B2 is 5.5 in each skill. The second and third results have good averages, but each contains a 5.0, and one skill below the line fails the condition.\n\n**4. B.** Writing on Paper keeps Listening and Reading on computer and lets you handwrite the two Writing tasks. It is offered only in some countries, and IELTS says it is not used for UK visa tests.\n\n**5. C.** The retake has to be in the same delivery mode as the original test. If handwriting was part of the problem, a new full test on computer is the way to change it."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 6 to 10",
+      "content": {
+        "markdown": "Finish the set without looking back at the first five. If you miss two on the same point, reread that part of the guide before you move on.",
+        "exercise": {
+          "prompt": "**6.** An application closes on Friday 4 June. A computer test is available on Wednesday 2 June with results in \"1 to 5 days\". What is the fair reading of this?\n\n- **A** The result might arrive in time, but nothing promises it\n- **B** The result will arrive the day after the test, on Thursday 3 June\n- **C** The result cannot arrive before the fifth day, Monday 7 June\n\n**7.** Which question is worth sending to an admissions office?\n\n- **A** Is IELTS a good test for your university?\n- **B** Do you accept a result that includes a One Skill Retake?\n- **C** How many applicants fail your English requirement every year?\n\n**8.** Malika books with her national ID card, then receives a new passport before the test. Which document should she bring?\n\n- **A** The new passport, because it was issued more recently\n- **B** Either, because both are official\n- **C** The ID card she used when she booked\n\n**9.** Timur wants to migrate to Canada through Express Entry. He scored below his target in Reading only. What should he plan?\n\n- **A** Another full test\n- **B** A One Skill Retake in Reading\n- **C** A re-mark followed by a One Skill Retake\n\n**10.** Your requirement page says only \"IELTS 6.5\". What is the best next step?\n\n- **A** Book Academic, because it is accepted more widely\n- **B** Book the earliest Academic date, then ask about the details later\n- **C** Ask which version, and whether each skill has a minimum",
+          "answer": "**6. A.** One to five days is a usual range. Two days is inside it, and so is Monday. A plan that works only if the fastest case happens is not a plan you can rely on.\n\n**7. B.** It is specific, it can be answered yes or no, and the answer changes what you book. The others will not help you choose a test.\n\n**8. C.** Centres check the document you registered with. If she now needs the passport on her result, she should contact the centre well before the test and not try to change it at the door.\n\n**9. A.** On the day we checked, the Canadian government page said Express Entry does not accept One Skill Retake results. A retake might raise his Reading band and still be of no use for this purpose.\n\n**10. C.** The page leaves out two things that decide whether your result will work. Guessing Academic is often right for a degree and often wrong for migration, and asking costs you one email."
+        }
+      }
+    }
+  ]
+}

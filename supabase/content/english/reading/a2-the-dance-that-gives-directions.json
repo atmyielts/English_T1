@@ -1,0 +1,129 @@
+{
+  "item": {
+    "slug": "a2-the-dance-that-gives-directions",
+    "title": "The Dance That Gives Directions",
+    "level": "A2",
+    "summary": "A honeybee can tell other bees where to find flowers, and she does it without words or a map.",
+    "content_markdown": "You find a great new café. You can send your friends a map or tell them the name of the street. A honeybee can’t do that, but when she finds good flowers, she can dance.\n\nShe dances at home, on a wall inside the dark hive. She walks in a straight line and shakes her body quickly from side to side. Then she walks back in a half circle and does it again. Other bees stay close and touch her while she moves.\n\nThe dance answers two questions. How far are the flowers? If she shakes for a short time, they are near. If she shakes for longer, they are farther away. Which way should the bees go? If she walks straight up the wall, the flowers are in the direction of the sun. If her line goes to the right, the bees have to fly to the right of the sun.\n\nThe Austrian scientist Karl von Frisch studied bees for many years and explained the meaning of this dance. In 1973 he shared a Nobel Prize for his work.\n\nThe dance doesn’t tell the bees everything. When they come near the right place, they still have to look for the flowers and smell them.",
+    "category": "Science",
+    "theme": "how bees share information",
+    "tone": "sand",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "science article",
+      "word_count": 205
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the article mainly about?",
+        "options": [
+          "How bees keep their hive clean and dark",
+          "How bees tell other bees where food is",
+          "How scientists teach bees to follow maps",
+          "How bees choose the best place for a hive"
+        ],
+        "answer_index": 1,
+        "explanation": "The dance tells other bees how far away the flowers are and which way to go."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Where does the bee dance?",
+        "options": [
+          "On a wall in the hive",
+          "On the flowers she likes",
+          "In the air above the hive",
+          "On the ground, in the sun"
+        ],
+        "answer_index": 0,
+        "explanation": "She dances “on a wall inside the dark hive”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "A bee walks straight up the wall and shakes for a long time. Where are the flowers?",
+        "options": [
+          "Far away, to the right of the sun",
+          "Near the hive, in the direction of the sun",
+          "Near the hive, to the right of the sun",
+          "Far away, in the direction of the sun"
+        ],
+        "answer_index": 3,
+        "explanation": "A longer shake means farther away, and a line straight up means the direction of the sun."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "The bee shakes her body “from side to side”. This means she moves it…",
+        "options": [
+          "round and round in a circle",
+          "up the wall and down again",
+          "left and right many times",
+          "forwards and then stops"
+        ],
+        "answer_index": 2,
+        "explanation": "Her body moves quickly to one side and then the other while she walks in a line."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the writer begin with a new café?",
+        "options": [
+          "To explain where bees like to find sugar",
+          "To compare how people and bees share news",
+          "To show that people forget names of streets",
+          "To say that a good café needs flowers"
+        ],
+        "answer_index": 1,
+        "explanation": "People can send a map or name a street. Bees give the same kind of information with a dance."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "After the dance, the bees can find the flowers without looking for them.",
+        "answer": "false",
+        "explanation": "Near the place, they still have to look for the flowers and smell them."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Karl von Frisch kept bees when he was a child.",
+        "answer": "not_given",
+        "explanation": "The article says that he studied bees for many years, but nothing about his childhood."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "The bee walks in a straight ___. Then she goes back in a half ___.",
+        "answers": [
+          [
+            "line"
+          ],
+          [
+            "circle"
+          ]
+        ],
+        "word_bank": [
+          "circle",
+          "wall",
+          "line",
+          "street"
+        ],
+        "explanation": "The second paragraph describes both parts of the dance."
+      }
+    ]
+  },
+  "children": []
+}

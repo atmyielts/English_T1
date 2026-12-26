@@ -34,11 +34,11 @@
         {
           "prompt": "What is the most expensive?",
           "options": [
-            "Grapes",
+            "Dried apricots",
             "Pomegranates",
-            "Dried apricots"
+            "Grapes"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "Dried apricots are 60,000 som a kilo, the highest price."
         },
         {
@@ -70,30 +70,30 @@
           "prompt": "What does Sara not like?",
           "options": [
             "Grapes",
-            "Apples",
-            "Dried apricots"
+            "Dried apricots",
+            "Apples"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "Sara says \"I don't like apples.\""
         },
         {
           "prompt": "How many grapes does she want?",
           "options": [
-            "Half a kilo",
             "One kilo",
+            "Half a kilo",
             "Two kilos"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "She asks for \"one kilo of grapes\"."
         },
         {
           "prompt": "How much does Sara's fruit cost?",
           "options": [
-            "48,000 som",
+            "78,000 som",
             "30,000 som",
-            "78,000 som"
+            "48,000 som"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "One kilo of grapes is 18,000 som and half a kilo of dried apricots is 30,000 som: 48,000 som."
         }
       ],
@@ -104,7 +104,7 @@
     },
     {
       "title": "Tell Sara the price",
-      "instructions": "Sara asks you a question. Answer out loud. Tell her the total price for her fruit.",
+      "instructions": "Sara wants one kilo of grapes and half a kilo of dried apricots. Look at the price list again. How much is it all together? Tell her.",
       "prompt_text": "Sara: So how much do I pay?",
       "estimated_minutes": 2,
       "target_skill_key": "speaking.task_completion",
@@ -122,7 +122,7 @@
           ]
         },
         {
-          "label": "say the money",
+          "label": "say the price in som",
           "any": [
             "som",
             "sum",

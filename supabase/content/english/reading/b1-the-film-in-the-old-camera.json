@@ -1,0 +1,115 @@
+{
+  "item": {
+    "slug": "b1-the-film-in-the-old-camera",
+    "title": "The Film in the Old Camera",
+    "level": "B1",
+    "summary": "Sanjar buys a second-hand camera and finds that somebody’s holiday is still inside it.",
+    "content_markdown": "Sanjar bought the camera at a flea market, mostly because he liked how heavy it was. The seller wanted to go home and accepted half the price he had asked for. Only that evening did Sanjar notice a small number in the window on top: 31. There was still a film inside. Someone had taken thirty-one pictures and stopped.\n\nFew shops develop film these days. The one he found needed a week, and the owner warned him that old film often shows nothing but fog. Most of the pictures were grey, but six were not. In one, a girl of about seven was holding a melon almost as big as herself. In another, a woman was laughing beside a fountain. Then came the girl again, asleep on a train with her mouth open.\n\nSanjar put the six pictures on a local history page and asked if anyone knew the family. For nine days, people wrote about the fountain, the melon and the price of old cameras. On the tenth, a woman called Dildora sent one line: “That is my mouth.”\n\nThey met in a café near her office. Dildora was over forty now, and she put the pictures on the table one by one, as if they might break. The camera had disappeared when her family moved house. “My father took all of these,” she said, “so he isn’t in any of them. It was always like that. If you look at our albums, you’ll think Mum travelled alone with us.”\n\nSanjar had spent more time with the pictures than she had. He pushed one of them back across the table. Behind the woman at the fountain there was a shop window. In the glass, if you knew where to look, stood a thin man in a white shirt, holding something dark in front of his face.\n\nFor a while Dildora said nothing. Then she picked up her phone. “Dad,” she said, “are you at home? Don’t go anywhere.”\n\nSanjar gave her the camera as well. In the window on top, the little number had gone back to zero.",
+    "category": "Fiction",
+    "theme": "old photographs find their owner",
+    "tone": "lavender",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "story",
+      "word_count": 349
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does the shop owner mean by “nothing but fog”?",
+        "options": [
+          "Pictures that were taken in bad weather",
+          "Only grey pictures with nothing clear in them",
+          "Everything in the picture except the fog",
+          "Pictures with somebody else’s family in them"
+        ],
+        "answer_index": 1,
+        "explanation": "He is warning Sanjar that the film may be too old. Most of the pictures were in fact grey."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does Dildora’s message “That is my mouth” tell Sanjar?",
+        "options": [
+          "She was the woman at the fountain.",
+          "She had taken the photo of the girl.",
+          "She did not want people to see the photo.",
+          "She was the girl on the train."
+        ],
+        "answer_index": 3,
+        "explanation": "In the photo from the train, the girl is asleep with her mouth open."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Why does Dildora think her father is not in the pictures?",
+        "options": [
+          "He was the person who took them.",
+          "He did not go on holiday with them.",
+          "He did not like being photographed.",
+          "He was in the pictures that turned grey."
+        ],
+        "answer_index": 0,
+        "explanation": "She says, “My father took all of these, so he isn’t in any of them.”"
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What had Sanjar noticed in the picture of the fountain?",
+        "options": [
+          "A man who was trying to steal the camera",
+          "The same shop where the film was developed",
+          "Dildora’s father in the glass of a shop window",
+          "Dildora’s brother standing behind their mother"
+        ],
+        "answer_index": 2,
+        "explanation": "The thin man holds “something dark in front of his face”. It is the camera, so he is the person taking the picture."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does Dildora ask her father to stay at home?",
+        "options": [
+          "She wants to ask who sold the camera.",
+          "She wants to show him the picture.",
+          "She is worried that he is not well.",
+          "She thinks Sanjar should meet him alone."
+        ],
+        "answer_index": 1,
+        "explanation": "She has just found him in one of the old pictures and calls him at once."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Sanjar paid less than the seller had asked for at first.",
+        "answer": "true",
+        "explanation": "The seller accepted half the price he had asked for."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Most of the pictures on the film were clear.",
+        "answer": "false",
+        "explanation": "Most were grey. Only six were not."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Dildora’s father bought another camera after the move.",
+        "answer": "not_given",
+        "explanation": "The story says that the camera disappeared, but not whether he bought a new one."
+      }
+    ]
+  },
+  "children": []
+}

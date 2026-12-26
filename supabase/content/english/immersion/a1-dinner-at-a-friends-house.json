@@ -25,7 +25,7 @@
     {
       "title": "Read Malika's invitation",
       "instructions": "Read Malika's message. Then answer the questions.",
-      "prompt_text": "Malika: Hi! Can you come to dinner at my house on Saturday? My mum is making plov! Dinner is at 7 pm. My dad can meet you at the bus stop.",
+      "prompt_text": "Malika: Hi! Can you come to dinner at my house on Saturday? My mum is making plov! Dinner is at 7 pm. Our house is near the bus stop.",
       "estimated_minutes": 2,
       "target_skill_key": "reading.detail",
       "kind": "read",
@@ -34,21 +34,21 @@
         {
           "prompt": "What day is the dinner?",
           "options": [
-            "Friday",
             "Saturday",
+            "Friday",
             "Sunday"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "Malika says \"on Saturday\"."
         },
         {
           "prompt": "What is Malika's mum making?",
           "options": [
-            "Plov",
             "Soup",
+            "Plov",
             "Cake"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"My mum is making plov!\""
         }
       ],
@@ -111,21 +111,21 @@
         {
           "prompt": "What can you bring?",
           "options": [
-            "Bread",
+            "Flowers",
             "A cake",
-            "Flowers"
+            "Bread"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "Malika says \"Maybe some bread from the bazaar?\""
         },
         {
           "prompt": "Who lives with Malika's family?",
           "options": [
-            "Her aunt",
             "Her grandmother",
+            "Her aunt",
             "Her cousin"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"My grandmother lives with us too.\""
         }
       ],
@@ -136,8 +136,8 @@
     },
     {
       "title": "Say hello at the door",
-      "instructions": "You arrive at Malika's house. Her father opens the door. Say hello, say who you are, and give him the bread.",
-      "prompt_text": "Malika's father: Good evening! Come in, come in!",
+      "instructions": "You arrive at Malika's house. Her father opens the door. Say hello, say who you are, and give him your present: some bread from the bazaar.",
+      "prompt_text": "Malika’s father: Come in, come in! It’s cold outside.",
       "estimated_minutes": 2,
       "target_skill_key": "speaking.task_completion",
       "kind": "speak",
@@ -152,7 +152,11 @@
             "good evening",
             "hi",
             "assalomu alaykum",
-            "salam"
+            "salam",
+            "good to meet you",
+            "nice to meet you",
+            "how are you",
+            "pleased to meet you"
           ]
         },
         {
@@ -163,7 +167,9 @@
             "i'm",
             "i am",
             "call me",
-            "friend"
+            "friend",
+            "malika’s friend",
+            "we study"
           ]
         },
         {
@@ -172,7 +178,11 @@
             "bread",
             "for you",
             "this is for",
-            "non"
+            "non",
+            "present",
+            "take this",
+            "here you are",
+            "here you’re"
           ]
         }
       ],

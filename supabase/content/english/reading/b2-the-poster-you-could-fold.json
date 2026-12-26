@@ -4,7 +4,7 @@
     "title": "The Poster You Could Fold",
     "level": "B2",
     "summary": "A designer tests whether a large map still works when people carry it in a pocket.",
-    "content_markdown": "The Foldway festival asked designer Nura to turn a wall poster into a guide that visitors could carry in a pocket. The original poster showed five sites connected by a wide orange line. Its labels looked clear from across a hall. When Nura printed a smaller copy on a single sheet, everything fitted. She had not moved a street or dropped a site from the map.\n\nShe gave the guide to four volunteers on the first morning. They folded it without being asked. One kept the festival schedule visible; two put the map on the outside; the fourth folded the whole sheet down to the width of a hand. When Nura asked where they would go after the riverside stage, three opened the map but could not see its next turn. That part of the orange route was on the other side of a fold. A guide could have all the right information and still separate details people needed together.\n\nNura made a second version that planned for two common folds. She kept each stretch between festival sites within one section of the sheet. At the edge of a section she used a small orange arrow to say where the next stretch began. She also printed the name of each site on the reverse beside the part of the schedule that went with it. These changes meant the map did not look as tidy when it lay completely flat.\n\nFor the final trial, volunteers started with the map folded as they would normally carry it. They were asked to choose a stage from the schedule and find it on the map, and then find the next turn in the route. The shorter search times did not make the smaller guide a better wall display. Nura kept the original poster at the entrances, where a single image could show the whole site at once. The project produced two designs because it had turned one large question about clarity into two smaller ones: what can someone take in from a distance, and what do they need to find while moving?",
+    "content_markdown": "The Foldway festival asked designer Nura to turn a wall poster into a guide that visitors could carry in a pocket. The original poster showed five sites connected by a wide orange line. Its labels looked clear from across a hall. When Nura printed a smaller copy on a single sheet, everything fitted. She had not moved a street or dropped a site from the map.\n\nShe gave the guide to four volunteers on the first morning. They folded it without being asked. One kept the festival schedule visible; two put the map on the outside; the fourth folded the whole sheet down to the width of a hand. When Nura asked where they would go after the riverside stage, three opened the map but could not see its next turn. That part of the orange route was on the other side of a fold. A guide could have all the right information and still separate details people needed together.\n\nNura made a second version that planned for two common folds. She kept each stretch between festival sites within one section of the sheet. At the edge of a section she used a small orange arrow to say where the next stretch began. She also printed the name of each site on the reverse beside the part of the schedule that went with it. These changes meant the map did not look as tidy when it lay completely flat.\n\nFor the final trial, volunteers started with the map folded as they would normally carry it. They were asked to choose a stage from the schedule and find it on the map, and then find the next turn in the route. They managed it more quickly than the first group had. That did not make the smaller guide a better wall display. Nura kept the original poster at the entrances, where a single image could show the whole site at once. The project produced two designs because it had turned one large question about clarity into two smaller ones: what can someone take in from a distance, and what do they need to find while moving?",
     "category": "Design",
     "theme": "designing a foldable guide",
     "tone": "lime",
@@ -12,7 +12,7 @@
     "is_hot": false,
     "metadata": {
       "genre": "design case study",
-      "word_count": 348
+      "word_count": 355
     },
     "questions": [
       {
@@ -21,10 +21,10 @@
         "skill": "reading.main_idea",
         "prompt": "Why did the designer keep two final versions?",
         "options": [
-          "Volunteers could not agree on one official festival route.",
-          "The poster and the carry guide supported two different ways of finding information.",
-          "A map cannot show more than one stage at a time.",
-          "The smaller map could not contain all five sites."
+          "Volunteers could not agree on which of the two designs was clearer.",
+          "The two designs suited two different ways of looking for information.",
+          "The smaller guide had no room for all five of the festival’s sites.",
+          "The new guide could show only one stage of the festival at a time."
         ],
         "answer_index": 1,
         "explanation": "Visitors can see the flat poster from a distance, while the portable guide supports looking up a route in parts."
@@ -33,12 +33,12 @@
         "id": "q2",
         "type": "mcq",
         "skill": "reading.detail",
-        "prompt": "What caused three visitors to miss the next turn on the trial guide?",
+        "prompt": "What caused three volunteers to miss the next turn on the trial guide?",
         "options": [
-          "The guide lacked an orange route.",
-          "The stage had moved to a different street.",
+          "The guide no longer showed the wide orange route.",
+          "The stage had been moved to a street off the map.",
           "The next turn was on the other side of a fold.",
-          "They had started with the wrong schedule."
+          "They had opened the guide at the wrong schedule."
         ],
         "answer_index": 2,
         "explanation": "The turn was present but not visible in the folded view they were using."
@@ -49,10 +49,10 @@
         "skill": "reading.inference",
         "prompt": "Why might the second design look less tidy when unfolded?",
         "options": [
-          "Its lettering is smaller because an entire site was dropped.",
-          "The festival schedule was hidden in the folded copy.",
-          "The route map had to be copied from different cities.",
-          "Some marks help people move between separate visible sections rather than see everything at once."
+          "Its lettering is smaller because one of the five sites has been dropped.",
+          "Its orange route has been removed to make room for a larger schedule.",
+          "Its map had to be redrawn to include streets that visitors rarely use.",
+          "Its marks are meant to help people who see one section at a time."
         ],
         "answer_index": 3,
         "explanation": "The arrows and repeated site names serve the folded guide, even if they make the flat version look busier."
@@ -91,9 +91,9 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The article gives the dimensions of the second version in centimetres.",
+        "prompt": "Visitors to earlier festivals had been given a pocket guide.",
         "answer": "not_given",
-        "explanation": "It describes the folds and pocket use, but gives no final measurements."
+        "explanation": "Nura turns a wall poster into a guide for this festival. Nothing is said about earlier ones."
       },
       {
         "id": "q8",

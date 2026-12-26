@@ -1,0 +1,189 @@
+{
+  "item": {
+    "title": "Mind you, as for, anyway: steering a conversation",
+    "explanation_text": "Discourse markers tell the listener where the conversation is going. They have little meaning of their own, but a wrong one sends the listener in the wrong direction.\n\nTo move between topics, speakers use by the way for a new point that has just come to mind, speaking of or talking of to pick up a word that has just been used, and as for to turn to another member of the same set: “Zafar loves the job. As for his salary, that’s another story.” As for can sound dismissive about people. Anyway closes a digression and returns to the main point, or signals that the talk is ending.\n\nTo adjust what you have just said, use mind you (chiefly British, spoken), which adds a fact that weakens it: “The food was awful. Mind you, it was free.” I mean repairs or explains the last words. At least softens an exaggeration: “Everybody left, or at least everybody I knew.” After all gives a reason that the listener should accept: “Let him sleep. After all, he drove all night.” At the end of a clause, it has a second use: something turned out differently from what was expected. “We took umbrellas, but it didn’t rain after all.” Neither use means finally or at last.\n\nTo react, actually corrects gently, and well at the start of an answer warns that it will not be simple. Most of these belong to speech and friendly messages. In a formal essay, use with regard to, that said or in any case.",
+    "contrast_text": "“After all, it was his first match” gives a reason to be kind to him. “In the end, he played his first match” tells what finally happened. “At last, he played his first match” adds that everybody had waited for it.",
+    "common_error_pattern": "Uzbek nihoyat and Russian в конце концов (“in the end”) are often translated as after all, which gives a wrong sense: “We waited an hour, and after all the bus came.” Say in the end or finally. Кстати and aytgancha match by the way, not actually.",
+    "tags": [
+      "c1",
+      "discourse-markers",
+      "spoken-english",
+      "topic-change"
+    ],
+    "examples": [
+      {
+        "bad": "We searched everywhere and after all found the keys in the fridge.",
+        "good": "We searched everywhere and in the end found the keys in the fridge."
+      },
+      {
+        "bad": "As for me, I think that this film is boring.",
+        "good": "Personally, I think this film is boring."
+      },
+      {
+        "bad": "My sister works in Seoul now. As for sisters, how is yours?",
+        "good": "My sister works in Seoul now. Speaking of sisters, how is yours?"
+      },
+      {
+        "bad": "The tickets were cheap. Mind you, they cost almost nothing.",
+        "good": "The tickets were cheap. Mind you, we had to stand for three hours."
+      }
+    ],
+    "slug": "c1-spoken-discourse-markers",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 510,
+    "focus_area": "spoken-discourse-markers"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A reason to be kind",
+      "instructions": "Choose “after all” or “in the end”.",
+      "prompt_text": "Don’t be cross with her for forgetting. ___, she has three small children and a full-time job.",
+      "accepted_answers": [
+        "after all"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "What finally happened",
+      "instructions": "Choose “after all” or “in the end”.",
+      "prompt_text": "We argued about the colour for a week, and ___ we painted the door green.",
+      "accepted_answers": [
+        "in the end"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The same set",
+      "instructions": "Choose “as for” or “by the way”. The speaker goes from the first two rooms to the next one.",
+      "prompt_text": "The kitchen and the hall are finished. ___ the bathroom, we haven’t even chosen the tiles.",
+      "accepted_answers": [
+        "as for"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Back to the point",
+      "instructions": "Choose “anyway” or “mind you”. The speaker ends a digression and returns to the story.",
+      "prompt_text": "…and that dog lived to be nineteen. ___, as I was saying, we missed the turning.",
+      "accepted_answers": [
+        "anyway"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Weakening a complaint",
+      "instructions": "Choose “mind you” or “after all”. The speaker adds a fact that makes the complaint less strong.",
+      "prompt_text": "The room was tiny. ___, we were only there to sleep.",
+      "accepted_answers": [
+        "mind you"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Found at last",
+      "instructions": "The marker gives the wrong meaning: the writer wants to say what finally happened. Replace it with three words beginning with “in”.",
+      "prompt_text": "The guide got lost twice, but after all we reached the waterfall.",
+      "accepted_answers": [
+        "The guide got lost twice, but in the end we reached the waterfall."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Too dismissive",
+      "instructions": "“As for” sounds cold here, because the speaker simply gives an opinion about the party. Replace “As for me,” with one adverb that begins with “person”.",
+      "prompt_text": "As for me, I enjoyed the party.",
+      "accepted_answers": [
+        "Personally, I enjoyed the party."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Pick up a word",
+      "instructions": "Join the two lines into natural speech. Begin the second sentence with “Speaking of” and “books”, and change nothing else. Write only the second sentence.",
+      "prompt_text": "I have to return some library books. Have you finished my book?",
+      "accepted_answers": [
+        "Speaking of books, have you finished my book?",
+        "Speaking of books, have you finished mine?",
+        "Speaking of library books, have you finished my book?",
+        "Speaking of library books, have you finished mine?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Soften the exaggeration",
+      "instructions": "Rewrite the sentence, adding “or at least” and “everyone in our row” at the end. Begin with “Everyone was”.",
+      "prompt_text": "Everyone was crying by the final scene.",
+      "accepted_answers": [
+        "Everyone was crying by the final scene, or at least everyone in our row was.",
+        "Everyone was crying by the final scene, or at least everyone in our row."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From chat to report",
+      "instructions": "Rewrite the message for a formal report. Replace “As for” with a three-word formal expression that begins with “with”, and make no other change.",
+      "prompt_text": "As for the heating, repairs will begin in June.",
+      "accepted_answers": [
+        "With regard to the heating, repairs will begin in June.",
+        "With respect to the heating, repairs will begin in June.",
+        "With reference to the heating, repairs will begin in June."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A free lunch",
+      "instructions": "Make one sentence from all the tiles. Begin with “Mind you,”.",
+      "prompt_text": "a cent / we / didn’t / Mind you, / pay / for it",
+      "accepted_answers": [
+        "Mind you, we didn’t pay a cent for it."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A phone call home",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “after all”, “anyway” or “by the way”, using each once and changing nothing else.",
+      "prompt_text": "I might come home in May; it is my grandmother’s birthday, (…). Oh, and (…), did you find my blue folder? No? Never mind. (…), I’d better go, because my bus is here.",
+      "accepted_answers": [
+        "I might come home in May; it is my grandmother’s birthday, after all. Oh, and by the way, did you find my blue folder? No? Never mind. Anyway, I’d better go, because my bus is here.",
+        "I might come home in May; it’s my grandmother’s birthday, after all. Oh, and by the way, did you find my blue folder? No? Never mind. Anyway, I’d better go, because my bus is here."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A voice message about a match",
+      "instructions": "Two markers are wrong. Rewrite the whole passage, replacing the first wrong marker with “in the end” and the second with “mind you”. Keep the third marker, which is correct.",
+      "prompt_text": "They were losing at half-time, but after all they won. The referee was strict; by the way, he was fair to both sides. Let them celebrate tonight. After all, nobody expected this.",
+      "accepted_answers": [
+        "They were losing at half-time, but in the end they won. The referee was strict; mind you, he was fair to both sides. Let them celebrate tonight. After all, nobody expected this."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.spoken-discourse-markers"
+    }
+  ]
+}

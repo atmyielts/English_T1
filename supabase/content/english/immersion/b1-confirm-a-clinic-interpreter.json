@@ -1,111 +1,335 @@
 {
   "item": {
     "slug": "b1-confirm-a-clinic-interpreter",
-    "title": "Confirm a clinic interpreter",
+    "title": "“Please don’t tell her”",
     "level": "B1",
     "mission_type": "service",
-    "context_text": "You help a neighbour understand appointment arrangements. The message offers two interpreter slots and a different check-in for video calls.",
-    "objective_text": "Find the slot that works and communicate the check-in details.",
+    "context_text": "Your neighbour, Mrs Costa, comes from Portugal and speaks only a little English. She had an operation on her knee six weeks ago. You go to the physiotherapist with her, because she feels safer when you are there and can put things into simple words. In the waiting room she suddenly takes your arm.",
+    "objective_text": "Support somebody who is afraid, refuse to lie for her and help her to tell the truth herself.",
     "target_vocabulary": [
-      "interpreter",
+      "physiotherapist",
+      "to pretend",
+      "to bend",
+      "to be ashamed",
+      "on behalf of",
       "appointment",
-      "reception",
-      "video",
-      "confirm"
+      "wedding"
     ],
     "success_conditions": [
-      "Find the slot that works and communicate the check-in details."
-    ]
+      "Know what a friend who helps with the language should do",
+      "Tell Mrs Costa kindly that you won’t lie",
+      "Explain her situation to the physiotherapist",
+      "Tell the family what happens next"
+    ],
+    "cultural_note": "When you speak for somebody else, it helps to say whose words they are: “Mrs Costa would like to tell you that …” It shows respect. You are lending her your voice, and it is still her story."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "APPOINTMENT UPDATE\nThe appointment is Tuesday at 16:00. An interpreter can attend in person only before 15:00, but can join by video at 16:00. There is no extra charge. To use video, arrive 15 minutes early and ask reception for Tablet 2. Please confirm your choice by 12:00 on Monday. Your neighbour cannot finish work before 15:30.",
-      "estimated_minutes": 4,
+      "title": "Read the leaflet",
+      "instructions": "This leaflet is on the table in the waiting room. It’s for people like you. Which piece of advice will be the most difficult today?",
+      "estimated_minutes": 3,
+      "prompt_text": "HELPING A FRIEND AT AN APPOINTMENT?\n\nIt’s kind of you to come! A few things to remember:\n\nYour friend is the patient. Let them answer first, even if it takes a while. We’ve got time.\n\nSay what your friend says. Please don’t leave anything out and don’t make anything nicer. If we get the wrong picture, we may give the wrong advice.\n\nIf you don’t understand a word, ask us. Never guess.\n\nYou may hear something personal. It stays in this room, unless your friend wants you to pass it on.\n\nIs something too difficult or too private for you? Tell us. We can book a professional interpreter for the next appointment. It’s free for patients, but we need three days’ notice.",
       "questions": [
         {
-          "prompt": "Why is video the practical choice?",
+          "prompt": "Why shouldn’t you “make anything nicer”?",
           "options": [
-            "The neighbour can stay only until 15:00",
-            "The clinic charges for in-person help",
-            "The in-person interpreter is unavailable when the neighbour can attend"
+            "It would take too much time",
+            "The advice might not be right",
+            "The patient might notice it"
           ],
-          "answer_index": 2,
-          "explanation": "Work finishes at 15:30, after the in-person option ends."
+          "answer_index": 1,
+          "explanation": "“If we get the wrong picture, we may give the wrong advice.”"
         },
         {
-          "prompt": "What must happen by Monday noon?",
+          "prompt": "When may you tell another person what you’ve heard?",
           "options": [
-            "Confirm the interpreter choice",
-            "Take the tablet home",
-            "Arrive at reception for the appointment"
+            "When your friend agrees to it",
+            "When it’s somebody in the family",
+            "When the appointment is over"
           ],
           "answer_index": 0,
-          "explanation": "Monday noon is the confirmation deadline, not the appointment time."
+          "explanation": "It stays in the room “unless your friend wants you to pass it on”."
+        },
+        {
+          "prompt": "Why can’t you ask for a professional interpreter today?",
+          "options": [
+            "It would cost too much",
+            "It’s only for difficult operations",
+            "It has to be arranged earlier"
+          ],
+          "answer_index": 2,
+          "explanation": "They need three days’ notice."
         }
       ]
     },
     {
-      "kind": "reply",
-      "title": "Confirm with the clinic",
-      "prompt_text": "Clinic: Which interpreter arrangement works for you?",
-      "instructions": "Confirm the date, time and video option, then ask about the early arrival.",
-      "goal": "Send a clear appointment confirmation.",
-      "estimated_minutes": 5,
-      "min_words": 28,
-      "model_answer": "Hello, please book a video interpreter for Tuesday at 16:00. My neighbour can arrive at 15:45, fifteen minutes early as requested. Should we ask directly at the main reception desk for Tablet 2?",
+      "kind": "read",
+      "title": "Read what Mrs Costa tells you",
+      "instructions": "She speaks quietly, because the door is open. She uses simple English. What has she really done in the last six weeks, and what is she afraid of?",
+      "estimated_minutes": 3,
+      "prompt_text": "“Listen, dear. The lady will ask, ‘Do you do your exercises every day?’ And you say yes. Please.\n\n“The first week, I do them. Every day, one, two, three. But it hurts! Then I stop. I think, tomorrow. And tomorrow I think, tomorrow. Now it’s five weeks, and my knee is like a door that nobody opens.\n\n“You know my granddaughter Clara. She gets married on the thirtieth, in Porto. I made her a tablecloth, two years of work. If the lady hears that I was lazy, she’ll say, ‘No, Mrs Costa, you can’t fly.’ And then I’ll be sitting here in my kitchen with a photo.\n\n“My daughter Ines calls every evening. ‘How are the exercises, Mum?’ ‘Very good,’ I say. ‘Very good.’ I’m seventy-one years old, and I lie like a child who has broken a window.\n\n“So you say yes to the lady. It’s a small yes. All right?”",
+      "questions": [
+        {
+          "prompt": "For how long did Mrs Costa do her exercises?",
+          "options": [
+            "For one week",
+            "For five weeks",
+            "For six weeks"
+          ],
+          "answer_index": 0,
+          "explanation": "She did them in the first week and then stopped because of the pain."
+        },
+        {
+          "prompt": "What does she want you to do?",
+          "options": [
+            "Ask for easier exercises",
+            "Say something that isn’t true",
+            "Explain to Ines why she stopped"
+          ],
+          "answer_index": 1,
+          "explanation": "You should say that she does her exercises every day."
+        },
+        {
+          "prompt": "Why doesn’t she want to tell the truth?",
+          "options": [
+            "She thinks that she’ll have to pay more",
+            "She doesn’t like the physiotherapist",
+            "She thinks that she’ll miss the wedding"
+          ],
+          "answer_index": 2,
+          "explanation": "She is afraid that she won’t be allowed to fly to Porto."
+        },
+        {
+          "prompt": "How does she feel about her lies?",
+          "options": [
+            "She is ashamed of them",
+            "She finds them quite funny",
+            "She thinks that nobody minds"
+          ],
+          "answer_index": 0,
+          "explanation": "She compares herself to “a child who has broken a window”."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Answer Mrs Costa",
+      "instructions": "You’ve got one minute before they call her name. Say that you can’t say this “small yes”, and why the truth is better for her. Then offer her your help. Use simple words.",
+      "prompt_text": "Mrs Costa: So you’ll say yes for me? You’re a good neighbour.",
+      "estimated_minutes": 3,
+      "min_words": 25,
+      "goal": "Mrs Costa isn’t angry, and she’s a little less afraid of the truth.",
+      "model_answer": "Mrs Costa, I can’t say yes, because it isn’t true. If she doesn’t know, she can’t help your knee. I’m sure that many people stop when it hurts. Let’s tell her together, and let’s tell her about Clara’s wedding too. I’ll stay next to you.",
       "points": [
         {
-          "label": "Confirm Tuesday and 16:00",
+          "label": "Say that you won’t lie",
           "any": [
-            "Tuesday",
-            "16:00",
-            "four"
+            "can’t",
+            "cannot",
+            "won’t",
+            "will not",
+            "not true",
+            "isn’t true",
+            "lie",
+            "lying",
+            "the truth",
+            "not right",
+            "i’m sorry",
+            "don’t want to",
+            "not a small",
+            "no mrs",
+            "honest*",
+            "she needs to",
+            "must tell",
+            "have to tell",
+            "can not",
+            "i am sorry",
+            "do not want to"
           ]
         },
         {
-          "label": "Ask for video interpreting",
+          "label": "Give a reason that helps her",
           "any": [
-            "video",
-            "video interpreter"
+            "knee",
+            "help you",
+            "wedding",
+            "hurt*",
+            "pain",
+            "worse",
+            "better",
+            "wrong",
+            "clara",
+            "fly",
+            "porto",
+            "if she",
+            "she needs",
+            "get well"
           ]
         },
         {
-          "label": "Mention the early arrival",
+          "label": "Offer your help",
           "any": [
-            "15 minutes",
-            "fifteen minutes",
-            "15:45",
-            "quarter to four"
+            "together",
+            "with you",
+            "i’ll",
+            "i will",
+            "i can",
+            "next to you",
+            "beside you",
+            "let’s",
+            "let me",
+            "help",
+            "we can",
+            "we’ll",
+            "don’t worry",
+            "don’t be afraid",
+            "let us",
+            "we will",
+            "do not worry",
+            "do not be afraid"
           ]
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Explain check-in to your neighbour",
-      "prompt_text": "Neighbour: What do I do when I get there?",
-      "instructions": "Say when to arrive and what to ask for.",
-      "goal": "Give clear instructions orally.",
+      "title": "Speak to the physiotherapist",
+      "instructions": "Mrs Costa looks at you and nods. She has said, “You tell her, please. All of it.” Tell the physiotherapist about the exercises, the reason and the wedding. Ask what is possible now.",
+      "prompt_text": "Physiotherapist: Good morning, Mrs Costa! So, have you done your exercises every day?",
       "estimated_minutes": 3,
-      "min_words": 19,
-      "model_answer": "Please arrive at a quarter to four. At reception, say you're waiting for the video interpreter and ask to borrow Tablet Two for the appointment.",
+      "min_words": 28,
+      "goal": "The physiotherapist knows the real situation and can make a new plan.",
+      "model_answer": "Good morning. Mrs Costa would like me to tell you something. She did the exercises only in the first week. Then she stopped, because they hurt too much. She was afraid to say it, because her granddaughter is getting married in Porto on the thirtieth. What can she still do before then?",
       "points": [
         {
-          "label": "Give the early check-in time",
+          "label": "Tell the truth about the exercises",
           "any": [
-            "15:45",
-            "quarter to four",
-            "fifteen minutes"
+            "one week",
+            "first week",
+            "a week",
+            "stopped",
+            "not every day",
+            "didn’t",
+            "did not",
+            "hasn’t",
+            "only",
+            "five weeks",
+            "gave up",
+            "no",
+            "has not"
           ]
         },
         {
-          "label": "Ask for Tablet 2",
+          "label": "Say why she stopped",
           "any": [
-            "Tablet 2",
-            "tablet two"
+            "hurt*",
+            "pain*",
+            "afraid",
+            "scared",
+            "difficult"
+          ]
+        },
+        {
+          "label": "Explain about the wedding",
+          "any": [
+            "wedding",
+            "married",
+            "granddaughter*",
+            "clara",
+            "porto",
+            "portugal",
+            "thirtieth",
+            "30th",
+            "30",
+            "fly",
+            "flight",
+            "travel",
+            "marries"
+          ]
+        },
+        {
+          "label": "Ask what is possible",
+          "any": [
+            "what can",
+            "can she",
+            "could she",
+            "is it possible",
+            "what should",
+            "is there",
+            "do you think",
+            "could you",
+            "can you",
+            "will she",
+            "how can",
+            "please",
+            "what do you",
+            "would it",
+            "other exercises",
+            "easier"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to Ines",
+      "instructions": "On the way home Mrs Costa says, “Now write to my daughter. The truth, please.” The physiotherapist wasn’t angry. She showed Mrs Costa easier exercises, twice a day for ten minutes. She wants to see her again on the 24th, and only then will they decide together about the flight. Write to Ines.",
+      "prompt_text": "Ines: Hello! Mum isn’t answering her phone. How was the appointment? She’s doing so well with her exercises, isn’t she?",
+      "estimated_minutes": 6,
+      "min_words": 45,
+      "goal": "Ines knows the truth, isn’t angry with her mother and knows what happens next.",
+      "model_answer": "Hello Ines. Your mother asked me to write to you. She stopped the exercises after a week, because they hurt, and she didn’t want to worry you. Please don’t be angry with her. Now she has easier ones, for ten minutes twice a day. The next appointment is on the 24th, and then they’ll decide about the flight. Maybe you could do the exercises with her on the phone in the evening?",
+      "points": [
+        {
+          "label": "Tell her the truth about the exercises",
+          "any": [
+            "stopped",
+            "only",
+            "one week",
+            "a week",
+            "first week",
+            "didn’t",
+            "did not",
+            "hasn’t",
+            "hadn’t",
+            "not every day",
+            "the truth",
+            "gave up",
+            "not doing",
+            "has not",
+            "had not"
+          ]
+        },
+        {
+          "label": "Explain the new exercises",
+          "any": [
+            "easier",
+            "new",
+            "twice",
+            "two times",
+            "ten minutes",
+            "10 minutes",
+            "other exercises",
+            "different",
+            "every day"
+          ]
+        },
+        {
+          "label": "Say when they will decide",
+          "any": [
+            "24th",
+            "24",
+            "twenty fourth",
+            "decide*",
+            "next appointment",
+            "not sure yet",
+            "don’t know yet",
+            "we’ll know",
+            "we will know",
+            "flight",
+            "fly",
+            "do not know yet"
           ]
         }
       ]

@@ -1,0 +1,207 @@
+{
+  "item": {
+    "slug": "a2-one-of-the-best",
+    "title": "One of the best: more ways to use superlatives",
+    "level": "A2",
+    "focus_area": "superlatives-in-use",
+    "explanation_text": "You know the oldest, the biggest and the most expensive. Here are four useful ways to use them.\n\nFirst, one of the + superlative + plural noun: “It's one of the oldest cities in the region.” The noun is plural because you choose one from a group. Second, use in for places and groups: “the tallest boy in the class”, “the longest river in the country”. Use of with time: “the best day of my life”. Third, put second or third before the superlative: “the second biggest city”. Fourth, add ever with the present perfect: “It's the best film I've ever seen.”\n\nRemember the irregular forms: good, the best; bad, the worst; far, the furthest. Watch the spelling when a word ends in -y: happy, the happiest. Do not use the together with my, your or his: “my best friend”.\n\nDo not use most and -est together. “The most cheapest” is wrong. Russian speakers often say this because самый goes before every adjective, and Uzbek eng works the same way. In English, short adjectives take -est (cheapest), and longer ones take most (the most comfortable).\n\nIf you compare only two things, use the comparative: “the older of my two brothers”.",
+    "contrast_text": "“This is the best café in town” means number one. “This is one of the best cafés in town” means it is in the top group, and maybe others are just as good.",
+    "common_error_pattern": "Using a singular noun after one of the (“one of the best film”), or saying “the most cheapest”. Russian самый and Uzbek eng go before every adjective, so most feels right everywhere. Short adjectives need only -est: the cheapest.",
+    "tags": [
+      "A2",
+      "superlatives",
+      "one of the",
+      "ever"
+    ],
+    "examples": [
+      {
+        "bad": "It's one of the best film of the year.",
+        "good": "It's one of the best films of the year."
+      },
+      {
+        "bad": "This is the most cheap hotel.",
+        "good": "This is the cheapest hotel."
+      },
+      {
+        "bad": "He is the my best friend.",
+        "good": "He is my best friend."
+      },
+      {
+        "bad": "It's the best pizza I've never eaten.",
+        "good": "It's the best pizza I've ever eaten."
+      },
+      {
+        "bad": "She is the tallest girl of the class.",
+        "good": "She is the tallest girl in the class."
+      }
+    ],
+    "status": "published",
+    "sort_order": 530
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Buildings",
+      "instructions": "Choose the right word.",
+      "prompt_text": "What's the tallest building ___ your city? (in / of)",
+      "accepted_answers": [
+        "in"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Ice cream",
+      "instructions": "Choose the right word.",
+      "prompt_text": "This is the best ice cream I've ___ eaten. (never / ever)",
+      "accepted_answers": [
+        "ever"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Since school",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Shahzod is ___ friend. We met in first grade. (the my best / my best)",
+      "accepted_answers": [
+        "my best"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A long day",
+      "instructions": "Write the right form of the noun in brackets.",
+      "prompt_text": "It was one of the longest ___ of my life. (day)",
+      "accepted_answers": [
+        "days"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Where to eat",
+      "instructions": "Write the right form of the word in brackets.",
+      "prompt_text": "It's one of the ___ restaurants in town, so book early. (good)",
+      "accepted_answers": [
+        "best"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two high mountains",
+      "instructions": "Write the right form of the word in brackets.",
+      "prompt_text": "Everest is the highest mountain in the world, and K2 is the second ___. (high)",
+      "accepted_answers": [
+        "highest"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A bad result",
+      "instructions": "Write the right form of the word in brackets.",
+      "prompt_text": "I got twelve points out of a hundred. It was the ___ exam of my life. (bad)",
+      "accepted_answers": [
+        "worst"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Favourite sports",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "Football is one of the most popular sport in the country.",
+      "accepted_answers": [
+        "Football is one of the most popular sports in the country."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Online tickets",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "This is the most cheap ticket on the website.",
+      "accepted_answers": [
+        "This is the cheapest ticket on the website."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A happy moment",
+      "instructions": "There is one extra word. Write the whole sentence correctly.",
+      "prompt_text": "It was the most happiest moment of the evening.",
+      "accepted_answers": [
+        "It was the happiest moment of the evening."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Life is not cheap here",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "one / it's / the / of / cities / expensive / most / in Europe",
+      "accepted_answers": [
+        "It's one of the most expensive cities in Europe."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A funny film",
+      "instructions": "Say the same thing. Start with “It's the” and use ever.",
+      "prompt_text": "I've never seen a funnier film.",
+      "accepted_answers": [
+        "It's the funniest film that I've ever seen.",
+        "It's the funniest film that I have ever seen.",
+        "It's the funniest film I've ever seen.",
+        "It's the funniest film I have ever seen.",
+        "It's the funniest film ever.",
+        "It is the funniest film that I've ever seen.",
+        "It is the funniest film that I have ever seen.",
+        "It is the funniest film I've ever seen.",
+        "It is the funniest film I have ever seen.",
+        "It is the funniest film ever."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "An old street",
+      "instructions": "Write one sentence. Start with “This is one of the”.",
+      "prompt_text": "This street is very old. Only two or three streets in the city are older.",
+      "accepted_answers": [
+        "This is one of the oldest streets in the city.",
+        "This is one of the oldest streets in this city."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Three sisters",
+      "instructions": "Compare Zuhra with her two sisters. Start with “Zuhra is the”. Use the superlative of the word in brackets and “of the three sisters”.",
+      "prompt_text": "Her sisters get angry quickly, but Zuhra can wait and listen for hours. (patient)",
+      "accepted_answers": [
+        "Zuhra is the most patient of the three sisters."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.superlatives-in-use"
+    }
+  ]
+}

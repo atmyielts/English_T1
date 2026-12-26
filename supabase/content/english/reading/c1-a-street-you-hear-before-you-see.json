@@ -22,7 +22,7 @@
         "prompt": "What does the passage argue should be evaluated after a reconstruction?",
         "options": [
           "Whether every informal sound can be replaced by a commissioned signal",
-          "Whether people can still interpret cues in combination as they move through the street",
+          "Whether people can still interpret cues in combination as they move along a street",
           "Whether a sound remains audible at the point where it was first recorded",
           "Whether the physical position of the official crossing remains unchanged"
         ],
@@ -52,7 +52,7 @@
           "The participants were able to ignore all sounds once diagrams were available.",
           "It would prevent the council from recording when doors were in use.",
           "Only participants who cross at night use acoustic landmarks.",
-          "A sound can be intermittent or unavailable on somebody’s usual route and schedule."
+          "A sound may be absent at the times when some people use the street."
         ],
         "answer_index": 3,
         "explanation": "The fan varies by opening hours, and a door can only be heard when used. Neither clue can serve everyone at all times."
@@ -63,10 +63,10 @@
         "skill": "reading.vocabulary",
         "prompt": "What does “legible” mean in the last paragraph?",
         "options": [
-          "Legally permitted",
-          "Visible from beyond the junction",
-          "Recorded on a large sign",
-          "Coherent enough for people to interpret"
+          "Permitted under the council’s own rules",
+          "Visible to people from beyond the junction",
+          "Recorded on the plans for the street",
+          "Clear enough for people to make sense of"
         ],
         "answer_index": 3,
         "explanation": "It refers to being able to make sense of the features and how they relate during a journey."
@@ -75,16 +75,16 @@
         "id": "q5",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The walks established that the bakery fan could serve as the crossing safety signal.",
+        "prompt": "After the change to the canopy, the bakery fan marked the turn as clearly as before.",
         "answer": "false",
-        "explanation": "The text explicitly distinguishes a cue that locates a stretch of street from the recognised signal that indicates when to cross."
+        "explanation": "One participant had used the fan as a guide, but “now the fan sounded equally loud on either side of the turn”."
       },
       {
         "id": "q6",
         "type": "gap",
         "skill": "reading.detail",
         "prompt": "Complete the sentences with words from the passage.",
-        "text": "The new ___ carried sound towards the crossing. The team asked people to combine ordinary clues with an official ___.",
+        "text": "The new ___ carried sound towards the crossing. A participant might use the doors and the pavement edge, but then wait for the recognised ___ before crossing.",
         "answers": [
           [
             "canopy"
@@ -97,7 +97,7 @@
           "canopy",
           "rattle",
           "signal",
-          "pavement"
+          "business"
         ],
         "explanation": "Paragraph 2 gives the reflecting structure. Paragraph 4 distinguishes informal cues from the signal at the crossing."
       },

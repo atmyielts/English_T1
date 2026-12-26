@@ -1,0 +1,184 @@
+{
+  "item": {
+    "title": "Because of, therefore, as a result: cause and result",
+    "explanation_text": "Three kinds of linker express cause and result, and each kind needs its own grammar and punctuation.\n\nConjunctions join two clauses inside one sentence. Because, since and as introduce the cause; so introduces the result. “Since the lift was broken, we carried the piano upstairs.” “The lift was broken, so we carried the piano upstairs.” Use one of them, not both: because in the first half and so in the second is one linker too many.\n\nPrepositions go before a noun or a noun phrase: because of the rain, due to a lack of space, owing to roadworks, thanks to her advice. Thanks to normally introduces a good cause, or an ironic one. If you need a clause after them, use the fact that: “due to the fact that nobody had booked”; because is shorter and often better.\n\nAdverbs such as therefore, consequently, as a result and for this reason connect ideas but cannot join two clauses. Start a new sentence or use a semicolon, and put a comma after a linker that opens the clause: “The road was icy; as a result, buses ran slowly.” With only a comma before it, the sentence is a comma splice. Therefore can also stand in the middle: “We therefore decided to wait.” It sounds formal, so in conversation people prefer so or that’s why. As a result of is a preposition: “as a result of the frost”.",
+    "contrast_text": "“She stayed at home because her car had broken down” has a clause after because. “She stayed at home because of the snow” has a noun phrase after because of. “It snowed. As a result, she stayed at home” uses two sentences and a linking adverb.",
+    "common_error_pattern": "Russian поэтому joins clauses after a comma, so learners write “It was late, therefore we left.” English needs a full stop or semicolon before therefore, or simply so after the comma. Russian так как …, то leads to because and so in the same sentence.",
+    "tags": [
+      "b2",
+      "linkers",
+      "cause-and-result",
+      "punctuation"
+    ],
+    "examples": [
+      {
+        "bad": "Because the shop was closed, so we went home.",
+        "good": "Because the shop was closed, we went home."
+      },
+      {
+        "bad": "The match was stopped because the heavy rain.",
+        "good": "The match was stopped because of the heavy rain."
+      },
+      {
+        "bad": "Due to he was ill, he missed the exam.",
+        "good": "Because he was ill, he missed the exam."
+      },
+      {
+        "bad": "As a result the frost, the pipes burst.",
+        "good": "As a result of the frost, the pipes burst."
+      }
+    ],
+    "slug": "b2-cause-and-result-linkers",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 530,
+    "focus_area": "cause-result-linkers"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Lights out",
+      "instructions": "Choose “because” or “because of”.",
+      "prompt_text": "The lesson ended early ___ a power cut.",
+      "accepted_answers": [
+        "because of"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "No vegetables left",
+      "instructions": "Choose “because” or “because of”.",
+      "prompt_text": "We had pasta again ___ the greengrocer had sold out of everything.",
+      "accepted_answers": [
+        "because"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Look at the comma",
+      "instructions": "Choose “so” or “therefore”. The punctuation allows only one of them.",
+      "prompt_text": "The path was muddy, ___ we took the longer way round.",
+      "accepted_answers": [
+        "so"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Look at the semicolon",
+      "instructions": "Choose “so that”, “because” or “as a result”. The punctuation and the meaning allow only one of them.",
+      "prompt_text": "The courier had the wrong address; ___, the flowers arrived a day late.",
+      "accepted_answers": [
+        "as a result"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Good advice",
+      "instructions": "Choose “thanks to” or “owing to the fact that”. Look at what follows the gap.",
+      "prompt_text": "___ my aunt’s tip, we found seats by the window.",
+      "accepted_answers": [
+        "thanks to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "One linker too many",
+      "instructions": "Rewrite the sentence without the unnecessary linker. Keep “Since” at the beginning.",
+      "prompt_text": "Since the lake was frozen, so the boats stayed in the shed.",
+      "accepted_answers": [
+        "Since the lake was frozen, the boats stayed in the shed."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A preposition before a clause",
+      "instructions": "“Due to” cannot stand here. Replace it with “because” and keep the other words.",
+      "prompt_text": "The bakery opened late due to the oven had broken.",
+      "accepted_answers": [
+        "The bakery opened late because the oven had broken."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From clause to noun phrase",
+      "instructions": "Rewrite the sentence with “because of”. Turn “the wind was strong” into a noun phrase of three words that begins with “the” and keeps “strong”.",
+      "prompt_text": "The cable car stopped because the wind was strong.",
+      "accepted_answers": [
+        "The cable car stopped because of the strong wind."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Two sentences, one linker",
+      "instructions": "Rewrite the sentence as two sentences. Leave out “because” and begin the second sentence with “As a result,”. Put the cause first.",
+      "prompt_text": "The guide cancelled the walk because the river had risen.",
+      "accepted_answers": [
+        "The river had risen. As a result, the guide cancelled the walk."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Therefore in the middle",
+      "instructions": "Rewrite as two sentences in a more formal style. In the second sentence, put “therefore” directly after the subject and leave out “so”.",
+      "prompt_text": "The hall is too small, so we need another venue.",
+      "accepted_answers": [
+        "The hall is too small. We therefore need another venue."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Why the shop moved",
+      "instructions": "Make one sentence from all the tiles. Begin with “The shop moved” and end with “in the old street”.",
+      "prompt_text": "of customers / a lack / The shop moved / due to / in the old street",
+      "accepted_answers": [
+        "The shop moved due to a lack of customers in the old street."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A delay on the railway",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “because”, “because of” or “consequently”, using each once and changing nothing else.",
+      "prompt_text": "Trains stopped (…) fallen trees. Crews could not start work at once (…) the wind was still dangerous. (…), some passengers spent the night at the station.",
+      "accepted_answers": [
+        "Trains stopped because of fallen trees. Crews could not start work at once because the wind was still dangerous. Consequently, some passengers spent the night at the station.",
+        "Trains stopped because of fallen trees. Crews couldn’t start work at once because the wind was still dangerous. Consequently, some passengers spent the night at the station."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A report on a school garden",
+      "instructions": "Three linkers are wrong. Rewrite the whole passage, replacing the first with “because of”, removing the second completely, and replacing the third with “so”. Decide which words they are.",
+      "prompt_text": "The tomatoes failed because the late frost. Although the beans were covered, but some of them died. The soil is poor, as a result we will add compost.",
+      "accepted_answers": [
+        "The tomatoes failed because of the late frost. Although the beans were covered, some of them died. The soil is poor, so we will add compost.",
+        "The tomatoes failed because of the late frost. Although the beans were covered, some of them died. The soil is poor, so we’ll add compost."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.cause-result-linkers"
+    }
+  ]
+}

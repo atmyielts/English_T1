@@ -70,20 +70,20 @@
           "prompt": "What is not available today?",
           "options": [
             "The soup",
-            "The chicken sandwich",
-            "The chocolate cake"
+            "The chocolate cake",
+            "The chicken sandwich"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "The waiter says \"we have no chicken sandwiches today\"."
         },
         {
           "prompt": "What does the waiter say he can do?",
           "options": [
-            "Bring the food to your table",
             "Give you a new menu",
+            "Bring the food to your table",
             "Make a sandwich later"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "He says \"I can bring your food to your table.\""
         }
       ],

@@ -1,0 +1,183 @@
+{
+  "item": {
+    "title": "Punctuation that changes the meaning",
+    "explanation_text": "Some punctuation is a matter of taste. The marks in this unit change what a sentence says.\n\nA pair of commas around a relative clause makes it extra information about the whole group. “The passengers, who had tickets, were let in” says that all of them had tickets. Without commas, the clause selects: only those with tickets were let in. The same happens with names: “my brother, Timur,” suggests one brother, while “my brother Timur” leaves open the possibility of others.\n\nAfter an opening however, a comma makes the word mean “but”. Without it, however means “no matter how”: “However you fold the map, it never fits the pocket.” A comma can also decide what a because-clause explains: “She didn’t leave because of the noise” may mean that she left for another reason, or did not leave at all. If the comma does not settle it, rewrite.\n\nA colon announces: what follows explains or lists what came before. A semicolon balances two complete sentences that belong together.\n\nHyphens show which words form a unit. “Twenty four-hour shifts” are twenty shifts of four hours; “twenty-four-hour shifts” last a whole day. The apostrophe shows how many owners there are: “the driver’s room” has one, “the drivers’ room” several. In “I thank my parents, Olim and Zuhra”, the reader may take the two names as the parents’ names; adding and before the names or changing the order removes the doubt.",
+    "contrast_text": "“The tourists who were late missed the boat” implies that others were on time. “The tourists, who were late, missed the boat” says that the whole party was late and missed it. The words are the same; only the commas differ.",
+    "common_error_pattern": "In Russian, commas go around relative clauses whatever they mean, so Russian speakers add them automatically: “The people, who live upstairs, are noisy.” In English this suggests that all people live upstairs. Decide first whether the clause identifies or only adds.",
+    "tags": [
+      "c2",
+      "punctuation",
+      "commas",
+      "apostrophes"
+    ],
+    "examples": [
+      {
+        "bad": "The students’ name is on the back of the photograph. (There is one student.)",
+        "good": "The student’s name is on the back of the photograph."
+      },
+      {
+        "bad": "My parent’s flat is on the fifth floor. They bought it in June.",
+        "good": "My parents’ flat is on the fifth floor. They bought it in June."
+      },
+      {
+        "bad": "Drivers, who fall asleep at the wheel, cause accidents. (The writer means some drivers.)",
+        "good": "Drivers who fall asleep at the wheel cause accidents. (No commas: the clause selects some drivers.)"
+      },
+      {
+        "bad": "It’s lid is cracked, so the jar leaks.",
+        "good": "Its lid is cracked, so the jar leaks."
+      }
+    ],
+    "slug": "c2-punctuation-that-changes-meaning",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 470,
+    "focus_area": "punctuation-and-meaning"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "The late guests",
+      "instructions": "Read the sentence in quotation marks and complete the statement about it with “all” or “some”.",
+      "prompt_text": "“The guests, who had come by train, asked for tea.” According to this sentence, ___ of the guests had come by train.",
+      "accepted_answers": [
+        "all"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Windfall apples",
+      "instructions": "Read the sentence in quotation marks and complete the statement about it with “all” or “only some”.",
+      "prompt_text": "“The apples that had fallen in the storm were given to the pigs.” According to this sentence, ___ of the apples were given to the pigs.",
+      "accepted_answers": [
+        "only some"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "fill",
+      "title": "How long is a shift?",
+      "instructions": "Read the sentence in quotation marks and complete the statement with a number written as a word.",
+      "prompt_text": "“Last month the guard worked twenty four-hour shifts.” Each of his shifts lasted ___ hours.",
+      "accepted_answers": [
+        "four"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "fill",
+      "title": "However without a comma",
+      "instructions": "Read the sentence in quotation marks. Complete the statement with “but” or “no matter how”.",
+      "prompt_text": "“However carefully you pack this vase, it will arrive in pieces.” Here “however” means ___.",
+      "accepted_answers": [
+        "no matter how"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Which mark?",
+      "instructions": "Choose “colon” or “semicolon” for the place marked with [ ].",
+      "prompt_text": "“The box contained one thing [ ] a key without a label.” The mark needed here is a ___.",
+      "accepted_answers": [
+        "colon"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Which mark? (2)",
+      "instructions": "Choose “comma” or “semicolon” for the place marked with [ ].",
+      "prompt_text": "“The north wall was finished in May [ ] the south wall was never begun.” The mark needed here is a ___.",
+      "accepted_answers": [
+        "semicolon"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "More than one owner",
+      "instructions": "The flat belongs to two sisters. Correct the apostrophe.",
+      "prompt_text": "My sister’s flat has a balcony that both of them love.",
+      "accepted_answers": [
+        "My sisters’ flat has a balcony that both of them love."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A small word on a label",
+      "instructions": "One apostrophe is wrong. Correct that word and keep the others.",
+      "prompt_text": "The museum has reopened it’s oldest gallery.",
+      "accepted_answers": [
+        "The museum has reopened its oldest gallery."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Say it without commas",
+      "instructions": "The commas in the sentence make the clause true of the whole team. Express the same meaning in two sentences. Begin the first with “All the climbers” and the second with “They”.",
+      "prompt_text": "The climbers, who were exhausted, slept until noon.",
+      "accepted_answers": [
+        "All the climbers were exhausted. They slept until noon."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Not my parents’ names",
+      "instructions": "The writer wants to thank four people, but the sentence can suggest that her parents are called Olim and Zuhra. Remove the doubt by naming Olim first, then Zuhra, then her parents. Use “and” once.",
+      "prompt_text": "I would like to thank my parents, Olim and Zuhra.",
+      "accepted_answers": [
+        "I would like to thank Olim, Zuhra and my parents.",
+        "I’d like to thank Olim, Zuhra and my parents."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "However with a comma",
+      "instructions": "Make a sentence in which “however” means “but”. Use all the tiles and look at the commas.",
+      "prompt_text": "she / However, / never / a reply / received",
+      "accepted_answers": [
+        "However, she never received a reply."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A sign with two meanings",
+      "instructions": "The sentence can be understood in two ways. The truth is that she did resign, and that the reason was a better offer and not the salary. Rewrite it as two sentences. Begin the first with “She resigned, but not because” and the second with “She had received”. End the second with “a better offer”.",
+      "prompt_text": "She didn’t resign because the salary was low.",
+      "accepted_answers": [
+        "She resigned, but not because the salary was low. She had received a better offer."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Notes from a building site",
+      "instructions": "Rewrite the whole passage. Use the facts in brackets to choose the correct form of each possessive, then leave out the brackets.",
+      "prompt_text": "The workers room is being painted (there are nine workers). The engineers helmet is on the table (there is one engineer). Nobody has found (it) key (the key of the room).",
+      "accepted_answers": [
+        "The workers’ room is being painted. The engineer’s helmet is on the table. Nobody has found its key."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.punctuation-and-meaning"
+    }
+  ]
+}

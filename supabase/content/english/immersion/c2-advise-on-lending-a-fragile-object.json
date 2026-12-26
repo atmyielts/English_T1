@@ -8,77 +8,138 @@
     "objective_text": "Give a reasoned recommendation that protects the original and preserves the partnership.",
     "target_vocabulary": [
       "facsimile",
-      "loan condition",
-      "exposure",
-      "luminosity",
-      "conservation"
+      "allowance",
+      "brittle",
+      "irreversible",
+      "conservator",
+      "drawback"
     ],
     "success_conditions": [
-      "Give a reasoned recommendation that protects the original and preserves the partnership."
+      "Name the problem with the light",
+      "Offer a replacement",
+      "Show how it serves the pupils",
+      "Admit what is lost",
+      "Accept that the time would be right"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "CONSERVATION NOTE\nThe original paper can tolerate at most two weeks of display under low light before reaching its exposure allowance for the year. The partner's loan request covers six weeks. Its cases cannot guarantee the specified light limit. A colour facsimile is available now, and conservators can provide a short filmed inspection of the original. The partner wants students to compare pencil marks with later printed changes, a purpose a high-resolution scan can partly serve.",
-      "estimated_minutes": 4,
+      "title": "Read the conservation note and the request",
+      "instructions": "The people asking are friendly, the cause is good, and the paper can’t be replaced. Read the note and find out which of their needs really depends on the original.",
+      "prompt_text": "CONSERVATION NOTE: MAP PROOF, 1934\n\nThe object is a proof sheet of a city map on thin paper, tinted by hand, with the surveyor’s corrections in pencil. The pencil itself is not at risk, since graphite does not fade. The tints do, and the paper turns yellow and brittle. Damage of this kind adds up over the years and cannot be reversed. For that reason the sheet has a yearly allowance: two weeks on display, at no more than 50 lux. Once that is used, it goes back into its box until January.\n\nTHE REQUEST\nOur partner, a regional museum, would like to have the sheet for six weeks, for an exhibition about how maps are corrected. The letter is generous and well argued, and school groups have already been booked. What the curator wants pupils to do is compare the pencil marks with the printed edition of 1936 and find out which corrections were accepted, which were ignored and which were misread by the printer.\n\nWHAT WE ASKED AND WHAT WE LEARNED\nWe asked about the cases. They are new, locked and dust-proof. They also stand opposite a row of south-facing windows, and the museum has no means of measuring the light inside them. The curator offered to “draw the blinds when it’s sunny”. Nobody doubts his good will, but a promise to draw the blinds is not a light level.\n\nWHAT WE COULD OFFER\nWe own a full-size colour facsimile, which is free until the autumn. We can supply a scan that shows the pressure of the pencil better than the naked eye does. One of our conservators would also film a ten-minute inspection of the original, including the back of the sheet, which no visitor would ever see in a case.\n\nThere are losses. A facsimile does not have the slight dents that the pencil left, and people look differently at a thing when they know it is the thing itself. The partner will feel this, and we should say so before he does.",
+      "estimated_minutes": 7,
       "questions": [
         {
-          "prompt": "Why would a two-week loan still fail the condition?",
+          "prompt": "Why would a loan of only two weeks still break the conditions?",
           "options": [
-            "The cases cannot guarantee the required lighting level",
-            "All loans must last at least six weeks",
-            "The colour facsimile is unavailable for two weeks"
-          ],
-          "answer_index": 0,
-          "explanation": "Duration and lighting are separate requirements. The partner cannot meet the lighting requirement even with a shorter loan."
-        },
-        {
-          "prompt": "Which goal can the replacement most directly support?",
-          "options": [
-            "Letting visitors handle the fragile original",
-            "Showing only a list of owners",
-            "Letting students compare marks with later printed changes"
+            "The cases would not keep out enough dust",
+            "The sheet has used up this year’s allowance",
+            "The light in the cases cannot be checked"
           ],
           "answer_index": 2,
-          "explanation": "The conservation note identifies a high-resolution scan as useful for the comparison."
+          "explanation": "Time and light are separate conditions. The cases stand opposite windows and the museum cannot measure the light in them."
+        },
+        {
+          "prompt": "Which purpose would the scan serve at least as well as the original?",
+          "options": [
+            "Comparing the corrections with the printed map",
+            "Giving visitors the sense of seeing the real thing",
+            "Letting pupils feel how old paper behaves"
+          ],
+          "answer_index": 0,
+          "explanation": "The scan shows the pencil more clearly than the naked eye does, so it suits the comparison the curator has in mind."
+        },
+        {
+          "prompt": "What is meant by “a promise to draw the blinds is not a light level”?",
+          "options": [
+            "The curator has hidden something",
+            "Good intentions cannot replace a measurement",
+            "With the blinds drawn, the cases would be too dark"
+          ],
+          "answer_index": 1,
+          "explanation": "The writer trusts the curator but needs a figure, no more than 50 lux, that somebody can check."
+        },
+        {
+          "prompt": "How does the writer want to handle the drawbacks of a copy?",
+          "options": [
+            "By admitting them at the start",
+            "By making the film longer",
+            "By waiting until the partner asks"
+          ],
+          "answer_index": 0,
+          "explanation": "“The partner will feel this, and we should say so before he does.”"
         }
       ]
     },
     {
       "kind": "reply",
       "title": "Write a partnership recommendation",
-      "prompt_text": "Director: Send me a recommendation we can share with the lending partner.",
-      "instructions": "Explain the dual condition, propose an educational alternative, and acknowledge its limits.",
-      "goal": "Offer a viable alternative without obscuring the trade-off.",
+      "prompt_text": "Director: Please draft the recommendation so that I can forward it to the partner museum.",
+      "instructions": "Explain why neither six weeks nor a shorter loan is possible. Propose a replacement, show how it serves the exhibition, and be open about what it cannot do.",
+      "goal": "The partner understands the refusal, sees a useful alternative and is told honestly what will be lost.",
       "estimated_minutes": 5,
       "min_words": 58,
       "model_answer": "I recommend offering the facsimile and high-resolution scan, accompanied by the filmed inspection. Even a two-week loan would require the light limit to be guaranteed, which the cases cannot do. Students can compare the pencil marks with later printed changes using the scan. The substitute cannot convey the texture of the original, so the film should explain that difference explicitly.",
       "points": [
         {
-          "label": "Identify the lighting constraint",
+          "label": "Name the problem with the light",
           "any": [
-            "light limit",
-            "lighting",
-            "low light"
+            "light*",
+            "lux",
+            "window*",
+            "bright*",
+            "sun*"
           ]
         },
         {
-          "label": "Offer a facsimile or scan",
+          "label": "Offer a replacement",
           "any": [
             "facsimile",
-            "scan"
+            "scan",
+            "copy",
+            "reproduction",
+            "replica",
+            "film",
+            "digital*"
           ]
         },
         {
-          "label": "Address the study goal and a limit",
+          "label": "Show how it serves the pupils",
           "any": [
-            "pencil",
-            "marks",
+            "pupils",
+            "students",
+            "schoolchildren",
+            "school groups",
+            "compare",
+            "comparison",
+            "comparing",
+            "printed edition",
+            "1936",
+            "corrections"
+          ]
+        },
+        {
+          "label": "Admit what is lost",
+          "any": [
+            "dent*",
             "texture",
-            "physical"
+            "original itself",
+            "real thing",
+            "the real",
+            "cannot replace",
+            "can't replace",
+            "not the same",
+            "authentic*",
+            "loss",
+            "lost",
+            "lose",
+            "lack*",
+            "does not have",
+            "doesn't have",
+            "physical",
+            "however good",
+            "can not replace"
           ]
         }
       ]
@@ -87,33 +148,56 @@
       "kind": "speak",
       "title": "Answer a proposed compromise",
       "prompt_text": "Partner: What if we simply display it for two weeks?",
-      "instructions": "Explain why shortening alone is insufficient and suggest an alternative that teaches the intended skill.",
-      "goal": "Keep the conversation constructive while preserving the lending condition.",
+      "instructions": "Accept what is right in this idea, explain why it is not enough, and suggest something that would let the pupils do what they came for.",
+      "goal": "The partner sees that time was only half of the problem and still wants to work with you.",
       "estimated_minutes": 3,
       "min_words": 26,
       "model_answer": "Two weeks would meet the duration limit, but the lighting requirement would still apply. Could we provide a high-resolution scan so students can compare the pencil marks, together with a short conservator-led film?",
       "points": [
         {
-          "label": "Reject duration alone",
+          "label": "Accept that the time would be right",
           "any": [
             "duration",
-            "two weeks",
-            "shorter"
+            "time limit",
+            "solve*",
+            "half",
+            "length",
+            "time",
+            "fourteen days",
+            "long enough",
+            "short enough",
+            "fit*",
+            "meet*",
+            "first condition",
+            "one condition",
+            "fair suggestion",
+            "our limit"
           ]
         },
         {
-          "label": "Explain the separate light limit",
+          "label": "Explain that the light is a separate problem",
           "any": [
-            "light",
-            "lighting"
+            "light*",
+            "lux",
+            "window*",
+            "bright*",
+            "sun*",
+            "measure*"
           ]
         },
         {
-          "label": "Offer a way to compare marks",
+          "label": "Offer another way",
           "any": [
             "facsimile",
             "scan",
-            "video"
+            "copy",
+            "reproduction",
+            "film",
+            "video",
+            "visit us",
+            "come here",
+            "bring your",
+            "replica"
           ]
         }
       ]

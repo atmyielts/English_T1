@@ -1,0 +1,105 @@
+{
+  "slug": "band-scores-improvement-map",
+  "checked_on": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+      "title": "IELTS: scoring in detail",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf",
+      "title": "IELTS: Writing band descriptors",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-speaking-band-descriptors.pdf",
+      "title": "IELTS: Speaking band descriptors",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake",
+      "title": "IELTS: One Skill Retake",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/your-results/getting-and-sharing-your-results",
+      "title": "IELTS: getting and sharing your results",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "answer_key": "BCBABCCABA",
+  "corrections": [],
+  "retire": [],
+  "sections": [
+    {
+      "block_type": "rich_text",
+      "heading": "What the numbers mean outside IELTS",
+      "content": {
+        "markdown": "Employers and language schools often talk in CEFR levels: B1, B2, C1. IELTS publishes a comparison, and the borders are approximate.\n\n| IELTS band | Name IELTS gives the level | Rough CEFR level | What a person at this level can often do |\n|---|---|---|---|\n| 4 | Limited user | B1 begins | Handle familiar situations, with frequent breakdowns outside them |\n| 5 | Modest user | B1 to B2 | Get the general meaning most of the time and deal with their own field |\n| 6 | Competent user | B2 | Follow fairly complex language, especially on known subjects |\n| 7 | Good user | C1 | Follow detailed reasoning, with some errors and misunderstandings |\n| 8 | Very good user | C1 | Argue a complicated point, with only occasional slips |\n| 9 | Expert user | C2 | Use the language with full control |\n\nDo not use this table to convert a certificate. An organisation that asks for IELTS 6.5 wants to see 6.5 on an IELTS form. One that asks for B2 will have its own list of accepted tests and scores."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Worked example: from raw marks to a decision",
+      "content": {
+        "markdown": "Gulnora needs 6.5 overall with nothing below 6.0. She takes a practice test at home.\n\n**Step 1. Count.** Listening: 27 correct. Academic Reading: 24 correct.\n\n**Step 2. Turn marks into bands.** IELTS publishes average marks for a few bands, and the exact number shifts a little between tests. About 23 correct is Band 6 in both papers, and about 30 is Band 7. Her 27 sits between the two, so 6.5 is a fair estimate for Listening. Her 24 is close to 23, so 6.0 for Reading.\n\n**Step 3. Add a teacher's estimate** for the other two: Writing 5.5, Speaking 6.5.\n\n**Step 4. Work out the overall band.**\n\n6.5 + 6.0 + 5.5 + 6.5 = 24.5. Divided by four, that is 6.125, which goes to **6.0**.\n\n**Step 5. Ask what would change the result.**\n\n| If only this improves | New total | Average | Overall | Is anything below 6.0? |\n|---|---:|---:|---:|---|\n| Listening to 7.0 | 25.0 | 6.25 | 6.5 | Yes, Writing |\n| Reading to 6.5 | 25.0 | 6.25 | 6.5 | Yes, Writing |\n| Writing to 6.0 | 25.0 | 6.25 | 6.5 | No |\n\nAny half band in any skill lifts her overall score to 6.5. Only one of them also meets the second condition. Her study time belongs to Writing, even though more Listening practice would be pleasanter and would give the same overall number.",
+        "exercise": {
+          "prompt": "Anvar has Listening 7.0, Reading 6.5, Writing 6.0 and Speaking 6.0. He needs 7.0 overall with nothing below 6.0.\n\n1. What is his overall band now?\n2. What total do the four skills have to reach?\n3. Can he do it by improving one skill by half a band?",
+          "answer": "**1. 6.5.** The total is 25.5, and 25.5 ÷ 4 = 6.375. The nearest half band is 6.5.\n\n**2. 27.0.** 27 ÷ 4 = 6.75, which goes up to 7.0. With 26.5 the average is 6.625, and the nearest half band is 6.5.\n\n**3. No.** He needs 1.5 more in the total, which is three half bands. For instance, Listening 7.5, Writing 6.5 and Speaking 6.5 with Reading unchanged: 7.5 + 6.5 + 6.5 + 6.5 = 27.0. It is better to know this before choosing a test date than after paying for one."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "How one paragraph moves up",
+      "content": {
+        "markdown": "Descriptors are easier to understand when you see them at work. The question is *Should cities close their centres to cars?* These are one learner's three drafts of the same idea. We are not giving them bands, because a band belongs to a whole script judged on four criteria. The changes are the kind that descriptors describe.\n\n**Draft 1**\n\n> Closing centre for cars is good because air is more clean. Also people can walk. In my city is many cars and it is bad for health. So government should close it.\n\nThe position is clear. There are three reasons in four sentences and none goes anywhere, and there is a mistake in most sentences. Descriptors at the lower levels speak of ideas that are \"limited\" and errors that are frequent.\n\n**Draft 2**\n\n> Closing the centre to cars makes the air cleaner, which is important for people's health. For example, in my city there are many cars, so people who live near the main road often have health problems. Therefore the government should close the centre.\n\nThe mistakes have gone and the sentences are connected. The idea has not moved much further, since *important for health* appears twice in different clothes. A reader could still ask how closing the centre helps people beside a main road somewhere else.\n\n**Draft 3**\n\n> Closing the centre to cars would improve the air where most people actually breathe it: outside schools, at bus stops and on shopping streets. A parent who waits ten minutes at a school gate every afternoon now stands beside a line of running engines. If those cars had to stop at the edge of the centre, she would still meet her child, but in cleaner and quieter air.\n\nThere is one idea, and the reader can see who benefits, where and how. Sentence lengths vary and the words are exact: *running engines*, *the edge of the centre*. None of them is rare.\n\n**What to take from this.** From draft 1 to draft 2 the work was mostly grammar. From draft 2 to draft 3 it was thinking. People who repeat grammar exercises at the second stage are often puzzled that their essays do not change."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Why a good practice score may not repeat",
+      "content": {
+        "markdown": "A score is a measurement, and every measurement moves a little. Before you celebrate or give up, look for the usual causes.\n\n- **The paper was easier or harder than usual.** That is why IELTS adjusts the marks needed for each version. A home conversion table cannot.\n- **You had seen the text before.** Old practice tests repeat across books and websites.\n- **You paused.** One break to answer the phone turns a timed test into a comfortable one.\n- **You marked yourself kindly.** *I knew that one really* is not a mark.\n- **One lucky topic.** A nurse reading about hospitals will do better than the same nurse reading about glaciers.\n\nUse the average of your last three full tests. If they are 28, 24 and 29, plan with 27 and not with 29. When the lowest of three is good enough for your target, you are ready in a way that one high score cannot show."
+      }
+    },
+    {
+      "block_type": "checklist",
+      "heading": "Your one-page score plan",
+      "content": {
+        "items": [
+          "The requirement is copied word for word, including the minimum for each skill.",
+          "My latest scores are next to it, with a date and a note on how each one was measured.",
+          "I have added up the total I need for the overall band.",
+          "I have marked every skill that is below its own minimum.",
+          "I have named one skill that gets most of my time this month.",
+          "I have written what keeps the other three from slipping, such as one test a week.",
+          "My practice bands are the average of three tests and not my best day."
+        ]
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 1 to 5",
+      "content": {
+        "markdown": "Choose one answer for each question before you open the worked answers. The explanations matter more than the score, so read them for the ones you got right as well.",
+        "exercise": {
+          "prompt": "**1.** Four skills: 7.0, 6.5, 6.0, 6.5. What is the overall band?\n\n- **A** 6.0\n- **B** 6.5\n- **C** 7.0\n\n**2.** Four skills: 7.5, 7.0, 6.0, 6.5. What is the overall band?\n\n- **A** 6.5\n- **B** 6.75\n- **C** 7.0\n\n**3.** Four skills: 6.0, 6.0, 5.5, 6.5. How far is this from 6.5 overall?\n\n- **A** One more half band in any skill\n- **B** Two more half bands in total\n- **C** Three more half bands in total\n\n**4.** Asked for 7.0 overall and 6.5 in each skill, Dilshod has 8.0, 8.0, 6.0 and 7.0. What should he do?\n\n- **A** Work on the skill at 6.0\n- **B** Nothing, since his overall band is 7.5\n- **C** Raise the 7.0 to 7.5\n\n**5.** In two practice tests a learner gets 30 correct in Academic Reading and 30 in Listening. What is the best estimate?\n\n- **A** About Band 6 in both\n- **B** About Band 7 in both\n- **C** About Band 7 in Reading and Band 6 in Listening",
+          "answer": "**1. B.** The total is 26.0 and the average is exactly 6.5.\n\n**2. C.** The total is 27.0 and the average is 6.75. An average that ends in .75 goes up to the next whole band. Results are never reported as quarter bands.\n\n**3. B.** The total is 24.0. An average of 6.25 needs 25.0, so one full band is missing, which is two halves. They can come from one skill or from two.\n\n**4. A.** His average is 7.25 and the overall band 7.5, well above the line. The skill at 6.0 fails its own condition, and no other score can make up for it.\n\n**5. B.** IELTS gives 30 as the average mark for Band 7 in both papers. It is General Training Reading that needs more correct answers for the same band."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 6 to 10",
+      "content": {
+        "markdown": "Finish the set without looking back at the first five. If you miss two on the same point, reread that part of the guide before you move on.",
+        "exercise": {
+          "prompt": "**6.** An essay has accurate grammar and good words, but it answers a slightly different question. Which criterion suffers first?\n\n- **A** Lexical Resource\n- **B** Coherence and Cohesion\n- **C** Task Response\n\n**7.** Two learners both have 6.5 overall. One has 6.5 in everything. The other has 8.0, 7.0, 5.5 and 5.5. Which statement is true?\n\n- **A** They will meet exactly the same requirements\n- **B** The second has a lower average\n- **C** The second will fail wherever 6.0 is needed in each skill\n\n**8.** Shirin's last three Listening tests gave 31, 25 and 28 correct. Which number should she plan with?\n\n- **A** 28\n- **B** 31\n- **C** 25\n\n**9.** Someone says, \"The descriptors mention error-free sentences at Band 7, so one mistake means Band 6.\" What is wrong with this?\n\n- **A** Mistakes are not counted at any level\n- **B** They describe how often sentences are free of errors\n- **C** The descriptors are only for Speaking\n\n**10.** You have six weeks. Writing is 6.0 and must be 6.5. Listening is 7.5 and must be 6.5. What is a sensible split of time?\n\n- **A** Most of the time on Writing, one Listening test a week\n- **B** Equal time, to be fair to both skills\n- **C** All of the time on Writing and nothing else",
+          "answer": "**6. C.** Task Response asks whether the essay deals with the question that was set. Accurate language is rewarded under other criteria and cannot fill the gap.\n\n**7. C.** Both averages are 6.5: the second total is 26.0. The difference appears only when a requirement mentions separate skills, and most do.\n\n**8. A.** The average is 28. The best day may have been an easy paper, and the worst may have been a bad evening.\n\n**9. B.** At Band 7 such sentences are frequent, which leaves room for some that are not. Grammar is also only one of four criteria.\n\n**10. A.** Listening is a full band above its line, so it needs only enough practice to keep it there. Dropping it completely for six weeks is a risk you do not have to take."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "item": {
+    "slug": "b2-forty-two-characters-a-line",
+    "title": "Forty-Two Characters a Line",
+    "level": "B2",
+    "summary": "A subtitler explains what he cuts, what he keeps and why his mother’s silence is good news.",
+    "content_markdown": "*Marek Dolan writes subtitles for films and television series. We asked him how he decides what the audience never gets to read. (Marek is an invented person; the rules he works by are real.)*\n\n**You have two lines at the bottom of a screen. How much can you say in them?**\n\nFor most of my clients, about forty-two letters and spaces in each. And the words have to be gone before the next person speaks. Actors talk faster than people can read, so I begin every job knowing that a good part of the script will not survive.\n\n**What goes first?**\n\nNames. If two people are alone in a kitchen, they say each other’s names all the time, and nobody watching needs it. Then the little words, “well”, “look”, “you know”. The viewer can hear the voice and see the face. I am not translating the script, really. I am translating the part of the scene that you can’t get without me.\n\n**But surely something is lost.**\n\nOf course. I once worked on a series with a grandfather who insulted everyone in long, beautiful sentences. In my subtitles he was simply rude. So I chose one of his sentences in each episode, gave it the full two lines and let people read fast. A colleague told me it was a mistake, because while they were reading they missed his expression. She was right about that. I would still do it.\n\n**What about jokes?**\n\nPeople think the difficulty with a joke is the words. Often it’s the clock. A joke has an address. It has to arrive when the actor’s face changes, not before. If my line comes up a second early, the audience laughs before he has finished, and he looks slow. I have ruined a very good actor’s best moment like that. Now I prefer a weaker joke that comes on time to a clever one that doesn’t.\n\n**Do you use translation software?**\n\nOn about half of my jobs I start from a machine’s version. It is good at sentences. It is not so good at knowing who is in the room. Last month a woman in a film closed a door and said “Fine.” The program chose a word that means everything is all right. She had just ended a friendship of twenty years.\n\n**So you are not worried about losing your job to it?**\n\nI’m worried about something duller. It isn’t the mistake; I make mistakes too. But I now get a quarter of the time I used to have for the same film, because on paper I am only checking. After four hours of checking, you start to agree with the machine. “Fine” begins to look fine.\n\n**How do you know when you’ve done a good job?**\n\nMy mother watches everything I work on. She is seventy-one, and she rings me afterwards to talk about the characters, who is a liar, who should leave whom. She has never once mentioned the subtitles. For the first few years I was a little hurt by that.",
+    "category": "Work",
+    "theme": "the work of a subtitler",
+    "tone": "lavender",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "interview",
+      "word_count": 508
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What guides Marek when he decides what to leave out?",
+        "options": [
+          "How often a word has already been used in the film",
+          "What viewers can already hear or see for themselves",
+          "Which words the software has found hard to translate",
+          "What the actors themselves consider to be important"
+        ],
+        "answer_index": 1,
+        "explanation": "He removes names and little words because the viewer can hear the voice and see the face. He translates only what viewers cannot get without him."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "How does Marek feel about his treatment of the grandfather’s sentences?",
+        "options": [
+          "He regrets it now that a colleague has explained the problem.",
+          "He believes his colleague had not watched the scene with care.",
+          "He thinks the full sentences should have been used every time.",
+          "He accepts that it had a cost but would make the same choice."
+        ],
+        "answer_index": 3,
+        "explanation": "He says his colleague “was right about that” and adds, “I would still do it.”"
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does Marek mean when he says that “a joke has an address”?",
+        "options": [
+          "It is written with one kind of viewer in mind.",
+          "It belongs to the country where it was first told.",
+          "It has to appear at one exact moment.",
+          "It should be given to the right character."
+        ],
+        "answer_index": 2,
+        "explanation": "He goes on to say that it has to arrive when the actor’s face changes, and that a second too early spoils it."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What does the example of the woman at the door show?",
+        "options": [
+          "The software does not understand the situation.",
+          "The software often chooses words that are too long.",
+          "The actress had spoken the word in an unclear way.",
+          "The film had been translated in too much of a hurry."
+        ],
+        "answer_index": 0,
+        "explanation": "“Fine” was translated as if all were well, although she had just ended a friendship. Marek says the program does not know “who is in the room”."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What worries Marek most about the use of software?",
+        "options": [
+          "It will soon write better jokes than any human translator.",
+          "He is given so little time that he may stop noticing errors.",
+          "It makes mistakes of a kind that people would never make.",
+          "His clients trust it more than they trust his own opinion."
+        ],
+        "answer_index": 1,
+        "explanation": "He now has a quarter of the time, and after hours of checking “you start to agree with the machine”."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the last answer suggest about his mother’s silence?",
+        "options": [
+          "She does not know that he has worked on the programmes.",
+          "She is unwilling to tell him that she dislikes his work.",
+          "She is more interested in the actors than in the story.",
+          "It shows that the subtitles did not get in her way."
+        ],
+        "answer_index": 3,
+        "explanation": "She talks only about the characters, so she has followed the story without noticing the subtitles. That was his aim, even if it once hurt him a little."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Marek uses a machine’s version as his starting point on every job.",
+        "answer": "false",
+        "explanation": "He does so “on about half” of his jobs."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Marek’s mother understands the original language of the programmes.",
+        "answer": "not_given",
+        "explanation": "We learn that she watches them and discusses the characters, but not which languages she speaks."
+      }
+    ]
+  },
+  "children": []
+}

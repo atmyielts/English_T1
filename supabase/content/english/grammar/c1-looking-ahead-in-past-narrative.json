@@ -1,0 +1,187 @@
+{
+  "item": {
+    "title": "Was to become, would later: looking ahead in a story of the past",
+    "explanation_text": "Biographies and histories often jump ahead of the moment they are describing. The writer knows what happened next, and the grammar can show it.\n\nWas/were to + verb announces a later event that really took place, often one of some importance: “In 1912 she met the man who was to publish all her books.” The tone is literary, and there is a suggestion of destiny. Would + verb is more neutral and usually comes with a time word: “He would later describe the trip as a mistake.” Would go on to + verb presents the event as a further step in a career or a story: “She would go on to win four medals.”\n\nFor a plan that did not happen, use was/were to have + past participle: “The palace was to have had two towers, but only one was built.” The simple form was to + verb leaves this open, so the reader may need a but-clause.\n\nLittle did … know introduces something that the people in the story could not see, and it needs question word order: “Little did he know that the letter was already in his pocket.” On the point of and on the verge of + -ing show that something nearly happened or was about to begin: “She was on the point of leaving when the phone rang.” In everyday conversation, plain past forms or ended up + -ing usually sound more natural.",
+    "contrast_text": "“They married in 1950 and were to spend forty years in the same house” looks ahead to a fact. “They were to have married in 1950, but the war delayed the wedding” reports a failed plan. “They were going to marry in 1950” states an intention and sounds conversational.",
+    "common_error_pattern": "Russian ему предстояло and Uzbek nasib qilgan edi express the same foresight with separate words, so learners write “He will become famous later” inside a past story. Keep the past viewpoint: he would later become famous. After little did, use the base verb: “Little did he know”, not knew.",
+    "tags": [
+      "c1",
+      "future-in-the-past",
+      "biography",
+      "narrative"
+    ],
+    "examples": [
+      {
+        "bad": "At school he met a boy who will become his business partner.",
+        "good": "At school he met a boy who would become his business partner."
+      },
+      {
+        "bad": "Little she knew that the train had already gone.",
+        "good": "Little did she know that the train had already gone."
+      },
+      {
+        "bad": "The club was to have elect a new leader in May, but nobody stood.",
+        "good": "The club was to have elected a new leader in May, but nobody stood."
+      },
+      {
+        "bad": "He was on the point to give up when he saw a light.",
+        "good": "He was on the point of giving up when he saw a light."
+      }
+    ],
+    "slug": "c1-looking-ahead-in-past-narrative",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 520,
+    "focus_area": "narrative-future-in-past"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A classmate with a future",
+      "instructions": "Complete the sentence with one word. The event really happened, but years after that lesson.",
+      "prompt_text": "In the front row sat a quiet girl who ___ later design the national stadium.",
+      "accepted_answers": [
+        "would"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A tower never built",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets. The plan failed.",
+      "prompt_text": "The mosque was to have ___ a second minaret, but the money ran out. (have)",
+      "accepted_answers": [
+        "had"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "What nobody could see",
+      "instructions": "Complete the sentence with two words. Use “they”.",
+      "prompt_text": "Little ___ know that the quiet lodger downstairs was a famous chess player. They found out a year later.",
+      "accepted_answers": [
+        "did they"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The next step in a career",
+      "instructions": "Complete the sentence with the correct form of the expression “go on”. Write four words, including the verb in brackets.",
+      "prompt_text": "She began as a cleaner in the theatre and would ___ it for twenty years. (run)",
+      "accepted_answers": [
+        "go on to run"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Nearly gone",
+      "instructions": "Complete the sentence with the correct form of the verb in brackets.",
+      "prompt_text": "The shopkeeper was on the verge of ___ the door when a van pulled up outside. (lock)",
+      "accepted_answers": [
+        "locking"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A biography with the wrong viewpoint",
+      "instructions": "One verb form breaks the past viewpoint. Correct it by changing one word.",
+      "prompt_text": "In Paris the young painter shared a room with a man who will one day buy his work.",
+      "accepted_answers": [
+        "In Paris the young painter shared a room with a man who would one day buy his work."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Word order after little",
+      "instructions": "Correct the word order and the verb form after “Little”. Keep the other words.",
+      "prompt_text": "Little the villagers knew that their well was over two thousand years old.",
+      "accepted_answers": [
+        "Little did the villagers know that their well was over two thousand years old."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A sense of destiny",
+      "instructions": "Join the two sentences with a relative clause that uses a form of “be to” for the later event. Begin with “In 1961 he bought the camera”.",
+      "prompt_text": "In 1961 he bought a camera. The camera made him famous.",
+      "accepted_answers": [
+        "In 1961 he bought the camera that was to make him famous.",
+        "In 1961 he bought the camera which was to make him famous."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A cancelled plan",
+      "instructions": "Rewrite the sentence with “was to have”. Begin with “The ship” and use “but” before “fog”.",
+      "prompt_text": "The plan was for the ship to sail at dawn. Fog kept it in the harbour.",
+      "accepted_answers": [
+        "The ship was to have sailed at dawn, but fog kept it in the harbour."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "One moment before",
+      "instructions": "Rewrite the sentence with “on the point of”. Begin with “The climbers” and keep the clause with “when”.",
+      "prompt_text": "The climbers were about to turn back when the clouds lifted.",
+      "accepted_answers": [
+        "The climbers were on the point of turning back when the clouds lifted."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A hard judgement",
+      "instructions": "Make one sentence from all the tiles. Begin with “He”.",
+      "prompt_text": "later / as / would / He / his worst mistake / describe / the sale",
+      "accepted_answers": [
+        "He would later describe the sale as his worst mistake.",
+        "He would describe the sale later as his worst mistake."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "The life of an inventor",
+      "instructions": "Rewrite the whole passage. Put each verb in brackets into a form with “would” or “was to have”, and change nothing else. The factory was planned but never opened; the other events happened.",
+      "prompt_text": "As a boy he repaired radios for the neighbours. Twenty years later he (sell) his own design to a shipping company. A factory (open) in his home town, but the war stopped the work.",
+      "accepted_answers": [
+        "As a boy he repaired radios for the neighbours. Twenty years later he would sell his own design to a shipping company. A factory was to have opened in his home town, but the war stopped the work.",
+        "As a boy he repaired radios for the neighbours. Twenty years later he’d sell his own design to a shipping company. A factory was to have opened in his home town, but the war stopped the work.",
+        "As a boy he repaired radios for the neighbours. Twenty years later he would sell his own design to a shipping company. A factory was to have been opened in his home town, but the war stopped the work.",
+        "As a boy he repaired radios for the neighbours. Twenty years later he’d sell his own design to a shipping company. A factory was to have been opened in his home town, but the war stopped the work."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From a family history",
+      "instructions": "Rewrite the passage as two sentences. Join the first two with “who was to”, and begin the last with “Little did she know that”.",
+      "prompt_text": "On the ferry my grandmother sat next to a baker. He became her husband. She did not know that he had already seen her twice.",
+      "accepted_answers": [
+        "On the ferry my grandmother sat next to a baker who was to become her husband. Little did she know that he had already seen her twice."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.narrative-future-in-past"
+    }
+  ]
+}

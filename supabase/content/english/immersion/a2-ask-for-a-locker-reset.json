@@ -4,8 +4,8 @@
     "title": "Ask for a locker reset",
     "level": "A2",
     "mission_type": "service",
-    "context_text": "Your backpack is in a gym locker, but the keypad does not open. Read the sign before you go to the desk.",
-    "objective_text": "Give the locker number and follow the reset procedure.",
+    "context_text": "You are at the gym with a friend. You are a guest today, so you don’t have a membership card, only a receipt. Your backpack is in locker 18, but the door does not open.",
+    "objective_text": "Explain the problem at the desk and get your backpack back.",
     "target_vocabulary": [
       "locker",
       "keypad",
@@ -14,32 +14,35 @@
       "reset"
     ],
     "success_conditions": [
-      "Give the locker number and follow the reset procedure."
+      "Say what the problem is",
+      "Say when staff can help",
+      "Give the locker number",
+      "Offer the right document"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "GYM LOCKERS\nFor a locker that won't open, report its number at the front desk. Bring your membership card or today's guest receipt. Staff can reset keys after the swimming lesson ends at 16:20. Please wait at the desk rather than pulling on the locker door. You have a guest receipt and locker 18.",
+      "title": "Read the sign by the lockers",
+      "instructions": "Read the sign. What should you do, and what should you have with you?",
+      "prompt_text": "GYM LOCKERS\nFor a locker that won't open, report its number at the front desk. Bring your membership card or today's guest receipt. Staff can reset the lock after the swimming lesson ends at 16:20. Please wait at the desk rather than pulling on the locker door.",
       "estimated_minutes": 4,
       "questions": [
         {
           "prompt": "Which document can you show?",
           "options": [
             "A bank card",
-            "Today's guest receipt",
-            "A swimming certificate"
+            "A swimming certificate",
+            "Today's guest receipt"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "The receipt is an accepted alternative to a membership card."
         },
         {
           "prompt": "What is the earliest staff can reset the locker?",
           "options": [
             "When the lesson ends at 16:20",
-            "At 16:00",
+            "At 16:00, before the lesson finishes",
             "As soon as you pull the door"
           ],
           "answer_index": 0,
@@ -52,24 +55,37 @@
       "title": "Tell your friend why you're late",
       "prompt_text": "Friend: Are you ready to leave?",
       "instructions": "Say why you are delayed and when someone can help.",
-      "goal": "Explain the delay simply.",
+      "goal": "Your friend understands why you are late and when you can expect help.",
       "estimated_minutes": 5,
       "min_words": 18,
       "model_answer": "My locker won't open, so I'm waiting at the desk. Someone can reset it after 16:20. I'll message you when I have my bag.",
       "points": [
         {
-          "label": "Name the locker difficulty",
+          "label": "Say what the problem is",
           "any": [
             "locker",
-            "keypad"
+            "keypad",
+            "my bag",
+            "my backpack",
+            "key pad"
           ]
         },
         {
-          "label": "Say after 16:20",
+          "label": "Say when staff can help",
           "any": [
-            "16:20",
-            "4:20",
-            "twenty past four"
+            "4 20",
+            "4 20pm",
+            "4 20am",
+            "16 20",
+            "twenty past four",
+            "four twenty",
+            "20 past 4",
+            "20 past four",
+            "after the lesson",
+            "lesson ends",
+            "lesson finishes",
+            "swimming lesson",
+            "swimming class"
           ]
         }
       ]
@@ -79,23 +95,24 @@
       "title": "Ask the desk for help",
       "prompt_text": "Staff member: What seems to be the problem?",
       "instructions": "Give the locker number and offer the correct document.",
-      "goal": "Make an appropriate request.",
+      "goal": "The staff member knows which locker to reset and can see that you may use it.",
       "estimated_minutes": 3,
       "min_words": 13,
       "model_answer": "Could you open locker eighteen, please? My backpack is inside. I have today's guest receipt here.",
       "points": [
         {
-          "label": "Give locker 18",
+          "label": "Give the locker number",
           "any": [
             "18",
             "eighteen"
           ]
         },
         {
-          "label": "Offer the guest receipt",
+          "label": "Offer the right document",
           "any": [
-            "guest receipt",
-            "receipt"
+            "receipt",
+            "guest ticket",
+            "membership card"
           ]
         }
       ]

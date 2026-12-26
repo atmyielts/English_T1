@@ -37,8 +37,8 @@
         "options": [
           "It caused the devices to report different recording times even when exposed to the same burst.",
           "It drowned out the bursts so completely that listening back could not recover their sound.",
-          "It made the device interpret steady tones as separate fish movements.",
-          "It influenced the reference level the software used when deciding whether a burst counted."
+          "It made the software interpret a steady tone as a series of separate fish movements.",
+          "It raised the background level against which the software judged each burst."
         ],
         "answer_index": 3,
         "explanation": "The vibration entered the estimated background level. Some bursts people could hear on playback still fell below the program’s threshold."
@@ -64,7 +64,7 @@
         "prompt": "What does ‘admit’ mean in the last paragraph?",
         "options": [
           "Reluctantly acknowledge the existence of",
-          "Recognise and include under stated conditions",
+          "Recognise under certain conditions",
           "Permit a piece of equipment to approach",
           "Identify the origin of a recorded event"
         ],

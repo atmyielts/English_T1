@@ -36,21 +36,21 @@
         {
           "prompt": "What must students NOT do in study groups?",
           "options": [
-            "Practise speaking together",
             "Share answers to the graded tasks",
-            "Check each other's essays"
+            "Speak English together for practice",
+            "Read and check each other’s essays"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"The weekly graded tasks must be your own work: please don't share answers to these.\""
         },
         {
           "prompt": "What does the tutor ask group organisers to do?",
           "options": [
-            "Post the day and time in the forum",
-            "Send the tutor a list of members",
-            "Keep the group to two people"
+            "Keep the group to two people",
+            "Send the tutor a list of all the members",
+            "Post the day and time in the forum"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "\"Post the day and time in this forum so other students can join.\""
         }
       ],
@@ -62,7 +62,7 @@
     {
       "title": "Listen to your classmates",
       "instructions": "You ask your three classmates when they are free. Listen to their voice messages. Then answer the questions.",
-      "prompt_text": "Maya: Hi! I'm in Berlin, so I'm four hours behind Tashkent. Weekday evenings are fine for me after six, my time.\nKenji: Hello from Seoul! I'm four hours ahead of Tashkent. I go to bed early, so anything after eleven at night, my time, is too late. Weekends are easier.\nOmar: Hi, it's Omar in Cairo. I work on Saturdays, but Sunday is completely free for me.",
+      "prompt_text": "Maya: Hi! I'm in Berlin, so I'm four hours behind Tashkent. On weekdays I’m only free after six in the evening, my time. But on Sundays I’m free from eight in the morning. That’s noon in Tashkent.\nKenji: Hello from Seoul! I'm four hours ahead of Tashkent. I go to bed early, so anything after eleven at night, my time, is too late. Weekends are easier.\nOmar: Hi, it's Omar in Cairo. I work on Saturdays, but Sunday is completely free for me.",
       "estimated_minutes": 4,
       "target_skill_key": "listening.detail",
       "kind": "listen",
@@ -71,32 +71,32 @@
         {
           "prompt": "When can Omar NOT meet?",
           "options": [
-            "On Saturdays",
             "On Sundays",
+            "On Saturdays",
             "In the evenings"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "\"I work on Saturdays, but Sunday is completely free for me.\""
         },
         {
           "prompt": "What is Kenji's problem with late meetings?",
           "options": [
-            "He works at night",
             "He goes to bed early",
+            "He works at night",
             "His internet is slow"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"I go to bed early, so anything after eleven at night, my time, is too late.\""
         },
         {
           "prompt": "Which day seems best for everyone?",
           "options": [
             "Saturday",
-            "Sunday",
-            "Monday"
+            "Monday",
+            "Sunday"
           ],
-          "answer_index": 1,
-          "explanation": "Kenji prefers weekends and Omar works on Saturdays, so Sunday works for all."
+          "answer_index": 2,
+          "explanation": "Kenji prefers weekends, Omar works on Saturdays, and Maya is free on Sundays from eight in the morning, her time."
         }
       ],
       "goal": "",
@@ -106,7 +106,7 @@
     },
     {
       "title": "Write the invitation",
-      "instructions": "Write a message to the three classmates. Suggest a day and time (with a time zone), say what you will do in each session, and suggest a role for each person.",
+      "instructions": "This is what you know. On Sundays Maya (Berlin, four hours behind Tashkent) is free after twelve noon Tashkent time. Kenji (Seoul, four hours ahead) can’t do anything later than seven in the evening Tashkent time, because he goes to bed early. Omar (Cairo) works on Saturdays, but Sundays are fine. Write to all three. Suggest a day and a time with a time zone, say what you will do in each session, and give each person a role.",
       "prompt_text": "Group chat: Exam study group",
       "estimated_minutes": 7,
       "target_skill_key": "writing.task_completion",
@@ -121,7 +121,17 @@
             "sunday",
             "weekend",
             "every week",
-            "weekly"
+            "weekly",
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "once a week",
+            "twice a week",
+            "sundays",
+            "saturdays"
           ]
         },
         {
@@ -135,7 +145,12 @@
             "time zone",
             "pm",
             "am",
-            "o'clock"
+            "o'clock",
+            "noon",
+            "midday",
+            "in tashkent",
+            "for kenji",
+            "for maya"
           ]
         },
         {
@@ -162,7 +177,27 @@
             "in charge",
             "organise",
             "timekeeper",
-            "share the"
+            "share the",
+            "lead",
+            "keep the time",
+            "keep time",
+            "collect*",
+            "post",
+            "write down",
+            "make notes",
+            "take notes",
+            "prepare",
+            "choose",
+            "bring",
+            "send",
+            "invite",
+            "responsible",
+            "each of us",
+            "every one of us",
+            "maya can",
+            "kenji can",
+            "omar can",
+            "will you"
           ]
         }
       ],
@@ -183,13 +218,18 @@
         {
           "label": "explain the plan",
           "any": [
-            "speaking",
             "essay*",
             "first",
             "then",
             "every sunday",
             "each week",
-            "plan"
+            "sundays",
+            "on sunday",
+            "speak*",
+            "half an hour",
+            "we’ll",
+            "we will",
+            "start with"
           ]
         },
         {
@@ -214,7 +254,27 @@
             "agree",
             "happy with",
             "any questions",
-            "sound good"
+            "sound good",
+            "does that sound",
+            "sound ok",
+            "sounds ok",
+            "sound okay",
+            "sounds okay",
+            "ok to everybody",
+            "ok with everyone",
+            "ok for everyone",
+            "ok for everybody",
+            "ok with everybody",
+            "ok for you",
+            "ok with you",
+            "all right for",
+            "fine for",
+            "fine with",
+            "do you all",
+            "suit*",
+            "any other ideas",
+            "do you like",
+            "work for"
           ]
         }
       ],

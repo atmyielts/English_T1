@@ -2,7 +2,7 @@
   "slug": "c1-the-greenhouse-after-six",
   "title": "The Greenhouse after Six",
   "level": "C1",
-  "summary": "Design a greenhouse handover that catches an overnight heating fault without treating incomplete readings as proof.\n\nReading: Rebuild the known sequence from the six o’clock closing check to the following morning using only details you can support from the written sources. Mark where the device log, manual check or spoken report provides different information. Choose and justify the two most useful unknowns for the next handover.\n\nVocabulary: Write four specific notes for a supervisor. Use four unit collocations to separate the instrument, observation, suspected cause and action. Read them back with the technical nouns blanked out and see which reader can still identify exactly what to do.",
+  "summary": "On Thursday morning, six trays of young plants in the greenhouse have wilted. A sensor was silent for part of the night, the heating stopped for eleven minutes, and one door won’t close properly. What do we really know, and what should one group write down for the next?\n\nReading: Read the report and the proposal. Write down the times from six in the evening to seven in the morning, and what is known for each. Leave a gap where nobody knows. Which two gaps would you most like to fill?\n\nVocabulary: Choose five words from the list and write a note of three sentences for the morning staff: what you checked, what you saw, and what somebody has to do next. Read it again tomorrow. Is everything still clear?",
   "documents": [
     {
       "title": "Internal incident report",
@@ -29,7 +29,7 @@
       "options": [
         "That a controller recorded an interruption.",
         "That two normal readings establish a normal temperature throughout the night.",
-        "That the inner door would not close properly in the morning.",
+        "That the inner door beside the low bench failed to close properly in the morning.",
         "That a problem was found at the lower bench."
       ],
       "answer": 1,
@@ -51,7 +51,7 @@
       "options": [
         "Readers cannot distinguish unchecked from checked and normal.",
         "It is only used in incident reports.",
-        "It makes the display temperature hard to identify.",
+        "Readers cannot tell which of the two groups filled in the table.",
         "A dash names the wrong person to follow up."
       ],
       "answer": 0,
@@ -63,7 +63,7 @@
         "Review the original controller interruption.",
         "Keep reading only when a problem occurs.",
         "Identify entries whose authors have to be found before staff can act.",
-        "Require both shifts to write full reports."
+        "Compare the tutors’ entries with the temperatures stored in the new sensor."
       ],
       "answer": 2,
       "explanation": "Morning staff will flag entries that fail in use without clarification."
@@ -73,7 +73,7 @@
       "options": [
         "The controller caused six trays to wilt.",
         "The clock stopped because the inner door jammed.",
-        "The propagation room went cold for eleven minutes.",
+        "One interruption occurred; it affected the propagation room most.",
         "One interruption occurred; its effects on the rooms are unclear."
       ],
       "answer": 3,
@@ -96,7 +96,7 @@
       "prompt": "Why replace ‘Door fine’ with Liz's revised entry?",
       "options": [
         "To preserve a location, time and observation someone can verify.",
-        "To prove a student caused the fault.",
+        "To include an explanation of why the handle has been difficult to turn.",
         "To distinguish the morning sensor from the controller log.",
         "To establish nobody used the door after the check."
       ],
@@ -151,7 +151,7 @@
       "prompt": "What unites both recordings?",
       "options": [
         "Tutors should perform maintenance before leaving.",
-        "Staff should discard all second-hand information.",
+        "A handover should give a likely cause as well as the figure that was read.",
         "The whiteboard is only useful for urgent incidents.",
         "A handover should let the reader separate observation from explanation."
       ],
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Past deductions and competing explanations",
-    "explanation": "Use must have for a strong inference, may have for a live possibility, and can't have where evidence rules a possibility out. Needn't have refers to an unnecessary act that nevertheless occurred. Should have can express an unmet expectation or an assessment of earlier action, rather than proof.",
+    "focus": "How sure are you? must have, may have, can’t have, should have",
+    "explanation": "“The door must have opened.” I am almost certain, because I have evidence.\n“The link may have dropped.” It is possible. Might have means nearly the same.\n“They can’t have seen it.” I am almost certain that they didn’t.\n“We should have checked.” It was the right thing to do, but we didn’t do it.\n“The data should have arrived by now.” I expect this, but I haven’t looked.\n“We needn’t have checked.” We checked, but it wasn’t necessary.\n\nHow to build them: the first word + have + past participle: must have opened, may have been lost.\n\nUsual mistake: “It mustn’t have opened.” For something impossible, say can’t have: “It can’t have opened.”\n\nBefore you write must have, ask: is another explanation possible? If it is, use may have.",
     "examples": [
       {
         "before": "The sensor must have failed because there is no reading.",
         "after": "The sensor may have lost its link because there is no reading.",
-        "why": "A gap supports possibilities and does not diagnose the device."
+        "why": "There are several possible reasons for a missing reading. May have is honest. Must have would mean that you are almost certain."
       },
       {
         "before": "The morning group needn't check it yesterday.",
         "after": "The morning group needn't have checked it yesterday.",
-        "why": "The perfect modal describes a past check that did occur but proved unnecessary."
+        "why": "Yesterday is over, so we need have and the past participle: needn’t have checked. They did check, but it wasn’t necessary."
       },
       {
         "before": "A reboot must finish by now, but we haven’t looked.",
         "after": "The reboot should have finished by now, but we haven’t looked.",
-        "why": "The speaker reports an expectation without claiming confirmation."
+        "why": "Nobody has looked, so this is only what we expect: should have finished."
       }
     ],
     "questions": [
       {
-        "prompt": "The local data are missing, and either a signal loss or a power cut is possible. Choose appropriately.",
+        "prompt": "The data are missing. Perhaps the wireless link dropped, or perhaps the power went off. Which sentence is right?",
         "options": [
           "The wireless link can't have dropped.",
           "The wireless link needn't have dropped.",
@@ -189,21 +189,21 @@
           "The wireless link must have dropped."
         ],
         "answer": 2,
-        "explanation": "May have gives a plausible hypothesis without ruling out others."
+        "explanation": "There are two possible causes, so may have is right. Must have would mean that you are almost certain."
       },
       {
-        "prompt": "A photograph shows the inner door open at 05:00. Choose the impossible claim to reject.",
+        "prompt": "A photograph shows the inner door open at five in the morning. What does the photograph prove?",
         "options": [
-          "It should have been closed at handover.",
-          "It may have been closed at 01:00.",
-          "It must have been photographed before opening time.",
+          "It should have been closed at midnight.",
+          "It must have been open since midnight.",
+          "It can’t have been closed after five.",
           "It can’t have been closed throughout the night."
         ],
         "answer": 3,
-        "explanation": "One counterexample rules out ‘throughout’ without settling other moments."
+        "explanation": "The door was open at least once, so it wasn’t closed all night. We don’t know about the other hours."
       },
       {
-        "prompt": "They took a second photograph, then found an identical timestamped copy. What conveys unnecessary effort that occurred?",
+        "prompt": "They took a second photograph. Then they saw that they already had the same picture. Which sentence fits?",
         "options": [
           "They needn't have taken another photograph.",
           "They didn't have to take another photograph and did not.",
@@ -211,10 +211,10 @@
           "They can't have taken another photograph."
         ],
         "answer": 0,
-        "explanation": "Needn't have points to an act performed but unnecessary."
+        "explanation": "Needn’t have taken means that they took it but it wasn’t necessary."
       },
       {
-        "prompt": "A stable live link and a full local record both show the bench probe at seventeen throughout. Which inference has the strongest support?",
+        "prompt": "Two separate records show a normal reading from the bench probe all night. Which conclusion do they support best?",
         "options": [
           "The heating controller must have failed overnight.",
           "The seedlings needn't have wilted overnight.",
@@ -222,10 +222,10 @@
           "The bench probe must have been recording overnight."
         ],
         "answer": 3,
-        "explanation": "The two data sources support probe operation, not separate causes or conditions."
+        "explanation": "The two records are about the probe, so we can be almost certain that it was working."
       },
       {
-        "prompt": "Which instruction recommends a step that was missed rather than claiming a deduction?",
+        "prompt": "The tutor didn’t write down the location, and later nobody understood the reading. Which sentence says that this was a mistake?",
         "options": [
           "The closing tutor can’t have known the location beside the reading.",
           "The closing tutor should have written the location beside the reading.",
@@ -233,10 +233,10 @@
           "The closing tutor may have written the location beside the reading."
         ],
         "answer": 1,
-        "explanation": "Should have here evaluates a duty that was not fulfilled."
+        "explanation": "Should have written means that it was the right thing to do, but the tutor didn’t do it."
       },
       {
-        "prompt": "Which rewording refuses to overstate the link between a restart and a spike?",
+        "prompt": "The spike came just after the restart, but that could be chance. Which sentence is careful enough?",
         "options": [
           "The restart must have accounted for the entire spike.",
           "The restart needn't have shown a spike.",
@@ -244,10 +244,10 @@
           "The restart couldn't have affected the spike at all."
         ],
         "answer": 2,
-        "explanation": "Might have leaves the contribution open for investigation."
+        "explanation": "Might have contributed keeps the idea possible without saying that it is certain."
       },
       {
-        "prompt": "There is only one door on that sensor circuit and a sealed log shows that circuit opened. Which sentence reflects a strong deduction about the circuit’s own door?",
+        "prompt": "The sensor watches one door and nothing else. Its log can’t be changed, and it shows an opening. What do you conclude?",
         "options": [
           "That door must have opened.",
           "That door cannot have opened.",
@@ -255,10 +255,10 @@
           "That door needn't have opened and remained shut."
         ],
         "answer": 0,
-        "explanation": "The combination is presented as sufficient evidence for a strong inference."
+        "explanation": "There is only one door, so must have opened is a safe conclusion."
       },
       {
-        "prompt": "Which says a planned capture was expected by eight even though nobody confirmed it?",
+        "prompt": "The logger was set to save an update before eight, but nobody has checked, and it sometimes fails. Which sentence says what you expect?",
         "options": [
           "The logger can't have captured an update by eight.",
           "The logger should have captured an update by eight.",
@@ -266,10 +266,10 @@
           "The logger needn't have captured an update by eight."
         ],
         "answer": 1,
-        "explanation": "Should have can express expectation when actual capture is unverified."
+        "explanation": "Should have captured says what we expect, but it leaves room for a problem."
       }
     ],
-    "transfer": "Make a four-line evaluation after an invented reading gap. Give one warranted strong inference, one live hypothesis, one ruled-out claim and one missed expectation. Add the specific evidence licensing each form."
+    "transfer": "Imagine that a machine stopped recording for a few hours. Write four lines about it: one thing you are almost sure of, one thing that is possible, one thing that is impossible and one thing that somebody forgot to do. After each line, write the evidence that lets you say it."
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "Two tutors taking over a shared evening space",
     "first": "Give a short evidence briefing. Walk through four sample handover entries and explain which observations should go to maintenance and which should stay on the shift board.",
     "change": "There is a cold reading but no timestamp. The last person who moved the bench sensor is unavailable.",
-    "second": "Make a new briefing for a substitute tutor. Identify what they can safely infer and model the exact message they should leave after going to the room.",
+    "second": "Make a new briefing for a substitute tutor. Identify what they can safely infer and model the exact message they should leave after going to the room. Listen again as the tutor. Check two things: do you know which door or screen to look at first, and is there any sentence that sounds surer than it should?",
     "checklist": [
       "Include a location and time when known.",
       "Use two past deduction forms accurately.",
@@ -381,7 +381,7 @@
     "change": "The substitute sensor stays low but the substitute morning tutor must cover another site until 08:30.",
     "deliverables": [
       "Produce a handover grid and two fully worked entries.",
-      "Rehearse a phone call that distinguishes a missing fact from a bad reading.",
+      "Write both sides of a telephone call in which one person has no reading and the other has a wrong one. Record it in two voices",
       "Send a revised action request and decision trace after the staffing change."
     ],
     "checklist": [

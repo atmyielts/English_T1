@@ -2,404 +2,477 @@
   "slug": "cushions-for-the-story-room",
   "title": "Cushions for the story room",
   "level": "A2",
-  "summary": "Use a fabric collection list, a hall calendar and delivery details to plan two visits to the adult reading room. Use the present continuous to say what is already arranged. Update your plan and handover note when a visit moves and one cover has a new home.",
+  "summary": "Nodira is learning to sew. She and her friends are making cushions for the children’s room in the library. Read her calendar and the list of fabric that people gave. Use the present continuous for plans with a day and a time. Then make a plan that another person can use.",
   "documents": [
     {
-      "title": "Clean fabric collection list",
-      "text": "All the fabric on this list is clean. It came from people who live near the hall. There is enough blue fabric for two large covers and enough green fabric for one large cover. The yellow fabric is for two small covers. The cream fabric is for one small cover. The blue and yellow covers are already finished. The green and cream fabric is still in flat pieces. Please leave those pieces in the fabric box for next week. On the finished covers, the labels show the colour and size. The two blue covers also have numbers, Blue 1 and Blue 2. The yellow covers have the same label."
+      "title": "Nodira’s calendar",
+      "text": "This is my plan for the week. We are making ten cushions for the story room in the library. The children sit on a cold floor now!\n\nMonday: I’m meeting Aunt Zuhra at 5:00. She is teaching me how to use her sewing machine. I’m a little nervous!\n\nTuesday: No sewing. I have a maths test on Wednesday, so I’m studying at home.\n\nWednesday: Kamola and I are collecting fabric from people in our street. We’re starting at Mrs Petrova’s house at 4:00.\n\nThursday: We’re cutting the fabric at Kamola’s house after school. Her brother is making us dinner. He says it’s pizza.\n\nFriday: I’m seeing the dentist at 3:30. After that, I’m sewing with Aunt Zuhra until 8:00.\n\nSaturday: We’re finishing the last cushions in the morning. Mr Sobir from the library is coming at 2:00 with his car.\n\nSunday: The story room is opening at 11:00. A real writer is reading her new book to the children. I’m bringing my little brother. He wants the cushion with the elephant!"
     },
     {
-      "title": "Hall calendar, 12–13 October",
-      "text": "Tuesday 12 October. At 10:00, Sam meets Lina at the front desk and picks up the first bag of covers. The story room is booked for an adult reading group from 10:15 to 12:00. Sam can go in at 10:05 or after the group leaves. Wednesday 13 October. At 15:30, Sam meets desk volunteer Noor at the front desk and picks up the second bag. The story room is booked for a book club from 14:00 to 15:15. Sam can take the covers in after pickup. Do not go into a booked room. Leave covers you cannot put away with the person at the front desk."
+      "title": "The fabric list",
+      "text": "FABRIC FOR THE STORY ROOM\nWe need fabric for ten cushions. It must be clean and strong. Children will jump on it!\n\nMrs Petrova, house 3: an old blue curtain. It is big enough for four cushions. She is at home every afternoon.\n\nMr Aziz, house 8: two brown coats. Enough for two cushions. He works until 6:00, so go in the evening. He asks us to look in the pockets before we cut the coats!\n\nThe Kim family, house 12: a yellow sheet with small elephants. Enough for three cushions, but the fabric is thin. Aunt Zuhra says we should use it double, so it is really enough for one.\n\nLaylo, house 15: a green dress. Enough for one cushion. She is flying to Moscow on Thursday morning, so collect it before then.\n\nWe also need something soft to put inside. Aunt Zuhra has two big bags of old T-shirts. We can cut them into small pieces.\n\nStill needed: fabric for two more cushions. Do you know anyone? Please write your name here."
     }
   ],
   "recordings": [
     {
-      "title": "Lina’s voice message",
-      "text": "Hi Sam, it's Lina. I'm bringing the four finished covers to the hall on Tuesday. I'm meeting you at the front desk at ten. I'll have a big bag and a small bag. The big one has both blue covers. The small one has both yellow covers. The blue covers are quite thick, so even one of them is too big for the small bag. Could you take the big bag into the story room on Tuesday? I'll leave the small bag with Noor. The green and cream fabric can stay in the fabric box. I hope to come back next week, but I haven't picked a day yet."
+      "title": "Aunt Zuhra leaves a message",
+      "text": "Hello, Nodira, it’s Aunt Zuhra. Listen, I have to change our plan for Friday. I’m taking your uncle to the doctor at five, so I can’t sew with you then. Don’t worry, it’s only his knee! Can you come on Thursday evening? Oh no, wait. You’re cutting fabric at Kamola’s on Thursday. All right, here’s another idea. Bring Kamola and all the fabric to my flat on Saturday morning at eight. We’ll use two machines. My neighbour is lending me hers. She’s a very kind woman.\n\nI looked at your first cushion again. It’s very good! But the corners are a little open, and small children put their fingers in everything. I’m going to show you how to close them.\n\nOne more thing. I’m going to the market tomorrow. I can buy strong thread and maybe some red fabric for the last two cushions. What do you think? Call me after your maths test. And eat something before you study! Bye, dear."
     },
     {
-      "title": "A quick interview with Sam",
-      "text": "Interviewer: Sam, why are you going back to the hall on Wednesday? Sam: I'm returning library books first. Then I'm picking up the second bag of covers at three thirty. Interviewer: Do you have room for a big bag on that trip? Sam: No. I'm going home on the bus with my shopping. I can carry the small bag of covers as well, but that's all. Interviewer: Where will you put the covers before you leave? Sam: In the basket by the story room door. If I can't get into the room, I'll leave the bag with Noor at the front desk. My bus leaves at four ten."
+      "title": "Mr Sobir talks to a reporter",
+      "text": "Reporter: Mr Sobir, you’re opening a new story room on Sunday. Why did you want one?\nSobir: Because children are never quiet! They love books, but they talk, laugh and ask questions. Now they’re getting their own room.\nReporter: And who is making the cushions?\nSobir: Two school students, Nodira and Kamola, and Nodira’s aunt. People in their street gave the fabric. One cushion was a coat last month!\nReporter: That’s wonderful. What’s happening on Sunday?\nSobir: We’re opening the doors at eleven. At half past eleven, a children’s writer is reading her new book. It’s about an elephant who can’t sleep.\nReporter: How many children are coming?\nSobir: Fifty children have tickets, but the room is only big enough for twenty-five. So we’re having two readings, one at half past eleven and one at one o’clock.\nReporter: And are the cushions ready?\nSobir: Not yet! I’m driving to Nodira’s aunt on Saturday to collect them. I hope they’re finishing them right now!"
     }
   ],
   "reading": [
     {
-      "prompt": "In “Clean fabric collection list”, which covers are ready to use?",
+      "prompt": "Read “Nodira’s calendar”. Why does the library need cushions?",
       "options": [
-        "One large green cover and one small cream cover",
-        "Two large blue covers and one large green cover",
-        "Two large blue covers and two small yellow covers",
-        "Two small yellow covers and one small cream cover"
+        "The old cushions are dirty.",
+        "The library sells them.",
+        "The children sit on a cold floor.",
+        "The writer asked for them."
       ],
       "answer": 2,
-      "explanation": "The list says both blue covers and both yellow covers are already finished."
+      "explanation": "Nodira writes, “The children sit on a cold floor now!”"
     },
     {
-      "prompt": "Why does “Clean fabric collection list” include the names Blue 1 and Blue 2?",
+      "prompt": "What is Nodira doing on Tuesday?",
       "options": [
-        "To help people tell the two large blue covers apart",
-        "To show that the blue covers come in two sizes",
-        "To give names to the two pieces of yellow fabric",
-        "To tell people when to collect each blue cover"
+        "Learning to sew",
+        "Seeing the dentist",
+        "Studying for a test",
+        "Collecting fabric"
       ],
-      "answer": 0,
-      "explanation": "The two blue covers have the same colour and size, so their numbers tell them apart."
+      "answer": 2,
+      "explanation": "She has a maths test on Wednesday, so she’s studying at home on Tuesday."
     },
     {
-      "prompt": "You find a flat cream piece. What should you do, according to “Clean fabric collection list”?",
+      "prompt": "Who is cooking on Thursday?",
       "options": [
-        "Put it with the finished small covers.",
-        "Give it a number like the blue covers.",
-        "Take it to the story room for use today.",
-        "Leave it in the fabric box for next week."
-      ],
-      "answer": 3,
-      "explanation": "The cream fabric is still a flat piece, and the list says to leave it in the fabric box."
-    },
-    {
-      "prompt": "According to “Hall calendar, 12–13 October”, when can Sam enter the story room soon after picking up the first bag?",
-      "options": [
-        "Tuesday at 10:15",
-        "Tuesday at 10:05",
-        "Tuesday at 11:00",
-        "Tuesday at 09:55"
+        "Nodira",
+        "Kamola’s brother",
+        "Mrs Petrova",
+        "Aunt Zuhra"
       ],
       "answer": 1,
-      "explanation": "Sam picks up the first bag at 10:00 and can enter at 10:05 before the booking."
+      "explanation": "They are at Kamola’s house, and her brother is making dinner."
     },
     {
-      "prompt": "What is the order of events on Wednesday in “Hall calendar, 12–13 October”?",
+      "prompt": "Read “The fabric list”. What does Mr Aziz want the girls to do?",
       "options": [
-        "Sam picks up the bag, the book club ends, then Sam goes into the room.",
-        "Sam enters the room, the book club ends, then Sam picks up the bag.",
-        "The book club ends, Sam picks up the bag, then Sam can go into the room.",
-        "The book club ends, Sam enters the room, then Sam picks up the bag."
+        "Check the pockets of the coats",
+        "Give one coat back",
+        "Come to his house before six",
+        "Wash the coats before they cut them"
       ],
-      "answer": 2,
-      "explanation": "The book club ends at 15:15, and Sam can enter after the 15:30 pickup."
+      "answer": 0,
+      "explanation": "He asks them to look in the pockets before they cut the coats."
     },
     {
-      "prompt": "What should Sam do if the room is booked, according to “Hall calendar, 12–13 October”?",
+      "prompt": "The Kim family’s sheet is big. Why is it enough for only one good cushion?",
       "options": [
-        "Put the covers inside while the group is there.",
-        "Leave the covers on the floor outside the room.",
-        "Take the covers home and bring them back next week.",
-        "Leave the covers with the person at the front desk."
+        "There are holes in it.",
+        "The fabric is thin.",
+        "The elephants are too small.",
+        "The fabric is dirty."
+      ],
+      "answer": 1,
+      "explanation": "It is thin, so Aunt Zuhra wants to use it double."
+    },
+    {
+      "prompt": "How many cushions can they make with the fabric on the list?",
+      "options": [
+        "Eight",
+        "Four",
+        "Six",
+        "Ten"
+      ],
+      "answer": 0,
+      "explanation": "Four from the curtain, two from the coats, one from the sheet and one from the dress make eight. They still need fabric for two."
+    },
+    {
+      "prompt": "Use both texts. Is Wednesday at four a good time for Mr Aziz’s house?",
+      "options": [
+        "Yes, he is at home every afternoon.",
+        "No, he is flying to Moscow.",
+        "Yes, he finishes work at four.",
+        "No, he is at work until six."
       ],
       "answer": 3,
-      "explanation": "The calendar says to leave covers with the person at the front desk if Sam cannot put them away."
+      "explanation": "The girls start at four, but Mr Aziz works until 6:00. They need to go to him in the evening."
+    },
+    {
+      "prompt": "Use both texts. When must they get Laylo’s dress?",
+      "options": [
+        "On Friday",
+        "On Thursday evening",
+        "On Saturday morning",
+        "On Wednesday"
+      ],
+      "answer": 3,
+      "explanation": "Laylo leaves on Thursday morning. The girls collect fabric on Wednesday."
     }
   ],
   "listening": [
     {
-      "prompt": "What is Lina mainly doing in “Lina’s voice message”?",
+      "prompt": "Listen to “Aunt Zuhra leaves a message”. Why can’t she sew on Friday?",
       "options": [
-        "Asking Sam to sort the donated fabric by size",
-        "Confirming a meeting and explaining which bag goes where",
-        "Finding out when Sam’s bus leaves the hall",
-        "Asking Noor to choose a day for next week"
-      ],
-      "answer": 1,
-      "explanation": "Lina confirms the Tuesday meeting and says Sam takes the big bag while Noor keeps the small one."
-    },
-    {
-      "prompt": "In “Lina’s voice message”, what is inside the small bag?",
-      "options": [
-        "One blue cover and one yellow cover",
-        "The green and cream fabric",
-        "Both blue covers",
-        "Both yellow covers"
+        "Her sewing machine is broken.",
+        "She is seeing the dentist.",
+        "She is going to the market for some thread.",
+        "She is taking her husband to the doctor."
       ],
       "answer": 3,
-      "explanation": "Lina says the small bag has both yellow covers and the big bag has both blue covers."
+      "explanation": "She is taking Nodira’s uncle to the doctor at five because of his knee."
     },
     {
-      "prompt": "In “Lina’s voice message”, which visit does Lina hope to make but still need to choose a day for?",
+      "prompt": "What is the new plan?",
       "options": [
-        "Lina’s visit next week",
-        "Lina’s visit to the hall on Tuesday",
-        "Lina’s meeting with Sam at ten",
-        "Sam’s trip into the story room on Tuesday"
+        "To sew on Saturday at eight",
+        "To sew on Thursday evening",
+        "To sew at Kamola’s house",
+        "To sew on Friday at five"
       ],
       "answer": 0,
-      "explanation": "Lina hopes to come back next week, but she says she has not picked a day."
+      "explanation": "She asks the girls to come to her flat on Saturday morning at eight."
     },
     {
-      "prompt": "In “A quick interview with Sam”, what is Sam doing just before picking up the second bag?",
+      "prompt": "What is wrong with Nodira’s first cushion?",
       "options": [
-        "Putting the yellow covers in the basket",
-        "Taking the bus home",
-        "Returning library books",
-        "Leaving a bag with Noor"
-      ],
-      "answer": 2,
-      "explanation": "Sam says the library books come first and the bag pickup follows at three thirty."
-    },
-    {
-      "prompt": "Why is the small bag the right choice for Wednesday in “A quick interview with Sam”?",
-      "options": [
-        "Sam has to fit the bag inside the basket.",
-        "Sam can carry only the small bag along with the shopping on the bus.",
-        "Sam is also taking the big bag home for Lina.",
-        "Sam has to give the big bag to the interviewer before leaving."
+        "The colour is not nice.",
+        "The corners are a little open.",
+        "It is too small for a child.",
+        "The fabric is too thin for children."
       ],
       "answer": 1,
-      "explanation": "Sam explains that the shopping is going on the bus too, leaving room for only the small bag."
+      "explanation": "Aunt Zuhra says the corners are a little open."
     },
     {
-      "prompt": "What happens at 4:10 in “A quick interview with Sam”?",
+      "prompt": "What can Aunt Zuhra buy at the market?",
       "options": [
-        "The second bag is ready at the front desk.",
-        "Sam returns the library books.",
-        "Sam puts the bag in the basket.",
-        "Sam’s bus leaves."
+        "Food for the girls",
+        "Thread and red fabric",
+        "A second sewing machine",
+        "Old T-shirts"
+      ],
+      "answer": 1,
+      "explanation": "She can buy strong thread and maybe some red fabric for the last two cushions."
+    },
+    {
+      "prompt": "Listen to “Mr Sobir talks to a reporter”. Why does he want a story room?",
+      "options": [
+        "Adults want to listen to stories too.",
+        "Children don’t like reading books.",
+        "Children need a place where they can make noise.",
+        "The library has too many books in the main room."
+      ],
+      "answer": 2,
+      "explanation": "He says children are never quiet. They talk, laugh and ask questions."
+    },
+    {
+      "prompt": "What time is the first reading?",
+      "options": [
+        "Eleven",
+        "Half past one",
+        "Half past eleven",
+        "One o’clock"
+      ],
+      "answer": 2,
+      "explanation": "The doors open at eleven, and the writer reads at half past eleven."
+    },
+    {
+      "prompt": "Why are there two readings?",
+      "options": [
+        "There are only ten cushions.",
+        "Some children are too young.",
+        "The writer has two new books about elephants.",
+        "The room is too small for all the children."
       ],
       "answer": 3,
-      "explanation": "Sam gives 4:10 as the bus departure time and 3:30 as the pickup time."
+      "explanation": "Fifty children have tickets, but only twenty-five can be in the room."
+    },
+    {
+      "prompt": "What is Mr Sobir doing on Saturday?",
+      "options": [
+        "Collecting the cushions",
+        "Buying some fabric",
+        "Opening the story room",
+        "Meeting the writer"
+      ],
+      "answer": 0,
+      "explanation": "He is driving to Nodira’s aunt to collect them."
     }
   ],
   "grammar": {
-    "focus": "Present continuous for definite future arrangements",
-    "explanation": "Use am, is or are with a verb ending in -ing to talk about a future arrangement. An arrangement is something you have already agreed or booked. For example, say “I'm meeting Noor on Wednesday at 15:30” when you and Noor have agreed to meet. Use a day, date or time to show when it is happening. A place can make your message clearer too. For a plan you still need to arrange, say “I hope to visit next week” or “I want to visit next week.” When a meeting moves, use the new day and time. You can also say “I'm not coming on Wednesday” if someone still expects you then.",
+    "focus": "I’m meeting her on Monday: plans with a time",
+    "explanation": "Use the present continuous for a plan in the future when you already know the day, the time or the place: “I’m meeting my aunt at five.” Other people often know about the plan too.\n\nForm: am, is or are and a verb with ing. “He’s coming on Saturday.” “We aren’t sewing on Tuesday.” “Are you working tomorrow?”\n\nSay when: tomorrow, on Friday, this evening, next week. Without a time, people can think you mean now.\n\nDon’t use it for the weather or for things nobody can plan. Say: “It will rain tomorrow.”\n\nSome verbs don’t usually take ing: want, know, like, need.",
     "examples": [
       {
-        "before": "I want to meet Noor on Wednesday.",
-        "after": "I'm meeting Noor at the front desk on Wednesday at 15:30.",
-        "why": "Noor and I have agreed on the time and place."
+        "before": "I meeting Kamola on Thursday.",
+        "after": "I’m meeting Kamola on Thursday.",
+        "why": "We need am before the verb with ing."
       },
       {
-        "before": "Lina hopes to bring the bags.",
-        "after": "Lina is bringing both bags on Tuesday at ten.",
-        "why": "Lina has confirmed when she is bringing the bags."
+        "before": "Are you go to the dentist tomorrow?",
+        "after": "Are you going to the dentist tomorrow?",
+        "why": "After are you, the verb needs ing."
       },
       {
-        "before": "We’re taking the cream fabric next week.",
-        "after": "We hope to take the cream fabric next week. We still need to choose a day.",
-        "why": "There is no agreed day, so the new sentence shows that this is still a hope."
+        "before": "It is raining tomorrow, I think.",
+        "after": "It will rain tomorrow, I think.",
+        "why": "Nobody can plan the weather, so we say will."
       },
       {
-        "before": "I'm picking up the bag on Wednesday at 15:30.",
-        "after": "I'm picking up the bag on Tuesday at 15:30.",
-        "why": "The pickup is still arranged, but it has moved one day earlier."
+        "before": "We don’t working on Sunday.",
+        "after": "We aren’t working on Sunday.",
+        "why": "The negative is aren’t, not don’t."
       }
     ],
     "questions": [
       {
-        "prompt": "Eva has agreed to meet you at the side door on Monday at nine. Which message uses the present continuous and gives the agreed details?",
+        "prompt": "Which sentence is about the future?",
         "options": [
-          "I'm meeting Eva at the side door on Monday at nine.",
-          "I hope to meet Eva at the side door on Monday at nine.",
-          "Eva is meeting me at the front door on Monday at nine.",
-          "We're meeting at the side door on Tuesday at nine."
-        ],
-        "answer": 0,
-        "explanation": "“I'm meeting” shows the arrangement and keeps the agreed day, time and door."
-      },
-      {
-        "prompt": "Leo and Asha have booked the hall for Friday at six. Tell a colleague about their arrangement using the present continuous.",
-        "options": [
-          "Leo and Asha is using the hall on Friday at six.",
-          "Leo and Asha hope to use the hall on Friday at six.",
-          "Leo and Asha are using the hall on Friday at six.",
-          "Leo and Asha are use the hall on Friday at six."
+          "I see my dentist every year.",
+          "I’m sitting in my room now.",
+          "I’m seeing the dentist on Friday.",
+          "Look! The dentist is coming."
         ],
         "answer": 2,
-        "explanation": "Use “are using” with two names and give the time they booked."
+        "explanation": "On Friday shows that it is a plan for the future."
       },
       {
-        "prompt": "You would like to visit Jo next week, but you have not arranged the visit with Jo. Which message tells your colleague that?",
+        "prompt": "“We ___ our cousins this weekend. They know about it.”",
         "options": [
-          "I'm visiting Jo on Monday at eleven.",
-          "Jo and I are meeting next week. We've agreed on it.",
-          "I'm not visiting Jo next week. The visit is cancelled.",
-          "I hope to visit Jo next week. I still need to ask."
-        ],
-        "answer": 3,
-        "explanation": "“I hope to visit” and “I still need to ask” show that nobody has confirmed the visit."
-      },
-      {
-        "prompt": "Maya moved her pickup from Thursday at two to Wednesday at two. Tell the desk volunteer the new arrangement using the present continuous.",
-        "options": [
-          "Maya is picking up the bag on Thursday at two.",
-          "Maya is picking up the bag on Wednesday at two.",
-          "Maya hopes to pick up the bag on Wednesday at two.",
-          "Maya is picking up the bag on Wednesday at three."
-        ],
-        "answer": 1,
-        "explanation": "“Is picking up” gives the confirmed new day and keeps the original time."
-      },
-      {
-        "prompt": "You know Tariq is meeting Bea tomorrow. Ask for the time of their arrangement using the present continuous.",
-        "options": [
-          "What time is Bea leaving tomorrow?",
-          "What time do you usually meet Bea?",
-          "What time are you meeting Bea tomorrow?",
-          "Where are you meeting Bea tomorrow?"
+          "are visit",
+          "visits",
+          "are visiting",
+          "visiting"
         ],
         "answer": 2,
-        "explanation": "“What time are you meeting” asks when Tariq and Bea have agreed to meet."
+        "explanation": "We need are and the verb with ing."
       },
       {
-        "prompt": "You have cancelled your Friday visit and agreed on a Saturday visit instead. Which message gives both facts using the present continuous?",
+        "prompt": "“What time ___ tomorrow?”",
         "options": [
-          "I'm not coming on Friday. I'm coming on Saturday.",
-          "I'm coming on Friday. I hope to come on Saturday too.",
-          "I'm not coming on Saturday. I'm coming on Friday.",
-          "I hope to come on Saturday. I still need to check."
-        ],
-        "answer": 0,
-        "explanation": "“I'm not coming” cancels Friday and “I'm coming” confirms Saturday."
-      },
-      {
-        "prompt": "You hear “We're dropping the boxes off at noon tomorrow.” Which detail shows the action is in the future?",
-        "options": [
-          "The speaker uses “we”.",
-          "The action is dropping something off.",
-          "The objects are boxes.",
-          "The speaker says “at noon tomorrow”."
+          "are you leave",
+          "do you leaving",
+          "you are leaving",
+          "are you leaving"
         ],
         "answer": 3,
-        "explanation": "The words “at noon tomorrow” give a future time for the drop-off."
+        "explanation": "In a question, are comes before you, and the verb has ing."
       },
       {
-        "prompt": "You and Ana agreed to bring labels at 14:00 on Tuesday. You would like to bring a basket too, but you still need to ask about it. Which message makes that clear?",
+        "prompt": "“Kamola ___ to school tomorrow. She’s ill.”",
         "options": [
-          "We're bringing the labels and the basket on Tuesday at 14:00. Both are arranged.",
-          "We're bringing the labels on Tuesday at 14:00. I hope to bring a basket too.",
-          "We hope to bring the labels. We're bringing a basket on Tuesday at 14:00.",
-          "We're bringing the labels on Wednesday. I still need to ask about a basket."
+          "doesn’t coming",
+          "isn’t coming",
+          "isn’t come",
+          "not coming"
         ],
         "answer": 1,
-        "explanation": "“We're bringing” gives the fixed label delivery, and “I hope to bring” leaves the basket open."
+        "explanation": "The negative is isn’t and the verb with ing."
+      },
+      {
+        "prompt": "Which one is NOT a good sentence?",
+        "options": [
+          "It’s snowing next Friday.",
+          "She’s singing next Friday.",
+          "We’re flying next Friday.",
+          "I’m working next Friday."
+        ],
+        "answer": 0,
+        "explanation": "People can’t plan snow. We say, “It will snow.”"
+      },
+      {
+        "prompt": "“Are you doing anything on Saturday?” “Yes, ___.”",
+        "options": [
+          "I helping my dad",
+          "I’m help my dad",
+          "I’m helping my dad",
+          "I help my dad now"
+        ],
+        "answer": 2,
+        "explanation": "It is a plan for Saturday: I’m helping."
+      },
+      {
+        "prompt": "Kamola’s diary says: “Tuesday, 6 p.m., swimming with Anna”. What can she say?",
+        "options": [
+          "I swam with Anna on Tuesday.",
+          "I’m swimming with Anna now.",
+          "I swim with Anna on every Tuesday.",
+          "I’m swimming with Anna on Tuesday."
+        ],
+        "answer": 3,
+        "explanation": "It is a plan with a day and a time."
+      },
+      {
+        "prompt": "“___ your brother ___ the bus tonight?”",
+        "options": [
+          "Is / taking",
+          "Are / taking",
+          "Is / take",
+          "Does / taking"
+        ],
+        "answer": 0,
+        "explanation": "Your brother is he: is he taking."
+      },
+      {
+        "prompt": "“I ___ a new phone, so I ___ to the shop tomorrow.”",
+        "options": [
+          "’m needing / go",
+          "need / ’m going",
+          "need / going",
+          "’m needing / ’m going"
+        ],
+        "answer": 1,
+        "explanation": "Need doesn’t take ing. The visit to the shop is a plan."
+      },
+      {
+        "prompt": "Your friend asks, “Can we meet on Sunday at two?” You have a plan for that time. What do you say?",
+        "options": [
+          "Sorry, I had lunch with my family then.",
+          "Sorry, I have lunch with my family every day.",
+          "Sorry, I’m having lunch with my family now.",
+          "Sorry, I’m having lunch with my family then."
+        ],
+        "answer": 3,
+        "explanation": "Then means Sunday at two. It is a plan, so we say I’m having."
       }
     ],
-    "transfer": "Write a short desk message for Saturday 16 October. You and Noor have agreed to check the story room basket at 11:00. You also hope to bring extra labels and still need to check whether there are any. Read your message aloud. Underline the present continuous and circle the date and time. Check that the extra labels sound like a plan you still need to arrange."
+    "transfer": "Open your calendar, or think about the next seven days. Write four sentences about plans you already have, with a day and a time: “On Friday I’m ___.” Write one sentence about a thing you aren’t doing. Then write two questions to a friend about the weekend, and one sentence about the weather with will."
   },
   "vocabulary": [
     {
-      "word": "cover",
-      "meaning": "a piece of cloth that goes around a cushion",
-      "example": "I took the cover off the cushion to wash it.",
-      "pair": "cushion cover"
+      "word": "sew",
+      "meaning": "join pieces of fabric with thread",
+      "example": "My mother can sew a dress in one day.",
+      "pair": "a sewing machine"
     },
     {
       "word": "fabric",
-      "meaning": "cloth used to make things",
-      "example": "The shop sells fabric for curtains and tablecloths.",
-      "pair": "cotton fabric"
+      "meaning": "what clothes and curtains are made of",
+      "example": "This fabric is soft and warm.",
+      "pair": "strong fabric"
     },
     {
-      "word": "donate",
-      "meaning": "give something to help other people",
-      "example": "We donate books to the community centre every spring.",
-      "pair": "donate books"
+      "word": "cushion",
+      "meaning": "a soft thing to sit on",
+      "example": "There are two cushions on the sofa.",
+      "pair": "a soft cushion"
     },
     {
-      "word": "label",
-      "meaning": "a small piece of paper or cloth that gives information",
-      "example": "There is a label with my name on my lunch box.",
-      "pair": "a name label"
+      "word": "curtain",
+      "meaning": "a long piece of fabric at a window",
+      "example": "Open the curtains! It’s morning.",
+      "pair": "close the curtains"
     },
     {
-      "word": "front desk",
-      "meaning": "the place near an entrance where someone helps visitors",
-      "example": "I asked for an extra towel at the front desk.",
-      "pair": "check in at the front desk"
+      "word": "collect",
+      "meaning": "go to a place and get something or someone",
+      "example": "I collect my son from school at four.",
+      "pair": "collect a parcel"
     },
     {
-      "word": "pick up",
-      "meaning": "go somewhere to collect something or someone",
-      "example": "Can you pick up my coat from the office?",
-      "pair": "pick up a parcel"
+      "word": "thin",
+      "meaning": "not thick",
+      "example": "This paper is too thin.",
+      "pair": "a thin jacket"
     },
     {
-      "word": "drop off",
-      "meaning": "take something or someone to a place and leave them there",
-      "example": "I'll drop off the keys at your flat on my way home.",
-      "pair": "drop off the keys"
+      "word": "pocket",
+      "meaning": "a small place in your clothes for money or keys",
+      "example": "My keys are in my pocket.",
+      "pair": "in your pocket"
     },
     {
-      "word": "booked",
-      "meaning": "saved for someone to use at an agreed time",
-      "example": "The meeting room is booked until lunch.",
-      "pair": "booked for an hour"
+      "word": "nervous",
+      "meaning": "a little afraid before something important",
+      "example": "I’m always nervous before an exam.",
+      "pair": "feel nervous"
     },
     {
-      "word": "basket",
-      "meaning": "an open container you can put things in",
-      "example": "We keep fruit in a basket on the table.",
-      "pair": "a laundry basket"
+      "word": "lend",
+      "meaning": "give something to a person for a short time",
+      "example": "Can you lend me your umbrella?",
+      "pair": "lend me a book"
     },
     {
-      "word": "errand",
-      "meaning": "a short trip to do a practical job",
-      "example": "I have one errand after work. I need to collect my glasses.",
-      "pair": "run an errand"
+      "word": "thread",
+      "meaning": "the long thin thing you sew with",
+      "example": "I need black thread for this button.",
+      "pair": "strong thread"
     },
     {
-      "word": "leave with",
-      "meaning": "give something to a person to keep for you",
-      "example": "Please leave the spare key with our neighbour.",
-      "pair": "leave a message with reception"
+      "word": "ready",
+      "meaning": "finished, or prepared",
+      "example": "Dinner is ready!",
+      "pair": "ready for school"
     },
     {
-      "word": "a day earlier",
-      "meaning": "on the day before the day first planned",
-      "example": "The shop called, so I collected my bike a day earlier.",
-      "pair": "arrive a day earlier"
+      "word": "corner",
+      "meaning": "the place where two sides meet",
+      "example": "Write your name in the corner of the page.",
+      "pair": "in the corner"
     }
   ],
   "speaking": {
-    "audience": "Noor, the hall’s front desk volunteer",
-    "first": "Read the hall calendar. On Tuesday, Lina brings the big bag with both blue covers and leaves the small bag with Noor. It has both yellow covers. On Wednesday, you can take only the small bag. Put the covers in the basket by the story room door or leave the bag with Noor if the room is booked. Make two small sets of notes, one for each visit. For each one, write the date, pickup time, person, bag and room. Then record a short voice message to Noor. Use two brief turns, one for each visit, and say what you will do if you cannot enter the story room. Use the present continuous once or twice for arrangements. Listen back and check that Noor can tell which bag to keep.",
-    "change": "Your library errand and second pickup move from Wednesday to Tuesday 12 October at 15:30. Noor is still at the front desk. Put Blue 2 in the quiet room on the morning visit. The quiet room is free at 10:05.",
-    "second": "Record a new message. Say the two Tuesday pickup times and explain where Blue 1, Blue 2 and the two yellow covers are going. Keep Lina as your morning contact and Noor as your afternoon contact. The small bag is still the only bag you can carry on the second trip. Listen back for any old Wednesday details.",
+    "audience": "Kamola, your friend",
+    "first": "You are Nodira. Aunt Zuhra has changed the plan for Friday. Call Kamola. Tell her why, and tell her the new plan for Saturday morning. Say what you are doing on Wednesday and Thursday. Ask her two questions about her plans. Speak for about 45 seconds.",
+    "change": "Kamola says, “Oh no! I’m playing volleyball on Saturday from nine to eleven. And my brother isn’t making pizza on Thursday. He’s working.”",
+    "second": "Find a new plan with Kamola. When can she come on Saturday? Remember that Mr Sobir is coming at two o’clock. Who is making dinner on Thursday? Give two ideas and choose one. Repeat the final plan at the end.",
     "checklist": [
-      "I gave two dates and pickup times in the first message and two distinct Tuesday times in the new message.",
-      "I named the person and bag for each pickup.",
-      "I sent Blue 2 to the quiet room in the new message and kept Blue 1 and the two yellow covers for the story room.",
-      "I used the present continuous for one or two agreed arrangements in each take.",
-      "I explained what to do if I cannot enter the story room."
+      "I say why the plan is different.",
+      "I use the present continuous with a day or a time.",
+      "I ask Kamola about her plans.",
+      "The new plan is finished before two o’clock on Saturday.",
+      "At the end, I repeat the plan in one or two sentences."
     ]
   },
   "writing": {
-    "audience": "Noor and the evening volunteer who takes over the front desk",
-    "first": "Write a 50–90-word handover note for the desk. Read the hall calendar. The Tuesday bag from Lina is large and contains both blue covers. The Wednesday bag with Noor is small and contains both yellow covers. Leave the green and cream fabric in the box. Before writing, sort the list into finished covers and fabric for later. Give the two visits their own lines. For each visit, include the date, pickup time, who has the bag, what is inside and where the covers go. End with what to do if the story room is booked.",
-    "change": "The second errand and pickup are now on Tuesday 12 October at 15:30 at the front desk. At 10:05 that morning, put Blue 2 in the quiet room, which is free then. The story room is free after noon.",
-    "second": "Rewrite the note in 50–90 words so the evening volunteer can use it on its own. Replace the Wednesday entry and give the two blue covers separate destinations. Keep the 10:00 meeting with Lina, the two yellow covers together in their small bag and the rule about leaving covers at the front desk if a room is booked. Reread the note in time order.",
+    "audience": "A friend who wants to help",
+    "first": "Write a message to a friend about a real or invented project: a birthday party, a school show or cleaning a park. Say what you are doing this week and on which days. Ask your friend to help with one thing. Write 60 to 80 words.",
+    "change": "Your friend answers: “I’d love to help! But I’m working on that day until six. And what should I bring?” At the same time, another person tells you that the place is closed on that day.",
+    "second": "Write a new message with a new day or place. Say what changed and why. Tell your friend what to bring and when to come. Write 60 to 80 words.",
     "checklist": [
-      "Both versions give a date, pickup time, contact and bag for each visit.",
-      "The revised note puts both pickups on Tuesday and sends only Blue 2 to the quiet room.",
-      "The note keeps the green and cream fabric in the fabric box for next week.",
-      "At least one sentence uses the present continuous for an agreed pickup.",
-      "The revised note is 50–90 words and contains enough information for the next volunteer to act."
+      "I use the present continuous for plans with a day.",
+      "I ask for help with one clear thing.",
+      "The new message says what changed.",
+      "The new time is good for my friend.",
+      "My reader knows where, when and what to bring."
     ]
   },
   "immersion": {
-    "role": "Sam, planning two visits in a separate version of the delivery change",
-    "goal": "Build an original two-visit plan from the collection list, hall calendar and the bag details below. Then make a revised plan that gets covers to the right rooms and tells the next desk volunteer exactly what to do with any cover that must wait.",
+    "role": "Aunt Zuhra can’t sew on Friday now, so Nodira’s calendar is wrong. You are helping Nodira and Kamola.",
+    "goal": "Turn the calendar and the fabric list into a new plan that Kamola can use.",
     "constraints": [
-      "Use the original Tuesday 10:00 pickup with Lina for both blue covers in the big bag and Wednesday 15:30 pickup with Noor for the two yellow covers in the small bag. Use the change below for your revised plan.",
-      "Leave the green and cream fabric in the fabric box for next week.",
-      "On the second trip you can carry only one small bag. A blue cover is too big for that bag.",
-      "Keep Blue 1 and the two yellow covers for the story room. Under the change, Blue 2 is for the quiet room.",
-      "Enter rooms only when they are free. Allow five minutes from the front desk to either room. You can reach both rooms on the same visit only if both are free when you arrive at them.",
-      "On the revised second visit you must leave the hall by 15:45 to catch your bus."
+      "Today is Wednesday. The cushions must be ready for Mr Sobir on Saturday at 2:00.",
+      "You have to collect the fabric: Mrs Petrova is at home every afternoon, Mr Aziz comes home at 6:00, the Kim family is at home all day, and Laylo is leaving on Thursday morning.",
+      "Aunt Zuhra can sew only on Saturday from 8:00. She has two machines.",
+      "One person can sew two cushions in an hour on one machine."
     ],
-    "change": "The second errand and pickup move to Tuesday 12 October at 15:30 with Noor at the front desk. Blue 2 now goes to the quiet room. In this version, a new 09:00 to 16:00 booking replaces the quiet room’s earlier availability, but the story room is free after noon. Noor can keep a blue cover behind the desk. Evening volunteer Kit can take it to the quiet room at 16:10 if you leave a clear note.",
+    "change": "Mr Sobir calls. More children are coming, so the library needs twelve cushions, not ten. And his car has a problem. He can come at 1:00 with a friend’s car, or on Sunday at 9:00 in the morning.",
     "deliverables": [
-      "Make two tables, one for the original plan and one for the revised plan. Give each table exactly two visit rows with pickup date and time, contact, bag contents and what happens to each cover.",
-      "Make one desk label for the cover that must wait. Give its number, where it waits, its final room and who takes it there at what time.",
-      "Write a 50–90-word handover note to Kit. State what happened on each visit, what is waiting at the desk and what Kit is doing at 16:10. Use the present continuous for at least one confirmed arrangement.",
-      "Write a two-sentence check. Explain why you cannot deliver Blue 2 yourself and why the yellow covers can still go to the story room on the second visit."
+      "A list for Wednesday: which houses, in what order and at what time",
+      "A plan for Saturday with times and names",
+      "A message to Mr Sobir: choose a time and say how many cushions will be ready",
+      "A note for Kamola with three things she needs to know"
     ],
     "checklist": [
-      "My original plan gets the blue covers into the story room before Tuesday’s booking and the yellow covers there after Wednesday’s pickup.",
-      "My revised plan puts Blue 1 in the story room on the morning visit and leaves Blue 2 with Noor before I leave.",
-      "My revised afternoon visit starts at 15:30 and gives me time to deliver the small bag before leaving by 15:45.",
-      "My label and note both tell Kit to take Blue 2 to the quiet room at 16:10, after the room is free.",
-      "My two plans account for exactly four finished covers each and leave the unfinished fabric in the fabric box."
+      "We visit Laylo on Wednesday and Mr Aziz after six.",
+      "I count the hours and the cushions on Saturday.",
+      "My message to Mr Sobir gives one clear time.",
+      "I say where the extra fabric is coming from.",
+      "Kamola can use my plan without calling me."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Read the two titles and look at the days. What is the big day? Step 2. Read the calendar. In the first box, write one plan for each day in three or four words. Step 3. Read the fabric list. Make a table: name, thing, number of cushions, problem. Step 4. Answer the questions. Some of them need both texts. In the second box, show how you counted the cushions. Step 5. What is a problem in Nodira’s plan for Wednesday? How can she fix it? Step 6. In the last box, write 50 to 60 words to someone who wants to help: what is ready, what is not ready, and what can this person do?",
+    "listening": "Step 1. Have Nodira’s calendar in front of you. Listen to Aunt Zuhra and change the plan. Step 2. Listen again. In the first box, write the old plan, the new plan and the reason. Step 3. Listen to Mr Sobir. Write three numbers and what they mean. Step 4. Answer the questions. Step 5. Write two sentences with I’m or we’re and ing in the second box. Check them with the text. Step 6. Retell the news to Kamola. In the last box, write the change that is easiest to forget.",
+    "grammar": "Step 1. Read the rule. Say one plan you have for tomorrow. Do you know the time or the place? Step 2. Find five plans in Nodira’s calendar with ing. Which verbs in the calendar have no ing? Why? Step 3. Do the questions. In the first box, write now or future for three sentences. Step 4. Write about your next seven days in the second box. Step 5. In the last box, write a short phone talk: you and a friend want to meet, but you are both busy. Find a time!",
+    "vocabulary": "Step 1. Which words are about sewing? Which words can you use anywhere? Write two lists in the first box. Step 2. Open the cards. Look at borrow and lend: “I borrow your pen. You lend me your pen.” Step 3. In the second box, write six sentences about clothes or your home. Step 4. Find four of the words in the fabric list. Step 5. In the last box, write a message to a neighbour: ask for old fabric and say why. Use six words. Step 6. Close the cards and say three things that you can sew, collect and lend.",
+    "speaking": "Step 1. In the first box, write the old plan and the new plan in short words. Step 2. Call Kamola and record it. Step 3. Listen. Do you say when? Do you use I’m and we’re? Write two corrections in the second box. Step 4. Open the new situation. Look at the clock on Saturday: 8, 9, 10, 11, 12, 1, 2. When is Kamola free? Call her again. Step 5. In the last box, write the final plan in two sentences.",
+    "writing": "Step 1. Choose your project. In the first box, write three days and one action for each day. Step 2. Write your message in the second box. Ask for one thing only. It is easier to say yes to one thing! Step 3. Read it as your friend. Can you answer it? Step 4. Open the new situation. Two things changed. Write the new message in the last box. Put the change first. Step 5. Check am, is, are and ing. Then write one sentence about what you changed and why.",
+    "immersion": "Step 1. In the first box, write what you have today and what you need by Saturday. Step 2. Make two different plans for Wednesday. Which one is easier? Step 3. Write your list for Wednesday and your plan for Saturday in the second box. How long do ten cushions take on two machines? Step 4. Open the new situation. How long do twelve cushions take? Which time is better for Mr Sobir? Step 5. In the last box, write the message and the note for Kamola. Read the note as Kamola. What else does she need to know?"
   }
 }

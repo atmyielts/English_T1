@@ -1,0 +1,158 @@
+{
+  "item": {
+    "slug": "c2-when-noon-was-a-local-matter",
+    "title": "When Noon Was a Local Matter",
+    "level": "C2",
+    "summary": "Before the railways every British town kept its own time. Giving it up took forty years and a court case.",
+    "content_markdown": "On the front of the old Corn Exchange in Bristol there is a clock with two minute hands. They go round together, one of them always ten minutes ahead of the other, like a pair of sentries who have quarrelled. The one in front shows the time in London. The one behind shows the time in Bristol, or rather what used to be the time in Bristol, when the city had one of its own.\n\nThere was nothing eccentric about this. Noon is, on average, the time when the sun stands highest, and since the earth turns towards the east it comes to London some ten minutes before it comes to a city a hundred and seventy kilometres to the west. Every town in Britain set its clocks accordingly. Oxford was five minutes behind the capital, Leeds six, and Barrow, on the north-west coast, nearly thirteen. Nobody was inconvenienced. A traveller by coach was on the road for so many hours, and arrived so much later than anyone had promised, that ten minutes had no opportunity to make themselves felt. Local time was not a mistake waiting to be corrected. It was a fair account, fairer in its way than ours, of the one thing it claimed to describe.\n\nThe railways changed the size of a minute. Trains running in opposite directions on a single timetable could not be allowed several opinions about when they were due, and in November 1840 the Great Western Railway ordered London time to be kept at all its stations. Others followed. In 1847 the body that coordinated the companies’ business recommended Greenwich time to every one of them. So there were now two times in a town, one at the station and one everywhere else, and passengers had to remember which they were living in. Presently signals sent by electric telegraph made it possible for a clock hundreds of kilometres from Greenwich to be put right by it every day.\n\nIt is usual to tell what came next as the triumph of convenience, with a few comic clergymen holding out against it, and there is something in that. By 1855, it has been estimated, ninety-eight per cent of Britain’s towns and cities had gone over to Greenwich time. Exeter was among the stubborn ones. Its people took their time from the cathedral clock, and the Dean was in no hurry to have his clock corrected by a railway company. He gave way in the autumn of 1852, a matter of weeks after Bristol. But the resistance was not simply foolish. What was being asked of these places was that noon should cease to be, even roughly, something one could see. A shepherd with a stick in the ground had once been nearly as good an authority as an astronomer. From now on, the right time was a message, and it came from somewhere else.\n\nMeanwhile, a curious thing had been left undone. The country had changed its clocks and nobody had changed the law. This came to light in Dorchester in November 1858, when a case was to be heard at ten in the morning. The judge took his seat as the clock in the court, which kept Greenwich time, was striking the hour. The defendant’s side was not there, and he found against the defendant. Shortly afterwards they walked in, on time by the clock of the town. They asked for the case to be heard again, and the higher court which considered the matter agreed that it must be. Ten o’clock, the judges held, meant ten o’clock in the place where the court was sitting, unless something else had been stated. The railways, the post office and very nearly every town hall in the land were keeping one time. The law of England, asked directly, preferred the sun.\n\nIt went on preferring it for another twenty-two years. Only in August 1880 did Parliament pass a short act declaring that, wherever a time was mentioned in a legal document in Great Britain, Greenwich time was meant. By then it was the merest tidying up. Most of those affected by the act must have supposed that it had been the law already.\n\nI have stood in front of the clock in Bristol and watched people notice it. They look at it, they look at their telephones, and they decide that it is broken. It keeps excellent time. It is only that it goes on answering two questions, what is the hour, and what is the hour here, where the rest of us have forgotten that there used to be a second one.",
+    "category": "History",
+    "theme": "how Britain came to share one time",
+    "tone": "sky",
+    "read_time_minutes": 5,
+    "is_hot": false,
+    "metadata": {
+      "genre": "historical account",
+      "word_count": 768
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the writer’s main interest in this account?",
+        "options": [
+          "The technical difficulties that the railway companies had to overcome",
+          "The mistakes that were caused by the inaccuracy of the older clocks",
+          "The gradual loss of an idea of time that had once made good sense",
+          "The rivalry between London and the larger cities of western England"
+        ],
+        "answer_index": 2,
+        "explanation": "The writer stresses that local time was a fair account of what it described and ends with a question that people have “forgotten”."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why had the differences between towns caused so little trouble before the railways?",
+        "options": [
+          "Journeys were too slow and uncertain for a few minutes to matter.",
+          "People seldom had any reason to travel from one town to another.",
+          "Coach drivers corrected their watches in every town they reached.",
+          "Few people owned a clock that was accurate enough to show them."
+        ],
+        "answer_index": 0,
+        "explanation": "Coach travellers arrived “so much later than anyone had promised, that ten minutes had no opportunity to make themselves felt”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “The railways changed the size of a minute” mean?",
+        "options": [
+          "Railway clocks were made to run faster than ordinary ones.",
+          "Passengers felt that time passed more slowly on a train.",
+          "Towns had to shorten their day in order to match London.",
+          "A minute now had consequences that it had not had before."
+        ],
+        "answer_index": 3,
+        "explanation": "Trains sharing a timetable “could not be allowed several opinions about when they were due”, so small differences became important."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the writer suggest about those who resisted the change?",
+        "options": [
+          "They were mostly churchmen who disliked any kind of new machinery.",
+          "They were giving up something real, namely time that anyone could check.",
+          "They failed to understand how much money the railways would bring in.",
+          "They would have accepted it sooner if the companies had been politer."
+        ],
+        "answer_index": 1,
+        "explanation": "The resistance “was not simply foolish”: noon would “cease to be, even roughly, something one could see”, and the right time would become “a message”."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "On what ground was the Dorchester case to be heard again?",
+        "options": [
+          "The clock in the courtroom was found not to have been working.",
+          "The judge had taken his seat before the hour had been reached.",
+          "The time fixed for a hearing was held to mean the local time.",
+          "The defendant’s side had never been told when it would begin."
+        ],
+        "answer_index": 2,
+        "explanation": "The higher court held that ten o’clock “meant ten o’clock in the place where the court was sitting”."
+      },
+      {
+        "id": "q6",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What is the tone of the sentence “The law of England, asked directly, preferred the sun”?",
+        "options": [
+          "Indignant, because the judges had ignored what the public wanted",
+          "Quietly amused by the gap between the law and everyday practice",
+          "Regretful, because the decision delayed a useful change for years",
+          "Admiring of the judges’ courage in standing up to the railways"
+        ],
+        "answer_index": 1,
+        "explanation": "The writer enjoys the contrast: almost everyone used Greenwich time, yet the official answer was the old one."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Bristol went over to Greenwich time before Exeter did.",
+        "answer": "true",
+        "explanation": "The Dean of Exeter gave way in the autumn of 1852, “a matter of weeks after Bristol”."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "In the late 1850s most British towns were still keeping their own local time.",
+        "answer": "false",
+        "explanation": "By 1855 about ninety-eight per cent of towns and cities “had gone over to Greenwich time”."
+      },
+      {
+        "id": "q9",
+        "type": "headings",
+        "skill": "reading.main_idea",
+        "prompt": "Choose the best heading for each numbered paragraph.",
+        "options": [
+          "One country, two times in every town",
+          "A verdict that surprised the clocks",
+          "The first passengers to miss a train",
+          "Suited to the place it described",
+          "What the reluctant towns stood to lose",
+          "A law that arrived after the fact"
+        ],
+        "items": [
+          {
+            "paragraph": 2,
+            "answer_index": 3
+          },
+          {
+            "paragraph": 3,
+            "answer_index": 0
+          },
+          {
+            "paragraph": 4,
+            "answer_index": 4
+          },
+          {
+            "paragraph": 5,
+            "answer_index": 1
+          },
+          {
+            "paragraph": 6,
+            "answer_index": 5
+          }
+        ],
+        "explanation": "The paragraphs describe local time, the arrival of railway time beside it, the resistance and its meaning, the court case, and the late act of Parliament."
+      }
+    ]
+  },
+  "children": []
+}

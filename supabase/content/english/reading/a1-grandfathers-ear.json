@@ -1,0 +1,123 @@
+{
+  "item": {
+    "slug": "a1-grandfathers-ear",
+    "title": "Grandfather’s Ear",
+    "level": "A1",
+    "summary": "A family has its first video call, and something funny is on the screen.",
+    "content_markdown": "Grandfather has a new phone. His daughter Nargiza lives in Canada, and now they can have a video call every Friday.\n\nOn the first Friday, the phone rings. Grandfather presses the green button. “Hello, Nargiza!” he says, and he puts the phone to his ear.\n\nIn Canada, Nargiza and her two boys look at their screen. They can’t see Grandfather’s face. They can only see a very big ear!\n\n“Dad, move the phone away from your ear,” says Nargiza.\n\n“But then I can’t hear you!” says Grandfather. The boys laugh and laugh.\n\nHis neighbour comes in and puts the phone on the table, next to the teapot. Now Grandfather can see his daughter, the two boys and snow in the window behind them. They talk for an hour.\n\n“Same time next Friday,” he says. Then he smiles and puts his ear to the phone again. “This is for the boys.”",
+    "category": "Fiction",
+    "theme": "a first video call",
+    "tone": "lavender",
+    "read_time_minutes": 2,
+    "is_hot": false,
+    "metadata": {
+      "genre": "story",
+      "word_count": 150
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is funny about the first call?",
+        "options": [
+          "Grandfather calls the wrong family.",
+          "The boys cannot find their phone.",
+          "The neighbour drops the phone.",
+          "The family sees an ear, not a face."
+        ],
+        "answer_index": 3,
+        "explanation": "Nargiza and the boys can only see Grandfather’s very big ear."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does Grandfather put the phone to his ear the first time?",
+        "options": [
+          "He wants to make the boys laugh.",
+          "He thinks he must do this to hear.",
+          "He does not want to show his face.",
+          "He hears a strange sound from the phone."
+        ],
+        "answer_index": 1,
+        "explanation": "When Nargiza asks him to move the phone, he says, “But then I can’t hear you!”"
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Who puts the phone on the table?",
+        "options": [
+          "Nargiza",
+          "One of the boys",
+          "The neighbour",
+          "Grandfather"
+        ],
+        "answer_index": 2,
+        "explanation": "His neighbour comes in and puts it next to the teapot."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does Grandfather put his ear to the phone at the end?",
+        "options": [
+          "He is making a joke for the boys.",
+          "He cannot hear his daughter well.",
+          "He forgets what the neighbour said.",
+          "He wants to finish the call quickly."
+        ],
+        "answer_index": 0,
+        "explanation": "He smiles and says, “This is for the boys.” They laughed at his ear before."
+      },
+      {
+        "id": "q5",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Grandfather and his family talk for ten minutes.",
+        "answer": "false",
+        "explanation": "They talk for an hour."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "They want to talk again next week.",
+        "answer": "true",
+        "explanation": "Grandfather says, “Same time next Friday.”"
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Nargiza’s boys want to visit Grandfather in summer.",
+        "answer": "not_given",
+        "explanation": "The story does not say anything about a visit."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Grandfather presses the ___ button. Behind the boys he can see ___.",
+        "answers": [
+          [
+            "green"
+          ],
+          [
+            "snow"
+          ]
+        ],
+        "word_bank": [
+          "big",
+          "snow",
+          "table",
+          "green"
+        ],
+        "explanation": "He presses the green button, and there is snow in the window behind them."
+      }
+    ]
+  },
+  "children": []
+}

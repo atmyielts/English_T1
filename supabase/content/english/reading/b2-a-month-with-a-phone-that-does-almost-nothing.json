@@ -1,0 +1,138 @@
+{
+  "item": {
+    "slug": "b2-a-month-with-a-phone-that-does-almost-nothing",
+    "title": "A Month with a Phone That Does Almost Nothing",
+    "level": "B2",
+    "summary": "A reviewer gives up her smartphone for thirty days and reports what she missed and what missed her.",
+    "content_markdown": "The phone I carried for the whole of last month makes calls, sends text messages and wakes me up. It has a torch. It has buttons that click. The battery lasts nine days, a fact I have mentioned at every dinner since, and it cost less than the glass I once broke on my last smartphone. I bought it because I had begun to pick up my old phone without knowing why, the way you open a fridge when you are not hungry.\n\n**The first week** was mostly embarrassment. I had not realised how many doors in my city open only for people with a screen. The gym wanted me to scan a code. My bank would not let me send money without its app. At a café the menu was a small black square stuck to the table, and the waiter, who was kind about it, read the whole thing aloud to me. I got lost twice. The second time I asked a man selling melons for directions, and he left his stall and walked me to the corner. I would like to report that this happened often. It happened once.\n\n**By the second week** something had changed, although not in the way that people who write about such experiments usually promise. I did not start a novel or learn the names of trees. I was simply bored, on buses and in queues, and the boredom had an interesting middle. For about four minutes it was unpleasant. After that my mind began to tidy itself, and I would remember that I owed my sister an answer, or see how to end an article. I had been interrupting those four minutes for ten years.\n\n**The third week** was the hard one, and the reason had nothing to do with willpower. My friends organise their lives in a group chat. Nobody meant to leave me out. They told me about things, by text, when they remembered, and they remembered late. I missed a birthday lunch. “We thought you’d seen it,” my friend said, and I understood that my experiment had made work for other people. I could be free of messages only because somebody else was carrying them to me.\n\nSo, should you buy one? If you want to sleep better, probably. I did, though I suspect that leaving any phone in the kitchen would have the same effect and cost nothing. If you travel, drive for a living or have children at school, I can’t recommend it. As an object it is close to perfect. The sound is clear, the keys are pleasant, and dropping it on concrete worries only the concrete.\n\nOn the thirty-first day I put my card back in the smartphone. I have kept the group chat, the bank and the map, and removed nearly everything else. The little phone is in a drawer with its battery still half full. I take it out at weekends, and I warn my friends first.",
+    "category": "Technology",
+    "theme": "living with a basic phone",
+    "tone": "lime",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "product review",
+      "word_count": 495
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "Which sentence best sums up the review?",
+        "options": [
+          "The phone is badly made, but it teaches its owner some useful habits.",
+          "The phone is so good that most people should give up their smartphones.",
+          "The phone is excellent in itself but hard to live with every day.",
+          "The phone is fine for work but not for people with a lot of friends."
+        ],
+        "answer_index": 2,
+        "explanation": "As an object it is “close to perfect”, but the reviewer lists people who should not buy it and goes back to a smartphone."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the reviewer compare picking up her phone to opening a fridge?",
+        "options": [
+          "To describe a habit that had no real purpose",
+          "To suggest that phones make people eat more",
+          "To explain why she was often awake at night",
+          "To show how much she depended on the phone for work"
+        ],
+        "answer_index": 0,
+        "explanation": "She did it “without knowing why”, just as people open a fridge when they are not hungry."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does she suggest by “It happened once”?",
+        "options": [
+          "She had expected people to be less helpful than they were.",
+          "She did not get lost again after the first week was over.",
+          "She was sorry not to have thanked the man properly.",
+          "She does not want to make the experience sound better than it was."
+        ],
+        "answer_index": 3,
+        "explanation": "She “would like to report” that such kindness was frequent, but honestly admits that it was not."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What did she learn from the missed birthday lunch?",
+        "options": [
+          "Her friends had been annoyed by the experiment from the start.",
+          "Her freedom depended on extra effort from other people.",
+          "Text messages often arrive much later than they should.",
+          "Group chats are the best way of keeping up with friends."
+        ],
+        "answer_index": 1,
+        "explanation": "She could be free of messages “only because somebody else was carrying them to me”."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “had an interesting middle” mean in the third paragraph?",
+        "options": [
+          "The most enjoyable part of a journey came halfway through it.",
+          "She was bored only when she was in the centre of the city.",
+          "Something useful happened if she let the boredom continue.",
+          "She found boredom interesting to write about in an article."
+        ],
+        "answer_index": 2,
+        "explanation": "After about four unpleasant minutes her mind “began to tidy itself” and useful thoughts arrived."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "The reviewer thinks better sleep requires buying a phone like this one.",
+        "answer": "false",
+        "explanation": "She suspects that leaving any phone in the kitchen would do the same and cost nothing.",
+        "variant": "yes_no"
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The man selling melons had met the reviewer before.",
+        "answer": "not_given",
+        "explanation": "He leaves his stall to help her, but nothing is said about any earlier meeting."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "After the experiment she used her smartphone for fewer things than before.",
+        "answer": "true",
+        "explanation": "She kept three things on it and “removed nearly everything else”."
+      },
+      {
+        "id": "q9",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "At the café the menu was a black ___ on the table. When the month ended she kept the group chat, the bank and the ___ on her smartphone.",
+        "answers": [
+          [
+            "square"
+          ],
+          [
+            "map"
+          ]
+        ],
+        "word_bank": [
+          "gym",
+          "square",
+          "map",
+          "torch"
+        ],
+        "explanation": "The menu could be opened only with a screen. The last paragraph lists the three things she kept."
+      }
+    ]
+  },
+  "children": []
+}

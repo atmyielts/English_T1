@@ -1,134 +1,267 @@
 {
   "item": {
     "slug": "b2-brief-a-speaker-on-room-change",
-    "title": "Brief a guest speaker on a room change",
+    "title": "Two events, one hall",
     "level": "B2",
     "mission_type": "workplace",
-    "context_text": "A public talk has moved to a different venue on the same campus. You coordinate with a guest who is arriving from out of town.",
-    "objective_text": "Communicate the venue and timing change and make the contingency clear.",
-    "target_grammar": "Sequencing with once and unless; signalling a change politely.",
+    "context_text": "You organise public talks at a university. For Thursday evening you booked Hall A for Dr Farida Nazar, who studies how old bridges fail. This morning Jonas, who looks after the rooms, called: the mathematics department needs the same hall for a memorial evening. A professor who taught there for thirty-one years has died.",
+    "objective_text": "Weigh two fair claims to the same room, propose a solution to the guest who loses most by it, and defend it to a colleague.",
     "target_vocabulary": [
-      "venue",
-      "rehearsal",
-      "entrance",
-      "backup",
-      "step-free"
+      "memorial",
+      "to be entitled to",
+      "capacity",
+      "unpublished",
+      "to give way",
+      "to turn people away",
+      "in return"
     ],
     "success_conditions": [
-      "Communicate the venue and timing change and make the contingency clear.",
-      "Name Studio 4",
-      "Confirm 17:50",
-      "Recommend sending or carrying the file",
-      "Give the new room",
-      "Give the west entrance",
-      "Give the 18:30 start"
-    ]
+      "Work out what each side really needs",
+      "Put a proposal to Dr Nazar that takes her reasons into account",
+      "Leave the decision to her",
+      "Tell Jonas what you expect in return"
+    ],
+    "cultural_note": "If you ask somebody to give up something they’re entitled to, say so openly. “You have every right to keep the hall” makes a yes more likely, because the other person can be generous and doesn’t have to be a victim."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Check the details",
-      "instructions": "Read the message and use its details to answer the questions.",
-      "prompt_text": "EVENT UPDATE\nThe 18:30 climate talk has moved from Hall A to Studio 4. Use the west entrance for step-free access. Sound check remains 17:50. Speakers may send slides by 16:00 or bring a local copy. Guest Wi-Fi works in the lobby only, so a link alone is not enough for the presentation.",
-      "target_skill_key": "reading.detail",
-      "estimated_minutes": 3,
+      "title": "Read what everybody has told you",
+      "instructions": "Nobody in these messages is being unreasonable, and that’s the problem. As you read, note who needs what, and which facts would allow another arrangement.",
+      "estimated_minutes": 5,
+      "prompt_text": "JONAS, ROOMS\nThe family have asked for Hall A because Professor Lindqvist gave every one of her first-year lectures there. They expect about three hundred former students, some of them from abroad. They begin at seven, but the choir and the family need the room from six. I told them it was booked. They said they’d understand. I almost wish they’d shouted at me.\nIf you want my opinion, keep the hall. You booked it in March, and I’ve put up three hundred posters with “Hall A, 18:30” on them. All I have left is Studio 4, which seats ninety.\n\nMEI, YOUR ASSISTANT\nWe have 140 registrations. For free talks about a third usually don’t turn up, but this one has been in the newspaper, so I wouldn’t bet on it. I asked Dr Nazar whether we could show the talk on a screen in the foyer as well. She said no: half of her results are unpublished, and she doesn’t want them filmed or streamed.\n\nDR NAZAR\nLooking forward to Thursday! My train gets in at 16:10, and the station is ten minutes away. I’ll speak for fifty minutes, and I’d like to keep a good half hour for questions. That’s usually when I learn something. By the way, I was a student in this city myself, though I was hopeless at mathematics.\n\nMEI AGAIN\nSilly idea, perhaps: does it have to be half past six?",
       "questions": [
         {
-          "prompt": "What should a presenter with slides stored online do?",
+          "prompt": "Why does Jonas “almost wish they’d shouted” at him?",
           "options": [
-            "Plan to load the link from Studio 4 during the talk.",
-            "Bring a local copy or send the slides by 16:00.",
-            "Present from the lobby so the slides can load."
-          ],
-          "answer_index": 1,
-          "explanation": "The presentation room lacks guest Wi-Fi. Sending the slides in advance or carrying a local copy gives the team access."
-        },
-        {
-          "prompt": "Which arrangement did the venue change leave in place?",
-          "options": [
-            "The previous hall",
-            "The entrance to the old venue",
-            "The sound check time"
+            "He would have had a reason to complain to the department",
+            "He thinks the family didn’t explain the problem properly",
+            "It would have been easier to refuse an angry family"
           ],
           "answer_index": 2,
-          "explanation": "The notice says sound check remains at 17:50."
+          "explanation": "The family were understanding, and that makes it harder to say no to them."
+        },
+        {
+          "prompt": "Why is Studio 4 a risk even if a third of the people stay away?",
+          "options": [
+            "There could still be more people than seats",
+            "It is much too far from the station for Dr Nazar",
+            "The room can’t be used until six o’clock"
+          ],
+          "answer_index": 0,
+          "explanation": "Two thirds of 140 is about 93, and the studio seats ninety. After the newspaper article more people than usual may come."
+        },
+        {
+          "prompt": "What makes an earlier start in Hall A possible?",
+          "options": [
+            "The family would be happy to begin later",
+            "Dr Nazar will be in the city in the afternoon",
+            "Jonas could change the posters in time"
+          ],
+          "answer_index": 1,
+          "explanation": "She arrives at 16:10, ten minutes away, so she could start at half past four or a little later, before the family need the hall."
+        },
+        {
+          "prompt": "If the talk begins at 16:35, what does Dr Nazar have to accept?",
+          "options": [
+            "A screen outside for the people who can’t find a seat",
+            "A shorter talk and no questions from the audience",
+            "Little time to prepare and perhaps fewer listeners"
+          ],
+          "answer_index": 2,
+          "explanation": "From 16:35, fifty minutes and half an hour of questions end at 17:55, just before six. But she has only just arrived, and many people are still at work."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send an updated speaker brief",
-      "instructions": "Notify the speaker of the new room, confirm the sound check, and give one reliable option for slides.",
-      "prompt_text": "Speaker: I have the original Hall A invite. Could you confirm what I need to know?",
-      "target_skill_key": "writing.task_completion",
-      "estimated_minutes": 6,
-      "goal": "Give the correct room, sound check and slide backup.",
+      "title": "Put a proposal to Dr Nazar",
+      "instructions": "Decide what you’d like to ask her: an earlier start in Hall A, the smaller room at the old time, or another day. Explain why you’re asking, and be open about what it would cost her. She has every right to say no, so ask and don’t announce.",
+      "prompt_text": "Dr Nazar: You tried to call me? I hope nothing’s wrong with Thursday.",
+      "estimated_minutes": 8,
+      "min_words": 65,
+      "goal": "Dr Nazar can decide freely, because she knows the reason, the proposal and its disadvantages.",
+      "model_answer": "Dear Dr Nazar, nothing’s wrong, but I have a favour to ask. A mathematics professor who taught here for thirty-one years has died, and her family would like to hold the memorial evening in Hall A on Thursday. They need it from six. Would you be willing to start at 16:35 instead of half past six? You’d have the big hall and all your time, but you’d come almost straight from the train, and some people couldn’t come because of work. The hall is yours if you’d rather keep it. I’ll respect either answer.",
       "points": [
         {
-          "label": "Name Studio 4",
+          "label": "Give the reason",
           "any": [
-            "Studio 4",
-            "Studio Four"
+            "memorial",
+            "died",
+            "death",
+            "passed away",
+            "funeral",
+            "professor",
+            "lindqvist",
+            "family",
+            "mathematics",
+            "maths",
+            "remember*",
+            "in memory"
           ]
         },
         {
-          "label": "Confirm 17:50",
+          "label": "Make a concrete proposal",
           "any": [
-            "17:50",
-            "5:50",
-            "ten to six"
+            "earlier",
+            "16 35",
+            "16 30",
+            "4 30",
+            "4 35",
+            "five",
+            "17 00",
+            "5 pm",
+            "half past four",
+            "quarter to five",
+            "studio 4",
+            "studio",
+            "smaller",
+            "another day",
+            "another date",
+            "friday",
+            "next week",
+            "other room",
+            "different room",
+            "move your talk",
+            "postpone"
           ]
         },
         {
-          "label": "Recommend sending or carrying the file",
+          "label": "Say what it would cost her",
           "any": [
-            "16:00",
-            "4 pm",
-            "local copy",
-            "USB",
-            "offline copy"
+            "fewer",
+            "less",
+            "work",
+            "not much time",
+            "little time",
+            "straight",
+            "train",
+            "seats",
+            "ninety",
+            "90",
+            "no seat",
+            "turn away",
+            "smaller",
+            "disadvantage",
+            "unfortunately",
+            "downside",
+            "rush*",
+            "tired",
+            "short*",
+            "miss",
+            "wouldn’t be able",
+            "couldn’t",
+            "can’t come",
+            "a problem",
+            "rest",
+            "already bought",
+            "ticket",
+            "again",
+            "difficult",
+            "inconvenien*"
+          ]
+        },
+        {
+          "label": "Leave the decision to her",
+          "any": [
+            "would you",
+            "could you",
+            "if you",
+            "your decision",
+            "up to you",
+            "right to",
+            "what do you think",
+            "let me know",
+            "do you think",
+            "agree",
+            "willing",
+            "prefer",
+            "rather",
+            "feel free",
+            "say no",
+            "mind"
           ]
         }
-      ],
-      "model_answer": "Hi Farida, the talk has moved to Studio 4. Sound check is still at 17:50. Please send the slides by 16:00 or bring an offline copy because guest Wi-Fi doesn't reach the studio.",
-      "min_words": 32
+      ]
     },
     {
       "kind": "speak",
-      "title": "Guide a guest to the venue",
-      "instructions": "Give the step-free route and the talk time. Explain what has moved.",
-      "prompt_text": "Guest: Is the talk still in Hall A? I need a step-free route.",
-      "target_skill_key": "speaking.task_completion",
-      "estimated_minutes": 4,
-      "goal": "Redirect the guest using the west entrance and confirm the start.",
+      "title": "Convince Jonas",
+      "instructions": "Dr Nazar has agreed to begin at 16:35 in Hall A. Jonas is annoyed about his posters and thinks you’re too soft. Tell him what has been decided and why it’s worth it. Then say what you need from him, or from the mathematics department, in return.",
+      "prompt_text": "Jonas: So we give way, and I can start again with three hundred posters? We were first!",
+      "estimated_minutes": 3,
+      "min_words": 40,
+      "goal": "Jonas understands the decision and knows what he has to do by Thursday.",
+      "model_answer": "You’re right, we were first, and nobody can take that away from us. But the talk can move by two hours, and a memorial for three hundred people can’t move anywhere. Dr Nazar will speak at 16:35 in the same hall, so she loses nothing but a quiet cup of tea. The mathematics department can help us: ask them for five students who’ll put stickers with the new time on your posters tomorrow.",
       "points": [
         {
-          "label": "Give the new room",
+          "label": "Say what has been decided",
           "any": [
-            "Studio 4",
-            "Studio Four"
+            "16 35",
+            "4 35",
+            "half past four",
+            "twenty five to five",
+            "earlier",
+            "agreed",
+            "same hall",
+            "hall a",
+            "both",
+            "two hours",
+            "start at",
+            "starts at",
+            "begin*",
+            "dr nazar",
+            "she said yes"
           ]
         },
         {
-          "label": "Give the west entrance",
+          "label": "Say why it is worth it",
           "any": [
-            "west entrance",
-            "west doors",
-            "west side"
+            "memorial",
+            "family",
+            "professor",
+            "thirty one",
+            "31",
+            "died",
+            "three hundred",
+            "former students",
+            "abroad",
+            "only place",
+            "once",
+            "can’t move",
+            "lectures",
+            "because",
+            "respect",
+            "cannot move",
+            "can not move"
           ]
         },
         {
-          "label": "Give the 18:30 start",
+          "label": "Say what you want in return",
           "any": [
-            "18:30",
-            "6:30",
-            "half past six",
-            "six thirty"
+            "sticker*",
+            "poster*",
+            "help",
+            "students",
+            "department",
+            "email",
+            "write to",
+            "registered",
+            "sign*",
+            "tell everyone",
+            "inform",
+            "ask them",
+            "could you",
+            "can you",
+            "please",
+            "by six",
+            "finish*",
+            "in return",
+            "they can",
+            "clear"
           ]
         }
-      ],
-      "model_answer": "It's now in Studio 4. Go in through the west entrance for step-free access. The talk still starts at 6:30.",
-      "min_words": 18
+      ]
     }
   ]
 }

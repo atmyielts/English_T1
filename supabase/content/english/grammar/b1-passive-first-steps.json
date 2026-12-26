@@ -1,0 +1,201 @@
+{
+  "item": {
+    "slug": "b1-passive-first-steps",
+    "title": "Made by hand, built in 1978: first steps in the passive",
+    "level": "B1",
+    "focus_area": "passive-present-and-past",
+    "explanation_text": "In an active sentence, the subject does the action: “Someone stole my bike.” In a passive sentence, the subject receives it: “My bike was stolen.” We choose the passive when we do not know who did the action, when it is not important, or when it is obvious: “The road was repaired last month.”\n\nMake it with be and a past participle (made, built, sent, cleaned). The tense is in be. For the present, use am, is or are: “These carpets are made by hand.” For the past, use was or were: “The school was built in 1978.” In questions and negatives, be moves or takes not: “When was it built?” “Breakfast isn't included.” If you want to name the person, use by: “The photo was taken by my uncle.”\n\nSome verbs cannot be passive because they never have an object: happen, arrive, die, come. Say “The accident happened at seven”, not “was happened”.\n\nIn Uzbek, the passive is an ending inside one word (qurildi), and Russian often uses -ся or a short form without a present-tense verb be (дом построен). So learners lose be and say “The house built in 1990.” In English, be is never optional here.",
+    "contrast_text": "“The chef prepares the soup every morning” is about the chef. “The soup is prepared every morning” is about the soup, and the reader can guess who makes it.",
+    "common_error_pattern": "Leaving out be (“The house built in 1990”), because Uzbek qurildi is one word and Russian построен can stand without a verb. Or making verbs like happen passive (“It was happened”). Use be + past participle, and only with verbs that take an object.",
+    "tags": [
+      "B1",
+      "passive",
+      "present simple",
+      "past simple"
+    ],
+    "examples": [
+      {
+        "bad": "This bridge built in 1950.",
+        "good": "This bridge was built in 1950."
+      },
+      {
+        "bad": "The letters was sent on Monday.",
+        "good": "The letters were sent on Monday."
+      },
+      {
+        "bad": "What was happened to your hand?",
+        "good": "What happened to your hand?"
+      },
+      {
+        "bad": "Cheese is make from milk.",
+        "good": "Cheese is made from milk."
+      },
+      {
+        "bad": "The song was written from her brother.",
+        "good": "The song was written by her brother."
+      }
+    ],
+    "status": "published",
+    "sort_order": 420
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Police news",
+      "instructions": "Choose the right form.",
+      "prompt_text": "The thief ___ near the station last night. (was caught / caught)",
+      "accepted_answers": [
+        "was caught"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A bad morning",
+      "instructions": "Choose the right form.",
+      "prompt_text": "The accident ___ at seven in the morning. (happened / was happened)",
+      "accepted_answers": [
+        "happened"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An old photograph",
+      "instructions": "Choose the right word.",
+      "prompt_text": "This photo was taken ___ my grandfather. (from / with / by)",
+      "accepted_answers": [
+        "by"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In a carpet shop",
+      "instructions": "Write the present passive of the verb in brackets.",
+      "prompt_text": "These carpets ___ by hand, so each one is a little different. (make)",
+      "accepted_answers": [
+        "are made"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "School history",
+      "instructions": "Write the past passive of the verb in brackets.",
+      "prompt_text": "Our school ___ in 1978. (build)",
+      "accepted_answers": [
+        "was built"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The wrong address",
+      "instructions": "Write the past passive of the verb in brackets.",
+      "prompt_text": "Two of my parcels ___ to the wrong address last week. (send)",
+      "accepted_answers": [
+        "were sent"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A cheap hotel",
+      "instructions": "Write the present passive of the words in brackets.",
+      "prompt_text": "Breakfast ___ in the price, so you pay for it separately. (not / include)",
+      "accepted_answers": [
+        "isn't included",
+        "is not included",
+        "'s not included"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Birthday cake",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "The cake was maked by my cousin.",
+      "accepted_answers": [
+        "The cake was made by my cousin."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A silent letter",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "The first letter of this word is not pronounce.",
+      "accepted_answers": [
+        "The first letter of this word is not pronounced.",
+        "The first letter of this word isn't pronounced."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A stolen bike",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "When your bike was stolen?",
+      "accepted_answers": [
+        "When was your bike stolen?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Waiting for marks",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "announced / the / results / when / were / exam",
+      "accepted_answers": [
+        "When were the exam results announced?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Clean windows",
+      "instructions": "Write the sentence again. Start with “The windows”. Do not say who does it.",
+      "prompt_text": "Someone cleans the windows every Friday.",
+      "accepted_answers": [
+        "The windows are cleaned every Friday."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "At the border",
+      "instructions": "Write the sentence again. Start with “My passport”. Do not say who did it.",
+      "prompt_text": "They checked my passport twice.",
+      "accepted_answers": [
+        "My passport was checked twice."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A guide's sentence",
+      "instructions": "You are showing a visitor an old theatre. Write one sentence with the words in brackets. Start with “The theatre”.",
+      "prompt_text": "(open / in 1965 / by a famous singer)",
+      "accepted_answers": [
+        "The theatre was opened in 1965 by a famous singer.",
+        "The theatre was opened by a famous singer in 1965."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.passive-present-and-past"
+    }
+  ]
+}

@@ -7,73 +7,94 @@
     "context_text": "Two volunteer boards use the same administrative office. A proposed amendment appears to allow that office to settle changes that both boards previously approved.",
     "objective_text": "Clarify which decisions can be delegated without removing a board’s existing voice.",
     "target_vocabulary": [
-      "scope",
-      "delegation",
-      "objection",
-      "mandate",
-      "amendment"
+      "incidental",
+      "allocation",
+      "consent",
+      "delegate",
+      "sequence",
+      "outlive"
     ],
     "success_conditions": [
-      "Clarify which decisions can be delegated without removing a board’s existing voice.",
-      "Limit the sequence discretion",
-      "Keep approval with affected boards",
-      "Explain removal of the rule",
-      "Mention the treatment of silence"
+      "Allow changes of order",
+      "Say what must stay the same",
+      "Leave transfers to the board concerned",
+      "Explain what happens to the five-day rule",
+      "Give the office freedom over the order"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the working text",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Current wording: Each board approves changes to its own allocation. The office implements both boards' decisions. Proposed wording: The office may approve incidental changes to the consolidated allocation unless both boards object within five working days. No shared definition of incidental is recorded.",
-      "estimated_minutes": 4,
+      "title": "Read the working text and the comments",
+      "instructions": "Compare the two versions of clause 7 word by word. The new one looks like a small convenience. Whose voice would become weaker, and through which words?",
+      "prompt_text": "CLAUSE 7, CURRENT WORDING\n“Each board approves changes to its own allocation. The office carries out the decisions of both boards.”\n\nCLAUSE 7, PROPOSED WORDING\n“The office may approve incidental changes to the consolidated allocation unless both boards object within five working days.”\n\nWHY THE OFFICE WANTS IT\nIn the spring a supplier of folding chairs was three weeks late. The office wanted to buy the lamps first and the chairs afterwards. Nothing would have cost more and nobody would have gone without. But a change of order counted as a change, one of the boards did not meet for nineteen days, and in the meantime the lamps went up in price.\n\nWHAT THE BOARDS NOTICED\nThe Sports Board has no quarrel with the lamps. Its question is about the word “incidental”, which the draft does not define. Is it incidental to move five per cent from one project to another? The office says that it would never do such a thing, and the board believes the present office. Clauses, it adds, outlive the people who promise to use them gently.\n\nThe Arts Board noticed something else. “Unless both boards object” sounds like protection. Now imagine that the office moves money from Arts to Sports. Arts objects within the hour. Sports, which gains, has no reason to. One objection is not two, and the money moves.\n\nThen there are the five days. These are volunteer boards that meet once a month. Under the draft, silence counts as consent, and in August there is a great deal of silence.\n\nWHERE THEY AGREE\nNobody wants to wait nineteen days over a box of lamps. Both boards would let the office change the sequence of purchases that have already been approved, provided that amounts, purposes and commitments stay as they are and that the office tells them afterwards.",
+      "estimated_minutes": 7,
       "questions": [
         {
-          "prompt": "What happens under the proposal if only one board objects?",
+          "prompt": "Under the proposal, what happens if only one board objects?",
           "options": [
-            "The office automatically loses authority",
-            "The other board must revise the objection",
-            "The stated condition for blocking approval is unmet"
+            "The change can still go ahead",
+            "The change is put off until the boards have met",
+            "The change is cancelled"
           ],
-          "answer_index": 2,
-          "explanation": "The proposed condition requires objections from both boards."
+          "answer_index": 0,
+          "explanation": "Only an objection from both boards would stop it: “One objection is not two, and the money moves.”"
         },
         {
-          "prompt": "What term lacks an agreed scope?",
+          "prompt": "Which word in the proposal has no agreed meaning?",
           "options": [
-            "Office",
-            "Working day",
-            "Incidental"
+            "“consolidated”",
+            "“object”",
+            "“incidental”"
           ],
           "answer_index": 2,
-          "explanation": "The note expressly says incidental is undefined."
+          "explanation": "The Sports Board points out that the draft does not define “incidental”."
+        },
+        {
+          "prompt": "What does the Sports Board mean by “clauses outlive the people”?",
+          "options": [
+            "The present office has broken a promise",
+            "Later staff could use the wording differently",
+            "A clause this old should not be changed at all"
+          ],
+          "answer_index": 1,
+          "explanation": "It trusts the present office, but the wording will still be there when other people work in it."
+        },
+        {
+          "prompt": "What does the story of the lamps show?",
+          "options": [
+            "The office has a real problem with delays",
+            "The office had overspent",
+            "The office chooses its suppliers carelessly"
+          ],
+          "answer_index": 0,
+          "explanation": "A harmless change of order had to wait nineteen days and cost money. Both boards accept that this must improve."
         }
       ]
     },
     {
       "kind": "listen",
       "title": "Hear how each group reads the wording",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "Listen to what each group believes the text allows. They’re reading the same sentence and seeing different things. What exactly is it that one side fears?",
       "prompt_text": "The office wants to shift the order of approved purchases when a supplier is late. One board thinks that is harmless so long as its total and commitments stay fixed. The other points out that the draft could cover moving money between projects, which changes what was approved.",
       "estimated_minutes": 4,
       "questions": [
         {
           "prompt": "Which activity is the office trying to handle?",
           "options": [
-            "Dividing a new grant between both boards",
-            "Withdrawing every previous commitment",
-            "Reordering purchases without necessarily changing their substance"
+            "Sharing out a new grant",
+            "Changing the order of purchases",
+            "Cancelling purchases when a supplier is late"
           ],
-          "answer_index": 2,
+          "answer_index": 1,
           "explanation": "A supplier delay motivates a scheduling change."
         },
         {
           "prompt": "What feared action is broader than that purpose?",
           "options": [
-            "Delaying an approved order",
-            "Updating the office calendar",
-            "Changing the allocation between projects"
+            "Buying something cheaper than the board had approved",
+            "Paying a supplier before the goods have been delivered",
+            "Taking money from one project to pay for another"
           ],
           "answer_index": 2,
           "explanation": "A transfer can change an actual board decision."
@@ -83,32 +104,58 @@
     {
       "kind": "speak",
       "title": "Give a chair’s intervention",
-      "prompt_text": "The office asks for a faster decision route but cannot defend the phrase ‘both boards object’.",
-      "instructions": "Recognise the legitimate operational need. Separate scheduling discretion from allocation approval. Explain which objection should matter.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Office manager: Without this clause I’m back to waiting nineteen days for a box of lamps!",
+      "instructions": "You chair the meeting. Take the office’s problem seriously. Separate the order of purchases from the division of the money, and say whose objection should be enough to stop a transfer.",
+      "goal": "The office gets the freedom it needs, and no board can lose money against its will.",
       "estimated_minutes": 6,
       "min_words": 40,
       "model_answer": "We can delegate the timing of approved purchases where each allocation and commitment stays unchanged. Moving funds between projects changes what a board approved. A single affected board should be able to object to that transfer without waiting for the other board.",
       "points": [
         {
-          "label": "Separate scheduling authority",
+          "label": "Give the office freedom over the order",
           "any": [
-            "timing of approved purchases",
-            "reordering approved purchases"
+            "order",
+            "sequence",
+            "timing",
+            "first",
+            "dates",
+            "earlier",
+            "later",
+            "schedul*",
+            "when things are bought",
+            "which comes first"
           ]
         },
         {
-          "label": "Keep existing commitments",
+          "label": "Draw the line at the money",
           "any": [
-            "commitment stays unchanged",
-            "commitments remain unchanged"
+            "amount*",
+            "money",
+            "transfer*",
+            "allocation*",
+            "total*",
+            "budget*",
+            "purpose*",
+            "between projects",
+            "funds",
+            "sums"
           ]
         },
         {
-          "label": "Allow one board to object",
+          "label": "Let one board stop a transfer",
           "any": [
-            "single affected board",
-            "one affected board"
+            "one board",
+            "single board",
+            "either board",
+            "one objection",
+            "affected board",
+            "board affected",
+            "board that loses",
+            "that board",
+            "each board",
+            "its own",
+            "one no",
+            "a single"
           ]
         }
       ]
@@ -116,39 +163,67 @@
     {
       "kind": "reply",
       "title": "Send wording and a plain-language rationale",
-      "prompt_text": "The chair wants a short proposed clause followed by an explanation for volunteers.",
-      "instructions": "Limit the clause to sequence changes without altering obligations or totals. Preserve approval from each affected board when amounts or purposes change. Explain what happened to the five-day rule.",
-      "goal": "Clarify which decisions can be delegated without removing a board’s existing voice.",
+      "prompt_text": "Chair: Send me a clause of two or three sentences, and underneath it an explanation that our volunteers will understand.",
+      "instructions": "Limit the office to changes in the order of approved purchases. Say what must stay the same. Say who approves a transfer. In the explanation, say what happens to the rule about five days and why.",
+      "goal": "The clause solves the problem of the lamps, and the volunteers understand why the rest of the draft was dropped.",
       "estimated_minutes": 15,
       "min_words": 70,
       "model_answer": "The office may vary the sequence of approved purchases when the change leaves their purpose, amounts and existing commitments intact. Any transfer between projects requires approval from each affected board. The proposed five-day objection rule is removed because silence under a shared deadline could override a board that is directly affected. This wording gives the office room to manage delays without giving it responsibility for new spending decisions that have not been approved.",
       "points": [
         {
-          "label": "Limit the sequence discretion",
+          "label": "Allow changes of order",
           "any": [
-            "vary the sequence",
-            "change the sequence"
+            "order",
+            "sequence",
+            "timing",
+            "earlier",
+            "schedul*",
+            "dates"
           ]
         },
         {
-          "label": "Keep approval with affected boards",
+          "label": "Say what must stay the same",
           "any": [
-            "approval from each affected board",
-            "approval by each affected board"
+            "amount*",
+            "purpose*",
+            "commitment*",
+            "total*",
+            "unchanged",
+            "stay the same",
+            "remain the same",
+            "sums",
+            "without any change",
+            "same price",
+            "may not alter",
+            "must not change",
+            "may not change",
+            "mustn’t change"
           ]
         },
         {
-          "label": "Explain removal of the rule",
+          "label": "Leave transfers to the board concerned",
           "any": [
-            "five-day objection rule is removed",
-            "remove the five-day rule"
+            "transfer*",
+            "between projects",
+            "one project to another",
+            "from one project",
+            "move money",
+            "moving money",
+            "affected board",
+            "board concerned",
+            "each board"
           ]
         },
         {
-          "label": "Mention the treatment of silence",
+          "label": "Explain what happens to the five-day rule",
           "any": [
-            "silence under a shared deadline",
-            "silence as consent"
+            "five",
+            "5",
+            "silence",
+            "deadline",
+            "time limit",
+            "no answer",
+            "not answer*"
           ]
         }
       ]

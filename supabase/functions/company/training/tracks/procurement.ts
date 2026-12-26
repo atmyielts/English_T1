@@ -7,7 +7,7 @@ export const track = buildTrack({
   summary: [
     "English for buyers and supply chain planners: requesting quotations, specifying goods, payment and delivery terms, chasing suppliers, comparing bids, negotiating, handling disruption and managing quality and ethics.",
     "Английский для закупщиков и планировщиков поставок: запрос предложений, описание товара, условия оплаты и доставки, напоминания поставщикам, сравнение предложений, переговоры, сбои в поставках, качество и этика.",
-    "Xaridorlar va ta’minot rejalashtiruvchilari uchun ingliz tili: narx so‘rash, tovar talablari, to‘lov va yetkazish shartlari, yetkazib beruvchiga eslatish, takliflarni solishtirish, muzokara, uzilishlarni boshqarish, sifat va axloq."
+    "Xarid mutaxassislari va ta’minotni rejalashtiruvchilar uchun ingliz tili: narx so‘rash, tovar talablari, to‘lov va yetkazish shartlari, yetkazib beruvchiga eslatish, takliflarni solishtirish, muzokara, uzilishlarni boshqarish, sifat va halollik."
   ],
   scenarios: [
     {
@@ -49,7 +49,7 @@ export const track = buildTrack({
       persona: "Ms. Fatma Demir, the key account director at a fictional Turkish packaging supplier. She wants a 6 percent price rise because of paper costs. She is an experienced negotiator, friendly, and values long contracts and fast payment. She won't move without getting something in return.",
       learner: "Head of procurement at Navbahor Group",
       setting: "A meeting. Your target is no more than 2 percent. You could offer a 2-year contract instead of 1 year, and 30 days to pay instead of 60. There are two other suppliers you could use.",
-      goal: ["Ask for the reasons, challenge the rise politely, trade contract length and payment terms for a lower rise and summarise.", "Спросите о причинах, вежливо оспорьте повышение, обменяйте срок контракта и условия оплаты на меньшее повышение и подведите итог.", "Sabablarini so‘rang, oshirishga odob bilan e’tiroz bildiring, shartnoma muddati va to‘lov shartlarini kamroq oshirishga almashing va jamlang."],
+      goal: ["Ask for the reasons, challenge the rise politely, trade contract length and payment terms for a lower rise and summarise.", "Спросите о причинах, вежливо оспорьте повышение, обменяйте срок контракта и условия оплаты на меньшее повышение и подведите итог.", "Sabablarini so‘rang, oshirishga odob bilan e’tiroz bildiring, narx kamroq oshishi evaziga uzoqroq shartnoma va qulayroq to‘lov taklif qiling, oxirida kelishuvni jamlang."],
       difficulty: 'hard',
       opening: "Nice to see you. As I mentioned, paper costs are up, so we'll need a six percent increase from January. I'm sure you understand.",
       check: ["Asks for evidence of the cost increase", "Uses alternatives as leverage politely", "Makes conditional offers", "Summarises the final deal"],
@@ -101,7 +101,7 @@ export const track = buildTrack({
         ["Can you send a sample?", "Можете прислать образец?", "Namuna yubora olasizmi?"],
       ],
       words: [
-        ["buyer", "закупщик", "xaridor"],
+        ["buyer", "закупщик", "xarid mutaxassisi"],
         ["supplier", "поставщик", "yetkazib beruvchi"],
         ["price list", "прайс-лист", "narxlar ro‘yxati"],
         ["discount", "скидка", "chegirma"],
@@ -110,7 +110,7 @@ export const track = buildTrack({
         ["quantity", "количество", "miqdor"],
         ["purchasing", "закупки", "xarid"],
       ],
-      setting: ["A buyer at the fictional Navbahor Group calls a packaging supplier in Turkey.", "Закупщик вымышленной Navbahor Group звонит поставщику упаковки в Турции.", "To‘qima Navbahor Group xaridori Turkiyadagi qadoq yetkazib beruvchiga qo‘ng‘iroq qilmoqda."],
+      setting: ["A buyer at the fictional Navbahor Group calls a packaging supplier in Turkey.", "Закупщик вымышленной Navbahor Group звонит поставщику упаковки в Турции.", "Xayoliy Navbahor Group xarid bo‘limi xodimi Turkiyadagi qadoq yetkazib beruvchiga qo‘ng‘iroq qilmoqda."],
       who: ['Buyer', 'Supplier'],
       lines: [
         "Hello, this is Sevara. I work in the purchasing department at Navbahor Group, in Tashkent.",
@@ -126,9 +126,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How do you ask about the price?", ["What do they cost me you?", "How much do they cost?", "How many money?"], 1],
-          ["What is a sample?", ["A small example of a product", "A kind of invoice", "A delivery truck"], 0],
-          ["What is a supplier?", ["A company that buys goods", "A person in HR", "A company that sells goods to you"], 2],
+          ["How do you ask about the price?", ['How many do they cost?', 'How much do they cost?', 'How much money they are?'], 1],
+          ["What is a sample?", ['A small example of a product', "A list of a company's products", 'A discount on a first order'], 0],
+          ["What is a supplier?", ['A company that buys goods from you', 'A company that carries your goods', 'A company that sells goods to you'], 2],
         ),
         gap(["looking", "need", "discount", "minimum", "sample"],
           ["We are ___ for a new supplier.", "looking"],
@@ -177,7 +177,7 @@ export const track = buildTrack({
         ["unit", "единица", "birlik"],
         ["label", "этикетка", "yorliq"],
       ],
-      setting: ["A buyer explains exactly what she needs from a supplier.", "Закупщица подробно объясняет поставщику, что ей нужно.", "Xaridor yetkazib beruvchiga aniq nima kerakligini tushuntirmoqda."],
+      setting: ["A buyer explains exactly what she needs from a supplier.", "Закупщица подробно объясняет поставщику, что ей нужно.", "Xarid mutaxassisi yetkazib beruvchiga aniq nima kerakligini tushuntirmoqda."],
       who: ['Supplier', 'Buyer'],
       lines: [
         "So tell me more about the boxes you need.",
@@ -193,9 +193,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What does 'by the first of June' mean?", ["After the first of June", "No later than the first of June", "Only on the first of June"], 1],
-          ["What is a pallet?", ["A flat base for moving goods", "A type of box lid", "A price"], 0],
-          ["Which is a correct size description?", ["Thirty on twenty big", "It's size is thirty", "Thirty by twenty centimetres"], 2],
+          ["What does 'by the first of June' mean?", ['No later than the first of June', 'At any time after the first of June', 'Not before the first of June'], 0],
+          ["What is a pallet?", ['A strong box for dried fruit', 'A truck for heavy goods', 'A flat base for moving goods'], 2],
+          ["Which is a correct size description?", ['Thirty on twenty centimetres', 'Thirty by twenty centimetres', 'Thirty and twenty of centimetres'], 1],
         ),
         gap(["made", "size", "printed", "weight", "specifications"],
           ["The boxes must be ___ of strong cardboard.", "made"],
@@ -244,7 +244,7 @@ export const track = buildTrack({
         ["shipment", "партия груза", "jo‘natma"],
         ["invoice", "счёт-фактура", "hisob-faktura"],
       ],
-      setting: ["A buyer discusses terms with a supplier in Istanbul over a video call.", "Закупщица обсуждает условия с поставщиком в Стамбуле по видеосвязи.", "Xaridor Istanbuldagi yetkazib beruvchi bilan video qo‘ng‘iroqda shartlarni muhokama qilmoqda."],
+      setting: ["A buyer discusses terms with a supplier in Istanbul over a video call.", "Закупщица обсуждает условия с поставщиком в Стамбуле по видеосвязи.", "Xarid mutaxassisi Istanbuldagi yetkazib beruvchi bilan video qo‘ng‘iroqda shartlarni muhokama qilmoqda."],
       who: ['Buyer', 'Supplier'],
       lines: [
         "Thanks for your quotation, Emre. I have some questions. What's your lead time?",
@@ -262,9 +262,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What is lead time?", ["How long a person leads a team", "The time between order and delivery", "A type of metal"], 1],
-          ["What does 'in advance' mean?", ["Before you get the goods", "After you get the goods", "At the end of the year"], 0],
-          ["Under DAP Tashkent, who usually pays for transport to Tashkent?", ["Customs", "The buyer", "The seller"], 2],
+          ["What is lead time?", ['The time between order and delivery', 'The time you have to pay the invoice', 'The time when an offer is valid'], 0],
+          ["What does 'in advance' mean?", ['On the day you get the goods', 'Before you get the goods', 'Sixty days after delivery'], 1],
+          ["Under DAP Tashkent, who usually pays for transport to Tashkent?", ['The buyer', 'The customs office', 'The seller'], 2],
         ),
         gap(["lead", "advance", "balance", "within", "valid"],
           ["What's your ___ time?", "lead"],
@@ -313,7 +313,7 @@ export const track = buildTrack({
         ["reminder", "напоминание", "eslatma"],
         ["delay", "задержка", "kechikish"],
       ],
-      setting: ["A buyer phones a supplier about an order that should have arrived.", "Закупщица звонит поставщику по поводу заказа, который должен был уже прийти.", "Xaridor kelishi kerak bo‘lgan buyurtma haqida yetkazib beruvchiga qo‘ng‘iroq qilmoqda."],
+      setting: ["A buyer phones a supplier about an order that should have arrived.", "Закупщица звонит поставщику по поводу заказа, который должен был уже прийти.", "Xarid mutaxassisi allaqachon kelishi kerak bo‘lgan buyurtma haqida yetkazib beruvchiga qo‘ng‘iroq qilmoqda."],
       who: ['Buyer', 'Supplier'],
       lines: [
         "Hello, Emre. I'm calling about our order number seven seven eight one. Could you tell me the status of the shipment?",
@@ -329,9 +329,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which question asks for an exact date?", ["When will it arrive maybe?", "When exactly will it arrive?", "Will it come sometime?"], 1],
-          ["What's a good polite way to chase?", ["Please send me an update by the end of today.", "Why are you so slow?", "You're not professional."], 0],
-          ["What is a tracking number?", ["Your phone number", "An order price", "A number to see where a shipment is"], 2],
+          ["Which question asks for an exact date?", ['Will it arrive soon, or not?', 'Has it already arrived in Tashkent?', 'When exactly will it arrive?'], 2],
+          ['Which request is polite and gives a deadline?', ['Please send me an update by the end of today.', "Please hurry up, because you're always late.", 'Please write to me when you have some news.'], 0],
+          ["What is a tracking number?", ['A number that shows the price of an order', 'A number to see where a shipment is', 'The phone number of the truck driver'], 1],
         ),
         gap(["status", "left", "tracking", "need", "update"],
           ["Could you tell me the ___ of the shipment?", "status"],
@@ -365,7 +365,7 @@ export const track = buildTrack({
         ["Supplier B is four percent more expensive than A.", "Поставщик Б на четыре процента дороже, чем А.", "B yetkazib beruvchi A dan to‘rt foiz qimmat."],
         ["Their delivery time is much shorter.", "Их срок доставки намного короче.", "Ularning yetkazish muddati ancha qisqa."],
         ["Does the supplier meet all the requirements?", "Соответствует ли поставщик всем требованиям?", "Yetkazib beruvchi barcha talablarga javob beradimi?"],
-        ["We checked their references with two customers.", "Мы проверили их рекомендации у двух клиентов.", "Ikki mijozdan ular haqida tavsiyalarni tekshirdik."],
+        ["We checked their references with two customers.", "Мы расспросили о них двух их клиентов.", "Ular haqida ikki mijozidan so‘rab ko‘rdik."],
         ["The lowest price isn't always the best value.", "Самая низкая цена не всегда самая выгодная.", "Eng past narx har doim ham eng foydali emas."],
         ["I recommend Supplier B for three reasons.", "Я рекомендую поставщика Б по трём причинам.", "Uch sababga ko‘ra B yetkazib beruvchini tavsiya qilaman."],
         ["All suppliers must receive the same information.", "Все поставщики должны получить одинаковую информацию.", "Barcha yetkazib beruvchilar bir xil ma’lumot olishi kerak."],
@@ -380,7 +380,7 @@ export const track = buildTrack({
         ["evaluate", "оценивать", "baholamoq"],
         ["shortlist", "короткий список", "qisqa ro‘yxat"],
       ],
-      setting: ["The head of procurement and a buyer compare three packaging bids.", "Руководитель закупок и закупщик сравнивают три предложения на упаковку.", "Xarid bo‘limi boshlig‘i va xaridor uchta qadoq taklifini solishtirmoqda."],
+      setting: ["The head of procurement and a buyer compare three packaging bids.", "Руководитель закупок и закупщик сравнивают три предложения на упаковку.", "Xarid bo‘limi boshlig‘i va xarid mutaxassisi uchta qadoq taklifini solishtirmoqda."],
       who: ['Head of procurement', 'Buyer'],
       lines: [
         "So which supplier do you recommend for the packaging?",
@@ -398,9 +398,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Choose the correct comparison.", ["B is more cheap than C.", "B is cheaper than C.", "B is the more cheap."], 1],
-          ["Why check references?", ["To see how other customers found the supplier", "To lower the price", "To delay the order"], 0],
-          ["For a fair tender, all suppliers must…", ["pay a fee", "know each other's prices", "receive the same information"], 2],
+          ["Choose the correct comparison.", ['B is cheaper than C.', 'B is more cheap than C.', 'B is the cheaper of C.'], 0],
+          ["Why check references?", ['To find out what other customers paid the supplier', "To check the supplier's bank account", 'To see how other customers found the supplier'], 2],
+          ["For a fair tender, all suppliers must…", ['offer the same price', 'receive the same information', "know each other's prices"], 1],
         ),
         gap(["cheapest", "expensive", "requirements", "value", "recommend"],
           ["Supplier A is the ___.", "cheapest"],
@@ -436,8 +436,8 @@ export const track = buildTrack({
         ["If you keep the rise to two percent, we could sign for two years.", "Если вы ограничите повышение двумя процентами, мы могли бы подписать на два года.", "Oshishni ikki foizda ushlasangiz, ikki yilga imzolashimiz mumkin."],
         ["What could you do if we paid in thirty days?", "Что вы могли бы предложить, если мы заплатим за тридцать дней?", "O‘ttiz kunda to‘lasak, nima qila olasiz?"],
         ["That's our final offer.", "Это наше последнее предложение.", "Bu bizning yakuniy taklifimiz."],
-        ["I think we can meet in the middle.", "Думаю, мы можем встретиться посередине.", "O‘rtasida kelisha olamiz, deb o‘ylayman."],
-        ["Let me confirm what we've agreed.", "Давайте подтвердим, о чём мы договорились.", "Kelishganlarimizni tasdiqlay."],
+        ["I think we can meet in the middle.", "Думаю, мы можем пойти друг другу навстречу.", "O‘rtada kelisha olamiz, deb o‘ylayman."],
+        ["Let me confirm what we've agreed.", "Давайте повторю, о чём мы договорились.", "Nimaga kelishganimizni yana bir bor aytib chiqay."],
       ],
       words: [
         ["negotiate", "вести переговоры", "muzokara qilmoq"],
@@ -467,9 +467,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Why ask what's behind a price increase?", ["To be rude", "To check if the reason is real and find room to move", "To end the talk"], 1],
-          ["Which is a conditional offer?", ["If you keep the rise to 2 percent, we could sign for two years.", "Give us 2 percent.", "We want 2 percent or goodbye."], 0],
-          ["What's a counter-offer?", ["Money on a counter", "A signed contract", "An offer in reply to an offer"], 2],
+          ["Why ask what's behind a price increase?", ["To show that you don't believe the supplier", 'To delay the contract until next year', 'To check the reason and find room to move'], 2],
+          ["Which is a conditional offer?", ['If you keep the rise to 2 percent, we could sign for two years.', 'You kept the rise to 2 percent last year, and we signed for two years.', "We could accept 6 percent, but we aren't very happy about it."], 0],
+          ["What's a counter-offer?", ['The first price a supplier gives', 'An offer in reply to an offer', 'An offer that both sides have signed'], 1],
         ),
         gap(["behind", "accept", "offers", "could", "confirm"],
           ["What's ___ this increase?", "behind"],
@@ -492,7 +492,7 @@ export const track = buildTrack({
           ["annual contract", "an agreement that lasts one year"],
         ),
       ],
-      mission: ['rp', 'price-negotiation', ["Role-play: a long-term supplier wants a 6 percent rise. Ask why, offer contract length and faster payment, and summarise.", "Ролевая игра: давний поставщик хочет повысить цену на 6 процентов. Спросите почему, предложите более долгий контракт и быструю оплату и подведите итог.", "Rolli o‘yin: eski yetkazib beruvchi narxni 6 foiz oshirmoqchi. Sababini so‘rang, uzoqroq shartnoma va tez to‘lov taklif qiling va jamlang."]],
+      mission: ['rp', 'price-negotiation', ["Role-play: a long-term supplier wants a 6 percent rise. Ask why, offer contract length and faster payment, and summarise.", "Ролевая игра: давний поставщик хочет повысить цену на 6 процентов. Спросите почему, предложите более долгий контракт и быструю оплату и подведите итог.", "Rolli o‘yin: ko‘p yillik yetkazib beruvchi narxni 6 foiz oshirmoqchi. Sababini so‘rang, uzoqroq shartnoma va tez to‘lov taklif qiling va jamlang."]],
     },
     {
       id: 'p3', level: 'b2',
@@ -502,18 +502,18 @@ export const track = buildTrack({
         ["Without these parts, our line stops in fifteen days.", "Без этих деталей наша линия остановится через пятнадцать дней.", "Bu detallarsiz liniyamiz o‘n besh kundan keyin to‘xtaydi."],
         ["We need a confirmed date in writing.", "Нам нужна подтверждённая дата в письменном виде.", "Bizga yozma tasdiqlangan sana kerak."],
         ["Could you send part of the order by air?", "Можете отправить часть заказа самолётом?", "Buyurtmaning bir qismini samolyotda yubora olasizmi?"],
-        ["Who pays for the air freight?", "Кто оплатит авиаперевозку?", "Havo yukini kim to‘laydi?"],
+        ["Who pays for the air freight?", "Кто оплатит авиаперевозку?", "Samolyotda yetkazish pulini kim to‘laydi?"],
         ["We should keep safety stock of this item.", "Нам следует держать страховой запас этого товара.", "Bu tovardan zaxira ushlab turishimiz kerak."],
         ["I'd like to escalate this to your director.", "Я хотел бы передать это вашему директору.", "Buni direktoringizga yetkazmoqchiman."],
-        ["Clause nine covers delays of more than ten days.", "Пункт девять касается задержек более чем на десять дней.", "To‘qqizinchi band o‘n kundan ortiq kechikishlarni qamrab oladi."],
+        ["Clause nine covers delays of more than ten days.", "В пункте девять говорится о задержках более чем на десять дней.", "To‘qqizinchi bandda o‘n kundan ortiq kechikishlar haqida yozilgan."],
         ["We're looking for a second supplier as a backup.", "Мы ищем второго поставщика как запасной вариант.", "Zaxira sifatida ikkinchi yetkazib beruvchi qidiryapmiz."],
       ],
       words: [
         ["disruption", "сбой", "uzilish"],
         ["safety stock", "страховой запас", "zaxira tovar"],
-        ["air freight", "авиаперевозка", "havo yuki"],
+        ["air freight", "авиаперевозка", "samolyotda yuk tashish"],
         ["backup", "запасной вариант", "zaxira varianti"],
-        ["bottleneck", "узкое место", "tor joy"],
+        ["bottleneck", "узкое место", "ishni sekinlashtiradigan joy"],
         ["penalty", "штраф", "jarima"],
         ["forecast", "прогноз", "prognoz"],
         ["escalate", "передавать выше", "yuqoriga yetkazmoq"],
@@ -536,9 +536,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which sentence shows the impact?", ["This is bad.", "Without these parts, our line stops in fifteen days.", "We are unhappy."], 1],
-          ["What is safety stock?", ["Extra goods kept in case of problems", "Goods that are dangerous", "A type of insurance"], 0],
-          ["'Escalate' means…", ["make it smaller", "cancel the order", "take it to someone more senior"], 2],
+          ["Which sentence shows the impact?", ['Without these parts, our line stops in fifteen days.', "The parts are late, and we aren't happy about it.", 'Could you send a part of the order by air?'], 0],
+          ["What is safety stock?", ['Goods that must be stored with care', 'Goods a supplier sends for free', 'Extra goods kept in case of problems'], 2],
+          ["'Escalate' means…", ['ask for a lower price', 'take it to someone more senior', 'wait for a better answer'], 1],
         ),
         gap(["stops", "writing", "air", "covers", "backup"],
           ["Without these parts, our line ___ in fifteen days.", "stops"],
@@ -565,8 +565,8 @@ export const track = buildTrack({
     },
     {
       id: 'p4', level: 'b2',
-      title: ['Quality claims and supplier ethics', 'Претензии по качеству и этика поставщиков', 'Sifat da’volari va yetkazib beruvchilar axloqi'],
-      goal: ["By the end you can make a quality claim, refuse an unfair offer and handle gifts and ethics questions.", "В конце урока вы сможете предъявить претензию по качеству, отклонить несправедливое предложение и решать вопросы подарков и этики.", "Dars oxirida sifat da’vosini bildira olasiz, adolatsiz taklifni rad etasiz va sovg‘a hamda axloq masalalarini hal qilasiz."],
+      title: ['Quality claims and supplier ethics', 'Претензии по качеству и этика поставщиков', 'Sifat bo‘yicha da’volar va yetkazib beruvchilar bilan halol ishlash'],
+      goal: ["By the end you can make a quality claim, refuse an unfair offer and handle gifts and ethics questions.", "В конце урока вы сможете предъявить претензию по качеству, отклонить несправедливое предложение и решать вопросы подарков и этики.", "Dars oxirida sifat da’vosini bildira olasiz, adolatsiz taklifni rad etasiz va sovg‘a hamda halollik masalalarini hal qilasiz."],
       phrases: [
         ["Three hundred of the two thousand valves failed inspection.", "Триста из двух тысяч клапанов не прошли проверку.", "Ikki ming klapandan uch yuztasi tekshiruvdan o‘tmadi."],
         ["They don't meet the agreed specification.", "Они не соответствуют согласованной спецификации.", "Ular kelishilgan spetsifikatsiyaga mos emas."],
@@ -584,8 +584,8 @@ export const track = buildTrack({
         ["root cause", "первопричина", "asosiy sabab"],
         ["corrective action", "корректирующее действие", "tuzatuvchi chora"],
         ["audit", "аудит", "audit"],
-        ["defect rate", "процент брака", "nuqson darajasi"],
-        ["kickback", "откат", "yashirin pul"],
+        ["defect rate", "процент брака", "nuqsonli mahsulot ulushi"],
+        ["kickback", "откат", "yashirin haq (otkat)"],
       ],
       setting: ["A phone call with a supplier about a delivery that failed inspection.", "Телефонный разговор с поставщиком о поставке, не прошедшей проверку.", "Tekshiruvdan o‘tmagan yuk haqida yetkazib beruvchi bilan telefon suhbati."],
       who: ['Supplier', 'Procurement specialist'],
@@ -605,9 +605,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Why refuse the discount?", ["It's too big.", "The goods can't be used, so a discount doesn't solve the problem.", "You don't like him."], 1],
-          ["Which is a good evidence-based claim?", ["They don't meet the agreed specification; here's the report.", "I think they're bad.", "Everyone says they're bad."], 0],
-          ["A supplier offers you money privately. What is that?", ["A rebate", "A discount", "A kickback"], 2],
+          ["Why refuse the discount?", ["The valves still can't be used.", 'Three percent is too little for them.', "The contract doesn't allow discounts."], 0],
+          ["Which is a good evidence-based claim?", ['They look worse than last time, and our inspectors agree.', "They don't meet the specification. Here's the report.", "They're bad, so we won't buy from you again."], 1],
+          ["A supplier offers you money privately. What is that?", ['A rebate', 'An advance payment', 'A kickback'], 2],
         ),
         gap(["specification", "report", "solve", "replaced", "accept"],
           ["They don't meet the agreed ___.", "specification"],

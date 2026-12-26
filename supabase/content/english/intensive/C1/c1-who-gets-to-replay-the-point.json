@@ -2,7 +2,7 @@
   "slug": "c1-who-gets-to-replay-the-point",
   "title": "Who Gets to Replay the Point?",
   "level": "C1",
-  "summary": "Design an evidence policy for contested calls in a volunteer youth sports league.\n\nReading: Use exact lines to build a five-row decisions table for a clear reversal, a clear confirmation, an unreadable clip, a late request and a safeguarding report. Beneath the table, explain which row two readers could interpret differently and rewrite the relevant instruction.\n\nVocabulary: Sort the words into evidence, access and follow-up. Turn three entries from each group into a spoken explanation for a player and then an equivalent note for an official. Check which collocations keep their meaning after the audience changes.",
+  "summary": "Was the ball in or out? For six weekends, a junior league will film two of its courts, and players may ask the umpire to look again. But a tablet can’t answer every question. Which rules would be fair to all the players?\n\nReading: Read the rules and the captains’ reply. Then decide what happens in three cases: the film clearly shows that the umpire was wrong, the film shows nothing useful, and a player asks after the next serve. Find the line that helps you each time.\n\nVocabulary: Choose six words from the list and explain the rules aloud to a twelve-year-old who is playing for the first time. Then write the same rules in three sentences for the umpire.",
   "documents": [
     {
       "title": "Draft rules for line-call reviews",
@@ -52,7 +52,7 @@
         "The feedback can establish which calls would have been reversed.",
         "The totals reveal the identities protected by deletion.",
         "The totals leave out players who never felt able or knew how to ask.",
-        "The totals exclude clearly correct initial calls."
+        "The totals show only the calls made on courts that have no recording equipment."
       ],
       "answer": 2,
       "explanation": "The captains want information from players who never used the review."
@@ -62,7 +62,7 @@
       "options": [
         "A way to acknowledge doubt without relying on spectators",
         "A way to avoid being asked about calls",
-        "A private method to penalise players",
+        "A way to ask the adults near the court what they have seen",
         "An automatic ruling on an unrecorded court"
       ],
       "answer": 0,
@@ -96,7 +96,7 @@
       "prompt": "Why does Nadia want an extra timing mark?",
       "options": [
         "Volunteers have to assemble a report between games.",
-        "Reviewing clips takes place only after a set.",
+        "The umpire often forgets to close the clip when the review is over.",
         "Explaining the decision can delay play after the tablet closes.",
         "The tablet always starts too far back."
       ],
@@ -140,7 +140,7 @@
       "prompt": "What concern does the player identify about parent footage?",
       "options": [
         "Players would be required to share recordings with every other family.",
-        "Parents cannot record an image sharp enough for any ruling.",
+        "It would replace the club recordings, which are sharper than those parents make.",
         "It prevents umpires from telling parents why a call stood.",
         "It makes usable evidence depend partly on who attends and where they stand."
       ],
@@ -152,7 +152,7 @@
       "options": [
         "Responding to parents is more demanding than reviewing a clip.",
         "Recorded footage provides decisive evidence for most calls.",
-        "Only adults can determine when two cameras disagree.",
+        "The time spent on the tablet is a reliable guide to how much play was delayed by reviews.",
         "A countable event can miss a part of the experience that affects participation."
       ],
       "answer": 3,
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Concession and conditionality",
-    "explanation": "Use even though for a fact you accept before qualifying its consequence. Even if tests a hypothetical without asserting it. Provided that identifies a condition required for permission or a result. Unless introduces an exception: A unless B means A if B does not happen.",
+    "focus": "Fact, possibility or condition? even though, even if, provided that, unless",
+    "explanation": "“Even though it was raining, we played.” It was raining. We know that.\n“Even if it rains, we’ll play.” Maybe it will rain, and maybe it won’t. It changes nothing.\n“You can play provided that you have a ticket.” Only if you have one.\n“We’ll play unless it rains.” We’ll play if it doesn’t rain. Rain is the one exception.\n\nAll four are followed by a subject and a verb. When you talk about the future, use the present after even if, provided that and unless: “unless it rains”, not “unless it will rain”.\n\nUsual mistake: another not after unless. Unless already means if not, so “unless it doesn’t rain” says the opposite of what you want.",
     "examples": [
       {
         "before": "Even if the clip did not show the line, we watched it.",
         "after": "Even though the clip did not show the line, we watched it.",
-        "why": "The log already establishes that the line was invisible."
+        "why": "We know that the clip didn’t show the line. For a known fact, use even though."
       },
       {
         "before": "The clip stays even though a formal claim comes in.",
         "after": "The clip is erased unless a formal claim comes in.",
-        "why": "Deletion is the default; a claim is the exception."
+        "why": "Normally the clip is erased. Unless introduces the one case when it isn’t: a formal claim."
       },
       {
         "before": "A player may ask despite a deadline.",
         "after": "A player may ask provided that play has not restarted.",
-        "why": "The deadline limits the permission; it is not an obstacle routinely disregarded."
+        "why": "The player has to ask in time, so this is a condition: provided that. Despite would mean that the deadline doesn’t matter."
       }
     ],
     "questions": [
       {
-        "prompt": "The clip was clearly inconclusive. Choose a concession about the known fact.",
+        "prompt": "The clip didn’t give a clear answer, and everybody knows that. But it was useful for the angle. Which sentence says this?",
         "options": [
           "Provided the clip was inconclusive, we were permitted to check the angle.",
           "Even though the clip was inconclusive, it helped us check the angle.",
@@ -189,10 +189,10 @@
           "Even if the clip is inconclusive, it might help us check the angle."
         ],
         "answer": 1,
-        "explanation": "The known fact is conceded, rather than posed as a condition."
+        "explanation": "Even though introduces something that we know is true."
       },
       {
-        "prompt": "The ruling stands regardless of whether a clearer phone clip turns up. Choose that meaning.",
+        "prompt": "Maybe somebody will find a clearer clip, and maybe not. The ruling will be the same. Which sentence says this?",
         "options": [
           "The ruling will stand provided a clearer phone clip turns up.",
           "The ruling will stand unless a clearer phone clip turns up.",
@@ -200,10 +200,10 @@
           "Even if a clearer phone clip turns up, the ruling will stand."
         ],
         "answer": 3,
-        "explanation": "Even if includes the possible future appearance without making it an exception."
+        "explanation": "Even if introduces something that may or may not happen. It changes nothing."
       },
       {
-        "prompt": "Which phrasing makes a request before service a genuine condition for use?",
+        "prompt": "A pair can have a review, but it has to ask before the next serve. Which rule says this?",
         "options": [
           "A pair can review unless it asks before the next serve.",
           "A pair can review even though it asks before the next serve.",
@@ -211,10 +211,10 @@
           "A pair can review even if it asks after the next serve."
         ],
         "answer": 2,
-        "explanation": "Provided that attaches the requirement to the permission."
+        "explanation": "Provided that means only if: asking in time is the condition."
       },
       {
-        "prompt": "Which sentence keeps the request when the camera fails to show both items?",
+        "prompt": "Sometimes the camera misses the line. Then the pair shouldn’t lose its request. Which rule makes sure of this?",
         "options": [
           "The pair keeps the request unless the footage clearly confirms the call.",
           "The pair loses the request even if the camera misses the line.",
@@ -222,10 +222,10 @@
           "The pair keeps the request provided the footage clearly confirms the call."
         ],
         "answer": 0,
-        "explanation": "The exception applies to keeping the request only when the clip clearly supports the call."
+        "explanation": "Unless gives the only exception: the request is lost when the footage clearly confirms the call."
       },
       {
-        "prompt": "A sign says ‘We delete clips unless a formal report arrives.’ Which rewrite preserves it?",
+        "prompt": "A sign says, “We delete clips unless a formal report arrives.” Which sentence means the same?",
         "options": [
           "We keep clips even when no report arrives.",
           "We delete clips if no formal report arrives.",
@@ -233,10 +233,10 @@
           "We keep clips regardless of whether a report arrives."
         ],
         "answer": 1,
-        "explanation": "Negating the unless clause gives the condition for normal deletion."
+        "explanation": "Unless a report arrives means if no report arrives."
       },
       {
-        "prompt": "The opening test is known to have taken longer. Choose wording that accepts the fact without asserting its cause.",
+        "prompt": "You know that the first test took longer. Maybe the new method was still easier. Which sentence says this?",
         "options": [
           "Even if the test takes longer, the new method will be easier to use.",
           "Provided the test took longer, the new method was easier to use.",
@@ -244,10 +244,10 @@
           "Unless the test took longer, the new method could be used."
         ],
         "answer": 2,
-        "explanation": "Even though treats the extra time as established, rather than as the cause or condition of access."
+        "explanation": "Even though accepts the known fact, and may have been keeps the second idea open."
       },
       {
-        "prompt": "Which wording gives two genuinely necessary conditions?",
+        "prompt": "The clip has to show the landing, and it has to show the line too. Which rule says this?",
         "options": [
           "A call changes provided the clip shows both the landing and the relevant line clearly.",
           "A call changes even if only one is visible.",
@@ -255,10 +255,10 @@
           "A call changes unless the clip shows the landing and the line clearly."
         ],
         "answer": 0,
-        "explanation": "Provided plus both expresses the joint requirement."
+        "explanation": "Provided and both together mean that two things are necessary."
       },
       {
-        "prompt": "Which sentence states a genuine exception to the usual deadline?",
+        "prompt": "Late requests are normally refused. In training, there is one case when they aren’t. Which rule says this?",
         "options": [
           "Late requests are refused provided the coach restarts the drill.",
           "In training, late requests are refused even when the coach restarts the drill.",
@@ -266,10 +266,10 @@
           "In training, late requests are refused unless the coach restarts the drill."
         ],
         "answer": 3,
-        "explanation": "Unless introduces the one condition under which the usual refusal may be lifted."
+        "explanation": "Unless introduces the one case in which the usual rule doesn’t work."
       }
     ],
-    "transfer": "Write four actual rules for a camera-free club. Use each connector once. For each, identify whether the clause names a known fact, a hypothetical test, a permission condition or an exception."
+    "transfer": "Write four rules for a club that has no cameras. Use even though, even if, provided that and unless once each. After each rule, say what kind of idea it gives: a known fact, something that may happen, a condition or an exception."
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "Captains, new players and one upset parent",
     "first": "Run a four-minute pre-fixture demonstration. Act out a valid request, a clip that shows too little and the outcome. Explain in everyday language what a parent can raise after the match.",
     "change": "The team will play on a court without a camera and a captain has a speech hesitation.",
-    "second": "Run a fresh briefing. Demonstrate a card or short request, explain what still happens on an unrecorded court, and answer a parent's demand for an automatic review.",
+    "second": "Run a fresh briefing. Demonstrate a card or short request, explain what still happens on an unrecorded court, and answer a parent's demand for an automatic review. Play the parent and the official yourself. Listen and check two things: is the rule the same for everybody, and does the parent get a real answer?",
     "checklist": [
       "Distinguish an explanation from a replay.",
       "Use two conditional or concessive connectors accurately.",

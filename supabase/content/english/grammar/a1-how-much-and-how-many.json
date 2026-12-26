@@ -1,0 +1,202 @@
+{
+  "item": {
+    "slug": "a1-how-much-and-how-many",
+    "title": "How much is it? How many do you need?",
+    "level": "A1",
+    "focus_area": "how-much-how-many",
+    "explanation_text": "Use how many with things you can count one by one. The noun is plural: “How many eggs do we need?” “How many people are in the room?”\n\nUse how much with things you do not count one by one, such as water, bread, sugar, money, time and homework. The noun has no -s: “How much sugar do you take?” “How much time do we have?”\n\nUse how much to ask about a price: “How much is this bag?” “How much are these shoes?” You can also use cost, but then you need do or does: “How much does this bag cost?”\n\nIf you can say one, two, three before the word, use how many. If you need a word like bottle, piece or kilo first, use how much for the thing itself: “How much water?” but “How many bottles of water?”\n\nUzbek nechta matches how many. But Russian has one word, сколько, for both, and Uzbek qancha works with both too. That is why “How many money?” sounds natural to learners. In English, money is not a counting word: “How much money do you have?”",
+    "contrast_text": "“How much bread do we need?” asks about bread as one amount. “How many loaves do we need?” counts the loaves.",
+    "common_error_pattern": "Using how many for everything (“How many money?”), or asking a price without does (“How much costs this?”). Use how much for prices and for things you do not count, and say “How much is it?” or “How much does it cost?”",
+    "tags": [
+      "A1",
+      "how much",
+      "how many",
+      "prices",
+      "questions"
+    ],
+    "examples": [
+      {
+        "bad": "How many money do you have?",
+        "good": "How much money do you have?"
+      },
+      {
+        "bad": "How much sisters do you have?",
+        "good": "How many sisters do you have?"
+      },
+      {
+        "bad": "How much costs this bag?",
+        "good": "How much does this bag cost?"
+      },
+      {
+        "bad": "How much is these shoes?",
+        "good": "How much are these shoes?"
+      },
+      {
+        "bad": "How many lesson do you have today?",
+        "good": "How many lessons do you have today?"
+      }
+    ],
+    "status": "published",
+    "sort_order": 450
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Before a picnic",
+      "instructions": "Choose the right words.",
+      "prompt_text": "___ bread do we need for the picnic? (How much / How many)",
+      "accepted_answers": [
+        "How much"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A family photo",
+      "instructions": "Choose the right words.",
+      "prompt_text": "___ people are in your family? (How much / How many)",
+      "accepted_answers": [
+        "How many"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "fill",
+      "title": "No price",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Excuse me, ___ is this notebook? It has no price on it. (how much / how many)",
+      "accepted_answers": [
+        "how much"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Summer shopping",
+      "instructions": "Choose the right word.",
+      "prompt_text": "How much ___ these sunglasses? (are / is)",
+      "accepted_answers": [
+        "are"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Before the film",
+      "instructions": "Choose the right word.",
+      "prompt_text": "How much ___ do we have before the film? (time / minutes)",
+      "accepted_answers": [
+        "time"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "fill",
+      "title": "School timetable",
+      "instructions": "Write the right form of the word in brackets.",
+      "prompt_text": "How many ___ do you have today? (lesson)",
+      "accepted_answers": [
+        "lessons"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In a clothes shop",
+      "instructions": "Complete the question with two words.",
+      "prompt_text": "A: ___ does this jacket cost? B: Two hundred thousand soums.",
+      "accepted_answers": [
+        "How much"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "An empty wallet",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "How many money do you have?",
+      "accepted_answers": [
+        "How much money do you have?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Brothers",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "How much brothers do you have?",
+      "accepted_answers": [
+        "How many brothers do you have?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A backpack for school",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "How much cost this backpack?",
+      "accepted_answers": [
+        "How much does this backpack cost?",
+        "How much is this backpack?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A hot day",
+      "instructions": "Make a question with all the words.",
+      "prompt_text": "bottles / how / water / do / of / we / many / need",
+      "accepted_answers": [
+        "How many bottles of water do we need?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Pets",
+      "instructions": "Write the question for this answer. Ask about the number of cats. Use you.",
+      "prompt_text": "I have two cats.",
+      "accepted_answers": [
+        "How many cats do you have?",
+        "How many cats have you got?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "At the market",
+      "instructions": "Ask the seller the price. Start with How and use the words in brackets.",
+      "prompt_text": "(the melons)",
+      "accepted_answers": [
+        "How much are the melons?",
+        "How much do the melons cost?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Making tea for a guest",
+      "instructions": "Your guest takes sugar in tea. Ask about the amount. Use the words in brackets.",
+      "prompt_text": "(sugar / you / want)",
+      "accepted_answers": [
+        "How much sugar do you want?",
+        "How much sugar do you want in your tea?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.how-much-how-many"
+    }
+  ]
+}

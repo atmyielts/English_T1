@@ -7,7 +7,7 @@ export const track = buildTrack({
   summary: [
     "English for in-house lawyers, paralegals and compliance staff: contract basics, requesting documents, reading clauses, explaining policies, negotiating terms, checking partners, handling data incidents and advising managers on risk.",
     "Английский для штатных юристов, помощников юристов и специалистов по комплаенсу: основы договора, запрос документов, чтение пунктов, объяснение правил, согласование условий, проверка партнёров, инциденты с данными и консультации руководства о рисках.",
-    "Korporativ yuristlar, yordamchi yuristlar va komplayens xodimlari uchun ingliz tili: shartnoma asoslari, hujjat so‘rash, bandlarni o‘qish, qoidalarni tushuntirish, shartlarni kelishish, hamkorlarni tekshirish, ma’lumot hodisalari va rahbarlarga xavf bo‘yicha maslahat."
+    "Korporativ yuristlar, yordamchi yuristlar va komplayens xodimlari uchun ingliz tili: shartnoma asoslari, hujjat so‘rash, bandlarni o‘qish, qoidalarni tushuntirish, shartlarni kelishish, hamkorlarni tekshirish, ma’lumotlar sizib chiqishi va rahbarlarga xavf bo‘yicha maslahat."
   ],
   scenarios: [
     {
@@ -49,7 +49,7 @@ export const track = buildTrack({
       persona: "Mr. James Whitfield, a British lawyer for a fictional equipment supplier. His draft has no limit on Navbahor's liability, but limits the supplier's liability to 10 percent of the contract price. He is smart and courteous, and pushes back, but can move to 100 percent of the price for the supplier if something is given in return.",
       learner: "Senior in-house lawyer at Navbahor Group",
       setting: "A video call. You want a mutual cap equal to the contract price, and can accept the supplier's preferred arbitration seat in return.",
-      goal: ["Explain your concern, propose a mutual cap, trade the arbitration seat for it and summarise what was agreed.", "Изложите опасения, предложите взаимное ограничение, обменяйте место арбитража на эту уступку и подведите итог договорённости.", "Xavotiringizni ayting, o‘zaro chegara taklif qiling, arbitraj joyini evaz qilib bering va kelishilganini jamlang."],
+      goal: ["Explain your concern, propose a mutual cap, trade the arbitration seat for it and summarise what was agreed.", "Изложите опасения, предложите взаимное ограничение, обменяйте место арбитража на эту уступку и подведите итог договорённости.", "Xavotiringizni ayting, ikki tomon uchun bir xil chegara taklif qiling, buning evaziga arbitraj joyi bo‘yicha yon bering va kelishilganini jamlang."],
       difficulty: 'hard',
       opening: "Thanks for joining. I understand you have comments on clause twelve, but I should say that our liability cap is standard for all our contracts.",
       check: ["States the concern clearly and politely", "Proposes a concrete alternative", "Links a concession to something in return", "Summarises and confirms next steps"],
@@ -59,14 +59,14 @@ export const track = buildTrack({
     {
       slug: 'document-request', kind: 'email',
       title: ['Requesting documents', 'Запрос документов', 'Hujjatlarni so‘rash'],
-      situation: ["You need three documents from Mr. Anton Müller at a fictional German supplier before the contract can be signed: certificate of registration, a list of company directors and the signed confidentiality agreement. You need them by 15 March. Write the email.", "Вам нужны три документа от господина Антона Мюллера из вымышленной немецкой компании-поставщика до подписания договора: свидетельство о регистрации, список директоров и подписанное соглашение о конфиденциальности. Срок — 15 марта. Напишите письмо.", "Shartnomani imzolashdan oldin to‘qima nemis yetkazib beruvchi kompaniyadan janob Anton Myullerdan uchta hujjat kerak: ro‘yxatdan o‘tish guvohnomasi, direktorlar ro‘yxati va imzolangan maxfiylik shartnomasi. Muddat — 15 mart. Xat yozing."],
+      situation: ["You need three documents from Mr. Anton Müller at a fictional German supplier before the contract can be signed: certificate of registration, a list of company directors and the signed confidentiality agreement. You need them by 15 March. Write the email.", "Вам нужны три документа от господина Антона Мюллера из вымышленной немецкой компании-поставщика до подписания договора: свидетельство о регистрации, список директоров и подписанное соглашение о конфиденциальности. Срок — 15 марта. Напишите письмо.", "Shartnomani imzolashdan oldin xayoliy nemis yetkazib beruvchi kompaniyadan janob Anton Myullerdan uchta hujjat kerak: ro‘yxatdan o‘tish guvohnomasi, direktorlar ro‘yxati va imzolangan maxfiylik shartnomasi. Muddat — 15 mart. Xat yozing."],
       starter: "Subject: Documents needed for the contract\n\nDear Mr Müller,\n\nBefore we can sign the contract, we need …\n\n1.\n2.\n3.\n\nPlease send them by …\n\nKind regards,",
       check: ["Says why the documents are needed", "Lists all three clearly", "Gives the deadline", "Is polite and direct"],
     },
     {
       slug: 'contract-comments', kind: 'email',
       title: ['Comments on a draft contract', 'Комментарии к проекту договора', 'Shartnoma loyihasi bo‘yicha izohlar'],
-      situation: ["You reviewed a supplier's draft contract. Two main comments: clause 12 limits only their liability (you propose a mutual cap equal to the contract price), and clause 8 allows them to change prices with 10 days' notice (you propose 60 days). Write to their lawyer, Mr. Whitfield.", "Вы изучили проект договора поставщика. Два основных комментария: пункт 12 ограничивает только их ответственность (вы предлагаете взаимное ограничение в размере цены договора), а пункт 8 разрешает менять цены с уведомлением за 10 дней (вы предлагаете 60). Напишите их юристу, господину Уитфилду.", "Yetkazib beruvchining shartnoma loyihasini ko‘rib chiqdingiz. Ikki asosiy izoh: 12-band faqat ularning javobgarligini cheklaydi (shartnoma narxiga teng o‘zaro chegara taklif qilasiz), 8-band esa 10 kunlik ogohlantirish bilan narxni o‘zgartirishga ruxsat beradi (60 kun taklif qilasiz). Ularning yuristi janob Uitfildga yozing."],
+      situation: ["You reviewed a supplier's draft contract. Two main comments: clause 12 limits only their liability (you propose a mutual cap equal to the contract price), and clause 8 allows them to change prices with 10 days' notice (you propose 60 days). Write to their lawyer, Mr. Whitfield.", "Вы изучили проект договора поставщика. Два основных комментария: пункт 12 ограничивает только их ответственность (вы предлагаете взаимное ограничение в размере цены договора), а пункт 8 разрешает менять цены с уведомлением за 10 дней (вы предлагаете 60). Напишите их юристу, господину Уитфилду.", "Yetkazib beruvchining shartnoma loyihasini ko‘rib chiqdingiz. Ikki asosiy izoh: 12-band faqat ularning javobgarligini cheklaydi (ikki tomon uchun ham shartnoma narxiga teng chegara taklif qilasiz), 8-band esa 10 kunlik ogohlantirish bilan narxni o‘zgartirishga ruxsat beradi (60 kun taklif qilasiz). Ularning yuristi janob Uitfildga yozing."],
       starter: "Subject: Draft supply contract: our comments\n\nDear Mr Whitfield,\n\nThank you for the draft. We have two main comments.\n\nClause 12: …\n\nClause 8: …\n\nCould we discuss these …\n\nBest regards,",
       check: ["Refers to clauses correctly", "Explains the concern and the proposal", "Keeps a cooperative tone", "Suggests a next step with a time"],
     },
@@ -95,9 +95,9 @@ export const track = buildTrack({
         ["We check contracts before they are signed.", "Мы проверяем договоры до подписания.", "Biz shartnomalarni imzolanishidan oldin tekshiramiz."],
         ["Please send me the contract in Word.", "Пришлите, пожалуйста, договор в формате Word.", "Shartnomani Word shaklida yuboring."],
         ["Who are the parties to this contract?", "Кто стороны этого договора?", "Bu shartnomaning tomonlari kim?"],
-        ["When does the contract start?", "Когда договор вступает в силу?", "Shartnoma qachon boshlanadi?"],
+        ["When does the contract start?", "Когда договор вступает в силу?", "Shartnoma qachon kuchga kiradi?"],
         ["This needs a signature and a stamp.", "Здесь нужны подпись и печать.", "Bunga imzo va muhr kerak."],
-        ["I need to check this with my manager.", "Мне нужно уточнить это у руководителя.", "Buni rahbarim bilan tekshirishim kerak."],
+        ["I need to check this with my manager.", "Мне нужно уточнить это у руководителя.", "Buni rahbarimdan aniqlashtirib olishim kerak."],
         ["I'll get back to you by Friday.", "Я отвечу вам до пятницы.", "Jumagacha sizga javob beraman."],
       ],
       words: [
@@ -110,7 +110,7 @@ export const track = buildTrack({
         ["draft", "проект документа", "loyiha"],
         ["copy", "копия", "nusxa"],
       ],
-      setting: ["The legal office of the fictional Navbahor Group in Tashkent. A new colleague visits.", "Юридический отдел вымышленной Navbahor Group в Ташкенте. Заходит новый коллега.", "Toshkentdagi to‘qima Navbahor Group yuridik bo‘limi. Yangi hamkasb kirib keldi."],
+      setting: ["The legal office of the fictional Navbahor Group in Tashkent. A new colleague visits.", "Юридический отдел вымышленной Navbahor Group в Ташкенте. Заходит новый коллега.", "Toshkentdagi xayoliy Navbahor Group yuridik bo‘limi. Yangi hamkasb kirib keldi."],
       who: ['Colleague', 'Lawyer'],
       lines: [
         "Hello, I'm Anvar from sales. What does your team do?",
@@ -128,9 +128,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What does the legal team do with contracts?", ["It sells them.", "It checks them before they are signed.", "It prints them only."], 1],
-          ["What is a draft?", ["A version that is not final", "A signed contract", "A company stamp"], 0],
-          ["Which sentence gives a clear time?", ["I'll do it someday.", "Maybe next time.", "I'll get back to you by Friday."], 2],
+          ["What does the legal team do with contracts?", ['It checks them before they are signed.', 'It signs them for the sales team.', 'It sends them to customers.'], 0],
+          ["What is a draft?", ['A contract with a stamp', 'A version that is not final', 'A copy of a signed page'], 1],
+          ["Which sentence gives a clear time?", ["I'll get back to you when I can.", 'I need to check it with my manager.', "I'll get back to you by Friday."], 2],
         ),
         gap(["contracts", "parties", "signature", "check", "draft"],
           ["We check ___ before they are signed.", "contracts"],
@@ -195,9 +195,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What is a deadline?", ["A long meeting", "The last date for finishing something", "A type of contract"], 1],
-          ["Choose the polite request.", ["Could you send me a copy, please?", "Send copy now.", "You must to send copy."], 0],
-          ["You received everything. What do you write?", ["Where is the rest?", "Please write again.", "We have received your documents, thank you."], 2],
+          ["What is a deadline?", ['The first day when a contract is valid', 'The last date for finishing something', 'The date on the registration certificate'], 1],
+          ["Choose the polite request.", ['Could you to send me a copy, please?', 'You need to send me a copy today.', 'Could you send me a copy, please?'], 2],
+          ["You received everything. What do you write?", ['We have received your documents, thank you.', 'We are waiting for your documents, thank you.', 'We have sent you the documents, please confirm.'], 0],
         ),
         gap(["scan", "original", "deadline", "reminder", "missing"],
           ["We need the signed ___.", "original"],
@@ -227,7 +227,7 @@ export const track = buildTrack({
       title: ['Understanding a contract', 'Как понимать договор', 'Shartnomani tushunish'],
       goal: ["By the end you can find the main clauses of a contract and explain them in plain English.", "В конце урока вы сможете находить основные пункты договора и объяснять их простым языком.", "Dars oxirida shartnomaning asosiy bandlarini topib, oddiy tilda tushuntira olasiz."],
       phrases: [
-        ["Clause five covers payment terms.", "Пункт пять касается условий оплаты.", "Beshinchi band to‘lov shartlarini qamrab oladi."],
+        ["Clause five covers payment terms.", "В пункте пять указаны условия оплаты.", "Beshinchi bandda to‘lov shartlari yozilgan."],
         ["The contract runs for two years.", "Договор действует два года.", "Shartnoma ikki yil amal qiladi."],
         ["Either party may end it with sixty days' notice.", "Любая сторона может расторгнуть его с уведомлением за шестьдесят дней.", "Har bir tomon oltmish kunlik ogohlantirish bilan bekor qilishi mumkin."],
         ["In plain English, this means we must pay within thirty days.", "Простыми словами, это значит, что мы должны заплатить в течение тридцати дней.", "Oddiy tilda aytganda, biz o‘ttiz kun ichida to‘lashimiz kerak."],
@@ -243,7 +243,7 @@ export const track = buildTrack({
         ["terminate", "расторгать", "bekor qilmoq"],
         ["liability", "ответственность", "javobgarlik"],
         ["confidential", "конфиденциальный", "maxfiy"],
-        ["breach", "нарушение", "buzilish"],
+        ["breach", "нарушение", "shartnomani buzish"],
         ["governing law", "применимое право", "qo‘llaniladigan qonun"],
       ],
       setting: ["A lawyer helps a sales manager read a supply contract.", "Юрист помогает менеджеру по продажам разобраться в договоре поставки.", "Yurist savdo menejeriga yetkazib berish shartnomasini tushunishda yordam bermoqda."],
@@ -263,9 +263,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What does 'sixty days' notice' mean?", ["You must wait sixty days to pay.", "You must tell the other party sixty days before.", "You get sixty days free."], 1],
-          ["In contracts, 'shall' usually means…", ["must", "might", "did"], 0],
-          ["What is a 'breach'?", ["The end date", "A signature", "Not doing what the contract says"], 2],
+          ["What does 'sixty days' notice' mean?", ['You must pay within sixty days.', 'You must tell the other party sixty days before.', 'You must leave after sixty days.'], 1],
+          ["In contracts, 'shall' usually means…", ['must', 'may', 'would like to'], 0],
+          ["What is a 'breach'?", ['Ending the contract at the right time', 'Changing the contract with both signatures', 'Not doing what the contract says'], 2],
         ),
         gap(["covers", "runs", "notice", "means", "law"],
           ["Clause five ___ payment terms.", "covers"],
@@ -298,7 +298,7 @@ export const track = buildTrack({
         ["Our policy says that gifts over this value must be declared.", "По нашим правилам подарки выше этой стоимости нужно декларировать.", "Qoidamizga ko‘ra, bu qiymatdan yuqori sovg‘alar deklaratsiya qilinishi kerak."],
         ["You aren't allowed to accept gifts during a tender.", "Во время тендера нельзя принимать подарки.", "Tender vaqtida sovg‘a qabul qilish mumkin emas."],
         ["It's not about you personally.", "Дело не лично в вас.", "Gap shaxsan sizda emas."],
-        ["We just need to avoid even the appearance of a problem.", "Нам нужно избежать даже видимости проблемы.", "Hatto muammoga o‘xshash holatdan ham qochishimiz kerak."],
+        ["We just need to avoid even the appearance of a problem.", "Нужно, чтобы не возникло даже подозрений.", "Hatto shubha uyg‘otadigan holat ham bo‘lmasligi kerak."],
         ["Do you have any family link with this supplier?", "У вас есть родственная связь с этим поставщиком?", "Bu yetkazib beruvchi bilan qarindoshlik aloqangiz bormi?"],
         ["If in doubt, please ask us first.", "Если сомневаетесь, сначала спросите нас.", "Shubha bo‘lsa, avval bizdan so‘rang."],
         ["Please complete the declaration form.", "Заполните, пожалуйста, декларацию.", "Deklaratsiya shaklini to‘ldiring."],
@@ -314,7 +314,7 @@ export const track = buildTrack({
         ["hospitality", "гостеприимство, представительские", "mehmondorchilik"],
         ["whistleblower", "сообщающий о нарушениях", "qoidabuzarlik haqida xabar beruvchi"],
       ],
-      setting: ["A new buyer at Navbahor Group asks compliance about a gift from a supplier.", "Новый закупщик Navbahor Group спрашивает комплаенс о подарке от поставщика.", "Navbahor Group yangi xaridori komplayens bo‘limidan yetkazib beruvchi sovg‘asi haqida so‘ramoqda."],
+      setting: ["A new buyer at Navbahor Group asks compliance about a gift from a supplier.", "Новый закупщик Navbahor Group спрашивает комплаенс о подарке от поставщика.", "Navbahor Group xarid bo‘limining yangi xodimi komplayens bo‘limidan yetkazib beruvchi sovg‘asi haqida so‘ramoqda."],
       who: ['Buyer', 'Compliance officer'],
       lines: [
         "A supplier sent me an expensive box of dried fruit for New Year. Can I keep it?",
@@ -330,9 +330,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which phrase avoids blaming?", ["You're doing something wrong.", "It's not about you personally.", "I don't trust you."], 1],
-          ["What is a conflict of interest?", ["When a personal link could affect your work decision", "A strong disagreement at a meeting", "A problem with a contract date"], 0],
-          ["Someone isn't sure about a gift. What should they do?", ["Keep it quietly", "Give it to a friend", "Ask compliance first"], 2],
+          ["Which phrase avoids blaming?", ["It's not about you personally.", "It's not honest to keep gifts.", 'You should know this rule already.'], 0],
+          ["What is a conflict of interest?", ['When two managers disagree about a decision at work', 'When a personal link could affect your work decision', 'When a supplier offers a lower price in a tender'], 1],
+          ["Someone isn't sure about a gift. What should they do?", ['Keep it and declare it later', 'Share it with the whole team', 'Ask compliance first'], 2],
         ),
         gap(["declared", "allowed", "appearance", "doubt", "confidence"],
           ["Gifts over this value must be ___.", "declared"],
@@ -365,19 +365,19 @@ export const track = buildTrack({
         ["We have reviewed the draft and have two main comments.", "Мы изучили проект, и у нас два основных комментария.", "Loyihani ko‘rib chiqdik, ikkita asosiy izohimiz bor."],
         ["We are concerned about clause twelve.", "Нас беспокоит пункт двенадцать.", "Bizni o‘n ikkinchi band xavotirga solmoqda."],
         ["We would propose the following wording.", "Мы предлагаем следующую формулировку.", "Quyidagi matnni taklif qilamiz."],
-        ["Please see our changes in tracked mode.", "Наши правки показаны в режиме исправлений.", "O‘zgartirishlarimiz kuzatuv rejimida ko‘rsatilgan."],
+        ["Please see our changes in tracked mode.", "Наши правки показаны в режиме исправлений.", "O‘zgartirishlarimiz matnda belgilab ko‘rsatilgan."],
         ["This is acceptable to us.", "Это для нас приемлемо.", "Bu biz uchun maqbul."],
         ["Could you explain why this is needed?", "Не могли бы вы объяснить, зачем это нужно?", "Bu nima uchun kerakligini tushuntira olasizmi?"],
-        ["Subject to approval by our management, we agree.", "При условии одобрения руководством мы согласны.", "Rahbariyatimiz roziligiga ko‘ra, biz qo‘shilamiz."],
+        ["Subject to approval by our management, we agree.", "При условии одобрения руководством мы согласны.", "Rahbariyatimiz tasdiqlasa, biz rozimiz."],
         ["I'll send you a revised version by Wednesday.", "Я пришлю исправленную версию к среде.", "Chorshanbagacha yangilangan variantni yuboraman."],
       ],
       words: [
         ["review", "изучать, проверять", "ko‘rib chiqmoq"],
         ["wording", "формулировка", "matn, ifoda"],
-        ["tracked changes", "режим исправлений", "kuzatilgan o‘zgarishlar"],
+        ["tracked changes", "режим исправлений", "matnda belgilangan tuzatishlar"],
         ["revised", "исправленный", "yangilangan"],
         ["acceptable", "приемлемый", "maqbul"],
-        ["subject to", "при условии", "shartiga ko‘ra"],
+        ["subject to", "при условии", "… sharti bilan"],
         ["amend", "вносить поправки", "o‘zgartirish kiritmoq"],
         ["mutual", "взаимный", "o‘zaro"],
       ],
@@ -399,9 +399,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which is the most cooperative comment?", ["Clause twelve is stupid.", "We are concerned about clause twelve, and would propose this wording.", "Delete it all."], 1],
-          ["What does 'subject to approval' mean?", ["If someone with authority agrees", "It has been refused", "A topic for a meeting"], 0],
-          ["'Tracked changes' are…", ["clauses on transport", "deleted files", "edits you can see in the document"], 2],
+          ["Which is the most cooperative comment?", ['We are concerned about clause twelve, and would propose this wording.', "We don't understand clause twelve, so please write the whole contract again.", "We can't sign this, because clause twelve is unfair and badly written."], 0],
+          ["What does 'subject to approval' mean?", ['It has already been agreed by the management', 'It is the main topic of the next meeting', 'It is valid only if someone with authority agrees'], 2],
+          ["'Tracked changes' are…", ['comments made during a call', 'edits you can see in the document', 'changes that both sides have signed'], 1],
         ),
         gap(["reviewed", "concerned", "propose", "revised", "mutual"],
           ["We have ___ the draft.", "reviewed"],
@@ -447,7 +447,7 @@ export const track = buildTrack({
         ["money laundering", "отмывание денег", "pul yuvish"],
         ["red flag", "тревожный признак", "xavf belgisi"],
         ["questionnaire", "анкета", "so‘rovnoma"],
-        ["public official", "госслужащий", "davlat xizmatchisi"],
+        ["public official", "должностное лицо", "mansabdor shaxs"],
         ["risk assessment", "оценка рисков", "xavfni baholash"],
       ],
       setting: ["A compliance officer has a video call with a Kazakh company that wants to be a distributor.", "Специалист по комплаенсу на видеозвонке с казахстанской компанией, желающей стать дистрибьютором.", "Komplayens xodimi distribyutor bo‘lmoqchi bo‘lgan Qozog‘iston kompaniyasi bilan video qo‘ng‘iroqda."],
@@ -467,9 +467,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which statement reassures the partner?", ["We don't trust you.", "It's part of our programme, not a sign of mistrust.", "Everyone tells lies."], 1],
-          ["What is a red flag?", ["A warning sign of possible risk", "A type of stamp", "A signed document"], 0],
-          ["Which is a good due diligence question?", ["How rich are you?", "Do you like the government?", "Who are the ultimate owners of the company?"], 2],
+          ["Which statement reassures the partner?", ['We only ask companies that have had problems before.', "You don't have to answer, but then we'll wonder why.", "It's part of our programme, not a sign of mistrust."], 2],
+          ["What is a red flag?", ['A warning sign of possible risk', 'Proof that a company broke the law', 'A question that nobody has answered'], 0],
+          ["Which is a good due diligence question?", ['How much money do you have yourself?', 'Who are the ultimate owners of the company?', 'Why is your owner hiding from us?'], 1],
         ),
         gap(["carry", "ultimate", "position", "confidential", "proceed"],
           ["We ___ out these checks on all new partners.", "carry"],
@@ -499,7 +499,7 @@ export const track = buildTrack({
       title: ['Advising managers on risk', 'Консультируем руководство о рисках', 'Rahbarlarga xavf bo‘yicha maslahat'],
       goal: ["By the end you can give clear legal or compliance advice, separate facts from opinion and recommend action.", "В конце урока вы сможете давать чёткие рекомендации, отделять факты от мнений и предлагать действия.", "Dars oxirida aniq maslahat bera olasiz, fakt va fikrni ajratasiz va harakat tavsiya qilasiz."],
       phrases: [
-        ["The short answer is that we should not sign this yet.", "Короткий ответ: пока не стоит подписывать.", "Qisqa javob: buni hozircha imzolamasligimiz kerak."],
+        ["The short answer is that we should not sign this yet.", "Если коротко, пока не стоит это подписывать.", "Qisqasi, buni hozircha imzolamaganimiz ma’qul."],
         ["The main risk is that we would have no limit on our liability.", "Основной риск в том, что у нашей ответственности не будет предела.", "Asosiy xavf — javobgarligimiz cheklanmagan bo‘lishi."],
         ["This is a low risk, but the consequences could be serious.", "Риск низкий, но последствия могут быть серьёзными.", "Xavf past, ammo oqibatlari jiddiy bo‘lishi mumkin."],
         ["Based on what we know so far, …", "Судя по тому, что нам известно на данный момент, …", "Hozirgacha bilganlarimizga asoslanib…"],
@@ -516,7 +516,7 @@ export const track = buildTrack({
         ["regulator", "регулятор", "tartibga soluvchi organ"],
         ["recommendation", "рекомендация", "tavsiya"],
         ["mitigate", "смягчать", "kamaytirmoq"],
-        ["exposure", "подверженность риску", "xavfga ta’sir darajasi"],
+        ["exposure", "подверженность риску", "xavf ostida qolish darajasi"],
       ],
       setting: ["A customer list was sent to the wrong address. The compliance head briefs the CEO.", "Список клиентов отправили не по адресу. Руководитель комплаенса докладывает гендиректору.", "Mijozlar ro‘yxati noto‘g‘ri manzilga yuborildi. Komplayens rahbari bosh direktorga ma’lumot bermoqda."],
       who: ['CEO', 'Head of compliance'],
@@ -536,9 +536,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How should you begin advice to a busy manager?", ["With the whole history", "With the short answer", "With the legal theory"], 1],
-          ["Which phrase separates known facts from guesses?", ["Based on what we know so far…", "Everybody says…", "I feel that…"], 0],
-          ["What does 'mitigate a risk' mean?", ["Make it bigger", "Hide it", "Make it smaller"], 2],
+          ["How should you begin advice to a busy manager?", ['With the full story', 'With the short answer', 'With the law'], 1],
+          ["Which phrase separates known facts from guesses?", ['As everybody in the office says…', 'If I had to guess the reason…', 'Based on what we know so far…'], 2],
+          ["What does 'mitigate a risk' mean?", ['Make it smaller', 'Write it down', 'Accept it as it is'], 0],
         ),
         gap(["short", "main", "recommend", "record", "limit"],
           ["The ___ answer is that we should not sign this yet.", "short"],
@@ -566,14 +566,14 @@ export const track = buildTrack({
     {
       id: 'p4', level: 'b2',
       title: ['Negotiating terms and speaking up', 'Согласование условий и твёрдая позиция', 'Shartlarni kelishish va fikrni himoya qilish'],
-      goal: ["By the end you can negotiate a clause, trade concessions and raise a compliance concern with a senior person.", "В конце урока вы сможете согласовывать пункт, обменивать уступки и поднимать вопрос комплаенса перед старшим коллегой.", "Dars oxirida bandni kelisha olasiz, yon berishni almashasiz va katta xodim oldida komplayens masalasini ko‘tarasiz."],
+      goal: ["By the end you can negotiate a clause, trade concessions and raise a compliance concern with a senior person.", "В конце урока вы сможете согласовывать пункт, обменивать уступки и поднимать вопрос комплаенса перед старшим коллегой.", "Dars oxirida bandni kelisha olasiz, o‘zaro yon berishga erishasiz va katta xodim oldida komplayens masalasini ko‘tarasiz."],
       phrases: [
         ["I understand your position, but this doesn't work for us.", "Я понимаю вашу позицию, но нам это не подходит.", "Pozitsiyangizni tushunaman, lekin bu bizga to‘g‘ri kelmaydi."],
         ["We could accept this if you can move on clause twelve.", "Мы могли бы принять это, если вы уступите по пункту двенадцать.", "12-bandda yon bersangiz, buni qabul qilishimiz mumkin."],
         ["What if we meet in the middle?", "Может быть, найдём середину?", "O‘rtasida kelishsak-chi?"],
         ["That's a deal-breaker for our company.", "Для нашей компании это неприемлемое условие.", "Bu kompaniyamiz uchun qabul qilib bo‘lmaydigan shart."],
         ["Let me summarise what we've agreed.", "Позвольте подвести итог того, о чём мы договорились.", "Kelishganlarimizni jamlab aytay."],
-        ["With respect, I don't think we can do this.", "При всём уважении, думаю, мы не можем этого сделать.", "Hurmat bilan, buni qila olmaymiz deb o‘ylayman."],
+        ["With respect, I don't think we can do this.", "При всём уважении, думаю, мы не можем этого сделать.", "Uzr, lekin buni qila olmaymiz, deb o‘ylayman."],
         ["I have a concern that I need to raise with you.", "У меня есть опасение, которое я должен обсудить с вами.", "Siz bilan muhokama qilishim kerak bo‘lgan bir xavotirim bor."],
         ["I'm not suggesting anyone has done anything wrong.", "Я не утверждаю, что кто-то поступил неправильно.", "Kimdir noto‘g‘ri ish qildi demoqchi emasman."],
       ],
@@ -604,9 +604,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which sentence links a concession to something in return?", ["We accept everything.", "We could accept this if you can move on clause twelve.", "You must change clause twelve now."], 1],
-          ["What is a deal-breaker?", ["An issue that can stop an agreement", "A person who signs", "A cheap offer"], 0],
-          ["Which is the most polite way to disagree with a senior manager?", ["That's wrong.", "You don't understand.", "With respect, I don't think we can do this."], 2],
+          ["Which sentence links a concession to something in return?", ['We could accept this, and clause twelve is fine as well.', "We can't accept this until you change every clause.", 'We could accept this if you can move on clause twelve.'], 2],
+          ["What is a deal-breaker?", ['An issue that can stop an agreement', 'A point that both sides accept', 'A person who joins the talks'], 0],
+          ["Which is the most polite way to disagree with a senior manager?", ["I'm sorry, but you haven't read the clause.", "With respect, I don't think we can do this.", 'Everybody in the team knows that this is wrong.'], 1],
         ),
         gap(["position", "move", "middle", "summarise", "raise"],
           ["I understand your ___, but this doesn't work for us.", "position"],
@@ -629,7 +629,7 @@ export const track = buildTrack({
           ["indemnity", "a promise to pay for certain losses"],
         ),
       ],
-      mission: ['rp', 'clause-negotiation', ["Role-play: negotiate the liability clause with a British lawyer, trade a concession and summarise the result. Afterwards, practise raising a concern with the gift scenario.", "Ролевая игра: согласуйте пункт об ответственности с британским юристом, обменяйте уступку и подведите итог. Затем потренируйтесь в сценарии о подарке.", "Rolli o‘yin: britaniyalik yurist bilan javobgarlik bandini kelishing, yon berishni almashing va natijani jamlang. So‘ng sovg‘a ssenariysida mashq qiling."]],
+      mission: ['rp', 'clause-negotiation', ["Role-play: negotiate the liability clause with a British lawyer, trade a concession and summarise the result. Afterwards, practise raising a concern with the gift scenario.", "Ролевая игра: согласуйте пункт об ответственности с британским юристом, обменяйте уступку и подведите итог. Затем потренируйтесь в сценарии о подарке.", "Rolli o‘yin: britaniyalik yurist bilan javobgarlik bandini kelishing, o‘zaro yon berishga erishing va natijani jamlang. So‘ng sovg‘a ssenariysida mashq qiling."]],
     },
   ],
 });

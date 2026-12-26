@@ -1,425 +1,479 @@
 {
   "slug": "rain-gauge-notebook",
-  "title": "The rain gauge notebook",
+  "title": "The rain notebook",
   "level": "A2",
-  "summary": "You help a neighborhood club move three days of rain gauge readings from a paper notebook to an online form. Start by sorting the paper entries and checking which times belong in the form. Study how to tell what happened while another action was in progress. Use the vocabulary cards to make and check your own examples. Give a spoken handover, write a notebook correction, and finish by preparing entries for a form with limited space.",
+  "summary": "Samira writes about the weather every day in a small notebook. Read her story about the night of the big rain and see how to measure rain with a bottle. Use the past simple and the past continuous to say what was happening when something else happened. Then write about your own weather story.",
   "documents": [
     {
-      "title": "Maple Garden notebook",
-      "text": "Monday 6 May, 8:00 a.m. — 4 mm. Lina read the tube by the bench and wrote the number on line 1. She emptied the tube after the reading.\nTuesday 7 May, 8:00 a.m. — line 2 is blank. Lina wrote in the margin that she found a chip at the top of the tube. There is no number for Tuesday.\nWednesday 8 May, 7:50 a.m. — 6 mm on line 3. Sam checked the tube and wrote the number. At 8:10 a.m. he copied that same reading onto line 4 because he thought line 3 was empty. He did not check the tube again. He put a small star next to the copied line."
+      "title": "The night of the big rain",
+      "text": "I’m Samira, and I write about the weather every day. My friends think it’s a strange hobby, but I love it. I have a rain gauge in our garden. It’s a simple thing: a plastic bottle with numbers on the side.\n\nOn 6 May it was a normal evening. My mother was cooking, my brother was playing a computer game, and I was doing my homework. Suddenly all the lights went out. A second later we heard a very loud noise in the sky. Our cat was sleeping on my book. She jumped up and ran under the bed!\n\nThen the rain started. It was so strong that we couldn’t see the house across the street. While my mother was looking for candles, I stood at the window and watched. Water was running down the road like a river.\n\nI wanted to check my rain gauge, but my mother said, “Not now!” In the morning, when the sun was shining again, I went outside. The bottle showed 42 millimetres. In a normal May week we get about ten. I was still wearing my pyjamas when I wrote it in my notebook."
     },
     {
-      "title": "Before you fill in the form",
-      "text": "Start with the date and garden name on each notebook entry. Use the time when the person read the tube. If someone copied the reading later, keep the first entry and mark the copy as REPEAT in the notebook. Leave the copy out of the form. If an entry has no reading, choose MISSING and leave the number box empty. Use 0 only if someone checked the tube and found no water. Put details about broken or new tubes in the Notes box. Keep the notebook line number in your notes so you can find the entry again. Before you save, compare each form entry with its notebook line."
+      "title": "Make your own rain gauge",
+      "text": "SCIENCE CLUB: MAKE YOUR OWN RAIN GAUGE\n\nYou need: a clear plastic bottle with straight sides, scissors, small stones, tape and a ruler.\n\n1. Cut off the top of the bottle. Ask an adult to help you.\n2. Put some small stones in the bottom, so the wind can’t push the bottle over.\n3. Turn the top upside down and put it back in the bottle. Now the rain can get in easily, but it can’t get out quickly on a hot day.\n4. Put tape on the side and write the millimetres on it with a ruler. Zero must be just above the stones. Add water up to zero.\n5. Put your gauge outside, away from trees and walls.\n\nCheck it every morning at the same time. Write the day and the number in a notebook, and then take the rain out. Leave the water up to zero.\n\nWhat happens if you forget a day? Don’t invent a number! Leave the line empty and write why. One of our members wrote: “Tuesday: no number. A dog was drinking from the bottle when I arrived.” That’s a good note!"
     }
   ],
   "recordings": [
     {
-      "title": "Sam's message about Wednesday",
-      "text": "Hi Lina, it's Sam. I was closing my kitchen window on Tuesday night when the rain started. I looked at the clock and it was ten past nine. That's the time the rain started, so please keep it out of the reading time box. On Wednesday morning I checked the tube at seven fifty. The water reached the line marked six millimeters. That's the number I wrote down. Rosa asked me later if I knew how much rain fell before midnight. I only checked the tube in the morning, so I can't give her a number for that part of the night."
+      "title": "Samira calls her cousin",
+      "text": "Samira: Hi, Bek! What were you doing last night when the storm started?\nBek: I was riding my bike home from football! I was going past the bakery when the rain came down.\nSamira: Oh no! What did you do?\nBek: I stopped and ran inside. The baker was closing the shop, but she let me stay. We ate warm bread and waited.\nSamira: Lucky you! We were sitting in the dark.\nBek: How much rain was there? Did you check your bottle?\nSamira: Yes, forty-two millimetres!\nBek: Is that a lot?\nSamira: It’s a month of rain in one night! My teacher wants to put it on the school website.\nBek: Wow. I made a rain gauge too, last week.\nSamira: Great! What’s your number?\nBek: Um, I don’t have one. While I was sleeping, the wind took it away. I found it in our neighbour’s tree.\nSamira: Did you put stones in the bottom?\nBek: Stones? Nobody told me about stones!"
     },
     {
-      "title": "Lina's handover about the new tube",
-      "text": "Hello, it's Lina with a quick handover for the next recorder. On Tuesday morning I found a chip at the top of the tube beside the bench. I carried it to the shed. While I was looking for a spare tube, I found a card with the garden name on it. I used that card to label the spare. I put the new plastic tube beside the bench at twelve thirty in the afternoon on Tuesday. It was empty when I put it there. I left Tuesday's reading blank because I didn't read the old tube that morning. You'll find the old tube on the bottom shelf in the shed."
+      "title": "Samira on local radio",
+      "text": "Presenter: Good morning! With me today is Samira. She’s fourteen, and she writes down the weather every day. Samira, why did you start?\nSamira: Two years ago we were having a picnic by the river, and the weather forecast said “sunny”. While we were eating, it started to rain. Everything got wet, even the cake! I was angry, so I decided to write my own notes.\nPresenter: And were you better than the forecast?\nSamira: No! I can’t tell you about tomorrow. I only write what happened. But after two years I can see interesting things. For example, last year it rained on my birthday, and this year too.\nPresenter: Did you ever make a mistake?\nSamira: Yes. Once I was talking on the phone while I was reading the numbers, and I wrote 80, not 8. My science teacher asked me if we were living under the sea!\nPresenter: Ha! And what are you going to do with your notebooks?\nSamira: I’m keeping them all. Maybe one day somebody will ask, “What was the weather like on 6 May?” And I’ll know."
     }
   ],
   "reading": [
     {
-      "prompt": "Read “Maple Garden notebook” once for the dates. What did Lina do after she took Monday's reading?",
+      "prompt": "Read “The night of the big rain”. What is Samira’s hobby?",
       "options": [
-        "She took the tube to the shed.",
-        "She emptied the tube.",
-        "She put a star next to the entry.",
-        "She wrote the reading again on the next line."
-      ],
-      "answer": 1,
-      "explanation": "The Monday entry says Lina emptied the tube after she read it."
-    },
-    {
-      "prompt": "Reread the two Wednesday entries in “Maple Garden notebook.” Why is there a star next to line 4?",
-      "options": [
-        "It shows that Sam checked the tube twice.",
-        "It points to a change in the reading.",
-        "It marks a line with no time.",
-        "It marks the line where Sam copied an earlier reading."
-      ],
-      "answer": 3,
-      "explanation": "Sam put the star beside line 4 after copying the reading from line 3."
-    },
-    {
-      "prompt": "Make a three-day list from “Maple Garden notebook.” Which day has an entry with no number anywhere for that day?",
-      "options": [
-        "Tuesday",
-        "Monday",
-        "Wednesday",
-        "Monday and Wednesday"
+        "Writing about the weather",
+        "Playing computer games",
+        "Looking at the night sky",
+        "Collecting plastic bottles"
       ],
       "answer": 0,
-      "explanation": "Tuesday's entry is blank, and the margin note only describes the chip."
+      "explanation": "She writes about the weather every day in a notebook."
     },
     {
-      "prompt": "Read “Before you fill in the form” for its main purpose. What does it help you do?",
+      "prompt": "What was Samira doing when the lights went out?",
       "options": [
-        "Choose a safe place for a new tube.",
-        "Plan who will take readings each morning.",
-        "Move notebook readings into a form and check them.",
-        "Find out how much rain fell before midnight."
+        "Her homework",
+        "Cooking dinner",
+        "Playing a game",
+        "Sleeping"
+      ],
+      "answer": 0,
+      "explanation": "Her mother was cooking and her brother was playing. Samira was doing her homework."
+    },
+    {
+      "prompt": "Why did the cat run under the bed?",
+      "options": [
+        "It didn’t like the rain on its back.",
+        "It heard a loud noise.",
+        "It saw a dog outside.",
+        "Samira’s book fell on it."
+      ],
+      "answer": 1,
+      "explanation": "The cat was sleeping. They heard a very loud noise, and the cat jumped up and ran."
+    },
+    {
+      "prompt": "When did Samira check the bottle?",
+      "options": [
+        "During the storm",
+        "The next morning",
+        "A week later",
+        "Before the rain"
+      ],
+      "answer": 1,
+      "explanation": "Her mother said, “Not now!” Samira went outside in the morning."
+    },
+    {
+      "prompt": "Why is the number 42 interesting?",
+      "options": [
+        "It is the same as last year.",
+        "It is her house number.",
+        "It is less than she wanted.",
+        "It is much more than usual."
+      ],
+      "answer": 3,
+      "explanation": "A normal May week has about ten millimetres. Forty-two in one night is a lot."
+    },
+    {
+      "prompt": "Read “Make your own rain gauge”. Why do you put stones in the bottle?",
+      "options": [
+        "The numbers are easier to read.",
+        "Dogs can’t drink from it.",
+        "The water stays clean.",
+        "The wind can’t push it over."
+      ],
+      "answer": 3,
+      "explanation": "The stones make the bottle heavy, so the wind can’t push it over."
+    },
+    {
+      "prompt": "What should you do every morning after you write the number?",
+      "options": [
+        "Move the bottle",
+        "Take the stones out",
+        "Take the rain out",
+        "Put more tape on it"
       ],
       "answer": 2,
-      "explanation": "The checklist explains which details to enter and how to check them before saving."
+      "explanation": "You write the day and the number, and then take the rain out."
     },
     {
-      "prompt": "Reread the rules for numbers in “Before you fill in the form.” What should you do for a day with no reading?",
+      "prompt": "You were away on Sunday and didn’t check your gauge. What do you write for Sunday?",
       "options": [
-        "Choose MISSING and enter 0.",
-        "Choose MISSING and leave the number box empty.",
-        "Enter the last number and add a note.",
-        "Leave the day out of the form."
+        "The same as Saturday",
+        "Zero",
+        "Nothing, and the reason",
+        "A number that you think is right"
       ],
-      "answer": 1,
-      "explanation": "The checklist says to choose MISSING and keep the number box empty."
-    },
-    {
-      "prompt": "Use “Maple Garden notebook” and “Before you fill in the form.” Which Wednesday entry should go into the form before you get any new information?",
-      "options": [
-        "Line 3 with 7:50 a.m. and 6 mm",
-        "Line 4 with 8:10 a.m. and 6 mm",
-        "Line 3 with 8:10 a.m. and 6 mm",
-        "Both lines with their own times"
-      ],
-      "answer": 0,
-      "explanation": "Sam read the tube at 7:50, and the checklist says to leave copies out."
-    },
-    {
-      "prompt": "Use “Before you fill in the form” to sort these details. Where should you put the information about the new tube?",
-      "options": [
-        "In the reading time box",
-        "In the number box",
-        "In the garden name box",
-        "In the Notes box"
-      ],
-      "answer": 3,
-      "explanation": "The checklist says to put details about broken or new tubes in Notes."
+      "answer": 2,
+      "explanation": "The text says not to invent a number. Leave the line empty and write why."
     }
   ],
   "listening": [
     {
-      "prompt": "Listen to “Sam's message about Wednesday” once. What does Sam mainly want Lina to understand?",
+      "prompt": "Listen to “Samira calls her cousin”. Where was Bek when the rain started?",
       "options": [
-        "How to find the tube beside the bench",
-        "Why Wednesday needs a new tube",
-        "Which time is for the rain and which time is for the reading",
-        "Who should take the reading on Thursday"
+        "At a football game",
+        "At home in bed",
+        "Near a bakery",
+        "In his neighbour’s garden"
       ],
       "answer": 2,
-      "explanation": "Sam gives both times and tells Lina which one belongs in the reading box."
+      "explanation": "He was going past the bakery on his bike when the rain came down."
     },
     {
-      "prompt": "Listen to “Sam's message about Wednesday” again. Note the two times with a few words next to each. What happened at 9:10 p.m. on Tuesday?",
+      "prompt": "What was the baker doing?",
       "options": [
-        "The rain started.",
-        "Sam checked the tube.",
-        "Rosa asked Sam a question.",
-        "Sam copied the reading."
+        "Eating dinner",
+        "Closing the shop",
+        "Looking for candles",
+        "Making bread"
       ],
-      "answer": 0,
-      "explanation": "Sam says the rain started while he was closing his kitchen window at 9:10."
+      "answer": 1,
+      "explanation": "Bek says the baker was closing the shop, but she let him stay."
     },
     {
-      "prompt": "In “Sam's message about Wednesday,” why can't Sam give Rosa a number for the rain before midnight?",
+      "prompt": "What does the teacher want to do?",
       "options": [
-        "He forgot to write down the number in the morning.",
-        "He could only read the time on the clock.",
-        "He used a tube with no numbers on it.",
-        "He only checked the tube the next morning."
+        "Write to the radio",
+        "Buy a new rain gauge",
+        "Come to Samira’s garden",
+        "Put the number on the website"
       ],
       "answer": 3,
-      "explanation": "His only check was in the morning, so he has no separate reading for before midnight."
+      "explanation": "Samira says her teacher wants to put it on the school website."
     },
     {
-      "prompt": "Listen to “Lina's handover about the new tube.” Write short notes and put her actions in order. What did she find while she was looking for a spare tube?",
+      "prompt": "What was wrong with Bek’s rain gauge?",
       "options": [
-        "A card with the reading time",
-        "A card with the garden name",
-        "A notebook on the bottom shelf",
-        "A chip from the old tube"
-      ],
-      "answer": 1,
-      "explanation": "Lina says she found a card with the garden name and used it to label the spare."
-    },
-    {
-      "prompt": "Listen to “Lina's handover about the new tube” again. Which detail tells the next recorder where to find the old tube now?",
-      "options": [
-        "Beside the bench",
-        "On the top shelf in the shed",
-        "On the bottom shelf in the shed",
-        "By the shed door"
-      ],
-      "answer": 2,
-      "explanation": "At the end of the handover, Lina puts the old tube on the bottom shelf in the shed."
-    },
-    {
-      "prompt": "Use “Lina's handover about the new tube” to check your notes. Which entry correctly records the change of tube?",
-      "options": [
-        "Tuesday, 12:30 p.m. — new plastic tube beside the bench",
-        "Tuesday, 8:00 a.m. — new plastic tube in the shed",
-        "Tuesday, 12:30 p.m. — old chipped tube back beside the bench",
-        "Wednesday, 7:50 a.m. — new plastic tube beside the bench"
+        "It had no stones in it.",
+        "It was under a tree.",
+        "It was too heavy.",
+        "It had no numbers on it."
       ],
       "answer": 0,
-      "explanation": "Lina says she put the new plastic tube beside the bench at twelve thirty on Tuesday."
+      "explanation": "The wind took it away. Nobody told him about the stones."
     },
     {
-      "prompt": "Compare “Lina's handover about the new tube” and “Sam's message about Wednesday.” Which detail describes water that a recorder measured?",
+      "prompt": "Listen to “Samira on local radio”. Why did Samira start her notes?",
       "options": [
-        "The rain that began at 9:10 p.m.",
-        "The 6 mm Sam saw at 7:50 a.m.",
-        "The empty spare tube Lina put out at 12:30 p.m.",
-        "The rain before midnight that Rosa asked about"
+        "Rain came during a picnic.",
+        "She got a notebook for her birthday.",
+        "She wanted to be on the radio.",
+        "Her teacher asked her to."
+      ],
+      "answer": 0,
+      "explanation": "The forecast said sunny, but it started to rain while they were eating."
+    },
+    {
+      "prompt": "What can Samira NOT do with her notes?",
+      "options": [
+        "See what happened last year",
+        "Find the weather for one day",
+        "Compare two birthdays",
+        "Say what tomorrow will be like"
+      ],
+      "answer": 3,
+      "explanation": "She says, “I can’t tell you about tomorrow. I only write what happened.”"
+    },
+    {
+      "prompt": "What was her mistake?",
+      "options": [
+        "She lost her notebook.",
+        "She wrote 80, not 8.",
+        "She wrote 18, not 80.",
+        "She checked it too late."
       ],
       "answer": 1,
-      "explanation": "Sam saw the water reach the six millimeter mark when he checked the tube."
+      "explanation": "She was talking on the phone, and she wrote 80, not 8."
+    },
+    {
+      "prompt": "What does her teacher’s joke mean?",
+      "options": [
+        "The school was near the sea.",
+        "Samira was a good swimmer.",
+        "The number was too big.",
+        "The river was dangerous."
+      ],
+      "answer": 2,
+      "explanation": "80 millimetres is a lot of water, so he asked if they were living under the sea."
     }
   ],
   "grammar": {
-    "focus": "Past simple and past continuous with when and while",
-    "explanation": "Use the past simple for finished actions in a report. For example, Sam checked the tube and wrote a number. Use the past continuous for an action that was already happening at a time in the past. Make it with was or were and the verb ending in -ing. You can join a background action and a new event with when or while. In “I was closing the window when it started to rain,” closing the window was already in progress. In “While I was looking for a spare, I found a card,” the search was already in progress. The background can come first or second. Underline the background and circle the new event in each worked example.",
+    "focus": "I was sleeping when it started: past continuous and past simple",
+    "explanation": "Use the past continuous for an action that was in progress in the past: was or were and a verb with ing. “I was doing my homework.” “They were sleeping.”\n\nUse the past simple for a short action that happened in the middle of it: “I was doing my homework when the lights went out.”\n\nWe often put when before the short action and while before the long one: “While I was sleeping, the wind took my hat.”\n\nWhen two short actions happen one after the other, use the past simple for both: “When the rain started, we ran inside.”",
     "examples": [
       {
-        "before": "Lina began to look for a spare. She found a card during the search.",
-        "after": "While Lina was looking for a spare, she found a card.",
-        "why": "The search was already happening when Lina found the card."
+        "before": "I was sleep when you called.",
+        "after": "I was sleeping when you called.",
+        "why": "After was, the verb needs ing."
       },
       {
-        "before": "I started closing the window. The rain started before I finished closing it.",
-        "after": "I was closing the window when the rain started.",
-        "why": "Closing the window was in progress, and the start of the rain was a new event."
+        "before": "While we was eating, it started to rain.",
+        "after": "While we were eating, it started to rain.",
+        "why": "With we, you and they we say were."
       },
       {
-        "before": "We started checking the form. The screen went dark during the check.",
-        "after": "The screen went dark while we were checking the form.",
-        "why": "The new event comes first in the sentence, and we were checking is the background action."
+        "before": "I was breaking my cup when I was washing it.",
+        "after": "I broke my cup when I was washing it.",
+        "why": "Broke is the short action. It happened one time."
+      },
+      {
+        "before": "When the bell rang, the students were leaving. They heard the bell and then left.",
+        "after": "When the bell rang, the students left. They heard the bell and then left.",
+        "why": "First the bell, and then the students left. Two actions one after the other: past simple."
       }
     ],
     "questions": [
       {
-        "prompt": "Jo began carrying a box to the shed. A handle broke halfway there. Which sentence shows what Jo was doing when it broke?",
+        "prompt": "“I ___ TV when you called me.”",
         "options": [
-          "Jo carried the box to the shed when a handle broke.",
-          "Jo was carrying the box to the shed when a handle broke.",
-          "Jo was carrying the box to the shed after a handle broke.",
-          "While Jo was breaking a handle, she carried the box to the shed."
-        ],
-        "answer": 1,
-        "explanation": "Jo was carrying the box already, and the handle broke during that action."
-      },
-      {
-        "prompt": "Ben and I started checking the dates. We found a wrong date during the check. Complete the report. “While we ___ the dates, we ___ a wrong one.”",
-        "options": [
-          "was checking / found",
-          "checked / were finding",
-          "were checking / were finding",
-          "were checking / found"
-        ],
-        "answer": 3,
-        "explanation": "Were checking gives the background action, and found gives the event that happened during it."
-      },
-      {
-        "prompt": "Nora began writing a label. Halfway through, her pen ran out of ink. Which sentence reports the pen running out as a finished event during the writing?",
-        "options": [
-          "Nora's pen ran out of ink while she was writing the label.",
-          "Nora was writing the label while her pen was running out of ink.",
-          "Nora wrote the label after her pen ran out of ink.",
-          "Nora's pen ran out of ink before she started writing the label."
-        ],
-        "answer": 0,
-        "explanation": "Was writing shows that the label was already in progress when the ink ran out."
-      },
-      {
-        "prompt": "At 4:00, Pat opened the form. At 4:02, Pat saved it. Choose the sentence that gives both finished actions in order.",
-        "options": [
-          "Pat was opening the form when it saved.",
-          "While Pat was saving the form, Pat opened it.",
-          "Pat opened the form and then saved it.",
-          "When Pat saved the form, Pat opened it."
+          "am watching",
+          "watching",
+          "was watching",
+          "were watching"
         ],
         "answer": 2,
-        "explanation": "Opened and saved describe two finished steps, and then gives their order."
+        "explanation": "The action was in progress. With I we say was."
       },
       {
-        "prompt": "At 8:00, I was halfway through washing a cup. Then the doorbell rang. Report the start of the ringing as a finished event. “I ___ a cup when the doorbell ___.”",
+        "prompt": "“While they ___ football, it started to snow.”",
         "options": [
-          "washed / was ringing",
-          "was washing / rang",
-          "were washing / rang",
-          "was washing / was ringing"
-        ],
-        "answer": 1,
-        "explanation": "Was washing shows what I was doing already, and rang gives the new event."
-      },
-      {
-        "prompt": "Tariq noticed a loose page during his walk to the bench. Choose the sentence that begins with the finished event and then gives the background.",
-        "options": [
-          "While Tariq was walking to the bench, he noticed a loose page.",
-          "Tariq was noticing a loose page while he walked to the bench.",
-          "Tariq noticed a loose page before he started walking to the bench.",
-          "Tariq noticed a loose page while he was walking to the bench."
-        ],
-        "answer": 3,
-        "explanation": "Noticed comes first, and was walking tells what was happening at that moment."
-      },
-      {
-        "prompt": "Two volunteers were halfway through moving a table when a pencil fell. Which question asks what they were doing at that moment?",
-        "options": [
-          "What were the volunteers doing when the pencil fell?",
-          "What did the volunteers do after the pencil fell?",
-          "What fell while the volunteers were moving the table?",
-          "When did the volunteers finish moving the table?"
-        ],
-        "answer": 0,
-        "explanation": "Were doing asks about an action already in progress when the pencil fell."
-      },
-      {
-        "prompt": "Eva was already waiting by the gate. Mo arrived at 8:05. Report Mo’s arrival at 8:05 as a finished event during Eva’s wait. “___ Eva was waiting by the gate, Mo ___.”",
-        "options": [
-          "After / was arriving",
-          "While / was arriving",
-          "While / arrived",
-          "Before / arrived"
+          "are playing",
+          "was playing",
+          "were playing",
+          "played to"
         ],
         "answer": 2,
-        "explanation": "While introduces Eva's wait, and arrived gives Mo's arrival as a finished event."
+        "explanation": "They takes were, and playing was the long action."
+      },
+      {
+        "prompt": "“She was walking home when she ___ an old friend.”",
+        "options": [
+          "meets",
+          "met",
+          "meeting",
+          "was meeting"
+        ],
+        "answer": 1,
+        "explanation": "Meeting the friend is the short action, so we use the past simple."
+      },
+      {
+        "prompt": "Which action is longer in “I was cooking when the phone rang”?",
+        "options": [
+          "The phone",
+          "Both are the same",
+          "We don’t know.",
+          "Cooking"
+        ],
+        "answer": 3,
+        "explanation": "Was cooking was in progress, and rang is one short action."
+      },
+      {
+        "prompt": "“___ I was having a shower, somebody came to the door.”",
+        "options": [
+          "Then",
+          "While",
+          "During",
+          "After"
+        ],
+        "answer": 1,
+        "explanation": "While goes before the long action with a subject and a verb."
+      },
+      {
+        "prompt": "“What ___ at nine o’clock last night?”",
+        "options": [
+          "were you doing",
+          "was you doing",
+          "you were doing",
+          "did you doing"
+        ],
+        "answer": 0,
+        "explanation": "In a question, were comes before you."
+      },
+      {
+        "prompt": "“When I heard the noise, I ___ up and ran to the window.”",
+        "options": [
+          "got",
+          "getting",
+          "was getting",
+          "get"
+        ],
+        "answer": 0,
+        "explanation": "The person heard the noise first and then got up. Use the past simple."
+      },
+      {
+        "prompt": "Which sentence is right?",
+        "options": [
+          "It wasn’t rain when I left.",
+          "It wasn’t raining when I left.",
+          "It weren’t raining when I left.",
+          "It didn’t raining when I left."
+        ],
+        "answer": 1,
+        "explanation": "The negative is wasn’t and the verb with ing."
+      },
+      {
+        "prompt": "Rustam was in the kitchen from 6:00 to 7:00. At 6:30 the lights went out. Which sentence is true?",
+        "options": [
+          "The lights were going out while Rustam cooked.",
+          "Rustam cooked after the lights went out.",
+          "Rustam was cooking when the lights went out.",
+          "Rustam cooked, and then the lights went out."
+        ],
+        "answer": 2,
+        "explanation": "He was in the middle of cooking at 6:30."
+      },
+      {
+        "prompt": "“We ___ in the park when a dog ___ our sandwiches.”",
+        "options": [
+          "sat / was taking",
+          "was sitting / took",
+          "were sitting / was taking",
+          "were sitting / took"
+        ],
+        "answer": 3,
+        "explanation": "Sitting is the long action, with were. Took is the short one."
       }
     ],
-    "transfer": "Write a two-sentence handover using these practice facts. At 3:15 p.m. on Thursday, you were looking for a lid in the shed and found a spare label. You put it in the top drawer. Give the discovery in one sentence with when or while and the next action in a separate sentence. Underline the action in progress and circle the two finished actions. Read both sentences aloud."
+    "transfer": "Choose three times from yesterday, for example 8 a.m., 1 p.m. and 9 p.m. Write what you were doing at each time. Then write two sentences about something short that happened in the middle: “I was ___ when ___.” “While I was ___, ___.” Ask someone at home, “What were you doing at nine?” and write the answer."
   },
   "vocabulary": [
     {
-      "word": "reading",
-      "meaning": "a number that a tool shows",
-      "example": "The reading on the kitchen scale was 200 grams.",
-      "pair": "take a reading"
+      "word": "storm",
+      "meaning": "very bad weather with wind and rain",
+      "example": "The storm broke two trees.",
+      "pair": "a big storm"
     },
     {
-      "word": "tube",
-      "meaning": "a long round container or pipe",
-      "example": "I keep my rolled drawing in a cardboard tube.",
-      "pair": "plastic tube"
+      "word": "go out",
+      "meaning": "stop giving light",
+      "example": "The lights went out during dinner.",
+      "pair": "the lights go out"
     },
     {
-      "word": "chip",
-      "meaning": "a small mark left when a piece breaks off",
-      "example": "There is a chip on the edge of my plate.",
-      "pair": "a chip in the rim"
+      "word": "candle",
+      "meaning": "a stick that burns and gives light",
+      "example": "There are ten candles on the cake.",
+      "pair": "a birthday candle"
     },
     {
-      "word": "spare",
-      "meaning": "extra and ready to use if needed",
-      "example": "I keep a spare key in my bag.",
-      "pair": "spare battery"
+      "word": "shine",
+      "meaning": "give light, like the sun",
+      "example": "The sun is shining. Let’s go out!",
+      "pair": "the sun shines"
     },
     {
-      "word": "entry",
-      "meaning": "one item written in a record",
-      "example": "I made an entry in my diary about the train trip.",
-      "pair": "make an entry"
+      "word": "hobby",
+      "meaning": "something you like to do in your free time",
+      "example": "Her hobby is taking photos.",
+      "pair": "a strange hobby"
     },
     {
-      "word": "margin",
-      "meaning": "the space along the edge of a page",
-      "example": "I drew a small arrow in the margin.",
-      "pair": "left margin"
+      "word": "notebook",
+      "meaning": "a small book for writing in",
+      "example": "I write new words in my notebook.",
+      "pair": "write in a notebook"
     },
     {
-      "word": "blank",
-      "meaning": "with nothing written or printed there",
-      "example": "Please turn to a blank page for your shopping list.",
-      "pair": "leave a box blank"
+      "word": "ruler",
+      "meaning": "a long flat thing for measuring",
+      "example": "Draw a line with your ruler.",
+      "pair": "a plastic ruler"
     },
     {
-      "word": "copy",
-      "meaning": "write the same words or numbers again",
-      "example": "I copied the address onto a card.",
-      "pair": "copy a phone number"
+      "word": "upside down",
+      "meaning": "with the top at the bottom",
+      "example": "The picture is upside down!",
+      "pair": "turn it upside down"
     },
     {
-      "word": "label",
-      "meaning": "put a name or description on something",
-      "example": "We labeled the jars before we put them away.",
-      "pair": "label a box"
+      "word": "invent",
+      "meaning": "make something that was not there or is not true",
+      "example": "He invented a story about his homework.",
+      "pair": "invent a story"
     },
     {
-      "word": "leave out",
-      "meaning": "to choose not to include or add something",
-      "example": "I left out the onions when I made the salad.",
-      "pair": "leave out a detail"
+      "word": "wet",
+      "meaning": "with water on it",
+      "example": "Don’t sit there. The chair is wet.",
+      "pair": "get wet"
     },
     {
-      "word": "compare",
-      "meaning": "look at things to see how they are alike or different",
-      "example": "I compared the prices of two bags of rice.",
-      "pair": "compare two lists"
+      "word": "picnic",
+      "meaning": "a meal that you eat outside",
+      "example": "We had a picnic in the park.",
+      "pair": "have a picnic"
     },
     {
-      "word": "handover",
-      "meaning": "information you give to the next person doing a job",
-      "example": "In my handover, I told my coworker which orders were ready.",
-      "pair": "a quick handover"
+      "word": "decide",
+      "meaning": "choose what you want to do",
+      "example": "We decided to go by train.",
+      "pair": "decide to go"
     }
   ],
   "speaking": {
-    "audience": "The next neighborhood club recorder, who needs to know what happened before taking the next reading.",
-    "first": "Make a cue card with three lines, one for each day. Add one cue about the old tube. Use the notebook and these updates to check your facts. Sam was closing his kitchen window at 9:10 p.m. on Tuesday when the rain started. Lina took the chipped tube to the bottom shelf in the shed and set up a new empty tube by the bench at 12:30 p.m. on Tuesday. Record an update in three short connected turns covering Monday, Tuesday, and Wednesday. Use when or while once or twice to report what happened during another action. Listen back and check your times.",
-    "change": "A new message from Lina says she moved the old chipped tube at 4:15 p.m. on Wednesday. It is now in the blue box by the shed door. The new plastic tube is still beside the bench.",
-    "second": "Record the update again with the new location and the time of the move. Keep Tuesday's replacement time and the location of the new tube. Keep the account of all three days. Finish by telling the next recorder where to find each tube now.",
+    "audience": "A radio presenter who asks people about the storm",
+    "first": "Tell the presenter about a storm, a very hot day or a lot of snow. It can be a true story. Say what you were doing when it started, what other people were doing, and what happened next. Speak for 45 to 60 seconds.",
+    "change": "The presenter says, “Thank you! We only have twenty seconds now. What is the one thing you want people to remember? And what should people do in weather like this?”",
+    "second": "Give a short answer of 20 to 30 seconds. Choose the best moment of your story. Then give one useful tip, for example: “Stay inside and ___.”",
     "checklist": [
-      "I give Monday's 4 mm and say that Tuesday's reading is missing.",
-      "I give 7:50 a.m. for Wednesday's 6 mm and explain the 8:10 a.m. copy.",
-      "I keep the start of the rain at 9:10 p.m. on Tuesday separate from the reading time.",
-      "I say that Lina moved the old tube at 4:15 p.m. on Wednesday and name its new location.",
-      "I use when or while with an action in progress and a finished event.",
-      "My listener can tell which tube is beside the bench."
+      "I say what I was doing when it started.",
+      "I use was or were with ing for long actions.",
+      "I use the past simple for short actions.",
+      "The second answer is really short.",
+      "My tip is useful and safe."
     ]
   },
   "writing": {
-    "audience": "The neighborhood club volunteer who will enter the notebook readings into the online form.",
-    "first": "Draw four rows for notebook lines 1 to 4. For each row, jot down the date, the reading or its status, and what should go into the form. Use your rows to draft a 50–90-word correction for the volunteer. Give Tuesday's missing status and explain the two Wednesday times. Include the Tuesday tube change in a short note. Lina put a new empty plastic tube beside the bench at 12:30 p.m. on Tuesday and moved the old tube to the shed.",
-    "change": "Sam checks the location and sends a correction. On Wednesday 8 May, the 6 mm reading at 7:50 a.m. came from the tube in Willow Garden. The notebook has no Wednesday reading for Maple Garden. Line 4 is still a copy of line 3.",
-    "second": "Revise your 50–90-word correction. Label line 3 Willow Garden and keep its reading time and number. Mark line 4 as a repeat of line 3. Give Maple Garden a separate Wednesday MISSING entry with an empty number box and “No notebook line” in Notes. Keep Monday's reading, Tuesday's missing status, and the note about the new tube.",
+    "audience": "Readers of the school website",
+    "first": "Write the story of the big rain for the school website. Use Samira’s story, but write about her with she. Say what the family was doing, what happened and what the bottle showed in the morning. Write 70 to 90 words.",
+    "change": "Samira reads your story and says, “It’s great, but please check two things. The lights went out before the noise, not after it. And people don’t know if 42 is a lot.”",
+    "second": "Correct your story. Put the two actions in the right order. Add one sentence that helps readers understand the number 42. Then write a good title. Write 80 to 100 words.",
     "checklist": [
-      "My correction names lines 3 and 4 so the volunteer can find them.",
-      "I put 6 mm and 7:50 a.m. together under Willow Garden.",
-      "I mark Maple Garden's Tuesday and Wednesday readings MISSING and leave both number boxes empty.",
-      "I keep Monday's 4 mm at 8:00 a.m. under Maple Garden.",
-      "I include the new plastic tube beside the bench at 12:30 p.m. on Tuesday.",
-      "I reread the correction as the volunteer and check that every instruction can be followed."
+      "I write she and her, not I and my.",
+      "Long actions have was or were and ing.",
+      "The lights go out first, and then there is a loud noise.",
+      "I explain why 42 is a big number.",
+      "My title makes people want to read."
     ]
   },
   "immersion": {
-    "role": "You are the club volunteer preparing the final form entries and a paper list of work to finish.",
-    "goal": "Prepare a set of entries you can save today and a paper list you can use at your next visit. Make it easy to tell which garden each reading belongs to and what still needs to be entered.",
+    "role": "You look after the science club’s rain notebook this week.",
+    "goal": "Find the mistakes in the notebook and help new members to write better notes.",
     "constraints": [
-      "Use the writing task's correction about Willow Garden as your latest information about the readings.",
-      "For each form row, show the garden, date, time, number, status, and Notes. Use READING for a row with a measured number.",
-      "For MISSING rows, leave both the time and number fields empty. The Tuesday 8:00 a.m. notebook time was for the visit.",
-      "Keep the repeated line in the notebook record and leave it out of the form.",
-      "Each Notes box has room for ten words. Use the paper list for equipment details that do not fit.",
-      "Lina moved the old chipped tube again at 4:15 p.m. on Wednesday. It is now in the blue box by the shed door. The new tube is still beside the bench."
+      "Monday: 0 mm. It was sunny all day.",
+      "Tuesday: 12 mm. “It rained while we were having lunch.”",
+      "Wednesday: 12 mm. “I forgot to check, so I wrote the same number as yesterday.”",
+      "Thursday: no number. “A dog was drinking from the bottle when I arrived.”",
+      "Friday: 90 mm. “It rained a little in the morning. I was talking to my friend when I read the number.”"
     ],
-    "change": "At 5:00 p.m. on Wednesday, the club form starts accepting Maple Garden entries only. Willow Garden becomes available again at 9:00 a.m. on Thursday. You can save Maple Garden today. Keep Willow's reading on paper so you can add it on Thursday with its original reading date and time.",
+    "change": "The person from Friday remembers more: “I think it was 9. The bottle was almost empty.” And the person from Tuesday says, “I didn’t take the rain out on Tuesday.”",
     "deliverables": [
-      "Make three ready-to-save Maple Garden rows, one each for Monday 6 May, Tuesday 7 May, and Wednesday 8 May. Include the available notebook line numbers in Notes. The Wednesday row may say “No notebook line”.",
-      "Write one paper reminder for Thursday with the time Willow Garden becomes available and all the details needed to enter line 3. Add a separate line stating what to do with line 4.",
-      "Write two short equipment notes on the paper list. Include when and where the new tube was put out and when and where the old tube was last moved.",
-      "Record a two- or three-sentence end-of-day update for the next volunteer. Say which garden you can save today and what to enter on Thursday."
+      "A list of two good notes and two notes with a problem",
+      "One question for each person who made a mistake",
+      "A new page for the notebook with five clear lines",
+      "Four rules for new members"
     ],
     "checklist": [
-      "My three Maple Garden rows show one reading and two missing days.",
-      "My Wednesday Maple Garden row has empty time and number fields.",
-      "My paper reminder keeps Wednesday 8 May at 7:50 a.m. as the Willow reading time and shows Thursday at 9:00 a.m. as the time the form opens for Willow.",
-      "I can find the original Wednesday reading on line 3 and the repeat on line 4.",
-      "Every form note has ten words or fewer, and the equipment notes give both tube locations.",
-      "The recorded update matches the rows and the paper reminder."
+      "I don’t invent a number for Wednesday or Thursday.",
+      "I say why 90 is probably wrong.",
+      "I write where the new number for Friday came from.",
+      "My rules start with a verb.",
+      "I am kind to the people who made mistakes."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. What was the weather like yesterday? Write one sentence. Step 2. Read Samira’s story. Close your eyes and see the room. Who was doing what? Write it in the first box. Step 3. Underline in your notebook three short actions that happened suddenly. Step 4. Read how to make a rain gauge. Draw it and write five words on the picture. Step 5. Answer the questions. In the second box, write one answer that you changed and why. Step 6. In the last box, write 50 to 60 words for a friend: what happened on 6 May, and how did Samira measure it?",
+    "listening": "Step 1. Listen to Samira and Bek. Who had a better evening? Step 2. Listen again. In the first box, write what each person was doing when the storm started. Step 3. Listen to the radio talk. Write why Samira started and one funny mistake. Step 4. Answer the questions. Step 5. Listen for was and were. Write two full sentences in the second box and check them. Step 6. Be Bek. Tell your mother why you were late! In the last box, write four sentences.",
+    "grammar": "Step 1. Read the rule. Draw a long line and a small X on it. The line is the long action, and the X is the short one. Step 2. Find three long actions and three short actions in Samira’s story. Step 3. Do the questions. In the first box, write line or X for the verbs in three of them. Step 4. Write about yesterday in the second box. Step 5. Change one sentence: use while in place of when. In the last box, write both sentences and check the verbs.",
+    "vocabulary": "Step 1. Which words are about weather and light? Write them in the first box. Step 2. Open the cards and read the examples aloud. Step 3. In the second box, write six sentences about a trip or a bad day. Step 4. Find four of the words in the story or in the instructions. Step 5. In the last box, write a message: you had a picnic, and then a storm came! Use six words. Step 6. Close the cards. Finish these: the lights went ___, the sun ___, turn it upside ___.",
+    "speaking": "Step 1. Choose your story. In the first box, write what I was doing, what happened and what we did next. Step 2. Speak to the presenter and record it. Step 3. Listen. Are the long actions with was and ing? Write two corrections in the second box. Step 4. Open the new situation. You have only twenty seconds. What is the best moment? Record it. Step 5. In the last box, write your tip in one sentence. Is it easy to remember?",
+    "writing": "Step 1. Read Samira’s story again. In the first box, write the actions in order. Step 2. Write the story with she in the second box. Don’t copy full sentences. Use your own words. Step 3. Read it. Can a person who doesn’t know Samira understand it? Step 4. Open the new situation. Check the order, and explain the number. Write the new story in the last box. Step 5. Look at your verbs: long or short? Then choose the best title from three ideas.",
+    "immersion": "Step 1. Read the five notes. In the first box, write OK or problem next to each one. Step 2. What can you know, and what can’t you know? For Wednesday, nobody looked. Can you find the number now? Step 3. Write your list and your questions in the second box. Step 4. Open the new situation. What changes for Friday? What was in the bottle on Wednesday morning? Step 5. In the last box, write the new page and your four rules. Read the rules as a new member who is eleven years old."
   }
 }

@@ -1,0 +1,776 @@
+{
+  "slug": "updates-policy",
+  "checked_on": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+      "title": "IELTS: updates to test delivery",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts",
+      "title": "IELTS: ways to take the test",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake",
+      "title": "IELTS: One Skill Retake",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.idp.com/prepare/article-difference-between-eor-osr",
+      "title": "IDP IELTS: Enquiry on Results and One Skill Retake compared",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
+      "title": "Canada.ca: Express Entry language test results",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language",
+      "title": "Australian Home Affairs: English language requirements",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration",
+      "title": "IELTS: tests for UK Visas and Immigration",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
+      "title": "GOV.UK: Secure English Language Tests",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/your-results/getting-and-sharing-your-results",
+      "title": "IELTS: getting and sharing your results",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/news-and-insights/changes-to-test-report-forms",
+      "title": "IELTS: changes to Test Report Forms",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/your-results/adjustments",
+      "title": "IELTS: corrected results",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/booking-your-test/cancellations-refunds-remarks-transfers",
+      "title": "IELTS: cancellations, refunds, re-marks and transfers",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.britishcouncil.uz/en/exam/ielts/one-skill-retake",
+      "title": "British Council Uzbekistan: One Skill Retake",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.britishcouncil.uz/en/exam/ielts/faq",
+      "title": "British Council Uzbekistan: IELTS questions",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.britishcouncil.uz/en/exam/ielts/book-test",
+      "title": "British Council Uzbekistan: book IELTS",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.idp.com/uzbekistan/about/ielts-on-computer",
+      "title": "IDP IELTS Uzbekistan: IELTS on computer",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://kun.uz/en/news/2025/07/09/ielts-in-uzbekistan-temporarily-shifts-to-computer-only-format-after-suspected-answer-leaks-in-paper-based-tests",
+      "title": "Kun.uz (press report): IELTS in Uzbekistan moves to computer only",
+      "checked_on": "2026-12-27",
+      "type": "press"
+    }
+  ],
+  "summary": {
+    "from": "A practical IELTS policy-tracking guide covering delivery changes, the Writing on Paper rollout, IELTS Online availability, One Skill Retake availability, result timing changes, verification routines, risk levels, and update workflows.",
+    "to": "What changed in IELTS in 2026 and what it means for you: computer tests, Writing on Paper, One Skill Retake, results, UK visas, and how to check a rumour before you book."
+  },
+  "answer_key": "ABCAACBCAB",
+  "corrections": [],
+  "retire": [
+    {
+      "id": "46e33f19-c885-494e-a2b5-587969818d56",
+      "heading": "Why This Matters",
+      "sort_order": 1,
+      "content_md5": "b80a843ce127a337540d092d6eeb3b7f"
+    },
+    {
+      "id": "3eb351fe-f747-4182-8c86-da3d01371334",
+      "heading": "Key Outcomes",
+      "sort_order": 2,
+      "content_md5": "b8e4479968f55806f9afa56416e5350e"
+    },
+    {
+      "id": "5f242cbf-ebe8-4a1c-b910-9eac7a02da77",
+      "heading": "What Counts as an IELTS Policy Update?",
+      "sort_order": 3,
+      "content_md5": "49856dea9e41de2c7ef5339a03a2b555"
+    },
+    {
+      "id": "3a15a609-bdb9-456c-b9e8-9aa61836c640",
+      "heading": "Current High-Priority Policy Areas",
+      "sort_order": 4,
+      "content_md5": "b2bfb0257b02a9eb06c5098b2a4d00a4"
+    },
+    {
+      "id": "3cf78126-768c-4d25-b5f1-041303d6029e",
+      "heading": "Delivery Changes",
+      "sort_order": 5,
+      "content_md5": "f3694d2718d22dd5420252e3e9b839d0"
+    },
+    {
+      "id": "9ad67fae-978c-48c5-b2ac-3f0ebdbd1c99",
+      "heading": "What Is Changing?",
+      "sort_order": 6,
+      "content_md5": "a123544948d0487f2df477c473801aa4"
+    },
+    {
+      "id": "7885beec-b259-4d06-a1ee-7912fefc5039",
+      "heading": "Why Delivery Changes Matter",
+      "sort_order": 7,
+      "content_md5": "950c4595d80cad0594c41d0f3bf5f016"
+    },
+    {
+      "id": "606b94ec-b4fd-4646-aa0a-161a3029315c",
+      "heading": "Content That Must Be Updated",
+      "sort_order": 8,
+      "content_md5": "20d4c41f5b6a737e5578041f47c03d18"
+    },
+    {
+      "id": "a6225e52-a0c8-4786-b8ee-207ec78cebdf",
+      "heading": "Safe Wording for Delivery Changes",
+      "sort_order": 9,
+      "content_md5": "3119ce0a3ca0bc60dfb315dd6bc1a0e9"
+    },
+    {
+      "id": "b296f1e8-cef8-4934-9fb6-dcda6ef5076e",
+      "heading": "Writing on Paper Rollout",
+      "sort_order": 10,
+      "content_md5": "ae8b1864fb03a57aff7654c056d119a6"
+    },
+    {
+      "id": "23533002-aaa6-477f-869e-07dc1a5cae48",
+      "heading": "What Writing on Paper Means",
+      "sort_order": 11,
+      "content_md5": "9f60e5bfe014a31d0c99f9fb9333232c"
+    },
+    {
+      "id": "eeefc8eb-26d7-4169-851f-f974a07ab6bc",
+      "heading": "Why Writing on Paper Matters",
+      "sort_order": 12,
+      "content_md5": "fc5be41e64e1fbfde6d8a04bdcf39ca2"
+    },
+    {
+      "id": "ba0faf3d-0668-476c-b64a-83d8507f05ee",
+      "heading": "OSR and Writing on Paper",
+      "sort_order": 13,
+      "content_md5": "b9a716932b13402fda90579a94d93755"
+    },
+    {
+      "id": "d387c919-01b2-44a5-bff1-327d5bab5c48",
+      "heading": "Safe Wording for Writing on Paper",
+      "sort_order": 14,
+      "content_md5": "266eba084bdbb3cc7ac4b96012bff1d8"
+    },
+    {
+      "id": "eff4cf9b-d2f4-4aec-83ad-91b9877be12e",
+      "heading": "IELTS Online Availability",
+      "sort_order": 15,
+      "content_md5": "1dfee1e81be21531cc15f05282ef08fe"
+    },
+    {
+      "id": "67288b52-b1a5-4b43-94ce-3500163feab8",
+      "heading": "Key IELTS Online Risks",
+      "sort_order": 16,
+      "content_md5": "e85d02d9c9fa85a8b4b093d79d41f273"
+    },
+    {
+      "id": "0784fe58-79e7-4afb-8ee1-c2ee0ee1ab3c",
+      "heading": "Availability Risk",
+      "sort_order": 17,
+      "content_md5": "3e258432638cebeaa84b52fe0da52bc0"
+    },
+    {
+      "id": "c0d7bcdb-922f-46ef-a2b0-1b93961a97c9",
+      "heading": "Acceptance Risk",
+      "sort_order": 18,
+      "content_md5": "832e7de5dcb8f5679c96719eff0e155d"
+    },
+    {
+      "id": "a17ad340-50cf-411d-b8db-3d69e25eb8f6",
+      "heading": "Purpose Risk",
+      "sort_order": 19,
+      "content_md5": "4ce15590ead8eb6c1503c6212c0db946"
+    },
+    {
+      "id": "38fadd2e-2d52-4c1d-a767-72cd9cfa189d",
+      "heading": "IELTS Online Tracking Fields",
+      "sort_order": 20,
+      "content_md5": "85906dc4f8872aca4654f858a1370489"
+    },
+    {
+      "id": "d442f861-6b10-493e-899c-65979beb066f",
+      "heading": "Safe Wording for IELTS Online",
+      "sort_order": 21,
+      "content_md5": "7153a135f92216eb8b2757f6bd94fcc8"
+    },
+    {
+      "id": "72b64477-0558-4bee-a29a-d044d84544d8",
+      "heading": "One Skill Retake Availability",
+      "sort_order": 22,
+      "content_md5": "a912ab68e165578b14033477720d3153"
+    },
+    {
+      "id": "6d2675ed-3cc0-4911-b68c-5d828881cd6f",
+      "heading": "OSR Policy Risks",
+      "sort_order": 23,
+      "content_md5": "dd514d146769037f10bd6924cd7d62ef"
+    },
+    {
+      "id": "c466c83e-e139-43ed-adb0-75c7e22bb667",
+      "heading": "What Candidates Commonly Assume Incorrectly",
+      "sort_order": 24,
+      "content_md5": "c7530088f8970fa58827634bacf6af59"
+    },
+    {
+      "id": "1b8a8798-fd59-45bc-9039-d7a6a3225acd",
+      "heading": "Current OSR Core Rules to Track",
+      "sort_order": 25,
+      "content_md5": "2af378cabbd51c847721b829ed3e2901"
+    },
+    {
+      "id": "a7528171-e2eb-475a-ad95-d0242d52e940",
+      "heading": "OSR Acceptance Checks",
+      "sort_order": 26,
+      "content_md5": "d164520f8416effd166456595d031839"
+    },
+    {
+      "id": "f297d59f-6c2a-4bc9-97ff-8507c9a5505e",
+      "heading": "Safe Wording for OSR",
+      "sort_order": 27,
+      "content_md5": "cdd43363a95080c1937590166e0726a8"
+    },
+    {
+      "id": "fdcc0837-b31f-4bbf-ae9a-931ba10c5307",
+      "heading": "Result Timing Changes",
+      "sort_order": 28,
+      "content_md5": "172c909d6d46806f989456a2e2c62fb5"
+    },
+    {
+      "id": "be69c36e-7902-485b-82ea-7db8514e8b3a",
+      "heading": "Current Common Result Timing Patterns",
+      "sort_order": 29,
+      "content_md5": "31f99873db8490fa004eceb40b4a4263"
+    },
+    {
+      "id": "fa9e05dd-b572-46ae-a1d0-77e1582e7736",
+      "heading": "Why Result Timing Must Be Tracked",
+      "sort_order": 30,
+      "content_md5": "27691956517a778ee0aebe65086b65cb"
+    },
+    {
+      "id": "5434243e-9137-4a06-bce8-a59e9ce3957e",
+      "heading": "Safe Wording for Result Timing",
+      "sort_order": 31,
+      "content_md5": "d5175b1e4d77b3173d05d9d1a55da6de"
+    },
+    {
+      "id": "eba33220-b748-456f-abf5-274a99e864c7",
+      "heading": "Policy Risk Levels",
+      "sort_order": 32,
+      "content_md5": "358a8c135d298c94605b9bd955ccb4a3"
+    },
+    {
+      "id": "92562c70-aa9b-4ad5-8579-23fe54462be0",
+      "heading": "High-Risk Content",
+      "sort_order": 33,
+      "content_md5": "2b0948a308b27e280f1272c8cf7511c6"
+    },
+    {
+      "id": "fe53e050-7fb5-4ff9-9f33-541636cb4639",
+      "heading": "Medium-Risk Content",
+      "sort_order": 34,
+      "content_md5": "0ff096babff3323dee61bc30765b3384"
+    },
+    {
+      "id": "675b7be4-417e-4ded-a8d1-b2c1ea93a989",
+      "heading": "Low-Risk Content",
+      "sort_order": 35,
+      "content_md5": "0aebb79662df6acdf8e524a2bb062533"
+    },
+    {
+      "id": "97de91d3-1052-492a-90a3-5ab2bac2555e",
+      "heading": "Recommended Frontmatter Fields",
+      "sort_order": 36,
+      "content_md5": "5eb0c537cdd248f6a88dbece5d37e9f0"
+    },
+    {
+      "id": "a0483043-28c6-4e6e-905c-dcd35d730788",
+      "heading": "Verification Status Values",
+      "sort_order": 37,
+      "content_md5": "6cf0a1dded62a3cfd729314f8ae0b49b"
+    },
+    {
+      "id": "c9b4e6e1-981e-46fc-8ea2-d11346e1639a",
+      "heading": "Policy Topic Tags",
+      "sort_order": 38,
+      "content_md5": "8463d8568081157e1fb6fd26111a78c5"
+    },
+    {
+      "id": "a2419d9b-76be-4a85-a2a9-cfcc8ab07b00",
+      "heading": "Source Registry",
+      "sort_order": 39,
+      "content_md5": "06dcf750f3f07d8782ca9b5914131c02"
+    },
+    {
+      "id": "65798473-2b5a-45e4-8e5d-e2e4bb57867e",
+      "heading": "Primary Official Sources to Track",
+      "sort_order": 40,
+      "content_md5": "41614608ee56761a65f37beee0f18c47"
+    },
+    {
+      "id": "0dffa954-d7e3-4b32-b41d-95814eee9b48",
+      "heading": "IELTS Global Sources",
+      "sort_order": 41,
+      "content_md5": "53d6a93f338fe3cea4355a9e4fbfdbc0"
+    },
+    {
+      "id": "7a251781-e9d5-48b3-935d-d31cc9d8bb05",
+      "heading": "British Council Sources",
+      "sort_order": 42,
+      "content_md5": "95fb65eaba66f2b01ffdc2eebe816901"
+    },
+    {
+      "id": "d8ea4293-a788-415a-87fe-3623f8949110",
+      "heading": "IDP Sources",
+      "sort_order": 43,
+      "content_md5": "cd657828db7b9458a9e95b37f9644998"
+    },
+    {
+      "id": "e638671c-c6a6-4a0a-8904-efd8b962e2a6",
+      "heading": "Government and Institution Sources",
+      "sort_order": 44,
+      "content_md5": "02d7edd32a76a65c5a5a0d0288e20f9f"
+    },
+    {
+      "id": "5bc144fd-910e-4834-ae48-b9dde2b0b427",
+      "heading": "Verification Workflow",
+      "sort_order": 45,
+      "content_md5": "11cc678eb37f4aaee802dec0994dfedf"
+    },
+    {
+      "id": "5065cc75-999c-431f-bf6f-43626aa7535f",
+      "heading": "Step 1: Identify the Claim",
+      "sort_order": 46,
+      "content_md5": "23735b38b4e93c1a0e7fcf6b1b0256f6"
+    },
+    {
+      "id": "6ebc9e73-db7a-449f-b675-742341c1b0ee",
+      "heading": "Step 2: Classify the Claim",
+      "sort_order": 47,
+      "content_md5": "a9542b78abeb90b4d4d7fa866653c674"
+    },
+    {
+      "id": "6bb67261-456f-4c7a-8ad5-146e7d904e83",
+      "heading": "Step 3: Check Primary Official Source",
+      "sort_order": 48,
+      "content_md5": "8bd6b26e6c09e5c0660cfd2c0d544a5c"
+    },
+    {
+      "id": "7deb9423-e5a6-4a1b-88d3-8290ba9265a6",
+      "heading": "Step 4: Record the Source",
+      "sort_order": 49,
+      "content_md5": "0a9cc95336610b40742c5f8874589b16"
+    },
+    {
+      "id": "ba409dbc-de9f-463b-89b7-113625a752f1",
+      "heading": "Step 5: Update Article Text",
+      "sort_order": 50,
+      "content_md5": "7389f70eb02bd1cc77b230d35d1c5203"
+    },
+    {
+      "id": "1735af2e-7857-45ba-a606-8b6774afd093",
+      "heading": "Step 6: Update Frontmatter",
+      "sort_order": 51,
+      "content_md5": "ca317a9edb573f11605935d422de37af"
+    },
+    {
+      "id": "37d9938e-baed-417e-a905-332bc7cc01dd",
+      "heading": "Step 7: Add Changelog Entry",
+      "sort_order": 52,
+      "content_md5": "c52a802e42d91634c2b031e432145b1f"
+    },
+    {
+      "id": "2d93f82d-1284-4aff-a132-3dd7e19a9099",
+      "heading": "Changelog",
+      "sort_order": 53,
+      "content_md5": "e995db2d4471f614ce7d5c61c964f370"
+    },
+    {
+      "id": "74c01523-2559-4589-be30-0b0520462c50",
+      "heading": "Market Page Update Workflow",
+      "sort_order": 54,
+      "content_md5": "10e44b523bfc5dc780ca8a3de9656f45"
+    },
+    {
+      "id": "0493e467-fab6-4967-a344-adf803a60990",
+      "heading": "Market Page Template",
+      "sort_order": 55,
+      "content_md5": "a20f00a5de4e37ba9821d9a6e5e73a21"
+    },
+    {
+      "id": "5ff7b34f-d101-4c43-bdba-f3ff340d48e9",
+      "heading": "Current Status",
+      "sort_order": 56,
+      "content_md5": "4a49291f14cad743b83bc268250a7fb6"
+    },
+    {
+      "id": "4745dbd3-526b-456a-8891-fe2ed8bf4300",
+      "heading": "What Candidates Must Verify Before Booking",
+      "sort_order": 57,
+      "content_md5": "366ac3f688cca7a7e2af32ce68e0138c"
+    },
+    {
+      "id": "48b63db0-bf89-4950-b070-607f046da10d",
+      "heading": "Update Cadence",
+      "sort_order": 58,
+      "content_md5": "ccbe66d83c3e9548d0c372e5f319556a"
+    },
+    {
+      "id": "63a3a741-bb9e-43f1-a753-04a1f892cfcb",
+      "heading": "Weekly Checks",
+      "sort_order": 59,
+      "content_md5": "dc68c942d23df360c89653db139f2607"
+    },
+    {
+      "id": "f9a8944b-f34a-4ccf-b019-280ab88f3364",
+      "heading": "Monthly Checks",
+      "sort_order": 60,
+      "content_md5": "501a67f038e75776412258428fa1a434"
+    },
+    {
+      "id": "abbb29f1-f51c-458f-a5ec-dc62a11007b4",
+      "heading": "Quarterly Checks",
+      "sort_order": 61,
+      "content_md5": "af5c5e8052f05e421f0497a9a1a68fb3"
+    },
+    {
+      "id": "cff19155-dbb3-46a6-9fac-ee7086a9b649",
+      "heading": "Annual Checks",
+      "sort_order": 62,
+      "content_md5": "86d36172ca2951e8cd485bddf09ef03c"
+    },
+    {
+      "id": "d46f8e1f-5b58-4477-acdb-af305cba82ca",
+      "heading": "Update Log Template",
+      "sort_order": 63,
+      "content_md5": "daa708d7c2b8aee24ef582e8437ded96"
+    },
+    {
+      "id": "1484ebde-5240-4b09-b7d1-66ce3d6817ba",
+      "heading": "2026-05-09",
+      "sort_order": 64,
+      "content_md5": "8142026149c046af5b499aa87969387a"
+    },
+    {
+      "id": "1deb68b0-ecdb-4941-9832-6ee0f7cd0bc6",
+      "heading": "Claim-Level Tracking",
+      "sort_order": 65,
+      "content_md5": "d52d7b6615e57f8e95d12fc4c2880eb8"
+    },
+    {
+      "id": "0caddbdb-e01b-4b69-b48f-595e3faaf300",
+      "heading": "Candidate-Facing Warning Blocks",
+      "sort_order": 66,
+      "content_md5": "e0762c02ede87983cc8158bae2ec6617"
+    },
+    {
+      "id": "db76aa46-1b4e-4d42-8961-759a4ab126ec",
+      "heading": "IELTS Online Warning",
+      "sort_order": 67,
+      "content_md5": "dda95a594997bb43d8cb9b4d51e4fc53"
+    },
+    {
+      "id": "e352f0de-d6fd-434d-8990-d3716c89cf6c",
+      "heading": "OSR Warning",
+      "sort_order": 68,
+      "content_md5": "031f500a02b547c511cc73cab03758b0"
+    },
+    {
+      "id": "3ef1e8f4-9c12-4191-8a08-c9019319b821",
+      "heading": "Writing on Paper Warning",
+      "sort_order": 69,
+      "content_md5": "4ff9429ce6d8ed04ab44f1fb7870a505"
+    },
+    {
+      "id": "a3726d51-979a-40e1-8041-7a5349bb3d55",
+      "heading": "Result Timing Warning",
+      "sort_order": 70,
+      "content_md5": "c7b7fd8ccc5b2f7b75144845fc0bccd7"
+    },
+    {
+      "id": "3a3e796b-df6f-4aed-89f2-70f650b0bb67",
+      "heading": "Market Warning",
+      "sort_order": 71,
+      "content_md5": "3c2bbd9b2d4867fa392039265fce12ea"
+    },
+    {
+      "id": "7028c440-4528-486a-ad7b-7b5cff9faf0c",
+      "heading": "What Not to Publish Without Verification",
+      "sort_order": 72,
+      "content_md5": "256aab91e368c044515cc8c81807e587"
+    },
+    {
+      "id": "bf506399-53a3-4322-a3f7-f366ade60ad3",
+      "heading": "Content QA Checklist",
+      "sort_order": 73,
+      "content_md5": "d2328eecc8edd6771797cc0b71c5ae02"
+    },
+    {
+      "id": "db3ff04f-e0c4-46e5-9219-3aa993261ccf",
+      "heading": "Availability vs Acceptance",
+      "sort_order": 74,
+      "content_md5": "53981e324dd778f8d26979c8803762f5"
+    },
+    {
+      "id": "c4163066-7a0b-4e6c-aa0e-d6ebf86b6a78",
+      "heading": "Availability",
+      "sort_order": 75,
+      "content_md5": "b187c1b59dc71bd08e9fb5d470b032ab"
+    },
+    {
+      "id": "144a1580-c8c3-49a0-a2ab-9776752e3098",
+      "heading": "Acceptance",
+      "sort_order": 76,
+      "content_md5": "4b1269c1840bf05269e7474a69d25750"
+    },
+    {
+      "id": "fe977ca1-025a-4a07-9434-8e89edcb918c",
+      "heading": "Example",
+      "sort_order": 77,
+      "content_md5": "a4b77b8d4c9b5a521eb6dc948c371c96"
+    },
+    {
+      "id": "b0d0b71f-1603-4adf-875d-2ecec73a6054",
+      "heading": "Safe Rule",
+      "sort_order": 78,
+      "content_md5": "91010bfe9793db640113564ca804d54c"
+    },
+    {
+      "id": "6853628f-2d49-4490-b5c2-162e45a58e12",
+      "heading": "Policy-Sensitive FAQ",
+      "sort_order": 79,
+      "content_md5": "bb2a22da60c21425e927efca6a10db53"
+    },
+    {
+      "id": "334dd7e6-fe47-449c-ac09-62bd7abbb95a",
+      "heading": "Internal Editorial Rules",
+      "sort_order": 80,
+      "content_md5": "51e392ed583ad47af7b6a6741741095b"
+    },
+    {
+      "id": "894121be-e524-425b-bd01-789d4dae1ec2",
+      "heading": "Rule 1: Do Not Overgeneralise",
+      "sort_order": 81,
+      "content_md5": "3013113888005b39b0861ef5accb1804"
+    },
+    {
+      "id": "f6b128b6-7087-4dfe-8c3d-374c2a554260",
+      "heading": "Rule 2: Separate Global Rules From Local Availability",
+      "sort_order": 82,
+      "content_md5": "f42cea9728df129b0d2c993b458854be"
+    },
+    {
+      "id": "be8f363e-9dda-4aeb-b594-7c6c7feb421c",
+      "heading": "Rule 3: Separate Availability From Acceptance",
+      "sort_order": 83,
+      "content_md5": "8f0dfcf2c758fab81400303dc128ebf3"
+    },
+    {
+      "id": "9224f083-42ba-43cc-ad32-f3d9306fe550",
+      "heading": "Rule 4: Do Not Guarantee Result Dates",
+      "sort_order": 84,
+      "content_md5": "de7fc4ab938b180b8478717912755f6d"
+    },
+    {
+      "id": "620dd611-539a-496d-9224-e56d51679507",
+      "heading": "Rule 5: Use Official Sources First",
+      "sort_order": 85,
+      "content_md5": "ad5c1f79db2df080397af541aee0cd35"
+    },
+    {
+      "id": "b2cb90b7-b8a8-47c2-89f1-d81f8dc9741f",
+      "heading": "Rule 6: Add Review Dates",
+      "sort_order": 86,
+      "content_md5": "4f4bab50faea93672876ed331f3ada78"
+    },
+    {
+      "id": "519a8073-9081-40c8-8637-81396670852b",
+      "heading": "Rule 7: Use Cautious Language for Transition Periods",
+      "sort_order": 87,
+      "content_md5": "43fd808b16b7125213c0319b6add19c6"
+    },
+    {
+      "id": "3580bb2a-5188-4d4e-a8a7-b1d626c0d530",
+      "heading": "Example Changelog Section for This Page",
+      "sort_order": 88,
+      "content_md5": "722ca603d0a57c1b4bee555c26177ecb"
+    },
+    {
+      "id": "919ad5dc-04e7-47a0-849e-934778195e98",
+      "heading": "Changelog",
+      "sort_order": 89,
+      "content_md5": "acac06ca35b32a49490c9647ae9e4282"
+    },
+    {
+      "id": "3daa128d-27c6-4b35-a583-07267469dc68",
+      "heading": "Suggested Database Fields",
+      "sort_order": 90,
+      "content_md5": "a7717045279e6c6ac7253d6463da85c5"
+    },
+    {
+      "id": "6005bd73-7e88-402a-8573-896226ea2e29",
+      "heading": "Suggested JSON Record",
+      "sort_order": 91,
+      "content_md5": "a03d1239d90937dfc80f772065d9102e"
+    },
+    {
+      "id": "9760c8b3-9431-4a90-a65a-44f11b82731c",
+      "heading": "Final Takeaway",
+      "sort_order": 92,
+      "content_md5": "d78ac2c27e79199cda79446ca0c124b0"
+    }
+  ],
+  "sections": [
+    {
+      "block_type": "rich_text",
+      "heading": "What has changed, in one minute",
+      "content": {
+        "markdown": "IELTS changed a good deal in 2026. If your information comes from an older book, a friend who took the test in 2024 or a saved video, read this page before you book.\n\n| Subject | Now | Before |\n|---|---|---|\n| How you take it | On computer at a test centre | On paper or on computer in many countries |\n| Handwriting | Only the Writing paper, and only where Writing on Paper is offered | The whole test |\n| Copying Listening answers | You type as you listen, then have about two minutes to check | Ten extra minutes on paper |\n| Usual wait for results | 1 to 5 days | Around 13 days for paper |\n| The result form | A new design since 15 July 2026 | The old design, which is still valid |\n\nThe four papers, their timing, the question types and the 0 to 9 scale are the same. Your study plan does not have to change, but your practice should be on a screen.\n\n*Everything on this page was checked on 27 December 2026. The official pages listed at the bottom are the ones to trust if they say something different on the day you read this.*"
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Computer tests and Writing on Paper",
+      "content": {
+        "markdown": "In March 2026 IELTS confirmed that paper-based tests would end from the middle of the year. The date is different in each country. Two examples: Cambodia changed in February and the United Arab Emirates in March.\n\n**Writing on Paper** is the exception that remains. You do Listening and Reading on computer. For Writing, you read the tasks on the screen and write your answers by hand with a pen the centre gives you. It is offered in selected countries, for Academic and General Training. It is not used for UK visa tests.\n\n**In Uzbekistan** the change came earlier. Local news reported that paper tests here stopped on 11 July 2025 ([Kun.uz, a press report](https://kun.uz/en/news/2025/07/09/ielts-in-uzbekistan-temporarily-shifts-to-computer-only-format-after-suspected-answer-leaks-in-paper-based-tests)). The article called the halt temporary, and in October 2025 the same site wrote that only IELTS on computer was available. We did not find a date on an official page, and some older city pages still mention paper. The IDP site says you can choose Writing on Paper when you book. Trust the booking page, because it shows what you can choose now.\n\n**What this means for you**\n\n- Do your practice tests on a screen, and Writing in the form you have booked.\n- If you handwrite Writing and later retake that skill, the retake is handwritten too.\n- A result from an earlier paper test is as good as any other. Organisations usually accept results for two years, and each one decides for itself."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "One Skill Retake: the rules and who accepts it",
+      "content": {
+        "markdown": "**The rules**\n\n- You take one skill again: Listening, Reading, Writing or Speaking.\n- You need a full IELTS test on computer first, at a centre that offers the retake. IELTS Online does not qualify.\n- The retake has to happen within 60 days of the full test, once only.\n- IDP says you must use the same company and the same identity document as for the full test.\n- Results usually take 3 to 5 days. You receive a new form with the new score, the other three scores and a new overall band. The first form stays valid, so you choose which one to send.\n\n**Who accepts it**\n\n| Purpose | What we found | Check here |\n|---|---|---|\n| Canada, Express Entry | Not accepted | Canada.ca, language test results |\n| Australia | Home Affairs lists IELTS Academic and General Training, including One Skill Retake, among the tests it accepts. You must check the requirement of your own visa | The page of your exact visa, before you book a retake |\n| United Kingdom | Accepted for IELTS for UKVI on computer, where the retake is offered | GOV.UK |\n| Universities and professional bodies | Each one decides | An email to them |\n\n**In Uzbekistan**, the British Council [offers the retake](https://www.britishcouncil.uz/en/exam/ielts/one-skill-retake) for IELTS Academic, General Training and IELTS for UKVI (Academic and General Training), when the full test was taken on computer. You can retake one skill once for each original test, within 60 days of that test. The result stays valid for two years from the date of the original test, not from the date of the retake. If you took the test with IDP, ask your centre whether it offers the retake. We could not confirm it.\n\nThat a retake exists does not mean your organisation will use it. Read both halves of this section before you pay."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Results and the new form",
+      "content": {
+        "markdown": "**How long.** Most computer results arrive in 1 to 5 days, often in the first two. IELTS Online takes 6 to 8. Life Skills can take up to 9. Local pages do not always agree: in December 2026 the British Council in Uzbekistan mentioned 5 to 7 days and IDP 1 to 5. Any result can be held longer for a routine check, so leave a margin.\n\n**The new design.** Test Report Forms have looked different since 15 July 2026 and carry the logo of Ofqual, the exams regulator in England. Older forms are still valid. If your form was issued between June 2024 and 14 July 2026, IELTS offers a free optional update.\n\n**Sending results.** You can have your form sent to up to five organisations by post without charge. Electronic delivery has no limit. The organisation can check your result in the IELTS system, so a photo of the form is rarely enough for them.\n\n**Corrected scores.** IELTS found that a small number of results from August 2023 to September 2025 had been scored wrongly. IELTS says it corrected the results and offered refunds or resits. If you are unsure about a result from that period, ask the centre where you took the test."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "UK visas: what is settled and what is not",
+      "content": {
+        "markdown": "IELTS for UKVI is still one of the approved tests on GOV.UK, and IELTS says its agreement with the UK government has been extended. The test is fully on computer.\n\nThere is also a longer story. The Home Office plans to replace the present system with a single test taken remotely. In March 2026 the IELTS partners said they would not compete to run it. We found no confirmed date for the change.\n\n**What to do**\n\n- If you need the test in the next few months, use the approved list on GOV.UK in the week you book.\n- If your visa application is a year away, do not take the test \"to have it ready\". Results are valid for two years for this purpose, but the rules for your route may be rewritten in the meantime.\n- If someone says IELTS is finished in the UK, ask which use they mean. Universities that check English themselves are a separate matter from the visa system."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "How to check a claim in five minutes",
+      "content": {
+        "markdown": "You will hear about the next change from a friend or a social media post, not from this page. Here is a way to test it.\n\n**The claim.** *A post in a student group says: \"From January you can retake TWO skills!!! Tell everyone.\"*\n\n1. **Who is speaking?** A member of the group. No link, no name of a provider.\n2. **Where would it be announced?** On the One Skill Retake page at ielts.org, and in its news section.\n3. **What does that page say today?** One skill, once, within 60 days. There is a date on the news page, so you can see how fresh it is.\n4. **Does it apply to you?** Even a true announcement may cover one country or one version of the test.\n5. **What will you do?** Nothing yet. Plan by the rule you can read, and look again before you book.\n\nIt takes five minutes. Compare that with a test booked on a rule that never existed.",
+        "exercise": {
+          "prompt": "Test this one: *\"My cousin in Dubai says paper IELTS is gone, so I can't handwrite my essay in Tashkent.\"*\n\nWhat is true in it, what does not follow, and where would you look?",
+          "answer": "**True:** paper tests have ended in the United Arab Emirates, and IELTS is ending them everywhere.\n\n**What does not follow:** that nobody can handwrite. Writing on Paper is a different option, it depends on the country, and Dubai tells you nothing about Tashkent.\n\n**Where to look:** the booking page for Tashkent, on the site of the provider you will use. If you see a choice between typing and Writing on Paper, it exists. If you do not see it, ask the centre."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "An email that gets a useful answer",
+      "content": {
+        "markdown": "Admissions offices answer clear questions quickly. Ask for facts they can confirm, and keep the reply.\n\n> **Subject:** IELTS question, MSc Logistics, September 2027\n>\n> Dear Admissions Team,\n>\n> I am applying for the MSc in Logistics starting in September 2027. Your website asks for IELTS Academic 6.5 with at least 6.0 in each skill. Could you please confirm:\n>\n> 1. whether you accept a result that includes a One Skill Retake;\n> 2. how old the result may be when the course starts;\n> 3. the last date on which my result can reach you.\n>\n> Thank you for your help.\n>\n> Kind regards,\\\n> Umida Saidova\n\nThree numbered questions can be answered in three lines. *\"Is my IELTS OK?\"* cannot. Send it before you book, not after the result."
+      }
+    },
+    {
+      "block_type": "checklist",
+      "heading": "Check these again in the week you book",
+      "content": {
+        "items": [
+          "The version of the test in my requirement and on the booking page is the same.",
+          "I know whether I will type or handwrite the Writing paper.",
+          "I have read the current result time on my provider's page and added a week.",
+          "If I may need a One Skill Retake, my centre offers it and my organisation accepts it.",
+          "For a UK visa, I have opened the approved list on GOV.UK this week.",
+          "My identity document will be valid on the test day, and it is the one I am booking with.",
+          "I have saved the requirement and any email from the organisation."
+        ]
+      }
+    },
+    {
+      "block_type": "faq",
+      "heading": "Quick answers",
+      "content": {
+        "items": [
+          {
+            "question": "Is an IELTS result from a paper test still valid?",
+            "answer": "Yes. The change of format does not affect earlier results. The organisation you apply to decides how old a result may be, and two years is the usual limit."
+          },
+          {
+            "question": "Is the computer test harder?",
+            "answer": "The tasks, timing and marking are the same. It feels harder if you have never read a long text or typed an essay on a screen, and practice removes that."
+          },
+          {
+            "question": "Does the result form show that I handwrote the Writing paper?",
+            "answer": "No. IELTS says the form does not show it. A result from IELTS Online does say that the test was taken online."
+          },
+          {
+            "question": "Can I combine my best scores from two full tests?",
+            "answer": "Usually not. A One Skill Retake is the official way to replace one score. Some organisations have their own rules about using two results, so ask them."
+          },
+          {
+            "question": "Do I have to take the test again because the form has a new design?",
+            "answer": "No. Forms in the old design remain valid. A free update is offered for forms issued between June 2024 and 14 July 2026, and you do not have to use it."
+          },
+          {
+            "question": "Who has the final word on whether my result is accepted?",
+            "answer": "The organisation that receives it: the university, employer, professional body or government department. IELTS and the test centre can only tell you what the test is."
+          }
+        ]
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 1 to 5",
+      "content": {
+        "markdown": "Choose one answer for each question before you open the worked answers. The explanations matter more than the score, so read them for the ones you got right as well.",
+        "exercise": {
+          "prompt": "**1.** Davron is taking a Listening test in 2027 and plans to write rough answers first and enter them at the end. What will happen?\n\n- **A** He will have about two minutes, which is too little\n- **B** He will have ten minutes, which is enough\n- **C** He will be given a paper answer sheet\n\n**2.** What does Writing on Paper mean?\n\n- **A** The whole test is done by hand, as it was before 2026\n- **B** The tasks are on screen and you write your essays by hand\n- **C** You type your essays and the centre prints them on paper\n\n**3.** An applicant for Canada's Express Entry misses her target in Writing. She sees that her centre offers One Skill Retake. What should she know?\n\n- **A** It will count, because the test centre is official\n- **B** It will count if it is within 60 days\n- **C** It will not be accepted for this purpose\n\n**4.** Your Test Report Form is dated May 2026 and has the old design. What do you have to do?\n\n- **A** Nothing, since it is still valid\n- **B** Request the new form before you apply anywhere\n- **C** Take the test again\n\n**5.** Which source settles what a UK visa route needs?\n\n- **A** The GOV.UK page for that route\n- **B** A visa agent's advertisement\n- **C** The IELTS band descriptors",
+          "answer": "**1. A.** On computer the time after Part 4 is for checking. Answers have to be entered during the recording. Ten minutes for copying belonged to the paper test.\n\n**2. B.** Listening and Reading stay on computer, and the Writing tasks appear on the screen. Only the two answers are handwritten.\n\n**3. C.** The Canadian government page said so on the day we checked. The centre and the 60 days concern whether she may take the retake, and acceptance is a separate question.\n\n**4. A.** Old forms remain valid. A free update is available for forms from that period, but it is optional.\n\n**5. A.** The government sets the requirement and publishes the approved tests and levels. An agent may repeat it correctly, but the page is where a change appears first."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 6 to 10",
+      "content": {
+        "markdown": "Finish the set without looking back at the first five. If you miss two on the same point, reread that part of the guide before you move on.",
+        "exercise": {
+          "prompt": "**6.** A provider's page says results come in \"1 to 5 days\". Your deadline is six days after the test. How should you read this?\n\n- **A** You are safe, because five days is less than six days\n- **B** You will certainly miss it, because results are always late\n- **C** It is risky, because a routine check can take longer\n\n**7.** After a One Skill Retake, Lobar's new score is lower than the old one. Which result can she use?\n\n- **A** Only the new one\n- **B** Either, because the first form stays valid\n- **C** Neither, because the two forms do not agree\n\n**8.** A message says, \"IELTS is cancelled in the UK.\" What is the best first question?\n\n- **A** When did you hear this?\n- **B** Why has nobody else in our group heard about it?\n- **C** Do you mean for visas or for university entry?\n\n**9.** Which email question will be easiest for a university to answer?\n\n- **A** Do you accept a result that includes a One Skill Retake?\n- **B** What do you think about my IELTS situation?\n- **C** Is my IELTS enough, or do I maybe need something else as well?\n\n**10.** You read an update dated last spring that says paper tests are \"available in most cities\". What is the sensible conclusion?\n\n- **A** Paper tests are available in your city\n- **B** It may be out of date, so look at the booking page\n- **C** The writer invented it, so nothing on the page is true",
+          "answer": "**6. C.** The range describes the usual case. Results can be held for checks, and the form still has to reach the organisation. Choose an earlier date if there is one.\n\n**7. B.** The retake produces a second form. She may send whichever one she likes, as long as the organisation accepts it.\n\n**8. C.** These are two systems. The Home Office plans to change the visa test, while universities that assess English themselves set their own lists. Without knowing which is meant, you cannot check the claim.\n\n**9. A.** It asks about one rule and can be answered with yes or no. The others need the reader to guess what you want to know.\n\n**10. B.** It may have been accurate when it was written. The change was made country by country, so only a current booking page can tell you about your city."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "item": {
+    "title": "Unless, as long as, otherwise, even if",
+    "explanation_text": "If is only one way to set a condition. As long as and provided (that) say that something is acceptable on one condition: “You can borrow the bike as long as you bring it back tonight.” As long as is common in speech; provided is more formal. Unless means “except if”: “I’ll cook unless you want to go out.” It already contains the negative, so the verb after it is usually positive. It suits real exceptions. It does not fit a sentence such as “I’d be happier if I didn’t work nights”, where the condition is the cause of the feeling.\n\nAfter all these linkers, use a present tense for the future: “unless it rains”, “as long as the shop is open”. Even if says that the condition makes no difference: “I’ll finish the race even if I come last.” Even though is about a real fact: “I finished even though I came last.”\n\nOtherwise means “if not” and refers to the sentence before it: “Write the address down. Otherwise you’ll forget it.” It begins a new sentence, or follows a semicolon, dash or or. Suppose and supposing invite the listener to imagine a case, normally in a question: “Suppose the flight is cancelled. What do we do?” The past makes the case more distant: “Suppose you lost your job.”",
+    "contrast_text": "“I’ll go if you go” makes your going the condition. “I’ll go unless you go” means the opposite: only your going will keep me at home. “I’ll go even if you go” means that your going changes nothing.",
+    "common_error_pattern": "Russian если не and Uzbek agar … -masa contain a negative verb, so learners write a double negative after unless: “unless you don’t hurry”. A second error is will after as long as and unless: “as long as you will be careful”.",
+    "tags": [
+      "b2",
+      "conditional-linkers",
+      "unless",
+      "as-long-as"
+    ],
+    "examples": [
+      {
+        "bad": "You can’t enter unless you don’t have a pass.",
+        "good": "You can’t enter unless you have a pass."
+      },
+      {
+        "bad": "You may use my desk as long as you will keep it tidy.",
+        "good": "You may use my desk as long as you keep it tidy."
+      },
+      {
+        "bad": "Even though it rains tomorrow, the match will go ahead.",
+        "good": "Even if it rains tomorrow, the match will go ahead."
+      },
+      {
+        "bad": "Save the file now, otherwise you don’t lose your work.",
+        "good": "Save the file now. Otherwise you’ll lose your work."
+      }
+    ],
+    "slug": "b2-unless-as-long-as-otherwise",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 500,
+    "focus_area": "conditional-linkers"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Borrowing a camera",
+      "instructions": "Choose “unless” or “as long as”.",
+      "prompt_text": "You can take my camera to the wedding ___ you keep it out of the rain.",
+      "accepted_answers": [
+        "as long as"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Dinner plans",
+      "instructions": "Choose “unless” or “as long as”.",
+      "prompt_text": "We’ll eat at eight ___ the guests ask for something earlier.",
+      "accepted_answers": [
+        "unless"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "No excuses",
+      "instructions": "Choose “even if” or “even though”. The speaker does not know what tomorrow’s weather will be.",
+      "prompt_text": "The market opens tomorrow ___ it snows.",
+      "accepted_answers": [
+        "even if"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "What actually happened",
+      "instructions": "Choose “even if” or “even though”.",
+      "prompt_text": "Shoira won the race yesterday ___ she lost a shoe near the start.",
+      "accepted_answers": [
+        "even though"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A warning about the oven",
+      "instructions": "Write one word, beginning with “o” and ending in “e”, that means “if you don’t do this”.",
+      "prompt_text": "Set a timer. ___ you’ll forget the bread again.",
+      "accepted_answers": [
+        "otherwise"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The locked garden",
+      "instructions": "The sentence has one negative too many. Remove it after “unless” and keep the other words.",
+      "prompt_text": "The dog stays in the garden unless it doesn’t rain.",
+      "accepted_answers": [
+        "The dog stays in the garden unless it rains."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Guests in the reading room",
+      "instructions": "One verb form is wrong. Correct it and keep the other words.",
+      "prompt_text": "Visitors may stay in the reading room as long as they will be quiet.",
+      "accepted_answers": [
+        "Visitors may stay in the reading room as long as they are quiet.",
+        "Visitors may stay in the reading room as long as they’re quiet."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Say it with unless",
+      "instructions": "Rewrite the sentence with “unless” in place of “if”. Keep the order of the two parts and make any other change that is needed.",
+      "prompt_text": "If Rano doesn’t phone by ten, we’ll start without her.",
+      "accepted_answers": [
+        "Unless Rano phones by ten, we’ll start without her.",
+        "Unless Rano phones by ten, we will start without her."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "One condition",
+      "instructions": "Rewrite the two sentences as one with “provided that”. Begin with “You can park here”.",
+      "prompt_text": "You can park here. The only condition is this: you leave before six.",
+      "accepted_answers": [
+        "You can park here provided that you leave before six."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From if to otherwise",
+      "instructions": "Rewrite as two sentences. Make the first an instruction beginning with “Water” and begin the second with “Otherwise”. Refer to the seedlings as “they” in the second sentence.",
+      "prompt_text": "If you don’t water the seedlings today, they will die.",
+      "accepted_answers": [
+        "Water the seedlings today. Otherwise, they will die.",
+        "Water the seedlings today. Otherwise, they’ll die."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Coming last",
+      "instructions": "Make one sentence from all the tiles. Begin with “She”.",
+      "prompt_text": "she comes / the marathon / even if / will finish / last / She",
+      "accepted_answers": [
+        "She will finish the marathon even if she comes last."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Rules for a shared kitchen",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “unless”, “as long as” or “otherwise”, using each once, and change nothing else.",
+      "prompt_text": "You may use any pan (…) you wash it afterwards. Label your food; (…) somebody will throw it away. Do not open the freezer (…) you need something from it.",
+      "accepted_answers": [
+        "You may use any pan as long as you wash it afterwards. Label your food; otherwise somebody will throw it away. Do not open the freezer unless you need something from it.",
+        "You may use any pan as long as you wash it afterwards. Label your food; otherwise somebody will throw it away. Don’t open the freezer unless you need something from it."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A plan for the picnic",
+      "instructions": "Three words or phrases are wrong. Rewrite the whole passage, correcting only the linker in the first sentence and the two verb phrases after linkers in the others.",
+      "prompt_text": "We will go tomorrow even though it is cloudy; nobody has seen the forecast yet. The river path is fine unless it won’t be flooded. You can bring the dog as long as it will stay on a lead.",
+      "accepted_answers": [
+        "We will go tomorrow even if it is cloudy; nobody has seen the forecast yet. The river path is fine unless it is flooded. You can bring the dog as long as it stays on a lead.",
+        "We’ll go tomorrow even if it’s cloudy; nobody has seen the forecast yet. The river path is fine unless it’s flooded. You can bring the dog as long as it stays on a lead.",
+        "We will go tomorrow even if it is cloudy; nobody has seen the forecast yet. The river path is fine unless it’s flooded. You can bring the dog as long as it stays on a lead.",
+        "We will go tomorrow even if it’s cloudy; nobody has seen the forecast yet. The river path is fine unless it is flooded. You can bring the dog as long as it stays on a lead.",
+        "We will go tomorrow even if it’s cloudy; nobody has seen the forecast yet. The river path is fine unless it’s flooded. You can bring the dog as long as it stays on a lead.",
+        "We’ll go tomorrow even if it is cloudy; nobody has seen the forecast yet. The river path is fine unless it is flooded. You can bring the dog as long as it stays on a lead.",
+        "We’ll go tomorrow even if it is cloudy; nobody has seen the forecast yet. The river path is fine unless it’s flooded. You can bring the dog as long as it stays on a lead.",
+        "We’ll go tomorrow even if it’s cloudy; nobody has seen the forecast yet. The river path is fine unless it is flooded. You can bring the dog as long as it stays on a lead."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.conditional-linkers"
+    }
+  ]
+}

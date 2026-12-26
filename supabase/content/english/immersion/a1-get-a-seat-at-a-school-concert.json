@@ -1,139 +1,251 @@
 {
   "item": {
     "slug": "a1-get-a-seat-at-a-school-concert",
-    "title": "Get a seat at a school concert",
+    "title": "What do you say when people like your song?",
     "level": "A1",
     "mission_type": "study",
-    "context_text": "You have two seats at your school concert. Your guest may take the wrong entrance.",
-    "objective_text": "Guide the guest to the right door, seat and arrival time.",
+    "context_text": "You are Nora. Tonight you sang two songs with Laziz at the school concert. You forgot three words in the second song, and now you feel bad. But people want to talk to you.",
+    "objective_text": "Answer nice words in a natural way and decide about a bigger concert.",
     "target_vocabulary": [
-      "ticket",
-      "row",
-      "seat",
-      "adult",
-      "door"
+      "to sing",
+      "song",
+      "voice",
+      "to forget",
+      "afraid",
+      "alone"
     ],
     "success_conditions": [
-      "Guide the guest to the right door, seat and arrival time.",
-      "Give an arrival time",
-      "Give the row and seats",
-      "Mention the correct door"
-    ]
+      "Understand why people liked the song",
+      "Answer a compliment with a thank-you",
+      "Say how you feel",
+      "Decide and give a reason"
+    ],
+    "cultural_note": "Somebody says, “You were wonderful!” In English, “No, no, I was bad” sounds strange, because the other person has to argue with you. A smile and “Thank you, I’m happy that you liked it” is a good answer."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read both tickets",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Concert starts at seven. Seats: row B, 4 and 5. Use the door by the sports field. The office door is locked after six.",
-      "estimated_minutes": 3,
+      "title": "Read the programme",
+      "instructions": "This is the programme of the evening. Find your name.",
+      "estimated_minutes": 2,
+      "prompt_text": "SCHOOL CONCERT\nFriday, 7 pm, big hall\n\n1. The school band\n2. Class 9: a dance\n3. Nora and Laziz: two songs\n4. Mr Hill: piano\n\nAfter the concert: tea and cakes in room 12.\nCome and meet the singers!\n\nPlease turn off your phones.",
       "questions": [
         {
-          "prompt": "Which row is on the tickets?",
+          "prompt": "Who is on stage before Nora and Laziz?",
           "options": [
-            "A",
-            "D",
-            "B"
+            "Class 9",
+            "Mr Hill",
+            "The big band from town"
           ],
-          "answer_index": 2,
-          "explanation": "Both seats are in row B."
+          "answer_index": 0,
+          "explanation": "Number 2 is Class 9, and number 3 is Nora and Laziz."
         },
         {
-          "prompt": "Which door stays in use for the concert?",
+          "prompt": "Where can people talk to Nora after the concert?",
           "options": [
-            "The office door",
-            "The classroom door",
-            "The door by the sports field"
+            "In the big hall",
+            "In room 12",
+            "At the front door"
+          ],
+          "answer_index": 1,
+          "explanation": "“Tea and cakes in room 12. Come and meet the singers!”"
+        },
+        {
+          "prompt": "What does Mr Hill do?",
+          "options": [
+            "He sings",
+            "He dances",
+            "He plays the piano"
           ],
           "answer_index": 2,
-          "explanation": "The tickets direct people to the door by the sports field."
+          "explanation": "The programme says: “Mr Hill: piano”."
         }
       ]
     },
     {
-      "kind": "listen",
-      "title": "Hear the usher’s message",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "Please come fifteen minutes early. If you arrive late, wait at the door until the first song is over. The show ends at eight.",
-      "estimated_minutes": 3,
+      "kind": "read",
+      "title": "Read the messages after the song",
+      "instructions": "Laziz writes to you from the next room. Read the messages. What did his father think?",
+      "estimated_minutes": 2,
+      "prompt_text": "Laziz: Where are you? You looked so sad!\nNora: I forgot the words in our second song!\nLaziz: Three words, Nora. Three! You sang “la la la”, and people smiled.\nNora: Everybody knows it now.\nLaziz: My father doesn’t. He was in the first row, and he cried.\nNora: Cried? Was I so bad?\nLaziz: No! He said, “Her voice is like warm bread.”\nNora: Bread?!\nLaziz: He is a baker. He never says anything better than that.",
       "questions": [
         {
-          "prompt": "When should guests plan to come?",
+          "prompt": "Why does Nora feel bad?",
           "options": [
-            "7:15",
-            "8:00",
-            "6:45"
+            "She forgot some words",
+            "People laughed at her",
+            "She came too late"
           ],
-          "answer_index": 2,
-          "explanation": "Fifteen minutes before seven is 6:45."
+          "answer_index": 0,
+          "explanation": "“I forgot the words in our second song!”"
         },
         {
-          "prompt": "What should late guests do?",
+          "prompt": "What did she do on stage when she forgot them?",
           "options": [
-            "Walk in during the first song",
-            "Go home",
-            "Wait until the first song ends"
+            "She stopped and went out",
+            "She asked Laziz for help",
+            "She sang “la la la”"
           ],
           "answer_index": 2,
-          "explanation": "The usher asks late guests to wait."
+          "explanation": "Laziz says, “You sang ‘la la la’, and people smiled.”"
+        },
+        {
+          "prompt": "What does Laziz’s father want to say?",
+          "options": [
+            "Nora is hungry",
+            "Nora’s voice is beautiful",
+            "Nora must work with him"
+          ],
+          "answer_index": 1,
+          "explanation": "He is a baker, and warm bread is the best thing for him."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Call your guest",
-      "prompt_text": "Your guest asks where to wait if they arrive late.",
-      "instructions": "Name the right outside door and say when they can go inside.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 4,
-      "min_words": 16,
-      "model_answer": "Go to the door by the sports field. If you arrive late, please wait there until the first song ends. I will be inside.",
+      "title": "Answer an old woman in room 12",
+      "instructions": "Don’t say, “No, I was bad!” Thank her. Say how you feel now. Then ask her a question.",
+      "prompt_text": "Old woman: Excuse me, are you Nora? Your second song was wonderful! I know it from my school days.",
+      "estimated_minutes": 3,
+      "min_words": 12,
+      "goal": "The woman is happy that she spoke to you, and you talk a little more.",
+      "model_answer": "Thank you very much! I am so happy that you liked it. I was very nervous. Did you sing it at school too?",
       "points": [
         {
-          "label": "Name the right door",
+          "label": "Say thank you",
           "any": [
-            "sports field door",
-            "door by the sports field"
+            "thank*",
+            "so kind",
+            "very kind",
+            "so nice of you"
           ]
         },
         {
-          "label": "Give the late rule",
+          "label": "Say how you feel",
           "any": [
-            "first song ends",
-            "first song is over"
+            "happy",
+            "glad",
+            "nervous",
+            "afraid",
+            "tired",
+            "like",
+            "love",
+            "feel",
+            "good",
+            "great",
+            "nice",
+            "better",
+            "sad",
+            "proud"
+          ]
+        },
+        {
+          "label": "Ask a question",
+          "any": [
+            "do you",
+            "did you",
+            "can you",
+            "what",
+            "when",
+            "where",
+            "who",
+            "how",
+            "which",
+            "is it",
+            "was it",
+            "would you",
+            "what’s",
+            "when’s",
+            "where’s",
+            "who’s",
+            "how’s"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send a concert reminder",
-      "prompt_text": "Your guest can arrive on time. Send a message they can show the usher.",
-      "instructions": "Include the arrival time, correct door and both seat numbers. Say why the office entrance is a poor choice.",
-      "goal": "Guide the guest to the right door, seat and arrival time.",
-      "estimated_minutes": 10,
-      "min_words": 35,
-      "model_answer": "See you at six forty-five. Please use the door by the sports field. The office door is locked by then. We are in row B, seats four and five. Show this message to the usher if you need help.",
+      "title": "Answer your music teacher",
+      "instructions": "Decide: yes or no? Give a reason. Then ask Ms Lane one question, for example about the song, the day or Laziz.",
+      "prompt_text": "Ms Lane: Well done tonight, Nora! There is a concert in the town park in May. 300 people! You could sing one song there, alone. What do you say?",
+      "estimated_minutes": 4,
+      "min_words": 18,
+      "goal": "Ms Lane has an honest answer with a reason, and one question to answer.",
+      "model_answer": "Dear Ms Lane, thank you! Yes, I want to do it. I am a little afraid, but I love singing. Can I choose the song?",
       "points": [
         {
-          "label": "Give an arrival time",
+          "label": "Say yes or no",
           "any": [
-            "six forty-five",
-            "6:45"
+            "yes",
+            "no",
+            "i want",
+            "love to",
+            "like to",
+            "i can",
+            "can’t",
+            "cannot",
+            "sorry",
+            "don’t want",
+            "of course",
+            "not this time",
+            "not ready",
+            "maybe",
+            "i will",
+            "i’ll",
+            "can not",
+            "do not want"
           ]
         },
         {
-          "label": "Give the row and seats",
+          "label": "Give a reason",
           "any": [
-            "row b, seats four and five",
-            "row b, seats 4 and 5"
+            "because",
+            "but",
+            "love",
+            "afraid",
+            "nervous",
+            "too many",
+            "exam*",
+            "happy",
+            "fun",
+            "learn",
+            "so i",
+            "small",
+            "better",
+            "like singing",
+            "ready",
+            "time",
+            "chance",
+            "want to do",
+            "dream",
+            "great",
+            "good for me",
+            "scared",
+            "big"
           ]
         },
         {
-          "label": "Mention the correct door",
+          "label": "Ask a question",
           "any": [
-            "door by the sports field",
-            "sports field door"
+            "is there",
+            "are there",
+            "can i",
+            "can we",
+            "which",
+            "when",
+            "what",
+            "where",
+            "how",
+            "laziz",
+            "do i",
+            "is it",
+            "who",
+            "could",
+            "when’s",
+            "what’s",
+            "where’s",
+            "how’s",
+            "who’s"
           ]
         }
       ]

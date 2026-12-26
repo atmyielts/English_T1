@@ -1,99 +1,228 @@
 {
   "item": {
     "slug": "a2-register-for-a-mending-class",
-    "title": "Register for a mending class",
+    "title": "Grandfather’s jacket",
     "level": "A2",
     "mission_type": "study",
-    "context_text": "You want to repair a jacket and a bag. You need to choose the right workshop and understand what to take.",
-    "objective_text": "Choose a workshop and explain the equipment you will bring.",
+    "context_text": "Your grandfather’s old brown jacket is still in the hall. The left sleeve has a big hole. Your mother is cleaning the flat this weekend, and she wants to throw the jacket away. You want to keep it.",
+    "objective_text": "Convince your mother to wait, decide how to repair the jacket and book a place in a class.",
     "target_vocabulary": [
-      "mend",
-      "seam",
-      "needle",
-      "register",
-      "materials"
+      "jacket",
+      "sleeve",
+      "hole",
+      "patch",
+      "to mend",
+      "to throw away",
+      "invisible"
     ],
     "success_conditions": [
-      "Choose a workshop and explain the equipment you will bring."
-    ]
+      "Understand two ways of mending",
+      "Give a personal reason",
+      "Ask for a little more time",
+      "Explain what you want to repair and how"
+    ],
+    "cultural_note": "If you want to change somebody’s mind, one true story is stronger than five general reasons. “He wore it when he taught me to fish” works better than “Old things are good”."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "SATURDAY WORKSHOPS\n10:00 Mend a Jacket: bring a jacket with a tear. Needles and matching thread are supplied. 14:00 Repair a Bag: bring a cloth bag and your own thread. The afternoon class is full. To take the morning class, email your name and item by Friday at six.",
-      "estimated_minutes": 4,
+      "title": "Read about the class",
+      "instructions": "You see this on the door of the community centre. Can this class help you with the jacket?",
+      "estimated_minutes": 3,
+      "prompt_text": "MEND IT!\nSaturday, 10:00 to 12:30, Community Centre, Room 4\n\nBring one thing that you want to save. We’ll show you how to close a hole, sew on a patch and change a zip. You don’t need to know anything.\n\nThere are two ways to mend.\nThe invisible way: nobody will see the repair. It’s slow, and you need cloth in exactly the same colour.\nThe proud way: you put a bright patch over the hole. Everybody can see it, and that’s the idea!\n\n6 euros. Needles, thread and patches are here.\nWe have only two places left. Please write to Salima.",
       "questions": [
         {
-          "prompt": "Which class can you still join?",
+          "prompt": "What do you have to bring?",
           "options": [
-            "Repair a Bag",
-            "Both classes",
-            "Mend a Jacket"
+            "Your own needles and thread",
+            "A patch in the same colour",
+            "Something that is broken or torn"
           ],
           "answer_index": 2,
-          "explanation": "The afternoon class is full, so only the morning class is open."
+          "explanation": "“Bring one thing that you want to save.” Needles, thread and patches are there."
         },
         {
-          "prompt": "What must the registration email include?",
+          "prompt": "Why is the “invisible way” more difficult?",
           "options": [
-            "Your name and which item you will bring",
-            "Your home address and phone number",
-            "The colour and price of your thread"
+            "You have to pay more money for it",
+            "You need the right cloth and more time",
+            "You can only learn it in another class"
+          ],
+          "answer_index": 1,
+          "explanation": "“It’s slow, and you need cloth in exactly the same colour.”"
+        },
+        {
+          "prompt": "Who is this class for?",
+          "options": [
+            "People who have never done it before",
+            "People who want to buy old clothes",
+            "People who sew very well"
           ],
           "answer_index": 0,
-          "explanation": "The notice asks for your name and the item."
-        }
-      ]
-    },
-    {
-      "kind": "reply",
-      "title": "Send your registration",
-      "prompt_text": "Workshop organiser: Please send the booking details.",
-      "instructions": "Give your name and say which damaged item you will bring.",
-      "goal": "Ask for the correct place.",
-      "estimated_minutes": 5,
-      "min_words": 16,
-      "model_answer": "Hello, my name is Kamila Rahimova. Can I join the morning class? I'll bring my jacket with a torn pocket.",
-      "points": [
-        {
-          "label": "Request the morning class",
-          "any": [
-            "morning",
-            "10:00",
-            "ten"
-          ]
-        },
-        {
-          "label": "Specify the torn jacket",
-          "any": [
-            "jacket"
-          ]
+          "explanation": "“You don’t need to know anything.”"
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Check what's supplied",
-      "prompt_text": "Friend: Do we need to buy anything for the morning class?",
-      "instructions": "Say which materials are provided and what to take.",
-      "goal": "Summarise the instructions.",
+      "title": "Talk to your mother",
+      "instructions": "Give her a real reason: what do you remember about your grandfather and this jacket? Tell her about the class on Saturday. Ask her to wait.",
+      "prompt_text": "Mum: This old thing? Look at that hole! Nobody has worn it for six years.",
       "estimated_minutes": 3,
-      "min_words": 12,
-      "model_answer": "They have needles and thread for us. You just need to bring a torn jacket.",
+      "min_words": 20,
+      "goal": "Your mother understands why the jacket is important to you, and she waits a few days.",
+      "model_answer": "I know, Mum, but Grandad wore it when he took me fishing. I want to wear it myself. There’s a class on Saturday, and I can learn to mend it there. Please don’t throw it away before Saturday.",
       "points": [
         {
-          "label": "Name the supplied materials",
+          "label": "Give a personal reason",
           "any": [
-            "needle",
-            "thread"
+            "grandfather*",
+            "grandad*",
+            "granddad*",
+            "grandpa*",
+            "remember",
+            "he wore",
+            "wore it",
+            "his",
+            "loved",
+            "smell*",
+            "memory",
+            "memories",
+            "when i was"
           ]
         },
         {
-          "label": "Mention the jacket",
+          "label": "Tell her about the class",
           "any": [
-            "jacket"
+            "class",
+            "course",
+            "workshop",
+            "lesson",
+            "mend",
+            "repair",
+            "fix",
+            "sew",
+            "learn",
+            "patch",
+            "saturday"
+          ]
+        },
+        {
+          "label": "Ask her to wait",
+          "any": [
+            "wait",
+            "don’t throw",
+            "do not throw",
+            "not throw",
+            "please",
+            "give me",
+            "keep it",
+            "leave it",
+            "let me",
+            "until",
+            "few days"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read your mother’s message",
+      "instructions": "The next day your mother sends you a message at work. Something has changed. What is it?",
+      "estimated_minutes": 3,
+      "prompt_text": "Last night I called Grandma and told her about your class. She laughed for a minute. Then she said, “Look in the green photo album, on the last page.”\n\nI’m looking at it now. It’s your grandfather with a football team! He’s the goalkeeper. He never said a word about it to me, and I’m his daughter.\n\nNow look at his left arm in the photo. He’s wearing this jacket over his football shirt, and there’s already a patch on the sleeve, in the same place. Grandma says that he sewed it on himself, and that it was the worst patch in the city.\n\nTake the photo with you on Saturday. And please don’t make the repair invisible. I want to see it!",
+      "questions": [
+        {
+          "prompt": "What did your mother not know about her father?",
+          "options": [
+            "He didn’t like the jacket",
+            "He couldn’t play football",
+            "He was in a football team"
+          ],
+          "answer_index": 2,
+          "explanation": "“He never said a word about it to me, and I’m his daughter.”"
+        },
+        {
+          "prompt": "What does the photo show about the hole?",
+          "options": [
+            "It is bigger now than it was then",
+            "Somebody has mended this place before",
+            "It comes from a football game"
+          ],
+          "answer_index": 1,
+          "explanation": "In the photo “there’s already a patch on the sleeve, in the same place”."
+        },
+        {
+          "prompt": "Which way of mending would your mother like now?",
+          "options": [
+            "The one that everybody can see",
+            "The one that nobody can see",
+            "The one that costs less"
+          ],
+          "answer_index": 0,
+          "explanation": "“Please don’t make the repair invisible. I want to see it!”"
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to Salima",
+      "instructions": "Ask for a place. Tell Salima what you will bring and what is wrong with it. Say a few words about its story and how you want to mend it.",
+      "prompt_text": "Salima: Hello! One place is still free. What would you like to save, and what’s its story?",
+      "estimated_minutes": 5,
+      "min_words": 28,
+      "goal": "Salima keeps the place for you and can prepare the right patch.",
+      "model_answer": "Hello Salima, I’d like the last place, please. I’ll bring my grandfather’s brown jacket. There’s a big hole in the left sleeve. He mended it himself many years ago, and I have a photo of that. I’d like to put a bright patch on it.",
+      "points": [
+        {
+          "label": "Say what you will bring",
+          "any": [
+            "jacket",
+            "coat"
+          ]
+        },
+        {
+          "label": "Say what is wrong with it",
+          "any": [
+            "hole",
+            "sleeve",
+            "torn",
+            "tear",
+            "broken",
+            "arm"
+          ]
+        },
+        {
+          "label": "Tell a little of its story",
+          "any": [
+            "grandfather*",
+            "grandad*",
+            "granddad*",
+            "grandpa*",
+            "photo",
+            "football",
+            "goalkeeper",
+            "years ago",
+            "he wore",
+            "1994",
+            "old"
+          ]
+        },
+        {
+          "label": "Say how you want to mend it",
+          "any": [
+            "patch",
+            "bright",
+            "proud",
+            "colour*",
+            "color*",
+            "see it",
+            "visible",
+            "red",
+            "yellow",
+            "blue",
+            "green",
+            "orange"
           ]
         }
       ]

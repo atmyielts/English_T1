@@ -28,7 +28,7 @@
     {
       "title": "Read the technical lead's report",
       "instructions": "Read the message from your technical lead. Then answer the questions.",
-      "prompt_text": "Quick summary before tomorrow. The new booking system itself is ready and passed testing. The problem is the patient records: about a fifth of the old records have inconsistent formats (duplicate patients, missing phone numbers), and the migration script keeps rejecting them. Fixing them properly means manual checks, which we estimate at four to five extra weeks. Two options I can see: (1) delay the whole launch until all records are clean, or (2) launch on time at the two clinics whose data is already clean, and bring the other three clinics in once their records are fixed. Option 2 is more work for support, but patients would see something on the promised date.",
+      "prompt_text": "Quick summary before tomorrow. The new booking system itself is ready and passed testing. The problem is the patient records: about a fifth of the old records have inconsistent formats (duplicate patients, missing phone numbers), and the migration script keeps rejecting them. We only found out last Thursday, when we ran the migration with all the real records for the first time. Until then we had tested it with a small sample, and that sample happened to be clean. Fixing them properly means manual checks, which we estimate at four to five extra weeks. Two options I can see: (1) delay the whole launch until all records are clean, or (2) launch on time at the two clinics whose data is already clean, and bring the other three clinics in once their records are fixed. Option 2 is more work for support, but patients would see something on the promised date.",
       "estimated_minutes": 5,
       "target_skill_key": "reading.detail",
       "kind": "read",
@@ -47,21 +47,21 @@
         {
           "prompt": "What does option 2 involve?",
           "options": [
-            "Launching everywhere with incomplete data",
             "Launching at two clinics first and adding the others later",
-            "Cancelling the migration altogether"
+            "Launching at all five clinics and correcting the records later",
+            "Launching at three clinics now and two after the training"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"Launch on time at the two clinics whose data is already clean, and bring the other three clinics in once their records are fixed.\""
         },
         {
           "prompt": "What is the downside of option 2, according to the lead?",
           "options": [
-            "It increases the workload for support",
-            "It costs more licences",
-            "Patients would see nothing on the promised date"
+            "Patients would see nothing on the promised date",
+            "It needs more licences",
+            "It increases the workload for support"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "\"Option 2 is more work for support.\""
         }
       ],
@@ -92,21 +92,21 @@
         {
           "prompt": "What does the director ask you to include in your proposal?",
           "options": [
-            "Notice and training for receptionists",
-            "A discount for patients",
-            "A new technical lead"
+            "A letter of apology to the patients",
+            "An earlier date for the two smallest clinics",
+            "Notice and training for receptionists"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "\"My receptionists need at least a week's notice and some training... please build that in.\""
         },
         {
           "prompt": "What can you infer about the previous software roll-out?",
           "options": [
-            "It was well planned",
             "Staff were not prepared in advance",
-            "It was cancelled"
+            "Patients were given the wrong appointments",
+            "It was finished later than planned"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"They found out on the Monday morning, and it was chaos.\""
         }
       ],
@@ -117,7 +117,7 @@
     },
     {
       "title": "Write the update summary",
-      "instructions": "Write the short summary the directors will receive before the meeting. State the delay and its cause plainly, set out the options and their trade-offs, give your recommendation, and address the operations director's concerns.",
+      "instructions": "The operations director has two conditions: nothing may go wrong in front of patients, and the receptionists need training and at least a week’s notice. Write the short summary the directors will receive before the meeting. State the delay and its cause plainly, set out the options and their trade-offs, give your recommendation, and address the operations director's concerns.",
       "prompt_text": "Project update: online appointment system",
       "estimated_minutes": 10,
       "target_skill_key": "writing.task_completion",
@@ -189,28 +189,30 @@
       "goal": "Acknowledge the concern honestly and refocus on the decision.",
       "points": [
         {
-          "label": "acknowledge the concern",
-          "any": [
-            "fair question",
-            "understand",
-            "you're right",
-            "i appreciate",
-            "valid",
-            "frustrat*",
-            "fair point"
-          ]
-        },
-        {
           "label": "explain what changed",
           "any": [
             "migration",
             "records",
-            "data",
             "only became clear",
             "discovered",
             "found",
             "testing",
-            "last week"
+            "last week",
+            "data*",
+            "old records",
+            "clear to us",
+            "find out",
+            "found out",
+            "noticed",
+            "no one knew",
+            "nobody knew",
+            "saw",
+            "tests",
+            "last month",
+            "errors",
+            "incomplete",
+            "duplicate*",
+            "moved the"
           ]
         },
         {
@@ -222,7 +224,20 @@
             "phased",
             "way forward",
             "what we need",
-            "today"
+            "today",
+            "choice",
+            "choose",
+            "decide",
+            "two ways",
+            "plan",
+            "proposal",
+            "suggest*",
+            "next step",
+            "either",
+            "delay*",
+            "in phases",
+            "step by step",
+            "from here"
           ]
         }
       ],

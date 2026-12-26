@@ -73,7 +73,8 @@
       "instructions": "Complete the sentence with the full present continuous form of taste to report what the volunteer is doing now.",
       "prompt_text": "The volunteer ___ the ginger drink to decide whether it needs more lemon.",
       "accepted_answers": [
-        "is tasting"
+        "is tasting",
+        "'s tasting"
       ],
       "status": "published",
       "target_skill_key": "grammar.stative-and-dynamic-meanings"
@@ -129,7 +130,8 @@
       "instructions": "Rewrite the sentence to show that the rehearsal is happening at this moment. Replace “hold” with the full present continuous form of have and replace “before each launch” with “right now.”",
       "prompt_text": "We hold a rehearsal before each launch.",
       "accepted_answers": [
-        "We are having a rehearsal right now."
+        "We are having a rehearsal right now.",
+        "We’re having a rehearsal right now."
       ],
       "status": "published",
       "target_skill_key": "grammar.stative-and-dynamic-meanings"
@@ -140,7 +142,8 @@
       "instructions": "Replace “I have an appointment with” with see in the full present continuous form. Keep the person and the time in the same positions.",
       "prompt_text": "I have an appointment with the interpreter on Thursday.",
       "accepted_answers": [
-        "I am seeing the interpreter on Thursday."
+        "I am seeing the interpreter on Thursday.",
+        "I’m seeing the interpreter on Thursday."
       ],
       "status": "published",
       "target_skill_key": "grammar.stative-and-dynamic-meanings"

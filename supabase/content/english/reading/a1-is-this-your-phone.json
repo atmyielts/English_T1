@@ -1,0 +1,123 @@
+{
+  "item": {
+    "slug": "a1-is-this-your-phone",
+    "title": "Is This Your Phone?",
+    "level": "A1",
+    "summary": "Bobur finds a phone on a bus and asks a clever question to find the owner.",
+    "content_markdown": "**FOUND: A PHONE**\n\nI found a phone on bus 51 on Monday evening. It was under a seat at the back. The phone works, but I can’t open it because I don’t know the code.\n\nThere is an animal on the screen. Is it your phone? Then you know the animal! Write to me and tell me two things: the animal and the colour of the phone. Please don’t offer me money. I only want to find the right person.\n\nBobur, flat 8\n\n**Message 1:** Hi! It’s my phone. It’s black, and there is a cat on the screen.\n\n**Message 2:** Hello, Bobur. I think it’s my grandfather’s phone. It’s red, and it has a photo of his horse. He goes home on bus 51 every day.\n\n**Bobur’s answer to one message:** Yes, a horse! Your grandfather can come to my flat tonight. My mother is making tea.",
+    "category": "Community",
+    "theme": "a lost phone",
+    "tone": "lime",
+    "read_time_minutes": 2,
+    "is_hot": false,
+    "metadata": {
+      "genre": "notice and messages",
+      "word_count": 148
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "Why does Bobur write the notice?",
+        "options": [
+          "To ask for help with his phone",
+          "To find the owner of a phone",
+          "To find somebody’s lost cat",
+          "To sell a phone from bus 51"
+        ],
+        "answer_index": 1,
+        "explanation": "He found a phone, and he writes, “I only want to find the right person.”"
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why doesn’t Bobur write the name of the animal in his notice?",
+        "options": [
+          "He cannot see the picture very well.",
+          "He does not know the word for the animal.",
+          "He thinks that people do not like horses.",
+          "He wants to know who the real owner is."
+        ],
+        "answer_index": 3,
+        "explanation": "Only the real owner knows the animal. Bobur writes, “Is it your phone? Then you know the animal!”"
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "Who wrote Message 2?",
+        "options": [
+          "Someone in the owner’s family",
+          "The owner of the phone",
+          "The driver of bus 51",
+          "A friend of Bobur’s mother"
+        ],
+        "answer_index": 0,
+        "explanation": "The writer says it is “my grandfather’s phone”."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "“I don’t know the code.” Here, a “code” is…",
+        "options": [
+          "the name of the person with the phone",
+          "the place where you buy a phone",
+          "numbers or letters that open a phone",
+          "a picture that you see on a phone"
+        ],
+        "answer_index": 2,
+        "explanation": "Bobur cannot open the phone because he does not know the code."
+      },
+      {
+        "id": "q5",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The phone from the bus is broken.",
+        "answer": "false",
+        "explanation": "Bobur writes, “The phone works.”"
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The phone has a picture of a horse on the screen.",
+        "answer": "true",
+        "explanation": "Message 2 says there is a horse, and Bobur answers, “Yes, a horse!”"
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Bobur takes bus 51 every day.",
+        "answer": "not_given",
+        "explanation": "The grandfather takes this bus every day. We only know that Bobur was on it on Monday."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "The phone was under a ___ on the bus. The grandfather can get it at Bobur’s ___.",
+        "answers": [
+          [
+            "seat"
+          ],
+          [
+            "flat"
+          ]
+        ],
+        "word_bank": [
+          "screen",
+          "flat",
+          "seat",
+          "tea"
+        ],
+        "explanation": "The notice says “under a seat at the back”, and the answer says “come to my flat tonight”."
+      }
+    ]
+  },
+  "children": []
+}

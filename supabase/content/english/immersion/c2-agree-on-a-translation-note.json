@@ -8,76 +8,153 @@
     "objective_text": "Preserve the local term and make its meaning accessible in a short label.",
     "target_vocabulary": [
       "gloss",
-      "register",
       "connotation",
-      "label",
-      "context"
+      "reciprocate",
+      "forgivable",
+      "companion booklet",
+      "decoration"
     ],
     "success_conditions": [
-      "Preserve the local term and make its meaning accessible in a short label."
+      "Use the local word",
+      "Explain that the home changes",
+      "Show that taking part creates a duty",
+      "Say what the booklet should cover",
+      "Say whom the wall text helps"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the information",
-      "instructions": "Read the note and use its details to answer both questions.",
-      "prompt_text": "EDITORIAL OPTIONS\nThe exhibition label describes this neighbourhood's yig‘in, a practice in which neighbours take turns hosting a meal and contributing supplies. Translating the term as ‘potluck’ helps visitors picture shared food, but leaves out the expectation of reciprocating across households. The curator wants to keep the local name for identification and search. The label allows forty-five words, with space for a longer explanation in a companion note. An accessibility reviewer asks for the basic meaning to be clear in the label itself.",
-      "estimated_minutes": 4,
+      "title": "Read the editorial file",
+      "instructions": "One word is missing from the wall, and everybody has a different idea of how to replace it. Read the file and decide what each suggestion would lose.",
+      "prompt_text": "EDITORIAL FILE: LABEL 17\n\nThe object. A photograph of nine women around a low table and, beside it, a notebook with a list of names and dates. The label has to tell visitors what the women are doing there.\n\nThe word. In their neighbourhood this is called a gashtak. The same nine women have met once a month for eleven years, each time in a different home. The hostess cooks; the others bring fruit, tea or sugar. When all nine have been hosts, the round begins again. The notebook records whose turn it is. Being absent once is forgivable. Failing to take your turn is not.\n\nThe draft. Our translator wrote “a potluck among neighbours”. It is quick and it is not absurd: there is food, and people bring some of it. But a potluck can happen once, among people who will never meet again, and nobody owes anybody anything afterwards. What holds a gashtak together is precisely what the English word leaves out, a debt that travels round the table.\n\nThe curator wants to keep the local word, because visitors may wish to look it up and because the women themselves use it. She would be sorry to see it stand alone, however. “A word nobody understands is decoration,” she wrote in the margin.\n\nThe accessibility reviewer goes further. Some visitors will never open the companion booklet, and not everyone can scan a code. Whatever is essential must be on the wall. She also asks us to avoid “traditional”, which tells the reader that something is old and nothing else.\n\nThe limits. The wall label has room for forty-five words and no more. The booklet has a page. It can deal with what the label cannot: how a new member is admitted, what happens when somebody moves away, and why some groups also collect money and give it to each hostess in turn.",
+      "estimated_minutes": 7,
       "questions": [
         {
-          "prompt": "What is lost when the term is translated only as ‘potluck’?",
+          "prompt": "What does the word “potluck” leave out?",
           "options": [
-            "The fact that food is eaten together",
-            "The name of the exhibition curator",
-            "The continuing obligation to reciprocate"
+            "The food that the guests bring along",
+            "The number of people around the table",
+            "The duty to be the host in your turn"
           ],
           "answer_index": 2,
-          "explanation": "The note contrasts a familiar one-off image with a practice organised around repeated reciprocal turns."
+          "explanation": "After a potluck nobody owes anything. In a gashtak each member must take her turn: “a debt that travels round the table”."
         },
         {
-          "prompt": "Which approach satisfies both readers and indexing?",
+          "prompt": "What does the curator’s remark in the margin mean?",
           "options": [
-            "Keep the local term and add a short plain-English gloss in the label",
-            "Use only the local term and explain it elsewhere",
-            "Replace it entirely with a single familiar English word"
+            "The local word is far too long",
+            "The local word needs an explanation",
+            "The local word had better be dropped"
+          ],
+          "answer_index": 1,
+          "explanation": "She wants to keep the word but would be sorry to see it stand alone."
+        },
+        {
+          "prompt": "Why is it not enough to explain the word in the booklet?",
+          "options": [
+            "Some visitors will not read the booklet",
+            "The booklet will be ready after the opening",
+            "The booklet has room for only one page"
           ],
           "answer_index": 0,
-          "explanation": "Keeping the name supports identification while a concise gloss lets people understand the display without following another link."
+          "explanation": "Some visitors will never open it, so whatever is essential must be on the wall."
+        },
+        {
+          "prompt": "What is the reviewer’s objection to “traditional”?",
+          "options": [
+            "It would offend the women in the photograph",
+            "It says nothing about what happens",
+            "It is too long for a label"
+          ],
+          "answer_index": 1,
+          "explanation": "It “tells the reader that something is old and nothing else”."
         }
       ]
     },
     {
       "kind": "reply",
       "title": "Draft a label and explain the edit",
-      "prompt_text": "Editor: Please propose wording we can keep under forty-five words, with a brief editorial note.",
-      "instructions": "Put the description in one concise label. Add a separate note about what the longer explanation should cover.",
-      "goal": "Make the label accessible without flattening the term.",
+      "prompt_text": "Editor: Send me the wall label, forty-five words at the most, and a line or two about what the longer text should cover.",
+      "instructions": "Write the label first: keep the local word and explain it so clearly that a visitor needs nothing else. Then add a short note about the booklet.",
+      "goal": "A visitor who reads only the wall understands the practice, and the editor knows what belongs in the booklet.",
       "estimated_minutes": 5,
-      "min_words": 56,
-      "model_answer": "Label: Yig‘in. Neighbours take turns hosting a shared meal. Guests bring supplies, and another household hosts the next gathering. Editorial note: Keep the local name beside the gloss for identification. The companion note can explain how reciprocity works over time and why this practice is distinct from a one-off meal. Readers can understand the display without opening the companion note.",
+      "min_words": 50,
+      "model_answer": "Label: Gashtak. These nine friends have met every month for eleven years, each time in a different home. The hostess cooks and the others bring fruit, tea or sugar. The notebook shows whose turn is next. Everyone must take hers. Note: the booklet can explain how new members join, what happens when someone moves away and why some groups also collect money.",
       "points": [
         {
-          "label": "Retain or refer to the local term",
+          "label": "Use the local word",
           "any": [
-            "local name",
-            "local term"
+            "gashtak*"
           ]
         },
         {
-          "label": "Explain the cycle of reciprocal hosting",
+          "label": "Explain that the home changes",
           "any": [
-            "take turns",
-            "each household",
-            "reciprocate",
-            "reciprocity"
+            "turn",
+            "turns",
+            "rotat*",
+            "different home",
+            "different house",
+            "each home",
+            "another home",
+            "one after another",
+            "each member",
+            "round begins",
+            "every member",
+            "home to home",
+            "different one",
+            "different person",
+            "different woman",
+            "different member"
           ]
         },
         {
-          "label": "Use the companion note for depth",
+          "label": "Show that taking part creates a duty",
           "any": [
-            "companion note",
-            "longer note"
+            "must",
+            "expected",
+            "obligation",
+            "obliged",
+            "duty",
+            "owe*",
+            "debt",
+            "recipro*",
+            "return",
+            "whose turn",
+            "has to",
+            "commitment",
+            "promise",
+            "may skip",
+            "can skip",
+            "skips her turn",
+            "skip her turn",
+            "nobody may",
+            "not allowed to"
+          ]
+        },
+        {
+          "label": "Say what the booklet should cover",
+          "any": [
+            "booklet",
+            "companion",
+            "full text",
+            "longer note",
+            "longer version",
+            "history",
+            "include*",
+            "mention",
+            "describe",
+            "background",
+            "how it began",
+            "the rest",
+            "more about",
+            "story",
+            "explain the",
+            "second text",
+            "the longer",
+            "also tell",
+            "details"
           ]
         }
       ]
@@ -85,34 +162,63 @@
     {
       "kind": "speak",
       "title": "Explain why a short gloss helps",
-      "prompt_text": "Curator: Why include plain English here if a full explanation is available elsewhere?",
-      "instructions": "Explain how both versions serve readers and preserve the name.",
-      "goal": "Defend a two-layer explanation.",
+      "prompt_text": "Curator: If the full explanation is in the booklet, why spend precious words on plain English here?",
+      "instructions": "Explain whom the short explanation on the wall is for, why the local word stays beside it, and what the booklet is still needed for.",
+      "goal": "The curator accepts that the wall and the booklet do different jobs.",
       "estimated_minutes": 3,
       "min_words": 30,
       "model_answer": "The label lets anyone understand the basics in front of the display. Keeping the local name also makes the practice searchable. The companion note can explain the longer cycle of reciprocity without forcing every visitor to read further.",
       "points": [
         {
-          "label": "Explain immediate comprehension",
+          "label": "Say whom the wall text helps",
           "any": [
-            "understand",
-            "meaning",
-            "basics"
+            "visitors",
+            "everyone",
+            "everybody",
+            "anyone",
+            "people who",
+            "most people",
+            "some people",
+            "many people",
+            "not everyone",
+            "code",
+            "a person who",
+            "someone who",
+            "those who",
+            "different readers",
+            "only read"
           ]
         },
         {
-          "label": "Retain the local name",
+          "label": "Say why the local word stays",
           "any": [
+            "gashtak*",
+            "local word",
             "local name",
-            "original term"
+            "local term",
+            "own word",
+            "original word",
+            "the word itself",
+            "look it up",
+            "the name",
+            "the women use"
           ]
         },
         {
-          "label": "Reserve detail for the longer note",
+          "label": "Say what the longer text adds",
           "any": [
-            "companion note",
+            "detail*",
+            "more about",
+            "depth",
             "longer",
-            "depth"
+            "the rest",
+            "background",
+            "money",
+            "new member*",
+            "join*",
+            "moves away",
+            "extra",
+            "further"
           ]
         }
       ]

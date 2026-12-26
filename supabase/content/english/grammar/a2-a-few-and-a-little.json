@@ -1,0 +1,199 @@
+{
+  "item": {
+    "slug": "a2-a-few-and-a-little",
+    "title": "A few, a little, few, little",
+    "level": "A2",
+    "focus_area": "few-and-little",
+    "explanation_text": "Use a few with plural nouns you can count: a few friends, a few minutes. Use a little with nouns you cannot count: a little sugar, a little time. Both mean “some, not many” and they are positive: “I have a little time, so I can help you.”\n\nWithout a, the meaning changes. Few and little mean “not enough” or “almost none”: “I have little time, so I can't help you.” “Few people live there.” In everyday speech, many people say not many or not much for this idea: “I don't have much time.”\n\nYou can also use a little before an adjective or after a verb: “I'm a little tired.” “I speak English a little.” Do not use a few there.\n\nDo not put of straight before a noun: “a few books”, not “a few of books”. You need of only with the, these, my or them: “a few of my books”.\n\nA few is несколько or bir nechta. A little is немного or ozgina. But Russian немного can also go with plural nouns, so stop and ask: can I count it? The small word a is important too. Without it, the meaning changes to мало or juda kam.",
+    "contrast_text": "“She has a few friends here” is good news: she is not alone. “She has few friends here” is sad news: almost nobody.",
+    "common_error_pattern": "Using a little with plural nouns (“a little minutes”) because Russian немного goes with both kinds of noun, or dropping a. “I have few money” has two problems. If you have some, say “I have a little money.”",
+    "tags": [
+      "A2",
+      "quantifiers",
+      "a few",
+      "a little"
+    ],
+    "examples": [
+      {
+        "bad": "I need a little minutes.",
+        "good": "I need a few minutes."
+      },
+      {
+        "bad": "Can I have a few water?",
+        "good": "Can I have a little water?"
+      },
+      {
+        "bad": "I have few friends here, so I'm never lonely.",
+        "good": "I have a few friends here, so I'm never lonely."
+      },
+      {
+        "bad": "She bought a few of apples.",
+        "good": "She bought a few apples."
+      }
+    ],
+    "status": "published",
+    "sort_order": 490
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "In an interview",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Can I ask you ___ questions? (a few / a little)",
+      "accepted_answers": [
+        "a few"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Lunch is ready",
+      "instructions": "Choose the right words.",
+      "prompt_text": "There's ___ soup left. Do you want it? (a little / a few)",
+      "accepted_answers": [
+        "a little"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Travelling alone",
+      "instructions": "Choose the right words.",
+      "prompt_text": "He speaks ___ Korean, so he can order food. (a little / little)",
+      "accepted_answers": [
+        "a little"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A small town",
+      "instructions": "Choose the right words.",
+      "prompt_text": "This town is boring for teenagers. There are ___ places to go. (a few / few)",
+      "accepted_answers": [
+        "few"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "fill",
+      "title": "At the gate",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Hurry up! We have ___ time. The gate closes in two minutes. (a little / little)",
+      "accepted_answers": [
+        "little"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "fill",
+      "title": "New in the city",
+      "instructions": "Choose the right words.",
+      "prompt_text": "I know ___ people here, so I'm not lonely. (a few / few)",
+      "accepted_answers": [
+        "a few"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Making a salad",
+      "instructions": "Write the right form of the noun in brackets.",
+      "prompt_text": "We need a few ___ for the salad. (tomato)",
+      "accepted_answers": [
+        "tomatoes"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Nearly ready",
+      "instructions": "One word is wrong. Write the whole sentence correctly.",
+      "prompt_text": "I need a little minutes to get dressed.",
+      "accepted_answers": [
+        "I need a few minutes to get dressed."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Sweet tea",
+      "instructions": "One word is wrong. Write the whole question correctly.",
+      "prompt_text": "Could I have a few sugar in my tea?",
+      "accepted_answers": [
+        "Could I have a little sugar in my tea?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Friends in Samarkand",
+      "instructions": "There is one extra word. Write the whole sentence correctly.",
+      "prompt_text": "She has a few of friends in Samarkand.",
+      "accepted_answers": [
+        "She has a few friends in Samarkand."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A longer holiday",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "stayed / a / we / few / days / for / more",
+      "accepted_answers": [
+        "We stayed for a few more days.",
+        "We stayed for a few days more."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Free tomorrow",
+      "instructions": "Replace some with a few or a little. Keep the other words.",
+      "prompt_text": "I have some free time tomorrow, so I can help you.",
+      "accepted_answers": [
+        "I have a little free time tomorrow, so I can help you."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Tea and biscuits",
+      "instructions": "Replace some with a few or a little. Keep the other words.",
+      "prompt_text": "There were some biscuits on the plate.",
+      "accepted_answers": [
+        "There were a few biscuits on the plate."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A quiet street",
+      "instructions": "Say the same thing with few or little. Start with There.",
+      "prompt_text": "There are not many shops in our street.",
+      "accepted_answers": [
+        "There are few shops in our street.",
+        "There are few shops on our street.",
+        "There are very few shops in our street.",
+        "There are very few shops on our street.",
+        "There are only a few shops in our street.",
+        "There are only a few shops on our street."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.few-and-little"
+    }
+  ]
+}

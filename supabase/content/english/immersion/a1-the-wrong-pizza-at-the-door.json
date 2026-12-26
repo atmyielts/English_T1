@@ -1,0 +1,223 @@
+{
+  "item": {
+    "slug": "a1-the-wrong-pizza-at-the-door",
+    "title": "The wrong pizza at the door",
+    "level": "A1",
+    "mission_type": "problem_solving",
+    "context_text": "You are Anna. You live in Flat 9 with your friend Leo. It is evening, you are both hungry, and your food is at the door. But something is wrong with it.",
+    "objective_text": "Check the order, tell the kitchen what is wrong and choose what you want.",
+    "target_vocabulary": [
+      "order",
+      "mushroom",
+      "salad",
+      "wrong",
+      "only",
+      "box",
+      "money back"
+    ],
+    "cultural_note": "When your food is wrong, say it in two short parts: what you ordered and what you have. “We ordered two salads. We have only one.” It is clear, and it is not rude.",
+    "success_conditions": [
+      "Find what is wrong with the food",
+      "Tell the kitchen about the pizza and the salad",
+      "Ask for help politely",
+      "Choose new food or your money"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read your order",
+      "instructions": "This paper is on your phone: it is your order. What do you and Leo want to eat?",
+      "estimated_minutes": 2,
+      "prompt_text": "CORNER KITCHEN\nOrder 418\n\n1 big pizza with mushrooms\n2 small salads\n1 big bottle of water\n\nTotal: 14 euros. Paid by card.\nFor: Anna, Flat 9, Lake Street 5\n\nIs there a problem? Write to us in the app in the first 30 minutes.",
+      "questions": [
+        {
+          "prompt": "What is on your pizza?",
+          "options": [
+            "Fish",
+            "Mushrooms",
+            "Salad"
+          ],
+          "answer_index": 1,
+          "explanation": "The order says “1 big pizza with mushrooms”."
+        },
+        {
+          "prompt": "How many salads do you want?",
+          "options": [
+            "Two",
+            "Three",
+            "One"
+          ],
+          "answer_index": 0,
+          "explanation": "The order says “2 small salads”."
+        },
+        {
+          "prompt": "Do you pay at the door?",
+          "options": [
+            "Yes, 14 euros by card",
+            "Yes, 14 euros in cash",
+            "No, the food is paid for"
+          ],
+          "answer_index": 2,
+          "explanation": "“Paid by card” means that you paid before the food came."
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read the chat with Leo",
+      "instructions": "Leo is at the door, and you are in your room. Read the chat. Then answer the questions.",
+      "estimated_minutes": 2,
+      "prompt_text": "Leo: The food is here! But look, there is fish on this pizza.\nAnna: Fish? No! We don’t eat fish.\nLeo: And there is only one salad. The water is OK.\nAnna: What is the name on the box?\nLeo: It says “Order 481, Hanna, Flat 3”.\nAnna: Oh! So this is Hanna’s pizza. Please don’t open the box.\nLeo: OK. Write to the kitchen now. I’m so hungry!",
+      "questions": [
+        {
+          "prompt": "What is wrong with the pizza?",
+          "options": [
+            "It is cold",
+            "It has fish on it",
+            "It is very small"
+          ],
+          "answer_index": 1,
+          "explanation": "Leo says: “There is fish on this pizza.”"
+        },
+        {
+          "prompt": "Whose pizza is it?",
+          "options": [
+            "The driver’s",
+            "Leo’s",
+            "Hanna’s"
+          ],
+          "answer_index": 2,
+          "explanation": "The box says “Order 481, Hanna, Flat 3”."
+        },
+        {
+          "prompt": "What is OK?",
+          "options": [
+            "The water",
+            "The salads",
+            "The pizza"
+          ],
+          "answer_index": 0,
+          "explanation": "Leo says: “The water is OK.”"
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Write to the kitchen",
+      "instructions": "Write in the app. Say what is wrong with the pizza and with the salad. Then ask for help.",
+      "prompt_text": "Corner Kitchen: Hi, Anna! Is everything OK with your food?",
+      "estimated_minutes": 3,
+      "min_words": 14,
+      "goal": "The kitchen knows about both mistakes and what the customer wants.",
+      "model_answer": "Hello. No, we have a problem. We have the wrong pizza. It has fish on it, and we ordered mushrooms. We have only one salad. Can you help us, please?",
+      "points": [
+        {
+          "label": "Say what is wrong with the pizza",
+          "any": [
+            "fish",
+            "wrong",
+            "mushroom*",
+            "hanna*",
+            "481",
+            "not our",
+            "isn't our",
+            "not my",
+            "isn't my"
+          ]
+        },
+        {
+          "label": "Say what is wrong with the salad",
+          "any": [
+            "salad",
+            "salads"
+          ]
+        },
+        {
+          "label": "Ask for help",
+          "any": [
+            "please",
+            "can you",
+            "could you",
+            "can we",
+            "help",
+            "send",
+            "bring",
+            "we want",
+            "we need",
+            "i need",
+            "i want"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Answer the phone",
+      "instructions": "Corner Kitchen calls you. Choose one thing and say why. Tell them also about Hanna’s pizza: it is still in its box.",
+      "prompt_text": "Corner Kitchen: I’m so sorry! We can make your pizza again in forty minutes, or we can give you fourteen euros. What is better for you?",
+      "estimated_minutes": 2,
+      "min_words": 12,
+      "goal": "The kitchen knows what the customer chooses, why, and that the other pizza can go to Hanna.",
+      "model_answer": "We want a new pizza, please, because we are hungry and we have no food at home. Hanna’s pizza is in the box. It is not open.",
+      "points": [
+        {
+          "label": "Choose one thing",
+          "any": [
+            "new",
+            "money",
+            "pizza again please",
+            "wait",
+            "the pizza",
+            "a pizza",
+            "our pizza",
+            "mushroom*",
+            "the euros",
+            "food please",
+            "the food",
+            "forty is",
+            "first",
+            "second"
+          ]
+        },
+        {
+          "label": "Say why",
+          "any": [
+            "because",
+            "hungry",
+            "late",
+            "long time",
+            "so we",
+            "no food",
+            "very long",
+            "too long",
+            "shop",
+            "cook",
+            "love",
+            "like your",
+            "ok for us",
+            "no problem",
+            "time"
+          ]
+        },
+        {
+          "label": "Tell them about the other pizza",
+          "any": [
+            "hanna*",
+            "box",
+            "fish",
+            "closed",
+            "not open",
+            "didn't open",
+            "did not open",
+            "flat 3",
+            "flat three",
+            "other pizza",
+            "wrong pizza",
+            "481"
+          ]
+        }
+      ]
+    }
+  ]
+}

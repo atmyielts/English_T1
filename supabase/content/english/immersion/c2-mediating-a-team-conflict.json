@@ -35,31 +35,31 @@
         {
           "prompt": "What is Bekzod's technical concern?",
           "options": [
-            "The design hasn't been tested with users",
-            "It breaks the payment flow on older phones",
-            "It is too expensive to build"
+            "Users found the new checkout confusing",
+            "The new design looks old",
+            "Payments fail on older phones"
           ],
-          "answer_index": 1,
+          "answer_index": 2,
           "explanation": "\"It breaks the payment flow on older phones.\""
         },
         {
           "prompt": "What does Claire imply by \"starts to look like obstruction\"?",
           "options": [
-            "Bekzod may be delaying the work deliberately",
-            "The project lacks resources",
-            "Engineering needs more staff"
+            "The project never had enough people or time",
+            "Bekzod may be holding things up on purpose",
+            "The team is testing the wrong phones"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "She suggests the repeated delays may be intentional rather than technical."
         },
         {
           "prompt": "What is Bekzod's underlying grievance?",
           "options": [
-            "He dislikes the visual design",
-            "Engineering wasn't involved before the user testing",
-            "The sprints are too short"
+            "Engineering was brought in too late",
+            "Nobody has thanked his team for its work on the checkout",
+            "The user tests were rushed"
           ],
-          "answer_index": 1,
+          "answer_index": 0,
           "explanation": "\"If you'd involved engineering before the user tests, we wouldn't be here.\""
         }
       ],
@@ -80,19 +80,19 @@
         {
           "prompt": "What is Claire's deeper frustration?",
           "options": [
-            "She feels design is not respected",
-            "She feels underpaid",
-            "She thinks the users are wrong"
+            "She feels that the users expect too much",
+            "She feels that she is paid less than the developers",
+            "She feels that her profession is not respected"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "\"I don't think he respects design as a discipline.\""
         },
         {
           "prompt": "What is at stake for Bekzod's team?",
           "options": [
-            "Being called out at night if payments fail",
-            "Losing their bonus",
-            "Having to redesign the checkout"
+            "Being called out in the middle of the night",
+            "Losing the time they have already spent on it",
+            "Having to design the whole checkout again"
           ],
           "answer_index": 0,
           "explanation": "\"It's my team who gets called at two in the morning, not hers.\""
@@ -105,7 +105,7 @@
     },
     {
       "title": "Open the joint conversation",
-      "instructions": "Open the joint conversation. Set ground rules, reframe the dispute around a shared goal, acknowledge both perspectives without taking sides, and put forward a possible way forward.",
+      "instructions": "In private, Claire said that she does not feel respected as a designer. Bekzod said that about fifteen per cent of paying customers use the older phones, and that his team is called at two in the morning when payments fail. Open the joint conversation. Set ground rules, reframe the dispute around a shared goal, acknowledge both perspectives without taking sides, and put forward a possible way forward.",
       "prompt_text": "Claire and Bekzod sit down, both visibly tense. They look at you.",
       "estimated_minutes": 6,
       "target_skill_key": "speaking.task_completion",
@@ -115,17 +115,6 @@
       "goal": "Lower the temperature and steer both colleagues towards a joint solution.",
       "points": [
         {
-          "label": "set ground rules",
-          "any": [
-            "ground rules",
-            "one at a time",
-            "interrupt*",
-            "listen",
-            "respect*",
-            "confidential*"
-          ]
-        },
-        {
           "label": "name the shared goal",
           "any": [
             "both want",
@@ -133,18 +122,18 @@
             "same goal",
             "common",
             "customers",
-            "users"
-          ]
-        },
-        {
-          "label": "acknowledge both perspectives",
-          "any": [
-            "understand",
-            "hear",
-            "concern*",
-            "pressure",
-            "frustrat*",
-            "valid"
+            "users",
+            "same thing",
+            "both of you",
+            "you both",
+            "all want",
+            "together",
+            "checkout",
+            "neither of you",
+            "you’re both",
+            "both trying",
+            "same people",
+            "you are both"
           ]
         },
         {
@@ -157,7 +146,21 @@
             "roll out",
             "rollout",
             "what if",
-            "could we"
+            "could we",
+            "first to",
+            "start with",
+            "in two steps",
+            "step",
+            "then the",
+            "and later",
+            "newer phones",
+            "new phones",
+            "could be",
+            "why don’t we",
+            "how about",
+            "idea",
+            "option",
+            "why do not we"
           ]
         }
       ],
@@ -182,7 +185,17 @@
             "staged",
             "gradual*",
             "newer",
-            "older phones"
+            "older phones",
+            "two steps",
+            "two stages",
+            "two parts",
+            "first step",
+            "older devices",
+            "new devices",
+            "split*",
+            "new phones",
+            "old phones",
+            "first on"
           ]
         },
         {
@@ -192,7 +205,15 @@
             "sprint",
             "date",
             "deadline",
-            "by"
+            "by",
+            "two sprints",
+            "weeks",
+            "week",
+            "monday",
+            "friday",
+            "as soon as",
+            "once the",
+            "after the"
           ]
         },
         {
@@ -204,18 +225,18 @@
             "before user test*",
             "from the start",
             "outset",
-            "kick off"
-          ]
-        },
-        {
-          "label": "express appreciation",
-          "any": [
-            "thank*",
-            "appreciat*",
-            "candour",
-            "candor",
-            "openness",
-            "constructive"
+            "kick off",
+            "before the design",
+            "at the beginning",
+            "from day one",
+            "first draft",
+            "part of every",
+            "join*",
+            "consult*",
+            "included",
+            "take part",
+            "sooner",
+            "before any"
           ]
         },
         {
@@ -225,7 +246,14 @@
             "check in",
             "follow up",
             "catch up",
-            "revisit"
+            "revisit",
+            "meet again",
+            "look at",
+            "see how",
+            "talk again",
+            "check",
+            "evaluate",
+            "next meeting"
           ]
         }
       ],

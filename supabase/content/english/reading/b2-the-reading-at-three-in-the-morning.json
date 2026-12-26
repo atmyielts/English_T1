@@ -1,0 +1,137 @@
+{
+  "item": {
+    "slug": "b2-the-reading-at-three-in-the-morning",
+    "title": "The Reading at Three in the Morning",
+    "level": "B2",
+    "summary": "On his first summer job, a student at a mountain weather station has to decide what to write in an empty box.",
+    "content_markdown": "The rule at the station was simple enough for anyone to follow. Every three hours, day and night, somebody put on a coat, walked forty metres to the white wooden box on the slope, read the thermometer and wrote the number down. Timur had been doing it for nine days. On the tenth night he sat on his bed to tie his boots, and when he opened his eyes the window was grey and the clock said ten to six.\n\nHe looked at the page. Midnight, 3.4 degrees, in his own careful writing. Then the empty square for three o’clock, which seemed larger than the others.\n\nNobody had ever told him that the numbers mattered. They were sent down to the city, where, he supposed, a computer swallowed them. At six he went out. The grass was wet and the air was surprisingly soft. The thermometer said 5.0. He stood there with the torch in his mouth and worked it out. The temperature had gone up by 1.6 in six hours. Halfway through the night, then, it must have been about 4.2. He wrote 4.2, and because it looked too much like an answer in a maths exercise, he changed it to 4.1.\n\nRosa came down to the kitchen at seven. She had worked at the station for thirty-one years and spoke very little before her second cup of tea. She turned the pages of the book as she did every morning, and stopped. Then she went to the shelf by the window, where an old instrument with a clock inside it drew the temperature on a roll of paper, day after day, in thin violet ink. Timur had taken it for a decoration.\n\n“Come and see,” she said. “This is lovely.”\n\nThe line ran almost flat until half past one. Then it climbed like the side of a house, stayed at the top for two hours and came down again before five.\n\n“Warm wind over the ridge,” Rosa said. “It was nearly twelve degrees out there at three. You must have felt it when you opened the door.”\n\nHe could have said yes. She had even given him the words. He listened to the kettle for a while.\n\n“I was asleep,” he said. “I made it up.”\n\nRosa nodded slowly, as if he had read her another number. She did not shut the book or raise her voice. She went to the cupboard under the stairs and came back with a much older one, its cover soft with use, and opened it on the table in front of him. The date at the top was a February before he was born. Down the page went the figures, every three hours, in a hand he recognised from the labels on the kitchen jars. In the square for three in the morning there was no figure. Somebody had written, very small, *No reading. Asleep. R.*\n\n“There are four of those,” Rosa said. “I can tell you the date of every one.” She pushed a pen across to him. “Cross it out so that people can still see what was there. Then put your letter.”",
+    "category": "Fiction",
+    "theme": "honesty at a weather station",
+    "tone": "sand",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "short story",
+      "word_count": 523
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "How did Timur arrive at the figure he wrote for three o’clock?",
+        "options": [
+          "He copied it from the instrument on the shelf by the window.",
+          "He remembered what the thermometer had shown at midnight.",
+          "He guessed it from how soft the air had felt when he went out.",
+          "He assumed that the temperature had risen at a steady rate."
+        ],
+        "answer_index": 3,
+        "explanation": "He took the rise between midnight and six, placed three o’clock halfway through it, and then changed the result slightly."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why did he change 4.2 to 4.1?",
+        "options": [
+          "He noticed a small mistake in his arithmetic.",
+          "He wanted the number to look like a real reading.",
+          "He thought that the thermometer was a little high.",
+          "He hoped that Rosa would ask him about it."
+        ],
+        "answer_index": 1,
+        "explanation": "It “looked too much like an answer in a maths exercise”, so he made it look less calculated."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What made the roll of paper important?",
+        "options": [
+          "It showed that the night had been nothing like his guess.",
+          "It proved that the thermometer in the box was broken.",
+          "It had recorded the exact time at which he fell asleep.",
+          "It gave Rosa a better figure to send down to the city."
+        ],
+        "answer_index": 0,
+        "explanation": "The line shows nearly twelve degrees at three o’clock, while Timur had written 4.1."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does “She had even given him the words” suggest?",
+        "options": [
+          "Rosa had told him what he ought to write in the book.",
+          "Rosa had already guessed that he was going to lie to her.",
+          "Her remark would have made it easy for him to hide the truth.",
+          "Her explanation of the wind was too difficult for him to follow."
+        ],
+        "answer_index": 2,
+        "explanation": "She had said, “You must have felt it”. He only needed to agree, but he told her the truth instead."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does Rosa’s old book tell Timur?",
+        "options": [
+          "A missing reading can be worked out from the others.",
+          "Nobody in the city has ever noticed a mistake.",
+          "The station used to be much stricter than it is now.",
+          "She has had the same failure and admitted it openly."
+        ],
+        "answer_index": 3,
+        "explanation": "Her own note says “No reading. Asleep. R.”, and she still remembers all four occasions."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Timur knew what the instrument on the shelf was for.",
+        "answer": "false",
+        "explanation": "He “had taken it for a decoration”."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "At six o’clock it was warmer than it had been at midnight.",
+        "answer": "true",
+        "explanation": "The readings were 3.4 degrees at midnight and 5.0 at six."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The people in the city had complained about readings from the station.",
+        "answer": "not_given",
+        "explanation": "The numbers are sent to the city, but the story does not mention any reply or complaint."
+      },
+      {
+        "id": "q9",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "The line on the paper was almost flat until half past ___. In one square of the old book Rosa had written that there was no ___.",
+        "answers": [
+          [
+            "one"
+          ],
+          [
+            "reading"
+          ]
+        ],
+        "word_bank": [
+          "wind",
+          "one",
+          "reading",
+          "five"
+        ],
+        "explanation": "The first answer is in the description of the violet line. The second comes from Rosa’s own note, “No reading. Asleep. R.”"
+      }
+    ]
+  },
+  "children": []
+}

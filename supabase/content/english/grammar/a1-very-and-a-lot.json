@@ -1,0 +1,207 @@
+{
+  "item": {
+    "slug": "a1-very-and-a-lot",
+    "title": "Very good, very much, a lot of friends",
+    "level": "A1",
+    "focus_area": "very-and-a-lot",
+    "explanation_text": "Use very before an adjective or an adverb: “The soup is very hot.” “She speaks very fast.”\n\nVery does not go alone with a verb. For a verb, use very much or a lot, and put them at the end: “I like this song very much.” “He travels a lot.” You can also put really before the verb: “I really like this song.”\n\nBefore a noun, use a lot of. It works with things you can count and things you cannot: “a lot of friends”, “a lot of water”. If there is no noun after it, drop of: “I read a lot.”\n\nUse very much mostly with like, love, enjoy and thank you. For other verbs, a lot is more natural: “It rains a lot here.”\n\nIn Russian, очень goes with adjectives and with verbs: очень хороший, очень люблю. Uzbek juda works in the same way: juda yaxshi, juda yoqadi. That is why “I very like it” is one of the most common mistakes in our region. In English, say “I like it very much.”",
+    "contrast_text": "“She is very tired” describes her with an adjective. “She works a lot” describes how much she does something.",
+    "common_error_pattern": "Putting very before a verb (“I very like this film”). Russian очень and Uzbek juda can stand before a verb, but English very cannot. Say “I like this film very much” or “I really like this film”.",
+    "tags": [
+      "A1",
+      "very",
+      "a lot of",
+      "word order"
+    ],
+    "examples": [
+      {
+        "bad": "I very like this café.",
+        "good": "I like this café very much."
+      },
+      {
+        "bad": "She has a lot friends.",
+        "good": "She has a lot of friends."
+      },
+      {
+        "bad": "Thank you very!",
+        "good": "Thank you very much!"
+      },
+      {
+        "bad": "This bag is very much heavy.",
+        "good": "This bag is very heavy."
+      },
+      {
+        "bad": "He works very.",
+        "good": "He works a lot."
+      }
+    ],
+    "status": "published",
+    "sort_order": 510
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Hot tea",
+      "instructions": "Choose the right words.",
+      "prompt_text": "Be careful! This tea is ___ hot. (very much / very)",
+      "accepted_answers": [
+        "very"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A new haircut",
+      "instructions": "Choose the right words.",
+      "prompt_text": "I like your new haircut ___. (very much / very)",
+      "accepted_answers": [
+        "very much"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "fill",
+      "title": "City traffic",
+      "instructions": "Choose the right words.",
+      "prompt_text": "There are ___ cars in the city centre. (a lot / a lot of)",
+      "accepted_answers": [
+        "a lot of"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A person who talks",
+      "instructions": "Choose the right words.",
+      "prompt_text": "My cousin talks ___. Other people can't say a word! (a lot / very)",
+      "accepted_answers": [
+        "a lot"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "fill",
+      "title": "On the phone",
+      "instructions": "Choose the right words.",
+      "prompt_text": "She speaks ___ quickly on the phone. (very / a lot)",
+      "accepted_answers": [
+        "very"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A busy week",
+      "instructions": "Choose the right words.",
+      "prompt_text": "We have ___ homework this week. (a lot of / very)",
+      "accepted_answers": [
+        "a lot of"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "fill",
+      "title": "After a favour",
+      "instructions": "Write two words. Use very.",
+      "prompt_text": "Thank you ___ for your help!",
+      "accepted_answers": [
+        "very much"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "My favourite song",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "I very like this song.",
+      "accepted_answers": [
+        "I like this song very much.",
+        "I like this song a lot.",
+        "I really like this song.",
+        "I very much like this song."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Popular in town",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "I have a lot friends in this town.",
+      "accepted_answers": [
+        "I have a lot of friends in this town.",
+        "I have lots of friends in this town.",
+        "I have many friends in this town."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Too simple",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "This question is very much easy.",
+      "accepted_answers": [
+        "This question is very easy."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Summer habits",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "a lot of / drinks / my / in summer / water / brother",
+      "accepted_answers": [
+        "My brother drinks a lot of water in summer.",
+        "In summer my brother drinks a lot of water."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Home town",
+      "instructions": "Add the words very much to this sentence.",
+      "prompt_text": "My parents love this city.",
+      "accepted_answers": [
+        "My parents love this city very much.",
+        "My parents very much love this city."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A small library",
+      "instructions": "Say the same thing with a lot of.",
+      "prompt_text": "There are many books in her room.",
+      "accepted_answers": [
+        "There are a lot of books in her room."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Weather report",
+      "instructions": "Answer the question. Start with It. Use very and the word in brackets.",
+      "prompt_text": "What's the weather like today? (cold)",
+      "accepted_answers": [
+        "It's very cold.",
+        "It's very cold today.",
+        "It is very cold.",
+        "It is very cold today."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.very-and-a-lot"
+    }
+  ]
+}

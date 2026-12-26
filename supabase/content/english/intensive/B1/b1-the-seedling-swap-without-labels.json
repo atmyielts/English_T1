@@ -2,7 +2,7 @@
   "slug": "b1-the-seedling-swap-without-labels",
   "title": "The Seedling Swap Without Labels",
   "level": "B1",
-  "summary": "Organise an exchange when some donated plants arrive without reliable names.",
+  "summary": "At the last plant swap, the name on one pot was wrong, and a visitor chose the wrong plant. This Saturday, some plants arrive without any name at all. How can everybody still swap plants fairly?",
   "documents": [
     {
       "title": "Garden exchange notice",
@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. Why does the notice ask for a separate card?",
+      "prompt": "Why does the notice ask for a separate card?",
       "options": [
         "Names on cards count as extra plants.",
         "Pots must stay outside the entrance.",
@@ -36,7 +36,7 @@
       "explanation": "The first paragraph explains that wet pots are hard to write on."
     },
     {
-      "prompt": "1. When can someone who brought no plant ask for a spare?",
+      "prompt": "When can someone who brought no plant ask for a spare?",
       "options": [
         "At noon",
         "Before ten",
@@ -47,7 +47,7 @@
       "explanation": "The second paragraph gives noon as the time to ask."
     },
     {
-      "prompt": "1. Why might a visitor photograph a card?",
+      "prompt": "Why might a visitor photograph a card?",
       "options": [
         "Photos replace the notes on pots.",
         "The garden closes before people can read.",
@@ -58,7 +58,7 @@
       "explanation": "A photo keeps a record while the card stays with the pot."
     },
     {
-      "prompt": "2. What happened with the pot marked basil?",
+      "prompt": "Last time, what happened with the pot marked basil?",
       "options": [
         "It held a tomato plant.",
         "The wet card refused to stick.",
@@ -69,22 +69,22 @@
       "explanation": "The memo says the reused container still showed the old name."
     },
     {
-      "prompt": "2. What happens to an unclear donation?",
+      "prompt": "What should volunteers do with a plant that nobody can name?",
       "options": [
-        "It is placed beside a look-alike plant.",
-        "It is handed immediately to a beginner.",
-        "The donor cannot collect any plant.",
-        "Its pot and a source note go to Needs a Name."
+        "Put it beside a plant that looks the same",
+        "Give it to somebody who is new to gardening",
+        "Ask the owner to take it home immediately",
+        "Put it on a special table with a note"
       ],
       "answer": 3,
-      "explanation": "The instructions ask for a location and a note instead of a guess."
+      "explanation": "The plant goes on the table marked Needs a Name, with a note about where it came from."
     },
     {
-      "prompt": "2. When can a plant move to the main tables?",
+      "prompt": "When can a plant move to the main tables?",
       "options": [
         "When the bell rings",
         "As soon as the gardener arrives",
-        "When the donor takes another pot",
+        "When its owner takes another plant",
         "After the name is confirmed"
       ],
       "answer": 3,
@@ -93,7 +93,7 @@
   ],
   "listening": [
     {
-      "prompt": "1. Why does Rae ask for two cards?",
+      "prompt": "Why does Rae ask for two cards?",
       "options": [
         "One old card became wet.",
         "The gardener wants larger handwriting.",
@@ -104,7 +104,7 @@
       "explanation": "A separate card lets each plant carry its own information."
     },
     {
-      "prompt": "1. What does the visitor know about the unnamed plant?",
+      "prompt": "What does the visitor know about the unnamed plant?",
       "options": [
         "It came from a seed packet.",
         "It grew well in the neighbour's garden.",
@@ -115,7 +115,7 @@
       "explanation": "The only information remembered from the neighbour concerns where it grew well."
     },
     {
-      "prompt": "1. What can the visitor take after the bell?",
+      "prompt": "What can the visitor take after the bell?",
       "options": [
         "One plant",
         "Two plants",
@@ -126,7 +126,7 @@
       "explanation": "Rae confirms that all three contributions count."
     },
     {
-      "prompt": "2. What changed this morning?",
+      "prompt": "What does the coordinator say has changed?",
       "options": [
         "The noon opening of the spare table",
         "The number of spare plants",
@@ -137,7 +137,7 @@
       "explanation": "A late train moves the gardener's arrival past noon."
     },
     {
-      "prompt": "2. Why move the spare table sign?",
+      "prompt": "Why should the sign for the spare table be moved?",
       "options": [
         "The gardener will use the same table later.",
         "People are joining the wrong line.",
@@ -148,7 +148,7 @@
       "explanation": "Visitors are joining the gardener's line when they want spares."
     },
     {
-      "prompt": "2. What must a visitor put on a photograph?",
+      "prompt": "What must a visitor write on a photograph?",
       "options": [
         "The plant's confirmed name",
         "The expected reply time",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "If and when in instructions",
-    "explanation": "If introduces a condition that may or may not apply. When points to an event the speaker expects. Use a present form in a forward-looking time or condition clause. Then state the action in the main clause.",
+    "focus": "Maybe or certainly? if and when",
+    "explanation": "“If it rains, we’ll go inside.” Maybe it will rain, and maybe it won’t.\n“When the bell rings, we’ll start.” The bell will ring. We are sure about it.\n\nAfter if and when, use the present simple, even for the future: if it rains, when the bell rings. You can use will or can in the other part, or tell somebody what to do: “If you need help, ask me.”\n\nUsual mistake: “when the bell will ring”.\n\nIn Russian, the future comes after если and когда. In English, use the present.\n\nBe careful: “When I win the prize …” sounds as if you are sure that you will win!",
     "examples": [
       {
         "before": "If a plant will have no name, put it aside.",
         "after": "If a plant has no name, put it aside.",
-        "why": "Place has in the if clause."
+        "why": "After if we use the present, not will: has."
       },
       {
         "before": "When the bell will ring, start the exchange.",
         "after": "When the bell rings, start the exchange.",
-        "why": "Use present simple after when."
+        "why": "After when we use the present, not will: rings."
       },
       {
         "before": "When nobody can name it, take a guess.",
         "after": "If nobody can name it, keep the source note beside it.",
-        "why": "If makes this a possible situation, and the action follows the actual rule."
+        "why": "We don’t know if there will be a plant like that, so we need if. The new sentence also gives a safer thing to do: don’t guess."
       }
     ],
     "questions": [
@@ -189,7 +189,7 @@
           "is"
         ],
         "answer": 3,
-        "explanation": "Use the present for an open condition."
+        "explanation": "We are talking about the future, but after if we use the present: is."
       },
       {
         "prompt": "When the volunteer _____, show her the notes.",
@@ -200,7 +200,7 @@
           "has arriving"
         ],
         "answer": 0,
-        "explanation": "Present simple works in the expected future clause."
+        "explanation": "After when we use the present simple for the future: arrives."
       },
       {
         "prompt": "Take a spare card if you _____ one.",
@@ -211,7 +211,7 @@
           "would need"
         ],
         "answer": 1,
-        "explanation": "Use need after if to state a condition."
+        "explanation": "After if we use the present simple: need."
       },
       {
         "prompt": "If nobody confirms the name, _____ the plant on the small table.",
@@ -222,10 +222,10 @@
           "left"
         ],
         "answer": 1,
-        "explanation": "The main clause is an imperative."
+        "explanation": "We tell somebody what to do, so we use the plain verb: leave."
       },
       {
-        "prompt": "Which opening presents the bell as an expected event?",
+        "prompt": "You are sure that the bell will ring in a few minutes. How do you begin the instruction?",
         "options": [
           "If the bell rang",
           "When the bell rings",
@@ -233,7 +233,7 @@
           "While the bell will ring"
         ],
         "answer": 1,
-        "explanation": "When establishes the expected trigger."
+        "explanation": "When is for something that we are sure about. If is for something that may not happen."
       },
       {
         "prompt": "_____ anyone asks about the delay, explain where the gardener is.",
@@ -244,7 +244,7 @@
           "Despite"
         ],
         "answer": 0,
-        "explanation": "The action is necessary only if somebody asks."
+        "explanation": "We don’t know if anybody will ask, so we use if."
       },
       {
         "prompt": "When the table opens, donors _____ choose a plant.",
@@ -255,10 +255,10 @@
           "can to"
         ],
         "answer": 0,
-        "explanation": "A modal is followed by choose."
+        "explanation": "After can we use the plain verb: choose."
       },
       {
-        "prompt": "Which instruction requires confirmation first?",
+        "prompt": "Nobody should move the pot too early. First we have to be sure of its name. Which instruction is right?",
         "options": [
           "Move the pot before we confirm the name.",
           "We confirm the name after moving it.",
@@ -266,10 +266,10 @@
           "Move the pot if the name is confirmed."
         ],
         "answer": 3,
-        "explanation": "Only the first makes confirmation the condition."
+        "explanation": "If the name is confirmed comes first, and only then can you move the pot."
       }
     ],
-    "transfer": "Write three helper instructions. Use if for an uncertain case, when for a planned event, and mark the single action attached to each clause."
+    "transfer": "You are helping at a small market. Write three instructions with if, for things that may happen, and three with when, for things that will certainly happen. Read them again: did you use will after if or when anywhere?"
   },
   "vocabulary": [
     {
@@ -349,7 +349,7 @@
     "audience": "An early visitor with an unnamed plant",
     "first": "Make notes from the notice and check-in. Give a 90-second answer explaining the separate table, swap allowance and spare service. Replay it and mark the detail a visitor might miss.",
     "change": "The gardener will arrive after noon.",
-    "second": "Record a short shift handover that distinguishes both noon activities and gives a line to use with a visitor in the wrong queue.",
+    "second": "Record a short shift handover that distinguishes both noon activities and gives a line to use with a visitor in the wrong queue. Listen again and check two things: are both noon activities clear, and is your line for the visitor friendly?",
     "checklist": [
       "Names the correct event times",
       "Explains which decision depends on confirmation",

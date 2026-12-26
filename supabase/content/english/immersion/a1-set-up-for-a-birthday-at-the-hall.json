@@ -1,139 +1,208 @@
 {
   "item": {
     "slug": "a1-set-up-for-a-birthday-at-the-hall",
-    "title": "Set up for a birthday at the hall",
+    "title": "A present for somebody new",
     "level": "A1",
     "mission_type": "social",
-    "context_text": "You are helping with a birthday party. The hall has chairs but the kitchen is locked.",
-    "objective_text": "Tell helpers what to bring and set up before the guests arrive.",
+    "context_text": "Nilu is new in your class. On Saturday she has a birthday party in Green Street Hall. You want to take a present, but you don’t know her well. You have eight euros.",
+    "objective_text": "Find out what Nilu likes, choose a present and write her a card.",
     "target_vocabulary": [
-      "table",
-      "balloons",
-      "cake",
-      "plates",
-      "spare"
+      "present",
+      "party",
+      "pencil",
+      "cup",
+      "card",
+      "to draw"
     ],
     "success_conditions": [
-      "Tell helpers what to bring and set up before the guests arrive.",
-      "Set helper arrival",
-      "Mention kitchen closure",
-      "Keep the exit clear"
-    ]
+      "Find out what she likes",
+      "Choose something that you can pay for",
+      "Write a warm birthday card"
+    ],
+    "cultural_note": "A present for a new friend can be small. One sentence like “I saw your drawings” shows that you thought about the person. That is worth more than a high price."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the hall note",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "You can enter at two. The party begins at three. There are tables and chairs. The kitchen is closed today. Leave the fire door clear.",
-      "estimated_minutes": 3,
+      "title": "Read the invitation and the chat",
+      "instructions": "Kim sits next to Nilu. Read what Kim knows about her.",
+      "estimated_minutes": 2,
+      "prompt_text": "NILU\nHi everybody! I am sixteen on Saturday. Come to my party! Green Street Hall, from 3 to 6. We have food and music. You don’t need a present. Just come!\n\nCHAT WITH KIM\nYou: I want to give Nilu something small. What does she like?\nKim: She draws in every lesson! Look at her English book. There are birds on every page.\nYou: Does she like chocolate?\nKim: No, chocolate makes her ill.\nYou: What about books?\nKim: Maybe. But I don’t know what she reads.\nKim: Oh, and she drinks tea all day!",
       "questions": [
         {
-          "prompt": "When can helpers arrive?",
+          "prompt": "What is in Nilu’s English book?",
           "options": [
-            "Three",
-            "Two",
-            "Four"
+            "Pictures of birds",
+            "A list of friends",
+            "Songs for the party"
           ],
-          "answer_index": 1,
-          "explanation": "The hall opens one hour before the party."
+          "answer_index": 0,
+          "explanation": "Nilu draws in every lesson. “There are birds on every page.”"
         },
         {
-          "prompt": "Which area is closed?",
+          "prompt": "Which present is bad for her?",
           "options": [
-            "The party room",
-            "The kitchen",
-            "The main door"
+            "A cup for tea",
+            "A box of pencils",
+            "A box of chocolate"
+          ],
+          "answer_index": 2,
+          "explanation": "“Chocolate makes her ill.”"
+        },
+        {
+          "prompt": "Why are books a difficult present?",
+          "options": [
+            "Nilu doesn’t like reading",
+            "Kim doesn’t know her favourites",
+            "Nilu has too many books"
           ],
           "answer_index": 1,
-          "explanation": "The kitchen is closed today."
+          "explanation": "Kim says, “I don’t know what she reads.”"
         }
       ]
     },
     {
-      "kind": "listen",
-      "title": "Hear a helper’s message",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "I have the cake and candles. I can bring some balloons too, but I do not have paper plates. The shop next to the bus stop sells them.",
-      "estimated_minutes": 3,
+      "kind": "read",
+      "title": "Look at the shop list",
+      "instructions": "You have eight euros. Read the list. What can you buy for Nilu?",
+      "estimated_minutes": 2,
+      "prompt_text": "LITTLE THINGS: SMALL PRESENTS\n\nBox of chocolates ......... 6 euros\n12 colour pencils ......... 7 euros\nTea cup with a cat ........ 8 euros\nBig book about birds ..... 15 euros\nBirthday card ............. 2 euros\n\nWe put your present in nice paper for free.\nYou can bring a present back in 14 days.",
       "questions": [
         {
-          "prompt": "What is this helper bringing for sure?",
+          "prompt": "Which present is nice for her, but too expensive for you?",
           "options": [
-            "Paper plates",
-            "Chairs and plates",
-            "Cake and candles"
+            "The book about birds",
+            "The tea cup with a cat",
+            "The box of chocolates"
           ],
-          "answer_index": 2,
-          "explanation": "The helper says they have the cake and candles."
+          "answer_index": 0,
+          "explanation": "She loves birds, but the book costs 15 euros and you have eight."
         },
         {
-          "prompt": "Where can someone buy plates?",
+          "prompt": "You buy the pencils. Can you buy a card too?",
           "options": [
-            "At the hall",
-            "In the kitchen",
-            "At the shop by the bus stop"
+            "Yes, the card is free",
+            "Yes, I have two euros left",
+            "No, I have only one euro left"
           ],
           "answer_index": 2,
-          "explanation": "The helper names the shop by the bus stop."
+          "explanation": "Eight minus seven is one euro, and a card costs two."
+        },
+        {
+          "prompt": "What is free in this shop?",
+          "options": [
+            "The birthday card",
+            "The nice paper",
+            "The small cup"
+          ],
+          "answer_index": 1,
+          "explanation": "“We put your present in nice paper for free.”"
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Ask another helper for two things",
-      "prompt_text": "Pat is passing the shop before the party.",
-      "instructions": "Ask Pat to buy plates and arrive before the guests. Give a time.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 4,
-      "min_words": 16,
-      "model_answer": "Hi Pat, can you buy some paper plates at the shop by the bus stop? Please come at half past two so we can put them on the tables.",
+      "title": "Talk to the shop assistant",
+      "instructions": "Say who the present is for and what she likes. Then choose the pencils or the cup.",
+      "prompt_text": "Shop assistant: Hello! Do you need some help?",
+      "estimated_minutes": 3,
+      "min_words": 12,
+      "goal": "The shop assistant knows who the present is for and which one you want.",
+      "model_answer": "Yes, please. I need a present for a girl in my class. She draws a lot. I would like the colour pencils, please.",
       "points": [
         {
-          "label": "Ask for paper plates",
+          "label": "Say who it is for",
           "any": [
-            "paper plates",
-            "plates"
+            "girl",
+            "friend",
+            "class",
+            "classmate",
+            "nilu",
+            "birthday",
+            "school",
+            "student"
           ]
         },
         {
-          "label": "Suggest an early time",
+          "label": "Say what she likes",
           "any": [
-            "half past two",
-            "2:30"
+            "draw*",
+            "art",
+            "tea",
+            "likes",
+            "loves",
+            "birds",
+            "pictures",
+            "paint*",
+            "cats"
+          ]
+        },
+        {
+          "label": "Choose a present",
+          "any": [
+            "pencil*",
+            "cup"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Write a message for the helpers",
-      "prompt_text": "Send the whole group a short plan so people do not bring extra chairs or block a door.",
-      "instructions": "Include the helper arrival time, the kitchen rule and which door must stay clear. Add one setup job.",
-      "goal": "Tell helpers what to bring and set up before the guests arrive.",
-      "estimated_minutes": 10,
-      "min_words": 35,
-      "model_answer": "Please come at half past two to set up the hall. It has tables and chairs. Put the plates and cake on the long table. The kitchen is closed today. Leave the fire door clear. The party begins at three.",
+      "title": "Write the card",
+      "instructions": "You made a card from white paper. Wish Nilu a happy birthday. Say why you chose this present. Finish with a friendly idea: what can you two do together?",
+      "prompt_text": "Card: Dear Nilu,",
+      "estimated_minutes": 4,
+      "min_words": 18,
+      "goal": "Nilu gets a warm card from a new friend.",
+      "model_answer": "Happy birthday! I know that you draw beautiful birds, so these pencils are for you. Can you teach me to draw a bird one day? Let’s sit together on Monday.",
       "points": [
         {
-          "label": "Set helper arrival",
+          "label": "Wish her a happy birthday",
           "any": [
-            "half past two",
-            "2:30"
+            "happy birthday",
+            "birthday",
+            "best wishes",
+            "congratulations",
+            "sixteen",
+            "16"
           ]
         },
         {
-          "label": "Mention kitchen closure",
+          "label": "Say why you chose the present",
           "any": [
-            "kitchen is closed",
-            "no kitchen"
+            "because",
+            "draw*",
+            "tea",
+            "you like",
+            "you love",
+            "birds",
+            "pictures",
+            "pencil*",
+            "cup",
+            "for your"
           ]
         },
         {
-          "label": "Keep the exit clear",
+          "label": "Give a friendly idea",
           "any": [
-            "fire door clear",
-            "do not block the fire door"
+            "let’s",
+            "can we",
+            "we can",
+            "can you",
+            "together",
+            "hope",
+            "see you",
+            "i want to",
+            "come to",
+            "sit with",
+            "teach me",
+            "show me",
+            "be friends",
+            "my friend",
+            "would you like",
+            "with me",
+            "with you",
+            "let us"
           ]
         }
       ]

@@ -2,7 +2,7 @@
   "slug": "b2-repair-parts-for-one-more-season",
   "title": "Repair Parts for One More Season",
   "level": "B2",
-  "summary": "Compare a small institution's replacement and repair records, then design a purchasing decision that preserves options.",
+  "summary": "A design school has forty-two reading lamps, and eleven of them are waiting to be repaired. One of the spare parts will soon be impossible to order. Should the school buy parts now, buy new lamps, or find out more first?",
   "documents": [
     {
       "title": "The desk lamp purchasing note",
@@ -10,13 +10,13 @@
     },
     {
       "title": "Inspection sheet summary",
-      "text": "Maintenance checked eleven units that were waiting for work. Six really did need a shade mount. Two had a loose clamp that can still be ordered separately, and three had a switch problem. None of the six that needed the mount showed a second fault during the inspection. The school owns three unused mounts, but each one is from an older order. The last two digits on the old part are 04 and the supplier's catalog ends in 07. I tested an 04 on one of the six affected lamps. It fitted and held, but needed more effort to adjust. This afternoon we'll confirm whether all the affected lamps accept that version. If they do, we can return three desks to service quickly. That still leaves three lamps waiting for mounts. We should not treat the eleven waiting lamps as a random sample. The most serious electrical problems are usually reported directly before a unit reaches our room. This group instead tells us something about the faults currently holding up repairs."
+      "text": "Maintenance checked eleven units that were waiting for work. Six really did need a shade mount. Two had a loose clamp that can still be ordered separately, and three had a switch problem. None of the six that needed the mount showed a second fault during the inspection. The school owns three unused mounts, but each one is from an older order. The last two digits on the old part are 04 and the supplier's catalogue ends in 07. I tested an 04 on one of the six affected lamps. It fitted and held, but needed more effort to adjust. This afternoon we'll confirm whether all the affected lamps accept that version. If they do, we can return three desks to service quickly. That still leaves three lamps waiting for mounts. We should not treat the eleven waiting lamps as a random sample. The most serious electrical problems are usually reported directly before a unit reaches our room. This group instead tells us something about the faults currently holding up repairs."
     }
   ],
   "recordings": [
     {
       "title": "An exchange beside the worktables",
-      "text": "Hannah: I've put the new lamp next to the old one. Could we leave it there while people spread out their plans?\n\nMateo: Good idea. First thing I noticed is how much easier the arm feels. But that base is on my paper when I use the full center section.\n\nHannah: What if it stays at the back edge?\n\nMateo: Fine for this side. I pull the other half of my sheet forward later on, though. The bigger base wouldn't work at the desk by the wall because there's no room behind it. You could try it in the reading corner. Those tables don't carry plans.\n\nHannah: Would moving a working lamp there free an old one for a drawing desk?\n\nMateo: Yes, if the corner project already needs a lamp. I wouldn't buy a larger one for a working desk just to make a spare.\n\nHannah: I'll note that as a layout issue, separate from ease of adjustment."
+      "text": "Hannah: I've put the new lamp next to the old one. Could we leave it there while people spread out their plans?\n\nMateo: Good idea. First thing I noticed is how much easier the arm feels. But that base is on my paper when I use the full centre section.\n\nHannah: What if it stays at the back edge?\n\nMateo: Fine for this side. I pull the other half of my sheet forward later on, though. The bigger base wouldn't work at the desk by the wall because there's no room behind it. You could try it in the reading corner. Those tables don't carry plans.\n\nHannah: Would moving a working lamp there free an old one for a drawing desk?\n\nMateo: Yes, if the corner project already needs a lamp. I wouldn't buy a larger one for a working desk just to make a spare.\n\nHannah: I'll note that as a layout issue, separate from ease of adjustment."
     },
     {
       "title": "A call from the parts supplier",
@@ -25,7 +25,7 @@
   ],
   "reading": [
     {
-      "prompt": "1. Why does the manager care about the base size?",
+      "prompt": "According to the purchasing note, why does the size of the lamp base matter?",
       "options": [
         "The shade replacement comes with a wider base.",
         "The lamps share scarce table surface with large drawings.",
@@ -36,18 +36,18 @@
       "explanation": "The note says sheets usually fill the worktables."
     },
     {
-      "prompt": "1. What important limitation is attached to the purchasing decision?",
+      "prompt": "What limits the school’s purchase this term?",
       "options": [
         "The supplier requires the same model for both floors.",
-        "The school has stopped paying for classroom equipment.",
+        "The school has stopped paying for other classroom equipment.",
         "The school cannot arrange regular maintenance next term.",
-        "The budget covers one purchase described without reductions elsewhere."
+        "There is only enough money for the mounts or the new lamps."
       ],
       "answer": 3,
-      "explanation": "Both stated options are individually affordable, not both together within the given funds."
+      "explanation": "Either choice is affordable without cutting other spending, but not both together."
     },
     {
-      "prompt": "1. Why are the original fault reports insufficient for estimating mounts needed?",
+      "prompt": "Why are the original fault reports insufficient for estimating mounts needed?",
       "options": [
         "They are complete only for the reading corner.",
         "They identify all needs for switch changes but no shade problems.",
@@ -58,29 +58,29 @@
       "explanation": "A loose shade may have more than one cause, so a report alone does not name its part."
     },
     {
-      "prompt": "2. What would fitting three 04 mounts achieve if compatibility is confirmed?",
+      "prompt": "What would fitting three 04 mounts achieve if compatibility is confirmed?",
       "options": [
         "All six mounts would become unnecessary.",
         "Three of the six mount faults could be resolved without new stock.",
         "All eleven lamps would return immediately.",
-        "The supplier would restore the original catalog number."
+        "The school could safely wait until after October to order new mounts."
       ],
       "answer": 1,
       "explanation": "Three existing parts would help three desks; three mount faults would remain."
     },
     {
-      "prompt": "2. Why should the eleven lamps not be treated as representative?",
+      "prompt": "Why should the eleven lamps not be treated as representative?",
       "options": [
         "A different process handles some of the more serious faults.",
         "The sample used only lamps on the second floor.",
-        "Maintenance included only 07 parts ordered from the new catalog.",
+        "Maintenance included only 07 parts ordered from the new catalogue.",
         "Users tested all eleven manually at their usual desks."
       ],
       "answer": 0,
       "explanation": "The summary notes a different reporting route for serious faults."
     },
     {
-      "prompt": "2. What can the inspection directly support?",
+      "prompt": "What can the inspection directly support?",
       "options": [
         "More than half of all working lamps will need a mount next term.",
         "The new model will break less often than the old one.",
@@ -93,18 +93,18 @@
   ],
   "listening": [
     {
-      "prompt": "1. Which benefit of the new lamp does Mateo mention?",
+      "prompt": "Which benefit of the new lamp does Mateo mention?",
       "options": [
         "It is easier to move the arm.",
         "It takes up less room near a wall.",
-        "It stays out of the way of the center sheet.",
+        "It stays out of the way of the centre sheet.",
         "Its base is easier to repair than the older one."
       ],
       "answer": 0,
       "explanation": "The easier adjustment is his first observation, before the space concern."
     },
     {
-      "prompt": "1. Why might the reading corner suit the new model?",
+      "prompt": "Why might the reading corner suit the new model?",
       "options": [
         "It is already closed until a lamp can be fixed.",
         "All its lamps have the newest shade mounts.",
@@ -115,9 +115,9 @@
       "explanation": "Mateo separates the uses of the two types of tables."
     },
     {
-      "prompt": "1. What condition does Mateo put on buying one for the reading corner?",
+      "prompt": "What condition does Mateo put on buying a new lamp for the reading corner?",
       "options": [
-        "Purchase it only if that area already needs a lamp.",
+        "Buy one only if the corner already needs a lamp.",
         "Buy one only after clearing the floor by the wall.",
         "Order a pack of eight only for that area.",
         "Move an 04 mount there at the same time."
@@ -126,18 +126,18 @@
       "explanation": "He would not buy a new lamp purely to release a working old one."
     },
     {
-      "prompt": "2. What distinguishes one kind of 04 part from the other?",
+      "prompt": "What distinguishes one kind of 04 part from the other?",
       "options": [
         "A sticker on the power switch",
         "A wider base on the lamp",
         "A blue mark beneath the rim",
-        "Double digits under the desk"
+        "A shorter number on the packet"
       ],
       "answer": 2,
       "explanation": "The supplier describes a blue mark on an older run of the 04."
     },
     {
-      "prompt": "2. What change in the buying options does the caller discover?",
+      "prompt": "What does the maintenance lead learn about the order?",
       "options": [
         "The minimum discounted lamp order has been reduced to six.",
         "An order for eight lamps includes twelve separate mounts.",
@@ -148,7 +148,7 @@
       "explanation": "Twelve is a maximum; the parts order can be as small as three."
     },
     {
-      "prompt": "2. What remains uncertain about future purchases?",
+      "prompt": "What remains uncertain about future purchases?",
       "options": [
         "Whether the new lamps will stay in stock at the same terms",
         "Whether the 07 mount is currently listed",
@@ -160,23 +160,23 @@
     }
   ],
   "grammar": {
-    "focus": "Conditions with provided that, unless and as long as",
-    "explanation": "Use provided that or as long as to mark a requirement for an outcome. Unless introduces an exception roughly equivalent to if not. Use present simple in the conditional clause for most real future decisions.",
+    "focus": "Only if: provided that, as long as, unless",
+    "explanation": "“You can borrow it provided that you bring it back.” “You can borrow it as long as you bring it back.”\nBoth mean only if. As long as is a little less formal.\n“We’ll buy it unless the price goes up.” We’ll buy it if the price doesn’t go up.\n\nAfter all three, use a subject and a verb. For the future, use the present simple: “unless it breaks”, not “unless it will break”.\n\nYou can leave out that: “provided you bring it back”.\n\nUsual mistake: another not after unless. “Unless it doesn’t break” says the opposite of what you want.",
     "examples": [
       {
         "before": "The school can reserve the parts provided that does it by Friday.",
         "after": "The school can reserve the parts provided that it does so by Friday.",
-        "why": "The conditional clause needs its own subject, it, before does. Friday is the condition for reserving the stock."
+        "why": "After provided that we need a subject before the verb: it does so."
       },
       {
         "before": "As long as the supplier will still stock it, we can buy one next term.",
         "after": "As long as the supplier still stocks it, we can buy one next term.",
-        "why": "Use present simple in the condition for a possible future purchase."
+        "why": "We’re talking about the future, but after as long as we use the present simple: stocks."
       },
       {
         "before": "We'll place the order unless the quote does not change.",
         "after": "We'll place the order unless the quote changes.",
-        "why": "The revised clause makes a change the exception without reversing the intended condition."
+        "why": "Unless already means if not. We’ll order it if the quote doesn’t change, so we say unless it changes."
       }
     ],
     "questions": [
@@ -189,10 +189,10 @@
           "because of"
         ],
         "answer": 1,
-        "explanation": "The clause gives a positive requirement for the test."
+        "explanation": "First we have to know which version we have. Provided that means only if."
       },
       {
-        "prompt": "___ the quote arrives by Friday, the director can sign it this term. Choose the version that makes arrival necessary.",
+        "prompt": "The director can sign the quote this term, but only if it comes by Friday. ___ the quote arrives by Friday, the director can sign it this term.",
         "options": [
           "As long as",
           "Unless",
@@ -200,10 +200,10 @@
           "Whereas"
         ],
         "answer": 0,
-        "explanation": "As long as presents timely receipt as the condition for signing."
+        "explanation": "As long as means only if here. Unless would mean the opposite."
       },
       {
-        "prompt": "We will keep the existing bases if the new ones do not work with the large sheets. Which version keeps the meaning?",
+        "prompt": "“If the new bases don’t work with the large sheets, we’ll keep the existing ones.” Which sentence means the same?",
         "options": [
           "Unless the new bases don't work with the large sheets, we'll keep the existing ones.",
           "Unless the new bases work with the large sheets, we'll keep the existing ones.",
@@ -211,7 +211,7 @@
           "Provided that the new bases work with the sheets, we'll keep the existing ones."
         ],
         "answer": 1,
-        "explanation": "Unless introduces work as the exception to keeping the current bases."
+        "explanation": "Unless the new bases work means if they don’t work."
       },
       {
         "prompt": "Provided that the existing lamp ___ the older part, we can use one from the cupboard.",
@@ -222,10 +222,10 @@
           "accepted tomorrow"
         ],
         "answer": 2,
-        "explanation": "Present simple is used to state a real future condition."
+        "explanation": "The decision is about the future, but after provided that we use the present simple: accepts."
       },
       {
-        "prompt": "Which sentence makes the minimum quantity a condition for the discount?",
+        "prompt": "You need eight lamps or more for the discount. Which sentence says this?",
         "options": [
           "We get the discount unless we buy eight lamps or more.",
           "We get the discount whether we buy eight lamps or more.",
@@ -233,7 +233,7 @@
           "We get the discount only if we buy eight lamps or more."
         ],
         "answer": 3,
-        "explanation": "Only if makes the order size necessary for the discount."
+        "explanation": "Only if tells us that eight lamps are necessary for the discount."
       },
       {
         "prompt": "We can decide with the two price quotes, ___ the supplier sends them before the meeting.",
@@ -244,10 +244,10 @@
           "provided"
         ],
         "answer": 3,
-        "explanation": "Provided can introduce a full condition with that left out."
+        "explanation": "Provided means only if. We can leave out that."
       },
       {
-        "prompt": "Which keeps a returned lamp out of use if it fails inspection?",
+        "prompt": "A returned lamp goes back on the table only when it has passed inspection. Which instruction says this?",
         "options": [
           "Do not return the lamp to the table unless it passes inspection.",
           "Return the lamp unless it passes inspection.",
@@ -255,10 +255,10 @@
           "Return the lamp even if it does not pass inspection."
         ],
         "answer": 0,
-        "explanation": "The exception to the prohibition is a successful inspection."
+        "explanation": "Do not … unless means that there is one case when you may do it: the lamp passes."
       },
       {
-        "prompt": "Which completes a neutral rule for when the deadline can be moved?",
+        "prompt": "The deadline can move, but both teams have to say yes. Which rule is correct?",
         "options": [
           "We can move the deadline unless both teams agree.",
           "We can move the deadline due to both teams agree.",
@@ -266,10 +266,10 @@
           "We can move the deadline as long as both teams agree."
         ],
         "answer": 3,
-        "explanation": "Agreement is the stated positive condition."
+        "explanation": "As long as means only if, and a full sentence part follows it. Despite and due to need a noun."
       }
     ],
-    "transfer": "Write an if-then policy with four decisions about inspection, stock, a one-item test and use at drawing desks. Use one positive conditional with provided that, one with as long as and one unless clause. Then check whether any decision contradicts an earlier one."
+    "transfer": "You are lending somebody your bicycle. Write four rules: one with provided that, one with as long as and two with unless. Then look for a hole in your rules: could somebody follow them all and still bring the bicycle back broken?"
   },
   "vocabulary": [
     {
@@ -297,10 +297,10 @@
       "pair": "compatible with an older model"
     },
     {
-      "word": "catalog",
-      "meaning": "an organized list of goods, often with numbers and prices",
-      "example": "The exact code is shown in the supplier's catalog.",
-      "pair": "look up a catalog number"
+      "word": "catalogue",
+      "meaning": "an organised list of goods, often with numbers and prices",
+      "example": "The exact code is shown in the supplier's catalogue.",
+      "pair": "look up a catalogue number"
     },
     {
       "word": "release",
@@ -317,7 +317,7 @@
     {
       "word": "out of service",
       "meaning": "temporarily unavailable for normal use",
-      "example": "The center desk was still out of service on Tuesday.",
+      "example": "The centre desk was still out of service on Tuesday.",
       "pair": "take a lamp out of service"
     },
     {
@@ -349,7 +349,7 @@
     "audience": "The design school's director and maintenance lead",
     "first": "Give a 2–3 minute decision brief. State whether you would buy some mounts or eight new lamps now, explain why the repair evidence is limited, and ask two factual questions before a decision.",
     "change": "The director discovers that the school will close eight drawing desks next term, but the reading corner will gain six seats.",
-    "second": "Revise your position in a two-minute meeting take. Acknowledge what genuinely changes, what remains uncertain, and what decision can be postponed.",
+    "second": "Revise your position in a two-minute meeting take. Acknowledge what genuinely changes, what remains uncertain, and what decision can be postponed. Listen again and check two things: did you say what has changed since your first recording, and did you give a date for the next decision?",
     "checklist": [
       "Use quantities from both records accurately",
       "Do not assume a future price",

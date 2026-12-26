@@ -1,0 +1,187 @@
+{
+  "item": {
+    "title": "Whereas, albeit, nevertheless, on the contrary",
+    "explanation_text": "At this level the difficulty is less the meaning “but” than the exact relation and the grammar around it.\n\nWhereas and while set two facts side by side: “The north is mountainous, whereas the south is flat.” Neither fact cancels the other. Whereas is a conjunction, so it needs two clauses in one sentence. Nevertheless and nonetheless mean “in spite of what I have just said”. They are adverbs, so they need a new sentence or a semicolon: “The path was icy; nevertheless, she cycled to work.”\n\nAlbeit is a formal word that introduces a short concession, usually an adjective, an adverb or a prepositional phrase: “a useful, albeit expensive, tool”, “He agreed, albeit reluctantly.” It is not normally followed by a full clause; use although for that.\n\nThree fixed expressions are often confused. On the other hand presents a second side of the same question, often after on the one hand. In contrast compares two different things. On the contrary rejects what has just been said or suggested and gives the opposite as the truth: “The task was not dull. On the contrary, I enjoyed every minute.” It usually follows a negative statement or a question that the speaker wants to deny.\n\nInstead means that one thing takes the place of another. Even so is a less formal nevertheless.",
+    "contrast_text": "“Summers are hot; in contrast, winters are freezing” compares two seasons. “Summers are hot; on the other hand, the evenings are pleasant” shows two sides of one season. “Summers are not mild. On the contrary, they are fierce” denies an idea and replaces it.",
+    "common_error_pattern": "Russian наоборот and Uzbek aksincha cover both on the contrary and in contrast, so learners write “My sister is tidy. On the contrary, I am messy.” Say in contrast or whereas. Another transfer mistake is a comma before nevertheless between two clauses.",
+    "tags": [
+      "c1",
+      "contrast",
+      "linkers",
+      "formal-style"
+    ],
+    "examples": [
+      {
+        "bad": "My brother is shy. On the contrary, I talk to everyone.",
+        "good": "My brother is shy. In contrast, I talk to everyone."
+      },
+      {
+        "bad": "Whereas the hotel was full. We found a room nearby.",
+        "good": "Although the hotel was full, we found a room nearby."
+      },
+      {
+        "bad": "He accepted the offer, albeit he was not happy.",
+        "good": "He accepted the offer, albeit unhappily."
+      },
+      {
+        "bad": "The film is not long. In contrast, it ends too soon.",
+        "good": "The film is not long. On the contrary, it ends too soon."
+      }
+    ],
+    "slug": "c1-whereas-albeit-on-the-contrary",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 500,
+    "focus_area": "contrast-linkers-advanced"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Two regions",
+      "instructions": "Choose “whereas” or “nevertheless”. Look at the punctuation.",
+      "prompt_text": "The coast gets rain all year, ___ the interior is dry from May to October.",
+      "accepted_answers": [
+        "whereas"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In spite of this",
+      "instructions": "Choose “whereas” or “nevertheless”. Look at the punctuation.",
+      "prompt_text": "Two of the players were injured; ___, the team decided to finish the match.",
+      "accepted_answers": [
+        "nevertheless"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The opposite is true",
+      "instructions": "Choose “on the contrary” or “in contrast”.",
+      "prompt_text": "I was not bored by the lecture. ___, I filled ten pages with notes.",
+      "accepted_answers": [
+        "on the contrary"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Two sisters",
+      "instructions": "Choose “on the contrary” or “in contrast”.",
+      "prompt_text": "Mohira plans every hour of a trip. ___, her sister buys a ticket and hopes for the best.",
+      "accepted_answers": [
+        "in contrast"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A small concession",
+      "instructions": "Complete the sentence with one formal word of six letters, beginning with “a”, that introduces a short concession.",
+      "prompt_text": "The new catalogue is a helpful, ___ incomplete, guide to the collection.",
+      "accepted_answers": [
+        "albeit"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "The wrong opposite",
+      "instructions": "The linker rejects an idea, but the writer only wants to compare two cities. Replace it with “In contrast”.",
+      "prompt_text": "Fergana is green and shady. On the contrary, Nukus stands at the edge of a desert.",
+      "accepted_answers": [
+        "Fergana is green and shady. In contrast, Nukus stands at the edge of a desert."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Albeit before a clause",
+      "instructions": "“Albeit” cannot stand before this clause. Replace it with “although” and keep the other words.",
+      "prompt_text": "The plan is workable, albeit it needs a larger budget.",
+      "accepted_answers": [
+        "The plan is workable, although it needs a larger budget."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Concede in one word",
+      "instructions": "Rewrite the sentence with “albeit” in place of “but he did it”. Leave out nothing else.",
+      "prompt_text": "The mechanic lowered the price, but he did it slowly.",
+      "accepted_answers": [
+        "The mechanic lowered the price, albeit slowly."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Set side by side",
+      "instructions": "Join the two sentences with “whereas”. Put it between them and keep the order.",
+      "prompt_text": "Paper maps never lose their signal. Phones often fail in the mountains.",
+      "accepted_answers": [
+        "Paper maps never lose their signal, whereas phones often fail in the mountains."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Reject the idea",
+      "instructions": "Rewrite the reply as two sentences. In the first, deny the idea beginning with “The flat isn’t”. Begin the second with “On the contrary,” and use “it” and “tiny”.",
+      "prompt_text": "“Is the flat big?” The answer is no: tiny is the right word.",
+      "accepted_answers": [
+        "The flat isn’t big. On the contrary, it is tiny.",
+        "The flat isn’t big. On the contrary, it’s tiny.",
+        "The flat is not big. On the contrary, it is tiny.",
+        "The flat is not big. On the contrary, it’s tiny."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Agreement without enthusiasm",
+      "instructions": "Make one sentence from all the tiles. Begin with “The residents”.",
+      "prompt_text": "with / the new timetable, / albeit / The residents / some doubts / accepted",
+      "accepted_answers": [
+        "The residents accepted the new timetable, albeit with some doubts."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A comparison of two schools",
+      "instructions": "Rewrite the whole passage. Fill each pair of brackets with “whereas”, “nevertheless” or “on the contrary”, using each once and changing nothing else.",
+      "prompt_text": "The village school has forty pupils, (…) the town school has nine hundred. This does not mean that small schools are lonely; (…), every child there knows all the others. The building is old and cold; (…), parents drive for miles to bring their children.",
+      "accepted_answers": [
+        "The village school has forty pupils, whereas the town school has nine hundred. This does not mean that small schools are lonely; on the contrary, every child there knows all the others. The building is old and cold; nevertheless, parents drive for miles to bring their children.",
+        "The village school has forty pupils, whereas the town school has nine hundred. This doesn’t mean that small schools are lonely; on the contrary, every child there knows all the others. The building is old and cold; nevertheless, parents drive for miles to bring their children."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A product test",
+      "instructions": "The words in brackets are misused. Rewrite the whole passage, replacing each with “although”, “even so” or “in contrast” and using each once.",
+      "prompt_text": "The red kettle boils in two minutes. (On the contrary), the blue one needs six. (Nevertheless) the blue one is slow, it hardly makes a sound. It costs twice as much; (whereas), we would buy it.",
+      "accepted_answers": [
+        "The red kettle boils in two minutes. In contrast, the blue one needs six. Although the blue one is slow, it hardly makes a sound. It costs twice as much; even so, we would buy it.",
+        "The red kettle boils in two minutes. In contrast, the blue one needs six. Although the blue one is slow, it hardly makes a sound. It costs twice as much; even so, we’d buy it."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.contrast-linkers-advanced"
+    }
+  ]
+}

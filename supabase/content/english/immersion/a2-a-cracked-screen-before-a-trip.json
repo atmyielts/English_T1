@@ -1,0 +1,244 @@
+{
+  "item": {
+    "slug": "a2-a-cracked-screen-before-a-trip",
+    "title": "A cracked screen before a trip",
+    "level": "A2",
+    "mission_type": "service",
+    "context_text": "On Thursday morning you dropped your phone, and now the screen is cracked. On Sunday you are flying to see your sister, so you need the phone by Saturday. There is a repair shop near the station.",
+    "objective_text": "Choose the right repair, answer the shop’s question and check the phone before you leave.",
+    "target_vocabulary": [
+      "cracked",
+      "repair",
+      "battery",
+      "guarantee",
+      "password",
+      "collect",
+      "original"
+    ],
+    "cultural_note": "Check a repaired phone at the counter, before you pay. Make a call, take a photo and turn up the sound. It takes a minute, and problems are easier to solve while you are still in the shop.",
+    "success_conditions": [
+      "Choose a repair that will be ready in time",
+      "Decide about the battery",
+      "Say when you will collect the phone",
+      "Explain a new problem at the counter"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the price list",
+      "instructions": "It’s Thursday, and you need the phone on Saturday. Which repair is possible, and what does it cost?",
+      "estimated_minutes": 3,
+      "prompt_text": "QUICKFIX PHONES, Station Passage\nOpen Monday to Saturday, 10 to 6\n\nNew screen, standard: 35 euros, ready in two days\nNew screen, original: 60 euros, ready in five days\nNew battery: 25 euros, ready the same day\n\nWe look at your phone for free. If you decide not to repair it, you pay nothing.\n\nBefore you come, save your photos and files somewhere else. We don’t need your password to change a screen, so please don’t write it down for us.\n\nGuarantee: three months on every repair. It does not cover water damage.",
+      "questions": [
+        {
+          "prompt": "You bring the phone in on Thursday and need it on Saturday. Which screen can you have?",
+          "options": [
+            "The original screen",
+            "The standard screen",
+            "Either of the two screens"
+          ],
+          "answer_index": 1,
+          "explanation": "The standard screen takes two days. The original takes five."
+        },
+        {
+          "prompt": "What does the shop ask you to do at home?",
+          "options": [
+            "Save your photos and files",
+            "Write down your password",
+            "Take out the battery"
+          ],
+          "answer_index": 0,
+          "explanation": "“Before you come, save your photos and files somewhere else.”"
+        },
+        {
+          "prompt": "The shop looks at your phone, and you say no to the repair. How much do you pay?",
+          "options": [
+            "35 euros",
+            "25 euros",
+            "Nothing"
+          ],
+          "answer_index": 2,
+          "explanation": "“We look at your phone for free. If you decide not to repair it, you pay nothing.”"
+        },
+        {
+          "prompt": "When does the guarantee not help you?",
+          "options": [
+            "If the new screen stops working",
+            "If the phone falls into water",
+            "If you come back after a month"
+          ],
+          "answer_index": 1,
+          "explanation": "The guarantee lasts three months, but “it does not cover water damage”."
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read the message from the shop",
+      "instructions": "It is Friday, and your phone is at the shop. You read this message on your laptop. What does the shop want to know?",
+      "estimated_minutes": 2,
+      "prompt_text": "Hello, this is Karim from QuickFix. Your new screen is on, and it looks good.\n\nWhen I opened the phone, I saw that the battery is old and has become thicker. That isn’t safe, so I think you should change it. I have one here. I can do it this afternoon, and you can still have the phone tomorrow.\n\nPlease tell me before four o’clock today. After four I start on another phone.\n\nKarim",
+      "questions": [
+        {
+          "prompt": "Why does Karim want to change the battery?",
+          "options": [
+            "The old one isn’t safe",
+            "The new screen needs a bigger one",
+            "The shop has too many of them"
+          ],
+          "answer_index": 0,
+          "explanation": "The battery is old and has become thicker. “That isn’t safe.”"
+        },
+        {
+          "prompt": "You say yes. How much will you pay for the standard screen and the battery together?",
+          "options": [
+            "25 euros",
+            "35 euros",
+            "60 euros"
+          ],
+          "answer_index": 2,
+          "explanation": "The standard screen is 35 euros and the battery is 25 euros. 35 + 25 = 60."
+        },
+        {
+          "prompt": "Karim must know your answer by four. Why?",
+          "options": [
+            "The shop closes at four on Fridays",
+            "The battery comes at four",
+            "He has other work after that"
+          ],
+          "answer_index": 2,
+          "explanation": "“After four I start on another phone.”"
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Answer Karim",
+      "instructions": "Decide about the battery. Say when you will come for the phone (the shop is open from 10 to 6). Ask one question about the price, the guarantee or how you can pay.",
+      "prompt_text": "Karim: So, shall I change it? And when are you coming?",
+      "estimated_minutes": 4,
+      "min_words": 22,
+      "goal": "Karim knows what to do with the battery and when the customer will come, and has one question to answer.",
+      "model_answer": "Hi Karim. Yes, please change the battery. I want the phone to be safe. I’ll come tomorrow at about eleven. Is it 60 euros for everything, and can I pay by card?",
+      "points": [
+        {
+          "label": "Decide about the battery",
+          "any": [
+            "yes",
+            "no",
+            "please change",
+            "please do",
+            "go ahead",
+            "ok",
+            "okay",
+            "change the battery",
+            "new battery",
+            "the old battery",
+            "don't change",
+            "do it",
+            "not now",
+            "do not change"
+          ]
+        },
+        {
+          "label": "Say when you will come",
+          "any": [
+            "tomorrow",
+            "saturday",
+            "morning",
+            "afternoon",
+            "ten",
+            "10",
+            "10pm",
+            "10am",
+            "22 00",
+            "eleven",
+            "11",
+            "11pm",
+            "11am",
+            "23 00",
+            "before six",
+            "before 6",
+            "after work",
+            "after lunch"
+          ]
+        },
+        {
+          "label": "Ask about the money or the guarantee",
+          "any": [
+            "how much",
+            "price",
+            "cost*",
+            "pay",
+            "total",
+            "guarantee",
+            "card",
+            "cash",
+            "euros",
+            "60",
+            "sixty",
+            "expensive"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Check the phone at the counter",
+      "instructions": "It is Saturday. The screen is fine, but when you make a call, you can’t hear anything. The sound was fine before the repair. Explain the problem and say why you need the phone today.",
+      "prompt_text": "Karim: Here you are! Is everything all right?",
+      "estimated_minutes": 2,
+      "min_words": 18,
+      "goal": "Karim understands the new problem, that it was not there before, and why it is urgent.",
+      "model_answer": "The screen looks great, thanks. But I can’t hear anything when I call someone. The sound was OK before the repair. Could you look at it now, please? I’m flying tomorrow.",
+      "points": [
+        {
+          "label": "Explain the problem",
+          "any": [
+            "hear",
+            "sound",
+            "speaker",
+            "quiet",
+            "call",
+            "calls",
+            "voice",
+            "noise",
+            "music"
+          ]
+        },
+        {
+          "label": "Say that it was fine before",
+          "any": [
+            "before",
+            "worked",
+            "was fine",
+            "was ok",
+            "was okay",
+            "was good",
+            "last week",
+            "on thursday",
+            "on wednesday",
+            "never had"
+          ]
+        },
+        {
+          "label": "Say why you need it today",
+          "any": [
+            "tomorrow",
+            "sunday",
+            "fly",
+            "flying",
+            "flight",
+            "trip",
+            "sister",
+            "plane",
+            "airport",
+            "travel*",
+            "today"
+          ]
+        }
+      ]
+    }
+  ]
+}

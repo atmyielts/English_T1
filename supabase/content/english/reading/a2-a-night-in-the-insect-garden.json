@@ -63,9 +63,9 @@
         "skill": "reading.vocabulary",
         "prompt": "What does “cross out” mean here?",
         "options": [
-          "Draw a second map",
+          "Draw the same thing a second time",
           "Mark a drawing so it will no longer count",
-          "Move a picture to the other side",
+          "Copy a drawing onto the other side of the paper",
           "Write on the back of the paper"
         ],
         "answer_index": 1,
@@ -91,7 +91,7 @@
         "id": "q7",
         "type": "tfng",
         "skill": "reading.detail",
-        "prompt": "The passage says what kind of insect was on the leaf.",
+        "prompt": "The insect on the leaf was a beetle.",
         "answer": "not_given",
         "explanation": "The passage calls it “a little insect”, without naming its kind."
       },

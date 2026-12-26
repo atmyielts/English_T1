@@ -18,8 +18,8 @@
         "options": [
           "Phones should be banned completely in schools.",
           "Students should use phones whenever they want.",
-          "Phones should be allowed only when teachers decide they help a task.",
-          "Parents should decide about phones, not teachers."
+          "Phones should be used only for tasks teachers choose.",
+          "Parents, not teachers, should decide when phones are used."
         ],
         "answer_index": 2,
         "explanation": "\"Teachers would decide when they can be used for a specific task. This way, the phone becomes a tool, not a distraction.\""
@@ -30,7 +30,7 @@
         "prompt": "According to the writer, what happens when a phone is on the desk?",
         "options": [
           "Many students check it every few minutes.",
-          "Students forget about it.",
+          "Students forget about it if it is silent.",
           "Teachers take it away.",
           "Students get better marks."
         ],

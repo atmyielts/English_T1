@@ -1,152 +1,247 @@
 {
   "item": {
     "slug": "b2-keep-an-outdoor-workshop-open-during-a-path-closure",
-    "title": "Keep an outdoor workshop open during a path closure",
+    "title": "Two cranes and a painting class",
     "level": "B2",
     "mission_type": "travel",
-    "context_text": "You coordinate a nature-sketching workshop. A bridge closure creates a longer route, and some participants have limited walking time.",
-    "objective_text": "Communicate a viable detour and offer a fallback without blaming participants for access needs.",
+    "context_text": "You work for a nature park, and you’re responsible for its courses. On Saturday twelve people are coming for “Painting at the Lake” with the artist Ida Sommer. Yesterday two cranes began to build a nest beside the path to the lake, and the ranger closed it at once. There’s no other public way to the water.",
+    "objective_text": "Tell customers that they won’t get what they booked, and refuse a favour to somebody who believes that he’s an exception.",
     "target_vocabulary": [
-      "detour",
-      "crossing",
-      "checkpoint",
-      "access",
-      "contingency"
+      "ranger",
+      "nest",
+      "to breed",
+      "meadow",
+      "refund",
+      "to make an exception",
+      "to mislead"
     ],
     "success_conditions": [
-      "Communicate a viable detour and offer a fallback without blaming participants for access needs.",
-      "Confirm the opening extension",
-      "Keep the start clear",
-      "Give the place to join",
-      "Flag the stepped route"
-    ]
+      "Understand why the closure can’t be discussed",
+      "Tell the participants clearly what is different",
+      "Let them choose between coming and getting their money back",
+      "Say no to Mr Holm and offer him something"
+    ],
+    "cultural_note": "If something can’t take place as promised, put that in your first two sentences. Readers forgive bad news quite easily. What they don’t forgive is finding it in the last line, under the nice photos."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the site bulletin",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Bridge lane is closed. The river detour adds twenty minutes and has uneven steps. The garden gate connects to the workshop on a flat path, but that gate is staffed only from 9:45 to 10:10. The workshop begins at 10:00.",
-      "estimated_minutes": 4,
-      "questions": [
-        {
-          "prompt": "Which onward route has steps?",
-          "options": [
-            "The path from the garden gate",
-            "The river detour",
-            "Both routes"
-          ],
-          "answer_index": 1,
-          "explanation": "The bulletin identifies uneven steps only on the river detour."
-        },
-        {
-          "prompt": "What can make the flatter path unavailable?",
-          "options": [
-            "Booking a seat at ten",
-            "Arrival after the garden gate staffing window",
-            "Walking from the main road"
-          ],
-          "answer_index": 1,
-          "explanation": "The gate is staffed only until 10:10."
-        }
-      ]
-    },
-    {
-      "kind": "listen",
-      "title": "Hear the tutor’s suggestion",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "We can start with a fifteen-minute indoor demonstration and keep a helper at the garden gate until ten twenty if the site manager agrees. Late arrivals could join at the sketch boards. We should tell everyone that the extension is still a proposal.",
-      "estimated_minutes": 4,
-      "questions": [
-        {
-          "prompt": "What part of the extension is unresolved?",
-          "options": [
-            "Whether the sketch boards exist",
-            "Whether the site manager will approve it",
-            "Whether the workshop starts at ten"
-          ],
-          "answer_index": 1,
-          "explanation": "The tutor proposes a later gate time conditional on approval."
-        },
-        {
-          "prompt": "Where could late arrivals join?",
-          "options": [
-            "At the closed bridge lane",
-            "At the sketch boards",
-            "On the uneven steps"
-          ],
-          "answer_index": 1,
-          "explanation": "They can miss the demonstration and join at the boards."
-        }
-      ]
-    },
-    {
-      "kind": "speak",
-      "title": "Brief a helper on the confirmed plan",
-      "prompt_text": "The helper wants to tell visitors the gate will run until 10:20.",
-      "instructions": "Give the presently confirmed window, distinguish the proposal and describe what visitors can do if they might miss it.",
-      "goal": "Give an actionable response to what you just learned.",
+      "title": "Read what has come in since yesterday",
+      "instructions": "Everybody is trying to help you, but not every suggestion is a good one. Look for the one that would get you into trouble later.",
       "estimated_minutes": 5,
-      "min_words": 30,
-      "model_answer": "The only confirmed time is a staffed garden gate until ten ten. We have asked for ten twenty but the site manager has not agreed yet. Please ask people to contact us if they may be late.",
-      "points": [
+      "prompt_text": "RANGER’S NOTICE\nThe lake path is closed until the end of June. Cranes give up their nest if people come closer than about 300 metres, and they may not try again this year. No exceptions, not even for staff.\n\nIDA SOMMER, ARTIST\nI’m sad, but the birds were there first. I’d be happy to teach in the old orchard. The light under the trees is lovely in the afternoon, and there’s plenty to paint. But please write to people honestly. I won’t stand under an apple tree and pretend that it’s a lake.\n\nBEN, YOUR COLLEAGUE\nCan’t we just say “near the lake”? The orchard is only 900 metres away, so it’s true, sort of. If we write “no lake”, half of them will want their money back. That’s six people, and 540 euros! And once they’re here, they’ll love it.\n\nFRONT DESK\nTwo of the twelve called this morning. One of them is travelling for three hours because of the lake. The other one only wants to learn how to paint light and doesn’t mind where.\n\nMR HOLM, PARTICIPANT\nI heard about the birds. I’ve been painting that lake every May for twenty years, and this time it’s important: my wife and I met there, and the picture is for our anniversary in June. I know a way behind the boathouse. I’m seventy, I’m quiet, and I’d be alone. Nobody would ever know. You could just forget to lock the little gate.",
+      "questions": [
         {
-          "label": "Give confirmed gate cutoff",
-          "any": [
-            "ten ten",
-            "10:10"
-          ]
+          "prompt": "Why did the ranger close the whole path at once?",
+          "options": [
+            "Visitors had already damaged the nest",
+            "The path had become dangerous for people",
+            "The birds might leave for the rest of the year"
+          ],
+          "answer_index": 2,
+          "explanation": "Cranes give up their nest if people come too close, “and they may not try again this year”."
         },
         {
-          "label": "Recognise the extension is unconfirmed",
-          "any": [
-            "has not agreed yet",
-            "not yet confirmed"
-          ]
+          "prompt": "What’s wrong with Ben’s suggestion?",
+          "options": [
+            "The orchard is much further away than he says",
+            "People would expect to paint the lake",
+            "Ida Sommer doesn’t want to teach in the orchard"
+          ],
+          "answer_index": 1,
+          "explanation": "“Near the lake” is literally true, but it would mislead the participants. Ida refuses to pretend."
         },
         {
-          "label": "Invite contact",
-          "any": [
-            "contact us",
-            "get in touch"
-          ]
+          "prompt": "Twelve people have paid. What does the course cost per person?",
+          "options": [
+            "45 euros",
+            "54 euros",
+            "90 euros"
+          ],
+          "answer_index": 2,
+          "explanation": "Ben says that if six people want their money back, that’s 540 euros. 540 divided by six is 90."
+        },
+        {
+          "prompt": "Which of Mr Holm’s arguments misses the point?",
+          "options": [
+            "He met his wife at the lake",
+            "He needs the picture in June",
+            "He would be quiet and alone"
+          ],
+          "answer_index": 2,
+          "explanation": "The birds are disturbed by any person who comes closer than 300 metres, even a quiet one, and there are no exceptions."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send a final message after approval",
-      "prompt_text": "The manager approves staffing until 10:20. The start time remains the same.",
-      "instructions": "Give both timing facts, explain the late handover, and avoid recommending the stepped detour to someone who needs a flat route.",
-      "goal": "Communicate a viable detour and offer a fallback without blaming participants for access needs.",
-      "estimated_minutes": 13,
-      "min_words": 55,
-      "model_answer": "Use the garden gate for a flat path to the workshop. It will be staffed until ten twenty. We start the indoor demonstration at ten, and late arrivals can join the group at the sketch boards afterwards. The bridge lane remains closed and the river detour has uneven steps. Contact us if neither route works for you.",
+      "title": "Write to the twelve participants",
+      "instructions": "Say in the first lines what has changed and why. Describe the orchard so that people know what they’ll get, but don’t oversell it. Then tell them what they can choose, and by when you need to know.",
+      "prompt_text": "Participant: I’m packing my paints for the lake! Is there anything I should know before Saturday?",
+      "estimated_minutes": 8,
+      "min_words": 65,
+      "goal": "Everybody who comes on Saturday knows that there will be no lake, and nobody feels tricked.",
+      "model_answer": "Dear painters, on Saturday we won’t be able to go to the lake. Two cranes are building a nest next to the path, and it’s closed until the end of June. Ida Sommer will teach in the old orchard instead. You won’t see any water there, but there are old trees and beautiful light in the afternoon. If you booked because of the lake, you’ll get all your money back, of course. Please let us know by Thursday evening whether you’re coming.",
       "points": [
         {
-          "label": "Confirm the opening extension",
+          "label": "Say that there will be no lake, and why",
           "any": [
-            "until ten twenty",
-            "until 10:20"
+            "crane*",
+            "bird*",
+            "nest*",
+            "closed",
+            "breed*",
+            "can’t go",
+            "cannot go",
+            "won’t be able",
+            "not be able",
+            "no lake",
+            "not at the",
+            "can not go"
           ]
         },
         {
-          "label": "Keep the start clear",
+          "label": "Say where the class will be",
           "any": [
-            "at ten",
-            "at 10:00"
+            "orchard",
+            "apple tree*",
+            "under the trees",
+            "trees",
+            "meadow"
           ]
         },
         {
-          "label": "Give the place to join",
+          "label": "Give people a choice",
           "any": [
-            "sketch boards"
+            "money back",
+            "refund*",
+            "cancel*",
+            "another date",
+            "july",
+            "if you’d rather",
+            "if you don’t want",
+            "choose",
+            "pay back",
+            "your money",
+            "the money",
+            "get your",
+            "you can get",
+            "like to do",
+            "you’d like",
+            "prefer*",
+            "or you can",
+            "you can still",
+            "you can also",
+            "up to you",
+            "your choice",
+            "decide*",
+            "option*",
+            "90",
+            "either",
+            "would rather",
+            "if you do not want",
+            "you would like"
           ]
         },
         {
-          "label": "Flag the stepped route",
+          "label": "Say by when you need an answer",
           "any": [
-            "uneven steps"
+            "by",
+            "until",
+            "before",
+            "thursday",
+            "friday",
+            "tomorrow",
+            "tonight",
+            "as soon as",
+            "let us know",
+            "let me know",
+            "tell us",
+            "write to us",
+            "please reply",
+            "please answer",
+            "let’s know"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Say no to Mr Holm",
+      "instructions": "Mr Holm is standing at your desk. His reason touches you, but the answer is still no. Say it clearly, tell him why being quiet isn’t enough, and offer him something that could save the present for his wife.",
+      "prompt_text": "Mr Holm: So, about the little gate. You’ll forget to lock it, won’t you? It’s for my wife.",
+      "estimated_minutes": 3,
+      "min_words": 42,
+      "goal": "Mr Holm knows that the gate stays shut, and he leaves with an idea for the present.",
+      "model_answer": "I’m sorry, Mr Holm, but the gate will be locked. It’s a beautiful reason, and I believe that you’d be quiet. But the birds don’t only hear us, they see us, and if they leave, there’ll be no young ones this year. May I suggest something? You’ve painted the lake for twenty years. Bring your old sketches to the orchard, and Ida will help you to make a new picture from them. And in July you can take your wife there.",
+      "points": [
+        {
+          "label": "Say no clearly",
+          "any": [
+            "can’t",
+            "cannot",
+            "won’t",
+            "no",
+            "locked",
+            "lock it",
+            "not possible",
+            "i’m sorry",
+            "i am sorry",
+            "i’m afraid",
+            "not allowed",
+            "closed",
+            "can not",
+            "will not",
+            "i am afraid"
+          ]
+        },
+        {
+          "label": "Say why being quiet is not enough",
+          "any": [
+            "see you",
+            "see us",
+            "see people",
+            "300",
+            "three hundred",
+            "too close",
+            "leave",
+            "give up",
+            "nest",
+            "disturb*",
+            "young",
+            "eggs",
+            "birds",
+            "cranes",
+            "this year",
+            "chicks",
+            "every person"
+          ]
+        },
+        {
+          "label": "Offer him something",
+          "any": [
+            "sketch*",
+            "photo*",
+            "old pictures",
+            "orchard",
+            "ida*",
+            "july",
+            "from memory",
+            "end of june",
+            "other side",
+            "instead",
+            "you could",
+            "why don’t you",
+            "what about",
+            "how about",
+            "suggest",
+            "idea",
+            "bring",
+            "show you",
+            "help you",
+            "with your wife",
+            "telescope",
+            "why do not you"
           ]
         }
       ]

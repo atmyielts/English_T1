@@ -68,10 +68,10 @@
         "skill": "reading.vocabulary",
         "prompt": "\"If your home Wi-Fi is unreliable…\" Unreliable means…",
         "options": [
-          "very fast",
+          "it is very fast",
           "you cannot be sure it will work well",
-          "too expensive",
-          "new and modern"
+          "you have to pay a lot for it every month",
+          "it was only put in a short time ago"
         ],
         "answer_index": 1,
         "explanation": "The writer suggests finding \"a better connection\", so unreliable Wi-Fi is Wi-Fi that may not work well."

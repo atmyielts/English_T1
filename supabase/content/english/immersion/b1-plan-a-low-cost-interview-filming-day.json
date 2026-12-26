@@ -1,146 +1,299 @@
 {
   "item": {
     "slug": "b1-plan-a-low-cost-interview-filming-day",
-    "title": "Plan a low-cost interview filming day",
+    "title": "When the red light goes on",
     "level": "B1",
     "mission_type": "workplace",
-    "context_text": "Your student group has one afternoon to film two interviews for a class project. One speaker needs an earlier time.",
-    "objective_text": "Propose a room and schedule that satisfy both the venue rules and the speakers.",
+    "context_text": "You and two classmates, Laylo and Timur, are making a five-minute film about people who work at night. You have no money, only a borrowed camera. Mr Aripov has baked bread for forty years. When you visited him last week, you could have listened to him for hours. This afternoon you invited him to your classroom and switched the camera on.",
+    "objective_text": "Find out why the interview went wrong, give a shy man his courage back and defend your new plan.",
     "target_vocabulary": [
-      "background",
-      "permission",
-      "outlet",
-      "schedule",
-      "lighting"
+      "baker",
+      "loaf",
+      "oven",
+      "tape",
+      "nephew",
+      "to spoil",
+      "to be ready in time"
     ],
     "success_conditions": [
-      "Propose a room and schedule that satisfy both the venue rules and the speakers.",
-      "Confirm first booking",
-      "Confirm second booking",
-      "Avoid corridor cables"
-    ]
+      "Compare two conversations with the same man",
+      "Weigh up the ideas of your group",
+      "Encourage Mr Aripov and ask him for a second chance",
+      "Explain your plan to your teacher"
+    ],
+    "cultural_note": "If somebody is nervous in front of a camera, “Just relax!” rarely helps. Most people talk more easily when their hands have something to do and when nobody is sitting opposite them."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the facilities notes",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Room A has power and good light, and is free 1–3. It has no carpet. Room B is quiet and free 2–5 but has no power sockets. A separate form is required to place cables across a corridor.",
+      "title": "Read the interview and your old notes",
+      "instructions": "It’s the same man and there are just seven days between the two conversations. What’s different?",
       "estimated_minutes": 4,
+      "prompt_text": "TODAY, IN THE CLASSROOM\nYou: Mr Aripov, what do you like about working at night?\nMr Aripov: It’s good.\nYou: Can you tell us about your first night in the bakery?\nMr Aripov: Yes. It was … I was young.\nYou: And what happened?\nMr Aripov: Nothing. I made bread. (He looks at the red light on the camera.) Is that thing still on?\n\nYOUR NOTES FROM LAST WEEK, IN THE BAKERY\nHe talked for an hour and never stopped working.\nHis first night: he was sixteen, and he forgot the salt. Three hundred loaves! His boss made him eat one every day for a week. “I’ve never forgotten it again.”\nHe knows his customers before he sees them. The nurse walks fast. The taxi driver always drops his keys at the door.\nAt four in the morning the whole street smells of bread. “For one hour I’m the only person who knows that it’s going to be a good day.”",
       "questions": [
         {
-          "prompt": "Which room is available at one?",
+          "prompt": "What probably helped Mr Aripov to talk last week?",
           "options": [
-            "Room B",
-            "Both",
-            "Room A"
+            "He had prepared his answers at home",
+            "He was busy with his work",
+            "He was asked much easier questions"
           ],
-          "answer_index": 2,
-          "explanation": "Only Room A is free before two."
+          "answer_index": 1,
+          "explanation": "In the bakery he “never stopped working”. In the classroom he only sat there and looked at the red light."
         },
         {
-          "prompt": "What needs separate permission?",
+          "prompt": "What did his boss do after the mistake with the salt?",
           "options": [
-            "Using power inside Room A",
-            "Recording in a quiet room",
-            "Putting a cable across a corridor"
+            "He made him eat the bread",
+            "He sent him home for a week",
+            "He made him pay for the loaves"
+          ],
+          "answer_index": 0,
+          "explanation": "“His boss made him eat one every day for a week.”"
+        },
+        {
+          "prompt": "How does he know who is coming into the shop?",
+          "options": [
+            "Everybody comes at the same time",
+            "They call him before they come",
+            "He can hear it"
           ],
           "answer_index": 2,
-          "explanation": "The cable rule applies specifically to the corridor."
+          "explanation": "The nurse walks fast, and the taxi driver drops his keys. He knows them “before he sees them”."
         }
       ]
     },
     {
-      "kind": "listen",
-      "title": "Hear the producer’s update",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "Our first speaker can only do one thirty. The second can do three fifteen. The camera battery will last past both interviews if we charge it at lunch. We can use a small rug to reduce sound from the floor in Room A.",
+      "kind": "read",
+      "title": "Read the group chat",
+      "instructions": "Mr Aripov has gone home, and your group is discussing what to do. Which idea is easy, and which one is good?",
       "estimated_minutes": 4,
+      "prompt_text": "LAYLO: We’ve got forty minutes of film, and I can use about nine seconds.\nTIMUR: Let’s take his nephew. Sardor works in the shop during the day, and he talks like somebody on TV. He could come here tomorrow at three. OK, he’s never worked at night. But who’d know?\nLAYLO: We’d know.\nTIMUR: The film has to be ready on Friday, and today is Tuesday!\nLAYLO: Then let’s film in the bakery tonight. I don’t need lamps, the light from the oven is enough. And I’ll put black tape over the red light, so he can’t see it.\nTIMUR: At four in the morning? My parents will never say yes.\nLAYLO: My father can take the two of us. He drives a taxi at night, and he buys his bread there anyway.\nLAYLO: But somebody has to call Mr Aripov first. He looked so sad when he left.",
       "questions": [
         {
-          "prompt": "How can the crew avoid a power issue in Room B?",
+          "prompt": "What’s wrong with the idea of filming Sardor?",
           "options": [
-            "Charge the camera at lunch",
-            "Use a cable across the corridor automatically",
-            "Move the first speaker to three"
+            "He has no time before Friday",
+            "He doesn’t know the work at night",
+            "He is even more nervous than his uncle"
           ],
-          "answer_index": 0,
-          "explanation": "The battery will last if the crew charges in advance."
+          "answer_index": 1,
+          "explanation": "The film is about people who work at night, and Sardor has “never worked at night”."
         },
         {
-          "prompt": "What helps with sound in Room A?",
+          "prompt": "Why does Laylo want to use black tape?",
           "options": [
-            "A small rug",
-            "An extra power socket",
-            "Filming after three"
+            "Mr Aripov shouldn’t think about the camera",
+            "The camera is old and has to be repaired",
+            "The light from the oven is too strong"
           ],
           "answer_index": 0,
-          "explanation": "The producer suggests a rug to reduce floor sound."
+          "explanation": "He kept looking at the red light. With the tape he can’t see it."
+        },
+        {
+          "prompt": "What’s Timur most worried about?",
+          "options": [
+            "The money for the lamps",
+            "What Mr Aripov thinks of them",
+            "The time that they have left"
+          ],
+          "answer_index": 2,
+          "explanation": "“The film has to be ready on Friday, and today is Tuesday!”"
+        },
+        {
+          "prompt": "Look at your notes again. Who could Laylo’s father be?",
+          "options": [
+            "Mr Aripov’s old boss",
+            "The man who drops his keys",
+            "The uncle of the nurse"
+          ],
+          "answer_index": 1,
+          "explanation": "He’s a taxi driver who buys his bread there at night, and in your notes the taxi driver always drops his keys."
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Explain the order to the crew",
-      "prompt_text": "Two crew members wanted to use the quiet room for both speakers.",
-      "instructions": "Say where the first session has to happen. Propose a sound fix and explain the charging plan.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 5,
-      "min_words": 25,
-      "model_answer": "We need Room A at one thirty because Room B isn't free yet. Put the small rug under the speaker’s chair. Please charge the camera at lunch.",
+      "title": "Call Mr Aripov",
+      "instructions": "Make him feel better. Tell him which of his stories you still remember. Then ask if you can come to the bakery tonight, and say what will be different this time.",
+      "prompt_text": "Mr Aripov: Ah, it’s you. I’m sorry, I’ve spoiled your film. Ask my nephew. He always knows what to say.",
+      "estimated_minutes": 3,
+      "min_words": 30,
+      "goal": "Mr Aripov believes that you want him and nobody else, and he isn’t afraid of the second try.",
+      "model_answer": "You haven’t spoiled anything, Mr Aripov. It was our mistake to put you on a chair in a classroom. I keep thinking about the three hundred loaves without salt! Could we visit you in the bakery tonight? You just work, as always, and you won’t even see the camera.",
       "points": [
         {
-          "label": "Name the early room and time",
+          "label": "Make him feel better",
           "any": [
-            "Room A at one thirty",
-            "Room A at 1:30"
+            "haven’t spoiled",
+            "didn’t spoil",
+            "not spoiled",
+            "don’t worry",
+            "not your fault",
+            "our fault",
+            "our mistake",
+            "my mistake",
+            "my fault",
+            "you didn’t",
+            "no problem",
+            "nothing",
+            "we want you",
+            "only you",
+            "wonderful",
+            "don’t say",
+            "not true",
+            "please don’t",
+            "nobody else",
+            "not at all",
+            "it’s ok",
+            "it’s okay",
+            "never mind",
+            "anything wrong",
+            "wrong place",
+            "did well",
+            "did not spoil",
+            "do not worry",
+            "you did not",
+            "do not say"
           ]
         },
         {
-          "label": "Suggest the rug",
+          "label": "Mention one of his stories",
           "any": [
-            "small rug",
-            "rug under"
+            "salt",
+            "nurse",
+            "taxi",
+            "keys",
+            "steps",
+            "boss",
+            "smell*",
+            "first night",
+            "loaves",
+            "hundred",
+            "sixteen",
+            "street",
+            "good day",
+            "customers",
+            "story",
+            "stories"
           ]
         },
         {
-          "label": "Mention battery preparation",
+          "label": "Ask if you can come",
           "any": [
-            "charge the camera",
-            "charge the battery"
+            "bakery",
+            "tonight",
+            "visit you",
+            "come to you",
+            "came to you",
+            "come over",
+            "came over",
+            "come back",
+            "at four",
+            "this night",
+            "come and"
+          ]
+        },
+        {
+          "label": "Say what will be different",
+          "any": [
+            "tape",
+            "red light",
+            "the light",
+            "your work",
+            "you work",
+            "working",
+            "you just",
+            "no questions",
+            "oven",
+            "your hands",
+            "two of us",
+            "won’t see",
+            "won’t even",
+            "can’t see",
+            "without",
+            "only talk",
+            "camera",
+            "different",
+            "will not see",
+            "will not even",
+            "cannot see",
+            "can not see"
           ]
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send confirmations to both interviewees",
-      "prompt_text": "You can send one schedule to the team with instructions to pass the right line to each speaker.",
-      "instructions": "Name both rooms and times, tell the crew what to move, and say how they can avoid running a corridor cable.",
-      "goal": "Propose a room and schedule that satisfy both the venue rules and the speakers.",
-      "estimated_minutes": 12,
+      "title": "Explain your plan to your teacher",
+      "instructions": "Tell Ms Adler why you don’t want to take the easy way. Describe the plan for tonight: who goes, how you get there and how you’ll film. Then calm her down about Friday.",
+      "prompt_text": "Ms Adler: Timur tells me that you want to film at four in the morning, although there’s an easier way. I’m a little worried. Could you explain that to me?",
+      "estimated_minutes": 4,
       "min_words": 45,
-      "model_answer": "Please confirm Room A at one thirty with the first speaker and Room B at three fifteen with the second. Bring a small rug to Room A. Charge the camera over lunch, then move it and the recorder to Room B after the first interview. We won't need to run a cable across the corridor.",
+      "goal": "Ms Adler can say yes, because she understands your reason and knows that you’ll be safe and ready in time.",
+      "model_answer": "Dear Ms Adler, the easier way is Mr Aripov’s nephew, but he has never worked at night, so it wouldn’t be honest. Mr Aripov can only talk when he’s baking. Laylo and I will go to the bakery tonight. Her father is a taxi driver, and he’ll take us there and stay with us. We only need one hour of film, so we can cut it on Wednesday and Thursday and show it to you on Friday.",
       "points": [
         {
-          "label": "Confirm first booking",
+          "label": "Say why you don’t want the easy way",
           "any": [
-            "Room A at one thirty",
-            "Room A at 1:30"
+            "nephew",
+            "sardor",
+            "never worked",
+            "never baked",
+            "never been",
+            "our film is",
+            "people who work",
+            "about exactly",
+            "honest*",
+            "not true",
+            "wouldn’t be true",
+            "real",
+            "his own",
+            "the truth",
+            "during the day",
+            "doesn’t know",
+            "can’t talk",
+            "only talk*",
+            "nervous",
+            "when he works",
+            "while he",
+            "when he’s",
+            "classroom",
+            "would not be true",
+            "does not know",
+            "cannot talk",
+            "can not talk",
+            "when he is"
           ]
         },
         {
-          "label": "Confirm second booking",
+          "label": "Describe tonight’s plan",
           "any": [
-            "Room B at three fifteen",
-            "Room B at 3:15"
+            "bakery",
+            "laylo*",
+            "father",
+            "taxi",
+            "oven",
+            "tape",
+            "with us",
+            "tonight"
           ]
         },
         {
-          "label": "Avoid corridor cables",
+          "label": "Say how you’ll be ready in time",
           "any": [
-            "won't need to run a cable",
-            "avoid a cable"
+            "friday",
+            "thursday",
+            "wednesday",
+            "in time",
+            "on time",
+            "two days",
+            "three days",
+            "one day",
+            "cut",
+            "edit*",
+            "finish*",
+            "ready"
           ]
         }
       ]

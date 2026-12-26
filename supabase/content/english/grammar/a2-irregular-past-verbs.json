@@ -1,0 +1,198 @@
+{
+  "item": {
+    "slug": "a2-irregular-past-verbs",
+    "title": "Went, bought, forgot: irregular past verbs",
+    "level": "A2",
+    "focus_area": "past-simple-irregular",
+    "explanation_text": "Many of the verbs you use every day do not end in -ed in the past. They have their own past form: go, went; buy, bought; see, saw. The form is the same for every person: I went, she went, they went.\n\nIt helps to learn them in groups. Some do not change: cost, cut, put, hit. Some change one vowel: drink, drank; begin, began; get, got; forget, forgot. Some end in -ought or -aught: buy, bought; bring, brought; think, thought; teach, taught. Some have a short vowel and -t: sleep, slept; leave, left; feel, felt. Some have -ew: know, knew; grow, grew.\n\nUse the past form only in positive sentences and in questions about the subject. After did and didn't, go back to the basic verb: “I didn't go.” “Did you see it?” So “Did you went?” is wrong.\n\nIn Uzbek, every past verb takes the same ending (-di), and Russian uses -л for almost all verbs. English learners from both languages want one rule too, so they say goed or buyed. There is no rule here. Learn the verb and its past form as a pair.",
+    "contrast_text": "“She teaches at my school” is about now. “She taught at my school” is finished. Only the vowel and ending of the verb show the difference.",
+    "common_error_pattern": "Adding -ed to an irregular verb (“goed”, “buyed”) because Uzbek -di and Russian -л work for nearly every verb, or keeping the past form after did (“Did you went?”). Say “I went”, but “Did you go?”",
+    "tags": [
+      "A2",
+      "past simple",
+      "irregular verbs"
+    ],
+    "examples": [
+      {
+        "bad": "I buyed a new phone on Saturday.",
+        "good": "I bought a new phone on Saturday."
+      },
+      {
+        "bad": "She didn't went to the party.",
+        "good": "She didn't go to the party."
+      },
+      {
+        "bad": "He was forget his passport.",
+        "good": "He forgot his passport."
+      },
+      {
+        "bad": "The ticket costed ten dollars.",
+        "good": "The ticket cost ten dollars."
+      },
+      {
+        "bad": "We drinked tea and talked.",
+        "good": "We drank tea and talked."
+      }
+    ],
+    "status": "published",
+    "sort_order": 420
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "Which form?",
+      "instructions": "Choose the right form.",
+      "prompt_text": "My uncle ___ a big fish last summer. (caught / catched)",
+      "accepted_answers": [
+        "caught"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A broken fridge",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "We ___ a new fridge last week. (buy)",
+      "accepted_answers": [
+        "bought"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Morning messages",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "I ___ your message this morning. (get)",
+      "accepted_answers": [
+        "got"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A lost wallet",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "She ___ her wallet in the taxi. (leave)",
+      "accepted_answers": [
+        "left"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Washing up",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "He ___ a cup while he was washing up. (break)",
+      "accepted_answers": [
+        "broke"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "New trainers",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "These trainers ___ me half my salary last month. (cost)",
+      "accepted_answers": [
+        "cost"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In the exam room",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "I knew the answer at home, but I ___ it during the exam. (forget)",
+      "accepted_answers": [
+        "forgot"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A retired teacher",
+      "instructions": "Write the past form of the verb in brackets.",
+      "prompt_text": "My aunt ___ chemistry for twenty years. Now she grows roses. (teach)",
+      "accepted_answers": [
+        "taught"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A late night",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "I goed to bed at midnight.",
+      "accepted_answers": [
+        "I went to bed at midnight."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Emails before lunch",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "She writed three emails before lunch.",
+      "accepted_answers": [
+        "She wrote three emails before lunch."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Missing keys",
+      "instructions": "Find the mistake and write the whole question correctly.",
+      "prompt_text": "Did you found your keys?",
+      "accepted_answers": [
+        "Did you find your keys?"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Presents from abroad",
+      "instructions": "Put the words in the right order.",
+      "prompt_text": "brought / from Turkey / us / sweets / my aunt",
+      "accepted_answers": [
+        "My aunt brought us sweets from Turkey."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A normal day, yesterday",
+      "instructions": "Change the sentence to the past. Start with Yesterday.",
+      "prompt_text": "I take the metro and meet Anvar at the stadium.",
+      "accepted_answers": [
+        "Yesterday I took the metro and I met Anvar at the stadium.",
+        "Yesterday I took the metro and met Anvar at the stadium."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A trip to the zoo",
+      "instructions": "Answer the question. Start with We.",
+      "prompt_text": "What did you see at the zoo? (two bears)",
+      "accepted_answers": [
+        "We saw two bears.",
+        "We saw two bears at the zoo."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.past-simple-irregular"
+    }
+  ]
+}

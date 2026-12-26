@@ -1,0 +1,115 @@
+{
+  "item": {
+    "slug": "a2-at-the-wrong-wedding",
+    "title": "At the Wrong Wedding",
+    "level": "A2",
+    "summary": "A guest eats, talks and makes a speech before he looks carefully at the groom.",
+    "content_markdown": "My train to Samarkand was late, so I ran straight from the station to my cousin Farrukh’s wedding. A waiter at the door smiled and took me to a table. I didn’t know anybody there, but that is normal at a wedding with four hundred guests.\n\nAn old man put some plov on my plate. “Are you from the groom’s family, young man?” he asked.\n\n“Yes,” I said.\n\n“Excellent! Me too.”\n\nWe ate and talked like old friends. Then someone gave me the microphone, because I had come a long way. I stood up and said, “Farrukh, when we were ten, you broke my bicycle. Today I forgive you!”\n\nNobody laughed. The groom looked at me politely. He was tall and had a moustache. My cousin is short and has never had a moustache in his life.\n\nThere were two wedding halls in the building, and Farrukh was upstairs. I said sorry and stood up to leave, but the old man held my arm. “Nobody leaves before the cake,” he said. So I had cake there. Then I went upstairs, hugged my cousin and had cake again.\n\nThe tall groom had asked for my number. A month later, he invited me to dinner. “Please come,” he wrote. “We don’t have a bicycle, so you will be safe.”",
+    "category": "Fiction",
+    "theme": "a funny mistake at a wedding",
+    "tone": "lavender",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "story",
+      "word_count": 217
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What happens in the story?",
+        "options": [
+          "A guest arrives after a wedding has ended.",
+          "A groom forgets to invite his cousin.",
+          "A guest joins a wedding by mistake.",
+          "Two cousins fight about an old bicycle."
+        ],
+        "answer_index": 2,
+        "explanation": "The writer sits down at the wrong wedding. His cousin’s wedding is upstairs."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why wasn’t the writer worried when he didn’t know anybody?",
+        "options": [
+          "At big weddings, many guests don’t know each other.",
+          "The waiter told him that his cousin was coming soon.",
+          "He knew that his family was on a later train.",
+          "The old man said that he knew Farrukh well."
+        ],
+        "answer_index": 0,
+        "explanation": "He thinks it is “normal at a wedding with four hundred guests”."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What shows the writer that he is in the wrong place?",
+        "options": [
+          "The old man’s question",
+          "The waiter’s smile",
+          "The size of the hall",
+          "The groom’s face"
+        ],
+        "answer_index": 3,
+        "explanation": "The groom is tall and has a moustache, but Farrukh is short and has never had one."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "“Today I forgive you” means…",
+        "options": [
+          "I want you to buy me a bicycle",
+          "I am not angry with you now",
+          "I will never forget that day",
+          "I hope you will be happy"
+        ],
+        "answer_index": 1,
+        "explanation": "Farrukh broke the bicycle when they were ten, and now the writer is not angry about it any more."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What do we learn about the tall groom at the end?",
+        "options": [
+          "He is still angry about the speech.",
+          "He wants to buy the writer a bicycle.",
+          "He thinks the mistake was funny.",
+          "He is an old friend of Farrukh’s."
+        ],
+        "answer_index": 2,
+        "explanation": "He invites the writer to dinner and makes a joke about the bicycle."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Both weddings were in the same building.",
+        "answer": "true",
+        "explanation": "There were two halls in the building, and Farrukh’s wedding was upstairs."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The writer didn’t see his cousin that day.",
+        "answer": "false",
+        "explanation": "He went upstairs, hugged his cousin and had cake again."
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The old man was the tall groom’s grandfather.",
+        "answer": "not_given",
+        "explanation": "He says he is from the groom’s family, but not how he is related to him."
+      }
+    ]
+  },
+  "children": []
+}

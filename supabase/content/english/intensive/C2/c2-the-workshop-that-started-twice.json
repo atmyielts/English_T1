@@ -2,15 +2,15 @@
   "slug": "c2-the-workshop-that-started-twice",
   "title": "The Workshop That Started Twice",
   "level": "C2",
-  "summary": "Interpret and rewrite a fictional shared-workshop agreement with separate dates for access, preparation and paid occupation.\n\nReading: Build a decision tree for access, rent and entry to the public session. Put an actor, a trigger and a notification date on each branch. Test the tree with one delay the tenant controls and one the cooperative controls.\n\nVocabulary: Write three pairs of clauses. In each, use the formal term for a threshold or duty and a plainer paraphrase suitable for visitors. Check that your substitutes do not turn discretion into a requirement.",
+  "summary": "The agreement says that everything begins on 2 September. For one side that means rent. For the other it means a week of cleaning before the rent. And the public has read that it’s the opening day. Untangle one word with three meanings.\n\nReading: Draw a line for the month of September and mark what happens when: the keys, the first rent, the first visitors. For each of them, write who has to do something first. What happens if the electrician is late, and what if the furniture makers are?\n\nVocabulary: Write three pairs of sentences. The first one belongs in the agreement and uses a word from the list. The second says the same thing to a visitor at the door. Check that a may hasn’t turned into a must.",
   "documents": [
     {
       "title": "Tenancy proposal circulated before signature",
-      "text": "A cooperative will let a former warehouse room to a group of furniture makers. The draft agreement states that the arrangement commences on 2 September. It also says the making room must open to the public within thirty days of commencement. Both sides expect the group to spend the first week checking electrical connections, clearing an old paint cabinet and setting up a booking desk. The invoice prepared by the cooperative’s administrator treats 2 September as the first day of rent. A spreadsheet supplied by the group treats the same date as the start of a rent-free preparation period.\n\nThe access clause already distinguishes an agreement from a key. Members can collect keys on 2 September if they attend an induction. Before then, the cooperative can seek permission to order equipment into the room. Some equipment is on loan and must be collected if the arrangement does not proceed. It will not count toward the group’s initial purchase.\n\nWe suggest a schedule with three named dates or triggers: formal agreement, supervised access for setup, and commencement of rent. The thirty-day opening requirement should identify the trigger relevant to operating a trustworthy public desk."
+      "text": "A cooperative will let a former warehouse room to a group of furniture makers. The draft agreement states that the arrangement commences on 2 September. It also says the making room must open to the public within thirty days of commencement. Both sides expect the group to spend the first week checking electrical connections, clearing an old paint cabinet and setting up a booking desk. The invoice prepared by the cooperative’s administrator treats 2 September as the first day of rent. A spreadsheet supplied by the group treats the same date as the start of a rent-free preparation period.\n\nThe draft already treats signing the agreement and getting a key as two different things. Members can collect keys on 2 September if they attend an induction. Before then, the cooperative can seek permission to order equipment into the room. Some equipment is on loan and must be collected if the arrangement does not proceed. It will not count toward the group’s initial purchase.\n\nWe suggest a schedule with three named dates or triggers: formal agreement, supervised access for setup, and commencement of rent. The agreement should also say from which of these dates the thirty days before the public opening are counted."
     },
     {
       "title": "Furniture makers’ written response",
-      "text": "We told the cooperative we could take on payments from the first month during which we operated our regular programme. This was not a guarantee that the first workshop would immediately sell out. We were prepared to take the demand risk. What we had not budgeted for was paying for the room while contractors from the building owner still had exclusive access to the fuse cupboard. It is one thing to need time to arrange the bench. It is another to be prohibited from using the tools once they are arranged.\n\nWe accept that a fixed date for rent has budgeting advantages. If the agreement gives us a particular date, it should also specify what happens if a condition the cooperative controls remains unsatisfied. If we fail to finish our own setup, that should not mean dates can be changed at our request without limit.\n\nOur preference is a two-part trigger. An induction and handover identify when our responsibility for the room starts. A usable supply and an accepted equipment check identify the first day rent can accrue. A separately stated deadline for a pilot opening would include a narrow procedure for delays depending on who can actually resolve the problem."
+      "text": "We told the cooperative we could take on payments from the first month during which we operated our regular programme. This was not a guarantee that the first workshop would immediately sell out. We were prepared to take the demand risk. What we had not budgeted for was paying for the room while contractors from the building owner still had exclusive access to the fuse cupboard. It is one thing to need a few days to set up the bench. It is another to stand beside it and not be allowed to switch anything on.\n\nWe accept that a fixed date for rent has budgeting advantages. But if we are given a date, the agreement should also say what happens when the cooperative hasn’t done its part by then. If we fail to finish our own setup, that should not mean dates can be changed at our request without limit.\n\nOur preference is a two-part trigger. An induction and handover identify when our responsibility for the room starts. A usable supply and an accepted equipment check identify the first day rent can accrue. The first public evening needs a deadline of its own. If something is late, what happens next should depend on who can put it right."
     }
   ],
   "recordings": [
@@ -20,7 +20,7 @@
     },
     {
       "title": "Public workshop member describes a previous start",
-      "text": "In my last town there was a workshop that opened twice. The newspaper date celebrated the handover of the building. There were photographs of councillors at the bench and a photograph of the first instructor coming through the door. We had been told the date was the beginning of shared access, so my sister rearranged a morning shift to attend. The first class did not start for another ten days. Somebody then told her she should have read the registration sheet: it said members could reserve a place from the date on the photograph.\n\nThe opening was a success on its own terms. It gave the funders a visible event and members could make plans after it. Calling them both opening obscured the fact that one meant when we could apply and the other meant when we could enter. The withdrawal of a spare induction session later made this worse for those who had not attended the first.\n\nWhere dates are still uncertain, tell me the last thing I can do safely now. I can pay a deposit or put my name down without assuming I can bring a stool to the door. Give me a date for when the next step will be confirmed."
+      "text": "In my last town there was a workshop that opened twice. The newspaper date celebrated the handover of the building. There were photographs of councillors at the bench and a photograph of the first instructor coming through the door. We had been told the date was the beginning of shared access, so my sister rearranged a morning shift to attend. The first class did not start for another ten days. Somebody then told her she should have read the registration sheet: it said members could reserve a place from the date on the photograph.\n\nThe opening was a success on its own terms. It gave the funders a visible event and members could make plans after it. But the word ‘opening’ was used for two different days: the day when we could put our names down and the day when we could walk in. The withdrawal of a spare induction session later made this worse for those who had not attended the first.\n\nWhere dates are still uncertain, tell me the last thing I can do safely now. I can pay a deposit or put my name down without assuming I can bring a stool to the door. Give me a date for when the next step will be confirmed."
     }
   ],
   "reading": [
@@ -38,7 +38,7 @@
     {
       "prompt": "What can happen before 2 September under the draft?",
       "options": [
-        "Rent can accrue before a document is signed.",
+        "Rent can begin to accrue before anyone has signed a document for the workshop.",
         "The group must hold a public class.",
         "Anyone can collect a key without an induction.",
         "The cooperative can seek approval for advance equipment deliveries."
@@ -72,7 +72,7 @@
       "prompt": "Which agreement point is common to both documents?",
       "options": [
         "The first advertised session automatically starts the rent.",
-        "Everyone must attend an induction before the contract can exist.",
+        "Everyone must have attended an induction before the contract itself can come into existence.",
         "The start of responsibility and the start of rent can have different triggers.",
         "A key includes authority to modify the electrical cupboard."
       ],
@@ -107,7 +107,7 @@
       "prompt": "What does the key issue record establish?",
       "options": [
         "A right to dismiss the contractors.",
-        "Completion of equipment checks.",
+        "Completion of all the equipment checks needed before the opening.",
         "Responsibility for a key even if rent has not begun.",
         "Proof the public has used the room."
       ],
@@ -142,7 +142,7 @@
         "Everyone could attend except councillors.",
         "A funder did not receive the equipment it had ordered.",
         "A prospective participant changed a work shift without being able to attend a class.",
-        "The instructor inferred that no one would book."
+        "The instructor inferred that no one would book a class after reading the date in the newspaper."
       ],
       "answer": 2,
       "explanation": "The speaker's sister prepared to enter when only reservations could begin."
@@ -152,7 +152,7 @@
       "options": [
         "Give all volunteers a spare key in advance.",
         "Explain which action is available now and when the next will be confirmed.",
-        "Tell members not to act until every issue has been resolved.",
+        "Tell members to take no action at all until every outstanding issue has been resolved.",
         "Publish an exact opening date even if nobody can verify it."
       ],
       "answer": 1,
@@ -160,28 +160,28 @@
     }
   ],
   "grammar": {
-    "focus": "Modality in conditional rules",
-    "explanation": "Must creates a duty; may can grant discretion; must not prohibits an act. Need not removes obligation and does not usually mean an action is prohibited. Write conditions and exceptions close to the part of the rule whose scope they limit.",
+    "focus": "Writing clear rules: must, must not, may, need not",
+    "explanation": "“Members must book, but they need not pay.”\nBooking is necessary. Paying isn’t.\n\nMust: it is necessary.\nMust not: it is forbidden.\nMay: it is allowed, and you can choose.\nNeed not: it isn’t necessary, but you can do it if you like. It is formal. In everyday English we say don’t have to.\n\nAfter all of them, use a plain verb with no to: need not pay.\n\nPut a condition next to the rule that it changes: “Members may keep a key only after training.”\n\nMust have + past participle is often not a rule but a strong guess about the past: “The lights are off. They must have left.”\n\nUsual mistake: must not when you mean need not. “You must not bring tools” forbids them! Russian не должен can have both meanings, so decide which one you want.",
     "examples": [
       {
         "before": "Members may not attend induction to collect keys.",
         "after": "Members must attend induction before collecting keys.",
-        "why": "The intended clause imposes a prerequisite, rather than suggesting attendance is forbidden."
+        "why": "May not forbids people to come. The real rule is different: first the induction, and then the keys."
       },
       {
         "before": "Rent must not start late if a signer approves.",
         "after": "Rent may start on 6 September if the check has been signed.",
-        "why": "May grants contingent permission without requiring use at that exact moment."
+        "why": "May gives permission once the check has been signed. Nobody has to start on that day."
       },
       {
         "before": "Members must not arrive before their induction to drop off tools.",
         "after": "Members need not bring tools to induction.",
-        "why": "Prohibition and absence of obligation communicate different policies."
+        "why": "The first sentence forbids something. The second says only that the tools aren’t necessary."
       }
     ],
     "questions": [
       {
-        "prompt": "Which imposes a duty on the cooperative if the check is missing?",
+        "prompt": "When the check is missing, the cooperative has to tell people. Which rule makes this a duty?",
         "options": [
           "If the check is missing, the cooperative must send a progress notice.",
           "The cooperative need not send a notice if the check is missing.",
@@ -189,21 +189,21 @@
           "The cooperative might have sent a notice when the check went missing."
         ],
         "answer": 0,
-        "explanation": "Must requires the notice whenever the stated condition applies."
+        "explanation": "Must makes the notice a duty. May would leave it as a choice."
       },
       {
-        "prompt": "Which permits postponement without requiring it?",
+        "prompt": "When the supervisor is away, the group can decide for itself whether to wait with the trial. Which rule gives this choice?",
         "options": [
           "The group must not postpone if the supervisor is absent.",
           "The group cannot have postponed after hearing about it.",
           "The group may postpone the trial when its appointed supervisor is absent.",
-          "The group must postpone whenever a supervisor is absent."
+          "The group must postpone the trial whenever its appointed supervisor happens to be absent."
         ],
         "answer": 2,
-        "explanation": "May leaves a permissible choice in the specified case."
+        "explanation": "May postpone allows the group to wait but doesn’t force it."
       },
       {
-        "prompt": "What does ‘Members need not bring tools to induction’ mean?",
+        "prompt": "“Members need not bring tools to induction.” What does this rule mean?",
         "options": [
           "Members are prohibited from bringing tools.",
           "Bringing tools is not required.",
@@ -211,10 +211,10 @@
           "Tools are required unless someone else brings them."
         ],
         "answer": 1,
-        "explanation": "Need not removes a requirement without itself creating a prohibition."
+        "explanation": "Need not means that it isn’t necessary. Members can still bring tools if they like."
       },
       {
-        "prompt": "Which makes induction a prerequisite specifically for holding a key?",
+        "prompt": "No induction, no key. Which rule says exactly this?",
         "options": [
           "Members need not complete induction to collect the key.",
           "Only members may collect keys after induction.",
@@ -222,21 +222,21 @@
           "Members may collect a key only after completing induction."
         ],
         "answer": 3,
-        "explanation": "Only after makes completion a time condition of permission."
+        "explanation": "Only after completing induction gives the time from which a member may have a key."
       },
       {
-        "prompt": "Which excludes a false inference that a fee starts automatically?",
+        "prompt": "People believe that rent starts on the day they sign. It doesn’t have to. Which sentence tells them so?",
         "options": [
-          "The agreement may be signed before rent accrues.",
+          "The agreement may be signed before any rent is due.",
           "Rent must begin on the day the agreement is signed.",
-          "The agreement can only exist if rent has already accrued.",
+          "The agreement can only exist if rent is already due.",
           "Any signature shall trigger the first invoice."
         ],
         "answer": 0,
-        "explanation": "Separate allowable dates avoid treating signature as an automatic trigger."
+        "explanation": "May be signed before any rent is due keeps the two dates apart."
       },
       {
-        "prompt": "Which keeps a prohibition operative until an identified test?",
+        "prompt": "The machine has to stay where it is until somebody signs off the supply. Which rule tells the contractors this?",
         "options": [
           "Contractors might not release the machine after the supply is signed off.",
           "Contractors may release the machine, although the supply has not been signed off.",
@@ -244,10 +244,10 @@
           "Contractors need not release the machine before the supply is signed off."
         ],
         "answer": 2,
-        "explanation": "Must not plus until forbids the action before approval."
+        "explanation": "Must not … until forbids the action up to that moment."
       },
       {
-        "prompt": "Which sentence describes an inferred past event rather than setting a duty?",
+        "prompt": "You see that the testing has started, so you conclude that the supply was signed off first. Which sentence is your conclusion, and not a rule?",
         "options": [
           "The technician must sign off the supply before testing.",
           "The technician must have signed off the supply before testing.",
@@ -255,21 +255,21 @@
           "The technician need not sign off before testing."
         ],
         "answer": 1,
-        "explanation": "Must have plus a past participle marks strong inference about a past event."
+        "explanation": "Must have signed off is a strong guess about the past. The other sentences are about duties or permission."
       },
       {
-        "prompt": "What wording explicitly permits advance storage and excludes early operation?",
+        "prompt": "Tools can be stored early, but nobody can use them before the handover. Which rule allows the first and forbids the second?",
         "options": [
           "The group must store tools at the induction and operate them before handover.",
           "The group need not arrange storage after the handover.",
-          "The cooperative may not arrange storage unless the tools are in use.",
+          "The cooperative must arrange storage before induction, and the group may use the tools at any time before the handover.",
           "The cooperative may arrange storage before induction, but the group must not use tools before the handover."
         ],
         "answer": 3,
-        "explanation": "The two modal verbs apply to different actors, actions and points in time."
+        "explanation": "May allows the storage, and must not forbids the use. Each verb has its own subject and time."
       }
     ],
-    "transfer": "Draft rules for three timed events: one duty, one permitted arrangement and one action forbidden until a condition is met. State what happens if a condition fails and whose responsibility it is."
+    "transfer": "Write rules for three things that happen at certain times: one thing that people must do, one thing that they may do, and one thing that they must not do until something else has happened. For each rule, say what happens if the condition isn’t met, and who has to act."
   },
   "vocabulary": [
     {
@@ -346,49 +346,49 @@
     }
   ],
   "speaking": {
-    "audience": "Equipment steward, tenant representative and a potential workshop user",
-    "first": "Conduct a five-minute negotiation. Present a clause each for keys, rent and public entry, and answer a volunteer who has only heard one date.",
-    "change": "The owner signs off two days late, while the group’s supervisor cannot attend until next week.",
-    "second": "Make a new oral agreement specifying who controls each delay and what, if anything, can proceed. Say when the public will hear again.",
+    "audience": "The two sides at one table, and a volunteer who knows only one date",
+    "first": "Play both sides in a conversation of three or four minutes, and record it: Anika, who needs the rent, and a furniture maker, who needs electricity. Agree on one rule each for the keys, the rent and the first visitors.",
+    "change": "The electrician signs two days late, and the person who should show the group round can’t come until next week.",
+    "second": "Record what you say to both sides now, in about two minutes. Then listen and check two things: is there a person behind every must, and does anybody hear a date that you can’t promise?",
     "checklist": [
-      "Keep payments and responsibility distinct.",
-      "Use must, may and must not for different effects.",
-      "Give a concrete next action to a visitor.",
-      "Explain a realistic limit on changing dates."
+      "Use must, may, must not and need not at least once each.",
+      "Say who can solve each problem.",
+      "Give the visitor one thing to do today.",
+      "Say when people will hear from you again."
     ]
   },
   "writing": {
-    "audience": "Committee required to update a draft agreement and send public dates",
-    "first": "Prepare a one-page schedule and a 350-word rationale. Identify which dates are planned, binding or contingent and show how one failed condition is handled.",
-    "change": "The calendar has already called the induction a public opening and cannot be edited until Wednesday.",
-    "second": "Write a separate temporary notice and repair the agreement’s timing language. Keep interested members able to register without implying they can enter.",
+    "audience": "Both sides, who want to sign on Friday",
+    "first": "Write a timetable for September and a letter of about 300 words that explains it. Mark which dates are fixed, which are only planned and which depend on something else. Show what happens if one thing goes wrong.",
+    "change": "The town’s website already says “Opening on 2 September!”, and nobody can change it before Wednesday.",
+    "second": "Write a notice of about 60 words that puts this right without making anybody look foolish. Then rewrite the sentence in the agreement that caused the trouble.",
     "checklist": [
-      "Name every responsible actor.",
-      "State what readers can do immediately.",
-      "Use the same terms throughout the agreement.",
-      "Address the edited text and the unedited listing separately."
+      "Every must needs a person.",
+      "Tell readers what they can already do today.",
+      "Use one word for one thing, all the way through.",
+      "The website is still wrong until Wednesday. What do you do about it?"
     ]
   },
   "immersion": {
-    "role": "Joint convenor for a community workshop agreement",
-    "goal": "Draft a short signed schedule and communication pack enabling a workable start.",
+    "role": "The person who holds the pen for both sides",
+    "goal": "Write one page that both sides will sign and that a visitor will understand.",
     "constraints": [
-      "One manual key log.",
-      "Public opening follows safety and staffing checks.",
-      "Neither side can control every prerequisite.",
-      "The first invoice date matters for cash planning."
+      "There is one book for the keys.",
+      "Visitors may come only when the electricity has been checked and somebody is at the desk.",
+      "Neither side can do everything alone.",
+      "The cooperative needs to know when the first rent will come."
     ],
-    "change": "A contractor cancels the inspection but offers to collect some borrowed tools from the room.",
+    "change": "The man who should check the electricity cancels. But he offers to take away some of the borrowed tools.",
     "deliverables": [
-      "Produce a timeline and a responsibilities matrix including two failed triggers.",
-      "Draft a short transcript of the amended agreement.",
-      "Prepare a public announcement and answer a plausible complaint about conflicting dates."
+      "Write the agreement in ten sentences. Then test it with two bad days: one that is the cooperative’s fault and one that is the group’s.",
+      "Write a notice for the door and a message for the people who have already booked.",
+      "Somebody writes: “First you said the second, then the sixth. Which is it?” Write the angry message and your answer. Read both aloud, and record the answer until it sounds friendly."
     ],
     "checklist": [
-      "Publish only dates you can justify.",
-      "Label which terms create duties and which grant options.",
-      "Use a signed record of key receipt.",
-      "Preserve the separate point at which a visitor may enter."
+      "You give the public only dates that you’re sure of.",
+      "It’s clear what people have to do and what they may do.",
+      "Everybody who gets a key signs for it.",
+      "Nobody can mistake the day of the keys for the day of the visitors."
     ]
   }
 }

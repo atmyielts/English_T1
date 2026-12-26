@@ -1,147 +1,252 @@
 {
   "item": {
     "slug": "b1-handle-two-workshop-bookings-for-the-same-bench",
-    "title": "Handle two workshop bookings for the same bench",
+    "title": "A broken chair and a wooden boat",
     "level": "B1",
     "mission_type": "problem_solving",
-    "context_text": "A club accidentally gave two people the same equipment booking. One task can be split into short visits.",
-    "objective_text": "Find a fair plan that respects time, equipment and drying constraints.",
+    "context_text": "One evening a week you look after a small workshop where anybody can come and repair things. Today you’ve made a mistake: two people have a confirmation for the big workbench at five o’clock. One of them is Iris, who comes every week. The other one is Dev. He’s seventeen, and he looks as if he hasn’t slept.",
+    "objective_text": "Find out what the two of them really need, ask one of them for a favour and give the other one honest advice.",
     "target_vocabulary": [
-      "booking",
       "workbench",
-      "slot",
       "glue",
-      "hold"
+      "steady",
+      "to shake",
+      "pin",
+      "favour",
+      "in return"
     ],
     "success_conditions": [
-      "Find a fair plan that respects time, equipment and drying constraints.",
-      "Reserve Dev’s first half hour",
-      "Reserve the later slot for gluing",
-      "Preserve the wet-work rule"
-    ]
+      "Find out who the bench belongs to today",
+      "Tell Iris about Dev’s problem and ask for a favour",
+      "Understand what Iris offers and what she would like",
+      "Give Dev the good news and some honest advice"
+    ],
+    "cultural_note": "When you ask somebody to give up a right, say first that it is their right: “The bench is yours. But could I ask you something?” People like to be generous. They don’t like to be pushed."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the workshop calendar",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Bench A has a clamp. Sessions are 4:00–4:45, 4:45–5:30 and 5:30–6:15. Both Iris and Dev received a confirmation for 4:00. No wet glue may stay on a shared bench.",
+      "title": "Read the rules and the two bookings",
+      "instructions": "Whose turn is it at five? And what happens to the bench when somebody uses glue?",
       "estimated_minutes": 4,
+      "prompt_text": "WORKSHOP RULES\nThere’s only one big bench. If two people want it at the same time, the first booking counts.\nFresh glue needs ten hours to dry. During this time nobody may use the bench or move anything on it.\nWe’re open from five to nine. In the morning the cleaner opens the door at seven.\n\nIRIS, BOOKED ON 2 MAY\nFive o’clock, as always! The sailing boat has to be ready by Saturday. It’s for Tim, the little boy next door. He’ll be six. I need the bench all evening, if my hands do what I tell them.\n\nDEV, BOOKED ON 9 MAY\nHello, I’ve never been to a workshop before. On Sunday I stood on my grandmother’s chair to change a lamp, and one of the legs broke. My grandfather made that chair for her when they got married. She’s been in hospital for two weeks, and tomorrow at ten she’s coming home. I’ve watched three videos about gluing wood. I think I need an hour. Please help me!",
       "questions": [
         {
-          "prompt": "Which times have two confirmed users?",
+          "prompt": "Who may use the bench at five, if you follow the rules?",
           "options": [
-            "The 4:45 and 5:30 slots",
-            "All three slots",
-            "The 4:00 slot only"
+            "Nobody",
+            "Dev",
+            "Iris"
           ],
           "answer_index": 2,
-          "explanation": "The duplicate was for the first session."
+          "explanation": "The first booking counts. Iris booked on 2 May, a week before Dev."
         },
         {
-          "prompt": "What prevents someone from leaving during a gluing job?",
+          "prompt": "Why does Iris have to work before Dev and not after him?",
           "options": [
-            "The bench has no clamp",
-            "The club never allows breaks",
-            "Wet glue cannot stay on the shared bench"
+            "Nobody can use the bench after he has glued the chair",
+            "She has to be at home before seven",
+            "Dev can’t come to the workshop before the evening"
           ],
-          "answer_index": 2,
-          "explanation": "The rule applies to unattended wet work."
-        }
-      ]
-    },
-    {
-      "kind": "listen",
-      "title": "Hear what the users need",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "Dev can only stay until five. He needs thirty minutes to fit a shelf without glue. Iris needs a dry fit for fifteen minutes and a full forty minutes with glue later. She can come back after five.",
-      "estimated_minutes": 4,
-      "questions": [
-        {
-          "prompt": "Who has the earlier finish limit?",
-          "options": [
-            "Iris",
-            "Neither",
-            "Dev"
-          ],
-          "answer_index": 2,
-          "explanation": "Dev can stay only until five."
+          "answer_index": 0,
+          "explanation": "Fresh glue has to dry for ten hours, and nobody may use the bench during this time."
         },
         {
-          "prompt": "What lets Iris use a later slot?",
+          "prompt": "Dev finishes gluing at eight in the evening. When can he get the chair?",
           "options": [
-            "She needs no clamp",
-            "Her project takes less than fifteen minutes",
-            "She can split fitting and gluing"
+            "At six, when the glue is dry",
+            "At seven, when the door is opened",
+            "At ten, when his grandmother comes home"
           ],
-          "answer_index": 2,
-          "explanation": "Iris can do a short fit early and return for the longer job."
+          "answer_index": 1,
+          "explanation": "The glue is dry at six, but the cleaner doesn’t open the door until seven."
+        },
+        {
+          "prompt": "Why is this chair so important?",
+          "options": [
+            "It was very expensive",
+            "Dev’s grandfather made it",
+            "It belongs to the hospital"
+          ],
+          "answer_index": 1,
+          "explanation": "“My grandfather made that chair for her when they got married.”"
         }
       ]
     },
     {
       "kind": "speak",
-      "title": "Open the conversation",
-      "prompt_text": "Both members are at the desk and are expecting the first slot.",
-      "instructions": "Acknowledge the booking mistake. Explain briefly why you propose that Dev go first. Offer Iris a specific place in the schedule.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 5,
-      "min_words": 25,
-      "model_answer": "We sent both of you the same confirmation. Could Dev start at four, since he needs to leave by five? Iris can use the last fifteen minutes for the dry fit, then come back after five.",
+      "title": "Ask Iris for a favour",
+      "instructions": "The bench is hers today, so don’t push her. Tell her what has happened to Dev and that there are two bookings because of you. Then ask if she could finish by seven, and let her decide.",
+      "prompt_text": "Iris: Good evening! Tell me, who’s that boy outside? He’s sitting on the stairs with a chair that has only three legs.",
+      "estimated_minutes": 3,
+      "min_words": 30,
+      "goal": "Iris knows the whole story, and she can say yes or no without feeling pushed.",
+      "model_answer": "That’s Dev. I made a mistake and gave you both the same time. You booked first, so the bench is yours. But he broke his grandmother’s chair, and she’s coming home from hospital tomorrow. Do you think you could finish by seven? Then he’d still have time to repair it.",
       "points": [
         {
-          "label": "Own the error",
+          "label": "Tell her about Dev’s problem",
           "any": [
-            "the same confirmation",
-            "double booked",
-            "booking mistake"
+            "grandmother*",
+            "grandma*",
+            "broke",
+            "broken",
+            "repair*",
+            "fix*",
+            "hospital",
+            "dev",
+            "grandfather*"
           ]
         },
         {
-          "label": "Explain the priority",
+          "label": "Explain that there are two bookings",
           "any": [
-            "leave by five",
-            "has to leave by five"
+            "mistake",
+            "both",
+            "two bookings",
+            "two people",
+            "same time",
+            "booked",
+            "booking*",
+            "my fault",
+            "sorry",
+            "confirm*",
+            "twice",
+            "double"
           ]
         },
         {
-          "label": "Offer time to fit",
+          "label": "Ask her to share the evening",
           "any": [
-            "dry fit",
-            "last fifteen minutes"
+            "seven",
+            "7",
+            "two hours",
+            "share",
+            "finish",
+            "earlier",
+            "let him",
+            "after you",
+            "could you",
+            "would you",
+            "can you",
+            "possible",
+            "would it be",
+            "is it ok",
+            "is it okay",
+            "do you mind",
+            "would you mind",
+            "if you like"
           ]
         }
       ]
     },
     {
+      "kind": "read",
+      "title": "Read what Iris answers",
+      "instructions": "Iris goes out and looks at the chair. Then she comes back to you. What does she know about chairs? And what is difficult for her now?",
+      "estimated_minutes": 4,
+      "prompt_text": "Iris: Glue? Only glue? Then his grandmother will sit down tomorrow, and on Friday she’ll be on the floor. I repaired chairs for thirty-one years, before my hands started to shake. That leg needs a wooden pin, as long as my finger, right through the middle. I can show him how to do it. But he’ll have to hold the drill himself.\nYou: And your boat?\nIris: The boat’s finished, really. There’s just a thin red line missing along the side. I’ve tried it four times, and every time it looked like a road in the mountains. I was going to leave it out.\nYou: So what shall I tell Dev?\nIris: That he shouldn’t come at seven but at six. A pin takes longer than glue. I’ll give him my evening if he gives me a steady hand for five minutes. And one more thing. Does his mother know about the chair? He looks like somebody who hasn’t told anyone.",
+      "questions": [
+        {
+          "prompt": "Why isn’t glue enough, in Iris’s opinion?",
+          "options": [
+            "It wouldn’t be dry by tomorrow morning",
+            "Everybody would see the repair",
+            "The leg would soon break again"
+          ],
+          "answer_index": 2,
+          "explanation": "She thinks that the grandmother would be on the floor by Friday. The leg needs a pin as well."
+        },
+        {
+          "prompt": "What was wrong with the red line?",
+          "options": [
+            "It wasn’t straight",
+            "It was too thin",
+            "It was on the wrong side"
+          ],
+          "answer_index": 0,
+          "explanation": "“It looked like a road in the mountains”: it went up and down, because her hands shake."
+        },
+        {
+          "prompt": "What would Iris like from Dev in return?",
+          "options": [
+            "He should pay for the wooden pin",
+            "He should paint the line for her",
+            "He should take the boat to Tim"
+          ],
+          "answer_index": 1,
+          "explanation": "She needs “a steady hand for five minutes” for the thin red line."
+        },
+        {
+          "prompt": "What does Iris think when she looks at Dev?",
+          "options": [
+            "He is too young to use a drill",
+            "He has broken other things before",
+            "He is keeping the accident a secret"
+          ],
+          "answer_index": 2,
+          "explanation": "“He looks like somebody who hasn’t told anyone.”"
+        }
+      ]
+    },
+    {
       "kind": "reply",
-      "title": "Record the agreed allocations",
-      "prompt_text": "Both users agree, and Iris chooses the full slot starting at 5:30.",
-      "instructions": "Write one note the evening supervisor can follow. Give times, distinguish which task uses glue and say how to leave the bench at the end.",
-      "goal": "Find a fair plan that respects time, equipment and drying constraints.",
-      "estimated_minutes": 12,
+      "title": "Write to Dev",
+      "instructions": "Tell Dev when he can start and what Iris will do for him. Say what she would like in return. Then answer his question: what would you do, and why?",
+      "prompt_text": "Dev: I’m in the café across the road now. I was too nervous to wait. Have I lost my place? And please be honest: should I tell my mum tonight, or just put the chair back and hope that nobody sees it?",
+      "estimated_minutes": 4,
       "min_words": 45,
-      "model_answer": "Bench A is for Dev from four to four thirty for the shelf fitting. Iris will do her dry fit from four thirty to four forty-five. She will return for the full five thirty slot to glue and finish. Please check the bench is clean and no wet glue is left when she goes.",
+      "goal": "Dev knows when to come, what Iris offers and wants, and what you think about his secret.",
+      "model_answer": "Hi Dev, don’t worry, you can come at six. Iris repaired chairs for thirty-one years, and she’ll show you how to put a wooden pin in the leg. In return, could you paint a thin red line on her boat? Her hands shake. And yes, I’d tell your mum tonight. She’ll be less angry about an accident than about a secret.",
       "points": [
         {
-          "label": "Reserve Dev’s first half hour",
+          "label": "Say when he can start",
           "any": [
-            "four to four thirty",
-            "4:00 to 4:30"
+            "six",
+            "6"
           ]
         },
         {
-          "label": "Reserve the later slot for gluing",
+          "label": "Tell him about Iris’s offer",
           "any": [
-            "five thirty slot",
-            "5:30 slot"
+            "iris",
+            "pin",
+            "drill",
+            "show you",
+            "teach you",
+            "help you",
+            "years",
+            "expert"
           ]
         },
         {
-          "label": "Preserve the wet-work rule",
+          "label": "Say what she would like in return",
           "any": [
-            "no wet glue",
-            "clean bench"
+            "line",
+            "red",
+            "boat",
+            "paint*",
+            "steady",
+            "her hands"
+          ]
+        },
+        {
+          "label": "Give him advice about his mother",
+          "any": [
+            "tell her",
+            "tell your",
+            "your mum",
+            "your mother",
+            "the truth",
+            "she’ll",
+            "she will",
+            "she would",
+            "she’d",
+            "secret",
+            "accident",
+            "i would",
+            "i’d",
+            "you should",
+            "better"
           ]
         }
       ]

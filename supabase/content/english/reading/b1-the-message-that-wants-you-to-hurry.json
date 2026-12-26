@@ -1,0 +1,129 @@
+{
+  "item": {
+    "slug": "b1-the-message-that-wants-you-to-hurry",
+    "title": "The Message That Wants You to Hurry",
+    "level": "B1",
+    "summary": "Fake messages about parcels, banks and prizes work in the same way. Here is how to slow them down.",
+    "content_markdown": "“We could not deliver your parcel. Pay a small fee within two hours or it will be sent back.” Messages like this go to huge numbers of people, and some of those people really are waiting for a parcel. That is why the trick works. The sender knows nothing about you and only needs to be lucky.\n\n## What the message is trying to do\n\nRead it again. It contains a problem, a deadline and a link. The problem gives you a reason to act. The deadline stops you from thinking. The link takes you to a page that looks like the real one. The fee is tiny on purpose, because the criminals are not really interested in it. They want the card details that you type in to pay it.\n\n## Slow it down\n\nThe best protection is a boring one: don’t use the link. If you think that the message might be true, close it and open the company’s own app, or type its address into your browser yourself. If there is a real problem with your parcel, you will see it there too. The same rule works for phone calls. If somebody says he is calling from your bank, put the phone down and call the number on the back of your card.\n\n## Three things that prove nothing\n\nPeople often trust a message for the wrong reasons. A familiar logo proves nothing, because anyone can copy a picture. Your name proves nothing either, as it may come from an old customer list. And don’t trust a message because the grammar is good. Fake messages used to be full of mistakes, but now a computer program can write them perfectly.\n\n## If you have already clicked\n\nOpening the page is usually less serious than filling it in. If you typed in your card details, block the card in your bank’s app or call the bank immediately, and change any password that you entered. Then tell your family and friends. It may be embarrassing, but the same message could be on its way to them.",
+    "category": "Technology",
+    "theme": "fake messages",
+    "tone": "peach",
+    "read_time_minutes": 4,
+    "is_hot": false,
+    "metadata": {
+      "genre": "safety guide",
+      "word_count": 343
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the writer’s main purpose?",
+        "options": [
+          "To help readers deal with fake messages",
+          "To explain why parcels often arrive late",
+          "To complain about companies that charge extra fees",
+          "To teach readers how to pay for things by phone"
+        ],
+        "answer_index": 0,
+        "explanation": "The guide explains how these messages work, how to check them and what to do after a mistake."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What do the criminals in the example really want?",
+        "options": [
+          "The small fee for the delivery",
+          "The parcel that you have ordered",
+          "The names of your family and friends",
+          "The details of your bank card"
+        ],
+        "answer_index": 3,
+        "explanation": "They are not really interested in the fee. “They want the card details that you type in to pay it.”"
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "You are waiting for a parcel and get a message like the one in the text. What should you do?",
+        "options": [
+          "Open the link but do not type anything",
+          "Look for the problem in the company’s app",
+          "Answer the message and ask who sent it",
+          "Pay the fee, because it is very small"
+        ],
+        "answer_index": 1,
+        "explanation": "The writer says to close the message and open the company’s own app or type its address yourself."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What is a “deadline”?",
+        "options": [
+          "A page that looks like the real one",
+          "A person who sends fake messages",
+          "A time by which you must do something",
+          "A sum of money that you have to pay"
+        ],
+        "answer_index": 2,
+        "explanation": "In the example the deadline is “within two hours”. It makes people hurry."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why is good grammar no longer a sign that a message is real?",
+        "options": [
+          "Fake messages can now be written without mistakes.",
+          "Real companies now make more mistakes than before.",
+          "Most people do not notice mistakes on a small screen.",
+          "Criminals now copy their messages from real companies."
+        ],
+        "answer_index": 0,
+        "explanation": "The writer says that a computer program can now write fake messages perfectly."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "If a message has your name in it, you can trust it.",
+        "answer": "false",
+        "explanation": "Your name “may come from an old customer list”, so it proves nothing."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Most people who get these messages lose money.",
+        "answer": "not_given",
+        "explanation": "The text says that huge numbers of people get them, but not how many lose money."
+      },
+      {
+        "id": "q8",
+        "type": "gap",
+        "skill": "reading.detail",
+        "prompt": "Complete the sentences with words from the passage.",
+        "text": "Anyone can copy a company’s ___. If you typed your card details into the page, you should ___ the card.",
+        "answers": [
+          [
+            "logo"
+          ],
+          [
+            "block"
+          ]
+        ],
+        "word_bank": [
+          "trust",
+          "block",
+          "browser",
+          "logo"
+        ],
+        "explanation": "The section about proof mentions the logo, and the last section says to block the card."
+      }
+    ]
+  },
+  "children": []
+}

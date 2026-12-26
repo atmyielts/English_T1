@@ -1,0 +1,188 @@
+{
+  "item": {
+    "title": "Do so, do it and I’d love to",
+    "explanation_text": "English avoids repeating a verb phrase that the listener already has. One tool is do so, which stands for a complete action together with its object: “If you wish to cancel your booking, please do so before Friday.” It is formal and common in instructions and reports. Do it and do that are more conversational: “I’ve never dived from there and I’m not going to do it now.” Do that often carries more stress and may point to a surprising action.\n\nDo so replaces deliberate or at least dynamic actions. It sounds wrong for states: “She owns a car and her sister does too”, not “does so too”. When the subject is new and the comparison is the point, use an auxiliary: “I speak Tajik, and so do my cousins.”\n\nAfter verbs and adjectives that take an infinitive, the whole phrase after to can disappear, but to stays: “Would you like to join us?” – “I’d love to.” The negative is not to: “He wanted to reply, but I told him not to.” After want and like, to is optional in short clauses that begin with if, when, whenever or what: “Come whenever you want (to).” A few verbs, such as try, agree, promise and forget, can also stand alone in short replies: “I’ll try”, “She agreed.” After would like, would love, hope, plan and most others, keep to. If the missing verb is be, keep be: “She isn’t a doctor, but she hopes to be.”",
+    "contrast_text": "“They asked me to sign, and I did” reports the fact with an auxiliary. “They asked me to sign, and I did so” sounds like a formal statement. “They asked me to sign, but I didn’t want to” leaves out the verb after to.",
+    "common_error_pattern": "Russian and Uzbek let the infinitive vanish completely: “Я бы хотел” or “istardim”. Learners therefore stop too early: “Would you like to come?” “Yes, I’d like.” English needs I’d like to. Another transfer is a doubled object: “I was asked to do so it.”",
+    "tags": [
+      "c1",
+      "substitution",
+      "ellipsis",
+      "do-so"
+    ],
+    "examples": [
+      {
+        "bad": "She asked me to stay, but I told her I wasn’t able.",
+        "good": "She asked me to stay, but I told her I wasn’t able to."
+      },
+      {
+        "bad": "“Do you want to see the film?” “Yes, I’d love.”",
+        "good": "“Do you want to see the film?” “Yes, I’d love to.”"
+      },
+      {
+        "bad": "He likes jazz, and his wife does so.",
+        "good": "He likes jazz, and his wife does too."
+      },
+      {
+        "bad": "She isn’t famous yet, but she wants to.",
+        "good": "She isn’t famous yet, but she wants to be."
+      }
+    ],
+    "slug": "c1-do-so-and-reduced-infinitives",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 440,
+    "focus_area": "verb-phrase-substitution"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A line in a booking email",
+      "instructions": "Complete the sentence with two words that replace “change your seat”. Choose the formal option.",
+      "prompt_text": "If you would like to change your seat, you can ___ until midnight.",
+      "accepted_answers": [
+        "do so"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Dinner on Saturday",
+      "instructions": "Complete the reply with one word.",
+      "prompt_text": "“Can you come for dinner on Saturday?” “I’d love ___!”",
+      "accepted_answers": [
+        "to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A future pilot",
+      "instructions": "Complete the sentence with two words.",
+      "prompt_text": "Nilufar isn’t a pilot yet, but she fully intends ___.",
+      "accepted_answers": [
+        "to be"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "fill",
+      "title": "State or action?",
+      "instructions": "Choose “does too” or “does so”. Think about whether the verb describes a state.",
+      "prompt_text": "My father knows every street in Bukhara, and my uncle ___.",
+      "accepted_answers": [
+        "does too"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "fill",
+      "title": "The red button",
+      "instructions": "Complete the sentence with two words that mean “not to press it”.",
+      "prompt_text": "The children wanted to press the red button, but the guide asked them ___.",
+      "accepted_answers": [
+        "not to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "An answer that stops too early",
+      "instructions": "The answer lacks one word. Rewrite the answer only.",
+      "prompt_text": "“Would you like to hold the owl?” “Yes, I’d really like!”",
+      "accepted_answers": [
+        "Yes, I’d really like to!",
+        "Yes, I would really like to!"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A formal notice",
+      "instructions": "One word is unnecessary after “do so”. Rewrite the sentence without it.",
+      "prompt_text": "Anyone who wishes to photograph the manuscripts may do so it without flash.",
+      "accepted_answers": [
+        "Anyone who wishes to photograph the manuscripts may do so without flash."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Shorten the reply",
+      "instructions": "Rewrite the sentence, leaving out every word that repeats the first part. Keep “to”.",
+      "prompt_text": "She asked me to lend her my notes, but I didn’t want to lend her my notes.",
+      "accepted_answers": [
+        "She asked me to lend her my notes, but I didn’t want to."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A clause in a contract",
+      "instructions": "Rewrite the sentence, replacing the repeated words with “do so”.",
+      "prompt_text": "Members who wish to bring a guest may bring a guest on weekdays.",
+      "accepted_answers": [
+        "Members who wish to bring a guest may do so on weekdays."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Told to stay away",
+      "instructions": "Report the second sentence with “told him” and a reduced infinitive. Join it to the first with “but his sister”.",
+      "prompt_text": "Alisher wanted to open the letter. His sister said, “Don’t open it.”",
+      "accepted_answers": [
+        "Alisher wanted to open the letter, but his sister told him not to."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "Help yourself",
+      "instructions": "Make one sentence from all the tiles. Begin with “You”.",
+      "prompt_text": "you / to / whenever / You / the piano / want / can play",
+      "accepted_answers": [
+        "You can play the piano whenever you want to."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Instructions for visitors",
+      "instructions": "Rewrite the whole passage. Replace each group of words in brackets with “do so”, “not to” or “to”, using each once.",
+      "prompt_text": "Visitors may leave bags at the desk, but they are not obliged (to leave them there). Those who (leave them there) will receive a numbered card. Some people try to swap cards; please remind them (not to swap cards).",
+      "accepted_answers": [
+        "Visitors may leave bags at the desk, but they are not obliged to. Those who do so will receive a numbered card. Some people try to swap cards; please remind them not to.",
+        "Visitors may leave bags at the desk, but they aren’t obliged to. Those who do so will receive a numbered card. Some people try to swap cards; please remind them not to.",
+        "Visitors may leave bags at the desk, but they’re not obliged to. Those who do so will receive a numbered card. Some people try to swap cards; please remind them not to."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Messages between friends",
+      "instructions": "Rewrite the whole passage, leaving out the repeated words in the second, third and last sentences. Keep “to” or “to be” where it is needed.",
+      "prompt_text": "Do you want to climb the tower tomorrow? I’d love to climb the tower. Farida would like to climb the tower as well. She isn’t very fit, but she is trying to be fit.",
+      "accepted_answers": [
+        "Do you want to climb the tower tomorrow? I’d love to. Farida would like to as well. She isn’t very fit, but she is trying to be.",
+        "Do you want to climb the tower tomorrow? I’d love to. Farida would like to as well. She isn’t very fit, but she’s trying to be.",
+        "Do you want to climb the tower tomorrow? I would love to. Farida would like to as well. She isn’t very fit, but she is trying to be.",
+        "Do you want to climb the tower tomorrow? I would love to. Farida would like to as well. She isn’t very fit, but she’s trying to be."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.verb-phrase-substitution"
+    }
+  ]
+}

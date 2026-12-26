@@ -1,0 +1,202 @@
+{
+  "item": {
+    "title": "But for, if we were to, if you happen to",
+    "explanation_text": "The familiar conditional patterns can be refined with a few additions inside the if-clause. If + subject + happen to or should makes a future event seem a matter of chance: “If you happen to see Rano, give her this.” “If you should need help, call this number.” The main clause is often an instruction. Should here has nothing to do with duty.\n\nIf + subject + were to + verb describes a possibility that the speaker treats as remote or prefers to discuss carefully: “If the bank were to refuse, we would have to sell the car.” It suits negotiations and warnings. Use it for events, not for states: “If I were to know” is not natural.\n\nIf it weren’t for + noun means that one present fact changes everything: “If it weren’t for the dog, we’d travel more.” For the past, use if it hadn’t been for: “If it hadn’t been for your map, we’d have got lost.” But for + noun is a shorter, more formal option for both, and the time is shown in the main clause: “But for the rain, we would have finished.”\n\nIf … will is possible when will expresses willingness or a result: “If you’ll wait here, I’ll find the manager.” In an ordinary condition, keep the present: “If it rains”. If only a noun or adjective is needed, if so, if not and if necessary can shorten the clause.",
+    "contrast_text": "“If he resigns” treats the event as a real possibility. “If he should resign” treats it as a chance. “If he were to resign” steps back and looks at the consequences. “But for his resignation” accepts that he did resign.",
+    "common_error_pattern": "Learners often transfer Russian если бы не directly: “If not your help, I would fail.” English needs a verb: if it hadn’t been for your help, or but for your help. Do not put would into the if-clause to make an event remote. It belongs there only in polite requests, where it means “be willing to”: “If you would wait here, I’ll call her.”",
+    "tags": [
+      "c1",
+      "conditionals",
+      "but-for",
+      "were-to"
+    ],
+    "examples": [
+      {
+        "bad": "If not your advice, I would have bought the wrong size.",
+        "good": "If it hadn’t been for your advice, I would have bought the wrong size."
+      },
+      {
+        "bad": "But for you helped us, we would have missed the boat.",
+        "good": "But for your help, we would have missed the boat."
+      },
+      {
+        "bad": "If the river would rise again, the road would close.",
+        "good": "If the river were to rise again, the road would close."
+      },
+      {
+        "bad": "If you will see Dilshod at school, tell him to ring me.",
+        "good": "If you happen to see Dilshod at school, tell him to ring me."
+      }
+    ],
+    "slug": "c1-but-for-were-to-happen-to",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 480,
+    "focus_area": "extended-conditionals"
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "A chance meeting",
+      "instructions": "Complete the sentence with two words that present the event as chance. The first is a form of “happen”.",
+      "prompt_text": "If you ___ pass a chemist’s, could you get me some plasters?",
+      "accepted_answers": [
+        "happen to"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One obstacle",
+      "instructions": "Complete the sentence with “weren’t” or “hadn’t been”. Look at the main clause.",
+      "prompt_text": "If it ___ for my knee, I would play every weekend.",
+      "accepted_answers": [
+        "weren’t"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "One stroke of luck",
+      "instructions": "Complete the sentence with “weren’t” or “hadn’t been”. Look at the main clause.",
+      "prompt_text": "If it ___ for a passing tractor, we would have spent the night in the field.",
+      "accepted_answers": [
+        "hadn’t been"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A formal shortcut",
+      "instructions": "Write two words that mean “if there had not been”.",
+      "prompt_text": "___ the quick thinking of a cleaner, the whole archive would have been flooded.",
+      "accepted_answers": [
+        "but for"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Before signing",
+      "instructions": "Complete the negotiator’s careful question with two words, using the verb in brackets.",
+      "prompt_text": "What would you say if we were ___ the deposit by half? (reduce)",
+      "accepted_answers": [
+        "to reduce"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A missing verb",
+      "instructions": "The first clause has no verb. Rewrite the sentence with “If it hadn’t been for” at the beginning.",
+      "prompt_text": "If not the lighthouse, the crew would have hit the rocks.",
+      "accepted_answers": [
+        "If it hadn’t been for the lighthouse, the crew would have hit the rocks.",
+        "If it had not been for the lighthouse, the crew would have hit the rocks."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Too many modals",
+      "instructions": "One verb phrase in the if-clause is wrong. Correct it with “were to” and keep the other words.",
+      "prompt_text": "If the owner would sell the land, the club would lose its pitch.",
+      "accepted_answers": [
+        "If the owner were to sell the land, the club would lose its pitch."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Shorter and more formal",
+      "instructions": "Rewrite the sentence with “But for” at the beginning. Keep the main clause.",
+      "prompt_text": "If it hadn’t been for the delay, they would have met the minister.",
+      "accepted_answers": [
+        "But for the delay, they would have met the minister.",
+        "But for the delay, they’d have met the minister."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "From fact to condition",
+      "instructions": "Rewrite the two sentences as one. Begin with “If it weren’t for” and use “we would”.",
+      "prompt_text": "We don’t sit outside. The only reason is the mosquitoes.",
+      "accepted_answers": [
+        "If it weren’t for the mosquitoes, we would sit outside.",
+        "If it weren’t for the mosquitoes, we’d sit outside.",
+        "If it weren’t for the mosquitoes, we would be sitting outside.",
+        "If it weren’t for the mosquitoes, we’d be sitting outside.",
+        "If it were not for the mosquitoes, we would sit outside.",
+        "If it were not for the mosquitoes, we’d sit outside.",
+        "If it were not for the mosquitoes, we would be sitting outside.",
+        "If it were not for the mosquitoes, we’d be sitting outside."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A line on an instruction card",
+      "instructions": "Rewrite the condition with “should” after the subject. Keep the instruction.",
+      "prompt_text": "If the light turns red, unplug the machine.",
+      "accepted_answers": [
+        "If the light should turn red, unplug the machine."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "A warning in a meeting",
+      "instructions": "Make one sentence from all the tiles. Begin with “If our main supplier”.",
+      "prompt_text": "leave / our main supplier / we / to / If / would struggle / were",
+      "accepted_answers": [
+        "If our main supplier were to leave, we would struggle."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A climber’s thank-you letter",
+      "instructions": "Rewrite the passage. Begin the first sentence with “But for” and the second with “If it hadn’t been for”. Keep the other words, keep the meaning, and use “would” in the main clause of both sentences.",
+      "prompt_text": "Because of your radio, we found the path. Because of your soup, we had the strength to walk.",
+      "accepted_answers": [
+        "But for your radio, we would not have found the path. If it hadn’t been for your soup, we would not have had the strength to walk.",
+        "But for your radio, we would not have found the path. If it hadn’t been for your soup, we wouldn’t have had the strength to walk.",
+        "But for your radio, we would not have found the path. If it had not been for your soup, we would not have had the strength to walk.",
+        "But for your radio, we would not have found the path. If it had not been for your soup, we wouldn’t have had the strength to walk.",
+        "But for your radio, we wouldn’t have found the path. If it hadn’t been for your soup, we would not have had the strength to walk.",
+        "But for your radio, we wouldn’t have found the path. If it hadn’t been for your soup, we wouldn’t have had the strength to walk.",
+        "But for your radio, we wouldn’t have found the path. If it had not been for your soup, we would not have had the strength to walk.",
+        "But for your radio, we wouldn’t have found the path. If it had not been for your soup, we wouldn’t have had the strength to walk.",
+        "But for your radio, we’d not have found the path. If it hadn’t been for your soup, we would not have had the strength to walk.",
+        "But for your radio, we’d not have found the path. If it hadn’t been for your soup, we wouldn’t have had the strength to walk.",
+        "But for your radio, we’d not have found the path. If it had not been for your soup, we would not have had the strength to walk.",
+        "But for your radio, we’d not have found the path. If it had not been for your soup, we wouldn’t have had the strength to walk."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A house-sitter’s instructions",
+      "instructions": "Rewrite the whole passage. In each sentence, make the condition sound like a matter of chance: use “happen to” in the first and “should” after the subject in the second. Change nothing else.",
+      "prompt_text": "If you find my green scarf, please put it on the piano. If the cat refuses her food, ring my sister.",
+      "accepted_answers": [
+        "If you happen to find my green scarf, please put it on the piano. If the cat should refuse her food, ring my sister."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.extended-conditionals"
+    }
+  ]
+}

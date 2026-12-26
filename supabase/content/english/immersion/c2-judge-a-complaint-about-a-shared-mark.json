@@ -1,0 +1,250 @@
+{
+  "item": {
+    "slug": "c2-judge-a-complaint-about-a-shared-mark",
+    "title": "Judge a complaint about a shared mark",
+    "level": "C2",
+    "mission_type": "study",
+    "context_text": "You are the student member of a small panel that deals with complaints about marks. Four students handed in a joint project on river pollution and received the same mark, 62. One of them, Daniel, says that he did most of the work and wants a higher mark. You have been asked to draft the panel’s decision.",
+    "objective_text": "Weigh incomplete evidence about who did what, decide only what it supports, and explain the decision to people on both sides.",
+    "target_vocabulary": [
+      "joint",
+      "contribution",
+      "log",
+      "corroborate",
+      "discrepancy",
+      "penalise",
+      "proportionate"
+    ],
+    "cultural_note": "A good decision on a complaint answers the person who lost. If Daniel can say after reading it, “They understood my argument, and I can see why it wasn’t enough,” it has done its work.",
+    "success_conditions": [
+      "Distinguish what the log records from what it leaves out",
+      "Separate the complaint from the comments about a colleague",
+      "Decide on the basis of the published rule",
+      "Explain the outcome respectfully"
+    ]
+  },
+  "children": [
+    {
+      "kind": "read",
+      "title": "Read the case file",
+      "instructions": "Read the case file as if you had to sign the decision yourself. For every claim, ask what supports it and what the source of that support can’t tell you.",
+      "estimated_minutes": 8,
+      "prompt_text": "THE RULE, AS PUBLISHED IN THE COURSE HANDBOOK\n“All members of a group receive the same mark. If a member believes that contributions were seriously unequal, he or she must tell the tutor before the project is handed in. The tutor may then award individual marks on the basis of the evidence.”\n\nTHE COMPLAINT\nDaniel writes that he produced “about seventy per cent” of the report. He attaches the editing log of the shared document. It credits him with 71 per cent of the words. He did not speak to the tutor before handing in, because he “did not want to be the one who tells on people”. He adds that Mira “contributed nothing whatsoever”.\n\nTHE OTHERS\nMira appears in the log with 2 per cent. She says that she took all the water samples, on six mornings, starting at five. The sample sheets carry her signature and the times. She sent her results to Daniel by telephone message, and he typed them in.\nTobias (15 per cent) says that Daniel rewrote his chapter overnight without asking. He preferred his own version.\nHye-jin (12 per cent) made the maps. The log counts a map as nought words. She has asked us not to turn this into “a trial of Mira”.\n\nTHE TUTOR\n“I noticed that the style was very even, and I put it down to good teamwork. If Daniel had come to me in time, I would have looked into it. The report’s weakness was its argument, not the amount of work. The samples were the best part.”\n\nWHAT THE PANEL MAY DO\nWe may confirm the mark, refer the project back to the tutor for individual marks, or recommend a change to the course. We may not raise one student’s mark at our own discretion. We may not lower anybody’s.\n\nA NOTE FROM THE CHAIR\nTwo other groups have complained this year about the same rule, and for the same reason: nobody wants to accuse a friend before the work is finished. Whatever we decide on Daniel, that should concern us.",
+      "questions": [
+        {
+          "prompt": "What does the figure of 71 per cent actually measure?",
+          "options": [
+            "How much of the work Daniel did",
+            "How much of the text Daniel thought of",
+            "How much of the text Daniel typed"
+          ],
+          "answer_index": 2,
+          "explanation": "The log counts words entered. He typed in Mira’s results and rewrote Tobias’s chapter, and maps count as nought."
+        },
+        {
+          "prompt": "What contradicts the claim about Mira?",
+          "options": [
+            "The signed sheets from the six mornings",
+            "The share of words that the log credits her with",
+            "The request that Hye-jin made to the panel"
+          ],
+          "answer_index": 0,
+          "explanation": "The sheets carry her signature and the times. The tutor calls the samples the best part of the report."
+        },
+        {
+          "prompt": "Why does Tobias’s statement weaken Daniel’s case?",
+          "options": [
+            "It shows that Tobias wrote more than the log records",
+            "It shows that some of Daniel’s share replaced others’ work",
+            "It shows that Daniel was asked to correct the chapter"
+          ],
+          "answer_index": 1,
+          "explanation": "Daniel rewrote a finished chapter overnight without asking, and this raised his own percentage."
+        },
+        {
+          "prompt": "What stands in the way of individual marks, according to the rule?",
+          "options": [
+            "Daniel did not raise the matter in time",
+            "Daniel could not name a witness",
+            "Daniel’s share was under three quarters"
+          ],
+          "answer_index": 0,
+          "explanation": "The tutor must be told “before the project is handed in”. Daniel explains why he kept silent, but he did keep silent."
+        },
+        {
+          "prompt": "What does the chair’s note suggest?",
+          "options": [
+            "The panel has been too strict with other groups",
+            "The tutor should have noticed the problem himself",
+            "The rule asks for something students hardly ever do"
+          ],
+          "answer_index": 2,
+          "explanation": "Three groups have now failed to speak up, “for the same reason: nobody wants to accuse a friend before the work is finished”."
+        }
+      ]
+    },
+    {
+      "kind": "reply",
+      "title": "Draft the decision",
+      "instructions": "Say what the panel decides about the mark and which rule this rests on. Explain what the log can and cannot show. Correct the claim about Mira without attacking Daniel. Then recommend one change to the course that would make it easier to speak up in time.",
+      "prompt_text": "DRAFT DECISION: Joint project, group 7",
+      "estimated_minutes": 12,
+      "min_words": 90,
+      "goal": "The decision follows from the published rule, uses the evidence fairly and turns a weakness of the system into a recommendation.",
+      "model_answer": "The panel confirms the mark of 62 for all four members. Under the published rule, individual marks are possible only if the tutor is told before the project is handed in. Daniel did not do this, and he has told us openly why. We accept that he worked hard. However, the log counts typed words. It does not show who took the samples, who drew the maps or whose chapter was replaced. The signed sample sheets prove that Mira worked on six mornings, so the statement that she contributed nothing is not correct. The panel is concerned that students are expected to accuse each other. We recommend that every member should describe his or her own contribution in a short confidential form halfway through the project.",
+      "points": [
+        {
+          "label": "State the decision on the mark",
+          "any": [
+            "confirm*",
+            "remain*",
+            "stands",
+            "unchanged",
+            "not change",
+            "not be changed",
+            "same mark",
+            "62",
+            "uphold",
+            "not refer",
+            "cannot raise",
+            "keep the mark",
+            "not to change",
+            "no change",
+            "can’t raise"
+          ]
+        },
+        {
+          "label": "Base it on the rule",
+          "any": [
+            "rule",
+            "handbook",
+            "before the project",
+            "before it was handed in",
+            "before handing in",
+            "in time",
+            "too late",
+            "deadline",
+            "in advance"
+          ]
+        },
+        {
+          "label": "Explain the limits of the log",
+          "any": [
+            "typed",
+            "typing",
+            "words",
+            "maps",
+            "does not show",
+            "cannot show",
+            "does not record",
+            "counts",
+            "only records",
+            "measures",
+            "not measure",
+            "cannot record",
+            "can record",
+            "doesn’t show",
+            "can’t show",
+            "doesn’t record",
+            "can’t record"
+          ]
+        },
+        {
+          "label": "Correct the claim about Mira",
+          "any": [
+            "sample*",
+            "sheets",
+            "six mornings",
+            "mornings",
+            "signature",
+            "signed"
+          ]
+        },
+        {
+          "label": "Recommend a change",
+          "any": [
+            "recommend*",
+            "suggest*",
+            "propose*",
+            "in future",
+            "in the future",
+            "we advise",
+            "halfway",
+            "confidential*",
+            "should be asked",
+            "next year"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Explain it to Daniel",
+      "instructions": "Daniel has read the decision and stops you in the corridor. Recognise what is true in his complaint. Explain why the log was not enough, without repeating what the others said about him in confidence. Tell him what his complaint has changed.",
+      "prompt_text": "Daniel: So the lesson is that I should have done a quarter of the work and gone to bed.",
+      "estimated_minutes": 5,
+      "min_words": 40,
+      "goal": "Daniel feels that his effort was seen, understands the real obstacle and learns that his complaint had an effect.",
+      "model_answer": "No, and I’d be sorry if you took that from it. Nobody on the panel doubted that you spent more nights on that report than anyone else. But the log only shows who typed, and it can’t tell us who did the rest. And the tutor should have heard from you before you handed it in. I know that’s a lot to ask, and that’s exactly what we’ve told the course. Because of your complaint, we’ve recommended a confidential form halfway through.",
+      "points": [
+        {
+          "label": "Explain why the log was not enough",
+          "any": [
+            "typing",
+            "words",
+            "counts",
+            "maps",
+            "samples",
+            "percentage",
+            "71",
+            "seventy one",
+            "doesn't show",
+            "can't show",
+            "numbers",
+            "log*",
+            "type*",
+            "only shows",
+            "figure",
+            "other work",
+            "the water",
+            "measured",
+            "river",
+            "part of the work",
+            "does not show",
+            "cannot show",
+            "can not show"
+          ]
+        },
+        {
+          "label": "Say what the complaint has changed",
+          "any": [
+            "recommend*",
+            "form",
+            "suggested",
+            "proposed",
+            "change the",
+            "changed",
+            "next year",
+            "other groups",
+            "in future",
+            "confidential*",
+            "because of you",
+            "thanks to you",
+            "the course",
+            "new rule",
+            "check",
+            "halfway",
+            "half way",
+            "other students",
+            "next group*",
+            "next time",
+            "from now on",
+            "private*",
+            "anonym*",
+            "new"
+          ]
+        }
+      ]
+    }
+  ]
+}

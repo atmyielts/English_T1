@@ -1,135 +1,273 @@
 {
   "item": {
     "slug": "b1-work-around-water-shutoff",
-    "title": "Work around a water shutoff",
+    "title": "Your flatmate owes you money",
     "level": "B1",
     "mission_type": "problem_solving",
-    "context_text": "Your building will have a planned water shutoff. Your housemate works nights and has not seen the notice.",
-    "objective_text": "Explain the change and negotiate access to the flat for a separate repair.",
-    "target_grammar": "From and until for a time range. Could you and would it be possible for requests.",
+    "context_text": "You share a flat with Emre. You pay the bills, and he gives you half. He hasn’t given you anything for two months, and he always says “next week”. Today there was a yellow letter from the water company, and there isn’t enough money in your account.",
+    "objective_text": "Ask a friend for money clearly, react when the situation is different from what you thought and make a plan together.",
     "target_vocabulary": [
-      "shutoff",
-      "valve",
-      "pressure",
-      "access",
-      "caretaker"
+      "to owe",
+      "bill",
+      "due",
+      "to cut off",
+      "account",
+      "to pay back",
+      "in instalments"
     ],
     "success_conditions": [
-      "Explain the change and negotiate access to the flat for a separate repair.",
-      "Give the start time",
-      "Give the end time",
-      "Say to fill something before the shutoff",
-      "Request Wednesday",
-      "Request 9 am",
-      "Confirm a resident will be home"
-    ]
+      "Understand what will happen and when",
+      "Tell Emre the amount and the deadline",
+      "Listen to his reason",
+      "Agree on a plan that you can both keep"
+    ],
+    "cultural_note": "When you ask a friend for money, give the exact amount and the day. “You still owe me something” is easy to forget. “It’s 138 euros, and I need it by Thursday” isn’t."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Check the details",
-      "instructions": "Read the message and use its details to answer the questions.",
-      "prompt_text": "BUILDING NOTICE\nWater will be off from 1 pm to 4 pm on Tuesday while a main valve is replaced. Fill any containers before 1 pm. Pressure may be low for half an hour after service returns. The caretaker can check a separate leak in flat 14 only with a resident present. Available appointments: Tuesday 2 pm or Wednesday 9 am.",
-      "target_skill_key": "reading.detail",
+      "title": "Read the yellow letter",
+      "instructions": "Find out what has to be paid, by when, and what happens if nobody pays. Then look at your own notes under the letter.",
       "estimated_minutes": 3,
+      "prompt_text": "LAST REMINDER\n\nFlat 9, Mill Street 31\nAmount due: 96 euros\n\nWe’ve written to you twice, and we haven’t received your payment. Please pay by Thursday, 6 p.m. If we don’t get the money by then, we’ll have to turn off your water on Friday morning. It costs 40 euros to turn it on again.\n\nAre you in difficulties? Call us before Thursday. We can often agree on smaller payments, but not after the water has been cut off.\n\nYOUR NOTES\nWater 96\nElectricity 120 (paid by me)\nInternet 60 (paid by me)\nTotal 276, so Emre’s half is 138\nIn my account until the end of the month: 70 euros\nEmre’s new headphones: ???",
       "questions": [
         {
-          "prompt": "Why might the shower still run slowly at 4:15 pm on Tuesday?",
+          "prompt": "What happens if nobody does anything this week?",
           "options": [
-            "The flat's leak checks finish at 4:15.",
-            "The water shutoff actually starts at 4 pm.",
-            "Pressure may stay low for a short time after 4 pm."
-          ],
-          "answer_index": 2,
-          "explanation": "The notice allows another half-hour of low pressure after the scheduled restoration at 4 pm."
-        },
-        {
-          "prompt": "What is required for the check in flat 14?",
-          "options": [
-            "A resident needs to be there.",
-            "The main valve must still be off.",
-            "The caretaker needs a written leak report."
+            "There will be no water from Friday",
+            "There will be another letter",
+            "The bill will go up on Thursday"
           ],
           "answer_index": 0,
-          "explanation": "The notice explicitly requires a resident to be present for access."
+          "explanation": "If the money isn’t there by Thursday, 6 p.m., the water will be turned off on Friday morning."
+        },
+        {
+          "prompt": "Why can’t you simply pay the water bill yourself?",
+          "options": [
+            "The company wants both of you to pay",
+            "You have already paid it once",
+            "You haven’t got enough money"
+          ],
+          "answer_index": 2,
+          "explanation": "The bill is 96 euros, and you have only 70 euros until the end of the month."
+        },
+        {
+          "prompt": "Why is it better to call the company before Thursday?",
+          "options": [
+            "The letter may be a mistake",
+            "They won’t agree to smaller payments later",
+            "They give a discount to people who call"
+          ],
+          "answer_index": 1,
+          "explanation": "Smaller payments are possible, “but not after the water has been cut off”."
+        },
+        {
+          "prompt": "Why did you write “new headphones: ???”?",
+          "options": [
+            "You wonder how he can afford them",
+            "You want to buy the same ones",
+            "You think that he has lost them"
+          ],
+          "answer_index": 0,
+          "explanation": "He says that he can’t pay his half, but he seems to have money for headphones."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Warn your housemate",
-      "instructions": "Tell your housemate the shutoff hours and suggest a practical step for before the work.",
-      "prompt_text": "Housemate: Will there be water when I get home on Tuesday?",
-      "target_skill_key": "writing.task_completion",
+      "title": "Write to Emre",
+      "instructions": "Emre is out. Write him a message that he can’t misunderstand: how much he owes you, what the letter says, and by when you need the money. Be clear, but don’t insult him.",
+      "prompt_text": "Emre: Hey! Did you see that there’s cake in the fridge? Help yourself!",
       "estimated_minutes": 5,
-      "goal": "Give the window and suggest preparing water in advance.",
+      "min_words": 40,
+      "goal": "Emre knows the amount, the deadline and what will happen without the money.",
+      "model_answer": "Thanks for the cake, but we need to talk about money. There’s a letter from the water company. If we don’t pay 96 euros by Thursday, they’ll turn off the water on Friday. You owe me 138 euros for two months. I haven’t got enough in my account. Can you give me the money by Wednesday evening, please?",
       "points": [
         {
-          "label": "Give the start time",
+          "label": "Say how much he owes",
           "any": [
-            "1 pm",
-            "1:00",
-            "13:00",
-            "one"
+            "138",
+            "276",
+            "half",
+            "96",
+            "euros",
+            "euro"
           ]
         },
         {
-          "label": "Give the end time",
+          "label": "Say what will happen",
           "any": [
-            "4 pm",
-            "4:00",
-            "16:00",
-            "four"
+            "water",
+            "cut off",
+            "turn off",
+            "turned off",
+            "no shower",
+            "cut us off",
+            "40"
           ]
         },
         {
-          "label": "Say to fill something before the shutoff",
+          "label": "Say by when",
           "any": [
-            "fill",
-            "filled",
-            "store some water",
-            "save some water"
+            "thursday",
+            "wednesday",
+            "tomorrow",
+            "tonight",
+            "today",
+            "friday",
+            "before",
+            "by the",
+            "this week",
+            "deadline"
+          ]
+        },
+        {
+          "label": "Ask him to pay",
+          "any": [
+            "can you",
+            "could you",
+            "please",
+            "you owe",
+            "i need",
+            "pay",
+            "transfer",
+            "give me",
+            "send me",
+            "you have to",
+            "you must",
+            "bring",
+            "you’ve to"
           ]
         }
-      ],
-      "model_answer": "It will be off from 1 pm until 4 pm on Tuesday. Can you fill a bottle before 1? The pressure may still be low for a little while after four."
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read Emre’s answer",
+      "instructions": "You expected an excuse. This is something else. Read it twice before you decide how you feel.",
+      "estimated_minutes": 3,
+      "prompt_text": "I’ve started this message four times.\n\nI lost my job in September. The restaurant closed. I didn’t tell you, because you work so hard for your exams, and I didn’t want you to think, “Great, now I’ve got a flatmate without money.” Every morning I put on my jacket, said goodbye and went to the library to look for work.\n\nThe headphones were a present from my sister. She doesn’t know either.\n\nHere’s how things are. I have 50 euros today. On Monday I start in the kitchen of the school in Garden Street. It’s only four hours a day, but it’s real, I’ve signed the contract. They pay on the fifteenth. I’ll get about 500 euros.\n\nI know that I should have told you two months ago. If you want me to move out, I’ll understand. But if I can stay, I’ll do anything. I can cook every evening. You know I’m good at that.\n\nI’m sitting on the stairs outside our door, because I didn’t want to come in before you’d read this.",
+      "questions": [
+        {
+          "prompt": "Why did Emre go to the library every morning?",
+          "options": [
+            "He was studying for his exams",
+            "He was working there without a contract",
+            "He was hiding the fact that he had no job"
+          ],
+          "answer_index": 2,
+          "explanation": "He pretended to go to work, and he looked for a job in the library."
+        },
+        {
+          "prompt": "What was wrong with your idea about the headphones?",
+          "options": [
+            "He had bought them before September",
+            "He hadn’t paid for them himself",
+            "They were cheaper than you thought"
+          ],
+          "answer_index": 1,
+          "explanation": "They were a present from his sister."
+        },
+        {
+          "prompt": "Together you have 120 euros today. What can you do with that?",
+          "options": [
+            "Pay the water bill now",
+            "Pay back everything that he owes you",
+            "Wait, and pay the bill and the 40 euros next week"
+          ],
+          "answer_index": 0,
+          "explanation": "You have 70 and he has 50 euros. The water bill is 96 euros. The bill and the 40 euros together would be 136."
+        },
+        {
+          "prompt": "From when can Emre pay you back?",
+          "options": [
+            "From this Thursday",
+            "From next Monday",
+            "From the fifteenth"
+          ],
+          "answer_index": 2,
+          "explanation": "He starts on Monday, but the school pays on the fifteenth."
+        }
+      ]
     },
     {
       "kind": "speak",
-      "title": "Book the leak check",
-      "instructions": "You cannot be home on Tuesday. Request Wednesday at 9 and confirm that you can give the caretaker access.",
-      "prompt_text": "Caretaker: Which appointment would suit you?",
-      "target_skill_key": "speaking.task_completion",
+      "title": "Open the door",
+      "instructions": "Emre is sitting on the stairs. Say what you feel about his message. Then suggest what you will do about the water bill this week, and how he can pay back the rest.",
+      "prompt_text": "Emre: So … shall I pack my things?",
       "estimated_minutes": 3,
-      "goal": "Make an appointment and confirm access.",
+      "min_words": 28,
+      "goal": "Emre knows where he stands, and the water stays on.",
+      "model_answer": "No, come in! I’m not angry because of the money. I’m a bit sad that you didn’t tell me. Let’s pay the water bill together tonight: you give 50 euros and I’ll give 46. You can pay me back the rest in two parts, after the fifteenth. And yes, please cook!",
       "points": [
         {
-          "label": "Request Wednesday",
+          "label": "React to his message",
           "any": [
-            "Wednesday",
-            "the next morning"
+            "come in",
+            "stay",
+            "no",
+            "don’t",
+            "sorry",
+            "angry",
+            "sad",
+            "understand",
+            "should have told",
+            "glad",
+            "happy",
+            "friend*",
+            "thank*",
+            "trust",
+            "congratulations",
+            "worried",
+            "not fair",
+            "disappointed",
+            "do not"
           ]
         },
         {
-          "label": "Request 9 am",
+          "label": "Solve the water bill",
           "any": [
-            "9 am",
-            "9:00",
-            "nine"
+            "water",
+            "bill",
+            "96",
+            "50",
+            "46",
+            "together",
+            "tonight",
+            "company",
+            "call them",
+            "pay it",
+            "pay now",
+            "today",
+            "thursday"
           ]
         },
         {
-          "label": "Confirm a resident will be home",
+          "label": "Agree on how he pays back the rest",
           "any": [
-            "I'll be home",
-            "I will be home",
-            "I'll be there",
-            "I will be there",
-            "let you in"
+            "fifteenth",
+            "15th",
+            "15",
+            "pay me back",
+            "pay back",
+            "later",
+            "rest",
+            "every month",
+            "next month",
+            "each month",
+            "half",
+            "step by step",
+            "little by little",
+            "instalment*",
+            "when you get",
+            "parts",
+            "first money",
+            "salary",
+            "cook*",
+            "by the end"
           ]
         }
-      ],
-      "model_answer": "Could we do Wednesday at nine, please? I'll be home to let you in and show you where the leak is."
+      ]
     }
   ]
 }

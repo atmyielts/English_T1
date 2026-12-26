@@ -5,7 +5,7 @@
     "level": "A1",
     "mission_type": "travel",
     "context_text": "One adult and two children want a short boat ride. You have ten pounds and a card.",
-    "objective_text": "Work out the cost and arrange the group’s tickets.",
+    "objective_text": "Find the right boat, buy three tickets and tell the parent about it.",
     "target_vocabulary": [
       "adult",
       "child",
@@ -14,28 +14,29 @@
       "card"
     ],
     "success_conditions": [
-      "Work out the cost and arrange the group’s tickets.",
-      "Give the new departure",
-      "Set the meeting place",
-      "Give the total cost"
+      "Give the new boat time",
+      "Say where to meet",
+      "Give the total cost",
+      "Say why you used the card",
+      "Say who is travelling"
     ]
   },
   "children": [
     {
       "kind": "read",
       "title": "Read the boat notice",
-      "instructions": "Read closely and use the details to answer.",
+      "instructions": "You need tickets for one adult and two children. Look at the prices and the times.",
       "prompt_text": "Adults: six pounds. Children: three pounds. The boat leaves at eleven and twelve. Pay at the desk by the river.",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "What is the cost for two children?",
           "options": [
-            "Three pounds",
+            "Six pounds",
             "Nine pounds",
-            "Six pounds"
+            "Three pounds"
           ],
-          "answer_index": 2,
+          "answer_index": 0,
           "explanation": "Two children at three pounds each cost six pounds."
         },
         {
@@ -53,28 +54,28 @@
     {
       "kind": "listen",
       "title": "Hear the ticket seller",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
+      "instructions": "Listen to the man at the desk. Which boat can you take? How can you pay?",
       "prompt_text": "The eleven o’clock boat is full, but the twelve o’clock boat has room. We can take cards and cash, but please use one way to pay.",
       "estimated_minutes": 3,
       "questions": [
         {
-          "prompt": "Which departure still has space?",
+          "prompt": "Which boat still has room?",
           "options": [
-            "Twelve o’clock",
             "Eleven o’clock",
+            "Twelve o’clock",
             "Both"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "explanation": "The seller says the eleven o’clock boat is full."
         },
         {
           "prompt": "Can you pay part in cash and part by card?",
           "options": [
-            "No, choose one way to pay",
+            "Yes, if you buy one ticket",
             "Yes, if a child pays",
-            "Yes, if you buy one ticket"
+            "No, choose one way to pay"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "explanation": "The seller asks for one way to pay."
         }
       ]
@@ -82,32 +83,44 @@
     {
       "kind": "speak",
       "title": "Ask the seller for tickets",
-      "prompt_text": "You are ready to buy the tickets and you have your card.",
-      "instructions": "Name the time, who is travelling, and how you want to pay. Check that you can say the numbers clearly.",
-      "goal": "Give an actionable response to what you just learned.",
+      "prompt_text": "Ticket seller: Hello! Which boat would you like?",
+      "instructions": "The eleven o’clock boat is full, so ask for the next one. Say who is travelling and how you want to pay.",
+      "goal": "The seller can sell you the right three tickets for a boat with free seats.",
       "estimated_minutes": 4,
-      "min_words": 16,
+      "min_words": 12,
       "model_answer": "Three tickets for the twelve o’clock boat, please. One adult and two children. Can I pay by card? Do we get on here?",
       "points": [
         {
-          "label": "State the group size",
+          "label": "Say who is travelling",
           "any": [
-            "one adult and two children",
-            "one adult and two child tickets"
+            "adult*",
+            "children",
+            "kids",
+            "child",
+            "three tickets",
+            "3 tickets",
+            "three people",
+            "3 people",
+            "three of us"
           ]
         },
         {
-          "label": "State the departure",
+          "label": "Say which boat you want",
           "any": [
-            "twelve o’clock",
-            "twelve o'clock",
-            "noon"
+            "twelve",
+            "12",
+            "12pm",
+            "12am",
+            "12 00",
+            "noon",
+            "midday"
           ]
         },
         {
-          "label": "Ask for card payment",
+          "label": "Say how you want to pay",
           "any": [
-            "pay by card"
+            "card",
+            "cash"
           ]
         }
       ]
@@ -115,32 +128,69 @@
     {
       "kind": "reply",
       "title": "Send a message to the children’s parent",
-      "prompt_text": "Tell the parent the new time and where to meet. Explain why you used the card and how much you paid.",
-      "instructions": "Give the facts before adding a friendly closing. Check that the parent can find you using only the message.",
-      "goal": "Work out the cost and arrange the group’s tickets.",
+      "prompt_text": "Parent: Hi! Are you on the boat now? Where can I meet you all?",
+      "instructions": "Say which boat you are taking and where to meet. Say how much you paid and why you used the card (you had only ten pounds in cash).",
+      "goal": "The parent knows the new boat time, the meeting place and what the tickets cost.",
       "estimated_minutes": 10,
-      "min_words": 35,
+      "min_words": 25,
       "model_answer": "The eleven o’clock boat is full, so we are taking the boat at noon. Meet us by the desk at the river. The three tickets cost twelve pounds. I only had ten pounds in cash, so I paid by card.",
       "points": [
         {
-          "label": "Give the new departure",
+          "label": "Give the new boat time",
           "any": [
-            "at noon",
-            "at twelve"
+            "twelve",
+            "12",
+            "12pm",
+            "12am",
+            "12 00",
+            "noon",
+            "midday"
           ]
         },
         {
-          "label": "Set the meeting place",
+          "label": "Say where to meet",
           "any": [
-            "desk at the river",
-            "desk by the river"
+            "desk",
+            "river",
+            "ticket office"
           ]
         },
         {
           "label": "Give the total cost",
           "any": [
             "twelve pounds",
-            "£12"
+            "12 pounds",
+            "paid 12",
+            "paid twelve",
+            "cost 12",
+            "cost twelve",
+            "costs 12",
+            "costs twelve",
+            "were 12",
+            "are 12",
+            "was 12",
+            "tickets 12",
+            "total 12",
+            "is 12",
+            "pay 12",
+            "of 12",
+            "twelve in total",
+            "for 12",
+            "twelve altogether"
+          ]
+        },
+        {
+          "label": "Say why you used the card",
+          "any": [
+            "cash",
+            "ten pounds",
+            "10 pounds",
+            "only had",
+            "only have",
+            "had only",
+            "have only",
+            "not enough",
+            "enough"
           ]
         }
       ]

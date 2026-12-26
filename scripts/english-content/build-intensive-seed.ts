@@ -1,4 +1,5 @@
 import { coreUnitMinutes, intensiveLevels, intensiveSkills, type IntensiveSkill, type Unit } from '../../supabase/functions/_shared/english-intensive.ts';
+import { splitGuide } from './intensive-unit.ts';
 
 const [directory, output] = Deno.args;
 if (!directory || !output) throw Error('Usage: build-intensive-seed.ts <content directory> <migration file or --check>');
@@ -31,17 +32,8 @@ for (const level of intensiveLevels) {
     };
 
     try {
-      const unit = JSON.parse(Deno.readTextFileSync(`${directory}/${id}`).replace(/^\uFEFF/, '')) as Unit;
-      const intro: string[] = [];
-      const guide = { ...unit.guide };
-      for (const paragraph of unit.summary.split(/\r?\n\s*\r?\n/)) {
-        const prefix = paragraph.match(/^([a-z]+)(?:\s+\(when available\))?:\s+/i);
-        const skill = prefix?.[1]?.toLowerCase() as IntensiveSkill | undefined;
-        if (prefix && skill && intensiveSkills.includes(skill)) guide[skill] = paragraph.slice(prefix[0].length);
-        else intro.push(paragraph);
-      }
-      unit.summary = intro.join('\n\n');
-      unit.guide = guide;
+      const unit = splitGuide(JSON.parse(Deno.readTextFileSync(`${directory}/${id}`).replace(/^\uFEFF/, '')) as Unit);
+      const guide = unit.guide ?? {};
       text(unit.slug, 'slug', 120);
       check(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(unit.slug), 'invalid slug');
       check(unit.level === level && entry.name === `${unit.slug}.json`, 'level and filename must match the dossier');

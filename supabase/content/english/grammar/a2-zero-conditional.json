@@ -1,0 +1,187 @@
+{
+  "item": {
+    "slug": "a2-zero-conditional",
+    "title": "If you heat ice, it melts",
+    "level": "A2",
+    "focus_area": "zero-conditional",
+    "explanation_text": "Use if with two present verbs for things that are always true: “If you heat ice, it melts.” “If I drink coffee at night, I can't sleep.” One thing happens, and the other always follows.\n\nYou can put the if-part first or second. When it is first, write a comma after it: “If the baby cries, her father picks her up.” “Her father picks the baby up if she cries.” In these sentences, when has almost the same meaning as if.\n\nYou can also give an instruction in the second part: “If you feel ill, stay at home.”\n\nDo not use will after if in this kind of sentence. And for one possible event in the future, change the second part: “If it rains tomorrow, we will stay at home.” That is a different pattern, about one day, not about every time.\n\nIn Russian, both parts can be in the future: “Если нагреешь лёд, он растает.” Uzbek also uses one form for present and future in the second part (eriydi). So learners add will to both parts. For a fact that is always true, English needs two simple presents.",
+    "contrast_text": "“If I eat nuts, I get ill” is true every time. “If I eat this, I will get ill” is about one piece of food now.",
+    "common_error_pattern": "Putting will after if (“If you will press this, it opens”). In Russian the if-part often has a future verb, so will feels natural. For general facts, use the present in both parts: “If you press this, it opens.”",
+    "tags": [
+      "A2",
+      "zero conditional",
+      "if and when",
+      "facts"
+    ],
+    "examples": [
+      {
+        "bad": "If you will heat ice, it melts.",
+        "good": "If you heat ice, it melts."
+      },
+      {
+        "bad": "If my son is tired, he cry.",
+        "good": "If my son is tired, he cries."
+      },
+      {
+        "bad": "The light comes on if you will open the door.",
+        "good": "The light comes on if you open the door."
+      },
+      {
+        "bad": "When I am drink coffee late, I can't sleep.",
+        "good": "When I drink coffee late, I can't sleep."
+      }
+    ],
+    "status": "published",
+    "sort_order": 500
+  },
+  "children": [
+    {
+      "drill_type": "fill",
+      "title": "The green button",
+      "instructions": "Choose the right form.",
+      "prompt_text": "If you press the green button, the light ___ on. (comes / came)",
+      "accepted_answers": [
+        "comes"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "fill",
+      "title": "A good guard dog",
+      "instructions": "Choose the right form.",
+      "prompt_text": "If someone ___ at the door, our dog barks. (will knock / knocks)",
+      "accepted_answers": [
+        "knocks"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Too many games",
+      "instructions": "Choose the right form.",
+      "prompt_text": "My eyes hurt if I ___ at a screen all day. (look / looks)",
+      "accepted_answers": [
+        "look"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "fill",
+      "title": "An art lesson",
+      "instructions": "Write the right form of the verb in brackets.",
+      "prompt_text": "If you ___ blue and yellow paint, you get green. (mix)",
+      "accepted_answers": [
+        "mix"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Balcony plants",
+      "instructions": "Write the right form of the words in brackets.",
+      "prompt_text": "Plants die if they ___ water. (not / get)",
+      "accepted_answers": [
+        "don't get",
+        "do not get"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "fill",
+      "title": "Late coffee",
+      "instructions": "Write the right form of the verb in brackets.",
+      "prompt_text": "When my grandfather ___ coffee in the evening, he can't sleep. (drink)",
+      "accepted_answers": [
+        "drinks"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "fill",
+      "title": "In the gym",
+      "instructions": "Write the right form of the verb in brackets to give an instruction.",
+      "prompt_text": "If you feel dizzy, ___ and rest. (stop)",
+      "accepted_answers": [
+        "stop"
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "Milk in summer",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "If you will leave milk in the sun, it goes bad.",
+      "accepted_answers": [
+        "If you leave milk in the sun, it goes bad."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "error_correction",
+      "title": "A nervous speaker",
+      "instructions": "Find the mistake and write the whole sentence correctly.",
+      "prompt_text": "When she is nervous, she talk very fast.",
+      "accepted_answers": [
+        "When she is nervous, she talks very fast.",
+        "When she's nervous, she talks very fast."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "word_order",
+      "title": "The back door",
+      "instructions": "Make a sentence with all the words.",
+      "prompt_text": "the alarm / you / if / open / rings / this door",
+      "accepted_answers": [
+        "The alarm rings if you open this door.",
+        "If you open this door, the alarm rings."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A dead battery",
+      "instructions": "Join the two ideas in one sentence. Start with If.",
+      "prompt_text": "You don't charge the phone. It switches off.",
+      "accepted_answers": [
+        "If you don't charge the phone, it switches off.",
+        "If you do not charge the phone, it switches off."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "Old cartoons",
+      "instructions": "Join the two ideas in one sentence. Start with When.",
+      "prompt_text": "I watch old cartoons. I always laugh.",
+      "accepted_answers": [
+        "When I watch old cartoons, I always laugh."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    },
+    {
+      "drill_type": "transformation",
+      "title": "A sign for visitors",
+      "instructions": "Write one instruction for visitors. Start with If.",
+      "prompt_text": "The red light is on. Don't open the door.",
+      "accepted_answers": [
+        "If the red light is on, don't open the door.",
+        "If the red light is on, do not open the door."
+      ],
+      "status": "published",
+      "target_skill_key": "grammar.zero-conditional"
+    }
+  ]
+}

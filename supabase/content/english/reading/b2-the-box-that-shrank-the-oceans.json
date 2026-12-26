@@ -1,0 +1,133 @@
+{
+  "item": {
+    "slug": "b2-the-box-that-shrank-the-oceans",
+    "title": "The Box That Shrank the Oceans",
+    "level": "B2",
+    "summary": "How a plain metal box changed the price of sending goods by sea, and why it took years to do so.",
+    "content_markdown": "On 26 April 1956 a converted oil tanker called the Ideal X left Newark, New Jersey, for Houston in Texas. She carried liquid cargo in her tanks, as usual. Above the tanks, workers had built an extra deck, and on it stood fifty-eight metal boxes, each about the size of a truck trailer. The man who had paid for all this, Malcom McLean, was no sailor. He had made his money in road haulage.\n\nTo see why the boxes mattered, it helps to picture what loading a ship had involved until then. Sacks, barrels, crates and bundles arrived at the dock separately and were moved separately. Gangs of men lowered them into the hold and found a place for each one beside things of quite different shapes. At the other end, another gang did the same work in reverse. It was skilled, heavy and slow, and a ship earned nothing while it lay beside the quay. Goods got wet, got broken and quite often disappeared.\n\nA figure often quoted for loading a ship in this way is between five and six dollars a ton. For the Ideal X, the figure given is about sixteen cents. The crane driver did not need to know what was in a box, and neither did anybody else. Goods were packed once, where they were made, and unpacked once, where they were wanted.\n\nFor years after that voyage, though, the box was an expensive idea in the wrong surroundings. Cranes, lorries, railway wagons and ships had all been built for something else, and rival companies used boxes of different sizes that would not fit one another’s equipment. A container becomes truly useful only when everybody agrees about its length and its corners, so that any crane can lift any box. Reaching that agreement took years of argument in committee rooms. It made far less exciting news than the first voyage, which would have meant little without it.\n\nNor did everybody gain. The old docks of London and New York had grown up with thousands of workers living within walking distance of the ships. Container terminals needed few people and a great deal of flat land for stacking, and the trade moved to places that could offer it. Whole neighbourhoods lost the work they had lived on for generations. Shoppers on the other side of the world noticed only that shirts and radios were getting cheaper.\n\nThe next time a lorry with a container on it stops beside you at the traffic lights, look at the corners. There is not much else to see: no engine, and no moving parts except the doors at one end. But each corner is a block of steel with holes in it, and those holes are what the committees spent years on. A crane in one port takes hold of them, then the fittings on a ship, then a crane in another port, and nobody along the way has to ask what is inside.",
+    "category": "History",
+    "theme": "the shipping container",
+    "tone": "sky",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "historical account",
+      "word_count": 494
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the writer’s main point about the container?",
+        "options": [
+          "It was a brilliant invention whose effects were felt as soon as it was used.",
+          "It was a simple object that mattered once a whole system had been built round it.",
+          "It was a cheap idea that succeeded because rivals were slow to copy it.",
+          "It was a clever development that has done more harm than good overall."
+        ],
+        "answer_index": 1,
+        "explanation": "The box itself is described as very simple. Its effects came only after cranes, vehicles and sizes had been made to work together."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why was it so cheap to load the Ideal X?",
+        "options": [
+          "Each box could be moved without anyone handling the goods inside.",
+          "The ship carried far fewer goods than an ordinary cargo vessel did.",
+          "The men who loaded it were paid less than other dock workers were.",
+          "The goods had been chosen because they were light and hard to break."
+        ],
+        "answer_index": 0,
+        "explanation": "The third paragraph says nobody needed to know what was in a box: goods were packed once and unpacked once, so the slow separate handling disappeared."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “an expensive idea in the wrong surroundings” suggest about the early container?",
+        "options": [
+          "It was stored in places where it was easily damaged.",
+          "It was tried in a country that had no need of it.",
+          "It was used between ports that were too far apart.",
+          "It did not suit the equipment that already existed."
+        ],
+        "answer_index": 3,
+        "explanation": "The next sentence explains the phrase: cranes, lorries, wagons and ships had all been built for something else."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What does the writer suggest about the agreement on standard sizes?",
+        "options": [
+          "It came too late to help the companies that had asked for it.",
+          "It was mainly a victory for McLean over the companies he competed with.",
+          "It mattered as much as the voyage that people prefer to remember.",
+          "It caused more argument than such a small question really deserved."
+        ],
+        "answer_index": 2,
+        "explanation": "The writer says the agreement made less exciting news, but that the first voyage “would have meant little without it”."
+      },
+      {
+        "id": "q5",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "McLean had spent his working life at sea.",
+        "answer": "false",
+        "explanation": "He “was no sailor” and had made his money in road haulage."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "The first voyage of the Ideal X brought McLean a profit.",
+        "answer": "not_given",
+        "explanation": "The passage gives the cost of loading, but never says whether the voyage made or lost money."
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.detail",
+        "prompt": "Compared with the old docks, container terminals needed more space and fewer workers.",
+        "answer": "true",
+        "explanation": "Terminals “needed few people and a great deal of flat land for stacking”."
+      },
+      {
+        "id": "q8",
+        "type": "headings",
+        "skill": "reading.main_idea",
+        "prompt": "Choose the best heading for each numbered paragraph.",
+        "options": [
+          "One lift instead of many",
+          "A port that refused to change",
+          "Slow work that earned the ship nothing",
+          "Those who paid for cheaper goods",
+          "An idea waiting for others to agree"
+        ],
+        "items": [
+          {
+            "paragraph": 2,
+            "answer_index": 2
+          },
+          {
+            "paragraph": 3,
+            "answer_index": 0
+          },
+          {
+            "paragraph": 4,
+            "answer_index": 4
+          },
+          {
+            "paragraph": 5,
+            "answer_index": 3
+          }
+        ],
+        "explanation": "Paragraph 2 describes the old loading, paragraph 3 the saving, paragraph 4 the need for common standards and paragraph 5 the lost dock work."
+      }
+    ]
+  },
+  "children": []
+}

@@ -7,75 +7,107 @@
     "context_text": "A programme draft assigns sole authorship of a collaborative mural to the guest artist. The artist, youth group, and designer all have different documented contributions.",
     "objective_text": "Prepare a credit that is fair to the contributors and usable in one line.",
     "target_vocabulary": [
-      "attribution",
-      "facilitator",
-      "design credit",
-      "collective",
-      "acknowledge"
+      "credit",
+      "mural",
+      "lettering",
+      "border",
+      "contributor",
+      "collective name"
     ],
     "success_conditions": [
-      "Prepare a credit that is fair to the contributors and usable in one line."
+      "Credit the young people as a group",
+      "Say what the guest artist did",
+      "Say what the designer did",
+      "Recognise her own work",
+      "Name what the group did"
     ]
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the situation",
-      "instructions": "Read the information and answer both questions.",
-      "prompt_text": "PROJECT NOTE\nGuest artist S. Yunusova facilitated three workshops and painted the connecting borders. The youth group chose the theme and painted twelve central panels. T. Reed designed the lettering and was hired as a contractor. The launch announcement calls the mural ‘by S. Yunusova’. The commission agreement says named contributors should be credited according to what they did, and the youth group requested a collective credit.",
-      "estimated_minutes": 4,
+      "title": "Read the draft and the project file",
+      "instructions": "One name is printed under a picture that many hands have made. Go through the project file month by month, and note who did what.",
+      "prompt_text": "PROGRAMME DRAFT, PAGE 4\n“Crossing the Canal”, a mural by S. Yunusova. Opening on Saturday at 3 p.m.\n\nFROM THE PROJECT FILE\nMarch. The youth group (eleven members, aged 14 to 17) turns down three themes suggested by the council and chooses its own: the footbridge that was closed when they were small.\nApril. Guest artist S. Yunusova runs three workshops on scale and colour. She tells me afterwards that she “mostly held the ladder”.\nMay. The group paints the twelve central panels. When it becomes clear that the panels do not line up, Ms Yunusova paints the borders that join them, working alone for nine evenings.\nMay. T. Reed, a signwriter, is paid to design the lettering along the bottom. The group does the actual painting of the letters.\n\nFROM THE AGREEMENT\n“Each contributor shall be credited for what he or she did.” The word “artist” is not defined.\n\nCORRESPONDENCE\nThe group wants to appear under a collective name, The Canal Street Painters, and not as a list. Two parents had asked for their children’s names to be printed, but after talking to the group they changed their minds. Ms Yunusova has not complained about the draft. She has not seen it. Mr Reed has, and he would like it to be clear that he designed the letters and did not paint them, “because other signwriters will look at the edges”.\n\nPRACTICAL\nThe printer needs the final text by noon on Thursday. There is room for one sentence under the title. A longer note can go on the website, where nobody is counting words. Please do not solve the problem by leaving everybody out: a mural by no one would please nobody, and the council has promised that visitors will be told who made it.",
+      "estimated_minutes": 6,
       "questions": [
         {
-          "prompt": "What is the main problem with the launch announcement?",
+          "prompt": "What is the main problem with the draft?",
           "options": [
-            "It credits an individual for contributions made by several parties",
-            "It uses a surname rather than full legal name",
-            "It omits an exact date for each workshop"
-          ],
-          "answer_index": 0,
-          "explanation": "The current credit erases the youth group's central work and the lettering contribution."
-        },
-        {
-          "prompt": "Which approach best follows the commission agreement?",
-          "options": [
-            "List the exact hours each person worked",
-            "Give the artist a separate title and omit the contractor",
-            "Name the group collectively and attribute the individual contributions precisely"
+            "It leaves out the name of the council that paid for it",
+            "It uses an initial instead of the artist’s first name",
+            "It gives one person credit for the work of several"
           ],
           "answer_index": 2,
-          "explanation": "The agreement asks for contribution-specific credits, and the group wants collective attribution."
+          "explanation": "The group chose the theme and painted the panels, and T. Reed designed the letters, but only S. Yunusova is named."
+        },
+        {
+          "prompt": "What does the remark about the ladder suggest?",
+          "options": [
+            "She thinks the group did most of the work",
+            "She was unhappy with how the workshops were organised",
+            "She was not allowed to choose the colours"
+          ],
+          "answer_index": 0,
+          "explanation": "By joking that she “mostly held the ladder”, she gives the credit to the young people."
+        },
+        {
+          "prompt": "Why does Mr Reed want exact wording?",
+          "options": [
+            "He has not been paid for the design yet",
+            "He doesn’t want to be judged on the brushwork",
+            "He would like more space than the others"
+          ],
+          "answer_index": 1,
+          "explanation": "Other signwriters “will look at the edges”, and the edges were painted by the group, not by him."
+        },
+        {
+          "prompt": "How should the young people be named?",
+          "options": [
+            "As a list of eleven names in the programme",
+            "As “local teenagers”, without any name",
+            "As The Canal Street Painters"
+          ],
+          "answer_index": 2,
+          "explanation": "The group asked for its collective name, and the parents agreed in the end."
         }
       ]
     },
     {
       "kind": "reply",
       "title": "Propose a replacement credit",
-      "prompt_text": "Programme editor: We can make room for one full sentence. What should it say?",
+      "prompt_text": "Programme editor: There’s room for one sentence under the title. What should it say, and why?",
       "instructions": "Write a ready-to-print credit and a short explanation for the editor.",
-      "goal": "Credit each contribution precisely.",
+      "goal": "The editor can print a sentence that is accurate for all three contributors and understands the reason.",
       "estimated_minutes": 5,
       "min_words": 44,
-      "model_answer": "Suggested credit: The youth group chose the theme and painted the main panels, S. Yunusova facilitated the workshops and painted the connecting borders, and T. Reed designed the lettering. This gives the group the collective credit it requested and distinguishes the facilitator's work from the lettering commission.",
+      "model_answer": "Suggested credit: “Theme and panels by The Canal Street Painters, workshops and borders by S. Yunusova, lettering designed by T. Reed.” This gives the group the collective name it asked for and says exactly what the guest artist and the signwriter did, which is what the agreement requires. A longer note could go on the website.",
       "points": [
         {
-          "label": "Credit the youth group collectively",
+          "label": "Credit the young people as a group",
           "any": [
+            "canal street painters",
             "youth group",
-            "young artists"
+            "young painters",
+            "young people",
+            "young artists",
+            "the group",
+            "collective"
           ]
         },
         {
-          "label": "Attribute workshops or borders to the guest artist",
+          "label": "Say what the guest artist did",
           "any": [
-            "facilitated",
-            "borders",
-            "workshops"
+            "border*",
+            "workshop*",
+            "facilitat*"
           ]
         },
         {
-          "label": "Attribute lettering to the designer",
+          "label": "Say what the designer did",
           "any": [
-            "lettering"
+            "lettering",
+            "letters",
+            "reed"
           ]
         }
       ]
@@ -83,35 +115,56 @@
     {
       "kind": "speak",
       "title": "Explain the edit tactfully",
-      "prompt_text": "Guest artist: Why was the existing credit changed?",
+      "prompt_text": "S. Yunusova: I’ve just seen the new wording. Why isn’t it simply my name any more?",
       "instructions": "Recognise the artist's work and state why the credit is now shared.",
-      "goal": "Make a tactful case for specific attribution.",
+      "goal": "The artist feels that her own work is respected and accepts that the others are named too.",
       "estimated_minutes": 3,
       "min_words": 25,
       "model_answer": "We still recognise your workshops and the borders you painted. The group also originated the theme and made the panels, so the revised line names each contribution without taking away from yours.",
       "points": [
         {
-          "label": "Recognise the artist's contribution",
+          "label": "Recognise her own work",
           "any": [
-            "facilitation",
-            "workshop",
-            "borders"
+            "workshop*",
+            "border*",
+            "evenings",
+            "saved",
+            "you led",
+            "without you",
+            "your work",
+            "your part",
+            "nine evenings",
+            "nine nights",
+            "your borders",
+            "you painted",
+            "you taught",
+            "you joined",
+            "help*",
+            "you did"
           ]
         },
         {
-          "label": "Name the group's original work",
+          "label": "Name what the group did",
           "any": [
-            "panels",
-            "theme"
-          ]
-        },
-        {
-          "label": "Explain shared credit positively",
-          "any": [
-            "recognise",
-            "recognize",
-            "credit",
-            "contribution"
+            "panel*",
+            "theme",
+            "subject",
+            "they painted",
+            "they chose",
+            "they did",
+            "idea",
+            "young people",
+            "the group",
+            "painters",
+            "the topic",
+            "the bridge",
+            "footbridge",
+            "chose",
+            "painted the",
+            "they made",
+            "eleven",
+            "teenagers",
+            "canal street"
           ]
         }
       ]

@@ -1,139 +1,296 @@
 {
   "item": {
     "slug": "a2-send-a-friend-to-an-alternate-skating-session",
-    "title": "Send a friend to an alternate skating session",
+    "title": "“I’ve never stood on ice”",
     "level": "A2",
     "mission_type": "social",
-    "context_text": "A skating rink has cancelled your chosen session. Your friend has rented skates and has a bus home at six.",
-    "objective_text": "Choose an alternative with enough time to skate and return the equipment.",
+    "context_text": "On Saturday you want to go ice-skating with three friends: Bek, Lena and Rustam. It was Rustam’s idea. All week he has told everybody how good he is. Now the ice rink has changed its times, and Rustam writes a message only to you.",
+    "objective_text": "Help a friend who has told a silly story, and give him courage on the ice.",
     "target_vocabulary": [
-      "entry",
-      "skates",
-      "refund",
-      "rink",
-      "register"
+      "ice rink",
+      "beginner",
+      "to skate",
+      "to borrow",
+      "the truth",
+      "to hold on to",
+      "silly"
     ],
     "success_conditions": [
-      "Choose an alternative with enough time to skate and return the equipment.",
-      "Include the registration time",
-      "Mention the rental return",
-      "Name the finish time"
-    ]
+      "Find the right time for a beginner",
+      "Tell Rustam what you would do",
+      "Find out what the others really think",
+      "Help Rustam on the ice"
+    ],
+    "cultural_note": "If you’ve said something that isn’t true, a short sentence is enough: “OK, that wasn’t true. Sorry!” When you laugh about it first, the others usually laugh with you and not at you."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the new timetable",
-      "instructions": "Read closely and use the details to answer.",
-      "prompt_text": "Saturday’s three o’clock session has been cancelled. Your ticket works at four or at half past five. Each session lasts one hour. Rental skates must be returned by six.",
+      "title": "Read the notice and the messages",
+      "instructions": "First read the news from the ice rink. Then read what your friends write. What is Rustam’s problem?",
       "estimated_minutes": 3,
+      "prompt_text": "ICE RINK: THIS SATURDAY\nSorry, there’s no skating at three o’clock. You can use your ticket at one of these times:\n4:00 to 5:00 FAST ICE. For good skaters. Loud music!\n5:30 to 6:30 FIRST STEPS. For beginners. Two teachers help you. You can borrow a big plastic penguin and hold on to it.\n\nGROUP CHAT\nBek: Fast Ice at four! Rustam, that’s perfect for you!\nLena: Rustam will be the star.\n\nRUSTAM, ONLY TO YOU\nHelp! I’ve never stood on ice in my life. I wanted to say something interesting on Monday, and then I couldn’t stop. What can I do now?",
       "questions": [
         {
-          "prompt": "Which session can finish before six?",
+          "prompt": "Which time is best for Rustam?",
           "options": [
-            "Half past five",
-            "Both",
-            "Four o’clock"
+            "Three o’clock",
+            "Four o’clock",
+            "Half past five"
           ],
           "answer_index": 2,
-          "explanation": "The four o’clock session ends at five, and the later one ends at half past six."
+          "explanation": "“First Steps” at 5:30 is for beginners, and Rustam has never stood on ice."
         },
         {
-          "prompt": "How long is each session?",
+          "prompt": "What can you do with a plastic penguin at the ice rink?",
           "options": [
-            "Half an hour",
-            "Two hours",
-            "One hour"
-          ],
-          "answer_index": 2,
-          "explanation": "The timetable gives an hour."
-        }
-      ]
-    },
-    {
-      "kind": "listen",
-      "title": "Hear the attendant’s instructions",
-      "instructions": "Listen twice. First identify the update, then check the details you need.",
-      "prompt_text": "If you change to four, register at the desk fifteen minutes before. You can keep your rental receipt. If you can’t come at either time, bring your unused ticket to the desk for a refund.",
-      "estimated_minutes": 3,
-      "questions": [
-        {
-          "prompt": "When should a four o’clock skater register?",
-          "options": [
-            "3:45",
-            "4:15",
-            "5:00"
+            "Hold on to it",
+            "Win it in a game",
+            "Buy it for a child"
           ],
           "answer_index": 0,
-          "explanation": "Fifteen minutes before four is a quarter to four."
+          "explanation": "“You can borrow a big plastic penguin and hold on to it.”"
         },
         {
-          "prompt": "What do people bring if they need a refund?",
+          "prompt": "Why does Rustam need help?",
           "options": [
-            "The unused ticket",
-            "The rental receipt only",
-            "A new ticket"
+            "He has lost his ticket for Saturday",
+            "His story about skating isn’t true",
+            "He doesn’t like Bek and Lena"
           ],
-          "answer_index": 0,
-          "explanation": "The attendant asks for the unused ticket."
-        }
-      ]
-    },
-    {
-      "kind": "speak",
-      "title": "Confirm a replacement ticket",
-      "prompt_text": "The attendant is waiting to hear which session you want.",
-      "instructions": "Ask to transfer to four o’clock. Check that your current rental receipt can be used.",
-      "goal": "Give an actionable response to what you just learned.",
-      "estimated_minutes": 4,
-      "min_words": 22,
-      "model_answer": "Could we change our tickets to the four o’clock session? We have already rented skates. Can we keep the same rental receipt for the new time?",
-      "points": [
-        {
-          "label": "Ask for the earlier replacement",
-          "any": [
-            "four o’clock",
-            "four o'clock",
-            "4 p.m."
-          ]
-        },
-        {
-          "label": "Mention the rental receipt",
-          "any": [
-            "rental receipt"
-          ]
+          "answer_index": 1,
+          "explanation": "He told everybody how good he is, but he has never skated."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Write the plan to your friend",
-      "prompt_text": "Your friend has not yet heard about the cancellation.",
-      "instructions": "Include the meeting deadline and why the four o’clock slot works. Give your friend time to return the skates before the bus.",
-      "goal": "Choose an alternative with enough time to skate and return the equipment.",
-      "estimated_minutes": 11,
-      "min_words": 40,
-      "model_answer": "The three o’clock slot was cancelled. Let’s meet at the rink desk at 3:45 and register for four. That session finishes at five, so we can return our rental skates before your six o’clock bus. Keep your rental receipt for the desk.",
+      "title": "Answer Rustam",
+      "instructions": "Answer his question: is it a good idea to say that he’s ill? Tell him what you would do. Then write something kind, so that he feels better.",
+      "prompt_text": "Rustam: Please answer quickly! Bek wants to change our tickets now. Shall I say that I’m ill?",
+      "estimated_minutes": 4,
+      "min_words": 24,
+      "goal": "Rustam knows what you think, and he feels less alone with his problem.",
+      "model_answer": "No, please don’t! Just tell them the truth. You can write, “Sorry, I can’t skate, but I want to learn.” There’s a session with teachers at half past five. Bek and Lena are your friends. They’ll laugh for a minute, and then they’ll help you.",
       "points": [
         {
-          "label": "Include the registration time",
+          "label": "Answer his question",
           "any": [
-            "3:45",
-            "quarter to four"
+            "no",
+            "don’t",
+            "do not",
+            "not a good",
+            "bad idea",
+            "better not",
+            "yes",
+            "ok",
+            "okay",
+            "you can",
+            "you could",
+            "you should",
+            "not ill",
+            "the truth"
           ]
         },
         {
-          "label": "Mention the rental return",
+          "label": "Tell him what to do",
           "any": [
-            "return our rental skates",
-            "return the skates"
+            "truth",
+            "tell them",
+            "tell bek",
+            "tell the",
+            "tell everybody",
+            "tell everyone",
+            "write",
+            "first steps",
+            "beginner*",
+            "half past five",
+            "5 30",
+            "teacher*",
+            "penguin*",
+            "learn",
+            "come with",
+            "you can",
+            "you should",
+            "you could",
+            "i would",
+            "i’d"
           ]
         },
         {
-          "label": "Name the finish time",
+          "label": "Write something kind",
           "any": [
-            "finishes at five",
-            "ends at five"
+            "friend*",
+            "laugh*",
+            "funny",
+            "help you",
+            "with you",
+            "together",
+            "don’t worry",
+            "nobody",
+            "everybody",
+            "everyone",
+            "not bad",
+            "happens",
+            "me too",
+            "like you",
+            "i can’t",
+            "love",
+            "it’s ok",
+            "it’s okay",
+            "not a problem",
+            "no problem",
+            "fun",
+            "understand",
+            "do not worry",
+            "i cannot",
+            "i can not",
+            "it is ok",
+            "it is okay"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read the group chat again",
+      "instructions": "Ten minutes later Rustam writes to everybody. Read the answers. Who else has a secret?",
+      "estimated_minutes": 3,
+      "prompt_text": "Rustam: OK, listen. I can’t skate. I’ve never tried it. I’m sorry.\nBek: WHAT? And your silver cup?\nRustam: It’s my cousin’s cup. He got it for swimming.\nLena: Oh, thank you, Rustam! I can’t skate either! You all sounded so good, and I was afraid to say it.\nBek: So I’m the only one? I learned when I was four. My grandfather made ice in our garden every winter.\nLena: You had ice in your GARDEN?\nBek: OK, no Fast Ice. We’ll all go to First Steps. I want to see Rustam with a penguin.\nLena: Two penguins, please!",
+      "questions": [
+        {
+          "prompt": "What is true about the silver cup?",
+          "options": [
+            "Somebody else got it for swimming",
+            "Rustam got it for skating",
+            "Bek’s grandfather gave it to him"
+          ],
+          "answer_index": 0,
+          "explanation": "“It’s my cousin’s cup. He got it for swimming.”"
+        },
+        {
+          "prompt": "Why does Lena thank Rustam?",
+          "options": [
+            "He has bought her a ticket",
+            "Now she can tell the truth too",
+            "He wants to teach her"
+          ],
+          "answer_index": 1,
+          "explanation": "She can’t skate either, but she was afraid to say it."
+        },
+        {
+          "prompt": "Who can really skate?",
+          "options": [
+            "Rustam’s cousin",
+            "Lena",
+            "Bek"
+          ],
+          "answer_index": 2,
+          "explanation": "Bek learned it when he was four, on the ice in his garden. We only know that the cousin can swim."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Help Rustam on the ice",
+      "instructions": "It’s Saturday, and you’re all on the ice. Rustam is holding the wall with both hands. Calm him down. Tell him what to do with his hands or his feet, and offer your help.",
+      "prompt_text": "Rustam: I can’t move! Everybody’s looking at me! I want to go home!",
+      "estimated_minutes": 3,
+      "min_words": 18,
+      "goal": "Rustam lets go of the wall and takes his first step.",
+      "model_answer": "Nobody’s looking, Rustam. Everybody here is a beginner! Give me your hand. Now take one very small step, like a penguin. Good! I’m next to you, and I won’t let you fall.",
+      "points": [
+        {
+          "label": "Calm him down",
+          "any": [
+            "nobody*",
+            "no one*",
+            "don’t worry",
+            "relax",
+            "it’s ok",
+            "it’s okay",
+            "it’s all right",
+            "slow*",
+            "you can",
+            "fine",
+            "beginner*",
+            "breathe",
+            "easy",
+            "good",
+            "great",
+            "not looking",
+            "aren’t looking",
+            "don’t be",
+            "calm",
+            "stay",
+            "everyone",
+            "wait",
+            "no problem",
+            "do not worry",
+            "it is ok",
+            "it is okay",
+            "it is all right",
+            "do not be"
+          ]
+        },
+        {
+          "label": "Tell him what to do",
+          "any": [
+            "foot",
+            "feet",
+            "knee",
+            "knees",
+            "hand",
+            "hands",
+            "step",
+            "steps",
+            "look at me",
+            "look at the",
+            "penguin",
+            "small",
+            "push",
+            "slide",
+            "walk",
+            "stand",
+            "hold",
+            "let go",
+            "left",
+            "right",
+            "the wall",
+            "take my"
+          ]
+        },
+        {
+          "label": "Offer your help",
+          "any": [
+            "i’ve got",
+            "holding you",
+            "won’t fall",
+            "won’t let",
+            "catch you",
+            "i’ll",
+            "i will",
+            "i’m here",
+            "i am here",
+            "with you",
+            "together",
+            "help",
+            "my hand",
+            "my arm",
+            "i can",
+            "let’s",
+            "let me",
+            "next to you",
+            "teacher",
+            "we’ll",
+            "we can",
+            "your hand",
+            "behind you",
+            "i have got",
+            "will not fall",
+            "will not let",
+            "let us",
+            "we will"
           ]
         }
       ]

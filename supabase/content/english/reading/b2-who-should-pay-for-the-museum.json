@@ -1,0 +1,118 @@
+{
+  "item": {
+    "slug": "b2-who-should-pay-for-the-museum",
+    "title": "Who Should Pay for the Museum?",
+    "level": "B2",
+    "summary": "A writer who loves free museums takes the strongest arguments against them seriously.",
+    "content_markdown": "When I was nineteen I changed trains twice a month in a city where I knew nobody. The wait was fifty minutes. The national gallery was four minutes from the station and cost nothing, so I went in, walked past several hundred famous paintings and sat in front of the same small picture of a woman reading a letter. I must have seen it thirty times. If there had been a ticket to buy, I would have seen it once.\n\nI think of those visits whenever somebody proposes that national museums should charge at the door. The proposal is not a foolish one, and people who dislike it, as I do, ought to answer it properly.\n\nIt goes like this. Nothing is free. If visitors do not pay for the roof, the guards and the heating, taxpayers do, and that includes the taxpayers who never set foot in the building. These are often people with less money than the visitors. When entry charges were removed at England’s national museums in December 2001, visits rose sharply. In a survey the following year, about a quarter of adults in the poorest social groups said they had been to a museum or gallery in the past year, compared with about a fifth before. Among managers and professionals it was about three in five. A bus driver, the argument runs, is helping to pay for a lawyer’s pleasant Sunday, and for a tourist’s as well.\n\nI find that uncomfortable, and I don’t think it can be waved away. But look at what it actually shows. A price at the door was not the only thing keeping people out. There are also working hours, bus fares, and the feeling, which some buildings seem designed to produce, that you are about to touch something you shouldn’t. Bringing back the ticket would remove none of these. It would add the old obstacle to the ones that were left.\n\nA charge would also change the kind of visit people make. Those who have paid want their money’s worth. They stay three hours, they see everything, and by the end they are looking at the floor. Free entry allows twenty minutes with one object. It lets a parent leave when a child has had enough. It turns a museum from an event into a place, somewhat like a park, and nobody asks whether the people who use the park have earned it.\n\nThere are things I would give up. I have no objection to paying for special exhibitions. If a museum is short of money, a voluntary charge for visitors from abroad seems to me fair enough. And I would tell any museum director who is proud of having no ticket desk to go and count the evenings on which a person with a job can get in. An open door that shuts at five is a present to those who were already standing beside it.",
+    "category": "Society",
+    "theme": "free entry to museums",
+    "tone": "peach",
+    "read_time_minutes": 3,
+    "is_hot": false,
+    "metadata": {
+      "genre": "argument with a counter-view",
+      "word_count": 487
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "mcq",
+        "skill": "reading.main_idea",
+        "prompt": "What is the writer’s overall position?",
+        "options": [
+          "Museums should charge everyone except those who live nearby.",
+          "Free entry has clearly failed and should now be brought to an end.",
+          "Free entry is worth keeping, although it does not solve every problem.",
+          "Free entry would work if museums stopped holding special exhibitions."
+        ],
+        "answer_index": 2,
+        "explanation": "The writer defends free entry but admits that other obstacles remain, and criticises museums that close too early."
+      },
+      {
+        "id": "q2",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "Why does the writer begin with the story of the train journeys?",
+        "options": [
+          "To show a use of a museum that a ticket would have prevented",
+          "To explain how a lonely student first became interested in art",
+          "To suggest that museums should always be built near stations",
+          "To prove that one good painting is worth more than hundreds"
+        ],
+        "answer_index": 0,
+        "explanation": "The writer says that with a ticket the picture would have been seen once, not thirty times."
+      },
+      {
+        "id": "q3",
+        "type": "mcq",
+        "skill": "reading.detail",
+        "prompt": "What does the survey mentioned in the third paragraph show?",
+        "options": [
+          "Visits by the poorest groups fell after the charges had been removed.",
+          "More people from the poorest groups went than before, but still fewer than in others.",
+          "Managers and professionals stopped visiting when entry became free.",
+          "Taxpayers in every group were in favour of keeping the entry charges."
+        ],
+        "answer_index": 1,
+        "explanation": "The figure for the poorest groups rose from about a fifth to about a quarter, against about three in five for managers and professionals."
+      },
+      {
+        "id": "q4",
+        "type": "mcq",
+        "skill": "reading.vocabulary",
+        "prompt": "What does “waved away” mean in the fourth paragraph?",
+        "options": [
+          "Explained in simpler words",
+          "Shown to be completely true",
+          "Kept for a later discussion",
+          "Dismissed as unimportant"
+        ],
+        "answer_index": 3,
+        "explanation": "The writer finds the argument uncomfortable and thinks it needs a real answer, so it cannot simply be dismissed."
+      },
+      {
+        "id": "q5",
+        "type": "mcq",
+        "skill": "reading.inference",
+        "prompt": "What criticism of museum directors is made in the last paragraph?",
+        "options": [
+          "They charge too much for special exhibitions.",
+          "They are too proud to ask visitors for money.",
+          "They forget people who are at work in the daytime.",
+          "They would rather have tourists than local visitors."
+        ],
+        "answer_index": 2,
+        "explanation": "Directors who are proud of free entry are told to count the evenings on which someone with a job can get in."
+      },
+      {
+        "id": "q6",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "The writer thinks the case for charging deserves a serious answer.",
+        "answer": "true",
+        "explanation": "The writer says the proposal “is not a foolish one” and that its opponents “ought to answer it properly”.",
+        "variant": "yes_no"
+      },
+      {
+        "id": "q7",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "The writer would refuse any charge for visitors from abroad.",
+        "answer": "false",
+        "explanation": "A voluntary charge for them seems “fair enough”.",
+        "variant": "yes_no"
+      },
+      {
+        "id": "q8",
+        "type": "tfng",
+        "skill": "reading.inference",
+        "prompt": "Parks cost the taxpayer more than national museums do.",
+        "answer": "not_given",
+        "explanation": "Parks are used as a comparison, but the writer says nothing about what they cost.",
+        "variant": "yes_no"
+      }
+    ]
+  },
+  "children": []
+}

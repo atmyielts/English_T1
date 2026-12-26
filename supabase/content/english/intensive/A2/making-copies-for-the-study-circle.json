@@ -1,400 +1,478 @@
 {
   "slug": "making-copies-for-the-study-circle",
-  "title": "Making copies for the study circle",
+  "title": "Copies for the English club",
   "level": "A2",
-  "summary": "The study circle has changed how it shares worksheets written by its own members. Use an email, a print job slip and a late update to work out the final copy counts. Then explain the change, revise a handover and make a print checklist that can be sorted by job stage.",
+  "summary": "An English club changes the way it shares its lessons. Read an email from the teacher and a page from a club member about how things used to be. Talk about the past and now. Then write a short plan about what to print when somebody’s request changes.",
   "documents": [
     {
-      "title": "Email from the class coordinator",
-      "text": "Subject: Worksheet sets for Thursday\n\nHi Sam,\n\nPlease get the copies ready for our Thursday study circle. This week's set has three worksheets: Bus Times, Market Prices and My Weekly Plan. Our group wrote all three. We used to put a few sets on each table, and people shared them. Now each of our 14 learners gets one set to write on and take home. Two learners have asked for large print, so they count as two of the 14. Please make just one answer key for everyone to check in class. Keep it beside the whiteboard during the lesson. It stays in the room when learners take their sets home.\n\nThanks,\nMara"
+      "title": "An email from the teacher",
+      "text": "Subject: Copies for Thursday\n\nHi Sam,\n\nThank you for helping with the copies this week. We used to print everything for everybody, but we used too much paper. Half of it went in the bin! Now most people read the lesson on their phones, and we only print for people who ask.\n\nThis Thursday, twelve people are coming. The lesson has two parts: a story (two pages) and a word game (one page).\n\nHere is what I need:\n• The story: five copies. The other seven people will read it on their phones.\n• The word game: six copies. People play it in pairs, so two people can share one copy.\n• One large-print copy of the story for Mr Lee. His eyes are not very good, and he can’t read small letters. Please count this one with the five.\n\nPlease print on both sides of the paper. The printer in the library is cheaper than the one in the shop, but it closes at five.\n\nPut the copies in the blue folder and leave it on my desk.\n\nThanks a lot!\nMara"
     },
     {
-      "title": "Thursday print desk job slip",
-      "text": "Job name: Thursday Study Circle\n\nLearner sets: Start with 12 standard sets and 2 large-print sets. A set has one copy of each of the three worksheets. Put the worksheets in this order: Bus Times, Market Prices, My Weekly Plan. Add a blue cover to each standard set and a yellow cover to each large-print set. Clip each set at the top. Print one copy of the answer key. Leave it loose in the tray marked Class Key. Keep it out of the learner sets.\n\nCollection: Pick up the standard sets from the front counter after 3:00. Pick up the large-print sets and the key from the side shelf after 3:30. The desk closes at 4:15."
+      "title": "The club then and now",
+      "text": "MY ENGLISH CLUB\nby Olga, club member for nine years\n\nWhen I joined this club, there were only four of us. We used to meet in a café on Friday evenings. It was always noisy, and the waiter used to correct our English! He was from Scotland.\n\nWe didn’t use to have books. Our teacher, Mr Brown, used to write everything by hand. His letters were beautiful, but nobody could read them. One day he wrote “kitchen”, and we all read “chicken”. We talked about a “big white chicken with a table” for ten minutes.\n\nNow everything is different. The club has thirty members, and we meet in the library on Thursdays. We read on our phones, listen to songs and play word games. I don’t miss the old papers, but I miss the café and the waiter.\n\nOne thing is the same. After every lesson, we still have tea together. Mr Brown is eighty now, and he still comes. He doesn’t teach, but he brings biscuits. And he still writes the name of the biscuits by hand."
     }
   ],
   "recordings": [
     {
-      "title": "Mara's phone message about large print",
-      "text": "Hi Sam, it's Mara. I'm calling before the print desk starts on our job. Two more learners asked for large print this morning. They were already on our list, so we still have fourteen people. Please move those two from the standard list to the large-print list. Let the print desk know before they start. Keep the same three worksheets in every set, and keep the covers as planned. We still need only one answer key for the class. When you tell the print desk the new numbers, give them both numbers. They need the new total for each version so they can make fewer standard sets and more large-print sets."
+      "title": "Mara calls Sam",
+      "text": "Sam: Hello?\nMara: Hi, Sam, it’s Mara. Have you printed the copies?\nSam: Not yet. I’m going to the library after lunch.\nMara: Oh, good! There’s a change. Three new people are coming on Thursday, so there will be fifteen of us.\nSam: OK. How many copies do we need now?\nMara: Two of the new people want the story on paper. So please make seven, not five.\nSam: Seven stories. And is one of them still the large one for Mr Lee?\nMara: Yes, that’s right. And we need eight copies of the word game.\nSam: Eight? But fifteen people make seven pairs and one more.\nMara: One group can have three people, but I’d like an extra copy on the wall.\nSam: Got it. Seven stories, one of them large, and eight word games. Where should I put them?\nMara: Don’t leave them on my desk. My room is closed on Wednesday. Give them to Olga, please.\nSam: No problem. I’ll send you a photo when they’re ready."
     },
     {
-      "title": "Sam's group voice note from the print desk",
-      "text": "Quick update for the Thursday group. It's 3:20, and I've just picked up all ten standard sets from the front counter. Each set is clipped and has a blue cover. I'm taking them to the classroom now. The print desk has finished the four large-print sets, and the yellow covers are on. Those sets are still on the side shelf with the class key. I can't collect them until 3:30. I've set a reminder to go back at 3:45. If you're in the room when I arrive with the blue sets, please leave them on the front table so I can count them again before class."
+      "title": "Sam talks about his job",
+      "text": "Hi, I’m Sam. I’m eighteen, and I help the English club with the copies. It isn’t a real job, but I get free lessons, so I’m happy.\n\nI used to make a lot of mistakes. Once I printed forty copies of the wrong story! It was for the children’s class, about a little duck. The adults read it anyway, and they loved it. Another time I forgot to check the paper, and everything came out pink.\n\nNow I have a system. Before I print, I write three things on a small card: what, how many and who for. I make one copy first and look at it. Is it the right page? Are the letters big enough? Then I print the others.\n\nI used to think that it was boring work. I don’t think so now. Last week Mr Lee told me something nice. He said, “For years I used to sit in the lesson and listen, because I couldn’t read the page. Now I can read it myself.” So I always make his copy first."
     }
   ],
   "reading": [
     {
-      "prompt": "Read Email from the class coordinator once for the main idea. Then reread the lines about sharing. What is Mara asking Sam to prepare?",
+      "prompt": "Read “An email from the teacher”. Why does the club print fewer copies now?",
       "options": [
-        "A few worksheet sets for learners to share at their tables",
-        "One set for each table and a key for each learner",
-        "One worksheet set for each learner and one class key",
-        "A set of answer keys for learners to take home"
-      ],
-      "answer": 2,
-      "explanation": "Mara says each of the 14 learners gets a set and the class uses one answer key."
-    },
-    {
-      "prompt": "In Email from the class coordinator, how many standard sets does the first plan need? Note the total and the number who asked for large print.",
-      "options": [
-        "12",
-        "2",
-        "14",
-        "16"
-      ],
-      "answer": 0,
-      "explanation": "The two large-print learners are part of the group of 14, leaving 12 who need standard sets."
-    },
-    {
-      "prompt": "According to Email from the class coordinator, where should the answer key go during the lesson?",
-      "options": [
-        "On a learner's table to take home",
-        "Inside the first large-print set",
-        "At the print desk for learners to visit",
-        "Beside the whiteboard in the classroom"
-      ],
-      "answer": 3,
-      "explanation": "Mara says to keep the key beside the whiteboard during the lesson and leave it in the room."
-    },
-    {
-      "prompt": "Reread the packing lines in Thursday print desk job slip. Which note is correct for a large-print set?",
-      "options": [
-        "Blue cover, Bus Times first, clip at the top",
-        "Yellow cover, Bus Times first, clip at the top",
-        "Yellow cover, My Weekly Plan first, clip at the top",
-        "Yellow cover, Bus Times first, leave the pages loose"
+        "Nobody reads the stories.",
+        "They used too much paper.",
+        "The printer is broken.",
+        "Paper is too expensive for Mara."
       ],
       "answer": 1,
-      "explanation": "The slip gives large-print sets yellow covers, puts Bus Times first and says to clip each set at the top."
+      "explanation": "Mara says they used too much paper, and half of it went in the bin."
     },
     {
-      "prompt": "In Thursday print desk job slip, what are the two collection lines for? Make a short note of the place and time on each line.",
+      "prompt": "How many people will read the story on their phones?",
       "options": [
-        "They show when each group of sets will arrive in class.",
-        "They show when the desk starts printing each version.",
-        "They show where and when each part of the job can be picked up.",
-        "They show where to put the worksheets after class."
+        "Six",
+        "Twelve",
+        "Five",
+        "Seven"
       ],
-      "answer": 2,
-      "explanation": "The lines give pickup places and times for the standard sets, the large-print sets and the key."
+      "answer": 3,
+      "explanation": "There are twelve people. Five have paper copies, and the other seven use phones."
     },
     {
-      "prompt": "You arrive at the desk at 3:10. Using Thursday print desk job slip, what can you pick up then?",
+      "prompt": "Why are six copies of the word game enough?",
       "options": [
-        "The standard sets from the front counter",
-        "The large-print sets from the side shelf",
-        "The class key from the tray on the side shelf",
-        "Both versions of the learner sets"
+        "Two people share one copy.",
+        "Six people play on their phones.",
+        "The game has two pages.",
+        "Six people don’t like games."
       ],
       "answer": 0,
-      "explanation": "Standard sets can be picked up after 3:00, and the side shelf items can be picked up after 3:30."
+      "explanation": "People play in pairs, so twelve people need six copies."
+    },
+    {
+      "prompt": "How many normal copies of the story does Sam need?",
+      "options": [
+        "Six",
+        "Four",
+        "One",
+        "Five"
+      ],
+      "answer": 1,
+      "explanation": "Five copies in total, and one of these is Mr Lee’s large one. So four are normal."
+    },
+    {
+      "prompt": "Read “The club then and now”. Where did the club use to meet?",
+      "options": [
+        "In a library",
+        "In a school",
+        "In a café",
+        "In Mr Brown’s house"
+      ],
+      "answer": 2,
+      "explanation": "Olga writes, “We used to meet in a café on Friday evenings.”"
+    },
+    {
+      "prompt": "Why did they talk about a “big white chicken”?",
+      "options": [
+        "The waiter told them a funny story.",
+        "They were hungry after the lesson.",
+        "They couldn’t read the teacher’s writing.",
+        "There was a picture on the wall."
+      ],
+      "answer": 2,
+      "explanation": "Mr Brown wrote “kitchen”, but they read “chicken”."
+    },
+    {
+      "prompt": "What does Olga miss?",
+      "options": [
+        "The café and the waiter",
+        "The word games",
+        "The old papers",
+        "The Thursday lessons"
+      ],
+      "answer": 0,
+      "explanation": "She says, “I miss the café and the waiter.”"
+    },
+    {
+      "prompt": "What is still the same in the club?",
+      "options": [
+        "Mr Brown teaches them.",
+        "They have only four members.",
+        "They meet on Fridays.",
+        "They drink tea together."
+      ],
+      "answer": 3,
+      "explanation": "After every lesson, they still have tea together."
     }
   ],
   "listening": [
     {
-      "prompt": "Listen to Mara's phone message about large print for the main point. What does she want Sam to tell the print desk?",
+      "prompt": "Listen to “Mara calls Sam”. What is the change?",
       "options": [
-        "Two learners have left the group.",
-        "The print desk should add two more worksheets to every set.",
-        "The class needs a second answer key.",
-        "Two learners are changing from standard to large print."
-      ],
-      "answer": 3,
-      "explanation": "Mara says two more learners asked for large print and were already on the list."
-    },
-    {
-      "prompt": "Listen again to Mara's phone message about large print. Use the starting counts in the Thursday print desk job slip. Write the old and new counts in two columns. Which new counts should Sam give the desk?",
-      "options": [
-        "12 standard and 4 large-print",
-        "10 standard and 4 large-print",
-        "10 standard and 2 large-print",
-        "14 standard and 4 large-print"
-      ],
-      "answer": 1,
-      "explanation": "Moving two learners from the original 12 standard sets to the original two large-print sets gives 10 and four."
-    },
-    {
-      "prompt": "In Mara's phone message about large print, why does Mara ask Sam to give both numbers?",
-      "options": [
-        "The desk charges for the two versions at different times.",
-        "The group needs to choose two different pickup places.",
-        "The desk must make fewer standard sets and more large-print sets.",
-        "Sam needs to tell two groups what time class starts."
+        "The library is closed.",
+        "The lesson is on another day.",
+        "More people are coming.",
+        "The story is longer now."
       ],
       "answer": 2,
-      "explanation": "Mara says the desk needs both the lower standard count and the higher large-print count."
+      "explanation": "Three new people are coming, so there will be fifteen."
     },
     {
-      "prompt": "Listen to Sam's group voice note from the print desk. At 3:20, what has Sam already collected? On a second listen, sort the items into 'collected' and 'still at the desk'.",
+      "prompt": "How many copies of the story does Sam print now?",
       "options": [
-        "All ten standard sets",
-        "All four large-print sets",
-        "The class key",
-        "All fourteen learner sets"
+        "Seven",
+        "Eight",
+        "Five",
+        "Two"
       ],
       "answer": 0,
-      "explanation": "Sam says he has just picked up all ten standard sets from the front counter."
+      "explanation": "Mara says, “Please make seven, not five.”"
     },
     {
-      "prompt": "According to Sam's group voice note from the print desk, what is Sam's planned return time?",
+      "prompt": "Why does Mara want eight word games?",
       "options": [
-        "3:00",
-        "3:20",
-        "3:30",
-        "3:45"
+        "Eight people play alone.",
+        "One is for Olga to keep.",
+        "One is for the wall.",
+        "One is for Mr Lee."
       ],
-      "answer": 3,
-      "explanation": "Sam sets a reminder for 3:45, and 3:30 is when collection first becomes possible."
+      "answer": 2,
+      "explanation": "Seven copies are for the groups. The extra one is for the wall."
     },
     {
-      "prompt": "In Sam's group voice note from the print desk, what should someone in the classroom do with the blue sets when Sam arrives?",
+      "prompt": "Who should Sam give the copies to?",
       "options": [
-        "Give them out as soon as learners arrive.",
-        "Leave them on the front table for another count.",
-        "Take them back to the front counter.",
-        "Put them beside the whiteboard with the key."
+        "Olga",
+        "Mr Lee",
+        "Mr Brown",
+        "The new people"
+      ],
+      "answer": 0,
+      "explanation": "Mara’s room is closed on Wednesday, so Sam gives them to Olga."
+    },
+    {
+      "prompt": "Listen to “Sam talks about his job”. What does Sam get for his work?",
+      "options": [
+        "A new printer",
+        "Free lessons",
+        "Free books",
+        "A little money"
       ],
       "answer": 1,
-      "explanation": "Sam asks the group to leave the blue sets on the front table for a count before class."
+      "explanation": "He says, “It isn’t a real job, but I get free lessons.”"
+    },
+    {
+      "prompt": "What happened when he printed the wrong story?",
+      "options": [
+        "The children were sad.",
+        "The adults enjoyed it.",
+        "Mara was very angry.",
+        "He had to pay for the paper."
+      ],
+      "answer": 1,
+      "explanation": "The adults read the story about a duck, and they loved it."
+    },
+    {
+      "prompt": "What does Sam do before he prints all the copies?",
+      "options": [
+        "He asks Mr Lee to read it.",
+        "He calls Mara again.",
+        "He buys more paper.",
+        "He makes one and checks it."
+      ],
+      "answer": 3,
+      "explanation": "He makes one copy first and looks at it."
+    },
+    {
+      "prompt": "Why does Sam always make Mr Lee’s copy first?",
+      "options": [
+        "Mr Lee comes early.",
+        "The large paper is cheap.",
+        "It is the easiest one.",
+        "It really helps Mr Lee."
+      ],
+      "answer": 3,
+      "explanation": "Mr Lee can read the page himself now, and Sam knows that this is important."
     }
   ],
   "grammar": {
-    "focus": "Used to for a past habit and the present simple for what happens now",
-    "explanation": "Use 'used to' for something that happened regularly in the past and has changed. Put the base form of the verb after 'used to'. For example, 'We used to share sets.' The verb 'share' keeps its simple form. To show the difference, add a sentence with 'now' and the present simple. 'Now each learner gets a set.' With 'I', 'you', 'we' or 'they', say 'get'. With 'each learner', say 'gets'. For a question about an old habit, use 'Did you use to ...?' For a negative, use 'didn't use to'. After 'did' or 'didn't', write 'use' without a final 'd'. Read each example and underline the words that show which part is about the past.",
+    "focus": "Used to for the past",
+    "explanation": "Used to tells us about something that was true or happened often in the past, but is different now: “We used to meet in a café. Now we meet in the library.”\n\nIt is the same for everyone: I used to, she used to, they used to. After it, use a verb: “I used to live here.”\n\nNegative and questions: there is no d: “We didn’t use to have phones.” “Did you use to play here?”\n\nFor today’s habits, don’t use use to. Say usually or the present simple: “I usually walk to school.”\n\nFor one time in the past, use the past simple: “I went there once.”",
     "examples": [
       {
-        "before": "We shared a few sets at our tables every week. Now everyone gets a set.",
-        "after": "We used to share a few sets at our tables. Now everyone gets a set.",
-        "why": "Use 'used to share' because sharing was a regular habit and the group has changed it."
+        "before": "I use to live in Samarkand. Now I live here.",
+        "after": "I used to live in Samarkand. Now I live here.",
+        "why": "In a positive sentence we write used with a d."
       },
       {
-        "before": "Did you collect both kinds from the same place every week?",
-        "after": "Did you use to collect both kinds from the same place?",
-        "why": "This asks about an old routine. After 'did', use 'use to collect'."
+        "before": "We didn’t used to have a car.",
+        "after": "We didn’t use to have a car.",
+        "why": "After didn’t there is no d."
       },
       {
-        "before": "In the past, we always worked with loose pages. Now we clip the pages.",
-        "after": "We didn't use to clip the pages. Now we clip them.",
-        "why": "Use 'didn't use to clip' to explain that clipping was absent from the old routine."
+        "before": "I use to drink coffee every morning now.",
+        "after": "I usually drink coffee every morning now.",
+        "why": "This is about now, so we say usually."
+      },
+      {
+        "before": "Yesterday I used to go to the dentist.",
+        "after": "Yesterday I went to the dentist.",
+        "why": "It happened one time, so we use the past simple."
       }
     ],
     "questions": [
       {
-        "prompt": "Choose the message that clearly presents sharing as an old habit and gives the new routine.",
+        "prompt": "“I used to play the piano.” What do we know?",
         "options": [
-          "We use to share pages. Now we take home a set each.",
-          "We used to shared pages. Now we take home a set each.",
-          "We used to share pages. Now we take home a set each.",
-          "We used to share pages. Now we takes home a set each."
-        ],
-        "answer": 2,
-        "explanation": "Use 'used to share' for the old habit and 'we take' for the present routine."
-      },
-      {
-        "prompt": "You want to ask if Mara regularly collected the copies before the group changed its routine. Which question works?",
-        "options": [
-          "Did Mara use to collect the copies?",
-          "Did Mara used to collect the copies?",
-          "Did Mara use to collected the copies?",
-          "Does Mara used to collect the copies?"
-        ],
-        "answer": 0,
-        "explanation": "Use 'did' to ask about the past, followed by 'use to collect'."
-      },
-      {
-        "prompt": "The old sets had loose pages. Now you clip the sets. Choose the sentence about the old routine.",
-        "options": [
-          "We didn't used to clip the sets.",
-          "We didn't use to clipped the sets.",
-          "We used to clip the sets.",
-          "We didn't use to clip the sets."
-        ],
-        "answer": 3,
-        "explanation": "Loose pages mean the group did not clip them. Use 'didn't use to clip'."
-      },
-      {
-        "prompt": "Which note uses 'used to' for the action that happened regularly?",
-        "options": [
-          "The desk used to close early just once last May.",
-          "The desk used to close early every Friday. Now it stays open until five.",
-          "The desk used to close early for the first time yesterday.",
-          "The desk used to close early tomorrow."
+          "The person plays every day.",
+          "The person doesn’t play now.",
+          "The person played yesterday.",
+          "The person wants to play."
         ],
         "answer": 1,
-        "explanation": "'Every Friday' shows a past routine, and the second sentence gives the current closing time."
+        "explanation": "Used to means that it was true in the past but is different now."
       },
       {
-        "prompt": "Complete the new routine. 'Learners used to write on loose paper. Now each learner ___ on a worksheet.'",
+        "prompt": "“My father ___ in a factory. Now he drives a taxi.”",
         "options": [
-          "write",
-          "wrote",
-          "used to write",
-          "writes"
-        ],
-        "answer": 3,
-        "explanation": "'Now' gives the current routine and 'each learner' takes the singular verb 'writes'."
-      },
-      {
-        "prompt": "Before this year, you read every evening. Now you read on Sunday mornings. Which sentence fits?",
-        "options": [
-          "I used to read on Sunday mornings. Now I read every evening.",
-          "I used to reading every evening. Now I read on Sunday mornings.",
-          "I used to read every evening. Now I read on Sunday mornings.",
-          "I used to read every evening. Now I reads on Sunday mornings."
+          "use to work",
+          "is used work",
+          "used to work",
+          "used to working"
         ],
         "answer": 2,
-        "explanation": "Evening reading was the old habit, and 'I read' describes what happens on Sundays now."
+        "explanation": "It is about the past: used to and the verb work."
       },
       {
-        "prompt": "Which answer fits 'Did you use to walk to class?' if you took the bus every week then and walk now?",
+        "prompt": "“We didn’t ___ like fish, but now we love it.”",
         "options": [
-          "No, I didn't. I used to take the bus.",
-          "Yes, I did. I used to walk to class.",
-          "No, I didn't. I used to walked to class.",
-          "Yes, I do. I walk to class now."
+          "use to",
+          "used to",
+          "used",
+          "using to"
         ],
         "answer": 0,
-        "explanation": "The question asks about the past, when the regular trip to class was by bus."
+        "explanation": "After didn’t there is no d: use to."
       },
       {
-        "prompt": "Lee and Ana used to talk by phone every week. These days they meet at the library every week. Which second sentence shows the new habit clearly?",
+        "prompt": "“___ you use to walk to school?” “Yes, I did.”",
         "options": [
-          "Now they meets at the library every week.",
-          "Now they meet at the library every week.",
-          "Now they used to meet at the library every week.",
-          "Now they met at the library last week."
+          "Do",
+          "Did",
+          "Used",
+          "Were"
         ],
         "answer": 1,
-        "explanation": "'Now' introduces the current habit and the present simple form with 'they' is 'meet'."
+        "explanation": "The answer is I did, so the question starts with did."
+      },
+      {
+        "prompt": "Which sentence is about a habit today?",
+        "options": [
+          "I got up at six on Monday.",
+          "I used to get up at six.",
+          "I usually get up at six.",
+          "I didn’t use to get up at six."
+        ],
+        "answer": 2,
+        "explanation": "For habits now, we say usually and the present simple."
+      },
+      {
+        "prompt": "“I ___ to the cinema last Saturday.”",
+        "options": [
+          "used to go",
+          "use to go",
+          "go",
+          "went"
+        ],
+        "answer": 3,
+        "explanation": "It happened one time, last Saturday, so we use the past simple."
+      },
+      {
+        "prompt": "Which sentence is right?",
+        "options": [
+          "She was used to have long hair.",
+          "She use to have long hair.",
+          "She used to have long hair.",
+          "She used to has long hair."
+        ],
+        "answer": 2,
+        "explanation": "Used to and the verb have. The verb doesn’t change."
+      },
+      {
+        "prompt": "“There ___ be a park here. Now there’s a hotel.”",
+        "options": [
+          "use to",
+          "is",
+          "used",
+          "used to"
+        ],
+        "answer": 3,
+        "explanation": "In the past there was a park: there used to be."
+      },
+      {
+        "prompt": "Then: no phones, a lot of letters. Now: phones, no letters. Which sentence is true?",
+        "options": [
+          "People didn’t use to write letters.",
+          "People used to have more phones.",
+          "People use to write letters now.",
+          "People used to write more letters."
+        ],
+        "answer": 3,
+        "explanation": "In the past people wrote a lot of letters, and now they don’t."
+      },
+      {
+        "prompt": "“When I was little, I ___ afraid of dogs. Now I ___ two!”",
+        "options": [
+          "used to be / have",
+          "use to be / have",
+          "used to be / had",
+          "was used / have"
+        ],
+        "answer": 0,
+        "explanation": "The first part is the past and is different now. The second part is about now."
       }
     ],
-    "transfer": "Write a short note for a new member of another group, such as a book club. Explain how members used to get the news and how they get it now. Add one question about an old habit. Underline the verbs. Check that you use the base form after 'used to' and after 'Did ... use to'."
+    "transfer": "Compare your life now with your life five or ten years ago. Write three sentences with used to and now: “I used to ___, but now I ___.” Write one sentence with didn’t use to. Then ask an older person, “Did you use to ___?” and write the answer in one sentence."
   },
   "vocabulary": [
     {
-      "word": "worksheet",
-      "meaning": "a page with tasks or questions to work on",
-      "example": "I finished the worksheet about food prices at home.",
-      "pair": "fill in a worksheet"
+      "word": "copy",
+      "meaning": "a paper that looks the same as another one",
+      "example": "Can I have a copy of this page?",
+      "pair": "make a copy"
     },
     {
-      "word": "set",
-      "meaning": "a group of things that go together",
-      "example": "I bought a set of cups for our kitchen.",
-      "pair": "a complete set"
+      "word": "print",
+      "meaning": "put words from a computer on paper",
+      "example": "Please print your ticket at home.",
+      "pair": "print on both sides"
     },
     {
-      "word": "large print",
-      "meaning": "writing printed in bigger letters",
-      "example": "My aunt reads books in large print.",
-      "pair": "a book in large print"
+      "word": "page",
+      "meaning": "one side of a paper in a book",
+      "example": "Open your books at page ten.",
+      "pair": "a page of a story"
     },
     {
-      "word": "cover",
-      "meaning": "a page or layer over the front of something",
-      "example": "I wrote my name on the green cover.",
-      "pair": "a paper cover"
+      "word": "folder",
+      "meaning": "a thing for keeping papers together",
+      "example": "My homework is in the green folder.",
+      "pair": "a blue folder"
     },
     {
-      "word": "answer key",
-      "meaning": "a list of correct answers for a task",
-      "example": "I checked question five in the answer key.",
-      "pair": "check the answer key"
+      "word": "member",
+      "meaning": "a person who is in a club or group",
+      "example": "Our sports club has fifty members.",
+      "pair": "a club member"
     },
     {
-      "word": "clip",
-      "meaning": "to hold things together with a small fastener",
-      "example": "Please clip the receipt to the form.",
-      "pair": "clip pages together"
+      "word": "join",
+      "meaning": "become a member of a group",
+      "example": "I want to join a football team.",
+      "pair": "join a club"
     },
     {
-      "word": "loose",
-      "meaning": "free to move because it is not fixed in place",
-      "example": "A loose page fell out of my bag.",
-      "pair": "loose sheets"
+      "word": "noisy",
+      "meaning": "with a lot of noise",
+      "example": "The children are noisy today.",
+      "pair": "a noisy café"
     },
     {
-      "word": "counter",
-      "meaning": "a long flat surface where people are served",
-      "example": "I paid for my lunch at the counter.",
-      "pair": "the front counter"
+      "word": "correct",
+      "meaning": "change a mistake to the right thing",
+      "example": "Please correct my spelling.",
+      "pair": "correct a mistake"
     },
     {
-      "word": "pick up",
-      "meaning": "go to a place and take something from there",
-      "example": "I'll pick up my coat from the repair shop today.",
-      "pair": "pick up an order"
+      "word": "by hand",
+      "meaning": "without a machine or computer",
+      "example": "She makes these bags by hand.",
+      "pair": "write by hand"
     },
     {
-      "word": "keep aside",
-      "meaning": "save something for a particular person or use",
-      "example": "Can you keep aside two chairs for our guests?",
-      "pair": "keep a seat aside"
+      "word": "share",
+      "meaning": "use one thing together with another person",
+      "example": "Let’s share a pizza.",
+      "pair": "share a book"
     },
     {
-      "word": "reminder",
-      "meaning": "something that helps you remember to do a task",
-      "example": "The reminder on my phone says to call Dad.",
-      "pair": "set a reminder"
+      "word": "extra",
+      "meaning": "more than you need or more than usual",
+      "example": "Do you have an extra pen?",
+      "pair": "an extra copy"
     },
     {
-      "word": "take home",
-      "meaning": "bring something with you when you go home",
-      "example": "You can take home the rest of the cake.",
-      "pair": "take home leftovers"
+      "word": "miss",
+      "meaning": "feel sad because someone or something isn’t with you",
+      "example": "I miss my old school.",
+      "pair": "miss my friends"
     }
   ],
   "speaking": {
-    "audience": "Alex, a study circle volunteer who will finish the collection",
-    "first": "Reread the slip. Two learners switch from standard sets to large-print sets, so there are still 14 learners. At 3:20, Sam has already picked up all the standard sets at the front counter. The large-print sets and shared key are on the side shelf, available from 3:30. Choose three cards for printed items or their parts and three for handling or collecting them. Say one short example with each card. Then make three brief voice notes for Alex. Explain the old and new ways of sharing, give both current counts, and say what has been collected and what Alex should collect at 3:45.",
-    "change": "At 3:35, the side shelf is needed for another job. The four yellow sets and the class key are moved to the front counter. Alex can still collect them at 3:45.",
-    "second": "Record a second take in two short turns. First, give the new pickup place and say what Alex must ask for, including the separate key. Then keep both counts and the update about the ten blue sets. Use 'used to' once to explain the old table-sharing habit, and say what learners get now.",
+    "audience": "A new member of the English club",
+    "first": "You are Olga. Tell the new member about the club. Say how it used to be and how it is now. Talk about the place, the day, the teacher and the papers. Say what you like now and what you miss. Speak for 45 to 60 seconds.",
+    "change": "The new member asks, “Why did you stop printing for everyone? I don’t like reading on my phone. My eyes get tired.”",
+    "second": "Answer kindly. Explain the reason for the change. Tell the new member how to get a paper copy and who to ask. Use what you know about Mr Lee. Ask one question to find out what the new member needs.",
     "checklist": [
-      "I said ten standard sets and four large-print sets.",
-      "I made it clear that the ten blue sets have already been collected.",
-      "I gave the front counter and 3:45 for the new pickup.",
-      "I named the four yellow sets and the separate class key.",
-      "I said 'used to' with a base verb and described the current routine."
+      "I use used to for the past and the present simple for now.",
+      "I say one thing I miss.",
+      "In the second talk, I give a reason for the change.",
+      "I tell the person how to get a copy.",
+      "I ask a useful question."
     ]
   },
   "writing": {
-    "audience": "Mara, the class coordinator, who needs a written record for next Thursday",
-    "first": "Write a 50–90-word plan for Mara to use for next Thursday's repeat job. Use the same three worksheets. Two of the 12 learners who requested standard sets have switched to large print. Keep the total of 14 learners and work out the new counts for each version. Make a few notes under counts, packing and pickup before you write. Include one sentence about how the group used to share and how it shares now. Use the regular pickup places and times from the job slip.",
-    "change": "For next Thursday, remove all colored covers. Clip each learner set and mark its first worksheet STANDARD or LARGE PRINT. Add one standard set of the same worksheets for the teacher. Clip it separately and mark it TEACHER.",
-    "second": "Revise your 50–90-word plan. Change the packing directions and give the teacher set its own line. For this order, the teacher set goes to the front counter after 3:00. Keep the learner counts, worksheet order, old and new sharing sentence, and original collection details for learner sets and the class key.",
+    "audience": "Sam, who prints the copies, and Olga, who takes them to the lesson",
+    "first": "Write a short plan for Sam from Mara’s email. Say what to print, how many copies, who they are for and where to put them. Use a list or full sentences. A person who hasn’t seen the email must understand it. Write 50 to 70 words.",
+    "change": "Mara calls. Fifteen people are coming now. She needs seven stories (one is large print) and eight word games. Her room is closed on Wednesday, so Olga will take the copies.",
+    "second": "Write the plan again for Sam and Olga. Show clearly what is different. Say why there are eight word games. Tell Olga where the lesson is and what to do with the extra copy. Write 60 to 80 words.",
     "checklist": [
-      "My plan gives ten standard learner sets and four large-print learner sets.",
-      "I listed the three worksheets in order and used the new labels in place of covers.",
-      "The teacher set is separate, clipped and marked TEACHER, with its pickup details.",
-      "I kept one loose class key on the side shelf for pickup after 3:30.",
-      "My plan is 50–90 words and says what the group used to do and what happens now."
+      "The first plan has five stories and six word games.",
+      "The new plan has seven stories and eight word games.",
+      "I write that one story is large print for Mr Lee.",
+      "Olga knows what to do with the extra copy.",
+      "I read the numbers again and check them."
     ]
   },
   "immersion": {
-    "role": "Study circle volunteer preparing a sortable job checklist for a Friday practice session",
-    "goal": "Use the final Thursday learner counts to plan a new Friday print job for the same group. Make a checklist that shows what must be printed, packed and collected so another volunteer could follow it in order.",
+    "role": "Sam is on holiday, so you make the copies for the club this week.",
+    "goal": "Print the right number of copies with little money and paper, and tell the teacher what you did.",
     "constraints": [
-      "Use ten standard learner sets and four large-print learner sets.",
-      "Each set contains Bus Times, Market Prices and My Weekly Plan in that order. Clip each set.",
-      "Remove covers from the Friday order. Write the version on the first worksheet of each learner set.",
-      "Make one loose shared answer key. It goes beside the whiteboard during the practice session.",
-      "Use one row per item group. Put the same columns on every row: Stage, Item, Count, Place, Earliest pickup and Status. Number the stages 1 for print, 2 for pack and 3 for collect. Mark all rows To do."
+      "Eighteen people are coming. Eight want the lesson on paper, and one of these needs large print.",
+      "The lesson has two pages. You can print both on one piece of paper, but large print needs two pieces.",
+      "The library printer costs 500 for one piece of paper and closes at 5:00. The shop costs 1,000 and is open until 9:00.",
+      "You have 6,000 for this week. You finish work at 4:30, and the library is ten minutes away."
     ],
-    "change": "Friday's desk closes at 3:15. At the front counter, standard learner sets are ready from 2:30, and two extra standard teacher sets are ready from 2:45. Mark the teacher sets TEACHER and keep them separate. The four large-print learner sets and the key are ready from 3:00 on the side shelf. The volunteer can visit each place only once.",
+    "change": "At 4:45 you are at the library. The printer says: “Only five pieces of paper left.” The worker can’t get more today. The lesson is tomorrow at 10:00.",
     "deliverables": [
-      "A sortable checklist with 12 rows. Include one print row, one pack row and one collect row for each of the four item groups: standard learners, large-print learners, teachers and the shared key. Use 'Print desk' for the print and pack places and a dash for their pickup times.",
-      "A count note giving the number of learner sets, the number of teacher sets and the number of loose keys. Show how many clipped worksheet sets there are in all.",
-      "A two-line pickup plan with one exact time per place. List the items to collect on each visit. Sort the checklist once by stage and once by pickup time to check your plan.",
-      "A two-sentence note for the volunteer. Say what the group used to do at the tables and what each learner gets now."
+      "A card with three lines: what, how many, who for",
+      "The price for all the copies at the library and at the shop",
+      "A new plan: which copies to print here and which at the shop, with the price",
+      "A message to Mara about what is ready and what is not"
     ],
     "checklist": [
-      "My checklist has four rows at each stage, with a count and status on every row.",
-      "The totals show 14 learner sets, two teacher sets, 16 clipped sets in all and one loose key.",
-      "I used the first worksheet for learner labels and kept both teacher sets together as a separate group.",
-      "My front counter visit is at or after 2:45, and my side shelf visit is at or after 3:00. Both are before 3:15 and have different times.",
-      "My pack row for the key says to keep it loose and separate, and the checklist shows that it goes beside the whiteboard after pickup.",
-      "My note uses 'used to' for the old habit and the present simple for the current routine."
+      "I need nine pieces of paper in total: seven for normal copies and two for large print.",
+      "I know the price at the library and at the shop.",
+      "My new plan costs 6,000 or less, or I say what can wait.",
+      "I make one copy first and check it.",
+      "Mara doesn’t have to call me with questions."
     ]
+  },
+  "guide": {
+    "reading": "Step 1. Do you like reading on paper or on your phone? Say why. Step 2. Read Mara’s email. In the first box, make a small table: what, how many, who for. Step 3. Read Olga’s page. Make two lists: then and now. Step 4. Answer the questions. For the numbers, show how you counted in the second box. Step 5. Olga says one thing is the same. What are the three biggest changes for you? Step 6. In the last box, write 50 to 60 words: how did the club use to share its lessons, and how does it do it now? Why did it change?",
+    "listening": "Step 1. Look at Sam’s first list: five stories, six word games. Listen to Mara and change the numbers. Step 2. Listen again. In the first box, write the new numbers, the reasons and the name of the person who gets the copies. Step 3. Listen to Sam. Write two mistakes he made and the three words on his card. Step 4. Answer the questions. Step 5. Write what Mr Lee said in the second box, and check it with the text. Step 6. In the last box, write a short message from Sam to Mara: “Everything is ready.” Say the numbers.",
+    "grammar": "Step 1. Read the rule. Say one thing you used to do when you were a child. Step 2. Find used to in Olga’s page. For each one, ask: is it different now? Step 3. Do the questions. In the first box, write often, one time or now for three of them. Step 4. Write about your life in the second box. Step 5. Turn two of your sentences into questions with “Did you use to”. In the last box, write the questions and the answers of a friend or an older person.",
+    "vocabulary": "Step 1. Which words can you use for paper and computers? Which words are about people? Write two lists in the first box. Step 2. Open the cards. The word miss has more than one meaning: miss a bus, miss a friend. Step 3. In the second box, write six sentences about a club, a class or your work. Step 4. Find places for four words in Mara’s email. Step 5. In the last box, write a talk between a new member and Olga. Use six words. Step 6. Close the cards and say what you share, print and write by hand.",
+    "speaking": "Step 1. In the first box, write four pairs: place, day, teacher, papers. Then and now. Step 2. Talk to the new member and record it. Step 3. Listen. Do you hear used to? Is now about today? Write two changes in the second box. Step 4. Open the new situation. The person has a real problem. What can you offer? Record your answer. Step 5. In the last box, write your question. Does it help you to understand the person’s problem?",
+    "writing": "Step 1. Take the numbers from the email. In the first box, write a short list. Step 2. Write the plan for Sam in the second box. Step 3. Read it as a person who hasn’t seen the email. Is anything missing? Step 4. Open the new situation. Change the numbers, the person and the place. Write the new plan in the last box. Step 5. Compare the two plans. Underline every new number. Write one sentence to say which change is easy to miss.",
+    "immersion": "Step 1. Count the pieces of paper. Seven people have normal copies, and one person has large print. Write it in the first box. Step 2. Compare the library and the shop: price and time. Which one is better? Step 3. Write the card and the prices in the second box. Step 4. Open the new situation. You have five pieces of paper. Which copies do you print first? Think of the person who needs large print. Step 5. In the last box, write the new plan and the message to Mara."
   }
 }
