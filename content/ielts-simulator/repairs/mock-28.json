@@ -1,0 +1,214 @@
+{
+ "mock": "28",
+ "repairs": [
+  {
+   "unit": "b8b1fac9-6d6c-547e-9550-3e314c437224",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "drafts",
+    "draughts"
+   ],
+   "reason": "The script says buildings were designed to encourage drafts."
+  },
+  {
+   "unit": "b8b1fac9-6d6c-547e-9550-3e314c437224",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "gas"
+   ],
+   "reason": "The singular is also correct."
+  },
+  {
+   "unit": "b8b1fac9-6d6c-547e-9550-3e314c437224",
+   "q": "36",
+   "op": "add_answers",
+   "values": [
+    "air pockets"
+   ],
+   "reason": "The script says it captures tiny pockets of air."
+  },
+  {
+   "unit": "b8b1fac9-6d6c-547e-9550-3e314c437224",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "eco-friendly",
+    "renewable"
+   ],
+   "reason": "Both words are used in the script for the goal."
+  },
+  {
+   "unit": "e8b865eb-4973-5029-b176-a4be04d990b4",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "cames",
+    "lead strips"
+   ],
+   "reason": "The passage calls them cames or lead strips."
+  },
+  {
+   "unit": "e8b865eb-4973-5029-b176-a4be04d990b4",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "cement"
+   ],
+   "reason": "The head noun alone completes the sentence."
+  },
+  {
+   "unit": "035df819-61d9-5a03-8e73-20e67ee55b6f",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "oxides"
+   ],
+   "reason": "The head noun alone answers the question."
+  },
+  {
+   "unit": "035df819-61d9-5a03-8e73-20e67ee55b6f",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "cement",
+    "special waterproof cement"
+   ],
+   "reason": "Same substance in shorter and fuller form."
+  },
+  {
+   "unit": "035df819-61d9-5a03-8e73-20e67ee55b6f",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "12th",
+    "twelfth century",
+    "the 12th century"
+   ],
+   "reason": "Normal ways of naming the century."
+  },
+  {
+   "unit": "7fb8f439-d1fb-5de9-88ce-f6ba349e2887",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "fresh perspectives"
+   ],
+   "reason": "The passage pairs new ideas with fresh perspectives."
+  },
+  {
+   "unit": "7fb8f439-d1fb-5de9-88ce-f6ba349e2887",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "loyalty"
+   ],
+   "reason": "Loyalty alone completes the sentence."
+  },
+  {
+   "unit": "857df0c9-9a14-539d-b11e-db9abc985beb",
+   "q": "33",
+   "op": "set_choice",
+   "value": "NOT GIVEN",
+   "reason": "The writer never compares how important the social and financial advantages are."
+  },
+  {
+   "unit": "857df0c9-9a14-539d-b11e-db9abc985beb",
+   "q": "34",
+   "op": "replace_text",
+   "old": "The writer believes the biggest challenge for libraries adopting tool collections is finding sufficient storage space.",
+   "new": "The writer believes that finding storage space is the only practical difficulty in lending tools.",
+   "reason": "The passage never ranks storage, so the old statement allowed NOT GIVEN."
+  },
+  {
+   "unit": "8fa74785-fde1-5060-8ea4-1bcf59d5e7a4",
+   "q": "1",
+   "op": "replace_text",
+   "old": "Name: Julian _____",
+   "new": "Name: Julian",
+   "reason": "Removes an empty line from the example."
+  },
+  {
+   "unit": "b8b1fac9-6d6c-547e-9550-3e314c437224",
+   "q": "39",
+   "op": "replace_text",
+   "old": "highly effective but can be easily damaged by {{39}} during the building process",
+   "new": "highly effective but stop insulating if {{39}} gets through the outer seal",
+   "reason": "The old note taught that this is the main danger on site, which is not true."
+  },
+  {
+   "unit": "passage-1",
+   "q": "6",
+   "op": "replace_text",
+   "old": "while the inclusion of gold chloride results in",
+   "new": "while another metal compound, gold chloride, results in",
+   "reason": "Gold chloride is not an oxide."
+  },
+  {
+   "unit": "e8b865eb-4973-5029-b176-a4be04d990b4",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "oxides"
+   ],
+   "reason": "The head noun alone completes the sentence."
+  },
+  {
+   "unit": "035df819-61d9-5a03-8e73-20e67ee55b6f",
+   "q": "10",
+   "op": "replace_text",
+   "old": "10. What substances are added to molten glass to produce different colours? {{10}}",
+   "new": "10. What name is given to glass whose colour runs all the way through the sheet? {{10}}",
+   "reason": "The old question repeated question 6."
+  },
+  {
+   "unit": "035df819-61d9-5a03-8e73-20e67ee55b6f",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "pot metal",
+    "pot metal glass"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "035df819-61d9-5a03-8e73-20e67ee55b6f",
+   "q": "11",
+   "op": "replace_text",
+   "old": "11. What is the name given to the full-scale design drawing for a window? {{11}}",
+   "new": "11. What tool is used to score the shapes onto the coloured glass? {{11}}",
+   "reason": "The old question repeated question 7."
+  },
+  {
+   "unit": "035df819-61d9-5a03-8e73-20e67ee55b6f",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "glass cutter",
+    "a glass cutter",
+    "cutter"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "035df819-61d9-5a03-8e73-20e67ee55b6f",
+   "q": "12",
+   "op": "replace_text",
+   "old": "12. What is applied to the panel to make it resistant to weather? {{12}}",
+   "new": "12. Where are painted pieces of glass fired to make the paint permanent? {{12}}",
+   "reason": "The old question repeated question 9."
+  },
+  {
+   "unit": "035df819-61d9-5a03-8e73-20e67ee55b6f",
+   "q": "12",
+   "op": "set_answers",
+   "values": [
+    "kiln",
+    "a kiln",
+    "in a kiln"
+   ],
+   "reason": "Answer to the new question."
+  }
+ ]
+}

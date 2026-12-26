@@ -1,0 +1,158 @@
+{
+ "mock": "12",
+ "repairs": [
+  {
+   "unit": "89144533-2125-5736-a245-e99e27b6421d",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "distortions",
+    "optical distortion"
+   ],
+   "reason": "Both are complete answers from the passage."
+  },
+  {
+   "unit": "89144533-2125-5736-a245-e99e27b6421d",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "fringes",
+    "colored fringes"
+   ],
+   "reason": "American spelling and the head noun alone."
+  },
+  {
+   "unit": "7b993d09-f181-5d68-b742-63dd5573d8c6",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "200 times",
+    "200",
+    "over 200"
+   ],
+   "reason": "Same figure from the passage."
+  },
+  {
+   "unit": "7b993d09-f181-5d68-b742-63dd5573d8c6",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What term did Leeuwenhoek use for the microscopic organisms he discovered in pond water?",
+   "new": "Which city did Leeuwenhoek, a draper by trade, come from?",
+   "reason": "Question 11 asked for the same word as Question 8."
+  },
+  {
+   "unit": "7b993d09-f181-5d68-b742-63dd5573d8c6",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "Delft"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "passage-1",
+   "op": "replace_text",
+   "old": "developed the achromatic lens by combining",
+   "new": "developed the achromatic lens for telescopes by combining",
+   "reason": "Hall's lens was made for telescopes."
+  },
+  {
+   "unit": "passage-1",
+   "op": "replace_text",
+   "old": "This innovation corrected for the colour-fringing effect",
+   "new": "Later adapted for microscopes, this innovation corrected for the colour-fringing effect",
+   "reason": "Achromatic microscopes came much later."
+  },
+  {
+   "unit": "7b993d09-f181-5d68-b742-63dd5573d8c6",
+   "q": "13",
+   "op": "replace_text",
+   "old": "What was developed in the 1730s to fix the problem of coloured fringes in microscope images?",
+   "new": "What was developed in the 1730s that later helped to remove coloured fringes from microscope images?",
+   "reason": "Matches the corrected passage."
+  },
+  {
+   "unit": "passage-1",
+   "op": "replace_text",
+   "old": "it was a contemporary of Janssen, Antonie van Leeuwenhoek,",
+   "new": "it was a later Dutchman, Antonie van Leeuwenhoek,",
+   "reason": "Leeuwenhoek was born in 1632, decades after Janssen's device."
+  },
+  {
+   "unit": "5f478217-d7c7-5c10-807c-2278af9526de",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "imposter syndrome",
+    "impostor syndrome"
+   ],
+   "reason": "The passage pairs it with social isolation and defines it as doubting that you belong."
+  },
+  {
+   "unit": "5f478217-d7c7-5c10-807c-2278af9526de",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "bridge programmes"
+   ],
+   "reason": "British spelling."
+  },
+  {
+   "unit": "89144533-2125-5736-a245-e99e27b6421d",
+   "q": "6",
+   "op": "replace_text",
+   "old": "Write your answers in boxes 6-9 on your answer sheet.",
+   "new": "Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "reason": "The group gave no word limit."
+  },
+  {
+   "unit": "passage-1",
+   "q": "0",
+   "op": "replace_text",
+   "old": "He was the first to observe muscle fibres, the circulation",
+   "new": "He observed muscle fibres, the circulation",
+   "reason": "Malpighi described the capillaries in 1661, before Leeuwenhoek."
+  },
+  {
+   "unit": "7b993d09-f181-5d68-b742-63dd5573d8c6",
+   "q": "13",
+   "op": "replace_text",
+   "old": "that later helped to remove coloured fringes from microscope images?",
+   "new": "that later corrected a colour fault in microscope images?",
+   "reason": "The old wording gave away Q9."
+  },
+  {
+   "unit": "543ff89f-13fb-5d58-8ae4-050ad1ca897e",
+   "q": "21",
+   "op": "replace_text",
+   "old": "The 'universal design' approach is based on the idea that",
+   "new": "The alternative to targeted support described in paragraph F is based on the idea that",
+   "reason": "The old wording gave away Q26."
+  },
+  {
+   "unit": "5f478217-d7c7-5c10-807c-2278af9526de",
+   "q": "22",
+   "op": "replace_text",
+   "old": "First-generation students can find it difficult to navigate the unwritten rules of university, often referred to as the <strong>{{22}}</strong>.",
+   "new": "First-generation students may be unfamiliar with university terms and with the informal <strong>{{22}}</strong> that helps people to build a career.",
+   "reason": "Q18 gave the old answer away."
+  },
+  {
+   "unit": "5f478217-d7c7-5c10-807c-2278af9526de",
+   "q": "22",
+   "op": "set_answers",
+   "values": [
+    "networking"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "7b993d09-f181-5d68-b742-63dd5573d8c6",
+   "q": "10",
+   "op": "replace_text",
+   "old": "What was the maximum magnification power of some of Leeuwenhoek's microscopes?",
+   "new": "Some of Leeuwenhoek's microscopes could magnify objects more than how many times?",
+   "reason": "The passage gives no maximum."
+  }
+ ]
+}

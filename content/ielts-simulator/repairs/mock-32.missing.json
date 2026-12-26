@@ -1,0 +1,92 @@
+{
+ "mock": "32",
+ "options": {
+  "971a4b5c-d80f-5e74-b5f8-59566d8ff412": [
+   "They set a legal minimum but may not prevent annoyance",
+   "They deal with every kind of disturbance that residents feel",
+   "They are the most effective means of controlling building noise",
+   "They have become much stricter than they were in the past"
+  ],
+  "52fb15ea-803a-59d5-b160-dbdacb503992": [
+   "They reflect all the sound they receive onto nearby streets",
+   "They do little to stop deep sounds from heavy equipment",
+   "They are almost impossible to build without leaving gaps",
+   "They can only be made from timber or steel panels"
+  ],
+  "0a1cf96f-9b23-568b-9b1c-7b74ed942105": [
+   "Quieter machines are less powerful than traditional ones",
+   "Quieter machines are rarely available for contractors to hire",
+   "Project managers are unwilling to change their methods",
+   "Keeping noise down can make a project dearer and slower"
+  ],
+  "c0fc2c81-ed65-5471-a442-5b2b209ec246": [
+   "To allow residents to decide when noisy work is done",
+   "To collect residents' own measurements of noise levels",
+   "To help residents accept the work by keeping them informed",
+   "To offer residents money for the disturbance they suffer"
+  ],
+  "087034d7-4237-5a57-9cf2-c931ee5897c2": [
+   "Trust that is now placed more selectively",
+   "The mixed effects of easy access to information",
+   "An unusual period wrongly treated as normal",
+   "Specialists who do not speak with one voice",
+   "The value and risks of personal experience as evidence",
+   "How political leaders benefit from attacks on science",
+   "A popular claim that misreads a complex change",
+   "Ways for experts to regain their former status"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "971a4b5c-d80f-5e74-b5f8-59566d8ff412": {
+   "18": {
+    "why": "The rules say what is allowed by law, but people can still be disturbed by legal noise. Rules are called the first layer of control, not the most effective one.",
+    "where": "They define what is legally tolerable, but this may not fully address the subjective experience of disturbance felt by residents"
+   }
+  },
+  "52fb15ea-803a-59d5-b160-dbdacb503992": {
+   "19": {
+    "why": "Fences do not work well against low sounds, which travel through the ground. Some barriers can reflect noise, but only sometimes, and better ones absorb it, so 'all the sound' is too strong.",
+    "where": "They are considerably less effective against low-frequency noise"
+   }
+  },
+  "0a1cf96f-9b23-568b-9b1c-7b74ed942105": {
+   "20": {
+    "why": "Quiet equipment may cost more, and quiet methods may take longer. The passage says it can be more expensive to hire, not that it is hard to find.",
+    "where": "Quieter equipment may be more expensive to hire or purchase, and certain low-noise techniques can extend the project timeline, adding to overall costs."
+   }
+  },
+  "c0fc2c81-ed65-5471-a442-5b2b209ec246": {
+   "21": {
+    "why": "Companies warn and listen to residents so that people are more patient with noise that cannot be avoided. Residents get information, but they do not control the timetable.",
+    "where": "construction firms can build goodwill and increase public tolerance for the unavoidable aspects of the work"
+   }
+  },
+  "087034d7-4237-5a57-9cf2-c931ee5897c2": {
+   "27": {
+    "why": "Many people say that expertise is dead, but the writer says this is the wrong way to describe a more complicated change. Political language is only one small detail here.",
+    "where": "to frame this phenomenon simply as a ‘death’ is a profound misdiagnosis"
+   },
+   "28": {
+    "why": "People compare today with the years after 1945, when experts were trusted without question. The writer says that time was special, so it is not a fair standard.",
+    "where": "This created a pedestal for experts that was arguably exceptional rather than normal."
+   },
+   "29": {
+    "why": "The internet spreads false information, but it also makes people ask experts for proof. The paragraph gives both a bad and a good side.",
+    "where": "The unprecedented access to information has also fundamentally altered the public’s relationship with experts."
+   },
+   "30": {
+    "why": "Personal stories can lead people to reject good science, but they can also improve projects in areas such as healthcare. The heading includes both sides.",
+    "where": "While this can lead to the dangerous rejection of robust scientific findings, it is not an entirely negative trend."
+   },
+   "31": {
+    "why": "Experts now work in very narrow fields and often disagree in public. There is no single shared opinion, and this makes them look less reliable.",
+    "where": "the unified ‘voice of expertise’ is often a fiction"
+   },
+   "32": {
+    "why": "Trust has not disappeared. People now choose whom to trust, for example their own doctor but not large drug companies.",
+    "where": "trust has not been destroyed so much as it has been reallocated"
+   }
+  }
+ }
+}

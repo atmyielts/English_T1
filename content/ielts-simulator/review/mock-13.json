@@ -1,0 +1,331 @@
+{
+ "mock": "13",
+ "units": {
+  "a42535ee-6ab5-59de-8b4b-5bab29f217ab": {
+   "1": {
+    "why": "The caller gives the surname and spells it, F-A-W-C-E-T-T, which shows the W in the middle and the double T.",
+    "where": "my surname is Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "He says Road first and immediately corrects himself, because he has only just moved. The street is an Avenue.",
+    "where": "Actually, sorry, it's Willow Avenue."
+   },
+   "3": {
+    "why": "Asked for the best number to reach him, he chooses his mobile and reads out the digits.",
+    "where": "The number is 07988 456 221."
+   },
+   "4": {
+    "why": "The penicillin allergy was cleared years ago, so it no longer counts. The condition he has now is asthma.",
+    "where": "I do have asthma though, so I always carry an inhaler."
+   },
+   "5": {
+    "why": "He explains that he broke a piece off a tooth at the weekend and wants it repaired, although it does not hurt.",
+    "where": "I chipped a tooth over the weekend."
+   },
+   "6": {
+    "why": "Tomorrow, the 15th, is offered first, but work makes it difficult. He asks for Thursday the 17th of April instead.",
+    "where": "Do you have anything on Thursday the 17th of April instead?"
+   },
+   "7": {
+    "why": "4.30 is offered but is too late for the school run, so the appointment is moved a quarter of an hour earlier.",
+    "where": "Yes, 4.15 is perfectly fine."
+   },
+   "8": {
+    "why": "After the time is agreed, the receptionist names the dentist he will see, who specialises in repair work.",
+    "where": "You'll be seeing Dr. Green."
+   },
+   "9": {
+    "why": "£60 pays for the examination. The X-ray is charged on top of that, at £45.",
+    "where": "we will likely need to take an X-ray, which is an additional £45"
+   },
+   "10": {
+    "why": "Email is offered too, but he rarely checks it during the day, so he asks for a text message.",
+    "where": "A text message is definitely more convenient for me."
+   }
+  },
+  "ce45612c-0a8d-52cf-bc8c-18d09089184c": {
+   "11": {
+    "why": "Only the passport is needed before the test. Fees are now paid online, and the photo is taken after the test.",
+    "where": "you will need to show your passport to the invigilator"
+   }
+  },
+  "f126df82-71d7-5bcc-aada-b4e11fcd07b7": {
+   "12": {
+    "why": "Attending eighty percent of classes is needed for the certificate. Sick students email, and the lateness limit is fifteen minutes, not ten.",
+    "where": "essential that students attend eighty percent of classes"
+   }
+  },
+  "14adfe14-b343-5dbc-9e95-e64e11a421dc": {
+   "13": {
+    "why": "Buying at reception was the old system, and only extra grammar books are ordered online. The teacher hands out textbooks in class.",
+    "where": "you will simply collect them from the teacher in the first class"
+   }
+  },
+  "6ecc2224-4d0c-5c62-9141-5d70c2f464c5": {
+   "14": {
+    "why": "Friday sessions are about the city's culture and history. Exam preparation is on Wednesdays, and the job interview session will not return until next month.",
+    "where": "The focus is entirely on local culture and history"
+   }
+  },
+  "c5b2de35-50a1-5c08-8c0a-8f17df905f62": {
+   "15": {
+    "why": "Graded readers, the simplified novels, may be taken home, and the limit given is three at once.",
+    "where": "you can borrow up to three books at a time"
+   },
+   "16": {
+    "why": "The pronunciation program is not on students' own devices; it is installed on machines in this lab on the ground floor.",
+    "where": "installed on the machines in the Computer Lab"
+   },
+   "17": {
+    "why": "Newspapers are kept downstairs in the room where students drink coffee, the Student Lounge, and must stay there.",
+    "where": "We keep them down in the Student Lounge"
+   },
+   "18": {
+    "why": "The worksheets sit in filing cabinets arranged from beginner to advanced, which means they are sorted by level.",
+    "where": "they are all organised by level, from beginner right up to advanced"
+   },
+   "19": {
+    "why": "Practice papers are locked in the main office, so students cannot take them and must request a copy from this person.",
+    "where": "you need to ask the receptionist for a copy"
+   },
+   "20": {
+    "why": "The listening exercises are on the school website, and students get in with their own student password.",
+    "where": "just use your student password to log in"
+   }
+  },
+  "1d9ccbaa-da31-5eb3-8b40-50c9c0bbddbd": {
+   "21": {
+    "why": "Urban heat islands was their first idea. Coastal erosion won because last month's storm made it an important issue in their town.",
+    "where": "It felt much more relevant to study a significant local issue."
+   }
+  },
+  "dfad3f5a-a292-5f11-baf0-2a99f556e5ea": {
+   "22": {
+    "why": "They first feared there were too few papers, but there were many. The trouble was that most figures dated from the 1990s.",
+    "where": "the studies were just too old to be useful"
+   }
+  },
+  "d17c4540-e094-5fac-b9aa-314897f8fc91": {
+   "23": {
+    "why": "A drone was their wish, but it was booked all month, so they measured angles and distances by hand with a theodolite.",
+    "where": "we had to rely on a theodolite"
+   }
+  },
+  "871861a7-e13d-5b59-a1c6-ead77e8e3fcc": {
+   "24": {
+    "why": "The amount of sand lost was not very shocking. The surprise was how fast it went, mostly in a single weekend.",
+    "where": "What really caught me off guard was the rate at which it occurred."
+   }
+  },
+  "b493fa20-6647-5cfd-95cf-44a09c9c7f50": {
+   "25": {
+    "why": "The graphs are already praised and comparing waves is not necessary. Storm frequency is missing, so erosion must be tied to weather.",
+    "where": "link the erosion rates to specific weather events"
+   }
+  },
+  "f9b08f02-4cbc-5493-82e1-4041b6368079": {
+   "26": {
+    "why": "A concrete wall would spoil a bay that depends on tourists, so they prefer adding sand, which is called beach nourishment.",
+    "where": "beach nourishment, is a much better approach"
+   },
+   "27": {
+    "why": "Rock armour is suggested first, but planting is cheaper and more effective, since roots hold the dune sand together.",
+    "where": "stabilize dunes is actually planting vegetation"
+   },
+   "28": {
+    "why": "An offshore breakwater will not work in such deep water, so a wall at the foot of the cliff protects the houses.",
+    "where": "A sea wall built directly against the cliff base"
+   },
+   "29": {
+    "why": "The farmland is not worth costly defences, so they would let it flood and move the defences inland: managed retreat.",
+    "where": "Managed retreat makes the most economic sense."
+   },
+   "30": {
+    "why": "The current carries sand along the coast here. Barriers reaching into the sea, called groynes, catch it and rebuild the beach.",
+    "where": "Groynes are definitely the best choice to interrupt that drift"
+   }
+  },
+  "b6b43bf1-d657-5ac0-84d5-9bde26b0cd51": {
+   "31": {
+    "why": "Before satellite tags, researchers caught a bird and fixed a tiny piece of metal around its leg.",
+    "where": "fastening a tiny metal ring around its lower limb"
+   },
+   "32": {
+    "why": "Young birds released alone still flew the right way, so they were not copying others but using inherited instinct.",
+    "where": "they depend entirely on instinct, passed down through generations"
+   },
+   "33": {
+    "why": "People thought night flyers used the moon, but planetarium tests showed that the stars give them a reliable map.",
+    "where": "it is, in fact, the stars that provide a reliable celestial map"
+   },
+   "34": {
+    "why": "The lecturer has just described the sun and stars. He then asks what birds do when clouds hide them, and answers with the magnetic field.",
+    "where": "But what happens on overcast days or cloudy nights?"
+   },
+   "35": {
+    "why": "Seabirds with tube-shaped noses cross oceans with no landmarks and find their nesting sites by smell.",
+    "where": "they navigate by scent, picking up the unique chemical signature"
+   },
+   "36": {
+    "why": "Two sources of deep sound are given as examples: distant ocean waves and wind hitting a very large mountain range.",
+    "where": "the wind deflecting off a massive mountain range"
+   },
+   "37": {
+    "why": "Temporary blindness might be expected, but the lecturer says city glare actually causes deep confusion, with birds circling lit buildings.",
+    "where": "the glare causes profound confusion"
+   },
+   "38": {
+    "why": "Warm springs bring insects out sooner, while birds still leave according to day length, so they miss the richest supply.",
+    "where": "too late to capitalize on the maximum abundance of insects"
+   },
+   "39": {
+    "why": "Protecting separate wetlands helps, but what is urgently needed is linked corridors running through several countries.",
+    "where": "establishment of continuous corridors that span multiple countries"
+   },
+   "40": {
+    "why": "The new studies will test whether signals from telecommunications networks, namely radio waves, upset the birds' compass.",
+    "where": "ambient radio waves from our telecommunications networks might interfere"
+   }
+  },
+  "41e9dfd5-40eb-59f1-8ae4-4463ee783deb": {
+   "1": {
+    "why": "The main spring worry is space, because crowded bees may swarm. To stop this, keepers check hives every week or so.",
+    "where": "To prevent this, beekeepers inspect the hive every 7 to 10 days"
+   },
+   "2": {
+    "why": "Early spring has about 20,000 bees, while summer brings over 60,000, so spring is far from the highest point.",
+    "where": "from around 20,000 bees in early spring to over 60,000"
+   },
+   "3": {
+    "why": "The passage gives a range of 20 to 30 kilograms, so a colony does not need at least 30.",
+    "where": "requires approximately 20 to 30 kilograms of honey"
+   },
+   "4": {
+    "why": "In winter the keeper does very little, specifically so that the bees are not exposed to the cold.",
+    "where": "The beekeeper's involvement is minimal to avoid exposing the bees to cold."
+   },
+   "5": {
+    "why": "The passage explains what the hive tool is and what it is for, but it never mentions the price of any equipment.",
+    "where": "a simple steel bar used for prying apart hive boxes and frames"
+   }
+  },
+  "20d1f850-fa45-57d3-9b43-06a5bce1b02b": {
+   "6": {
+    "why": "When flowers give too little nectar, keepers sometimes feed the colony a solution called sugar syrup.",
+    "where": "providing a sugar syrup solution if nectar sources are scarce"
+   },
+   "7": {
+    "why": "The colony is at its biggest in summer, and the passage calls this its maximum size.",
+    "where": "The colony reaches its maximum size"
+   },
+   "8": {
+    "why": "As food becomes precious in autumn, the male bees, called drones, are pushed out because they would eat the stores.",
+    "where": "Male bees, or drones, are expelled from the hive"
+   },
+   "9": {
+    "why": "Bees do not hibernate; to stay warm they crowd closely together inside the hive in a tight cluster.",
+    "where": "form a tight cluster inside the hive to maintain warmth"
+   }
+  },
+  "e72ddb1c-333c-54b5-91f9-f74dbc067eaa": {
+   "10": {
+    "why": "Autumn is called a critical time for dealing with pests, above all this mite, which weakens bees and can destroy colonies.",
+    "where": "especially controlling the destructive Varroa mite"
+   },
+   "11": {
+    "why": "Heat in winter comes from shaking the strong muscles that work the wings.",
+    "where": "By vibrating their powerful wing muscles, they can generate heat"
+   },
+   "12": {
+    "why": "The smoke from a smoker hides the chemical alarm signals, so the bees stay calm during inspections.",
+    "where": "The smoke it produces does not harm the bees"
+   },
+   "13": {
+    "why": "Bees often glue boxes and frames together with a sticky material, which the passage names propolis.",
+    "where": "seal together with a sticky substance called propolis"
+   }
+  },
+  "a26dc344-c5b2-5430-a904-c1d4ab965049": {
+   "14": {
+    "why": "The last section says findings from a review after a major incident are passed around so every station can learn.",
+    "where": "then disseminated throughout the organisation so that the entire service can learn"
+   },
+   "15": {
+    "why": "Simulators are judged from both sides here: safe, repeatable practice, but no real movement of the deck or true unpredictability.",
+    "where": "However, simulation has its limits."
+   },
+   "16": {
+    "why": "Formal talks after a rescue let crews work through hard experiences; this way of coping with stress is described here.",
+    "where": "allow crew members to process difficult experiences"
+   },
+   "17": {
+    "why": "This part lists what recruits learn first, such as boat handling, knots, anchoring, navigation, radio use and casualty care.",
+    "where": "covers essential seamanship skills, including boat handling, knot work, and anchoring"
+   }
+  },
+  "07b20c12-16a2-552c-80be-9f6775c04de2": {
+   "18": {
+    "why": "The framework makes sure everyone, whatever their background, has the same basic knowledge. Speed and specialist roles are not mentioned here.",
+    "where": "every crew member, regardless of their background, possesses the fundamental knowledge"
+   }
+  },
+  "c2c46833-5ab2-538c-bdf7-f0a238ba65ec": {
+   "19": {
+    "why": "Simulators add to live exercises but do not replace them; the writer also says trust is hard to build artificially.",
+    "where": "a powerful supplement to, not a replacement for, regular live exercises"
+   }
+  },
+  "8ef1039d-8b4f-5efd-8a64-7afe1c5306ee": {
+   "20": {
+    "why": "The sessions support crews in a safe setting, and the writer calls this vital for keeping volunteers in the long term.",
+    "where": "which is vital for long-term volunteer retention"
+   }
+  },
+  "fe9ab0e1-ec22-5b44-955d-f7380a1c3ca3": {
+   "21": {
+    "why": "Outside assessors give a neutral view so that local stations do not become too satisfied with themselves.",
+    "where": "considered vital to prevent local complacency"
+   }
+  },
+  "abb26612-c8c4-534e-8f57-989747eff390": {
+   "22": {
+    "why": "The first aid adapted for the sea has its own name in the passage: casualty care.",
+    "where": "casualty care, which is a specific form of first aid"
+   },
+   "23": {
+    "why": "The high-tech tools that let crews practise dangerous situations in complete safety are simulators.",
+    "where": "invest in high-fidelity simulators"
+   },
+   "24": {
+    "why": "Simulators cannot easily create the trust between people that grows from a difficult live exercise.",
+    "where": "The interpersonal trust that develops during a difficult live exercise"
+   },
+   "25": {
+    "why": "Training now aims to help crews think clearly under stress, and the passage calls this ability cognitive resilience.",
+    "where": "elements designed to build cognitive resilience"
+   },
+   "26": {
+    "why": "After a rescue, crews meet in formal debriefing sessions to talk through what happened without being judged.",
+    "where": "Formal debriefing sessions are now standard practice."
+   }
+  },
+  "57b0243c-5503-5f58-966d-9ca17dc62b8d": {
+   "33": {
+    "why": "The writer states a personal view that the discussion has been put too simply, ignoring the kind of job and hours worked.",
+    "where": "the conversation has been framed too simplistically"
+   },
+   "34": {
+    "why": "The writer accepts the link and calls it clear, citing studies of lower grades beyond 15-20 hours a week.",
+    "where": "pointing to a clear negative correlation between extensive work hours"
+   },
+   "35": {
+    "why": "Heavy work commitments are said to eat into time with friends, hobbies and rest, which young people need to mature.",
+    "where": "potentially stunting personal growth"
+   },
+   "36": {
+    "why": "Saving for higher education is mentioned for poorer students, but there is no comparison between teenagers now and in the past.",
+    "where": "the only means of saving for higher education"
+   }
+  }
+ }
+}

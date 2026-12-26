@@ -1,0 +1,383 @@
+{
+ "mock": "03",
+ "units": {
+  "495c3c3f-08a8-53ba-967d-7f45b5335890": {
+   "1": {
+    "why": "Asked about his son's surname, Mark confirms it is the same as his own and spells it aloud.",
+    "where": "Yes, it's Carter. That's C-A-R-T-E-R."
+   },
+   "2": {
+    "why": "The father says the boy had a birthday last month. Six months to five years is only the nursery's range.",
+    "where": "Well, he just turned three last month"
+   },
+   "3": {
+    "why": "The first of September was the original idea, but his wife's extra leave makes a date two weeks later better.",
+    "where": "the 15th of September would actually be better for us"
+   },
+   "4": {
+    "why": "Monday and Wednesday were the plan until his work changed; the new pair of days includes Tuesday and one more.",
+    "where": "put me down for Tuesday and Thursday instead"
+   },
+   "5": {
+    "why": "The nursery opens at 8.00 and his train leaves at 8.30, so he names a time between the two.",
+    "where": "so I'd aim to drop him off at 8.15"
+   },
+   "6": {
+    "why": "The child has no allergies to dairy or nuts. The only requirement comes from the family's diet at home.",
+    "where": "we do keep a vegetarian diet at home"
+   },
+   "7": {
+    "why": "He enjoys blocks, but the father says one activity with paper and colours is clearly the one he loves most.",
+    "where": "Painting is definitely his absolute favorite thing to do."
+   },
+   "8": {
+    "why": "Fifty pounds was what a friend paid last year. The fee has since dropped because the admin charge was removed.",
+    "where": "It's just £45 to secure a spot on the list."
+   },
+   "9": {
+    "why": "Snacks and toys are provided, so the only thing parents bring is something to cover him during his afternoon sleep.",
+    "where": "You just need to bring a blanket for his afternoon nap"
+   },
+   "10": {
+    "why": "The nursery used to phone, but messages were missed, so parents now hear about free places in writing.",
+    "where": "So now we always send an email when a spot opens up."
+   }
+  },
+  "0412f1b4-a071-5fce-861a-9a2febdd7751": {
+   "11": {
+    "why": "An extra day was considered and rejected, and the local band stage has existed for years; only the camping is new.",
+    "where": "we are thrilled to introduce a brand-new camping area"
+   }
+  },
+  "2134846d-9ff2-5a94-9c9d-05edcd8d9930": {
+   "12": {
+    "why": "The Town Hall was used in the past and the South Gate is for VIPs, so other ticket holders go north.",
+    "where": "This year, please head to the North Gate to collect them."
+   }
+  },
+  "75f0f579-f944-50a4-8f2a-e01577c3fb03": {
+   "13": {
+    "why": "Parking is limited and the trains are under repair, leaving the bus from the city centre as the advised choice.",
+    "where": "your best option is to take the dedicated festival shuttle bus"
+   }
+  },
+  "f81002e6-112d-5560-8013-99adf61515a8": {
+   "14": {
+    "why": "You may bring food from outside and buy alcohol there; the only ban mentioned concerns a type of container.",
+    "where": "absolutely no glass bottles are permitted anywhere on the grounds"
+   }
+  },
+  "99045dca-138d-5549-bc2c-62bb87bef2c3": {
+   "15": {
+    "why": "Volunteers are told not to go to the main stage, and uniforms come only after the required safety talk.",
+    "where": "you must attend a mandatory safety briefing at the volunteer tent"
+   }
+  },
+  "d2baebcf-ad32-5252-93d2-d6696bc9375f": {
+   "16": {
+    "why": "A rock group was booked first but cancelled, so a different kind of band now opens the festival.",
+    "where": "a fantastic jazz band will be opening the festival"
+   },
+   "17": {
+    "why": "Among the food choices by the lake, the presenter especially recommends a new stall run by a well-known chef.",
+    "where": "I highly recommend the new seafood stall"
+   },
+   "18": {
+    "why": "The main field is not the best spot for the fireworks; the presenter advises watching from a crossing over water.",
+    "where": "actually from the bridge"
+   },
+   "19": {
+    "why": "At eleven on Sunday the Comedy Tent opens, and the presenter tells people who want to laugh to go then.",
+    "where": "make sure you catch the comedy show then"
+   },
+   "20": {
+    "why": "The Sunday afternoon event in the Food Village is a yearly contest for sweet dishes, which visitors may taste.",
+    "where": "You can watch the annual dessert competition."
+   }
+  },
+  "79944338-1ea0-560a-a80a-d29d0dc23f66": {
+   "21": {
+    "why": "They expected little recent research but found plenty. What struck them was two official sources disagreeing about the 1990s.",
+    "where": "completely contradicted each other regarding pollution levels"
+   }
+  },
+  "6e6fc5e7-c5a5-5d93-b50c-c36da0c106e5": {
+   "22": {
+    "why": "The tutor says access is fine despite the fences. The problem is that postgraduates are already studying that spot.",
+    "where": "a team of postgraduate students is already running a year-long study there"
+   }
+  },
+  "707a0bbd-a390-574a-9545-7cdf83c36cda": {
+   "23": {
+    "why": "Five was too slow and three would not allow the comparisons they need, so they settle on the number between.",
+    "where": "Let's go with four."
+   }
+  },
+  "9ad0e751-0b3a-59e8-a3c3-62cb30248571": {
+   "24": {
+    "why": "Flow meters come from geography and thermometers from the chemistry lab; only the filtering equipment has to come from biology.",
+    "where": "the biology department for the water filtration kits"
+   }
+  },
+  "7a7848bb-d43f-528e-b35d-6b9a281f79dc": {
+   "25": {
+    "why": "Waterproofs deal with rain and transport is arranged. The worry is a fixed two-hour slot for processing samples.",
+    "where": "The real headache is the lab booking times."
+   }
+  },
+  "e2cefc5d-49ee-5313-b0b9-db6fb80ff608": {
+   "26": {
+    "why": "The nitrate procedure itself is easy. The difficulty is that the chemicals cost a lot and money is tight.",
+    "where": "reagents we need for high-precision nitrate testing are really expensive"
+   },
+   "27": {
+    "why": "The tutor warns that the pH probes react strongly to temperature, so very cold water can upset their calibration.",
+    "where": "those probes are highly sensitive to temperature variations"
+   },
+   "28": {
+    "why": "Technicians do the hard part of the metal analysis; the drawback is waiting up to three weeks for results.",
+    "where": "it takes up to three weeks to get the results back"
+   },
+   "29": {
+    "why": "Oxygen levels change once a sample meets air, so the water has to be tested straight away by the river.",
+    "where": "It requires immediate analysis right there on the riverbank"
+   },
+   "30": {
+    "why": "Confusing debris with plastic was an early worry that the method solves. The real risk is fibres from the researchers.",
+    "where": "it's easily contaminated by researchers"
+   }
+  },
+  "e3ce7f48-ef97-5bf4-a725-0bee9753bead": {
+   "31": {
+    "why": "Body temperature is the tempting guess, but the clock is run by hormones, which the lecturer calls chemical messengers.",
+    "where": "it is managed internally by the secretion of particular hormones"
+   },
+   "32": {
+    "why": "The lecturer says the body clock kept early humans hidden and asleep at night, away from animals that hunted them.",
+    "where": "safely hidden away asleep at night to stay clear of predators"
+   },
+   "33": {
+    "why": "Evening blue light makes the brain think it is still day, so it stops making the chemical that brings sleep.",
+    "where": "it halts the generation of melatonin"
+   },
+   "34": {
+    "why": "Phones are well known, but the often ignored outdoor source is the new LED lighting along city streets.",
+    "where": "the widespread installation of modern street lamps in our urban areas"
+   },
+   "35": {
+    "why": "Early researchers suspected heart disease, but long-term data points much more strongly to another problem, seen alongside diabetes.",
+    "where": "long-term data actually shows a much stronger correlation with weight gain"
+   },
+   "36": {
+    "why": "Teenagers are mentioned only to be ruled out; the study looked at people such as nurses and emergency staff.",
+    "where": "directed their attention to the wellbeing of shift workers"
+   },
+   "37": {
+    "why": "Instead of writing sleep diaries, each participant had a small sensor fixed to one part of the arm.",
+    "where": "attach a small sensor to their wrist"
+   },
+   "38": {
+    "why": "Effects on thinking and reaction time were already known; the new finding was harm to how people felt emotionally.",
+    "where": "disrupted sleep patterns severely damaged the subjects' mood"
+   },
+   "39": {
+    "why": "For late screen use, experts suggest installing something that changes the screen's colour and filters out blue light.",
+    "where": "you should install specific software on your phones and computers"
+   },
+   "40": {
+    "why": "This study covered emotional well-being and metabolism, while the next phase turns to a different function of the brain.",
+    "where": "how this artificial light exposure influences memory"
+   }
+  },
+  "b3ebb5be-cce4-5517-995d-769c8f41d88e": {
+   "1": {
+    "why": "Kramer used mirrors to change where the sun seemed to be, and the starlings turned to match it.",
+    "where": "When Kramer used mirrors to alter the sun's apparent position"
+   },
+   "2": {
+    "why": "Parents play no part: the passage says young birds discover the star compass on their own by watching the sky turn.",
+    "where": "Young birds work out this stellar compass for themselves"
+   },
+   "3": {
+    "why": "The passage says this process depends on light and happens in the eye, but it never compares birds of different ages.",
+    "where": "This 'radical-pair mechanism' is light-dependent"
+   },
+   "4": {
+    "why": "The writer says there is evidence that smell helps birds recognise home as they come near the end.",
+    "where": "There is evidence that birds use their sense of smell"
+   },
+   "5": {
+    "why": "The passage calls the flight non-stop and says the bird keeps flying over the ocean for more than a week.",
+    "where": "flying continuously over the Pacific Ocean"
+   }
+  },
+  "b8bc9f69-6e3f-56bf-9be3-1ed0c1ef8ccd": {
+   "6": {
+    "why": "Because the sun moves all day, the starlings need something inside them that keeps time and corrects for this.",
+    "where": "they must also possess an internal clock to compensate"
+   },
+   "7": {
+    "why": "Emlen found that night migrants use groups of stars near the North Star, not a single bright point.",
+    "where": "the birds did not rely on a single star"
+   },
+   "8": {
+    "why": "The first theory puts tiny pieces of iron in cells in the upper part of the bill.",
+    "where": "located in cells within the bird's upper beak"
+   },
+   "9": {
+    "why": "For the last part of the journey, birds recognise things such as coastlines and rivers from earlier trips.",
+    "where": "visual landmarks such as coastlines and rivers, learned on previous journeys"
+   }
+  },
+  "dc6ba666-e1a3-5359-a43f-d8804f0b2f03": {
+   "14": {
+    "why": "Paragraph B describes the old way: managers used last year's sales and their own feeling, which was simple but rough.",
+    "where": "Historically, forecasting was a relatively straightforward, if imprecise, affair."
+   },
+   "15": {
+    "why": "Paragraph D explains that machine learning keeps improving its own forecasting rules without anyone programming it again.",
+    "where": "continuously refine their own predictive logic"
+   },
+   "16": {
+    "why": "Paragraph E raises the people side: experienced managers may doubt the system, and staff need proper training.",
+    "where": "There is also a significant human element to consider."
+   },
+   "17": {
+    "why": "Paragraph F shows the gain beyond one shop: growers can plan better, waste less and make the whole food system stronger.",
+    "where": "these more reliable demand signals can be passed up the supply chain"
+   }
+  },
+  "b39dce16-6aaf-555b-9de1-82ff03041e12": {
+   "18": {
+    "why": "Last year's figures could not cope with weather changes or local events. Past sales were used, so that was not missing.",
+    "where": "It could not adequately account for sudden changes in weather"
+   }
+  },
+  "15420f7e-49ce-5dc0-9df0-0f8ee0a0b467": {
+   "19": {
+    "why": "The strength named is that the models learn from new data and correct themselves. The cooking show is only an example.",
+    "where": "This self-improving capability makes them especially powerful"
+   }
+  },
+  "8ce5ef91-51a6-5526-a375-a8de0aa56a35": {
+   "20": {
+    "why": "Managers with years of local knowledge may distrust a system whose workings they cannot see; poor algorithms are not claimed.",
+    "where": "may exhibit scepticism towards what they perceive as an impersonal"
+   }
+  },
+  "c1b1191e-a49c-5003-b33a-4ec68ffc3e04": {
+   "21": {
+    "why": "Producers benefit when shops share data as partners, not when forecasting is used to push risk back onto them.",
+    "where": "A truly collaborative model involves sharing data insights with suppliers"
+   }
+  },
+  "e0e66f41-0112-5715-b532-5793d1c8a820": {
+   "22": {
+    "why": "The old method mixed last year's sales with minor changes based on a manager's own gut feeling.",
+    "where": "making minor adjustments based on their own intuition"
+   },
+   "23": {
+    "why": "Modern systems add many outside factors to sales history, and weather forecasts are one of the main ones.",
+    "where": "integrate a wide array of external variables"
+   },
+   "24": {
+    "why": "Machine learning models keep polishing how they predict, and the gap needs the single verb used for this.",
+    "where": "continuously refine their own predictive logic"
+   },
+   "25": {
+    "why": "Experienced managers may doubt a system whose workings they cannot see, and the passage names this attitude.",
+    "where": "may exhibit scepticism towards what they perceive"
+   },
+   "26": {
+    "why": "Good algorithms are not enough: paragraph E says workers also need to be taught fully how to use the system.",
+    "where": "comprehensive staff training and a clear demonstration"
+   }
+  },
+  "59665d5b-198c-53c2-a0ac-171049413f26": {
+   "27": {
+    "why": "The first paragraph introduces the popular idea that giving staff more freedom improves results, without yet judging it.",
+    "where": "has become a cornerstone of modern management thinking"
+   },
+   "28": {
+    "why": "Self-Determination Theory, the research base for the idea, is explained in this paragraph with its three basic human needs.",
+    "where": "The intellectual foundations for this movement are robust"
+   },
+   "29": {
+    "why": "Here the writer doubts that more freedom produces more output, since studies often find only a weak connection.",
+    "where": "the connection to objective performance metrics is often more tenuous"
+   },
+   "30": {
+    "why": "The paragraph compares creative jobs, where freedom is essential, with routine jobs, where it may bring little benefit.",
+    "where": "For roles that are inherently complex, creative"
+   },
+   "31": {
+    "why": "Trust, clear goals and resources are the supporting structures without which autonomy fails, according to this paragraph.",
+    "where": "Granting employees freedom without the necessary support structures"
+   },
+   "32": {
+    "why": "The paragraph describes staff being told they are empowered when they are really left alone without guidance.",
+    "where": "what is essentially a form of managerial neglect"
+   }
+  },
+  "dae87089-4c68-52f3-b2c1-a760dd5fc818": {
+   "33": {
+    "why": "The satisfaction link is described as consistently strong, while the link with measurable results is often weak or missing.",
+    "where": "well-established and consistently strong across numerous studies"
+   },
+   "34": {
+    "why": "The writer says that in standardised work, such as call centres, the benefit may be very small, so not every job gains.",
+    "where": "the benefits of autonomy may be marginal at best"
+   },
+   "35": {
+    "why": "Support structures such as trust, goals and training are listed, but their cost and any misjudging of it never come up.",
+    "where": "This 'organisational scaffolding' includes several key elements."
+   },
+   "36": {
+    "why": "The writer warns that talk of autonomy is sometimes used to excuse leaving people without help, which matches the statement.",
+    "where": "the language of autonomy is co-opted to justify"
+   }
+  },
+  "8a29d620-fd44-5afc-b0f1-c3a8b92557e3": {
+   "37": {
+    "why": "Feeling better does not automatically mean working better, though the writer does not deny every connection between the two.",
+    "where": "The assumption that a happier employee is always a more productive one"
+   }
+  },
+  "af4bba11-0b2b-5fdf-b65c-1b5e0252ecc9": {
+   "38": {
+    "why": "Autonomy is called essential for complex, creative work that needs new solutions, not for jobs with fixed quality standards.",
+    "where": "reliant on novel problem-solving"
+   }
+  },
+  "f880cbef-d917-5c44-8c52-f57735740c54": {
+   "39": {
+    "why": "This paragraph says the word can hide a lack of guidance, feedback and support from the organisation.",
+    "where": "being left to fend for themselves without adequate guidance"
+   }
+  },
+  "9b831b3e-6f72-5d48-b291-9e2b38eca7b1": {
+   "40": {
+    "why": "Leaders set the vision and limits, and teams then choose how to work inside them, so both sides play a part.",
+    "where": "allowing individuals and teams the latitude to determine"
+   }
+  },
+  "70d42b00-71a4-50ae-8314-ba5b0670f3b8": {
+   "10": {
+    "why": "Emlen put the songbirds in a place where the stars overhead are artificial, so he could change what they saw.",
+    "where": "inside a planetarium where he could manipulate the night sky"
+   },
+   "11": {
+    "why": "For the final approach birds use things they can see and remember. The passage gives two examples: coastlines and one more.",
+    "where": "visual landmarks such as coastlines and rivers"
+   },
+   "12": {
+    "why": "The godwit crosses from Alaska to New Zealand without landing once, and the passage names this kind of journey.",
+    "where": "performs one of the longest non-stop flights recorded"
+   },
+   "13": {
+    "why": "Young birds are often not taught the way by parents; the route is carried in their genes.",
+    "where": "is not taught by their parents but is genetically encoded"
+   }
+  }
+ }
+}

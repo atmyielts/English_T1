@@ -1,0 +1,333 @@
+{
+ "mock": "01",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The librarian is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Good morning, City Public Library. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, hi there. I recently moved to the area and I'd like to register for a library card, please."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Certainly, I can help you with that. Could I have your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Oliver. Oliver has been written in the answer space."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Good morning, City Public Library. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, hi there. I recently moved to the area and I'd like to register for a library card, please."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Certainly, I can help you with that. Could I have your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Thanks, Oliver. And what is your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. Let me spell that for you. It's F-A-W-C-E-T-T. People usually get the double T at the end wrong."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Great, I've got that. Now, I need your current home address, please."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm currently living at 15 Woodside Road. I just moved out of my old place on Riverside Avenue last week, so make sure it's the new one."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Okay, 15 Woodside Road. And the postcode?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, it's C9 8RY. Actually, sorry, let me repeat that. It's C9 8YR. I'm still getting used to it."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Not a problem. To finalize the registration, you'll need to bring one form of photo ID."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I can bring my passport. I assume that works as photo ID?"
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Yes, a passport is perfectly fine. Just bring it when you visit."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Do I need to bring proof of address as well? Like a utility bill?"
+   },
+   {
+    "speaker": "Librarian",
+    "text": "No, we don't require that anymore. The photo ID is enough to get you started."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Now for the rules. We recently changed our borrowing limits. You used to be able to take out 10 items, but now standard members can borrow up to 12 items."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's plenty. And what happens if I return something late? I try to be punctual, but it's good to know the late fees just in case."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "For all items, the late fee is 40 pence per day. But you'll get an email reminder first."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds fair enough. I also wanted to ask about the computers. Do I need to book in advance to use them?"
+   },
+   {
+    "speaker": "Librarian",
+    "text": "You can just drop in. You get a maximum of 2 hours per day on the computers, which is usually plenty of time."
+   },
+   {
+    "speaker": "Customer",
+    "text": "And is there a charge for printing?"
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Yes, printing is 10 pence per page, payable at the desk."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Two hours is more than enough for me. Does the membership include any digital resources? I read a lot on my tablet."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Yes, absolutely. Your card gives you free access to our online database. We don't have audiobooks yet, but you can download thousands of magazines at no extra cost."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Brilliant. Is there any sort of tour or induction to show new members where everything is?"
+   },
+   {
+    "speaker": "Librarian",
+    "text": "We run short induction sessions. There's one on Tuesday evening, but it's fully booked. The next available one is on Thursday, if you're free?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Thursday works well for me. What time does that session start? I finish work at six."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "The main induction session is at 6.30."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's a bit late for me, to be honest. I'd rather not wait around for half an hour."
+   },
+   {
+    "speaker": "Librarian",
+    "text": "Ah, did you say you finish at six? There's actually an earlier one at 6.15. Would that be better?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, 6.15 is perfect. I'll see you then. Thanks for your help."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Museum Guide",
+    "text": "Welcome to the Riverside Heritage Museum. I'm your guide, and before we head inside, I'd like to introduce our temporary exhibition, 'Innovations of the Industrial Age', and explain the layout. If you look at the map on your leaflets, you'll see we are standing at the Main Entrance at the bottom. As you come through these doors, you'll see a large central display featuring a locomotive. Just before you reach that display, on your right, is the Ticket Desk. We used to sell tickets at the main reception, but we've set up this dedicated desk here to reduce queues. You'll probably want to drop off your bags. Look past the central display; there's a corridor leading off to the left. The cloakroom is the first room along that corridor. To get the most out of the exhibits, I recommend an audio guide. You can rent these at the back of the hall. Walk straight past the central display towards the rear wall, and you'll find the Audio Guide Desk in the far right corner. We also have an Interactive Workshop. From the central display, take the path leading to the right. You'll pass the Souvenir Shop, but keep going—the workshop is the large room at the very end of that path. Finally, when you're ready to leave, please don't go back out through the main entrance. The Exhibition Exit is located in the far left corner of the hall, just past the photography gallery."
+   },
+   {
+    "speaker": "Museum Guide",
+    "text": "Before you head inside, let me give you some information about the special activities we're running alongside the exhibition. First is the Steam Engine Demo. This is incredibly popular with children. It gets quite noisy and occasionally a bit messy, so for safety reasons, everyone participating must wear goggles. We provide these at the door. You don't need to wear an apron, though some parents prefer to bring one. Next, we have a Weaving Masterclass. Because this involves complex antique looms, it is designed specifically for adults. It's a detailed session, so we only run it on Thursdays. We originally planned to hold it on weekends, but our expert weaver wasn't available then. For families, I recommend the Victorian Photography session. You can dress up and get a traditional portrait taken. The cost for this is fifteen pounds per group, which includes one printed photo. Individual extra prints are five pounds, but the group rate is the best deal. If you're interested in construction, try the Model Building activity. Please note that this one is exclusively for teenagers. We've found that younger children find the small metal parts too fiddly. Advance booking is required for this one. Finally, we have a Local History Talk suitable for all ages. Just be aware that this talk isn't held in the main exhibition hall; instead, it's held in the library. It's a much quieter space, perfect for listening."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Supervisor",
+    "text": "Come in, Liam, Chloe. Have a seat. So, we're here to discuss your research proposal on stress among first-year university students."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Thanks, Dr. Harrison. Originally, I expected to find endless studies on academic pressure. There's plenty of that, actually, but what really caught me off guard was how little research looks at the specific coping mechanisms students use."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. Most papers just measure stress levels without exploring how students actually manage it."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good observation. Now, you've chosen to look at a specific sub-group. At first, you were considering international students, weren't you?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We were. But we realised that language barriers might complicate the data collection. Instead, we've decided to focus on mature students. They often juggle university with family or work commitments, which creates a unique set of external pressures."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. We want to see if their coping strategies differ from standard school-leavers."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Makes sense. So, for your initial data collection, what's the plan? I see you mentioned focus groups in your draft."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, we thought about focus groups, but getting people to open up about stress in front of strangers might be tough. So we've changed our minds and we'll start with an online questionnaire to gather quantitative data first."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Then we might do one-on-one interviews later on, if we need more depth."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "An online questionnaire is a solid start. Are you offering any reward for completing it?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We thought about offering a five-pound voucher to boost response rates."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Hmm. Be careful with financial incentives. It's not just about the budget. The main issue is that it often attracts participants who are only interested in the reward, which can lead to rushed or inaccurate responses, skewing your data."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, I hadn't thought of that. We'll drop the voucher idea then."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good. And how will you distribute the questionnaire?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We initially planned to email the link to all first-years, but the university administration said we couldn't use the mailing list for that."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So our backup plan is to print posters with QR codes and stick them on the noticeboards in the student union and library."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That should work well. Students are always checking those boards."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Now, let's look at the draft questionnaire itself. I've made a few notes on the different sections. First, the section on sleep habits."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Is it too detailed? We included questions on sleep quality, duration, and bedtime routines."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "It's good data, but you have fifteen questions just on sleep. Participants might get survey fatigue."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. We could probably cut the ones about weekend routines."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "I think that's wise. Just trim it down to the essentials."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, we'll shorten it. What about the dietary changes section?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I thought that was important because stress often leads to poor eating habits."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "It does, but does it directly answer your core research question about coping mechanisms? It feels a bit like a tangent."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, you're right. It doesn't really fit the main focus. Let's just remove it entirely."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Fair enough. We'll delete it."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Now, the financial worries section. The questions are well-phrased, but they are quite personal."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We were worried about that. Do you think we should take it out?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "No, financial stress is a major factor. But if you put it at the beginning, it might put people off. Why not shift it to the very end of the survey? Once they're invested, they're more likely to answer."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's a great idea. We'll move it to the end."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Next is social media usage. The questions themselves are excellent."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, good. So we can leave that section as it is?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Well, the questions are fine, but the introductory text explaining what you mean by 'passive scrolling' is quite confusing. You need to rephrase that opening paragraph so it's clearer."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, I wrote that part. I'll rewrite the instructions to make them simpler."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Perfect. And finally, the section on academic expectations."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I struggled with this one. I wasn't sure if we should add more options to the multiple-choice questions."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Honestly, I wouldn't change a thing. It covers all the necessary ground without being overwhelming. It's spot on."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's a relief! Thanks, Dr. Harrison."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "No problem. Send me the revised version by Friday."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to look at one of the most fascinating and vital relationships in the natural world: the interaction between bees and the plants they pollinate. We'll examine how these insects share complex information with one another, and why their survival is absolutely crucial to our global agricultural systems. First, let's look at honeybee communication. For a long time, observers noticed bees performing intricate physical routines inside the hive, but it wasn't until the mid-twentieth century that the researcher Karl von Frisch finally decoded this behavior. Initially, some biologists believed this was merely a random vibration designed to generate heat for the colony. However, von Frisch proved it was a highly sophisticated method of sharing spatial data, which he termed the waggle dance. This specific movement allows a returning forager bee to tell her hive-mates exactly where to find a highly profitable food source. The mechanics of this routine are truly remarkable. The bee moves in a figure-of-eight pattern, and the central straight run of this pattern conveys crucial information. The angle at which the bee walks during this straight run corresponds directly to the flight path outside. Interestingly, this angle is calculated using the position of the sun as a fixed compass point. For years, earlier naturalists had assumed bees were orienting themselves based on the hive entrance, but we now know that's incorrect; it is the solar position that matters most. Furthermore, while the dance gives the distance and direction, pinpointing the exact flower requires an additional mechanism. You might assume that bees rely heavily on visual cues once they get close to the target area. In reality, the dancing bee carries the floral smell on her body, and she also leaves a chemical trail in the air. So, it is actually scent that ultimately guides the new foragers to the precise location of the nectar. Moving on to the agricultural significance of these insects. It is almost impossible to overstate how much we rely on pollinators. While staple crops like wheat and rice are wind-pollinated, insect pollination is required for a vast array of fruits, vegetables, and nuts. In fact, when evaluating the global food supply, experts calculate that these insects underpin roughly one third of everything we eat. You might occasionally read popular articles claiming they pollinate up to half our food, but scientifically speaking, one third is the widely accepted consensus. And it's not just about the volume of food; it's about the quality of our diets. The crops that depend heavily on animal pollination tend to be the ones that provide us with essential vitamins and minerals. In other words, these insect-pollinated foods are packed with a much higher density of nutrients compared to wind-pollinated staples, which primarily supply us with basic carbohydrates and empty calories. To give you a specific example of this agricultural dependence, let's consider the farming sector in the United States. Many fruit crops require bees, and farmers often rent hives to ensure a good harvest. Apples, for instance, benefit greatly from introduced colonies. However, the farming of almonds is a unique case. This particular harvest relies entirely on managed hives; without them, the orchards simply would not produce a yield. Every year, millions of commercial colonies are transported across the country specifically for this single event. When we try to quantify this in financial terms, the numbers are staggering. The overall economic benefit provided by insects is immense. Global estimates suggest it is worth approximately 235 billion dollars annually. While some upper-end projections have pushed that figure as high as 577 billion, the baseline valuation recognized by most international agricultural bodies stands firmly at 235 billion dollars a year. Finally, we need to consider the current threats facing bee populations and what can be done to mitigate them. You've likely heard about the alarming decline in bee numbers, often attributed to the widespread use of agricultural chemicals. While pesticides are certainly a severe problem, ecological studies indicate that the primary driver of colony collapse is actually the eradication of their natural habitat. As agricultural land expands and wild meadows are paved over, bees are left without the diverse forage they need to survive. Another major factor is climate change. The shifting weather patterns are causing a mismatch in timing between bees and plants. Specifically, warmer spring temperatures disrupt the blooming periods of plants. What happens is that plants may flower several weeks earlier than usual, often before the bees have emerged from their winter dormancy, leading to a severe lack of available food when the insects finally take flight. So, what are the solutions? While rural conservation is important, researchers are increasingly looking at urban environments as potential sanctuaries for pollinators. Many city planners have suggested installing rooftop gardens to help support local populations. While those are beneficial, ecologists argue that we should really prioritize creating broad green spaces throughout our cities. Integrating these larger, continuous areas of diverse flora into urban planning offers the most robust support for bee colonies moving forward."
+   }
+  ]
+ }
+}

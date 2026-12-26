@@ -1,0 +1,159 @@
+{
+ "mock": "27",
+ "repairs": [
+  {
+   "unit": "75875f80-37ea-563f-a1a3-20942f861fa6",
+   "q": "19",
+   "op": "add_answers",
+   "values": [
+    "photos",
+    "pictures"
+   ],
+   "reason": "The script says the session is about organising pictures."
+  },
+  {
+   "unit": "3adca53c-ae12-5bdd-9f35-23f78fee66c3",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "letters"
+   ],
+   "reason": "The script says Caesar altered the letters."
+  },
+  {
+   "unit": "3adca53c-ae12-5bdd-9f35-23f78fee66c3",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "system"
+   ],
+   "reason": "The script speaks of an enemy working out the system."
+  },
+  {
+   "unit": "3adca53c-ae12-5bdd-9f35-23f78fee66c3",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "photons",
+    "individual photons"
+   ],
+   "reason": "Properties of photons is what the script describes."
+  },
+  {
+   "unit": "e8977802-9119-52ae-9942-b395909610aa",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "borders"
+   ],
+   "reason": "Borders alone is equally correct."
+  },
+  {
+   "unit": "f9df41ab-42c1-52ba-8473-f7d5bdd73d8f",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "recipient"
+   ],
+   "reason": "The article is not essential."
+  },
+  {
+   "unit": "f9df41ab-42c1-52ba-8473-f7d5bdd73d8f",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "social reformer",
+    "English schoolmaster"
+   ],
+   "reason": "Both describe Hill's occupation in the passage's words."
+  },
+  {
+   "unit": "a028e22e-e909-5491-964e-6167a40fb116",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "seating",
+    "armchairs",
+    "seats"
+   ],
+   "reason": "The passage describes better seating and armchairs."
+  },
+  {
+   "unit": "a028e22e-e909-5491-964e-6167a40fb116",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "artisanal pizzas",
+    "cocktails"
+   ],
+   "reason": "Both are given as things served to seats."
+  },
+  {
+   "unit": "2ca1b53a-02ec-560e-bdae-36af580190d8",
+   "q": "22",
+   "op": "replace_text",
+   "old": "Why did the students decide to change their target demographic?",
+   "new": "What have the students decided about the people they will survey?",
+   "reason": "The old stem made more than one option a true reason."
+  },
+  {
+   "unit": "2ca1b53a-02ec-560e-bdae-36af580190d8",
+   "q": "22",
+   "op": "replace_text",
+   "old": "University students are too tech-savvy.",
+   "new": "They will survey university students only.",
+   "reason": "Option fitted to the new stem; clearly wrong."
+  },
+  {
+   "unit": "2ca1b53a-02ec-560e-bdae-36af580190d8",
+   "q": "22",
+   "op": "replace_text",
+   "old": "Older adults are difficult to reach.",
+   "new": "They will concentrate on older adults.",
+   "reason": "Option fitted to the new stem; clearly wrong."
+  },
+  {
+   "unit": "2ca1b53a-02ec-560e-bdae-36af580190d8",
+   "q": "22",
+   "op": "replace_text",
+   "old": "They wanted to include a broader age range.",
+   "new": "They will include a broader age range.",
+   "reason": "Option fitted to the new stem."
+  },
+  {
+   "unit": "3adca53c-ae12-5bdd-9f35-23f78fee66c3",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "underlying method"
+   ],
+   "reason": "The recording's exact words, within two words."
+  },
+  {
+   "unit": "3adca53c-ae12-5bdd-9f35-23f78fee66c3",
+   "q": "35",
+   "op": "replace_text",
+   "old": "This innovation successfully prevented {{35}} analysis by codebreakers.",
+   "new": "This innovation made simple {{35}} analysis far less useful to codebreakers.",
+   "reason": "The cipher resisted this method but was not immune to it."
+  },
+  {
+   "unit": "f9df41ab-42c1-52ba-8473-f7d5bdd73d8f",
+   "q": "12",
+   "op": "replace_text",
+   "old": "12. What was the name of the pre-printed postal item that proved to be very unpopular? {{12}}",
+   "new": "12. What colour was the postmark that was used to cancel the Penny Black? {{12}}",
+   "reason": "The old question repeated question 8."
+  },
+  {
+   "unit": "f9df41ab-42c1-52ba-8473-f7d5bdd73d8f",
+   "q": "12",
+   "op": "set_answers",
+   "values": [
+    "red",
+    "red ink"
+   ],
+   "reason": "Answer to the new question."
+  }
+ ]
+}

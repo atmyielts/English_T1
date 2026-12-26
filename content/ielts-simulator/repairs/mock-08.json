@@ -1,0 +1,180 @@
+{
+ "mock": "08",
+ "repairs": [
+  {
+   "unit": "283ff775-32ef-5ee8-ae7d-43e79ba0647a",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "vaults",
+    "underground tour"
+   ],
+   "reason": "Same visit."
+  },
+  {
+   "unit": "fabfb01e-80f9-5811-9cb4-85c94d554f7e",
+   "q": "17",
+   "op": "replace_text",
+   "old": "ONE WORD AND/OR A NUMBER",
+   "new": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+   "reason": "Keys for 17 and 20 are two words."
+  },
+  {
+   "unit": "d26e025f-fb45-508c-b5e1-3b802d8a8579",
+   "q": "31",
+   "op": "add_answers",
+   "values": [
+    "old clothing",
+    "worn-out rags"
+   ],
+   "reason": "Phrases from the talk."
+  },
+  {
+   "unit": "d26e025f-fb45-508c-b5e1-3b802d8a8579",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "thick pulp"
+   ],
+   "reason": "The phrase used."
+  },
+  {
+   "unit": "d26e025f-fb45-508c-b5e1-3b802d8a8579",
+   "q": "36",
+   "op": "add_answers",
+   "values": [
+    "binding contracts"
+   ],
+   "reason": "The phrase used."
+  },
+  {
+   "unit": "fb627d39-7541-580c-8716-69bcb267e780",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "surge"
+   ],
+   "reason": "Completes \"an event called a ___\"."
+  },
+  {
+   "unit": "282f202f-f71d-5061-9c4c-c25201fd73c7",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "arete",
+    "an arete"
+   ],
+   "reason": "Without the accent."
+  },
+  {
+   "unit": "passage-1",
+   "q": "13",
+   "op": "replace_text",
+   "old": "The entirety of Long Island in New York is a large terminal moraine from the last ice age.",
+   "new": "A large terminal moraine from the last ice age runs along Long Island in New York.",
+   "reason": "The whole island is not a moraine."
+  },
+  {
+   "unit": "282f202f-f71d-5061-9c4c-c25201fd73c7",
+   "q": "13",
+   "op": "replace_text",
+   "old": "What specific location in New York is given as an example of a large terminal moraine?",
+   "new": "Along which island in New York does a large terminal moraine from the last ice age run?",
+   "reason": "Match the corrected passage."
+  },
+  {
+   "unit": "42c30837-f02e-53bb-aa70-0884e4010857",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "modular spaces"
+   ],
+   "reason": "Same paragraph."
+  },
+  {
+   "unit": "42c30837-f02e-53bb-aa70-0884e4010857",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "whole-hospital approach"
+   ],
+   "reason": "The passage uses it."
+  },
+  {
+   "unit": "42c30837-f02e-53bb-aa70-0884e4010857",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "surgeries",
+    "surgery"
+   ],
+   "reason": "\"non-essential surgeries\" is the natural completion."
+  },
+  {
+   "unit": "passage-2",
+   "q": "18",
+   "op": "replace_text",
+   "old": "Most modern hospitals",
+   "new": "Many modern hospitals",
+   "reason": "ESI is not used by most European hospitals."
+  },
+  {
+   "unit": "passage-2",
+   "q": "18",
+   "op": "replace_text",
+   "old": "A patient with signs of a heart attack would be classified as ESI-1",
+   "new": "A patient who has stopped breathing would be classified as ESI-1",
+   "reason": "A suspected heart attack is normally ESI-2."
+  },
+  {
+   "unit": "passage-2",
+   "q": "21",
+   "op": "replace_text",
+   "old": ", a practice sometimes referred to as 'boarding', which,",
+   "new": ", a step which,",
+   "reason": "\"Boarding\" was defined wrongly."
+  },
+  {
+   "unit": "e7430c1c-c880-567b-8822-15123c187fd7",
+   "q": "4",
+   "op": "replace_text",
+   "old": "Rock flour is responsible for the milky look of glacial meltwater.",
+   "new": "The fine sediment produced by abrasion changes the way glacial meltwater looks.",
+   "reason": "The old wording gave away Q8."
+  },
+  {
+   "unit": "282f202f-f71d-5061-9c4c-c25201fd73c7",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What substance is responsible for the milky colour of water from a glacier?",
+   "new": "What carves narrow, V-shaped valleys?",
+   "reason": "Q8 asked for the same answer."
+  },
+  {
+   "unit": "282f202f-f71d-5061-9c4c-c25201fd73c7",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "rivers",
+    "river"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "d26e025f-fb45-508c-b5e1-3b802d8a8579",
+   "q": "34",
+   "op": "replace_text",
+   "old": "enabled authorities to carry out a national {{34}}",
+   "new": "made it easier for authorities to carry out a large {{34}}",
+   "reason": "Large counts were made on bamboo and wood before paper."
+  },
+  {
+   "unit": "d26e025f-fb45-508c-b5e1-3b802d8a8579",
+   "q": "31",
+   "op": "replace_text",
+   "old": "The Development of Paper\nComplete",
+   "new": "Complete",
+   "reason": "The title was printed twice."
+  }
+ ]
+}

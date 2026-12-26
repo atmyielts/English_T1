@@ -1,0 +1,285 @@
+{
+ "mock": "12",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Good morning, Sunny Days Cycle Hire. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, hello. I'm calling to enquire about hiring a bicycle for my upcoming holiday."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "I can certainly help. Let's get some basic details. Can I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Arthur. I've rented from you before, actually."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Arthur. Arthur has been written in the answer space."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Good morning, Sunny Days Cycle Hire. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, hello. I'm calling to enquire about hiring a bicycle for my upcoming holiday."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "I can certainly help. Let's get some basic details. Can I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Arthur. I've rented from you before, actually."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Great, thanks Arthur. Could I have your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Pendelton. That's spelled P-E-N-D-E-L-T-O-N. I think I'm still on your system from last summer."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Let me just write that down... P-E-N-D-E-L-T-O-N. Got it. When exactly were you looking to rent the bike?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I arrive in town on the 14th of July, but I won't actually need the bike until the 16th. I'd like to keep it until the 22nd."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Okay, starting on the 16th of July. What kind of bicycle do you need? We have mountain, road, and electric models."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I was initially thinking about an electric bike, but I'm planning to do some rugged off-road trails, so a mountain bike would actually be much better for me."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Good choice for the trails. We can deliver the bike to you. Do you know your holiday address?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I was going to stay at a guest house on Riverside Drive, but I ended up booking a place on Harbour Road instead. It's called The Mooring."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Harbour Road, no problem. We deliver there all the time."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Now, about accessories. We provide a lock and pump. Do you need us to supply a helmet?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, definitely. I have quite a large head, so I'll need an extra large one if possible. My wife is bringing her own, so just the one for me."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "One extra large helmet, noted. We also offer insurance. Basic is five dollars a day, but premium is eight dollars."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'll go with the premium cover, please. It's better to be safe, especially if I'm leaving it outside cafes while we stop for lunch."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Smart move. Premium cover includes mobile repair support. If you get a flat tyre or a broken chain, we send a mechanic."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's fantastic. I'm absolutely terrible at fixing a broken chain, so that gives me a lot of peace of mind."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Exactly. Now, there is a security deposit. It's usually one hundred dollars, but with premium insurance, it drops to sixty dollars."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds very reasonable. I assume you take credit cards for the deposit? I'd prefer to pay that way if possible."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "We accept cards for the rental fee, but we actually prefer the deposit in cash. It makes the refund quicker."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Cash is fine. I'll make sure to have that ready when your driver drops the bike off at the guest house."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Perfect. Finally, I just need a contact number for you, in case the driver needs to reach you."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, my mobile number is 07700 900 533. I'll have my work phone with me too, but it's best to use that personal one for the delivery."
+   },
+   {
+    "speaker": "Shop Assistant",
+    "text": "Let me read that back. 07700 900 533. I'll send a confirmation text shortly."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Market Manager",
+    "text": "Good morning, everyone, and welcome to the Riverside Farmers' Market. I'm Sarah, the market manager. Before our first weekend of trading, I need to run through some essential guidelines. First, trading hours. The market opens to the public at eight AM, but you can arrive from six AM to set up. It's crucial that vehicles are unloaded quickly. In the past, people parked behind their stalls, but for safety, all vehicles must be moved to the bridge by seven thirty AM. Oh, sorry, I mean the stadium - the bridge parking is closed for repairs. So, make sure your van is at the stadium by half past seven. Next, product labelling. We pride ourselves on transparency. Whether you sell jam or carrots, your labels must clearly show the origin of the product. We used to insist on listing every single ingredient, but now the origin is the absolute legal requirement. Customers want to know where their food comes from. Now, regarding food hygiene. If you sell edibles, you must have your food hygiene certificate with you. Don't just keep it in your folder; it must be displayed on the counter at all times so health inspectors can see it easily. Finally, waste disposal. We are a zero-waste market. You'll see coloured bins behind the main office. Please use the green bins exclusively for organic waste. The blue ones are for recycling. Also, please break down your cardboard boxes. Do not leave boxes on the grass, as it damages the lawn and we get fined. Take them to the recycling area."
+   },
+   {
+    "speaker": "Market Manager",
+    "text": "Right, let's move on to stall fees and locations. I want to clarify the structure so everyone understands how the pricing works. The market is divided into zones based on what you're selling. First, our Fresh Produce stalls. These are located in the East Wing, which gets the morning sun. The weekly fee for these pitches is usually fifty dollars, but this season we've increased it to fifty-five dollars to cover extra cleaning costs. So that's fifty-five dollars a week. Then we have the Central Aisle. This area gets the highest foot traffic, so it's reserved for baked goods. If you sell bread or cakes, this is where you'll be. The fee here is sixty-five dollars a week. For those selling Hot Food, you need access to electricity and water. Therefore, your stalls are situated next to the fountain, where we have the hookups. We initially planned to put you near the entrance, but the fountain area is better equipped. The fee for hot food stalls is eighty-five dollars a week, which includes power. Next, we have our Crafts section, for handmade jewellery and pottery. You'll be located near the playground. It's a great spot because families tend to linger there. The fee for a craft stall is forty dollars a week. Finally, we have a special rate for charity stalls. If you're running one, you'll be positioned at the South Entrance. We want to support local causes, so the fee for this is just thirty-five dollars a week. So, those are the main points. Let's go out and look at the pitches."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "Come in, Emma, Mark. Have a seat. So, you're here to discuss your public health research project on clinic appointment waiting times."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, Dr Singh. We've finalised the location. Originally we thought about using the campus health centre because it's so close and convenient for us."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we realised that mostly serves young adults. We wanted a more diverse patient demographic to make the data more reliable, so we've chosen the Riverside Clinic instead."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good choice. Have you looked at any preliminary data yet?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We have. I assumed the morning appointments would be the most delayed, as things tend to back up."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, the time of day didn't seem to matter much. What was really surprising was the huge variation between different days of the week. Mondays are chaotic, but Thursdays are incredibly quiet."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Interesting. And how exactly are you going to measure the waiting time for each patient?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, we initially considered just asking patients to estimate how long they'd been waiting when they leave."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I wouldn't recommend that. People are notoriously terrible at estimating time, especially when they feel unwell."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. Instead, we're going to use the clinic's IT system. We'll compare the exact check-in time at reception with the moment the doctor opens the patient's digital file to start the consultation."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's much more objective. Now, you're aiming for about two hundred patients, which is a solid sample size. But my main concern is the sensitive nature of this environment. Patient confidentiality must be strictly maintained at all times."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Absolutely. We've been thinking about how to handle patient consent."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "At first, we planned to have everyone sign a written consent form in the waiting room."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But the clinic manager pointed out that would cause massive bottlenecks at the front desk. So we've agreed that the receptionists will just ask for verbal agreement when patients arrive, and tick a box on the system."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That sounds practical and ethical."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "So, let's break down the actual tasks for the data collection phase. Who is doing what?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, we have a follow-up survey for patients about their experience. I was going to hand those out as they leave the clinic."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, since we can't be there every single day, the nurses have offered to distribute them at the end of each consultation. That way we get a much higher response rate."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. And what about the data processing?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I was planning to handle removing all the names and personal details from the database to ensure anonymity."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Um, I've already written a software script for another class that can automate that process, so let me do the anonymising. It'll be much faster."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, perfect. Thanks, Mark."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "You also mentioned wanting to assess the physical environment of the waiting room."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, we need someone to sit in the corner and note down things like noise levels, seating availability, and temperature."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I'll take that on. I have free mornings on Tuesdays and Wednesdays, so I can easily spend a few hours doing the observations."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good. And you'll need to get the staff's perspective too."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. I can talk to the clinic manager to get her views on the scheduling system."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, Mark, I've already built quite a good rapport with her when we were setting this whole thing up. It might be better if I do the interview, just to keep things consistent."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Fair enough, that makes sense."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "And finally, the preliminary report is due in three weeks."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I'll get started on writing that initial draft while Emma is doing the observations. I can outline the methodology and our initial aims."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Sounds like a plan. We'll review it together before submitting, of course."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It sounds like you two have this very well organised. Let's meet again next week to see how the first few days go."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine the fascinating history of tea, looking at how a simple leaf transformed global trade, shaped cultures, and influenced the modern world. Let's start by looking at its early origins and cultivation. While we often think of tea as a relaxing beverage today, early historical records from the Shang dynasty indicate it was originally prescribed as a medicine. People didn't consume it for pleasure or hydration back then, but rather to treat digestive issues and fatigue. It wasn't until centuries later, during the Tang dynasty, that drinking tea became a widespread daily habit for enjoyment. Now, regarding where it all began, you might assume that cultivation started in the east of China, near the major coastal trading hubs. However, botanical evidence shows that the first deliberate farming of the plant actually occurred in the southwest. The climate in those inland, mountainous provinces provided the perfect combination of humidity and altitude for the tea bushes to thrive. As tea gained popularity, the challenge became how to distribute it across vast distances. Moving it along the ancient Tea Horse Road was incredibly difficult. Because loose leaves would easily spoil or get crushed in sacks, producers developed a unique method. They compressed the harvested plant material into a dense brick. This made the tea much easier to stack on pack animals and helped preserve its flavor during journeys that could take several months. Moving on to the global expansion of tea, let's look at how it reached Europe. Although Portuguese explorers were the first Europeans to encounter the drink in Asia, they didn't capitalize on it. It was actually Dutch merchants who successfully established the first commercial imports to Europe in the early 17th century. They brought it back to the Netherlands, where it quickly became a fashionable, albeit very expensive, luxury item among the wealthy. By the 18th century, Britain had developed an insatiable appetite for tea, but there was a significant economic problem. Britain was draining its silver reserves to buy Chinese tea, as China would accept no other form of payment. To stop this financial bleed and shatter China's monopoly, the British East India Company took drastic action. They smuggled tea plants and experienced growers out of China and established their own massive plantations in the Assam region of India. The demand for fresh tea in London sparked a revolution in shipbuilding as well. The first ships to return with the new season's harvest could command the highest prices. Therefore, instead of relying on heavy, slow-moving galleons, shipyards began constructing sleek, aerodynamic vessels known as clippers. These ships sacrificed cargo space for sheer speed, cutting the journey time from Asia to Europe in half. The economic impact of the tea trade on Britain cannot be overstated. The import taxes levied on tea were astronomical, at times reaching over one hundred percent. Interestingly, this massive influx of government revenue wasn't spent on domestic infrastructure like roads or hospitals; instead, it was channelled directly into expanding the British navy. This funding was crucial in establishing Britain's maritime dominance during that era. Finally, let's consider the cultural impact and some modern trends. In Japan, the preparation of powdered green tea, or matcha, evolved into a highly formalized ritual. While the tea ceremony might look like a simple act of hospitality to an outsider, it was actually deeply intertwined with the philosophy of Zen Buddhism. Every movement in the ceremony is designed to promote mindfulness, harmony, and spiritual awakening. In the West, consumption habits shifted dramatically at the start of the 20th century. In 1908, an American tea importer named Thomas Sullivan sent out samples of his product in small silk pouches. He intended for customers to remove the leaves to brew them, but many mistakenly dropped the entire pouch into hot water. This happy accident resulted in the invention of the tea bag, which completely revolutionized the convenience of tea drinking worldwide. Today, tea remains the second most consumed beverage on the planet, after water. However, modern agronomy faces new challenges. Agricultural scientists aren't just focused on increasing crop yield or fighting off insect pests anymore. Due to increasingly unpredictable weather patterns, their primary goal is breeding new cultivars that possess a high resistance to frost. A sudden drop in temperature can devastate an entire harvest overnight, so developing hardier plants is essential for the future of the industry. So, as we can see, the story of tea is..."
+   }
+  ]
+ }
+}

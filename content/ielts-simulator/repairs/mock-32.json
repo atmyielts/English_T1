@@ -1,0 +1,108 @@
+{
+ "mock": "32",
+ "repairs": [
+  {
+   "unit": "cad7f209-7aa7-5976-83ec-ad2fa0aba55d",
+   "q": "16",
+   "op": "add_answers",
+   "values": [
+    "sturdy shoes"
+   ],
+   "reason": "The script asks visitors to bring sturdy shoes."
+  },
+  {
+   "unit": "34258189-b768-5239-b355-576f6ddb0a9b",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "reproduction"
+   ],
+   "reason": "The script speaks of these plants reproducing."
+  },
+  {
+   "unit": "34258189-b768-5239-b355-576f6ddb0a9b",
+   "q": "35",
+   "op": "add_answers",
+   "values": [
+    "moisture"
+   ],
+   "reason": "The script calls the saving moisture."
+  },
+  {
+   "unit": "34258189-b768-5239-b355-576f6ddb0a9b",
+   "q": "37",
+   "op": "add_answers",
+   "values": [
+    "bias"
+   ],
+   "reason": "Bias alone completes the gap after ingrained."
+  },
+  {
+   "unit": "34258189-b768-5239-b355-576f6ddb0a9b",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "guidelines",
+    "frameworks"
+   ],
+   "reason": "The script uses both for the missing rules."
+  },
+  {
+   "unit": "7593e96c-d855-5b5f-8aac-e7484481ab0a",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "pus"
+   ],
+   "reason": "Pus alone answers the question."
+  },
+  {
+   "unit": "7593e96c-d855-5b5f-8aac-e7484481ab0a",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "high-pressure steam sterilisation",
+    "high-pressure steam sterilization",
+    "steam sterilization",
+    "sterilisation",
+    "sterilization"
+   ],
+   "reason": "The full phrase fits three words; US spelling and head noun."
+  },
+  {
+   "unit": "14072d95-602b-5706-8d68-44f4c4486ac1",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "predictive modeling"
+   ],
+   "reason": "American spelling."
+  },
+  {
+   "unit": "14072d95-602b-5706-8d68-44f4c4486ac1",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "action"
+   ],
+   "reason": "Action alone completes the sentence."
+  },
+  {
+   "unit": "14072d95-602b-5706-8d68-44f4c4486ac1",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "stakeholders"
+   ],
+   "reason": "Stakeholders alone completes the sentence."
+  },
+  {
+   "unit": "ca9d9e9d-1b46-57e1-b969-1fbcb62ca8f2",
+   "q": "4",
+   "op": "replace_text",
+   "old": "The first patient to benefit from Lister's antiseptic method had an injury that was usually fatal.",
+   "new": "One of the first patients to benefit from Lister's antiseptic method had an injury that was usually fatal.",
+   "reason": "The passage does not say Greenlees was the very first."
+  }
+ ]
+}

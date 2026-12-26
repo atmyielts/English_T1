@@ -1,0 +1,176 @@
+{
+ "mock": "40",
+ "repairs": [
+  {
+   "unit": "718f0823-593f-59e7-bf56-fe105b950758",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "May 19",
+    "May 19th"
+   ],
+   "reason": "Month-first forms of the accepted date."
+  },
+  {
+   "unit": "a5c8609c-0806-58f4-94cb-c3ff4f8b6ab3",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "library"
+   ],
+   "reason": "\"compared to a library\" is complete."
+  },
+  {
+   "unit": "a5c8609c-0806-58f4-94cb-c3ff4f8b6ab3",
+   "q": "35",
+   "op": "replace_text",
+   "old": "information about {{35}}",
+   "new": "the exact placement of {{35}}",
+   "reason": "\"land ownership\" also fitted the old wording."
+  },
+  {
+   "unit": "696eb81c-b39c-5e7b-8581-abe327680f6d",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "root",
+    "roots",
+    "the roots"
+   ],
+   "reason": "Singular, plural and no article."
+  },
+  {
+   "unit": "696eb81c-b39c-5e7b-8581-abe327680f6d",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "decomposition"
+   ],
+   "reason": "\"a form of decomposition\" completes the sentence."
+  },
+  {
+   "unit": "696eb81c-b39c-5e7b-8581-abe327680f6d",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "shive",
+    "the shive",
+    "shives"
+   ],
+   "reason": "The passage says \"the woody core, known as the shive\"."
+  },
+  {
+   "unit": "f8e792ca-f021-573f-98f0-fa560130fb57",
+   "q": "10",
+   "op": "replace_text",
+   "old": "What was a potential negative consequence of using water for retting?",
+   "new": "By doing what could water retting damage water quality?",
+   "reason": "The old question allowed several unlisted wordings."
+  },
+  {
+   "unit": "f8e792ca-f021-573f-98f0-fa560130fb57",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "scutching knife",
+    "wooden blade",
+    "a wooden blade"
+   ],
+   "reason": "Without the article, or the passage's description of the tool."
+  },
+  {
+   "unit": "22e1971d-1132-57e9-9a31-e659a72b1b15",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "adjustments"
+   ],
+   "reason": "\"minor adjustments\" is the natural completion."
+  },
+  {
+   "unit": "22e1971d-1132-57e9-9a31-e659a72b1b15",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "area"
+   ],
+   "reason": "\"A special area\" completes the sentence."
+  },
+  {
+   "unit": "a5c8609c-0806-58f4-94cb-c3ff4f8b6ab3",
+   "q": "38",
+   "op": "replace_text",
+   "old": "due to the spread of {{38}}",
+   "new": "due to rapid {{38}}",
+   "reason": "Natural English that no longer suggests smartphones or the internet."
+  },
+  {
+   "unit": "f8e792ca-f021-573f-98f0-fa560130fb57",
+   "q": "12",
+   "op": "replace_text",
+   "old": "12. What name was given to the shorter, less desirable fibres removed during combing? {{12}}",
+   "new": "12. What name is given to the long, smooth fibres used for the finest linens? {{12}}",
+   "reason": "The old question repeated question 9."
+  },
+  {
+   "unit": "f8e792ca-f021-573f-98f0-fa560130fb57",
+   "q": "12",
+   "op": "set_answers",
+   "values": [
+    "line flax",
+    "line",
+    "line fibres",
+    "line fibers"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "e2b7d083-3a78-5f8e-b8e6-49f9881f6595",
+   "q": "27",
+   "op": "replace_text",
+   "old": "Acknowledging the true scale of the challenge",
+   "new": "A popular message that oversimplifies the problem",
+   "reason": "The old heading was too vague for paragraph A."
+  },
+  {
+   "unit": "22e1971d-1132-57e9-9a31-e659a72b1b15",
+   "q": "22",
+   "op": "replace_text",
+   "old": "**{{f1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c}}** ____________",
+   "new": "**{{f1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c}}**",
+   "reason": "Removes a second, empty line after the box."
+  },
+  {
+   "unit": "22e1971d-1132-57e9-9a31-e659a72b1b15",
+   "q": "23",
+   "op": "replace_text",
+   "old": "**{{g2b3c4d5-e6f7-8a9b-0c1d-2e3f4a5b6c7d}}** ____________",
+   "new": "**{{g2b3c4d5-e6f7-8a9b-0c1d-2e3f4a5b6c7d}}**",
+   "reason": "Removes a second, empty line after the box."
+  },
+  {
+   "unit": "22e1971d-1132-57e9-9a31-e659a72b1b15",
+   "q": "24",
+   "op": "replace_text",
+   "old": "**{{h3c4d5e6-f7g8-9b0c-1d2e-3f4a5b6c7d8e}}** ____________",
+   "new": "**{{h3c4d5e6-f7g8-9b0c-1d2e-3f4a5b6c7d8e}}**",
+   "reason": "Removes a second, empty line after the box."
+  },
+  {
+   "unit": "22e1971d-1132-57e9-9a31-e659a72b1b15",
+   "q": "25",
+   "op": "replace_text",
+   "old": "**{{i4d5e6f7-g8h9-0c1d-2e3f-4a5b6c7d8e9f}}** ____________",
+   "new": "**{{i4d5e6f7-g8h9-0c1d-2e3f-4a5b6c7d8e9f}}**",
+   "reason": "Removes a second, empty line after the box."
+  },
+  {
+   "unit": "22e1971d-1132-57e9-9a31-e659a72b1b15",
+   "q": "26",
+   "op": "replace_text",
+   "old": "**{{j5e6f7g8-h9i0-1d2e-3f4a-5b6c7d8e9f0a}}** ____________",
+   "new": "**{{j5e6f7g8-h9i0-1d2e-3f4a-5b6c7d8e9f0a}}**",
+   "reason": "Removes a second, empty line after the box."
+  }
+ ]
+}

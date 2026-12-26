@@ -1,0 +1,301 @@
+{
+ "mock": "37",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Clear Vision Opticians. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to register as a new patient and book an eye test, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you set that up right now. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Thomas."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Thomas. Thomas has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Clear Vision Opticians. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to register as a new patient and book an eye test, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you set that up right now. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Thomas."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Thomas. And could you give me your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My surname is Broady. Just to be clear, that's spelled B-R-O-A-D-Y, not with an I-E at the end."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "B-R-O-A-D-Y. Great, I've got that. Now, I just need your home address for our patient records."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, I'm currently living at 12 Westwood Street. That's right in the city centre, just behind the library."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, 12 Westwood Street. And what is the postcode for that area?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's LS14 2TX. I actually just moved from the next street over where it was 2TY, but the new one definitely ends in TX."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Got it, LS14 2TX. Do you currently wear glasses, or is this your first time getting your eyes checked?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I do have some old glasses for reading in the evenings, but for everyday use I rely on contact lenses. I'll need a new prescription for those."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Not a problem, we can do a comprehensive test for both when you come in."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, apart from the new prescription, was there any other specific reason for your visit?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I know the eye test itself is covered, but I'm on a strict budget at the moment, so I really need to check your frame prices before I commit to buying anything new."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's completely understandable. We have a wide range. Do you have private health insurance that might contribute?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I used to be covered by Health Plus, but my new employer uses Milford, so you should put that one down on my file."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Milford, okay. Let's get you booked in. We have availability next week. Would Tuesday afternoon suit you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Tuesday is usually my day off, but actually, I have a dentist appointment then. Could you put me down for Thursday instead?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thursday is fine. I have a slot at 3.30 or a slightly later one at 4.15. Which would you prefer?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "The 3.30 slot is a bit too early because I don't finish work until 4. I'll take the later one, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect, Thursday at 4.15 it is. When you come in, please bring your current glasses with you."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Will I need to bring a copy of my old prescription as well?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "No, we can request that from your previous optician. But please bring your sunglasses so we can check the UV coating."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's a good idea, I'll make sure to pack those in my bag."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Finally, we like to send a quick reminder before the appointment. We usually send an email, is that okay?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I get so much junk mail that I never check those. A text message is much better for me, if your system can do that."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, we can certainly do that. All booked in, Thomas. We'll see you next week."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Brilliant. Thanks for your help. Bye."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "HR Manager",
+    "text": "Hello everyone, and welcome to our annual Workplace Health Fair. I'm Sarah from HR, and I'm thrilled to see you all here. We've organized a great lineup of activities designed for the challenges of an office environment. Before you head in, I'll give you a quick overview of the workshops, and then explain where everything is. First, the posture workshop. The team from City Physiotherapy will run this. They originally planned to focus on choosing the right office chair, but they realized that for most of us, it's actually how we set up our desk that causes back pain. So that will be the main focus. Next is the vision workshop. Staring at monitors all day is a major concern. The optometry clinic will provide practical exercises for preventing eye strain. You don't need to bring your prescription glasses to this talk, as it's about daily habits. After that, we have stress support. The wellness team leads this. While they will touch on meditation, the primary goal of the session is improving your sleep, as poor rest is a huge contributor to workplace stress. Moving on to nutrition. A local chef is doing a demonstration. He was going to show us how to prep full dinners, but we requested he focus on preparing healthy snacks instead, to help with that mid-afternoon slump. Finally, our company nurse is running a drop-in session. She won't be doing full blood tests this year, but she is available for checking your blood pressure."
+   },
+   {
+    "speaker": "HR Manager",
+    "text": "Okay, now let's look at the layout of the main hall, so you can find what you need. As you come through the main entrance, you'll see the central registration desk right in front of you. Please sign in there first. If you're feeling peckish, look immediately to your left as you walk in. That's where we've set up the Healthy Snack Bar. We thought about putting it at the back, but moved it to the front so you can grab a smoothie right away. To get your vitals checked, the Blood Pressure Checks are in a more private area. Walk straight past the registration desk and head into the top right corner of the hall. For the Stress Support booth, where you can talk to counselors, you'll find it directly behind the registration desk, right in the middle of the back wall. It's a calming space flanked by two large plants. The Posture Advice station is on the right-hand side of the hall. It's located halfway between the main entrance and the top right corner. You'll spot it by the display of ergonomic keyboards. Finally, the Eye Strain Clinic. Because they need to control the lighting, this isn't inside the main hall itself. You need to go out through the exit on the left-hand wall, and you'll find it in the small room just outside. Right, please enjoy the fair!"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (man)",
+    "text": "Hi Maya, Dr. Aris. Thanks for meeting to discuss our biomedical science project."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, thanks. We've decided to look at screen use and eye discomfort. Originally, I wanted to do it because I get terrible headaches after studying, but Leo pointed out that there's actually a massive gap in the recent literature regarding tablet use specifically."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a solid rationale. Have you reviewed the existing studies on visual fatigue?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We have. I expected most of them to have tiny sample sizes, but actually, they tested hundreds of people. What really shocked us, though, was how much the findings contradicted each other. Some say blue light is the main issue, others say it's purely muscular."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. So we need to narrow down our main research question. I was thinking we could measure screen brightness and its effects."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But brightness varies too much depending on the device and the room. What if we focus on blink rate instead? That's a physiological response we can actually quantify reliably."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good point. Let's go with blink rate. It's much more measurable."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. How are you planning to measure that?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, at first we hoped to borrow the department's infrared cameras. But I checked with the lab technician, and they're fully booked for the whole semester. So they're basically unavailable for us."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, so we'll have to use standard webcams instead."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's fine. Now, who are your participants going to be? You can't just test everyone on campus."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We thought about recruiting gamers, since they obviously have very high screen time."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Gamers often have specialized setups that might skew your data. I'd strongly advise you to just use first-year university students. They're accessible and have standard screen habits."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Makes sense. We'll recruit first-years then. That'll make finding volunteers much easier anyway."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Should we put up posters in the library to find them?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, and maybe post on the student union message board."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Now, let's talk about data collection. How exactly will you measure the different variables? Let's start with blink frequency."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Since we can't use the infrared cameras, we'll just use video recording via their webcams and count the blinks manually."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "It'll be tedious, but it's the most reliable method we have left. What about ambient room lighting? We need to control for that."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I found a mobile app that measures lux levels using the phone's camera. We could just ask them to use that."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, I tried that app and it's really inaccurate. We should just borrow a proper light meter from the physics department. I've already asked, and they said yes."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, perfect. Let's do that. It'll make our methodology much stronger."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good. And how will you assess their subjective discomfort level? You can't observe a headache."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We considered a clinical examination, maybe having an optometrist look at them before and after."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That would be far too expensive and time-consuming for a student project."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. So we'll just distribute a questionnaire at the end of the session for them to self-report their symptoms."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Sensible. What about screen distance? How close they sit to the monitor is crucial for eye strain."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We could use the video recordings to estimate it? Just look at how large their face appears on screen."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That might be hard to judge accurately. Instead, there's a basic eye-tracking software we can install. It doesn't just track gaze; it calculates the exact distance from the screen to the user's face."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, I didn't know it did that. Yes, let's use the software for distance. That sounds brilliant."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "And finally, daily screen time. You need to know their baseline exposure before the experiment."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We could just ask them in the questionnaire. Add a section at the beginning."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "People always underestimate their screen time though. It's better if we ask them to install a mobile app log that runs in the background for a week before the test."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's a much more accurate way to get the baseline. Agreed."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to look at one of the most complex and fascinating organs in the human body: the eye. We rely on our vision more than any other sense to navigate the world around us. In this lecture, I’ll first outline the basic anatomy and function of the eye, then we’ll move on to discuss some of the most common refractive errors, and finally, we’ll consider how our modern lifestyle impacts our vision and what preventative measures we can take. Let's start with the basic anatomy. When you look at an object, light reflects off it and enters the eye through the cornea. The cornea is the clear, dome-shaped outer layer. It acts as a protective window but also provides about two-thirds of the eye's focusing power. However, the cornea is rigid. To focus on objects at varying distances, we rely on the lens, which sits just behind the pupil. Many people mistakenly think the pupil does the focusing, but its only job is to expand or contract to control the amount of light entering. It is actually the lens that alters its thickness to bring objects into sharp focus. In clinical terms, we refer to this dynamic adjustment as accommodation. Once the light is focused by the lens, it travels to the back of the eye, striking the retina. The retina is a thin layer of tissue containing millions of light-sensitive cells called photoreceptors. You might assume the retina simply sends a picture directly to the brain, much like a camera film. But in reality, it translates those incoming light rays into electrical signals. These signals are then transmitted along the optic nerve to the visual cortex at the back of the brain, where they are finally interpreted as the images we see. Within the center of the retina is a small, highly specialized area called the macula. While the outer edges of the retina give us our peripheral vision and help us detect motion, the macula is entirely responsible for our central vision. It gives us the ability to pick out minute detail, which is essential for tasks like reading a book, threading a needle, or recognizing a friend's face across a crowded room. Moving on to the second part of our lecture, let's examine what happens when this complex system doesn't work perfectly. The most common vision problems are known as refractive errors. The first of these is myopia, commonly known as short-sightedness. People with myopia can see near objects clearly, but distant objects appear blurred. Historically, this was often blamed on reading too much in dim light. However, physically, it happens because the physical globe of the eye has grown too long from front to back. This excessive length causes light rays to focus in front of the retina rather than directly on it. Conversely, we have hyperopia, or long-sightedness, where close objects are difficult to see clearly. You might think this is simply the reverse issue—a short eyeball. While that can be the case, very often it occurs because the clear front surface—the cornea—doesn't have an adequate curve to bend the light properly. The light rays end up focusing behind the retina instead of on its surface. A third common issue is astigmatism. This results from an irregular, almost rugby-ball shape of either the cornea or the lens, causing distorted or blurred vision at all distances. Patients often complain of general fatigue and eye strain, but a very common indicator that leads to a clinical diagnosis is recurring headaches, especially after reading or using a computer for extended periods. This brings me to the final section of today's talk: the impact of our modern lifestyle on eye health. In recent decades, the way we use our eyes has changed dramatically. We spend hours staring at digital screens. People often worry that the blue light emitted from monitors is permanently damaging their retinas. However, the more immediate issue is that staring intently at screens drastically reduces our blink rate. We simply forget to blink. This lack of moisture evaporation results in chronic dry eyes, a condition that is becoming increasingly prevalent among office workers. Furthermore, we are currently seeing a global epidemic of myopia, particularly in children. While genetics certainly play a role, researchers have identified a massive environmental trigger. It isn't just the increase in close-up work like studying or gaming; studies show that the absence of sunlight in a child's daily routine is strongly linked to the rising rates of short-sightedness. Natural light stimulates the release of dopamine in the retina, which prevents the eye from elongating too much during childhood development. So, what can we do to protect our vision? To combat screen-induced strain, experts highly recommend the 20-20-20 rule. Every 20 minutes, look at something 20 feet away for at least 20 seconds. This practice doesn't just rest the retina; looking into the distance actually allows the tiny muscles inside the eye to completely relax, resetting your focusing system. Looking to the future, researchers are exploring new ways to manage these conditions. While laser surgery and advanced glasses designs are well-established, pediatric ophthalmologists are currently testing specialized eye drops. Administered daily in very low doses, these show great promise in halting the worsening of myopia in children, potentially saving millions from severe vision loss later in life. Next week, we will delve deeper into the neurological pathways..."
+   }
+  ]
+ }
+}

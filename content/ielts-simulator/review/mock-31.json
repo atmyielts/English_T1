@@ -1,0 +1,351 @@
+{
+ "mock": "31",
+ "units": {
+  "bf636fea-2dce-5271-87f0-43952cac0fa3": {
+   "1": {
+    "why": "Sarah is only her first name. She gives the surname next and spells it letter by letter, ending in two Ts.",
+    "where": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "The first number she reads is her old work one. She corrects herself and gives her personal mobile, ending 557.",
+    "where": "My personal mobile is 0412 889 557."
+   },
+   "3": {
+    "why": "A wedding dress is suggested because she is going to a wedding, but she says it is for evening wear.",
+    "where": "it's actually an evening dress"
+   },
+   "4": {
+    "why": "She considered the waist but decided the looseness at the top matters more, so that is what gets taken in.",
+    "where": "I need you to take in the shoulders"
+   },
+   "5": {
+    "why": "The zip is fine and buttons are only suggested. She wants this delicate material added to the sleeves.",
+    "where": "I'd really like to add some lace to the sleeves"
+   },
+   "6": {
+    "why": "Wednesday is offered first, but she works late, so another day and an afternoon time are agreed.",
+    "where": "I can fit you in on Thursday at 3 PM."
+   },
+   "7": {
+    "why": "Eighty-five dollars is the standard total, but she is bringing her own material, which lowers the price.",
+    "where": "I can do it for $70"
+   },
+   "8": {
+    "why": "The event is on the 24th, but the dress will be finished earlier, two weeks after the fitting.",
+    "where": "your completion date will be the 19th of October"
+   },
+   "9": {
+    "why": "The main shop on High Street is mentioned first, but final pressing happens elsewhere, so she collects it there.",
+    "where": "Can you collect it from the workshop instead?"
+   },
+   "10": {
+    "why": "She asks whether the second letter is M or N, and the assistant confirms N for November, then 9 and 2.",
+    "where": "So that's J-N-9-2."
+   }
+  },
+  "f410208e-dceb-577c-924e-3e5ea86757d1": {
+   "11": {
+    "why": "Pressing the pedal hard is a common mistake, but the main safety rule concerns keeping fingers away from this sharp part.",
+    "where": "keep your fingers well away from the needle"
+   },
+   "12": {
+    "why": "The wooden cupboards at the back hold maintenance tools, so fabric goes into containers under the workstations.",
+    "where": "in the plastic bins provided under your workstations"
+   },
+   "13": {
+    "why": "The system closes on Friday, which is the trap. Students have to finish enrolling one day before that.",
+    "where": "you must complete your enrolment by Thursday"
+   },
+   "14": {
+    "why": "Learners bring their own fabric and pay for zips and ribbons, but the fee includes this item in every colour.",
+    "where": "the fee completely covers all the thread you'll need"
+   },
+   "15": {
+    "why": "Extra materials cannot be bought online. Payment is made in person at the front before students go home.",
+    "where": "pay for extra materials directly at the reception"
+   }
+  },
+  "818ce9db-ead5-5ab5-b36c-8f29baeacb3b": {
+   "16": {
+    "why": "The first project helps beginners get used to the machine by practising this basic kind of stitching.",
+    "where": "practising sewing straight lines"
+   },
+   "17": {
+    "why": "The cushion cover teaches a slightly harder skill: how to put in this fastening neatly.",
+    "where": "the trick to inserting a zip neatly"
+   },
+   "18": {
+    "why": "A simple dress was the usual third project, but it took too long, so it has been replaced.",
+    "where": "So instead, we'll be making an apron."
+   },
+   "19": {
+    "why": "The skirt is more about preparing than sewing: learners measure carefully so that the garment fits well.",
+    "where": "taking accurate measurements to ensure a good fit"
+   },
+   "20": {
+    "why": "Soft scraps will do for the bear's body, but the centre has none of these small items for its eyes.",
+    "where": "you will need to bring in some buttons for the eyes"
+   }
+  },
+  "ffa205b2-d427-5267-9a8b-938d891b5e2e": {
+   "21": {
+    "why": "Recycling problems were their first idea and bamboo chemicals a concern, but cotton's enormous thirst shocked them most.",
+    "where": "the sheer volume of water required to grow it is staggering"
+   }
+  },
+  "7fddc697-acff-5a99-921f-570f33579491": {
+   "22": {
+    "why": "Older shoppers were the first plan because they have more money, but the young generation leads the used-clothing trade.",
+    "where": "completely dominated by Gen Z"
+   }
+  },
+  "aa062dc8-61cd-589f-97d7-491ca1ce5e90": {
+   "23": {
+    "why": "Dr. Evans says the questions are specific enough. The fault is that they steer people towards a certain answer.",
+    "where": "they tend to push the respondent toward a particular answer"
+   }
+  },
+  "41f69c0a-ed12-5ccc-9c48-626727908594": {
+   "24": {
+    "why": "They have plenty about washing and care after buying, but need to know what makes people buy at all.",
+    "where": "I want you to focus more on their purchasing triggers."
+   }
+  },
+  "8ccf0d72-ba64-5970-baed-d17b55afeeb5": {
+   "25": {
+    "why": "Managers and sales figures are hard to get hold of, so they will hold group discussions with fellow students.",
+    "where": "Why not set up some focus groups with your peers?"
+   }
+  },
+  "6d2449d3-d6c8-5718-9882-f2fd4bee9ff4": {
+   "26": {
+    "why": "They looked at this company first, but its latest report was too vague, so they drop it completely.",
+    "where": "Let's just drop them entirely."
+   },
+   "27": {
+    "why": "Its work with plastics recovered from the ocean is praised, and they agree to make it a main example.",
+    "where": "We'll use them as a primary example."
+   },
+   "28": {
+    "why": "Repairing old clothes does not match their focus on new production, yet it shows another model, so it gets a short mention.",
+    "where": "we should definitely mention them briefly in the introduction"
+   },
+   "29": {
+    "why": "A fast-fashion group has just bought this brand, which damages its green reputation, so it is removed.",
+    "where": "Let's leave them out."
+   },
+   "30": {
+    "why": "Its zero-waste, closed-loop system is just what they want to show, so it will be studied in depth.",
+    "where": "They're a perfect fit for a deep dive."
+   }
+  },
+  "e65e90ff-7641-5818-a9bd-d5f2a609bbf0": {
+   "31": {
+    "why": "The speaker gives the age of the ancient threads that archaeologists studied under a microscope.",
+    "where": "dating back over five thousand years"
+   },
+   "32": {
+    "why": "A strange medieval myth said the cotton plant grew little animals on its branches that bent down to graze.",
+    "where": "the cotton plant grew tiny sheep on its branches"
+   },
+   "33": {
+    "why": "Military conquest played only a small part. The growth of these paths for buying and selling spread the cloth.",
+    "where": "the vast expansion of trade routes across Asia"
+   },
+   "34": {
+    "why": "Large machines could not stay in people's homes, so work moved to buildings made for manufacturing.",
+    "where": "relocated away from homes and into purpose-built factories"
+   },
+   "35": {
+    "why": "Cleaning out dirt and leaves was annoying, but the slowest job, which the machine took over, involved these.",
+    "where": "the most time-consuming part was removing the seeds"
+   },
+   "36": {
+    "why": "Railways came to lead later in the century; the early boom was served by building artificial waterways.",
+    "where": "the massive construction of canals"
+   },
+   "37": {
+    "why": "Insurance is called a mistaken answer. Loans and international payments made this part of finance grow quickly.",
+    "where": "spurred the rapid development of the banking sector"
+   },
+   "38": {
+    "why": "Plantation profits depended entirely on people being made to work against their will in terrible conditions.",
+    "where": "entirely dependent on the brutal exploitation of forced labour"
+   },
+   "39": {
+    "why": "Pesticide pollution seems the likely answer, but the lecturer says running out of water underground is now the worst problem.",
+    "where": "the catastrophic depletion of groundwater"
+   },
+   "40": {
+    "why": "Silk and wool are old luxury rivals. The real challenge comes from cheaper man-made materials such as polyester.",
+    "where": "the relentless rise of synthetic fibres"
+   }
+  },
+  "1fae1a2f-26a1-5157-b8ae-ea7cdf76be34": {
+   "1": {
+    "why": "Conservators do more than look: they use special light, infrared imaging and tiny paint samples to study the work.",
+    "where": "This involves more than just close looking."
+   },
+   "2": {
+    "why": "The gels let the cleaner be placed exactly and stop it soaking down into the paint.",
+    "where": "prevent the cleaning agent from seeping into the paint"
+   },
+   "3": {
+    "why": "Strip-lining is described as less invasive, but the passage never says which of the two methods conservators prefer.",
+    "where": "A less invasive alternative, known as strip-lining"
+   },
+   "4": {
+    "why": "The passage says that the bigger the missing part is, the harder it becomes to rebuild it without guessing.",
+    "where": "the larger the area of loss, the harder it is to decide"
+   },
+   "5": {
+    "why": "Old natural resins tended to turn yellow. Modern synthetic ones are described as stable, so they differ.",
+    "where": "modern conservators use stable synthetic resins"
+   }
+  },
+  "3bdbcd1a-2a40-5074-83b8-90e16111bcd7": {
+   "6": {
+    "why": "Infrared light passes through the paint, showing the sketches the artist made before painting.",
+    "where": "see through the paint layers to any preparatory drawings underneath"
+   },
+   "7": {
+    "why": "The work is slow and exact, so the surface is cleaned in very small areas, one after another.",
+    "where": "often performed square centimetre by square centimetre"
+   },
+   "8": {
+    "why": "This method strengthens just the outer edges of the canvas and leaves the rest of the painting alone.",
+    "where": "known as strip-lining, reinforces only the outer edges"
+   },
+   "9": {
+    "why": "New paint stays strictly within the edges of the missing patch, so none of the original work is covered.",
+    "where": "Conservators only paint within the boundaries of the loss"
+   }
+  },
+  "306390d3-d648-5071-8d5c-73a0b619f434": {
+   "10": {
+    "why": "For a small tear, the conservator joins the threads one at a time with a kind of glue.",
+    "where": "rejoin the broken threads one by one using an adhesive"
+   },
+   "11": {
+    "why": "The paragraph on paint loss gives two names for this work, and retouching is the second one.",
+    "where": "This process, known as inpainting or retouching"
+   },
+   "12": {
+    "why": "Anything used to fill in lost paint must be removable later without harm, which the passage sums up in one word.",
+    "where": "all materials used for inpainting must be reversible"
+   },
+   "13": {
+    "why": "The last layer protects the painting and also makes these look as strong as when the artist first painted them.",
+    "where": "It saturates the colours, making them appear richer and deeper"
+   }
+  },
+  "4f402153-2d0e-5dab-8c4d-e5f41f025587": {
+   "14": {
+    "why": "Paragraph B describes Stress Reduction Theory, which says our ancestors' rich environments explain why nature relaxes us.",
+    "where": "environments of our evolutionary past"
+   },
+   "15": {
+    "why": "Paragraph C calls parks places where different people meet informally, building shared identity and a feeling of belonging.",
+    "where": "fostering a sense of shared identity and community cohesion"
+   },
+   "16": {
+    "why": "Paragraph D warns that better parks can push up rents and force long-term, poorer residents to move.",
+    "where": "trigger a phenomenon known as"
+   },
+   "17": {
+    "why": "Paragraph E lists large population studies, before-and-after walk experiments and brain scanning as ways of testing park effects.",
+    "where": "researchers have also employed experimental designs"
+   }
+  },
+  "1cc60a9c-3cbf-53f4-85f1-d5b2eabfc8b8": {
+   "22": {
+    "why": "Leaves and water hold our interest without effort, so the tired ability to concentrate can recover.",
+    "where": "engage what is known as ‘soft fascination’"
+   },
+   "23": {
+    "why": "The theory links the quick emotional lift to useful effects in the body, such as blood pressure going down.",
+    "where": "accompanied by beneficial physiological changes"
+   },
+   "24": {
+    "why": "The paragraph on community opens by saying that, besides helping individuals, parks do this job for society.",
+    "where": "public parks serve a vital social function"
+   },
+   "25": {
+    "why": "People of different backgrounds meet in parks, which brings a sense of belonging and fights loneliness.",
+    "where": "fostering a sense of shared identity and community cohesion"
+   },
+   "26": {
+    "why": "The passage says city life often breaks up the sense of belonging, and this word describes that.",
+    "where": "a feeling of belonging that is often fragmented in urban life"
+   }
+  },
+  "0460ba9f-413c-5a13-bbf8-e02d3ba025ea": {
+   "33": {
+    "why": "The writer agrees exams are efficient and work on a large scale, giving a common standard for many students.",
+    "where": "a degree of efficiency and scalability that is difficult to match"
+   },
+   "34": {
+    "why": "The writer says equal rules hide real inequality, because pressure and biased questions affect some students more.",
+    "where": "focusing on procedural uniformity while ignoring substantive inequalities"
+   },
+   "35": {
+    "why": "Portfolios are praised for showing development over time, but student motivation is never compared with revising for exams.",
+    "where": "assemble a student's work over time"
+   },
+   "36": {
+    "why": "The writer does not want exams abolished but placed within a mix of methods, giving a fuller picture.",
+    "where": "form part of a diversified assessment toolkit"
+   }
+  },
+  "94e0f25c-d49a-55f2-8c80-3609fe9d12a8": {
+   "37": {
+    "why": "Everyone sits the same test, but anxiety, illness or poor sleep still change results, and the score hides this.",
+    "where": "masks variables having little to do with a student's actual knowledge"
+   }
+  },
+  "f682e5b1-9641-5f56-ada7-e55fb8b9e2a8": {
+   "38": {
+    "why": "Teachers may drop exploring ideas to drill question types. Art and music may be pushed aside, not necessarily removed.",
+    "where": "towards strategies for memorisation and test-taking technique"
+   }
+  },
+  "df1c6596-bcb9-5bce-b908-683fea45b675": {
+   "39": {
+    "why": "The writer values the fuller picture these methods give but notes subjectivity, high cost and the difficulty of moderation.",
+    "where": "greater subjectivity and are significantly more resource-intensive"
+   }
+  },
+  "f428bfd7-e1a5-5243-87c3-f4141b663385": {
+   "40": {
+    "why": "Neither scrapping exams nor keeping them on top is suggested: the writer wants their efficiency joined with richer methods.",
+    "where": "balancing the logistical efficiency of exams with the diagnostic richness"
+   }
+  },
+  "7e534dbe-16a4-5065-8017-4a63851ba1fd": {
+   "27": {
+    "why": "Exams have been used for centuries, but the paragraph ends by saying that educators and scientists now question them.",
+    "where": "the faith placed in this single instrument to accurately measure the breadth and depth of a student's ability warrants closer scrutiny"
+   },
+   "28": {
+    "why": "The paragraph is about practical advantages: one test can handle millions of students and gives results that are easy to compare. The words 'level playing field' appear here, but only as part of the supporters' case; they are questioned in the next paragraph.",
+    "where": "On a purely logistical level, examinations offer a degree of efficiency and scalability that is difficult to match."
+   },
+   "29": {
+    "why": "The writer shows why the same exam is not equally fair to everyone: stress, cultural bias in questions, or simply a bad day.",
+    "where": "this conception of fairness is arguably a narrow one, focusing on procedural uniformity while ignoring substantive inequalities"
+   },
+   "30": {
+    "why": "The effects described go beyond one student: subjects are dropped and teachers change how they teach.",
+    "where": "The influence of high-stakes testing extends beyond the individual student, permeating the entire educational ecosystem with distorting effects."
+   },
+   "31": {
+    "why": "The first half describes other ways to assess students, such as portfolios and projects. The second half explains why they are difficult to run.",
+    "where": "These methods are not without their own complications, however."
+   },
+   "32": {
+    "why": "The writer recommends a mixture of exams and other methods. The heading about removing exams completely is a trap: the first sentence says that is unlikely.",
+    "where": "A blended model could use formal tests to certify core knowledge in subjects like mathematics, while integrating portfolios to assess writing development"
+   }
+  }
+ }
+}

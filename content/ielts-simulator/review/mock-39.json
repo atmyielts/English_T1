@@ -1,0 +1,381 @@
+{
+ "mock": "39",
+ "units": {
+  "fd775048-8928-5448-9fbd-4a428014598b": {
+   "1": {
+    "why": "He gives his surname and then spells it for the receptionist, with a double T at the end.",
+    "where": "It's Fawcett. Let me spell that for you"
+   },
+   "2": {
+    "why": "Kenya comes first, for a safari, but most of the trip is spent in the next country he names.",
+    "where": "spending the majority of my trip in Uganda"
+   },
+   "3": {
+    "why": "The 14th was the original date; the airline moved the flight two days later.",
+    "where": "my flight was moved back a couple of days to the 16th"
+   },
+   "4": {
+    "why": "He has no long-term illness, but mentions one mild food allergy that can matter for injections.",
+    "where": "I do have a mild allergy to eggs"
+   },
+   "5": {
+    "why": "Yellow fever is described as needed; the one they \"strongly recommend\" is this booster.",
+    "where": "we also strongly recommend getting a typhoid booster"
+   },
+   "6": {
+    "why": "Besides his passport for ID, he must bring this record so the clinic can update its files.",
+    "where": "bring your previous vaccination certificate"
+   },
+   "7": {
+    "why": "Tuesday at 3.15 clashes with work, so he takes the other slot offered.",
+    "where": "Thursday at 10.30 it is"
+   },
+   "8": {
+    "why": "Twenty-five pounds is only the consultation fee; adding the vaccines gives the full estimate.",
+    "where": "your total estimated cost will be £85"
+   },
+   "9": {
+    "why": "He reads the mobile number in groups and then repeats it all to be sure.",
+    "where": "07789 554 321"
+   },
+   "10": {
+    "why": "Only the postcode is needed for the file, not the full address, and he gives it.",
+    "where": "It's DW8 4PL"
+   }
+  },
+  "cb8a8545-5f77-5bc5-80c2-9f98a41bfec9": {
+   "11": {
+    "why": "The speaker says the viruses are the usual ones and gel is plentiful; people's habits have slipped.",
+    "where": "people have become less careful about it"
+   }
+  },
+  "a5a25882-e8b2-5441-8eaa-c62a81da5a01": {
+   "12": {
+    "why": "Going back when you feel better, or working from home with a cough, is not the official advice.",
+    "where": "stay home for at least 48 hours after symptoms stop"
+   }
+  },
+  "d41b664e-b7d5-5fef-a822-89992762a42d": {
+   "13": {
+    "why": "Separate washing is unnecessary and the room needs fresh air. Damp cloth towels quickly grow bacteria.",
+    "where": "use paper towels instead of cloth ones"
+   }
+  },
+  "b6a63906-72bf-50be-9880-9fa1463d445c": {
+   "14": {
+    "why": "Staff numbers and opening hours are unchanged, but walk-in visits have stopped, so you must call ahead.",
+    "where": "they are only seeing patients with appointments"
+   }
+  },
+  "d7647098-234a-5cae-bba8-e1cc27bf1789": {
+   "15": {
+    "why": "The official website is trusted because its guidance is refreshed this often.",
+    "where": "it's updated every week"
+   },
+   "16": {
+    "why": "Pharmacists can suggest remedies, but for this kind of medicine you need a doctor.",
+    "where": "they cannot prescribe antibiotics"
+   },
+   "17": {
+    "why": "It is the first thing the nurses on the phone ask for, so take it before calling.",
+    "where": "make sure you have your temperature ready"
+   },
+   "18": {
+    "why": "The library's leaflets and booklets can be read by people who speak different tongues.",
+    "where": "these are available in different languages"
+   },
+   "19": {
+    "why": "The front desk helps people reserve their jab through the online system.",
+    "where": "if you need help booking a vaccine"
+   },
+   "20": {
+    "why": "Front desk staff cannot process your vaccine booking without proof of who you are.",
+    "where": "bring a form of identification with you"
+   }
+  },
+  "01d7083e-e645-52c1-b8b6-d5bffc1324f3": {
+   "21": {
+    "why": "News coverage was the first idea; a lecturer then pointed out something missing in research about local communities.",
+    "where": "a previous lecturer pointed out a gap in the literature"
+   }
+  },
+  "1d58681c-67ae-509c-9094-0411908d45d1": {
+   "22": {
+    "why": "There were plenty of sources, but most were more than ten years old, too dated for comparisons.",
+    "where": "most of the papers we found were from over a decade ago"
+   }
+  },
+  "6f6c9ab2-fa76-5189-8077-564afd135dd0": {
+   "23": {
+    "why": "The length is fine, but question four uses emotional wording that could push people towards an answer.",
+    "where": "ensure your phrasing is completely neutral"
+   }
+  },
+  "bb3e663c-da37-580d-b628-45fb7598ea64": {
+   "24": {
+    "why": "They first planned 50 and then wondered about 200; the supervisor's figure in between is accepted.",
+    "where": "I'd suggest settling on 100"
+   }
+  },
+  "52c1e0d6-a23c-5857-8cb0-579b58d20eb1": {
+   "25": {
+    "why": "Students are not the target group and a parents' forum might skew results, so they pick the waiting room.",
+    "where": "ask the local health clinic if we can pilot it"
+   }
+  },
+  "020cbb49-5bb3-5d88-ad94-a8227e86b5e7": {
+   "26": {
+    "why": "Mail surveys usually get few replies from this group, so the students will call them instead.",
+    "where": "we've decided to conduct phone interviews with them"
+   },
+   "27": {
+    "why": "Face-to-face takes too long and nurseries would be chaotic, so parents answer on the internet when free.",
+    "where": "stick to online questionnaires for the parents"
+   },
+   "28": {
+    "why": "For healthcare workers, the students plan group discussions held during their lunch breaks.",
+    "where": "organize focus groups for them during their lunch breaks"
+   },
+   "29": {
+    "why": "They often ignore researchers' emails, so the students will talk with them in person on campus.",
+    "where": "let's do face-to-face for the students"
+   },
+   "30": {
+    "why": "Internet access is patchy in these areas, so questions go by post even though it is slower.",
+    "where": "We'll send out paper surveys by mail to those postcodes"
+   }
+  },
+  "6112ebef-9854-58f3-a72a-3efe3de790f9": {
+   "31": {
+    "why": "A blade is the tempting idea, but the lecturer says material was scraped into the arm with something else.",
+    "where": "scraping it into the patient's arm using a needle"
+   },
+   "32": {
+    "why": "Jenner used fluid from blisters of a mild animal disease instead of material from smallpox itself.",
+    "where": "Jenner extracted fluid from blisters caused by cowpox"
+   },
+   "33": {
+    "why": "People did not feel grateful at first; cartoons even showed patients growing cows' heads.",
+    "where": "the initial public reaction was actually characterized by widespread fear"
+   },
+   "34": {
+    "why": "Sceptics talk of toxins, but what goes in is a dead, weakened or partial germ that cannot harm.",
+    "where": "introducing a harmless pathogen into the body"
+   },
+   "35": {
+    "why": "The body makes these special proteins to lock onto the invader and neutralise it.",
+    "where": "responds by manufacturing specific antibodies"
+   },
+   "36": {
+    "why": "Some cells remain after the threat has gone, so the body recognises the real disease quickly.",
+    "where": "act as a sort of biological memory"
+   },
+   "37": {
+    "why": "Where protection fades, a later dose reminds the body of the threat.",
+    "where": "patients will require a booster"
+   },
+   "38": {
+    "why": "Newborns are too young, and others cannot be protected well because illness or treatment has weakened this.",
+    "where": "a severely weak immune system due to illness"
+   },
+   "39": {
+    "why": "There is no single percentage: measles needs about 95% because it spreads so easily.",
+    "where": "hinges entirely on the disease's transmission rate"
+   },
+   "40": {
+    "why": "Viral changes and fading immunity matter, but the biggest current danger is false information spreading online.",
+    "where": "the most significant threat to maintaining this collective shield is misinformation"
+   }
+  },
+  "f95818ca-f8e3-5ef8-9052-7c3f1ba16de4": {
+   "1": {
+    "why": "Research shows their recall comes from techniques almost anyone can learn, not from a gift they were born with.",
+    "where": "not a product of innate cognitive gifts"
+   },
+   "2": {
+    "why": "The method uses memory for places and sights, which developed because early people had to find food and home.",
+    "where": "The method of loci essentially hijacks this native ability"
+   },
+   "3": {
+    "why": "The passage says the opposite: champions' brains look ordinary in structure, though they use different areas.",
+    "where": "the brains of memory champions are structurally unremarkable"
+   },
+   "4": {
+    "why": "The Major System is described as a way to remember numbers, with no comparison of difficulty.",
+    "where": "many use the 'Major System', which translates digits"
+   },
+   "5": {
+    "why": "Students, office workers and language learners are all given as people who can benefit.",
+    "where": "these techniques offer significant benefits for everyday life"
+   }
+  },
+  "5df4b3f3-0a98-5c35-8502-42335e2a832d": {
+   "6": {
+    "why": "Simonides is said to have invented the method after a tragic accident.",
+    "where": "following a tragic building collapse"
+   },
+   "7": {
+    "why": "The brain region used for finding your way has cells that chart surroundings.",
+    "where": "containing 'place cells' that map our environment"
+   },
+   "8": {
+    "why": "The ordinary group mostly used areas linked to learning by repetition, unlike the champions.",
+    "where": "relied on areas associated with rote learning"
+   },
+   "9": {
+    "why": "Skill in these methods comes from hundreds or thousands of hours of focused work.",
+    "where": "hundreds, if not thousands, of hours of deliberate practice"
+   }
+  },
+  "3db3f84b-8687-5a1d-b17b-20f7b2c1d73c": {
+   "10": {
+    "why": "The passage says the old strategy is widely known by this name, which suggests an imagined building.",
+    "where": "popularly known as the 'memory palace'"
+   },
+   "11": {
+    "why": "Lists and dates are hard to remember, so the learner changes them into strong pictures and places these along a familiar route.",
+    "where": "into a series of striking and vivid images"
+   },
+   "12": {
+    "why": "The team watched brain activity with a kind of magnetic scanning.",
+    "where": "Using functional magnetic resonance imaging, or fMRI scans"
+   },
+   "13": {
+    "why": "Top competitors can learn the order of all 52 cards in less than this time.",
+    "where": "memorise the order of a shuffled 52-card deck in under 20 seconds"
+   }
+  },
+  "cd58ffc3-22d7-5dcf-96a5-4290910020b3": {
+   "14": {
+    "why": "Barriers make people feel safe, so more is built in risky places and a breach would cause more harm.",
+    "where": "This perceived safety often encourages more development in high-risk zones"
+   },
+   "15": {
+    "why": "Besides protection, living shorelines store carbon, clean water and help tourism and fishing.",
+    "where": "delivers significant co-benefits"
+   },
+   "16": {
+    "why": "Rising property values and rents in safer areas can force long-term residents out.",
+    "where": "This market pressure can displace long-term residents"
+   },
+   "17": {
+    "why": "Moving people away can break ties to a place, so communities fight the plan.",
+    "where": "can sever deep cultural and historical ties to a place"
+   }
+  },
+  "5ff96ae6-a4da-564a-8315-41e071d14f8a": {
+   "18": {
+    "why": "Cost and ecological harm are real drawbacks, but the \"most insidious\" one is feeling safe and building more.",
+    "where": "Perhaps the most insidious risk, however, is the false sense of security"
+   }
+  },
+  "069a19dd-345b-5e80-9307-85062583af91": {
+   "19": {
+    "why": "Living shorelines can change as conditions change, unlike fixed walls. Low cost is never claimed.",
+    "where": "adapting dynamically to changing conditions"
+   }
+  },
+  "7fb0147e-2472-58af-b6f8-ea431e45c0a0": {
+   "20": {
+    "why": "Investors and richer people push up prices on higher ground, so people who already live there cannot stay.",
+    "where": "displace long-term residents who find themselves unable to afford"
+   }
+  },
+  "55e17b79-eda0-531b-9317-1215b1ee5fb9": {
+   "21": {
+    "why": "Although logical in some places, retreating feels like giving up, so it is left until last.",
+    "where": "strategic retreat is frequently viewed as an admission of defeat"
+   }
+  },
+  "9957f86b-5c65-548f-bc7a-b3dc6eb08e22": {
+   "22": {
+    "why": "Feeling protected, people build more in the places most exposed to flooding.",
+    "where": "encourages more development in high-risk zones"
+   },
+   "23": {
+    "why": "Wetlands, mangroves and reefs take the energy out of waves.",
+    "where": "serve as powerful natural buffers"
+   },
+   "24": {
+    "why": "These plans mix built \"grey\" structures with \"green\" natural features in layers.",
+    "where": "many planners now advocate for hybrid solutions"
+   },
+   "25": {
+    "why": "This is the name for richer buyers moving to higher ground and pricing other residents out.",
+    "where": "A troubling side effect is"
+   },
+   "26": {
+    "why": "Where defence cannot work, people and buildings are moved inland in an organised way.",
+    "where": "the only viable long-term option may be strategic retreat"
+   }
+  },
+  "a62ebcc4-8de9-57e7-8ceb-913f37146a9a": {
+   "27": {
+    "why": "The opening sets the promise of fair machines against critics who say bias is only hidden.",
+    "where": "AI may not eliminate bias but merely disguise it"
+   },
+   "28": {
+    "why": "The problem here comes from learning on old company data, which may carry past prejudice.",
+    "where": "trained on historical data from the very companies"
+   },
+   "29": {
+    "why": "Telling the system to ignore gender or race is a usual fix, but it finds substitutes.",
+    "where": "the approach has a significant flaw"
+   },
+   "30": {
+    "why": "Skiing, saying \"we\" and looking away from the camera are odd reasons that can count against people.",
+    "where": "AI can also generate entirely new ones"
+   },
+   "31": {
+    "why": "Because nobody can explain the decision, a rejected applicant cannot question it.",
+    "where": "nearly impossible for individuals to challenge a potentially discriminatory outcome"
+   },
+   "32": {
+    "why": "Choosing only people who match past success may remove creative thinkers that firms need.",
+    "where": "screen out the very innovators and disruptors"
+   }
+  },
+  "5891f5d5-8afb-5ca2-93f1-fb39d4793ced": {
+   "33": {
+    "why": "The writer calls it an algorithmic mirror that makes a company's existing inequalities stronger.",
+    "where": "reflecting and amplifying the inequalities already embedded"
+   },
+   "34": {
+    "why": "Removing such data helps a little, but other clues like postcodes can stand in for it.",
+    "where": "Algorithms are exceptionally adept at finding proxies"
+   },
+   "35": {
+    "why": "Bias, proxies and secrecy are discussed, but nothing is said about how much fair systems cost.",
+    "where": "developers of these systems are not blind to this problem"
+   },
+   "36": {
+    "why": "The writer wants AI to assist people, with the final hiring choice staying human.",
+    "where": "it must not become the ultimate arbiter"
+   }
+  },
+  "d7cb2d6e-b457-59a5-a92e-c2842e1a2ae8": {
+   "37": {
+    "why": "The system copies what successful staff looked like before, including any unfairness in who was chosen.",
+    "where": "past hiring practices were biased"
+   }
+  },
+  "d23c7684-820b-524f-84f7-856b1903e0d2": {
+   "38": {
+    "why": "A hobby or postcode can reveal the hidden trait indirectly, so discrimination continues.",
+    "where": "indirect indicators that correlate strongly with the very data"
+   }
+  },
+  "4dd8ffb2-3331-5de5-8c5d-2501b8d22b01": {
+   "39": {
+    "why": "If no one can explain a decision, no one can be held responsible for the unfairness.",
+    "where": "Accountability dissolves when no one can pinpoint the source"
+   }
+  },
+  "ca835364-0c40-507b-9981-74705f8a8a46": {
+   "40": {
+    "why": "The writer neither rejects the technology nor lets it decide; it should help humans who make the choice.",
+    "where": "The algorithm can serve as an assistant"
+   }
+  }
+ }
+}

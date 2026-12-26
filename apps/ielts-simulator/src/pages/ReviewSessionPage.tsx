@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { AskSchoodAI } from '../../../../packages/schood-ai-link/src/index.tsx';
 import type { ContentUnit } from '../domain/models';
+import { ReviewNotes, ReviewTranscript } from '../features/review/ReviewNotes';
 import { InputRenderer } from '../features/exam/InputRenderer';
 import { IELTS_PRODUCT_ID } from '../lib/constants';
 import { getReviewSession, type ReviewSessionResponse } from '../lib/platformClient';
@@ -75,6 +76,9 @@ const questionSubIds = (u: UnitRow): string[] => {
   return [];
 };
 
+const labelsById = (rows: unknown): Map<string, string> =>
+  new Map((Array.isArray(rows) ? rows : []).map((row: any) => [String(row?.id ?? ''), String(row?.label ?? '')]));
+
 const correctSummary = (u: UnitRow): string | null => {
   if (!u.correct) return null;
 
@@ -82,7 +86,8 @@ const correctSummary = (u: UnitRow): string | null => {
     const correctId = String((u.correct as any).option_id ?? '');
     const options = Array.isArray((u.data as any).options) ? ((u.data as any).options as any[]) : [];
     const label = options.find((o) => String(o.id) === correctId)?.label;
-    return label ? `${correctId} (${label})` : correctId || null;
+    // The stored id is an internal code; learners only ever see the option text.
+    return label ? String(label) : correctId || null;
   }
 
   if (u.type === 'question_multi_choice') {
@@ -100,8 +105,12 @@ const correctSummary = (u: UnitRow): string | null => {
   if (u.type === 'question_matching' || u.type === 'question_matching_headings' || u.type === 'question_sentence_endings') {
     const matches = (u.correct as any).matches;
     if (!matches || typeof matches !== 'object') return null;
-    const pairs = Object.entries(matches as Record<string, unknown>).map(([k, v]) => `${k} -> ${String(v)}`);
-    return pairs.length > 0 ? pairs.join(', ') : null;
+    const itemLabel = labelsById((u.data as any).items);
+    const optionLabel = labelsById((u.data as any).options);
+    const pairs = Object.entries(matches as Record<string, unknown>).map(
+      ([k, v]) => `${itemLabel.get(k) ?? k}: ${optionLabel.get(String(v)) ?? String(v)}`,
+    );
+    return pairs.length > 0 ? pairs.join(' | ') : null;
   }
 
   if (u.type === 'question_true_false_not_given' || u.type === 'question_yes_no_not_given') {
@@ -492,6 +501,7 @@ export const ReviewSessionPage: React.FC = () => {
                           <span className="font-semibold text-gray-900">Correct:</span> {correctSummary(u)}
                         </div>
                       ) : null}
+                      <ReviewNotes notes={u.review_notes} listening={!isReading} />
                       {u.is_correct === false ? <div className="mt-2"><AskSchoodAI page="explain" source="ielts" session={data.session.id} item={u.id}/></div> : null}
                     </div>
                   ) : null}
@@ -533,6 +543,7 @@ export const ReviewSessionPage: React.FC = () => {
                     questionNumber={questionNumberForUnit(u.id)}
                   />
                 </div>
+                <ReviewTranscript lines={u.transcript} />
 
                 {isQuestionUnit(u) ? (
                   <div className="mt-4 text-sm text-gray-700">
@@ -541,6 +552,7 @@ export const ReviewSessionPage: React.FC = () => {
                         <span className="font-semibold text-gray-900">Correct:</span> {correctSummary(u)}
                       </div>
                     ) : null}
+                      <ReviewNotes notes={u.review_notes} listening={!isReading} />
                       {u.is_correct === false ? <div className="mt-2"><AskSchoodAI page="explain" source="ielts" session={data.session.id} item={u.id}/></div> : null}
                   </div>
                 ) : null}

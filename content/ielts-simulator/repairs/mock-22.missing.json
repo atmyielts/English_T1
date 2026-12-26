@@ -1,0 +1,102 @@
+{
+ "mock": "22",
+ "options": {
+  "c6b6168d-271e-53b9-b7e4-474f04e86fd5": [
+   "Baseload plants cost too much to run throughout the day",
+   "One supplies steady power while the other responds to rapid changes",
+   "Peaker plants provide cheaper power when demand is high",
+   "Neither type can operate for more than a few hours at a time"
+  ],
+  "b21b3d87-d0c5-5787-a99f-e84b4bf038ef": [
+   "Investing in the construction of new power stations",
+   "Deciding how much consumers should pay for electricity",
+   "Repairing the cables that carry power to homes",
+   "Estimating demand and directing how much power stations produce"
+  ],
+  "954fbc88-128c-582a-8898-1ff473789da2": [
+   "An excess of electricity may make the network unstable",
+   "The price of electricity may rise sharply for consumers",
+   "Conventional power stations may have to close permanently",
+   "Other sources may have to make up for a shortage"
+  ],
+  "f1cfad7c-e25a-5a42-b18f-13553b1ca027": [
+   "The replacement of regional networks by a single national one",
+   "The production of more detailed forecasts by skilled operators",
+   "A reduced dependence on predictions and direct human control",
+   "The sharing of surplus wind power between neighbouring areas"
+  ],
+  "ae8a31fd-056d-59e2-b7a9-032466b559ac": [
+   "Why flawed group decisions can still feel right",
+   "The apparent strengths of pooling knowledge",
+   "A common belief about teamwork that needs questioning",
+   "Selecting people with the right personalities for a team",
+   "The influence of office design on employees' decisions",
+   "Time and effort lost in working together",
+   "Psychological pressures that narrow a group's discussion",
+   "Teams that succeed because of clear organisation"
+  ]
+ },
+ "keys": {
+  "c6b6168d-271e-53b9-b7e4-474f04e86fd5": {
+   "option_id": "q-mc-18-opt-2"
+  },
+  "b21b3d87-d0c5-5787-a99f-e84b4bf038ef": {
+   "option_id": "q-mc-19-opt-4"
+  },
+  "f1cfad7c-e25a-5a42-b18f-13553b1ca027": {
+   "option_id": "q-mc-21-opt-3"
+  }
+ },
+ "notes": {
+  "c6b6168d-271e-53b9-b7e4-474f04e86fd5": {
+   "18": {
+    "why": "Baseload plants run all the time but cannot change quickly, so peaker plants are switched on when demand rises. Peaker plants actually cost more to run, so the third option is wrong.",
+    "where": "they cannot be quickly powered up or down to respond to short-term changes in demand"
+   }
+  },
+  "b21b3d87-d0c5-5787-a99f-e84b4bf038ef": {
+   "19": {
+    "why": "The TSO predicts how much electricity people will need and then tells power stations to produce more or less. Prices for consumers are not mentioned in this paragraph.",
+    "where": "Based on these forecasts, the TSO instructs power stations across the network when to increase or decrease their output"
+   }
+  },
+  "954fbc88-128c-582a-8898-1ff473789da2": {
+   "20": {
+    "why": "Too much power can upset the grid as badly as too little. Other sources are needed on calm, cloudy days, when renewable energy produces a small amount, not a large one.",
+    "where": "creating a surplus that can be just as destabilising as a deficit"
+   }
+  },
+  "f1cfad7c-e25a-5a42-b18f-13553b1ca027": {
+   "21": {
+    "why": "A smart grid balances supply and demand automatically, unlike older methods that needed forecasts and manual work. Sharing wind power is a different development, made possible by connections between grids.",
+    "where": "far removed from the more manual, forecast-dependent methods of the past"
+   }
+  },
+  "ae8a31fd-056d-59e2-b7a9-032466b559ac": {
+   "27": {
+    "why": "Many workplaces believe that groups always decide better, but the writer says this belief needs to be checked. Open-plan offices are only an example of the belief.",
+    "where": "This faith in the collective, however, deserves closer inspection."
+   },
+   "28": {
+    "why": "The paragraph lists the possible advantages of groups: more ideas, more knowledge and fewer mistakes. The writer presents them as true in theory or on the surface.",
+    "where": "A collection of minds brings a diversity of perspectives, experiences, and specialist knowledge that no single person can possess."
+   },
+   "29": {
+    "why": "Groups talk about what everybody already knows, and members avoid disagreeing. These habits of the mind make the discussion poorer.",
+    "where": "a range of cognitive biases and social dynamics that consistently undermine group performance"
+   },
+   "30": {
+    "why": "Groups waste energy on arranging meetings, personal conflicts and waiting to speak. Personality clashes are only one example, and nothing is said about choosing members.",
+    "where": "This loss stems from the energy and time consumed by managing group dynamics rather than engaging with the task."
+   },
+   "31": {
+    "why": "Cockpit crews and surgical teams do well because each person has a clear role, good training and fixed rules. Organisation is the reason for their success.",
+    "where": "it stems not from unstructured brainstorming but from highly defined roles, rigorous training, and protocol-driven communication"
+   },
+   "32": {
+    "why": "People leave a meeting feeling happy because responsibility is shared and everyone agrees. This good feeling does not prove that the decision is good.",
+    "where": "The process feels good, even if the outcome is flawed."
+   }
+  }
+ }
+}

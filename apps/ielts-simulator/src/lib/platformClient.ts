@@ -1042,6 +1042,10 @@ export type ReviewSessionResponse = {
     metadata: Json;
     answer: unknown | null;
     correct: Json | null;
+    /** Question number -> why the answer is right, and the words in the text or recording that prove it. */
+    review_notes?: Record<string, { why: string; where?: string }>;
+    /** Script of a listening recording, sent only with a completed session. */
+    transcript?: { speaker: string; text: string }[];
     is_correct: boolean | null;
     score: number | null;
     max_score: number | null;

@@ -1,0 +1,44 @@
+{
+ "mock": "02",
+ "options": {
+  "3cd76f6f-097a-562d-8865-f37365083eed": [
+   "Rethinking presence in light of a university's deeper purpose",
+   "How a seemingly fair policy could widen inequality",
+   "Why recorded lectures should be withdrawn from students",
+   "Reasons why some people support greater freedom for students",
+   "The proper place of digital tools in teaching",
+   "Preparing students more effectively for professional careers",
+   "The value of unplanned exchanges in live classes",
+   "Why a commercial model does not suit higher education"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "3cd76f6f-097a-562d-8865-f37365083eed": {
+   "27": {
+    "why": "The paragraph gives the arguments in favour of optional attendance: students are adults, and many have jobs, families or health problems. Professional life is mentioned only once, so the heading about careers is too narrow.",
+    "where": "There are, admittedly, compelling arguments for this shift."
+   },
+   "28": {
+    "why": "The writer says that sudden questions and disagreements in class help students to think. A video of the lecture cannot give them this.",
+    "where": "It is in the live setting that spontaneous intellectual exchange happens"
+   },
+   "29": {
+    "why": "Optional attendance looks fair, but students from less advantaged families may fall behind without the support of the campus. So the gap between students could grow.",
+    "where": "may inadvertently create unequal outcomes and disadvantage the very students it is notionally designed to help"
+   },
+   "30": {
+    "why": "The writer rejects the idea that a student is a customer who buys a product. University is described as a process that changes people, not as a service.",
+    "where": "This model is, however, fundamentally unsuited to education."
+   },
+   "31": {
+    "why": "The paragraph says technology is useful as an extra but should not replace classes. The writer does not want recordings to be taken away, so the heading about withdrawing them is wrong.",
+    "where": "The challenge for universities is to integrate these technologies thoughtfully"
+   },
+   "32": {
+    "why": "The writer asks what a university is for and then says that attendance should be redesigned to serve that aim. The whole paragraph links being present with the purpose of a university.",
+    "where": "the debate over compulsory attendance is a proxy for a more fundamental question: what is a university for?"
+   }
+  }
+ }
+}

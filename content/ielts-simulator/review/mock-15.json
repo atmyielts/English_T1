@@ -1,0 +1,383 @@
+{
+ "mock": "15",
+ "units": {
+  "94458fe2-a955-545d-aabd-5f2a44355c05": {
+   "1": {
+    "why": "The caller gives his surname and spells it letter by letter, with a double R in the middle.",
+    "where": "It's Parrish. That's spelled P-A-R-R-I-S-H."
+   },
+   "2": {
+    "why": "Asked where the driver should collect him, he gives number 14 on this road, near the new library.",
+    "where": "I'm currently living at 14 Willow Road."
+   },
+   "3": {
+    "why": "6.30 was his first idea. Because traffic might be bad, he asks for the taxi a quarter of an hour earlier.",
+    "where": "so make it 6.15 just to be safe"
+   },
+   "4": {
+    "why": "There are five bags altogether, but the backpacks stay in the cabin. Only these three items go in the boot.",
+    "where": "only the suitcases need to go in the boot"
+   },
+   "5": {
+    "why": "They have their own pushchair, so that is not needed. What the company must provide for the toddler is a seat.",
+    "where": "we will definitely need a child seat provided by you"
+   },
+   "6": {
+    "why": "He first thinks it is Terminal 2, then checks the ticket and corrects himself to the number printed there.",
+    "where": "I thought it was Terminal 2, but it actually says Terminal 4"
+   },
+   "7": {
+    "why": "He usually pays cash for taxis, but this longer journey is an exception, so he chooses another method.",
+    "where": "I'd prefer to use a credit card this time"
+   },
+   "8": {
+    "why": "The flight date is the 21st, but it lands after midnight, so the taxi is needed on the following day.",
+    "where": "the pick-up will actually be on the 22nd of October"
+   },
+   "9": {
+    "why": "The caller gives the Air Canada flight number, and the operator repeats the letters and figures to confirm them.",
+    "where": "The flight number is AC 936."
+   },
+   "10": {
+    "why": "At the end he is asked for the best mobile number for when they land, and reads it out.",
+    "where": "The number is 07789 552 404."
+   }
+  },
+  "9de79fdd-5c70-54f0-97a4-b596d60fb694": {
+   "11": {
+    "why": "Opening hours and family swim times stay the same. The change, because of demand, is extra sessions for lane swimming.",
+    "where": "we have introduced more lane swimming sessions"
+   }
+  },
+  "25bde49e-6033-5ede-a87b-d47a471807c4": {
+   "12": {
+    "why": "Coins were the old system and padlocks are not needed, since lockers now lock with tokens bought at the desk.",
+    "where": "you need to purchase a token at reception"
+   }
+  },
+  "01f786b1-c3fe-5f10-94fa-59fa0ca00cf2": {
+   "13": {
+    "why": "Adult classes have no places left this term. Children's classes start today, and payment cannot go to the instructor.",
+    "where": "adult classes, I'm afraid they are fully booked for this term"
+   }
+  },
+  "091e4d03-89f6-54da-8caf-2963f541435f": {
+   "14": {
+    "why": "The wristband rule is for under-fives. Under-eights need an adult in the water and may leave the shallow end with one.",
+    "where": "they must be accompanied by an adult in the water"
+   }
+  },
+  "14517d39-7690-5291-8b3e-24b4a5ddbc2e": {
+   "15": {
+    "why": "A resident card only reduces single entry, and early arrival saves nothing. The family discount requires booking on the internet beforehand.",
+    "where": "you must book online in advance"
+   }
+  },
+  "47a43f3d-c941-50ec-b0ef-2fd5685a8d48": {
+   "16": {
+    "why": "The early morning lanes are strictly limited to strong swimmers and are not suitable for beginners or casual swimming.",
+    "where": "this session is strictly for advanced swimmers"
+   },
+   "17": {
+    "why": "Floats and equipment are provided, so the only thing participants bring to the poolside is something to dry themselves with.",
+    "where": "we do ask that you bring a towel to the poolside"
+   },
+   "18": {
+    "why": "Besides floating toys, the hour-long toddler session always finishes with something children love: a story.",
+    "where": "it always includes a story at the end"
+   },
+   "19": {
+    "why": "To keep the session for teenagers only, everyone must prove their age; a school card or bus pass will do.",
+    "where": "everyone will need to show ID for entry"
+   },
+   "20": {
+    "why": "Renovations over the next few weeks mean one facility will be shut at weekends, so visitors may want their own snacks.",
+    "where": "the cafe will be closed during this time for renovations"
+   }
+  },
+  "bc9f8a40-7fe7-5923-93dd-7b926cf700a9": {
+   "21": {
+    "why": "The charity suggested youth clubs, and a police career is one speaker's own hope. The deciding reason was the lack of suburban data.",
+    "where": "there's surprisingly little recent data on suburban areas"
+   }
+  },
+  "bebdadc6-fe1b-5963-a85d-6d0b2a9efa44": {
+   "22": {
+    "why": "They expected brighter streets to cut burglary, but studies show lighting mainly reduces fear and hardly changes crime.",
+    "where": "it barely makes a dent in actual crime rates"
+   }
+  },
+  "7559ea78-9bd0-5f3d-93ad-d916a6483b53": {
+   "23": {
+    "why": "Asking people in the park is rejected and contacting group leaders is too slow, so they will use letterboxes on chosen streets.",
+    "where": "drop the questionnaires through letterboxes on specific streets"
+   }
+  },
+  "1b276cb1-e0bd-5131-817d-b9eab03a44fe": {
+   "24": {
+    "why": "Length and response rate turned out fine. The trouble was that several people did not understand a word in question six.",
+    "where": "They completely misunderstood what we were asking"
+   }
+  },
+  "a37803e1-fd1d-5318-9408-13d829ed16f8": {
+   "25": {
+    "why": "Fifty people is enough, so the sample need not grow. The tutor's advice is to reward people with something small.",
+    "where": "Have you thought about offering an incentive?"
+   }
+  },
+  "58cd249c-6944-500a-adea-737199540d3d": {
+   "26": {
+    "why": "Employment questions were replaced because knowing what people do each day shows when they are in the neighbourhood.",
+    "where": "it's more relevant to ask about their daily routine"
+   },
+   "27": {
+    "why": "The tutor says 'crime' can make people defensive or anxious and suggests a more neutral two-word phrase.",
+    "where": "I strongly advise changing it to 'local issues'."
+   },
+   "28": {
+    "why": "Graffiti is suggested, but the pilot showed many complaints about cars, so the new question concerns noise from traffic.",
+    "where": "I think we should add a question about traffic noise."
+   },
+   "29": {
+    "why": "The last section asks people to judge how often police can be seen, for example on foot patrols.",
+    "where": "we want them to evaluate the visibility of the police"
+   },
+   "30": {
+    "why": "Because the method has changed, the students must send this document again for committee approval by next Friday.",
+    "where": "you must submit your revised ethics form"
+   }
+  },
+  "ed546883-e46b-5422-9da3-edb69bfcf54f": {
+   "31": {
+    "why": "Plates do not slide smoothly because their rough edges catch, and the lecturer gives the main reason as the friction between them.",
+    "where": "primarily because of the intense friction between their rough edges"
+   },
+   "32": {
+    "why": "P and S waves arrive first, but most damage to buildings comes from the waves that travel across the top.",
+    "where": "it's actually the surface waves"
+   },
+   "33": {
+    "why": "Timber can bend, but brick without reinforcement is brittle and breaks easily when an earthquake pushes it sideways.",
+    "where": "unreinforced brick is notoriously brittle"
+   },
+   "34": {
+    "why": "Shaking is stronger on soft wet ground than on solid rock, so what lies under a building matters greatly.",
+    "where": "The type of soil beneath a structure drastically affects the intensity"
+   },
+   "35": {
+    "why": "A building's natural frequency of vibration is said to depend almost entirely on how tall it is.",
+    "where": "this resonance is almost entirely dictated by their height"
+   },
+   "36": {
+    "why": "Rubber and steel supports are placed between building and ground, so the earth can move while the building stays fairly still.",
+    "where": "engineers place flexible bearings between the building and the earth"
+   },
+   "37": {
+    "why": "Dampers are compared with the parts of a car that smooth out a bumpy road, which are its shock absorbers.",
+    "where": "how shock absorbers work in your car"
+   },
+   "38": {
+    "why": "The huge weight hung near the top swings against the building's movement, like this object in an old clock.",
+    "where": "it swings like a giant pendulum in the opposite direction"
+   },
+   "39": {
+    "why": "Concrete is good for holding weight, but the frame relies on a material that can bend and stretch without snapping.",
+    "where": "modern seismic design relies heavily on steel"
+   },
+   "40": {
+    "why": "New high-rises have networks of these devices built into the frame to watch the building's condition all the time.",
+    "where": "we are now embedding networks of sensors throughout the framework"
+   }
+  },
+  "b246c13d-5207-5840-a59a-e2fc7f2d2679": {
+   "1": {
+    "why": "Clearing fields of extra rock is listed among the old uses, turning unwanted stone into something useful.",
+    "where": "clear fields of excess rock, transforming a problem into a practical solution"
+   },
+   "2": {
+    "why": "The passage says this filling is not just rubble: it is essential because it stops the large stones moving inwards.",
+    "where": "it is essential for the wall's integrity"
+   },
+   "3": {
+    "why": "A waller needs much skill and experience, but no fixed number of training years or formal qualification is mentioned.",
+    "where": "requires considerable skill and experience"
+   },
+   "4": {
+    "why": "Local geology decides the style: flat limestone gives neat walls, while rounded granite gives a rougher look.",
+    "where": "significant regional variations, dictated by the local geology"
+   },
+   "5": {
+    "why": "The passage says the opposite about cost: wire fencing is often cheaper, and also faster, than a traditional wall.",
+    "where": "wire fencing is often a cheaper and faster alternative"
+   }
+  },
+  "495fe44c-43c4-5dec-871c-c9cf0bbc272d": {
+   "6": {
+    "why": "The smaller, irregular stones packed between the two faces of the wall have their own name, hearting.",
+    "where": "smaller, irregular stones called 'hearting'"
+   },
+   "7": {
+    "why": "The long single stones that reach right across the wall and tie both sides together are called through stones.",
+    "where": "'through stones', single long stones that extend through the entire width"
+   },
+   "8": {
+    "why": "The shelter on one side of a wall creates special local conditions where more delicate plants can survive.",
+    "where": "This protective quality also establishes unique microclimates."
+   },
+   "9": {
+    "why": "In Galway the builders use rounded stones of granite that were cleared from the fields.",
+    "where": "the builders work with rounded granite boulders"
+   }
+  },
+  "d58980ea-7f4b-5005-a237-6905c46447b6": {
+   "10": {
+    "why": "The passage says that in Scotland a professional wall builder goes by a different word from 'waller'.",
+    "where": "or 'dyker' as they are known in Scotland"
+   },
+   "11": {
+    "why": "Walls protect farm animals in two ways here: they block the wind and they also give shade.",
+    "where": "offering shade from the sun"
+   },
+   "12": {
+    "why": "Cotswold walls use limestone that comes in flat layers and can be shaped into regular blocks.",
+    "where": "built from flat, layered limestone"
+   },
+   "13": {
+    "why": "Rebuilding only the broken part of a wall, for example after a tree falls on it, is called gapping.",
+    "where": "rebuilding the affected section, a process known as 'gapping'"
+   }
+  },
+  "f425daeb-3ac5-5d61-9f9a-1389d678ec5a": {
+   "14": {
+    "why": "This paragraph on towel cards says some guests suspect such schemes are really about saving the hotel money.",
+    "where": "cost-cutting exercises masquerading as environmental stewardship"
+   },
+   "15": {
+    "why": "Aerators are described here: mixing air into the water makes it feel powerful although much less is being used.",
+    "where": "creates a sensation of strong pressure and ample volume"
+   },
+   "16": {
+    "why": "Greywater systems are costly to fit into existing buildings but much cheaper when planned from the start in new ones.",
+    "where": "particularly when retrofitting existing buildings"
+   },
+   "17": {
+    "why": "Sub-meters in separate areas give detailed figures that help managers find leaks and faulty equipment quickly.",
+    "where": "quickly identifying leaks, malfunctioning equipment"
+   }
+  },
+  "f1e52d33-4fa0-5e52-a3aa-ff24d25695eb": {
+   "18": {
+    "why": "Some guests see the cards as a way of cutting costs, which makes them less willing to help. Success is not guaranteed.",
+    "where": "a degree of ‘green fatigue’ or cynicism among guests"
+   }
+  },
+  "fbc36d00-e5d7-5957-bdde-cc4ec765b71a": {
+   "19": {
+    "why": "The fixtures restrict the flow and push it through a mesh so that air joins the water and the spray feels strong.",
+    "where": "the water is mixed with air"
+   }
+  },
+  "946c30bb-3b06-572c-8f01-bda87b4d5ce7": {
+   "20": {
+    "why": "Adding pipes and filters to an old hotel is complex, so designing the system into a new building saves money.",
+    "where": "integrating such systems from the initial design phase"
+   }
+  },
+  "84991e10-993b-5499-a5f7-8a3893a782cd": {
+   "21": {
+    "why": "Meters show where water is going, so leaks and unusual use can be found. They do not cut consumption by themselves.",
+    "where": "invaluable for quickly identifying leaks"
+   }
+  },
+  "ea85a306-91f4-5e47-bf45-519f321460b9": {
+   "22": {
+    "why": "The devices that add tiny bubbles of air to the water stream in showers and taps are called aerators.",
+    "where": "Many employ aerators, which infuse the water stream with tiny air bubbles."
+   },
+   "23": {
+    "why": "Water forced through a fine mesh picks up air, so it still feels like a powerful spray.",
+    "where": "maintains the feeling of a powerful spray"
+   },
+   "24": {
+    "why": "Treating water from showers and sinks so that it can be used again is called greywater recycling.",
+    "where": "Greywater recycling is one such strategy."
+   },
+   "25": {
+    "why": "Treated water is not for drinking; besides flushing toilets it can water the grounds, which is called landscape irrigation.",
+    "where": "such as toilet flushing or landscape irrigation"
+   },
+   "26": {
+    "why": "The detailed figures come from small meters fitted in separate parts of the hotel, named sub-meters.",
+    "where": "By installing sub-meters in different parts of the hotel"
+   }
+  },
+  "25d6e81f-b120-5292-a48d-2f1b63790669": {
+   "27": {
+    "why": "The first paragraph says the usual picture of two opposing sides hides many legal and ethical problems.",
+    "where": "This binary, however, conceals a far more intricate set"
+   },
+   "28": {
+    "why": "This section gives the museums' case: seeing objects from many cultures side by side serves a worldwide audience.",
+    "where": "these institutions are not merely national but global resources"
+   },
+   "29": {
+    "why": "The paragraph opens with 'Yet' and attacks the universal museum idea, pointing to colonial origins and the loss felt by communities.",
+    "where": "increasingly viewed as a relic of a bygone era"
+   },
+   "30": {
+    "why": "Laws against removing items, worries about conservation and unclear places of origin are the obstacles discussed here.",
+    "where": "practical and legal impediments to mass repatriation"
+   },
+   "31": {
+    "why": "Loans, shared care and digital copies are ways of working together instead of arguing over who owns an object.",
+    "where": "shared stewardship, long-term loans, and the circulation of objects"
+   },
+   "32": {
+    "why": "The last paragraph recommends a way of proceeding, open discussion of each case, and not one rule for all.",
+    "where": "a commitment to a transparent, case-by-case process of dialogue"
+   }
+  },
+  "4dd973ed-8305-5aab-ba31-0e8c99b33de6": {
+   "33": {
+    "why": "The writer agrees with critics, saying they rightly point out that 'universalism' came from powers that gained from colonial expansion.",
+    "where": "Critics rightly point out that the very notion"
+   },
+   "34": {
+    "why": "The writer says the opposite: it would be a mistake to treat legal and practical problems as mere excuses.",
+    "where": "mere excuses for inaction"
+   },
+   "35": {
+    "why": "Legal limits, conservation and unclear ownership are discussed, but money from tourism is never mentioned as a reason.",
+    "where": "national laws that strictly prohibit ‘deaccessioning’"
+   },
+   "36": {
+    "why": "The writer rejects a single universal policy and favours open discussion of each case separately.",
+    "where": "may lie not in a universal policy"
+   }
+  },
+  "09312c18-a638-561d-8346-1f12979b1c8c": {
+   "37": {
+    "why": "The paragraph says the usual two-sided picture is too simple. It takes no side and gives no history of the debate.",
+    "where": "a deeper examination reveals that the path to just and workable solutions"
+   }
+  },
+  "03707a2f-2e5b-56a2-9a99-1a5ffcde6de8": {
+   "38": {
+    "why": "The argument is that 'universalism' was created by colonial powers, so the claim reflects who had power then.",
+    "where": "a construct of the very same Western powers"
+   }
+  },
+  "2b4ac7e9-4ac6-54a7-a43b-6bf67bfc3e6a": {
+   "39": {
+    "why": "The writer treats the legal and practical barriers as real complications, warning against dismissing them as excuses.",
+    "where": "it would be a mistake to dismiss the practical and legal impediments"
+   }
+  },
+  "2a020ecf-21ff-5e2a-9fc6-16d01a666b56": {
+   "40": {
+    "why": "The ending stresses honest talks with source communities as equals; no universal rule, digital fix or total return is demanded.",
+    "where": "From such good-faith negotiations, a spectrum of solutions can emerge"
+   }
+  }
+ }
+}

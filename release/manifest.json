@@ -1,34 +1,42 @@
 {
   "schemaVersion": 1,
-  "releaseId": "tribute-mailbox",
+  "releaseId": "ielts-mocks-repair",
   "status": "code_ready",
   "backwardCompatible": true,
-  "frontends": [],
+  "frontends": [
+    "ielts-simulator"
+  ],
   "migrations": [
-    "20261231090000_tribute_mailbox.sql"
+    "20270101100000_ielts_mock_repairs.sql",
+    "20270101100100_ielts_mock_review_notes.sql",
+    "20270101100200_ielts_mock_listening_scripts.sql"
   ],
   "edgeFunctions": [
-    "tspay"
+    "review-session"
   ],
   "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
-    "migration:20261231090000_tribute_mailbox.sql",
-    "function:tspay",
-    "verify:tribute-mailbox"
+    "pages",
+    "migration:20270101100000_ielts_mock_repairs.sql",
+    "migration:20270101100100_ielts_mock_review_notes.sql",
+    "migration:20270101100200_ielts_mock_listening_scripts.sql",
+    "function:review-session",
+    "verify:ielts-mocks-repair"
   ],
   "manualFollowUps": [
-    "Not released by the merge. Migration first (supabase db push --linked, from the isolated copy that holds only this migration, so the deliberately pending ones stay pending), then supabase functions deploy tspay --project-ref bbjawctnqrufvnesdsel. The new function without the tables answers 500 to every Tribute payment.",
-    "The mailbox row and its product numbers are added when the owner has approved the bot's products."
+    "Not released by the merge. Run supabase db push --linked from an isolated copy that holds only these three migrations, so the deliberately pending payment migrations stay pending. Nothing here changes a table's shape except one private backup table for IELTS.",
+    "supabase functions deploy review-session --project-ref bbjawctnqrufvnesdsel",
+    "The Pages release must be live before the migrations: the repaired data uses the new pictures and the fixed tables."
   ],
   "verification": [
-    "Unsigned webhook call answers 401; outbox without a key answers 401.",
-    "Schood's checkout still offers Tribute.",
-    "tribute_mailbox tables are empty and closed to visitors."
+    "Mock 07 Listening Part 2 shows its plan; mock 34 Part 2 shows table headings and the words around each gap.",
+    "A finished mock shows why each answer is right and the script of each recording; an unfinished one shows neither.",
+    "ielts_mock_backup_20270101 holds the old text and key of every changed question and is closed to visitors."
   ],
   "rollback": {
-    "frontend": "None changed.",
-    "backend": "Redeploy tspay from the previous main commit; the tables can stay."
+    "frontend": "Roll back the app on Cloudflare Pages.",
+    "backend": "The repair migration carries the restore commands in its header: they put back every old question and key from ielts_mock_backup_20270101. Notes and scripts can stay, or be hidden by redeploying the previous review-session."
   }
 }

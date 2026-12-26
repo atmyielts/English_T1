@@ -1,0 +1,337 @@
+{
+ "mock": "26",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Sparkle Home Cleaning, how can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to set up a weekly cleaning service for my house."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent, I can certainly help you with that. Could I start by taking your name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Julian."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Julian. Julian has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Sparkle Home Cleaning, how can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to set up a weekly cleaning service for my house."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent, I can certainly help you with that. Could I start by taking your name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Julian."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Julian. And your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's F A W C E T T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "F A W C E T T. Great. And what's the address we'd be cleaning?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's 14 Bramley Road."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "40 Bramley Road?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "No, 14. A one and a four."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Ah, sorry, got it. And the postcode?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's CB3 9NM. Wait, let me check that... yes, N for November, M for Mike."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. Now, we offer a few different packages. Did you want a deep clean to start with, or just our standard weekly service?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I was thinking about the deep clean, but honestly the house isn't too bad. I'll just stick to the standard service for now."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, let's look at scheduling. We have cleaners available in your area on Tuesdays and Thursdays."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Tuesday would be ideal, if possible. I usually work from home on Wednesdays."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me just check the roster... ah, sorry, our Tuesday cleaner is actually fully booked this month. Would Thursday work for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, Thursday is absolutely fine. Put me down for that."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. Usually they start at 10.30, but since she has another client nearby, she could be with you at 10.15."
+   },
+   {
+    "speaker": "Customer",
+    "text": "10.15 is perfect. I'll be at work anyway."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, regarding cleaning products, our staff bring their own supplies. Do you have any specific requirements?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I have a dog who's quite sensitive, so I'd prefer it if you only used eco-friendly products, rather than the heavy chemical ones."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Not a problem, I'll make a note of that. And since you'll be at work, how will the cleaner get in?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I thought about leaving a key under the mat, but that feels a bit risky. I'll leave a spare inside the meter box at the side of the house."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Meter box, understood. Are there any extra tasks you'd like added to the regular routine?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I managed to scrub the fridge out yesterday, so that's fine, but the oven is looking pretty terrible. Could she do that?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, we can add that on. Finally, let's confirm the price. Our base rate is £15 an hour, but because you've requested the special products, it comes to £18 an hour."
+   },
+   {
+    "speaker": "Customer",
+    "text": "£18 is fine. How do I arrange payment?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We'll send you a monthly invoice by email."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Brilliant. Thanks for your help."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Facility Manager",
+    "text": "Welcome everyone to the Apex Professional Laundry Facility. I'm Sarah, the floor manager. Before you start your first shift, I want to orient you to the main work floor so you know exactly where everything happens. If you look at the map I've given you, we are currently standing at the main entrance at the bottom. Right, so first up is the Sorting Area, where all the soiled linens arrive. In the past, we did this right next to the manager's office on the left, but it got too congested. So now, you'll find the Sorting Area in the far right corner of the building, just past the staff break room. That's where you'll start if you're on the morning shift. Next, the washing machines. You'll see a large bank of machines right in the center of the room—those are our standard washers. However, for heavily soiled items, we use the Heavy-duty Washers. You might assume they're grouped with the standard ones, but they actually have their own dedicated plumbing along the left wall, directly opposite the standard machines. Once items are washed, they need drying. The Drying Room is a separate enclosed space to manage humidity. It's located immediately behind the standard washers in the center of the floor. You can't miss it, it has large glass doors. After drying, uniforms go to Uniform Inspection. This is a crucial step for quality control. The inspection stations are situated in the top left corner of the facility, just above the heavy-duty washers. Finally, once everything is clean, pressed, and inspected, it goes to the Dispatch Bay to be loaded onto the delivery trucks. The Dispatch Bay is on the right side of the building, between the staff break room and the sorting area. We have a one-way flow of goods to prevent cross-contamination."
+   },
+   {
+    "speaker": "Facility Manager",
+    "text": "Now, let's move on to the specific processing guidelines for different client uniforms. We handle laundry for several major hotels, and hygiene standards are strict. First, for the kitchen staff, we process hundreds of chef jackets daily. Because of food stains, these require a very hot wash. We used to wash them at 80 degrees, but health regulations now require us to set the machines to 90 degrees for all kitchen garments. Make sure you select the correct cycle. Next is the maintenance department. Their coveralls get covered in grease and oil, so they wash at 85 degrees. But the most important thing here isn't the temperature. Before you load them, you must check all the pockets. We've had machines damaged by tools left inside, so emptying them is mandatory. Then we have housekeeping, mostly bed linens and pillowcases. These are washed at 75 degrees. The main requirement for housekeeping items is turnaround time. The hotels need these back fast, so all bed linens must be completely processed and ready for dispatch by noon every day. Not 2 PM like the rest of the items, but midday sharp. For the spa department, we handle thousands of towels. These are washed at a gentler 60 degrees to keep them soft. To maintain that luxury feel, it's essential that you add a specific liquid to the final rinse. We use a special oil—usually lavender or eucalyptus—so they smell fresh. Just a few drops per load. Finally, the front desk staff uniforms, like suits and blazers. These do not go in our washing machines at all; they are dry clean only. Once they come back from the dry cleaning station, they must be protected from dust. So, always place them in plastic covers before hanging them on the dispatch racks. Don't use the cloth bags, they don't protect against moisture."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Dr. Aris, thanks for meeting us to discuss our eco-friendly detergents experiment."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "No problem, Chloe. I see you've narrowed down your topic. Originally, you were looking at industrial cleaners from that chemistry module we did last term."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, but we changed our minds. At first, we thought about looking into the environmental impact mentioned in a recent journal article."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But actually, we decided it would be more interesting to test whether the marketing claims on these green products are actually true."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "A very practical approach. Now, for the methodology, what are your parameters?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We're planning to use standard cotton fabric and run ten-minute wash cycles."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "The cycle duration is fine, and cotton is a good choice. However, I noticed how you're putting the oil on the fabric."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Is dropping it from a beaker not precise enough?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "If you just drop it on, it won't be uniform. You need to use a mechanical pipette to ensure the exact same amount goes on every single time."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, we'll update that. We did a preliminary trial yesterday."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We were worried the water temperature might fluctuate, but the water bath kept it perfectly stable."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yeah, the real problem was that the powder clumped up at the bottom of the beaker."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "It just wouldn't mix into the water properly, which threw off our concentrations."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Liquid detergents might be a better choice then. How are you measuring the results?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I originally thought we could just use a photographic scale to visually grade the stain removal."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But human eyes are too subjective. We need quantitative data."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So Chloe booked the light spectrometer in lab 4 to measure the exact light reflectance of the fabric."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. Finally, let's discuss safety."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We'll be wearing our lab coats and goggles, of course."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Standard PPE is required, yes. But some of these concentrated surfactants can irritate the respiratory tract, so masks aren't enough."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So what do you suggest?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Make absolutely sure you conduct the mixing inside the fume hood. Don't just do it on the open bench."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, let's break down the phases of the experiment and identify potential issues. Starting with the preparation phase."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, getting the equipment ready is straightforward, but finding identical pieces of cotton that haven't been pre-treated with chemicals is tricky."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. We need to ensure we buy from the exact same batch. I'll contact the supplier today."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Then there's the mixing phase, where we dilute the detergents. I'm a bit concerned about keeping the water temperature stable while we mix."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, the heated stirrers will handle that automatically."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, right. So what's the main issue there?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Um, the real challenge is making sure we don't use the same glass rod for different brands. Even a tiny bit of residue could ruin the validity of the next batch."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, we'll need separate stirrers for each to avoid cross-contamination. What about the application phase, when we actually wash the fabric?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We have to run fifty samples. Each takes ten minutes."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "And I've looked at the schedule. We only have the lab for three hours, which is going to be really tight."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We'll have to stagger the washes perfectly, or we simply won't finish before the next class comes in."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I'll draw up a minute-by-minute schedule. Next is the scanning phase with the spectrometer."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Do we need to worry about the ambient light in the room?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "No, the machine is enclosed. But we have to make sure we set the baseline correctly with a pure white standard before we scan our samples."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Otherwise all our readings will be skewed. I'll let you handle calibrating the machine then."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Finally, the clean-up phase. We can just pour the soapy water down the sink, right? It's eco-friendly detergent."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Actually, Liam, because you're mixing it with synthetic motor oil for the stains, it's now considered hazardous."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, I didn't think of that."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "You must pour it into the designated chemical drums at the back of the lab, not the drain."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Understood, Dr. Aris. We'll follow the hazardous waste protocols."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine the chemistry of something we all use every single day without giving it much thought—soaps and detergents. We'll look at how they evolved, how they actually remove dirt at a molecular level, and the environmental impacts of modern cleaning agents. First, let's consider the historical background of soap. You might assume that soap is a relatively modern invention, but it actually dates back thousands of years. Early civilizations, like the Babylonians, discovered that if they boiled water and rendered animal fats, they could create a crude cleaning substance. But fat alone doesn't make soap. They needed an alkali. Many people think they used sand, as it was often used for scrubbing pots, but in fact, they mixed the fats with the remains of burnt timber—specifically, ashes. This provided the necessary chemical reaction to saponify the fat. Interestingly, when we look at ancient Egyptian and Roman texts, we find that this early soap wasn't primarily utilized for personal hygiene or washing clothes, as you might expect. Instead, physicians prescribed it as a topical treatment for skin diseases. It was only much later that it became associated with general cleanliness. For centuries, soap making remained a small-scale, localized craft. The ingredients were expensive and hard to source in large quantities. However, industrialization really took off in the late eighteenth century. A French chemist named Nicolas Leblanc figured out an inexpensive process for manufacturing soda ash from common salt. Because this crucial alkali could now be produced cheaply and in massive quantities, the mass production of soap finally became a reality, making it affordable for the general public. Moving on to the chemistry of cleaning—how does soap actually work? Well, water alone isn't very good at removing dirt because most dirt is oily, and as we all know, oil and water don't mix. The magic of a soap molecule lies in its unique structure. It has two distinct ends. One end is hydrophilic, meaning it is strongly attracted to water. The other end is hydrophobic; it repels water, but it eagerly binds to grease. When you wash your hands or clothes, these soap molecules act as a bridge. The hydrophobic tails bury themselves into the oily dirt, while the hydrophilic heads face outward into the water. When enough of these molecules surround a dirt particle, they arrange themselves into tiny, three-dimensional spherical clusters. In the field of chemistry, we refer to these specific formations as micelles. Once the dirt is trapped securely inside the center of the micelle, the mechanical action of washing—like rubbing your hands together or the agitation of a washing machine—lifts the whole cluster away from the surface. Crucially, because the outside of the cluster is water-loving, the entire package remains suspended in the wash water. This is a vital step, as it stops the grime from simply depositing back onto the fabric before it can be rinsed away. Finally, let's look at modern detergents and their environmental impact. While traditional soap is excellent, it has a significant drawback. If you use it in water containing high levels of calcium and magnesium minerals, it reacts to form a solid, insoluble substance known as scum. In the 1930s, scientists developed synthetic detergents. The main advantage of these new chemical cleaners was that they do not leave a residue in hard water, making them much more efficient for laundry and dishes. However, the first generation of synthetic detergents had a major environmental flaw. Unlike natural soap, they didn't break down easily in sewage systems. Consequently, treatment plants were overwhelmed, and in the 1950s, rivers and streams were frequently covered in thick, billowing layers of foam. It was a very visible pollution problem. To fix this, manufacturers altered the chemical structure to make detergents biodegradable, but then they introduced another issue. To boost cleaning efficiency and soften the water, they started adding chemical compounds called phosphates. While great for cleaning, these phosphates acted like a powerful fertilizer once they reached lakes and streams. This triggered an explosive growth of algae. These massive green blooms depleted the oxygen in the water, which unfortunately led to the death of large numbers of fish and other aquatic life. Today, the focus of innovation has shifted once again. While getting things clean without harming the environment is still the baseline goal, scientists are heavily invested in energy conservation. Therefore, the primary objective for current research is formulating detergents that function exceptionally well at a lower temperature. By eliminating the need for hot water, we can drastically reduce the carbon footprint of our daily washing routines. Alright, next week we'll be looking at..."
+   }
+  ]
+ }
+}

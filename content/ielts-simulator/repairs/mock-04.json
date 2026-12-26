@@ -1,0 +1,189 @@
+{
+ "mock": "04",
+ "repairs": [
+  {
+   "unit": "07aa4546-7223-5584-8673-2e9533db058c",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "nine month"
+   ],
+   "reason": "Word form of \"9-month\"."
+  },
+  {
+   "unit": "a4a1ef0a-822b-550f-a370-fdfebe21f3df",
+   "q": "38",
+   "op": "add_answers",
+   "values": [
+    "gas cloud",
+    "ash cloud",
+    "cloud"
+   ],
+   "reason": "The talk says \"ash and gas cloud\"."
+  },
+  {
+   "unit": "a4a1ef0a-822b-550f-a370-fdfebe21f3df",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "inaccessible",
+    "uninhabited"
+   ],
+   "reason": "The talk uses both for such volcanoes."
+  },
+  {
+   "unit": "9189f801-8ef7-5d1f-981d-d5933985bd42",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "the bends",
+    "bends"
+   ],
+   "reason": "The passage gives this name too."
+  },
+  {
+   "unit": "9189f801-8ef7-5d1f-981d-d5933985bd42",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "geology"
+   ],
+   "reason": "Natural completion."
+  },
+  {
+   "unit": "07cf25c8-a024-571a-9ea6-1307d24bb10f",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "tunneling shield",
+    "the tunnelling shield",
+    "shield"
+   ],
+   "reason": "Spelling and short form."
+  },
+  {
+   "unit": "07cf25c8-a024-571a-9ea6-1307d24bb10f",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "the bends",
+    "bends"
+   ],
+   "reason": "The passage gives this name too."
+  },
+  {
+   "unit": "07cf25c8-a024-571a-9ea6-1307d24bb10f",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "scrapers and discs",
+    "disks and scrapers"
+   ],
+   "reason": "Order and spelling."
+  },
+  {
+   "unit": "07cf25c8-a024-571a-9ea6-1307d24bb10f",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "geology",
+    "riverbed geology"
+   ],
+   "reason": "Same factor."
+  },
+  {
+   "unit": "d9139617-8915-5de5-b4aa-9f2efb64eeed",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "data"
+   ],
+   "reason": "Completes \"crucial ___\"."
+  },
+  {
+   "unit": "ca5b8ecd-61a4-5b27-814c-2dbc838b5e51",
+   "q": "35",
+   "op": "replace_text",
+   "old": "The writer claims that experts using the Consensual Assessment Technique tend to penalise innovative ideas.",
+   "new": "The writer believes that experts using the Consensual Assessment Technique can be relied on to recognise truly disruptive ideas.",
+   "reason": "Old statement allowed NOT GIVEN; the new one is clearly NO."
+  },
+  {
+   "unit": "ca5b8ecd-61a4-5b27-814c-2dbc838b5e51",
+   "q": "36",
+   "op": "replace_text",
+   "old": "The writer states that psychometric tests are more cost-effective than the Consensual Assessment Technique.",
+   "new": "The writer states that students prefer psychometric tests to the Consensual Assessment Technique.",
+   "reason": "The passage implies the old statement (YES); the new one is NOT GIVEN."
+  },
+  {
+   "unit": "9189f801-8ef7-5d1f-981d-d5933985bd42",
+   "q": "6",
+   "op": "replace_text",
+   "old": "Write your answers in boxes 6-9 on your answer sheet.",
+   "new": "Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "reason": "The group gave no word limit."
+  },
+  {
+   "unit": "f3f52144-af8d-5183-934b-e61011562f7b",
+   "q": "2",
+   "op": "replace_text",
+   "old": "The tunnelling shield invented by Marc Brunel was a fully automated device.",
+   "new": "The digging device used for the Thames Tunnel worked automatically.",
+   "reason": "The old wording gave away Q10."
+  },
+  {
+   "unit": "07cf25c8-a024-571a-9ea6-1307d24bb10f",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What illness could tunnel workers get from returning to normal pressure too fast?",
+   "new": "What material did workers use to line the newly dug parts of the Thames Tunnel?",
+   "reason": "Q7 asked for the same answer."
+  },
+  {
+   "unit": "07cf25c8-a024-571a-9ea6-1307d24bb10f",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "brick",
+    "bricks"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "07cf25c8-a024-571a-9ea6-1307d24bb10f",
+   "q": "13",
+   "op": "replace_text",
+   "old": "What is frequently the most important consideration when selecting a tunnelling method?",
+   "new": "What is placed over a finished immersed tube tunnel to protect it?",
+   "reason": "Q9 asked for the same answer."
+  },
+  {
+   "unit": "07cf25c8-a024-571a-9ea6-1307d24bb10f",
+   "q": "13",
+   "op": "set_answers",
+   "values": [
+    "rock and soil",
+    "soil and rock"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "a4a1ef0a-822b-550f-a370-fdfebe21f3df",
+   "q": "32",
+   "op": "replace_text",
+   "old": "one plate is forced downwards, creating high {{32}} that melts rock.",
+   "new": "the denser {{32}} plate is forced down into the mantle.",
+   "reason": "The old line taught a false cause of melting. This detail is spoken and true."
+  },
+  {
+   "unit": "a4a1ef0a-822b-550f-a370-fdfebe21f3df",
+   "q": "32",
+   "op": "set_answers",
+   "values": [
+    "oceanic"
+   ],
+   "reason": "New question."
+  }
+ ]
+}

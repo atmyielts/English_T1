@@ -1,0 +1,357 @@
+{
+ "mock": "40",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Riverside Community Centre. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi, I'm calling to ask about joining the local book club."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent. I can take your details and get you registered. Could I have your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Riverside Community Centre. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi, I'm calling to ask about joining the local book club."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent. I can take your details and get you registered. Could I have your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Mark. And what is your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Could you spell that for me, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure. That's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "F-A-W-C-E-T-T. Great. Can I get a contact number for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my mobile is 07723 884 199."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me just check I've got that. 07723 884 199."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's right."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, we have two book club groups. One meets on Tuesday evenings and the other on Thursday evenings. Do you have a preference?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I play tennis on Tuesdays, so Thursday would be much better for me."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thursday it is. Now, there is a small annual membership fee to cover administrative costs."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, okay. How much is that?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "It used to be twenty pounds, but we've actually reduced it to 15 pounds this year."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's very reasonable. How do I pay?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "You can just pay by card at your first meeting."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "So, let me tell you a bit about how the sessions work. We read a variety of genres."
+   },
+   {
+    "speaker": "Customer",
+    "text": "What kind of books are you reading at the moment?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Well, last month we read a historical novel, but for this month's book, we've chosen a biography."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, I enjoy reading about real people's lives. What exactly do you focus on during the discussion?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "The main focus of our debate is usually the characters and how they develop."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds really interesting. And do I need to buy the books myself?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "You can if you want to keep them, but we have an arrangement with the local library, so you can just borrow copies from there for free."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Perfect, I'll do that. When is the next meeting?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me check the schedule. We usually meet on the 12th of the month... actually, sorry, because of a public holiday, the next one is on the 19th of May."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The 19th of May. I'll put that in my diary. Is there anything I need to bring with me? Should I bake some biscuits?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We provide tea and coffee, and usually someone brings snacks. But we are trying to reduce our use of disposable cups, so if you could bring your own mug, that would be greatly appreciated."
+   },
+   {
+    "speaker": "Customer",
+    "text": "No problem, I'll bring a mug. And where exactly do you meet? Is it at the community centre?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We used to meet in the main hall, but it gets a bit chilly in the evenings. So now we gather at the cafe just next door."
+   },
+   {
+    "speaker": "Customer",
+    "text": "At the cafe. Got it. Thanks for all the information, I'm looking forward to it."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Centre Manager",
+    "text": "Hello everyone, and welcome to the Oakwood Community Advice Centre. My name is Sarah, and I'm the centre manager. Before we tour the facility, I'd like to give you a bit of background about what we do here. When the centre was originally set up ten years ago, it was specifically designed to help people with housing issues. Over time, we expanded our services. Now, we also offer advice on employment rights and provide guidance on financial planning, but our roots are definitely in accommodation support. Recently, we've made a few improvements. We had hoped to extend our opening hours this year, but couldn't get the funding. And while our waiting area is scheduled to be redecorated next month, the major change we've just implemented is a brand-new booking system. This should make it much easier to schedule appointments online. Because we're getting busier, we're currently looking for more volunteers. We have a dedicated team who serve refreshments, and a local tech company is updating our website for free. What we really need are friendly people to welcome visitors as they arrive at the front desk. Regarding our legal appointments, these are very popular. We used to only offer these in the evening, but we've added daytime slots too. You can book them up to a week in advance, though it's not strictly required. The best part is that they are free for everyone, regardless of income. Finally, for those needing help with benefit applications, it's important to come prepared. In the past, we asked people to bring a recent utility bill, but that's no longer necessary. You also don't need to show a bank statement yet. However, you must bring some form of photo identification to get the process started."
+   },
+   {
+    "speaker": "Centre Manager",
+    "text": "Now, let's look at the schedule for our specific services. If you look at the timetable in your welcome pack, you'll see how the week is structured. If you need help with bills—perhaps you're struggling with energy costs—we have dedicated sessions for this. These take place in the Main Hall on Mondays and Thursdays. We used to run them on Tuesdays, but found that later in the week worked better. For legal appointments, these are held every Tuesday. When you arrive, you'll need to go to Room 4. That's quite easy to find—it's just down the corridor, right next to the kitchen. Please don't go to Room 3, as that's used for staff meetings. On Wednesdays, we focus on benefit applications. If you're coming in for this, please don't just take a seat in the waiting area. You need to speak to the receptionist first, so they can check your documents and give you a ticket. This ensures you see the right advisor. Then on Fridays, we offer language support for non-native speakers who need help understanding official paperwork. To make the most of this session, please remember to bring the letter you need help with. It's difficult for our interpreters to assist if you don't have the actual document with you. Finally, we open on Saturdays for our drop-in hours. During the week, you generally need an appointment, but Saturdays operate differently. Please note, however, that this weekend service is only for emergencies. If your issue can wait until Monday, we ask that you hold off. Right, that covers the main schedule. Let's move on to the tour."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "Come in, Emma, Liam. Take a seat. I understand you want to discuss your literature project on unreliable narrators. What drew you to this specific topic?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, originally I thought we should look at the stream of consciousness technique."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, mainly because we covered it so thoroughly in your last lecture. But then we started talking about unreliability instead."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. Liam made a really good point about how it creates a unique dynamic. Instead of just absorbing the story, it forces the reader to actively interpret the text."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, you essentially have to play detective. That interactive element really hooked us."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Mm, it certainly demands more from the audience. Have you started the background reading yet?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I have, though I ran into a bit of a wall."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Was it finding the books? I know the library is usually short on copies."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "At first, I was worried about that, but it turned out fine. The real issue was that different literary critics classify 'unreliability' in completely contradictory ways."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "It was actually quite overwhelming to sort through all those conflicting definitions."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a very common hurdle. Because of that ambiguity, I strongly recommend you don't try to cover the historical origins of the technique in your presentation."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Should we look at the psychological impact on the reader instead?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Not exactly. Focus on the specific narrative techniques authors use to manipulate the audience. Keep it analytical."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, that makes sense. To do that effectively, we need a really strong primary text to analyze. I was initially leaning towards The Catcher in the Rye."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we realised Holden Caulfield might be a bit overdone. We actually agreed on Gone Girl yesterday, didn't we?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We did, but after re-reading the syllabus guidelines last night, I noticed contemporary thrillers might not fit the 'classic literature' requirement."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, I completely missed that. What should we use instead?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I think we should go with Agatha Christie's The Murder of Roger Ackroyd. It's a classic and perfectly illustrates deliberate deception."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent choice. Now, before our next meeting, you need to divide the practical workload."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I can start drafting the presentation slides this afternoon."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, I'm much faster at the visual design stuff. Why don't I handle the slides?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, then what should I focus on?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Could you put together a summary sheet for the class?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "A handout? Yes, that's a better idea. I'll get the handout finished by Friday. Then we can both spend the weekend searching for secondary critical sources."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Sounds like a solid plan."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "So, let's briefly discuss some of the other novels you might mention as secondary examples. You'll need to categorize the different types of unreliability."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Well, we're definitely including Henry James's The Turn of the Screw."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, at first glance, you think it's just a standard ghost story."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But as you read closer, you realize the governess might just be hallucinating. Her sanity is highly questionable throughout the whole ordeal."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "A classic example. What about Room by Emma Donoghue?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "The narrator, Jack, is only a five-year-old boy. He isn't lying to the reader at all."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly, he simply lacks the maturity to comprehend the traumatic situation he's living in."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Mm, the innocent narrator is a very effective device. What about your main text, The Murder of Roger Ackroyd?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, Dr. Sheppard is a case of a narrator who actively hides the truth."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, he deliberately conceals his own guilt. He's manipulating the narrative from the very beginning to avoid suspicion."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Spot on. Did you look at any Victorian literature?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We looked at Wuthering Heights. Mr. Lockwood is the primary narrator, but he's really just repeating the story that Nelly Dean tells him."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So the unreliability stems from the fact that he relies entirely on second-hand accounts, which might be biased."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Very true. The nested narrative structure complicates the truth. And finally, The Great Gatsby?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Nick Carraway claims to be completely objective and honest."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But his judgment is totally clouded by his intense admiration for Gatsby. He's heavily biased by that romantic obsession, so we really can't trust his version of events."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We originally thought about including a narrator who suffers from memory loss, but we decided against it to keep our focus tight."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I think that's wise. You have a strong, varied list of examples here. Just make sure your handout clearly links these back to your main argument."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Will do. Thanks for your help, Dr. Aris."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we'll examine one of the most fascinating and enduring methods of historical preservation: the oral storytelling traditions of West Africa. When we study history in a university setting, we tend to rely heavily on written documents—treaties, diaries, official records. But in many parts of the world, history was, and still is, an oral discipline. In West Africa, the custodians of this history are known as griots, or jalis.\n\nFirst, let's look at the historical role of these storytellers. In pre-colonial West African empires, such as the Mali and Songhai empires, griots held a highly esteemed position. They were far more than mere entertainers. They were deeply embedded in the political structure. While you might think they performed for anyone who would listen, they were traditionally attached to specific elite families and were expected to offer counsel to royalty. They acted as trusted advisors to monarchs, using their vast knowledge of past events to guide present decisions.\n\nNow, becoming a griot was not something just anyone could choose to do. It was an inherited caste, but simply being born into a griot family wasn't enough. Before they were permitted to perform independently or recite official histories, young griots had to complete a rigorous apprenticeship. This period of intense training could last for decades, involving the memorisation of centuries of history. Because they carried the collective memory, laws, and social customs of their people entirely in their minds, modern anthropologists and scholars frequently liken a griot to a human library. In fact, a common saying is that when a griot passes away, it is as if a library has burned to the ground.\n\nMoving on to the methods of preservation—how exactly did these individuals memorize such vast quantities of information? A key element is music. Griots almost always accompany their storytelling with instruments, most notably a twenty-one-stringed lute called a kora, or a wooden xylophone known as a balafon. You might assume the music was simply there to make the performance more enjoyable. In reality, the complex rhythms and melodies served a cognitive function; the music was a mnemonic device that actively aided recall. The rhythmic structure helped lock the words into the storyteller's memory, ensuring accuracy over generations.\n\nAnd accuracy was vital, because the information they preserved was highly practical. Yes, they memorized extensive family trees—what we call genealogies—but their mental records served legal purposes too. For instance, if two communities argued over land ownership, the griot would be called upon because they had memorized the exact historical placement of borders. Their word was considered the definitive legal record.\n\nFurthermore, the stories themselves were highly functional. A tale about talking animals or ancient ancestors wasn't just a fairy tale. Often, these specific narratives were strategically recited to settle a dispute. By framing a contemporary conflict within an ancient, respected story, the griot could provide a moral lesson that helped opposing parties reach an agreement without losing face.\n\nAnother important factor in how these stories were transmitted is the performance technique itself. A griot's performance is highly dynamic. They didn't rely on elaborate sets or costumes to capture the audience's imagination. Instead, to keep listeners completely captivated for hours, they heavily utilized gestures. Their physical movements, combined with dramatic changes in vocal tone, brought the historical figures to life, making the oral transmission a deeply immersive experience.\n\nFinally, let's consider the modern challenges and adaptations of this tradition. In the twenty-first century, the traditional role of the griot is undoubtedly under threat. It's easy to blame modern technology—to assume that smartphones and the internet caused the initial decline in traditional audiences. However, historically speaking, it was rapid urbanisation that first fractured the system. As younger generations moved to large cities for work, the tight-knit village structures that supported the griot's nightly performances were broken apart.\n\nDespite this, the tradition is not dying; it is adapting. Griots are finding new ways to reach their scattered audiences. For example, instead of performing under a tree in a village square, many contemporary storytellers have embraced modern media, broadcasting their historical tales on local radio. This allows them to reach millions of listeners across different cities and even countries, maintaining their cultural relevance.\n\nAdditionally, there are significant institutional efforts to protect these oral histories. Universities and international heritage organizations are collaborating with living griots. Rather than just writing the stories down—which strips away the music and performance—researchers are currently compiling a comprehensive digital database. This involves recording high-definition audio and video of the performances, ensuring that the rich, multi-sensory nature of West African oral history is preserved for future generations to study and appreciate."
+   }
+  ]
+ }
+}

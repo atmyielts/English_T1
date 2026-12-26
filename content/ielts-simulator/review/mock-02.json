@@ -1,0 +1,357 @@
+{
+ "mock": "02",
+ "units": {
+  "28898a5f-ca39-5630-a42f-5419605dd588": {
+   "1": {
+    "why": "Mark gives his family name and then spells it out one letter at a time, so follow the spelling exactly.",
+    "where": "It's Boulton. Let me spell that for you."
+   },
+   "2": {
+    "why": "The street is part of the home address he gives, and the receptionist repeats it back to him.",
+    "where": "I'm currently living at 14 Bridge Road. That's in the north suburbs."
+   },
+   "3": {
+    "why": "He gives the code and admits he often confuses the last two letters, then confirms them as QG.",
+    "where": "Sure, it's PA12 7QG."
+   },
+   "4": {
+    "why": "At first he believed it was the Eco model, but the front panel shows a different name, which is what counts.",
+    "where": "looking at the front panel right now, it's actually the Classic"
+   },
+   "5": {
+    "why": "The main fridge part works normally. The ice is building up in the other compartment, and defrosting has not helped.",
+    "where": "there's a huge amount of ice building up in the freezer"
+   },
+   "6": {
+    "why": "July is only what he thought at first. The receipt shows a different month, so trust the receipt.",
+    "where": "the receipt says the 12th of August"
+   },
+   "7": {
+    "why": "Sixty pounds was a friend's repair and fifty is the usual fee. His area, the north suburbs, has its own price.",
+    "where": "it's actually 45 pounds for that specific zone"
+   },
+   "8": {
+    "why": "Wednesday is offered first, but he is at work all day, so he chooses the day he works from home.",
+    "where": "Put me down for Thursday instead"
+   },
+   "9": {
+    "why": "Two morning times are offered, and he picks the earlier of them so that he is free before his meetings.",
+    "where": "Let's go with 9.30."
+   },
+   "10": {
+    "why": "The engineer may change a part to do with water; the thermostat is only a second possibility if this one is fine.",
+    "where": "the engineer might need to replace the water filter"
+   }
+  },
+  "099c6884-f9fc-5467-a649-c80ff761ebf3": {
+   "11": {
+    "why": "Photo ID was the old system and booking confirmations are not needed; members now scan one card at the turnstiles.",
+    "where": "you just need to scan your membership card at the turnstiles"
+   }
+  },
+  "bdb62319-e226-5fa8-8a9a-ba34e9495a5a": {
+   "12": {
+    "why": "Seven days was the previous limit. The speaker says it has recently been changed to a shorter one.",
+    "where": "we've recently changed this to three days"
+   }
+  },
+  "14578685-4abf-51ff-b625-1d2c59a2c2a6": {
+   "13": {
+    "why": "The family rooms are kept for parents or guardians with young children; older children use the main changing areas.",
+    "where": "specifically reserved for parents or guardians with children under eight"
+   }
+  },
+  "8f1cbff0-73fb-5b0f-9dfe-e99841922a52": {
+   "14": {
+    "why": "The equipment desk near the courts now only does maintenance, so hired rackets are collected and paid for elsewhere.",
+    "where": "pick up and pay for your hired rackets at the main reception"
+   }
+  },
+  "1c4972fe-f8b7-524f-9de2-8ac1ed82eb34": {
+   "15": {
+    "why": "A cap is only recommended and running is mentioned on signs, but washing before swimming is the rule everyone must follow.",
+    "where": "the one rule everyone must follow is to shower before entering the water"
+   }
+  },
+  "01cdedca-d022-52cd-8952-787d9f08242e": {
+   "16": {
+    "why": "Mats are provided by the centre, but for hygiene each person has to bring something of their own to lay over one.",
+    "where": "we ask that you bring your own towel"
+   },
+   "17": {
+    "why": "On weekends the pool closes earlier than on weekdays. Ten in the evening is the weekday time, so do not write it.",
+    "where": "closes at 7:00 PM, which is earlier than the weekday closing time"
+   },
+   "18": {
+    "why": "Ordinary trainers will not work, because the pedals on the new bikes need shoes made specially for cycling.",
+    "where": "require specialized cycling shoes"
+   },
+   "19": {
+    "why": "Booking is done at a machine point outside the gym doors; the speaker warns that reception cannot do it.",
+    "where": "You can book this session at the kiosk located just outside the gym doors."
+   },
+   "20": {
+    "why": "The cafe is open all day, but full meals stop at half past eight. After that there are only drinks and snacks.",
+    "where": "only serves hot food until 8:30 PM"
+   }
+  },
+  "cb5fc956-720e-5352-8e0d-b7c11f8ec140": {
+   "21": {
+    "why": "MegaStore was considered for its size, but FreshMart changed its rewards last month, giving a before and after to compare.",
+    "where": "They completely overhauled their reward system last month."
+   }
+  },
+  "ede6b8d1-77fa-5fc7-9f25-d42c2082c1b3": {
+   "22": {
+    "why": "They expected studies about discounts, but recent papers say money only works briefly and emotional connection matters more.",
+    "where": "the real driver is how emotionally connected the customer feels"
+   }
+  },
+  "d51be19e-34ca-5197-b710-4f8dc20c9ad8": {
+   "23": {
+    "why": "Dr. Aris says the length is fine. The problem is that handing it out at checkout reaches only regular shoppers.",
+    "where": "you're only capturing people who already shop there regularly"
+   }
+  },
+  "37a56176-4cd1-5eab-b655-a6ac54e85ba7": {
+   "24": {
+    "why": "Exit interviews are rejected as too slow, and the students agree to drop the survey and ask for sales records.",
+    "where": "We'll scrap the survey and request the transaction data instead."
+   }
+  },
+  "49cfe53f-3b74-509d-b2d2-96858090d5fa": {
+   "25": {
+    "why": "A student worries about volume, but the tutor says software can handle that; sorting items into groups is the hard part.",
+    "where": "Your real headache will be grouping the thousands of individual items"
+   }
+  },
+  "d6daf4d4-5cd8-59f7-8eab-529d35088aa2": {
+   "26": {
+    "why": "Premium brands were the first guess, but the data shows young professionals want to get in and out quickly.",
+    "where": "The self-service tills and efficient store navigation are what keep them loyal."
+   },
+   "27": {
+    "why": "Store layout was suggested, but with prices rising, large families react most to coupons chosen for them.",
+    "where": "they are highly responsive to targeted digital coupons"
+   },
+   "28": {
+    "why": "Discounts seem the obvious guess for people on fixed incomes, but what keeps retirees is friendly contact with employees.",
+    "where": "If the employees are friendly, they won't go anywhere else."
+   },
+   "29": {
+    "why": "Students seem to chase low prices, yet they stay for the shop's own budget range, which is sold nowhere else.",
+    "where": "it's the exclusive brands that hook them"
+   },
+   "30": {
+    "why": "High earners care little about price and a lot about where food comes from, including fair trade and local farmers.",
+    "where": "its strong commitment to fair-trade and local farmers"
+   }
+  },
+  "2beb888a-3396-592c-aa6f-16b54e6a3889": {
+   "31": {
+    "why": "The time taken was a problem, but the lecturer says the biggest one was what tired copyists did to the text.",
+    "where": "errors inevitably crept into the texts"
+   },
+   "32": {
+    "why": "The lecturer says copyists wrote on vellum, made from animal skin. Papyrus is linked to ancient cultures, not these manuscripts.",
+    "where": "Instead, scribes wrote on vellum."
+   },
+   "33": {
+    "why": "The press itself was adapted from a wine press. The real breakthrough was chemical: something oil-based that stuck to metal.",
+    "where": "Gutenberg developed a completely new, oil-based ink"
+   },
+   "34": {
+    "why": "Although printing later helped science, the first large print runs were of these works because buyers were guaranteed.",
+    "where": "The initial focus was overwhelmingly on religious texts"
+   },
+   "35": {
+    "why": "Students could not take the single book home, so before printing they depended on what they could remember.",
+    "where": "students had to rely almost entirely on their memory"
+   },
+   "36": {
+    "why": "Differences in spelling became obvious, and this created demand for a kind of book that would standardise the language.",
+    "where": "leading to the widespread publication of dictionaries"
+   },
+   "37": {
+    "why": "A wooden chest was once enough, but growing collections forced universities to build special places to keep books.",
+    "where": "institutions were forced to construct dedicated libraries"
+   },
+   "38": {
+    "why": "News and political debate travelled quickly in short, unbound booklets that were cheap and easy to hand out.",
+    "where": "the production of cheap, easily distributed pamphlets"
+   },
+   "39": {
+    "why": "Printing copied pictures exactly, so scientists in different countries could study the same diagram of their findings.",
+    "where": "the printing process allowed for the exact replication of illustrations"
+   },
+   "40": {
+    "why": "Some governments taxed paper, but the most common method was requiring official approval before anything was printed.",
+    "where": "the most common strategy they introduced was rigorous censorship"
+   }
+  },
+  "c1f35235-516f-568c-b6ff-1630e692bc49": {
+   "1": {
+    "why": "The passage gives reed 50 to 60 years and long straw only 15 to 25, so the statement has it backwards.",
+    "where": "a long straw roof typically has a lifespan of 15 to 25 years"
+   },
+   "2": {
+    "why": "Old rotten layers are removed, but a lower layer often stays in place to keep the house insulated.",
+    "where": "a base layer is often retained for insulation"
+   },
+   "3": {
+    "why": "Patterns cut into the ridge are said to work like a signature, showing whose work the roof is.",
+    "where": "which can act as a signature of their work"
+   },
+   "4": {
+    "why": "The writer says new trainees are always needed, but gives no number of current trainees or any measure of a shortage.",
+    "where": "continuous need for new trainees to ensure the craft survives"
+   },
+   "5": {
+    "why": "Rules often ask for barriers or sprays, so chemicals are neither required on every roof nor the only option.",
+    "where": "often require the installation of fire-retardant barriers or the application of chemical sprays"
+   }
+  },
+  "65f49454-69af-5731-a8d1-e353cd0ba694": {
+   "14": {
+    "why": "Paragraph E says pharmacies need funding that pays them for clinical services, not only for how many medicines they hand out.",
+    "where": "Sustainable funding models that adequately remunerate pharmacies for these clinical services"
+   },
+   "15": {
+    "why": "Paragraph B lists the pressures behind the change: older populations with long-term illness and too few family doctors.",
+    "where": "It is a direct response to the mounting pressure on national healthcare systems."
+   },
+   "16": {
+    "why": "Paragraph F explains that seeing history, allergies and medicines in shared records helps pharmacists decide well.",
+    "where": "allows pharmacists to make more informed clinical decisions"
+   },
+   "17": {
+    "why": "Paragraph D gives the figure: the scheme might release millions of doctors' appointments every year.",
+    "where": "could free up as many as ten million GP appointments annually"
+   }
+  },
+  "dd3de52e-d51e-584d-8a56-86d0deb533d1": {
+   "18": {
+    "why": "Paragraph B presents pharmacies as an existing, underused community resource that health systems have chosen to use under pressure.",
+    "where": "leveraging the expertise and accessibility of the pharmacy workforce has become an attractive strategy"
+   }
+  },
+  "0ff512a0-56d6-5311-8e74-c9227c2acef3": {
+   "19": {
+    "why": "The stated aim has two sides, quicker access for patients and fewer cases going to doctors' surgeries.",
+    "where": "to divert a significant volume of cases away from GP surgeries"
+   }
+  },
+  "521e8c37-c414-5fc7-884e-8d0e2a09db5a": {
+   "20": {
+    "why": "Paragraph E names public trust as a key obstacle. Nothing says pharmacists refuse training, and longer opening hours are an advantage.",
+    "where": "public perception and building the necessary trust"
+   }
+  },
+  "b6f52454-73b1-5f19-b5ef-c5819bdde003": {
+   "21": {
+    "why": "Shared records let pharmacists decide with fuller information, keeping them connected to the wider system rather than working apart from doctors.",
+    "where": "allows pharmacists to make more informed clinical decisions"
+   }
+  },
+  "18b31f4c-691a-5d92-9dcc-546c9308558c": {
+   "22": {
+    "why": "Paragraph B blames part of the pressure on having too few family doctors, who are called GPs.",
+    "where": "coupled with a persistent shortage of general practitioners (GPs)"
+   },
+   "23": {
+    "why": "Paragraph C lists health checks for high readings, including the force of blood in the vessels and cholesterol.",
+    "where": "Health screenings for indicators like high blood pressure, cholesterol levels"
+   },
+   "24": {
+    "why": "The logistical problem is that older shops have no private space to assess patients; the two words follow \"private\".",
+    "where": "lack the dedicated, private consultation rooms necessary for confidential patient assessments"
+   },
+   "25": {
+    "why": "The money problem is finding lasting ways to pay for clinical work; the gap needs the two words after \"Sustainable\".",
+    "where": "Sustainable funding models that adequately remunerate pharmacies"
+   },
+   "26": {
+    "why": "Technology connects pharmacies by letting them see shared electronic files about patients, including allergies and current medicines.",
+    "where": "Secure access to shared electronic patient records"
+   }
+  },
+  "c952848c-6bf1-57d8-a781-cd970e4dfb28": {
+   "33": {
+    "why": "The writer says those who quietly fall behind suffer, such as first-generation students, not the well-prepared, who thrive.",
+    "where": "Students from backgrounds with less 'cultural capital'"
+   },
+   "34": {
+    "why": "The writer criticises the customer idea as unsuitable for education, but never says how many universities actually use it.",
+    "where": "Underpinning much of the argument for optional attendance is a market-based analogy"
+   },
+   "35": {
+    "why": "Recordings are welcomed as extra help, but the writer insists they should add to live teaching and not take its place.",
+    "where": "as an enhancement to, not a replacement for"
+   },
+   "36": {
+    "why": "The closing sentence asks for classes so rich that students see attending as a chance they cannot miss.",
+    "where": "make the in-person experience so intellectually compelling and enriching"
+   }
+  },
+  "4fc9fba2-c4d5-5d58-b516-0ece9fd115d3": {
+   "37": {
+    "why": "From the third paragraph on, the writer argues that treating lectures as mere information delivery misses what education really does.",
+    "where": "built on a narrow conception of education as simple information transfer"
+   }
+  },
+  "e155847c-59b9-548c-b39e-92528400e487": {
+   "38": {
+    "why": "The writer warns of two groups of students: confident self-starters who succeed and others, often less advantaged, who fall behind.",
+    "where": "A system that relies solely on individual motivation risks creating a two-tier experience"
+   }
+  },
+  "72c66a7a-268a-5bd1-9476-c9eedc953238": {
+   "39": {
+    "why": "The writer says education changes a person through participation and collaboration, which a buyer and seller picture leaves out.",
+    "where": "not a transactional service but a transformative process"
+   }
+  },
+  "24cee26a-dbaf-5351-8863-7068a7ce5df7": {
+   "40": {
+    "why": "The paragraph wants attendance kept but reimagined, with the live experience made far better; stricter enforcement is never proposed.",
+    "where": "The goal must be to make the in-person experience so intellectually compelling"
+   }
+  },
+  "9acc6db0-bfe8-50d1-836c-4cad92954c54": {
+   "6": {
+    "why": "Two materials are compared, and the passage calls the one harvested from wetlands the longer lasting of the pair.",
+    "where": "is the more durable of the two"
+   },
+   "7": {
+    "why": "Old rotten layers are taken off, but a lower one often stays on the roof to help keep the house warm.",
+    "where": "a base layer is often retained for insulation"
+   },
+   "8": {
+    "why": "The top of the roof is the most exposed to weather, so it wears out sooner and is replaced more often.",
+    "where": "it is the part most exposed to the weather"
+   },
+   "9": {
+    "why": "Thatchers learn by working beside others, in a training period that usually lasts four to five years.",
+    "where": "a hands-on apprenticeship that typically lasts for four to five years"
+   }
+  },
+  "564340c1-6033-5ce6-8fde-5cd402aa7792": {
+   "10": {
+    "why": "The passage gives the finished covering a usual lowest depth, after the leggett has packed it tightly.",
+    "where": "typically at least 30 centimetres thick"
+   },
+   "11": {
+    "why": "When the capping along the top is replaced, thatchers often choose a plant that bends more easily than the main thatch.",
+    "where": "made from a more flexible material like sedge grass"
+   },
+   "12": {
+    "why": "The passage lists what apprentices learn. Between choosing materials and applying the thatch comes the geometry of roofs of different forms.",
+    "where": "understand the geometry of different roof shapes"
+   },
+   "13": {
+    "why": "After cost and supplies, the writer mentions another common concern, the danger of the roof catching alight.",
+    "where": "Another common concern is the risk of fire."
+   }
+  }
+ }
+}

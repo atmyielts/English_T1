@@ -1,0 +1,381 @@
+{
+ "mock": "14",
+ "units": {
+  "670822ab-5906-5653-b856-43fa58bafd64": {
+   "1": {
+    "why": "He gives the surname and spells it F-A-W-C-E-T-T, and the assistant repeats the same letters back to him.",
+    "where": "It's Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "The address is given as flat 3, number 14, on this road in Cambridge; the assistant confirms she has found it.",
+    "where": "It's flat 3, number 14 Milton Road."
+   },
+   "3": {
+    "why": "He first ends the postcode with TW, then corrects himself because he has only just moved. It ends TQ.",
+    "where": "Actually, sorry, I've just moved and I'm still getting used to it."
+   },
+   "4": {
+    "why": "Superfast was what he first looked at. After reading the details, he decides the other package is enough for him.",
+    "where": "the Standard package seems perfectly fine for my needs"
+   },
+   "5": {
+    "why": "24 months is too long for him and 12 is another option. He asks for something between and takes 18.",
+    "where": "we do actually offer an 18-month contract"
+   },
+   "6": {
+    "why": "The 12th of May is the day the router leaves the warehouse. It should reach his flat two days later.",
+    "where": "so it should arrive at your flat on the 14th of May"
+   },
+   "7": {
+    "why": "She first says up to 5 pm, then checks and corrects it: afternoon slots are shorter that day, ending at 4.",
+    "where": "so it will be between 1 pm and 4 pm"
+   },
+   "8": {
+    "why": "£28 is the price for the 18-month contract he chose. £32 would apply to a 12-month one.",
+    "where": "it comes to £28 a month"
+   },
+   "9": {
+    "why": "A credit card is only allowed for the setup fee today. Monthly payments must go out by direct debit.",
+    "where": "require all monthly payments to be made by direct debit"
+   },
+   "10": {
+    "why": "If the helpline cannot solve a problem from a distance, the package gives a visit from an engineer at no cost.",
+    "where": "your package includes a free engineer visit"
+   }
+  },
+  "3d4b49da-38d4-5cf4-b934-5b27733b7a8e": {
+   "11": {
+    "why": "Breeding is what some other parks focus on. This centre's first aim is to heal injured animals and release them.",
+    "where": "our primary mission here is rehabilitating injured animals"
+   }
+  },
+  "9727ea5b-59bd-5638-bcb4-e7a616759566": {
+   "12": {
+    "why": "Unlike some zoos, visitors cannot give food themselves, and the schedule is on the noticeboard, so it is not secret.",
+    "where": "only trained staff handle the food"
+   }
+  },
+  "4fe34f94-d5c8-5aed-8d4d-8bdbfec1df5a": {
+   "13": {
+    "why": "Sponsors do not pick names or need to visit monthly. The only requirement is a yearly payment for medical care.",
+    "where": "All the adoption procedure requires is that you pay an annual fee"
+   }
+  },
+  "a9e9a5b6-1c1d-525e-8699-b297b348f9ed": {
+   "14": {
+    "why": "Quiet and no flash are mentioned as lesser points. After last night's storm, the most important rule is about where you walk.",
+    "where": "the most important rule today is that you must stay on the marked paths"
+   }
+  },
+  "285966ed-a093-5579-a6a9-ce9d4bf367fe": {
+   "15": {
+    "why": "The most common job for new volunteers, done each morning before opening, is cleaning these: the places where animals are kept.",
+    "where": "The most common task for new volunteers is cleaning the cages."
+   },
+   "16": {
+    "why": "While cleaning, volunteers must look out for anything broken in the enclosures, since even a small hole is dangerous.",
+    "where": "you must check for any damage to the enclosures"
+   },
+   "17": {
+    "why": "The afternoon job is in the kitchen, getting meals ready to meet the special nutritional needs of recovering animals.",
+    "where": "Another vital role is preparing diets in our kitchen."
+   },
+   "18": {
+    "why": "Nobody may help with food before being trained, and that training is a short weekend course on nutrition and hygiene.",
+    "where": "it requires completing a short course"
+   },
+   "19": {
+    "why": "This unscheduled role means being on call and going out when someone reports an injured animal: the rescue work.",
+    "where": "assisting with our rescue operations"
+   },
+   "20": {
+    "why": "Veterinary experience is not needed, but volunteers must drive emergency vehicles, so they need a valid licence.",
+    "where": "you absolutely need a valid license"
+   }
+  },
+  "429b16a2-0eb6-5123-9264-3018c54710c3": {
+   "21": {
+    "why": "Youth employment and small businesses are rejected. Because lectures have just covered it, they choose to link minimum wages with inflation.",
+    "where": "Why don't we focus on the relationship with inflation?"
+   }
+  },
+  "894a484d-cd8c-53bf-b493-0aee60ec0b5c": {
+   "22": {
+    "why": "The assignment does not ask for old data. Liam wants it as a starting point that makes today's figures easier to understand.",
+    "where": "it provides a baseline for current trends"
+   }
+  },
+  "68852039-3865-5c29-93e1-593be8060040": {
+   "23": {
+    "why": "Dr. Aris says theory and old statistics are not enough for top marks and strongly advises adding up-to-date examples from real countries.",
+    "where": "I strongly advise you to include some recent case studies."
+   }
+  },
+  "c5074624-816e-5bef-83d9-71cd4d6ecb62": {
+   "24": {
+    "why": "The UK is called too complex and the United States is only suggested. They settle on Germany for its clear data.",
+    "where": "Fair enough, Germany it is."
+   }
+  },
+  "e9669a68-979e-56aa-b12a-2e309674f28f": {
+   "25": {
+    "why": "Time order sounds dull and regions do not fit a whole-country study, so they will test economic theories against Germany.",
+    "where": "Let's structure it by comparing different economic theories"
+   }
+  },
+  "3f4c5adc-a784-5a83-bcb7-75785cfd0f52": {
+   "26": {
+    "why": "Liam offers to find the data, but Emma is already logged into the university archive, so she takes the job.",
+    "where": "It'll be much quicker if I handle it."
+   },
+   "27": {
+    "why": "Each of them needs to understand the main arguments in order to present them, so they will write the summaries together.",
+    "where": "we should probably tackle the summaries together"
+   },
+   "28": {
+    "why": "Emma offers to make the slides, but Liam insists, since she has the data work and he has watched tutorials.",
+    "where": "I've been watching some tutorials, so I'll design the slides."
+   },
+   "29": {
+    "why": "Liam offers, but the handout needs the reference list that Emma is putting together, so she says she will write it.",
+    "where": "Let me draft the handout."
+   },
+   "30": {
+    "why": "Timing only their own halves would miss the changeovers, so they agree to rehearse the whole talk together.",
+    "where": "We really need to run through the whole thing together"
+   }
+  },
+  "ece3a79e-bf9c-5fed-8c2f-1cbd3efef3a4": {
+   "31": {
+    "why": "War victories are what many people assume. The lecturer says theatre actually came from country festivals that celebrated this season's crops.",
+    "where": "they originated from rural festivals celebrating the harvest"
+   },
+   "32": {
+    "why": "Theatre was not just a free-time choice like cinema; Athenians saw going as a duty of a citizen.",
+    "where": "it was viewed as an essential civic duty"
+   },
+   "33": {
+    "why": "Seeing clearly was useful, but the great success of the design was sound: people in the top rows could hear.",
+    "where": "the real engineering triumph was the acoustics"
+   },
+   "34": {
+    "why": "Masks made faces bigger, but the lecturer says their main job was to show strong feeling to the whole crowd.",
+    "where": "their primary function was to allow performers to project intense emotion"
+   },
+   "35": {
+    "why": "The Chorus was not just musical entertainment; it explained earlier events and filled gaps, which is background context.",
+    "where": "their actual purpose was to supply background context"
+   },
+   "36": {
+    "why": "The mechane was a crane behind the stage, used to lower actors who were playing gods, usually near the end.",
+    "where": "to dramatically lower actors playing gods down onto the stage"
+   },
+   "37": {
+    "why": "Greeks respected serious tragedy, whereas Roman writers generally preferred funny plays with physical humour and mistaken identities.",
+    "where": "Roman writers generally preferred to focus on comedy"
+   },
+   "38": {
+    "why": "Renaissance playwrights imitated the classical form, and dividing a play into five acts became the standard pattern.",
+    "where": "One major adoption was the formal structure."
+   },
+   "39": {
+    "why": "Shakespeare borrowed the idea that a hero falls because of one serious weakness in character, not just bad luck.",
+    "where": "he heavily borrowed the Greek concept of the tragic flaw"
+   },
+   "40": {
+    "why": "Modern plays seldom deal with kings or myths, but they still explore struggles inside families, as ancient ones did.",
+    "where": "modern drama continues to deeply explore family conflicts"
+   }
+  },
+  "a88a4d58-0eaf-5f1c-a72e-aaacb44651b9": {
+   "1": {
+    "why": "The passage says lavender likes soil that is not rich, so a poor soil suits it better than a rich one.",
+    "where": "lavender plants prefer relatively poor soils over rich ones"
+   },
+   "2": {
+    "why": "High yield belongs to Lavandin, but perfume makers favour True Lavender because its smell is sweeter and more complex.",
+    "where": "is considered superior for use in fine perfumery and aromatherapy"
+   },
+   "3": {
+    "why": "Young plants can be covered by weeds very quickly, so farmers have to control them without hurting the roots.",
+    "where": "young lavender can be easily overwhelmed by weeds"
+   },
+   "4": {
+    "why": "Machines are mentioned as an efficient way to cover large farms, but their effect on oil quality is never discussed.",
+    "where": "specialised mechanical harvesters are used to cover vast areas efficiently"
+   },
+   "5": {
+    "why": "Oil is lighter than water, so it does the opposite of sinking: it floats on top and is skimmed off.",
+    "where": "it naturally separates and floats on the surface"
+   }
+  },
+  "c60a7cf6-bdd0-5eb5-899b-7ad0fbe732f8": {
+   "6": {
+    "why": "Seeds usually give plants that differ from one another, which cuttings avoid. The passage calls this difference genetic variation.",
+    "where": "rather than from seed which typically results in genetic variation"
+   },
+   "7": {
+    "why": "Lavandin's sharper, medicine-like smell is explained by its oil holding a larger amount of camphor.",
+    "where": "its oil contains more camphor, giving it a sharper, medicinal aroma"
+   },
+   "8": {
+    "why": "Overwatering or poor drainage causes a fungal disease of the roots, described as the biggest threat: root rot.",
+    "where": "fungal condition: root rot"
+   },
+   "9": {
+    "why": "Large commercial farms, for example in Bulgaria, collect the crop with mechanical harvesters that cover big areas quickly.",
+    "where": "specialised mechanical harvesters are used to cover vast areas"
+   }
+  },
+  "16fbd740-15f9-5034-9ff6-882ec378d0a4": {
+   "10": {
+    "why": "The passage says the plant's oils naturally drive away most insects and also grazing animals, and it gives one example.",
+    "where": "a natural repellent to most insects and grazing animals like deer"
+   },
+   "11": {
+    "why": "Harvesting by hand on small farms is done with this curved cutting tool, which the passage names in the plural.",
+    "where": "harvesting is often done by hand with sickles"
+   },
+   "12": {
+    "why": "The cut flowers are loaded into a big container called a still before steam is forced through them.",
+    "where": "into a large container called a still"
+   },
+   "13": {
+    "why": "The passage says up to 150 kilograms of flowers may be needed for a single litre of fine oil.",
+    "where": "as much as 150 kilograms of lavender flowers"
+   }
+  },
+  "8dfe2a0b-2314-5f34-a9b7-d0e5bcb5f1ab": {
+   "14": {
+    "why": "Both kinds of difficulty appear here: choosing music that pleases all ages, and practical problems of timing and physical needs.",
+    "where": "is not without its challenges"
+   },
+   "15": {
+    "why": "Two models are compared here: university-based choirs with academic support, and community choirs living on fees, grants and volunteers.",
+    "where": "A contrasting model is the independent, community-led choir."
+   },
+   "16": {
+    "why": "Mental benefits and physical ones are explained together: learning harmonies exercises the brain and breathing helps the lungs.",
+    "where": "participation in an intergenerational choir can have tangible health benefits"
+   },
+   "17": {
+    "why": "The director needs more than music: this section says the job includes facilitating, diplomacy and sometimes social work.",
+    "where": "extends far beyond musical instruction"
+   }
+  },
+  "44ad6075-7e26-54eb-8035-a7e283668a17": {
+   "18": {
+    "why": "Stress reduction is the shared thread for all singers. Focus is given for the young and delayed ageing for seniors only.",
+    "where": "lower levels of stress hormones like cortisol"
+   }
+  },
+  "7731f5b5-c171-5eb7-b71c-9c057b7ae025": {
+   "19": {
+    "why": "Timing and physical needs are real problems, but the one called most significant is choosing which music to sing.",
+    "where": "the most significant hurdle is repertoire selection"
+   }
+  },
+  "e81af28e-a98b-5095-b7ca-3e8543409115": {
+   "20": {
+    "why": "A good director makes every voice feel valued; being a real social worker or favouring beginners is not required.",
+    "where": "where every voice, regardless of age or musical experience, feels valued"
+   }
+  },
+  "388d55db-3e8f-506d-aae4-135e5860567c": {
+   "21": {
+    "why": "Community choirs may lack university support but can choose their programme more freely. Stable young membership belongs to campus choirs.",
+    "where": "they can offer greater flexibility in their programming"
+   }
+  },
+  "444dba30-20dd-5455-bbff-54bdc9a59f59": {
+   "22": {
+    "why": "Retirement or family changes can leave older people cut off from others, which the passage calls social isolation.",
+    "where": "can lead to feelings of social isolation"
+   },
+   "23": {
+    "why": "Different ages like different music, so deciding what to sing, called repertoire selection, is a major difficulty.",
+    "where": "the most significant hurdle is repertoire selection"
+   },
+   "24": {
+    "why": "Beyond keeping time, the conductor needs a special combination of abilities, which the passage calls a unique skillset.",
+    "where": "This unique skillset involves more than just keeping time"
+   },
+   "25": {
+    "why": "The passage says the choir's influence reaches past its own members to the wider community around it.",
+    "where": "can extend beyond its members to the wider community"
+   },
+   "26": {
+    "why": "Singers often say the choir gives them a strong shared identity built on respect and enjoyment.",
+    "where": "provides them with a powerful shared identity"
+   }
+  },
+  "438f37eb-97c6-5af8-a21a-57acd689ccff": {
+   "27": {
+    "why": "Paragraph B reports supporters' reasons for more freedom: greater motivation, tailored courses and better decision-making skills.",
+    "where": "Proponents of this pedagogical shift argue"
+   },
+   "28": {
+    "why": "The worry here is that students given complete freedom may drop hard but necessary subjects such as physics.",
+    "where": "would opt out of challenging but essential subjects"
+   },
+   "29": {
+    "why": "Richer students get better advice than poorer ones, so this paragraph is about choice affecting social groups unequally.",
+    "where": "could paradoxically exacerbate existing social inequalities"
+   },
+   "30": {
+    "why": "The reason here lies in growing up: the part of the brain for long-term planning is not yet mature.",
+    "where": "The prefrontal cortex, the brain region responsible for long-term planning"
+   },
+   "31": {
+    "why": "A successful system is described: everyone studies required core subjects and then picks from elective pathways.",
+    "where": "A common feature of these successful systems is a 'core-plus-elective' model."
+   },
+   "32": {
+    "why": "The paragraph insists that choice only works with well-resourced counsellors who help students understand what their decisions mean.",
+    "where": "supported by a robust and well-resourced guidance counselling infrastructure"
+   }
+  },
+  "fd98cf4c-d177-5e23-a6ec-d00b58174abb": {
+   "33": {
+    "why": "The writer says the opposite: with little life experience, teenagers do not always know which skills they will need.",
+    "where": "are not always the best judges of which competencies"
+   },
+   "34": {
+    "why": "The writer warns that free choice may make existing social inequalities worse, since wealthier families give better guidance.",
+    "where": "could paradoxically exacerbate existing social inequalities"
+   },
+   "35": {
+    "why": "Graphic design appears only as an example of a passing interest; nothing is said about offering more vocational subjects.",
+    "where": "A passion for graphic design one year might be replaced"
+   },
+   "36": {
+    "why": "Without intensive help from counsellors and teachers, the writer says, offering subject choice means nothing.",
+    "where": "Without this intensive support, offering choice is an empty gesture."
+   }
+  },
+  "f6115524-9b12-5370-83c0-314b13bf2e8a": {
+   "37": {
+    "why": "The fourth paragraph says advice is unevenly shared, so a policy meant to help everyone could widen social gaps.",
+    "where": "a policy ostensibly designed to empower all students could paradoxically exacerbate"
+   }
+  },
+  "ec87d0f9-67fd-5704-8bef-d7a90292e342": {
+   "38": {
+    "why": "The worry is that interests change quickly, so subjects dropped early may be needed for a later ambition.",
+    "where": "To base a student's entire upper-secondary curriculum on preferences that may be transient"
+   }
+  },
+  "99e9976c-b0a3-5060-b3ae-d02a89a50d0d": {
+   "39": {
+    "why": "'Core-plus-elective' means some subjects are compulsory and others chosen; arts and technology are only examples of pathways.",
+    "where": "balances the need for a common foundation with the desire for individualisation"
+   }
+  },
+  "34bcc991-dfc2-5cd1-9423-eff5082f04a6": {
+   "40": {
+    "why": "The writer is neither for total freedom nor against choice, and ends by calling for a carefully structured form of it.",
+    "where": "This requires a system of structured choice, not a curriculum free-for-all."
+   }
+  }
+ }
+}

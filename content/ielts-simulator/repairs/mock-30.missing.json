@@ -1,0 +1,44 @@
+{
+ "mock": "30",
+ "options": {
+  "d8adbc1d-0ce3-5a84-bcdc-4a3e116789b3": [
+   "Why students change their major during their degree",
+   "A response to fears of shallow learning",
+   "Preparing graduates for an uncertain job market",
+   "Education for life and citizenship, not only work",
+   "How narrow study can restrict new ideas",
+   "The benefits of concentrating on one subject",
+   "Universities that have successfully combined several subjects",
+   "Why reform is difficult for universities to achieve"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "d8adbc1d-0ce3-5a84-bcdc-4a3e116789b3": {
+   "27": {
+    "why": "The paragraph explains why studying one field deeply is valuable. It takes years to become an expert, and this also keeps each subject alive.",
+    "where": "Mastery in any field requires sustained, focused effort over a significant period."
+   },
+   "28": {
+    "why": "Students who know only one field may be less creative. Bioinformatics is an example of a new field made from several subjects, not of a university that combined them.",
+    "where": "a kind of tunnel vision that can limit both creativity and critical perspective"
+   },
+   "29": {
+    "why": "Graduates now change jobs often, and technology is changing industries. A wider education prepares them better. The paragraph is about changing careers, not changing a university major.",
+    "where": "is therefore arguably a more pragmatic preparation for the volatile careers of the future"
+   },
+   "30": {
+    "why": "Some people fear that broad courses teach only a little of everything. The writer answers that students can keep deep knowledge and add wider understanding.",
+    "where": "The aim is not to replace specialists with generalists but to cultivate 'T-shaped' individuals"
+   },
+   "31": {
+    "why": "The paragraph lists what stands in the way of a new curriculum: separate departments, budgets, and rewards for narrow experts.",
+    "where": "implementing a genuinely integrated, interdisciplinary curriculum presents formidable logistical and philosophical hurdles"
+   },
+   "32": {
+    "why": "The writer says a university should form curious and active citizens as well as skilled workers. So its purpose is wider than employment.",
+    "where": "should do more than train highly specialised technicians for the workforce; it should cultivate intellectually agile and engaged citizens"
+   }
+  }
+ }
+}

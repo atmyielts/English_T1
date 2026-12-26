@@ -1,0 +1,349 @@
+{
+ "mock": "25",
+ "units": {
+  "9d18f779-fdff-559a-bbd8-3b2e94e15d69": {
+   "1": {
+    "why": "The man spells his surname letter by letter, C-A-W-L-E-Y, and the receptionist repeats it back. Thomas is only his first name.",
+    "where": "It's Cawley. That's C-A-W-L-E-Y."
+   },
+   "2": {
+    "why": "He says the unit is really for his furniture. Books and winter clothes are tempting, but those are staying in his garage.",
+    "where": "The unit is really for my furniture"
+   },
+   "3": {
+    "why": "The small unit is mainly for boxes and he thinks the large one is too big, so he settles on the one in between.",
+    "where": "a medium unit should be exactly what I need"
+   },
+   "4": {
+    "why": "Because he works late on weekdays, he needs to come on Saturdays and Sundays. Weekday access is what other customers choose.",
+    "where": "I'll definitely need to come by on weekends"
+   },
+   "5": {
+    "why": "Three prices are mentioned: 75 is for small units and 95 is the usual medium rate, but the current promotion lowers it.",
+    "where": "a special promotion making it 85 dollars a month"
+   },
+   "6": {
+    "why": "Basic cover is already included, but he agrees when the receptionist recommends upgrading for his valuable items.",
+    "where": "upgrading to the premium insurance plan"
+   },
+   "7": {
+    "why": "Cameras cover the whole building, so they are not personal. Each unit has its own device, controlled with a PIN code.",
+    "where": "every individual unit is fitted with its own alarm"
+   },
+   "8": {
+    "why": "He first hoped for the 15th of April, but the decorators are a week late, so the move is pushed back.",
+    "where": "it will have to be the 22nd of April now"
+   },
+   "9": {
+    "why": "He considered hiring a truck, then rejected the idea because his brother already has a smaller vehicle they can use.",
+    "where": "my brother has a van"
+   },
+   "10": {
+    "why": "He meant to search online, which is the trap, but he actually heard the company's advert while driving to work.",
+    "where": "I heard your advert on the radio"
+   }
+  },
+  "368540a9-dd0d-547e-a3b1-3618d9295184": {
+   "11": {
+    "why": "Guests do not need photo ID. When they arrive at the front desk, they only have to write their names in this book.",
+    "where": "They must sign the register at the front desk"
+   },
+   "12": {
+    "why": "Booking through the receptionist is the old system that caused delays. Now people choose a time and room on their phones.",
+    "where": "all bookings are managed via the app"
+   },
+   "13": {
+    "why": "Letters used to go to individual desks, but they got mixed up, so each company now has its own locked box.",
+    "where": "we place all post into the lockers in the mail area"
+   },
+   "14": {
+    "why": "The username stays the same, the speaker says. The thing that changes on the first of each month is the password.",
+    "where": "you will be issued a new password"
+   },
+   "15": {
+    "why": "Cleaners will not move papers, so tenants have to clear the place where they work before leaving each day.",
+    "where": "you leave your desks completely clear"
+   }
+  },
+  "c2ebb1a6-e003-56ab-97ba-e1bf92b508b9": {
+   "16": {
+    "why": "Two doors are behind the reception desk. The mailroom is the left-hand one; the right-hand door only holds cleaning supplies.",
+    "where": "you want the one on the left"
+   },
+   "17": {
+    "why": "Turn right at reception and walk down the corridor. IT Support is behind the second door on the right, not the first.",
+    "where": "not the first door, but the second door on your right"
+   },
+   "18": {
+    "why": "Go left from reception and continue to the very end of that corridor. The room's door faces you, past the small office.",
+    "where": "keep going right to the very end of the corridor"
+   },
+   "19": {
+    "why": "Take the right-hand corridor from reception. The kitchen is the first door on the right, before you reach IT Support.",
+    "where": "it's the very first door on your right"
+   },
+   "20": {
+    "why": "Bikes must stay outside the main building. Leave by the back exit and cross the courtyard to the small separate building.",
+    "where": "a small, separate building directly in front of you"
+   }
+  },
+  "31b22b5b-24f6-574c-9b9c-931173f2d156": {
+   "21": {
+    "why": "She expected the research to be about saving money, so its focus on wellbeing surprised her. The contradictory productivity data was Mark's point.",
+    "where": "what actually surprised me was the overwhelming focus on employee wellbeing"
+   }
+  },
+  "e977ad90-d271-51fb-8077-ef44961db1a5": {
+   "22": {
+    "why": "Mark says managers usually reply, so access is not the problem. He worries they would only repeat the company's official message.",
+    "where": "they might not provide completely honest answers"
+   }
+  },
+  "ad7915b3-0142-511c-af9f-71adfdbcbf95": {
+   "23": {
+    "why": "The online survey is rejected because few people answer such surveys. They agree to watch how people actually use the spaces.",
+    "where": "I think direct observation of the workspaces"
+   }
+  },
+  "4a38a50d-1f1a-56ea-98da-33a6e176dfe2": {
+   "24": {
+    "why": "Dr. Aris says they need not narrow the company types, which rules out that option, but they must set up categories.",
+    "where": "you do need to define clear categories for comparison"
+   }
+  },
+  "8632bdc2-2b55-5544-9997-4caf71ddc6ad": {
+   "25": {
+    "why": "Quiet focus areas are suggested first, but they change to the shared team areas, which take up most space.",
+    "where": "Let's go with collaborative zones to begin with."
+   }
+  },
+  "3c877376-d570-58c3-bc81-5b65affd879d": {
+   "26": {
+    "why": "Mark first expects more communication between departments, but the latest research shows people claim the same desk and defend it.",
+    "where": "It really leads to territorial behavior."
+   },
+   "27": {
+    "why": "Critics mention isolation, but people only stay an hour or so. Both accept that the main benefit is better focus.",
+    "where": "improve deep concentration for complex tasks"
+   },
+   "28": {
+    "why": "Lower stress is mentioned first, but the literature stresses that cafes get different teams talking, the biggest measurable effect.",
+    "where": "That increase in cross-departmental communication is the biggest measurable impact."
+   },
+   "29": {
+    "why": "The concentration claim has weak evidence, Mark says. What is proven is that people move more during the day.",
+    "where": "they encourage physical movement throughout the day"
+   },
+   "30": {
+    "why": "Plants and light may impress visitors, but the question asks about employees, and studies show greenery calms them.",
+    "where": "it significantly reduces stress levels"
+   }
+  },
+  "ca983722-fedf-50df-b7b4-86ed475cc2ef": {
+   "31": {
+    "why": "Many assume the aim was saving money, but the lecturer says architects wanted removing walls to help people work together.",
+    "where": "removing physical walls would naturally foster teamwork"
+   },
+   "32": {
+    "why": "You might expect noise to be the main complaint, but surveys show workers mostly minded being watched with no private space.",
+    "where": "the most common grievance was the complete absence of privacy"
+   },
+   "33": {
+    "why": "Open walls were expected to increase talk, yet people relied on email and headphones, so face-to-face contact fell sharply.",
+    "where": "in-person interaction actually declined by over seventy percent"
+   },
+   "34": {
+    "why": "Freelancers are named, together with people in business on their own, as the first to use shared workspaces.",
+    "where": "sole traders, as well as freelancers, were the first to embrace them"
+   },
+   "35": {
+    "why": "Tapping into startup creativity is the tempting idea, but the data shows big firms mainly want to grow or shrink quickly.",
+    "where": "What these big firms are really after is the flexibility"
+   },
+   "36": {
+    "why": "Memberships may cost more per desk, but large companies pay only for space they use, so this building cost falls.",
+    "where": "it allows them to drastically cut down on rent"
+   },
+   "37": {
+    "why": "Cafes and open desks support networking, while a separate area with no calls or talking is provided for focused work.",
+    "where": "you'll almost always find a specific quiet zone"
+   },
+   "38": {
+    "why": "Members are not competing for promotions, so office politics fade, and they often feel they belong to a supportive group.",
+    "where": "experiencing a profound feeling of community"
+   },
+   "39": {
+    "why": "The relaxed surroundings and all-day access make it hard to know where professional duties stop and free time starts.",
+    "where": "separate professional obligations from leisure"
+   },
+   "40": {
+    "why": "Neither five days at headquarters nor permanent remote work is expected. A mix of home, coworking and office is becoming normal.",
+    "where": "what we call a hybrid system is becoming the standard"
+   }
+  },
+  "1a16494d-4dd0-5504-bbe0-3f429de7f714": {
+   "1": {
+    "why": "Indoor farming is said to give a steady supply in every season, which matches the idea of mushrooms all year.",
+    "where": "This method ensures a consistent, year-round supply"
+   },
+   "2": {
+    "why": "Heating the material is done to kill moulds, bacteria and other fungi. Nothing says it adds food for the mushrooms.",
+    "where": "to eliminate any competing moulds, bacteria, or other fungi"
+   },
+   "3": {
+    "why": "The passage asks for complete darkness and about 24 degrees during this stage, so the mycelium needs it dark and warm.",
+    "where": "complete darkness and a stable temperature, usually around 24°C"
+   },
+   "4": {
+    "why": "Both button and shiitake mushrooms are described, but only their growing materials are compared. No sales figures are given.",
+    "where": "Different mushroom species require distinct cultivation techniques"
+   },
+   "5": {
+    "why": "Because mushrooms bruise easily, most are collected by people, not machines, so the statement says the opposite.",
+    "where": "most commercial mushrooms are carefully picked by hand"
+   }
+  },
+  "2ee0a3c7-1b8a-514a-8f23-579684a2b60d": {
+   "6": {
+    "why": "Heating kills anything that would compete with the mushroom, and the passage lists moulds, bacteria and other fungi.",
+    "where": "to eliminate any competing moulds, bacteria, or other fungi"
+   },
+   "7": {
+    "why": "During this stage the passage asks for a fully dark place as well as steady warmth and damp air.",
+    "where": "Ideal conditions for this stage are complete darkness"
+   },
+   "8": {
+    "why": "Fresh air is needed because too much of this gas can stop mushrooms developing as they should.",
+    "where": "high concentrations of carbon dioxide can prevent mushrooms from developing properly"
+   },
+   "9": {
+    "why": "The passage names the repeated growth cycles directly, and says one batch of material can give several harvests.",
+    "where": "Mushrooms grow in cycles called 'flushes'"
+   }
+  },
+  "a10dfffc-b35c-5839-b09e-3683d93cb799": {
+   "10": {
+    "why": "The passage gives a usual figure for the stage when mycelium spreads: about twenty-four degrees Celsius.",
+    "where": "a stable temperature, usually around 24°C"
+   },
+   "11": {
+    "why": "Growers change the light, temperature and air to start this stage, and the passage puts its name in quotation marks.",
+    "where": "a process called 'pinning', where tiny mushroom heads begin to form"
+   },
+   "12": {
+    "why": "Before sawdust blocks were used, this wood-decaying mushroom was grown on pieces of hard wood, taking over a year.",
+    "where": "Traditionally, it was grown on hardwood logs"
+   },
+   "13": {
+    "why": "Instead of logs, growers now use sterilised sawdust and mix in this extra food for the fungus.",
+    "where": "blocks of sterilised sawdust supplemented with grains"
+   }
+  },
+  "7fd48d10-ae8f-5330-94ea-05ff1bc56242": {
+   "14": {
+    "why": "Paragraph B compares formal advertising with personal invitations and says which brings more volunteers who stay for a long time.",
+    "where": "these formal methods often yield fewer long-term volunteers"
+   },
+   "15": {
+    "why": "Paragraph C contrasts people who love the sport or community with students who want experience and a stronger CV.",
+    "where": "Understanding a volunteer's motivation is key"
+   },
+   "16": {
+    "why": "Paragraph D lists duties beyond coaching, such as administration, planning and travel, and links this time demand to burnout.",
+    "where": "Administrative tasks, planning, and travel all consume additional hours."
+   },
+   "17": {
+    "why": "Paragraph G describes software for team selection, parent messages and fixtures, which cuts the paperwork coaches must do.",
+    "where": "software for managing team selections, communicating with parents"
+   }
+  },
+  "b6382c48-b309-5780-bc30-917c0f88bfee": {
+   "18": {
+    "why": "Personal invitations are said to build stronger commitment than formal methods. No single method, social media included, is ranked best.",
+    "where": "compared to personal invitations"
+   }
+  },
+  "e9c64fef-9051-5f20-aee7-79b93cbb5689": {
+   "19": {
+    "why": "The example is a club offering friendship to someone who wants career experience, so the reward offered does not fit.",
+    "where": "a club offers social belonging to a volunteer"
+   }
+  },
+  "d95fecb6-68a2-5e5f-81f3-133d190bb862": {
+   "20": {
+    "why": "Feeling unsupported is named as a major factor in coaches leaving. Arguments among staff and travel costs are not mentioned.",
+    "where": "Another major factor is a perceived lack of support"
+   }
+  },
+  "33327e4c-ee2f-52d7-9415-325b4f81c1d6": {
+   "21": {
+    "why": "The best programmes are flexible and modular, with a choice of topics. Compulsory, demanding training can actually put people off.",
+    "where": "select topics most relevant to their needs"
+   }
+  },
+  "9f54166c-25e7-55f3-9d35-9d394c4a600a": {
+   "22": {
+    "why": "Burnout comes mainly from how many hours the role takes, including planning and travel outside matches and training.",
+    "where": "driven primarily by the sheer time commitment involved"
+   },
+   "23": {
+    "why": "The paragraph says coaches may feel undervalued when the club gives them too little help, communication or equipment.",
+    "where": "Another major factor is a perceived lack of support"
+   },
+   "24": {
+    "why": "Sincere thanks from players, parents and leaders is described as having more effect than official prizes or clothing.",
+    "where": "Simple, sincere expressions of gratitude"
+   },
+   "25": {
+    "why": "Events for coaches help create friendly surroundings and team spirit, which support people and keep them from leaving.",
+    "where": "Fostering a strong social environment through events for coaches"
+   },
+   "26": {
+    "why": "The passage says a support network keeps coaches better than rewards such as a certificate or free clothing.",
+    "where": "than a certificate or a free jacket"
+   }
+  },
+  "d399821c-a9da-5a48-b848-489364e5be7f": {
+   "33": {
+    "why": "The writer says arguing about quantity has hidden a much more important question about what homework is for.",
+    "where": "This focus on volume has unfortunately obscured"
+   },
+   "34": {
+    "why": "The writer accepts these skills are clearly valuable; the complaint is only that typical homework fails to develop them.",
+    "where": "skills of self-discipline and independent inquiry are undeniably valuable"
+   },
+   "35": {
+    "why": "The writer discusses why changing to quality-based homework would be difficult, but never mentions what other countries have done.",
+    "where": "shifting an entire educational paradigm"
+   },
+   "36": {
+    "why": "The writer wants authorities to give schools and individual teachers the professional freedom to decide for their own students.",
+    "where": "empower schools and individual teachers with the professional autonomy"
+   }
+  },
+  "895a4f77-6593-555c-bf92-a8c531117094": {
+   "37": {
+    "why": "Both sides argue about how much homework there is, which the writer calls a flawed starting point compared with its purpose.",
+    "where": "the central issue is the quantity of homework"
+   }
+  },
+  "40fdefa9-72c7-5ffd-ba62-7b87fb71dd6f": {
+   "38": {
+    "why": "The paragraph calls free play a biological necessity and weighs worksheet gains against the cost of losing it.",
+    "where": "demonstrable developmental cost of lost playtime"
+   }
+  },
+  "4a201be7-78b9-5e1c-b04d-2645659b042e": {
+   "39": {
+    "why": "Cooking applies measurement and fractions to real life, and a freely chosen book builds interest. Ease of marking is not the aim.",
+    "where": "applying concepts of measurement and fractions in a real-world context"
+   }
+  },
+  "a5f3030a-1732-591e-92f0-8a90d5caceff": {
+   "40": {
+    "why": "Instead of top-down rules or a total ban, the writer asks for teachers and schools to adapt homework to pupils.",
+    "where": "professional autonomy to make decisions appropriate for their students"
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "mock": "34",
+ "options": {
+  "313d26a9-5fdb-58e9-91a9-133cdcaa9034": [
+   "Charities must pay to get rid of goods they cannot sell",
+   "Volunteers are unwilling to handle dirty or broken items",
+   "Donors complain when their gifts are thrown away",
+   "Stock rooms are too small for the number of donations"
+  ],
+  "c6438ed1-d473-53d3-aefe-723f90a0e57f": [
+   "lets shops price and sell their stock quickly",
+   "earns more money from donations of high quality",
+   "makes prices the same in every charity shop",
+   "gives experienced staff more control over prices"
+  ],
+  "f35cec81-76d5-5657-afa7-be76bef738c1": [
+   "They keep them in the local shop to attract customers",
+   "They offer them to a wider public on the internet",
+   "They sell them to antique dealers at a fixed price",
+   "They lower their prices to make sure of a quick sale"
+  ],
+  "f976116a-e9d8-577e-a46a-0097e7835818": [
+   "It is returned to the person who donated it",
+   "It is sent abroad and bought by traders there",
+   "It is given free of charge to people in need",
+   "It is moved to a shop for designer labels"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "313d26a9-5fdb-58e9-91a9-133cdcaa9034": {
+   "18": {
+    "why": "Broken or dirty items must be removed, and the charity pays for this. The stock room is described as very important, but the passage does not say that it is too small.",
+    "where": "a direct cost to charities, which have to pay for its commercial disposal"
+   }
+  },
+  "c6438ed1-d473-53d3-aefe-723f90a0e57f": {
+   "19": {
+    "why": "Fixed prices are fast to use, so goods move quickly through the shop. Earning more from better donations is the advantage of the other method, where each item is priced separately.",
+    "where": "This approach is fast and requires minimal training, enabling a quick turnover of stock."
+   }
+  },
+  "f35cec81-76d5-5657-afa7-be76bef738c1": {
+   "20": {
+    "why": "Special items are often taken out of the shop and sold online, where more collectors can see them. Lower prices are used for goods that do not sell, not for valuable ones.",
+    "where": "are frequently diverted from the shop floor and listed on online auction sites"
+   }
+  },
+  "f976116a-e9d8-577e-a46a-0097e7835818": {
+   "21": {
+    "why": "Some charities pack unsold clothes and sell them in other countries. The clothes are sold, not given away, so the third option is wrong.",
+    "where": "some charities bundle unsold clothing and other goods for export, where they are sold to merchants in overseas markets"
+   }
+  }
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "mock": "36",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Cooking School. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to find out about your evening cooking classes and possibly register."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I can certainly help with that. Could I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Oliver. Oliver has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Cooking School. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to find out about your evening cooking classes and possibly register."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I can certainly help with that. Could I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Oliver. And what is your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Hawley. That's H-A-W-L-E-Y."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "H-A-W-L-E-Y. Great. And could I get a contact number for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, my mobile is 07945 882 311. Actually, sorry, I recently changed it. It's 07945 882 312."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, 07945 882 312. Have you cooked much before?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I usually just make basic meals at home. I was looking at the intermediate class on your website, but I think the beginners level would be much better for me to start with."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That sounds like a sensible choice. The beginners course runs on Tuesday evenings."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Perfect. When does the next one begin?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We usually start new blocks on the 2nd of April. But because of the holiday, the next one actually kicks off on the 9th of April."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The 9th of April works perfectly for me. Put me down for that."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent. Now, I should give you a few more details about how the classes run."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, please. I was wondering about the class size. I don't want to be in a massive group."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We keep them quite small so the tutor can help everyone. We limit the beginners class to a maximum of 8 students."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's a great size. And how much does the course cost?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "It's usually forty pounds per session, but with our current special rate, it's just 35 pounds per class."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, 35 pounds a class is very reasonable. Do I need to buy anything extra?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "No, the fee covers all your ingredients. You don't need to go shopping beforehand. We also provide aprons and equipment."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's very convenient. And what happens to the food we cook? Do we eat it there?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "You can, but most people prefer to take it home. Just remember to bring your own containers, as we don't supply boxes."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Right, I'll make a note to pack some containers. Where exactly are the classes held?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "They are located inside the community centre on Station Road."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Ah, the community centre. I know exactly where that is."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. Just one last thing for our records. We like to know how people find out about us."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I was originally searching on the internet for local clubs, but then a friend mentioned they had taken a baking course with you last year, so I decided to call."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's lovely to hear. Let me just get your payment details now."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Volunteer Coordinator",
+    "text": "Welcome to the Riverside Community Kitchen. I'm Sarah, the volunteer coordinator, and I'm thrilled to see so many new faces today. Before you start your first shift, I need to go over some basic information. First, regarding our food donations. Usually, we rely heavily on local supermarkets for our produce. However, this month, a major restaurant supplier had a surplus and they've become our primary source of ingredients. We're hoping the community gardens will contribute later in the summer, but for now, it's mostly the supplier. Now, regarding what you need to wear in the kitchen. We provide aprons, but they are actually optional depending on your task. We don't require heavy boots either, just sensible closed-toe shoes. But it is absolutely mandatory for everyone to wear a hairnet at all times while in the food prep areas. No exceptions. You'll also need a place to put your bags and coats. In the past, we let people leave them in the manager's office, but it got too crowded. So, please use the lockers by the entrance. Just don't leave anything under the prep tables, as it's a tripping hazard. Finally, for this first part, I want to mention a change in how we serve meals. We used to have guests queue at the counter to get their plates, but we found it caused bottlenecks. So now, our volunteers bring food directly to the tables. We decided against letting guests serve themselves for hygiene reasons."
+   },
+   {
+    "speaker": "Volunteer Coordinator",
+    "text": "Alright, let's look at the volunteer shifts and what you'll actually be doing. The first shift is from 7:00 am to 9:00 am. This is dedicated to meal preparation. Because you'll be handling raw ingredients, anyone signing up for this must have a valid hygiene certificate. We can help you get one if you don't have it yet. Next is the 9:00 am to 11:00 am shift. This involves sorting deliveries. You'll be organizing the donations as they arrive at the back door. Be aware that you need to be able to lift heavy boxes for this role. Then we have the lunch service from 11:30 am to 1:30 pm. This is when we actually serve the meals to the public. The key requirement here is that you must be friendly with our guests. A warm smile really goes a long way. After lunch, from 1:30 pm to 3:00 pm, is the cleanup shift. Your main task will be cleaning the floors. It's crucial that you use the correct chemicals provided in the utility closet, as some surfaces require specific cleaners. The late afternoon shift runs from 3:00 pm to 5:00 pm. During this time, volunteers are preparing soup for the following day. It's very important that you follow the recipe exactly, so the nutritional value remains consistent for our guests. Finally, the last shift is from 5:00 pm to 6:00 pm. This is a short shift focused on taking out the rubbish. Once you've moved all the bags to the outside bins, please remember to lock the back gate afterwards to keep the area secure."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "So, Mark and Chloe, let's discuss your research proposal on breakfast habits. You've chosen to focus on teenagers. Originally, I thought you were looking at primary school children."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We were, Dr. Aris. But parents still control most of their meals. We shifted to teenagers because they're just starting to make independent decisions about what they eat."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. It's not necessarily that their habits are the most irregular, though they certainly can be, but that transition to independence is what makes them a fascinating demographic."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good reasoning. Now, looking at the existing literature, what did you find lacking in previous studies?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, um, a lot of them had massive sample sizes, which was great. But the methodology was flawed. They mostly used retrospective questionnaires."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Asking someone what they had for breakfast three days ago means they just guess. The reliance on memory makes the data unreliable. We want real-time tracking instead."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Which brings us to your methodology: food diaries. Are you using a digital app for this?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We considered an app, but actually, a simple paper booklet seems less prone to technical glitches. We might ask them to take meal photos on their phones, though."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Photos are helpful, but my main advice is about the timeline. Many studies only look at weekdays. You absolutely must capture data over the weekend, as routines completely change."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That makes sense. We'll extend the diary to cover a full seven days to ensure we include the weekend."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. And recruitment? Getting teenagers to volunteer isn't easy. Have you spoken to local school teachers?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We thought about going through schools, but the admin takes months. Instead, we're going to reach out to youth sports clubs. The coaches we've spoken to are very supportive."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We briefly considered social media ads, but we need a verified local demographic. So sports clubs it is."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "You'll need an incentive to keep them engaged. A small cash payment is standard."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We looked into our budget, and cash is a bit complicated with university finance rules."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So we'll offer cinema tickets instead. Teenagers value them highly, and we can buy them in bulk. We'd love to offer a free nutrition consultation, but we aren't qualified yet!"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Perfect. Let's pause there and look at the diary design."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Okay, let's look at the specific sections of your food diary. What challenges do you anticipate? Let's start with the 'Time of eating'."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, teenagers have erratic sleep schedules. I'm worried they'll just write down 'morning' instead of the exact hour."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, I think the bigger issue is them simply forgetting to record the information when they eat. They might fill it out hours later and just leave the time blank."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "True. Forgetting to log the time is definitely the main hurdle there."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "What about beverage intake? Drinks are often overlooked in these studies."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "They are. And even when they do log a juice or smoothie, the problem is volume. They might write 'one glass', but glasses vary hugely in size."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, confusion over portion sizes is going to skew our sugar intake data if we aren't careful. We need to provide visual guides in the booklet."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good idea. Now, tracking snack frequency between breakfast and lunch."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "This is tricky. Teenagers eat a lot of crisps and chocolate. I suspect they might feel judged by us."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. It's the reluctance to admit unhealthy choices. They might just leave the snacks out entirely to look better on paper."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a classic self-reporting bias. What about when they eat branded foods, like a specific type of cereal?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We need them to be highly specific. If they just write 'cereal', we can't calculate the macronutrients accurately."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, the lack of detail in descriptions is the main trap there. We need the exact brand and product name, not just generic terms."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "And finally, you've included a section for mood tracking. Why?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We want to see if a high-sugar breakfast correlates with a mid-morning slump in energy."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But filling out a mood scale every two hours is tedious. I'm worried about boredom with the task. They might just tick the same box all week to get it over with."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, fatigue with the repetitive nature of it is our biggest concern for that section."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Well, you've identified the risks. Now you need to design instructions to mitigate them."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine the fascinating science of taste, and explore how both our biology and our cultural backgrounds influence our food preferences. To begin with, let's look at the biological foundations of taste. From an evolutionary perspective, our sense of taste didn't develop just to give us pleasure during meals. It was a crucial survival mechanism. Early humans needed to detect energy-dense nutrients, which are often sweet, and avoid potentially lethal toxins, which usually taste bitter. Now, when we think of taste, we naturally think of the tongue. But recent physiological research has revealed something quite surprising. Taste receptors are not confined to the mouth. While early hypotheses suggested they might extend down the throat, researchers have now definitively located functional taste receptors in the stomach. These internal sensors don't send conscious flavor signals to the brain, but they do help regulate digestion and satiety. Furthermore, our genetic makeup plays a massive role in how we perceive flavors. You may have heard the term 'supertasters'. These are individuals who possess a much higher than average number of taste buds. Because of this dense concentration, their experience of flavor is incredibly intense. You might assume this makes them love all food, but actually, it often restricts their diet. While they tolerate sweet or salty foods well, what really defines this group is that they exhibit a profound aversion to bitterness. This makes foods like broccoli, grapefruit, or black coffee highly unappealing to them. Moving on to the early development of preferences. How do we learn to like the foods of our culture? Well, the process begins long before birth. A mother's diet directly impacts the developing fetus. When a pregnant woman eats strongly flavored foods, like garlic, mint, or vanilla, the aromatic compounds don't just stay in her digestive tract. They actually pass directly into the amniotic fluid. This means the unborn baby is essentially getting a preview of the cultural diet they will be born into. Once they are born, however, infants do not have a sophisticated palate. While adults might appreciate complex savory dishes or sharp sour notes, newborns are universally drawn to sweetness. This is a biological imperative, ensuring they are attracted to breast milk, which is naturally high in milk sugars. So, how do children eventually learn to eat a varied diet? This is a common struggle for parents, who often offer a vegetable once or twice, and then conclude their child simply hates it. But developmental psychologists emphasize that patience is key. Studies consistently demonstrate that a child may require up to fifteen exposures to a completely novel food before they will willingly accept it. It's a process of familiarization, not instant gratification. Now, let's transition to the cultural and environmental factors that shape our diets. Anthropologists often use a concept known as the 'flavor principle'. This theory suggests that every distinct cuisine is characterized by a specific blend of seasonings. For example, traditional Mexican cuisine frequently relies on a triad of tomatoes, chilies, and lime, while French cooking might lean heavily on wine, butter, and herbs. It's this unique combination that gives a culture's food its identity. But why did these specific preferences develop? Take spicy food, for instance. It's notable that cultures in warmer climates tend to consume much hotter, spicier dishes. For a long time, historians assumed that heavy spices were used to disguise meat that was starting to go bad. However, modern food science has overturned this idea. The real reason is antimicrobial. In hot regions before the invention of refrigeration, adding fiery chilies and spices was a highly effective way to kill off bacteria. The preference for spice was literally a life-saving adaptation. Of course, flavor isn't the only thing that dictates what we put in our mouths. The physical feel of a dish is incredibly important. In fact, many people will reject certain foods entirely because of the texture, completely regardless of how delicious the actual flavor might be. Think of the slimy feel of oysters or the mushiness of overcooked vegetables—these tactile sensations can easily override a positive taste profile. Social context also heavily dictates our eating habits. We consume food very differently depending on our company. If you dine alone, you tend to eat a standard portion. If you eat with colleagues or a boss, you might actually eat less, subconsciously trying to appear polite or restrained. However, nutritional studies show that portion sizes increase significantly when we share a meal with friends. In these relaxed social settings, we linger at the table longer, talk more, and consequently, consume more calories. Finally, where is the science of taste heading next? We have already mapped the basic genetics of taste buds, and we understand the historical development of cultural cuisines. The next major wave of academic studies is going to look at the psychological impacts of flavor. Specifically, researchers are designing experiments to measure exactly how different taste profiles can alter a person's mood. Understanding this could lead to breakthroughs in dietary therapies for mental health."
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "mock": "14",
+ "repairs": [
+  {
+   "unit": "c60a7cf6-bdd0-5eb5-899b-7ad0fbe732f8",
+   "q": "9",
+   "op": "replace_text",
+   "old": "Write your answers in boxes 6-9 on your answer sheet.",
+   "new": "Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "reason": "The group had no word limit."
+  },
+  {
+   "unit": "c60a7cf6-bdd0-5eb5-899b-7ad0fbe732f8",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "harvesters",
+    "specialised harvesters",
+    "specialized harvesters"
+   ],
+   "reason": "Complete answers within the limit."
+  },
+  {
+   "unit": "16fbd740-15f9-5034-9ff6-882ec378d0a4",
+   "q": "10",
+   "op": "replace_text",
+   "old": "What is the most significant threat to a lavender plant's health?",
+   "new": "Which grazing animal do the plant's aromatic oils keep away?",
+   "reason": "Question 10 repeated Question 8 and Statement 3."
+  },
+  {
+   "unit": "16fbd740-15f9-5034-9ff6-882ec378d0a4",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "deer"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "16fbd740-15f9-5034-9ff6-882ec378d0a4",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "still"
+   ],
+   "reason": "The article is not needed."
+  },
+  {
+   "unit": "16fbd740-15f9-5034-9ff6-882ec378d0a4",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "150 kg",
+    "150kg",
+    "150"
+   ],
+   "reason": "Same figure."
+  },
+  {
+   "unit": "444dba30-20dd-5455-bbff-54bdc9a59f59",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "isolation"
+   ],
+   "reason": "\"isolation\" alone is complete."
+  },
+  {
+   "unit": "444dba30-20dd-5455-bbff-54bdc9a59f59",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "skillset",
+    "skill set",
+    "unique skill set"
+   ],
+   "reason": "Complete answer and usual spelling."
+  },
+  {
+   "unit": "444dba30-20dd-5455-bbff-54bdc9a59f59",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "community"
+   ],
+   "reason": "\"community\" alone is complete."
+  },
+  {
+   "unit": "285966ed-a093-5579-a6a9-ce9d4bf367fe",
+   "q": "17",
+   "op": "add_answers",
+   "values": [
+    "food"
+   ],
+   "reason": "The speaker says \"help with food preparation\"."
+  },
+  {
+   "unit": "ece3a79e-bf9c-5fed-8c2f-1cbd3efef3a4",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "intense emotion",
+    "intense emotions"
+   ],
+   "reason": "Exact words of the recording."
+  },
+  {
+   "unit": "passage-2",
+   "op": "replace_text",
+   "old": "Sociologist Dr Anya Sharma’s research highlights this, noting that",
+   "new": "Some research supports this, suggesting that",
+   "reason": "Invented researcher presented as real."
+  },
+  {
+   "unit": "a88a4d58-0eaf-5f1c-a72e-aaacb44651b9",
+   "q": "3",
+   "op": "replace_text",
+   "old": "The biggest danger to the health of a lavender plant is a disease caused by too much water.",
+   "new": "Weeds can be a problem for young lavender plants.",
+   "reason": "The old statement and Q8 gave each other away."
+  },
+  {
+   "unit": "444dba30-20dd-5455-bbff-54bdc9a59f59",
+   "q": "24",
+   "op": "replace_text",
+   "old": "This person must possess a **{{blank_24}}** to manage the different needs and abilities of the singers.",
+   "new": "The passage calls this person's mix of abilities a **{{blank_24}}**, one that goes far beyond keeping time.",
+   "reason": "The old line could be filled with many general words."
+  },
+  {
+   "unit": "ece3a79e-bf9c-5fed-8c2f-1cbd3efef3a4",
+   "q": "33",
+   "op": "replace_text",
+   "old": "The design of the amphitheatre provided excellent {{33}}",
+   "new": "The design of the open-air theatres provided excellent {{33}}",
+   "reason": "Greek theatres were not amphitheatres."
+  }
+ ]
+}

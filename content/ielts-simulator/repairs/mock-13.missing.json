@@ -1,0 +1,92 @@
+{
+ "mock": "13",
+ "options": {
+  "137758e0-805d-5e55-9509-c692206308fd": [
+   "The cost to young people's health and maturity",
+   "The skills that employers look for in teenagers",
+   "Arguments in support of working while at school",
+   "Recommendations for making teenage work worthwhile",
+   "An accepted view that deserves closer examination",
+   "The decline in part-time jobs for young people",
+   "Lower school results and jobs that teach little",
+   "Young people who have little option but to earn"
+  ],
+  "fc03029f-67a1-50f7-9bce-8268e938fbe6": [
+   "To describe how teenage employment has changed over the years",
+   "To suggest that a common view of teenage work is incomplete",
+   "To persuade parents that teenagers should not have jobs",
+   "To explain why employers benefit from hiring young people"
+  ],
+  "603a0776-594a-5e42-bd3f-d09f0ce131e0": [
+   "They are poorly paid compared with similar adult jobs",
+   "They demand skills that most teenagers have not yet acquired",
+   "They do little to stretch the mind or lead to a profession",
+   "They are usually offered only to those who can work long hours"
+  ],
+  "23001565-2914-59bc-9b3b-a329e42a84fb": [
+   "Teenagers become more mature than others of their age",
+   "Teenagers have less chance to discover who they are",
+   "Teenagers lose interest in earning their own money",
+   "Teenagers begin to reject the authority of their parents"
+  ],
+  "44150ee4-8ded-5423-b542-ccb5a5575a30": [
+   "Teenagers should wait until they finish school before working",
+   "Teenagers should take any job that teaches them discipline",
+   "Teenagers should work short hours in jobs that support learning",
+   "Teenagers should decide for themselves how many hours to work"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "137758e0-805d-5e55-9509-c692206308fd": {
+   "27": {
+    "why": "Most people think that teenage work is good, but the writer says this idea is too simple and should be looked at again. Economic change is mentioned, but not a fall in the number of jobs.",
+    "where": "the presumed advantages of teenage work are not as clear-cut as once believed"
+   },
+   "28": {
+    "why": "The paragraph gives the case for teenage jobs: they teach time management, people skills and responsibility. It tells us what teenagers gain, not what employers want.",
+    "where": "Proponents of teenage employment have long argued for its powerful character-building effects."
+   },
+   "29": {
+    "why": "Research links long working hours with lower grades. The paragraph adds that most of these jobs are repetitive and give little chance to learn.",
+    "where": "pointing to a clear negative correlation between extensive work hours and academic achievement"
+   },
+   "30": {
+    "why": "The paragraph is about stress, lack of sleep and lost time for friends and self-discovery. These affect health and growing up, not school marks.",
+    "where": "Beyond the academic and vocational, there is a significant developmental cost to consider."
+   },
+   "31": {
+    "why": "Some teenagers work because their families need the money or because they must save for university. For them, work is not a free choice.",
+    "where": "employment is not an extracurricular choice but an economic imperative"
+   },
+   "32": {
+    "why": "The writer tells parents, teachers and governments what to aim for: limited hours and good-quality work connected with education.",
+    "where": "The focus for parents, educators, and policymakers should instead be on moderation and quality."
+   }
+  },
+  "fc03029f-67a1-50f7-9bce-8268e938fbe6": {
+   "37": {
+    "why": "The writer says the debate is too simple because it forgets the type of work and the number of hours. The writer criticises this view but does not say that teenagers should not work.",
+    "where": "My contention is that the conversation has been framed too simplistically."
+   }
+  },
+  "603a0776-594a-5e42-bd3f-d09f0ce131e0": {
+   "38": {
+    "why": "These jobs are repetitive, need few skills and do not help a future career. Long hours are discussed too, but as something some students do, not as a rule for getting these jobs.",
+    "where": "These roles often involve highly repetitive, low-skill tasks that offer minimal opportunity for genuine cognitive challenge or career development."
+   }
+  },
+  "23001565-2914-59bc-9b3b-a329e42a84fb": {
+   "39": {
+    "why": "Taking adult roles too early cuts short the time when teenagers explore their identity. They may look more mature, but the writer says their personal growth can actually suffer.",
+    "where": "This can curtail the crucial period of social exploration and identity formation that is a hallmark of adolescence."
+   }
+  },
+  "44150ee4-8ded-5423-b542-ccb5a5575a30": {
+   "40": {
+    "why": "The writer recommends limited hours and work that fits a student's education. The idea that any job builds good habits is called a myth, so the second option fails.",
+    "where": "Work that is limited in hours and, ideally, integrated with or complementary to a student's educational path is far more likely to yield positive results."
+   }
+  }
+ }
+}

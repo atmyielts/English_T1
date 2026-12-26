@@ -1,0 +1,44 @@
+{
+ "mock": "25",
+ "options": {
+  "4424c3af-0596-5ae9-b8da-884fee6a5a00": [
+   "The best age at which to introduce homework",
+   "What young children lose when play is reduced",
+   "Obstacles to changing the current approach",
+   "Established reasons for giving work to do at home",
+   "Two opposing sides that make the same mistake",
+   "Encouraging parents to supervise homework more closely",
+   "Learning through more meaningful everyday activities",
+   "Worthy aims undermined by unsuitable tasks"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "4424c3af-0596-5ae9-b8da-884fee6a5a00": {
+   "27": {
+    "why": "Supporters and critics of homework disagree, but both think that the amount is the main issue. The writer says this shared idea is wrong.",
+    "where": "they share a common, and I believe flawed, premise: that the central issue is the quantity of homework"
+   },
+   "28": {
+    "why": "The paragraph gives the usual arguments for homework: it helps memory and teaches time management and responsibility.",
+    "where": "The traditional case for homework rests on several long-standing assumptions about academic development."
+   },
+   "29": {
+    "why": "The writer agrees that self-discipline is a good aim. However, dull or badly matched worksheets do not lead to it and make children tired of school.",
+    "where": "the frequent misalignment between this noble goal and the reality of the homework typically given to young children"
+   },
+   "30": {
+    "why": "Children need free play to develop, and too much homework takes this time away. Ages 6 to 9 are mentioned, but the writer does not say when homework should begin.",
+    "where": "The potential for academic gain from an extra hour of worksheets must be weighed against the demonstrable developmental cost of lost playtime and social learning."
+   },
+   "31": {
+    "why": "The writer suggests activities such as cooking or reading for pleasure instead of standard exercises. They can make children more interested in learning.",
+    "where": "applying concepts of measurement and fractions in a real-world context"
+   },
+   "32": {
+    "why": "The paragraph explains why change is hard: busy teachers, parents with little time and a system that likes numbers. Parents are only one of these difficulties.",
+    "where": "shifting an entire educational paradigm from quantity-based to quality-based homework is fraught with practical difficulties"
+   }
+  }
+ }
+}

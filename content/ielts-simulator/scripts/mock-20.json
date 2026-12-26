@@ -1,0 +1,321 @@
+{
+ "mock": "20",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Paws and Play Dog Training. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'm calling to enquire about booking a training course for my dog."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. First of all, could I take your name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Paws and Play Dog Training. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'm calling to enquire about booking a training course for my dog."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. First of all, could I take your name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Mark. And what is your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "F-A-W-C-E-T-T. Great. Now, what kind of dog do you have?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, we were originally looking for a Labrador, but we ended up getting a Beagle instead. He's got a lot of energy!"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "They certainly do. And how old is he?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Let me think, we got him when he was eight weeks old, and we've had him for about seven months now, so he's just turned nine months old."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, nine months. Because he's over six months old, he'll be too old for our puppy socialization group. I'd suggest putting him in the Beginners class to start with."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The Beginners class sounds perfect. He knows how to sit, but that's about it."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, we have classes running on different days. Would you prefer a weekday or a weekend?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I work during the week, so the weekend is definitely better. Saturday mornings are usually quite busy for us with kids' sports, so put me down for Sunday if you have spaces then."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Sunday is fine. We have a session at 10 am. The trainer for that day is Jane Milford."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Milford? Is that M-I-L-F-O-R-D?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, that's right. She's excellent with high-energy breeds."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Brilliant. And how much are the fees for the course?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "The standard rate is eighty pounds for a six-week block, but actually, we have a special promotion running at the moment, so it's reduced to sixty-five pounds."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's a nice surprise. I'll definitely take that. Is there anything I need to bring to the first session?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, you'll need to bring some treats, a standard lead, and we also need to see proof of his vaccinations before he can join the group."
+   },
+   {
+    "speaker": "Customer",
+    "text": "No problem, I have his vet records at home. Where exactly are the classes held?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We use the community hall. It's located just near the library on Station Road."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Ah, I know Station Road. I thought you were near the park."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We used to be, but we moved last year. Finally, the next course starts on the seventh of November. Oh, sorry, my mistake, that one is fully booked. The following one begins on the fourteenth of November."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The fourteenth works well for me. Thanks for your help."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Garden Coordinator",
+    "text": "Welcome everyone to the Oakville Community Gardening Group. I'm Sarah, the garden coordinator. It's great to see so many new members today. First, if you look at the map I handed out, I'll orient you to the garden layout so you know where everything is. Right now, we are standing at the main entrance on the south side. As you walk through the gate, you'll see a large building immediately on your right. You might assume that's where we keep our spades and wheelbarrows, but that's actually the administrative office. The Tool Shed is further in. Walk straight up the main path, past the central fountain, and it's the small wooden structure on your left. That's where you'll find all the gardening equipment. Now, regarding the Compost Bins. We used to have them right next to the main entrance for easy access, but the smell was a bit much during the summer. So, we moved them. Now, from the central fountain, if you take the path heading east, you'll find them tucked in the top right corner of the garden, just past the berry bushes. Please make sure you use them properly. Next, the Seedling Greenhouse. This is where we start our fragile plants. From the main entrance, take the path going west. You'll see two glass buildings. The Seedling Greenhouse is the one furthest away from the entrance, right against the western wall. The closer one is just for tropical flowers. Finally, another thing to note is the Shared Harvest Table. This is where members leave extra vegetables for others to take. If you go to the very north end of the main path, right at the top of the garden, you'll see a large circular paved area. The table is right in the middle of that circle. It's a great spot to chat with other gardeners, too."
+   },
+   {
+    "speaker": "Garden Coordinator",
+    "text": "Okay, now listen carefully as I go over some of the basic duties and rules for the season. We rely on everyone to pitch in. Let's start with watering. The garden needs a lot of water during the summer. We ask that watering is done daily in the morning. We tried having an evening watering schedule last year, but it actually encouraged plant diseases. So, early in the day is best. Also, before you turn on the hoses, you must always check the notice board. Sometimes the city issues water restrictions, and we post the updates there. Next is compost maintenance. We turn the piles once a week. When you add your own waste to the bins, remember that fruit and vegetable scraps are perfect. However, do not add any meat. It attracts pests like raccoons and mice, which we definitely want to avoid. Moving on to the spring planting schedule. We want to get all our main crops in the ground before the summer heat hits. So, please ensure your assigned plots are fully planted by the end of May. June is simply too late for things like tomatoes and peppers. When you are planting, it's easy to make a mess, but you are required to keep the surrounding paths clear of debris. We need to ensure wheelbarrows can get past without running over soil bags or empty pots. Finally, let's talk about the shared harvests. When the crops are ready, we gather the surplus for the community. We do this every Saturday—sorry, Sunday. You can bring your extra produce to the harvest table then. Oh, and one important detail—when you drop things off, make sure you record the weight in the logbook. We track how much food we donate each year, and it helps us secure our funding from the city council. Well, I think that covers the basics. Let's head out and get our hands dirty!"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "So, Emma and Liam, let's look at your research proposal on soil quality. You've chosen to focus on small farms."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes. At first, we thought about choosing them simply because they're located close to the university, which makes logistics easier."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we realised the real value is their diverse crop rotations. Commercial agriculture tends to be monoculture, so small farms give us a much better picture of soil health over time."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good justification. Now, how did you get on with the literature review?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I struggled a bit. I initially thought there was a lack of published studies on small-scale soil health."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, there's actually plenty of research out there, Emma. The problem we found is that the data is mostly outdated. Almost everything comprehensive is from the nineteen-nineties."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, yes. We really need recent data to understand current trends."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Indeed. And what testing methods are you prioritising?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We were planning to look at pH levels and mineral content as our primary metrics."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Minerals can be very expensive to test accurately. Given the recent droughts in the region, have you considered moisture retention? That would be highly relevant right now."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, that's a great point. Yes, let's prioritize moisture retention instead. It fits perfectly with the climate data we have."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. And how many farms will participate in your study?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Originally, we were planning to survey twenty farms to get a broad dataset."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That might be too many if we're doing physical soil tests, Emma. It would take months. Maybe we should just stick to five?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Five is really too small for a valid sample. You won't get statistical significance. You should aim for somewhere in between."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, let's go with twelve then. That gives us enough data without being overwhelming."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Agreed, twelve it is. We can manage that workload."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Sounds manageable. So, what is your immediate next step for next week?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, we should start contacting the farmers to get their consent."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Wait, Liam, we can't do that until we have the survey questions drafted. We need to know exactly what we're asking them before we reach out."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, true. We need to finalize the questionnaire first. I'll start working on a draft tonight."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Perfect. Send that to me by Tuesday."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Now, let's discuss the specific soil tests you'll be running and how you'll manage them."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Sure. For nitrogen levels, we were wondering if we should use those portable kits to conduct it on-site."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I read that those kits aren't very accurate for the type of soil we're looking at. I think we should take samples back and use the university facilities."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That makes sense. We'll get much more precise readings in the campus labs. Let's do that."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good choice. What about organic matter?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I thought we could send those samples to a commercial lab to be thorough."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That takes weeks, and it's costly. Why not just rely on the farmers' past records? Most small farms test for organic matter annually anyway."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, I hadn't thought of that. Yes, we'll just ask them for their historical data. That saves us a lot of time."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Exactly. Next is soil compaction."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, we obviously can't do that in a lab. We have to conduct it on-site using a penetrometer."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, we'll do that right in the fields when we visit. I've already booked the equipment."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. And what about heavy metals?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We originally wanted to test for lead and arsenic, just to be safe."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Is that really necessary for small vegetable farms in this region? There's no history of industrial use here."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "You're right, it's probably overkill and would eat up our budget. Let's just omit it from the study entirely."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Sensible. Finally, earthworm count as a biological indicator."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We could just count them on-site while we're doing the compaction tests."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, it's better to collect soil cores and process them properly at the university to get an accurate density metric."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Wait, no, Liam. The biology department's lab is closed for renovations this month. We can't do it there."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, I forgot about the renovations. I guess we'll have to send these to a commercial lab then. I'll look up some pricing."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine a staple food that has been central to human civilization for thousands of years. I'm talking, of course, about bread. Specifically, we'll look at the historical development of bread-making and the fascinating science of fermentation that makes it all possible. First, let's delve into the early origins of bread-making. While flatbreads made from crushed grains and water date back to the Stone Age, the discovery of leavened bread—that is, bread that rises—is generally attributed to the ancient Egyptians around four thousand BC. It was likely an accidental discovery, perhaps a batch of dough left out in the warm Egyptian climate that captured wild yeast from the air. What's interesting is how these early bakers interpreted this phenomenon. Many early civilisations assumed that when dough expanded and bubbled, it was driven by magic. Some historians previously argued it was seen as a direct gift from the gods, but archaeological evidence of their writings points more toward general supernatural explanations rather than specific deities. Regardless of how they explained it, this discovery had profound implications. Having a reliable, storable food source meant that early societies could significantly enhance their nutrition. It wasn't just about basic survival or increasing population size; the improved dietary profile allowed communities to thrive and develop complex social structures. Furthermore, because baked bread was portable and lasted much longer than raw grain pastes, it quickly turned into a crucial commodity used in trade. This was long before it was eventually utilized as a form of currency or taxation by later empires like the Romans. Moving on to the second part of our lecture, I want to discuss the actual science of fermentation. For centuries, the process of making dough rise remained a mysterious art. Bakers simply kept a piece of old dough—a starter—to mix into the new batch. They thought the active ingredient was merely a chemical catalyst. However, this changed in the 1850s. The French scientist Louis Pasteur demonstrated conclusively that the yeast responsible for fermentation is actually a living organism. This was a groundbreaking revelation in microbiology. So, how does this microscopic fungus work? Well, as these single-celled organisms feed on the carbohydrates present in the flour, they undergo a metabolic process. You might think oxygen is a key component here, but fermentation is largely an anaerobic process. As the yeast breaks down the sugars, it releases carbon dioxide. This gas gets trapped in the stretchy gluten network of the dough, creating bubbles that cause the bread to rise. But the production of gas is only half the story. Alongside the carbon dioxide, fermentation generates various organic acids and alcohols. These compounds don't just evaporate during baking; they are entirely responsible for the unique flavour of the baked loaf. Many people mistakenly believe these byproducts affect the bread's texture, but their real contribution is to the complex taste profile that we associate with artisanal bread. Of course, managing this living culture requires precision, particularly regarding temperature. If the environment is too cold, the yeast simply goes dormant and the dough won't rise. Conversely, if it gets too hot, you run into serious problems. While we know boiling water kills the yeast cells themselves, even moderately high temperatures can permanently destroy the enzymes that are essential for breaking down the complex starches into simple sugars. Without these proteins functioning correctly, the entire fermentation process halts. Finally, let's look at industrialisation and modern trends in bread-making. For most of human history, bread was made slowly, by hand. But the twentieth century brought sweeping changes. Moving into the 1960s, the introduction of the Chorleywood Bread Process revolutionized the commercial baking industry. The primary goal of this highly mechanized method wasn't actually to reduce costs, as many consumers assume, but rather to maximize the speed at which loaves could be manufactured. By using intense mechanical mixing and chemical additives, factories could produce a loaf of bread from flour to sliced package in just a few hours. However, this efficiency came at a cost to public health. Unfortunately, this rapid mechanical mixing and lack of fermentation time strips away much of the nutritional profile. While modern factory loaves are often artificially fortified with minerals like calcium, they are severely depleted in natural vitamins compared to slowly fermented dough. The beneficial bacteria simply don't have the time to break down the flour in a way that our bodies can easily absorb. This brings us to the present day. Today, we are seeing a massive consumer backlash against ultra-processed foods. Instead of demanding cheaper products or longer shelf lives, shoppers are increasingly seeking out traditional methods of food production. The massive resurgence in the popularity of sourdough bread is a perfect example of this shift. People are willing to pay a premium for bread that is made using the slow, natural fermentation techniques of our ancestors, recognizing the benefits for both digestion and taste. Next week, we will continue this theme by looking at the fermentation of dairy products..."
+   }
+  ]
+ }
+}

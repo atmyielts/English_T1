@@ -1,0 +1,293 @@
+{
+ "mock": "21",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Dry Cleaners. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to get a formal suit cleaned, and I need to set up a new customer account."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I can certainly help with that. Could I take your first name to start the form?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Oliver. I haven't used your shop before."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his first name is Oliver. Oliver has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Dry Cleaners. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to get a formal suit cleaned, and I need to set up a new customer account."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I can certainly help with that. Could I take your first name to start the form?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Oliver. I haven't used your shop before."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great, thanks Oliver. And could you give me your surname for the booking?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My surname is Fawcett. Let me spell that for you, it's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "F-A-W-C-E-T-T. I've got that down. And what's the best contact number to reach you on?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I used to give out my home landline for this sort of thing, but honestly I'm never there, so it's better to use my mobile. That's 07789 954 321."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect, I've updated that. Now, you mentioned a formal suit. Is it just the jacket and trousers?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I was actually going to bring in a silk tie as well, but I managed to get the mark out of that myself. So it's just the suit, plus a matching waistcoat."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, so a suit and a waistcoat. Are there any specific stains on those items that our team needs to focus on?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, on the jacket sleeve. It's quite dark, so it looks a bit like ink, but actually I spilled some coffee on it during a meeting last week."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Right, I'll make a clear note of that for our spot-treatment team to look at."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Before we move on to the pricing details, have you checked the care labels inside the garments?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I did have a quick look. It says dry clean only, of course, but it also explicitly says no steam. I thought that was a bit unusual for a suit."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "It happens with certain delicate linings. We'll ensure it's processed correctly. Now, for our services, the Standard clean takes three days."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I think I'd better go with your Premium service, just to be absolutely sure that stain comes out properly."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good choice. The Premium service includes advanced stain removal. So, the suit is normally £25 on that tier. Let me just add the extra item... right, the total comes to £28.50."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds perfectly reasonable to me. When do you think the garments will be ready for collection?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me check the schedule. Normally it would be ready by Wednesday afternoon, but since we have a backlog this week, it won't be finished until Thursday."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Thursday afternoon is absolutely fine with me. Do you happen to offer a delivery service once the cleaning is finished?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We certainly do, for a small extra fee. We can easily drop the clothes off at your home address."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Actually, I'll be working late all week, so my apartment isn't practical. Could you deliver it to my office instead?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, we can do that. I just need the postcode for the delivery driver to find you."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The postcode for the building is DW4 7LY... wait, sorry, that's my home postcode. The office is DW4 7YL."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "DW4 7YL. That's all booked in for you now. Is there a specific floor or department the driver should ask for?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I'm on the third floor, in the marketing department. Just leave it at the main reception though, they'll sign for it."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. We'll see you on Thursday then. Thanks for calling."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Fire Station Officer",
+    "text": "Hello everyone, and welcome to the Oakville Fire Station Open Day. I'm Captain Miller, and I'm thrilled to see so many of you here. Now, in previous years, our open days were primarily about raising funds for new station equipment, and while we always welcome new volunteer applications, the main focus of today's event is actually promoting home safety awareness. We want to ensure you all know how to keep your families safe. First, let's talk about smoke alarms. You probably know that you need one on every level of your home. Most people are pretty good at installing them in the correct locations, and they usually remember to replace the batteries annually when they start chirping. However, what most people fail to do is test them on a regular basis. You really need to press that test button once a month. Next, let's discuss emergency situations. If you accidentally start a small kitchen fire, say, a grease fire in a pan, your first instinct might be to try to extinguish it with water. Never do this, as it will just make it explode. You might also think about opening windows to let the smoke out, but that just feeds the fire with oxygen. The safest and most important thing you can do is leave the building immediately and call us from outside. Finally, I want to mention our new community training sessions. We originally planned to hold these right here in the fire station garage, but it's just too noisy. We then asked the local school - sorry, they didn't have the space on weekends. So, we've arranged for the sessions to take place at the community centre just down the road. It's a great venue."
+   },
+   {
+    "speaker": "Fire Station Officer",
+    "text": "Now, let's look at the specific programs we offer throughout the year. First, we have our Home Safety Checks. These are specifically designed for our residents over 65. During a visit, one of our firefighters will walk through your home. We don't just look at smoke alarms; a major part of the visit involves checking the heating system, as faulty heaters are a common cause of winter fires. We will also sit down with you and assist in providing a free escape plan, tailored to your specific house layout, so you know exactly how to get out in an emergency. Then we have our School Visits, aimed at primary students. These are always a lot of fun. We bring the fire truck, of course, but the educational side is crucial. A key activity is practising an evacuation. We make sure the kids know how to leave a classroom calmly and quickly. We also spend time in the classroom learning to identify hazards, like overloaded plug sockets or items left too close to a stove, so they can spot dangers at home. Lastly, our Community Training program is tailored for local business owners. It's essential that workplaces are prepared. In these sessions, we provide hands-on practice. For instance, participants will learn the correct technique for using a fire blanket safely in a commercial kitchen or workshop. We also guide business owners through the process of creating a checklist for their daily closing routines, ensuring all equipment is turned off and secure before they lock up for the night. So, those are our main programs. Now, if you'd like to sign up..."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Hi Liam, thanks for meeting up. Dr. Aris should be joining us in a minute to discuss our bridge maintenance report."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "No problem. I've been looking over our initial proposal. Originally, we thought about focusing on arch bridges because they're structurally fascinating."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, but we realised the local council hasn't published much data on them. Instead, we shifted to suspension bridges since there's an absolute wealth of inspection reports available online."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. That data is going to be crucial. I was a bit worried our scope was too broad at first, though."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, the real headache was that most of the structural surveys we found were published in the nineties. We had to dig really hard to find recent, up-to-date sources."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Hello both. Sorry I'm a bit late. How is the report shaping up?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Hi Dr. Aris. It's going well. We're just deciding how to structure the technical evidence. We were planning to group it by material, you know, steel, concrete, and so on."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Mm, that's a common approach, but it might be better to categorise everything by failure mechanism, like fatigue or corrosion. It makes the engineering analysis much sharper."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, that makes a lot of sense. Let's do that. It'll tie in nicely with our site visit next week, too."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Have you sorted out the equipment for the site visit?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, um, I thought a drone would be perfect for inspecting the high cables."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I checked with the university office, but we can't get the flight permits in time. We'll have to rely on the laser scanner instead to get the 3D profile."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That should give you perfectly adequate data. And how are you feeling about the final presentation?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I'm a bit stressed, to be honest."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Are you worried the projector will act up again like last term?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "No, I've got backups for that. It's just that we have so much data, and condensing it into exactly fifteen minutes is going to be incredibly tough."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We'll just have to be ruthless with our editing."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good strategy. Let's look at your specific case studies next."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So, we need to map out the specific bridges we're using as case studies, and assign a primary maintenance issue to each one."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Let's start with the Clifton Bridge. We could talk about traffic overload there."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, they restricted heavy vehicles years ago. But the constant repainting to stop rust is a huge maintenance cost. Let's focus on paint degradation."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Agreed, that's a better angle. What about the Golden Gate Bridge? Cable corrosion is a well-known issue for that structure."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "True, but remember that recent paper on how the new safety railing caused whistling noises and aerodynamic instability? We should use it to illustrate wind-induced vibration."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, right, that's a much more unique example. Now, for the Akashi Kaikyo Bridge, I was thinking about expansion joint failure."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Have you looked at the seabed currents around its massive piers? The water flow removes sediment rapidly."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, foundation scouring! Yes, that's a critical issue for marine bridges. We'll use it for that."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Perfect. The Millau Viaduct is next on our list. It's relatively new, so concrete cracking isn't a major issue yet."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But the extreme temperature changes at that altitude mean the joints between the deck sections take a massive beating. Let's highlight expansion joint failure."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That works perfectly. Finally, we have the Brooklyn Bridge. It's got to be traffic overload, right? It's packed every single day."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, the pedestrian walkway takes most of that strain. The real hidden danger they've been fighting for decades is moisture getting inside the main suspension lines."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So cable corrosion is the best fit there. That gives us a really solid variety of failure mechanisms to discuss."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "It certainly does. Just make sure you link each of these back to the theoretical models we covered in week four."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Will do. Thanks for your help, Dr. Aris. We'll start drafting the sections this afternoon."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine a pivotal shift in engineering and architectural history: the development of mass-produced steel, and how it fundamentally transformed urban construction. To really grasp the magnitude of this shift, we first need to look at the materials that builders and engineers relied on before steel became widely available. During the early stages of the Industrial Revolution, cast iron was the dominant metal in construction. It had fantastic compressive strength, meaning it could support incredibly heavy loads pressing down on it. You can see this in early railway bridges. However, engineers constantly struggled with its brittleness. What it really lacked was elasticity. If a cast iron beam was subjected to uneven stress or sudden impacts, it wouldn't bend; it would simply snap, often with catastrophic results. To get around this, builders turned to wrought iron, which was much more malleable and tough. The problem here wasn't the physical property of the material itself, but rather the manufacturing process. It required a technique called 'puddling', which demanded an enormous amount of fuel to keep the furnaces at the necessary temperature. Many historians assume that skilled labor was the biggest expense in ironworks, but actually, sourcing and burning all that coal was what made wrought iron so prohibitively expensive for large-scale building. Now, you might be wondering, what about steel? Well, steel did exist, but making it was an incredibly slow, labor-intensive process. Consequently, it was strictly reserved for high-value, low-volume goods. You certainly wouldn't see it used in bridges or building frames. Instead, it was primarily crafted into weapons, as well as specialized items like clock springs and surgical instruments. Moving on to the mid-19th century, the metallurgical landscape changed entirely, thanks largely to an English engineer named Henry Bessemer. In the 1850s, Bessemer was actually trying to solve a military problem regarding artillery, but he ended up revolutionizing metal production. He developed what we now call the Bessemer process. The core objective of this method was to extract impurities—specifically excess carbon—from molten pig iron. Previously, workers had to painstakingly stir the metal to expose it to oxygen. But Bessemer realized he could simply blow cold air directly through the bottom of the vat of liquid metal. Now, logically, you might think that blasting cold air into liquid iron would cool the metal down and ruin the batch. Surprisingly, the oxygen in the air ignited the carbon in the iron. This triggered a massive chemical reaction that actually raised the temperature significantly, burning off the unwanted elements in a spectacular shower of sparks. This innovation was a turning point. By streamlining the purification process, Bessemer slashed the cost of production by over eighty percent. While the time saved was also impressive—reducing a multi-day process to about twenty minutes—the financial drop was the true game-changer for the industry. Interestingly, the construction sector was quite slow to adopt this new, cheap steel. Instead, the first major buyer was the rapidly expanding railway sector. They desperately needed durable rails to replace their iron ones, which were degrading quickly under the weight of heavier, faster locomotives. Once the transport networks proved that mass-produced steel was reliable and safe, architects finally began to take notice. Finally, let's consider how this affordable steel impacted urban construction, particularly in rapidly growing cities like Chicago and New York. Before the advent of mass-produced steel, if you wanted to build a tall structure, the base walls had to be incredibly thick to support the weight of the floors above. The ultimate limit on a building's height was dictated by the sheer weight of masonry. Some architects experimented with thicker timber supports, but stone and brick were the primary load-bearing materials, and they were simply too heavy to stack endlessly. The introduction of the steel skeleton frame changed the rules of engineering. Instead of the building's weight pressing down on the outer perimeter, an internal steel grid took all the strain. This effectively removed the structural burden from the walls. They no longer held the building up; they essentially just hung from the steel frame to keep the weather out. Because the exterior was no longer load-bearing, architects had newfound creative freedom. They didn't just use this opportunity to add more decorative stonework. The most significant visual and practical change was that they could now fit expansive windows into the facades. This flooded previously dark, cramped office spaces with natural light, entirely changing the working environment. This architectural revolution, made possible by a metallurgical breakthrough, ultimately gave birth to the modern skyscraper."
+   }
+  ]
+ }
+}

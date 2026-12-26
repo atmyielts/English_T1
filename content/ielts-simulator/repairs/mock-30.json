@@ -1,0 +1,199 @@
+{
+ "mock": "30",
+ "repairs": [
+  {
+   "unit": "83d071d0-50b4-5ad1-bcb8-8f0637a9fb65",
+   "q": "19",
+   "op": "add_answers",
+   "values": [
+    "chinstrap"
+   ],
+   "reason": "One-word spelling of the same thing."
+  },
+  {
+   "unit": "bb4a53e2-7b1d-5e85-bc34-996de89fd5e2",
+   "q": "31",
+   "op": "add_answers",
+   "values": [
+    "hostility",
+    "natural hostility"
+   ],
+   "reason": "The script says the objective was to minimise natural hostility."
+  },
+  {
+   "unit": "bb4a53e2-7b1d-5e85-bc34-996de89fd5e2",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "colours",
+    "colors"
+   ],
+   "reason": "Colours alone completes the sentence."
+  },
+  {
+   "unit": "bb4a53e2-7b1d-5e85-bc34-996de89fd5e2",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "fleece"
+   ],
+   "reason": "The script says breeders developed the fleece."
+  },
+  {
+   "unit": "bb4a53e2-7b1d-5e85-bc34-996de89fd5e2",
+   "q": "36",
+   "op": "add_answers",
+   "values": [
+    "human scraps",
+    "scraps"
+   ],
+   "reason": "The script calls the food human scraps."
+  },
+  {
+   "unit": "bb4a53e2-7b1d-5e85-bc34-996de89fd5e2",
+   "q": "37",
+   "op": "add_answers",
+   "values": [
+    "studbooks"
+   ],
+   "reason": "The script says pedigrees were logged in studbooks."
+  },
+  {
+   "unit": "bb4a53e2-7b1d-5e85-bc34-996de89fd5e2",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "diseases",
+    "disease",
+    "infectious disease"
+   ],
+   "reason": "Shorter forms of the same answer."
+  },
+  {
+   "unit": "bb4a53e2-7b1d-5e85-bc34-996de89fd5e2",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "ancestors",
+    "older lineages"
+   ],
+   "reason": "The script uses both for the source of the traits."
+  },
+  {
+   "unit": "d0f6e952-d686-535e-bade-96bd7c063a94",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "vanilla",
+    "coconut"
+   ],
+   "reason": "Each is a flavour the passage says the oak adds."
+  },
+  {
+   "unit": "d0f6e952-d686-535e-bade-96bd7c063a94",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "moisture"
+   ],
+   "reason": "Moisture alone completes the sentence."
+  },
+  {
+   "unit": "d0f6e952-d686-535e-bade-96bd7c063a94",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "rose",
+    "flower"
+   ],
+   "reason": "The passage compares it to a wooden flower called the rose."
+  },
+  {
+   "unit": "d0f6e952-d686-535e-bade-96bd7c063a94",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "sugars"
+   ],
+   "reason": "Sugars alone completes the sentence."
+  },
+  {
+   "unit": "54a3b733-07d1-5282-8ec0-eea36d6c0470",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "36"
+   ],
+   "reason": "The number alone, in months as the passage gives it."
+  },
+  {
+   "unit": "54a3b733-07d1-5282-8ec0-eea36d6c0470",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "glue and nails",
+    "glue nails",
+    "nails or glue",
+    "nails and glue"
+   ],
+   "reason": "Same two items in other normal orders and joinings."
+  },
+  {
+   "unit": "ce8cd8ad-8521-546d-ae55-a3acfb7b1680",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "multiplier effect"
+   ],
+   "reason": "The passage describes the multiplier effect in exactly these words."
+  },
+  {
+   "unit": "ce8cd8ad-8521-546d-ae55-a3acfb7b1680",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "identity",
+    "branding"
+   ],
+   "reason": "The passage says an event can redefine a location's identity."
+  },
+  {
+   "unit": "54a3b733-07d1-5282-8ec0-eea36d6c0470",
+   "q": "11",
+   "op": "replace_text",
+   "old": "11. What name is given to the first arrangement of staves that resembles a wooden flower? {{11}}",
+   "new": "11. What holds the staves in place when they are first stood upright? {{11}}",
+   "reason": "The old question printed the answer to question 8."
+  },
+  {
+   "unit": "54a3b733-07d1-5282-8ec0-eea36d6c0470",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "temporary metal hoop",
+    "metal hoop",
+    "a metal hoop",
+    "hoop",
+    "a hoop"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "ce8cd8ad-8521-546d-ae55-a3acfb7b1680",
+   "q": "26",
+   "op": "replace_text",
+   "old": "a successful event can enhance a location's {{26}}",
+   "new": "a successful event can redefine a location's {{26}}",
+   "reason": "Three different answers fitted the old sentence."
+  },
+  {
+   "unit": "ce8cd8ad-8521-546d-ae55-a3acfb7b1680",
+   "q": "26",
+   "op": "set_answers",
+   "values": [
+    "identity"
+   ],
+   "reason": "The only word that fits the new sentence."
+  }
+ ]
+}

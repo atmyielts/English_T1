@@ -1,0 +1,375 @@
+{
+ "mock": "29",
+ "units": {
+  "f1abb1dd-ac68-5328-91d8-4c1a93acdbe4": {
+   "1": {
+    "why": "After giving the boy's first name, the parent says the family name and spells it out letter by letter.",
+    "where": "It's Hawley. That's H-A-W-L-E-Y."
+   },
+   "2": {
+    "why": "Leo is six at the moment, which is the trap. The question asks the age he will reach on his birthday.",
+    "where": "he'll be turning seven on his actual birthday"
+   },
+   "3": {
+    "why": "The birthday falls on the 12th and the first choice is Saturday the 16th, but that is full, so Sunday is booked.",
+    "where": "Let's do the 17th of November then."
+   },
+   "4": {
+    "why": "Play starts at 3.30, but guests are asked to come a quarter of an hour earlier to take off their shoes.",
+    "where": "ask everyone to get here at 3.15"
+   },
+   "5": {
+    "why": "The Safari room suits an animal lover, but he had a party there recently, so the other free room is chosen.",
+    "where": "let's go with the Space room this time"
+   },
+   "6": {
+    "why": "Pizza is considered, but some friends cannot eat cheese, so the parent picks the other hot food as safer.",
+    "where": "Let's just do the chicken option"
+   },
+   "7": {
+    "why": "Twenty children are in the class and five will be away that weekend, which leaves the final number stated.",
+    "where": "it will definitely be 15 children altogether"
+   },
+   "8": {
+    "why": "The centre's rule sets how many grown-ups must stay, so the parents will ask an uncle to join them.",
+    "where": "we require 3 adults to stay"
+   },
+   "9": {
+    "why": "Fifteen dollars is the standard package and twenty is a friend's old guess. The new price with hot food differs.",
+    "where": "It comes to 18.50 per child now."
+   },
+   "10": {
+    "why": "The parent gives a mobile number, the assistant repeats it back digit by digit, and it is confirmed as correct.",
+    "where": "my mobile is 0412 665 903"
+   }
+  },
+  "463eb452-2162-52d9-9d6b-f44247d106a2": {
+   "11": {
+    "why": "Old brochures put it by the lake, but it has moved. Look just inside the Main Gate on the left-hand side.",
+    "where": "immediately on your left as you enter"
+   },
+   "12": {
+    "why": "Walk straight up the main path from the gate. The small building is on the right, shortly before the fountain.",
+    "where": "Just before you reach the fountain, you'll see a small building"
+   },
+   "13": {
+    "why": "From the fountain go west towards the rollercoasters. It is the first building on the right, facing the food court.",
+    "where": "the first building on your right, directly opposite the food court"
+   },
+   "14": {
+    "why": "From the fountain take the path to the right, towards the east side, until you reach the edge of the lake.",
+    "where": "situated right on the edge of the lake"
+   },
+   "15": {
+    "why": "Continue past the fountain to the back of the park. The shop is hidden just behind the large carousel.",
+    "where": "the rental shop is located directly behind it"
+   }
+  },
+  "4018852b-55fa-5fc7-8f9b-e0210c95c614": {
+   "16": {
+    "why": "A zipped pocket seems safe, but it is not allowed on fast rides: phones, glasses and hats go into these.",
+    "where": "must be left in the lockers provided at the ride entrance"
+   },
+   "17": {
+    "why": "The thrill rides need 1.4 metres, but the river rapids and other water rides have a slightly lower minimum.",
+    "where": "at least 1.2 metres tall to ride these"
+   },
+   "18": {
+    "why": "Ponchos are only optional, which is the trap. The thing every rider on water rides must keep on is footwear.",
+    "where": "riders must wear shoes at all times"
+   },
+   "19": {
+    "why": "Children under ten cannot ride alone, and teenagers are not allowed to look after them, so a grown-up is needed.",
+    "where": "they must be accompanied by an adult"
+   },
+   "20": {
+    "why": "Flash from cameras spoils the lighting effects and distracts operators, so visitors are asked not to take pictures with it.",
+    "where": "we ask that you do not use flash photography"
+   }
+  },
+  "5c336bd7-578c-5d0e-9088-dec8d939a001": {
+   "21": {
+    "why": "The tutor had suggested language development instead. A paper by Dr. Vance is what made them interested in problem-solving through play.",
+    "where": "that paper we read last week by Dr. Vance"
+   }
+  },
+  "90da35b2-63e6-55c7-93e8-74fb21c4bbe7": {
+   "22": {
+    "why": "Toddlers were the first idea, but their skills may not be developed enough; older children might be too aware of watchers.",
+    "where": "we've shifted to five to six-year-olds instead"
+   }
+  },
+  "82e11666-f10e-5e24-9b7b-cd90523fa3fc": {
+   "23": {
+    "why": "Speed is easy to time but shows little about strategy, and collaboration is what others study, so they watch setbacks.",
+    "where": "focus on their reactions when things don't work out"
+   }
+  },
+  "e08dcc53-8589-509d-9360-eb75070b429b": {
+   "24": {
+    "why": "The university lab is fully booked and a playground has too many variables, so they accept the offer through a sister.",
+    "where": "we could use an empty classroom there"
+   }
+  },
+  "8b4a6574-912c-5d8d-820a-4e3c41268883": {
+   "25": {
+    "why": "Consent forms go out tomorrow and the checklist is finished. What remains is stopping children noticing that they are watched.",
+    "where": "how to stay unobtrusive"
+   }
+  },
+  "d4e2980c-49f2-52c8-898a-751c0dfee495": {
+   "26": {
+    "why": "Blocks give children the most freedom to experiment, so the students agree this will be their most important task.",
+    "where": "Let's definitely use that as our main activity."
+   },
+   "27": {
+    "why": "Puzzles have only one right answer, so they will not be central, but they stay ready if blocks fail to interest.",
+    "where": "we should definitely keep it in reserve"
+   },
+   "28": {
+    "why": "A sand tray would make a mess in the empty classroom, where there is not enough room to set one up.",
+    "where": "We simply don't have the physical space"
+   },
+   "29": {
+    "why": "Explaining the rules and playing one round would use up the whole twenty-minute slot, so the games are dropped.",
+    "where": "our twenty-minute observation window is completely over"
+   },
+   "30": {
+    "why": "Free play might create no problem to solve, so they will add a complication, such as too little pretend money.",
+    "where": "If we adjust the rules to include a specific challenge"
+   }
+  },
+  "52975673-056c-5592-98aa-a68906f64357": {
+   "31": {
+    "why": "The old theory said children played to burn off what their bodies had spare, with no learning purpose behind it.",
+    "where": "to expend surplus energy"
+   },
+   "32": {
+    "why": "In this view, pretend games got children ready for the serious jobs they would do as adults.",
+    "where": "essentially preparation for the serious tasks they would face later in life"
+   },
+   "33": {
+    "why": "Piaget held that in games children work out what governs behaviour between people and how to agree on it.",
+    "where": "understand the underlying regulations that govern social interactions"
+   },
+   "34": {
+    "why": "The lecturer describes the area behind the forehead and names it; the gap needs the second word of that name.",
+    "where": "specifically, the frontal cortex"
+   },
+   "35": {
+    "why": "Animal studies show rough play raises the amount of one important substance in the brain, a protein.",
+    "where": "boosts the production of a crucial molecule in the brain"
+   },
+   "36": {
+    "why": "Meeting mild fear and frustration during play helps children build this strength, so they cope better with stress later.",
+    "where": "it fosters emotional resilience"
+   },
+   "37": {
+    "why": "Running and balancing may seem only good for health, but they teach where objects are in relation to each other.",
+    "where": "We refer to this as spatial awareness"
+   },
+   "38": {
+    "why": "Playing doctor or parent makes a child see through another person's eyes and sense their feelings.",
+    "where": "This practice is incredibly effective at building empathy in children."
+   },
+   "39": {
+    "why": "Building and drawing involve planning, testing and collapsed towers, so children learn to change their plans and find solutions.",
+    "where": "directly enhances problem-solving abilities"
+   },
+   "40": {
+    "why": "Less free play is linked with more young people feeling low for long periods, which psychologists classify clinically.",
+    "where": "a surge in cases of persistent sadness among adolescents"
+   }
+  },
+  "bc0977d0-34a7-58cf-a99a-9af15573c2a4": {
+   "1": {
+    "why": "A wave mainly carries energy. A seabird on the surface just bobs and ends up about where it started.",
+    "where": "rather than the water itself moving across great distances"
+   },
+   "2": {
+    "why": "This unbroken stretch of open water is called fetch, and a long one lets very large waves form.",
+    "where": "the uninterrupted distance of open water"
+   },
+   "3": {
+    "why": "In shallow water the energy is squeezed into a shorter space, so the wave grows taller instead of shrinking.",
+    "where": "causing the wave height to increase"
+   },
+   "4": {
+    "why": "Rogue waves are called dangerous to ships and tsunamis hard to detect at sea, but the two risks are never compared.",
+    "where": "an unusually large and spontaneous surface wave"
+   },
+   "5": {
+    "why": "The giant Draupner wave measured in 1995 is said to have proved that waves once treated as sailors' tales exist.",
+    "where": "This measurement confirmed the existence of rogue waves"
+   }
+  },
+  "b8235801-9c01-5f3e-91a2-1f879e8eb272": {
+   "6": {
+    "why": "The passage says energy makes the journey across the ocean, while the water itself mostly stays in place.",
+    "where": "The energy, not the water, has made the journey"
+   },
+   "7": {
+    "why": "Three factors are listed: wind speed, wind duration and the length of open water, which has this special name.",
+    "where": "This term refers to the uninterrupted distance"
+   },
+   "8": {
+    "why": "Water under a wave does not travel along with it; each particle goes round and returns.",
+    "where": "they move in a circular path, or orbit"
+   },
+   "9": {
+    "why": "Unlike ordinary waves, tsunamis start with large movements such as earthquakes or landslides beneath the sea.",
+    "where": "generated not by wind but by large-scale geological events"
+   }
+  },
+  "fab16077-3fd0-5ebc-a192-a9a5df40bdf2": {
+   "10": {
+    "why": "The circling of water stops at a level called the wave base, about half the distance between crests.",
+    "where": "This depth is roughly equivalent to half the wave's wavelength."
+   },
+   "11": {
+    "why": "As the bottom of the wave starts to touch the seabed, rubbing against it takes away some of its speed.",
+    "where": "The friction with the ocean floor slows down the bottom"
+   },
+   "12": {
+    "why": "In deep water a tsunami is hard to notice but very fast, and the passage compares its speed with this.",
+    "where": "They can travel at the speed of a jet aircraft"
+   },
+   "13": {
+    "why": "The passage gives the height of the single giant wave recorded in the North Sea in 1995.",
+    "where": "a single giant wave with a height of 25.6 metres"
+   }
+  },
+  "65ed86de-b769-5f39-a580-7eeecd218e0d": {
+   "14": {
+    "why": "Paragraph E lists mistakes made before analysis, such as wrong patient details, wrong tubes and poor handling during transport.",
+    "where": "Pre-analytical errors, which are the most common"
+   },
+   "15": {
+    "why": "Paragraph D says the best reference methods are too laborious, slow and expensive for large numbers of everyday tests.",
+    "where": "too laborious, slow, and expensive for high-volume, routine clinical testing"
+   },
+   "16": {
+    "why": "Paragraph C describes an outside organiser sending identical samples whose values the participating laboratories do not know.",
+    "where": "distributes identical, but 'blind', samples"
+   },
+   "17": {
+    "why": "Paragraph F says staff can leave repetitive manual work and take on tasks such as interpreting results and advising doctors.",
+    "where": "shift their focus from repetitive manual tasks"
+   }
+  },
+  "e07bc217-b09c-5766-a034-83d456302baf": {
+   "18": {
+    "why": "An alarm leads to a search for the cause. Recalibrating is only one possible fix that may follow it.",
+    "where": "This prompts an investigation and corrective actions"
+   }
+  },
+  "113d3aa0-4502-54a5-850f-44b9d800f05d": {
+   "19": {
+    "why": "The scheme compares each laboratory's result with a group average. Daily checking of its own systems is internal control.",
+    "where": "comparing its performance to this peer group average"
+   }
+  },
+  "33fe48a6-f377-56cf-8978-2ec1b405bfb8": {
+   "20": {
+    "why": "The most accurate methods are rejected for routine work because they take too much effort, time and money.",
+    "where": "too laborious, slow, and expensive"
+   }
+  },
+  "0c49e23b-0a58-50b7-86b0-f7e2999311e8": {
+   "21": {
+    "why": "The author praises the consistency of machines but says they need checking and that skilled staff remain essential.",
+    "where": "require meticulous validation and ongoing oversight"
+   }
+  },
+  "b960991e-2558-5d07-a6f1-0dd251f23179": {
+   "22": {
+    "why": "Laboratories test specially prepared samples whose contents are already known, alongside samples from patients.",
+    "where": "the regular analysis of specially prepared control materials"
+   },
+   "23": {
+    "why": "The prepared samples go through exactly the same steps as the real ones taken from people.",
+    "where": "By processing these controls in the exact same manner as patient specimens"
+   },
+   "24": {
+    "why": "Controls are run like patient samples so the laboratory can watch how these are performing at that very moment.",
+    "where": "monitor the performance of their analytical systems in real time"
+   },
+   "25": {
+    "why": "When control results move outside the set limits, this warning signal starts and leads to an investigation.",
+    "where": "an alarm is triggered"
+   },
+   "26": {
+    "why": "After the warning, staff look into the cause and then do something to put it right, such as recalibrating.",
+    "where": "This prompts an investigation and corrective actions"
+   }
+  },
+  "b1a68b84-d89a-50b1-81b7-1d6fae924004": {
+   "27": {
+    "why": "Paragraph B gives cars, mobile banking and online knowledge as cases that seem to support the hopeful view.",
+    "where": "These examples powerfully illustrate technology's potential"
+   },
+   "28": {
+    "why": "This paragraph shows technology helping skilled workers while replacing people who do routine tasks, so some work loses value.",
+    "where": "substituting for the labour of those with fewer formal qualifications"
+   },
+   "29": {
+    "why": "Here the writer explains that more income now goes to owners of platforms and capital, and less to workers.",
+    "where": "a greater share of national income flows to the owners"
+   },
+   "30": {
+    "why": "The paragraph moves beyond having a connection to how people use it, which it calls a usage divide.",
+    "where": "replaced by a more subtle but equally pernicious 'usage divide'"
+   },
+   "31": {
+    "why": "Schooling, labour rules and taxes are offered as ways societies can change what technology does to them.",
+    "where": "Technology is not destiny"
+   },
+   "32": {
+    "why": "The last paragraph looks ahead to artificial intelligence and says what people decide now will matter enormously.",
+    "where": "these choices will become even more critical"
+   }
+  },
+  "05106568-abb3-5ae6-9ce6-111e2ae28197": {
+   "33": {
+    "why": "The writer says the hopeful side has real evidence, such as cheaper cars, so wide benefits are not denied.",
+    "where": "Proponents of the egalitarian view are not without evidence."
+   },
+   "34": {
+    "why": "The passage says modern tools raise the productivity of skilled thinkers and replace people doing routine jobs.",
+    "where": "complement and enhance the productivity of high-skilled, cognitively adept workers"
+   },
+   "35": {
+    "why": "Owners of successful platforms are said to gain great wealth, but nothing is said about what they intend.",
+    "where": "generating immense wealth for its owners and early investors"
+   },
+   "36": {
+    "why": "The writer says societies do not simply receive technology's effects; schools, laws and taxes can shape them.",
+    "where": "Societies are not passive recipients of technology's effects."
+   }
+  },
+  "f7080ea3-e90f-548a-8cce-5184ca8a5def": {
+   "37": {
+    "why": "Across the passage the writer warns of inequality but insists the outcome depends on what societies choose to do.",
+    "where": "its social outcomes are the result of collective choices"
+   }
+  },
+  "5bf2c8b4-9b06-5f07-99db-93bf83a1ae6e": {
+   "38": {
+    "why": "Modern tech giants can build huge fortunes with few staff, unlike older industrial firms that employed tens of thousands.",
+    "where": "vast fortunes with comparatively few employees"
+   }
+  },
+  "ce064966-4f77-53cf-8694-30da3ea10d54": {
+   "39": {
+    "why": "The old gap was about who could get online. That has narrowed, and a gap in how people use it has appeared.",
+    "where": "While this gap has certainly narrowed"
+   }
+  },
+  "592f87f0-5be6-5f74-83e2-1005f10997af": {
+   "40": {
+    "why": "Artificial intelligence could concentrate wealth or help solve major problems; which happens depends on how people guide it.",
+    "where": "The central question is not what the technology will do to us"
+   }
+  }
+ }
+}

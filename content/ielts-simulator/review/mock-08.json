@@ -1,0 +1,383 @@
+{
+ "mock": "08",
+ "units": {
+  "283ff775-32ef-5ee8-ae7d-43e79ba0647a": {
+   "1": {
+    "why": "Liam gives his surname and spells it, and the agent repeats the letters back to check them.",
+    "where": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "The number is given once, when the agent asks for a way to contact him.",
+    "where": "My mobile is 07955 240 012."
+   },
+   "3": {
+    "why": "A friend recommended The Royal, but it is far from the station, so he chooses another hotel.",
+    "where": "I'd actually prefer to stay at The Bridges Hotel"
+   },
+   "4": {
+    "why": "The 8.30 train is too early and 10.45 is very relaxed, so he takes the one in between.",
+    "where": "The 9.15 sounds perfect."
+   },
+   "5": {
+    "why": "A standard package is offered too, but recent strikes make him choose the cover that includes train delays.",
+    "where": "I think the premium policy is the safest bet"
+   },
+   "6": {
+    "why": "He knows everyone visits this place and still wants a guided tour of it on Saturday morning.",
+    "where": "so I'd like to do a guided tour of that on Saturday morning"
+   },
+   "7": {
+    "why": "A ghost walk and a museum pass are offered, but he asks to visit the vaults below ground instead.",
+    "where": "Can we book a visit to the underground instead?"
+   },
+   "8": {
+    "why": "He does not eat meat, so both the train food and the hotel breakfast must suit that.",
+    "where": "so I'll need vegetarian meals for the train journey and the hotel breakfast"
+   },
+   "9": {
+    "why": "The first total of 380 pounds leaves out the weekend discount, so the lower corrected figure is what he pays.",
+    "where": "The actual total is £345."
+   },
+   "10": {
+    "why": "He normally pays by debit card, but that one is at home today, so he uses the other.",
+    "where": "so I'll have to put it on the credit card"
+   }
+  },
+  "7d203671-9b78-5901-bcae-feb1c3ed6736": {
+   "11": {
+    "why": "Emailing a photo was the old method. Today staff are photographed and receive the card downstairs before leaving.",
+    "where": "you just need to visit the security office on the ground floor"
+   }
+  },
+  "dee5f7ce-d1ab-544d-95a8-4622aaa044fb": {
+   "12": {
+    "why": "The afternoon was the first plan, but the instructor was busy. Next week is for a different safety course.",
+    "where": "it will now take place tomorrow morning at 9 AM sharp"
+   }
+  },
+  "958ac38a-ab81-5040-afca-afb7b6504e84": {
+   "13": {
+    "why": "Cash and credit cards work now; from next month the cost can also come out of salary using a card.",
+    "where": "employees can pay using their ID cards"
+   }
+  },
+  "c1d6cd04-aa76-5b18-848b-5be7e727343d": {
+   "14": {
+    "why": "Friday is payday, so it is tempting, but the forms have to arrive one day earlier in the week.",
+    "where": "the forms are due by Thursday at the absolute latest"
+   }
+  },
+  "9e0fc5e1-5b56-58a6-976c-d85fc6653e6c": {
+   "15": {
+    "why": "HR records absences and a doctor's note matters only later; the first call goes to the person arranging cover.",
+    "where": "you should contact your line manager first"
+   }
+  },
+  "fabfb01e-80f9-5811-9cb4-85c94d554f7e": {
+   "16": {
+    "why": "Room 10 was the plan until building noise next door caused the session to move.",
+    "where": "we've moved it to Room 14"
+   },
+   "17": {
+    "why": "A leadership seminar was the first plan, but because everyone is new, Tuesday is about working together.",
+    "where": "we decided that Team Building would be much more appropriate"
+   },
+   "18": {
+    "why": "The IT lab is the usual place, but software updates mean this week's session is somewhere quieter.",
+    "where": "we will be holding it in the Library"
+   },
+   "19": {
+    "why": "The trainer could not do Wednesday afternoon, so the workshop was put on the following day.",
+    "where": "it has been scheduled for Thursday"
+   },
+   "20": {
+    "why": "Wellness topics change each month, and the speaker says which practical one is on this Friday.",
+    "where": "this month the focus is on First Aid"
+   }
+  },
+  "153d2392-a3b1-50ec-bd2e-2bb5dfa99a7e": {
+   "21": {
+    "why": "They found mature daytime students already well studied, while evening learners with full-time jobs are rarely researched.",
+    "where": "which makes them a really under-researched demographic"
+   }
+  },
+  "a06282d0-6d95-5e37-ab90-7cfb0b22242f": {
+   "22": {
+    "why": "There was plenty on adult education in general, but very little about people who study in the evening.",
+    "where": "The literature specifically on evening learners is surprisingly sparse."
+   }
+  },
+  "1d742a3e-07c0-52f1-94eb-23ee2a697795": {
+   "23": {
+    "why": "Questions about old school experiences could upset people, so the advice is to ask how they fit study around work.",
+    "where": "focusing on their time management strategies"
+   }
+  },
+  "b3b16762-33b7-55ac-8c6f-59299d9cb9af": {
+   "24": {
+    "why": "Twenty would produce too much material to analyse, and the students agree to the smaller number suggested.",
+    "where": "in-depth interviews with twelve participants"
+   }
+  },
+  "547045be-fe37-5433-a6ef-958d95b19778": {
+   "25": {
+    "why": "Tiredness was their first guess, but the learners arrive just before class and leave at once.",
+    "where": "the real challenge will be scheduling the interviews"
+   }
+  },
+  "1f54cd10-5be3-5c56-b795-0093a403bff9": {
+   "26": {
+    "why": "Emma did this last time and offers it to Liam, who accepts and will reuse her forms.",
+    "where": "Sure, I'll take care of the consent forms."
+   },
+   "27": {
+    "why": "Liam suggests the library, but Emma can book faculty rooms online as a student representative, so she does it.",
+    "where": "I'm a student rep, so I have access to the faculty meeting rooms"
+   },
+   "28": {
+    "why": "Software is rejected because they must do it by hand, so they split the audio between them.",
+    "where": "we'll just have to split the audio files and both work"
+   },
+   "29": {
+    "why": "Emma says she is slow with the analysis program, so Liam, who is confident, takes the whole job.",
+    "where": "I can take on all the coding once the transcripts are done."
+   },
+   "30": {
+    "why": "One student offers to start a draft alone, but the tutor insists on joint work and they agree.",
+    "where": "We'll sit down and draft it collaboratively next week."
+   }
+  },
+  "d26e025f-fb45-508c-b5e1-3b802d8a8579": {
+   "31": {
+    "why": "Besides bark and hemp, workers used cloth that people had thrown away; the lecturer calls it rags and old clothing.",
+    "where": "worn-out rags were actually the ideal base material"
+   },
+   "32": {
+    "why": "The soaking was not for washing: it went on until everything broke down into a soft, heavy mixture.",
+    "where": "completely broke down into a thick pulp"
+   },
+   "33": {
+    "why": "Animal power was only a guess by some historians; the big gain came from rivers driving the mills.",
+    "where": "the introduction of water to drive the milling machinery"
+   },
+   "34": {
+    "why": "The lecturer explains that paper let officials count their populations for tax across large empires.",
+    "where": "successfully execute a comprehensive census"
+   },
+   "35": {
+    "why": "Carrying strings of coins was heavy and risky, so a light form of money printed on paper helped merchants.",
+    "where": "The revolutionary solution was the issuance of paper currency."
+   },
+   "36": {
+    "why": "Merchants needed trust, so they wrote agreements on paper that both sides had to keep.",
+    "where": "merchants could easily draw up binding contracts"
+   },
+   "37": {
+    "why": "Porcelain is the obvious guess, but the lecturer says records show a different product was wrapped most often.",
+    "where": "it was actually tea that was most commonly protected"
+   },
+   "38": {
+    "why": "Cheaper books reached more people, and the lecturer says the ability to read rose sharply as a result.",
+    "where": "we see a sharp upward trend in literacy among the general public"
+   },
+   "39": {
+    "why": "Printed in large numbers, these gave farm workers the information they needed to time planting and harvest.",
+    "where": "The mass printing of calendars gave them the exact astronomical information"
+   },
+   "40": {
+    "why": "Some monarchs feared that ordinary people who could read and share complaints would rise against them.",
+    "where": "it would inevitably spark a rebellion"
+   }
+  },
+  "e7430c1c-c880-567b-8822-15123c187fd7": {
+   "1": {
+    "why": "The passage lists high mountains on all continents but one, the same exception the statement makes.",
+    "where": "on every continent except Australia"
+   },
+   "2": {
+    "why": "Polar glaciers are frozen to the rock, so they move mainly by ice crystals deforming, not by sliding.",
+    "where": "which are frozen to the bedrock, move primarily through internal deformation"
+   },
+   "3": {
+    "why": "The 1953 advance is given as an example of a surge, but no cause such as hot weather is mentioned.",
+    "where": "A notable example is the Kutiah Glacier in Pakistan"
+   },
+   "4": {
+    "why": "Abrasion makes a fine powder, and the passage says this gives meltwater its cloudy white look.",
+    "where": "which gives glacial meltwater its distinctive milky appearance"
+   },
+   "5": {
+    "why": "The passage says this mixture is unsorted and has no layers, unlike material left by water or wind.",
+    "where": "Unlike sediment deposited by water or wind, till is not layered"
+   }
+  },
+  "fb627d39-7541-580c-8716-69bcb267e780": {
+   "6": {
+    "why": "Basal sliding happens on a thin film that acts like oil; the gap needs its one-word name.",
+    "where": "slides over bedrock on a thin layer of meltwater"
+   },
+   "7": {
+    "why": "A sudden speeding up, when a glacier can move a hundred times faster, has a special name.",
+    "where": "a dramatic acceleration known as a glacial surge"
+   },
+   "8": {
+    "why": "The sentence about abrasion's fine sediment gives it a two-word name right afterwards.",
+    "where": "Abrasion produces a vast quantity of fine sediment called rock flour"
+   },
+   "9": {
+    "why": "When several cirques eat into one mountain from different sides, the pointed summit left has a one-word name.",
+    "where": "they can create a sharp, pyramidal peak called a horn"
+   }
+  },
+  "282f202f-f71d-5061-9c4c-c25201fd73c7": {
+   "10": {
+    "why": "The grinding debris cuts long parallel lines into the rock, and the passage gives their technical name.",
+    "where": "carves long, parallel scratches known as striations"
+   },
+   "11": {
+    "why": "The writer compares two kinds of valley. Glaciers make wide ones with flat bottoms; the narrow V-shaped ones have a different cause.",
+    "where": "Unlike the narrow, V-shaped valleys carved by rivers"
+   },
+   "12": {
+    "why": "Two bowl-shaped hollows wearing back towards each other leave a thin, knife-like ridge between them.",
+    "where": "they form a sharp, knife-edge ridge known as an arête"
+   },
+   "13": {
+    "why": "After explaining terminal moraines, the paragraph gives a New York island as the real example.",
+    "where": "runs along Long Island in New York"
+   }
+  },
+  "2ae99bab-8fd7-565b-be9a-e12c2747c7c5": {
+   "14": {
+    "why": "Paragraph E contrasts narrow, fixed older buildings with flexible modern designs that cope better with many patients.",
+    "where": "In contrast, contemporary ED design emphasises flexibility."
+   },
+   "15": {
+    "why": "Paragraph D says some hospitals study past arrival patterns to predict busy periods days ahead.",
+    "where": "using historical data on patient arrival patterns to forecast demand surges"
+   },
+   "16": {
+    "why": "Paragraph F describes a protocol that turns an emergency department problem into one for the entire hospital.",
+    "where": "a fundamental shift from an ED-centric problem to a whole-hospital response"
+   },
+   "17": {
+    "why": "Paragraph C contrasts the usual nurse, junior, senior sequence with placing a senior doctor near the start.",
+    "where": "a senior clinician is positioned much earlier in the patient's journey"
+   }
+  },
+  "b1be02e2-010c-5e12-bd53-d3d55765acfa": {
+   "18": {
+    "why": "Triage comes from a word meaning to sort, and patients are ranked by how urgent their condition is.",
+    "where": "rapidly assessing and prioritising patients based on the urgency of their condition"
+   }
+  },
+  "36928f3f-e188-54d1-a71e-14281696e4e5": {
+   "19": {
+    "why": "Having a senior doctor early means quicker decisions and tests, so patients wait less for a definite plan.",
+    "where": "a reduction in the time patients spend waiting for a definitive care plan"
+   }
+  },
+  "e647cb53-dd40-543b-9de7-d51a9de71b64": {
+   "20": {
+    "why": "Forecasts from past data help managers plan staff rotas; live dashboard figures are a separate tool.",
+    "where": "enabling more effective staff rostering and resource allocation"
+   }
+  },
+  "2da6f92f-e6e1-5d1f-9fa7-aac378a3e793": {
+   "21": {
+    "why": "The protocol involves the whole hospital. Planned operations are delayed, not given priority, and emergencies are still accepted.",
+    "where": "a fundamental shift from an ED-centric problem to a whole-hospital response"
+   }
+  },
+  "42c30837-f02e-53bb-aa70-0884e4010857": {
+   "22": {
+    "why": "The tool that uses past arrival data to predict busy times is named with two words in paragraph D.",
+    "where": "Some hospitals are leveraging predictive analytics"
+   },
+   "23": {
+    "why": "Modern departments value being able to change how space is used, for example with rooms that can be rearranged.",
+    "where": "contemporary ED design emphasises flexibility"
+   },
+   "24": {
+    "why": "When the department is full, the answer involves the entire hospital and not the emergency staff alone.",
+    "where": "from an ED-centric problem to a whole-hospital response"
+   },
+   "25": {
+    "why": "Operations that are planned and not urgent can be delayed, which frees staff and beds.",
+    "where": "Non-urgent elective surgeries might be postponed"
+   },
+   "26": {
+    "why": "This is the loss of judgement after making many choices in a row, which the passage names.",
+    "where": "what is known as decision fatigue"
+   }
+  },
+  "b9abd403-e8da-57cb-bcbc-a33d31c30b13": {
+   "27": {
+    "why": "Paragraph A sets the fair image of meritocracy against critics who say the promise is mostly an illusion.",
+    "where": "The gap between the ideal and the reality is now a subject"
+   },
+   "28": {
+    "why": "The paragraph explains why the idea attracted people: it offered movement upward instead of status fixed at birth.",
+    "where": "The appeal of meritocracy is rooted in its revolutionary departure"
+   },
+   "29": {
+    "why": "The word was coined in a book that described a bad future society, so it began as a caution.",
+    "where": "Young’s book was a dystopia, a warning about a future society"
+   },
+   "30": {
+    "why": "Tutoring, elite schools, confidence and contacts are the ways richer families pass their advantage to their children.",
+    "where": "privilege now perpetuates itself through more subtle means"
+   },
+   "31": {
+    "why": "The paragraph is about how the system affects feelings and attitudes, from entitlement in winners to shame in losers.",
+    "where": "The psychological toll of this system"
+   },
+   "32": {
+    "why": "Here the writer admits merit selection has opened doors, then warns against believing society is already fair.",
+    "where": "The greater danger lies in the complacent belief"
+   }
+  },
+  "d68fa835-548e-5d54-9ce5-50ea60898aa4": {
+   "33": {
+    "why": "The writer says critics see Young's warning as close to coming true, which goes against calling it largely wrong.",
+    "where": "come uncomfortably close to reality"
+   },
+   "34": {
+    "why": "Successful people who credit only their own work may feel entitled and dismiss other people's difficulties.",
+    "where": "foster a sense of entitlement and a lack of empathy"
+   },
+   "35": {
+    "why": "The writer says rewarding merit may not be the trouble; believing society already does so fairly is worse.",
+    "where": "may not be the aspiration to reward merit itself"
+   },
+   "36": {
+    "why": "The final paragraph suggests better safety nets and public services but names no country as a model.",
+    "where": "This would involve strengthening social safety nets"
+   }
+  },
+  "2d44fb00-f352-5a50-b83c-a7421732c7cc": {
+   "37": {
+    "why": "Young invented the word to warn what might happen if an elite believed it deserved to rule others.",
+    "where": "a warning about a future society where an elite"
+   }
+  },
+  "cc4dc5e9-b47f-55c1-9f65-065980d3bb41": {
+   "38": {
+    "why": "Both groups suffer: winners may lose sympathy for others, while losers may blame themselves and feel shame.",
+    "where": "For the ‘losers’, the consequences can be even more corrosive."
+   }
+  },
+  "fe2f6353-7343-54af-b514-af62b21997de": {
+   "39": {
+    "why": "The greater danger named is being sure that merit already decides everything, which hides inherited advantage.",
+    "where": "a belief that masks the powerful influence of inherited advantage"
+   }
+  },
+  "d72701e3-0104-5c3a-84a7-3df79fd97dad": {
+   "40": {
+    "why": "The writer proposes making winning or losing matter less, so that everyone has security and dignity.",
+    "where": "the emphasis should shift towards reducing the stakes of the competition"
+   }
+  }
+ }
+}

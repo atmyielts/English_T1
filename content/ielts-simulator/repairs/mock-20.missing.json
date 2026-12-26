@@ -1,0 +1,44 @@
+{
+ "mock": "20",
+ "options": {
+  "cef10b0c-1089-51fd-be5a-f4a89d1a3126": [
+   "Using price to limit pressure from visitors",
+   "One measure within a wider plan",
+   "Problems of management rather than principle",
+   "How tourism creates jobs for local residents",
+   "The financial argument for charging foreigners more",
+   "Why unequal fees are seen as unfair",
+   "Persuading tourists to travel in less harmful ways",
+   "A charge that reflects the wider cost of foreign travel"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "cef10b0c-1089-51fd-be5a-f4a89d1a3126": {
+   "27": {
+    "why": "The paragraph explains that foreign tourists usually have more money and that their fees can pay for repairs and security. This is an argument about money.",
+    "where": "The primary argument in favour of differential pricing is rooted in straightforward economics."
+   },
+   "28": {
+    "why": "Opponents say that world heritage belongs to everybody, so different prices for different nationalities are wrong.",
+    "where": "Opponents, however, contend that such policies are fundamentally inequitable."
+   },
+   "29": {
+    "why": "Flights and hotels for foreign tourists harm the environment and use local resources, so a higher fee can help to pay for this. The writer does not ask tourists to travel differently.",
+    "where": "a contribution towards mitigating the broader, systemic costs their journey imposes on the host region"
+   },
+   "30": {
+    "why": "Here the higher price is used to reduce crowds, not to earn more. Fewer visitors means less damage to the site.",
+    "where": "By setting a higher price point for the largest segment of its visitor base, a site can moderate overall numbers and relieve pressure during peak seasons."
+   },
+   "31": {
+    "why": "Money may be lost through corruption or bad control. The writer says these are faults in how the system is run, not in the idea itself.",
+    "where": "issues of administrative competence and transparency, not fundamental defects in the concept of tiered pricing itself"
+   },
+   "32": {
+    "why": "The writer says that higher fees work best together with other steps, such as timed entry and limits on numbers. Benefits for local people are only one item in this list.",
+    "where": "The policy is most effective when it is part of a comprehensive sustainable tourism strategy."
+   }
+  }
+ }
+}

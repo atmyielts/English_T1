@@ -1,0 +1,180 @@
+{
+ "mock": "20",
+ "repairs": [
+  {
+   "unit": "5cbc1782-412e-5611-b223-671153e35e22",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "dietary profile"
+   ],
+   "reason": "Said in the recording: 'improved dietary profile'."
+  },
+  {
+   "unit": "5cbc1782-412e-5611-b223-671153e35e22",
+   "q": "37",
+   "op": "replace_text",
+   "old": "excessive heat will destroy the {{37}}",
+   "new": "even fairly high heat can destroy the {{37}} that break down starches",
+   "reason": "'yeast' also answered the old gap."
+  },
+  {
+   "unit": "passage-1",
+   "q": "6",
+   "op": "replace_text",
+   "old": "which he called ‘Congreves’,",
+   "new": "which became known as ‘friction lights’,",
+   "reason": "Walker's matches were sold as friction lights; the Congreves name is disputed."
+  },
+  {
+   "unit": "81bb8038-713e-510c-8590-1673bdafadd1",
+   "q": "6",
+   "op": "replace_text",
+   "old": "John Walker's 'Congreves'",
+   "new": "John Walker's 'friction lights'",
+   "reason": "Follows the passage correction."
+  },
+  {
+   "unit": "81bb8038-713e-510c-8590-1673bdafadd1",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "odour",
+    "unpleasant odor",
+    "odor"
+   ],
+   "reason": "Obvious forms within the limit."
+  },
+  {
+   "unit": "81bb8038-713e-510c-8590-1673bdafadd1",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "phosphorus necrosis"
+   ],
+   "reason": "Already accepted for question 10."
+  },
+  {
+   "unit": "81bb8038-713e-510c-8590-1673bdafadd1",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "ingredients"
+   ],
+   "reason": "Completes the sentence correctly."
+  },
+  {
+   "unit": "81bb8038-713e-510c-8590-1673bdafadd1",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "recognition"
+   ],
+   "reason": "Completes the sentence correctly."
+  },
+  {
+   "unit": "d48b9bb8-30b3-5851-83df-216ad49f1066",
+   "q": "18",
+   "op": "replace_text",
+   "old": "Choose the correct letter, A, B, C or D.",
+   "new": "According to paragraph B, what does the writer say about breakfast and the brain?",
+   "reason": "The question had no stem."
+  },
+  {
+   "unit": "aed09e67-5fe0-51dc-b7b2-0c1d3852b0a3",
+   "q": "19",
+   "op": "replace_text",
+   "old": "Choose the correct letter, A, B, C or D.",
+   "new": "According to paragraph C, what is one benefit of breakfast clubs apart from nutrition?",
+   "reason": "The question had no stem."
+  },
+  {
+   "unit": "b7782640-11fa-51ac-b202-98fc757bca01",
+   "q": "20",
+   "op": "replace_text",
+   "old": "Choose the correct letter, A, B, C or D.",
+   "new": "What did the study described in paragraph D show about breakfast clubs?",
+   "reason": "The question had no stem."
+  },
+  {
+   "unit": "23cad9fb-a948-55a9-8201-8194e2b2bc7a",
+   "q": "21",
+   "op": "replace_text",
+   "old": "Choose the correct letter, A, B, C or D.",
+   "new": "According to paragraph G, what is the concern about breakfast clubs and dependency?",
+   "reason": "The question had no stem; wording keeps one right option."
+  },
+  {
+   "unit": "865ac9fc-06fa-5102-a4c3-4766c521b13a",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "supervised environment"
+   ],
+   "reason": "The passage lists calm, supervised and structured."
+  },
+  {
+   "unit": "865ac9fc-06fa-5102-a4c3-4766c521b13a",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "academic attainment"
+   ],
+   "reason": "Passage term with the same meaning."
+  },
+  {
+   "unit": "865ac9fc-06fa-5102-a4c3-4766c521b13a",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "supermarket donations",
+    "grants",
+    "donations"
+   ],
+   "reason": "The passage lists these as other sources of money."
+  },
+  {
+   "unit": "5cbc1782-412e-5611-b223-671153e35e22",
+   "q": "37",
+   "op": "replace_text",
+   "old": "even fairly high heat can destroy the {{37}}",
+   "new": "too much heat can destroy the {{37}}",
+   "reason": "The yeast dies at a lower temperature than these are destroyed."
+  },
+  {
+   "unit": "passage-1",
+   "q": "0",
+   "op": "replace_text",
+   "old": "Savene and Cahen",
+   "new": "Sévène and Cahen",
+   "reason": "Name misspelt."
+  },
+  {
+   "unit": "4f7ab6a9-6018-57fa-ba3c-206acc9b6435",
+   "q": "3",
+   "op": "replace_text",
+   "old": "The first safety match worked by separating reactive chemicals between the matchstick and the box.",
+   "new": "With the first safety match, one of the chemicals needed to light it was on the box.",
+   "reason": "The old wording gave away most of Q8."
+  },
+  {
+   "unit": "3f05fe1d-62dd-51cb-888b-67f88a8bdaf7",
+   "q": "10",
+   "op": "replace_text",
+   "old": "What was the name of the disease that affected workers in match factories?",
+   "new": "Which groups of people were often employed in match factories?",
+   "reason": "Q7 asked for the same answer."
+  },
+  {
+   "unit": "3f05fe1d-62dd-51cb-888b-67f88a8bdaf7",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "women and children",
+    "children and women",
+    "women or children"
+   ],
+   "reason": "New question."
+  }
+ ]
+}

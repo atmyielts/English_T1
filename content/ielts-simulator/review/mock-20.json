@@ -1,0 +1,349 @@
+{
+ "mock": "20",
+ "units": {
+  "63c7cd8d-4b81-5898-94bd-7f26d4c9d80b": {
+   "1": {
+    "why": "Mark gives his surname and spells it straight away, and the receptionist repeats the letters to check them.",
+    "where": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "A Labrador was the first plan, but he says they ended up with a different dog that has lots of energy.",
+    "where": "we ended up getting a Beagle instead"
+   },
+   "3": {
+    "why": "The puppy was eight weeks old on arrival and has lived with them seven months. Mark works out the total himself.",
+    "where": "so he's just turned nine months old"
+   },
+   "4": {
+    "why": "The dog is over six months, so the puppy group is not suitable. The receptionist suggests the next level.",
+    "where": "I'd suggest putting him in the Beginners class"
+   },
+   "5": {
+    "why": "He works on weekdays and Saturdays are busy with children's sports, which leaves one day of the weekend.",
+    "where": "put me down for Sunday"
+   },
+   "6": {
+    "why": "The receptionist names the Sunday trainer, and Mark checks the spelling of her surname, which she confirms.",
+    "where": "The trainer for that day is Jane Milford."
+   },
+   "7": {
+    "why": "Eighty pounds is the normal price for six weeks, but a current special offer brings it down.",
+    "where": "so it's reduced to sixty-five pounds"
+   },
+   "8": {
+    "why": "Treats and a lead should be brought, and before joining, the dog needs a record showing he has had these.",
+    "where": "we also need to see proof of his vaccinations"
+   },
+   "9": {
+    "why": "Mark thought the classes were near the park, but that was the old place. The hall is beside another building.",
+    "where": "It's located just near the library on Station Road."
+   },
+   "10": {
+    "why": "The seventh of November is mentioned first, then taken back because that course is full. The next one is a week later.",
+    "where": "The following one begins on the fourteenth of November."
+   }
+  },
+  "981edb09-59a6-5807-b5e2-2c3c98029b87": {
+   "11": {
+    "why": "Not the building by the gate, which is the office. Go up the main path past the fountain and look left.",
+    "where": "it's the small wooden structure on your left"
+   },
+   "12": {
+    "why": "They have been moved away from the entrance. From the fountain, head east to the top right corner, past the berry bushes.",
+    "where": "you'll find them tucked in the top right corner of the garden"
+   },
+   "13": {
+    "why": "Take the path west from the entrance. Of the two glass buildings, choose the far one against the western wall.",
+    "where": "The Seedling Greenhouse is the one furthest away from the entrance"
+   },
+   "14": {
+    "why": "Go to the northern end of the main path, where there is a large round paved space with the table in its centre.",
+    "where": "The table is right in the middle of that circle."
+   }
+  },
+  "5c63fbbe-23b6-53b2-ba80-716db1880a01": {
+   "15": {
+    "why": "Evening watering was tried last year but led to plant diseases, so it is now done early in the day.",
+    "where": "We ask that watering is done daily in the morning."
+   },
+   "16": {
+    "why": "Before using the hoses, gardeners must look here, because any city limits on water use are posted on it.",
+    "where": "you must always check the notice board"
+   },
+   "17": {
+    "why": "Fruit and vegetable scraps are welcome in the compost, but this food brings raccoons and mice.",
+    "where": "do not add any meat"
+   },
+   "18": {
+    "why": "Crops need to be planted before summer heat, and the coordinator says June is too late.",
+    "where": "your assigned plots are fully planted by the end of May"
+   },
+   "19": {
+    "why": "Soil bags and empty pots must not block these, so that wheelbarrows can get past.",
+    "where": "keep the surrounding paths clear of debris"
+   },
+   "20": {
+    "why": "The speaker says Saturday first and immediately corrects herself to the following day.",
+    "where": "We do this every Saturday—sorry, Sunday."
+   }
+  },
+  "f7c0d314-46a7-59bc-8ad6-37b5c2baafc8": {
+   "21": {
+    "why": "Being near the university was their first reason, but the real value is that these farms rotate many different crops.",
+    "where": "the real value is their diverse crop rotations"
+   }
+  },
+  "ec18ac7e-231d-50e3-bc5c-13fd5d20c6b4": {
+   "22": {
+    "why": "Emma thought few studies existed, but Liam says there are plenty; the trouble is that they are old.",
+    "where": "the data is mostly outdated"
+   }
+  },
+  "7d5833a5-2675-59f5-84e6-60cca162c42a": {
+   "23": {
+    "why": "Mineral tests are costly and the region has had droughts, so the tutor recommends measuring how well soil holds water.",
+    "where": "have you considered moisture retention?"
+   }
+  },
+  "5a67ed6a-cb68-53ee-9905-026e4880723f": {
+   "24": {
+    "why": "Twenty farms is too many to test and five too few, so they agree on a number in between.",
+    "where": "let's go with twelve then"
+   }
+  },
+  "9e426b68-4ac8-59b1-b267-04fbcd1aaa76": {
+   "25": {
+    "why": "Contacting farmers must wait until the students know what to ask, so writing the questionnaire comes first.",
+    "where": "We need to finalize the questionnaire first."
+   }
+  },
+  "f72c670b-9139-57c7-8b59-0e3f5ea74d8f": {
+   "26": {
+    "why": "Portable kits are not accurate enough for this soil, so samples will go back to the campus labs.",
+    "where": "we should take samples back and use the university facilities"
+   },
+   "27": {
+    "why": "A commercial lab would be slow and expensive. Most small farms already test this every year, so old results can be used.",
+    "where": "we'll just ask them for their historical data"
+   },
+   "28": {
+    "why": "This cannot be measured in a laboratory, so they will use a special tool in the fields during visits.",
+    "where": "We have to conduct it on-site using a penetrometer."
+   },
+   "29": {
+    "why": "With no history of industry in the area, testing for lead and arsenic seems unnecessary and too costly.",
+    "where": "Let's just omit it from the study entirely."
+   },
+   "30": {
+    "why": "Counting on site and using the university are both suggested, but the biology lab is closed, so another lab is needed.",
+    "where": "send these to a commercial lab then"
+   }
+  },
+  "5cbc1782-412e-5611-b223-671153e35e22": {
+   "31": {
+    "why": "Early people did not understand why dough grew and bubbled, so they explained it as something supernatural.",
+    "where": "assumed that when dough expanded and bubbled, it was driven by magic"
+   },
+   "32": {
+    "why": "A dependable food that could be stored helped early societies eat better, not merely survive.",
+    "where": "early societies could significantly enhance their nutrition"
+   },
+   "33": {
+    "why": "Bread could be carried and kept well, so it soon became an important good to exchange, before serving as money.",
+    "where": "it quickly turned into a crucial commodity used in trade"
+   },
+   "34": {
+    "why": "Bakers believed the starter was only a chemical helper, but Pasteur showed in the 1850s that yeast is alive.",
+    "where": "the yeast responsible for fermentation is actually a living organism"
+   },
+   "35": {
+    "why": "As yeast breaks down sugars it gives off this gas, which is trapped in the gluten and lifts the dough.",
+    "where": "it releases carbon dioxide"
+   },
+   "36": {
+    "why": "The acids and alcohols formed do not mainly change texture, as many think; their real effect is on how bread tastes.",
+    "where": "they are entirely responsible for the unique flavour"
+   },
+   "37": {
+    "why": "Starches are turned into simple sugars with the help of these proteins, and the lecturer says that heat can destroy them.",
+    "where": "permanently destroy the enzymes that are essential for breaking down"
+   },
+   "38": {
+    "why": "The Chorleywood method used heavy mixing to make loaves in a few hours; the lecturer says cost was not the main aim.",
+    "where": "to maximize the speed at which loaves could be manufactured"
+   },
+   "39": {
+    "why": "Factory loaves may have minerals added, but they are very low in these natural nutrients compared with slow-fermented bread.",
+    "where": "they are severely depleted in natural vitamins"
+   },
+   "40": {
+    "why": "Shoppers are turning away from ultra-processed food and looking for older ways of making it, such as sourdough.",
+    "where": "shoppers are increasingly seeking out traditional methods of food production"
+   }
+  },
+  "4f7ab6a9-6018-57fa-ba3c-206acc9b6435": {
+   "1": {
+    "why": "Walker's early matches were far from perfect: they lit violently, threw sparks and smelled very unpleasant.",
+    "where": "The ignition was often violent, throwing sparks in all directions"
+   },
+   "2": {
+    "why": "Their popularity came from being reliable and easy to light, not from any nice smell.",
+    "where": "Their reliability made them immensely popular."
+   },
+   "3": {
+    "why": "Pasch put red phosphorus on the box and kept the other ingredients in the match head, so they met only on striking.",
+    "where": "His crucial innovation was to separate the reactive ingredients."
+   },
+   "4": {
+    "why": "The Lundström brothers improved and sold Pasch's design, but the passage never says whether they worked with him personally.",
+    "where": "They refined Pasch’s design and began mass production"
+   },
+   "5": {
+    "why": "The passage says many countries signed the agreement to ban these matches, but gives no information on whether the ban worked.",
+    "where": "signed by many countries to prohibit the manufacture and sale"
+   }
+  },
+  "81bb8038-713e-510c-8590-1673bdafadd1": {
+   "6": {
+    "why": "Besides lighting violently, the early matches gave off a nasty smell as they burned.",
+    "where": "the burning process produced a highly unpleasant odour"
+   },
+   "7": {
+    "why": "Daily contact with white phosphorus vapour caused workers' jawbones to decay, an illness known by this nickname.",
+    "where": "or ‘phossy jaw’, which caused the bone to decay"
+   },
+   "8": {
+    "why": "The clever idea was keeping the chemicals apart, some on the box and others in the match head.",
+    "where": "to separate the reactive ingredients"
+   },
+   "9": {
+    "why": "The 1855 Paris prize made the Swedish industry known around the world as a leader.",
+    "where": "This international recognition helped establish the Swedish match industry"
+   }
+  },
+  "3f05fe1d-62dd-51cb-888b-67f88a8bdaf7": {
+   "10": {
+    "why": "The passage says who the factory workers often were, just before it describes the illness they suffered from.",
+    "where": "workers in match factories, who were often women and children"
+   },
+   "11": {
+    "why": "Pasch placed the striking surface together with this less toxic form of phosphorus on the outside of the box.",
+    "where": "the most reactive chemical, red phosphorus"
+   },
+   "12": {
+    "why": "The Swedish match received its prize for safety and quality at the World's Fair held in this city.",
+    "where": "at the 1855 World’s Fair in Paris"
+   },
+   "13": {
+    "why": "In 1898 two French chemists found a non-toxic substitute that made safe strike-anywhere matches possible.",
+    "where": "developed a non-toxic alternative using phosphorus sesquisulfide"
+   }
+  },
+  "1d31cd63-438b-59a7-873b-88fcf41a11a0": {
+   "14": {
+    "why": "Paragraph B explains that low blood sugar after a night without food weakens concentration and memory, and breakfast restores it.",
+    "where": "A balanced breakfast restores these glucose levels"
+   },
+   "15": {
+    "why": "Paragraph C says the calm, supervised club gives children a gentle start and can lower early morning worry.",
+    "where": "it can reduce early morning anxiety"
+   },
+   "16": {
+    "why": "Paragraph E describes school budgets, parents' payments, supermarket gifts and charity grants as ways of paying for clubs.",
+    "where": "many rely on a patchwork of parental contributions, supermarket donations"
+   },
+   "17": {
+    "why": "Paragraph F shows the aim moving from fighting child hunger to raising school results as evidence grew.",
+    "where": "They began to be viewed not just as a safety net"
+   }
+  },
+  "d48b9bb8-30b3-5851-83df-216ad49f1066": {
+   "18": {
+    "why": "The passage says breakfast restores glucose, the fuel the brain needs for concentration and memory. Nothing promises an immediate memory boost.",
+    "where": "providing the essential fuel for cognitive function"
+   }
+  },
+  "aed09e67-5fe0-51dc-b7b2-0c1d3852b0a3": {
+   "19": {
+    "why": "The club gives a calm, supervised space between home and lessons, which can ease morning worry. Homework and teachers' preparation are not mentioned.",
+    "where": "a calm, supervised, and structured environment in which to transition"
+   }
+  },
+  "b7782640-11fa-51ac-b202-98fc757bca01": {
+   "20": {
+    "why": "Poorer pupils gained most, but improvements appeared across all groups. The writer says the exact cause is hard to separate.",
+    "where": "but improvements are noted across the board"
+   }
+  },
+  "23cad9fb-a948-55a9-8201-8194e2b2bc7a": {
+   "21": {
+    "why": "The worry is that the state and charities may take over a job usually seen as the family's own.",
+    "where": "responsibilities traditionally seen as belonging to the family"
+   }
+  },
+  "865ac9fc-06fa-5102-a4c3-4766c521b13a": {
+   "22": {
+    "why": "The club gives children an orderly, peaceful place to settle before lessons begin.",
+    "where": "a calm, supervised, and structured environment"
+   },
+   "23": {
+    "why": "The informal time with friends and staff helps children build abilities that matter in class as much as knowledge.",
+    "where": "help develop social skills that are as crucial for success"
+   },
+   "24": {
+    "why": "The research links the clubs to better results, with two extra months of progress in reading and maths.",
+    "where": "the correlation with improved academic performance is strong"
+   },
+   "25": {
+    "why": "Some schools can pay for their clubs out of their own main money, while others need outside help.",
+    "where": "some schools can absorb the costs into their main school budget"
+   },
+   "26": {
+    "why": "Schools without enough money of their own combine parents' payments with gifts and grants from outside bodies.",
+    "where": "parental contributions, supermarket donations, and grants from charitable partners"
+   }
+  },
+  "e1c3c697-e444-5c05-9576-bed26f9b159a": {
+   "33": {
+    "why": "The writer argues that international travel burdens the host region more, so a higher fee can help pay for that damage.",
+    "where": "a contribution towards mitigating the broader, systemic costs"
+   },
+   "34": {
+    "why": "The writer calls money being lost to corruption a problem of management, not a weakness in the idea itself.",
+    "where": "not fundamental defects in the concept of tiered pricing itself"
+   },
+   "35": {
+    "why": "Local residents are discussed as paying less, but nothing is said about whether they support the two-price system.",
+    "where": "to contribute more to its upkeep than a local resident"
+   },
+   "36": {
+    "why": "The last paragraph says the fee works best as one part of a wider plan with limits, timed entry and more.",
+    "where": "most effective when it is part of a comprehensive sustainable tourism strategy"
+   }
+  },
+  "963d893b-62ca-5bbb-ba4a-f1711d7b0b1f": {
+   "37": {
+    "why": "The writer says foreign visitors' flights and demands on infrastructure justify asking them to pay more, as a contribution rather than a penalty.",
+    "where": "can be seen not as a penalty, but as a contribution"
+   }
+  },
+  "94ceb705-90e7-582b-8d77-686e91970896": {
+   "38": {
+    "why": "A higher price for the biggest group of visitors reduces overall numbers and eases crowding, rather than simply raising money.",
+    "where": "a site can moderate overall numbers and relieve pressure during peak seasons"
+   }
+  },
+  "a9a9f8f7-a82e-51fa-a71d-c3b2ea1dfcf8": {
+   "39": {
+    "why": "The writer admits the risk but says it depends on how the system is run, not on the idea of two prices.",
+    "where": "The challenge lies in designing the system correctly."
+   }
+  },
+  "8e01aa2e-09bb-5350-97c1-a97cc31fd93a": {
+   "40": {
+    "why": "The conclusion rejects a simple yes or no and supports the fee as one part of managing sites as a whole.",
+    "where": "how to integrate it into a holistic model of stewardship"
+   }
+  }
+ }
+}

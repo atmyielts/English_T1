@@ -1,0 +1,381 @@
+{
+ "mock": "36",
+ "units": {
+  "6246911d-b6c6-54e9-b52a-31caadea9d90": {
+   "1": {
+    "why": "He gives his surname and spells it straight afterwards, so copy the letters in order.",
+    "where": "It's Hawley. That's H-A-W-L-E-Y"
+   },
+   "2": {
+    "why": "He first says a number ending 311, then corrects himself because he recently changed it.",
+    "where": "It's 07945 882 312"
+   },
+   "3": {
+    "why": "He had looked at the intermediate class online but decides an easier level suits someone who cooks only basic meals.",
+    "where": "the beginners level would be much better for me"
+   },
+   "4": {
+    "why": "The 2nd of April is the usual start, but a holiday has moved this block a week later.",
+    "where": "the next one actually kicks off on the 9th of April"
+   },
+   "5": {
+    "why": "He does not want a big group, and the receptionist gives the upper limit for the beginners class.",
+    "where": "a maximum of 8 students"
+   },
+   "6": {
+    "why": "Forty pounds is the normal price; the special rate running now makes each class cheaper.",
+    "where": "it's just 35 pounds per class"
+   },
+   "7": {
+    "why": "He asks about extra purchases and hears that the fee already covers these, so no shopping is needed.",
+    "where": "the fee covers all your ingredients"
+   },
+   "8": {
+    "why": "Aprons and equipment are provided, but boxes for taking food home are not.",
+    "where": "remember to bring your own containers"
+   },
+   "9": {
+    "why": "The classes are inside this building on Station Road; the road name is not needed here.",
+    "where": "inside the community centre on Station Road"
+   },
+   "10": {
+    "why": "He searched online for clubs, but what made him call was hearing about someone's baking course.",
+    "where": "a friend mentioned they had taken a baking course"
+   }
+  },
+  "0fe3053b-8766-58a7-a73f-63eb167736e6": {
+   "11": {
+    "why": "Supermarkets are the usual source and gardens may help in summer, but this month's food mainly comes from elsewhere.",
+    "where": "a major restaurant supplier had a surplus"
+   }
+  },
+  "e004ca8b-bd80-5c47-93c8-38d3facebf97": {
+   "12": {
+    "why": "Aprons are optional and heavy boots are not needed. Only one item has \"no exceptions\".",
+    "where": "absolutely mandatory for everyone to wear a hairnet"
+   }
+  },
+  "ca3b5585-3a26-5525-8320-8120cb389710": {
+   "13": {
+    "why": "The manager's office got too crowded and bags under tables could trip people, so another place is used.",
+    "where": "please use the lockers by the entrance"
+   }
+  },
+  "817c3af4-eaf9-5dd2-bb7a-ade5d031e82c": {
+   "14": {
+    "why": "Queuing at the counter was the old way and self-service was rejected for hygiene. Staff now carry the plates.",
+    "where": "our volunteers bring food directly to the tables"
+   }
+  },
+  "edea801f-17e8-504c-a73b-d48c73b51690": {
+   "15": {
+    "why": "The early shift handles raw ingredients, so a certificate about clean and safe food handling is required.",
+    "where": "must have a valid hygiene certificate"
+   },
+   "16": {
+    "why": "The second shift deals with what arrives at the back door.",
+    "where": "This involves sorting deliveries"
+   },
+   "17": {
+    "why": "The lunch shift meets the public, and the key requirement is a warm manner towards the people eating.",
+    "where": "you must be friendly with our guests"
+   },
+   "18": {
+    "why": "After lunch, this is what the cleanup shift mainly washes, using the right chemicals from the cupboard.",
+    "where": "Your main task will be cleaning the floors"
+   },
+   "19": {
+    "why": "The late afternoon volunteers make this for the next day, following the recipe exactly.",
+    "where": "volunteers are preparing soup for the following day"
+   },
+   "20": {
+    "why": "The last short shift moves the bags to the outside bins before locking the back gate.",
+    "where": "focused on taking out the rubbish"
+   }
+  },
+  "da064257-e486-57d7-bac6-881016a64a2e": {
+   "21": {
+    "why": "Parents still control most of younger children's meals, while teenagers are starting to choose for themselves.",
+    "where": "they're just starting to make independent decisions"
+   }
+  },
+  "6f0f5eb6-d570-58a1-9585-e97889189a3c": {
+   "22": {
+    "why": "Sample sizes were large. The problem was asking people to recall meals days later, which leads to guessing.",
+    "where": "The reliance on memory makes the data unreliable"
+   }
+  },
+  "48b4f7b7-54ac-57e9-b6b5-3f96cb0fb1fd": {
+   "23": {
+    "why": "An app is rejected and photos are only helpful. The main advice is to include days when routines change.",
+    "where": "You absolutely must capture data over the weekend"
+   }
+  },
+  "ddad240f-4931-53bb-9d33-0fb211f014f3": {
+   "24": {
+    "why": "Schools would take months and social media cannot confirm who is local, so they will go through coaches.",
+    "where": "we're going to reach out to youth sports clubs"
+   }
+  },
+  "d94ad6b7-6a12-554f-b25c-f4ec346f85ef": {
+   "25": {
+    "why": "Cash is difficult under university rules and they are not qualified to give nutrition advice, leaving tickets.",
+    "where": "we'll offer cinema tickets instead"
+   }
+  },
+  "730f0979-8a18-5fc5-a566-93681ea6e722": {
+   "31": {
+    "why": "The tongue is the obvious place, and the throat was only an early idea; receptors were actually found lower down.",
+    "where": "functional taste receptors in the stomach"
+   },
+   "32": {
+    "why": "Supertasters accept sweet and salty foods, but they really avoid things like broccoli and black coffee.",
+    "where": "they exhibit a profound aversion to bitterness"
+   },
+   "33": {
+    "why": "Flavour compounds from the mother's food pass into the liquid around the unborn baby.",
+    "where": "They actually pass directly into the amniotic fluid"
+   },
+   "34": {
+    "why": "Newborns are not ready for savoury or sour tastes; all of them like what breast milk offers.",
+    "where": "newborns are universally drawn to sweetness"
+   },
+   "35": {
+    "why": "A child may need to meet a new food up to fifteen times before accepting it.",
+    "where": "up to fifteen exposures to a completely novel food"
+   },
+   "36": {
+    "why": "Each cuisine is known by its own blend of these, such as tomatoes, chilies and lime in Mexico.",
+    "where": "characterized by a specific blend of seasonings"
+   },
+   "37": {
+    "why": "Hiding bad meat was the old explanation; the real reason is that spices kill these.",
+    "where": "a highly effective way to kill off bacteria"
+   },
+   "38": {
+    "why": "People may refuse a tasty food because of how it feels in the mouth.",
+    "where": "reject certain foods entirely because of the texture"
+   },
+   "39": {
+    "why": "With a boss people may eat less; with this company they stay longer at the table and eat more.",
+    "where": "portion sizes increase significantly when we share a meal with friends"
+   },
+   "40": {
+    "why": "Genetics and history are already understood; the next studies will test how flavours change the way people feel.",
+    "where": "alter a person's mood"
+   }
+  },
+  "e53758f6-3684-56a5-b989-5034615fed0e": {
+   "1": {
+    "why": "Removing the fruit layers and drying the bean are named together as the purpose of processing.",
+    "where": "to remove the various layers of fruit surrounding the bean"
+   },
+   "2": {
+    "why": "The statement reverses the history: drying the whole cherry is the oldest way, and washing is more modern.",
+    "where": "The dry method is the oldest and simplest technique"
+   },
+   "3": {
+    "why": "Raking and turning during the day stops fermentation and makes the drying even.",
+    "where": "they must be raked and turned throughout the day"
+   },
+   "4": {
+    "why": "The method began in Costa Rica and is gaining popularity, but nothing says it is now the most used there.",
+    "where": "Originating in Costa Rica, this method acts as a compromise"
+   },
+   "5": {
+    "why": "Polishing is for appearance only; the passage says directly that the flavour gets no better.",
+    "where": "though it does not improve flavour"
+   }
+  },
+  "de50cb80-42b2-5c95-bb16-56d5305ba181": {
+   "6": {
+    "why": "Turning the cherries keeps them from starting to ferment while they dry in the sun.",
+    "where": "To prevent the cherries from fermenting"
+   },
+   "7": {
+    "why": "After skin and most pulp are squeezed off, this honey-like layer still covers the bean.",
+    "where": "a sticky, honey-like layer called mucilage"
+   },
+   "8": {
+    "why": "Compared with dry-processed coffee, washed coffee is described as cleaner, brighter and more acidic.",
+    "where": "a cleaner, brighter flavour and higher acidity"
+   },
+   "9": {
+    "why": "The extra step is about how the beans look, not how the drink tastes.",
+    "where": "for aesthetic reasons, though it does not improve flavour"
+   }
+  },
+  "fa262603-d4be-5c7a-b6fe-11aac9c59054": {
+   "10": {
+    "why": "These tables let air move better under the cherries than concrete or brick patios do.",
+    "where": "raised tables known as 'African beds'"
+   },
+   "11": {
+    "why": "Leaving beans in the tanks too long gives the coffee an unpleasant sharp taste.",
+    "where": "can impart undesirable sour flavours"
+   },
+   "12": {
+    "why": "The passage says the honey or semi-washed process started in this Central American country.",
+    "where": "Originating in Costa Rica, this method"
+   },
+   "13": {
+    "why": "After grading, the beans go into bags, and the passage names the usual material of the 60-kilogram sacks.",
+    "where": "traditionally 60-kilogram jute sacks"
+   }
+  },
+  "189845cf-adf0-5afc-9b72-999bd1c05f11": {
+   "14": {
+    "why": "Signs and road markings, the commonest warnings, are said to work unevenly because drivers may ignore them.",
+    "where": "Their effect is inconsistent"
+   },
+   "15": {
+    "why": "Here the drawbacks of raised or narrowed roads include slowing down ambulances and similar vehicles.",
+    "where": "delaying emergency service vehicles"
+   },
+   "16": {
+    "why": "Flashing and speed-display devices may lose their effect as local drivers get used to them.",
+    "where": "their influence diminishes over time as local drivers become accustomed"
+   },
+   "17": {
+    "why": "Crossing guards mean regular wages, while infrastructure needs one large payment at the start.",
+    "where": "instead of a large one-time capital outlay"
+   }
+  },
+  "95cfddb0-45ba-5cf0-b9ee-c3abda98cf7e": {
+   "18": {
+    "why": "Signs and markings only ask drivers to slow down; without enforcement or barriers, many do not.",
+    "where": "their effectiveness is contingent on driver compliance"
+   }
+  },
+  "86c040b2-ef97-5f07-95d0-36563bc8b4c7": {
+   "19": {
+    "why": "Humps and narrowed roads can also delay ambulances and fire engines. Cost is called higher, not lower.",
+    "where": "delaying emergency service vehicles"
+   }
+  },
+  "4ef0bbf8-393b-5765-a752-9a1614ea5e7b": {
+   "20": {
+    "why": "The effect is strong at first and then fades because local drivers get used to the signs.",
+    "where": "their influence diminishes over time"
+   }
+  },
+  "87ece8ff-301e-51e0-834f-12486a177613": {
+   "21": {
+    "why": "Guards are paid wages again and again, whereas building work is mostly paid for once.",
+    "where": "guards represent ongoing running costs in the form of wages"
+   }
+  },
+  "61c3338d-3951-5897-87d5-479c3e6c011a": {
+   "22": {
+    "why": "Moving on from roads and equipment, paragraph E says people themselves remain central to safety at the gate.",
+    "where": "the human element remains a cornerstone of school-gate safety"
+   },
+   "23": {
+    "why": "A guard is a person in charge who is clearly there, which a fixed sign cannot copy.",
+    "where": "provides a dynamic and authoritative presence"
+   },
+   "24": {
+    "why": "Seeing someone manage the crossing changes the way people at the wheel act.",
+    "where": "fundamentally alters driver behaviour"
+   },
+   "25": {
+    "why": "Guards work well, but only during the short periods when they are on duty.",
+    "where": "this is constrained to their limited hours"
+   },
+   "26": {
+    "why": "Wages must keep being paid, unlike a single building payment.",
+    "where": "guards represent ongoing running costs"
+   }
+  },
+  "3ee5ac2f-1c8d-5a9b-85b4-e6b03d15fcf8": {
+   "27": {
+    "why": "Saved commuting time, lower costs and more control over the day are listed as concrete gains for staff.",
+    "where": "The appeal for employees is, on the surface, unambiguous"
+   },
+   "28": {
+    "why": "Early figures showed steady or higher output, but the writer doubts that they measured what really matters.",
+    "where": "a reliance on these findings is problematic"
+   },
+   "29": {
+    "why": "Juniors learning by watching and chance links between departments are what disappear without a shared office.",
+    "where": "the erosion of social capital"
+   },
+   "30": {
+    "why": "Virtual chats and social mixers are meant to replace office life, but the writer questions whether they work.",
+    "where": "their effectiveness remains questionable"
+   },
+   "31": {
+    "why": "A badly run mix of office and home can treat staff unequally and waste journeys.",
+    "where": "risks creating a two-tier workforce"
+   },
+   "32": {
+    "why": "The closing paragraph asks why people should go in at all, and imagines the office as a \"hub\".",
+    "where": "the office is not a default destination but a deliberate one"
+   }
+  },
+  "5a5c030e-c244-50b1-ab8d-08cd03b6db45": {
+   "33": {
+    "why": "The writer calls relying on those results problematic, because knowledge work is very hard to measure.",
+    "where": "a reliance on these findings is problematic"
+   },
+   "34": {
+    "why": "Far from hopeful, the writer says digital efforts feel forced and doubts that they work.",
+    "where": "their effectiveness remains questionable"
+   },
+   "35": {
+    "why": "Staff in the office may be seen as more committed and get better chances than remote colleagues.",
+    "where": "A poorly designed hybrid system risks creating a two-tier workforce"
+   },
+   "36": {
+    "why": "The passage discusses organisations in general and never compares small new firms with large companies.",
+    "where": "the long-term health of an organisation"
+   }
+  },
+  "bf83a484-61d2-591f-b997-bf32ae647059": {
+   "37": {
+    "why": "Counting code, reports or calls may not show real value. Commuting savings are about employees, not these studies.",
+    "where": "can be misleading proxies for true value creation"
+   }
+  },
+  "ee050be0-ba59-5a33-b888-9801323a9b51": {
+   "38": {
+    "why": "Screen tiredness is mentioned, but the \"fundamental difference\" is that planned chats rarely lead to accidental finds.",
+    "where": "does not carry the same potential for accidental discovery"
+   }
+  },
+  "a66a7a78-04c9-556f-ac45-815fcaccbd59": {
+   "40": {
+    "why": "The writer wants the office used on purpose for shared work such as workshops and mentoring, with solo tasks done remotely.",
+    "where": "It becomes a 'hub' for specific activities that thrive on co-location"
+   }
+  },
+  "3105657b-32e9-58b2-aeae-c0bef5089314": {
+   "26": {
+    "why": "Teenagers' odd sleep hours are raised first, but the bigger worry is that they leave this until much later.",
+    "where": "them simply forgetting to record the information when they eat"
+   },
+   "27": {
+    "why": "A glass of juice can be large or small, so the trouble with drinks is judging how much.",
+    "where": "confusion over portion sizes is going to skew"
+   },
+   "28": {
+    "why": "Fear of being judged for eating crisps and chocolate may make them leave snacks out.",
+    "where": "reluctance to admit unhealthy choices"
+   },
+   "29": {
+    "why": "Writing only \"cereal\" is not enough; the exact brand and product name are needed.",
+    "where": "the lack of detail in descriptions is the main trap"
+   },
+   "30": {
+    "why": "Rating mood every two hours is dull, so they may tick the same box all week.",
+    "where": "I'm worried about boredom with the task"
+   }
+  },
+  "17805d92-e5c1-5b2d-ba00-c7b04ec4db60": {
+   "39": {
+    "why": "Workers may travel in and then find that the people they need are not there, so they end up on video calls. Busy managers, desks and travel costs are not mentioned.",
+    "where": "only to find their key collaborators are working from home that day"
+   }
+  }
+ }
+}

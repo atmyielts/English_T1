@@ -1,0 +1,290 @@
+{
+ "mock": "06",
+ "repairs": [
+  {
+   "unit": "11117ca0-0a51-550c-9f15-eb9ad9538beb",
+   "q": "3",
+   "op": "add_answers",
+   "values": [
+    "19th of May"
+   ],
+   "reason": "The form the speaker uses."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "11",
+   "op": "replace_text",
+   "old": "11. Ticket Collection {{11}}",
+   "new": "11. Booked tickets are collected {{11}}",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "12",
+   "op": "replace_text",
+   "old": "12. Cloakroom {{12}}",
+   "new": "12. Coats can be left {{12}}",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "13",
+   "op": "replace_text",
+   "old": "13. Interval Drinks Desk {{13}}",
+   "new": "13. Interval drinks can be pre-ordered {{13}}",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "14",
+   "op": "replace_text",
+   "old": "14. Accessible Lift {{14}}",
+   "new": "14. The step-free lift is found {{14}}",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "15",
+   "op": "replace_text",
+   "old": "15. Merchandise Stand {{15}}",
+   "new": "15. Programmes and souvenirs are sold {{15}}",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "11",
+   "op": "replace_text",
+   "old": "Choose FIVE letters, A-H. Write the correct letter next to Questions 11-15.",
+   "new": "Where in the theatre foyer is each of the following? Choose FIVE answers, A-H, and write the correct letter next to Questions 11-15.",
+   "reason": "New options are places."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "14",
+   "op": "replace_text",
+   "old": "Accessible Lift",
+   "new": "on the left wall, halfway between the doors and the cafe",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "12",
+   "op": "replace_text",
+   "old": "Cloakroom",
+   "new": "in a corner behind the main staircase, on the left",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "13",
+   "op": "replace_text",
+   "old": "Interval Drinks Desk",
+   "new": "at the back, next to the cafe on the right",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "15",
+   "op": "replace_text",
+   "old": "Merchandise Stand",
+   "new": "in the middle of the foyer, in front of the cafe seats",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "12",
+   "op": "replace_text",
+   "old": "Restaurant",
+   "new": "downstairs, in the basement of the building",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "11",
+   "op": "replace_text",
+   "old": "Ticket Collection",
+   "new": "against the wall, just to the right of the entrance",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "11",
+   "op": "replace_text",
+   "old": "Toilets",
+   "new": "straight ahead of the entrance, at the main desk",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "d3c288c6-31ea-5649-9309-6782c970ce6b",
+   "q": "13",
+   "op": "replace_text",
+   "old": "VIP Lounge",
+   "new": "at the back, next to the cafe on the left",
+   "reason": "The old statement-style options only repeated the question names."
+  },
+  {
+   "unit": "ba2b3441-3f0b-5e11-acbd-1bafcf4cad8a",
+   "q": "18",
+   "op": "add_answers",
+   "values": [
+    "children",
+    "kids"
+   ],
+   "reason": "The speaker says to bring the kids."
+  },
+  {
+   "unit": "145b3dff-e922-55fc-ae9d-cacf5b589757",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "engravings",
+    "wood engravings"
+   ],
+   "reason": "Printed pictures named in the talk."
+  },
+  {
+   "unit": "145b3dff-e922-55fc-ae9d-cacf5b589757",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "artistic vision"
+   ],
+   "reason": "Same passage of the talk."
+  },
+  {
+   "unit": "145b3dff-e922-55fc-ae9d-cacf5b589757",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "visual evidence",
+    "objectivity"
+   ],
+   "reason": "Both stated in the closing lines."
+  },
+  {
+   "unit": "5671b15f-3f74-5338-aacf-c6c4f1d3e11e",
+   "q": "5",
+   "op": "replace_text",
+   "old": "An academic scientist was the first person to claim the prize offered by the Longitude Act.",
+   "new": "The problem of finding longitude at sea was solved by a university professor.",
+   "reason": "Nobody formally claimed the prize, so the old statement allowed NOT GIVEN."
+  },
+  {
+   "unit": "3ad712fd-1f4d-5298-81dc-a8d993161689",
+   "q": "6",
+   "op": "replace_text",
+   "old": "the component that managed the speed of the descending weight was",
+   "new": "the component that controlled the release of power from the descending weight was",
+   "reason": "The foliot also \"regulated speed\"."
+  },
+  {
+   "unit": "3ad712fd-1f4d-5298-81dc-a8d993161689",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "bell"
+   ],
+   "reason": "Completes \"its ___\"."
+  },
+  {
+   "unit": "3ad712fd-1f4d-5298-81dc-a8d993161689",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "prize"
+   ],
+   "reason": "Completes \"A ___\"."
+  },
+  {
+   "unit": "d63d960e-a15d-5955-9d09-278105933539",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "pendulum"
+   ],
+   "reason": "Without the article."
+  },
+  {
+   "unit": "d63d960e-a15d-5955-9d09-278105933539",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "minute hand",
+    "the minute hand"
+   ],
+   "reason": "Article variants."
+  },
+  {
+   "unit": "d63d960e-a15d-5955-9d09-278105933539",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "longitude"
+   ],
+   "reason": "The thing that was difficult."
+  },
+  {
+   "unit": "d63d960e-a15d-5955-9d09-278105933539",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "a balance wheel",
+    "the balance wheel"
+   ],
+   "reason": "Article variants."
+  },
+  {
+   "unit": "bffe730a-5bf0-5d67-a79e-b093358fc891",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "courier"
+   ],
+   "reason": "Completes \"a contracted ___\"."
+  },
+  {
+   "unit": "passage-2",
+   "q": "14",
+   "op": "replace_text",
+   "old": "According to air transport specialist SITA, 19 million bags were mishandled in one recent year, a fraction",
+   "new": "Industry figures show that tens of millions of bags are mishandled in a busy year, a fraction",
+   "reason": "The 19 million figure could not be trusted."
+  },
+  {
+   "unit": "passage-2",
+   "q": "14",
+   "op": "replace_text",
+   "old": "a mishandling rate of less than half a percent",
+   "new": "a mishandling rate of under one percent",
+   "reason": "Recent industry rates are above half a percent."
+  },
+  {
+   "unit": "11117ca0-0a51-550c-9f15-eb9ad9538beb",
+   "q": "10",
+   "op": "replace_text",
+   "old": "Payment method: company {{10}}",
+   "new": "Payment: the company will be sent an {{10}}",
+   "reason": "\"Bank transfer\" fitted the old line."
+  },
+  {
+   "unit": "d63d960e-a15d-5955-9d09-278105933539",
+   "q": "10",
+   "op": "replace_text",
+   "old": "What scientific principle did Christiaan Huygens use to make clocks more accurate?",
+   "new": "For about how many years was the verge and foliot the standard technology?",
+   "reason": "Statement 4 gave the old answer away."
+  },
+  {
+   "unit": "d63d960e-a15d-5955-9d09-278105933539",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "400",
+    "400 years",
+    "nearly 400 years",
+    "almost 400 years"
+   ],
+   "reason": "New question."
+  }
+ ]
+}
