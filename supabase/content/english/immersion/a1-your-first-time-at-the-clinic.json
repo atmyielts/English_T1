@@ -51,14 +51,14 @@
           "explanation": "“Give the form to Petra at desk 2.”"
         },
         {
-          "prompt": "What must you do with your phone?",
+          "prompt": "Your friend Tomas was here last year. Where does he go?",
           "options": [
-            "Leave it on the table",
-            "Turn off the sound",
-            "Give it to Petra"
+            "To desk 2",
+            "To desk 1",
+            "To the table with the forms"
           ],
           "answer_index": 1,
-          "explanation": "The last line says: “Please turn off the sound on your phone.”"
+          "explanation": "“Were you here before? Please go to desk 1.”"
         }
       ]
     },
@@ -152,12 +152,12 @@
     {
       "kind": "reply",
       "title": "Write to your friend",
-      "instructions": "You see the doctor at half past ten, so you will be late. Tell Tomas where you are and why. Then give him a new time for lunch.",
-      "prompt_text": "Tomas: Are you at home? Let’s have lunch at eleven!",
+      "instructions": "The man before you sees the doctor at half past ten, and you see him at eleven. So you will be late. Tell Tomas where you are and why. Then give him a new time for lunch.",
+      "prompt_text": "Tomas: Are you at home? Let’s have lunch at half past eleven!",
       "estimated_minutes": 3,
       "min_words": 14,
       "goal": "Tomas knows where his friend is and when they can meet.",
-      "model_answer": "Hi Tomas! I am not at home. I am at the clinic because my foot hurts. I see the doctor at half past ten. Can we meet at one?",
+      "model_answer": "Hi Tomas! I am not at home. I am at the clinic because my foot hurts. I see the doctor at eleven. Can we meet at one?",
       "points": [
         {
           "label": "Say where you are",

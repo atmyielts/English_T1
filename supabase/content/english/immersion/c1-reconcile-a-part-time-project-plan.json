@@ -76,7 +76,6 @@
         {
           "label": "Explain why the shared time matters",
           "any": [
-            "overlap",
             "fifteen minutes",
             "15 minutes",
             "together",
@@ -85,7 +84,21 @@
             "only time",
             "only moment",
             "share*",
-            "each other"
+            "each other",
+            "quarter of an hour",
+            "both shifts",
+            "both of our",
+            "both of the",
+            "shifts",
+            "overlap*",
+            "same time",
+            "in the building",
+            "see each other",
+            "meet",
+            "talk to",
+            "the only",
+            "both groups",
+            "side by side"
           ]
         },
         {

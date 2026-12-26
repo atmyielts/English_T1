@@ -136,7 +136,7 @@
     },
     {
       "title": "Say hello at the door",
-      "instructions": "You arrive at Malika's house. Her father opens the door. Say hello, say who you are, and give him the bread.",
+      "instructions": "You arrive at Malika's house. Her father opens the door. Say hello, say who you are, and give him your present: some bread from the bazaar.",
       "prompt_text": "Malika’s father: Come in, come in! It’s cold outside.",
       "estimated_minutes": 2,
       "target_skill_key": "speaking.task_completion",
@@ -181,7 +181,8 @@
             "non",
             "present",
             "take this",
-            "here you are"
+            "here you are",
+            "here you’re"
           ]
         }
       ],

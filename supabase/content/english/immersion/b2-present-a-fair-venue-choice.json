@@ -44,7 +44,7 @@
         {
           "prompt": "What was missing on the voting page?",
           "options": [
-            "The number of guests",
+            "The address of each place",
             "The price of each place",
             "The fact that there is no lift"
           ],
@@ -116,7 +116,8 @@
             "wheelchair*",
             "ground floor",
             "step free",
-            "forgot to"
+            "forgot to",
+            "did not mention"
           ]
         },
         {
@@ -164,7 +165,8 @@
             "important",
             "it’s kind",
             "kind of you",
-            "i see"
+            "i see",
+            "it is kind"
           ]
         },
         {
@@ -186,7 +188,9 @@
             "mistake",
             "our fault",
             "didn’t mention",
-            "elevator"
+            "elevator",
+            "did not tell",
+            "did not mention"
           ]
         },
         {
@@ -241,7 +245,8 @@
             "vote again",
             "ask them",
             "tell them",
-            "join"
+            "join",
+            "let us"
           ]
         }
       ]

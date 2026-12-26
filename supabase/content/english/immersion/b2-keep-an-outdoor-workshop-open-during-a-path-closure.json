@@ -58,8 +58,8 @@
             "54 euros",
             "90 euros"
           ],
-          "answer_index": 0,
-          "explanation": "If half of them, six people, want their money back, it’s 540 euros at most, so one place costs 90 euros."
+          "answer_index": 2,
+          "explanation": "Ben says that half of them, so six people, might want their money back, and that would be 540 euros. 540 divided by six is 90."
         },
         {
           "prompt": "Which of Mr Holm’s arguments misses the point?",
@@ -96,7 +96,8 @@
             "won’t be able",
             "not be able",
             "no lake",
-            "not at the"
+            "not at the",
+            "can not go"
           ]
         },
         {
@@ -114,18 +115,32 @@
           "any": [
             "money back",
             "refund*",
-            "full price",
             "cancel*",
-            "return your",
             "another date",
-            "other date",
             "july",
-            "free to",
             "if you’d rather",
             "if you don’t want",
             "choose",
-            "90 euros",
-            "pay back"
+            "pay back",
+            "your money",
+            "the money",
+            "get your",
+            "you can get",
+            "like to do",
+            "you’d like",
+            "prefer*",
+            "or you can",
+            "you can still",
+            "you can also",
+            "up to you",
+            "your choice",
+            "decide*",
+            "option*",
+            "90",
+            "either",
+            "would rather",
+            "if you do not want",
+            "you would like"
           ]
         },
         {
@@ -144,7 +159,8 @@
             "tell us",
             "write to us",
             "please reply",
-            "please answer"
+            "please answer",
+            "let’s know"
           ]
         }
       ]
@@ -174,7 +190,9 @@
             "i’m afraid",
             "not allowed",
             "closed",
-            "no exceptions"
+            "can not",
+            "will not",
+            "i am afraid"
           ]
         },
         {
@@ -222,7 +240,8 @@
             "show you",
             "help you",
             "with your wife",
-            "telescope"
+            "telescope",
+            "why do not you"
           ]
         }
       ]

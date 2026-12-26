@@ -216,7 +216,9 @@
             "consider*",
             "not certain",
             "might",
-            "may not"
+            "may not",
+            "can not promise",
+            "can not guarantee"
           ]
         }
       ]

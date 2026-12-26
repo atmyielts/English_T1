@@ -155,14 +155,14 @@
     },
     {
       "title": "At the office",
-      "instructions": "The office has found your backpack and called you. You are at the Lost Property Office. Tell the worker why you are there and describe your bag.",
+      "instructions": "The office has found your backpack and called you. The two books and the notebook are in it, but your laptop charger isn’t. You are at the Lost Property Office. Say why you are there and describe your bag. Then ask about the charger.",
       "prompt_text": "Office worker: Good morning. How can I help you?",
       "estimated_minutes": 3,
       "target_skill_key": "speaking.task_completion",
       "kind": "speak",
       "accent": null,
       "questions": [],
-      "goal": "Explain why you came and describe your bag.",
+      "goal": "The worker brings you the right bag and looks for the charger.",
       "points": [
         {
           "label": "say what you lost",
@@ -192,9 +192,16 @@
             "notebook",
             "51"
           ]
+        },
+        {
+          "label": "ask about the charger",
+          "any": [
+            "charger*",
+            "cable*"
+          ]
         }
       ],
-      "model_answer": "Good morning. I left my backpack on the number 51 bus yesterday. Rustam called me this morning. It's blue and there are two books in it.",
+      "model_answer": "Good morning. I left my backpack on the number 51 bus yesterday, and Rustam called me this morning. It’s blue, and there are two books in it. My laptop charger was in it too. Did anybody find a charger on the bus?",
       "min_words": null
     }
   ]

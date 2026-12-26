@@ -105,7 +105,7 @@
     },
     {
       "title": "Summarise and move to a decision",
-      "instructions": "As chair, summarise both positions neutrally and propose how the meeting should reach a decision.",
+      "instructions": "Two residents have spoken. Mrs Usmonova, on the ninth floor, couldn’t leave her flat for three days in January, when the lift was out of order. Mr Brown says that the lift is safe at present, while the children are playing on broken equipment right now. As chair, summarise both positions neutrally and propose how the meeting should reach a decision.",
       "prompt_text": "Resident: So, chair, where are we? Can we decide now?",
       "estimated_minutes": 4,
       "target_skill_key": "speaking.task_completion",
@@ -150,21 +150,23 @@
           "label": "propose a procedure",
           "any": [
             "majority",
-            "show of hands",
-            "vote",
             "ballot",
-            "households",
             "proposal",
             "option a",
             "option b",
-            "one vote",
-            "per household",
-            "hands",
             "paper",
             "decide by",
-            "each flat",
-            "every flat",
-            "raise your"
+            "vote*",
+            "voting",
+            "hand*",
+            "rais*",
+            "half",
+            "household*",
+            "flat",
+            "flats",
+            "decides",
+            "per family",
+            "count*"
           ]
         }
       ],

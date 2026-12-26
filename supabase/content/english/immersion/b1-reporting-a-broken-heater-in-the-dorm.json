@@ -106,7 +106,7 @@
     },
     {
       "title": "Fill in the maintenance form",
-      "instructions": "Write the description for the online form. Give your room number, describe the problem and since when, say it is urgent, and say when a technician can come in.",
+      "instructions": "You live in room 214, Block C. Write the description for the online form. Give your room number, describe the problem and since when, say it is urgent, and say when a technician can come in.",
       "prompt_text": "Maintenance request – Description of the problem:",
       "estimated_minutes": 7,
       "target_skill_key": "writing.task_completion",
@@ -136,7 +136,8 @@
             "not working",
             "doesn't work",
             "broken",
-            "stopped"
+            "stopped",
+            "does not work"
           ]
         },
         {
@@ -162,7 +163,8 @@
             "after",
             "between",
             "available",
-            "i'm in"
+            "i'm in",
+            "i am in"
           ]
         }
       ],
@@ -171,7 +173,7 @@
     },
     {
       "title": "Follow up by phone",
-      "instructions": "Two days later, nobody has come. Call the housing office. Give your reference number, explain the situation briefly and ask what will happen next.",
+      "instructions": "Two days later, nobody has come. Call the housing office. Your reference number is 5512. Give the number, explain the situation briefly and ask what will happen next.",
       "prompt_text": "Housing office: Good morning, student housing. How can I help?",
       "estimated_minutes": 3,
       "target_skill_key": "speaking.task_completion",
@@ -186,7 +188,10 @@
             "reference",
             "number",
             "request",
-            "form"
+            "form",
+            "5512",
+            "55 12",
+            "five five one two"
           ]
         },
         {
@@ -199,7 +204,8 @@
             "haven't heard",
             "yet",
             "still",
-            "two days"
+            "two days",
+            "have not heard"
           ]
         },
         {
@@ -212,7 +218,8 @@
             "could someone",
             "today",
             "tomorrow",
-            "how long"
+            "how long",
+            "when’s"
           ]
         }
       ],

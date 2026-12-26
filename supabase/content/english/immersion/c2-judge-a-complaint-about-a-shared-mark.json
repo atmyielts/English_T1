@@ -109,7 +109,8 @@
             "cannot raise",
             "keep the mark",
             "not to change",
-            "no change"
+            "no change",
+            "can’t raise"
           ]
         },
         {
@@ -136,13 +137,16 @@
             "does not show",
             "cannot show",
             "does not record",
-            "only counts",
             "counts",
             "only records",
             "measures",
             "not measure",
             "cannot record",
-            "can record"
+            "can record",
+            "doesn’t show",
+            "can’t show",
+            "doesn’t record",
+            "can’t record"
           ]
         },
         {
@@ -200,13 +204,15 @@
             "log*",
             "type*",
             "only shows",
-            "only counts",
             "figure",
             "other work",
             "the water",
             "measured",
             "river",
-            "part of the work"
+            "part of the work",
+            "does not show",
+            "cannot show",
+            "can not show"
           ]
         },
         {

@@ -26,7 +26,7 @@
       "kind": "read",
       "title": "Read the stock list",
       "instructions": "Two groups are interested, and they don’t want the same things. Compare what is in the store with what each of them can use.",
-      "prompt_text": "There are eight wearable coats, two coats with broken fastenings, and six damaged canvas aprons. The school asks for six wearable coats. The sewing class accepts items that can be taken apart. The theatre can store everything for two more weeks.",
+      "prompt_text": "There are eight wearable coats, two coats with broken fastenings, and six damaged canvas aprons. The school asks for six wearable coats. The sewing class accepts items that can be taken apart. The theatre can store everything for two more weeks. Whatever is still there after that goes to the charity shop in Mill Road, and pieces that belong together must stay together.",
       "estimated_minutes": 4,
       "questions": [
         {
@@ -59,14 +59,14 @@
       "estimated_minutes": 4,
       "questions": [
         {
-          "prompt": "How many wearable coats can the school get without breaking the set?",
+          "prompt": "How long should the two matching coats be kept together for the other group?",
           "options": [
-            "Six",
-            "Two",
-            "Eight"
+            "For one week",
+            "For two weeks",
+            "Until the school has answered"
           ],
           "answer_index": 0,
-          "explanation": "The eight wearable items include two matching ones, leaving six."
+          "explanation": "“Keep matching pieces together for one week.”"
         },
         {
           "prompt": "What information do repair learners need before accepting the donations?",
@@ -130,11 +130,11 @@
       "kind": "reply",
       "title": "Send the sorting plan to volunteers",
       "prompt_text": "Volunteer: We’re collecting on Tuesday. Can you tell us what goes where?",
-      "instructions": "Write a practical note. Say which coats go to the school, what is still on hold and why, and what goes to the repair class. Say what must be written on the damaged pieces. The theatre can store things for two more weeks, so say what happens if nobody takes the set.",
+      "instructions": "Write a practical note. Say which coats go to the school, what is still on hold and why, and what goes to the repair class. Say what must be written on the damaged pieces. The theatre can store things for two more weeks, so say what happens if nobody has taken the set by then.",
       "goal": "The volunteers can sort everything on Tuesday without giving away the set or a damaged coat by mistake.",
       "estimated_minutes": 14,
       "min_words": 60,
-      "model_answer": "Mark six wearable coats for the school and keep the matching set of two on hold until next Tuesday. Offer both coats with broken fastenings and the six damaged canvas aprons to the sewing class, with a note about each fault. If the matching set is released and still unclaimed near the two-week storage limit, offer it as a pair before arranging another destination with the theatre manager.",
+      "model_answer": "Mark six wearable coats for the school. Keep the other two together: they’re a set, and another group may want them, so they’re on hold for a week. The two coats with broken fastenings and the six damaged aprons go to the repair class. Please write on a label what is wrong with each piece. If nobody has taken the set after two weeks, it goes to the charity shop as a pair.",
       "points": [
         {
           "label": "Say what the school gets",
@@ -181,7 +181,12 @@
             "no one",
             "unclaimed",
             "deadline",
-            "end of the month"
+            "charity",
+            "mill road",
+            "still there",
+            "not taken",
+            "by then",
+            "left over"
           ]
         }
       ]

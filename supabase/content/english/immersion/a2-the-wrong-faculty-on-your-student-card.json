@@ -82,7 +82,8 @@
             "not correct",
             "incorrect",
             "isn't right",
-            "error"
+            "error",
+            "is not right"
           ]
         },
         {
@@ -97,7 +98,8 @@
             "piano",
             "exam",
             "can't open",
-            "cannot open"
+            "cannot open",
+            "can not open"
           ]
         },
         {
@@ -114,7 +116,8 @@
             "can i get",
             "can i come",
             "could you",
-            "can you"
+            "can you",
+            "when’s"
           ]
         }
       ]
@@ -172,9 +175,6 @@
           "label": "Say that it is free",
           "any": [
             "free",
-            "don't have to pay",
-            "do not have to pay",
-            "don't need to pay",
             "not pay",
             "shouldn't pay",
             "nothing to pay",
@@ -188,10 +188,11 @@
             "have to pay",
             "must pay",
             "pay nothing",
-            "for free",
             "not eight",
             "doesn’t cost",
-            "costs nothing"
+            "costs nothing",
+            "do not want to pay",
+            "does not cost"
           ]
         },
         {

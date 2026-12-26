@@ -91,7 +91,9 @@
             "isn’t there",
             "gone",
             "mix up",
-            "only one bag"
+            "only one bag",
+            "cannot find",
+            "can not find"
           ]
         },
         {
@@ -122,7 +124,20 @@
             "do you know",
             "where is",
             "maybe somebody",
-            "perhaps"
+            "perhaps",
+            "could everyone",
+            "could everybody",
+            "could somebody",
+            "could someone",
+            "can everyone",
+            "can everybody",
+            "would you",
+            "please check",
+            "please look",
+            "look at",
+            "have you",
+            "did you",
+            "where’s"
           ]
         }
       ]
@@ -197,7 +212,16 @@
             "it’s not a",
             "ha ha",
             "thank*",
-            "relax"
+            "relax",
+            "do not worry",
+            "it is ok",
+            "it is okay",
+            "it is fine",
+            "it is all right",
+            "that is ok",
+            "that is okay",
+            "that is all right",
+            "it is not a"
           ]
         },
         {

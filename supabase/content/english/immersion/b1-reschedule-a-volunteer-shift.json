@@ -4,7 +4,7 @@
     "title": "Reschedule a volunteer shift",
     "level": "B1",
     "mission_type": "social",
-    "context_text": "You are helping at a neighbourhood book exchange. An exam trip now conflicts with your volunteer shift.",
+    "context_text": "You help at a neighbourhood book exchange, and on Saturday you are down for the pack-up at the end. But you have an exam in another town that day. You can be there at nine, but you have to leave at half past ten. Your friend Madina could help, but not before noon.",
     "objective_text": "Ask for a swap and explain the job to the person who will take your place.",
     "target_grammar": "Polite conditionals and requests with would and could.",
     "target_vocabulary": [
@@ -26,7 +26,7 @@
       "kind": "read",
       "title": "Read the plan for Saturday",
       "instructions": "You have to leave at half past ten, and Madina can only come at noon. Who could do which job?",
-      "prompt_text": "SATURDAY BOOK EXCHANGE\nSet-up 09:00–10:00: label boxes and put signs outdoors. Desk 10:00–12:00: sign in donations. Pack-up 12:00–13:00: count leftover books and take boxes inside. For a swap, email the coordinator by Thursday afternoon with your replacement's name. Madina can only help at noon. You can arrive at 9:00 but must leave at 10:30.",
+      "prompt_text": "SATURDAY BOOK EXCHANGE\nSet-up 09:00–10:00: label boxes and put signs outdoors. Desk 10:00–12:00: sign in donations. Pack-up 12:00–13:00: count leftover books and take boxes inside. For a swap, email the coordinator by Thursday afternoon with your replacement's name.",
       "target_skill_key": "reading.detail",
       "estimated_minutes": 3,
       "questions": [

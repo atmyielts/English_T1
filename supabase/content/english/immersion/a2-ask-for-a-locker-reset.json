@@ -4,7 +4,7 @@
     "title": "Ask for a locker reset",
     "level": "A2",
     "mission_type": "service",
-    "context_text": "Your backpack is in a gym locker, but the keypad does not open. Read the sign before you go to the desk.",
+    "context_text": "You are at the gym with a friend. You are a guest today, so you don’t have a membership card, only a receipt. Your backpack is in locker 18, but the door does not open.",
     "objective_text": "Explain the problem at the desk and get your backpack back.",
     "target_vocabulary": [
       "locker",
@@ -24,8 +24,8 @@
     {
       "kind": "read",
       "title": "Read the sign by the lockers",
-      "instructions": "Your backpack is in locker 18, and the door doesn’t open. Read the sign. What should you do, and what should you have with you?",
-      "prompt_text": "GYM LOCKERS\nFor a locker that won't open, report its number at the front desk. Bring your membership card or today's guest receipt. Staff can reset the lock after the swimming lesson ends at 16:20. Please wait at the desk rather than pulling on the locker door. You have a guest receipt and locker 18.",
+      "instructions": "Read the sign. What should you do, and what should you have with you?",
+      "prompt_text": "GYM LOCKERS\nFor a locker that won't open, report its number at the front desk. Bring your membership card or today's guest receipt. Staff can reset the lock after the swimming lesson ends at 16:20. Please wait at the desk rather than pulling on the locker door.",
       "estimated_minutes": 4,
       "questions": [
         {

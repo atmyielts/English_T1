@@ -152,12 +152,14 @@
             "don't know when",
             "not say when",
             "don't mention",
-            "not before monday",
             "monday",
             "any date",
             "delivery date",
             "as soon as we have",
-            "until we know"
+            "until we know",
+            "do not know when",
+            "do not mention",
+            "as soon as we’ve"
           ]
         }
       ]
@@ -202,7 +204,9 @@
             "couldn’t print",
             "couldn’t be",
             "failed",
-            "promised"
+            "promised",
+            "could not print",
+            "could not be"
           ]
         },
         {
@@ -238,11 +242,11 @@
             "which",
             "up to you",
             "decide",
-            "your decision",
             "decision",
             "whichever",
             "reply",
-            "or would you"
+            "or would you",
+            "let’s know"
           ]
         },
         {

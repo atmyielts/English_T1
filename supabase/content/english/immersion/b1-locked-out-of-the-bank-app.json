@@ -4,7 +4,7 @@
     "title": "Locked out of the bank app",
     "level": "B1",
     "mission_type": "service",
-    "context_text": "You bought a new phone at the weekend and gave the old one to your cousin. Today you typed the wrong PIN three times, and now the app of your bank is locked. You have to pay your share of the rent tomorrow evening.",
+    "context_text": "You bought a new phone at the weekend and gave the old one to your cousin, who lives in another city. Today you typed the wrong PIN three times, and now the app of your bank is locked. You have to pay your share of the rent tomorrow evening.",
     "objective_text": "Find out what is possible, get help from the real support team and protect your account.",
     "target_vocabulary": [
       "locked",
@@ -29,10 +29,10 @@
       "title": "Read the help page",
       "instructions": "The rent has to be paid tomorrow evening. Read the help page. What still works, and what will take too long?",
       "estimated_minutes": 3,
-      "prompt_text": "HELP: USING THE APP ON A NEW PHONE\n\nDo you still have your old phone? Open the app there, choose “Add a phone” and follow the steps. It takes a minute.\n\nYou don’t have it any more? Then register the new phone with your passport and a short video of your face. We check them within one working day. During this time you can see your balance, but you can’t send money.\n\nTHREE WRONG PINS\nAfter three wrong PINs the app is locked for 24 hours. Nobody can open it earlier, and that includes our own staff. Your card still works in shops and at cash machines, and you can send money at any branch if you bring your passport.\n\nSTAY SAFE\nWe sometimes send you a code by text message. We never ask you to tell it to us. If somebody does, they are not from the bank, even if they know your name.",
+      "prompt_text": "HELP: USING THE APP ON A NEW PHONE\n\nDo you still have your old phone? Open the app there, choose “Add a phone” and follow the steps. It takes a minute.\n\nYou don’t have it any more? Then register the new phone with your passport and a short video of your face. We check them within one working day. During this time you can see your balance, but you can’t send money.\n\nTHREE WRONG PINS\nAfter three wrong PINs the app is locked for 24 hours, on every phone. Nobody can open it earlier, and that includes our own staff. Your card still works in shops and at cash machines, and you can send money at any branch if you bring your passport.\n\nSTAY SAFE\nWe sometimes send you a code by text message. We never ask you to tell it to us. If somebody does, they are not from the bank, even if they know your name.",
       "questions": [
         {
-          "prompt": "Your cousin brings back the old phone. What is the quickest way to add the new one?",
+          "prompt": "Imagine that the app isn’t locked and that you still have your old phone. What’s the quickest way to add the new one?",
           "options": [
             "Use the app on the old phone",
             "Send a video of your face",
@@ -110,21 +110,25 @@
         {
           "label": "Ask what you can do",
           "any": [
-            "what",
             "can i",
             "could i",
-            "is it possible",
             "is there",
             "should i",
             "do i",
             "where",
-            "how can i",
-            "how do i",
-            "how could i",
-            "how should i",
             "do you know",
-            "can you help me",
-            "could you help"
+            "what*",
+            "the best way",
+            "any way",
+            "a way to",
+            "help me",
+            "how*",
+            "is it",
+            "will i",
+            "could you",
+            "can you",
+            "would it",
+            "where’s"
           ]
         }
       ]
@@ -192,7 +196,10 @@
             "never give",
             "refuse",
             "don't give",
-            "do not give"
+            "do not give",
+            "can not",
+            "do not want",
+            "i am not"
           ]
         },
         {
@@ -217,7 +224,11 @@
             "staff can",
             "not allowed",
             "can't be sure",
-            "who you are"
+            "who you are",
+            "do not believe",
+            "cannot be sure",
+            "can not be sure",
+            "who you’re"
           ]
         },
         {
@@ -246,7 +257,8 @@
             "phone the bank",
             "stop this call",
             "i have asked",
-            "visit"
+            "visit",
+            "i’ve asked"
           ]
         }
       ]

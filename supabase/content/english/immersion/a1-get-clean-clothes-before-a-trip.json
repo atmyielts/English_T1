@@ -4,7 +4,7 @@
     "title": "Somebody else’s clothes",
     "level": "A1",
     "mission_type": "service",
-    "context_text": "It is four o’clock. Your train goes at seven, and you have no clean clothes. You are in the wash room of your student house. One machine has stopped, but the clothes in it are not yours. Nobody is there.",
+    "context_text": "It is four o’clock. Your train goes at seven, and you have no clean clothes. You are in the laundry room of your student house. One machine has stopped, but the clothes in it are not yours. Nobody is there.",
     "objective_text": "Follow the rules, leave a friendly note and stay calm when the owner comes.",
     "target_vocabulary": [
       "washing machine",
@@ -28,7 +28,7 @@
       "title": "Read the rules on the wall",
       "instructions": "Can you take out the clothes? Read the rules and find the answer.",
       "estimated_minutes": 2,
-      "prompt_text": "WASH ROOM: PLEASE READ!\n\nOne wash: 40 minutes\nOne dry: 30 minutes\n\nIs your wash ready? Please take your clothes out.\nThe machine has stopped, and nobody comes? Wait ten minutes. Then you can take the clothes out. Put them in a clean basket. The baskets are under the window.\n\nNever put wet clothes on the floor or on the table!\n\nThe room closes at six.",
+      "prompt_text": "LAUNDRY ROOM: PLEASE READ!\n\nOne wash: 40 minutes\nOne dry: 30 minutes\n\nIs your wash ready? Please take your clothes out.\nThe machine has stopped, and nobody comes? Wait ten minutes. Then you can take the clothes out. Put them in a clean basket. The baskets are under the window.\n\nNever put wet clothes on the floor or on the table!\n\nThe room closes at six.",
       "questions": [
         {
           "prompt": "The machine stopped at four. When can you take the clothes out?",
@@ -135,7 +135,9 @@
             "sorry",
             "excuse me",
             "don’t worry",
-            "don’t be angry"
+            "don’t be angry",
+            "do not worry",
+            "do not be angry"
           ]
         },
         {
@@ -176,7 +178,7 @@
       "kind": "reply",
       "title": "Answer Ben",
       "instructions": "It is half past six, and you are at the station. Ben lives ten minutes away. Thank him and choose: he comes to the station now, or he keeps the sock until you are back on Sunday.",
-      "prompt_text": "Ben: Hi, it’s Ben from the wash room! I read your note. You were very kind. But now I have one of your socks! It is blue. What can we do?",
+      "prompt_text": "Ben: Hi, it’s Ben from the laundry room! I read your note. You were very kind. But now I have one of your socks! It is blue. What can we do?",
       "estimated_minutes": 4,
       "min_words": 14,
       "goal": "Ben knows what to do with the sock.",

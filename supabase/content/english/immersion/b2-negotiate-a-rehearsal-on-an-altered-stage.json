@@ -59,14 +59,14 @@
       "estimated_minutes": 4,
       "questions": [
         {
-          "prompt": "Why does the entrance matter to the story?",
+          "prompt": "Which way onto the stage does the director want to try?",
           "options": [
-            "Two actors need somewhere to wait",
-            "The characters read a letter aloud",
-            "The audience has to see a letter change hands"
+            "Down the left aisle, as before",
+            "Across the side platform",
+            "Through the entrance at the back"
           ],
           "answer_index": 2,
-          "explanation": "The movement reveals an exchange without speech."
+          "explanation": "“Try the back entrance instead.”"
         },
         {
           "prompt": "What adjustment would make a route from the back readable?",
@@ -98,8 +98,6 @@
             "can't go",
             "not allowed",
             "aren't allowed",
-            "must be clear",
-            "must stay clear",
             "stay clear",
             "be clear",
             "stay free",
@@ -121,7 +119,10 @@
             "nothing may",
             "nothing can",
             "must not",
-            "may not"
+            "may not",
+            "can not use",
+            "cannot go",
+            "can not go"
           ]
         },
         {
@@ -151,11 +152,11 @@
       "kind": "reply",
       "title": "Send the new blocking note",
       "prompt_text": "Stage manager: I’m updating my notes for tonight. What has changed?",
-      "instructions": "The cast has tried the new movement, and it works when the first actor stops in the centre before speaking. Record the new entrance and the pause, and say that the audience must be able to see the letter. Remind the crew about the left aisle and about the side platform.",
+      "instructions": "The cast has tried the new movement, and it works when the first actor stops in the centre until the letter has changed hands. Nobody speaks. Record the new entrance and the pause, and say that the audience must be able to see the letter. Remind the crew about the left aisle and about the side platform.",
       "goal": "The stage manager can run the scene and keep the aisle and the platform clear without asking again.",
       "estimated_minutes": 13,
       "min_words": 45,
-      "model_answer": "Use the back entrance for the silent arrival instead of the left aisle. Pause in the centre before the first line so the audience can see the letter exchange. The left aisle remains clear for step-free access. Move any rehearsal props from the side platform before the doors open and check the first-row sightline once more.",
+      "model_answer": "Use the back entrance for the silent arrival instead of the left aisle. The first actor pauses in the centre, without a word, until the whole audience has seen the letter change hands. The left aisle remains clear for step-free access. Move any rehearsal props from the side platform before the doors open and check the first-row sightline once more.",
       "points": [
         {
           "label": "Give the new entrance",

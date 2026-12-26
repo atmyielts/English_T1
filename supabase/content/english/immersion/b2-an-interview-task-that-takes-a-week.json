@@ -99,7 +99,6 @@
             "too long",
             "too big",
             "too large",
-            "full time",
             "working",
             "a week",
             "weekend",
@@ -107,7 +106,8 @@
             "busy",
             "stud*",
             "exam*",
-            "as much"
+            "as much",
+            "can not finish"
           ]
         },
         {
@@ -152,11 +152,9 @@
             "permission",
             "happens to",
             "my work",
-            "own the",
             "use it",
             "use them",
             "use these",
-            "using it",
             "keep",
             "copyright",
             "own*",
@@ -165,7 +163,9 @@
             "happen to",
             "become of",
             "if you don’t choose",
-            "if i’m not"
+            "if i’m not",
+            "if you do not choose",
+            "if i am not"
           ]
         }
       ]

@@ -105,7 +105,7 @@
     },
     {
       "title": "Send a revised plan",
-      "instructions": "Lucía’s flight now lands in Tashkent at 7:15, too late for the eight o’clock train. She does not want to miss Registan, but she could do without the bazaar. Marco is vegetarian. Write to Lucía with a revised plan: solve the travel-time problem, explain what you've changed in the programme, and say how you've dealt with Marco's diet.",
+      "instructions": "Lucía’s flight now lands in Tashkent at 7:15, too late for the eight o’clock train. She does not want to miss Registan, but she could do without the bazaar. Marco is vegetarian. The next fast train leaves at 9:30 and takes just over two hours. Write to Lucía with a revised plan: solve the travel-time problem, explain what you've changed in the programme, and say how you've dealt with Marco's diet.",
       "prompt_text": "To: Lucía\nSubject: Re: Thursday in Samarkand",
       "estimated_minutes": 10,
       "target_skill_key": "writing.task_completion",
@@ -124,7 +124,13 @@
             "drive",
             "pick you up",
             "collect you",
-            "airport"
+            "airport",
+            "9 30",
+            "half past nine",
+            "nine thirty",
+            "other train",
+            "another train",
+            "train at"
           ]
         },
         {

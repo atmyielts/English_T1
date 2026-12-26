@@ -90,14 +90,14 @@
           "explanation": "Ruth is upstairs until 11:00. The note says: “Any questions? Ask Omar.”"
         },
         {
-          "prompt": "Where is your phone?",
+          "prompt": "Who works at the pay desk at twelve o’clock?",
           "options": [
-            "On the table",
-            "At the pay desk",
-            "In your bag"
+            "Omar",
+            "You",
+            "Ruth"
           ],
           "answer_index": 2,
-          "explanation": "“Phones stay in your bag, please.”"
+          "explanation": "From 11:00 to 1:00 it is Ruth. Omar is there before that, from 9:00 to 11:00."
         }
       ]
     },
@@ -155,7 +155,11 @@
             "is there",
             "are there",
             "which",
-            "may i"
+            "may i",
+            "when’s",
+            "where’s",
+            "who’s",
+            "how’s"
           ]
         }
       ]
@@ -225,7 +229,8 @@
             "next week",
             "of course",
             "sure",
-            "free"
+            "free",
+            "can not"
           ]
         }
       ]

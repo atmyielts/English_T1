@@ -211,8 +211,6 @@
             "meet halfway",
             "middle",
             "that's fair",
-            "i could accept",
-            "12 5",
             "thirteen",
             "13",
             "fourteen",
@@ -229,7 +227,8 @@
             "deal",
             "between",
             "all right",
-            "more than i"
+            "more than i",
+            "that is fair"
           ]
         },
         {
@@ -256,10 +255,7 @@
         {
           "label": "confirm the terms clearly",
           "any": [
-            "so just to confirm",
-            "to confirm",
             "in writing",
-            "from 1 june",
             "send me",
             "new contract",
             "agreed",
@@ -267,7 +263,6 @@
             "confirm*",
             "so that’s",
             "so we",
-            "let me repeat",
             "repeat",
             "june",
             "written",
@@ -278,7 +273,8 @@
             "draft",
             "to sum up",
             "summar*",
-            "start*"
+            "start*",
+            "so that is"
           ]
         }
       ],

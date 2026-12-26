@@ -59,7 +59,7 @@
       "estimated_minutes": 3,
       "questions": [
         {
-          "prompt": "Which departure still has space?",
+          "prompt": "Which boat still has room?",
           "options": [
             "Eleven o’clock",
             "Twelve o’clock",

@@ -211,7 +211,7 @@
     {
       "title": "Negotiate on the call",
       "instructions": "Nilufar calls you. She says the base salary can only go up slightly. Respond: accept or discuss the small increase, ask for the review to be written in the contract, and confirm the next step.",
-      "prompt_text": "Nilufar: Thanks for your email, Sardor. I've spoken to the team lead. We can raise the base salary a little, but not to the level you mentioned. How do you feel about that?",
+      "prompt_text": "Nilufar: Thanks for your email, Sardor. I've spoken to the team lead. We can raise the base salary a little, but there isn’t much room. How do you feel about that?",
       "estimated_minutes": 4,
       "target_skill_key": "speaking.task_completion",
       "kind": "speak",

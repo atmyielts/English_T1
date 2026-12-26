@@ -237,7 +237,10 @@
             "don't show",
             "does not show",
             "do not prove",
-            "no conclusion*"
+            "no conclusion*",
+            "can not tell",
+            "doesn’t show",
+            "don’t prove"
           ]
         },
         {
@@ -257,7 +260,8 @@
             "don't know whether",
             "plausible",
             "not isolate*",
-            "perhaps"
+            "perhaps",
+            "can not say whether"
           ]
         }
       ]

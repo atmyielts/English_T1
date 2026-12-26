@@ -1,173 +1,226 @@
 {
   "item": {
     "slug": "a2-find-a-way-to-make-up-a-missed-lab",
-    "title": "Find a way to make up a missed lab",
+    "title": "Nobody wants to work with Viktor",
     "level": "A2",
     "mission_type": "study",
-    "context_text": "You missed a class experiment. Your partner cannot attend the usual catch-up slot.",
-    "objective_text": "Find a day when you and your partner can do the experiment, and plan the report.",
+    "context_text": "On Monday you were at the dentist’s, so you missed an experiment in your science class. You can do it on Thursday, but you need a partner. You ask in the class chat. There is only one person left: Viktor. He’s new, and nobody knows him.",
+    "objective_text": "Write to somebody that nobody talks to, find out more about him and tell the others what they got wrong.",
     "target_vocabulary": [
-      "session",
-      "handout",
-      "safety",
       "partner",
-      "report"
+      "experiment",
+      "ear",
+      "to hear",
+      "noise",
+      "spelling",
+      "on your right"
     ],
     "success_conditions": [
-      "Give the day of the session",
-      "Give the time",
-      "Say what to get from Mo",
-      "Explain about the laptop",
-      "Say when the report is due"
-    ]
+      "Find out what you need for Thursday",
+      "Ask Viktor if he wants to work with you",
+      "Understand why Viktor often doesn’t answer",
+      "Explain it to a friend"
+    ],
+    "cultural_note": "When somebody doesn’t answer, we often think, “How rude!” Many people don’t hear well, and you can’t see it. Stand in front of them, look at them and speak clearly. You don’t need to shout."
   },
   "children": [
     {
       "kind": "read",
-      "title": "Read the lab note",
-      "instructions": "You missed the experiment. When can you do it again, and what do you need for it?",
-      "prompt_text": "Missed experiments can be repeated on Tuesday or Thursday at four. A teacher must be present. Bring the yellow handout. Reports are due on Monday.",
+      "title": "Read the notice and the class chat",
+      "instructions": "What must you do before Thursday? And what do the others say about Viktor?",
       "estimated_minutes": 3,
+      "prompt_text": "SCIENCE LAB\nDid you miss Monday’s experiment? You can do it on Thursday at four.\nYou need a partner. Please write both names on this list by Wednesday.\nYour report must be ready next Monday.\nStill looking for a partner: Viktor H.\n\nCLASS CHAT\nYou: Who can be my partner on Thursday?\nNils: Sorry, I was there on Monday. Only Viktor is left.\nOlga: Poor you! He never says a word.\nNils: I said good morning to him three times last week. Nothing! He didn’t even turn round.\nOlga: He always sits alone at the front. I think he doesn’t like us.",
       "questions": [
         {
-          "prompt": "What must learners bring?",
+          "prompt": "What must you do by Wednesday?",
           "options": [
-            "A completed report",
-            "Their own chemicals",
-            "The yellow handout"
-          ],
-          "answer_index": 2,
-          "explanation": "The lab note specifies the yellow handout."
-        },
-        {
-          "prompt": "Can learners repeat the experiment without a teacher?",
-          "options": [
-            "No",
-            "Yes, with another learner",
-            "Yes, on Thursday"
+            "Find a partner",
+            "Do the experiment",
+            "Finish your report"
           ],
           "answer_index": 0,
-          "explanation": "The note requires a teacher."
-        }
-      ]
-    },
-    {
-      "kind": "listen",
-      "title": "Hear your partner’s message",
-      "instructions": "Your partner sends you a voice message. Listen. Which day is possible for both of you? Where is the handout?",
-      "prompt_text": "I work on Tuesday, but I can get to the school by three fifty on Thursday. I left my handout with Mo. Ask if we need to bring our own laptop for the report.",
-      "estimated_minutes": 3,
-      "questions": [
+          "explanation": "You need a partner, and both names must be on the list by Wednesday."
+        },
         {
-          "prompt": "When can your partner come?",
+          "prompt": "Why isn’t Nils your partner?",
           "options": [
-            "On Tuesday",
-            "On Thursday",
-            "On Monday"
+            "He wants to work with Viktor",
+            "He has done the experiment already",
+            "He has no time on Thursday"
           ],
           "answer_index": 1,
-          "explanation": "They work on Tuesday and are available on Thursday."
+          "explanation": "“Sorry, I was there on Monday.”"
         },
         {
-          "prompt": "Who has your partner’s handout?",
+          "prompt": "What do Nils and Olga think about Viktor?",
           "options": [
-            "Mo",
-            "Your partner",
-            "The science teacher"
+            "He isn’t good at science",
+            "He isn’t often at school",
+            "He isn’t friendly"
           ],
-          "answer_index": 0,
-          "explanation": "They left it with Mo."
-        }
-      ]
-    },
-    {
-      "kind": "speak",
-      "title": "Call the teacher",
-      "prompt_text": "Teacher: So you missed the experiment. When would you like to do it?",
-      "instructions": "Your partner works on Tuesday but is free on the other day. Ask for the right day and say why. Ask if you need to bring a laptop.",
-      "goal": "The teacher gives you the right day and tells you about the laptop.",
-      "estimated_minutes": 4,
-      "min_words": 16,
-      "model_answer": "Could we use the Thursday session at four? My partner works on Tuesday. Will a teacher be there, and do we need to bring a laptop?",
-      "points": [
-        {
-          "label": "Ask for the right day",
-          "any": [
-            "thursday",
-            "thursdays"
-          ]
-        },
-        {
-          "label": "Say why",
-          "any": [
-            "partner",
-            "friend",
-            "classmate",
-            "work*",
-            "job",
-            "tuesday",
-            "busy"
-          ]
-        },
-        {
-          "label": "Ask about a laptop",
-          "any": [
-            "laptop*",
-            "computer*",
-            "notebook*"
-          ]
+          "answer_index": 2,
+          "explanation": "He never says a word and doesn’t answer, so they think that he doesn’t like them."
         }
       ]
     },
     {
       "kind": "reply",
-      "title": "Send a plan to your partner",
-      "prompt_text": "Your partner: What did the teacher say? What do I have to do?",
-      "instructions": "The teacher says yes to Thursday at four. The school can lend you a laptop. Your partner’s yellow handout is with Mo. Tell your partner the day and time, what to get from Mo, what you can borrow and when the report is due.",
-      "goal": "Your partner comes to the right session with the handout and knows the report date.",
-      "estimated_minutes": 11,
-      "min_words": 30,
-      "model_answer": "Hi! Thursday at four is confirmed. Please pick up the yellow handout from Mo before you come to the lab. We can borrow a laptop at school. The report is due on Monday, so let’s leave time on Friday to write it together.",
+      "title": "Write to Viktor",
+      "instructions": "You decide to ask him. Say who you are and why you need a partner. Tell him the day and the time. Be friendly: this is the first message that he gets from your class.",
+      "prompt_text": "New message to: Viktor H.",
+      "estimated_minutes": 4,
+      "min_words": 22,
+      "goal": "Viktor knows who is writing, what you want and when it is, and he feels welcome.",
+      "model_answer": "Hi Viktor! I’m Sam, and I sit behind you in science. I missed the experiment on Monday too, because I was at the dentist’s. Would you like to be my partner? It’s on Thursday at four. I hope you can come!",
       "points": [
         {
-          "label": "Give the day of the session",
+          "label": "Say why you are writing",
           "any": [
-            "thursday"
+            "missed",
+            "dentist*",
+            "experiment",
+            "partner",
+            "science",
+            "wasn’t there",
+            "was not there",
+            "the lab"
           ]
         },
         {
-          "label": "Give the time",
+          "label": "Ask him to work with you",
           "any": [
+            "partner",
+            "with me",
+            "together",
+            "would you",
+            "do you want",
+            "can you",
+            "can we",
+            "could we",
+            "could you",
+            "let’s",
+            "with you",
+            "let us"
+          ]
+        },
+        {
+          "label": "Tell him the day or the time",
+          "any": [
+            "thursday",
             "four",
-            "4",
-            "4pm",
-            "4am",
-            "16 00"
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read Viktor’s answer",
+      "instructions": "He answers after two minutes. Were Nils and Olga right about him?",
+      "estimated_minutes": 3,
+      "prompt_text": "Hi!\n\nYes, I’d love to! You’re the first person from our class who has written to me.\n\nI have to tell you something before Thursday. I can’t hear anything with my left ear, and I can hear only a little with the right one. When many people talk, it’s just noise for me. So please stand on my right and look at me when you speak. If I don’t answer, I’m not angry. I just haven’t heard you!\n\nI’ve read everything about the experiment. I’m making a drawing with all the steps, so we don’t have to talk so much in the noisy lab.\n\nCan you help me with the report? My spelling is terrible.\n\nViktor\n\nPS: I like your jokes in class. I don’t hear them, but I can see everybody laughing.",
+      "questions": [
+        {
+          "prompt": "Why didn’t Viktor say good morning to Nils?",
+          "options": [
+            "He didn’t hear him",
+            "He was angry with him",
+            "He was reading something"
+          ],
+          "answer_index": 0,
+          "explanation": "He can’t hear with his left ear and hears only a little with the right one."
+        },
+        {
+          "prompt": "Where should you stand when you talk to Viktor?",
+          "options": [
+            "On his left side",
+            "On his right side",
+            "Behind his chair"
+          ],
+          "answer_index": 1,
+          "explanation": "“Please stand on my right and look at me when you speak.”"
+        },
+        {
+          "prompt": "What is difficult for Viktor?",
+          "options": [
+            "Drawing",
+            "Science",
+            "Writing"
+          ],
+          "answer_index": 2,
+          "explanation": "He wants help with the report, because his spelling is terrible."
+        }
+      ]
+    },
+    {
+      "kind": "speak",
+      "title": "Talk to Nils",
+      "instructions": "It’s Friday. The experiment went well, and Viktor says that you can tell the others about his ears. Explain why he doesn’t answer. Say what was good on Thursday, and tell Nils what he can do next time.",
+      "prompt_text": "Nils: So, how was your afternoon with Mr Silent?",
+      "estimated_minutes": 3,
+      "min_words": 22,
+      "goal": "Nils understands that he was wrong about Viktor, and he knows how to talk to him.",
+      "model_answer": "It was great! And his name is Viktor. He isn’t rude, Nils. He just can’t hear well. He made a fantastic drawing, and we were ready first. Next time, stand on his right and look at him. Then he’ll say good morning too.",
+      "points": [
+        {
+          "label": "Explain why Viktor doesn’t answer",
+          "any": [
+            "hear*",
+            "ear",
+            "ears",
+            "deaf",
+            "noise",
+            "noisy"
           ]
         },
         {
-          "label": "Say what to get from Mo",
+          "label": "Say what was good",
           "any": [
-            "handout",
-            "hand out",
-            "yellow",
-            "paper",
-            "papers",
-            "sheet",
-            "worksheet"
+            "good",
+            "great",
+            "fun",
+            "nice",
+            "drawing",
+            "drew",
+            "funny",
+            "clever",
+            "well",
+            "friendly",
+            "help*",
+            "perfect",
+            "interesting",
+            "fantastic",
+            "best",
+            "like him",
+            "liked",
+            "first",
+            "love*",
+            "cool"
           ]
         },
         {
-          "label": "Explain about the laptop",
+          "label": "Tell Nils what he can do",
           "any": [
-            "laptop*",
-            "computer*"
-          ]
-        },
-        {
-          "label": "Say when the report is due",
-          "any": [
-            "monday"
+            "right",
+            "look at",
+            "in front",
+            "next time",
+            "stand",
+            "try",
+            "say hello",
+            "talk to him",
+            "speak",
+            "sit",
+            "write",
+            "go to him",
+            "you should",
+            "you can",
+            "you could",
+            "ask him",
+            "come with",
+            "don’t call",
+            "with us",
+            "do not call"
           ]
         }
       ]

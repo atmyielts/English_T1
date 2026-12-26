@@ -110,7 +110,6 @@
             "not allowed",
             "aren't allowed",
             "allerg*",
-            "against the rule*",
             "the rule*",
             "peanuts are not",
             "isn’t allowed",
@@ -118,7 +117,8 @@
             "not okay",
             "must not",
             "mustn’t",
-            "no nuts"
+            "no nuts",
+            "peanuts aren’t"
           ]
         }
       ]

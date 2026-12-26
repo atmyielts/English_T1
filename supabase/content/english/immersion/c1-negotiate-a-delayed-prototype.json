@@ -143,9 +143,6 @@
         {
           "label": "Be open about what it won’t show",
           "any": [
-            "no names",
-            "without names",
-            "not names",
             "names",
             "won’t tell",
             "will not tell",
@@ -157,8 +154,9 @@
             "which teacher",
             "individual*",
             "anonym*",
-            "not by name",
-            "by name"
+            "by name",
+            "who’s",
+            "does not show"
           ]
         }
       ]
@@ -177,8 +175,6 @@
           "label": "Name a real safeguard",
           "any": [
             "not store*",
-            "won’t store",
-            "don’t store",
             "stores",
             "stored",
             "store",
@@ -198,7 +194,10 @@
             "agreement",
             "sign*",
             "nothing to hand over",
-            "no data"
+            "no data",
+            "do not save",
+            "does not save",
+            "do not keep"
           ]
         },
         {
@@ -221,7 +220,13 @@
             "she is the client",
             "not in my power",
             "can’t exclude",
-            "in theory"
+            "in theory",
+            "can not guarantee",
+            "can not promise",
+            "can not rule out",
+            "can not stop",
+            "cannot exclude",
+            "can not exclude"
           ]
         },
         {
@@ -243,7 +248,9 @@
             "together",
             "consult*",
             "now",
-            "if i were you"
+            "if i were you",
+            "i would advise",
+            "why do not you"
           ]
         }
       ]

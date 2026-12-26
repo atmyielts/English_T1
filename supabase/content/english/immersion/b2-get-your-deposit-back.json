@@ -29,7 +29,7 @@
       "title": "Read the landlord’s email and your papers",
       "instructions": "Lay the landlord’s email next to your own papers and go through it amount by amount. In one case your position is weaker than you would like. Which one?",
       "estimated_minutes": 5,
-      "prompt_text": "EMAIL FROM MR NOVAK\nI have now checked the flat. From your deposit of 600 euros I will keep the following amounts: 120 euros for painting the bedroom, because there are marks on the wall next to the window; 80 euros for the broken blind in the kitchen; and 60 euros for cleaning the oven. I will transfer the remaining 340 euros next week. I hope you are enjoying your new home.\n\nINVENTORY, SIGNED BY BOTH OF YOU ON THE DAY YOU MOVED IN\nBedroom: walls in fair condition, several marks near the window.\nKitchen: blind in good condition. Oven works; not cleaned by the previous tenant.\nLiving room: everything in good condition.\n\nFROM THE CONTRACT\n“The tenant pays for damage that he or she has caused. The tenant does not pay for normal wear and tear. The landlord shall provide a receipt for any work that is paid for from the deposit.”\n\nYOUR OWN NOTES\nMarch: pulled the kitchen blind too hard and broke it. Told Mr N. the same day. He wrote back, “Don’t worry, these things happen.” He never mentioned money.\nLast day: cleaned the whole flat with Ines. Took photos of every room and of the oven, inside and outside. The photos show the date.",
+      "prompt_text": "EMAIL FROM MR NOVAK\nI have now checked the flat. From your deposit of 600 euros I will keep the following amounts: 120 euros for painting the bedroom, because there are marks on the wall next to the window; 80 euros for the broken blind in the kitchen; and 60 euros for cleaning the oven. I will transfer the remaining 340 euros next week. I hope you are enjoying your new home.\n\nINVENTORY, SIGNED BY BOTH OF YOU ON THE DAY YOU MOVED IN\nBedroom: walls in fair condition, several marks near the window.\nKitchen: blind in good condition. Oven clean.\nLiving room: everything in good condition.\n\nFROM THE CONTRACT\n“The tenant pays for damage that he or she has caused. The tenant does not pay for normal wear and tear. The landlord shall provide a receipt for any work that is paid for from the deposit.”\n\nYOUR OWN NOTES\nMarch: pulled the kitchen blind too hard and broke it. Told Mr N. the same day. He wrote back, “Don’t worry, these things happen.” He never mentioned money.\nLast day: cleaned the whole flat with Ines. Took photos of every room and of the oven, inside and outside. The photos show the date.",
       "questions": [
         {
           "prompt": "Which deduction does the inventory make difficult to defend?",
@@ -49,7 +49,7 @@
             "The photos from the last day"
           ],
           "answer_index": 2,
-          "explanation": "The inventory only says that it was dirty at the beginning. The dated photos show how you left it."
+          "explanation": "The inventory only says that the oven was clean when you moved in. The dated photos show how you left it."
         },
         {
           "prompt": "Why is the case of the blind less clear?",
@@ -124,7 +124,6 @@
           "label": "Make a clear request",
           "any": [
             "could you",
-            "please transfer",
             "please send",
             "please pay",
             "please return",
@@ -145,7 +144,8 @@
             "full amount",
             "the rest",
             "could we",
-            "please let me"
+            "please let me",
+            "i’d like you"
           ]
         }
       ]
@@ -208,7 +208,8 @@
             "this week",
             "transfer",
             "how about",
-            "what if"
+            "what if",
+            "why do not"
           ]
         }
       ]

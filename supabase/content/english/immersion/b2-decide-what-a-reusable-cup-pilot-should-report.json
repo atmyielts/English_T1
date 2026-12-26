@@ -4,7 +4,7 @@
     "title": "The man with a hundred cups",
     "level": "B2",
     "mission_type": "workplace",
-    "context_text": "A concert hall has started to sell its drinks in reusable cups. You pay one euro extra and get it back when you return the cup. You’re in charge of the project. It’s going very well, and one of the reasons is an elderly man who collects the cups that other people leave under their seats. Now the manager wants to stop him.",
+    "context_text": "In a concert hall you’re in charge of the reusable cups. Since the beginning of the season guests have paid one euro extra for their drink, and they get it back when they return the cup. It’s going very well, and one of the reasons is an elderly man who collects the cups that other people leave under their seats. Now the manager wants to stop him.",
     "objective_text": "Check whether a rule solves the right problem, recommend something better and speak to a person without humiliating him.",
     "target_vocabulary": [
       "deposit",
@@ -29,7 +29,7 @@
       "title": "Read the figures and the comments",
       "instructions": "Before you write to the manager, find out what the two guests complained about. It isn’t the same as what the manager wants to change.",
       "estimated_minutes": 5,
-      "prompt_text": "LAST SATURDAY IN FIGURES\nCups given out: 2,000. Cups returned: 1,870.\nOf these, returned by one person: 130.\nBefore we had the deposit, we threw away about 500 of the old reusable cups after every concert, or never saw them again.\n\nFROM THE ACCOUNTS OFFICE\nA new cup costs us 1.80 euros. So every cup that doesn’t come back is a loss of 80 cents, even if we keep the deposit.\n\nFROM THE MANAGER\nWho is this man with the bags? The deposit is meant for our guests. I’d like a rule that nobody can return more than five cups. Can you prepare a sign?\n\nFROM NATALIA, FLOOR SUPERVISOR\nThat’s Mr Sabir. He buys the cheapest ticket, listens to the music, and collects afterwards. He was a stagehand here for years, and his pension is tiny. If he doesn’t pick up those cups, my team has to do it, after midnight, and we’re already two people short. So thank you, but no sign.\n\nTWO COMPLAINTS\n“An old man was standing next to me and waiting for my cup. I hadn’t finished! I felt that I had to drink faster.”\n“Behind that gentleman with his two bags we queued for fifteen minutes to get back one euro. Can’t he have a counter of his own?”\n\nFROM MR SABIR, ON THE BACK OF A TICKET\nI hear there’s a new rule coming. I don’t want any trouble. I only take what other people leave.",
+      "prompt_text": "LAST SATURDAY IN FIGURES\nCups given out: 2,000. Cups returned: 1,870.\nOf these, returned by one person: 140.\nBefore we had the deposit, about 500 cups were missing after every concert.\n\nFROM THE ACCOUNTS OFFICE\nA new cup costs us 1.80 euros. So every cup that doesn’t come back is a loss of 80 cents, even if we keep the deposit.\n\nFROM THE MANAGER\nWho is this man with the bags? The deposit is meant for our guests. I’d like a rule that nobody can return more than five cups. Can you prepare a sign?\n\nFROM NATALIA, FLOOR SUPERVISOR\nThat’s Mr Sabir. He buys the cheapest ticket, listens to the music, and collects afterwards. He was a stagehand here for years, and his pension is tiny. If he doesn’t pick up those cups, my team has to do it, after midnight, and we’re already two people short. So thank you, but no sign.\n\nTWO COMPLAINTS\n“An old man was standing next to me and waiting for my cup. I hadn’t finished! I felt that I had to drink faster.”\n“Behind that gentleman with his two bags we queued for fifteen minutes to get back one euro. Can’t he have a counter of his own?”\n\nFROM MR SABIR, ON THE BACK OF A TICKET\nI hear there’s a new rule coming. I don’t want any trouble. I only take what other people leave.",
       "questions": [
         {
           "prompt": "How many cups didn’t come back last Saturday?",
@@ -39,7 +39,7 @@
             "1,870"
           ],
           "answer_index": 0,
-          "explanation": "2,000 were given out and 1,870 returned, so 130 are missing. By chance, that’s the same number that Mr Sabir brought back."
+          "explanation": "2,000 were given out and 1,870 returned, so 130 are missing."
         },
         {
           "prompt": "What would probably happen with a limit of five cups?",
@@ -81,7 +81,7 @@
       "estimated_minutes": 8,
       "min_words": 65,
       "goal": "The manager can see that another solution costs less and answers the complaints.",
-      "model_answer": "I’d advise against the sign. Last Saturday Mr Sabir brought back 130 cups that our guests had left behind. Without him Natalia’s team would have to collect them after midnight, and she’s two people short. The guests didn’t complain about his money. They complained about the queue and about feeling watched. I suggest that he starts only when the hall is empty and hands in his bags at the side door. Then both problems are solved, and we don’t need a rule.",
+      "model_answer": "I’d advise against the sign. Last Saturday Mr Sabir brought back 140 cups that our guests had left behind. Without him Natalia’s team would have to collect them after midnight, and she’s two people short. The guests didn’t complain about his money. They complained about the queue and about feeling watched. I suggest that he starts only when the hall is empty and hands in his bags at the side door. Then both problems are solved, and we don’t need a rule.",
       "points": [
         {
           "label": "Say what you recommend",
@@ -112,7 +112,10 @@
             "my idea",
             "my plan",
             "separate",
-            "own counter"
+            "own counter",
+            "do not need",
+            "i would prefer",
+            "let us"
           ]
         },
         {
@@ -131,7 +134,8 @@
             "percent",
             "five cups",
             "93",
-            "94"
+            "94",
+            "140"
           ]
         },
         {
@@ -155,19 +159,29 @@
           "any": [
             "empty",
             "after the concert",
-            "when people have",
-            "when everybody",
-            "when everyone",
             "until",
             "finished",
             "pressure",
             "watched",
-            "not stand",
             "leave",
             "left the",
             "gone",
-            "wait until",
-            "when the guests"
+            "hurr*",
+            "rush*",
+            "got up",
+            "get up",
+            "stood up",
+            "start only",
+            "only when",
+            "only after",
+            "only start",
+            "last song",
+            "everybody has",
+            "audience",
+            "in peace",
+            "slowly",
+            "stand*",
+            "feel*"
           ]
         }
       ]
@@ -180,7 +194,7 @@
       "estimated_minutes": 3,
       "min_words": 42,
       "goal": "Mr Sabir knows that he’s welcome, and what he should do differently from tonight.",
-      "model_answer": "Good evening, Mr Sabir! Bring as many bags as you like. You brought back 130 cups last week, and we’re really grateful. We’d just like to organise it a bit better. Could you start when the rows are empty? Some people drink slowly and feel rushed when somebody is waiting. And please don’t queue any more: Natalia will take your cups at the side door.",
+      "model_answer": "Good evening, Mr Sabir! Bring as many bags as you like. You brought back 140 cups last week, and we’re really grateful. We’d just like to organise it a bit better. Could you start when the rows are empty? Some people drink slowly and feel rushed when somebody is waiting. And please don’t queue any more: Natalia will take your cups at the side door.",
       "points": [
         {
           "label": "Take away his worry",
@@ -200,7 +214,8 @@
             "you may",
             "carry on",
             "two bags",
-            "yes"
+            "yes",
+            "do not worry"
           ]
         },
         {
@@ -211,13 +226,13 @@
             "great help",
             "help us",
             "big help",
-            "130",
             "glad",
             "appreciate*",
             "good work",
             "without you",
             "happy that",
-            "important for us"
+            "important for us",
+            "140"
           ]
         },
         {

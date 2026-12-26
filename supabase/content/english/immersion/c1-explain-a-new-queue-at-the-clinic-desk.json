@@ -102,7 +102,8 @@
             "can't wait",
             "emergency",
             "how ill",
-            "sickest"
+            "sickest",
+            "can not wait"
           ]
         },
         {
@@ -131,7 +132,8 @@
             "come back to",
             "let us know",
             "speak to us",
-            "speak to the nurse"
+            "speak to the nurse",
+            "let’s know"
           ]
         },
         {
@@ -167,7 +169,6 @@
             "cannot tell you about",
             "can't discuss",
             "cannot discuss",
-            "can't say anything about",
             "other patient*",
             "another patient",
             "private",
@@ -189,7 +190,9 @@
             "cannot say",
             "may not",
             "i may tell you",
-            "can tell you"
+            "can tell you",
+            "can not talk about",
+            "can not discuss"
           ]
         },
         {

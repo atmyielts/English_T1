@@ -111,7 +111,6 @@
             "cannot keep",
             "can't keep",
             "committee",
-            "without names",
             "selection",
             "selected",
             "select",
@@ -120,7 +119,9 @@
             "decide*",
             "places",
             "without knowing",
-            "names"
+            "names",
+            "can not reserve",
+            "can not keep"
           ]
         },
         {

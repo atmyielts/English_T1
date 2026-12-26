@@ -114,12 +114,12 @@
             "one of the cards",
             "one of them",
             "on your card",
-            "on the card",
             "in the rain",
             "just now",
             "this morning",
             "today",
-            "the one with"
+            "the one with",
+            "i have just"
           ]
         },
         {
@@ -138,7 +138,8 @@
             "how come",
             "what happened",
             "where was",
-            "where is it from"
+            "where is it from",
+            "where’s it from"
           ]
         }
       ]
@@ -253,7 +254,9 @@
             "work with",
             "it’s ok",
             "it’s fine",
-            "fair"
+            "fair",
+            "it is ok",
+            "it is fine"
           ]
         }
       ]

@@ -103,7 +103,6 @@
           "any": [
             "staff",
             "not in use",
-            "not yet in use",
             "isn't in use",
             "thousands",
             "annual report",
@@ -114,14 +113,13 @@
             "only been tried",
             "only been tested",
             "not answering",
-            "not yet answer*",
             "not yet*",
             "librarian*",
-            "library staff",
             "people at",
             "answered by",
             "has not",
-            "enquiries"
+            "enquiries",
+            "hasn’t"
           ]
         },
         {
@@ -153,7 +151,8 @@
             "not the speaker",
             "no fault",
             "not her fault",
-            "our own"
+            "our own",
+            "we’re sorry"
           ]
         },
         {

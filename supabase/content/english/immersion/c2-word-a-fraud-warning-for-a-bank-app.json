@@ -122,7 +122,8 @@
             "no safe accounts",
             "a trick",
             "a lie",
-            "not a real"
+            "not a real",
+            "there’s no"
           ]
         },
         {
@@ -130,7 +131,6 @@
           "any": [
             "ignore",
             "told you to",
-            "tell you to",
             "has told you",
             "may have told",
             "told you that",
@@ -140,9 +140,7 @@
             "they may",
             "normal",
             "press the button",
-            "warned you",
             "told you about this",
-            "ignore this",
             "tell* you",
             "say* that",
             "next",
@@ -150,7 +148,8 @@
             "warned",
             "he will",
             "he’ll",
-            "he’s told"
+            "he’s told",
+            "he is told"
           ]
         },
         {

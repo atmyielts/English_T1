@@ -26,7 +26,7 @@
       "kind": "read",
       "title": "Read the two booking offers",
       "instructions": "It’s going to rain, so you need a room. Eight people will repair things, and each of them needs a table. Which room is right?",
-      "prompt_text": "Main hall: free at ten, twelve tables, entrance on Oak Street. Small room: free at nine, four tables, entrance by the car park. Eight repairers need one table each.",
+      "prompt_text": "Main hall: free from half past nine, twelve tables, entrance on Oak Street. Small room: free from nine, four tables, entrance by the car park. Eight repairers need one table each.",
       "estimated_minutes": 3,
       "questions": [
         {

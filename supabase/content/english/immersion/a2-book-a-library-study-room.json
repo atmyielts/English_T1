@@ -89,7 +89,9 @@
             "jump*",
             "difficult to",
             "can’t think",
-            "disturb*"
+            "disturb*",
+            "cannot think",
+            "can not think"
           ]
         },
         {
@@ -210,7 +212,11 @@
             "i can",
             "then you",
             "ready at",
-            "leave"
+            "leave",
+            "cannot",
+            "can not",
+            "do not want",
+            "it is wet"
           ]
         },
         {

@@ -4,7 +4,7 @@
     "title": "The message that went to everybody",
     "level": "B1",
     "mission_type": "study",
-    "context_text": "You act in an amateur theatre. After a bad rehearsal you wrote to your friend Dario to let off steam about Pavel, the director. Then you looked at the screen again. You hadn’t sent the message to Dario. You had sent it to the whole group, including Pavel.",
+    "context_text": "You act in an amateur theatre. After a bad rehearsal you wrote to your sister Lola to let off steam about Pavel, the director. Then you looked at the screen again. You hadn’t sent the message to Lola. You had sent it to the whole group, including Pavel.",
     "objective_text": "Apologise in public for something you wrote, without lying about what you really think.",
     "target_vocabulary": [
       "rehearsal",
@@ -29,7 +29,7 @@
       "title": "Read what you sent",
       "instructions": "First comes your message, then the first reactions. Which parts of the message are facts, and which are simply unkind?",
       "estimated_minutes": 3,
-      "prompt_text": "YOU, 22:14\nDario, I can’t do this any more. We did the first scene ELEVEN times tonight, and nobody has seen the last scene since March! Pavel talks for twenty minutes and then he’s surprised that it’s ten o’clock. I think he just likes the sound of his own voice. Honestly, a wet towel could direct this play better. And poor Dario still doesn’t know where to stand in the last scene. Nobody knows!\n\nNADIA, 22:16\nUm … I think this was meant for somebody else?\n\nDARIO, 22:17\nWhy am I “poor Dario”??\n\nFELIX, 22:19\nA wet towel. I’m crying.\n\nNADIA, 22:20\nFelix, that’s not helping.\n\nPAVEL, 22:41\nThank you. I’ve read it. The rehearsal on Thursday will be at seven, as usual.",
+      "prompt_text": "YOU, 22:14\nLola, I can’t do this any more. We did the first scene ELEVEN times tonight, and nobody has seen the last scene since March! Pavel talks for twenty minutes and then he’s surprised that it’s ten o’clock. I think he just likes the sound of his own voice. Honestly, a wet towel could direct this play better. And poor Dario still doesn’t know where to stand in the last scene. Nobody knows!\n\nNADIA, 22:16\nUm … I think this was meant for somebody else?\n\nDARIO, 22:17\nWhy am I “poor Dario”??\n\nFELIX, 22:19\nA wet towel. I’m crying.\n\nNADIA, 22:20\nFelix, that’s not helping.\n\nPAVEL, 22:41\nThank you. I’ve read it. The rehearsal on Thursday will be at seven, as usual.",
       "questions": [
         {
           "prompt": "Which part of your message could be useful for Pavel?",
@@ -261,7 +261,8 @@
             "if you",
             "if we",
             "last scene",
-            "ten minutes"
+            "ten minutes",
+            "why do not we"
           ]
         }
       ]

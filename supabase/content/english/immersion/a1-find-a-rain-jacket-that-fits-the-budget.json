@@ -55,18 +55,18 @@
       "kind": "listen",
       "title": "Hear the shop worker",
       "instructions": "Listen to the shop worker. Where is your jacket? How long can it wait for you?",
-      "prompt_text": "The blue medium is on the rail beside the desk. It is the last one in that size. We can hold it until four if you give me a name.",
+      "prompt_text": "The blue medium is next to the desk. It is the last one in that size. We can hold it until four if you give me a name.",
       "estimated_minutes": 3,
       "questions": [
         {
           "prompt": "Where can you find the blue medium?",
           "options": [
             "In the window",
-            "On the rail by the desk",
+            "Next to the desk",
             "In a green box"
           ],
           "answer_index": 1,
-          "explanation": "The shop worker directs the buyer to a rail by the desk."
+          "explanation": "She says: “The blue medium is next to the desk.”"
         },
         {
           "prompt": "Until when can the shop hold it?",

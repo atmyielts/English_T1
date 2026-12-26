@@ -122,7 +122,9 @@
             "can't wait",
             "happy to",
             "glad to",
-            "learn"
+            "learn",
+            "cannot wait",
+            "can not wait"
           ]
         }
       ],
@@ -216,7 +218,8 @@
             "issue",
             "help",
             "don't know",
-            "who can"
+            "who can",
+            "do not know"
           ]
         }
       ],

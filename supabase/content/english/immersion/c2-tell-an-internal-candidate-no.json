@@ -101,7 +101,6 @@
             "not been successful",
             "did not choose",
             "another person",
-            "someone from outside",
             "not get the",
             "not been appointed",
             "not appoint*",
@@ -113,7 +112,8 @@
             "offered to",
             "decided against",
             "not you",
-            "won’t be"
+            "won’t be",
+            "didn’t choose"
           ]
         },
         {
@@ -121,12 +121,10 @@
           "any": [
             "managing director",
             "consult*",
-            "decision of your own",
             "own decision",
             "your own",
             "renew*",
             "a third",
-            "on your own",
             "decide",
             "partner",
             "authority",
@@ -137,7 +135,8 @@
             "own judg*",
             "ask first",
             "responsib*",
-            "check with"
+            "check with",
+            "what you’d do"
           ]
         },
         {
@@ -161,7 +160,8 @@
             "should never have",
             "as good as yours",
             "practically yours",
-            "wrong to"
+            "wrong to",
+            "shouldn’t have been told"
           ]
         },
         {
@@ -230,8 +230,8 @@
             "that answer",
             "final",
             "partner",
-            "on that question",
-            "would not change"
+            "would not change",
+            "wouldn’t change"
           ]
         },
         {

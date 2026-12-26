@@ -4,7 +4,7 @@
     "title": "The Wednesday that never happened",
     "level": "B2",
     "mission_type": "study",
-    "context_text": "You’re writing a lab report on plant growth with Samir and Lena. For ten days one of you had to measure the seedlings every morning. The report is due tomorrow at five. Tonight you noticed that there’s a measurement for Wednesday, and on Wednesday the lab was closed.",
+    "context_text": "You’re writing a lab report on plant growth with Samir and Lena. For ten days one of you had to measure the seedlings every morning. The report is due tomorrow at five. Tonight you noticed that there’s a measurement for Wednesday of last week, and on that day the lab was closed.",
     "objective_text": "React to a friend’s dishonest shortcut, and ask a tutor for more time without hiding the reason.",
     "target_vocabulary": [
       "measurement",
@@ -29,7 +29,7 @@
       "title": "Read the table, the rules and the chat",
       "instructions": "The number looks quite harmless. Find out why it isn’t, and what the rules say about people who own up in time.",
       "estimated_minutes": 5,
-      "prompt_text": "THE TABLE (HEIGHT IN MILLIMETRES)\nMonday 41 / Tuesday 44 / Wednesday 47 / Thursday 49 / Friday 53\nNote from the building: the lab was closed all day on Wednesday because of work on the electricity.\n\nFROM THE COURSE GUIDE\nA missing measurement isn’t a mistake. If you say that it’s missing and explain why, you won’t lose any marks.\nIf data has been made up, nobody in the group gets marks for the report, and the case goes to the dean. If a group reports it before the report has been marked, there’s no penalty.\nYou can get up to three more days if you ask before the deadline and give a reason.\n\nLENA, THIS AFTERNOON\nThe table looks great, you two! I’ve written the whole discussion about how evenly the plants grew from Tuesday to Thursday. I can’t wait to hand this in.\n\nCHAT WITH SAMIR\nYou: Where does the 47 come from? The lab was closed.\nSamir: It’s between 44 and 49. What else could it have been? The plants didn’t know the lab was closed.\nYou: But nobody measured it.\nSamir: Listen. If I lose marks in this course, I lose my scholarship, and then I’m going home. It’s ONE number. It doesn’t change the result at all.\nYou: Does Lena know?\nSamir: No. And please don’t tell her. She’d go straight to Dr Hale.\nSamir: You’ve got the file. Just hand it in. Please.",
+      "prompt_text": "THE TABLE FOR LAST WEEK (HEIGHT IN MILLIMETRES)\nMonday 41 / Tuesday 44 / Wednesday 47 / Thursday 49 / Friday 53\nNote from the building: the lab was closed all day last Wednesday because of work on the electricity.\n\nFROM THE COURSE GUIDE\nA missing measurement isn’t a mistake. If you say that it’s missing and explain why, you won’t lose any marks.\nIf data has been made up, nobody in the group gets marks for the report, and the case goes to the dean. If a group reports it before the report has been marked, there’s no penalty.\nYou can get up to three more days if you ask before the deadline and give a reason.\n\nLENA, THIS AFTERNOON\nThe table looks great, you two! I’ve written the whole discussion about how evenly the plants grew from Tuesday to Thursday. I can’t wait to hand this in.\n\nCHAT WITH SAMIR\nYou: Where does the 47 come from? The lab was closed.\nSamir: It’s between 44 and 49. What else could it have been? The plants didn’t know the lab was closed.\nYou: But nobody measured it.\nSamir: Listen. If I lose marks in this course, I lose my scholarship, and then I’m going home. It’s ONE number. It doesn’t change the result at all.\nYou: Does Lena know?\nSamir: No. And please don’t tell her. She’d go straight to Dr Hale.\nSamir: You’ve got the file. Just hand it in. Please.",
       "questions": [
         {
           "prompt": "Why is Samir’s number so hard to notice?",
@@ -94,7 +94,10 @@
             "no",
             "refuse",
             "don’t want to",
-            "i haven’t"
+            "i haven’t",
+            "can not",
+            "do not want to",
+            "i have not"
           ]
         },
         {
@@ -151,7 +154,7 @@
     {
       "kind": "speak",
       "title": "Speak to Dr Hale",
-      "instructions": "The next morning all three of you agree. The report is due at five today, and it’s Friday. Speak to your tutor before the deadline. Tell her about Wednesday openly, but as a group. Ask for more time until Monday, and say what you’ll use it for.",
+      "instructions": "The next morning all three of you agree. The report is due at five today, and it’s Friday. Speak to your tutor before the deadline. Tell her about last Wednesday openly, but as a group. Ask for more time until Monday, and say what you’ll use it for.",
       "prompt_text": "Dr Hale: Good morning! You look tired, all of you. Is the report ready?",
       "estimated_minutes": 3,
       "min_words": 42,
@@ -174,7 +177,8 @@
             "estimate*",
             "guess*",
             "made a mistake",
-            "wasn’t measured"
+            "wasn’t measured",
+            "did not measure"
           ]
         },
         {

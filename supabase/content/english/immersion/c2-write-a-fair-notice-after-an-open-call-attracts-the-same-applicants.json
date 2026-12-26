@@ -149,7 +149,11 @@
             "didn't measure",
             "how many people",
             "can't say",
-            "cannot say"
+            "cannot say",
+            "can not tell",
+            "have not got",
+            "did not measure",
+            "can not say"
           ]
         },
         {
@@ -203,7 +207,6 @@
           "label": "Say what is not known",
           "any": [
             "don't know",
-            "do not know",
             "didn't record",
             "did not record",
             "can't tell",
@@ -216,7 +219,9 @@
             "did not count",
             "didn't count",
             "no record",
-            "not sure"
+            "not sure",
+            "can not tell",
+            "can not say"
           ]
         },
         {

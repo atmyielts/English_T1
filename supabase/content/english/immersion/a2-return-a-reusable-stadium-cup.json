@@ -86,7 +86,8 @@
             "our ticket*",
             "my ticket*",
             "we have ticket*",
-            "this is block"
+            "this is block",
+            "we’ve ticket*"
           ]
         },
         {
@@ -215,7 +216,9 @@
             "difficult",
             "young",
             "so he",
-            "so you"
+            "so you",
+            "cannot",
+            "can not"
           ]
         },
         {
@@ -232,7 +235,8 @@
             "don’t worry",
             "you can",
             "great day",
-            "congratulations"
+            "congratulations",
+            "do not worry"
           ]
         }
       ]

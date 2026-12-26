@@ -142,7 +142,10 @@
             "honest*",
             "she needs to",
             "must tell",
-            "have to tell"
+            "have to tell",
+            "can not",
+            "i am sorry",
+            "do not want to"
           ]
         },
         {
@@ -180,7 +183,11 @@
             "we can",
             "we’ll",
             "don’t worry",
-            "don’t be afraid"
+            "don’t be afraid",
+            "let us",
+            "we will",
+            "do not worry",
+            "do not be afraid"
           ]
         }
       ]
@@ -209,7 +216,8 @@
             "only",
             "five weeks",
             "gave up",
-            "no"
+            "no",
+            "has not"
           ]
         },
         {
@@ -288,7 +296,9 @@
             "not every day",
             "the truth",
             "gave up",
-            "not doing"
+            "not doing",
+            "has not",
+            "had not"
           ]
         },
         {
@@ -318,7 +328,8 @@
             "we’ll know",
             "we will know",
             "flight",
-            "fly"
+            "fly",
+            "do not know yet"
           ]
         }
       ]

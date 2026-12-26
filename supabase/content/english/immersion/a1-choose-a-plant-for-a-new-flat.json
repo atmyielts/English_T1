@@ -82,13 +82,13 @@
     },
     {
       "kind": "speak",
-      "title": "Ask about the water",
-      "prompt_text": "Shop assistant: Hello! Can I help you?",
-      "instructions": "Say which plant you want and where it will go. Ask how often it needs water.",
-      "goal": "The assistant knows which plant you want and where it will stand, and can answer your question about water.",
+      "title": "Ask about the ivy",
+      "prompt_text": "Shop assistant: So, which one do you want?",
+      "instructions": "Say which plant you want and where it will go. Your flatmate likes flowers, and the label says nothing about them. Ask the shop assistant.",
+      "goal": "The assistant knows which plant you want and where it will stand, and can answer your question about flowers.",
       "estimated_minutes": 4,
       "min_words": 12,
-      "model_answer": "I would like the ivy for a shelf away from the window. How often should I water it? Is once a week enough?",
+      "model_answer": "I would like the ivy, please. It is for a shelf away from the window. My flatmate likes flowers. Does the ivy have flowers?",
       "points": [
         {
           "label": "Name the plant",
@@ -112,17 +112,11 @@
           ]
         },
         {
-          "label": "Ask how often it needs water",
+          "label": "Ask about flowers",
           "any": [
-            "how often",
-            "how many times",
-            "how much water",
-            "when do i",
-            "when should i",
-            "once a week",
-            "one time a week",
-            "every week",
-            "every day"
+            "flower*",
+            "blossom*",
+            "bloom*"
           ]
         }
       ]

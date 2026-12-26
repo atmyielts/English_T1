@@ -76,7 +76,7 @@
     {
       "kind": "read",
       "title": "Read the message from the shop",
-      "instructions": "It is Friday. The shop writes to you. Read the message and answer the questions.",
+      "instructions": "It is Friday, and your phone is at the shop. You read this message on your laptop. What does the shop want to know?",
       "estimated_minutes": 2,
       "prompt_text": "Hello, this is Karim from QuickFix. Your new screen is on, and it looks good.\n\nWhen I opened the phone, I saw that the battery is old and has become thicker. That isn’t safe, so I think you should change it. I have one here. I can do it this afternoon, and you can still have the phone tomorrow.\n\nPlease tell me before four o’clock today. After four I start on another phone.\n\nKarim",
       "questions": [
@@ -137,7 +137,8 @@
             "the old battery",
             "don't change",
             "do it",
-            "not now"
+            "not now",
+            "do not change"
           ]
         },
         {

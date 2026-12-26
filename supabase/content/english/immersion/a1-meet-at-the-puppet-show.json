@@ -129,7 +129,13 @@
             "gone",
             "missing",
             "find my",
-            "find him"
+            "find him",
+            "where’s",
+            "do not find",
+            "where he’s",
+            "cannot see",
+            "can not see",
+            "do not see"
           ]
         },
         {
@@ -204,7 +210,11 @@
             "ran",
             "didn’t see",
             "find him",
-            "found him"
+            "found him",
+            "cannot find",
+            "can not find",
+            "did not find",
+            "did not see"
           ]
         },
         {

@@ -5,7 +5,7 @@
     "level": "A1",
     "mission_type": "service",
     "context_text": "You are going to collect a parcel for your flat. Read the text and speak to the shop assistant.",
-    "objective_text": "Get your parcel, or ask a friend to get it tomorrow.",
+    "objective_text": "Ask for your parcel at the shop, and then ask your flatmate to get it tomorrow.",
     "target_vocabulary": [
       "parcel",
       "code",
@@ -128,12 +128,12 @@
     {
       "kind": "reply",
       "title": "Ask your flatmate to go",
-      "prompt_text": "Jo: You missed the shop! What do I do tomorrow?",
-      "instructions": "You could not go today, so your flatmate Jo will collect the parcel. The shop opens at nine tomorrow. Tell Jo where to go, when, and what to take.",
+      "prompt_text": "Jo: Hi! Do you have our parcel?",
+      "instructions": "You were at the shop, but the assistant couldn’t find your parcel. He says that it will be there tomorrow. The shop opens at nine, and you have a lesson then. Ask Jo to go. Say which shop it is and when Jo can go. Give the code and say what to bring.",
       "goal": "Jo can collect the parcel tomorrow without asking you anything else.",
       "estimated_minutes": 10,
       "min_words": 25,
-      "model_answer": "Hi Jo, please go to King Street Shop tomorrow. It opens at nine. Ask for the parcel at the back counter. The code is 642. Please bring your ID. I can meet you there if you like.",
+      "model_answer": "Hi Jo, no, they couldn’t find it today. Can you go to King Street Shop tomorrow? It opens at nine. Go to the counter at the back. The code is 642. Please bring your ID. Thank you!",
       "points": [
         {
           "label": "Say which shop",

@@ -95,7 +95,7 @@
     },
     {
       "title": "Write the plan",
-      "instructions": "Write a message to the group. Agree a time and meeting place, say what you will bring, and remind everyone about one thing from the advert.",
+      "instructions": "Tom doesn’t live near the metro station, and he would like to meet there at seven. He is bringing apples and bread, and he is asking if somebody can bring tea. Write a message to the group. Agree a time and a meeting place, say what you will bring, and remind everyone about one thing from the advert.",
       "prompt_text": "Group chat: Saturday trip to the mountains",
       "estimated_minutes": 5,
       "target_skill_key": "writing.task_completion",

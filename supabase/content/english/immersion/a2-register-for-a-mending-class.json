@@ -130,13 +130,13 @@
       "title": "Read your mother’s message",
       "instructions": "The next day your mother sends you a message at work. Something has changed. What is it?",
       "estimated_minutes": 3,
-      "prompt_text": "I wanted to clean the jacket for your class, so I emptied the pockets. There was a bus ticket from 1994 in one of them. And in the inside pocket there was a photo.\n\nIt’s your grandfather with a football team! He’s the goalkeeper. He never said a word about it to me, and I’m his daughter.\n\nNow look at his left arm in the photo. He’s wearing this jacket over his football shirt, and there’s already a patch on the sleeve, in the same place. I asked Grandma. She says that he sewed it on himself, and that it was the worst patch in the city.\n\nTake the photo with you on Saturday. And please don’t make the repair invisible. I want to see it!",
+      "prompt_text": "Last night I called Grandma and told her about your class. She laughed for a minute. Then she said, “Look in the green photo album, on the last page.”\n\nI’m looking at it now. It’s your grandfather with a football team! He’s the goalkeeper. He never said a word about it to me, and I’m his daughter.\n\nNow look at his left arm in the photo. He’s wearing this jacket over his football shirt, and there’s already a patch on the sleeve, in the same place. Grandma says that he sewed it on himself, and that it was the worst patch in the city.\n\nTake the photo with you on Saturday. And please don’t make the repair invisible. I want to see it!",
       "questions": [
         {
           "prompt": "What did your mother not know about her father?",
           "options": [
             "He didn’t like the jacket",
-            "He kept old bus tickets",
+            "He couldn’t play football",
             "He was in a football team"
           ],
           "answer_index": 2,

@@ -114,7 +114,8 @@
             "stop",
             "rest",
             "wait",
-            "don't walk"
+            "don't walk",
+            "do not walk"
           ]
         },
         {
@@ -138,7 +139,10 @@
             "with you",
             "i'll stay",
             "i will stay",
-            "calm"
+            "calm",
+            "do not worry",
+            "it is ok",
+            "it is okay"
           ]
         }
       ],
@@ -199,14 +203,14 @@
             "need",
             "better to",
             "let’s",
-            "we could",
             "have to",
             "must",
             "a second",
             "extra",
             "bigger",
             "bring",
-            "another time"
+            "another time",
+            "let us"
           ]
         }
       ],

@@ -105,7 +105,8 @@
             "i’ll buy",
             "i will buy",
             "cost you nothing",
-            "you don’t need to"
+            "you don’t need to",
+            "you do not need to"
           ]
         },
         {
@@ -207,7 +208,8 @@
             "can you",
             "is it",
             "will it",
-            "do i"
+            "do i",
+            "when’s"
           ]
         }
       ]

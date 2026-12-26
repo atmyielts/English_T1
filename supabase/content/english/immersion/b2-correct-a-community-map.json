@@ -126,7 +126,11 @@
             "can’t use the",
             "can’t walk",
             "depends on",
-            "step free"
+            "step free",
+            "cannot use the",
+            "can not use the",
+            "cannot walk",
+            "can not walk"
           ]
         }
       ]
@@ -176,7 +180,10 @@
             "waiting",
             "no answer",
             "still open",
-            "until she"
+            "until she",
+            "can not promise",
+            "do not know",
+            "has not"
           ]
         },
         {
