@@ -61,8 +61,8 @@ export const LandingPage: React.FC = () => {
 
   const features: Feature[] = [
     {
-      title: 'Integrated TOEFL flow',
-      description: 'Reading, Listening, and Writing in one consistent exam workspace.',
+      title: 'The 2026 test format',
+      description: 'Reading, Listening, Writing, and Speaking tasks of the current TOEFL iBT in one exam workspace.',
     },
     {
       title: 'Strict timing + autosave',
@@ -175,7 +175,7 @@ export const LandingPage: React.FC = () => {
             </h1>
 
             <p className="hero-fade hero-fade-3 max-w-xl text-lg text-[#625749]">
-              Practice TOEFL Reading, Listening, and Writing in a warm, distraction-free interface with realistic timing and clean review flow.
+              Practice TOEFL Reading, Listening, Writing, and Speaking in a warm, distraction-free interface with realistic timing and clean review flow.
             </p>
 
             <div className="hero-fade hero-fade-3 flex flex-col gap-3 sm:flex-row">
@@ -202,7 +202,7 @@ export const LandingPage: React.FC = () => {
 
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
               {[
-                { label: '3 skills', value: 'Reading - Listening - Writing' },
+                { label: '4 skills', value: 'Reading - Listening - Writing - Speaking' },
                 { label: 'Simulation', value: 'Section timers and autosave' },
                 { label: 'Review', value: 'Progress and scoring insights' },
               ].map((item) => (
@@ -225,7 +225,7 @@ export const LandingPage: React.FC = () => {
                 <div className="rounded-2xl border border-[#e7dccf] bg-[#fffaf4] p-4">
                   <div className="text-xs font-semibold uppercase tracking-wider text-[#8b7e70]">Listening note</div>
                   <p className="mt-3 text-sm leading-relaxed text-[#5d5246]">
-                    Lecture excerpt appears with timed playback, then you answer integrated questions with quick review.
+                    You hear a short conversation, announcement, or talk once, then answer the questions about it.
                   </p>
                   <div className="mt-4 flex items-center gap-2 text-xs text-[#7a6d5d]">
                     <Headphones size={14} className="text-[#c2410c]" />
@@ -236,11 +236,11 @@ export const LandingPage: React.FC = () => {
                 <div className="rounded-2xl border border-[#e7dccf] bg-[#fffaf4] p-4">
                   <div className="text-xs font-semibold uppercase tracking-wider text-[#8b7e70]">Writing task</div>
                   <p className="mt-3 text-sm font-semibold text-[#3f372f]">
-                    Read source prompts, then submit integrated and academic discussion responses in timed blocks.
+                    Build sentences, write a short email, and join an academic discussion, each against the clock.
                   </p>
                   <div className="mt-4 flex items-center gap-2 text-xs text-[#7a6d5d]">
                     <CheckCircle2 size={14} className="text-[#c2410c]" />
-                    Two writing tasks per full test
+                    Three kinds of writing task
                   </div>
                 </div>
               </div>
@@ -248,7 +248,7 @@ export const LandingPage: React.FC = () => {
               <div className="mt-5 flex items-center justify-between rounded-2xl border border-[#2b2925]/10 bg-[#2b2925] p-4 text-white">
                 <div>
                   <div className="text-xs uppercase tracking-wider text-white/65">Next block</div>
-                  <div className="text-lg font-semibold">Integrated Writing</div>
+                  <div className="text-lg font-semibold">Write an Email</div>
                 </div>
                 <button
                   onClick={() => navigate('/full-exam')}

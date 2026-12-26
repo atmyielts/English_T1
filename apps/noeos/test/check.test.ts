@@ -7,3 +7,10 @@ Deno.test('answers', () => {
   is(check('Ben öğretmenim', { answer: 'Ben öğretmenim.', check: 'text' }).right, true); const v = check('ben ogretmenim', { answer: 'Ben öğretmenim.', check: 'text' }); is([v.right, v.almost], [false, true]);
   is(check('-5', { answer: '5', check: 'number', slips: [{ id: 'sign', answer: '-5', says: 'The sign was lost' }] }).slip?.id, 'sign');
 });
+
+Deno.test('Korean answers count without their spaces, other languages keep theirs', () => {
+  const q = { answer: '두 시간 걸려요', check: 'text' as const };
+  if (!check('두시간 걸려요', q).right) throw new Error('joined spelling refused');
+  if (check('세시간 걸려요', q).right) throw new Error('a wrong number was accepted');
+  if (check('ichgehe', { answer: 'ich gehe', check: 'text' }).right) throw new Error('German lost its space');
+});

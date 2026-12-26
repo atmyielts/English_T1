@@ -55,7 +55,8 @@ const agree = (typed: string, right: string, how: Problem['check']): boolean => 
   if (how === 'number') { const a = toNumber(typed), b = toNumber(right); if (a !== null && b !== null) return near(a, b); const p = a === null ? amount(typed) : null, q = b === null ? amount(right) : null; return p && q ? p.base === q.base && near(p.n * p.size / q.size, q.n) : tight(typed) === tight(right); }
   if (how === 'set') { const a = toSet(typed), b = toSet(right); return a && b ? a.length === b.length && a.every((x, i) => near(x, b[i])) : tight(typed) === tight(right); }
   if (how === 'expr') return tight(typed) === tight(right) || sameExpr(typed.replace(/^\s*[a-z][ₙ₀-₉n\d]?['′]?\s*(\([a-z]\))?\s*=/i, ''), right);
-  if (how === 'text') return flat(typed) === flat(right);
+  // Korean is often typed without the spaces, by Koreans too: 두시간 for 두 시간. The words are what counts.
+  if (how === 'text') return flat(typed) === flat(right) || (/[가-힣]/.test(right) && tight(typed) === tight(right));
   return tight(typed) === tight(right);
 };
 export type Verdict = { right: boolean; slip?: Slip; /** Right apart from marks above or below letters. */ almost?: boolean };
