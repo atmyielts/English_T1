@@ -49,7 +49,7 @@ export const track = buildTrack({
       persona: "Ms. Claire Fontaine, a fictional European development agency's representative. She wants the memorandum of understanding to include yearly public reports and a joint steering committee. She is diplomatic and firm and can be flexible on the timeline.",
       learner: "Head of the international cooperation department at a fictional regional administration",
       setting: "A formal meeting. You can accept a steering committee, but need twice-yearly private reports rather than public ones until your legal office has reviewed it. You can't commit money.",
-      goal: ["Use diplomatic language to accept, disagree and propose alternatives, and summarise the points agreed and still open.", "Используйте дипломатичный язык, чтобы соглашаться, возражать и предлагать альтернативы, и подведите итог: что согласовано, а что открыто.", "Rozilik, e’tiroz va muqobil taklif uchun diplomatik tildan foydalaning, kelishilgan va ochiq qolgan masalalarni jamlang."],
+      goal: ["Use diplomatic language to accept, disagree and propose alternatives, and summarise the points agreed and still open.", "Используйте дипломатичный язык, чтобы соглашаться, возражать и предлагать альтернативы, и подведите итог: что согласовано, а что открыто.", "Diplomatik iboralar bilan rozilik bildiring, e’tiroz ayting va boshqa variant taklif qiling, kelishilgan va ochiq qolgan masalalarni jamlang."],
       difficulty: 'hard',
       opening: "We're very pleased with the draft so far. However, we would need public annual reports and a joint steering committee. I hope that won't be a difficulty.",
       check: ["Uses polite, indirect language to disagree", "Proposes a realistic alternative", "Doesn't commit beyond own authority", "Summarises agreed and open points"],
@@ -59,7 +59,7 @@ export const track = buildTrack({
     {
       slug: 'invitation-letter', kind: 'email',
       title: ['A formal invitation', 'Официальное приглашение', 'Rasmiy taklifnoma'],
-      situation: ["Write an invitation from the fictional Zarafshan Regional Investment Agency to Ms. Ingrid Olsen: the Regional Business Forum in Samarkand on 15 May at 10:00. Ask her to speak for ten minutes about trade. Ask her to reply by 20 April.", "Напишите приглашение от вымышленного Zarafshan Regional Investment Agency госпоже Ингрид Олсен: Региональный бизнес-форум в Самарканде 15 мая в 10:00. Попросите её выступить на десять минут о торговле. Ответить нужно до 20 апреля.", "To‘qima Zarafshan Regional Investment Agency nomidan Ingrid Olsen xonimga taklifnoma yozing: 15 may, 10:00, Samarqanddagi Mintaqaviy biznes-forum. O‘n daqiqa savdo haqida nutq so‘zlashni so‘rang. 20 aprelgacha javob so‘rang."],
+      situation: ["Write an invitation from the fictional Zarafshan Regional Investment Agency to Ms. Ingrid Olsen: the Regional Business Forum in Samarkand on 15 May at 10:00. Ask her to speak for ten minutes about trade. Ask her to reply by 20 April.", "Напишите приглашение от вымышленного Zarafshan Regional Investment Agency госпоже Ингрид Олсен: Региональный бизнес-форум в Самарканде 15 мая в 10:00. Попросите её выступить на десять минут о торговле. Ответить нужно до 20 апреля.", "Xayoliy Zarafshan Regional Investment Agency nomidan Ingrid Olsen xonimga taklifnoma yozing: 15 may, 10:00, Samarqanddagi Mintaqaviy biznes-forum. O‘n daqiqa savdo haqida nutq so‘zlashni so‘rang. 20 aprelgacha javob so‘rang."],
       starter: "Dear Ms Olsen,\n\nOn behalf of …, I have the honour to invite you to …\n\nDate:\nTime:\nPlace:\n\nWe would be delighted if you could …\n\nPlease reply by …\n\nYours sincerely,",
       check: ["Uses a formal register", "Gives the date, time and place", "Makes the request to speak clearly", "Gives a reply date"],
     },
@@ -110,7 +110,7 @@ export const track = buildTrack({
         ["protocol", "протокол", "protokol"],
         ["official", "официальное лицо", "rasmiy shaxs"],
       ],
-      setting: ["The entrance of the fictional Zarafshan Regional Investment Agency in Samarkand.", "Вход в вымышленное Zarafshan Regional Investment Agency в Самарканде.", "Samarqanddagi to‘qima Zarafshan Regional Investment Agency kirish qismi."],
+      setting: ["The entrance of the fictional Zarafshan Regional Investment Agency in Samarkand.", "Вход в вымышленное Zarafshan Regional Investment Agency в Самарканде.", "Samarqanddagi xayoliy Zarafshan Regional Investment Agency kirish qismi."],
       who: ['Protocol officer', 'Guest'],
       lines: [
         "Good morning, Ms Olsen. Welcome to Samarkand. My name is Rustam, and I'm from the protocol department.",
@@ -126,9 +126,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How do you greet an official guest?", ["Hi! What's up?", "Good morning, Ms Olsen. Welcome to Samarkand.", "Who are you?"], 1],
-          ["What does an interpreter do?", ["Translates what people say", "Writes the programme", "Drives the guests"], 0],
-          ["Who is a deputy?", ["A guest", "A driver", "The person second in rank"], 2],
+          ["How do you greet an official guest?", ['Good morning, Olsen. You are welcome to come in.', 'Good morning, Ms Olsen. Welcome to Samarkand.', 'Hello! Are you the guest from the train?'], 1],
+          ["What does an interpreter do?", ['Writes down decisions', 'Introduces guests', 'Translates what people say'], 2],
+          ["Who is a deputy?", ['The person second in rank', 'The head of protocol', 'A guest at the meeting'], 0],
         ),
         gap(["honour", "way", "begin", "tea", "shortly"],
           ["It's an ___ to meet you.", "honour"],
@@ -194,9 +194,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How do you suggest a date politely?", ["Come on the twelfth.", "Would the twelfth of March be suitable?", "The twelfth, OK?"], 1],
-          ["What's an agenda?", ["A list of topics for a meeting", "A hotel room", "A kind of letter"], 0],
-          ["What does 'on behalf of' mean?", ["Against someone", "Behind someone", "Representing someone"], 2],
+          ["How do you suggest a date politely?", ['Will you come on the twelfth?', 'Would the twelfth of March be suitable?', 'The ambassador must come on the twelfth of March.'], 1],
+          ["What's an agenda?", ['A list of topics for a meeting', 'A list of the guests', 'A record of a meeting'], 0],
+          ["What does 'on behalf of' mean?", ['Together with someone', 'Instead of answering someone', 'Representing someone'], 2],
         ),
         gap(["behalf", "suitable", "attend", "participants", "writing"],
           ["I'm calling on ___ of the deputy head.", "behalf"],
@@ -261,9 +261,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["The visitor is in the wrong office. What's best?", ["Not here. Goodbye.", "This office deals with work permits only. Please go to room twelve.", "Ask someone else."], 1],
-          ["What does 'expire' mean?", ["Stop being valid", "Be approved", "Become cheaper"], 0],
-          ["What are block capitals?", ["Handwritten small letters", "A kind of stamp", "Clear large letters like A, B, C"], 2],
+          ["The visitor is in the wrong office. What's best?", ["This isn't the right office. Please try some other rooms.", 'This office deals with work permits only. Please go to room twelve.', "We can't help you today. Please come back another time."], 1],
+          ["What does 'expire' mean?", ['Stop being valid', 'Start being valid', 'Need a signature'], 0],
+          ["What are block capitals?", ['Letters joined together by hand', 'The first letters of your name', 'Large letters like A, B, C'], 2],
         ),
         gap(["fill", "need", "deals", "open", "rules"],
           ["Please ___ in this form.", "fill"],
@@ -329,9 +329,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which is a formal request?", ["Send us your speech.", "We would be grateful if you could send us your speech.", "Your speech, please?"], 1],
-          ["Which phrase gives bad news formally?", ["I regret to inform you that…", "Bad news!", "Sorry, no."], 0],
-          ["How do you close a formal letter?", ["Bye!", "See you!", "Yours sincerely,"], 2],
+          ["Which is a formal request?", ['We would be grateful if you will send us your speech soon.', 'You need to send us your speech by May.', 'We would be grateful if you could send us your speech.'], 2],
+          ["Which phrase gives bad news formally?", ['I am happy to inform you that…', 'I regret to inform you that…', "I am sorry, but it's a no from us…"], 1],
+          ["How do you close a formal letter?", ['Yours sincerely,', 'Best wishes to all,', 'See you at the forum,'], 0],
         ),
         gap(["honour", "reference", "grateful", "attached", "forward"],
           ["I have the ___ to invite you.", "honour"],
@@ -366,7 +366,7 @@ export const track = buildTrack({
         ["The industrial zone is close to the main railway line.", "Промзона находится близко к главной железной дороге.", "Sanoat zonasi asosiy temir yo‘lga yaqin."],
         ["Our main strength is a young, skilled workforce.", "Наше главное преимущество — молодая квалифицированная рабочая сила.", "Asosiy kuchimiz — yosh, malakali ishchi kuchi."],
         ["To be honest, summer electricity can be a challenge.", "Честно говоря, летом с электричеством бывают сложности.", "Ochig‘i, yozda elektr bilan qiyinchilik bo‘lishi mumkin."],
-        ["I don't want to guess, so I'll check and come back to you.", "Не хочу гадать, поэтому уточню и вернусь к вам.", "Taxmin qilishni istamayman, tekshirib sizga qaytaman."],
+        ["I don't want to guess, so I'll check and come back to you.", "Не хочу гадать, поэтому уточню и сообщу вам.", "Taxmin qilgim kelmayapti, tekshirib, sizga javob beraman."],
         ["The official rules are in this document.", "Официальные правила в этом документе.", "Rasmiy qoidalar shu hujjatda."],
         ["We can help you at each stage of the process.", "Мы можем помочь вам на каждом этапе процесса.", "Jarayonning har bir bosqichida yordam bera olamiz."],
         ["Would you like to visit the site next week?", "Хотите посетить площадку на следующей неделе?", "Kelgusi hafta joyga tashrif buyurishni xohlaysizmi?"],
@@ -398,9 +398,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["You don't know the number. What's best?", ["Guess a big number.", "I don't want to guess, so I'll check and come back to you.", "Numbers aren't important."], 1],
-          ["What's an incentive?", ["Something that encourages investment", "A type of building", "A small loan"], 0],
-          ["Why admit a challenge such as electricity?", ["It makes you look weak.", "To end the meeting.", "It builds trust, and he'll find out anyway."], 2],
+          ["You don't know the number. What's best?", ["I don't know exactly, but I'm sure there are more than enough of them.", "I don't have the number. Perhaps the college website can help you.", "I don't want to guess, so I'll check and come back to you."], 2],
+          ["What's an incentive?", ['Something that encourages investment', 'A tax that investors pay', 'A place where factories are built'], 0],
+          ["Why admit a challenge such as electricity?", ['It shows that other regions have it worse.', "It builds trust, and he'll find out anyway.", 'It makes the meeting shorter.'], 1],
         ),
         gap(["overview", "close", "strength", "honest", "stage"],
           ["Let me give you a brief ___ of the region.", "overview"],
@@ -437,7 +437,7 @@ export const track = buildTrack({
         ["Who will take responsibility for this action?", "Кто возьмёт на себя ответственность за это действие?", "Bu vazifa uchun kim mas’ul bo‘ladi?"],
         ["The minutes will be circulated by Friday.", "Протокол будет разослан до пятницы.", "Bayonnoma jumagacha tarqatiladi."],
         ["The main point for the deputy head is …", "Главное для заместителя руководителя — …", "Rahbar o‘rinbosari uchun asosiy fikr — …"],
-        ["One sensitive issue she should be ready for is summer power.", "Деликатный вопрос, к которому ей надо быть готовой, — это электричество летом.", "U tayyor bo‘lishi kerak bo‘lgan nozik masala — yozgi elektr."],
+        ["One sensitive issue she should be ready for is summer power.", "Деликатный вопрос, к которому ей надо быть готовой, — это электричество летом.", "U nozik bir masalaga tayyor bo‘lishi kerak: yozdagi elektr ta’minoti."],
       ],
       words: [
         ["chair", "вести совещание", "yig‘ilishni olib bormoq", "verb"],
@@ -467,9 +467,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Someone goes off topic. What does the chair say?", ["Be quiet.", "Let's come back to that under any other business.", "You are wrong."], 1],
-          ["What are minutes?", ["A written record of a meeting", "Short breaks", "Small rooms"], 0],
-          ["What must each action point include?", ["The weather", "A joke", "Who does what by when"], 2],
+          ["Someone goes off topic. What does the chair say?", ["Let's come back to that under any other business.", "Let's talk about that now, before we forget.", "That isn't important, so please stop."], 0],
+          ["What are minutes?", ['A list of topics for the next meeting', 'A written record of a meeting', 'The breaks between two sessions'], 1],
+          ["What must each action point include?", ['Who agreed', 'Why the action is necessary', 'Who does what by when'], 2],
         ),
         gap(["agenda", "keep", "agreed", "responsibility", "circulated"],
           ["The first item on the ___ is energy.", "agenda"],
@@ -500,13 +500,13 @@ export const track = buildTrack({
       goal: ["By the end you can disagree politely, make proposals without commitment and report what's still open.", "В конце урока вы сможете вежливо возражать, делать предложения без обязательств и сообщать о нерешённых вопросах.", "Dars oxirida odob bilan e’tiroz bildira olasiz, majburiyatsiz taklif berasiz va ochiq qolgan masalalarni aytasiz."],
       phrases: [
         ["We very much welcome this initiative.", "Мы очень приветствуем эту инициативу.", "Bu tashabbusni juda ma’qullaymiz."],
-        ["With respect, we see this a little differently.", "При всём уважении, мы видим это немного иначе.", "Hurmat bilan, biz buni biroz boshqacha ko‘ramiz."],
-        ["We would have some difficulty with public reports at this stage.", "На данном этапе публичные отчёты вызвали бы у нас некоторые трудности.", "Hozirgi bosqichda ommaviy hisobotlar bilan biroz qiyinchilik bo‘lardi."],
-        ["Might it be possible to consider twice-yearly reports instead?", "Можно ли рассмотреть вместо этого отчёты дважды в год?", "Buning o‘rniga yiliga ikki marta hisobotni ko‘rib chiqish mumkinmi?"],
+        ["With respect, we see this a little differently.", "При всём уважении, мы видим это немного иначе.", "Fikringizni hurmat qilamiz, lekin biz buni biroz boshqacha ko‘ramiz."],
+        ["We would have some difficulty with public reports at this stage.", "На данном этапе публичные отчёты вызвали бы у нас некоторые трудности.", "Hozircha ommaviy hisobotlar e’lon qilish biz uchun biroz qiyin."],
+        ["Might it be possible to consider twice-yearly reports instead?", "Можно ли рассмотреть вместо этого отчёты дважды в год?", "Balki buning o‘rniga hisobotni yiliga ikki marta berish haqida o‘ylab ko‘rarmiz?"],
         ["I'd need to consult my colleagues on that.", "Мне нужно проконсультироваться с коллегами.", "Bu haqda hamkasblarim bilan maslahatlashishim kerak."],
-        ["I can't commit to that today.", "Сегодня я не могу этого обещать.", "Bugun bu bo‘yicha majburiyat ola olmayman."],
+        ["I can't commit to that today.", "Сегодня я не могу этого обещать.", "Bugun bunga va’da bera olmayman."],
         ["We appear to be close to agreement on this point.", "Похоже, по этому пункту мы близки к согласию.", "Bu masalada kelishuvga yaqinmiz, shekilli."],
-        ["Let me summarise where we stand.", "Позвольте подвести итог, где мы находимся.", "Qayerda turganimizni jamlab aytay."],
+        ["Let me summarise where we stand.", "Позвольте кратко сказать, на чём мы сейчас остановились.", "Hozir qaysi bosqichda ekanimizni qisqacha aytay."],
       ],
       words: [
         ["memorandum of understanding", "меморандум о взаимопонимании", "o‘zaro anglashuv memorandumi"],
@@ -536,9 +536,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which sentence disagrees diplomatically?", ["You're wrong about reports.", "With respect, we see this a little differently.", "We refuse."], 1],
-          ["You can't decide alone. What do you say?", ["I'd need to consult my colleagues on that.", "Yes, certainly.", "It's not my problem."], 0],
-          ["What does 'bilateral' mean?", ["With many countries", "Inside a country", "Between two sides"], 2],
+          ["Which sentence disagrees diplomatically?", ["We can't understand why you want such a thing.", 'With respect, we see this a little differently.', 'We share your view and welcome the idea.'], 1],
+          ["You can't decide alone. What do you say?", ["I'd need to consult my colleagues on that.", "I think so, but please don't write it down yet.", "I'm not allowed to decide anything here."], 0],
+          ["What does 'bilateral' mean?", ['Among many countries', 'In one country', 'Between two sides'], 2],
         ),
         gap(["welcome", "difficulty", "possible", "commit", "stand"],
           ["We very much ___ this initiative.", "welcome"],
@@ -561,7 +561,7 @@ export const track = buildTrack({
           ["I can't decide.", "I'd need to consult my colleagues."],
         ),
       ],
-      mission: ['rp', 'memorandum-talks', ["Role-play: negotiate a memorandum. Accept the committee, suggest an alternative to public reports and don't commit money.", "Ролевая игра: обсудите меморандум. Примите комитет, предложите альтернативу публичным отчётам и не берите финансовых обязательств.", "Rolli o‘yin: memorandumni muhokama qiling. Qo‘mitani qabul qiling, ommaviy hisobotlarga muqobil taklif qiling va moliyaviy majburiyat olmang."]],
+      mission: ['rp', 'memorandum-talks', ["Role-play: negotiate a memorandum. Accept the committee, suggest an alternative to public reports and don't commit money.", "Ролевая игра: обсудите меморандум. Примите комитет, предложите альтернативу публичным отчётам и не берите финансовых обязательств.", "Rolli o‘yin: memorandumni muhokama qiling. Qo‘mitani qabul qiling, ommaviy hisobotlar o‘rniga boshqa variant taklif qiling va moliyaviy majburiyat olmang."]],
     },
     {
       id: 'p4', level: 'b2',
@@ -605,9 +605,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which reply avoids guessing?", ["It's probably a billion dollars.", "I won't speculate about numbers.", "Nobody knows anything."], 1],
-          ["How do you formally open a speech?", ["Distinguished guests, ladies and gentlemen.", "Hello, guys!", "Well, OK."], 0],
-          ["Which ends an opening speech?", ["That's it.", "Goodbye then.", "I now declare the forum open."], 2],
+          ["Which reply avoids guessing?", ["I won't speculate about numbers.", "I think it's a very large number.", "I can't say, but you can guess it."], 0],
+          ["How do you formally open a speech?", ['Dear friends, thank you all for waiting so long,', 'With reference to your invitation,', 'Distinguished guests, ladies and gentlemen,'], 2],
+          ["Which ends an opening speech?", ['I look forward to hearing from you.', 'I now declare the forum open.', 'I now declare that my speech is over.'], 1],
         ),
         gap(["pleasure", "thank", "aim", "comment", "statement"],
           ["It's a great ___ to welcome you.", "pleasure"],

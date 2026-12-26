@@ -7,7 +7,7 @@ export const track: Track = {
   summary: {
     en: 'Workplace English for receptionists, assistants and office managers in Uzbek companies, joint ventures and international organisations: visitors, phone calls, calendars, suppliers, business travel, formal letters, minutes and events.',
     ru: 'Деловой английский для администраторов, ассистентов и офис-менеджеров узбекских компаний, совместных предприятий и международных организаций: посетители, звонки, календари, поставщики, командировки, официальные письма, протоколы и мероприятия.',
-    uz: 'O‘zbek kompaniyalari, qo‘shma korxonalar va xalqaro tashkilotlarning qabulxona xodimlari, yordamchilari va ofis menejerlari uchun ish ingliz tili: mehmonlar, telefon qo‘ng‘iroqlari, kalendar, yetkazib beruvchilar, xizmat safarlari, rasmiy xatlar, bayonnomalar va tadbirlar.',
+    uz: 'O‘zbek kompaniyalari, qo‘shma korxonalar va xalqaro tashkilotlarning qabulxona xodimlari, yordamchilari va ofis menejerlari uchun ingliz tili: mehmonlar, telefon qo‘ng‘iroqlari, kalendar, yetkazib beruvchilar, xizmat safarlari, rasmiy xatlar, bayonnomalar va tadbirlar.',
   },
 
   scenarios: [
@@ -151,8 +151,8 @@ export const track: Track = {
       kind: 'report',
       situation: {
         en: 'You took notes at the weekly management meeting of Silk Road Partners on Monday 8 February, 10:00 to 11:00. Present: Thomas Grant (chair), Bekzod Aliev, Dilnoza Yusupova (minutes). Apologies: Malika Rahimova. Decisions: the office move is postponed until April; the training budget for the year is 12,000 US dollars. Actions: Bekzod compares three offers for accounting software by 15 February; Dilnoza books the training provider by 20 February. Not discussed: the staff party, moved to the next meeting. Write the minutes.',
-        ru: 'Вы вели записи на еженедельном совещании руководства Silk Road Partners в понедельник, 8 февраля, с 10:00 до 11:00. Присутствовали: Томас Грант (председатель), Бекзод Алиев, Дилноза Юсупова (протокол). Отсутствовала по уважительной причине: Малика Рахимова. Решения: переезд офиса откладывается до апреля; бюджет на обучение на год — 12 000 долларов США. Поручения: Бекзод сравнивает три предложения по бухгалтерской программе до 15 февраля; Дилноза бронирует учебного провайдера до 20 февраля. Не обсуждалось: корпоратив — перенесён на следующее совещание. Составьте протокол.',
-        uz: 'Siz 8 fevral, dushanba kuni soat 10:00 dan 11:00 gacha bo‘lgan Silk Road Partners rahbariyatining haftalik yig‘ilishida qayd yuritdingiz. Qatnashdi: Tomas Grant (rais), Bekzod Aliyev, Dilnoza Yusupova (bayonnoma). Uzrli sabab bilan qatnashmadi: Malika Rahimova. Qarorlar: ofisni ko‘chirish aprelgacha kechiktiriladi; yillik o‘qitish byudjeti — 12 000 AQSh dollari. Topshiriqlar: Bekzod 15 fevralgacha buxgalteriya dasturi bo‘yicha uchta taklifni solishtiradi; Dilnoza 20 fevralgacha o‘quv provayderini band qiladi. Muhokama qilinmadi: xodimlar bayrami keyingi yig‘ilishga qoldirildi. Bayonnoma yozing.',
+        ru: 'Вы вели записи на еженедельном совещании руководства Silk Road Partners в понедельник, 8 февраля, с 10:00 до 11:00. Присутствовали: Томас Грант (председатель), Бекзод Алиев, Дилноза Юсупова (протокол). Отсутствовала по уважительной причине: Малика Рахимова. Решения: переезд офиса откладывается до апреля; бюджет на обучение на год — 12 000 долларов США. Поручения: Бекзод сравнивает три предложения по бухгалтерской программе до 15 февраля; Дилноза договаривается с учебным центром до 20 февраля. Не обсуждалось: корпоратив — перенесён на следующее совещание. Составьте протокол.',
+        uz: 'Siz 8 fevral, dushanba kuni soat 10:00 dan 11:00 gacha bo‘lgan Silk Road Partners rahbariyatining haftalik yig‘ilishida qayd yuritdingiz. Qatnashdi: Tomas Grant (rais), Bekzod Aliyev, Dilnoza Yusupova (bayonnoma). Uzrli sabab bilan qatnashmadi: Malika Rahimova. Qarorlar: ofisni ko‘chirish aprelgacha kechiktiriladi; yillik o‘qitish byudjeti — 12 000 AQSh dollari. Topshiriqlar: Bekzod 15 fevralgacha buxgalteriya dasturi bo‘yicha uchta taklifni solishtiradi; Dilnoza 20 fevralgacha trening o‘tkazadigan tashkilot bilan kelishib qo‘yadi. Muhokama qilinmadi: xodimlar bayrami keyingi yig‘ilishga qoldirildi. Bayonnoma yozing.',
       },
       starter: 'Minutes: weekly management meeting\nDate: \nPresent: \nApologies: \n\n1. Office move\nDecision: \n\n2. \n\nAction points\n- Who / What / By when: \n\nAOB: \n\nMinutes taken by: ',
       checklist: [
@@ -226,10 +226,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'A visitor arrives. You say first:', options: ['What do you want?', 'Good morning. How can I help you?', 'Sit down.'], answer: 1 },
-            { q: 'You want to know if the visitor is expected. You ask:', options: ['Do you have an appointment?', 'Do you have a car?', 'Do you like tea?'], answer: 0 },
-            { q: 'The manager will come in five minutes. You say:', options: ['He is not here today.', 'Come back tomorrow.', 'Please take a seat. He will be with you in a few minutes.'], answer: 2 },
-            { q: 'A visitor wears this in the building:', options: ['a badge', 'a receipt', 'a ticket'], answer: 0 },
+            { q: 'A visitor arrives. You say first:', options: ['Good morning. How can I help you?', 'Good morning. Who are you looking for here?', 'Good morning. Sit down, please.'], answer: 0 },
+            { q: 'You want to know if the visitor is expected. You ask:', options: ['Do you have a visitor badge?', 'Do you know this building?', 'Do you have an appointment?'], answer: 2 },
+            { q: 'The manager will come in five minutes. You say:', options: ['Please go upstairs and find him. He is in his office now.', 'Please take a seat. He will be with you in a few minutes.', 'Please come back later. He is busy with important people.'], answer: 1 },
+            { q: 'A visitor wears this in the building:', options: ['a folder', 'a badge', 'a receipt'], answer: 1 },
           ],
         },
         {
@@ -307,7 +307,7 @@ export const track: Track = {
         uz: 'Dars oxirida ish qo‘ng‘irog‘iga javob bera olasiz, qo‘ng‘iroq qiluvchini kerakli odamga ulaysiz yoki aniq xabar yozib olasiz.',
       },
       phrases: [
-        { en: 'Good afternoon, Silk Road Partners, Nodira speaking.', ru: 'Добрый день, Silk Road Partners, Нодира, слушаю вас.', uz: 'Xayrli kun, Silk Road Partners, Nodira tinglaydi.' },
+        { en: 'Good afternoon, Silk Road Partners, Nodira speaking.', ru: 'Добрый день, Silk Road Partners, Нодира, слушаю вас.', uz: 'Xayrli kun, Silk Road Partners, Nodira eshitadi.' },
         { en: 'Who is calling, please?', ru: 'Представьтесь, пожалуйста.', uz: 'Kechirasiz, kim bilan gaplashyapman?' },
         { en: "One moment, please. I'll put you through.", ru: 'Одну минуту, пожалуйста. Соединяю.', uz: 'Bir daqiqa, iltimos. Hozir ulab beraman.' },
         { en: "I'm afraid she's in a meeting at the moment.", ru: 'К сожалению, она сейчас на совещании.', uz: 'Afsuski, u hozir majlisda.' },
@@ -357,10 +357,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'You answer the phone at work. You say:', options: ['Hello, who are you?', 'Good afternoon, Silk Road Partners, Nodira speaking.', 'Yes?'], answer: 1 },
-            { q: 'Your manager is in a meeting. You say:', options: ["I'm afraid she's in a meeting at the moment.", "She doesn't want to talk.", 'Call later, bye.'], answer: 0 },
-            { q: 'You did not hear the number well. You ask:', options: ['Could you spell your surname?', 'Can I take a message?', 'Could you repeat the number, please?'], answer: 2 },
-            { q: 'To connect the caller to another person, you …', options: ['put them through', 'call them back', 'hang up'], answer: 0 },
+            { q: 'You answer the phone at work. You say:', options: ['Good afternoon, I am Nodira. Who is it and what do you need?', 'Hello, this is the office. Speak, please.', 'Good afternoon, Silk Road Partners, Nodira speaking.'], answer: 2 },
+            { q: 'Your manager is in a meeting. You say:', options: ["I'm afraid she's in a meeting at the moment.", "I'm afraid of the meeting she's in.", "She's busy and can't speak with you."], answer: 0 },
+            { q: 'You did not hear the number well. You ask:', options: ['Could you spell your surname, please?', 'Could you give me another number, please?', 'Could you repeat the number, please?'], answer: 2 },
+            { q: 'To connect the caller to another person, you …', options: ['call them back', 'put them through', 'hang up on them'], answer: 1 },
           ],
         },
         {
@@ -457,7 +457,7 @@ export const track: Track = {
         { en: 'invitation', ru: 'приглашение', uz: 'taklifnoma', note: 'noun' },
         { en: 'agenda', ru: 'повестка дня', uz: 'kun tartibi', note: 'noun' },
         { en: 'time zone', ru: 'часовой пояс', uz: 'vaqt mintaqasi', note: 'noun' },
-        { en: 'clash', ru: 'накладка по времени', uz: 'vaqt to‘qnashuvi', note: 'noun and verb, two events at the same time' },
+        { en: 'clash', ru: 'накладка по времени', uz: 'uchrashuvlar bir vaqtga to‘g‘ri kelib qolishi', note: 'noun and verb, two events at the same time' },
         { en: 'attendee', ru: 'участник встречи', uz: 'ishtirokchi', note: 'noun' },
       ],
       dialogue: {
@@ -487,10 +487,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'You want to offer a time politely. You say:', options: ['You must come at ten.', "Would ten o'clock suit you?", 'Ten is bad.'], answer: 1 },
-            { q: 'Two meetings are at the same time. There is a …', options: ['clash', 'slot', 'badge'], answer: 0 },
-            { q: 'You move a meeting to a later date. You …', options: ['confirm it', 'attend it', 'postpone it'], answer: 2 },
-            { q: 'The list of topics for a meeting is the …', options: ['agenda', 'invoice', 'extension'], answer: 0 },
+            { q: 'You want to offer a time politely. You say:', options: ["Would ten o'clock suit you?", "Does ten o'clock suits you?", "You must be free at ten o'clock."], answer: 0 },
+            { q: 'Two meetings are at the same time. There is a …', options: ['slot', 'clash', 'delay'], answer: 1 },
+            { q: 'You move a meeting to a later date. You …', options: ['confirm it', 'bring it forward', 'postpone it'], answer: 2 },
+            { q: 'The list of topics for a meeting is the …', options: ['agenda', 'minutes', 'invitation'], answer: 0 },
           ],
         },
         {
@@ -618,10 +618,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'You want to know the prices. You ask:', options: ['Could you replace it?', 'Is it out of stock?', 'Could you send us a price list?'], answer: 2 },
-            { q: 'The supplier has the item now. It is …', options: ['in stock', 'out of stock', 'on hold'], answer: 0 },
-            { q: 'You got a different item from the one you ordered. You say:', options: ['Thank you for the fast delivery.', 'You sent us the wrong model.', 'We pay within ten days.'], answer: 1 },
-            { q: 'Pens, paper and folders are …', options: ['stationery', 'furniture', 'kitchen equipment'], answer: 0 },
+            { q: 'You want to know the prices. You ask:', options: ['Could you send us a price list?', 'Could you send us an invoice for the order?', 'Could you replace the wrong toner?'], answer: 0 },
+            { q: 'The supplier has the item now. It is …', options: ['out of stock', 'on order', 'in stock'], answer: 2 },
+            { q: 'You got a different item from the one you ordered. You say:', options: ['You sent us two boxes less.', 'You sent us the wrong model.', 'You sent us the invoice twice.'], answer: 1 },
+            { q: 'Pens, paper and folders are …', options: ['stationery', 'furniture', 'equipment'], answer: 0 },
           ],
         },
         {
@@ -749,10 +749,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'A document that lists flights, hotels and meetings for each day is an …', options: ['invoice', 'itinerary', 'agenda'], answer: 1 },
-            { q: 'A partner needs a visa. You offer to send:', options: ['a letter of invitation', 'a price list', 'a receipt'], answer: 0 },
-            { q: 'Transport from the airport to the hotel is a …', options: ['transit', 'delegation', 'transfer'], answer: 2 },
-            { q: 'You ask about food needs. You say:', options: ['Please let us know if you have any dietary requirements.', 'You must eat plov.', 'Do you cook at home?'], answer: 0 },
+            { q: 'A document that lists flights, hotels and meetings for each day is an …', options: ['invitation', 'itinerary', 'agenda'], answer: 1 },
+            { q: 'A partner needs a visa. You offer to send:', options: ['a copy of the contract', 'a booking for the train', 'a letter of invitation'], answer: 2 },
+            { q: 'Transport from the airport to the hotel is a …', options: ['transit', 'transfer', 'flight'], answer: 1 },
+            { q: 'You ask about food needs. You say:', options: ['Please tell us if you want to eat something in Tashkent.', 'Please note that all our guests eat plov on the first day.', 'Please let us know if you have any dietary requirements.'], answer: 2 },
           ],
         },
         {
@@ -879,10 +879,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the most suitable option for a formal letter.',
           items: [
-            { q: 'You know the name of the recipient. You end a formal letter with:', options: ['Cheers', 'Yours sincerely', 'See you'], answer: 1 },
-            { q: 'The best way to give your reason for writing:', options: ['I am writing to confirm our meeting.', 'Just a quick note about the meeting.', 'Hey, about the meeting.'], answer: 0 },
-            { q: 'Which sentence gives bad news formally?', options: ['Bad news, the seminar is off.', 'Sorry, no seminar.', 'We regret to inform you that the seminar has been postponed.'], answer: 2 },
-            { q: 'You send a document with your email. You write:', options: ['Please find attached the agreement.', 'Look, here is the agreement.', 'Agreement below, read it.'], answer: 0 },
+            { q: "Your formal letter begins 'Dear Ms. Clarke'. How do you end it?", options: ['Yours sincerely,', 'Yours faithfully,', 'See you soon,'], answer: 0 },
+            { q: 'The best way to give your reason for writing:', options: ['I want to tell you about our meeting.', 'I am write to confirm our meeting.', 'I am writing to confirm our meeting.'], answer: 2 },
+            { q: 'Which sentence gives bad news formally?', options: ['We regret to inform you that the seminar has been postponed.', "We are sorry, but the seminar is moved, and that's all we know now.", 'We are happy to inform you that the seminar has been postponed.'], answer: 0 },
+            { q: 'You send a document with your email. You write:', options: ['Please look attached the agreement.', 'Please find attached the agreement.', 'I attach you the agreement in this email.'], answer: 1 },
           ],
         },
         {
@@ -1010,10 +1010,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'The written record of a meeting is called the …', options: ['agenda', 'minutes', 'invitation'], answer: 1 },
-            { q: 'The person who leads a meeting is the …', options: ['chair', 'recipient', 'supplier'], answer: 0 },
-            { q: 'A topic was not discussed and will be discussed next time. It was …', options: ['circulated', 'cancelled', 'carried over'], answer: 2 },
-            { q: 'For each action, good minutes show:', options: ['what, who and by when', 'who arrived late', 'every word people said'], answer: 0 },
+            { q: 'The written record of a meeting is called the …', options: ['minutes', 'agenda', 'action list'], answer: 0 },
+            { q: 'The person who leads a meeting is the …', options: ['minute taker', 'chair', 'host'], answer: 1 },
+            { q: 'A topic was not discussed and will be discussed next time. It was …', options: ['read back', 'circulated', 'carried over'], answer: 2 },
+            { q: 'For each action, good minutes show:', options: ['what, who and by when', 'who arrived late and why', 'every word that people said'], answer: 0 },
           ],
         },
         {
@@ -1140,10 +1140,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best answer.',
           items: [
-            { q: 'The place where an event happens is the …', options: ['deposit', 'venue', 'catering'], answer: 1 },
-            { q: 'You want to know what happens if you cancel. You ask:', options: ['What is your cancellation policy?', 'Is the hall available?', 'Who is the speaker?'], answer: 0 },
-            { q: 'You need time to get approval. You ask the hotel:', options: ['Can we have a discount?', 'Can we cancel now?', 'Could you hold the booking until Friday?'], answer: 2 },
-            { q: 'The hotel booked the same hall for two events on the same day. The hall is …', options: ['double-booked', 'fully refundable', 'on hold'], answer: 0 },
+            { q: 'The place where an event happens is the …', options: ['booth', 'venue', 'event'], answer: 1 },
+            { q: 'You want to know what happens if you cancel. You ask:', options: ['When do we have to pay the deposit?', 'Is the hall free on another day?', 'What is your cancellation policy?'], answer: 2 },
+            { q: 'You need time to get approval. You ask the hotel:', options: ['Could you cancel the booking on Friday?', 'Could you hold the booking until Friday?', 'Could we have the hall on Friday instead?'], answer: 1 },
+            { q: 'The hotel booked the same hall for two events on the same day. The hall is …', options: ['fully booked', 'on hold', 'double-booked'], answer: 2 },
           ],
         },
         {

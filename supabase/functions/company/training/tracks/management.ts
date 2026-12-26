@@ -7,7 +7,7 @@ export const track: Track = {
   summary: {
     en: 'Workplace English for managers at Uzbek companies and joint ventures with foreign partners: introduce your team, run meetings, delegate, report results, give feedback, negotiate with partners and investors, lead change and present to a board.',
     ru: 'Деловой английский для руководителей узбекских компаний и совместных предприятий с иностранными партнёрами: представить команду, провести совещание, делегировать, доложить о результатах, дать обратную связь, вести переговоры с партнёрами и инвесторами, управлять изменениями и выступать перед советом директоров.',
-    uz: 'O‘zbekiston kompaniyalari va xorijiy hamkorli qo‘shma korxonalar rahbarlari uchun ish joyidagi ingliz tili: jamoani tanishtirish, yig‘ilish o‘tkazish, vazifa topshirish, natijalar haqida hisobot berish, fikr-mulohaza bildirish, hamkor va investorlar bilan muzokara, o‘zgarishlarni boshqarish va direktorlar kengashida taqdimot.',
+    uz: 'O‘zbekiston kompaniyalari va xorijiy hamkorli qo‘shma korxonalar rahbarlari uchun ingliz tili: jamoani tanishtirish, yig‘ilish o‘tkazish, vazifa topshirish, natijalar haqida hisobot berish, fikr-mulohaza bildirish, hamkor va investorlar bilan muzokara, o‘zgarishlarni boshqarish va direktorlar kengashida taqdimot.',
   },
 
   scenarios: [
@@ -226,10 +226,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: 'You want to present a colleague. What do you say?', options: ['This is Malika, our accountant.', 'Here Malika, accountant of us.', 'She Malika is accountant.'], answer: 0 },
+            { q: 'You want to present a colleague. What do you say?', options: ['Here is Malika, she accountant.', 'Malika is the name our accountant.', 'This is Malika, our accountant.'], answer: 2 },
             { q: "Which sentence means 'Timur is his boss'?", options: ['Timur reports to him.', 'He reports to Timur.', 'He manages Timur.'], answer: 1 },
-            { q: "A partner asks: 'Who looks after quality?' The best answer is:", options: ['Yes, our quality is good.', 'Bekzod does. He is our quality engineer.', 'Quality is in the department.'], answer: 1 },
-            { q: 'Choose the correct sentence.', options: ['She responsible for exports.', 'She is responsible of exports.', 'She is responsible for exports.'], answer: 2 },
+            { q: "A partner asks: 'Who looks after quality?' The best answer is:", options: ['Bekzod does. He is our quality engineer.', 'Yes, it does. Our quality is very good.', 'Bekzod is. He looks quality after.'], answer: 0 },
+            { q: 'Choose the correct sentence.', options: ['She is responsible of exports.', 'She responsible for exports.', 'She is responsible for exports.'], answer: 2 },
           ],
         },
         {
@@ -275,10 +275,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best reply to the partner.',
           items: [
-            { q: "Partner: 'Who do you report to?'", options: ['To the general director.', 'I report every day.', 'Yes, I do reports.'], answer: 0 },
-            { q: "Partner: 'How long have you worked here?'", options: ['Since five years.', 'For five years.', 'Five years ago.'], answer: 1 },
-            { q: "Partner: 'What does Timur do?'", options: ['He is fine, thank you.', 'He is from Samarkand.', 'He is our logistics coordinator.'], answer: 2 },
-            { q: "Partner: 'Nice to meet you.'", options: ['Nice to meet you too.', 'Yes, meet.', 'I am meet you.'], answer: 0 },
+            { q: "Partner: 'Who do you report to?'", options: ['Every Monday at nine.', 'To the general director.', 'About production costs.'], answer: 1 },
+            { q: "Partner: 'How long have you worked here?'", options: ['For five years.', 'Since five years.', 'Five years ago.'], answer: 0 },
+            { q: "Partner: 'What does Timur do?'", options: ['He is working at the moment.', 'He is our logistics coordinator.', 'He is from Samarkand.'], answer: 1 },
+            { q: "Partner: 'Nice to meet you.'", options: ['Nice to meeting you.', 'Yes, we met before too.', 'Nice to meet you too.'], answer: 2 },
           ],
         },
       ],
@@ -391,10 +391,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'What do you say in each situation?',
           items: [
-            { q: 'A colleague is talking for too long.', options: ['Stop talking now.', "Thanks, Sardor. Let's hear from Olga too.", 'You talk too much.'], answer: 1 },
-            { q: 'Someone interrupts you.', options: ['Sorry, can I just finish?', 'Be quiet, please.', 'No, no, no.'], answer: 0 },
-            { q: 'A topic needs more time.', options: ['We will never discuss it.', 'This is not important.', "Let's discuss this after the meeting."], answer: 2 },
-            { q: "What are the 'minutes' of a meeting?", options: ['A short break', 'A written record of the meeting', 'The start time of the meeting'], answer: 1 },
+            { q: 'A colleague is talking for too long.', options: ["Thanks, Sardor. Let's hear from Olga too.", 'Thanks, Sardor. You have talked for ten minutes.', 'Sardor, please stop now.'], answer: 0 },
+            { q: 'Someone interrupts you.', options: ['Sorry, did I finish?', 'Sorry, can I just finish?', 'Sorry, but you must be quiet.'], answer: 1 },
+            { q: 'A topic needs more time.', options: ["Let's decide this now, in one minute.", "Let's not talk about it again.", "Let's discuss this after the meeting."], answer: 2 },
+            { q: "What are the 'minutes' of a meeting?", options: ['A written record of the meeting', 'A list of topics for the meeting', 'The time when the meeting starts'], answer: 0 },
           ],
         },
         {
@@ -482,10 +482,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: 'Which instruction is the clearest?', options: ['Do the report sometime.', 'Please send the sales report to me by Friday at noon.', 'Report, Friday, maybe.'], answer: 1 },
-            { q: 'You want to check understanding. What do you say?', options: ['Can you tell me how you will do it?', 'You understand, yes?', "Don't ask questions."], answer: 0 },
-            { q: 'A task is very important and must be done first. It is a…', options: ['update', 'minute', 'priority'], answer: 2 },
-            { q: 'You want regular news about the task. You say:', options: ['Please keep me quiet.', 'Please keep me updated.', 'Please keep the task.'], answer: 1 },
+            { q: 'Which instruction is the clearest?', options: ['Please work on the sales report when you have some free time.', 'Please send the sales report to me by Friday at noon.', 'Please do something about the sales report this week.'], answer: 1 },
+            { q: 'You want to check understanding. What do you say?', options: ['You have no questions, do you?', 'Can you do it faster than last time?', 'Can you tell me how you will do it?'], answer: 2 },
+            { q: 'A task is very important and must be done first. It is a…', options: ['priority', 'update', 'deadline'], answer: 0 },
+            { q: 'You want regular news about the task. You say:', options: ['Please keep it for me.', 'Please keep me updated.', 'Please let me help you.'], answer: 1 },
           ],
         },
         {
@@ -531,10 +531,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the word that matches the meaning.',
           items: [
-            { q: 'Check something again to be sure:', options: ['double-check', 'delegate', 'postpone'], answer: 0 },
-            { q: 'Give a task to another person:', options: ['approve', 'delegate', 'attend'], answer: 1 },
-            { q: 'Needs action immediately:', options: ['optional', 'finished', 'urgent'], answer: 2 },
-            { q: 'Say officially that something is OK:', options: ['support', 'approve', 'update'], answer: 1 },
+            { q: 'Check something again to be sure:', options: ['double-check', 'postpone', 'delegate'], answer: 0 },
+            { q: 'Give a task to another person:', options: ['approve', 'attend', 'delegate'], answer: 2 },
+            { q: 'Needs action immediately:', options: ['optional', 'urgent', 'delayed'], answer: 1 },
+            { q: 'Say officially that something is OK:', options: ['prepare', 'support', 'approve'], answer: 2 },
           ],
         },
       ],
@@ -558,7 +558,7 @@ export const track: Track = {
       goal: {
         en: 'By the end you can describe monthly results, compare them with the target and explain simple trends.',
         ru: 'В конце урока вы сможете описать результаты за месяц, сравнить их с планом и объяснить простые тенденции.',
-        uz: 'Dars oxirida oylik natijalarni tasvirlab, ularni reja bilan solishtirib, oddiy tendensiyalarni tushuntira olasiz.',
+        uz: 'Dars oxirida oylik natijalar haqida gapirib, ularni reja bilan solishtirib, oddiy tendensiyalarni tushuntira olasiz.',
       },
       phrases: [
         { en: 'Sales went up by ten percent in May.', ru: 'В мае продажи выросли на десять процентов.', uz: 'May oyida sotuv o‘n foizga oshdi.' },
@@ -635,10 +635,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Read the numbers and choose the correct description.',
           items: [
-            { q: 'Revenue was 100 million so‘m in April and 120 million in May. Revenue…', options: ['fell by 20 percent', 'went up by 20 percent', 'stayed the same'], answer: 1 },
-            { q: 'The target was 50 tonnes. We sold 50 tonnes. We…', options: ['reached our target', 'are below target', 'missed the target'], answer: 0 },
-            { q: 'Costs were 30 million in both months. Costs…', options: ['went up', 'fell sharply', 'stayed the same'], answer: 2 },
-            { q: 'Which sentence is correct?', options: ['Sales increased of five percent.', 'Sales increased by five percent.', 'Sales increased on five percent.'], answer: 1 },
+            { q: 'Revenue was 100 million so‘m in April and 120 million in May. Revenue…', options: ['went up by 20 percent', 'went up to 20 percent', 'went down by 20 percent'], answer: 0 },
+            { q: 'The target was 50 tonnes. We sold 50 tonnes. We…', options: ['were below target', 'reached our target', 'were above target'], answer: 1 },
+            { q: 'Costs were 30 million in both months. Costs…', options: ['went up slightly', 'fell slightly', 'stayed the same'], answer: 2 },
+            { q: 'Which sentence is correct?', options: ['Sales increased by five percent.', 'Sales increased of five percent.', 'Sales were increase by five percent.'], answer: 0 },
           ],
         },
         {
@@ -687,13 +687,13 @@ export const track: Track = {
       goal: {
         en: 'By the end you can give balanced feedback, discuss a performance problem calmly and agree on clear goals.',
         ru: 'В конце урока вы сможете давать сбалансированную обратную связь, спокойно обсуждать проблемы в работе и договариваться о чётких целях.',
-        uz: 'Dars oxirida muvozanatli fikr-mulohaza bildirib, ishdagi muammoni xotirjam muhokama qilib, aniq maqsadlarni kelisha olasiz.',
+        uz: 'Dars oxirida yutuq va kamchiliklar haqida xolis fikr bildirib, ishdagi muammoni xotirjam muhokama qilib, aniq maqsadlarni kelisha olasiz.',
       },
       phrases: [
         { en: "I'd like to talk about your work this quarter.", ru: 'Я хотел бы поговорить о вашей работе в этом квартале.', uz: 'Shu chorakdagi ishingiz haqida gaplashmoqchi edim.' },
         { en: 'You did an excellent job on the Bukhara project.', ru: 'Вы отлично справились с бухарским проектом.', uz: 'Buxoro loyihasini a’lo darajada bajardingiz.' },
         { en: 'The client was very happy with your presentation.', ru: 'Клиент остался очень доволен вашей презентацией.', uz: 'Mijoz taqdimotingizdan juda mamnun bo‘ldi.' },
-        { en: "There is one area I'd like you to improve.", ru: 'Есть один момент, над которым стоит поработать.', uz: 'Yaxshilashingizni istagan bitta jihat bor.' },
+        { en: "There is one area I'd like you to improve.", ru: 'Есть один момент, над которым стоит поработать.', uz: 'Bitta jihat ustida ko‘proq ishlashingiz kerak.' },
         { en: 'Your reports have been late three times this month.', ru: 'В этом месяце вы трижды сдали отчёт с опозданием.', uz: 'Bu oy hisobotlaringiz uch marta kechikdi.' },
         { en: 'How do you see the situation?', ru: 'Как вы сами видите ситуацию?', uz: 'Vaziyatni o‘zingiz qanday baholaysiz?' },
         { en: 'What can I do to support you?', ru: 'Чем я могу вам помочь?', uz: 'Sizga qanday yordam bera olaman?' },
@@ -739,10 +739,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the most professional option.',
           items: [
-            { q: 'Which is the most constructive way to start criticism?', options: ['Your reports are terrible.', "There is one area I'd like you to improve.", 'Why are you always late?'], answer: 1 },
-            { q: 'Which praise is the most specific?', options: ['Good job, as always.', 'You are a nice person.', 'Your presentation to the Dubai client was clear and well prepared.'], answer: 2 },
-            { q: 'The employee disagrees with your feedback. What do you say?', options: ['How do you see the situation?', "I don't care what you think.", 'Stop making excuses.'], answer: 0 },
-            { q: 'You want to end the review positively. You say:', options: ["We'll see what happens.", "I'm confident you can do this.", "Don't make the same mistake again."], answer: 1 },
+            { q: 'Which is the most constructive way to start criticism?', options: ['There is one thing you always do wrong.', "There is one area I'd like you to improve.", 'Why are your reports late every single week?'], answer: 1 },
+            { q: 'Which praise is the most specific?', options: ['Your presentation to the Dubai client was clear and well prepared.', 'Your work this quarter was good, and everyone here is really happy with you.', 'You did an excellent job, as you always do.'], answer: 0 },
+            { q: 'The employee disagrees with your feedback. What do you say?', options: ["Why don't you accept it?", 'Who told you that you can disagree?', 'How do you see the situation?'], answer: 2 },
+            { q: 'You want to end the review positively. You say:', options: ["I hope this won't happen again.", "I'm confident you can do this.", "Let's see if anything changes."], answer: 1 },
           ],
         },
         {
@@ -788,10 +788,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the correct word.',
           items: [
-            { q: "A person's strong point is their…", options: ['workload', 'strength', 'objective'], answer: 1 },
-            { q: 'The amount of work a person has is their…', options: ['workload', 'feedback', 'strength'], answer: 0 },
-            { q: 'Someone who works at the same good level every time is…', options: ['constructive', 'urgent', 'consistent'], answer: 2 },
-            { q: 'Feedback that helps someone improve is…', options: ['constructive', 'consistent', 'confident'], answer: 0 },
+            { q: "A person's strong point is their…", options: ['workload', 'objective', 'strength'], answer: 2 },
+            { q: 'The amount of work a person has is their…', options: ['workload', 'feedback', 'deadline'], answer: 0 },
+            { q: 'Someone who works at the same good level every time is…', options: ['constructive', 'consistent', 'confident'], answer: 1 },
+            { q: 'Feedback that helps someone improve is…', options: ['consistent', 'confidential', 'constructive'], answer: 2 },
           ],
         },
       ],
@@ -891,10 +891,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: 'The investor asks for 70 percent. You want to say no politely.', options: ['No way.', "I'm afraid that's not acceptable for us.", 'You are being greedy.'], answer: 1 },
-            { q: 'Which is a conditional offer?', options: ['We offer a discount.', 'A discount is maybe possible.', 'If you pay in advance, we can give a three percent discount.'], answer: 2 },
-            { q: "What is a 'concession'?", options: ['Something you give up to reach agreement', 'A legal document', 'The first offer in a negotiation'], answer: 0 },
-            { q: 'You need time to think. You say:', options: ['I agree to everything.', 'Let me check that with my team and come back to you.', "Let's finish now."], answer: 1 },
+            { q: 'The investor asks for 70 percent. You want to say no politely.', options: ["I'm afraid that's not acceptable for us.", "I'm afraid you don't understand our business.", 'We never give anybody so much, so forget it.'], answer: 0 },
+            { q: 'Which is a conditional offer?', options: ['We gave a three percent discount last year, when you paid in advance.', 'If you pay in advance, we can give a three percent discount.', 'We can give a three percent discount, and you can pay when you like.'], answer: 1 },
+            { q: "What is a 'concession'?", options: ['Something you give up to reach agreement', 'Something you refuse to discuss at all', 'Something both sides sign at the end of the talks'], answer: 0 },
+            { q: 'You need time to think. You say:', options: ["Let me agree now, and I'll check it with my team later.", "Let me think. You'll hear from us at some point this year.", 'Let me check that with my team and come back to you.'], answer: 2 },
           ],
         },
         {
@@ -943,7 +943,7 @@ export const track: Track = {
       goal: {
         en: 'By the end you can announce a difficult decision, explain the reasons, respond to concerns and describe the next steps.',
         ru: 'В конце урока вы сможете объявить непростое решение, объяснить его причины, ответить на опасения и описать дальнейшие шаги.',
-        uz: 'Dars oxirida qiyin qarorni e’lon qilib, sabablarini tushuntirib, xavotirlarga javob berib, keyingi qadamlarni tasvirlay olasiz.',
+        uz: 'Dars oxirida qiyin qarorni e’lon qilib, sabablarini tushuntirib, xavotirlarga javob berib, keyingi qadamlarni aytib bera olasiz.',
       },
       phrases: [
         { en: "I'd like to share an important decision with you.", ru: 'Хочу сообщить вам о важном решении.', uz: 'Sizga muhim bir qaror haqida aytmoqchiman.' },
@@ -995,10 +995,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best response.',
           items: [
-            { q: 'Staff are worried about their jobs. The best response is:', options: ["Don't worry, be happy.", 'Let me be clear: your jobs are not at risk.', 'That is not my problem.'], answer: 1 },
-            { q: 'Which sentence explains the reason for a change?', options: ['The main reason for this change is faster service.', 'We are changing because I said so.', 'Change is change.'], answer: 0 },
-            { q: "Which word means 'to put a plan into action'?", options: ['resist', 'reassure', 'implement'], answer: 2 },
-            { q: "A colleague says, 'This will never work.' You reply:", options: ['You are wrong.', 'I hear your concern. What exactly worries you most?', 'Then you can leave the company.'], answer: 1 },
+            { q: 'Staff are worried about their jobs. The best response is:', options: ['Let me be clear: your jobs are not at risk.', "Let me be honest: I don't want to discuss it today.", "Don't worry, everything will be fine."], answer: 0 },
+            { q: 'Which sentence explains the reason for a change?', options: ['The main change will happen on the first of April.', 'The main reason for this change is faster service.', 'The main question now is when we will know our new roles.'], answer: 1 },
+            { q: "Which word means 'to put a plan into action'?", options: ['announce', 'postpone', 'implement'], answer: 2 },
+            { q: "A colleague says, 'This will never work.' You reply:", options: ["I hear you, but the decision is final, so let's move on.", 'You said the same thing last year, and you were wrong.', 'I hear your concern. What exactly worries you most?'], answer: 2 },
           ],
         },
         {
@@ -1136,10 +1136,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the best option.',
           items: [
-            { q: "A board member asks for a number you don't know. You say:", options: ["I don't know.", "I don't have the exact figure with me, but I'll send it to you today.", 'That is not important.'], answer: 1 },
-            { q: 'You want to give the structure of your talk. You say:', options: ["I'll start with the numbers and then move on to our strategy.", "Let's see what happens.", 'OK, numbers.'], answer: 0 },
-            { q: "'Year on year' means compared with…", options: ['last month', 'the forecast', 'the same period last year'], answer: 2 },
-            { q: 'A question interrupts your plan. You say politely:', options: ['Wait.', "If I may, I'd like to come back to that point at the end.", "Don't interrupt me."], answer: 1 },
+            { q: "A board member asks for a number you don't know. You say:", options: ["I don't have the exact figure with me, but I'll send it to you today.", "I don't have the exact figure, but I think it's quite small, so don't worry.", "I don't know. You should ask our finance team about numbers."], answer: 0 },
+            { q: 'You want to give the structure of your talk. You say:', options: ["I have a lot of slides today, so I'll try to speak fast.", "I'll start with the numbers and then move on to our strategy.", "I'll show you the numbers, but I'm not sure what comes after them."], answer: 1 },
+            { q: "'Year on year' means compared with…", options: ['the same period last year', 'the previous month', 'the plan for this year'], answer: 0 },
+            { q: 'A question interrupts your plan. You say politely:', options: ["If you listen, you'll hear the answer at the end.", "If I may, I'd prefer to answer only questions from the chair.", "If I may, I'd like to come back to that point at the end."], answer: 2 },
           ],
         },
         {
@@ -1171,10 +1171,10 @@ export const track: Track = {
           kind: 'choice',
           prompt: 'Choose the correct word.',
           items: [
-            { q: 'A person who owns shares in a company:', options: ['chair', 'shareholder', 'auditor'], answer: 1 },
-            { q: 'A prediction of future results:', options: ['forecast', 'margin', 'milestone'], answer: 0 },
-            { q: 'An important stage in a project:', options: ['outlook', 'margin', 'milestone'], answer: 2 },
-            { q: 'The difference between price and cost, often as a percentage:', options: ['revenue', 'margin', 'capex'], answer: 1 },
+            { q: 'A person who owns shares in a company:', options: ['auditor', 'shareholder', 'chief executive'], answer: 1 },
+            { q: 'A prediction of future results:', options: ['budget', 'revenue', 'forecast'], answer: 2 },
+            { q: 'An important stage in a project:', options: ['milestone', 'outlook', 'deadline'], answer: 0 },
+            { q: 'The difference between price and cost, often as a percentage:', options: ['revenue', 'margin', 'dividend'], answer: 1 },
           ],
         },
       ],
@@ -1184,7 +1184,7 @@ export const track: Track = {
         brief: {
           en: "Present your quarterly results to the board and answer a demanding board member's questions. Give a clear structure, explain the numbers honestly, promise follow-up for missing figures and end with a clear request. Use 'Let me walk you through…', 'That's a fair question', 'I don't have the exact figure with me, but…' and 'We are asking the board to…'.",
           ru: 'Представьте совету директоров итоги квартала и ответьте на вопросы требовательного члена совета. Чётко выстройте доклад, честно объясните цифры, пообещайте прислать недостающие данные и закончите конкретной просьбой. Используйте «Let me walk you through…», «That\'s a fair question», «I don\'t have the exact figure with me, but…» и «We are asking the board to…».',
-          uz: 'Choraklik natijalarni direktorlar kengashiga taqdim eting va talabchan kengash a’zosining savollariga javob bering. Taqdimotni aniq tuzing, raqamlarni halol tushuntiring, yetishmayotgan ma’lumotlarni keyin yuborishga va’da bering va aniq iltimos bilan yakunlang. «Let me walk you through…», «That’s a fair question», «I don’t have the exact figure with me, but…» va «We are asking the board to…» iboralaridan foydalaning.',
+          uz: 'Choraklik natijalarni direktorlar kengashiga taqdim eting va talabchan kengash a’zosining savollariga javob bering. Taqdimotni aniq tuzing, raqamlarni ochiq tushuntiring, yetishmayotgan ma’lumotlarni keyin yuborishga va’da bering va aniq iltimos bilan yakunlang. «Let me walk you through…», «That’s a fair question», «I don’t have the exact figure with me, but…» va «We are asking the board to…» iboralaridan foydalaning.',
         },
       },
     },

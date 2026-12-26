@@ -49,7 +49,7 @@ export const track = buildTrack({
       persona: "Mr. Peter Lang, a German project manager for the client building a fictional factory in the Navoi region. Imported steel is three weeks late because of problems at the border. He is direct, worried about penalties and wants a recovery plan, and he'll respect honest numbers.",
       learner: "Project manager at Yangi Shahar Construction",
       setting: "A weekly project meeting. Options: a second shift for 20 days can recover about 2 of the 3 weeks at extra cost, which must be agreed. Your contract says the client must be told about delays.",
-      goal: ["Report the delay and cause honestly, present a recovery plan with the cost and agree on a decision date.", "Честно сообщите о задержке и причине, представьте план наверстывания с затратами и согласуйте дату решения.", "Kechikish va sababni halol ayting, xarajati bilan tiklash rejasini taqdim eting va qaror sanasini kelishing."],
+      goal: ["Report the delay and cause honestly, present a recovery plan with the cost and agree on a decision date.", "Честно сообщите о задержке и причине, представьте план наверстывания с затратами и согласуйте дату решения.", "Kechikish va sababni halol ayting, kechikishni qoplash rejasini xarajati bilan taqdim eting va qaror sanasini kelishing."],
       difficulty: 'hard',
       opening: "I've seen last week's report, and something doesn't look right. Are we still on schedule for the steel erection?",
       check: ["States the delay directly", "Explains cause and effect", "Gives options with time and cost", "Agrees on next steps and dates"],
@@ -80,7 +80,7 @@ export const track = buildTrack({
     {
       slug: 'delay-notice', kind: 'email',
       title: ['A formal notice of delay', 'Официальное уведомление о задержке', 'Kechikish haqida rasmiy xabar'],
-      situation: ["Write to the client, Mr. Lang: imported steel is expected 21 days late owing to border delays. Critical work on the steel frame is affected. You propose a second shift for 20 days to recover about 14 days, with extra cost to be agreed. Ask for a meeting this week.", "Напишите заказчику, господину Лангу: импортная сталь ожидается с опозданием на 21 день из-за задержек на границе. Это влияет на критические работы по каркасу. Вы предлагаете вторую смену на 20 дней, чтобы наверстать около 14 дней; дополнительные затраты нужно согласовать. Попросите о встрече на этой неделе.", "Buyurtmachi janob Langga yozing: import po‘lati chegaradagi kechikishlar tufayli 21 kun kech keladi. Bu po‘lat karkas bo‘yicha muhim ishlarga ta’sir qiladi. 14 kunni tiklash uchun 20 kunlik ikkinchi smena taklif qilasiz, qo‘shimcha xarajat kelishilishi kerak. Shu haftada uchrashuv so‘rang."],
+      situation: ["Write to the client, Mr. Lang: imported steel is expected 21 days late owing to border delays. Critical work on the steel frame is affected. You propose a second shift for 20 days to recover about 14 days, with extra cost to be agreed. Ask for a meeting this week.", "Напишите заказчику, господину Лангу: импортная сталь ожидается с опозданием на 21 день из-за задержек на границе. Это влияет на критические работы по каркасу. Вы предлагаете вторую смену на 20 дней, чтобы наверстать около 14 дней; дополнительные затраты нужно согласовать. Попросите о встрече на этой неделе.", "Buyurtmachi janob Langga yozing: import po‘lati chegaradagi kechikishlar tufayli 21 kun kech keladi. Bu po‘lat karkas bo‘yicha muhim ishlarga ta’sir qiladi. 14 kunni qoplash uchun 20 kunlik ikkinchi smena taklif qilasiz, qo‘shimcha xarajat kelishilishi kerak. Shu haftada uchrashuv so‘rang."],
       starter: "Subject: Notice of delay: structural steel\n\nDear Mr Lang,\n\nWe are writing to inform you that …\n\nThis will affect …\n\nTo reduce the impact, we propose …\n\nWe would like to meet …\n\nYours sincerely,",
       check: ["States the delay and cause in the first lines", "Explains the effect on the programme", "Proposes a recovery plan", "Asks for a decision or meeting"],
     },
@@ -110,7 +110,7 @@ export const track = buildTrack({
         ["gate", "ворота", "darvoza"],
         ["foreman", "прораб", "prorab"],
       ],
-      setting: ["A foreign engineer visits the fictional Yangi Shahar Construction site in Tashkent.", "Иностранный инженер приезжает на объект вымышленной Yangi Shahar Construction в Ташкенте.", "Xorijiy muhandis Toshkentdagi to‘qima Yangi Shahar Construction obyektiga keldi."],
+      setting: ["A foreign engineer visits the fictional Yangi Shahar Construction site in Tashkent.", "Иностранный инженер приезжает на объект вымышленной Yangi Shahar Construction в Ташкенте.", "Xorijiy muhandis Toshkentdagi xayoliy Yangi Shahar Construction obyektiga keldi."],
       who: ['Foreman', 'Visitor'],
       lines: [
         "Good morning. Welcome to the site. Please sign in at the gate.",
@@ -126,9 +126,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What must you wear on site?", ["A tie", "A helmet", "A hat for the sun"], 1],
-          ["Choose the correct sentence.", ["You must wear a helmet.", "You must to wear a helmet.", "You must wearing a helmet."], 0],
-          ["What is a crane?", ["A small tool", "A safety rule", "A big machine that lifts heavy things"], 2],
+          ["What must you wear on site?", ['A helmet', 'A harness', 'A name badge'], 0],
+          ["Choose the correct sentence.", ['You must to wear a helmet.', 'You must wear a helmet.', 'You must wearing a helmet.'], 1],
+          ["What is a crane?", ['A path that is safe to walk on', 'A machine for making holes', 'A machine that lifts heavy things'], 2],
         ),
         gap(["sign", "wear", "stay", "careful", "near"],
           ["Please ___ in at the gate.", "sign"],
@@ -160,7 +160,7 @@ export const track = buildTrack({
       phrases: [
         ["We need two hundred bags of cement.", "Нам нужно двести мешков цемента.", "Bizga ikki yuz qop sement kerak."],
         ["How many bricks are left?", "Сколько осталось кирпичей?", "Qancha g‘isht qoldi?"],
-        ["Pass me the hammer, please.", "Подай, пожалуйста, молоток.", "Bolg‘ani uzat, iltimos."],
+        ["Pass me the hammer, please.", "Подай, пожалуйста, молоток.", "Bolg‘ani uzatib yuboring, iltimos."],
         ["This pipe is too short.", "Эта труба слишком короткая.", "Bu quvur juda kalta."],
         ["The wall is three metres high.", "Стена высотой три метра.", "Devor uch metr baland."],
         ["Please put the sand over there.", "Положите песок вон туда, пожалуйста.", "Qumni ana u yerga qo‘ying, iltimos."],
@@ -193,9 +193,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which question asks for an amount?", ["Where are the bricks?", "How many bricks are left?", "Why are bricks red?"], 1],
-          ["What does 'we've run out of nails' mean?", ["We have no nails left.", "We have too many nails.", "The nails are late."], 0],
-          ["Which do you use to reach a high place?", ["A hammer", "A pipe", "A ladder"], 2],
+          ["Which question asks for an amount?", ['How long are the bricks?', 'When will they arrive?', 'How many bricks are left?'], 2],
+          ["What does 'we've run out of nails' mean?", ['We have no nails left.', 'We have a few nails left.', 'We have ordered more nails.'], 0],
+          ["Which do you use to reach a high place?", ['A drill', 'A ladder', 'A steel bar'], 1],
         ),
         gap(["bags", "left", "short", "high", "run"],
           ["We need two hundred ___ of cement.", "bags"],
@@ -226,10 +226,10 @@ export const track = buildTrack({
       goal: ["By the end you can give clear work instructions, warn people and run a short safety talk.", "В конце урока вы сможете давать чёткие указания, предупреждать об опасности и проводить короткий инструктаж.", "Dars oxirida aniq ish ko‘rsatmasi bera olasiz, xavfdan ogohlantirasiz va qisqa xavfsizlik suhbatini o‘tkazasiz."],
       phrases: [
         ["Before you start, check the scaffold.", "Перед началом проверьте леса.", "Boshlashdan oldin havozani tekshiring."],
-        ["Make sure the area is clear.", "Убедитесь, что зона свободна.", "Hudud bo‘shligiga ishonch hosil qiling."],
+        ["Make sure the area is clear.", "Убедитесь, что в этой зоне никого и ничего нет.", "Bu joyda hech kim va hech narsa yo‘qligini tekshiring."],
         ["Stop! Don't walk under the load.", "Стоп! Не ходите под грузом.", "To‘xtang! Yuk ostidan yurmang."],
         ["Wear your harness when you work at height.", "Надевайте страховочную привязь при работе на высоте.", "Balandlikda ishlaganda xavfsizlik kamarini taqing."],
-        ["Keep the walkways free of tools.", "Не оставляйте инструменты на проходах.", "Yo‘laklarni asboblardan bo‘sh saqlang."],
+        ["Keep the walkways free of tools.", "Не оставляйте инструменты на проходах.", "Yo‘laklarda asbob-uskuna qoldirmang."],
         ["Report any damage to the foreman immediately.", "О любом повреждении сразу сообщайте прорабу.", "Har qanday shikastlanishni darhol prorabga ayting."],
         ["Today's talk is about working in the heat.", "Сегодняшний инструктаж — о работе в жару.", "Bugungi suhbat issiqda ishlash haqida."],
         ["Does everyone understand?", "Всем всё понятно?", "Hammaga tushunarlimi?"],
@@ -261,9 +261,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which is a clear warning?", ["It would be nice if you moved.", "Stop! Don't walk under the load.", "Maybe there's a load."], 1],
-          ["What is a hazard?", ["Something that may cause harm", "A type of crane", "A short break"], 0],
-          ["When should you report damage?", ["At the end of the month", "Only if the manager asks", "Immediately"], 2],
+          ["Which is a clear warning?", ["Stop! Don't walk under the load.", 'Be careful today, please.', 'The crane is working over there.'], 0],
+          ["What is a hazard?", ['Something that protects you', 'Something that may cause harm', 'An accident in which a person was hurt'], 1],
+          ["When should you report damage?", ['After work', 'At the next safety talk', 'Immediately'], 2],
         ),
         gap(["check", "sure", "harness", "free", "report"],
           ["Before you start, ___ the scaffold.", "check"],
@@ -295,11 +295,11 @@ export const track = buildTrack({
       phrases: [
         ["We've finished the concrete on the second floor.", "Мы закончили бетон на втором этаже.", "Ikkinchi qavat betonini tugatdik."],
         ["We're installing the windows now.", "Сейчас мы устанавливаем окна.", "Hozir derazalarni o‘rnatyapmiz."],
-        ["We're about two days behind schedule.", "Мы отстаём от графика примерно на два дня.", "Jadvaldan ikki kun orqadamiz."],
+        ["We're about two days behind schedule.", "Мы отстаём от графика примерно на два дня.", "Jadvaldan ikki kuncha ortda qolyapmiz."],
         ["The work stopped because of rain.", "Работа остановилась из-за дождя.", "Yomg‘ir tufayli ish to‘xtadi."],
         ["We're waiting for the electrician.", "Мы ждём электрика.", "Elektrikni kutyapmiz."],
         ["The drawing doesn't match the site.", "Чертёж не соответствует объекту.", "Chizma obyektga mos emas."],
-        ["We expect to finish this by Friday.", "Мы рассчитываем закончить к пятнице.", "Buni jumagacha tugatishni kutyapmiz."],
+        ["We expect to finish this by Friday.", "Мы рассчитываем закончить к пятнице.", "Buni jumagacha tugatamiz, deb o‘ylaymiz."],
         ["There were no accidents today.", "Сегодня несчастных случаев не было.", "Bugun baxtsiz hodisa bo‘lmadi."],
       ],
       words: [
@@ -330,9 +330,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which sentence shows work is finished?", ["We're installing the windows.", "We've finished the concrete.", "We'll start the concrete."], 1],
-          ["What does 'behind schedule' mean?", ["Later than planned", "Before the plan", "In a different building"], 0],
-          ["Who is a subcontractor?", ["A building inspector", "The client", "Another company doing part of the work"], 2],
+          ["Which sentence shows work is finished?", ["We're finishing the concrete.", "We've finished the concrete.", "We'll finish the concrete."], 1],
+          ["What does 'behind schedule' mean?", ['Later than planned', 'Stopped by rain', 'Earlier than planned'], 0],
+          ["Who is a subcontractor?", ['A person who checks the work for the city', 'The company that ordered the building', 'A company that does part of the work'], 2],
         ),
         gap(["finished", "behind", "because", "waiting", "expect"],
           ["We've ___ the concrete on the second floor.", "finished", "completed"],
@@ -360,11 +360,11 @@ export const track = buildTrack({
     {
       id: 'p1', level: 'b1',
       title: ['Questions to designers and subcontractors', 'Вопросы проектировщикам и субподрядчикам', 'Loyihachi va subpudratchilarga savollar'],
-      goal: ["By the end you can raise a design question, coordinate subcontractors and solve clashes.", "В конце урока вы сможете задавать вопросы по проекту, координировать субподрядчиков и решать нестыковки.", "Dars oxirida loyiha savolini ko‘tara olasiz, subpudratchilarni muvofiqlashtirasiz va to‘qnashuvlarni hal qilasiz."],
+      goal: ["By the end you can raise a design question, coordinate subcontractors and solve clashes.", "В конце урока вы сможете задавать вопросы по проекту, координировать субподрядчиков и решать нестыковки.", "Dars oxirida loyiha bo‘yicha savol bera olasiz, subpudratchilar ishini muvofiqlashtirasiz va chizmalardagi ziddiyatlarni hal qilasiz."],
       phrases: [
         ["Could you clarify the door width on this drawing?", "Уточните, пожалуйста, ширину двери на этом чертеже.", "Bu chizmadagi eshik kengligini aniqlab bera olasizmi?"],
         ["The plan says 900 mm, but the schedule says 1,000.", "На плане 900 мм, а в спецификации 1000.", "Rejada 900 mm, lekin jadvalda 1000."],
-        ["The ducts clash with the beam.", "Воздуховоды пересекаются с балкой.", "Havo quvurlari to‘sin bilan to‘qnashmoqda."],
+        ["The ducts clash with the beam.", "Воздуховоды пересекаются с балкой.", "Havo quvurlari to‘sin bilan bir joyga to‘g‘ri kelib qolgan."],
         ["Who's responsible for this part of the work?", "Кто отвечает за эту часть работы?", "Ishning bu qismi uchun kim mas’ul?"],
         ["We can't continue until we have an answer.", "Мы не можем продолжать, пока нет ответа.", "Javob olmaguncha davom eta olmaymiz."],
         ["Please send a revised drawing.", "Пришлите, пожалуйста, исправленный чертёж.", "Yangilangan chizmani yuboring."],
@@ -373,7 +373,7 @@ export const track = buildTrack({
       ],
       words: [
         ["clarify", "уточнять", "aniqlamoq"],
-        ["clash", "пересечение, нестыковка", "to‘qnashuv"],
+        ["clash", "пересечение, нестыковка", "bir joyga to‘g‘ri kelib qolish"],
         ["beam", "балка", "to‘sin"],
         ["column", "колонна", "ustun"],
         ["duct", "воздуховод", "havo quvuri"],
@@ -398,9 +398,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["What does 'clash' mean on a drawing?", ["Two things need the same space.", "A loud noise", "A kind of beam"], 0],
-          ["Which is a clear question for a designer?", ["The door is strange.", "Could you clarify the door width on drawing A-204?", "Please fix everything."], 1],
-          ["What is a sequence?", ["A kind of wall", "A pay rate", "The order in which things happen"], 2],
+          ["What does 'clash' mean on a drawing?", ['Two things need the same space.', 'Two drawings are the same.', 'One part of it is missing.'], 0],
+          ["Which is a clear question for a designer?", ["Could you look at the drawing, because something isn't right?", 'Why do your drawings always have the wrong doors?', 'Could you clarify the door width on drawing A-204?'], 2],
+          ["What is a sequence?", ['The time needed for one job', 'The order in which things happen', 'The list of people who do a job'], 1],
         ),
         gap(["clarify", "clash", "continue", "revised", "coordinate"],
           ["Could you ___ the door width?", "clarify", "confirm"],
@@ -432,12 +432,12 @@ export const track = buildTrack({
       phrases: [
         ["Let's walk through the floor together.", "Давайте вместе пройдём этаж.", "Keling, qavatni birga ko‘rib chiqaylik."],
         ["I'll add that to the snag list.", "Я добавлю это в перечень недоделок.", "Buni nuqsonlar ro‘yxatiga qo‘shaman."],
-        ["This crack isn't structural.", "Эта трещина не конструктивная.", "Bu yoriq konstruktiv emas."],
+        ["This crack isn't structural.", "Эта трещина не влияет на прочность здания.", "Bu yoriq binoning mustahkamligiga ta’sir qilmaydi."],
         ["We accept that the tiles aren't level.", "Мы признаём, что плитка неровная.", "Plitkalar tekis emasligini tan olamiz."],
         ["We'll replace them by Wednesday.", "Мы заменим их к среде.", "Ularni chorshanbagacha almashtiramiz."],
         ["It meets the specification.", "Это соответствует спецификации.", "Bu spetsifikatsiyaga mos keladi."],
         ["We'd like to re-inspect it after the repair.", "Мы хотели бы проверить снова после ремонта.", "Ta’mirdan keyin qayta tekshirmoqchimiz."],
-        ["Handover remains on schedule for next Friday.", "Сдача остаётся по графику на следующую пятницу.", "Topshirish kelgusi jumaga rejaga muvofiq qoladi."],
+        ["Handover remains on schedule for next Friday.", "Сдача по-прежнему запланирована на следующую пятницу.", "Obyekt rejadagidek kelgusi juma kuni topshiriladi."],
       ],
       words: [
         ["inspection", "проверка", "tekshiruv"],
@@ -467,9 +467,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["Which sentence accepts a defect without excuses?", ["The workers are bad, not me.", "We accept that the tiles aren't level.", "It doesn't matter."], 1],
-          ["What's a snag list?", ["A list of small items to fix before handover", "A list of workers", "A list of materials"], 0],
-          ["Which is a clear promise?", ["We'll do it someday.", "We'll try to look at it.", "We'll replace them by Wednesday."], 2],
+          ["Which sentence accepts a defect without excuses?", ['We think it was like that before us.', 'We think that nobody will notice it.', "We accept that the tiles aren't level."], 2],
+          ["What's a snag list?", ['A list of materials to order', 'A list of small items to fix before handover', 'A list of workers on the site'], 1],
+          ["Which is a clear promise?", ["We'll replace them by Wednesday.", "We'll try to replace them soon.", 'We could replace them if you like.'], 0],
         ),
         gap(["snag", "structural", "accept", "meets", "schedule"],
           ["I'll add that to the ___ list.", "snag"],
@@ -492,25 +492,25 @@ export const track = buildTrack({
           ["specification", "a detailed description of what's required"],
         ),
       ],
-      mission: ['rp', 'defect-walk', ["Role-play: the client's representative shows you defects. Accept what's fair, explain causes and give dates.", "Ролевая игра: представитель заказчика показывает дефекты. Признайте обоснованное, объясните причины и назовите сроки.", "Rolli o‘yin: buyurtmachi vakili nuqsonlarni ko‘rsatmoqda. Adolatlisini tan oling, sababini tushuntiring va muddat ayting."]],
+      mission: ['rp', 'defect-walk', ["Role-play: the client's representative shows you defects. Accept what's fair, explain causes and give dates.", "Ролевая игра: представитель заказчика показывает дефекты. Признайте обоснованное, объясните причины и назовите сроки.", "Rolli o‘yin: buyurtmachi vakili nuqsonlarni ko‘rsatmoqda. O‘rinlisini tan oling, sababini tushuntiring va muddat ayting."]],
     },
     {
       id: 'p3', level: 'b2',
-      title: ['Delays, recovery and extra costs', 'Задержки, наверстывание и дополнительные затраты', 'Kechikish, tiklash va qo‘shimcha xarajat'],
-      goal: ["By the end you can report a delay honestly, offer a recovery plan and discuss extra costs and changes.", "В конце урока вы сможете честно сообщить о задержке, предложить план наверстывания и обсудить затраты и изменения.", "Dars oxirida kechikishni halol aytib, tiklash rejasini taklif qila olasiz va qo‘shimcha xarajat hamda o‘zgarishlarni muhokama qilasiz."],
+      title: ['Delays, recovery and extra costs', 'Задержки, наверстывание и дополнительные затраты', 'Kechikish, uni qoplash va qo‘shimcha xarajat'],
+      goal: ["By the end you can report a delay honestly, offer a recovery plan and discuss extra costs and changes.", "В конце урока вы сможете честно сообщить о задержке, предложить план наверстывания и обсудить затраты и изменения.", "Dars oxirida kechikishni halol aytib, uni qoplash rejasini taklif qila olasiz va qo‘shimcha xarajat hamda o‘zgarishlarni muhokama qilasiz."],
       phrases: [
         ["I have to tell you about a delay.", "Я должен сообщить вам о задержке.", "Sizga bir kechikish haqida aytishim kerak."],
         ["The steel is expected three weeks late owing to border delays.", "Сталь ожидается с опозданием на три недели из-за задержек на границе.", "Chegaradagi kechikishlar tufayli po‘lat uch hafta kech keladi."],
-        ["This affects the critical path.", "Это влияет на критический путь.", "Bu asosiy ish yo‘liga ta’sir qiladi."],
-        ["We could recover two weeks with a second shift.", "Мы могли бы наверстать две недели за счёт второй смены.", "Ikkinchi smena bilan ikki haftani tiklashimiz mumkin."],
-        ["That would mean extra cost, which we'd need to agree.", "Это потребует дополнительных затрат, которые надо согласовать.", "Bu qo‘shimcha xarajatni anglatadi, uni kelishishimiz kerak."],
+        ["This affects the critical path.", "Это сдвигает срок всего проекта.", "Bu butun loyiha muddatiga ta’sir qiladi."],
+        ["We could recover two weeks with a second shift.", "Мы могли бы наверстать две недели за счёт второй смены.", "Ikkinchi smena qo‘shsak, ikki haftani qoplashimiz mumkin."],
+        ["That would mean extra cost, which we'd need to agree.", "Это потребует дополнительных затрат, которые надо согласовать.", "Bunga qo‘shimcha xarajat ketadi, uni avval kelishib olishimiz kerak."],
         ["Is this a change to the scope?", "Это изменение объёма работ?", "Bu ish hajmining o‘zgarishimi?"],
         ["We'll submit a variation request for that.", "Мы подадим запрос на изменение.", "Buning uchun o‘zgartirish so‘rovini beramiz."],
         ["We need your decision by Thursday.", "Нам нужно ваше решение до четверга.", "Qaroringiz payshanbagacha kerak."],
       ],
       words: [
-        ["critical path", "критический путь", "asosiy ish yo‘li"],
-        ["recovery plan", "план наверстывания", "tiklash rejasi"],
+        ["critical path", "критический путь", "loyiha muddatini belgilaydigan ishlar"],
+        ["recovery plan", "план наверстывания", "kechikishni qoplash rejasi"],
         ["variation", "изменение к договору", "o‘zgartirish"],
         ["scope", "объём работ", "ish hajmi"],
         ["milestone", "контрольная точка", "muhim bosqich"],
@@ -536,9 +536,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["When should a client hear about a delay?", ["At the end of the project", "As soon as you know", "Only if asked"], 1],
-          ["What's a recovery plan?", ["A way to reduce lost time", "A plan for a sick worker", "A list of bad materials"], 0],
-          ["What's a milestone?", ["A kind of concrete", "A big machine", "An important point in a project"], 2],
+          ["When should a client hear about a delay?", ['As soon as you know', 'When you have a complete solution', 'At the next monthly meeting'], 0],
+          ["What's a recovery plan?", ['A way to pay for extra materials', 'A way to make up lost time', 'A way to end a contract early'], 1],
+          ["What's a milestone?", ['A penalty for finishing late', 'The last payment', 'An important point in a project'], 2],
         ),
         gap(["delay", "affects", "recover", "cost", "decision"],
           ["I have to tell you about a ___.", "delay"],
@@ -574,12 +574,12 @@ export const track = buildTrack({
         ["Let's put the guardrail back before anyone goes up.", "Вернём ограждение, прежде чем кто-то поднимется.", "Kimdir chiqishidan oldin to‘siqni joyiga qo‘yaylik."],
         ["Don't move him. Call an ambulance.", "Не двигайте его. Вызовите скорую.", "Uni qimirlatmang. Tez yordam chaqiring."],
         ["Keep everyone back from the area.", "Никого не подпускайте к этой зоне.", "Hammani bu hududdan uzoqroq tuting."],
-        ["This was a near miss, and we need to report it.", "Это был опасный инцидент без последствий, о нём нужно сообщить.", "Bu xavfli holat bo‘ldi, u haqda xabar berishimiz kerak."],
+        ["This was a near miss, and we need to report it.", "Это был опасный инцидент без последствий, о нём нужно сообщить.", "Sal qolsa baxtsiz hodisa bo‘lardi, bu haqda xabar berishimiz kerak."],
         ["We'll find out why this happened, not who to blame.", "Мы выясним причину случившегося, а не виноватого.", "Aybdorni emas, nega bu sodir bo‘lganini aniqlaymiz."],
       ],
       words: [
         ["guardrail", "ограждение", "to‘siq"],
-        ["near miss", "опасное происшествие без последствий", "xavfli holat"],
+        ["near miss", "опасное происшествие без последствий", "sal qolgan baxtsiz hodisa"],
         ["fall protection", "защита от падения", "yiqilishdan himoya"],
         ["root cause", "первопричина", "asosiy sabab"],
         ["injury", "травма", "jarohat"],
@@ -604,9 +604,9 @@ export const track = buildTrack({
       ],
       ex: [
         choice(
-          ["How do you stop unsafe work?", ["Shout and insult the worker.", "Say clearly and respectfully that the work must stop, and explain why.", "Say nothing and report later."], 1],
-          ["What's a near miss?", ["An event that could have hurt someone but didn't", "A short delay", "A delivery problem"], 0],
-          ["Someone has fallen and is badly hurt. What's right?", ["Move him quickly.", "Finish your job first.", "Don't move him. Call an ambulance."], 2],
+          ["How do you stop unsafe work?", ['Let him finish the last ten minutes, then report it.', 'Tell him that he will be punished if he falls.', 'Say clearly that the work must stop, and explain why.'], 2],
+          ["What's a near miss?", ['An accident in which someone was slightly hurt', "An event that could have hurt someone but didn't", 'A job that was finished a little later than planned'], 1],
+          ["Someone has fallen and is badly hurt. What's right?", ["Don't move him. Call an ambulance.", 'Help him to stand up and walk slowly.', 'Take him to hospital in your own car.'], 0],
         ),
         gap(["stop", "worth", "guardrail", "miss", "blame"],
           ["I need you to ___ work now, please.", "stop"],
