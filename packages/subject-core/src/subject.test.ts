@@ -42,7 +42,7 @@ Deno.test('the admission format adds up to 189 points and stays a draft until ch
   throws(() => scoreSection(UZ_ADMISSION_2026, 'compulsory_math', 8, 3), 'invalid_counts');
   throws(() => scoreSection(UZ_ADMISSION_2026, 'missing', 1), 'section_not_found');
   const blockers = publishBlockers(UZ_ADMISSION_2026);
-  for (const blocker of ['source_url', 'checked_by', 'effective_from', 'duration_minutes', 'scoring.wrong_answer_penalty']) ok(blockers.includes(blocker), `blocker ${blocker}`);
+  for (const blocker of ['source_url', 'checked_by', 'effective_from', 'scoring.wrong_answer_penalty']) ok(blockers.includes(blocker), `blocker ${blocker}`);
   throws(() => assertPublishable(UZ_ADMISSION_2026), 'format_not_publishable');
 });
 

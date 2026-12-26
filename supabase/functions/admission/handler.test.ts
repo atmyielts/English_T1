@@ -88,6 +88,21 @@ Deno.test('questions never carry the key; answers are graded, explained, replaye
   equal([right.correct, right.error_kind], [true, null]);
 });
 
+Deno.test('a typed number counts with or without spaces between the thousands', async () => {
+  const id = '40000000-0000-4000-8000-000000000009';
+  const { answerWith, memory } = fixture();
+  const template = question(id, 'math.num.percent');
+  BANK.push({ id, item: { ...template.item, type: 'numeric', options: undefined } as typeof template.item, key: { numeric: { value: 108000, tolerance: 0 }, case_sensitive: false, partial_credit: false, solution: '108000' } as AnswerKey });
+  try {
+    for (const [typed, correct] of [['108000', true], ['108 000', true], ['108\u00a0000', true], ['10 800', false], ['abc', false]] as const) {
+      equal((await answerWith(id, 'math.num.percent', typed)).correct, correct, typed);
+    }
+    ok(memory, 'fixture');
+  } finally {
+    BANK.pop();
+  }
+});
+
 Deno.test('answers are refused for unknown, mismatched or malformed input', async () => {
   const { call } = fixture();
   const base = { client_answer_id: crypto.randomUUID(), item_version_id: '40000000-0000-4000-8000-000000000001', topic_code: 'math.alg.quadratic', mode: 'practice', response: 'a' };

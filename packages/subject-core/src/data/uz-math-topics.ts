@@ -16,7 +16,7 @@ export const UZ_MATH_TOPICS: Taxonomy = {
   subject: 'math',
   version: '2026.1',
   verified: false,
-  source_note: 'Drafted from the school programme; check every topic and weight against the agency’s published test programme.',
+  source_note: 'Drafted from the school programme. The agency’s certificate specification (checked 2026-12-27) also names topics this list does not cover separately: complex numbers, lines and planes in space, limits, the binomial theorem and modelling. Weights are still equal shares.',
   topics: [
     topic('math.num.natural', 'numbers', C, 1, [], 'Natural sonlar, bo‘linuvchanlik, EKUB va EKUK', 'Натуральные числа, делимость, НОД и НОК', 'Natural numbers, divisibility, GCD and LCM'),
     topic('math.num.fractions', 'numbers', C, 1, ['math.num.natural'], 'Oddiy va o‘nli kasrlar', 'Обыкновенные и десятичные дроби', 'Fractions and decimals'),

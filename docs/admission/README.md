@@ -1,4 +1,6 @@
-# Schood Admission (national admission test prep, Maths first)
+# Schood Marra (national admission test prep, Maths first)
+
+Marra is Uzbek for “finish line”. The name replaced Abituriyent on 2026-12-27, because the owner found that hard to say. Code, tables, the function and the address still say `admission`.
 
 A separate Schood service, built like Assessment Cloud, Exam and Proctor: its own app, Pages project, subdomain and server function. It shares the Schood account, design (`packages/service-design`) and uz/ru/en localization (`packages/service-i18n`). It does not live inside Academy or the main platform.
 
@@ -13,7 +15,7 @@ Product thesis and feature list: `docs/product/11_NATIONAL_ADMISSION.md` (strate
 | Question bank, review and item statistics | Assessment Cloud, in a Schood content workspace; each question's `classification` holds its topic codes and estimated difficulty, and the private key holds the worked solution (new editor field) | Phase 2, built; the workspace and questions are still to be created |
 | Learner state (goal, mastery, answers, daily plans) | `learner_subject_*` tables (migration `20261024200000`), separate from the English `learner_language_*` tables; server-only, with replay-safe and lost-update-safe answer recording | Phase 2, built |
 | Server API | `supabase/functions/admission`: `GET state`, `PUT goal`, `GET question`, `POST answer`; off until `ADMISSION_ENABLED` and `ADMISSION_CONTENT_TENANT_ID` are set | Phase 2, built |
-| Learner app | `apps/admission` (Today, diagnostic, practice with worked solutions, Progress heat-map, goal), Pages project `schood-admission`, working domain `admission.schood.online`; brand descriptor Abituriyent / Абитуриент / Admission | Phase 2, built |
+| Learner app | `apps/admission` (Today, diagnostic, practice with worked solutions, Progress heat-map, goal), Pages project `schood-admission`, working domain `admission.schood.online`; shown as Marra in all three languages | Phase 2, built |
 | Centre view and full mocks for groups | Assessment Cloud sittings delivered in Exam; a centre dashboard in this service | Next |
 | AI step-by-step hints | OpenRouter, never revealing the answer | Next |
 | Parent report | Telegram, through the existing bots | Phase 3 |
@@ -27,7 +29,18 @@ Product thesis and feature list: `docs/product/11_NATIONAL_ADMISSION.md` (strate
 - **Daily plan**: priority = points at stake × (1 − mastery), halved while a prerequisite is weak, with weak prerequisites inheriting half the urgency of the topics they unlock. In the last 14 days, partly known topics are preferred over brand-new ones. Due reviews come back. The plan fits the learner's minutes (1.5 minutes a question in the compulsory block, 3 in specialised).
 - **Prediction** gives expected points in the learner's maths section with an 80% range. Exam-day luck is independent per question; uncertainty in ability is treated as shared across topics, so the range stays wide until there is real evidence. It is not calibrated against real results yet, so it is always shown as an estimate.
 
-## What we know about the format (checked 2026-10-22, from press and prep sites only)
+## What we know about the format (checked 2026-12-27)
+
+**From official sources:**
+
+- **Time:** 1 hour for every 30 questions, filling the answer sheet included, so 180 minutes for 90 questions ([regulation 261](https://lex.uz/docs/-3646570), clause 11).
+- **Questions:** four options, one answer. An empty, double or badly filled mark gets no points (clauses 49 and 50). The regulation mentions no deduction for a wrong answer.
+- **Not allowed:** a calculator, phone, dictionary or book. Bringing one means removal from the test (clause 52).
+- **When:** July and August, two shifts a day, at 08:00 and 15:00 (clause 6). Question counts and points are published at least 6 months before (clause 9).
+- **Certificates:** a national certificate in a compulsory subject gives full points for that subject; as a specialised subject, B+ to C counts in proportion ([regulation 578](https://lex.uz/docs/-7726569), clause 45).
+- **Maths national certificate:** 45 tasks in 150 minutes: 32 closed, 3 matching, 10 open with two parts ([specification](https://api-portal.gov.uz/uploads/165/2025/04/28/09b16d41-dca4-4d1d-2ba1-9c053525b9cf_media_.pdf)). The agency also publishes [sample tests](https://gov.uz/oz/uzbmb/sections/view/49500).
+
+**Still from press and prep sites (checked 2026-10-22):**
 
 - **Admission test 2026/2027:** 5 subjects, 90 questions, 189 points.
   - Compulsory block: native language, Mathematics and History of Uzbekistan, 10 questions each at 1.1 points (11 points per subject).
@@ -40,11 +53,11 @@ Product thesis and feature list: `docs/product/11_NATIONAL_ADMISSION.md` (strate
   - Valid 3 years.
   - Converts to admission points: 11 in the compulsory block for any grade. For the first specialised subject, A or A+ gives 93 and C gives 65.8; for the second, A or A+ gives 63 and C gives 44.6.
   - Sources: [testmakon.uz](https://testmakon.uz/milliy-sertifikat/matematika/), [5ball.uz](https://5ball.uz/matematika-sertifikat/).
-- **Still to verify on the agency's own site (uzbmb.uz):**
-  - test duration, wrong-answer rule, question types, calculator rule and exam window;
-  - the certificate task count and types;
-  - the B+ conversion (85.8 or 85.9);
-  - the official maths test programme, which the topic list must be checked against.
+- **Still to verify (uzbmb.uz did not open on 2026-12-27):**
+  - the ministry order with question counts and points, for 2026/2027 and then 2027/2028;
+  - that wrong answers lose nothing;
+  - the certificate's score scale, grade limits and the B+ conversion (85.8 or 85.9);
+  - weights in the topic list. Its topics were compared with the certificate specification, which also names complex numbers, lines and planes in space, limits, the binomial theorem and modelling.
 
 Both formats are `draft` until then. The topic list (`packages/subject-core/src/data/uz-math-topics.ts`, 33 topics) follows the school programme with equal weights and is marked `verified: false`.
 
@@ -94,9 +107,20 @@ Build with `VITE_SUPABASE_URL=http://127.0.0.1:4793` and `VITE_SUPABASE_ANON_KEY
 deno run --no-lock --allow-write=output scripts/admission-starter-bank.ts 4
 ```
 
+## Written topics
+
+`content/admission/` holds the questions written for learners, topic by topic. The first is `math-percent.ts`: 45 questions on percentages and proportions, each in Uzbek and Russian with a worked solution, and the mistake behind each wrong option. `scripts/admission-topic-bank.test.ts` works out every answer a second time and compares the numbers in the two languages.
+
+```bash
+deno run --no-lock --allow-write=output scripts/admission-topic-bank.ts   # import files
+node scripts/admission-review-sheet.mjs                                    # printable sheet for the reviewer
+```
+
+They are drafts until a Maths teacher approves each one in Assessment Cloud.
+
 ## Who it is for and why learners stay
 
-Schood Admission is a Schood service sold directly to test takers (and their parents). It is a subscription, not a one-exam purchase, because the real path has several exams:
+Schood Marra is a Schood service sold directly to test takers (and their parents). It is a subscription, not a one-exam purchase, because the real path has several exams:
 
 - **Maths national certificate:** held several times a year, can be retaken to raise the grade, valid three years. An A gives full Maths points at admission (93 as the first specialised subject, 63 as the second, 11 in the compulsory block).
 - **National admission test:** once a year, in summer.
@@ -107,7 +131,7 @@ What keeps a learner busy every week:
 | Feature | What the learner sees | Where |
 |---|---|---|
 | Exam path | Every exam they aim for, with dates and targets; a countdown to the next one; after each exam they enter the result and get the next step (retake to raise the grade, the admission test, keep reviewing). Results are stored with the prediction shown at the time, to calibrate predictions later. | `Journey.tsx`, `learner_subject_milestones`, `subject-core/journey.ts` |
-| Weekly mock | One timed mock per week in the official question count and topic weights (2 minutes a question until the official duration is verified), autosaved, with points, rank against other Schood learners that week, a topic breakdown and worked solutions. Mock answers move mastery like practice. | `Mock.tsx`, `learner_subject_mocks`, `subject-core/mock.ts` |
+| Weekly mock | One timed mock per week in the official question count and topic weights (2 minutes a question, as in the real test), autosaved, with points, rank against other Schood learners that week, a topic breakdown and worked solutions. Mock answers move mastery like practice. | `Mock.tsx`, `learner_subject_mocks`, `subject-core/mock.ts` |
 | Daily habit | Streak (kept until the end of today), minutes against the daily target, the day's plan. | `Today.tsx`, answers history |
 | My mistakes | Every question whose latest answer was wrong comes back (not within ten minutes) until answered correctly; mock misses included, diagnostic misses not. | `question?mode=mistakes` |
 | Score trend | The predicted range is saved daily and drawn as a line with its range. | `learner_subject_prediction_snapshots`, `Trend.tsx` |

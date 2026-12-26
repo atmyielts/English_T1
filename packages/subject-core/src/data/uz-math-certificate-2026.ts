@@ -1,15 +1,26 @@
 import type { CertificateFormat } from '../certificate.ts';
 
-// The national Mathematics certificate. Draft: every number below comes from
-// prep sites that report it, so check the agency's specification before publishing.
+// The national Mathematics certificate. Task count, types, time and content areas
+// come from the agency's specification. The score scale and grade limits are still
+// reported only by prep sites, so check them before publishing.
 export const UZ_MATH_CERTIFICATE_2026: CertificateFormat = {
   code: 'uz-certificate-math',
   version: '2026.1',
   status: 'draft',
   subject: 'math',
-  source_url: null,
-  checked_at: '2026-10-22',
+  source_url: 'https://api-portal.gov.uz/uploads/165/2025/04/28/09b16d41-dca4-4d1d-2ba1-9c053525b9cf_media_.pdf',
+  checked_at: '2026-12-27',
   sources: [
+    {
+      url: 'https://api-portal.gov.uz/uploads/165/2025/04/28/09b16d41-dca4-4d1d-2ba1-9c053525b9cf_media_.pdf',
+      kind: 'official',
+      note: 'The agency’s specification, linked from gov.uz/oz/uzbmb/sections/view/49468. 45 tasks in 150 minutes: 32 closed with one answer, 3 matching, 10 open with parts a and b. Tasks by area: numbers 2, algebraic transformations 11, equations and inequalities 8, functions 3, analysis 4, geometry 14, sets, data and probability 3.',
+    },
+    {
+      url: 'https://gov.uz/oz/uzbmb/sections/view/49500',
+      kind: 'official',
+      note: 'The agency’s sample tests, updated 18 November 2026. The closed tasks have four options.',
+    },
     {
       url: 'https://testmakon.uz/milliy-sertifikat/matematika/',
       kind: 'secondary',
@@ -39,8 +50,7 @@ export const UZ_MATH_CERTIFICATE_2026: CertificateFormat = {
     specialised_2: { 'A+': 63, A: 63, 'B+': 58.2, B: 53.3, 'C+': 48.5, C: 44.6 },
   },
   verify: [
-    'official specification',
-    'task count, task types and duration',
+    'score scale, grade limits and points per task (not in the specification)',
     'B+ in the first specialised subject (sources give 85.8 and 85.9)',
     'session dates',
   ],
