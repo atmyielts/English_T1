@@ -9,6 +9,7 @@
 // The migration changes a lesson only while its live text still has that hash, so an edit made in the
 // content studio in the meantime is never overwritten. The old text is kept in a backup table first.
 import { normalizeStudioItem, STUDIO_SKILLS, type StudioServiceKey } from "../../supabase/functions/_shared/english-content-studio.ts";
+import { splitGuide } from "./intensive-unit.ts";
 
 type Row = Record<string, unknown>;
 type Fix = { service: string; slug: string; parent: Row; children: Row[]; registry: Row | null };
@@ -41,7 +42,7 @@ for (const skill of SKILLS) {
   }
 }
 for (const path of changedFiles(`${root}/intensive`)) {
-  const unit = JSON.parse(Deno.readTextFileSync(path));
+  const unit = splitGuide(JSON.parse(Deno.readTextFileSync(path)));
   fixes.push({ service: "intensive", slug: unit.slug, parent: { title: unit.title, summary: unit.summary, packet: unit }, children: [], registry: null });
 }
 
