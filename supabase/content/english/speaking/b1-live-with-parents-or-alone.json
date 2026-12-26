@@ -1,0 +1,74 @@
+{
+  "item": {
+    "slug": "b1-live-with-parents-or-alone",
+    "title": "Live With Your Parents or on Your Own?",
+    "level": "B1",
+    "prompt_text": "In a class discussion, your teacher asks: 'Should people in their twenties live with their parents or on their own?' Give your opinion, mention one good point about each way of living, and describe what you would find hardest if you lived alone.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 85,
+    "target_grammar": "second conditional: If I lived alone, I would…",
+    "fluency_objective": "Give both sides fairly. Use 'on the other hand' once, then return to your own opinion.",
+    "pronunciation_objective": "Contract 'I would' to 'I'd' and make the 'd' light: 'I'd miss', 'I'd have to'.",
+    "target_vocabulary": [
+      "on their own",
+      "it depends on",
+      "look after each other",
+      "on the other hand",
+      "become independent",
+      "if I lived alone",
+      "I'd miss"
+    ],
+    "cues": [
+      {
+        "text": "your opinion",
+        "keywords": [
+          "i think",
+          "i'd say",
+          "in my opinion",
+          "i believe",
+          "i'd choose",
+          "should"
+        ]
+      },
+      {
+        "text": "a good point about living with parents",
+        "keywords": [
+          "cheaper",
+          "look after",
+          "help each other",
+          "with your parents",
+          "with my parents",
+          "support",
+          "save money"
+        ]
+      },
+      {
+        "text": "a good point about living alone",
+        "keywords": [
+          "independent",
+          "freedom",
+          "own decisions",
+          "on your own",
+          "privacy",
+          "learn to"
+        ]
+      },
+      {
+        "text": "what you would find hardest",
+        "keywords": [
+          "hardest",
+          "difficult",
+          "i'd miss",
+          "i would miss",
+          "lonely",
+          "quiet"
+        ]
+      }
+    ],
+    "model_opening": "I don't think there's one right answer, because it depends on the family, but in general I'd say it's good to live on your own for at least a year.",
+    "model_answer": "I don't think there's one right answer, because it depends on the family, but in general I'd say it's good to live on your own for at least a year. When you live with your parents, life is cheaper, and you look after each other. My grandfather lives with us, and I love hearing his stories at breakfast. That's something people on their own don't have. On the other hand, it's hard to become independent if your mother still wakes you up for work. My cousin moved to another city when he was twenty-two. In the first month he turned all his white shirts pink, but now he cooks, pays his bills on time and even fixes things. If I lived alone, the cleaning wouldn't be a problem. The hardest thing would be coming home to a quiet flat. I'd miss the noise, and I'd probably phone my sister every evening. So I'd choose to live on my own for a while, but not very far away.",
+    "sort_order": 408
+  },
+  "children": []
+}

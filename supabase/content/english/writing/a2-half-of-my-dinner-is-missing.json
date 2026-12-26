@@ -1,0 +1,69 @@
+{
+  "item": {
+    "slug": "a2-half-of-my-dinner-is-missing",
+    "title": "Half of My Dinner Is Missing",
+    "level": "A2",
+    "prompt_text": "Last night you ordered food through an app. Your order number is 4815. You ordered two portions of plov, a tomato salad and a bottle of lemonade, and you paid 96,000 so'm. You got only one portion of plov and there was no salad. The driver left before you opened the bag. Write to customer support. Give the order number, say what you ordered and what was missing, and say what you want them to do.",
+    "genre": "message to customer support",
+    "audience": "The support team of a food delivery app",
+    "target_grammar": "Past simple; there was / there wasn't; I would like + noun or verb",
+    "target_structure": "Order number + what I ordered + what came + the driver + what I want",
+    "target_vocabulary": [
+      "order",
+      "portion",
+      "missing",
+      "deliver",
+      "paid",
+      "driver",
+      "money back"
+    ],
+    "expected_length_min": 60,
+    "expected_length_max": 95,
+    "checklist": [
+      {
+        "point": "Give the order number",
+        "keywords": [
+          "4815"
+        ]
+      },
+      {
+        "point": "Say what you ordered",
+        "keywords": [
+          "ordered",
+          "two portions",
+          "two plovs",
+          "96,000"
+        ]
+      },
+      {
+        "point": "Say what was missing",
+        "keywords": [
+          "missing",
+          "only one",
+          "no salad",
+          "wasn't",
+          "was not",
+          "didn't get",
+          "did not get"
+        ]
+      },
+      {
+        "point": "Say what you want them to do",
+        "keywords": [
+          "money back",
+          "refund",
+          "send me",
+          "return",
+          "i would like",
+          "i'd like",
+          "give me back"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 396
+  },
+  "children": []
+}

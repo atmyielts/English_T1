@@ -1,0 +1,67 @@
+{
+  "item": {
+    "slug": "a1-the-weather-where-you-live",
+    "title": "The Weather Where You Live",
+    "level": "A1",
+    "prompt_text": "A friend from another country asks about the weather in your city. Say what it is like in summer and in winter, what clothes you wear, and which season you like best and why.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 40,
+    "target_grammar": "it's + weather adjectives; in summer / in winter",
+    "fluency_objective": "Say the season first, then the weather, then the clothes. Use the same order for summer and winter.",
+    "pronunciation_objective": "Join 'it's' to the next word: 'it's_hot', 'it's_cold', 'it's_often sunny'.",
+    "target_vocabulary": [
+      "in summer",
+      "in winter",
+      "it's very hot",
+      "it's cold",
+      "it snows",
+      "I wear",
+      "a warm coat",
+      "my favourite season"
+    ],
+    "cues": [
+      {
+        "text": "the weather in summer",
+        "keywords": [
+          "summer"
+        ]
+      },
+      {
+        "text": "the weather in winter",
+        "keywords": [
+          "winter",
+          "snow"
+        ]
+      },
+      {
+        "text": "the clothes you wear",
+        "keywords": [
+          "wear",
+          "coat",
+          "boots",
+          "t shirt",
+          "hat",
+          "jacket",
+          "dress"
+        ]
+      },
+      {
+        "text": "your favourite season and why",
+        "keywords": [
+          "favourite season",
+          "favorite season",
+          "like spring",
+          "like summer",
+          "like autumn",
+          "like winter",
+          "best"
+        ]
+      }
+    ],
+    "model_opening": "In summer, it's very hot here.",
+    "model_answer": "In summer, it's very hot here. It's often forty degrees, so I wear a T-shirt and a hat, and I drink a lot of water. We don't go out at two o'clock! In winter, it's cold, and sometimes it snows. I wear a warm coat and big boots. My favourite season is spring because it's warm but not hot. The trees are pink and white, and I walk home from work.",
+    "sort_order": 405
+  },
+  "children": []
+}

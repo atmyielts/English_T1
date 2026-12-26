@@ -1,0 +1,238 @@
+{
+  "item": {
+    "title": "Big moments in life",
+    "description": "Talk about the important moments in your life and in your family's life.",
+    "slug": "a2-big-moments-in-life",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 580,
+    "topic": "life events"
+  },
+  "children": [
+    {
+      "word": "born",
+      "part_of_speech": "adjective",
+      "definition": "You use this to say when or where a person's life started.",
+      "example": "I was born in Namangan in 2006.",
+      "translation_ru": "родиться (be born)",
+      "translation_uz": "tugʻilgan (be born — tugʻilmoq)",
+      "collocations": [
+        "born in 2008",
+        "born in Tashkent",
+        "where were you born?"
+      ],
+      "word_family": [
+        {
+          "word": "birth",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "grow up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To change from a child into an older person.",
+      "example": "Children grow up so fast! My son is already taller than me.",
+      "translation_ru": "вырасти, взрослеть",
+      "translation_uz": "katta boʻlmoq, ulgʻaymoq",
+      "collocations": [
+        "grow up in a village",
+        "grow up fast",
+        "when I grow up"
+      ],
+      "word_family": [
+        {
+          "word": "grown-up",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "get married",
+      "part_of_speech": "phrase",
+      "definition": "To become husband and wife.",
+      "example": "Zarina and Bobur are going to get married in June.",
+      "translation_ru": "пожениться, вступить в брак",
+      "translation_uz": "turmush qurmoq",
+      "collocations": [
+        "get married in summer",
+        "get married to someone",
+        "decide to get married"
+      ],
+      "word_family": [
+        {
+          "word": "marriage",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "husband",
+      "part_of_speech": "noun",
+      "definition": "The man in a married couple.",
+      "example": "Her husband cooks dinner, and she washes the dishes.",
+      "translation_ru": "муж",
+      "translation_uz": "er, turmush oʻrtogʻi",
+      "collocations": [
+        "my husband",
+        "husband and wife",
+        "her future husband"
+      ]
+    },
+    {
+      "word": "wife",
+      "part_of_speech": "noun",
+      "definition": "The woman in a married couple.",
+      "example": "His wife is a doctor. They have two sons.",
+      "translation_ru": "жена",
+      "translation_uz": "xotin, rafiqa",
+      "collocations": [
+        "my wife",
+        "husband and wife",
+        "his future wife"
+      ]
+    },
+    {
+      "word": "move house",
+      "part_of_speech": "phrase",
+      "definition": "To leave your home and go to live in a new one.",
+      "example": "We have to move house because our flat is too small for five people.",
+      "translation_ru": "переезжать (в другой дом)",
+      "translation_uz": "boshqa uyga koʻchmoq",
+      "collocations": [
+        "move house often",
+        "help someone move house",
+        "plan to move house"
+      ]
+    },
+    {
+      "word": "retire",
+      "part_of_speech": "verb",
+      "definition": "To stop working because you are old enough.",
+      "example": "My grandfather is going to retire next year, when he is 60.",
+      "translation_ru": "выйти на пенсию",
+      "translation_uz": "nafaqaga chiqmoq",
+      "collocations": [
+        "retire at 60",
+        "retire early",
+        "retire from work"
+      ],
+      "word_family": [
+        {
+          "word": "retirement",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "retired",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "adult",
+      "part_of_speech": "noun",
+      "definition": "A person who is 18 or more.",
+      "example": "A ticket costs 20,000 for a child and 40,000 for an adult.",
+      "translation_ru": "взрослый",
+      "translation_uz": "katta yoshli odam",
+      "collocations": [
+        "a young adult",
+        "adults and children",
+        "an adult ticket"
+      ],
+      "word_family": [
+        {
+          "word": "adulthood",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "teenager",
+      "part_of_speech": "noun",
+      "definition": "A person who is from 13 to 19 years old.",
+      "example": "When my father was a teenager, there were no smartphones.",
+      "translation_ru": "подросток",
+      "translation_uz": "oʻsmir",
+      "collocations": [
+        "a typical teenager",
+        "a group of teenagers",
+        "as a teenager"
+      ],
+      "word_family": [
+        {
+          "word": "teenage",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "age",
+      "part_of_speech": "noun",
+      "definition": "How old a person is.",
+      "example": "She started school at the age of six.",
+      "translation_ru": "возраст",
+      "translation_uz": "yosh (necha yoshda ekani)",
+      "collocations": [
+        "at the age of ten",
+        "the same age",
+        "at my age"
+      ]
+    },
+    {
+      "word": "become",
+      "part_of_speech": "verb",
+      "definition": "To start to be something.",
+      "example": "She studied for six years to become a doctor.",
+      "translation_ru": "становиться",
+      "translation_uz": "boʻlmoq, aylanmoq",
+      "collocations": [
+        "become a doctor",
+        "become famous",
+        "become friends"
+      ]
+    },
+    {
+      "word": "die",
+      "part_of_speech": "verb",
+      "definition": "To stop living.",
+      "example": "Plants die if you don't give them water.",
+      "translation_ru": "умирать",
+      "translation_uz": "oʻlmoq, vafot etmoq",
+      "collocations": [
+        "die of old age",
+        "die young",
+        "nearly die"
+      ],
+      "word_family": [
+        {
+          "word": "death",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "dead",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "dream",
+      "part_of_speech": "noun",
+      "definition": "Something you want very much to do or have one day.",
+      "example": "My dream is to open my own café in Samarkand.",
+      "translation_ru": "мечта",
+      "translation_uz": "orzu",
+      "collocations": [
+        "a big dream",
+        "my dream job",
+        "have a dream"
+      ],
+      "word_family": [
+        {
+          "word": "dream",
+          "part_of_speech": "verb"
+        }
+      ]
+    }
+  ]
+}

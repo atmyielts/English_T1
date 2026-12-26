@@ -1,0 +1,300 @@
+{
+  "item": {
+    "title": "Formal Words for Everyday Ideas",
+    "description": "Recognise the formal word on a contract, a notice or an official letter and know its everyday meaning.",
+    "slug": "c1-formal-words-for-everyday-ideas",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 520,
+    "topic": "formal register"
+  },
+  "children": [
+    {
+      "word": "commence",
+      "part_of_speech": "verb",
+      "definition": "To begin; used in formal English.",
+      "example": "The ceremony will commence at ten o'clock in the main hall.",
+      "translation_ru": "начинать(ся)",
+      "translation_uz": "boshlanmoq, boshlamoq",
+      "collocations": [
+        "commence work",
+        "commence on Monday",
+        "due to commence"
+      ],
+      "word_family": [
+        {
+          "word": "commencement",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "endeavour",
+      "part_of_speech": "verb",
+      "definition": "To try very hard to do something; used in formal English.",
+      "example": "We endeavour to answer every letter within five working days.",
+      "translation_ru": "стараться, прилагать усилия",
+      "translation_uz": "harakat qilmoq, intilmoq",
+      "collocations": [
+        "endeavour to provide",
+        "endeavour to ensure"
+      ],
+      "word_family": [
+        {
+          "word": "endeavour",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "reside",
+      "part_of_speech": "verb",
+      "definition": "To live in a particular place; used in formal English.",
+      "example": "Applicants must reside in the city for at least one year.",
+      "translation_ru": "проживать",
+      "translation_uz": "istiqomat qilmoq",
+      "collocations": [
+        "reside in",
+        "reside abroad",
+        "reside permanently"
+      ],
+      "word_family": [
+        {
+          "word": "resident",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "residence",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "residential",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "sufficient",
+      "part_of_speech": "adjective",
+      "definition": "Enough; used in formal English.",
+      "example": "Please allow sufficient time for security checks at the airport.",
+      "translation_ru": "достаточный",
+      "translation_uz": "yetarli",
+      "collocations": [
+        "sufficient time",
+        "sufficient evidence",
+        "more than sufficient"
+      ],
+      "word_family": [
+        {
+          "word": "sufficiently",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "insufficient",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "suffice",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "notify",
+      "part_of_speech": "verb",
+      "definition": "To tell somebody about something officially.",
+      "example": "Residents will be notified of the water cut two days in advance.",
+      "translation_ru": "уведомлять",
+      "translation_uz": "rasman xabardor qilmoq",
+      "collocations": [
+        "notify the police",
+        "notify somebody in writing",
+        "notify somebody of"
+      ],
+      "word_family": [
+        {
+          "word": "notification",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "notifiable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "cease",
+      "part_of_speech": "verb",
+      "definition": "To stop; used in formal English.",
+      "example": "The factory ceased production in 1998 and is now an art gallery.",
+      "translation_ru": "прекращать(ся)",
+      "translation_uz": "toʻxtamoq, toʻxtatmoq",
+      "collocations": [
+        "cease production",
+        "cease to exist",
+        "cease trading"
+      ],
+      "word_family": [
+        {
+          "word": "ceaseless",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "cessation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "assist",
+      "part_of_speech": "verb",
+      "definition": "To help; used in formal English.",
+      "example": "Our staff will be happy to assist you with your luggage.",
+      "translation_ru": "оказывать помощь",
+      "translation_uz": "koʻmaklashmoq",
+      "collocations": [
+        "assist with",
+        "assist somebody in",
+        "assist customers"
+      ],
+      "word_family": [
+        {
+          "word": "assistance",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "assistant",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "prior to",
+      "part_of_speech": "preposition",
+      "definition": "Before; used in formal English.",
+      "example": "Passengers should check in at least two hours prior to departure.",
+      "translation_ru": "до, перед",
+      "translation_uz": "-dan oldin",
+      "collocations": [
+        "prior to departure",
+        "prior to the meeting",
+        "immediately prior to"
+      ],
+      "word_family": [
+        {
+          "word": "prior",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "hence",
+      "part_of_speech": "adverb",
+      "definition": "As a result of this; used in formal English.",
+      "example": "The soil here is rich in iron, hence its deep red colour.",
+      "translation_ru": "отсюда, вследствие этого",
+      "translation_uz": "shu bois",
+      "collocations": [
+        "hence the name",
+        "hence the need for"
+      ]
+    },
+    {
+      "word": "retain",
+      "part_of_speech": "verb",
+      "definition": "To keep something; used in formal English.",
+      "example": "Retain your ticket until the end of the journey.",
+      "translation_ru": "сохранять, оставлять у себя",
+      "translation_uz": "saqlab qolmoq",
+      "collocations": [
+        "retain a copy",
+        "retain control",
+        "retain information"
+      ],
+      "word_family": [
+        {
+          "word": "retention",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "retentive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "forthcoming",
+      "part_of_speech": "adjective",
+      "definition": "Going to happen or appear soon; used in formal English.",
+      "example": "Details of forthcoming events are displayed next to the ticket office.",
+      "translation_ru": "предстоящий",
+      "translation_uz": "yaqinda boʻlib oʻtadigan",
+      "collocations": [
+        "forthcoming events",
+        "a forthcoming book",
+        "the forthcoming season"
+      ]
+    },
+    {
+      "word": "utilise",
+      "part_of_speech": "verb",
+      "definition": "To make practical use of something; used in formal English.",
+      "example": "The museum plans to utilise the empty courtyard for open-air concerts.",
+      "translation_ru": "использовать, применять",
+      "translation_uz": "foydalanmoq, ishga solmoq",
+      "collocations": [
+        "utilise resources",
+        "fully utilise",
+        "utilise space"
+      ],
+      "word_family": [
+        {
+          "word": "utilisation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "utility",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "ascertain",
+      "part_of_speech": "verb",
+      "definition": "To find out something for certain; used in formal English.",
+      "example": "Doctors are trying to ascertain when the first symptoms appeared.",
+      "translation_ru": "выяснить, удостовериться",
+      "translation_uz": "aniqlamoq",
+      "collocations": [
+        "ascertain the facts",
+        "ascertain whether",
+        "ascertain the cause"
+      ],
+      "word_family": [
+        {
+          "word": "ascertainable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "pertain to",
+      "part_of_speech": "verb phrase",
+      "definition": "To be connected with a particular subject; used in formal English.",
+      "example": "Please bring all documents that pertain to your previous employment.",
+      "translation_ru": "относиться к, касаться",
+      "translation_uz": "taalluqli boʻlmoq",
+      "collocations": [
+        "information pertaining to",
+        "laws that pertain to"
+      ],
+      "word_family": [
+        {
+          "word": "pertinent",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

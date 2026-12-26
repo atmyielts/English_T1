@@ -1,0 +1,74 @@
+{
+  "item": {
+    "slug": "c1-what-makes-a-place-feel-like-home",
+    "title": "What Makes a Place Feel Like Home?",
+    "level": "C1",
+    "prompt_text": "You are recording a short piece for a podcast about people who have moved. Answer the question 'When does a new place start to feel like home?' Avoid the obvious answers. Draw on a place you have lived in, describe the moment something changed, and say whether you think a person can have more than one home.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 135,
+    "target_grammar": "abstract subjects with concrete verbs; participle clauses: Walking back from…, Having lived…",
+    "fluency_objective": "Let the idea grow out of details. Don't announce your theory until the listener has seen the scene.",
+    "pronunciation_objective": "Speak as if to one person: soften the ends of sentences and leave real pauses after images.",
+    "target_vocabulary": [
+      "crept up on me",
+      "without having to think",
+      "a passing acquaintance",
+      "absurdly pleased",
+      "strictly speaking",
+      "take for granted",
+      "more than one"
+    ],
+    "cues": [
+      {
+        "text": "a place you have lived in",
+        "keywords": [
+          "i spent",
+          "i lived",
+          "i moved",
+          "two years",
+          "the flat",
+          "when i was living"
+        ]
+      },
+      {
+        "text": "the moment something changed",
+        "keywords": [
+          "crept up",
+          "one evening",
+          "realised",
+          "realized",
+          "the change",
+          "suddenly",
+          "one day",
+          "noticed"
+        ]
+      },
+      {
+        "text": "your answer to the question",
+        "keywords": [
+          "my answer",
+          "becomes home",
+          "feels like home",
+          "home when",
+          "home is",
+          "has less to do with"
+        ]
+      },
+      {
+        "text": "whether there can be more than one home",
+        "keywords": [
+          "more than one",
+          "two at the same time",
+          "two homes",
+          "several homes",
+          "second home"
+        ]
+      }
+    ],
+    "model_opening": "I used to think home was wherever your family was, and then I spent two years in Almaty and had to revise that.",
+    "model_answer": "I used to think home was wherever your family was, and then I spent two years in Almaty and had to revise that. For the first few months I did everything right. I bought curtains, I put up photographs, I learned which market had the good apples. The flat looked like home, and it felt like a hotel with my things in it. The change, when it came, crept up on me. Walking back from work one evening in February, I realised that I'd crossed three streets and gone round a building without having to think about it once. My feet had known the way for weeks, apparently, and nobody had told me. The same evening, the woman in the kiosk downstairs put a carton of milk on the counter before I'd opened my mouth. She was a passing acquaintance. I never found out her name. But she knew what I'd come for, and I remember going upstairs absurdly pleased about a carton of milk. So my answer would be that a place becomes home when it starts to expect you. It has less to do with how much you love it than with how much of it you can take for granted, the light switch you find in the dark, the stair that creaks, the neighbour whose cough you recognise. That's also why losing a home hurts in such odd ways. I moved back to Samarkand three years ago, and what I missed wasn't the mountains. It was knowing where to stand on the platform. Can you have more than one? I'm sure you can, although, strictly speaking, I don't think you can have two at the same time. When I visit Almaty now, the kiosk's been painted, there's a young man inside, and he asks me what I'd like. It's a perfectly polite question. It's just that somebody there used to know.",
+    "sort_order": 445
+  },
+  "children": []
+}

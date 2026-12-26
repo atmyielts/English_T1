@@ -1,0 +1,83 @@
+{
+  "item": {
+    "slug": "c1-summarise-two-views-on-ai-and-homework",
+    "title": "Sum Up Two Views on AI and Homework",
+    "level": "C1",
+    "prompt_text": "At a staff meeting, Ms Akbarova said: 'If pupils use AI for essays, they skip the struggle that teaches them to think, so we should go back to writing in class.' Mr Haydarov said: 'They will use it all their lives, so we should teach them to question what it produces.' For a colleague who missed the meeting, summarise both views fairly, say where the two teachers actually agree, identify the real point of disagreement, and only then add your own comment.",
+    "prompt_type": "guided_response",
+    "task_type": "explain",
+    "target_duration_seconds": 130,
+    "target_grammar": "reporting verbs with precise force: maintain, concede, warn, take the view that; whereas for contrast",
+    "fluency_objective": "Give each view roughly equal time, and signal clearly when you stop reporting and start commenting.",
+    "pronunciation_objective": "Use contrastive stress to keep the speakers apart: 'for HER, the danger is…, whereas for HIM…'",
+    "target_vocabulary": [
+      "in a nutshell",
+      "takes the view that",
+      "whereas",
+      "common ground",
+      "where they part company",
+      "speaking for myself",
+      "talking past each other"
+    ],
+    "cues": [
+      {
+        "text": "the first teacher's view",
+        "keywords": [
+          "akbarova",
+          "she takes the view",
+          "she thinks",
+          "she believes",
+          "struggle",
+          "in class",
+          "for her"
+        ]
+      },
+      {
+        "text": "the second teacher's view",
+        "keywords": [
+          "haydarov",
+          "he maintains",
+          "he thinks",
+          "he believes",
+          "for him",
+          "question what"
+        ]
+      },
+      {
+        "text": "where they agree",
+        "keywords": [
+          "common ground",
+          "both of them",
+          "they agree",
+          "neither of them",
+          "they both"
+        ]
+      },
+      {
+        "text": "the real disagreement",
+        "keywords": [
+          "part company",
+          "disagree",
+          "whereas",
+          "the real",
+          "differ"
+        ]
+      },
+      {
+        "text": "your own comment",
+        "keywords": [
+          "speaking for myself",
+          "i lean",
+          "my own view",
+          "personally",
+          "i'd say",
+          "i'd want"
+        ]
+      }
+    ],
+    "model_opening": "You missed a good one. In a nutshell, it was Ms Akbarova against Mr Haydarov on what to do about essays and AI, and it was much more interesting than it sounds.",
+    "model_answer": "You missed a good one. In a nutshell, it was Ms Akbarova against Mr Haydarov on what to do about essays and AI, and it was much more interesting than it sounds. She takes the view that the struggle is the lesson. When a pupil sits there for twenty minutes trying to work out what they actually think, that discomfort is doing the teaching, and if a machine removes it, you've got an essay but no learning. So she'd bring writing back into the classroom, on paper, where she can watch it happen. Mr Haydarov didn't deny any of that, but he maintains that we'd be preparing them for a world that's gone. They'll have these tools at work and at home for the rest of their lives, so he'd rather put a machine-written essay in front of them and ask what's wrong with it. What struck me was how much common ground there was. Neither of them thinks pupils should hand in something they didn't write and call it their own, and both of them care about thinking far more than about finished essays. For part of the meeting they were simply talking past each other. Where they part company is on the order of things. For her, you can't judge an argument until you've built a few yourself, whereas for him, judging is a way into building. That's the real disagreement, and it's about how people learn, not about computers at all. Speaking for myself, I lean towards her for the younger classes and him for the older ones. You need some taste before you can criticise, and I don't think thirteen-year-olds have had time to develop it. But I'd want to see his lesson before I said that to his face. They're meeting again on Thursday, so come.",
+    "sort_order": 444
+  },
+  "children": []
+}

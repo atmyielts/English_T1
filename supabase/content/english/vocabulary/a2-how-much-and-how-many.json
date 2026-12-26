@@ -1,0 +1,204 @@
+{
+  "item": {
+    "title": "How much and how many",
+    "description": "Talk about amounts without using exact numbers.",
+    "slug": "a2-how-much-and-how-many",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 540,
+    "topic": "amounts"
+  },
+  "children": [
+    {
+      "word": "almost",
+      "part_of_speech": "adverb",
+      "definition": "Nearly, but not fully.",
+      "example": "It's 11:58, so it's almost midnight.",
+      "translation_ru": "почти",
+      "translation_uz": "deyarli",
+      "collocations": [
+        "almost ready",
+        "almost every day",
+        "almost finished"
+      ]
+    },
+    {
+      "word": "too",
+      "part_of_speech": "adverb",
+      "definition": "More than is good or more than you want.",
+      "example": "This tea is too hot, so I can't drink it.",
+      "translation_ru": "слишком",
+      "translation_uz": "haddan tashqari, keragidan ortiq",
+      "collocations": [
+        "too hot",
+        "too much",
+        "too many people"
+      ]
+    },
+    {
+      "word": "a few",
+      "part_of_speech": "determiner",
+      "definition": "Three or four, for example, but not many.",
+      "example": "I have a few questions, but only three or four.",
+      "translation_ru": "несколько",
+      "translation_uz": "bir nechta",
+      "collocations": [
+        "a few days",
+        "a few friends",
+        "a few times"
+      ]
+    },
+    {
+      "word": "a little",
+      "part_of_speech": "determiner",
+      "definition": "You use this for things you can't count, such as milk, when you don't want a lot.",
+      "example": "I take my coffee with a little milk, please.",
+      "translation_ru": "немного, чуть-чуть",
+      "translation_uz": "ozgina, bir oz",
+      "collocations": [
+        "a little milk",
+        "a little time",
+        "a little sugar"
+      ]
+    },
+    {
+      "word": "most",
+      "part_of_speech": "determiner",
+      "definition": "Nearly all of a group.",
+      "example": "Most people in my class have a phone; only two don't.",
+      "translation_ru": "большинство",
+      "translation_uz": "koʻpchilik, aksariyat",
+      "collocations": [
+        "most people",
+        "most days",
+        "most of my friends"
+      ],
+      "word_family": [
+        {
+          "word": "mostly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "each",
+      "part_of_speech": "determiner",
+      "definition": "Every one, when you think of them one by one.",
+      "example": "There are ten children and ten apples: one apple for each child.",
+      "translation_ru": "каждый (по отдельности)",
+      "translation_uz": "har bir",
+      "collocations": [
+        "each person",
+        "each day",
+        "each of us"
+      ]
+    },
+    {
+      "word": "another",
+      "part_of_speech": "determiner",
+      "definition": "One more of the same kind.",
+      "example": "I'm still hungry. Can I have another sandwich?",
+      "translation_ru": "ещё один",
+      "translation_uz": "yana bitta",
+      "collocations": [
+        "another cup of tea",
+        "another day",
+        "another one"
+      ]
+    },
+    {
+      "word": "less",
+      "part_of_speech": "determiner",
+      "definition": "A smaller amount.",
+      "example": "You should eat less sugar and more fruit.",
+      "translation_ru": "меньше",
+      "translation_uz": "kamroq",
+      "collocations": [
+        "less sugar",
+        "less time",
+        "less than an hour"
+      ]
+    },
+    {
+      "word": "at least",
+      "part_of_speech": "phrase",
+      "definition": "This number or more, but not under it.",
+      "example": "You need at least two hours for the museum; three is better.",
+      "translation_ru": "по крайней мере, не меньше",
+      "translation_uz": "kamida",
+      "collocations": [
+        "at least once",
+        "at least ten people",
+        "at least try"
+      ]
+    },
+    {
+      "word": "empty",
+      "part_of_speech": "adjective",
+      "definition": "With nothing inside.",
+      "example": "The fridge is empty. We need to buy some food.",
+      "translation_ru": "пустой",
+      "translation_uz": "boʻsh",
+      "collocations": [
+        "an empty bottle",
+        "an empty room",
+        "half empty"
+      ],
+      "word_family": [
+        {
+          "word": "empty",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "emptiness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "full",
+      "part_of_speech": "adjective",
+      "definition": "With no more space inside.",
+      "example": "The bus was full, so we had to wait for the next one.",
+      "translation_ru": "полный",
+      "translation_uz": "toʻla",
+      "collocations": [
+        "full of people",
+        "a full glass",
+        "completely full"
+      ],
+      "word_family": [
+        {
+          "word": "fully",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "piece",
+      "part_of_speech": "noun",
+      "definition": "One part of a cake, some paper or bread, for example.",
+      "example": "Would you like a piece of chocolate cake?",
+      "translation_ru": "кусок",
+      "translation_uz": "boʻlak, parcha",
+      "collocations": [
+        "a piece of cake",
+        "a piece of paper",
+        "a small piece"
+      ]
+    },
+    {
+      "word": "both",
+      "part_of_speech": "determiner",
+      "definition": "The two of them, not only one.",
+      "example": "I have two sisters, and both of them are doctors.",
+      "translation_ru": "оба, обе",
+      "translation_uz": "ikkalasi ham",
+      "collocations": [
+        "both hands",
+        "both of them",
+        "both my parents"
+      ]
+    }
+  ]
+}

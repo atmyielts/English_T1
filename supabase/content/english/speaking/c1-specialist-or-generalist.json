@@ -1,0 +1,85 @@
+{
+  "item": {
+    "slug": "c1-specialist-or-generalist",
+    "title": "Specialise Early or Stay Broad?",
+    "level": "C1",
+    "prompt_text": "A cousin in her last year of school asks whether she should choose one narrow profession now or study something general and decide later. Give her your view. Explore what each path costs as well as what it offers, draw on people you know, warn her about one bad reason for each choice, and leave the decision with her.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 135,
+    "target_grammar": "hedged generalisation (tend to, more often than not); wish / would rather; unreal past for advice (Suppose you chose…)",
+    "fluency_objective": "Sound like a person thinking with her, not lecturing: ask her a question and answer possible replies.",
+    "pronunciation_objective": "In phrasal verbs such as 'put OFF' and 'narrow DOWN', stress the second word more than the first.",
+    "target_vocabulary": [
+      "commit to",
+      "keep my options open",
+      "more often than not",
+      "a narrow path",
+      "suppose you chose",
+      "put off",
+      "at the end of the day"
+    ],
+    "cues": [
+      {
+        "text": "what choosing early offers and costs",
+        "keywords": [
+          "narrow",
+          "specialise",
+          "specialize",
+          "early",
+          "commit",
+          "one profession"
+        ]
+      },
+      {
+        "text": "what staying broad offers and costs",
+        "keywords": [
+          "broad",
+          "general",
+          "options open",
+          "flexible",
+          "later"
+        ]
+      },
+      {
+        "text": "people you know",
+        "keywords": [
+          "my friend",
+          "your uncle",
+          "i know someone",
+          "a colleague",
+          "my brother",
+          "my sister",
+          "two people"
+        ]
+      },
+      {
+        "text": "a bad reason for each choice",
+        "keywords": [
+          "bad reason",
+          "because it stops",
+          "put off",
+          "scared",
+          "just a way",
+          "wrong reason",
+          "parents"
+        ]
+      },
+      {
+        "text": "leaving the decision with her",
+        "keywords": [
+          "you're the one",
+          "up to you",
+          "your decision",
+          "in your place",
+          "you decide",
+          "only you"
+        ]
+      }
+    ],
+    "model_opening": "I'm flattered you're asking, considering I changed my mind twice.",
+    "model_answer": "I'm flattered you're asking, considering I changed my mind twice. Let me tell you about two people first. Your uncle Shuhrat decided at sixteen that he'd be a dentist, and he never looked up. By twenty-six he was earning well and he was very good at it, and I genuinely think he's happy. But he told me once that he's spent twenty years talking to people who can't answer him. Then there's my friend Aziza, who studied philosophy, then some statistics, then worked in a museum. For most of her twenties, everyone felt a bit sorry for her at weddings. Now she runs exhibitions about data, a job that didn't exist when she started, and there's hardly anyone who can replace her. So a narrow path pays you early and changes slowly. A broad one is frightening until it isn't, and you don't get to know in advance when that will be. More often than not, people manage to make either one work. What worries me is choosing for a bad reason. If you commit to pharmacy because it stops your parents asking questions, you'll still have the questions, only at thirty. And if you go for something general, make sure it isn't just a way to put off deciding, because 'I want to keep my options open' can be another way of saying 'I'm scared of picking the wrong one'. Suppose you chose pharmacy tomorrow. Would you feel relieved, or would you feel that a door had shut? Don't tell me, just notice. If I were in your place, I'd look for a course where the first year is shared, so you can narrow down once you've actually met the subject. But I'm not in your place, and at the end of the day you're the one who has to get up for it on a wet Monday.",
+    "sort_order": 446
+  },
+  "children": []
+}

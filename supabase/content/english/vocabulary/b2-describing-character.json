@@ -1,0 +1,299 @@
+{
+  "item": {
+    "title": "Describing Character",
+    "description": "Go beyond \"nice\" and \"kind\" with adjectives that show exactly what a person is like.",
+    "slug": "b2-describing-character",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 560,
+    "topic": "personality"
+  },
+  "children": [
+    {
+      "word": "determined",
+      "part_of_speech": "adjective",
+      "definition": "Refusing to let anything stop you from doing what you want to do.",
+      "example": "She was determined to finish the race, even with an injured knee.",
+      "translation_ru": "целеустремлённый, полный решимости",
+      "translation_uz": "qatʼiyatli, maqsadidan qaytmaydigan",
+      "collocations": [
+        "a determined effort",
+        "be determined to win",
+        "a determined student"
+      ],
+      "word_family": [
+        {
+          "word": "determination",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "easy-going",
+      "part_of_speech": "adjective",
+      "definition": "Relaxed and not easily worried or annoyed.",
+      "example": "Our easy-going manager doesn't mind when we start, as long as the work gets done.",
+      "translation_ru": "уживчивый, лёгкий в общении",
+      "translation_uz": "koʻngli keng, murosali",
+      "collocations": [
+        "an easy-going person",
+        "an easy-going attitude"
+      ]
+    },
+    {
+      "word": "bossy",
+      "part_of_speech": "adjective",
+      "definition": "Always telling other people what to do.",
+      "example": "My bossy little sister decides where everyone sits at dinner.",
+      "translation_ru": "любящий командовать",
+      "translation_uz": "buyruq berishni yaxshi koʻradigan",
+      "collocations": [
+        "a bossy child",
+        "stop being so bossy",
+        "sound bossy"
+      ],
+      "word_family": [
+        {
+          "word": "boss",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "modest",
+      "part_of_speech": "adjective",
+      "definition": "Not talking much about your own abilities or success.",
+      "example": "He was too modest to tell us that he had won the prize.",
+      "translation_ru": "скромный",
+      "translation_uz": "kamtarin",
+      "collocations": [
+        "a modest person",
+        "be modest about your success",
+        "too modest to say"
+      ],
+      "word_family": [
+        {
+          "word": "modesty",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "modestly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "arrogant",
+      "part_of_speech": "adjective",
+      "definition": "Believing that you are more important than other people and behaving rudely because of it.",
+      "example": "The arrogant customer refused to wait in the queue like everybody else.",
+      "translation_ru": "высокомерный, заносчивый",
+      "translation_uz": "kibrli, takabbur",
+      "collocations": [
+        "an arrogant attitude",
+        "sound arrogant",
+        "an arrogant man"
+      ],
+      "word_family": [
+        {
+          "word": "arrogance",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "arrogantly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "impulsive",
+      "part_of_speech": "adjective",
+      "definition": "Acting suddenly, without thinking about what might happen.",
+      "example": "It was an impulsive decision: he saw the motorbike and bought it ten minutes later.",
+      "translation_ru": "импульсивный",
+      "translation_uz": "oʻylamay ish tutadigan",
+      "collocations": [
+        "an impulsive decision",
+        "an impulsive person",
+        "impulsive behaviour"
+      ],
+      "word_family": [
+        {
+          "word": "impulse",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "impulsively",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "open-minded",
+      "part_of_speech": "adjective",
+      "definition": "Ready to listen to new ideas and different opinions.",
+      "example": "To enjoy living abroad, you need to be open-minded about food and customs.",
+      "translation_ru": "открытый новому, без предрассудков",
+      "translation_uz": "yangilikka ochiq, dunyoqarashi keng",
+      "collocations": [
+        "an open-minded person",
+        "be open-minded about",
+        "an open-minded approach"
+      ],
+      "word_family": [
+        {
+          "word": "open-mindedness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "reserved",
+      "part_of_speech": "adjective",
+      "definition": "Slow to show feelings or give opinions.",
+      "example": "People in my office seemed reserved at first, but they became warm friends later.",
+      "translation_ru": "сдержанный",
+      "translation_uz": "ichidagini aytavermaydigan, bosiq",
+      "collocations": [
+        "a reserved person",
+        "quiet and reserved",
+        "seem reserved"
+      ]
+    },
+    {
+      "word": "outgoing",
+      "part_of_speech": "adjective",
+      "definition": "Friendly and happy to meet and talk to new people.",
+      "example": "My outgoing sister makes three new friends on every train journey.",
+      "translation_ru": "общительный",
+      "translation_uz": "kirishimli, dilkash",
+      "collocations": [
+        "an outgoing personality",
+        "friendly and outgoing",
+        "an outgoing person"
+      ]
+    },
+    {
+      "word": "witty",
+      "part_of_speech": "adjective",
+      "definition": "Able to say clever and funny things quickly.",
+      "example": "Her witty answers made the interviewer smile more than once.",
+      "translation_ru": "остроумный",
+      "translation_uz": "hozirjavob, gapga chechan",
+      "collocations": [
+        "a witty remark",
+        "a witty speaker",
+        "a witty answer"
+      ],
+      "word_family": [
+        {
+          "word": "wit",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "wittily",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "absent-minded",
+      "part_of_speech": "adjective",
+      "definition": "Often forgetting things because you are thinking about something else.",
+      "example": "The absent-minded professor went home in his slippers and left his shoes at work.",
+      "translation_ru": "рассеянный",
+      "translation_uz": "parishonxotir",
+      "collocations": [
+        "an absent-minded professor",
+        "become absent-minded"
+      ],
+      "word_family": [
+        {
+          "word": "absent-mindedness",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "absent-mindedly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "decisive",
+      "part_of_speech": "adjective",
+      "definition": "Able to choose quickly and confidently what to do.",
+      "example": "In an emergency you need a decisive leader, not a long discussion.",
+      "translation_ru": "решительный, быстро принимающий решения",
+      "translation_uz": "tez va dadil qaror qiladigan",
+      "collocations": [
+        "decisive action",
+        "a decisive leader",
+        "be more decisive"
+      ],
+      "word_family": [
+        {
+          "word": "decision",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "decide",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "indecisive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "mature",
+      "part_of_speech": "adjective",
+      "definition": "Behaving in a sensible, adult way.",
+      "example": "She is only fourteen, but she is very mature for her age.",
+      "translation_ru": "зрелый, взрослый не по годам",
+      "translation_uz": "yoshiga nisbatan aqlli, yetuk",
+      "collocations": [
+        "mature for his age",
+        "a mature attitude",
+        "a mature decision"
+      ],
+      "word_family": [
+        {
+          "word": "maturity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "immature",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "tactful",
+      "part_of_speech": "adjective",
+      "definition": "Careful not to say anything that could hurt or embarrass somebody.",
+      "example": "\"It's an unusual colour\" was his tactful way of saying he hated my jacket.",
+      "translation_ru": "тактичный",
+      "translation_uz": "andishali, gapni oʻylab gapiradigan",
+      "collocations": [
+        "a tactful answer",
+        "try to be tactful",
+        "a tactful way of saying"
+      ],
+      "word_family": [
+        {
+          "word": "tact",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "tactfully",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "tactless",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "item": {
+    "slug": "b2-does-being-late-matter",
+    "title": "Does Being Ten Minutes Late Matter?",
+    "level": "B2",
+    "prompt_text": "You are preparing exchange students for life in your country. One of them asks: 'If I'm ten minutes late, is that rude?' Explain how the answer changes with the situation, compare it with another place or group of people you know, describe a time it caused a problem, and give your own view.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 105,
+    "target_grammar": "tend to, be supposed to, would never; if and unless for social rules",
+    "fluency_objective": "Build your answer around two or three situations, and mark each move with 'when it comes to' or 'with friends, though'.",
+    "pronunciation_objective": "Weaken the small words in 'supposed to be there': /səˈpəʊs tə bi ðeə/, and keep the stress on 'POSED' and 'THERE'.",
+    "target_vocabulary": [
+      "it depends who",
+      "you're supposed to",
+      "people tend to",
+      "took it personally",
+      "when it comes to",
+      "keep someone waiting",
+      "unless"
+    ],
+    "cues": [
+      {
+        "text": "how the situation changes the answer",
+        "keywords": [
+          "it depends",
+          "when it comes to",
+          "with friends",
+          "at work",
+          "unless",
+          "situation",
+          "interview"
+        ]
+      },
+      {
+        "text": "a comparison with another place or group",
+        "keywords": [
+          "in his hospital",
+          "in other countries",
+          "abroad",
+          "whereas",
+          "for him",
+          "for her",
+          "for them",
+          "compared",
+          "older people",
+          "in both"
+        ]
+      },
+      {
+        "text": "a time it caused a problem",
+        "keywords": [
+          "trouble",
+          "problem",
+          "angry",
+          "upset",
+          "annoyed",
+          "took it personally",
+          "waiting"
+        ]
+      },
+      {
+        "text": "your own view",
+        "keywords": [
+          "i'd say",
+          "in my view",
+          "rude",
+          "i think",
+          "my rule",
+          "personally"
+        ]
+      }
+    ],
+    "model_opening": "Good question, and the honest answer is that it depends who is waiting for you.",
+    "model_answer": "Good question, and the honest answer is that it depends who is waiting for you. When it comes to exams, trains and job interviews, ten minutes is a disaster here, just as it is anywhere else. With a doctor's appointment, you're supposed to be on time, even though you'll probably sit there for half an hour. Social life is another matter. If my aunt invites people for six, nobody is expected at six. Turn up exactly on time and you may find her with wet hair, still cutting tomatoes. People tend to arrive around half past, and they'd never apologise for it. I got into trouble with this when I shared a flat with a nurse. In his hospital, nobody can go home until the next person arrives, so for him ten minutes really is ten minutes. I'd told him I would be home at seven to cook together, and I walked in at twenty-five past, quite relaxed. He'd been sitting there with the vegetables already washed and lined up. He didn't shout, but he said, 'I thought something had happened to you.' To me it was nothing. To him it meant I didn't respect his evening, and of course he took it personally. Since then, I've had a simple rule. If I'm going to keep someone waiting for more than five minutes, I send a message, unless it's a big family dinner. So is ten minutes rude? Being late usually isn't. Letting a person guess is, and I'd say that's true for my aunt as well as for a nurse.",
+    "sort_order": 410
+  },
+  "children": []
+}

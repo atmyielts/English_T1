@@ -1,0 +1,305 @@
+{
+  "item": {
+    "title": "How Writers Write",
+    "description": "Describe an author's style with the adjectives that reviewers and literature exams rely on.",
+    "slug": "c2-how-writers-write",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 470,
+    "topic": "prose style"
+  },
+  "children": [
+    {
+      "word": "lucid",
+      "part_of_speech": "adjective",
+      "definition": "Expressed so clearly that it is easy to understand.",
+      "example": "Her lucid account of black holes needs no mathematics at all.",
+      "translation_ru": "ясный, понятный",
+      "translation_uz": "ravshan, tushunarli",
+      "collocations": [
+        "a lucid explanation",
+        "lucid prose",
+        "a lucid account"
+      ],
+      "word_family": [
+        {
+          "word": "lucidity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "lucidly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "verbose",
+      "part_of_speech": "adjective",
+      "definition": "Using far more words than necessary.",
+      "example": "The verbose instructions took three pages to say \"press the green button\".",
+      "translation_ru": "многословный",
+      "translation_uz": "ortiqcha choʻzilgan, sergap",
+      "collocations": [
+        "a verbose style",
+        "verbose writing",
+        "needlessly verbose"
+      ],
+      "word_family": [
+        {
+          "word": "verbosity",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "succinct",
+      "part_of_speech": "adjective",
+      "definition": "Saying what matters in very few words.",
+      "example": "His succinct reply, \"Not yet\", ended the discussion.",
+      "translation_ru": "сжатый, лаконичный",
+      "translation_uz": "qisqa va loʻnda",
+      "collocations": [
+        "a succinct summary",
+        "a succinct answer",
+        "clear and succinct"
+      ],
+      "word_family": [
+        {
+          "word": "succinctly",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "succinctness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "evocative",
+      "part_of_speech": "adjective",
+      "definition": "Bringing strong memories, feelings or images to mind.",
+      "example": "The chapter on harvest time is full of evocative smells and sounds.",
+      "translation_ru": "вызывающий яркие образы",
+      "translation_uz": "xotira va tuygʻularni uygʻotadigan",
+      "collocations": [
+        "evocative of",
+        "an evocative description",
+        "an evocative title"
+      ],
+      "word_family": [
+        {
+          "word": "evoke",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "evocation",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "evocatively",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "trite",
+      "part_of_speech": "adjective",
+      "definition": "Used so often that it no longer sounds interesting or sincere.",
+      "example": "The film ends with the trite message that money cannot buy happiness.",
+      "translation_ru": "избитый, банальный",
+      "translation_uz": "siyqasi chiqqan",
+      "collocations": [
+        "a trite phrase",
+        "a trite remark",
+        "sound trite"
+      ],
+      "word_family": [
+        {
+          "word": "triteness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "nuanced",
+      "part_of_speech": "adjective",
+      "definition": "Showing small differences in meaning or feeling instead of simple extremes.",
+      "example": "It is a nuanced portrait in which nobody is wholly good or bad.",
+      "translation_ru": "тонкий, учитывающий оттенки",
+      "translation_uz": "nozik farqlarni hisobga olgan",
+      "collocations": [
+        "a nuanced view",
+        "a nuanced performance",
+        "a more nuanced approach"
+      ],
+      "word_family": [
+        {
+          "word": "nuance",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "poignant",
+      "part_of_speech": "adjective",
+      "definition": "Causing deep sadness or sympathy.",
+      "example": "The most poignant scene shows the old man setting the table for two.",
+      "translation_ru": "трогательный, щемящий",
+      "translation_uz": "dilni oʻrtaydigan, taʼsirli",
+      "collocations": [
+        "a poignant reminder",
+        "a poignant moment",
+        "deeply poignant"
+      ],
+      "word_family": [
+        {
+          "word": "poignancy",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "poignantly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "convoluted",
+      "part_of_speech": "adjective",
+      "definition": "So complicated and twisted that it is hard to follow.",
+      "example": "The plot is so convoluted that I drew a diagram of who had betrayed whom.",
+      "translation_ru": "запутанный",
+      "translation_uz": "chalkash, boshi-keti yoʻq",
+      "collocations": [
+        "a convoluted plot",
+        "a convoluted sentence",
+        "long and convoluted"
+      ],
+      "word_family": [
+        {
+          "word": "convolution",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "whimsical",
+      "part_of_speech": "adjective",
+      "definition": "Unusual and playful in an amusing way.",
+      "example": "The book's whimsical drawings show elephants waiting politely at a bus stop.",
+      "translation_ru": "причудливый, шутливо-фантазийный",
+      "translation_uz": "hazilomuz, gʻaroyib",
+      "collocations": [
+        "a whimsical tale",
+        "a whimsical sense of humour",
+        "whimsical illustrations"
+      ],
+      "word_family": [
+        {
+          "word": "whimsy",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "whimsically",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "whim",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "wry",
+      "part_of_speech": "adjective",
+      "definition": "Showing in a dry way that you find a bad situation slightly funny.",
+      "example": "With wry humour, she describes the summer when both her cars broke down on the same day.",
+      "translation_ru": "ироничный, с горькой усмешкой",
+      "translation_uz": "istehzoli, kinoyali",
+      "collocations": [
+        "a wry smile",
+        "wry humour",
+        "a wry comment"
+      ],
+      "word_family": [
+        {
+          "word": "wryly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "candid",
+      "part_of_speech": "adjective",
+      "definition": "Honest and direct, even about uncomfortable things.",
+      "example": "In a candid interview, the champion spoke about the years when nobody hired him.",
+      "translation_ru": "откровенный",
+      "translation_uz": "ochiq, samimiy",
+      "collocations": [
+        "a candid interview",
+        "candid about",
+        "refreshingly candid"
+      ],
+      "word_family": [
+        {
+          "word": "candour",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "candidly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "disjointed",
+      "part_of_speech": "adjective",
+      "definition": "Not connected in a clear order.",
+      "example": "The second half feels disjointed, as if several short stories had been glued together.",
+      "translation_ru": "бессвязный, обрывочный",
+      "translation_uz": "uzuq-yuluq",
+      "collocations": [
+        "a disjointed narrative",
+        "disjointed sentences",
+        "feel disjointed"
+      ]
+    },
+    {
+      "word": "gripping",
+      "part_of_speech": "adjective",
+      "definition": "So exciting that you cannot stop reading or watching.",
+      "example": "I missed my stop because the last chapter was so gripping.",
+      "translation_ru": "захватывающий",
+      "translation_uz": "nafas olmay oʻqiladigan, juda qiziqarli",
+      "collocations": [
+        "a gripping story",
+        "a gripping thriller",
+        "gripping from start to finish"
+      ],
+      "word_family": [
+        {
+          "word": "grip",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "didactic",
+      "part_of_speech": "adjective",
+      "definition": "Intended to teach a lesson, often in a way that annoys the reader.",
+      "example": "The tale turns didactic at the end, where a wise owl explains what we should have learned.",
+      "translation_ru": "назидательный, поучительный",
+      "translation_uz": "pand-nasihat ruhidagi",
+      "collocations": [
+        "a didactic tone",
+        "didactic literature",
+        "overly didactic"
+      ],
+      "word_family": [
+        {
+          "word": "didactically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    }
+  ]
+}

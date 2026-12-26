@@ -1,0 +1,76 @@
+{
+  "item": {
+    "slug": "b2-when-technology-let-you-down",
+    "title": "When Technology Let You Down",
+    "level": "B2",
+    "prompt_text": "Tell a story about a time technology failed at the worst possible moment, for example during a presentation, an exam or a trip. Set the scene, explain what went wrong, describe how you rescued the situation (or didn't), and say what would have happened if you had been better prepared.",
+    "prompt_type": "storytelling",
+    "task_type": "story",
+    "target_duration_seconds": 125,
+    "target_grammar": "third conditional: If I'd printed it, I wouldn't have…; past continuous for the moment of failure",
+    "fluency_objective": "Speed up through the panic with short sentences, then slow down for the part where you solve it.",
+    "pronunciation_objective": "Contract naturally in the third conditional: 'If I'd saved it, I wouldn't've panicked.' Stress 'SAVED' and 'PANicked'.",
+    "target_vocabulary": [
+      "of all the days",
+      "halfway through",
+      "went completely blank",
+      "my mind was racing",
+      "I had no choice but to",
+      "if I'd",
+      "ever since"
+    ],
+    "cues": [
+      {
+        "text": "the scene",
+        "keywords": [
+          "interview",
+          "presentation",
+          "exam",
+          "trip",
+          "airport",
+          "i'd been preparing",
+          "meeting"
+        ]
+      },
+      {
+        "text": "what went wrong",
+        "keywords": [
+          "went blank",
+          "completely blank",
+          "froze",
+          "crashed",
+          "died",
+          "stopped working",
+          "no signal",
+          "battery"
+        ]
+      },
+      {
+        "text": "how you tried to rescue it",
+        "keywords": [
+          "no choice",
+          "i ran",
+          "i borrowed",
+          "i tried",
+          "i pressed",
+          "i called",
+          "joined",
+          "i explained"
+        ]
+      },
+      {
+        "text": "what would have happened with better preparation",
+        "keywords": [
+          "if i'd",
+          "if i had",
+          "would have",
+          "wouldn't have"
+        ]
+      }
+    ],
+    "model_opening": "Of all the days for a laptop to die, mine chose the day of my scholarship interview.",
+    "model_answer": "Of all the days for a laptop to die, mine chose the day of my scholarship interview. It was online, there were three people on the panel, and I'd been preparing for weeks. I'd even ironed the half of my shirt that the camera could see. The first ten minutes went well. Then, halfway through my answer about future plans, the screen went completely blank. No warning, no message, nothing. I pressed every button. I said a few words to the laptop that I won't repeat. My mind was racing, because I'd read somewhere that they only wait five minutes. My phone was charging in the kitchen, so I ran, slipped on the carpet, and joined the call from the only place in the flat with a strong signal, which happened to be the bathroom. I had no choice but to be honest. I said, 'I'm sorry, my computer's just died, and I'm sitting on the edge of the bath.' One of them laughed, and suddenly it was a conversation instead of an exam. They asked me how I deal with pressure, and I said, 'Well, you're watching it.' I got the scholarship, although I'll never know whether that helped. If I'd kept the phone next to me, I would have lost thirty seconds instead of four minutes. And if I'd written the panel's email address on a piece of paper, I wouldn't have panicked at all, because that was the worst moment, not knowing how to reach them. Ever since, I've had a small card on my desk before every important call, with a name, a number and a second link on it. The laptop, by the way, was fine. I'd never plugged it in.",
+    "sort_order": 420
+  },
+  "children": []
+}

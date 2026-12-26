@@ -1,0 +1,78 @@
+{
+  "item": {
+    "slug": "b1-look-after-the-shop",
+    "title": "While I'm Away: A Handover Note",
+    "level": "B1",
+    "prompt_text": "You work in a phone repair shop. You will be away from Monday to Thursday, and your colleague Nilufar will do your job. She needs to know: the guard has the key and the shop opens at 9; three repaired phones are in the top drawer with names on them; Mr Sobirov will collect his on Tuesday after 5 p.m. and still has to pay 200,000 so'm; six boxes of screen covers will arrive on Wednesday and she should count them. You will be on a train on Monday, so your phone may not work. Write her a clear message.",
+    "genre": "handover message",
+    "audience": "Your colleague Nilufar, who will do your job for four days",
+    "target_grammar": "Imperatives; will for future facts; need to; if",
+    "target_structure": "Dates + every morning + phones to collect + the delivery + how to reach me + thanks",
+    "target_vocabulary": [
+      "key",
+      "drawer",
+      "repaired",
+      "collect",
+      "delivery",
+      "count",
+      "in case",
+      "urgent"
+    ],
+    "expected_length_min": 130,
+    "expected_length_max": 170,
+    "checklist": [
+      {
+        "point": "Say when you are away",
+        "keywords": [
+          "monday to thursday",
+          "from monday",
+          "until thursday",
+          "four days",
+          "back on friday"
+        ]
+      },
+      {
+        "point": "Explain how to open the shop",
+        "keywords": [
+          "guard",
+          "key",
+          "at 9",
+          "at nine"
+        ]
+      },
+      {
+        "point": "Explain about the repaired phones and Mr Sobirov",
+        "keywords": [
+          "drawer",
+          "sobirov",
+          "200,000"
+        ]
+      },
+      {
+        "point": "Explain about the delivery",
+        "keywords": [
+          "boxes",
+          "count",
+          "wednesday",
+          "six"
+        ]
+      },
+      {
+        "point": "Say how and when she can contact you",
+        "keywords": [
+          "train",
+          "call me",
+          "write to me",
+          "message",
+          "signal",
+          "urgent"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 403
+  },
+  "children": []
+}

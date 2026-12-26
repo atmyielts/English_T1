@@ -1,0 +1,281 @@
+{
+  "item": {
+    "title": "The Life of the Mind",
+    "description": "Describe scholars, beginners and brilliant children, and the ways in which people learn.",
+    "slug": "c2-the-life-of-the-mind",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 570,
+    "topic": "learning and intellect"
+  },
+  "children": [
+    {
+      "word": "erudite",
+      "part_of_speech": "adjective",
+      "definition": "Having or showing great knowledge gained from reading and study.",
+      "example": "The erudite guide could date a tile by the shade of its blue.",
+      "translation_ru": "эрудированный, учёный",
+      "translation_uz": "bilimdon, keng ilmli",
+      "collocations": [
+        "an erudite scholar",
+        "an erudite lecture",
+        "witty and erudite"
+      ],
+      "word_family": [
+        {
+          "word": "erudition",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "eruditely",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "esoteric",
+      "part_of_speech": "adjective",
+      "definition": "Understood by only a few people with special knowledge.",
+      "example": "The website is full of esoteric jokes that only people who repair old radios understand.",
+      "translation_ru": "понятный лишь посвящённым",
+      "translation_uz": "tor doiradagi mutaxassislargagina tushunarli",
+      "collocations": [
+        "esoteric knowledge",
+        "an esoteric subject",
+        "rather esoteric"
+      ],
+      "word_family": [
+        {
+          "word": "esoterica",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "esoterically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "cogent",
+      "part_of_speech": "adjective",
+      "definition": "Clear, logical and likely to make people agree.",
+      "example": "She gave three cogent reasons for starting the course a month later.",
+      "translation_ru": "убедительный, веский",
+      "translation_uz": "mantiqli va ishonarli",
+      "collocations": [
+        "a cogent argument",
+        "cogent reasons",
+        "a cogent case for"
+      ],
+      "word_family": [
+        {
+          "word": "cogency",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "cogently",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "pedantic",
+      "part_of_speech": "adjective",
+      "definition": "Caring too much about small rules and unimportant details.",
+      "example": "It may be pedantic, but I always correct \"less people\" to \"fewer people\".",
+      "translation_ru": "педантичный",
+      "translation_uz": "mayda-chuydaga yopishib oladigan",
+      "collocations": [
+        "sound pedantic",
+        "a pedantic teacher",
+        "pedantic about"
+      ],
+      "word_family": [
+        {
+          "word": "pedant",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "pedantry",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "pedantically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "acumen",
+      "part_of_speech": "noun",
+      "definition": "The ability to understand and judge quickly and well, especially in a particular field.",
+      "example": "It was her business acumen, not her cooking, that made the restaurant famous.",
+      "translation_ru": "проницательность, деловая хватка",
+      "translation_uz": "zehn oʻtkirligi, ish koʻzini bilish",
+      "collocations": [
+        "business acumen",
+        "political acumen",
+        "financial acumen"
+      ]
+    },
+    {
+      "word": "polymath",
+      "part_of_speech": "noun",
+      "definition": "A person who knows a great deal about many different subjects.",
+      "example": "Al-Biruni was a polymath who wrote about astronomy, minerals and the customs of India.",
+      "translation_ru": "человек энциклопедических знаний",
+      "translation_uz": "qomusiy olim",
+      "collocations": [
+        "a true polymath",
+        "a medieval polymath"
+      ],
+      "word_family": [
+        {
+          "word": "polymathic",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "novice",
+      "part_of_speech": "noun",
+      "definition": "A person who is new to an activity and has little experience.",
+      "example": "This slope is too steep for a novice on skis.",
+      "translation_ru": "новичок",
+      "translation_uz": "yangi boshlovchi, tajribasiz odam",
+      "collocations": [
+        "a complete novice",
+        "a novice driver",
+        "a novice at"
+      ]
+    },
+    {
+      "word": "inquisitive",
+      "part_of_speech": "adjective",
+      "definition": "Eager to know about everything and asking many questions.",
+      "example": "An inquisitive child at the back asked why planets are round but potatoes are not.",
+      "translation_ru": "любознательный, пытливый",
+      "translation_uz": "sinchkov, savol beraveradigan",
+      "collocations": [
+        "an inquisitive mind",
+        "an inquisitive child",
+        "naturally inquisitive"
+      ],
+      "word_family": [
+        {
+          "word": "inquisitively",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "inquisitiveness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "hone",
+      "part_of_speech": "verb",
+      "definition": "To improve a skill slowly over a long time until it is excellent.",
+      "example": "He honed his timing in small comedy clubs before he appeared on television.",
+      "translation_ru": "оттачивать (навык)",
+      "translation_uz": "mahoratini charxlamoq",
+      "collocations": [
+        "hone your skills",
+        "hone a technique",
+        "finely honed"
+      ]
+    },
+    {
+      "word": "assimilate",
+      "part_of_speech": "verb",
+      "definition": "To take in new information fully and make it part of what you know.",
+      "example": "The lecture went so fast that there was no time to assimilate the ideas.",
+      "translation_ru": "усваивать",
+      "translation_uz": "oʻzlashtirmoq",
+      "collocations": [
+        "assimilate information",
+        "assimilate knowledge",
+        "assimilate into"
+      ],
+      "word_family": [
+        {
+          "word": "assimilation",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "by rote",
+      "part_of_speech": "phrase",
+      "definition": "By repeating something many times without thinking about its meaning.",
+      "example": "We learned the capitals by rote and could not find half of them on a map.",
+      "translation_ru": "зубрёжкой, механически",
+      "translation_uz": "tushunmasdan, quruq yodlab",
+      "collocations": [
+        "learn by rote",
+        "repeat by rote"
+      ],
+      "word_family": [
+        {
+          "word": "rote",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "aptitude",
+      "part_of_speech": "noun",
+      "definition": "A natural ability that makes it easy for you to learn something.",
+      "example": "Early on, the girl showed an aptitude for repairing clocks.",
+      "translation_ru": "склонность, способности",
+      "translation_uz": "tugʻma layoqat, iqtidor",
+      "collocations": [
+        "an aptitude for",
+        "an aptitude test",
+        "a natural aptitude"
+      ],
+      "word_family": [
+        {
+          "word": "apt",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "prolific",
+      "part_of_speech": "adjective",
+      "definition": "Producing a great number of works, ideas or goals.",
+      "example": "The prolific author published two novels a year for three decades.",
+      "translation_ru": "плодовитый",
+      "translation_uz": "sermahsul",
+      "collocations": [
+        "a prolific writer",
+        "a prolific scorer",
+        "the most prolific"
+      ],
+      "word_family": [
+        {
+          "word": "prolifically",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "proliferate",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "prodigy",
+      "part_of_speech": "noun",
+      "definition": "A young person with an amazing talent.",
+      "example": "A chess prodigy, he was already beating adults at the age of six.",
+      "translation_ru": "вундеркинд",
+      "translation_uz": "favqulodda isteʼdodli bola, vunderkind",
+      "collocations": [
+        "a child prodigy",
+        "a musical prodigy",
+        "a chess prodigy"
+      ]
+    }
+  ]
+}

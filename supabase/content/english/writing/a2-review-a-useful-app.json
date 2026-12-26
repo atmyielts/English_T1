@@ -1,0 +1,89 @@
+{
+  "item": {
+    "slug": "a2-review-a-useful-app",
+    "title": "Review a Useful App",
+    "level": "A2",
+    "prompt_text": "A study website wants short reviews of phone apps that help students in everyday life. Choose an app that you use often. Say what the app does, say when you use it, give one good thing and one thing you don't like, and say who should try it.",
+    "genre": "app review",
+    "audience": "Students who read a study website",
+    "target_grammar": "Present simple; can for what the app does; because",
+    "target_structure": "The app and what it does + when I use it + good + bad + who it is for",
+    "target_vocabulary": [
+      "app",
+      "useful",
+      "free",
+      "easy to use",
+      "advert",
+      "battery",
+      "download",
+      "try"
+    ],
+    "expected_length_min": 70,
+    "expected_length_max": 105,
+    "checklist": [
+      {
+        "point": "Say what the app does",
+        "keywords": [
+          "shows",
+          "helps",
+          "tells",
+          "you can",
+          "it is for",
+          "it's for",
+          "lets you"
+        ]
+      },
+      {
+        "point": "Say when or how often you use it",
+        "keywords": [
+          "every day",
+          "every morning",
+          "when i",
+          "in the morning",
+          "before",
+          "twice",
+          "every week"
+        ]
+      },
+      {
+        "point": "Give one good thing",
+        "keywords": [
+          "easy",
+          "free",
+          "useful",
+          "quick",
+          "fast",
+          "good thing",
+          "i like"
+        ]
+      },
+      {
+        "point": "Give one thing you don't like",
+        "keywords": [
+          "don't like",
+          "bad thing",
+          "problem",
+          "adverts",
+          "slow",
+          "battery",
+          "doesn't work"
+        ]
+      },
+      {
+        "point": "Say who should try it",
+        "keywords": [
+          "try it",
+          "good for",
+          "download",
+          "recommend",
+          "students"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 399
+  },
+  "children": []
+}

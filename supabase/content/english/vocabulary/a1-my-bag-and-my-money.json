@@ -1,0 +1,204 @@
+{
+  "item": {
+    "title": "My bag and my money",
+    "description": "Talk about your things: what you buy, find, use and bring with you.",
+    "slug": "a1-my-bag-and-my-money",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 560,
+    "topic": "things and actions"
+  },
+  "children": [
+    {
+      "word": "money",
+      "part_of_speech": "noun",
+      "definition": "You use it to pay for things.",
+      "example": "I don't have any money for the bus.",
+      "translation_ru": "деньги",
+      "translation_uz": "pul",
+      "collocations": [
+        "a lot of money",
+        "have money",
+        "pay money"
+      ]
+    },
+    {
+      "word": "bag",
+      "part_of_speech": "noun",
+      "definition": "You put your books or your shopping in it and carry it.",
+      "example": "My laptop and my books are in my bag.",
+      "translation_ru": "сумка",
+      "translation_uz": "sumka",
+      "collocations": [
+        "a school bag",
+        "a heavy bag",
+        "a shopping bag"
+      ]
+    },
+    {
+      "word": "wallet",
+      "part_of_speech": "noun",
+      "definition": "A small flat thing in your pocket for cash and cards.",
+      "example": "There is only 5,000 soums in my wallet.",
+      "translation_ru": "кошелёк, бумажник",
+      "translation_uz": "hamyon",
+      "collocations": [
+        "a leather wallet",
+        "lose your wallet",
+        "in my wallet"
+      ]
+    },
+    {
+      "word": "coin",
+      "part_of_speech": "noun",
+      "definition": "A small round piece of metal that you can pay with.",
+      "example": "He has a small metal coin from Japan.",
+      "translation_ru": "монета",
+      "translation_uz": "tanga",
+      "collocations": [
+        "a gold coin",
+        "an old coin",
+        "a small coin"
+      ]
+    },
+    {
+      "word": "buy",
+      "part_of_speech": "verb",
+      "definition": "To pay and get something.",
+      "example": "I want to buy a birthday cake, but this shop is closed.",
+      "translation_ru": "покупать",
+      "translation_uz": "sotib olmoq",
+      "collocations": [
+        "buy food",
+        "buy a ticket",
+        "buy something online"
+      ],
+      "word_family": [
+        {
+          "word": "buyer",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "sell",
+      "part_of_speech": "verb",
+      "definition": "To give something to someone, and they pay you.",
+      "example": "They sell fresh bread here, but only in the morning.",
+      "translation_ru": "продавать",
+      "translation_uz": "sotmoq",
+      "collocations": [
+        "sell clothes",
+        "sell fruit",
+        "sell a car"
+      ],
+      "word_family": [
+        {
+          "word": "seller",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "give",
+      "part_of_speech": "verb",
+      "definition": "To put something in another person's hand so that they have it.",
+      "example": "Can you give me your phone number, please?",
+      "translation_ru": "давать",
+      "translation_uz": "bermoq",
+      "collocations": [
+        "give a present",
+        "give me your hand",
+        "give some help"
+      ]
+    },
+    {
+      "word": "take",
+      "part_of_speech": "verb",
+      "definition": "To have something with you when you go away.",
+      "example": "It's raining. Take an umbrella with you when you go out.",
+      "translation_ru": "брать с собой",
+      "translation_uz": "oʻzi bilan olmoq, olib ketmoq",
+      "collocations": [
+        "take an umbrella",
+        "take your keys",
+        "take it with you"
+      ]
+    },
+    {
+      "word": "bring",
+      "part_of_speech": "verb",
+      "definition": "To come here with something.",
+      "example": "Please bring your books when you come to my house.",
+      "translation_ru": "приносить (сюда)",
+      "translation_uz": "olib kelmoq",
+      "collocations": [
+        "bring your book",
+        "bring some food",
+        "bring a friend"
+      ]
+    },
+    {
+      "word": "put",
+      "part_of_speech": "verb",
+      "definition": "To move something to a place.",
+      "example": "Don't put your bag on the table. The floor is fine.",
+      "translation_ru": "класть, ставить",
+      "translation_uz": "qoʻymoq",
+      "collocations": [
+        "put it here",
+        "put it on the table",
+        "put the milk in the fridge"
+      ]
+    },
+    {
+      "word": "look for",
+      "part_of_speech": "phrasal verb",
+      "definition": "To try to find something.",
+      "example": "I'm looking for my keys. Are they in the kitchen?",
+      "translation_ru": "искать",
+      "translation_uz": "qidirmoq",
+      "collocations": [
+        "look for my keys",
+        "look for a job",
+        "look for a shop"
+      ]
+    },
+    {
+      "word": "find",
+      "part_of_speech": "verb",
+      "definition": "To see a thing that was lost.",
+      "example": "I can't find my glasses. Oh, they are on my head!",
+      "translation_ru": "находить",
+      "translation_uz": "topmoq",
+      "collocations": [
+        "find your keys",
+        "find a job",
+        "find the answer"
+      ]
+    },
+    {
+      "word": "use",
+      "part_of_speech": "verb",
+      "definition": "To do something with a thing, for example with a pen or a phone.",
+      "example": "You can use my pen. I have two.",
+      "translation_ru": "использовать, пользоваться",
+      "translation_uz": "foydalanmoq, ishlatmoq",
+      "collocations": [
+        "use a phone",
+        "use a pen",
+        "easy to use"
+      ],
+      "word_family": [
+        {
+          "word": "useful",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "user",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

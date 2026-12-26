@@ -1,0 +1,89 @@
+{
+  "item": {
+    "slug": "c1-change-my-thesis-topic",
+    "title": "Ask to Change Your Thesis Topic",
+    "level": "C1",
+    "prompt_text": "It is the middle of January and your master's thesis is due on 15 May. Your approved topic is how tourists choose guesthouses in Bukhara through social media. You planned to collect 200 questionnaires but have only 19. However, you have recorded 12 long interviews with guesthouse owners, and nearly all of them wanted to talk about something else: how they deal with online reviews. Write to your supervisor, Professor Nazarova, and ask to change the topic. Be honest about what has gone wrong, make the case for the new topic, show that it can be finished on time, and ask for a meeting.",
+    "genre": "academic email",
+    "audience": "Your thesis supervisor, Professor Nazarova",
+    "target_grammar": "Present perfect and past simple for progress; hedging; noun phrases",
+    "target_structure": "Purpose → what has not worked → what has emerged → plan and dates → what would be lost → meeting",
+    "target_vocabulary": [
+      "thesis",
+      "questionnaire",
+      "response",
+      "interview",
+      "data",
+      "feasible",
+      "emerge",
+      "revise",
+      "deadline"
+    ],
+    "expected_length_min": 210,
+    "expected_length_max": 270,
+    "checklist": [
+      {
+        "point": "Say early what you are asking for",
+        "keywords": [
+          "change",
+          "new topic",
+          "different topic",
+          "permission"
+        ]
+      },
+      {
+        "point": "Be honest about what has not worked",
+        "keywords": [
+          "19",
+          "questionnaire",
+          "response"
+        ]
+      },
+      {
+        "point": "Make the case for the new topic",
+        "keywords": [
+          "interview",
+          "reviews",
+          "owners"
+        ]
+      },
+      {
+        "point": "Show that it can be finished on time",
+        "keywords": [
+          "15 may",
+          "by the end of",
+          "february",
+          "march",
+          "april",
+          "weeks"
+        ]
+      },
+      {
+        "point": "Admit what would have to be redone",
+        "keywords": [
+          "rewrite",
+          "rewritten",
+          "revise",
+          "lose",
+          "part of the literature",
+          "start again",
+          "new reading"
+        ]
+      },
+      {
+        "point": "Ask for a meeting",
+        "keywords": [
+          "meet",
+          "discuss",
+          "appointment",
+          "see you"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 405
+  },
+  "children": []
+}

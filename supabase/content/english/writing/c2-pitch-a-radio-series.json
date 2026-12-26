@@ -1,0 +1,86 @@
+{
+  "item": {
+    "slug": "c2-pitch-a-radio-series",
+    "title": "Pitch a Radio Series",
+    "level": "C2",
+    "prompt_text": "A national radio station invites pitches for a documentary series of six 25-minute programmes. The commissioning editor says: ‘One page. Tell me what we will hear, why it has to be sound and not an article, why you are the person to make it, and what might go wrong. I receive forty of these a week, and most of them describe a subject and forget to describe a programme.’ Write the pitch for a series of your own invention.",
+    "genre": "pitch",
+    "audience": "The commissioning editor of a national radio station",
+    "target_grammar": "Vivid present tense; compressed noun phrases; controlled fragments",
+    "target_structure": "Title and opening scene → the idea in one sentence → structure of the six → why sound → why me → risks",
+    "target_vocabulary": [
+      "listener",
+      "scene",
+      "withdraw",
+      "faint",
+      "narrator",
+      "sentiment",
+      "permission",
+      "intimate",
+      "in reserve"
+    ],
+    "expected_length_min": 260,
+    "expected_length_max": 330,
+    "checklist": [
+      {
+        "point": "Let the editor hear the programme from the start",
+        "keywords": [
+          "we hear",
+          "hear",
+          "sound",
+          "a voice",
+          "listen"
+        ]
+      },
+      {
+        "point": "State the idea of the series in a sentence",
+        "keywords": [
+          "series",
+          "six programmes",
+          "six episodes",
+          "each programme",
+          "each episode"
+        ]
+      },
+      {
+        "point": "Explain why it has to be sound",
+        "keywords": [
+          "radio",
+          "on the page",
+          "article",
+          "camera",
+          "picture",
+          "sound"
+        ]
+      },
+      {
+        "point": "Explain why you are the person to make it",
+        "keywords": [
+          "i worked",
+          "i spent",
+          "i grew up",
+          "i know",
+          "i have recorded",
+          "already let me",
+          "years as"
+        ]
+      },
+      {
+        "point": "Be honest about what might go wrong",
+        "keywords": [
+          "risk",
+          "go wrong",
+          "might not",
+          "could fail",
+          "danger",
+          "difficult"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 404
+  },
+  "children": []
+}

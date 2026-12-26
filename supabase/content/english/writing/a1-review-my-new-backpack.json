@@ -1,0 +1,70 @@
+{
+  "item": {
+    "slug": "a1-review-my-new-backpack",
+    "title": "Review My New Backpack",
+    "level": "A1",
+    "prompt_text": "Last week you bought a backpack from an online shop. It is black and it cost 180,000 so'm. Your laptop goes in it easily, but the small pocket is difficult to open. The shop asks you for a short review for other customers. Say what you bought, give one good thing and one bad thing, and say if people should buy it.",
+    "genre": "customer review",
+    "audience": "Other customers of the online shop",
+    "target_grammar": "Past simple: bought, cost; but; adjectives",
+    "target_structure": "What I bought + good thing + but + bad thing + my advice",
+    "target_vocabulary": [
+      "backpack",
+      "bought",
+      "laptop",
+      "pocket",
+      "difficult",
+      "open",
+      "price"
+    ],
+    "expected_length_min": 25,
+    "expected_length_max": 50,
+    "checklist": [
+      {
+        "point": "Say what you bought",
+        "keywords": [
+          "backpack",
+          "bag"
+        ]
+      },
+      {
+        "point": "Say one good thing about it",
+        "keywords": [
+          "laptop",
+          "good",
+          "strong",
+          "big",
+          "light",
+          "nice",
+          "comfortable"
+        ]
+      },
+      {
+        "point": "Say one bad thing about it",
+        "keywords": [
+          "pocket",
+          "difficult",
+          "hard to open",
+          "not easy",
+          "problem"
+        ]
+      },
+      {
+        "point": "Say if other people should buy it",
+        "keywords": [
+          "buy it",
+          "good price",
+          "good bag",
+          "recommend",
+          "good for",
+          "don't buy"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 394
+  },
+  "children": []
+}

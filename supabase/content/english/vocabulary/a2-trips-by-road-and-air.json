@@ -1,0 +1,207 @@
+{
+  "item": {
+    "title": "Trips by road and air",
+    "description": "Words for a journey: the road, the seat, the bags and the flight.",
+    "slug": "a2-trips-by-road-and-air",
+    "level": "A2",
+    "status": "published",
+    "sort_order": 560,
+    "topic": "travel and transport"
+  },
+  "children": [
+    {
+      "word": "traffic",
+      "part_of_speech": "noun",
+      "definition": "All the cars and buses on the road at one time.",
+      "example": "There's a lot of traffic at six o'clock, so the journey takes an hour.",
+      "translation_ru": "движение (на дороге)",
+      "translation_uz": "yoʻl harakati, mashinalar oqimi",
+      "collocations": [
+        "a lot of traffic",
+        "heavy traffic",
+        "stuck in traffic"
+      ]
+    },
+    {
+      "word": "petrol",
+      "part_of_speech": "noun",
+      "definition": "The liquid that many cars need to move.",
+      "example": "We need to stop. The car has no petrol.",
+      "translation_ru": "бензин",
+      "translation_uz": "benzin",
+      "collocations": [
+        "a petrol station",
+        "buy petrol",
+        "run on petrol"
+      ]
+    },
+    {
+      "word": "motorbike",
+      "part_of_speech": "noun",
+      "definition": "It has two wheels and an engine, and it can go very fast.",
+      "example": "My uncle rides a motorbike and always wears a helmet.",
+      "translation_ru": "мотоцикл",
+      "translation_uz": "mototsikl",
+      "collocations": [
+        "ride a motorbike",
+        "a fast motorbike",
+        "by motorbike"
+      ]
+    },
+    {
+      "word": "lorry",
+      "part_of_speech": "noun",
+      "definition": "A big vehicle that carries heavy things from place to place.",
+      "example": "A big lorry brought our new furniture this morning.",
+      "translation_ru": "грузовик",
+      "translation_uz": "yuk mashinasi",
+      "collocations": [
+        "a lorry driver",
+        "a big lorry",
+        "drive a lorry"
+      ]
+    },
+    {
+      "word": "driving licence",
+      "part_of_speech": "noun",
+      "definition": "A card that shows you are allowed to use a car on the road.",
+      "example": "He passed the test and got his driving licence yesterday.",
+      "translation_ru": "водительские права",
+      "translation_uz": "haydovchilik guvohnomasi",
+      "collocations": [
+        "get a driving licence",
+        "a new driving licence",
+        "show your driving licence"
+      ]
+    },
+    {
+      "word": "seat belt",
+      "part_of_speech": "noun",
+      "definition": "You put it across your body in a car or plane to be safe.",
+      "example": "Please put on your seat belt before we start driving.",
+      "translation_ru": "ремень безопасности",
+      "translation_uz": "xavfsizlik kamari",
+      "collocations": [
+        "wear a seat belt",
+        "put on your seat belt",
+        "a car seat belt"
+      ]
+    },
+    {
+      "word": "speed",
+      "part_of_speech": "noun",
+      "definition": "How fast something moves.",
+      "example": "The train travels at a speed of 200 kilometres an hour.",
+      "translation_ru": "скорость",
+      "translation_uz": "tezlik",
+      "collocations": [
+        "at high speed",
+        "the speed limit",
+        "top speed"
+      ],
+      "word_family": [
+        {
+          "word": "speedy",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "seat",
+      "part_of_speech": "noun",
+      "definition": "A place where you sit on a bus, in a plane or in a cinema.",
+      "example": "I'd like a seat by the window, please.",
+      "translation_ru": "место (сиденье)",
+      "translation_uz": "oʻrindiq, joy",
+      "collocations": [
+        "a window seat",
+        "take a seat",
+        "a free seat"
+      ]
+    },
+    {
+      "word": "catch",
+      "part_of_speech": "verb",
+      "definition": "To be in time for a bus, train or plane.",
+      "example": "We have to leave now if we want to catch the last bus.",
+      "translation_ru": "успеть на (автобус, поезд)",
+      "translation_uz": "(avtobusga, poyezdga) ulgurmoq",
+      "collocations": [
+        "catch a bus",
+        "catch a train",
+        "catch a flight"
+      ]
+    },
+    {
+      "word": "get on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To go into a bus, train or plane.",
+      "example": "Show your ticket to the driver when you get on the bus.",
+      "translation_ru": "садиться в (автобус, поезд)",
+      "translation_uz": "(avtobusga, poyezdga) chiqmoq",
+      "collocations": [
+        "get on a bus",
+        "get on a train",
+        "get on at the next stop"
+      ]
+    },
+    {
+      "word": "trip",
+      "part_of_speech": "noun",
+      "definition": "When you go to a place for a short time and come back.",
+      "example": "We went on a three-day trip to Khiva with our class.",
+      "translation_ru": "поездка",
+      "translation_uz": "sayohat, safar",
+      "collocations": [
+        "a school trip",
+        "go on a trip",
+        "a business trip"
+      ]
+    },
+    {
+      "word": "suitcase",
+      "part_of_speech": "noun",
+      "definition": "A big case with a handle for your clothes when you travel.",
+      "example": "My suitcase is too heavy: it's 27 kilos.",
+      "translation_ru": "чемодан",
+      "translation_uz": "chamadon",
+      "collocations": [
+        "pack a suitcase",
+        "a heavy suitcase",
+        "lose your suitcase"
+      ]
+    },
+    {
+      "word": "flight",
+      "part_of_speech": "noun",
+      "definition": "A journey in the air.",
+      "example": "Our flight to Istanbul leaves at 5:30 in the morning.",
+      "translation_ru": "рейс, перелёт",
+      "translation_uz": "parvoz, reys",
+      "collocations": [
+        "a long flight",
+        "book a flight",
+        "a flight to London"
+      ],
+      "word_family": [
+        {
+          "word": "fly",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "abroad",
+      "part_of_speech": "adverb",
+      "definition": "In or to another country.",
+      "example": "She wants to study abroad, maybe in Korea or Germany.",
+      "translation_ru": "за границей, за границу",
+      "translation_uz": "chet elda, chet elga",
+      "collocations": [
+        "go abroad",
+        "study abroad",
+        "live abroad"
+      ]
+    }
+  ]
+}

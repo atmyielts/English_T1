@@ -1,0 +1,84 @@
+{
+  "item": {
+    "slug": "b2-story-the-wrong-building",
+    "title": "Story: The Wrong Building",
+    "level": "B2",
+    "prompt_text": "A short story competition gives everyone the same first sentence: ‘The receptionist looked at my name, then at her list, and smiled as if she had been expecting me.’ Write a story that begins with it. Your main character has come for a job interview but is in the wrong building. Show how the character discovers the mistake, make the reader feel the tension, and end with a decision.",
+    "genre": "story",
+    "audience": "The judges of a short story competition",
+    "target_grammar": "Narrative tenses; as if + past perfect; direct speech",
+    "target_structure": "First sentence → small signs that something is wrong → discovery → decision",
+    "target_vocabulary": [
+      "receptionist",
+      "list",
+      "interview",
+      "corridor",
+      "nervous",
+      "realise",
+      "as if",
+      "pretend",
+      "hesitate"
+    ],
+    "expected_length_min": 200,
+    "expected_length_max": 270,
+    "checklist": [
+      {
+        "point": "Begin with the sentence from the task",
+        "keywords": [
+          "smiled as if she had been expecting me"
+        ]
+      },
+      {
+        "point": "Show small signs that something is wrong",
+        "keywords": [
+          "strange",
+          "odd",
+          "surprised",
+          "nobody asked",
+          "wondered"
+        ]
+      },
+      {
+        "point": "Show the moment when the character understands",
+        "keywords": [
+          "realised",
+          "realized",
+          "understood",
+          "wrong building",
+          "then i saw",
+          "noticed"
+        ]
+      },
+      {
+        "point": "Make the reader feel the tension",
+        "keywords": [
+          "heart",
+          "silence",
+          "hands",
+          "mouth",
+          "sweat",
+          "breath",
+          "stared",
+          "quiet"
+        ]
+      },
+      {
+        "point": "End with a decision",
+        "keywords": [
+          "decided",
+          "stood up",
+          "sat down",
+          "chose",
+          "walked out",
+          "turned back",
+          "told them"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 406
+  },
+  "children": []
+}

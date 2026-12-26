@@ -1,0 +1,85 @@
+{
+  "item": {
+    "slug": "c2-what-would-you-change-about-us",
+    "title": "Interview: 'What Would You Change About Us?'",
+    "level": "C2",
+    "prompt_text": "You are at the last interview for a senior post at an educational charity. The director asks: 'You've looked at us from the outside. What would you change?' You have noticed that its reports celebrate the number of courses it runs but never say what happened to the learners. Say so diplomatically, show that you know your view is partial, propose a first step, and invite the panel to correct you.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 160,
+    "target_grammar": "diplomatic criticism: impersonal subjects, tentative past (I did wonder whether…), I'd be curious to know",
+    "fluency_objective": "Move from a sincere observation to a question to a proposal. Don't open with the criticism or apologise for it.",
+    "pronunciation_objective": "Say the key criticism at normal volume and speed. Dropping your voice would make it sound like gossip.",
+    "target_vocabulary": [
+      "on the outside looking in",
+      "I did wonder",
+      "conspicuous by its absence",
+      "before I'd presume to",
+      "a modest first step",
+      "I stand to be corrected",
+      "sheer number"
+    ],
+    "cues": [
+      {
+        "text": "something you sincerely admire",
+        "keywords": [
+          "energy",
+          "remarkable",
+          "admire",
+          "impress",
+          "generous",
+          "what comes across"
+        ]
+      },
+      {
+        "text": "the criticism, put diplomatically",
+        "keywords": [
+          "i did wonder",
+          "absence",
+          "very little about",
+          "what it led to",
+          "missing",
+          "i noticed",
+          "what happened to"
+        ]
+      },
+      {
+        "text": "the limits of your view",
+        "keywords": [
+          "from the outside",
+          "on the outside",
+          "there may be",
+          "you may have",
+          "i may be wrong",
+          "confidently wrong",
+          "perhaps"
+        ]
+      },
+      {
+        "text": "a first step",
+        "keywords": [
+          "first step",
+          "i'd suggest",
+          "pick one",
+          "i'd start",
+          "begin with",
+          "pilot"
+        ]
+      },
+      {
+        "text": "an invitation to correct you",
+        "keywords": [
+          "stand to be corrected",
+          "curious to know",
+          "what did i miss",
+          "correct me",
+          "tell me where"
+        ]
+      }
+    ],
+    "model_opening": "Thank you, that's a generous question to ask someone who doesn't have a desk here yet.",
+    "model_answer": "Thank you, that's a generous question to ask someone who doesn't have a desk here yet. Let me answer it properly, with the warning that I'm on the outside looking in, and people in that position are often confidently wrong. I read your last four annual reports in one sitting, which I recommend, because you notice things that you'd miss a year at a time. What comes across is energy. The sheer number of courses is remarkable: sixty, then ninety, then a hundred and forty. And somewhere around the third report, I did wonder what had become of Dilnoza. She's in the first one, on page eleven. She'd just finished your bookkeeping course, and there's a photograph of her holding the certificate. I wanted to know whether she'd found work, or started something of her own, or put the certificate in a drawer. The answer to that sort of question is conspicuous by its absence, and not only in her case. The reports tell me, in great detail, what you did, and very little about what it led to. Now, there may be an excellent reason. You may have the information and have chosen not to publish it, to protect people's privacy. Or perhaps a funder asks for the number of courses, so the number of courses is what gets counted. I've worked in a place like that, and nobody there was hiding anything. We'd just got used to answering the question we'd been asked. So before I'd presume to change anything, I'd like to find out which it is. If it turns out that you don't know either, I'd suggest a modest first step. Pick one course from two years ago, one, not a hundred and forty, and have somebody ring all twenty people who finished it and ask three questions. I'd make some of those calls myself. It'd take about a week. We might hear that it changed their lives, in which case you've been underselling yourselves. We might hear something less comfortable, and I'd want us to print that as well, because I think it would make people trust the photographs more. That's how it looks from this side of the table. I stand to be corrected, and I'd honestly be curious to know: what did I miss?",
+    "sort_order": 528
+  },
+  "children": []
+}

@@ -1,0 +1,218 @@
+{
+  "item": {
+    "title": "Spending money wisely",
+    "description": "Compare prices and quality, and talk about money at home and abroad.",
+    "slug": "b1-spending-money-wisely",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 540,
+    "topic": "money and shopping"
+  },
+  "children": [
+    {
+      "word": "owe",
+      "part_of_speech": "verb",
+      "definition": "To have to give money back to someone.",
+      "example": "I owe my brother 200,000 soums. I'll give it to him on Friday.",
+      "translation_ru": "быть должным",
+      "translation_uz": "qarzdor boʻlmoq",
+      "collocations": [
+        "owe money",
+        "owe someone an apology",
+        "how much do I owe you?"
+      ]
+    },
+    {
+      "word": "worth",
+      "part_of_speech": "adjective",
+      "definition": "Having a certain value in money.",
+      "example": "This old coin is worth more than my car.",
+      "translation_ru": "стоящий (сколько-то)",
+      "translation_uz": "(maʼlum pul) turadigan, arziydigan",
+      "collocations": [
+        "worth a lot of money",
+        "worth the money",
+        "worth a visit"
+      ],
+      "word_family": [
+        {
+          "word": "worthless",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "worthwhile",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "quality",
+      "part_of_speech": "noun",
+      "definition": "How good or bad something is.",
+      "example": "These shoes cost more, but the quality is much better.",
+      "translation_ru": "качество",
+      "translation_uz": "sifat",
+      "collocations": [
+        "good quality",
+        "high quality",
+        "poor quality"
+      ]
+    },
+    {
+      "word": "brand",
+      "part_of_speech": "noun",
+      "definition": "The name of a company on the products that it makes.",
+      "example": "Which brand of phone do you prefer, Samsung or Apple?",
+      "translation_ru": "бренд, марка",
+      "translation_uz": "brend, marka",
+      "collocations": [
+        "a famous brand",
+        "a clothing brand",
+        "my favourite brand"
+      ]
+    },
+    {
+      "word": "second-hand",
+      "part_of_speech": "adjective",
+      "definition": "Used by another person before you.",
+      "example": "A new bike was too expensive, so I bought a second-hand one.",
+      "translation_ru": "подержанный",
+      "translation_uz": "ishlatilgan, qoʻldan oʻtgan",
+      "collocations": [
+        "a second-hand car",
+        "second-hand books",
+        "a second-hand shop"
+      ]
+    },
+    {
+      "word": "bargain",
+      "part_of_speech": "noun",
+      "definition": "Something you buy for much less than its usual price.",
+      "example": "This coat was a real bargain. It cost half the normal price!",
+      "translation_ru": "выгодная покупка",
+      "translation_uz": "arzonga tushgan narsa",
+      "collocations": [
+        "a real bargain",
+        "find a bargain",
+        "look for a bargain"
+      ]
+    },
+    {
+      "word": "reasonable",
+      "part_of_speech": "adjective",
+      "definition": "Not too high; fair for what you get.",
+      "example": "The restaurant is good and the prices are reasonable.",
+      "translation_ru": "приемлемый, разумный",
+      "translation_uz": "maqbul, hamyonbop",
+      "collocations": [
+        "a reasonable price",
+        "reasonable prices",
+        "at a reasonable cost"
+      ],
+      "word_family": [
+        {
+          "word": "reasonably",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "reason",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "unreasonable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "compare",
+      "part_of_speech": "verb",
+      "definition": "To look at two or more things and see how they are different.",
+      "example": "Always compare prices in three shops before you buy a laptop.",
+      "translation_ru": "сравнивать",
+      "translation_uz": "solishtirmoq, taqqoslamoq",
+      "collocations": [
+        "compare prices",
+        "compare two phones",
+        "compare with others"
+      ],
+      "word_family": [
+        {
+          "word": "comparison",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "luxury",
+      "part_of_speech": "noun",
+      "definition": "Something expensive that is pleasant but that you don't really need.",
+      "example": "For our family, eating in a restaurant is a luxury, not an everyday thing.",
+      "translation_ru": "роскошь",
+      "translation_uz": "hashamat, dabdaba",
+      "collocations": [
+        "a luxury hotel",
+        "a little luxury",
+        "live in luxury"
+      ],
+      "word_family": [
+        {
+          "word": "luxurious",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "currency",
+      "part_of_speech": "noun",
+      "definition": "The type of money that a country uses.",
+      "example": "Which currency do they use in Turkey, the euro or the lira?",
+      "translation_ru": "валюта",
+      "translation_uz": "valyuta",
+      "collocations": [
+        "foreign currency",
+        "local currency",
+        "change currency"
+      ]
+    },
+    {
+      "word": "exchange rate",
+      "part_of_speech": "noun",
+      "definition": "How much of one country's money you get for another country's money.",
+      "example": "Check the exchange rate before you change your dollars.",
+      "translation_ru": "обменный курс",
+      "translation_uz": "valyuta kursi",
+      "collocations": [
+        "today's exchange rate",
+        "a good exchange rate",
+        "check the exchange rate"
+      ]
+    },
+    {
+      "word": "cost of living",
+      "part_of_speech": "noun",
+      "definition": "The money people need for food, a home and other basic things in a place.",
+      "example": "The cost of living is higher in the capital than in small towns.",
+      "translation_ru": "стоимость жизни",
+      "translation_uz": "yashash xarajatlari",
+      "collocations": [
+        "a high cost of living",
+        "the cost of living in London",
+        "the cost of living goes up"
+      ]
+    },
+    {
+      "word": "cut down on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To use, eat or buy less of something.",
+      "example": "I'm trying to cut down on takeaway food because it's expensive.",
+      "translation_ru": "сократить, меньше тратить на",
+      "translation_uz": "kamaytirmoq",
+      "collocations": [
+        "cut down on sugar",
+        "cut down on spending",
+        "cut down on coffee"
+      ]
+    }
+  ]
+}

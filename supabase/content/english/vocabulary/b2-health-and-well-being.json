@@ -1,0 +1,271 @@
+{
+  "item": {
+    "title": "Health and Well-being",
+    "description": "Discuss how people stay healthy, what makes them ill and how lifestyles affect the body and mind.",
+    "slug": "b2-health-and-well-being",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 570,
+    "topic": "health"
+  },
+  "children": [
+    {
+      "word": "well-being",
+      "part_of_speech": "noun",
+      "definition": "The state of being healthy, comfortable and happy.",
+      "example": "The company added a quiet room to improve the well-being of its staff.",
+      "translation_ru": "благополучие, хорошее самочувствие",
+      "translation_uz": "sogʻlom va xotirjam holat, farovonlik",
+      "collocations": [
+        "mental well-being",
+        "improve well-being",
+        "a sense of well-being"
+      ]
+    },
+    {
+      "word": "balanced diet",
+      "part_of_speech": "noun phrase",
+      "definition": "A mix of different foods in the right amounts to keep you healthy.",
+      "example": "A balanced diet includes vegetables, grains, fruit and some protein.",
+      "translation_ru": "сбалансированное питание",
+      "translation_uz": "toʻgʻri, muvozanatli ovqatlanish",
+      "collocations": [
+        "eat a balanced diet",
+        "a healthy, balanced diet",
+        "part of a balanced diet"
+      ]
+    },
+    {
+      "word": "immune system",
+      "part_of_speech": "noun phrase",
+      "definition": "The parts of your body that fight illness.",
+      "example": "Your immune system can often recognise a virus that it has met before.",
+      "translation_ru": "иммунная система",
+      "translation_uz": "immun tizimi",
+      "collocations": [
+        "a strong immune system",
+        "weaken the immune system",
+        "support your immune system"
+      ],
+      "word_family": [
+        {
+          "word": "immunity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "immune",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "burnout",
+      "part_of_speech": "noun",
+      "definition": "A state of being extremely tired and unable to work because you have worked too much.",
+      "example": "After two years of sixty-hour weeks, the young lawyer was suffering from burnout.",
+      "translation_ru": "выгорание",
+      "translation_uz": "koʻp ishlab, holdan toyish",
+      "collocations": [
+        "suffer from burnout",
+        "avoid burnout",
+        "signs of burnout"
+      ]
+    },
+    {
+      "word": "nutritious",
+      "part_of_speech": "adjective",
+      "definition": "Containing many things that your body needs to grow and stay healthy.",
+      "example": "Lentil soup is cheap, filling and far more nutritious than a bag of crisps.",
+      "translation_ru": "питательный",
+      "translation_uz": "toʻyimli",
+      "collocations": [
+        "a nutritious meal",
+        "nutritious food",
+        "cheap and nutritious"
+      ],
+      "word_family": [
+        {
+          "word": "nutrition",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "nutrient",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "nutritionist",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "treatment",
+      "part_of_speech": "noun",
+      "definition": "Something that is done to make a sick or injured person better.",
+      "example": "He needed only two weeks of treatment before he could walk normally again.",
+      "translation_ru": "лечение",
+      "translation_uz": "davolash, muolaja",
+      "collocations": [
+        "medical treatment",
+        "receive treatment",
+        "respond to treatment"
+      ],
+      "word_family": [
+        {
+          "word": "treat",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "treatable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "dehydrated",
+      "part_of_speech": "adjective",
+      "definition": "Ill or weak because you have lost too much water from your body.",
+      "example": "The runner became dehydrated because she forgot to take a bottle with her.",
+      "translation_ru": "обезвоженный",
+      "translation_uz": "suvsizlangan",
+      "collocations": [
+        "become dehydrated",
+        "feel dehydrated",
+        "badly dehydrated"
+      ],
+      "word_family": [
+        {
+          "word": "dehydration",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "dehydrate",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "obesity",
+      "part_of_speech": "noun",
+      "definition": "The condition of being so heavy that it is dangerous for your health.",
+      "example": "Doctors link rising obesity to sugary drinks and lack of movement.",
+      "translation_ru": "ожирение",
+      "translation_uz": "semizlik, haddan tashqari semirish",
+      "collocations": [
+        "childhood obesity",
+        "rising obesity",
+        "tackle obesity"
+      ],
+      "word_family": [
+        {
+          "word": "obese",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "sedentary",
+      "part_of_speech": "adjective",
+      "definition": "Involving a lot of sitting and very little exercise.",
+      "example": "Programmers with a sedentary job should stand up and walk every hour.",
+      "translation_ru": "сидячий, малоподвижный",
+      "translation_uz": "kam harakatli, oʻtirib ishlanadigan",
+      "collocations": [
+        "a sedentary lifestyle",
+        "a sedentary job",
+        "sedentary work"
+      ]
+    },
+    {
+      "word": "contagious",
+      "part_of_speech": "adjective",
+      "definition": "Passed easily from one person to another; used about an illness.",
+      "example": "Stay at home while you are contagious, or the whole class will catch it.",
+      "translation_ru": "заразный",
+      "translation_uz": "yuqumli",
+      "collocations": [
+        "highly contagious",
+        "a contagious disease",
+        "no longer contagious"
+      ],
+      "word_family": [
+        {
+          "word": "contagion",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "posture",
+      "part_of_speech": "noun",
+      "definition": "The way you hold your body when you sit or stand.",
+      "example": "Years of swimming gave her strong shoulders and excellent posture.",
+      "translation_ru": "осанка",
+      "translation_uz": "qomat, gavdani tutish",
+      "collocations": [
+        "good posture",
+        "improve your posture",
+        "poor posture"
+      ]
+    },
+    {
+      "word": "surgery",
+      "part_of_speech": "noun",
+      "definition": "Medical work in which a doctor cuts into the body to repair or remove something.",
+      "example": "The footballer had surgery on his ankle and missed the rest of the season.",
+      "translation_ru": "операция, хирургия",
+      "translation_uz": "jarrohlik amaliyoti, operatsiya",
+      "collocations": [
+        "have surgery",
+        "knee surgery",
+        "recover from surgery"
+      ],
+      "word_family": [
+        {
+          "word": "surgeon",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "surgical",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "heal",
+      "part_of_speech": "verb",
+      "definition": "To get better and close up or join again; used about cuts and broken bones.",
+      "example": "The cut on my hand was deep and took three weeks to heal.",
+      "translation_ru": "заживать",
+      "translation_uz": "bitib ketmoq (yara)",
+      "collocations": [
+        "heal quickly",
+        "a wound heals",
+        "heal completely"
+      ],
+      "word_family": [
+        {
+          "word": "healing",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "healer",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "life expectancy",
+      "part_of_speech": "noun phrase",
+      "definition": "The number of years that a person is likely to live.",
+      "example": "Clean water and vaccines have raised life expectancy in many countries.",
+      "translation_ru": "ожидаемая продолжительность жизни",
+      "translation_uz": "oʻrtacha umr koʻrish davomiyligi",
+      "collocations": [
+        "average life expectancy",
+        "increase life expectancy",
+        "a high life expectancy"
+      ]
+    }
+  ]
+}

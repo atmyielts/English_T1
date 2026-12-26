@@ -1,0 +1,204 @@
+{
+  "item": {
+    "title": "Where I live",
+    "description": "Say where you live and describe your village, city and country.",
+    "slug": "a1-where-i-live",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 580,
+    "topic": "home and country"
+  },
+  "children": [
+    {
+      "word": "live",
+      "part_of_speech": "verb",
+      "definition": "To have your home in a place.",
+      "example": "We live in Bukhara. Our home is near the old market.",
+      "translation_ru": "жить",
+      "translation_uz": "yashamoq",
+      "collocations": [
+        "live in a city",
+        "live with my family",
+        "live alone"
+      ],
+      "word_family": [
+        {
+          "word": "life",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "house",
+      "part_of_speech": "noun",
+      "definition": "A home with its own walls, roof and door, often with one family in it.",
+      "example": "Our house has two floors and a red roof.",
+      "translation_ru": "дом (частный)",
+      "translation_uz": "uy, hovli",
+      "collocations": [
+        "a big house",
+        "at my house",
+        "a new house"
+      ]
+    },
+    {
+      "word": "flat",
+      "part_of_speech": "noun",
+      "definition": "A home on one floor of a tall building.",
+      "example": "Our flat is on the sixth floor of this building.",
+      "translation_ru": "квартира",
+      "translation_uz": "kvartira, xonadon",
+      "collocations": [
+        "a small flat",
+        "a new flat",
+        "live in a flat"
+      ]
+    },
+    {
+      "word": "room",
+      "part_of_speech": "noun",
+      "definition": "A home has some of these, for example a place to sleep and a place to cook.",
+      "example": "Our flat has three rooms and a kitchen.",
+      "translation_ru": "комната",
+      "translation_uz": "xona",
+      "collocations": [
+        "a big room",
+        "my room",
+        "a room with two beds"
+      ]
+    },
+    {
+      "word": "garden",
+      "part_of_speech": "noun",
+      "definition": "A place next to a home where flowers and trees grow.",
+      "example": "My grandfather grows roses and apples in his garden.",
+      "translation_ru": "сад",
+      "translation_uz": "bogʻ",
+      "collocations": [
+        "a small garden",
+        "in the garden",
+        "a flower garden"
+      ],
+      "word_family": [
+        {
+          "word": "gardener",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "village",
+      "part_of_speech": "noun",
+      "definition": "A small place outside the city, with homes and farms.",
+      "example": "Our village is very small: only thirty homes and some farms.",
+      "translation_ru": "деревня, село",
+      "translation_uz": "qishloq",
+      "collocations": [
+        "a small village",
+        "a quiet village",
+        "live in a village"
+      ]
+    },
+    {
+      "word": "town",
+      "part_of_speech": "noun",
+      "definition": "A place with streets and shops, but not as big as a city.",
+      "example": "It is a small town, not a city. Only 20,000 people live here.",
+      "translation_ru": "небольшой город",
+      "translation_uz": "shaharcha",
+      "collocations": [
+        "a small town",
+        "the town centre",
+        "in town"
+      ]
+    },
+    {
+      "word": "country",
+      "part_of_speech": "noun",
+      "definition": "Uzbekistan, Japan and Brazil are examples of this.",
+      "example": "Brazil is a very big country in South America.",
+      "translation_ru": "страна",
+      "translation_uz": "mamlakat, davlat",
+      "collocations": [
+        "a big country",
+        "my country",
+        "another country"
+      ]
+    },
+    {
+      "word": "capital",
+      "part_of_speech": "noun",
+      "definition": "The most important city; for example, Tashkent, Paris or London.",
+      "example": "Paris is the capital of France.",
+      "translation_ru": "столица",
+      "translation_uz": "poytaxt",
+      "collocations": [
+        "the capital of France",
+        "a capital city",
+        "live in the capital"
+      ]
+    },
+    {
+      "word": "river",
+      "part_of_speech": "noun",
+      "definition": "A long line of water that goes to the sea.",
+      "example": "The Nile is a very long river in Africa.",
+      "translation_ru": "река",
+      "translation_uz": "daryo",
+      "collocations": [
+        "a long river",
+        "swim in the river",
+        "next to the river"
+      ]
+    },
+    {
+      "word": "mountain",
+      "part_of_speech": "noun",
+      "definition": "A very high place, often with snow on top.",
+      "example": "Everest is a very high mountain.",
+      "translation_ru": "гора",
+      "translation_uz": "togʻ",
+      "collocations": [
+        "a high mountain",
+        "in the mountains",
+        "climb a mountain"
+      ]
+    },
+    {
+      "word": "sea",
+      "part_of_speech": "noun",
+      "definition": "A very big place with salt water.",
+      "example": "We don't have a sea in Uzbekistan, so we swim in lakes.",
+      "translation_ru": "море",
+      "translation_uz": "dengiz",
+      "collocations": [
+        "the Black Sea",
+        "by the sea",
+        "swim in the sea"
+      ]
+    },
+    {
+      "word": "work",
+      "part_of_speech": "verb",
+      "definition": "To do a job and get money for it.",
+      "example": "My parents work in a hospital from Monday to Friday.",
+      "translation_ru": "работать",
+      "translation_uz": "ishlamoq",
+      "collocations": [
+        "work in an office",
+        "work hard",
+        "work at home"
+      ],
+      "word_family": [
+        {
+          "word": "worker",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "work",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

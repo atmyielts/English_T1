@@ -1,0 +1,76 @@
+{
+  "item": {
+    "slug": "b1-a-place-that-has-changed",
+    "title": "A Place That Has Changed",
+    "level": "B1",
+    "prompt_text": "Describe a street, a park, a shop or another place that has changed since you were a child. Say what it used to be like, what has been built, closed or moved, how people use it now, and whether the change is good or bad in your opinion.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 90,
+    "target_grammar": "used to; present perfect passive: has been built, has been turned into",
+    "fluency_objective": "Move between 'then' and 'now' at least twice, and signal each move clearly.",
+    "pronunciation_objective": "In 'has been built' and 'has been closed', say 'has been' quickly and weakly, and stress the last word.",
+    "target_vocabulary": [
+      "when I was a child",
+      "there used to be",
+      "has been turned into",
+      "has been built",
+      "these days",
+      "I have mixed feelings",
+      "on the whole"
+    ],
+    "cues": [
+      {
+        "text": "what it used to be like",
+        "keywords": [
+          "used to",
+          "when i was",
+          "there was",
+          "there were",
+          "in the past"
+        ]
+      },
+      {
+        "text": "what has changed",
+        "keywords": [
+          "has been",
+          "have been",
+          "built",
+          "closed",
+          "disappeared",
+          "opened",
+          "turned into",
+          "moved"
+        ]
+      },
+      {
+        "text": "how people use it now",
+        "keywords": [
+          "these days",
+          "nowadays",
+          "now people",
+          "in the evening",
+          "people come",
+          "always busy",
+          "today"
+        ]
+      },
+      {
+        "text": "your opinion of the change",
+        "keywords": [
+          "mixed feelings",
+          "on the whole",
+          "i think",
+          "better",
+          "worse",
+          "i miss",
+          "in my opinion"
+        ]
+      }
+    ],
+    "model_opening": "I want to tell you about the end of my street.",
+    "model_answer": "I want to tell you about the end of my street. When I was a child, there used to be an empty piece of ground there, with long grass, two old trees and a broken lorry. It wasn't beautiful, but for us it was everything. We played football there until it got dark, and the lorry was our ship, our castle and sometimes our school. About five years ago, the lorry disappeared. Since then, a block of flats has been built on one side, and the rest has been turned into a small park with benches, a fountain and proper lights. They kept one of the old trees, which made my mother very happy. These days, the place is always busy. Grandparents sit there in the evening, and little children run through the water in summer. I have mixed feelings about it. It's cleaner and much safer than before, and my niece loves it. But you can't play football there, because there's a sign on the grass. On the whole, I think the change is good. I just miss that lorry.",
+    "sort_order": 418
+  },
+  "children": []
+}

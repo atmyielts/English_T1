@@ -1,0 +1,74 @@
+{
+  "item": {
+    "slug": "b1-a-habit-you-are-changing",
+    "title": "A Habit You Are Trying to Change",
+    "level": "B1",
+    "prompt_text": "Talk about a habit you have been trying to change, for example going to bed late, being late or looking at your phone too much. Explain why it became a problem, what you have tried so far, and how successful you have been.",
+    "prompt_type": "guided_response",
+    "task_type": "explain",
+    "target_duration_seconds": 85,
+    "target_grammar": "present perfect and present perfect continuous: I've tried…, I've been trying…; used to",
+    "fluency_objective": "Show the time line clearly: before, what you've tried since then, and now.",
+    "pronunciation_objective": "In 'I've been trying', keep 'been' short and weak, /bɪn/, and stress 'TRYing'.",
+    "target_vocabulary": [
+      "I've been trying to",
+      "I used to",
+      "I realised",
+      "so far",
+      "what works best",
+      "I've managed to",
+      "from time to time"
+    ],
+    "cues": [
+      {
+        "text": "the habit",
+        "keywords": [
+          "stop",
+          "used to",
+          "habit",
+          "always late",
+          "last minute",
+          "too much",
+          "trying to"
+        ]
+      },
+      {
+        "text": "why it became a problem",
+        "keywords": [
+          "problem",
+          "realised",
+          "realized",
+          "tired",
+          "stress"
+        ]
+      },
+      {
+        "text": "what you have tried",
+        "keywords": [
+          "i've tried",
+          "tried",
+          "first i",
+          "a friend told",
+          "started to",
+          "i've started"
+        ]
+      },
+      {
+        "text": "how successful you have been",
+        "keywords": [
+          "so far",
+          "managed to",
+          "still",
+          "better",
+          "successful",
+          "works",
+          "haven't"
+        ]
+      }
+    ],
+    "model_opening": "I've been trying to stop leaving things until the last minute.",
+    "model_answer": "I've been trying to stop leaving things until the last minute. I used to start every piece of homework the night before, and I even told people that I worked better under pressure. That wasn't true. Last November, I had to give a presentation, and I finished my slides at four in the morning. In the lesson, I said 'good night' to the class instead of 'good morning'. Everyone laughed, but I realised I had a problem. I've tried a few things since then. First, I made a beautiful timetable with different colours, and I ignored it after three days. Then a friend told me to work for just fifteen minutes on the day I get a task. That's what works best for me so far, because once I've started, I'm not afraid of it any more. I've managed to hand in my last four essays on time. From time to time I still do it, usually with maths, but I haven't seen four o'clock in the morning since then.",
+    "sort_order": 409
+  },
+  "children": []
+}

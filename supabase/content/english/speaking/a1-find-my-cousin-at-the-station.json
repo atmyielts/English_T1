@@ -1,0 +1,70 @@
+{
+  "item": {
+    "slug": "a1-find-my-cousin-at-the-station",
+    "title": "Find My Cousin at the Station",
+    "level": "A1",
+    "prompt_text": "Your cousin is arriving by train and you are at work, so a friend is going to meet him or her. Describe your cousin on the phone: height, hair, clothes today, and bag. Say where to wait.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 40,
+    "target_grammar": "has got / has for appearance; is wearing for clothes now",
+    "fluency_objective": "Give the description from top to bottom: hair, face, clothes, bag. Your friend can then picture the person.",
+    "pronunciation_objective": "In 'short black hair' and 'a big red bag', make the colour and the noun strong and clear.",
+    "target_vocabulary": [
+      "he's tall",
+      "he has",
+      "short black hair",
+      "glasses",
+      "he's wearing",
+      "a big red bag",
+      "wait next to"
+    ],
+    "cues": [
+      {
+        "text": "height and hair",
+        "keywords": [
+          "tall",
+          "short",
+          "hair",
+          "thin"
+        ]
+      },
+      {
+        "text": "the clothes",
+        "keywords": [
+          "wearing",
+          "jacket",
+          "shirt",
+          "jeans",
+          "dress",
+          "coat",
+          "hat"
+        ]
+      },
+      {
+        "text": "the bag",
+        "keywords": [
+          "bag",
+          "suitcase",
+          "backpack"
+        ]
+      },
+      {
+        "text": "where to wait",
+        "keywords": [
+          "wait",
+          "stand",
+          "next to",
+          "clock",
+          "door",
+          "in front of",
+          "platform"
+        ]
+      }
+    ],
+    "model_opening": "Hi, Olim. Thanks for your help!",
+    "model_answer": "Hi, Olim. Thanks for your help! My cousin is Timur. He's tall and thin, and he's about twenty. He has short black hair and he has glasses. Today he's wearing a white shirt, blue jeans and a grey jacket. He has a big red bag, and I think he has a guitar too. His train comes at ten past four. Please wait next to the big clock. Timur doesn't know you, so say, 'Hello, I'm Olim!'",
+    "sort_order": 414
+  },
+  "children": []
+}

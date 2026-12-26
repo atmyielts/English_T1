@@ -1,0 +1,87 @@
+{
+  "item": {
+    "slug": "b1-article-living-with-grandparents",
+    "title": "Article: Three Generations, One Home",
+    "level": "B1",
+    "prompt_text": "A youth magazine has this notice: ‘Articles wanted! In many homes, grandparents, parents and children live together. What is good about it? What is difficult? What can young and old people learn from each other? We will publish the best articles next month.’ Write your article. Answer all three questions, use examples from your own family or a family you know, and give your article a title.",
+    "genre": "article",
+    "audience": "Young readers of a magazine",
+    "target_grammar": "Present simple for habits; used to; although; comparatives",
+    "target_structure": "Title + interesting opening + good sides + difficult sides + what we learn + ending",
+    "target_vocabulary": [
+      "generation",
+      "share",
+      "advice",
+      "privacy",
+      "noisy",
+      "patient",
+      "used to",
+      "although",
+      "learn from"
+    ],
+    "expected_length_min": 150,
+    "expected_length_max": 190,
+    "checklist": [
+      {
+        "point": "Begin in a way that interests the reader",
+        "keywords": [
+          "imagine",
+          "?",
+          "every morning",
+          "in my",
+          "have you"
+        ]
+      },
+      {
+        "point": "Say what is good about living together",
+        "keywords": [
+          "good",
+          "help",
+          "never alone",
+          "best",
+          "together",
+          "love"
+        ]
+      },
+      {
+        "point": "Say what is difficult",
+        "keywords": [
+          "difficult",
+          "hard",
+          "privacy",
+          "noisy",
+          "quiet",
+          "not always easy",
+          "argue",
+          "problem"
+        ]
+      },
+      {
+        "point": "Say what young and old learn from each other",
+        "keywords": [
+          "learn",
+          "taught",
+          "teach",
+          "show",
+          "showed"
+        ]
+      },
+      {
+        "point": "Give an example from a real family",
+        "keywords": [
+          "my grandmother",
+          "my grandfather",
+          "my grandparents",
+          "my cousin",
+          "our house",
+          "my friend"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 396
+  },
+  "children": []
+}

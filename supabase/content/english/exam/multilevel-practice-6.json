@@ -1,0 +1,180 @@
+{
+  "id": "multilevel-practice-6",
+  "title": "Practice paper 6",
+  "level_focus": "C1",
+  "reading": {
+    "parts": [
+      {
+        "id": "r1",
+        "type": "gap_fill",
+        "level": "B1",
+        "title": "Part 1. Complete the text. Each missing word appears somewhere else in the text.",
+        "text": "Two weeks ago I left my phone in a taxi. I only noticed at midnight, when I wanted to set the alarm for an early exam. My brother tried to ring me from his own {{1}}, but nobody answered. Then he borrowed an old clock from our neighbour, so that I could still get up for the {{2}}. The next morning, while I was writing my answers, the man who had driven me was walking round the university with my phone in his hand. Inside the case he had found my library card, so he knew that I was a {{3}} there. He waited at the gate for two hours and looked at every student who came out. When I finally walked through the {{4}}, he compared my face with the photo and smiled. I wanted to give him some money, but he would not take it. Now, whenever my family needs a {{5}}, we ring him first. My brother says that I should stop carrying my library {{6}} in the phone case, but I think that is the best place for it.",
+        "answers": { "1": "phone", "2": "exam", "3": "student", "4": "gate", "5": "taxi", "6": "card" }
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "level": "B2",
+        "title": "Part 2. Read the article and choose the correct answer.",
+        "text": "The weather station where Timur Saidov works stands at just over three thousand metres, and the nearest shop is a day's walk away. He and two colleagues spend three months there at a time. Every three hours, day and night, one of them goes outside, reads the instruments and sends the figures down by radio. It takes eleven minutes.\n\nPeople who hear about the job tend to imagine either a holiday or a prison. Timur says it is closer to living on a ship. There is a timetable for cooking, a timetable for chopping wood and an unwritten agreement that nobody starts a serious argument after dinner. 'You can't go for a walk to calm down when it's minus thirty,' he explains. 'So you learn to say things early and kindly, or not at all.'\n\nAutomatic equipment could do a good part of the work, and in many places it already does. Timur does not pretend otherwise. But he points out that a frozen sensor will go on reporting a perfectly calm day in the middle of a storm, and that somebody has to go out with a brush and clean it. The station's records also go back to the 1950s, and they are valuable precisely because the readings have been taken in the same way, in the same place, ever since.\n\nWhat he finds hard is not the winter but the first week back in the city. Everyone talks at once, the shops offer him nine kinds of butter, and his wife laughs at him for waking up at three to check the wind. By the time he has got used to it, his bag is standing by the door again. He is forty-four and says each year that this one will be his last at the station. His colleagues have stopped believing him, and so, he admits, has his wife.",
+        "questions": [
+          { "id": "1", "prompt": "Why does Timur compare the station to a ship?", "options": [{ "id": "A", "text": "He used to work at sea." }, { "id": "B", "text": "It moves in strong winds." }, { "id": "C", "text": "Food arrives there only from time to time." }, { "id": "D", "text": "A small group must live by shared rules." }], "answer": "D" },
+          { "id": "2", "prompt": "What has life at the station taught him about disagreements?", "options": [{ "id": "A", "text": "It is best to go outside when you are angry." }, { "id": "B", "text": "It is best to deal with problems before they grow." }, { "id": "C", "text": "It is best to talk about them together after dinner." }, { "id": "D", "text": "It is best to let one person decide everything." }], "answer": "B" },
+          { "id": "3", "prompt": "What does the example of the frozen sensor show?", "options": [{ "id": "A", "text": "Machines can give false information." }, { "id": "B", "text": "The station's equipment is too old." }, { "id": "C", "text": "Machines cost more than people do." }, { "id": "D", "text": "Storms are difficult to forecast." }], "answer": "A" },
+          { "id": "4", "prompt": "Why are the station's records so useful?", "options": [{ "id": "A", "text": "They are older than those of any other station." }, { "id": "B", "text": "They were made by automatic equipment." }, { "id": "C", "text": "They have been kept in one consistent way." }, { "id": "D", "text": "They describe unusually severe storms." }], "answer": "C" },
+          { "id": "5", "prompt": "What does Timur find most difficult?", "options": [{ "id": "A", "text": "Being away from his wife." }, { "id": "B", "text": "Having to get up several times every night." }, { "id": "C", "text": "Working in extreme cold." }, { "id": "D", "text": "Getting used to city life again." }], "answer": "D" },
+          { "id": "6", "prompt": "What does the end of the article suggest?", "options": [{ "id": "A", "text": "Timur is unlikely to give up his job soon." }, { "id": "B", "text": "Timur's wife wants him to change his job." }, { "id": "C", "text": "Timur's colleagues are about to retire." }, { "id": "D", "text": "Timur has already found a new job in the city." }], "answer": "A" }
+        ]
+      },
+      {
+        "id": "r3",
+        "type": "headings",
+        "level": "B2",
+        "title": "Part 3. Choose the best heading for each paragraph. There are two headings you do not need.",
+        "headings": [
+          { "id": "i", "text": "Big body, short night" },
+          { "id": "ii", "text": "Why nobody can do without it" },
+          { "id": "iii", "text": "Rest on the wing" },
+          { "id": "iv", "text": "Safety in numbers" },
+          { "id": "v", "text": "Waking up for the spring" },
+          { "id": "vi", "text": "One side at a time" },
+          { "id": "vii", "text": "Standing up, but not for everything" },
+          { "id": "viii", "text": "Most of the day in bed" }
+        ],
+        "paragraphs": [
+          { "id": "1", "text": "A dolphin has to come up for air, so it cannot afford to lose consciousness altogether. Its solution is to let half of the brain sleep while the other half keeps it swimming and breathing. After a while the two halves change places. The eye connected to the resting half is usually closed, while the other goes on watching.", "answer": "vi" },
+          { "id": "2", "text": "Frigatebirds can stay over the ocean for weeks, although they are unable to rest on the water. Scientists who attached small recording devices to their heads found that the birds did sleep up there, mostly while rising on warm air, in very short periods that added up to about forty minutes a day. Back on land they slept for around twelve hours.", "answer": "iii" },
+          { "id": "3", "text": "One might expect a large animal to need a great deal of sleep. When two wild elephants in Botswana were followed for about a month, they turned out to sleep for some two hours out of twenty-four, and on several nights not at all. A probable reason is that an animal of that size has to spend nearly all its time eating.", "answer": "i" },
+          { "id": "4", "text": "A horse can lock the joints in its legs and doze on its feet, which is useful if a wolf appears. For the deepest kind of sleep, however, the muscles relax completely, and the animal has to lie down. It will do so only for short periods, and only where it feels secure.", "answer": "vii" },
+          { "id": "5", "text": "When ducks sleep in a row, the birds at the two ends behave differently from those in the middle. They are more likely to keep one eye open, and it is generally the eye that faces outwards. The ducks in the centre, with neighbours to the left and right, can close both and leave the watching to others.", "answer": "iv" },
+          { "id": "6", "text": "The little brown bat of North America spends around twenty hours out of every twenty-four asleep. The insects it eats fly for only a few hours after sunset, so being awake at other times would simply waste energy and attract enemies. Sleep, in this case, may be less a need than a way of waiting for dinner.", "answer": "viii" }
+        ]
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Read the text and choose the correct answer.",
+        "text": "Before choosing a hotel, a dentist or a pair of headphones, most of us now glance at the average rating given by strangers. It feels like evidence. In a sense it is, but it is worth asking what it is evidence of.\n\nConsider first who bothers to write. A meal that was perfectly acceptable rarely inspires anyone to open an app, whereas a magnificent one might, and a cold one certainly will. This helps to explain a pattern that researchers have found again and again on shopping sites: a great many top marks, a smaller cluster of very low ones and remarkably little in between. The average of such figures may describe an experience that hardly anybody actually had.\n\nThen there is the question of whether the reviewers are independent of one another. In 2013 a group of researchers published the results of an experiment carried out on a news website whose users could vote comments up or down. They gave some comments, chosen at random, a single positive vote as soon as they appeared. That one artificial vote was enough to raise the final score of those comments by about a quarter on average. An early negative vote, interestingly, had no such lasting effect, because other users tended to step in and correct it. We are, it seems, readier to join in applause than to join in blame.\n\nNone of this makes ratings worthless. Where thousands of people have judged something simple, such as whether a charger works, their verdict is hard to argue with. The trouble starts when small numbers are applied to matters of taste. A difference between 4.6 and 4.4, based on thirty opinions, tells us next to nothing, yet it is quite enough to send us to one café rather than another.\n\nA more useful habit is to ignore the average and read three reviews from the middle. People who award three stars out of five have usually noticed both what was good and what was not, and they are seldom trying to punish or flatter anybody. They are also, for that very reason, the reviewers we are least likely to remember.",
+        "questions": [
+          { "id": "1", "prompt": "According to the writer, why are there so few middling reviews?", "options": [{ "id": "A", "text": "Websites tend to remove them from the page." }, { "id": "B", "text": "Most products are either very good or very bad." }, { "id": "C", "text": "People seldom write about ordinary experiences." }, { "id": "D", "text": "Shoppers refuse to read reviews of that kind." }], "answer": "C" },
+          { "id": "2", "prompt": "What does the writer say about the average rating of a product?", "options": [{ "id": "A", "text": "It is often calculated in the wrong way." }, { "id": "B", "text": "It may not match what most buyers experienced." }, { "id": "C", "text": "It is usually lower than the product deserves." }, { "id": "D", "text": "It gets less reliable as more people vote." }], "answer": "B" },
+          { "id": "3", "prompt": "What did the 2013 experiment show?", "options": [{ "id": "A", "text": "Many users vote without reading the comments." }, { "id": "B", "text": "Good comments receive votes sooner than bad ones." }, { "id": "C", "text": "Negative votes have the most lasting influence." }, { "id": "D", "text": "Early approval makes later voters more generous." }], "answer": "D" },
+          { "id": "4", "prompt": "How did users tend to react to an unfair negative vote?", "options": [{ "id": "A", "text": "They tried to balance it." }, { "id": "B", "text": "They followed its example." }, { "id": "C", "text": "They complained to the website." }, { "id": "D", "text": "They stopped voting altogether." }], "answer": "A" },
+          { "id": "5", "prompt": "When does the writer consider ratings most trustworthy?", "options": [{ "id": "A", "text": "When the reviewers have expert knowledge." }, { "id": "B", "text": "When two products have very similar scores." }, { "id": "C", "text": "When many people have judged a simple matter." }, { "id": "D", "text": "When the opinions concern personal taste." }], "answer": "C" },
+          { "id": "6", "prompt": "Why does the writer recommend reviews from the middle?", "options": [{ "id": "A", "text": "They are easier to remember than the others." }, { "id": "B", "text": "They are more likely to be balanced." }, { "id": "C", "text": "They are longer and contain more details." }, { "id": "D", "text": "They are written by experienced customers." }], "answer": "B" }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "type": "dialogues",
+        "level": "B1",
+        "title": "Part 1. Listen to six short conversations. Choose the correct answer for each.",
+        "items": [
+          { "id": "1", "script": "Woman: Have you got this shirt in blue?\nMan: Only the white and the green are left in your size, I'm afraid. The blue ones are coming on Thursday.\nWoman: I need it for Wednesday. The white will do.", "prompt": "Why doesn't the woman buy a blue shirt?", "options": [{ "id": "A", "text": "It would arrive too late." }, { "id": "B", "text": "It costs more than the white one." }, { "id": "C", "text": "It does not suit her." }], "answer": "A" },
+          { "id": "2", "script": "Man: I've read your report. It's clear, and the tables are excellent.\nWoman: But?\nMan: But the director has only five minutes. Could you put the main result on the first page, instead of the last?", "prompt": "What does the man want the woman to do?", "options": [{ "id": "A", "text": "Add more tables to the report." }, { "id": "B", "text": "Explain the results more clearly." }, { "id": "C", "text": "Change the order of the report." }], "answer": "C" },
+          { "id": "3", "script": "Woman: Did you get the job at the hotel?\nMan: They offered it to me, but the last bus home goes at ten and the shift ends at midnight.\nWoman: So you said no?\nMan: I asked if they had anything in the mornings. They'll let me know.", "prompt": "What is the man's situation now?", "options": [{ "id": "A", "text": "He has refused the job." }, { "id": "B", "text": "He is waiting for an answer." }, { "id": "C", "text": "He is starting work there soon." }], "answer": "B" },
+          { "id": "4", "script": "Man: That's the third time you've looked at your phone.\nWoman: Sorry. My sister's plane should have landed an hour ago, and she always sends a message.\nMan: Flights are late all the time.\nWoman: I know, I know.", "prompt": "How does the woman feel?", "options": [{ "id": "A", "text": "She is bored." }, { "id": "B", "text": "She is worried." }, { "id": "C", "text": "She is angry." }], "answer": "B" },
+          { "id": "5", "script": "Woman: I thought you'd given up coffee.\nMan: I had, for a month. I slept better, but I got a headache every single day.\nWoman: So now?\nMan: One cup at breakfast, nothing after that.", "prompt": "What has the man decided to do?", "options": [{ "id": "A", "text": "Stop drinking coffee completely." }, { "id": "B", "text": "Drink coffee only when he has a headache." }, { "id": "C", "text": "Limit how much coffee he drinks." }], "answer": "C" },
+          { "id": "6", "script": "Man: Is this seat taken?\nWoman: My friend's just gone to buy water, but that one by the door is free.\nMan: There's a cold wind there.\nWoman: Then take mine. We're getting off at the next stop anyway.", "prompt": "Where will the man probably sit?", "options": [{ "id": "A", "text": "In the woman's seat." }, { "id": "B", "text": "In her friend's seat." }, { "id": "C", "text": "In the seat by the door." }], "answer": "A" }
+        ]
+      },
+      {
+        "id": "l2",
+        "type": "notes",
+        "level": "B1",
+        "title": "Part 2. Listen to a talk for new hotel staff. Complete the notes with ONE word or a number.",
+        "script": "Good morning, and welcome to your first day at the Lakeside Hotel. I'm Sara, and I look after new staff. Before we walk round, here are some things to write down. You'll each get a badge with your first name on it. Please wear it all the time, even in the garden. Staff come in through the back door, next to the laundry, not through the main entrance. Your meals are free, and the staff canteen is in the basement. Lunch is from half past eleven, so that everybody has finished before our guests get hungry. During the first week you won't work alone. You'll follow an experienced colleague and do what he or she does. If a guest asks you something and you don't know the answer, never guess. Say, let me find out, and then really do it. The commonest question, by the way, isn't about breakfast or the wifi. It's about parking. We have only fifteen spaces, and they're free, but they can't be booked. Now, money. Wages are paid on the last Friday of the month. Tips go into one box at reception and are shared equally, because the people in the kitchen never meet the guests who say thank you. If you're ill, ring me before seven. Please don't send a message, because I don't read them while I'm driving. Right, let's start with the kitchen.",
+        "notes": [
+          { "id": "1", "before": "Wear your", "after": "all the time", "answers": ["badge"] },
+          { "id": "2", "before": "Staff door: next to the", "after": "", "answers": ["laundry"] },
+          { "id": "3", "before": "Staff canteen: in the", "after": "", "answers": ["basement"] },
+          { "id": "4", "before": "Guests ask most often about", "after": "", "answers": ["parking"] },
+          { "id": "5", "before": "All tips are shared", "after": "", "answers": ["equally"] },
+          { "id": "6", "before": "Wages are paid on the last", "after": "of the month", "answers": ["friday"] }
+        ]
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "level": "B2",
+        "title": "Part 3. Listen to a student talking to her tutor about a research project. Choose the correct answer.",
+        "script": "Tutor: So, Kamila, you want to find out why students don't use the university sports hall.\nKamila: Yes. I've written a questionnaire, and I'd like to send it out tonight.\nTutor: Let's have a look first. Question one. Do you agree that the sports hall is too expensive? What do you think most people will say?\nKamila: Yes, I suppose.\nTutor: They'll say yes because you've handed them the answer. How could you ask it more fairly?\nKamila: Maybe, what do you think of the price?\nTutor: Better. Now, who's going to receive this?\nKamila: I was going to leave copies at the entrance to the sports hall. The staff there have already agreed.\nTutor: Think about that for a second.\nKamila: Oh. The people who walk in there are the ones who use it. I'd miss everybody I'm interested in.\nTutor: It happens to professionals as well, don't worry. Where do all students go, whether they like sport or not?\nKamila: The canteen. Or the library, but people hate being disturbed there.\nTutor: Then you have your place. My last point is the length. Thirty-two questions.\nKamila: I thought more questions would give me more information.\nTutor: They'd give you fewer finished questionnaires. And after about ten, people start ticking anything.\nKamila: So I should cut it to ten?\nTutor: Cut what you won't use. Ask yourself what you'd do with each answer. If you don't know, out it goes.\nKamila: That'll hurt. All right, I'll shorten it and try it on a few friends tomorrow, before I print it.\nTutor: Good. Watch their faces while they read. They'll tell you that everything was fine, but if they all frown at question five, you'll know that question five needs work.",
+        "questions": [
+          { "id": "1", "prompt": "What is wrong with Kamila's first question?", "options": [{ "id": "A", "text": "It is difficult to understand." }, { "id": "B", "text": "It pushes people towards one answer." }, { "id": "C", "text": "It asks people about two things at once." }], "answer": "B" },
+          { "id": "2", "prompt": "Why is the entrance to the sports hall a bad place for the questionnaire?", "options": [{ "id": "A", "text": "Those who stay away would not see it." }, { "id": "B", "text": "The staff there would not allow it." }, { "id": "C", "text": "People there would be in a hurry." }], "answer": "A" },
+          { "id": "3", "prompt": "Why is the canteen a better choice?", "options": [{ "id": "A", "text": "The staff there have offered to help." }, { "id": "B", "text": "It is quieter than the library." }, { "id": "C", "text": "All kinds of students go there." }], "answer": "C" },
+          { "id": "4", "prompt": "What does the tutor say about a long questionnaire?", "options": [{ "id": "A", "text": "It provides more useful information." }, { "id": "B", "text": "It looks more professional." }, { "id": "C", "text": "It produces less careful answers." }], "answer": "C" },
+          { "id": "5", "prompt": "How should Kamila decide which questions to keep?", "options": [{ "id": "A", "text": "By asking her friends which ones they enjoy." }, { "id": "B", "text": "By thinking how she would use the answers." }, { "id": "C", "text": "By keeping the first ten on her list." }], "answer": "B" },
+          { "id": "6", "prompt": "Why should Kamila watch her friends' faces?", "options": [{ "id": "A", "text": "She will notice where they have problems." }, { "id": "B", "text": "She will see whether they are being honest." }, { "id": "C", "text": "She will know if they want to stop." }], "answer": "A" }
+        ]
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Listen to part of a lecture. Choose the correct answer.",
+        "script": "The banana you had for breakfast was, in all probability, a copy. I mean that quite literally. The bananas sold in supermarkets around the world are nearly all of one variety, the Cavendish, and because they have no seeds, each new plant is grown from a piece of an older one. Genetically speaking, the plantation is a single individual, repeated thousands of times.\nFor business this is wonderful. Every fruit ripens at the same speed, fits the same box and tastes the way customers expect. But if a disease can kill one of those plants, it can kill all of them, and this is not an imaginary danger, because it has happened already. Until the nineteen fifties the world's favourite export banana was a different variety, which many people say was sweeter. A fungus living in the soil destroyed one plantation after another. The companies first tried moving to clean land, again and again, and the fungus followed them on boots and tools. In the end they gave up and switched to the Cavendish, which that fungus didn't harm.\nYou can probably guess the next part. A new form of the same fungus does attack the Cavendish. It spread through Asia first, and in twenty nineteen it was confirmed in Latin America, where most of the bananas for export are grown. There's no cheap way to get rid of it once it's in the ground.\nI'm not surprised that the problem came back. I'm surprised by how we describe it. We speak of looking for the next banana, as though the answer were another single champion. Farmers in East Africa and India grow dozens of kinds side by side, some for cooking, some for eating fresh, and no one disease is likely to take them all. The fruit is less uniform, and harder to ship. That inconvenience, I'd suggest, is not a weakness of their system. It's the insurance.",
+        "questions": [
+          { "id": "1", "prompt": "Why does the speaker call a supermarket banana 'a copy'?", "options": [{ "id": "A", "text": "Its taste is created artificially." }, { "id": "B", "text": "It imitates an older and better variety." }, { "id": "C", "text": "It comes from a piece of another plant." }], "answer": "C" },
+          { "id": "2", "prompt": "How did the companies first react to the disease?", "options": [{ "id": "A", "text": "They started plantations in new places." }, { "id": "B", "text": "They began to grow another variety." }, { "id": "C", "text": "They cleaned the workers' boots and tools." }], "answer": "A" },
+          { "id": "3", "prompt": "Why did they finally choose the Cavendish?", "options": [{ "id": "A", "text": "Customers preferred its sweeter taste." }, { "id": "B", "text": "It could resist the disease at that time." }, { "id": "C", "text": "It was easier to grow than other kinds." }], "answer": "B" },
+          { "id": "4", "prompt": "What does 'You can probably guess the next part' suggest?", "options": [{ "id": "A", "text": "The same mistake has led to the same trouble." }, { "id": "B", "text": "The speaker has told this story before." }, { "id": "C", "text": "Scientists had warned the companies in advance." }], "answer": "A" },
+          { "id": "5", "prompt": "What does the speaker find surprising?", "options": [{ "id": "A", "text": "That the disease took so long to reach Latin America." }, { "id": "B", "text": "That small farmers grow so many kinds." }, { "id": "C", "text": "That people hope to find one perfect replacement." }], "answer": "C" },
+          { "id": "6", "prompt": "What does the speaker mean by 'the insurance'?", "options": [{ "id": "A", "text": "Money that is paid to unlucky farmers." }, { "id": "B", "text": "The practice of growing many varieties." }, { "id": "C", "text": "A way of keeping the fruit uniform." }], "answer": "B" }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "input": {
+      "from": "Elena Morozova, Manager, Parkview Student Residence",
+      "subject": "Kitchen repairs and new quiet hours",
+      "body": "Dear residents,\n\nFrom Monday 4 November the kitchens on all floors will be closed for five weeks. One temporary kitchen with six cookers will open on the ground floor. We would also like to introduce quiet hours from 10 p.m. to 7 a.m. Please let me know at what times you usually cook, what you think of the quiet hours, and whether you will need any other help during the repairs.\n\nElena Morozova, Residence Manager"
+    },
+    "task11": "Write an email to your friend, who lives on another floor of the same residence. Tell your friend how you feel about the news and what you are going to do. Write about 50 words.",
+    "task12": "Write an email to the residence manager. Say how you feel about the plans, answer her questions and suggest how the temporary kitchen could be shared fairly. Write 120-150 words.",
+    "part2": "You are writing a post for an online discussion forum about careers. The topic is: 'Practical skills are more important than a university diploma.' Say how far you agree, consider the other side and support your ideas with examples. Write 180-200 words."
+  },
+  "speaking": {
+    "part11": [
+      "What do you usually have for breakfast?",
+      "How do you keep in touch with friends who live far away?",
+      "Tell me about a film or a programme you have enjoyed recently."
+    ],
+    "part12": {
+      "scene": "Picture A: an old man behind the counter of a tiny neighbourhood shop, talking to a customer. Picture B: a huge modern shopping centre with escalators and crowds of people.",
+      "questions": [
+        "Describe and compare the two pictures. What do you see?",
+        "Why do some people still prefer small shops?",
+        "How has online shopping changed the way people buy things?"
+      ]
+    },
+    "part2": {
+      "scene": "A picture of a street at night, with bright advertisements covering the walls of every building.",
+      "questions": [
+        "Tell me about something you bought because of an advertisement.",
+        "What are the positive and negative effects of advertising?",
+        "Should there be advertisements for children's products? Why or why not?"
+      ]
+    },
+    "part3": {
+      "statement": "Exams are the best way to find out what students know.",
+      "for": [
+        "Everyone answers the same questions under the same conditions",
+        "They make students revise the whole course",
+        "Results are easy to compare"
+      ],
+      "against": [
+        "Nervous students show less than they know",
+        "People forget facts soon after an exam",
+        "Projects show skills that exams cannot test"
+      ]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "item": {
+    "slug": "c1-when-a-small-change-is-not-small",
+    "title": "When a 'Small Change' Isn't Small",
+    "level": "C1",
+    "prompt_text": "You are a freelance designer. A client who approved your work last week now asks for 'just a few small changes' that would add about four days. Speak to him. Show that you understand why he wants them, explain what they really involve, separate what is included from what isn't, and give him two options with a cost and a date for each.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 130,
+    "target_grammar": "conditionals for negotiation: If we kept…, I could…; provided (that), as long as",
+    "fluency_objective": "Translate effort into things the client can picture before you mention money.",
+    "pronunciation_objective": "When you give the two options, use the same melody for both, so that you don't push him towards one.",
+    "target_vocabulary": [
+      "I can see what you're after",
+      "from where you're sitting",
+      "a knock-on effect",
+      "covered by",
+      "over and above",
+      "provided that",
+      "which would you rather"
+    ],
+    "cues": [
+      {
+        "text": "why the client wants the changes",
+        "keywords": [
+          "what you're after",
+          "i can see",
+          "i understand",
+          "you're right",
+          "makes sense"
+        ]
+      },
+      {
+        "text": "what they really involve",
+        "keywords": [
+          "knock on effect",
+          "what happens",
+          "twenty two pages",
+          "involves",
+          "the whole",
+          "days",
+          "behind the scenes"
+        ]
+      },
+      {
+        "text": "what is and isn't included",
+        "keywords": [
+          "covered by",
+          "included",
+          "includes",
+          "over and above",
+          "our agreement",
+          "extra",
+          "contract"
+        ]
+      },
+      {
+        "text": "two options with cost and date",
+        "keywords": [
+          "two ways",
+          "two options",
+          "either",
+          "or we could",
+          "option",
+          "alternatively"
+        ]
+      },
+      {
+        "text": "the client's choice",
+        "keywords": [
+          "which would you",
+          "up to you",
+          "let me know",
+          "what would you prefer",
+          "rather do"
+        ]
+      }
+    ],
+    "model_opening": "Thanks for sending those through, Bobur.",
+    "model_answer": "Thanks for sending those through, Bobur. I can see what you're after, and I think you're right about the photographs. The shop does look warmer in the evening light. I wanted to call instead of writing, because from where you're sitting these must look like three tiny things, and I'd like to show you what happens on my side. Take the logo. You've asked for it to be 'a bit wider'. That sounds like a minute's work, and on the first page it is. But it has a knock-on effect. The menu under it moves, so the opening hours don't fit on a phone any more, and there are twenty-two pages with the same header. The new photographs all have to be cut and colour-matched. And the third one, letting people order in Russian as well, isn't a change to the design at all. It's a second version of the whole site. Now, our agreement includes one round of corrections, and I've kept that open for you. So the logo is covered by what you've already paid. I'll do it, and I won't say another word about it. The photographs and the Russian pages are over and above what we agreed, and together I'd put them at about four days. You've got two ways to go. We could keep the opening on the first of the month, with the new logo and the old pictures, and add the rest in a second stage for four hundred dollars. Or we could do everything at once, for three hundred and fifty, because it's more efficient for me, but then we'd open on the tenth, provided that I have the Russian text from you by Monday. I haven't got a favourite. If you've already printed the invitations, that probably decides it. Which would you rather do?",
+    "sort_order": 450
+  },
+  "children": []
+}

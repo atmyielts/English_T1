@@ -1,0 +1,69 @@
+{
+  "item": {
+    "slug": "a1-a-room-for-two-nights",
+    "title": "A Room for Two Nights",
+    "level": "A1",
+    "prompt_text": "You and your sister are going to Khiva for two nights, 5 and 6 May. You want a room with two beds in a small hotel. Write an email to the hotel. Say when you are coming and how many people there are, say what room you want, and ask two questions, for example about the price, breakfast or Wi-Fi.",
+    "genre": "booking email",
+    "audience": "The reception of a small hotel in Khiva",
+    "target_grammar": "I would like…; is there…?; how much…?",
+    "target_structure": "Hello + dates and people + the room + two questions + thank you and name",
+    "target_vocabulary": [
+      "room",
+      "two nights",
+      "beds",
+      "price",
+      "breakfast",
+      "would like",
+      "please"
+    ],
+    "expected_length_min": 30,
+    "expected_length_max": 55,
+    "checklist": [
+      {
+        "point": "Give the dates or the number of nights",
+        "keywords": [
+          "5 and 6 may",
+          "5 may",
+          "two nights",
+          "2 nights",
+          "may 5"
+        ]
+      },
+      {
+        "point": "Say who is coming",
+        "keywords": [
+          "my sister",
+          "two people",
+          "2 people",
+          "sister and i"
+        ]
+      },
+      {
+        "point": "Say what room you want",
+        "keywords": [
+          "two beds",
+          "2 beds",
+          "twin"
+        ]
+      },
+      {
+        "point": "Ask two questions",
+        "keywords": [
+          "how much",
+          "is there",
+          "is breakfast",
+          "do you have",
+          "what time",
+          "can we",
+          "?"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 397
+  },
+  "children": []
+}

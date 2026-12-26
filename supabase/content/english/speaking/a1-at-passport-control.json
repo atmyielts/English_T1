@@ -1,0 +1,74 @@
+{
+  "item": {
+    "slug": "a1-at-passport-control",
+    "title": "Answer Questions at Passport Control",
+    "level": "A1",
+    "prompt_text": "You are at an airport in another country. The officer asks: 'Why are you here? How long are you staying? Where are you staying?' Answer the three questions, give your passport, and say thank you.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 45,
+    "target_grammar": "I'm here to…; for + days or weeks; present continuous for now: I'm staying",
+    "fluency_objective": "Give a full short answer to each question, not only one word.",
+    "pronunciation_objective": "Make 'thirteen' and 'thirty' sound different: thirTEEN is strong at the end, THIRty is strong at the start.",
+    "target_vocabulary": [
+      "here is my passport",
+      "I'm here to",
+      "visit my aunt",
+      "I'm staying",
+      "for thirteen days",
+      "her address",
+      "my return ticket"
+    ],
+    "cues": [
+      {
+        "text": "your passport",
+        "keywords": [
+          "passport"
+        ]
+      },
+      {
+        "text": "why you are here",
+        "keywords": [
+          "here to",
+          "visit",
+          "study",
+          "holiday",
+          "work",
+          "on business"
+        ]
+      },
+      {
+        "text": "how long you are staying",
+        "keywords": [
+          "days",
+          "week",
+          "month",
+          "until"
+        ]
+      },
+      {
+        "text": "where you are staying",
+        "keywords": [
+          "hotel",
+          "her house",
+          "his house",
+          "address",
+          "hostel",
+          "with my",
+          "at my"
+        ]
+      },
+      {
+        "text": "thank you",
+        "keywords": [
+          "thank you",
+          "thanks"
+        ]
+      }
+    ],
+    "model_opening": "Good evening. Yes, here is my passport.",
+    "model_answer": "Good evening. Yes, here is my passport. I'm here to visit my aunt. She lives in this city, and she has a new baby. I'm staying for thirteen days. Sorry, thirteen, not thirty! I go home on the second of June. I'm staying at her house. It's not a hotel. This is her address and her phone number. And here is my return ticket. My aunt is outside now. She has a blue car. Thank you very much. Goodbye!",
+    "sort_order": 409
+  },
+  "children": []
+}

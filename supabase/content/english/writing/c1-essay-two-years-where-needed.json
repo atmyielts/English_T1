@@ -1,0 +1,89 @@
+{
+  "item": {
+    "slug": "c1-essay-two-years-where-needed",
+    "title": "Essay: Two Years Where You Are Needed",
+    "level": "C1",
+    "prompt_text": "Write an essay for your writing tutor on this topic:\n\nIn some countries, graduates whose degrees were paid for by the state must then work for two years wherever they are needed, often in small towns or villages. To what extent do you agree that this is a fair arrangement?\n\nTake a clear position, support it with reasons and examples, and deal with the strongest objection to your view.",
+    "genre": "essay",
+    "audience": "Your writing tutor",
+    "target_grammar": "Concessive clauses; conditionals with provided that and unless; nominalisation",
+    "target_structure": "Position → principal argument → objection taken seriously → conditions → conclusion",
+    "target_vocabulary": [
+      "graduate",
+      "placement",
+      "reciprocity",
+      "shortage",
+      "vacancy",
+      "incentive",
+      "objection",
+      "provided that",
+      "resentment",
+      "rural"
+    ],
+    "expected_length_min": 260,
+    "expected_length_max": 310,
+    "checklist": [
+      {
+        "point": "State how far you agree",
+        "keywords": [
+          "i agree",
+          "i largely agree",
+          "to a large extent",
+          "in my view",
+          "i would argue",
+          "i disagree",
+          "i believe"
+        ]
+      },
+      {
+        "point": "Give your main argument with support",
+        "keywords": [
+          "taxpayer",
+          "in return",
+          "shortage",
+          "benefit",
+          "reason",
+          "because"
+        ]
+      },
+      {
+        "point": "Take the strongest objection seriously",
+        "keywords": [
+          "objection",
+          "critics",
+          "opponents",
+          "it is true",
+          "admittedly",
+          "it could be argued",
+          "the counter-argument"
+        ]
+      },
+      {
+        "point": "Answer the objection or set conditions",
+        "keywords": [
+          "provided",
+          "unless",
+          "only if",
+          "on condition",
+          "however",
+          "if the"
+        ]
+      },
+      {
+        "point": "Conclude in a way that follows from the argument",
+        "keywords": [
+          "in conclusion",
+          "ultimately",
+          "to sum up",
+          "in short",
+          "for these reasons"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 399
+  },
+  "children": []
+}

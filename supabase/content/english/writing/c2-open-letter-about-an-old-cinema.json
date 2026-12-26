@@ -1,0 +1,104 @@
+{
+  "item": {
+    "slug": "c2-open-letter-about-an-old-cinema",
+    "title": "Open Letter: The Old Cinema",
+    "level": "C2",
+    "prompt_text": "The Yulduz cinema in your town has been closed for nine years. The roof leaks, and repairing the whole building would be very expensive. A developer, Mr Sattorov, has bought it. He plans to pull it down and build nine floors of flats with shops on the ground floor, and he has offered to put up a plaque in memory of the cinema. The town does need homes. You think the front of the building and its entrance hall could be kept, with the flats built behind them. Write an open letter to Mr Sattorov for the local newspaper. Persuade him, and the residents reading over his shoulder, without nostalgia doing all the work and without treating him as an enemy.",
+    "genre": "open letter",
+    "audience": "The developer who owns the building, and the residents who will read the letter in the local newspaper",
+    "target_grammar": "Persuasive concession; conditionals; controlled rhetorical repetition",
+    "target_structure": "Common ground → what is being lost, exactly → the proposal → cost and interest → request",
+    "target_vocabulary": [
+      "plaque",
+      "auditorium",
+      "entrance hall",
+      "facade",
+      "demolish",
+      "heritage",
+      "figures",
+      "compromise",
+      "architect",
+      "concede"
+    ],
+    "expected_length_min": 260,
+    "expected_length_max": 330,
+    "checklist": [
+      {
+        "point": "Establish common ground with the developer",
+        "keywords": [
+          "you are right",
+          "the town needs",
+          "we need homes",
+          "need homes",
+          "i agree",
+          "concede",
+          "can do without your",
+          "not writing to accuse",
+          "not against"
+        ]
+      },
+      {
+        "point": "Admit the building's real condition",
+        "keywords": [
+          "roof",
+          "leak",
+          "nine years",
+          "expensive",
+          "closed",
+          "empty"
+        ]
+      },
+      {
+        "point": "Say exactly what would be lost",
+        "keywords": [
+          "entrance",
+          "hall",
+          "foyer",
+          "staircase",
+          "front",
+          "meet",
+          "plaque"
+        ]
+      },
+      {
+        "point": "Make the alternative proposal clear",
+        "keywords": [
+          "behind",
+          "keep the",
+          "kept",
+          "flats"
+        ]
+      },
+      {
+        "point": "Appeal to his interests as well as his conscience",
+        "keywords": [
+          "value",
+          "sell",
+          "buyers",
+          "shops",
+          "customers",
+          "profit",
+          "tenants",
+          "address"
+        ]
+      },
+      {
+        "point": "End with a specific request",
+        "keywords": [
+          "ask you",
+          "invite",
+          "meet",
+          "before you",
+          "one month",
+          "show us",
+          "publish"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 412
+  },
+  "children": []
+}

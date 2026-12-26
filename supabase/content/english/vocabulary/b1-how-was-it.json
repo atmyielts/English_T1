@@ -1,0 +1,332 @@
+{
+  "item": {
+    "title": "How was it?",
+    "description": "Go beyond \"good\" and \"bad\" when you talk about films, trips and exams.",
+    "slug": "b1-how-was-it",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 570,
+    "topic": "describing experiences"
+  },
+  "children": [
+    {
+      "word": "amazing",
+      "part_of_speech": "adjective",
+      "definition": "Extremely good and surprising.",
+      "example": "The view from the top was amazing. I couldn't stop taking photos!",
+      "translation_ru": "потрясающий",
+      "translation_uz": "hayratlanarli, zoʻr",
+      "collocations": [
+        "an amazing view",
+        "an amazing story",
+        "look amazing"
+      ],
+      "word_family": [
+        {
+          "word": "amaze",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "amazed",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "amazingly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "awful",
+      "part_of_speech": "adjective",
+      "definition": "Extremely bad or unpleasant.",
+      "example": "The smell from the bins was so awful that we closed the windows.",
+      "translation_ru": "отвратительный",
+      "translation_uz": "rasvo, jirkanch",
+      "collocations": [
+        "an awful smell",
+        "an awful day",
+        "taste awful"
+      ],
+      "word_family": [
+        {
+          "word": "awfully",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "frightening",
+      "part_of_speech": "adjective",
+      "definition": "Making you feel afraid.",
+      "example": "Walking home alone in the dark was a frightening experience.",
+      "translation_ru": "пугающий, страшный",
+      "translation_uz": "qoʻrqinchli, vahimali",
+      "collocations": [
+        "a frightening film",
+        "a frightening experience",
+        "really frightening"
+      ],
+      "word_family": [
+        {
+          "word": "frighten",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "frightened",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "confusing",
+      "part_of_speech": "adjective",
+      "definition": "Hard to understand because the parts are not clear.",
+      "example": "The map was so confusing that we walked in circles for an hour.",
+      "translation_ru": "запутанный, непонятный",
+      "translation_uz": "chalkash, tushunarsiz",
+      "collocations": [
+        "a confusing question",
+        "confusing instructions",
+        "a bit confusing"
+      ],
+      "word_family": [
+        {
+          "word": "confuse",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "confused",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "confusion",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "disappointing",
+      "part_of_speech": "adjective",
+      "definition": "Not as good as you hoped.",
+      "example": "The trailer was great, but the film itself was disappointing.",
+      "translation_ru": "разочаровывающий",
+      "translation_uz": "hafsalani pir qiladigan",
+      "collocations": [
+        "a disappointing result",
+        "a disappointing film",
+        "really disappointing"
+      ],
+      "word_family": [
+        {
+          "word": "disappoint",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "disappointed",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "disappointment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "embarrassing",
+      "part_of_speech": "adjective",
+      "definition": "Making you feel shy or silly in front of other people.",
+      "example": "I called my teacher \"Mum\" in front of the class. It was so embarrassing!",
+      "translation_ru": "неловкий, конфузный",
+      "translation_uz": "xijolatli, uyatli",
+      "collocations": [
+        "an embarrassing mistake",
+        "an embarrassing question",
+        "so embarrassing"
+      ],
+      "word_family": [
+        {
+          "word": "embarrass",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "embarrassed",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "embarrassment",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "unforgettable",
+      "part_of_speech": "adjective",
+      "definition": "So special that you will always remember it.",
+      "example": "Our first trip in a hot-air balloon was unforgettable. I still dream about it.",
+      "translation_ru": "незабываемый",
+      "translation_uz": "unutilmas",
+      "collocations": [
+        "an unforgettable day",
+        "an unforgettable trip",
+        "an unforgettable experience"
+      ],
+      "word_family": [
+        {
+          "word": "forget",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "forgettable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "ordinary",
+      "part_of_speech": "adjective",
+      "definition": "Normal; not special in any way.",
+      "example": "It was just an ordinary Monday, with nothing new or special.",
+      "translation_ru": "обычный",
+      "translation_uz": "oddiy, odatdagi",
+      "collocations": [
+        "an ordinary day",
+        "ordinary people",
+        "out of the ordinary"
+      ],
+      "word_family": [
+        {
+          "word": "ordinarily",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "extraordinary",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "peaceful",
+      "part_of_speech": "adjective",
+      "definition": "Quiet and relaxing, with no trouble or noise.",
+      "example": "The village was so peaceful that we could hear only the birds.",
+      "translation_ru": "тихий, умиротворённый",
+      "translation_uz": "tinch, osoyishta",
+      "collocations": [
+        "a peaceful place",
+        "a peaceful evening",
+        "calm and peaceful"
+      ],
+      "word_family": [
+        {
+          "word": "peace",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "peacefully",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "annoying",
+      "part_of_speech": "adjective",
+      "definition": "Making you a little angry.",
+      "example": "My neighbour's dog has an annoying habit of barking at five in the morning.",
+      "translation_ru": "раздражающий",
+      "translation_uz": "gʻashga tegadigan",
+      "collocations": [
+        "an annoying habit",
+        "an annoying sound",
+        "really annoying"
+      ],
+      "word_family": [
+        {
+          "word": "annoy",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "annoyed",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "annoyance",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "exhausting",
+      "part_of_speech": "adjective",
+      "definition": "Making you extremely tired.",
+      "example": "The climb was exhausting. We slept for eleven hours after it.",
+      "translation_ru": "изнурительный",
+      "translation_uz": "holdan toydiradigan",
+      "collocations": [
+        "an exhausting day",
+        "an exhausting journey",
+        "exhausting work"
+      ],
+      "word_family": [
+        {
+          "word": "exhausted",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "exhaustion",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "unexpected",
+      "part_of_speech": "adjective",
+      "definition": "Surprising because nobody thought it would happen.",
+      "example": "We had an unexpected visitor last night: my uncle from Canada!",
+      "translation_ru": "неожиданный",
+      "translation_uz": "kutilmagan",
+      "collocations": [
+        "an unexpected guest",
+        "an unexpected result",
+        "completely unexpected"
+      ],
+      "word_family": [
+        {
+          "word": "expect",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "unexpectedly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "fascinating",
+      "part_of_speech": "adjective",
+      "definition": "So interesting that you want to learn everything about it.",
+      "example": "I found the programme about octopuses fascinating. Did you know they have three hearts?",
+      "translation_ru": "увлекательный",
+      "translation_uz": "juda qiziqarli, maftunkor",
+      "collocations": [
+        "a fascinating book",
+        "a fascinating story",
+        "absolutely fascinating"
+      ],
+      "word_family": [
+        {
+          "word": "fascinate",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "fascinated",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "fascination",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

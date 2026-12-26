@@ -1,0 +1,341 @@
+{
+  "item": {
+    "title": "Abstract Nouns for Essays",
+    "description": "Name ideas, qualities and feelings that you cannot touch but need in almost every essay.",
+    "slug": "b2-abstract-nouns-for-essays",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 580,
+    "topic": "abstract nouns"
+  },
+  "children": [
+    {
+      "word": "enthusiasm",
+      "part_of_speech": "noun",
+      "definition": "A strong feeling of interest and excitement about something.",
+      "example": "The new teacher's enthusiasm for chemistry spread to the whole class.",
+      "translation_ru": "энтузиазм, увлечённость",
+      "translation_uz": "ishtiyoq, zavq-shavq",
+      "collocations": [
+        "great enthusiasm",
+        "show enthusiasm for",
+        "lose enthusiasm"
+      ],
+      "word_family": [
+        {
+          "word": "enthusiastic",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "enthusiastically",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "enthusiast",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "effort",
+      "part_of_speech": "noun",
+      "definition": "The physical or mental energy that you need to do something.",
+      "example": "Learning ten words a day takes little effort once it becomes a habit.",
+      "translation_ru": "усилие, старание",
+      "translation_uz": "harakat, urinish",
+      "collocations": [
+        "make an effort",
+        "put effort into",
+        "be worth the effort"
+      ],
+      "word_family": [
+        {
+          "word": "effortless",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "effortlessly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "gratitude",
+      "part_of_speech": "noun",
+      "definition": "The feeling of being thankful for something kind that somebody has done.",
+      "example": "She baked a cake for the neighbours to show her gratitude for their help.",
+      "translation_ru": "благодарность, признательность",
+      "translation_uz": "minnatdorlik",
+      "collocations": [
+        "express your gratitude",
+        "show gratitude",
+        "a deep sense of gratitude"
+      ],
+      "word_family": [
+        {
+          "word": "grateful",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "ungrateful",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "ingratitude",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "independence",
+      "part_of_speech": "noun",
+      "definition": "The freedom to live your life without needing other people's help or money.",
+      "example": "Moving into her own flat gave Zarina a feeling of independence.",
+      "translation_ru": "самостоятельность, независимость",
+      "translation_uz": "mustaqillik",
+      "collocations": [
+        "financial independence",
+        "gain independence",
+        "a sense of independence"
+      ],
+      "word_family": [
+        {
+          "word": "independent",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "independently",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "ignorance",
+      "part_of_speech": "noun",
+      "definition": "A lack of knowledge or information about something.",
+      "example": "He was rude out of ignorance: nobody had told him about the custom.",
+      "translation_ru": "незнание, невежество",
+      "translation_uz": "bilmaslik, bexabarlik",
+      "collocations": [
+        "complete ignorance",
+        "out of ignorance",
+        "ignorance of the law"
+      ],
+      "word_family": [
+        {
+          "word": "ignorant",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "ignore",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "curiosity",
+      "part_of_speech": "noun",
+      "definition": "A strong wish to know or learn about something.",
+      "example": "Out of curiosity, I opened the old suitcase in the attic.",
+      "translation_ru": "любопытство, любознательность",
+      "translation_uz": "qiziquvchanlik",
+      "collocations": [
+        "out of curiosity",
+        "natural curiosity",
+        "satisfy your curiosity"
+      ],
+      "word_family": [
+        {
+          "word": "curious",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "curiously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "courage",
+      "part_of_speech": "noun",
+      "definition": "The ability to do something dangerous or difficult although you are afraid.",
+      "example": "It takes courage to say \"I was wrong\" in front of a whole class.",
+      "translation_ru": "смелость, мужество",
+      "translation_uz": "jasorat, dadillik",
+      "collocations": [
+        "it takes courage",
+        "have the courage to",
+        "show courage"
+      ],
+      "word_family": [
+        {
+          "word": "courageous",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "encourage",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "encouragement",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "wisdom",
+      "part_of_speech": "noun",
+      "definition": "Good judgement that comes from experience and knowledge.",
+      "example": "My grandfather left school at thirteen, but the whole street came to him for his wisdom.",
+      "translation_ru": "мудрость",
+      "translation_uz": "donolik, donishmandlik",
+      "collocations": [
+        "words of wisdom",
+        "great wisdom",
+        "wisdom and experience"
+      ],
+      "word_family": [
+        {
+          "word": "wise",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "wisely",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "justice",
+      "part_of_speech": "noun",
+      "definition": "Fair treatment of people, especially by the law.",
+      "example": "The family spent years fighting for justice after the accident.",
+      "translation_ru": "справедливость, правосудие",
+      "translation_uz": "adolat",
+      "collocations": [
+        "fight for justice",
+        "social justice",
+        "a sense of justice"
+      ],
+      "word_family": [
+        {
+          "word": "just",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "injustice",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "justify",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "reputation",
+      "part_of_speech": "noun",
+      "definition": "The opinion that people have about somebody or something because of the past.",
+      "example": "The clinic has a good reputation, so you may have to wait for a place.",
+      "translation_ru": "репутация",
+      "translation_uz": "obroʻ, nom",
+      "collocations": [
+        "a good reputation",
+        "damage a reputation",
+        "have a reputation for"
+      ],
+      "word_family": [
+        {
+          "word": "reputable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "disreputable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "coincidence",
+      "part_of_speech": "noun",
+      "definition": "A surprising situation in which two things happen together by chance.",
+      "example": "What a coincidence! We were born in the same hospital on the same day.",
+      "translation_ru": "совпадение",
+      "translation_uz": "tasodif, tasodifiy moslik",
+      "collocations": [
+        "pure coincidence",
+        "by coincidence",
+        "a strange coincidence"
+      ],
+      "word_family": [
+        {
+          "word": "coincide",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "coincidental",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "satisfaction",
+      "part_of_speech": "noun",
+      "definition": "The pleasure you feel when you have done or got what you wanted.",
+      "example": "He looked at the finished wall with quiet satisfaction.",
+      "translation_ru": "удовлетворение",
+      "translation_uz": "mamnuniyat, qoniqish",
+      "collocations": [
+        "job satisfaction",
+        "a feeling of satisfaction",
+        "customer satisfaction"
+      ],
+      "word_family": [
+        {
+          "word": "satisfy",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "satisfied",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "satisfactory",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "obstacle",
+      "part_of_speech": "noun",
+      "definition": "Something that makes it difficult for you to go forward or succeed.",
+      "example": "For many talented students, money is the biggest obstacle to studying abroad.",
+      "translation_ru": "препятствие",
+      "translation_uz": "toʻsiq, gʻov",
+      "collocations": [
+        "overcome an obstacle",
+        "a major obstacle",
+        "an obstacle to progress"
+      ]
+    },
+    {
+      "word": "self-discipline",
+      "part_of_speech": "noun",
+      "definition": "The ability to make yourself do what you should, even when you do not feel like it.",
+      "example": "Studying at home needs self-discipline, because nobody checks what you have done.",
+      "translation_ru": "самодисциплина",
+      "translation_uz": "oʻzini intizomda tuta bilish",
+      "collocations": [
+        "lack self-discipline",
+        "require self-discipline",
+        "develop self-discipline"
+      ],
+      "word_family": [
+        {
+          "word": "self-disciplined",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

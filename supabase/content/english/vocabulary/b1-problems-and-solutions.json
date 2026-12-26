@@ -1,0 +1,213 @@
+{
+  "item": {
+    "title": "Problems and solutions",
+    "description": "Explain what went wrong, what you are doing about it and how to stop it happening again.",
+    "slug": "b1-problems-and-solutions",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 450,
+    "topic": "problems and solutions"
+  },
+  "children": [
+    {
+      "word": "solution",
+      "part_of_speech": "noun",
+      "definition": "A way to end a difficult situation.",
+      "example": "We share one car, and the best solution is to use it on different days.",
+      "translation_ru": "решение (проблемы)",
+      "translation_uz": "yechim",
+      "collocations": [
+        "find a solution",
+        "a simple solution",
+        "a solution to a problem"
+      ],
+      "word_family": [
+        {
+          "word": "solve",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "deal with",
+      "part_of_speech": "phrasal verb",
+      "definition": "To take action when there is work or trouble that needs your attention.",
+      "example": "I have twenty emails to deal with before lunch.",
+      "translation_ru": "заниматься (чем-то), разбираться с",
+      "translation_uz": "shugʻullanmoq, hal qilmoq",
+      "collocations": [
+        "deal with a problem",
+        "deal with customers",
+        "deal with it later"
+      ]
+    },
+    {
+      "word": "find out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To get information that you did not have before.",
+      "example": "Can you call the station and find out when the next train leaves?",
+      "translation_ru": "выяснить, узнать",
+      "translation_uz": "bilib olmoq, aniqlamoq",
+      "collocations": [
+        "find out the truth",
+        "find out why",
+        "find out more"
+      ]
+    },
+    {
+      "word": "cause",
+      "part_of_speech": "verb",
+      "definition": "To make something happen, usually something bad.",
+      "example": "Ice on the road can cause serious accidents.",
+      "translation_ru": "вызывать, быть причиной",
+      "translation_uz": "sabab boʻlmoq, keltirib chiqarmoq",
+      "collocations": [
+        "cause an accident",
+        "cause trouble",
+        "cause damage"
+      ],
+      "word_family": [
+        {
+          "word": "cause",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "avoid",
+      "part_of_speech": "verb",
+      "definition": "To choose not to do something or to keep away from it.",
+      "example": "I leave home at six to avoid the morning traffic.",
+      "translation_ru": "избегать",
+      "translation_uz": "oʻzini olib qochmoq, chetlab oʻtmoq",
+      "collocations": [
+        "avoid a mistake",
+        "avoid traffic",
+        "avoid talking about it"
+      ],
+      "word_family": [
+        {
+          "word": "avoidable",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "unavoidable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "go wrong",
+      "part_of_speech": "phrase",
+      "definition": "To stop being successful or to start having trouble.",
+      "example": "We planned everything carefully, so what could go wrong?",
+      "translation_ru": "пойти не так",
+      "translation_uz": "yurishmay qolmoq, buzilmoq",
+      "collocations": [
+        "something can go wrong",
+        "if things go wrong",
+        "everything goes wrong"
+      ]
+    },
+    {
+      "word": "get rid of",
+      "part_of_speech": "phrase",
+      "definition": "To throw away, sell or remove something that you don't want.",
+      "example": "We should get rid of this old sofa. Nobody sits on it.",
+      "translation_ru": "избавиться от",
+      "translation_uz": "qutulmoq",
+      "collocations": [
+        "get rid of old clothes",
+        "get rid of a smell",
+        "get rid of a habit"
+      ]
+    },
+    {
+      "word": "come up with",
+      "part_of_speech": "phrasal verb",
+      "definition": "To think of a new idea or plan.",
+      "example": "We need to come up with a name for our football team.",
+      "translation_ru": "придумать",
+      "translation_uz": "oʻylab topmoq",
+      "collocations": [
+        "come up with an idea",
+        "come up with a plan",
+        "come up with a name"
+      ]
+    },
+    {
+      "word": "make sure",
+      "part_of_speech": "phrase",
+      "definition": "To check that something is true or has been done.",
+      "example": "Before you leave, make sure all the windows are closed.",
+      "translation_ru": "убедиться, проверить",
+      "translation_uz": "tekshirib koʻrmoq, ishonch hosil qilmoq",
+      "collocations": [
+        "make sure the door is locked",
+        "make sure that",
+        "just to make sure"
+      ]
+    },
+    {
+      "word": "manage to",
+      "part_of_speech": "phrase",
+      "definition": "To succeed in doing something that is not easy.",
+      "example": "The box was very heavy, but we managed to get it upstairs.",
+      "translation_ru": "суметь, удаться",
+      "translation_uz": "uddalamoq, eplamoq",
+      "collocations": [
+        "manage to finish",
+        "manage to find",
+        "manage to escape"
+      ],
+      "word_family": [
+        {
+          "word": "manageable",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "complain",
+      "part_of_speech": "verb",
+      "definition": "To say that you are not happy about something.",
+      "example": "If the food is cold, you should complain to the waiter.",
+      "translation_ru": "жаловаться",
+      "translation_uz": "shikoyat qilmoq",
+      "collocations": [
+        "complain about the noise",
+        "complain to the manager",
+        "stop complaining"
+      ],
+      "word_family": [
+        {
+          "word": "complaint",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "urgent",
+      "part_of_speech": "adjective",
+      "definition": "Needing action right now, not later.",
+      "example": "Please call me back now. It's urgent and can't wait until tomorrow.",
+      "translation_ru": "срочный",
+      "translation_uz": "shoshilinch",
+      "collocations": [
+        "an urgent message",
+        "an urgent problem",
+        "nothing urgent"
+      ],
+      "word_family": [
+        {
+          "word": "urgently",
+          "part_of_speech": "adverb"
+        },
+        {
+          "word": "urgency",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "item": {
+    "title": "Adjectives of Time, Amount and Degree",
+    "description": "Say precisely how long something lasts, how often it happens and how much of it there is.",
+    "slug": "c2-adjectives-of-time-amount-and-degree",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 550,
+    "topic": "time and amount"
+  },
+  "children": [
+    {
+      "word": "ephemeral",
+      "part_of_speech": "adjective",
+      "definition": "Lasting for only a very short time.",
+      "example": "Fashions in slang are ephemeral; last year's cool word already sounds old.",
+      "translation_ru": "мимолётный, недолговечный",
+      "translation_uz": "oʻtkinchi, umri qisqa",
+      "collocations": [
+        "ephemeral pleasures",
+        "an ephemeral art form",
+        "ephemeral fame"
+      ],
+      "word_family": [
+        {
+          "word": "ephemerality",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "perennial",
+      "part_of_speech": "adjective",
+      "definition": "Lasting or returning year after year.",
+      "example": "Parking is a perennial problem in streets built for donkeys and carts.",
+      "translation_ru": "извечный, постоянный",
+      "translation_uz": "har yili takrorlanadigan, azaliy",
+      "collocations": [
+        "a perennial problem",
+        "a perennial favourite",
+        "a perennial question"
+      ],
+      "word_family": [
+        {
+          "word": "perennially",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "sporadic",
+      "part_of_speech": "adjective",
+      "definition": "Happening only now and then, at irregular times.",
+      "example": "After the storm we had only sporadic access to the internet for a week.",
+      "translation_ru": "спорадический, нерегулярный",
+      "translation_uz": "onda-sonda boʻladigan",
+      "collocations": [
+        "sporadic rain",
+        "sporadic outbreaks",
+        "sporadic contact"
+      ],
+      "word_family": [
+        {
+          "word": "sporadically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "incessant",
+      "part_of_speech": "adjective",
+      "definition": "Never stopping, in a way that annoys people.",
+      "example": "The incessant barking of the dog next door drove the writer to the library.",
+      "translation_ru": "непрекращающийся",
+      "translation_uz": "tinimsiz",
+      "collocations": [
+        "incessant rain",
+        "incessant noise",
+        "incessant demands"
+      ],
+      "word_family": [
+        {
+          "word": "incessantly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "nascent",
+      "part_of_speech": "adjective",
+      "definition": "Just beginning to exist or develop.",
+      "example": "The country's nascent film industry has already won two prizes abroad.",
+      "translation_ru": "зарождающийся",
+      "translation_uz": "endi shakllanayotgan",
+      "collocations": [
+        "a nascent industry",
+        "a nascent movement",
+        "still nascent"
+      ]
+    },
+    {
+      "word": "protracted",
+      "part_of_speech": "adjective",
+      "definition": "Lasting much longer than expected or necessary.",
+      "example": "After protracted talks about who would sit where, the wedding finally began.",
+      "translation_ru": "затяжной",
+      "translation_uz": "choʻzilib ketgan",
+      "collocations": [
+        "protracted negotiations",
+        "a protracted dispute",
+        "a protracted illness"
+      ],
+      "word_family": [
+        {
+          "word": "protract",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "inexorable",
+      "part_of_speech": "adjective",
+      "definition": "Impossible to stop or change.",
+      "example": "Photographs cannot halt the inexorable passage of time, but they make it easier to bear.",
+      "translation_ru": "неумолимый",
+      "translation_uz": "toʻxtatib boʻlmaydigan",
+      "collocations": [
+        "inexorable decline",
+        "the inexorable rise of",
+        "an inexorable process"
+      ],
+      "word_family": [
+        {
+          "word": "inexorably",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "myriad",
+      "part_of_speech": "adjective",
+      "definition": "Too many and too varied to count.",
+      "example": "The app offers myriad ways to share a photograph and only one to delete it.",
+      "translation_ru": "бесчисленный, самый разнообразный",
+      "translation_uz": "son-sanoqsiz",
+      "collocations": [
+        "myriad possibilities",
+        "myriad ways",
+        "myriad problems"
+      ],
+      "word_family": [
+        {
+          "word": "myriad",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "paltry",
+      "part_of_speech": "adjective",
+      "definition": "Much too small to be useful or satisfying.",
+      "example": "For a full day of translation she was offered a paltry sum that did not cover her lunch.",
+      "translation_ru": "ничтожный, жалкий (о сумме)",
+      "translation_uz": "arzimas, juda oz",
+      "collocations": [
+        "a paltry sum",
+        "a paltry amount",
+        "paltry wages"
+      ]
+    },
+    {
+      "word": "copious",
+      "part_of_speech": "adjective",
+      "definition": "Large in amount.",
+      "example": "He filled two notebooks with copious notes on the first lecture alone.",
+      "translation_ru": "обильный",
+      "translation_uz": "moʻl, koʻp miqdordagi",
+      "collocations": [
+        "copious notes",
+        "copious amounts of",
+        "copious evidence"
+      ],
+      "word_family": [
+        {
+          "word": "copiously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "minuscule",
+      "part_of_speech": "adjective",
+      "definition": "Extremely small in size.",
+      "example": "The instructions were printed in minuscule letters that nobody over forty could read.",
+      "translation_ru": "крошечный",
+      "translation_uz": "mitti, juda mayda",
+      "collocations": [
+        "a minuscule amount",
+        "minuscule handwriting",
+        "a minuscule flat"
+      ]
+    },
+    {
+      "word": "inordinate",
+      "part_of_speech": "adjective",
+      "definition": "Far more than is reasonable.",
+      "example": "My brother spends an inordinate amount of time choosing which film to watch.",
+      "translation_ru": "непомерный, чрезмерный",
+      "translation_uz": "haddan ortiq",
+      "collocations": [
+        "an inordinate amount of",
+        "inordinate delays",
+        "inordinate pride"
+      ],
+      "word_family": [
+        {
+          "word": "inordinately",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "incremental",
+      "part_of_speech": "adjective",
+      "definition": "Increasing or happening in small, regular steps.",
+      "example": "The design of the bicycle improved through incremental changes, not one brilliant invention.",
+      "translation_ru": "поэтапный, пошаговый",
+      "translation_uz": "bosqichma-bosqich amalga oshadigan",
+      "collocations": [
+        "incremental change",
+        "incremental improvements",
+        "an incremental approach"
+      ],
+      "word_family": [
+        {
+          "word": "increment",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "incrementally",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "belated",
+      "part_of_speech": "adjective",
+      "definition": "Coming later than it should have.",
+      "example": "A belated birthday card arrived in March with an apology on the back.",
+      "translation_ru": "запоздалый",
+      "translation_uz": "kechikkan",
+      "collocations": [
+        "a belated apology",
+        "belated birthday wishes",
+        "a belated attempt"
+      ],
+      "word_family": [
+        {
+          "word": "belatedly",
+          "part_of_speech": "adverb"
+        }
+      ]
+    }
+  ]
+}

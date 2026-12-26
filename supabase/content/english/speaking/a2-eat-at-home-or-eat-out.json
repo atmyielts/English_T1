@@ -1,0 +1,72 @@
+{
+  "item": {
+    "slug": "a2-eat-at-home-or-eat-out",
+    "title": "Eat at Home or Eat Out?",
+    "level": "A2",
+    "prompt_text": "A colleague asks: 'Which is better, eating at home or eating in a café?' Compare the two. Talk about price and one other difference, say which one you prefer, and say when you choose the other one.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 60,
+    "target_grammar": "comparatives: cheaper, healthier, more expensive than, not as … as",
+    "fluency_objective": "Compare the same thing each time (price with price, food with food) and link the two halves with 'but'.",
+    "pronunciation_objective": "Say 'than' weakly, /ðən/, and make the comparative strong: 'CHEAPer than', 'more exPENsive than'.",
+    "target_vocabulary": [
+      "cheaper than",
+      "more expensive",
+      "healthier",
+      "not as good as",
+      "I prefer",
+      "in a hurry",
+      "it depends on"
+    ],
+    "cues": [
+      {
+        "text": "compare the price",
+        "keywords": [
+          "cheaper",
+          "more expensive",
+          "price",
+          "less money",
+          "cost"
+        ]
+      },
+      {
+        "text": "one other difference",
+        "keywords": [
+          "healthier",
+          "slower",
+          "faster",
+          "tastier",
+          "easier",
+          "quicker",
+          "more comfortable",
+          "as good as"
+        ]
+      },
+      {
+        "text": "which one you prefer",
+        "keywords": [
+          "prefer",
+          "better for me",
+          "is better",
+          "like eating"
+        ]
+      },
+      {
+        "text": "when you choose the other one",
+        "keywords": [
+          "when i'm",
+          "when a friend",
+          "when my",
+          "if i",
+          "sometimes",
+          "at weekends"
+        ]
+      }
+    ],
+    "model_opening": "I think eating at home is better, but it depends on the day.",
+    "model_answer": "I think eating at home is better, but it depends on the day. First, it's much cheaper than a café. For the price of two lunches near my office, I can cook for my family for three days. Home food is usually healthier too, because I use less oil and salt. On the other hand, my cooking is not as good as the food in some cafés, especially the fish! It's also slower. So most evenings I prefer to eat at home. But when I'm in a hurry, or when a friend visits, I go to a small place next to the park. It's more expensive, but nobody has to wash up.",
+    "sort_order": 405
+  },
+  "children": []
+}

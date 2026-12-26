@@ -1,0 +1,86 @@
+{
+  "item": {
+    "slug": "c1-a-smell-that-takes-you-back",
+    "title": "A Smell That Takes You Back",
+    "level": "C1",
+    "prompt_text": "A magazine is running a series of short personal essays about the five senses. This month's subject is smell. Write about one particular smell that takes you back to a time or place. Describe the smell itself as exactly as you can, bring the time or place to life through details and people, and let the reader understand what has changed since then, without explaining everything directly.",
+    "genre": "personal essay",
+    "audience": "Readers of a magazine's series about the five senses",
+    "target_grammar": "Used to and would for past habits; sensory adjectives; varied sentence length",
+    "target_structure": "The smell today → the place it leads to → a person or scene → the return to the present",
+    "target_vocabulary": [
+      "slightly",
+      "underneath",
+      "faint",
+      "linger",
+      "unmistakable",
+      "pretend",
+      "lay out",
+      "no longer",
+      "ready made"
+    ],
+    "expected_length_min": 230,
+    "expected_length_max": 300,
+    "checklist": [
+      {
+        "point": "Name one particular smell and describe it exactly",
+        "keywords": [
+          "smell",
+          "scent"
+        ]
+      },
+      {
+        "point": "Bring a time or place to life",
+        "keywords": [
+          "used to",
+          "would",
+          "when i was",
+          "every",
+          "winter",
+          "summer",
+          "afternoon"
+        ]
+      },
+      {
+        "point": "Show a person through what they did or said",
+        "keywords": [
+          "said",
+          "her hands",
+          "his hands",
+          "she would",
+          "he would",
+          "she never",
+          "he never",
+          "asked"
+        ]
+      },
+      {
+        "point": "Let the reader feel what has changed",
+        "keywords": [
+          "now",
+          "no longer",
+          "today",
+          "since",
+          "these days",
+          "closed",
+          "sold"
+        ]
+      },
+      {
+        "point": "End without explaining the meaning directly",
+        "keywords": [
+          "still",
+          "again",
+          "for a moment",
+          "sometimes",
+          "even now"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 407
+  },
+  "children": []
+}

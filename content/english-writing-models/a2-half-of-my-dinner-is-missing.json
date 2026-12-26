@@ -1,0 +1,10 @@
+{
+  "slug": "a2-half-of-my-dinner-is-missing",
+  "level": "A2",
+  "answer_text": "Hello,\n\nI am writing about order 4815 from last night. I ordered two portions of plov, a tomato salad and a bottle of lemonade. I paid 96,000 so'm.\n\nWhen I opened the bag, there was only one portion of plov, and the salad was missing too. I couldn't tell the driver because he left very quickly. My brother and I shared one dinner!\n\nI would like my money back for the missing plov and salad, please. I am sending you a photo of the food and the bill.\n\nThank you,\nZarina",
+  "notes": [
+    "The order number is in the first line. Support needs it first.",
+    "She says what she ordered, then what was missing.",
+    "She is polite, but she says exactly what she wants."
+  ]
+}

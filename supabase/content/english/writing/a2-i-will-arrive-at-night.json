@@ -1,0 +1,81 @@
+{
+  "item": {
+    "slug": "a2-i-will-arrive-at-night",
+    "title": "I Will Arrive at Night",
+    "level": "A2",
+    "prompt_text": "You are going to study in Kraków, in Poland, for one semester. You have room 312 in a student dormitory. The dormitory office closes at 8 p.m., but your train arrives at 10.40 p.m. on 27 September. Write an email to the office. Say who you are and give your room number, say when you will arrive and why it is a problem, and ask how you can get your key. Ask one more question about your first night.",
+    "genre": "email",
+    "audience": "The office of a student dormitory abroad",
+    "target_grammar": "Will and present simple for travel times; how can I…?; is there…?",
+    "target_structure": "Who I am + arrival + problem + key question + another question + thanks",
+    "target_vocabulary": [
+      "arrive",
+      "dormitory",
+      "key",
+      "closed",
+      "reception",
+      "taxi",
+      "sheets",
+      "room number"
+    ],
+    "expected_length_min": 75,
+    "expected_length_max": 105,
+    "checklist": [
+      {
+        "point": "Say who you are and give your room number",
+        "keywords": [
+          "312"
+        ]
+      },
+      {
+        "point": "Say when you will arrive",
+        "keywords": [
+          "10.40",
+          "10:40",
+          "22.40",
+          "22:40",
+          "27 september"
+        ]
+      },
+      {
+        "point": "Explain the problem",
+        "keywords": [
+          "closes",
+          "closed",
+          "8 p.m",
+          "8 pm",
+          "after eight"
+        ]
+      },
+      {
+        "point": "Ask how to get your key",
+        "keywords": [
+          "key"
+        ]
+      },
+      {
+        "point": "Ask one more question about the first night",
+        "keywords": [
+          "do i need",
+          "where can",
+          "sheets",
+          "kitchen",
+          "shop",
+          "taxi",
+          "wi-fi",
+          "one more question",
+          "another question",
+          "breakfast",
+          "towel",
+          "food",
+          "shower"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 403
+  },
+  "children": []
+}

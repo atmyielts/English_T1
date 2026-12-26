@@ -1,0 +1,96 @@
+{
+  "item": {
+    "slug": "b2-proposal-a-team-day-out",
+    "title": "Proposal: A Team Day Out",
+    "level": "B2",
+    "prompt_text": "You work for a company with 12 employees. The director has 6 million so'm for a team day out and has asked for written proposals. You have looked at two options:\n- A mountain walk with lunch: 3.6 million, transport included. Two colleagues cannot walk long distances.\n- A cooking class in the city: 5.4 million, three hours, indoors, and everyone can take part.\nWrite a proposal to the director. Recommend one option or a changed version of one, compare it fairly with the other, show that it fits the budget, and explain what the team would gain from it.",
+    "genre": "proposal",
+    "audience": "The director of your company",
+    "target_grammar": "Would and could for proposals; comparatives; if necessary, in case",
+    "target_structure": "Introduction → the options compared → recommendation → cost → next steps",
+    "target_vocabulary": [
+      "budget",
+      "option",
+      "take part",
+      "include",
+      "colleagues",
+      "cost",
+      "recommend",
+      "benefit",
+      "remaining"
+    ],
+    "expected_length_min": 180,
+    "expected_length_max": 230,
+    "checklist": [
+      {
+        "point": "Say what you are proposing and why",
+        "keywords": [
+          "proposal",
+          "propose",
+          "recommend",
+          "aim"
+        ]
+      },
+      {
+        "point": "Compare the two options fairly",
+        "keywords": [
+          "whereas",
+          "while",
+          "cheaper",
+          "more expensive",
+          "compared",
+          "on the other hand",
+          "however"
+        ]
+      },
+      {
+        "point": "Show that everyone can take part",
+        "keywords": [
+          "everyone",
+          "all twelve",
+          "walk",
+          "nobody",
+          "take part",
+          "included"
+        ]
+      },
+      {
+        "point": "Show that it fits the budget",
+        "keywords": [
+          "budget",
+          "million",
+          "cost",
+          "remaining"
+        ]
+      },
+      {
+        "point": "Explain what the team would gain",
+        "keywords": [
+          "together",
+          "get to know",
+          "benefit",
+          "cooperat",
+          "communicat",
+          "relax",
+          "teams"
+        ]
+      },
+      {
+        "point": "Say what should happen next",
+        "keywords": [
+          "if you agree",
+          "book",
+          "by the end",
+          "next step",
+          "date",
+          "confirm"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 401
+  },
+  "children": []
+}

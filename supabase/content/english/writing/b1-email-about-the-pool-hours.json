@@ -1,0 +1,98 @@
+{
+  "item": {
+    "slug": "b1-email-about-the-pool-hours",
+    "title": "Email the Sports Centre Manager",
+    "level": "B1",
+    "prompt_text": "You are a member of a sports centre. The manager has sent this message to all members: ‘Dear members, from next month the swimming pool will close at 6 p.m. because few people use it in the evening. We would like to know what you think and to hear your ideas.’ Write an email to the manager. Say how you feel about the change, explain how it will affect you, and suggest two other things the centre could do instead.",
+    "genre": "formal email",
+    "audience": "The manager of your sports centre",
+    "target_grammar": "Would like, could and might for polite suggestions; if + would",
+    "target_structure": "Reason for writing + opinion + effect on me + two suggestions + polite ending",
+    "target_vocabulary": [
+      "member",
+      "disappointed",
+      "affect",
+      "suggest",
+      "instead",
+      "in the evening",
+      "discount",
+      "consider"
+    ],
+    "expected_length_min": 120,
+    "expected_length_max": 150,
+    "checklist": [
+      {
+        "point": "Say why you are writing",
+        "keywords": [
+          "i am writing",
+          "your message",
+          "closing the pool",
+          "the plan to",
+          "regarding"
+        ]
+      },
+      {
+        "point": "Say how you feel about the change",
+        "keywords": [
+          "disappointed",
+          "unhappy",
+          "sorry to hear",
+          "worried",
+          "understand",
+          "surprised",
+          "disagree"
+        ]
+      },
+      {
+        "point": "Explain how it will affect you",
+        "keywords": [
+          "work until",
+          "finish work",
+          "after work",
+          "after my",
+          "would not be able",
+          "won't be able",
+          "will not be able",
+          "cancel",
+          "i can only"
+        ]
+      },
+      {
+        "point": "Suggest a first idea",
+        "keywords": [
+          "could",
+          "suggest",
+          "why not",
+          "how about",
+          "instead"
+        ]
+      },
+      {
+        "point": "Suggest a second idea",
+        "keywords": [
+          "another",
+          "also",
+          "second",
+          "in addition",
+          "as well"
+        ]
+      },
+      {
+        "point": "End politely",
+        "keywords": [
+          "i hope",
+          "look forward",
+          "regards",
+          "yours sincerely",
+          "yours faithfully",
+          "thank you"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 395
+  },
+  "children": []
+}

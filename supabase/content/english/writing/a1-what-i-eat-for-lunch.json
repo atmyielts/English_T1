@@ -1,0 +1,88 @@
+{
+  "item": {
+    "slug": "a1-what-i-eat-for-lunch",
+    "title": "What I Eat for Lunch",
+    "level": "A1",
+    "prompt_text": "You are in an online group called ‘Food Around the World’. The students in it come from five countries. This week everyone writes about lunch. Write a post about your usual lunch. Say what you eat and drink, where you eat, who you eat with, and which lunch is your favourite.",
+    "genre": "group post",
+    "audience": "Students from five countries in an online group",
+    "target_grammar": "Present simple; usually, sometimes, always; with + people",
+    "target_structure": "What I eat and drink + where + who with + my favourite lunch",
+    "target_vocabulary": [
+      "usually",
+      "soup",
+      "bread",
+      "salad",
+      "tea",
+      "eat",
+      "with",
+      "favourite"
+    ],
+    "expected_length_min": 30,
+    "expected_length_max": 55,
+    "checklist": [
+      {
+        "point": "Say what you usually eat",
+        "keywords": [
+          "soup",
+          "rice",
+          "plov",
+          "bread",
+          "salad",
+          "meat",
+          "chicken",
+          "sandwich",
+          "potato",
+          "noodles",
+          "fruit",
+          "somsa",
+          "eggs",
+          "fish",
+          "pasta"
+        ]
+      },
+      {
+        "point": "Say what you drink",
+        "keywords": [
+          "tea",
+          "water",
+          "juice",
+          "coffee",
+          "milk",
+          "drink"
+        ]
+      },
+      {
+        "point": "Say where you eat and who you eat with",
+        "keywords": [
+          "at home",
+          "at school",
+          "at work",
+          "at university",
+          "canteen",
+          "cafe",
+          "café",
+          "kitchen",
+          "with my",
+          "with a",
+          "alone"
+        ]
+      },
+      {
+        "point": "Say which lunch is your favourite",
+        "keywords": [
+          "favourite",
+          "favorite",
+          "i love",
+          "like best",
+          "best lunch"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 395
+  },
+  "children": []
+}

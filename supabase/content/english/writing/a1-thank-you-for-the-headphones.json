@@ -1,0 +1,71 @@
+{
+  "item": {
+    "slug": "a1-thank-you-for-the-headphones",
+    "title": "Thank You for the Headphones",
+    "level": "A1",
+    "prompt_text": "Your aunt Nodira lives in another city. Yesterday a box came from her for your birthday. There were white headphones in it. Write a message to your aunt. Thank her for the present, say what you think of it, say when or where you use the headphones, and ask when she is coming to visit.",
+    "genre": "thank-you message",
+    "audience": "Your aunt Nodira",
+    "target_grammar": "Thank you for…; present simple for habits; when are you…?",
+    "target_structure": "Thank you + I like them + how I use them + a question + love",
+    "target_vocabulary": [
+      "thank you",
+      "present",
+      "headphones",
+      "birthday",
+      "listen to",
+      "love",
+      "visit"
+    ],
+    "expected_length_min": 25,
+    "expected_length_max": 50,
+    "checklist": [
+      {
+        "point": "Thank your aunt for the present",
+        "keywords": [
+          "thank you",
+          "thanks"
+        ]
+      },
+      {
+        "point": "Say what you think of the headphones",
+        "keywords": [
+          "i love them",
+          "i like them",
+          "beautiful",
+          "great",
+          "they are very",
+          "they're very",
+          "nice",
+          "perfect"
+        ]
+      },
+      {
+        "point": "Say when or where you use them",
+        "keywords": [
+          "listen",
+          "on the bus",
+          "on the metro",
+          "when i",
+          "every day",
+          "music",
+          "in the evening"
+        ]
+      },
+      {
+        "point": "Ask about her visit",
+        "keywords": [
+          "when are you coming",
+          "when can you come",
+          "visit",
+          "will you come"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 399
+  },
+  "children": []
+}

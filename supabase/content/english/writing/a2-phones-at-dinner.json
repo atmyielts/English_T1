@@ -1,0 +1,78 @@
+{
+  "item": {
+    "slug": "a2-phones-at-dinner",
+    "title": "Phones at the Dinner Table",
+    "level": "A2",
+    "prompt_text": "An online family magazine is asking its readers: ‘Should families put their phones away at dinner?’ Write a comment for the magazine. Say what you think, give two reasons, give an example from your own family, and say when it is OK to use a phone at the table.",
+    "genre": "opinion comment",
+    "audience": "Readers of an online family magazine",
+    "target_grammar": "I think…; should / shouldn't; because; when",
+    "target_structure": "My opinion + reason 1 + reason 2 + example + when it is OK",
+    "target_vocabulary": [
+      "I think",
+      "should",
+      "put away",
+      "talk",
+      "together",
+      "message",
+      "important"
+    ],
+    "expected_length_min": 70,
+    "expected_length_max": 105,
+    "checklist": [
+      {
+        "point": "Say what you think",
+        "keywords": [
+          "i think",
+          "in my opinion",
+          "i agree",
+          "i don't agree",
+          "should",
+          "for me"
+        ]
+      },
+      {
+        "point": "Give two reasons",
+        "keywords": [
+          "because",
+          "also",
+          "another",
+          "first",
+          "second"
+        ]
+      },
+      {
+        "point": "Give an example from your family",
+        "keywords": [
+          "my family",
+          "my father",
+          "my mother",
+          "my brother",
+          "my sister",
+          "my dad",
+          "my mum",
+          "my parents",
+          "at my house"
+        ]
+      },
+      {
+        "point": "Say when a phone is OK at the table",
+        "keywords": [
+          "phone is ok",
+          "it's ok",
+          "it is ok",
+          "sometimes",
+          "important call",
+          "only when",
+          "only if",
+          "photo"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A2"
+    },
+    "sort_order": 400
+  },
+  "children": []
+}

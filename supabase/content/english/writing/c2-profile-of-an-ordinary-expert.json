@@ -1,0 +1,93 @@
+{
+  "item": {
+    "slug": "c2-profile-of-an-ordinary-expert",
+    "title": "Profile: An Ordinary Expert",
+    "level": "C2",
+    "prompt_text": "A monthly magazine has a series called ‘Good at It’, about people who do an ordinary job extraordinarily well: a bus driver, a school cook, a tailor, a person who answers phones. Write a profile of someone you know or can imagine in detail. Show the skill in action so that readers see something they had never noticed, let the person speak in his or her own words, avoid turning them into a saint, and suggest what the job has done to the way they see the world.",
+    "genre": "profile",
+    "audience": "Readers of a monthly magazine",
+    "target_grammar": "Reporting present; embedded quotation; appositive phrases",
+    "target_structure": "The skill in action → how it was learned → a flaw or contradiction → what it has done to them → closing image",
+    "target_vocabulary": [
+      "repair",
+      "counter",
+      "worn",
+      "measure",
+      "sigh",
+      "quarrel",
+      "overcharge",
+      "instinct",
+      "stubborn",
+      "craft"
+    ],
+    "expected_length_min": 260,
+    "expected_length_max": 330,
+    "checklist": [
+      {
+        "point": "Show the skill in action",
+        "keywords": [
+          "watch",
+          "hands",
+          "looks",
+          "without looking",
+          "glance",
+          "seconds",
+          "listens",
+          "moves"
+        ]
+      },
+      {
+        "point": "Let the person speak",
+        "keywords": [
+          "says",
+          "she said",
+          "he said"
+        ]
+      },
+      {
+        "point": "Explain how the skill was learned",
+        "keywords": [
+          "learned",
+          "learnt",
+          "taught",
+          "years",
+          "began",
+          "started",
+          "first"
+        ]
+      },
+      {
+        "point": "Include a flaw or a contradiction",
+        "keywords": [
+          "stubborn",
+          "impatient",
+          "not a saint",
+          "bad-tempered",
+          "admits",
+          "cannot stand",
+          "complain",
+          "refuses",
+          "quarrel"
+        ]
+      },
+      {
+        "point": "Suggest how the job has shaped the person's view of the world",
+        "keywords": [
+          "people",
+          "world",
+          "she sees",
+          "he sees",
+          "notices",
+          "even at home",
+          "cannot walk",
+          "believes"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 411
+  },
+  "children": []
+}

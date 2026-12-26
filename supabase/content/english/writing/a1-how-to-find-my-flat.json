@@ -1,0 +1,68 @@
+{
+  "item": {
+    "slug": "a1-how-to-find-my-flat",
+    "title": "How to Find My Flat",
+    "level": "A1",
+    "prompt_text": "Your friend Leyla is coming to your flat for the first time. She is coming by metro. Your building is number 14. It is next to a pharmacy, five minutes from the station. You live on the third floor in flat 27. Write a message to Leyla. Tell her the way from the metro, what is next to your building and which flat it is, and say what to do if she has a problem.",
+    "genre": "directions",
+    "audience": "Your friend Leyla, who is visiting for the first time",
+    "target_grammar": "Imperatives: go, turn, walk; next to; if + call me",
+    "target_structure": "From the metro + the building + floor and flat + call me",
+    "target_vocabulary": [
+      "go out",
+      "turn left",
+      "walk",
+      "next to",
+      "floor",
+      "building",
+      "call me"
+    ],
+    "expected_length_min": 35,
+    "expected_length_max": 60,
+    "checklist": [
+      {
+        "point": "Tell her the way from the metro",
+        "keywords": [
+          "turn left",
+          "turn right",
+          "go straight",
+          "walk",
+          "from the metro",
+          "out of the metro",
+          "station",
+          "minutes"
+        ]
+      },
+      {
+        "point": "Say what is next to the building",
+        "keywords": [
+          "pharmacy"
+        ]
+      },
+      {
+        "point": "Give the floor and the flat number",
+        "keywords": [
+          "27",
+          "third floor",
+          "3rd floor",
+          "floor 3"
+        ]
+      },
+      {
+        "point": "Say what to do if there is a problem",
+        "keywords": [
+          "call me",
+          "phone me",
+          "write to me",
+          "text me",
+          "ring me"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 402
+  },
+  "children": []
+}

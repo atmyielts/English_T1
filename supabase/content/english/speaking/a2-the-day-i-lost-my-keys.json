@@ -1,0 +1,75 @@
+{
+  "item": {
+    "slug": "a2-the-day-i-lost-my-keys",
+    "title": "The Day You Lost Something",
+    "level": "A2",
+    "prompt_text": "Tell a friend about a day you lost something important. Say what it was and what you were doing when you noticed, where you looked, how the story ended, and what you do differently now.",
+    "prompt_type": "storytelling",
+    "task_type": "story",
+    "target_duration_seconds": 65,
+    "target_grammar": "past continuous + past simple: I was standing… when I noticed…",
+    "fluency_objective": "Slow down just before you say where you found it (or that you never found it).",
+    "pronunciation_objective": "Say 'was' weakly in 'I was standing': /wəz/, and put the stress on 'STANding'.",
+    "target_vocabulary": [
+      "I was standing",
+      "when I noticed",
+      "I looked everywhere",
+      "I went back to",
+      "in the end",
+      "I felt silly",
+      "since that day"
+    ],
+    "cues": [
+      {
+        "text": "what you lost and what you were doing",
+        "keywords": [
+          "was standing",
+          "was going",
+          "was walking",
+          "was looking",
+          "keys",
+          "phone",
+          "wallet",
+          "bag",
+          "passport",
+          "noticed"
+        ]
+      },
+      {
+        "text": "where you looked",
+        "keywords": [
+          "looked",
+          "went back",
+          "searched",
+          "under",
+          "checked"
+        ]
+      },
+      {
+        "text": "how it ended",
+        "keywords": [
+          "in the end",
+          "found",
+          "held up",
+          "never found",
+          "finally",
+          "gave me"
+        ]
+      },
+      {
+        "text": "what you do differently now",
+        "keywords": [
+          "since that day",
+          "now i",
+          "always",
+          "keeps",
+          "never put"
+        ]
+      }
+    ],
+    "model_opening": "This happened last winter. I was standing at my front door in the snow when I noticed that my keys weren't in my pocket.",
+    "model_answer": "This happened last winter. I was standing at my front door in the snow when I noticed that my keys weren't in my pocket. My family was in another city. I looked everywhere in my bag, and I even put my books on the snow! Then I went back to the bus stop, but there was nothing there. After that, I walked to the café where I had lunch. It was closed, but a woman was cleaning the floor. I knocked on the window, and she laughed and held up my keys. They were in the sugar bowl! In the end, I got home at nine, cold and hungry. I felt silly. Since that day, my neighbour keeps a second key for me.",
+    "sort_order": 414
+  },
+  "children": []
+}

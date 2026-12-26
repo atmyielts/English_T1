@@ -1,0 +1,86 @@
+{
+  "item": {
+    "slug": "b2-ask-for-your-deposit-back",
+    "title": "Ask for Your Deposit Back",
+    "level": "B2",
+    "prompt_text": "You moved out of a rented flat two weeks ago. The landlady wants to keep half of your deposit for a scratched table and for cleaning. The table was already scratched when you arrived. Talk to her. Say what you agree and disagree with, use evidence, offer a fair compromise, and set a date.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 125,
+    "target_grammar": "past perfect: the table had already been scratched; polite firmness: I'm afraid I can't accept…, I'd be willing to…",
+    "fluency_objective": "Deal with one item at a time. Close the first point before you open the second.",
+    "pronunciation_objective": "Sound firm without getting louder: slow down and stress the evidence, as in 'the DATE is on the PHOTO'.",
+    "target_vocabulary": [
+      "to be honest",
+      "had already been",
+      "I'm afraid I can't",
+      "fair enough",
+      "I'd be willing to",
+      "wear and tear",
+      "in writing"
+    ],
+    "cues": [
+      {
+        "text": "what you disagree with",
+        "keywords": [
+          "i can't",
+          "can't agree",
+          "don't agree",
+          "disagree",
+          "can't accept",
+          "already",
+          "not fair"
+        ]
+      },
+      {
+        "text": "your evidence",
+        "keywords": [
+          "photo",
+          "message",
+          "date",
+          "receipt",
+          "contract",
+          "when i moved in"
+        ]
+      },
+      {
+        "text": "what you accept",
+        "keywords": [
+          "fair enough",
+          "partly right",
+          "responsibility",
+          "i agree that",
+          "i accept",
+          "you're right"
+        ]
+      },
+      {
+        "text": "a compromise",
+        "keywords": [
+          "willing to",
+          "what if",
+          "i could pay",
+          "how about",
+          "suggest",
+          "reasonable",
+          "keep it from"
+        ]
+      },
+      {
+        "text": "a date",
+        "keywords": [
+          "by next",
+          "friday",
+          "by the",
+          "end of the week",
+          "monday",
+          "date for"
+        ]
+      }
+    ],
+    "model_opening": "Hello, Mrs Yusupova, thanks for making the time.",
+    "model_answer": "Hello, Mrs Yusupova, thanks for making the time. I got your message about the deposit, and I'd like to go through it with you, because I think we can settle this today. Let's start with the table. I'm afraid I can't agree to pay for that. It had already been scratched when I moved in. I took photos of every room on my first day, and you can see two long lines on the left side. The date's on the photo, and I sent it to you that same evening. Here's the message, look, you answered with a thumbs up. I'm not saying you're trying to be unfair. It was fourteen months ago, and you have three flats, so it's easy to forget. As for the cleaning, to be honest, I think you're partly right. I cleaned the kitchen and the bathroom, but I ran out of time and I didn't do the oven or the windows. Fair enough. That's my responsibility. But half of the deposit is a lot more than an oven and four windows. I asked a cleaning company yesterday, and they'd do both for about three hundred thousand soums. I'd be willing to pay that, and you can keep it from the deposit. The marks on the wall behind the sofa are normal wear and tear, so I'd leave those out. Does that sound reasonable? Good, I'm glad. Then could you transfer the rest by next Friday, the fourteenth? I'll put what we've agreed in writing this evening, just a short message, so neither of us has to remember it. And please keep my number. If the new tenants can't work out the boiler, I'm happy to explain it.",
+    "sort_order": 416
+  },
+  "children": []
+}

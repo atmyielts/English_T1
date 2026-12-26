@@ -1,0 +1,78 @@
+{
+  "item": {
+    "slug": "b2-would-you-take-a-year-off",
+    "title": "Would You Take a Year Off?",
+    "level": "B2",
+    "prompt_text": "Imagine you could take a year away from study or work without losing your place. Say what you would do with it, what might tempt you to refuse, how your family or employer would react, and what would have to happen by the end for you to call the year a success.",
+    "prompt_type": "guided_response",
+    "task_type": "opinion",
+    "target_duration_seconds": 105,
+    "target_grammar": "second and mixed conditionals: If I took…, I'd…; If I hadn't started work so early, I might…",
+    "fluency_objective": "Speculate at length: after each 'I'd…', add how, where or why before moving on.",
+    "pronunciation_objective": "Weaken the helpers in 'it would have been worth it', /wʊd əv bɪn/, and put the main stress on 'WORTH'.",
+    "target_vocabulary": [
+      "jump at the chance",
+      "lose momentum",
+      "if I hadn't",
+      "talk me out of it",
+      "fall back into",
+      "by the end of the year",
+      "worth it"
+    ],
+    "cues": [
+      {
+        "text": "what you would do with the year",
+        "keywords": [
+          "i'd spend",
+          "i would spend",
+          "i'd go",
+          "i would go",
+          "i'd travel",
+          "i'd learn",
+          "i'd work",
+          "if i took"
+        ]
+      },
+      {
+        "text": "what might make you refuse",
+        "keywords": [
+          "stop me",
+          "fear",
+          "afraid",
+          "lose",
+          "risk",
+          "worry",
+          "momentum",
+          "danger"
+        ]
+      },
+      {
+        "text": "how family or your employer would react",
+        "keywords": [
+          "mother",
+          "father",
+          "parents",
+          "family",
+          "manager",
+          "boss",
+          "employer"
+        ]
+      },
+      {
+        "text": "how you would measure success",
+        "keywords": [
+          "by the end",
+          "success",
+          "worth it",
+          "i'd want to have",
+          "i would want to have",
+          "test"
+        ]
+      }
+    ],
+    "model_opening": "Part of me would jump at the chance, and part of me would find ten excuses by lunchtime.",
+    "model_answer": "Part of me would jump at the chance, and part of me would find ten excuses by lunchtime. If I took a year off, I wouldn't travel for the whole of it. I'd spend the first few months working with my uncle, who restores wooden doors. I've watched him do it since I was small, and I've never once been allowed to touch the good chisels. After that, I'd go somewhere I could improve my Turkish, and pay for it by teaching English in the evenings. What might stop me? Mainly the fear that I'd lose momentum. I've been studying or working without a break since I was seven, and if I hadn't started my job straight after university, I might be braver about this now. My mother would try to talk me out of it, politely, by leaving job adverts on the kitchen table. My manager would be fine, I think, as long as I trained somebody before I went. The real danger is that the year would disappear. It would be so easy to sleep late, fall back into watching series, and then tell everyone I'd been 'finding myself'. So I'd set one test. By the end of the year, I'd want to have a door that I'd repaired myself, from start to finish, hanging in somebody's house and opening properly. If I could knock on that, it would have been worth it, whatever my bank account looked like.",
+    "sort_order": 411
+  },
+  "children": []
+}

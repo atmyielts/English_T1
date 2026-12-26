@@ -1,0 +1,872 @@
+{
+  "id": "multilevel-practice-9",
+  "title": "Practice paper 9",
+  "level_focus": "C1",
+  "reading": {
+    "parts": [
+      {
+        "id": "r1",
+        "type": "gap_fill",
+        "level": "B1",
+        "title": "Part 1. Complete the text. Each missing word appears somewhere else in the text.",
+        "text": "Last Tuesday, at seven in the evening, the electricity went off in our whole district. I was cooking soup, my father was reading the news on his tablet and my sister was painting her nails. My father found some candles in a drawer, and we all sat down at one table, which almost never happens in our family. The {{1}} was only half cooked, but we ate it. My sister had painted one hand red, and now it was too dark to do the other {{2}}. With no news to read, my father began to tell us about his years at boarding school. In one story he climbed over a wall at night to buy ice cream and met the headmaster, who was buying ice {{3}} too. We laughed so loudly that our neighbour came to see what was happening. She had used all her own {{4}}, so we gave her three of ours. At half past nine the lights came back. My father looked at his tablet for a moment and put it down again. 'Where was I?' he asked, and he told us the end of the {{5}}. The next evening each of us ate in front of a screen, and nobody sat down at the {{6}}.",
+        "answers": {
+          "1": "soup",
+          "2": "hand",
+          "3": "cream",
+          "4": "candles",
+          "5": "story",
+          "6": "table"
+        }
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "level": "B2",
+        "title": "Part 2. Read the article and choose the correct answer.",
+        "text": "Most visitors to the reeds at the edge of the lake bring binoculars. Nodir Hamidov brings a microphone in a grey fur cover that looks like a sleeping cat, and he spends the first hour doing nothing at all. 'You have to let the place forget you,' he says.\n\nNodir used to record advertisements in a city studio, where silence was something you paid for. He took up birds seven years ago, on a fishing trip, when he noticed that he could name every make of car that went past but not a single thing that was singing. He has since recorded more than two hundred species, and he sends his files to an online library of animal sounds, where anybody may use them.\n\nComparing his early recordings with recent ones from the same spot, he found something he had not been looking for. One small brown bird, which he had recorded every spring, was singing noticeably higher than before. A road had been opened nearby, and the low notes were being lost in the noise of lorries. The birds, it seemed, had moved to a part of the scale where they could still be heard.\n\nNodir does not describe himself as an expert. He has made embarrassing mistakes, including a rare owl, announced with great excitement, that was later identified as a gate. He has kept the file, and he plays it at the beginning of every talk he gives to schoolchildren. After that, he says, they are not afraid to guess.\n\nWhat he would most like to record can no longer be found in his area: a whole morning without engines. He has tried at four o'clock in winter, on national holidays and once after heavy snow. The longest he has managed is six minutes and ten seconds. He seldom plays it to an audience, because people become restless and think that something is broken.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why does Nodir do nothing for the first hour?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He needs time to choose his equipment."
+              },
+              {
+                "id": "B",
+                "text": "He likes to rest after the walk."
+              },
+              {
+                "id": "C",
+                "text": "He wants the animals to stop noticing him."
+              },
+              {
+                "id": "D",
+                "text": "He is waiting for other visitors to leave."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "2",
+            "prompt": "What made Nodir interested in birds?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Someone gave him a microphone."
+              },
+              {
+                "id": "B",
+                "text": "He realised how little he knew about them."
+              },
+              {
+                "id": "C",
+                "text": "He lost his job in the studio."
+              },
+              {
+                "id": "D",
+                "text": "He needed their songs for an advertisement."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "3",
+            "prompt": "What did Nodir discover when he compared his recordings?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Some birds had left the area for good."
+              },
+              {
+                "id": "B",
+                "text": "His early recordings were of surprisingly poor quality."
+              },
+              {
+                "id": "C",
+                "text": "The lake was quieter than it used to be."
+              },
+              {
+                "id": "D",
+                "text": "Some birds had adapted to the noise of traffic."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "4",
+            "prompt": "Why does he play children the recording of the gate?",
+            "options": [
+              {
+                "id": "A",
+                "text": "To make them comfortable about being wrong."
+              },
+              {
+                "id": "B",
+                "text": "To teach them what a rare owl sounds like."
+              },
+              {
+                "id": "C",
+                "text": "To show them how sensitive his microphone is."
+              },
+              {
+                "id": "D",
+                "text": "To warn them not to trust recordings."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "5",
+            "prompt": "Why has he never recorded the morning he would like?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He does not get up early enough."
+              },
+              {
+                "id": "B",
+                "text": "His equipment is not sensitive enough to do it well."
+              },
+              {
+                "id": "C",
+                "text": "Sooner or later there is always some traffic."
+              },
+              {
+                "id": "D",
+                "text": "The birds in the area are too loud."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "prompt": "What does the reaction to the six-minute recording suggest?",
+            "options": [
+              {
+                "id": "A",
+                "text": "People prefer to hear rare birds."
+              },
+              {
+                "id": "B",
+                "text": "People do not believe Nodir's story."
+              },
+              {
+                "id": "C",
+                "text": "People know little about recording."
+              },
+              {
+                "id": "D",
+                "text": "People are not used to silence."
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      },
+      {
+        "id": "r3",
+        "type": "headings",
+        "level": "B2",
+        "title": "Part 3. Choose the best heading for each paragraph. There are two headings you do not need.",
+        "headings": [
+          {
+            "id": "i",
+            "text": "When the old clothes ran out"
+          },
+          {
+            "id": "ii",
+            "text": "Harder to cheat"
+          },
+          {
+            "id": "iii",
+            "text": "Older than its famous inventor"
+          },
+          {
+            "id": "iv",
+            "text": "The first printed book"
+          },
+          {
+            "id": "v",
+            "text": "A signature inside the sheet"
+          },
+          {
+            "id": "vi",
+            "text": "Younger, but in worse condition"
+          },
+          {
+            "id": "vii",
+            "text": "A good story with little evidence"
+          },
+          {
+            "id": "viii",
+            "text": "The end of paper"
+          }
+        ],
+        "paragraphs": [
+          {
+            "id": "1",
+            "text": "Chinese histories credit a court official named Cai Lun, who presented his method to the emperor in the year 105. Archaeologists, however, have found scraps of paper that were made well before his birth. What Cai Lun probably did was improve an existing craft by adding cheap materials such as bark and old fishing nets.",
+            "answer": "iii"
+          },
+          {
+            "id": "2",
+            "text": "According to a well-known account, paper reached Central Asia after a battle in 751, when captured Chinese craftsmen were put to work in Samarkand. The tale appears in a book written centuries later, and some scholars point out that paper was already being used in the region by then. What nobody doubts is that the city's product became excellent and was sold far and wide.",
+            "answer": "vii"
+          },
+          {
+            "id": "3",
+            "text": "By the end of the eighth century the government in Baghdad had begun to use paper for its records. One reason was practical. Ink can be scraped off animal skin, so that a figure can be altered without anybody noticing, whereas on paper the damage is visible. For officials who collected taxes this was a considerable advantage.",
+            "answer": "ii"
+          },
+          {
+            "id": "4",
+            "text": "In the thirteenth century, papermakers in the Italian town of Fabriano began to bend a piece of wire into a simple shape and fix it to the frame on which the paper was formed. The layer was slightly thinner there, and the design appeared when it was held up to a window. It told the buyer whose work it was, and banknotes still use the same idea.",
+            "answer": "v"
+          },
+          {
+            "id": "5",
+            "text": "For centuries European paper was made from worn-out linen and cotton. As more people learned to read, there were simply not enough torn shirts, and manufacturers experimented with straw and other plants. The solution came in the 1840s, when a way was found of grinding wood into pulp. From then on, the raw material stood in the forest.",
+            "answer": "i"
+          },
+          {
+            "id": "6",
+            "text": "A novel from the 1880s often turns brown and breaks at a touch, while pages four hundred years older remain white and strong. The cheap process of the later period left acid in the paper, and the acid has been eating it ever since. Libraries now spend large sums on treating such volumes or copying them before they crumble.",
+            "answer": "vi"
+          }
+        ]
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Read the text and choose the correct answer.",
+        "text": "In the 1990s two psychologists set up a tasting table in a Californian supermarket. On some occasions it offered twenty-four kinds of jam, on others only six. The larger display attracted more people, but those who had stopped at the smaller one were about ten times as likely to buy a jar. The study, published in 2000, soon escaped from the academic journals. It was quoted in bestsellers and business courses, and it gave scientific support to a feeling many people recognised: that too many options leave us unable to choose at all.\n\nOther scientists were less sure. When a group of them gathered the results of some fifty experiments on the subject in 2010, the effect, taken as a whole, was close to zero. In some studies more choice had indeed discouraged people; in others it had pleased them; in many it had made no difference. It would be easy to tell this as the story of a charming idea killed by dull statistics. That would be to repeat the original error, which was to look for a single rule.\n\nAn average of zero may conceal two opposite truths. Later work has asked when a wide choice becomes a burden, and the answers are rather sensible. It does so when the options are hard to compare, when the decision itself is difficult and, above all, when we do not know what we want. Somebody who comes in for apricot jam is not troubled by the other twenty-three. Somebody who wants 'a nice present' is.\n\nThe jam table thus teaches two lessons, only one of which is about shopping. The other concerns the life of a finding once it has left the laboratory. The first version travels because it is simple and slightly surprising; the corrections, being neither, are left at the station. A reader who meets a striking result would do well to ask not whether it is true, but how often, for whom, and who has checked.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "What was the effect of the larger display of jam?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It sold more jars than the smaller one."
+              },
+              {
+                "id": "B",
+                "text": "It drew attention but led to few purchases."
+              },
+              {
+                "id": "C",
+                "text": "It made customers taste every kind of jam."
+              },
+              {
+                "id": "D",
+                "text": "It persuaded people to buy more expensive jam."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "prompt": "What did the review published in 2010 find?",
+            "options": [
+              {
+                "id": "A",
+                "text": "There was no consistent effect across the studies."
+              },
+              {
+                "id": "B",
+                "text": "The original results had been invented by the authors."
+              },
+              {
+                "id": "C",
+                "text": "Most customers are pleased by more choice."
+              },
+              {
+                "id": "D",
+                "text": "Too few experiments had been carried out."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "3",
+            "prompt": "According to the writer, what was 'the original error'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Testing only one kind of product."
+              },
+              {
+                "id": "B",
+                "text": "Paying too little attention to statistics."
+              },
+              {
+                "id": "C",
+                "text": "Choosing a shop with unusual customers."
+              },
+              {
+                "id": "D",
+                "text": "Expecting one rule to fit every situation."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "4",
+            "prompt": "Who would find a wide choice most difficult, according to the text?",
+            "options": [
+              {
+                "id": "A",
+                "text": "A person who always buys the same brand."
+              },
+              {
+                "id": "B",
+                "text": "A person with no clear idea of what to buy."
+              },
+              {
+                "id": "C",
+                "text": "A person who knows a great deal about the product."
+              },
+              {
+                "id": "D",
+                "text": "A person who does not enjoy shopping."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "5",
+            "prompt": "Why, in the writer's view, are the corrections 'left at the station'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They usually turn out to be mistaken."
+              },
+              {
+                "id": "B",
+                "text": "They are published several years too late."
+              },
+              {
+                "id": "C",
+                "text": "They are less striking than the first claim."
+              },
+              {
+                "id": "D",
+                "text": "They are kept secret by the researchers."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "prompt": "What does the writer advise readers to do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Ask under what conditions a result is true."
+              },
+              {
+                "id": "B",
+                "text": "Avoid popular books about psychology."
+              },
+              {
+                "id": "C",
+                "text": "Trust an average more than a single study."
+              },
+              {
+                "id": "D",
+                "text": "Believe a result only if it is not surprising."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "type": "dialogues",
+        "level": "B1",
+        "title": "Part 1. Listen to six short conversations. Choose the correct answer for each.",
+        "items": [
+          {
+            "id": "1",
+            "script": "Woman: I've put the meeting in the small room.\nMan: There'll be nine of us, though.\nWoman: Two are joining by video, and Helen's on holiday.\nMan: In that case there'll even be a spare chair.",
+            "prompt": "What does the man finally think about the room?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It is too small for the meeting."
+              },
+              {
+                "id": "B",
+                "text": "It has too few chairs in it."
+              },
+              {
+                "id": "C",
+                "text": "It is big enough for them."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "2",
+            "script": "Man: I'd almost finished the book when I left it on the plane.\nWoman: Oh no. Do you want to know how it ends?\nMan: Don't you dare! I've ordered another copy.",
+            "prompt": "What does the man want to do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Borrow the woman's copy of the book."
+              },
+              {
+                "id": "B",
+                "text": "Find out the ending for himself."
+              },
+              {
+                "id": "C",
+                "text": "Ask the airline to look for the book."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "3",
+            "script": "Woman: The gardener says the tree is healthy, but its roots are getting under the house.\nMan: So it has to go?\nWoman: He can cut the roots on this side. It's risky for the tree, but it's worth a try.",
+            "prompt": "What are they probably going to do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Try to save the tree."
+              },
+              {
+                "id": "B",
+                "text": "Have the tree cut down."
+              },
+              {
+                "id": "C",
+                "text": "Plant the tree somewhere else."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "script": "Man: You speak to your mother every day?\nWoman: Only for two minutes. She asks what I've eaten, I ask about her knees, and we hang up.\nMan: It doesn't sound like much.\nWoman: You'd be surprised. If I miss a day, neither of us can sleep.",
+            "prompt": "What does the woman mean?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The calls have become boring."
+              },
+              {
+                "id": "B",
+                "text": "The short calls matter to both of them."
+              },
+              {
+                "id": "C",
+                "text": "She would like to call less often."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "5",
+            "script": "Woman: Did they accept your article?\nMan: In a way. They like the idea, but they want it half as long, and by tomorrow.\nWoman: That's good news, isn't it?\nMan: Ask me tomorrow.",
+            "prompt": "How does the man feel about the news?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He is not sure he can do what they want."
+              },
+              {
+                "id": "B",
+                "text": "He is sorry that they disliked his idea."
+              },
+              {
+                "id": "C",
+                "text": "He is delighted with the changes."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "6",
+            "script": "Man: I'll have the fish, please.\nWoman: I'm sorry, we've just sold the last one. The chicken's very popular.\nMan: I had chicken for lunch. What would you order?\nWoman: Honestly? The mushroom pie, if you've got twenty minutes.\nMan: I'm in no hurry.",
+            "prompt": "What will the man probably eat?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Fish."
+              },
+              {
+                "id": "B",
+                "text": "Chicken."
+              },
+              {
+                "id": "C",
+                "text": "Pie."
+              }
+            ],
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "type": "notes",
+        "level": "B1",
+        "title": "Part 2. Listen to a teacher at a pottery weekend. Complete the notes with ONE word or a number.",
+        "script": "Good morning, and welcome to the two-day pottery weekend. I'm Helen, and this is my studio. Everything you need is on your table, but let me tell you how the weekend works. This morning we'll make bowls by hand, without the wheel. People are often disappointed to hear that, but your fingers have to understand the clay before a machine starts turning it. The wheels come out after lunch. Please take off your rings now, because clay gets into them, and that's no good for the clay or for the gold. Keep your hands damp but not wet. If there's a puddle on the table, you're using too much water. When your piece is finished, write your name on the bottom. Use a needle, not a pencil, because pencil disappears in the heat. Tomorrow afternoon, when the pieces are a little harder, we'll cut a pattern into them. You won't take anything home on Sunday. The clay has to dry for a week before it goes into the kiln, our big oven, and about one piece in ten cracks, so I'd advise you to make two of whatever you like best. You can collect your work after the fifteenth, or we can post it, but if it breaks on the way, I'm afraid that's your bad luck. Colours are included in the price. You can have white, green or dark blue. Lunch is at one, and there's an apron for everybody behind the door.",
+        "notes": [
+          {
+            "id": "1",
+            "before": "This morning: make",
+            "after": "by hand",
+            "answers": [
+              "bowls"
+            ]
+          },
+          {
+            "id": "2",
+            "before": "Before you start, take off your",
+            "after": "",
+            "answers": [
+              "rings"
+            ]
+          },
+          {
+            "id": "3",
+            "before": "Write your name on the piece with a",
+            "after": "",
+            "answers": [
+              "needle"
+            ]
+          },
+          {
+            "id": "4",
+            "before": "Drying time: a",
+            "after": "",
+            "answers": [
+              "week"
+            ]
+          },
+          {
+            "id": "5",
+            "before": "Make two, because one piece in",
+            "after": "cracks",
+            "answers": [
+              "ten",
+              "10"
+            ]
+          },
+          {
+            "id": "6",
+            "before": "Aprons: behind the",
+            "after": "",
+            "answers": [
+              "door"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "level": "B2",
+        "title": "Part 3. Listen to two students talking about their reading. Choose the correct answer.",
+        "script": "Timur: I've finished the reading for Thursday already. All four articles.\nLaura: Four? When did you have time for that?\nTimur: I put them into that program that writes summaries. Half a page each. I had it done before lunch.\nLaura: So you haven't finished the reading. You've finished the summaries.\nTimur: Does it matter? The main ideas are there.\nLaura: I did the same with the second article last night, and then I read it properly, because something bothered me. The summary says the new teaching method works.\nTimur: Well, yes. That's the whole point of it.\nLaura: In the article, it works for children who can already read. For the others, it actually made things worse. That's in the middle of page nine, and the program left it out.\nTimur: Seriously? I was going to use that as my main example.\nLaura: You'd have looked rather silly. Professor Lane wrote a reply to that very article.\nTimur: All right, I take your point. But I can't read sixty pages by Thursday. I'm working tomorrow.\nLaura: I'm not saying never use it. I'd use it to decide which ones to read. The first and the last are really about the same thing, so you could skip one of them.\nTimur: And then read the others from beginning to end?\nLaura: I'd start with the discussion at the end. That's where people admit what went wrong.\nTimur: You sound like my mother, telling me to read every line before I sign anything.\nLaura: Your mother's never had to defend an argument in front of Professor Lane.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "What is Laura's first criticism of Timur?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Reading summaries is not the same as reading articles."
+              },
+              {
+                "id": "B",
+                "text": "Four articles are not enough for the class."
+              },
+              {
+                "id": "C",
+                "text": "He has done the work in too much of a hurry to remember it."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "2",
+            "prompt": "What did Laura find on page nine?",
+            "options": [
+              {
+                "id": "A",
+                "text": "A mistake in one of the figures."
+              },
+              {
+                "id": "B",
+                "text": "An important limit to the method."
+              },
+              {
+                "id": "C",
+                "text": "A reply from their own professor."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "3",
+            "prompt": "Why would Timur's example have been embarrassing?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He had not read the question carefully."
+              },
+              {
+                "id": "B",
+                "text": "Another student had already chosen the same example."
+              },
+              {
+                "id": "C",
+                "text": "The professor knows that article very well."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "4",
+            "prompt": "How does Laura think the program should be used?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Only for articles that are easy."
+              },
+              {
+                "id": "B",
+                "text": "To check notes that students have made."
+              },
+              {
+                "id": "C",
+                "text": "To choose what deserves careful reading."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "prompt": "Why does Laura suggest starting with the end of an article?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The authors discuss its weaknesses there."
+              },
+              {
+                "id": "B",
+                "text": "It is the shortest part of the article."
+              },
+              {
+                "id": "C",
+                "text": "It repeats the main ideas in simple words."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "6",
+            "prompt": "What does Laura suggest about Professor Lane?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The professor gives students too much to read."
+              },
+              {
+                "id": "B",
+                "text": "The professor is not easy to convince."
+              },
+              {
+                "id": "C",
+                "text": "The professor agrees with Timur's mother."
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Listen to part of a lecture. Choose the correct answer.",
+        "script": "Somewhere near this building there's probably a path which nobody planned. You'll know the kind. A thin line of bare earth cuts across the grass, where the official pavement goes round the corner. Planners call them desire paths, and I want to argue that they're among the most honest documents a city produces.\nThink about how we usually find out what people want. We hold a meeting, and those who come are the ones with free evenings. We hand out a survey, and people tell us what they'd like to think they do. A desire path has neither problem. No one is trying to make a good impression on a lawn. Each person who crosses it casts a tiny vote with their feet.\nSo what should the people in charge do about it? The instinctive response is a fence, or a sign, and it's remarkable how quickly a second path appears round the end of the fence. A wiser approach, which some universities are said to have tried, is to put down grass, wait a few months, and then pave the lines that the students have drawn.\nI like this story, but I'd like to add a warning, because it can make the crowd sound wiser than it is. A path shows where many people went. It says nothing about those who could not go. A person in a wheelchair leaves no mark on a muddy slope. A parent with a pram takes the long way round, silently. And sometimes the grass really does matter more than the twenty seconds saved, if, for example, something rare is growing there.\nThe sensible planner, then, reads the line in the grass as a question rather than an instruction. Why here? What did we get wrong? And who is missing from this picture? The shoes have given their evidence. That doesn't mean they should also be the judge.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why does the speaker call desire paths 'honest documents'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They are drawn on official maps."
+              },
+              {
+                "id": "B",
+                "text": "They are made by professional planners."
+              },
+              {
+                "id": "C",
+                "text": "They show what people really do."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "2",
+            "prompt": "What problem with surveys does the speaker mention?",
+            "options": [
+              {
+                "id": "A",
+                "text": "People do not describe themselves accurately."
+              },
+              {
+                "id": "B",
+                "text": "Very few of the surveys are returned."
+              },
+              {
+                "id": "C",
+                "text": "Only people with free time are able to answer them."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "3",
+            "prompt": "According to the speaker, what happens when a fence is built?",
+            "options": [
+              {
+                "id": "A",
+                "text": "People go back to walking on the official pavement."
+              },
+              {
+                "id": "B",
+                "text": "People find another way across the grass."
+              },
+              {
+                "id": "C",
+                "text": "People write to the city to complain."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "4",
+            "prompt": "Why does the speaker mention a person in a wheelchair?",
+            "options": [
+              {
+                "id": "A",
+                "text": "To show that such paths can be dangerous."
+              },
+              {
+                "id": "B",
+                "text": "To explain why paths must be paved quickly."
+              },
+              {
+                "id": "C",
+                "text": "To show that the paths do not represent everyone."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "prompt": "When would the speaker protect the grass from walkers?",
+            "options": [
+              {
+                "id": "A",
+                "text": "When the grass has only just been planted."
+              },
+              {
+                "id": "B",
+                "text": "When there is something valuable growing in it."
+              },
+              {
+                "id": "C",
+                "text": "When the official pavement is in very good condition."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "6",
+            "prompt": "What does the speaker mean by the last two sentences?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They offer useful evidence but should not decide everything."
+              },
+              {
+                "id": "B",
+                "text": "They are a better guide than meetings and should replace them."
+              },
+              {
+                "id": "C",
+                "text": "Planners should pave them unless this would cost too much."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "input": {
+      "from": "Elyor Nazarov, Customer Service Manager, Blue Lamp Books",
+      "subject": "Your order of six books",
+      "body": "Dear customer,\n\nThank you for your order. Unfortunately, two of the six books are out of stock and will not arrive for about five weeks. We can send the other four now and the rest later, replace the missing books with similar ones, or return your money. Please tell us which solution you prefer, by what date you need the books, and whether you have had any other problems with our website.\n\nElyor Nazarov, Customer Service Manager"
+    },
+    "task11": "You and a friend ordered these books together as a present for your teacher. Write an email to your friend. Say how you feel about the news and what you want to do. Write about 50 words.",
+    "task12": "Write an email to the customer service manager. Explain why the delay is a problem, answer his questions and say what you would like the shop to do. Write 120-150 words.",
+    "part2": "You are writing an article for an online magazine about culture. The topic is: 'Traditional crafts should be kept alive, even when machines can make the same things faster and more cheaply.' Give your opinion, consider the arguments against it and support your ideas with examples. Write 180-200 words."
+  },
+  "speaking": {
+    "part11": [
+      "How much sleep do you usually need, and do you get it?",
+      "Tell me about a journey you remember well.",
+      "What do you like to read, on paper or on a screen?"
+    ],
+    "part12": {
+      "scene": "Picture A: a large open office where about twenty people are working at computers, close to one another. Picture B: a farmer driving a tractor alone across a wide field.",
+      "questions": [
+        "Describe and compare the two pictures. What do you see?",
+        "What are the good and bad sides of working outdoors?",
+        "Why do fewer young people want to work in farming today?"
+      ]
+    },
+    "part2": {
+      "scene": "A picture of people in a metro carriage, all reading the news on their phones except for one old man with a newspaper.",
+      "questions": [
+        "Tell me about a piece of news that surprised you.",
+        "What are the advantages and disadvantages of getting news from social media?",
+        "How can people decide whether a piece of news is true?"
+      ]
+    },
+    "part3": {
+      "statement": "Exploring space is a waste of money.",
+      "for": [
+        "There are poor and hungry people on Earth",
+        "Missions often fail and cannot be repeated",
+        "Most people never see any benefit from it"
+      ],
+      "against": [
+        "Satellites help with weather forecasts and navigation",
+        "New technology from space is used in daily life",
+        "It encourages young people to study science"
+      ]
+    }
+  }
+}

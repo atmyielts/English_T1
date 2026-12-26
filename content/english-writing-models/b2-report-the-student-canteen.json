@@ -1,0 +1,10 @@
+{
+  "slug": "b2-report-the-student-canteen",
+  "level": "B2",
+  "answer_text": "Report on the Student Canteen\n\nPurpose\nThis report presents the results of a survey of 80 students and suggests how the canteen could be improved this year.\n\nFindings\nThe canteen is clearly important: 52 of the students eat there at least three times a week. Price does not seem to be the main concern, as 48 respondents are happy with what they pay. The queue is a different matter. About three quarters of the students (61) think it is too long between 12 and 1, and the average wait on the five days we measured was 17 minutes. Finally, 29 students would like more dishes without meat.\n\nMain problem\nMost complaints are about waiting, not about food. Many students have only an hour for lunch, so 17 minutes in a queue is a large part of their break.\n\nRecommendations\n1. The unused coffee counter near the entrance should be opened from 12 to 2 for cold food, such as salads and sandwiches. It already has electricity, and anyone who doesn't need a hot meal could leave the main queue.\n2. At least two of the dishes at this counter should contain no meat. This would also answer the request for meat-free food and leave the main menu unchanged.\n\nWe suggest measuring the queue again after one month to see whether the wait has become shorter.",
+  "notes": [
+    "Headings match the task, so a busy reader can find each part.",
+    "Numbers are turned into meaning: ‘a large part of their break’.",
+    "Both recommendations respect the limit that the kitchen cannot grow."
+  ]
+}

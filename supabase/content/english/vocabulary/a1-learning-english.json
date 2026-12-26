@@ -1,0 +1,237 @@
+{
+  "item": {
+    "title": "Learning English",
+    "description": "Words you need in every English lesson and when you study at home.",
+    "slug": "a1-learning-english",
+    "level": "A1",
+    "status": "published",
+    "sort_order": 500,
+    "topic": "learning a language"
+  },
+  "children": [
+    {
+      "word": "learn",
+      "part_of_speech": "verb",
+      "definition": "To study something new and keep it in your head.",
+      "example": "I learn five new English words every day.",
+      "translation_ru": "учить, изучать",
+      "translation_uz": "oʻrganmoq",
+      "collocations": [
+        "learn English",
+        "learn new words",
+        "learn to swim"
+      ],
+      "word_family": [
+        {
+          "word": "learner",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "know",
+      "part_of_speech": "verb",
+      "definition": "To have the answer in your head.",
+      "example": "I know the answer! It's seven.",
+      "translation_ru": "знать",
+      "translation_uz": "bilmoq",
+      "collocations": [
+        "know the answer",
+        "know how to swim",
+        "I don't know"
+      ],
+      "word_family": [
+        {
+          "word": "knowledge",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "remember",
+      "part_of_speech": "verb",
+      "definition": "To keep something in your head.",
+      "example": "I can't remember his name. Is it Akmal or Anvar?",
+      "translation_ru": "помнить",
+      "translation_uz": "eslamoq, eslab qolmoq",
+      "collocations": [
+        "remember a name",
+        "remember to call",
+        "always remember"
+      ]
+    },
+    {
+      "word": "forget",
+      "part_of_speech": "verb",
+      "definition": "To lose something from your head, such as a name or a number.",
+      "example": "I always forget new words if I don't write them down.",
+      "translation_ru": "забывать",
+      "translation_uz": "unutmoq, esdan chiqarmoq",
+      "collocations": [
+        "forget a word",
+        "forget to call",
+        "don't forget"
+      ]
+    },
+    {
+      "word": "mean",
+      "part_of_speech": "verb",
+      "definition": "To be another way to say the same thing.",
+      "example": "What does this word mean in Uzbek?",
+      "translation_ru": "означать, значить",
+      "translation_uz": "anglatmoq",
+      "collocations": [
+        "what does it mean?",
+        "mean the same thing",
+        "mean something different"
+      ],
+      "word_family": [
+        {
+          "word": "meaning",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "spell",
+      "part_of_speech": "verb",
+      "definition": "To say or write the letters of a word one by one.",
+      "example": "How do you spell your name? Is it with an I or a Y?",
+      "translation_ru": "называть или писать по буквам",
+      "translation_uz": "harflab aytmoq yoki yozmoq",
+      "collocations": [
+        "spell a word",
+        "spell your name",
+        "spell it, please"
+      ],
+      "word_family": [
+        {
+          "word": "spelling",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "say",
+      "part_of_speech": "verb",
+      "definition": "To speak some words.",
+      "example": "Please say it again. I can't hear you.",
+      "translation_ru": "сказать, говорить",
+      "translation_uz": "aytmoq",
+      "collocations": [
+        "say hello",
+        "say it again",
+        "say a word"
+      ],
+      "word_family": [
+        {
+          "word": "saying",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "ask",
+      "part_of_speech": "verb",
+      "definition": "To use a question when you want to know something.",
+      "example": "If you don't understand, ask your teacher.",
+      "translation_ru": "спрашивать",
+      "translation_uz": "soʻramoq",
+      "collocations": [
+        "ask a question",
+        "ask the teacher",
+        "ask for help"
+      ]
+    },
+    {
+      "word": "try",
+      "part_of_speech": "verb",
+      "definition": "To do something and see if you can.",
+      "example": "I can't open this bottle. Can you try?",
+      "translation_ru": "пытаться, попробовать",
+      "translation_uz": "urinib koʻrmoq, harakat qilmoq",
+      "collocations": [
+        "try again",
+        "try to speak",
+        "try hard"
+      ]
+    },
+    {
+      "word": "word",
+      "part_of_speech": "noun",
+      "definition": "You say or write many of these to make a sentence.",
+      "example": "\"Cat\" is a short word. It has only three letters.",
+      "translation_ru": "слово",
+      "translation_uz": "soʻz",
+      "collocations": [
+        "a new word",
+        "a long word",
+        "an English word"
+      ]
+    },
+    {
+      "word": "language",
+      "part_of_speech": "noun",
+      "definition": "English, Russian and Uzbek are examples of this.",
+      "example": "She speaks three languages: Uzbek, Tajik and Russian.",
+      "translation_ru": "язык",
+      "translation_uz": "til",
+      "collocations": [
+        "a foreign language",
+        "learn a language",
+        "speak two languages"
+      ]
+    },
+    {
+      "word": "mistake",
+      "part_of_speech": "noun",
+      "definition": "Something you do or write that is not right.",
+      "example": "There is a mistake here: two and two is not five.",
+      "translation_ru": "ошибка",
+      "translation_uz": "xato",
+      "collocations": [
+        "make a mistake",
+        "a spelling mistake",
+        "a small mistake"
+      ]
+    },
+    {
+      "word": "easy",
+      "part_of_speech": "adjective",
+      "definition": "Not hard; you can do it with no problem.",
+      "example": "This test is easy. I can finish it in five minutes.",
+      "translation_ru": "лёгкий, простой",
+      "translation_uz": "oson",
+      "collocations": [
+        "an easy question",
+        "easy to learn",
+        "very easy"
+      ],
+      "word_family": [
+        {
+          "word": "easily",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "difficult",
+      "part_of_speech": "adjective",
+      "definition": "Hard to do or understand.",
+      "example": "This question is difficult, and nobody knows the answer.",
+      "translation_ru": "трудный",
+      "translation_uz": "qiyin",
+      "collocations": [
+        "a difficult question",
+        "difficult to understand",
+        "a difficult word"
+      ],
+      "word_family": [
+        {
+          "word": "difficulty",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "item": {
+    "slug": "b1-the-wrong-name-on-the-cake",
+    "title": "The Wrong Name on the Cake",
+    "level": "B1",
+    "prompt_text": "You work in a small bakery. A customer called Madina has written to complain. She ordered a birthday cake for her son Emir. The cake said ‘Amir’, and it arrived 40 minutes late, when the guests were already there. You have checked the order: Madina wrote the name correctly, and the mistake was yours. The driver was late because he had the wrong house number. Your boss says you can offer her half of the price back or a free cake. Write a reply. Apologise, explain what happened without making excuses, make the offer, and say what you will do differently.",
+    "genre": "reply to a complaint",
+    "audience": "Madina, a customer of the bakery",
+    "target_grammar": "Past simple for what happened; passive: was written; will for promises",
+    "target_structure": "Thank and apologise + what went wrong + the offer + what will change + ending",
+    "target_vocabulary": [
+      "apologise",
+      "order",
+      "mistake",
+      "delivery",
+      "offer",
+      "choose",
+      "in future",
+      "refund"
+    ],
+    "expected_length_min": 120,
+    "expected_length_max": 160,
+    "checklist": [
+      {
+        "point": "Apologise clearly",
+        "keywords": [
+          "sorry",
+          "apologise",
+          "apologize",
+          "apologies"
+        ]
+      },
+      {
+        "point": "Explain the mistake with the name",
+        "keywords": [
+          "name",
+          "amir",
+          "emir",
+          "spelling",
+          "letter"
+        ]
+      },
+      {
+        "point": "Explain why the cake was late",
+        "keywords": [
+          "late",
+          "driver",
+          "house number",
+          "address"
+        ]
+      },
+      {
+        "point": "Offer her a choice",
+        "keywords": [
+          "half",
+          "free cake",
+          "refund",
+          "choose",
+          "money back",
+          "offer"
+        ]
+      },
+      {
+        "point": "Say what you will do differently",
+        "keywords": [
+          "in future",
+          "from now on",
+          "now we",
+          "will check",
+          "we have started",
+          "next time",
+          "before it leaves"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 404
+  },
+  "children": []
+}

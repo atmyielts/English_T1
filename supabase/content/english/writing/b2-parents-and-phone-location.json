@@ -1,0 +1,92 @@
+{
+  "item": {
+    "slug": "b2-parents-and-phone-location",
+    "title": "Should Parents See Where You Are?",
+    "level": "B2",
+    "prompt_text": "Many phones let parents see on a map where their children are. A local youth newspaper wants a column that answers this question: ‘Should parents be able to follow the location of their teenage children?’ Both teenagers and parents will read it. Write the column. Take a clear position, support it with reasons and an example, deal fairly with the strongest argument against you, and suggest something families could actually do.",
+    "genre": "opinion column",
+    "audience": "Teenagers and parents who read a local youth newspaper",
+    "target_grammar": "Modals of obligation and permission; concession; rhetorical questions",
+    "target_structure": "Opening scene or claim → position → reasons → the other side → practical suggestion",
+    "target_vocabulary": [
+      "location",
+      "privacy",
+      "trust",
+      "safety",
+      "track",
+      "agree",
+      "independence",
+      "secretly",
+      "emergency"
+    ],
+    "expected_length_min": 190,
+    "expected_length_max": 250,
+    "checklist": [
+      {
+        "point": "Take a clear position",
+        "keywords": [
+          "i think",
+          "i believe",
+          "in my view",
+          "should",
+          "my answer"
+        ]
+      },
+      {
+        "point": "Support it with reasons",
+        "keywords": [
+          "because",
+          "reason",
+          "trust",
+          "independen",
+          "first"
+        ]
+      },
+      {
+        "point": "Give an example",
+        "keywords": [
+          "for example",
+          "in my class",
+          "my friend",
+          "my cousin",
+          "my mother",
+          "my father",
+          "a friend",
+          "a boy",
+          "a girl",
+          "imagine",
+          "once"
+        ]
+      },
+      {
+        "point": "Deal fairly with the argument against you",
+        "keywords": [
+          "of course",
+          "it is true",
+          "admittedly",
+          "i understand",
+          "however",
+          "on the other hand",
+          "parents worry"
+        ]
+      },
+      {
+        "point": "Suggest something families could do",
+        "keywords": [
+          "families",
+          "agree",
+          "could",
+          "rule",
+          "together",
+          "switch",
+          "try"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 408
+  },
+  "children": []
+}

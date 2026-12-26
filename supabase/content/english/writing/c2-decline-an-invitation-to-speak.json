@@ -1,0 +1,89 @@
+{
+  "item": {
+    "slug": "c2-decline-an-invitation-to-speak",
+    "title": "Decline an Invitation to Speak",
+    "level": "C2",
+    "prompt_text": "Dr Whitfield, who gave you your first chance as a young teacher, has invited you to give the main speech at her education conference. The subject she suggests is ‘Teaching Everything Through Games’, because of an article you wrote five years ago. You no longer believe what you wrote: when you tried the method for two years, pupils enjoyed the lessons but remembered no more than others. Write to Dr Whitfield. Decline the invitation without embarrassing her or yourself, tell her honestly why, and offer something that might actually be more useful to her.",
+    "genre": "diplomatic email",
+    "audience": "Dr Whitfield, the organiser of an education conference",
+    "target_grammar": "Politeness strategies; mixed conditionals; carefully graded modality",
+    "target_structure": "Gratitude that is specific → the answer → the reason → alternatives → a warm, unforced close",
+    "target_vocabulary": [
+      "honoured",
+      "decline",
+      "gratitude",
+      "alternative",
+      "misled",
+      "slot",
+      "obliged",
+      "candid",
+      "on reflection",
+      "prompt"
+    ],
+    "expected_length_min": 210,
+    "expected_length_max": 280,
+    "checklist": [
+      {
+        "point": "Thank her in a way that is specific to her",
+        "keywords": [
+          "thank you",
+          "honoured",
+          "grateful",
+          "you gave me",
+          "indebted"
+        ]
+      },
+      {
+        "point": "Decline the invitation clearly",
+        "keywords": [
+          "decline",
+          "cannot accept",
+          "can't accept",
+          "say no",
+          "saying no",
+          "turn down",
+          "the wrong person",
+          "unable to"
+        ]
+      },
+      {
+        "point": "Explain honestly what has changed",
+        "keywords": [
+          "no longer",
+          "remember",
+          "article",
+          "two years",
+          "evidence"
+        ]
+      },
+      {
+        "point": "Offer a useful alternative",
+        "keywords": [
+          "instead",
+          "alternative",
+          "suggest",
+          "recommend",
+          "workshop",
+          "i could",
+          "would be glad"
+        ]
+      },
+      {
+        "point": "Leave the relationship stronger",
+        "keywords": [
+          "hope",
+          "look forward",
+          "whatever you decide",
+          "warm",
+          "in any case",
+          "always"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C2"
+    },
+    "sort_order": 406
+  },
+  "children": []
+}

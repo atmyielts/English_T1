@@ -1,0 +1,72 @@
+{
+  "item": {
+    "slug": "a1-yesterday-evening",
+    "title": "Your Evening Yesterday",
+    "level": "A1",
+    "prompt_text": "Tell a friend about yesterday evening. Say where you were, who was with you, two things you did, and what time you went to bed.",
+    "prompt_type": "storytelling",
+    "task_type": "story",
+    "target_duration_seconds": 45,
+    "target_grammar": "was / were; past simple of common verbs: went, had, watched",
+    "fluency_objective": "Use 'then' and 'after that' to go from one part of the evening to the next.",
+    "pronunciation_objective": "Say 'watched' with one beat: /wɒtʃt/. The -ed is not an extra beat.",
+    "target_vocabulary": [
+      "yesterday evening",
+      "I was at home",
+      "we had",
+      "I watched",
+      "then",
+      "after that",
+      "I went to bed"
+    ],
+    "cues": [
+      {
+        "text": "where you were",
+        "keywords": [
+          "i was at",
+          "was at home",
+          "i was in",
+          "we were at",
+          "at home"
+        ]
+      },
+      {
+        "text": "who was with you",
+        "keywords": [
+          "with my",
+          "family",
+          "friend",
+          "alone",
+          "parents",
+          "brother",
+          "sister"
+        ]
+      },
+      {
+        "text": "what you did",
+        "keywords": [
+          "watched",
+          "had",
+          "played",
+          "cooked",
+          "went to the",
+          "listened",
+          "studied",
+          "washed"
+        ]
+      },
+      {
+        "text": "when you went to bed",
+        "keywords": [
+          "went to bed",
+          "went to sleep",
+          "o'clock"
+        ]
+      }
+    ],
+    "model_opening": "Yesterday evening, I was at home with my grandfather.",
+    "model_answer": "Yesterday evening, I was at home with my grandfather. My parents were at a wedding. We had rice and salad for dinner, and I washed the plates. Then I watched an old film with my grandfather. It was in black and white! He was very happy, but I was sleepy. After that, we had tea and played chess, and he was the winner again. I went to bed at eleven o'clock. It was a quiet evening, and I liked it.",
+    "sort_order": 413
+  },
+  "children": []
+}

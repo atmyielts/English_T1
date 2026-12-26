@@ -1,0 +1,74 @@
+{
+  "item": {
+    "slug": "a1-no-hot-water",
+    "title": "No Hot Water in Flat 8",
+    "level": "A1",
+    "prompt_text": "You live in flat 8. This morning there is no hot water in the kitchen or in the bathroom. The cold water is fine. You are at home after 6 p.m. Write a message to your landlord, Mr Yusupov. Tell him about the problem, say when it started, ask him to come and say when you are at home.",
+    "genre": "message to a landlord",
+    "audience": "Your landlord, Mr Yusupov",
+    "target_grammar": "There is / there isn't; can you…?; time words",
+    "target_structure": "Hello + the problem + when it started + a request + when I am at home + thank you",
+    "target_vocabulary": [
+      "hot water",
+      "kitchen",
+      "bathroom",
+      "problem",
+      "this morning",
+      "at home",
+      "please"
+    ],
+    "expected_length_min": 25,
+    "expected_length_max": 50,
+    "checklist": [
+      {
+        "point": "Say what the problem is",
+        "keywords": [
+          "no hot water",
+          "isn't any hot water",
+          "is not any hot water",
+          "water is cold",
+          "hot water"
+        ]
+      },
+      {
+        "point": "Say when it started",
+        "keywords": [
+          "this morning",
+          "since",
+          "yesterday",
+          "last night",
+          "it started",
+          "problem started",
+          "started today"
+        ]
+      },
+      {
+        "point": "Ask him to come and look at it",
+        "keywords": [
+          "can you come",
+          "could you come",
+          "please come",
+          "can you look",
+          "can you help",
+          "can you send"
+        ]
+      },
+      {
+        "point": "Say when you are at home",
+        "keywords": [
+          "after 6",
+          "after six",
+          "6 p.m",
+          "6 pm",
+          "this evening",
+          "six o'clock"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 392
+  },
+  "children": []
+}

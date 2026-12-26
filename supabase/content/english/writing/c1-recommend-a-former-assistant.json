@@ -1,0 +1,86 @@
+{
+  "item": {
+    "slug": "c1-recommend-a-former-assistant",
+    "title": "Recommend a Former Assistant",
+    "level": "C1",
+    "prompt_text": "You manage a small conference centre. Your former assistant, Shahnoza Latipova, worked with you for eighteen months and has applied for a job as a coordinator at a logistics firm. The firm has asked you for a letter of recommendation and wants to hear about her strengths, one weakness and how she deals with pressure. These are the facts: she redesigned the booking spreadsheet, and double bookings fell from about eight a month to one; she used to take on too much work herself but learned to share it; on the day of a large event the caterer cancelled and she found another one in two hours. Write the letter. It should be warm, honest and specific.",
+    "genre": "letter of recommendation",
+    "audience": "The hiring manager of a logistics firm",
+    "target_grammar": "Past simple and past perfect; relative clauses; measured praise",
+    "target_structure": "Who I am and how I know her → main achievement → pressure → weakness and growth → recommendation",
+    "target_vocabulary": [
+      "recommend",
+      "assistant",
+      "initiative",
+      "reliable",
+      "delegate",
+      "colleague",
+      "under pressure",
+      "without hesitation",
+      "coordinator"
+    ],
+    "expected_length_min": 220,
+    "expected_length_max": 280,
+    "checklist": [
+      {
+        "point": "Say who you are and how long you worked together",
+        "keywords": [
+          "eighteen months",
+          "18 months",
+          "manage",
+          "worked with me",
+          "my assistant"
+        ]
+      },
+      {
+        "point": "Describe her main achievement with evidence",
+        "keywords": [
+          "double bookings",
+          "spreadsheet",
+          "eight"
+        ]
+      },
+      {
+        "point": "Show how she deals with pressure",
+        "keywords": [
+          "caterer",
+          "two hours",
+          "pressure",
+          "calm"
+        ]
+      },
+      {
+        "point": "Be honest about a weakness and how it changed",
+        "keywords": [
+          "weakness",
+          "too much",
+          "delegat",
+          "share"
+        ]
+      },
+      {
+        "point": "Connect her strengths to the new job",
+        "keywords": [
+          "coordinator",
+          "logistics",
+          "your firm",
+          "the role",
+          "this position"
+        ]
+      },
+      {
+        "point": "Recommend her clearly",
+        "keywords": [
+          "recommend",
+          "without hesitation",
+          "confident"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 409
+  },
+  "children": []
+}

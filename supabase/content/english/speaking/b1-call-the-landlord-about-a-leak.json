@@ -1,0 +1,71 @@
+{
+  "item": {
+    "slug": "b1-call-the-landlord-about-a-leak",
+    "title": "Call the Landlord About a Leak",
+    "level": "B1",
+    "prompt_text": "Water is coming through the bathroom ceiling of the flat you rent. Call your landlord. Explain what has happened and what you have already done, say why it can't wait, ask him to send someone, and agree when you will be at home.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 90,
+    "target_grammar": "present perfect for recent events and results: water has come through, I've turned off…",
+    "fluency_objective": "Report the facts in order: what you saw, what you did, what you need now.",
+    "pronunciation_objective": "Sound serious but not angry: speak at a steady speed and let your voice fall at the end of each fact.",
+    "target_vocabulary": [
+      "there's a leak",
+      "it's getting worse",
+      "I've already",
+      "turn off the electricity",
+      "it can't wait",
+      "send someone",
+      "I'll be at home"
+    ],
+    "cues": [
+      {
+        "text": "what has happened",
+        "keywords": [
+          "leak",
+          "water",
+          "ceiling",
+          "wet"
+        ]
+      },
+      {
+        "text": "what you have already done",
+        "keywords": [
+          "i've already",
+          "i've put",
+          "bucket",
+          "turned off",
+          "i've gone",
+          "i've called",
+          "photos"
+        ]
+      },
+      {
+        "text": "why it can't wait",
+        "keywords": [
+          "getting worse",
+          "can't wait",
+          "urgent",
+          "dangerous",
+          "worried",
+          "afraid"
+        ]
+      },
+      {
+        "text": "your request and the time",
+        "keywords": [
+          "send someone",
+          "plumber",
+          "could you",
+          "i'll be at home",
+          "i'm at home"
+        ]
+      }
+    ],
+    "model_opening": "Hello, Mr Hasanov, it's Lola from flat fifteen.",
+    "model_answer": "Hello, Mr Hasanov, it's Lola from flat fifteen. I'm sorry to call so early, but there's a leak in the bathroom. I noticed a small wet mark on the ceiling last night, and this morning water is coming through, right next to the lamp. I've already put a bucket under it, and I've gone upstairs, but nobody opened the door. I've also turned off the electricity in the bathroom, because I was worried about the lamp. It's getting worse. The bucket was full in an hour, so I'm afraid it can't wait until the weekend. Could you send someone today, please? And do you have a phone number for the people upstairs? Maybe they've gone away and left something open. I have to be at work from ten to two, but I'll be at home after half past two. If the plumber can only come in the morning, my neighbour has a key, and I'll ask her to let him in. I've taken some photos. I'll send them to you now so you can show him.",
+    "sort_order": 412
+  },
+  "children": []
+}

@@ -1,0 +1,77 @@
+{
+  "item": {
+    "slug": "a2-how-you-keep-fit",
+    "title": "How You Keep Fit",
+    "level": "A2",
+    "prompt_text": "Your doctor or trainer wants to know how active you are. Say what exercise or movement you do and how often, what you find difficult, and what you are going to change next month.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 60,
+    "target_grammar": "how often: once / twice / three times a week; be going to for plans",
+    "fluency_objective": "Put 'how often' at the end of the sentence: 'I swim twice a week.' Then add when or where.",
+    "pronunciation_objective": "In 'I'm going to swim', keep 'to' short and weak, /tə/, and put the stress on 'swim'.",
+    "target_vocabulary": [
+      "twice a week",
+      "every day",
+      "I walk to work",
+      "hardly ever",
+      "the hardest part",
+      "I'm going to",
+      "at least"
+    ],
+    "cues": [
+      {
+        "text": "what you do",
+        "keywords": [
+          "walk",
+          "swim",
+          "run",
+          "gym",
+          "football",
+          "cycle",
+          "exercise",
+          "dance",
+          "yoga",
+          "play"
+        ]
+      },
+      {
+        "text": "how often you do it",
+        "keywords": [
+          "a week",
+          "every day",
+          "once",
+          "twice",
+          "times a",
+          "every morning",
+          "hardly ever"
+        ]
+      },
+      {
+        "text": "what is difficult",
+        "keywords": [
+          "hard",
+          "difficult",
+          "problem",
+          "tired",
+          "boring",
+          "no time",
+          "don't have time"
+        ]
+      },
+      {
+        "text": "what you are going to change",
+        "keywords": [
+          "going to",
+          "next month",
+          "want to",
+          "plan to"
+        ]
+      }
+    ],
+    "model_opening": "I'm not very sporty, but I try to move every day.",
+    "model_answer": "I'm not very sporty, but I try to move every day. I walk to work, and that takes about twenty-five minutes. I go swimming twice a week, on Tuesdays and Saturdays, in the pool behind my old school. I hardly ever run because I find it boring. The hardest part is winter. It's dark when I finish work, so I sit on the sofa and stay there! Next month, I'm going to change two things. I'm going to use the stairs, and I live on the sixth floor. And I'm going to swim with my cousin. We want to do at least one kilometre each time.",
+    "sort_order": 406
+  },
+  "children": []
+}

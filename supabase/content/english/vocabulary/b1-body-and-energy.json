@@ -1,0 +1,265 @@
+{
+  "item": {
+    "title": "Body and energy",
+    "description": "Talk about how you live, how you sleep and how much energy you have.",
+    "slug": "b1-body-and-energy",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 550,
+    "topic": "health and lifestyle"
+  },
+  "children": [
+    {
+      "word": "stress",
+      "part_of_speech": "noun",
+      "definition": "The bad feeling of pressure from too much work or too many problems.",
+      "example": "Too much stress at work can make it hard to sleep.",
+      "translation_ru": "стресс",
+      "translation_uz": "stress, asabiy zoʻriqish",
+      "collocations": [
+        "under stress",
+        "stress at work",
+        "deal with stress"
+      ],
+      "word_family": [
+        {
+          "word": "stressful",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "stressed",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "exhausted",
+      "part_of_speech": "adjective",
+      "definition": "Having no energy left at all.",
+      "example": "After a twelve-hour shift, she was so exhausted that she couldn't eat.",
+      "translation_ru": "измученный, без сил",
+      "translation_uz": "holdan toygan",
+      "collocations": [
+        "completely exhausted",
+        "look exhausted",
+        "exhausted after work"
+      ],
+      "word_family": [
+        {
+          "word": "exhausting",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "exhaustion",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "breathe",
+      "part_of_speech": "verb",
+      "definition": "To take air into your body and let it out again.",
+      "example": "Close your eyes and breathe slowly through your nose.",
+      "translation_ru": "дышать",
+      "translation_uz": "nafas olmoq",
+      "collocations": [
+        "breathe deeply",
+        "breathe slowly",
+        "breathe through your nose"
+      ],
+      "word_family": [
+        {
+          "word": "breath",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "breathless",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "lose weight",
+      "part_of_speech": "phrase",
+      "definition": "To become thinner.",
+      "example": "He started swimming every day because he wanted to lose weight.",
+      "translation_ru": "похудеть",
+      "translation_uz": "ozmoq, vazn tashlamoq",
+      "collocations": [
+        "try to lose weight",
+        "lose weight slowly",
+        "want to lose weight"
+      ],
+      "word_family": [
+        {
+          "word": "weigh",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "lifestyle",
+      "part_of_speech": "noun",
+      "definition": "The way a person usually spends their days, including food, work and sport.",
+      "example": "She has a very active lifestyle: she cycles, swims and climbs.",
+      "translation_ru": "образ жизни",
+      "translation_uz": "turmush tarzi",
+      "collocations": [
+        "a healthy lifestyle",
+        "an active lifestyle",
+        "change your lifestyle"
+      ]
+    },
+    {
+      "word": "junk food",
+      "part_of_speech": "noun",
+      "definition": "Burgers, crisps and other things to eat that are quick but bad for you.",
+      "example": "If you eat junk food every day, you will soon feel tired and heavy.",
+      "translation_ru": "вредная еда, фастфуд",
+      "translation_uz": "zararli yeguliklar, fastfud",
+      "collocations": [
+        "eat junk food",
+        "too much junk food",
+        "give up junk food"
+      ]
+    },
+    {
+      "word": "allergic",
+      "part_of_speech": "adjective",
+      "definition": "Becoming ill if you eat, touch or breathe a certain thing.",
+      "example": "I'm allergic to nuts, so I always read the label on food.",
+      "translation_ru": "страдающий аллергией",
+      "translation_uz": "allergiyasi bor",
+      "collocations": [
+        "allergic to nuts",
+        "allergic to cats",
+        "an allergic reaction"
+      ],
+      "word_family": [
+        {
+          "word": "allergy",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "fall asleep",
+      "part_of_speech": "phrase",
+      "definition": "To go from being awake to sleeping.",
+      "example": "I often fall asleep on the sofa in front of the TV.",
+      "translation_ru": "заснуть",
+      "translation_uz": "uxlab qolmoq",
+      "collocations": [
+        "fall asleep quickly",
+        "fall asleep in class",
+        "can't fall asleep"
+      ]
+    },
+    {
+      "word": "dizzy",
+      "part_of_speech": "adjective",
+      "definition": "Feeling that everything around you is turning.",
+      "example": "I stood up too fast and felt dizzy for a moment.",
+      "translation_ru": "чувствующий головокружение",
+      "translation_uz": "boshi aylangan",
+      "collocations": [
+        "feel dizzy",
+        "get dizzy",
+        "suddenly dizzy"
+      ],
+      "word_family": [
+        {
+          "word": "dizziness",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "infection",
+      "part_of_speech": "noun",
+      "definition": "An illness that bacteria or viruses cause in a part of the body.",
+      "example": "Wash the cut with clean water so you don't get an infection.",
+      "translation_ru": "инфекция, заражение",
+      "translation_uz": "infeksiya",
+      "collocations": [
+        "an ear infection",
+        "a serious infection",
+        "get an infection"
+      ],
+      "word_family": [
+        {
+          "word": "infect",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "infectious",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "swallow",
+      "part_of_speech": "verb",
+      "definition": "To make food or drink go down your throat.",
+      "example": "My throat hurts so much that I can't swallow anything.",
+      "translation_ru": "глотать",
+      "translation_uz": "yutmoq",
+      "collocations": [
+        "swallow a tablet",
+        "swallow your food",
+        "hard to swallow"
+      ]
+    },
+    {
+      "word": "painkiller",
+      "part_of_speech": "noun",
+      "definition": "A medicine that stops something from hurting for a few hours.",
+      "example": "My tooth hurt all night, so I took a painkiller.",
+      "translation_ru": "обезболивающее",
+      "translation_uz": "ogʻriq qoldiruvchi dori",
+      "collocations": [
+        "take a painkiller",
+        "a strong painkiller",
+        "need a painkiller"
+      ]
+    },
+    {
+      "word": "balanced",
+      "part_of_speech": "adjective",
+      "definition": "Having the right amounts of different things.",
+      "example": "A balanced meal has some vegetables, some meat or beans and some rice or bread.",
+      "translation_ru": "сбалансированный",
+      "translation_uz": "muvozanatli, toʻgʻri tuzilgan",
+      "collocations": [
+        "a balanced meal",
+        "a balanced diet",
+        "well balanced"
+      ],
+      "word_family": [
+        {
+          "word": "balance",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "energetic",
+      "part_of_speech": "adjective",
+      "definition": "Very active and able to do a lot.",
+      "example": "My grandmother is 75 but so energetic that she dances at every wedding.",
+      "translation_ru": "энергичный",
+      "translation_uz": "sergʻayrat, gʻayratli",
+      "collocations": [
+        "an energetic child",
+        "feel energetic",
+        "energetic and cheerful"
+      ],
+      "word_family": [
+        {
+          "word": "energetically",
+          "part_of_speech": "adverb"
+        }
+      ]
+    }
+  ]
+}

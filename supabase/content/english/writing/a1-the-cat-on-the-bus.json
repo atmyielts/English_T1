@@ -1,0 +1,77 @@
+{
+  "item": {
+    "slug": "a1-the-cat-on-the-bus",
+    "title": "The Cat on the Bus",
+    "level": "A1",
+    "prompt_text": "Write a very short story for your class magazine. Yesterday you were on the bus. There was a small cat under your seat! Say where you were, say what the cat looked like, say what you or other people did, and tell us how the story ended.",
+    "genre": "short story",
+    "audience": "Readers of your class magazine",
+    "target_grammar": "Past simple: was, saw, gave, said, went",
+    "target_structure": "Where I was + the cat + what happened + the end",
+    "target_vocabulary": [
+      "yesterday",
+      "bus",
+      "seat",
+      "under",
+      "small",
+      "saw",
+      "gave",
+      "happy"
+    ],
+    "expected_length_min": 35,
+    "expected_length_max": 60,
+    "checklist": [
+      {
+        "point": "Say where you were",
+        "keywords": [
+          "bus"
+        ]
+      },
+      {
+        "point": "Say what the cat looked like",
+        "keywords": [
+          "grey",
+          "gray",
+          "black",
+          "white",
+          "orange",
+          "brown",
+          "small cat",
+          "little cat",
+          "eyes",
+          "thin",
+          "fat"
+        ]
+      },
+      {
+        "point": "Say what you or other people did",
+        "keywords": [
+          "gave",
+          "said",
+          "asked",
+          "took",
+          "looked at",
+          "stopped",
+          "called",
+          "laughed",
+          "opened"
+        ]
+      },
+      {
+        "point": "Say how the story ended",
+        "keywords": [
+          "went home",
+          "at the end",
+          "in the end",
+          "happy",
+          "got off"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "A1"
+    },
+    "sort_order": 398
+  },
+  "children": []
+}

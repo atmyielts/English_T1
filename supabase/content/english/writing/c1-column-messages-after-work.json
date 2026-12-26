@@ -1,0 +1,88 @@
+{
+  "item": {
+    "slug": "c1-column-messages-after-work",
+    "title": "Column: Messages After Work",
+    "level": "C1",
+    "prompt_text": "A business website for young professionals has asked you for a column with the working title ‘Should you answer work messages in the evening?’. Many of its readers are in their first or second job and are afraid of looking lazy. Write the column. Take a position, use at least one situation your readers will recognise, admit what is difficult about your advice for somebody junior, and leave them with something they could try this week.",
+    "genre": "opinion column",
+    "audience": "Young professionals who read a business website",
+    "target_grammar": "Direct address; rhetorical contrast; conditionals; imperatives for advice",
+    "target_structure": "A recognisable scene → position → complication → practical suggestion → closing line",
+    "target_vocabulary": [
+      "urgent",
+      "reply",
+      "available",
+      "expectation",
+      "junior",
+      "habit",
+      "boundary",
+      "reputation",
+      "schedule"
+    ],
+    "expected_length_min": 240,
+    "expected_length_max": 310,
+    "checklist": [
+      {
+        "point": "Open with a situation readers will recognise",
+        "keywords": [
+          "phone",
+          "message",
+          "evening",
+          "dinner",
+          "11 p.m",
+          "ten o'clock",
+          "at night"
+        ]
+      },
+      {
+        "point": "Take a clear position",
+        "keywords": [
+          "my advice",
+          "i think",
+          "i believe",
+          "should",
+          "don't answer",
+          "do not answer",
+          "the answer"
+        ]
+      },
+      {
+        "point": "Admit what is difficult for a junior person",
+        "keywords": [
+          "junior",
+          "new job",
+          "easy to say",
+          "your boss",
+          "afraid",
+          "first job",
+          "power",
+          "risk"
+        ]
+      },
+      {
+        "point": "Give something they can try this week",
+        "keywords": [
+          "this week",
+          "try",
+          "ask",
+          "schedule",
+          "agree",
+          "tomorrow"
+        ]
+      },
+      {
+        "point": "Finish with a line people will remember",
+        "keywords": [
+          "morning",
+          "sleep",
+          "after all"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 408
+  },
+  "children": []
+}

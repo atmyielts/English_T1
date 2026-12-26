@@ -1,0 +1,204 @@
+{
+  "item": {
+    "title": "Phrasal Verbs for Essays and Discussion",
+    "description": "Add phrasal verbs that are common in good journalism and serious discussion, not only in casual talk.",
+    "slug": "c1-phrasal-verbs-for-essays-and-discussion",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 570,
+    "topic": "advanced phrasal verbs"
+  },
+  "children": [
+    {
+      "word": "bring about",
+      "part_of_speech": "phrasal verb",
+      "definition": "To make a change happen.",
+      "example": "A single letter from a pupil helped to bring about a change in the school rules.",
+      "translation_ru": "вызвать, осуществить (перемены)",
+      "translation_uz": "yuzaga keltirmoq, sabab boʻlmoq",
+      "collocations": [
+        "bring about change",
+        "bring about an improvement",
+        "bring about reform"
+      ]
+    },
+    {
+      "word": "rule out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To decide that something is not possible or is not the cause.",
+      "example": "Engineers ruled out a software error and began to check the wiring.",
+      "translation_ru": "исключить (вероятность)",
+      "translation_uz": "istisno qilmoq, ehtimoldan chiqarmoq",
+      "collocations": [
+        "rule out the possibility",
+        "rule out a cause",
+        "cannot be ruled out"
+      ]
+    },
+    {
+      "word": "draw on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To use knowledge, experience or supplies that you already have.",
+      "example": "The novelist draws on her own childhood in a mining town.",
+      "translation_ru": "опираться на, черпать из",
+      "translation_uz": "tayanmoq (tajribaga, bilimga)",
+      "collocations": [
+        "draw on experience",
+        "draw on a source",
+        "draw on savings"
+      ]
+    },
+    {
+      "word": "live up to",
+      "part_of_speech": "phrasal verb",
+      "definition": "To be as good as people hoped or expected.",
+      "example": "The sequel did not live up to the promise of the first film.",
+      "translation_ru": "оправдать (ожидания)",
+      "translation_uz": "oqlamoq (ishonchni, kutilganini)",
+      "collocations": [
+        "live up to expectations",
+        "live up to its reputation",
+        "live up to a promise"
+      ]
+    },
+    {
+      "word": "boil down to",
+      "part_of_speech": "phrasal verb",
+      "definition": "To have one thing as the main point or cause.",
+      "example": "All their arguments boil down to money in the end.",
+      "translation_ru": "сводиться к",
+      "translation_uz": "borib taqalmoq",
+      "collocations": [
+        "boil down to one question",
+        "it all boils down to"
+      ]
+    },
+    {
+      "word": "come across as",
+      "part_of_speech": "phrasal verb",
+      "definition": "To seem to have a particular character when people meet or hear you.",
+      "example": "In emails he comes across as cold, but he is charming in person.",
+      "translation_ru": "производить впечатление",
+      "translation_uz": "taassurot qoldirmoq, ... boʻlib koʻrinmoq",
+      "collocations": [
+        "come across as rude",
+        "come across as confident"
+      ]
+    },
+    {
+      "word": "weigh up",
+      "part_of_speech": "phrasal verb",
+      "definition": "To think carefully about the good and bad sides before you decide.",
+      "example": "Weigh up the costs and benefits before you sign anything.",
+      "translation_ru": "взвесить (за и против)",
+      "translation_uz": "har tomonlama oʻylab koʻrmoq",
+      "collocations": [
+        "weigh up the options",
+        "weigh up the pros and cons",
+        "weigh up the risks"
+      ]
+    },
+    {
+      "word": "crack down on",
+      "part_of_speech": "phrasal verb",
+      "definition": "To start dealing with bad or illegal behaviour much more strictly.",
+      "example": "The city is cracking down on drivers who park on pavements.",
+      "translation_ru": "ужесточить меры против",
+      "translation_uz": "qattiq choralar koʻrmoq",
+      "collocations": [
+        "crack down on crime",
+        "crack down on cheating",
+        "crack down on illegal parking"
+      ],
+      "word_family": [
+        {
+          "word": "crackdown",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "opt out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To choose not to take part in something.",
+      "example": "Customers can opt out of marketing messages by clicking the link below.",
+      "translation_ru": "отказаться от участия",
+      "translation_uz": "ishtirok etishdan voz kechmoq",
+      "collocations": [
+        "opt out of a scheme",
+        "the right to opt out",
+        "choose to opt out"
+      ],
+      "word_family": [
+        {
+          "word": "opt-out",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "iron out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To remove small problems that are left in a plan or an agreement.",
+      "example": "We need one more meeting to iron out the last few details.",
+      "translation_ru": "устранить (мелкие разногласия)",
+      "translation_uz": "mayda muammolarni bartaraf qilmoq",
+      "collocations": [
+        "iron out the details",
+        "iron out problems",
+        "iron out differences"
+      ]
+    },
+    {
+      "word": "fall through",
+      "part_of_speech": "phrasal verb",
+      "definition": "To fail to happen, although it was planned or agreed.",
+      "example": "Our plans to rent a house by the sea may fall through at the last minute.",
+      "translation_ru": "сорваться (о плане, сделке)",
+      "translation_uz": "amalga oshmay qolmoq, barbod boʻlmoq",
+      "collocations": [
+        "a deal falls through",
+        "plans fall through"
+      ]
+    },
+    {
+      "word": "phase out",
+      "part_of_speech": "phrasal verb",
+      "definition": "To gradually stop using or providing something.",
+      "example": "Shops here are phasing out plastic bags over the next two years.",
+      "translation_ru": "постепенно выводить из употребления",
+      "translation_uz": "bosqichma-bosqich toʻxtatmoq",
+      "collocations": [
+        "phase out plastic",
+        "gradually phase out",
+        "phase out a system"
+      ]
+    },
+    {
+      "word": "play down",
+      "part_of_speech": "phrasal verb",
+      "definition": "To try to make something seem less important than it is.",
+      "example": "The captain played down his injury, but he could hardly walk.",
+      "translation_ru": "преуменьшать значение",
+      "translation_uz": "ahamiyatini kamaytirib koʻrsatmoq",
+      "collocations": [
+        "play down the risks",
+        "play down fears",
+        "play down the importance of"
+      ]
+    },
+    {
+      "word": "make up for",
+      "part_of_speech": "phrasal verb",
+      "definition": "To replace something bad or missing with something good.",
+      "example": "The wonderful last act makes up for the slow start of the play.",
+      "translation_ru": "компенсировать, наверстать",
+      "translation_uz": "oʻrnini qoplamoq",
+      "collocations": [
+        "make up for lost time",
+        "make up for a mistake",
+        "more than make up for"
+      ]
+    }
+  ]
+}

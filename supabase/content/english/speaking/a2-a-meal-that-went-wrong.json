@@ -1,0 +1,78 @@
+{
+  "item": {
+    "slug": "a2-a-meal-that-went-wrong",
+    "title": "A Meal That Went Wrong",
+    "level": "A2",
+    "prompt_text": "Tell a funny story about cooking or eating something that went wrong. Say who the meal was for, what you wanted to make, what the mistake was, and what people said or did.",
+    "prompt_type": "storytelling",
+    "task_type": "story",
+    "target_duration_seconds": 65,
+    "target_grammar": "past simple, negatives and questions in speech: 'What did you put in it?'",
+    "fluency_objective": "Use the real words people said, with 'he said' or 'she asked', to make the story quicker and funnier.",
+    "pronunciation_objective": "Change your voice a little when you say another person's words, so listeners know who is speaking.",
+    "target_vocabulary": [
+      "I wanted to make",
+      "for the first time",
+      "by mistake",
+      "looked the same",
+      "nobody said anything",
+      "we all laughed",
+      "we ordered"
+    ],
+    "cues": [
+      {
+        "text": "who the meal was for",
+        "keywords": [
+          "for my",
+          "for our",
+          "guests",
+          "friends",
+          "family",
+          "parents",
+          "boss"
+        ]
+      },
+      {
+        "text": "what you wanted to make",
+        "keywords": [
+          "wanted to make",
+          "wanted to cook",
+          "tried to make",
+          "cake",
+          "soup",
+          "rice",
+          "plov",
+          "pie",
+          "dinner"
+        ]
+      },
+      {
+        "text": "the mistake",
+        "keywords": [
+          "mistake",
+          "forgot",
+          "burned",
+          "burnt",
+          "too much",
+          "salt",
+          "wrong"
+        ]
+      },
+      {
+        "text": "what people said or did",
+        "keywords": [
+          "said",
+          "asked",
+          "laughed",
+          "ordered",
+          "ate it",
+          "smiled"
+        ]
+      }
+    ],
+    "model_opening": "Two years ago, I cooked dinner for my new boss and his wife.",
+    "model_answer": "Two years ago, I cooked dinner for my new boss and his wife. I wanted to make a chocolate cake for the first time. I watched a video three times, and the cake was beautiful! After the chicken, I brought it in. My boss took a big bite and stopped moving. Nobody said anything. Then his wife asked, very quietly, 'What did you put in it?' I tried it, and it was terrible. I used salt by mistake! We keep the salt and the sugar in two white boxes, and they looked the same to me. Then my boss said, 'Well, the chicken was very good,' and we all laughed. We ordered ice cream. Now the word SALT is on one box, in big red letters.",
+    "sort_order": 415
+  },
+  "children": []
+}

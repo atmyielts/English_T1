@@ -1,0 +1,178 @@
+{
+  "item": {
+    "title": "Reasons and results",
+    "description": "Connect your ideas clearly when you explain causes, results and conditions.",
+    "slug": "b1-reasons-and-results",
+    "level": "B1",
+    "status": "published",
+    "sort_order": 470,
+    "topic": "giving reasons"
+  },
+  "children": [
+    {
+      "word": "as a result",
+      "part_of_speech": "phrase",
+      "definition": "Because of what was just said.",
+      "example": "He didn't study at all. As a result, he failed the exam.",
+      "translation_ru": "в результате",
+      "translation_uz": "natijada",
+      "collocations": [
+        "as a result of the storm",
+        "as a result, we lost"
+      ],
+      "word_family": [
+        {
+          "word": "result",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "due to",
+      "part_of_speech": "preposition",
+      "definition": "Because of something.",
+      "example": "The flight was cancelled due to heavy snow.",
+      "translation_ru": "из-за, по причине",
+      "translation_uz": "tufayli, sababli",
+      "collocations": [
+        "due to bad weather",
+        "due to illness",
+        "due to the fact that"
+      ]
+    },
+    {
+      "word": "in order to",
+      "part_of_speech": "phrase",
+      "definition": "With the aim of doing something.",
+      "example": "She got up at five in order to catch the first train.",
+      "translation_ru": "для того чтобы",
+      "translation_uz": "... uchun, ...ish maqsadida",
+      "collocations": [
+        "in order to learn",
+        "in order to save money",
+        "in order to understand"
+      ]
+    },
+    {
+      "word": "although",
+      "part_of_speech": "conjunction",
+      "definition": "You use this before a fact that makes the main part of the sentence surprising.",
+      "example": "Although it was raining, we decided to walk home.",
+      "translation_ru": "хотя",
+      "translation_uz": "garchi ...sa ham",
+      "collocations": [
+        "although it was late",
+        "although I tried",
+        "although he is young"
+      ]
+    },
+    {
+      "word": "however",
+      "part_of_speech": "adverb",
+      "definition": "You use this to start a new sentence that says something different from the last one.",
+      "example": "The hotel was cheap. However, it was very far from the centre.",
+      "translation_ru": "однако",
+      "translation_uz": "biroq",
+      "collocations": [
+        "however, it is not easy",
+        "however, some people disagree"
+      ]
+    },
+    {
+      "word": "despite",
+      "part_of_speech": "preposition",
+      "definition": "Without being stopped by a problem.",
+      "example": "Despite the cold weather, hundreds of people came to the concert.",
+      "translation_ru": "несмотря на",
+      "translation_uz": "...ga qaramay",
+      "collocations": [
+        "despite the rain",
+        "despite his age",
+        "despite the fact that"
+      ]
+    },
+    {
+      "word": "unless",
+      "part_of_speech": "conjunction",
+      "definition": "Except if.",
+      "example": "You can't enter the building unless you have a pass.",
+      "translation_ru": "если не",
+      "translation_uz": "agar ...masa",
+      "collocations": [
+        "unless you hurry",
+        "unless it rains",
+        "unless something changes"
+      ]
+    },
+    {
+      "word": "in case",
+      "part_of_speech": "conjunction",
+      "definition": "Because something might happen, and you want to be ready for it.",
+      "example": "Take a sweater in case it gets cold in the evening.",
+      "translation_ru": "на случай если",
+      "translation_uz": "ehtiyot shart, ... boʻlib qolsa deb",
+      "collocations": [
+        "in case it rains",
+        "just in case",
+        "in case you need it"
+      ]
+    },
+    {
+      "word": "otherwise",
+      "part_of_speech": "adverb",
+      "definition": "If this does not happen.",
+      "example": "Write the number down now. Otherwise, you'll forget it.",
+      "translation_ru": "иначе, в противном случае",
+      "translation_uz": "aks holda, boʻlmasa",
+      "collocations": [
+        "hurry, otherwise we'll be late",
+        "do it now, otherwise you'll forget"
+      ]
+    },
+    {
+      "word": "purpose",
+      "part_of_speech": "noun",
+      "definition": "The aim of doing or making something.",
+      "example": "The purpose of this meeting is to choose a new team captain.",
+      "translation_ru": "цель, назначение",
+      "translation_uz": "maqsad",
+      "collocations": [
+        "the main purpose",
+        "the purpose of a visit",
+        "for this purpose"
+      ],
+      "word_family": [
+        {
+          "word": "purposeful",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "as long as",
+      "part_of_speech": "conjunction",
+      "definition": "Only if.",
+      "example": "You can borrow my bike as long as you bring it back tonight.",
+      "translation_ru": "при условии что",
+      "translation_uz": "...sharti bilan",
+      "collocations": [
+        "as long as you promise",
+        "as long as it's safe",
+        "as long as you want"
+      ]
+    },
+    {
+      "word": "rather than",
+      "part_of_speech": "preposition",
+      "definition": "Instead of something that you like less.",
+      "example": "I'd like to stay at home rather than go out in this heat.",
+      "translation_ru": "а не, вместо того чтобы",
+      "translation_uz": "...dan koʻra",
+      "collocations": [
+        "walk rather than drive",
+        "tea rather than coffee",
+        "rather than wait"
+      ]
+    }
+  ]
+}

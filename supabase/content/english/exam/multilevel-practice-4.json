@@ -1,0 +1,872 @@
+{
+  "id": "multilevel-practice-4",
+  "title": "Practice paper 4",
+  "level_focus": "B1",
+  "reading": {
+    "parts": [
+      {
+        "id": "r1",
+        "type": "gap_fill",
+        "level": "B1",
+        "title": "Part 1. Complete the text. Each missing word appears somewhere else in the text.",
+        "text": "My cousin hates travelling alone, so last summer I went with him to Khiva by night train. Four people shared each room. Our neighbours were a retired teacher and her small grandson, who wanted to sleep at the top. I had paid extra for that, but I gave it to the boy and took the lower {{1}} instead. The teacher opened a bag full of food and invited us to eat with her. We had brought only biscuits, but she said that on a train nobody should eat {{2}}. After dinner she taught us a card game, and her grandson won every {{3}}. At ten o'clock the lights went out. I tried to {{4}}, but the wheels were too loud, so I stood in the corridor and looked at the desert under the moon. In the morning a young man brought us tea, and I drank three glasses of {{5}} before we arrived. When we said goodbye, the teacher told us her address. In September we wrote that {{6}} on an envelope and posted a letter, and a week later she answered. My bed at home is much wider, but the company is not so good.",
+        "answers": {
+          "1": "bed",
+          "2": "alone",
+          "3": "game",
+          "4": "sleep",
+          "5": "tea",
+          "6": "address"
+        }
+      },
+      {
+        "id": "r2",
+        "type": "mcq",
+        "level": "B1",
+        "title": "Part 2. Read the article and choose the correct answer.",
+        "text": "For two years Sherzod Olimov worked in the office of a furniture company. The salary was regular and his desk was next to a window, but by four o'clock every afternoon he was watching the clock. The part of the week he really looked forward to was Saturday, when his cousins came to his flat to have their hair cut. He had learned by cutting his little brothers' hair one winter, when the only barber in the street was ill, and he had never asked anybody for money.\n\nOne of those cousins worked at a busy barber's shop near the railway station, and in May he mentioned that the owner, Mr Karim, was looking for a trainee. Sherzod expected to start cutting hair immediately. Instead, for the first six weeks he swept the floor, washed towels and watched. 'I thought it was a test of my patience,' he says. 'Later I understood. Mr Karim wanted me to see how he talked to people, because a customer who feels relaxed sits still.'\n\nHis income fell by almost half, and for two months his father did not say a word about the new job. Then one evening his father came into the shop without telling anyone, waited his turn and sat down in Sherzod's chair. 'He was silent until the end,' Sherzod remembers. 'Then he paid, like everyone else, and booked for the next month.'\n\nSherzod now has customers who ask for him by name. He does not dream of opening his own shop, at least not yet. What he wants to learn next is how to cut children's hair without tears. 'Adults tell you if they are unhappy,' he says. 'Children just run.'",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "How did Sherzod feel about his office job?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He disliked the place where he sat."
+              },
+              {
+                "id": "B",
+                "text": "He found the days there too long."
+              },
+              {
+                "id": "C",
+                "text": "He was not paid on time."
+              },
+              {
+                "id": "D",
+                "text": "He had more work than he could do."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "prompt": "How did Sherzod first learn to cut hair?",
+            "options": [
+              {
+                "id": "A",
+                "text": "By watching a barber in his street."
+              },
+              {
+                "id": "B",
+                "text": "By taking lessons from his cousin."
+              },
+              {
+                "id": "C",
+                "text": "By helping in a shop on Saturdays."
+              },
+              {
+                "id": "D",
+                "text": "By practising on his own brothers."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "3",
+            "prompt": "Why did Mr Karim make Sherzod watch at first?",
+            "options": [
+              {
+                "id": "A",
+                "text": "To show him how to treat customers."
+              },
+              {
+                "id": "B",
+                "text": "To find out how patient he was."
+              },
+              {
+                "id": "C",
+                "text": "To check that he was honest."
+              },
+              {
+                "id": "D",
+                "text": "To give him time to rest."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "prompt": "What does his father's visit to the shop show?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He wanted a haircut without paying."
+              },
+              {
+                "id": "B",
+                "text": "He was worried about the shop's prices."
+              },
+              {
+                "id": "C",
+                "text": "He had begun to accept his son's choice."
+              },
+              {
+                "id": "D",
+                "text": "He hoped his son would return to the office."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "prompt": "What would Sherzod like to do next?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Open a shop of his own."
+              },
+              {
+                "id": "B",
+                "text": "Start teaching a trainee."
+              },
+              {
+                "id": "C",
+                "text": "Work in a shop that pays a much better salary."
+              },
+              {
+                "id": "D",
+                "text": "Get better at working with young customers."
+              }
+            ],
+            "answer": "D"
+          },
+          {
+            "id": "6",
+            "prompt": "What does Sherzod mean by 'Children just run'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Children do not explain what is wrong."
+              },
+              {
+                "id": "B",
+                "text": "Children's haircuts take less time."
+              },
+              {
+                "id": "C",
+                "text": "Children come to the shop without parents."
+              },
+              {
+                "id": "D",
+                "text": "Children like to play in the shop."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      {
+        "id": "r3",
+        "type": "headings",
+        "level": "B2",
+        "title": "Part 3. Choose the best heading for each paragraph. There are two headings you do not need.",
+        "headings": [
+          {
+            "id": "i",
+            "text": "Choose the newest model you can afford"
+          },
+          {
+            "id": "ii",
+            "text": "Know what a fair price looks like"
+          },
+          {
+            "id": "iii",
+            "text": "Try everything while the owner is there"
+          },
+          {
+            "id": "iv",
+            "text": "Ask why it is being sold"
+          },
+          {
+            "id": "v",
+            "text": "Make sure it can really become yours"
+          },
+          {
+            "id": "vi",
+            "text": "Let the seller repair small faults"
+          },
+          {
+            "id": "vii",
+            "text": "Meet in a place that suits you"
+          },
+          {
+            "id": "viii",
+            "text": "Put the deal in writing"
+          }
+        ],
+        "paragraphs": [
+          {
+            "id": "1",
+            "text": "The same model can cost twice as much from one seller as from another, and the difference is not always a sign of quality. Spend an evening looking at twenty or so advertisements and write down the typical figure for the model, memory size and age you want. After that, an offer that is far below the average should make you careful rather than excited.",
+            "answer": "ii"
+          },
+          {
+            "id": "2",
+            "text": "'I got a new one as a present' and 'I need the money' are ordinary answers. Silence, or a story that changes while you talk, is not. A polite question about the phone's past often tells you more than the photographs do, and honest owners are usually happy to say how long they have had it.",
+            "answer": "iv"
+          },
+          {
+            "id": "3",
+            "text": "A café, the hall of a shopping centre or any other busy spot with good light and wifi is better than a car park in the evening. You can sit down, take your time and connect to the internet, and nobody feels under pressure. If the seller will only agree to a dark corner near his house, find another seller.",
+            "answer": "vii"
+          },
+          {
+            "id": "4",
+            "text": "Every phone has a fifteen-digit number, called the IMEI, which appears on the screen when you type *#06#. Compare it with the one on the box, and find out whether the phone has been reported as stolen or blocked. Then ask the owner to sign out of his or her account while you watch. A phone that is still connected to another person's account may be useless to you the next day.",
+            "answer": "v"
+          },
+          {
+            "id": "5",
+            "text": "Do not be satisfied with a bright screen. Put in your own SIM card and ring somebody. Take a photo with each camera, record your voice and play it back, plug in a charger, press every button and turn the sound up to the maximum. Five minutes of this may feel awkward, but it is cheaper than finding a silent microphone at home.",
+            "answer": "iii"
+          },
+          {
+            "id": "6",
+            "text": "When you have agreed, make a short note of the date, the price, the model and both names, and let each side photograph it. Keep the messages in which the seller described the phone as well. You will probably never look at any of this again, yet if the phone turns out to be different from what was promised, it is the only evidence you will have.",
+            "answer": "viii"
+          }
+        ]
+      },
+      {
+        "id": "r4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Read the text and choose the correct answer.",
+        "text": "Some years ago, according to a story that is often told by people who study queues, an airport in Houston was receiving a large number of complaints about the time passengers had to wait for their bags. The airport employed more baggage handlers, and the average wait fell to eight minutes, which was normal for the industry. The complaints continued. On looking more closely, the managers found that passengers needed only one minute to walk from the plane to the baggage hall and then spent seven minutes standing beside an empty belt. The solution was to move the arrival gates further away and send the bags to the most distant belt, so that passengers walked for six times as long. Complaints almost disappeared.\n\nThe anecdote is attractive because it seems to show that a wait is an experience as much as a quantity. Time that is occupied, even by something as dull as walking down a corridor, passes more quickly than time in which there is nothing to do. This is thought to be why there are mirrors beside so many lifts, and why restaurants hand out menus to people who have not yet been given a table. Uncertainty has the opposite effect. A patient who is told that the doctor is running half an hour late is irritated for a moment and then settles down; one who is told 'soon' remains on edge for the full thirty minutes.\n\nFairness, however, may matter more than either. People will put up with a long line provided that it moves in the right order, and will be furious about a short one in which somebody is served out of turn. Many banks and airports have for this reason replaced several parallel queues with a single winding one. It is not necessarily shorter, and it can look discouragingly long, but no one standing in it has to watch a luckier neighbour move ahead.\n\nThere is something slightly uncomfortable in all this. If impatience can be treated with mirrors and corridors, an organisation may be tempted to manage our feelings instead of dealing with the delay itself. The passengers in Houston did not, after all, receive their bags any sooner.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why did passengers go on complaining after more handlers were employed?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Their bags still took longer than at other airports."
+              },
+              {
+                "id": "B",
+                "text": "They had to walk too far to reach the baggage hall."
+              },
+              {
+                "id": "C",
+                "text": "They still spent most of the wait with nothing to do."
+              },
+              {
+                "id": "D",
+                "text": "The new handlers worked less carefully than the old ones."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "2",
+            "prompt": "What did the airport's final solution change?",
+            "options": [
+              {
+                "id": "A",
+                "text": "How long the bags took to arrive."
+              },
+              {
+                "id": "B",
+                "text": "How passengers spent the waiting time."
+              },
+              {
+                "id": "C",
+                "text": "How many people handled the bags."
+              },
+              {
+                "id": "D",
+                "text": "How passengers could make a complaint."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "3",
+            "prompt": "The example of the patient is used to show that",
+            "options": [
+              {
+                "id": "A",
+                "text": "not knowing how long a wait will be makes it harder to bear."
+              },
+              {
+                "id": "B",
+                "text": "delays caused by doctors annoy people more than other delays."
+              },
+              {
+                "id": "C",
+                "text": "people forget a delay as soon as it is over."
+              },
+              {
+                "id": "D",
+                "text": "patients are less patient than airline passengers."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "4",
+            "prompt": "What does 'on edge' mean in paragraph 2?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Bored but polite."
+              },
+              {
+                "id": "B",
+                "text": "Close to leaving."
+              },
+              {
+                "id": "C",
+                "text": "Tense and unable to relax."
+              },
+              {
+                "id": "D",
+                "text": "Angry with other patients."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "5",
+            "prompt": "According to the writer, what is the advantage of a single queue?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It takes less time than several separate queues."
+              },
+              {
+                "id": "B",
+                "text": "Nobody sees others being served before their turn."
+              },
+              {
+                "id": "C",
+                "text": "It makes the line look shorter than it really is."
+              },
+              {
+                "id": "D",
+                "text": "Customers can choose who will serve them."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "6",
+            "prompt": "How does the writer feel about these methods in the last paragraph?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Impressed by how cleverly they were designed."
+              },
+              {
+                "id": "B",
+                "text": "Annoyed with passengers who complain too much."
+              },
+              {
+                "id": "C",
+                "text": "Certain that they will soon stop working."
+              },
+              {
+                "id": "D",
+                "text": "Worried that real delays may simply be hidden."
+              }
+            ],
+            "answer": "D"
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "type": "dialogues",
+        "level": "B1",
+        "title": "Part 1. Listen to six short conversations. Choose the correct answer for each.",
+        "items": [
+          {
+            "id": "1",
+            "script": "Woman: You're early today. Did you finally buy the car?\nMan: No, the price went up again. My neighbour has started working near here, so he picks me up at the corner.\nWoman: Lucky you.\nMan: I pay for the petrol on Fridays, so it's fair.",
+            "prompt": "How does the man get to work now?",
+            "options": [
+              {
+                "id": "A",
+                "text": "In his own car."
+              },
+              {
+                "id": "B",
+                "text": "In his neighbour's car."
+              },
+              {
+                "id": "C",
+                "text": "In a taxi with some colleagues."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "script": "Man: Is this milk still good? It smells a little strange.\nWoman: The milk's fine, I opened it this morning. It's the fridge. Somebody left fish on the top shelf over the weekend.\nMan: Then let's clean it before lunch.",
+            "prompt": "What is causing the smell?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Some old fish."
+              },
+              {
+                "id": "B",
+                "text": "The milk."
+              },
+              {
+                "id": "C",
+                "text": "Today's lunch."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "3",
+            "script": "Woman: The teacher liked my essay, but I have to write the ending again.\nMan: Was it too short?\nWoman: No, it was too long, and she said I'd started talking about something completely new there.",
+            "prompt": "What was wrong with the ending of the essay?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It was too short."
+              },
+              {
+                "id": "B",
+                "text": "It repeated the beginning."
+              },
+              {
+                "id": "C",
+                "text": "It introduced a different subject."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "4",
+            "script": "Man: Good evening. I left a grey coat here on Monday, to be cleaned.\nWoman: Yes, it's ready, but I'm afraid one of the buttons came off. We can sew it on for you now, if you have ten minutes.\nMan: I can't leave my car out there. I'll take it as it is. My mother's good at that.",
+            "prompt": "Who will probably sew the button on?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The man's mother."
+              },
+              {
+                "id": "B",
+                "text": "The woman in the shop."
+              },
+              {
+                "id": "C",
+                "text": "The man himself."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "5",
+            "script": "Woman: You said the film was two hours long! It's nearly midnight.\nMan: I'm sorry. I checked the length, but I didn't know there would be half an hour of advertisements.\nWoman: Well, at least the story was good. I'd see it again, just not on a weekday.",
+            "prompt": "What is the woman unhappy about?",
+            "options": [
+              {
+                "id": "A",
+                "text": "The film had a weak story."
+              },
+              {
+                "id": "B",
+                "text": "The tickets were too expensive for her."
+              },
+              {
+                "id": "C",
+                "text": "The evening finished very late."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "script": "Man: Are you taking the red suitcase or the black one?\nWoman: The red one is bigger, but I can't carry it up the stairs when it's full. Besides, it's only three nights.\nMan: The other one, then.",
+            "prompt": "Why does the woman choose the black suitcase?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It looks nicer than the red one."
+              },
+              {
+                "id": "B",
+                "text": "It will be easier to carry."
+              },
+              {
+                "id": "C",
+                "text": "It has more space inside."
+              }
+            ],
+            "answer": "B"
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "type": "notes",
+        "level": "B1",
+        "title": "Part 2. Listen to a swimming teacher. Complete the notes with ONE word or a number.",
+        "script": "Hello, and thank you all for coming to this short meeting before the beginners' swimming course. I'm Daniel, and I'll be teaching you on Tuesday and Thursday evenings. We've got twelve people this time, so everyone will get some personal attention. Each lesson lasts forty-five minutes, but please come a quarter of an hour early, because you have to take a shower before you enter the water. Everybody must wear a cap. You can buy goggles at the front desk, although you won't need them for the first two weeks. We'll begin in the small pool, where the water reaches your chest, and we won't move to the deep one until every person in the group can float. Don't eat a big meal just before the class. A banana an hour earlier is fine. Lockers are free, but you need a coin to close the door, and you get it back afterwards. If you miss a lesson because you're ill, send me a message, and you can join the Saturday group that week. At the end of the course there's no exam. Instead, we all swim one length of the big pool together, and your families are welcome to watch.",
+        "notes": [
+          {
+            "id": "1",
+            "before": "Number of people in the group:",
+            "after": "",
+            "answers": [
+              "twelve",
+              "12"
+            ]
+          },
+          {
+            "id": "2",
+            "before": "Before you enter the water, take a",
+            "after": "",
+            "answers": [
+              "shower"
+            ]
+          },
+          {
+            "id": "3",
+            "before": "Everybody has to wear a",
+            "after": "",
+            "answers": [
+              "cap"
+            ]
+          },
+          {
+            "id": "4",
+            "before": "The group moves to the deep pool when everyone can",
+            "after": "",
+            "answers": [
+              "float"
+            ]
+          },
+          {
+            "id": "5",
+            "before": "To close your locker, you need a",
+            "after": "",
+            "answers": [
+              "coin"
+            ]
+          },
+          {
+            "id": "6",
+            "before": "If you miss a lesson, come on",
+            "after": "",
+            "answers": [
+              "saturday"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "type": "mcq",
+        "level": "B2",
+        "title": "Part 3. Listen to a brother and sister planning a family celebration. Choose the correct answer.",
+        "script": "Nina: Mum and Dad's thirtieth wedding anniversary is only three weeks away, and we still haven't decided anything.\nAdam: I thought we'd agreed on the restaurant by the river.\nNina: You agreed. I said I'd think about it. Fifty guests, loud music, Dad having to make a speech. He'd hate every minute.\nAdam: Mum wouldn't, though. She loves having everybody around her.\nNina: That's the difficulty. Whatever we choose, one of them is just being polite.\nAdam: What about something smaller? We could cook at their house, just for the close family.\nNina: And who ends up in the kitchen all day? Mum. You know she won't sit still while other people are cooking in her house.\nAdam: True. My place, then. There's room for twelve if we borrow some chairs, and I'll lock the kitchen door.\nNina: That could work. And the present? Please don't say a new television.\nAdam: I wasn't going to. I've found the photographer who took their wedding pictures. He's retired, but his son still has all the old films. There are about forty pictures our parents have never seen, because in those days they could only afford to print ten.\nNina: Adam, that's brilliant. Why didn't you start with that?\nAdam: Because I don't know yet whether he can print them in time. He's ringing me on Monday.\nNina: Then let's not tell anyone until he does. If it doesn't work, I'd rather nobody was disappointed.\nAdam: Fine. You write the guest list, and I'll find the chairs.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why is Nina against the restaurant?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It would cost the family too much."
+              },
+              {
+                "id": "B",
+                "text": "There is not enough time left to book a table."
+              },
+              {
+                "id": "C",
+                "text": "Their father would not enjoy the evening."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "2",
+            "prompt": "What does Nina mean when she says 'one of them is just being polite'?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Their parents like different kinds of party."
+              },
+              {
+                "id": "B",
+                "text": "Their parents do not want to celebrate at all."
+              },
+              {
+                "id": "C",
+                "text": "Their parents would rather choose the place themselves."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "3",
+            "prompt": "Why do they decide not to cook at their parents' house?",
+            "options": [
+              {
+                "id": "A",
+                "text": "There is not enough room for the guests."
+              },
+              {
+                "id": "B",
+                "text": "Their mother would end up doing the work."
+              },
+              {
+                "id": "C",
+                "text": "Their father prefers Adam's cooking."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "4",
+            "prompt": "What is special about the photographs Adam has found out about?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They were taken by a famous photographer."
+              },
+              {
+                "id": "B",
+                "text": "Their parents have not seen them before."
+              },
+              {
+                "id": "C",
+                "text": "They are the only pictures of the wedding."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "5",
+            "prompt": "Why did Adam not mention the present earlier?",
+            "options": [
+              {
+                "id": "A",
+                "text": "He wanted it to be a surprise for Nina."
+              },
+              {
+                "id": "B",
+                "text": "He thought a television was a better idea."
+              },
+              {
+                "id": "C",
+                "text": "He is not sure it will be ready."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "prompt": "What is Nina going to do?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Decide who to invite."
+              },
+              {
+                "id": "B",
+                "text": "Ring the photographer."
+              },
+              {
+                "id": "C",
+                "text": "Borrow some furniture."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "type": "mcq",
+        "level": "C1",
+        "title": "Part 4. Listen to part of a lecture. Choose the correct answer.",
+        "script": "If you ask people to picture a map of the world, most of them see the same one: a neat rectangle, with Greenland sitting at the top, looking about as large as Africa. In reality Africa is roughly fourteen times bigger. So it's tempting to say that the map is wrong, and plenty of people do say so. I'd like to suggest that this is the wrong complaint.\nThe surface of a ball cannot be made flat without stretching it somewhere. That isn't a failure of map-makers, it's geometry. Try pressing an orange peel onto a table. Every flat map of the world must therefore sacrifice something: the shape of countries, their size, the distances between them, or the directions. We should never ask whether a map distorts. We should ask what it distorts, and for whose benefit.\nOur familiar rectangle was published in the sixteenth century by Gerard Mercator, and he had a particular customer in mind. A sailor wants to draw a straight line between two ports, measure the angle, and follow that compass direction all the way. On Mercator's map, that works. The price is that everything far from the equator swells, and for a sailor crossing an ocean the price was well worth paying.\nThe trouble began when a tool for ships was hung on classroom walls. There, nobody was steering by it. Children simply absorbed the idea that northern countries are enormous and tropical ones rather modest. There are alternatives which show areas correctly, although they bend the shapes of the continents in ways that many people find ugly, and quite a few atlases now use compromises that get nothing exactly right and nothing badly wrong.\nMeanwhile, Mercator has had a second life. The street maps on your phone use a version of his method, because when you look closely at a crossroads, you want the corners to look like corners. For that job, it's still hard to beat.",
+        "questions": [
+          {
+            "id": "1",
+            "prompt": "Why does the speaker mention Greenland and Africa?",
+            "options": [
+              {
+                "id": "A",
+                "text": "To show that most people know very little about geography."
+              },
+              {
+                "id": "B",
+                "text": "To give an example of how a familiar map misleads us."
+              },
+              {
+                "id": "C",
+                "text": "To prove that early map-makers were careless."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "2",
+            "prompt": "What is the example of the orange peel meant to show?",
+            "options": [
+              {
+                "id": "A",
+                "text": "A round surface cannot be flattened without changing it."
+              },
+              {
+                "id": "B",
+                "text": "Maps should be printed on softer material."
+              },
+              {
+                "id": "C",
+                "text": "The earth is not the perfectly round ball that we imagine."
+              }
+            ],
+            "answer": "A"
+          },
+          {
+            "id": "3",
+            "prompt": "What made Mercator's map useful to sailors?",
+            "options": [
+              {
+                "id": "A",
+                "text": "It showed the true size of the oceans."
+              },
+              {
+                "id": "B",
+                "text": "It left out land far from the equator."
+              },
+              {
+                "id": "C",
+                "text": "It let them follow one compass direction."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "4",
+            "prompt": "According to the speaker, when did the problem begin?",
+            "options": [
+              {
+                "id": "A",
+                "text": "When sailors stopped using the map on their journeys."
+              },
+              {
+                "id": "B",
+                "text": "When the map was used for a new purpose."
+              },
+              {
+                "id": "C",
+                "text": "When other maps began to appear."
+              }
+            ],
+            "answer": "B"
+          },
+          {
+            "id": "5",
+            "prompt": "What does the speaker say about maps that show areas correctly?",
+            "options": [
+              {
+                "id": "A",
+                "text": "They are used in most of the atlases printed today."
+              },
+              {
+                "id": "B",
+                "text": "They are harder to print than others."
+              },
+              {
+                "id": "C",
+                "text": "Many people do not like the way they look."
+              }
+            ],
+            "answer": "C"
+          },
+          {
+            "id": "6",
+            "prompt": "Why do phone maps use a version of Mercator's method?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Small areas keep their true shape."
+              },
+              {
+                "id": "B",
+                "text": "The maps can be loaded more quickly."
+              },
+              {
+                "id": "C",
+                "text": "Large countries are shown at the right size."
+              }
+            ],
+            "answer": "A"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "input": {
+      "from": "Nodira Aliyeva, Course Coordinator, Riverside Evening School",
+      "subject": "Winter changes to your English course",
+      "body": "Dear students,\n\nFrom 10 January until the end of February, our evening classes will take place online because the heating in the building is being replaced. Lessons will also last one hour instead of two, but there will be four a week. Please tell us whether you will continue, which starting time suits you best, and what would help you to learn well from home.\n\nNodira Aliyeva, Course Coordinator"
+    },
+    "task11": "Write an email to your friend, who is in the same class. Tell your friend how you feel about the news and what you are going to do. Write about 50 words.",
+    "task12": "Write an email to the course coordinator. Say how you feel about the changes, answer her questions and suggest how the online lessons could be organised. Write 120-150 words.",
+    "part2": "You are writing a post for a blog read by students. The topic is: 'Young people should have a part-time job while they are still studying.' Write about the good and bad sides of this idea, give your own opinion and support it with examples. Write 180-200 words."
+  },
+  "speaking": {
+    "part11": [
+      "What did you enjoy doing when you were a small child?",
+      "What do you usually do in the first hour of your day?",
+      "Tell me about a friend you have known for a long time."
+    ],
+    "part12": {
+      "scene": "Picture A: four children playing football in the yard between two blocks of flats. Picture B: two children sitting on a sofa and playing a video game on a large television.",
+      "questions": [
+        "Describe and compare the two pictures. What do you see?",
+        "Why do many children today spend less time playing outside?",
+        "What can children learn from playing games together?"
+      ]
+    },
+    "part2": {
+      "scene": "A picture of a family carrying boxes and furniture out of an old house into a small lorry.",
+      "questions": [
+        "Tell me about a big change in your life or in your family's life.",
+        "What are the advantages and disadvantages of living in the same place all your life?",
+        "Why do some people enjoy change while others try to avoid it?"
+      ]
+    },
+    "part3": {
+      "statement": "Zoos should be closed.",
+      "for": [
+        "Large animals suffer in small spaces",
+        "Films can show animals in their natural homes",
+        "The money could protect wild places instead"
+      ],
+      "against": [
+        "Some rare species survive only because of zoos",
+        "City children can see real animals there",
+        "Scientists can study animals safely"
+      ]
+    }
+  }
+}

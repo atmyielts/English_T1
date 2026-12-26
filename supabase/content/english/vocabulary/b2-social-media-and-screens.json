@@ -1,0 +1,263 @@
+{
+  "item": {
+    "title": "Social Media and Screens",
+    "description": "Discuss apps, screens and online behaviour: what we watch, whom we follow and what we should believe.",
+    "slug": "b2-social-media-and-screens",
+    "level": "B2",
+    "status": "published",
+    "sort_order": 550,
+    "topic": "social media"
+  },
+  "children": [
+    {
+      "word": "influencer",
+      "part_of_speech": "noun",
+      "definition": "A person who is paid to recommend products to the many people who watch them online.",
+      "example": "The influencer was sent free shoes and asked to wear them in three videos.",
+      "translation_ru": "инфлюенсер, блогер",
+      "translation_uz": "ijtimoiy tarmoqdagi mashhur blogger",
+      "collocations": [
+        "a travel influencer",
+        "a social media influencer",
+        "work with influencers"
+      ],
+      "word_family": [
+        {
+          "word": "influence",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "follower",
+      "part_of_speech": "noun",
+      "definition": "A person who has chosen to see somebody's posts on social media.",
+      "example": "Her cooking page gained ten thousand followers after one video about plov.",
+      "translation_ru": "подписчик",
+      "translation_uz": "obunachi",
+      "collocations": [
+        "gain followers",
+        "lose followers",
+        "a loyal follower"
+      ],
+      "word_family": [
+        {
+          "word": "follow",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "following",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "algorithm",
+      "part_of_speech": "noun",
+      "definition": "A set of rules that a computer uses, for example to decide what to show you.",
+      "example": "Watch one cat video and the algorithm will offer you fifty more.",
+      "translation_ru": "алгоритм",
+      "translation_uz": "algoritm",
+      "collocations": [
+        "a search algorithm",
+        "the algorithm recommends",
+        "design an algorithm"
+      ],
+      "word_family": [
+        {
+          "word": "algorithmic",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "clickbait",
+      "part_of_speech": "noun",
+      "definition": "Headlines or pictures that promise something exciting only to make you open a page.",
+      "example": "\"You won't believe what this doctor eats\" is classic clickbait.",
+      "translation_ru": "кликбейт",
+      "translation_uz": "odamni aldab ochtiradigan sarlavha, klikbeyt",
+      "collocations": [
+        "a clickbait headline",
+        "fall for clickbait",
+        "pure clickbait"
+      ]
+    },
+    {
+      "word": "misinformation",
+      "part_of_speech": "noun",
+      "definition": "False facts that spread from person to person, whether or not anyone means to trick people.",
+      "example": "During the flood, misinformation about the bridge caused more trouble than the water.",
+      "translation_ru": "ложная информация",
+      "translation_uz": "notoʻgʻri maʼlumot",
+      "collocations": [
+        "spread misinformation",
+        "fight misinformation",
+        "online misinformation"
+      ],
+      "word_family": [
+        {
+          "word": "misinform",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "misinformed",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "screen time",
+      "part_of_speech": "noun phrase",
+      "definition": "The number of hours that you spend looking at a phone, computer or television.",
+      "example": "We agreed to limit screen time to one hour on school nights.",
+      "translation_ru": "экранное время",
+      "translation_uz": "ekran qarshisida oʻtkaziladigan vaqt",
+      "collocations": [
+        "limit screen time",
+        "reduce your screen time",
+        "daily screen time"
+      ]
+    },
+    {
+      "word": "scroll",
+      "part_of_speech": "verb",
+      "definition": "To move up or down a page on a screen in order to see more of it.",
+      "example": "Scroll to the bottom of the page and you'll find the contact number.",
+      "translation_ru": "прокручивать, листать",
+      "translation_uz": "varaqlamoq (ekranda), pastga-tepaga surmoq",
+      "collocations": [
+        "scroll down",
+        "scroll through your phone",
+        "endlessly scroll"
+      ]
+    },
+    {
+      "word": "stream",
+      "part_of_speech": "verb",
+      "definition": "To watch or listen to something directly from the internet without saving it first.",
+      "example": "We streamed the match on a laptop in the hotel lobby.",
+      "translation_ru": "смотреть или слушать онлайн, стримить",
+      "translation_uz": "internetdan toʻgʻridan-toʻgʻri tomosha qilmoq",
+      "collocations": [
+        "stream a film",
+        "stream music",
+        "stream live"
+      ],
+      "word_family": [
+        {
+          "word": "streaming",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "targeted advertising",
+      "part_of_speech": "noun phrase",
+      "definition": "Messages that sell things and are chosen for you because of what you do online.",
+      "example": "I searched for tents once, and targeted advertising has followed me for a month.",
+      "translation_ru": "таргетированная реклама",
+      "translation_uz": "foydalanuvchiga moslab koʻrsatiladigan reklama",
+      "collocations": [
+        "block targeted advertising",
+        "the use of targeted advertising"
+      ],
+      "word_family": [
+        {
+          "word": "target",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "advertise",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "advertiser",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "digital footprint",
+      "part_of_speech": "noun phrase",
+      "definition": "All the information about you that remains online after you use the internet.",
+      "example": "Employers may check your digital footprint, so think before you post.",
+      "translation_ru": "цифровой след",
+      "translation_uz": "internetda qoladigan iz, raqamli iz",
+      "collocations": [
+        "leave a digital footprint",
+        "check your digital footprint",
+        "a large digital footprint"
+      ]
+    },
+    {
+      "word": "fact-check",
+      "part_of_speech": "verb",
+      "definition": "To make sure that the information in a text or a speech is true.",
+      "example": "Please fact-check the article before we publish it, especially the dates.",
+      "translation_ru": "проверять достоверность",
+      "translation_uz": "maʼlumotning toʻgʻriligini tekshirmoq",
+      "collocations": [
+        "fact-check a claim",
+        "fact-check a story",
+        "carefully fact-check"
+      ],
+      "word_family": [
+        {
+          "word": "fact-checker",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "fact-checking",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "anonymous",
+      "part_of_speech": "adjective",
+      "definition": "With a name that is not known or not given.",
+      "example": "The school received an anonymous message warning about the broken gate.",
+      "translation_ru": "анонимный",
+      "translation_uz": "anonim, ismi koʻrsatilmagan",
+      "collocations": [
+        "an anonymous comment",
+        "remain anonymous",
+        "an anonymous account"
+      ],
+      "word_family": [
+        {
+          "word": "anonymity",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "anonymously",
+          "part_of_speech": "adverb"
+        }
+      ]
+    },
+    {
+      "word": "interact",
+      "part_of_speech": "verb",
+      "definition": "To talk to other people or do things with them.",
+      "example": "Teachers want pupils to interact with each other, not just listen.",
+      "translation_ru": "взаимодействовать, общаться",
+      "translation_uz": "muloqot qilmoq, oʻzaro aloqada boʻlmoq",
+      "collocations": [
+        "interact with others",
+        "interact online",
+        "rarely interact"
+      ],
+      "word_family": [
+        {
+          "word": "interaction",
+          "part_of_speech": "noun"
+        },
+        {
+          "word": "interactive",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

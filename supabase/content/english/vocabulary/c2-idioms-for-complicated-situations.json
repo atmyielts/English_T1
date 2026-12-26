@@ -1,0 +1,187 @@
+{
+  "item": {
+    "title": "Idioms for Complicated Situations",
+    "description": "Describe risky decisions, growing problems and lucky escapes with idioms that journalists and good speakers use.",
+    "slug": "c2-idioms-for-complicated-situations",
+    "level": "C2",
+    "status": "published",
+    "sort_order": 520,
+    "topic": "idioms"
+  },
+  "children": [
+    {
+      "word": "a can of worms",
+      "part_of_speech": "idiom",
+      "definition": "A situation that causes many new problems once you start to deal with it.",
+      "example": "Asking who paid for the last dinner opened a can of worms.",
+      "translation_ru": "ящик Пандоры, клубок проблем",
+      "translation_uz": "qoʻzgʻasang, ortidan ming bir muammo chiqadigan masala",
+      "collocations": [
+        "open a can of worms",
+        "a whole can of worms"
+      ]
+    },
+    {
+      "word": "the tip of the iceberg",
+      "part_of_speech": "idiom",
+      "definition": "A small visible part of a much larger problem.",
+      "example": "The three complaints we received are only the tip of the iceberg.",
+      "translation_ru": "верхушка айсберга",
+      "translation_uz": "muammoning koʻrinib turgan kichik qismi",
+      "collocations": [
+        "just the tip of the iceberg",
+        "only the tip of the iceberg"
+      ]
+    },
+    {
+      "word": "a vicious circle",
+      "part_of_speech": "idiom",
+      "definition": "A chain of problems in which each one makes the first one worse.",
+      "example": "He sleeps badly, drinks coffee to stay awake and then can't sleep: it's a vicious circle.",
+      "translation_ru": "замкнутый круг",
+      "translation_uz": "yopiq doira (biri ikkinchisini keltirib chiqaradigan muammolar)",
+      "collocations": [
+        "be trapped in a vicious circle",
+        "break a vicious circle"
+      ]
+    },
+    {
+      "word": "a slippery slope",
+      "part_of_speech": "idiom",
+      "definition": "A course of action that begins with something small and leads to something much worse.",
+      "example": "Missing one training session is a slippery slope; soon you are watching matches from the sofa.",
+      "translation_ru": "скользкая дорожка",
+      "translation_uz": "yomon oqibatga yetaklaydigan yoʻl",
+      "collocations": [
+        "be on a slippery slope",
+        "a slippery slope towards"
+      ]
+    },
+    {
+      "word": "walk a tightrope",
+      "part_of_speech": "idiom",
+      "definition": "To act very carefully because two sides or two dangers must both be avoided.",
+      "example": "Every manager of a family firm has to walk a tightrope between kindness and discipline.",
+      "translation_ru": "балансировать на грани",
+      "translation_uz": "ikki oʻrtada juda ehtiyot boʻlib ish tutmoq",
+      "collocations": [
+        "walk a tightrope between",
+        "have to walk a tightrope"
+      ],
+      "word_family": [
+        {
+          "word": "tightrope",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "turn a blind eye to",
+      "part_of_speech": "idiom",
+      "definition": "To pretend not to notice something wrong.",
+      "example": "The guards turn a blind eye to children who climb the wall to watch the match.",
+      "translation_ru": "закрывать глаза на",
+      "translation_uz": "koʻrib koʻrmaslikka olmoq",
+      "collocations": [
+        "turn a blind eye to cheating",
+        "turn a blind eye to the problem"
+      ]
+    },
+    {
+      "word": "hang in the balance",
+      "part_of_speech": "idiom",
+      "definition": "To be uncertain, so that the result could be good or bad.",
+      "example": "With one round to play, the title still hangs in the balance.",
+      "translation_ru": "висеть на волоске",
+      "translation_uz": "taqdiri qil ustida turmoq",
+      "collocations": [
+        "the future hangs in the balance",
+        "a life hangs in the balance"
+      ]
+    },
+    {
+      "word": "a blessing in disguise",
+      "part_of_speech": "idiom",
+      "definition": "Something that seems bad at first but turns out to be good.",
+      "example": "Losing that job was a blessing in disguise, because it pushed me to open my own workshop.",
+      "translation_ru": "нет худа без добра",
+      "translation_uz": "yaxshilikka olib kelgan koʻngilsizlik",
+      "collocations": [
+        "prove to be a blessing in disguise",
+        "turn out to be a blessing in disguise"
+      ]
+    },
+    {
+      "word": "nip it in the bud",
+      "part_of_speech": "idiom",
+      "definition": "To stop a problem before it has time to grow.",
+      "example": "If you notice bullying in a class, nip it in the bud.",
+      "translation_ru": "пресечь в зародыше",
+      "translation_uz": "boshidayoq oldini olmoq",
+      "collocations": [
+        "nip it in the bud early",
+        "try to nip it in the bud"
+      ]
+    },
+    {
+      "word": "read between the lines",
+      "part_of_speech": "idiom",
+      "definition": "To understand a meaning that is not stated openly.",
+      "example": "Read between the lines of her postcard and you will see that she is homesick.",
+      "translation_ru": "читать между строк",
+      "translation_uz": "satrlar orasidagi maʼnoni uqib olmoq",
+      "collocations": [
+        "learn to read between the lines",
+        "reading between the lines"
+      ]
+    },
+    {
+      "word": "a storm in a teacup",
+      "part_of_speech": "idiom",
+      "definition": "A lot of anger and worry about something unimportant.",
+      "example": "The quarrel over the parking space was a storm in a teacup, forgotten by lunchtime.",
+      "translation_ru": "буря в стакане воды",
+      "translation_uz": "arzimagan narsaga koʻtarilgan shov-shuv",
+      "collocations": [
+        "be a storm in a teacup",
+        "turn out to be a storm in a teacup"
+      ]
+    },
+    {
+      "word": "face the music",
+      "part_of_speech": "idiom",
+      "definition": "To accept criticism or punishment for something you have done.",
+      "example": "I broke the neighbour's window, so I had to go round and face the music.",
+      "translation_ru": "отвечать за свои поступки",
+      "translation_uz": "qilgan ishiga javob bermoq",
+      "collocations": [
+        "have to face the music",
+        "go back and face the music"
+      ]
+    },
+    {
+      "word": "clutch at straws",
+      "part_of_speech": "idiom",
+      "definition": "To try anything, however hopeless, because you are desperate.",
+      "example": "To blame our defeat on the colour of the ball is to clutch at straws.",
+      "translation_ru": "хвататься за соломинку",
+      "translation_uz": "choʻkayotgan odamdek xasga yopishmoq",
+      "collocations": [
+        "start to clutch at straws",
+        "be clutching at straws"
+      ]
+    },
+    {
+      "word": "burn your bridges",
+      "part_of_speech": "idiom",
+      "definition": "To destroy a relationship or a position so that you can never go back.",
+      "example": "Leave politely, because it's a small industry and you don't want to burn your bridges.",
+      "translation_ru": "сжигать мосты",
+      "translation_uz": "orqaga qaytish yoʻlini kesmoq",
+      "collocations": [
+        "burn your bridges with",
+        "careful not to burn your bridges"
+      ]
+    }
+  ]
+}

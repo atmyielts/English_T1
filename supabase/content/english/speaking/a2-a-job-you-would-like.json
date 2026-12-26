@@ -1,0 +1,68 @@
+{
+  "item": {
+    "slug": "a2-a-job-you-would-like",
+    "title": "A Job You Would Like to Do",
+    "level": "A2",
+    "prompt_text": "Your English class is talking about jobs. Say what job you would like to do, what people have to do in that job, one good thing and one bad thing about it, and what you need to learn first.",
+    "prompt_type": "guided_response",
+    "task_type": "describe",
+    "target_duration_seconds": 65,
+    "target_grammar": "would like to; have to / don't have to for duties",
+    "fluency_objective": "Give an example after each duty, starting with 'for example' or 'so'.",
+    "pronunciation_objective": "Say 'have to' as /ˈhæf tə/, with an /f/ sound and a weak 'to'.",
+    "target_vocabulary": [
+      "I'd like to be",
+      "have to",
+      "don't have to",
+      "the best thing",
+      "the bad side",
+      "work at night",
+      "I need to learn"
+    ],
+    "cues": [
+      {
+        "text": "the job you would like",
+        "keywords": [
+          "i'd like to",
+          "would like to",
+          "want to be",
+          "my dream job"
+        ]
+      },
+      {
+        "text": "what people have to do",
+        "keywords": [
+          "have to",
+          "must",
+          "they work",
+          "they help"
+        ]
+      },
+      {
+        "text": "one good thing and one bad thing",
+        "keywords": [
+          "best thing",
+          "good thing",
+          "bad side",
+          "bad thing",
+          "problem"
+        ]
+      },
+      {
+        "text": "what you need to learn",
+        "keywords": [
+          "need to",
+          "learn",
+          "study",
+          "practise",
+          "practice",
+          "course"
+        ]
+      }
+    ],
+    "model_opening": "I'd like to be an air traffic controller.",
+    "model_answer": "I'd like to be an air traffic controller. It's an unusual job, but my neighbour does it, and he tells me about it. Controllers work in the airport tower. They have to speak to pilots in English, watch screens and stay calm when it's busy. They don't have to travel, and I'm happy about that, because I don't really like flying! The best thing is that the work is important and never boring. The bad side is the hours. You sometimes have to work at night or on holidays. I need to learn a lot first. My maths is fine, but my English has to be much better, so I practise numbers and place names every day.",
+    "sort_order": 407
+  },
+  "children": []
+}

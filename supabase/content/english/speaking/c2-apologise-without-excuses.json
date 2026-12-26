@@ -1,0 +1,80 @@
+{
+  "item": {
+    "slug": "c2-apologise-without-excuses",
+    "title": "Apologise Without Excuses",
+    "level": "C2",
+    "prompt_text": "You run a language centre. A registration error by your office means that fourteen students have missed the deadline for an exam they need for university applications. They and their parents are in the room. Speak to them. Say plainly what happened and whose fault it is, show that you understand what it means for them, say what you have already done and what you can't promise, and avoid any sentence that shifts the blame.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 170,
+    "target_grammar": "plain active voice for responsibility (we didn't send…, I didn't check…) instead of agentless passives; so + adjective / such as consequence",
+    "fluency_objective": "Short sentences for facts, longer ones for understanding. Don't fill the silence after the apology.",
+    "pronunciation_objective": "Let your voice fall fully on 'It was our mistake', and stop. Any rise at the end invites the word 'but'.",
+    "target_vocabulary": [
+      "I'll come straight to the point",
+      "there's no excuse",
+      "I won't insult you by",
+      "at our expense",
+      "I can't promise",
+      "in person",
+      "make amends"
+    ],
+    "cues": [
+      {
+        "text": "what happened and whose fault it is",
+        "keywords": [
+          "our mistake",
+          "my fault",
+          "our fault",
+          "we didn't send",
+          "we failed",
+          "i didn't"
+        ]
+      },
+      {
+        "text": "what it means for them",
+        "keywords": [
+          "application",
+          "university",
+          "put into this",
+          "i know what",
+          "what this means",
+          "your plans"
+        ]
+      },
+      {
+        "text": "the apology itself",
+        "keywords": [
+          "i'm sorry",
+          "i apologise",
+          "i apologize",
+          "no excuse"
+        ]
+      },
+      {
+        "text": "what you have already done",
+        "keywords": [
+          "we've already",
+          "i've written",
+          "i've spoken",
+          "we've found",
+          "since saturday",
+          "we've arranged"
+        ]
+      },
+      {
+        "text": "what you can't promise",
+        "keywords": [
+          "can't promise",
+          "can't guarantee",
+          "i don't know",
+          "no guarantee"
+        ]
+      }
+    ],
+    "model_opening": "Thank you for coming at such short notice.",
+    "model_answer": "Thank you for coming at such short notice. I'll come straight to the point. Fourteen of you gave us your forms and your fees in good time. We didn't send them. The deadline was Friday at midnight, and at midnight your names weren't on the list. It was our mistake. You did everything you were asked to do. Some of you will be wondering how it happened, and you're entitled to know. We put the forms in a folder marked 'sent' before we had sent them. We have a rule that a second person checks that folder, and that person is me. On Friday I was busy, I signed the sheet, and I didn't open the folder. So there's no excuse, and I'm not going to go looking for one. I know what this exam is for. Farida, your application closes on the tenth. Bek, you left your own sister's wedding early so that you could study. I won't insult you by saying I know how you feel. I do know what you've put into this, because I watched you do it. I'm sorry. Now let me tell you what we've done since Saturday morning. I've written to the exam office and spoken to them twice, and I've told them in writing that the fault is ours and not yours, so that nobody can hold it against you. They're considering a late entry. I'll have their answer by noon tomorrow. I can't promise it'll be yes, and I'm not going to let you leave here thinking it's likely when I don't know. In case it's no, we've found places in another city on the nineteenth. We've already paid for all fourteen, the transport and a night's accommodation will be at our expense, and I'll be travelling with you. We're returning your fees today, whichever way it goes. If a university needs a letter explaining the delay, I'll write one for each of you, not from a template, and I'll deliver it in person if that helps. There's a list by the door with my own number on it. None of that will make amends for the last three days. It's what I can do by Thursday. I'll stop there, because I've talked enough and you haven't had a chance to. Ask me anything you like, and if you're angry, please don't be polite about it for my sake.",
+    "sort_order": 529
+  },
+  "children": []
+}

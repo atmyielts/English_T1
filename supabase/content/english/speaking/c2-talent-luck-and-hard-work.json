@@ -1,0 +1,73 @@
+{
+  "item": {
+    "slug": "c2-talent-luck-and-hard-work",
+    "title": "Two Views on Success: Merit or Luck?",
+    "level": "C2",
+    "prompt_text": "On a radio programme, an entrepreneur said: 'I got up at five every day for ten years. Luck had nothing to do with it.' A novelist replied: 'I worked just as hard on the book nobody read as on the one that made my name.' You are the presenter. Summarise both positions in their strongest form, show that they may be answering different questions, and offer listeners a way of holding both ideas at once. Don't declare a winner.",
+    "prompt_type": "guided_response",
+    "task_type": "explain",
+    "target_duration_seconds": 165,
+    "target_grammar": "precise reporting and synthesis: what she's claiming is not that… but that…; necessary vs sufficient; nominal relative clauses",
+    "fluency_objective": "Move in three clean stages: her case, his case, the frame that connects them. Mark each with a change of pace.",
+    "pronunciation_objective": "Quote each speaker with a slight shift of rhythm, not an imitation, so the audience can tell quotation from comment.",
+    "target_vocabulary": [
+      "in its strongest form",
+      "robs people of",
+      "every bit as",
+      "talking about different things",
+      "from the inside",
+      "necessary but not sufficient",
+      "sit comfortably"
+    ],
+    "cues": [
+      {
+        "text": "the entrepreneur's view at its strongest",
+        "keywords": [
+          "entrepreneur",
+          "she got up",
+          "she's making",
+          "her case",
+          "she hears",
+          "her point"
+        ]
+      },
+      {
+        "text": "the novelist's view at its strongest",
+        "keywords": [
+          "novelist",
+          "he had them",
+          "he's saying",
+          "his case",
+          "his point",
+          "the book"
+        ]
+      },
+      {
+        "text": "the different questions they answer",
+        "keywords": [
+          "different things",
+          "different questions",
+          "answering the question",
+          "same answer",
+          "looking back"
+        ]
+      },
+      {
+        "text": "a way to hold both ideas",
+        "keywords": [
+          "necessary but not",
+          "sit comfortably",
+          "both ideas",
+          "strict with yourself",
+          "both can be true",
+          "at once",
+          "provided"
+        ]
+      }
+    ],
+    "model_opening": "Well, before we go to the news, let me try to do justice to both of you, and you'll wave at me if I get it wrong.",
+    "model_answer": "Well, before we go to the news, let me try to do justice to both of you, and you'll wave at me if I get it wrong. Our entrepreneur's case, in its strongest form, isn't really a boast. She got up at five for ten years, and when people call the result luck, she hears those mornings being erased. And she's making a moral point as well, I think. If you tell a nineteen-year-old that it's all chance, you've handed him a reason to stay in bed. The word 'luck' robs people of the one thing they can actually control. Our novelist doesn't dispute a single one of those mornings. What he's saying is that he had them too. He was every bit as disciplined with the book that sank as with the book that made his name: the same desk, the same hours, the same coffee. As far as he can tell, the difference was a reviewer who happened to be stuck on a delayed train with nothing else to read. So if hard work explains the success, he'd like to know what explains the failure. Now, listening to you, I began to wonder whether you were talking about different things. She's answering the question, 'What should I do tomorrow morning?' He's answering the question, 'What may I conclude about somebody else, looking back?' And those needn't have the same answer. Seen from the inside, before anything's happened, effort is the only lever you've got, so you'd be foolish not to pull it. Seen from the outside, once the results are in, you'd be equally foolish to assume that whoever's at the bottom didn't pull hard enough. A philosopher might say that work is necessary but not sufficient, although I've a feeling one of you would quarrel with 'necessary' and the other with 'not sufficient', so I'll leave that there. Perhaps the two ideas can sit comfortably in one head after all, provided we're careful about whom we apply them to. You might be strict with yourself in the morning, and generous about your neighbour in the evening. I notice that most of us, me included, tend to do it the other way round. We'll take your calls after the news. The lines are open, and whether you get through is, I'm afraid, a matter of luck. Or persistence.",
+    "sort_order": 525
+  },
+  "children": []
+}

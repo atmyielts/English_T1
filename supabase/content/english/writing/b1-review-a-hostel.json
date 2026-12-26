@@ -1,0 +1,91 @@
+{
+  "item": {
+    "slug": "b1-review-a-hostel",
+    "title": "Review a Hostel or Guesthouse",
+    "level": "B1",
+    "prompt_text": "A travel website for people with a small budget is asking for reviews. Write a review of a hostel or guesthouse where you have stayed. Say where it is and why you were there, describe the room and the people who work there, mention at least one thing that was not good, and say which kind of traveller would like it.",
+    "genre": "travel review",
+    "audience": "Travellers with a small budget",
+    "target_grammar": "Past simple; relative clauses with who and which; although",
+    "target_structure": "Place and reason + room + staff + problem + who it suits",
+    "target_vocabulary": [
+      "stay",
+      "location",
+      "shared room",
+      "staff",
+      "breakfast",
+      "noise",
+      "comfortable",
+      "recommend"
+    ],
+    "expected_length_min": 120,
+    "expected_length_max": 160,
+    "checklist": [
+      {
+        "point": "Say where it is and why you were there",
+        "keywords": [
+          "minutes from",
+          "near",
+          "centre",
+          "center",
+          "station",
+          "we stayed",
+          "i stayed",
+          "old town"
+        ]
+      },
+      {
+        "point": "Describe the room",
+        "keywords": [
+          "room",
+          "bed",
+          "shower",
+          "window",
+          "clean"
+        ]
+      },
+      {
+        "point": "Describe the people who work there",
+        "keywords": [
+          "staff",
+          "owner",
+          "family",
+          "reception",
+          "manager",
+          "host"
+        ]
+      },
+      {
+        "point": "Mention something that was not good",
+        "keywords": [
+          "however",
+          "although",
+          "problem",
+          "unfortunately",
+          "noise",
+          "noisy",
+          "cold",
+          "only one",
+          "not good",
+          "worst"
+        ]
+      },
+      {
+        "point": "Say who would like it",
+        "keywords": [
+          "recommend",
+          "perfect for",
+          "ideal",
+          "would like it",
+          "travellers",
+          "travelers"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B1"
+    },
+    "sort_order": 400
+  },
+  "children": []
+}

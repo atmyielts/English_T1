@@ -1,0 +1,86 @@
+{
+  "item": {
+    "slug": "c2-why-learn-languages-if-machines-translate",
+    "title": "Respond to a Challenge: Why Learn Languages Now?",
+    "level": "C2",
+    "prompt_text": "You've just given a talk encouraging students to learn languages. In the question session, someone says: 'My phone translates forty languages in real time. Isn't what you're selling simply out of date?' Respond without becoming defensive. Grant what is true, expose the assumption behind the question, give an example that a machine would struggle with, and leave the questioner with something to think about.",
+    "prompt_type": "roleplay",
+    "task_type": "roleplay",
+    "target_duration_seconds": 160,
+    "target_grammar": "concession and pivot: I'll grant you that…, but notice what the question assumes; counterfactuals with had / were",
+    "fluency_objective": "Answer the person first and the question second. Then keep to one line of argument instead of listing every benefit.",
+    "pronunciation_objective": "Lighten your tone on the concession and slow right down on 'notice what the question assumes', which is where the answer turns.",
+    "target_vocabulary": [
+      "I'll grant you",
+      "out of date",
+      "takes it for granted that",
+      "got the gist",
+      "however clumsily",
+      "at one remove",
+      "meet them halfway"
+    ],
+    "cues": [
+      {
+        "text": "what is true in the question",
+        "keywords": [
+          "i'll grant you",
+          "you're right",
+          "use the phone",
+          "true",
+          "i do",
+          "fair question"
+        ]
+      },
+      {
+        "text": "the assumption behind it",
+        "keywords": [
+          "assumes",
+          "takes it for granted",
+          "assumption",
+          "implies",
+          "presupposes"
+        ]
+      },
+      {
+        "text": "an example a machine would struggle with",
+        "keywords": [
+          "mother in law",
+          "joke",
+          "laugh",
+          "story",
+          "for example",
+          "teased",
+          "mistake",
+          "humour"
+        ]
+      },
+      {
+        "text": "what learning a language still gives",
+        "keywords": [
+          "let in",
+          "the right to",
+          "halfway",
+          "respond to",
+          "relationship",
+          "trust",
+          "belong",
+          "effort"
+        ]
+      },
+      {
+        "text": "a thought or question to leave them with",
+        "keywords": [
+          "ask you in return",
+          "think of",
+          "would you",
+          "i'd ask you",
+          "leave you with"
+        ]
+      }
+    ],
+    "model_opening": "Thank you, and please don't apologise for the question, it's the one I'd have asked.",
+    "model_answer": "Thank you, and please don't apologise for the question, it's the one I'd have asked. I'll grant you more than you might expect. If you want to order dinner, read a contract or find out why the train's been cancelled, use the phone. I do. I used it this morning to argue with a washing machine. Anyone who learns a language purely to exchange information is indeed training for a job that's disappearing, and it would be dishonest of me to stand here and pretend otherwise. But notice what the question assumes. It takes it for granted that a conversation is a parcel of information, and that all we need is a faster courier. Let me tell you about my mother-in-law. When I first met her, my Tajik was dreadful, and I had a perfectly good app in my pocket. At dinner she told a story, and the whole table fell about laughing, and the phone gave me every word, correctly, about three seconds late. I got the gist. I also got to laugh on my own, after everyone else had stopped. The following year I'd learned enough to be bad at it in person. I mixed up two words and told her, with great feeling, that her soup was very well educated. She cried with laughter. She still calls it the educated soup. No translation could've done that for me, precisely because a good one would have corrected the mistake. What I'd earned was the right to be teased, and in that family that's how you know you've been let in. The phone keeps you at one remove. It's polite, it's accurate, and it stands between you like an interpreter at a summit. When you struggle through somebody's language, however clumsily, they can see what it's costing you, and people respond to that. You meet them halfway, and they walk the rest. So no, I don't think it's out of date, though I do think the reason for doing it has changed, and teachers like me have been slow to admit it. Here's what I'd ask you in return. Think of the person whose good opinion matters most to you. If they spoke another language, would you be content to have the phone do it?",
+    "sort_order": 524
+  },
+  "children": []
+}

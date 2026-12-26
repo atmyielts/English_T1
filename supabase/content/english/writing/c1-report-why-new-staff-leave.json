@@ -1,0 +1,98 @@
+{
+  "item": {
+    "slug": "c1-report-why-new-staff-leave",
+    "title": "Report: Why New Staff Leave",
+    "level": "C1",
+    "prompt_text": "You work in the office of a delivery company that has its own call centre. The operations manager wants to know why new staff leave so quickly. You have these facts:\n- 40 people were hired between January and June; 14 left within three months.\n- 11 of the 14 agreed to an exit interview. 7 said the three-day training was too short, 5 complained that the weekly rota was published on Sunday evening for Monday, and 2 had found better pay. Some gave more than one reason.\n- 9 of the 14 worked in the evening team, which has one supervisor for 22 people. The day team has one for 10.\nWrite the report. Analyse what the figures suggest and how certain you can be, and recommend action in order of priority.",
+    "genre": "report",
+    "audience": "The operations manager of a delivery company",
+    "target_grammar": "Cautious interpretation: suggests, appears to, cannot be ruled out; passive reporting",
+    "target_structure": "Purpose and sources → findings → interpretation and limits → prioritised recommendations",
+    "target_vocabulary": [
+      "turnover",
+      "exit interview",
+      "rota",
+      "supervisor",
+      "ratio",
+      "indicate",
+      "prioritise",
+      "retain",
+      "caution"
+    ],
+    "expected_length_min": 240,
+    "expected_length_max": 310,
+    "checklist": [
+      {
+        "point": "State the purpose and the sources",
+        "keywords": [
+          "purpose",
+          "this report",
+          "exit interview",
+          "based on",
+          "aims"
+        ]
+      },
+      {
+        "point": "Present the key figures accurately",
+        "keywords": [
+          "14",
+          "40",
+          "seven",
+          "7",
+          "five",
+          "nine",
+          "9",
+          "22"
+        ]
+      },
+      {
+        "point": "Interpret the difference between the evening and day teams",
+        "keywords": [
+          "evening team",
+          "day team",
+          "supervis"
+        ]
+      },
+      {
+        "point": "Say how certain the conclusions are",
+        "keywords": [
+          "caution",
+          "cannot",
+          "small number",
+          "suggest",
+          "appear",
+          "does not prove",
+          "limited",
+          "three who",
+          "did not take part"
+        ]
+      },
+      {
+        "point": "Recommend actions in order of priority",
+        "keywords": [
+          "priority",
+          "first",
+          "recommend",
+          "immediately",
+          "second"
+        ]
+      },
+      {
+        "point": "Explain how the company will know if it worked",
+        "keywords": [
+          "compare",
+          "measure",
+          "review",
+          "monitor",
+          "next six months",
+          "track"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "C1"
+    },
+    "sort_order": 401
+  },
+  "children": []
+}

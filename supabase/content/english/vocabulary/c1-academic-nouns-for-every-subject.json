@@ -1,0 +1,268 @@
+{
+  "item": {
+    "title": "Academic Nouns for Every Subject",
+    "description": "Meet the nouns that appear in textbooks and lectures in every field, from biology to economics.",
+    "slug": "c1-academic-nouns-for-every-subject",
+    "level": "C1",
+    "status": "published",
+    "sort_order": 450,
+    "topic": "academic nouns"
+  },
+  "children": [
+    {
+      "word": "concept",
+      "part_of_speech": "noun",
+      "definition": "An abstract idea about what something is or how it works.",
+      "example": "Young children find the concept of time difficult to grasp.",
+      "translation_ru": "понятие",
+      "translation_uz": "tushuncha",
+      "collocations": [
+        "a basic concept",
+        "the concept of fairness",
+        "grasp a concept"
+      ],
+      "word_family": [
+        {
+          "word": "conceptual",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "conceive",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "criterion",
+      "part_of_speech": "noun",
+      "definition": "A standard that you use when you judge something or make a choice.",
+      "example": "Price should not be the only criterion when you choose a school.",
+      "translation_ru": "критерий",
+      "translation_uz": "mezon",
+      "collocations": [
+        "meet the criteria",
+        "the main criterion",
+        "assessment criteria"
+      ]
+    },
+    {
+      "word": "framework",
+      "part_of_speech": "noun",
+      "definition": "A set of ideas or rules that forms the structure on which something is built.",
+      "example": "The report offers a simple framework for comparing public transport in different cities.",
+      "translation_ru": "концептуальная основа, рамки",
+      "translation_uz": "tizimli asos, qoidalar majmui",
+      "collocations": [
+        "a legal framework",
+        "a theoretical framework",
+        "provide a framework for"
+      ]
+    },
+    {
+      "word": "component",
+      "part_of_speech": "noun",
+      "definition": "One of the parts that together make up a machine, a system or a whole.",
+      "example": "Regular feedback is an essential component of good teaching.",
+      "translation_ru": "составная часть, компонент",
+      "translation_uz": "tarkibiy qism",
+      "collocations": [
+        "a key component",
+        "an essential component",
+        "electronic components"
+      ]
+    },
+    {
+      "word": "approach",
+      "part_of_speech": "noun",
+      "definition": "A way of dealing with a task or a problem.",
+      "example": "The new coach brought a completely different approach to training.",
+      "translation_ru": "подход",
+      "translation_uz": "yondashuv",
+      "collocations": [
+        "adopt an approach",
+        "a practical approach",
+        "a different approach to"
+      ],
+      "word_family": [
+        {
+          "word": "approach",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "principle",
+      "part_of_speech": "noun",
+      "definition": "A basic truth or rule that explains how something works or guides how you act.",
+      "example": "A seesaw and a pair of balance scales work on the same principle.",
+      "translation_ru": "принцип",
+      "translation_uz": "tamoyil, prinsip",
+      "collocations": [
+        "a basic principle",
+        "in principle",
+        "the principle of equality"
+      ],
+      "word_family": [
+        {
+          "word": "principled",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "mechanism",
+      "part_of_speech": "noun",
+      "definition": "The process or system by which something happens inside a body, a machine or an organisation.",
+      "example": "Shivering is a mechanism that helps the body keep warm.",
+      "translation_ru": "механизм",
+      "translation_uz": "mexanizm, ishlash tartibi",
+      "collocations": [
+        "a defence mechanism",
+        "a mechanism for",
+        "the underlying mechanism"
+      ],
+      "word_family": [
+        {
+          "word": "mechanical",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "mechanic",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "context",
+      "part_of_speech": "noun",
+      "definition": "The situation or the surrounding words that help you understand something.",
+      "example": "Taken out of context, his joke sounded like an insult.",
+      "translation_ru": "контекст",
+      "translation_uz": "vaziyat, kontekst",
+      "collocations": [
+        "in this context",
+        "out of context",
+        "the historical context"
+      ],
+      "word_family": [
+        {
+          "word": "contextual",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "contextualise",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "assumption",
+      "part_of_speech": "noun",
+      "definition": "Something that you accept as true without checking it.",
+      "example": "The whole plan rests on the assumption that fuel prices will not rise.",
+      "translation_ru": "предположение, допущение",
+      "translation_uz": "taxmin, faraz",
+      "collocations": [
+        "make an assumption",
+        "a false assumption",
+        "based on the assumption that"
+      ],
+      "word_family": [
+        {
+          "word": "assume",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "assumed",
+          "part_of_speech": "adjective"
+        }
+      ]
+    },
+    {
+      "word": "scope",
+      "part_of_speech": "noun",
+      "definition": "The range of subjects that a study, a book or a discussion deals with.",
+      "example": "Questions about cost are beyond the scope of this article.",
+      "translation_ru": "охват, пределы",
+      "translation_uz": "qamrov",
+      "collocations": [
+        "beyond the scope of",
+        "broaden the scope",
+        "limited in scope"
+      ]
+    },
+    {
+      "word": "implication",
+      "part_of_speech": "noun",
+      "definition": "A possible effect or result that is not stated directly or is not obvious at first.",
+      "example": "We have not yet thought through the implications of moving the office to another town.",
+      "translation_ru": "возможное последствие",
+      "translation_uz": "kelib chiqadigan oqibat",
+      "collocations": [
+        "have implications for",
+        "consider the implications",
+        "practical implications"
+      ],
+      "word_family": [
+        {
+          "word": "imply",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "implicit",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "implicate",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "word": "rationale",
+      "part_of_speech": "noun",
+      "definition": "The set of reasons behind a decision or a plan.",
+      "example": "Nobody explained the rationale for closing the library on Saturdays.",
+      "translation_ru": "обоснование, логика решения",
+      "translation_uz": "asos, mantiqiy sabab",
+      "collocations": [
+        "the rationale behind",
+        "the rationale for",
+        "explain the rationale"
+      ],
+      "word_family": [
+        {
+          "word": "rational",
+          "part_of_speech": "adjective"
+        },
+        {
+          "word": "rationality",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "word": "constraint",
+      "part_of_speech": "noun",
+      "definition": "Something, such as a lack of time or money, that limits what you can do.",
+      "example": "Because of space constraints, the editor cut two photographs.",
+      "translation_ru": "ограничение",
+      "translation_uz": "cheklov",
+      "collocations": [
+        "time constraints",
+        "budget constraints",
+        "within the constraints of"
+      ],
+      "word_family": [
+        {
+          "word": "constrain",
+          "part_of_speech": "verb"
+        },
+        {
+          "word": "unconstrained",
+          "part_of_speech": "adjective"
+        }
+      ]
+    }
+  ]
+}

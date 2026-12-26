@@ -1,0 +1,85 @@
+{
+  "item": {
+    "slug": "b2-the-missing-part-of-my-deposit",
+    "title": "The Missing Part of My Deposit",
+    "level": "B2",
+    "prompt_text": "You moved out of a rented flat two weeks ago. Your deposit was 3,000,000 so'm, but the landlord, Mr Hakimov, has returned only 2,100,000. He says he kept 900,000 for marks on the bedroom wall and a broken kitchen drawer. The marks were there before you moved in, and you sent him photos on your first day, 2 March last year. You did break the drawer, and a carpenter told you the repair costs 150,000 so'm. Write an email to Mr Hakimov. Explain which part of the deduction you accept and which you don't, refer to your evidence, and say exactly how much you expect and by when.",
+    "genre": "formal email",
+    "audience": "Your former landlord, Mr Hakimov",
+    "target_grammar": "Past simple and present perfect: were already there, has told me; passive; firm but polite requests",
+    "target_structure": "Reason for writing → what I accept → what I dispute and evidence → amount and date → closing",
+    "target_vocabulary": [
+      "deposit",
+      "deduct",
+      "marks",
+      "evidence",
+      "attach",
+      "accept",
+      "responsible",
+      "return",
+      "amount"
+    ],
+    "expected_length_min": 170,
+    "expected_length_max": 220,
+    "checklist": [
+      {
+        "point": "State why you are writing and give the amounts",
+        "keywords": [
+          "deposit",
+          "900,000",
+          "2,100,000",
+          "3,000,000"
+        ]
+      },
+      {
+        "point": "Accept responsibility for the drawer",
+        "keywords": [
+          "drawer"
+        ]
+      },
+      {
+        "point": "Explain why you should not pay for the wall",
+        "keywords": [
+          "already",
+          "before i moved in",
+          "when i moved in",
+          "marks",
+          "not responsible"
+        ]
+      },
+      {
+        "point": "Refer to your evidence",
+        "keywords": [
+          "photo",
+          "2 march",
+          "attach",
+          "sent you"
+        ]
+      },
+      {
+        "point": "Say exactly how much you expect and by when",
+        "keywords": [
+          "750,000",
+          "750 000",
+          "750000"
+        ]
+      },
+      {
+        "point": "Stay polite and offer a way to settle it",
+        "keywords": [
+          "happy to",
+          "if you",
+          "please",
+          "hope",
+          "regards",
+          "discuss"
+        ]
+      }
+    ],
+    "metadata": {
+      "authored_model_level": "B2"
+    },
+    "sort_order": 403
+  },
+  "children": []
+}
