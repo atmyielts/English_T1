@@ -480,6 +480,20 @@ const buildPractice = () => {
   return { sql, counts };
 };
 
+// A model answer and three notes on it, shown only after the learner has finished.
+function addWritingReview(unit, item) {
+  const { model_response, annotations } = item.review ?? {};
+  const nonempty = value => typeof value === 'string' && !!value.trim();
+  if (!nonempty(model_response) || !Array.isArray(annotations) || annotations.length !== 3 ||
+      annotations.some(annotation => !annotation || !nonempty(annotation.point) || !nonempty(annotation.note) ||
+        !nonempty(annotation.excerpt) || !model_response.includes(annotation.excerpt))) {
+    problem(item.slug, 'writing review needs a model and three annotations anchored to its text');
+    return;
+  }
+  unit.correct = {};
+  unit.keyMeta = { feedback: { model_response, annotations } };
+}
+
 // Build private, audio-free supplements for import through the existing exam builder.
 // Pass --practice-depth <source directory> to write one builder JSON object to stdout.
 const depthArgument = process.argv.indexOf('--practice-depth');
@@ -534,18 +548,7 @@ if (depthArgument !== -1) {
         : task.task === 'write_email' ? [emailUnit(item)]
         : task.task === 'write_academic_discussion' ? [discussionUnit(item)]
         : textInterview(item);
-      if (item.review !== undefined && ['write_email', 'write_academic_discussion'].includes(task.task)) {
-        const { model_response, annotations } = item.review ?? {};
-        const nonempty = value => typeof value === 'string' && !!value.trim();
-        if (!nonempty(model_response) || !Array.isArray(annotations) || annotations.length !== 3 ||
-            annotations.some(annotation => !annotation || !nonempty(annotation.point) || !nonempty(annotation.note) ||
-              !nonempty(annotation.excerpt) || !model_response.includes(annotation.excerpt))) {
-          problem(item.slug, 'writing review needs a model and three annotations anchored to its text');
-        } else {
-          units[0].correct = {};
-          units[0].keyMeta = { feedback: { model_response, annotations } };
-        }
-      }
+      if (item.review !== undefined && ['write_email', 'write_academic_discussion'].includes(task.task)) addWritingReview(units[0], item);
       const duration = task.task === 'write_email' ? 420 : task.task === 'write_academic_discussion' ? 600
         : task.task === 'take_interview' ? 240 : task.task === 'build_sentence' ? units.length * 75 : Math.max(180, countItems([{ units }]) * 60);
       sections.push({ id, name: title, display_order: sections.length + 1, metadata: {
@@ -567,13 +570,57 @@ if (depthArgument !== -1) {
 }
 
 // ---------------------------------------------------------------------------
+// Reading and Writing tests: the two skills that need no recordings, in full 2026
+// length and with both second modules. Sources: content/toefl-2026/rw-tests/test-N.json.
+
+const rwDir = path.join(contentDir, 'rw-tests');
+const buildReadingWritingTest = (source) => {
+  const n = source.test;
+  const key = `rw-test-${n}`;
+  const sql = new Sql();
+  const exp = uuid(`experience:${key}`);
+  const readingPart = (use, tier) => ['complete_the_words', 'read_daily_life', 'read_academic_passage'].flatMap((task) =>
+    pick(source[task], use).map((i) => ({ ...parts[task](i, tier), task, tier })));
+  const router = readingPart('test:router');
+  const second = [...readingPart('test:lower', 'standard'), ...readingPart('test:upper', 'advanced')];
+  const counts = { router: countItems(router), lower: countItems(second.filter((p) => p.tier === 'standard')), upper: countItems(second.filter((p) => p.tier === 'advanced')) };
+  if (counts.router + counts.lower !== 50 || counts.router + counts.upper !== 50) problem(key, `reading items ${JSON.stringify(counts)}`);
+  if (source.build_sentence.length !== 10) problem(key, `build a sentence count ${source.build_sentence.length}`);
+  if (source.write_email.length !== 1 || source.write_academic_discussion.length !== 1) problem(key, 'needs one email and one discussion');
+  sql.experience(exp, `TOEFL iBT Reading and Writing Test ${n} (2026 format)`, n, {
+    format: 'toefl-2026', catalog: 'reading_writing_test', content_revision: 'original-2026-12-v1',
+    duration_seconds: (21 + 9 + 23) * 60, original_content: true, adaptive: { router_threshold: 0.6, modules: 'router + lower/upper' },
+  });
+  const common = { format: 'toefl-2026', duration_mode: 'fixed' };
+  const routerId = uuid(`${key}:section:reading-router`); const secondId = uuid(`${key}:section:reading-second`); const writingId = uuid(`${key}:section:writing`);
+  sql.section(routerId, exp, 'Reading: Module 1', 1, { ...common, type: 'reading', toefl_module: 'router', duration_seconds: 21 * 60, item_count: counts.router });
+  emitParts(sql, `${key}:reading-router`, routerId, router);
+  sql.section(secondId, exp, 'Reading: Module 2', 2, {
+    ...common, type: 'reading', toefl_module: 'second', duration_seconds: 9 * 60, duration_seconds_by_tier: { standard: 9 * 60, advanced: 9 * 60 },
+    adaptive_source_section_id: routerId, adaptive_threshold: 0.6, item_count: counts.lower,
+  });
+  emitParts(sql, `${key}:reading-second`, secondId, second);
+  const email = emailUnit(source.write_email[0]); addWritingReview(email, source.write_email[0]);
+  const discussion = discussionUnit(source.write_academic_discussion[0]); addWritingReview(discussion, source.write_academic_discussion[0]);
+  sql.section(writingId, exp, 'Writing', 3, { ...common, type: 'writing', duration_seconds: 23 * 60, item_count: 12 });
+  emitParts(sql, `${key}:writing`, writingId, [
+    { name: 'Build a Sentence', task: 'build_sentence', task_seconds: 6 * 60, units: source.build_sentence.map(buildSentenceUnit) },
+    { name: 'Write an Email', task: 'write_email', task_seconds: 7 * 60, units: [email] },
+    { name: 'Write for an Academic Discussion', task: 'write_academic_discussion', task_seconds: 10 * 60, units: [discussion] },
+  ]);
+  return { sql, counts };
+};
+const rwSources = fs.existsSync(rwDir)
+  ? fs.readdirSync(rwDir).filter((f) => /^test-\d+\.json$/.test(f)).sort().map((f) => JSON.parse(fs.readFileSync(path.join(rwDir, f), 'utf8')))
+  : [];
 
 const test = buildTest();
 const practice = buildPractice();
+const rwTests = rwSources.map(buildReadingWritingTest);
 
 // Unique slugs across all sources.
 const slugs = new Map();
-for (const file of [reading, listening, ws]) for (const list of Object.values(file)) for (const item of list) {
+for (const file of [reading, listening, ws, ...rwSources]) for (const list of Object.values(file).filter(Array.isArray)) for (const item of list) {
   if (slugs.has(item.slug)) problem(item.slug, 'duplicate slug');
   slugs.set(item.slug, true);
 }
@@ -587,7 +634,7 @@ fs.mkdirSync(audioDir, { recursive: true });
 fs.writeFileSync(path.join(contentDir, 'audio-manifest.json'), `${JSON.stringify({ voices: VOICES, files: manifest }, null, 1)}\n`);
 
 if (CHECK_ONLY) {
-  console.log(`ok: ${manifest.length} audio files, test ${JSON.stringify(test.counts)}, practice ${JSON.stringify(practice.counts)}`);
+  console.log(`ok: ${manifest.length} audio files, test ${JSON.stringify(test.counts)}, practice ${JSON.stringify(practice.counts)}, reading and writing tests ${rwSources.map((s) => s.test).join(', ')}`);
   process.exit(0);
 }
 
@@ -604,6 +651,12 @@ const wrap = (title, body) => [
   '',
 ].join('\n');
 
+// The two October migrations are already live, so only the Reading and Writing tests are written on a normal run.
+if (rwTests.length) {
+  fs.writeFileSync(path.join(migrationsDir, '20270101110000_toefl_2026_reading_writing_tests.sql'), wrap('TOEFL iBT 2026 format: Reading and Writing tests (router + lower/upper modules, full Writing section).\n-- Undo: update public.experiences set is_active = false where product_id = the TOEFL simulator and metadata->>\'catalog\' = \'reading_writing_test\';', rwTests.flatMap((t) => t.sql.lines)));
+}
+if (process.argv.includes('--october')) {
 fs.writeFileSync(path.join(migrationsDir, '20261028120100_toefl_2026_full_test.sql'), wrap('TOEFL iBT 2026 format: Practice Test 1 (router + lower/upper modules, Writing, Speaking).', test.sql.lines));
 fs.writeFileSync(path.join(migrationsDir, '20261028120200_toefl_2026_practice_bank.sql'), wrap('TOEFL iBT 2026 format: single-task practice bank (one section per task type).', practice.sql.lines));
-console.log(`wrote migrations; ${manifest.length} audio files; test ${JSON.stringify(test.counts)}; practice ${JSON.stringify(practice.counts)}`);
+}
+console.log(`wrote ${rwTests.length} reading and writing tests; ${manifest.length} audio files; test ${JSON.stringify(test.counts)}; practice ${JSON.stringify(practice.counts)}`);

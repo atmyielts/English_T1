@@ -1,0 +1,301 @@
+{
+ "mock": "10",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Riverside Arts Centre. How can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'm calling to book a place on one of your upcoming pottery courses."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent. I can help you with that. First of all, could I take your name please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Oliver."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Oliver. Oliver has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Riverside Arts Centre. How can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'm calling to book a place on one of your upcoming pottery courses."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent. I can help you with that. First of all, could I take your name please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Oliver."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Oliver. And what's your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great, I've got that. Now, I'll need a contact number for you in case we need to send any updates."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, my mobile is 07964... wait, sorry, I recently changed it. It's actually 07964 882 155."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "07964 882 155. Perfect. And could I have your postcode, just for our registration records?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's PE9 4JB. I live quite close to the centre, actually."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Oh, that's handy. Now, we have a few different pottery classes depending on your experience. How much have you done before?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I did a fair bit of ceramics back in secondary school, but honestly that was over a decade ago. I think it's safest if you put me down as a beginner."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "No problem, beginner it is."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Right, let's look at the schedule. Our beginner sessions run on Tuesday evenings and Thursday evenings. Do you have a preference?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Tuesday would normally be perfect, but I've got a work commitment for the next few weeks, so I'd better go for Thursday."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thursday evening is fine. The next term was supposed to start on the 7th of May, but because of the bank holiday, the first class will actually be on the 14th of May."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The 14th sounds good. Do I need to buy anything before the course starts? Like clay or special tools?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We provide all the clay and tools you'll need. However, it does get quite messy, so we ask everyone to bring an apron to protect their clothes."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, I'll make sure to bring an apron. And how much is the fee for the term?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "For the beginner course, it's £85 for the six weeks. The advanced class is £100, just because they use more materials."
+   },
+   {
+    "speaker": "Customer",
+    "text": "£85 is very reasonable. Can I pay that over the phone now?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, absolutely. We accept debit or credit card. We don't take cash anymore, I'm afraid."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I've left my debit card in the car, so I'll just put it on my credit card if that's alright."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's absolutely fine. Before I take the details, I just need to mention our cancellation policy. We require 48 hours' notice for a full refund."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Understood. 48 hours is perfectly fair. Let me read you the card number..."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Estate Manager",
+    "text": "Welcome to Ashwood Manor. I’m Eleanor, the Estate Manager. Before you explore, I’d like to orient you using the map you received at the entrance. Right now, we are gathered inside the Main Gate, at the bottom of your map. First, you'll need to purchase entry passes. To find the Ticket Office, walk straight down the main path towards the Manor House. You’ll see a small building on your left, just before the main house. That’s where you buy tickets. It used to be right here at the gate, but we moved it last year to ease congestion. Once you have tickets, you might want refreshments. The place to grab a coffee is behind the Manor House. Walk through the central courtyard, and you'll see two buildings. The cafe is the one on the right-hand side. The left building is for staff only, so please don't go in there. Next, I highly recommend the Carriage Museum. From the Manor House, take the path leading east. Keep walking until you reach the large circular building at the end of that path. It houses a fantastic collection. For horticulture fans, the Formal Gardens are situated to the west of the Manor House. Follow the western path and you'll find them just past the small stone bridge... sorry, my mistake, they are just before the bridge. The area past it is currently closed for maintenance. Finally, if you've brought food, we have a Picnic Area. Head north from the cafe towards the lake. You'll find the benches on the eastern shore of the lake. We had to close the western shore for replanting."
+   },
+   {
+    "speaker": "Estate Manager",
+    "text": "Now, I’d like to share a bit about our restoration work and upcoming events. Ashwood Manor has been undergoing renovations for five years. Our most significant challenge was the roof. We assumed it was deteriorating due to age, but it actually suffered severe damage during a heavy storm in 2018. Replacing the slate was a massive undertaking. During the restoration, we’ve uncovered fascinating family history. While repairing the library, the team lifted the old floorboards. We secretly hoped to find hidden jewelry, but instead, we discovered a diary belonging to the first Lord Ashwood. It provided invaluable details about eighteenth-century daily life here. In terms of visitor activities, we have several interactive exhibits. If you visit the old kitchen on a Tuesday, you can watch a demonstration of traditional baking. It’s very popular because you get to sample the bread straight from the oven! Looking ahead, we are excited about our summer festival next month. We've decided to change things up this year, and the main feature will be live music on the South Lawn. We've booked some fantastic local bands, so it should be a wonderful atmosphere. Finally, Ashwood Manor relies heavily on community support. We are always looking for volunteers. At the moment, we have plenty of people for tour guiding, which is great, but we are quite short-staffed outdoors. So, if anyone is interested in helping with gardening, we would absolutely love to hear from you. Well, that’s everything from me. Enjoy your visit!"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "So, Chloe and Ben, let's discuss your biology project on urban foxes. Why did you choose this specific topic?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, originally, we thought about studying them because they're supposedly easy to observe in the city."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we realised that's a bit of a myth. Actually, it was the recent rise in local reports about sightings in the newspaper that caught our attention."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Mm, yes, there has been a lot of media coverage lately. How are you finding the background reading?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I thought we'd struggle to find enough sources, but there's actually loads of research out there."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, but the issue is that most of the research focuses on non-urban environments. Finding data specifically on city foxes is quite tricky."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a valid point. Now, have you considered how you'll gather your data? Setting up camera traps is a popular method."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We wanted to use those, but the department doesn't have enough to lend us for the whole month."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We considered conducting resident interviews instead, to see where people spot them."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That can be very subjective. Instead, I'd strongly suggest you look for physical traces, like footprints and scat. It's a much more reliable indicator of their presence."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, we can definitely do that."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good. And how many observation sites are you planning to monitor?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "At first, we planned to cover four different areas across the town."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But after looking at our timetable, we realised that's just too much walking. I suggested we cut it down to two."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Um, two might not give us enough comparative data. Let's compromise and go with three."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, three sounds manageable."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I agree, three is a sensible number. And what time of day will you conduct these observations?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Since foxes are nocturnal, we initially planned to go out late at night."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But I don't think that's very safe, and we'd be exhausted for our morning lectures. What about the late afternoon?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "They won't be active then, so we wouldn't see any fresh tracks. Let's do it at dawn, just as the sun comes up."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, that makes the most sense."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Let's move on to the specific sites you're considering. What about the City Park?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "It's a large green space, which is great. But I'm worried about people walking their dogs and trampling over the tracks."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, a high risk of human interference is definitely the main drawback there."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Mm, you'll need to be careful with that. What about Residential Gardens? Foxes frequently visit those."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "They do, but we can't just walk into people's gardens whenever we want to check for signs."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. Having restricted access at certain times will make consistent data collection really difficult."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "True. You mentioned an Industrial Estate earlier. Why that location?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, there are several large supermarket facilities at the back of it."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, so it's a prime spot for abundant food waste, which we know attracts urban foxes."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good thinking. And the School Grounds?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "The primary school has a large, overgrown woodland area at the back that they don't use."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Because it's so undisturbed, we think it has good potential for finding dens. We might even spot some cubs if we're lucky."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That would be excellent. And your final site is the Railway Embankment?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes. I thought it might offer excellent visibility because it's elevated."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, it's completely covered in thick bushes, so visibility is poor. But it runs right alongside the main bypass."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, so heavy traffic danger is a real concern for the foxes moving through that corridor."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It sounds like you've evaluated these sites thoroughly. Let's draft a schedule for your first week."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine one of the most transformative eras in human history: the Industrial Revolution. While much of the literature focuses on the technological marvels—the steam engines and spinning jennies—our focus today will be on the underlying economic drivers and the profound social effects this period had on everyday life. First, let's consider the economic catalysts. Why did this revolution begin in Britain and not elsewhere? Well, for a long time, historians pointed to the shortage of timber, which forced a search for alternative fuels. But what really ignited the industrial boom was Britain's geological luck. The country was uniquely blessed with vast, easily reachable deposits of coal. This abundant, cheap energy source was the literal engine of industrialization. Another crucial factor was trade. While domestic consumption was certainly rising due to a growing population, it was the expansion of Britain's global empire that provided the real economic fuel. The establishment of extensive overseas networks created captive markets for manufactured goods. Factory owners knew that whatever textiles they produced could be sold abroad, which encouraged them to scale up production massively. Furthermore, we must acknowledge the financial systems that made this possible. It’s easy to get distracted by the physical infrastructure, like the new network of canals, but equally important were crucial developments in the sphere of banking. For the first time, sophisticated credit facilities allowed ambitious entrepreneurs to secure the loans they needed to build massive factories and purchase expensive machinery. Moving on to the social transformations, the most immediate impact was geographic. For centuries, the majority of the population had lived in small agricultural communities. However, the enclosure of farmland and the promise of factory wages led to a staggering demographic shift. Millions abandoned rural villages and flocked to the new industrial cities. These urban centres expanded at an unprecedented and often chaotic rate. This migration did more than just change where people lived; it fundamentally altered the social hierarchy. Prior to this, society was largely divided between wealthy landowners and rural peasants. The industrial era, however, essentially created a brand-new demographic group. We see the definitive rise of the working class, a group entirely dependent on wage labour rather than agricultural output. The nature of work itself also transformed, which had a profound impact on domestic life. In the pre-industrial era, the household operated as a single economic unit, with weaving or farming done collectively. The factory system, however, required individuals to leave the home to work. This fundamentally fractured traditional family roles. Fathers, mothers, and older children were often employed in different mills, working exhausting shifts that left little time for family cohesion. Perhaps the most distressing social consequence of this era was the demographic of the workforce itself. Because early machinery didn't require physical strength so much as small, nimble fingers to untangle threads, factory owners actively recruited the youngest members of society. This led to the pervasive exploitation of child labour. It wasn't uncommon for children as young as six to work fourteen-hour days in incredibly dangerous conditions. Finally, let's look at the long-term impacts on health and living standards. You might assume that an economic boom would immediately improve the quality of life. However, the reality was quite the opposite. In the initial decades of the 19th century, the horrific overcrowding and pollution in urban centres meant we actually observe a shocking decrease in average life expectancy. A worker in an industrial hub could expect to live significantly fewer years than an agricultural labourer. It took decades for this grim reality to change. While wealthy industrialists built grand homes on the outskirts of towns, the inner-city slums remained disease-ridden. Eventually, following several devastating cholera epidemics, local governments were forced to act. By the mid-19th century, they began directing significant funds toward public sanitation, constructing comprehensive sewer systems and providing clean drinking water, which finally began to lower mortality rates. And what of the workers themselves? Enduring poverty wages and dangerous conditions, they eventually realized that individual complaints were useless against powerful factory owners. Consequently, workers began to band together to demand better treatment. This collective action led to the creation of the first trade unions. Although initially illegal and heavily suppressed, these organizations laid the groundwork for the labour rights and workplace protections we rely on today. Next week, we'll look at how these early industrial models spread to continental Europe..."
+   }
+  ]
+ }
+}

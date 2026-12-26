@@ -1,0 +1,301 @@
+{
+ "mock": "09",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The shelter worker is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "Good morning, Riverside Animal Shelter. How can I help you today?"
+   },
+   {
+    "speaker": "Caller",
+    "text": "Hi there. I'm calling because I'm interested in adopting a cat, and I just wanted to find out a bit more about the process."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "I can help with that. Let's get your details down on our preliminary form. What's your first name?"
+   },
+   {
+    "speaker": "Caller",
+    "text": "Yes, it's Richard."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Richard. Richard has been written in the answer space."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "Good morning, Riverside Animal Shelter. How can I help you today?"
+   },
+   {
+    "speaker": "Caller",
+    "text": "Hi there. I'm calling because I'm interested in adopting a cat, and I just wanted to find out a bit more about the process."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "I can help with that. Let's get your details down on our preliminary form. What's your first name?"
+   },
+   {
+    "speaker": "Caller",
+    "text": "Yes, it's Richard."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "Great, thanks Richard. And could I have your surname, please?"
+   },
+   {
+    "speaker": "Caller",
+    "text": "Yes, it's Bowden. That's B-O-W-D-E-N."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "Sorry, did you say B-O-W-D-E-N?"
+   },
+   {
+    "speaker": "Caller",
+    "text": "Yes, that's right."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "Got it. And what is your current address?"
+   },
+   {
+    "speaker": "Caller",
+    "text": "I've just moved to 42 Station Road. Actually, sorry, that's my old address. I'm now at 14 Mill Road."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "14 Mill Road. Okay. And what type of property is that? We need to know for outdoor access."
+   },
+   {
+    "speaker": "Caller",
+    "text": "Well, I'd love a house with a big garden eventually, but right now I'm in a ground-floor flat. It does have a small patio, though."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "A ground-floor flat is perfectly fine. Do you have any other pets at home currently?"
+   },
+   {
+    "speaker": "Caller",
+    "text": "I used to have a dog, but he passed away last year. At the moment, I just have a rabbit. He's kept in a secure hutch outside."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "Okay, that's helpful to know. Now, did you have a specific age of cat in mind?"
+   },
+   {
+    "speaker": "Caller",
+    "text": "Most people want a kitten, I know, but I work during the day so I think an adult would suit my lifestyle much better."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "That's sensible. Adult cats are usually much more settled. Regarding costs, the standard adoption fee is ninety-five pounds, but for adult cats it's reduced to 85 pounds."
+   },
+   {
+    "speaker": "Caller",
+    "text": "85 pounds, that sounds very reasonable. What exactly does that cover?"
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "It includes a health check, initial vaccinations, and a microchip so they can be identified if they get lost."
+   },
+   {
+    "speaker": "Caller",
+    "text": "Excellent. So what's the next step? Do I come in to choose a cat?"
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "Before you meet the cats, we always do a brief home check. A volunteer is available in your area next Tuesday, the 12th of May, or Thursday the 14th."
+   },
+   {
+    "speaker": "Caller",
+    "text": "Tuesday the 12th is perfect. I work from home on Tuesdays."
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "Great. When the volunteer visits, you'll need to show some documents. People often assume we need a passport, but we actually just require proof of your address, like a utility bill."
+   },
+   {
+    "speaker": "Caller",
+    "text": "No problem, I have my electricity bill handy. And is there any follow-up after the adoption?"
+   },
+   {
+    "speaker": "Shelter Worker",
+    "text": "Yes, to make sure the cat is settling in. We usually do a phone call after one week, and an in-person follow-up visit after 3 weeks."
+   },
+   {
+    "speaker": "Caller",
+    "text": "That all sounds great. I'll look forward to the home check then. Thanks for your help."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Clinic Manager",
+    "text": "Hello everyone, and welcome to the Pine Ridge Health Centre. I'm the clinic manager, and I'm here today to talk you through some important updates to our services, particularly as we head into the busy winter season. First, I want to mention our appointment system. We know that getting a same-day appointment has been a challenge. Last year, we tried extending our opening hours, but that didn't quite solve the issue. So, the main change this year is that you can now book same-day slots directly through our website, rather than having to call us at 8 am. We hope this will make things much smoother. Next, let's talk about the upcoming flu vaccination clinics. In previous years, we ran these in the main waiting room here at the centre. However, it just got too crowded. So this autumn, all flu clinics will actually be held in the community hall next door. It's much more spacious and allows us to see more people safely. Another thing to note is how we handle repeat prescriptions. We used to take these requests over the phone, but to free up our receptionists, we no longer accept phone requests for medication. You can still drop a paper form into the box at reception, but the quickest and most recommended way is to request them via the pharmacy app on your smartphone. We highly recommend setting that up. Finally, for general clinic information, I need to remind you about out-of-hours care. If you fall ill when the centre is closed, please don't automatically go to the hospital emergency department unless it's a genuine emergency. Instead, you should call the regional helpline. They have nurses on duty who can advise you on the best course of action."
+   },
+   {
+    "speaker": "Clinic Manager",
+    "text": "Now, let's look at the specific schedule for the flu vaccination clinics. We've divided these into different groups to manage the flow of patients. First, our clinic for patients aged over 65 will be on the 14th of October. This will run in the morning, from 9 am until 12 pm. Please remember that you must bring your identity card with you to this appointment, so we can verify your details quickly. The following week, on the 21st of October, we have a dedicated clinic for pregnant women. This one is scheduled for the afternoon. It starts at 2.30 pm and finishes at 4.30 pm. Then, on the 28th of October, we'll be seeing children under 12. We've made this an all-day clinic. Now, it's a strict policy that every child must be accompanied by a parent. We cannot administer the vaccine if they come with an older sibling or a childminder. Moving into November, the 4th of November is reserved for healthcare workers and carers. Because many of you work during the day, this clinic will take place in the late afternoon and evening, running from 4 pm until 7 pm. For the general public—that is, anyone who doesn't fall into the priority groups I just mentioned—your clinic is on the 11th of November. You don't strictly need an appointment for this, but we strongly advise you to book online to avoid a long wait. It gets very busy, and those with bookings will be seen first. Finally, if you miss your designated group's clinic, don't worry. We are holding one last session on the 18th of November. This will be a drop-in clinic, meaning no appointments are necessary at all—just turn up on the day. Right, are there any questions before we move on to..."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "So, Mark, Dr. Evans is joining us in a minute to review our survey on online shopping habits. Have you got the latest draft?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, right here. I'm glad we narrowed the topic down. Originally, we thought about looking at fast fashion."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, but we realised there's already so much research on that. Focusing specifically on online grocery shopping felt like a better gap in the literature, especially with the recent shifts in consumer behaviour."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. Oh, here's Dr. Evans now. Hi, Dr. Evans."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Hello both. I've had a look at your draft questionnaire. It's a good start, but I noticed a slight issue."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Is it too long? We were worried it might take over ten minutes to complete."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Actually, the length is fine. The problem is that a few of your questions are somewhat leading. You need to rephrase them so you don't influence the respondents' answers."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, I see what you mean. We'll fix those. What did you think of our sample size? We were planning to survey 50 people."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Well, 50 might be too few to get statistically significant results for this kind of behavioural study. Have you considered aiming higher?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We could try for 150?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That might be overly ambitious given your timeframe. I'd suggest closer to 100 if possible."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Let's go with 100 then. We can definitely manage that."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good. And who exactly are you targeting?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "At first, we were just going to ask university students, since they're easy to reach."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But then we decided young professionals would be more relevant, as they tend to have more disposable income for grocery deliveries."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That makes sense. How will you distribute the survey to them?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We considered using general social media groups."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we thought we might get a lot of irrelevant responses. Instead, we're going to post the link on professional networking sites."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, we can target specific industry groups that way."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Excellent strategy. Well, I'll leave you to sort out the report structure. Let me know if you need anything else."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Dr. Evans."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, so let's look at the structure of the final report. We need to decide what to do with each section based on the feedback from our peer review session."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. Let's start with the Literature Review. I thought it was pretty solid."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "It is, but the feedback suggested we rely too heavily on older studies. We don't need to rewrite it, but we definitely need to include more recent academic sources."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, I'll find some papers published in the last two years and add those in. What about the Methodology section?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Um, a few people said it was overly detailed. We spent three pages just explaining the survey platform."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "True. So should we rewrite it completely?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I don't think that's necessary. Let's just reduce the length by cutting out the unnecessary technical descriptions."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good idea. Now, the Data Analysis section. I was thinking we should add more charts to make it more visual."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, I think we have enough visual aids already. If we add more, it might look cluttered. Let's just leave it unchanged for now."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Fair enough. Mm, what about the Participant Profiles? We have a lot of demographic data there."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, it's taking up too much space in the main body. Should we just reduce the length?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Instead of cutting it, why don't we move it to an appendix at the end? That way, the information is still there if the examiner wants to see it, but it doesn't interrupt the flow."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Perfect. Finally, the Conclusion. I know we rushed this part a bit before the review."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We did. It really doesn't summarise our findings effectively. I think tweaking it won't be enough. We need to rewrite it completely."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I agree. I'll take a first pass at drafting a new version this afternoon."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Great. I think we have a solid plan now."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine a topic that affects all of us as students, particularly as exams approach: memory, and more specifically, the cognitive processes behind why people forget information. Historically, forgetting was viewed in a purely negative light. Early psychologists considered it a failure of the brain's storage system, a sign of cognitive weakness, or simply a natural consequence of aging. However, modern cognitive psychologists have completely shifted this perspective. They argue that forgetting is not a flaw at all. Instead, it is a highly adaptive process. Think of it as a necessary, continuous cleanup operation. Every single day, our senses are bombarded with millions of pieces of information—the color of a passing car, the exact wording of a casual conversation. If we retained every single trivial detail, our brains would struggle to function efficiently. By actively discarding irrelevant data, the brain prevents cognitive overload, ensuring that our neural networks remain efficient and allowing us to focus our attention on what truly matters for our survival and goals. Moving on to the mechanics of how we lose information, there are three major theories of forgetting that you need to be familiar with. First is Decay Theory. This is perhaps the most straightforward concept. It suggests that memories leave a physical trace in the brain, sometimes called an engram. According to this theory, these physical traces naturally degrade over time. Some early theorists hypothesized that this decay was simply due to biological aging, but we now know it's primarily about usage. Unless a memory is actively rehearsed, the neural pathway gradually weakens, and the information simply fades away. Next, we have Interference Theory. This phenomenon occurs when different memories compete with one another, causing confusion. You might assume this mostly affects the learning of complex physical skills, like trying to play a new musical instrument, but actually, clinical data shows it most frequently disrupts the acquisition of a new language. For instance, if you already speak Spanish and you start learning Italian, you might find Spanish vocabulary constantly popping into your head. That specific phenomenon is known as proactive interference—this is where your established, older knowledge gets in the way and blocks your ability to retrieve recent data that you've just tried to memorize. The third major concept is Retrieval Failure. In this scenario, the information hasn't decayed, and it isn't being actively blocked by competing memories. The memory is safely stored in your brain, but the specific cues required to locate and access it are missing. It's like having a book in a massive library but losing the catalog number. For a long time, researchers believed that a person's emotional state was the primary trigger for successful recall. However, extensive studies have shown that being in a mismatched environment is a far stronger factor in retrieval failure. If you learn something in a quiet, familiar bedroom but try to recall it in a noisy, unfamiliar exam hall, the physical context doesn't match, and your ability to retrieve the information drops significantly. Finally, let's look at some contemporary research findings regarding memory loss in daily life. We've known for a while that physical health impacts cognitive function. Many people assume that regular aerobic exercise is the most critical lifestyle variable for memory retention. While exercise is certainly beneficial, recent clinical trials reveal that a lack of sleep is what most drastically accelerates forgetting rates. During deep rest, the brain consolidates and organizes memories; without that crucial downtime, the memories simply evaporate before they can be permanently stored. Another fascinating area of current research is the chemical response to pressure. I'm sure many of you have experienced your mind going completely blank during a crucial presentation or exam. While mild nervousness can actually sharpen your attention, severe stress floods the brain with a hormone called cortisol. This chemical surge temporarily paralyzes the hippocampus—the brain's memory center—making retrieval virtually impossible until you calm down. So, where is this field of research heading next? While major pharmaceutical companies are heavily investing in genetics, hoping to find DNA-based treatments to prevent memory loss, our university department is taking a different route. Our upcoming longitudinal study will investigate the impact of diet on memory preservation. We'll be specifically looking at how certain nutritional profiles and antioxidants might protect neural pathways from degrading as we age. Right, let's move on to look at how these theories apply to..."
+   }
+  ]
+ }
+}

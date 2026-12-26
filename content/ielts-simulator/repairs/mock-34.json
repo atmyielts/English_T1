@@ -1,0 +1,146 @@
+{
+ "mock": "34",
+ "repairs": [
+  {
+   "unit": "9d11c340-4c40-5483-9270-a266b700f183",
+   "q": "4",
+   "op": "add_answers",
+   "values": [
+    "October 15th",
+    "15th of October"
+   ],
+   "reason": "Normal forms of the accepted date."
+  },
+  {
+   "unit": "8a47b8a6-a4f0-54e7-b926-164436bf6fe2",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "railways"
+   ],
+   "reason": "Plural fits \"the expansion of the ...\"."
+  },
+  {
+   "unit": "8a47b8a6-a4f0-54e7-b926-164436bf6fe2",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "money"
+   ],
+   "reason": "The script says governments were \"pouring money into research\"."
+  },
+  {
+   "unit": "8a47b8a6-a4f0-54e7-b926-164436bf6fe2",
+   "q": "36",
+   "op": "add_answers",
+   "values": [
+    "questions"
+   ],
+   "reason": "The script says only five minutes are left \"for questions\"."
+  },
+  {
+   "unit": "8a47b8a6-a4f0-54e7-b926-164436bf6fe2",
+   "q": "37",
+   "op": "add_answers",
+   "values": [
+    "breaks",
+    "informal intervals"
+   ],
+   "reason": "The script calls the coffee breaks \"informal intervals\"."
+  },
+  {
+   "unit": "5166b225-80fd-5e96-9481-67b48660244d",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "chamber"
+   ],
+   "reason": "\"flask-shaped chamber\" completes the sentence."
+  },
+  {
+   "unit": "5166b225-80fd-5e96-9481-67b48660244d",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "warm sand",
+    "warmer sands"
+   ],
+   "reason": "Both wordings appear in the passage."
+  },
+  {
+   "unit": "cd282083-eb14-5eb0-883a-ae095a11c24b",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "rear flippers",
+    "back flippers",
+    "her back flippers"
+   ],
+   "reason": "The article or \"her\" is not essential; \"back\" is used in the questions."
+  },
+  {
+   "unit": "cd282083-eb14-5eb0-883a-ae095a11c24b",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "110"
+   ],
+   "reason": "The number alone answers the question."
+  },
+  {
+   "unit": "cd282083-eb14-5eb0-883a-ae095a11c24b",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "temperature",
+    "sand temperature"
+   ],
+   "reason": "The factor is the temperature of the sand."
+  },
+  {
+   "unit": "cd282083-eb14-5eb0-883a-ae095a11c24b",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "lighting",
+    "artificial light"
+   ],
+   "reason": "Normal forms of the passage answer."
+  },
+  {
+   "unit": "d9420d78-045e-5572-a44a-95771f303f82",
+   "q": "26",
+   "op": "replace_text",
+   "old": "income from stock that is otherwise",
+   "new": "income from",
+   "reason": "The old stem made the key read \"otherwise stagnant stock\"."
+  },
+  {
+   "unit": "9d11c340-4c40-5483-9270-a266b700f183",
+   "q": "10",
+   "op": "replace_text",
+   "old": "Cancellation policy: must notify {{10}} in advance",
+   "new": "To cancel free of charge: must notify {{10}} in advance",
+   "reason": "Makes clear that the 48-hour limit is not the answer."
+  },
+  {
+   "unit": "cd282083-eb14-5eb0-883a-ae095a11c24b",
+   "q": "10",
+   "op": "replace_text",
+   "old": "10. What does a female turtle use to create the deep, flask-shaped egg chamber? {{10}}",
+   "new": "10. Which line on the beach must the nest be well above? {{10}}",
+   "reason": "Questions 8 and 10 gave away each other's answers."
+  },
+  {
+   "unit": "cd282083-eb14-5eb0-883a-ae095a11c24b",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "high-tide line",
+    "the high-tide line",
+    "high tide"
+   ],
+   "reason": "Answer to the new question."
+  }
+ ]
+}

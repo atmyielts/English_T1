@@ -104,3 +104,19 @@ Deno.test("a completed TOEFL reading response keeps its correct score and explan
   assertEquals(item.is_correct, true);
   assertEquals(item.score, 1);
 });
+
+Deno.test("a finished Reading and Writing test shows its models, an active one does not", async () => {
+  const db = makePractice();
+  db.tables.experiences[0].metadata = { format: "toefl-2026", catalog: "reading_writing_test" };
+  db.tables.sessions[0].metadata = { mode: "test" };
+  installFakeDb(db);
+
+  const response = await review(request(db.sessionId));
+  assertEquals(response.status, 200);
+  const { units } = await response.json();
+  assertEquals(units.find((unit: { id: string }) => unit.id === db.unitIds[0]).review_feedback, model);
+
+  db.tables.sessions[0].status = "in_progress";
+  installFakeDb(db);
+  assertEquals((await review(request(db.sessionId))).status, 403);
+});

@@ -1,0 +1,313 @@
+{
+ "mock": "29",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's son's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Jungle Bounce Play Centre. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to book a birthday party for my son."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Wonderful. I can help you with that. First of all, what's your son's first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Leo."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his son's name is Leo. Leo has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Jungle Bounce Play Centre. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to book a birthday party for my son."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Wonderful. I can help you with that. First of all, what's your son's first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Leo."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "And what is his surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Hawley. That's H-A-W-L-E-Y."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great, I've got that. And how old is Leo going to be?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, he's six now, so he'll be turning seven on his actual birthday."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Seven, perfect. What date were you looking at for the party?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "His birthday is the 12th of November, which is a Tuesday, but we want to hold the party on the Saturday. So that would be the 16th."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me check the 16th of November. Ah, sorry, actually we are fully booked that Saturday. We have availability on Sunday the 17th?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, Sunday is fine. Let's do the 17th of November then."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent. Now, the party itself runs for two hours, starting at 3.30 pm. But what time should we tell the guests to arrive?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I think half past three is when they start playing, right? So maybe we should ask everyone to get here at 3.15, just to give them time to take their shoes off and get settled."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, 3.15 is a good arrival time. I'll put that down on the invitations."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, we have a few different party rooms available. We have the Safari room and the Space room free at that time."
+   },
+   {
+    "speaker": "Customer",
+    "text": "He loves animals, so I was going to choose the Safari one, but he recently went to a party there. So let's go with the Space room this time, it'll be something different."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Space room it is. And for the food, our standard package includes sandwiches and fruit, but you can upgrade to hot food like pizza or chicken nuggets."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The hot food sounds better. Most kids like pizza, but I know a couple of his friends can't eat cheese. Let's just do the chicken option, that's usually safe for everyone."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Chicken nuggets and chips, no problem. How many children are you expecting in total?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "We're inviting his whole class, which is twenty kids. But I already know five of them are away that weekend, so it will definitely be 15 children altogether."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, 15 children. Now, regarding supervision rules, we require 3 adults to stay for the whole party."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Right, my wife and I will be there, and I'll ask my brother to stay as well to make up the numbers."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's perfectly fine. Let's talk about the cost. The standard package is fifteen dollars per child, but because you chose the hot food upgrade, it's a bit more."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Is it twenty dollars? I think that's what my friend paid last month."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Actually, we just updated our prices. It comes to 18.50 per child now."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's quite reasonable. 18.50 is fine."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. Finally, I just need a contact phone number for the booking."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, my mobile is 0412 665 903."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me repeat that. 0412 665 903."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's correct. I'll come in tomorrow to pay the deposit."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Park Safety Officer",
+    "text": "Welcome everyone to Silver Peak Amusement Park. My name is David, and I'm the Chief Safety Officer here. Before you head off to enjoy the rides, I'm going to give you a quick briefing on park safety and where to find essential services. First, if you look at the map I've handed out, let's get oriented. You are currently standing at the Main Gate at the bottom of the map. Now, if anyone needs medical attention, you'll need the First-Aid Centre. Some of our older brochures say it's located over by the lake, but we moved it over the winter. It is now situated just inside the Main Gate, immediately on your left as you enter. Next, a very important location for those of you with young families is the Lost Children Kiosk. If you get separated from your child, walk straight up the main path from the gate towards the Central Fountain. Just before you reach the fountain, you'll see a small building on your right. That's the kiosk. Now, if you lose your wallet or phone, you should report it to the Security Office. To get there from the Central Fountain, take the path heading west towards the rollercoasters. The Security Office is the first building on your right, directly opposite the food court. Another useful spot is Guest Services, where you can upgrade your tickets or get queue assistance. This is located on the east side of the park. So, from the fountain, take the path heading right, and you'll find Guest Services situated right on the edge of the lake. Finally, for Stroller Rental, keep walking past the Central Fountain towards the back of the park. You'll see the large carousel in front of you, and the rental shop is located directly behind it. Right, that covers the main facilities."
+   },
+   {
+    "speaker": "Park Safety Officer",
+    "text": "Now, let's talk about the rides themselves and some important safety rules. We take ride restrictions very seriously here at Silver Peak. For our Thrill Rides, such as the Mountain Coaster, the minimum height requirement is 1.4 metres. A strict rule on these high-speed rides is regarding loose items. You might think it's fine to keep your phone in a zipped pocket, but actually, all loose items must be left in the lockers provided at the ride entrance. This includes sunglasses and hats. Moving on to the Water Rides, like the River Rapids. You need to be at least 1.2 metres tall to ride these. Now, we do sell plastic ponchos if you want to stay dry, though they are entirely optional. However, one thing that is absolutely required is that riders must wear shoes at all times. We cannot allow barefoot riding for safety reasons. For our Family Rides, such as the Ferris Wheel, there is generally no minimum height restriction. However, please note that any children under the age of ten cannot ride alone; they must be accompanied by an adult. Older teenagers are not permitted to supervise younger siblings on these specific rides. Finally, we have our indoor Dark Rides. The minimum height for these is 1.0 metre. Because these rides rely on special lighting effects to create a spooky atmosphere, we ask that you do not use flash photography during the ride. It ruins the experience for other guests and can distract the ride operators. Staff are stationed at all ride entrances, so if you're ever unsure about a rule, just ask. Have a fantastic and safe day here at Silver Peak!"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Supervisor",
+    "text": "Come in, Emma, Liam. Have a seat. So, we're here to discuss your upcoming observational study on child psychology."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Dr. Harrison. Yes, we've decided to focus on play and problem-solving."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I know you originally suggested we look at language development, but we're really glad we went with problem-solving instead."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. Actually, it was that paper we read last week by Dr. Vance that really sparked my interest. It made me realise how much happens cognitively during unstructured play."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, and we didn't cover much of that in our last assignment, so it feels like a fresh challenge."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "It's a very rich area. So, what age range are you targeting for the observations?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, originally, we thought about toddlers, you know, three to four-year-olds."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we realised their problem-solving skills might not be advanced enough for the specific metrics we want to use. So we've shifted to five to six-year-olds instead."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good call. Seven to eight-year-olds would probably be too self-aware if they know they're being watched. Now, what exactly are you measuring?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "For the observation itself, I was wondering if we should just time how fast they complete a given task."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, speed is easy to measure, but it doesn't tell us much about their actual strategy. I think we should focus on their reactions when things don't work out."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "You mean how they handle failure? Yes, actually, that's much more revealing than just looking at peer collaboration, which is what half the class is doing."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Excellent point. Resilience is key. Have you secured a location for this?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We were hoping to use the university's child psychology lab, to keep things controlled."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Ah, it's fully booked this term, I'm afraid. The postgraduates are using it."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, right. Well, my sister teaches at a local primary school, and she said we could use an empty classroom there on Tuesday afternoons."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Perfect. That's much better than trying to do it in a public playground anyway, where there are too many variables."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Agreed. So, what's the main hurdle you're facing right now?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, the school is sending the consent forms out to parents tomorrow, so that's sorted. And we finished drafting the observation checklist yesterday."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So the main issue now is making sure the kids act naturally. We need to figure out how to stay unobtrusive. If they see us taking notes, they'll definitely change their behaviour."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "You might want to set up a camera in the corner and review the footage later. Think about it."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, Liam, let's finalise the specific tasks we'll ask the children to do. We need a solid plan before Tuesday."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. First on our list was block building. I think this is perfect for seeing how they construct and balance things, and how they react if a tower falls."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Agreed. Let's definitely use that as our main activity. It gives them the most freedom to experiment, which is exactly what we want to observe."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "What about jigsaw puzzles? They're classic problem-solving tools."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "True, but they can be a bit rigid. There's only one right answer. Let's not make it the primary focus, but we should definitely keep it in reserve just in case the blocks don't hold their attention."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Good idea, it's always good to have a backup. Now, what about sandpit play? It's great for sensory problem-solving, like figuring out how to make wet sand stick together."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I love the idea, but remember we're in an empty classroom, not outside. We simply don't have the physical space for a proper sand tray setup without making a massive mess."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, right. Fair point, we'll have to skip that one. What about board games? Like simple strategy games?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I looked into that, but the issue is the time it takes. By the time you explain the rules and they play a full round, our twenty-minute observation window is completely over."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, you're right, it's just too long. Finally, role-play scenarios. Like pretending to run a shop or a kitchen."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That's really good for social problem-solving. But if we just let them play freely, they might not encounter any actual problems to solve."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So we need to introduce a complication? Like, tell them they don't have enough pretend money to buy what they want?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. If we adjust the rules to include a specific challenge like that, it'll work perfectly for our data collection."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Brilliant. I'll update the equipment list now."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine a fundamental aspect of human childhood: the importance of play in cognitive development. It's an activity we all engaged in, yet its scientific significance is often profoundly overlooked in traditional educational settings. Let's start by looking at some historical perspectives on play. If we go back to the late 1800s, the dominant idea—often referred to by historians as the Surplus Energy Theory—suggested that children played simply to burn off vitality. In other words, it was viewed merely as a biological mechanism to expend surplus energy, rather than having any real cognitive or developmental purpose. Moving into the early 19th century, the perspective shifted slightly, though it remained quite utilitarian. Many prominent educators at the time began to view play as a sort of rehearsal. They believed that playing house or pretending to hunt was essentially preparation for the serious tasks they would face later in life. It was seen as practical training, nothing more. It wasn't until the mid-20th century, with the pioneering work of developmental psychologists like Jean Piaget, that the academic community started seeing play as active cognitive construction. Piaget argued that when children engage in structured games, they aren't just messing around; they are actively trying to understand the underlying regulations that govern social interactions. Through play, they learn about rules, and how to negotiate them with their peers. Now, let's move on to the neurological benefits. What actually happens inside the brain when a child is engaged in play? Modern neuroimaging technology has given us some fascinating insights into this process. We now know that play actively promotes physical growth in the area just behind the forehead—specifically, the frontal cortex. This region is absolutely crucial for executive functions like decision-making and impulse control. Furthermore, laboratory studies involving animals have shown that engaging in rough-and-tumble play boosts the production of a crucial molecule in the brain. Some early researchers hypothesized that this might be a type of hormone, given the physical exertion involved, but we now know it's actually a specific protein that encourages the growth and maintenance of neurons. Another critical neurological benefit relates to emotional regulation. When children play, especially outdoors, they often expose themselves to mild, manageable amounts of fear or frustration—think of the suspense in a game of hide-and-seek, or the challenge of climbing a tree. Experiencing these emotions in a safe, self-directed context helps them develop a psychological buffer against anxiety. In other words, it fosters emotional resilience, allowing them to cope much better with unexpected stressors later in life. Finally, let's break down the different types of play and their specific cognitive outcomes. First, we have physical play—activities like running, jumping, and balancing. You might assume the benefits here are purely related to cardiovascular health or muscle tone, but cognitively, navigating physical environments leads to a much better understanding of where objects are in relation to each other. We refer to this as spatial awareness, and it's a foundational skill for later mathematical thinking. Next is pretend play, or role-playing. When a child pretends to be a doctor, a parent, or even an animal, they are forced to step into someone else's shoes. This practice is incredibly effective at building empathy in children. Some parents mistakenly think that because pretend play involves a lot of talking, it mainly builds vocabulary, but the emotional understanding—the ability to perceive another's feelings—is actually the primary cognitive gain. Then there is constructive play, which involves building things with blocks, drawing, or assembling models. This type of play requires planning, testing out ideas, and dealing with structural failures. Engaging in this iterative process directly enhances problem-solving abilities, as children learn to adapt their strategies when a tower falls over or a piece doesn't fit. Sadly, despite all these benefits, we are currently seeing a significant reduction in unstructured, free play across the globe. Children's schedules are more regimented than ever, filled with structured extracurricular activities and screen time. And this decline is having measurable, real-world consequences. Epidemiological studies show that this lack of free play is strongly linked to a surge in cases of persistent sadness among adolescents. While some might just call it teenage angst, clinical psychologists classify this alarming trend as a rise in depression. It's a stark reminder that play is not a luxury; it is a biological necessity."
+   }
+  ]
+ }
+}

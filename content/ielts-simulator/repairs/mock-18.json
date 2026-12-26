@@ -1,0 +1,152 @@
+{
+ "mock": "18",
+ "repairs": [
+  {
+   "unit": "99ed3ec8-608c-50fc-a72c-3645cabe4850",
+   "q": "15",
+   "op": "replace_text",
+   "old": "Write ONE WORD AND/OR A NUMBER for each answer.",
+   "new": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "reason": "'Botanical Gardens' and 'South Park' are two words."
+  },
+  {
+   "unit": "db59840d-348a-557a-81ee-f0a326418436",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "inorganic compounds"
+   ],
+   "reason": "Said in the recording as what the fungi help the plant absorb."
+  },
+  {
+   "unit": "db59840d-348a-557a-81ee-f0a326418436",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "physical consistency"
+   ],
+   "reason": "The recording's own wording for texture."
+  },
+  {
+   "unit": "db59840d-348a-557a-81ee-f0a326418436",
+   "q": "38",
+   "op": "add_answers",
+   "values": [
+    "boxes"
+   ],
+   "reason": "The recording names boxes as what mycelium replaces."
+  },
+  {
+   "unit": "db59840d-348a-557a-81ee-f0a326418436",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "soil additives"
+   ],
+   "reason": "The recording calls the product sustainable soil additives."
+  },
+  {
+   "unit": "passage-1",
+   "q": "1",
+   "op": "replace_text",
+   "old": "This remarkable material originates from a single source: the Hevea brasiliensis tree",
+   "new": "This remarkable material comes almost entirely from one source: the Hevea brasiliensis tree",
+   "reason": "Natural rubber also comes from guayule and other plants."
+  },
+  {
+   "unit": "635aadae-3550-5b20-897b-08fc22f3d973",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "charge"
+   ],
+   "reason": "Fits 'negative ___'."
+  },
+  {
+   "unit": "635aadae-3550-5b20-897b-08fc22f3d973",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "elasticity"
+   ],
+   "reason": "The plain answer to the gap."
+  },
+  {
+   "unit": "635aadae-3550-5b20-897b-08fc22f3d973",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "bridges",
+    "crosslinks"
+   ],
+   "reason": "Passage says 'bridges, or cross-links'."
+  },
+  {
+   "unit": "304da40f-a197-57cb-b9ef-1449badb6d57",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "protective sealant",
+    "sealant",
+    "defence mechanism",
+    "a defence mechanism",
+    "defense mechanism"
+   ],
+   "reason": "Passage names both roles within the limit."
+  },
+  {
+   "unit": "28f430f5-4b2a-5143-8dc3-8ab965e1a7d4",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "weather",
+    "the weather"
+   ],
+   "reason": "Completes 'protection from ___' correctly."
+  },
+  {
+   "unit": "28f430f5-4b2a-5143-8dc3-8ab965e1a7d4",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "composites"
+   ],
+   "reason": "Short form of the passage answer."
+  },
+  {
+   "unit": "9fd18f76-64b2-5b97-b751-e3461e617099",
+   "q": "2",
+   "op": "replace_text",
+   "old": "The coiled shape of polyisoprene molecules is a key reason for rubber's elasticity.",
+   "new": "The long molecules in natural rubber are twisted rather than straight.",
+   "reason": "The old wording gave away Q7."
+  },
+  {
+   "unit": "304da40f-a197-57cb-b9ef-1449badb6d57",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What acid is usually added to latex to make it solidify more quickly?",
+   "new": "What is the watery part of the latex called after the rubber has clumped together?",
+   "reason": "Q8 asked for the same answer."
+  },
+  {
+   "unit": "304da40f-a197-57cb-b9ef-1449badb6d57",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "serum",
+    "the serum"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "db59840d-348a-557a-81ee-f0a326418436",
+   "q": "35",
+   "op": "add_answers",
+   "values": [
+    "dairy products"
+   ],
+   "reason": "The talk says the fungi are added as dairy products age."
+  }
+ ]
+}

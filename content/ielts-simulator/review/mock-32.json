@@ -1,0 +1,325 @@
+{
+ "mock": "32",
+ "units": {
+  "57a4b749-e796-55fd-90c0-a688dd09de96": {
+   "1": {
+    "why": "Mark is his first name. The receptionist then asks for the family name, which he spells out with two Ts.",
+    "where": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "The receptionist guesses a spelling with a U, and he corrects it: there is an I, like the tree.",
+    "where": "it's B-I-R-C-H. Like the tree."
+   },
+   "3": {
+    "why": "He first bought a medium tent, which is the trap, but they have upgraded, so he asks for the bigger size.",
+    "where": "So put us down for a large one, please."
+   },
+   "4": {
+    "why": "Some campers manage without any services, but this family wants power for charging phones and boiling a kettle.",
+    "where": "we definitely need electricity"
+   },
+   "5": {
+    "why": "His wife wanted to be beside the river, but he fears cold nights and asks for a more convenient spot.",
+    "where": "could we be near the showers?"
+   },
+   "6": {
+    "why": "Friday was the first plan. Because traffic is bad then, they are taking an extra day off and travelling earlier.",
+    "where": "come on Thursday instead"
+   },
+   "7": {
+    "why": "Reception opens at 2 pm and they expect to arrive by 5, but the last time to check in is later.",
+    "where": "the latest you can check in is 7.30 pm"
+   },
+   "8": {
+    "why": "The site asks for low noise all evening, but the strict rule starts at the time given for quiet hours.",
+    "where": "our strict quiet hours begin at 10.30 pm"
+   },
+   "9": {
+    "why": "Ninety pounds is the normal price for three nights. A midweek discount reduces it, and twenty pounds is only a deposit.",
+    "where": "it comes down to 85 pounds in total"
+   },
+   "10": {
+    "why": "He decides to pay everything now using this kind of card because it gives him travel insurance. Cash is not accepted.",
+    "where": "Let me use my credit card"
+   }
+  },
+  "f3232ed1-64b1-592b-a29a-0513ab7fff41": {
+   "11": {
+    "why": "The snack spot used to be by the lake, but now it is just to the right of the reception building.",
+    "where": "just to the right of the reception"
+   },
+   "12": {
+    "why": "From reception take the left-hand path, which bends around some trees and finishes beside the marsh.",
+    "where": "ends right at the bird hide, overlooking the marsh"
+   },
+   "13": {
+    "why": "Go past reception on the main path, turn down the first path on the right, and find the circle at its end.",
+    "where": "take the first path on your right"
+   },
+   "14": {
+    "why": "Look behind the reception building, in the space before the large lake. The bins near the gates are only for dogs.",
+    "where": "situated between reception and the large lake"
+   },
+   "15": {
+    "why": "Reception seems likely, but the guide says no. Follow the main path past the lake to the very top.",
+    "where": "at the very top of the map, right before the woodland gates"
+   }
+  },
+  "cad7f209-7aa7-5976-83ec-ad2fa0aba55d": {
+   "16": {
+    "why": "Paths are muddy and boots can no longer be hired, so walkers need their own strong footwear.",
+    "where": "you must wear suitable footwear"
+   },
+   "17": {
+    "why": "The manager first thought it was noon, then checks the schedule and finds that the instructor has moved it earlier.",
+    "where": "sorry, it's at 11.30"
+   },
+   "18": {
+    "why": "Children may look at insects and small fish, but this protected animal is sensitive and must stay in the water.",
+    "where": "please do not remove any frogs from the water"
+   },
+   "19": {
+    "why": "So that rarer birds can be seen by everyone, visitors in the hide must be very quiet; expensive cameras are unnecessary.",
+    "where": "keep noise to a minimum while in the hide"
+   },
+   "20": {
+    "why": "There are no general bins, to stop foxes searching for food, so picnickers carry their rubbish away with them.",
+    "where": "you must take all trash home with you"
+   }
+  },
+  "1ef229d1-9a22-5df8-bf4c-3ab733d3113b": {
+   "21": {
+    "why": "The campus meadow is rejected as too small, but the stated reason for Highland is its new grazing system.",
+    "where": "because of the recent management changes there"
+   }
+  },
+  "87551182-64ae-5b39-8037-b21323069f55": {
+   "22": {
+    "why": "Liam expected few sources but found plenty. The difficulty is that the studies disagree about beetle numbers.",
+    "where": "most of the papers present conflicting data on beetle populations"
+   }
+  },
+  "293ef2aa-8e0c-5ac4-bad7-d0017ebdc1ae": {
+   "23": {
+    "why": "The traps are cheap, so cost is not the issue. They mostly catch active ground insects and may miss slower species.",
+    "where": "biased towards highly active ground insects"
+   }
+  },
+  "7e431b63-6cc7-592d-9242-27462d8670dd": {
+   "24": {
+    "why": "Soil is nearly the same everywhere, so they use plant height, which strongly affects the small climates insects live in.",
+    "where": "separate the zones by vegetation height"
+   }
+  },
+  "4b95fdb3-fa0a-5f43-aca6-e17c23286ed8": {
+   "25": {
+    "why": "They already have the nets, and Liam has his own tracker. Only one item must be requested from the department.",
+    "where": "we still need to request a moisture meter"
+   }
+  },
+  "2222bbe0-2c6e-53a4-a9ca-894e1155586c": {
+   "26": {
+    "why": "Morning was the first plan, but it may be too cool for insects to be active, so they go later.",
+    "where": "We'll head out in the late afternoon instead."
+   },
+   "27": {
+    "why": "Liam was going to study spiders, but their classification is very complex, so he chooses an easier group of insects.",
+    "where": "I'd be better off identifying the grasshoppers"
+   },
+   "28": {
+    "why": "No special map is needed, but the Highland site is protected, so official permission must be applied for first.",
+    "where": "we do have to apply for a permit"
+   },
+   "29": {
+    "why": "Size differences might not show up with small samples, so they will count how many individuals live in each zone.",
+    "where": "we've decided to focus on abundance instead"
+   },
+   "30": {
+    "why": "A poster with graphs is optional. The tutor says the talk must contain an account of fieldwork hazards.",
+    "where": "absolutely must include in the presentation is a risk assessment"
+   }
+  },
+  "34258189-b768-5239-b355-576f6ddb0a9b": {
+   "31": {
+    "why": "Keeping water in the ground is suggested as a trap; the lecturer says the key benefit of decomposition concerns soil.",
+    "where": "it dramatically enhances soil quality"
+   },
+   "32": {
+    "why": "Ladybirds and parasitic wasps eat or attack harmful species, giving farmers a natural alternative to toxic sprays.",
+    "where": "serves as a highly effective, natural form of pest control"
+   },
+   "33": {
+    "why": "Beetles, moths and flies carry pollen between wild plants; without this, those plants could not reproduce.",
+    "where": "deliver vital pollination for a huge variety of wild plants"
+   },
+   "34": {
+    "why": "Insects have some fats and minerals, but what stands out, comparable with beef, is the amount of this nutrient.",
+    "where": "they supply abundant protein"
+   },
+   "35": {
+    "why": "Farming insects takes far less of this resource than raising cattle does, which the lecturer calls crucial.",
+    "where": "requires significantly less water than traditional livestock"
+   },
+   "36": {
+    "why": "Fly larvae are turned into this product for fish and birds on farms, replacing fishmeal and soy.",
+    "where": "into commercial animal feed"
+   },
+   "37": {
+    "why": "Price and supply are not the problem; many Western shoppers have long seen insects as disgusting.",
+    "where": "it is a deeply rooted cultural bias"
+   },
+   "38": {
+    "why": "Whole insects put shoppers off, so makers grind them into a powder used in bread, pasta and bars.",
+    "where": "primarily selling them as a versatile flour"
+   },
+   "39": {
+    "why": "Insect farming is so new that governments have not yet set clear rules on safety and ethics.",
+    "where": "a distinct lack of clear legislation"
+   },
+   "40": {
+    "why": "Pesticides and climate change seem obvious, but studies show the main cause is destroying the places insects live.",
+    "where": "the primary driver pushing numbers down globally is severe habitat loss"
+   }
+  },
+  "ca9d9e9d-1b46-57e1-b969-1fbcb62ca8f2": {
+   "1": {
+    "why": "Crowded, badly aired hospitals are described as places where infection grew, so the surroundings helped disease spread after surgery.",
+    "where": "were breeding grounds for infection"
+   },
+   "2": {
+    "why": "The clinic with medical students, who also cut up dead bodies, had the worse death rate, not the better one.",
+    "where": "He observed a stark mortality difference between two clinics"
+   },
+   "3": {
+    "why": "Lister was inspired by Pasteur's work, but nothing says the two men ever worked together on the spray.",
+    "where": "Inspired by Pasteur, Lister hypothesised"
+   },
+   "4": {
+    "why": "James Greenlees was among Lister's early successes, and his kind of broken bone almost always led to death.",
+    "where": "Such injuries were almost always fatal"
+   },
+   "5": {
+    "why": "The word \"immediately\" and \"all\" are wrong: many surgeons disliked the spray or doubted the extra time and cost.",
+    "where": "his methods were not universally embraced"
+   }
+  },
+  "0cdabb79-4926-5a79-8268-e0ab67fcb0f8": {
+   "6": {
+    "why": "Doctors once thought this kind of discharge showed a wound was healing, when it actually signalled dangerous infection.",
+    "where": "This “laudable pus” was, in reality, a clear indicator"
+   },
+   "7": {
+    "why": "Semmelweis's idea was that students carried this material on their hands from the morgue to the mothers.",
+    "where": "students carried “cadaverous particles” from the morgue"
+   },
+   "8": {
+    "why": "Pasteur's experiments challenged the old belief that living things could appear out of matter that was not alive.",
+    "where": "the long-held theory of spontaneous generation"
+   },
+   "9": {
+    "why": "The passage says Lister looked for a germ killer that would not harm patients and chose this one.",
+    "where": "settling on carbolic acid"
+   }
+  },
+  "7593e96c-d855-5b5f-8aac-e7484481ab0a": {
+   "10": {
+    "why": "Surgeons of the time welcomed this wound fluid, although it really showed that infection had set in.",
+    "where": "A common belief held that pus forming in a wound was a positive sign of healing."
+   },
+   "11": {
+    "why": "His work with microbes went against the idea that life could arise by itself from non-living material.",
+    "where": "directly challenged the long-held theory of spontaneous generation"
+   },
+   "12": {
+    "why": "Before Lister used it on wounds, this substance was used on sewage, which matches the description in the question.",
+    "where": "settling on carbolic acid, then used to treat sewage"
+   },
+   "13": {
+    "why": "Instruments were cleaned of all germs in an autoclave, using very hot steam under pressure.",
+    "where": "high-pressure steam sterilisation of instruments in an autoclave"
+   }
+  },
+  "f7407485-580d-5aea-9887-29fa4921fb3f": {
+   "14": {
+    "why": "Paragraph D says quieter machines can cost more and slow the work, which clashes with budgets and deadlines.",
+    "where": "constant tension between budgetary constraints, project deadlines"
+   },
+   "15": {
+    "why": "Paragraph C explains that fences block direct sound but do poorly against deep rumbles that travel through the ground.",
+    "where": "considerably less effective against low-frequency noise"
+   },
+   "16": {
+    "why": "Paragraph E describes software that maps likely noise trouble spots before any work has started on the site.",
+    "where": "forecast noise propagation patterns and identify potential 'hotspots'"
+   },
+   "17": {
+    "why": "Paragraph F says warnings and listening to concerns can win goodwill and make people more willing to accept noise.",
+    "where": "increase public tolerance for the unavoidable aspects"
+   }
+  },
+  "14072d95-602b-5706-8d68-44f4c4486ac1": {
+   "22": {
+    "why": "Software builds a picture of how sound will spread before work starts, showing the likely trouble spots.",
+    "where": "Predictive modelling software allows planners to create a detailed acoustic map"
+   },
+   "23": {
+    "why": "The second tool works while building goes on: sensors round the site measure noise and vibration without stopping.",
+    "where": "This predictive work is complemented by real-time monitoring."
+   },
+   "24": {
+    "why": "When noise passes the limit the manager is warned and can act at once to put things right.",
+    "where": "This enables them to take immediate corrective action"
+   },
+   "25": {
+    "why": "The passage says that telling people early about especially loud stages helps them accept the work better.",
+    "where": "giving residents advance warning of particularly noisy phases"
+   },
+   "26": {
+    "why": "Good communication aims to make residents people who know what is happening and have a part in it.",
+    "where": "transform residents from passive recipients of disruption into informed stakeholders"
+   }
+  },
+  "5800afb5-cdd5-598c-8121-067ebf347a0e": {
+   "33": {
+    "why": "The writer calls the mid-century period unusual and short, and says it should not be the yardstick for later times.",
+    "where": "arguably exceptional rather than normal"
+   },
+   "34": {
+    "why": "Besides spreading falsehoods, the internet is said to make experts explain themselves, which the writer thinks may be healthier.",
+    "where": "a demanding, yet potentially healthier, evolution of public discourse"
+   },
+   "35": {
+    "why": "The writer says it can lead to rejecting good science but can also improve projects, so it does not always harm expertise.",
+    "where": "Expertise is not necessarily weakened by this"
+   },
+   "36": {
+    "why": "The writer says judging experts is now a heavy task people are learning, but never mentions schools or curricula.",
+    "where": "one that people are still learning to manage"
+   }
+  },
+  "35181f5f-fb4d-5d7e-88a1-74a6bb1ef6ec": {
+   "37": {
+    "why": "Because claims are now expected to come with evidence, experts must explain and persuade rather than simply announce.",
+    "where": "they must now engage, explain, and persuade"
+   }
+  },
+  "886eaf50-fb42-5a0e-9ac9-4a931596e58b": {
+   "38": {
+    "why": "The writer sees a danger of rejecting sound findings, yet also shows personal experience making expert projects fairer and better.",
+    "where": "it is not an entirely negative trend"
+   }
+  },
+  "7cd89e76-7d04-5f11-827c-5918c3c2f74f": {
+   "39": {
+    "why": "When qualified specialists argue in public, people may wrongly conclude that expertise as a whole cannot be trusted.",
+    "where": "easily be misinterpreted by the public as a sign"
+   }
+  },
+  "28380fb9-83a1-56ac-8b6b-95b03a5d07d6": {
+   "40": {
+    "why": "The ending says experts should not mourn lost status: their effect now rests on explaining and working with others.",
+    "where": "Their influence now depends less on their credentials"
+   }
+  }
+ }
+}

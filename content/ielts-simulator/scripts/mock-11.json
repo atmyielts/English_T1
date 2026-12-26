@@ -1,0 +1,329 @@
+{
+ "mock": "11",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The bank clerk is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Good morning, Riverside Bank. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to ask about opening a new savings account."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Liam."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Liam. Liam has been written in the answer space."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Good morning, Riverside Bank. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to ask about opening a new savings account."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Liam."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Thanks, Liam. And could I have your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Bowden. That's spelt B-O-W-D-E-N."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "B-O-W-D-E-N. Great. And what is your date of birth?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's the 14th of October, 1998. Actually, wait, I always give my brother's date by mistake - mine is the 15th of October."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "The 15th of October, 1998. Okay. And what is your current home address?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm currently living at 12 Farnham Street, in Riverside."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Could you spell the street name for me, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, it's F-A-R-N-H-A-M."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Thank you. Finally, for this section, I need a contact number."
+   },
+   {
+    "speaker": "Customer",
+    "text": "My mobile is 07789 554 321. Sorry, I just got a new phone yesterday and the number changed. It's 07789 554 330."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Now, we offer a few different savings accounts. Were you looking for a standard everyday account, or something with a higher interest rate?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I already have an everyday account with you, so I'm looking to open the Bonus Saver. I saw it on your website and it looked perfect."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Ah, the Bonus Saver. That's a very popular choice for our existing customers."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it said online the interest rate is 3%. Is that still correct?"
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Well, it was 3% until last month, but it recently changed to 2.5%. It is still one of our most competitive rates, though."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's fine, 2.5% is still better than my current account. What do I need to do to open it?"
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "You will need to come into the branch to sign the paperwork. You must bring your passport for identification."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Do I need to bring my driving licence as well?"
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "No, the passport is fine for photo ID, but you will also need to bring a utility bill to prove your address. It just needs to be from the last three months."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, I can bring my electricity bill. Do I need to make a deposit immediately?"
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Yes, you'll need to make an initial deposit when you open the account."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Is that the standard £100?"
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "For the standard saver it's £100, but for the Bonus Saver, the minimum deposit is £250. You can transfer that from your everyday account."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That shouldn't be a problem. Can we book an appointment now?"
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Certainly. I have some availability next week, on the 21st of November."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm working all day on the 21st, unfortunately. How about the following day? The 22nd of November would be perfect for me."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Let me check the 22nd. I can see you at 10.30 in the morning or 3.15 in the afternoon."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I have a meeting at 10.30, so please put me down for 3.15. That works really well."
+   },
+   {
+    "speaker": "Bank Clerk",
+    "text": "Excellent. Your appointment is booked for 3.15 on the 22nd of November. We look forward to seeing you then."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Center Manager",
+    "text": "Well, hello everyone, and welcome to the Oakwood Community Centre. I'm Sarah, the center manager, and I'm thrilled to see so many of you here for our autumn open day. Before we take a walk around, I'd like to update you on a few changes and explain how our new programme works. First, as you can see, we've just finished our summer renovations. Now, a lot of people think we did this to create more space for our exercise classes. While we'd love to expand the building, our budget simply didn't allow for that. The real priority was installing new ramps and a wider elevator to ensure better accessibility for everyone. Next, regarding our new autumn exercise sessions. We know many of you prefer to just drop by in person to sign up, but these classes are incredibly popular now. We are developing an online booking system, but unfortunately, it won't be active until next month. So, for now, you must secure your spot by phone. We're also continuing our free advice clinics. Last month, we had specialists in for financial planning, which was a huge success. We're hoping to offer legal advice sessions sometime next year. But right now, this month's focus is entirely on career guidance, helping people with resumes and interview skills. For those of you with families, our indoor children's play area is now open. You don't need a booking reference to use this space, and unlike the gym, you don't even need to show a membership card. However, the one strict rule is that we do not provide childcare staff, so adult supervision is absolutely mandatory at all times. Finally, a quick update on our community garden project. Volunteers will start planting in March. We originally planned the grand opening for April, but because of the unusually heavy rain we've had, we've had to push the official launch back to May."
+   },
+   {
+    "speaker": "Center Manager",
+    "text": "Right, if you look at the timetable in your welcome packs, I'll highlight a few specific activities you might be interested in. First, our language classes. The beginner Spanish class runs on Tuesday evenings at 6 PM in Room 4. The instructor provides all the grammar worksheets, but she has requested that everyone bring a dictionary to help with the vocabulary exercises. Moving on to exercise, our most popular session is the Thursday morning Yoga class at 10 AM. Because of the large numbers, this is held in the Main Hall rather than the studio. We provide the yoga mats, so you don't need to worry about that, but please ensure you wear comfortable clothing so you can stretch and move freely. For our advice clinics, we have a special Tech Support drop-in on Friday afternoons at 2 PM. This used to be in the computer lab, but we've relocated it to the Library where it's a bit quieter. If you need help with your devices, please remember that you must bring your own laptop, as we cannot fix desktop computers or provide loaner machines. Finally, for the kids, we have a weekend Art club on Saturday mornings at 9 AM in Room 2. There is a small fee of five dollars for this session, but parents will be pleased to know that this cost includes all materials, so you don't need to go out and buy paints or paper. Now, let's start the tour by heading down the main corridor..."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Lecturer",
+    "text": "So, Chloe and Liam, let's look at your research proposal on podcast audiences. What made you settle on this? I know I'd originally suggested looking at traditional radio broadcasting."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, originally we were going to follow your advice, Dr. Aris. But when we started the literature review, we realised there's hardly any published academic data on podcast listener behaviour."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. I mean, I listen to podcasts all the time, but personal interest isn't enough for a dissertation. The lack of existing studies is what really convinced us to change direction."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That's a very solid justification. And I see you've already done a pilot survey. Did you uncover any unexpected findings?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "A few, actually. I assumed the demographic would skew quite young, but our data confirmed the average age is actually mid-thirties, which matches the wider industry reports."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "What really shocked us, though, was the location data. We fully expected most people to listen on public transport, but over seventy percent are listening at home."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, the duration they listen for was pretty standard, about forty minutes on average, but the home listening was a real surprise to me."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Interesting. Now, looking at your methodology... I am a bit concerned about how you're gathering your qualitative data."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Is it the sample size? We only have fifty respondents so far. Should we aim for a hundred?"
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "No, fifty is perfectly adequate for this stage. And you don't need to worry about upgrading your statistical software yet either. But your interview questions are far too vague. You need to tighten up your questionnaire design to get genuinely useful data."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, we'll revise the questions this week. We also need to recruit more people for the focus groups. I was thinking of putting an advertisement in the university newsletter."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I'm not sure that'll work, Chloe. Students don't really read the newsletter. What if we run a targeted social media campaign instead?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That could get too many irrelevant responses, though. We need university students. How about we contact specific student societies? Like the media club or the debate team?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, actually, that's a much better idea. They're targeted and easy to reach. Let's do that."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Excellent. So, are you both comfortable with the next steps?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I am. I'm just a bit worried about the time it'll take to transcribe all those focus groups."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We can use AI tools to speed up the transcription, so I'm not too stressed about that. My main anxiety is just getting everything written up by the 15th of May. It's a really tight schedule."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Just stick to your timeline and you'll be fine."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Now, let's talk about those analytical categories I mentioned earlier. You need to classify your listeners more clearly based on their habits."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. We've identified five main types so far. The first group is what we're calling 'Commuters'."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Okay. And what's their defining trait? Do they pause the audio frequently?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "They do pause when they reach their destination, but the most distinct thing we found is that they often increase the playback speed. They want to cram a one-hour episode into a forty-minute train ride."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Fascinating. And what about your second category, the 'Hobbyists'?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "These are people listening to very niche topics, like gardening or history. We initially thought they'd be the ones buying products from the advertisements."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But actually, their main characteristic is that they show incredible loyalty to specific hosts. They'll follow a presenter to a completely new show, regardless of the topic."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That's a strong metric for engagement. What about 'Background listeners'?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "They listen while doing chores or working. Because they're multi-tasking, they don't like highly produced, narrative documentaries."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. They strongly prefer unscripted, conversational formats. Just two people chatting feels less demanding on their attention."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Makes sense. Then you have 'Sleepers' - people who listen to fall asleep."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes. This group is interesting because their metrics look terrible to advertisers. They almost never make it to the end of a recording."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, they drift off after twenty minutes, so they rarely finish an entire episode. It really skews the completion rates in the analytics."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "You'll definitely need to note that anomaly in your methodology chapter. And your final group?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We're calling them 'Information seekers'. They listen to educational or news podcasts specifically to learn something."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Because they're trying to absorb facts, they're the only group that frequently skips backwards. They'll rewind a lot to catch details or write down a reference."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That's a very solid set of categories. If you apply these to your focus group data, your analysis will be much stronger."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Dr. Aris. That really helps clarify our approach."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, we'll revise the framework this afternoon."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we’re going to examine the evolving science of coral reef restoration, and specifically, we'll look at the increasingly vital role that local communities play in marine conservation. As you probably know, coral reefs are among the most biodiverse ecosystems on the planet, but they are currently facing unprecedented threats. Let's begin by looking at the decline of these reefs. When we talk about global threats, rising sea temperatures usually dominate the conversation. However, if we look at what the main trigger for localized degradation is, it's a slightly different story. Many people assume commercial fishing is to blame, but research demonstrates that the primary culprit is actually shoreline development. The construction of coastal resorts, roads, and infrastructure leads to massive sediment runoff, which literally smothers the coral. Another major issue... well, while warming waters cause coral bleaching, a parallel issue is the gradual rise in marine acidity. As oceans absorb excess carbon dioxide from the atmosphere, the water's pH drops. This chemical change makes it incredibly difficult for corals to calcify and build their rigid skeletons. Moving on to how we address this damage. Historically, restoration was quite rudimentary. In the nineteen-seventies and eighties, the focus was on sinking old ships, tires, or concrete blocks to form man-made habitats for marine life to colonize. The idea was simply to give corals a hard surface to attach to. However, this approach had significant drawbacks. While you might think the main barrier was the sheer expense of transporting such heavy materials out to sea, the real issue was that these sunken items frequently led to severe pollution. Heavy metals and toxic chemicals would leach into the surrounding water over time, causing more harm than good. Thankfully, modern techniques are much more sophisticated. Today, marine biologists often use a method known as micro-fragmentation. This involves cutting corals into tiny pieces. Counter-intuitively, this trauma stimulates a rapid healing response. Interestingly, while this technique doesn't necessarily improve their overall survival chances in the wild, it dramatically accelerates their growth rate, allowing species that normally take decades to mature to reach the same size in just a few months. But you can't just slice up coral and drop it straight into the ocean. The fragments must be carefully cultivated in a specialized onshore nursery where light and water quality are strictly regulated. Only when they are robust enough are they transplanted back onto the degraded reef. Finally, let's turn to the human element—community-led conservation initiatives. Professional scientists simply can't monitor every reef. Therefore, local fishers are increasingly being trained as citizen scientists. While satellites can easily track mass bleaching events from space, we need eyes in the water to spot early signs of disease spreading among the coral colonies. The locals, who dive these waters daily, are perfectly placed for this early-warning system. Furthermore, community volunteers actively intervene to protect the reefs. While herbivorous fish naturally keep harmful algae in check, human divers are needed to manually extract destructive predators. A prime example is the crown-of-thorns starfish, an invasive species that can decimate an entire reef system in a matter of weeks if left unchecked. Of course, sustaining these efforts requires consistent funding. Initially, many community groups hoped to rely on government grants, but those proved too unpredictable and bureaucratic. Instead, the main economic engine sustaining these projects is now eco-tourism. Environmentally conscious visitors are willing to pay a premium to participate in reef-planting dives, which provides a reliable income stream for the local economy. Looking ahead, the ultimate objective for these communities isn't just an endless cycle of planting coral. Their long-term goal is to use the ecological data they gather to formally designate a conservation zone. By legally restricting harmful activities in a specific area, they hope to give the ecosystem the breathing room it needs to regenerate naturally. Okay, next week we will look at..."
+   }
+  ]
+ }
+}

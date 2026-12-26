@@ -1,0 +1,293 @@
+{
+ "mock": "35",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Swift Relocations. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to book a moving van for next month, and I'd like to get a quote."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Swift Relocations. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to book a moving van for next month, and I'd like to get a quote."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Mark. And what is your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My surname is Hawley. I'll spell that for you, it's H-A-W-L-E-Y."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "H-A-W-L-E-Y. Great. Now, I need the postcode of the property you're moving out of."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Right, my current postcode is WA14 2RQ."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, WA14 2RQ. And what date were you hoping to move? We get quite busy on weekends."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I originally thought about Saturday the 15th of May, but my lease actually ends earlier. So I need the move to happen on Thursday the 12th."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "The 12th of May. Let me check... Yes, we have a van available. Do you have any particularly fragile items that need special care?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I have a large mirror in the hallway that definitely needs professional wrapping."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Not a problem, we'll make a note to bring extra bubble wrap for the mirror."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, regarding packing services, do you want us to pack up the whole apartment for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I've got plenty of boxes for my books and clothes, so I'll do the bedrooms myself. But I really hate packing plates and glasses, so I'd like you to do the kitchen."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Just the kitchen, then. That makes sense. We also offer different levels of transit insurance. Would you like our Standard or Premium cover?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I think the Standard policy will be perfectly adequate for my needs."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Standard insurance it is. So, looking at the van hire, the kitchen packing, and the insurance, your total comes to £450."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, sorry, did you say 450? The website estimator gave me a slightly different figure."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Ah, let me recalculate. My apologies, I forgot to add the VAT on the packing service. It actually comes to £480."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds right, 480 is what I expected."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent. Could I get a contact number for you, Mark?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, my mobile is 07789 552 401. No, wait, sorry, I just got a new phone. It ends in 400. So that's 07789 552 400."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Got it. And when is the best time for our driver to call you to confirm the arrival time?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm usually in meetings all morning, so the evening would definitely be the best time to reach me."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Evening is fine. Finally, just for our records, how did you hear about Swift Relocations?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I heard your advert on the radio when I was driving home last week."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Brilliant. Well, I'll email this booking confirmation over to you right away."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Warehouse Manager",
+    "text": "Right, welcome everyone to the team. I'm glad to see so many new faces here at the warehouse. Today, I'm going to walk you through some basic procedures before we head out onto the floor. First, let's talk about lifting techniques. You'll be handling a lot of heavy furniture, so safety is our top priority. When you pick up a heavy chair or table, always bend your knees. And remember to keep the load close to your waist. Some people try to hold things up near their chest, but that just puts unnecessary strain on your back. Now, if an item is simply too heavy for one person, ask a colleague for help. You'll know exactly which items require two people because they are marked with a red sticker on the packaging. We used to wrap them in yellow tape, but the stickers are much easier to spot. Next, let's cover stock checking. You will all be issued a handheld scanner. When you're scanning a box into the inventory system, you need to scan the barcode, which is always located on the side of the box. You might notice a square QR code printed on the top, but ignore that—it's just for the manufacturer. Moving on to delivery paperwork. Before you load anything onto the trucks, verify the destination. It's crucial that the delivery address on the box matches the invoice exactly. Don't just rely on the shipping label, as those can sometimes get swapped. Finally, before a delivery truck leaves the bay, make sure the driver signs the receipt. We keep the original and they take a copy. They might offer to just sign the daily logbook, but that isn't official enough for our accounting department."
+   },
+   {
+    "speaker": "Warehouse Manager",
+    "text": "So, if you look at the map I've handed out, let's orient ourselves with the warehouse layout. We are currently standing at the main entrance at the bottom of your plan, looking straight up the central aisle. Let's start with Customer Orders. If you walk up the central aisle, on your left, you'll first pass the manager's office. Just past that, the next area on the left is Customer Orders. That's where we stage all the furniture going out for local delivery today. Across the aisle from there, on the right side, you'll see a fenced-in section for high-value goods. Just past that fenced area, still on the right, is the Returns Area. We actually used to process all our returns right at the back of the warehouse, but moving it closer to the front saves the drivers a lot of time. Now, if you need to charge your equipment, you'll need the Forklift Charging Station. For that, walk all the way down the central aisle to the back wall. Once you're at the back, head into the far left corner. That's where the charging ports are located. Also at the back of the warehouse are the Packing Materials—things like bubble wrap and cardboard corners. You'll find those stored against the back wall, right between the charging station and the rear exit doors in the middle. Finally, you'll want to know where to relax during your shift. The Staff Break Room is also located against the back wall, but in the far right corner. You might have noticed a small seating area near the front entrance, but please note that's exclusively for waiting truck drivers. Right, let's head out onto the floor."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Hi Dr. Aris, thanks for meeting with Liam and me to discuss our logistics project."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "No problem at all. I see you've chosen last-mile delivery as your topic. Was that because of the recent news article about missing parcels?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, I did actually lose a package last week, which made me think about it."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But originally, we were looking at overall supply chain costs. Then we realised that the final leg accounts for over fifty percent of total shipping expenses, so we decided that cost factor was the most critical angle to investigate."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Right, it's notoriously inefficient. What specific issue within that area are you targeting?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We're focusing entirely on failed deliveries, like when customers aren't home. That requires a second attempt, which essentially doubles the cost for the courier."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. So we want to investigate why that happens so frequently and how companies can fix it."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good focus. How are you getting your primary data?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We thought about analysing company delivery records to see exact failure rates across different postcodes."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we realised companies are really reluctant to share that kind of internal data. Instead, we're going to distribute a questionnaire to online shoppers to understand their experiences and availability."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That's a practical workaround. Now, for your literature review, you need a solid theoretical foundation."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I was planning to compare rural versus urban delivery challenges."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Um, that's interesting, but perhaps too broad for this assignment. Actually, given current industry trends, you really must include a section on environmental impacts. It's a major regulatory driver right now."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, we'll add that in. What about the data analysis? We were planning to use StatPro since we learned it last semester."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I looked into that, but StatPro really struggles with spatial data. I think we should use LogiMetrics instead. It's designed specifically for mapping delivery zones."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, right. Let's go with LogiMetrics then. I can definitely learn how to use it before next week."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Excellent. Let's move on to how you'll evaluate the delivery companies."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "So, you need to define some Key Performance Measures, or KPIs, to evaluate the solutions these companies are using. Let's discuss a few. First, route optimization software."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. We know this helps drivers find the quickest paths. The primary metric companies track here is how it minimizes fuel consumption."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, less mileage means lower petrol costs, which is huge for their overall budget."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Ah, yes, that makes sense. What about real-time tracking? That's when customers can see exactly where the van is on a digital map."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I suppose that prevents parcel theft, because people know exactly when to open the door."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, not necessarily. The main advantage is that it reduces customer anxiety. They aren't calling customer service to ask where their package is."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Precisely. Customer service calls are incredibly expensive to manage. Now, what about offering specific delivery time windows?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, if customers can choose a one-hour slot, they are much more likely to be home. So that directly decreases missed deliveries."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. It solves the exact problem we're researching."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good. And what about automated lockers? The ones you see outside supermarkets."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Those are great. Their main KPI is that they prevent parcel theft. Packages are locked away securely until the customer uses a code to get them, rather than being left on a porch."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, that's a very secure method."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Indeed. And finally, the shift towards electric vehicles in delivery fleets."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That one is straightforward. It lowers the carbon footprint of the logistics company, which ties back to the environmental impacts we are putting in the literature review."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, it doesn't necessarily speed up delivery, but it meets those new regulatory standards."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "It sounds like you both have a very solid grasp on these measures. I look forward to seeing your first draft next week."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine a seemingly simple invention that fundamentally reshaped the global economy. I'm talking about the shipping container—that ubiquitous corrugated steel box you see stacked on ships and trucks. To understand its impact, we first need to look at the early challenges in freight transport. Before the 1950s, international trade was a slow, agonizing process known as 'break-bulk' shipping. Cargo came in all shapes and sizes—sacks of coffee, barrels of oil, wooden crates of machinery. People often assume the main limitation of this era was a lack of advanced navigation technology, but in reality, the system was constrained by its high reliance on manual labour. Armies of dockworkers, known as stevedores, had to physically carry and stow every single item into the hold of a ship. It was backbreaking work. Because these goods were handled individually, and often multiple times, breakages were incredibly common. However, the most significant financial drain for merchants wasn't from damaged items. What really hurt their profits was the frequent theft of valuable goods. With so many hands touching the cargo, dockyards were notorious for items mysteriously going missing. Consequently, the speed of the ships themselves hardly mattered. A vessel might cross the Atlantic relatively quickly, but the real bottleneck was that vessels spent excessive time in port. It wasn't unusual for a ship to spend three weeks at sea, and then sit at the dockside for another three weeks just being unloaded and reloaded. This inefficiency made global trade prohibitively expensive. Moving on to the standardization of the container. The breakthrough didn't come from a naval architect or a shipbuilder, as you might logically expect. Instead, the revolutionary idea originated from a trucking company owner named Malcolm McLean in 1956. McLean was frustrated by how long his drivers had to wait at the docks. He realized it would be vastly more efficient to simply lift the entire trailer body off his vehicles and place it directly onto a ship, bypassing the need to unpack the contents. But for this concept to work on a global scale, the industry needed uniformity. It wasn't enough to just use durable construction materials; there had to be a strict international agreement on standard dimensions. A steel box packed in Japan had to perfectly fit onto a train chassis in Germany or a truck in Brazil. By the late 1960s, the International Organization for Standardization finally established these universal measurements, primarily the 20-foot and 40-foot lengths we see today. This standardization meant ports around the world had to completely overhaul their infrastructure. You might think the biggest capital investment went into building massive new warehouses to store these boxes. Actually, the new system required new designs for cranes, as well as the ships themselves. Traditional dockside equipment simply couldn't handle the immense weight of fully loaded containers, so entirely new, specialized lifting machinery had to be engineered. Finally, let's look at the global economic impacts of this revolution. The financial consequences were profound. While insurance premiums certainly decreased due to the improved security of locked boxes, the real game-changer was the massive drop in freight costs. Moving a ton of cargo suddenly cost a tiny fraction of what it used to. The world effectively shrank. This incredibly cheap transport completely reshaped global manufacturing. Previously, factories needed to be located relatively close to their consumers because shipping finished products over long distances was too expensive. Once containerization took hold, distance became largely irrelevant. Manufacturers didn't relocate to be closer to raw materials, as some economists predicted; instead, factories relocated to areas with lower wages. This shift directly led to the rapid industrialization of East Asia, as production moved to where labor was cheapest. Furthermore, the sheer reliability and speed of container shipping transformed how companies managed their inventory. Gone were the days of keeping huge stockpiles of parts in expensive warehouses. The predictability of shipping schedules allowed for the development of just-in-time delivery systems. This is where components arrive at a factory exactly when they are needed on the assembly line, vastly reducing storage costs. However, it hasn't all been positive. We must also consider the environmental footprint of this boom in global trade. The number of active cargo ships has skyrocketed. While marine biologists are increasingly worried about the underwater noise disrupting marine ecosystems, the most pressing negative effect today is the staggering increase in emissions from marine vessels. The heavy fuel oil burned by these giant container ships is a major contributor to global air pollution and climate change, a challenge the industry is only now beginning to address."
+   }
+  ]
+ }
+}

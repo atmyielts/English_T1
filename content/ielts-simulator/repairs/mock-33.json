@@ -1,0 +1,136 @@
+{
+ "mock": "33",
+ "repairs": [
+  {
+   "unit": "194440e6-f723-5558-98ba-849215277610",
+   "q": "4",
+   "op": "add_answers",
+   "values": [
+    "May 24th",
+    "24th of May",
+    "24"
+   ],
+   "reason": "The man names the 24th; month-first and bare-number forms are normal."
+  },
+  {
+   "unit": "82cc9383-38ca-50d4-baa4-965bb9472cdf",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "thick waxy"
+   ],
+   "reason": "The lecturer says \"thick, waxy layer\"; within two words."
+  },
+  {
+   "unit": "82cc9383-38ca-50d4-baa4-965bb9472cdf",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "specific chemicals",
+    "herbicide",
+    "a herbicide",
+    "natural herbicide"
+   ],
+   "reason": "All are the lecturer's words and complete the note."
+  },
+  {
+   "unit": "661c2424-45af-5a31-9ae2-d575bbeb18cf",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "threads"
+   ],
+   "reason": "The passage says \"ligatures, or threads\"."
+  },
+  {
+   "unit": "661c2424-45af-5a31-9ae2-d575bbeb18cf",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "infections"
+   ],
+   "reason": "Completes the sentence with the passage word."
+  },
+  {
+   "unit": "4ee47e5e-997d-52f1-8a5c-6461ae0a915d",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "120"
+   ],
+   "reason": "The number alone answers \"how many\"."
+  },
+  {
+   "unit": "4ee47e5e-997d-52f1-8a5c-6461ae0a915d",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "threads"
+   ],
+   "reason": "The passage says \"ligatures, or threads\"."
+  },
+  {
+   "unit": "4ee47e5e-997d-52f1-8a5c-6461ae0a915d",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "arms"
+   ],
+   "reason": "\"arms\" answers which part of the system moves."
+  },
+  {
+   "unit": "b70d3fc0-4cb4-5a8e-a46e-70a5222582ad",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "software"
+   ],
+   "reason": "Completes the sentence with the passage word."
+  },
+  {
+   "unit": "b70d3fc0-4cb4-5a8e-a46e-70a5222582ad",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "training"
+   ],
+   "reason": "Completes \"professional development like ...\"."
+  },
+  {
+   "unit": "b70d3fc0-4cb4-5a8e-a46e-70a5222582ad",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "absences"
+   ],
+   "reason": "Completes \"unforeseen circumstances such as ...\"."
+  },
+  {
+   "unit": "11e86532-55e5-5e58-a65a-0b1e74ca6aba",
+   "q": "3",
+   "op": "replace_text",
+   "old": "was the first surgeon to use threads to tie off blood vessels.",
+   "new": "was the first surgeon to tie off blood vessels.",
+   "reason": "The old statement printed an answer to question 7; the key stays FALSE."
+  },
+  {
+   "unit": "4ee47e5e-997d-52f1-8a5c-6461ae0a915d",
+   "q": "11",
+   "op": "replace_text",
+   "old": "11. What did Ambroise Paré use to tie blood vessels instead of cauterizing them? {{11}}",
+   "new": "11. What was used to seal wounds in the practice that Paré challenged? {{11}}",
+   "reason": "The old question repeated question 7."
+  },
+  {
+   "unit": "4ee47e5e-997d-52f1-8a5c-6461ae0a915d",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "a hot iron",
+    "hot iron",
+    "iron"
+   ],
+   "reason": "Answer to the new question."
+  }
+ ]
+}

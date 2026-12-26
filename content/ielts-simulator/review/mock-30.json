@@ -1,0 +1,349 @@
+{
+ "mock": "30",
+ "units": {
+  "efd5b170-071b-5be7-989e-9deb2e3b35ed": {
+   "1": {
+    "why": "After his first name, the man gives his family name and spells it, so the letters come straight from him.",
+    "where": "It's Bowden. Let me spell that for you."
+   },
+   "2": {
+    "why": "He calls the dog a poodle and adds that it is the miniature kind, with plenty of fur needing a trim.",
+    "where": "He's a poodle. A miniature one, actually."
+   },
+   "3": {
+    "why": "The teddy bear cut is what the dog usually has, but warmer weather makes him choose the shorter style.",
+    "where": "I think the summer clip would be much better"
+   },
+   "4": {
+    "why": "He cuts the nails himself, so that is refused. The extra he does ask for protects against insects picked up outdoors.",
+    "where": "I would like to add a flea treatment"
+   },
+   "5": {
+    "why": "He hoped for Wednesday, but it is fully booked, and of the days offered he takes the morning one.",
+    "where": "Thursday works perfectly for me."
+   },
+   "6": {
+    "why": "Morning dogs are dropped off at a set time, which he says suits him just after taking the children to school.",
+    "where": "we ask people to drop off their dogs at 9.15 am"
+   },
+   "7": {
+    "why": "Three hours would mean 12.15, but the receptionist corrects herself: the groomer finishes before her noon lunch break.",
+    "where": "You can pick him up at 11.45."
+   },
+   "8": {
+    "why": "Grooming and flea treatment come to fifty pounds, then a mid-week offer takes five pounds off that amount.",
+    "where": "So your total will just be £45."
+   },
+   "9": {
+    "why": "Because this is a first visit, the salon must see proof of the dog's injections before letting him in.",
+    "where": "you'll need to bring his vaccination record"
+   },
+   "10": {
+    "why": "The space in front of the salon is for loading only. The free car park is behind this neighbouring building.",
+    "where": "a small car park right behind the bank"
+   }
+  },
+  "9980af6d-2211-5d01-aa18-97f62b99cfce": {
+   "11": {
+    "why": "Walk past the Main Arena, keeping to the right, and look for a small building shortly before you reach the Paddock.",
+    "where": "a small building just before the Paddock"
+   },
+   "12": {
+    "why": "From the Main Entrance take the left path. It is the first long building on your left, facing the Stables.",
+    "where": "the long building immediately on your left, directly opposite the Stables"
+   },
+   "13": {
+    "why": "Go straight through the Stables. The wash area sits in the top left corner of the site, just above them.",
+    "where": "in the top left corner of the site"
+   },
+   "14": {
+    "why": "Look for the only round building, in the centre of the site, between the Main Arena and the Stables.",
+    "where": "the circular building right in the middle of the site"
+   },
+   "15": {
+    "why": "On the arena, find the little square room at the lower right corner, the one nearest to the entrance.",
+    "where": "small square room on the bottom right corner"
+   }
+  },
+  "83d071d0-50b4-5ad1-bcb8-8f0637a9fb65": {
+   "16": {
+    "why": "Giving every horse the same hay is wrong. The white board shows what each one should eat, including supplements.",
+    "where": "for the correct diet for each horse"
+   },
+   "17": {
+    "why": "The handbook says 10 am, but that is out of date because lessons begin earlier in the summer heat.",
+    "where": "It must be completely finished before 9.30 am."
+   },
+   "18": {
+    "why": "A little dust on the legs is acceptable, but this on the back would cause painful sores under the saddle.",
+    "where": "there is no mud under the saddle area"
+   },
+   "19": {
+    "why": "Instructors adjust the dial at the back; the volunteer's job is to check the fastening under the chin.",
+    "where": "check the strap is secure under their chin"
+   },
+   "20": {
+    "why": "Ordinary washing liquid ruins leather, so volunteers must use what is provided in the green tubs instead.",
+    "where": "make sure you use the special soap"
+   }
+  },
+  "30f5d33a-8733-5423-b4f3-20e01579bacc": {
+   "21": {
+    "why": "The farm visit was the first idea, but what really settled the choice was finding almost nothing published recently.",
+    "where": "hardly anything published on it in the last five years"
+   }
+  },
+  "94fbd8de-bbb0-50e8-95a2-1f3d1f2c9fc6": {
+   "22": {
+    "why": "Pigs are hard to handle and cattle cost too much to move, so they choose the third animal.",
+    "where": "So we settled on sheep instead."
+   }
+  },
+  "bc6f7674-b5c6-530b-8520-28694e1d7a98": {
+   "23": {
+    "why": "Heart monitors may slip and temperature is only suggested. The tutor's swab test for a stress hormone is less invasive.",
+    "where": "Let's go with the saliva tests then."
+   }
+  },
+  "2251a3e8-8da8-5dc1-b569-b8f5d1e1a992": {
+   "24": {
+    "why": "Twelve hours in a vehicle would not be approved for a student project, so the tutor limits the trip to six.",
+    "where": "keeping them in transit that long"
+   }
+  },
+  "b574b7bf-09bf-5f37-8c75-610f8784e13a": {
+   "25": {
+    "why": "There is no room for a passenger and the driver cannot write while driving, so the trailer will be filmed.",
+    "where": "we'll have to mount video cameras inside the trailer"
+   }
+  },
+  "feded4a9-89a7-5027-93fb-55fbceaad22b": {
+   "26": {
+    "why": "Weighing after unloading is suggested first, but they need a starting weight to compare with, so it comes earlier.",
+    "where": "it has to happen before the journey begins"
+   },
+   "27": {
+    "why": "Saliva swabs have replaced blood tests, which would only stress the animals more, so this job is dropped.",
+    "where": "blood tests are unnecessary"
+   },
+   "28": {
+    "why": "It cannot be done in a moving truck, so they will check as soon as the sheep leave the ramp.",
+    "where": "we'll do it the moment they step off the ramp"
+   },
+   "29": {
+    "why": "With a six-hour trip, the driver will stop after three hours, which is the middle of the journey.",
+    "where": "stop at the three-hour mark to offer water"
+   },
+   "30": {
+    "why": "Liam expects to be too tired straight after unloading, so they will watch the recordings at university later.",
+    "where": "Can we just do it the day after transport?"
+   }
+  },
+  "bb4a53e2-7b1d-5e85-bc34-996de89fd5e2": {
+   "31": {
+    "why": "The first aim was not meat or pulling loads but making wild animals less likely to attack.",
+    "where": "minimise the natural hostility of these creatures"
+   },
+   "32": {
+    "why": "Domesticated animals no longer needed to watch for predators or hunt, and this organ became much smaller than in wild relatives.",
+    "where": "the brain shrank considerably across almost all domesticated species"
+   },
+   "33": {
+    "why": "Once hiding from enemies stopped mattering, changes in genes survived and animals appeared in many shades.",
+    "where": "animals began to display a wide variety of coat colours"
+   },
+   "34": {
+    "why": "Sheep were sometimes eaten, but by the Bronze Age people kept them mainly for material to make cloth.",
+    "where": "they were primarily cultivated for their wool"
+   },
+   "35": {
+    "why": "Early cows made only enough for their calves, so breeders chose ones that gave more of it for longer.",
+    "where": "maximize the amount of milk that could be extracted"
+   },
+   "36": {
+    "why": "Towns left little room for searching forests, so pigs were bred to live on what people threw away.",
+    "where": "survive entirely on food waste"
+   },
+   "37": {
+    "why": "Memory was replaced by paper records of family lines, so breeders could follow ancestry over many generations.",
+    "where": "keeping detailed logs of pedigrees in studbooks"
+   },
+   "38": {
+    "why": "Breeding from a few champion animals has left a very narrow gene pool, a sharp fall in variety among genes.",
+    "where": "a dramatic decline in genetic diversity"
+   },
+   "39": {
+    "why": "With such similar genes, a new infection can spread through a whole herd because none can resist it.",
+    "where": "much more susceptible to infectious diseases"
+   },
+   "40": {
+    "why": "Scientists cross modern livestock with hardier old lines to bring back strength their wild forebears had.",
+    "where": "reintroduce specific characteristics from their wild ancestors"
+   }
+  },
+  "585a1b02-1ec9-55e1-9ab1-f69e31ecf13c": {
+   "1": {
+    "why": "Moving many kinds of goods in barrels belonged to the past; now they are mostly used for ageing drinks.",
+    "where": "its use is largely confined to the ageing"
+   },
+   "2": {
+    "why": "Each kind of oak is said to give its own flavours, such as vanilla from one and spice from another.",
+    "where": "they offer different properties to the drink maker"
+   },
+   "3": {
+    "why": "Kilns are faster, but the passage reports that traditionalists think slow air-drying gives better wood, and no general preference for kilns.",
+    "where": "slow, natural method yields a superior quality of wood"
+   },
+   "4": {
+    "why": "Gas burners and steam are mentioned as modern options, but nothing says how many coopers use each method.",
+    "where": "modern cooperages may use gas burners or steam"
+   },
+   "5": {
+    "why": "The joints have to hold water using only a careful fit, with neither glue nor nails involved.",
+    "where": "without the use of any glue or nails"
+   }
+  },
+  "54a3b733-07d1-5282-8ec0-eea36d6c0470": {
+   "10": {
+    "why": "Natural drying takes between a year and a half and three years; the question asks for the longest.",
+    "where": "anywhere from 18 to 36 months"
+   },
+   "11": {
+    "why": "The cooper stands the chosen staves inside this ring to make a loose cylinder before they are bent.",
+    "where": "These are stood upright inside a temporary metal hoop"
+   },
+   "12": {
+    "why": "The sentence about the flat ends gives their special name straight after describing them.",
+    "where": "The flat ends of the barrel, called the heads"
+   },
+   "13": {
+    "why": "The ends must fit so well that water stays in without either of these two usual fasteners.",
+    "where": "without the use of any glue or nails"
+   }
+  },
+  "50d17b66-ffb3-5f01-8d48-4d6a9c99856c": {
+   "14": {
+    "why": "Paragraph B shows money passing from organisers to local firms and then to shops through their workers' wages.",
+    "where": "as festival revenue circulates locally"
+   },
+   "15": {
+    "why": "Paragraph C compares young music fans in basic rooms with older literary visitors who spend more on lodging and food.",
+    "where": "higher per-capita spending on lodging and dining"
+   },
+   "16": {
+    "why": "Paragraph D says growth can turn a community event into a commercial one and remove what made it genuine.",
+    "where": "can threaten the authenticity that was its original appeal"
+   },
+   "17": {
+    "why": "Paragraph G gives the example of a town known only for summer beaches becoming famous for a winter festival.",
+    "where": "might become famous for its winter seafood festival"
+   }
+  },
+  "0a7e1375-7650-59cc-b269-dad3586ea50b": {
+   "18": {
+    "why": "The multiplier is the further spending as money moves through firms and staff. Ticket buying is only the first step.",
+    "where": "as festival revenue circulates locally"
+   }
+  },
+  "ff2da1ee-5319-55a5-b015-7105f9032693": {
+   "19": {
+    "why": "Food festivals give local cheese and wine makers a direct market, while arts events build a less concrete image.",
+    "where": "a direct platform for local producers, cheesemakers, and vintners"
+   }
+  },
+  "ad57cdab-9d24-5f15-998c-13bd6606bd63": {
+   "20": {
+    "why": "A successful event can become commercial and lose its original character. Road pressure belongs to the next paragraph.",
+    "where": "threaten the authenticity that was its original appeal"
+   }
+  },
+  "59f538c0-1442-5135-8f00-29e0a839ac24": {
+   "21": {
+    "why": "Without planning and investment, harm to the environment and residents can be greater than the quick money earned.",
+    "where": "can be overshadowed by long-term environmental and social costs"
+   }
+  },
+  "ce8cd8ad-8521-546d-ae55-a3acfb7b1680": {
+   "22": {
+    "why": "The passage lists this as a result of seasonal tourism: jobs that workers cannot rely on all year.",
+    "where": "leading to insecure employment"
+   },
+   "23": {
+    "why": "A larger boost to the economy comes as money from the festival is spent again by local firms and workers.",
+    "where": "A more substantial economic stimulus is generated through a multiplier effect"
+   },
+   "24": {
+    "why": "Spending spreads through hotels, transport and restaurants and also helps the network of firms that supply one another.",
+    "where": "This ripple effect supports local supply chains"
+   },
+   "25": {
+    "why": "Benefits for quieter months depend on enough people coming, and the passage uses this phrase for that number.",
+    "where": "provided the event attracts a critical mass of attendees"
+   },
+   "26": {
+    "why": "One popular event can change what a place is known for, so people want to visit all year.",
+    "where": "A single, highly successful annual event can redefine a location’s identity"
+   }
+  },
+  "73630e6d-e462-57f3-8218-14c8cb41df01": {
+   "33": {
+    "why": "The writer says many of the biggest advances come where fields meet, giving bioinformatics as an example.",
+    "where": "occur at the intersections of disciplines"
+   },
+   "34": {
+    "why": "The writer argues the opposite: changing careers and new technology make a wider education the more practical preparation.",
+    "where": "is therefore arguably a more pragmatic preparation"
+   },
+   "35": {
+    "why": "The writer supports studying outside one's own field, but never compares distant subjects with two closely related ones.",
+    "where": "engage with fundamentally different ways of knowing"
+   },
+   "36": {
+    "why": "The writer lists collaboration problems, budgets and prestige as serious barriers that need money and long commitment.",
+    "where": "formidable logistical and philosophical hurdles"
+   }
+  },
+  "cac41b7f-a2c8-50de-b25f-dcb462e36296": {
+   "37": {
+    "why": "The main risk named is narrow vision, which may block the cross-field ideas behind major breakthroughs.",
+    "where": "may inadvertently stifle the very innovation"
+   }
+  },
+  "9054f45c-dc44-5220-aac1-3d3bb2f580b8": {
+   "38": {
+    "why": "The paragraph says one straight career is becoming old-fashioned, since graduates often switch. It does not say specialist jobs disappeared.",
+    "where": "The notion of a linear career path"
+   }
+  },
+  "b13f666b-ff5d-5120-a0d2-542533ec9e95": {
+   "39": {
+    "why": "The letter's upright stroke stands for deep expertise and its top bar for wide knowledge, answering fears of shallowness.",
+    "where": "possess a broad base of understanding across other areas"
+   }
+  },
+  "f4c69350-be06-5e87-8791-e52eb1a22b83": {
+   "40": {
+    "why": "Beyond jobs, the writer says universities should form flexible-minded, engaged people able to handle a complicated world.",
+    "where": "cultivate intellectually agile and engaged citizens"
+   }
+  },
+  "d0f6e952-d686-535e-bade-96bd7c063a94": {
+   "6": {
+    "why": "American oak tends to give the drink sweet flavours, and the passage names vanilla and coconut.",
+    "where": "tends to contribute sweet notes of vanilla and coconut"
+   },
+   "7": {
+    "why": "Leaving the planks in the open air dries them and softens harsh substances in the wood.",
+    "where": "reducing the wood's moisture content"
+   },
+   "8": {
+    "why": "Standing upright in a temporary hoop, the loose planks spread out so that they resemble a blossom.",
+    "where": "looks something like a wooden flower"
+   },
+   "9": {
+    "why": "Heating does more than bend the wood: it also browns the sweet substances naturally inside the oak.",
+    "where": "it also caramelizes the natural sugars within the oak"
+   }
+  }
+ }
+}

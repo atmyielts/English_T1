@@ -1,0 +1,163 @@
+{
+ "mock": "29",
+ "repairs": [
+  {
+   "unit": "52975673-056c-5592-98aa-a68906f64357",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "rehearsal",
+    "practical training",
+    "training"
+   ],
+   "reason": "The script uses all of these for the same idea."
+  },
+  {
+   "unit": "52975673-056c-5592-98aa-a68906f64357",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "regulations"
+   ],
+   "reason": "The script speaks of regulations that govern social interactions."
+  },
+  {
+   "unit": "52975673-056c-5592-98aa-a68906f64357",
+   "q": "35",
+   "op": "add_answers",
+   "values": [
+    "molecule"
+   ],
+   "reason": "The script calls it a crucial molecule."
+  },
+  {
+   "unit": "52975673-056c-5592-98aa-a68906f64357",
+   "q": "38",
+   "op": "add_answers",
+   "values": [
+    "emotional understanding"
+   ],
+   "reason": "The script names it as the main gain."
+  },
+  {
+   "unit": "52975673-056c-5592-98aa-a68906f64357",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "persistent sadness",
+    "sadness"
+   ],
+   "reason": "The script names the rise as persistent sadness."
+  },
+  {
+   "unit": "b8235801-9c01-5f3e-91a2-1f879e8eb272",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "orbit",
+    "circular motion"
+   ],
+   "reason": "The passage calls the path an orbit and a circular motion."
+  },
+  {
+   "unit": "fab16077-3fd0-5ebc-a192-a9a5df40bdf2",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "half the wavelength",
+    "the wave base"
+   ],
+   "reason": "The passage defines the wave base as half the wavelength."
+  },
+  {
+   "unit": "fab16077-3fd0-5ebc-a192-a9a5df40bdf2",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "large-scale geological events"
+   ],
+   "reason": "Fuller form within three words."
+  },
+  {
+   "unit": "fab16077-3fd0-5ebc-a192-a9a5df40bdf2",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "25.6",
+    "25.6 m",
+    "25.6 meters"
+   ],
+   "reason": "Normal ways of giving the height."
+  },
+  {
+   "unit": "b960991e-2558-5d07-a6f1-0dd251f23179",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "controls"
+   ],
+   "reason": "The passage calls them controls."
+  },
+  {
+   "unit": "b960991e-2558-5d07-a6f1-0dd251f23179",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "patient samples"
+   ],
+   "reason": "The passage uses both patient samples and patient specimens."
+  },
+  {
+   "unit": "52975673-056c-5592-98aa-a68906f64357",
+   "q": "32",
+   "op": "replace_text",
+   "old": "19th-century view",
+   "new": "Later view",
+   "reason": "The recording puts this view after the late 1800s, so the century label is wrong."
+  },
+  {
+   "unit": "passage-1",
+   "q": "5",
+   "op": "replace_text",
+   "old": "Occasionally, they capture extraordinary events.",
+   "new": "Instruments on offshore platforms can also capture extraordinary events.",
+   "reason": "The Draupner wave was not recorded by a buoy or satellite."
+  },
+  {
+   "unit": "passage-1",
+   "q": "5",
+   "op": "replace_text",
+   "old": "that was measured in the North Sea",
+   "new": "that was recorded by a laser sensor on a platform in the North Sea",
+   "reason": "States how the wave was really recorded."
+  },
+  {
+   "unit": "b960991e-2558-5d07-a6f1-0dd251f23179",
+   "q": "23",
+   "op": "replace_text",
+   "old": "24. These are treated in the same way as patient specimens in order to check the performance of the lab's {{24}} in real time.",
+   "new": "24. Running these checks lets the laboratory monitor the performance of its {{24}} in real time.",
+   "reason": "The old sentence gave away the answer to question 23."
+  },
+  {
+   "unit": "fab16077-3fd0-5ebc-a192-a9a5df40bdf2",
+   "q": "12",
+   "op": "replace_text",
+   "old": "12. What kind of large-scale natural occurrences are responsible for creating tsunamis? {{12}}",
+   "new": "12. What form of transport can a tsunami equal in speed? {{12}}",
+   "reason": "The old question repeated question 9."
+  },
+  {
+   "unit": "fab16077-3fd0-5ebc-a192-a9a5df40bdf2",
+   "q": "12",
+   "op": "set_answers",
+   "values": [
+    "jet aircraft",
+    "a jet aircraft",
+    "aircraft",
+    "jet"
+   ],
+   "reason": "Answer to the new question."
+  }
+ ]
+}

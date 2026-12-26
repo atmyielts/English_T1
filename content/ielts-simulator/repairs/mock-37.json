@@ -1,0 +1,152 @@
+{
+ "mock": "37",
+ "repairs": [
+  {
+   "unit": "bac8cd7c-78f7-5a8e-9431-817a102dc0bb",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "signals"
+   ],
+   "reason": "\"converts light into signals\" is complete."
+  },
+  {
+   "unit": "bac8cd7c-78f7-5a8e-9431-817a102dc0bb",
+   "q": "38",
+   "op": "add_answers",
+   "values": [
+    "natural light"
+   ],
+   "reason": "The lecturer says \"Natural light stimulates the release of dopamine\"."
+  },
+  {
+   "unit": "bac8cd7c-78f7-5a8e-9431-817a102dc0bb",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "drops"
+   ],
+   "reason": "\"specific types of drops\" completes the note."
+  },
+  {
+   "unit": "370814ab-2846-519a-a0ba-1adf2881bd1c",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "algae"
+   ],
+   "reason": "Completes the sentence with the passage word."
+  },
+  {
+   "unit": "370814ab-2846-519a-a0ba-1adf2881bd1c",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "cues"
+   ],
+   "reason": "\"specific cues\" completes the sentence."
+  },
+  {
+   "unit": "370814ab-2846-519a-a0ba-1adf2881bd1c",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "polyp"
+   ],
+   "reason": "\"a polyp\" completes the sentence."
+  },
+  {
+   "unit": "fc5e50d9-db21-5dc3-b109-f94541bc45c1",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "five tonnes",
+    "up to 5 tonnes"
+   ],
+   "reason": "Number word and the passage's full phrase."
+  },
+  {
+   "unit": "fc5e50d9-db21-5dc3-b109-f94541bc45c1",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "CCA"
+   ],
+   "reason": "The passage's own abbreviation."
+  },
+  {
+   "unit": "370814ab-2846-519a-a0ba-1adf2881bd1c",
+   "q": "6",
+   "op": "replace_text",
+   "old": "consisting of 6 {{6}}",
+   "new": "consisting of {{6}}",
+   "reason": "Removes a stray question number inside the sentence."
+  },
+  {
+   "unit": "370814ab-2846-519a-a0ba-1adf2881bd1c",
+   "q": "7",
+   "op": "replace_text",
+   "old": "disease and 7 {{7}}",
+   "new": "disease and {{7}}",
+   "reason": "Removes a stray question number inside the sentence."
+  },
+  {
+   "unit": "370814ab-2846-519a-a0ba-1adf2881bd1c",
+   "q": "8",
+   "op": "replace_text",
+   "old": "specific 8 {{8}}",
+   "new": "specific {{8}}",
+   "reason": "Removes a stray question number inside the sentence."
+  },
+  {
+   "unit": "370814ab-2846-519a-a0ba-1adf2881bd1c",
+   "q": "9",
+   "op": "replace_text",
+   "old": "develops into a 9 {{9}}",
+   "new": "develops into a {{9}}",
+   "reason": "Removes a stray question number inside the sentence."
+  },
+  {
+   "unit": "passage-1",
+   "q": "13",
+   "op": "replace_text",
+   "old": "Fast-growing branching species, like Acropora",
+   "new": "Fast-growing branching corals, like Acropora",
+   "reason": "Acropora is a genus with many species, not one species."
+  },
+  {
+   "unit": "fc5e50d9-db21-5dc3-b109-f94541bc45c1",
+   "q": "13",
+   "op": "replace_text",
+   "old": "13. What is the name of the fast-growing coral species mentioned as an example?",
+   "new": "13. What is the name of the fast-growing type of coral mentioned as an example?",
+   "reason": "Acropora is a genus, not a species."
+  },
+  {
+   "unit": "fc5e50d9-db21-5dc3-b109-f94541bc45c1",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "parrotfish",
+    "surgeonfish"
+   ],
+   "reason": "Either fish named in the passage answers the question."
+  },
+  {
+   "unit": "fc5e50d9-db21-5dc3-b109-f94541bc45c1",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What is the maximum amount of reef substrate a single large parrotfish can eat in one year?",
+   "new": "What is the maximum amount of reef substrate that one large fish can eat in a year?",
+   "reason": "The old wording gave away question 10."
+  },
+  {
+   "unit": "fc5e50d9-db21-5dc3-b109-f94541bc45c1",
+   "q": "12",
+   "op": "replace_text",
+   "old": "What type of algae releases a chemical that helps coral larvae find a safe settlement location?",
+   "new": "What type of algae tells coral larvae where it is safe to settle?",
+   "reason": "The old wording gave away question 8."
+  }
+ ]
+}

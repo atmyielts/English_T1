@@ -1,0 +1,44 @@
+{
+ "mock": "22",
+ "repairs": [
+  {
+   "unit": "ed9f7349-8547-54f9-91d8-209337b7cf13",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "transparent",
+    "fluid-filled transparent head"
+   ],
+   "reason": "Answers what feature of the head."
+  },
+  {
+   "unit": "ed9f7349-8547-54f9-91d8-209337b7cf13",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "Pseudoliparis swirei",
+    "snailfish"
+   ],
+   "reason": "The same creature as named in the passage."
+  },
+  {
+   "unit": "cb3385e3-3a25-5d55-a04a-390679bb3fcc",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "weather",
+    "weather conditions"
+   ],
+   "reason": "Same meaning, used in the passage."
+  },
+  {
+   "unit": "cb3385e3-3a25-5d55-a04a-390679bb3fcc",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "incentives"
+   ],
+   "reason": "Completes 'gives ___ to consumers'."
+  }
+ ]
+}

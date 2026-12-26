@@ -1,0 +1,155 @@
+{
+ "mock": "05",
+ "repairs": [
+  {
+   "unit": "ab0c016e-3f2f-574f-879d-4aec2d0949a0",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "food scraps",
+    "scraps"
+   ],
+   "reason": "The talk says discarded food scraps."
+  },
+  {
+   "unit": "ab0c016e-3f2f-574f-879d-4aec2d0949a0",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "cranial capacity"
+   ],
+   "reason": "The talk says cranial capacity shrank."
+  },
+  {
+   "unit": "ab0c016e-3f2f-574f-879d-4aec2d0949a0",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "sheep",
+    "cattle",
+    "flocks"
+   ],
+   "reason": "The animals named in the talk."
+  },
+  {
+   "unit": "ab0c016e-3f2f-574f-879d-4aec2d0949a0",
+   "q": "35",
+   "op": "add_answers",
+   "values": [
+    "local climate"
+   ],
+   "reason": "The exact phrase."
+  },
+  {
+   "unit": "ab0c016e-3f2f-574f-879d-4aec2d0949a0",
+   "q": "37",
+   "op": "add_answers",
+   "values": [
+    "social cues"
+   ],
+   "reason": "The talk says human social cues."
+  },
+  {
+   "unit": "ef95f365-b3e3-51f2-b723-c7b7d66c09f4",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "locations",
+    "small locations"
+   ],
+   "reason": "Completes \"many different ___\"."
+  },
+  {
+   "unit": "ef95f365-b3e3-51f2-b723-c7b7d66c09f4",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "rubbing glands"
+   ],
+   "reason": "The passage describes this."
+  },
+  {
+   "unit": "05ed42b3-25b6-5c6a-8b8c-dad464f5e4dc",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "rubbing glands"
+   ],
+   "reason": "Also answers the question."
+  },
+  {
+   "unit": "05ed42b3-25b6-5c6a-8b8c-dad464f5e4dc",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "squirrelpox",
+    "the squirrelpox virus"
+   ],
+   "reason": "Same virus."
+  },
+  {
+   "unit": "05ed42b3-25b6-5c6a-8b8c-dad464f5e4dc",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "3 years",
+    "around three years",
+    "around 3 years"
+   ],
+   "reason": "Figure form."
+  },
+  {
+   "unit": "74042def-effa-5bbe-abf2-ac259d787f10",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "humanize"
+   ],
+   "reason": "American spelling."
+  },
+  {
+   "unit": "passage-2",
+   "q": "16",
+   "op": "replace_text",
+   "old": "The case of the Fenland Maritime Museum provides a compelling example of a successful, low-budget campaign. Facing dwindling visitor numbers, the museum's single part-time curator began a project on Instagram titled 'Artefact of the Day'. Each post featured a high-quality photograph of a lesser-known object from the store rooms, accompanied by a short, intriguing story about its origin or use. The campaign avoided technical jargon and focused on the human element behind the objects. The consistent, story-driven approach gradually built a loyal online following, which was later leveraged through special 'Insta-meet' events at the museum, directly converting digital interest into footfall.",
+   "new": "Consider an imagined but realistic example of a successful, low-budget campaign. A small maritime museum is facing dwindling visitor numbers, and its single part-time curator begins a project on Instagram titled 'Artefact of the Day'. Each post features a high-quality photograph of a lesser-known object from the store rooms, accompanied by a short, intriguing story about its origin or use. The campaign avoids technical jargon and focuses on the human element behind the objects. The consistent, story-driven approach gradually builds a loyal online following, which is later leveraged through special 'Insta-meet' events at the museum, directly converting digital interest into footfall.",
+   "reason": "An invented museum was presented as a real case."
+  },
+  {
+   "unit": "05ed42b3-25b6-5c6a-8b8c-dad464f5e4dc",
+   "q": "10",
+   "op": "replace_text",
+   "old": "What method do squirrels use to leave a chemical message on branches?",
+   "new": "What is the largest number of pine cones one red squirrel can deal with in a day?",
+   "reason": "Q8 asked for the same answer."
+  },
+  {
+   "unit": "05ed42b3-25b6-5c6a-8b8c-dad464f5e4dc",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "200",
+    "up to 200",
+    "two hundred"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "05ed42b3-25b6-5c6a-8b8c-dad464f5e4dc",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What is the name of the virus carried by grey squirrels that is deadly to reds?",
+   "new": "Which food can grey squirrels digest before it is ripe?",
+   "reason": "Q9 gave the old answer away."
+  },
+  {
+   "unit": "05ed42b3-25b6-5c6a-8b8c-dad464f5e4dc",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "acorns"
+   ],
+   "reason": "New question."
+  }
+ ]
+}

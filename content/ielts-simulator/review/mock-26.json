@@ -1,0 +1,331 @@
+{
+ "mock": "26",
+ "units": {
+  "6434cb80-d983-56a1-80ae-0b41d967c005": {
+   "1": {
+    "why": "The man gives his surname and then spells it out, ending with two Ts. Julian, mentioned just before, is his first name.",
+    "where": "It's Fawcett. That's F A W C E T T."
+   },
+   "2": {
+    "why": "The receptionist mishears the number as forty, and the man corrects her by saying each digit, a one and a four.",
+    "where": "No, 14. A one and a four."
+   },
+   "3": {
+    "why": "He reads out the postcode and checks it, confirming the last two letters as N for November and M for Mike.",
+    "where": "It's CB3 9NM."
+   },
+   "4": {
+    "why": "He considered a deep clean, but the house is not very dirty, so he chooses the regular weekly option instead.",
+    "where": "I'll just stick to the standard service for now."
+   },
+   "5": {
+    "why": "Tuesday would suit him best, but that cleaner is fully booked this month, so he accepts the other day offered.",
+    "where": "Yes, Thursday is absolutely fine."
+   },
+   "6": {
+    "why": "The usual time is 10.30, which is the trap. This cleaner has a client nearby, so she can arrive earlier.",
+    "where": "she could be with you at 10.15"
+   },
+   "7": {
+    "why": "Because of his sensitive dog, he wants products that are kinder to the environment rather than strong chemicals.",
+    "where": "I'd prefer it if you only used eco-friendly products"
+   },
+   "8": {
+    "why": "Leaving the key under the mat feels risky to him, so a spare will be in the box at the side of the house.",
+    "where": "I'll leave a spare inside the meter box"
+   },
+   "9": {
+    "why": "The fridge was cleaned yesterday, so it needs nothing. The other kitchen appliance looks terrible and is added to the list.",
+    "where": "the oven is looking pretty terrible"
+   },
+   "10": {
+    "why": "Fifteen pounds is only the base rate. The special eco-friendly products raise the price per hour, and he accepts it.",
+    "where": "it comes to £18 an hour"
+   }
+  },
+  "47b8e081-f3da-55a1-a948-157ac721facb": {
+   "11": {
+    "why": "Sorting used to be near the manager's office on the left. It has moved to the far corner on the right, beyond the break room.",
+    "where": "in the far right corner of the building, just past the staff break room"
+   },
+   "12": {
+    "why": "These machines are not beside the standard ones in the middle. They stand along the left wall, facing the standard machines.",
+    "where": "along the left wall, directly opposite the standard machines"
+   },
+   "13": {
+    "why": "Look for the closed room with large glass doors in the middle of the floor, directly behind the standard washers.",
+    "where": "immediately behind the standard washers in the center of the floor"
+   },
+   "14": {
+    "why": "Find the top left corner of the plan. The inspection stations are just above the heavy-duty washers on that side.",
+    "where": "in the top left corner of the facility"
+   },
+   "15": {
+    "why": "Look on the right side of the building for the space lying between the staff break room and the sorting area.",
+    "where": "between the staff break room and the sorting area"
+   }
+  },
+  "73230e0d-fc98-51c2-922f-5da79d999a95": {
+   "16": {
+    "why": "Eighty degrees was the old setting. Health rules now require a hotter wash for everything that comes from the kitchen.",
+    "where": "require us to set the machines to 90 degrees"
+   },
+   "17": {
+    "why": "The speaker says temperature matters less than this step: tools left inside clothing have damaged machines, so staff check and empty them.",
+    "where": "you must check all the pockets"
+   },
+   "18": {
+    "why": "Other items are due at 2 PM, but hotels need bed linen back fast, so its deadline is in the middle of the day.",
+    "where": "ready for dispatch by noon every day"
+   },
+   "19": {
+    "why": "To keep towels feeling luxurious, staff add a few drops of lavender or eucalyptus to the last rinse.",
+    "where": "We use a special oil"
+   },
+   "20": {
+    "why": "Cloth bags are the tempting choice, but they do not keep out moisture, so suits go into a different kind of cover.",
+    "where": "always place them in plastic covers"
+   }
+  },
+  "ba722cce-28a4-5a1f-98c4-e032242ece54": {
+   "21": {
+    "why": "They first thought about a journal article, but then decided to check whether what sellers say about green products is true.",
+    "where": "test whether the marketing claims on these green products are actually true"
+   }
+  },
+  "f302be8f-b27d-578c-bf2d-d00f5ef0d1ea": {
+   "22": {
+    "why": "Cotton and the ten-minute cycle are approved. The problem is how oil is put on: drops from a beaker are uneven.",
+    "where": "You need to use a mechanical pipette"
+   }
+  },
+  "ec6eeff1-3a06-5352-a15c-77fdc88461ab": {
+   "23": {
+    "why": "The water temperature stayed stable thanks to the water bath. The real trouble was powder gathering at the bottom instead of mixing.",
+    "where": "the powder clumped up at the bottom of the beaker"
+   }
+  },
+  "55aa3bef-8065-5a83-b1a7-883bdccfecae": {
+   "24": {
+    "why": "A photographic scale relies on human eyes, which are too subjective, so they booked a machine that measures reflected light.",
+    "where": "booked the light spectrometer in lab 4"
+   }
+  },
+  "ecc6d664-d2e3-52ea-be43-6eb5eef502b1": {
+   "25": {
+    "why": "Coats and goggles are just standard. Dr. Aris stresses that the chemicals can irritate breathing, so mixing must happen under extraction.",
+    "where": "conduct the mixing inside the fume hood"
+   }
+  },
+  "d399aad6-f436-5503-8a7e-766b0a3c9df8": {
+   "26": {
+    "why": "Preparing equipment is easy. The hard part is getting identical cotton that has not already been treated, ideally from one batch.",
+    "where": "finding identical pieces of cotton"
+   },
+   "27": {
+    "why": "Water temperature is a tempting answer, but heated stirrers control it. The worry is residue on a glass rod reaching another brand.",
+    "where": "we don't use the same glass rod for different brands"
+   },
+   "28": {
+    "why": "Fifty samples of ten minutes each must fit into a three-hour lab booking, so finishing before the next class is difficult.",
+    "where": "We only have the lab for three hours"
+   },
+   "29": {
+    "why": "The machine is enclosed, so room light does not matter. They must set its baseline with a pure white sample first.",
+    "where": "set the baseline correctly with a pure white standard"
+   },
+   "30": {
+    "why": "Liam hopes to use the sink, but the water contains motor oil, so it must go into special drums.",
+    "where": "pour it into the designated chemical drums"
+   }
+  },
+  "810addd9-73c2-50ba-892d-e58c775bcd93": {
+   "31": {
+    "why": "Sand is mentioned as a trap because it was used for scrubbing. Soap needed an alkali, which came from burnt wood.",
+    "where": "burnt timber—specifically, ashes"
+   },
+   "32": {
+    "why": "You might expect washing or hygiene, but ancient doctors mainly prescribed early soap for problems of the skin.",
+    "where": "a topical treatment for skin diseases"
+   },
+   "33": {
+    "why": "Leblanc found an inexpensive way to make this alkali from common salt, which allowed soap to be produced in huge amounts.",
+    "where": "an inexpensive process for manufacturing soda ash"
+   },
+   "34": {
+    "why": "The water-hating end pushes water away but holds on to greasy, oily dirt.",
+    "where": "it repels water, but it eagerly binds to grease"
+   },
+   "35": {
+    "why": "The lecturer gives the chemists' name for the tiny round clusters that soap molecules form around a piece of dirt.",
+    "where": "we refer to these specific formations as micelles"
+   },
+   "36": {
+    "why": "Because the outside of each cluster loves water, the dirt floats away instead of settling again on the cloth.",
+    "where": "stops the grime from simply depositing back onto the fabric"
+   },
+   "37": {
+    "why": "Ordinary soap forms scum where water contains calcium and magnesium. Synthetic cleaners avoid this, leaving nothing behind in such water.",
+    "where": "they do not leave a residue in hard water"
+   },
+   "38": {
+    "why": "The first synthetic cleaners did not break down in sewage works, so rivers in the 1950s were covered in thick layers.",
+    "where": "billowing layers of foam"
+   },
+   "39": {
+    "why": "Phosphates fed lakes and streams like fertiliser, causing huge green growths that used up oxygen and killed fish.",
+    "where": "This triggered an explosive growth of algae."
+   },
+   "40": {
+    "why": "Researchers want detergents that clean well without hot water, because washing cooler saves energy and reduces carbon.",
+    "where": "function exceptionally well at a lower temperature"
+   }
+  },
+  "bc4e9487-b311-5154-afbf-7939af0371de": {
+   "1": {
+    "why": "Non-destructive techniques such as ultrasound and radar let engineers see cracks and hidden foundations without damaging the structure.",
+    "where": "advanced non-destructive testing (NDT) techniques"
+   },
+   "2": {
+    "why": "The passage says the saddle cannot be seen, so the bridge looks the same from outside. The statement calls it visible.",
+    "where": "This structure, hidden from view"
+   },
+   "3": {
+    "why": "Cast iron is described as brittle and likely to break suddenly, while wrought iron can change shape before it fails.",
+    "where": "Wrought iron is more ductile and can deform before failing."
+   },
+   "4": {
+    "why": "The repairs with specially made plates are described, but the passage says nothing about their price or any planned budget.",
+    "where": "involved custom repairs using bespoke plates and fixtures"
+   },
+   "5": {
+    "why": "The old cables were seen as impossible to replace, so they were inspected and their anchorages strengthened. They were not exchanged for new ones.",
+    "where": "Instead of replacement, they were meticulously inspected"
+   }
+  },
+  "9d3077b5-2b2f-5078-8d36-241d446cb91d": {
+   "10": {
+    "why": "Of the testing methods named, this one, using sound waves, is the one that finds cracks inside steel.",
+    "where": "Ultrasonic testing can detect internal cracks in steel"
+   },
+   "11": {
+    "why": "The passage gives the special word between dashes, straight after mentioning that water wears away a bridge's foundations.",
+    "where": "foundation erosion—known as scour—from water flow"
+   },
+   "12": {
+    "why": "Rather than widening the old bridge, engineers can build another one beside it for the extra lanes.",
+    "where": "a common approach is to build a separate, parallel structure for the extra lanes"
+   },
+   "13": {
+    "why": "The last part of the Brooklyn paragraph gives the number of vehicles that use the bridge every year.",
+    "where": "the 40 million vehicles crossing it annually"
+   }
+  },
+  "e616a88e-112b-5adc-a457-8d072d09c84a": {
+   "14": {
+    "why": "Paragraph F says most listening and money go to very few stars, while millions of other musicians struggle to earn enough.",
+    "where": "concentrated on a tiny fraction of superstar artists"
+   },
+   "15": {
+    "why": "Paragraph C says today's playlist editors have power like that of the strongest radio programmers in the past.",
+    "where": "comparable to the most powerful radio programmers of a previous era"
+   },
+   "16": {
+    "why": "Paragraph B explains that data about plays and skips is checked against features of the songs, such as tempo and key.",
+    "where": "cross-referenced with an analysis of the songs' intrinsic acoustic properties"
+   },
+   "17": {
+    "why": "Paragraph E describes a song catching on in a short-video app and then being searched for on streaming services.",
+    "where": "causing a surge of users to search for it"
+   }
+  },
+  "b69568e9-4abb-5624-a2cb-a72a9bcc2369": {
+   "18": {
+    "why": "Paragraph B says the suggestions are made to fit what a person already likes. Wider variety and replacing editors are not claimed.",
+    "where": "designed to align with an individual's established tastes"
+   }
+  },
+  "bbd80f0e-34f9-5dc5-86e5-8a5fbccac5f8": {
+   "19": {
+    "why": "Editors choose using industry contacts, marketing money and personal judgement about culture, not only listening figures.",
+    "where": "Their selections are not based on data alone"
+   }
+  },
+  "d6e8dfe7-046a-595e-955c-99a5e0ca9176": {
+   "20": {
+    "why": "Against the worry about echo chambers, the writer says suggestions help people find their way through tens of millions of songs.",
+    "where": "a necessary navigational tool to sift through this overwhelming volume"
+   }
+  },
+  "d6631898-15fd-5f77-8d24-1950e1d122eb": {
+   "21": {
+    "why": "Payments per stream are very low and earnings gather around a few superstars, so most musicians cannot live on streaming.",
+    "where": "concentrated on a tiny fraction of superstar artists"
+   }
+  },
+  "3b0ca357-e15e-5352-82d7-3ae3ee997317": {
+   "22": {
+    "why": "The summary asks what suggestions are based on: the record of what each person plays, skips and saves.",
+    "where": "They analyse a user's listening history"
+   },
+   "23": {
+    "why": "Platforms employ teams of people who build popular playlists, and being on one can make a song famous.",
+    "where": "major platforms employ powerful editorial teams"
+   },
+   "24": {
+    "why": "The passage uses this name, in quotation marks, for algorithms keeping listeners inside music similar to what they know.",
+    "where": "the creation of a 'filter bubble' or sonic echo chamber"
+   },
+   "25": {
+    "why": "The result of staying with similar styles is that everything a person hears begins to feel much the same.",
+    "where": "leading to a sense of homogeneity"
+   },
+   "26": {
+    "why": "For many users, suggestions are not a limit but a practical aid for finding their way through huge music libraries.",
+    "where": "a necessary navigational tool to sift through"
+   }
+  },
+  "e57059c7-5c52-508c-bab6-dfae38296f46": {
+   "33": {
+    "why": "The writer warns that attention to a possible automated future hides problems workers face now, such as low pay and insecurity.",
+    "where": "risks obscuring more immediate and tangible crises"
+   },
+   "34": {
+    "why": "Pilots are called encouraging but temporary and small, so the writer doubts they show what a permanent national scheme would do.",
+    "where": "their applicability to a full-scale, permanent UBI system is questionable"
+   },
+   "35": {
+    "why": "Corporate taxes appear only in a list of possible ways to pay. The writer never says which method works best.",
+    "where": "carbon taxes, corporate taxes, a value-added tax"
+   },
+   "36": {
+    "why": "The writer calls it a fallacy to present basic income as a neutral technical fix, because every design choice is political.",
+    "where": "The implementation of any UBI scheme is an intensely political act."
+   }
+  },
+  "a5cad634-17d4-57e5-b67a-7fab5d08c8d5": {
+   "6": {
+    "why": "Checking what old materials are made of helps new ones match, avoiding damaging reactions and visible differences.",
+    "where": "preventing chemical reactions that could cause further damage or aesthetic mismatches"
+   }
+  },
+  "e5db3bbe-1d56-5360-a922-98d04aa09260": {
+   "7": {
+    "why": "The hidden saddle spreads the weight of traffic while the bridge keeps looking the same from outside.",
+    "where": "without altering the bridge’s external appearance, thus maintaining its visual integrity"
+   }
+  },
+  "96c5585e-3b00-5baf-ad9b-ebf0e6c146a0": {
+   "8": {
+    "why": "Because cast iron is brittle rather than bendable, it can break without warning.",
+    "where": "Cast iron is strong in compression but brittle, making it prone to sudden fracture."
+   }
+  },
+  "b1140be9-7145-5cca-815c-7a950ac955d1": {
+   "9": {
+    "why": "Guidelines ask for as little change as possible, and for new work to be easy to tell from old.",
+    "where": "advocate for minimal intervention and clear differentiation between old and new"
+   }
+  }
+ }
+}

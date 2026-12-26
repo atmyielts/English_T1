@@ -1,0 +1,44 @@
+{
+ "mock": "11",
+ "options": {
+  "ec4b7f0c-f824-51a2-8e88-3646fd917604": [
+   "An appearance of neutrality that hides personal choices",
+   "A fuller alternative that leaves the decision to the user",
+   "Why some institutions refuse to be ranked",
+   "Some genuine advantages of publishing rankings",
+   "How the pursuit of a high position distorts behaviour",
+   "The difficulty of combining unlike qualities in one figure",
+   "The widespread appeal of an apparently simple measure",
+   "Calls for more accurate methods of collecting data"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "ec4b7f0c-f824-51a2-8e88-3646fd917604": {
+   "27": {
+    "why": "The paragraph says rankings are used almost everywhere because they seem to give an easy answer. The writer then warns that this simplicity has a cost.",
+    "where": "They promise a simple answer to a complex question: which is best?"
+   },
+   "28": {
+    "why": "The writer accepts that rankings can do good. They can show poor performance, encourage improvement and help people to choose.",
+    "where": "It must be acknowledged that the impulse behind ranking is not entirely misplaced."
+   },
+   "29": {
+    "why": "The paragraph asks whether very different things, such as teaching and research, can really be joined in one score. This is the problem of putting unlike qualities on one scale.",
+    "where": "the question of whether disparate qualities can be legitimately converted into a single, shared scale of value"
+   },
+   "30": {
+    "why": "Leaders may try to improve their score instead of their real work, for example by turning away very sick patients. The hospital refuses patients. It does not refuse to be ranked.",
+    "where": "Perhaps the most damaging practical consequence of a fixation on rankings is the generation of perverse incentives."
+   },
+   "31": {
+    "why": "Rankings look scientific, but people decide what to count and how much it matters. The writer questions these choices, not the accuracy of the data.",
+    "where": "The final number is not an objective truth discovered in the data; it is the product of a series of subjective decisions."
+   },
+   "32": {
+    "why": "The writer suggests showing many separate measures side by side. Users can then decide for themselves which ones are important.",
+    "where": "decide for themselves which factors are most important to their specific needs"
+   }
+  }
+ }
+}

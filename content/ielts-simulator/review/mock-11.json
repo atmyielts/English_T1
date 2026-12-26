@@ -1,0 +1,357 @@
+{
+ "mock": "11",
+ "units": {
+  "ec26f4d9-4295-5fa6-bb0c-4131b6225894": {
+   "1": {
+    "why": "He gives his surname and spells it letter by letter, and the clerk repeats the letters back to check them.",
+    "where": "It's Bowden. That's spelt B-O-W-D-E-N."
+   },
+   "2": {
+    "why": "The 14th is his brother's date, which he gives by mistake. His own birthday is one day later, the 15th of October.",
+    "where": "mine is the 15th of October"
+   },
+   "3": {
+    "why": "The street name is spelled out after the clerk asks: F-A-R-N-H-A-M. It comes after the house number 12.",
+    "where": "Sure, it's F-A-R-N-H-A-M."
+   },
+   "4": {
+    "why": "The first number ends in 321, but he got a new phone yesterday. Write the replacement number ending in 330.",
+    "where": "number changed. It's 07789 554 330."
+   },
+   "5": {
+    "why": "He already has an everyday account, so he wants a different one that he saw on the website, the Bonus Saver.",
+    "where": "so I'm looking to open the Bonus Saver"
+   },
+   "6": {
+    "why": "The website figure of 3% was true until last month. The rate has since gone down to 2.5%.",
+    "where": "but it recently changed to 2.5%"
+   },
+   "7": {
+    "why": "Besides the passport, he needs proof of address from the last three months; the driving licence is not needed.",
+    "where": "you will also need to bring a utility bill to prove your address"
+   },
+   "8": {
+    "why": "£100 is the minimum for the standard saver. The account he chose needs a larger first deposit of £250.",
+    "where": "for the Bonus Saver, the minimum deposit is £250"
+   },
+   "9": {
+    "why": "The clerk offers the 21st, but he works all that day and asks for the day after, the 22nd of November.",
+    "where": "The 22nd of November would be perfect for me."
+   },
+   "10": {
+    "why": "Two times are offered. He cannot do 10.30 because of a meeting, so he takes the afternoon one.",
+    "where": "so please put me down for 3.15"
+   }
+  },
+  "8a9f4ec0-4dd1-55b7-9110-2573371fbd69": {
+   "11": {
+    "why": "People think the work was to make more space, but money did not allow that. New ramps and a wider lift came first.",
+    "where": "to ensure better accessibility for everyone"
+   }
+  },
+  "20fd4708-b081-57fc-a97f-b5b90a6b835b": {
+   "12": {
+    "why": "The online system will not work until next month, and dropping in is what people prefer, so for now places are booked by phone.",
+    "where": "for now, you must secure your spot by phone"
+   }
+  },
+  "4fda97f0-780e-5fd2-8e1b-28c4ada2bf38": {
+   "13": {
+    "why": "Financial advice was last month and legal sessions are only hoped for next year. This month is about careers.",
+    "where": "this month's focus is entirely on career guidance"
+   }
+  },
+  "03c908bf-4fe5-5ce5-a9b3-b90590e88563": {
+   "14": {
+    "why": "No booking reference or membership card is needed. The one strict rule is that an adult must watch the children.",
+    "where": "adult supervision is absolutely mandatory at all times"
+   }
+  },
+  "e57a3006-6297-5233-9460-4da3740e944d": {
+   "15": {
+    "why": "Planting starts in March and April was the first plan for the opening, but heavy rain delayed the launch to May.",
+    "where": "we've had to push the official launch back to May"
+   }
+  },
+  "38edb758-9a78-5d90-afc8-1dcc71420ecf": {
+   "16": {
+    "why": "The teacher supplies grammar worksheets herself, but asks students to bring one thing to help with vocabulary work.",
+    "where": "requested that everyone bring a dictionary"
+   },
+   "17": {
+    "why": "Mats are provided for yoga. What people must think about is wearing comfortable clothes so they can stretch.",
+    "where": "please ensure you wear comfortable clothing"
+   },
+   "18": {
+    "why": "Tech Support used to be in the computer lab. It has moved to a quieter place, the Library.",
+    "where": "we've relocated it to the Library"
+   },
+   "19": {
+    "why": "No loan computers are available and desktops cannot be fixed, so people needing help must bring a laptop of their own.",
+    "where": "you must bring your own laptop"
+   },
+   "20": {
+    "why": "The five-dollar fee covers everything used in the art club, so parents do not need to buy paint or paper.",
+    "where": "this cost includes all materials"
+   }
+  },
+  "770ccda4-2bd0-5426-9d74-8952fd238ff7": {
+   "21": {
+    "why": "The tutor had suggested radio, and they do listen to podcasts, but what convinced them was how little research exists.",
+    "where": "The lack of existing studies is what really convinced us"
+   }
+  },
+  "36c85312-baed-5712-adda-facef51eae64": {
+   "22": {
+    "why": "Liam says the home listening was a real surprise. The age and the listening time matched what was normal or reported elsewhere.",
+    "where": "the home listening was a real surprise to me"
+   }
+  },
+  "469599a9-5565-5ef8-9ad6-78cd45b5d2fd": {
+   "23": {
+    "why": "The tutor says fifty people is enough and the software can wait; the problem is that the interview questions are too vague.",
+    "where": "You need to tighten up your questionnaire design"
+   }
+  },
+  "fa85d9c6-ce5c-5d0b-9723-a41182e9b3b1": {
+   "24": {
+    "why": "The newsletter is rarely read and social media may bring the wrong people, so they agree to contact clubs for students.",
+    "where": "How about we contact specific student societies?"
+   }
+  },
+  "ecf25a50-ca54-5165-a49a-1c9ef210b108": {
+   "25": {
+    "why": "Liam is not very worried about transcribing, since AI tools can help. His main anxiety is finishing the writing by 15 May.",
+    "where": "just getting everything written up by the 15th of May"
+   }
+  },
+  "4d08a7e1-eb7f-518a-8b96-122e31db168f": {
+   "26": {
+    "why": "Commuters do pause on arrival, but the most distinctive habit is playing audio faster to fit an episode into the journey.",
+    "where": "they often increase the playback speed"
+   },
+   "27": {
+    "why": "Buying advertised products was only their first guess. What marks hobbyists is that they follow a favourite presenter anywhere.",
+    "where": "they show incredible loyalty to specific hosts"
+   },
+   "28": {
+    "why": "Because they are doing other things, these listeners avoid heavily produced documentaries and like two people simply chatting.",
+    "where": "They strongly prefer unscripted, conversational formats."
+   },
+   "29": {
+    "why": "People who listen to fall asleep drift off after about twenty minutes, so they seldom reach the end.",
+    "where": "so they rarely finish an entire episode"
+   },
+   "30": {
+    "why": "To catch facts or note a reference, this group often goes back and listens again, which is rewinding.",
+    "where": "They'll rewind a lot to catch details"
+   }
+  },
+  "f731988b-2eb6-507e-b431-67e53befd184": {
+   "31": {
+    "why": "The main local cause is building along the shore, which washes sediment into the sea and smothers coral.",
+    "where": "the primary culprit is actually shoreline development"
+   },
+   "32": {
+    "why": "The second problem is that the sea absorbs carbon dioxide and becomes steadily more acidic, which makes skeleton building harder.",
+    "where": "the gradual rise in marine acidity"
+   },
+   "33": {
+    "why": "Early projects sank ships, tyres and blocks to make man-made places where sea life could settle. These are artificial habitats.",
+    "where": "to form man-made habitats for marine life to colonize"
+   },
+   "34": {
+    "why": "Cost might seem the main difficulty, but the lecturer says the real one was that metals and chemicals leaked from the objects.",
+    "where": "these sunken items frequently led to severe pollution"
+   },
+   "35": {
+    "why": "Cutting coral into tiny pieces does not necessarily help survival, but it makes the coral grow far faster.",
+    "where": "it dramatically accelerates their growth rate"
+   },
+   "36": {
+    "why": "Fragments cannot go straight into the sea; they are first raised on land, where light and water are controlled.",
+    "where": "carefully cultivated in a specialized onshore nursery"
+   },
+   "37": {
+    "why": "Satellites can follow mass bleaching, but people in the water are needed to notice early signs of this among colonies.",
+    "where": "early signs of disease spreading among the coral colonies"
+   },
+   "38": {
+    "why": "Divers take out harmful predators by hand, such as the crown-of-thorns starfish.",
+    "where": "human divers are needed to manually extract destructive predators"
+   },
+   "39": {
+    "why": "Government grants were hoped for but proved unreliable; visitors paying to join planting dives now provide most of the money.",
+    "where": "the main economic engine sustaining these projects is now eco-tourism"
+   },
+   "40": {
+    "why": "Communities hope to use their data to have a conservation zone officially created, so damage there can be banned.",
+    "where": "to formally designate a conservation zone"
+   }
+  },
+  "2a233484-e4ff-56bf-b575-923970baecc8": {
+   "1": {
+    "why": "Wegener was not the first to see that the two coastlines seemed to fit; he was the first to collect evidence systematically.",
+    "where": "He was not the first to notice that the coastlines"
+   },
+   "2": {
+    "why": "The main objection was that he could not explain how continents could move, which means no convincing force or mechanism.",
+    "where": "Wegener could not provide a convincing mechanism"
+   },
+   "3": {
+    "why": "The passage says the range was found and that one section runs down the Atlantic, but not which part was mapped first.",
+    "where": "with a prominent section running down the centre of the Atlantic"
+   },
+   "4": {
+    "why": "The stripes on the two sides of a ridge are described as perfectly symmetrical, so each side mirrors the other.",
+    "where": "revealed a perfectly symmetrical pattern of these ‘magnetic stripes’"
+   },
+   "5": {
+    "why": "The Himalayas are given as an example the theory explains: they formed when two plates collided, so they fit it well.",
+    "where": "formed by the collision of the Indian and Eurasian plates"
+   }
+  },
+  "f748377b-39eb-5c15-bed7-96763c07864a": {
+   "6": {
+    "why": "Matching Mesosaurus remains were found on two continents. The sentence already names South Africa, so the other place is Brazil.",
+    "where": "found in both Brazil and South Africa, and nowhere else"
+   },
+   "7": {
+    "why": "After the war, mapping of the sea floor used new sonar technology and showed a surprising underwater landscape.",
+    "where": "using new sonar technology, revealed a startling underwater landscape"
+   },
+   "8": {
+    "why": "Because the rock stored the history of its own formation, the passage says the sea floor acted like this giant device.",
+    "where": "like a giant tape recorder"
+   },
+   "9": {
+    "why": "The rigid plates float on a hotter layer that flows more easily, which the passage names the asthenosphere.",
+    "where": "the hotter, more fluid layer beneath them, the asthenosphere"
+   }
+  },
+  "82cb66e4-a1b7-5d33-86e6-f28dc5ec08ed": {
+   "14": {
+    "why": "This part ranks three versions, digital model, digital shadow and true digital twin, according to how data flows between them.",
+    "where": "They exist on a spectrum of fidelity and integration."
+   },
+   "15": {
+    "why": "Faster research and development is described here: designers test many changes virtually instead of building several costly prototypes.",
+    "where": "dramatically accelerates the research and development (R&D) cycle"
+   },
+   "16": {
+    "why": "Obstacles are listed in this section, including high starting costs, data security, missing standards and the need for skilled staff.",
+    "where": "is not without its obstacles"
+   },
+   "17": {
+    "why": "Old reactive and scheduled maintenance are set against the newer predictive approach that digital twins make possible.",
+    "where": "the evolution from reactive to predictive maintenance"
+   }
+  },
+  "0e2054d9-1ac9-5ccf-9296-9ef1ec712ad0": {
+   "18": {
+    "why": "Processing near the machine refines the data first, so that sending it does not overwhelm the networks.",
+    "where": "without overwhelming networks"
+   }
+  },
+  "79f39103-00ba-584c-90f8-8933ad1e7539": {
+   "19": {
+    "why": "Preventative work follows fixed dates whatever the machine's condition. Predictive work reads live data and acts only when signs appear.",
+    "where": "By analysing the continuous data stream"
+   }
+  },
+  "ae2dc67f-510d-59bf-9bdf-754a66580179": {
+   "20": {
+    "why": "A digital shadow only receives data from the object. A true twin also sends information back to control it.",
+    "where": "characterised by a two-way flow of information"
+   }
+  },
+  "e1bdc087-cc81-530d-b159-295bf7aaafb0": {
+   "21": {
+    "why": "The question rules out money, and combining products from different suppliers is called complex because the industry lacks common standards.",
+    "where": "integrating solutions from different vendors can be complex"
+   }
+  },
+  "275991d9-cac4-521d-ae04-d0fc9f2db6dc": {
+   "22": {
+    "why": "Rather than waiting for breakdowns or following fixed dates, companies can use this approach, which acts before failures happen.",
+    "where": "Digital twins facilitate a truly predictive strategy."
+   },
+   "23": {
+    "why": "The safe virtual space is used to teach new operators to handle complex machines without real danger.",
+    "where": "consequence-free virtual environment for training new operators"
+   },
+   "24": {
+    "why": "Testing changes virtually instead of building many prototypes means products reach buyers sooner: a shorter time-to-market.",
+    "where": "in the virtual realm, shortening time-to-market"
+   },
+   "25": {
+    "why": "Linking a detailed copy of an important asset to a network opens weak points, so the problem is data security.",
+    "where": "There is also the challenge of data security"
+   },
+   "26": {
+    "why": "The passage says the industry has no common standards, so equipment from different suppliers is hard to join.",
+    "where": "the lack of standardisation across the industry"
+   }
+  },
+  "2b4034fc-2e34-57bf-8df9-223d6806998e": {
+   "33": {
+    "why": "The writer accepts that rankings can reveal poor performance, encourage competition and push organisations to reform themselves.",
+    "where": "can be a powerful catalyst for internal reform"
+   },
+   "34": {
+    "why": "According to the writer, no formula can prove how much one factor should count against another, so weighting is judgement.",
+    "where": "There is no objective formula that can prove"
+   },
+   "35": {
+    "why": "The writer speaks of growing concern about relying on one number, but never says the general public is becoming more critical of results.",
+    "where": "there is a growing concern that this reliance"
+   },
+   "36": {
+    "why": "The proposed dashboards ask users to compare indicators and decide for themselves, and the writer admits this takes more work.",
+    "where": "It requires more effort from the user"
+   }
+  },
+  "6a701c60-f090-576c-8f9c-6013b62174c9": {
+   "37": {
+    "why": "Teaching, research and jobs can only be combined by deciding what matters more, and no calculation can settle that objectively.",
+    "where": "it is a judgment about what matters most"
+   }
+  },
+  "df9721c4-40c3-50a4-9342-e0c0830d8451": {
+   "38": {
+    "why": "Leaders chase the measured numbers instead of the wider purpose. The hospital example involves refusing risky patients, not worse care for everyone.",
+    "where": "rather than on the broader, more holistic mission"
+   }
+  },
+  "715b8d31-5de9-5354-b0b9-72d836333628": {
+   "39": {
+    "why": "The choice of measures and weights reflects what the rankers value and their biases, so the final number is not neutral.",
+    "where": "These choices reflect the priorities and biases of the rankers"
+   }
+  },
+  "bc5b4bb5-b68d-5e8c-867d-e3ea71303d93": {
+   "40": {
+    "why": "Data should be kept but shown as several indicators side by side, without squeezing everything into a single score.",
+    "where": "present a range of indicators without collapsing them into a single score"
+   }
+  },
+  "1e6d029d-a26f-5db0-96eb-9d89f95d576c": {
+   "10": {
+    "why": "The world-wide range has a well-known section in the middle of one ocean, and that section is called the Mid-Atlantic Ridge.",
+    "where": "This Atlantic section became known as the Mid-Atlantic Ridge."
+   },
+   "11": {
+    "why": "After the ocean floor was mapped, a geologist used the new data to propose seafloor spreading in the early 1960s.",
+    "where": "Geologist Harry Hess, studying this new data, proposed"
+   },
+   "12": {
+    "why": "The passage names the Earth's outer shell, which is broken into rigid plates, as the lithosphere.",
+    "where": "the Earth’s outer shell, the lithosphere, is not a single piece"
+   },
+   "13": {
+    "why": "Scientists now measure how the continents move directly by using GPS technology from satellites.",
+    "where": "Using GPS technology, scientists can directly measure"
+   }
+  }
+ }
+}

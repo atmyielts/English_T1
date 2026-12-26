@@ -1,0 +1,309 @@
+{
+ "mock": "27",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The agent is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Thank you for calling Global Telecom. My name is Sarah. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi Sarah. I'm calling because I'd like to look into changing my mobile phone contract."
+   },
+   {
+    "speaker": "Agent",
+    "text": "I can certainly help you with that. First, could I take your first name, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Thomas."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Thomas. Thomas has been written in the answer space."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Thank you for calling Global Telecom. My name is Sarah. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi Sarah. I'm calling because I'd like to look into changing my mobile phone contract."
+   },
+   {
+    "speaker": "Agent",
+    "text": "I can certainly help you with that. First, could I take your first name, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Thomas."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Thanks, Thomas. And could you give me your surname for the record?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My surname is Barclay. That's spelled B-A-R-C-L-A-Y."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Great, I've got that. Now, to bring up your account, can you tell me which phone model you are currently using?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I used to have the Apex, but I upgraded to the Nova last year, so that's the one on the account."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Perfect, I see it here. And just for security, could you confirm your postcode for me?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, my postcode is TR12 6PL."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Let me just repeat that to be sure. Did you say TR12 6BL?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Actually, it's P for Papa, L at the end, not B."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Got it, thank you. So, looking at your current plan, what is your monthly payment?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My original contract was twenty-five pounds, but it went up to 35 after the first twelve months, which is what I pay now."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Yes, I see that here. So, what kind of changes were you looking to make today?"
+   },
+   {
+    "speaker": "Agent",
+    "text": "So, Thomas, you mentioned wanting to change your contract. Are you looking for more minutes or data?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Mainly data. I'm on twenty gigabytes right now, but I keep running out. I think I need to increase it to 50 gigabytes."
+   },
+   {
+    "speaker": "Agent",
+    "text": "We can certainly do that. Our new premium plan offers exactly that amount for heavy users."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds good. Does that new plan include international calls? I travel quite a bit for my job."
+   },
+   {
+    "speaker": "Agent",
+    "text": "It doesn't include international calls, unfortunately, but it does include free roaming across Europe, which is very popular."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's actually better for me. Now, I was also wondering about upgrading my device."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Because you're mid-contract, you can't upgrade the phone yet. However, we have a special offer on a tablet if you sign the new data plan today."
+   },
+   {
+    "speaker": "Customer",
+    "text": "A tablet? Yes, I've been meaning to get one for work, so I'll take that offer."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Excellent. Now, because we are changing your contract early, there is usually a cancellation fee of forty pounds."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, really? I wasn't expecting to pay that much just to upgrade my plan."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Don't worry. Since you are staying with us and taking a new device, that fee is reduced to just 15 pounds."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's much more reasonable. I'm happy with that. When does the new plan start? The first of August?"
+   },
+   {
+    "speaker": "Agent",
+    "text": "We don't have to wait until next month. We can activate the new data limit on the 22nd July."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Fantastic. And for the monthly bill, can I just keep paying by direct debit like I do now?"
+   },
+   {
+    "speaker": "Agent",
+    "text": "You can, but we need to set up the payment again for the new contract."
+   },
+   {
+    "speaker": "Customer",
+    "text": "In that case, I'd actually prefer to switch to a credit card for the rewards points, if that's okay."
+   },
+   {
+    "speaker": "Agent",
+    "text": "That's absolutely fine. Let me just get those details from you."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Centre Manager",
+    "text": "Hello everyone, and welcome to the Oakwood Digital Skills Centre. My name is Alex, and I'm the centre manager. We're thrilled to see so many of you here today. Now, before we look at the specific classes, let me tell you a bit about what we do. While some centres focus on helping people find employment in IT, or teaching advanced programming, our main goal here is simply to improve your everyday tech confidence. We want you to feel comfortable using computers for daily tasks, without feeling overwhelmed. One of the biggest concerns we hear about from new visitors is online safety, particularly regarding passwords. It can be very tempting to use memorable dates, like birthdays or anniversaries, because they're easy to recall, but I strongly advise against using those, as they are far too easy for others to guess. Instead, try to use long phrases, and mix in some special characters if you can. Another common issue is dealing with suspicious emails. If you receive a message from an unknown sender asking for personal details, you might think you should forward it to us to check, or even reply to ask who they are. Please don't do either of those things. Just delete it immediately. That is the safest action you can take. Finally, for those of you wanting to practice keeping in touch with family, we have dedicated video call booths. They used to be located next to the cafe, but it got a bit too noisy there. So, we've recently moved them, and they are now situated near the reception desk. Just ask the staff there if you'd like to book one for an hour."
+   },
+   {
+    "speaker": "Centre Manager",
+    "text": "Right, let's move on to the beginner courses we offer this term. If you look at the timetable in your welcome pack, you'll see we have several options. First up is our 'Email Basics' course. This covers everything from setting up an account to attaching documents. We provide the desktop computers, but to verify your new account, you must bring a smartphone with you. A tablet won't work for the text message verification, so please remember that. Next, we have 'Safe Browsing'. This is a very popular session where you learn how to navigate the internet securely. A key part of this is learning how to identify a secure website before you enter any personal information. It's a great foundational class, and absolutely no prior experience is needed. Then there's our 'Video Calling' workshop. This is perfect if you want to chat with relatives overseas. We'll show you how to adjust your settings, particularly focusing on using your camera and microphone effectively. We do have some equipment here, but for hygiene reasons, we ask that you bring your own headphones. Any standard pair will do fine. Finally, we offer a 'Photo Sharing' class. Many of you have asked how to manage all the pictures you take. In this session, we won't be editing photos, but rather focusing on organizing them into digital folders so you can easily find and share them later. This class is usually held on a Tuesday, but this term, it is only available on a Thursday due to staff availability. So please make a note of that change on your schedules."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Hi Mark, Dr. Aris. Thanks for meeting to discuss our password habits project."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "No problem at all. I'm looking forward to hearing about your progress. How is the literature review going?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, we've read quite a bit. Originally, I thought we'd find a lot of contradictory findings, but most papers actually agree. What really surprised us was how almost all the research focuses on corporate environments. There's very little on everyday users."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. Because of that gap in the literature, we've changed our target demographic. At first, we were just going to survey university students."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we realised they're generally too tech-savvy, which might skew the results. We considered focusing on older adults instead, but they can be harder to reach. So, we've decided we need a broader age range to get a true picture of the general public."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That makes perfect sense for this type of study. Now, let's talk about your survey design. How long is the questionnaire?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We drafted twenty questions initially, covering everything from password creation to storage."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but we thought that might take too long for people to complete, so we cut it down to fifteen."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Actually, even fifteen can cause survey fatigue for this kind of topic. I strongly advise you to limit it to just ten questions. You'll get a much higher completion rate that way."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, okay. We can combine a few of the demographic ones to make it shorter. To encourage people to finish it, we originally wanted to offer a cash prize."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But the department said we can't do that due to funding rules. They suggested a software discount instead."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Which is fine, but not everyone wants antivirus software. So we settled on a gift voucher for an online store. We figured that has the widest appeal."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Good idea. Incentives definitely help. And what about your distribution strategy?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We were going to post it on tech forums, but again, that targets the wrong crowd. They already know about cybersecurity."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We could use the university email system to send it out?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I don't think they'd let us email the whole town, just staff and students. Let's just use social media. We can pay for a targeted ad to reach different age groups."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, let's go with that. It should give us the diverse sample we need."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Let's look at the specific sections of your survey. What challenges do you anticipate for each part?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, the first section is on account creation. The main issue here is that people might confuse it with something else, like resetting a password."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, looking at our pilot study, I thought the real challenge was that people are reluctant to admit to their habits."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Wait, no, that's for the next section. For account creation, the issue is that it may not be applicable to all users, since many people stay logged in permanently on their own devices."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "True. Let's note that down: not applicable to everyone. Now, for the password reuse section. This is where people get defensive."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. Everyone knows they shouldn't use the same password for everything. So, people are often reluctant to admit to this. They might just lie and say they use unique ones."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "You'll definitely need to phrase those questions carefully to avoid bias. What about two-factor authentication?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We wanted to ask detailed questions about SMS versus authenticator apps, but we realised participants might not understand the terminology."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, terms like 'time-based one-time password' will just confuse them. We need to keep the language as simple as possible."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "I completely agree. Keep the language simple. And what about the section on password managers?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I was worried it takes too long to explain what a password manager is to someone who has never used one."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we decided to just give a brief definition. The actual challenge we expect is that responses might be influenced by recent news. There was a massive data breach at a major password manager company last month."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, that's going to heavily impact how secure people think they are. Finally, we have the section on biometric logins, like fingerprint or face ID."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I thought people might worry about privacy here, regarding how their data is stored."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Maybe, but the main issue we found in testing is that people might confuse it with something else. Some participants thought we meant the physical security of their devices, like a padlock."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, the distinction between hardware security and biometric software wasn't clear to them. We'll need to clarify that in the introduction."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we'll examine the fascinating history of encryption, which is essentially the art of hiding information. For as long as humans have been communicating, there has been a need to keep certain messages secret, leading to a continuous, centuries-old battle between codemakers and codebreakers. Let's look first at early methods of encryption. In the ancient world, military commanders needed to send orders across enemy territory without them being intercepted. The ancient Spartans, for example, had a very clever technique. You might think they relied on something like invisible ink, which was used later in history, but actually, they used a physical device known as a scytale. A sender would take a narrow strip of leather or parchment and wind it tightly around a wooden cylinder. They would then write their message across the adjacent strips. When unwound, the letters appeared completely random. The receiver simply needed an identical cylinder to read it. Another famous early example is the Caesar Cipher, named after Julius Caesar, who used it to communicate with his generals. Rather than using a physical tool, he altered the letters themselves. He did this by taking the standard alphabet and moving it forward by three positions. So, an 'A' became a 'D', a 'B' became an 'E', and so on. However, these early codes had a significant vulnerability. It wasn't the messengers who were unreliable. The real vulnerability was that the underlying method had to be concealed from the enemy. If an opponent captured a messenger and figured out the system being used—whether it was a cylinder or a three-letter shift—all future communication was compromised. Moving on to the Renaissance era, we see a major leap forward with the creation of the Vigenère Cipher in the 16th century. Previous ciphers used a single, fixed substitution, which made them relatively easy to crack. But Vigenère added a dynamic element. Instead of a single shift, his system relied on a keyword to continuously change the cipher throughout the text. Why was this so important? Well, in the 9th century, Arab mathematicians had developed a codebreaking technique called frequency analysis. They realized that in any language, certain letters appear more often than others—like 'E' in English. By counting letter frequencies in a coded message, they could easily guess the substitutions. But Vigenère's innovation effectively disguised the natural patterns of the language, making the code completely immune to frequency analysis, which was the standard codebreaking technique of the time. Because of this, it earned a reputation as the 'indecipherable cipher'. In fact, it held out against the best mathematical minds for hundreds of years. Many people assume it was broken shortly after its invention in the 16th century, but it was only in the 19th century that a reliable technique to defeat it was finally published by a British mathematician named Charles Babbage. Now, let's turn our attention to the modern era and the future threats facing secure communication. The 20th century, particularly the Second World War, saw a massive shift away from pen-and-paper cryptography. The process was now being carried out by complex machines, the most famous being the German Enigma. These devices used a series of electrical rotors to scramble messages in ways that were incredibly difficult to reverse-engineer. Post-war, the digital revolution required an entirely new approach, leading to the invention of public-key cryptography in the 1970s. This mathematical breakthrough is the invisible shield protecting our daily digital lives today. While you might assume it's primarily reserved for protecting government or military secrets, it is actually the foundation that protects everyday online banking from interception. Every time you make a digital transfer or purchase, this encryption ensures your financial details remain secure. But this security isn't permanent. We are currently facing a major future threat. The encryption we use today relies on mathematical problems that are easy to create but incredibly difficult to solve. Our current algorithms are safe from traditional supercomputers, which would take millions of years to crack them. However, they are highly vulnerable to quantum computers. These devices, which use the principles of quantum mechanics, are currently in development. Once fully operational, they will be able to crack our current codes in mere seconds. So, what is the solution? Finally, researchers are turning away from mathematics and looking to physics. Specifically, they are exploring how the fundamental characteristics of light can be used to transmit data securely. By encoding data into individual photons, they create a system where any attempt to intercept or measure the message will physically alter it. This immediately alerts the sender to the presence of an eavesdropper. This technology could eventually guarantee completely secure communication channels, immune even to the computers of the future."
+   }
+  ]
+ }
+}

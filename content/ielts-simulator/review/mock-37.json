@@ -1,0 +1,375 @@
+{
+ "mock": "37",
+ "units": {
+  "f9b3e009-ff20-52fd-ae8e-57cf6efe1c11": {
+   "1": {
+    "why": "He spells it out and stresses that there is no I-E at the end, only a Y.",
+    "where": "that's spelled B-R-O-A-D-Y, not with an I-E at the end"
+   },
+   "2": {
+    "why": "He gives the street after house number 12, adding that it is behind the library.",
+    "where": "I'm currently living at 12 Westwood Street"
+   },
+   "3": {
+    "why": "The ending 2TY belonged to the street he moved from; the new address ends differently.",
+    "where": "but the new one definitely ends in TX"
+   },
+   "4": {
+    "why": "Old reading glasses are only for evenings. Day to day he relies on something else.",
+    "where": "for everyday use I rely on contact lenses"
+   },
+   "5": {
+    "why": "The test is covered, but money is tight, so he wants to know this before buying anything.",
+    "where": "I really need to check your frame prices"
+   },
+   "6": {
+    "why": "Health Plus was his old insurer; his new employer uses a different one, which goes on the file.",
+    "where": "my new employer uses Milford"
+   },
+   "7": {
+    "why": "Tuesday is suggested first, but he has a dentist appointment, so he asks for another day.",
+    "where": "Could you put me down for Thursday instead?"
+   },
+   "8": {
+    "why": "The 3.30 slot is too early because he works until 4, so he chooses the later one.",
+    "where": "Thursday at 4.15 it is"
+   },
+   "9": {
+    "why": "The old prescription will be requested for him, but this item is needed for a coating check.",
+    "where": "please bring your sunglasses so we can check the UV coating"
+   },
+   "10": {
+    "why": "Email is offered, but he never checks junk mail and prefers a message on his phone.",
+    "where": "A text message is much better for me"
+   }
+  },
+  "08c8db8f-2917-5d3b-b4c9-dd2ea81342ef": {
+   "11": {
+    "why": "Choosing a chair was the first plan; the session now deals with how the workstation is arranged.",
+    "where": "it's actually how we set up our desk"
+   },
+   "12": {
+    "why": "The vision talk is about daily habits for people who stare at monitors all day.",
+    "where": "practical exercises for preventing eye strain"
+   },
+   "13": {
+    "why": "Meditation will be mentioned, but the main goal is better rest at night.",
+    "where": "the primary goal of the session is improving your sleep"
+   },
+   "14": {
+    "why": "The chef was going to show full dinners but was asked to concentrate on small healthy food instead.",
+    "where": "we requested he focus on preparing healthy snacks instead"
+   },
+   "15": {
+    "why": "The nurse will not do full blood tests this year, only this quick check.",
+    "where": "she is available for checking your blood pressure"
+   }
+  },
+  "d9b20f1f-4b41-5003-b618-28a0ab9769b4": {
+   "16": {
+    "why": "Walk in and look straight to your left: this is where you can get a smoothie.",
+    "where": "That's where we've set up the Healthy Snack Bar"
+   },
+   "17": {
+    "why": "Go past the registration desk to the far right corner, a private spot for health measurements.",
+    "where": "head into the top right corner of the hall"
+   },
+   "18": {
+    "why": "It is directly behind the registration desk, against the back wall, with a large plant on each side.",
+    "where": "right in the middle of the back wall"
+   },
+   "19": {
+    "why": "On the right side of the hall, halfway to the far corner, marked by special keyboards.",
+    "where": "The Posture Advice station is on the right-hand side"
+   },
+   "20": {
+    "why": "Its lighting must be controlled, so you leave by the left wall exit to reach a small room.",
+    "where": "you'll find it in the small room just outside"
+   }
+  },
+  "dc7ff5de-fa7f-5c4b-a11a-9a47afd9e0cc": {
+   "21": {
+    "why": "Headaches were one student's first reason, but the decision rests on a gap in research about tablets.",
+    "where": "there's actually a massive gap in the recent literature"
+   }
+  },
+  "d84d8a10-32e1-5bc7-a495-6f8bc72f0089": {
+   "22": {
+    "why": "The students expected tiny samples but found large ones; the shock was that results disagreed with each other.",
+    "where": "how much the findings contradicted each other"
+   }
+  },
+  "23303d67-17d8-5ce9-ad48-fd40486bdf0b": {
+   "23": {
+    "why": "Brightness changes too much between devices and rooms, so they choose something they can count.",
+    "where": "What if we focus on blink rate instead?"
+   }
+  },
+  "eb080abe-856d-588b-bf74-baeab847cfdc": {
+   "24": {
+    "why": "The infrared cameras they hoped to borrow are booked for the whole semester. Cost is not mentioned.",
+    "where": "they're fully booked for the whole semester"
+   }
+  },
+  "5344950e-5d25-5523-a06e-43e6ab643ddb": {
+   "25": {
+    "why": "Gamers have special set-ups that could distort results, so the supervisor recommends an easy group with ordinary habits.",
+    "where": "just use first-year university students"
+   }
+  },
+  "f0c2e457-3b42-58e0-affc-0d270e3a4ceb": {
+   "26": {
+    "why": "The special cameras are not available, so they record through webcams and count blinks by hand.",
+    "where": "use video recording via their webcams"
+   },
+   "27": {
+    "why": "The phone app is inaccurate, so they will borrow proper equipment from the physics department.",
+    "where": "borrow a proper light meter from the physics department"
+   },
+   "28": {
+    "why": "An optometrist's check would cost too much and take too long, so participants report symptoms themselves.",
+    "where": "distribute a questionnaire at the end of the session"
+   },
+   "29": {
+    "why": "Judging from face size on video is unreliable; a program can calculate how far the face is.",
+    "where": "let's use the software for distance"
+   },
+   "30": {
+    "why": "People underestimate their own screen use, so it is recorded automatically for a week beforehand.",
+    "where": "install a mobile app log that runs in the background"
+   }
+  },
+  "bac8cd7c-78f7-5a8e-9431-817a102dc0bb": {
+   "31": {
+    "why": "The lens changes thickness to focus near and far, and the lecturer gives the clinical name for this.",
+    "where": "we refer to this dynamic adjustment as accommodation"
+   },
+   "32": {
+    "why": "The retina does not send a picture; it changes light into messages the optic nerve can carry.",
+    "where": "it translates those incoming light rays into electrical signals"
+   },
+   "33": {
+    "why": "The middle of the retina lets us see small things clearly, as when reading or threading a needle.",
+    "where": "the ability to pick out minute detail"
+   },
+   "34": {
+    "why": "Dim-light reading was the old explanation; physically the globe has grown this way from front to back.",
+    "where": "has grown too long from front to back"
+   },
+   "35": {
+    "why": "A short eyeball is one cause, but often the clear front surface is not rounded enough.",
+    "where": "doesn't have an adequate curve to bend the light properly"
+   },
+   "36": {
+    "why": "This symptom often leads to diagnosis, especially after long periods of reading or computer use.",
+    "where": "a very common indicator that leads to a clinical diagnosis"
+   },
+   "37": {
+    "why": "Staring at screens means people forget to blink, and the result for many office workers is this problem.",
+    "where": "results in chronic dry eyes"
+   },
+   "38": {
+    "why": "Close work matters, but studies also link short-sightedness to children getting too little time in the sun.",
+    "where": "the absence of sunlight in a child's daily routine"
+   },
+   "39": {
+    "why": "Looking far away lets the tiny parts that control focus inside the eye rest completely.",
+    "where": "allows the tiny muscles inside the eye to completely relax"
+   },
+   "40": {
+    "why": "Surgery and glasses already exist; what is still being tested is a low daily dose of this.",
+    "where": "currently testing specialized eye drops"
+   }
+  },
+  "4e1ab6c3-b021-5e08-b59e-2e3fbce5ef65": {
+   "1": {
+    "why": "A bleached coral is described as starving, and it may recover if the water cools within weeks.",
+    "where": "The coral is not dead at this stage, but starving"
+   },
+   "2": {
+    "why": "Grazing fish and sea urchins clear algae so that new corals can settle, which helps reefs recover.",
+    "where": "The key to preventing this shift lies with the reef's herbivores"
+   },
+   "3": {
+    "why": "The journey is dangerous: most larvae are eaten or carried to unsuitable water.",
+    "where": "with most succumbing to predation"
+   },
+   "4": {
+    "why": "Monitoring on the Great Barrier Reef is mentioned, but its methods are not compared with any others.",
+    "where": "damaged sections of Australia's Great Barrier Reef"
+   },
+   "5": {
+    "why": "A second bleaching before the reef has had time to mature reduces its ability to regrow.",
+    "where": "its capacity for regeneration is diminished"
+   }
+  },
+  "370814ab-2846-519a-a0ba-1adf2881bd1c": {
+   "6": {
+    "why": "The first growth on bare skeletons can become a permanent mat that blocks young corals.",
+    "where": "fast-growing turf algae, forming a fuzzy carpet"
+   },
+   "7": {
+    "why": "Besides disease, the passage names taking too many fish from the sea as a cause of fewer grazers.",
+    "where": "overfishing and disease have depleted herbivore populations"
+   },
+   "8": {
+    "why": "Larvae search for signals in the water, such as the one released by a pink algae.",
+    "where": "They actively search for specific chemical cues"
+   },
+   "9": {
+    "why": "Once attached, the larva turns into the first individual of a new colony.",
+    "where": "it becomes a single polyp"
+   }
+  },
+  "fc5e50d9-db21-5dc3-b109-f94541bc45c1": {
+   "10": {
+    "why": "Two kinds of fish are named as vital because they eat turf algae and expose the hard surface.",
+    "where": "Fish such as parrotfish and surgeonfish are vital"
+   },
+   "11": {
+    "why": "One large fish of this kind can get through this much reef material in a year.",
+    "where": "can consume up to 5 tonnes of reef substrate"
+   },
+   "12": {
+    "why": "This hard pink algae covers rocks and gives off a signal that a place is safe.",
+    "where": "A vital signal comes from crustose coralline algae"
+   },
+   "13": {
+    "why": "The passage gives this as its example of a branching coral that can grow over 10 cm a year.",
+    "where": "Fast-growing branching corals, like Acropora"
+   }
+  },
+  "5a46d207-2c9f-50fb-87bd-adcf372d3875": {
+   "14": {
+    "why": "This paragraph sets traditional cotton-based paper against plastic, comparing how long they last and what they cost.",
+    "where": "many monetary authorities have transitioned to polymer"
+   },
+   "15": {
+    "why": "Raised print can be felt with the fingers, which helps people who cannot see well.",
+    "where": "aiding visually impaired individuals"
+   },
+   "16": {
+    "why": "Two ways of choosing themes are given: private groups of experts, or asking the public.",
+    "where": "The selection process for these themes varies"
+   },
+   "17": {
+    "why": "Here returned notes are sorted, and the worn ones are shredded instead of being sent out again.",
+    "where": "unfit notes are automatically shredded and disposed of"
+   }
+  },
+  "3b54f081-098a-5891-b973-7dda675d4ca7": {
+   "18": {
+    "why": "Polymer lasts longer and resists dirt, but making it costs more at the start.",
+    "where": "the initial production cost is higher"
+   }
+  },
+  "eefeb42d-5d10-5dc1-9ade-b0f2e87c682e": {
+   "19": {
+    "why": "These features need no equipment, so ordinary people can check a note themselves. Tools for tellers belong to covert features.",
+    "where": "To empower the public to act as the first line of defence"
+   }
+  },
+  "9c7be26e-62a2-5f42-b78d-c14e972d531e": {
+   "20": {
+    "why": "A memorable design is harder to copy convincingly and easier for people to recognise.",
+    "where": "is harder to replicate convincingly and is more easily recognised"
+   }
+  },
+  "92ade332-a3cc-5988-a576-094cd689937a": {
+   "21": {
+    "why": "Returned notes are machine-checked for fitness: good ones go back into use, and poor ones are destroyed.",
+    "where": "High-speed sorting machines in banks and central processing centres"
+   }
+  },
+  "9b1899a6-0f12-5216-902e-906fac5d6c60": {
+   "22": {
+    "why": "The passage describes this as a thin ribbon woven into the note.",
+    "where": "Another is the security thread, a thin ribbon"
+   },
+   "23": {
+    "why": "Patches or stripes of this kind show shifting images and colours as the note is turned.",
+    "where": "complex holographic elements, such as patches or stripes"
+   },
+   "24": {
+    "why": "Printing that stands up from the surface can be felt by touch.",
+    "where": "raised print creates distinctive tactile features"
+   },
+   "25": {
+    "why": "This is writing so tiny that without magnification it looks like a plain line.",
+    "where": "Microprinting, text so small it appears as a simple line"
+   },
+   "26": {
+    "why": "Copying hidden features needs special equipment and knowledge, so they stand in a forger's way.",
+    "where": "These elements create a significant barrier for counterfeiters"
+   }
+  },
+  "b61dbb2f-f191-571f-8090-2d2055bd49a3": {
+   "27": {
+    "why": "The opening describes an idea taken from business that now strongly shapes how public services are run.",
+    "where": "The doctrine, borrowed from the world of commerce"
+   },
+   "28": {
+    "why": "Here the writer explains why the market idea sounds attractive in theory, with choice driving improvement.",
+    "where": "The logic of this market-oriented approach has a clear appeal"
+   },
+   "29": {
+    "why": "Companies aim at profit, while hospitals and schools aim at access, fairness and wellbeing.",
+    "where": "A key distinction lies in their purpose"
+   },
+   "30": {
+    "why": "This paragraph is about what \"quality\" means and why a single score cannot capture it.",
+    "where": "the challenge of defining and measuring 'quality'"
+   },
+   "31": {
+    "why": "School league tables are examined as one detailed example of harm: narrower lessons and choosier admissions.",
+    "where": "The education sector offers a stark illustration of these distortions"
+   },
+   "32": {
+    "why": "Treating hospitals and schools as rivals stops them sharing ideas and working together.",
+    "where": "the spirit of collaboration can be severely undermined"
+   }
+  },
+  "c25350ff-1ed0-5800-9d7e-2e6f34cfe73e": {
+   "33": {
+    "why": "Calling patients and students customers is described as a mistake that ignores ethical duties.",
+    "where": "To treat them as such is a category error"
+   },
+   "34": {
+    "why": "The writer says rival institutions may stop sharing good practice and cooperating on shared problems.",
+    "where": "the spirit of collaboration can be severely undermined"
+   },
+   "35": {
+    "why": "The writer says this is not an attack on accountability, only on the way it has been pursued.",
+    "where": "This is not to argue against accountability"
+   },
+   "36": {
+    "why": "Market ideas are criticised for several harms, but nothing is said about whether they cost governments more.",
+    "where": "governments can, in theory, step back"
+   }
+  },
+  "7c84f971-ba99-5608-812f-b68ca6b0391c": {
+   "37": {
+    "why": "The central complaint is that hospitals and schools exist for different purposes from profit-making firms.",
+    "where": "The analogy between public services and commercial products is, however, a flawed one"
+   }
+  },
+  "9246b99b-b9ef-5fe5-a21c-c18a91fa131d": {
+   "38": {
+    "why": "Institutions learn to do well on whatever is measured, which is not the same as serving people better.",
+    "where": "to optimise their performance on the metrics"
+   }
+  },
+  "f8b17d3f-ac0d-5ff4-9ec0-8652ebc36b57": {
+   "39": {
+    "why": "Hospitals and schools that see each other as competitors become unwilling to share or work together.",
+    "where": "This erosion of collegiality is profoundly counterproductive"
+   }
+  },
+  "34f3acc4-eb4a-5429-bc5c-80bcf3bcd335": {
+   "40": {
+    "why": "Accountability stays, but through professionals reviewing each other's work and stronger involvement of the community.",
+    "where": "systems of peer review and collaborative inquiry"
+   }
+  }
+ }
+}

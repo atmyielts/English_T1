@@ -1,0 +1,56 @@
+{
+ "mock": "17",
+ "options": {
+  "d1f87055-dd32-5deb-815d-99975dbb8ba0": [
+   "People rely on quick judgements or give up on the subject",
+   "People become too lazy to look for information themselves",
+   "People spend more time comparing the evidence they find",
+   "People stop trusting the sources they already know"
+  ],
+  "955f37c2-9a3f-5326-a2b8-6e0fddf3856a": [
+   "it is usually produced by governments in other countries",
+   "it is shared by people who know that it is untrue",
+   "most citizens do not have the skills needed to recognise it",
+   "social media companies are unwilling to remove it"
+  ],
+  "1dab51b0-ac01-5c44-ab56-e884b674a931": [
+   "It has rarely succeeded in revealing wrongdoing by people in power",
+   "It has shown how citizens can solve complicated national problems",
+   "It is less reliable than reporting by trained professional journalists",
+   "Its success in particular cases may not extend to complex policy"
+  ],
+  "d918defa-f490-5695-8d04-a681450f9e5e": [
+   "The flow of information should be limited to protect democracy",
+   "People need to be helped to use information more effectively",
+   "Access to more facts will gradually improve public decisions",
+   "Human bias means that democracies can never decide wisely"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "d1f87055-dd32-5deb-815d-99975dbb8ba0": {
+   "37": {
+    "why": "With too much information, people use mental shortcuts or stop following the issue. The writer clearly says this is not laziness, so the second option is wrong.",
+    "where": "the overwhelmed individual is more likely to fall back on cognitive shortcuts, or heuristics"
+   }
+  },
+  "955f37c2-9a3f-5326-a2b8-6e0fddf3856a": {
+   "38": {
+    "why": "Citizens must now separate truth from clever lies, and few are ready for this. Sharing something you know is false is called disinformation in the passage, not misinformation.",
+    "where": "This is a burden for which few are adequately prepared."
+   }
+  },
+  "1dab51b0-ac01-5c44-ab56-e884b674a931": {
+   "39": {
+    "why": "The writer accepts that citizen reporting has exposed corruption, but doubts that this success can be repeated with difficult national issues such as healthcare. The passage does not compare it with professional journalism.",
+    "where": "it is a significant leap to suggest that these instances of targeted transparency scale up to the complex, multifaceted challenges of national policymaking"
+   }
+  },
+  "d918defa-f490-5695-8d04-a681450f9e5e": {
+   "40": {
+    "why": "The writer wants better media literacy, trusted journalism and better public debate, so that people can handle information. Limiting information is directly rejected.",
+    "where": "The path forward, therefore, may lie not in curbing the flow of information but in cultivating the capacities to navigate it."
+   }
+  }
+ }
+}

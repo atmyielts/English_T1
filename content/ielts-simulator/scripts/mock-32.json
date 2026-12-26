@@ -1,0 +1,309 @@
+{
+ "mock": "32",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Riverside Campsite. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to enquire about booking a tent pitch for next week."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Riverside Campsite. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to enquire about booking a tent pitch for next week."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Mark. And your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "F-A-W-C-E-T-T. Great. And what's your address, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm currently staying at 14 Birch Road in London."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Is that B-U-R-C-H?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Actually, sorry, no, it's B-I-R-C-H. Like the tree."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Got it. Now, what size tent will you be bringing? We have standard pitches and extra-large ones."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, it's a family tent. We originally bought a medium one, but we upgraded recently. So put us down for a large one, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "A large pitch, okay. Do you have any specific requirements for the pitch?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, we definitely need electricity. I know some people like to go completely off-grid, but we need to charge our phones and use a travel kettle."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's fine, we have plenty of powered pitches available. Let me just save this first part of the form."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, moving on. Do you have any preference for where you're located on the site?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, my wife wanted to be right next to the river, but I think it might be a bit chilly at night. So instead, could we be near the showers? That would be much more convenient."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Near the showers. I'll make a note of that. And what day are you planning to arrive?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "We were hoping to travel down on Friday, but the traffic is always terrible. So we've decided to take an extra day off and come on Thursday instead."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thursday is much quieter, yes. Just so you know, our reception is open from 2 pm, and the latest you can check in is 7.30 pm."
+   },
+   {
+    "speaker": "Customer",
+    "text": "7.30 pm. That's fine. We should be there by 5. Oh, and what about noise? We have young children who sleep early."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We are a family-friendly site. We ask all guests to keep noise to a minimum in the evening, and our strict quiet hours begin at 10.30 pm."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Perfect. So, how much will that be for three nights?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me calculate that. Three nights on a large powered pitch... normally that's ninety pounds, but we have a midweek discount, so it comes down to 85 pounds in total."
+   },
+   {
+    "speaker": "Customer",
+    "text": "85 pounds. That sounds very reasonable. Do I need to pay a deposit now?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "You can pay the full amount now or a 20-pound deposit. How would you like to pay? We accept debit card or credit card, though we don't take cash on site anymore."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'll just pay the whole thing now. Let me use my credit card, as it gives me travel insurance."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent. If you just read out the long number across the front..."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Centre Manager",
+    "text": "Welcome to the Pine Ridge Countryside Education Centre. My name is Sarah, and I'm the centre manager. Before you head out to explore, I'll give you a brief orientation. First, let's look at the map. We are currently standing at the main entrance at the bottom. As you come through the gates, you'll see the main reception building straight ahead. If you want a snack before you start walking, the picnic area is just to the right of the reception. We actually used to have it up by the lake, but we moved it here so it's much more convenient for families. Next, for those interested in wildlife, our bird hide is an absolute must-visit. From the reception, take the path heading to your left. It curves around some trees and ends right at the bird hide, overlooking the marsh. For group activities, we have a dedicated outdoor classroom. To find it, walk past reception on the main path, and take the first path on your right. It's the circular area at the end of that short path. Regarding our litter policy, we ask you to be very careful. We have a main recycling point on site. It's located just behind the reception building, situated between reception and the large lake. You might see some small bins near the entrance gates, but please note those are only for dog waste. Finally, if you're joining a guided talk today, you need to know the meeting point. It's not at the reception as you might expect. Instead, walk straight up the main path, past the lake, and you'll find it at the very top of the map, right before the woodland gates."
+   },
+   {
+    "speaker": "Centre Manager",
+    "text": "Now, let me give you some details about today's activities and a few important rules to protect the wildlife. Our first activity is the Guided Forest Walk at 10:00 AM. The woodland paths get quite muddy at this time of year, so you must wear suitable footwear. We used to offer rubber boots for hire at the shop, but we don't do that anymore, so I hope you brought your own sturdy shoes. Next up is Pond Dipping. This is always incredibly popular with younger visitors. It takes place at... let me just check the schedule... sorry, it's at 11.30. I originally thought it was at noon, but the instructor had to change the time. For pond dipping, we provide all the nets and trays. The main rule here is about animal welfare. You can look closely at the insects and small fish you catch, but please do not remove any frogs from the water. They are a protected species here and very sensitive to being handled. If you're interested in Wildlife Photography, head down to the South Hide at any time. To ensure everyone gets a chance to see the rarer birds, we strictly require that you keep noise to a minimum while in the hide. You don't need professional cameras, just a very quiet approach. Finally, for those having a Group Picnic in the Main Field later, we have a strict litter policy. We don't have general waste bins on the reserve to prevent foxes from scavenging. Therefore, you must take all trash home with you. You can recycle glass bottles at the main point, but all other waste goes back in your cars."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "Come in, Emma, Liam. Let's look at your proposal for the grassland insect diversity project."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Dr. Aris. We've decided to focus on the Highland Grasslands site. Originally, we thought about the campus meadow because it's so close."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but we realised it's too small for a proper comparative study. We chose Highland instead because of the recent management changes there. They've introduced rotational grazing, which should impact insect populations."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good rationale. How are you finding the background reading?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, um, it's been tricky. I expected a lack of sources, but there's actually loads of data."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "The issue is that most of the papers present conflicting data on beetle populations, so it's hard to establish a baseline."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a common issue in ecology. You'll have to rely heavily on your own primary data. Speaking of which, we were planning to use pitfall traps for sampling."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, we figured they are the most straightforward method."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Pitfall traps are standard, but have you considered the limitations? They're quite cheap, yes, but they tend to be biased towards highly active ground insects. You might miss more sedentary species."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. We should probably use sweep nets as well to get a better representative sample of the whole community."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good idea. Now, for dividing up the site, I thought we could map it out by soil type."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, the soil is pretty uniform across the whole area. It would be better to separate the zones by vegetation height. That has a much bigger effect on microclimates for insects."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Ah, true. Let's go with vegetation height then. It'll be easier to measure in the field anyway."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. And what about equipment? Have you sorted everything with the lab technician?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mostly. We've already got the sweep nets, and Liam is using his own GPS tracker."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we still need to request a moisture meter from the department. I'll submit the form for that today."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Just be sure to calibrate it before you head out."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Will do."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Moving on to your timeline. When are you running the pilot study?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We initially scheduled it for the morning, but the temperature might be too low for peak insect activity."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yeah, so we changed our minds. We'll head out in the late afternoon instead. It should be warmer then, which means more insects will be active."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Makes sense. And how are you splitting the workload for identification?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I've got experience with beetles, so I'll handle those. Liam, you were going to do the spiders, right?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, I looked into it, and spider taxonomy is incredibly complex. I think I'd be better off identifying the grasshoppers. They're much more manageable for the timeframe we have."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That works for me. Oh, before I forget, we can't just walk onto the Highland site and start collecting."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, I checked the council website. We don't need a special map, but we do have to apply for a permit since it's a protected area."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I'll get that sorted this evening. It shouldn't take too long to fill out."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Make sure you do that immediately, as it can take a week to process. Now, regarding your data analysis, what's your primary focus?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We wanted to look at species size, but the sample sizes might not be large enough to show significant differences."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So we've decided to focus on abundance instead. Comparing how many individuals of each species are in the different zones will give us clearer results."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "A solid approach. Finally, remember that your assessment isn't just the written report."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, we have to do a presentation for the class. We're planning to include a poster with our graphs."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "A poster is nice, but it's not strictly required. What you absolutely must include in the presentation is a risk assessment. You need to show you've considered the hazards of fieldwork."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, mm, I hadn't realised that. We'll draft that up this week."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good. Are you using any specific software for the statistics?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Just the standard university package. It should be sufficient."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Dr. Aris. This has been really helpful."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine a topic that is gaining significant traction in both environmental science and agricultural studies: the critical role of insects in our ecosystems and their emerging potential in global food production. When we think of insects, many people immediately picture pests that destroy crops or spread disease. However, this is a massive misconception. Let's first look at their ecological contributions. Insects are the unsung heroes of nutrient cycling. When leaves fall or animals die, various insect species immediately get to work. They speed up the decomposition of dead material. Now, you might think this primarily aids water retention, but its most crucial function is that it dramatically enhances soil quality. Without this constant recycling, our ecosystems would simply collapse under their own waste. Moving on to agriculture, insects provide an invaluable service by managing populations of harmful species. For decades, the agricultural sector has relied heavily on artificial chemicals. However, introducing specific predatory insects, such as ladybirds and parasitic wasps, serves as a highly effective, natural form of pest control. This reduces our reliance on toxic sprays. Furthermore, we must acknowledge their role in plant reproduction. While the media heavily focuses on honeybees and commercial crop yields, we often forget the broader picture. A vast array of beetles, moths, and flies deliver vital pollination for a huge variety of wild plants. Without them, entire native plant communities would fail to reproduce, affecting the animals that rely on them. Now, let's transition to the second part of our lecture: the direct use of insects in agriculture and diets, a practice known as entomophagy. As the global human population swells towards ten billion, traditional meat production is becoming unsustainable. Insects offer a remarkable alternative. If you analyze their nutritional profile, you'll find they contain some fats and minerals, but what is truly exceptional is that they supply abundant protein. In fact, a hundred grams of crickets contains comparable levels to beef, but with a much better conversion rate from feed to edible weight. The environmental footprint of rearing insects is also remarkably small. We know that cattle farming requires vast expanses of pasture, but perhaps the most critical resource saving is moisture. Rearing edible insects requires significantly less water than traditional livestock. To give you an idea, producing one kilogram of beef can take over fifteen thousand litres, whereas the same amount of insect biomass takes just a few litres. Of course, getting people to eat bugs is a challenge, which brings me to another major application. Rather than serving them on dinner plates, agricultural innovators are increasingly processing black soldier fly larvae into commercial animal feed. This is proving incredibly popular for farmed fish and poultry, replacing environmentally damaging fishmeal and soy. Despite these clear advantages, there are several hurdles we must overcome, which brings us to our final section: current challenges and future steps. If we look at Western countries, the main barrier to direct human consumption isn't the retail price or a lack of supply. Rather, it is a deeply rooted cultural bias. Consumers in Europe and North America generally view insects with disgust, associating them with dirt rather than nutrition. To overcome this psychological barrier, food scientists are changing how these products are presented. You won't see whole roasted bugs on many supermarket shelves. Instead, manufacturers are milling them down into invisible forms, primarily selling them as a versatile flour. This can be baked into breads, pasta, and protein bars, completely bypassing the 'yuck' factor. Another significant roadblock is the legal landscape. Because commercial insect farming is such a new sector, producers are struggling with a distinct lack of clear legislation. Government agencies haven't yet established comprehensive guidelines regarding food safety, hygiene, and ethical rearing practices. Until these frameworks are in place, large-scale investment will remain hesitant. Finally, there is a profound irony in our sudden interest in utilizing insects: their numbers are plummeting globally. We urgently need to address this decline. While many assume that the widespread use of pesticides or shifting weather patterns due to climate change are the main culprits, comprehensive studies show that the primary driver pushing numbers down globally is severe habitat loss. As we pave over meadows for urban expansion and clear forests for monoculture farming, we are wiping out the very environments these vital creatures need to survive. So, to summarize, if we are to harness the potential of insects, we must first ensure their survival."
+   }
+  ]
+ }
+}

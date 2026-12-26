@@ -1,0 +1,357 @@
+{
+ "mock": "38",
+ "units": {
+  "655ee8e5-3982-5f46-ad66-b1bc964cd5ab": {
+   "1": {
+    "why": "He gives the surname and spells it at once, finishing with two Ts.",
+    "where": "It's Fawcett. That's spelled F-A-W-C-E-T-T"
+   },
+   "2": {
+    "why": "He names the road after house number 14, and the receptionist checks the spelling D-U-N-S-T-A-N.",
+    "where": "I'm currently living at 14 Dunstan Road"
+   },
+   "3": {
+    "why": "He first says 8XT, then remembers he moved last week and corrects the digit.",
+    "where": "It's PL4 9XT"
+   },
+   "4": {
+    "why": "Floating and fear of water are not problems for him; this is the one thing he struggles with.",
+    "where": "I really struggle with my breathing"
+   },
+   "5": {
+    "why": "David is praised but fully booked, so the receptionist recommends another instructor, and Mark agrees.",
+    "where": "So I'd recommend Elena"
+   },
+   "6": {
+    "why": "Longer lessons of 45 minutes and an hour are offered, but he picks the shortest one for now.",
+    "where": "Let's stick to the 30 minutes to start with"
+   },
+   "7": {
+    "why": "The instructor works two evenings; late work rules out Tuesday, leaving the other one.",
+    "where": "so put me down for Thursday"
+   },
+   "8": {
+    "why": "Twenty-two pounds applies only to a block of five; he is paying for one lesson first.",
+    "where": "so I'll pay the £25 for now"
+   },
+   "9": {
+    "why": "Floats are provided, but this item is no longer hired out, so he has to pack it.",
+    "where": "you will need to bring your own towel"
+   },
+   "10": {
+    "why": "To follow his improvement, the centre carries out a formal check at this regular gap.",
+    "where": "we do a formal progress check every four weeks"
+   }
+  },
+  "87376d7c-e7e8-5196-a1bd-0bb5457a4c6b": {
+   "11": {
+    "why": "The old boards were heavy plastic; the new ones are much lighter because of what they are made from.",
+    "where": "constructed entirely from foam"
+   },
+   "12": {
+    "why": "The observation tower gets too hot, so the medical kit has moved to the air-controlled building.",
+    "where": "you must now store the medical kit in the cabin"
+   },
+   "13": {
+    "why": "Short blasts call a colleague; the single long one tells everyone to get out of this.",
+    "where": "signals everyone to evacuate the water immediately"
+   },
+   "14": {
+    "why": "Yellow warns of strong currents, while poor water such as algae means closing the beach with another colour.",
+    "where": "you need to raise the red flag"
+   },
+   "15": {
+    "why": "The speaker first says nets, then corrects it: the boat crew checks nets, and lifeguards report these.",
+    "where": "I mean damaged signs"
+   }
+  },
+  "5e471572-154f-5e22-8226-862c812ad80c": {
+   "16": {
+    "why": "A witness statement is optional and the one-hour rule has gone. The pen colour matters for scanning.",
+    "where": "you complete the form using a black pen"
+   }
+  },
+  "468993a5-a636-50d0-b31e-63b2702d431a": {
+   "17": {
+    "why": "The swim is an old requirement and the running test was rejected. The new one happens every Tuesday.",
+    "where": "the new requirement for this season is a weekly rescue simulation"
+   }
+  },
+  "d0f7f514-b22c-5196-b7ed-0b8147348ebf": {
+   "18": {
+    "why": "Small cuts are handled on the spot; the main office is only for serious emergencies.",
+    "where": "Treat it right there using your personal pack"
+   }
+  },
+  "47a47fc1-1aae-5dbf-a5ea-417ad1e69575": {
+   "19": {
+    "why": "Maintenance has already swept the sand, and loungers can wait, because without communication nothing works.",
+    "where": "Your absolute priority is to check the radio batteries"
+   }
+  },
+  "9e4eccf2-5fc7-59d8-832f-73226e6994be": {
+   "20": {
+    "why": "No alarm unless it is a confirmed shark, and no photos since phones are banned; tell this person quietly.",
+    "where": "quietly inform the patrol captain"
+   }
+  },
+  "09c6e977-5283-5a6b-abcb-be65bf8f8c7d": {
+   "21": {
+    "why": "Children's swimming has plenty of research, while their search for adult water confidence found almost nothing.",
+    "where": "there was hardly anything published"
+   }
+  },
+  "186575ed-af3e-5195-bd5b-a069f3a26202": {
+   "22": {
+    "why": "The sports centre cannot share email lists and club members are already confident, so they choose an online advert.",
+    "where": "run a targeted ad on social media"
+   }
+  },
+  "8134bee3-7e7e-5bda-843b-382816eb1a4c": {
+   "23": {
+    "why": "High numbers avoiding water did not shock one of them; the deep, lasting emotional effect of bad experiences did.",
+    "where": "how deeply past trauma affects them psychologically"
+   }
+  },
+  "fe26b081-48cc-5bff-863a-dfda2af5f18c": {
+   "24": {
+    "why": "Length and language are both fine; the trouble is moving into private, sensitive matters too soon.",
+    "where": "you're diving into very sensitive territory too quickly"
+   }
+  },
+  "a26ee414-959b-5fe6-b9d5-236d78891530": {
+   "25": {
+    "why": "A campus room is standard and the poolside is noisy, but the tutor thinks anxious people would feel easier at home.",
+    "where": "holding them online via video call from their own homes"
+   }
+  },
+  "33f1817f-4c10-531a-ade8-84a7e9e4f745": {
+   "26": {
+    "why": "The topic stays, so it is not removed; the blunt phrasing should sound gentler.",
+    "where": "you need to change the wording"
+   },
+   "27": {
+    "why": "A very similar question about technical skills comes later, so the two should become one.",
+    "where": "Exactly, merge them together"
+   },
+   "28": {
+    "why": "Reasons such as fitness or holidays are too vague, so people should describe a real situation.",
+    "where": "ask for an example of a specific situation"
+   },
+   "29": {
+    "why": "It may upset nervous people, so nobody should be forced to reply.",
+    "where": "making it optional for them to answer"
+   },
+   "30": {
+    "why": "The question is good but interrupts the flow at the start; finishing with it feels positive.",
+    "where": "I'd suggest you move it to the end"
+   }
+  },
+  "40f9f760-d331-57b6-90df-3c2e4fa59254": {
+   "31": {
+    "why": "Many people think of the stomach muscles, but breathing in depends on muscles around the ribs.",
+    "where": "the intercostal muscles—that is, the muscles surrounding the rib cage"
+   },
+   "32": {
+    "why": "In the tiny air sacs, oxygen crosses thin walls and goes straight here.",
+    "where": "to pass directly into the bloodstream"
+   },
+   "33": {
+    "why": "Lactic acid is often mentioned, but the waste gas that mainly makes the lungs work harder is this.",
+    "where": "get rid of the carbon dioxide that builds up"
+   },
+   "34": {
+    "why": "A warm-up seems the likely cause, but studies show the rise comes from expecting the effort.",
+    "where": "driven purely by anticipation of the physical effort"
+   },
+   "35": {
+    "why": "Tiny detectors in the neck arteries and aorta watch the blood and alert the brain.",
+    "where": "it relies on tiny sensors located in the major arteries"
+   },
+   "36": {
+    "why": "After a very breathless start, breathing suddenly becomes easier; athletes have a name for this change.",
+    "where": "refer to this transition as a second wind"
+   },
+   "37": {
+    "why": "Stronger breathing muscles tire later, so a runner or cyclist can keep going for longer.",
+    "where": "push back the point of fatigue during prolonged activity"
+   },
+   "38": {
+    "why": "Elite athletes do not breathe faster; they take a larger share of oxygen from each breath.",
+    "where": "a remarkable capability for oxygen extraction"
+   },
+   "39": {
+    "why": "The heart grows with training, but the amount of air the lungs hold depends on genes, age and height.",
+    "where": "your actual lung volume remains exactly the same"
+   },
+   "40": {
+    "why": "The new research looks past performance to how breathing rhythms could help the body after hard sessions.",
+    "where": "might speed up recovery after intense training sessions"
+   }
+  },
+  "402f8438-8bac-5017-827b-138b76a4776d": {
+   "1": {
+    "why": "Sight and hearing pass through the thalamus first; smell signals go a different, direct way.",
+    "where": "must first be relayed through a different brain region called the thalamus"
+   },
+   "2": {
+    "why": "The passage traces the term to Marcel Proust's novel, so it did not begin with memory scientists.",
+    "where": "This term originates from French novelist Marcel Proust's masterpiece"
+   },
+   "3": {
+    "why": "The first link is called very durable, and later neutral experiences often fail to replace it.",
+    "where": "remarkably durable and often resistant to being overwritten"
+   },
+   "4": {
+    "why": "The Westin scent and Dr. Herz's research are both mentioned, but nothing connects the two.",
+    "where": "is known for its signature White Tea scent"
+   },
+   "5": {
+    "why": "Genetics is listed with history and culture as shaping whether a smell seems pleasant.",
+    "where": "even our genetics influence whether we perceive a smell as pleasant"
+   }
+  },
+  "44354957-d1f3-5215-9628-092946d2ecef": {
+   "6": {
+    "why": "The olfactory bulb connects straight to this system, which contains the amygdala and hippocampus.",
+    "where": "direct connections to the limbic system"
+   },
+   "7": {
+    "why": "A cue brings the past back without any effort to remember, and the passage names this.",
+    "where": "This phenomenon of involuntary memory"
+   },
+   "8": {
+    "why": "How we felt when we first met a smell shapes what it means to us later.",
+    "where": "The emotional context of the initial encounter"
+   },
+   "9": {
+    "why": "Shops and hotels choose signature fragrances to shape the customer's visit, and the passage gives this a name.",
+    "where": "\"scent marketing\" has become a sophisticated tool"
+   }
+  },
+  "8b96f3c4-57b2-59de-a412-943a96ae1493": {
+   "10": {
+    "why": "Information from sight and hearing stops at this relay region first; smells skip it.",
+    "where": "a different brain region called the thalamus"
+   },
+   "11": {
+    "why": "Scent memories are compared with other kinds and said to carry more feeling as well as detail.",
+    "where": "often more emotional and detailed"
+   },
+   "12": {
+    "why": "The passage defines this practice as using plant oils to support mind and body.",
+    "where": "Aromatherapy uses essential oils from plants"
+   },
+   "13": {
+    "why": "Three influences are listed; besides history and culture, the third is inherited.",
+    "where": "even our genetics influence whether we perceive a smell"
+   }
+  },
+  "e1ee0996-9aca-5eab-a8de-410077f04450": {
+   "14": {
+    "why": "This paragraph moves from printed batch codes to QR codes and blockchain records.",
+    "where": "Historically, this meant batch codes printed on packaging"
+   },
+   "15": {
+    "why": "Messages to regulators must be detailed and legal, while the public needs clear, calm ones.",
+    "where": "a two-pronged approach, targeting distinct audiences"
+   },
+   "16": {
+    "why": "Mock recalls, from talking through a scenario to a full drill, test the plan beforehand.",
+    "where": "These exercises, commonly known as mock recalls"
+   },
+   "17": {
+    "why": "The safeguard is insurance, and some analysts fear it could make companies less careful.",
+    "where": "a potential 'moral hazard'"
+   }
+  },
+  "bffe8dc0-b71a-5a5d-b4b8-ffd1ecb30d89": {
+   "18": {
+    "why": "The new systems can cut the search for what is affected from weeks to hours. Errors are not fully removed.",
+    "where": "from weeks to mere hours"
+   }
+  },
+  "aef5a478-5c66-5b7a-84a8-50aee58be6bf": {
+   "19": {
+    "why": "Regulators get precise legal detail; the public gets quick, clear and reassuring information.",
+    "where": "targeting distinct audiences with different needs"
+   }
+  },
+  "220736d6-ac2a-5d8c-84be-cb8f95313672": {
+   "20": {
+    "why": "Removing goods is only one form of drill; the point is to expose weak points while failure is still safe.",
+    "where": "allowing for refinement of the plan before a real crisis"
+   }
+  },
+  "3c7c9030-1061-51ac-aa77-8088a148308d": {
+   "21": {
+    "why": "A very complete policy might leave a company less motivated to spend on preventing problems.",
+    "where": "reduce a company's incentive to invest"
+   }
+  },
+  "6fc57d99-75cb-5aed-88e4-d6bbcaf1d58d": {
+   "22": {
+    "why": "Best practice is to choose a group with clear roles before any crisis happens.",
+    "where": "the establishment of a pre-assigned recall team"
+   },
+   "23": {
+    "why": "Messages to these official organisations are described as detailed and legally precise.",
+    "where": "Communications with regulatory bodies"
+   },
+   "24": {
+    "why": "Practice recalls let companies test the whole process safely.",
+    "where": "These exercises, commonly known as mock recalls"
+   },
+   "25": {
+    "why": "After a recall, companies investigate to find what actually started the problem.",
+    "where": "conduct a thorough root cause analysis"
+   },
+   "26": {
+    "why": "The analysis asks what went wrong in making the food or in getting and moving supplies.",
+    "where": "went wrong in the production or supply chain"
+   }
+  },
+  "3887ca34-f5dd-5d53-bffb-7106adfac522": {
+   "33": {
+    "why": "The writer calls independent judgement a critical condition, because copying others lets errors grow.",
+    "where": "depends on a critical precondition: the independence of individual judgments"
+   },
+   "34": {
+    "why": "For specialised subjects, the writer says combining uninformed guesses gives no real understanding.",
+    "where": "An aggregation of uninformed opinions is merely an aggregation of noise"
+   },
+   "35": {
+    "why": "Delphi is offered as one example of combining views, with nothing about how many organisations use it.",
+    "where": "such as the Delphi method, represent one such attempt"
+   },
+   "36": {
+    "why": "The writer calls setting experts against crowds a dead end and prefers well-designed systems.",
+    "where": "is an intellectual dead end"
+   }
+  },
+  "79fcc42c-c2ad-52e1-a7e0-3be2a0b234bc": {
+   "37": {
+    "why": "Neither side wins alone: the writer wants aggregation and expert knowledge used together.",
+    "where": "not in a binary choice between experts and crowds"
+   }
+  },
+  "4ff4bfdf-2601-5807-a826-a320b78c5bb8": {
+   "38": {
+    "why": "Once people see others' estimates, they may follow the crowd towards an answer that is merely popular.",
+    "where": "converges on an answer that is not necessarily correct"
+   }
+  },
+  "69f99b5a-15ef-5253-8eb7-9b0776ad316c": {
+   "39": {
+    "why": "Being an expert is not enough; what sets them apart is humility, thinking in probabilities and revising views.",
+    "where": "they were also characterised by a particular cognitive style"
+   }
+  },
+  "aed28e03-7605-5da9-8778-bb63480eccf6": {
+   "40": {
+    "why": "No single predictor should be chosen; systems should judge which forecasting tool suits each problem.",
+    "where": "evaluating which forecasting tool is appropriate for which problem"
+   }
+  }
+ }
+}

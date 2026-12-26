@@ -1,0 +1,44 @@
+{
+ "mock": "38",
+ "options": {
+  "96a2f07e-d263-5bf1-8e80-b7ea9356ebdd": [
+   "What happens when group members copy one another",
+   "How financial markets profit from accurate forecasts",
+   "Specialist errors and the qualities of better forecasters",
+   "How individual mistakes can balance each other out",
+   "A popular contrast that hides a complex reality",
+   "Questions that only the well informed can answer",
+   "A method that combines two sources of strength",
+   "Training the public to make better predictions"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "96a2f07e-d263-5bf1-8e80-b7ea9356ebdd": {
+   "27": {
+    "why": "People like to compare wise crowds with biased experts, but the writer says the truth is less simple than this.",
+    "where": "this celebration of collective intelligence frequently rests on a simplified dichotomy"
+   },
+   "28": {
+    "why": "When many guesses are put together, the wrong ones in both directions cancel out. Prediction markets are only an example of this idea, so the heading about markets is wrong.",
+    "where": "the random errors in individual guesses will tend to cancel each other out"
+   },
+   "29": {
+    "why": "If people know what others think, they change their own answers. The group then agrees on a popular answer that may be wrong.",
+    "where": "When individuals in a group are aware of others’ estimates, they tend to adjust their own"
+   },
+   "30": {
+    "why": "For difficult subjects such as biotechnology, guesses from people without knowledge are useless. Experts are needed. The writer does not suggest teaching the public to predict.",
+    "where": "An aggregation of uninformed opinions is merely an aggregation of noise, not a pathway to insight."
+   },
+   "31": {
+    "why": "The paragraph first admits that experts make mistakes. It then describes a small group who predict better because they are modest and ready to change their minds.",
+    "where": "a small subset of individuals consistently outperformed others"
+   },
+   "32": {
+    "why": "The writer wants to use both the power of groups and the knowledge of experts. The Delphi method is given as a way to do this.",
+    "where": "thereby combining the benefits of expertise with the wisdom of a controlled group"
+   }
+  }
+ }
+}

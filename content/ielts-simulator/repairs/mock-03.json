@@ -1,0 +1,192 @@
+{
+ "mock": "03",
+ "repairs": [
+  {
+   "unit": "e3ce7f48-ef97-5bf4-a725-0bee9753bead",
+   "q": "31",
+   "op": "add_answers",
+   "values": [
+    "chemical messengers"
+   ],
+   "reason": "The talk calls hormones chemical messengers."
+  },
+  {
+   "unit": "e3ce7f48-ef97-5bf4-a725-0bee9753bead",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "LED fixtures"
+   ],
+   "reason": "Same items in the talk."
+  },
+  {
+   "unit": "passage-1",
+   "q": "2",
+   "op": "replace_text",
+   "old": "This stellar compass is an innate ability, allowing young birds to find their way.",
+   "new": "Young birds work out this stellar compass for themselves, by watching the night sky turn before their first migration.",
+   "reason": "The compass is learned from sky rotation; calling it innate was false."
+  },
+  {
+   "unit": "passage-1",
+   "q": "8",
+   "op": "replace_text",
+   "old": "The first suggests that tiny, iron-based particles,",
+   "new": "The first, which later research has questioned, suggests that tiny, iron-based particles,",
+   "reason": "The beak hypothesis is disputed."
+  },
+  {
+   "unit": "b3ebb5be-cce4-5517-995d-769c8f41d88e",
+   "q": "3",
+   "op": "replace_text",
+   "old": "The 'radical-pair mechanism' is less effective in cloudy weather.",
+   "new": "The 'radical-pair mechanism' works less well in older birds.",
+   "reason": "\"in any weather\" made FALSE defensible; the new statement is clearly NOT GIVEN."
+  },
+  {
+   "unit": "b3ebb5be-cce4-5517-995d-769c8f41d88e",
+   "q": "5",
+   "op": "replace_text",
+   "old": "The Bar-tailed Godwit's migration is the longest recorded in terms of time taken.",
+   "new": "The Bar-tailed Godwit stops to rest during its flight from Alaska to New Zealand.",
+   "reason": "Old statement could be NOT GIVEN; new one is clearly FALSE."
+  },
+  {
+   "unit": "b8bc9f69-6e3f-56bf-9be3-1ed0c1ef8ccd",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "star patterns",
+    "constellations"
+   ],
+   "reason": "Words from the passage."
+  },
+  {
+   "unit": "b8bc9f69-6e3f-56bf-9be3-1ed0c1ef8ccd",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "beak"
+   ],
+   "reason": "Same place."
+  },
+  {
+   "unit": "b8bc9f69-6e3f-56bf-9be3-1ed0c1ef8ccd",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "landmarks"
+   ],
+   "reason": "Completes the sentence alone."
+  },
+  {
+   "unit": "70d42b00-71a4-50ae-8314-ba5b0670f3b8",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "beak",
+    "the upper beak",
+    "the beak"
+   ],
+   "reason": "Same place."
+  },
+  {
+   "unit": "70d42b00-71a4-50ae-8314-ba5b0670f3b8",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "smell"
+   ],
+   "reason": "The sense asked for."
+  },
+  {
+   "unit": "70d42b00-71a4-50ae-8314-ba5b0670f3b8",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "non-stop",
+    "nonstop flight",
+    "a non-stop flight"
+   ],
+   "reason": "Same description."
+  },
+  {
+   "unit": "70d42b00-71a4-50ae-8314-ba5b0670f3b8",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "genetically"
+   ],
+   "reason": "Answers \"how is it stored\"."
+  },
+  {
+   "unit": "e0e66f41-0112-5715-b532-5793d1c8a820",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "skepticism"
+   ],
+   "reason": "American spelling."
+  },
+  {
+   "unit": "e0e66f41-0112-5715-b532-5793d1c8a820",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "training"
+   ],
+   "reason": "\"thorough training for employees\" is the natural completion."
+  },
+  {
+   "unit": "b8bc9f69-6e3f-56bf-9be3-1ed0c1ef8ccd",
+   "q": "6",
+   "op": "replace_text",
+   "old": "Write your answers in boxes 6-9 on your answer sheet.",
+   "new": "Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "reason": "The group gave no word limit."
+  },
+  {
+   "unit": "70d42b00-71a4-50ae-8314-ba5b0670f3b8",
+   "q": "10",
+   "op": "replace_text",
+   "old": "In which part of a bird's body might tiny metallic particles help with navigation?",
+   "new": "In what kind of building did Emlen control the night sky that his birds could see?",
+   "reason": "Q8 asked for the same answer."
+  },
+  {
+   "unit": "70d42b00-71a4-50ae-8314-ba5b0670f3b8",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "planetarium",
+    "a planetarium"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "70d42b00-71a4-50ae-8314-ba5b0670f3b8",
+   "q": "11",
+   "op": "replace_text",
+   "old": "Apart from sight, which sense helps birds to recognise their destination area?",
+   "new": "Besides coastlines, which natural features guide birds in the last stage of their journey?",
+   "reason": "Statement 4 gave the old answer away."
+  },
+  {
+   "unit": "70d42b00-71a4-50ae-8314-ba5b0670f3b8",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "rivers"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "passage-1",
+   "q": "12",
+   "op": "replace_text",
+   "old": "This bird performs the longest non-stop flight recorded, travelling",
+   "new": "This bird performs one of the longest non-stop flights recorded, travelling",
+   "reason": "A longer flight, from Alaska to Tasmania, was recorded in 2022."
+  }
+ ]
+}

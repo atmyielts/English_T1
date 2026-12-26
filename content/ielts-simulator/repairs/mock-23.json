@@ -1,0 +1,133 @@
+{
+ "mock": "23",
+ "repairs": [
+  {
+   "unit": "617d99af-1ab4-50e1-992c-2b659768c989",
+   "q": "3",
+   "op": "add_answers",
+   "values": [
+    "complete beginner"
+   ],
+   "reason": "The recording's exact words, within two words."
+  },
+  {
+   "unit": "916cb747-2b10-5c35-9f18-a42a03b85460",
+   "q": "31",
+   "op": "add_answers",
+   "values": [
+    "hormones",
+    "physiological changes"
+   ],
+   "reason": "The recording says these dictated behaviour."
+  },
+  {
+   "unit": "916cb747-2b10-5c35-9f18-a42a03b85460",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "daily diaries"
+   ],
+   "reason": "The recording's exact words, within two words."
+  },
+  {
+   "unit": "916cb747-2b10-5c35-9f18-a42a03b85460",
+   "q": "36",
+   "op": "add_answers",
+   "values": [
+    "neurological activity"
+   ],
+   "reason": "Said in the recording as what the scans show."
+  },
+  {
+   "unit": "e1729d0d-d395-5834-a358-80f11accf81a",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "mortality rate",
+    "mortality"
+   ],
+   "reason": "Complete the sentence correctly."
+  },
+  {
+   "unit": "3715813b-dbad-588c-8d63-18aa9d148952",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "bladder",
+    "large urinary bladder"
+   ],
+   "reason": "Names the same organ."
+  },
+  {
+   "unit": "3715813b-dbad-588c-8d63-18aa9d148952",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "aestivation"
+   ],
+   "reason": "British spelling."
+  },
+  {
+   "unit": "3715813b-dbad-588c-8d63-18aa9d148952",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "80",
+    "eighty",
+    "eighty years"
+   ],
+   "reason": "The question already asks for years."
+  },
+  {
+   "unit": "dcc5e5b9-dae4-5556-b970-997392e43081",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "baseline",
+    "behavioral baseline"
+   ],
+   "reason": "Short form and American spelling."
+  },
+  {
+   "unit": "dcc5e5b9-dae4-5556-b970-997392e43081",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "datasets"
+   ],
+   "reason": "The natural answer; 'historical' repeats 'past'."
+  },
+  {
+   "unit": "617d99af-1ab4-50e1-992c-2b659768c989",
+   "q": "8",
+   "op": "replace_text",
+   "old": "Price per lesson: £{{8}}",
+   "new": "Price per lesson when booking ten: £{{8}}",
+   "reason": "Two prices are given in the recording."
+  },
+  {
+   "unit": "dcc5e5b9-dae4-5556-b970-997392e43081",
+   "q": "22",
+   "op": "replace_text",
+   "old": "22. A significant drawback of this method was the high number of (22) {{22}} it produced",
+   "new": "22. A significant drawback of rule-based systems was the high number of (22) {{22}} they produced",
+   "reason": "\"This method\" referred to nothing."
+  },
+  {
+   "unit": "dcc5e5b9-dae4-5556-b970-997392e43081",
+   "q": "24",
+   "op": "replace_text",
+   "old": "24. These are trained using large",
+   "new": "24. Machine learning models are trained using large",
+   "reason": "\"These\" referred to nothing."
+  },
+  {
+   "unit": "617d99af-1ab4-50e1-992c-2b659768c989",
+   "q": "6",
+   "op": "replace_text",
+   "old": "Practice expectation:",
+   "new": "Practice agreed:",
+   "reason": "The expectation is five days; the parent and the school settle on four."
+  }
+ ]
+}

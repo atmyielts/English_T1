@@ -1,0 +1,381 @@
+{
+ "mock": "18",
+ "units": {
+  "5e55a110-96f7-5ca5-8db2-ad27e63b9bff": {
+   "1": {
+    "why": "Thomas spells the surname for the receptionist, H-A-W-O-R-T-H, and she repeats the same letters back to him.",
+    "where": "My surname is Haworth. That's spelled H-A-W-O-R-T-H."
+   },
+   "2": {
+    "why": "He gives the house number and road, then spells the road name so there is no mistake: F-A-R-N-H-A-M.",
+    "where": "I'm at 42 Farnham Road."
+   },
+   "3": {
+    "why": "He first says PL2 8HT, then corrects himself because he has only just moved. Only the second postcode is right.",
+    "where": "It's actually PL2 9HT."
+   },
+   "4": {
+    "why": "He wants the overgrown grass cut. New planting in the front borders was considered but has been left for later.",
+    "where": "the main thing is lawn care"
+   },
+   "5": {
+    "why": "The extra job is a tree at the back whose branches hang over the neighbour's fence; he names the kind of tree.",
+    "where": "It's an apple tree, and the branches are hanging right over"
+   },
+   "6": {
+    "why": "A weekly visit was his first idea, but his wife thought that too frequent, so he chooses a longer gap.",
+    "where": "let's go with every two weeks instead"
+   },
+   "7": {
+    "why": "The company brings its own tools, but to have green waste removed the customer must provide something to pack it in.",
+    "where": "you'll need to provide the bags for us to pack it into"
+   },
+   "8": {
+    "why": "Wednesday is convenient because he works from home, but he prefers the day that leaves the garden tidy for the weekend.",
+    "where": "Let's put me down for Friday."
+   },
+   "9": {
+    "why": "The 12th of May is suggested first, but he will be away that week, so they start a week later.",
+    "where": "Could we start the following week, on the 19th of May?"
+   },
+   "10": {
+    "why": "The price would be £45 if the company took the waste without his bags. Because he supplies them, it is lower.",
+    "where": "it comes down to £35 per visit"
+   }
+  },
+  "d0a44054-3dee-5e1b-b73f-0fa341940fdf": {
+   "11": {
+    "why": "The speaker announces that the programme used to be only for children and now includes adults. Some sessions still have fees.",
+    "where": "we’ve expanded the schedule to include adult activities as well"
+   }
+  },
+  "416c9b46-7d7a-5758-ac91-278f4d00922c": {
+   "12": {
+    "why": "Central Park is the usual place and the Riverside Theatre is closed for repairs, so this year the concert moves indoors elsewhere.",
+    "where": "this year the concert will take place in the Town Hall"
+   }
+  },
+  "f00ed701-7278-5833-aea6-5cfda0cc4601": {
+   "13": {
+    "why": "The website is for sports sessions, and library staff cannot take bookings. Craft places are arranged by phone.",
+    "where": "by calling the community centre directly"
+   }
+  },
+  "b085bf44-d882-5a0e-9d21-d61b9fba4a71": {
+   "14": {
+    "why": "Equipment is provided and ordinary trainers are fine. A drink must be brought because the fountains are not working.",
+    "where": "you absolutely must bring a water bottle"
+   }
+  },
+  "99ed3ec8-608c-50fc-a72c-3645cabe4850": {
+   "15": {
+    "why": "The river was the first meeting point, but the walk now starts where the flowers are in bloom.",
+    "where": "we’ve changed the location to the Botanical Gardens"
+   },
+   "16": {
+    "why": "The activity on the 15th of July uses acrylic paints, and the speaker introduces it as a class of this kind.",
+    "where": "we’re hosting a painting class at the Community Centre"
+   },
+   "17": {
+    "why": "The tennis is not at the main leisure centre; the courts are in this park.",
+    "where": "but rather at the courts in South Park"
+   },
+   "18": {
+    "why": "The history talk was first planned for the 19th, but it has been moved three days later.",
+    "where": "it will now take place on the 22nd of July"
+   },
+   "19": {
+    "why": "Some seats are provided at the outdoor cinema, but evenings are cold, so visitors are told to bring something warm.",
+    "where": "we highly recommend you bring a blanket to keep warm"
+   },
+   "20": {
+    "why": "The festival closes at 9 PM, and the last thing the speaker mentions is the display that ends the summer.",
+    "where": "it ends with fireworks"
+   }
+  },
+  "cc2b7d63-6ae0-5deb-90be-36976109c6af": {
+   "21": {
+    "why": "A lot of published material made infection rates tempting, but what they saw on placement, uneven hand washing, changed their minds.",
+    "where": "staff compliance with washing hands was really inconsistent"
+   }
+  },
+  "c048f262-8d3d-5383-833a-f1db1dfa5969": {
+   "22": {
+    "why": "Surgical scrubbing was rejected as too narrow. They will compare two ways of cleaning hands on general medical wards.",
+    "where": "we're comparing the use of alcohol-based hand rubs with traditional soap and water"
+   }
+  },
+  "fde6f802-5680-5109-a200-a7564ca56367": {
+   "23": {
+    "why": "They expected to find too little, but there was plenty. The difficulty was that the most cited papers were over ten years old.",
+    "where": "most of the highly cited papers were published over a decade ago"
+   }
+  },
+  "739af0c2-1fe7-5db3-b84b-7e8bd0508fea": {
+   "24": {
+    "why": "The lecturer says the length is fine and shortening is unnecessary; the introduction needs to say exactly which setting they study.",
+    "where": "a clear definition of the specific clinical setting"
+   }
+  },
+  "15463745-d848-52d3-a093-b3e10bff7c0e": {
+   "25": {
+    "why": "Watching nurses secretly would need complicated ethical approval, so they switch to asking patients what they think about staff hygiene.",
+    "where": "We're going to interview patients about their perceptions"
+   }
+  },
+  "a99d0c98-07b7-5947-b449-b88d0d537db9": {
+   "26": {
+    "why": "A list is suggested first, but they agree that a visual diagram shows the whole research process better.",
+    "where": "Let's go with the flowchart."
+   },
+   "27": {
+    "why": "A large table would be hard to read from far away, so they pick a chart that shows the main findings at once.",
+    "where": "I think a pie chart would make the main findings stand out"
+   },
+   "28": {
+    "why": "Bold text might look messy, so the discussion points go inside their own lightly shaded area.",
+    "where": "place the main discussion points in a separate box"
+   },
+   "29": {
+    "why": "They want three or four short takeaways, so bullet points are better than a long closing paragraph.",
+    "where": "a bulleted list would work perfectly here"
+   },
+   "30": {
+    "why": "A handout is not allowed because references must be on the poster, so they will make the text as small as permitted.",
+    "where": "Just keep them to a minimum font size"
+   }
+  },
+  "db59840d-348a-557a-81ee-f0a326418436": {
+   "31": {
+    "why": "By breaking down dead material, fungi return these substances to the soil, where new plants can use them.",
+    "where": "they release vital nutrients back into the soil"
+   },
+   "32": {
+    "why": "Besides water, the fungal threads help the plant take in substances it would otherwise struggle to reach.",
+    "where": "they are actually most critical for providing minerals"
+   },
+   "33": {
+    "why": "The fungi do not physically block pests, as once believed. They protect roots chemically against harmful substances in the soil.",
+    "where": "They effectively shield the underground structures against harmful poisons"
+   },
+   "34": {
+    "why": "Besides keeping food longer, yeast was valued for changing how food feels, making tough ingredients nicer to eat.",
+    "where": "In other words, it altered the texture"
+   },
+   "35": {
+    "why": "Special strains are added while dairy products age, giving sharp flavours; Roquefort and Camembert are the examples.",
+    "where": "This is done to create distinct, sharp tastes during the production of cheese."
+   },
+   "36": {
+    "why": "Mycoprotein from fungal biomass is used in place of beef and poultry, for people who do not eat meat.",
+    "where": "it's used to produce meat substitutes for vegetarians and vegans"
+   },
+   "37": {
+    "why": "Saving water is often mentioned, but the lecturer stresses that fungal protein needs far less ground than cattle or sheep.",
+    "where": "uses much less land compared to raising cattle or sheep"
+   },
+   "38": {
+    "why": "Grown in moulds, the fungal fibres can take any shape and replace artificial material used to protect goods.",
+    "where": "being used to substitute synthetic wrapping and boxes"
+   },
+   "39": {
+    "why": "Scientists are testing strains that can break apart complex chemicals left over from factories, cleaning polluted sites.",
+    "where": "safely break down waste from manufacturing sites"
+   },
+   "40": {
+    "why": "Pesticides have received money, but the most promising work aims at a product that feeds the soil and raises yields.",
+    "where": "The hope is to create highly effective fertiliser"
+   }
+  },
+  "9fd18f76-64b2-5b97-b751-e3461e617099": {
+   "1": {
+    "why": "The passage says latex does not feed the tree. Its job is to seal wounds and defend against insects and plant-eating animals.",
+    "where": "This latex serves not as a source of nutrition for the plant"
+   },
+   "2": {
+    "why": "The way the units are joined makes the long chain coil up and tangle, so it does not lie straight.",
+    "where": "forces the polymer chain to be coiled and tangled"
+   },
+   "3": {
+    "why": "Goodyear is credited with the discovery in 1839, but nothing says whether he worked alone or with other scientists.",
+    "where": "solved by Charles Goodyear in 1839 through his discovery of vulcanisation"
+   },
+   "4": {
+    "why": "A little sulfur gives flexible rubber, while much more produces ebonite, which is very hard. More sulfur means less flexibility.",
+    "where": "a much higher sulfur content can produce ebonite, a very hard"
+   },
+   "5": {
+    "why": "Synthetic rubbers exist, but natural rubber is still called essential for aircraft tyres because it resists tearing.",
+    "where": "natural rubber remains indispensable for the most demanding applications"
+   }
+  },
+  "635aadae-3550-5b20-897b-08fc22f3d973": {
+   "6": {
+    "why": "Each tiny particle is negatively charged, so the particles push each other away and remain spread through the liquid.",
+    "where": "each carrying a negative electrical charge"
+   },
+   "7": {
+    "why": "The twisted, tangled chains are what allow rubber to stretch and spring back.",
+    "where": "the ultimate source of rubber’s famous elasticity"
+   },
+   "8": {
+    "why": "To speed up the hardening, producers add a small amount of an acid, and this one is named as the most common.",
+    "where": "most commonly formic acid"
+   },
+   "9": {
+    "why": "Heated sulfur atoms join neighbouring chains to each other, turning them into one network.",
+    "where": "The sulfur atoms form robust bridges, or cross-links"
+   }
+  },
+  "304da40f-a197-57cb-b9ef-1449badb6d57": {
+   "10": {
+    "why": "Latex does not feed the tree; it closes wounds and protects against insects and animals.",
+    "where": "as a protective sealant and defence mechanism against insects"
+   },
+   "11": {
+    "why": "When the particles stick together, a soft white mass forms and separates from the liquid part, which has its own name.",
+    "where": "separates from the watery component, known as the serum"
+   },
+   "12": {
+    "why": "Raw rubber's problems, sticky when warm and brittle when cold, were solved by Goodyear's discovery in this year.",
+    "where": "solved by Charles Goodyear in 1839"
+   },
+   "13": {
+    "why": "The paragraph contrasts flexible rubber bands with this hard black material, made with much more sulfur and once used for bowling balls.",
+    "where": "can produce ebonite, a very hard, black rubber"
+   }
+  },
+  "6074f410-0e1f-508b-9c00-92f75effbb09": {
+   "14": {
+    "why": "Paragraph B lists a higher seat, a shallower depth, back support and armrests, all helping older people sit and stand.",
+    "where": "Optimal designs feature a higher seat, a shallower depth, and robust back support"
+   },
+   "15": {
+    "why": "Paragraph D describes the clash between welcoming seniors and public worry that many benches will attract loitering.",
+    "where": "delicate balance between creating welcoming spaces for seniors and addressing public anxiety"
+   },
+   "16": {
+    "why": "Paragraph E says money is the main thing stopping more shelters, since they cost much more than a single bench.",
+    "where": "The principal barrier to their wider implementation is financial."
+   },
+   "17": {
+    "why": "Paragraph F weighs wood, metal and recycled composites, giving the good and bad points of each for benches.",
+    "where": "Traditional wood offers high aesthetic appeal"
+   }
+  },
+  "f0c72712-bac9-5b02-83a8-721d4a4a6039": {
+   "18": {
+    "why": "The other features are all useful, but the writer calls armrests the most important because they help people push themselves up.",
+    "where": "Perhaps the most crucial elements, however, are armrests."
+   }
+  },
+  "f3549621-cbfb-519f-b3a5-28829db6e4a7": {
+   "19": {
+    "why": "The scheme targets the difference between how far older people will walk and how far services really are. Shade is only a detail.",
+    "where": "The initiative directly addresses what gerontologists term the \"walkability gap\""
+   }
+  },
+  "91ac1d97-eede-55af-81c9-e9b8b6d0abb1": {
+   "20": {
+    "why": "Managers must welcome older people while answering public fears that more benches bring anti-social behaviour. Loneliness is a reason, not the problem.",
+    "where": "addressing public anxiety that an abundance of benches might encourage loitering"
+   }
+  },
+  "7eec76c9-76e2-5c71-9a6d-38507c80c8ad": {
+   "21": {
+    "why": "Composites are praised as sustainable and needing little care. Their first price can be higher, so they are not cheaper to buy.",
+    "where": "require very little upkeep"
+   }
+  },
+  "28f430f5-4b2a-5143-8dc3-8ab965e1a7d4": {
+   "22": {
+    "why": "These parts of the bench give something to push against, so a person with weak muscles can stand up.",
+    "where": "the most crucial elements, however, are armrests"
+   },
+   "23": {
+    "why": "Shelters matter because older people suffer more in strong sun, heavy rain and wind.",
+    "where": "whose vulnerability to extreme weather is heightened"
+   },
+   "24": {
+    "why": "The writer says a shelter costs a council much more than a bench, and the summary needs that money word.",
+    "where": "a substantially greater investment for a city council than a standalone bench"
+   },
+   "25": {
+    "why": "Metal's weakness is that it passes heat easily, so it feels very hot in summer and freezing in winter.",
+    "where": "Its major drawback is its thermal conductivity"
+   },
+   "26": {
+    "why": "Designers are turning to these materials because they are sustainable and need little care, although they can cost more.",
+    "where": "designers are increasingly turning to recycled composites"
+   }
+  },
+  "73d20f2c-2220-5dad-85f5-99e2fa36a2d3": {
+   "33": {
+    "why": "The writer calls the lack of one agreed meaning the heart of the problem, since what cannot be defined cannot be measured.",
+    "where": "there is no single, agreed-upon definition of emotional intelligence"
+   },
+   "34": {
+    "why": "Skills such as active listening are described as clearly useful. The writer objects only to the name given to the training.",
+    "where": "Such skills are undeniably useful."
+   },
+   "35": {
+    "why": "Leaders and employees are both discussed, but emotional intelligence is never said to matter more at one level than another.",
+    "where": "high-EI individuals make better leaders"
+   },
+   "36": {
+    "why": "A stronger plan, the writer says, is to build a workplace where natural skills can grow instead of fixing individuals.",
+    "where": "shifting the focus from attempting to re-engineer an individual’s internal emotional landscape"
+   }
+  },
+  "b3540eb1-d0c6-5b11-8cc0-bcb0fb5abe28": {
+   "37": {
+    "why": "Because nobody agrees what EI is, it cannot be measured reliably or shown to improve. Cost and company interest are not discussed.",
+    "where": "If we cannot agree on what EI is, we can hardly measure it reliably"
+   }
+  },
+  "b953b33f-28cf-5b7a-98f3-01dc4b46b4c9": {
+   "38": {
+    "why": "The writer says the label promises a deep change inside a person that an ordinary workshop cannot deliver. The skills themselves are useful.",
+    "where": "It promises a profound, internal transformation"
+   }
+  },
+  "ba5f103c-cd38-54b4-b3e3-2742d3c210f8": {
+   "39": {
+    "why": "The preferred option is to design a safe environment where people can show empathy and self-control naturally, without hiding feelings.",
+    "where": "cultivating an external environment where their innate social and emotional skills can flourish"
+   }
+  },
+  "85ab20fa-0c2e-5590-a5a8-e02e5dafc553": {
+   "40": {
+    "why": "Putting the burden on staff is criticised; the last paragraph asks leaders to set the example and build fair systems.",
+    "where": "A truly sustainable strategy requires leaders to model emotionally intelligent behaviour themselves."
+   }
+  },
+  "0d2dcc77-1ef4-5f89-bb5a-e191b6f96ec2": {
+   "27": {
+    "why": "The paragraph says emotional intelligence training is popular because the idea feels right, then says a closer look finds serious problems. So a common belief is being questioned.",
+    "where": "suggesting the widespread enthusiasm for formal EI training may be premature, if not entirely misplaced"
+   },
+   "28": {
+    "why": "The paragraph lists what supporters promise companies: better leaders, stronger teams, staff who stay longer and higher profits.",
+    "where": "linking EI to tangible metrics such as higher employee engagement scores, improved staff retention, reduced workplace conflict, and ultimately, enhanced innovation and profitability"
+   },
+   "29": {
+    "why": "Nobody agrees on what emotional intelligence is, so it cannot be measured well. The two 'models' in the paragraph are definitions of the concept, not ways of training people, so the heading about training methodologies does not fit.",
+    "where": "there is no single, agreed-upon definition of emotional intelligence"
+   },
+   "30": {
+    "why": "The writer accepts that these workshops teach useful skills. The harm comes from the name, which makes people expect a deep personal change that never happens.",
+    "where": "The problem lies not with their utility, but with their classification."
+   },
+   "31": {
+    "why": "The paragraph answers its own opening question, 'what is the alternative?': build a workplace where social skills can grow, instead of trying to repair each person.",
+    "where": "The emphasis moves from individual remediation to organisational design."
+   },
+   "32": {
+    "why": "Training puts the burden on the employee. The writer wants leaders and company systems to carry it instead. This is close to the heading about changing the context, but that one fits the previous paragraph, where the alternative is first presented.",
+    "where": "It places the burden of emotional management squarely on the individual employee"
+   }
+  }
+ }
+}

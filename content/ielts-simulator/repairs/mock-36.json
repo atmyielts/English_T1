@@ -1,0 +1,178 @@
+{
+ "mock": "36",
+ "repairs": [
+  {
+   "unit": "6246911d-b6c6-54e9-b52a-31caadea9d90",
+   "q": "4",
+   "op": "add_answers",
+   "values": [
+    "April 9th"
+   ],
+   "reason": "Month-first form of the accepted date."
+  },
+  {
+   "unit": "edea801f-17e8-504c-a73b-d48c73b51690",
+   "q": "16",
+   "op": "add_answers",
+   "values": [
+    "donations"
+   ],
+   "reason": "The speaker says \"You'll be organizing the donations\"."
+  },
+  {
+   "unit": "730f0979-8a18-5fc5-a566-93681ea6e722",
+   "q": "38",
+   "op": "add_answers",
+   "values": [
+    "physical feel",
+    "feel"
+   ],
+   "reason": "The lecturer says \"The physical feel of a dish is incredibly important\"."
+  },
+  {
+   "unit": "de50cb80-42b2-5c95-bb16-56d5305ba181",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "brighter flavour",
+    "brighter flavor"
+   ],
+   "reason": "The passage lists \"cleaner, brighter flavour and higher acidity\"."
+  },
+  {
+   "unit": "fa262603-d4be-5c7a-b6fe-11aac9c59054",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "sour flavors",
+    "sour flavour",
+    "sour flavor"
+   ],
+   "reason": "American spelling and singular."
+  },
+  {
+   "unit": "passage-2",
+   "op": "replace_text",
+   "old": "hours ofoperation",
+   "new": "hours of operation",
+   "reason": "Typing error: missing space."
+  },
+  {
+   "unit": "61c3338d-3951-5897-87d5-479c3e6c011a",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "hours"
+   ],
+   "reason": "\"restricted to their specific hours\" is complete."
+  },
+  {
+   "unit": "61c3338d-3951-5897-87d5-479c3e6c011a",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "costs"
+   ],
+   "reason": "\"ongoing costs\" completes the sentence."
+  },
+  {
+   "unit": "17805d92-e5c1-5b2d-ba00-c7b04ec4db60",
+   "q": "39",
+   "op": "replace_text",
+   "old": "It creates logistical problems that reduce the benefits of being in the office.",
+   "new": "It causes remote employees to become much less productive than before.",
+   "reason": "The old option was also supported by the passage."
+  },
+  {
+   "unit": "6246911d-b6c6-54e9-b52a-31caadea9d90",
+   "q": "7",
+   "op": "replace_text",
+   "old": "The price includes all the necessary {{7}}",
+   "new": "The price covers all the food {{7}}",
+   "reason": "\"Equipment\" also fitted the old note."
+  },
+  {
+   "unit": "de50cb80-42b2-5c95-bb16-56d5305ba181",
+   "q": "9",
+   "op": "replace_text",
+   "old": "9. The polishing of coffee beans is done for (9){{blank_9}} and does not make the coffee taste better.",
+   "new": "9. The last of the silver skin is polished off some beans for (9){{blank_9}}.",
+   "reason": "The old sentence gave away the answer to statement 5."
+  },
+  {
+   "unit": "fa262603-d4be-5c7a-b6fe-11aac9c59054",
+   "q": "13",
+   "op": "replace_text",
+   "old": "13. For what reason might some coffee beans be polished? {{13}}",
+   "new": "13. What material were coffee sacks traditionally made of? {{13}}",
+   "reason": "The old question repeated question 9."
+  },
+  {
+   "unit": "fa262603-d4be-5c7a-b6fe-11aac9c59054",
+   "q": "13",
+   "op": "set_answers",
+   "values": [
+    "jute"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "61c3338d-3951-5897-87d5-479c3e6c011a",
+   "q": "25",
+   "op": "replace_text",
+   "old": "However, their usefulness is restricted to their specific **{{b25d}}**.",
+   "new": "However, they are useful only during the limited **{{b25d}}** when they are on duty.",
+   "reason": "No natural two-word answer fitted the old sentence."
+  },
+  {
+   "unit": "61c3338d-3951-5897-87d5-479c3e6c011a",
+   "q": "25",
+   "op": "set_answers",
+   "values": [
+    "hours",
+    "limited hours"
+   ],
+   "reason": "The word that fits the new sentence comes first."
+  },
+  {
+   "unit": "17805d92-e5c1-5b2d-ba00-c7b04ec4db60",
+   "q": "39",
+   "op": "replace_text",
+   "old": "What significant risk does the writer associate with a poorly managed hybrid model?",
+   "new": "According to the writer, what problem may employees face on office days in a badly planned hybrid system?",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "17805d92-e5c1-5b2d-ba00-c7b04ec4db60",
+   "q": "39",
+   "op": "replace_text",
+   "old": "It causes remote employees to become much less productive than before.",
+   "new": "Their managers may be too busy to meet them.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "17805d92-e5c1-5b2d-ba00-c7b04ec4db60",
+   "q": "39",
+   "op": "replace_text",
+   "old": "It may lead to an unfair system where opportunities are not distributed equally.",
+   "new": "The colleagues they most need may be at home.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "17805d92-e5c1-5b2d-ba00-c7b04ec4db60",
+   "q": "39",
+   "op": "replace_text",
+   "old": "It can make it harder for managers to coordinate team-based projects effectively.",
+   "new": "Their desks may be in use by someone else.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  },
+  {
+   "unit": "17805d92-e5c1-5b2d-ba00-c7b04ec4db60",
+   "q": "39",
+   "op": "replace_text",
+   "old": "It often results in higher operational costs for the company than other models.",
+   "new": "Their travel costs may no longer be paid.",
+   "reason": "New question: the old one repeated a point tested by the headings."
+  }
+ ]
+}
