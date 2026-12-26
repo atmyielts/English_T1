@@ -1,0 +1,251 @@
+{
+  "slug": "reading-master-guide",
+  "checked_on": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+      "title": "IELTS Academic: Reading format",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-reading",
+      "title": "IELTS General Training: Reading format",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+      "title": "IELTS: scoring in detail",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://takeielts.britishcouncil.org/take-ielts/book/ielts-on-computer",
+      "title": "British Council: IELTS on computer",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+      "title": "IELTS: updates to test delivery",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "answer_key": "BCBCABACBA",
+  "corrections": [
+    {
+      "replaces": {
+        "id": "100cb8d6-66fe-4959-94fe-f7239d10aaa0",
+        "heading": "Academic Reading vs General Training Reading",
+        "sort_order": 4,
+        "content_md5": "99ade9e54dc1c6d640483aa520dfc997"
+      },
+      "block_type": "rich_text",
+      "heading": "Academic Reading vs General Training Reading",
+      "content": {
+        "markdown": "Academic Reading and General Training Reading both test reading ability, but they use different types of texts.\n\n### IELTS Academic Reading\n\nIELTS Academic Reading is designed for candidates who are applying for undergraduate study, postgraduate study, or professional registration.\n\nThe texts are usually taken from sources such as books, journals, magazines, newspapers, and online resources. They are written for a non-specialist audience, so you do not need expert knowledge of the topic. However, the language can be formal, dense, and conceptually complex.\n\nAcademic Reading texts may be:\n\n- Descriptive\n- Factual\n- Analytical\n- Discursive\n- Argumentative\n- Explanatory\n\nAt least one text may contain a detailed logical argument. Some texts may include diagrams, graphs, or illustrations.\n\nAcademic Reading is difficult because it often uses abstract ideas, complex sentence structures, and heavy paraphrase. You are not expected to know every word. You are expected to locate, interpret, and connect information efficiently.\n\n### IELTS General Training Reading\n\nIELTS General Training Reading is designed for candidates who need English for migration, work, training, or study below degree level.\n\nGeneral Training Reading usually includes texts from everyday and workplace contexts. These may include:\n\n- Notices\n- Advertisements\n- Timetables\n- Handbooks\n- Workplace policies\n- Job descriptions\n- Instruction manuals\n- General interest articles\n\nThe test still has three sections. The earlier sections usually contain shorter practical texts, while the final section usually contains a longer text on a general topic.\n\nGeneral Training Reading is sometimes underestimated. Candidates often assume it is easy because the texts look more familiar than Academic texts. This is a mistake. The questions still require careful reading, paraphrase recognition, and strong time control.\n\n### What Is the Same?\n\nBoth Academic and General Training Reading have:\n\n- 60 minutes\n- 40 questions\n- 3 sections\n- A range of question types\n- Word limits in completion tasks\n- Spelling requirements\n- No extra time after the 60 minutes for copying or checking answers\n\n### What Is Different?\n\nThe main differences are:\n\n- Text type\n- Topic style\n- Difficulty distribution\n- Raw-score conversion\n- Practical vs academic context\n\nAcademic Reading usually contains longer, more academic texts. General Training Reading includes more everyday and workplace texts, especially in the earlier sections."
+      }
+    },
+    {
+      "replaces": {
+        "id": "06af7286-c4e8-4c7b-a131-ad17824235c0",
+        "heading": "A Practical Reading Routine",
+        "sort_order": 20,
+        "content_md5": "0bf11d637f022b60810426b22af3f49a"
+      },
+      "block_type": "rich_text",
+      "heading": "A Practical Reading Routine",
+      "content": {
+        "markdown": "Use this routine for practice tests.\n\n### Before the Test\n\nPrepare:\n\n- Timer\n- A computer, with the text and the questions side by side\n- A few sheets of note paper\n- Review notebook\n- No dictionary during timed practice\n\n### During the Test\n\n1. Start the timer for 60 minutes.\n2. Read the instructions carefully.\n3. Preview the question types.\n4. Use skimming for structure.\n5. Use scanning for location.\n6. Use careful reading for final decisions.\n7. Mark difficult questions.\n8. Keep moving.\n9. Answer every question.\n10. Check spelling and word limits in the final minutes.\n\n### After the Test\n\nDo not only check your score. Review deeply.\n\nCreate a mistake log with these columns:\n\n| Question | Type | Your Answer | Correct Answer | Reason for Mistake | Fix |\n|---|---|---|---|---|---|\n| 7 | TFNG | False | Not Given | Added cause not stated | Check exact claim |\n| 14 | Heading | vi | iii | Chose detail, not main idea | Summarise paragraph first |\n| 22 | Completion | equipments | equipment | Wrong noun form | Copy exactly |\n| 31 | Multiple choice | B | D | Keyword trap | Compare all options |\n\nThe goal of review is not to feel bad. The goal is to identify patterns."
+      }
+    },
+    {
+      "replaces": {
+        "id": "4769004e-935b-43f3-9ffb-f8cd0f257e41",
+        "heading": "Common Reading Score Problems",
+        "sort_order": 21,
+        "content_md5": "01097b9fa55bbcf8283f23c87d1ed544"
+      },
+      "block_type": "rich_text",
+      "heading": "Common Reading Score Problems",
+      "content": {
+        "markdown": "### Problem 1: “I Understand the Text But Still Get Questions Wrong”\n\nThis usually means your issue is question logic, not general English.\n\nFocus on:\n\n- TFNG/YNNG rules\n- Paraphrase\n- Matching headings\n- Multiple-choice elimination\n- Completion grammar\n\n### Problem 2: “I Run Out of Time”\n\nThis usually means you are reading too slowly or spending too long on difficult questions.\n\nFocus on:\n\n- Skimming\n- Scanning\n- The 90-second rule\n- Section timing\n- Mark-and-return strategy\n\n### Problem 3: “I Cannot Find the Answer”\n\nThis usually means you are relying too much on exact keywords.\n\nFocus on:\n\n- Synonyms\n- Paraphrase\n- Word family changes\n- General-to-specific relationships\n- Passage order\n\n### Problem 4: “I Always Confuse False and Not Given”\n\nThis means you need to separate contradiction from missing information.\n\nAsk:\n\n- Does the passage say the opposite?\n- Or does the passage simply not say enough?\n\nFalse requires contradiction. Not Given means there is not enough information.\n\n### Problem 5: “I Make Careless Mistakes”\n\nCareless mistakes often come from poor checking habits.\n\nFocus on:\n\n- Word limits\n- Plurals\n- Spelling\n- Numbers\n- Instructions\n- Answers typed in the wrong box"
+      }
+    },
+    {
+      "replaces": {
+        "id": "04f430ff-dba8-4787-a1e0-d9f4dcbd553f",
+        "heading": "FAQ",
+        "sort_order": 28,
+        "content_md5": "1b1041e440dd238e89b80e616eaf2ce0"
+      },
+      "block_type": "faq",
+      "heading": "FAQ",
+      "content": {
+        "items": [
+          {
+            "answer": "No. Academic and General Training Reading are different. They both have 60 minutes, 40 questions, and three sections, but the text types are different. Academic Reading uses more academic texts, while General Training Reading uses more everyday, workplace, and general interest texts.",
+            "question": "Is IELTS Reading the same for Academic and General Training?"
+          },
+          {
+            "answer": "No. Listening and Speaking are the same for Academic and General Training. Reading and Writing are different.",
+            "question": "Do Listening and Speaking differ between Academic and General Training?"
+          },
+          {
+            "answer": "IELTS Reading takes 60 minutes.",
+            "question": "How long is IELTS Reading?"
+          },
+          {
+            "answer": "There are 40 questions.",
+            "question": "How many questions are there?"
+          },
+          {
+            "answer": "No. You type or select answers on screen as you work, and everything has to be done inside the 60 minutes.",
+            "question": "Do I get extra time to transfer answers?"
+          },
+          {
+            "answer": "Academic Reading usually contains more academic and complex texts. General Training Reading often starts with more practical texts, but it can still be challenging, especially in the final section. The score conversion is also different, so you should not assume General Training is automatically easy.",
+            "question": "Is Academic Reading harder than General Training Reading?"
+          },
+          {
+            "answer": "Usually, preview the questions first so you know what information to look for. For headings questions, it can help to skim the paragraph first and then compare with the heading options. The best order depends on the question type.",
+            "question": "Should I read the questions or passage first?"
+          },
+          {
+            "answer": "Skimming means reading quickly to understand the general idea, structure, and purpose of a text or paragraph.",
+            "question": "What is skimming?"
+          },
+          {
+            "answer": "Scanning means searching quickly for specific information such as a name, number, date, term, or paraphrased idea.",
+            "question": "What is scanning?"
+          },
+          {
+            "answer": "Paraphrase means the same idea written in different words. IELTS Reading often uses paraphrase between the question and the passage.",
+            "question": "What is paraphrase?"
+          },
+          {
+            "answer": "Focus on the exact claim in the statement. True means the passage agrees. False means the passage contradicts it. Not Given means the passage does not provide enough information. Do not use your own knowledge.",
+            "question": "How do I improve True/False/Not Given?"
+          },
+          {
+            "answer": "False means the passage says something opposite or clearly different. Not Given means the passage does not say enough to confirm or contradict the statement.",
+            "question": "What is the difference between False and Not Given?"
+          },
+          {
+            "answer": "True/False/Not Given usually tests factual information. Yes/No/Not Given usually tests the writer’s views, claims, or opinions.",
+            "question": "What is the difference between True/False/Not Given and Yes/No/Not Given?"
+          },
+          {
+            "answer": "Read the whole paragraph for its main idea. Do not choose a heading just because it contains a word from the paragraph. Avoid headings that describe only an example or small detail.",
+            "question": "How can I improve matching headings?"
+          },
+          {
+            "answer": "Underline key ideas in the question, think of possible paraphrases, scan for related information, and read carefully before matching. Do not rely only on exact words.",
+            "question": "How can I improve matching information?"
+          },
+          {
+            "answer": "Some question types often follow passage order, such as many completion and TFNG sets. Other types, such as matching headings, matching information, and matching features, may not follow strict order.",
+            "question": "Are answers always in order?"
+          },
+          {
+            "answer": "Yes. Spelling matters in Reading answers, especially in completion and short-answer questions.",
+            "question": "Does spelling matter?"
+          },
+          {
+            "answer": "No. You can type answers in small or capital letters. Spelling does matter, so copy words from the text exactly.",
+            "question": "Do capital letters matter?"
+          },
+          {
+            "answer": "Mark it, move on, and return later. Do not sacrifice several questions for one difficult item. Before time ends, guess every unanswered question because there is no penalty for wrong answers.",
+            "question": "What should I do if I do not know an answer?"
+          },
+          {
+            "answer": "Quality matters more than quantity. A full practice test without review has limited value. After each test, analyse mistakes, identify question types, build a paraphrase table, and practise weak areas.",
+            "question": "How many practice tests should I do?"
+          },
+          {
+            "answer": "It can help your general reading ability and vocabulary, especially for Academic candidates. However, you also need IELTS-specific practice because the test has particular question types and answer rules.",
+            "question": "Can reading newspapers improve my IELTS Reading score?"
+          },
+          {
+            "answer": "Find the exact evidence in the passage, compare it with the question wording, identify the paraphrase, classify the mistake type, and write a correction strategy. A mistake log is more useful than simply checking the answer key.",
+            "question": "What is the best way to review Reading mistakes?"
+          }
+        ]
+      }
+    }
+  ],
+  "retire": [],
+  "sections": [
+    {
+      "block_type": "rich_text",
+      "heading": "Read this passage: the pencil that was never lead",
+      "content": {
+        "markdown": "This is a short practice text in the style of a first Academic passage. Give yourself eight minutes for the text and the nine questions in the next section.\n\n**A** The dark centre of a pencil has never been made of lead. The mistake is an old one. In the sixteenth century, a large deposit of a soft black material was found at Borrowdale, in the north-west of England. It left a mark like lead, only darker, and people took it to be a kind of that metal. The name survived long after chemists had shown that the material was a form of carbon, now called graphite.\n\n**B** Borrowdale graphite was unusual because it was solid and very pure. It could be sawn into thin sticks and used at once. The sticks were soft and dirtied the fingers, so users wrapped them in string or slid them into pieces of wood. Elsewhere in Europe, graphite was usually found mixed with other minerals. It had to be crushed and cleaned, and the powder then needed something to hold it together. Early attempts to do this gave a poor result that broke easily.\n\n**C** The answer came from a shortage. In the 1790s France was at war and could no longer buy English graphite. Nicolas-Jacques Conté, an officer and inventor, was asked to find a replacement. He mixed graphite powder with clay and water, shaped the paste into rods and baked them in a kiln. The process used the powder that others had struggled with, and it did not depend on a single mine.\n\n**D** It also brought an advantage that nobody had requested. By changing the amount of clay, a maker could decide how the pencil would behave. More clay gave a harder rod and a paler line, and less clay gave a softer, blacker one. A natural stick had offered no such choice. The letters and numbers printed on pencils today, from hard to soft, describe the same balance."
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Answer nine questions on the pencil passage",
+      "content": {
+        "markdown": "**Questions 1 to 4.** Choose a heading for each paragraph. There are two extra headings.\n\n- **i** A material that was ready to use\n- **ii** The dangers of working underground\n- **iii** Control over the finished product\n- **iv** A name based on an error\n- **v** A solution produced by necessity\n- **vi** Falling demand for English graphite\n\n**Questions 5 to 7.** TRUE, FALSE or NOT GIVEN?\n\n**5.** The people who first used Borrowdale graphite knew that it was a form of carbon.\n\n**6.** Conté's pencils were sold at a lower price than English ones.\n\n**7.** Adding clay makes the line lighter.\n\n**Questions 8 and 9.** Complete each sentence with **ONE WORD ONLY** from the passage.\n\n**8.** To keep their hands clean, some early users wound ______ around the sticks.\n\n**9.** Conté's rods were hardened in a ______.",
+        "exercise": {
+          "prompt": "Write down your nine answers, and beside each one the words in the passage that gave it to you. Then open the explanations.",
+          "answer": "**1. A is iv.** The whole paragraph explains why we say *lead*. The mine is a detail in that story.\n\n**2. B is i.** *Could be sawn into thin sticks and used at once* is the central point, and the other countries are there for contrast.\n\n**3. C is v.** *The answer came from a shortage* says it directly. Heading vi is tempting because France stopped buying English graphite. The reason was war, and nothing says that people wanted it less.\n\n**4. D is iii.** The paragraph is about deciding how hard and how dark a pencil will be.\n\n**5. FALSE.** They *took it to be a kind of* lead. The passage says the opposite of the statement.\n\n**6. NOT GIVEN.** The passage never mentions price. You may think a pencil made from powder ought to be cheaper. That thought is yours and not the writer's.\n\n**7. TRUE.** *More clay gave a harder rod and a paler line.* *Paler* matches *lighter*.\n\n**8. string.** *Wound around* matches *wrapped them in string*. *Wood* is the rival, but the sticks were slid into wood, and you cannot wind it round anything.\n\n**9. kiln.** *Baked them in a kiln* matches *hardened in*.\n\nNo correct heading used the main noun of its paragraph. If you chose by looking for repeated words, headings vi and ii would have pulled you towards A or C."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "General Training: read a workplace notice",
+      "content": {
+        "markdown": "Sections 1 and 2 of General Training use texts like this one. The language is easier than in the pencil passage. The marks are lost on conditions: *unless*, *only*, *at least*, *before*.\n\n**SWAPPING SHIFTS: STAFF NOTICE**\n\nYou may swap a shift with a colleague who does the same job, provided that both of you have finished your three-month trial period. Enter the swap in the staff app at least 48 hours before the earlier of the two shifts. A supervisor will normally approve it within a day. Until you see the word *Approved*, the original rota applies.\n\nSwaps are not possible in the last week of December. If you are ill, do not arrange a swap. Phone the duty manager, who will find cover.\n\nYou may give away a shift without taking one in return only once in any calendar month.",
+        "exercise": {
+          "prompt": "TRUE, FALSE or NOT GIVEN?\n\n1. A new employee in her second month can swap shifts if her supervisor agrees.\n2. A swap that has been entered in the app but not approved has no effect yet.\n3. Staff who give away a shift lose their pay for that day.\n4. Sick employees should look for a colleague to replace them.\n\nThen answer: you want to swap your Friday 09:00 shift for a colleague's Sunday 14:00 shift. What is the latest time you can enter it?",
+          "answer": "**1. FALSE.** Both people must have finished the three-month trial. The notice gives supervisors no power to make an exception.\n\n**2. TRUE.** *Until you see the word Approved, the original rota applies.*\n\n**3. NOT GIVEN.** It sounds likely, and the notice says nothing about pay.\n\n**4. FALSE.** They should phone the duty manager, who finds the cover.\n\n**Latest time: Wednesday 09:00.** The 48 hours are counted from the *earlier* of the two shifts, which is Friday at 09:00. Counting from Sunday is the mistake the word *earlier* is there to test."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Working on a screen",
+      "content": {
+        "markdown": "Reading on computer shows the text on one side and the questions on the other. Each side scrolls separately. The tools are simple, and official familiarisation tests let you try them before the day.\n\n| Paper habit | Screen version | Use it for |\n|---|---|---|\n| Underlining | Highlight the words with the mouse | Names, dates and the sentence that proves an answer |\n| Notes in the margin | The on-screen note tool, or a word on your note paper | Three or four words on what each paragraph does |\n| A star beside a hard question | Mark the question for review, or note its number | Coming back later. Put a guess in the box first |\n| Holding the page to compare | Scroll so that the line and the question are level | True/False/Not Given and sentence completion |\n\nDo not highlight as you read for the first time. A screen full of yellow is as hard to search as a plain one. Read the paragraph, then mark the single phrase you may need again.\n\nEvery answer has to be on the screen when the 60 minutes end. Nothing is added for checking or copying."
+      }
+    },
+    {
+      "block_type": "checklist",
+      "heading": "Before you leave a reading practice",
+      "content": {
+        "items": [
+          "I timed the whole test at 60 minutes and left no extra time for checking.",
+          "Every box had an answer, even where I guessed.",
+          "For each wrong answer I found the exact words that prove the right one.",
+          "For each NOT GIVEN, I can say what the text would have had to include to make it TRUE.",
+          "For completion answers, I checked the word limit and copied the spelling from the text.",
+          "I know which section cost me the most marks and which one cost the most minutes.",
+          "I practised on a screen at least once this week."
+        ]
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 1 to 5",
+      "content": {
+        "markdown": "Choose one answer for each question before you open the worked answers. The explanations matter more than the score, so read them for the ones you got right as well.",
+        "exercise": {
+          "prompt": "**1.** Text: \"The museum is closed on Mondays except during school holidays.\" Statement: *The museum never opens on Mondays.*\n\n- **A** TRUE\n- **B** FALSE\n- **C** NOT GIVEN\n\n**2.** Text: \"Four of the six bakeries on the street now sell coffee.\" Statement: *The bakeries that sell coffee earn more than those that do not.*\n\n- **A** TRUE\n- **B** FALSE\n- **C** NOT GIVEN\n\n**3.** Text: \"Sales of printed maps fell for a decade before recovering slightly in the last two years.\" Statement: *Fewer printed maps were sold in the first year of the decade than in the last.*\n\n- **A** TRUE\n- **B** FALSE\n- **C** NOT GIVEN\n\n**4.** A paragraph describes three failed ways to keep birds off a runway and then explains, in twice the space, why trained dogs worked. Which heading fits best?\n\n- **A** Why airports attract birds\n- **B** A series of failures\n- **C** An effective solution at last\n\n**5.** Sentence: *Visitors must leave ______ at the desk.* (ONE WORD ONLY) Text: \"Large bags are not allowed in the reading room and should be handed in at the desk.\" What is the answer?\n\n- **A** bags\n- **B** large bags\n- **C** bag",
+          "answer": "**1. B.** The word *except* tells you it does open on some Mondays. *Never* contradicts that, so the statement is false.\n\n**2. C.** The text counts bakeries and says nothing about earnings. You cannot call it false, because no sentence says the opposite.\n\n**3. B.** Sales fell through the decade, so the first year was higher than the last. The statement turns the direction round. The later recovery is there to distract you.\n\n**4. C.** The failures lead up to the point of the paragraph, which is the method that worked. *A series of failures* covers the beginning and ignores the longer half.\n\n**5. A.** The limit is one word, so *large bags* is out. The text has a plural, and *leave bag* would not be correct English."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 6 to 10",
+      "content": {
+        "markdown": "Finish the set without looking back at the first five. If you miss two on the same point, reread that part of the guide before you move on.",
+        "exercise": {
+          "prompt": "**6.** You have spent three minutes on one matching question. Two sections are still ahead. What is the best move?\n\n- **A** Finish it, since you have already put in the time\n- **B** Guess, note the number and go on\n- **C** Leave the box empty as a reminder\n\n**7.** Which question is best answered by scanning?\n\n- **A** In which year was the bridge rebuilt?\n- **B** What is the writer's attitude to the project?\n- **C** Which heading suits paragraph C?\n\n**8.** Text: \"Critics claimed the tram line would never pay for itself. Ten years on, it does.\" Question: *What does the writer say about the critics?*\n\n- **A** They were proved right\n- **B** They changed their minds\n- **C** They were mistaken\n\n**9.** Zafar takes General Training and scores 30 out of 40 in Reading. His friend scores 30 in Academic Reading. What should they expect?\n\n- **A** The same band, since both had 30 correct\n- **B** Zafar's band to be the lower one\n- **C** Zafar's band to be the higher one\n\n**10.** In a passage about sleep, a statement matches something you learned in biology class, but you cannot find it in the text. What do you choose?\n\n- **A** NOT GIVEN\n- **B** TRUE\n- **C** FALSE",
+          "answer": "**6. B.** Every question is worth one mark, and easier ones may be waiting. The minutes you have spent are gone either way. A guess is safer than an empty box because you might not get back.\n\n**7. A.** Scanning is looking for a thing whose shape you know, such as a date or a name. Attitude and main idea need you to read what the sentences say.\n\n**8. C.** The line now pays for itself, so their claim was wrong. The text does not tell us whether any critic has admitted it, so *changed their minds* goes too far.\n\n**9. B.** IELTS gives average marks that differ between versions. About 30 correct is around Band 7 in Academic and around Band 6 in General Training, because the General Training texts are easier overall. The exact number varies a little from test to test.\n\n**10. A.** The question is whether the statement agrees with the information in the passage. A true fact that the passage leaves out is still not given."
+        }
+      }
+    }
+  ]
+}

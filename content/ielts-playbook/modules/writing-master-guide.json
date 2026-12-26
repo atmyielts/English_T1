@@ -1,0 +1,127 @@
+{
+  "slug": "writing-master-guide",
+  "checked_on": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+      "title": "IELTS Academic: Writing format",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-writing",
+      "title": "IELTS General Training: Writing format",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf",
+      "title": "IELTS: Writing band descriptors",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+      "title": "IELTS: updates to test delivery",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://takeielts.britishcouncil.org/take-ielts/book/ielts-on-computer",
+      "title": "British Council: IELTS on computer",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "answer_key": "BCACBACBAC",
+  "corrections": [
+    {
+      "replaces": {
+        "id": "52be82a8-7ec3-4dba-b71a-dea241f82eba",
+        "heading": "Test-Day Writing Strategy",
+        "sort_order": 34,
+        "content_md5": "e91ad6ad83881e6437a33b80ec82ae0f"
+      },
+      "block_type": "rich_text",
+      "heading": "Test-Day Writing Strategy",
+      "content": {
+        "markdown": "On test day:\n\n- Read the task carefully.\n- Underline key instructions.\n- Plan before writing.\n- Keep Task 1 controlled.\n- Give Task 2 enough time.\n- Avoid memorised phrases.\n- Write clearly and legibly if writing by hand.\n- Check your work at the end.\n\nFor computer-delivered IELTS, practise typing essays before the test. Fast typing helps, but accuracy matters more than speed.\n\nIf you have booked Writing on Paper, practise handwriting under time pressure. Your handwriting should be readable, and you should know how much space 150 and 250 words take in your writing style."
+      }
+    }
+  ],
+  "retire": [],
+  "sections": [
+    {
+      "block_type": "rich_text",
+      "heading": "Academic Task 1: from a table to a full answer",
+      "content": {
+        "markdown": "**The task (invented figures).** *The table below shows how students at one college travelled there in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.*\n\n| Way of travelling | 2015 (%) | 2025 (%) |\n|---|---:|---:|\n| Bus | 46 | 31 |\n| Walking | 24 | 22 |\n| Car | 18 | 9 |\n| Metro | 8 | 27 |\n| Bicycle or scooter | 4 | 11 |\n\n**Before writing, ask three questions.**\n\n1. *What is the biggest change?* The metro, from 8% to 27%.\n2. *What stayed almost the same?* Walking.\n3. *What can be grouped?* Bus and car fell. Metro and two-wheeled transport rose.\n\nThe answers to 1 and 3 are your overview. You have planned the whole report in about two minutes.\n\n**A full answer**\n\n> The table compares the ways in which students travelled to one college in 2015 and in 2025.\n>\n> Overall, students moved away from buses and cars and towards the metro and two-wheeled transport. The bus was still the most common choice in 2025, but its lead had become small.\n>\n> In 2015, almost half of the students (46%) came by bus, and nearly a quarter walked. Ten years later the share of bus passengers had fallen to 31%. The proportion who came by car halved over the same period, from 18% to 9%.\n>\n> The metro showed the opposite trend. Only 8% of students used it in 2015, but by 2025 the figure had more than tripled to 27%, just four percentage points behind the bus. Bicycles and scooters also became more popular. They were the least common choice in 2015, at 4%, but reached 11% ten years later and overtook the car. Walking, by contrast, hardly changed, at 24% and 22% respectively.\n\n**Why it works.** The overview has no figures in it and can be understood without the table. The two detail paragraphs are built on *fell* and *rose*, not on 2015 and 2025, so each one makes a point. Nobody explains **why** students changed, because the table does not say.",
+        "exercise": {
+          "prompt": "Write the overview (two sentences, no figures) for this invented table.\n\n| Drink sold at a station kiosk | Winter (cups a day) | Summer (cups a day) |\n|---|---:|---:|\n| Hot tea | 210 | 70 |\n| Coffee | 180 | 165 |\n| Cold drinks | 40 | 260 |",
+          "answer": "One good version:\n\n> Overall, sales of hot tea and cold drinks were strongly affected by the season, and each led the table in a different half of the year. Coffee, on the other hand, sold at a similar level in both.\n\nCheck yours against three points. Does it name the reversal between tea and cold drinks? Does it mention that coffee was steady? Is it free of guesses about the weather? *Because people were hot* is probably true, and it is still not in the table."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "General Training Task 1: a whole letter",
+      "content": {
+        "markdown": "**The task.** *You recently stayed in a rented flat for a week. After you returned home, you realised that you had left something there. Write a letter to the owner. In your letter:*\n\n- *say when you stayed and what you left*\n- *explain why the item is important*\n- *suggest how it could be returned to you*\n\n**Decide two things first.** The reader is someone you have dealt with but do not know well, so the tone is polite and not stiff. The purpose is a request, so it goes in the first lines.\n\n> Dear Ms Karimova,\n>\n> I stayed in your flat on Navoi Street from 3 to 10 August, and I am writing because I think I left a small grey notebook there.\n>\n> I had been using it at the desk in the bedroom, so it may have slipped behind the drawers. It is about the size of a phone and has my name inside the front cover.\n>\n> It would not look valuable to anyone else, but it contains three months of notes from interviews for my final-year project. I had planned to type them up this week, and I have no other copy.\n>\n> If you do find it, there are two easy ways to get it back to me. My cousin works near your building and could collect it any day after six. Alternatively, you could send it by courier, and I would of course pay the cost. Please let me know which is more convenient for you.\n>\n> Thank you for your help, and for a very comfortable stay.\n>\n> Yours sincerely,\\\n> Otabek Rahimov\n\nEach bullet point has its own paragraph and at least two details. The details are ordinary: where the desk is, how big the notebook is, when the cousin is free. You can invent such things. What the letter must not do is mention a bullet point in half a sentence and move on.\n\n**Matching the opening and the ending**\n\n| Reader | Opening | Ending | A sentence that fits |\n|---|---|---|---|\n| Unknown company or office | Dear Sir or Madam, | Yours faithfully, | I am writing to request a refund for... |\n| A person you know by surname | Dear Mr Aliyev, | Yours sincerely, | I would be grateful if you could... |\n| A friend | Hi Laylo, | See you soon, | Could you do me a favour? |\n\nYou are not asked to write any addresses.",
+        "exercise": {
+          "prompt": "The same situation, but the flat belongs to **your friend Laylo**. Rewrite the opening sentence and the sentence that offers a solution.",
+          "answer": "> Hi Laylo,\n>\n> Thanks again for lending me your flat last week. I've done something silly: I think I left my grey notebook behind the desk.\n\n> Could you hang on to it until Saturday? I can come over and pick it up, and I'll bring the cake this time.\n\nThe information is the same. What changed is *I've*, *something silly*, *hang on to it* and the direct *Could you*. If your friendly version still contains *I would be grateful*, it sounds like a letter to an office."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Task 2: one question from first reading to last line",
+      "content": {
+        "markdown": "**The task.** *Some people think shops should close for one day every week so that staff can rest. Others believe customers should be able to shop whenever they want. Discuss both views and give your own opinion.*\n\n**1. Mark the jobs (1 minute).** There are three: view one, view two, your opinion. An essay with no opinion of its own has left a third of the task undone.\n\n**2. Decide (1 minute).** *Staff need a guaranteed day off, but it does not have to be the same day for everyone.* This position gives you something to say about both sides.\n\n**3. Plan two main ideas (3 minutes).**\n\n| Paragraph | Main idea | Because | For example |\n|---|---|---|---|\n| For closing | A shared day is real rest | On an ordinary day off, messages and calls keep coming | A pharmacy assistant called in to replace someone |\n| For opening | Some people can shop only on that day | They work the other six | Construction workers |\n| My view | Protect the person's day, not the shop's | Both problems are solved | Rotas fixed a month ahead |\n\n**4. Write (30 minutes).**\n\n> In many cities shops open seven days a week, and there is disagreement about whether this is fair to the people who work in them. I believe every employee should have a guaranteed day off, but that closing all shops at once is not the best way to provide it.\n>\n> Those who support a weekly closing day point out that rest is only complete when the workplace is shut. If a pharmacy is open while an assistant is at home, she may still be asked to answer a question or to replace a colleague who is ill. When nobody is working, nobody can be called. A common day off also lets families whose members work in different shops spend time together.\n>\n> On the other hand, a fixed closing day is hard on people whose own working week is long. Construction workers, for instance, may have only Sunday free, and that is when they need to buy shoes for a child or replace a broken phone. If everything were closed, they would have to take unpaid time off or ask someone else to go. Small shops would suffer as well, because some earn a large part of their income on that one day.\n>\n> In my view, the thing to protect is the worker's rest rather than the shop's closed door. If the law gave every employee one free day a week, set out in a rota at least a month ahead, managers could not cancel it at the last minute, and customers would lose nothing. This would cost large stores a little more in planning, but that seems reasonable.\n>\n> In conclusion, although a common closing day guarantees rest, it does so at the expense of other workers. A personal day off, fixed in advance and protected by law, would serve both groups better.\n\n**5. Check (5 minutes).** Read only the first sentence of each paragraph. Do they tell the argument by themselves? Then look for your own two usual mistakes, not for every mistake in English.\n\n**What to copy from this essay.** Leave the sentences where they are. Take the order of work: jobs, position, two developed ideas, a view that answers both. Each example has a person in it who does something, so the reader can see the point happening.",
+        "exercise": {
+          "prompt": "Plan this one in five minutes, without writing the essay.\n\n*Many young adults continue to live with their parents after they start work. Do the advantages of this outweigh the disadvantages?*\n\nWrite down the jobs in the question, your position in one sentence, and two main ideas with a reason and an example for each.",
+          "answer": "**Jobs.** There is one judgement to make, which side is stronger, and it needs a look at both.\n\n**A possible position.** *The advantages are greater for the first few years, as long as the young person has real responsibilities at home.*\n\n**Idea 1, advantage.** They can save. *Because* rent often takes a large part of a first salary. *Example:* a junior accountant who puts the same sum aside each month has money for a course or a deposit after three years.\n\n**Idea 2, disadvantage.** They may learn to run a home later. *Because* parents go on paying bills and cooking out of habit. *Example:* someone who has never dealt with a broken boiler or a gas bill until the age of thirty.\n\n**How the position answers both.** If the young person pays one bill and cooks twice a week, most of idea 2 disappears and idea 1 remains.\n\nYour ideas can be quite different. Test them by asking whether each has a *because*, and whether your position says which side is stronger. *There are advantages and disadvantages* is not an answer to this question."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Repairing a paragraph that says nothing",
+      "content": {
+        "markdown": "Many essays stay where they are because the ideas are named and never developed. Compare the two versions.\n\n**Before**\n\n> Firstly, technology is very important in education nowadays. It has many benefits for students. For example, students can use the internet. This is very useful for them and helps them in their studies. Therefore, technology plays a vital role.\n\nFive sentences, and each could be removed without loss. Ask *how?* or *for whom?* after every one, and nothing in the paragraph answers.\n\n**After**\n\n> Technology helps most when a student is stuck and no teacher is nearby. A pupil who does not understand a step in algebra at nine in the evening can watch the same two-minute explanation five times, which no classroom allows. She arrives the next day ready for the next step instead of repeating the last one.\n\nThe second version has fewer ideas, only one in fact. It is stronger because it follows that idea to a result. The vocabulary is simple in both.\n\n**A quick test.** Underline every sentence in your paragraph that could appear in an essay on a different subject. If you underline more than one, develop the idea before you change any words."
+      }
+    },
+    {
+      "block_type": "checklist",
+      "heading": "The last five minutes of Writing",
+      "content": {
+        "items": [
+          "Task 1 has at least 150 words and Task 2 at least 250.",
+          "Academic Task 1: a reader could understand the overview without seeing the chart.",
+          "General Training Task 1: every bullet point has its own details, and the tone fits the reader from the first line to the last.",
+          "Task 2: my opinion can be found in the introduction and again at the end, and it is the same opinion.",
+          "Each body paragraph has a reason and an example that shows something happening.",
+          "Everything is in full sentences, with no notes or bullet points.",
+          "I have checked verb endings, articles and the two mistakes I make most often."
+        ]
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 1 to 5",
+      "content": {
+        "markdown": "Choose one answer for each question before you open the worked answers. The explanations matter more than the score, so read them for the ones you got right as well.",
+        "exercise": {
+          "prompt": "**1.** Which sentence belongs in the overview of a chart about water use in four towns?\n\n- **A** Town B used 412 litres per person in 2010 and 398 litres in 2020.\n- **B** Water use fell in all four towns, most sharply in the largest.\n- **C** Water use fell because people became more careful about their bills.\n\n**2.** A Task 2 question asks: *To what extent do you agree?* Shahlo describes both sides fairly and ends: \"There are strong arguments on both sides.\" What is missing?\n\n- **A** A longer conclusion\n- **B** A third body paragraph\n- **C** Her own position\n\n**3.** A General Training letter to a hotel begins: \"Hey! Hope you're doing great.\" The writer wants a refund. What is the main problem?\n\n- **A** The tone does not fit the reader and the purpose\n- **B** The greeting is too short to count as a proper opening\n- **C** It does not include the hotel's address\n\n**4.** Doniyor writes 420 words for Task 2 and has no time to check. What does IELTS say about long answers?\n\n- **A** Every word over 300 loses marks, so shorter essays are safer\n- **B** The examiner stops reading at 250 words\n- **C** There is no penalty, but the extra length costs time\n\n**5.** Which example develops the idea *Working from home saves time*?\n\n- **A** For example, many people around the world now work from home.\n- **B** A designer who no longer spends two hours a day on the bus can start earlier and finish before her children come home.\n- **C** For instance, it is very convenient and useful for workers.",
+          "answer": "**1. B.** It gives the general pattern. The first sentence is a detail for a later paragraph. The third gives a cause, and a chart of quantities cannot show one.\n\n**2. C.** The question asks how far **she** agrees. She may agree partly, but she has to say which part and why. Extra length would not supply that.\n\n**3. A.** A request for money from a company needs a polite, neutral tone and a clear purpose at the start. Addresses are not required in this task.\n\n**4. C.** Length alone is not punished. The cost is indirect: more sentences bring more errors, and there is no time left to find them.\n\n**5. B.** It shows whose time is saved, how much, and what happens with it. The first only says that the situation exists, and the third repeats the claim in other words."
+        }
+      }
+    },
+    {
+      "block_type": "rich_text",
+      "heading": "Check yourself: questions 6 to 10",
+      "content": {
+        "markdown": "Finish the set without looking back at the first five. If you miss two on the same point, reread that part of the guide before you move on.",
+        "exercise": {
+          "prompt": "**6.** You are describing two maps of a village, 1990 and 2020. How should the detail paragraphs be organised?\n\n- **A** By area or type of change, such as the north side and the river bank\n- **B** By listing every building shown in 1990 and then every one shown in 2020\n- **C** By which changes you think were good and which were bad\n\n**7.** A learner memorises an introduction that begins *In this modern era of globalisation* and uses it for every topic. Why is this risky?\n\n- **A** Introductions are not marked, so the time spent on them is wasted\n- **B** The word *globalisation* is too difficult for most readers to follow\n- **C** It does not respond to the question, and memorised language is easy to recognise\n\n**8.** *The number of visitors rose from 200 to 600.* Which sentence reports this correctly?\n\n- **A** The number of visitors increased by three times to 200.\n- **B** The number of visitors tripled, reaching 600.\n- **C** The number of visitors rose by 600.\n\n**9.** In Task 1 you wrote 135 words. You have four minutes left for the whole paper. What should you add?\n\n- **A** One comparison from the data that you left out\n- **B** A sentence giving your opinion of the figures\n- **C** A second copy of the overview in new words\n\n**10.** Which concluding sentence matches an essay that argued for free city buses?\n\n- **A** Buses were invented a long time ago and are still used today.\n- **B** In conclusion, transport is an important topic for every government.\n- **C** For these reasons, I believe the cost of free buses would be repaid in quieter, cleaner streets.",
+          "answer": "**6. A.** Grouping by area or type lets you compare the two years inside each paragraph. Two separate lists leave the comparison to the reader, and Task 1 does not ask what you think.\n\n**7. C.** The descriptors reward an answer to the task set and discount language that has been learned by heart. Two plain sentences on the real topic do more.\n\n**8. B.** 600 is three times 200. The increase itself is 400, so *rose by 600* is wrong. With *by* you give the difference, and with *to* the final figure.\n\n**9. A.** You are short because something was not reported. A real comparison adds content and brings you near the minimum. Repetition and opinion add only words.\n\n**10. C.** It returns to the position and to the reasons given for it. The other two could close many essays, which is a sign that they close none of them."
+        }
+      }
+    }
+  ]
+}
