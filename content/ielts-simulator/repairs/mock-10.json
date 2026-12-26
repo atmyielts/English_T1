@@ -1,0 +1,203 @@
+{
+ "mock": "10",
+ "repairs": [
+  {
+   "unit": "5c0fcb92-7ca3-5516-8ef7-aef4601d2f14",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "trade"
+   ],
+   "reason": "The lecture says \"Another crucial factor was trade\"."
+  },
+  {
+   "unit": "5c0fcb92-7ca3-5516-8ef7-aef4601d2f14",
+   "q": "34",
+   "op": "add_answers",
+   "values": [
+    "urban centres",
+    "urban centers"
+   ],
+   "reason": "The lecture calls the new cities \"urban centres\"."
+  },
+  {
+   "unit": "5c0fcb92-7ca3-5516-8ef7-aef4601d2f14",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "sewer systems",
+    "clean water"
+   ],
+   "reason": "Both are named as what the funds paid for."
+  },
+  {
+   "unit": "91215840-8211-5237-a9fd-4da41937394d",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "steel"
+   ],
+   "reason": "The frame was constructed with steel."
+  },
+  {
+   "unit": "91215840-8211-5237-a9fd-4da41937394d",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "Flirt"
+   ],
+   "reason": "Haupt's product was sold as the \"Flirt\"."
+  },
+  {
+   "unit": "9d39aa11-2926-5f9c-86a5-8e19861da877",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "cane or whalebone",
+    "whalebone and cane",
+    "whalebone, cane"
+   ],
+   "reason": "Same two materials in another order or join."
+  },
+  {
+   "unit": "9d39aa11-2926-5f9c-86a5-8e19861da877",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "fibreglass"
+   ],
+   "reason": "British spelling."
+  },
+  {
+   "unit": "passage-1",
+   "op": "replace_text",
+   "old": "founder of the English Steels Company",
+   "new": "a Yorkshire manufacturer",
+   "reason": "Fox did not found an English Steels Company; that firm name dates from after his death."
+  },
+  {
+   "unit": "passage-1",
+   "op": "replace_text",
+   "old": "First developed for military use, nylon",
+   "new": "Widely used by the military during the Second World War, nylon",
+   "reason": "Nylon was first developed for civilian goods."
+  },
+  {
+   "unit": "0dcb1dc6-8a5b-592a-91ee-fefd0e53ff51",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "high-rise apartments"
+   ],
+   "reason": "Taken from \"high-rise apartment blocks\", within the limit."
+  },
+  {
+   "unit": "97f4eea1-f0ce-5409-b3bd-b86353ad0fe0",
+   "q": "38",
+   "op": "replace_text",
+   "old": "The way a chore is presented to a child is more important than the chore itself.",
+   "new": "Chores help most when children see them as a way of helping their family.",
+   "reason": "The old option repeated the Question 34 statement and gave its answer away."
+  },
+  {
+   "unit": "8efa8a2d-68ae-5da3-b135-f85bdbe9ab45",
+   "q": "23",
+   "op": "replace_text",
+   "old": "Dr. Aris",
+   "new": "the tutor",
+   "reason": "The recording never gives the tutor's name."
+  },
+  {
+   "unit": "passage-1",
+   "q": "9",
+   "op": "replace_text",
+   "old": "created the first pocket-sized collapsible umbrella, which he marketed as the \"Flirt\"",
+   "new": "introduced a pocket-sized collapsible umbrella, which became known as the \"Knirps\"",
+   "reason": "Haupt's umbrella was the Knirps."
+  },
+  {
+   "unit": "91215840-8211-5237-a9fd-4da41937394d",
+   "q": "9",
+   "op": "replace_text",
+   "old": "The first portable, pocket-sized version of the umbrella was the {{9}} invented by Hans Haupt.",
+   "new": "A pocket-sized version of the umbrella, the {{9}}, was introduced by Hans Haupt.",
+   "reason": "Follows the corrected passage."
+  },
+  {
+   "unit": "91215840-8211-5237-a9fd-4da41937394d",
+   "q": "9",
+   "op": "set_answers",
+   "values": [
+    "collapsible umbrella",
+    "Knirps"
+   ],
+   "reason": "Follows the corrected passage."
+  },
+  {
+   "unit": "9d39aa11-2926-5f9c-86a5-8e19861da877",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What synthetic fabric became the preferred choice for umbrella canopies in the mid-20th century?",
+   "new": "Which organisation used nylon widely before it became common in umbrellas?",
+   "reason": "Statement 5 and Q8 gave the old answer away."
+  },
+  {
+   "unit": "9d39aa11-2926-5f9c-86a5-8e19861da877",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "the military",
+    "military"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "9d39aa11-2926-5f9c-86a5-8e19861da877",
+   "q": "12",
+   "op": "replace_text",
+   "old": "In what year was the first collapsible umbrella designed?",
+   "new": "In what year did Hans Haupt introduce his pocket-sized umbrella?",
+   "reason": "It was not certainly the first, and the old wording gave away Q9."
+  },
+  {
+   "unit": "5c0fcb92-7ca3-5516-8ef7-aef4601d2f14",
+   "q": "36",
+   "op": "replace_text",
+   "old": "Disruption of established {{36}}",
+   "new": "Disruption of traditional {{36}} at home",
+   "reason": "\"Social hierarchy\" fitted the old line."
+  },
+  {
+   "unit": "passage-3",
+   "q": "38",
+   "op": "replace_text",
+   "old": "found that the single best predictor of adult success was having participated in household tasks from as young as age three. However, the researchers offered a crucial qualification: the benefits were most pronounced when the tasks were viewed not",
+   "new": "reported that the best predictor of adult success was having participated in household tasks from the age of three or four. However, this finding needs a crucial qualification: the benefits are likely to be greatest when the tasks are viewed not",
+   "reason": "The point about attitude is the writer's, not a published finding of the study."
+  },
+  {
+   "unit": "97f4eea1-f0ce-5409-b3bd-b86353ad0fe0",
+   "q": "38",
+   "op": "replace_text",
+   "old": "According to the writer, what is the key lesson from the University of Minnesota study?",
+   "new": "What is the writer's main point in discussing the University of Minnesota study?",
+   "reason": "Follows the corrected passage."
+  },
+  {
+   "unit": "a2ec35a1-b745-5027-a5d0-b880ef153bb3",
+   "q": "29",
+   "op": "replace_text",
+   "old": "Research suggesting that attitude matters more than the task",
+   "new": "Why attitude may matter more than the task itself",
+   "reason": "The point is the writer's own, not a finding of the study."
+  },
+  {
+   "unit": "9d39aa11-2926-5f9c-86a5-8e19861da877",
+   "q": "11",
+   "op": "replace_text",
+   "old": "Which organisation used nylon widely before it became common in umbrellas?",
+   "new": "Who used nylon widely before it became common in umbrellas?",
+   "reason": "The answer is not the name of an organisation."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "mock": "04",
+ "options": {
+  "8dfb3794-8163-5946-b9a9-bc01c7e7d081": [
+   "A useful first filter with limited predictive value",
+   "Relying on specialists to judge finished work",
+   "The rapid spread of expert judging in schools",
+   "Using assessment to support growth rather than rank ability",
+   "The rise of standardised tests of original thinking",
+   "The link between general intelligence and creative talent",
+   "Drawbacks of depending on a panel of judges",
+   "A mistaken view of creativity as a general ability"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "8dfb3794-8163-5946-b9a9-bc01c7e7d081": {
+   "27": {
+    "why": "The paragraph describes how tests of creative thinking were developed and why they were attractive. IQ tests are mentioned only as a comparison, so the heading about intelligence is wrong.",
+    "where": "it promised a standardised tool for identifying creative talent"
+   },
+   "28": {
+    "why": "The writer says the tests wrongly treat creativity as one skill that works in every subject. In fact, a physicist and a jazz musician think in very different ways.",
+    "where": "this psychometric tradition is built on a questionable assumption: that creativity is a general, transferable cognitive skill, independent of context"
+   },
+   "29": {
+    "why": "The tests have some use for finding certain people, but their link with later success is weak. The heading includes both the good side and the limit.",
+    "where": "They can serve as a useful, if coarse, filter for identifying individuals with a certain cognitive predisposition."
+   },
+   "30": {
+    "why": "This paragraph introduces a method in which experts in a field rate the creativity of real works. The attention moves from the person's mind to the thing that was made.",
+    "where": "asking a panel of experts in a given field"
+   },
+   "31": {
+    "why": "The paragraph lists the problems of using expert judges: cost, organisation, personal taste and a dislike of very new ideas. It says wide use is difficult, so expert judging is not spreading fast in schools.",
+    "where": "its widespread application in education presents formidable obstacles"
+   },
+   "32": {
+    "why": "The writer says assessment should help creativity to develop instead of giving each student a place on a scale.",
+    "where": "A more productive approach would use assessment not to quantify a static trait, but to diagnose and foster the creative process."
+   }
+  }
+ }
+}

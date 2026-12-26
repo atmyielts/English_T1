@@ -1,0 +1,152 @@
+{
+ "mock": "11",
+ "repairs": [
+  {
+   "unit": "ec26f4d9-4295-5fa6-bb0c-4131b6225894",
+   "q": "2",
+   "op": "add_answers",
+   "values": [
+    "15 October 1998",
+    "15th October 1998",
+    "15th of October 1998",
+    "October 15 1998",
+    "15/10/1998"
+   ],
+   "reason": "The caller gives the full date of birth with the year."
+  },
+  {
+   "unit": "f731988b-2eb6-507e-b431-67e53befd184",
+   "q": "31",
+   "op": "add_answers",
+   "values": [
+    "construction"
+   ],
+   "reason": "The lecture blames \"the construction of coastal resorts, roads, and infrastructure\"."
+  },
+  {
+   "unit": "f731988b-2eb6-507e-b431-67e53befd184",
+   "q": "35",
+   "op": "add_answers",
+   "values": [
+    "growth"
+   ],
+   "reason": "Speeding up the growth says the same as the growth rate."
+  },
+  {
+   "unit": "f731988b-2eb6-507e-b431-67e53befd184",
+   "q": "38",
+   "op": "add_answers",
+   "values": [
+    "starfish",
+    "crown-of-thorns starfish",
+    "species"
+   ],
+   "reason": "The lecture names the invasive species removed."
+  },
+  {
+   "unit": "f731988b-2eb6-507e-b431-67e53befd184",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "area",
+    "conservation area"
+   ],
+   "reason": "The lecture speaks of restricting activities in a specific area."
+  },
+  {
+   "unit": "passage-1",
+   "op": "replace_text",
+   "old": "This feature became known as the Mid-Atlantic Ridge.",
+   "new": "This Atlantic section became known as the Mid-Atlantic Ridge.",
+   "reason": "The 65,000 km system is the mid-ocean ridge; the Mid-Atlantic Ridge is only its Atlantic part."
+  },
+  {
+   "unit": "2a233484-e4ff-56bf-b575-923970baecc8",
+   "q": "3",
+   "op": "replace_text",
+   "old": "The Mid-Atlantic Ridge is the longest mountain range on the planet.",
+   "new": "The Atlantic was the first ocean where the underwater mountain range was mapped.",
+   "reason": "After the passage correction the old statement would no longer be Not Given."
+  },
+  {
+   "unit": "1e6d029d-a26f-5db0-96eb-9d89f95d576c",
+   "q": "10",
+   "op": "replace_text",
+   "old": "What was the name of the underwater mountain range discovered after World War II?",
+   "new": "What name was given to the Atlantic section of the underwater mountain range?",
+   "reason": "Matches the corrected passage."
+  },
+  {
+   "unit": "f748377b-39eb-5c15-bed7-96763c07864a",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "sonar"
+   ],
+   "reason": "\"sonar\" alone is complete."
+  },
+  {
+   "unit": "f748377b-39eb-5c15-bed7-96763c07864a",
+   "q": "8",
+   "op": "replace_text",
+   "old": "The pattern of magnetic stripes on the ocean floor was compared to",
+   "new": "The record kept in the rock of the ocean floor was compared to",
+   "reason": "The old sentence gave away the answer to Question 11."
+  },
+  {
+   "unit": "1e6d029d-a26f-5db0-96eb-9d89f95d576c",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "lithosphere"
+   ],
+   "reason": "The article is not needed."
+  },
+  {
+   "unit": "1e6d029d-a26f-5db0-96eb-9d89f95d576c",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "GPS"
+   ],
+   "reason": "\"GPS\" alone is complete."
+  },
+  {
+   "unit": "275991d9-cac4-521d-ae04-d0fc9f2db6dc",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "R&D cycle",
+    "development cycle"
+   ],
+   "reason": "The passage says these tools speed up the R&D cycle."
+  },
+  {
+   "unit": "275991d9-cac4-521d-ae04-d0fc9f2db6dc",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "standardization"
+   ],
+   "reason": "American spelling."
+  },
+  {
+   "unit": "1e6d029d-a26f-5db0-96eb-9d89f95d576c",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What feature of the seafloor rock shows a symmetrical pattern on both sides of the ridges?",
+   "new": "Who suggested that new oceanic crust forms at ridges in the middle of the oceans?",
+   "reason": "Statement 4 and the old question gave each other away."
+  },
+  {
+   "unit": "1e6d029d-a26f-5db0-96eb-9d89f95d576c",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "Harry Hess",
+    "Hess"
+   ],
+   "reason": "New question."
+  }
+ ]
+}

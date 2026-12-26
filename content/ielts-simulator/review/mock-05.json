@@ -1,0 +1,357 @@
+{
+ "mock": "05",
+ "units": {
+  "5ed0f990-b46f-5adc-9552-de5a971803b4": {
+   "1": {
+    "why": "He spells the name and warns that it ends like Ward, not like Wood.",
+    "where": "It's Hayward. That's spelled H-A-Y-W-A-R-D."
+   },
+   "2": {
+    "why": "Thursday the 12th was the first idea, but his sister is busy, so they choose a later date.",
+    "where": "so we'll go for the 14th of November instead"
+   },
+   "3": {
+    "why": "Ten was the early estimate; the cousins are now coming, which raises the total.",
+    "where": "so please put us down for 12 people altogether"
+   },
+   "4": {
+    "why": "The terrace is mentioned but may be too cold in November, so he asks for an indoor spot.",
+    "where": "could we have a large table by the window instead?"
+   },
+   "5": {
+    "why": "He says birthday first and then corrects himself, explaining that the birthday was celebrated there last year.",
+    "where": "no, sorry, it's his retirement party"
+   },
+   "6": {
+    "why": "Nobody has a nut allergy and the nephew will simply choose meat, but his wife does not eat meat at all.",
+    "where": "there are no nut allergies, but my wife is vegetarian"
+   },
+   "7": {
+    "why": "He first says the standard menu looks fine, then changes his mind because the occasion is special.",
+    "where": "actually, let's do the premium menu"
+   },
+   "8": {
+    "why": "The usual 10 pounds each would make 120, but Sunday lunch bookings only need one flat amount.",
+    "where": "we just take a flat fee of 60 pounds to hold the table"
+   },
+   "9": {
+    "why": "The receptionist starts to say a code ending in 20, then corrects it because the system has updated.",
+    "where": "It's RIVER22. Just put that in the payment notes."
+   },
+   "10": {
+    "why": "He begins with one number, stops because it is a new work phone, and gives his personal mobile instead.",
+    "where": "It's 0412 885 903."
+   }
+  },
+  "7da31653-5fb6-5d1a-bbdb-933d3c6ed187": {
+   "11": {
+    "why": "The store opens at 9.00 and 8.30 was the old start; the manager says the time now falls between.",
+    "where": "so your required arrival time is now 8:45 am"
+   }
+  },
+  "7c616bbe-cf13-53d1-ae99-6df199d92654": {
+   "12": {
+    "why": "Cash is only returned when there is a receipt. Without one, the customer gets credit to spend in the store.",
+    "where": "instead, you must issue store credit"
+   }
+  },
+  "9c52831e-78ed-56b0-a673-d9287e6157ca": {
+   "13": {
+    "why": "Staff should not solve it alone, and security is only for physical aggression, so a manager takes over first.",
+    "where": "always be to escalate the issue to a floor manager"
+   }
+  },
+  "a61ca55d-03f8-54eb-be9f-0e23e89cf56a": {
+   "14": {
+    "why": "The discount used to start at once, and you need not wait for probation to finish: one month is enough.",
+    "where": "the discount becomes available after one month of employment"
+   }
+  },
+  "0e2142de-7791-51e6-9c4f-804b51418cb2": {
+   "15": {
+    "why": "Meetings are for sales targets and shadowing teaches the tills, so product knowledge comes from modules on the internet.",
+    "where": "complete modules through our online portal"
+   }
+  },
+  "a89b1f09-c461-54b5-990d-06cf20bd3d54": {
+   "16": {
+    "why": "Clothing staff must match each brand with its own style of these, or the displays look untidy.",
+    "where": "making sure you use the correct hangers"
+   },
+   "17": {
+    "why": "Electronics staff must keep testing the power in display models, because a dead gadget cannot be shown.",
+    "where": "constantly check the batteries in our display models"
+   },
+   "18": {
+    "why": "Checking stock is part of Homeware work, but the speaker says the main task concerns how goods are set out.",
+    "where": "your primary main task will actually be arranging the displays"
+   },
+   "19": {
+    "why": "For Cosmetics the absolute requirement is cleanliness, including clean hands and a new applicator for every customer.",
+    "where": "the absolute key requirement in this area is hygiene"
+   },
+   "20": {
+    "why": "Customers may be frustrated at the service desk, so the quality staff most need is staying calm and unhurried.",
+    "where": "The most important key requirement here is patience."
+   }
+  },
+  "3e65fd4c-f3f3-5104-8b89-391be88bd442": {
+   "21": {
+    "why": "One student thought price was the reason, but it was normal; facing south for passive heating decided it.",
+    "where": "The real deciding factor was the optimal solar exposure."
+   }
+  },
+  "dba5eda6-c5c6-5137-ad51-7219dc247305": {
+   "22": {
+    "why": "Height rules turned out to be relaxed. The unexpected part was how much insulation the rules demand.",
+    "where": "What really caught me off guard were the insulation requirements."
+   }
+  },
+  "61c9351f-e771-5e8a-ab0a-b6636e3275e9": {
+   "23": {
+    "why": "Timber would arrive too late and delay building, so they switched to a material that is available locally at once.",
+    "where": "we've changed our minds to recycled steel"
+   }
+  },
+  "ba28f9ad-66bd-50bc-8bd8-25fe5b023d4c": {
+   "24": {
+    "why": "The students can afford the green roof; their worry is how heavy wet soil would be on the steel frame.",
+    "where": "The main problem is the sheer weight of the soil and water"
+   }
+  },
+  "5fa2498e-9c6a-5cf1-a1ac-758d35a895b5": {
+   "25": {
+    "why": "East windows might overheat rooms in the morning, so Dr. Aris advises moving air through the central corridor instead.",
+    "where": "You should really focus on maximizing natural ventilation"
+   }
+  },
+  "4c179587-0e5a-53ff-8dad-4c77936c1abc": {
+   "26": {
+    "why": "Lighting sensors were the first idea, but the strong sunlight makes a floor that stores heat more useful.",
+    "where": "we decided to incorporate thermal mass flooring instead"
+   },
+   "27": {
+    "why": "Cooking and appliances create spare warmth, so they plan a system that captures it and reuses it.",
+    "where": "we're installing a heat recovery system there"
+   },
+   "28": {
+    "why": "Solar panels were considered for the balcony but moved to the roof, leaving a planted wall for this space.",
+    "where": "For the balcony, we've opted for a green wall."
+   },
+   "29": {
+    "why": "The north-facing bedroom could be cold, and special windows work better than heavy curtains or extra radiators.",
+    "where": "We're putting triple glazing on those specific windows"
+   },
+   "30": {
+    "why": "The basement will not be lived in, so it holds the tanks that collect rain for toilets and watering.",
+    "where": "we're setting up the rainwater harvesting tanks down there"
+   }
+  },
+  "ab0c016e-3f2f-574f-879d-4aec2d0949a0": {
+   "31": {
+    "why": "Hunting is the tempting guess, but historians first believed the animals guarded camps and warned of danger.",
+    "where": "these early canines were primarily kept for protection"
+   },
+   "32": {
+    "why": "Warmth from fires was an older idea; it is now accepted that rubbish, including thrown-away food, attracted the wolves.",
+    "where": "the accumulation of waste that drew the boldest wolves"
+   },
+   "33": {
+    "why": "Teeth became smaller too, but the lecturer calls the shrinking of the organ inside the skull the biggest change.",
+    "where": "a substantial decrease in the size of the brain"
+   },
+   "34": {
+    "why": "On farms dogs took over the care of animals, herding sheep and cattle and protecting them from wild hunters.",
+    "where": "becoming indispensable for managing livestock"
+   },
+   "35": {
+    "why": "Breeding for jobs is the tempting idea, but the lecturer says weather where dogs lived shaped the first differences.",
+    "where": "the initial physical divergence of dogs was the local climate"
+   },
+   "36": {
+    "why": "Where horses or oxen could not survive, teams of dogs pulled sleds loaded with things people needed to move.",
+    "where": "humans relied heavily on dogs to transport goods"
+   },
+   "37": {
+    "why": "Unlike chimpanzees, a dog will follow a pointing finger to a hidden treat, showing it reads our signals.",
+    "where": "an innate ability to interpret human gestures"
+   },
+   "38": {
+    "why": "Owners talk about jealousy, but the Vienna experiments showed a dog stops cooperating when only its partner is rewarded.",
+    "where": "dogs also possess a distinct sense of fairness"
+   },
+   "39": {
+    "why": "Besides guiding blind people, dogs are trained to smell illnesses such as some cancers on breath or sweat.",
+    "where": "being trained to detect the presence of disease"
+   },
+   "40": {
+    "why": "Genetics matters, but the project is especially studying how what a dog eats affects the ageing mind.",
+    "where": "how a dog's diet impacts its cognitive decline"
+   }
+  },
+  "97778c2e-b221-5a7f-8834-d2998a2950f7": {
+   "1": {
+    "why": "The writer says one home is not enough for a squirrel, which keeps several dreys in its territory.",
+    "where": "A single squirrel does not rely on just one drey"
+   },
+   "2": {
+    "why": "Seeds from cones matter in coniferous forests, but in other woods the squirrel eats nuts, fungi and berries instead.",
+    "where": "In deciduous woodlands, it feeds on nuts like hazelnuts"
+   },
+   "3": {
+    "why": "Squirrels live alone and meet directly mostly at mating time, which agrees with the idea of avoiding contact.",
+    "where": "direct social interaction is generally limited to the breeding season"
+   },
+   "4": {
+    "why": "The passage gives the century when grey squirrels arrived, but no reason for bringing them, such as keeping pets.",
+    "where": "was introduced in the 19th century"
+   },
+   "5": {
+    "why": "The passage states the opposite: in hard weather they stay in the nest for long spells but do not sleep all winter.",
+    "where": "Red squirrels do not hibernate."
+   }
+  },
+  "ef95f365-b3e3-51f2-b723-c7b7d66c09f4": {
+   "6": {
+    "why": "The paragraph lists uses of dreys, and the last one, marked by \"specifically\", concerns looking after babies.",
+    "where": "or specifically for raising young"
+   },
+   "7": {
+    "why": "Instead of one large store, the squirrel buries spare food in many small places spread around.",
+    "where": "in numerous small, scattered locations"
+   },
+   "8": {
+    "why": "Besides tails and calls, squirrels leave a smell behind by rubbing their cheeks on branches, and the passage names this.",
+    "where": "They also use scent marking, rubbing glands on their cheeks"
+   },
+   "9": {
+    "why": "The virus does no harm to greys, but for red squirrels it causes death, described here with one adjective.",
+    "where": "is fatal to red squirrels"
+   }
+  },
+  "05ed42b3-25b6-5c6a-8b8c-dad464f5e4dc": {
+   "10": {
+    "why": "The passage describes how skilfully the animal opens cones for their seeds, then gives a daily figure with \"up to\".",
+    "where": "a single squirrel can process up to 200 pine cones in a day"
+   },
+   "11": {
+    "why": "Grey squirrels have an advantage: they can eat these nuts early, so little is left for the reds.",
+    "where": "they can digest acorns before they are fully ripe"
+   },
+   "12": {
+    "why": "The passage gives a special name, also used for young cats, to the three or four babies in a litter.",
+    "where": "three or four young, which are known as kittens"
+   },
+   "13": {
+    "why": "Seven years is what some reach; the question asks for the usual figure, which is much lower.",
+    "where": "the average lifespan of a red squirrel is around three years"
+   }
+  },
+  "65a05038-c297-59bd-b55c-43b6266a3970": {
+   "14": {
+    "why": "Paragraph A says adverts and local news do not reach young people, whose attention is elsewhere online.",
+    "where": "often fail to penetrate the media bubbles"
+   },
+   "15": {
+    "why": "Paragraph C gives polls, quizzes and question sessions as ways to get followers to take part.",
+    "where": "polls, quizzes, and 'ask a curator' sessions"
+   },
+   "16": {
+    "why": "Paragraph E pictures a curator posting a photo and story of a single lesser-known object each day.",
+    "where": "Each post features a high-quality photograph of a lesser-known object"
+   },
+   "17": {
+    "why": "Paragraph F explains that it is very hard to show a popular post led people to buy tickets.",
+    "where": "establishing a direct correlation between a popular Instagram post"
+   }
+  },
+  "25db102d-2a83-5d94-8ab5-5114f25bf6a3": {
+   "18": {
+    "why": "Pictures, short videos and interaction suit young people's habits; Facebook is described as less effective, not less established.",
+    "where": "aligns perfectly with the media consumption habits of younger demographics"
+   }
+  },
+  "1d47ab44-6c17-5a48-8560-7424e796bbe5": {
+   "19": {
+    "why": "The aim is to make the collection feel human and relevant, not simply to send out information.",
+    "where": "to humanise the collection, making it feel accessible and relevant"
+   }
+  },
+  "db045ebb-4aaa-5225-9e16-0ebc164dec53": {
+   "20": {
+    "why": "Many likes and followers can look like success while bringing no real visits; time and skills are separate difficulties.",
+    "where": "a veneer of engagement that masks a lack of real-world impact"
+   }
+  },
+  "96c66765-cc47-5284-b325-e18360b84281": {
+   "21": {
+    "why": "The last paragraph ties success to a genuine voice linked to the museum's own collection and community role.",
+    "where": "depends heavily on authenticity"
+   }
+  },
+  "74042def-effa-5bbe-abf2-ac259d787f10": {
+   "22": {
+    "why": "The summary follows paragraph C, where successful museums use social media to show their own recognisable character.",
+    "where": "use social media to build a distinct personality"
+   },
+   "23": {
+    "why": "Polls and quizzes are examples of these; the passage names them just before listing the examples.",
+    "where": "Interactive features are also key"
+   },
+   "24": {
+    "why": "Followers who only watched begin to take part, and the passage contrasts \"passive followers\" with a two-word phrase.",
+    "where": "can transform passive followers into active participants"
+   },
+   "25": {
+    "why": "The aim is not just to give out facts but to make objects feel connected to people, so visitors can relate.",
+    "where": "but to humanise the collection"
+   },
+   "26": {
+    "why": "The paragraph ends by saying this human, accessible approach leads to a closer bond with the audience.",
+    "where": "thereby fostering a deeper connection"
+   }
+  },
+  "a72b7c84-89fe-5a75-95e8-60d50f543ac4": {
+   "33": {
+    "why": "The evidence is called inconsistent with mixed results, which is the opposite of clear proof in most cases.",
+    "where": "has been inconsistent"
+   },
+   "34": {
+    "why": "The writer argues the real value may be in shared mealtimes and social growth rather than in scores.",
+    "where": "The true value may lie not in quantifiable academic metrics"
+   },
+   "35": {
+    "why": "Pupils' backgrounds and local context are mentioned, but cities and countryside are never compared.",
+    "where": "differences in study design, local context"
+   },
+   "36": {
+    "why": "The writer calls the money worries reasonable and says policy design must consider them carefully.",
+    "where": "the fiscal concerns raised by opponents are legitimate"
+   }
+  },
+  "ba6fe5c7-b0df-5dbc-8b82-6b8b04d695bb": {
+   "37": {
+    "why": "Some trials found small gains while many found none, so paragraph C presents the research as mixed.",
+    "where": "with decidedly mixed results"
+   }
+  },
+  "c52dec28-9a0c-5127-a06a-e423dfee023c": {
+   "38": {
+    "why": "The writer says looking only at scores and efficiency overlooks social benefits, such as ending the stigma around free meals.",
+    "where": "arguably misses the most transformative potential of UFSM"
+   }
+  },
+  "89ff840d-709c-5668-b699-3d4ddf8ab356": {
+   "39": {
+    "why": "Under the view the paragraph sets against pure results, schools also teach children to be citizens and belong.",
+    "where": "but also how to be citizens in a diverse society"
+   }
+  },
+  "c3be5676-98d2-52f8-b79a-d7b243b1ad23": {
+   "40": {
+    "why": "The writer asks for evaluation that goes beyond scores to wellbeing, friendships, diet and family stress.",
+    "where": "evaluations should incorporate a wider range of indicators"
+   }
+  }
+ }
+}

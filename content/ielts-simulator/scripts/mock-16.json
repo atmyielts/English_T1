@@ -1,0 +1,305 @@
+{
+ "mock": "16",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The photographer is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Good morning, Captured Moments Photography. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'm calling to enquire about your wedding photography packages."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Of course, I'd be happy to go through those with you. Can I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Oliver. Oliver has been written in the answer space."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Good morning, Captured Moments Photography. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'm calling to enquire about your wedding photography packages."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Of course, I'd be happy to go through those with you. Can I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Thanks Oliver. And could I get your surname as well, just to start a file?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's spelled F-A-W-C-E-T-T. I'm just trying to get all our suppliers sorted out early."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "That's always a smart idea. Have you got a specific date set for the wedding yet?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "We have. We originally looked at the 14th of September, but the venue was booked up, so we've settled on the 21st of September."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Ah, September is a beautiful time for a wedding. Where is the ceremony taking place?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "We're getting married at the Riverside Hotel. We looked at a few rustic barns initially, but the hotel just had much better facilities for our older guests."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Excellent choice, I've shot there before. Now, we have three main packages: Standard, Premium, and Deluxe."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, we don't need the Deluxe, but we want a bit more than just the basics. So please put us down for the Premium package."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "The Premium package is very popular. The total cost is £1,500. To secure the date, we require a deposit."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, is that 50 percent upfront? So I'd need to pay £750 today?"
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Actually, we only ask for £250 to lock in the date. The rest is due a month before the wedding."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds very reasonable. And what exactly is included in that package? Do we get a physical album?"
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Yes, you get full day coverage and a large photobook. Most choose leather, but we also offer a lovely canvas option included in the price."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, my fiancée is vegan, so we'll definitely go with the canvas one. It sounds perfect for the style we want anyway."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Not a problem. We also offer some optional extras if you're interested, like a second photographer or a fun photo booth."
+   },
+   {
+    "speaker": "Customer",
+    "text": "We've already hired a photo booth separately, actually. But I noticed on your website you do drone video? We'd love to add that on to capture the grounds."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Fantastic, the aerial shots always look spectacular. How about delivery? Couples usually want to know how long the photos take."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, exactly. How long does it usually take to get the photos back? I know some of our friends waited absolutely ages for theirs."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "We guarantee everything is delivered within 6 weeks. Summer weddings can take 8 weeks, but for September you'll have them in 6."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's great. Just one more thing, what are your cancellation terms? Just in case of any unforeseen emergencies."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "You get a full refund if you cancel at least 90 days before the wedding. Under 30 days, it's non-refundable."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's perfectly fair. Let me just give you my contact number so you can send over the booking form."
+   },
+   {
+    "speaker": "Photographer",
+    "text": "Great. What's the best number to reach you on, Oliver?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My mobile is 07789 554 321. Sorry, wait, I just got a new work phone and I'm mixing them up. My personal number is 07789 554 332."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Centre Manager",
+    "text": "Hello everyone, and welcome to the Oakwood Job Centre. My name is Sarah, and I'm the centre manager here. I'm going to give you a brief overview of the services and workshops we're offering this month to help you get back into work. First, let's talk about our CV workshops. We know many of you struggle with getting your CV noticed by employers. In the past, we focused heavily on formatting and layout, but employers are telling us they want to see relevance above all else. So, this month's sessions are entirely dedicated to tailoring for specific jobs. You'll learn how to match your skills exactly to the job description. Next, our interview practice sessions. These are incredibly popular and a great way to build confidence. We usually hold them in the main hall, but because of the current roof repairs, we've had to move them. We considered using meeting room 3, but it's just too small for the group sizes, so for the time being, all interview practice is being conducted online. You'll need to register on our website to get the video link. Now, regarding apprenticeship vacancies. We have a fantastic new scheme starting with several local engineering firms. Historically, these apprenticeships were strictly for school leavers only. However, I'm pleased to announce that this specific initiative has been broadened, so it's open to anyone over 16, regardless of your background or previous education. We also offer training grants for those looking to upskill or change careers. If you're interested in financial support, please don't just download and complete a form from the website—that will just delay things. You must speak to an advisor first to check your eligibility, and they will guide you through the paperwork. Finally, for general careers advice, our drop-in clinic has changed its hours. We used to run this on Tuesday mornings, but we found many people couldn't make it. So, we've shifted it to Thursday evenings from 5 to 7 pm."
+   },
+   {
+    "speaker": "Centre Manager",
+    "text": "Before we finish, I want to highlight some specific events coming up later this month. If you look at the timetable on the noticeboard, you'll see we have an IT Skills workshop on the 12th of May. This is for absolute beginners. We provide the computers, but you will need to bring a password—sorry, I mean a notebook—to write down all the login details and tips we give you. Then, on the 15th of May, we're running a Confidence Building seminar. This is a full-day event, and while we provide tea and coffee during the breaks, we don't have catering facilities on site, so please remember to bring lunch with you. Moving on to the 20th of May, there's a special presentation on Retail Apprenticeships. Several local store managers will be here to talk about opportunities in their shops. They've requested that attendees bring a photograph of themselves to attach to their registration files, which helps them remember who they've spoken to during the networking session. On the 25th of May, we have a First Aid Certificate course. This is a highly practical session, and you'll be moving around a lot, kneeling on the floor and so on, so it's essential that you wear comfortable clothing. Don't come in a suit! Lastly, on the 30th of May, we have a seminar on Starting a Business. This is run by a local entrepreneur who will share his journey. He's very interactive and likes to do group discussions, so he's asked everyone to come prepared with a question to ask him during the session. That covers the main events. I'll be around for the next hour if anyone wants to chat individually."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "Come in, have a seat. So, you're planning your comparative essay on modern short stories."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes. Originally, we thought about looking at cultural context in post-war stories. But we realised that's too broad. So instead, we've decided to focus on narrative structure."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. We were looking at how time is manipulated, but character development seemed a bit too subjective to measure effectively."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Narrative structure is a solid choice. How many stories are you planning to compare? You don't want to overcomplicate things."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We thought about covering six stories, three from each author, to make sure we meet the word count."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Actually, I'd strongly advise against that. It's not about the word count, but rather that fewer texts allow for much deeper analysis. Two or three stories in total is plenty."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, okay. That makes sense. We'll stick to three stories then. Now, for the authors, we initially wanted to use Raymond Carver as our primary example."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but after reading more recent works, we changed our minds. George Saunders uses structure in a much more experimental way, which fits our theme better."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Saunders is excellent for this. Are you comparing him with Alice Munro?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We considered Munro, but we're actually going to use her as a secondary reference rather than the main comparison."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good. So, what specific elements of their style are you finding difficult to analyze?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, the use of dialogue is pretty straightforward to contrast. But the shifting perspectives... I mean, jumping between different characters' points of view is really tricky to pin down in an essay."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I agree. We thought unreliable narrators would be the hardest part, but actually, the shifting perspectives are much more complex to map out."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It requires careful reading, yes. How are you going to organize the essay itself?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "At first, we were going to organize it thematically, going through both authors together under different headings."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we realized that might get confusing. So we're going to structure it by contrasting the two authors directly—looking at Saunders first, then comparing the other author against him."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a very clear approach. Let's look at the specific stories you've chosen."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "So, let's discuss the themes you've identified in the specific stories. What about 'The Winter Guest'?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, on the surface, it seems to be about family conflict, given the arguments between the brothers."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Mm, but actually, if you look closer, the driving force of the narrative is isolation. The physical setting cuts them off from the world, which forces the conflict."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "You're right. Let's go with isolation as the core theme there."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I agree. And what about 'Silver Screen'?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That one is fascinating. It heavily features modern gadgets and screens, so you'd think technology is the main theme."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But the technology is just a trigger for the protagonist's flashbacks. The whole story is really an exploration of memory and how we reconstruct the past."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. Now, for 'Dust and Echoes', I was leaning towards aging, since the main character is reflecting on his long life."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I'm not so sure. The tension mostly comes from his interactions with the wealthy landowners versus the workers. Isn't it more about social class?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, actually, you make a good point. The economic divide is definitely the central issue there. Let's use that."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good analytical skills there. What's next? 'The Last Shift'?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes. This one is quite dark. The protagonist is forced into retirement, which brings up themes of aging again."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I think aging is the undeniable focus here. The physical decline of the character mirrors the decline of the factory."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Agreed. We'll definitely use aging for that one."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "And your final story, 'Broken Glass'?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Originally, I thought this was a classic tale of betrayal, because of the stolen money."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But the money was stolen by his own sister. The emotional weight of the story relies entirely on their relationship breaking down."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, so family conflict is the real heart of the narrative. The theft is just the catalyst."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. You have a very solid foundation for this essay."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Welcome to today's microbiology lecture. Today, we're going to examine one of the most significant medical breakthroughs of the twentieth century: antibiotics. We'll look at their origins, how they actually operate on a cellular level, and finally, the growing global crisis of antimicrobial resistance. Let's start by looking at the early history and discovery. Long before modern medicine, human beings still tried to treat infections, often with surprising success. You might have read that ancient Egyptians used honey on cuts, or that various cultures relied on specific herbs. But interestingly, historical records and archaeological evidence show that several ancient civilizations routinely took soil from the ground and packed it directly into infected wounds. They didn't understand the microbiology behind it, of course, but this dirt contained naturally occurring, antibiotic-producing bacteria. Fast forward to 1928, and we come to Alexander Fleming's famous discovery of penicillin. The popular myth is that he left his laboratory window open and a magical spore blew in. In reality, while he was studying staphylococcus bacteria, he had carelessly left a culture plate uncovered on his workbench. A fungal spore landed on it, grew into a mold, and began secreting a substance that killed the surrounding bacteria. It was a complete accident. Despite this incredible breakthrough, penicillin wasn't immediately available at your local pharmacy. It took over a decade before scientists Howard Florey and Ernst Chain figured out how to isolate and purify the compound. Initially, pharmaceutical companies simply weren't interested in the financial risk. What finally pushed the drug into mass production wasn't the demands of civilian healthcare, but rather the urgent requirements of the military during the Second World War. They desperately needed a way to treat soldiers dying from infected battlefield wounds. Moving on to our second section: how do these drugs actually function? The brilliance of antibiotics lies in their selective toxicity—meaning they kill bacterial cells without harming human cells. They achieve this by targeting structural differences between the two. For instance, human cells do not have a rigid outer layer, but bacteria absolutely depend on one to survive. So, one major class of antibiotics, which includes penicillin, works by breaking down this protective membrane. Once that barrier is compromised, the bacterial cell simply bursts and dies. Alternatively, if a drug doesn't attack the outer structure, it might target internal cellular processes. Some antibiotics are designed to interfere with the bacteria's ability to generate energy. However, the most common alternative method is to block the ribosomes. By doing this, the drug effectively halts the manufacture of vital proteins. Without these essential building blocks, the bacteria cannot grow, repair themselves, or replicate. Unfortunately, the very effectiveness of these drugs has led to our current crisis, which brings me to the rise of antibiotic resistance. How exactly does this happen? Well, it's a basic principle of evolution. When a population of bacteria multiplies, occasionally a spontaneous mutation occurs in their genetic code. Most of these random changes are harmless or even detrimental to the bacteria, but every so often, one specific change gives a bacterium the ability to survive an antibiotic attack. This natural evolutionary process is being drastically accelerated by human behavior. We often blame doctors for overprescribing pills for viral infections, like the common cold, where antibiotics are completely useless. However, an even bigger driver of resistance is the massive volume of antibiotics used in agriculture. Across the globe, farmers routinely feed these drugs to perfectly healthy livestock simply to promote faster growth. This creates a perfect, massive-scale breeding ground for resistant strains. The consequences of this are severe, especially in healthcare settings. While community-acquired infections are certainly rising, the most terrifying threat for health professionals is the rapid spread of superbugs within clinical environments. Hospitals are particularly vulnerable because they house patients with weakened immune systems, and these highly resistant strains can make routine surgeries or cancer treatments extremely dangerous. So, looking ahead to future strategies, what are we doing about this crisis? Developing entirely new classes of antibiotics is incredibly expensive and scientifically difficult; we haven't discovered a major new class in decades. Therefore, researchers are looking back at older, alternative therapies. One highly promising area of study is phage therapy. Phages are essentially viruses that have naturally evolved to hunt and destroy specific types of bacteria. By harnessing these, we might be able to treat infections that no longer respond to conventional chemical drugs. Finally, while science looks for new treatments, prevention remains our absolute best defense. You might think public health campaigns would focus on developing better diets to boost natural immune systems. But actually, global health authorities stress that the most effective strategy is simply maintaining rigorous hygiene. Simple, everyday practices like thorough handwashing in hospitals and homes can drastically reduce the spread of these resistant pathogens before they ever cause an infection. Alright, next week we will explore..."
+   }
+  ]
+ }
+}

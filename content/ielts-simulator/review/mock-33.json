@@ -1,0 +1,381 @@
+{
+ "mock": "33",
+ "units": {
+  "194440e6-f723-5558-98ba-849215277610": {
+   "1": {
+    "why": "The man gives his surname and then spells it letter by letter, ending with a double T.",
+    "where": "my surname is Fawcett. I'll spell that for you"
+   },
+   "2": {
+    "why": "He says he works in the HR department there; your shop is only the florist he is ringing.",
+    "where": "I'm from the HR department at Bridges"
+   },
+   "3": {
+    "why": "Anniversaries are mentioned first, but he says this time the flowers are for a senior director who is leaving work.",
+    "where": "this time it's for a retirement"
+   },
+   "4": {
+    "why": "The party is on the 26th, but he wants the flowers to arrive two days earlier so they can be set up.",
+    "where": "we'd actually like the flowers delivered a bit earlier, on the 24th"
+   },
+   "5": {
+    "why": "Flowers normally go to reception, but the receptionist will be away, so he asks for another room.",
+    "where": "Could you have them taken directly to the boardroom instead?"
+   },
+   "6": {
+    "why": "He rules out lilies because she dislikes them, then suggests the flower that is her favourite.",
+    "where": "perhaps some yellow roses, as they're her absolute favorite"
+   },
+   "7": {
+    "why": "The large one might take up too much table space, so he picks the size below it.",
+    "where": "Let's go with the medium one"
+   },
+   "8": {
+    "why": "He dictates a short note that thanks her for how she has led the team over the years.",
+    "where": "Thank you for your outstanding leadership"
+   },
+   "9": {
+    "why": "Fifty-five pounds is the usual price; the discount for local businesses brings it lower.",
+    "where": "bringing it down to forty-five pounds"
+   },
+   "10": {
+    "why": "He first gives his personal mobile, then corrects himself: the work number ends in 333, not 321.",
+    "where": "The work mobile is 07789 554 333"
+   }
+  },
+  "f7528cb2-153b-559d-a682-de8b8ec5ceac": {
+   "11": {
+    "why": "Watering is handled by maintenance staff and greenhouse routines start next month, which leaves putting name tags on new plants.",
+    "where": "your primary focus will be plant labelling"
+   }
+  },
+  "a3b5002a-bc03-5ed1-8991-7e53199236a8": {
+   "12": {
+    "why": "Guessing is ruled out, and sending people to the office was the old rule. Now volunteers look answers up on their phones.",
+    "where": "we now want you to use the garden app on your smartphones"
+   }
+  },
+  "28017d90-6b5d-57e5-a24d-251c7bc3e57f": {
+   "13": {
+    "why": "Boots are only recommended and green shirts are for permanent staff. The word \"must\" is used for one item.",
+    "where": "you must wear your name badges at all times"
+   }
+  },
+  "ff7ee0a9-ab72-5034-a460-79b2605d4e05": {
+   "14": {
+    "why": "It used to be beside the cafe, which was too noisy. The East Gate has the staff room, a different place.",
+    "where": "We've recently moved it behind the glasshouses"
+   }
+  },
+  "5f46b0e6-088f-576f-9770-91233989ab4e": {
+   "15": {
+    "why": "Mistakes in Latin names have been embarrassing, so new labels must be checked letter by letter before the signs go in.",
+    "where": "the most important thing is to ensure the spelling is correct"
+   },
+   "16": {
+    "why": "The job in the Tropical House is not watering: a morning check is needed because the misters sometimes fail.",
+    "where": "checking the humidity levels"
+   },
+   "17": {
+    "why": "Old copies show closed paths, so visitors asking for directions must be given the updated one.",
+    "where": "Please make sure you hand out the new map"
+   },
+   "18": {
+    "why": "The thorns are very sharp this year, so hands need protection while pruning the roses.",
+    "where": "absolutely essential that you wear thick gloves"
+   },
+   "19": {
+    "why": "Water should go straight onto the soil, because wetting this part of a seedling can cause fungal disease.",
+    "where": "avoid getting the leaves wet"
+   },
+   "20": {
+    "why": "The public come in at 10, but ticket checkers must be ready half an hour before that.",
+    "where": "at your station, ready to go, by 9.30 am"
+   }
+  },
+  "b7e385ce-1712-590a-989d-d53a33f70082": {
+   "21": {
+    "why": "Being easy to get from the greenhouse was considered but was not the reason. A lot had already been written about it.",
+    "where": "there's a wealth of existing literature on its water retention"
+   }
+  },
+  "924d2ab5-8c0a-535c-985d-3677323fa2c5": {
+   "22": {
+    "why": "One student first worried about acid, but the pH tested fine. The mix simply held water for too long.",
+    "where": "It didn't drain fast enough"
+   }
+  },
+  "7c5cabea-d8c6-59fc-8537-fbbbdb828d75": {
+   "23": {
+    "why": "Dr. Aris suggests lighting first, then agrees with Emma that longer gaps between watering would copy drought better than changing lamps.",
+    "where": "Extending the dry periods between watering"
+   }
+  },
+  "62f40ea2-79db-58bd-8531-086857a0017f": {
+   "24": {
+    "why": "The leaves stayed green, so nothing changed colour there. The shock came from looking below the soil.",
+    "where": "The root growth was completely stunted"
+   }
+  },
+  "cef582dd-8f25-51ee-8291-f1dfb22711a6": {
+   "25": {
+    "why": "Temperature was the first idea, but the climate control is broken, so they switch to how dry the air is.",
+    "where": "let's look at humidity levels instead"
+   }
+  },
+  "e47b12df-d30f-55d3-af3c-44eedfe379e2": {
+   "26": {
+    "why": "Fertiliser is suggested and rejected: the Agave's roots have run out of room, so they need bigger containers.",
+    "where": "We really need to move them into larger containers"
+   },
+   "27": {
+    "why": "Drooping Sedum is blamed on poor drainage, so grit and sand will be added to their growing mix.",
+    "where": "use a sandier soil for them"
+   },
+   "28": {
+    "why": "Spraying is rejected because of fungus; moving the plants to a lower shelf will protect them from the grow lights.",
+    "where": "let's just increase the shade they get"
+   },
+   "29": {
+    "why": "Bushy Sage loses a lot of water through its leaves, so some of the growth will be cut off.",
+    "where": "we should probably cut them back a bit"
+   },
+   "30": {
+    "why": "Pests were seen on one plant, so these are moved to a quarantine tent away from all the others.",
+    "where": "We'll isolate them in the quarantine tent"
+   }
+  },
+  "82cc9383-38ca-50d4-baa4-965bb9472cdf": {
+   "31": {
+    "why": "Shallow, branching roots can take in rain at the top of the ground before heat dries it up.",
+    "where": "quickly absorb moisture right at the surface"
+   },
+   "32": {
+    "why": "Besides water, deep roots collect these from the subsoil, since wind erosion has often removed them from the top layer.",
+    "where": "extracting essential minerals that are often depleted"
+   },
+   "33": {
+    "why": "Some roots swell like tubers and hold water and food for months or years.",
+    "where": "the roots act as a massive storage facility"
+   },
+   "34": {
+    "why": "The outer skin has a thick layer that looks like dust but is really a secretion that keeps moisture in.",
+    "where": "is covered in a thick, waxy layer"
+   },
+   "35": {
+    "why": "Early botanists thought the hairs caught dew, but thermal imaging shows they reflect sunlight and cool the plant.",
+    "where": "they actually provide crucial shade"
+   },
+   "36": {
+    "why": "Small leaves also cut evaporation, but the physical damage mentioned here comes from the strong desert air.",
+    "where": "Small leaves drastically reduce the damage caused by wind"
+   },
+   "37": {
+    "why": "Animals are attracted to the stored water, so many leaves have changed into points that hurt grazers.",
+    "where": "leaves that have been evolutionarily modified into spines"
+   },
+   "38": {
+    "why": "The seeds do not sprout at once; they wait in the soil, sometimes for decades, until heavy rain.",
+    "where": "they remain dormant in the soil"
+   },
+   "39": {
+    "why": "Insects are unpredictable in deserts, and the red tube-shaped flowers suit a beak.",
+    "where": "evolved to be pollinated by birds"
+   },
+   "40": {
+    "why": "The creosote bush's roots let out substances that work as a weedkiller, so no other seeds sprout nearby.",
+    "where": "release specific chemicals into the surrounding soil"
+   }
+  },
+  "11e86532-55e5-5e58-a65a-0b1e74ca6aba": {
+   "1": {
+    "why": "The first paragraph says the basic needs, such as cutting and closing wounds, never changed, although the tools themselves did.",
+    "where": "The fundamental requirements have remained constant"
+   },
+   "2": {
+    "why": "The Pompeii sets were mainly bronze. Steel is linked to Sushruta in India, not to the Romans.",
+    "where": "Made predominantly of bronze, these Roman instruments"
+   },
+   "3": {
+    "why": "Paré brought back a method that already existed in ancient times, so he could not have been the first to use it.",
+    "where": "revived and popularised the ancient method of using ligatures"
+   },
+   "4": {
+    "why": "Once germs were understood, tools had to be sterilised, and porous wooden or ivory handles could not be cleaned properly.",
+    "where": "with their porous surfaces and crevices, were no longer suitable"
+   },
+   "5": {
+    "why": "The da Vinci system is given as an example of a robotic system, but nothing compares how widely different systems are used.",
+    "where": "such as the da Vinci Surgical System"
+   }
+  },
+  "661c2424-45af-5a31-9ae2-d575bbeb18cf": {
+   "6": {
+    "why": "The word \"predominantly\" shows that most of the Roman tools found there were this metal.",
+    "where": "Made predominantly of bronze"
+   },
+   "7": {
+    "why": "Instead of burning wounds with a hot iron, Paré tied off each bleeding vessel.",
+    "where": "using ligatures, or threads, to tie off individual blood vessels"
+   },
+   "8": {
+    "why": "Lister showed that cleaning with carbolic acid meant far fewer patients became infected after an operation.",
+    "where": "dramatically reduced post-operative infections"
+   },
+   "9": {
+    "why": "The handles named in the passage are wood or this other natural material; the sentence already gives wood.",
+    "where": "The traditional wood or ivory-handled tools"
+   }
+  },
+  "4ee47e5e-997d-52f1-8a5c-6461ae0a915d": {
+   "10": {
+    "why": "Sushruta's book listed more than a hundred and twenty instruments, many of them his own designs.",
+    "where": "catalogued over 120 distinct surgical instruments"
+   },
+   "11": {
+    "why": "Before Paré, surgeons stopped bleeding by burning the wound with this heated metal object.",
+    "where": "sealing them with a hot iron"
+   },
+   "12": {
+    "why": "Lister used this to clean wounds, instruments and hands, and infections after operations fell sharply.",
+    "where": "using carbolic acid to clean wounds, instruments"
+   },
+   "13": {
+    "why": "The surgeon controls these, and their movements can be more exact than a human hand.",
+    "where": "control robotic arms that can make movements of greater precision"
+   }
+  },
+  "e90b2c21-e666-5b6b-a5ae-46688de7961c": {
+   "14": {
+    "why": "Erlang's formulas were first made for telephone network traffic and only later used to staff call centres.",
+    "where": "originally developed to model telephone network traffic"
+   },
+   "15": {
+    "why": "This paragraph says waiting feels different to each person and gives ways to change that feeling, such as music or callbacks.",
+    "where": "the experience of waiting is subjective"
+   },
+   "16": {
+    "why": "Shrinkage counts paid hours when agents are at work or on the payroll but unable to take calls.",
+    "where": "percentage of paid time that agents are not actually available"
+   },
+   "17": {
+    "why": "Because simple queries now go to chat and self-service, agents are turning into expert advisers.",
+    "where": "transforming their role from simple query handlers to expert consultants"
+   }
+  },
+  "cb54443b-201a-522e-8d74-de9a5913de4b": {
+   "18": {
+    "why": "The relationship is \"non-linear\": losing a few agents can add far more waiting than expected, especially near full capacity.",
+    "where": "the non-linear relationship between staffing and service"
+   }
+  },
+  "6b69091e-746f-5f4c-bed5-4d55a165f5b8": {
+   "19": {
+    "why": "Confusing menus or no route to a person can irritate callers so that more of them hang up.",
+    "where": "a higher rate of abandoned calls"
+   }
+  },
+  "65662c59-c6c7-5503-b42d-fbb1369a3c64": {
+   "20": {
+    "why": "An estimate helps only when it is reasonably accurate; waiting much longer than promised makes things worse.",
+    "where": "an underestimate can worsen the experience"
+   }
+  },
+  "8023f427-b4f4-5b1c-9eeb-aed9d6cb2b67": {
+   "21": {
+    "why": "Easy questions are handled elsewhere, so the calls that reach people tend to be harder. Nothing says agents will disappear.",
+    "where": "concerning more complex, sensitive, or intractable problems"
+   }
+  },
+  "b70d3fc0-4cb4-5a8e-a46e-70a5222582ad": {
+   "22": {
+    "why": "Forecasting call patterns is done by advanced computer programs.",
+    "where": "relies on sophisticated software to forecast call patterns"
+   },
+   "23": {
+    "why": "The software studies records of past calls to predict how busy each short period will be.",
+    "where": "analysing historical data to predict demand"
+   },
+   "24": {
+    "why": "Shrinkage is paid time when staff are not free to handle contact from customers.",
+    "where": "not actually available to handle customer interactions"
+   },
+   "25": {
+    "why": "Learning activities are listed among the reasons agents are away from the phones.",
+    "where": "scheduled breaks and training sessions"
+   },
+   "26": {
+    "why": "Time off that nobody arranged in advance is the unexpected item in the list.",
+    "where": "team meetings and unplanned absences"
+   }
+  },
+  "c908ca29-7f5a-5a68-82b5-f11534636e04": {
+   "33": {
+    "why": "The writer calls that view \"dangerously incomplete\", because platform design and community norms also shape how people behave.",
+    "where": "mistaking a single, highly visible variable"
+   },
+   "34": {
+    "why": "\"Admittedly\" introduces the other side: the writer agrees that many studies connect anonymous posting with trolling and hate speech.",
+    "where": "the evidence linking anonymity to negative online behaviour is substantial"
+   },
+   "35": {
+    "why": "Whistleblowers are praised for exposing wrongdoing, but their accuracy is never compared with that of people who give their names.",
+    "where": "a critical tool for whistleblowers exposing corporate malfeasance"
+   },
+   "36": {
+    "why": "The writer argues that the way a space is built matters more than names, so that is where solutions should come from.",
+    "where": "The design of the environment, not the mere presence or absence"
+   }
+  },
+  "7c96b581-cbd8-5454-9636-edc6db369605": {
+   "37": {
+    "why": "The complaint is that one visible factor gets all the blame. The harm itself is admitted later, so it is not ignored.",
+    "where": "mistaking a single, highly visible variable for the complex interplay"
+   }
+  },
+  "3d9bd2e2-fcf8-596f-bc43-7752ed5ad2e5": {
+   "38": {
+    "why": "These people need to speak without being identified, or they could face prison or worse, and what they say matters.",
+    "where": "enabling speech that is necessary but risky"
+   }
+  },
+  "f090f7e3-578e-5120-84a4-1baa55981da8": {
+   "39": {
+    "why": "Names are said to matter less than how a platform is built and moderated. User purpose is important but added \"beyond\" that.",
+    "where": "a far more powerful determinant of behaviour: the architecture"
+   }
+  },
+  "bde8b2fd-4054-5bda-82d8-a9a820a47084": {
+   "40": {
+    "why": "Giving up anonymity is called a failure of imagination; the task is to build spaces that keep its benefits and limit harm.",
+    "where": "This is fundamentally a design challenge"
+   }
+  },
+  "4eaf3cdc-95b1-5f7f-ae04-9bc92e678880": {
+   "27": {
+    "why": "Many people blame anonymity alone for bad behaviour online. The writer calls this a simplistic diagnosis that leaves out other causes.",
+    "where": "mistaking a single, highly visible variable for the complex interplay of factors"
+   },
+   "28": {
+    "why": "The paragraph explains the 'online disinhibition effect': without faces, voices or consequences, people hold themselves back less.",
+    "where": "lowers a person's psychological barriers to behaving in ways they would not offline"
+   },
+   "29": {
+    "why": "Here the writer accepts that the harm is real, both for the people attacked and for public discussion, which loses voices.",
+    "where": "manifesting as severe psychological distress for its targets and a broader chilling effect that can silence valuable voices"
+   },
+   "30": {
+    "why": "The paragraph gives examples of people who need anonymity to speak safely, such as patients, whistleblowers and dissidents. Artists are only one short example, so the heading about artistic expression is too narrow.",
+    "where": "they represent a fundamental utility of anonymity as a protective shield, enabling speech that is necessary but risky"
+   },
+   "31": {
+    "why": "The writer says the debate ignores the strongest influence on behaviour, which is how the platform is built: its rules, moderation and what it rewards.",
+    "where": "largely ignoring a far more powerful determinant of behaviour: the architecture of the digital space itself"
+   },
+   "32": {
+    "why": "Two anonymous forums can behave very differently because their users want different things. Astrophysicists who share a scientific purpose keep themselves in order.",
+    "where": "a shared commitment to scientific advancement provides a self-regulating force"
+   }
+  }
+ }
+}

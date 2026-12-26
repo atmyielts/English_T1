@@ -1,0 +1,44 @@
+{
+ "mock": "05",
+ "options": {
+  "528f9a24-9ee6-59f4-a15a-3dcd09e67709": [
+   "The claim that money would be better spent elsewhere",
+   "Two competing views of what schools are for",
+   "Ways of improving the quality of school meals",
+   "Inconclusive research into the effect on learning",
+   "Benefits of eating together that figures cannot show",
+   "Parents' objections to means-tested meals",
+   "How supporters justify feeding every pupil",
+   "An issue too often reduced to a simple choice"
+  ]
+ },
+ "keys": {},
+ "notes": {
+  "528f9a24-9ee6-59f4-a15a-3dcd09e67709": {
+   "27": {
+    "why": "The writer says people present the debate as only two options, expensive meals for all or cheaper help for some. This hides the real question about the aims of the policy.",
+    "where": "The debate is often framed as a binary choice"
+   },
+   "28": {
+    "why": "The paragraph gives the reasons used by people who want free meals for all: better concentration, calmer classes and less cost for families.",
+    "where": "Proponents typically build their case on a foundation of educational and social benefits."
+   },
+   "29": {
+    "why": "Some studies found small improvements in test scores, but many found no clear link. The quality of meals is only one possible reason for this, not the topic of the paragraph.",
+    "where": "Numerous studies have attempted to quantify the impact of universal provision on test scores, with decidedly mixed results."
+   },
+   "30": {
+    "why": "Critics say it is wrong to pay for the meals of rich children. They would prefer to use the money for things such as more teachers or counselling.",
+    "where": "an inefficient use of taxpayer money that could be more effectively deployed in targeted interventions"
+   },
+   "31": {
+    "why": "The writer describes social gains from a shared meal, such as friendship and less shame, which are hard to measure. Means-tested meals are mentioned, but nothing is said about parents objecting to them.",
+    "where": "These outcomes are difficult to capture in a spreadsheet but are central to a child's overall wellbeing."
+   },
+   "32": {
+    "why": "One view sees schools as places that produce good results and workers. The other sees them as communities where children learn to live together. The paragraph compares these two views.",
+    "where": "the debate over school lunches is a proxy for a larger conversation about the fundamental purpose of schooling"
+   }
+  }
+ }
+}

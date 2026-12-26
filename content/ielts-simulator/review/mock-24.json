@@ -1,0 +1,381 @@
+{
+ "mock": "24",
+ "units": {
+  "5b48c8ba-b0f9-5d4e-9d2d-e63a95eee003": {
+   "1": {
+    "why": "Arthur spells his surname, and when the receptionist asks about the ending, he confirms a double T.",
+    "where": "It's Garnett. That's spelled G-A-R-N-E-T-T."
+   },
+   "2": {
+    "why": "He gives the house number and road, then spells the road name: M-A-R-L-O-W-E, with an E at the end.",
+    "where": "It's 14 Marlowe Road. That's M-A-R-L-O-W-E."
+   },
+   "3": {
+    "why": "He first gives the code ending 3RX, then corrects himself because he has only just moved in.",
+    "where": "The new postcode is PE8 4RX."
+   },
+   "4": {
+    "why": "The door has a basic cylinder lock now, but that is what he is replacing. His insurer wants a stronger type.",
+    "where": "I need to upgrade it to a mortice lock"
+   },
+   "5": {
+    "why": "Standard and 1-star are listed too, but he asks for the highest level of protection.",
+    "where": "put me down for the 3-star one, please"
+   },
+   "6": {
+    "why": "Two keys come with the lock. He needs more for three teenagers and the cleaner, and says the total extra.",
+    "where": "So I'll need four extra keys altogether."
+   },
+   "7": {
+    "why": "The earlier time of 1.15 is too rushed because he is at the office in the morning.",
+    "where": "Let's go with 2.30"
+   },
+   "8": {
+    "why": "The usual call-out fee is 60 pounds, but his postcode is in the local zone, so it is lower.",
+    "where": "it's reduced to 45 pounds"
+   },
+   "9": {
+    "why": "He asks about cash, but technicians carry no change, so payment is by card when the work is done.",
+    "where": "we ask that you pay by debit card"
+   },
+   "10": {
+    "why": "He did not search online. Someone living near him used the company for a window lock and recommended it.",
+    "where": "My neighbour used your company last month"
+   }
+  },
+  "350aad29-07df-592d-85c0-0e1677854b4d": {
+   "11": {
+    "why": "Recruiting volunteers continues and the move already happened last year; the main aim now is about thrown-away appliances.",
+    "where": "significantly reduce electronic waste in the local area"
+   }
+  },
+  "9a67351b-350a-54e0-a2eb-0e66b4faa21d": {
+   "12": {
+    "why": "Turning up on the day caused long queues. The website gives information only, so a slot needs a phone call.",
+    "where": "they must phone the centre in advance"
+   }
+  },
+  "3c9a083a-7cab-5848-b6d6-b0b21b1eb212": {
+   "13": {
+    "why": "Screws and fuses are free, but for a broken motor or cable visitors must supply the part themselves.",
+    "where": "visitors are required to bring their own replacement parts"
+   }
+  },
+  "29d281ce-4ffe-596c-83bc-62ac291adcd6": {
+   "14": {
+    "why": "No exam is needed and gloves are mainly for woodwork. The strict rule is a check before anything is plugged in.",
+    "where": "every electrical item is checked by the head supervisor"
+   }
+  },
+  "b0b0ce8f-8df1-5902-960e-6e3ab05c9628": {
+   "15": {
+    "why": "The receptionist records items brought in. The website is a different job, done by the IT person.",
+    "where": "updating the database with details of what items have been brought in"
+   },
+   "16": {
+    "why": "No repair skills are needed for this role, but the person must make visitors feel welcome.",
+    "where": "you must have a friendly attitude"
+   },
+   "17": {
+    "why": "General Fixers mend wooden furniture and also children's playthings. Bicycles were dropped because they took too much space.",
+    "where": "also fixing broken toys that children bring in"
+   },
+   "18": {
+    "why": "Glue, screws and sandpaper are provided, but fixers must bring things such as hammers from home.",
+    "where": "you do need to bring your own tools from home"
+   },
+   "19": {
+    "why": "The clothing team patches holes and tears and replaces these on coats and shirts, though not zippers.",
+    "where": "replacing missing buttons on coats and shirts"
+   },
+   "20": {
+    "why": "Sewing machines are available, but the needlework is small and detailed, so volunteers need to see well.",
+    "where": "you really should have good eyesight"
+   }
+  },
+  "71fd6efc-46d7-5b26-a4d2-f4971783eb66": {
+   "21": {
+    "why": "Planned obsolescence was the first idea, but they switched to another topic before handing in the proposal.",
+    "where": "we changed it to consumer attitudes towards warranties before we submitted the proposal"
+   }
+  },
+  "c5bf5151-f999-5507-b6c0-5e54543c229c": {
+   "22": {
+    "why": "Easier data was only an assumption. Dr. Aris's notes say a direct comparison shows the effect on nature better.",
+    "where": "highlights the environmental impact much more clearly"
+   }
+  },
+  "0be7a211-3575-5419-bbb7-222467826ffe": {
+   "23": {
+    "why": "Liam expected low price to be the reason, but was surprised that people often choose disposables to stay clean.",
+    "where": "consumers actively prefer disposable options for hygiene reasons"
+   }
+  },
+  "3bce5f50-dd1a-5e19-b523-f4c741d8973a": {
+   "24": {
+    "why": "Phones and small electronics change too quickly and could distort results, so they pick a different group.",
+    "where": "Let's go with kitchen appliances then."
+   }
+  },
+  "c3511169-5dd2-577c-8398-45411a632180": {
+   "25": {
+    "why": "A survey would be quick but shallow, so they plan group discussions where people can handle the products.",
+    "where": "We should probably run focus groups instead."
+   }
+  },
+  "79cfdd25-e53e-58e7-bc4e-94204891df27": {
+   "26": {
+    "why": "The toothbrush is a sealed unit, and opening it to change a battery makes it hard to keep water out.",
+    "where": "maintaining water resistance becomes a massive problem"
+   },
+   "27": {
+    "why": "A lamp is mechanically simple, but visible screws and clips would spoil its smooth, attractive look.",
+    "where": "preserving the visual appeal is the main hurdle"
+   },
+   "28": {
+    "why": "Finding parts is suggested first, but a badly repaired dryer could catch fire, so protecting users comes first.",
+    "where": "Safety has to be the top priority there."
+   },
+   "29": {
+    "why": "Weight is one worry, but they decide the bigger problem is software becoming out of date after hardware repairs.",
+    "where": "The hardware repair is useless if the software isn't supported."
+   },
+   "30": {
+    "why": "Blades and shaking are mentioned, but vibration is not on their list, so they choose the problem with components.",
+    "where": "sourcing standardized parts is incredibly difficult for repair shops"
+   }
+  },
+  "ffe24790-5474-52f6-a7f0-1c80755ba9ad": {
+   "31": {
+    "why": "In the 1920s, makers secretly agreed that these should burn out after a thousand hours.",
+    "where": "intentionally reduce the operational life of lightbulbs"
+   },
+   "32": {
+    "why": "The car company did not improve engines or safety. It changed how cars looked each year, so older ones seemed outdated.",
+    "where": "introducing superficial, annual changes to a vehicle's design"
+   },
+   "33": {
+    "why": "During the economic crisis of the 1930s, some economists believed repeat buying would create jobs.",
+    "where": "the period known as the Depression"
+   },
+   "34": {
+    "why": "Phones and laptops are stuck together instead of screwed, so opening them to repair is very hard.",
+    "where": "companies now predominantly assemble these devices using strong glue"
+   },
+   "35": {
+    "why": "A computer may work well, but once updates stop it cannot run the newest programs.",
+    "where": "can no longer run the newest software"
+   },
+   "36": {
+    "why": "People upgrade not from need but to keep their position in others' eyes, as new gadgets signal success.",
+    "where": "simply to maintain their social status"
+   },
+   "37": {
+    "why": "Thrown-away electronics create this dangerous rubbish, much of which is sent to developing countries.",
+    "where": "mountains of highly toxic e-waste"
+   },
+   "38": {
+    "why": "The media talk about plastics, but for electronics the lecturer says mining these does the most damage.",
+    "where": "it is the aggressive mining of metals"
+   },
+   "39": {
+    "why": "Campaigners want laws that force companies to share spare parts, manuals and tools with the public.",
+    "where": "pass comprehensive repair laws"
+   },
+   "40": {
+    "why": "Instead of make, use and throw away, products should be taken apart and their materials used again.",
+    "where": "we must transition to a circular economy"
+   }
+  },
+  "5cacfb43-502d-5ce6-b299-6cf3c23846ef": {
+   "1": {
+    "why": "The passage calls the high-wheeled bicycle hard to get on and dangerous, as a sudden stop could throw riders.",
+    "where": "it was difficult to mount and notoriously unsafe"
+   },
+   "2": {
+    "why": "Skill in making hollow gun barrels was used to make the light steel tubes for bicycle frames.",
+    "where": "perfectly suited to manufacturing the lightweight tubular steel needed for frames"
+   },
+   "3": {
+    "why": "The passage says bicycle makers did not invent this method; their factories only improved it, so it was not first developed there.",
+    "where": "was not invented by bicycle makers"
+   },
+   "4": {
+    "why": "Doctors are listed among people who used bicycles, but nothing says how many preferred them to horses.",
+    "where": "Professionals like postmen, doctors, and police officers also adopted the bicycle"
+   },
+   "5": {
+    "why": "Fitness and environmental interest, and also the 1973 oil crisis, are given, so concern for nature was not the only cause.",
+    "where": "The 1973 oil crisis forced a reconsideration of car dependency"
+   }
+  },
+  "66d867b0-9982-540f-b929-c1d91e21a28c": {
+   "6": {
+    "why": "The 1885 machine had a diamond-shaped frame made from this hollow, light form of metal.",
+    "where": "a diamond-shaped frame of tubular steel"
+   },
+   "7": {
+    "why": "The method later made famous by car makers, where products are built in stages, was improved in bicycle factories.",
+    "where": "the assembly line approach later famously adopted by the automotive sector"
+   },
+   "8": {
+    "why": "Because cycling let people travel further cheaply, they no longer had to pay for homes close to work.",
+    "where": "workers were no longer forced to live in expensive housing close to their jobs"
+   },
+   "9": {
+    "why": "Besides caring about nature, people in the 1970s became keen on keeping their bodies healthy.",
+    "where": "new interest in physical fitness and environmentalism"
+   }
+  },
+  "f47bf89d-efe4-5158-a106-5d4369c7b26c": {
+   "10": {
+    "why": "The boom in bicycle making improved these parts, which help wheels turn with less effort.",
+    "where": "the refinement of ball bearings for smoother rotation"
+   },
+   "11": {
+    "why": "The passage says cycling gave women new freedom to move around and challenged old social rules.",
+    "where": "the bicycle was a tool of emancipation"
+   },
+   "12": {
+    "why": "A sudden problem with fuel supply that year made people question how much they relied on cars.",
+    "where": "The 1973 oil crisis forced a reconsideration of car dependency"
+   },
+   "13": {
+    "why": "This kind of bicycle uses a small motor to help with pedalling, making long or hilly trips easier.",
+    "where": "the electric bicycle, or e-bike, which uses a small motor"
+   }
+  },
+  "580c56b3-b471-50da-8d2f-1c71eacd7591": {
+   "14": {
+    "why": "Paragraph A gives money reasons and also environmental, ethical and reputation reasons for cutting waste.",
+    "where": "A convergence of pressures—including rising operational costs, heightened environmental awareness"
+   },
+   "15": {
+    "why": "Paragraph C explains that daily specials can use up extra ingredients before they go out of date.",
+    "where": "daily 'specials' advertised on chalkboards or digital displays"
+   },
+   "16": {
+    "why": "Paragraph D says frequent small deliveries can give small local producers a chance to work with restaurants.",
+    "where": "open up opportunities for restaurants to work with smaller, local producers"
+   },
+   "17": {
+    "why": "Paragraph F notes that some owners fear cheap leftover meals could weaken how their brand is seen.",
+    "where": "some restaurateurs worry about potential brand dilution"
+   }
+  },
+  "db10e10b-e1ee-5651-b3bb-39ad34a34a76": {
+   "18": {
+    "why": "The software forecasts how many guests will come and what they will order, so chefs do not prepare too much.",
+    "where": "these algorithms can predict with remarkable accuracy how many patrons to expect"
+   }
+  },
+  "662196b1-e9e2-5856-89fb-bc140d55f868": {
+   "19": {
+    "why": "Specials are a way to sell food that is still good but will soon reach its expiry date.",
+    "where": "utilising surplus ingredients that are nearing their expiry date"
+   }
+  },
+  "9d868f32-1c1c-53fe-89e2-49e6657455ea": {
+   "20": {
+    "why": "The one drawback given is that smaller, frequent deliveries can cost more to transport. Storage needs and spoilage actually fall.",
+    "where": "it can sometimes lead to slightly higher transport costs"
+   }
+  },
+  "28abcc5f-b853-52d9-a9de-273ec8210c1f": {
+   "21": {
+    "why": "The worry is that discounted meals might lower the value of the restaurant's name, not that the food is bad.",
+    "where": "some restaurateurs worry about potential brand dilution"
+   }
+  },
+  "e8835f76-fa4f-5ced-897b-03e82438159b": {
+   "22": {
+    "why": "By studying past sales, weather and events, AI can produce this reliable estimate of future business.",
+    "where": "employ artificial intelligence to produce a highly reliable demand forecast"
+   },
+   "23": {
+    "why": "Chefs plan dishes so that peelings, offcuts and tough pieces are all used instead of thrown away.",
+    "where": "A practice often termed 'menu engineering'"
+   },
+   "24": {
+    "why": "Staff learn to serve the right amounts, which means less food is left on customers' plates.",
+    "where": "precise portion control to minimise what is left on plates"
+   },
+   "25": {
+    "why": "A supportive atmosphere among staff encourages them to suggest ways of wasting less.",
+    "where": "Creating a supportive kitchen culture"
+   },
+   "26": {
+    "why": "Some restaurants reward teams that reach their waste targets, using programmes named at the end of paragraph E.",
+    "where": "Some restaurants have even implemented incentive schemes"
+   }
+  },
+  "d759a316-b368-5473-8f69-370ca07146a4": {
+   "27": {
+    "why": "Paragraph B explains why scientists have used animals: related species share basic brain and behaviour systems.",
+    "where": "The traditional justification for using non-human subjects rests on the principle of biological continuity."
+   },
+   "28": {
+    "why": "Paragraph C says language, self-reflection and culture have no animal equivalent, so such states cannot be copied.",
+    "where": "the profound cognitive and social differences between humans and even our closest primate relatives"
+   },
+   "29": {
+    "why": "Paragraph D accepts the criticism partly, then defends using animals to study basic brain circuits.",
+    "where": "to dismiss all animal research on these grounds would be an overstatement"
+   },
+   "30": {
+    "why": "Paragraph E says mental suffering is hard to measure or reduce, and studies often deliberately cause it.",
+    "where": "its application in psychology presents unique difficulties"
+   },
+   "31": {
+    "why": "Paragraph F says inbreeding and dull, sterile housing may make results from laboratory animals misleading.",
+    "where": "This issue of low ecological validity"
+   },
+   "32": {
+    "why": "Paragraph G presents brain scans, computer models and cell cultures as newer ways to study the human mind.",
+    "where": "a surge in powerful alternative methodologies"
+   }
+  },
+  "11caffc9-021a-50c8-ba29-3af90e021ef7": {
+   "33": {
+    "why": "The writer says animals help map shared basic circuits but remain poor models of full human experience.",
+    "where": "Animal models have been instrumental in mapping these basic circuits"
+   },
+   "34": {
+    "why": "The writer says the framework has reduced some problems but cannot solve the central contradiction.",
+    "where": "a persistent ethical paradox that the Three Rs cannot fully resolve"
+   },
+   "35": {
+    "why": "Breeding and bare housing can change animals so much that findings may not apply outside the laboratory.",
+    "where": "housed in an artificially sterile and stimulus-poor environment"
+   },
+   "36": {
+    "why": "Computer models are listed among several alternatives, but the writer never ranks one as the most promising.",
+    "where": "Sophisticated computational models can simulate neural networks"
+   }
+  },
+  "9fc1092f-edcd-5695-9f25-f801c3c31ed6": {
+   "37": {
+    "why": "Critics say human language, self-awareness and culture make the gap too wide for rats or monkeys to stand in.",
+    "where": "too vast to ignore"
+   }
+  },
+  "402822f6-a56d-58d4-92a0-06695ce1e0f6": {
+   "38": {
+    "why": "The writer separates copying a whole human experience from studying the brain mechanisms that animals share with us.",
+    "where": "investigating the underlying neurobiological components that may contribute to it"
+   }
+  },
+  "a9f01c51-9067-5b57-bc6b-998331461546": {
+   "39": {
+    "why": "Inbred animals raised in empty surroundings develop differently, so they are unlike wild members of their own species.",
+    "where": "making them unrepresentative even of their own species in the wild"
+   }
+  },
+  "d28bf535-cb6a-5339-b030-f252afbba166": {
+   "40": {
+    "why": "The final paragraph asks for each case to be justified according to the question and the other methods available.",
+    "where": "The value of an animal model is not absolute"
+   }
+  }
+ }
+}

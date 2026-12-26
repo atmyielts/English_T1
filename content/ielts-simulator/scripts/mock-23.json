@@ -1,0 +1,273 @@
+{
+ "mock": "23",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The administrator is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Good morning, Harmony Music Centre. How can I help?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Hi there. I'm calling to arrange some piano lessons for my son."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Wonderful. Could I take your first name to start?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Good morning, Harmony Music Centre. How can I help?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Hi there. I'm calling to arrange some piano lessons for my son."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Wonderful. Could I take your first name to start?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Thanks, Mark. And your surname, please?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "It's Hayward. Let me spell that for you. It's H-A-Y-W-A-R-D."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Great, I've got that. How old is your son?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "He turned 8 last month. My older daughter is 10, but she already plays the flute, so this is just for him."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Ah, I see. Is he starting from scratch?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "He's a complete beginner. We only just bought a keyboard for the house, so he hasn't had any formal instruction yet."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "That's fine. We offer 45-minute classes, but 30 minutes is best for his age."
+   },
+   {
+    "speaker": "Parent",
+    "text": "Yes, half an hour sounds perfect. He can get a bit restless if things drag on too long."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Do you have any specific requirements for the teacher's style?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Well, I was originally thinking someone with a classical background, but actually, no, he really loves jazz music. So a teacher who specializes in that would be fantastic."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "We have a teacher named Sarah who specializes in that. She usually asks students to practice five days a week."
+   },
+   {
+    "speaker": "Parent",
+    "text": "Five days might be a bit tough with his school schedule. Could we aim for 4 days instead? I think that's more realistic for us."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "I'll note that down. Would you like to book a trial session?"
+   },
+   {
+    "speaker": "Parent",
+    "text": "Yes, please. Do you have anything available next week? Maybe Thursday the 15th of October?"
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Let me check. Yes, she has a slot on the 15th."
+   },
+   {
+    "speaker": "Parent",
+    "text": "Oh, sorry, I just remembered I'm travelling for work that day. Let's make it the 17th instead, that's the Saturday. Morning would be ideal."
+   },
+   {
+    "speaker": "Administrator",
+    "text": "Saturday the 17th is available. Regarding fees, a single lesson is £25, but a block of ten is £22 per lesson."
+   },
+   {
+    "speaker": "Parent",
+    "text": "That sounds very reasonable. We'll definitely do the block booking if the trial goes well. By the way, is there parking available at the centre?"
+   },
+   {
+    "speaker": "Administrator",
+    "text": "We don't have our own car park, unfortunately. It's much easier to park behind the library. It's just a two-minute walk from there."
+   },
+   {
+    "speaker": "Parent",
+    "text": "Behind the library, got it. I know exactly where that is. Is there anything specific he needs to bring to his first lesson?"
+   },
+   {
+    "speaker": "Administrator",
+    "text": "We provide sheet music. Just make sure he brings a notebook for his practice tasks."
+   },
+   {
+    "speaker": "Parent",
+    "text": "A notebook. No problem at all, I'll make sure he has one in his bag. Thanks for all your help."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Club Director",
+    "text": "Welcome everyone to the Oakridge Youth Club! I'm Sarah, the club director, and I'm thrilled to see so many new faces today. Before you explore the facilities, I need to go over a few basic rules. First, let's talk about food. You might remember from old brochures that we used to restrict food strictly to the lounge area. However, we've updated that policy. You can now eat your snacks wherever you like, provided you take responsibility and put your trash in the bins. So, making sure you clean up after yourself is the main rule now. Next, regarding our sports equipment. If you want to use the basketballs or table tennis gear, please don't just take them. We used to have a sign-out sheet, but people kept forgetting to use it. Now, you just need to leave your membership card with the staff member at the front desk, and they'll hand over whatever you need. We also expect everyone to respect the space. If there's an issue with behavior, we don't jump straight to calling your parents or suspending you—though we will if it's serious. Usually, our first step is to give you a verbal warning to ensure you understand the rules. Finally, I want to mention our mentoring sessions. While some older members use this time to talk about career plans, the primary reason we run these sessions is actually to help you with your school homework. We have volunteer tutors available to assist with math and science."
+   },
+   {
+    "speaker": "Club Director",
+    "text": "Now, let's look at our after-school activities schedule for this term. We've tried to offer a mix of sports, arts, and technology. On Mondays, we have basketball in the Sports Hall. We supply all the balls, but please ensure you wear proper footwear. We cannot let you on the court in street shoes, as it damages the floor. Tuesdays are for the Art Workshop in Room 3. You don't need to worry about buying expensive paint from home, because all materials are provided by the club. Just bring your creativity! Wednesday is Coding Club in the Computer Lab. This is very popular, and we only have fifteen computers. Because space is limited, you must book in advance if you want to attend. On Thursdays, the Drama Group meets on the Main Stage. They're not just playing theater games right now; they are currently working hard, preparing for a festival that will take place next month. Friday evenings are for relaxing with our weekly Movie Night. We used to hold this in the lounge, but it got too crowded, so now we screen the films in the library. It starts at 6:00 pm sharp. Finally, on Saturdays, we have our Outdoor Adventure trips. You'll need to bring a packed lunch for these, and make sure you meet at the entrance by 9:00 am so we can catch the bus together."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Dr. Patel, thanks for meeting with us to discuss our social work research project on youth mentoring."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "You're welcome. Have you narrowed down the specific focus of your study yet?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, originally we thought about looking at how mentoring affects academic grades. But we realised that's been done a lot. Instead, we want to measure changes in participants' self-esteem and social confidence."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. We feel that's a more foundational issue for at-risk youth."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "I agree. That's a strong angle. And how are you planning to find your participants?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "At first, we were going to approach local high schools."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but the administrative approval process for schools takes months. So we've decided to partner with local community youth centres. They're much more accessible."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good practical decision. Now, because you're working with vulnerable minors, we need to talk about confidentiality."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We're planning to use pseudonyms for all the teenagers in our final report."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That's standard practice, yes. But my main concern is how you handle the audio recordings. You must ensure all digital files are kept on an encrypted, password-protected drive, not just on your personal laptops."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, right. I hadn't thought about the physical storage. We'll set that up today."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Speaking of the background research, Liam, how is the literature review going?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Um, it's a bit frustrating. There are plenty of articles out there, so volume isn't the issue. The problem is that most of the major studies were published over a decade ago. It's hard to find recent data."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "You might need to look at international journals for newer publications. Finally, what's your target sample size?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We were hoping to conduct thirty interviews to get a broad perspective."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Thirty is quite ambitious for a single term. You'd barely scratch the surface with each person. I'd strongly suggest cutting that in half to fifteen, so you can do in-depth qualitative analysis."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That makes sense. Let's go with fifteen then. We can spend more time on each transcript."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, let's look at the specific mentoring activities we're evaluating. We need to categorize our expectations for each one."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Let's start with sports coaching. I assumed this would be the best for building teamwork."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, looking at the pilot data, the most striking thing is how quickly the teenagers open up to their mentors during sports. It builds trust most rapidly compared to sitting in a room."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Mm, I see your point. Physical activity breaks down barriers. What about academic tutoring?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, the community centres love offering it. But the feedback shows it often suffers from low attendance. The kids just see it as more schoolwork."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's a shame. Now, arts and crafts seems to be a different story. The centres say they always have a waiting list for those sessions."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, it's highly popular. The issue there is that materials are expensive, and they constantly struggle to find the budget to keep it running."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So funding is the main hurdle. What did you find out about career shadowing?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I originally thought it would be hard to organize. But the real challenge is that the adults volunteering for this need very specific guidance on how to interact with at-risk youth. It requires specialized volunteer training before they can start."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That makes sense; they aren't trained social workers. Lastly, the peer support groups."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "These are fascinating. While long-term behavioral changes take time, these groups show the most measurable short-term results. You can see a boost in communication skills after just a few sessions."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Excellent. So we'll track these five activities and see if our interviews align with these initial observations."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. Let's draft the interview questions next."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Welcome to this week's lecture on adolescent development. Today, we're going to examine a crucial aspect of the teenage years: the influence of peer relationships. We'll look at how our understanding of this topic has evolved, the methods we use to study it today, and some of the most recent findings in the field. Let's start by looking at historical perspectives on adolescence. If we go back to the early twentieth century, the pioneering psychologists in this field didn't actually pay much attention to social circles. Instead, the dominant belief was that the primary driver of adolescent behaviour was simply biology. Researchers were convinced that physiological changes and hormones dictated almost everything a teenager felt and did. Some people today assume these early researchers focused heavily on the influence of parents, but in reality, it was almost entirely about internal physical factors. When those early theorists did occasionally consider the role of friends, their view was overwhelmingly negative. Rather than seeing peer groups as a supportive network, adults generally viewed them as a primary source of conflict. The assumption was that when teenagers gathered together, it would inevitably lead to rebellion, friction at home, and arguments with authority figures. The idea that peers could be a positive influence just wasn't considered. Another major flaw in these older developmental models was their incredibly narrow focus. Researchers typically observed teenagers in Western, industrialised societies and assumed that the patterns they saw were universal human traits. What they completely overlooked was how culture shapes the transition to adulthood. They factored in variables like age and sometimes gender, but they entirely missed how different societal traditions and community structures alter the teenage experience. Moving on to modern research methods, I want to discuss how we actually gather data on peer influence today. We've largely moved beyond the simple, retrospective surveys of the past. One highly effective method we currently use requires teenagers to maintain daily diaries. Instead of asking them to remember what happened last month, we have them log every social interaction at the end of each day, which gives us a much more accurate picture of their daily encounters. We also rely heavily on observational techniques. Now, you might expect that researchers would want to watch teenagers in their natural habitat, like a school cafeteria or a local park. However, there are simply too many unpredictable variables in those settings. Therefore, we actually get much more reliable, standardised data when we bring the participants into a laboratory. In this controlled environment, we can set up specific social scenarios and observe exactly how the teenagers react. Furthermore, the last decade has seen a massive shift towards incorporating medical technology into our sociological research. For instance, we now frequently ask participants to engage in computer games that simulate social inclusion or exclusion. While they make these social choices, we use MRI machines to monitor their brain. We used to just track changes in heart rate or blood pressure, but looking directly at neurological activity tells us exactly which areas are reacting to peer pressure. So, what have these modern methods taught us? Let's look at some key findings. Well, the traditional idea that peers only encourage bad habits is completely outdated. In fact, we now know that friends frequently push each other towards positive risk-taking. We often associate that term with dangerous behaviour, but in a supportive peer group, it means stepping out of your comfort zone, like volunteering to lead a difficult project, or trying out for a sports team when you're afraid of failing. Another crucial finding relates to mental well-being during stressful periods. When teenagers face difficult life events, such as a family illness or moving to a new city, we've found that having just one close, high-quality friendship significantly boosts their resilience. It doesn't necessarily improve their academic grades during the crisis, as some parents hope, but it dramatically increases their ability to bounce back from emotional setbacks. Conversely, the effects of social rejection are severe and immediate. If a teenager feels excluded or ostracised by their peer group, we don't just see a drop in their mood. We actually see a sharp decline in their motivation. This is a fascinating and troubling finding; when they feel left out, they simply stop trying, losing their drive in both academic settings and extracurricular activities. Finally, looking ahead to the future of this field, we need to expand our focus once again. We now know a tremendous amount about how friends influence teenagers, and we already have decades of extensive data on the impact of parents. Therefore, the next major phase of our research team's project will examine the role of siblings. The way brothers and sisters influence each other's social development during the teenage years remains surprisingly poorly understood, and we hope to change that. That concludes the main part of today's lecture. Next week, we will..."
+   }
+  ]
+ }
+}

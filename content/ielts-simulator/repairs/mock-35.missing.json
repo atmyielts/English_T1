@@ -1,0 +1,55 @@
+{
+ "mock": "35",
+ "options": {
+  "e7a095cf-7ff2-5f6b-bc5a-953c99bb5f2c": [
+   "Equally useful ways to spend the year nearer home",
+   "The emotional strain of a year without structure",
+   "Advice on choosing a trustworthy travel company",
+   "How a year off is said to help students",
+   "Doubts about whether the benefits last",
+   "The pressure that parents place on young people",
+   "Opportunities that depend on family income",
+   "What is lost when adventure becomes a product"
+  ]
+ },
+ "keys": {
+  "e7a095cf-7ff2-5f6b-bc5a-953c99bb5f2c": {
+   "matches": {
+    "ac_rg_qg_01_27": "iv",
+    "ac_rg_qg_01_28": "vii",
+    "ac_rg_qg_01_29": "ii",
+    "ac_rg_qg_01_30": "viii",
+    "ac_rg_qg_01_31": "i",
+    "ac_rg_qg_01_32": "v"
+   }
+  }
+ },
+ "notes": {
+  "e7a095cf-7ff2-5f6b-bc5a-953c99bb5f2c": {
+   "27": {
+    "why": "The paragraph gives the arguments of people who support gap years: students grow up, become more motivated and get better first-year grades.",
+    "where": "Proponents of the gap year present a compelling case."
+   },
+   "28": {
+    "why": "Rich students can pay for travel and volunteer programmes, while others may have to work in low-paid local jobs. Money decides what kind of year they have.",
+    "where": "the opportunity to undertake such activities is often dictated by socioeconomic status"
+   },
+   "29": {
+    "why": "Without the routine of school and family, some students feel lonely, lost and anxious. The pressure in this paragraph comes from society in general, not from parents.",
+    "where": "the abrupt removal of the familiar structures of school and family life can lead not to liberation, but to feelings of isolation and disorientation"
+   },
+   "30": {
+    "why": "Companies now sell ready-made gap years, and real contact with other cultures disappears. The writer criticises this business but gives no advice about choosing a company.",
+    "where": "genuine cultural immersion and spontaneous challenge are often replaced by a sanitised product"
+   },
+   "31": {
+    "why": "The writer says that a job, an internship or local volunteering can be just as good as travelling abroad.",
+    "where": "these can be achieved through various means that do not require an overseas flight"
+   },
+   "32": {
+    "why": "Students may do better in their first year, but there is little proof that the advantage continues. The good effects may become weaker with time.",
+    "where": "the evidence for a sustained long-term advantage is less conclusive"
+   }
+  }
+ }
+}

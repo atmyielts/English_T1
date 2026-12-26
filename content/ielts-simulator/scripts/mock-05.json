@@ -1,0 +1,317 @@
+{
+ "mock": "05",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good afternoon, The Riverside Restaurant, how can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'd like to book a table for a family celebration next month."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good afternoon, The Riverside Restaurant, how can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'd like to book a table for a family celebration next month."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Mark. And could you give me your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Hayward. That's spelled H-A-Y-W-A-R-D. Just to be clear, it's not Wood at the end, it's Ward."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, I've got that. Now, what date were you looking at for the booking?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I was originally looking at Thursday the 12th, but my sister can't make that day, so we'll go for the 14th of November instead."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "The 14th of November. Let me just check our availability... Yes, we have plenty of space. How many people will be in your party?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "We initially thought there'd be 10 of us, but my cousins are coming now, so please put us down for 12 people altogether."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Twelve people, wonderful. Do you have any specific seating preferences for the group?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I know your outdoor terrace is lovely, but it might be a bit chilly in November, so could we have a large table by the window instead?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "A window seat for twelve. I'll add a note to your booking right now."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, you mentioned this is for a family celebration. What's the exact occasion?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's for my dad's birthday... actually no, sorry, it's his retirement party. We already celebrated his birthday there last year, so I got confused."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "A retirement party, how lovely. We can arrange a complimentary cake for him. Are there any dietary requirements we should know about?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "That would be great. As for food, there are no nut allergies, but my wife is vegetarian. My nephew doesn't eat seafood, but he'll just choose a meat dish."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Noted. For groups of twelve, we usually recommend choosing from our set menus. We have a standard or a premium option."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I had a look online. I think the standard looks fine... actually, let's do the premium menu. It's a special occasion after all, so we might as well treat ourselves."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Excellent choice. Now, to secure the booking, we do require a deposit. Usually it's 10 pounds per person, which would be 120 pounds."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, okay. Do I need to pay the full 120 pounds over the phone right now?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "No, because you're booking for a Sunday lunch, we just take a flat fee of 60 pounds to hold the table. You can pay the rest on the day."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds perfect. I can transfer that online. What payment reference should I use?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Please use the reference RIVER20... oh, wait, my mistake, the system just updated. It's RIVER22. Just put that in the payment notes."
+   },
+   {
+    "speaker": "Customer",
+    "text": "RIVER22. Got it. And finally, you probably need a contact number for the booking?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, a mobile number would be best, just in case we need to reach you on the day."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure. My mobile is 0412 885... wait, I just got a new work phone. Let me give you my personal one. It's 0412 885 903."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "0412 885 903. Perfect. We look forward to seeing you on the 14th, Mark."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "HR Manager",
+    "text": "Good morning, everyone, and welcome to Stanton's Department Store. I'm Sarah, the HR manager. First, let's talk about scheduling. The store opens to the public at 9:00 am. We used to ask staff to arrive at 8:30 for morning setup, but we found that was a bit too early, so your required arrival time is now 8:45 am. Please make sure you're clocked in by then. Next, I want to cover our returns policy. You'll get a lot of people bringing items back. If they have their receipt, you can go ahead and offer a full cash refund. However, if a customer wants to return an item without a receipt, you cannot give them cash back; instead, you must issue store credit. Just scan their ID to process that. Now, dealing with customer complaints is another big part of the job. If a customer is visibly angry or upset, don't try to apologize and resolve it yourself. Your first step should always be to escalate the issue to a floor manager. They are trained to handle these situations. You'd only call security immediately if someone is actually being physically aggressive, which is very rare. Moving on to a perk of the job, your staff discounts. I know you're all eager to use this. In the past, we activated this immediately after orientation. However, our updated policy means the discount becomes available after one month of employment. You don't have to wait until your three-month probationary period is over, which is nice. Finally, for this section, let's discuss product knowledge. You need to know what you're selling. We don't do this through weekly staff meetings, those are strictly for discussing sales targets. And while you will be shadowing senior staff, that's mainly to learn how to operate the tills. For actual product knowledge, you'll be required to complete modules through our online portal. You can do this during your quiet periods on the floor."
+   },
+   {
+    "speaker": "HR Manager",
+    "text": "Alright, let's move on to the specific responsibilities within different departments. If you look at the handout I've given you, you'll see a table outlining what's expected. For those of you assigned to Clothing, your main daily task will be restocking the shelves and racks. But a key requirement here is making sure you use the correct hangers. We have different styles for different brands, and mixing them up makes the displays look messy. Over in Electronics, you'll spend a lot of time demonstrating products to customers. It's a very interactive department. Because of this, your key requirement is to constantly check the batteries in our display models. There's nothing worse than trying to show off a new gadget and finding it's completely dead. Now, if you're working in Homeware, checking inventory is a big part of your day, as items are often stored in the back room. But your primary main task will actually be arranging the displays. We change the dining and bedding setups weekly, so you'll need a good eye for detail there. In the Cosmetics department, your main task is offering samples to customers walking by. It's a great way to drive sales. However, the absolute key requirement in this area is hygiene. You must sanitize your hands and use disposable applicators for every single customer, no exceptions. Finally, for those stationed at the Customer Service Desk, your main task is processing refunds and exchanges. This can get quite busy, especially after the holidays. The most important key requirement here is patience. You'll be dealing with people who might be frustrated, so keeping a calm and patient demeanor is essential."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, Liam, we need to finalize the site analysis for our energy-efficient housing project before Dr. Aris arrives."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Let's review the Riverside plot. Originally, I thought we chose it because the land was relatively cheap compared to the city center."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, the cost was pretty standard for that area."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, really? Then why did we lock it in so quickly?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "The real deciding factor was the optimal solar exposure. It faces perfectly south, which is absolutely essential for our passive heating strategy."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Mm, true. I forgot about the orientation. And looking at the local building regulations, I was expecting strict limits on the building height."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We checked that last week, but they're quite relaxed about height in that specific zone."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So what was the major hurdle then?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "What really caught me off guard were the insulation requirements. They demand a much higher R-value than the national average, which changes our wall thickness."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, that means thicker walls and less internal floor space. Speaking of materials, we need to settle on the main structural frame. We were planning to use cross-laminated timber, right?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We were, but we realised the lead time for delivery is just too long. It would delay the whole construction schedule by a month."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's a problem. So what's the alternative?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Instead, we've changed our minds to recycled steel. It's locally sourced and available immediately from the supplier."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Good point. Now, what about the roof? I'm worried about the green roof concept. It's not the installation cost that's the issue, though that is quite high."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly, we have the budget for it. The main problem is the sheer weight of the soil and water when it rains."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, the structural load might be too much for our current steel frame to support safely."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Hello both. I overheard you discussing the roof structure. Have you considered how the overall shape affects airflow through the building?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Hi Dr. Aris. We thought about adding more windows on the east side to help with cross-breeze."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That would increase light, certainly, but it might cause severe overheating in the mornings. You should really focus on maximizing natural ventilation through the central corridor. That will reduce your reliance on air conditioning."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Ah, I see. We can adjust the internal layout to create a wind tunnel effect from the front door to the back."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Exactly. Now, let's look at the specific energy-efficient features you're allocating to different areas. What's the plan for the living room?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, for the living room, we initially considered smart sensors for the lighting to save electricity."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But since it gets so much direct sunlight through those south-facing windows, we decided to incorporate thermal mass flooring instead."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, it'll absorb the heat during the day and slowly release it at night when the temperature drops."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent use of passive solar principles. And what about the kitchen?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "The kitchen generates a lot of excess warmth from cooking and appliances."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So, we're installing a heat recovery system there. It will capture that wasted energy and use it to warm the fresh air coming into the rest of the house."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Very efficient. Moving on to the south-facing balcony, I assume you want to utilize that space carefully."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. We originally wanted to put solar panels there to maximize the sun exposure."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, we looked at the angles, and the roof is much better for solar panels. For the balcony, we've opted for a green wall."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, it provides natural shading in the summer and significantly improves the local air quality around the outdoor seating."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "A green wall is a very nice touch, and visually appealing too. What about the master bedroom on the north side? It might get quite cold in winter."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Um, yes, we noticed that in the thermal modeling."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We're putting triple glazing on those specific windows to prevent heat loss. It's much more effective than just relying on heavy curtains or extra radiators."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good decision. Finally, the basement. How does that fit into the energy plan?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We're not using it for living space, so we're setting up the rainwater harvesting tanks down there."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, keeping them underground keeps the water cool and saves valuable space in the garden."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "And we can pump that water up for flushing toilets and irrigation during dry spells."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That sounds like a very solid, comprehensive plan. Just make sure you detail the costings for the final presentation next week."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. In today’s anthropology lecture, we’re going to examine one of the most significant inter-species relationships in human history: the domestication of dogs. We'll look at how wolves transitioned into our closest companions, and how their roles have shifted as human societies have evolved. Let's begin with the early theories of domestication. For a long time, the prevailing view was that early hunter-gatherers actively captured wolf pups and tamed them. Now, you might assume these early humans wanted hunting companions, since wolves are apex predators. However, archaeological evidence suggests our ancestors were already highly efficient hunters. Instead, the initial belief among historians was that these early canines were primarily kept for protection. The idea was that they would alert the camp to approaching danger or keep larger predators at bay. However, modern science has largely overturned this 'active adoption' hypothesis. The current consensus favors the 'self-domestication' theory. According to this model, early humans didn't seek out wolves; rather, the wolves came to us. As humans began to establish semi-permanent camps, they created something new in the environment. While some researchers previously suggested the animals were seeking warmth from human fires, it is now widely accepted that it was the accumulation of waste that drew the boldest wolves to the edges of human settlements. By scavenging on our discarded food scraps, these less aggressive wolves gained a survival advantage. Over generations, this proximity to humans led to profound physical changes, a phenomenon known as 'domestication syndrome'. You're probably familiar with the external changes—floppy ears, curled tails, and a reduction in overall body size. But the internal changes were just as dramatic. While their teeth certainly became smaller, the most significant anatomical alteration was a substantial decrease in the size of the brain. Because they no longer needed the complex neurological processing required for coordinating pack hunts in the wild, their cranial capacity shrank by about sixteen percent compared to their wild ancestors. Moving on, let's look at how the role of dogs changed when humans transitioned from nomadic hunter-gatherers to settled farmers, around ten thousand years ago. This agricultural revolution meant that humans were now staying in one place and cultivating the land. While cats were eventually domesticated to keep rodent populations down around grain stores, dogs took on a different set of responsibilities. They transitioned from being camp scavengers and occasional hunting partners to becoming indispensable for managing livestock. They were trained to herd sheep and cattle, keeping the flocks together and defending them from the very wild predators they had descended from. This period also marks the beginning of distinct breed diversification. Today, we have hundreds of dog breeds, and it's tempting to think that early farmers selectively bred them purely for specific tasks, like herding or guarding. But actually, genetic studies indicate that the primary factor driving the initial physical divergence of dogs was the local climate. Dogs that migrated with humans to the Arctic developed thick double coats and compact bodies to conserve heat, while those in arid, desert regions evolved sleek coats and long limbs to dissipate heat. As human trade networks expanded, dogs took on another crucial, though often overlooked, role. In regions where the terrain was too harsh or the environment too cold for horses or oxen to survive, humans relied heavily on dogs to transport goods. Harnessing multiple dogs to sleds allowed indigenous populations to move essential supplies and trade items across vast, frozen distances, long before the invention of mechanized transport. Finally, I want to touch on the modern era and current cognitive research. Today, dogs are primarily kept as companions, but scientists are increasingly fascinated by their minds. For instance, while chimpanzees are our closest genetic relatives, they perform quite poorly on tests of human social cues. Dogs, on the other hand, possess an innate ability to interpret human gestures. If you point at a hidden treat, a dog will naturally follow the direction of your finger—a complex cognitive leap that even human infants take months to develop. Furthermore, our understanding of canine emotional intelligence is expanding. We've long known that dogs can experience basic emotions like fear and joy, and many owners will swear their dogs feel jealousy. But recent behavioral experiments at the University of Vienna have demonstrated that dogs also possess a distinct sense of fairness. In these studies, if two dogs were asked to perform the same trick, but only one received a reward, the unrewarded dog would quickly stop cooperating and refuse to look at the experimenter. This deep connection with humans is also being utilized in innovative ways in the medical field. Beyond their traditional roles as guide dogs for the visually impaired, dogs' extraordinary olfactory systems are now being deployed in clinical settings. They are being trained to detect the presence of disease—such as certain types of cancer and even viral infections—often identifying the chemical markers in a patient's breath or sweat long before conventional blood tests can. Looking to the future, the focus of canine research is shifting towards longevity. The ambitious Canine Aging Project is currently tracking thousands of dogs across their lifespans. While genetics obviously play a massive role in how a dog ages, the researchers are particularly focused on analyzing how a dog's diet impacts its cognitive decline in its senior years. By understanding what nutritional factors keep a dog's mind sharp, we might even uncover clues about human aging. So, as we can see, the journey from wild wolf to modern dog is a fascinating reflection of our own history."
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "mock": "16",
+ "repairs": [
+  {
+   "unit": "2fdb9236-48f7-54b2-81da-5ac65effaae0",
+   "q": "38",
+   "op": "add_answers",
+   "values": [
+    "resistant strains"
+   ],
+   "reason": "The lecture says \"these highly resistant strains\"."
+  },
+  {
+   "unit": "2fdb9236-48f7-54b2-81da-5ac65effaae0",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "phages"
+   ],
+   "reason": "The lecture calls them phages."
+  },
+  {
+   "unit": "f3bb5f80-80cb-54d3-8185-b2562b9ea9dc",
+   "q": "1",
+   "op": "replace_text",
+   "old": "A ranger's first duty of the day is to patrol their section of trail.",
+   "new": "A ranger checks the weather forecast and safety equipment before going out on patrol.",
+   "reason": "The old statement could be judged False as well as True."
+  },
+  {
+   "unit": "f2528abb-cc4d-580f-a7aa-bcb9335daac7",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "challenge"
+   ],
+   "reason": "\"challenge\" alone is complete."
+  },
+  {
+   "unit": "f2528abb-cc4d-580f-a7aa-bcb9335daac7",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "reports"
+   ],
+   "reason": "\"reports\" alone is complete."
+  },
+  {
+   "unit": "647c15d2-cdab-5d73-9b8e-d53df4d287cf",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "nesting site"
+   ],
+   "reason": "\"nesting site\" is complete."
+  },
+  {
+   "unit": "647c15d2-cdab-5d73-9b8e-d53df4d287cf",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "15",
+    "15 km",
+    "15km",
+    "15 kilometers"
+   ],
+   "reason": "Same figure."
+  },
+  {
+   "unit": "5e66bd5d-610a-5953-8ccb-6ad2b5c6b9e8",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "preemptive management"
+   ],
+   "reason": "Unhyphenated spelling."
+  },
+  {
+   "unit": "passage-3",
+   "op": "replace_text",
+   "old": "the Fields Medal in mathematics",
+   "new": "the Abel Prize in mathematics",
+   "reason": "The Fields Medal is for mathematicians under 40 and is meant to encourage future work."
+  },
+  {
+   "unit": "7cc8e30a-c772-5ac3-ba8f-8760906c6830",
+   "q": "39",
+   "op": "replace_text",
+   "old": "Fields Medal",
+   "new": "Abel Prize",
+   "reason": "Matches the corrected passage."
+  },
+  {
+   "unit": "2fdb9236-48f7-54b2-81da-5ac65effaae0",
+   "q": "33",
+   "op": "replace_text",
+   "old": "Large-scale manufacturing was initially funded by the {{33}}.",
+   "new": "Large-scale manufacturing was driven by the needs of the {{33}}.",
+   "reason": "The recording says nothing about who paid."
+  },
+  {
+   "unit": "2fdb9236-48f7-54b2-81da-5ac65effaae0",
+   "q": "34",
+   "op": "replace_text",
+   "old": "Certain types work by rupturing the cell {{34}}.",
+   "new": "Certain types attack the cell's protective outer layer until the cell {{34}} and dies.",
+   "reason": "Penicillin acts on the cell wall, not the membrane. This detail is spoken and true."
+  },
+  {
+   "unit": "2fdb9236-48f7-54b2-81da-5ac65effaae0",
+   "q": "34",
+   "op": "set_answers",
+   "values": [
+    "bursts"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "647c15d2-cdab-5d73-9b8e-d53df4d287cf",
+   "q": "11",
+   "op": "replace_text",
+   "old": "What is the name of the set of principles that rangers promote to encourage responsible hiking?",
+   "new": "What is the name of the principles that ask visitors to reduce their effect on nature?",
+   "reason": "The old wording gave away Q8."
+  }
+ ]
+}

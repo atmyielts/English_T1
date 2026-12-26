@@ -1,0 +1,301 @@
+{
+ "mock": "34",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The events manager is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Good morning, Riverside Hotel Events team. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, hello. I'm calling to enquire about hiring a meeting room for next month."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Certainly, I can help with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's David."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is David. David has been written in the answer space."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Good morning, Riverside Hotel Events team. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, hello. I'm calling to enquire about hiring a meeting room for next month."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Certainly, I can help with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's David."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Thanks, David. And what is your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Barclay. That's B-A-R-C-L-A-Y."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Great, I've got that. Are you booking this on behalf of a company?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I work for Keston Medical. Actually, sorry, we just dropped the 'Medical' part of our name, so just put Keston. K-E-S-T-O-N."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Right, Keston. Now, we have a few different rooms available. Did you say you wanted the large conference hall?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "No, we don't need that much space. We just need the Boardroom, if that's available. It's for a fairly small team meeting."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "The Boardroom is perfect for that. What date were you looking at?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "We originally planned for the 12th of October, but a few directors are away, so we've pushed it back to the 15th of October."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Let me check the system... Yes, the Boardroom is free on that date."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "So, for the 15th, how many people are you expecting to attend?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I sent out invites to eighteen people, but four have already declined, so we'll definitely be fourteen on the day."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Fourteen, okay. And how would you like the room set up? We usually do a theatre style for presentations, or a U-shape."
+   },
+   {
+    "speaker": "Customer",
+    "text": "A theatre style isn't great for discussion, so let's go with the U-shape, please. That way everyone can see each other."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Not a problem. Do you need any specific equipment provided? A flipchart is included as standard."
+   },
+   {
+    "speaker": "Customer",
+    "text": "A flipchart is handy, but the main thing we'll need is a projector, as we have a slide deck to run through."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "We can certainly arrange that. What about refreshments? We provide complimentary tea and coffee."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's great. Could we also get some biscuits? I know some places offer a full sandwich lunch, but we'll be heading out to a restaurant afterwards."
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "Biscuits it is. Now, regarding the cost, the Boardroom is usually fifty-five pounds an hour, but we have a weekday special at the moment."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that sounds promising. What's the discounted rate?"
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "It brings it down to forty-five pounds an hour, which is quite a saving."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's very reasonable. Just one last thing, what happens if we need to cancel?"
+   },
+   {
+    "speaker": "Events Manager",
+    "text": "You can cancel without any penalty, provided you let us know at least 7 days before the booking. If it's less than 48 hours, there's a fee."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Understood. Well, I'd like to go ahead and secure that booking, please."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Conference Coordinator",
+    "text": "Hello everyone, and welcome to the volunteer orientation for this year's Global Tech Conference. First, let's look at the venue map so you know exactly where you'll be stationed tomorrow. As you come through the Main Entrance on the South side, you'll find yourself in the central foyer. Now, in previous years, we had the Registration Desk right in front of the entrance. However, this caused quite a bottleneck, so this year, as you enter, you need to turn right and go down the East corridor. The Registration Desk is the large room at the very end of that corridor. Next, the Speaker Support Room. This is absolutely crucial. If a speaker has an issue with their presentation, you must send them here. From the central foyer, take the West corridor. You'll see two rooms on your left. The first one is just a storage closet, and the second one, just past it, is Speaker Support. What about the Cloakroom? Well, attendees will want to drop their coats off immediately. So, as they walk through the Main Entrance, there's a room immediately on their left. That's the Cloakroom. For the morning and afternoon breaks, we have a dedicated Refreshment Area. Go straight ahead from the main entrance, past the central foyer, and into the North corridor. There's a large room on the right-hand side. That's where coffee and tea will be served. Finally, for health and safety, you need to know where the First Aid Room is. If you're in the central foyer, look to the West corridor again. There's a room on the right side of that corridor, directly opposite the storage closet. That's First Aid."
+   },
+   {
+    "speaker": "Conference Coordinator",
+    "text": "Now, let's move on to your schedule and duties for the day. You all need to arrive at 8:00 AM sharp. When you get here, head to the staff room. The first thing you'll do is pick up your badge and your volunteer t-shirt. We were going to use the blue ones from last year, but we've got new yellow ones for this event, so make sure you get the right one. At 8:30, the doors open and your first main duty is Registration. You'll be checking people in on the tablets. Once they're checked in, you need to hand out the conference bags. These contain the schedule and some sponsor gifts, so make sure every attendee gets one. The first refreshment break is at 10:30. The catering staff will handle the food and drinks, but we need volunteers to help keep the area tidy. Your main task here is to ensure all cups are cleared from the tables. The venue is very strict about recycling, so please put them in the green bins provided. Lunch is at 1:00 PM. Attendees will be eating in the main dining hall, but as you can imagine, it gets very crowded in there. So, for volunteers, we've arranged for you to eat in the library. It's much quieter there and you can actually sit down and relax for a bit. Finally, at 5:00 PM, the conference closes. As people are leaving, we need you stationed at various points to guide them. In the unlikely event of an emergency, your priority is to direct attendees to the nearest exit. Do not try to use the lifts. Just guide them outside to the assembly point."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Lecturer",
+    "text": "Come in, take a seat. Let's look at your research project on conference attendee satisfaction. How are you getting on?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Dr. Aris. We've made some good progress this week."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, we've finalised our target audience and started drafting the questionnaire."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Excellent. So, who exactly are you targeting for this study?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, originally we thought about looking at music festivals, as we both love live music."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but we realised getting access to attendees would be too hard. So we changed to academic conferences because the university hosts so many, meaning we have a guaranteed pool of participants right here."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That's a very practical approach. Good choice. How did you find the literature review?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, at first I thought there wasn't much research out there at all."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, there's loads of data. The real issue was that most of it focuses on medical conferences. It was quite frustrating because it was hard to find studies relevant to our specific focus on technology events."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Right, I see. You have to filter carefully. Now, looking at your questionnaire draft. You need a strong opening to hook them."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We put demographic questions first, um, like age and job title, to get the easy stuff out of the way."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "I'd advise against that, actually. People get bored and might just quit. It's much better to start with a broad question about their overall impression of the event."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, okay. We can easily move the demographics to the end instead."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Exactly. Now, how are you distributing this to the attendees?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We considered handing out paper copies at the exit doors."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But people are usually rushing to leave to catch trains. I thought an email link sent the next day would be better."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "True, but response rates for post-event emails are notoriously terrible. Let's just put a large QR code on the final presentation slide so they can scan it while they're still in their seats."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That works perfectly. And to encourage responses, we could offer a prize draw, like a fifty-dollar gift voucher."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I asked the conference organisers about that, but they said they can't fund it. However, they did agree to give respondents early access to the presentation recordings and slides as a thank you."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That's a great incentive. Mm, much better than a small chance at a voucher."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Let's look at the specific sections of your questionnaire wording."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Sure, I have the printed draft right here for us to review."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Great. First, let's look at the section on venue facilities."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We just asked, 'How were the facilities?' to keep it open."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That's a bit too vague, isn't it? You need to clarify the wording so they know if you mean the seating comfort, the AV equipment, or the restrooms. Otherwise, the data won't be useful."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, we'll fix that. What about the speaker quality section? We currently have five open-ended questions for them to write comments."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That will take way too long to answer on a phone. I strongly suggest you use a rating scale from one to five instead. You can leave one small box for extra comments at the bottom."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good idea, that's much faster. Then we have the networking opportunities section."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I thought we should ask them to list the companies of the people they met, to see if the networking was valuable."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Hmm, attendees might consider that information private or commercially sensitive. You should make that part optional, so they don't feel forced to answer and abandon the whole survey."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, we'll add a note saying they don't have to answer that one. Next is catering. We asked if they liked the lunch provided."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Honestly, the catering is handled by a separate university contractor, and the conference organisers can't change it anyway. I'd say just delete it completely to save space for more important questions."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Makes sense. No point asking about things we can't influence. Finally, we have future event suggestions."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We asked what specific topics they want to see on the agenda next year."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "People often struggle to think of things completely on the spot. It would really help if you provide an example, like 'e.g., Artificial Intelligence in Healthcare', just to get their ideas flowing."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's a great tip. Thanks so much for your help, Dr. Aris. We'll revise the draft today."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we'll be examining the evolution of professional conferences, and specifically, the critical role they play in sharing specialist knowledge among academics and industry professionals. If you look at any major scientific or professional field today, the annual conference is an absolute cornerstone of its culture. But how exactly did this come to be? Let's start with the historical background. The concept of scholars gathering to share ideas isn't new, of course. In the seventeenth and eighteenth centuries, early scientific societies held regular meetings. Now, you might assume that these early gatherings involved members presenting formal papers or perhaps reviewing newly published books. However, the reality was quite different. Instead of standing at a podium delivering a prepared speech, members would simply read out letters they had received from other scientists. This correspondence was the primary method of sharing experimental results before the era of peer-reviewed journals. As we moved into the nineteenth century, these meetings began to grow, but they were still heavily restricted by geography. Traveling by horse-drawn coach was slow, expensive, and often dangerous. Consequently, most societies remained strictly local. It wasn't until the expansion of the railway across the country that professionals could realistically travel to meet on a regular basis. This infrastructure breakthrough allowed for the first truly national conferences, bringing together minds from distant cities for the very first time. Now, moving on to the drivers of growth. While national conferences became established in the nineteenth century, it was the late twentieth century that saw an absolute explosion in the number and scale of these events. What caused this rapid expansion? Well, one early theory suggested it was simply due to universities hiring more staff. While faculty sizes did indeed increase, the primary catalyst was actually financial. During the Cold War era, governments and private institutions began pouring money into research. With this sudden availability of funding, academics finally had the budgets required to pay for conference registration and travel expenses. Another significant factor was the changing nature of academic careers. In the past, a scholar's worth was largely judged by their published books. But by the nineteen seventies and eighties, the academic job market became fiercely competitive. To secure permanent positions, researchers realized they needed to actively build a professional reputation. Presenting at prestigious conferences became an essential way to get noticed, establish authority in a specific niche, and demonstrate active engagement with the wider academic community. Of course, we can't ignore the logistical advancements of the era. While trains enabled national meetings, international conferences remained a luxury reserved for a select few who could afford weeks of ocean travel. Some historians point to the invention of the telephone as a major communication shift, but for physical gatherings, what really transformed the landscape was the introduction of affordable jet travel in the nineteen sixties. Suddenly, flying thousands of miles took hours instead of weeks, making truly global symposiums a practical reality. Finally, let's look at the knowledge transfer mechanisms—how information actually moves at these events. The traditional format, which is still widely used, involves a speaker delivering a lecture to a seated audience. This is highly efficient for broadcasting information to a large group. However, the main drawback of this standard format is that it rarely leaves sufficient time for debate. A speaker might talk for forty-five minutes, leaving only five minutes for questions, which hardly allows for a deep, critical examination of the data presented. Because of this limitation, the most valuable exchanges of ideas frequently occur outside the formal sessions. Conference organizers often spend months securing famous experts for keynote speeches, assuming these will be the highlight. Yet, when attendees are surveyed, they consistently report that the most crucial intellectual breakthroughs and collaborative ideas are sparked during the coffee breaks. These informal intervals provide a relaxed environment where junior researchers can approach senior academics without the pressure of a microphone and an audience. To address the limitations of formal lectures, many conferences now feature 'poster sessions'. In these sessions, researchers stand next to visual displays of their work. This format is specifically designed to generate immediate feedback on unpublished or preliminary research. Passers-by can ask detailed questions, point out potential flaws in the methodology, or suggest alternative approaches before the research is finalized for publication. Furthermore, the benefits of these gatherings extend long after the closing ceremony. Participants don't just leave with a notebook full of new facts; they leave having formed a network. This web of contacts is vital for future collaborative projects, grant applications, and even job opportunities. The social ties forged over conference dinners often translate into co-authored papers years down the line. Looking to the future, the traditional conference model is facing significant challenges. The sheer expense of international travel, combined with growing concerns over the massive carbon footprint of flying thousands of delegates to a single city, has forced a rethink. Some predicted a return to purely regional, drive-to events. Instead, the industry has rapidly embraced hybrid formats. By blending in-person attendance with virtual streaming, organizers can maintain global participation while significantly reducing both costs and environmental impact. This mixed approach seems certain to be the standard for the foreseeable future."
+   }
+  ]
+ }
+}

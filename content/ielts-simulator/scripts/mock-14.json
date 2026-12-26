@@ -1,0 +1,297 @@
+{
+ "mock": "14",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, SwiftNet Broadband, how can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'd like to set up a new home internet connection, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, SwiftNet Broadband, how can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'd like to set up a new home internet connection, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Mark. And could I have your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me just type that in. F-A-W-C-E-T-T. Great. Now, what's the address where we'll be installing the connection?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's flat 3, number 14 Milton Road. That's in Cambridge."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I've got Milton Road on my screen. And what is the postcode there?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's CB2 4TW. Actually, sorry, I've just moved and I'm still getting used to it. It's CB2 4TQ."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Not to worry, CB2 4TQ. Got it. Now, we have a few different broadband packages. Did you have a specific one in mind?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I was initially looking at the Superfast package because I work from home a lot. But honestly, having read the details, the Standard package seems perfectly fine for my needs. So let's go with that one."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good choice. It's very reliable for everyday browsing and video calls."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, regarding the contract length, our standard agreement is 24 months, but we also offer a 12-month option for a slightly higher monthly fee."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I don't really want to be tied in for two whole years. Do you have anything in between? Like an 18-month contract perhaps?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, we do actually offer an 18-month contract, which is quite popular with renters. Shall I select that for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, please. That sounds perfect. Now, how soon can I get the equipment?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We can post the router out to you next week. We dispatch them from our warehouse on the 12th of May, so it should arrive at your flat on the 14th of May. Will someone be home to receive it?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I'll be working from home that day so I can sign for it. And what about the actual installation?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "An engineer can come out the following Tuesday. They usually arrive between 1 pm and 5 pm. Oh, wait, let me check my system. The afternoon slots are shorter that day, so it will be between 1 pm and 4 pm."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's fine, I'll make sure I'm available. Now, how much will this cost me each month?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "With the 18-month contract on that package, it comes to £28 a month. If you had chosen the 12-month one, it would have been £32."
+   },
+   {
+    "speaker": "Customer",
+    "text": "£28 is very reasonable. Can I pay that by credit card each month? I prefer to keep my bills on there."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We actually require all monthly payments to be made by direct debit. You can use a credit card for the initial setup fee today, though."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, okay, direct debit is fine. I'll set that up with my bank details in a moment. Just one last thing, what happens if the connection drops?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "You get access to our 24-hour telephone helpline. And if they can't fix the issue remotely, your package includes a free engineer visit to sort out any hardware problems."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's reassuring to know. Alright, let's go ahead and get this finalized."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Guide",
+    "text": "Welcome to the Oak Creek Wildlife Rescue Centre. I'm Sarah, and I'll be your guide today. Before we head out to the enclosures, I want to give you a brief overview of what we do here. First, you might wonder about our main purpose. While some wildlife parks focus on breeding endangered species to boost population numbers, our primary mission here is rehabilitating injured animals so they can return to the wild. We do have a few permanent residents, but providing a permanent home isn't our main goal. Next, I need to mention our feeding routines. You might have visited zoos where visitors can buy pellets and feed the animals themselves. Here, however, only trained staff handle the food. This ensures the animals get the correct nutrition. And if you're wondering when feeding happens, we do post the daily schedule on the noticeboard, so it's not a secret, but we ask you to observe quietly. If you'd like to support our work, consider our adoption procedures. Becoming a sponsor doesn't mean you get to choose a specific name for the animal—they are named by the veterinary team. And you don't have to commit to visiting the centre monthly. All the adoption procedure requires is that you pay an annual fee, which goes directly towards their medical care. Finally, let's talk about safety guidelines. We usually remind people not to use flash photography, though since it's overcast today, that's less of an issue. We also appreciate it if you keep your voices down near the hospital wing, but you don't need to keep quiet at all times. However, the most important rule today is that you must stay on the marked paths. We had a severe storm last night, and the ground in the wooded areas is extremely muddy."
+   },
+   {
+    "speaker": "Guide",
+    "text": "Now, many visitors are inspired by our work and ask about volunteer roles. We rely heavily on volunteers, so let me outline a few activities you could get involved in. The most common task for new volunteers is cleaning the cages. This crucial job has to be done every morning before the centre opens. It can be physically demanding. While you are cleaning, the key requirement is that you must check for any damage to the enclosures. Even a small hole in the wire can be dangerous for a recovering bird, so we need you to be observant. Another vital role is preparing diets in our kitchen. This activity takes place in the afternoons. Because our animals are recovering from injuries, they have highly specific nutritional needs. Therefore, before you can help with food preparation, it requires completing a short course. We run this training over a single weekend, covering animal nutrition and hygiene. Finally, for those looking for something more unpredictable, you might be interested in assisting with our rescue operations. This isn't a scheduled shift; instead, you would be on call. Whenever someone reports an injured animal, we dispatch a team. You don't need veterinary experience to join this team, but you absolutely need a valid license, because you will be required to drive our emergency rescue vehicles. If any of these roles sound interesting, you can pick up an application form at the front desk. Now, let's head outside and begin the tour."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "So Liam, for our economics presentation on minimum wages, we need to nail down the main focus. Originally, I was thinking we could look at the impact on youth employment."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, actually, I read a few papers on that, and the data is pretty contradictory. What if we look at the effect on small businesses instead?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Hmm, the literature there is a bit thin. Wait, looking at the brief, we've just covered inflation in lectures. Why don't we focus on the relationship with inflation?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, right. Yes, that makes sense. It ties in perfectly with the current module. Now, I really think we should include some historical data from the nineteen nineties."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Is that because it was requested in the assignment brief? I don't remember seeing it."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "No, it's not a requirement. But it provides a baseline for current trends, which makes the modern data much easier to understand."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good point. Let's run this by Dr. Aris."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Hello both. How is the presentation planning going?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good, thanks. We're focusing on minimum wages and inflation, and using some historical baseline data."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That sounds like a solid theoretical start. However, to get the top marks, you shouldn't just rely on theory or old statistics. I strongly advise you to include some recent case studies."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, okay. Like specific countries?"
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Exactly. It grounds your argument in reality. I'll leave you to decide which ones, but make sure they're up to date."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Dr. Aris. So, Liam, which country should we use as our primary example? The United Kingdom?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We could, but the UK's recent policy changes are quite complex. I was thinking the United States, since different states have different minimum wages."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, Germany introduced a national minimum wage relatively recently, in twenty fifteen. The data on inflation there is really clear. Let's use Germany."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Fair enough, Germany it is. So how should we structure the main body? Chronologically?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I think analyzing chronological developments might get a bit boring."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "True. What if we structure it by contrasting regional differences? Like north versus south?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we just picked Germany as a whole country case study. Let's structure it by comparing different economic theories, and see how the German case proves or disproves them."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, brilliant idea. That sounds much more academic."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, let's divide up the workload. We need to find that historical employment data you mentioned."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I can do that. I've already bookmarked a few databases."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, I'm already logged into the university archive for another project. It'll be much quicker if I handle it."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, alright then, you do that. What about summarising the recent case studies? Specifically the German one."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Since we both need to understand the core arguments to present them properly, we should probably tackle the summaries together."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Agreed. We can book a study room on Thursday for that. Now, creating the visual aids... I'm not great with presentation software."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I don't mind doing the slides."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Are you sure? I feel like I should take that on since you're doing the historical data. I've been watching some tutorials, so I'll design the slides."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, thanks Liam, that takes a weight off my mind. We also need to draft the audience handout."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I can draft the handout while I'm doing the slides, since they'll share a lot of the same information."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, the handout needs to include the reference list, which I'll be compiling from the literature. Let me draft the handout."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Makes sense. Finally, checking the presentation timing. We have exactly fifteen minutes."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We'll definitely need to practice that. I can time myself reading my half."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But transitions take time too. We really need to run through the whole thing together to get an accurate timing."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "You're absolutely right. Let's aim to do a full timed rehearsal by Monday."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to look at the foundations of Western drama, specifically focusing on ancient Greek theatre and how its conventions have shaped the plays we still watch today. Let's start by looking at where this all began. If we go back to Athens in the 6th century BCE, theatre wasn't just entertainment. Initially, these performances grew out of religious rituals. Many people assume they were tied to military victories, given the frequent wars of the era, but in fact, they originated from rural festivals celebrating the harvest. They were dedicated to Dionysus, the god of wine and fertility, and took place in the spring when the seas were navigable and the city was full of visitors. As these festivals grew, they became massive state-sponsored events, lasting for several days. It's important to understand the mindset of the ancient Athenians here. Going to the theatre wasn't merely a leisure activity you chose to do on a weekend, like going to the cinema today. Rather, it was viewed as an essential civic duty. The state even paid for the poorest citizens to attend, because participating in these shared cultural experiences, and reflecting on the moral questions presented in the plays, was deemed vital for maintaining a healthy democracy. Now, to accommodate thousands of spectators, the Greeks built massive open-air amphitheatres carved directly into hillsides. You might think the primary benefit of this semi-circular seating was the clear line of sight, which was certainly helpful, but the real engineering triumph was the acoustics. Even someone sitting in the very top row, fifty tiers up, could hear a coin drop on the stage. This was absolutely crucial before the invention of modern sound systems, ensuring every word of the complex poetry reached the entire audience. Moving on to the performances themselves, the Greeks introduced several theatrical innovations that solved practical problems. First, let's consider the actors. They wore oversized masks made of linen, cork, or wood. While these masks did help exaggerate facial features for the distant audience, their primary function was to allow performers to project intense emotion. The exaggerated expressions—whether of profound grief or terrifying rage—meant that the internal state of the character could be understood instantly by everyone in the massive crowd. Another key element was the Chorus. This was a group of up to fifteen performers who spoke, sang, and danced in unison. Modern audiences often find the concept of a Chorus strange, assuming they were just there for musical entertainment between scenes. However, their actual purpose was to supply background context. They would fill in the gaps of the story, explain what happened before the play began, and comment on the moral dilemmas faced by the characters, acting almost as a bridge between the actors and the audience. The Greeks also loved special effects and invented various pieces of stage machinery. The most famous of these was the 'mechane', a large wooden crane positioned behind the stage. Playwrights used this device to dramatically lower actors playing gods down onto the stage, usually at the very end of the play, to resolve a complicated plot or rescue the hero. This is where we get the famous Latin phrase 'deus ex machina', or 'god from the machine'. Finally, let's examine how these Greek traditions influenced later periods of drama. When the Roman Empire conquered Greece, they absorbed much of Greek culture, including theatre. However, Roman audiences had very different tastes. While the Greeks revered deep philosophical tragedies, Roman writers generally preferred to focus on comedy. They adapted Greek plays but added more physical humor, mistaken identities, and everyday domestic situations, which proved wildly popular in the Roman arenas. Centuries later, during the Renaissance, there was a massive revival of classical learning across Europe. Playwrights didn't just translate ancient texts; they actively imitated them. One major adoption was the formal structure. Specifically, the division of a play into five distinct acts became the absolute standard for writers of the period, replacing the looser, more episodic formats that had been popular during the Middle Ages. We can also see a profound Greek influence in the works of William Shakespeare. While he didn't strictly follow all classical rules—he often mixed comedy and tragedy, for instance—he heavily borrowed the Greek concept of the tragic flaw. Just like Oedipus or Antigone, Shakespeare's greatest heroes, such as Hamlet or Macbeth, are ultimately brought down by a single, fatal defect in their own character, rather than just bad luck or external enemies. And what about today? Well, contemporary theatre might look very different on the surface, with realistic sets, digital soundscapes, and modern lighting. Yet, at its core, it still relies on Greek foundations. While we might not write about kings and mythological figures as much, modern drama continues to deeply explore family conflicts. The intense domestic struggles, generational divides, and sibling rivalries seen in ancient plays remain the central driving force in the majority of award-winning plays and films today. So, to sum up, ancient Greek theatre was far more than just..."
+   }
+  ]
+ }
+}

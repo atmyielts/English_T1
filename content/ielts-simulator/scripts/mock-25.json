@@ -1,0 +1,285 @@
+{
+ "mock": "25",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Safe Space Storage. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to rent a storage unit for a few months, and I just wanted to get some details and maybe register."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Absolutely, I can help you set that up. First of all, could I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Thomas."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Thomas. Thomas has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Safe Space Storage. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to rent a storage unit for a few months, and I just wanted to get some details and maybe register."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Absolutely, I can help you set that up. First of all, could I take your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Thomas."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Thomas. And what is your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Cawley. That's C-A-W-L-E-Y."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "C-A-W-L-E-Y. Great. Now, what sort of things are you planning to store with us?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I've already packed up most of my books and winter clothes, but they're staying in my garage. The unit is really for my furniture, since I'm redecorating the house."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "I see. For large items like that, you'll probably need one of our larger spaces. We have a small unit, but that's mostly for boxes."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I was thinking the large one might be too big. Actually, looking at my list, a medium unit should be exactly what I need."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Medium is a very popular choice. Now, when do you think you'll need to get into the unit? We are open every day, but some people only need weekday access."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I work quite late during the week, so I'll definitely need to come by on weekends to move things around."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's fine, our weekend hours are 8 AM to 6 PM."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let's talk about the pricing. The standard rate for a medium unit is ninety-five dollars a month."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, your website said it was seventy-five."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Sorry, that seventy-five dollar rate is for the small units. The medium is usually ninety-five, but we currently have a special promotion making it 85 dollars a month."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, okay, 85 is reasonable. Does that include insurance?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "It includes our basic cover. But if you're storing valuable items, I'd highly recommend upgrading to the premium insurance plan for a little extra."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, put me down for that. I'd rather be safe. Speaking of safety, what security arrangements do you have? I assume there are cameras?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, we have 24-hour CCTV covering the whole facility. Plus, every individual unit is fitted with its own alarm, which you control with a PIN code."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's very reassuring."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "So, when were you looking to move your things in?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I was hoping for the 15th of April, but my decorators have delayed things by a week. So it will have to be the 22nd of April now."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "The 22nd of April is fine. We have plenty of medium units available then. Will you be using a removal truck to bring your things?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I thought about hiring a truck, but my brother has a van, so we're just going to use that to do it in a couple of trips."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. Our loading bay can easily accommodate that. Just one last thing for our marketing records, how did you find out about us? Was it an online search?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I actually meant to look online, but then I heard your advert on the radio when I was driving to work, so I just called the number."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Brilliant. Well, let me just get the contract drawn up for you."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Facility Manager",
+    "text": "Hello everyone, and welcome to Wellington Workspaces. I’m Sarah, the facility manager, and I’m here to get you settled into your new shared office building. First, let’s talk about reception services. The building itself is accessible 24 hours a day with your keycard, but the reception desk is only staffed from 8 AM until 6 PM. If you have clients visiting, they can't just walk up to your office. They must sign the register at the front desk when they arrive, and then we will call you to come down. We don't require them to show photo ID, just to sign in. Next, meeting rooms. We have several available. In the past, you had to book these through the receptionist, but we found that caused delays. So now, all bookings are managed via the app. Just select your time slot and room. Regarding mail collection, the post arrives at around 10 AM. We used to deliver it directly to your individual desks, but with so many different companies here, things got mixed up. Now, we place all post into the lockers in the mail area. You’ll each get a key for your company's locker. For internet access, you'll connect to the secure network. Your username will be your company name, and this stays the same, but for security reasons, you will be issued a new password on the first of every month. Finally, a quick word on cleaning rules. The cleaners come in every evening. They will vacuum and empty the bins, but they are instructed not to move any paperwork. Therefore, it is essential that you leave your desks completely clear at the end of the day. As for the kitchen, please wash your mugs immediately after use rather than leaving them for the cleaners."
+   },
+   {
+    "speaker": "Facility Manager",
+    "text": "Now, if you look at the map I’ve given you, I’ll quickly orient you to the ground floor layout. We are currently standing at the main entrance at the bottom of the plan, facing the reception desk. If you need to collect your post, the mailroom is situated just behind the reception area. There are two doors behind the desk - you want the one on the left. The room on the right is just for our cleaning supplies. If you have any issues with your internet or computers, you'll need to visit IT Support. From the reception desk, turn right and head down the corridor. It’s not the first door, but the second door on your right. For large presentations, you might want to use the Main Meeting Room. To get there, turn left from reception and go down that corridor. You’ll pass a small office on your left - sorry, I mean on your right - but just keep going right to the very end of the corridor. The door is facing you at the end. You'll definitely want to know where the kitchen is for your morning coffee. From reception, take the right-hand corridor, and it's the very first door on your right. Lastly, for those of you cycling to work, we have secure bike storage. Don't bring your bikes inside the main building. Instead, walk past the reception desk and go straight out through the back exit. You'll see a small, separate building directly in front of you across the courtyard. That's the bike storage, and your keycard will open it. Right, are there any questions before we move on?"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "So, Mark, I've been looking through the literature on flexible working spaces for our management project."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Did you find that the data on productivity was really contradictory? Some studies say it helps, others say it hurts."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, yes, but what actually surprised me was the overwhelming focus on employee wellbeing. I expected the research to be all about cost-saving for the company."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Mm, true. Now, for our primary research, originally we thought about interviewing facility managers."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, though I was worried they'd be difficult to contact."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, they're usually quite responsive. But my main concern is they might not provide completely honest answers. They'd probably just give us the official company PR pitch."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good point. So, what should we do instead? Send out an online survey to the employees?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Response rates for those are usually terrible. I think direct observation of the workspaces would give us much more reliable data on how people actually use them."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I agree. Let's do that."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Hello you two. How is the project planning going? Have you decided on your methodology?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, Dr. Aris. We're going to use direct observation across three different tech companies."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That sounds solid. You don't necessarily need to narrow down the types of companies any further, but you do need to define clear categories for comparison. Otherwise, your observational data will be a mess."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, I see. So we should categorize the types of spaces within the offices before we start."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Exactly. I'll leave you to figure those out."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Well, we could look at quiet focus areas first."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Um, maybe we should start with collaborative zones? They take up the most square footage in modern offices, so they'll be easier to observe initially."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Makes sense. Let's go with collaborative zones to begin with."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, so let's list the specific workspace features we're going to observe and what impact we expect them to have, based on the reading."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Let's start with hot-desking. I suppose the main idea is that it increases cross-departmental communication, since people sit next to different colleagues every day."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, the latest research shows the opposite. People just try to claim the same desk every day and get quite defensive about it. It really leads to territorial behavior."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, really? I hadn't realized that. We'll definitely look out for that, then. What about soundproof pods?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, some critics say they cause feelings of isolation."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But employees only use them for an hour or so at a time. The real benefit is that they improve deep concentration for complex tasks."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, true. Now, communal cafes are becoming standard. I'd argue their main impact is reducing stress levels by giving people a break from their screens."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "They do that, but the literature emphasizes how they get people from different teams talking to each other. That increase in cross-departmental communication is the biggest measurable impact."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Got it. I'll update my notes. What about standing desks? I know they're supposed to help with concentration."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "The evidence for that is a bit weak, actually. The primary proven benefit is that they encourage physical movement throughout the day, which is better for posture."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. Finally, biophilic design—you know, incorporating plants and natural light."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "It certainly makes the office look more attractive to visitors."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "It does, but from an employee perspective, studies consistently show it significantly reduces stress levels. Being around greenery has a calming effect."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Perfect. I think we have a solid framework for our observations now."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine the evolution of modern workspaces, focusing specifically on the rapid growth of coworking and how it reflects broader changes in our office culture. To understand where we are today, we first need to look back at the historical context of the office environment. If we go back to the early twentieth century, office design was heavily influenced by industrial factories. The emphasis was entirely on efficiency and strict supervision, with rows of identical desks facing a manager's office. But as the nature of work shifted from repetitive administrative tasks to knowledge-based projects, the physical space had to adapt. In the 1960s, we saw the introduction of the open-plan layout. Now, many people assume this was done primarily to save money on construction and furniture, but actually, architects believed removing physical walls would naturally foster teamwork. The idea was that without barriers, ideas would flow freely between departments. However, the reality was quite different. While senior managers praised the vibrant atmosphere, the workers themselves had a very different perspective. Surveys from the era show that rather than complaining about the noise levels, as you might expect, the most common grievance was the complete absence of privacy. Employees felt constantly watched and found it impossible to concentrate on complex tasks. Furthermore, recent sociological studies have revealed a fascinating paradox about these open spaces. You would think that removing walls would increase spontaneous conversation. Yet, researchers found that because people felt exposed, they resorted to sending emails or wearing headphones to signal they were busy. Consequently, in-person interaction actually declined by over seventy percent in these environments. Moving on to the twenty-first century, these frustrations with traditional offices, combined with advancements in mobile technology, paved the way for the coworking phenomenon. Let's look at how this developed. In the early 2000s, shared workspaces began popping up in major cities. Initially, these weren't meant for established businesses. Instead, sole traders, as well as freelancers, were the first to embrace them. These individuals wanted to escape the isolation of working from home but didn't want the rigid structure or financial commitment of a corporate lease. But the demographic has shifted dramatically in recent years. We are now seeing multinational companies moving their staff into coworking spaces. You might think they are doing this to tap into the creative energy of tech startups, but the data suggests otherwise. What these big firms are really after is the flexibility that these spaces provide. They can scale their workforce up or down rapidly without being tied to a ten-year commercial lease. And speaking of leases, the financial implications are significant. While some argue that coworking memberships are expensive on a per-desk basis, for a large corporation, it allows them to drastically cut down on rent, because they only pay for the space they actually use on any given day, rather than heating and lighting empty floors. If you look at the physical design of modern coworking spaces, it's clear they've learned from the mistakes of the 1960s open-plan offices. Yes, they still have communal cafes and open desks to encourage networking, but architects now recognize the vital need for focused, uninterrupted work. Therefore, alongside the bustling social areas, you'll almost always find a specific quiet zone, where phone calls and conversations are strictly prohibited. Finally, let's consider the psychological and social impacts of this shift in office culture. Working in a shared space with people from entirely different professions changes the social dynamics of work. In a traditional corporate office, office politics can often be a major source of stress. However, in a coworking environment, because members aren't competing for the same promotions or resources, those tensions are largely absent. Instead, members frequently report experiencing a profound feeling of community. They share knowledge, collaborate on side projects, and provide emotional support to one another. However, it's not all positive. There are potential drawbacks to this new way of working. Because coworking spaces are often accessible twenty-four hours a day, and the environment feels very casual and comfortable, individuals can easily overwork. It becomes increasingly difficult to separate professional obligations from leisure. When your office has a ping-pong table, comfortable sofas, and a barista, you might end up staying until 8 PM without realizing it, leading to eventual burnout. So, what does the future hold? It's highly unlikely we will return to the days of everyone commuting to a central headquarters five days a week. At the same time, the isolation of permanent remote work isn't sustainable for most people's mental health. Therefore, what we call a hybrid system is becoming the standard. In this arrangement, employees might spend two days at home, one day in a local coworking space, and two days at the main office for collaborative meetings. This approach seems to offer the best balance of autonomy and connection."
+   }
+  ]
+ }
+}

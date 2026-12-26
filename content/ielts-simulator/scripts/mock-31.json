@@ -1,0 +1,321 @@
+{
+ "mock": "31",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The tailor is asking the customer's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "Good morning, Stitch Perfect Tailoring. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to enquire about getting a dress altered, please."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "Certainly. I can take your details now. What's your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Sarah."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "She says her name is Sarah. Sarah has been written in the answer space."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "Good morning, Stitch Perfect Tailoring. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'd like to enquire about getting a dress altered, please."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "Certainly. I can take your details now. What's your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Sarah."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "Thanks, Sarah. And your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "F-A-W-C-E-T-T. Great. And a contact number for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, it's 0412 889 334. Actually, sorry, that's my old work number. My personal mobile is 0412 889 557."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "0412 889 557. Got it. Now, what kind of dress are we looking at? Is it a wedding dress?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I'm attending a wedding next month, but it's actually an evening dress. I just bought it off the rack and it doesn't quite fit right."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "No problem. What exactly needs doing?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "The length is fine, but it's a bit loose around the top. I need you to take in the shoulders, if possible. I thought about adjusting the waist, but I think the top is the main issue."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "We can definitely adjust the shoulders for you. Are there any other changes you'd like? Sometimes people want different buttons or a new zip."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The zip is fine, but I'd really like to add some lace to the sleeves. I brought some fabric with me that I think will match beautifully."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "Oh, lovely. Adding lace is quite a common request."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "So, we'll need to schedule a first fitting. I have some time on Wednesday afternoon."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I work late on Wednesdays. Could we do Thursday instead? Anytime before 5 would be perfect."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "Let me check... Yes, I can fit you in on Thursday at 3 PM."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds great. Could you give me a rough idea of the total cost?"
+   },
+   {
+    "speaker": "Tailor",
+    "text": "Let's see. Taking in the top is usually $45, and adding the extra fabric details will be a bit more. The standard total would be $85, but since you're providing your own material, I can do it for $70."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's very reasonable. I'll pay a deposit now if you like."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "No need for a deposit until the fitting. When is the event you're attending?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's on the 24th of October, so I'd need it before then."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "We usually ask for two weeks after the fitting. So your completion date will be the 19th of October. That gives you plenty of time."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Perfect. Now, when it's ready, do you want me to pick it up from your main shop on High Street?"
+   },
+   {
+    "speaker": "Tailor",
+    "text": "We actually do the final pressing at our other location. Can you collect it from the workshop instead?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, absolutely. I'll make a note that I'll pick it up from the workshop."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "Finally, I'll just give you a customer reference number. You'll need to quote this when you come in."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, let me just grab a pen. Right, go ahead."
+   },
+   {
+    "speaker": "Tailor",
+    "text": "It's J-N-9-2."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Did you say M or N?"
+   },
+   {
+    "speaker": "Tailor",
+    "text": "N for November. So that's J-N-9-2."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Brilliant. Thank you so much for your help."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Workshop Instructor",
+    "text": "Hello everyone, and welcome to the Thread and Needle Textile Workshop. I'm Sarah, the head instructor here, and I'm thrilled to see so many of you ready to start your sewing journey. Before we get onto the fun stuff, I need to go over some basic workshop guidelines. First, let's talk about sewing machine safety. These machines are powerful, so you must always be careful. The most common mistake beginners make is pressing the foot pedal too hard, but the main safety rule is to keep your fingers well away from the needle when the machine is running. We don't want any accidents on day one! Next, regarding fabric storage. You'll be bringing in your own materials, and it's important to keep the workspace tidy. You might notice the large wooden cupboards at the back - those are actually for our maintenance tools. So, please store your unused fabric in the plastic bins provided under your workstations. Just make sure you label them with your name. Now, about class enrolment. I know some of you are doing a trial session today. If you decide to join the full six-week course, you need to finalise your enrolment soon. The system officially closes on Friday, but you must complete your enrolment by Thursday so we can finalise the class numbers. Let's quickly discuss material costs. Your basic course fee is quite comprehensive. While you do need to supply your own fabric for the larger projects, the fee completely covers all the thread you'll need, in every colour imaginable. If you find you need extra items like specialist zippers or decorative ribbons, we do sell them here. You can't buy these through our online portal, unfortunately. Instead, you'll need to pay for extra materials directly at the reception before you leave the workshop."
+   },
+   {
+    "speaker": "Workshop Instructor",
+    "text": "Right, now for the exciting part - the beginner projects! Over the next few weeks, you'll complete several items, each designed to teach you a specific skill. Our first project is a simple Tote Bag. This is perfect for getting used to the machine. The main focus here is practising sewing straight lines, which is the foundation of all dressmaking. You'll need a sturdy material for this, and heavy canvas works best. After that, we'll move on to a Cushion Cover. This project introduces a slightly more complex technique. You'll be learning the trick to inserting a zip neatly. For this, standard cotton is the easiest fabric to work with. For our third project, we usually make a simple dress, but we found it took too long. So instead, we'll be making an apron. This is a highly practical item, and the main skill you'll learn is how to attach patch pockets securely. Denim is the recommended material here because it's durable and holds its shape well. Next up is a Summer Skirt. This project is less about complex sewing and more about preparation. The key focus will be taking accurate measurements to ensure a good fit. We recommend bringing in linen for this garment, as it drapes beautifully and is very forgiving for beginners. Finally, our last project is a Soft Toy, specifically a little bear. This will challenge you to sew around tight curves and stuff the item properly. You can use any soft fabric scraps for the body, but you will need to bring in some buttons for the eyes, as we don't keep those in stock. So, those are the projects. I hope you're as excited as I am to get started!"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Hi Dr. Evans, thanks for meeting with us to discuss our sustainable clothing project."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "No problem at all. I see you've done some initial research on fabrics. How is that going?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, it's been quite eye-opening. Originally, we thought the biggest issue was the lack of recycling facilities for synthetic blends."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. But actually, what really shocked us was looking at organic cotton. We assumed it was the perfect eco-friendly option, but the sheer volume of water required to grow it is staggering."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Mm. We did look at bamboo too, and the chemical treatments used to process it are definitely a concern, but the water footprint of cotton was definitely the most unexpected finding."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Good observation. Now, what about your target demographic?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We changed our minds on that. At first, we were going to focus on older consumers because they generally have more disposable income for premium sustainable brands."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But we realised that the second-hand and upcycling market is completely dominated by Gen Z. They're the ones actually driving the shift in how clothes are consumed, so we're focusing on them instead."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Makes sense. Let's look at your survey design. Um, I've reviewed your draft questions."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Are they too broad? We tried to narrow them down."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "They're specific enough, actually. The issue is that they tend to push the respondent toward a particular answer. You need to rephrase them so they are more neutral."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, I see. We don't want to bias the results."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Exactly. And regarding consumer behaviour, you've got a lot of data on post-purchase care, like washing at lower temperatures."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, we thought that was crucial for sustainability."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "It is, but you need stronger evidence on what actually makes them buy the item in the first place. I want you to focus more on their purchasing triggers."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, so what motivates the initial sale. Should we interview store managers to get that data?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Or maybe look at existing sales data from major brands?"
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Both are tricky to get hold of. Why not set up some focus groups with your peers? That will give you the deep qualitative insights you need."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's a great idea. We'll organise those for next week."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, so let's finalise which brands we're using as case studies. We need to decide who makes the final cut."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. What about GreenThread? They were the first company we looked at."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, originally I thought we should feature them heavily. But their recent sustainability report was really vague. I don't think they're transparent enough."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I agree. Let's just drop them entirely. We have better examples."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, excluded. Next is EcoWear."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "They're doing amazing things with recycled ocean plastics. I think they need to be a core part of our analysis."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Definitely. We'll use them as a primary example."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "What about Revive? They focus on repairing old clothes rather than making new ones."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Mm, it's an interesting model. Should we make them a primary example too?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, because our main focus is on new sustainable production, they don't quite fit the core criteria. But we should definitely mention them briefly in the introduction to show the alternative models out there."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good point. Okay, Purely. They use one hundred percent biodegradable materials."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I was reading about them yesterday. It turns out they've just been bought by a fast-fashion conglomerate."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, really? That completely compromises their eco-credentials for our study. Let's leave them out."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Agreed. Finally, there's Loop. They have that closed-loop manufacturing process."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, their zero-waste policy is exactly what we want to highlight. They're a perfect fit for a deep dive."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Perfect. So they'll be a primary example alongside EcoWear."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to continue our series on commodities that shaped the modern world. We've already looked at sugar and spices, and today we'll examine the history of cotton production and its profound economic significance. Cotton is so ubiquitous in our daily lives—in our clothing, our bedsheets, even our banknotes—that we rarely stop to consider its origins or the massive global forces it set in motion. Let's begin by looking at its early history and spread. The cultivation of cotton independently emerged in two distinct parts of the world: the Indus Valley in Asia and Mesoamerica. For a long time, archaeologists working in the Indus Valley originally assumed the oldest fragments of cotton they uncovered were remnants of clothing. However, closer microscopic inspection revealed these ancient threads were actually part of fishing nets, dating back over five thousand years. From these early origins, the knowledge of how to grow and spin cotton slowly moved westward. When cotton first arrived in medieval Europe, it was a complete mystery. Because Europeans at the time were only familiar with animal fleeces, specifically wool, a rather bizarre myth circulated. Many people genuinely believed that the cotton plant grew tiny sheep on its branches, which bent down to graze at night. It sounds absurd to us now, but it highlights how exotic the material was. So, how did it eventually spread so widely? Well, while military conquests played a minor role in moving goods around, it was really the vast expansion of trade routes across Asia and the Middle East that allowed the textile to reach new regions and populations, transforming it from a rare luxury into a highly desired commodity. Now, let's move on to the 18th and 19th centuries, a period dominated by the Industrial Revolution. Before this era, spinning and weaving were cottage industries, meaning the work was done entirely in domestic settings, usually by people working by hand in their own homes. But with the invention of large, heavy, water-powered machines like the spinning jenny and the water frame, this traditional model was no longer possible. Manufacturing had to be relocated away from homes and into purpose-built factories. This shift completely transformed the social fabric of Britain and later the world. Across the Atlantic in the United States, another crucial invention accelerated this process. In 1793, Eli Whitney invented the cotton gin. Before this machine, workers had to pull the sticky fibres apart by hand. While getting rid of the dirt and leaves was annoying, the most time-consuming part was removing the seeds. The cotton gin mechanized this specific extraction process, allowing a single worker to process fifty times more cotton in a day. With mass production now underway on both sides of the Atlantic, moving raw materials and finished goods became a logistical nightmare. While the railway network would eventually dominate transport later in the 19th century, the immediate solution that met the needs of the early cotton boom was the massive construction of canals. These artificial waterways crisscrossed industrial heartlands, drastically cutting the cost of transport. Let's turn to the economic impact and some of the modern issues surrounding the crop. The sheer volume of wealth generated by the global cotton trade didn't just enrich individual merchants and mill owners. The complex need to finance large transatlantic shipments, provide credit, and manage international transactions directly spurred the rapid development of the banking sector. It's often mistakenly thought that the insurance industry was the primary beneficiary of this era, but financial institutions and credit markets were the true engines that powered this growth. However, we cannot discuss the economics of cotton without acknowledging its darkest chapter. The immense profitability of the plantations in the Americas, which supplied the raw material for Europe's mills, was entirely dependent on the brutal exploitation of forced labour. Millions of enslaved people were made to plant and harvest the crop under horrific conditions, and this human cost remains a profound stain on global history. Finally, let's consider the modern era. Today, cotton remains a vital global commodity, but it is a highly controversial crop. If you read the news, you might think pesticide pollution is the primary ecological worry, and it certainly is a significant issue. But actually, because the cotton plant is incredibly thirsty, the catastrophic depletion of groundwater is now recognised as the most severe environmental crisis associated with its cultivation, particularly in arid regions where lakes and rivers have completely dried up. Furthermore, the economic dominance of cotton is under severe threat. While natural materials like silk and wool have always been luxury alternatives, the real challenge to the cotton market today comes from the relentless rise of synthetic fibres. Materials like polyester and nylon are cheaper to produce, require less water, and have consequently taken a massive share of the global textile market. So, as we look to the future of this industry..."
+   }
+  ]
+ }
+}

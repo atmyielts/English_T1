@@ -1,0 +1,213 @@
+{
+ "mock": "02",
+ "repairs": [
+  {
+   "unit": "01cdedca-d022-52cd-8952-787d9f08242e",
+   "q": "17",
+   "op": "add_answers",
+   "values": [
+    "19:00"
+   ],
+   "reason": "24-hour form."
+  },
+  {
+   "unit": "01cdedca-d022-52cd-8952-787d9f08242e",
+   "q": "18",
+   "op": "add_answers",
+   "values": [
+    "specialized cycling",
+    "specialised cycling"
+   ],
+   "reason": "The words used in the recording."
+  },
+  {
+   "unit": "01cdedca-d022-52cd-8952-787d9f08242e",
+   "q": "20",
+   "op": "add_answers",
+   "values": [
+    "20:30"
+   ],
+   "reason": "24-hour form."
+  },
+  {
+   "unit": "2beb888a-3396-592c-aa6f-16b54e6a3889",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "vellum"
+   ],
+   "reason": "The lecturer says scribes wrote on vellum."
+  },
+  {
+   "unit": "2beb888a-3396-592c-aa6f-16b54e6a3889",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "discoveries",
+    "anatomical diagrams"
+   ],
+   "reason": "Both fit the sentence and are stated."
+  },
+  {
+   "unit": "9acc6db0-bfe8-50d1-836c-4cad92954c54",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "reed"
+   ],
+   "reason": "Identifies the same material."
+  },
+  {
+   "unit": "9acc6db0-bfe8-50d1-836c-4cad92954c54",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "apprenticeship"
+   ],
+   "reason": "Completes the sentence alone."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "30 cm",
+    "30cm",
+    "30 centimeters"
+   ],
+   "reason": "Normal ways to write the measurement."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "ridge"
+   ],
+   "reason": "Without the article."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "apprenticeship",
+    "an apprenticeship"
+   ],
+   "reason": "The name of the training period."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "fire",
+    "fire risk"
+   ],
+   "reason": "Same meaning, within three words."
+  },
+  {
+   "unit": "18b31f4c-691a-5d92-9dcc-546c9308558c",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "GPs"
+   ],
+   "reason": "The passage uses GPs."
+  },
+  {
+   "unit": "18b31f4c-691a-5d92-9dcc-546c9308558c",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "cholesterol levels",
+    "cholesterol"
+   ],
+   "reason": "Also completes \"high ___\" from the same list."
+  },
+  {
+   "unit": "passage-1",
+   "q": "4",
+   "op": "replace_text",
+   "old": "According to organisations like the National Society of Master Thatchers, there is a continuous need",
+   "new": "There is a continuous need",
+   "reason": "Claim was attributed to a real body without a source."
+  },
+  {
+   "unit": "passage-2",
+   "q": "19",
+   "op": "replace_text",
+   "old": "initiative launched in the United Kingdom. This national scheme",
+   "new": "initiative launched in England. This national scheme",
+   "reason": "The seven-condition scheme described is England's."
+  },
+  {
+   "unit": "passage-2",
+   "q": "19",
+   "op": "replace_text",
+   "old": "While the UK has adopted",
+   "new": "While England has adopted",
+   "reason": "Same fact."
+  },
+  {
+   "unit": "0ff512a0-56d6-5311-8e74-c9227c2acef3",
+   "q": "19",
+   "op": "replace_text",
+   "old": "'Pharmacy First' scheme in the UK?",
+   "new": "'Pharmacy First' scheme in England?",
+   "reason": "Match the corrected passage."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "10",
+   "op": "replace_text",
+   "old": "{{blank-10}}. What is the minimum thickness of a completed thatched roof?",
+   "new": "10. What is the minimum thickness of a completed thatched roof? {{blank-10}}",
+   "reason": "The answer box stood before the question."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "11",
+   "op": "replace_text",
+   "old": "{{blank-11}}. Which part of the roof deteriorates faster than the rest?",
+   "new": "11. Which flexible material is often used when the top of the roof is renewed? {{blank-11}}",
+   "reason": "The same answer was already asked for in Q6-9; the box also stood before the question."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "12",
+   "op": "replace_text",
+   "old": "{{blank-12}}. What is the term for the training period required to become a thatcher?",
+   "new": "12. Trainees learn about materials and techniques. What must they also understand the geometry of? {{blank-12}}",
+   "reason": "The same answer was already asked for in Q6-9; the box also stood before the question."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "13",
+   "op": "replace_text",
+   "old": "{{blank-13}}. Apart from cost and sourcing materials, what is a significant modern worry associated with thatched roofs?",
+   "new": "13. Apart from cost and sourcing materials, what is a significant modern worry associated with thatched roofs? {{blank-13}}",
+   "reason": "The answer box stood before the question."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "sedge grass",
+    "sedge"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "564340c1-6033-5ce6-8fde-5cd402aa7792",
+   "q": "12",
+   "op": "set_answers",
+   "values": [
+    "roof shapes",
+    "different roof shapes"
+   ],
+   "reason": "New question."
+  }
+ ]
+}

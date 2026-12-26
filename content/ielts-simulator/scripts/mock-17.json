@@ -1,0 +1,301 @@
+{
+ "mock": "17",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Apex Driving School. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to enquire about booking some driving lessons."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Liam."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his first name is Liam. Liam has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, Apex Driving School. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm calling to enquire about booking some driving lessons."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you with that. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Liam."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Liam. And could you give me your surname as well?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "F-A-W-C-E-T-T. Great, I've got that. And what's your current address?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm at 24 Clifton... actually, sorry, I just moved last week. It's 24 Mercer Road, in Bristol."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Mercer Road. Could you spell Mercer for me, just to be sure?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, that's M-E-R-C-E-R. It's quite close to the city centre."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. And what is the best contact number to reach you on?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My mobile number is 07944 818 220. I always have it on me."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "07944 818 220. Got it. Now, have you had any driving lessons before, or are you a complete beginner?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I've done a little bit. I had exactly 15 hours of lessons back in Australia, but I didn't take a test."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, I'll put down 15 hours of previous experience on your file."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "So, regarding the lessons themselves, we offer either 60-minute or 90-minute sessions. Which would you prefer?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I think an hour is a bit too short to really get anywhere, but two hours would be exhausting. Put me down for the 90-minute option, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's our most popular choice. And do you have a preference for learning in a manual or an automatic car?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'd like to learn in a manual car, please, so I'm not restricted with my license later on."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's a very sensible choice. Manual it is. When were you hoping to start your lessons?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Ideally sometime next week. Maybe we could do the 12th of May?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me just check the instructor roster. I'm afraid they are fully booked on the 12th. I can fit you in on the 14th, though."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The 14th works perfectly for me. Let's go with that date."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. Now, for pricing, a single lesson is £35. But we do a block of ten lessons at a discount, which most students choose."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'll definitely do the block of ten. How much does that normally cost?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "It's usually £330, but we have a spring promotion running right now, so it actually comes down to £310."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, brilliant. I'll pay for that today. Is there anything specific I need to prepare?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Not really. But is there any particular area you want to focus on? Some people struggle with parking or steering."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I'm quite nervous about navigating roundabouts, to be honest. I'd really like to focus on that."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "No problem, I'll make a note for your instructor to cover roundabouts. Finally, I just need to go over our cancellation policy."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure thing. Is it the standard 24 hours' notice if I need to change a lesson?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "We actually require 48 hours' notice if you need to cancel or reschedule. If it's less than that, you'll be charged the full fee."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Understood. 48 hours. Thanks for letting me know all the details."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Cinema Manager",
+    "text": "Welcome everyone to the Starlight Cinema. I'm the general manager, and I'm thrilled to speak to you today about our new programs and upcoming events. First off, let's talk about our membership scheme. We've recently revamped the whole system. The standard membership still gives you the usual free tickets on your birthday, which is always popular. But our brand new Gold Membership is what everyone's really talking about. You might think it offers priority seating—we did consider that—but we decided against it to keep things fair for all our guests. Instead, the main perk of the Gold level is unlimited free upgrades on all drinks. So, if you order a medium soda, you automatically get a large at no extra cost. Next, I want to mention our accessible screenings. We want the cinema to be welcoming for everyone. We used to run these dedicated screenings on Sunday mornings, but families told us that often clashed with other weekend activities. So, we've listened to your feedback and moved them. Now, you can catch our autism-friendly and audio-described films every Tuesday afternoon. We are hoping to add Thursday evenings later in the year if there's enough demand, but that hasn't started just yet. Now, let's talk about everyone's favorite part—the snacks! Members get great discounts at the concession stand. You get a standard ten percent off all pre-packaged candy and chocolate. But if you're buying hot food, like our famous nachos or hot dogs, your discount actually increases to twenty percent. Oh, and just a quick reminder, the discount on our freshly popped popcorn remains at fifteen percent. Finally for this first part, let me tell you about our special events. Last month's 'Classic Sci-Fi' night was a huge hit, selling out completely. For next month, we're doing something a bit different. We considered hosting a 'Local Filmmakers' showcase, but we've actually settled on 'Silent Movies with Live Music'. We've hired a fantastic local pianist to accompany the films, and it's going to be a truly unique evening."
+   },
+   {
+    "speaker": "Cinema Manager",
+    "text": "Now, let's look at our upcoming children's films and the special activities we've planned around them. We've got a really exciting lineup for the kids this autumn, designed to make their cinema visit extra special. Starting on the 12th of October, we're showing the brand new animated adventure called Jungle Quest. It's a fantastic story about animals saving their rainforest home. To tie in with the movie, before the film starts, we're hosting a special mask-making workshop right here in the main foyer. Kids can make their own animal masks to wear during the movie. The activity is completely free, but you do need to book the workshop in advance online, because spaces are strictly limited and it fills up fast. Then, moving on to the following weekend, on the 19th of October, we have a beloved classic returning to the big screen. We'll be showing the heartwarming film Silver Arrow. It's been digitally restored and looks amazing. For this particular screening, we're not doing a craft activity beforehand. Instead, as they leave the theater, every child will receive a free poster to take home. We originally planned to give out character stickers, but the posters arrived yesterday and they just look much better. Finally, at the very end of the month, we have our big Halloween special. We're showing the family favorite, The Friendly Ghost. This special screening will take place on the 31st of October, of course. We're encouraging all the kids—and the parents, if they want to—to dress up for the occasion. There will be a special prize for the best costume, and the judging for that happens right after the movie finishes, so make sure you stick around in the lobby."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Liam, we need to finalise the details for our computer science project on voice assistants before Dr. Patel arrives."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. I'm glad we settled on this topic. Originally, I thought we should do it because of that recent news article on AI..."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "The one about privacy concerns?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, but actually, it was Dr. Patel's suggestion during last week's seminar that really convinced me it was a viable project."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, it's a great area. Now, for the user testing, we need to decide on our target demographic. I was thinking of focusing on university students since they're easy to recruit."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, um, they are convenient, but they're already very tech-savvy. What if we focus on the elderly? They often struggle with voice interfaces, which could give us more interesting data."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That makes sense. Let's go with the elderly then. We'll need a quiet testing environment, though."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. I booked the library study rooms. I was worried about background noise, but I checked them yesterday and the real issue is the internet connection. It drops constantly, which will ruin the voice recognition."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, good point. We might need to use the computer lab instead. Now, what's our primary metric? Are we measuring how fast the assistant responds?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Response time is useful, but I think the accuracy of the transcription is more critical. If it doesn't understand the user, the speed doesn't matter."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "True. But actually, Dr. Patel said the focus of this module is human-computer interaction. So we should really be measuring overall user satisfaction."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, right. User satisfaction it is. We'll use a questionnaire for that after each session."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Perfect. Finally, participant numbers. We were planning to interview twenty people, right?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That might be too few, actually. To get statistically significant results, we should aim for fifty."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Fifty? That will take weeks to test! What if we compromise and aim for forty? That's a solid sample size without being overwhelming."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Mm, you're right. Forty is much more realistic given our deadline. Let's stick with that. Oh, look, here's Dr. Patel now."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Hello both. I see you're working on the voice assistant user testing. Let's review the specific tasks you want the participants to perform."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Hi Dr. Patel. Yes, we have five tasks. The first is asking the assistant to set an alarm."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Setting an alarm is a standard function. However, the elderly participants might find your current phrasing a bit confusing. You should modify the instructions to make them more conversational."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, we'll reword that. Next, we want them to check the weather forecast for the weekend."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That's a very common use case. The wording is clear and it tests the system's location awareness perfectly. I'd say keep that exactly as it is."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Great. The third task is ordering food from a local restaurant."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Hmm. Ordering food involves third-party apps and payment gateways. That introduces too many variables outside the voice assistant's core functionality. I think you need to remove this from the test entirely."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Fair enough, we'll take it out. What about sending a text message? We thought they could dictate a short message to a family member."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Dictation is excellent for testing accuracy. But asking them to message a real family member raises privacy concerns for the ethics committee. Just change it so they message a dummy contact we provide."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, we'll update the contact details in the prompt. Finally, we have playing a specific music playlist."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Playing music is good, but sometimes the assistants struggle with specific playlist names if they aren't mainstream."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Should we delete it then?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "No, it's a valuable test of media integration. It's fine, just leave it as you've written it. If the assistant fails, that's valid data for your research."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Brilliant. Thanks for the feedback, Dr. Patel. We'll update the task list today."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. In today's lecture, we're going to examine the historical development of clocks and how changing ideas about timekeeping have profoundly shaped human society. We'll trace this journey from ancient observations of the sun to the highly synchronised global networks we rely on today. Let's begin by looking at early timekeeping methods. For thousands of years, humans relied entirely on the natural world to track the passing of time. The earliest known device was the sundial, which simply tracked the shadow cast by the sun as it moved across the sky. Now, you might assume that the main drawback of these early sundials was their lack of portability, or perhaps their sheer size. But in reality, they were fundamentally limited by the weather. On an overcast day, or of course during the night, they were completely useless. To solve this problem, ancient cultures in Egypt and Greece developed the water clock, or clepsydra, which measured time by the regulated flow of liquid from one vessel to another. These were highly effective and didn't rely on the sun, but they had their own environmental vulnerabilities. In northern climates during the winter months, the liquid was prone to freezing, which obviously brought the entire mechanism to a complete halt until it thawed out. Moving on to the Middle Ages, a major technological shift occurred in Europe with the invention of the mechanical clock. Interestingly, these complex machines weren't initially developed for merchants or kings. They were actually pioneered in monasteries. Monks lived by a very strict daily schedule, and they needed a reliable, automated way to ensure the entire community gathered for prayer at the exact same moment, regardless of whether it was day or night. As these mechanical clocks spread from monasteries to the centers of towns and cities, they were typically placed in high towers for everyone to hear. People often assume these early public clocks looked just like ours, but many didn't even have a dial—they just rang a large bell. And when clock faces were eventually added to these towers, they still lacked a minute hand. They only possessed a single pointer to indicate the hour. Tracking individual minutes simply wasn't necessary for the pace of life of ordinary people back then. However, accuracy remained a significant issue until a major breakthrough in the seventeenth century. In 1656, the Dutch scientist Christiaan Huygens applied a new mechanism to clockmaking. He didn't use a coiled spring, which became popular much later in pocket watches, but instead introduced the pendulum. The regular motion of this swinging weight transformed precision, reducing a clock's error from fifteen minutes a day to just fifteen seconds. As clocks became smaller, more reliable, and more decorative, they began to move into the domestic sphere. However, they were incredibly expensive to produce. Having a tall grandfather clock in your hallway wasn't just about knowing the time; it was a powerful symbol of status. Only the wealthiest families could afford such a luxury, and they deliberately placed them in prominent positions to impress their guests. Finally, let's look at the standardisation of time in the modern era. Before the nineteenth century, there was no concept of a national, let alone global, time. Every town maintained its own local time, which was based on when the sun reached its highest point in the sky in that specific location. So, noon in London was slightly different from noon in Bristol or Manchester. This regional variation wasn't a problem until the transportation revolution. While some historians point to the invention of the telegraph as the catalyst for change, it was actually the rapid expansion of the railway network that made standard time absolutely necessary. Trains traveling across the country at unprecedented speeds couldn't operate safely on hundreds of different local schedules; they desperately needed a unified, national timetable to avoid accidents. This new, rigid approach to time also transformed the workplace. In the newly built industrial factories, time literally became money. The large clock on the factory wall wasn't there to measure production output, or even to schedule breaks; employers primarily used it to calculate wages. Workers were paid strictly for the exact hours and minutes they were present, fundamentally changing the relationship between labor and time. Eventually, this pressing need for coordination went global. In 1884, the Prime Meridian Conference in Washington D.C. established a worldwide system of twenty-four time zones. While this certainly facilitated international communication, its most urgent purpose was to synchronise global shipping. Navigating across vast oceans required precise, standardised timekeeping to determine longitude accurately, avoid catastrophic collisions, and ensure goods arrived at ports on schedule. So, as we can see, the clock is much more than a simple mechanical device; it is a tool that has fundamentally reorganized human behavior."
+   }
+  ]
+ }
+}

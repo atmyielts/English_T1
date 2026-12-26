@@ -1,0 +1,375 @@
+{
+ "mock": "06",
+ "units": {
+  "11117ca0-0a51-550c-9f15-eb9ad9538beb": {
+   "1": {
+    "why": "Oliver gives his family name and spells it, ending with a double T that is easy to miss.",
+    "where": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "He starts to give his mobile, then changes to the office line because he is booking for the company.",
+    "where": "let me give you the office number instead"
+   },
+   "3": {
+    "why": "The 12th does not suit their shifts, so he accepts the session offered the following week.",
+    "where": "the following week we have a session on the 19th of May"
+   },
+   "4": {
+    "why": "CPR and bleeding are always covered; the module recently added for catering businesses completes the list.",
+    "where": "we've added a new module on treating burns"
+   },
+   "5": {
+    "why": "There is no long written paper. After the practical demonstration, staff answer something much shorter.",
+    "where": "and then complete a quick quiz"
+   },
+   "6": {
+    "why": "One year was the old rule, shown by the expired certificates; the new ones last longer before a refresher.",
+    "where": "the new certificates are valid for 3 years"
+   },
+   "7": {
+    "why": "The hospital was used before but had parking problems, so training has moved to a building down the road.",
+    "where": "all our training takes place at the community centre"
+   },
+   "8": {
+    "why": "Five people pay the normal price; the reduction only begins from the next number up. Eight is just his staff total.",
+    "where": "if you have a minimum of 6 people, we apply a ten percent discount"
+   },
+   "9": {
+    "why": "Fifty pounds is the standard price; with the group discount each person pays five pounds less.",
+    "where": "with your group discount, it comes down to £45 each"
+   },
+   "10": {
+    "why": "A card over the phone is possible, but for business groups a bill sent for bank transfer is preferred.",
+    "where": "it's usually easier if we just send you an invoice"
+   }
+  },
+  "ba2b3441-3f0b-5e11-acbd-1bafcf4cad8a": {
+   "16": {
+    "why": "Twenty-five pounds is the usual ballet price, but this run has a special lower rate.",
+    "where": "we have a special rate of twenty-one pounds for this particular run"
+   },
+   "17": {
+    "why": "On the first night, ticket holders can stay after the show to talk with the director.",
+    "where": "your ticket includes a post-show discussion with the director"
+   },
+   "18": {
+    "why": "Evening comedy is often for adults only, but this show is an exception that parents and their children can see.",
+    "where": "this one is entirely suitable for families"
+   },
+   "19": {
+    "why": "The manager first says Friday, then checks the notes and corrects it, so use the corrected day.",
+    "where": "make sure you book by Friday—oh, sorry, looking at my notes, I mean Thursday"
+   },
+   "20": {
+    "why": "The warning for the thriller is about sudden noise in the second act, caused by these effects.",
+    "where": "the performance contains loud explosions during the second act"
+   }
+  },
+  "be6641a1-a7b7-54ad-82e0-9775aa1d181f": {
+   "21": {
+    "why": "Productivity was dropped because it is well researched; they now study how missing office chats affects teams.",
+    "where": "how the lack of spontaneous office chats affects team cohesion"
+   }
+  },
+  "b6644205-0743-5d15-8e43-19f82a3ba8a7": {
+   "22": {
+    "why": "A large study already covered new graduates. The new group is easier to find, but that was not the main reason.",
+    "where": "we found a massive study from last year that covered them extensively"
+   }
+  },
+  "5e67d630-1c7d-5728-9f41-b3587a851da3": {
+   "23": {
+    "why": "Forty is too many and twenty too few, so the supervisor names a number between them.",
+    "where": "Aim for thirty."
+   }
+  },
+  "aa42cbad-5596-51b5-82e1-dfba958a0329": {
+   "24": {
+    "why": "Storage and anonymity are accepted as standard. The supervisor is more worried that interviews could upset participants.",
+    "where": "what I'm actually more concerned about is the potential for psychological distress"
+   }
+  },
+  "53d47996-c199-59fc-be29-a33e0010312b": {
+   "25": {
+    "why": "The alumni list might bias the sample and adverts cost money, so they will contact people on work networks.",
+    "where": "we've decided to use professional networking sites"
+   }
+  },
+  "2381c67b-69af-5745-a63c-e037e35ae201": {
+   "26": {
+    "why": "Listing tasks would give dull answers. The question stays but is rewritten to ask how routines have changed.",
+    "where": "No, just reword it."
+   },
+   "27": {
+    "why": "Tracking software is too sensitive for this study and could make people defensive, so it should go.",
+    "where": "Yes, I'd say delete it."
+   },
+   "28": {
+    "why": "The supervisor calls the career question clear and well aimed, with nothing to alter.",
+    "where": "That one is perfectly pitched."
+   },
+   "29": {
+    "why": "Asking about depression is too clinical for non-psychologists, so the wording should become softer and about everyday stress.",
+    "where": "Rephrase it to focus on everyday stress and wellbeing."
+   },
+   "30": {
+    "why": "The question about returning to the office is direct but needed, so it stays exactly as written.",
+    "where": "Leave it exactly as you've written it."
+   }
+  },
+  "145b3dff-e922-55fc-ae9d-cacf5b589757": {
+   "31": {
+    "why": "Capturing light was not enough; chemicals were needed to fix what had been captured so it did not fade.",
+    "where": "to actually fix the image so it wouldn't fade"
+   },
+   "32": {
+    "why": "Astronomy seems the obvious guess, but the lecturer says the quickest change came in the study of plants.",
+    "where": "botany, to be precise, that experienced the most immediate transformation"
+   },
+   "33": {
+    "why": "High-speed and close-up photography recorded things that people could not see for themselves.",
+    "where": "document phenomena that were completely invisible to the human eye"
+   },
+   "34": {
+    "why": "Early papers mostly had written reports; any pictures were drawings by artists, turned into wood engravings for printing.",
+    "where": "it was usually in the form of sketches produced by artists"
+   },
+   "35": {
+    "why": "The lecturer says photographs showed readers the harsh side of fighting, unlike heroic paintings of cavalry.",
+    "where": "confronted with the harsh reality of combat"
+   },
+   "36": {
+    "why": "Because a machine made the picture, Victorians believed it could not lie, even though scenes were often arranged.",
+    "where": "developed a profound sense of trust in photographic evidence"
+   },
+   "37": {
+    "why": "Some said painters feared damage to art, but the lecturer says their real fear was losing money.",
+    "where": "they feared a devastating loss of income"
+   },
+   "38": {
+    "why": "Once cameras could record the world accurately, painters moved away from copying it and explored emotion and light.",
+    "where": "Artists began to move away from strict realism"
+   },
+   "39": {
+    "why": "At first dismissed as just working a machine, photography was later seen to need real ability in framing, light and timing.",
+    "where": "creating a truly great photograph required highly specific skills"
+   },
+   "40": {
+    "why": "Because pictures can now be altered or invented, people can no longer be sure what they see is real.",
+    "where": "digital manipulation constantly challenges our perception of truth"
+   }
+  },
+  "5671b15f-3f74-5338-aacf-c6c4f1d3e11e": {
+   "1": {
+    "why": "Water clocks kept good time only with steady water flow and temperature, so temperature changes could affect them.",
+    "where": "the accuracy of water clocks depended on a constant water flow and temperature"
+   },
+   "2": {
+    "why": "Early tower clocks were acceptable within 15 to 30 minutes a day, which is far more than a few.",
+    "where": "accurate to within 15 to 30 minutes per day"
+   },
+   "3": {
+    "why": "The writer says people relied on hearing the bell and not on looking at the clock face.",
+    "where": "The sound of the bell, rather than a visual check of a clock face"
+   },
+   "4": {
+    "why": "Huygens is named as the first to use a pendulum in a clock, but nothing says whether others worked with him.",
+    "where": "He was the first to apply the principle of the pendulum"
+   },
+   "5": {
+    "why": "The passage says the answer came from a carpenter and clockmaker who taught himself, and not from an academic.",
+    "where": "met not by an academic scientist but by John Harrison"
+   }
+  },
+  "3ad712fd-1f4d-5298-81dc-a8d993161689": {
+   "6": {
+    "why": "The rod and crossbar are parts of it, but the passage names the whole part that let the power out.",
+    "where": "The crucial component that controlled the release of this power was the escapement."
+   },
+   "7": {
+    "why": "Townspeople learned when to start and stop work by listening, so the ringing part mattered more than the face.",
+    "where": "the clock bell would mark the start and end of the working day"
+   },
+   "8": {
+    "why": "What fixes the time of one swing is how long the pendulum is, not how wide it moves.",
+    "where": "natural period of oscillation depends on its length"
+   },
+   "9": {
+    "why": "Parliament promised money to whoever could solve the problem, through a law passed in 1714.",
+    "where": "offering a financial prize equivalent to millions of dollars today"
+   }
+  },
+  "fa6a5d66-5f01-5cb2-8d6f-04f9f085cb8f": {
+   "14": {
+    "why": "Paragraph C describes a tag that is torn, wet and unreadable, or ripped off, which stops scanners working.",
+    "where": "If it becomes torn, rain-soaked and illegible"
+   },
+   "15": {
+    "why": "Paragraph B explains how scanners read a barcode and move each bag along belts towards the right aircraft.",
+    "where": "automated scanners read the barcode at junctions, activating diverters"
+   },
+   "16": {
+    "why": "Paragraph E covers customs clearance and possible inspection when a bag travels alone across a border.",
+    "where": "the bag must undergo customs clearance"
+   },
+   "17": {
+    "why": "Paragraph F says agents need investigating ability and empathy, and that specialists must be good at solving problems.",
+    "where": "Their role demands a blend of investigative skill and empathy."
+   }
+  },
+  "7fab85a2-661d-5ccb-a43a-d4199a55b341": {
+   "18": {
+    "why": "A late first flight leaves little time to move bags. Tag damage is mentioned later as a separate problem.",
+    "where": "there is a condensed timeframe for ground crews"
+   }
+  },
+  "73d4f8a9-1f86-5984-a418-fbddc9f80878": {
+   "19": {
+    "why": "The search starts when the passenger reports the loss and an agent makes a file; matching happens after that.",
+    "where": "an agent creates a digital file"
+   }
+  },
+  "a6fb470a-d8ed-522a-aa15-4f16e9fc8f4a": {
+   "20": {
+    "why": "Customs checks can add days, and the passage says this stage is one the airline cannot control.",
+    "where": "as it falls outside the airline's direct control"
+   }
+  },
+  "d7e21027-2412-5948-ad17-7775a7046eb9": {
+   "21": {
+    "why": "The chips can be read without being seen directly, unlike barcodes, which cuts errors. Most airlines do not yet use them.",
+    "where": "do not require a direct line of sight to be read"
+   }
+  },
+  "bffe730a-5bf0-5d67-a79e-b093358fc891": {
+   "22": {
+    "why": "The summary follows paragraph D: reporting a missing bag leads an agent to make this kind of record.",
+    "where": "an agent creates a digital file (an AHL)"
+   },
+   "23": {
+    "why": "The found bag travels without its owner, and the passage gives a two-word description of its status.",
+    "where": "As unaccompanied cargo, the bag must undergo customs clearance"
+   },
+   "24": {
+    "why": "At a border the bag may be held for this official step before it can continue.",
+    "where": "the bag must undergo customs clearance"
+   },
+   "25": {
+    "why": "After customs, a hired delivery company usually takes the suitcase to the hotel or home.",
+    "where": "typically handled by a contracted courier service"
+   },
+   "26": {
+    "why": "The summary ends like paragraph F, which says these specialists work with little information, so one ability is vital.",
+    "where": "making their problem-solving skills indispensable"
+   }
+  },
+  "6e1f7ba7-b67c-58d6-b1a8-a223c270bd5b": {
+   "27": {
+    "why": "Paragraph B gives the case for testing: some traits, especially conscientiousness, are linked to success at work.",
+    "where": "The logic underpinning the use of personality tests"
+   },
+   "28": {
+    "why": "The paragraph questions the belief that personality stays the same, citing research that behaviour depends on the situation.",
+    "where": "A growing body of psychological research suggests that this is a simplification."
+   },
+   "29": {
+    "why": "Candidates can fake their answers, which the writer calls a practical problem because the data then cannot be trusted.",
+    "where": "Another significant and practical problem is the issue of 'impression management'"
+   },
+   "30": {
+    "why": "Hiring the same types can create a company where everyone thinks alike, a result nobody intended.",
+    "where": "it can inadvertently create a workforce of people who think"
+   },
+   "31": {
+    "why": "The writer recommends looking at what candidates actually did or would do, in place of abstract traits.",
+    "where": "A more nuanced approach involves gathering behavioural evidence."
+   },
+   "32": {
+    "why": "The final paragraph gives the tests a new, smaller job: one piece of evidence and a way to start a conversation.",
+    "where": "Their most responsible use is as one data point among many"
+   }
+  },
+  "c088981b-a347-5410-a13f-68e7d784ab0b": {
+   "33": {
+    "why": "The writer says behaviour depends strongly on context, giving the example of a quiet person who leads small teams.",
+    "where": "How people behave is often highly dependent on context."
+   },
+   "34": {
+    "why": "The writer rejects ignoring personality and says it strongly affects teamwork and leadership, which contradicts \"little impact\".",
+    "where": "an individual's disposition profoundly influences workplace dynamics"
+   },
+   "35": {
+    "why": "Candidates' honesty and faking are discussed, but how stressful applicants find the tests is never mentioned.",
+    "where": "Candidates are often astute enough to understand the desirable profile"
+   },
+   "36": {
+    "why": "Selecting only a narrow set of traits is said to hold back new ideas, which matches the warning.",
+    "where": "it can stifle innovation, creativity, and resilience"
+   }
+  },
+  "bb06744b-21a4-548d-8d07-8adc98347f1c": {
+   "37": {
+    "why": "The fourth paragraph is about faking: answers depend on honesty, and applicants can show an ideal version of themselves.",
+    "where": "personality questionnaires rely entirely on honest self-reporting"
+   }
+  },
+  "f5fa7fce-e752-506d-b4e4-b820cb65cc00": {
+   "38": {
+    "why": "A workforce of similar people may be less inventive and less able to cope, especially with complex problems.",
+    "where": "it can stifle innovation, creativity, and resilience"
+   }
+  },
+  "36793dce-c803-5d94-aa72-0b42331b3bc1": {
+   "39": {
+    "why": "The writer prefers interviews about real past events, such as dealing with a difficult colleague.",
+    "where": "Structured interviews that probe past behaviours"
+   }
+  },
+  "003200b8-1e6d-5fca-94cc-260a8e444426": {
+   "40": {
+    "why": "Tests are neither rejected nor trusted alone; they should sit beside skills, experience and performance.",
+    "where": "as one data point among many, in a holistic evaluation"
+   }
+  },
+  "d3c288c6-31ea-5649-9309-6782c970ce6b": {
+   "11": {
+    "why": "The main desk straight ahead is the trap: booked tickets come from the Box Office, on the right as you walk in.",
+    "where": "look to your immediate right as you enter"
+   },
+   "12": {
+    "why": "The basement is where coats used to go. They are now left in a corner behind the main stairs.",
+    "where": "It's now tucked in the corner just behind the main staircase"
+   },
+   "13": {
+    "why": "Drinks are ordered at a special desk beside the cafe at the back, and it is on the right, not the left.",
+    "where": "located right next to the cafe at the back of the foyer"
+   },
+   "14": {
+    "why": "The lift is on the left-hand wall, at the halfway point between the way in and the cafe.",
+    "where": "the lift is located on the left wall, exactly halfway"
+   },
+   "15": {
+    "why": "Programmes and souvenirs are sold from a stand in the open centre of the foyer, before you reach the cafe seats.",
+    "where": "right in the middle of the open foyer space"
+   }
+  },
+  "d63d960e-a15d-5955-9d09-278105933539": {
+   "10": {
+    "why": "The old escapement was not replaced until 1656. The passage says how long it had been normal before Huygens improved clocks.",
+    "where": "For nearly 400 years, the verge and foliot escapement remained"
+   },
+   "11": {
+    "why": "Older clocks were so inaccurate that showing minutes was pointless; better accuracy made this extra pointer useful.",
+    "where": "it became practical to add a minute hand"
+   },
+   "12": {
+    "why": "Without a reliable clock, sailors could not work out how far east or west they were.",
+    "where": "particularly for determining longitude"
+   },
+   "13": {
+    "why": "In place of a pendulum, Harrison used a small fast wheel with a spring, which movement did not disturb.",
+    "where": "Harrison's device used a compact, fast-beating balance wheel"
+   }
+  }
+ }
+}

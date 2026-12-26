@@ -1,0 +1,66 @@
+{
+ "mock": "31",
+ "options": {
+  "8b7645f9-e132-5331-ad7d-c75d2f1c25fe": [
+   "They train us to concentrate for much longer periods",
+   "They make us more alert to the sounds around us",
+   "They hold our interest gently while our concentration recovers",
+   "They relax us because our ancestors lived in similar natural places"
+  ],
+  "8e220b1d-b984-5f8a-b54b-5188f52d5e2b": [
+   "giving people a place to mix with others informally",
+   "bringing together people who share a similar background",
+   "offering activities organised by health professionals",
+   "providing a quiet space away from crowded streets"
+  ],
+  "cab345a0-b75d-51ee-bc92-70c02b391d2f": [
+   "Their natural design may make visitors feel unsafe",
+   "They may attract more visitors than they can hold",
+   "They may be used mainly by visitors from other parts of the city",
+   "Poorer residents may no longer be able to live nearby"
+  ],
+  "ea533c86-5d8d-5580-b4d5-ecdc782f6338": [
+   "Buying large areas of land at the edge of the city",
+   "Making use of small spaces and the surfaces of buildings",
+   "Moving money from old parks to the creation of new ones",
+   "Closing busy streets so that people can walk there"
+  ]
+ },
+ "keys": {
+  "8b7645f9-e132-5331-ad7d-c75d2f1c25fe": {
+   "option_id": "f2a3b4c5-d6e7-4f8a-a0b1-c2d3e4f5a6b7"
+  },
+  "cab345a0-b75d-51ee-bc92-70c02b391d2f": {
+   "option_id": "c2d3e4f5-a6b7-4c8d-be9f-0a1b2c3d4e5f"
+  },
+  "ea533c86-5d8d-5580-b4d5-ecdc782f6338": {
+   "option_id": "e4f5a6b7-c8d9-4eaf-bf1b-2c3d4e5f6a7b"
+  }
+ },
+ "notes": {
+  "8b7645f9-e132-5331-ad7d-c75d2f1c25fe": {
+   "18": {
+    "why": "Nature holds our attention without effort, so the part we use for concentrating can rest. The idea about our ancestors belongs to the other theory, Stress Reduction Theory.",
+    "where": "This allows our directed-attention abilities to rest and replenish."
+   }
+  },
+  "8e220b1d-b984-5f8a-b54b-5188f52d5e2b": {
+   "19": {
+    "why": "Parks are places outside home and work where people can meet and talk in a relaxed way. The passage says that visitors come from different backgrounds, not similar ones.",
+    "where": "locations outside the home and workplace where informal social interaction occurs"
+   }
+  },
+  "cab345a0-b75d-51ee-bc92-70c02b391d2f": {
+   "20": {
+    "why": "A good park makes an area more popular, so rents go up and people with low incomes may have to leave. Safety is mentioned later, but only for parks that are badly looked after.",
+    "where": "property values and rents can rise, potentially displacing the very long-term, lower-income residents who might benefit most from these enhancements"
+   }
+  },
+  "ea533c86-5d8d-5580-b4d5-ecdc782f6338": {
+   "21": {
+    "why": "Planners are using small pieces of land, roofs and walls to add green areas. Creating large new parks is described as too expensive and politically difficult.",
+    "where": "on small, irregular plots of land, the creation of green corridors that link existing parks, and the integration of green roofs and vertical gardens into building designs"
+   }
+  }
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "mock": "07",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Welcome to Riverside Leisure Centre. How can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi, I'd like to look into getting a gym membership."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. I can set that up for you now. What's your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Daniel."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Daniel. Daniel has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Welcome to Riverside Leisure Centre. How can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi, I'd like to look into getting a gym membership."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great. I can set that up for you now. What's your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Daniel."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "And your surname, Daniel?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thank you. Could I get a contact number for your file?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, it's 0798... wait, sorry, I just got a new work phone and I don't know the number yet. Use my personal one. It's 07745 239 881."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Got it. Now, we have a few membership tiers. The Premium gives you access anytime, but the Off-peak is cheaper if you only come during the day."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I work evenings, so I'll actually be coming in the mornings. Put me down for the Off-peak one."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Right, so usually there is a fifty pound joining fee, but because we're running a spring promotion this week, it's reduced to twenty-five."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, excellent. That's a nice surprise."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, are you interested in any of our fitness classes? We have spinning, pilates, and yoga on the schedule."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I used to do spinning at my old gym, but it was a bit intense. I think yoga would be much better for my flexibility, so I'll try that."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good choice. For the changing rooms, you can hire a locker for the year, or just bring your own padlock each time."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'd rather not pay an extra yearly fee, so I'll just bring a padlock with me."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "No problem. Your membership also includes a free personal training induction. What day suits you to come in for that?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Tuesday is usually good... actually, no, I have a dentist appointment this Tuesday afternoon. Let's make it Thursday instead."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thursday it is. We have a slot available at 6.30 in the evening."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's a bit late for me. Is there anything slightly earlier?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me check the system... yes, there's actually an earlier one at 6.15."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Perfect, I'll take that time."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Just to go over the cancellation rules quickly. You aren't locked into a yearly contract, but we do require one month of notice if you decide to leave."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, so not a full ninety days like my last gym. That's very fair."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Finally, how did you hear about us? Was it from a friend or a flyer?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Neither, actually. I heard your advert on the radio when I was driving in to work the other day."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Wonderful. Well, let me just print out your membership card."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Hall Manager",
+    "text": "Welcome to Bramley Hall, everyone. I'm Sarah, the Hall Manager, and I'm thrilled to see you all here for the start of the new academic year. Before you head up to unpack, I want to give you a quick orientation of the ground floor facilities. If you look at the map I've handed out, let's start at the main entrance at the bottom. First, the laundry room. In older guides, it says this is down in the basement, but over the summer we moved it. It's now on the ground floor. As you come in the main entrance, turn left, and it's the second room on your right, just after the gym. Next, the maintenance office. If you need to speak to the repair team in person, their office is located just behind the reception area. Walk past the main staircase, and it's the small room tucked directly in the corner. For the security desk, you'll see a large circular counter right in the middle of the main foyer. You really can't miss it as you walk through the main doors. Now, for studying, we have a quiet study room. A lot of people assume it's the large room next to the cafe, but that's actually our IT suite where noisy group work happens. The quiet study room is down the east corridor, right at the very end, past the lifts. Finally, the games room. This is a great place to relax. From the main entrance, head right. It's the large room on your left, directly opposite the dining hall."
+   },
+   {
+    "speaker": "Hall Manager",
+    "text": "Now that you know where everything is, I need to go over a few essential hall rules and procedures. I know rules can be boring, but they help everyone live together comfortably in such a large community. Regarding noise, we ask everyone to be considerate of their neighbours. During the week, our quiet hours begin at 11 pm. At weekends, this is extended to midnight, but please keep noise down after 11 on weeknights. Also, while you're welcome to socialize in the central courtyard during the day, please remember that playing music out there is strictly forbidden at all times, as the sound echoes right up to the bedrooms. Moving on to maintenance. If something in your room breaks, like a lightbulb or a desk drawer, please don't email me directly. Instead, you need to log the issue using the hall app, which you can download to your phone. The maintenance team checks this every morning. However, if you have an emergency—for example, a water leak in your bathroom—don't wait. Go straight down to the security desk and report it immediately. Lastly, a quick word on security. Your bedroom doors lock automatically when they close, which is great. But many students forget about the ground floor and first-floor rooms. Whenever you leave your room, even just for a minute, you must make sure your window is completely closed and locked. We've had a few issues with opportunistic thefts in the past when people left them open. Right, that's everything from me. Let's get you your keys."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "So, Chloe and Liam, let's look at your research proposal on bilingual children. You've got some interesting ideas here."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Dr. Aris. Originally, we thought about looking at vocabulary size in bilingual toddlers. But we realised that's been done so many times."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. So instead, we've decided to focus on code-switching—you know, how they mix languages in a single sentence. We think it'll yield more dynamic data than just testing phonological awareness."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent choice. Now, regarding your participants, you've proposed an age range of three to seven years. I'd strongly suggest narrowing that down."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Is that because it would be too hard to recruit enough families with such a wide range?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Actually, finding families isn't usually the issue. The problem is that a three-year-old's cognitive development is vastly different from a seven-year-old's. You need to reduce the number of variables to get reliable results."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Ah, that makes sense. We'll stick to four-to-five-year-olds then. What about data collection? We were considering bringing them into the university lab for audio recordings."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we worried the lab environment might make them shy, which would affect how naturally they speak."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. We also thought about observing them in a playground, but the background noise would ruin the audio. So, we're going to ask parents to set up video recordings at home."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a solid plan. Home environments definitely produce the most natural speech. Have you sorted out the consent forms for the parents?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, though we had a slight issue. I thought we'd need to provide translations for the parents, but it turns out they all speak fluent English."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "The actual problem was the language we used. The ethics advisor said our draft was far too complex. We had to rewrite it in plain English so it's easier for non-academics to understand."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good catch. Speaking of ethics, you need to submit that revised form soon."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Is the deadline next Friday?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's the deadline for your literature review draft. The ethics committee meets on Thursday, so your paperwork must be in by Wednesday at the latest. The end of the month is when your actual data collection should start."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, Wednesday it is. We'll get that sorted today."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Now, let's discuss the variables you're going to track in your study. You've listed quite a few here."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, we want to be thorough. First is the sibling age gap. We thought if a child has an older sibling, it might heavily influence their language mixing."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But after reading Smith's paper, it seems peer interaction at school overrides the sibling effect. So, we've decided to drop that one entirely to keep the survey short."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Fair enough. What about the parents' native language?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, um, we initially thought of just noting it down as background info. But actually, whether the parents share a native language or have different ones is crucial to how the child code-switches."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, we realised it needs to be a primary focus of the analysis. We'll group the children based on this."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a very smart move. And screen time exposure? That's a hot topic right now."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "It is. We debated making it our main variable, but it's notoriously difficult for parents to estimate accurately."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly. We can't ignore it, though, as it definitely provides context. So we'll just gather some basic data on it as a secondary factor, rather than building our main hypothesis around it."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Mm, good compromise. Now, socioeconomic status. Many studies use this to explain vocabulary differences."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We considered it, but our sample is being drawn from a single, fairly uniform neighborhood."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, there won't be enough variation to make any meaningful comparisons. So we're going to exclude it completely. It would just complicate the ethics form anyway."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I agree. Finally, duration of daycare attendance."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "This one is interesting. We know daycare affects social language skills. Should we make it a primary focus?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I think it's important, but our main focus is still the parents' language. Let's include the daycare data to see if it correlates with anything, but keep it as a secondary factor."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, I'm happy with that. We'll add a quick question about daycare hours to the parent survey."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Sounds like you have a very solid framework now. Well done, both of you."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine the fascinating world of ocean currents and how they shape the climate patterns we experience on land. When most people think of ocean movement, they picture waves crashing on the beach or tides driven by the gravitational pull of the moon. But the truly massive forces—the ones that move colossal volumes of water around the globe—are the deep ocean currents. Let's start by looking at how these deep ocean currents function. While surface currents are largely pushed by the wind, the deep-water currents operate on an entirely different principle. They are driven by differences in water density. Now, what makes water dense? Well, temperature plays a huge role—cold water is heavier than warm water. But equally important is how much salt it contains. Many students assume pressure is the main factor here, but it's actually the salt that primarily dictates density. Because of this, the most dramatic action happens in the polar regions. As seawater freezes into ice, the ice crystals themselves are pure water. They leave their salt behind in the surrounding liquid, making that water incredibly dense. This heavy, freezing water doesn't just stay at the surface; it drops right down to the ocean floor. As it sinks, it pulls warmer surface water in to replace it, creating a continuous flow. Scientists frequently refer to this massive, interconnected loop as a conveyor belt. You might also hear it called thermohaline circulation in older textbooks, but 'conveyor belt' is the term most widely used today to describe this global system. Moving on to the second part of our lecture: the effects on global climate and ecosystems. The impact of this circulation is profound. Take the Gulf Stream, for example. It acts like a giant thermal river, carrying warm water from the Gulf of Mexico all the way up across the Atlantic to Northern Europe. Because of this continuous flow of warmth, countries like the UK and Norway experience much milder winters than places at similar latitudes, like Canada. And the most significant economic benefit of this isn't necessarily lower heating bills, as you might think, but rather that it provides a significantly longer growing season for agriculture. But it's not just about temperature. Where deep water rises back to the surface—a process known as upwelling—it brings with it a wealth of nutrients from the deep ocean. These minerals and organic materials act as fertilizer for marine plants, which in turn support massive fish populations. Without this upwelling, many coastal fishing industries would simply collapse. Furthermore, these currents act as the planet's air conditioning system. They absorb solar radiation at the equator and carry it toward the poles. In other words, they are responsible for distributing heat around the globe, preventing the tropics from boiling and the poles from freezing solid. Finally, let's look at climate change and future monitoring. This delicate balance is currently under threat. As global temperatures rise, the Greenland ice sheet is melting at an unprecedented rate. This is dumping massive quantities of fresh water into the North Atlantic. Because this meltwater lacks salt, it's very light, and it simply sits on the surface like a lid, preventing the warm, salty water from the south from cooling and sinking. If this process stops, the entire circulation system could slow down or even halt. Has this happened before? Yes. To understand past disruptions, researchers don't just look at fossil records; they primarily study ice cores. By extracting these frozen cylinders from glaciers, scientists can analyze trapped gas bubbles to reconstruct ancient climate shifts. So, how do we monitor what's happening right now? In the past, we relied heavily on ocean buoys, which gave us limited data. Today, however, the most comprehensive data comes from satellites. These orbiting instruments can measure tiny variations in sea surface height, which tells us a great deal about the currents beneath. Despite these technological advances, predicting exactly what will happen next remains a challenge. We have a lot of raw data, but what we urgently require are more sophisticated computer models. Until we can improve our digital simulations, our forecasts regarding future climate scenarios will remain somewhat uncertain. That's an area where many of you might find future research opportunities."
+   }
+  ]
+ }
+}

@@ -1,0 +1,351 @@
+{
+ "mock": "12",
+ "units": {
+  "2dbcbf4d-0e70-5faf-b6da-d9bfd100c331": {
+   "1": {
+    "why": "He spells the name letter by letter and the assistant repeats it: note the E in the middle, Pendel rather than Pendle.",
+    "where": "It's Pendelton. That's spelled P-E-N-D-E-L-T-O-N."
+   },
+   "2": {
+    "why": "He arrives on the 14th, but that is not when the hire begins. He needs the bicycle from the 16th of July.",
+    "where": "I won't actually need the bike until the 16th"
+   },
+   "3": {
+    "why": "An electric bike was his first idea. Because he plans rough off-road trails, he changes to a mountain bike.",
+    "where": "so a mountain bike would actually be much better for me"
+   },
+   "4": {
+    "why": "Riverside Drive was the guest house he meant to use. He booked somewhere else instead, The Mooring, on Harbour Road.",
+    "where": "I ended up booking a place on Harbour Road instead"
+   },
+   "5": {
+    "why": "Only one helmet is needed, for him. Because his head is large, he asks for the biggest size mentioned.",
+    "where": "I'll need an extra large one if possible"
+   },
+   "6": {
+    "why": "Basic costs five dollars and premium eight. He chooses the dearer one because the bike may be left outside cafes.",
+    "where": "I'll go with the premium cover, please."
+   },
+   "7": {
+    "why": "The assistant names two problems that bring out a mechanic: a flat tyre, which the form already gives, or a broken chain.",
+    "where": "If you get a flat tyre or a broken chain"
+   },
+   "8": {
+    "why": "The usual deposit is one hundred dollars, but he has chosen premium insurance, which lowers it to sixty.",
+    "where": "with premium insurance, it drops to sixty dollars"
+   },
+   "9": {
+    "why": "He would like to use a card, but cards are only preferred for the rental fee. He agrees to pay the deposit in cash.",
+    "where": "we actually prefer the deposit in cash"
+   },
+   "10": {
+    "why": "He mentions a work phone too, but the number to use for delivery is his personal mobile, read back by the assistant.",
+    "where": "my mobile number is 07700 900 533"
+   }
+  },
+  "e79ea903-5f38-5ff9-a364-beea22fc007f": {
+   "11": {
+    "why": "She first says the bridge and corrects herself: parking there is closed for repairs, so vans go to the stadium.",
+    "where": "I mean the stadium - the bridge parking is closed for repairs"
+   },
+   "12": {
+    "why": "Listing every ingredient used to be the rule. Now what a label absolutely must show is where the food comes from.",
+    "where": "your labels must clearly show the origin of the product"
+   },
+   "13": {
+    "why": "Keeping the certificate in a folder is not enough; inspectors must be able to see it on the counter.",
+    "where": "it must be displayed on the counter at all times"
+   },
+   "14": {
+    "why": "Each bin colour has its own use: green ones are only for organic waste, and blue ones are for recycling.",
+    "where": "use the green bins exclusively for organic waste"
+   },
+   "15": {
+    "why": "Cardboard left on the grass damages the lawn and leads to fines, so boxes go to the recycling area instead.",
+    "where": "Do not leave boxes on the grass"
+   }
+  },
+  "7c91781e-c4e1-541f-9b50-9cd821025d90": {
+   "16": {
+    "why": "Fifty dollars was the old weekly price. This season it has gone up to fifty-five to pay for extra cleaning.",
+    "where": "this season we've increased it to fifty-five dollars"
+   },
+   "17": {
+    "why": "The Central Aisle is the busiest spot, and it is kept for sellers of bread and cakes, called baked goods.",
+    "where": "it's reserved for baked goods"
+   },
+   "18": {
+    "why": "The entrance was the first plan for hot food, but these stalls are beside the fountain, where water and power are available.",
+    "where": "your stalls are situated next to the fountain"
+   },
+   "19": {
+    "why": "Craft sellers of jewellery and pottery go near the playground, where families tend to spend time.",
+    "where": "You'll be located near the playground."
+   },
+   "20": {
+    "why": "The South Entrance pitch, with the lowest fee of thirty-five dollars, is the special rate for charity stalls.",
+    "where": "we have a special rate for charity stalls"
+   }
+  },
+  "0c4db911-cd8b-5247-b7ed-4e37f1b43e2c": {
+   "21": {
+    "why": "The campus centre is convenient but mostly serves young adults. They picked Riverside to get a more varied group of patients.",
+    "where": "We wanted a more diverse patient demographic"
+   }
+  },
+  "f67b5780-d39a-5f29-a36d-1e51054e15ac": {
+   "22": {
+    "why": "Morning delays were only an assumption, and time of day mattered little. The surprise was how much the days of the week differed.",
+    "where": "the huge variation between different days of the week"
+   }
+  },
+  "f7af7f09-122e-5e13-b04e-8271810b8937": {
+   "23": {
+    "why": "Asking patients to guess is rejected. The computer system records check-in and the moment the doctor opens the file.",
+    "where": "We'll compare the exact check-in time at reception"
+   }
+  },
+  "e51494f2-a34d-5e34-8870-4e650c7590ed": {
+   "24": {
+    "why": "Dr Singh calls the sample size solid. The main concern is that patients' private information must be protected at all times.",
+    "where": "my main concern is the sensitive nature of this environment"
+   }
+  },
+  "5c958859-ee4f-52f9-a3ba-c98c66a81151": {
+   "25": {
+    "why": "Written forms would cause queues at the desk, so receptionists will ask patients to agree aloud and record it on the system.",
+    "where": "receptionists will just ask for verbal agreement"
+   }
+  },
+  "3d41c9ca-332b-5205-b7b7-d9040d272f07": {
+   "26": {
+    "why": "Mark planned to hand out the surveys, but the pair cannot be there daily, so the nurses, who are clinic staff, will do it.",
+    "where": "the nurses have offered to distribute them"
+   },
+   "27": {
+    "why": "Emma planned to remove the names, but Mark has already written software that does it automatically, so he takes over.",
+    "where": "so let me do the anonymising"
+   },
+   "28": {
+    "why": "Emma has free mornings on Tuesdays and Wednesdays, so she agrees to sit in the waiting room and observe.",
+    "where": "I'll take that on. I have free mornings on Tuesdays"
+   },
+   "29": {
+    "why": "Mark offers to talk to the manager, but Emma already gets on well with her, and he accepts that she should do it.",
+    "where": "It might be better if I do the interview"
+   },
+   "30": {
+    "why": "Mark says he will begin the first draft while Emma is busy with the observations in the waiting room.",
+    "where": "I'll get started on writing that initial draft"
+   }
+  },
+  "aad3c7d4-0d1a-55b2-9a62-fdd9b7f2c03a": {
+   "31": {
+    "why": "In early records tea was not drunk for pleasure; it was given to treat stomach trouble and tiredness.",
+    "where": "it was originally prescribed as a medicine"
+   },
+   "32": {
+    "why": "East China near the ports seems likely, but plant evidence puts the first deliberate farming in the southwest.",
+    "where": "the first deliberate farming of the plant actually occurred in the southwest"
+   },
+   "33": {
+    "why": "Loose leaves spoiled or were crushed on the journey, so producers pressed them into a solid block that stacked easily.",
+    "where": "They compressed the harvested plant material into a dense brick."
+   },
+   "34": {
+    "why": "The Portuguese met tea first but did not use the chance. Merchants from the Netherlands began the trade to Europe.",
+    "where": "It was actually Dutch merchants who successfully established the first commercial imports"
+   },
+   "35": {
+    "why": "Britain grew tea in India to end the situation where China alone controlled supply, which is called a monopoly.",
+    "where": "shatter China's monopoly, the British East India Company took drastic action"
+   },
+   "36": {
+    "why": "Slow galleons were replaced by narrow, fast ships that carried less cargo but halved the journey. These were clippers.",
+    "where": "sleek, aerodynamic vessels known as clippers"
+   },
+   "37": {
+    "why": "The lecturer says money from tea taxes did not go on roads or hospitals but was spent on this force at sea.",
+    "where": "it was channelled directly into expanding the British navy"
+   },
+   "38": {
+    "why": "The ceremony may look like simple hospitality, but the lecturer says it was closely bound up with this school of Buddhism.",
+    "where": "deeply intertwined with the philosophy of Zen Buddhism"
+   },
+   "39": {
+    "why": "The lecturer describes customers dropping whole silk pouches into hot water in 1908, which led to this product.",
+    "where": "resulted in the invention of the tea bag"
+   },
+   "40": {
+    "why": "Yield and pests are no longer the only aims. Because weather is less predictable, the main goal is plants that survive sudden cold.",
+    "where": "new cultivars that possess a high resistance to frost"
+   }
+  },
+  "179c3f0c-3b88-561e-96be-2dd9a6253a17": {
+   "1": {
+    "why": "Long before microscopes, Seneca described letters looking bigger through a glass globe of water, a curved and transparent object.",
+    "where": "letters viewed through a glass globe filled with water appeared larger"
+   },
+   "2": {
+    "why": "The passage says the reverse: early compound instruments blurred images, and Leeuwenhoek's later single-lens ones were far better.",
+    "where": "far superior to the compound microscopes of his day"
+   },
+   "3": {
+    "why": "He reported his findings to the Royal Society by letter. Nothing says he was invited to London to show them.",
+    "where": "he communicated his findings in a series of letters"
+   },
+   "4": {
+    "why": "Hooke did use the word 'cell', but what he saw in cork was not alive: only the dead walls of the plant.",
+    "where": "he was seeing only the dead cell walls of the plant tissue"
+   },
+   "5": {
+    "why": "Poor image quality was the main obstacle, and one of the two distortions, chromatic aberration, put coloured edges around things.",
+    "where": "chromatic aberration produced coloured fringes around the image"
+   }
+  },
+  "89144533-2125-5736-a245-e99e27b6421d": {
+   "6": {
+    "why": "Medieval monks and scholars used dome-shaped pieces of glass to study manuscripts, and these had a special name.",
+    "where": "dome-shaped pieces of glass, known as 'reading stones'"
+   },
+   "7": {
+    "why": "The first compound microscopes suffered from optical distortions, so what people saw through them was blurry.",
+    "where": "these early compound instruments were plagued by optical distortions"
+   },
+   "8": {
+    "why": "The passage uses Leeuwenhoek's own word for the tiny single-celled creatures moving in pond water: 'animalcules'.",
+    "where": "what he termed 'animalcules'"
+   },
+   "9": {
+    "why": "One flaw, chromatic aberration, created coloured fringes around whatever was being viewed.",
+    "where": "produced coloured fringes around the image"
+   }
+  },
+  "7b993d09-f181-5d68-b742-63dd5573d8c6": {
+   "10": {
+    "why": "The passage says some of Leeuwenhoek's simple microscopes could enlarge objects more than 200 times.",
+    "where": "some capable of magnifying objects over 200 times"
+   },
+   "11": {
+    "why": "The passage introduces him as a draper, a cloth seller, and names the Dutch city he came from.",
+    "where": "Leeuwenhoek, a draper from Delft"
+   },
+   "12": {
+    "why": "Hooke's most famous observation was a thin slice of this material, whose tiny empty boxes reminded him of rooms.",
+    "where": "observation was of a thin slice of cork"
+   },
+   "13": {
+    "why": "Chester Moore Hall combined two kinds of glass to make this lens, which was later used to remove colour fringes.",
+    "where": "Chester Moore Hall developed the achromatic lens"
+   }
+  },
+  "d2d9fa09-0762-559e-82b4-06dbed08d35b": {
+   "14": {
+    "why": "Proof is difficult here because students who join programmes may already be more motivated, so cause cannot be shown.",
+    "where": "establishing direct causation is difficult"
+   },
+   "15": {
+    "why": "This section says the obstacles are seldom about study ability: they concern unwritten rules, isolation, money forms and jobs.",
+    "where": "The obstacles confronting first-generation students are rarely purely academic."
+   },
+   "16": {
+    "why": "Critics here warn that picking out one group for help may mark them as lacking, increasing the sense of difference.",
+    "where": "institutions may inadvertently stigmatize them"
+   },
+   "17": {
+    "why": "Those who give help are the student mentors, who say they gain leadership, communication and empathy.",
+    "where": "The student mentors themselves report significant gains"
+   }
+  },
+  "5f478217-d7c7-5c10-807c-2278af9526de": {
+   "22": {
+    "why": "Paragraph B lists what these students may struggle with. The last item is an informal activity that is important for professional development.",
+    "where": "the informal networking that underpins so much of professional development"
+   },
+   "23": {
+    "why": "The passage says this feeling, where students doubt they belong, can be social isolation or what it calls imposter syndrome.",
+    "where": "a profound sense of social isolation or"
+   },
+   "24": {
+    "why": "Two kinds of mentor are described: trained older undergraduates, and former students now working, called alumni professionals.",
+    "where": "matching students with established alumni professionals"
+   },
+   "25": {
+    "why": "Short intensive courses before the first semester, called bridge programs, help new students settle in.",
+    "where": "Many institutions have established summer 'bridge programs'"
+   },
+   "26": {
+    "why": "Answering critics of targeted help, some universities redesign things to be clear for everyone, following principles of universal design.",
+    "where": "advocates for principles of 'universal design' in higher education"
+   }
+  },
+  "07560b65-9511-5ec2-babe-f58adbf79976": {
+   "27": {
+    "why": "The first paragraph introduces predictive policing and its promise, then notes a growing body of critique: a strategy and its debate.",
+    "where": "Predictive policing represents a profound shift in law enforcement strategy"
+   },
+   "28": {
+    "why": "This section gives supporters' case: a machine has no personal prejudice, so its decisions should be more objective than human ones.",
+    "where": "algorithms offer a path towards a more objective form of law enforcement"
+   },
+   "29": {
+    "why": "The focus is the flaw in what algorithms learn from: crime reports show where police looked, not all crime.",
+    "where": "lies in the nature of the data itself"
+   },
+   "30": {
+    "why": "Here the first bias grows: more police record more offences, which then seem to confirm the prediction.",
+    "where": "This initial problem of biased input is dangerously amplified"
+   },
+   "31": {
+    "why": "Moving from reacting to crimes to stopping them in advance changes what police are for, turning them into managers of risk.",
+    "where": "a more fundamental reconsideration of law enforcement's role in society"
+   },
+   "32": {
+    "why": "The final section doubts that better data or smarter algorithms can fix the problem, since the issue is deeper.",
+    "where": "not be one that better data or a smarter algorithm can solve"
+   }
+  },
+  "ae629a4d-56c5-5392-bd3f-4f35466fd9ab": {
+   "33": {
+    "why": "Past crime data, says the writer, records what police paid attention to and where, so it carries their earlier priorities.",
+    "where": "a record of what police have paid attention to"
+   },
+   "34": {
+    "why": "The writer says the loop only seems to confirm predictions; new arrests strengthen a biased forecast rather than improving its accuracy.",
+    "where": "The model's predictions become a self-fulfilling prophecy"
+   },
+   "35": {
+    "why": "Police are said to be under pressure to do more with less, but the cost of these systems is never compared with traditional methods.",
+    "where": "do more with less"
+   },
+   "36": {
+    "why": "Refinements are praised as laudable, yet the writer argues they miss the core issue, which technology alone may not solve.",
+    "where": "they arguably fail to address the core issue"
+   }
+  },
+  "e611a471-a291-5293-9f86-6b5440b513f2": {
+   "37": {
+    "why": "Extra patrols find extra offences, and these are fed back as proof, so the first biased forecast looks right.",
+    "where": "which in turn 'validates' and strengthens the algorithm's original prediction"
+   }
+  },
+  "f4b47d76-d159-5e9f-9945-a0b98f807daa": {
+   "38": {
+    "why": "The writer warns that people in targeted areas may be seen as possible offenders to watch, not citizens to serve.",
+    "where": "This can foster a culture of perpetual suspicion in targeted areas"
+   }
+  },
+  "341756b5-f60c-51e0-9059-1f2a1d2ca9ec": {
+   "39": {
+    "why": "Even improved tools still concentrate on street crime and draw attention away from harm such as corporate fraud.",
+    "where": "inherently diverts attention and resources from other significant forms of social harm"
+   }
+  },
+  "c7404cb2-9b3b-5ea3-a141-61f5aaac3a5a": {
+   "40": {
+    "why": "The closing sentences ask for more than a fairer tool: whether such a narrow strategy can ever produce real public safety.",
+    "where": "should not be limited to how we can build a 'fairer' predictive tool"
+   }
+  }
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "mock": "19",
+ "units": {
+  "35589c54-8193-5df5-95dd-7cc99d60573b": {
+   "1": {
+    "why": "Daniel gives his surname and spells it. The administrator repeats it, and he confirms that it ends in two Ts.",
+    "where": "Yes, it's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "He used to sing tenor at university, but says his voice has dropped since then, so tenor is out of date.",
+    "where": "so I'm definitely a bass now"
+   },
+   "3": {
+    "why": "Wednesday was the old rehearsal day, changed because it clashed with work. The choir now meets on another evening.",
+    "where": "our regular rehearsals are on Thursday evenings"
+   },
+   "4": {
+    "why": "The 14th is mentioned first, but the director is away that week, so the audition moves a week later.",
+    "where": "it's been pushed back to the 21st"
+   },
+   "5": {
+    "why": "The yearly fee is normally £45, but the season is half over, so Daniel pays a reduced amount.",
+    "where": "it'll just be £25 for you"
+   },
+   "6": {
+    "why": "Music scores are free and the fee covers the venue, but each member has to buy something to keep papers organised.",
+    "where": "members are expected to purchase their own folder"
+   },
+   "7": {
+    "why": "The town hall is the usual venue, but it is being renovated, so this year's winter concert has moved.",
+    "where": "so we've booked the museum instead"
+   },
+   "8": {
+    "why": "Daniel reads out his mobile number when asked for a way to contact him, and it is repeated back.",
+    "where": "my mobile is 07700 900 432"
+   },
+   "9": {
+    "why": "He first says the code ends in 9LP, then corrects it because he has recently moved. The letters are swapped.",
+    "where": "It's BR4 9PL."
+   },
+   "10": {
+    "why": "The administrator suggests the website, but he has not even seen it. Someone he works with sings there and told him.",
+    "where": "I was chatting with a colleague at work who sings with you"
+   }
+  },
+  "50314055-4991-5b11-b052-e7fe17feb884": {
+   "11": {
+    "why": "You might expect this desk near the café, but it is on the left side, just beyond where books are borrowed.",
+    "where": "it's actually just past the circulation desk on the left-hand side"
+   },
+   "12": {
+    "why": "Walk to the far end of the left aisle, past the IT desk, into the top left corner. They used to be on the right.",
+    "where": "they are right in the top left corner of the building"
+   },
+   "13": {
+    "why": "Go to the middle of the floor where the big staircase is, walk past it, and look just behind the stairs.",
+    "where": "the Printing Station is directly behind them"
+   },
+   "14": {
+    "why": "This silent space is as far from the main doors as possible, in the upper right part of the ground floor.",
+    "where": "This is located in the top right corner of the ground floor"
+   },
+   "15": {
+    "why": "No longer upstairs, it is now by the entrance, across from the circulation desk and just before the café.",
+    "where": "it's directly opposite the circulation desk, just before you reach the café"
+   }
+  },
+  "816ef7a5-d0cd-58ec-81d4-a34f5fa1f837": {
+   "16": {
+    "why": "The admission letter is no longer needed, but without this item the self-service machines will not let you borrow.",
+    "where": "you must have your ID card with you"
+   },
+   "17": {
+    "why": "Computers on campus sign you in automatically, but from home you have to type something you set up on the intranet.",
+    "where": "if you are working from home, you will need to enter a password"
+   },
+   "18": {
+    "why": "You might think the IT Help Desk lends them, but the librarian says they are kept somewhere else.",
+    "where": "they are actually kept at the main desk"
+   },
+   "19": {
+    "why": "Subject librarians can help with any assignment, but the speaker says they are most useful when you begin something large.",
+    "where": "it's really best when you are starting a major project"
+   },
+   "20": {
+    "why": "Black and white printing costs 5 pence for each of these. The 15 pence figure is the price for colour.",
+    "where": "it's just 5 pence per page for black and white"
+   }
+  },
+  "c473cbb8-aba9-55ae-b980-d7ff954b71fa": {
+   "21": {
+    "why": "Before talking about economic value, they had first thought of following the history of gift-giving across continents.",
+    "where": "originally we thought about tracing the historical origins"
+   }
+  },
+  "182f2011-7f36-5cdb-9518-5f5cf1c9d610": {
+   "22": {
+    "why": "Scope is a problem, but Dr. Aris says the bigger one is that there is very little trustworthy evidence before the 1800s.",
+    "where": "the severe lack of reliable data before the nineteenth century"
+   }
+  },
+  "f8e4d267-3c47-5475-99df-6379b5f242eb": {
+   "23": {
+    "why": "Online surveys might be shallow and observing festivals takes too long for three weeks, so they settle on a compromise.",
+    "where": "What if we compromise and conduct face-to-face interviews?"
+   }
+  },
+  "51a70273-3b25-5e75-a643-2162aa9baf10": {
+   "24": {
+    "why": "Confusing terminology was Maya's complaint. Liam's own frustration is that the main studies look mostly at one part of the world.",
+    "where": "almost all the major studies focus heavily on Western cultures"
+   }
+  },
+  "12e3ff3c-03a3-5458-9592-82dc4357dc82": {
+   "25": {
+    "why": "A handout would only distract people, the lecturer says. One example examined in depth is better than many examples.",
+    "where": "focus on a single case study and unpack it thoroughly"
+   }
+  },
+  "e1ff5fc2-8622-5459-a7ad-bda6c435c489": {
+   "26": {
+    "why": "The writing on the Kula exchange is so rich that they want this region at the centre of the project.",
+    "where": "We definitely want to use this as our main case study."
+   },
+   "27": {
+    "why": "Leaving out the Potlatch is considered, but they agree to add a short section setting it beside the Polynesian example.",
+    "where": "we should briefly compare it with our Polynesian example"
+   },
+   "28": {
+    "why": "The New Year customs are interesting, but the word count is already tight, so this region is left out.",
+    "where": "I think we'll have to omit it entirely."
+   },
+   "29": {
+    "why": "The conclusion is suggested first, but Dr. Aris says these papers would work better at the start to set the scene.",
+    "where": "include it in the introduction to set the scene"
+   },
+   "30": {
+    "why": "They may not have enough Polynesian material, so Scandinavian notes are saved in case more is needed later.",
+    "where": "let's keep Scandinavia as a backup option"
+   }
+  },
+  "eab89ac3-a407-57a9-96fb-72de891269bf": {
+   "31": {
+    "why": "Coal and gas can be burned whenever needed, but sun and wind come and go, which is the basic difficulty.",
+    "where": "renewables like solar and wind are characterized by their inconsistent supply"
+   },
+   "32": {
+    "why": "For decades, the liquid pumped uphill when power was spare served as the main way of saving energy.",
+    "where": "we heavily depended on water to act as our primary energy reserve"
+   },
+   "33": {
+    "why": "Cost is not the main limit; the system needs steep mountains with room for two reservoirs at different heights.",
+    "where": "they require highly particular landscapes to function properly"
+   },
+   "34": {
+    "why": "Camcorders were the early use. Today these batteries are standard for electric cars and for this kind of phone.",
+    "where": "it's the default option for smartphones"
+   },
+   "35": {
+    "why": "Some analysts stress the cost of mining, but the lecturer says damage to soil and water is the bigger concern.",
+    "where": "the severe environmental harm is the most pressing concern"
+   },
+   "36": {
+    "why": "Time passing is not the real cause. A little capacity is lost each time the battery is charged and used.",
+    "where": "their capacity drops slightly every time they complete a charge cycle"
+   },
+   "37": {
+    "why": "Instead of packing materials into a sealed case, this design holds the charge in something that can be pumped from tanks.",
+    "where": "these utilize liquids to hold the electrical charge"
+   },
+   "38": {
+    "why": "Flow batteries are not small, but their great strength is that they are almost impossible to set on fire.",
+    "where": "their true strength lies in their exceptional safety"
+   },
+   "39": {
+    "why": "The burnable liquid inside is swapped for a solid made of this material, which also stops needle-like growths.",
+    "where": "this flammable liquid is swapped out for a ceramic alternative"
+   },
+   "40": {
+    "why": "Weak power output was an early problem that is largely solved. What holds them back now is how expensive production is.",
+    "where": "the current barrier preventing mass adoption is simply the manufacturing costs"
+   }
+  },
+  "a610bac5-06cf-5eda-bdb0-1a7f81a25e0d": {
+   "1": {
+    "why": "Synthetic dyes replaced natural ones mostly in factories, and there is now a revival, so their use never fully stopped.",
+    "where": "there has been a significant modern revival of interest in natural dyeing"
+   },
+   "2": {
+    "why": "The dye should be kept below boiling, about 80-90°C, because boiling can make the colours dull and muddy.",
+    "where": "Boiling can cause colours to become dull or 'muddy'"
+   },
+   "3": {
+    "why": "The passage calls it a binding agent that links the dye to the fibre, so colours do not fade quickly.",
+    "where": "A mordant is a metallic salt that acts as a binding agent"
+   },
+   "4": {
+    "why": "It is the other way round: silk bonds very easily with dye, while cotton resists it and needs extra preparation.",
+    "where": "cellulose fibres, which originate from plants such as cotton and linen, are more resistant"
+   },
+   "5": {
+    "why": "Large amounts of material, scale and consistency are mentioned as problems, but the price of plants is never given as the main reason.",
+    "where": "It can take a large quantity of plant material"
+   }
+  },
+  "8539aca0-ab59-5728-a4d2-449d048d29a1": {
+   "6": {
+    "why": "Chopping or shredding the plant gives the water more outside area to reach, so more colour can come out.",
+    "where": "to increase the surface area exposed to the water"
+   },
+   "7": {
+    "why": "The passage warns that boiling spoils the brightness, and gives two words for the result: dull and muddy. Either is correct.",
+    "where": "Boiling can cause colours to become dull or 'muddy'"
+   },
+   "8": {
+    "why": "A mordant is defined by what it is made of, just before the passage explains the chemical bridge it forms.",
+    "where": "A mordant is a metallic salt"
+   },
+   "9": {
+    "why": "Fibres from wool and silk have a structure that joins easily with dye, so they take up colour deeply.",
+    "where": "Protein fibres, which come from animal sources like wool and silk"
+   }
+  },
+  "b0af746c-57b0-5889-8f0b-0415d05af5f5": {
+   "10": {
+    "why": "Simmering is best a little below boiling point, within this range, so that the colours stay bright.",
+    "where": "a temperature of around 80-90°C is ideal"
+   },
+   "11": {
+    "why": "This mordant both fixes the dye and changes it, often making the original shade darker.",
+    "where": "iron not only fixes the dye but also modifies it, often darkening"
+   },
+   "12": {
+    "why": "Plant fibres such as cotton and linen resist natural dyes and often need treatment first.",
+    "where": "cellulose fibres, which originate from plants such as cotton and linen"
+   },
+   "13": {
+    "why": "Synthetic dyes are said to come mostly from this source, unlike natural ones, which come from plants, insects and minerals.",
+    "where": "Synthetic dyes, while typically derived from petroleum"
+   }
+  },
+  "7f1057f7-608c-5690-9c2e-63462ebf32c3": {
+   "14": {
+    "why": "The second paragraph says records from the old school may arrive late or incomplete, especially between areas or countries.",
+    "where": "This process can be fraught with delays or result in incomplete documentation"
+   },
+   "15": {
+    "why": "The third paragraph says targeted academic help needs much specialist time and material, which some schools cannot pay for.",
+    "where": "it requires significant resource allocation"
+   },
+   "16": {
+    "why": "The fourth paragraph praises the buddy system but warns that a poorly chosen partner can make things worse.",
+    "where": "an indifferent or unsuitable partner can inadvertently make the situation worse"
+   },
+   "17": {
+    "why": "The fifth paragraph sets instant digital records against what staff and parents can explain in conversation.",
+    "where": "such systems cannot replace the nuanced understanding gained from a direct conversation"
+   }
+  },
+  "2ab65558-134c-56ea-98d7-88fa590e37a9": {
+   "18": {
+    "why": "The passage names delays and incomplete records when asking the old school for files; placing the student becomes hard as a result.",
+    "where": "This process can be fraught with delays or result in incomplete documentation"
+   }
+  },
+  "c8036dba-ca81-56d7-8e36-78592b4caafe": {
+   "19": {
+    "why": "The extra support works well, especially in maths and languages, but needs staff and materials that not every school can afford.",
+    "where": "that not all schools can afford"
+   }
+  },
+  "7f07f365-3b92-58df-b6e2-544ad400af0c": {
+   "20": {
+    "why": "Records move instantly, but the writer says talking to staff and parents gives understanding that data on a screen cannot.",
+    "where": "cannot replace the nuanced understanding gained from a direct conversation"
+   }
+  },
+  "481cebbe-4801-576b-880e-387f5e232db6": {
+   "21": {
+    "why": "Following a student for several years would be better, but it is complicated to organise, so schools use feedback instead.",
+    "where": "which is logistically complex and rarely undertaken"
+   }
+  },
+  "99783b93-bcbe-58bd-9a8a-0244bbed5eab": {
+   "22": {
+    "why": "To help newcomers make friends, many schools pair each one with a current pupil who acts as a guide.",
+    "where": "The most common of these is the 'buddy system'"
+   },
+   "23": {
+    "why": "Technology moves records quickly, but talking directly with staff and parents gives a fuller picture of the individual student.",
+    "where": "a human element that is irreplaceable"
+   },
+   "24": {
+    "why": "Schools can count how often the new pupil attends or look at early results, though both are rough measures.",
+    "where": "attendance rates or initial academic performance"
+   },
+   "25": {
+    "why": "Watching a student's progress over several years is the fuller method, though it is hard to arrange and rarely done.",
+    "where": "A more holistic assessment would require longitudinal tracking"
+   },
+   "26": {
+    "why": "Because proper tracking is so difficult, many schools rely on comments and observations, which the passage sums up this way.",
+    "where": "this informal feedback lacks the rigour of a formal evaluation"
+   }
+  },
+  "253a4d2c-0705-5b35-ac40-145419993ba7": {
+   "27": {
+    "why": "Paragraph B describes the long-standing view, from 19th-century city parks, that parks are mainly for people's leisure and health.",
+    "where": "Proponents point to the origins of many public parks in the 19th century"
+   },
+   "28": {
+    "why": "Paragraph C explains that a well-used park has supporters, which protects its budget and keeps it from being lost.",
+    "where": "This active support often translates directly into protected budgets"
+   },
+   "29": {
+    "why": "Paragraph D presents parks as linked habitats in the city that help wildlife move and clean the air and water.",
+    "where": "'stepping stones' that facilitate wildlife movement across a wider area"
+   },
+   "30": {
+    "why": "Paragraph E warns that strict conservation can push local people away and leave the park without support.",
+    "where": "a danger of alienating the very public the park is meant to serve"
+   },
+   "31": {
+    "why": "Paragraph F introduces an approach where recreation and wildlife share the same space and can even help each other.",
+    "where": "human activities and ecological functions can coexist"
+   },
+   "32": {
+    "why": "Paragraph G lists what makes the new design hard: more expert knowledge, higher first costs and public taste.",
+    "where": "This integrated approach is not without its difficulties."
+   }
+  },
+  "0ad7757f-be7e-50cf-9153-8e40941b24e5": {
+   "33": {
+    "why": "The writer agrees that well-loved parks have people who defend their funding, while empty ones have nobody to protect them.",
+    "where": "A park without people is, in political and economic terms, a park without defenders."
+   },
+   "34": {
+    "why": "The writer says choosing between people and nature is a false choice, and that the two can be combined.",
+    "where": "It forces a false dichotomy"
+   },
+   "35": {
+    "why": "Budgets and neighbourhoods are both mentioned, but richer and poorer areas are never compared for conservation money.",
+    "where": "This active support often translates directly into protected budgets"
+   },
+   "36": {
+    "why": "The greatest difficulty named is how people see things: many expect neat parks and may think wilder ones are neglected.",
+    "where": "Perhaps the greatest challenge, however, is a perceptual one."
+   }
+  },
+  "372dbd42-6ab7-5188-997a-877ff57c7e34": {
+   "37": {
+    "why": "The first paragraph says treating parks as either for people or for nature blocks progress. The dispute is described as worsening, not new.",
+    "where": "proving to be a significant impediment to progress"
+   }
+  },
+  "443aaa1e-7028-5343-95d1-f7be952255f3": {
+   "38": {
+    "why": "Public use brings political and financial protection, so a park needs it to survive. Sale for development is only one risk.",
+    "where": "Public support is the lifeblood of any municipal service"
+   }
+  },
+  "a165a4d8-3ebd-57fc-8d47-f6d8f05702b6": {
+   "39": {
+    "why": "Fences and strict rules can make residents feel unwelcome, so they lose their connection with the park and stop supporting it.",
+    "where": "If local communities feel disconnected from or unwelcome in their neighbourhood green space"
+   }
+  },
+  "0ac13db8-d9d2-5364-924a-fba8dd6738b1": {
+   "40": {
+    "why": "Cost and staff knowledge are mentioned, but the biggest challenge is that people associate a good park with tidiness.",
+    "where": "can be perceived by some as merely ‘messy’ or ‘unmanaged’"
+   }
+  }
+ }
+}

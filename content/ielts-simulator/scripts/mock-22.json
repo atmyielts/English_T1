@@ -1,0 +1,301 @@
+{
+ "mock": "22",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Hello, Westville Photography Club, Sarah speaking. How can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi, I'm calling to find out about joining the club. I saw your flyer."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Great! I can take some details and get you registered. Could I have your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Hello, Westville Photography Club, Sarah speaking. How can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi, I'm calling to find out about joining the club. I saw your flyer."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Great! I can take some details and get you registered. Could I have your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Thanks, Mark. And what's your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's F A W C E T T."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "F A W C E T T. Got it. And a contact number for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, it's 07789 445 612. Actually, sorry, that's my work mobile. Let me give you my personal one. It's 07789 445 622."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Okay, 07789 445 622. We offer an Associate membership for hobbyists."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds perfect for me. Put me down for the Associate one."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Perfect. Associate members usually meet on Wednesdays, though we have a special editing group on Thursdays."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I work late on Thursdays, so the Wednesday sessions will be much better for me."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Now, regarding the annual fee, it's normally sixty-five pounds for the year."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, the flyer said it was fifty-five."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Ah, yes, that's the discounted rate if you join before the end of the month. So it's fifty-five pounds."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Excellent. I noticed you run beginner workshops. What's the next one about? I really struggle with lighting."
+   },
+   {
+    "speaker": "Secretary",
+    "text": "We did lighting last month, actually. The upcoming one is focused on composition, which is really popular."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that sounds really useful. Do you also hold competitions?"
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Yes, every quarter. We were going to do portraits, but the committee decided on movement instead."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Movement. I'll have to think about how to capture that! What about equipment? Do I need to buy anything special?"
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Not at all. A basic camera is fine. We just recommend bringing a tripod if you have one."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, I can borrow one from a friend. And where do you actually hold the meetings?"
+   },
+   {
+    "speaker": "Secretary",
+    "text": "We rent a room at the library, right in the town centre."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's very convenient for me. So when is the first session I can attend?"
+   },
+   {
+    "speaker": "Secretary",
+    "text": "Let me check. It was supposed to be the 14th of May, but we pushed it back a week. So it'll be the 21st of May."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The 21st of May. Brilliant, I'll see you then."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Branch Manager",
+    "text": "Right, hello everyone, and welcome to the team. I’m Sarah, the branch manager, and today I’m going to walk you through some of our core procedures here at the post office. Let’s start with parcel handling. You’ll be dealing with a lot of oversized parcels. Now, in the past, staff would just leave them on the counter until the end of the day, but that takes up too much space. So, your primary rule now is to place them straight into the blue bins behind your desk. Don't take them directly to the back room yourself, as that leaves your till unattended. Next, let's talk about customer queues. During peak hours, the line can get quite long. We don't have the staff to open an additional counter, unfortunately. And while you might be tempted to call a manager for assistance, please only do that if a customer is being aggressive or difficult. Instead, your best approach is to actively direct customers to the self-service kiosks if they are just buying stamps or sending standard letters. Moving on to international postage. This is a strict process. Before you even weigh the package—which is obviously important—you must ensure the customs declaration form is attached and filled out correctly. That is always your first check. Customers are supposed to check the prohibited items list before they arrive, so you don't need to read that out to them. Regarding our payment systems, we've had a recent software update. We absolutely still accept cash, despite what some signs might imply, and you must still ask customers if they want a receipt before printing one. The main change you need to be aware of is that the contactless limit has increased, which should speed up transactions nicely. Finally, for this section, security procedures. At the end of your shift, supervisors will come around to empty the cash drawers, and I will personally lock the main entrance. Your mandatory responsibility is to ensure you log out of the computer terminal. If you leave it logged in, anyone can access the system, and it's a major security breach."
+   },
+   {
+    "speaker": "Branch Manager",
+    "text": "Now, let's look at some specific services and the procedures you need to follow for each. I've put together a summary table for you to refer to. First, for Next-Day Delivery. Customers rely on this, so timing is critical. Be aware that while the post office closes at 5.00 pm, the cut-off time for the next-day guarantee is actually 4.30. If they arrive after that, it'll take two days. When processing these, we used to use a bright yellow sticker, but the new system requires you to attach a barcode to the top right corner of the box. Then we have fragile items. We get a lot of breakables. You can offer them extra insurance, which is optional, but you must insist on adequate packaging before you accept the parcel. If it rattles or feels loose, don't take it. Once accepted, make sure you stamp it clearly with red ink. We also handle Passport Check services here. Most of the application is done online now, so they don't need to bring the paper form. However, they must bring physical photographs for you to verify against the guidelines. Once you've checked those, you'll need to verify their signature on the digital pad. Lastly, currency exchange. We keep euros and dollars in stock. There is a maximum limit on how much a customer can buy in one transaction. Whenever someone is buying currency, regardless of the amount, you must ask for ID. A bank card or signature isn't sufficient for this; we need to see official identification like a driving licence or passport. Right, that covers the basics. Are there any questions before we move on to the practical demonstration?"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "So, Chloe and Liam, let's look at your research proposal on local radio audiences. What made you choose this specific medium?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, originally we thought it would just be easy to find participants, since almost everyone listens in the car on their commute."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, we figured access would be straightforward. But actually, while we were reading up on it, we found a report showing that local radio has surprisingly high listener retention compared to streaming services."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. People stay loyal to local stations for years. That's what really hooked us and gave the project a solid focus."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That is a fascinating angle. Did you find much existing research to support it during your literature review?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That's where we hit a bit of a wall, actually. We found plenty of studies on broadcasting generally."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, but almost everything we read focused on national networks. There's a real gap in the literature regarding community-level stations and their specific audiences."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I agree, that's a very valid justification for your study. Now, how are you planning to recruit your interviewees?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We were initially going to run targeted ads on social media. It seemed like the quickest method."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But then we realized older demographics, who make up a large portion of local radio listeners, might be underrepresented that way."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "So instead, we're going to put up flyers on community center noticeboards. We checked with a few local managers, and they're happy to let us do that."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good thinking. Reaching your target demographic is crucial. And your proposal mentions interviewing fifty people. Are you sure that's manageable for the two of you?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We thought fifty would give us a really solid data set to draw conclusions from."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It would certainly give you breadth. But for qualitative interviews, transcribing and coding fifty hours of audio is a massive workload. You'd be better off reducing it to thirty so you can do a deeper analysis of the transcripts."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, I see. Yes, thirty makes more sense if we want to look closely at their emotional connection to the stations. We'll change that."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. And what about recording the interviews? Have you booked the university studio gear yet?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We looked into it, but the portable recorders are all booked out by the journalism students for the next month."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We considered buying dictaphones, but we've decided to just use a specialized smartphone app. We tested it yesterday and the audio quality is actually broadcast standard."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Perfect. As long as the audio is clear, the equipment doesn't matter too much. Let's move on to your actual interview schedule."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Okay, looking at your draft interview questions... Question one asks, 'Do you listen to local radio regularly?'"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Is that too simple? We were debating whether we should ask how many hours a week they listen instead."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "The main issue here isn't simplicity. It's that the word 'regularly' means completely different things to different people. For one person it's daily, for another it's once a month. You need to clarify the wording so everyone interprets it the same way."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right, that makes sense. We'll ask for specific days or hours per week. What about question two, about their favorite presenters? We currently ask, 'Do you like the morning presenters?'"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Well, think about how a participant will answer that. If you ask it like that, they'll just say yes or no, and the conversation stops."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Ah, I see. So we need to make it open-ended to get a proper discussion going? Like, 'What do you think of the morning presenters?'"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Exactly. That invites them to share their actual opinions. Now, question three is about commercials. 'How do local commercials affect your listening, and do you buy the products?'"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I think that's a bit long, isn't it? Maybe we should just delete the second part about buying products."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Don't delete it, it's very useful data for understanding audience behavior. But you're asking two different things at once. You should break it into two questions to avoid confusing the participant."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, we'll split that up into question three A and three B. Then question four asks if they prefer podcasts over live radio."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I'm not entirely sure how this serves your main research aim. Your focus is on community connection through local radio, isn't it?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "True. We just thought it was an interesting comparison, given how popular podcasts are right now."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It is interesting, but it's off-topic for this specific project. I'd strongly advise you to delete it entirely to save time for more relevant topics."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Fair enough, we'll take it out. Finally, question five asks for their age, occupation, and neighborhood."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It's standard practice to collect demographic details, of course. But putting this right at the start can make people feel like they're being interrogated."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, I hadn't thought of that. So we shouldn't ask for personal details at all?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "You definitely should, but just move it to the end of the interview, once you've built some rapport and they feel more comfortable with you."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That makes a lot of sense. Thanks, Dr. Aris, this has been really helpful for refining our approach."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to continue our exploration of mass media by examining the invention of radio broadcasting, and specifically, its transformative role in shaping public information. Let's start by looking at the early development of radio. In the late 19th century, pioneers like Heinrich Hertz and Nikola Tesla were experimenting with electromagnetic waves. However, they weren't initially thinking about broadcasting music or the spoken word. Many people assume they wanted to transmit the human voice, but actually, their primary goal was sending a warning signal across long distances without the need for physical cables. This was seen as a crucial safety mechanism. It was Guglielmo Marconi who is most often credited with making this wireless technology practical. You might think that the military was his biggest early customer, given the strategic value of communication. But in fact, it was the shipping industry that first embraced his invention on a large scale. They installed his wireless telegraphy systems to communicate between vessels at sea and the shore, which proved absolutely vital for maritime safety. Despite these early successes, transmissions were far from reliable. While physical obstacles like mountains or tall buildings didn't necessarily block the radio waves as some had initially feared, the signals were constantly disrupted by static electricity in the atmosphere. This interference made messages incredibly difficult to decode, especially during storms. Moving on to the second phase: the shift to public broadcasting. The transition from point-to-point communication to mass broadcasting really accelerated after the First World War. Returning soldiers, who had learned radio operation during their service, became enthusiastic hobbyists. They began constructing their own amateur transmitters in their garages and sheds. They didn't buy expensive commercial parts; instead, they built these setups largely by repurposing leftover military equipment that was being sold off cheaply by the government. Soon, large companies realized there was a massive commercial opportunity here. It's interesting to note that the very first scheduled broadcasts weren't created to sell advertising space, which is the primary revenue model we see today. Instead, electrical manufacturers funded these early music and talk programs simply to drive up the sale of receivers to the general public. They knew people wouldn't buy the hardware unless there was something entertaining to listen to. As more and more people started transmitting, the airwaves quickly became chaotic. To solve the problem of stations broadcasting over one another and causing severe signal interference, government authorities had to step in. They decided that the airwaves were a public resource, and therefore, anyone wishing to operate a transmitter had to obtain a license. This regulatory step was crucial in organizing the radio spectrum. Finally, let's examine the profound impact radio had on public information and society. For the first time in history, millions of people could hear the exact same event simultaneously. During times of national crisis, such as economic depressions or international conflicts, this shared auditory experience fostered a profound sense of unity among citizens. It connected people across vast distances in a way that print media had never quite achieved. When it came to news dissemination, radio's immediacy was revolutionary. However, early radio news bulletins were heavily restricted. For instance, broadcasters were often only allowed to read news summaries after dark. This wasn't due to any technical limitations of daytime broadcasting, but rather a deliberate policy designed to protect the newspaper industry from losing its daytime readership and advertising revenue. Radio also took on a significant educational role. While urban listeners enjoyed a wealth of entertainment programs, authorities recognized the medium's unique potential to reach geographically isolated areas. Consequently, they designed specialized instructional broadcasts specifically to assist farmers. These programs provided vital information on modern agricultural techniques, market prices, and accurate weather forecasts, which significantly improved rural livelihoods. Lastly, the political landscape was forever altered by the advent of radio. Before this technology, politicians relied heavily on reporters to summarize and relay their speeches to the public. Radio allowed leaders to project their voices, complete with emotional nuance, directly into people's living rooms. By doing this, they could completely bypass journalists, ensuring their message was heard exactly as they intended, without any editorial filtering or critical commentary. This direct line to the public changed political campaigning forever. Next week, we'll look at how television built upon these foundations..."
+   }
+  ]
+ }
+}

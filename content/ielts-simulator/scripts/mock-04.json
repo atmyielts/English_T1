@@ -1,0 +1,309 @@
+{
+ "mock": "04",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The accommodation officer is asking the student's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Good morning, City Student Accommodation, how can I help?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Hi there. I'm calling to register for a room for the upcoming academic year."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Great, I can help you with that. Can I start by taking your first name?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Oliver. Oliver has been written in the answer space."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Good morning, City Student Accommodation, how can I help?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Hi there. I'm calling to register for a room for the upcoming academic year."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Great, I can help you with that. Can I start by taking your first name?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Yes, it's Oliver."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Thanks, Oliver. And your surname?"
+   },
+   {
+    "speaker": "Student",
+    "text": "It's Hawley. That's H-A-W-L-E-Y."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Got it. Can I get a contact number for you?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Sure, my mobile is 07955 234 816. Oh, wait, sorry, I just changed it. It's 07955 234 818."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "818 at the end, okay. When are you looking to move in?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Well, term starts on the 28th of September, and I initially thought about coming down on the 1st."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "The 1st of September is quite popular."
+   },
+   {
+    "speaker": "Student",
+    "text": "Actually, my current lease runs until the 14th of September, so I'll need it from then."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "14th of September, no problem. And what will you be studying? We try to group students from similar faculties if they're in shared houses."
+   },
+   {
+    "speaker": "Student",
+    "text": "I was originally accepted for Architecture, but I actually switched my enrollment to Engineering before the summer. So put that down."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Excellent, I'll update that on your file."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Okay, let's talk about the room itself. What's your maximum budget for rent per month?"
+   },
+   {
+    "speaker": "Student",
+    "text": "I've been looking at places around 500 pounds, but realistically, to have enough left for food, I need to cap it at 450 pounds."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "450. We have a few properties in that range. Does that need to include bills?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Ideally yes. I know electricity is usually extra, but if the rent could at least cover the water, that would make budgeting much easier."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "I'll note that down. Do you have a preferred area? Most students like the city centre, or out near the campus."
+   },
+   {
+    "speaker": "Student",
+    "text": "The centre is too noisy. I'd really like to be in the Northminster area."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Could you spell that for me?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Sure, that's N-O-R-T-H-M-I-N-S-T-E-R. It's much quieter there."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "Yes, it's a lovely suburb. Now, all our rooms come with a bed and wardrobe, but is there any specific furniture you require?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Since I'll be doing a lot of CAD work on my computer, a proper desk is essential. I can buy my own office chair, though."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "A desk. No problem. And how long do you want the contract for? The standard is 12 months."
+   },
+   {
+    "speaker": "Student",
+    "text": "I'm going back home for the summer holidays, so a 9-month contract would be much better for me, if possible."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "We do have a few landlords who accept 9-month leases. I can show you a couple of places this Thursday. Would 4.30 suit you?"
+   },
+   {
+    "speaker": "Student",
+    "text": "Let me check my timetable. Um, I have a lecture finishing at 4.00, so 4.15 would actually be better, just to give me time to walk over."
+   },
+   {
+    "speaker": "Accommodation Officer",
+    "text": "4.15 it is. See you then, Oliver."
+   },
+   {
+    "speaker": "Student",
+    "text": "Thanks for your help. Bye."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Centre Manager",
+    "text": "Hello everyone, and welcome to the Greenwood Community Recycling Centre. I’m Sarah, the centre manager, and I’m thrilled to see so many of you here for our orientation tour. Before we walk around, I’d like to explain how the site is organised. If you look at the map on your welcome flyer, you’ll see we are currently standing at the main entrance at the bottom of the plan. Now, as you enter through the main gates, the first thing you'll see on your left is a large open space. This is the Glass Sorting Area. We ask that all glass is washed before being placed in the bins here. Moving on, if you follow the path straight ahead, you'll reach the Main Building. Just behind the Main Building, there's a circular area. You might think this is for garden waste, but actually, it's our Electronics Drop-off point. We used to keep the electronics inside the main hall, but it got too crowded, so we moved it outside to this circular space. Now, for garden waste, you'll need the Compost Bins. If you look at the top right corner of the map, you'll see a fenced-off section. That's where all the community composting happens. Please don't confuse it with the small shed on the right of the entrance—that's just for staff storage. Next, we have our Repair Workshop. This is located in the building that is directly attached to the right side of the Main Building. It’s very convenient because it shares the main power supply. Finally, many of you have asked about the Swap Shop, where you can trade second-hand items. If you look over to the left side of the map, past the Glass Sorting Area, there is a building situated right next to the car park. That’s the Swap Shop. It’s open every weekend, and it’s incredibly popular."
+   },
+   {
+    "speaker": "Centre Manager",
+    "text": "Right, now that you know your way around, let me give you some information about the workshops and services we offer here at the centre. We run several sessions throughout the week to help residents reduce waste. First up is our Bicycle Repair workshop, which takes place every Tuesday evening - well, late afternoon, from 4 PM. We have expert mechanics on hand to help you fix your bike. We provide all the tools you'll need, but you do need to bring your own parts, like brake pads or inner tubes, as we don't stock these. Then we have the Furniture Restoration class. This has been incredibly popular. We originally scheduled this for Wednesdays, but the instructor had a clash, so it now runs every Thursday instead. If you're planning to attend this one, please remember to wear old clothes, as you will definitely get covered in paint and varnish. We provide aprons, but it's best not to risk your good items. At the weekend, we host a Composting Masterclass on Saturday mornings. This is a great introduction to making your own fertilizer at home. As a bonus, everyone who attends this session will receive a free bucket to take home for collecting their kitchen scraps. We used to give away bags of compost, but we found the containers are much more useful for beginners. Lastly, I want to mention our Special Collection service for oversized items like old refrigerators or mattresses. We run this service on the first of every month. The council trucks will come directly to your house to pick up the items. However, please note that you cannot just leave items on the pavement; you must book in advance through our website. If you don't register beforehand, the drivers won't stop at your address. So, those are the main activities..."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "Come in, Chloe and Liam. Have a seat. So, you're here to discuss your upcoming seminar presentation on nineteenth-century migration, right?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, thanks Dr. Harrison. We've done a lot of reading, but we're struggling to narrow down the topic."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Originally, we thought about looking at the economic drivers of migration, like crop failures and poverty."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we realised there's just too much data to cover in twenty minutes. So instead, we've decided to focus on the social impacts on destination cities."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a much more manageable scope. Have you started looking at primary sources yet?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We have. We started with the ship passenger lists. I assumed they'd be incomplete, with lots of missing pages."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, they were mostly intact. The real problem was that the handwriting was incredibly difficult to read. It took us hours just to decipher a few names."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Yes, nineteenth-century cursive can be quite a challenge. Now, regarding your destination cities, are you looking at several places?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, um, we were thinking of comparing arrivals in the US, Canada, and Australia to get a broad view."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I'd strongly advise against that. It's simply too broad for this assignment. You'd be better off focusing on a single port city, perhaps New York or Liverpool, to give your analysis more depth."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, that makes sense. Let's narrow it down to New York then. We also looked at some personal letters sent back home."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "They were fascinating. I was expecting them to be full of homesickness and regret."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Me too. But what really surprised me was the focus on practical matters. They were mostly giving advice on how to buy land or find work."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Exactly. They functioned almost like survival manuals. So, how are you planning to structure the first part of the seminar?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We debated this. I initially suggested organising the introduction chronologically, starting from the 1840s."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But since we're focusing on social impacts, I argued that structuring it thematically would make our points clearer."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, I agree now. We'll go with a thematic approach to highlight things like housing and employment."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. Let's move on to how you'll use specific historical sources in your presentation. What about census records?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, census records are obviously great for looking at family structures and household sizes."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "True, but given our focus on social impact, I think their main value is showing occupational shifts. We can track how immigrants moved from unskilled to skilled labor over a decade."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good point. We'll use them to highlight the changes in employment."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Mm, a very solid analytical point. And what about local newspaper articles from the period?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "They're incredibly revealing. While some editorials were sympathetic, the majority clearly demonstrate the public attitudes of the time, particularly the hostility towards new arrivals."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, the language used is very striking. We also looked at emigration guides published in Europe."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Those are always interesting. They often painted a rather rosy picture, didn't they?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Definitely. They're filled with exaggerated promises about the availability of land and high wages, clearly designed to encourage people to make the journey."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "It's quite a contrast to the reality they faced. Then there are the shipping company posters."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I noticed they were printed in multiple languages and placed in specific rural areas."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, which perfectly demonstrates their use of targeted marketing to attract specific demographic groups."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Spot on. Finally, have you considered any government policy documents?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I briefly looked at some. I originally thought they would mostly be about immigration quotas."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But quotas didn't really come in until later. For our period, these documents mainly explain the new health regulations that were being enforced at the ports to prevent disease."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Perfect. It sounds like you have a very strong foundation for your seminar. Just make sure you keep an eye on the time limit when you practice."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We will. Thanks for your help, Dr. Harrison."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to turn our attention to one of the most dynamic and destructive forces on our planet: volcanoes. Specifically, we’ll examine the geological processes that create them, and then look at how our methods for monitoring volcanic activity have evolved over time. Let's begin with formation. You'll recall from our previous lectures on plate tectonics that the Earth's crust isn't a single solid shell, but rather a jigsaw puzzle of massive plates. The majority of volcanoes are formed at the boundaries of these plates. First, we have divergent boundaries, which mostly occur underwater. Here, tectonic plates are moving away from each other. As they pull apart, they create a fracture, or a gap, in the Earth's crust. Magma from the mantle below rushes up to fill this space, eventually cooling to form new crust. Conversely, we have convergent boundaries, where plates are on a collision course. When a dense oceanic plate collides with a lighter continental plate, it's forced downwards into the mantle—a process known as subduction. You might assume the heat of the mantle simply melts the descending rock, but actually, it’s the immense weight and friction that generate incredible pressure, causing the rock to melt and form magma. This magma then forces its way upward to create a volcano. But what about volcanoes that aren't near plate boundaries? Think of Hawaii. These are formed by 'hotspots'. A hotspot is an area where an unusually hot plume of magma rises from deep within the mantle. The hotspot itself remains stationary, but as the tectonic plate slowly drifts over this heat source over millions of years, it leaves behind a chain of volcanic islands, rather than just a single isolated mountain. Moving on, let's discuss how we keep an eye on these volatile giants. Historically, predicting an eruption was largely a matter of guesswork. Before the advent of modern technology, initial warnings often relied on observing changes in animal behaviour. Locals would notice birds fleeing or livestock acting erratically, though this was hardly a reliable scientific method. Eventually, early scientists began using basic instruments. For instance, the first rudimentary seismographs were deployed in the late nineteenth century. They weren't used to measure atmospheric changes, but rather to capture vibrations in the ground, indicating that magma was moving below the surface. Thankfully, modern volcanology has advanced significantly. Today, we rely on a multi-disciplinary approach to monitor volcanoes, focusing primarily on ground deformation, gas emissions, and thermal imaging. Let's look at ground deformation first. As magma accumulates in a reservoir beneath a volcano, it physically pushes the ground upward. We use GPS networks to detect this surface swelling with millimeter precision. Alongside GPS, we install tiltmeters. While GPS gives us the overall elevation change, tiltmeters—which function a bit like highly sensitive spirit levels—tell us if the angle of the mountainside is altering. If the slope is becoming steeper, it's a strong indicator that pressure is building inside. Another crucial monitoring technique involves analyzing gas emissions. Magma contains dissolved gases, and as it rises toward the surface, the pressure drops, allowing these gases to escape—much like opening a bottle of carbonated water. While volcanoes emit a lot of water vapour and carbon dioxide, scientists specifically look for spikes in sulphur dioxide. A sudden increase in this particular gas is a classic warning sign of an impending eruption. In the past, volcanologists had to hike up to the crater to collect gas samples, which was incredibly dangerous. Now, we send drones directly into the ash and gas cloud—what we call the plume—to gather data without risking human lives. Finally, we have thermal imaging, which has been revolutionized by satellite technology. Orbiting instruments can scan the Earth's surface and detect anomalous heat radiating from a volcano long before any visible signs of an eruption occur. While ground-based thermal cameras are useful for monitoring localized temperature changes, satellite imagery is an absolute game-changer for monitoring peaks situated in remote regions. For volcanoes located in densely populated areas, ground sensors are easy to maintain, but for those in inaccessible mountain ranges or uninhabited islands, satellites provide our only early warning system. So, to summarize, while we cannot prevent volcanic eruptions, our understanding of how they form and our ability to monitor their activity has vastly improved our capacity to protect vulnerable communities."
+   }
+  ]
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "mock": "28",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The agent is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Good morning, EcoHome Energy Inspections. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'd like to book a home energy inspection for my property, please."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Certainly, I can arrange that for you. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Julian."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his first name is Julian. Julian has been written in the answer space."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Good morning, EcoHome Energy Inspections. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there, I'd like to book a home energy inspection for my property, please."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Certainly, I can arrange that for you. Could I take your first name to start with?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, my first name is Julian."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Thanks, Julian. And could you give me your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. I'll spell that for you, it's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Agent",
+    "text": "F-A-W-C-E-T-T. Great, I've got that. And what is the address of the property we'll be inspecting?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's 14 Riverside Road. I actually just moved in last month, which is why I want to check the energy efficiency."
+   },
+   {
+    "speaker": "Agent",
+    "text": "14 Riverside Road. Okay, I've noted that down. Could I also get a contact number for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, my mobile is 07789 554 321. Sorry, wait, I recently changed it. It's 07789 554 322."
+   },
+   {
+    "speaker": "Agent",
+    "text": "07789 554 322. Got it. Now, do you have any specific areas of concern? Often people want us to check the roof insulation."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The insulation seems fine, actually. My main issue is that I'm feeling quite a few draughts coming from the windows, so I'd like the inspector to focus on those."
+   },
+   {
+    "speaker": "Agent",
+    "text": "We can certainly make sure the inspector pays special attention to them."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Our inspector will also check your heating system. Are you looking for any specific advice there?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, the radiators get hot enough, but I really need some advice on upgrading the boiler. It looks incredibly old and I suspect it's costing me a fortune to run."
+   },
+   {
+    "speaker": "Agent",
+    "text": "We'll include a full assessment of that. Now, regarding the inspection report, our comprehensive package is £120, but the standard report is usually sufficient."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I think the standard one will do. How much does that cost?"
+   },
+   {
+    "speaker": "Agent",
+    "text": "That one is £75, and it covers all the basic recommendations you'll need."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Perfect, I'll go with the £75 option. I don't think I need the comprehensive one just yet."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Excellent. The report will also outline any government grants you might be eligible for. Are you interested in anything specific, like a heat pump?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I don't think a heat pump would suit the house, but I am very interested in seeing if there are grants available for solar panels. I've got a large south-facing roof."
+   },
+   {
+    "speaker": "Agent",
+    "text": "I'll make a note of that. Let's look at booking a time. We have an inspector in your area next Tuesday."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Tuesday is no good for me, I'm afraid, as I'll be at work all day. Could we do Thursday instead?"
+   },
+   {
+    "speaker": "Agent",
+    "text": "Let me check the schedule... Yes, Thursday is fine. Would you prefer a morning or afternoon slot? We have 10.00 am available."
+   },
+   {
+    "speaker": "Customer",
+    "text": "10.00 is a bit early because I have a meeting. Could we make it 11.30?"
+   },
+   {
+    "speaker": "Agent",
+    "text": "11.30 am is perfectly fine. I'll lock that in. Finally, we will email the report directly to you. Do you need us to send a copy to anyone else, like a letting agent?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm actually renting the property, so I'll need a copy sent to the landlord, please. The letting agent doesn't deal with maintenance issues."
+   },
+   {
+    "speaker": "Agent",
+    "text": "No problem at all, we'll email a copy to the landlord as well. That's everything booked for you."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Energy Adviser",
+    "text": "Hello everyone. I'm David, an energy adviser for the local council, and today I'm going to talk about practical ways to reduce your energy bills. First, let's discuss smart meters. Many people believe that simply installing a smart meter will automatically reduce their energy use. Unfortunately, that's not the case. What it actually does is provide accurate, real-time data on a digital display, so you can see exactly what you're spending. It doesn't cost anything to install, but the real value is in the information it gives you to change your habits. Next, let's look at heating controls. There's a persistent myth that it's cheaper to leave your heating on low all day. Actually, it's much more efficient to only heat your home when you need it. The best advice I can give is simply turning the thermostat down by one degree - well, even half a degree helps, but one is ideal. You'll barely notice the difference in temperature, but it can cut your bill significantly. You certainly don't need to upgrade to a completely new boiler to see these savings. Now, regarding your radiators. A lot of homeowners like to cover them with decorative panels because they look nice, but this actually traps the heat inside. To get the most out of your heating, you should move furniture away from them. Even pulling a sofa forward by a few inches allows the warm air to circulate properly into the room. Finally, for everyday habits, consider your washing machine. Washing clothes at 30 degrees saves a significant amount of electricity compared to higher temperatures. In the past, you needed a special type of detergent for cold washes, but modern powders work perfectly well at 30 degrees, even for heavily soiled items."
+   },
+   {
+    "speaker": "Energy Adviser",
+    "text": "Before we finish, I want to outline some specific actions you can take, especially regarding draught-proofing and support for low-income households. If you look at the table on your handout, you'll see some key areas to improve. Starting with windows and doors, draught-proofing is incredibly cost-effective. You don't need to hire a professional; just go to a hardware store and buy some self-adhesive tape. Fit this around the window frames and it instantly stops cold air entering. Next, consider your loft insulation. A lot of older houses have some insulation, but it's often inadequate. To properly prevent heat escaping through the roof, you need to ensure it is at least 270 millimetres thick. If yours is only 100 millimetres - sorry, I mean 150 millimetres or less - you're losing money. Moving on to appliances, we all know we shouldn't leave TVs on standby. To make this easier, I recommend using a timer to turn off multiple devices automatically at night. It's much more reliable than trying to remember to switch them off at the wall every single evening. Now, for low-income households, there is specific financial help available. If you're struggling with winter bills, you should apply for the Discount Scheme. This provides a one-off payment directly to your electricity supplier, which can be an absolute lifeline during the coldest months. If your heating system is very old, you might be eligible for a council grant for a boiler replacement. Don't go to a private plumbing company first; instead, contact the housing team at the council. They can assess your eligibility and the grant can cover up to 50% of the installation costs. Finally, if you're unsure where to start with all of this, we offer a free assessment service. You can book a visit from an energy champion. They will come to your property and provide tailored advice for your specific home. It's completely free and highly recommended."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Tutor",
+    "text": "So, Mark and Chloe, how is the planning for your heat loss study going? Have you finalised the building you'll be investigating?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, Dr. Aris. We originally thought about using our own dormitory because it's so close, but we realised it's too uniform. Instead, we've chosen the university library."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. The library is relatively new, so we didn't pick it for its age. But it features several different styles of glazing, which is perfect for comparing heat retention across various window types."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good choice. Have you done any preliminary thermal imaging yet?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We have. We expected the main doors to leak a lot of heat, and they did. But what really surprised us was the roof. We assumed a large flat surface would lose a lot of energy, but it's actually incredibly well-insulated."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. The thermal images showed almost no heat escaping from the top of the building, which we definitely didn't anticipate."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's an interesting finding. Now, how are you planning to measure the internal temperature changes over time?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, at first we considered just using a handheld thermometer to take readings every hour. But that would be too inconsistent."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, and asking staff for subjective feelings isn't scientific enough. So, we'll place automated sensors at various heights to get a proper vertical temperature profile."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That's a solid method. Have you got all the equipment you need?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Almost. We borrowed some data loggers from the physics department. They weren't hard to calibrate, which was a relief."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we ran into a problem. We left them running overnight, and the battery life was way too short. They died after six hours, so we'll need mains power."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Ah, yes, those older models drain quickly. So, what is your immediate next step before you begin the actual data collection?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We were going to start recording tomorrow, but the weather is too mild."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Exactly. We need a significant temperature difference between inside and outside. So we're going to check the weather forecast to find the coldest day next week and schedule our study then."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent plan."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Let's talk about the specific measurement procedures for different areas of the library. What's your approach for the Main Entrance?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, because of the constant foot traffic, I thought we should just use the infrared camera there."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But the camera won't show us exactly where the drafts are coming from around the sliding doors. I think we should apply smoke pencils instead. That will make the air currents visible."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Mm, you're right. Let's go with the smoke pencils for the entrance. What about the Reading Room?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "You could conduct a pressure test in there, given the large volume of space."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We considered that, but it's too disruptive to students. Since the Reading Room has massive glass panels, it's best to use an infrared camera. It gives a great visual map."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I agree. Now, for the Basement Archives, heat loss is an issue, but the staff also complain about it feeling damp."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. We originally planned to attach surface probes to the walls. But since moisture affects perceived temperature, we should install humidity monitors down there instead."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Good point. For the Stairwells, I was thinking we could check historical records to see if there have always been complaints about drafts."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Historical data won't give us current physical metrics, though. The stairwells act like a chimney, pulling air up. We need to measure air velocity to quantify the updraft."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, I'll add the anemometer to our equipment list for the stairwells. Finally, the Staff Offices."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I thought we could just ask the staff to keep a diary of when they feel cold."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Remember, you need objective, quantitative data for this project. Subjective diaries won't suffice."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, the offices have individual radiators. We should attach surface probes directly to the walls near the radiators to measure the exact heat transfer."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, that makes much more sense. We'll use the surface probes for the offices."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It sounds like you have a very robust plan in place."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to look at the principles of thermal insulation and energy efficiency in building design. As we face a changing climate and rising energy costs, understanding how to control the temperature inside our structures has never been more critical. First, let's briefly examine historical approaches to temperature control. Long before mechanical heating and air conditioning were invented, humans had to rely on the materials around them. You might assume that early civilizations primarily used stone for their dwellings, as we see in so many surviving monuments. However, for everyday housing, they actually built substantial barriers using mud. This material was not only abundant but possessed excellent thermal mass, meaning it could absorb the sun's heat during the day and slowly release it at night. Furthermore, to keep these structures comfortable during the hottest months, they didn't just block the sun; they designed buildings with specific orientations to encourage drafts. This dependence on natural ventilation was a crucial strategy to lower indoor temperatures without any artificial power. Moving on, to understand how modern insulation works, we must first understand the core principles of heat transfer. Heat always seeks equilibrium, meaning it moves from a warmer area to a cooler one. This happens in three primary ways. The first is conduction. This occurs when physical objects are in direct contact. For instance, if a building has structural elements made of metal, heat will rapidly escape right through them to the outside, because it is highly conductive. Wood, on the other hand, slows this process down considerably. Next, we have convection. This mechanism isn't about solid objects, but rather the circulation of fluids. And in the context of physics, that means liquids, and also gases. As these substances heat up, they become less dense and rise, while cooler, denser portions sink, creating a continuous loop that pulls heat away from a source. Finally, there is radiation. Unlike the first two mechanisms, this doesn't require any physical medium at all. Instead, thermal energy is transmitted via electromagnetic waves. This is exactly how the sun's energy travels through the vacuum of space to warm the earth, and it's also how a hot roof radiates heat down into a house. So, how do we combat these forces? Let's look at some specific insulation materials and future strategies. Let's start with conventional materials. Fiberglass is perhaps the most common. It looks like thick, fluffy cotton, but its secret isn't the glass fibers themselves. What it actually does is capture tiny pockets of air. By keeping this trapped and preventing it from circulating, it effectively stops convection currents from forming, drastically slowing down heat transfer. Then we have reflective barriers, which are usually shiny, metallic foils. Because they don't have much mass, people often wonder where they go. You might think these are wrapped around the exterior walls of a house, but in practice, they are almost exclusively installed in the roof. Their primary job is to bounce radiant heat from the summer sun away from the structure before it can penetrate the living spaces below. Now, looking at cutting-edge solutions, we have aerogels. These are synthetic, porous materials derived from a gel, in which the liquid component has been replaced with a gas. They are incredibly lightweight and offer unparalleled thermal resistance. However, despite their incredible performance, they are incredibly expensive. We might see them used in specialized aerospace applications or industrial pipelines, but they simply aren't viable for standard residential homes just yet. Another fascinating innovation is the vacuum insulated panel. These provide extremely high insulation values in a very thin profile, making them ideal for tight spaces. But they are notoriously fragile. While builders might initially worry about physical impacts breaking them, the real danger during the installation process is moisture. If the protective outer seal is compromised by dampness, the vacuum is lost, and they lose all their insulating properties immediately. Finally, what is the future focus of this industry? Well, looking ahead, researchers aren't just focused on making things thinner or marginally more thermally efficient. The primary goal for the next generation of insulation is ensuring that the products are sustainable. For decades, we've relied heavily on petrochemicals and energy-intensive manufacturing. The next big leap will be achieving high thermal efficiency using renewable, eco-friendly resources with a minimal carbon footprint. Alright, next week we will look at..."
+   }
+  ]
+ }
+}

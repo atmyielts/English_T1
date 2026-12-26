@@ -1,0 +1,375 @@
+{
+ "mock": "01",
+ "units": {
+  "4728ed93-e14f-5f2f-acc3-f09b5acb0e8e": {
+   "1": {
+    "why": "The man gives his surname and spells it letter by letter, warning that people often get the double T at the end wrong.",
+    "where": "Let me spell that for you. It's F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "He lives at 15 Woodside Road now. Riverside Avenue is his old address, which he left last week.",
+    "where": "I'm currently living at 15 Woodside Road."
+   },
+   "3": {
+    "why": "He first says C9 8RY, then corrects himself and reverses the last two letters. Only the corrected version counts.",
+    "where": "Actually, sorry, let me repeat that. It's C9 8YR."
+   },
+   "4": {
+    "why": "He offers his passport as photo ID and the librarian accepts it. A utility bill is mentioned, but it is no longer needed.",
+    "where": "I can bring my passport. I assume that works as photo ID?"
+   },
+   "5": {
+    "why": "The limit has changed: 10 items was the old rule, and standard members can now borrow more.",
+    "where": "but now standard members can borrow up to 12 items"
+   },
+   "6": {
+    "why": "The librarian states one daily charge for every item. The 10 pence mentioned later is the price of printing a page.",
+    "where": "For all items, the late fee is 40 pence per day."
+   },
+   "7": {
+    "why": "No booking is needed, but there is a daily maximum on computer use, given in hours.",
+    "where": "You get a maximum of 2 hours per day on the computers"
+   },
+   "8": {
+    "why": "The card opens an online database, but what the librarian says members can download for free is magazines. Audiobooks are not offered yet.",
+    "where": "you can download thousands of magazines at no extra cost"
+   },
+   "9": {
+    "why": "The Tuesday evening session is already full, so the next one he can actually join is later in the week.",
+    "where": "The next available one is on Thursday"
+   },
+   "10": {
+    "why": "The main session at 6.30 is too late for him, so the librarian offers an earlier one and he accepts it.",
+    "where": "There's actually an earlier one at 6.15."
+   }
+  },
+  "13d64442-f5ac-5550-b287-7f3a30e81586": {
+   "11": {
+    "why": "The ticket desk is reached straight after entering: it is on your right, just before the central locomotive display.",
+    "where": "Just before you reach that display, on your right, is the Ticket Desk."
+   },
+   "12": {
+    "why": "Go past the central display to the corridor on the left. The cloakroom is the first room along it.",
+    "where": "The cloakroom is the first room along that corridor."
+   },
+   "13": {
+    "why": "Walk straight past the locomotive to the back wall; the desk for renting audio guides is in the right-hand corner there.",
+    "where": "you'll find the Audio Guide Desk in the far right corner"
+   },
+   "14": {
+    "why": "From the central display, take the right-hand path and keep going beyond the Souvenir Shop to the large room at its end.",
+    "where": "the workshop is the large room at the very end of that path"
+   },
+   "15": {
+    "why": "The exit is not the main entrance. It is in the far corner on the left, just past the photography gallery.",
+    "where": "The Exhibition Exit is located in the far left corner of the hall"
+   }
+  },
+  "ce8571fe-26b2-5e77-8c45-a2de0e0486d1": {
+   "16": {
+    "why": "Everyone at the steam demo must wear goggles. Aprons are mentioned too, but they are optional.",
+    "where": "everyone participating must wear goggles"
+   },
+   "17": {
+    "why": "The masterclass runs on a single weekday. Weekends were only the original plan, because the expert weaver was not free then.",
+    "where": "we only run it on Thursdays"
+   },
+   "18": {
+    "why": "Fifteen pounds covers the whole group and one photo. Five pounds is the price of each extra print.",
+    "where": "The cost for this is fifteen pounds per group"
+   },
+   "19": {
+    "why": "Model Building is only for teenagers, because younger children find the small metal parts hard to handle.",
+    "where": "this one is exclusively for teenagers"
+   },
+   "20": {
+    "why": "Unlike the other activities, the history talk is not in the exhibition hall but in a quieter place, the library.",
+    "where": "instead, it's held in the library"
+   }
+  },
+  "3a9ff577-add3-5c70-964a-94494c35e856": {
+   "21": {
+    "why": "Liam says there is plenty of work on academic pressure. What surprised him was how few studies look at how students cope.",
+    "where": "how little research looks at the specific coping mechanisms students use"
+   }
+  },
+  "efa39465-7d78-596e-8783-429c9ac7c803": {
+   "22": {
+    "why": "Mature students often balance study with family or jobs. Language barriers explain why international students were dropped, not why mature ones were chosen.",
+    "where": "which creates a unique set of external pressures"
+   }
+  },
+  "ad362f2b-2ec5-516d-85e0-4981e418b9e5": {
+   "23": {
+    "why": "Focus groups were rejected and interviews may come later, so the first step is a questionnaire on the internet.",
+    "where": "we'll start with an online questionnaire to gather quantitative data first"
+   }
+  },
+  "9246bd5d-c12b-5a5f-9bb0-088a517d76a4": {
+   "24": {
+    "why": "Dr. Harrison says the budget is not the real issue: people who only want money may answer carelessly and spoil the data.",
+    "where": "which can lead to rushed or inaccurate responses, skewing your data"
+   }
+  },
+  "78c3e4ae-51f1-5c91-abca-654ac2c44f25": {
+   "25": {
+    "why": "The university refused to let them use its mailing list, so their backup is posters with QR codes on noticeboards.",
+    "where": "print posters with QR codes and stick them on the noticeboards"
+   }
+  },
+  "55af90e4-a708-505d-8b4a-990a9e759faa": {
+   "26": {
+    "why": "Fifteen questions on sleep could tire participants, so the tutor advises cutting it to essentials and the students agree to shorten it.",
+    "where": "Okay, we'll shorten it."
+   },
+   "27": {
+    "why": "The diet questions do not really answer the research question about coping, so the students decide to take the whole section out.",
+    "where": "Let's just remove it entirely."
+   },
+   "28": {
+    "why": "Money questions are personal and might put people off at the start. They are not removed, only moved to the last position.",
+    "where": "We'll move it to the end."
+   },
+   "29": {
+    "why": "The social media questions are praised, but the opening text about passive scrolling is confusing and will be rewritten.",
+    "where": "I'll rewrite the instructions to make them simpler."
+   },
+   "30": {
+    "why": "The student wondered about adding options, but Dr. Harrison says the section already covers everything and he would not change it.",
+    "where": "Honestly, I wouldn't change a thing."
+   }
+  },
+  "581b8b5a-e7e9-5458-830c-08ccd1b8cc48": {
+   "31": {
+    "why": "The lecturer says von Frisch decoded the movement and gave it a name. The idea of heat-making vibration was wrong.",
+    "where": "which he termed the waggle dance"
+   },
+   "32": {
+    "why": "The angle of the straight run is measured against the sun. Older naturalists wrongly thought bees used the hive entrance.",
+    "where": "this angle is calculated using the position of the sun"
+   },
+   "33": {
+    "why": "Sight seems the obvious guess, but the lecturer says the bee carries the flower smell and leaves a chemical trail, which guide the others.",
+    "where": "it is actually scent that ultimately guides the new foragers"
+   },
+   "34": {
+    "why": "Some popular articles say half, but the lecturer says the scientifically accepted share of our food is one third.",
+    "where": "these insects underpin roughly one third of everything we eat"
+   },
+   "35": {
+    "why": "Crops that need animal pollination are described as the ones giving us important vitamins and minerals, unlike wind-pollinated staples.",
+    "where": "provide us with essential vitamins and minerals"
+   },
+   "36": {
+    "why": "Apples only benefit from rented hives, whereas the almond harvest cannot happen at all without them.",
+    "where": "This particular harvest relies entirely on managed hives"
+   },
+   "37": {
+    "why": "577 billion is only an upper estimate. The figure accepted by most international bodies is the lower one.",
+    "where": "stands firmly at 235 billion dollars a year"
+   },
+   "38": {
+    "why": "Pesticides are serious, but the lecturer says the main cause is losing the places where bees live, such as wild meadows.",
+    "where": "the eradication of their natural habitat"
+   },
+   "39": {
+    "why": "Warmer springs disturb when plants bloom, so flowers may open weeks early, before the bees have woken from winter.",
+    "where": "warmer spring temperatures disrupt the blooming periods of plants"
+   },
+   "40": {
+    "why": "Rooftop gardens help, but the lecturer says ecologists want priority given to large, continuous areas of planting across cities.",
+    "where": "we should really prioritize creating broad green spaces throughout our cities"
+   }
+  },
+  "2a527b4e-5064-56fd-93e5-00a7f7c45fe5": {
+   "1": {
+    "why": "Each time water moves to a shallower pond, more of it evaporates, so the brine gets saltier, not weaker.",
+    "where": "the concentration of salt in the remaining liquid, known as brine, steadily increases"
+   },
+   "2": {
+    "why": "The passage mentions dry, sunny summer months and the need for sun and wind, but never compares areas by their yearly rainfall.",
+    "where": "typically taking place during the driest and sunniest summer months"
+   },
+   "3": {
+    "why": "The writer names the coarse grey salt and the finer fleur de sel as the two products gathered.",
+    "where": "Two distinct types of salt are gathered."
+   },
+   "4": {
+    "why": "The grey salt is heaped beside the marsh to drain, and this stage lasts no less than three months.",
+    "where": "This drying and maturing process can last for a minimum of three months."
+   },
+   "5": {
+    "why": "Economic pressure and strong consumer demand are discussed, but nothing is said about any government giving money to producers.",
+    "where": "traditional salt production faces significant economic pressures"
+   }
+  },
+  "4861f9fb-dff0-5fc9-a824-d4603b274077": {
+   "6": {
+    "why": "The sentence about the design says it is not one body of water; the two words before \"of shallow, interconnecting basins\" fit the gap.",
+    "where": "an intricate network of shallow, interconnecting basins"
+   },
+   "7": {
+    "why": "The ground under the ponds must be a dense type of clay that water cannot pass through, so the brine stays in.",
+    "where": "The base must be composed of a particular type of dense clay"
+   },
+   "8": {
+    "why": "The grey colour comes from tiny pieces of clay that the salt picks up from the bottom of the pond.",
+    "where": "Its greyish colour comes from the fine clay particles it incorporates."
+   },
+   "9": {
+    "why": "The passage gives the shortest time for drying and maturing: it can last at least this long, and sometimes longer.",
+    "where": "can last for a minimum of three months"
+   }
+  },
+  "0dfe3ae2-51e8-5ec9-99ac-1c876de703b7": {
+   "10": {
+    "why": "The sun supplies the heat, but another force moves over the ponds and takes the vapour away, which makes evaporation faster.",
+    "where": "significantly accelerates this process by carrying away the water vapour"
+   },
+   "11": {
+    "why": "The paludier pulls crystals to the pond edges with a long wooden rake that has its own short French name.",
+    "where": "With a long-handled wooden rake called a las"
+   },
+   "12": {
+    "why": "The fine, rare salt that forms as a thin crust on top of the water has a French name, meaning flower of salt.",
+    "where": "A much finer and rarer salt, fleur de sel"
+   },
+   "13": {
+    "why": "The writer compares the two kinds of salt. Industrial salt is washed and then has these substances added; traditional salt does not.",
+    "where": "then treated with anti-caking agents"
+   }
+  },
+  "d50b13d5-eeb0-5b68-952f-85bc3090da97": {
+   "14": {
+    "why": "Paragraph B gives both the money problem (installation and upkeep costs) and the practical one (queues at busy times).",
+    "where": "The initial capital outlay for installing and integrating these systems is substantial"
+   },
+   "15": {
+    "why": "Paragraph C explains the sum behind the system: inspectors must cost less than the fines and deterred evasion bring in.",
+    "where": "the cost of employing inspectors must be less than the revenue recovered"
+   },
+   "16": {
+    "why": "Paragraph E describes using data to find evasion hotspots, then adds the worry this brings about profiling and privacy.",
+    "where": "though it raises concerns about passenger profiling and data privacy"
+   },
+   "17": {
+    "why": "Paragraph G gives the case of gates at busy central stations and ticket checks at quiet suburban ones in one city.",
+    "where": "install physical gates at the busiest city-centre hubs"
+   }
+  },
+  "df7a7a7a-8ca6-5b28-8290-2c19c2256ddd": {
+   "18": {
+    "why": "High cost is mentioned first, but the writer says \"More critically\" before describing queues and bottlenecks, so delay is the main problem.",
+    "where": "More critically, during peak travel times"
+   }
+  },
+  "1bbed87b-c945-570a-9062-ec4ee9fa763d": {
+   "19": {
+    "why": "The model works only if inspectors cost less than the money from fines and from people who stop dodging fares.",
+    "where": "The viability of this model rests on an economic calculation"
+   }
+  },
+  "492cca7c-360a-5a26-8ca5-fe754c50623b": {
+   "20": {
+    "why": "Analysis shows likely hotspots so officers can be sent there. It cannot name individual evaders, and nothing says fewer officers are needed.",
+    "where": "concentrating their efforts where they will have the most impact"
+   }
+  },
+  "7bbff182-ccad-51c4-9cf5-c1a570926736": {
+   "21": {
+    "why": "The method aims to make paying the easy, natural thing to do. It works alongside fines and does not replace them.",
+    "where": "making fare payment the simplest and most natural course of action"
+   }
+  },
+  "9f4b4f25-fbc7-5515-86aa-7204ff4084e1": {
+   "22": {
+    "why": "At busy times gates slow people down, which creates queues and crowding. The writer calls the gates bottlenecks.",
+    "where": "can become bottlenecks, slowing passenger flow and leading to congestion"
+   },
+   "23": {
+    "why": "Passengers are trusted, but staff who check tickets make random visits to catch people travelling without one.",
+    "where": "fare enforcement officers conducting random inspections"
+   },
+   "24": {
+    "why": "A tap with a card or phone stores information about the trip, which the passage describes in two words before \"of their journey\".",
+    "where": "This action creates a digital record of their journey."
+   },
+   "25": {
+    "why": "Predictive models point to places where fare dodging is most likely, and the writer gives these places a single name.",
+    "where": "predictive models can highlight 'hotspots' where evasion is most likely to occur"
+   },
+   "26": {
+    "why": "The targeted method is compared with the unfocused quality of random checks, described with a word meaning spread in all directions.",
+    "where": "more effective than the scattergun nature of random inspections"
+   }
+  },
+  "407e1b11-7bf0-5bb7-9f29-8e4749cfd364": {
+   "27": {
+    "why": "Paragraph B presents the purist case: a building's value lies in its original materials, so changing them damages it.",
+    "where": "a building’s primary cultural value resides in its ‘material authenticity’"
+   },
+   "28": {
+    "why": "The focus of this paragraph is money: a new use brings income that pays for the building's own upkeep.",
+    "where": "Adaptive reuse offers a vital mechanism for economic viability"
+   },
+   "29": {
+    "why": "The paragraph attacks adaptation driven only by business, using facadism as its example of what goes wrong.",
+    "where": "When the logic of adaptation is driven solely by commercial imperatives"
+   },
+   "30": {
+    "why": "The idea here is that new uses can reveal and reinterpret a building's history, creating a conversation between old and new.",
+    "where": "it creates a dialogue between past and present"
+   },
+   "31": {
+    "why": "The paragraph sets out rules for doing adaptation well, such as legibility and respect for the original structure.",
+    "where": "hinges on a set of sophisticated design principles"
+   },
+   "32": {
+    "why": "The last paragraph rejects the fight between preservers and developers and asks the two kinds of expertise to work together.",
+    "where": "The binary opposition between the preservationist and the developer is a legacy"
+   }
+  },
+  "c6f26142-94ba-539c-8570-8ed6f6b4f74e": {
+   "33": {
+    "why": "The writer strongly rejects keeping only a front wall, calling it a failure of imagination rather than a fair compromise.",
+    "where": "it represents a profound failure of design imagination"
+   },
+   "34": {
+    "why": "The writer says successful reuse is often more powerful than anything built from nothing, which agrees with the statement.",
+    "where": "often more compelling and resonant than a completely new construction could ever be"
+   },
+   "35": {
+    "why": "Under the principle of legibility, new work should stand out from the old, and copying the old style is criticised.",
+    "where": "new interventions should be clearly distinguishable from the original fabric"
+   },
+   "36": {
+    "why": "Costs to public funds or private owners are mentioned, but the writer never says which of them ought to pay most.",
+    "where": "a crippling burden on public funds or private owners"
+   }
+  },
+  "d9bfeb25-7e68-5ff6-94d2-a5ec826ba55d": {
+   "37": {
+    "why": "Facadism wipes out the inside space and structure and keeps only the face. Cost and planning rules are not the complaint.",
+    "where": "its spatial character and structural logic completely erased"
+   }
+  },
+  "8dc688a1-f685-58aa-b134-094dd686c017": {
+   "38": {
+    "why": "The result can be more striking than any brand-new building. The other choices do not match, since the past is celebrated, not hidden.",
+    "where": "The resulting architecture is often more compelling and resonant"
+   }
+  },
+  "e1ac3d9f-33cb-5d8c-8f3f-d39a3325e8a6": {
+   "39": {
+    "why": "Legibility means a visitor can read the history, because added parts look clearly different from the original ones.",
+    "where": "allowing a viewer to ‘read’ the building’s history"
+   }
+  },
+  "2c8e616d-71b5-5ee5-a707-2095fdd33832": {
+   "40": {
+    "why": "The writer calls the issue a challenge of design intelligence and wants conservation experts and architects working together from the start.",
+    "where": "less a battle of ideologies and more a challenge of design intelligence"
+   }
+  }
+ }
+}

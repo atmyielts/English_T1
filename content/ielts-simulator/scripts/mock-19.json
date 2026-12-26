@@ -1,0 +1,309 @@
+{
+ "mock": "19",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The administrator is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Hello, Harmony Community Choir, Sarah speaking. How can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, hi there. I'm calling to find out about joining the choir, and hopefully register my interest."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Great! I can take your details now. What's your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Daniel."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Daniel. Daniel has been written in the answer space."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Hello, Harmony Community Choir, Sarah speaking. How can I help?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, hi there. I'm calling to find out about joining the choir, and hopefully register my interest."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Great! I can take your details now. What's your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Daniel."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Thanks, Daniel. And could I have your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Let me just check that. F-A-W-C-E-T-T?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's right, double T at the end."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Excellent. Have you sung in a choir before? We usually like to know what vocal range you have."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I have, yes. I used to sing tenor in my university choir, but my voice has dropped a bit since then, so I'm definitely a bass now."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Good to know, we're actually short on lower voices at the moment. Now, our regular rehearsals are on Thursday evenings from 7 to 9 pm. We used to meet on Wednesdays, but we found that clashed with too many people's work schedules."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, Thursday is perfect. I'm free then. Do I need to do an audition?"
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Yes, just a short, informal one. The next session for that is on the 14th of October. Oh, hold on, the director is away that week, so it's been pushed back to the 21st."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The 21st of October. Okay, I'll make sure to put that in my diary."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Now, let me give you some details about the costs and what to expect."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, I was wondering about the membership fees. I saw some information online but wasn't sure if it was up to date."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "It's usually £45 for the year, but because we're already halfway through the season, it'll just be £25 for you."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That sounds very reasonable. And does that cover everything, like the sheet music?"
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Not quite. The fee covers the venue hire and the director's time, but members are expected to purchase their own folder to keep everything organized. We provide the actual music scores for free though."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, I can easily pick one of those up from a stationery shop. What are you rehearsing for at the moment?"
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "We're preparing for our winter concert. We usually perform at the town hall, but it's undergoing renovations this year, so we've booked the museum instead. It has wonderful acoustics."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, brilliant. I look forward to that. I've been to an exhibition there but never a concert."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Just a few more details to finish your registration. Can I get a contact number for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, my mobile is 07700 900 432."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "07700 900 432. And your postcode, so we can send you the welcome pack?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's BR4 9LP. Wait, sorry, I recently moved. It's BR4 9PL."
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "BR4 9PL. Got it. Finally, we like to know how people find out about us. Was it through our website?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Actually, I was chatting with a colleague at work who sings with you, and she suggested I get in touch. I haven't even looked at the website yet!"
+   },
+   {
+    "speaker": "Choir Administrator",
+    "text": "Oh, how lovely! Well, we'll send you an email with all the audition details shortly."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Head Librarian",
+    "text": "Welcome everyone to the university library. My name is Sarah, and I'm the Head Librarian. Today, I'm going to give you a brief orientation to help you find your way around and make the most of our facilities. First, let's look at the layout of the ground floor. If you look at the map I've handed out, you'll see we are standing at the main entrance at the bottom. Immediately on your left as you walk in is the circulation desk, where you can check out and return books. Now, if you have any issues with your laptop or the campus Wi-Fi, you'll want the IT Help Desk. You might expect this to be near the café, but it's actually just past the circulation desk on the left-hand side. If you are looking to do some collaborative work, we have several Group Study Rooms. Walk all the way down the left aisle, past the IT desk, and they are right in the top left corner of the building. We used to have them on the right side, but they were moved over the summer to be further from the social areas. For printing, head to the middle of the library. You'll see the large central stairs leading up to the first floor. Walk past the stairs, and the Printing Station is directly behind them. If you want absolute silence to focus on your reading, head to the Quiet Reading Area. This is located in the top right corner of the ground floor, well away from the main doors. Finally, the Academic Support Office. This is where you can get help with academic writing. It used to be upstairs, but now it's right near the entrance. As you come in, it's directly opposite the circulation desk, just before you reach the café on the right."
+   },
+   {
+    "speaker": "Head Librarian",
+    "text": "Now that you know where things are, let's go over some of the basic services and rules. First, borrowing books. As an undergraduate, you can borrow up to 15 items at any one time. You don't need to bring your admission letter to the library anymore, but you must have your ID card with you to scan at the self-service machines. Without it, the system won't let you check anything out. For your research, we have subscriptions to hundreds of online databases. You can access these from your room or off-campus. Just remember that while on-campus computers log you in automatically, if you are working from home, you will need to enter a password. You can set this up on the library intranet page. If you prefer not to bring your own computer to campus, we have a laptop loan service. You might expect to pick these up from the IT Help Desk, but they are actually kept at the main desk. You can borrow one for up to four hours. For in-depth research, I highly recommend booking an appointment with one of our subject librarians. They can save you hours of searching. It's helpful for any assignment, but it's really best when you are starting a major project, as they can guide you to the most relevant journals. You can book a slot through the library website. Finally, a quick word on printing. You'll need to add credit to your printing account online before you can use the machines. We've managed to keep the costs down this year, so it's just 5 pence per page for black and white. Colour is a bit more, of course, at 15 pence. So, those are the basics. Are there any questions before we begin the walking tour?"
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks for meeting with us, Dr. Aris. Liam and I have been brainstorming our anthropology project on gift-giving customs."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Good to see you both. It's a fascinating area. What specific angle are you taking?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, originally we thought about tracing the historical origins of the practice across different continents. But we realised that's probably too ambitious."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, so instead we were leaning towards looking at the economic value of gifts in modern societies."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Actually, the issue with historical origins isn't just the scope. The main problem is the severe lack of reliable data before the nineteenth century. You'd be guessing most of the time. Have you considered focusing on the social obligations involved instead?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That makes sense. The social ties created by giving and receiving are central to anthropology anyway. Let's go with that."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Agreed. Now, for our primary data collection, I thought we could just distribute online surveys to students. It would be really quick."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Mm, but surveys might only give us superficial answers. I'd prefer participant observation, maybe attending some cultural festivals?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That sounds great, but we only have three weeks! We don't have time for that. What if we compromise and conduct face-to-face interviews? We can get in-depth answers without spending months in the field."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Fair point. Interviews it is."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Excellent. Have you started the literature review?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, I've been looking at the core texts."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "And I've been checking some recent journals."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Any issues there?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "A bit. Maya mentioned she found the terminology confusing, but my main frustration is that almost all the major studies focus heavily on Western cultures. It's hard to find diverse perspectives."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "That is a known bias in the older literature. Try searching for recent ethnographic journals. And regarding your final presentation, how are you structuring it?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We were thinking of preparing a detailed handout for everyone, so they can follow along with our examples."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "I wouldn't bother with handouts; they just distract the audience. What will really make your presentation strong is if you focus on a single case study and unpack it thoroughly, rather than jumping between ten different examples."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, that's helpful. We'll scrap the handout and narrow our focus."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "So, let's talk about the specific regions you might include. Which ones have you shortlisted?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We've looked at several. For Polynesia, the literature on the Kula exchange is just so rich. We definitely want to use this as our main case study."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes, it perfectly illustrates the social obligations we're researching."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "It's a classic example. What about North America?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "The Potlatch ceremonies are famous, but I thought we might not have room for it."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, I think we should briefly compare it with our Polynesian example. Just a short section highlighting the differences in how wealth is displayed."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, right. That would add some good critical analysis. Let's do that."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "What about East Asia? The customs around New Year gifting are very complex."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I read up on that. It's fascinating, but honestly, our word count is already looking tight. I think we'll have to omit it entirely."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yeah, it's a shame, but we just don't have the space."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Now, for West Africa, I found some great recent papers. Should we put that in the conclusion?"
+   },
+   {
+    "speaker": "Tutor",
+    "text": "The conclusion should really just summarise your findings. If you want to use the West African data, it would be much more effective to include it in the introduction to set the scene and define your terms."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good idea. We'll move it to the beginning."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Finally, we looked at Scandinavia."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We have some solid notes on their modern gifting etiquette. Since we're not sure if the Polynesian data will be enough to fill the main section, let's keep Scandinavia as a backup option."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Makes sense. If we need more material later, we can swap it in."
+   },
+   {
+    "speaker": "Tutor",
+    "text": "Sounds like you have a solid plan. Good luck with the drafting."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to look at one of the most critical challenges in modern engineering and environmental science: renewable energy storage, and specifically, the development of battery technology. As we transition away from fossil fuels, we are increasingly relying on green energy sources. However, this shift brings a significant logistical problem. While coal or gas can be burned on demand to generate electricity whenever we need it, renewables like solar and wind are characterized by their inconsistent supply. The sun doesn't always shine, and the wind doesn't always blow, which means we often generate too much power when demand is low, and not enough when demand peaks. Therefore, capturing and keeping that energy is essential. Historically, when we needed to hold onto excess power on a large scale, the dominant approach was a system called pumped hydro. During periods of low electricity demand, surplus power was used to pump fluid uphill to a reservoir. Then, when demand spiked, it was released back down through turbines. So, for decades, we heavily depended on water to act as our primary energy reserve. It's a highly efficient system. However, you can't just build these facilities anywhere. Many people assume the initial cost of construction is the main drawback, but actually, the main limitation is that they require highly particular landscapes to function properly—specifically, steep mountainous terrain with space for two massive reservoirs at different elevations. Because of this geographical restriction, the focus has shifted to chemical storage. Moving on to our second section, let's examine the current industry standard: lithium-ion batteries. These were first commercialized in the early nineteen-nineties. Interestingly, they were initially developed for portable electronics like camcorders, but today, lithium-ion is the technology you'll find powering modern cars—that is, electric vehicles—and of course, it's the default option for smartphones. They are lightweight and hold a substantial amount of energy. Despite their success, lithium-ion batteries present several significant challenges. First is the issue of raw materials. Mining the necessary metals, such as cobalt, nickel, and lithium, takes a heavy toll on the planet. While some analysts argue that the financial burden of extraction is the biggest hurdle, the reality is that the severe environmental harm is the most pressing concern, often leading to soil degradation and water shortages in mining regions. Furthermore, as anyone with a mobile phone knows, these batteries don't last forever. You might think they simply degrade as time passes, but the chemistry is more specific than that. In reality, their capacity drops slightly every time they complete a charge cycle. Over several years, this repeated charging and discharging causes the internal structures to break down, eventually rendering the battery useless. Given these limitations, researchers are desperately looking for alternatives. Let's look at a couple of future technologies that might replace lithium-ion. First, let's consider flow batteries. Unlike conventional designs which pack all their reactive materials inside a small, sealed casing, these utilize liquids to hold the electrical charge. These fluids are stored in large external tanks and pumped through a central chamber to generate electricity. What makes flow batteries so appealing for the future grid? Well, they certainly aren't particularly compact, which is a major downside if you need to save space in an urban environment. But their true strength lies in their exceptional safety. Because the energy is stored in large tanks of water-based solutions, they are virtually fireproof, completely eliminating the explosion risks associated with lithium-ion arrays. Finally, another highly promising avenue is solid-state technology. To understand this, you need to know that standard batteries contain a liquid electrolyte—a volatile gel that allows ions to move back and forth. In a solid-state battery, this flammable liquid is swapped out for a ceramic alternative. This solid layer is not only safer but also prevents the formation of tiny, needle-like structures called dendrites, which typically cause standard batteries to short-circuit. So, if solid-state batteries are safer and hold more energy, why aren't we using them everywhere yet? It's a fair question. While early researchers initially struggled with low power output, meaning the batteries couldn't deliver energy fast enough for heavy machinery, that technical issue has largely been resolved. Today, the current barrier preventing mass adoption is simply the manufacturing costs. Producing these solid materials at scale requires entirely new factory processes, making them prohibitively expensive for everyday consumers at the moment. To summarize, while lithium-ion has revolutionized how we live, the future of energy storage will likely depend on scaling up these newer, safer alternatives."
+   }
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "mock": "21",
+ "repairs": [
+  {
+   "unit": "ae913325-f88e-5c70-a460-42857e107db3",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "clock springs",
+    "surgical instruments"
+   ],
+   "reason": "Both are small items named in the recording."
+  },
+  {
+   "unit": "7eee2829-0ab9-5072-89eb-d534367040a5",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "dried manure",
+    "manure"
+   ],
+   "reason": "The passage gives it as the organic material."
+  },
+  {
+   "unit": "58fe64ad-e2e5-5709-b524-b32feca4b4b6",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "smooth pebbles",
+    "pebbles"
+   ],
+   "reason": "The passage names these as the polishing stones."
+  },
+  {
+   "unit": "58fe64ad-e2e5-5709-b524-b32feca4b4b6",
+   "q": "11",
+   "op": "add_answers",
+   "values": [
+    "Raku",
+    "Raku ware"
+   ],
+   "reason": "The question already says Japanese."
+  },
+  {
+   "unit": "58fe64ad-e2e5-5709-b524-b32feca4b4b6",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "cheaper, factory-made imitations",
+    "cheaper imitations"
+   ],
+   "reason": "Same answer in the passage's fuller wording."
+  },
+  {
+   "unit": "passage-2",
+   "q": "14",
+   "op": "replace_text",
+   "old": "A study by Buchalter and colleagues, for example, found that patients consistently preferred",
+   "new": "Some research suggests, for example, that patients tend to prefer",
+   "reason": "The named study could not be confirmed."
+  },
+  {
+   "unit": "b0733a0b-2c69-52fe-832c-1f50f1dd94e0",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "stays",
+    "hospital stays"
+   ],
+   "reason": "Complete 'shorter ___' correctly."
+  },
+  {
+   "unit": "b0733a0b-2c69-52fe-832c-1f50f1dd94e0",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "outlay"
+   ],
+   "reason": "Completes 'the initial ___'."
+  },
+  {
+   "unit": "b0733a0b-2c69-52fe-832c-1f50f1dd94e0",
+   "q": "25",
+   "op": "replace_text",
+   "old": " and other clear navigational aids",
+   "new": " with clear sightlines, supported by colour themes and landmarks",
+   "reason": "'memorable landmarks' also fitted the old sentence."
+  },
+  {
+   "unit": "b0733a0b-2c69-52fe-832c-1f50f1dd94e0",
+   "q": "25",
+   "op": "add_answers",
+   "values": [
+    "layouts"
+   ],
+   "reason": "Short form of the passage answer."
+  },
+  {
+   "unit": "b0733a0b-2c69-52fe-832c-1f50f1dd94e0",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "agency"
+   ],
+   "reason": "Short form of the passage answer."
+  },
+  {
+   "unit": "ae913325-f88e-5c70-a460-42857e107db3",
+   "q": "33",
+   "op": "replace_text",
+   "old": "mainly used for small items like {{33}}",
+   "new": "kept for costly goods such as {{33}}",
+   "reason": "Weapons are not small items; all three goods named in the recording now fit."
+  },
+  {
+   "unit": "7eee2829-0ab9-5072-89eb-d534367040a5",
+   "q": "6",
+   "op": "replace_text",
+   "old": "village’s {blank_1}. {{6}}",
+   "new": "village’s {{6}}.",
+   "reason": "Puts the box in the gap."
+  },
+  {
+   "unit": "7eee2829-0ab9-5072-89eb-d534367040a5",
+   "q": "7",
+   "op": "replace_text",
+   "old": "7. Potters combine two kinds of clay to give the final product a {blank_2}. {{7}}",
+   "new": "7. A finer type of clay is added to the mixture to give the final product a {{7}}.",
+   "reason": "\"Body\" and \"strength\" also fitted the old sentence."
+  },
+  {
+   "unit": "7eee2829-0ab9-5072-89eb-d534367040a5",
+   "q": "8",
+   "op": "replace_text",
+   "old": "smothered in {blank_3}. {{8}}",
+   "new": "smothered in {{8}}.",
+   "reason": "Puts the box in the gap."
+  },
+  {
+   "unit": "7eee2829-0ab9-5072-89eb-d534367040a5",
+   "q": "9",
+   "op": "replace_text",
+   "old": "usually made in {blank_4}, which helps skills to be passed on. {{9}}",
+   "new": "usually made in {{9}}, which helps skills to be passed on.",
+   "reason": "Puts the box in the gap."
+  }
+ ]
+}

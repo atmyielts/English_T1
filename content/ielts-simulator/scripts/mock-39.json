@@ -1,0 +1,301 @@
+{
+ "mock": "39",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Travel Clinic. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I need to book an appointment for some travel vaccinations, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you set that up. Could I start by getting your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Mark. Mark has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Good morning, City Travel Clinic. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I need to book an appointment for some travel vaccinations, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can help you set that up. Could I start by getting your first name?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Mark."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Mark. And could you give me your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. Let me spell that for you. It's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Great, I've got that. Now, where are you travelling to? We need to know so we can advise on the right vaccines."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, I'm flying into Kenya first for a safari, but I'll actually be spending the majority of my trip in Uganda, so that's the main destination."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, Uganda. And when exactly is your date of departure?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm leaving on the 14th of April. Oh, sorry, actually my flight was moved back a couple of days to the 16th."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "The 16th of April, noted. Before we look at the specific vaccines, do you have any known medical conditions or allergies?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I don't have any ongoing medical conditions, but I do have a mild allergy to eggs. I know that can be relevant for some injections."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, it's very important we know that. Now, for Uganda, you'll definitely need yellow fever, but looking at the latest guidance, we also strongly recommend getting a typhoid booster."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Right, I'll add that to the list then. Is there anything specific I need to bring with me to the clinic?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Just your passport for ID, and please ensure you bring your previous vaccination certificate. We need to update your official records."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'll make sure to dig that out of my files. What appointment times do you have available next week?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me check the system. I have a slot on Tuesday at 3.15 PM, or Thursday morning at 10.30."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Tuesday afternoon is no good because of work, so put me down for the Thursday slot, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thursday at 10.30 it is. The consultation fee is £25, and with the vaccines, your total estimated cost will be £85."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's fine, I'll pay by card on the day. Do you need my contact details to confirm the booking?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, please. Could I have your mobile number?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, it's 07789, then 554, 321. Let me repeat that just to be sure: 07789 554 321."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Perfect. And finally, what is your home postcode, just for your patient file?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's DW8 4PL. Did you say you needed my full address as well?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "No, just the postcode is sufficient for now. We'll send you a confirmation text shortly."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Public Health Nurse",
+    "text": "Hello everyone, and welcome to the community centre. I'm Sarah, a public health nurse, and today I'm going to talk about preventing seasonal infections. As we head into winter, we're seeing a rise in colds and flu. First, let's talk about handwashing. Now, you might think we emphasize this because there's a new strain of virus circulating. Actually, the viruses are the usual ones. The real issue is that people have become less careful about it recently, returning to old habits. And just to mention, while hand sanitizer is great, we don't have a short supply this year, so use it freely if you can't wash your hands. Next, workplace absence. We always get questions about when it's safe to go back to work. Some people think they should return to work as soon as they feel better, or just work from home if they have a mild cough. However, the official guideline is that you must stay home for at least 48 hours after symptoms stop. This is crucial to stop the spread. If you are caring for someone at home, there are specific steps to take. You don't need to wash the patient's clothes separately, a regular hot wash is fine. And while you might think keeping the patient's room completely closed is best, you actually need good ventilation. What you absolutely should do is use paper towels instead of cloth ones for drying hands, as damp cloth towels breed bacteria quickly. Finally, for this section, a quick update on our community clinics. We usually offer walk-in services, but right now, they are only seeing patients with appointments. We aren't experiencing staff shortages, thankfully, and we aren't closing earlier than usual, sorry, I mean our hours haven't changed at all. But you do need to call ahead."
+   },
+   {
+    "speaker": "Public Health Nurse",
+    "text": "Before we finish, I want to outline where you can get reliable advice. There's a lot of misinformation out there, so please use these official sources. If you need general information about symptoms or prevention, the best place is our official health website. It's highly reliable because it's updated every week, ensuring you always have the latest guidance. For minor symptoms, like a sore throat or a mild fever, your local pharmacy is an excellent resource. The pharmacists can recommend over-the-counter remedies. Just remember that they cannot prescribe antibiotics, so if you think you need those, you'll have to see a doctor. If you need urgent advice, especially outside of normal hours, you should call the telephone helpline. The nurses there can assess your symptoms over the phone. When you call, make sure you have your temperature ready to tell them, as that's the first thing they will ask for. For those who prefer printed materials, or don't have internet access, head to the local library. They have a dedicated health section with leaflets and booklets. The great thing is that these are available in different languages, so everyone in the community can access the information. Lastly, the community centre itself is a hub for health services this season. You can come here if you need help booking a vaccine, the staff at the front desk will assist you with the online system. Just ensure you bring a form of identification with you, as they can't process the booking without it."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Supervisor",
+    "text": "Welcome, come in. Have a seat. Let's discuss your epidemiology project on vaccine hesitancy."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Dr. Aris. We've been looking forward to getting your feedback."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "So, what made you choose this specific angle?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, originally we thought about looking at the recent news coverage of the issue."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, but actually, a previous lecturer pointed out a gap in the literature regarding local communities, so we went with that instead."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "A very solid rationale. How is the literature review going?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We hit a bit of a snag there. I mean, there are plenty of sources, so volume wasn't an issue at all."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yeah, but most of the papers we found were from over a decade ago. We really need recent data to make valid comparisons."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good point. Now, let's look at your draft questionnaire. I have some concerns about the wording."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, really? Are the questions too long? We tried to keep them as brief as possible."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "The length is fine. But look at question four. It uses quite emotional language. You need to ensure your phrasing is completely neutral, or you'll bias the results."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, I see what you mean. We'll definitely revise that section."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Regarding sample size, we were planning to recruit 50 participants initially."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, I was looking at similar studies, and they usually have around 200. Should we aim for that?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "200 is too ambitious for the time you have. I'd suggest settling on 100. It's statistically significant but still manageable."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Okay, 100 it is. That sounds reasonable."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Before the main study, we need to pilot the survey. I thought about just doing it on the university campus."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But students aren't our main target demographic. What about that online forum for local parents?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Hmm, that might skew the pilot. Let's ask the local health clinic if we can pilot it in their waiting room."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, that's a much better idea. We'll contact them tomorrow."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Now, let's talk about how you'll reach different demographic groups for the main study."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. We've been brainstorming some methods. For elderly patients, we initially considered paper surveys by mail."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "But the response rate for mail is usually terrible. Instead, we've decided to conduct phone interviews with them. It's more personal."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Good choice. What about parents of young children? They're usually very busy."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We thought about face-to-face interviews, but you're right, they really don't have the time."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "So we considered setting up focus groups at local nurseries during pickup times. Wait, no, we realised that would be too chaotic."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yeah, let's stick to online questionnaires for the parents. They can fill them out whenever they have a spare moment."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Makes sense. And healthcare workers?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "They're crucial for understanding vaccine hesitancy from a provider's perspective."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We're going to organize focus groups for them during their lunch breaks. We've already spoken to a hospital administrator about it."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Excellent initiative. For university students, you could just use online questionnaires again."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We could, but they tend to ignore emails from researchers."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I think face-to-face interviews on campus would get us much better qualitative data."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Fair enough, let's do face-to-face for the students. I can handle that part."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "And finally, rural residents? Internet access can be patchy in some of those areas."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. We definitely can't rely on online methods there."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We'll send out paper surveys by mail to those postcodes. It's the most reliable way to reach them, even if it takes a bit longer."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That sounds like a very comprehensive plan. Well done, both of you."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine a cornerstone of modern public health: vaccination. We'll look at how this medical intervention developed, the biological processes that make it work, and finally, the broader community impact known as herd immunity. Let's start by looking back at the historical background. The concept of deliberately exposing someone to a disease to prevent a worse case later isn't new. Long before modern medicine, practitioners in Asia used a technique called variolation. Now, you might think they used a scalpel or a blade, but actually, the standard method involved taking infectious material and gently scraping it into the patient's arm using a needle. It was a crude but often effective way to build resistance. However, the real breakthrough came in the late 18th century with Edward Jenner. He noticed that milkmaids rarely caught smallpox, a devastating disease at the time. Instead of using smallpox material, Jenner extracted fluid from blisters caused by cowpox, a much milder animal virus, and used that to inoculate people. This was the world's first true vaccine. Of course, introducing animal matter into humans wasn't exactly welcomed with open arms. While we might assume people felt relief or gratitude, the initial public reaction was actually characterized by widespread fear. There were even popular cartoons depicting people sprouting cow heads after receiving the treatment. Moving on to the mechanisms of vaccination, how exactly do these treatments protect us? Well, contrary to what some skeptics claim about vaccines being full of dangerous chemicals or toxins, the fundamental principle is quite elegant. What we are actually doing is introducing a harmless pathogen into the body. This might be a dead virus, a weakened one, or just a tiny piece of its genetic code. Once this harmless agent enters the bloodstream, the body's defense mechanisms spring into action. The immune system recognizes the foreign invader and responds by manufacturing specific antibodies. These are specialized proteins designed to lock onto and neutralize that exact threat. But the really clever part of this biological process is what happens after the initial threat is cleared. The immune system doesn't just return to its baseline state. It retains a few specialized cells that act as a sort of biological memory. This means if you are ever exposed to the real, dangerous version of the disease in the future, your body recognizes it instantly and mounts a massive defense before you even feel sick. Now, it's important to note that this protection isn't always permanent. For certain diseases, the immune system's recollection fades over time. In these cases, patients will require a booster. This subsequent dose essentially reminds the immune system of the threat, ensuring that long-term protection is maintained. Finally, let's discuss the concept of herd immunity. This is where individual medical treatments translate into community-wide protection. You see, not everyone can be vaccinated. Some individuals are too young, like newborn babies, and others might have a severely weak immune system due to illness or medical treatments like chemotherapy. For these vulnerable people, their only defense is the invisible shield provided by the people around them. If enough people in a population are vaccinated, the disease simply cannot find enough hosts to spread, and the outbreak stops in its tracks. But what is that magic number? What percentage of the population needs to be vaccinated to achieve this? Well, there isn't one single answer. The required threshold hinges entirely on the disease's transmission rate. For a highly contagious virus like measles, you need about 95% of the population to be immune. For less contagious diseases, the threshold might be closer to 70%. Achieving and maintaining these high levels of coverage is an ongoing challenge for public health officials. While biological factors like viral mutations and waning immunity certainly pose challenges, currently, the most significant threat to maintaining this collective shield is misinformation. The rapid spread of false data through social media has led to increased vaccine hesitancy, causing vaccination rates to drop in certain communities and leading to the resurgence of diseases we thought were largely eradicated. Understanding both the science and the social dynamics is crucial if we are to continue protecting global health."
+   }
+  ]
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "mock": "07",
+ "units": {
+  "70e7b033-2c53-58cb-bfb4-9be8f87e1f3b": {
+   "1": {
+    "why": "Daniel gives his surname and spells it out, including the double T at the end.",
+    "where": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "He begins one number, then stops because he does not know his new work phone and gives his personal one.",
+    "where": "Use my personal one. It's 07745 239 881."
+   },
+   "3": {
+    "why": "Premium allows entry at any time, but he will come in the mornings and chooses the cheaper daytime option.",
+    "where": "Put me down for the Off-peak one."
+   },
+   "4": {
+    "why": "Fifty pounds is the usual joining fee; this week's spring promotion cuts it to a lower figure.",
+    "where": "it's reduced to twenty-five"
+   },
+   "5": {
+    "why": "He found spinning too intense at his old gym, so he picks another class to help his flexibility.",
+    "where": "I think yoga would be much better for my flexibility"
+   },
+   "6": {
+    "why": "Hiring a locker costs a yearly fee, which he wants to avoid, so he will bring something to lock one.",
+    "where": "so I'll just bring a padlock with me"
+   },
+   "7": {
+    "why": "Tuesday is his first answer, but a dentist appointment that afternoon makes him switch to another day.",
+    "where": "Let's make it Thursday instead."
+   },
+   "8": {
+    "why": "The 6.30 slot is too late for him, and he accepts the slightly earlier one offered.",
+    "where": "there's actually an earlier one at 6.15"
+   },
+   "9": {
+    "why": "There is no yearly contract. Ninety days was the rule at his old gym, not at this one.",
+    "where": "we do require one month of notice if you decide to leave"
+   },
+   "10": {
+    "why": "A friend and a flyer are suggested, but he says it was neither: he heard an advert while driving.",
+    "where": "I heard your advert on the radio"
+   }
+  },
+  "5f8aeef4-7f64-567d-ad4d-5b3decd7c65e": {
+   "11": {
+    "why": "The basement is out of date. From the entrance turn left; it is the second room on the right, after the gym.",
+    "where": "turn left, and it's the second room on your right"
+   },
+   "12": {
+    "why": "The repair team's office is the small corner room behind reception, reached by walking past the main staircase.",
+    "where": "it's the small room tucked directly in the corner"
+   },
+   "13": {
+    "why": "The security desk is the big round counter in the centre of the foyer, seen as soon as you come in.",
+    "where": "a large circular counter right in the middle of the main foyer"
+   },
+   "14": {
+    "why": "The room beside the cafe is the noisy IT suite. Quiet study is at the far end of the east corridor.",
+    "where": "down the east corridor, right at the very end, past the lifts"
+   },
+   "15": {
+    "why": "From the main entrance go right; the large room is on the left, facing the dining hall.",
+    "where": "It's the large room on your left, directly opposite the dining hall."
+   }
+  },
+  "9d7359b1-a61e-5c09-ac68-c67d3f78675e": {
+   "16": {
+    "why": "Midnight is the weekend time; on weekdays the quiet period starts an hour earlier.",
+    "where": "During the week, our quiet hours begin at 11 pm."
+   },
+   "17": {
+    "why": "Meeting friends in the courtyard is fine, but this is banned there at all times because sound reaches the bedrooms.",
+    "where": "playing music out there is strictly forbidden at all times"
+   },
+   "18": {
+    "why": "Residents should not email the manager; ordinary faults are reported through something downloaded to a phone.",
+    "where": "you need to log the issue using the hall app"
+   },
+   "19": {
+    "why": "The example of an emergency given is a leak in your bathroom, so the word before \"leak\" is needed.",
+    "where": "for example, a water leak in your bathroom"
+   },
+   "20": {
+    "why": "Doors lock by themselves, but students forget something in ground and first-floor rooms that must be closed when leaving.",
+    "where": "you must make sure your window is completely closed and locked"
+   }
+  },
+  "2153eb2f-ae0c-5ec9-a13f-8fedffe1b942": {
+   "21": {
+    "why": "Vocabulary size has been studied many times, so they will look at how children mix two languages in one sentence.",
+    "where": "we've decided to focus on code-switching"
+   }
+  },
+  "fc8ac25b-7d85-5983-bc04-2d22f062a17c": {
+   "22": {
+    "why": "Finding families is not the issue. Three and seven year olds think so differently that results become unreliable.",
+    "where": "You need to reduce the number of variables to get reliable results."
+   }
+  },
+  "50521834-ff4e-5531-ba15-67f1e2de74b5": {
+   "23": {
+    "why": "A lab might make children shy and a playground is noisy, so parents will film them where they live.",
+    "where": "we're going to ask parents to set up video recordings at home"
+   }
+  },
+  "2ac8b922-838a-51e7-8111-b3d6c5294969": {
+   "24": {
+    "why": "Translation was expected to be the issue, but parents speak English; the draft's difficult language was the fault.",
+    "where": "our draft was far too complex"
+   }
+  },
+  "2e413f99-0eeb-5f63-b0b9-de7650efcbee": {
+   "25": {
+    "why": "Next Friday is for the literature review and month end for data collection; the ethics paperwork is due earlier.",
+    "where": "your paperwork must be in by Wednesday at the latest"
+   }
+  },
+  "9a94e6a4-adff-5416-b44d-c5883b932467": {
+   "26": {
+    "why": "A paper suggests school friends matter more than brothers or sisters, so they remove this one to shorten the survey.",
+    "where": "we've decided to drop that one entirely"
+   },
+   "27": {
+    "why": "At first it was only background information, but they now see it as central to how children switch languages.",
+    "where": "we realised it needs to be a primary focus of the analysis"
+   },
+   "28": {
+    "why": "It cannot be the main variable because parents estimate it badly, but it still adds useful context.",
+    "where": "gather some basic data on it as a secondary factor"
+   },
+   "29": {
+    "why": "Families come from one similar neighbourhood, so there would be too little difference to compare.",
+    "where": "So we're going to exclude it completely."
+   },
+   "30": {
+    "why": "Daycare data will be collected to check for links, while the parents' language remains the main focus.",
+    "where": "but keep it as a secondary factor"
+   }
+  },
+  "1ccb63b5-da54-582a-9174-b2776743670f": {
+   "31": {
+    "why": "The lecturer names temperature first and then this second factor, rejecting the common idea that pressure matters most.",
+    "where": "it's actually the salt that primarily dictates density"
+   },
+   "32": {
+    "why": "Freezing leaves salt behind, making polar water so heavy that it sinks all the way down.",
+    "where": "it drops right down to the ocean floor"
+   },
+   "33": {
+    "why": "The sinking water sets up a giant loop, and the lecturer gives the name most used for it today.",
+    "where": "Scientists frequently refer to this massive, interconnected loop as a conveyor belt"
+   },
+   "34": {
+    "why": "Lower heating bills may seem the obvious benefit, but the lecturer says the bigger one is for farming.",
+    "where": "it provides a significantly longer growing season for agriculture"
+   },
+   "35": {
+    "why": "Upwelling carries food for marine plants up from the depths, and those plants support large numbers of fish.",
+    "where": "it brings with it a wealth of nutrients from the deep ocean"
+   },
+   "36": {
+    "why": "Currents take in warmth from the sun at the equator and carry it towards the poles.",
+    "where": "they are responsible for distributing heat around the globe"
+   },
+   "37": {
+    "why": "The melting Greenland ice pours water without salt into the North Atlantic, where it stays on top.",
+    "where": "This is dumping massive quantities of fresh water into the North Atlantic."
+   },
+   "38": {
+    "why": "Fossil records are mentioned, but researchers are said to rely mainly on frozen cylinders drilled from glaciers.",
+    "where": "they primarily study ice cores"
+   },
+   "39": {
+    "why": "Buoys were the old source and gave limited data; the best information now comes from instruments in orbit.",
+    "where": "the most comprehensive data comes from satellites"
+   },
+   "40": {
+    "why": "There is already plenty of raw data; what is missing is better computer programs that imitate the climate.",
+    "where": "what we urgently require are more sophisticated computer models"
+   }
+  },
+  "254c5886-cbd1-53e2-b656-41e45d87a43a": {
+   "1": {
+    "why": "The passage says the method has hardly altered in hundreds of years, which is the opposite of changing considerably.",
+    "where": "The process has changed little over the centuries."
+   },
+   "2": {
+    "why": "Traditional plant fibres are described as long, while the wood pulp used in most commercial paper has shorter ones.",
+    "where": "The key advantage of these materials lies in their long fibres"
+   },
+   "3": {
+    "why": "The writer says the machine should beat the fibres and specifically not cut them into pieces.",
+    "where": "The goal of this stage is to beat the fibres, not cut them."
+   },
+   "4": {
+    "why": "The deckle is a removable frame on top of the mould, and it produces the feathered border of handmade sheets.",
+    "where": "leaving the distinctive feathered or \"deckle edge\""
+   },
+   "5": {
+    "why": "Japan is mentioned for the kozo plant, but the passage never says which country makes the most handmade paper.",
+    "where": "the inner bark of the kozo plant is a favoured source"
+   }
+  },
+  "f7fd1316-e6f4-5276-937e-5bd529c8bde8": {
+   "6": {
+    "why": "Wood pulp has fibres that are not as long as cotton or hemp, so the paper made is weaker.",
+    "where": "the shorter fibres of wood pulp result in a weaker paper"
+   },
+   "7": {
+    "why": "Beating makes tiny threads stick out from the fibre surfaces, giving them more area to join together.",
+    "where": "causes the fibres to fray and develop microscopic fibrils"
+   },
+   "8": {
+    "why": "The last sentence of the paragraph about dipping the mould gives the name of the feathered border in quotation marks.",
+    "where": "leaving the distinctive feathered or \"deckle edge\""
+   },
+   "9": {
+    "why": "The passage names the delicate move from mould to felt with a single special word.",
+    "where": "This delicate transfer process is known as couching."
+   }
+  },
+  "463e3cdd-c07a-5b19-aea8-3578856c2e19": {
+   "10": {
+    "why": "Plants such as cotton and hemp make strong sheets because their threads are long and lock into each other.",
+    "where": "The key advantage of these materials lies in their long fibres"
+   },
+   "11": {
+    "why": "The softened fibres go into a machine named in the passage, where they are beaten for several hours.",
+    "where": "placed in a machine called a Hollander beater"
+   },
+   "12": {
+    "why": "The press removes much of the remaining water, and the passage gives the upper figure.",
+    "where": "sometimes up to 60%"
+   },
+   "13": {
+    "why": "Starch and synthetic products are modern choices too; the one named as common in the past is different.",
+    "where": "Historically, gelatin was a common sizing agent"
+   }
+  },
+  "5756ddb2-af96-5e57-b352-44874173eb41": {
+   "14": {
+    "why": "Paragraph E describes the same technology helping comfort while also making staff feel watched and always connected.",
+    "where": "this technological integration is not without its potential downsides"
+   },
+   "15": {
+    "why": "Paragraph C explains activity-based working, which offers quiet zones, project rooms, lounges and booths.",
+    "where": "This strategy provides a diverse ecosystem of spaces"
+   },
+   "16": {
+    "why": "Paragraph F mentions both the high cost of redesign and the danger of hiding a poor workplace culture.",
+    "where": "The high upfront costs of a major redesign can be prohibitive"
+   },
+   "17": {
+    "why": "Paragraph B gives Attention Restoration Theory: nature lets our ability to concentrate recover.",
+    "where": "linked to Attention Restoration Theory"
+   }
+  },
+  "97dd9207-5ee4-565d-a885-c240f38188fe": {
+   "18": {
+    "why": "The approach rests on a natural bond between people and nature. Directed attention recovers; it is not what nature engages.",
+    "where": "founded on the principle of humanity’s innate connection to nature"
+   }
+  },
+  "f58f365a-5872-539e-a45c-c791da869756": {
+   "19": {
+    "why": "Different spaces exist so that staff can pick the one that suits their current task and state of mind.",
+    "where": "to empower employees to choose an environment that best suits"
+   }
+  },
+  "f5717a54-8de8-5a38-a840-f9690ffe6b71": {
+   "20": {
+    "why": "Sensors that improve airflow may feel like spying, and being watched can reduce trust and raise stress.",
+    "where": "This feeling of being watched can erode trust and increase stress."
+   }
+  },
+  "2e9bcad0-5842-585e-9154-bfd880686f82": {
+   "21": {
+    "why": "Cost and differing tastes are real challenges, but the writer calls hiding cultural problems perhaps the greatest risk.",
+    "where": "Perhaps the greatest risk is that a focus on physical space"
+   }
+  },
+  "21197b05-e922-5ab3-b784-0f26f5861e2d": {
+   "22": {
+    "why": "The open-plan office is criticised for distractions that raise this mental burden, described with two words.",
+    "where": "can hinder focused work and elevate cognitive load"
+   },
+   "23": {
+    "why": "Cafes, lounges and staircases aim to make people meet, building a feeling that online work struggles to copy.",
+    "where": "create a vibrant sense of community"
+   },
+   "24": {
+    "why": "The passage says sensors can keep watching and adjusting one condition of the air in the building.",
+    "where": "sophisticated sensors can continuously monitor and adjust air quality"
+   },
+   "25": {
+    "why": "Staff may see the sensors as a way of being watched; the passage uses one noun for this.",
+    "where": "can be perceived as tools for surveillance"
+   },
+   "26": {
+    "why": "Paragraph F lists what firms measure, including how many staff stay and how often people are absent.",
+    "where": "tracking data on employee retention, absenteeism rates"
+   }
+  },
+  "daabacf3-87ef-5a44-be99-95bd42c16c91": {
+   "33": {
+    "why": "The writer agrees typing is far better for producing and sharing text in professional and academic settings.",
+    "where": "the keyboard is vastly superior to the pen"
+   },
+   "34": {
+    "why": "The writer wants both skills combined and rejects choosing one over the other, so no priority is claimed.",
+    "where": "It forces a choice between tradition and progress where none is necessary."
+   },
+   "35": {
+    "why": "The passage discusses cutting handwriting lessons but says nothing about when handwriting quality started to get worse.",
+    "where": "a noticeable trend of reducing or even eliminating instruction in cursive writing"
+   },
+   "36": {
+    "why": "The final paragraph says its worth lies not in speed but in what it does for learning and thinking.",
+    "where": "in its unique contribution to the cognitive processes of learning and thinking"
+   }
+  },
+  "62d056e5-4468-56fd-9712-5df0a36e8a8b": {
+   "37": {
+    "why": "Writing by hand creates a separate movement for each letter and improves memory more than pressing keys does.",
+    "where": "The brain, it seems, remembers what the hand has done."
+   }
+  },
+  "cdd09528-97fe-5bb6-8242-a674604294e9": {
+   "38": {
+    "why": "The writer calls it a mistake to treat handwriting and typing as an either/or choice.",
+    "where": "the framing of the issue as a rigid dichotomy"
+   }
+  },
+  "6b24a400-0bed-525b-a804-84e287455c7b": {
+   "39": {
+    "why": "Policy makers assume handwriting is only for communicating, and so overlook its benefits for thinking. Some teaching still remains.",
+    "where": "flawed premise that handwriting's only purpose is communication"
+   }
+  },
+  "a530db77-b223-51db-8413-49b7f2748bb0": {
+   "40": {
+    "why": "The task is not to pick a winner but to understand and develop what each tool does best.",
+    "where": "to understand and cultivate the distinct strengths of each"
+   }
+  },
+  "bb4c0d96-76d7-543d-8185-fb00074e20a2": {
+   "27": {
+    "why": "The paragraph accepts the case for keyboards: typing is faster, and digital files are easier to search, store and share. It admits this strength before the counter-argument begins.",
+    "where": "for producing, editing, and disseminating text, the keyboard is vastly superior to the pen"
+   },
+   "28": {
+    "why": "The whole paragraph explains how writing by hand helps the brain to remember and understand. Heading vii is tempting, but that is about young children, who come in the next paragraph.",
+    "where": "the act of manually producing information enhances memory retention"
+   },
+   "29": {
+    "why": "The paragraph is about young learners: how learning to write builds motor control, coordination and the brain circuits used for thinking and language.",
+    "where": "The developmental implications, particularly for young learners, are also significant."
+   },
+   "30": {
+    "why": "The writer says that treating the question as handwriting versus typing is a mistake, and suggests teaching both. That is a false opposition between two skills.",
+    "where": "This 'either/or' approach is fundamentally misleading."
+   },
+   "31": {
+    "why": "The paragraph shows what happens when schools believe handwriting is only for communication: cursive lessons are cut and long-term benefits are lost. Cursive is only the example, so heading vi is too narrow.",
+    "where": "They represent a short-sighted trade-off, prioritizing immediately measurable efficiencies over the less visible, long-term cognitive benefits that the practice confers."
+   },
+   "32": {
+    "why": "The final paragraph gives handwriting a new purpose today: it is not a rival to the keyboard in speed, but a tool for thinking and learning.",
+    "where": "A re-evaluation of handwriting's role is therefore essential"
+   }
+  }
+ }
+}

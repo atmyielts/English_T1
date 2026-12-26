@@ -1,0 +1,349 @@
+{
+ "mock": "35",
+ "units": {
+  "8765c61f-827e-5cc2-ba09-1f85f487f3f2": {
+   "1": {
+    "why": "He gives this as his surname and spells each letter for the receptionist.",
+    "where": "My surname is Hawley. I'll spell that for you"
+   },
+   "2": {
+    "why": "Asked about the property he is leaving, he reads out its postcode.",
+    "where": "my current postcode is WA14 2RQ"
+   },
+   "3": {
+    "why": "Saturday the 15th was his first idea, but his lease ends earlier, so he needs a Thursday.",
+    "where": "I need the move to happen on Thursday the 12th"
+   },
+   "4": {
+    "why": "It hangs in the hallway and needs professional wrapping, so the company will bring extra bubble wrap.",
+    "where": "I have a large mirror in the hallway"
+   },
+   "5": {
+    "why": "He will pack books and clothes in the bedrooms himself; he only wants help where the plates and glasses are.",
+    "where": "so I'd like you to do the kitchen"
+   },
+   "6": {
+    "why": "Two levels are offered, Standard or Premium, and he says the cheaper one is enough.",
+    "where": "I think the Standard policy will be perfectly adequate"
+   },
+   "7": {
+    "why": "The first total of 450 left out the VAT on packing; after adding it, the figure rises.",
+    "where": "It actually comes to £480"
+   },
+   "8": {
+    "why": "He corrects the last digit because he has a new phone: it ends in 400, not 401.",
+    "where": "So that's 07789 552 400"
+   },
+   "9": {
+    "why": "Mornings are taken up by meetings, so he asks to be called later in the day.",
+    "where": "the evening would definitely be the best time"
+   },
+   "10": {
+    "why": "Asked how he found the firm, he says he caught an advert while driving home.",
+    "where": "I heard your advert on the radio"
+   }
+  },
+  "b76168b6-fa07-5fdd-9c02-d83f919c5ec8": {
+   "11": {
+    "why": "Holding furniture up near the chest strains the back, so the load should stay at middle-body height.",
+    "where": "keep the load close to your waist"
+   },
+   "12": {
+    "why": "Yellow tape was the old system; now heavy two-person items carry a red mark that is easier to see.",
+    "where": "they are marked with a red sticker on the packaging"
+   },
+   "13": {
+    "why": "The code on the side is scanned; the square QR code on top belongs to the manufacturer.",
+    "where": "you need to scan the barcode"
+   },
+   "14": {
+    "why": "Shipping labels can be swapped by mistake, so the address is compared with this document instead.",
+    "where": "matches the invoice exactly"
+   },
+   "15": {
+    "why": "The daily logbook is not official enough, so the driver must sign this before leaving.",
+    "where": "make sure the driver signs the receipt"
+   }
+  },
+  "0480d495-e79b-595c-838c-778fc0fbe132": {
+   "16": {
+    "why": "Walking up the central aisle, it is on the left, the next area after the manager's office.",
+    "where": "Just past that, the next area on the left is Customer Orders"
+   },
+   "17": {
+    "why": "It is on the right side of the aisle, just beyond the fenced section for expensive goods.",
+    "where": "Just past that fenced area, still on the right"
+   },
+   "18": {
+    "why": "Go to the back wall at the end of the central aisle, then into the far left corner.",
+    "where": "head into the far left corner"
+   },
+   "19": {
+    "why": "These are against the back wall, between the charging point and the rear exit doors in the middle.",
+    "where": "right between the charging station and the rear exit doors"
+   },
+   "20": {
+    "why": "It is on the back wall in the far right corner; the front seating is only for drivers.",
+    "where": "against the back wall, but in the far right corner"
+   }
+  },
+  "3430ef35-521c-5167-9e7b-a8f29cfc8d9c": {
+   "21": {
+    "why": "A lost parcel started the idea, but they chose the topic because the last stage costs more than half of shipping.",
+    "where": "the final leg accounts for over fifty percent of total shipping expenses"
+   }
+  },
+  "36d81534-e074-5950-901b-22b771111303": {
+   "22": {
+    "why": "They concentrate on parcels that cannot be handed over, for example when nobody is home, which means a second trip.",
+    "where": "We're focusing entirely on failed deliveries"
+   }
+  },
+  "1a69391d-f196-52ce-9aff-c1c07e3b1e1c": {
+   "23": {
+    "why": "Company records were the first idea, but firms will not share them, so they will question customers instead.",
+    "where": "distribute a questionnaire to online shoppers"
+   }
+  },
+  "3e0bbe5e-a1f0-5853-91a0-8d3a2dc43f97": {
+   "24": {
+    "why": "Dr. Aris calls the rural and city comparison too broad and asks for this regulatory topic instead.",
+    "where": "you really must include a section on environmental impacts"
+   }
+  },
+  "c8c49a98-335e-592e-8c77-b197d64c357f": {
+   "25": {
+    "why": "StatPro handles spatial data badly, so they pick the program designed for mapping delivery zones.",
+    "where": "I think we should use LogiMetrics instead"
+   }
+  },
+  "3cd1ce04-131e-59b6-96bb-712a4feccb50": {
+   "26": {
+    "why": "Better routes mean fewer miles, and the main thing companies measure is how much fuel is saved.",
+    "where": "how it minimizes fuel consumption"
+   },
+   "27": {
+    "why": "A student guesses theft, but the other says the map mainly stops customers worrying and phoning to ask.",
+    "where": "it reduces customer anxiety"
+   },
+   "28": {
+    "why": "Customers who pick a one-hour slot are more likely to be home, so fewer deliveries fail.",
+    "where": "that directly decreases missed deliveries"
+   },
+   "29": {
+    "why": "Parcels stay locked until the customer enters a code, instead of lying outside on a porch.",
+    "where": "Their main KPI is that they prevent parcel theft"
+   },
+   "30": {
+    "why": "They may not be faster, but they cut the company's carbon emissions and meet new rules.",
+    "where": "It lowers the carbon footprint of the logistics company"
+   }
+  },
+  "2715b9a9-18be-5ddd-b2ce-70cc50f23e1c": {
+   "31": {
+    "why": "Navigation technology is the tempting idea, but the real limit was that dockworkers moved every item by hand.",
+    "where": "constrained by its high reliance on manual labour"
+   },
+   "32": {
+    "why": "Breakages happened often, but what hurt merchants most was goods going missing as many hands touched them.",
+    "where": "the frequent theft of valuable goods"
+   },
+   "33": {
+    "why": "Ships could cross an ocean fairly quickly and then wait weeks at the dockside.",
+    "where": "vessels spent excessive time in port"
+   },
+   "34": {
+    "why": "The idea came from the owner of a road haulage business, not from a shipbuilder or naval architect.",
+    "where": "a trucking company owner named Malcolm McLean"
+   },
+   "35": {
+    "why": "Strong materials were not enough; countries had to agree on sizes so boxes fitted ships, trains and trucks.",
+    "where": "a strict international agreement on standard dimensions"
+   },
+   "36": {
+    "why": "Old dockside equipment could not lift full containers, so new machines for this job had to be designed.",
+    "where": "specialized lifting machinery had to be engineered"
+   },
+   "37": {
+    "why": "Insurance also fell, but the big change was that moving cargo became far cheaper.",
+    "where": "the massive drop in freight costs"
+   },
+   "38": {
+    "why": "Factories did not move closer to raw materials; they went where workers were paid less.",
+    "where": "factories relocated to areas with lower wages"
+   },
+   "39": {
+    "why": "Reliable shipping timetables let parts arrive exactly when the assembly line needs them.",
+    "where": "allowed for the development of just-in-time delivery systems"
+   },
+   "40": {
+    "why": "Underwater noise worries biologists, but the most urgent harm named is what burning heavy fuel oil releases.",
+    "where": "the staggering increase in emissions from marine vessels"
+   }
+  },
+  "94d57153-18f2-5df7-bb44-4fd69d93f45b": {
+   "1": {
+    "why": "The link between land, animals and the finished cheese is said to give it its special character.",
+    "where": "This direct link between the land, the animals, and the final product"
+   },
+   "2": {
+    "why": "Heating kills harmful bacteria, and some say it removes microbes that add flavour, so it does not improve taste.",
+    "where": "it also removes beneficial microbes that contribute to flavour"
+   },
+   "3": {
+    "why": "Vegetable rennet is described as widely used, but nothing says which kind is used more.",
+    "where": "vegetable-based and microbial rennets are now also widely used"
+   },
+   "4": {
+    "why": "Salt does several jobs: it helps preserve the cheese, draws out whey and controls the starter cultures.",
+    "where": "Salt is not just for taste"
+   },
+   "5": {
+    "why": "The text describes the hard work and rewards of small farms but says nothing about government money.",
+    "where": "Making cheese on a small family farm is a labour-intensive process"
+   }
+  },
+  "080dd49a-7430-51f6-bce6-09e2b3ab5255": {
+   "6": {
+    "why": "What cows, goats or sheep eat changes how their milk tastes.",
+    "where": "The diet of these animals has a significant impact"
+   },
+   "7": {
+    "why": "Starter cultures change the milk sugar into this substance, which makes the milk more acidic.",
+    "where": "converting the milk sugar (lactose) into lactic acid"
+   },
+   "8": {
+    "why": "Big cubes lose less whey, so the cheese stays soft; tiny pieces are cut for hard, dry cheese.",
+    "where": "cut into much larger cubes"
+   },
+   "9": {
+    "why": "Salt helps preserve cheese by holding back the organisms that would make it go bad.",
+    "where": "preservation by inhibiting spoilage bacteria"
+   }
+  },
+  "bb076fef-13d3-530c-9db4-8415f10f5d8a": {
+   "10": {
+    "why": "Plant-based kinds are common now, but rennet once came from this part of young ruminants.",
+    "where": "rennet was sourced from the stomachs of young ruminant animals"
+   },
+   "11": {
+    "why": "The cubes are sometimes two to three centimetres wide, and the question asks for the largest.",
+    "where": "sometimes two to three centimetres wide, to retain moisture"
+   },
+   "12": {
+    "why": "For centuries this leftover liquid was used as animal feed.",
+    "where": "this byproduct was simply fed to farm animals"
+   },
+   "13": {
+    "why": "The cellar is kept cool, in this range, with damp air so the cheese does not dry too fast.",
+    "where": "kept at around 10-13°C with high humidity"
+   }
+  },
+  "f837abf5-fcd6-5cfb-a617-babdc9268467": {
+   "14": {
+    "why": "Posters and local newspapers are set against today's social media, email newsletters and online ticketing.",
+    "where": "Historically, promotional efforts were straightforward and geographically focused"
+   },
+   "15": {
+    "why": "New or challenging scripts are said to risk smaller audiences, which means losing money.",
+    "where": "it carries the financial risk of a smaller turnout"
+   },
+   "16": {
+    "why": "The end of this paragraph warns that too much technology or extra activity can weaken the live experience.",
+    "where": "diluted by too much technological or supplementary intervention"
+   },
+   "17": {
+    "why": "Sponsors and grants may require certain activities, such as free youth tickets or workshops.",
+    "where": "This external revenue can subsidise ticket prices and sometimes mandate"
+   }
+  },
+  "661d9875-8483-5d67-b1dd-8ec4606e73a4": {
+   "18": {
+    "why": "Old methods still have some value, so they are not dropped; online tools are added alongside them.",
+    "where": "complementing rather than entirely replacing older strategies"
+   }
+  },
+  "2a48e399-d511-5e70-b031-a0d5c99d5136": {
+   "19": {
+    "why": "Familiar shows bring money but risk dullness; new work draws new people but may sell fewer seats.",
+    "where": "balancing commercially safe productions with more artistically ambitious"
+   }
+  },
+  "55ab0128-7687-5e48-956b-071825194cfa": {
+   "20": {
+    "why": "Shows in parks and libraries can catch people walking past, giving them an easy first taste of theatre.",
+    "where": "capture the attention of casual passers-by"
+   }
+  },
+  "6eaffe01-13dd-5568-b883-563e13385646": {
+   "21": {
+    "why": "Some people come for a raw, genuine feeling, which too much added technology can weaken.",
+    "where": "a quality that can be diluted by too much technological"
+   }
+  },
+  "d82b38ce-7938-5253-bcd3-12dd73c62548": {
+   "22": {
+    "why": "Instead of waiting for audiences, many groups now go out to local people.",
+    "where": "proactive community engagement"
+   },
+   "23": {
+    "why": "Sessions in acting and stagecraft are offered to people who want to perform.",
+    "where": "running practical workshops in acting or stagecraft"
+   },
+   "24": {
+    "why": "Parks, libraries and community centres are not normal theatres, so people passing by may stop and watch.",
+    "where": "staging performances in non-traditional venues"
+   },
+   "25": {
+    "why": "Images thrown onto the stage can change the scenery easily.",
+    "where": "dynamic on-stage projections for versatile sets"
+   },
+   "26": {
+    "why": "The director can speak to the audience before the play starts.",
+    "where": "hosting pre-show talks with the director"
+   }
+  },
+  "f2635eb3-bb95-5c08-8835-671f3583bd6f": {
+   "33": {
+    "why": "The writer says money often decides which activities a student can do: rich and poorer students get different years.",
+    "where": "often dictated by socioeconomic status"
+   },
+   "34": {
+    "why": "The writer argues the opposite: packaged trips give a cleaned-up version that can damage what is genuine.",
+    "where": "can undermine the very authenticity"
+   },
+   "35": {
+    "why": "The text speaks of young people in the Western world generally and never compares Britain with Australia.",
+    "where": "many young people in the Western world"
+   },
+   "36": {
+    "why": "First-year results may improve, but the writer doubts the advantage lasts as degree pressures return.",
+    "where": "evidence for a sustained long-term advantage is less conclusive"
+   }
+  },
+  "989b97fd-d3cc-577a-84e5-650827dc89d7": {
+   "37": {
+    "why": "While richer students pay for travel and programmes, others may only be able to do a local job with low wages to save for tuition. Loans and free places are not mentioned.",
+    "where": "may be limited to low-wage local employment simply to save money for tuition"
+   }
+  },
+  "1077b36e-cd9a-5064-8fb0-a8d637c37fb9": {
+   "38": {
+    "why": "The writer says these travellers can stay in a \"bubble\" with each other. The trips do offer safety, and their value to local people is doubted, so B and C are wrong.",
+    "where": "Participants may find themselves in a bubble with other travellers"
+   }
+  },
+  "2e2b5471-a521-5949-8f0b-0cd55fd9d3c6": {
+   "39": {
+    "why": "Paid work, an internship or local volunteering can teach the same lessons, and they also let a young person get to know people in a profession.",
+    "where": "allowing a young person to develop professional networks and save money"
+   }
+  },
+  "02994ca2-7d13-54ca-a664-c090c00f9495": {
+   "40": {
+    "why": "The conclusion says a gap year suits some people and not others, depending on money, mental readiness and planning. The writer never says it is generally a bad choice, so option D is wrong.",
+    "where": "Its value is highly contingent on individual circumstances"
+   }
+  }
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "mock": "22",
+ "units": {
+  "d497b4b2-fe5c-5cfa-8866-503f18931dc2": {
+   "1": {
+    "why": "Mark gives his surname and spells it letter by letter, and the secretary repeats it back to him.",
+    "where": "It's Fawcett. That's F A W C E T T."
+   },
+   "2": {
+    "why": "The number ending 612 is his work phone. He corrects himself and gives the personal one, ending 622.",
+    "where": "Let me give you my personal one. It's 07789 445 622."
+   },
+   "3": {
+    "why": "The secretary offers a type of membership for hobbyists, and Mark says that is the one he wants.",
+    "where": "Put me down for the Associate one."
+   },
+   "4": {
+    "why": "A special group meets on Thursdays, but he works late then, so the usual Associate day suits him.",
+    "where": "the Wednesday sessions will be much better for me"
+   },
+   "5": {
+    "why": "Sixty-five is the normal yearly price, but joining before the end of the month gets the lower one on the flyer.",
+    "where": "So it's fifty-five pounds."
+   },
+   "6": {
+    "why": "He asks about lighting, but that workshop was last month. The next one is about something else.",
+    "where": "The upcoming one is focused on composition"
+   },
+   "7": {
+    "why": "Portraits were the first idea for the competition, but the committee changed it to a different theme.",
+    "where": "the committee decided on movement instead"
+   },
+   "8": {
+    "why": "No special equipment is needed, only a basic camera, though members are advised to bring one extra item.",
+    "where": "We just recommend bringing a tripod if you have one."
+   },
+   "9": {
+    "why": "Asked where meetings are held, the secretary says the club rents a room in this building in the town centre.",
+    "where": "We rent a room at the library"
+   },
+   "10": {
+    "why": "The 14th of May was the first plan, but the session was delayed by a week.",
+    "where": "So it'll be the 21st of May."
+   }
+  },
+  "429c950f-64e3-52e3-8064-3f30034b7b83": {
+   "11": {
+    "why": "Staff used to leave big parcels on the counter and must not carry them to the back room; bins behind the desk are used.",
+    "where": "place them straight into the blue bins behind your desk"
+   }
+  },
+  "f3c4fa6f-42df-5742-b350-eb7320cade68": {
+   "12": {
+    "why": "No extra counter can be opened and a manager is only for difficult customers, so simple tasks go to the machines.",
+    "where": "actively direct customers to the self-service kiosks"
+   }
+  },
+  "8ccf4c61-b9bb-529c-93d6-00436829d1f8": {
+   "13": {
+    "why": "Weighing matters, but even before that staff must make sure this form is attached and completed correctly.",
+    "where": "you must ensure the customs declaration form is attached"
+   }
+  },
+  "c5c6b096-e71e-5763-b360-0b53a5c5fc0f": {
+   "14": {
+    "why": "Cash is still accepted and receipts still need asking about. The real change is a higher limit for tapping cards.",
+    "where": "the contactless limit has increased"
+   }
+  },
+  "4561c700-ab0f-5942-b492-c33b3dff46bc": {
+   "15": {
+    "why": "Supervisors empty the drawers and the manager locks the door, so the staff member's own duty is about the computer.",
+    "where": "ensure you log out of the computer terminal"
+   }
+  },
+  "700ea81b-ca15-5f4a-91f3-02801fe56775": {
+   "16": {
+    "why": "The office closes at 5.00, but parcels needing next-day arrival must be in half an hour earlier.",
+    "where": "the cut-off time for the next-day guarantee is actually 4.30"
+   },
+   "17": {
+    "why": "The bright yellow sticker belongs to the old system; now something else goes on the top right corner of the box.",
+    "where": "the new system requires you to attach a barcode"
+   },
+   "18": {
+    "why": "Insurance is optional, but staff must not accept a fragile parcel unless it is properly wrapped and protected.",
+    "where": "you must insist on adequate packaging"
+   },
+   "19": {
+    "why": "The paper form is no longer needed, but customers have to bring printed pictures for staff to check.",
+    "where": "they must bring physical photographs"
+   },
+   "20": {
+    "why": "A bank card or signature is not enough to buy currency; official proof such as a passport is required.",
+    "where": "you must ask for ID"
+   }
+  },
+  "b8a3f0cc-e940-5f76-8c48-e219c2ad4b1b": {
+   "21": {
+    "why": "Car listeners seemed easy to find, but what really interested them was a report about how loyal local audiences are.",
+    "where": "local radio has surprisingly high listener retention"
+   }
+  },
+  "1f0f6272-23c5-5ca0-9a43-3e675e848f6c": {
+   "22": {
+    "why": "There were plenty of general broadcasting studies, but nearly all looked at large national stations, not community ones.",
+    "where": "almost everything we read focused on national networks"
+   }
+  },
+  "b68771ae-49bb-5746-b56c-c474a928c42c": {
+   "23": {
+    "why": "Social media adverts might miss older listeners, so they will use printed notices where managers have agreed.",
+    "where": "we're going to put up flyers on community center noticeboards"
+   }
+  },
+  "63647710-69bc-59fb-b734-2e4802d38bc5": {
+   "24": {
+    "why": "Fifty interviews would mean too much transcribing, so the tutor suggests a smaller number that can be studied closely.",
+    "where": "You'd be better off reducing it to thirty"
+   }
+  },
+  "16270015-3013-5a7d-8c27-b22e4bcfc549": {
+   "25": {
+    "why": "The university recorders are booked and dictaphones were rejected, so they will use software on a phone.",
+    "where": "we've decided to just use a specialized smartphone app"
+   }
+  },
+  "1afef1fc-8942-52ae-8ace-6737788610ed": {
+   "26": {
+    "why": "The problem is the word 'regularly', which people understand differently, so the question must say exactly what is meant.",
+    "where": "You need to clarify the wording"
+   },
+   "27": {
+    "why": "As written, people would only answer yes or no. Asking what they think invites a real discussion.",
+    "where": "So we need to make it open-ended"
+   },
+   "28": {
+    "why": "It asks two things at once, about listening and buying, so it should be split, not cut.",
+    "where": "You should break it into two questions"
+   },
+   "29": {
+    "why": "The podcast comparison is interesting but off the topic of community connection, so it should be removed.",
+    "where": "I'd strongly advise you to delete it entirely"
+   },
+   "30": {
+    "why": "Personal details are still needed, but asking first can feel like questioning by police, so ask once people are relaxed.",
+    "where": "just move it to the end of the interview"
+   }
+  },
+  "900738e6-413e-5039-bdb5-ebd64efeddc4": {
+   "31": {
+    "why": "The lecturer says the early aim was not sending voices or music but this, over long distances without any cables.",
+    "where": "their primary goal was sending a warning signal across long distances"
+   },
+   "32": {
+    "why": "The military might be your guess, but the lecturer says ships were the first large users, for safety at sea.",
+    "where": "it was the shipping industry that first embraced his invention"
+   },
+   "33": {
+    "why": "Mountains and buildings were not necessarily the problem; electrical noise in the atmosphere broke up messages, especially in storms.",
+    "where": "constantly disrupted by static electricity in the atmosphere"
+   },
+   "34": {
+    "why": "Former soldiers did not buy costly new parts; they reused army items that the government was selling cheaply.",
+    "where": "repurposing leftover military equipment"
+   },
+   "35": {
+    "why": "Early programmes were not paid for by adverts. Manufacturers funded them so that people would buy something to hear them with.",
+    "where": "simply to drive up the sale of receivers"
+   },
+   "36": {
+    "why": "Stations were broadcasting over each other, so governments required anyone using a transmitter to get official permission.",
+    "where": "had to obtain a license"
+   },
+   "37": {
+    "why": "Hearing the same events at the same moment during crises made citizens feel together across long distances.",
+    "where": "fostered a profound sense of unity among citizens"
+   },
+   "38": {
+    "why": "News was often allowed only after dark to protect daytime sales and advertising of the printed press.",
+    "where": "a deliberate policy designed to protect the newspaper industry"
+   },
+   "39": {
+    "why": "Special lessons on farming methods, prices and weather were made for people in isolated rural areas.",
+    "where": "specialized instructional broadcasts specifically to assist farmers"
+   },
+   "40": {
+    "why": "Politicians once depended on these people to report speeches; radio let them reach homes without anyone editing the message.",
+    "where": "they could completely bypass journalists"
+   }
+  },
+  "1c512d97-3a52-55f3-b08b-52dd900ce7b1": {
+   "1": {
+    "why": "Light made by the body is used for hunting, for communicating and for hiding, so there are several uses.",
+    "where": "Bioluminescence is not only for hunting"
+   },
+   "2": {
+    "why": "The passage says the eyes are inside the see-through head and look out through it, not on its outside.",
+    "where": "its internal, barrel-shaped eyes can look up"
+   },
+   "3": {
+    "why": "Their jelly-like tissue is mostly water, which hardly compresses, so the deep pressure does not crush them.",
+    "where": "their bodies are composed of gelatinous tissue, which is primarily water"
+   },
+   "4": {
+    "why": "The snailfish holds a depth record, but nothing compares how much cold it can bear with other fish.",
+    "where": "holds the record as the deepest-living fish"
+   },
+   "5": {
+    "why": "It is the opposite: the male is described as tiny and attaches to a much larger female.",
+    "where": "physically fusing with the much larger female"
+   }
+  },
+  "fd0d3dcb-ef60-55a2-8bf0-7e5a2a1b3420": {
+   "6": {
+    "why": "The glowing bulb on her head shines because of tiny living things that live in it.",
+    "where": "produced by symbiotic bacteria living inside the fleshy bulb"
+   },
+   "7": {
+    "why": "These big eyes often have a tube shape and point upwards to collect as much light as possible.",
+    "where": "These are often large, tubular eyes"
+   },
+   "8": {
+    "why": "Instead of a gas-filled bladder, their bodies are made of a jelly-like material that is mainly water.",
+    "where": "their bodies are composed of gelatinous tissue"
+   },
+   "9": {
+    "why": "Using energy slowly lets these hunters survive long gaps between meals while they wait in ambush.",
+    "where": "Many deep-sea predators have a low metabolism"
+   }
+  },
+  "ed9f7349-8547-54f9-91d8-209337b7cf13": {
+   "10": {
+    "why": "The fish's head is see-through, so its eyes inside can look upward at the shapes of prey.",
+    "where": "It possesses a fluid-filled, transparent head"
+   },
+   "11": {
+    "why": "These special molecules support proteins so that the great pressure does not bend them out of shape.",
+    "where": "protected by special molecules called piezolytes"
+   },
+   "12": {
+    "why": "This fish holds the depth record, living at around 8,000 metres.",
+    "where": "holds the record as the deepest-living fish"
+   },
+   "13": {
+    "why": "The passage gives this name, in quotation marks, to the slow shower of dead material sinking from above.",
+    "where": "consisting mostly of ‘marine snow’"
+   }
+  },
+  "62577132-865f-5f89-a551-858d7795ca25": {
+   "14": {
+    "why": "Paragraph B follows demand through a weekday, with a morning peak, a midday pause and a higher evening peak.",
+    "where": "A typical weekday sees two prominent peaks in consumption."
+   },
+   "15": {
+    "why": "Paragraph C contrasts large, cheap but slow baseload stations with costlier gas turbines that start in minutes.",
+    "where": "To manage the peaks, operators rely on 'peaker' plants."
+   },
+   "16": {
+    "why": "Paragraph D sets out the operator's jobs: forecasting demand, telling stations what to produce and watching frequency and voltage.",
+    "where": "The TSO's role is multifaceted"
+   },
+   "17": {
+    "why": "Paragraph E explains that wind and solar can produce too little on some days and too much on others.",
+    "where": "creating a surplus that can be just as destabilising as a deficit"
+   }
+  },
+  "cb3385e3-3a25-5d55-a04a-390679bb3fcc": {
+   "22": {
+    "why": "Unlike ordinary power stations, wind and solar produce whatever the sky allows, so operators cannot order more.",
+    "where": "the output of VREs is determined by meteorological conditions"
+   },
+   "23": {
+    "why": "On very sunny and windy days, more electricity may be made than needed, and the passage names that excess.",
+    "where": "creating a surplus that can be just as destabilising"
+   },
+   "24": {
+    "why": "Users are rewarded with money for cutting or moving their electricity use away from busy hours.",
+    "where": "offers financial incentives to large energy users"
+   },
+   "25": {
+    "why": "Batteries take in spare energy when there is plenty and give it back when supply is tight, softening the gap.",
+    "where": "These installations can function as a buffer"
+   },
+   "26": {
+    "why": "The last paragraph names this idea: digital communication and automatic controls built into the whole network.",
+    "where": "the concept of the 'smart grid' is becoming a reality"
+   }
+  },
+  "ed1b4144-4149-59e2-a79a-3764c088a72b": {
+   "33": {
+    "why": "The writer describes the 'common knowledge effect', where talk drifts to facts that everyone already has.",
+    "where": "group discussions tend to gravitate towards information that all members already share"
+   },
+   "34": {
+    "why": "The writer says the opposite: elite teams succeed through clear roles, training and set procedures, not free discussion.",
+    "where": "it stems not from unstructured brainstorming but from highly defined roles"
+   },
+   "35": {
+    "why": "Personality clashes are mentioned as a cost, but outgoing and quiet people are never compared.",
+    "where": "navigating personality clashes"
+   },
+   "36": {
+    "why": "The writer says people can leave feeling confident because of friendly agreement even when the answer is poor.",
+    "where": "The process feels good, even if the outcome is flawed."
+   }
+  },
+  "2679acf8-a679-596f-a9b2-92ed59eae637": {
+   "37": {
+    "why": "From the first paragraph on, the writer doubts that groups always do better, while admitting they sometimes do.",
+    "where": "a far more qualified and less universal truth than is often assumed"
+   }
+  },
+  "2dff4880-5e74-5a2b-8fa7-766b4d619240": {
+   "38": {
+    "why": "Process loss is defined as the gap between what a group could produce and what it really produces.",
+    "where": "the discrepancy between a group's potential productivity and its actual productivity"
+   }
+  },
+  "09e16d57-fca7-5a8d-85a4-157fbe202258": {
+   "39": {
+    "why": "These teams work well because everyone has a set role, which shows that structure matters more than collaboration alone.",
+    "where": "suggesting that structure, not just collaboration, is the key variable"
+   }
+  },
+  "5b763c18-dfa0-5de4-a64e-5c53e5a9ebb6": {
+   "40": {
+    "why": "The writer says feeling good about agreement can be mistaken for being right, so the two should not be confused.",
+    "where": "mistaking the social warmth of consensus for the cold light of a correct answer"
+   }
+  }
+ }
+}

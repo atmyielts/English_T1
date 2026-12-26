@@ -1,0 +1,189 @@
+{
+ "mock": "01",
+ "repairs": [
+  {
+   "unit": "4728ed93-e14f-5f2f-acc3-f09b5acb0e8e",
+   "q": "8",
+   "op": "replace_text",
+   "old": "Free access to: {{8}} (online)",
+   "new": "Free to download: {{8}}",
+   "reason": "\"online database\" fitted the old line as well as \"magazines\"."
+  },
+  {
+   "unit": "581b8b5a-e7e9-5458-830c-08ccd1b8cc48",
+   "q": "33",
+   "op": "add_answers",
+   "values": [
+    "floral smell",
+    "floral scent",
+    "chemical trail",
+    "chemical trails"
+   ],
+   "reason": "The talk names both the floral smell and the chemical trail."
+  },
+  {
+   "unit": "581b8b5a-e7e9-5458-830c-08ccd1b8cc48",
+   "q": "35",
+   "op": "add_answers",
+   "values": [
+    "minerals",
+    "essential vitamins"
+   ],
+   "reason": "The talk says vitamins and minerals."
+  },
+  {
+   "unit": "581b8b5a-e7e9-5458-830c-08ccd1b8cc48",
+   "q": "38",
+   "op": "add_answers",
+   "values": [
+    "meadows"
+   ],
+   "reason": "\"wild meadows are paved over\"."
+  },
+  {
+   "unit": "581b8b5a-e7e9-5458-830c-08ccd1b8cc48",
+   "q": "39",
+   "op": "add_answers",
+   "values": [
+    "timing",
+    "blooming period",
+    "blooming periods"
+   ],
+   "reason": "The talk speaks of timing and blooming periods."
+  },
+  {
+   "unit": "4861f9fb-dff0-5fc9-a824-d4603b274077",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "clay"
+   ],
+   "reason": "The base is clay."
+  },
+  {
+   "unit": "4861f9fb-dff0-5fc9-a824-d4603b274077",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "fine clay",
+    "clay"
+   ],
+   "reason": "Also correct within two words."
+  },
+  {
+   "unit": "4861f9fb-dff0-5fc9-a824-d4603b274077",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "3 months"
+   ],
+   "reason": "Figure form."
+  },
+  {
+   "unit": "0dfe3ae2-51e8-5ec9-99ac-1c876de703b7",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "clay"
+   ],
+   "reason": "The bottom is made of clay."
+  },
+  {
+   "unit": "0dfe3ae2-51e8-5ec9-99ac-1c876de703b7",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "flower of salt"
+   ],
+   "reason": "The passage gives this gloss."
+  },
+  {
+   "unit": "0dfe3ae2-51e8-5ec9-99ac-1c876de703b7",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "3 months"
+   ],
+   "reason": "Figure form."
+  },
+  {
+   "unit": "9f4b4f25-fbc7-5515-86aa-7204ff4084e1",
+   "q": "22",
+   "op": "add_answers",
+   "values": [
+    "bottlenecks"
+   ],
+   "reason": "Same paragraph."
+  },
+  {
+   "unit": "9f4b4f25-fbc7-5515-86aa-7204ff4084e1",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "enforcement officers",
+    "officers"
+   ],
+   "reason": "The passage names enforcement officers."
+  },
+  {
+   "unit": "2a527b4e-5064-56fd-93e5-00a7f7c45fe5",
+   "q": "1",
+   "op": "replace_text",
+   "old": "as it moves through the network of ponds",
+   "new": "as it moves from pond to pond",
+   "reason": "The old wording gave away half of Q6."
+  },
+  {
+   "unit": "0dfe3ae2-51e8-5ec9-99ac-1c876de703b7",
+   "q": "10",
+   "op": "replace_text",
+   "old": "What material must the bottom of the evaporation ponds be made from?",
+   "new": "What carries the water vapour away from the ponds and so speeds up evaporation?",
+   "reason": "Q7 asked for the same answer."
+  },
+  {
+   "unit": "0dfe3ae2-51e8-5ec9-99ac-1c876de703b7",
+   "q": "10",
+   "op": "set_answers",
+   "values": [
+    "wind",
+    "the wind"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "0dfe3ae2-51e8-5ec9-99ac-1c876de703b7",
+   "q": "13",
+   "op": "replace_text",
+   "old": "For how long must the harvested coarse salt be left to dry at a minimum?",
+   "new": "What is industrial table salt often treated with after it has been washed?",
+   "reason": "Q9 asked for the same answer."
+  },
+  {
+   "unit": "0dfe3ae2-51e8-5ec9-99ac-1c876de703b7",
+   "q": "13",
+   "op": "set_answers",
+   "values": [
+    "anti-caking agents",
+    "anti-caking agent"
+   ],
+   "reason": "New question."
+  },
+  {
+   "unit": "9f4b4f25-fbc7-5515-86aa-7204ff4084e1",
+   "q": "25",
+   "op": "replace_text",
+   "old": "to find evasion {{aero_sc_01_b25}}, allowing",
+   "new": "to find the {{aero_sc_01_b25}} where people are most likely to avoid paying, allowing",
+   "reason": "\"Patterns\" fitted the old line as well."
+  },
+  {
+   "unit": "581b8b5a-e7e9-5458-830c-08ccd1b8cc48",
+   "q": "31",
+   "op": "replace_text",
+   "old": "Bee Communication and Agricultural Pollination\nComplete",
+   "new": "Complete",
+   "reason": "The title was printed twice."
+  }
+ ]
+}

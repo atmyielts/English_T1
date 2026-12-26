@@ -1,0 +1,383 @@
+{
+ "mock": "16",
+ "units": {
+  "daf21a3a-4bbd-5cda-9937-ecd21845fe56": {
+   "1": {
+    "why": "The caller gives the surname and spells it: F-A-W-C-E-T-T, ending with a double T.",
+    "where": "It's Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "The 14th of September was the first choice, but the venue was already booked, so the couple moved a week later.",
+    "where": "so we've settled on the 21st of September"
+   },
+   "3": {
+    "why": "Rustic barns were considered and rejected. The ceremony is at the Riverside Hotel, which suits older guests better.",
+    "where": "We're getting married at the Riverside Hotel."
+   },
+   "4": {
+    "why": "They do not need Deluxe but want more than the basic level, so they choose the middle package by name.",
+    "where": "So please put us down for the Premium package."
+   },
+   "5": {
+    "why": "He guesses half of the £1,500 total, £750, but the studio asks for only £250 to hold the date.",
+    "where": "we only ask for £250 to lock in the date"
+   },
+   "6": {
+    "why": "Leather is what most couples pick. Because his fiancée is vegan, they choose the other material for the photobook.",
+    "where": "so we'll definitely go with the canvas one"
+   },
+   "7": {
+    "why": "A photo booth has already been hired elsewhere. The extra they add is filming from a drone to show the grounds.",
+    "where": "I noticed on your website you do drone video?"
+   },
+   "8": {
+    "why": "Summer weddings can take eight weeks, but this one is in September, so the photos arrive within six.",
+    "where": "for September you'll have them in 6"
+   },
+   "9": {
+    "why": "A full refund needs at least 90 days' notice. The 30-day figure is when nothing at all is returned.",
+    "where": "cancel at least 90 days before the wedding"
+   },
+   "10": {
+    "why": "The number ending 321 is his new work phone. His personal number, which he gives as the correction, ends 332.",
+    "where": "My personal number is 07789 554 332."
+   }
+  },
+  "839cf763-8f76-5d08-996b-668454e471ea": {
+   "11": {
+    "why": "Layout and format used to be the focus. This month is entirely about matching a CV to a particular job.",
+    "where": "sessions are entirely dedicated to tailoring for specific jobs"
+   }
+  },
+  "9fa881cc-f7f6-566e-abed-3edc91761a48": {
+   "12": {
+    "why": "The main hall has roof repairs and meeting room 3 is too small, so for now the practice happens on the internet.",
+    "where": "all interview practice is being conducted online"
+   }
+  },
+  "704f8e9f-bef0-5b21-9fd8-2cdc49968210": {
+   "13": {
+    "why": "These apprenticeships used to be only for school leavers, but this scheme accepts anyone older than sixteen, whatever their education.",
+    "where": "it's open to anyone over 16"
+   }
+  },
+  "0e35aa40-af56-5355-bcd7-396e35c89e86": {
+   "14": {
+    "why": "Filling in a website form first will only slow things down. Applicants need to talk to an advisor about eligibility.",
+    "where": "You must speak to an advisor first to check your eligibility"
+   }
+  },
+  "11b8edf5-b256-58a2-885c-52c385210eb6": {
+   "15": {
+    "why": "Tuesday mornings are the old time. Many people could not come, so the clinic moved to Thursday evenings.",
+    "where": "we've shifted it to Thursday evenings from 5 to 7 pm"
+   }
+  },
+  "ac4067ae-e25a-5f78-86d4-624ba677baca": {
+   "16": {
+    "why": "She says password by mistake and corrects herself: people should bring something to write login details in, a notebook.",
+    "where": "you will need to bring a password—sorry, I mean a notebook"
+   },
+   "17": {
+    "why": "Hot drinks are provided, but the centre has no catering, so people attending the full day must bring this meal.",
+    "where": "please remember to bring lunch with you"
+   },
+   "18": {
+    "why": "Store managers want a picture of each person for their files, to help them remember who they met.",
+    "where": "requested that attendees bring a photograph of themselves"
+   },
+   "19": {
+    "why": "Because people will move around and kneel, a suit is wrong. What matters is that their clothing is comfortable.",
+    "where": "it's essential that you wear comfortable clothing"
+   },
+   "20": {
+    "why": "The speaker likes group discussion, so everyone should arrive with something ready to ask him: a question.",
+    "where": "asked everyone to come prepared with a question to ask him"
+   }
+  },
+  "71717610-8c00-5be7-953b-9c83c957e03b": {
+   "21": {
+    "why": "Cultural context is too broad and character development too subjective, so the essay will look at how the stories are built.",
+    "where": "we've decided to focus on narrative structure"
+   }
+  },
+  "c33a39a5-aff4-576d-a44a-99c90c3c949f": {
+   "22": {
+    "why": "The tutor says the word count is not the point: with fewer stories, each can be studied in more depth.",
+    "where": "fewer texts allow for much deeper analysis"
+   }
+  },
+  "db863475-2a0c-5dc4-91f1-95b9dd7e9089": {
+   "23": {
+    "why": "Carver was the first idea and Munro is only secondary. Saunders becomes the main author because his structure is more experimental.",
+    "where": "George Saunders uses structure in a much more experimental way"
+   }
+  },
+  "3280f975-cfc3-56ea-bb5e-cfbdbdf5556d": {
+   "24": {
+    "why": "Dialogue is easy to compare, and unreliable narrators were only expected to be hardest. Jumping between viewpoints is the real difficulty.",
+    "where": "the shifting perspectives are much more complex to map out"
+   }
+  },
+  "854e2e75-f297-5600-b7f4-763d80aee2b3": {
+   "25": {
+    "why": "Organising by theme might confuse readers, so they will set one writer against the other, starting with Saunders.",
+    "where": "structure it by contrasting the two authors directly"
+   }
+  },
+  "f4bcc1ce-dfa7-544b-9d95-6d14054d3d03": {
+   "26": {
+    "why": "The brothers argue, but the students decide the real force is being cut off from the world by the setting.",
+    "where": "the driving force of the narrative is isolation"
+   },
+   "27": {
+    "why": "Screens appear often, but technology only starts the flashbacks; the story is really about how the past is remembered.",
+    "where": "The whole story is really an exploration of memory"
+   },
+   "28": {
+    "why": "Old age was suggested first, but the tension comes from landowners against workers, an economic divide between classes.",
+    "where": "Isn't it more about social class?"
+   },
+   "29": {
+    "why": "Forced retirement and the character's physical decline, matching the factory's, make getting old the clear focus here.",
+    "where": "I think aging is the undeniable focus here."
+   },
+   "30": {
+    "why": "Stolen money suggests betrayal, but the thief is his sister and the emotion comes from the family breaking apart.",
+    "where": "family conflict is the real heart of the narrative"
+   }
+  },
+  "2fdb9236-48f7-54b2-81da-5ac65effaae0": {
+   "31": {
+    "why": "Honey and herbs are mentioned too, but the lecturer highlights people packing earth from the ground into wounds.",
+    "where": "took soil from the ground and packed it directly into infected wounds"
+   },
+   "32": {
+    "why": "The open window is called a myth. Fleming had left a dish of bacteria uncovered, and mould grew on it.",
+    "where": "he had carelessly left a culture plate uncovered on his workbench"
+   },
+   "33": {
+    "why": "Drug companies were not interested at first; mass production came from the urgent needs of the armed forces in wartime.",
+    "where": "the urgent requirements of the military during the Second World War"
+   },
+   "34": {
+    "why": "Bacteria need their rigid outer layer. Once penicillin has damaged it, the cell breaks open, and the lecturer uses one verb for this.",
+    "where": "the bacterial cell simply bursts and dies"
+   },
+   "35": {
+    "why": "Blocking ribosomes stops the cell from making these essential building materials, so it cannot grow or copy itself.",
+    "where": "the drug effectively halts the manufacture of vital proteins"
+   },
+   "36": {
+    "why": "The process starts with a chance change in the genetic code, which the lecturer calls a spontaneous mutation.",
+    "where": "occasionally a spontaneous mutation occurs in their genetic code"
+   },
+   "37": {
+    "why": "Besides doctors prescribing too much, farmers give these drugs to healthy animals, so the second area is farming, or agriculture.",
+    "where": "the massive volume of antibiotics used in agriculture"
+   },
+   "38": {
+    "why": "Hospitals hold patients with weak immune systems, so the spread of resistant superbugs there is especially dangerous.",
+    "where": "the rapid spread of superbugs within clinical environments"
+   },
+   "39": {
+    "why": "Phages are described as viruses that evolved to hunt particular bacteria, and researchers are studying them again.",
+    "where": "Phages are essentially viruses that have naturally evolved"
+   },
+   "40": {
+    "why": "Better diets might seem likely, but health authorities stress simple cleanliness, such as washing hands carefully.",
+    "where": "the most effective strategy is simply maintaining rigorous hygiene"
+   }
+  },
+  "f3bb5f80-80cb-54d3-8185-b2562b9ea9dc": {
+   "1": {
+    "why": "The day is said to begin with looking at the forecast and checking equipment; the patrol comes after that.",
+    "where": "begins before sunrise with a careful review of weather forecasts"
+   },
+   "2": {
+    "why": "Building water bars is called a science in itself, needing precise angle and spacing, so it is not simple work.",
+    "where": "Building them correctly is a science in itself"
+   },
+   "3": {
+    "why": "Because they deal with emergencies, rangers must keep advanced first-aid certificates, which means the certificates have to stay current.",
+    "where": "requires them to maintain advanced first-aid certifications"
+   },
+   "4": {
+    "why": "Rangers monitor animals and manage encounters with people, but no training in zoology or any animal science is mentioned.",
+    "where": "Rangers are involved in monitoring local wildlife populations"
+   },
+   "5": {
+    "why": "Summer brings building work and crowds, while winter brings avalanche risk and snow routes, so the jobs differ clearly.",
+    "where": "The work of a mountain ranger changes significantly with the seasons."
+   }
+  },
+  "f2528abb-cc4d-580f-a7aa-bcb9335daac7": {
+   "6": {
+    "why": "The morning inspection decides what matters that day, so every morning brings the ranger a new challenge.",
+    "where": "turning each morning into a new challenge"
+   },
+   "7": {
+    "why": "Without drainage, rain runs down the path and removes soil, leaving channels that are deep and unstable.",
+    "where": "creating deep, unstable gullies"
+   },
+   "8": {
+    "why": "Rangers teach visitors how to walk in a way that limits damage, which the passage calls responsible hiking practices.",
+    "where": "promoting responsible hiking practices"
+   },
+   "9": {
+    "why": "What rangers write at the end of each shift, their daily reports, is described as vital for planning.",
+    "where": "rangers complete daily reports, logging their activities"
+   }
+  },
+  "647c15d2-cdab-5d73-9b8e-d53df4d287cf": {
+   "10": {
+    "why": "The passage names the tool that joins an axe with an adze: it is called a Pulaski.",
+    "where": "a Pulaski, which combines an axe and an adze"
+   },
+   "11": {
+    "why": "The principles for reducing visitors' effect on nature have this name, given in quotation marks in the passage.",
+    "where": "encapsulated in principles like 'Leave No Trace'"
+   },
+   "12": {
+    "why": "Rangers may close part of a trail for a while so that rare birds can nest without being disturbed.",
+    "where": "to protect a sensitive nesting site for rare birds"
+   },
+   "13": {
+    "why": "The passage says one patrol in summer can be as long as fifteen kilometres over rough ground.",
+    "where": "can cover up to 15 kilometres of rugged terrain"
+   }
+  },
+  "3a5c8614-6e9c-5da8-9ed3-47885aded237": {
+   "14": {
+    "why": "Imperfect goods may be repaired, sold on other markets, sold in bulk, recycled or thrown away; this paragraph lists those outcomes.",
+    "where": "Their disposition varies: some may be refurbished"
+   },
+   "15": {
+    "why": "Collecting many brands' returns together means fewer delivery vehicles and a smaller carbon footprint, the environmental benefit.",
+    "where": "drastically cuts down the number of delivery vehicles on the road"
+   },
+   "16": {
+    "why": "A shopper who comes into a store to return something often buys something else during the same visit.",
+    "where": "turning a costly transaction into an upsell opportunity"
+   },
+   "17": {
+    "why": "Virtual try-ons and size suggestions are described here as ways to stop customers needing to send things back.",
+    "where": "help customers make the right choice the first time"
+   }
+  },
+  "203ea6f9-465e-5cd3-9c9b-e3abdf45ff74": {
+   "18": {
+    "why": "Posting goods back can take weeks, and in that time seasonal or fashionable items lose value. Damage in transit is not mentioned.",
+    "where": "during which time the product's value may diminish"
+   }
+  },
+  "44b120b5-b878-5d00-b126-627e7831bb53": {
+   "19": {
+    "why": "The writer calls bringing shoppers into stores perhaps the more significant benefit. Instant refunds are an advantage for customers instead.",
+    "where": "it drives foot traffic into their physical locations"
+   }
+  },
+  "ccc3051c-12c4-54c5-8c5d-d20f3cb96ea4": {
+   "20": {
+    "why": "The key new idea is aggregation: returns for many brands are gathered in one place and collected together.",
+    "where": "these third-party locations consolidate returns for multiple brands"
+   }
+  },
+  "92178a23-6be9-5c7c-ba35-ca7f767bcfc9": {
+   "21": {
+    "why": "Different outcomes are possible, such as repair, secondary markets or bulk sale, so 'always' and 'usually' options go too far.",
+    "where": "some may be refurbished, others are channelled into secondary markets"
+   }
+  },
+  "5e66bd5d-610a-5953-8ccb-6ad2b5c6b9e8": {
+   "22": {
+    "why": "At the warehouse every product is checked carefully to judge its condition, which the passage calls an inspection.",
+    "where": "Each product undergoes a careful inspection to assess its condition."
+   },
+   "23": {
+    "why": "Lower-graded goods are often sold in large amounts to these buyers for only a small part of the price.",
+    "where": "sold in bulk to liquidators at a fraction of their original price"
+   },
+   "24": {
+    "why": "An item that cannot fetch its whole price again loses money, and processing may cost more than it recovers.",
+    "where": "cannot be resold at its full value represents a loss"
+   },
+   "25": {
+    "why": "Customers who send things back again and again, perhaps abusing generous rules, are given this name.",
+    "where": "customers who are 'serial returners'"
+   },
+   "26": {
+    "why": "Besides spotting repeat returners, technology is used to act before a return happens, called pre-emptive management.",
+    "where": "technology is being used for pre-emptive management"
+   }
+  },
+  "8d191d03-c89f-53bb-9bc6-7626cc505055": {
+   "27": {
+    "why": "The first paragraph sets out why people think prizes work: rewarding excellence is supposed to encourage more creativity.",
+    "where": "the system is founded on a simple, compelling premise"
+   },
+   "28": {
+    "why": "This section explains how an outside reward can weaken enjoyment of an activity, the so-called overjustification effect.",
+    "where": "can diminish their intrinsic motivation"
+   },
+   "29": {
+    "why": "A line is drawn here between routine rule-based tasks, where rewards help, and creative tasks, where they can restrict thinking.",
+    "where": "The problem arises with heuristic tasks"
+   },
+   "30": {
+    "why": "The subject is how judging panels and winner-takes-all contests push creators towards safe, conventional work instead of new ideas.",
+    "where": "can foster a climate of profound risk aversion"
+   },
+   "31": {
+    "why": "Famous awards given for work already done are presented as affirmation, not incentive, so their purpose is different.",
+    "where": "the award serves not as an incentive but as an affirmation"
+   },
+   "32": {
+    "why": "Novels, publishers and literary awards are used here to illustrate how prizes can narrow what gets published.",
+    "where": "The world of contemporary literature offers a telling illustration"
+   }
+  },
+  "61fbd096-c71a-5496-8eac-06072d9a7700": {
+   "33": {
+    "why": "The writer supports research saying a reward can move attention from enjoying the work to winning something for it.",
+    "where": "They begin to see their work not as a form of self-expression"
+   },
+   "34": {
+    "why": "The writer says rewards can work very well for routine tasks with clear rules, so they are not useless everywhere.",
+    "where": "performance-contingent rewards can be highly effective"
+   },
+   "35": {
+    "why": "Institutions are said to create prizes to develop talent and show what is valued; a wish for publicity is never mentioned.",
+    "where": "for cultivating talent and signalling what is valued"
+   },
+   "36": {
+    "why": "Competitions can make creators shape work to please judges and avoid radical ideas that might not be understood.",
+    "where": "Instead of pursuing genuinely radical ideas that might be misunderstood"
+   }
+  },
+  "11f136d4-47ea-5e32-aa44-19d1a3118b8d": {
+   "37": {
+    "why": "Rewards help when a task follows clear rules to a known result, such as typing in data quickly.",
+    "where": "following a clear set of rules to a predetermined solution"
+   }
+  },
+  "6df43692-ddf8-56de-89a0-4ef7a8d4c7f3": {
+   "38": {
+    "why": "Trying to fit the image of a winner can make styles more alike and work more conventional.",
+    "where": "This can lead to a homogenisation of style"
+   }
+  },
+  "703048cd-ea46-5005-ab40-f2782854ca82": {
+   "40": {
+    "why": "The writer suggests giving people freedom, resources and tolerance of failure, which builds motivation from inside.",
+    "where": "the cultivation of environments that foster intrinsic motivation"
+   }
+  },
+  "7cc8e30a-c772-5ac3-ba8f-8760906c6830": {
+   "39": {
+    "why": "The writer says such prizes honour work already done and can give winners more freedom, so they are not bait for new projects.",
+    "where": "grant the recipient greater freedom from commercial pressures"
+   }
+  }
+ }
+}

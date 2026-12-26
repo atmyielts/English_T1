@@ -1,0 +1,309 @@
+{
+ "mock": "15",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The receptionist is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "City Cabs, this is Brenda speaking. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hello there. I'd like to book a taxi to the airport for next Tuesday, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can get that set up for you right now. Can I take your first name to start the booking?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, of course. My first name is Richard."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Richard. Richard has been written in the answer space."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "City Cabs, this is Brenda speaking. How can I help you today?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hello there. I'd like to book a taxi to the airport for next Tuesday, please."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Certainly, I can get that set up for you right now. Can I take your first name to start the booking?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, of course. My first name is Richard."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Thanks, Richard. And could you give me your surname, please?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Parrish. That's spelled P-A-R-R-I-S-H. I've actually used your company before."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "P-A-R-R-I-S-H. Got it. And what address will our driver be picking you up from on Tuesday?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "I'm currently living at 14 Willow Road. That's in the north part of town, just past the new library."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "14 Willow Road. Okay, I've found that on the map. What time do you need the taxi to arrive?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, my flight leaves at 8.30 am, so I was originally thinking of a 6.30 pick-up. Actually, traffic might be bad then, so make it 6.15 just to be safe."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "6.15 am. That is a good idea, because the roads definitely get busy around that time of morning."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "How much luggage will you have with you? We need to know exactly what size car to send."
+   },
+   {
+    "speaker": "Customer",
+    "text": "We'll just have our two small backpacks for the cabin, plus we are checking in three suitcases. So five items in total, but only the suitcases need to go in the boot."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Okay, I will note down three suitcases for the trunk. A standard sedan should be perfectly fine for that."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Now, will you need any special assistance or extra equipment for the journey to the airport?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My wife is traveling with me, and we're bringing our toddler. We have our own pushchair, but we will definitely need a child seat provided by you, if that's possible."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, absolutely. We can provide a child seat at no extra cost. Which airport and terminal are you flying from?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "We're flying out of the main city airport. Let me check the ticket... sorry, I thought it was Terminal 2, but it actually says Terminal 4."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Terminal 4, alright. I have updated the booking. How would you like to pay for this journey? You can pay the driver directly."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I usually pay with cash for taxis, but since this is a slightly longer trip, I'd prefer to use a credit card this time."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "That's completely fine. All our drivers have card machines in their vehicles. Do you want to book a return journey for when you get back?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, please. We fly back on the 21st of October, but the flight lands just after midnight, so the pick-up will actually be on the 22nd of October."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Understood, I will put that down for the 22nd of October. I'll also need your return flight number so the driver can track any delays."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Sure, it's an Air Canada flight. The flight number is AC 936."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me repeat that to make sure I have it. Did you say AC 936?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, that's correct. And finally, I suppose you need a contact number so you can reach me when we land?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Exactly. What is the best mobile number to reach you on?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "You can reach me on my mobile. The number is 07789 552 404."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "07789 552 404. Perfect. I'll send a confirmation text shortly with all the details. Have a great trip!"
+   }
+  ],
+  "2": [
+   {
+    "speaker": "Facility Manager",
+    "text": "Hello everyone, and welcome to the Riverside Community Pool. I’m the facility manager, and I’m just going to give you a quick briefing on our services and some updates for the summer season. First, looking at our schedule, you might notice a few changes. We haven't extended our overall opening hours, as we still open at 6 am and close at 9 pm. However, because of high demand, we have introduced more lane swimming sessions throughout the week. We did consider adding new family swim times, but those remain unchanged for now. Next, let's talk about the changing rooms. If you want to use the lockers, please note the new system. You used to need a one-dollar coin to lock them, but we’ve upgraded the mechanisms. Now, you need to purchase a token at reception before you head in. You don't need to bring your own padlock, as the lockers have built-in locks that take the tokens. Now, regarding swimming lessons. We have a very popular programme here. If you're interested in adult classes, I'm afraid they are fully booked for this term. We do have spaces in the children's classes, which actually start today, not next week as originally planned. And please note you must pay at reception, you cannot pay the instructor directly. Moving on to safety, our lifeguards enforce strict rules. The new lifeguard rules state that children under five must wear a brightly coloured wristband. But for children under eight, the rule is that they must be accompanied by an adult in the water at all times. They aren't restricted to the shallow end, provided they are with an adult. Finally, for ticketing. If you're coming as a group, our family tickets offer great value. You can get a discount on single entry by showing a local resident card, but to get the family ticket discount, you must book online in advance. Arriving before 10 am doesn't give you a cheaper rate, though it is usually quieter then."
+   },
+   {
+    "speaker": "Facility Manager",
+    "text": "Before you head into the pool area, let me just give you a quick overview of our specific sessions, as the pool is divided up differently depending on the time of day. Starting with the mornings, we have our Early Bird Lanes from Monday to Friday, between 6:00 am and 8:00 am. Please note that this session is strictly for advanced swimmers. We put the fast lane ropes in, and it's not suitable for beginners or casual swimming. Then, on Tuesdays at 10:00 am, we run our Aqua Aerobics class. It’s a fantastic workout. We provide all the floats and resistance equipment you'll need, but we do ask that you bring a towel to the poolside, as you'll want it immediately after the class finishes. For families with very young children, our Toddler Splash session is on Wednesdays at 9:30 am. We lower the water level slightly in the small pool and put out lots of floating toys. The session lasts for an hour, and it always includes a story at the end, which the kids absolutely love. On Friday evenings, we have a dedicated Teen Session. This is a great chance for teenagers to hang out safely. We have music playing and inflatable obstacle courses. To keep it exclusive to that age group, everyone will need to show ID for entry. A school card or bus pass is perfectly fine. Finally, our Weekend Fun sessions run throughout Saturdays and Sundays. These are our busiest times, with the wave machine running every thirty minutes. However, please be aware that the cafe will be closed during this time for renovations over the next few weeks, so you might want to bring your own snacks. Vending machines are still available in the lobby."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Hi Liam, thanks for meeting. We need to finalise our criminology project before we see Dr. Aris."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. So, for our topic, neighbourhood safety. Originally, I thought we were doing this because of that local charity's presentation."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Well, they actually suggested looking at youth clubs. I wanted to focus on safety because I'm hoping to join the police force. But we actually settled on it because there's surprisingly little recent data on suburban areas. It's a real gap in the literature."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "True. Speaking of the literature, I was reading up on street lighting. I always assumed brighter streets meant fewer burglaries."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Me too, and the police reports usually recommend it. But the studies we reviewed show it barely makes a dent in actual crime rates. It just makes residents feel less afraid."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Exactly, it's about perception. Anyway, regarding our methodology, how are we finding participants? I thought about just going to the local park and approaching people randomly."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I'm not sure that's the best approach. We might just get dog walkers or teenagers. What if we drop the questionnaires through letterboxes on specific streets?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That way we can target different demographics based on housing types. Good idea. Let's do that instead of contacting community group leaders, which could take weeks."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right. Now, what about our pilot study? We tested the draft survey on ten people."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah. I was really worried it took too long to complete, but most finished in under five minutes. The response rate was fine too."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "The real issue was question six. Several people asked me what 'incivilities' meant. They completely misunderstood what we were asking about vandalism and litter."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We'll definitely need to rephrase that. Oh, here's Dr. Aris."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Hello both. How is the research planning going?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Good, thanks. We're just looking at our main study. We were thinking we might need to increase our sample size to a hundred."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Actually, for an undergraduate project, fifty is perfectly adequate. What you really need to consider is how to guarantee those fifty responses. Have you thought about offering an incentive?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Like a small cash prize?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "A voucher for a local café works well. Just a prize draw for anyone who completes it."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That's a great idea. We'll add that to our budget."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Now, let's look at the actual wording of your survey. Have you structured it into clear sections?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yes. Section one is designed to get some background. We originally had questions about their employment status, but we realised it's more relevant to ask about their daily routine."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "That makes sense. It tells you when they are actually in the neighbourhood. Let's look at question four. You ask, 'How much crime do you think happens here?'"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Is that too direct?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "It is. The word 'crime' can make people defensive or overly anxious. I strongly advise changing it to 'local issues'. It's much more neutral."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Local issues. Okay, I'll update that now."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Dr. Aris, we were also wondering if we should ask about environmental factors. Like, we have a question on street lighting, but should we include one about graffiti?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, looking at the pilot data, a lot of people complained about cars. I think we should add a question about traffic noise. It seems to really affect their perception of the area."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Good point. Let's add that in."
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Excellent. And what about the final section?"
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "That's about potential solutions. We ask if they want more CCTV cameras, or better park maintenance."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We also want to know their thoughts on the police. Specifically, we want them to evaluate the visibility of the police in their area. Like, do they ever see foot patrols?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Very relevant. Just ensure you provide a clear scale for them to rate it."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We will. So, are we ready to start printing the questionnaires?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "Not quite. Before you collect any real data, you need official approval. Your methodology has changed slightly, so you must submit your revised ethics form."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, right. When is the deadline for that?"
+   },
+   {
+    "speaker": "Supervisor",
+    "text": "I need it by next Friday at the latest, so the committee can review it."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "We'll get it done this weekend. Thanks, Dr. Aris."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today we're going to examine the fascinating intersection of earth science and civil engineering, specifically looking at earthquakes and how we can design safer buildings to withstand them. First, let's briefly review the mechanics of an earthquake. As you know, the earth's crust is fractured into several massive tectonic plates that are constantly in motion. However, as these massive slabs of rock grind past one another, they don't slide smoothly. They catch on each other, primarily because of the intense friction between their rough edges. Over decades or centuries, stress builds up until it finally overcomes this resistance, releasing a massive amount of energy in the form of seismic waves. When this rupture occurs, different types of waves radiate outward. The primary and secondary waves, or P and S waves, travel through the earth's interior and arrive first. But while these give us early warning signs, it's actually the surface waves—which ripple across the top of the crust and arrive last—that are responsible for the majority of structural collapse. They cause the ground to roll and shear, movements that most conventional buildings simply weren't designed to handle. Moving on to traditional building vulnerabilities, why do some buildings fall while others remain standing? Historically, humans have built homes using rigid, heavy materials. While timber is relatively forgiving and can flex, unreinforced brick is notoriously brittle. When subjected to the lateral, or side-to-side, forces of an earthquake, it shatters easily. This is why historic masonry districts often suffer the highest casualty rates. Another critical factor isn't the building itself, but what lies beneath it. The type of soil beneath a structure drastically affects the intensity of the shaking it experiences. If a structure sits on soft, water-saturated sediment, the seismic waves slow down and increase in amplitude, meaning the shaking is significantly amplified compared to a building anchored to solid bedrock. So, site selection is paramount. Furthermore, we have to consider a phenomenon called resonance. Every physical object has a natural frequency at which it prefers to vibrate. For buildings, this resonance is almost entirely dictated by their height. During an earthquake, if the frequency of the seismic waves matches the natural frequency of the building, the swaying becomes violently exaggerated. This means a ten-story building might be completely destroyed by a specific quake, while a neighboring three-story or fifty-story building survives with minor damage. So, how do modern engineers combat these destructive forces? Over the last few decades, seismic engineering has developed some ingenious solutions. One of the most effective and widely used methods is base isolation. Instead of tying the structure directly to its foundation, engineers place flexible bearings between the building and the earth. These are often made of alternating layers of rubber and steel. When the ground moves, these isolators deform, allowing the building to remain relatively stationary while the earth slides back and forth underneath it. Another approach involves energy dissipation devices, commonly known as dampers. If you think about how shock absorbers work in your car to smooth out a bumpy road, these do exactly the same thing for a building during a tremor. They absorb the kinetic energy of the earthquake and convert it into heat, significantly reducing the building's deformation. In supertall skyscrapers, where wind is as much a concern as earthquakes, engineers might install what's called a tuned mass damper. This is essentially a massive weight, often weighing hundreds of tons, suspended near the top of the tower. During a quake, it swings like a giant pendulum in the opposite direction of the building's sway, effectively counteracting the motion and stabilizing the tower. Material choice is also crucial in modern design. When it comes to the skeleton of a building, excessive rigidity is the enemy. While concrete is excellent for supporting heavy vertical loads—like the weight of the floors—modern seismic design relies heavily on steel for the structural framework. This is because it possesses high ductility; it can bend, stretch, and deform significantly without snapping. Finally, looking ahead, the next frontier in seismic engineering is the development of 'smart' infrastructure. Rather than just building passive structures that simply react to shaking, we are now embedding networks of sensors throughout the framework of new high-rises. These devices continuously monitor the structural integrity of the building. In the future, they could be linked to active computer systems that instantly adjust internal dampers or brace the building the moment the very first, harmless P-waves are detected, seconds before the destructive waves arrive. In conclusion, while we cannot stop earthquakes from happening, our understanding of seismic waves and innovative engineering continues to save lives."
+   }
+  ]
+ }
+}

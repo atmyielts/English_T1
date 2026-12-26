@@ -1,0 +1,114 @@
+{
+ "mock": "39",
+ "repairs": [
+  {
+   "unit": "5df4b3f3-0a98-5c35-8502-42335e2a832d",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "collapse"
+   ],
+   "reason": "\"a disastrous collapse\" completes the sentence."
+  },
+  {
+   "unit": "5df4b3f3-0a98-5c35-8502-42335e2a832d",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "cells"
+   ],
+   "reason": "\"specialised cells\" completes the sentence."
+  },
+  {
+   "unit": "5df4b3f3-0a98-5c35-8502-42335e2a832d",
+   "q": "9",
+   "op": "add_answers",
+   "values": [
+    "practice",
+    "training"
+   ],
+   "reason": "\"hours of practice/training\" is what the passage says."
+  },
+  {
+   "unit": "3db3f84b-8687-5a1d-b17b-20f7b2c1d73c",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "fMRI",
+    "fMRI scan"
+   ],
+   "reason": "The passage's abbreviation, singular or alone."
+  },
+  {
+   "unit": "3db3f84b-8687-5a1d-b17b-20f7b2c1d73c",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "20 seconds"
+   ],
+   "reason": "The time without the preposition."
+  },
+  {
+   "unit": "9957f86b-5c65-548f-bc7a-b3dc6eb08e22",
+   "q": "23",
+   "op": "add_answers",
+   "values": [
+    "buffers"
+   ],
+   "reason": "\"function as buffers\" completes the sentence."
+  },
+  {
+   "unit": "9957f86b-5c65-548f-bc7a-b3dc6eb08e22",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "planned relocation",
+    "relocation"
+   ],
+   "reason": "The passage gives \"planned relocation\" as the same thing."
+  },
+  {
+   "unit": "passage-1",
+   "op": "replace_text",
+   "old": "This is not a misconception. Neuroscientific studies",
+   "new": "Neuroscientific studies",
+   "reason": "Stray sentence that refers to nothing."
+  },
+  {
+   "unit": "3db3f84b-8687-5a1d-b17b-20f7b2c1d73c",
+   "q": "11",
+   "op": "replace_text",
+   "old": "11. Which cells in the hippocampus help us to map our surroundings? {{11}}",
+   "new": "11. What should dull information be turned into so that it is easier to remember? {{11}}",
+   "reason": "The old question repeated question 7."
+  },
+  {
+   "unit": "3db3f84b-8687-5a1d-b17b-20f7b2c1d73c",
+   "q": "11",
+   "op": "set_answers",
+   "values": [
+    "vivid images",
+    "striking images",
+    "images"
+   ],
+   "reason": "Answer to the new question."
+  },
+  {
+   "unit": "3db3f84b-8687-5a1d-b17b-20f7b2c1d73c",
+   "q": "13",
+   "op": "replace_text",
+   "old": "13. What is the record time mentioned for a competitor to memorise a shuffled pack of cards? {{13}}",
+   "new": "13. How quickly can top competitors memorise the order of a shuffled pack of cards? {{13}}",
+   "reason": "The passage does not mention a record."
+  },
+  {
+   "unit": "3db3f84b-8687-5a1d-b17b-20f7b2c1d73c",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "in under 20 seconds"
+   ],
+   "reason": "The passage's exact words, within the limit."
+  }
+ ]
+}

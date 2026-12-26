@@ -1,0 +1,357 @@
+{
+ "mock": "17",
+ "units": {
+  "e7a53260-7ee6-592e-99e2-dc8c06077494": {
+   "1": {
+    "why": "The man spells his surname letter by letter, and the receptionist repeats it back: F-A-W-C-E-T-T, with a double T at the end.",
+    "where": "It's Fawcett. That's spelled F-A-W-C-E-T-T."
+   },
+   "2": {
+    "why": "He starts to say Clifton, then corrects himself because he has just moved. The new road is spelled M-E-R-C-E-R.",
+    "where": "sorry, I just moved last week. It's 24 Mercer Road"
+   },
+   "3": {
+    "why": "The man gives his mobile number when asked for the best way to reach him, and the receptionist repeats the same digits.",
+    "where": "My mobile number is 07944 818 220."
+   },
+   "4": {
+    "why": "He says he had exactly this many hours of lessons in Australia. The numbers 60 and 90 later are lesson lengths, not experience.",
+    "where": "I had exactly 15 hours of lessons back in Australia"
+   },
+   "5": {
+    "why": "One hour feels too short and two hours too tiring, so he chooses the option in between.",
+    "where": "Put me down for the 90-minute option, please."
+   },
+   "6": {
+    "why": "He wants to learn in a manual car so that his licence will not be restricted to automatics later.",
+    "where": "I'd like to learn in a manual car, please"
+   },
+   "7": {
+    "why": "He first suggests the 12th of May, but the instructors are fully booked then. Both agree on the 14th instead.",
+    "where": "I can fit you in on the 14th, though."
+   },
+   "8": {
+    "why": "Ten lessons usually cost £330, but a spring promotion lowers the price. The single lesson price of £35 is not the block cost.",
+    "where": "it actually comes down to £310"
+   },
+   "9": {
+    "why": "The receptionist mentions parking and steering as common problems, but the man says he is nervous about something else: roundabouts.",
+    "where": "I'm quite nervous about navigating roundabouts, to be honest."
+   },
+   "10": {
+    "why": "He guesses 24 hours, which is wrong. The receptionist corrects him with a longer notice period.",
+    "where": "We actually require 48 hours' notice"
+   }
+  },
+  "07412a93-df94-5a23-9f28-444802d27403": {
+   "11": {
+    "why": "The manager says priority seating was considered but rejected. The main perk is free upgrades on drinks; birthday tickets belong to standard membership.",
+    "where": "unlimited free upgrades on all drinks"
+   }
+  },
+  "09e65d7e-8a4d-539a-b081-41687b2db799": {
+   "12": {
+    "why": "Sunday mornings are the old time and Thursday evenings have not started yet. The screenings have been moved to Tuesday afternoons.",
+    "where": "you can catch our autism-friendly and audio-described films every Tuesday afternoon"
+   }
+  },
+  "5befd47b-246a-57eb-92fc-b3063c518661": {
+   "13": {
+    "why": "Hot food such as nachos and hot dogs gets the higher rate. Ten percent is for sweets and fifteen percent is for popcorn.",
+    "where": "your discount actually increases to twenty percent"
+   }
+  },
+  "420f1faf-8e43-51c5-90a5-7ca880d09ffb": {
+   "14": {
+    "why": "Classic Sci-Fi was last month and Local Filmmakers was only considered. The cinema finally chose silent films with a live pianist.",
+    "where": "we've actually settled on 'Silent Movies with Live Music'"
+   }
+  },
+  "288b17e0-deaf-5d18-9d44-22d6d385c484": {
+   "15": {
+    "why": "The manager gives this date as the start of Jungle Quest, the first of the three children's films.",
+    "where": "Starting on the 12th of October"
+   },
+   "16": {
+    "why": "This is the title of the new animated film about animals saving their rainforest home, shown on the first date.",
+    "where": "the brand new animated adventure called Jungle Quest"
+   },
+   "17": {
+    "why": "Places are limited, so families must book this pre-film activity online before they come; the activity itself is free.",
+    "where": "you do need to book the workshop in advance online"
+   },
+   "18": {
+    "why": "The film for the 19th of October is described as a digitally restored classic, and its title fills the middle column.",
+    "where": "We'll be showing the heartwarming film Silver Arrow."
+   },
+   "19": {
+    "why": "Character stickers were the first plan, but every child will now get a poster because the posters arrived and look better.",
+    "where": "every child will receive a free poster to take home"
+   },
+   "20": {
+    "why": "The Halloween film, The Friendly Ghost, is shown on the last day of the month.",
+    "where": "This special screening will take place on the 31st of October"
+   }
+  },
+  "bf41663a-2b0e-5b49-9f3b-5c5b2d6b5034": {
+   "21": {
+    "why": "Liam first mentions a news article, but says it was Dr. Patel's suggestion in a seminar that really persuaded him.",
+    "where": "it was Dr. Patel's suggestion during last week's seminar"
+   }
+  },
+  "0245331c-bbb1-5b71-929c-19fe77d48e77": {
+   "22": {
+    "why": "University students are suggested first but are already good with technology. Both agree to test older people, who often struggle with voice systems.",
+    "where": "Let's go with the elderly then."
+   }
+  },
+  "44789e83-be87-5f5b-9de0-24d9edab34b9": {
+   "23": {
+    "why": "Noise was the worry, but after checking the rooms the speaker found that the connection keeps dropping.",
+    "where": "the real issue is the internet connection"
+   }
+  },
+  "b62f14ae-92de-5271-8bbf-43a271d2d79c": {
+   "24": {
+    "why": "Response time and accuracy are discussed, but Dr. Patel's module focus leads them to measure how satisfied users are.",
+    "where": "we should really be measuring overall user satisfaction"
+   }
+  },
+  "5740c139-39df-52e6-9673-75aeec7882c2": {
+   "25": {
+    "why": "Twenty was the first plan and fifty was proposed, but they compromise on a number between the larger figures.",
+    "where": "Forty is much more realistic given our deadline."
+   }
+  },
+  "24561261-8ab7-520a-b512-0059df18e554": {
+   "26": {
+    "why": "Dr. Patel says older participants may find the alarm instructions confusing, so the wording should be more conversational.",
+    "where": "You should modify the instructions to make them more conversational."
+   },
+   "27": {
+    "why": "The weather task is praised as clear and useful for testing location awareness, so it needs no change.",
+    "where": "I'd say keep that exactly as it is."
+   },
+   "28": {
+    "why": "Ordering food brings in other apps and payments, which adds too many extra variables, so it should be dropped.",
+    "where": "you need to remove this from the test entirely"
+   },
+   "29": {
+    "why": "The message task stays, but participants must write to a made-up contact instead of a relative, so the instructions change.",
+    "where": "change it so they message a dummy contact we provide"
+   },
+   "30": {
+    "why": "A student asks about deleting the music task, but Dr. Patel says failures would still be useful data.",
+    "where": "It's fine, just leave it as you've written it."
+   }
+  },
+  "674dd220-9941-5037-a8f8-50b444cfc95b": {
+   "31": {
+    "why": "The lecturer says size and portability were not the real limit. Sundials stopped working on cloudy days and at night.",
+    "where": "they were fundamentally limited by the weather"
+   },
+   "32": {
+    "why": "Water clocks did not need sunshine, but in cold northern winters the liquid turned to ice and stopped the mechanism.",
+    "where": "the liquid was prone to freezing"
+   },
+   "33": {
+    "why": "Monks needed clocks so that the whole community would gather at the same moment to pray, by day or night.",
+    "where": "the entire community gathered for prayer at the exact same moment"
+   },
+   "34": {
+    "why": "Tower clock faces had just one pointer for the hour, because ordinary people did not need to follow minutes.",
+    "where": "they still lacked a minute hand"
+   },
+   "35": {
+    "why": "Huygens did not use a coiled spring, which came later. In 1656 he added a swinging weight that made clocks far more accurate.",
+    "where": "instead introduced the pendulum"
+   },
+   "36": {
+    "why": "Grandfather clocks were so expensive that only the richest families had them, placing them where guests would be impressed.",
+    "where": "it was a powerful symbol of status"
+   },
+   "37": {
+    "why": "Each town set its clocks by the sun in its own place, so noon differed between London, Bristol and Manchester.",
+    "where": "Every town maintained its own local time"
+   },
+   "38": {
+    "why": "Some historians point to the telegraph, but the lecturer says fast trains made one national time necessary.",
+    "where": "the rapid expansion of the railway network"
+   },
+   "39": {
+    "why": "The factory clock was not for measuring output or planning breaks. Employers used it to decide how much to pay.",
+    "where": "employers primarily used it to calculate wages"
+   },
+   "40": {
+    "why": "Shared time also helped international communication, but the lecturer says the most urgent need was to coordinate ships and their cargo.",
+    "where": "its most urgent purpose was to synchronise global shipping"
+   }
+  },
+  "f733e09f-4082-563d-b10c-819fec5df2f8": {
+   "1": {
+    "why": "Only the seeds can wait in the soil for years. The adult annuals grow, flower and finish their lives within weeks.",
+    "where": "race through their entire life cycle in a matter of weeks"
+   },
+   "2": {
+    "why": "The Mesquite's roots go more than 50 metres down to reach water deep under the ground, exactly what the statement describes.",
+    "where": "can penetrate more than 50 metres into the earth"
+   },
+   "3": {
+    "why": "CAM plants open their stomata in the cool, humid night, not in hot, dry air. Keeping them closed by day saves water.",
+    "where": "They open their stomata only during the cooler, more humid conditions of the night"
+   },
+   "4": {
+    "why": "The plant looks dead in a drought, but only hours after the first rain it takes in water and works normally again.",
+    "where": "within hours of the first rains, it rehydrates and resumes its metabolic functions"
+   },
+   "5": {
+    "why": "Africa is mentioned only as a home of one resurrection plant. The passage never compares how successful crop research has been in different places.",
+    "where": "found in parts of Africa, is a prime example"
+   }
+  },
+  "f3980525-0dd6-549c-997b-e7aa89b05b29": {
+   "6": {
+    "why": "Annuals escape drought by doing everything from sprouting to making seeds quickly, before the rain water disappears from the soil.",
+    "where": "race through their entire life cycle in a matter of weeks"
+   },
+   "7": {
+    "why": "Cacti have spines instead of leaves, and spines give much less outside space through which water can escape.",
+    "where": "spines that reduce the surface area for water loss"
+   },
+   "8": {
+    "why": "The tree reaches deep water because its roots go extremely far down, further than those of other plants.",
+    "where": "has an exceptionally deep root system"
+   },
+   "9": {
+    "why": "At night the gas is changed into an acid and stored in the cells until daylight returns.",
+    "where": "The gas is then converted into an organic acid"
+   }
+  },
+  "1e04fbfb-ffec-57a7-99b0-bce24900c9e4": {
+   "10": {
+    "why": "The Mesquite tree's deep roots are said to push more than this distance into the earth to reach deep water.",
+    "where": "can penetrate more than 50 metres into the earth"
+   },
+   "11": {
+    "why": "Two leaf features reflect sunlight and slow evaporation. One is a waxy coating; the other is named straight after it.",
+    "where": "waxy coatings or fine hairs that reflect sunlight"
+   },
+   "12": {
+    "why": "Craterostigma can lose up to this share of the water in its cells and still recover when rain returns.",
+    "where": "it can lose up to 95% of its cellular water"
+   },
+   "13": {
+    "why": "Sugars such as sucrose build up and form a glassy layer that guards the cells while the plant is dry.",
+    "where": "the accumulation of protective sugars like sucrose"
+   }
+  },
+  "53d753a8-4fed-59a1-b902-7751c1fbb1dc": {
+   "14": {
+    "why": "Paragraph C sets stacking containers high against leaving each one on a truck frame, and weighs saving space against speed.",
+    "where": "governed by one of two principal philosophies"
+   },
+   "15": {
+    "why": "Paragraph D describes moving boxes just to reach others as costly, and says the software chooses storage places to reduce it.",
+    "where": "known as 're-handling' or 'shuffling', is a primary source of delay"
+   },
+   "16": {
+    "why": "Paragraph E says automation needs a very large first investment, which stops many port operators from adopting it.",
+    "where": "the initial capital investment required for such technology is substantial"
+   },
+   "17": {
+    "why": "Paragraph F explains that trucking companies must book arrival times, which prevents the long queues that used to block port roads.",
+    "where": "require trucking companies to schedule arrival slots in advance"
+   }
+  },
+  "131c9a03-d035-5d20-b13b-27a8dfa1bbb7": {
+   "18": {
+    "why": "Containers are loaded to keep the ship stable, not by where they are going next, so they come off in a mixed order.",
+    "where": "loaded to ensure the vessel's stability at sea"
+   }
+  },
+  "1fca13c3-0ac7-5219-9961-b4e5475e4743": {
+   "19": {
+    "why": "Stacking saves space, but a box at the bottom can only be reached after all those above are moved. That takes time.",
+    "where": "requires the time-consuming removal of all the boxes on top"
+   }
+  },
+  "7be4ab5e-b8c2-5212-a821-9ad49271b926": {
+   "20": {
+    "why": "The system places containers so they are moved as little as possible. The live map and truck directions are tools for that aim.",
+    "where": "aiming to ensure that each container is handled as few times as possible"
+   }
+  },
+  "98419d4b-3f7b-542d-9d74-26876d9b66bb": {
+   "21": {
+    "why": "The writer names the high starting cost as the barrier. Safety is listed as a benefit, so it cannot be the problem.",
+    "where": "creating a significant barrier to entry for many port operators"
+   }
+  },
+  "90109f1f-764c-58aa-8956-e875859976b6": {
+   "22": {
+    "why": "The passage gives the software this nickname in the first sentence of paragraph D.",
+    "where": "functions as the port's digital brain"
+   },
+   "23": {
+    "why": "The system keeps a live record on screen showing where each box is, what state it is in and where it is going.",
+    "where": "maintains a real-time, virtual map of every container's location"
+   },
+   "24": {
+    "why": "Each storage place is chosen so that containers will need to be shifted as little as possible afterwards.",
+    "where": "the software calculates the placement to minimise future movements"
+   },
+   "25": {
+    "why": "The passage says that shuffling containers is a main source of lost time as well as expense.",
+    "where": "is a primary source of delay and expense"
+   },
+   "26": {
+    "why": "Handling each container as few times as possible keeps everything moving smoothly through the terminal.",
+    "where": "thereby maintaining terminal fluidity"
+   }
+  },
+  "01db1e1a-8206-5d21-bbf0-009e81486d65": {
+   "27": {
+    "why": "The first paragraph presents the belief that more information improves democracy, then says this assumption is fragile.",
+    "where": "this assumption, however appealing, is proving to be a fragile one"
+   },
+   "28": {
+    "why": "The second paragraph describes how classic theory expects a voter to behave: seeking information, weighing arguments and voting with reason.",
+    "where": "The ideal of the ‘informed citizen’ is a cornerstone"
+   },
+   "29": {
+    "why": "The third paragraph is about too much data causing people to freeze, use shortcuts or give up.",
+    "where": "this deluge can induce a state of ‘decision paralysis’"
+   },
+   "30": {
+    "why": "The fourth paragraph deals with false and deliberately misleading content and how hard it is to tell it from real evidence.",
+    "where": "equipped to distinguish credible evidence from sophisticated propaganda"
+   },
+   "31": {
+    "why": "The fifth paragraph praises citizen reporting and activism, then warns that these successes do not solve complex national policy questions.",
+    "where": "it is a significant leap to suggest"
+   },
+   "32": {
+    "why": "The sixth paragraph explains that people look for and read information in ways that support what they already think.",
+    "where": "seeking out and interpreting information in ways that confirm their pre-existing beliefs"
+   }
+  },
+  "d847e06c-a44a-5975-a72c-cae502a4df9f": {
+   "33": {
+    "why": "The writer says relying on shortcuts is not laziness but a sensible way to cope when full analysis costs too much.",
+    "where": "This response is not a sign of intellectual laziness, but a rational coping"
+   },
+   "34": {
+    "why": "Domestic and foreign actors are both mentioned, but the writer never compares how sophisticated their false stories are.",
+    "where": "Malicious actors, both domestic and foreign, exploit the architecture of social media"
+   },
+   "35": {
+    "why": "The writer says it is a big jump to assume that activism's successes can handle problems like healthcare reform or climate strategy.",
+    "where": "it is a significant leap to suggest"
+   },
+   "36": {
+    "why": "Motivated reasoning is described as looking for and reading new data so that it agrees with beliefs people already hold.",
+    "where": "in ways that confirm their pre-existing beliefs"
+   }
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "mock": "38",
+ "repairs": [
+  {
+   "unit": "33f1817f-4c10-531a-ade8-84a7e9e4f745",
+   "q": "28",
+   "op": "replace_text",
+   "old": "Make it more specific",
+   "new": "Make it shorter",
+   "reason": "The old option was as defensible as \"Ask for an example\"."
+  },
+  {
+   "unit": "passage-1",
+   "op": "replace_text",
+   "old": "the resulting aroma unleashes",
+   "new": "the resulting flavour unleashes",
+   "reason": "In Proust's novel the taste of the tea-soaked cake triggers the memory, not an aroma."
+  },
+  {
+   "unit": "passage-1",
+   "op": "replace_text",
+   "old": "in some studies, such as a notable 2018 review, to have",
+   "new": "in some studies to have",
+   "reason": "The cited review cannot be verified."
+  },
+  {
+   "unit": "44354957-d1f3-5215-9628-092946d2ecef",
+   "q": "6",
+   "op": "replace_text",
+   "old": "Write your answers in boxes 6-9 on your answer sheet.",
+   "new": "Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "reason": "The group had no word limit."
+  },
+  {
+   "unit": "44354957-d1f3-5215-9628-092946d2ecef",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "memory"
+   ],
+   "reason": "\"a type of memory\" completes the sentence."
+  },
+  {
+   "unit": "44354957-d1f3-5215-9628-092946d2ecef",
+   "q": "8",
+   "op": "add_answers",
+   "values": [
+    "emotions"
+   ],
+   "reason": "The passage links the smell to \"the emotions ... of that moment\"."
+  },
+  {
+   "unit": "6fc57d99-75cb-5aed-88e4-d6bbcaf1d58d",
+   "q": "24",
+   "op": "add_answers",
+   "values": [
+    "simulations",
+    "drills"
+   ],
+   "reason": "The passage uses both words for these exercises."
+  },
+  {
+   "unit": "44354957-d1f3-5215-9628-092946d2ecef",
+   "q": "8",
+   "op": "replace_text",
+   "old": "the {{8}} of the first time it is experienced",
+   "new": "the {{8}} felt when it is first experienced",
+   "reason": "\"Environment\" also fitted the old sentence."
+  },
+  {
+   "unit": "44354957-d1f3-5215-9628-092946d2ecef",
+   "q": "8",
+   "op": "set_answers",
+   "values": [
+    "emotions",
+    "emotional context"
+   ],
+   "reason": "The word that fits the new sentence comes first."
+  }
+ ]
+}

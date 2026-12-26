@@ -1,0 +1,185 @@
+{
+ "mock": "07",
+ "repairs": [
+  {
+   "unit": "9d7359b1-a61e-5c09-ac68-c67d3f78675e",
+   "q": "19",
+   "op": "replace_text",
+   "old": "front desk",
+   "new": "security desk",
+   "reason": "The recording says security desk."
+  },
+  {
+   "unit": "9d7359b1-a61e-5c09-ac68-c67d3f78675e",
+   "q": "16",
+   "op": "add_answers",
+   "values": [
+    "11:00",
+    "23:00"
+   ],
+   "reason": "Time forms."
+  },
+  {
+   "unit": "1ccb63b5-da54-582a-9174-b2776743670f",
+   "q": "32",
+   "op": "add_answers",
+   "values": [
+    "sea floor",
+    "seafloor",
+    "bottom"
+   ],
+   "reason": "Same place."
+  },
+  {
+   "unit": "1ccb63b5-da54-582a-9174-b2776743670f",
+   "q": "35",
+   "op": "add_answers",
+   "values": [
+    "minerals"
+   ],
+   "reason": "The talk calls them minerals."
+  },
+  {
+   "unit": "1ccb63b5-da54-582a-9174-b2776743670f",
+   "q": "36",
+   "op": "add_answers",
+   "values": [
+    "solar radiation"
+   ],
+   "reason": "The talk says solar radiation is carried polewards."
+  },
+  {
+   "unit": "1ccb63b5-da54-582a-9174-b2776743670f",
+   "q": "37",
+   "op": "add_answers",
+   "values": [
+    "meltwater"
+   ],
+   "reason": "The talk calls it meltwater."
+  },
+  {
+   "unit": "1ccb63b5-da54-582a-9174-b2776743670f",
+   "q": "40",
+   "op": "add_answers",
+   "values": [
+    "digital simulations",
+    "simulations"
+   ],
+   "reason": "The talk asks to improve them."
+  },
+  {
+   "unit": "254c5886-cbd1-53e2-b656-41e45d87a43a",
+   "q": "5",
+   "op": "replace_text",
+   "old": "Handmade paper is more expensive to produce than machine-made paper.",
+   "new": "Most of the handmade paper produced today comes from Japan.",
+   "reason": "Old statement was implied by the passage; new one is NOT GIVEN."
+  },
+  {
+   "unit": "f7fd1316-e6f4-5276-937e-5bd529c8bde8",
+   "q": "6",
+   "op": "add_answers",
+   "values": [
+    "short fibres",
+    "shorter fibers",
+    "short fibers"
+   ],
+   "reason": "Normal forms."
+  },
+  {
+   "unit": "f7fd1316-e6f4-5276-937e-5bd529c8bde8",
+   "q": "7",
+   "op": "add_answers",
+   "values": [
+    "fibrils"
+   ],
+   "reason": "Completes the sentence alone."
+  },
+  {
+   "unit": "463e3cdd-c07a-5b19-aea8-3578856c2e19",
+   "q": "10",
+   "op": "add_answers",
+   "values": [
+    "long fibers"
+   ],
+   "reason": "American spelling."
+  },
+  {
+   "unit": "463e3cdd-c07a-5b19-aea8-3578856c2e19",
+   "q": "12",
+   "op": "add_answers",
+   "values": [
+    "60 percent",
+    "60 per cent",
+    "sixty percent"
+   ],
+   "reason": "Ways of writing the figure."
+  },
+  {
+   "unit": "463e3cdd-c07a-5b19-aea8-3578856c2e19",
+   "q": "13",
+   "op": "add_answers",
+   "values": [
+    "gelatine"
+   ],
+   "reason": "British spelling."
+  },
+  {
+   "unit": "21197b05-e922-5ab3-b784-0f26f5861e2d",
+   "q": "26",
+   "op": "add_answers",
+   "values": [
+    "absenteeism"
+   ],
+   "reason": "Listed beside retention."
+  },
+  {
+   "unit": "254c5886-cbd1-53e2-b656-41e45d87a43a",
+   "q": "3",
+   "op": "replace_text",
+   "old": "beating the fibres in a Hollander beater",
+   "new": "beating the softened fibres",
+   "reason": "The old wording gave away Q11."
+  },
+  {
+   "unit": "f7fd1316-e6f4-5276-937e-5bd529c8bde8",
+   "q": "7",
+   "op": "replace_text",
+   "old": "which improves the bonding process",
+   "new": "which improve the bonding process",
+   "reason": "Agreement with a plural answer."
+  },
+  {
+   "unit": "463e3cdd-c07a-5b19-aea8-3578856c2e19",
+   "q": "10",
+   "op": "replace_text",
+   "old": "{{10}}. What feature of fibres from plants like cotton and hemp helps produce a strong sheet of paper?",
+   "new": "10. What feature of fibres from plants like cotton and hemp helps produce a strong sheet of paper? {{10}}",
+   "reason": "The answer box stood before the question."
+  },
+  {
+   "unit": "463e3cdd-c07a-5b19-aea8-3578856c2e19",
+   "q": "11",
+   "op": "replace_text",
+   "old": "{{11}}. What is the name of the machine that beats the softened plant fibres?",
+   "new": "11. What is the name of the machine that beats the softened plant fibres? {{11}}",
+   "reason": "The answer box stood before the question."
+  },
+  {
+   "unit": "463e3cdd-c07a-5b19-aea8-3578856c2e19",
+   "q": "12",
+   "op": "replace_text",
+   "old": "{{12}}. What is the maximum percentage of water that the press can remove from the paper stack?",
+   "new": "12. What is the maximum percentage of water that the press can remove from the paper stack? {{12}}",
+   "reason": "The answer box stood before the question."
+  },
+  {
+   "unit": "463e3cdd-c07a-5b19-aea8-3578856c2e19",
+   "q": "13",
+   "op": "replace_text",
+   "old": "{{13}}. What substance was historically used to make paper less absorbent?",
+   "new": "13. What substance was historically used to make paper less absorbent? {{13}}",
+   "reason": "The answer box stood before the question."
+  }
+ ]
+}

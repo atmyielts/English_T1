@@ -62,7 +62,7 @@ type QuestionSelectFromListData = {
   allow_reuse?: boolean;
 };
 type TableCell = { text?: string; blank_id?: string; placeholder?: string };
-type QuestionTableCompletionData = { prompt: string; columns: string[]; rows: TableCell[][] };
+type QuestionTableCompletionData = { prompt: string; columns: Array<string | { header?: string }>; rows: TableCell[][] };
 type QuestionDiagramLabelingData = {
   prompt: string;
   image?: { url: string; alt?: string; caption?: string };
@@ -130,6 +130,17 @@ const extractPlaceholders = (text: string): string[] => {
   }
   return ids;
 };
+
+/** Some imported notes carry formatting codes. Learners should see the notes, not the codes. */
+const withoutMarkup = (text: string | null | undefined): string =>
+  (text ?? '')
+    .replace(/<li\b[^>]*>/gi, '\n• ')
+    .replace(/<\/?(?:h[1-6]|p|div|ul|ol|br)\b[^>]*>/gi, '\n')
+    .replace(/<\/?[a-z][a-z0-9]*\b[^>]*>/gi, '')
+    .replace(/__\(?(?=\{\{)|(\}\})\)?__/g, '$1')
+    .replace(/\*\*/g, '')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
 
 const splitWithPlaceholders = (text: string): Array<{ kind: 'text'; value: string } | { kind: 'blank'; id: string }> => {
   const parts: Array<{ kind: 'text'; value: string } | { kind: 'blank'; id: string }> = [];
@@ -462,7 +473,7 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
       const d = data as unknown as InstructionData;
       return (
         <div className="p-4 bg-gray-100 border border-gray-300 rounded my-4">
-          <p className="text-gray-900 font-medium">{d.text}</p>
+          <p className="text-gray-900 font-medium whitespace-pre-line">{d.text}</p>
         </div>
       );
     }
@@ -515,7 +526,7 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
         <div className="my-4">
           <p className="mb-2 font-semibold text-gray-900">
             <span className="text-gray-500">{qPrefix}</span>
-            {d.prompt}
+            {withoutMarkup(d.prompt)}
           </p>
           <textarea
             className="w-full p-4 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none"
@@ -548,9 +559,9 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
 
       return (
         <div className="my-4 space-y-3">
-          <p className="font-bold text-gray-900">
+          <p className="font-bold text-gray-900 whitespace-pre-line">
             <span className="text-gray-500">{qPrefix}</span>
-            {d.prompt}
+            {withoutMarkup(d.prompt)}
           </p>
           <div className="space-y-2">
             {(d.options ?? []).map((opt) => (
@@ -593,9 +604,9 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
       return (
         <div className="my-4 space-y-3">
           <div className="flex items-start justify-between gap-3">
-            <p className="font-bold text-gray-900">
+            <p className="font-bold text-gray-900 whitespace-pre-line">
               <span className="text-gray-500">{qPrefix}</span>
-              {d.prompt}
+              {withoutMarkup(d.prompt)}
             </p>
             {maxSelect ? (
               <span className="text-xs font-semibold text-gray-600 bg-gray-100 border border-gray-200 rounded px-2 py-1">
@@ -644,9 +655,9 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
 
       return (
         <div className="my-4 space-y-4">
-          <p className="font-bold text-gray-900">
+          <p className="font-bold text-gray-900 whitespace-pre-line">
             <span className="text-gray-500">{qPrefix}</span>
-            {d.prompt}
+            {withoutMarkup(d.prompt)}
           </p>
 
           <div className="space-y-3">
@@ -722,9 +733,9 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
 
       return (
         <div className="my-4 space-y-4">
-          <p className="font-bold text-gray-900">
+          <p className="font-bold text-gray-900 whitespace-pre-line">
             <span className="text-gray-500">{qPrefix}</span>
-            {d.prompt}
+            {withoutMarkup(d.prompt)}
           </p>
 
           <div className="space-y-3">
@@ -770,7 +781,7 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
       const v = safeJson(value) as unknown as GapFillAnswer;
       const blanks = isObject((v as any).blanks) ? ((v as any).blanks as Record<string, string>) : {};
 
-      const text = String((d as any).text ?? '');
+      const text = withoutMarkup(String((d as any).text ?? ''));
       const placeholderIds =
         Array.isArray(d.blanks) && d.blanks.length > 0 ? d.blanks.map((b) => String(b.id)) : extractPlaceholders(text);
       const split = splitWithPlaceholders(text);
@@ -785,11 +796,11 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
 
       return (
         <div className="my-4 space-y-3">
-          <p className="font-bold text-gray-900">
+          <p className="font-bold text-gray-900 whitespace-pre-line">
             <span className="text-gray-500">{qPrefix}</span>
-            {d.prompt}
+            {withoutMarkup(d.prompt)}
           </p>
-          <div className="p-4 border border-gray-200 rounded-xl bg-white leading-7 text-gray-900">
+          <div className="p-4 border border-gray-200 rounded-xl bg-white leading-7 text-gray-900 whitespace-pre-line">
             {split.map((p, idx) => {
               if (p.kind === 'text') return <span key={idx}>{p.value}</span>;
               const val = typeof blanks[p.id] === 'string' ? blanks[p.id] : '';
@@ -821,7 +832,7 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
 
       const selectedOptions = new Set(Object.values(blanks).filter(Boolean));
 
-      const text = String((d as any).text ?? '');
+      const text = withoutMarkup(String((d as any).text ?? ''));
       const placeholderIds =
         Array.isArray(d.blanks) && d.blanks.length > 0 ? d.blanks.map((b) => String(b.id)) : extractPlaceholders(text);
       const split = splitWithPlaceholders(text);
@@ -836,11 +847,11 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
 
       return (
         <div className="my-4 space-y-3">
-          <p className="font-bold text-gray-900">
+          <p className="font-bold text-gray-900 whitespace-pre-line">
             <span className="text-gray-500">{qPrefix}</span>
-            {d.prompt}
+            {withoutMarkup(d.prompt)}
           </p>
-          <div className="p-4 border border-gray-200 rounded-xl bg-white leading-7 text-gray-900">
+          <div className="p-4 border border-gray-200 rounded-xl bg-white leading-7 text-gray-900 whitespace-pre-line">
             {split.map((p, idx) => {
               if (p.kind === 'text') return <span key={idx}>{p.value}</span>;
               const selected = typeof blanks[p.id] === 'string' ? blanks[p.id] : '';
@@ -888,9 +899,9 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
 
       return (
         <div className="my-4 space-y-3">
-          <p className="font-bold text-gray-900">
+          <p className="font-bold text-gray-900 whitespace-pre-line">
             <span className="text-gray-500">{qPrefix}</span>
-            {d.prompt}
+            {withoutMarkup(d.prompt)}
           </p>
           <div className="overflow-x-auto border border-gray-200 rounded-xl bg-white">
             <table className="w-full text-sm">
@@ -898,7 +909,7 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
                 <tr>
                   {(d.columns ?? []).map((c, idx) => (
                     <th key={idx} className="text-left p-3 font-semibold whitespace-nowrap">
-                      {c}
+                      {withoutMarkup(typeof c === 'string' ? c : c?.header)}
                     </th>
                   ))}
                 </tr>
@@ -911,22 +922,32 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
                       if (!isBlank) {
                         return (
                           <td key={cIdx} className="p-3 text-gray-900 whitespace-pre-wrap">
-                            {String(cell?.text ?? '')}
+                            {withoutMarkup(cell?.text)}
                           </td>
                         );
                       }
 
                       const id = String(cell.blank_id);
                       const val = typeof cells[id] === 'string' ? cells[id] : '';
+                      const input = (
+                        <input
+                          key={id}
+                          value={val}
+                          readOnly={readOnly}
+                          onChange={(e) => setCell(id, e.target.value)}
+                          placeholder={cell.placeholder ?? (/^\d+$/.test(id) ? id : '')}
+                          aria-label={`Answer ${(cell.placeholder ?? id).replace(/^Q/, '')}`}
+                          className="w-36 max-w-full px-2 py-1 border border-gray-300 rounded focus:ring-2 focus:ring-blue-200 focus:border-blue-400 outline-none"
+                        />
+                      );
+                      const cellParts = splitWithPlaceholders(withoutMarkup(cell.text));
+                      const hasGap = cellParts.some((part) => part.kind === 'blank' && part.id === id);
                       return (
-                        <td key={cIdx} className="p-3">
-                          <input
-                            value={val}
-                            readOnly={readOnly}
-                            onChange={(e) => setCell(id, e.target.value)}
-                            placeholder={cell.placeholder ?? ''}
-                            className="w-full min-w-32 px-2 py-1 border border-gray-300 rounded focus:ring-2 focus:ring-blue-200 focus:border-blue-400 outline-none"
-                          />
+                        <td key={cIdx} className="p-3 text-gray-900 whitespace-pre-wrap leading-9">
+                          {cellParts.map((part, pIdx) =>
+                            part.kind === 'text' ? <React.Fragment key={`t${pIdx}`}>{part.value}</React.Fragment> : part.id === id ? input : null,
+                          )}
+                          {hasGap ? null : input}
                         </td>
                       );
                     })}
@@ -951,9 +972,9 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
 
       return (
         <div className="my-4 space-y-4">
-          <p className="font-bold text-gray-900">
+          <p className="font-bold text-gray-900 whitespace-pre-line">
             <span className="text-gray-500">{qPrefix}</span>
-            {d.prompt}
+            {withoutMarkup(d.prompt)}
           </p>
 
           {d.image?.url ? (
@@ -1018,9 +1039,9 @@ export const InputRenderer: React.FC<InputRendererProps> = ({
 
       return (
         <div className="my-4 space-y-4">
-          <p className="font-bold text-gray-900">
+          <p className="font-bold text-gray-900 whitespace-pre-line">
             <span className="text-gray-500">{qPrefix}</span>
-            {d.prompt}
+            {withoutMarkup(d.prompt)}
           </p>
 
           <div className="flex flex-wrap gap-2">

@@ -1,0 +1,329 @@
+{
+ "mock": "08",
+ "parts": {
+  "1": [
+   {
+    "speaker": "Narrator",
+    "text": "There is an example at the beginning. The travel agent is asking the man's name. Listen to it carefully."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Good morning, welcome to Global Travel. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to book a weekend city break to Edinburgh for next month."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Excellent choice. I can certainly help you set that up. Could I take your first name to start the booking?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Liam."
+   },
+   {
+    "speaker": "Narrator",
+    "text": "He says his name is Liam. Liam has been written in the answer space."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Good morning, welcome to Global Travel. How can I help you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Hi there. I'm looking to book a weekend city break to Edinburgh for next month."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Excellent choice. I can certainly help you set that up. Could I take your first name to start the booking?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, it's Liam."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Thanks, Liam. And your surname?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "It's Fawcett. That's F-A-W-C-E-T-T."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Let me just make sure I've got that. F-A-W-C-E-T-T. Great. And a contact number for you?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "My mobile is 07955 240 012."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Perfect. Now, for accommodation in Edinburgh, we have a few options depending on your budget."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Well, my friend recommended The Royal Hotel, but I saw online that it's quite far from the station, so I'd actually prefer to stay at The Bridges Hotel if they have rooms available."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Let me check the system for you. Yes, they have plenty of availability for next month. Now, regarding the train times, the earliest departure from London is 8:30 am."
+   },
+   {
+    "speaker": "Customer",
+    "text": "That's a bit of a rush to get to the station. Is there anything slightly later in the morning?"
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "There's a 9.15 am train, or one at 10.45 if you want a really relaxed start."
+   },
+   {
+    "speaker": "Customer",
+    "text": "The 9.15 sounds perfect. Let's go with that one so I still have most of the afternoon to explore."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Now, we strongly recommend adding travel insurance for the trip. We offer a standard package, or a premium policy which covers train delays."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Given the recent rail strikes, I think the premium policy is the safest bet. Put me down for that."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Sensible choice. Now, would you like to book any guided excursions? We have a few special offers running at the moment."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Yes, definitely. I know everyone goes to the castle, so I'd like to do a guided tour of that on Saturday morning."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "I'll add the castle tour to your itinerary. And for Sunday? We have a ghost walk or a museum pass."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Actually, I read about the underground vaults. Can we book a visit to the underground instead?"
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Yes, the underground tour is fascinating. I'll book that for Sunday afternoon. Do you have any special requirements for the hotel or train?"
+   },
+   {
+    "speaker": "Customer",
+    "text": "Just for the food. I don't eat meat, so I'll need vegetarian meals for the train journey and the hotel breakfast."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "Noted. I've added that to your profile. So, let's look at the total cost. With the hotel, train, insurance, and excursions, it normally comes to £380."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Okay, that's roughly what I expected to pay."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "But wait, sorry, that was without our current weekend discount. The actual total is £345."
+   },
+   {
+    "speaker": "Customer",
+    "text": "Oh, that's a nice surprise. I'll pay that now."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "How would you like to pay? We accept debit or credit card."
+   },
+   {
+    "speaker": "Customer",
+    "text": "I usually use my debit card, but I've left it at home today, so I'll have to put it on the credit card."
+   },
+   {
+    "speaker": "Travel Agent",
+    "text": "That's absolutely fine. If you could just insert your card into the machine when you're ready."
+   }
+  ],
+  "2": [
+   {
+    "speaker": "HR Manager",
+    "text": "Good morning and welcome to Apex Logistics. I’m Sarah, the HR manager. Before you start your specific department inductions, I need to go over some essential administrative details. First, let's talk about your ID cards. You received temporary passes at reception today. To get your permanent ID cards, you might think you need to email us a passport-sized photo, as that's what we used to do. However, we've updated our system. Now, you just need to visit the security office on the ground floor before you leave today, and they will take your picture and print it right there. Next, regarding mandatory training. We have a fire safety training session that everyone must attend. We originally scheduled this for this afternoon, but the instructor had a conflict. So, it will now take place tomorrow morning at 9 AM sharp. Please don't confuse this with the general workplace safety course, which is happening next week. Now, moving on to the cafeteria. It’s located on the second floor and currently accepts cash and credit cards. But I want to let you know about a change happening next month. We are introducing a cashless system where employees can pay using their ID cards, which will automatically deduct the cost from your monthly salary. It’s going to make the queues move much faster. Regarding your salaries, let's discuss payroll. You all have a stack of payroll forms in your welcome folders. It is crucial that these are completed and handed in to the finance department promptly. Payday is the last Friday of the month, but to ensure your details are processed in time, the forms are due by Thursday at the absolute latest. Finally, for this section, our absence policy. If you wake up feeling sick and cannot come to work, it's important you follow the correct procedure. While the HR department keeps track of all absences, you should contact your line manager first. They need to arrange cover for your shift. You don't need to call the medical center unless you require a doctor's note for an absence longer than three days."
+   },
+   {
+    "speaker": "HR Manager",
+    "text": "Right, let's move on to the schedule for your first week of training sessions. We have a busy week planned to get you fully integrated into the company systems. If you look at the timetable in your folders, you'll see the first session on Monday is Data Protection. This is a crucial topic for everyone. It was supposed to be in Room 10, but because of some noisy renovation work next door, we've moved it to Room 14. So please make sure you go to Room 14 on Monday morning. On Tuesday, everyone will gather in the Main Hall. We had initially planned a Leadership seminar, but since you are all new starters, we decided that Team Building would be much more appropriate. So, Tuesday is all about getting to know each other and working together effectively. Then on Wednesday, we have a session on Customer Service. We usually hold this in the IT lab so you can practice on the computers, but the software is being updated this week. Instead, we will be holding it in the Library. It's a quieter space anyway, which is nice for discussions. Moving on to the Time Management workshop. This is always a popular one. We were hoping to fit it in on Wednesday afternoon, but the trainer wasn't available. Therefore, it has been scheduled for Thursday. It will be held in Room 12, which is just down the hall from the cafeteria. Finally, to wrap up your induction week, we have one last mandatory session on Friday. This will take place in the Conference Room. We alternate between different wellness topics, and this month the focus is on First Aid. It's a practical session, so please wear comfortable clothing. After that, you'll be officially ready to start your regular duties."
+   }
+  ],
+  "3": [
+   {
+    "speaker": "Student (woman)",
+    "text": "Hi Dr. Aris, thanks for meeting with us to discuss our education research project."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Come in, both of you. Have a seat. I see you've submitted your initial proposal. So, you're looking at adult learners in evening classes. What made you choose that specific group?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Well, originally we thought about looking at mature students on standard daytime degree courses, as there's a lot of data on them."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But we realised evening class learners have completely different motivations. They're often balancing full-time jobs, which makes them a really under-researched demographic."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That's a very good rationale. Did you find enough background literature?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "That actually caused a bit of a problem when we started reading up on the topic."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Yes, we found loads of articles on adult education generally, but almost all of them focused on daytime mature students. The literature specifically on evening learners is surprisingly sparse."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "That just means your research will be filling a valid gap. Now, regarding your interview methods, what areas are you planning to cover?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We drafted some questions about their previous academic background, to see if past school experiences influence them now."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Actually, I'd steer clear of that. It can make participants defensive if they had negative experiences. Instead, I'd strongly advise focusing on their time management strategies. How they fit study around work is much more relevant to their current success."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Right, that makes sense. We'll rewrite the questions to focus on scheduling and study habits."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "As for the sample size, we were planning to interview about twenty students to get a broad range of views."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Hmm, twenty is quite a lot for qualitative interviews. You'll generate far too much data to process in the time you have."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Oh, really? What would you suggest?"
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "You'd be better off doing in-depth interviews with twelve participants. That will give you enough detail without overwhelming you."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Okay, we'll scale it down to twelve then. That definitely sounds more manageable."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "One thing we're worried about is actually getting hold of them for the interviews."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Yeah, at first we thought tiredness might be the main issue, since they study after a full workday."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "But the real challenge will be scheduling the interviews. They arrive just before class and leave immediately after, so finding a window to talk to them will be tricky."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "You might need to conduct some interviews online on their days off."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Now, have you divided up the practical tasks for the study?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "We're working on that now. First is drafting the consent forms for the participants."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I did those for our last project, didn't I? But I'm happy to let you handle it this time if you want the practice, Liam?"
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Sure, I'll take care of the consent forms. I can use your old ones as a template."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Perfect. What about booking interview rooms? We'll need quiet spaces if we do manage to catch them on campus."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "I could ask at the main library? They have some small study pods."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Actually, I'm a student rep, so I have access to the faculty meeting rooms. It's much easier if I just book those online."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Oh, brilliant. You do that then. It'll save us dealing with the library booking system."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Now, transcribing the recordings. That's going to take ages."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Tell me about it. Should we use an automated software? It would save us a lot of time."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I asked about that, but Dr. Aris said we need to do it manually to really understand the data."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "Yes, transcription is a crucial part of familiarising yourself with the responses."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Right. Well, we'll just have to split the audio files and both work on the transcription."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Agreed. But when it comes to coding the data in the analysis software, I'm still really slow at it."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Actually, I'm quite confident with the software. I can take on all the coding once the transcripts are done."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Thanks, Liam. I owe you one. That takes a lot of pressure off me."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "No problem. Finally, there's writing the methodology section of the report."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "I don't mind starting the draft for that, since I've already written up the literature review."
+   },
+   {
+    "speaker": "Lecturer",
+    "text": "If I can interrupt—because the methodology justifies your whole approach, it's crucial that you both write it together. Don't just delegate it to one person."
+   },
+   {
+    "speaker": "Student (man)",
+    "text": "Understood. We'll sit down and draft it collaboratively next week."
+   },
+   {
+    "speaker": "Student (woman)",
+    "text": "Sounds like a plan. Thanks for your help, Dr. Aris."
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Lecturer",
+    "text": "Good morning, everyone. Today, we're going to examine a technological breakthrough that fundamentally altered the course of human history. I'm talking about the development of paper, and specifically, how it transformed administration, literature, and international trade.\n\nLet's start by looking at the early origins and manufacturing of this remarkable material. Before paper was invented, people recorded information on whatever was available locally. In some regions, they used animal bone or heavy strips of bamboo, which were incredibly cumbersome to transport. Others used silk, but as you can imagine, that was far too expensive for everyday use. The breakthrough came when artisans began experimenting with cheaper alternatives. While early production relied heavily on tree bark and hemp, makers soon discovered that worn-out rags were actually the ideal base material. They were cheap, abundant, and produced a surprisingly durable writing surface.\n\nThe manufacturing process itself was highly labor-intensive in the beginning. Workers would take these raw materials—the hemp, the bark, and the old clothing—and leave them sitting in large vats of liquid for extended periods. They weren't just washing them; the goal was to wait until the materials completely broke down into a thick pulp. Once this mushy substance was achieved, it could be scooped up on fine bamboo screens, pressed flat, and hung up to dry into individual sheets. Now, initially, this entire beating and mixing process relied entirely on human muscle, which severely limited how much could be produced in a day. Some early historians hypothesized that animal power might have been used to turn the heavy grinding stones, but archaeological evidence shows the real leap in efficiency occurred with the introduction of water to drive the milling machinery. By harnessing the natural flow of rivers, production was accelerated to a level previously thought impossible, paving the way for mass distribution.\n\nMoving on to our second area of focus: the impact on administration and trade. Once paper became widely available, it completely revolutionized how governments operated. Bureaucrats suddenly had a lightweight, easily storable medium for their records. For instance, authorities had long struggled to track their populations for tax purposes. Paper finally allowed them to successfully execute a comprehensive census across vast empires. This simply wouldn't have been feasible with heavy bamboo slips.\n\nThe economic implications were equally profound, particularly for merchants. Previously, traders traveling along routes like the Silk Road had to carry heavy strings of metal coins, which was not only impractical but also made them prime targets for bandits. The revolutionary solution was the issuance of paper currency. This lightweight alternative completely transformed long-distance commerce, making transactions much safer and faster. Furthermore, doing business across different regions required trust. With paper, merchants could easily draw up binding contracts to secure their deals, ensuring that both parties understood their obligations before any goods changed hands.\n\nInterestingly, paper wasn't just used for writing. It also served a very practical purpose in the physical transportation of goods. Merchants realized it made excellent protective wrapping for delicate items. While you might immediately think of porcelain being wrapped this way, historical records show it was actually tea that was most commonly protected by paper packaging during long voyages, preserving its flavor and keeping out moisture.\n\nFinally, let's consider the profound influence paper had on literature and society as a whole. As manufacturing techniques improved, the cost of producing books plummeted. Prior to this, owning a book was a luxury reserved for the absolute elite. But with cheaper texts flooding the market, we see a sharp upward trend in literacy among the general public. Knowledge was no longer locked away in monasteries or royal palaces.\n\nThis democratization of information had very practical daily applications, too. For example, agricultural workers needed to track the seasons accurately to ensure successful harvests. The mass printing of calendars gave them the exact astronomical information required for planting and harvesting, significantly boosting food production.\n\nHowever, the rapid spread of ideas wasn't welcomed by everyone. While educators and scientists celebrated this new era of communication, some monarchs were terrified. They feared that if the lower classes could read and share grievances easily, it would inevitably spark a rebellion. Consequently, we see the first instances of state censorship emerging alongside the printing press, as rulers attempted to control the flow of information.\n\nIn conclusion, the invention of paper was not merely a shift in writing materials; it was a catalyst for globalization. It built empires, created modern economies, and fundamentally shifted the balance of power by making knowledge accessible to the masses. Next week, we will look at how the subsequent invention of movable type built upon this foundation..."
+   }
+  ]
+ }
+}
