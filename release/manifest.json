@@ -1,34 +1,40 @@
 {
   "schemaVersion": 1,
-  "releaseId": "tribute-mailbox",
+  "releaseId": "toefl-reading-writing-tests",
   "status": "code_ready",
   "backwardCompatible": true,
-  "frontends": [],
+  "frontends": [
+    "toefl-ibt-simulator"
+  ],
   "migrations": [
-    "20261231090000_tribute_mailbox.sql"
+    "20270101110000_toefl_2026_reading_writing_tests.sql"
   ],
-  "edgeFunctions": [
-    "tspay"
+  "edgeFunctions": [],
+  "sharedEdgeConsumers": [
+    "score-session",
+    "score-session-v2"
   ],
-  "sharedEdgeConsumers": [],
   "workers": [],
   "requiredSecrets": [],
   "rolloutOrder": [
-    "migration:20261231090000_tribute_mailbox.sql",
-    "function:tspay",
-    "verify:tribute-mailbox"
+    "pages",
+    "function:score-session",
+    "function:score-session-v2",
+    "migration:20270101110000_toefl_2026_reading_writing_tests.sql",
+    "verify:toefl-reading-writing-tests"
   ],
   "manualFollowUps": [
-    "Not released by the merge. Migration first (supabase db push --linked, from the isolated copy that holds only this migration, so the deliberately pending ones stay pending), then supabase functions deploy tspay --project-ref bbjawctnqrufvnesdsel. The new function without the tables answers 500 to every Tribute payment.",
-    "The mailbox row and its product numbers are added when the owner has approved the bot's products."
+    "Not released by the merge. Run supabase db push --linked from an isolated copy that holds only this migration, so the deliberately pending payment migrations stay pending. Nothing here changes a table's shape except one private backup table for IELTS.",
+    "supabase functions deploy score-session --project-ref bbjawctnqrufvnesdsel",
+    "supabase functions deploy score-session-v2 --project-ref bbjawctnqrufvnesdsel",
+    "Deploy both scoring functions before the migration, so the new tests never look like a full test with two skills missing. The model answers after a test need the review-session release from the IELTS pull request."
   ],
   "verification": [
-    "Unsigned webhook call answers 401; outbox without a key answers 401.",
-    "Schood's checkout still offers Tribute.",
-    "tribute_mailbox tables are empty and closed to visitors."
+    "Six Reading and Writing tests are listed under the full test, 53 minutes each.",
+    "A finished one gives a Reading and a Writing band and no overall score."
   ],
   "rollback": {
-    "frontend": "None changed.",
-    "backend": "Redeploy tspay from the previous main commit; the tables can stay."
+    "frontend": "Roll back the app on Cloudflare Pages.",
+    "backend": "update public.experiences set is_active = false where metadata->>'catalog' = 'reading_writing_test'; hides the tests and keeps finished attempts."
   }
 }

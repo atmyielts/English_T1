@@ -111,7 +111,7 @@ export const FullExamPage: React.FC = () => {
   const totalMinutes = useMemo(() => {
     // Total time is per-experience metadata in our seed (duration_seconds).
     // Only used for display, safe if missing.
-    if (experiences.length === 0) return null;
+    if (experiences.length !== 1) return null; // tests differ in length, and each card shows its own
     const secs = Number((experiences[0]?.metadata as any)?.duration_seconds ?? NaN);
     if (!Number.isFinite(secs) || secs <= 0) return null;
     return Math.round(secs / 60);

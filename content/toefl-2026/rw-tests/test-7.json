@@ -1,0 +1,965 @@
+{
+ "test": 7,
+ "complete_the_words": [
+  {
+   "slug": "t7-cw-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "history of games",
+   "text": "The game of chess has changed a great deal during its long history. It probably developed in northern India about fifteen hundred years ago and then spread through Persia to the Arab world and Europe. In the older versions, the piece beside the king was a weak adviser that could move only one square at a time. Near the end of the fifteenth century, European players gave this piece, now called the queen, much greater power, and games became faster and more exciting."
+  },
+  {
+   "slug": "t7-cw-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "topic": "history of food",
+   "text": "The potato was first grown in the Andes mountains of South America. Farmers there developed hundreds of varieties that could survive freezing nights and poor soil. After Spanish ships brought the plant to Europe in the sixteenth century, many people refused to eat it, since it grew underground and looked strange to them. Attitudes changed slowly as farmers discovered that a small field of potatoes could feed more people than the same field planted with wheat."
+  },
+  {
+   "slug": "t7-cw-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "topic": "work",
+   "text": "Yesterday was my first day of work at a small bookstore. The manager showed me how to use the computer and where to put my coat. In the morning few customers came, but after lunch the shop was full, and I had to ask for help twice. One old man wanted a book with a blue cover, but he could not remember its name. We found it together in ten minutes, and he was very happy."
+  },
+  {
+   "slug": "t7-cw-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "topic": "biology",
+   "text": "A lichen looks like a single plant, but it is actually a partnership. The visible structure is built by a fungus, which provides shelter and absorbs moisture from the surrounding air. Living among its threads are algae or certain bacteria that capture sunlight and produce sugars, some of which nourish the fungus. This arrangement allows lichens to colonize bare rock, frozen ground, and other surfaces where neither partner would normally survive alone. Because they absorb pollutants along with moisture, their absence often indicates that the air is contaminated."
+  }
+ ],
+ "read_daily_life": [
+  {
+   "slug": "t7-rdl-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "price_list",
+   "title": "Read a price list.",
+   "heading": "Strike House Bowling: Prices",
+   "body": "Shoe rental is $2.00 per person. You pay for it once per visit, however many games you play. Groups of eight or more get free shoe rental but must book at least one day ahead. Everyone needs socks; you can buy a pair at the desk.",
+   "table": {
+    "headers": [
+     "Day",
+     "One game (per person)"
+    ],
+    "rows": [
+     [
+      "Monday-Thursday",
+      "$4.00"
+     ],
+     [
+      "Friday",
+      "$6.00"
+     ],
+     [
+      "Saturday and Sunday",
+      "$7.00"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "prompt": "How much does one person pay for two games and shoes on a Tuesday?",
+     "options": [
+      "$6.00",
+      "$10.00",
+      "$12.00",
+      "$14.00"
+     ],
+     "answer": "B",
+     "explanation": "Two games on a Tuesday cost $8.00, and shoe rental adds $2.00 once, so the total is $10.00 (B). $6.00 covers only one game with shoes (A). $12.00 counts the shoes twice (C), and $14.00 is the price for two games and shoes on a Friday (D)."
+    },
+    {
+     "prompt": "What is true about a group of ten friends?",
+     "options": [
+      "They pay less for each game.",
+      "They can play only on weekdays.",
+      "They do not need to wear socks.",
+      "They cannot come without a booking."
+     ],
+     "answer": "D",
+     "explanation": "Groups of eight or more 'must book at least one day ahead', so D is correct. The groups save money on shoe rental, not on the games (A). The price list gives no limit on the days for groups (B), and 'Everyone needs socks' (C)."
+    }
+   ]
+  },
+  {
+   "slug": "t7-rdl-router-2",
+   "use": "test:router",
+   "difficulty": "medium",
+   "format": "text_messages",
+   "title": "Read a chain of text messages.",
+   "body": "",
+   "messages": [
+    {
+     "sender": "Selin",
+     "time": "08:10",
+     "text": "Morning! I just called the van company. They gave our van to someone else by mistake."
+    },
+    {
+     "sender": "Luca",
+     "time": "08:12",
+     "text": "What? We have to be out of the apartment by noon!"
+    },
+    {
+     "sender": "Selin",
+     "time": "08:13",
+     "text": "I know. They can send a smaller one at 10 for half the price, but the sofa won't fit in it."
+    },
+    {
+     "sender": "Luca",
+     "time": "08:15",
+     "text": "Leave the sofa, then. The new tenants wanted to buy it, remember?"
+    },
+    {
+     "sender": "Selin",
+     "time": "08:16",
+     "text": "True! I told them no last week. I'll text them right now."
+    },
+    {
+     "sender": "Luca",
+     "time": "08:18",
+     "text": "Great. And say yes to the small van. I'll take the plants on the bus so they don't get crushed."
+    },
+    {
+     "sender": "Selin",
+     "time": "08:19",
+     "text": "You're taking a two-meter palm tree on the bus? Please send me a picture."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What problem does Selin describe?",
+     "options": [
+      "The van they booked is not available.",
+      "The new tenants have come too early.",
+      "The buses are not running today.",
+      "The rent for the apartment has gone up."
+     ],
+     "answer": "A",
+     "explanation": "The van company gave their van 'to someone else by mistake', so A is correct. The new tenants are mentioned only because they wanted the sofa (B). Luca plans to use the bus, so it is running (C), and rent is not discussed (D)."
+    },
+    {
+     "prompt": "Why will Selin contact the new tenants?",
+     "options": [
+      "To ask them to move in later",
+      "To borrow a larger van from them",
+      "To offer to sell them the sofa",
+      "To check that they like the plants"
+     ],
+     "answer": "C",
+     "explanation": "The sofa will not fit in the small van, and Luca reminds her that the tenants 'wanted to buy it', so she will tell them that they can have it (C). The moving time (A) stays the same, the smaller van comes from the company (B), and Luca is taking the plants with him (D)."
+    },
+    {
+     "prompt": "What does Selin's last message suggest?",
+     "options": [
+      "She is angry that Luca is late.",
+      "She finds Luca's plan amusing.",
+      "She wants to keep fewer plants.",
+      "She thinks the bus will be too slow."
+     ],
+     "answer": "B",
+     "explanation": "She repeats the idea of a 'two-meter palm tree on the bus' as a question and asks for a picture, which shows that she finds it funny (B). Nobody is late in the messages (A). She does not talk about giving plants away (C) or about how long the bus takes (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t7-rdl-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "schedule",
+   "title": "Read a schedule.",
+   "heading": "Day Trip to Silver Lake: Saturday",
+   "body": "Price: $20 for adults, $12 for children under 12. The boat ride and lunch are included. Please wear good shoes and bring a warm jacket.",
+   "table": {
+    "headers": [
+     "Time",
+     "Activity"
+    ],
+    "rows": [
+     [
+      "8:00",
+      "Bus leaves from the town square"
+     ],
+     [
+      "9:30",
+      "Bus arrives at the lake"
+     ],
+     [
+      "10:00",
+      "Boat ride (45 minutes)"
+     ],
+     [
+      "12:00",
+      "Picnic lunch"
+     ],
+     [
+      "13:30",
+      "Walk in the forest or free time"
+     ],
+     [
+      "16:00",
+      "Bus leaves the lake"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "prompt": "How long is the bus trip to the lake?",
+     "options": [
+      "45 minutes",
+      "1 hour",
+      "1 hour and 30 minutes",
+      "2 hours"
+     ],
+     "answer": "C",
+     "explanation": "The bus leaves at 8:00 and arrives at 9:30, so the trip takes one hour and thirty minutes (C). 45 minutes is the length of the boat ride (A). One hour (B) and two hours (D) do not match the two times in the schedule."
+    },
+    {
+     "prompt": "What is included in the price?",
+     "options": [
+      "Good shoes",
+      "A warm jacket",
+      "A map of the forest",
+      "A meal by the lake"
+     ],
+     "answer": "D",
+     "explanation": "The schedule says 'The boat ride and lunch are included', and lunch is a picnic during the visit to the lake, so D is correct. Shoes (A) and a jacket (B) are things people must bring. A map is not mentioned (C)."
+    }
+   ]
+  },
+  {
+   "slug": "t7-rdl-lower-2",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "format": "email",
+   "title": "Read an email.",
+   "email": {
+    "from": "Cozy Home Online Store",
+    "to": "Anton Silva",
+    "subject": "Your order will arrive tomorrow"
+   },
+   "body": "Dear Anton,\n\nGood news! Your blue lamp and two pillows will arrive tomorrow, Wednesday, between 2 p.m. and 5 p.m. The driver will call you ten minutes before he arrives.\n\nWill you be out? You can choose another day on our website before 8 p.m. today. You can also ask a neighbor to take the box for you.\n\nYou ordered three pillows, but we have only two in our store right now. We will send the third one next week. You do not need to pay for delivery again.\n\nThank you for shopping with us!\nCozy Home",
+   "questions": [
+    {
+     "prompt": "When will the lamp arrive?",
+     "options": [
+      "On Tuesday evening",
+      "On Wednesday afternoon",
+      "On Wednesday morning",
+      "Next week"
+     ],
+     "answer": "B",
+     "explanation": "The lamp will arrive 'tomorrow, Wednesday, between 2 p.m. and 5 p.m.', which is Wednesday afternoon (B), not morning (C). Today, Tuesday, is only the last time to choose another day (A). The third pillow is the item that will come next week (D)."
+    },
+    {
+     "prompt": "What will the driver do?",
+     "options": [
+      "Call Anton before he arrives",
+      "Leave the box in the street",
+      "Take one pillow back",
+      "Wait for Anton until 8 p.m."
+     ],
+     "answer": "A",
+     "explanation": "The email says 'The driver will call you ten minutes before he arrives', so A is correct. A neighbor can take the box, but nobody will leave it in the street (B). No pillow is going back to the store (C). 8 p.m. is the latest time to change the day on the website (D)."
+    },
+    {
+     "prompt": "Why will one pillow come later?",
+     "options": [
+      "Anton ordered it too late.",
+      "Anton has not paid for it.",
+      "The store does not have it now.",
+      "The box was too small for it."
+     ],
+     "answer": "C",
+     "explanation": "Anton ordered three pillows, but the store has 'only two in our store right now', so the third must wait (C). The email does not say that he ordered it late (A) or that he has not paid; he pays nothing more for delivery (B). The size of the box is not mentioned (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t7-rdl-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "social_post",
+   "title": "Read a social media post.",
+   "heading": "Bobur Behind the Wheel",
+   "body": "Fourth time lucky! I passed my driving test this morning. Regular readers will remember attempt one (the engine died at the gate), attempt two (we don't talk about attempt two) and attempt three, when I did everything perfectly for twenty minutes and then signaled left and turned right.\n\nSo what changed? Not my teacher, who deserves a medal. I simply stopped telling people the date. No good-luck calls at breakfast, no uncle with last-minute advice about mirrors. Just me, a silent examiner, and a very slow tractor in front of us. If you're hurt that I kept you in the dark, now you know why. Rides for everyone, provided you don't mind arriving late.",
+   "questions": [
+    {
+     "prompt": "What does Bobur mean when he says he 'kept you in the dark'?",
+     "options": [
+      "He practiced driving late in the evening.",
+      "He drove with his lights turned off.",
+      "He forgot to invite people to celebrate.",
+      "He did not tell people about the test."
+     ],
+     "answer": "D",
+     "explanation": "To keep someone 'in the dark' is to hide information from them; Bobur 'stopped telling people the date', so D is correct. The words 'in the dark' are not about the time of day (A) or about car lights (B). He mentions no celebration, and what he did was a decision, not something he forgot (C)."
+    },
+    {
+     "prompt": "What does Bobur believe helped him to pass?",
+     "options": [
+      "Feeling less pressure from other people",
+      "Learning with a better teacher than before",
+      "Getting useful advice about his mirrors",
+      "Taking the test on a completely empty road"
+     ],
+     "answer": "A",
+     "explanation": "The change he describes is that nobody knew the date, so there were 'No good-luck calls' and no advice at the last minute, which left him calmer (A). His teacher did not change (B). He was glad to avoid the advice about mirrors (C), and there was a tractor on the road (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t7-rdl-upper-2",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "format": "web_page",
+   "title": "Read a web page.",
+   "heading": "Halden Merit Award: Keeping Your Award",
+   "body": "How is my award renewed?\nIt is renewed automatically each year if your average grade is at least 80 percent and you have passed no fewer than 40 credits.\n\nWhat if my average falls below 80 percent?\nIf it is still at least 75 percent, you keep the award for one trial semester, after which your average must be back at 80 percent. A trial can be granted only once during your studies. In all other cases, the award ends.\n\nCan I take time off?\nYes. We hold your award for up to two semesters if you inform us in writing beforehand. Students who leave without notice must compete again with new applicants.\n\nCan I accept other awards?\nAwards for housing or travel do not affect this one. If you receive a tuition award, the Halden Award is reduced by the same amount.",
+   "questions": [
+    {
+     "prompt": "A student who has already had a trial semester now has an average of 77 percent. What will happen?",
+     "options": [
+      "A second trial semester will be granted.",
+      "The student will lose the award.",
+      "The award will be reduced by three percent.",
+      "The student will have to take time off."
+     ],
+     "answer": "B",
+     "explanation": "An average below 80 percent is allowed only during a trial semester, which 'can be granted only once', so this student cannot keep the award (B) and cannot have a second trial (A). Awards are reduced only because of tuition awards (C), and taking time off is a choice, not a punishment (D)."
+    },
+    {
+     "prompt": "Who would have to apply for the award again?",
+     "options": [
+      "A student who has passed exactly 40 credits",
+      "A student who wins an award for travel",
+      "A student who takes a semester off without telling the office",
+      "A student whose average falls to 78 percent for the first time"
+     ],
+     "answer": "C",
+     "explanation": "Students who 'leave without notice must compete again with new applicants', so C is correct. 'No fewer than 40 credits' includes exactly 40 (A). Travel awards 'do not affect this one' (B). A first fall to 78 percent leads to a trial semester (D)."
+    },
+    {
+     "prompt": "A student with a Halden Award of $2,000 receives a $500 tuition award from another organization. What will be the result?",
+     "options": [
+      "The student will have to refuse one of the awards.",
+      "The student will receive $2,500 in total.",
+      "The Halden Award will be held for two semesters.",
+      "The student's total support will stay at $2,000."
+     ],
+     "answer": "D",
+     "explanation": "The Halden Award is 'reduced by the same amount' as the tuition award: $1,500 plus $500 is $2,000, so the total does not change (D) and does not rise to $2,500 (B). The page explains what happens when students receive a second award, so they do not have to refuse it (A). Holding an award is for students who take time off (C)."
+    }
+   ]
+  }
+ ],
+ "read_academic_passage": [
+  {
+   "slug": "t7-ap-router-1",
+   "use": "test:router",
+   "difficulty": "medium",
+   "subject": "technology",
+   "title": "The Bicycle Comes Down to Earth",
+   "text": "In the 1870s, the most fashionable bicycle in Britain had an enormous front wheel and a very small one behind. The design looks absurd today, but it had a logical purpose. The pedals were fixed directly to the front wheel, so one turn of the pedals produced exactly one turn of the wheel. The simplest way to travel farther with each turn was to make the wheel bigger. Riders paid for this speed with danger: they sat high above the front wheel, and a stone in the road could throw them over the handlebars.\n\nThe solution was to separate the pedals from the wheel. In 1885, John Kemp Starley of Coventry introduced the Rover, which had two wheels of similar size. Its pedals turned a large toothed wheel in the middle of the bicycle, and a chain connected this to a smaller one at the back. Because of the difference in size, each turn of the pedals turned the back wheel more than once. A low bicycle could now be as fast as a high one.\n\nOne problem remained. Small wheels with solid rubber tires shook riders badly on rough streets. In 1888, John Boyd Dunlop, an animal doctor in Belfast, fitted his son's tricycle with rubber tubes filled with air. Air-filled tires soon became standard, and cycling spread to people who would never have climbed onto a high wheel.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 1, why did bicycles of the 1870s have such a large front wheel?",
+     "options": [
+      "It moved the bicycle farther with each turn of the pedals.",
+      "It helped riders to see over other traffic on the road.",
+      "It protected riders from stones on the road.",
+      "It made the bicycle lighter and easier to stop."
+     ],
+     "answer": "A",
+     "skill": "factual",
+     "explanation": "The pedals were fixed to the wheel, so 'The simplest way to travel farther with each turn was to make the wheel bigger' (A). The high seat is described as a danger, not as a way to see traffic (B). Stones could throw riders off (C), and weight and stopping are not mentioned (D)."
+    },
+    {
+     "prompt": "The word 'absurd' in the passage is closest in meaning to",
+     "options": [
+      "expensive",
+      "modern",
+      "ridiculous",
+      "frightening"
+     ],
+     "answer": "C",
+     "skill": "vocabulary",
+     "explanation": "The sentence contrasts how the design 'looks' today with its 'logical purpose', so 'absurd' means strange and unreasonable, or ridiculous (C). The passage does not discuss price here (A). 'Modern' (B) is the opposite of how an old design looks today. The danger is described later and is not contrasted with logic (D)."
+    },
+    {
+     "prompt": "What can be inferred about riding the first Rover bicycles?",
+     "options": [
+      "It was slower than riding a high-wheel bicycle.",
+      "It was less comfortable than riding later bicycles.",
+      "It was more dangerous than riding a high wheel.",
+      "It was mainly an activity for children."
+     ],
+     "answer": "B",
+     "skill": "inference",
+     "explanation": "The Rover appeared in 1885, but air-filled tires came only after 1888; before that, small wheels with solid tires 'shook riders badly', so the first Rovers were less comfortable than later bicycles (B). A low bicycle could be 'as fast as a high one' (A). The low design reduced the danger of falling from a height (C). The child in the passage rode a tricycle, not a Rover (D)."
+    },
+    {
+     "prompt": "Why does the author mention Dunlop's son's tricycle?",
+     "options": [
+      "To show that tricycles were safer than bicycles",
+      "To explain how the Rover got its chain",
+      "To suggest that bicycles were becoming smaller",
+      "To describe how Dunlop put air-filled tires to use"
+     ],
+     "answer": "D",
+     "skill": "purpose",
+     "explanation": "The tricycle is the vehicle that Dunlop 'fitted' with 'rubber tubes filled with air' before such tires became standard, so D is correct. The author does not compare the safety of tricycles and bicycles (A). The chain belongs to Starley's design (B), and the size of bicycles is not the topic of paragraph 3 (C)."
+    },
+    {
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How John Kemp Starley became famous",
+      "How new designs made bicycles more practical",
+      "Why high-wheel bicycles are popular again",
+      "How the roads of Britain were improved"
+     ],
+     "answer": "B",
+     "skill": "main_idea",
+     "explanation": "Each paragraph describes a problem or a design change that led to a lower, safer, and more comfortable bicycle, so B is correct. Starley's bicycle is only one step in the story (A). The passage does not say that high wheels have returned (C) or that roads were improved (D)."
+    }
+   ]
+  },
+  {
+   "slug": "t7-ap-lower-1",
+   "use": "test:lower",
+   "difficulty": "easy",
+   "subject": "life science",
+   "title": "Sleeping with Half a Brain",
+   "text": "People often say that they are half asleep. For some animals, this is really true. A dolphin lives in the sea, but it breathes air, so it must come to the surface again and again, even at night. If a dolphin slept as deeply as we do, it could not do this.\n\nScientists have found that a dolphin rests one half of its brain at a time. While the left half sleeps, the right half stays awake. The dolphin can keep swimming slowly and go up to breathe. After some time, the two halves change jobs. During this kind of sleep, the dolphin often closes one eye and keeps the other open.\n\nSome birds can do something similar. In one study, scientists watched ducks sleeping in a row. The ducks in the middle usually closed both eyes. The ducks at the two ends slept with one eye open much more often, and that eye usually looked away from the group. In this way, they could see danger coming. It seems that these birds can choose how to sleep. When they feel safe, the whole brain rests. When they do not, half of it stays on guard.",
+   "questions": [
+    {
+     "prompt": "What does a dolphin often do while half of its brain sleeps?",
+     "options": [
+      "It stays at the bottom of the sea.",
+      "It keeps one eye open.",
+      "It stops breathing.",
+      "It swims faster than usual."
+     ],
+     "answer": "B",
+     "skill": "factual",
+     "explanation": "Paragraph 2 says the dolphin 'often closes one eye and keeps the other open' (B). It goes up to the surface, so it does not stay at the bottom (A), and it goes there to breathe (C). It keeps 'swimming slowly', not faster than usual (D)."
+    },
+    {
+     "prompt": "The phrase 'on guard' in the passage is closest in meaning to",
+     "options": [
+      "completely asleep",
+      "very tired",
+      "full of fear",
+      "ready for danger"
+     ],
+     "answer": "D",
+     "skill": "vocabulary",
+     "explanation": "Half of the brain stays awake so that the duck can 'see danger coming', so 'on guard' means ready for danger (D). It is the opposite of asleep (A). The passage does not say that the birds are more tired (B). They are careful, but nothing shows that they are full of fear (C)."
+    },
+    {
+     "prompt": "A duck moves from the end of the row to the middle. What will it probably do?",
+     "options": [
+      "Close both eyes more often",
+      "Keep one eye open all night",
+      "Stop sleeping in a group",
+      "Look away from the other ducks"
+     ],
+     "answer": "A",
+     "skill": "inference",
+     "explanation": "Ducks in the middle 'usually closed both eyes' because they feel safer there, so a duck that moves to the middle will probably do the same (A). Keeping one eye open (B) and looking away from the group (D) are typical of ducks at the ends. Nothing suggests that it would leave the group (C)."
+    },
+    {
+     "prompt": "Why does the author begin with the words 'half asleep'?",
+     "options": [
+      "To explain why people feel tired at work",
+      "To show that people and dolphins sleep in the same way",
+      "To use a common phrase to introduce an unusual fact",
+      "To give readers advice about better sleep"
+     ],
+     "answer": "C",
+     "skill": "purpose",
+     "explanation": "People use the phrase loosely, but 'For some animals, this is really true', so the common phrase leads into the surprising topic (C). The passage does not discuss tired workers (A) or give advice (D). It says that dolphins could not sleep 'as deeply as we do', so their sleep is different from ours (B)."
+    },
+    {
+     "prompt": "How does paragraph 3 relate to paragraph 2?",
+     "options": [
+      "It gives another example of the same ability.",
+      "It explains why dolphins need little sleep.",
+      "It shows that paragraph 2 is wrong.",
+      "It describes how the dolphins were studied."
+     ],
+     "answer": "A",
+     "skill": "relationship",
+     "explanation": "Paragraph 3 begins 'Some birds can do something similar', so it adds a second example of sleeping with half the brain (A). It is about ducks, not about how much sleep dolphins need (B) or how they were studied (D), and it supports paragraph 2 (C)."
+    }
+   ]
+  },
+  {
+   "slug": "t7-ap-upper-1",
+   "use": "test:upper",
+   "difficulty": "hard",
+   "subject": "social history",
+   "title": "The Carnegie Bargain",
+   "text": "Between 1883 and 1929, more than 2,500 public libraries were built with money given by the industrialist Andrew Carnegie, most of them in the United States, Britain, and Ireland. Yet calling these buildings gifts is slightly misleading. An American town that wanted one normally had to provide the land and to promise, every year, public funds equal to a tenth of the cost of construction. A community that received $20,000 was thus committed to spending $2,000 annually on books, staff, and repairs.\n\nThe condition was deliberate. A benefactor who pays for everything may leave behind an institution that collapses when the money runs out, whereas one who requires a local contribution obtains evidence that residents value the service enough to support it. The arrangement also helped to turn libraries from a charitable extra into an ordinary municipal responsibility, financed, like streets or water pipes, by taxation.\n\nThe bargain did not suit everyone. Some towns declined because the yearly payment would have strained their budgets, and others that accepted later struggled to honor their promise. A handsome building was no guarantee of well-filled shelves. Still, the reasoning behind the formula remains familiar. Many modern foundations likewise offer matching grants, releasing funds only when the recipient has raised a share of the total.",
+   "questions": [
+    {
+     "prompt": "According to paragraph 1, what did an American town normally have to promise?",
+     "options": [
+      "To repay the cost of construction within ten years",
+      "To spend public money on its library every year",
+      "To raise half of the money for the building",
+      "To name the finished library after Carnegie"
+     ],
+     "answer": "B",
+     "skill": "factual",
+     "explanation": "Towns had to promise 'every year, public funds equal to a tenth of the cost of construction' (B). This money ran the library; it did not repay Carnegie (A). Half of the building cost is never mentioned (C), and the passage says nothing about the library's name (D)."
+    },
+    {
+     "prompt": "The word 'honor' in the passage is closest in meaning to",
+     "options": [
+      "praise",
+      "renegotiate",
+      "fulfill",
+      "remember"
+     ],
+     "answer": "C",
+     "skill": "vocabulary",
+     "explanation": "To 'honor' a promise is to do what was promised, so 'fulfill' (C) is correct. 'Praise' is another sense of 'honor' that does not fit a promise (A). The towns struggled to pay, not to change the terms (B) or to recall them (D)."
+    },
+    {
+     "prompt": "What does the author suggest about a library whose costs are all paid by one donor?",
+     "options": [
+      "It attracts more readers than other libraries.",
+      "It is usually taken over by the local government.",
+      "It costs less to build than other libraries.",
+      "It may not survive once the donor's money is gone."
+     ],
+     "answer": "D",
+     "skill": "inference",
+     "explanation": "Paragraph 2 warns that a benefactor who pays for everything 'may leave behind an institution that collapses when the money runs out', so D is correct. The author does not compare numbers of readers (A) or building costs (C), and does not say that such libraries usually pass to the local government (B)."
+    },
+    {
+     "prompt": "Why does the author mention streets and water pipes?",
+     "options": [
+      "To show that libraries became a normal public service",
+      "To argue that towns should have repaired streets first",
+      "To explain why construction was so expensive",
+      "To list other projects that Carnegie supported"
+     ],
+     "answer": "A",
+     "skill": "purpose",
+     "explanation": "Libraries became 'an ordinary municipal responsibility, financed, like streets or water pipes, by taxation', so the comparison shows that they joined the services a town normally pays for (A). The author does not criticize the towns' priorities (B), discuss why building was costly (C), or say that Carnegie paid for streets or pipes (D)."
+    },
+    {
+     "prompt": "Which statement best describes the author's view of Carnegie's condition?",
+     "options": [
+      "It was generous because it asked very little of the towns.",
+      "It failed because most towns could not accept it.",
+      "It was demanding, but there was good sense behind it.",
+      "It was copied from the methods of modern foundations."
+     ],
+     "answer": "C",
+     "skill": "main_idea",
+     "explanation": "The author admits that the condition was hard for some towns but explains its purpose and notes that similar reasoning 'remains familiar' today, so C is correct. The condition asked for land and yearly funds (A). More than 2,500 libraries were built, so it did not fail (B). Modern foundations came later, so it could not be copied from them (D)."
+    }
+   ]
+  }
+ ],
+ "build_sentence": [
+  {
+   "slug": "t7-bs-1",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "Shall we order a pizza tonight?",
+   "frame": [
+    "I'd prefer",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "instead."
+   ],
+   "answer": [
+    "to",
+    "make",
+    "our",
+    "own",
+    "pizza"
+   ],
+   "tiles": [
+    "own",
+    "pizza",
+    "to",
+    "our",
+    "make"
+   ]
+  },
+  {
+   "slug": "t7-bs-2",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "When will the test results be published?",
+   "frame": [
+    "Our teacher",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "Friday."
+   ],
+   "answer": [
+    "said",
+    "they",
+    "would",
+    "come out",
+    "on"
+   ],
+   "tiles": [
+    "would",
+    "on",
+    "said",
+    "come out",
+    "they"
+   ]
+  },
+  {
+   "slug": "t7-bs-3",
+   "use": "test",
+   "difficulty": "easy",
+   "context": "How did you hear about this photography course?",
+   "frame": [
+    "A friend",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "it."
+   ],
+   "answer": [
+    "of",
+    "mine",
+    "told",
+    "me",
+    "about"
+   ],
+   "tiles": [
+    "told",
+    "about",
+    "mine",
+    "me",
+    "of"
+   ]
+  },
+  {
+   "slug": "t7-bs-4",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Can we still get tickets for the concert?",
+   "frame": [
+    "Yes, but",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "sold."
+   ],
+   "answer": [
+    "most",
+    "of",
+    "the",
+    "good seats",
+    "have",
+    "been"
+   ],
+   "tiles": [
+    "the",
+    "has",
+    "been",
+    "most",
+    "good seats",
+    "have",
+    "of"
+   ]
+  },
+  {
+   "slug": "t7-bs-5",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "What are you going to do with your old tablet?",
+   "frame": [
+    "I'm thinking",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "cousin."
+   ],
+   "answer": [
+    "of",
+    "giving",
+    "it",
+    "to",
+    "my",
+    "younger"
+   ],
+   "tiles": [
+    "my",
+    "giving",
+    "to",
+    "give",
+    "younger",
+    "of",
+    "it"
+   ]
+  },
+  {
+   "slug": "t7-bs-6",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Did you enjoy working on the farm last summer?",
+   "frame": [
+    "Yes, but I",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "so early."
+   ],
+   "answer": [
+    "was not",
+    "used",
+    "to",
+    "getting",
+    "up"
+   ],
+   "tiles": [
+    "getting",
+    "used",
+    "get",
+    "was not",
+    "up",
+    "to"
+   ]
+  },
+  {
+   "slug": "t7-bs-7",
+   "use": "test",
+   "difficulty": "medium",
+   "context": "Why does Dana look so tired today?",
+   "frame": [
+    "Her neighbors'",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "long."
+   ],
+   "answer": [
+    "music",
+    "kept",
+    "her",
+    "awake",
+    "all",
+    "night"
+   ],
+   "tiles": [
+    "awake",
+    "all",
+    "keeping",
+    "music",
+    "night",
+    "her",
+    "kept"
+   ]
+  },
+  {
+   "slug": "t7-bs-8",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Why did you choose Tuesday for the family photo?",
+   "frame": [
+    "It was the only day",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "come."
+   ],
+   "answer": [
+    "on",
+    "which",
+    "all",
+    "of",
+    "us",
+    "could"
+   ],
+   "tiles": [
+    "all",
+    "could",
+    "where",
+    "us",
+    "on",
+    "of",
+    "which"
+   ]
+  },
+  {
+   "slug": "t7-bs-9",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "Are you happy in your new neighborhood?",
+   "frame": [
+    "Yes. My only regret",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "sooner."
+   ],
+   "answer": [
+    "is",
+    "that",
+    "we",
+    "did not",
+    "make",
+    "the move"
+   ],
+   "tiles": [
+    "we",
+    "the move",
+    "is",
+    "made",
+    "did not",
+    "that",
+    "make"
+   ]
+  },
+  {
+   "slug": "t7-bs-10",
+   "use": "test",
+   "difficulty": "hard",
+   "context": "When did you realize you had picked up the wrong suitcase?",
+   "frame": [
+    "It was not",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "_",
+    "it."
+   ],
+   "answer": [
+    "until",
+    "the",
+    "next",
+    "morning",
+    "that",
+    "I",
+    "opened"
+   ],
+   "tiles": [
+    "morning",
+    "I",
+    "until",
+    "that",
+    "the",
+    "opened",
+    "next"
+   ]
+  }
+ ],
+ "write_email": [
+  {
+   "slug": "t7-email-1",
+   "use": "test",
+   "scenario": "The owner of a cafe near your home has agreed to show ten of your photographs on one of his walls for a month. When you visited the cafe yesterday afternoon, you noticed that strong sunlight falls directly on that wall for several hours. You are worried that it will damage your prints.",
+   "to": "Samir Haddad",
+   "to_address": "s.haddad@limestreetcafe.example",
+   "subject": "My photographs in your cafe",
+   "goals": [
+    "Thank Mr. Haddad for agreeing to show your photographs.",
+    "Explain what worries you about the wall.",
+    "Propose a different arrangement."
+   ],
+   "review": {
+    "model_response": "Dear Mr. Haddad,\n\nThank you again for offering to show my photographs in your cafe. This will be the first time that anyone outside my family has seen them on a wall, and I am very excited.\n\nThere is one thing I would like to discuss before we hang them. I stopped by yesterday at about three, and the sun was shining straight onto the wall by the window. It stayed there for more than two hours. My prints are on ordinary photo paper, which fades quickly in strong light, so after a month the colors might be quite pale.\n\nCould we use the wall opposite the counter instead? I measured it, and all ten pictures would fit in two rows. If you need that space for your menu board, I could hang just six smaller ones there. I am happy to come in early on Sunday, before you open, to do all the work myself.\n\nPlease let me know what you think.\n\nBest regards,\nLayla Nazarova",
+    "annotations": [
+     {
+      "excerpt": "There is one thing I would like to discuss before we hang them.",
+      "point": "Polite change of direction",
+      "note": "This sentence moves from thanks to the problem without sounding like a complaint, which matters because Mr. Haddad is doing the writer a favor."
+     },
+     {
+      "excerpt": "My prints are on ordinary photo paper, which fades quickly in strong light, so after a month the colors might be quite pale.",
+      "point": "Problem explained with a cause and a result",
+      "note": "The owner may know nothing about photographs. The relative clause and \"so\" show him exactly why the sunlight matters."
+     },
+     {
+      "excerpt": "If you need that space for your menu board, I could hang just six smaller ones there.",
+      "point": "Flexible proposal",
+      "note": "The writer thinks about what the cafe needs and prepares a second option. This makes it easy for the owner to agree."
+     }
+    ]
+   }
+  }
+ ],
+ "write_academic_discussion": [
+  {
+   "slug": "t7-disc-1",
+   "use": "test",
+   "course": "sociology",
+   "professor": {
+    "name": "Dr. Castellanos",
+    "text": "Next week we will look at how young people learn to become independent. In some countries, it is common for students aged fifteen to eighteen to work a few hours a week in shops, restaurants, or family businesses. Many parents believe that a job teaches responsibility and the value of money. Others are convinced that the main task of teenagers is to study and rest, and that work can wait. Do you think it is a good idea for students to have a part-time job while they are still at school? Why or why not?"
+   },
+   "students": [
+    {
+     "name": "Hana",
+     "text": "I think it is an excellent idea. At sixteen I worked in a flower shop on Saturdays, and I learned to talk to difficult customers, which no school subject had taught me. I also stopped asking my parents for money, and I thought twice before I spent it, because I knew how many hours it had cost me."
+    },
+    {
+     "name": "Dmitri",
+     "text": "I would tell teenagers to wait. My classmate worked four evenings a week and regularly fell asleep in the first lesson. His grades dropped, and he lost a scholarship that was worth much more than his wages. You can work for the rest of your life, but you only prepare for final exams once."
+    }
+   ],
+   "review": {
+    "model_response": "In my view, a job is good for students at sixteen, but not in the final year of school. Hana and Dmitri are describing two different jobs: one took one day a week, the other took four evenings a week. The number of hours seems to matter more than the work itself. I helped in my uncle's phone shop for one summer and then on Sunday mornings, and it never touched my grades. What it did change was my idea of a career. I had planned to study business, but I discovered that I hated selling and loved opening broken phones, so I applied to study engineering. Without that shop, I might have learned this after two expensive years at university. For this reason, I would encourage younger students to try a small job while a mistake costs nothing, and to stop when the last year of exams begins.",
+    "annotations": [
+     {
+      "excerpt": "Hana and Dmitri are describing two different jobs: one took one day a week, the other took four evenings a week.",
+      "point": "Connects both classmates",
+      "note": "The writer does not simply pick a side but explains why the two students reached different conclusions. This moves the discussion forward."
+     },
+     {
+      "excerpt": "I had planned to study business, but I discovered that I hated selling and loved opening broken phones, so I applied to study engineering.",
+      "point": "New reason with a real example",
+      "note": "Neither student mentioned choosing a career. The past perfect \"had planned\" makes the order of events clear."
+     },
+     {
+      "excerpt": "I would encourage younger students to try a small job while a mistake costs nothing, and to stop when the last year of exams begins.",
+      "point": "Practical conclusion",
+      "note": "The last sentence turns the opinion into clear advice and matches the position stated at the beginning."
+     }
+    ]
+   }
+  }
+ ]
+}
